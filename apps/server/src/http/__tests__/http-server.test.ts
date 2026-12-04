@@ -69,6 +69,7 @@ async function createServer() {
         return query === 'zhul' ? [zhuliany] : [];
       },
       airport: (ident) => (ident === 'UKKK' ? { ...zhuliany, ...zhulianyDetail } : undefined),
+      countries: () => [{ code: 'UA', name: 'Ukraine', airportCount: 120 }],
       current: () => airportStatus,
       refresh: async (force = false) => {
         refreshes.push(force);
@@ -199,6 +200,8 @@ describe('HTTP server', () => {
     expect(found.json()).toEqual([zhuliany]);
     const detail = await server.inject({ method: 'GET', url: airportPath('UKKK'), headers });
     expect(detail.json()).toMatchObject({ ident: 'UKKK', elevationFeet: 557 });
+    const countries = await server.inject({ method: 'GET', url: ApiPath.countries, headers });
+    expect(countries.json()).toEqual([{ code: 'UA', name: 'Ukraine', airportCount: 120 }]);
     const missing = await server.inject({ method: 'GET', url: airportPath('NONE'), headers });
     expect(missing.statusCode).toBe(404);
     const tooMany = await server.inject({

@@ -26,6 +26,7 @@ import {
   type AirportSearchFilters,
   type AirportDetail,
   type AirportSummary,
+  type CountrySummary,
 } from '@xtour/core';
 import { AirportDatabase, importAptDat, importOurAirports } from '@xtour/data';
 import {
@@ -75,6 +76,10 @@ export class AirportDatabaseService {
 
   search(query: string, filters?: AirportSearchFilters, limit?: number): AirportSummary[] {
     return this.database.search(query, filters, limit);
+  }
+
+  countries(): CountrySummary[] {
+    return this.database.countries();
   }
 
   airport(ident: string): AirportDetail | undefined {

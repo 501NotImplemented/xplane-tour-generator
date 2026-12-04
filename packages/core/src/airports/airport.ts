@@ -64,6 +64,15 @@ export interface AirportDetail extends AirportSummary {
   readonly sceneryPacks: readonly { readonly packName: string; readonly kind: string }[];
 }
 
+/** A country that has airports in the database, for the country filter. */
+export interface CountrySummary {
+  /** ISO 3166-1 alpha-2 */
+  readonly code: string;
+  /** English name from OurAirports; the UI shows its own language's name. */
+  readonly name: string;
+  readonly airportCount: number;
+}
+
 export const AirportDatabaseState = {
   /** No X-Plane folder known: nothing to import from. */
   unavailable: 'unavailable',

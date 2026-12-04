@@ -63,7 +63,8 @@
     "minRunwayAny": "Any length",
     "minRunwayFeet": "{{feet}} ft or longer",
     "country": "Country",
-    "countryHint": "Two-letter country code, e.g. UA, DE, US",
+    "countryAny": "Any country",
+    "countryOption": "{{name}} ({{count}})",
     "openOnly": "Open only",
     "installedOnly": "Installed scenery",
     "scheduledOnly": "Airline service"

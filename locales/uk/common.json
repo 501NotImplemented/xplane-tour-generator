@@ -67,7 +67,8 @@
     "minRunwayAny": "Будь-яка довжина",
     "minRunwayFeet": "Від {{feet}} ft",
     "country": "Країна",
-    "countryHint": "Дволітерний код країни, напр. UA, DE, US",
+    "countryAny": "Будь-яка країна",
+    "countryOption": "{{name}} ({{count}})",
     "openOnly": "Лише діючі",
     "installedOnly": "Встановлені сценарії",
     "scheduledOnly": "Регулярні рейси"

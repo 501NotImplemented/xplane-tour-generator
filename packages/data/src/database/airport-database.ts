@@ -12,6 +12,7 @@ import {
   type AirportDetail,
   type AirportSearchFilters,
   type AirportSummary,
+  type CountrySummary,
   type FrequencyDetail,
 } from '@xtour/core';
 import type { SurfaceCategory } from '../apt-dat/apt-dat.constants';
@@ -148,6 +149,20 @@ export class AirportDatabase {
       if (!results.has(row.ident)) results.set(row.ident, toSummary(row));
     }
     return [...results.values()];
+  }
+
+  /** Countries with at least one airport X-Plane uses, by English name. */
+  countries(): CountrySummary[] {
+    return this.database
+      .prepare(
+        `SELECT a.iso_country AS code, coalesce(c.name, a.iso_country) AS name,
+                count(*) AS airportCount
+         FROM airports a LEFT JOIN countries c ON c.code = a.iso_country
+         WHERE a.effective = 1 AND a.iso_country IS NOT NULL AND a.iso_country <> ''
+         GROUP BY a.iso_country
+         ORDER BY name`,
+      )
+      .all() as unknown as CountrySummary[];
   }
 
   airport(ident: string): AirportDetail | undefined {

@@ -124,7 +124,7 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
         aria-label={t(CommonKey.airportsSearch)}
         onChange={(event) => setQuery(event.target.value)}
       />
-      <AirportFilters value={filterState} onChange={setFilterState} />
+      <AirportFilters value={filterState} onChange={setFilterState} refreshedAt={refreshedAt} />
       {searching && results.length === 0 && (
         <p className="muted">{t(CommonKey.airportsNoResults)}</p>
       )}

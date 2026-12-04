@@ -37,7 +37,10 @@ export interface HttpServerServices {
   readonly setUiLanguage: (language: string) => Promise<void>;
   readonly openWindow: () => void;
   readonly xplaneStatus: () => XPlaneLinkStatus;
-  readonly airports: Pick<AirportDatabaseService, 'search' | 'airport' | 'current' | 'refresh'>;
+  readonly airports: Pick<
+    AirportDatabaseService,
+    'search' | 'airport' | 'countries' | 'current' | 'refresh'
+  >;
 }
 
 const UiLanguageBody = z.object({ language: z.string().min(1) });
@@ -130,6 +133,8 @@ export async function createHttpServer(services: HttpServerServices) {
   });
 
   app.get(ApiPath.airportDatabase, async () => services.airports.current());
+
+  app.get(ApiPath.countries, async () => services.airports.countries());
 
   // Starts a refresh and answers at once; progress arrives as events.
   app.post(ApiPath.airportDatabaseRefresh, async (request, reply) => {

@@ -17,6 +17,7 @@ import {
   type LocalesResponse,
   airportSearchUrl,
   type AirportSearchFilters,
+  type CountrySummary,
 } from '@xtour/core';
 
 const TokenStorageKey = 'xtour.sessionToken';
@@ -74,6 +75,9 @@ export const api = {
       }),
     );
   },
+
+  countries: async (): Promise<CountrySummary[]> =>
+    (await expectOk(await fetch(ApiPath.countries))).json() as Promise<CountrySummary[]>,
 
   searchAirports: async (
     query: string,

@@ -420,6 +420,8 @@ describe('AirportDatabase', () => {
       expect(idents(db.search('', { types: ['large_airport'] }))).toEqual(['XBIG']);
       expect(idents(db.search('', { scheduledOnly: true }))).toEqual(['XBIG']);
       expect(db.search('', { countries: ['PL'] })).toEqual([]);
+      // XFAR is too far from any OurAirports entry to get a country.
+      expect(db.countries()).toEqual([{ code: 'UA', name: 'UA', airportCount: 1 }]);
     });
   });
 

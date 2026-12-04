@@ -18,6 +18,7 @@ export const ApiPath = {
   airport: '/api/airports/:ident',
   airportDatabase: '/api/airport-database',
   airportDatabaseRefresh: '/api/airport-database/refresh',
+  countries: '/api/countries',
 } as const;
 
 /** Path of one airport's details. */

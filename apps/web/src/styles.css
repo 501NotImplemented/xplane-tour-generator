@@ -86,8 +86,3 @@ input[type='search'] {
   font: inherit;
   padding: 4px;
 }
-
-.filters input.country {
-  width: 4em;
-  text-transform: uppercase;
-}
