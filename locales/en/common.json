@@ -22,5 +22,13 @@
     "recording": "Recording",
     "quit": "Quit",
     "tooltip": "X-Plane Tour Generator"
+  },
+  "xplane": {
+    "title": "Simulator",
+    "notFound": "X-Plane 12 was not found on this computer.",
+    "pluginNotInstalled": "The companion plugin is not installed in {{path}}.",
+    "waiting": "Waiting for X-Plane to start.",
+    "connected": "Connected to X-Plane {{version}} (plugin {{pluginVersion}}).",
+    "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} ft · {{groundSpeedKnots}} kt"
   }
 }

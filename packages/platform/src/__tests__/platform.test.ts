@@ -60,7 +60,16 @@ describe('planUiWindowLaunch', () => {
     env: { 'ProgramFiles(x86)': 'C:\\Program Files (x86)', ProgramFiles: 'C:\\Program Files' },
   };
 
-  it('opens Edge in app mode with its own profile when Edge is installed', () => {
+  it('prefers Google Chrome over Edge when both are installed', () => {
+    const chrome = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+    const launch = planUiWindowLaunch({
+      ...request,
+      fileExists: (file) => file === chrome || file === edge,
+    });
+    expect(launch.command).toBe(chrome);
+  });
+
+  it('opens Edge in app mode with its own profile when Chrome is missing', () => {
     const launch = planUiWindowLaunch({ ...request, fileExists: (file) => file === edge });
     expect(launch.command).toBe(edge);
     expect(launch.appMode).toBe(true);

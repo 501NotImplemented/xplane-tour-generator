@@ -16,6 +16,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { i18next } from './i18n';
+import { SimulatorCard } from './SimulatorCard';
 
 const SecondsPerMinute = 60;
 const HealthRefreshMs = 30_000;
@@ -25,6 +26,7 @@ export function App() {
   const { t, i18n } = useTranslation();
   const [health, setHealth] = useState<HealthResponse>();
   const [locales, setLocales] = useState<LocalesResponse>();
+  const [events, setEvents] = useState<EventSource>();
 
   const refresh = useCallback(async () => {
     const [nextHealth, nextLocales] = await Promise.all([api.health(), api.locales()]);
@@ -36,6 +38,7 @@ export function App() {
     void refresh();
     const timer = setInterval(() => void refresh(), HealthRefreshMs);
     const events = api.events();
+    setEvents(events);
     events.addEventListener(ServerEvent.uiLanguageChanged, (event) => {
       const { uiLanguage } = JSON.parse(event.data) as { uiLanguage: string };
       void i18next.changeLanguage(uiLanguage);
@@ -76,6 +79,8 @@ export function App() {
           </p>
         )}
       </section>
+
+      <SimulatorCard events={events} />
 
       <section className="card">
         <label>

@@ -18,6 +18,8 @@
     "build": "npm run build -w @xtour/web && node scripts/build-server.mjs",
     "build:tray": "node scripts/build-tray-helper.mjs",
     "build:sea": "npm run build:tray && npm run build && node scripts/build-sea.mjs",
+    "plugin:build": "node scripts/build-plugin.mjs",
+    "plugin:install": "node scripts/install-plugin.mjs",
     "typecheck": "tsc -p tsconfig.json && tsc -p apps/web/tsconfig.json",
     "lint": "eslint .",
     "format": "prettier --write .",

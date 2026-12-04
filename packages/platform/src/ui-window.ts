@@ -2,8 +2,8 @@
  * Opening the user interface window.
  *
  * The application has no window toolkit of its own: the UI is a web page
- * served by the local server and shown in Edge (or another Chromium browser)
- * started with `--app=<url>`, which gives a window without an address bar or
+ * served by the local server and shown in Google Chrome (or, without it, Edge or
+ * Chromium) started with `--app=<url>`, which gives a window without an address bar or
  * tabs (plan, section 2). A dedicated `--user-data-dir` keeps that window in
  * its own browser process, away from the user's normal browsing profile.
  *
@@ -60,7 +60,11 @@ export function launchDetached(launch: UiWindowLaunch): void {
   child.unref();
 }
 
-/** Chromium-based browsers that support `--app`, most preferred first. */
+/**
+ * Chromium-based browsers that support `--app`, most preferred first. Google
+ * Chrome comes first by the user's choice; Edge, which every Windows 11 has,
+ * is the fallback.
+ */
 export function findAppModeBrowser(request: UiWindowRequest): string | undefined {
   return appModeBrowserCandidates(request.platform, request.env).find(request.fileExists);
 }
@@ -75,13 +79,19 @@ function appModeBrowserCandidates(
         (root): root is string => root !== undefined,
       );
       const relative = [
-        ['Microsoft', 'Edge', 'Application', 'msedge.exe'],
         ['Google', 'Chrome', 'Application', 'chrome.exe'],
+        ['Microsoft', 'Edge', 'Application', 'msedge.exe'],
       ];
       return relative.flatMap((parts) => roots.map((root) => path.win32.join(root, ...parts)));
     }
     case PlatformKind.linux: {
-      const names = ['microsoft-edge', 'chromium', 'chromium-browser', 'google-chrome'];
+      const names = [
+        'google-chrome',
+        'google-chrome-stable',
+        'chromium',
+        'chromium-browser',
+        'microsoft-edge',
+      ];
       const directories = (env['PATH'] ?? '').split(path.posix.delimiter).filter(Boolean);
       return names.flatMap((name) =>
         directories.map((directory) => path.posix.join(directory, name)),
@@ -89,8 +99,8 @@ function appModeBrowserCandidates(
     }
     case PlatformKind.macos:
       return [
-        '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
         '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+        '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
         '/Applications/Chromium.app/Contents/MacOS/Chromium',
       ];
   }

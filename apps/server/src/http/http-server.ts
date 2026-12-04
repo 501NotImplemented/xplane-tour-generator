@@ -16,6 +16,7 @@ import {
   type HealthResponse,
   type I18nNamespace,
   type LocalesResponse,
+  type XPlaneLinkStatus,
 } from '@xtour/core';
 import type { Logger } from '../logging';
 import type { LocaleStore } from '../i18n/locale-store';
@@ -33,6 +34,7 @@ export interface HttpServerServices {
   readonly uiLanguage: () => string;
   readonly setUiLanguage: (language: string) => Promise<void>;
   readonly openWindow: () => void;
+  readonly xplaneStatus: () => XPlaneLinkStatus;
 }
 
 const UiLanguageBody = z.object({ language: z.string().min(1) });
@@ -103,6 +105,8 @@ export async function createHttpServer(services: HttpServerServices) {
     }
     return resources;
   });
+
+  app.get(ApiPath.xplaneStatus, async (): Promise<XPlaneLinkStatus> => services.xplaneStatus());
 
   app.post(ApiPath.i18nReload, async (_request, reply) => {
     await services.locales.reload();

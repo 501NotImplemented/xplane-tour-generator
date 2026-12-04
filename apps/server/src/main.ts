@@ -16,7 +16,7 @@ import { randomBytes } from 'node:crypto';
 import { mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import os from 'node:os';
-import { Application, CommonKey, I18nNamespace } from '@xtour/core';
+import { Application, CommonKey, I18nNamespace, ServerEvent } from '@xtour/core';
 import { PlatformKind, detectPlatform, resolveAppDirectories } from '@xtour/platform';
 import { resolveAssetPaths } from './assets';
 import { EventHub } from './http/event-hub';
@@ -35,6 +35,13 @@ import { SettingsStore, type Settings } from './settings';
 import { InstanceFile, handOffToRunningInstance } from './single-instance';
 import { HelperProcessTrayIcon, NoTrayIcon, type TrayIcon } from './tray/tray-icon';
 import { UiWindowController } from './ui-window-controller';
+import { PluginLinkServer } from './xplane/plugin-link-server';
+import {
+  XPlaneStatusTracker,
+  discoverXPlaneInstallation,
+  writePluginConnectionFile,
+  type InstallationLookup,
+} from './xplane/xplane-integration';
 
 async function main(): Promise<void> {
   const args = new Set(process.argv.slice(FirstUserArgumentIndex));
@@ -77,11 +84,48 @@ async function main(): Promise<void> {
   );
   await locales.reload();
 
+  settings = await completeXPlaneSettings(
+    settings,
+    settingsStore,
+    { platform, homeDirectory: os.homedir(), env: process.env },
+    logger,
+  );
+  const { installationPath, pluginLinkPort } = settings.xplane;
+  const pluginLinkToken = settings.xplane.pluginLinkToken ?? '';
+  const pluginInstalled =
+    installationPath !== null &&
+    (await writePluginConnectionFile(
+      installationPath,
+      platform,
+      { port: pluginLinkPort, token: pluginLinkToken },
+      logger,
+    ));
+
   const sessionToken = randomBytes(SessionTokenBytes).toString('hex');
   let port = AnyFreePort;
   const portOf = (): number => port;
   const events = new EventHub();
   let tray: TrayIcon = new NoTrayIcon();
+  const xplane = new XPlaneStatusTracker(
+    installationPath,
+    pluginInstalled,
+    () => pluginLink.connectedPlugin,
+  );
+  const pluginLink: PluginLinkServer = new PluginLinkServer(
+    pluginLinkToken,
+    {
+      onConnectionChanged: () => {
+        if (pluginLink.connectedPlugin === undefined) xplane.forgetTelemetry();
+        events.broadcast(ServerEvent.xplaneStatus, xplane.status());
+      },
+      onTelemetry: (sample) => {
+        xplane.recordTelemetry(sample);
+        events.broadcast(ServerEvent.xplaneStatus, xplane.status());
+      },
+      onSimEvent: (event) => logger.info({ event }, 'simulator event'),
+    },
+    logger,
+  );
   const windows = new UiWindowController({
     platform,
     browserProfileDirectory: directories.browserProfile,
@@ -106,11 +150,21 @@ async function main(): Promise<void> {
       tray.setLabels(trayLabels(locales, language));
     },
     openWindow: () => windows.openOrFocus(),
+    xplaneStatus: () => xplane.status(),
   });
 
   port = await listen(server, settings.server.port, logger);
   await instanceFile.write({ pid: process.pid, port, sessionToken, version: Application.version });
   logger.info({ url: `http://${LoopbackHost}:${port}/` }, 'server listening');
+  try {
+    await pluginLink.listen(pluginLinkPort);
+    logger.info({ port: pluginLinkPort }, 'plugin link listening');
+  } catch (error) {
+    logger.error(
+      { error, port: pluginLinkPort },
+      'plugin link port is taken; X-Plane cannot connect',
+    );
+  }
 
   let stopping = false;
   const stop = async (reason: string): Promise<void> => {
@@ -118,6 +172,7 @@ async function main(): Promise<void> {
     stopping = true;
     logger.info({ reason }, 'stopping');
     tray.stop();
+    await pluginLink.close();
     await server.close();
     await instanceFile.removeIfOwnedBy(process.pid);
     logger.flush();
@@ -136,6 +191,33 @@ async function main(): Promise<void> {
   if (settings.ui.openWindowOnStart && !args.has(CommandLineSwitch.noWindow)) {
     windows.openOrFocus();
   }
+}
+
+/**
+ * Fills the X-Plane settings that can be found or made automatically: the
+ * install folder from the installer's list, and the plugin link token.
+ */
+async function completeXPlaneSettings(
+  settings: Settings,
+  store: SettingsStore,
+  lookup: InstallationLookup,
+  logger: Logger,
+): Promise<Settings> {
+  let xplane = settings.xplane;
+  if (xplane.installationPath === null) {
+    const found = await discoverXPlaneInstallation(lookup);
+    if (found !== undefined) {
+      logger.info({ installationPath: found }, 'X-Plane 12 found');
+      xplane = { ...xplane, installationPath: found };
+    }
+  }
+  if (xplane.pluginLinkToken === null) {
+    xplane = { ...xplane, pluginLinkToken: randomBytes(SessionTokenBytes).toString('hex') };
+  }
+  if (xplane === settings.xplane) return settings;
+  const completed = { ...settings, xplane };
+  await store.save(completed);
+  return completed;
 }
 
 async function listen(server: HttpServer, preferredPort: number, logger: Logger): Promise<number> {

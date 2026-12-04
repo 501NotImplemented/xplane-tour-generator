@@ -11,6 +11,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import { SourceLocale } from '@xtour/core';
+import { DefaultPluginLinkPort } from '@xtour/xplane';
 import {
   AnyFreePort,
   DefaultServerPort,
@@ -36,6 +37,19 @@ export const SettingsSchema = z.object({
     .object({
       /** The X-Plane 12 folder; null until discovered or chosen by the user. */
       installationPath: z.string().nullable().default(null),
+      /** TCP port the companion plugin connects to. */
+      pluginLinkPort: z
+        .number()
+        .int()
+        .min(AnyFreePort + 1)
+        .max(HighestPort)
+        .default(DefaultPluginLinkPort),
+      /**
+       * Shared secret of the plugin link, generated on first start and
+       * written into the plugin's connection.json. Unlike the UI session
+       * token it is stable, because the plugin outlives application restarts.
+       */
+      pluginLinkToken: z.string().nullable().default(null),
     })
     .prefault({}),
 });

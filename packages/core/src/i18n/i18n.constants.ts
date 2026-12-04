@@ -36,6 +36,12 @@ export const CommonKey = {
   trayRecording: 'tray.recording',
   trayQuit: 'tray.quit',
   trayTooltip: 'tray.tooltip',
+  xplaneTitle: 'xplane.title',
+  xplaneNotFound: 'xplane.notFound',
+  xplanePluginNotInstalled: 'xplane.pluginNotInstalled',
+  xplaneWaiting: 'xplane.waiting',
+  xplaneConnected: 'xplane.connected',
+  xplanePosition: 'xplane.position',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

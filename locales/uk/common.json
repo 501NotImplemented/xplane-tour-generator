@@ -24,5 +24,13 @@
     "recording": "Запис",
     "quit": "Вийти",
     "tooltip": "X-Plane Tour Generator"
+  },
+  "xplane": {
+    "title": "Симулятор",
+    "notFound": "X-Plane 12 на цьому комп'ютері не знайдено.",
+    "pluginNotInstalled": "Плагін-компаньйон не встановлено в {{path}}.",
+    "waiting": "Очікую запуску X-Plane.",
+    "connected": "Підключено до X-Plane {{version}} (плагін {{pluginVersion}}).",
+    "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} фт · {{groundSpeedKnots}} вуз"
   }
 }

@@ -44,3 +44,22 @@ jobs:
           name: XTourGenerator-windows
           path: dist/XTourGenerator.exe
           if-no-files-found: error
+
+  plugin:
+    name: X-Plane plugin (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/build-plugin.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: XTourGenerator-plugin-${{ runner.os }}
+          path: apps/xplane-plugin/build/XTourGenerator/
+          if-no-files-found: error

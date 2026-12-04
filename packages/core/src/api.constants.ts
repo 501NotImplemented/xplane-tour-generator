@@ -13,6 +13,7 @@ export const ApiPath = {
   i18nLocales: '/api/i18n/locales',
   i18nResources: '/api/i18n/resources/:locale/:namespace',
   i18nReload: '/api/i18n/reload',
+  xplaneStatus: '/api/xplane/status',
 } as const;
 
 /** Builds the concrete path of a namespace file for i18next's HTTP loading. */
@@ -35,6 +36,7 @@ export const ServerEvent = {
   hello: 'hello',
   localesReloaded: 'locales-reloaded',
   uiLanguageChanged: 'ui-language-changed',
+  xplaneStatus: 'xplane-status',
 } as const;
 export type ServerEvent = (typeof ServerEvent)[keyof typeof ServerEvent];
 
@@ -58,4 +60,16 @@ export interface LocalesResponse {
   readonly sourceLocale: string;
   readonly locales: readonly LocaleSummary[];
   readonly issues: readonly LocaleIssue[];
+}
+
+/** State of the link to the X-Plane plugin, as the UI shows it. */
+export interface XPlaneLinkStatus {
+  readonly installationPath: string | null;
+  readonly pluginInstalled: boolean;
+  readonly connected: boolean;
+  readonly pluginVersion: string | null;
+  /** X-Plane version as reported by the SDK, e.g. 120404. */
+  readonly xplaneVersion: number | null;
+  /** Latest telemetry sample: field name → value (see the dataref registry). */
+  readonly lastTelemetry: Readonly<Record<string, number>> | null;
 }

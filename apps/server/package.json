@@ -11,6 +11,7 @@
     "@fastify/static": "^11.0.0",
     "@xtour/core": "*",
     "@xtour/platform": "*",
+    "@xtour/xplane": "*",
     "fastify": "^5.12.8",
     "pino": "^10.4.0",
     "zod": "^4.6.7"

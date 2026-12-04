@@ -46,6 +46,14 @@ async function createServer() {
     openWindow: () => {
       windowRequests += 1;
     },
+    xplaneStatus: () => ({
+      installationPath: null,
+      pluginInstalled: false,
+      connected: false,
+      pluginVersion: null,
+      xplaneVersion: null,
+      lastTelemetry: null,
+    }),
   });
   return { server, language: () => language, windowRequests: () => windowRequests };
 }

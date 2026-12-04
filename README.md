@@ -5,8 +5,8 @@ have every leg validated automatically from your own flight. Built for the
 author's own use first; community sharing comes after the MVP.
 
 The application is not an X-Plane plugin. It is a local Node.js server
-packaged as one Windows `.exe` with a tray icon; the UI opens in an Edge
-window in app mode. A small companion plugin on the X-Plane SDK connects the
+packaged as one Windows `.exe` with a tray icon; the UI opens in a Google
+Chrome window in app mode (Edge when Chrome is missing). A small companion plugin on the X-Plane SDK connects the
 simulator to it (later milestone).
 
 ## Requirements
