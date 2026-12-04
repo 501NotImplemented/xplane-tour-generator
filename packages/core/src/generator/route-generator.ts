@@ -45,6 +45,7 @@ import {
   type RouteWarning,
   type ScoreBreakdown,
 } from './generator-types';
+import { alternatesNear } from './alternates';
 import { scheduleLegs } from './schedule';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 
@@ -242,24 +243,7 @@ function alternateFinder(
   return ({ from, to }) => {
     let list = near.get(to.ident);
     if (list === undefined) {
-      list = [];
-      for (const airport of plan.alternatePool) {
-        if (airport.ident === to.ident) continue;
-        const distanceNm = greatCircleDistanceNm(to, airport);
-        if (distanceNm > radius) continue;
-        const bearingTrue = initialCourseTrue(to, airport);
-        list.push({
-          ident: airport.ident,
-          name: airport.name,
-          latitude: airport.latitude,
-          longitude: airport.longitude,
-          distanceNm,
-          bearingTrue,
-          bearingMagnetic: toMagnetic(bearingTrue, variationAt(to)),
-          longestRunwayMeters: usableRunwayMeters(airport, plan.aircraft),
-        });
-      }
-      list.sort((a, b) => a.distanceNm - b.distanceNm || a.ident.localeCompare(b.ident));
+      list = alternatesNear(to, plan.alternatePool, plan.aircraft, radius, variationAt(to));
       near.set(to.ident, list);
     }
     return list

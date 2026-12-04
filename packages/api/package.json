@@ -1,0 +1,15 @@
+{
+  "name": "@xtour/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The application API shared by the local server, the CLI and the MCP server: input schemas, operations, provenance.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@xtour/core": "*",
+    "@xtour/data": "*",
+    "zod": "^4.6.7"
+  }
+}

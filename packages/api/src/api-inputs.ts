@@ -1,0 +1,201 @@
+/**
+ * Inputs of the API operations, as Zod schemas (plan, section 15: "validate
+ * every API input with the same Zod schemas used by the UI, CLI, and MCP
+ * server"). The HTTP server parses request bodies with them; the MCP server
+ * hands them to the SDK as tool input schemas, so a model sees the same
+ * rules, with the descriptions below.
+ */
+import { z } from 'zod';
+import {
+  AircraftClassId,
+  GeneratorLimit,
+  RouteTopology,
+  seedFromText,
+  type GeneratorRequest,
+} from '@xtour/core';
+import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
+import { ApiLimit } from './api.constants';
+
+/** ISO 3166-1 alpha-2. */
+const CountryCodeLength = 2;
+
+const enumValues = <T extends Record<string, string>>(values: T) =>
+  Object.values(values) as [T[keyof T], ...T[keyof T][]];
+
+const Ident = z
+  .string()
+  .trim()
+  .min(1)
+  .max(ApiLimit.maxIdentLength)
+  .describe('Airport identifier as X-Plane uses it (ICAO such as EDFE, or a local code)');
+const CountryCode = z
+  .string()
+  .length(CountryCodeLength)
+  .toUpperCase()
+  .describe('ISO 3166-1 alpha-2 country code, e.g. UA');
+const AircraftClass = z
+  .enum(enumValues(AircraftClassId))
+  .describe(
+    'Aircraft class: stol (An-2, Cub; 200 m strips), light-piston (C172), turboprop ' +
+      '(Kodiak, Caravan), regional-turboprop (ATR, Dash 8), jet',
+  );
+const Instant = z.iso.datetime({ offset: true });
+
+// --- search_airports, get_airport ------------------------------------------
+
+export const SearchAirportsInput = z.object({
+  query: z
+    .string()
+    .max(ApiLimit.maxQueryLength)
+    .default('')
+    .describe('Words of the ident, IATA code, name or city; Cyrillic and Latin both work'),
+  kinds: z
+    .array(z.enum(enumValues(AirportKind)))
+    .max(ApiLimit.maxListItems)
+    .optional()
+    .describe('Airport kinds to keep'),
+  surfaces: z
+    .array(z.enum(enumValues(SurfaceCategory)))
+    .max(ApiLimit.maxListItems)
+    .optional()
+    .describe('Runway surfaces to keep'),
+  minRunwayMeters: z
+    .number()
+    .min(0)
+    .max(ApiLimit.maxRunwayMeters)
+    .optional()
+    .describe('Shortest acceptable longest runway, meters'),
+  countries: z.array(CountryCode).max(ApiLimit.maxListItems).optional(),
+  types: z
+    .array(z.enum(enumValues(OurAirportType)))
+    .max(ApiLimit.maxListItems)
+    .optional()
+    .describe('OurAirports types'),
+  openOnly: z.boolean().optional(),
+  installedOnly: z.boolean().optional().describe('Only airports with custom scenery installed'),
+  scheduledOnly: z.boolean().optional().describe('Only airports with airline service'),
+  limit: z.number().int().min(1).max(ApiLimit.maxSearchResults).optional(),
+});
+export type SearchAirportsInput = z.output<typeof SearchAirportsInput>;
+
+export const GetAirportInput = z.object({ ident: Ident });
+export type GetAirportInput = z.output<typeof GetAirportInput>;
+
+// --- generate_candidates ---------------------------------------------------
+
+const generatorFields = {
+  topology: z
+    .enum(enumValues(RouteTopology))
+    .describe('point-to-point (needs a destination) or radial-loop (returns to the departure)'),
+  departure: Ident,
+  destination: Ident.optional().describe('Point-to-point only'),
+  stops: z
+    .number()
+    .int()
+    .min(0)
+    .max(GeneratorLimit.maxStops)
+    .describe('Intermediate stops (point-to-point) or stops before returning (loop)'),
+  aircraftClass: AircraftClass,
+  legMinNm: z.number().positive().max(ApiLimit.maxLegNm).optional().describe('Shortest leg, NM'),
+  legMaxNm: z.number().positive().max(ApiLimit.maxLegNm).optional().describe('Longest leg, NM'),
+  avoidHubs: z
+    .boolean()
+    .optional()
+    .describe('Keep away from large airports; default from the aircraft class'),
+  allowClosed: z
+    .boolean()
+    .optional()
+    .describe('Closed airfields may be stops (simulation-only regions)'),
+  allowMilitary: z.boolean().optional().describe('Military airfields may be stops'),
+  maxTotalNm: z
+    .number()
+    .positive()
+    .max(ApiLimit.maxTotalNm)
+    .optional()
+    .describe('Longest route, NM'),
+  maxRadiusNm: z
+    .number()
+    .positive()
+    .max(ApiLimit.maxLegNm)
+    .optional()
+    .describe('Loop only: farthest stop from the base, NM'),
+  countries: z.array(CountryCode).max(ApiLimit.maxListItems).optional(),
+  excluded: z.array(Ident).max(ApiLimit.maxExcluded).optional().describe('Airports never to use'),
+  candidates: z.number().int().min(1).max(GeneratorLimit.maxCandidates).optional(),
+};
+
+/** A request as clients send it: seed and planned time may be left out. */
+export const GenerateCandidatesInput = z.object({
+  ...generatorFields,
+  seed: z
+    .union([z.number().int().nonnegative(), z.string().trim().min(1)])
+    .optional()
+    .describe('Same seed and time, same routes; a text such as "alaska" works too'),
+  plannedAt: Instant.optional().describe('Departure of the first leg, ISO 8601; default now'),
+});
+export type GenerateCandidatesInput = z.output<typeof GenerateCandidatesInput>;
+
+/** A complete request, as every result returns it: what `save_tour` takes back. */
+export const CompleteGeneratorRequest = z.object({
+  ...generatorFields,
+  seed: z.number().int().nonnegative(),
+  plannedAt: Instant,
+});
+
+/**
+ * The generator's request. The seed is drawn when absent (or made from a
+ * text); the planned time is now when absent. Both are returned with the
+ * result, so any result can be made again.
+ */
+export function toGeneratorRequest(
+  input: GenerateCandidatesInput | z.output<typeof CompleteGeneratorRequest>,
+  drawSeed: () => number = () => Math.floor(Math.random() * ApiLimit.seedRange),
+  now: () => Date = () => new Date(),
+): GeneratorRequest {
+  const { seed, plannedAt, ...rest } = input;
+  // Leave absent options out rather than set to undefined (exactOptionalPropertyTypes).
+  const given = Object.fromEntries(
+    Object.entries(rest).filter(([, value]) => value !== undefined),
+  ) as unknown as Omit<GeneratorRequest, 'seed' | 'plannedAt'>;
+  return {
+    ...given,
+    plannedAt: new Date(plannedAt ?? now()).toISOString(),
+    seed: seed === undefined ? drawSeed() : typeof seed === 'string' ? seedFromText(seed) : seed,
+  };
+}
+
+// --- get_alternates ----------------------------------------------------------
+
+export const GetAlternatesInput = z.object({
+  ident: Ident.describe('The airport to find alternates for (a leg destination)'),
+  aircraftClass: AircraftClass,
+  radiusNm: z
+    .number()
+    .positive()
+    .max(ApiLimit.maxLegNm)
+    .optional()
+    .describe('Diversion radius, NM; default from the aircraft class'),
+  count: z.number().int().min(1).max(ApiLimit.maxAlternates).optional(),
+  avoidHubs: z.boolean().optional(),
+  allowClosed: z.boolean().optional(),
+  allowMilitary: z.boolean().optional(),
+  countries: z.array(CountryCode).max(ApiLimit.maxListItems).optional(),
+  at: Instant.optional().describe('Date for the magnetic variation; default now'),
+});
+export type GetAlternatesInput = z.output<typeof GetAlternatesInput>;
+
+// --- save_tour ---------------------------------------------------------------
+
+export const SaveTourInput = z.object({
+  name: z.string().trim().min(1).max(ApiLimit.maxTourNameLength).describe('Name of the tour'),
+  request: CompleteGeneratorRequest.describe(
+    'The request exactly as generate_candidates returned it (with its seed and plannedAt)',
+  ),
+  rank: z
+    .number()
+    .int()
+    .min(1)
+    .max(GeneratorLimit.maxCandidates)
+    .describe('Which candidate to save: 1 is the first one returned'),
+});
+export type SaveTourInput = z.output<typeof SaveTourInput>;

@@ -23,7 +23,7 @@ import {
   PresetKeys,
   fromPreset,
   problemKey,
-  routeText,
+  routeStops,
   toRequestBody,
   warningText,
   withAircraftClass,
@@ -270,7 +270,13 @@ function Candidate({
   return (
     <li className={selected ? 'selected' : undefined}>
       <button type="button" className="link" onClick={onSelect}>
-        <code>{routeText(candidate)}</code>
+        {routeStops(candidate).map((stop, index) => (
+          <span key={index} className="route-stop">
+            {index > 0 && ' → '}
+            <code>{stop.ident}</code>
+            {stop.name !== undefined && <span className="route-name"> {stop.name}</span>}
+          </span>
+        ))}
       </button>
       <span className="muted">
         {' · '}

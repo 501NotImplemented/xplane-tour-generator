@@ -86,6 +86,7 @@ async function createServer() {
         return airportStatus;
       },
       generatorPool: () => generatorPool,
+      ourAirportsSnapshot: () => null,
     },
   });
   return {
@@ -351,7 +352,10 @@ describe('HTTP server', () => {
       'XB',
       'XC',
     ]);
-    expect((await generate(request)).json()).toEqual(result);
+    // The same seed and time give the same candidates (the provenance has its own time).
+    const again = (await generate(request)).json<GeneratorResult>();
+    expect(again.candidates).toEqual(result.candidates);
+    expect(again.request).toEqual(result.request);
     expect((await generate({ ...request, aircraftClass: 'balloon' })).statusCode).toBe(400);
     expect((await generate({ ...request, plannedAt: 'tomorrow' })).statusCode).toBe(400);
     await server.close();

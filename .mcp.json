@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xplane-tour-generator": {
+      "command": "node",
+      "args": ["--import", "tsx", "apps/cli/src/main.ts", "mcp"]
+    }
+  }
+}

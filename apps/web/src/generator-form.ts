@@ -117,9 +117,20 @@ export function toRequestBody(
   };
 }
 
-/** "EDFE → EDFM → EDGS → EDFE" */
-export function routeText(candidate: RouteCandidate): string {
-  return candidate.airports.map((airport) => airport.ident).join(' → ');
+export interface RouteStop {
+  readonly ident: string;
+  /** Absent for a loop's return to its base, whose name was already given. */
+  readonly name?: string;
+}
+
+/** The stops of a route with their names: each airport is named once. */
+export function routeStops(candidate: RouteCandidate): RouteStop[] {
+  const named = new Set<string>();
+  return candidate.airports.map(({ ident, name }) => {
+    if (named.has(ident)) return { ident };
+    named.add(ident);
+    return { ident, name };
+  });
 }
 
 export function warningText(warning: RouteWarning, t: TFunction): string {

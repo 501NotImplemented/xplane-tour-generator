@@ -1,0 +1,21 @@
+{
+  "name": "@xtour/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Headless command line of the tour generator; hosts the MCP server (xtg mcp).",
+  "bin": {
+    "xtg": "./src/main.ts"
+  },
+  "scripts": {
+    "mcp": "tsx src/main.ts mcp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@xtour/api": "*",
+    "@xtour/core": "*",
+    "@xtour/data": "*",
+    "@xtour/platform": "*",
+    "zod": "^4.6.7"
+  }
+}

@@ -228,6 +228,14 @@ button.link:hover {
   font-size: 0.95rem;
 }
 
+.candidates > li > button.link {
+  text-align: left;
+}
+
+.candidates .route-name {
+  color: #374151;
+}
+
 .candidates > li.selected > button code {
   font-weight: 600;
   color: #d9480f;

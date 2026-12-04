@@ -30,12 +30,27 @@ plugin on the X-Plane SDK connects the simulator to it.
 
 Executable switches: `--no-window`, `--no-tray`, `--log-to-console`.
 
+### MCP server (generator as a development tool)
+
+`node --import tsx apps/cli/src/main.ts mcp` runs the minimal MCP server on
+standard input and output, over the airport database the application keeps
+(start the application once to build it). Claude Code picks it up from
+`.mcp.json` in this folder (approve the server when asked). Tools:
+`search_airports`, `get_airport`, `generate_candidates`, `get_alternates`,
+`save_tour` (writes a new file to `%LOCALAPPDATA%\XTourGenerator\tours\`,
+never over an existing one).
+
+`npx tsx scripts/try-generator.ts <database file> [preset]` prints the test
+tours for a database file without saving anything.
+
 ## Layout
 
 ```text
 apps/server/     local server, tray, single instance, SEA entry point
 apps/web/        React UI served by the server; map base layers in public/basemap
-packages/core/   domain types and pure logic (airports, search filters, geo, i18n)
+apps/cli/        headless command line `xtg`; hosts the MCP server
+packages/api/    application API shared by server, CLI and MCP: Zod inputs, provenance
+packages/core/   domain types and pure logic (airports, search filters, geo, generator, i18n)
 packages/data/   apt.dat parser, OurAirports, SQLite database and search
 packages/platform/ OS specifics: platform, data folders, UI window
 packages/xplane/ X-Plane installation, scenery_packs.ini, plugin link
@@ -54,6 +69,7 @@ Tests live next to the code they test, in `__tests__` folders.
   (`logs\server.log`, `locales\<lang>\common.json`)
 - Airport database: `%LOCALAPPDATA%\XTourGenerator\airports.sqlite`; a
   downloaded OurAirports snapshot in `ourairports\`
+- Saved tours (M4 draft format): `%LOCALAPPDATA%\XTourGenerator\tours\`
 
 ## Engineering principles
 

@@ -106,6 +106,11 @@ export class AirportDatabaseService {
     return this.database.airport(ident);
   }
 
+  /** Date of the OurAirports snapshot the airports were matched with. */
+  ourAirportsSnapshot(): string | null {
+    return this.status.ourAirportsSnapshot;
+  }
+
   /**
    * Every land airport with its runways, for the route generator. Read once
    * (about 40,000 airports) and kept until the next refresh changes the data.

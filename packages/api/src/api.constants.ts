@@ -1,0 +1,40 @@
+/** Limits and fixed texts of the application API (M4). */
+
+export const ApiLimit = {
+  maxIdentLength: 12,
+  maxQueryLength: 100,
+  maxSearchResults: 50,
+  defaultSearchResults: 20,
+  maxListItems: 50,
+  /** Longer than any runway on Earth; a guard against nonsense, not a rule. */
+  maxRunwayMeters: 20_000,
+  maxLegNm: 5000,
+  maxTotalNm: 50_000,
+  maxExcluded: 200,
+  maxAlternates: 10,
+  maxTourNameLength: 100,
+  /** Seeds drawn by the server: 0 … 2³² − 1. */
+  seedRange: 0x1_0000_0000,
+} as const;
+
+/** Where data comes from, as tool results cite it (plan, section 23.1). */
+export const SourceName = {
+  aptDat: 'X-Plane apt.dat (the scenery pack X-Plane uses for each airport)',
+  ourAirports: 'OurAirports (public domain)',
+  generator: 'X-Plane Tour Generator route engine',
+  magneticModel: 'World Magnetic Model 2025 (NOAA/BGS)',
+} as const;
+
+/** How the engine reached its figures, for the provenance of candidates. */
+export const GeneratorMethod =
+  'Seeded random walk over the airport pool, P0 baseline score; great-circle ' +
+  'distances on a sphere; magnetic variation from WMM2025; VFR legs within civil ' +
+  'twilight (sun above −6°); leg times from a typical cruise speed per aircraft class.';
+
+/** Saved tours in the M4 draft format; M5 brings the canonical tour schema. */
+export const TourDraftFormat = {
+  name: 'xtour-draft',
+  version: 1,
+  folder: 'tours',
+  extension: '.json',
+} as const;

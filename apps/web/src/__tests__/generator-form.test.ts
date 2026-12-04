@@ -9,11 +9,14 @@ import {
   TestPresetId,
   TestPresets,
   WarningCode,
+  type GeneratorAirport,
+  type RouteCandidate,
 } from '@xtour/core';
 import {
   DefaultGeneratorForm,
   fromPreset,
   problemKey,
+  routeStops,
   toRequestBody,
   warningText,
   withAircraftClass,
@@ -119,5 +122,21 @@ describe('generator form', () => {
     for (const problem of Object.values(GeneratorProblem)) {
       expect(problemKey(problem)).toMatch(/^generator\.problem/);
     }
+  });
+
+  it('names each stop of a route once, not the return to the base of a loop', () => {
+    const airport = (ident: string, name: string) => ({ ident, name }) as GeneratorAirport;
+    const candidate = {
+      airports: [
+        airport('UKKK', 'Kyiv Zhuliany'),
+        airport('UKBI', 'Bila Tserkva'),
+        airport('UKKK', 'Kyiv Zhuliany'),
+      ],
+    } as unknown as RouteCandidate;
+    expect(routeStops(candidate)).toEqual([
+      { ident: 'UKKK', name: 'Kyiv Zhuliany' },
+      { ident: 'UKBI', name: 'Bila Tserkva' },
+      { ident: 'UKKK' },
+    ]);
   });
 });

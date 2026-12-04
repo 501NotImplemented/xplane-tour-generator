@@ -13,20 +13,19 @@ import {
   Application,
   ServerEvent,
   SourceLocale,
-  generateRoutes,
   type GeneratorResult,
   type HealthResponse,
   type I18nNamespace,
   type LocalesResponse,
   type XPlaneLinkStatus,
 } from '@xtour/core';
+import { GenerateCandidatesInput, TourApi } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
 import type { Logger } from '../logging';
 import type { LocaleStore } from '../i18n/locale-store';
 import { HttpStatus, MillisecondsPerSecond } from '../server.constants';
 import type { EventHub } from './event-hub';
 import { AirportSearchQuery, searchFilters } from './airport-search-query';
-import { GeneratorBody, toGeneratorRequest } from './generator-request';
 import type { RequestGuard } from './request-guard';
 
 export interface HttpServerServices {
@@ -50,6 +49,7 @@ export interface HttpServerServices {
     | 'refresh'
     | 'updateOurAirports'
     | 'generatorPool'
+    | 'ourAirportsSnapshot'
   >;
 }
 
@@ -65,6 +65,8 @@ const I18nResourcesParams = z.object({
 export type HttpServer = Awaited<ReturnType<typeof createHttpServer>>;
 
 export async function createHttpServer(services: HttpServerServices) {
+  // The application API shared with the CLI and the MCP server (M4).
+  const api = new TourApi({ airports: services.airports });
   const app = Fastify({
     loggerInstance: services.logger,
     logController: new LogController({ disableRequestLogging: true }),
@@ -162,9 +164,9 @@ export async function createHttpServer(services: HttpServerServices) {
   // Route candidates (M3). Computing changes nothing, but the body is too
   // rich for a query string, so it is a POST like the later save calls.
   app.post(ApiPath.generatorCandidates, async (request, reply): Promise<GeneratorResult> => {
-    const body = GeneratorBody.safeParse(request.body);
+    const body = GenerateCandidatesInput.safeParse(request.body);
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
-    return generateRoutes(toGeneratorRequest(body.data), services.airports.generatorPool());
+    return api.generateCandidates(body.data);
   });
 
   // Downloads a new OurAirports snapshot and refreshes; progress arrives as events.

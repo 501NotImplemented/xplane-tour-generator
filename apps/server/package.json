@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@fastify/static": "^11.0.0",
+    "@xtour/api": "*",
     "@xtour/core": "*",
     "@xtour/data": "*",
     "@xtour/platform": "*",
