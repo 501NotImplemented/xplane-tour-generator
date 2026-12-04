@@ -1,0 +1,13 @@
+{
+  "name": "@xtour/data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Data the application reads and keeps: the apt.dat parser and importer, the SQLite database and its migrations, airport search.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@xtour/core": "*"
+  }
+}
