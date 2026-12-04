@@ -42,6 +42,10 @@
     "refreshHint": "Use it after installing or removing custom scenery.",
     "search": "ICAO, IATA or name",
     "noResults": "No airports found.",
-    "closed": "closed"
+    "closed": "closed",
+    "progress": "Reading scenery packs: {{done}} of {{total}}…",
+    "installed": "scenery installed",
+    "lastRefresh": "{{sources}} airport files, {{imported}} read again, {{removed}} removed.",
+    "failedPacks": "Could not read: {{packs}}"
   }
 }

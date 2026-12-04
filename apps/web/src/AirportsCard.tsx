@@ -29,8 +29,15 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
     if (events === undefined) return undefined;
     const listener = (event: MessageEvent<string>) =>
       setStatus(JSON.parse(event.data) as AirportDatabaseStatus);
+    // The server greets every (re)connection, e.g. after the application
+    // restarted while this page stayed open: read the status again.
+    const reconnected = () => void api.airportDatabase().then(setStatus);
     events.addEventListener(ServerEvent.airportDatabase, listener);
-    return () => events.removeEventListener(ServerEvent.airportDatabase, listener);
+    events.addEventListener(ServerEvent.hello, reconnected);
+    return () => {
+      events.removeEventListener(ServerEvent.airportDatabase, listener);
+      events.removeEventListener(ServerEvent.hello, reconnected);
+    };
   }, [events]);
 
   // A new import changes the data: search again with the same words.
@@ -65,8 +72,26 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
       {status.state !== AirportDatabaseState.unavailable && (
         <p>
           {importing
-            ? t(CommonKey.airportsImporting)
+            ? status.progress
+              ? t(CommonKey.airportsProgress, status.progress)
+              : t(CommonKey.airportsImporting)
             : t(CommonKey.airportsCount, { count: status.airportCount })}
+        </p>
+      )}
+      {!importing && status.lastRefresh && (
+        <p className="muted">
+          {t(CommonKey.airportsLastRefresh, {
+            sources: status.lastRefresh.sources,
+            imported: status.lastRefresh.importedSources,
+            removed: status.lastRefresh.removedSources,
+          })}
+        </p>
+      )}
+      {status.lastRefresh && status.lastRefresh.failedSources.length > 0 && (
+        <p className="error">
+          {t(CommonKey.airportsFailedPacks, {
+            packs: status.lastRefresh.failedSources.join(', '),
+          })}
         </p>
       )}
       {status.state === AirportDatabaseState.failed && (
@@ -105,6 +130,9 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
               {airport.longestRunwayMeters !== null &&
                 ` · ${Math.round(airport.longestRunwayMeters / MetersPerFoot)} ft`}
             </span>
+            {airport.installedScenery && (
+              <span className="installed"> · {t(CommonKey.airportsInstalled)}</span>
+            )}
             {airport.closed && <span className="error"> · {t(CommonKey.airportsClosed)}</span>}
           </li>
         ))}

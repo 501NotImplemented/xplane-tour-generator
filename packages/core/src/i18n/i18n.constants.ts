@@ -52,6 +52,10 @@ export const CommonKey = {
   airportsSearch: 'airports.search',
   airportsNoResults: 'airports.noResults',
   airportsClosed: 'airports.closed',
+  airportsProgress: 'airports.progress',
+  airportsInstalled: 'airports.installed',
+  airportsLastRefresh: 'airports.lastRefresh',
+  airportsFailedPacks: 'airports.failedPacks',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 
