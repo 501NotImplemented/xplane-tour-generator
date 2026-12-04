@@ -1,0 +1,158 @@
+import { describe, expect, it } from 'vitest';
+import { greatCircleDistanceNm } from '../../geo/great-circle';
+import { FlightEndReason, FlightEventKind, RecorderState } from '../flight.constants';
+import { FlightRecorder } from '../flight-recorder';
+import type { FlightRecord } from '../flight-types';
+import {
+  Start,
+  T0,
+  circuit,
+  fly,
+  parked,
+  stream,
+  taxi,
+  type Phase,
+  type TimedSample,
+} from './flight-stream';
+
+let ids = 0;
+const recorder = () =>
+  new FlightRecorder({ newId: () => `flight-${++ids}`, application: 'test 0.0.0' });
+
+/** Feeds the samples; returns every finished flight. */
+function feed(target: FlightRecorder, samples: readonly TimedSample[]): FlightRecord[] {
+  return samples.flatMap(({ sample, atMs }) => target.feed(sample, atMs) ?? []);
+}
+
+const present = <T>(value: T | undefined): T => {
+  if (value === undefined) throw new Error('missing');
+  return value;
+};
+
+describe('FlightRecorder', () => {
+  it('records a flight from taxi to full stop', () => {
+    const target = recorder();
+    const { samples, end } = stream(circuit(600));
+    const flights = feed(target, samples);
+    expect(flights).toHaveLength(1);
+    const flight = present(flights[0]);
+    expect(flight).toMatchObject({
+      endReason: FlightEndReason.fullStop,
+      startedAirborne: false,
+      takeoffs: 1,
+      touchdowns: 1,
+      maxAltitudeFeet: 2953,
+    });
+    expect(flight.airborneSeconds).toBeGreaterThanOrEqual(598);
+    expect(flight.airborneSeconds).toBeLessThanOrEqual(604);
+    expect(greatCircleDistanceNm(flight.departure, Start)).toBeLessThan(0.05);
+    expect(greatCircleDistanceNm(present(flight.arrival ?? undefined), end)).toBeLessThan(0.01);
+    // 600 s at 100 kt plus taxi and rolls, about 17.5 NM.
+    expect(flight.distanceNm).toBeCloseTo(17.5, 0);
+    expect(flight.events.map((event) => event.kind)).toEqual([
+      FlightEventKind.takeoff,
+      FlightEventKind.touchdown,
+    ]);
+    // One point a second, and the tuples' fields in order.
+    expect(flight.track.length).toBeGreaterThan(690);
+    expect(flight.track.length).toBeLessThan(720);
+    const [, latitude, longitude] = present(flight.track[0]);
+    expect(greatCircleDistanceNm({ latitude, longitude }, Start)).toBeLessThan(0.05);
+    expect(target.state).toBe(RecorderState.idle);
+  });
+
+  it('keeps recording through a touch-and-go', () => {
+    const target = recorder();
+    const goAround: Phase[] = [
+      parked(5),
+      taxi(30),
+      taxi(15, 60),
+      fly(120),
+      taxi(5, 60),
+      fly(120),
+      taxi(20, 40),
+      parked(10),
+    ];
+    const flights = feed(target, stream(goAround).samples);
+    expect(flights).toHaveLength(1);
+    expect(flights[0]).toMatchObject({ takeoffs: 2, touchdowns: 2 });
+  });
+
+  it('drops a taxi that never takes off', () => {
+    const target = recorder();
+    const { samples, endMs } = stream([parked(5), taxi(60), parked(601)]);
+    expect(feed(target, samples)).toEqual([]);
+    expect(target.state).toBe(RecorderState.idle);
+
+    const again = recorder();
+    feed(again, stream([taxi(30)]).samples);
+    expect(again.state).toBe(RecorderState.taxiOut);
+    expect(again.end(FlightEndReason.disconnected, endMs)).toBeUndefined();
+  });
+
+  it('notes a teleport, also one made while paused', () => {
+    const target = recorder();
+    const before = stream([parked(5), taxi(30), taxi(15, 60), fly(60)]);
+    const after = stream([fly(60)], { latitude: Start.latitude + 1, longitude: 8.6 }, before.endMs);
+    const paused = stream(
+      [{ seconds: 20, knots: 0, onGround: false, paused: true }],
+      after.end,
+      after.endMs,
+    );
+    const moved = stream(
+      [fly(60), taxi(20, 40), parked(10)],
+      { latitude: after.end.latitude + 0.5, longitude: 8.6 },
+      paused.endMs,
+    );
+    const [flight] = feed(target, [
+      ...before.samples,
+      ...after.samples,
+      ...paused.samples,
+      ...moved.samples,
+    ]);
+    const teleports = present(flight).events.filter((e) => e.kind === FlightEventKind.teleport);
+    expect(teleports.map((event) => Math.round(event.distanceNm ?? 0))).toEqual([58, 30]);
+    // The jumps are not flown distance.
+    expect(present(flight).distanceNm).toBeLessThan(15);
+    expect(present(flight).events.find((e) => e.kind === FlightEventKind.pause)).toMatchObject({
+      seconds: 20,
+    });
+  });
+
+  it('notes time acceleration and replay; replayed samples are not recorded', () => {
+    const target = recorder();
+    const { samples } = stream([
+      parked(5),
+      taxi(30),
+      taxi(15, 60),
+      fly(60),
+      { ...fly(30), rate: 4 },
+      { ...fly(10), replay: true },
+      fly(60),
+      taxi(20, 40),
+      parked(10),
+    ]);
+    const [flight] = feed(target, samples);
+    const kinds = present(flight).events.map((event) => event.kind);
+    expect(kinds).toContain(FlightEventKind.timeAcceleration);
+    expect(kinds).toContain(FlightEventKind.replay);
+    expect(kinds).not.toContain(FlightEventKind.teleport);
+    expect(
+      present(flight).events.find((e) => e.kind === FlightEventKind.timeAcceleration),
+    ).toMatchObject({ rate: 4, seconds: 30 });
+  });
+
+  it('starts a flight seen first in the air, and ends it in a crash', () => {
+    const target = recorder();
+    const { samples, endMs } = stream([fly(30)]);
+    feed(target, samples);
+    expect(target.current()).toMatchObject({ departure: null });
+    const flight = target.end(FlightEndReason.crashed, endMs);
+    expect(flight).toMatchObject({
+      startedAirborne: true,
+      endReason: FlightEndReason.crashed,
+      arrival: null,
+    });
+    expect(Date.parse(present(flight).startedAt)).toBe(T0 + 200);
+  });
+});

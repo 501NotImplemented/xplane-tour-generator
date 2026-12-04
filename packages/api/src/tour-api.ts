@@ -298,7 +298,13 @@ export class TourApi {
       createdAt: at,
       updatedAt: at,
       favorite: false,
-      progress: { status: 'planned', completedLegs: [], startedAt: null, completedAt: null },
+      progress: {
+        status: 'planned',
+        completedLegs: [],
+        legs: [],
+        startedAt: null,
+        completedAt: null,
+      },
     };
     await this.library().create(tour);
     return { tour };

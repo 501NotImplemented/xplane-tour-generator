@@ -13,12 +13,14 @@ import {
   ServerEvent,
   type HealthResponse,
   type LocalesResponse,
+  type RecorderStatus,
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import { api } from './api-client';
 import { noteServerStart, useSessionExpired } from './session';
 import { i18next } from './i18n';
 import { AirportsCard } from './AirportsCard';
+import { FlightsCard } from './FlightsCard';
 import { GeneratorCard } from './GeneratorCard';
 import { SimulatorCard } from './SimulatorCard';
 import { ToursCard } from './ToursCard';
@@ -38,6 +40,8 @@ export function App() {
   const [openTour, setOpenTour] = useState<string>();
   const [toursRevision, setToursRevision] = useState(0);
   const [simulatorConnected, setSimulatorConnected] = useState(false);
+  const [recorder, setRecorder] = useState<RecorderStatus>();
+  const lastFlightId = recorder?.lastFlight?.id;
   const onSimulatorStatus = useCallback(
     (status: XPlaneLinkStatus) => setSimulatorConnected(status.connected),
     [],
@@ -62,6 +66,10 @@ export function App() {
       const { uiLanguage } = JSON.parse(event.data) as { uiLanguage: string };
       void i18next.changeLanguage(uiLanguage);
     });
+    void api.recorder().then(setRecorder);
+    events.addEventListener(ServerEvent.recorder, (event) => {
+      setRecorder(JSON.parse(event.data) as RecorderStatus);
+    });
     events.addEventListener(ServerEvent.localesReloaded, () => {
       void i18next.reloadResources().then(() => i18next.changeLanguage(i18next.language));
       void refresh();
@@ -71,6 +79,11 @@ export function App() {
       events.close();
     };
   }, [refresh]);
+
+  // A finished flight may have changed a tour's progress: read the tours again.
+  useEffect(() => {
+    if (lastFlightId !== undefined) setToursRevision((revision) => revision + 1);
+  }, [lastFlightId]);
 
   const changeLanguage = async (language: string): Promise<void> => {
     await api.setUiLanguage(language);
@@ -105,7 +118,12 @@ export function App() {
         )}
       </section>
 
-      <SimulatorCard events={events} onStatus={onSimulatorStatus} />
+      <SimulatorCard
+        events={events}
+        onStatus={onSimulatorStatus}
+        recorder={recorder}
+        onRecorder={setRecorder}
+      />
 
       <GeneratorCard
         selected={route}
@@ -122,7 +140,11 @@ export function App() {
         onShow={setRoute}
         revision={toursRevision}
         simulatorConnected={simulatorConnected}
+        activeTourId={recorder?.activeTourId ?? null}
+        onRecorder={setRecorder}
       />
+
+      <FlightsCard lastFlightId={lastFlightId} />
 
       <AirportsCard events={events} route={route} />
 

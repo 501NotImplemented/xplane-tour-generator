@@ -10,3 +10,4 @@ export * from './tour-schema';
 export * from './tour-library';
 export * from './tour-package';
 export * from './tour-api';
+export * from './flight-library';

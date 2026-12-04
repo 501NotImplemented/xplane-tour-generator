@@ -12,23 +12,25 @@
  * The process keeps running after the window closes, so recording continues;
  * only "Quit" in the tray (or a termination signal) stops it.
  */
-import { randomBytes } from 'node:crypto';
+import { randomBytes, randomUUID } from 'node:crypto';
 import { mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import os from 'node:os';
 import {
   Application,
   CommonKey,
+  FlightFormat,
   FmsFormat,
   I18nNamespace,
   ServerEvent,
   TourFormat,
 } from '@xtour/core';
-import { TourLibrary } from '@xtour/api';
+import { FlightLibrary, TourLibrary } from '@xtour/api';
 import { PlatformKind, detectPlatform, resolveAppDirectories } from '@xtour/platform';
 import path from 'node:path';
 import { AirportDatabaseService } from './airports/airport-database-service';
 import { resolveAssetPaths } from './assets';
+import { FlightService } from './flight/flight-service';
 import { EventHub } from './http/event-hub';
 import { createHttpServer, type HttpServer } from './http/http-server';
 import { RequestGuard } from './http/request-guard';
@@ -141,16 +143,26 @@ async function main(): Promise<void> {
     {
       onConnectionChanged: () => {
         xplane.connectionChanged();
+        if (pluginLink.connectedPlugin === undefined) {
+          flightService.connectionLost();
+          flightService.aircraft(null);
+        }
         broadcastXPlane();
       },
       onTelemetry: (sample) => {
         xplane.recordTelemetry(sample);
+        flightService.telemetry(sample);
         broadcastXPlane();
       },
-      onSimEvent: (event) => logger.info({ event }, 'simulator event'),
+      onSimEvent: (event) => {
+        logger.info({ event }, 'simulator event');
+        flightService.simEvent(event.event, event.index);
+      },
       onAircraft: (aircraft) => {
         logger.info({ icao: aircraft.icao, path: aircraft.relativePath }, 'aircraft');
         xplane.recordAircraft(aircraft);
+        const { icao, tailNumber, relativePath, maxWeightKg } = aircraft;
+        flightService.aircraft({ icao, tailNumber, relativePath, maxWeightKg });
         broadcastXPlane();
       },
       onRefused: (reason) => {
@@ -179,6 +191,20 @@ async function main(): Promise<void> {
     now: () => new Date(),
   });
   await xplaneService.refreshPluginState();
+  const flightService: FlightService = new FlightService({
+    flights: new FlightLibrary(path.join(directories.data, FlightFormat.folder)),
+    tours,
+    airports: () => airports.generatorPool(),
+    newId: randomUUID,
+    application: `${Application.displayName} ${Application.version}`,
+    now: () => new Date(),
+    logger,
+    onChanged: (status) => {
+      tray.setRecording(status.enabled);
+      events.broadcast(ServerEvent.recorder, status);
+    },
+  });
+  await flightService.load();
   const airports = new AirportDatabaseService({
     databaseFile: path.join(directories.data, FileName.airportDatabase),
     xplaneRoot: installationPath,
@@ -213,6 +239,7 @@ async function main(): Promise<void> {
     openWindow: () => windows.openOrFocus(),
     xplaneStatus: () => xplane.status(),
     xplane: xplaneService,
+    flights: flightService,
     airports,
     tours,
     fmsFolder: () =>
@@ -238,6 +265,8 @@ async function main(): Promise<void> {
     stopping = true;
     logger.info({ reason }, 'stopping');
     tray.stop();
+    flightService.connectionLost();
+    await flightService.settled();
     await pluginLink.close();
     await server.close();
     airports.close();
@@ -250,7 +279,7 @@ async function main(): Promise<void> {
 
   tray = createTray(platform, args, assets.trayHelper, logger, {
     onOpen: () => windows.openOrFocus(),
-    onRecordingToggled: (enabled) => logger.info({ enabled }, 'recording toggled from the tray'),
+    onRecordingToggled: (enabled) => flightService.setEnabled(enabled),
     onQuit: () => void stop('quit from the tray'),
   });
   tray.setLabels(trayLabels(locales, settings.ui.language));

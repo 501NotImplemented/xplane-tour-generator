@@ -12,7 +12,9 @@ import { z } from 'zod';
 import {
   AircraftClassId,
   DiversionCredit,
+  Evidence,
   FlightRules,
+  LegOutcome,
   LegOrder,
   StopOrigin,
   StopRole,
@@ -168,6 +170,18 @@ const Warning = z.object({
   limitNm: Distance.exactOptional(),
 });
 
+/** A leg's result (M7); tours saved before M7 have none. */
+const LegResult = z.object({
+  index: Count,
+  from: Ident,
+  to: Ident,
+  outcome: z.enum(enumValues(LegOutcome)),
+  evidence: z.enum(enumValues(Evidence)),
+  diversionTo: Ident.nullable(),
+  flightId: z.uuid().nullable(),
+  at: Instant,
+});
+
 const Score = z.object({
   legFit: Percent,
   variety: Percent,
@@ -246,6 +260,7 @@ export const TourSchema = z
     progress: z.object({
       status: z.enum(enumValues(TourStatus)),
       completedLegs: z.array(Count).max(TourLimit.maxStops),
+      legs: z.array(LegResult).max(TourLimit.maxStops).default([]),
       startedAt: Instant.nullable(),
       completedAt: Instant.nullable(),
     }),

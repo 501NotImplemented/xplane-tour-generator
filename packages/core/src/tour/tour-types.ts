@@ -14,6 +14,7 @@ import type {
   RouteWarning,
   ScoreBreakdown,
 } from '../generator/generator-types';
+import type { LegProgress } from '../flight/flight-types';
 import type {
   DiversionCredit,
   FlightRules,
@@ -111,8 +112,10 @@ export interface TourProvenance {
 
 export interface TourProgress {
   readonly status: TourStatus;
-  /** Leg indexes flown and validated (from M7). */
+  /** Leg indexes completed (a diversion included); derived from `legs`. */
   readonly completedLegs: readonly number[];
+  /** Each flown leg's best result (M7). */
+  readonly legs: readonly LegProgress[];
   readonly startedAt: string | null;
   readonly completedAt: string | null;
 }

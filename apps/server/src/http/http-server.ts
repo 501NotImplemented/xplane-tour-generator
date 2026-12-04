@@ -29,6 +29,8 @@ import { AirportSearchQuery, searchFilters } from './airport-search-query';
 import type { RequestGuard } from './request-guard';
 import { registerTourRoutes } from './tour-routes';
 import { registerXPlaneRoutes } from './xplane-routes';
+import { registerFlightRoutes } from './flight-routes';
+import type { FlightService } from '../flight/flight-service';
 import type { XPlaneService } from '../xplane/xplane-service';
 
 export interface HttpServerServices {
@@ -44,6 +46,8 @@ export interface HttpServerServices {
   readonly xplaneStatus: () => XPlaneLinkStatus;
   /** Plugin install and simulator commands (M6); absent: those endpoints are not offered. */
   readonly xplane?: XPlaneService;
+  /** Recorder, flights, active tour, self-reports (M7); absent: not offered. */
+  readonly flights?: FlightService;
   readonly airports: Pick<
     AirportDatabaseService,
     | 'search'
@@ -184,6 +188,7 @@ export async function createHttpServer(services: HttpServerServices) {
 
   registerTourRoutes(app, api);
   if (services.xplane !== undefined) registerXPlaneRoutes(app, services.xplane);
+  if (services.flights !== undefined) registerFlightRoutes(app, services.flights);
 
   // Downloads a new OurAirports snapshot and refreshes; progress arrives as events.
   app.post(ApiPath.ourAirportsUpdate, async (_request, reply) => {

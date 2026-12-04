@@ -83,6 +83,12 @@ export function sampleTour(id = '00000000-0000-4000-8000-000000000042'): Tour {
     score: null,
     warnings: [{ code: 'no-alternate', leg: 0, radiusNm: 50 }],
     provenance: { application: 'test', sources: [], method: null, at: '2026-12-04T10:00:00.000Z' },
-    progress: { status: 'planned', completedLegs: [], startedAt: null, completedAt: null },
+    progress: {
+      status: 'planned',
+      completedLegs: [],
+      legs: [],
+      startedAt: null,
+      completedAt: null,
+    },
   };
 }

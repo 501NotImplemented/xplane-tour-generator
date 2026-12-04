@@ -32,11 +32,26 @@ export const ApiPath = {
   tourCopy: '/api/tours/:id/copy',
   tourFms: '/api/tours/:id/fms',
   tourPackage: '/api/tours/:id/package',
+  tourLegSelfReport: '/api/tours/:id/legs/:leg/self-report',
+  recorder: '/api/recorder',
+  recorderActiveTour: '/api/recorder/active-tour',
+  flights: '/api/flights',
+  flight: '/api/flights/:id',
 } as const;
 
 /** Path of one tour, or of an operation on it (`ApiPath.tourEdits`, …). */
 export function tourPath(id: string, path: string = ApiPath.tour): string {
   return path.replace(':id', encodeURIComponent(id));
+}
+
+/** Path of the self-report of one leg (0-based) of a tour. */
+export function selfReportPath(id: string, leg: number): string {
+  return tourPath(id, ApiPath.tourLegSelfReport).replace(':leg', String(leg));
+}
+
+/** Path of one recorded flight. */
+export function flightPath(id: string): string {
+  return ApiPath.flight.replace(':id', encodeURIComponent(id));
 }
 
 /** Path of one airport's details. */
@@ -66,6 +81,8 @@ export const ServerEvent = {
   uiLanguageChanged: 'ui-language-changed',
   xplaneStatus: 'xplane-status',
   airportDatabase: 'airport-database',
+  /** The recorder's status (RecorderStatus): state changes and finished flights. */
+  recorder: 'recorder',
 } as const;
 export type ServerEvent = (typeof ServerEvent)[keyof typeof ServerEvent];
 

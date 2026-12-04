@@ -8,6 +8,7 @@
  * point-to-point route, and every stop of a loop but its return, which
  * always follows the departure.
  */
+import { keepProgress } from '../flight/leg-validation';
 import { AircraftClasses } from '../generator/generator.constants';
 import type {
   GeneratorAirport,
@@ -260,7 +261,13 @@ export function tourFromCandidate(
     event: null,
     ...routeFigures(candidate),
     provenance: options.provenance,
-    progress: { status: TourStatus.planned, completedLegs: [], startedAt: null, completedAt: null },
+    progress: {
+      status: TourStatus.planned,
+      completedLegs: [],
+      legs: [],
+      startedAt: null,
+      completedAt: null,
+    },
   };
 }
 
@@ -285,6 +292,7 @@ export function rerouteTour(
   const loop = isLoopType(tour.type);
   const before = new Map(tour.stops.map((stop) => [stop.ident, stop.origin]));
   const added = new Set(changes.added ?? []);
+  const legs = toLegs(candidate, tour.legs);
   const sameRoute =
     route.length === tour.stops.length &&
     route.every((airport, index) => airport.ident === tour.stops[index]?.ident);
@@ -301,9 +309,10 @@ export function rerouteTour(
     stops: toStops(route, loop, (ident) =>
       added.has(ident) ? StopOrigin.user : (before.get(ident) ?? StopOrigin.user),
     ),
-    legs: toLegs(candidate, tour.legs),
+    legs,
     ...routeFigures(candidate),
     provenance: changes.provenance,
+    progress: keepProgress(tour.progress, legs, changes.now),
   };
 }
 

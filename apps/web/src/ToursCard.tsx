@@ -9,15 +9,20 @@ import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   CommonKey,
+  LegOutcome,
   TourEditKind,
   TourLimit,
   editableIdents,
   isLoopType,
+  legResults,
+  type LegProgress,
+  type RecorderStatus,
   type Tour,
   type TourEdit,
   type TourSummary,
 } from '@xtour/core';
 import { api, type ImportWarning, type TourListing } from './api-client';
+import { legResultText } from './flight-view';
 import { routeStops, warningText } from './generator-form';
 import type { DrawnRoute } from './map/route-layers';
 import { alternatesText, legDescription, tourDescription } from './route-description';
@@ -53,6 +58,8 @@ export function ToursCard({
   onShow,
   revision,
   simulatorConnected = false,
+  activeTourId = null,
+  onRecorder,
 }: {
   /** The tour to open (a saved candidate, for example). */
   openId: string | undefined;
@@ -63,6 +70,9 @@ export function ToursCard({
   revision: number;
   /** X-Plane is connected: the simulator actions are offered. */
   simulatorConnected?: boolean;
+  /** The tour being flown (M7). */
+  activeTourId?: string | null;
+  onRecorder?: (status: RecorderStatus) => void;
 }) {
   const { t } = useTranslation();
   const [query, setQuery] = useState('');
@@ -98,7 +108,8 @@ export function ToursCard({
       },
       (failure: unknown) => setMessage({ text: errorText(failure), error: true }),
     );
-  }, [openId, onShow]);
+    // `revision` also changes when a flight updated a tour's progress.
+  }, [openId, onShow, revision]);
 
   const changed = useCallback(
     (next: Tour) => {
@@ -207,6 +218,8 @@ export function ToursCard({
           onOpen={onOpen}
           onClose={close}
           simulatorConnected={simulatorConnected}
+          flying={activeTourId === tour.id}
+          onRecorder={onRecorder}
           onRemoved={() => {
             close();
             setChanges((count) => count + 1);
@@ -257,6 +270,8 @@ function TourEditor({
   onClose,
   onRemoved,
   simulatorConnected,
+  flying,
+  onRecorder,
 }: {
   tour: Tour;
   onChanged: (tour: Tour) => void;
@@ -265,8 +280,11 @@ function TourEditor({
   onClose: () => void;
   onRemoved: () => void;
   simulatorConnected: boolean;
+  flying: boolean;
+  onRecorder: ((status: RecorderStatus) => void) | undefined;
 }) {
   const { t, i18n } = useTranslation();
+  const results = new Map(legResults(tour).map((entry) => [entry.index, entry]));
   const [busy, setBusy] = useState(false);
   const [name, setName] = useState(tour.name);
   const [description, setDescription] = useState(tour.description);
@@ -328,6 +346,22 @@ function TourEditor({
           ))}
         </ul>
       )}
+
+      <p className={flying ? 'flying' : undefined}>
+        {flying && `${t(CommonKey.toursFlying)} `}
+        <button
+          type="button"
+          disabled={busy}
+          onClick={() =>
+            void run(async () => {
+              onRecorder?.(await api.setActiveTour(flying ? null : tour.id));
+              if (!flying) onChanged(await api.tour(tour.id));
+            })
+          }
+        >
+          {flying ? t(CommonKey.toursStopFlying) : t(CommonKey.toursFly)}
+        </button>
+      </p>
 
       <div className="tour-actions">
         <button
@@ -494,6 +528,31 @@ function TourEditor({
               {' · '}
               {alternatesText(leg, t)}
             </span>
+            {results.has(index) && (
+              <strong className={`leg-result ${results.get(index)?.outcome ?? ''}`}>
+                {' '}
+                {legResultText(results.get(index) as LegProgress, t)}
+              </strong>
+            )}
+            {(results.get(index)?.outcome ?? LegOutcome.failed) === LegOutcome.failed && (
+              <>
+                {' '}
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() => {
+                    const question = t(CommonKey.toursMarkFlownConfirm, {
+                      from: leg.from,
+                      to: leg.to,
+                    });
+                    if (!window.confirm(question)) return;
+                    void run(async () => onChanged(await api.selfReportLeg(tour.id, index)));
+                  }}
+                >
+                  {t(CommonKey.toursMarkFlown)}
+                </button>
+              </>
+            )}
             {simulatorConnected && (
               <>
                 {' '}

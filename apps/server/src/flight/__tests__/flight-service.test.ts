@@ -1,0 +1,210 @@
+// The flight service end to end: telemetry in, a stored flight and tour
+// progress out, with a real flight library in a temporary folder.
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { mkdtemp, rm } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import pino from 'pino';
+import {
+  KnotsPerMeterPerSecond,
+  LegOrder,
+  LegOutcome,
+  RecorderState,
+  TourStatus,
+  type FlightSample,
+  type RecorderStatus,
+  type Tour,
+} from '@xtour/core';
+import { FlightLibrary } from '@xtour/api';
+import { SimEventKind } from '@xtour/xplane';
+import { FlightService, FlightServiceErrorCode, nearestAirport } from '../flight-service';
+
+const A = { ident: 'AAAA', name: 'Alpha', latitude: 50, longitude: 8.6 };
+const B = { ident: 'BBBB', name: 'Bravo', latitude: 50.2, longitude: 8.6 };
+const C = { ident: 'CCCC', name: 'Charlie', latitude: 50.4, longitude: 8.6 };
+const TourId = '0b7c1c1e-7c1a-4d2e-9c55-1f8e2a3b4c5d';
+const SampleMs = 200;
+const MetersPerDegree = 111_120;
+
+const baseTour = {
+  id: TourId,
+  name: 'Test tour',
+  stops: [A, B, C],
+  legs: [
+    { from: 'AAAA', to: 'BBBB', alternates: [] },
+    { from: 'BBBB', to: 'CCCC', alternates: [] },
+  ],
+  rules: {
+    legOrder: LegOrder.inOrder,
+    diversion: { allowed: true, credit: 'completed' },
+    teleportDetection: true,
+  },
+  progress: {
+    status: TourStatus.planned,
+    completedLegs: [],
+    legs: [],
+    startedAt: null,
+    completedAt: null,
+  },
+} as unknown as Tour;
+
+let directory: string;
+let clock: number;
+let tours: Map<string, Tour>;
+let statuses: RecorderStatus[];
+
+beforeEach(async () => {
+  directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-flight-service-'));
+  clock = Date.parse('2027-06-15T07:00:00Z');
+  tours = new Map([[TourId, baseTour]]);
+  statuses = [];
+});
+afterEach(async () => {
+  await rm(directory, { recursive: true, force: true });
+});
+
+let ids = 0;
+function service(airports: readonly (typeof A)[] = [A, B, C]) {
+  return new FlightService({
+    flights: new FlightLibrary(directory),
+    tours: {
+      get: async (id) => tours.get(id),
+      update: async (tour) => {
+        tours.set(tour.id, tour);
+      },
+    },
+    airports: () => airports,
+    newId: () => `11111111-1111-4111-8111-${String(++ids).padStart(12, '0')}`,
+    application: 'test',
+    now: () => new Date(clock),
+    logger: pino({ level: 'silent' }),
+    onChanged: (status) => statuses.push(status),
+  });
+}
+
+/** Flies north from `from`: taxi, roll, `nm` in the air, landing roll, stop. */
+function flyNorth(
+  target: FlightService,
+  from: { latitude: number; longitude: number },
+  nm: number,
+) {
+  let latitude = from.latitude;
+  const phases: [seconds: number, knots: number, onGround: boolean][] = [
+    [20, 10, true],
+    [10, 60, true],
+    [(nm * 3600) / 120, 120, false],
+    [10, 30, true],
+    [10, 0, true],
+  ];
+  for (const [seconds, knots, onGround] of phases) {
+    for (let step = 0; step < (seconds * 1000) / SampleMs; step += 1) {
+      clock += SampleMs;
+      latitude += (knots * 1852 * (SampleMs / 1000)) / 3600 / MetersPerDegree;
+      const sample: FlightSample = {
+        latitude,
+        longitude: from.longitude,
+        elevationMeters: onGround ? 100 : 600,
+        groundSpeedMetersPerSecond: knots / KnotsPerMeterPerSecond,
+        trueHeadingDegrees: 0,
+        indicatedAirspeedKnots: onGround ? 0 : knots,
+        onGroundAny: onGround ? 1 : 0,
+        paused: 0,
+        simSpeed: 1,
+        simSpeedActual: 1,
+        groundSpeedMultiplier: 1,
+        inReplay: 0,
+      };
+      target.telemetry(sample);
+    }
+  }
+}
+
+describe('FlightService', () => {
+  it('names the nearest airport within the match radius only', () => {
+    expect(nearestAirport({ latitude: 50.01, longitude: 8.6 }, [A, B])?.ident).toBe('AAAA');
+    expect(nearestAirport({ latitude: 50.1, longitude: 8.6 }, [A, B])).toBeUndefined();
+  });
+
+  it('validates a flown leg of the active tour and records the progress', async () => {
+    const target = service();
+    await target.load();
+    await target.setActiveTour(TourId);
+    expect(tours.get(TourId)?.progress.status).toBe(TourStatus.inProgress);
+
+    // Leg 1 ends about 0.6 NM north of BBBB: well inside the radius.
+    flyNorth(target, { latitude: A.latitude - 0.005, longitude: A.longitude }, 11);
+    await target.settled();
+
+    const progress = tours.get(TourId)?.progress;
+    expect(progress?.completedLegs).toEqual([0]);
+    expect(progress?.legs[0]).toMatchObject({
+      outcome: LegOutcome.completed,
+      evidence: 'verified',
+    });
+    const [summary] = await target.listFlights();
+    expect(summary).toMatchObject({
+      departure: 'AAAA',
+      arrival: 'BBBB',
+      validation: { legIndex: 0, outcome: LegOutcome.completed },
+    });
+    const stored = await target.flight(summary?.id ?? '');
+    expect(stored.track.length).toBeGreaterThan(300);
+    expect(target.status()).toMatchObject({
+      state: RecorderState.idle,
+      activeTourId: TourId,
+      lastFlight: { id: summary?.id },
+    });
+    // About 330 s in the air: a progress update every 5 s, not one per sample.
+    const airborne = statuses.filter((status) => status.state === RecorderState.airborne);
+    expect(airborne.length).toBeGreaterThan(50);
+    expect(airborne.length).toBeLessThan(80);
+  });
+
+  it('names the places from the tour stops when the database lacks them', async () => {
+    const target = service([]);
+    await target.load();
+    await target.setActiveTour(TourId);
+    flyNorth(target, { latitude: A.latitude - 0.005, longitude: A.longitude }, 11);
+    await target.settled();
+    expect((await target.listFlights())[0]).toMatchObject({ departure: 'AAAA', arrival: 'BBBB' });
+  });
+
+  it('logs flights that match no leg, and ends a flight on a crash', async () => {
+    const target = service();
+    await target.load();
+    flyNorth(target, { latitude: 49, longitude: 8.6 }, 5);
+    await target.settled();
+    expect((await target.listFlights())[0]).toMatchObject({ departure: null, validation: null });
+
+    const crash = service();
+    await crash.load();
+    flyNorth(crash, { latitude: 49, longitude: 8.6 }, 0);
+    // Taxi and roll only, then a crash on the ground: kept as a crash.
+    crash.simEvent(SimEventKind.planeCrashed, undefined);
+    await crash.settled();
+    expect((await crash.listFlights()).length).toBeGreaterThanOrEqual(1);
+  });
+
+  it('ignores telemetry while recording is off', async () => {
+    const target = service();
+    await target.load();
+    target.setEnabled(false);
+    flyNorth(target, { latitude: 49, longitude: 8.6 }, 5);
+    await target.settled();
+    expect(await target.listFlights()).toEqual([]);
+    expect(target.status().enabled).toBe(false);
+  });
+
+  it('records a self-reported leg and refuses unknown tours and legs', async () => {
+    const target = service();
+    await target.load();
+    const tour = await target.selfReport(TourId, 1);
+    expect(tour.progress.legs[0]).toMatchObject({ index: 1, evidence: 'self-reported' });
+    await expect(target.selfReport(TourId, 5)).rejects.toMatchObject({
+      code: FlightServiceErrorCode.noSuchLeg,
+    });
+    await expect(
+      target.setActiveTour('22222222-2222-4222-8222-222222222222'),
+    ).rejects.toMatchObject({ code: FlightServiceErrorCode.noSuchTour });
+  });
+});

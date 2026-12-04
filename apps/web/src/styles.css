@@ -344,3 +344,27 @@ a.button {
   width: 100%;
   font: inherit;
 }
+
+/* Flying (M7) */
+.flying {
+  font-weight: 600;
+}
+.leg-result.completed {
+  color: #1d7a3a;
+}
+.leg-result.diversion {
+  color: #9a6400;
+}
+.leg-result.failed {
+  color: #b3261e;
+}
+.flight-list {
+  list-style: none;
+  padding: 0;
+}
+.flight-list > li {
+  margin-bottom: 0.5rem;
+}
+.flights .rules {
+  margin: 0.25rem 0 0.5rem;
+}

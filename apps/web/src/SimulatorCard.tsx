@@ -11,9 +11,11 @@ import {
   ServerEvent,
   metersPerSecondToKnots,
   metersToFeet,
+  type RecorderStatus,
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import { api } from './api-client';
+import { currentFlightText, recorderText } from './flight-view';
 import { aircraftLabel, formatXPlaneVersion } from './simulator-view';
 
 const CoordinateDecimals = 4;
@@ -26,10 +28,15 @@ interface Message {
 export function SimulatorCard({
   events,
   onStatus,
+  recorder,
+  onRecorder,
 }: {
   events: EventSource | undefined;
   /** Tells the rest of the page whether X-Plane is connected. */
   onStatus?: (status: XPlaneLinkStatus) => void;
+  /** The flight recorder (M7). */
+  recorder?: RecorderStatus | undefined;
+  onRecorder?: (status: RecorderStatus) => void;
 }) {
   const { t } = useTranslation();
   const [status, setStatus] = useState<XPlaneLinkStatus>();
@@ -131,6 +138,33 @@ export function SimulatorCard({
             ),
           })}
         </p>
+      )}
+      {recorder !== undefined && (
+        <p>
+          {recorderText(recorder, t)}{' '}
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => {
+              setBusy(true);
+              api
+                .setRecording(!recorder.enabled)
+                .then((next) => onRecorder?.(next))
+                .catch((failure: unknown) =>
+                  setMessage({
+                    text: failure instanceof Error ? failure.message : String(failure),
+                    error: true,
+                  }),
+                )
+                .finally(() => setBusy(false));
+            }}
+          >
+            {recorder.enabled ? t(CommonKey.recorderSwitchOff) : t(CommonKey.recorderSwitchOn)}
+          </button>
+        </p>
+      )}
+      {recorder !== undefined && currentFlightText(recorder, t) !== undefined && (
+        <p className="muted">{currentFlightText(recorder, t)}</p>
       )}
       {message && <p className={message.error === true ? 'error' : 'muted'}>{message.text}</p>}
     </section>

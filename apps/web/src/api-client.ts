@@ -23,14 +23,19 @@ import {
   type AirportSearchFilters,
   type CountrySummary,
   type FindAirportsResponse,
+  type FlightRecord,
+  type FlightSummary,
   type GeneratorRequest,
   type GeneratorRequestInput,
   type GeneratorResult,
   type LoadLegResponse,
+  type RecorderStatus,
   type Tour,
   type TourEdit,
   type TourSummary,
   type XPlaneLinkStatus,
+  flightPath,
+  selfReportPath,
   tourPath,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
@@ -251,6 +256,26 @@ export const api = {
   /** Loads one leg (0-based) into the aircraft's FMS/GPS. */
   loadLeg: async (tourId: string, leg: number): Promise<LoadLegResponse> =>
     send('POST', ApiPath.xplaneLoadLeg, { tourId, leg }),
+
+  recorder: async (): Promise<RecorderStatus> =>
+    (await expectOk(await fetch(ApiPath.recorder))).json() as Promise<RecorderStatus>,
+
+  setRecording: async (enabled: boolean): Promise<RecorderStatus> =>
+    send('PUT', ApiPath.recorder, { enabled }),
+
+  /** The tour being flown; null: none. */
+  setActiveTour: async (tourId: string | null): Promise<RecorderStatus> =>
+    send('PUT', ApiPath.recorderActiveTour, { tourId }),
+
+  flights: async (): Promise<FlightSummary[]> =>
+    (await expectOk(await fetch(ApiPath.flights))).json() as Promise<FlightSummary[]>,
+
+  flight: async (id: string): Promise<FlightRecord> =>
+    (await expectOk(await fetch(flightPath(id)))).json() as Promise<FlightRecord>,
+
+  /** Marks a leg (0-based) as flown without a recording. */
+  selfReportLeg: async (tourId: string, leg: number): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', selfReportPath(tourId, leg), {})).tour,
 
   events: (): EventSource => new EventSource(ApiPath.events),
 };
