@@ -68,7 +68,7 @@ export interface XPlaneLinkStatus {
   readonly pluginInstalled: boolean;
   readonly connected: boolean;
   readonly pluginVersion: string | null;
-  /** X-Plane version as reported by the SDK, e.g. 120404. */
+  /** X-Plane version as reported by the SDK, e.g. 12441 (12.4.4 release 1). */
   readonly xplaneVersion: number | null;
   /** Latest telemetry sample: field name → value (see the dataref registry). */
   readonly lastTelemetry: Readonly<Record<string, number>> | null;

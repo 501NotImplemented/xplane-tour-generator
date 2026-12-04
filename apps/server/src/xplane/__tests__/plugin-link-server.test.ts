@@ -14,7 +14,7 @@ const hello = (overrides: Record<string, unknown> = {}) => ({
   protocol: PluginProtocolVersion,
   token,
   pluginVersion: '0.1.0',
-  xplaneVersion: 120404,
+  xplaneVersion: 12441,
   xplmVersion: 430,
   ...overrides,
 });
@@ -82,7 +82,7 @@ describe('PluginLinkServer', () => {
       type: PluginMessageType.welcome,
       protocol: PluginProtocolVersion,
     });
-    expect(server?.connectedPlugin?.xplaneVersion).toBe(120404);
+    expect(server?.connectedPlugin?.xplaneVersion).toBe(12441);
 
     plugin.send(telemetry);
     await expect.poll(() => received.length).toBe(1);

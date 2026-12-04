@@ -15,14 +15,18 @@ import {
 } from '@xtour/core';
 
 const CoordinateDecimals = 4;
-const XPlaneVersionMajorDivisor = 10000;
+const XPlaneVersionMajorDivisor = 1000;
 const XPlaneVersionMinorDivisor = 100;
+const XPlaneVersionPatchDivisor = 10;
 
-/** 120404 → "12.4.4", the form XPLMGetVersions reports. */
+/**
+ * XPLMGetVersions packs major·1000 + minor·100 + patch·10 + release:
+ * 12441 is 12.4.4 release 1 (seen in X-Plane 12.4.4), 11550 is 11.55.
+ */
 function formatXPlaneVersion(version: number): string {
   const major = Math.floor(version / XPlaneVersionMajorDivisor);
   const minor = Math.floor((version % XPlaneVersionMajorDivisor) / XPlaneVersionMinorDivisor);
-  const patch = version % XPlaneVersionMinorDivisor;
+  const patch = Math.floor((version % XPlaneVersionMinorDivisor) / XPlaneVersionPatchDivisor);
   return `${major}.${minor}.${patch}`;
 }
 

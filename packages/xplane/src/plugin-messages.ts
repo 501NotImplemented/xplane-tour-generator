@@ -12,7 +12,7 @@ export const HelloMessageSchema = z.object({
   protocol: z.number().int(),
   token: z.string(),
   pluginVersion: z.string(),
-  /** X-Plane version as XPLMGetVersions reports it, e.g. 120404 for 12.4.4. */
+  /** X-Plane version as XPLMGetVersions reports it, e.g. 12441 for 12.4.4 release 1. */
   xplaneVersion: z.number().int(),
   /** SDK level, e.g. 430. */
   xplmVersion: z.number().int(),
