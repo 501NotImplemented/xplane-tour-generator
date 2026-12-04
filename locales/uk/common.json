@@ -1,6 +1,7 @@
 {
   "app": {
-    "tagline": "Тури в стилі IVAO для X-Plane 12: згенеруй, пролети, підтверди."
+    "tagline": "Тури в стилі IVAO для X-Plane 12: згенеруй, пролети, підтверди.",
+    "sessionExpired": "Застосунок перезапустився після відкриття цієї сторінки, тож зміни звідси більше не приймаються. Відкрийте вікно знову через значок у треї."
   },
   "status": {
     "serverRunning": "Локальний сервер працює.",
@@ -35,10 +36,10 @@
   },
   "airports": {
     "title": "Аеропорти",
-    "count_one": "{{count}} аеропорт у базі",
-    "count_few": "{{count}} аеропорти в базі",
-    "count_many": "{{count}} аеропортів у базі",
-    "count_other": "{{count}} аеропорту в базі",
+    "count_one": "{{count, number}} аеропорт у базі",
+    "count_few": "{{count, number}} аеропорти в базі",
+    "count_many": "{{count, number}} аеропортів у базі",
+    "count_other": "{{count, number}} аеропорту в базі",
     "importing": "Читаю дані аеропортів X-Plane…",
     "unavailable": "X-Plane 12 не знайдено, тому даних про аеропорти ще немає.",
     "failed": "Не вдалося прочитати дані аеропортів: {{error}}",
@@ -47,9 +48,9 @@
     "search": "ICAO, IATA або назва",
     "noResults": "Аеропортів не знайдено.",
     "closed": "закритий",
-    "progress": "Читаю пакети сценаріїв: {{done}} з {{total}}…",
+    "progress": "Читаю пакети сценаріїв: {{done, number}} з {{total, number}}…",
     "installed": "сценарій встановлено",
-    "lastRefresh": "Файлів аеропортів: {{sources}}, перечитано: {{imported}}, вилучено: {{removed}}.",
+    "lastRefresh": "Файлів аеропортів: {{sources, number}}, перечитано: {{imported, number}}, вилучено: {{removed, number}}.",
     "failedPacks": "Не вдалося прочитати: {{packs}}",
     "ourAirports": "Типи й інші назви: OurAirports, знімок від {{date}}.",
     "scheduled": "регулярні рейси",
@@ -68,7 +69,7 @@
     "minRunwayFeet": "Від {{feet}} ft",
     "country": "Країна",
     "countryAny": "Будь-яка країна",
-    "countryOption": "{{name}} ({{count}})",
+    "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Лише діючі",
     "installedOnly": "Встановлені сценарії",
     "scheduledOnly": "Регулярні рейси"

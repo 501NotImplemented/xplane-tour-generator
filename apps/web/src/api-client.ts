@@ -19,8 +19,11 @@ import {
   type AirportSearchFilters,
   type CountrySummary,
 } from '@xtour/core';
+import { markSessionExpired } from './session';
 
 const TokenStorageKey = 'xtour.sessionToken';
+/** The server's answer to a missing or wrong session token. */
+const HttpForbidden = 403;
 
 export function captureSessionToken(): void {
   const fragment = new URLSearchParams(window.location.hash.slice(1));
@@ -37,6 +40,7 @@ function writeHeaders(): HeadersInit {
 }
 
 async function expectOk(response: Response): Promise<Response> {
+  if (response.status === HttpForbidden) markSessionExpired();
   if (!response.ok) throw new Error(`${response.url}: HTTP ${response.status}`);
   return response;
 }

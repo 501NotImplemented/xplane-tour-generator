@@ -1,6 +1,7 @@
 {
   "app": {
-    "tagline": "IVAO-style tours for X-Plane 12: generate, fly, validate."
+    "tagline": "IVAO-style tours for X-Plane 12: generate, fly, validate.",
+    "sessionExpired": "The application restarted after this page opened, so it no longer accepts changes from here. Open the window again from the tray icon."
   },
   "status": {
     "serverRunning": "The local server is running.",
@@ -33,8 +34,8 @@
   },
   "airports": {
     "title": "Airports",
-    "count_one": "{{count}} airport in the database",
-    "count_other": "{{count}} airports in the database",
+    "count_one": "{{count, number}} airport in the database",
+    "count_other": "{{count, number}} airports in the database",
     "importing": "Reading X-Plane's airport data…",
     "unavailable": "X-Plane 12 was not found, so there is no airport data yet.",
     "failed": "Reading the airport data failed: {{error}}",
@@ -43,9 +44,9 @@
     "search": "ICAO, IATA or name",
     "noResults": "No airports found.",
     "closed": "closed",
-    "progress": "Reading scenery packs: {{done}} of {{total}}…",
+    "progress": "Reading scenery packs: {{done, number}} of {{total, number}}…",
     "installed": "scenery installed",
-    "lastRefresh": "{{sources}} airport files, {{imported}} read again, {{removed}} removed.",
+    "lastRefresh": "{{sources, number}} airport files, {{imported, number}} read again, {{removed, number}} removed.",
     "failedPacks": "Could not read: {{packs}}",
     "ourAirports": "Types and other names: OurAirports, snapshot of {{date}}.",
     "scheduled": "airline service",
@@ -64,7 +65,7 @@
     "minRunwayFeet": "{{feet}} ft or longer",
     "country": "Country",
     "countryAny": "Any country",
-    "countryOption": "{{name}} ({{count}})",
+    "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Open only",
     "installedOnly": "Installed scenery",
     "scheduledOnly": "Airline service"

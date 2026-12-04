@@ -86,3 +86,7 @@ input[type='search'] {
   font: inherit;
   padding: 4px;
 }
+
+.warning {
+  border-left: 4px solid #c77700;
+}

@@ -24,6 +24,7 @@ export const AllI18nNamespaces: readonly I18nNamespace[] = Object.values(I18nNam
 /** Keys of the `common` namespace, as dotted paths into its JSON file. */
 export const CommonKey = {
   appTagline: 'app.tagline',
+  appSessionExpired: 'app.sessionExpired',
   statusServerRunning: 'status.serverRunning',
   statusVersion: 'status.version',
   statusUptime: 'status.uptime',

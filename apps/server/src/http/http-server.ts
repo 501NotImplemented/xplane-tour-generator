@@ -79,7 +79,12 @@ export async function createHttpServer(services: HttpServerServices) {
   app.get(ApiPath.events, (request, reply) => {
     reply.hijack();
     services.events.attach(reply.raw);
-    services.events.send(reply.raw, ServerEvent.hello, { uiLanguage: services.uiLanguage() });
+    // startedAt tells a page that reconnects whether the application restarted
+    // meanwhile, which makes its session token stale.
+    services.events.send(reply.raw, ServerEvent.hello, {
+      uiLanguage: services.uiLanguage(),
+      startedAt: services.startedAt,
+    });
   });
 
   app.post(ApiPath.instanceOpenWindow, async (_request, reply) => {

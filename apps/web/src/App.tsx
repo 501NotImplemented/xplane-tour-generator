@@ -15,6 +15,7 @@ import {
   type LocalesResponse,
 } from '@xtour/core';
 import { api } from './api-client';
+import { noteServerStart, useSessionExpired } from './session';
 import { i18next } from './i18n';
 import { AirportsCard } from './AirportsCard';
 import { SimulatorCard } from './SimulatorCard';
@@ -28,6 +29,7 @@ export function App() {
   const [health, setHealth] = useState<HealthResponse>();
   const [locales, setLocales] = useState<LocalesResponse>();
   const [events, setEvents] = useState<EventSource>();
+  const sessionExpired = useSessionExpired();
 
   const refresh = useCallback(async () => {
     const [nextHealth, nextLocales] = await Promise.all([api.health(), api.locales()]);
@@ -40,6 +42,10 @@ export function App() {
     const timer = setInterval(() => void refresh(), HealthRefreshMs);
     const events = api.events();
     setEvents(events);
+    events.addEventListener(ServerEvent.hello, (event) => {
+      const { startedAt } = JSON.parse(event.data) as { startedAt?: number };
+      if (typeof startedAt === 'number') noteServerStart(startedAt);
+    });
     events.addEventListener(ServerEvent.uiLanguageChanged, (event) => {
       const { uiLanguage } = JSON.parse(event.data) as { uiLanguage: string };
       void i18next.changeLanguage(uiLanguage);
@@ -68,6 +74,12 @@ export function App() {
         <h1>{Application.displayName}</h1>
         <p className="tagline">{t(CommonKey.appTagline)}</p>
       </header>
+
+      {sessionExpired && (
+        <section className="card warning" role="alert">
+          {t(CommonKey.appSessionExpired)}
+        </section>
+      )}
 
       <section className="card">
         <p>{t(CommonKey.statusServerRunning)}</p>
