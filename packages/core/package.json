@@ -1,0 +1,10 @@
+{
+  "name": "@xtour/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Domain model, constants and pure logic shared by every part of the application.",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

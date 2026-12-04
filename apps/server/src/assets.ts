@@ -1,0 +1,76 @@
+/**
+ * Where the server finds the files it ships with: the built UI, the built-in
+ * locales and the tray helper.
+ *
+ * The same server code runs in three shapes, and each keeps those files in a
+ * different place:
+ *
+ * - **development** (`tsx src/main.ts`): straight from the repository;
+ * - **bundle** (`node dist/server.cjs`): next to the bundle in `dist/`;
+ * - **single executable** (the `.exe`): embedded as SEA assets. They are
+ *   extracted once per version into the data folder, after which the layout
+ *   is the same as the bundle's, so everything downstream reads plain files.
+ */
+import { mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import sea from 'node:sea';
+import { Application } from '@xtour/core';
+
+/** Layout of `dist/` and of the extracted assets; the build scripts use the same names. */
+export const AssetLayout = {
+  web: 'web',
+  locales: 'locales',
+  trayHelper: path.join('tray', 'XTourTray.exe'),
+  /** SEA asset listing every other asset key. */
+  manifest: 'asset-manifest.json',
+  /** Folder under the data directory for extracted assets. */
+  extractedRoot: 'app',
+} as const;
+
+export interface AssetPaths {
+  readonly webRoot: string;
+  readonly builtInLocales: string;
+  readonly trayHelper: string;
+}
+
+/** Set to true by the bundler (see scripts/build-server.mjs). */
+declare const XTOUR_BUNDLED: boolean | undefined;
+
+export async function resolveAssetPaths(dataDirectory: string): Promise<AssetPaths> {
+  if (sea.isSea()) {
+    const root = path.join(dataDirectory, AssetLayout.extractedRoot, Application.version);
+    await extractSeaAssets(root);
+    return pathsUnder(root);
+  }
+  if (typeof XTOUR_BUNDLED !== 'undefined' && XTOUR_BUNDLED) {
+    return pathsUnder(import.meta.dirname);
+  }
+  const repositoryRoot = path.resolve(import.meta.dirname, '..', '..', '..');
+  return {
+    webRoot: path.join(repositoryRoot, 'apps', 'web', 'dist'),
+    builtInLocales: path.join(repositoryRoot, 'locales'),
+    trayHelper: path.join(repositoryRoot, 'apps', 'server', 'build', AssetLayout.trayHelper),
+  };
+}
+
+function pathsUnder(root: string): AssetPaths {
+  return {
+    webRoot: path.join(root, AssetLayout.web),
+    builtInLocales: path.join(root, AssetLayout.locales),
+    trayHelper: path.join(root, AssetLayout.trayHelper),
+  };
+}
+
+/**
+ * Writes every embedded asset to disk. Files are rewritten on each start: they
+ * are small, and a rebuilt executable with an unchanged version number must
+ * not keep serving the previous build's UI.
+ */
+async function extractSeaAssets(root: string): Promise<void> {
+  const keys = JSON.parse(sea.getAsset(AssetLayout.manifest, 'utf8')) as string[];
+  for (const key of keys) {
+    const target = path.join(root, ...key.split('/'));
+    await mkdir(path.dirname(target), { recursive: true });
+    await writeFile(target, new Uint8Array(sea.getAsset(key)));
+  }
+}

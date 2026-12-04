@@ -1,0 +1,90 @@
+/**
+ * User settings: one JSON file in the configuration folder, validated with
+ * Zod on every load.
+ *
+ * Every setting has a documented default, so a missing file or a missing
+ * field simply means "default". A file that is not valid JSON or breaks the
+ * schema is never overwritten: the application starts with defaults, logs
+ * the problem with its location, and leaves the user's file for them to fix.
+ */
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { z } from 'zod';
+import { SourceLocale } from '@xtour/core';
+import {
+  AnyFreePort,
+  DefaultServerPort,
+  FileName,
+  HighestPort,
+  JsonIndentation,
+} from './server.constants';
+
+export const SettingsSchema = z.object({
+  server: z
+    .object({
+      /** Preferred port; 0 lets the operating system choose. */
+      port: z.number().int().min(AnyFreePort).max(HighestPort).default(DefaultServerPort),
+    })
+    .prefault({}),
+  ui: z
+    .object({
+      language: z.string().min(1).default(SourceLocale),
+      openWindowOnStart: z.boolean().default(true),
+    })
+    .prefault({}),
+  xplane: z
+    .object({
+      /** The X-Plane 12 folder; null until discovered or chosen by the user. */
+      installationPath: z.string().nullable().default(null),
+    })
+    .prefault({}),
+});
+export type Settings = z.infer<typeof SettingsSchema>;
+
+export type SettingsLoadResult =
+  | { readonly kind: 'loaded'; readonly settings: Settings }
+  | { readonly kind: 'created'; readonly settings: Settings }
+  | { readonly kind: 'invalid'; readonly settings: Settings; readonly problem: string };
+
+export class SettingsStore {
+  readonly filePath: string;
+
+  constructor(configDirectory: string) {
+    this.filePath = path.join(configDirectory, FileName.settings);
+  }
+
+  async load(): Promise<SettingsLoadResult> {
+    const defaults = SettingsSchema.parse({});
+    let text: string;
+    try {
+      text = await readFile(this.filePath, 'utf8');
+    } catch (error) {
+      if (isFileNotFound(error)) {
+        await this.save(defaults);
+        return { kind: 'created', settings: defaults };
+      }
+      throw error;
+    }
+
+    let json: unknown;
+    try {
+      json = JSON.parse(text);
+    } catch (error) {
+      return { kind: 'invalid', settings: defaults, problem: `not valid JSON: ${String(error)}` };
+    }
+    const parsed = SettingsSchema.safeParse(json);
+    if (!parsed.success) {
+      return { kind: 'invalid', settings: defaults, problem: z.prettifyError(parsed.error) };
+    }
+    return { kind: 'loaded', settings: parsed.data };
+  }
+
+  async save(settings: Settings): Promise<void> {
+    await mkdir(path.dirname(this.filePath), { recursive: true });
+    await writeFile(this.filePath, `${JSON.stringify(settings, null, JsonIndentation)}\n`, 'utf8');
+  }
+}
+
+export function isFileNotFound(error: unknown): boolean {
+  return error instanceof Error && 'code' in error && error.code === 'ENOENT';
+}

@@ -1,0 +1,8 @@
+/**
+ * `@xtour/core`: the domain of the application, free of any server, UI,
+ * database or operating-system dependency. Every other package builds on it.
+ */
+export * from './application.constants';
+export * from './api.constants';
+export * from './i18n/i18n.constants';
+export * from './i18n/locale-validation';

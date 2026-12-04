@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light dark;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.5;
+  --accent: #2f6fb3;
+  --muted: #6b7280;
+  --surface: color-mix(in srgb, canvas 92%, canvastext 8%);
+}
+
+body {
+  margin: 0;
+}
+
+.shell {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 1.6rem;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.tagline,
+.muted {
+  color: var(--muted);
+}
+
+.card {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.issues {
+  padding-left: 20px;
+  font-size: 0.9rem;
+}
+
+select,
+button {
+  font: inherit;
+  padding: 4px 8px;
+}

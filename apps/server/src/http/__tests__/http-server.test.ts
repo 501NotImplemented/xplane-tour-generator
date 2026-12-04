@@ -1,0 +1,116 @@
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { mkdtemp, mkdir, rm, writeFile } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import pino from 'pino';
+import { ApiHeader, ApiPath, i18nResourcesPath } from '@xtour/core';
+import { LocaleStore } from '../../i18n/locale-store';
+import { EventHub } from '../event-hub';
+import { createHttpServer } from '../http-server';
+import { RequestGuard } from '../request-guard';
+
+const logger = pino({ level: 'silent' });
+const builtInLocales = fileURLToPath(new URL('../../../../../locales/', import.meta.url));
+const token = 'secret-token';
+const port = 47615;
+const headers = { host: `127.0.0.1:${port}` };
+
+let temporary: string;
+beforeEach(async () => {
+  temporary = await mkdtemp(path.join(os.tmpdir(), 'xtour-http-'));
+});
+afterEach(async () => {
+  await rm(temporary, { recursive: true, force: true });
+});
+
+async function createServer() {
+  const locales = new LocaleStore({ builtIn: builtInLocales, user: temporary }, logger);
+  await locales.reload();
+  let language = 'en';
+  let windowRequests = 0;
+  const webRoot = path.join(temporary, 'web');
+  await mkdir(webRoot);
+  await writeFile(path.join(webRoot, 'index.html'), '<!doctype html><title>t</title>');
+  const server = await createHttpServer({
+    logger,
+    guard: new RequestGuard(token, () => port),
+    events: new EventHub(),
+    locales,
+    webRoot,
+    startedAt: Date.now(),
+    uiLanguage: () => language,
+    setUiLanguage: async (next) => {
+      language = next;
+    },
+    openWindow: () => {
+      windowRequests += 1;
+    },
+  });
+  return { server, language: () => language, windowRequests: () => windowRequests };
+}
+
+describe('HTTP server', () => {
+  it('reports health and serves the UI page', async () => {
+    const { server } = await createServer();
+    const health = await server.inject({ method: 'GET', url: ApiPath.health, headers });
+    expect(health.json()).toMatchObject({ version: '0.1.0', uiLanguage: 'en' });
+    const page = await server.inject({ method: 'GET', url: '/', headers });
+    expect(page.statusCode).toBe(200);
+    await server.close();
+  });
+
+  it('serves merged locale resources for i18next', async () => {
+    const { server } = await createServer();
+    const response = await server.inject({
+      method: 'GET',
+      url: i18nResourcesPath('uk', 'common'),
+      headers,
+    });
+    expect(response.json()).toMatchObject({ tray: { open: 'Відкрити' } });
+    await server.close();
+  });
+
+  it('changes the UI language only with the session token', async () => {
+    const { server, language } = await createServer();
+    const refused = await server.inject({
+      method: 'PUT',
+      url: ApiPath.settingsUiLanguage,
+      headers,
+      payload: { language: 'uk' },
+    });
+    expect(refused.statusCode).toBe(403);
+    const accepted = await server.inject({
+      method: 'PUT',
+      url: ApiPath.settingsUiLanguage,
+      headers: { ...headers, [ApiHeader.sessionToken]: token },
+      payload: { language: 'uk' },
+    });
+    expect(accepted.statusCode).toBe(204);
+    expect(language()).toBe('uk');
+    await server.close();
+  });
+
+  it('rejects languages that have no locale', async () => {
+    const { server } = await createServer();
+    const response = await server.inject({
+      method: 'PUT',
+      url: ApiPath.settingsUiLanguage,
+      headers: { ...headers, [ApiHeader.sessionToken]: token },
+      payload: { language: 'xx' },
+    });
+    expect(response.statusCode).toBe(400);
+    await server.close();
+  });
+
+  it('opens the window when another start hands off', async () => {
+    const { server, windowRequests } = await createServer();
+    await server.inject({
+      method: 'POST',
+      url: ApiPath.instanceOpenWindow,
+      headers: { ...headers, [ApiHeader.sessionToken]: token },
+    });
+    expect(windowRequests()).toBe(1);
+    await server.close();
+  });
+});

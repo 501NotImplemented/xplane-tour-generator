@@ -1,0 +1,26 @@
+{
+  "app": {
+    "tagline": "IVAO-style tours for X-Plane 12: generate, fly, validate."
+  },
+  "status": {
+    "serverRunning": "The local server is running.",
+    "version": "Version {{version}}",
+    "uptime_one": "Running for {{count}} minute",
+    "uptime_other": "Running for {{count}} minutes"
+  },
+  "settings": {
+    "language": "Language",
+    "reloadTranslations": "Reload translations"
+  },
+  "translationReport": {
+    "title": "Translation report",
+    "clean": "All translation files are valid.",
+    "issues": "{{count}} issues in translation files"
+  },
+  "tray": {
+    "open": "Open",
+    "recording": "Recording",
+    "quit": "Quit",
+    "tooltip": "X-Plane Tour Generator"
+  }
+}

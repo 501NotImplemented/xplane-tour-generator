@@ -1,0 +1,28 @@
+{
+  "app": {
+    "tagline": "Тури в стилі IVAO для X-Plane 12: згенеруй, пролети, підтверди."
+  },
+  "status": {
+    "serverRunning": "Локальний сервер працює.",
+    "version": "Версія {{version}}",
+    "uptime_one": "Працює {{count}} хвилину",
+    "uptime_few": "Працює {{count}} хвилини",
+    "uptime_many": "Працює {{count}} хвилин",
+    "uptime_other": "Працює {{count}} хвилини"
+  },
+  "settings": {
+    "language": "Мова",
+    "reloadTranslations": "Перезавантажити переклади"
+  },
+  "translationReport": {
+    "title": "Звіт про переклади",
+    "clean": "Усі файли перекладів коректні.",
+    "issues": "Проблем у файлах перекладів: {{count}}"
+  },
+  "tray": {
+    "open": "Відкрити",
+    "recording": "Запис",
+    "quit": "Вийти",
+    "tooltip": "X-Plane Tour Generator"
+  }
+}

@@ -1,0 +1,45 @@
+/**
+ * The registry of translation keys.
+ *
+ * User-visible text never appears in code: components and the tray ask for a
+ * key from this registry, and the locale files hold the text (plan, section 19).
+ * Keeping every key as a typed constant means a renamed or deleted key is a
+ * compile error, and a test checks that the English source locale defines
+ * exactly the keys listed here.
+ */
+
+/** English is the source locale and the complete reference for every other one. */
+export const SourceLocale = 'en';
+
+/** Locales that ship inside the application. User folders may add more. */
+export const BuiltInLocales = ['en', 'uk'] as const;
+
+export const I18nNamespace = {
+  common: 'common',
+} as const;
+export type I18nNamespace = (typeof I18nNamespace)[keyof typeof I18nNamespace];
+
+export const AllI18nNamespaces: readonly I18nNamespace[] = Object.values(I18nNamespace);
+
+/** Keys of the `common` namespace, as dotted paths into its JSON file. */
+export const CommonKey = {
+  appTagline: 'app.tagline',
+  statusServerRunning: 'status.serverRunning',
+  statusVersion: 'status.version',
+  statusUptime: 'status.uptime',
+  settingsLanguage: 'settings.language',
+  settingsReloadTranslations: 'settings.reloadTranslations',
+  translationReportTitle: 'translationReport.title',
+  translationReportClean: 'translationReport.clean',
+  translationReportIssues: 'translationReport.issues',
+  trayOpen: 'tray.open',
+  trayRecording: 'tray.recording',
+  trayQuit: 'tray.quit',
+  trayTooltip: 'tray.tooltip',
+} as const;
+export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
+
+/** Every key the code uses, grouped by namespace. */
+export const I18nKeysByNamespace: Readonly<Record<I18nNamespace, readonly string[]>> = {
+  common: Object.values(CommonKey),
+};

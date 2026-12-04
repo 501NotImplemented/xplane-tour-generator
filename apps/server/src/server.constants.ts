@@ -1,0 +1,54 @@
+/**
+ * Named values of the local server. Thresholds a user may want to change live
+ * in the settings file instead (see `settings.ts`).
+ */
+
+/** The server only ever listens on the loopback interface (plan, section 15). */
+export const LoopbackHost = '127.0.0.1';
+export const LoopbackHostNames = ['127.0.0.1', 'localhost'] as const;
+
+/** Preferred port; when it is taken the server falls back to any free port. */
+export const DefaultServerPort = 47615;
+export const AnyFreePort = 0;
+export const HighestPort = 65535;
+
+export const SessionTokenBytes = 32;
+
+/** How long a second start waits for the running instance to answer. */
+export const InstanceHandoffTimeoutMs = 1500;
+
+/** Interval of the keep-alive comment on the event stream. */
+export const EventStreamKeepAliveMs = 15000;
+
+export const MillisecondsPerSecond = 1000;
+
+export const FileName = {
+  settings: 'settings.json',
+  instance: 'instance.json',
+  serverLog: 'server.log',
+} as const;
+
+export const JsonIndentation = 2;
+
+/** HTTP status codes used by the server. */
+export const HttpStatus = {
+  ok: 200,
+  noContent: 204,
+  badRequest: 400,
+  forbidden: 403,
+  notFound: 404,
+  misdirectedRequest: 421,
+} as const;
+
+/** Command-line switches of the executable. */
+export const CommandLineSwitch = {
+  /** Do not open the UI window on start (development, tests). */
+  noWindow: '--no-window',
+  /** Do not start the tray icon (development, tests). */
+  noTray: '--no-tray',
+  /** Also log to standard output (development). */
+  logToConsole: '--log-to-console',
+} as const;
+
+/** process.argv holds the node binary and the script before user arguments. */
+export const FirstUserArgumentIndex = 2;

@@ -1,0 +1,44 @@
+// Bundles the server into one CommonJS file and lays out everything it ships
+// with next to it (see AssetLayout in apps/server/src/assets.ts):
+//
+//   dist/server.cjs      the server
+//   dist/web/            the built UI (run `npm run build -w @xtour/web` first)
+//   dist/locales/        built-in translations
+//   dist/tray/           the tray helper, when it has been built (Windows)
+//
+// CommonJS because Node's single-executable feature runs a CommonJS main script.
+import { build } from 'esbuild';
+import { cp, mkdir, rm } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+
+const root = path.resolve(import.meta.dirname, '..');
+const dist = path.join(root, 'dist');
+
+await rm(dist, { recursive: true, force: true });
+await mkdir(dist, { recursive: true });
+
+await build({
+  entryPoints: [path.join(root, 'apps', 'server', 'src', 'main.ts')],
+  outfile: path.join(dist, 'server.cjs'),
+  bundle: true,
+  platform: 'node',
+  target: 'node24',
+  format: 'cjs',
+  sourcemap: 'linked',
+  define: {
+    XTOUR_BUNDLED: 'true',
+    'import.meta.dirname': '__dirname',
+  },
+  logLevel: 'warning',
+});
+
+const webDist = path.join(root, 'apps', 'web', 'dist');
+if (!existsSync(webDist)) throw new Error('Build the UI first: npm run build -w @xtour/web');
+await cp(webDist, path.join(dist, 'web'), { recursive: true });
+await cp(path.join(root, 'locales'), path.join(dist, 'locales'), { recursive: true });
+
+const trayBuild = path.join(root, 'apps', 'server', 'build', 'tray');
+if (existsSync(trayBuild)) await cp(trayBuild, path.join(dist, 'tray'), { recursive: true });
+
+console.log(`Server bundle written to ${dist}`);

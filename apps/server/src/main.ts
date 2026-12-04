@@ -1,0 +1,185 @@
+/**
+ * Entry point of the application: the composition root.
+ *
+ * Start-up, in order (plan, section 2):
+ *
+ * 1. Find the data folders and open the log.
+ * 2. If another instance runs, ask it to show its window and exit.
+ * 3. Load settings and translations; locate the shipped assets.
+ * 4. Listen on 127.0.0.1 (preferred port, or any free one).
+ * 5. Record this instance, show the tray icon, open the UI window.
+ *
+ * The process keeps running after the window closes, so recording continues;
+ * only "Quit" in the tray (or a termination signal) stops it.
+ */
+import { randomBytes } from 'node:crypto';
+import { mkdir } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import os from 'node:os';
+import { Application, CommonKey, I18nNamespace } from '@xtour/core';
+import { PlatformKind, detectPlatform, resolveAppDirectories } from '@xtour/platform';
+import { resolveAssetPaths } from './assets';
+import { EventHub } from './http/event-hub';
+import { createHttpServer, type HttpServer } from './http/http-server';
+import { RequestGuard } from './http/request-guard';
+import { LocaleStore } from './i18n/locale-store';
+import { createLogger, type Logger } from './logging';
+import {
+  AnyFreePort,
+  CommandLineSwitch,
+  FirstUserArgumentIndex,
+  LoopbackHost,
+  SessionTokenBytes,
+} from './server.constants';
+import { SettingsStore, type Settings } from './settings';
+import { InstanceFile, handOffToRunningInstance } from './single-instance';
+import { HelperProcessTrayIcon, NoTrayIcon, type TrayIcon } from './tray/tray-icon';
+import { UiWindowController } from './ui-window-controller';
+
+async function main(): Promise<void> {
+  const args = new Set(process.argv.slice(FirstUserArgumentIndex));
+  const platform = detectPlatform();
+  const directories = resolveAppDirectories({
+    platform,
+    homeDirectory: os.homedir(),
+    env: process.env,
+  });
+  await mkdir(directories.data, { recursive: true });
+  await mkdir(directories.locales, { recursive: true });
+
+  const logger = createLogger({
+    logDirectory: directories.logs,
+    logToConsole: args.has(CommandLineSwitch.logToConsole),
+  });
+  logger.info({ version: Application.version, platform, pid: process.pid }, 'starting');
+
+  const instanceFile = new InstanceFile(directories.data);
+  if ((await handOffToRunningInstance(instanceFile)) === 'handed-off') {
+    logger.info('another instance is running; asked it to open its window');
+    logger.flush();
+    return;
+  }
+
+  const settingsStore = new SettingsStore(directories.config);
+  const loadedSettings = await settingsStore.load();
+  if (loadedSettings.kind === 'invalid') {
+    logger.warn(
+      { file: settingsStore.filePath, problem: loadedSettings.problem },
+      'settings file is invalid; using defaults and leaving the file unchanged',
+    );
+  }
+  let settings: Settings = loadedSettings.settings;
+
+  const assets = await resolveAssetPaths(directories.data);
+  const locales = new LocaleStore(
+    { builtIn: assets.builtInLocales, user: directories.locales },
+    logger,
+  );
+  await locales.reload();
+
+  const sessionToken = randomBytes(SessionTokenBytes).toString('hex');
+  let port = AnyFreePort;
+  const portOf = (): number => port;
+  const events = new EventHub();
+  let tray: TrayIcon = new NoTrayIcon();
+  const windows = new UiWindowController({
+    platform,
+    browserProfileDirectory: directories.browserProfile,
+    sessionToken,
+    portOf,
+    events,
+    tray: () => tray,
+    logger,
+  });
+
+  const server = await createHttpServer({
+    logger,
+    guard: new RequestGuard(sessionToken, portOf),
+    events,
+    locales,
+    webRoot: assets.webRoot,
+    startedAt: Date.now(),
+    uiLanguage: () => settings.ui.language,
+    setUiLanguage: async (language) => {
+      settings = { ...settings, ui: { ...settings.ui, language } };
+      await settingsStore.save(settings);
+      tray.setLabels(trayLabels(locales, language));
+    },
+    openWindow: () => windows.openOrFocus(),
+  });
+
+  port = await listen(server, settings.server.port, logger);
+  await instanceFile.write({ pid: process.pid, port, sessionToken, version: Application.version });
+  logger.info({ url: `http://${LoopbackHost}:${port}/` }, 'server listening');
+
+  let stopping = false;
+  const stop = async (reason: string): Promise<void> => {
+    if (stopping) return;
+    stopping = true;
+    logger.info({ reason }, 'stopping');
+    tray.stop();
+    await server.close();
+    await instanceFile.removeIfOwnedBy(process.pid);
+    logger.flush();
+    process.exit(0);
+  };
+  process.on('SIGINT', () => void stop('SIGINT'));
+  process.on('SIGTERM', () => void stop('SIGTERM'));
+
+  tray = createTray(platform, args, assets.trayHelper, logger, {
+    onOpen: () => windows.openOrFocus(),
+    onRecordingToggled: (enabled) => logger.info({ enabled }, 'recording toggled from the tray'),
+    onQuit: () => void stop('quit from the tray'),
+  });
+  tray.setLabels(trayLabels(locales, settings.ui.language));
+
+  if (settings.ui.openWindowOnStart && !args.has(CommandLineSwitch.noWindow)) {
+    windows.openOrFocus();
+  }
+}
+
+async function listen(server: HttpServer, preferredPort: number, logger: Logger): Promise<number> {
+  try {
+    await server.listen({ host: LoopbackHost, port: preferredPort });
+  } catch (error) {
+    if (!(error instanceof Error && 'code' in error && error.code === 'EADDRINUSE')) throw error;
+    logger.warn({ preferredPort }, 'preferred port is taken; using a free one');
+    await server.listen({ host: LoopbackHost, port: AnyFreePort });
+  }
+  const address = server.server.address();
+  if (address === null || typeof address === 'string') throw new Error('no TCP address');
+  return address.port;
+}
+
+function createTray(
+  platform: PlatformKind,
+  args: ReadonlySet<string>,
+  helperPath: string,
+  logger: Logger,
+  events: ConstructorParameters<typeof HelperProcessTrayIcon>[1],
+): TrayIcon {
+  if (platform !== PlatformKind.windows || args.has(CommandLineSwitch.noTray)) {
+    return new NoTrayIcon();
+  }
+  if (!existsSync(helperPath)) {
+    logger.warn({ helperPath }, 'tray helper not built; running without a tray icon');
+    return new NoTrayIcon();
+  }
+  return new HelperProcessTrayIcon(helperPath, events, logger);
+}
+
+function trayLabels(locales: LocaleStore, language: string) {
+  const text = (key: string): string => locales.translate(language, I18nNamespace.common, key);
+  return {
+    open: text(CommonKey.trayOpen),
+    recording: text(CommonKey.trayRecording),
+    quit: text(CommonKey.trayQuit),
+    tooltip: text(CommonKey.trayTooltip),
+  };
+}
+
+main().catch((error: unknown) => {
+  // Without a console the log is the only witness; fall back to stderr.
+  console.error(error);
+  process.exit(1);
+});

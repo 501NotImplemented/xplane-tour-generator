@@ -1,0 +1,46 @@
+# Core checks on Windows and Linux from the start (plan, section 2), and the
+# Windows single executable as a build artifact.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+
+  package-windows:
+    name: Package (Windows .exe)
+    needs: check
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build:sea
+      - uses: actions/upload-artifact@v4
+        with:
+          name: XTourGenerator-windows
+          path: dist/XTourGenerator.exe
+          if-no-files-found: error

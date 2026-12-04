@@ -1,0 +1,61 @@
+/**
+ * The UI's access to the local server.
+ *
+ * The server hands the session token to this window in the URL fragment
+ * (`#token=…`), which never travels over the network. It is kept in session
+ * storage, so a reload keeps working, and removed from the address so it does
+ * not end up in bookmarks or screenshots. Every state-changing request sends
+ * it back in a header (plan, section 15).
+ */
+import {
+  ApiHeader,
+  ApiPath,
+  SessionTokenFragmentParameter,
+  type HealthResponse,
+  type LocalesResponse,
+} from '@xtour/core';
+
+const TokenStorageKey = 'xtour.sessionToken';
+
+export function captureSessionToken(): void {
+  const fragment = new URLSearchParams(window.location.hash.slice(1));
+  const token = fragment.get(SessionTokenFragmentParameter);
+  if (token !== null) {
+    sessionStorage.setItem(TokenStorageKey, token);
+    history.replaceState(null, '', window.location.pathname + window.location.search);
+  }
+}
+
+function writeHeaders(): HeadersInit {
+  const token = sessionStorage.getItem(TokenStorageKey) ?? '';
+  return { [ApiHeader.sessionToken]: token, 'content-type': 'application/json' };
+}
+
+async function expectOk(response: Response): Promise<Response> {
+  if (!response.ok) throw new Error(`${response.url}: HTTP ${response.status}`);
+  return response;
+}
+
+export const api = {
+  health: async (): Promise<HealthResponse> =>
+    (await expectOk(await fetch(ApiPath.health))).json() as Promise<HealthResponse>,
+
+  locales: async (): Promise<LocalesResponse> =>
+    (await expectOk(await fetch(ApiPath.i18nLocales))).json() as Promise<LocalesResponse>,
+
+  setUiLanguage: async (language: string): Promise<void> => {
+    await expectOk(
+      await fetch(ApiPath.settingsUiLanguage, {
+        method: 'PUT',
+        headers: writeHeaders(),
+        body: JSON.stringify({ language }),
+      }),
+    );
+  },
+
+  reloadTranslations: async (): Promise<void> => {
+    await expectOk(await fetch(ApiPath.i18nReload, { method: 'POST', headers: writeHeaders() }));
+  },
+
+  events: (): EventSource => new EventSource(ApiPath.events),
+};
