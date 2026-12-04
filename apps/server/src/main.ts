@@ -23,7 +23,13 @@ import { EventHub } from './http/event-hub';
 import { createHttpServer, type HttpServer } from './http/http-server';
 import { RequestGuard } from './http/request-guard';
 import { LocaleStore } from './i18n/locale-store';
-import { createLogger, type Logger } from './logging';
+import {
+  createLogger,
+  installFatalErrorHandler,
+  type Logger,
+  type ReportFatal,
+  FatalExitCode,
+} from './logging';
 import {
   AnyFreePort,
   CommandLineSwitch,
@@ -43,6 +49,9 @@ import {
   type InstallationLookup,
 } from './xplane/xplane-integration';
 
+/** Set once the log is open; until then errors can only go to stderr. */
+let reportFatal: ReportFatal | undefined;
+
 async function main(): Promise<void> {
   const args = new Set(process.argv.slice(FirstUserArgumentIndex));
   const platform = detectPlatform();
@@ -58,6 +67,7 @@ async function main(): Promise<void> {
     logDirectory: directories.logs,
     logToConsole: args.has(CommandLineSwitch.logToConsole),
   });
+  reportFatal = installFatalErrorHandler(process, logger, (code) => process.exit(code));
   logger.info({ version: Application.version, platform, pid: process.pid }, 'starting');
 
   const instanceFile = new InstanceFile(directories.data);
@@ -261,7 +271,11 @@ function trayLabels(locales: LocaleStore, language: string) {
 }
 
 main().catch((error: unknown) => {
-  // Without a console the log is the only witness; fall back to stderr.
+  // Without a console the log is the only witness; before it is open, stderr.
+  if (reportFatal) {
+    reportFatal(error, 'start-up');
+    return;
+  }
   console.error(error);
-  process.exit(1);
+  process.exit(FatalExitCode);
 });
