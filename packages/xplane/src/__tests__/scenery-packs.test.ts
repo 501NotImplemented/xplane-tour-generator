@@ -34,10 +34,19 @@ describe('parseSceneryPacks', () => {
 
 describe('airportSources', () => {
   const root = path.resolve('/xp12');
+  // An absolute pack path as this system writes it: C:\... on Windows, /... elsewhere.
+  const outsidePack = path.resolve('/ortho', 'UKLL Below Global');
+  const ini = [
+    'SCENERY_PACK Custom Scenery/EDFE Egelsbach/',
+    'SCENERY_PACK_DISABLED Custom Scenery/Old Pack/',
+    'SCENERY_PACK Custom Scenery/Library Only/',
+    'SCENERY_PACK *GLOBAL_AIRPORTS*',
+    `SCENERY_PACK ${outsidePack}${path.sep}`,
+  ].join('\n');
   const withAptDat = new Set([
     path.join(root, 'Custom Scenery/EDFE Egelsbach', 'Earth nav data', 'apt.dat'),
     path.join(root, 'Custom Scenery/Old Pack', 'Earth nav data', 'apt.dat'),
-    path.join('C:\\Ortho\\UKLL Below Global', 'Earth nav data', 'apt.dat'),
+    path.join(outsidePack, 'Earth nav data', 'apt.dat'),
   ]);
   const exists = (file: string) => withAptDat.has(file);
 
