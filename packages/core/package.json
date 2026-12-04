@@ -6,5 +6,8 @@
   "description": "Domain model, constants and pure logic shared by every part of the application.",
   "exports": {
     ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "magvar": "^2.2.0"
   }
 }

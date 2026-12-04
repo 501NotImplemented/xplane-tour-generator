@@ -26,6 +26,8 @@ export interface GeneratorAirport {
   readonly airportType: string | null;
   readonly scheduledService: boolean;
   readonly installedScenery: boolean;
+  /** By name and location indicator (military-airfield.ts). */
+  readonly military: boolean;
   /** Land and water runways; helipads left out. */
   readonly runways: readonly GeneratorRunway[];
 }
@@ -45,12 +47,27 @@ export interface GeneratorRequest {
   readonly avoidHubs?: boolean;
   /** Closed airports may be stops (simulation-only regions, section 4). */
   readonly allowClosed?: boolean;
+  /** Military airfields may be stops and alternates. */
+  readonly allowMilitary?: boolean;
+  /** Longest route, nautical miles. */
+  readonly maxTotalNm?: number;
+  /** Radial loop: farthest a stop may be from the base, nautical miles. */
+  readonly maxRadiusNm?: number;
   /** Only these countries (ISO alpha-2) for stops and alternates. */
   readonly countries?: readonly string[];
   readonly excluded?: readonly string[];
   readonly candidates?: number;
   readonly seed: number;
+  /** Planned departure of the first leg, ISO 8601 UTC: daylight and magnetic variation. */
+  readonly plannedAt: string;
 }
+
+/** A request as a client sends it: the server draws a seed and takes "now" when absent. */
+export type GeneratorRequestInput = Omit<GeneratorRequest, 'seed' | 'plannedAt'> & {
+  /** A number, or a text the seed is made from ("alaska-2026"). */
+  readonly seed?: number | string;
+  readonly plannedAt?: string;
+};
 
 export const WarningCode = {
   /** No alternate within the diversion radius (section 4). */
@@ -58,6 +75,10 @@ export const WarningCode = {
   /** A hub was used because nothing else fits (section 5, rule 2). */
   hubUsed: 'hub-used',
   closedAirport: 'closed-airport',
+  /** A VFR leg that cannot be flown in civil daylight (section 4). */
+  darkLeg: 'dark-leg',
+  /** A military airfield the user chose as departure or destination. */
+  militaryAirport: 'military-airport',
 } as const;
 export type WarningCode = (typeof WarningCode)[keyof typeof WarningCode];
 
@@ -77,6 +98,7 @@ export interface Alternate {
   readonly distanceNm: number;
   /** True course from the leg's destination, degrees. */
   readonly bearingTrue: number;
+  readonly bearingMagnetic: number;
   readonly longestRunwayMeters: number;
 }
 
@@ -84,7 +106,16 @@ export interface RouteLeg {
   readonly from: string;
   readonly to: string;
   readonly distanceNm: number;
+  /** Initial great-circle course. */
   readonly courseTrue: number;
+  readonly courseMagnetic: number;
+  /** Magnetic variation at the departure, degrees east. */
+  readonly variation: number;
+  /** ISO 8601 UTC. */
+  readonly departAt: string;
+  readonly arriveAt: string;
+  /** Block minutes: cruise time plus taxi, climb and circuit. */
+  readonly minutes: number;
   readonly alternates: readonly Alternate[];
 }
 
@@ -95,6 +126,8 @@ export interface ScoreBreakdown {
   readonly gaSuitability: number;
   readonly alternates: number;
   readonly spread: number;
+  /** Share of legs in civil daylight (always full for IFR classes). */
+  readonly daylight: number;
   /** Weighted mean of the parts, 0–100. */
   readonly total: number;
 }
@@ -104,6 +137,10 @@ export interface RouteCandidate {
   readonly airports: readonly GeneratorAirport[];
   readonly legs: readonly RouteLeg[];
   readonly totalNm: number;
+  /** Sum of the legs' block minutes. */
+  readonly flightMinutes: number;
+  /** Flying days: one more for every night stop. */
+  readonly days: number;
   readonly score: ScoreBreakdown;
   readonly warnings: readonly RouteWarning[];
 }

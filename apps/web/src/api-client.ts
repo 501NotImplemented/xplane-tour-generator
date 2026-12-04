@@ -22,7 +22,7 @@ import {
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
-  type GeneratorRequest,
+  type GeneratorRequestInput,
   type GeneratorResult,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
@@ -130,9 +130,7 @@ export const api = {
   },
 
   /** Route candidates for the request; the seed may be text, or left out for a new one. */
-  generateRoutes: async (
-    request: Omit<GeneratorRequest, 'seed'> & { readonly seed?: number | string },
-  ): Promise<GeneratorResult> =>
+  generateRoutes: async (request: GeneratorRequestInput): Promise<GeneratorResult> =>
     (
       await expectOk(
         await fetch(ApiPath.generatorCandidates, {

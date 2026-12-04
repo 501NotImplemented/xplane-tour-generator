@@ -13,8 +13,14 @@
  *
  * Hub avoidance (section 5): with it on, walks first use no hubs. Only when
  * no route comes out are hubs allowed, and every hub used is reported.
+ * Military airfields are left out as stops and alternates unless allowed.
+ *
+ * Each candidate is then scheduled from the planned time (schedule.ts): VFR
+ * legs wait for civil daylight, and legs that cannot have it are marked.
+ * Courses and bearings carry the magnetic variation of the planned date.
  */
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
+import { magneticVariation, toMagnetic } from '../geo/magnetic';
 import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
 import {
   AircraftClasses,
@@ -39,6 +45,7 @@ import {
   type RouteWarning,
   type ScoreBreakdown,
 } from './generator-types';
+import { scheduleLegs } from './schedule';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 
 const Half = 0.5;
@@ -52,6 +59,8 @@ interface Plan {
   readonly legMin: number;
   readonly legMax: number;
   readonly avoidHubs: boolean;
+  readonly maxTotalNm: number;
+  readonly plannedAt: Date;
   readonly departure: GeneratorAirport;
   readonly destination: GeneratorAirport | undefined;
   /** Airports a stop may be. */
@@ -87,12 +96,15 @@ export function generateRoutes(
     (airport) =>
       fitsAircraft(airport, aircraft) &&
       (request.allowClosed || !airport.closed) &&
+      (request.allowMilitary || !airport.military) &&
       !excluded.has(airport.ident) &&
       (countries === undefined ||
         (airport.isoCountry !== null && countries.has(airport.isoCountry))),
   );
   const stops = Math.min(Math.max(0, Math.floor(request.stops)), GeneratorLimit.maxStops);
-  const reach = reachOf(departure, destination, stops, legMax);
+  const maxTotalNm = request.maxTotalNm ?? Number.POSITIVE_INFINITY;
+  const radius = destination === undefined ? request.maxRadiusNm : undefined;
+  const reach = reachOf(departure, destination, Math.min((stops + 1) * legMax, maxTotalNm), radius);
   const regional = usable.filter((airport) => reach(airport, 0));
   const alternatePool = usable.filter((airport) => reach(airport, aircraft.diversionNm));
 
@@ -102,6 +114,8 @@ export function generateRoutes(
     legMin,
     legMax,
     avoidHubs,
+    maxTotalNm,
+    plannedAt: new Date(request.plannedAt),
     departure,
     destination,
     alternatePool: avoidHubs ? alternatePool.filter((airport) => !isHub(airport)) : alternatePool,
@@ -119,22 +133,21 @@ function failed(request: GeneratorRequest, problem: GeneratorProblem): Generator
 }
 
 /**
- * A cheap first cut of the pool: airports that a route of this length could
- * touch at all, widened by `marginNm` (for alternates).
+ * A cheap first cut of the pool: airports that a route of at most `budget`
+ * nautical miles could touch at all (and, for a loop, within the radius the
+ * user set), widened by `marginNm` (for alternates).
  */
 function reachOf(
   departure: GeneratorAirport,
   destination: GeneratorAirport | undefined,
-  stops: number,
-  legMax: number,
+  budget: number,
+  maxRadiusNm: number | undefined,
 ): (airport: GeneratorAirport, marginNm: number) => boolean {
-  const legs = stops + 1;
   if (destination === undefined) {
     // A loop never goes farther from its base than half its length.
-    const radius = legs * legMax * Half;
+    const radius = Math.min(budget * Half, maxRadiusNm ?? Number.POSITIVE_INFINITY);
     return (airport, margin) => greatCircleDistanceNm(departure, airport) <= radius + margin;
   }
-  const budget = legs * legMax;
   return (airport, margin) =>
     greatCircleDistanceNm(departure, airport) + greatCircleDistanceNm(airport, destination) <=
     budget + margin + margin;
@@ -152,9 +165,18 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
     const route = walk(plan, random);
     if (route !== undefined) routes.set(route.map((airport) => airport.ident).join(' '), route);
   }
-  const alternates = alternateFinder(plan);
+  const variations = new Map<string, number>();
+  const variationAt = (airport: GeneratorAirport): number => {
+    let variation = variations.get(airport.ident);
+    if (variation === undefined) {
+      variation = magneticVariation(airport, plan.plannedAt);
+      variations.set(airport.ident, variation);
+    }
+    return variation;
+  };
+  const alternates = alternateFinder(plan, variationAt);
   return [...routes.values()]
-    .map((route) => toCandidate(plan, route, alternates))
+    .map((route) => toCandidate(plan, route, alternates, variationAt))
     .sort((a, b) => b.score.total - a.score.total || identsOf(a).localeCompare(identsOf(b)))
     .slice(0, wanted);
 }
@@ -170,6 +192,7 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
   const end = destination ?? departure;
   const route = [departure];
   const used = new Set([departure.ident, end.ident]);
+  let flown = 0;
   const middle = (legMin + legMax) * Half;
   const halfRange = Math.max((legMax - legMin) * Half, 1);
 
@@ -184,6 +207,7 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
       if (leg < legMin || leg > legMax) continue;
       const toEnd = greatCircleDistanceNm(airport, end);
       if (toEnd > legsAfter * legMax) continue;
+      if (flown + leg + toEnd > plan.maxTotalNm) continue;
       if (legsAfter === 1 && toEnd < legMin) continue;
       if (destination !== undefined && toEndNow - toEnd < MinimumProgressShare * leg) continue;
       choices.push({ airport, leg });
@@ -196,18 +220,23 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
       random,
     );
     if (pick === undefined) return undefined;
+    flown += pick.leg;
     route.push(pick.airport);
     used.add(pick.airport.ident);
   }
   const last = route[route.length - 1] as GeneratorAirport;
   const finalLeg = greatCircleDistanceNm(last, end);
   if (finalLeg < legMin || finalLeg > legMax) return undefined;
+  if (flown + finalLeg > plan.maxTotalNm) return undefined;
   route.push(end);
   return route;
 }
 
 /** Alternates near a leg's destination, found once per destination. */
-function alternateFinder(plan: Plan): (leg: { from: string; to: GeneratorAirport }) => Alternate[] {
+function alternateFinder(
+  plan: Plan,
+  variationAt: (airport: GeneratorAirport) => number,
+): (leg: { from: string; to: GeneratorAirport }) => Alternate[] {
   const near = new Map<string, Alternate[]>();
   const radius = plan.aircraft.diversionNm;
   return ({ from, to }) => {
@@ -218,13 +247,15 @@ function alternateFinder(plan: Plan): (leg: { from: string; to: GeneratorAirport
         if (airport.ident === to.ident) continue;
         const distanceNm = greatCircleDistanceNm(to, airport);
         if (distanceNm > radius) continue;
+        const bearingTrue = initialCourseTrue(to, airport);
         list.push({
           ident: airport.ident,
           name: airport.name,
           latitude: airport.latitude,
           longitude: airport.longitude,
           distanceNm,
-          bearingTrue: initialCourseTrue(to, airport),
+          bearingTrue,
+          bearingMagnetic: toMagnetic(bearingTrue, variationAt(to)),
           longestRunwayMeters: usableRunwayMeters(airport, plan.aircraft),
         });
       }
@@ -241,25 +272,38 @@ function toCandidate(
   plan: Plan,
   route: readonly GeneratorAirport[],
   alternates: (leg: { from: string; to: GeneratorAirport }) => Alternate[],
+  variationAt: (airport: GeneratorAirport) => number,
 ): RouteCandidate {
+  const pairs = route.slice(1).map((to, index) => {
+    const from = route[index] as GeneratorAirport;
+    return { from, to, distanceNm: greatCircleDistanceNm(from, to) };
+  });
+  const schedule = scheduleLegs(pairs, plan.aircraft, plan.plannedAt);
   const legs: RouteLeg[] = [];
   const warnings: RouteWarning[] = [];
-  for (let index = 1; index < route.length; index += 1) {
-    const from = route[index - 1] as GeneratorAirport;
-    const to = route[index] as GeneratorAirport;
+  for (const [index, { from, to, distanceNm }] of pairs.entries()) {
+    const times = schedule.legs[index] as (typeof schedule.legs)[number];
     const legAlternates = alternates({ from: from.ident, to });
     if (legAlternates.length === 0) {
       warnings.push({
         code: WarningCode.noAlternate,
-        leg: index - 1,
+        leg: index,
         radiusNm: plan.aircraft.diversionNm,
       });
     }
+    if (times.dark) warnings.push({ code: WarningCode.darkLeg, leg: index });
+    const courseTrue = initialCourseTrue(from, to);
+    const variation = variationAt(from);
     legs.push({
       from: from.ident,
       to: to.ident,
-      distanceNm: greatCircleDistanceNm(from, to),
-      courseTrue: initialCourseTrue(from, to),
+      distanceNm,
+      courseTrue,
+      courseMagnetic: toMagnetic(courseTrue, variation),
+      variation,
+      departAt: times.departAt.toISOString(),
+      arriveAt: times.arriveAt.toISOString(),
+      minutes: times.minutes,
       alternates: legAlternates,
     });
   }
@@ -272,12 +316,18 @@ function toCandidate(
       warnings.push({ code: WarningCode.hubUsed, ident: airport.ident });
     }
     if (airport.closed) warnings.push({ code: WarningCode.closedAirport, ident: airport.ident });
+    if (airport.military) {
+      warnings.push({ code: WarningCode.militaryAirport, ident: airport.ident });
+    }
   }
+  const darkLegs = schedule.legs.filter((leg) => leg.dark).length;
   return {
     airports: route,
     legs,
     totalNm: legs.reduce((sum, leg) => sum + leg.distanceNm, 0),
-    score: score(plan, unique, legs),
+    flightMinutes: legs.reduce((sum, leg) => sum + leg.minutes, 0),
+    days: schedule.days,
+    score: score(plan, unique, legs, darkLegs),
     warnings,
   };
 }
@@ -290,7 +340,8 @@ function uniqueAirports(route: readonly GeneratorAirport[]): GeneratorAirport[] 
 export function score(
   plan: Pick<Plan, 'legMin' | 'legMax' | 'aircraft' | 'avoidHubs'>,
   airports: readonly GeneratorAirport[],
-  legs: readonly RouteLeg[],
+  legs: readonly Pick<RouteLeg, 'distanceNm' | 'alternates'>[],
+  darkLegs = 0,
 ): ScoreBreakdown {
   const middle = (plan.legMin + plan.legMax) * Half;
   const halfRange = Math.max((plan.legMax - plan.legMin) * Half, 1);
@@ -312,8 +363,9 @@ export function score(
     : 1;
   const alternates = mean(legs.map((leg) => (leg.alternates.length > 0 ? 1 : 0)));
   const spread = clamp01(meanPairwiseNm(airports) / plan.legMax);
+  const daylight = legs.length === 0 ? 1 : 1 - darkLegs / legs.length;
 
-  const parts = { legFit, variety, scenery, gaSuitability, alternates, spread };
+  const parts = { legFit, variety, scenery, gaSuitability, alternates, spread, daylight };
   let weighted = 0;
   let weights = 0;
   for (const key of Object.keys(ScoreWeight) as (keyof typeof ScoreWeight)[]) {
@@ -327,6 +379,7 @@ export function score(
     gaSuitability: asScore(gaSuitability),
     alternates: asScore(alternates),
     spread: asScore(spread),
+    daylight: asScore(daylight),
     total: asScore(weighted / weights),
   };
 }

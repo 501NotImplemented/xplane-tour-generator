@@ -1,6 +1,7 @@
 /**
- * The route generator (M3, slice 1): a form for the request, the candidates
- * the server returns with their score parts, legs, alternates and warnings.
+ * The route generator (M3): a form for the request, a choice of the test
+ * tours, and the candidates the server returns: a short description, score
+ * parts, legs with times, magnetic courses and alternates, and warnings.
  * The chosen candidate is drawn on the map of the Airports card.
  */
 import { useState } from 'react';
@@ -10,13 +11,17 @@ import {
   CommonKey,
   GeneratorLimit,
   RouteTopology,
+  TestPresets,
   type GeneratorResult,
   type RouteCandidate,
+  type TestPresetId,
 } from '@xtour/core';
 import { api } from './api-client';
 import {
   AircraftClassKeys,
   DefaultGeneratorForm,
+  PresetKeys,
+  fromPreset,
   problemKey,
   routeText,
   toRequestBody,
@@ -24,9 +29,10 @@ import {
   withAircraftClass,
   type GeneratorForm,
 } from './generator-form';
+import { alternatesText, formatUtc, legDescription, tourDescription } from './route-description';
 
-/** Courses are written with three digits: 045°. */
-const CourseDigits = 3;
+/** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
+const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
 
 export function GeneratorCard({
   selected,
@@ -35,13 +41,21 @@ export function GeneratorCard({
   selected: RouteCandidate | undefined;
   onSelect: (candidate: RouteCandidate | undefined) => void;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [form, setForm] = useState<GeneratorForm>(DefaultGeneratorForm);
+  const [preset, setPreset] = useState<TestPresetId | ''>('');
   const [result, setResult] = useState<GeneratorResult>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
   const update = (change: Partial<GeneratorForm>): void => setForm({ ...form, ...change });
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
+  const simulationOnly = TestPresets.find((item) => item.id === preset)?.simulationOnly ?? false;
+
+  const choosePreset = (id: TestPresetId | ''): void => {
+    setPreset(id);
+    const chosen = TestPresets.find((item) => item.id === id);
+    if (chosen) setForm(fromPreset(chosen));
+  };
 
   const generate = async (): Promise<void> => {
     setBusy(true);
@@ -60,6 +74,20 @@ export function GeneratorCard({
     }
   };
 
+  const checkbox = (
+    key: 'avoidHubs' | 'allowClosed' | 'allowMilitary' | 'sameCountry',
+    label: CommonKey,
+  ) => (
+    <label>
+      <input
+        type="checkbox"
+        checked={form[key]}
+        onChange={(event) => update({ [key]: event.target.checked })}
+      />{' '}
+      {t(label)}
+    </label>
+  );
+
   return (
     <section className="card generator">
       <h2>{t(CommonKey.generatorTitle)}</h2>
@@ -70,6 +98,20 @@ export function GeneratorCard({
           void generate();
         }}
       >
+        <label>
+          {t(CommonKey.generatorPreset)}{' '}
+          <select
+            value={preset}
+            onChange={(event) => choosePreset(event.target.value as TestPresetId | '')}
+          >
+            <option value="">{t(CommonKey.generatorPresetNone)}</option>
+            {TestPresets.map((item) => (
+              <option key={item.id} value={item.id}>
+                {t(PresetKeys[item.id])}
+              </option>
+            ))}
+          </select>
+        </label>
         <label>
           {t(CommonKey.generatorTopology)}{' '}
           <select
@@ -129,48 +171,67 @@ export function GeneratorCard({
             ))}
           </select>
         </label>
+        <label title={t(CommonKey.generatorPlannedAtHint)}>
+          {t(CommonKey.generatorPlannedAt)}{' '}
+          <input
+            type="datetime-local"
+            value={form.plannedAt}
+            onChange={(event) => update({ plannedAt: event.target.value })}
+          />
+        </label>
+        <label>
+          {t(CommonKey.generatorMaxTotal)}{' '}
+          <input
+            className="distance"
+            type="number"
+            min={1}
+            value={form.maxTotalNm}
+            onChange={(event) => update({ maxTotalNm: event.target.value })}
+          />
+        </label>
+        {!pointToPoint && (
+          <label>
+            {t(CommonKey.generatorMaxRadius)}{' '}
+            <input
+              className="distance"
+              type="number"
+              min={1}
+              value={form.maxRadiusNm}
+              onChange={(event) => update({ maxRadiusNm: event.target.value })}
+            />
+          </label>
+        )}
         <label title={t(CommonKey.generatorSeedHint)}>
           {t(CommonKey.generatorSeed)}{' '}
           <input value={form.seed} onChange={(event) => update({ seed: event.target.value })} />
         </label>
-        <label>
-          <input
-            type="checkbox"
-            checked={form.avoidHubs}
-            onChange={(event) => update({ avoidHubs: event.target.checked })}
-          />{' '}
-          {t(CommonKey.generatorAvoidHubs)}
-        </label>
-        <label>
-          <input
-            type="checkbox"
-            checked={form.allowClosed}
-            onChange={(event) => update({ allowClosed: event.target.checked })}
-          />{' '}
-          {t(CommonKey.generatorAllowClosed)}
-        </label>
-        <label>
-          <input
-            type="checkbox"
-            checked={form.sameCountry}
-            onChange={(event) => update({ sameCountry: event.target.checked })}
-          />{' '}
-          {t(CommonKey.generatorSameCountry)}
-        </label>
+        {checkbox('avoidHubs', CommonKey.generatorAvoidHubs)}
+        {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
+        {checkbox('allowMilitary', CommonKey.generatorAllowMilitary)}
+        {checkbox('sameCountry', CommonKey.generatorSameCountry)}
         <button type="submit" disabled={busy}>
           {busy ? t(CommonKey.generatorGenerating) : t(CommonKey.generatorGenerate)}
         </button>
       </form>
 
+      {simulationOnly && <p className="warning-text">{t(CommonKey.generatorSimulationOnly)}</p>}
       {error && <p className="error">{t(CommonKey.generatorFailed, { error })}</p>}
       {result?.problem && <p className="error">{t(problemKey(result.problem))}</p>}
       {result && (
         <p className="muted">
-          {t(CommonKey.generatorSeedUsed, { seed: result.request.seed })}{' '}
+          {t(CommonKey.generatorSeedUsed, {
+            seed: result.request.seed,
+            time: formatUtc(result.request.plannedAt, i18n.language),
+          })}{' '}
           <button
             type="button"
             className="link"
-            onClick={() => update({ seed: String(result.request.seed) })}
+            onClick={() =>
+              update({
+                seed: String(result.request.seed),
+                plannedAt: result.request.plannedAt.slice(0, MinutePrecision),
+              })
+            }
           >
             {t(CommonKey.generatorKeepSeed)}
           </button>
@@ -182,6 +243,7 @@ export function GeneratorCard({
             <Candidate
               key={index}
               candidate={candidate}
+              topology={result.request.topology}
               selected={candidate === selected}
               onSelect={() => onSelect(candidate)}
             />
@@ -194,14 +256,16 @@ export function GeneratorCard({
 
 function Candidate({
   candidate,
+  topology,
   selected,
   onSelect,
 }: {
   candidate: RouteCandidate;
+  topology: RouteTopology;
   selected: boolean;
   onSelect: () => void;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { score } = candidate;
   return (
     <li className={selected ? 'selected' : undefined}>
@@ -228,6 +292,7 @@ function Candidate({
       )}
       {selected && (
         <>
+          <p>{tourDescription(candidate, topology, t)}</p>
           <p className="muted">
             {t(CommonKey.generatorScoreParts, {
               legFit: Math.round(score.legFit),
@@ -236,28 +301,20 @@ function Candidate({
               gaSuitability: Math.round(score.gaSuitability),
               alternates: Math.round(score.alternates),
               spread: Math.round(score.spread),
+              daylight: Math.round(score.daylight),
             })}
           </p>
-          <ul className="legs">
+          <ol className="legs">
             {candidate.legs.map((leg, index) => (
               <li key={index}>
-                {t(CommonKey.generatorLeg, {
-                  from: leg.from,
-                  to: leg.to,
-                  distance: Math.round(leg.distanceNm),
-                  course: String(Math.round(leg.courseTrue)).padStart(CourseDigits, '0'),
-                })}
+                {legDescription(leg, candidate, t, i18n.language)}
                 <span className="muted">
                   {' · '}
-                  {leg.alternates.length > 0
-                    ? t(CommonKey.generatorAlternates, {
-                        list: leg.alternates.map((alternate) => alternate.ident).join(', '),
-                      })
-                    : t(CommonKey.generatorNoAlternates)}
+                  {alternatesText(leg, t)}
                 </span>
               </li>
             ))}
-          </ul>
+          </ol>
         </>
       )}
     </li>

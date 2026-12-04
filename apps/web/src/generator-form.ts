@@ -1,6 +1,6 @@
 /**
- * The generator card's form (M3, slice 1) and the words for what comes back:
- * kept apart from the component so they can be tested without a page.
+ * The generator card's form (M3) and the words for what comes back: kept
+ * apart from the component so they can be tested without a page.
  */
 import type { TFunction } from 'i18next';
 import {
@@ -10,10 +10,12 @@ import {
   GeneratorLimit,
   GeneratorProblem,
   RouteTopology,
+  TestPresetId,
   WarningCode,
-  type GeneratorRequest,
+  type GeneratorRequestInput,
   type RouteCandidate,
   type RouteWarning,
+  type TestPreset,
 } from '@xtour/core';
 
 export interface GeneratorForm {
@@ -24,8 +26,14 @@ export interface GeneratorForm {
   readonly aircraftClass: AircraftClassId;
   /** Empty: the server draws a new seed. Digits: that seed. Text: a seed made from it. */
   readonly seed: string;
+  /** "YYYY-MM-DDTHH:mm" in UTC (a datetime-local field); empty: now. */
+  readonly plannedAt: string;
+  /** Nautical miles; empty: no limit. */
+  readonly maxTotalNm: string;
+  readonly maxRadiusNm: string;
   readonly avoidHubs: boolean;
   readonly allowClosed: boolean;
+  readonly allowMilitary: boolean;
   /** Stops and alternates only in the departure's country. */
   readonly sameCountry: boolean;
 }
@@ -37,14 +45,17 @@ export const DefaultGeneratorForm: GeneratorForm = {
   stops: GeneratorLimit.defaultStops,
   aircraftClass: AircraftClassId.lightPiston,
   seed: '',
+  plannedAt: '',
+  maxTotalNm: '',
+  maxRadiusNm: '',
   avoidHubs: AircraftClasses[AircraftClassId.lightPiston].avoidHubs,
   allowClosed: false,
+  allowMilitary: false,
   sameCountry: false,
 };
 
-export type GeneratorRequestBody = Omit<GeneratorRequest, 'seed'> & {
-  readonly seed?: number | string;
-};
+/** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the field's format). */
+const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
 
 /** A new aircraft class brings its own default for avoiding hubs. */
 export function withAircraftClass(
@@ -54,22 +65,54 @@ export function withAircraftClass(
   return { ...form, aircraftClass, avoidHubs: AircraftClasses[aircraftClass].avoidHubs };
 }
 
+/**
+ * The form filled from a test preset. The presets keep to the country of
+ * their base, which the form says as "stay in the departure's country".
+ */
+export function fromPreset(preset: TestPreset): GeneratorForm {
+  const request = preset.request;
+  return {
+    ...withAircraftClass(DefaultGeneratorForm, request.aircraftClass),
+    topology: request.topology,
+    departure: request.departure,
+    destination: request.destination ?? '',
+    stops: request.stops,
+    seed: request.seed === undefined ? '' : String(request.seed),
+    plannedAt: request.plannedAt?.slice(0, MinutePrecision) ?? '',
+    allowClosed: request.allowClosed ?? false,
+    sameCountry: (request.countries?.length ?? 0) > 0,
+    ...(request.avoidHubs === undefined ? {} : { avoidHubs: request.avoidHubs }),
+  };
+}
+
+const positive = (text: string): number | undefined => {
+  const value = Number(text);
+  return text.trim() !== '' && Number.isFinite(value) && value > 0 ? value : undefined;
+};
+
 /** The request for the server; `departureCountry` is needed only for `sameCountry`. */
 export function toRequestBody(
   form: GeneratorForm,
   departureCountry: string | null | undefined,
-): GeneratorRequestBody {
+): GeneratorRequestInput {
   const seed = form.seed.trim();
   const destination = form.destination.trim().toUpperCase();
+  const loop = form.topology === RouteTopology.radialLoop;
+  const maxTotalNm = positive(form.maxTotalNm);
+  const maxRadiusNm = loop ? positive(form.maxRadiusNm) : undefined;
   return {
     topology: form.topology,
     departure: form.departure.trim().toUpperCase(),
-    ...(form.topology === RouteTopology.pointToPoint && destination !== '' ? { destination } : {}),
+    ...(!loop && destination !== '' ? { destination } : {}),
     stops: form.stops,
     aircraftClass: form.aircraftClass,
     avoidHubs: form.avoidHubs,
     allowClosed: form.allowClosed,
+    allowMilitary: form.allowMilitary,
+    ...(maxTotalNm === undefined ? {} : { maxTotalNm }),
+    ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
     ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
+    ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
     ...(seed === '' ? {} : { seed: /^\d+$/.test(seed) ? Number(seed) : seed }),
   };
 }
@@ -80,16 +123,18 @@ export function routeText(candidate: RouteCandidate): string {
 }
 
 export function warningText(warning: RouteWarning, t: TFunction): string {
+  const leg = (warning.leg ?? 0) + 1;
   switch (warning.code) {
     case WarningCode.noAlternate:
-      return t(CommonKey.generatorWarningNoAlternate, {
-        leg: (warning.leg ?? 0) + 1,
-        radius: warning.radiusNm,
-      });
+      return t(CommonKey.generatorWarningNoAlternate, { leg, radius: warning.radiusNm });
     case WarningCode.hubUsed:
       return t(CommonKey.generatorWarningHubUsed, { ident: warning.ident });
     case WarningCode.closedAirport:
       return t(CommonKey.generatorWarningClosed, { ident: warning.ident });
+    case WarningCode.darkLeg:
+      return t(CommonKey.generatorWarningDark, { leg });
+    case WarningCode.militaryAirport:
+      return t(CommonKey.generatorWarningMilitary, { ident: warning.ident });
   }
 }
 
@@ -111,4 +156,10 @@ export const AircraftClassKeys: Readonly<Record<AircraftClassId, CommonKey>> = {
   [AircraftClassId.turboprop]: CommonKey.generatorClassTurboprop,
   [AircraftClassId.regionalTurboprop]: CommonKey.generatorClassRegionalTurboprop,
   [AircraftClassId.jet]: CommonKey.generatorClassJet,
+};
+
+export const PresetKeys: Readonly<Record<TestPresetId, CommonKey>> = {
+  [TestPresetId.alaska]: CommonKey.generatorPresetAlaska,
+  [TestPresetId.ukraine]: CommonKey.generatorPresetUkraine,
+  [TestPresetId.germany]: CommonKey.generatorPresetGermany,
 };

@@ -27,6 +27,7 @@ function field(
     airportType: 'small_airport',
     scheduledService: false,
     installedScenery: false,
+    military: false,
     runways: [{ lengthMeters: 900, surface: 'grass' }],
     ...extra,
   };
@@ -49,10 +50,18 @@ const loop: GeneratorRequest = {
   stops: 4,
   aircraftClass: AircraftClassId.lightPiston,
   seed: 42,
+  /** A June morning in Ukraine (09:00 local): the whole loop fits in daylight. */
+  plannedAt: '2027-06-15T06:00:00.000Z',
 };
 
 function idents(result: ReturnType<typeof generateRoutes>): string[][] {
   return result.candidates.map((candidate) => candidate.airports.map((airport) => airport.ident));
+}
+
+/** The value, or a failed test when it is missing. */
+function present<T>(value: T | undefined): T {
+  if (value === undefined) throw new Error('expected a value');
+  return value;
 }
 
 describe('route generator', () => {
@@ -226,6 +235,59 @@ describe('route generator', () => {
     for (const candidate of generateRoutes({ ...loop, countries: ['UA'] }, pool).candidates) {
       expect(candidate.airports.every((airport) => airport.isoCountry === 'UA')).toBe(true);
     }
+  });
+
+  it('leaves military airfields out unless allowed, and names them when used', () => {
+    const pool = grid().map((airport, index) =>
+      index % 2 === 0 && airport.ident !== 'G6-6' ? { ...airport, military: true } : airport,
+    );
+    const military = new Set(pool.filter((a) => a.military).map((a) => a.ident));
+    for (const candidate of generateRoutes(loop, pool).candidates) {
+      expect(candidate.airports.some((airport) => military.has(airport.ident))).toBe(false);
+      for (const leg of candidate.legs) {
+        expect(leg.alternates.some((alternate) => military.has(alternate.ident))).toBe(false);
+      }
+    }
+    const allowed = generateRoutes({ ...loop, allowMilitary: true }, pool).candidates;
+    expect(
+      allowed.some((c) => c.warnings.some((w) => w.code === WarningCode.militaryAirport)),
+    ).toBe(true);
+  });
+
+  it('keeps to the longest total and to the loop radius', () => {
+    const short = generateRoutes({ ...loop, maxTotalNm: 300 }, grid()).candidates;
+    expect(short.length).toBeGreaterThan(0);
+    for (const candidate of short) expect(candidate.totalNm).toBeLessThanOrEqual(300);
+    const base = present(grid().find((airport) => airport.ident === 'G6-6'));
+    const near = generateRoutes({ ...loop, maxRadiusNm: 70 }, grid()).candidates;
+    expect(near.length).toBeGreaterThan(0);
+    for (const candidate of near) {
+      for (const airport of candidate.airports) {
+        expect(greatCircleDistanceNm(base, airport)).toBeLessThanOrEqual(70);
+      }
+    }
+  });
+
+  it('gives legs times, magnetic courses and a daylight part of the score', () => {
+    const candidate = present(generateRoutes(loop, grid()).candidates[0]);
+    const leg = present(candidate.legs[0]);
+    expect(leg.departAt).toBe(loop.plannedAt);
+    expect(leg.variation).toBeGreaterThan(0); // east in Ukraine
+    expect(leg.courseMagnetic).toBeCloseTo((leg.courseTrue - leg.variation + 360) % 360, 6);
+    expect(candidate.flightMinutes).toBe(candidate.legs.reduce((sum, l) => sum + l.minutes, 0));
+    expect(candidate.score.daylight).toBe(100);
+    expect(candidate.days).toBe(1);
+  });
+
+  it('marks VFR legs flown in the dark', () => {
+    // Above 78°N on the winter solstice the sun does not come up at all.
+    const arctic = grid().map((airport) => ({ ...airport, latitude: airport.latitude + 31 }));
+    const dark = generateRoutes(
+      { ...loop, plannedAt: '2026-12-21T11:00:00.000Z', legMinNm: 20, legMaxNm: 60 },
+      arctic,
+    ).candidates[0];
+    expect(dark?.warnings.some((warning) => warning.code === WarningCode.darkLeg)).toBe(true);
+    expect(dark?.score.daylight).toBe(0);
   });
 
   it('names what is wrong with the request', () => {

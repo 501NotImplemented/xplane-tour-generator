@@ -18,6 +18,7 @@ import {
   type FrequencyDetail,
   type GeneratorAirport,
   type GeneratorRunway,
+  isMilitaryAirfield,
 } from '@xtour/core';
 import type { SurfaceCategory } from '../apt-dat/apt-dat.constants';
 import type { AirportKind, AptAirport, RunwayKind } from '../apt-dat/apt-dat-types';
@@ -201,7 +202,8 @@ export class AirportDatabase {
       .prepare(
         `SELECT a.id, a.ident, a.name, a.latitude, a.longitude, a.kind, a.closed, a.iso_country,
                 a.installed_scenery, o.type AS airport_type,
-                coalesce(o.scheduled_service, 0) AS scheduled_service
+                coalesce(o.scheduled_service, 0) AS scheduled_service,
+                o.name AS ourairports_name, o.keywords
          FROM airports a LEFT JOIN ourairports o ON o.id = a.ourairports_id
          WHERE a.effective = 1 AND a.kind = 'land'`,
       )
@@ -217,6 +219,7 @@ export class AirportDatabase {
       airportType: row.airport_type,
       scheduledService: row.scheduled_service === 1,
       installedScenery: row.installed_scenery === 1,
+      military: isMilitaryAirfield(row.ident, [row.name, row.ourairports_name, row.keywords]),
       runways: runways.get(row.id) ?? [],
     }));
   }
@@ -483,6 +486,8 @@ interface PoolRow {
   installed_scenery: number;
   airport_type: string | null;
   scheduled_service: number;
+  ourairports_name: string | null;
+  keywords: string | null;
 }
 
 interface MapRow {

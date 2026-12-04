@@ -13,6 +13,7 @@ const airport = (ident: string, longitude: number, latitude: number): GeneratorA
   airportType: 'small_airport',
   scheduledService: false,
   installedScenery: false,
+  military: false,
   runways: [],
 });
 
@@ -23,36 +24,34 @@ const alternate = (ident: string, longitude: number, latitude: number) => ({
   longitude,
   distanceNm: 10,
   bearingTrue: 90,
+  bearingMagnetic: 87,
   longestRunwayMeters: 800,
+});
+
+const leg = (from: string, to: string, alternates: ReturnType<typeof alternate>[]) => ({
+  from,
+  to,
+  distanceNm: 50,
+  courseTrue: 90,
+  courseMagnetic: 87,
+  variation: 3,
+  departAt: '2027-06-15T08:00:00.000Z',
+  arriveAt: '2027-06-15T08:42:00.000Z',
+  minutes: 42,
+  alternates,
 });
 
 const base = airport('EDFE', 8.6, 49.9);
 const loop: RouteCandidate = {
   airports: [base, airport('EDFM', 8.5, 49.5), airport('EDGS', 8.1, 50.7), base],
   legs: [
-    {
-      from: 'EDFE',
-      to: 'EDFM',
-      distanceNm: 25,
-      courseTrue: 190,
-      alternates: [alternate('EDFZ', 8.2, 49.9)],
-    },
-    {
-      from: 'EDFM',
-      to: 'EDGS',
-      distanceNm: 75,
-      courseTrue: 340,
-      alternates: [alternate('EDFE', 8.6, 49.9)],
-    },
-    {
-      from: 'EDGS',
-      to: 'EDFE',
-      distanceNm: 60,
-      courseTrue: 140,
-      alternates: [alternate('EDFZ', 8.2, 49.9), alternate('EDKV', 7.0, 50.9)],
-    },
+    leg('EDFE', 'EDFM', [alternate('EDFZ', 8.2, 49.9)]),
+    leg('EDFM', 'EDGS', [alternate('EDFE', 8.6, 49.9)]),
+    leg('EDGS', 'EDFE', [alternate('EDFZ', 8.2, 49.9), alternate('EDKV', 7.0, 50.9)]),
   ],
   totalNm: 160,
+  flightMinutes: 126,
+  days: 1,
   score: {
     legFit: 1,
     variety: 1,
@@ -60,6 +59,7 @@ const loop: RouteCandidate = {
     gaSuitability: 1,
     alternates: 1,
     spread: 1,
+    daylight: 1,
     total: 1,
   },
   warnings: [],

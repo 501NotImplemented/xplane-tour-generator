@@ -28,6 +28,10 @@ export interface AircraftClass {
   readonly diversionNm: number;
   /** VFR GA classes stay away from hubs by default (section 5). */
   readonly avoidHubs: boolean;
+  /** Typical cruise true airspeed, knots: for leg times only. */
+  readonly cruiseKts: number;
+  /** Flown VFR: legs keep to civil daylight (section 4). */
+  readonly visualRules: boolean;
 }
 
 /** The five built-in classes of section 8: editable defaults, not aircraft data. */
@@ -39,6 +43,8 @@ export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> =
     legNm: { min: 20, max: 100 },
     diversionNm: 30,
     avoidHubs: true,
+    cruiseKts: 85,
+    visualRules: true,
   },
   [AircraftClassId.lightPiston]: {
     id: AircraftClassId.lightPiston,
@@ -47,6 +53,8 @@ export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> =
     legNm: { min: 40, max: 150 },
     diversionNm: 50,
     avoidHubs: true,
+    cruiseKts: 110,
+    visualRules: true,
   },
   [AircraftClassId.turboprop]: {
     id: AircraftClassId.turboprop,
@@ -55,6 +63,8 @@ export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> =
     legNm: { min: 60, max: 250 },
     diversionNm: 60,
     avoidHubs: true,
+    cruiseKts: 150,
+    visualRules: true,
   },
   [AircraftClassId.regionalTurboprop]: {
     id: AircraftClassId.regionalTurboprop,
@@ -63,6 +73,8 @@ export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> =
     legNm: { min: 100, max: 400 },
     diversionNm: 80,
     avoidHubs: false,
+    cruiseKts: 270,
+    visualRules: false,
   },
   [AircraftClassId.jet]: {
     id: AircraftClassId.jet,
@@ -71,6 +83,8 @@ export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> =
     legNm: { min: 200, max: 1500 },
     diversionNm: 120,
     avoidHubs: false,
+    cruiseKts: 430,
+    visualRules: false,
   },
 };
 
@@ -97,10 +111,7 @@ export const HubType = {
   medium: 'medium_airport',
 } as const;
 
-/**
- * Weights of the P0 baseline score (section 4), balanced. Daylight fit
- * joins when the daylight calculation exists.
- */
+/** Weights of the P0 baseline score (section 4), balanced. */
 export const ScoreWeight = {
   legFit: 1,
   variety: 1,
@@ -108,6 +119,7 @@ export const ScoreWeight = {
   gaSuitability: 1,
   alternates: 1,
   spread: 1,
+  daylight: 1,
 } as const;
 
 export const ScoreScale = 100;
@@ -127,3 +139,19 @@ export const MinimumProgressShare = 0.3;
 
 /** Runway length buckets (meters) for the variety part of the score. */
 export const SizeBuckets: readonly number[] = [800, 1500, 2500];
+
+/**
+ * Leg times (section 4, daylight). A leg takes its distance at cruise speed
+ * plus a fixed allowance for taxi, climb and the circuit; the next leg
+ * starts after a turnaround. VFR legs wait for civil daylight at both ends;
+ * a wait this long or longer counts as a night stop.
+ */
+export const Schedule = {
+  legOverheadMinutes: 15,
+  turnaroundMinutes: 45,
+  /** Look for daylight in steps of this many minutes… */
+  daylightStepMinutes: 10,
+  /** …at most this far ahead (two nights), else the leg is flown in the dark. */
+  daylightSearchHours: 48,
+  nightStopHours: 6,
+} as const;

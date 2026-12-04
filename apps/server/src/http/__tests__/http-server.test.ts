@@ -126,6 +126,7 @@ const generatorPool: GeneratorAirport[] = ['XA', 'XB', 'XC'].map((ident, index) 
   airportType: 'small_airport',
   scheduledService: false,
   installedScenery: false,
+  military: false,
   runways: [{ lengthMeters: 900, surface: 'grass' }],
 }));
 
@@ -338,11 +339,13 @@ describe('HTTP server', () => {
       stops: 1,
       aircraftClass: 'light-piston',
       seed: 'test',
+      plannedAt: '2027-06-15T06:00:00Z',
     };
     const first = await generate(request);
     expect(first.statusCode).toBe(200);
     const result = first.json<GeneratorResult>();
     expect(result.request.seed).toBe(seedFromText('test'));
+    expect(result.request.plannedAt).toBe('2027-06-15T06:00:00.000Z');
     expect(result.candidates[0]?.airports.map((airport) => airport.ident)).toEqual([
       'XA',
       'XB',
@@ -350,6 +353,7 @@ describe('HTTP server', () => {
     ]);
     expect((await generate(request)).json()).toEqual(result);
     expect((await generate({ ...request, aircraftClass: 'balloon' })).statusCode).toBe(400);
+    expect((await generate({ ...request, plannedAt: 'tomorrow' })).statusCode).toBe(400);
     await server.close();
   });
 });
