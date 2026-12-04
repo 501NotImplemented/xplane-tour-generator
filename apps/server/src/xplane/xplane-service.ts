@@ -1,19 +1,31 @@
 /**
  * What the application does with X-Plane (M6): install or update the plugin,
  * ask the simulator which airports its navigation data knows, and load a
- * tour leg's flight plan into the aircraft's FMS/GPS. The transport is the
- * plugin link; the status the UI shows comes from the tracker.
+ * tour leg's flight plan into the aircraft's FMS/GPS; start a new flight at a
+ * leg's departure (M8). The transport is the plugin link; the status the UI
+ * shows comes from the tracker.
  */
 import {
+  FlightTimeKind,
+  defaultStart,
+  initFlightOutcome,
+  initFlightSpec,
   legFms,
+  type AirportStarts,
   type FindAirportsResponse,
+  type FlyLegRequest,
+  type FlyLegResponse,
+  type LegStartsResponse,
   type LoadLegResponse,
   type Tour,
   type TourStop,
+  type XPlaneAircraft,
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import {
   FindAirportsResultSchema,
+  InitFlightResultSchema,
+  InitFlightTimeoutMs,
   PluginCommandKind,
   type PluginCommand,
   type PluginManifest,
@@ -25,6 +37,9 @@ export const XPlaneServiceErrorCode = {
   noSuchTour: 'no-such-tour',
   noSuchLeg: 'no-such-leg',
   badAnswer: 'bad-answer',
+  noSuchAirport: 'no-such-airport',
+  noStart: 'no-start',
+  noAircraft: 'no-aircraft',
 } as const;
 export type XPlaneServiceErrorCode =
   (typeof XPlaneServiceErrorCode)[keyof typeof XPlaneServiceErrorCode];
@@ -44,9 +59,13 @@ export interface XPlaneServiceOptions {
   readonly installer: Pick<PluginInstaller, 'state' | 'install'>;
   readonly link: {
     readonly connectedPlugin: unknown;
-    command(command: PluginCommand): Promise<unknown>;
+    command(command: PluginCommand, timeoutMs?: number): Promise<unknown>;
   };
   readonly tours?: { get(id: string): Promise<Tour | undefined> };
+  /** Ramps and runways of an airport, from the airport database. */
+  readonly airportStarts?: (ident: string) => AirportStarts | undefined;
+  /** The aircraft of the last recorded flight, when X-Plane reports none. */
+  readonly lastAircraft?: () => Promise<XPlaneAircraft | null>;
   /** (Re)writes connection.json; resolves whether the plugin folder exists. */
   readonly writeConnectionFile: () => Promise<boolean>;
   /** The status changed: tell the UI. */
@@ -100,6 +119,83 @@ export class XPlaneService {
 
   /** Loads one leg of a tour (0-based) into the pilot's FMS/GPS. */
   async loadLeg(tourId: string, legIndex: number): Promise<LoadLegResponse> {
+    const { from, to, leg } = await this.leg(tourId, legIndex);
+    await this.options.link.command({
+      command: PluginCommandKind.loadFlightPlan,
+      fms: legFms(from, to, leg, this.options.now()),
+    });
+    return { from: from.ident, to: to.ident };
+  }
+
+  /** Where the leg's flight can start, the start chosen by default and the aircraft. */
+  async legStarts(tourId: string, legIndex: number): Promise<LegStartsResponse> {
+    const { from } = await this.leg(tourId, legIndex);
+    const starts = this.starts(from.ident);
+    const aircraft = await this.aircraft();
+    return {
+      starts,
+      suggested: defaultStart(starts, aircraft?.maxWeightKg ?? null) ?? null,
+      aircraftPath: aircraft?.relativePath ?? null,
+    };
+  }
+
+  /**
+   * Starts a new flight at the leg's departure (XPLMInitFlight, X-Plane
+   * 12.4+), then loads the leg into the FMS/GPS. X-Plane's refusals come
+   * back as the outcome, not as an error, so the UI can say how to fix them.
+   */
+  async flyLeg(request: FlyLegRequest): Promise<FlyLegResponse> {
+    const { from, to, leg } = await this.leg(request.tourId, request.leg);
+    const aircraft = await this.aircraft();
+    if (aircraft === null || aircraft.relativePath === '') {
+      throw new XPlaneServiceError(
+        XPlaneServiceErrorCode.noAircraft,
+        'Load an aircraft in X-Plane first: the new flight uses it.',
+      );
+    }
+    const start = request.start ?? defaultStart(this.starts(from.ident), aircraft.maxWeightKg);
+    if (start === undefined) {
+      throw new XPlaneServiceError(
+        XPlaneServiceErrorCode.noStart,
+        `${from.ident} has no ramp or runway to start from.`,
+      );
+    }
+    const at = request.time === FlightTimeKind.planned ? new Date(leg.departAt) : null;
+    const flight = initFlightSpec({
+      aircraftPath: aircraft.relativePath,
+      airport: from.ident,
+      start,
+      at,
+    });
+    const answer = InitFlightResultSchema.safeParse(
+      await this.options.link.command(
+        {
+          command: PluginCommandKind.initFlight,
+          flight: JSON.stringify(flight),
+          fms: legFms(from, to, leg, this.options.now()),
+        },
+        InitFlightTimeoutMs,
+      ),
+    );
+    if (!answer.success) {
+      throw new XPlaneServiceError(
+        XPlaneServiceErrorCode.badAnswer,
+        'The plugin answered something unexpected.',
+      );
+    }
+    return {
+      outcome: initFlightOutcome(answer.data.code),
+      from: from.ident,
+      to: to.ident,
+      start,
+      aircraftPath: aircraft.relativePath,
+    };
+  }
+
+  private async leg(
+    tourId: string,
+    legIndex: number,
+  ): Promise<{ from: TourStop; to: TourStop; leg: Tour['legs'][number] }> {
     const tour = await this.options.tours?.get(tourId);
     if (tour === undefined) {
       throw new XPlaneServiceError(XPlaneServiceErrorCode.noSuchTour, 'No such tour.');
@@ -110,10 +206,22 @@ export class XPlaneService {
     if (leg === undefined || from === undefined || to === undefined) {
       throw new XPlaneServiceError(XPlaneServiceErrorCode.noSuchLeg, 'The tour has no such leg.');
     }
-    await this.options.link.command({
-      command: PluginCommandKind.loadFlightPlan,
-      fms: legFms(from, to, leg, this.options.now()),
-    });
-    return { from: from.ident, to: to.ident };
+    return { from, to, leg };
+  }
+
+  private starts(ident: string): AirportStarts {
+    const starts = this.options.airportStarts?.(ident);
+    if (starts === undefined) {
+      throw new XPlaneServiceError(
+        XPlaneServiceErrorCode.noSuchAirport,
+        `${ident} is not in the airport database.`,
+      );
+    }
+    return starts;
+  }
+
+  /** X-Plane's current aircraft, else the last recorded one. */
+  private async aircraft(): Promise<XPlaneAircraft | null> {
+    return this.status().aircraft ?? (await this.options.lastAircraft?.()) ?? null;
   }
 }

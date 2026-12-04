@@ -226,6 +226,24 @@ export const Migrations: readonly Migration[] = [
       CREATE INDEX airports_effective_iso_country ON airports(effective, iso_country);
     `,
   },
+  {
+    version: 4,
+    description: 'ramp starts (apt.dat row 1300), for starting a flight at a parking spot',
+    // The next refresh reads every apt.dat again to fill the new table.
+    sql: `
+      CREATE TABLE start_locations (
+        airport_id     INTEGER NOT NULL REFERENCES airports(id) ON DELETE CASCADE,
+        name           TEXT    NOT NULL,
+        type           TEXT    NOT NULL,          -- gate | hangar | tie_down | misc
+        aircraft_types TEXT    NOT NULL,
+        latitude       REAL    NOT NULL,
+        longitude      REAL    NOT NULL,
+        heading        REAL    NOT NULL
+      );
+      CREATE INDEX start_locations_airport ON start_locations(airport_id);
+      UPDATE data_sources SET modified_ms = -1;
+    `,
+  },
 ];
 
 /** Brings the database up to the newest schema; returns the version reached. */

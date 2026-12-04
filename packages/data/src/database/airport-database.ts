@@ -11,6 +11,8 @@ import {
   hasActiveFilters,
   AirportMapFlag,
   type AirportDetail,
+  type AirportStarts,
+  type RampStart,
   type AirportMapPoint,
   type AirportSearchFilters,
   type AirportSummary,
@@ -282,6 +284,35 @@ export class AirportDatabase {
       })),
       frequencies,
       sceneryPacks: packs.map((pack) => ({ packName: pack.packName, kind: pack.kind })),
+    };
+  }
+
+  /** Where a flight can start at the airport X-Plane uses for the ident (M8). */
+  airportStarts(ident: string): AirportStarts | undefined {
+    const row = this.database
+      .prepare('SELECT id FROM airports WHERE ident = ? AND effective = 1')
+      .get(ident) as { id: number } | undefined;
+    if (row === undefined) return undefined;
+    const ramps = this.database
+      .prepare(
+        `SELECT name, type, aircraft_types AS aircraftTypes FROM start_locations
+         WHERE airport_id = ? ORDER BY rowid`,
+      )
+      .all(row.id) as unknown as RampStart[];
+    const runways = this.database
+      .prepare(
+        `SELECT end1_number, end2_number FROM runways
+         WHERE airport_id = ? AND kind <> 'helipad' ORDER BY length_m DESC`,
+      )
+      .all(row.id) as unknown as { end1_number: string; end2_number: string | null }[];
+    return {
+      ident,
+      ramps: ramps.map((ramp) => ({ ...ramp })),
+      runways: runways.flatMap((runway) =>
+        runway.end2_number === null
+          ? [runway.end1_number]
+          : [runway.end1_number, runway.end2_number],
+      ),
     };
   }
 
@@ -647,6 +678,7 @@ class AirportImportTransaction implements AirportImport {
   private readonly insertAirport: StatementSync;
   private readonly insertRunway: StatementSync;
   private readonly insertFrequency: StatementSync;
+  private readonly insertStart: StatementSync;
   private readonly insertSearch: StatementSync;
   private count = 0;
   private open = true;
@@ -672,6 +704,10 @@ class AirportImportTransaction implements AirportImport {
     );
     this.insertFrequency = database.prepare(
       'INSERT INTO frequencies (airport_id, kind, megahertz, name) VALUES (?, ?, ?, ?)',
+    );
+    this.insertStart = database.prepare(
+      `INSERT INTO start_locations (airport_id, name, type, aircraft_types, latitude, longitude,
+         heading) VALUES (?, ?, ?, ?, ?, ?, ?)`,
     );
     this.insertSearch = database.prepare(
       'INSERT INTO airport_search (rowid, codes, names) VALUES (?, ?, ?)',
@@ -752,6 +788,17 @@ class AirportImportTransaction implements AirportImport {
         second?.latitude ?? null,
         second?.longitude ?? null,
         second?.displacedThresholdMeters ?? null,
+      );
+    }
+    for (const start of airport.startLocations) {
+      this.insertStart.run(
+        id,
+        start.name,
+        start.type,
+        start.aircraftTypes,
+        start.latitude,
+        start.longitude,
+        start.headingDegrees,
       );
     }
     for (const frequency of airport.frequencies) {

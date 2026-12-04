@@ -511,7 +511,8 @@ input[type='search'] {
 
 /* ------------------------------------------------------- confirm dialog */
 
-dialog.confirm {
+dialog.confirm,
+dialog.fly-leg {
   max-width: min(440px, 92vw);
   padding: 20px 24px;
   border: 1px solid var(--rule);
@@ -520,12 +521,40 @@ dialog.confirm {
   color: var(--ink);
 }
 
-dialog.confirm::backdrop {
+dialog.confirm::backdrop,
+dialog.fly-leg::backdrop {
   background: var(--scrim);
 }
 
 dialog.confirm p {
   margin: 0 0 20px;
+}
+
+/* Fly this leg: the same frame, with a form. */
+dialog.fly-leg h3 {
+  margin: 0 0 6px;
+}
+
+dialog.fly-leg form {
+  display: grid;
+  gap: 12px;
+}
+
+dialog.fly-leg p,
+dialog.fly-leg fieldset {
+  margin: 0;
+}
+
+dialog.fly-leg fieldset {
+  display: grid;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+}
+
+dialog.fly-leg label:not(.choice) {
+  display: grid;
+  gap: 4px;
 }
 
 .confirm-buttons {

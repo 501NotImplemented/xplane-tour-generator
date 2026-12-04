@@ -28,6 +28,9 @@ import {
   type GeneratorRequest,
   type GeneratorRequestInput,
   type GeneratorResult,
+  type FlyLegRequest,
+  type FlyLegResponse,
+  type LegStartsResponse,
   type LoadLegResponse,
   type RecorderStatus,
   type Tour,
@@ -256,6 +259,14 @@ export const api = {
   /** Loads one leg (0-based) into the aircraft's FMS/GPS. */
   loadLeg: async (tourId: string, leg: number): Promise<LoadLegResponse> =>
     send('POST', ApiPath.xplaneLoadLeg, { tourId, leg }),
+
+  /** Where a leg's flight can start (M8). */
+  legStarts: async (tourId: string, leg: number): Promise<LegStartsResponse> =>
+    send('POST', ApiPath.xplaneLegStarts, { tourId, leg }),
+
+  /** Starts a new flight in X-Plane at the leg's departure. */
+  flyLeg: async (request: FlyLegRequest): Promise<FlyLegResponse> =>
+    send('POST', ApiPath.xplaneFlyLeg, request),
 
   recorder: async (): Promise<RecorderStatus> =>
     (await expectOk(await fetch(ApiPath.recorder))).json() as Promise<RecorderStatus>,

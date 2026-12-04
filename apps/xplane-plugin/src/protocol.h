@@ -11,7 +11,7 @@
 
 namespace xtour::protocol {
 
-inline constexpr int kProtocolVersion = 2;
+inline constexpr int kProtocolVersion = 3;
 
 // Transport: newline-delimited JSON over TCP to 127.0.0.1.
 inline constexpr char kLoopbackAddress[] = "127.0.0.1";
@@ -52,6 +52,8 @@ inline constexpr char kResult[] = "result";
 inline constexpr char kIdents[] = "idents";
 inline constexpr char kFound[] = "found";
 inline constexpr char kFms[] = "fms";
+inline constexpr char kFlight[] = "flight";
+inline constexpr char kCode[] = "code";
 }  // namespace field
 
 namespace sim_event {
@@ -65,6 +67,7 @@ inline constexpr char kLiveryLoaded[] = "livery-loaded";
 namespace command {
 inline constexpr char kFindAirports[] = "find-airports";
 inline constexpr char kLoadFlightPlan[] = "load-flight-plan";
+inline constexpr char kInitFlight[] = "init-flight";
 }  // namespace command
 
 // Commands carry at most this many idents (MaxFindAirportsIdents).

@@ -32,3 +32,4 @@ export * from './flight/flight.constants';
 export * from './flight/flight-types';
 export * from './flight/flight-recorder';
 export * from './flight/leg-validation';
+export * from './flight/init-flight';

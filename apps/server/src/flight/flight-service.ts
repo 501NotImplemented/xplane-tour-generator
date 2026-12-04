@@ -236,6 +236,12 @@ export class FlightService {
     return flight;
   }
 
+  /** The aircraft of the last recorded flight. */
+  async lastAircraft(): Promise<XPlaneAircraft | null> {
+    if (this.lastFlight === null) return null;
+    return (await this.options.flights.get(this.lastFlight.id))?.aircraft ?? null;
+  }
+
   /** Waits until every finished flight is stored (tests, shutdown). */
   settled(): Promise<void> {
     return this.queue;

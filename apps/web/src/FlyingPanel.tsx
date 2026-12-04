@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { CommonKey, legResults, openLegs, type RecorderStatus, type Tour } from '@xtour/core';
 import { api } from './api-client';
 import { currentFlightText } from './flight-view';
+import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import type { DrawnRoute } from './map/route-layers';
 import { alternatesText, formatCourse, formatDuration } from './route-description';
 import { drawnTour } from './tour-view';
@@ -18,6 +19,7 @@ export function FlyingPanel({
   visible,
   onShow,
   onOpenTours,
+  canStartFlights = false,
 }: {
   recorder: RecorderStatus | undefined;
   /** Changes when a tour may have changed (a finished flight, an edit). */
@@ -26,10 +28,14 @@ export function FlyingPanel({
   visible: boolean;
   onShow: (route: DrawnRoute | undefined) => void;
   onOpenTours: () => void;
+  /** X-Plane 12.4+ is connected: "Fly this leg" is offered (M8). */
+  canStartFlights?: boolean;
 }) {
   const { t } = useTranslation();
   const activeTourId = recorder?.activeTourId ?? null;
   const [tour, setTour] = useState<Tour>();
+  const [flyTarget, setFlyTarget] = useState<FlyLegTarget>();
+  const [started, setStarted] = useState<string>();
 
   useEffect(() => {
     if (activeTourId === null) {
@@ -118,7 +124,24 @@ export function FlyingPanel({
             </div>
           </dl>
           <p className="muted">{alternatesText(next, t)}</p>
+          {canStartFlights && (
+            <button
+              type="button"
+              className="primary"
+              onClick={() => setFlyTarget({ tourId: tour.id, index: nextIndex, leg: next })}
+            >
+              {t(CommonKey.flyLegButton)}
+            </button>
+          )}
+          {started !== undefined && <p role="status">{started}</p>}
         </section>
+      )}
+      {flyTarget !== undefined && (
+        <FlyLegDialog
+          target={flyTarget}
+          onClose={() => setFlyTarget(undefined)}
+          onStarted={setStarted}
+        />
       )}
       {current !== undefined && <p className="current-flight">{current}</p>}
 

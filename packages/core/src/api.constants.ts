@@ -4,6 +4,12 @@
  * event names, declared once so both sides cannot drift apart.
  */
 import type { LocaleIssue } from './i18n/locale-validation';
+import type {
+  AirportStarts,
+  FlightStart,
+  FlightTimeKind,
+  InitFlightOutcome,
+} from './flight/init-flight';
 
 export const ApiPath = {
   health: '/api/health',
@@ -17,6 +23,8 @@ export const ApiPath = {
   xplanePluginInstall: '/api/xplane/plugin/install',
   xplaneFindAirports: '/api/xplane/find-airports',
   xplaneLoadLeg: '/api/xplane/load-leg',
+  xplaneFlyLeg: '/api/xplane/fly-leg',
+  xplaneLegStarts: '/api/xplane/leg-starts',
   airportSearch: '/api/airports/search',
   airport: '/api/airports/:ident',
   airportDatabase: '/api/airport-database',
@@ -155,4 +163,29 @@ export interface FindAirportsResponse {
 export interface LoadLegResponse {
   readonly from: string;
   readonly to: string;
+}
+
+/** POST xplaneLegStarts: where a leg's flight can start, and what is chosen if the user does not choose. */
+export interface LegStartsResponse {
+  readonly starts: AirportStarts;
+  readonly suggested: FlightStart | null;
+  /** The aircraft the flight will use: X-Plane's current one, else the last recorded. */
+  readonly aircraftPath: string | null;
+}
+
+/** POST xplaneFlyLeg: start a new flight at the leg's departure (M8). */
+export interface FlyLegRequest {
+  readonly tourId: string;
+  readonly leg: number;
+  /** Omitted: the suggested start. */
+  readonly start?: FlightStart | undefined;
+  readonly time: FlightTimeKind;
+}
+
+export interface FlyLegResponse {
+  readonly outcome: InitFlightOutcome;
+  readonly from: string;
+  readonly to: string;
+  readonly start: FlightStart;
+  readonly aircraftPath: string;
 }

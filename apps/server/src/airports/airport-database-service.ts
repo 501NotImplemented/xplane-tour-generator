@@ -25,6 +25,7 @@ import {
   type AirportDatabaseStatus,
   type AirportSearchFilters,
   type AirportDetail,
+  type AirportStarts,
   type AirportMapPoint,
   type AirportSummary,
   type CountrySummary,
@@ -104,6 +105,10 @@ export class AirportDatabaseService {
 
   airport(ident: string): AirportDetail | undefined {
     return this.database.airport(ident);
+  }
+
+  airportStarts(ident: string): AirportStarts | undefined {
+    return this.database.airportStarts(ident);
   }
 
   /** Date of the OurAirports snapshot the airports were matched with. */

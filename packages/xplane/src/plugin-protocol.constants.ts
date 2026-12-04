@@ -15,8 +15,10 @@
 /**
  * Bumped on any incompatible change of the messages below.
  * 2 (M6): aircraft message, server commands and their results, more telemetry.
+ * 3 (M8): init-flight; commands run before the flight model, where X-Plane
+ * allows a new flight to start.
  */
-export const PluginProtocolVersion = 2;
+export const PluginProtocolVersion = 3;
 
 /** Default TCP port of the plugin link; configurable in the settings. */
 export const DefaultPluginLinkPort = 47616;
@@ -63,6 +65,8 @@ export const PluginCommandKind = {
   findAirports: 'find-airports',
   /** Load a flight plan (FMS v11 text) into the pilot's FMS/GPS. */
   loadFlightPlan: 'load-flight-plan',
+  /** Start a new flight (XPLMInitFlight), then load the leg's flight plan. */
+  initFlight: 'init-flight',
 } as const;
 export type PluginCommandKind = (typeof PluginCommandKind)[keyof typeof PluginCommandKind];
 
@@ -72,6 +76,10 @@ export const PluginCommandTimeoutMs = 5000;
 export const MaxFindAirportsIdents = 64;
 /** Flight plans longer than this are not sent (well below the line limit). */
 export const MaxFlightPlanBytes = 32768;
+/** A flight description longer than this is not sent. */
+export const MaxFlightDescriptionBytes = 8192;
+/** X-Plane answers init-flight after loading the aircraft and the airport. */
+export const InitFlightTimeoutMs = 120_000;
 
 /** The file the application writes next to the plugin: where and how to connect. */
 export const PluginConnectionFileName = 'connection.json';

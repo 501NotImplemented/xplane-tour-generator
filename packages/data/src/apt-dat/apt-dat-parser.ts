@@ -14,7 +14,7 @@
  *     }
  *     const last = parser.finish();
  *
- * Rows the application does not use (taxiways, signs, ramps, ...) are
+ * Rows the application does not use (taxiways, signs, ...) are
  * skipped by their code without being split.
  */
 import { centroid, greatCircleDistanceMeters, type GeoPoint } from '@xtour/core';
@@ -32,6 +32,8 @@ import {
   LandRunwayEndField,
   LandRunwayField,
   NamePrefix,
+  StartLocationField,
+  StartLocationType,
   WaterRunwayEndField,
   WaterRunwayField,
   surfaceCategory,
@@ -44,6 +46,7 @@ import {
   type Frequency,
   type Runway,
   type RunwayEnd,
+  type StartLocation,
 } from './apt-dat-types';
 
 const HeaderKinds: Readonly<Record<string, AirportKind>> = {
@@ -63,6 +66,7 @@ interface AirportDraft {
   elevationFeet: number;
   metadata: Map<string, string>;
   runways: Runway[];
+  startLocations: StartLocation[];
   frequencies: Frequency[];
 }
 
@@ -102,6 +106,12 @@ export class AptDatParser {
       case AptDatRowCode.helipad:
         this.keep(readHelipad(fields(line)));
         break;
+      case AptDatRowCode.startLocation: {
+        const start = readStartLocation(fields(line));
+        if (start === undefined) this.countMalformed();
+        else this.draft.startLocations.push(start);
+        break;
+      }
       default:
         if (code in AptDatFrequencyRow) this.keepFrequency(readFrequency(code, fields(line)));
     }
@@ -132,6 +142,7 @@ export class AptDatParser {
       elevationFeet,
       metadata: new Map(),
       runways: [],
+      startLocations: [],
       frequencies: [],
     };
   }
@@ -192,6 +203,7 @@ export class AptDatParser {
       closed: draft.closed || meta(AptDatMetadataKey.closed) === '1',
       guiLabel: meta(AptDatMetadataKey.guiLabel),
       runways: draft.runways,
+      startLocations: draft.startLocations,
       frequencies: draft.frequencies,
     };
   }
@@ -304,6 +316,23 @@ function readHelipad(parts: readonly string[]): Runway | undefined {
     surface: surfaceCategory(surfaceCode),
     surfaceCode,
     ends: [{ number: name, ...position, displacedThresholdMeters: 0 }],
+  };
+}
+
+const StartLocationTypes: ReadonlySet<string> = new Set(Object.values(StartLocationType));
+
+function readStartLocation(parts: readonly string[]): StartLocation | undefined {
+  const position = point(parts, StartLocationField.latitude, StartLocationField.longitude);
+  const headingDegrees = finite(parts[StartLocationField.headingDegrees]);
+  const type = parts[StartLocationField.type] ?? '';
+  const name = parts.slice(StartLocationField.nameStart).join(' ');
+  if (position === undefined || headingDegrees === undefined || name === '') return undefined;
+  return {
+    ...position,
+    name,
+    headingDegrees,
+    type: StartLocationTypes.has(type) ? (type as StartLocationType) : StartLocationType.misc,
+    aircraftTypes: parts[StartLocationField.aircraftTypes] ?? 'all',
   };
 }
 

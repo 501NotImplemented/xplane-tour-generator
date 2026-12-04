@@ -10,6 +10,7 @@ import { Suspense, lazy, useCallback, useEffect, useMemo, useState, type ReactNo
 import { useTranslation } from 'react-i18next';
 import {
   CommonKey,
+  InitFlightMinXPlaneVersion,
   ServerEvent,
   type HealthResponse,
   type LocalesResponse,
@@ -102,6 +103,8 @@ export function App() {
   }, [lastFlightId]);
 
   const telemetry = xplane?.connected === true ? xplane.lastTelemetry : null;
+  const canStartFlights =
+    xplane?.connected === true && (xplane.xplaneVersion ?? 0) >= InitFlightMinXPlaneVersion;
   const aircraft = useMemo<AircraftPosition | undefined>(() => {
     const latitude = telemetry?.['latitude'];
     const longitude = telemetry?.['longitude'];
@@ -163,6 +166,7 @@ export function App() {
               onShow={setRoute}
               revision={toursRevision}
               simulatorConnected={xplane?.connected === true}
+              canStartFlights={canStartFlights}
               activeTourId={recorder?.activeTourId ?? null}
               onRecorder={setRecorder}
             />,
@@ -176,6 +180,7 @@ export function App() {
                 visible={section === Section.fly}
                 onShow={setRoute}
                 onOpenTours={() => setSection(Section.tours)}
+                canStartFlights={canStartFlights}
               />
               <SimulatorCard
                 events={events}

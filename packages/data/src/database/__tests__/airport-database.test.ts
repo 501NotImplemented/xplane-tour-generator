@@ -52,6 +52,7 @@ function airport(ident: string, name: string, extra: Partial<AptAirport> = {}): 
     closed: false,
     guiLabel: null,
     runways: [],
+    startLocations: [],
     frequencies: [],
     ...extra,
   };
@@ -82,6 +83,16 @@ const zhuliany = airport('UKKK', 'Zhuliany', {
       surface: 'concrete',
       surfaceCode: 2,
       ends: [{ number: 'H1', latitude: 50.4, longitude: 30.44, displacedThresholdMeters: 0 }],
+    },
+  ],
+  startLocations: [
+    {
+      name: 'Stand 12',
+      type: 'gate',
+      aircraftTypes: 'jets|turboprops',
+      latitude: 50.401,
+      longitude: 30.45,
+      headingDegrees: 180,
     },
   ],
   frequencies: [{ kind: 'tower', megahertz: 118.125, name: 'ZHULIANY TWR' }],
@@ -129,6 +140,17 @@ describe('AirportDatabase', () => {
       frequencies: [{ kind: 'tower', megahertz: 118.125 }],
     });
     expect(db.airport('NONE')).toBeUndefined();
+  });
+
+  it('lists where a flight can start: ramps, then runway ends without helipads', () => {
+    const db = openDatabase();
+    importAll(db, [zhuliany]);
+    expect(db.airportStarts('UKKK')).toEqual({
+      ident: 'UKKK',
+      ramps: [{ name: 'Stand 12', type: 'gate', aircraftTypes: 'jets|turboprops' }],
+      runways: ['08', '26'],
+    });
+    expect(db.airportStarts('XXXX')).toBeUndefined();
   });
 
   it('finds an airport by any of its codes, the exact code first', () => {

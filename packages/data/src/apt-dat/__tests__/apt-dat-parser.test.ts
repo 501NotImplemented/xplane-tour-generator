@@ -21,6 +21,8 @@ const sample = `A
 100 30.00 1 0 0.00 1 2 0  04 64.8336974 11.1362131 66 0 2 12 0 0 22 64.8401283 11.1494643 61 0 2 12 0 0
 110 1 0.00 315.4
 111 64.8391115 11.1470229
+1300 64.839495 11.145985 143.2 tie_down jets|turboprops|props General Aviation
+1300 64.839033 11.144983 -136.6 apron turboprops Passenger Apron
 1051 123400 RORVIK INFO
 
 17      0 0 0 ENQA [H] Troll A Platform
@@ -107,6 +109,21 @@ describe('AptDatParser', () => {
 
   it('places an airport without a datum at the centre of its helipads', () => {
     expect(byIdent('ENQA')?.position.latitude).toBeCloseTo(60.64465, 5);
+  });
+
+  it('reads ramp starts with their full names', () => {
+    expect(byIdent('ENRM')?.startLocations).toEqual([
+      {
+        latitude: 64.839495,
+        longitude: 11.145985,
+        headingDegrees: 143.2,
+        type: 'tie_down',
+        aircraftTypes: 'jets|turboprops|props',
+        name: 'General Aviation',
+      },
+      expect.objectContaining({ name: 'Passenger Apron', type: 'misc' }),
+    ]);
+    expect(byIdent('UKKK')?.startLocations).toEqual([]);
   });
 
   it('reads frequencies in MHz', () => {

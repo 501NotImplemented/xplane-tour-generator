@@ -3,7 +3,7 @@
  * Values keep the file's units: elevation in feet, runway sizes in meters.
  */
 import type { GeoPoint } from '@xtour/core';
-import type { FrequencyKind, SurfaceCategory } from './apt-dat.constants';
+import type { FrequencyKind, StartLocationType, SurfaceCategory } from './apt-dat.constants';
 
 export const AirportKind = {
   land: 'land',
@@ -31,6 +31,15 @@ export interface Runway {
   readonly surfaceCode: number;
   /** Both ends; a helipad has one point, its centre. */
   readonly ends: readonly RunwayEnd[];
+}
+
+/** A ramp start (row 1300): where an aircraft can be parked at the start of a flight. */
+export interface StartLocation extends GeoPoint {
+  readonly name: string;
+  readonly type: StartLocationType;
+  readonly headingDegrees: number;
+  /** "heavy|jets|turboprops|props|helos|fighters" or "all", as in the file. */
+  readonly aircraftTypes: string;
 }
 
 export interface Frequency {
@@ -61,6 +70,7 @@ export interface AptAirport {
   /** `gui_label`: '3D' for airports with 3D Gateway scenery, '2D' otherwise; null if absent. */
   readonly guiLabel: string | null;
   readonly runways: readonly Runway[];
+  readonly startLocations: readonly StartLocation[];
   readonly frequencies: readonly Frequency[];
 }
 

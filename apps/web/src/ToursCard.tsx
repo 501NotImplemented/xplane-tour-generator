@@ -23,6 +23,7 @@ import {
 } from '@xtour/core';
 import { api, type ImportWarning, type TourListing } from './api-client';
 import { useConfirm } from './ConfirmDialog';
+import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import { legResultText } from './flight-view';
 import { routeStops, warningText } from './generator-form';
 import type { DrawnRoute } from './map/route-layers';
@@ -59,6 +60,7 @@ export function ToursCard({
   onShow,
   revision,
   simulatorConnected = false,
+  canStartFlights = false,
   activeTourId = null,
   onRecorder,
 }: {
@@ -71,6 +73,8 @@ export function ToursCard({
   revision: number;
   /** X-Plane is connected: the simulator actions are offered. */
   simulatorConnected?: boolean;
+  /** X-Plane 12.4+ is connected: "Fly this leg" is offered (M8). */
+  canStartFlights?: boolean;
   /** The tour being flown (M7). */
   activeTourId?: string | null;
   onRecorder?: (status: RecorderStatus) => void;
@@ -219,6 +223,7 @@ export function ToursCard({
           onOpen={onOpen}
           onClose={close}
           simulatorConnected={simulatorConnected}
+          canStartFlights={canStartFlights}
           flying={activeTourId === tour.id}
           onRecorder={onRecorder}
           onRemoved={() => {
@@ -271,6 +276,7 @@ function TourEditor({
   onClose,
   onRemoved,
   simulatorConnected,
+  canStartFlights,
   flying,
   onRecorder,
 }: {
@@ -281,6 +287,7 @@ function TourEditor({
   onClose: () => void;
   onRemoved: () => void;
   simulatorConnected: boolean;
+  canStartFlights: boolean;
   flying: boolean;
   onRecorder: ((status: RecorderStatus) => void) | undefined;
 }) {
@@ -288,6 +295,7 @@ function TourEditor({
   const confirm = useConfirm();
   const results = new Map(legResults(tour).map((entry) => [entry.index, entry]));
   const [busy, setBusy] = useState(false);
+  const [flyTarget, setFlyTarget] = useState<FlyLegTarget>();
   const [name, setName] = useState(tour.name);
   const [description, setDescription] = useState(tour.description);
   const [tags, setTags] = useState(tour.tags.join(', '));
@@ -578,9 +586,28 @@ function TourEditor({
                 </button>
               </>
             )}
+            {canStartFlights && (
+              <>
+                {' '}
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() => setFlyTarget({ tourId: tour.id, index, leg })}
+                >
+                  {t(CommonKey.flyLegButton)}
+                </button>
+              </>
+            )}
           </li>
         ))}
       </ol>
+      {flyTarget !== undefined && (
+        <FlyLegDialog
+          target={flyTarget}
+          onClose={() => setFlyTarget(undefined)}
+          onStarted={(text) => onMessage({ text })}
+        />
+      )}
 
       <form
         className="tour-details"

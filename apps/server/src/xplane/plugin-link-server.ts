@@ -9,7 +9,7 @@
  *    reason, and the connection closes. No hello within a few seconds: closed.
  * 2. Accepted: `welcome`; from then on the plugin streams `telemetry`,
  *    `sim-event` and `aircraft` messages, each validated with Zod.
- * 3. The server may send `command`s (protocol 2); the plugin answers each
+ * 3. The server may send `command`s (protocol 2+); the plugin answers each
  *    with a `command-result` of the same id. `command()` returns a promise
  *    that fails when the plugin is not connected, disconnects, reports an
  *    error, or does not answer in time.

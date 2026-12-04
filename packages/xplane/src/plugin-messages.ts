@@ -6,6 +6,7 @@
 import { z } from 'zod';
 import {
   MaxFindAirportsIdents,
+  MaxFlightDescriptionBytes,
   MaxFlightPlanBytes,
   PluginCommandKind,
   PluginMessageType,
@@ -100,6 +101,13 @@ export type PluginCommand =
       readonly command: typeof PluginCommandKind.loadFlightPlan;
       /** FMS v11 text, as `legFms` writes it. */
       readonly fms: string;
+    }
+  | {
+      readonly command: typeof PluginCommandKind.initFlight;
+      /** The JSON text XPLMInitFlight takes (initFlightSpec). */
+      readonly flight: string;
+      /** Loaded into the FMS/GPS once the new flight has started. */
+      readonly fms: string;
     };
 
 export type CommandMessage = PluginCommand & {
@@ -117,9 +125,10 @@ export function commandProblem(command: PluginCommand): string | undefined {
         ? undefined
         : 'not an airport ident';
     case PluginCommandKind.loadFlightPlan:
-      return new TextEncoder().encode(command.fms).byteLength > MaxFlightPlanBytes
-        ? 'flight plan too long'
-        : undefined;
+      return byteLength(command.fms) > MaxFlightPlanBytes ? 'flight plan too long' : undefined;
+    case PluginCommandKind.initFlight:
+      if (byteLength(command.flight) > MaxFlightDescriptionBytes) return 'flight too long';
+      return byteLength(command.fms) > MaxFlightPlanBytes ? 'flight plan too long' : undefined;
   }
 }
 
@@ -127,3 +136,11 @@ export const FindAirportsResultSchema = z.object({
   found: z.array(simText).max(MaxFindAirportsIdents),
 });
 export type FindAirportsResult = z.infer<typeof FindAirportsResultSchema>;
+
+/** init-flight → { code }: XPLMInitResult, 0 for success. */
+export const InitFlightResultSchema = z.object({ code: z.number().int() });
+export type InitFlightResult = z.infer<typeof InitFlightResultSchema>;
+
+function byteLength(text: string): number {
+  return new TextEncoder().encode(text).byteLength;
+}

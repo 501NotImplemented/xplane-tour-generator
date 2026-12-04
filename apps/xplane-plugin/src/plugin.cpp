@@ -14,13 +14,16 @@
 // 5. XPluginReceiveMessage: forward aircraft and airport changes and crashes;
 //    when the user's aircraft changes, send the aircraft message again.
 //
-// Commands (protocol 2) run on the main thread inside the flight loop, so
-// they may call XPLM; each is answered with a command-result of its id.
+// Commands run on the main thread inside the flight loop, so they may call
+// XPLM; each is answered with a command-result of its id. The loop runs
+// before the flight model (protocol 3): the only flight loop phase where
+// XPLMInitFlight may start a new flight.
 //
 // Every XPLM call happens on the main thread; see server_link.h. Exceptions
 // never cross into X-Plane: each callback catches everything.
 #include <XPLMDataAccess.h>
 #include <XPLMNavigation.h>
+#include <XPLMPlanes.h>
 #include <XPLMPlugin.h>
 #include <XPLMProcessing.h>
 #include <XPLMUtilities.h>
@@ -52,6 +55,9 @@ constexpr char kNativePathsFeature[] = "XPLM_USE_NATIVE_PATHS";
 
 // Telemetry rate of the track (plan, section 11: about 5 Hz).
 constexpr float kFlightLoopIntervalSeconds = 0.2f;
+// After a new flight starts, its flight plan waits this long before it goes
+// into the FMS/GPS, so the new aircraft's avionics have started.
+constexpr double kFlightPlanDelaySeconds = 2.0;
 // XPLMGetPluginInfo writes paths into a caller buffer of at least this size.
 constexpr std::size_t kPathBufferSize = 512;
 
@@ -150,7 +156,7 @@ class Bridge {
   Bridge() : menu_([this] { ToggleLink(); }) {
     XPLMCreateFlightLoop_t loop{};
     loop.structSize = sizeof(loop);
-    loop.phase = xplm_FlightLoop_Phase_AfterFlightModel;
+    loop.phase = xplm_FlightLoop_Phase_BeforeFlightModel;
     loop.callbackFunc = &Bridge::OnFlightLoop;
     loop.refcon = this;
     flightLoop_ = XPLMCreateFlightLoop(&loop);
@@ -202,6 +208,7 @@ class Bridge {
       return;
     }
 
+    LoadPendingFlightPlan();
     for (const auto& line : link_->TakeLog()) Log(line);
     if (link_->State() == LinkState::Disconnected) accepted_ = false;
     for (const auto& line : link_->TakeInbox()) HandleServerMessage(line);
@@ -232,6 +239,31 @@ class Bridge {
     }
   }
 
+  // Pilot-side unit (device 0): the FMS or, in most GA aircraft, the GPS.
+  static void LoadFlightPlan(const std::string& fms) {
+    XPLMLoadFMSFlightPlan(0, fms.c_str(), static_cast<unsigned int>(fms.size()));
+    Log("Loaded a flight plan into the FMS.");
+  }
+
+  void LoadPendingFlightPlan() {
+    if (pendingFms_.empty() || XPLMGetElapsedTime() < pendingFmsAt_) return;
+    LoadFlightPlan(pendingFms_);
+    pendingFms_.clear();
+  }
+
+  // Starts a new flight; answers XPLMInitResult. X-Plane loads the aircraft
+  // and the airport before this returns.
+  nlohmann::json InitFlight(const std::string& flight, const std::string& fms) {
+    Log("Starting a new flight: " + flight);
+    const XPLMInitResult code = XPLMInitFlight(flight.c_str());
+    if (code == xplm_Init_Success && !fms.empty()) {
+      pendingFms_ = fms;
+      pendingFmsAt_ = XPLMGetElapsedTime() + kFlightPlanDelaySeconds;
+    }
+    if (code != xplm_Init_Success) Log("X-Plane refused the flight, result " + std::to_string(code));
+    return nlohmann::json{{protocol::field::kCode, code}};
+  }
+
   void SendAircraft() {
     if (accepted_ && link_ && aircraft_) link_->Post(Dump(aircraft_->Read()));
   }
@@ -255,9 +287,16 @@ class Bridge {
         result[protocol::field::kOk] = false;
         result[protocol::field::kError] = "empty flight plan";
       } else {
-        // Pilot-side unit (device 0): the FMS or, in most GA aircraft, the GPS.
-        XPLMLoadFMSFlightPlan(0, fms.c_str(), static_cast<unsigned int>(fms.size()));
-        Log("Loaded a flight plan into the FMS.");
+        LoadFlightPlan(fms);
+      }
+    } else if (command == protocol::command::kInitFlight) {
+      const auto flight = json.value(protocol::field::kFlight, std::string());
+      if (flight.empty()) {
+        result[protocol::field::kOk] = false;
+        result[protocol::field::kError] = "empty flight";
+      } else {
+        result[protocol::field::kResult] =
+            InitFlight(flight, json.value(protocol::field::kFms, std::string()));
       }
     } else {
       result[protocol::field::kOk] = false;
@@ -292,6 +331,8 @@ class Bridge {
   bool linkEnabled_ = true;
   bool accepted_ = false;
   std::string refusal_;
+  std::string pendingFms_;
+  double pendingFmsAt_ = 0;
 };
 
 std::unique_ptr<Bridge> bridge;

@@ -1,8 +1,8 @@
 /**
  * The parts of X-Plane's `apt.dat` (format 1200, X-Plane 12) that the
  * application reads. One line is one row; its first number is the row code.
- * Only airport headers, runways, metadata and frequencies matter here;
- * taxiways, signs, start locations and the rest are skipped.
+ * Only airport headers, runways, start locations, metadata and frequencies
+ * matter here; taxiways, signs and the rest are skipped.
  *
  * Field positions count whitespace-separated tokens from 0 (the row code).
  * Checked against the global apt.dat of X-Plane 12.4.4 (38,886 airports).
@@ -15,6 +15,7 @@ export const AptDatRowCode = {
   landRunway: '100',
   waterRunway: '101',
   helipad: '102',
+  startLocation: '1300',
   metadata: '1302',
   endOfFile: '99',
 } as const;
@@ -76,6 +77,28 @@ export const HelipadField = {
   widthMeters: 6,
   surface: 7,
 } as const;
+
+/**
+ * `1300 <lat> <lon> <heading> <type> <aircraft types> <name...>`: a ramp
+ * start. Its name is what XPLMInitFlight's `ramp_start.ramp` takes.
+ */
+export const StartLocationField = {
+  latitude: 1,
+  longitude: 2,
+  headingDegrees: 3,
+  type: 4,
+  aircraftTypes: 5,
+  nameStart: 6,
+} as const;
+
+/** Start location types of row 1300. */
+export const StartLocationType = {
+  gate: 'gate',
+  hangar: 'hangar',
+  tieDown: 'tie_down',
+  misc: 'misc',
+} as const;
+export type StartLocationType = (typeof StartLocationType)[keyof typeof StartLocationType];
 
 /** `1302 <key> <value...>`: the keys the application stores. */
 export const AptDatMetadataKey = {

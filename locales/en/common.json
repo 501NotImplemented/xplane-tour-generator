@@ -312,5 +312,33 @@
     "progress_one": "{{done}} of {{count}} leg flown",
     "progress_other": "{{done}} of {{count}} legs flown",
     "aircraft": "Aircraft"
+  },
+  "flyLeg": {
+    "button": "Fly this leg",
+    "title": "Fly {{from}} → {{to}}",
+    "intro": "X-Plane ends the current flight and starts a new one at {{from}} with real weather. The leg's flight plan then goes into the FMS/GPS.",
+    "aircraft": "Aircraft",
+    "noAircraft": "None yet: load an aircraft in X-Plane first.",
+    "start": "Start position",
+    "parking": "Parking",
+    "runways": "Runways",
+    "runway": "Runway {{name}}",
+    "suggested": "{{name}} (suggested)",
+    "time": "Time",
+    "timePlanned": "Planned departure, {{time}} UTC",
+    "timeNow": "Now, by the computer's clock",
+    "fly": "Start the flight",
+    "loading": "Reading the airport…",
+    "waiting": "X-Plane is loading the flight…",
+    "started": "New flight at {{from}}, {{start}}. {{from}} → {{to}} is in the FMS/GPS.",
+    "outcome": {
+      "invalid": "X-Plane did not accept the flight. Its Log.txt says why, in the lines that start with “XTourGenerator”.",
+      "missing-aircraft": "X-Plane cannot find the aircraft {{aircraft}}. Load it once in X-Plane, then try again.",
+      "missing-livery": "X-Plane cannot load the aircraft's livery. Choose its default livery in X-Plane, then try again.",
+      "missing-airport": "X-Plane does not know {{from}}. Check that the scenery pack with it is enabled, then refresh the airport database in Airports.",
+      "missing-ramp": "The scenery X-Plane uses for {{from}} has no parking spot “{{start}}”. Choose another start position.",
+      "missing-runway": "The scenery X-Plane uses for {{from}} has no runway {{start}}. Choose another start position.",
+      "unknown": "X-Plane gave an answer this version does not know. Try again; if it repeats, look in X-Plane's Log.txt."
+    }
   }
 }

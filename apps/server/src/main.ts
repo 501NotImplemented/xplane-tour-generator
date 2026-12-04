@@ -186,6 +186,8 @@ async function main(): Promise<void> {
     }),
     link: pluginLink,
     tours,
+    airportStarts: (ident) => airports.airportStarts(ident),
+    lastAircraft: () => flightService.lastAircraft(),
     writeConnectionFile,
     onChanged: broadcastXPlane,
     now: () => new Date(),

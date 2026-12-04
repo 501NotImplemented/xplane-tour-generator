@@ -1,11 +1,12 @@
 /**
  * The X-Plane endpoints (M6): install or update the plugin, check airports
- * against the simulator's navigation data, load a tour leg into the FMS/GPS.
+ * against the simulator's navigation data, load a tour leg into the FMS/GPS,
+ * start a new flight at a leg's departure (M8).
  */
 import type { FastifyInstance, FastifyReply, RawServerDefault } from 'fastify';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { z } from 'zod';
-import { ApiPath } from '@xtour/core';
+import { ApiPath, FlightStartKind, FlightTimeKind } from '@xtour/core';
 import { MaxFindAirportsIdents } from '@xtour/xplane';
 import type { Logger } from '../logging';
 import { HttpStatus } from '../server.constants';
@@ -33,6 +34,16 @@ const FindAirportsBody = z.object({
     .max(MaxFindAirportsIdents),
 });
 const LoadLegBody = z.object({ tourId: z.uuid(), leg: z.number().int().nonnegative() });
+const MaxStartNameLength = 64;
+const FlyLegBody = LoadLegBody.extend({
+  start: z
+    .object({
+      kind: z.enum([FlightStartKind.ramp, FlightStartKind.runway]),
+      name: z.string().min(1).max(MaxStartNameLength),
+    })
+    .optional(),
+  time: z.enum([FlightTimeKind.planned, FlightTimeKind.now]),
+});
 
 const InstallStatus: Readonly<Record<PluginInstallErrorCode, number>> = {
   [PluginInstallErrorCode.noXPlane]: HttpStatus.conflict,
@@ -51,6 +62,9 @@ const ServiceStatus: Readonly<Record<XPlaneServiceErrorCode, number>> = {
   [XPlaneServiceErrorCode.noSuchTour]: HttpStatus.notFound,
   [XPlaneServiceErrorCode.noSuchLeg]: HttpStatus.notFound,
   [XPlaneServiceErrorCode.badAnswer]: HttpStatus.unprocessable,
+  [XPlaneServiceErrorCode.noSuchAirport]: HttpStatus.notFound,
+  [XPlaneServiceErrorCode.noStart]: HttpStatus.unprocessable,
+  [XPlaneServiceErrorCode.noAircraft]: HttpStatus.conflict,
 };
 
 function sendError(reply: FastifyReply, error: unknown): FastifyReply {
@@ -100,5 +114,13 @@ export function registerXPlaneRoutes(app: HttpApp, xplane: XPlaneService): void 
   app.post(
     ApiPath.xplaneLoadLeg,
     handle(LoadLegBody, (input) => xplane.loadLeg(input.tourId, input.leg)),
+  );
+  app.post(
+    ApiPath.xplaneLegStarts,
+    handle(LoadLegBody, (input) => xplane.legStarts(input.tourId, input.leg)),
+  );
+  app.post(
+    ApiPath.xplaneFlyLeg,
+    handle(FlyLegBody, (input) => xplane.flyLeg(input)),
   );
 }

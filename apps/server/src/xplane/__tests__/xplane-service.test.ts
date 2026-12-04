@@ -16,10 +16,20 @@ const stop = (ident: string, latitude: number) => ({
 const tour = {
   id: TourId,
   stops: [stop('UKKK', 50.4), stop('UKBB', 50.3)],
-  legs: [{ waypoints: [] }],
+  legs: [{ waypoints: [], departAt: '2026-07-01T07:30:00Z' }],
 } as unknown as Tour;
 
-function setup(answer: (command: PluginCommand) => unknown = () => ({ found: [] })) {
+const cessna = {
+  icao: 'C172',
+  tailNumber: 'N172SP',
+  relativePath: 'Aircraft/Laminar Research/Cessna 172 SP/Cessna_172SP.acf',
+  maxWeightKg: 1157,
+};
+
+function setup(
+  answer: (command: PluginCommand) => unknown = () => ({ found: [] }),
+  aircraft: typeof cessna | null = cessna,
+) {
   const sent: PluginCommand[] = [];
   let changed = 0;
   let connected = false;
@@ -51,6 +61,18 @@ function setup(answer: (command: PluginCommand) => unknown = () => ({ found: [] 
       },
     },
     tours: { get: async (id) => (id === TourId ? tour : undefined) },
+    airportStarts: (ident) =>
+      ident === 'UKKK'
+        ? {
+            ident,
+            ramps: [
+              { name: 'Stand 1', type: 'gate', aircraftTypes: 'jets' },
+              { name: 'GA 2', type: 'tie_down', aircraftTypes: 'props' },
+            ],
+            runways: ['08', '26'],
+          }
+        : undefined,
+    lastAircraft: async () => aircraft,
     writeConnectionFile: async () => true,
     onChanged: () => {
       changed += 1;
@@ -123,5 +145,45 @@ describe('XPlaneService', () => {
     await expect(service.loadLeg('11111111-1111-4111-8111-111111111111', 0)).rejects.toMatchObject({
       code: XPlaneServiceErrorCode.noSuchTour,
     });
+  });
+
+  it('lists where a leg can start and suggests a ramp for the aircraft', async () => {
+    const { service } = setup();
+    expect(await service.legStarts(TourId, 0)).toMatchObject({
+      suggested: { kind: 'ramp', name: 'GA 2' },
+      aircraftPath: cessna.relativePath,
+    });
+  });
+
+  it('starts a new flight at the departure, then hands over the flight plan', async () => {
+    const { service, sent } = setup(() => ({ code: 0 }));
+    expect(await service.flyLeg({ tourId: TourId, leg: 0, time: 'planned' })).toEqual({
+      outcome: 'success',
+      from: 'UKKK',
+      to: 'UKBB',
+      start: { kind: 'ramp', name: 'GA 2' },
+      aircraftPath: cessna.relativePath,
+    });
+    const command = sent[0];
+    if (command?.command !== PluginCommandKind.initFlight) throw new Error('not init-flight');
+    expect(JSON.parse(command.flight)).toEqual({
+      aircraft: { path: cessna.relativePath },
+      ramp_start: { airport_id: 'UKKK', ramp: 'GA 2' },
+      gmt_time: { day_of_year: 181, time_in_24_hours: 7.5 },
+      weather: 'use_real_weather',
+    });
+    expect(command.fms).toContain('ADES UKBB');
+  });
+
+  it('reports what X-Plane refused, and needs an aircraft', async () => {
+    const refused = setup(() => ({ code: 6 }));
+    const runway = { kind: 'runway', name: '99' } as const;
+    expect(
+      await refused.service.flyLeg({ tourId: TourId, leg: 0, start: runway, time: 'now' }),
+    ).toMatchObject({ outcome: 'missing-runway', start: runway });
+    const none = setup(() => ({ code: 0 }), null);
+    await expect(
+      none.service.flyLeg({ tourId: TourId, leg: 0, time: 'now' }),
+    ).rejects.toMatchObject({ code: XPlaneServiceErrorCode.noAircraft });
   });
 });
