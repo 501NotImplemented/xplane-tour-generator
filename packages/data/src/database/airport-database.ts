@@ -16,6 +16,8 @@ import {
   type AirportSummary,
   type CountrySummary,
   type FrequencyDetail,
+  type GeneratorAirport,
+  type GeneratorRunway,
 } from '@xtour/core';
 import type { SurfaceCategory } from '../apt-dat/apt-dat.constants';
 import type { AirportKind, AptAirport, RunwayKind } from '../apt-dat/apt-dat-types';
@@ -175,6 +177,48 @@ export class AirportDatabase {
       row.longest_runway_m === null ? null : Math.round(row.longest_runway_m),
       row.type,
     ]);
+  }
+
+  /**
+   * Land airports X-Plane uses, with their land runways, for the route
+   * generator (M3). The generator filters them by aircraft class itself.
+   */
+  generatorPool(): GeneratorAirport[] {
+    const runways = new Map<number, GeneratorRunway[]>();
+    const runwayRows = this.database
+      .prepare(
+        `SELECT r.airport_id, r.length_m, r.surface FROM runways r
+         JOIN airports a ON a.id = r.airport_id
+         WHERE a.effective = 1 AND a.kind = 'land' AND r.kind = 'land'`,
+      )
+      .all() as unknown as { airport_id: number; length_m: number; surface: string }[];
+    for (const row of runwayRows) {
+      const list = runways.get(row.airport_id) ?? [];
+      list.push({ lengthMeters: row.length_m, surface: row.surface });
+      runways.set(row.airport_id, list);
+    }
+    const rows = this.database
+      .prepare(
+        `SELECT a.id, a.ident, a.name, a.latitude, a.longitude, a.kind, a.closed, a.iso_country,
+                a.installed_scenery, o.type AS airport_type,
+                coalesce(o.scheduled_service, 0) AS scheduled_service
+         FROM airports a LEFT JOIN ourairports o ON o.id = a.ourairports_id
+         WHERE a.effective = 1 AND a.kind = 'land'`,
+      )
+      .all() as unknown as PoolRow[];
+    return rows.map((row) => ({
+      ident: row.ident,
+      name: row.name,
+      latitude: row.latitude,
+      longitude: row.longitude,
+      kind: row.kind,
+      closed: row.closed === 1,
+      isoCountry: row.iso_country,
+      airportType: row.airport_type,
+      scheduledService: row.scheduled_service === 1,
+      installedScenery: row.installed_scenery === 1,
+      runways: runways.get(row.id) ?? [],
+    }));
   }
 
   /** Countries with at least one airport X-Plane uses, by English name. */
@@ -425,6 +469,20 @@ export class AirportDatabase {
       insertSearch.run(airport.id, text.codes, text.names);
     }
   }
+}
+
+interface PoolRow {
+  id: number;
+  ident: string;
+  name: string;
+  latitude: number;
+  longitude: number;
+  kind: string;
+  closed: number;
+  iso_country: string | null;
+  installed_scenery: number;
+  airport_type: string | null;
+  scheduled_service: number;
 }
 
 interface MapRow {

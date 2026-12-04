@@ -1,0 +1,157 @@
+/**
+ * A route candidate on the map (M3): the legs as a line, the stops numbered
+ * in flying order, and each leg's alternates as hollow rings. The layers sit
+ * over the airports, so a route stays readable among thousands of points.
+ */
+import type { GeoJSONSource, LngLatBoundsLike, Map as MapLibreMap } from 'maplibre-gl';
+import type { FeatureCollection, LineString, Point } from 'geojson';
+import type { RouteCandidate } from '@xtour/core';
+import { MapColor, MapLabel, RouteStyle } from './map.constants';
+
+export const RouteSourceId = {
+  line: 'route-line',
+  stops: 'route-stops',
+  alternates: 'route-alternates',
+} as const;
+
+export const RouteLayerId = {
+  line: 'route-line',
+  alternates: 'route-alternates',
+  stops: 'route-stops',
+  stopLabels: 'route-stop-labels',
+} as const;
+
+export interface RouteFeatures {
+  readonly line: FeatureCollection<LineString>;
+  readonly stops: FeatureCollection<Point, { label: string; ident: string }>;
+  readonly alternates: FeatureCollection<Point, { ident: string }>;
+}
+
+const empty = <G extends LineString | Point, P>(): FeatureCollection<G, P> => ({
+  type: 'FeatureCollection',
+  features: [],
+});
+
+/**
+ * The candidate as GeoJSON. Stops are numbered from 0 (the departure); a
+ * loop's return to its base is not a new stop, so the base keeps "0".
+ * Alternates already on the route, or listed for two legs, appear once.
+ */
+export function routeFeatures(candidate: RouteCandidate | undefined): RouteFeatures {
+  if (candidate === undefined) {
+    return { line: empty(), stops: empty(), alternates: empty() };
+  }
+  const coordinates = candidate.airports.map((airport) => [airport.longitude, airport.latitude]);
+  const seen = new Set<string>();
+  const stops: RouteFeatures['stops']['features'] = [];
+  candidate.airports.forEach((airport, index) => {
+    if (seen.has(airport.ident)) return;
+    seen.add(airport.ident);
+    stops.push({
+      type: 'Feature',
+      geometry: { type: 'Point', coordinates: [airport.longitude, airport.latitude] },
+      properties: { label: `${index} ${airport.ident}`, ident: airport.ident },
+    });
+  });
+  const alternates: RouteFeatures['alternates']['features'] = [];
+  for (const leg of candidate.legs) {
+    for (const alternate of leg.alternates) {
+      if (seen.has(alternate.ident)) continue;
+      seen.add(alternate.ident);
+      alternates.push({
+        type: 'Feature',
+        geometry: { type: 'Point', coordinates: [alternate.longitude, alternate.latitude] },
+        properties: { ident: alternate.ident },
+      });
+    }
+  }
+  return {
+    line: {
+      type: 'FeatureCollection',
+      features: [
+        { type: 'Feature', geometry: { type: 'LineString', coordinates }, properties: {} },
+      ],
+    },
+    stops: { type: 'FeatureCollection', features: stops },
+    alternates: { type: 'FeatureCollection', features: alternates },
+  };
+}
+
+/** West, south, east and north of the route and its alternates. */
+export function routeBounds(features: RouteFeatures): LngLatBoundsLike | undefined {
+  const points = [...features.stops.features, ...features.alternates.features].map(
+    (feature) => feature.geometry.coordinates,
+  );
+  if (points.length === 0) return undefined;
+  const longitudes = points.map(([longitude]) => longitude as number);
+  const latitudes = points.map(([, latitude]) => latitude as number);
+  return [
+    Math.min(...longitudes),
+    Math.min(...latitudes),
+    Math.max(...longitudes),
+    Math.max(...latitudes),
+  ];
+}
+
+export function addRouteLayers(map: MapLibreMap): void {
+  for (const id of Object.values(RouteSourceId)) {
+    map.addSource(id, { type: 'geojson', data: empty() });
+  }
+  map.addLayer({
+    id: RouteLayerId.line,
+    type: 'line',
+    source: RouteSourceId.line,
+    layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': MapColor.route, 'line-width': RouteStyle.lineWidth },
+  });
+  map.addLayer({
+    id: RouteLayerId.alternates,
+    type: 'circle',
+    source: RouteSourceId.alternates,
+    paint: {
+      'circle-color': 'rgba(0,0,0,0)',
+      'circle-radius': RouteStyle.alternateRadius,
+      'circle-stroke-color': MapColor.alternate,
+      'circle-stroke-width': RouteStyle.alternateStrokeWidth,
+    },
+  });
+  map.addLayer({
+    id: RouteLayerId.stops,
+    type: 'circle',
+    source: RouteSourceId.stops,
+    paint: {
+      'circle-color': MapColor.route,
+      'circle-radius': RouteStyle.stopRadius,
+      'circle-stroke-color': MapColor.stroke,
+      'circle-stroke-width': RouteStyle.stopStrokeWidth,
+    },
+  });
+  map.addLayer({
+    id: RouteLayerId.stopLabels,
+    type: 'symbol',
+    source: RouteSourceId.stops,
+    layout: {
+      'text-field': ['get', 'label'],
+      'text-font': [...MapLabel.fontStack],
+      'text-size': RouteStyle.labelSize,
+      'text-anchor': 'left',
+      'text-offset': RouteStyle.labelOffset,
+      'text-allow-overlap': true,
+    },
+    paint: {
+      'text-color': MapColor.labelText,
+      'text-halo-color': MapColor.labelHalo,
+      'text-halo-width': RouteStyle.labelHaloWidth,
+    },
+  });
+}
+
+/** Shows the candidate (or clears the route) and fits the view to it. */
+export function setRoute(map: MapLibreMap, candidate: RouteCandidate | undefined): void {
+  const features = routeFeatures(candidate);
+  map.getSource<GeoJSONSource>(RouteSourceId.line)?.setData(features.line);
+  map.getSource<GeoJSONSource>(RouteSourceId.stops)?.setData(features.stops);
+  map.getSource<GeoJSONSource>(RouteSourceId.alternates)?.setData(features.alternates);
+  const bounds = routeBounds(features);
+  if (bounds !== undefined) map.fitBounds(bounds, { padding: RouteStyle.fitPadding });
+}

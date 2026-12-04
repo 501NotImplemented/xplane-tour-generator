@@ -13,11 +13,13 @@ import {
   ServerEvent,
   type HealthResponse,
   type LocalesResponse,
+  type RouteCandidate,
 } from '@xtour/core';
 import { api } from './api-client';
 import { noteServerStart, useSessionExpired } from './session';
 import { i18next } from './i18n';
 import { AirportsCard } from './AirportsCard';
+import { GeneratorCard } from './GeneratorCard';
 import { SimulatorCard } from './SimulatorCard';
 
 const SecondsPerMinute = 60;
@@ -30,6 +32,7 @@ export function App() {
   const [locales, setLocales] = useState<LocalesResponse>();
   const [events, setEvents] = useState<EventSource>();
   const sessionExpired = useSessionExpired();
+  const [route, setRoute] = useState<RouteCandidate>();
 
   const refresh = useCallback(async () => {
     const [nextHealth, nextLocales] = await Promise.all([api.health(), api.locales()]);
@@ -95,7 +98,9 @@ export function App() {
 
       <SimulatorCard events={events} />
 
-      <AirportsCard events={events} />
+      <GeneratorCard selected={route} onSelect={setRoute} />
+
+      <AirportsCard events={events} route={route} />
 
       <section className="card">
         <label>

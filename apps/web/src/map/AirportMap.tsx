@@ -25,6 +25,7 @@ import {
   type AirportDetail,
   type AirportMapPoint,
   type AirportSearchFilters,
+  type RouteCandidate,
 } from '@xtour/core';
 import { api } from '../api-client';
 import { i18next } from '../i18n';
@@ -42,6 +43,7 @@ import { loadBaseMap, saveBaseMap } from './base-map-choice';
 import { useLengthUnit } from '../length-unit';
 import { AirportInfoDetail, airportInfoElement } from './airport-info';
 import { MapLegend } from './MapLegend';
+import { addRouteLayers, setRoute } from './route-layers';
 
 maplibregl.setWorkerUrl(mapWorkerUrl);
 
@@ -53,6 +55,8 @@ export interface AirportMapProps {
   readonly onSelect: (ident: string) => void;
   /** Reload the airports after each refresh of the database. */
   readonly refreshedAt: string | undefined;
+  /** A route candidate to show, from the generator. */
+  readonly route?: RouteCandidate | undefined;
 }
 
 export default function AirportMap({
@@ -60,6 +64,7 @@ export default function AirportMap({
   selectedIdent,
   onSelect,
   refreshedAt,
+  route,
 }: AirportMapProps) {
   const { t, i18n } = useTranslation();
   const container = useRef<HTMLDivElement>(null);
@@ -88,7 +93,10 @@ export default function AirportMap({
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     // The language effect below writes the cluster counts for the current language.
-    map.on('load', () => addAirportLayers(map, i18next.language));
+    map.on('load', () => {
+      addAirportLayers(map, i18next.language);
+      addRouteLayers(map);
+    });
     map.on('click', LayerId.clusters, (event: MapLayerMouseEvent) => {
       void zoomIntoCluster(map, event);
     });
@@ -115,6 +123,10 @@ export default function AirportMap({
     whenLoaded(mapRef.current, (map) => setBaseMap(map, baseMap));
     saveBaseMap(baseMap);
   }, [baseMap]);
+
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => setRoute(map, route));
+  }, [route]);
 
   // Cluster counts are written the way the UI language writes numbers.
   useEffect(() => {

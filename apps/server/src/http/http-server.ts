@@ -13,6 +13,8 @@ import {
   Application,
   ServerEvent,
   SourceLocale,
+  generateRoutes,
+  type GeneratorResult,
   type HealthResponse,
   type I18nNamespace,
   type LocalesResponse,
@@ -24,6 +26,7 @@ import type { LocaleStore } from '../i18n/locale-store';
 import { HttpStatus, MillisecondsPerSecond } from '../server.constants';
 import type { EventHub } from './event-hub';
 import { AirportSearchQuery, searchFilters } from './airport-search-query';
+import { GeneratorBody, toGeneratorRequest } from './generator-request';
 import type { RequestGuard } from './request-guard';
 
 export interface HttpServerServices {
@@ -39,7 +42,14 @@ export interface HttpServerServices {
   readonly xplaneStatus: () => XPlaneLinkStatus;
   readonly airports: Pick<
     AirportDatabaseService,
-    'search' | 'mapPoints' | 'airport' | 'countries' | 'current' | 'refresh' | 'updateOurAirports'
+    | 'search'
+    | 'mapPoints'
+    | 'airport'
+    | 'countries'
+    | 'current'
+    | 'refresh'
+    | 'updateOurAirports'
+    | 'generatorPool'
   >;
 }
 
@@ -147,6 +157,14 @@ export async function createHttpServer(services: HttpServerServices) {
     if (!query.success)
       return reply.code(HttpStatus.badRequest).send({ error: query.error.issues });
     return services.airports.mapPoints(searchFilters(query.data));
+  });
+
+  // Route candidates (M3). Computing changes nothing, but the body is too
+  // rich for a query string, so it is a POST like the later save calls.
+  app.post(ApiPath.generatorCandidates, async (request, reply): Promise<GeneratorResult> => {
+    const body = GeneratorBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    return generateRoutes(toGeneratorRequest(body.data), services.airports.generatorPool());
   });
 
   // Downloads a new OurAirports snapshot and refreshes; progress arrives as events.

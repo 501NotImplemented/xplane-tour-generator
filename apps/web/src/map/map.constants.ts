@@ -52,6 +52,22 @@ export const MapColor = {
   selected: '#e0662b',
   labelText: '#1f2933',
   labelHalo: '#ffffff',
+  route: '#d9480f',
+  alternate: '#5f3dc4',
+} as const;
+
+/** A route candidate on the map (M3). */
+export const RouteStyle = {
+  lineWidth: 3,
+  stopRadius: 6,
+  stopStrokeWidth: 2,
+  alternateRadius: 7,
+  alternateStrokeWidth: 2,
+  labelSize: 13,
+  labelHaloWidth: 2,
+  labelOffset: [0.9, 0] as [number, number],
+  /** Room around a fitted route; more at the bottom, where the legend sits. */
+  fitPadding: { top: 50, right: 60, bottom: 110, left: 60 },
 } as const;
 
 export const MapView = {

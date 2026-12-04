@@ -12,6 +12,7 @@ import {
   hasActiveFilters,
   type AirportDatabaseStatus,
   type AirportSummary,
+  type RouteCandidate,
 } from '@xtour/core';
 import { AirportFilters, NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { api } from './api-client';
@@ -23,7 +24,14 @@ const AirportMap = lazy(() => import('./map/AirportMap'));
 /** Wait this long after the last keystroke before searching. */
 const SearchDebounceMs = 150;
 
-export function AirportsCard({ events }: { events: EventSource | undefined }) {
+export function AirportsCard({
+  events,
+  route,
+}: {
+  events: EventSource | undefined;
+  /** The generator's chosen candidate, drawn on the map. */
+  route?: RouteCandidate | undefined;
+}) {
   const { t } = useTranslation();
   const [status, setStatus] = useState<AirportDatabaseStatus>();
   const [query, setQuery] = useState('');
@@ -155,6 +163,7 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
           selectedIdent={selectedIdent}
           onSelect={setSelectedIdent}
           refreshedAt={refreshedAt}
+          route={route}
         />
       </Suspense>
       {searching && results.length === 0 && (

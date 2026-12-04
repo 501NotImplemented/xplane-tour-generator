@@ -28,6 +28,7 @@ import {
   type AirportMapPoint,
   type AirportSummary,
   type CountrySummary,
+  type GeneratorAirport,
 } from '@xtour/core';
 import {
   AirportDatabase,
@@ -65,6 +66,7 @@ export class AirportDatabaseService {
   private status: AirportDatabaseStatus;
   private running: Promise<AirportDatabaseStatus> | undefined;
   private downloading: Promise<AirportDatabaseStatus> | undefined;
+  private pool: readonly GeneratorAirport[] | undefined;
 
   constructor(private readonly options: AirportDatabaseServiceOptions) {
     this.database = AirportDatabase.open(options.databaseFile);
@@ -102,6 +104,15 @@ export class AirportDatabaseService {
 
   airport(ident: string): AirportDetail | undefined {
     return this.database.airport(ident);
+  }
+
+  /**
+   * Every land airport with its runways, for the route generator. Read once
+   * (about 40,000 airports) and kept until the next refresh changes the data.
+   */
+  generatorPool(): readonly GeneratorAirport[] {
+    this.pool ??= this.database.generatorPool();
+    return this.pool;
   }
 
   /**
@@ -195,6 +206,7 @@ export class AirportDatabaseService {
           priority: source.priority,
         })),
       );
+      this.pool = undefined;
       const milliseconds = Date.now() - started;
       logger.info(
         {

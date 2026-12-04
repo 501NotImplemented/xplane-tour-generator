@@ -375,6 +375,22 @@ describe('AirportDatabase', () => {
       expect(db.search('XBIG', { kinds: ['heliport'] })).toEqual([]);
     });
 
+    it('give the generator land airports with their land runways only', () => {
+      const db = openDatabase();
+      importAll(db, fields);
+      const pool = db.generatorPool();
+      expect(idents(pool)).toEqual(['XBIG', 'XGRS', 'XINS', 'XOLD']);
+      const big = pool.find((item) => item.ident === 'XBIG');
+      expect(big?.runways).toEqual(
+        expect.arrayContaining([
+          { lengthMeters: 3000, surface: 'asphalt' },
+          { lengthMeters: 800, surface: 'grass' },
+        ]),
+      );
+      expect(pool.find((item) => item.ident === 'XOLD')?.closed).toBe(true);
+      expect(pool.find((item) => item.ident === 'XINS')?.installedScenery).toBe(true);
+    });
+
     it('give every airport that passes them to the map, with flags', () => {
       const db = openDatabase();
       importAll(db, fields);

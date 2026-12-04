@@ -6,7 +6,7 @@
  * radii, runway lengths). Courses and magnetic variation come with the
  * generator (M3).
  */
-import { MeanEarthDiameterMeters } from './geo.constants';
+import { MeanEarthDiameterMeters, MetersPerNauticalMile } from './geo.constants';
 
 export interface GeoPoint {
   readonly latitude: number;
@@ -14,6 +14,7 @@ export interface GeoPoint {
 }
 
 const DegreesPerHalfTurn = 180;
+const FullTurnDegrees = 360;
 const toRadians = (degrees: number): number => (degrees * Math.PI) / DegreesPerHalfTurn;
 const Half = 0.5;
 
@@ -28,6 +29,22 @@ export function greatCircleDistanceMeters(from: GeoPoint, to: GeoPoint): number 
   const a =
     sinHalfPhi * sinHalfPhi + Math.cos(phi1) * Math.cos(phi2) * sinHalfLambda * sinHalfLambda;
   return MeanEarthDiameterMeters * Math.asin(Math.min(1, Math.sqrt(a)));
+}
+
+/** Great-circle distance in nautical miles. */
+export function greatCircleDistanceNm(from: GeoPoint, to: GeoPoint): number {
+  return greatCircleDistanceMeters(from, to) / MetersPerNauticalMile;
+}
+
+/** Initial true course from one point to another, 0–360 degrees. */
+export function initialCourseTrue(from: GeoPoint, to: GeoPoint): number {
+  const phi1 = toRadians(from.latitude);
+  const phi2 = toRadians(to.latitude);
+  const dLambda = toRadians(to.longitude - from.longitude);
+  const y = Math.sin(dLambda) * Math.cos(phi2);
+  const x = Math.cos(phi1) * Math.sin(phi2) - Math.sin(phi1) * Math.cos(phi2) * Math.cos(dLambda);
+  const degrees = (Math.atan2(y, x) * DegreesPerHalfTurn) / Math.PI;
+  return (degrees + FullTurnDegrees) % FullTurnDegrees;
 }
 
 /**

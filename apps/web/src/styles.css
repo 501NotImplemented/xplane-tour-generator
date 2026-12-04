@@ -198,3 +198,43 @@ button.link:hover {
 .airports li.selected {
   font-weight: 600;
 }
+
+/* Route generator (M3) */
+.generator-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+}
+
+.generator-form input.ident {
+  width: 6em;
+  text-transform: uppercase;
+}
+
+.generator-form input[type='number'] {
+  width: 4em;
+}
+
+.candidates {
+  padding-left: 1.5rem;
+}
+
+.candidates > li {
+  margin: 0.4rem 0;
+}
+
+.candidates > li > button code {
+  font-size: 0.95rem;
+}
+
+.candidates > li.selected > button code {
+  font-weight: 600;
+  color: #d9480f;
+}
+
+.candidates .warnings,
+.candidates .legs {
+  margin: 0.2rem 0;
+  padding-left: 1.2rem;
+}

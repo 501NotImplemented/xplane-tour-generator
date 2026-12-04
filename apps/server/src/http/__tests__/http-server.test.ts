@@ -14,6 +14,9 @@ import {
   type AirportDatabaseStatus,
   type AirportSearchFilters,
   type AirportSummary,
+  type GeneratorAirport,
+  type GeneratorResult,
+  seedFromText,
 } from '@xtour/core';
 import { LocaleStore } from '../../i18n/locale-store';
 import { EventHub } from '../event-hub';
@@ -82,6 +85,7 @@ async function createServer() {
         refreshes.push(force);
         return airportStatus;
       },
+      generatorPool: () => generatorPool,
     },
   });
   return {
@@ -110,6 +114,21 @@ const zhuliany: AirportSummary = {
   longestRunwayMeters: 2310,
   installedScenery: true,
 };
+/** Three grass strips in a row, 1.5° of longitude (about 58 NM) apart. */
+const generatorPool: GeneratorAirport[] = ['XA', 'XB', 'XC'].map((ident, index) => ({
+  ident,
+  name: `Field ${ident}`,
+  latitude: 50,
+  longitude: 30 + index * 1.5,
+  kind: 'land',
+  closed: false,
+  isoCountry: 'UA',
+  airportType: 'small_airport',
+  scheduledService: false,
+  installedScenery: false,
+  runways: [{ lengthMeters: 900, surface: 'grass' }],
+}));
+
 const zhulianyDetail = {
   elevationFeet: 557,
   faaCode: null,
@@ -300,6 +319,37 @@ describe('HTTP server', () => {
     expect(accepted.statusCode).toBe(202);
     expect(accepted.json()).toMatchObject({ state: 'ready', airportCount: 38886 });
     expect(refreshes).toEqual([true]);
+    await server.close();
+  });
+
+  it('generates route candidates from a text seed, and refuses a bad request', async () => {
+    const { server } = await createServer();
+    const generate = (payload: object) =>
+      server.inject({
+        method: 'POST',
+        url: ApiPath.generatorCandidates,
+        headers: { ...headers, [ApiHeader.sessionToken]: token },
+        payload,
+      });
+    const request = {
+      topology: 'point-to-point',
+      departure: 'XA',
+      destination: 'XC',
+      stops: 1,
+      aircraftClass: 'light-piston',
+      seed: 'test',
+    };
+    const first = await generate(request);
+    expect(first.statusCode).toBe(200);
+    const result = first.json<GeneratorResult>();
+    expect(result.request.seed).toBe(seedFromText('test'));
+    expect(result.candidates[0]?.airports.map((airport) => airport.ident)).toEqual([
+      'XA',
+      'XB',
+      'XC',
+    ]);
+    expect((await generate(request)).json()).toEqual(result);
+    expect((await generate({ ...request, aircraftClass: 'balloon' })).statusCode).toBe(400);
     await server.close();
   });
 });
