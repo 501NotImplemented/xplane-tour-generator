@@ -92,9 +92,28 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
           })}
         </p>
       )}
-      {status.ourAirportsSnapshot && (
-        <p className="muted">
-          {t(CommonKey.airportsOurAirports, { date: status.ourAirportsSnapshot })}
+      <p>
+        <span className="muted">
+          {status.ourAirportsDownloading
+            ? t(CommonKey.airportsOurAirportsDownloading)
+            : status.ourAirportsSnapshot &&
+              t(CommonKey.airportsOurAirports, { date: status.ourAirportsSnapshot })}
+        </span>{' '}
+        <button
+          type="button"
+          disabled={
+            importing ||
+            status.ourAirportsDownloading ||
+            status.state === AirportDatabaseState.unavailable
+          }
+          onClick={() => void api.updateOurAirports()}
+        >
+          {t(CommonKey.airportsOurAirportsUpdate)}
+        </button>
+      </p>
+      {status.ourAirportsError && (
+        <p className="error">
+          {t(CommonKey.airportsOurAirportsFailed, { error: status.ourAirportsError })}
         </p>
       )}
       {status.lastRefresh && status.lastRefresh.failedSources.length > 0 && (

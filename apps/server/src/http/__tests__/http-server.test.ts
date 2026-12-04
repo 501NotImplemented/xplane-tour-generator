@@ -71,6 +71,10 @@ async function createServer() {
       airport: (ident) => (ident === 'UKKK' ? { ...zhuliany, ...zhulianyDetail } : undefined),
       countries: () => [{ code: 'UA', name: 'Ukraine', airportCount: 120 }],
       current: () => airportStatus,
+      updateOurAirports: async () => {
+        ourAirportsUpdates.push(true);
+        return airportStatus;
+      },
       refresh: async (force = false) => {
         refreshes.push(force);
         return airportStatus;
@@ -122,8 +126,11 @@ const airportStatus: AirportDatabaseStatus = {
   lastRefresh: null,
   error: null,
   ourAirportsSnapshot: '2026-12-04',
+  ourAirportsDownloading: false,
+  ourAirportsError: null,
 };
 const refreshes: boolean[] = [];
+const ourAirportsUpdates: boolean[] = [];
 const searches: { query: string; filters: AirportSearchFilters }[] = [];
 
 describe('HTTP server', () => {
@@ -242,6 +249,25 @@ describe('HTTP server', () => {
       });
       expect(refused.statusCode, bad).toBe(400);
     }
+    await server.close();
+  });
+
+  it('updates from OurAirports on request, only with the session token', async () => {
+    const { server } = await createServer();
+    ourAirportsUpdates.length = 0;
+    const refused = await server.inject({
+      method: 'POST',
+      url: ApiPath.ourAirportsUpdate,
+      headers,
+    });
+    expect(refused.statusCode).toBe(403);
+    const accepted = await server.inject({
+      method: 'POST',
+      url: ApiPath.ourAirportsUpdate,
+      headers: { ...headers, [ApiHeader.sessionToken]: token },
+    });
+    expect(accepted.statusCode).toBe(202);
+    expect(ourAirportsUpdates).toEqual([true]);
     await server.close();
   });
 

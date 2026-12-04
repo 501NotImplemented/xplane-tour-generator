@@ -39,7 +39,7 @@ export interface HttpServerServices {
   readonly xplaneStatus: () => XPlaneLinkStatus;
   readonly airports: Pick<
     AirportDatabaseService,
-    'search' | 'airport' | 'countries' | 'current' | 'refresh'
+    'search' | 'airport' | 'countries' | 'current' | 'refresh' | 'updateOurAirports'
   >;
 }
 
@@ -140,6 +140,12 @@ export async function createHttpServer(services: HttpServerServices) {
   app.get(ApiPath.airportDatabase, async () => services.airports.current());
 
   app.get(ApiPath.countries, async () => services.airports.countries());
+
+  // Downloads a new OurAirports snapshot and refreshes; progress arrives as events.
+  app.post(ApiPath.ourAirportsUpdate, async (_request, reply) => {
+    void services.airports.updateOurAirports();
+    return reply.code(HttpStatus.accepted).send(services.airports.current());
+  });
 
   // Starts a refresh and answers at once; progress arrives as events.
   app.post(ApiPath.airportDatabaseRefresh, async (request, reply) => {

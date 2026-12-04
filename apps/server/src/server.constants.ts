@@ -27,6 +27,8 @@ export const FileName = {
   instance: 'instance.json',
   serverLog: 'server.log',
   airportDatabase: 'airports.sqlite',
+  /** Folder for a snapshot fetched by Update from OurAirports. */
+  ourAirportsDownload: 'ourairports',
 } as const;
 
 export const JsonIndentation = 2;

@@ -103,4 +103,8 @@ export interface AirportDatabaseStatus {
   readonly error: string | null;
   /** Date (YYYY-MM-DD) of the OurAirports snapshot in use; null before the first import. */
   readonly ourAirportsSnapshot: string | null;
+  /** A new OurAirports snapshot is being downloaded. */
+  readonly ourAirportsDownloading: boolean;
+  /** Why the last download failed; null after a good one. */
+  readonly ourAirportsError: string | null;
 }

@@ -28,7 +28,13 @@ import {
   type AirportSummary,
   type CountrySummary,
 } from '@xtour/core';
-import { AirportDatabase, importAptDat, importOurAirports } from '@xtour/data';
+import {
+  AirportDatabase,
+  downloadOurAirports,
+  importAptDat,
+  importOurAirports,
+  newestOurAirportsDirectory,
+} from '@xtour/data';
 import {
   SceneryPacksFile,
   airportSources,
@@ -43,8 +49,12 @@ const ProgressEverySources = 50;
 export interface AirportDatabaseServiceOptions {
   readonly databaseFile: string;
   readonly xplaneRoot: string | null;
-  /** Folder of the shipped OurAirports snapshot (data/ourairports). */
+  /** Folder of the OurAirports snapshot shipped with the application (data/ourairports). */
   readonly ourAirportsDirectory: string;
+  /** Folder where Update from OurAirports stores its download. */
+  readonly ourAirportsDownloadDirectory: string;
+  /** Downloads a snapshot into the folder; replaceable in tests. */
+  readonly downloadOurAirports?: (directory: string) => Promise<unknown>;
   readonly logger: Logger;
   readonly onStatusChanged: (status: AirportDatabaseStatus) => void;
 }
@@ -53,6 +63,7 @@ export class AirportDatabaseService {
   private readonly database: AirportDatabase;
   private status: AirportDatabaseStatus;
   private running: Promise<AirportDatabaseStatus> | undefined;
+  private downloading: Promise<AirportDatabaseStatus> | undefined;
 
   constructor(private readonly options: AirportDatabaseServiceOptions) {
     this.database = AirportDatabase.open(options.databaseFile);
@@ -67,6 +78,8 @@ export class AirportDatabaseService {
       lastRefresh: null,
       error: null,
       ourAirportsSnapshot: this.database.ourAirportsSnapshot(),
+      ourAirportsDownloading: false,
+      ourAirportsError: null,
     };
   }
 
@@ -95,6 +108,36 @@ export class AirportDatabaseService {
       this.running = undefined;
     });
     return this.running;
+  }
+
+  /**
+   * Downloads the current OurAirports data and refreshes with it. Answers
+   * when both are done; a second request while one runs joins it.
+   */
+  updateOurAirports(): Promise<AirportDatabaseStatus> {
+    this.downloading ??= this.download().finally(() => {
+      this.downloading = undefined;
+    });
+    return this.downloading;
+  }
+
+  private async download(): Promise<AirportDatabaseStatus> {
+    const { logger } = this.options;
+    this.update({ ourAirportsDownloading: true, ourAirportsError: null });
+    try {
+      const download = this.options.downloadOurAirports ?? downloadOurAirports;
+      await download(this.options.ourAirportsDownloadDirectory);
+      logger.info('OurAirports snapshot downloaded');
+    } catch (error) {
+      logger.warn({ err: error }, 'OurAirports download failed');
+      return this.update({
+        ourAirportsDownloading: false,
+        ourAirportsError: error instanceof Error ? error.message : String(error),
+      });
+    }
+    this.update({ ourAirportsDownloading: false });
+    await this.running; // a refresh already under way would not see the new files
+    return this.refresh();
   }
 
   close(): void {
@@ -188,7 +231,12 @@ export class AirportDatabaseService {
    */
   private async importOurAirports(): Promise<void> {
     try {
-      const result = await importOurAirports(this.database, this.options.ourAirportsDirectory);
+      const directory = await newestOurAirportsDirectory([
+        this.options.ourAirportsDirectory,
+        this.options.ourAirportsDownloadDirectory,
+      ]);
+      if (directory === undefined) throw new Error('no OurAirports snapshot found');
+      const result = await importOurAirports(this.database, directory);
       if (result.kind === 'imported') {
         this.options.logger.info(result, 'OurAirports snapshot imported');
       }

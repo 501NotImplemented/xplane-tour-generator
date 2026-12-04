@@ -80,6 +80,17 @@ export const api = {
     );
   },
 
+  /** Downloads a new OurAirports snapshot, then refreshes; progress arrives as events. */
+  updateOurAirports: async (): Promise<void> => {
+    await expectOk(
+      await fetch(ApiPath.ourAirportsUpdate, {
+        method: 'POST',
+        headers: writeHeaders(),
+        body: '{}',
+      }),
+    );
+  },
+
   countries: async (): Promise<CountrySummary[]> =>
     (await expectOk(await fetch(ApiPath.countries))).json() as Promise<CountrySummary[]>,
 

@@ -143,6 +143,7 @@ async function main(): Promise<void> {
     databaseFile: path.join(directories.data, FileName.airportDatabase),
     xplaneRoot: installationPath,
     ourAirportsDirectory: assets.ourAirports,
+    ourAirportsDownloadDirectory: path.join(directories.data, FileName.ourAirportsDownload),
     logger,
     onStatusChanged: (status) => events.broadcast(ServerEvent.airportDatabase, status),
   });

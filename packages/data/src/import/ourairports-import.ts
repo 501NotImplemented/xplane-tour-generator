@@ -26,16 +26,46 @@ export type OurAirportsImportResult =
       readonly milliseconds: number;
     };
 
+/** The snapshot description of a folder, or undefined when it has none. */
+export async function readOurAirportsSnapshot(
+  directory: string,
+): Promise<OurAirportsSnapshot | undefined> {
+  let text: string;
+  try {
+    text = await readFile(path.join(directory, OurAirportsSnapshotFile), 'utf8');
+  } catch {
+    return undefined;
+  }
+  const snapshot = JSON.parse(text) as OurAirportsSnapshot;
+  if (typeof snapshot.date !== 'string' || snapshot.date === '') {
+    throw new Error(`${OurAirportsSnapshotFile} in ${directory} has no date`);
+  }
+  return snapshot;
+}
+
+/**
+ * Of the folders that hold a snapshot (the shipped one, a downloaded one),
+ * the one with the newest date; the earlier folder wins a tie.
+ */
+export async function newestOurAirportsDirectory(
+  directories: readonly string[],
+): Promise<string | undefined> {
+  let best: { directory: string; date: string } | undefined;
+  for (const directory of directories) {
+    const snapshot = await readOurAirportsSnapshot(directory);
+    if (snapshot && (best === undefined || snapshot.date > best.date)) {
+      best = { directory, date: snapshot.date };
+    }
+  }
+  return best?.directory;
+}
+
 export async function importOurAirports(
   database: AirportDatabase,
   directory: string,
 ): Promise<OurAirportsImportResult> {
-  const snapshot = JSON.parse(
-    await readFile(path.join(directory, OurAirportsSnapshotFile), 'utf8'),
-  ) as OurAirportsSnapshot;
-  if (typeof snapshot.date !== 'string' || snapshot.date === '') {
-    throw new Error(`${OurAirportsSnapshotFile} has no date`);
-  }
+  const snapshot = await readOurAirportsSnapshot(directory);
+  if (snapshot === undefined) throw new Error(`No ${OurAirportsSnapshotFile} in ${directory}`);
   if (database.ourAirportsSnapshot() === snapshot.date) {
     return { kind: 'unchanged', snapshot: snapshot.date };
   }
