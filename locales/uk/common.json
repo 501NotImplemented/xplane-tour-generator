@@ -294,5 +294,47 @@
     "detailTeleports_few": "{{count}} стрибки позиції",
     "detailTeleports_many": "{{count}} стрибків позиції",
     "detailTeleports_other": "{{count}} стрибка позиції"
+  },
+  "shell": {
+    "sections": "Розділи",
+    "plan": "Планування",
+    "tours": "Тури",
+    "fly": "Політ",
+    "flights": "Польоти",
+    "airports": "Аеродроми",
+    "settings": "Налаштування",
+    "simOffline": "X-Plane не підключено",
+    "simOnline": "X-Plane {{version}}",
+    "recIdle": "Запис готовий",
+    "recTaxiOut": "Руління",
+    "recAirborne": "У повітрі",
+    "recLandingRoll": "Пробіг після посадки",
+    "recOff": "Запис вимкнено",
+    "theme": "Тема",
+    "themeSystem": "Як у Windows",
+    "themeDay": "Денна",
+    "themeNight": "Нічна",
+    "about": "Застосунок",
+    "translations": "Переклади"
+  },
+  "dialog": {
+    "cancel": "Скасувати"
+  },
+  "flying": {
+    "noTour": "Жоден тур зараз не літається. Відкрийте тур і натисніть «Літати цей тур»: кожен завершений політ перевірятиметься за його наступним етапом.",
+    "openTours": "До турів",
+    "tour": "Тур",
+    "nextLeg": "Етап {{leg}} з {{count}}",
+    "done": "Усі етапи пролетіли. Тур завершено.",
+    "distance": "Відстань",
+    "course": "Курс",
+    "time": "Час польоту",
+    "alternates": "Запасні",
+    "later": "Далі",
+    "progress_one": "Пролетіли {{done}} з {{count}} етапу",
+    "progress_few": "Пролетіли {{done}} з {{count}} етапів",
+    "progress_many": "Пролетіли {{done}} з {{count}} етапів",
+    "progress_other": "Пролетіли {{done}} з {{count}} етапу",
+    "aircraft": "Літак"
   }
 }

@@ -158,11 +158,15 @@ export function addRouteLayers(map: MapLibreMap): void {
 }
 
 /** Shows the candidate (or clears the route) and fits the view to it. */
-export function setRoute(map: MapLibreMap, candidate: DrawnRoute | undefined): void {
+export function setRoute(
+  map: MapLibreMap,
+  candidate: DrawnRoute | undefined,
+  animate = true,
+): void {
   const features = routeFeatures(candidate);
   map.getSource<GeoJSONSource>(RouteSourceId.line)?.setData(features.line);
   map.getSource<GeoJSONSource>(RouteSourceId.stops)?.setData(features.stops);
   map.getSource<GeoJSONSource>(RouteSourceId.alternates)?.setData(features.alternates);
   const bounds = routeBounds(features);
-  if (bounds !== undefined) map.fitBounds(bounds, { padding: RouteStyle.fitPadding });
+  if (bounds !== undefined) map.fitBounds(bounds, { padding: RouteStyle.fitPadding, animate });
 }

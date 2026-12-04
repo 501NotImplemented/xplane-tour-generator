@@ -8,7 +8,12 @@ import { Application } from '@xtour/core';
 import { api, captureSessionToken } from './api-client';
 import { initializeI18n } from './i18n';
 import { App } from './App';
+import { ConfirmProvider } from './ConfirmDialog';
 import { LengthUnitProvider } from './length-unit';
+import '@fontsource/arsenal/400.css';
+import '@fontsource/arsenal/700.css';
+import '@fontsource/b612-mono/400.css';
+import '@fontsource/b612-mono/700.css';
 import './styles.css';
 
 async function start(): Promise<void> {
@@ -23,7 +28,9 @@ async function start(): Promise<void> {
   createRoot(container).render(
     <StrictMode>
       <LengthUnitProvider>
-        <App />
+        <ConfirmProvider>
+          <App />
+        </ConfirmProvider>
       </LengthUnitProvider>
     </StrictMode>,
   );

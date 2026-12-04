@@ -52,7 +52,8 @@ export const MapColor = {
   selected: '#e0662b',
   labelText: '#1f2933',
   labelHalo: '#ffffff',
-  route: '#d9480f',
+  /** The GPS course line: magenta, as on the moving maps in the cockpit. */
+  route: '#c2187a',
   alternate: '#5f3dc4',
 } as const;
 
@@ -100,7 +101,7 @@ export const MapView = {
  * the stack below is a CSS font-family list, Cyrillic included.
  */
 export const MapLabel = {
-  fontStack: ['Segoe UI', 'Noto Sans', 'DejaVu Sans', 'sans-serif'],
+  fontStack: ['Arsenal', 'Segoe UI', 'Noto Sans', 'sans-serif'],
   clusterTextSize: 11,
   identTextSize: 11,
   /** Airport idents appear from this zoom (clusters have dissolved by then). */

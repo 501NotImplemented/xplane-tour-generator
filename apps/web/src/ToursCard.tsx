@@ -22,6 +22,7 @@ import {
   type TourSummary,
 } from '@xtour/core';
 import { api, type ImportWarning, type TourListing } from './api-client';
+import { useConfirm } from './ConfirmDialog';
 import { legResultText } from './flight-view';
 import { routeStops, warningText } from './generator-form';
 import type { DrawnRoute } from './map/route-layers';
@@ -284,6 +285,7 @@ function TourEditor({
   onRecorder: ((status: RecorderStatus) => void) | undefined;
 }) {
   const { t, i18n } = useTranslation();
+  const confirm = useConfirm();
   const results = new Map(legResults(tour).map((entry) => [entry.index, entry]));
   const [busy, setBusy] = useState(false);
   const [name, setName] = useState(tour.name);
@@ -428,8 +430,14 @@ function TourEditor({
         <button
           type="button"
           disabled={busy}
-          onClick={() => {
-            if (!window.confirm(t(CommonKey.toursDeleteConfirm, { name: tour.name }))) return;
+          className="danger-quiet"
+          onClick={async () => {
+            const confirmed = await confirm({
+              message: t(CommonKey.toursDeleteConfirm, { name: tour.name }),
+              action: t(CommonKey.toursDelete),
+              danger: true,
+            });
+            if (!confirmed) return;
             void run(async () => {
               await api.deleteTour(tour.id);
               onRemoved();
@@ -540,12 +548,12 @@ function TourEditor({
                 <button
                   type="button"
                   disabled={busy}
-                  onClick={() => {
-                    const question = t(CommonKey.toursMarkFlownConfirm, {
-                      from: leg.from,
-                      to: leg.to,
+                  onClick={async () => {
+                    const confirmed = await confirm({
+                      message: t(CommonKey.toursMarkFlownConfirm, { from: leg.from, to: leg.to }),
+                      action: t(CommonKey.toursMarkFlown),
                     });
-                    if (!window.confirm(question)) return;
+                    if (!confirmed) return;
                     void run(async () => onChanged(await api.selfReportLeg(tour.id, index)));
                   }}
                 >

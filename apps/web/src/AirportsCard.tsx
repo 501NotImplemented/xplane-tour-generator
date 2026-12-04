@@ -1,62 +1,45 @@
 /**
- * The airport database in the M1 shell: how many airports it holds, a
- * button to read X-Plane's data again (after installing custom scenery),
- * and a typeahead search. The map (M2) takes over the search later.
+ * The Airports section: the state of the airport database, reading X-Plane's
+ * data again, OurAirports updates, and search with filters. The filters also
+ * decide which airports the map shows; a found airport is selected on the map.
  */
-import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AirportDatabaseState,
   CommonKey,
-  ServerEvent,
   hasActiveFilters,
   type AirportDatabaseStatus,
+  type AirportSearchFilters,
   type AirportSummary,
 } from '@xtour/core';
-import { AirportFilters, NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
+import { AirportFilters, type FilterState } from './AirportFilters';
 import { api } from './api-client';
 import { formatRunway, useLengthUnit } from './length-unit';
-import type { DrawnRoute } from './map/route-layers';
-
-/** MapLibre is most of the UI's size: load the map as its own chunk. */
-const AirportMap = lazy(() => import('./map/AirportMap'));
 
 /** Wait this long after the last keystroke before searching. */
 const SearchDebounceMs = 150;
 
 export function AirportsCard({
-  events,
-  route,
+  status,
+  filterState,
+  filters,
+  onFilterState,
+  selectedIdent,
+  onSelect,
 }: {
-  events: EventSource | undefined;
-  /** The generator's chosen candidate, drawn on the map. */
-  route?: DrawnRoute | undefined;
+  status: AirportDatabaseStatus | undefined;
+  filterState: FilterState;
+  filters: AirportSearchFilters;
+  onFilterState: (state: FilterState) => void;
+  selectedIdent: string | undefined;
+  onSelect: (ident: string) => void;
 }) {
   const { t } = useTranslation();
-  const [status, setStatus] = useState<AirportDatabaseStatus>();
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<AirportSummary[]>([]);
-  const [filterState, setFilterState] = useState<FilterState>(NoFilters);
-  const filters = useMemo(() => toSearchFilters(filterState), [filterState]);
   const searching = query.trim() !== '' || hasActiveFilters(filters);
-  const [selectedIdent, setSelectedIdent] = useState<string>();
   const { unit } = useLengthUnit();
-
-  useEffect(() => {
-    void api.airportDatabase().then(setStatus);
-    if (events === undefined) return undefined;
-    const listener = (event: MessageEvent<string>) =>
-      setStatus(JSON.parse(event.data) as AirportDatabaseStatus);
-    // The server greets every (re)connection, e.g. after the application
-    // restarted while this page stayed open: read the status again.
-    const reconnected = () => void api.airportDatabase().then(setStatus);
-    events.addEventListener(ServerEvent.airportDatabase, listener);
-    events.addEventListener(ServerEvent.hello, reconnected);
-    return () => {
-      events.removeEventListener(ServerEvent.airportDatabase, listener);
-      events.removeEventListener(ServerEvent.hello, reconnected);
-    };
-  }, [events]);
 
   // A new import changes the data: search again with the same words.
   const refreshedAt = status?.lastRefresh?.finishedAt;
@@ -156,16 +139,7 @@ export function AirportsCard({
         aria-label={t(CommonKey.airportsSearch)}
         onChange={(event) => setQuery(event.target.value)}
       />
-      <AirportFilters value={filterState} onChange={setFilterState} refreshedAt={refreshedAt} />
-      <Suspense fallback={<div className="map-frame map-loading" />}>
-        <AirportMap
-          filters={filters}
-          selectedIdent={selectedIdent}
-          onSelect={setSelectedIdent}
-          refreshedAt={refreshedAt}
-          route={route}
-        />
-      </Suspense>
+      <AirportFilters value={filterState} onChange={onFilterState} refreshedAt={refreshedAt} />
       {searching && results.length === 0 && (
         <p className="muted">{t(CommonKey.airportsNoResults)}</p>
       )}
@@ -175,7 +149,7 @@ export function AirportsCard({
             key={airport.ident}
             className={airport.ident === selectedIdent ? 'selected' : undefined}
           >
-            <button type="button" className="link" onClick={() => setSelectedIdent(airport.ident)}>
+            <button type="button" className="link" onClick={() => onSelect(airport.ident)}>
               <code>{airport.ident}</code> {airport.name}
             </button>
             {airport.iataCode && <span className="muted"> ({airport.iataCode})</span>}

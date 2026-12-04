@@ -1,162 +1,857 @@
+/*
+ * X-Plane Tour Generator: a moving-map display with a flight bag beside it.
+ *
+ * The map fills the window; the panel on the left holds one section at a
+ * time. Magenta is the GPS course line and nothing else: the route on the
+ * map, the leg being flown, the section open now. Text is Arsenal (Latin and
+ * Cyrillic); idents and figures are B612 Mono, the Airbus cockpit face.
+ */
+
+:root,
+:root[data-theme='day'] {
+  color-scheme: light;
+  --paper: #e9eef1;
+  --surface: #ffffff;
+  --inset: #f2f5f7;
+  --ink: #17222c;
+  --ink-soft: #52626f;
+  --rule: #d5dde3;
+  --blue: #1d57a3;
+  --on-blue: #ffffff;
+  --magenta: #c2187a;
+  --green: #23784a;
+  --amber: #9a5c0c;
+  --red: #b3261e;
+  --bar: #16212b;
+  --bar-ink: #c9d4dc;
+  --bar-ink-strong: #ffffff;
+  --overlay: rgb(255 255 255 / 92%);
+  --scrim: rgb(10 18 26 / 45%);
+}
+
+:root[data-theme='night'] {
+  color-scheme: dark;
+  --paper: #0a1118;
+  --surface: #101b25;
+  --inset: #172533;
+  --ink: #d9e3ea;
+  --ink-soft: #8ea0af;
+  --rule: #243547;
+  --blue: #7cb0f2;
+  --on-blue: #0a1118;
+  --magenta: #ff5cb6;
+  --green: #5cc98f;
+  --amber: #f2b552;
+  --red: #ff7a6e;
+  --bar: #060b10;
+  --bar-ink: #8ea0af;
+  --bar-ink-strong: #e8eef2;
+  --overlay: rgb(16 27 37 / 94%);
+  --scrim: rgb(0 0 0 / 60%);
+}
+
 :root {
-  color-scheme: light dark;
-  font-family: 'Segoe UI', system-ui, sans-serif;
-  line-height: 1.5;
-  --accent: #2f6fb3;
-  --muted: #6b7280;
-  --surface: color-mix(in srgb, canvas 92%, canvastext 8%);
+  --text: 'Arsenal', 'Segoe UI', system-ui, sans-serif;
+  --figures: 'B612 Mono', 'Cascadia Mono', Consolas, monospace;
+  --step--1: 0.8125rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.5625rem;
+  --step-3: 2.125rem;
+  --radius: 6px;
+  --panel-width: 440px;
+  font-family: var(--text);
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
 }
 
-.shell {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 24px;
+/* ---------------------------------------------------------------- shell */
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
 }
 
-h1 {
-  margin: 0;
-  color: var(--accent);
-  font-size: 1.6rem;
+.top-bar {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+  padding: 0 16px;
+  background: var(--bar);
+  color: var(--bar-ink);
+  min-height: 48px;
 }
+
+.brand {
+  align-self: center;
+  color: var(--bar-ink-strong);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.sections {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.sections button {
+  position: relative;
+  padding: 0 12px;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.sections button:hover {
+  color: var(--bar-ink-strong);
+}
+
+.sections button[aria-selected='true'] {
+  color: var(--bar-ink-strong);
+}
+
+/* The open section carries the course-line colour along its lower edge. */
+.sections button[aria-selected='true']::after {
+  position: absolute;
+  right: 8px;
+  bottom: 0;
+  left: 8px;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: var(--magenta);
+  content: '';
+}
+
+.sim-status {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-left: auto;
+  padding: 0 4px;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.sim-status:hover {
+  color: var(--bar-ink-strong);
+}
+
+.sim-status .lamp {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #5b6b78;
+}
+
+.sim-status.connected .lamp {
+  background: #4cc38a;
+  box-shadow: 0 0 6px #4cc38a;
+}
+
+.sim-status.flying .lamp {
+  background: #ff5cb6;
+  box-shadow: 0 0 6px #ff5cb6;
+}
+
+.recorder-state {
+  padding-left: 10px;
+  border-left: 1px solid #2c3b48;
+}
+
+.banner {
+  margin: 0;
+  padding: 10px 16px;
+  background: var(--amber);
+  color: #ffffff;
+}
+
+:root[data-theme='night'] .banner {
+  color: #0a1118;
+}
+
+.workspace {
+  display: grid;
+  flex: 1;
+  grid-template-columns: var(--panel-width) 1fr;
+  min-height: 0;
+}
+
+.panel {
+  overflow-y: auto;
+  border-right: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.panel-section {
+  padding: 20px 24px 32px;
+}
+
+.map-pane {
+  position: relative;
+  min-width: 0;
+}
+
+.map-frame {
+  position: absolute;
+  inset: 0;
+}
+
+/* MapLibre makes its container position: relative; the size comes from the frame. */
+.map {
+  width: 100%;
+  height: 100%;
+}
+
+.map-loading {
+  background: var(--inset);
+}
+
+@media (width < 860px) {
+  .app {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .top-bar {
+    flex-wrap: wrap;
+    gap: 0 16px;
+    padding-top: 6px;
+  }
+
+  .sections {
+    order: 3;
+    width: 100%;
+    min-height: 40px;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .map-pane {
+    order: -1;
+    height: 42vh;
+  }
+
+  .panel {
+    overflow: visible;
+    border-right: none;
+  }
+
+  .panel-section {
+    padding: 16px;
+  }
+}
+
+/* ----------------------------------------------------------- typography */
 
 h2 {
-  margin-top: 0;
-  font-size: 1.1rem;
+  margin: 0 0 12px;
+  font-size: var(--step-1);
+  line-height: 1.2;
 }
 
-.tagline,
-.muted {
-  color: var(--muted);
+h3 {
+  margin: 20px 0 6px;
+  font-size: var(--step-0);
 }
 
-.card {
-  margin-top: 16px;
-  padding: 16px;
-  border-radius: 8px;
-  background: var(--surface);
+h4 {
+  margin: 16px 0 4px;
+  color: var(--ink-soft);
+  font-size: var(--step-0);
+  font-weight: 400;
+}
+
+p {
+  margin: 6px 0;
+}
+
+.muted,
+.tagline {
+  color: var(--ink-soft);
+}
+
+code,
+.ident,
+.figure {
+  font-family: var(--figures);
+  font-size: 0.9em;
+  letter-spacing: 0.02em;
+}
+
+.error {
+  color: var(--red);
+}
+
+.warning-text {
+  color: var(--amber);
+}
+
+.installed {
+  color: var(--green);
 }
 
 .issues {
   padding-left: 20px;
-  font-size: 0.9rem;
+  font-size: var(--step--1);
+}
+
+/* ------------------------------------------------------------- controls */
+
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+a.button,
+.file-button {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled),
+a.button:hover,
+.file-button:hover {
+  border-color: var(--ink-soft);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+button.primary {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: var(--on-blue);
+}
+
+button.danger {
+  border-color: var(--red);
+  background: var(--red);
+  color: #ffffff;
+}
+
+button.danger-quiet {
+  color: var(--red);
+}
+
+button.link {
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  text-align: left;
+}
+
+button.link:hover {
+  text-decoration: underline;
+}
+
+.top-bar button {
+  min-height: 0;
+  border-radius: 0;
 }
 
 select,
-button,
-input {
-  font: inherit;
+input,
+textarea {
+  min-height: 32px;
   padding: 4px 8px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--inset);
+}
+
+input[type='checkbox'] {
+  min-height: 0;
+  accent-color: var(--blue);
 }
 
 input[type='search'] {
-  box-sizing: border-box;
   width: 100%;
 }
 
-.error {
-  color: #c2410c;
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
 }
 
+.top-bar :focus-visible {
+  outline-color: var(--bar-ink-strong);
+  outline-offset: -4px;
+}
+
+.segmented,
+.unit-switch {
+  display: inline-flex;
+}
+
+.segmented button,
+.unit-switch button {
+  border-radius: 0;
+}
+
+.segmented button + button,
+.unit-switch button + button {
+  border-left: none;
+}
+
+.segmented button:first-child,
+.unit-switch button:first-child {
+  border-radius: var(--radius) 0 0 var(--radius);
+}
+
+.segmented button:last-child,
+.unit-switch button:last-child {
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.segmented button[aria-checked='true'],
+.unit-switch button[aria-pressed='true'] {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: var(--on-blue);
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px 16px;
+  align-items: center;
+  justify-items: start;
+}
+
+.file-button input[type='file'] {
+  display: none;
+}
+
+/* ------------------------------------------------------- confirm dialog */
+
+dialog.confirm {
+  max-width: min(440px, 92vw);
+  padding: 20px 24px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+dialog.confirm::backdrop {
+  background: var(--scrim);
+}
+
+dialog.confirm p {
+  margin: 0 0 20px;
+}
+
+.confirm-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+/* --------------------------------------------------------------- lists */
+
+/* Rows a click puts on the map: the one shown carries the course line. */
+.candidates,
+.tour-list,
+.flight-list,
 .airports {
-  padding-left: 0;
+  margin: 12px 0;
+  padding: 0;
   list-style: none;
+  border-top: 1px solid var(--rule);
 }
 
-.airports li {
-  padding: 2px 0;
+.candidates > li,
+.tour-list > li,
+.flight-list > li,
+.airports > li {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  border-left: 3px solid transparent;
 }
 
-.installed {
-  color: #15803d;
+.candidates > li.selected,
+.tour-list > li.selected,
+.airports > li.selected {
+  border-left-color: var(--magenta);
+  background: var(--inset);
+}
+
+.candidates > li > button.link,
+.tour-list > li > button.link {
+  font-weight: 700;
+}
+
+.candidates .route-name {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.candidates .warnings,
+.candidates .legs,
+.tour-editor .legs,
+.tour-editor .warnings {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+
+.candidates .legs > li,
+.tour-editor .legs > li {
+  margin: 4px 0;
+}
+
+/* ------------------------------------------------------------ sections */
+
+.card + .card {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+}
+
+/* The generator's fields in two columns, each name above its field. */
+.generator-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+}
+
+.generator-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.generator-form label > input:not([type='checkbox']),
+.generator-form label > select {
+  width: 100%;
+  color: var(--ink);
+  font-size: var(--step-0);
+}
+
+.generator-form label:has(input[type='checkbox']) {
+  flex-direction: row;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  font-size: var(--step-0);
+}
+
+.generator-form label:has(input[type='checkbox']) + label:has(input[type='checkbox']) {
+  margin-top: -6px;
+}
+
+.generator-form button[type='submit'] {
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin-top: 4px;
+}
+
+.generator-form input.ident {
+  font-family: var(--figures);
+  text-transform: uppercase;
 }
 
 .filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 12px;
+  gap: 10px 14px;
   align-items: center;
-  margin-top: 8px;
 }
 
-.filters select {
-  font: inherit;
-  padding: 4px;
-}
-
-.unit-switch {
+.filters label {
   display: inline-flex;
+  gap: 6px;
+  align-items: center;
 }
 
-.unit-switch button {
-  padding: 4px 8px;
-  border: 1px solid var(--muted);
-  background: none;
-  color: inherit;
-  cursor: pointer;
+.filters {
+  margin-top: 10px;
 }
 
-.unit-switch button:first-child {
-  border-radius: 4px 0 0 4px;
+.tours-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
 }
 
-.unit-switch button:last-child {
-  border-left: none;
-  border-radius: 0 4px 4px 0;
+.tours-toolbar input[type='search'] {
+  flex: 1 1 12rem;
+  width: auto;
 }
 
-.unit-switch button[aria-pressed='true'] {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
+.tour-editor {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
 }
 
-.warning {
-  border-left: 4px solid #c77700;
+.tour-editor h3 {
+  margin: 0 0 6px;
+  font-size: var(--step-1);
 }
 
-.map-frame {
-  position: relative;
-  height: 460px;
+.tour-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
   margin: 10px 0;
 }
 
-.map {
-  height: 100%;
-  border-radius: 6px;
-  overflow: hidden;
+.tour-stops {
+  padding-left: 24px;
 }
 
-.map-loading {
-  border-radius: 6px;
-  background: #cfe3ef;
+.tour-stops > li {
+  margin: 4px 0;
 }
+
+.stop-buttons button {
+  min-height: 26px;
+  padding: 0 8px;
+  font-size: var(--step--1);
+}
+
+.tour-details {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tour-details textarea {
+  display: block;
+  width: 100%;
+}
+
+.flying {
+  color: var(--magenta);
+  font-weight: 700;
+}
+
+.leg-result.completed {
+  color: var(--green);
+}
+
+.leg-result.diversion {
+  color: var(--amber);
+}
+
+.leg-result.failed {
+  color: var(--red);
+}
+
+.flights .rules {
+  margin: 6px 0 0;
+  padding-left: 4px;
+  list-style: none;
+}
+
+/* ------------------------------------------------------------- flying */
+
+.flying-panel.empty {
+  padding: 20px;
+  border: 1px dashed var(--rule);
+  border-radius: var(--radius);
+}
+
+.flying-tour {
+  margin: 0 0 10px;
+  font-size: var(--step-1);
+  font-weight: 700;
+}
+
+.flying-tour .label {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.leg-track {
+  display: flex;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.leg-track li {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--rule);
+}
+
+.leg-track li.completed {
+  background: var(--ink);
+}
+
+.leg-track li.diversion {
+  background: var(--amber);
+}
+
+.leg-track li.failed {
+  background: var(--red);
+}
+
+.leg-track li.next {
+  background: var(--magenta);
+}
+
+.next-leg {
+  margin: 20px 0;
+  padding: 16px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.next-leg h3 {
+  margin: 0;
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+/* The leg as the cockpit shows it: two idents joined by the course line. */
+.leg-idents {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin: 6px 0 2px;
+  font-size: var(--step-3);
+  line-height: 1.1;
+}
+
+.leg-idents .ident {
+  font-size: 1em;
+  font-weight: 700;
+}
+
+.leg-arrow {
+  position: relative;
+  flex: 1;
+  max-width: 120px;
+  height: 3px;
+  background: var(--magenta);
+}
+
+.leg-arrow::after {
+  position: absolute;
+  top: -6px;
+  right: -2px;
+  border-top: 7.5px solid transparent;
+  border-bottom: 7.5px solid transparent;
+  border-left: 12px solid var(--magenta);
+  content: '';
+}
+
+.leg-names {
+  margin: 0 0 14px;
+  color: var(--ink-soft);
+}
+
+.leg-facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 0 0 10px;
+}
+
+.leg-facts dt {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.leg-facts dd {
+  margin: 2px 0 0;
+  font-size: 1.125rem;
+  white-space: nowrap;
+}
+
+.current-flight {
+  padding: 8px 12px;
+  border-left: 3px solid var(--magenta);
+  background: var(--inset);
+}
+
+.flying-done {
+  margin: 20px 0;
+  font-size: var(--step-1);
+  color: var(--green);
+}
+
+.later-legs {
+  margin: 0;
+  padding-left: 28px;
+}
+
+.later-legs li {
+  margin: 3px 0;
+}
+
+/* ----------------------------------------------------------------- map */
 
 .map-legend {
   position: absolute;
-  left: 8px;
-  /* Above the attribution line, which takes the bottom edge of the map. */
   bottom: 40px;
-  padding: 4px 8px;
-  border-radius: 4px;
-  background: rgb(255 255 255 / 88%);
-  color: #1f2933;
-  font-size: 0.8rem;
-  line-height: 1.5;
+  left: 12px;
+  padding: 6px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--overlay);
+  color: var(--ink);
+  font-size: var(--step--1);
 }
 
 .map-legend ul {
-  margin: 2px 0 0;
+  margin: 4px 0 0;
   padding: 0;
   list-style: none;
 }
 
 .map-legend .swatch {
   display: inline-block;
-  box-sizing: border-box;
   width: 11px;
   height: 11px;
   margin-right: 6px;
@@ -167,13 +862,30 @@ input[type='search'] {
 
 .map-base-switch {
   position: absolute;
-  top: 8px;
-  left: 8px;
-  font-size: 0.85rem;
+  top: 12px;
+  left: 12px;
+  background: var(--overlay);
+  font-size: var(--step--1);
+}
+
+.aircraft-marker {
+  color: #16212b;
+  filter: drop-shadow(0 0 1.5px #ffffff) drop-shadow(0 0 1px #ffffff);
+}
+
+.aircraft-marker svg {
+  display: block;
+  fill: currentcolor;
 }
 
 .airport-tooltip .maplibregl-popup-content {
   padding: 4px 8px;
+}
+
+.maplibregl-popup-content {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--text);
 }
 
 .airport-popup {
@@ -181,190 +893,10 @@ input[type='search'] {
   line-height: 1.4;
 }
 
-button.link {
-  padding: 0;
-  border: none;
-  background: none;
-  font: inherit;
-  color: inherit;
-  cursor: pointer;
-  text-align: left;
-}
-
-button.link:hover {
-  text-decoration: underline;
-}
-
-.airports li.selected {
-  font-weight: 600;
-}
-
-/* Route generator (M3) */
-.generator-form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  align-items: center;
-}
-
-.generator-form input.ident {
-  width: 6em;
-  text-transform: uppercase;
-}
-
-.generator-form input[type='number'] {
-  width: 4em;
-}
-
-.candidates {
-  padding-left: 1.5rem;
-}
-
-.candidates > li {
-  margin: 0.4rem 0;
-}
-
-.candidates > li > button code {
-  font-size: 0.95rem;
-}
-
-.candidates > li > button.link {
-  text-align: left;
-}
-
-.candidates .route-name {
-  color: #374151;
-}
-
-.candidates > li.selected > button code {
-  font-weight: 600;
-  color: #d9480f;
-}
-
-.candidates .warnings,
-.candidates .legs {
-  margin: 0.2rem 0;
-  padding-left: 1.2rem;
-}
-
-.generator-form input.distance {
-  width: 5em;
-}
-
-.warning-text {
-  color: #b45309;
-}
-
-.tour-list {
-  padding-left: 1.2rem;
-}
-
-.tour-list > li {
-  margin: 0.3rem 0;
-}
-
-.tour-list > li.selected > button {
-  font-weight: 600;
-  color: #d9480f;
-}
-
-.tours-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-  margin-bottom: 8px;
-}
-
-.tours-toolbar input[type='search'] {
-  flex: 1 1 14rem;
-  width: auto;
-}
-
-.file-button,
-a.button {
-  display: inline-block;
-  padding: 4px 8px;
-  border: 1px solid var(--muted);
-  border-radius: 4px;
-  color: inherit;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.file-button input[type='file'] {
-  display: none;
-}
-
-.tour-editor {
-  margin-top: 12px;
-  padding-top: 8px;
-  border-top: 1px solid color-mix(in srgb, var(--muted) 40%, transparent);
-}
-
-.tour-editor h3 {
-  margin: 0 0 0.4rem;
-  font-size: 1.05rem;
-}
-
-.tour-editor h4 {
-  margin: 0.8rem 0 0.2rem;
-  font-size: 0.95rem;
-}
-
-.tour-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.tour-stops > li {
-  margin: 0.15rem 0;
-}
-
-.stop-buttons button {
-  padding: 0 6px;
-  margin-left: 2px;
-}
-
-.tour-editor .legs,
-.tour-editor .warnings {
-  padding-left: 1.2rem;
-}
-
-.tour-details {
-  display: grid;
-  gap: 6px;
-  margin-top: 12px;
-}
-
-.tour-details textarea {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  font: inherit;
-}
-
-/* Flying (M7) */
-.flying {
-  font-weight: 600;
-}
-.leg-result.completed {
-  color: #1d7a3a;
-}
-.leg-result.diversion {
-  color: #9a6400;
-}
-.leg-result.failed {
-  color: #b3261e;
-}
-.flight-list {
-  list-style: none;
-  padding: 0;
-}
-.flight-list > li {
-  margin-bottom: 0.5rem;
-}
-.flights .rules {
-  margin: 0.25rem 0 0.5rem;
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
 }

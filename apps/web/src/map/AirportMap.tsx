@@ -57,6 +57,14 @@ export interface AirportMapProps {
   readonly refreshedAt: string | undefined;
   /** A route candidate to show, from the generator. */
   readonly route?: DrawnRoute | undefined;
+  /** The user's aircraft in X-Plane, while connected. */
+  readonly aircraft?: AircraftPosition | undefined;
+}
+
+export interface AircraftPosition {
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly headingDegrees: number;
 }
 
 export default function AirportMap({
@@ -65,6 +73,7 @@ export default function AirportMap({
   onSelect,
   refreshedAt,
   route,
+  aircraft,
 }: AirportMapProps) {
   const { t, i18n } = useTranslation();
   const container = useRef<HTMLDivElement>(null);
@@ -72,6 +81,9 @@ export default function AirportMap({
   const popupRef = useRef<maplibregl.Popup | undefined>(undefined);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  // A route may be chosen before the map has loaded (the Fly section at start).
+  const routeRef = useRef(route);
+  routeRef.current = route;
   const tRef = useRef(t);
   tRef.current = t;
   const { unit } = useLengthUnit();
@@ -96,6 +108,9 @@ export default function AirportMap({
     map.on('load', () => {
       addAirportLayers(map, i18next.language);
       addRouteLayers(map);
+      // The panel and the fonts settle the map's size while it loads.
+      map.resize();
+      setRoute(map, routeRef.current, false);
     });
     map.on('click', LayerId.clusters, (event: MapLayerMouseEvent) => {
       void zoomIntoCluster(map, event);
@@ -127,6 +142,27 @@ export default function AirportMap({
   useEffect(() => {
     whenLoaded(mapRef.current, (map) => setRoute(map, route));
   }, [route]);
+
+  // The aircraft: a marker turned to its heading, removed when X-Plane goes away.
+  const aircraftRef = useRef<maplibregl.Marker | undefined>(undefined);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (map === undefined) return;
+    if (aircraft === undefined) {
+      aircraftRef.current?.remove();
+      aircraftRef.current = undefined;
+      return;
+    }
+    aircraftRef.current ??= new maplibregl.Marker({
+      element: aircraftElement(t(CommonKey.flyingAircraft)),
+      rotationAlignment: 'map',
+    })
+      .setLngLat([aircraft.longitude, aircraft.latitude])
+      .addTo(map);
+    aircraftRef.current
+      .setLngLat([aircraft.longitude, aircraft.latitude])
+      .setRotation(aircraft.headingDegrees);
+  }, [aircraft, t]);
 
   // Cluster counts are written the way the UI language writes numbers.
   useEffect(() => {
@@ -186,6 +222,19 @@ export default function AirportMap({
       </select>
     </div>
   );
+}
+
+/** A small aircraft seen from above, nose up; the marker turns it to the heading. */
+function aircraftElement(label: string): HTMLElement {
+  const element = document.createElement('div');
+  element.className = 'aircraft-marker';
+  element.setAttribute('role', 'img');
+  element.setAttribute('aria-label', label);
+  element.innerHTML =
+    '<svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">' +
+    '<path d="M16 2c1.2 0 2 1.3 2 3v7l11 6v3l-11-3v6l3 2.5V29l-5-1.5-5 1.5v-2.5l3-2.5v-6L3 21v-3l11-6V5c0-1.7.8-3 2-3z"/>' +
+    '</svg>';
+  return element;
 }
 
 /**

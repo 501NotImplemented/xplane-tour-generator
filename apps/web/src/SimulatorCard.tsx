@@ -15,6 +15,7 @@ import {
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import { api } from './api-client';
+import { useConfirm } from './ConfirmDialog';
 import { currentFlightText, recorderText } from './flight-view';
 import { aircraftLabel, formatXPlaneVersion } from './simulator-view';
 
@@ -42,6 +43,7 @@ export function SimulatorCard({
   const [status, setStatus] = useState<XPlaneLinkStatus>();
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<Message>();
+  const confirm = useConfirm();
 
   useEffect(() => {
     void api.xplaneStatus().then(setStatus);
@@ -60,11 +62,13 @@ export function SimulatorCard({
   const telemetry = status.lastTelemetry;
   const { plugin } = status;
 
-  const install = (): void => {
+  const install = async (): Promise<void> => {
     if (status.installationPath === null) return;
-    if (!window.confirm(t(CommonKey.xplaneInstallConfirm, { path: status.installationPath }))) {
-      return;
-    }
+    const confirmed = await confirm({
+      message: t(CommonKey.xplaneInstallConfirm, { path: status.installationPath }),
+      action: plugin.updateAvailable ? t(CommonKey.xplaneUpdate) : t(CommonKey.xplaneInstall),
+    });
+    if (!confirmed) return;
     setBusy(true);
     setMessage(undefined);
     api
@@ -93,7 +97,7 @@ export function SimulatorCard({
         <p>
           {t(CommonKey.xplanePluginNotInstalled, { path: status.installationPath })}{' '}
           {canInstall ? (
-            <button type="button" disabled={busy} onClick={install}>
+            <button type="button" disabled={busy} onClick={() => void install()}>
               {t(CommonKey.xplaneInstall)}
             </button>
           ) : (
@@ -107,7 +111,7 @@ export function SimulatorCard({
             installed: plugin.installedVersion ?? t(CommonKey.xplaneVersionUnknown),
             bundled: plugin.bundledVersion,
           })}{' '}
-          <button type="button" disabled={busy || !canInstall} onClick={install}>
+          <button type="button" disabled={busy || !canInstall} onClick={() => void install()}>
             {t(CommonKey.xplaneUpdate)}
           </button>
         </p>

@@ -3,6 +3,8 @@
  * constants the layers are drawn with, so the two cannot drift apart.
  */
 import { useState } from 'react';
+
+const WideScreen = '(width >= 860px)';
 import { useTranslation } from 'react-i18next';
 import { CommonKey } from '@xtour/core';
 import { MapColor } from './map.constants';
@@ -25,7 +27,8 @@ export const LegendEntries: readonly LegendEntry[] = [
 
 export function MapLegend() {
   const { t } = useTranslation();
-  const [open, setOpen] = useState(true);
+  // On a narrow screen the legend would cover the map: it starts folded there.
+  const [open, setOpen] = useState(() => window.matchMedia(WideScreen).matches);
   return (
     <div className="map-legend">
       <button type="button" className="link" onClick={() => setOpen(!open)} aria-expanded={open}>

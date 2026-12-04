@@ -223,7 +223,7 @@ export function GeneratorCard({
         {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
         {checkbox('allowMilitary', CommonKey.generatorAllowMilitary)}
         {checkbox('sameCountry', CommonKey.generatorSameCountry)}
-        <button type="submit" disabled={busy}>
+        <button type="submit" className="primary" disabled={busy}>
           {busy ? t(CommonKey.generatorGenerating) : t(CommonKey.generatorGenerate)}
         </button>
       </form>

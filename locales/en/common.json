@@ -272,5 +272,45 @@
     "detailExpectedLeg": "leg {{leg}} is next",
     "detailTeleports_one": "{{count}} position jump",
     "detailTeleports_other": "{{count}} position jumps"
+  },
+  "shell": {
+    "sections": "Sections",
+    "plan": "Plan",
+    "tours": "Tours",
+    "fly": "Fly",
+    "flights": "Flights",
+    "airports": "Airports",
+    "settings": "Settings",
+    "simOffline": "X-Plane not connected",
+    "simOnline": "X-Plane {{version}}",
+    "recIdle": "Recording ready",
+    "recTaxiOut": "Taxiing",
+    "recAirborne": "In the air",
+    "recLandingRoll": "Landing roll",
+    "recOff": "Recording off",
+    "theme": "Theme",
+    "themeSystem": "As in Windows",
+    "themeDay": "Day",
+    "themeNight": "Night",
+    "about": "Application",
+    "translations": "Translations"
+  },
+  "dialog": {
+    "cancel": "Cancel"
+  },
+  "flying": {
+    "noTour": "No tour is being flown. Open a tour and choose “Fly this tour”: each finished flight is then checked against its next leg.",
+    "openTours": "Open tours",
+    "tour": "Tour",
+    "nextLeg": "Leg {{leg}} of {{count}}",
+    "done": "Every leg is flown. The tour is complete.",
+    "distance": "Distance",
+    "course": "Course",
+    "time": "Flight time",
+    "alternates": "Alternates",
+    "later": "Then",
+    "progress_one": "{{done}} of {{count}} leg flown",
+    "progress_other": "{{done}} of {{count}} legs flown",
+    "aircraft": "Aircraft"
   }
 }
