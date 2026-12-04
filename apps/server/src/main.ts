@@ -18,6 +18,8 @@ import { existsSync } from 'node:fs';
 import os from 'node:os';
 import { Application, CommonKey, I18nNamespace, ServerEvent } from '@xtour/core';
 import { PlatformKind, detectPlatform, resolveAppDirectories } from '@xtour/platform';
+import path from 'node:path';
+import { AirportDatabaseService } from './airports/airport-database-service';
 import { resolveAssetPaths } from './assets';
 import { EventHub } from './http/event-hub';
 import { createHttpServer, type HttpServer } from './http/http-server';
@@ -33,6 +35,7 @@ import {
 import {
   AnyFreePort,
   CommandLineSwitch,
+  FileName,
   FirstUserArgumentIndex,
   LoopbackHost,
   SessionTokenBytes,
@@ -136,6 +139,12 @@ async function main(): Promise<void> {
     },
     logger,
   );
+  const airports = new AirportDatabaseService({
+    databaseFile: path.join(directories.data, FileName.airportDatabase),
+    xplaneRoot: installationPath,
+    logger,
+    onStatusChanged: (status) => events.broadcast(ServerEvent.airportDatabase, status),
+  });
   const windows = new UiWindowController({
     platform,
     browserProfileDirectory: directories.browserProfile,
@@ -161,6 +170,7 @@ async function main(): Promise<void> {
     },
     openWindow: () => windows.openOrFocus(),
     xplaneStatus: () => xplane.status(),
+    airports,
   });
 
   port = await listen(server, settings.server.port, logger);
@@ -184,6 +194,7 @@ async function main(): Promise<void> {
     tray.stop();
     await pluginLink.close();
     await server.close();
+    airports.close();
     await instanceFile.removeIfOwnedBy(process.pid);
     logger.flush();
     process.exit(0);
@@ -201,6 +212,10 @@ async function main(): Promise<void> {
   if (settings.ui.openWindowOnStart && !args.has(CommandLineSwitch.noWindow)) {
     windows.openOrFocus();
   }
+
+  // After the window: the first import takes a few seconds, later starts
+  // only check that X-Plane's files are unchanged.
+  void airports.refresh();
 }
 
 /**

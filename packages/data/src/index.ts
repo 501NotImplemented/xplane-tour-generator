@@ -6,3 +6,7 @@
 export * from './apt-dat/apt-dat.constants';
 export * from './apt-dat/apt-dat-types';
 export * from './apt-dat/apt-dat-parser';
+export * from './search/search-text';
+export * from './database/migrations';
+export * from './database/airport-database';
+export * from './import/apt-dat-import';

@@ -1,0 +1,123 @@
+/**
+ * The database schema, as an ordered list of SQL migrations (plan, section
+ * 15: no ORM). SQLite's `user_version` records how many have run; a new
+ * migration is appended, never edited once released.
+ *
+ * The SQL lives in TypeScript rather than in .sql files so that it travels
+ * inside the single executable without an asset lookup.
+ */
+import type { DatabaseSync } from 'node:sqlite';
+
+export interface Migration {
+  readonly version: number;
+  readonly description: string;
+  readonly sql: string;
+}
+
+export const Migrations: readonly Migration[] = [
+  {
+    version: 1,
+    description: 'airports from apt.dat, their runways and frequencies, and search',
+    sql: `
+      CREATE TABLE data_sources (
+        id            INTEGER PRIMARY KEY,
+        kind          TEXT    NOT NULL,          -- 'apt.dat-global', later 'apt.dat-custom', 'ourairports'
+        path          TEXT    NOT NULL UNIQUE,
+        size_bytes    INTEGER NOT NULL,
+        modified_ms   INTEGER NOT NULL,
+        imported_at   TEXT    NOT NULL,          -- ISO 8601
+        airport_count INTEGER NOT NULL
+      );
+
+      CREATE TABLE airports (
+        id               INTEGER PRIMARY KEY,
+        ident            TEXT    NOT NULL UNIQUE, -- the apt.dat header code
+        kind             TEXT    NOT NULL,        -- land | seaplane-base | heliport
+        name             TEXT    NOT NULL,
+        latitude         REAL    NOT NULL,
+        longitude        REAL    NOT NULL,
+        elevation_ft     REAL    NOT NULL,
+        icao_code        TEXT,
+        iata_code        TEXT,
+        faa_code         TEXT,
+        local_code       TEXT,
+        country_code     TEXT,                    -- ISO 3166-1 alpha-3
+        country_name     TEXT,
+        region_code      TEXT,
+        state            TEXT,
+        city             TEXT,
+        closed           INTEGER NOT NULL,
+        longest_runway_m REAL,                    -- land and water runways; NULL for pads only
+        source_id        INTEGER NOT NULL REFERENCES data_sources(id)
+      );
+      CREATE INDEX airports_country ON airports(country_code);
+      CREATE INDEX airports_position ON airports(latitude, longitude);
+      CREATE INDEX airports_icao ON airports(icao_code);
+      CREATE INDEX airports_iata ON airports(iata_code);
+
+      CREATE TABLE runways (
+        id               INTEGER PRIMARY KEY,
+        airport_id       INTEGER NOT NULL REFERENCES airports(id) ON DELETE CASCADE,
+        kind             TEXT    NOT NULL,        -- land | water | helipad
+        name             TEXT    NOT NULL,
+        length_m         REAL    NOT NULL,
+        width_m          REAL    NOT NULL,
+        surface          TEXT    NOT NULL,
+        surface_code     INTEGER NOT NULL,
+        end1_number      TEXT    NOT NULL,
+        end1_latitude    REAL    NOT NULL,
+        end1_longitude   REAL    NOT NULL,
+        end1_displaced_m REAL    NOT NULL,
+        end2_number      TEXT,                    -- NULL for helipads
+        end2_latitude    REAL,
+        end2_longitude   REAL,
+        end2_displaced_m REAL
+      );
+      CREATE INDEX runways_airport ON runways(airport_id);
+
+      CREATE TABLE frequencies (
+        airport_id INTEGER NOT NULL REFERENCES airports(id) ON DELETE CASCADE,
+        kind       TEXT    NOT NULL,
+        megahertz  REAL    NOT NULL,
+        name       TEXT    NOT NULL
+      );
+      CREATE INDEX frequencies_airport ON frequencies(airport_id);
+
+      -- rowid = airports.id. Text is folded by the application (search-text.ts),
+      -- so the tokenizer must not change it again.
+      CREATE VIRTUAL TABLE airport_search USING fts5(
+        codes, names,
+        tokenize = 'unicode61 remove_diacritics 0'
+      );
+    `,
+  },
+];
+
+/** Brings the database up to the newest schema; returns the version reached. */
+export function migrate(
+  database: DatabaseSync,
+  migrations: readonly Migration[] = Migrations,
+): number {
+  const current = userVersion(database);
+  for (const migration of migrations) {
+    if (migration.version <= current) continue;
+    database.exec('BEGIN');
+    try {
+      database.exec(migration.sql);
+      // PRAGMA takes no parameters; the version is a number from this file.
+      database.exec(`PRAGMA user_version = ${Math.trunc(migration.version)}`);
+      database.exec('COMMIT');
+    } catch (error) {
+      database.exec('ROLLBACK');
+      throw new Error(`Migration ${migration.version} failed: ${migration.description}`, {
+        cause: error,
+      });
+    }
+  }
+  return userVersion(database);
+}
+
+export function userVersion(database: DatabaseSync): number {
+  const row = database.prepare('PRAGMA user_version').get() as { user_version: number } | undefined;
+  return row?.user_version ?? 0;
+}

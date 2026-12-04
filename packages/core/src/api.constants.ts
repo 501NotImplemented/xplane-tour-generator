@@ -14,7 +14,16 @@ export const ApiPath = {
   i18nResources: '/api/i18n/resources/:locale/:namespace',
   i18nReload: '/api/i18n/reload',
   xplaneStatus: '/api/xplane/status',
+  airportSearch: '/api/airports/search',
+  airport: '/api/airports/:ident',
+  airportDatabase: '/api/airport-database',
+  airportDatabaseRefresh: '/api/airport-database/refresh',
 } as const;
+
+/** Path of one airport's details. */
+export function airportPath(ident: string): string {
+  return ApiPath.airport.replace(':ident', encodeURIComponent(ident));
+}
 
 /** Builds the concrete path of a namespace file for i18next's HTTP loading. */
 export function i18nResourcesPath(locale: string, namespace: string): string {
@@ -37,6 +46,7 @@ export const ServerEvent = {
   localesReloaded: 'locales-reloaded',
   uiLanguageChanged: 'ui-language-changed',
   xplaneStatus: 'xplane-status',
+  airportDatabase: 'airport-database',
 } as const;
 export type ServerEvent = (typeof ServerEvent)[keyof typeof ServerEvent];
 

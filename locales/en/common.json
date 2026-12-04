@@ -30,5 +30,18 @@
     "waiting": "Waiting for X-Plane to start.",
     "connected": "Connected to X-Plane {{version}} (plugin {{pluginVersion}}).",
     "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} ft · {{groundSpeedKnots}} kt"
+  },
+  "airports": {
+    "title": "Airports",
+    "count_one": "{{count}} airport in the database",
+    "count_other": "{{count}} airports in the database",
+    "importing": "Reading X-Plane's airport data…",
+    "unavailable": "X-Plane 12 was not found, so there is no airport data yet.",
+    "failed": "Reading the airport data failed: {{error}}",
+    "refresh": "Refresh airport database",
+    "refreshHint": "Use it after installing or removing custom scenery.",
+    "search": "ICAO, IATA or name",
+    "noResults": "No airports found.",
+    "closed": "closed"
   }
 }

@@ -4,7 +4,14 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pino from 'pino';
-import { ApiHeader, ApiPath, i18nResourcesPath } from '@xtour/core';
+import {
+  ApiHeader,
+  ApiPath,
+  airportPath,
+  i18nResourcesPath,
+  type AirportDatabaseStatus,
+  type AirportSummary,
+} from '@xtour/core';
 import { LocaleStore } from '../../i18n/locale-store';
 import { EventHub } from '../event-hub';
 import { createHttpServer } from '../http-server';
@@ -54,9 +61,54 @@ async function createServer() {
       xplaneVersion: null,
       lastTelemetry: null,
     }),
+    airports: {
+      search: (query) => (query === 'zhul' ? [zhuliany] : []),
+      airport: (ident) => (ident === 'UKKK' ? { ...zhuliany, ...zhulianyDetail } : undefined),
+      current: () => airportStatus,
+      refresh: async (force = false) => {
+        refreshes.push(force);
+        return airportStatus;
+      },
+    },
   });
-  return { server, language: () => language, windowRequests: () => windowRequests };
+  return {
+    server,
+    language: () => language,
+    windowRequests: () => windowRequests,
+    refreshes,
+  };
 }
+
+const zhuliany: AirportSummary = {
+  ident: 'UKKK',
+  kind: 'land',
+  name: 'Zhuliany',
+  latitude: 50.4,
+  longitude: 30.45,
+  icaoCode: 'UKKK',
+  iataCode: 'IEV',
+  countryCode: 'UKR',
+  countryName: 'Ukraine',
+  city: 'Kiev',
+  closed: false,
+  longestRunwayMeters: 2310,
+};
+const zhulianyDetail = {
+  elevationFeet: 557,
+  faaCode: null,
+  localCode: null,
+  regionCode: 'UK',
+  state: 'Kiev',
+  runways: [],
+  frequencies: [],
+};
+const airportStatus: AirportDatabaseStatus = {
+  state: 'ready',
+  airportCount: 38886,
+  lastRefresh: null,
+  error: null,
+};
+const refreshes: boolean[] = [];
 
 describe('HTTP server', () => {
   it('reports health and serves the UI page', async () => {
@@ -119,6 +171,48 @@ describe('HTTP server', () => {
       headers: { ...headers, [ApiHeader.sessionToken]: token },
     });
     expect(windowRequests()).toBe(1);
+    await server.close();
+  });
+
+  it('searches airports and returns one with its details', async () => {
+    const { server } = await createServer();
+    const found = await server.inject({
+      method: 'GET',
+      url: `${ApiPath.airportSearch}?q=zhul`,
+      headers,
+    });
+    expect(found.json()).toEqual([zhuliany]);
+    const detail = await server.inject({ method: 'GET', url: airportPath('UKKK'), headers });
+    expect(detail.json()).toMatchObject({ ident: 'UKKK', elevationFeet: 557 });
+    const missing = await server.inject({ method: 'GET', url: airportPath('NONE'), headers });
+    expect(missing.statusCode).toBe(404);
+    const tooMany = await server.inject({
+      method: 'GET',
+      url: `${ApiPath.airportSearch}?q=a&limit=5000`,
+      headers,
+    });
+    expect(tooMany.statusCode).toBe(400);
+    await server.close();
+  });
+
+  it('refreshes the airport database on request, only with the session token', async () => {
+    const { server, refreshes } = await createServer();
+    refreshes.length = 0;
+    const refused = await server.inject({
+      method: 'POST',
+      url: ApiPath.airportDatabaseRefresh,
+      headers,
+    });
+    expect(refused.statusCode).toBe(403);
+    const accepted = await server.inject({
+      method: 'POST',
+      url: ApiPath.airportDatabaseRefresh,
+      headers: { ...headers, [ApiHeader.sessionToken]: token },
+      payload: { force: true },
+    });
+    expect(accepted.statusCode).toBe(202);
+    expect(accepted.json()).toMatchObject({ state: 'ready', airportCount: 38886 });
+    expect(refreshes).toEqual([true]);
     await server.close();
   });
 });

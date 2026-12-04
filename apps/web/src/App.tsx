@@ -16,6 +16,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { i18next } from './i18n';
+import { AirportsCard } from './AirportsCard';
 import { SimulatorCard } from './SimulatorCard';
 
 const SecondsPerMinute = 60;
@@ -81,6 +82,8 @@ export function App() {
       </section>
 
       <SimulatorCard events={events} />
+
+      <AirportsCard events={events} />
 
       <section className="card">
         <label>

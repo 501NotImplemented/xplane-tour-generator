@@ -18,6 +18,7 @@ import {
   type LocalesResponse,
   type XPlaneLinkStatus,
 } from '@xtour/core';
+import type { AirportDatabaseService } from '../airports/airport-database-service';
 import type { Logger } from '../logging';
 import type { LocaleStore } from '../i18n/locale-store';
 import { HttpStatus, MillisecondsPerSecond } from '../server.constants';
@@ -35,9 +36,18 @@ export interface HttpServerServices {
   readonly setUiLanguage: (language: string) => Promise<void>;
   readonly openWindow: () => void;
   readonly xplaneStatus: () => XPlaneLinkStatus;
+  readonly airports: Pick<AirportDatabaseService, 'search' | 'airport' | 'current' | 'refresh'>;
 }
 
 const UiLanguageBody = z.object({ language: z.string().min(1) });
+const MaxSearchResults = 50;
+const MaxQueryLength = 100;
+const AirportSearchQuery = z.object({
+  q: z.string().max(MaxQueryLength),
+  limit: z.coerce.number().int().min(1).max(MaxSearchResults).optional(),
+});
+const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
+const RefreshBody = z.object({ force: z.boolean().optional() }).prefault({});
 const I18nResourcesParams = z.object({
   locale: z.string().min(1),
   namespace: z.enum(AllI18nNamespaces as [I18nNamespace, ...I18nNamespace[]]),
@@ -107,6 +117,31 @@ export async function createHttpServer(services: HttpServerServices) {
   });
 
   app.get(ApiPath.xplaneStatus, async (): Promise<XPlaneLinkStatus> => services.xplaneStatus());
+
+  app.get(ApiPath.airportSearch, async (request, reply) => {
+    const query = AirportSearchQuery.safeParse(request.query);
+    if (!query.success)
+      return reply.code(HttpStatus.badRequest).send({ error: query.error.issues });
+    return services.airports.search(query.data.q, query.data.limit);
+  });
+
+  app.get(ApiPath.airport, async (request, reply) => {
+    const params = AirportParams.safeParse(request.params);
+    const airport = params.success ? services.airports.airport(params.data.ident) : undefined;
+    if (airport === undefined)
+      return reply.code(HttpStatus.notFound).send({ error: 'unknown airport' });
+    return airport;
+  });
+
+  app.get(ApiPath.airportDatabase, async () => services.airports.current());
+
+  // Starts a refresh and answers at once; progress arrives as events.
+  app.post(ApiPath.airportDatabaseRefresh, async (request, reply) => {
+    const body = RefreshBody.safeParse(request.body ?? {});
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    void services.airports.refresh(body.data.force ?? false);
+    return reply.code(HttpStatus.accepted).send(services.airports.current());
+  });
 
   app.post(ApiPath.i18nReload, async (_request, reply) => {
     await services.locales.reload();

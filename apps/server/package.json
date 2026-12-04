@@ -10,6 +10,7 @@
   "dependencies": {
     "@fastify/static": "^11.0.0",
     "@xtour/core": "*",
+    "@xtour/data": "*",
     "@xtour/platform": "*",
     "@xtour/xplane": "*",
     "fastify": "^5.12.8",

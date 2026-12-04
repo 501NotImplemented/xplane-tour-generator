@@ -46,7 +46,26 @@ h2 {
 }
 
 select,
-button {
+button,
+input {
   font: inherit;
   padding: 4px 8px;
+}
+
+input[type='search'] {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.error {
+  color: #c2410c;
+}
+
+.airports {
+  padding-left: 0;
+  list-style: none;
+}
+
+.airports li {
+  padding: 2px 0;
 }

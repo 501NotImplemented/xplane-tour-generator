@@ -32,5 +32,20 @@
     "waiting": "Очікую запуску X-Plane.",
     "connected": "Підключено до X-Plane {{version}} (плагін {{pluginVersion}}).",
     "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} фт · {{groundSpeedKnots}} вуз"
+  },
+  "airports": {
+    "title": "Аеропорти",
+    "count_one": "{{count}} аеропорт у базі",
+    "count_few": "{{count}} аеропорти в базі",
+    "count_many": "{{count}} аеропортів у базі",
+    "count_other": "{{count}} аеропорту в базі",
+    "importing": "Читаю дані аеропортів X-Plane…",
+    "unavailable": "X-Plane 12 не знайдено, тому даних про аеропорти ще немає.",
+    "failed": "Не вдалося прочитати дані аеропортів: {{error}}",
+    "refresh": "Оновити базу аеропортів",
+    "refreshHint": "Після встановлення чи видалення кастомних сценаріїв.",
+    "search": "ICAO, IATA або назва",
+    "noResults": "Аеропортів не знайдено.",
+    "closed": "закритий"
   }
 }

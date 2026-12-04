@@ -11,6 +11,8 @@ import {
   ApiHeader,
   ApiPath,
   SessionTokenFragmentParameter,
+  type AirportDatabaseStatus,
+  type AirportSummary,
   type HealthResponse,
   type LocalesResponse,
 } from '@xtour/core';
@@ -55,6 +57,26 @@ export const api = {
 
   reloadTranslations: async (): Promise<void> => {
     await expectOk(await fetch(ApiPath.i18nReload, { method: 'POST', headers: writeHeaders() }));
+  },
+
+  airportDatabase: async (): Promise<AirportDatabaseStatus> =>
+    (await expectOk(await fetch(ApiPath.airportDatabase))).json() as Promise<AirportDatabaseStatus>,
+
+  /** Starts a refresh; progress arrives as `airport-database` events. */
+  refreshAirportDatabase: async (): Promise<void> => {
+    await expectOk(
+      await fetch(ApiPath.airportDatabaseRefresh, {
+        method: 'POST',
+        headers: writeHeaders(),
+        body: '{}',
+      }),
+    );
+  },
+
+  searchAirports: async (query: string, signal?: AbortSignal): Promise<AirportSummary[]> => {
+    const url = `${ApiPath.airportSearch}?q=${encodeURIComponent(query)}`;
+    const init: RequestInit = signal === undefined ? {} : { signal };
+    return (await expectOk(await fetch(url, init))).json() as Promise<AirportSummary[]>;
   },
 
   events: (): EventSource => new EventSource(ApiPath.events),

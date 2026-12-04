@@ -1,0 +1,114 @@
+/**
+ * The airport database in the M1 shell: how many airports it holds, a
+ * button to read X-Plane's data again (after installing custom scenery),
+ * and a typeahead search. The map (M2) takes over the search later.
+ */
+import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import {
+  AirportDatabaseState,
+  CommonKey,
+  ServerEvent,
+  type AirportDatabaseStatus,
+  type AirportSummary,
+} from '@xtour/core';
+import { api } from './api-client';
+
+/** Wait this long after the last keystroke before searching. */
+const SearchDebounceMs = 150;
+const MetersPerFoot = 0.3048;
+
+export function AirportsCard({ events }: { events: EventSource | undefined }) {
+  const { t } = useTranslation();
+  const [status, setStatus] = useState<AirportDatabaseStatus>();
+  const [query, setQuery] = useState('');
+  const [results, setResults] = useState<AirportSummary[]>([]);
+
+  useEffect(() => {
+    void api.airportDatabase().then(setStatus);
+    if (events === undefined) return undefined;
+    const listener = (event: MessageEvent<string>) =>
+      setStatus(JSON.parse(event.data) as AirportDatabaseStatus);
+    events.addEventListener(ServerEvent.airportDatabase, listener);
+    return () => events.removeEventListener(ServerEvent.airportDatabase, listener);
+  }, [events]);
+
+  // A new import changes the data: search again with the same words.
+  const refreshedAt = status?.lastRefresh?.finishedAt;
+  useEffect(() => {
+    if (query.trim() === '') {
+      setResults([]);
+      return undefined;
+    }
+    const controller = new AbortController();
+    const timer = setTimeout(() => {
+      api
+        .searchAirports(query, controller.signal)
+        .then(setResults)
+        .catch(() => undefined); // aborted by the next keystroke
+    }, SearchDebounceMs);
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [query, refreshedAt]);
+
+  if (status === undefined) return null;
+  const importing = status.state === AirportDatabaseState.importing;
+
+  return (
+    <section className="card">
+      <h2>{t(CommonKey.airportsTitle)}</h2>
+      {status.state === AirportDatabaseState.unavailable && (
+        <p>{t(CommonKey.airportsUnavailable)}</p>
+      )}
+      {status.state !== AirportDatabaseState.unavailable && (
+        <p>
+          {importing
+            ? t(CommonKey.airportsImporting)
+            : t(CommonKey.airportsCount, { count: status.airportCount })}
+        </p>
+      )}
+      {status.state === AirportDatabaseState.failed && (
+        <p className="error">{t(CommonKey.airportsFailed, { error: status.error })}</p>
+      )}
+      <p>
+        <button
+          type="button"
+          disabled={importing || status.state === AirportDatabaseState.unavailable}
+          onClick={() => void api.refreshAirportDatabase()}
+        >
+          {t(CommonKey.airportsRefresh)}
+        </button>{' '}
+        <span className="muted">{t(CommonKey.airportsRefreshHint)}</span>
+      </p>
+      <input
+        type="search"
+        value={query}
+        placeholder={t(CommonKey.airportsSearch)}
+        aria-label={t(CommonKey.airportsSearch)}
+        onChange={(event) => setQuery(event.target.value)}
+      />
+      {query.trim() !== '' && results.length === 0 && (
+        <p className="muted">{t(CommonKey.airportsNoResults)}</p>
+      )}
+      <ul className="airports">
+        {results.map((airport) => (
+          <li key={airport.ident}>
+            <code>{airport.ident}</code> {airport.name}
+            {airport.iataCode && <span className="muted"> ({airport.iataCode})</span>}
+            <span className="muted">
+              {' · '}
+              {[airport.city, airport.countryName ?? airport.countryCode]
+                .filter(Boolean)
+                .join(', ')}
+              {airport.longestRunwayMeters !== null &&
+                ` · ${Math.round(airport.longestRunwayMeters / MetersPerFoot)} ft`}
+            </span>
+            {airport.closed && <span className="error"> · {t(CommonKey.airportsClosed)}</span>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}

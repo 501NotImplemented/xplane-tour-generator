@@ -26,6 +26,7 @@ export const FileName = {
   settings: 'settings.json',
   instance: 'instance.json',
   serverLog: 'server.log',
+  airportDatabase: 'airports.sqlite',
 } as const;
 
 export const JsonIndentation = 2;
@@ -33,6 +34,7 @@ export const JsonIndentation = 2;
 /** HTTP status codes used by the server. */
 export const HttpStatus = {
   ok: 200,
+  accepted: 202,
   noContent: 204,
   badRequest: 400,
   forbidden: 403,
