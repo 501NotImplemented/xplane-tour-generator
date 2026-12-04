@@ -5,11 +5,16 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
+  AircraftDataRefs,
+  MaxFindAirportsIdents,
+  PluginCommandKind,
   PluginConnectionFileName,
+  PluginManifestFileName,
   PluginMessageType,
   PluginProtocolVersion,
   SimEventKind,
   TelemetryDataRefs,
+  type DataRefDefinition,
 } from '..';
 
 const header = readFileSync(
@@ -26,20 +31,28 @@ describe('protocol.h', () => {
   it.each([
     ...Object.values(PluginMessageType),
     ...Object.values(SimEventKind),
+    ...Object.values(PluginCommandKind),
     PluginConnectionFileName,
+    PluginManifestFileName,
   ])('declares "%s"', (value) => {
     expect(stringLiterals).toContain(value);
   });
 
-  it('lists exactly the registered telemetry datarefs with their field names', () => {
-    const rows = [...header.matchAll(/\{"(\w+)", "([\w/]+)", DataRefKind::(\w+)\}/g)].map(
+  it('has the same command limits', () => {
+    expect(header).toMatch(new RegExp(`kMaxFindAirportsIdents = ${MaxFindAirportsIdents};`));
+  });
+
+  it.each([
+    ['kTelemetryDataRefs', TelemetryDataRefs],
+    ['kAircraftDataRefs', AircraftDataRefs],
+  ] as const)('lists exactly the registered %s with their field names', (table, registry) => {
+    const body = new RegExp(String.raw`${table}\[\] = \{([^;]*)\};`).exec(header)?.[1] ?? '';
+    const rows = [...body.matchAll(/\{"(\w+)", "([\w/]+)", DataRefKind::(\w+)\}/g)].map(
       ([, field, dataref, kind]) => ({ field, dataref, kind: kind?.toLowerCase() }),
     );
-    const expected = Object.entries(TelemetryDataRefs).map(([field, definition]) => ({
-      field,
-      dataref: definition.name,
-      kind: definition.type,
-    }));
+    const expected = Object.entries(registry as Record<string, DataRefDefinition>).map(
+      ([field, definition]) => ({ field, dataref: definition.name, kind: definition.type }),
+    );
     expect(rows).toEqual(expected);
   });
 });

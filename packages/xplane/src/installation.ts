@@ -8,10 +8,12 @@
  */
 import path from 'node:path';
 import { PlatformKind } from '@xtour/platform';
+import { z } from 'zod';
 import {
   PluginBinaryName,
   PluginConnectionFileName,
   PluginFolderName,
+  PluginManifestFileName,
   PluginPlatformFolder,
 } from './plugin-protocol.constants';
 
@@ -52,6 +54,7 @@ export interface PluginPaths {
   readonly folder: string;
   readonly binary: string;
   readonly connectionFile: string;
+  readonly manifestFile: string;
 }
 
 export function pluginPaths(xplaneRoot: string, platform: PlatformKind): PluginPaths {
@@ -60,5 +63,28 @@ export function pluginPaths(xplaneRoot: string, platform: PlatformKind): PluginP
     folder,
     binary: path.join(folder, PluginPlatformFolder[platform], PluginBinaryName),
     connectionFile: path.join(folder, PluginConnectionFileName),
+    manifestFile: path.join(folder, PluginManifestFileName),
   };
 }
+
+/** The plugin's folder as the build lays it out (and the bundle carries it). */
+export function bundledPluginPaths(bundleFolder: string, platform: PlatformKind): PluginPaths {
+  return {
+    folder: bundleFolder,
+    binary: path.join(bundleFolder, PluginPlatformFolder[platform], PluginBinaryName),
+    connectionFile: path.join(bundleFolder, PluginConnectionFileName),
+    manifestFile: path.join(bundleFolder, PluginManifestFileName),
+  };
+}
+
+const MaxManifestText = 64;
+
+/** plugin.json, written by the plugin's build (CMakeLists.txt) and by the installer. */
+export const PluginManifestSchema = z.object({
+  version: z
+    .string()
+    .max(MaxManifestText)
+    .regex(/^\d+\.\d+\.\d+$/),
+  protocol: z.number().int(),
+});
+export type PluginManifest = z.infer<typeof PluginManifestSchema>;

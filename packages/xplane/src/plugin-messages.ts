@@ -4,8 +4,18 @@
  * external data like any file (plan, section 15).
  */
 import { z } from 'zod';
-import { PluginMessageType, SimEventKind } from './plugin-protocol.constants';
+import {
+  MaxFindAirportsIdents,
+  MaxFlightPlanBytes,
+  PluginCommandKind,
+  PluginMessageType,
+  SimEventKind,
+} from './plugin-protocol.constants';
 import { TelemetryDataRefs, type TelemetryField } from './dataref-registry';
+
+/** Strings from the simulator: trimmed of padding, bounded. */
+const MaxSimTextLength = 512;
+const simText = z.string().max(MaxSimTextLength);
 
 export const HelloMessageSchema = z.object({
   type: z.literal(PluginMessageType.hello),
@@ -39,10 +49,34 @@ export const SimEventMessageSchema = z.object({
 });
 export type SimEventMessage = z.infer<typeof SimEventMessageSchema>;
 
+/** The user's aircraft (see AircraftDataRefs). Empty strings when the author left them out. */
+export const AircraftMessageSchema = z.object({
+  type: z.literal(PluginMessageType.aircraft),
+  icao: simText,
+  tailNumber: simText,
+  /** Path of the .acf file relative to the X-Plane folder. */
+  relativePath: simText,
+  maxWeightKg: z.number(),
+});
+export type AircraftMessage = z.infer<typeof AircraftMessageSchema>;
+
+export const CommandResultMessageSchema = z.object({
+  type: z.literal(PluginMessageType.commandResult),
+  id: z.number().int(),
+  ok: z.boolean(),
+  /** Why the command failed, when ok is false. */
+  error: simText.optional(),
+  /** Command-specific: find-airports → { found: string[] }. */
+  result: z.unknown().optional(),
+});
+export type CommandResultMessage = z.infer<typeof CommandResultMessageSchema>;
+
 /** Every message the plugin may send after its hello. */
 export const PluginToServerMessageSchema = z.discriminatedUnion('type', [
   TelemetryMessageSchema,
   SimEventMessageSchema,
+  AircraftMessageSchema,
+  CommandResultMessageSchema,
 ]);
 export type PluginToServerMessage = z.infer<typeof PluginToServerMessageSchema>;
 
@@ -55,3 +89,41 @@ export interface RejectedMessage {
   readonly type: typeof PluginMessageType.rejected;
   readonly reason: string;
 }
+
+/** server → plugin: commands. The server assigns `id`; the result repeats it. */
+export type PluginCommand =
+  | {
+      readonly command: typeof PluginCommandKind.findAirports;
+      readonly idents: readonly string[];
+    }
+  | {
+      readonly command: typeof PluginCommandKind.loadFlightPlan;
+      /** FMS v11 text, as `legFms` writes it. */
+      readonly fms: string;
+    };
+
+export type CommandMessage = PluginCommand & {
+  readonly type: typeof PluginMessageType.command;
+  readonly id: number;
+};
+
+/** Checks a command before it is sent; returns a problem, or undefined. */
+export function commandProblem(command: PluginCommand): string | undefined {
+  switch (command.command) {
+    case PluginCommandKind.findAirports:
+      if (command.idents.length === 0) return 'no idents';
+      if (command.idents.length > MaxFindAirportsIdents) return 'too many idents';
+      return command.idents.every((ident) => /^[A-Za-z0-9-]{1,8}$/.test(ident))
+        ? undefined
+        : 'not an airport ident';
+    case PluginCommandKind.loadFlightPlan:
+      return new TextEncoder().encode(command.fms).byteLength > MaxFlightPlanBytes
+        ? 'flight plan too long'
+        : undefined;
+  }
+}
+
+export const FindAirportsResultSchema = z.object({
+  found: z.array(simText).max(MaxFindAirportsIdents),
+});
+export type FindAirportsResult = z.infer<typeof FindAirportsResultSchema>;

@@ -3,8 +3,9 @@
 // The X-Plane folder comes from the application's settings
 // (xplane.installationPath), or from the first argument. X-Plane must not be
 // running, because Windows locks a loaded .xpl. The application writes the
-// plugin's connection.json on its next start. Installing from the UI, after
-// the user confirms, is milestone M6.
+// plugin's connection.json on its next start. The application installs the
+// plugin too (Simulator card, after the user confirms; M6); this script stays
+// for quick copies during plugin development.
 import { copyFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';

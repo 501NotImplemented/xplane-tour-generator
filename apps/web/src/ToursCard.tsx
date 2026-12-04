@@ -31,6 +31,8 @@ import {
   statusText,
   toDateTimeLocal,
   topologyOf,
+  tourIdents,
+  xplaneCheckMessage,
 } from './tour-view';
 
 interface Message {
@@ -50,6 +52,7 @@ export function ToursCard({
   onOpen,
   onShow,
   revision,
+  simulatorConnected = false,
 }: {
   /** The tour to open (a saved candidate, for example). */
   openId: string | undefined;
@@ -58,6 +61,8 @@ export function ToursCard({
   onShow: (route: DrawnRoute | undefined) => void;
   /** Changes when tours were saved elsewhere: the list is read again. */
   revision: number;
+  /** X-Plane is connected: the simulator actions are offered. */
+  simulatorConnected?: boolean;
 }) {
   const { t } = useTranslation();
   const [query, setQuery] = useState('');
@@ -201,6 +206,7 @@ export function ToursCard({
           onMessage={setMessage}
           onOpen={onOpen}
           onClose={close}
+          simulatorConnected={simulatorConnected}
           onRemoved={() => {
             close();
             setChanges((count) => count + 1);
@@ -250,6 +256,7 @@ function TourEditor({
   onOpen,
   onClose,
   onRemoved,
+  simulatorConnected,
 }: {
   tour: Tour;
   onChanged: (tour: Tour) => void;
@@ -257,6 +264,7 @@ function TourEditor({
   onOpen: (id: string) => void;
   onClose: () => void;
   onRemoved: () => void;
+  simulatorConnected: boolean;
 }) {
   const { t, i18n } = useTranslation();
   const [busy, setBusy] = useState(false);
@@ -353,6 +361,22 @@ function TourEditor({
         <a className="button" href={api.packageUrl(tour.id)} download>
           {t(CommonKey.toursDownloadPackage)}
         </a>{' '}
+        {simulatorConnected && (
+          <>
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() =>
+                void run(async () => {
+                  const result = await api.findAirportsInXPlane(tourIdents(tour));
+                  onMessage(xplaneCheckMessage(result, t));
+                })
+              }
+            >
+              {t(CommonKey.toursCheckInXPlane)}
+            </button>{' '}
+          </>
+        )}
         <button
           type="button"
           disabled={busy}
@@ -470,6 +494,23 @@ function TourEditor({
               {' · '}
               {alternatesText(leg, t)}
             </span>
+            {simulatorConnected && (
+              <>
+                {' '}
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() =>
+                    void run(async () => {
+                      const loaded = await api.loadLeg(tour.id, index);
+                      onMessage({ text: t(CommonKey.toursLegLoaded, { ...loaded }) });
+                    })
+                  }
+                >
+                  {t(CommonKey.toursLoadLeg)}
+                </button>
+              </>
+            )}
           </li>
         ))}
       </ol>

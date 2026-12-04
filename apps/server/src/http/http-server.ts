@@ -28,6 +28,8 @@ import type { EventHub } from './event-hub';
 import { AirportSearchQuery, searchFilters } from './airport-search-query';
 import type { RequestGuard } from './request-guard';
 import { registerTourRoutes } from './tour-routes';
+import { registerXPlaneRoutes } from './xplane-routes';
+import type { XPlaneService } from '../xplane/xplane-service';
 
 export interface HttpServerServices {
   readonly logger: Logger;
@@ -40,6 +42,8 @@ export interface HttpServerServices {
   readonly setUiLanguage: (language: string) => Promise<void>;
   readonly openWindow: () => void;
   readonly xplaneStatus: () => XPlaneLinkStatus;
+  /** Plugin install and simulator commands (M6); absent: those endpoints are not offered. */
+  readonly xplane?: XPlaneService;
   readonly airports: Pick<
     AirportDatabaseService,
     | 'search'
@@ -179,6 +183,7 @@ export async function createHttpServer(services: HttpServerServices) {
   });
 
   registerTourRoutes(app, api);
+  if (services.xplane !== undefined) registerXPlaneRoutes(app, services.xplane);
 
   // Downloads a new OurAirports snapshot and refreshes; progress arrives as events.
   app.post(ApiPath.ourAirportsUpdate, async (_request, reply) => {

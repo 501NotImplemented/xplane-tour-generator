@@ -22,12 +22,15 @@ import {
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
+  type FindAirportsResponse,
   type GeneratorRequest,
   type GeneratorRequestInput,
   type GeneratorResult,
+  type LoadLegResponse,
   type Tour,
   type TourEdit,
   type TourSummary,
+  type XPlaneLinkStatus,
   tourPath,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
@@ -234,6 +237,20 @@ export const api = {
         }),
       )
     ).json() as Promise<ImportResult>,
+
+  xplaneStatus: async (): Promise<XPlaneLinkStatus> =>
+    (await expectOk(await fetch(ApiPath.xplaneStatus))).json() as Promise<XPlaneLinkStatus>,
+
+  /** Installs or updates the X-Plane plugin; ask the user first. */
+  installPlugin: async (): Promise<XPlaneLinkStatus> =>
+    send('POST', ApiPath.xplanePluginInstall, { confirm: true }),
+
+  findAirportsInXPlane: async (idents: readonly string[]): Promise<FindAirportsResponse> =>
+    send('POST', ApiPath.xplaneFindAirports, { idents }),
+
+  /** Loads one leg (0-based) into the aircraft's FMS/GPS. */
+  loadLeg: async (tourId: string, leg: number): Promise<LoadLegResponse> =>
+    send('POST', ApiPath.xplaneLoadLeg, { tourId, leg }),
 
   events: (): EventSource => new EventSource(ApiPath.events),
 };

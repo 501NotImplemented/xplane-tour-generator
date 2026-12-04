@@ -11,7 +11,7 @@
 
 namespace xtour::protocol {
 
-inline constexpr int kProtocolVersion = 1;
+inline constexpr int kProtocolVersion = 2;
 
 // Transport: newline-delimited JSON over TCP to 127.0.0.1.
 inline constexpr char kLoopbackAddress[] = "127.0.0.1";
@@ -19,6 +19,7 @@ inline constexpr char kLineSeparator = '\n';
 inline constexpr std::size_t kMaxMessageBytes = 65536;
 
 inline constexpr char kConnectionFileName[] = "connection.json";
+inline constexpr char kManifestFileName[] = "plugin.json";
 
 namespace message {
 inline constexpr char kHello[] = "hello";
@@ -26,6 +27,9 @@ inline constexpr char kWelcome[] = "welcome";
 inline constexpr char kRejected[] = "rejected";
 inline constexpr char kTelemetry[] = "telemetry";
 inline constexpr char kSimEvent[] = "sim-event";
+inline constexpr char kAircraft[] = "aircraft";
+inline constexpr char kCommand[] = "command";
+inline constexpr char kCommandResult[] = "command-result";
 }  // namespace message
 
 namespace field {
@@ -40,6 +44,14 @@ inline constexpr char kXplmVersion[] = "xplmVersion";
 inline constexpr char kSimTimeSeconds[] = "simTimeSeconds";
 inline constexpr char kEvent[] = "event";
 inline constexpr char kIndex[] = "index";
+inline constexpr char kId[] = "id";
+inline constexpr char kCommand[] = "command";
+inline constexpr char kOk[] = "ok";
+inline constexpr char kError[] = "error";
+inline constexpr char kResult[] = "result";
+inline constexpr char kIdents[] = "idents";
+inline constexpr char kFound[] = "found";
+inline constexpr char kFms[] = "fms";
 }  // namespace field
 
 namespace sim_event {
@@ -50,8 +62,17 @@ inline constexpr char kPlaneUnloaded[] = "plane-unloaded";
 inline constexpr char kLiveryLoaded[] = "livery-loaded";
 }  // namespace sim_event
 
+namespace command {
+inline constexpr char kFindAirports[] = "find-airports";
+inline constexpr char kLoadFlightPlan[] = "load-flight-plan";
+}  // namespace command
+
+// Commands carry at most this many idents (MaxFindAirportsIdents).
+inline constexpr std::size_t kMaxFindAirportsIdents = 64;
+
 // Telemetry: field name in the message, dataref read for it, its type.
-enum class DataRefKind { Double, Float, Int };
+// String: a byte array holding a zero-terminated string.
+enum class DataRefKind { Double, Float, Int, String };
 
 struct TelemetryDataRef {
   const char* field;
@@ -72,6 +93,21 @@ inline constexpr TelemetryDataRef kTelemetryDataRefs[] = {
     {"paused", "sim/time/paused", DataRefKind::Int},
     {"simSpeed", "sim/time/sim_speed", DataRefKind::Int},
     {"inReplay", "sim/time/is_in_replay", DataRefKind::Int},
+    {"indicatedAirspeedKnots", "sim/flightmodel/position/indicated_airspeed", DataRefKind::Float},
+    {"heightAglMeters", "sim/flightmodel/position/y_agl", DataRefKind::Float},
+    {"zuluTimeSeconds", "sim/time/zulu_time_sec", DataRefKind::Float},
+    {"localDateDays", "sim/time/local_date_days", DataRefKind::Int},
+    {"simSpeedActual", "sim/time/sim_speed_actual", DataRefKind::Float},
+    {"groundSpeedMultiplier", "sim/time/ground_speed_flt", DataRefKind::Float},
+    {"totalWeightKg", "sim/flightmodel/weight/m_total", DataRefKind::Float},
+};
+
+// The user's aircraft, sent in the aircraft message when it (re)loads.
+inline constexpr TelemetryDataRef kAircraftDataRefs[] = {
+    {"icao", "sim/aircraft/view/acf_ICAO", DataRefKind::String},
+    {"tailNumber", "sim/aircraft/view/acf_tailnum", DataRefKind::String},
+    {"relativePath", "sim/aircraft/view/acf_relative_path", DataRefKind::String},
+    {"maxWeightKg", "sim/aircraft/weight/acf_m_max", DataRefKind::Float},
 };
 
 }  // namespace xtour::protocol

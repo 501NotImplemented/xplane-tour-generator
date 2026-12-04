@@ -30,7 +30,16 @@
     "pluginNotInstalled": "The companion plugin is not installed in {{path}}.",
     "waiting": "Waiting for X-Plane to start.",
     "connected": "Connected to X-Plane {{version}} (plugin {{pluginVersion}}).",
-    "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} ft · {{groundSpeedKnots}} kt"
+    "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} ft · {{groundSpeedKnots}} kt",
+    "install": "Install the plugin",
+    "installConfirm": "Install the X-Plane Tour Generator plugin into {{path}}? Only its own folder, Resources/plugins/XTourGenerator, is written.",
+    "installed": "Plugin {{version}} installed. Start X-Plane, or restart it, to load it.",
+    "update": "Update the plugin",
+    "updateAvailable": "A newer plugin is available: {{installed}} → {{bundled}}.",
+    "versionUnknown": "unknown version",
+    "noBundle": "This build carries no plugin; build it with npm run plugin:build.",
+    "refused": "The plugin in X-Plane was refused: {{reason}}",
+    "aircraft": "Aircraft: {{aircraft}}"
   },
   "map": {
     "title": "Airport map",
@@ -210,6 +219,12 @@
     "warnDistance": "The route length changed by {{distance}} NM against the package",
     "warnNoScenery": "{{ident}} has no custom scenery installed",
     "warnSkipped": "{{file}} was left out",
-    "warnNotRecalculated": "Not every airport was found, so the package's distances and times are kept"
+    "warnNotRecalculated": "Not every airport was found, so the package's distances and times are kept",
+    "checkInXPlane": "Check airports in X-Plane",
+    "allInXPlane_one": "X-Plane knows the {{count}} airport of this tour.",
+    "allInXPlane_other": "X-Plane knows all {{count}} airports of this tour.",
+    "missingInXPlane": "Not in X-Plane's navigation data: {{idents}}",
+    "loadLeg": "Load into GPS",
+    "legLoaded": "{{from}} → {{to}} is loaded into the FMS/GPS."
   }
 }

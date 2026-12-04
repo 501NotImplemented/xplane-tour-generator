@@ -52,7 +52,9 @@ import { SettingsStore, type Settings } from './settings';
 import { InstanceFile, handOffToRunningInstance } from './single-instance';
 import { HelperProcessTrayIcon, NoTrayIcon, type TrayIcon } from './tray/tray-icon';
 import { UiWindowController } from './ui-window-controller';
+import { PluginInstaller } from './xplane/plugin-installer';
 import { PluginLinkServer } from './xplane/plugin-link-server';
+import { XPlaneService } from './xplane/xplane-service';
 import {
   XPlaneStatusTracker,
   discoverXPlaneInstallation,
@@ -113,7 +115,7 @@ async function main(): Promise<void> {
   );
   const { installationPath, pluginLinkPort } = settings.xplane;
   const pluginLinkToken = settings.xplane.pluginLinkToken ?? '';
-  const pluginInstalled =
+  const writeConnectionFile = async (): Promise<boolean> =>
     installationPath !== null &&
     (await writePluginConnectionFile(
       installationPath,
@@ -121,12 +123,14 @@ async function main(): Promise<void> {
       { port: pluginLinkPort, token: pluginLinkToken },
       logger,
     ));
+  const pluginInstalled = await writeConnectionFile();
 
   const sessionToken = randomBytes(SessionTokenBytes).toString('hex');
   let port = AnyFreePort;
   const portOf = (): number => port;
   const events = new EventHub();
   let tray: TrayIcon = new NoTrayIcon();
+  const broadcastXPlane = (): void => events.broadcast(ServerEvent.xplaneStatus, xplane.status());
   const xplane = new XPlaneStatusTracker(
     installationPath,
     pluginInstalled,
@@ -136,17 +140,45 @@ async function main(): Promise<void> {
     pluginLinkToken,
     {
       onConnectionChanged: () => {
-        if (pluginLink.connectedPlugin === undefined) xplane.forgetTelemetry();
-        events.broadcast(ServerEvent.xplaneStatus, xplane.status());
+        xplane.connectionChanged();
+        broadcastXPlane();
       },
       onTelemetry: (sample) => {
         xplane.recordTelemetry(sample);
-        events.broadcast(ServerEvent.xplaneStatus, xplane.status());
+        broadcastXPlane();
       },
       onSimEvent: (event) => logger.info({ event }, 'simulator event'),
+      onAircraft: (aircraft) => {
+        logger.info({ icao: aircraft.icao, path: aircraft.relativePath }, 'aircraft');
+        xplane.recordAircraft(aircraft);
+        broadcastXPlane();
+      },
+      onRefused: (reason) => {
+        xplane.recordRefusal(reason);
+        broadcastXPlane();
+      },
     },
     logger,
   );
+  const tours = new TourLibrary(
+    path.join(directories.data, TourFormat.folder),
+    `${Application.displayName} ${Application.version}`,
+  );
+  const xplaneService = new XPlaneService({
+    tracker: xplane,
+    installer: new PluginInstaller({
+      bundleFolder: assets.plugin,
+      xplaneRoot: installationPath,
+      platform,
+      logger,
+    }),
+    link: pluginLink,
+    tours,
+    writeConnectionFile,
+    onChanged: broadcastXPlane,
+    now: () => new Date(),
+  });
+  await xplaneService.refreshPluginState();
   const airports = new AirportDatabaseService({
     databaseFile: path.join(directories.data, FileName.airportDatabase),
     xplaneRoot: installationPath,
@@ -180,11 +212,9 @@ async function main(): Promise<void> {
     },
     openWindow: () => windows.openOrFocus(),
     xplaneStatus: () => xplane.status(),
+    xplane: xplaneService,
     airports,
-    tours: new TourLibrary(
-      path.join(directories.data, TourFormat.folder),
-      `${Application.displayName} ${Application.version}`,
-    ),
+    tours,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
   });

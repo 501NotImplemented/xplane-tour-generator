@@ -32,7 +32,16 @@
     "pluginNotInstalled": "Плагін-компаньйон не встановлено в {{path}}.",
     "waiting": "Очікую запуску X-Plane.",
     "connected": "Підключено до X-Plane {{version}} (плагін {{pluginVersion}}).",
-    "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} фт · {{groundSpeedKnots}} вуз"
+    "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} фт · {{groundSpeedKnots}} вуз",
+    "install": "Встановити плагін",
+    "installConfirm": "Встановити плагін X-Plane Tour Generator у {{path}}? Записується лише його власна тека Resources/plugins/XTourGenerator.",
+    "installed": "Плагін {{version}} встановлено. Запустіть або перезапустіть X-Plane, щоб він завантажився.",
+    "update": "Оновити плагін",
+    "updateAvailable": "Є новіший плагін: {{installed}} → {{bundled}}.",
+    "versionUnknown": "невідома версія",
+    "noBundle": "Ця збірка не містить плагіна; зберіть його командою npm run plugin:build.",
+    "refused": "Плагін у X-Plane відхилено: {{reason}}",
+    "aircraft": "Літак: {{aircraft}}"
   },
   "map": {
     "title": "Мапа аеропортів",
@@ -228,6 +237,14 @@
     "warnDistance": "Довжина маршруту змінилася на {{distance}} NM порівняно з пакетом",
     "warnNoScenery": "Для {{ident}} не встановлено окремої сценерії",
     "warnSkipped": "{{file}} пропущено",
-    "warnNotRecalculated": "Не всі аеропорти знайдено, тож відстані й час залишено з пакета"
+    "warnNotRecalculated": "Не всі аеропорти знайдено, тож відстані й час залишено з пакета",
+    "checkInXPlane": "Перевірити аеропорти в X-Plane",
+    "allInXPlane_one": "X-Plane знає {{count}} аеропорт цього туру.",
+    "allInXPlane_few": "X-Plane знає всі {{count}} аеропорти цього туру.",
+    "allInXPlane_many": "X-Plane знає всі {{count}} аеропортів цього туру.",
+    "allInXPlane_other": "X-Plane знає всі {{count}} аеропорту цього туру.",
+    "missingInXPlane": "Немає в навігаційних даних X-Plane: {{idents}}",
+    "loadLeg": "Завантажити в GPS",
+    "legLoaded": "{{from}} → {{to}} завантажено в FMS/GPS."
   }
 }

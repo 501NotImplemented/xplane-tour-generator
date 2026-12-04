@@ -14,6 +14,9 @@ export const ApiPath = {
   i18nResources: '/api/i18n/resources/:locale/:namespace',
   i18nReload: '/api/i18n/reload',
   xplaneStatus: '/api/xplane/status',
+  xplanePluginInstall: '/api/xplane/plugin/install',
+  xplaneFindAirports: '/api/xplane/find-airports',
+  xplaneLoadLeg: '/api/xplane/load-leg',
   airportSearch: '/api/airports/search',
   airport: '/api/airports/:ident',
   airportDatabase: '/api/airport-database',
@@ -88,14 +91,51 @@ export interface LocalesResponse {
   readonly issues: readonly LocaleIssue[];
 }
 
+/** The user's aircraft, as the plugin reads it (protocol 2). */
+export interface XPlaneAircraft {
+  /** ICAO type designator the author entered, e.g. "C172"; may be empty. */
+  readonly icao: string;
+  readonly tailNumber: string;
+  /** The .acf file, relative to the X-Plane folder. */
+  readonly relativePath: string;
+  readonly maxWeightKg: number;
+}
+
+/** The companion plugin in X-Plane against the one the application ships (M6). */
+export interface PluginInstallState {
+  /** Version of the installed plugin; null when not installed, or installed before M6. */
+  readonly installedVersion: string | null;
+  /** Version the application can install; null when this build carries no plugin. */
+  readonly bundledVersion: string | null;
+  /** The bundled plugin is newer than the installed one, or the installed one is unknown. */
+  readonly updateAvailable: boolean;
+}
+
 /** State of the link to the X-Plane plugin, as the UI shows it. */
 export interface XPlaneLinkStatus {
   readonly installationPath: string | null;
   readonly pluginInstalled: boolean;
+  readonly plugin: PluginInstallState;
   readonly connected: boolean;
   readonly pluginVersion: string | null;
   /** X-Plane version as reported by the SDK, e.g. 12441 (12.4.4 release 1). */
   readonly xplaneVersion: number | null;
   /** Latest telemetry sample: field name → value (see the dataref registry). */
   readonly lastTelemetry: Readonly<Record<string, number>> | null;
+  /** The user's aircraft while connected. */
+  readonly aircraft: XPlaneAircraft | null;
+  /** Why the last plugin that tried to connect was refused, until one is accepted. */
+  readonly refusal: string | null;
+}
+
+/** POST xplaneFindAirports: which of the idents X-Plane's navigation data has. */
+export interface FindAirportsResponse {
+  readonly found: readonly string[];
+  readonly missing: readonly string[];
+}
+
+/** POST xplaneLoadLeg: the leg's flight plan is in the aircraft's FMS/GPS. */
+export interface LoadLegResponse {
+  readonly from: string;
+  readonly to: string;
 }

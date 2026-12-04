@@ -12,8 +12,11 @@
  * plugin and the server cannot disagree (plan, section 26).
  */
 
-/** Bumped on any incompatible change of the messages below. */
-export const PluginProtocolVersion = 1;
+/**
+ * Bumped on any incompatible change of the messages below.
+ * 2 (M6): aircraft message, server commands and their results, more telemetry.
+ */
+export const PluginProtocolVersion = 2;
 
 /** Default TCP port of the plugin link; configurable in the settings. */
 export const DefaultPluginLinkPort = 47616;
@@ -35,6 +38,12 @@ export const PluginMessageType = {
   telemetry: 'telemetry',
   /** plugin → server: a simulator message such as aircraft loaded. */
   simEvent: 'sim-event',
+  /** plugin → server: the user's aircraft; after welcome and when it changes. */
+  aircraft: 'aircraft',
+  /** server → plugin: do something in the simulator; answered by command-result. */
+  command: 'command',
+  /** plugin → server: the outcome of one command, by its id. */
+  commandResult: 'command-result',
 } as const;
 export type PluginMessageType = (typeof PluginMessageType)[keyof typeof PluginMessageType];
 
@@ -48,12 +57,33 @@ export const SimEventKind = {
 } as const;
 export type SimEventKind = (typeof SimEventKind)[keyof typeof SimEventKind];
 
+/** What the server can ask the plugin to do. */
+export const PluginCommandKind = {
+  /** Which of the given idents X-Plane's navigation data knows as airports. */
+  findAirports: 'find-airports',
+  /** Load a flight plan (FMS v11 text) into the pilot's FMS/GPS. */
+  loadFlightPlan: 'load-flight-plan',
+} as const;
+export type PluginCommandKind = (typeof PluginCommandKind)[keyof typeof PluginCommandKind];
+
+/** A command not answered this soon has failed. */
+export const PluginCommandTimeoutMs = 5000;
+/** At most this many idents per find-airports command. */
+export const MaxFindAirportsIdents = 64;
+/** Flight plans longer than this are not sent (well below the line limit). */
+export const MaxFlightPlanBytes = 32768;
+
 /** The file the application writes next to the plugin: where and how to connect. */
 export const PluginConnectionFileName = 'connection.json';
 
 /** The plugin folder inside `X-Plane 12/Resources/plugins/` (plan, section 11). */
 export const PluginFolderName = 'XTourGenerator';
 export const PluginBinaryName = 'XTourGenerator.xpl';
+/**
+ * Written next to the plugin binaries by the build and by the installer: the
+ * plugin's version and protocol, readable while X-Plane is not running.
+ */
+export const PluginManifestFileName = 'plugin.json';
 export const PluginPlatformFolder = {
   windows: 'win_x64',
   linux: 'lin_x64',

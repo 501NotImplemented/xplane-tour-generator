@@ -7,8 +7,12 @@
  * 1. The plugin sends `hello` with the protocol version and the link token
  *    from its connection.json. A wrong token or version gets `rejected` with a
  *    reason, and the connection closes. No hello within a few seconds: closed.
- * 2. Accepted: `welcome`; from then on the plugin streams `telemetry` and
- *    `sim-event` messages, each validated with Zod.
+ * 2. Accepted: `welcome`; from then on the plugin streams `telemetry`,
+ *    `sim-event` and `aircraft` messages, each validated with Zod.
+ * 3. The server may send `command`s (protocol 2); the plugin answers each
+ *    with a `command-result` of the same id. `command()` returns a promise
+ *    that fails when the plugin is not connected, disconnects, reports an
+ *    error, or does not answer in time.
  *
  * One plugin at a time: a new accepted connection replaces the old one, which
  * is what happens when X-Plane restarts. Business logic (recorder, validation)
@@ -21,11 +25,17 @@ import { timingSafeEqual } from 'node:crypto';
 import {
   HelloMessageSchema,
   MaxPluginMessageBytes,
+  PluginCommandTimeoutMs,
   PluginHelloTimeoutMs,
   PluginMessageType,
   PluginProtocolVersion,
   PluginToServerMessageSchema,
+  commandProblem,
+  type AircraftMessage,
+  type CommandMessage,
+  type CommandResultMessage,
   type HelloMessage,
+  type PluginCommand,
   type RejectedMessage,
   type SimEventMessage,
   type TelemetryMessage,
@@ -41,6 +51,36 @@ export interface PluginLinkListeners {
   readonly onConnectionChanged: () => void;
   readonly onTelemetry: (sample: TelemetryMessage) => void;
   readonly onSimEvent: (event: SimEventMessage) => void;
+  readonly onAircraft?: (aircraft: AircraftMessage) => void;
+  /** A plugin was refused; `reason` is what it was told. */
+  readonly onRefused?: (reason: string, pluginVersion: string | undefined) => void;
+}
+
+export const PluginCommandErrorCode = {
+  notConnected: 'not-connected',
+  invalid: 'invalid',
+  timeout: 'timeout',
+  disconnected: 'disconnected',
+  failed: 'failed',
+} as const;
+export type PluginCommandErrorCode =
+  (typeof PluginCommandErrorCode)[keyof typeof PluginCommandErrorCode];
+
+export class PluginCommandError extends Error {
+  constructor(
+    readonly code: PluginCommandErrorCode,
+    message: string,
+  ) {
+    super(message);
+    this.name = 'PluginCommandError';
+  }
+}
+
+interface PendingCommand {
+  readonly socket: net.Socket;
+  readonly resolve: (result: unknown) => void;
+  readonly reject: (error: PluginCommandError) => void;
+  readonly timer: NodeJS.Timeout;
 }
 
 export interface ConnectedPlugin {
@@ -51,6 +91,8 @@ export interface ConnectedPlugin {
 export class PluginLinkServer {
   private readonly server: net.Server;
   private current: ConnectedPlugin | undefined;
+  private nextCommandId = 1;
+  private readonly pending = new Map<number, PendingCommand>();
 
   constructor(
     private readonly token: string,
@@ -75,6 +117,32 @@ export class PluginLinkServer {
     const address = this.server.address();
     if (address === null || typeof address === 'string') throw new Error('no TCP address');
     return address.port;
+  }
+
+  /** Sends a command to the connected plugin; resolves with its result. */
+  command(command: PluginCommand, timeoutMs: number = PluginCommandTimeoutMs): Promise<unknown> {
+    const problem = commandProblem(command);
+    if (problem !== undefined) {
+      return Promise.reject(new PluginCommandError(PluginCommandErrorCode.invalid, problem));
+    }
+    const current = this.current;
+    if (current === undefined) {
+      return Promise.reject(
+        new PluginCommandError(PluginCommandErrorCode.notConnected, 'X-Plane is not connected.'),
+      );
+    }
+    const id = this.nextCommandId++;
+    const message: CommandMessage = { ...command, type: PluginMessageType.command, id };
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => {
+        this.pending.delete(id);
+        reject(
+          new PluginCommandError(PluginCommandErrorCode.timeout, 'X-Plane did not answer in time.'),
+        );
+      }, timeoutMs);
+      this.pending.set(id, { socket: current.socket, resolve, reject, timer });
+      current.socket.write(`${JSON.stringify(message)}\n`);
+    });
   }
 
   async close(): Promise<void> {
@@ -116,10 +184,19 @@ export class PluginLinkServer {
         );
         return;
       }
-      if (message.data.type === PluginMessageType.telemetry) {
-        this.listeners.onTelemetry(message.data);
-      } else {
-        this.listeners.onSimEvent(message.data);
+      switch (message.data.type) {
+        case PluginMessageType.telemetry:
+          this.listeners.onTelemetry(message.data);
+          break;
+        case PluginMessageType.simEvent:
+          this.listeners.onSimEvent(message.data);
+          break;
+        case PluginMessageType.aircraft:
+          this.listeners.onAircraft?.(message.data);
+          break;
+        case PluginMessageType.commandResult:
+          this.settle(socket, message.data);
+          break;
       }
     });
 
@@ -132,6 +209,7 @@ export class PluginLinkServer {
     lines.on('error', () => undefined);
     socket.on('close', () => {
       clearTimeout(helloTimer);
+      this.failPending(socket);
       if (this.current?.socket === socket) {
         this.current = undefined;
         this.logger.info('plugin disconnected');
@@ -142,18 +220,21 @@ export class PluginLinkServer {
 
   private authenticate(socket: net.Socket, json: unknown): HelloMessage | undefined {
     const parsed = HelloMessageSchema.safeParse(json);
-    if (!parsed.success) return this.reject(socket, 'the first message must be a valid hello');
+    if (!parsed.success)
+      return this.reject(socket, 'the first message must be a valid hello', undefined);
     const hello = parsed.data;
     if (hello.protocol !== PluginProtocolVersion) {
       return this.reject(
         socket,
         `protocol ${hello.protocol} is not supported; the application speaks ${PluginProtocolVersion}. Update the plugin.`,
+        hello.pluginVersion,
       );
     }
     if (!tokensEqual(hello.token, this.token)) {
       return this.reject(
         socket,
         'wrong link token; restart the application to rewrite connection.json',
+        hello.pluginVersion,
       );
     }
 
@@ -176,11 +257,39 @@ export class PluginLinkServer {
     return hello;
   }
 
-  private reject(socket: net.Socket, reason: string): undefined {
+  private reject(socket: net.Socket, reason: string, pluginVersion: string | undefined): undefined {
     const rejected: RejectedMessage = { type: PluginMessageType.rejected, reason };
-    this.logger.warn({ reason }, 'plugin refused');
+    this.logger.warn({ reason, pluginVersion }, 'plugin refused');
     socket.end(`${JSON.stringify(rejected)}\n`);
+    this.listeners.onRefused?.(reason, pluginVersion);
     return undefined;
+  }
+
+  private settle(socket: net.Socket, result: CommandResultMessage): void {
+    const pending = this.pending.get(result.id);
+    if (pending === undefined || pending.socket !== socket) {
+      this.logger.warn({ id: result.id }, 'result of an unknown command from the plugin');
+      return;
+    }
+    this.pending.delete(result.id);
+    clearTimeout(pending.timer);
+    if (result.ok) pending.resolve(result.result);
+    else {
+      pending.reject(
+        new PluginCommandError(PluginCommandErrorCode.failed, result.error ?? 'the command failed'),
+      );
+    }
+  }
+
+  private failPending(socket: net.Socket): void {
+    for (const [id, pending] of this.pending) {
+      if (pending.socket !== socket) continue;
+      this.pending.delete(id);
+      clearTimeout(pending.timer);
+      pending.reject(
+        new PluginCommandError(PluginCommandErrorCode.disconnected, 'X-Plane disconnected.'),
+      );
+    }
   }
 }
 

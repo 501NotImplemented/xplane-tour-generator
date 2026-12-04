@@ -13,6 +13,7 @@ import {
   ServerEvent,
   type HealthResponse,
   type LocalesResponse,
+  type XPlaneLinkStatus,
 } from '@xtour/core';
 import { api } from './api-client';
 import { noteServerStart, useSessionExpired } from './session';
@@ -36,6 +37,11 @@ export function App() {
   const [route, setRoute] = useState<DrawnRoute>();
   const [openTour, setOpenTour] = useState<string>();
   const [toursRevision, setToursRevision] = useState(0);
+  const [simulatorConnected, setSimulatorConnected] = useState(false);
+  const onSimulatorStatus = useCallback(
+    (status: XPlaneLinkStatus) => setSimulatorConnected(status.connected),
+    [],
+  );
 
   const refresh = useCallback(async () => {
     const [nextHealth, nextLocales] = await Promise.all([api.health(), api.locales()]);
@@ -99,7 +105,7 @@ export function App() {
         )}
       </section>
 
-      <SimulatorCard events={events} />
+      <SimulatorCard events={events} onStatus={onSimulatorStatus} />
 
       <GeneratorCard
         selected={route}
@@ -115,6 +121,7 @@ export function App() {
         onOpen={setOpenTour}
         onShow={setRoute}
         revision={toursRevision}
+        simulatorConnected={simulatorConnected}
       />
 
       <AirportsCard events={events} route={route} />

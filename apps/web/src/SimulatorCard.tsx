@@ -1,43 +1,43 @@
 /**
  * The state of the X-Plane link: whether X-Plane was found, whether the
- * companion plugin is installed, whether it is connected, and the latest
+ * companion plugin is installed (and installing or updating it, after the
+ * user confirms), whether it is connected, the aircraft, and the latest
  * position it reported. Updates arrive over the server's event stream.
  */
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
-  ApiPath,
   CommonKey,
   ServerEvent,
   metersPerSecondToKnots,
   metersToFeet,
   type XPlaneLinkStatus,
 } from '@xtour/core';
+import { api } from './api-client';
+import { aircraftLabel, formatXPlaneVersion } from './simulator-view';
 
 const CoordinateDecimals = 4;
-const XPlaneVersionMajorDivisor = 1000;
-const XPlaneVersionMinorDivisor = 100;
-const XPlaneVersionPatchDivisor = 10;
 
-/**
- * XPLMGetVersions packs major·1000 + minor·100 + patch·10 + release:
- * 12441 is 12.4.4 release 1 (seen in X-Plane 12.4.4), 11550 is 11.55.
- */
-function formatXPlaneVersion(version: number): string {
-  const major = Math.floor(version / XPlaneVersionMajorDivisor);
-  const minor = Math.floor((version % XPlaneVersionMajorDivisor) / XPlaneVersionMinorDivisor);
-  const patch = Math.floor((version % XPlaneVersionMinorDivisor) / XPlaneVersionPatchDivisor);
-  return `${major}.${minor}.${patch}`;
+interface Message {
+  readonly text: string;
+  readonly error?: boolean;
 }
 
-export function SimulatorCard({ events }: { events: EventSource | undefined }) {
+export function SimulatorCard({
+  events,
+  onStatus,
+}: {
+  events: EventSource | undefined;
+  /** Tells the rest of the page whether X-Plane is connected. */
+  onStatus?: (status: XPlaneLinkStatus) => void;
+}) {
   const { t } = useTranslation();
   const [status, setStatus] = useState<XPlaneLinkStatus>();
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState<Message>();
 
   useEffect(() => {
-    void fetch(ApiPath.xplaneStatus)
-      .then(async (response) => (await response.json()) as XPlaneLinkStatus)
-      .then(setStatus);
+    void api.xplaneStatus().then(setStatus);
     if (events === undefined) return undefined;
     const listener = (event: MessageEvent<string>) =>
       setStatus(JSON.parse(event.data) as XPlaneLinkStatus);
@@ -45,15 +45,68 @@ export function SimulatorCard({ events }: { events: EventSource | undefined }) {
     return () => events.removeEventListener(ServerEvent.xplaneStatus, listener);
   }, [events]);
 
+  useEffect(() => {
+    if (status !== undefined) onStatus?.(status);
+  }, [status, onStatus]);
+
   if (status === undefined) return null;
   const telemetry = status.lastTelemetry;
+  const { plugin } = status;
 
+  const install = (): void => {
+    if (status.installationPath === null) return;
+    if (!window.confirm(t(CommonKey.xplaneInstallConfirm, { path: status.installationPath }))) {
+      return;
+    }
+    setBusy(true);
+    setMessage(undefined);
+    api
+      .installPlugin()
+      .then((next) => {
+        setStatus(next);
+        setMessage({
+          text: t(CommonKey.xplaneInstalled, { version: next.plugin.installedVersion ?? '' }),
+        });
+      })
+      .catch((failure: unknown) =>
+        setMessage({
+          text: failure instanceof Error ? failure.message : String(failure),
+          error: true,
+        }),
+      )
+      .finally(() => setBusy(false));
+  };
+
+  const canInstall = status.installationPath !== null && plugin.bundledVersion !== null;
   return (
     <section className="card">
       <h2>{t(CommonKey.xplaneTitle)}</h2>
       {status.installationPath === null && <p>{t(CommonKey.xplaneNotFound)}</p>}
       {status.installationPath !== null && !status.pluginInstalled && (
-        <p>{t(CommonKey.xplanePluginNotInstalled, { path: status.installationPath })}</p>
+        <p>
+          {t(CommonKey.xplanePluginNotInstalled, { path: status.installationPath })}{' '}
+          {canInstall ? (
+            <button type="button" disabled={busy} onClick={install}>
+              {t(CommonKey.xplaneInstall)}
+            </button>
+          ) : (
+            <span className="muted">{t(CommonKey.xplaneNoBundle)}</span>
+          )}
+        </p>
+      )}
+      {status.pluginInstalled && plugin.updateAvailable && (
+        <p>
+          {t(CommonKey.xplaneUpdateAvailable, {
+            installed: plugin.installedVersion ?? t(CommonKey.xplaneVersionUnknown),
+            bundled: plugin.bundledVersion,
+          })}{' '}
+          <button type="button" disabled={busy || !canInstall} onClick={install}>
+            {t(CommonKey.xplaneUpdate)}
+          </button>
+        </p>
+      )}
+      {status.refusal !== null && !status.connected && (
+        <p className="error">{t(CommonKey.xplaneRefused, { reason: status.refusal })}</p>
       )}
       {status.pluginInstalled && !status.connected && <p>{t(CommonKey.xplaneWaiting)}</p>}
       {status.connected && (
@@ -63,6 +116,9 @@ export function SimulatorCard({ events }: { events: EventSource | undefined }) {
             pluginVersion: status.pluginVersion,
           })}
         </p>
+      )}
+      {status.aircraft !== null && (
+        <p>{t(CommonKey.xplaneAircraft, { aircraft: aircraftLabel(status.aircraft) })}</p>
       )}
       {telemetry && (
         <p className="muted">
@@ -76,6 +132,7 @@ export function SimulatorCard({ events }: { events: EventSource | undefined }) {
           })}
         </p>
       )}
+      {message && <p className={message.error === true ? 'error' : 'muted'}>{message.text}</p>}
     </section>
   );
 }

@@ -28,6 +28,10 @@ plugin on the X-Plane SDK connects the simulator to it.
 | `npm run plugin:build`   | Build the X-Plane companion plugin                              |
 | `npm run plugin:install` | Install the plugin into the X-Plane folder                      |
 
+The application also installs and updates the plugin itself: Simulator card,
+"Install the plugin" (X-Plane closed). It carries the plugin built with
+`npm run plugin:build`; `npm run build:server` copies it into `dist/plugin/`.
+
 Executable switches: `--no-window`, `--no-tray`, `--log-to-console`.
 
 ### MCP server

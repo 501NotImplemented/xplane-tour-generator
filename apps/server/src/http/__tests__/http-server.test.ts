@@ -62,10 +62,13 @@ async function createServer() {
     xplaneStatus: () => ({
       installationPath: null,
       pluginInstalled: false,
+      plugin: { installedVersion: null, bundledVersion: null, updateAvailable: false },
       connected: false,
       pluginVersion: null,
       xplaneVersion: null,
       lastTelemetry: null,
+      aircraft: null,
+      refusal: null,
     }),
     airports: {
       search: (query, filters = {}) => {

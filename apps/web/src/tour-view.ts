@@ -3,7 +3,15 @@
  * component so they can be tested without a browser.
  */
 import type { TFunction } from 'i18next';
-import { CommonKey, RouteTopology, TourLimit, TourStatus, TourType, type Tour } from '@xtour/core';
+import {
+  CommonKey,
+  RouteTopology,
+  TourLimit,
+  TourStatus,
+  TourType,
+  type FindAirportsResponse,
+  type Tour,
+} from '@xtour/core';
 import type { ImportResult, ImportWarning } from './api-client';
 import type { DrawnRoute } from './map/route-layers';
 import type { DescribedRoute } from './route-description';
@@ -92,4 +100,23 @@ export function fromDateTimeLocal(value: string): string | undefined {
   if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(value)) return undefined;
   const time = Date.parse(`${value}:00Z`);
   return Number.isNaN(time) ? undefined : new Date(time).toISOString();
+}
+
+/** The tour's airports, once each, as X-Plane names them (no spaces). */
+export function tourIdents(tour: Pick<Tour, 'stops'>): string[] {
+  return [...new Set(tour.stops.map((stop) => stop.ident.replace(/\s+/g, '').toUpperCase()))];
+}
+
+/** What the check against X-Plane's navigation data found. */
+export function xplaneCheckMessage(
+  result: FindAirportsResponse,
+  t: TFunction,
+): { text: string; error?: boolean } {
+  if (result.missing.length === 0) {
+    return { text: t(CommonKey.toursAllInXPlane, { count: result.found.length }) };
+  }
+  return {
+    text: t(CommonKey.toursMissingInXPlane, { idents: result.missing.join(', ') }),
+    error: true,
+  };
 }

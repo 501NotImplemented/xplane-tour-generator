@@ -6,6 +6,7 @@
 //   dist/locales/        built-in translations
 //   dist/tray/           the tray helper, when it has been built (Windows)
 //   dist/ourairports/    the OurAirports snapshot (data/ourairports)
+//   dist/plugin/         the X-Plane plugin, when it has been built (npm run plugin:build)
 //
 // CommonJS because Node's single-executable feature runs a CommonJS main script.
 import { build } from 'esbuild';
@@ -45,5 +46,14 @@ await cp(path.join(root, 'data', 'ourairports'), path.join(dist, 'ourairports'),
 
 const trayBuild = path.join(root, 'apps', 'server', 'build', 'tray');
 if (existsSync(trayBuild)) await cp(trayBuild, path.join(dist, 'tray'), { recursive: true });
+
+// Only the files the installer copies: plugin.json and <platform>/XTourGenerator.xpl.
+const pluginBuild = path.join(root, 'apps', 'xplane-plugin', 'build', 'XTourGenerator');
+if (existsSync(path.join(pluginBuild, 'plugin.json'))) {
+  await cp(pluginBuild, path.join(dist, 'plugin'), {
+    recursive: true,
+    filter: (source) => !/\.(pdb|lib|exp|ilk)$/i.test(source),
+  });
+}
 
 console.log(`Server bundle written to ${dist}`);

@@ -11,6 +11,8 @@ import {
   statusText,
   toDateTimeLocal,
   topologyOf,
+  tourIdents,
+  xplaneCheckMessage,
 } from '../tour-view';
 
 async function translator(locale: string) {
@@ -59,5 +61,23 @@ describe('tour view', () => {
       'GONE немає в базі аеропортів',
     );
     expect(statusText('in-progress', uk)).toBe('у процесі');
+  });
+
+  it('asks X-Plane about each airport once, and explains the answer', async () => {
+    const en = await translator('en');
+    const uk = await translator('uk');
+    const stops = [
+      { ident: 'UKKK' },
+      { ident: 'UA 0012' },
+      { ident: 'ukkk' },
+    ] as unknown as Tour['stops'];
+    expect(tourIdents({ stops })).toEqual(['UKKK', 'UA0012']);
+    expect(xplaneCheckMessage({ found: ['UKKK', 'UKBB', 'UKKJ'], missing: [] }, uk).text).toBe(
+      'X-Plane знає всі 3 аеропорти цього туру.',
+    );
+    expect(xplaneCheckMessage({ found: ['UKKK'], missing: ['UA0012', 'ZZZZ'] }, en)).toEqual({
+      text: "Not in X-Plane's navigation data: UA0012, ZZZZ",
+      error: true,
+    });
   });
 });

@@ -6,13 +6,12 @@
  * from the installer's list of installs. If the plugin folder exists, its
  * connection.json is (re)written with the link port and token, so the plugin
  * finds the application after every change of either. Installing the plugin
- * itself from the UI, after the user confirms, is milestone M6; until then
- * `npm run plugin:install` copies a local build.
+ * itself, after the user confirms in the UI, is plugin-installer.ts (M6).
  */
 import { existsSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import type { XPlaneLinkStatus } from '@xtour/core';
+import type { PluginInstallState, XPlaneAircraft, XPlaneLinkStatus } from '@xtour/core';
 import type { PlatformKind } from '@xtour/platform';
 import {
   PluginProtocolVersion,
@@ -20,6 +19,7 @@ import {
   installListPath,
   parseInstallList,
   pluginPaths,
+  type AircraftMessage,
   type TelemetryMessage,
 } from '@xtour/xplane';
 import type { Logger } from '../logging';
@@ -70,13 +70,22 @@ export async function writePluginConnectionFile(
   return true;
 }
 
+const NoPluginState: PluginInstallState = {
+  installedVersion: null,
+  bundledVersion: null,
+  updateAvailable: false,
+};
+
 /** Collects what the UI shows about the simulator link. */
 export class XPlaneStatusTracker {
   private lastTelemetry: TelemetryMessage | undefined;
+  private aircraft: XPlaneAircraft | undefined;
+  private refusal: string | undefined;
+  private plugin: PluginInstallState = NoPluginState;
 
   constructor(
     private readonly installationPath: string | null,
-    private readonly pluginInstalled: boolean,
+    private pluginInstalled: boolean,
     private readonly connectedPlugin: () =>
       { pluginVersion: string; xplaneVersion: number } | undefined,
   ) {}
@@ -85,8 +94,32 @@ export class XPlaneStatusTracker {
     this.lastTelemetry = sample;
   }
 
-  forgetTelemetry(): void {
-    this.lastTelemetry = undefined;
+  recordAircraft(aircraft: AircraftMessage): void {
+    const { icao, tailNumber, relativePath, maxWeightKg } = aircraft;
+    this.aircraft = { icao, tailNumber, relativePath, maxWeightKg };
+  }
+
+  recordRefusal(reason: string): void {
+    this.refusal = reason;
+  }
+
+  recordPlugin(installed: boolean, state: PluginInstallState): void {
+    this.pluginInstalled = installed;
+    this.plugin = state;
+  }
+
+  /** Called on every connection change: what belonged to the last plugin goes. */
+  connectionChanged(): void {
+    if (this.connectedPlugin() === undefined) {
+      this.lastTelemetry = undefined;
+      this.aircraft = undefined;
+    } else {
+      this.refusal = undefined;
+    }
+  }
+
+  get isPluginInstalled(): boolean {
+    return this.pluginInstalled;
   }
 
   status(): XPlaneLinkStatus {
@@ -95,10 +128,13 @@ export class XPlaneStatusTracker {
     return {
       installationPath: this.installationPath,
       pluginInstalled: this.pluginInstalled,
+      plugin: this.plugin,
       connected: plugin !== undefined,
       pluginVersion: plugin?.pluginVersion ?? null,
       xplaneVersion: plugin?.xplaneVersion ?? null,
       lastTelemetry: telemetry,
+      aircraft: plugin ? (this.aircraft ?? null) : null,
+      refusal: this.refusal ?? null,
     };
   }
 }

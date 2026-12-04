@@ -6,7 +6,7 @@
 # layout). The SDK and the JSON library are downloaded at configure time and
 # pinned by SHA-256.
 cmake_minimum_required(VERSION 3.24)
-project(XTourGeneratorPlugin VERSION 0.1.0 LANGUAGES CXX)
+project(XTourGeneratorPlugin VERSION 0.2.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -82,3 +82,13 @@ foreach(config IN ITEMS "" _DEBUG _RELEASE _RELWITHDEBINFO _MINSIZEREL)
     RUNTIME_OUTPUT_DIRECTORY${config} ${CMAKE_BINARY_DIR}/XTourGenerator/${XTOUR_PLATFORM_FOLDER}
   )
 endforeach()
+
+# plugin.json beside the platform folders: the version and protocol, so the
+# application can tell which plugin is installed while X-Plane is not running.
+# The protocol number is read from protocol.h, its single C++ source.
+file(READ ${CMAKE_CURRENT_SOURCE_DIR}/src/protocol.h XTOUR_PROTOCOL_HEADER)
+string(REGEX MATCH "kProtocolVersion = ([0-9]+);" _ "${XTOUR_PROTOCOL_HEADER}")
+set(XTOUR_PROTOCOL_VERSION ${CMAKE_MATCH_1})
+file(WRITE ${CMAKE_BINARY_DIR}/XTourGenerator/plugin.json
+  "{\n  \"name\": \"XTourGenerator\",\n  \"version\": \"${PROJECT_VERSION}\",\n  \"protocol\": ${XTOUR_PROTOCOL_VERSION}\n}\n")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS src/protocol.h)

@@ -9,12 +9,18 @@
 //    next to the plugin by the application: port and token), and start the
 //    network thread, which connects whenever the application runs.
 // 4. Every flight loop (5 Hz): forward network log lines to Log.txt, handle
-//    the server's replies, and send one telemetry sample once accepted.
-// 5. XPluginReceiveMessage: forward aircraft and airport changes and crashes.
+//    the server's messages (welcome, rejected, commands), and send one
+//    telemetry sample once accepted.
+// 5. XPluginReceiveMessage: forward aircraft and airport changes and crashes;
+//    when the user's aircraft changes, send the aircraft message again.
+//
+// Commands (protocol 2) run on the main thread inside the flight loop, so
+// they may call XPLM; each is answered with a command-result of its id.
 //
 // Every XPLM call happens on the main thread; see server_link.h. Exceptions
 // never cross into X-Plane: each callback catches everything.
 #include <XPLMDataAccess.h>
+#include <XPLMNavigation.h>
 #include <XPLMPlugin.h>
 #include <XPLMProcessing.h>
 #include <XPLMUtilities.h>
@@ -39,7 +45,8 @@ namespace {
 constexpr char kPluginName[] = "X-Plane Tour Generator";
 constexpr char kPluginSignature[] = "xtour.generator.bridge";
 constexpr char kPluginDescription[] =
-    "Connects X-Plane to the X-Plane Tour Generator application: telemetry and simulator events.";
+    "Connects X-Plane to the X-Plane Tour Generator application: telemetry, simulator events "
+    "and commands.";
 constexpr char kLogPrefix[] = "XTourGenerator: ";
 constexpr char kNativePathsFeature[] = "XPLM_USE_NATIVE_PATHS";
 
@@ -49,6 +56,32 @@ constexpr float kFlightLoopIntervalSeconds = 0.2f;
 constexpr std::size_t kPathBufferSize = 512;
 
 void Log(const std::string& text) { XPLMDebugString((kLogPrefix + text + "\n").c_str()); }
+
+// Text from the simulator need not be valid UTF-8; never let that throw.
+std::string Dump(const nlohmann::json& json) {
+  return json.dump(-1, ' ', false, nlohmann::json::error_handler_t::replace);
+}
+
+// Navaid ids are at most 32 bytes (XPLMGetNavAidInfo).
+constexpr std::size_t kNavAidIdBytes = 32;
+
+// The idents X-Plane's navigation data knows as airports. XPLMFindNavAid
+// matches a fragment, so the id it returns is compared exactly.
+nlohmann::json FindAirports(const nlohmann::json& idents) {
+  nlohmann::json found = nlohmann::json::array();
+  for (const auto& item : idents) {
+    if (!item.is_string()) continue;
+    const auto ident = item.get<std::string>();
+    const XPLMNavRef ref =
+        XPLMFindNavAid(nullptr, ident.c_str(), nullptr, nullptr, nullptr, xplm_Nav_Airport);
+    if (ref == XPLM_NAV_NOT_FOUND) continue;
+    char id[kNavAidIdBytes + 1] = {};
+    XPLMGetNavAidInfo(ref, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr, id, nullptr,
+                      nullptr);
+    if (ident == id) found.push_back(ident);
+  }
+  return nlohmann::json{{protocol::field::kFound, found}};
+}
 
 struct ConnectionSettings {
   int port = 0;
@@ -141,7 +174,10 @@ class Bridge {
     if (CarriesAircraftIndex(message)) {
       json[protocol::field::kIndex] = static_cast<int>(reinterpret_cast<std::intptr_t>(parameter));
     }
-    link_->Post(json.dump());
+    link_->Post(Dump(json));
+    const bool userAircraft = CarriesAircraftIndex(message) && message != XPLM_MSG_PLANE_UNLOADED &&
+                              reinterpret_cast<std::intptr_t>(parameter) == 0;
+    if (userAircraft) SendAircraft();
   }
 
  private:
@@ -158,6 +194,7 @@ class Bridge {
     if (!sampler_) {
       // First flight loop: the simulator has finished loading.
       sampler_ = std::make_unique<TelemetrySampler>();
+      aircraft_ = std::make_unique<AircraftReader>();
       StartLink();
     }
     if (!link_) {
@@ -170,7 +207,7 @@ class Bridge {
     for (const auto& line : link_->TakeInbox()) HandleServerMessage(line);
     if (!link_) return;  // refused by the server
 
-    if (accepted_) link_->Post(sampler_->Sample(XPLMGetElapsedTime()).dump());
+    if (accepted_) link_->Post(Dump(sampler_->Sample(XPLMGetElapsedTime())));
     menu_.SetStatus(accepted_ ? "connected" : "waiting for the application");
   }
 
@@ -184,12 +221,49 @@ class Bridge {
     if (type == protocol::message::kWelcome) {
       accepted_ = true;
       Log("The application accepted the connection.");
+      SendAircraft();
+    } else if (type == protocol::message::kCommand) {
+      RunCommand(json);
     } else if (type == protocol::message::kRejected) {
       refusal_ = "refused: " + json.value(protocol::field::kReason, std::string("unknown"));
       Log("The application " + refusal_ + ". Fix it, then re-enable the link in the menu.");
       accepted_ = false;
       link_.reset();
     }
+  }
+
+  void SendAircraft() {
+    if (accepted_ && link_ && aircraft_) link_->Post(Dump(aircraft_->Read()));
+  }
+
+  void RunCommand(const nlohmann::json& json) {
+    nlohmann::json result = {{protocol::field::kType, protocol::message::kCommandResult},
+                             {protocol::field::kId, json.value(protocol::field::kId, -1)},
+                             {protocol::field::kOk, true}};
+    const auto command = json.value(protocol::field::kCommand, std::string());
+    if (command == protocol::command::kFindAirports) {
+      const auto idents = json.value(protocol::field::kIdents, nlohmann::json::array());
+      if (!idents.is_array() || idents.size() > protocol::kMaxFindAirportsIdents) {
+        result[protocol::field::kOk] = false;
+        result[protocol::field::kError] = "bad idents";
+      } else {
+        result[protocol::field::kResult] = FindAirports(idents);
+      }
+    } else if (command == protocol::command::kLoadFlightPlan) {
+      const auto fms = json.value(protocol::field::kFms, std::string());
+      if (fms.empty()) {
+        result[protocol::field::kOk] = false;
+        result[protocol::field::kError] = "empty flight plan";
+      } else {
+        // Pilot-side unit (device 0): the FMS or, in most GA aircraft, the GPS.
+        XPLMLoadFMSFlightPlan(0, fms.c_str(), static_cast<unsigned int>(fms.size()));
+        Log("Loaded a flight plan into the FMS.");
+      }
+    } else {
+      result[protocol::field::kOk] = false;
+      result[protocol::field::kError] = "unknown command: " + command;
+    }
+    if (link_) link_->Post(Dump(result));
   }
 
   void StartLink() {
@@ -213,6 +287,7 @@ class Bridge {
   PluginMenu menu_;
   XPLMFlightLoopID flightLoop_ = nullptr;
   std::unique_ptr<TelemetrySampler> sampler_;
+  std::unique_ptr<AircraftReader> aircraft_;
   std::unique_ptr<ServerLink> link_;
   bool linkEnabled_ = true;
   bool accepted_ = false;
