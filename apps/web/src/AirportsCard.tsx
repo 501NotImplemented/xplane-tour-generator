@@ -87,6 +87,11 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
           })}
         </p>
       )}
+      {status.ourAirportsSnapshot && (
+        <p className="muted">
+          {t(CommonKey.airportsOurAirports, { date: status.ourAirportsSnapshot })}
+        </p>
+      )}
       {status.lastRefresh && status.lastRefresh.failedSources.length > 0 && (
         <p className="error">
           {t(CommonKey.airportsFailedPacks, {
@@ -130,6 +135,9 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
               {airport.longestRunwayMeters !== null &&
                 ` · ${Math.round(airport.longestRunwayMeters / MetersPerFoot)} ft`}
             </span>
+            {airport.scheduledService && (
+              <span className="muted"> · {t(CommonKey.airportsScheduled)}</span>
+            )}
             {airport.installedScenery && (
               <span className="installed"> · {t(CommonKey.airportsInstalled)}</span>
             )}

@@ -50,6 +50,8 @@
     "progress": "Читаю пакети сценаріїв: {{done}} з {{total}}…",
     "installed": "сценарій встановлено",
     "lastRefresh": "Файлів аеропортів: {{sources}}, перечитано: {{imported}}, вилучено: {{removed}}.",
-    "failedPacks": "Не вдалося прочитати: {{packs}}"
+    "failedPacks": "Не вдалося прочитати: {{packs}}",
+    "ourAirports": "Типи й інші назви: OurAirports, знімок від {{date}}.",
+    "scheduled": "регулярні рейси"
   }
 }

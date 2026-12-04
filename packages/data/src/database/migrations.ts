@@ -105,7 +105,7 @@ export const Migrations: readonly Migration[] = [
 
       CREATE TABLE data_sources (
         id            INTEGER PRIMARY KEY,
-        kind          TEXT    NOT NULL,          -- 'global' | 'custom' (later 'ourairports')
+        kind          TEXT    NOT NULL,          -- 'global' | 'custom'
         path          TEXT    NOT NULL UNIQUE,
         pack_name     TEXT    NOT NULL,
         priority      INTEGER NOT NULL,          -- 0 wins: scenery_packs.ini order
@@ -181,6 +181,49 @@ export const Migrations: readonly Migration[] = [
         codes, names,
         tokenize = 'unicode61 remove_diacritics 0'
       );
+    `,
+  },
+  {
+    version: 3,
+    description: 'OurAirports snapshot, countries, and the link of each airport to them',
+    sql: `
+      CREATE TABLE metadata (
+        key   TEXT PRIMARY KEY,
+        value TEXT NOT NULL
+      );
+
+      CREATE TABLE ourairports (
+        id                INTEGER PRIMARY KEY,   -- OurAirports' own id
+        ident             TEXT    NOT NULL,
+        type              TEXT    NOT NULL,
+        name              TEXT    NOT NULL,
+        latitude          REAL    NOT NULL,
+        longitude         REAL    NOT NULL,
+        iso_country       TEXT    NOT NULL,      -- ISO 3166-1 alpha-2
+        iso_region        TEXT,
+        municipality      TEXT,
+        scheduled_service INTEGER NOT NULL,
+        icao_code         TEXT,
+        iata_code         TEXT,
+        gps_code          TEXT,
+        local_code        TEXT,
+        keywords          TEXT,
+        wikipedia_link    TEXT
+      );
+
+      CREATE TABLE countries (
+        code      TEXT PRIMARY KEY,              -- ISO 3166-1 alpha-2
+        name      TEXT NOT NULL,
+        continent TEXT NOT NULL,
+        keywords  TEXT
+      );
+
+      ALTER TABLE airports ADD COLUMN ourairports_id INTEGER;
+      ALTER TABLE airports ADD COLUMN iso_country TEXT;
+      -- 0 until the airport was matched against the current OurAirports snapshot.
+      ALTER TABLE airports ADD COLUMN linked INTEGER NOT NULL DEFAULT 0;
+      CREATE INDEX airports_linked ON airports(linked);
+      CREATE INDEX airports_effective_iso_country ON airports(effective, iso_country);
     `,
   },
 ];

@@ -142,6 +142,7 @@ async function main(): Promise<void> {
   const airports = new AirportDatabaseService({
     databaseFile: path.join(directories.data, FileName.airportDatabase),
     xplaneRoot: installationPath,
+    ourAirportsDirectory: assets.ourAirports,
     logger,
     onStatusChanged: (status) => events.broadcast(ServerEvent.airportDatabase, status),
   });

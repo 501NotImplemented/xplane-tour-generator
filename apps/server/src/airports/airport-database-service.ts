@@ -9,6 +9,10 @@
  * skipped in milliseconds, removed packs are forgotten, and the database
  * then works out which pack's version of each airport X-Plane uses.
  *
+ * The OurAirports snapshot shipped with the application is imported first
+ * when its date is new, and every airport not yet matched to it is matched
+ * at the end of the refresh (type, alternative names, country).
+ *
  * A broken pack file is logged and skipped; it does not stop the refresh.
  * A refresh runs in the background, one at a time: a second request while
  * one runs joins it. Search keeps answering from the previous data.
@@ -22,7 +26,7 @@ import {
   type AirportDetail,
   type AirportSummary,
 } from '@xtour/core';
-import { AirportDatabase, importAptDat } from '@xtour/data';
+import { AirportDatabase, importAptDat, importOurAirports } from '@xtour/data';
 import {
   SceneryPacksFile,
   airportSources,
@@ -37,6 +41,8 @@ const ProgressEverySources = 50;
 export interface AirportDatabaseServiceOptions {
   readonly databaseFile: string;
   readonly xplaneRoot: string | null;
+  /** Folder of the shipped OurAirports snapshot (data/ourairports). */
+  readonly ourAirportsDirectory: string;
   readonly logger: Logger;
   readonly onStatusChanged: (status: AirportDatabaseStatus) => void;
 }
@@ -58,6 +64,7 @@ export class AirportDatabaseService {
       progress: null,
       lastRefresh: null,
       error: null,
+      ourAirportsSnapshot: this.database.ourAirportsSnapshot(),
     };
   }
 
@@ -94,6 +101,7 @@ export class AirportDatabaseService {
     const { logger } = this.options;
     const started = Date.now();
     try {
+      await this.importOurAirports();
       const sources = await this.listSources(root);
       this.update({
         state: AirportDatabaseState.importing,
@@ -165,6 +173,22 @@ export class AirportDatabaseService {
         progress: null,
         error: error instanceof Error ? error.message : String(error),
       });
+    }
+  }
+
+  /**
+   * A broken snapshot is logged and skipped: apt.dat alone still works,
+   * only without OurAirports' names and types.
+   */
+  private async importOurAirports(): Promise<void> {
+    try {
+      const result = await importOurAirports(this.database, this.options.ourAirportsDirectory);
+      if (result.kind === 'imported') {
+        this.options.logger.info(result, 'OurAirports snapshot imported');
+      }
+      this.update({ ourAirportsSnapshot: result.snapshot });
+    } catch (error) {
+      this.options.logger.warn({ err: error }, 'OurAirports snapshot skipped');
     }
   }
 

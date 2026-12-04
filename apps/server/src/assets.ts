@@ -1,6 +1,6 @@
 /**
  * Where the server finds the files it ships with: the built UI, the built-in
- * locales and the tray helper.
+ * locales, the tray helper and the OurAirports snapshot.
  *
  * The same server code runs in three shapes, and each keeps those files in a
  * different place:
@@ -21,6 +21,7 @@ export const AssetLayout = {
   web: 'web',
   locales: 'locales',
   trayHelper: path.join('tray', 'XTourTray.exe'),
+  ourAirports: 'ourairports',
   /** SEA asset listing every other asset key. */
   manifest: 'asset-manifest.json',
   /** Folder under the data directory for extracted assets. */
@@ -31,6 +32,7 @@ export interface AssetPaths {
   readonly webRoot: string;
   readonly builtInLocales: string;
   readonly trayHelper: string;
+  readonly ourAirports: string;
 }
 
 /** Set to true by the bundler (see scripts/build-server.mjs). */
@@ -50,6 +52,7 @@ export async function resolveAssetPaths(dataDirectory: string): Promise<AssetPat
     webRoot: path.join(repositoryRoot, 'apps', 'web', 'dist'),
     builtInLocales: path.join(repositoryRoot, 'locales'),
     trayHelper: path.join(repositoryRoot, 'apps', 'server', 'build', AssetLayout.trayHelper),
+    ourAirports: path.join(repositoryRoot, 'data', 'ourairports'),
   };
 }
 
@@ -58,6 +61,7 @@ function pathsUnder(root: string): AssetPaths {
     webRoot: path.join(root, AssetLayout.web),
     builtInLocales: path.join(root, AssetLayout.locales),
     trayHelper: path.join(root, AssetLayout.trayHelper),
+    ourAirports: path.join(root, AssetLayout.ourAirports),
   };
 }
 

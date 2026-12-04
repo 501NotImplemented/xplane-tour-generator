@@ -46,6 +46,8 @@
     "progress": "Reading scenery packs: {{done}} of {{total}}…",
     "installed": "scenery installed",
     "lastRefresh": "{{sources}} airport files, {{imported}} read again, {{removed}} removed.",
-    "failedPacks": "Could not read: {{packs}}"
+    "failedPacks": "Could not read: {{packs}}",
+    "ourAirports": "Types and other names: OurAirports, snapshot of {{date}}.",
+    "scheduled": "airline service"
   }
 }

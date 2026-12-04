@@ -1,7 +1,7 @@
 // Turns dist/ into one executable with Node's single executable application
 // (SEA) feature (plan, section 2):
 //
-// 1. Every file under dist/web, dist/locales and dist/tray becomes a SEA
+// 1. Every file under dist/web, dist/locales, dist/tray and dist/ourairports becomes a SEA
 //    asset; a manifest asset lists them so the server can extract them.
 // 2. `node --experimental-sea-config` produces the preparation blob.
 // 3. A copy of the running node binary receives the blob (postject).
@@ -25,7 +25,7 @@ const isWindows = process.platform === 'win32';
 const executable = path.join(dist, isWindows ? 'XTourGenerator.exe' : 'xtour-generator');
 
 // Keep in step with AssetLayout in apps/server/src/assets.ts.
-const AssetFolders = ['web', 'locales', 'tray'];
+const AssetFolders = ['web', 'locales', 'tray', 'ourairports'];
 const ManifestKey = 'asset-manifest.json';
 const SeaFuse = 'NODE_SEA_FUSE_fce680ab2cc467b6e072b8b5df1996b2';
 

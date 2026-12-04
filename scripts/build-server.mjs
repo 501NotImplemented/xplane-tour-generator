@@ -5,6 +5,7 @@
 //   dist/web/            the built UI (run `npm run build -w @xtour/web` first)
 //   dist/locales/        built-in translations
 //   dist/tray/           the tray helper, when it has been built (Windows)
+//   dist/ourairports/    the OurAirports snapshot (data/ourairports)
 //
 // CommonJS because Node's single-executable feature runs a CommonJS main script.
 import { build } from 'esbuild';
@@ -37,6 +38,10 @@ const webDist = path.join(root, 'apps', 'web', 'dist');
 if (!existsSync(webDist)) throw new Error('Build the UI first: npm run build -w @xtour/web');
 await cp(webDist, path.join(dist, 'web'), { recursive: true });
 await cp(path.join(root, 'locales'), path.join(dist, 'locales'), { recursive: true });
+await cp(path.join(root, 'data', 'ourairports'), path.join(dist, 'ourairports'), {
+  recursive: true,
+  filter: (source) => !source.endsWith('.md'),
+});
 
 const trayBuild = path.join(root, 'apps', 'server', 'build', 'tray');
 if (existsSync(trayBuild)) await cp(trayBuild, path.join(dist, 'tray'), { recursive: true });

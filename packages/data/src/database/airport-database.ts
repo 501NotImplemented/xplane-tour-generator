@@ -10,6 +10,8 @@ import { DatabaseSync, type StatementSync } from 'node:sqlite';
 import type { AirportDetail, AirportSummary, FrequencyDetail } from '@xtour/core';
 import type { SurfaceCategory } from '../apt-dat/apt-dat.constants';
 import type { AirportKind, AptAirport, RunwayKind } from '../apt-dat/apt-dat-types';
+import { AirportMatcher, type MatchableOurAirport } from '../ourairports/airport-matcher';
+import type { OurAirport, OurCountry } from '../ourairports/ourairports';
 import { foldForSearch, searchWords } from '../search/search-text';
 import { migrate } from './migrations';
 
@@ -35,7 +37,14 @@ export interface AirportImport {
 export const DefaultSearchLimit = 20;
 
 const SummaryColumns = `a.ident, a.kind, a.name, a.latitude, a.longitude, a.icao_code, a.iata_code,
-  a.country_code, a.country_name, a.city, a.closed, a.longest_runway_m, a.installed_scenery`;
+  a.country_code, coalesce(a.country_name, c.name) AS country_name, a.iso_country, a.city,
+  a.closed, a.longest_runway_m, a.installed_scenery, o.type AS airport_type,
+  coalesce(o.scheduled_service, 0) AS scheduled_service`;
+/** Joins SummaryColumns needs; `a` is the airport. */
+const SummaryJoins = `LEFT JOIN ourairports o ON o.id = a.ourairports_id
+  LEFT JOIN countries c ON c.code = a.iso_country`;
+
+const MetadataKey = { ourAirportsSnapshot: 'ourairports.snapshot' } as const;
 
 export class AirportDatabase {
   private readonly database: DatabaseSync;
@@ -89,7 +98,7 @@ export class AirportDatabase {
       const code = query.trim().toUpperCase();
       const exact = this.database
         .prepare(
-          `SELECT ${SummaryColumns} FROM airports a
+          `SELECT ${SummaryColumns} FROM airports a ${SummaryJoins}
            WHERE a.effective = 1
              AND ? IN (a.ident, a.icao_code, a.iata_code, a.faa_code, a.local_code)
            ORDER BY a.closed, a.ident = ? DESC
@@ -104,7 +113,7 @@ export class AirportDatabase {
     const found = this.database
       .prepare(
         `SELECT ${SummaryColumns} FROM airport_search s
-         JOIN airports a ON a.id = s.rowid
+         JOIN airports a ON a.id = s.rowid ${SummaryJoins}
          WHERE airport_search MATCH ? AND a.effective = 1
          ORDER BY a.closed, bm25(airport_search, 10.0, 1.0)
          LIMIT ?`,
@@ -121,8 +130,8 @@ export class AirportDatabase {
     const row = this.database
       .prepare(
         `SELECT ${SummaryColumns}, a.id, a.elevation_ft, a.faa_code, a.local_code,
-                a.region_code, a.state
-         FROM airports a WHERE a.ident = ? AND a.effective = 1`,
+                a.region_code, a.state, o.iso_region, o.wikipedia_link
+         FROM airports a ${SummaryJoins} WHERE a.ident = ? AND a.effective = 1`,
       )
       .get(ident) as (SummaryRow & DetailRow) | undefined;
     if (row === undefined) return undefined;
@@ -149,6 +158,8 @@ export class AirportDatabase {
       localCode: row.local_code,
       regionCode: row.region_code,
       state: row.state,
+      isoRegion: row.iso_region,
+      wikipediaLink: row.wikipedia_link,
       runways: runways.map((runway) => ({
         kind: runway.kind,
         name: runway.name,
@@ -199,6 +210,7 @@ export class AirportDatabase {
         UPDATE airports SET installed_scenery = ident IN (
           SELECT a.ident FROM airports a JOIN data_sources s ON s.id = a.source_id
           WHERE s.kind = 'custom' OR a.gui_label = '3D');`);
+      this.linkOurAirports();
       database.exec('COMMIT');
       return { removedSources };
     } catch (error) {
@@ -206,6 +218,179 @@ export class AirportDatabase {
       throw error;
     }
   }
+
+  /** Date of the OurAirports snapshot in the database, or null. */
+  ourAirportsSnapshot(): string | null {
+    const row = this.database
+      .prepare('SELECT value FROM metadata WHERE key = ?')
+      .get(MetadataKey.ourAirportsSnapshot) as { value: string } | undefined;
+    return row?.value ?? null;
+  }
+
+  /**
+   * Replaces the OurAirports data with a new snapshot. Every airport is
+   * matched again at the next `finishRefresh`.
+   */
+  replaceOurAirports(
+    snapshot: string,
+    airports: readonly OurAirport[],
+    countries: readonly OurCountry[],
+  ): void {
+    const database = this.database;
+    database.exec('BEGIN');
+    try {
+      database.exec('DELETE FROM ourairports; DELETE FROM countries;');
+      const insertAirport = database.prepare(
+        `INSERT OR IGNORE INTO ourairports (id, ident, type, name, latitude, longitude, iso_country,
+           iso_region, municipality, scheduled_service, icao_code, iata_code, gps_code, local_code,
+           keywords, wikipedia_link)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      );
+      for (const a of airports) {
+        insertAirport.run(
+          a.id,
+          a.ident,
+          a.type,
+          a.name,
+          a.latitude,
+          a.longitude,
+          a.isoCountry,
+          a.isoRegion,
+          a.municipality,
+          a.scheduledService ? 1 : 0,
+          a.icaoCode,
+          a.iataCode,
+          a.gpsCode,
+          a.localCode,
+          a.keywords,
+          a.wikipediaLink,
+        );
+      }
+      const insertCountry = database.prepare(
+        'INSERT OR IGNORE INTO countries (code, name, continent, keywords) VALUES (?, ?, ?, ?)',
+      );
+      for (const c of countries) insertCountry.run(c.code, c.name, c.continent, c.keywords);
+      database
+        .prepare('INSERT OR REPLACE INTO metadata (key, value) VALUES (?, ?)')
+        .run(MetadataKey.ourAirportsSnapshot, snapshot);
+      database.exec('UPDATE airports SET linked = 0');
+      database.exec('COMMIT');
+    } catch (error) {
+      database.exec('ROLLBACK');
+      throw error;
+    }
+  }
+
+  /**
+   * Matches every airport not yet matched against the OurAirports snapshot
+   * (see AirportMatcher), and puts the names found there into search.
+   */
+  private linkOurAirports(): void {
+    const database = this.database;
+    const pending = database
+      .prepare(
+        `SELECT id, ident, kind, name, latitude, longitude, icao_code, iata_code, faa_code,
+                local_code, city, state, country_name
+         FROM airports WHERE linked = 0`,
+      )
+      .all() as unknown as LinkRow[];
+    if (pending.length === 0) return;
+
+    const rows = database
+      .prepare(
+        `SELECT id, ident, type, name, latitude, longitude, iso_country AS isoCountry,
+                icao_code AS icaoCode, iata_code AS iataCode, gps_code AS gpsCode,
+                local_code AS localCode, municipality, keywords
+         FROM ourairports`,
+      )
+      .all() as unknown as OurAirportRow[];
+    const matcher = new AirportMatcher(rows);
+    const byId = new Map(rows.map((row) => [row.id, row]));
+    const countries = new Map(
+      (
+        database.prepare('SELECT code, name FROM countries').all() as {
+          code: string;
+          name: string;
+        }[]
+      ).map((country) => [country.code, country.name]),
+    );
+
+    const update = database.prepare(
+      'UPDATE airports SET ourairports_id = ?, iso_country = ?, linked = 1 WHERE id = ?',
+    );
+    const deleteSearch = database.prepare('DELETE FROM airport_search WHERE rowid = ?');
+    const insertSearch = database.prepare(
+      'INSERT INTO airport_search (rowid, codes, names) VALUES (?, ?, ?)',
+    );
+    for (const airport of pending) {
+      const match = matcher.match({
+        ident: airport.ident,
+        kind: airport.kind,
+        latitude: airport.latitude,
+        longitude: airport.longitude,
+        icaoCode: airport.icao_code,
+        faaCode: airport.faa_code,
+        localCode: airport.local_code,
+      });
+      update.run(match.ourAirportId, match.isoCountry, airport.id);
+      const ours = match.ourAirportId === null ? undefined : byId.get(match.ourAirportId);
+      const text = searchText({
+        codes: [
+          airport.ident,
+          airport.icao_code,
+          airport.iata_code,
+          airport.faa_code,
+          airport.local_code,
+          ours?.ident ?? null,
+          ours?.iataCode ?? null,
+          ours?.gpsCode ?? null,
+        ],
+        names: [
+          airport.name,
+          airport.city,
+          airport.state,
+          airport.country_name,
+          ours?.name ?? null,
+          ours?.municipality ?? null,
+          ...(ours?.keywords?.split(',') ?? []),
+          match.isoCountry === null ? null : (countries.get(match.isoCountry) ?? null),
+        ],
+      });
+      deleteSearch.run(airport.id);
+      insertSearch.run(airport.id, text.codes, text.names);
+    }
+  }
+}
+
+interface LinkRow {
+  id: number;
+  ident: string;
+  kind: string;
+  name: string;
+  latitude: number;
+  longitude: number;
+  icao_code: string | null;
+  iata_code: string | null;
+  faa_code: string | null;
+  local_code: string | null;
+  city: string | null;
+  state: string | null;
+  country_name: string | null;
+}
+
+interface OurAirportRow extends MatchableOurAirport {
+  name: string;
+  iataCode: string | null;
+  municipality: string | null;
+  keywords: string | null;
+}
+
+/** The two search columns, folded (see search-text.ts). */
+function searchText(values: {
+  codes: readonly (string | null)[];
+  names: readonly (string | null)[];
+}): { codes: string; names: string } {
+  return { codes: foldList(values.codes), names: foldList(values.names) };
 }
 
 /** Removes a source with its airports, their runways, frequencies and search rows. */
@@ -229,10 +414,13 @@ interface SummaryRow {
   iata_code: string | null;
   country_code: string | null;
   country_name: string | null;
+  iso_country: string | null;
   city: string | null;
   closed: number;
   longest_runway_m: number | null;
   installed_scenery: number;
+  airport_type: string | null;
+  scheduled_service: number;
 }
 
 interface DetailRow {
@@ -242,6 +430,8 @@ interface DetailRow {
   local_code: string | null;
   region_code: string | null;
   state: string | null;
+  iso_region: string | null;
+  wikipedia_link: string | null;
 }
 
 interface RunwayRow {
@@ -263,6 +453,9 @@ function toSummary(row: SummaryRow): AirportSummary {
     iataCode: row.iata_code,
     countryCode: row.country_code,
     countryName: row.country_name,
+    isoCountry: row.iso_country,
+    airportType: row.airport_type,
+    scheduledService: row.scheduled_service !== 0,
     city: row.city,
     closed: row.closed !== 0,
     longestRunwayMeters: row.longest_runway_m,
@@ -385,15 +578,18 @@ class AirportImportTransaction implements AirportImport {
     for (const frequency of airport.frequencies) {
       this.insertFrequency.run(id, frequency.kind, frequency.megahertz, frequency.name);
     }
-    const codes = [
-      airport.ident,
-      airport.icaoCode,
-      airport.iataCode,
-      airport.faaCode,
-      airport.localCode,
-    ];
-    const names = [airport.name, airport.city, airport.state, airport.countryName];
-    this.insertSearch.run(id, foldList(codes), foldList(names));
+    // OurAirports' names are added when the airport is matched (linkOurAirports).
+    const text = searchText({
+      codes: [
+        airport.ident,
+        airport.icaoCode,
+        airport.iataCode,
+        airport.faaCode,
+        airport.localCode,
+      ],
+      names: [airport.name, airport.city, airport.state, airport.countryName],
+    });
+    this.insertSearch.run(id, text.codes, text.names);
   }
 
   commit(): number {
@@ -418,7 +614,6 @@ class AirportImportTransaction implements AirportImport {
 }
 
 function foldList(values: readonly (string | null)[]): string {
-  return [...new Set(values.filter((value): value is string => value !== null))]
-    .map(foldForSearch)
-    .join(' ');
+  const present = values.map((value) => value?.trim() ?? '').filter((value) => value !== '');
+  return [...new Set(present)].map(foldForSearch).join(' ');
 }

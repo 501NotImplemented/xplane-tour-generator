@@ -89,6 +89,9 @@ const zhuliany: AirportSummary = {
   iataCode: 'IEV',
   countryCode: 'UKR',
   countryName: 'Ukraine',
+  isoCountry: 'UA',
+  airportType: 'medium_airport',
+  scheduledService: false,
   city: 'Kiev',
   closed: false,
   longestRunwayMeters: 2310,
@@ -100,6 +103,8 @@ const zhulianyDetail = {
   localCode: null,
   regionCode: 'UK',
   state: 'Kiev',
+  isoRegion: 'UA-30',
+  wikipediaLink: null,
   runways: [],
   frequencies: [],
   sceneryPacks: [{ packName: 'UKKK Zhuliany', kind: 'custom' }],
@@ -110,6 +115,7 @@ const airportStatus: AirportDatabaseStatus = {
   progress: null,
   lastRefresh: null,
   error: null,
+  ourAirportsSnapshot: '2026-12-04',
 };
 const refreshes: boolean[] = [];
 

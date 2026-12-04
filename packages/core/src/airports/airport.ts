@@ -14,9 +14,16 @@ export interface AirportSummary {
   readonly longitude: number;
   readonly icaoCode: string | null;
   readonly iataCode: string | null;
-  /** ISO 3166-1 alpha-3 */
+  /** From apt.dat: usually ISO 3166-1 alpha-3, as the file has it. */
   readonly countryCode: string | null;
+  /** From apt.dat, or else the English name of `isoCountry`. */
   readonly countryName: string | null;
+  /** ISO 3166-1 alpha-2, from OurAirports (the matched entry, or the nearest one). */
+  readonly isoCountry: string | null;
+  /** OurAirports' type: large_airport, medium_airport, small_airport, heliport, ...; null when unmatched. */
+  readonly airportType: string | null;
+  /** OurAirports says it has scheduled airline service. */
+  readonly scheduledService: boolean;
   readonly city: string | null;
   readonly closed: boolean;
   /** Longest land or water runway; null when the airport has only helipads. */
@@ -50,6 +57,9 @@ export interface AirportDetail extends AirportSummary {
   readonly state: string | null;
   readonly runways: readonly RunwayDetail[];
   readonly frequencies: readonly FrequencyDetail[];
+  /** ISO 3166-2 region, e.g. UA-30, from OurAirports. */
+  readonly isoRegion: string | null;
+  readonly wikipediaLink: string | null;
   /** Every source that has this airport, the one X-Plane uses first. */
   readonly sceneryPacks: readonly { readonly packName: string; readonly kind: string }[];
 }
@@ -82,4 +92,6 @@ export interface AirportDatabaseStatus {
     readonly failedSources: readonly string[];
   } | null;
   readonly error: string | null;
+  /** Date (YYYY-MM-DD) of the OurAirports snapshot in use; null before the first import. */
+  readonly ourAirportsSnapshot: string | null;
 }

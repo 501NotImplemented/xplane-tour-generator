@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { AptAirport } from '../../apt-dat/apt-dat-types';
+import type { OurAirport } from '../../ourairports/ourairports';
 import { AirportDatabase, type DataSourceFile } from '../airport-database';
 import { Migrations, userVersion } from '../migrations';
 import { DatabaseSync } from 'node:sqlite';
@@ -268,6 +269,66 @@ describe('AirportDatabase', () => {
       expect(db.airport('EDFE')?.installedScenery).toBe(false);
       expect(db.airport('XNEW')).toBeUndefined();
       expect(db.search('only in old')).toEqual([]);
+    });
+  });
+
+  describe('OurAirports', () => {
+    const kyiv: OurAirport = {
+      id: 6000,
+      ident: 'UKKK',
+      type: 'medium_airport',
+      name: 'Kyiv International Airport (Zhuliany)',
+      latitude: 50.4019,
+      longitude: 30.4497,
+      isoCountry: 'UA',
+      isoRegion: 'UA-30',
+      municipality: 'Kyiv',
+      scheduledService: true,
+      icaoCode: 'UKKK',
+      iataCode: 'IEV',
+      gpsCode: 'UKKK',
+      localCode: null,
+      keywords: 'Міжнародний аеропорт "Київ", Kiev',
+      wikipediaLink: 'https://en.wikipedia.org/wiki/Kyiv_International_Airport_(Zhuliany)',
+    };
+    const ukraine = { code: 'UA', name: 'Ukraine', continent: 'EU', keywords: null };
+
+    it('adds the type, other names and country of the matched entry', () => {
+      const db = openDatabase();
+      db.replaceOurAirports('2026-12-04', [kyiv], [ukraine]);
+      importAll(db, [
+        { ...zhuliany, position: { latitude: 50.4019, longitude: 30.45 } },
+        airport('XUA1', 'Field Without Country', {
+          countryCode: null,
+          countryName: null,
+          position: { latitude: 50.5, longitude: 30.45 },
+        }),
+      ]);
+      expect(db.ourAirportsSnapshot()).toBe('2026-12-04');
+      expect(db.airport('UKKK')).toMatchObject({
+        name: 'Zhuliany',
+        airportType: 'medium_airport',
+        scheduledService: true,
+        isoCountry: 'UA',
+        isoRegion: 'UA-30',
+      });
+      expect(db.search('київ').map((found) => found.ident)).toEqual(['UKKK']);
+      expect(db.search('kyiv intern')[0]?.ident).toBe('UKKK');
+      expect(db.airport('XUA1')).toMatchObject({
+        isoCountry: 'UA',
+        countryName: 'Ukraine',
+        airportType: null,
+      });
+    });
+
+    it('matches every airport again after a new snapshot', () => {
+      const db = openDatabase();
+      importAll(db, [{ ...zhuliany, position: { latitude: 50.4019, longitude: 30.45 } }]);
+      expect(db.airport('UKKK')?.airportType).toBeNull();
+      db.replaceOurAirports('2026-12-04', [kyiv], [ukraine]);
+      db.finishRefresh([source]);
+      expect(db.airport('UKKK')?.airportType).toBe('medium_airport');
+      expect(db.search('київ').map((found) => found.ident)).toEqual(['UKKK']);
     });
   });
 

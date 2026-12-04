@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-04",
+  "source": "https://davidmegginson.github.io/ourairports-data/",
+  "files": {
+    "airports": "airports.csv.gz",
+    "countries": "countries.csv.gz"
+  }
+}
