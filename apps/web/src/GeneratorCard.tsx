@@ -12,7 +12,10 @@ import {
   GeneratorLimit,
   RouteTopology,
   TestPresets,
+  TourLimit,
+  type GeneratorRequest,
   type GeneratorResult,
+  type Tour,
   type RouteCandidate,
   type TestPresetId,
 } from '@xtour/core';
@@ -30,16 +33,27 @@ import {
   type GeneratorForm,
 } from './generator-form';
 import { alternatesText, formatUtc, legDescription, tourDescription } from './route-description';
+import type { DrawnRoute } from './map/route-layers';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
 
+/** "UKKK–UKBI–ZF30–UKKK": the route's idents, a start for the tour's name. */
+function defaultTourName(candidate: RouteCandidate): string {
+  return candidate.airports
+    .map((airport) => airport.ident)
+    .join('–')
+    .slice(0, TourLimit.maxNameLength);
+}
+
 export function GeneratorCard({
   selected,
   onSelect,
+  onSaved,
 }: {
-  selected: RouteCandidate | undefined;
+  selected: DrawnRoute | undefined;
   onSelect: (candidate: RouteCandidate | undefined) => void;
+  onSaved: (tour: Tour) => void;
 }) {
   const { t, i18n } = useTranslation();
   const [form, setForm] = useState<GeneratorForm>(DefaultGeneratorForm);
@@ -243,9 +257,11 @@ export function GeneratorCard({
             <Candidate
               key={index}
               candidate={candidate}
-              topology={result.request.topology}
+              request={result.request}
+              rank={index + 1}
               selected={candidate === selected}
               onSelect={() => onSelect(candidate)}
+              onSaved={onSaved}
             />
           ))}
         </ol>
@@ -256,17 +272,40 @@ export function GeneratorCard({
 
 function Candidate({
   candidate,
-  topology,
+  request,
+  rank,
   selected,
   onSelect,
+  onSaved,
 }: {
   candidate: RouteCandidate;
-  topology: RouteTopology;
+  request: GeneratorRequest;
+  rank: number;
   selected: boolean;
   onSelect: () => void;
+  onSaved: (tour: Tour) => void;
 }) {
   const { t, i18n } = useTranslation();
   const { score } = candidate;
+  const topology = request.topology;
+  const [name, setName] = useState(() => defaultTourName(candidate));
+  const [saving, setSaving] = useState(false);
+  const [saveMessage, setSaveMessage] = useState<{ text: string; error: boolean }>();
+  const save = async (): Promise<void> => {
+    setSaving(true);
+    try {
+      const tour = await api.saveTour(name.trim(), request, rank);
+      setSaveMessage({ text: t(CommonKey.toursSaved, { name: tour.name }), error: false });
+      onSaved(tour);
+    } catch (failure) {
+      setSaveMessage({
+        text: failure instanceof Error ? failure.message : String(failure),
+        error: true,
+      });
+    } finally {
+      setSaving(false);
+    }
+  };
   return (
     <li className={selected ? 'selected' : undefined}>
       <button type="button" className="link" onClick={onSelect}>
@@ -321,6 +360,28 @@ function Candidate({
               </li>
             ))}
           </ol>
+          <form
+            className="save-tour"
+            onSubmit={(event) => {
+              event.preventDefault();
+              void save();
+            }}
+          >
+            <label>
+              {t(CommonKey.toursSaveName)}{' '}
+              <input
+                value={name}
+                maxLength={TourLimit.maxNameLength}
+                onChange={(event) => setName(event.target.value)}
+              />
+            </label>{' '}
+            <button type="submit" disabled={saving || name.trim() === ''}>
+              {t(CommonKey.toursSaveAs)}
+            </button>
+            {saveMessage && (
+              <span className={saveMessage.error ? 'error' : 'muted'}> {saveMessage.text}</span>
+            )}
+          </form>
         </>
       )}
     </li>

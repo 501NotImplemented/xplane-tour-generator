@@ -41,7 +41,11 @@ export const HttpStatus = {
   badRequest: 400,
   forbidden: 403,
   notFound: 404,
+  conflict: 409,
+  payloadTooLarge: 413,
   misdirectedRequest: 421,
+  unprocessable: 422,
+  serviceUnavailable: 503,
 } as const;
 
 /** Command-line switches of the executable. */

@@ -11,6 +11,9 @@ import {
   GeneratorLimit,
   RouteTopology,
   seedFromText,
+  TourEditKind,
+  TourLimit,
+  TourStatus,
   type GeneratorRequest,
 } from '@xtour/core';
 import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
@@ -184,10 +187,17 @@ export const GetAlternatesInput = z.object({
 });
 export type GetAlternatesInput = z.output<typeof GetAlternatesInput>;
 
-// --- save_tour ---------------------------------------------------------------
+// --- tours (M5) -----------------------------------------------------------
+
+const TourId = z.uuid().describe('Tour id (UUID), as list_tours returns it');
+const TourName = z.string().trim().min(1).max(TourLimit.maxNameLength);
+const Tags = z
+  .array(z.string().trim().min(1).max(TourLimit.maxTagLength))
+  .max(TourLimit.maxTags)
+  .describe('Short labels to find the tour by');
 
 export const SaveTourInput = z.object({
-  name: z.string().trim().min(1).max(ApiLimit.maxTourNameLength).describe('Name of the tour'),
+  name: TourName.describe('Name of the tour'),
   request: CompleteGeneratorRequest.describe(
     'The request exactly as generate_candidates returned it (with its seed and plannedAt)',
   ),
@@ -197,5 +207,64 @@ export const SaveTourInput = z.object({
     .min(1)
     .max(GeneratorLimit.maxCandidates)
     .describe('Which candidate to save: 1 is the first one returned'),
+  description: z.string().max(TourLimit.maxDescriptionLength).optional(),
+  tags: Tags.optional(),
 });
 export type SaveTourInput = z.output<typeof SaveTourInput>;
+
+export const ListToursInput = z.object({
+  query: z
+    .string()
+    .max(ApiLimit.maxQueryLength)
+    .optional()
+    .describe('Words of the name, description, tags, airport idents or names'),
+  tag: z.string().max(TourLimit.maxTagLength).optional(),
+  favorite: z.boolean().optional(),
+  status: z.enum(enumValues(TourStatus)).optional(),
+});
+export type ListToursInput = z.output<typeof ListToursInput>;
+
+export const TourIdInput = z.object({ id: TourId });
+export type TourIdInput = z.output<typeof TourIdInput>;
+
+export const CopyTourInput = z.object({
+  id: TourId,
+  name: TourName.optional().describe('Name of the copy; default: the name with " (2)"'),
+});
+export type CopyTourInput = z.output<typeof CopyTourInput>;
+
+export const UpdateTourInput = z.object({
+  id: TourId,
+  name: TourName.optional(),
+  description: z.string().max(TourLimit.maxDescriptionLength).optional(),
+  tags: Tags.optional(),
+  favorite: z.boolean().optional(),
+  plannedAt: Instant.optional().describe('New departure of the first leg; times are recalculated'),
+});
+export type UpdateTourInput = z.output<typeof UpdateTourInput>;
+
+const Position = z.number().int().min(0).max(TourLimit.maxStops);
+
+export const TourEditInput = z.discriminatedUnion('kind', [
+  z.object({
+    kind: z.literal(TourEditKind.add),
+    index: Position.describe('Insert before this position (the count of airports appends)'),
+    ident: Ident,
+  }),
+  z.object({ kind: z.literal(TourEditKind.remove), index: Position }),
+  z.object({ kind: z.literal(TourEditKind.move), from: Position, to: Position }),
+  z.object({ kind: z.literal(TourEditKind.replace), index: Position, ident: Ident }),
+]);
+
+export const EditTourInput = z.object({
+  id: TourId,
+  edits: z
+    .array(TourEditInput)
+    .min(1)
+    .max(ApiLimit.maxEdits)
+    .describe(
+      'Edits applied in order. Positions count the airports from 0: every stop of a ' +
+        'point-to-point tour; for a loop every stop but the return, which follows the departure.',
+    ),
+});
+export type EditTourInput = z.output<typeof EditTourInput>;

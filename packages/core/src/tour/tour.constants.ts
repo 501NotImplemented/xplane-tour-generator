@@ -1,0 +1,98 @@
+/**
+ * Names and limits of the canonical tour format (plan, section 13). The
+ * format is versioned: `schemaVersion` changes only when a reader of an
+ * older version could misread a newer file. Fields reserved for later
+ * phases (rules beyond the MVP, side loops, overfly waypoints, per-leg
+ * booklet text) are part of version 1 already, so later phases add
+ * features without a new version.
+ */
+
+export const TourFormat = {
+  schemaVersion: 1,
+  firstVersion: '1.0.0',
+  /** Extension of a tour package (a zip archive, section 13). */
+  packageExtension: '.xtour',
+  /** Library folder in the application's data folder. */
+  folder: 'tours',
+  /** Earlier versions of edited tours, by tour id. */
+  historyFolder: 'history',
+  /** Deleted tours: moved here, not erased. */
+  trashFolder: 'trash',
+  fileExtension: '.json',
+} as const;
+
+export const TourType = {
+  pointToPoint: 'point-to-point',
+  radialLoop: 'radial-loop',
+  /** One-way delivery flight; its stops carry a classification. */
+  ferry: 'ferry',
+  eventDestination: 'event-destination',
+  /** Made or edited by hand, no topology rule. */
+  free: 'free',
+} as const;
+export type TourType = (typeof TourType)[keyof typeof TourType];
+
+export const StopRole = {
+  departure: 'departure',
+  stop: 'stop',
+  destination: 'destination',
+  /** The last stop of a loop: the departure again. */
+  return: 'return',
+} as const;
+export type StopRole = (typeof StopRole)[keyof typeof StopRole];
+
+/** Who put an airport into the route. */
+export const StopOrigin = {
+  user: 'user',
+  generator: 'generator',
+  import: 'import',
+} as const;
+export type StopOrigin = (typeof StopOrigin)[keyof typeof StopOrigin];
+
+export const LegOrder = {
+  inOrder: 'in-order',
+  anyOrder: 'any-order',
+} as const;
+export type LegOrder = (typeof LegOrder)[keyof typeof LegOrder];
+
+/** What a landing at a listed alternate counts for (section 13, "Tour rules"). */
+export const DiversionCredit = {
+  /** The leg is completed and marked as a diversion (default). */
+  completed: 'completed',
+  refly: 'refly',
+  partial: 'partial',
+} as const;
+export type DiversionCredit = (typeof DiversionCredit)[keyof typeof DiversionCredit];
+
+export const FlightRules = {
+  vfr: 'vfr',
+  ifr: 'ifr',
+  any: 'any',
+} as const;
+export type FlightRules = (typeof FlightRules)[keyof typeof FlightRules];
+
+export const TourStatus = {
+  planned: 'planned',
+  inProgress: 'in-progress',
+  completed: 'completed',
+} as const;
+export type TourStatus = (typeof TourStatus)[keyof typeof TourStatus];
+
+export const TourSource = {
+  generator: 'generator',
+  user: 'user',
+  import: 'import',
+} as const;
+export type TourSource = (typeof TourSource)[keyof typeof TourSource];
+
+export const TourLimit = {
+  maxNameLength: 100,
+  maxDescriptionLength: 4000,
+  maxTags: 20,
+  maxTagLength: 40,
+  /** Airports in a route, the return of a loop included. */
+  maxStops: 60,
+  minStops: 2,
+  maxAuthorLength: 100,
+  maxBookletLength: 20_000,
+} as const;

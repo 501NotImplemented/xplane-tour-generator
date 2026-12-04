@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
-import { TourApi, TourStore, type AirportSource } from '@xtour/api';
+import { TourApi, TourLibrary, type AirportSource } from '@xtour/api';
 import type { AirportDetail, AirportSummary, GeneratorAirport } from '@xtour/core';
 import { ToolName } from '../cli.constants';
 import { createMcpServer } from '../mcp-server';
@@ -49,11 +49,11 @@ async function connect() {
   directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-mcp-'));
   const api = new TourApi({
     airports: source,
-    tours: new TourStore(directory),
+    tours: new TourLibrary(directory, 'test'),
     now: () => new Date('2027-06-15T06:00:00.000Z'),
   });
   const [clientSide, serverSide] = InMemoryTransport.createLinkedPair();
-  await createMcpServer(api).connect(serverSide);
+  await createMcpServer(api, { exportFolder: path.join(directory, 'exports') }).connect(serverSide);
   const client = new Client({ name: 'test', version: '0' });
   await client.connect(clientSide);
   return client;
@@ -104,7 +104,30 @@ describe('MCP server', () => {
       arguments: { name: 'MCP loop', request: generated.request, rank: 1 },
     });
     expect(saved.isError).toBeFalsy();
-    expect(JSON.parse(text(saved))).toMatchObject({ name: 'MCP loop' });
+    const tour = JSON.parse(text(saved)) as { id: string; route: string[] };
+    expect(tour).toMatchObject({ name: 'MCP loop', version: '1.0.0' });
+
+    const listed = await client.callTool({
+      name: ToolName.listTours,
+      arguments: { query: 'loop' },
+    });
+    expect(JSON.parse(text(listed))).toMatchObject({ tours: [{ id: tour.id }] });
+
+    const edited = await client.callTool({
+      name: ToolName.editTour,
+      arguments: { id: tour.id, edits: [{ kind: 'remove', index: 1 }] },
+    });
+    expect(edited.isError).toBeFalsy();
+    const after = JSON.parse(text(edited)) as { route: string[]; version: string };
+    expect(after.route).toHaveLength(tour.route.length - 1);
+    expect(after.version).toBe('1.0.1');
+
+    const exported = await client.callTool({
+      name: ToolName.exportTour,
+      arguments: { id: tour.id, format: 'xtour' },
+    });
+    const files = (JSON.parse(text(exported)) as { files: string[] }).files;
+    expect(files[0]).toMatch(/mcp-loop\.xtour$/);
   });
 
   it('answers a bad request or an unknown airport with an error, not a crash', async () => {

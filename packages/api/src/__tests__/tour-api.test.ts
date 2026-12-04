@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import {
@@ -14,7 +14,8 @@ import type { AirportSource } from '../airport-source';
 import { GenerateCandidatesInput, SaveTourInput } from '../api-inputs';
 import { ProvenanceKind } from '../provenance';
 import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
-import { TourStore } from '../tour-store';
+import { TourLibrary } from '../tour-library';
+import { readPackage, writePackage } from '../tour-package';
 
 /** A 900 m grass strip; a grid of them 0.5° apart around 49°N 30°E. */
 function field(ident: string, latitude: number, longitude: number): GeneratorAirport {
@@ -59,6 +60,35 @@ let directory: string | undefined;
 afterEach(async () => {
   if (directory) await rm(directory, { recursive: true, force: true });
 });
+
+const present = <T>(value: T | undefined): T => {
+  if (value === undefined) throw new Error('missing');
+  return value;
+};
+
+const loopRequest = GenerateCandidatesInput.parse({
+  topology: RouteTopology.radialLoop,
+  departure: 'G55',
+  stops: 3,
+  aircraftClass: AircraftClassId.lightPiston,
+  seed: 7,
+  plannedAt: '2027-06-15T06:00:00Z',
+});
+
+let ids = 0;
+async function withLibrary() {
+  directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+  const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+  let tick = 0;
+  const api = new TourApi({
+    airports: source,
+    tours: library,
+    // Each call a second later, so the library's order is fixed.
+    now: () => new Date(now.getTime() + (tick += 1) * 1000),
+    newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+  });
+  return { api, library };
+}
 
 describe('tour API', () => {
   it('searches and cites its sources', () => {
@@ -115,29 +145,136 @@ describe('tour API', () => {
   });
 
   it('saves the candidate the engine makes again, never one sent by the caller', async () => {
-    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
-    const api = new TourApi({
-      airports: source,
-      tours: new TourStore(directory),
-      now: () => now,
-    });
-    const generated = api.generateCandidates(
-      GenerateCandidatesInput.parse({
-        topology: RouteTopology.radialLoop,
-        departure: 'G55',
-        stops: 3,
-        aircraftClass: AircraftClassId.lightPiston,
-        seed: 7,
-      }),
-    );
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
     const input = SaveTourInput.parse({ name: 'Grid loop', request: generated.request, rank: 2 });
-    const saved = await api.saveTour(input);
-    expect(saved.tour.candidate).toEqual(generated.candidates[1]);
-    const file = JSON.parse(await readFile(saved.file, 'utf8')) as { format: string; rank: number };
-    expect(file).toMatchObject({ format: 'xtour-draft', rank: 2 });
+    const { tour } = await api.saveTour(input);
+    const candidate = present(generated.candidates[1]);
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(
+      candidate.airports.map((airport) => airport.ident),
+    );
+    expect(tour.legs).toEqual(
+      candidate.legs.map((leg) => ({ ...leg, waypoints: [], rules: null, booklet: null })),
+    );
+    expect(tour).toMatchObject({ type: 'radial-loop', version: '1.0.0', generation: { rank: 2 } });
+    expect(tour.stops.at(-1)?.role).toBe('return');
     await expect(api.saveTour({ ...input, rank: 10 })).rejects.toMatchObject({
       code: ApiErrorCode.noSuchCandidate,
     });
+  });
+
+  it('edits a route and works every figure out again, keeping the old version', async () => {
+    const { api, library } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Edit me', request: generated.request, rank: 1 }),
+    );
+    const before = tour.stops.map((stop) => stop.ident);
+    const { tour: edited } = await api.editTour({
+      id: tour.id,
+      edits: [
+        { kind: 'replace', index: 1, ident: 'G44' },
+        { kind: 'move', from: 1, to: 2 },
+      ],
+    });
+    const after = edited.stops.map((stop) => stop.ident);
+    expect(after[2]).toBe('G44');
+    expect(after[0]).toBe(after.at(-1));
+    expect(after).not.toEqual(before);
+    expect(edited.legs).toHaveLength(after.length - 1);
+    expect(edited.legs[1]?.to).toBe('G44');
+    expect(edited.generation?.edited).toBe(true);
+    expect(edited.version).toBe('1.0.1');
+    expect(edited.stops.find((stop) => stop.ident === 'G44')?.origin).toBe('user');
+    expect(await library.history(tour.id)).toHaveLength(1);
+
+    await expect(
+      api.editTour({ id: tour.id, edits: [{ kind: 'replace', index: 0, ident: 'NONE' }] }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
+    await expect(
+      api.editTour({ id: tour.id, edits: [{ kind: 'remove', index: 9 }] }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badEdit });
+  });
+
+  it('copies, updates, lists and deletes tours', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Base', request: generated.request, rank: 1, tags: ['grid'] }),
+    );
+    const { tour: copy } = await api.copyTour({ id: tour.id });
+    expect(copy.id).not.toBe(tour.id);
+    expect(copy.name).toBe('Base (2)');
+    const { tour: updated } = await api.updateTour({
+      id: copy.id,
+      favorite: true,
+      plannedAt: '2027-12-15T06:00:00Z',
+    });
+    expect(updated.legs[0]?.departAt.startsWith('2027-12-15')).toBe(true);
+    const listed = await api.listTours({});
+    expect(listed.tours.map((summary) => summary.id)).toEqual([copy.id, tour.id]);
+    expect((await api.listTours({ tag: 'GRID' })).tours).toHaveLength(2);
+    expect((await api.listTours({ favorite: true })).tours).toHaveLength(1);
+    await api.removeTour({ id: copy.id });
+    expect((await api.listTours({})).tours).toHaveLength(1);
+    await expect(api.getTour({ id: copy.id })).rejects.toMatchObject({
+      code: ApiErrorCode.noSuchTour,
+    });
+  });
+
+  it('writes one FMS plan per leg', async () => {
+    const { api, library } = await withLibrary();
+    const folder = path.join(present(directory), 'X-Plane 12', 'Output', 'FMS plans');
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Grid loop', request: generated.request, rank: 1 }),
+    );
+    const result = await api.exportFms({ id: tour.id, folder });
+    expect(result.files).toHaveLength(tour.legs.length);
+    expect((await readdir(folder))[0]).toMatch(/^grid-loop-01-G55-G\d\d\.fms$/);
+    const first = await readFile(present(result.files[0]), 'utf8');
+    expect(first).toContain('ADEP G55');
+    const withoutXPlane = new TourApi({ airports: source, tours: library });
+    await expect(withoutXPlane.exportFms({ id: tour.id })).rejects.toMatchObject({
+      code: ApiErrorCode.noFmsFolder,
+    });
+  });
+
+  it('imports a package: new, newer version, or a copy, with warnings', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Shared', request: generated.request, rank: 1 }),
+    );
+    const { bytes } = await api.exportPackage({ id: tour.id });
+    expect(readPackage(bytes).tour.id).toBe(tour.id);
+
+    const again = await api.importPackage(bytes);
+    expect(again.action).toBe('copied');
+    expect(again.tour.id).not.toBe(tour.id);
+    expect(again.warnings.map((warning) => warning.code)).toContain('no-scenery');
+
+    const newer = { ...tour, version: '1.1.0', name: 'Shared, revised' };
+    const replaced = await api.importPackage(writePackage(newer, { now, cycleAt: now }));
+    expect(replaced.action).toBe('replaced');
+    expect((await api.getTour({ id: tour.id })).tour.name).toBe('Shared, revised');
+
+    const elsewhere = {
+      ...tour,
+      id: '00000000-0000-4000-8000-000000000001',
+      stops: tour.stops.map((stop, index) => (index === 1 ? { ...stop, ident: 'GONE' } : stop)),
+      legs: tour.legs.map((leg, index) =>
+        index === 0 ? { ...leg, to: 'GONE' } : index === 1 ? { ...leg, from: 'GONE' } : leg,
+      ),
+    };
+    const unresolved = await api.importPackage(writePackage(elsewhere, { now, cycleAt: now }));
+    expect(unresolved.action).toBe('created');
+    expect(unresolved.warnings).toEqual(
+      expect.arrayContaining([
+        { code: 'unresolved-airport', ident: 'GONE' },
+        { code: 'not-recalculated' },
+      ]),
+    );
   });
 
   it('offers no saving without a tour store', async () => {

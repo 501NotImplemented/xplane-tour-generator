@@ -1,30 +1,54 @@
 /**
- * The minimal MCP server (plan, section 23.1; milestone M4): the five tools
- * of Phase 1 over the application API, for Claude Code and other MCP
- * clients. Tool inputs are the API's own Zod schemas, so a model is held to
+ * The MCP server (plan, section 23.1): the five tools of Phase 1 (M4) and
+ * the tour tools of M5 over the application API, for Claude Code and other
+ * MCP clients. Tool inputs are the API's own Zod schemas, so a model is held to
  * the same rules as the UI; results are JSON with their provenance.
  *
  * Candidates are sent with slim airports (no runway lists): the model needs
  * names, places and status, and every token of a long route counts.
  */
+import { mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { z } from 'zod';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js';
 import {
   ApiError,
+  CopyTourInput,
+  EditTourInput,
   GenerateCandidatesInput,
   GetAirportInput,
   GetAlternatesInput,
+  ListToursInput,
   SaveTourInput,
   SearchAirportsInput,
+  TourIdInput,
+  UpdateTourInput,
   type GenerateCandidatesResult,
   type TourApi,
 } from '@xtour/api';
-import { Application, type GeneratorAirport, type RouteCandidate } from '@xtour/core';
+import { Application, type GeneratorAirport, type RouteCandidate, type Tour } from '@xtour/core';
 import { Instructions, McpServerName, ToolName } from './cli.constants';
 
 const reading = { readOnlyHint: true, openWorldHint: false } as const;
+const writing = { readOnlyHint: false, destructiveHint: false, idempotentHint: false } as const;
 
-export function createMcpServer(api: TourApi): McpServer {
+const ExportFormat = { fms: 'fms', xtour: 'xtour' } as const;
+const ExportTourInput = TourIdInput.extend({
+  format: z
+    .enum([ExportFormat.fms, ExportFormat.xtour])
+    .describe(
+      "fms: one X-Plane flight plan per leg into X-Plane's Output/FMS plans; " +
+        'xtour: the tour as a .xtour package in the exports folder',
+    ),
+});
+
+export interface McpServerOptions {
+  /** Where export_tour puts `.xtour` packages. */
+  readonly exportFolder?: string;
+}
+
+export function createMcpServer(api: TourApi, options: McpServerOptions = {}): McpServer {
   const server = new McpServer(
     { name: McpServerName, version: Application.version },
     { instructions: Instructions },
@@ -85,24 +109,99 @@ export function createMcpServer(api: TourApi): McpServer {
     {
       title: 'Save tour',
       description:
-        'Saves candidate number `rank` of a request as a new tour file; never overwrites. ' +
-        'Pass the request exactly as generate_candidates returned it.',
+        'Saves candidate number `rank` of a request as a new tour in the library; never ' +
+        'overwrites. Pass the request exactly as generate_candidates returned it.',
       inputSchema: SaveTourInput,
-      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false },
+      annotations: writing,
     },
-    async (input) => {
-      try {
-        const saved = await api.saveTour(input);
-        return json({
-          file: saved.file,
-          name: saved.tour.name,
-          savedAt: saved.tour.savedAt,
-          route: saved.tour.candidate.airports.map((airport) => airport.ident),
-        });
-      } catch (error) {
-        return failure(error);
-      }
+    (input) => answerLater(async () => brief((await api.saveTour(input)).tour)),
+  );
+
+  server.registerTool(
+    ToolName.listTours,
+    {
+      title: 'List tours',
+      description:
+        'Tours in the library (favorites first, then the latest changed), with their route ' +
+        'idents, length and status. Filter by words, tag, favorite or status.',
+      inputSchema: ListToursInput,
+      annotations: reading,
     },
+    (input) => answerLater(() => api.listTours(input)),
+  );
+
+  server.registerTool(
+    ToolName.getTour,
+    {
+      title: 'Get tour',
+      description:
+        'A whole tour: stops, legs (UTC times, courses, alternates), rules, warnings, ' +
+        'score and provenance.',
+      inputSchema: TourIdInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => (await api.getTour(input)).tour),
+  );
+
+  server.registerTool(
+    ToolName.editTour,
+    {
+      title: 'Edit tour route',
+      description:
+        'Adds, removes, moves or replaces stops of a tour; legs, times, alternates, ' +
+        'warnings and score are worked out again. The version replaced is kept in the ' +
+        "library's history.",
+      inputSchema: EditTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => brief((await api.editTour(input)).tour)),
+  );
+
+  server.registerTool(
+    ToolName.updateTour,
+    {
+      title: 'Update tour',
+      description:
+        'Changes name, description, tags, favorite or the planned departure (times are ' +
+        'worked out again). The version replaced is kept in the history.',
+      inputSchema: UpdateTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => brief((await api.updateTour(input)).tour)),
+  );
+
+  server.registerTool(
+    ToolName.copyTour,
+    {
+      title: 'Copy tour',
+      description: 'A copy of a tour under a new id, for a variant; the original stays.',
+      inputSchema: CopyTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => brief((await api.copyTour(input)).tour)),
+  );
+
+  server.registerTool(
+    ToolName.exportTour,
+    {
+      title: 'Export tour',
+      description:
+        "Writes the tour's X-Plane FMS plans (one per leg) or its .xtour package and " +
+        'returns the file paths.',
+      inputSchema: ExportTourInput,
+      annotations: { ...writing, idempotentHint: true },
+    },
+    (input) =>
+      answerLater(async () => {
+        if (input.format === ExportFormat.fms) return api.exportFms({ id: input.id });
+        const folder = options.exportFolder;
+        if (folder === undefined) throw new Error('No export folder is set.');
+        const { name, bytes } = await api.exportPackage({ id: input.id });
+        await mkdir(folder, { recursive: true });
+        const file = path.join(folder, name);
+        await writeFile(file, bytes);
+        return { folder, files: [file] };
+      }),
   );
 
   return server;
@@ -114,6 +213,27 @@ function answer(work: () => unknown): CallToolResult {
   } catch (error) {
     return failure(error);
   }
+}
+
+async function answerLater(work: () => Promise<unknown>): Promise<CallToolResult> {
+  try {
+    return json(await work());
+  } catch (error) {
+    return failure(error);
+  }
+}
+
+/** What a write tool returns: enough to name the tour and see its route. */
+export function brief(tour: Tour) {
+  return {
+    id: tour.id,
+    version: tour.version,
+    name: tour.name,
+    route: tour.stops.map((stop) => stop.ident),
+    totalNm: tour.totals.totalNm,
+    days: tour.totals.days,
+    warnings: tour.warnings,
+  };
 }
 
 function json(value: unknown): CallToolResult {

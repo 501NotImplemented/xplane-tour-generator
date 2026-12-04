@@ -1,0 +1,519 @@
+/**
+ * The tour library (M5): the saved tours with search and favorites, import
+ * of `.xtour` packages, and the open tour with its editor: details, the
+ * departure time, the stops (move, remove, replace, add), legs with
+ * alternates, warnings, FMS export, the package download, copy and delete.
+ * The open tour is drawn on the map of the Airports card.
+ */
+import { useCallback, useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import {
+  CommonKey,
+  TourEditKind,
+  TourLimit,
+  editableIdents,
+  isLoopType,
+  type Tour,
+  type TourEdit,
+  type TourSummary,
+} from '@xtour/core';
+import { api, type ImportWarning, type TourListing } from './api-client';
+import { routeStops, warningText } from './generator-form';
+import type { DrawnRoute } from './map/route-layers';
+import { alternatesText, legDescription, tourDescription } from './route-description';
+import {
+  describedTour,
+  drawnTour,
+  fromDateTimeLocal,
+  importText,
+  importWarningText,
+  parseTags,
+  statusText,
+  toDateTimeLocal,
+  topologyOf,
+} from './tour-view';
+
+interface Message {
+  readonly text: string;
+  readonly error?: boolean;
+  readonly details?: readonly string[];
+}
+
+/** Wait this long after typing before searching. */
+const SearchDelayMs = 200;
+
+const errorText = (failure: unknown): string =>
+  failure instanceof Error ? failure.message : String(failure);
+
+export function ToursCard({
+  openId,
+  onOpen,
+  onShow,
+  revision,
+}: {
+  /** The tour to open (a saved candidate, for example). */
+  openId: string | undefined;
+  onOpen: (id: string | undefined) => void;
+  /** Draws the open tour on the map, or clears it. */
+  onShow: (route: DrawnRoute | undefined) => void;
+  /** Changes when tours were saved elsewhere: the list is read again. */
+  revision: number;
+}) {
+  const { t } = useTranslation();
+  const [query, setQuery] = useState('');
+  const [favoritesOnly, setFavoritesOnly] = useState(false);
+  const [listing, setListing] = useState<TourListing>();
+  const [tour, setTour] = useState<Tour>();
+  const [message, setMessage] = useState<Message>();
+  const [changes, setChanges] = useState(0);
+
+  useEffect(() => {
+    const timer = setTimeout(
+      () => {
+        api
+          .listTours(query, favoritesOnly)
+          .then(setListing, (failure: unknown) =>
+            setMessage({ text: errorText(failure), error: true }),
+          );
+      },
+      query === '' ? 0 : SearchDelayMs,
+    );
+    return () => clearTimeout(timer);
+  }, [query, favoritesOnly, revision, changes]);
+
+  useEffect(() => {
+    if (openId === undefined) {
+      setTour(undefined);
+      return;
+    }
+    api.tour(openId).then(
+      (opened) => {
+        setTour(opened);
+        onShow(drawnTour(opened));
+      },
+      (failure: unknown) => setMessage({ text: errorText(failure), error: true }),
+    );
+  }, [openId, onShow]);
+
+  const changed = useCallback(
+    (next: Tour) => {
+      setTour(next);
+      onShow(drawnTour(next));
+      setChanges((count) => count + 1);
+    },
+    [onShow],
+  );
+
+  const close = (): void => {
+    onOpen(undefined);
+    onShow(undefined);
+  };
+
+  const importFile = async (file: File): Promise<void> => {
+    try {
+      const result = await api.importPackage(file);
+      setMessage({
+        text: importText(result, t),
+        details: result.warnings.map((warning: ImportWarning) => importWarningText(warning, t)),
+      });
+      setChanges((count) => count + 1);
+      onOpen(result.tour.id);
+    } catch (failure) {
+      setMessage({ text: errorText(failure), error: true });
+    }
+  };
+
+  const problems = listing?.problems ?? [];
+  return (
+    <section className="card tours">
+      <h2>{t(CommonKey.toursTitle)}</h2>
+      <div className="tours-toolbar">
+        <input
+          type="search"
+          placeholder={t(CommonKey.toursSearch)}
+          aria-label={t(CommonKey.toursSearch)}
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+        />{' '}
+        <label>
+          <input
+            type="checkbox"
+            checked={favoritesOnly}
+            onChange={(event) => setFavoritesOnly(event.target.checked)}
+          />{' '}
+          {t(CommonKey.toursFavoritesOnly)}
+        </label>{' '}
+        <label className="file-button">
+          {t(CommonKey.toursImport)}
+          <input
+            type="file"
+            accept=".xtour"
+            onChange={(event) => {
+              const file = event.target.files?.[0];
+              event.target.value = '';
+              if (file) void importFile(file);
+            }}
+          />
+        </label>
+      </div>
+      {message && (
+        <div className={message.error ? 'error' : 'muted'} role="status">
+          {message.text}
+          {message.details && message.details.length > 0 && (
+            <ul>
+              {message.details.map((detail, index) => (
+                <li key={index}>{detail}</li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
+      {problems.length > 0 && (
+        <p className="error">
+          {t(CommonKey.toursProblems, {
+            count: problems.length,
+            files: problems.map((problem) => problem.file).join(', '),
+          })}
+        </p>
+      )}
+      {listing && listing.tours.length === 0 && (
+        <p className="muted">
+          {query === '' && !favoritesOnly ? t(CommonKey.toursEmpty) : t(CommonKey.toursNoMatch)}
+        </p>
+      )}
+      {listing && listing.tours.length > 0 && (
+        <ul className="tour-list">
+          {listing.tours.map((summary) => (
+            <TourRow
+              key={summary.id}
+              summary={summary}
+              open={summary.id === tour?.id}
+              onOpen={() => onOpen(summary.id)}
+            />
+          ))}
+        </ul>
+      )}
+      {tour && (
+        <TourEditor
+          key={tour.id}
+          tour={tour}
+          onChanged={changed}
+          onMessage={setMessage}
+          onOpen={onOpen}
+          onClose={close}
+          onRemoved={() => {
+            close();
+            setChanges((count) => count + 1);
+          }}
+        />
+      )}
+    </section>
+  );
+}
+
+function TourRow({
+  summary,
+  open,
+  onOpen,
+}: {
+  summary: TourSummary;
+  open: boolean;
+  onOpen: () => void;
+}) {
+  const { t } = useTranslation();
+  return (
+    <li className={open ? 'selected' : undefined}>
+      <button type="button" className="link" onClick={onOpen}>
+        {summary.favorite && '★ '}
+        {summary.name}
+      </button>
+      <span className="muted">
+        {' · '}
+        <code>{summary.route.join(' ')}</code>
+        {' · '}
+        {t(CommonKey.generatorSummary, {
+          count: summary.legs,
+          distance: Math.round(summary.totalNm),
+        })}
+        {' · '}
+        {statusText(summary.status, t)}
+        {summary.tags.length > 0 && ` · ${summary.tags.join(', ')}`}
+      </span>
+    </li>
+  );
+}
+
+function TourEditor({
+  tour,
+  onChanged,
+  onMessage,
+  onOpen,
+  onClose,
+  onRemoved,
+}: {
+  tour: Tour;
+  onChanged: (tour: Tour) => void;
+  onMessage: (message: Message | undefined) => void;
+  onOpen: (id: string) => void;
+  onClose: () => void;
+  onRemoved: () => void;
+}) {
+  const { t, i18n } = useTranslation();
+  const [busy, setBusy] = useState(false);
+  const [name, setName] = useState(tour.name);
+  const [description, setDescription] = useState(tour.description);
+  const [tags, setTags] = useState(tour.tags.join(', '));
+  const [plannedAt, setPlannedAt] = useState(toDateTimeLocal(tour.plannedAt));
+  const [ident, setIdent] = useState('');
+  const [addAt, setAddAt] = useState(-1);
+
+  const editable = editableIdents(tour);
+  const loop = isLoopType(tour.type);
+  const names = routeStops({ airports: tour.stops });
+
+  const run = async (work: () => Promise<void>): Promise<void> => {
+    setBusy(true);
+    onMessage(undefined);
+    try {
+      await work();
+    } catch (failure) {
+      onMessage({ text: errorText(failure), error: true });
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const edit = (edits: TourEdit[]): Promise<void> =>
+    run(async () => onChanged(await api.editTour(tour.id, edits)));
+
+  const saveDetails = (): Promise<void> =>
+    run(async () => {
+      const time = fromDateTimeLocal(plannedAt);
+      onChanged(
+        await api.updateTour(tour.id, {
+          name: name.trim(),
+          description,
+          tags: parseTags(tags),
+          ...(time === undefined || time === tour.plannedAt ? {} : { plannedAt: time }),
+        }),
+      );
+    });
+
+  const newIdent = ident.trim().toUpperCase();
+  return (
+    <div className="tour-editor">
+      <h3>
+        {tour.favorite && '★ '}
+        {tour.name}{' '}
+        <span className="muted">
+          {t(CommonKey.toursVersion, { version: tour.version })}
+          {tour.generation?.edited === true && ` · ${t(CommonKey.toursEdited)}`}
+        </span>
+      </h3>
+      <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
+      {tour.warnings.length > 0 && (
+        <ul className="warnings">
+          {tour.warnings.map((warning, index) => (
+            <li key={index} className="error">
+              {warningText(warning, t)}
+            </li>
+          ))}
+        </ul>
+      )}
+
+      <div className="tour-actions">
+        <button
+          type="button"
+          disabled={busy}
+          onClick={() =>
+            void run(async () =>
+              onChanged(await api.updateTour(tour.id, { favorite: !tour.favorite })),
+            )
+          }
+        >
+          {tour.favorite ? '★' : '☆'} {t(CommonKey.toursFavorite)}
+        </button>{' '}
+        <button
+          type="button"
+          disabled={busy}
+          onClick={() =>
+            void run(async () => {
+              const result = await api.exportFms(tour.id);
+              onMessage({
+                text: t(CommonKey.toursExportedFms, {
+                  count: result.files.length,
+                  folder: result.folder,
+                }),
+              });
+            })
+          }
+        >
+          {t(CommonKey.toursExportFms)}
+        </button>{' '}
+        <a className="button" href={api.packageUrl(tour.id)} download>
+          {t(CommonKey.toursDownloadPackage)}
+        </a>{' '}
+        <button
+          type="button"
+          disabled={busy}
+          onClick={() =>
+            void run(async () => {
+              // Shows the copy and reads the list again (it has one more tour).
+              const copy = await api.copyTour(tour.id);
+              onChanged(copy);
+              onOpen(copy.id);
+            })
+          }
+        >
+          {t(CommonKey.toursCopy)}
+        </button>{' '}
+        <button
+          type="button"
+          disabled={busy}
+          onClick={() => {
+            if (!window.confirm(t(CommonKey.toursDeleteConfirm, { name: tour.name }))) return;
+            void run(async () => {
+              await api.deleteTour(tour.id);
+              onRemoved();
+            });
+          }}
+        >
+          {t(CommonKey.toursDelete)}
+        </button>{' '}
+        <button type="button" onClick={onClose}>
+          {t(CommonKey.toursClose)}
+        </button>
+      </div>
+
+      <h4>{t(CommonKey.toursStops)}</h4>
+      <ol className="tour-stops" start={0}>
+        {editable.map((stopIdent, index) => (
+          <li key={`${index}-${stopIdent}`}>
+            <code>{stopIdent}</code>
+            <span className="route-name"> {names[index]?.name}</span>{' '}
+            <span className="stop-buttons">
+              <button
+                type="button"
+                title={t(CommonKey.toursMoveUp)}
+                aria-label={t(CommonKey.toursMoveUp)}
+                disabled={busy || index === 0}
+                onClick={() => void edit([{ kind: TourEditKind.move, from: index, to: index - 1 }])}
+              >
+                ↑
+              </button>
+              <button
+                type="button"
+                title={t(CommonKey.toursMoveDown)}
+                aria-label={t(CommonKey.toursMoveDown)}
+                disabled={busy || index === editable.length - 1}
+                onClick={() => void edit([{ kind: TourEditKind.move, from: index, to: index + 1 }])}
+              >
+                ↓
+              </button>
+              <button
+                type="button"
+                title={t(CommonKey.toursRemove)}
+                aria-label={t(CommonKey.toursRemove)}
+                disabled={busy}
+                onClick={() => void edit([{ kind: TourEditKind.remove, index }])}
+              >
+                ✕
+              </button>
+              <button
+                type="button"
+                disabled={busy || newIdent === ''}
+                onClick={() => void edit([{ kind: TourEditKind.replace, index, ident: newIdent }])}
+              >
+                {t(CommonKey.toursReplace)} {newIdent}
+              </button>
+            </span>
+          </li>
+        ))}
+        {loop && (
+          <li className="muted">{t(CommonKey.toursReturnStop, { ident: editable[0] ?? '' })}</li>
+        )}
+      </ol>
+      <form
+        className="add-stop"
+        onSubmit={(event) => {
+          event.preventDefault();
+          const index = addAt < 0 ? editable.length : addAt;
+          void edit([{ kind: TourEditKind.add, index, ident: newIdent }]);
+        }}
+      >
+        <input
+          aria-label={t(CommonKey.toursIdent)}
+          placeholder={t(CommonKey.toursIdent)}
+          value={ident}
+          size={8}
+          onChange={(event) => setIdent(event.target.value)}
+        />{' '}
+        <select value={addAt} onChange={(event) => setAddAt(Number(event.target.value))}>
+          {editable.map((stopIdent, index) => (
+            <option key={index} value={index}>
+              {t(CommonKey.toursAddBefore, { ident: stopIdent })}
+            </option>
+          ))}
+          <option value={-1}>{t(CommonKey.toursAddAtEnd)}</option>
+        </select>{' '}
+        <button type="submit" disabled={busy || newIdent === ''}>
+          {t(CommonKey.toursAddStop)}
+        </button>
+      </form>
+
+      <h4>{t(CommonKey.toursLegs)}</h4>
+      <ol className="legs">
+        {tour.legs.map((leg, index) => (
+          <li key={index}>
+            {legDescription(leg, { airports: tour.stops }, t, i18n.language)}
+            <span className="muted">
+              {' · '}
+              {alternatesText(leg, t)}
+            </span>
+          </li>
+        ))}
+      </ol>
+
+      <form
+        className="tour-details"
+        onSubmit={(event) => {
+          event.preventDefault();
+          void saveDetails();
+        }}
+      >
+        <label>
+          {t(CommonKey.toursName)}{' '}
+          <input
+            value={name}
+            maxLength={TourLimit.maxNameLength}
+            onChange={(event) => setName(event.target.value)}
+          />
+        </label>
+        <label>
+          {t(CommonKey.toursPlannedAt)}{' '}
+          <input
+            type="datetime-local"
+            value={plannedAt}
+            onChange={(event) => setPlannedAt(event.target.value)}
+          />
+        </label>
+        <label>
+          {t(CommonKey.toursTags)}{' '}
+          <input value={tags} onChange={(event) => setTags(event.target.value)} />
+        </label>
+        <label>
+          {t(CommonKey.toursDescription)}
+          <textarea
+            value={description}
+            rows={3}
+            maxLength={TourLimit.maxDescriptionLength}
+            onChange={(event) => setDescription(event.target.value)}
+          />
+        </label>
+        <button type="submit" disabled={busy || name.trim() === ''}>
+          {t(CommonKey.toursSaveDetails)}
+        </button>
+      </form>
+    </div>
+  );
+}

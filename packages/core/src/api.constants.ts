@@ -22,7 +22,19 @@ export const ApiPath = {
   airportMap: '/api/airport-map',
   ourAirportsUpdate: '/api/airport-database/ourairports-update',
   generatorCandidates: '/api/generator/candidates',
+  tours: '/api/tours',
+  tourImport: '/api/tours/import',
+  tour: '/api/tours/:id',
+  tourEdits: '/api/tours/:id/edits',
+  tourCopy: '/api/tours/:id/copy',
+  tourFms: '/api/tours/:id/fms',
+  tourPackage: '/api/tours/:id/package',
 } as const;
+
+/** Path of one tour, or of an operation on it (`ApiPath.tourEdits`, …). */
+export function tourPath(id: string, path: string = ApiPath.tour): string {
+  return path.replace(':id', encodeURIComponent(id));
+}
 
 /** Path of one airport's details. */
 export function airportPath(ident: string): string {

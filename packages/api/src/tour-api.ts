@@ -7,33 +7,60 @@
  * Saving does not take a route from the caller: it takes the request and
  * the rank, and makes the candidate again (the generator is deterministic
  * for a seed and a time). A saved route is therefore always one the engine
- * produced, never one a client edited or invented.
+ * produced, never one a client edited or invented. Edits (M5) name
+ * airports; every figure of the edited route is worked out here again.
  */
+import { randomUUID } from 'node:crypto';
+import { mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
 import {
   AircraftClasses,
+  Application,
   GeneratorLimit,
+  TourEditError,
+  TourEditKind,
   alternatesNear,
+  applyEdits,
+  buildRoute,
   canBeAlternate,
+  editableIdents,
+  fileSlug,
   generateRoutes,
+  isLoopType,
   magneticVariation,
+  rerouteTour,
+  routeContext,
+  tourFms,
+  tourFromCandidate,
+  userChosen,
   type Alternate,
   type AirportDetail,
   type AirportSearchFilters,
   type AirportSummary,
+  type GeneratorAirport,
   type GeneratorResult,
+  type Tour,
+  type TourProvenance,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import {
   toGeneratorRequest,
+  type CopyTourInput,
+  type EditTourInput,
   type GenerateCandidatesInput,
   type GetAirportInput,
   type GetAlternatesInput,
+  type ListToursInput,
   type SaveTourInput,
   type SearchAirportsInput,
+  type TourIdInput,
+  type UpdateTourInput,
 } from './api-inputs';
-import { ApiLimit, TourDraftFormat } from './api.constants';
+import { ApiLimit } from './api.constants';
 import { calculatedRoutes, sourcedAirports, type Provenance } from './provenance';
-import { TourDraftApplication, type TourDraft, type TourStore } from './tour-store';
+import { cleanText } from './tour-schema';
+import type { TourLibrary, TourListing } from './tour-library';
+import { readPackage, writePackage } from './tour-package';
 
 export const ApiErrorCode = {
   notFound: 'not-found',
@@ -41,6 +68,10 @@ export const ApiErrorCode = {
   notUsable: 'not-usable',
   noSuchCandidate: 'no-such-candidate',
   noTourStore: 'no-tour-store',
+  noSuchTour: 'no-such-tour',
+  badEdit: 'bad-edit',
+  /** X-Plane's folder is not known, so there is nowhere to put FMS plans. */
+  noFmsFolder: 'no-fms-folder',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -56,10 +87,13 @@ export class ApiError extends Error {
 
 export interface TourApiOptions {
   readonly airports: AirportSource;
-  /** Absent: saving is not offered (for example in read-only use). */
-  readonly tours?: TourStore;
+  /** Absent: the tour operations are not offered (for example in read-only use). */
+  readonly tours?: TourLibrary;
+  /** X-Plane's `Output/FMS plans` folder, when X-Plane is known. */
+  readonly fmsFolder?: () => string | undefined;
   readonly now?: () => Date;
   readonly drawSeed?: () => number;
+  readonly newId?: () => string;
 }
 
 export interface WithProvenance {
@@ -84,10 +118,64 @@ export interface GetAlternatesResult extends WithProvenance {
   readonly alternates: readonly Alternate[];
 }
 
-export interface SaveTourResult {
-  readonly file: string;
-  readonly tour: TourDraft;
+export interface TourResult {
+  readonly tour: Tour;
 }
+
+export interface RemoveTourResult {
+  readonly id: string;
+  /** Deleted tours are moved to the library's trash folder. */
+  readonly movedToTrash: boolean;
+}
+
+export interface ExportFmsResult {
+  readonly folder: string;
+  readonly files: readonly string[];
+}
+
+export const ImportWarningCode = {
+  unresolvedAirport: 'unresolved-airport',
+  airportMoved: 'airport-moved',
+  airportRenamed: 'airport-renamed',
+  distanceChanged: 'distance-changed',
+  noScenery: 'no-scenery',
+  skippedFile: 'skipped-file',
+  /** Not every airport is in the database: the route keeps the package's figures. */
+  notRecalculated: 'not-recalculated',
+} as const;
+export type ImportWarningCode = (typeof ImportWarningCode)[keyof typeof ImportWarningCode];
+
+export interface ImportWarning {
+  readonly code: ImportWarningCode;
+  readonly ident?: string;
+  readonly file?: string;
+  /** Nautical miles: how far the airport moved, or by how much the route changed. */
+  readonly nm?: number;
+}
+
+export const ImportAction = {
+  created: 'created',
+  /** A newer version of a tour in the library: it replaced the old, progress kept. */
+  replaced: 'replaced',
+  /** The library has this tour in the same or a newer version: added as a copy. */
+  copied: 'copied',
+} as const;
+export type ImportAction = (typeof ImportAction)[keyof typeof ImportAction];
+
+export interface ImportTourResult {
+  readonly tour: Tour;
+  readonly action: ImportAction;
+  readonly warnings: readonly ImportWarning[];
+}
+
+/** An airport this far from where the package put it has moved. */
+const MovedNm = 1;
+/** A route this much longer or shorter than in the package has changed. */
+const ChangedNm = 1;
+const NmPerDegree = 60;
+const HalfTurnDegrees = 180;
+const Half = 0.5;
+const DegreesPerRadian = HalfTurnDegrees / Math.PI;
 
 export class TourApi {
   private readonly now: () => Date;
@@ -165,11 +253,9 @@ export class TourApi {
     };
   }
 
-  async saveTour(input: SaveTourInput): Promise<SaveTourResult> {
-    const store = this.options.tours;
-    if (store === undefined) {
-      throw new ApiError(ApiErrorCode.noTourStore, 'Saving tours is not available here.');
-    }
+  /** Saves a candidate as a new tour in the library. */
+  async saveTour(input: SaveTourInput): Promise<TourResult> {
+    const library = this.library();
     const request = toGeneratorRequest(input.request);
     const result = generateRoutes(request, this.options.airports.generatorPool());
     const candidate = result.candidates[input.rank - 1];
@@ -179,18 +265,264 @@ export class TourApi {
         `The request gives ${result.candidates.length} candidates; there is no number ${input.rank}.`,
       );
     }
-    const tour: TourDraft = {
-      format: TourDraftFormat.name,
-      version: TourDraftFormat.version,
-      name: input.name,
-      savedAt: this.now().toISOString(),
-      application: TourDraftApplication,
-      request: result.request,
-      rank: input.rank,
-      candidate,
-      provenance: this.calculated(),
+    const tour = tourFromCandidate(candidate, result.request, input.rank, {
+      id: this.newId(),
+      name: cleanText(input.name),
+      now: this.now(),
+      provenance: this.tourProvenance(),
+      ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
+      ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
+    });
+    await library.create(tour);
+    return { tour: (await library.get(tour.id)) ?? tour };
+  }
+
+  async listTours(input: ListToursInput = {}): Promise<TourListing> {
+    const filter = Object.fromEntries(
+      Object.entries(input).filter(([, value]) => value !== undefined),
+    );
+    return this.library().list(filter);
+  }
+
+  async getTour(input: TourIdInput): Promise<TourResult> {
+    return { tour: await this.tour(input.id) };
+  }
+
+  async copyTour(input: CopyTourInput): Promise<TourResult> {
+    const original = await this.tour(input.id);
+    const at = this.now().toISOString();
+    const tour: Tour = {
+      ...original,
+      id: this.newId(),
+      name: cleanText(input.name ?? `${original.name} (2)`),
+      createdAt: at,
+      updatedAt: at,
+      favorite: false,
+      progress: { status: 'planned', completedLegs: [], startedAt: null, completedAt: null },
     };
-    return { file: await store.save(tour), tour };
+    await this.library().create(tour);
+    return { tour };
+  }
+
+  async updateTour(input: UpdateTourInput): Promise<TourResult> {
+    const original = await this.tour(input.id);
+    let tour: Tour = {
+      ...original,
+      ...(input.name === undefined ? {} : { name: cleanText(input.name) }),
+      ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
+      ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
+      ...(input.favorite === undefined ? {} : { favorite: input.favorite }),
+      updatedAt: this.now().toISOString(),
+    };
+    const plannedAt =
+      input.plannedAt === undefined ? undefined : new Date(input.plannedAt).toISOString();
+    if (plannedAt !== undefined && plannedAt !== original.plannedAt) {
+      tour = this.reroute(
+        tour,
+        tour.stops.map((stop) => stop.ident),
+        { plannedAt },
+      );
+    }
+    await this.library().update(tour);
+    return { tour };
+  }
+
+  /** Adds, removes, moves or replaces stops; every figure is worked out again. */
+  async editTour(input: EditTourInput): Promise<TourResult> {
+    const original = await this.tour(input.id);
+    let route: string[];
+    try {
+      route = applyEdits(editableIdents(original), isLoopType(original.type), input.edits);
+    } catch (error) {
+      if (error instanceof TourEditError) throw new ApiError(ApiErrorCode.badEdit, error.message);
+      throw error;
+    }
+    const added = input.edits.flatMap((edit) =>
+      edit.kind === TourEditKind.add || edit.kind === TourEditKind.replace
+        ? [edit.ident.toUpperCase()]
+        : [],
+    );
+    const tour = this.reroute(original, route, { added });
+    await this.library().update(tour);
+    return { tour };
+  }
+
+  async removeTour(input: TourIdInput): Promise<RemoveTourResult> {
+    const moved = await this.library().remove(input.id, this.now());
+    if (!moved) throw this.noSuchTour(input.id);
+    return { id: input.id, movedToTrash: true };
+  }
+
+  /** One FMS plan per leg into X-Plane's `Output/FMS plans` (or `folder`). */
+  async exportFms(input: TourIdInput & { readonly folder?: string }): Promise<ExportFmsResult> {
+    const tour = await this.tour(input.id);
+    const folder = input.folder ?? this.options.fmsFolder?.();
+    if (folder === undefined) {
+      throw new ApiError(
+        ApiErrorCode.noFmsFolder,
+        'X-Plane 12 was not found, so there is no Output/FMS plans folder to write to.',
+      );
+    }
+    await mkdir(folder, { recursive: true });
+    const files: string[] = [];
+    // FMS files are made from the tour each time: writing one again is safe.
+    for (const plan of tourFms(tour, fileSlug(tour.name), this.now())) {
+      const file = path.join(folder, plan.name);
+      await writeFile(file, plan.content, 'utf8');
+      files.push(file);
+    }
+    return { folder, files };
+  }
+
+  /** The tour as a `.xtour` package, and a file name for it. */
+  async exportPackage(input: TourIdInput): Promise<{ name: string; bytes: Uint8Array }> {
+    const tour = await this.tour(input.id);
+    const now = this.now();
+    return {
+      name: `${fileSlug(tour.name)}.xtour`,
+      bytes: writePackage(tour, { now, cycleAt: now }),
+    };
+  }
+
+  /** Reads a `.xtour` package into the library (PackageError when it is refused). */
+  async importPackage(bytes: Uint8Array): Promise<ImportTourResult> {
+    const library = this.library();
+    const read = readPackage(bytes);
+    const warnings: ImportWarning[] = read.skipped.map((file) => ({
+      code: ImportWarningCode.skippedFile,
+      file,
+    }));
+    let tour = read.tour;
+    const pool = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    let resolved = true;
+    for (const stop of uniqueStops(tour)) {
+      const airport = pool.get(stop.ident);
+      if (airport === undefined) {
+        resolved = false;
+        warnings.push({ code: ImportWarningCode.unresolvedAirport, ident: stop.ident });
+        continue;
+      }
+      const moved = roughNm(stop, airport);
+      if (moved > MovedNm) {
+        warnings.push({ code: ImportWarningCode.airportMoved, ident: stop.ident, nm: moved });
+      }
+      if (airport.name !== stop.name) {
+        warnings.push({ code: ImportWarningCode.airportRenamed, ident: stop.ident });
+      }
+      if (!airport.installedScenery) {
+        warnings.push({ code: ImportWarningCode.noScenery, ident: stop.ident });
+      }
+    }
+    if (resolved) {
+      const recalculated = this.reroute(
+        tour,
+        tour.stops.map((stop) => stop.ident),
+        { provenance: tour.provenance, keepVersion: true },
+      );
+      const change = recalculated.totals.totalNm - tour.totals.totalNm;
+      if (Math.abs(change) > ChangedNm) {
+        warnings.push({ code: ImportWarningCode.distanceChanged, nm: change });
+      }
+      tour = { ...recalculated, updatedAt: tour.updatedAt };
+    } else {
+      warnings.push({ code: ImportWarningCode.notRecalculated });
+    }
+
+    const existing = await library.get(tour.id);
+    if (existing === undefined) {
+      await library.create(tour);
+      return { tour, action: ImportAction.created, warnings };
+    }
+    if (compareVersions(tour.version, existing.version) > 0) {
+      const replacement = { ...tour, progress: existing.progress, favorite: existing.favorite };
+      await library.update(replacement);
+      return { tour: replacement, action: ImportAction.replaced, warnings };
+    }
+    const copy = { ...tour, id: this.newId() };
+    await library.create(copy);
+    return { tour: copy, action: ImportAction.copied, warnings };
+  }
+
+  /** The tour through `route`, every figure worked out again. */
+  private reroute(
+    tour: Tour,
+    route: readonly string[],
+    options: {
+      readonly plannedAt?: string;
+      readonly added?: readonly string[];
+      readonly provenance?: TourProvenance;
+      readonly keepVersion?: boolean;
+    },
+  ): Tour {
+    const pool = this.options.airports.generatorPool();
+    const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
+    const airports = route.map((ident): GeneratorAirport => {
+      const airport = byIdent.get(ident);
+      if (airport !== undefined) return airport;
+      throw this.options.airports.airport(ident) === undefined
+        ? new ApiError(ApiErrorCode.notFound, `No airport ${ident} in the database.`)
+        : new ApiError(ApiErrorCode.notUsable, `${ident} is not a land airport.`);
+    });
+    const aircraft = tour.aircraft.profile;
+    const settings = tour.settings;
+    const rules = {
+      aircraft,
+      avoidHubs: settings.avoidHubs,
+      allowClosed: settings.allowClosed,
+      allowMilitary: settings.allowMilitary,
+      countries: settings.countries,
+    };
+    const plannedAt = options.plannedAt ?? tour.plannedAt;
+    const context = routeContext({
+      aircraft,
+      plannedAt: new Date(plannedAt),
+      legMin: settings.legMinNm,
+      legMax: settings.legMaxNm,
+      avoidHubs: settings.avoidHubs,
+      chosen: userChosen(tour, options.added),
+      alternatePool: pool.filter((airport) => canBeAlternate(airport, rules)),
+    });
+    const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context), {
+      now: this.now(),
+      provenance: options.provenance ?? this.tourProvenance(),
+      ...(options.plannedAt === undefined ? {} : { plannedAt: options.plannedAt }),
+      ...(options.added === undefined ? {} : { added: options.added }),
+    });
+    return options.keepVersion === true ? { ...rerouted, version: tour.version } : rerouted;
+  }
+
+  private library(): TourLibrary {
+    const library = this.options.tours;
+    if (library === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Tours are not available here.');
+    }
+    return library;
+  }
+
+  private async tour(id: string): Promise<Tour> {
+    const tour = await this.library().get(id);
+    if (tour === undefined) throw this.noSuchTour(id);
+    return tour;
+  }
+
+  private noSuchTour(id: string): ApiError {
+    return new ApiError(ApiErrorCode.noSuchTour, `No tour ${id} in the library.`);
+  }
+
+  private newId(): string {
+    return (this.options.newId ?? randomUUID)();
+  }
+
+  private tourProvenance(): TourProvenance {
+    const provenance = this.calculated();
+    return {
+      application: `${Application.displayName} ${Application.version}`,
+      sources: provenance.sources,
+      method: provenance.method ?? null,
+      at: provenance.at,
+    };
   }
 
   private sourced(): Provenance {
@@ -200,4 +532,30 @@ export class TourApi {
   private calculated(): Provenance {
     return calculatedRoutes(this.options.airports.ourAirportsSnapshot(), this.now());
   }
+}
+
+function uniqueStops(tour: Tour): Tour['stops'] {
+  return [...new Map(tour.stops.map((stop) => [stop.ident, stop])).values()];
+}
+
+/** Short distances in nautical miles (equirectangular; enough to see a move). */
+function roughNm(
+  a: { latitude: number; longitude: number },
+  b: { latitude: number; longitude: number },
+): number {
+  const x =
+    (b.longitude - a.longitude) * Math.cos(((a.latitude + b.latitude) * Half) / DegreesPerRadian);
+  const y = b.latitude - a.latitude;
+  return Math.hypot(x, y) * NmPerDegree;
+}
+
+/** Semantic versions: negative, zero or positive as `a` is older, the same or newer. */
+export function compareVersions(a: string, b: string): number {
+  const parts = (version: string) => version.split('.').map(Number);
+  const [x, y] = [parts(a), parts(b)];
+  for (let index = 0; index < Math.max(x.length, y.length); index += 1) {
+    const difference = (x[index] ?? 0) - (y[index] ?? 0);
+    if (difference !== 0) return difference;
+  }
+  return 0;
 }

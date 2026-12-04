@@ -19,40 +19,27 @@
  * legs wait for civil daylight, and legs that cannot have it are marked.
  * Courses and bearings carry the magnetic variation of the planned date.
  */
-import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
-import { magneticVariation, toMagnetic } from '../geo/magnetic';
-import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
+import { greatCircleDistanceNm } from '../geo/great-circle';
+import { fitsAircraft, isHub } from './airport-suitability';
 import {
   AircraftClasses,
   ChoiceWeight,
   GeneratorLimit,
   MinimumProgressShare,
   RouteTopology,
-  ScoreScale,
-  ScoreWeight,
-  SizeBuckets,
   type AircraftClass,
 } from './generator.constants';
 import {
   GeneratorProblem,
-  WarningCode,
-  type Alternate,
   type GeneratorAirport,
   type GeneratorRequest,
   type GeneratorResult,
   type RouteCandidate,
-  type RouteLeg,
-  type RouteWarning,
-  type ScoreBreakdown,
 } from './generator-types';
-import { alternatesNear } from './alternates';
-import { scheduleLegs } from './schedule';
+import { buildRoute, routeContext } from './route-builder';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 
 const Half = 0.5;
-const SurfaceVarietyCap = 3;
-const SizeVarietyCap = SizeBuckets.length + 1;
-const ScoreDecimals = 10;
 
 interface Plan {
   readonly request: GeneratorRequest;
@@ -166,18 +153,19 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
     const route = walk(plan, random);
     if (route !== undefined) routes.set(route.map((airport) => airport.ident).join(' '), route);
   }
-  const variations = new Map<string, number>();
-  const variationAt = (airport: GeneratorAirport): number => {
-    let variation = variations.get(airport.ident);
-    if (variation === undefined) {
-      variation = magneticVariation(airport, plan.plannedAt);
-      variations.set(airport.ident, variation);
-    }
-    return variation;
-  };
-  const alternates = alternateFinder(plan, variationAt);
+  const context = routeContext({
+    aircraft: plan.aircraft,
+    plannedAt: plan.plannedAt,
+    legMin: plan.legMin,
+    legMax: plan.legMax,
+    avoidHubs: plan.avoidHubs,
+    // The user chose the departure and destination; only stops the generator
+    // picked can be "a hub used because nothing else fit".
+    chosen: [plan.departure.ident, ...(plan.destination ? [plan.destination.ident] : [])],
+    alternatePool: plan.alternatePool,
+  });
   return [...routes.values()]
-    .map((route) => toCandidate(plan, route, alternates, variationAt))
+    .map((route) => buildRoute(route, context))
     .sort((a, b) => b.score.total - a.score.total || identsOf(a).localeCompare(identsOf(b)))
     .slice(0, wanted);
 }
@@ -231,179 +219,4 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
   if (flown + finalLeg > plan.maxTotalNm) return undefined;
   route.push(end);
   return route;
-}
-
-/** Alternates near a leg's destination, found once per destination. */
-function alternateFinder(
-  plan: Plan,
-  variationAt: (airport: GeneratorAirport) => number,
-): (leg: { from: string; to: GeneratorAirport }) => Alternate[] {
-  const near = new Map<string, Alternate[]>();
-  const radius = plan.aircraft.diversionNm;
-  return ({ from, to }) => {
-    let list = near.get(to.ident);
-    if (list === undefined) {
-      list = alternatesNear(to, plan.alternatePool, plan.aircraft, radius, variationAt(to));
-      near.set(to.ident, list);
-    }
-    return list
-      .filter((alternate) => alternate.ident !== from)
-      .slice(0, GeneratorLimit.alternatesPerLeg);
-  };
-}
-
-function toCandidate(
-  plan: Plan,
-  route: readonly GeneratorAirport[],
-  alternates: (leg: { from: string; to: GeneratorAirport }) => Alternate[],
-  variationAt: (airport: GeneratorAirport) => number,
-): RouteCandidate {
-  const pairs = route.slice(1).map((to, index) => {
-    const from = route[index] as GeneratorAirport;
-    return { from, to, distanceNm: greatCircleDistanceNm(from, to) };
-  });
-  const schedule = scheduleLegs(pairs, plan.aircraft, plan.plannedAt);
-  const legs: RouteLeg[] = [];
-  const warnings: RouteWarning[] = [];
-  for (const [index, { from, to, distanceNm }] of pairs.entries()) {
-    const times = schedule.legs[index] as (typeof schedule.legs)[number];
-    const legAlternates = alternates({ from: from.ident, to });
-    if (legAlternates.length === 0) {
-      warnings.push({
-        code: WarningCode.noAlternate,
-        leg: index,
-        radiusNm: plan.aircraft.diversionNm,
-      });
-    }
-    if (times.dark) warnings.push({ code: WarningCode.darkLeg, leg: index });
-    const courseTrue = initialCourseTrue(from, to);
-    const variation = variationAt(from);
-    legs.push({
-      from: from.ident,
-      to: to.ident,
-      distanceNm,
-      courseTrue,
-      courseMagnetic: toMagnetic(courseTrue, variation),
-      variation,
-      departAt: times.departAt.toISOString(),
-      arriveAt: times.arriveAt.toISOString(),
-      minutes: times.minutes,
-      alternates: legAlternates,
-    });
-  }
-  const unique = uniqueAirports(route);
-  // The user chose the departure and destination; only stops the generator
-  // picked can be "a hub used because nothing else fit".
-  const chosen = new Set([plan.departure.ident, plan.destination?.ident]);
-  for (const airport of unique) {
-    if (plan.avoidHubs && isHub(airport) && !chosen.has(airport.ident)) {
-      warnings.push({ code: WarningCode.hubUsed, ident: airport.ident });
-    }
-    if (airport.closed) warnings.push({ code: WarningCode.closedAirport, ident: airport.ident });
-    if (airport.military) {
-      warnings.push({ code: WarningCode.militaryAirport, ident: airport.ident });
-    }
-  }
-  const darkLegs = schedule.legs.filter((leg) => leg.dark).length;
-  return {
-    airports: route,
-    legs,
-    totalNm: legs.reduce((sum, leg) => sum + leg.distanceNm, 0),
-    flightMinutes: legs.reduce((sum, leg) => sum + leg.minutes, 0),
-    days: schedule.days,
-    score: score(plan, unique, legs, darkLegs),
-    warnings,
-  };
-}
-
-function uniqueAirports(route: readonly GeneratorAirport[]): GeneratorAirport[] {
-  return [...new Map(route.map((airport) => [airport.ident, airport])).values()];
-}
-
-/** P0 baseline score (section 4): each part 0–100, and their weighted mean. */
-export function score(
-  plan: Pick<Plan, 'legMin' | 'legMax' | 'aircraft' | 'avoidHubs'>,
-  airports: readonly GeneratorAirport[],
-  legs: readonly Pick<RouteLeg, 'distanceNm' | 'alternates'>[],
-  darkLegs = 0,
-): ScoreBreakdown {
-  const middle = (plan.legMin + plan.legMax) * Half;
-  const halfRange = Math.max((plan.legMax - plan.legMin) * Half, 1);
-  const legFit = mean(
-    legs.map((leg) => clamp01(1 - Math.abs(leg.distanceNm - middle) / halfRange)),
-  );
-
-  const surfaces = new Set(airports.map((airport) => mainSurface(airport)));
-  const sizes = new Set(
-    airports.map((airport) => sizeBucket(usableRunwayMeters(airport, plan.aircraft))),
-  );
-  const variety = mean([
-    surfaces.size / Math.min(SurfaceVarietyCap, airports.length),
-    sizes.size / Math.min(SizeVarietyCap, airports.length),
-  ]);
-  const scenery = mean(airports.map((airport) => (airport.installedScenery ? 1 : 0)));
-  const gaSuitability = plan.avoidHubs
-    ? mean(airports.map((airport) => (isHub(airport) || airport.scheduledService ? 0 : 1)))
-    : 1;
-  const alternates = mean(legs.map((leg) => (leg.alternates.length > 0 ? 1 : 0)));
-  const spread = clamp01(meanPairwiseNm(airports) / plan.legMax);
-  const daylight = legs.length === 0 ? 1 : 1 - darkLegs / legs.length;
-
-  const parts = { legFit, variety, scenery, gaSuitability, alternates, spread, daylight };
-  let weighted = 0;
-  let weights = 0;
-  for (const key of Object.keys(ScoreWeight) as (keyof typeof ScoreWeight)[]) {
-    weighted += parts[key] * ScoreWeight[key];
-    weights += ScoreWeight[key];
-  }
-  return {
-    legFit: asScore(legFit),
-    variety: asScore(variety),
-    scenery: asScore(scenery),
-    gaSuitability: asScore(gaSuitability),
-    alternates: asScore(alternates),
-    spread: asScore(spread),
-    daylight: asScore(daylight),
-    total: asScore(weighted / weights),
-  };
-}
-
-function mainSurface(airport: GeneratorAirport): string {
-  let best = airport.runways[0];
-  for (const runway of airport.runways) {
-    if (best === undefined || runway.lengthMeters > best.lengthMeters) best = runway;
-  }
-  return best?.surface ?? '';
-}
-
-function sizeBucket(meters: number): number {
-  const bucket = SizeBuckets.findIndex((limit) => meters < limit);
-  return bucket === -1 ? SizeBuckets.length : bucket;
-}
-
-function meanPairwiseNm(airports: readonly GeneratorAirport[]): number {
-  let sum = 0;
-  let pairs = 0;
-  for (let i = 0; i < airports.length; i += 1) {
-    for (let j = i + 1; j < airports.length; j += 1) {
-      sum += greatCircleDistanceNm(
-        airports[i] as GeneratorAirport,
-        airports[j] as GeneratorAirport,
-      );
-      pairs += 1;
-    }
-  }
-  return pairs === 0 ? 0 : sum / pairs;
-}
-
-function mean(values: readonly number[]): number {
-  return values.length === 0 ? 0 : values.reduce((sum, value) => sum + value, 0) / values.length;
-}
-
-function clamp01(value: number): number {
-  return Math.min(1, Math.max(0, value));
-}
-
-function asScore(share: number): number {
-  return Math.round(share * ScoreScale * ScoreDecimals) / ScoreDecimals;
 }

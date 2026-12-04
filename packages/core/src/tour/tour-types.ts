@@ -1,0 +1,183 @@
+/**
+ * The canonical tour (plan, section 13, "Canonical format"): what the
+ * library stores, what a `.xtour` package carries as `tour.json`, and what
+ * every export (FMS, later `.lnmpln`, GPX, briefing) is made from.
+ *
+ * A tour keeps its route figures (legs, alternates, totals, warnings) as
+ * they were worked out, with the settings they were worked out against, so
+ * an edit or an import recalculates them by the same rule (route-builder.ts).
+ */
+import type { AircraftClass, AircraftClassId } from '../generator/generator.constants';
+import type {
+  GeneratorRequest,
+  RouteLeg,
+  RouteWarning,
+  ScoreBreakdown,
+} from '../generator/generator-types';
+import type {
+  DiversionCredit,
+  FlightRules,
+  LegOrder,
+  StopOrigin,
+  StopRole,
+  TourSource,
+  TourStatus,
+  TourType,
+  TourFormat,
+} from './tour.constants';
+
+export interface TourStop {
+  readonly ident: string;
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+  /** From apt.dat; null when not known (an import that did not resolve). */
+  readonly elevationFeet: number | null;
+  readonly isoCountry: string | null;
+  readonly role: StopRole;
+  readonly origin: StopOrigin;
+  /** Ferry flights: fuel stop, night stop, customs… (reserved; null in M5). */
+  readonly classification: string | null;
+}
+
+/** A point to pass on a leg (reserved: overfly waypoints and POIs come later). */
+export interface TourWaypoint {
+  readonly ident: string | null;
+  readonly name: string | null;
+  readonly latitude: number;
+  readonly longitude: number;
+  /** Pass within this radius, nautical miles. */
+  readonly radiusNm: number | null;
+}
+
+/** Rules of one leg; they override the tour's (reserved beyond the MVP). */
+export interface LegRules {
+  readonly altitudeBand?: { readonly minFeet: number | null; readonly maxFeet: number | null };
+  readonly speedLimit?: { readonly maxKts: number; readonly belowFeet: number };
+  readonly departureWindow?: { readonly from: string; readonly to: string };
+  readonly timeLimitMinutes?: number;
+  readonly maxTouchdownFpm?: number;
+  readonly routeString?: string;
+  readonly diversion?: DiversionRule;
+}
+
+export interface TourLeg extends RouteLeg {
+  readonly waypoints: readonly TourWaypoint[];
+  readonly rules: LegRules | null;
+  /** Booklet text by language code (reserved, section 9). */
+  readonly booklet: Readonly<Record<string, string>> | null;
+}
+
+export interface DiversionRule {
+  readonly allowed: boolean;
+  readonly credit: DiversionCredit;
+}
+
+/** What counts as a valid flight (section 13, "Tour rules (IVAO-style)"). */
+export interface TourRules {
+  readonly legOrder: LegOrder;
+  /** Landing must be a full stop at the destination (always on in the MVP). */
+  readonly fullStop: true;
+  readonly diversion: DiversionRule;
+  readonly teleportDetection: boolean;
+  readonly flightRules: FlightRules;
+  /** Reserved: validity window, allowed aircraft. */
+  readonly validity: { readonly from: string | null; readonly to: string | null } | null;
+  readonly allowedAircraft: {
+    readonly categories: readonly string[];
+    readonly icaoTypes: readonly string[];
+    readonly maxMtowKg: number | null;
+  } | null;
+}
+
+/** What a route is recalculated against after an edit. */
+export interface TourSettings {
+  readonly avoidHubs: boolean;
+  readonly allowClosed: boolean;
+  readonly allowMilitary: boolean;
+  /** ISO alpha-2; empty: any country (for alternates). */
+  readonly countries: readonly string[];
+  readonly legMinNm: number;
+  readonly legMaxNm: number;
+}
+
+export interface TourProvenance {
+  /** Application and version that made or last changed the tour. */
+  readonly application: string;
+  readonly sources: readonly string[];
+  readonly method: string | null;
+  readonly at: string;
+}
+
+export interface TourProgress {
+  readonly status: TourStatus;
+  /** Leg indexes flown and validated (from M7). */
+  readonly completedLegs: readonly number[];
+  readonly startedAt: string | null;
+  readonly completedAt: string | null;
+}
+
+export interface Tour {
+  readonly schemaVersion: typeof TourFormat.schemaVersion;
+  /** UUID; stays the same across edits and versions. */
+  readonly id: string;
+  /** Semantic version: a newer one replaces the older in the library. */
+  readonly version: string;
+  readonly name: string;
+  readonly description: string;
+  readonly type: TourType;
+  readonly tags: readonly string[];
+  readonly favorite: boolean;
+  readonly author: { readonly name: string | null; readonly source: TourSource };
+  readonly createdAt: string;
+  readonly updatedAt: string;
+  readonly aircraft: {
+    readonly classId: AircraftClassId;
+    /** The class as it was when the tour was made. */
+    readonly profile: AircraftClass;
+  };
+  /** Planned departure of the first leg, ISO 8601 UTC. */
+  readonly plannedAt: string;
+  readonly settings: TourSettings;
+  /** Present when the tour started from the generator. */
+  readonly generation: {
+    readonly request: GeneratorRequest;
+    /** 1 is the first candidate of the request. */
+    readonly rank: number;
+    /** The route was changed after it was generated. */
+    readonly edited: boolean;
+  } | null;
+  /** Ordered; a loop ends with its departure again (role "return"). */
+  readonly stops: readonly TourStop[];
+  readonly legs: readonly TourLeg[];
+  readonly rules: TourRules;
+  /** Reserved (section 9). */
+  readonly sideLoops: readonly unknown[];
+  /** Event Destination tours (reserved). */
+  readonly event: { readonly name: string; readonly url: string | null } | null;
+  readonly totals: {
+    readonly totalNm: number;
+    readonly flightMinutes: number;
+    readonly days: number;
+  };
+  readonly score: ScoreBreakdown | null;
+  readonly warnings: readonly RouteWarning[];
+  readonly provenance: TourProvenance;
+  readonly progress: TourProgress;
+}
+
+/** The short form the library lists. */
+export interface TourSummary {
+  readonly id: string;
+  readonly name: string;
+  readonly type: TourType;
+  readonly tags: readonly string[];
+  readonly favorite: boolean;
+  readonly status: TourStatus;
+  readonly aircraftClass: AircraftClassId;
+  readonly route: readonly string[];
+  readonly totalNm: number;
+  readonly days: number;
+  readonly legs: number;
+  readonly updatedAt: string;
+}

@@ -1,0 +1,88 @@
+/** A small valid tour for the library, package and schema tests. */
+import { AircraftClasses, AircraftClassId, type Tour } from '@xtour/core';
+
+const aircraft = AircraftClasses[AircraftClassId.lightPiston];
+
+export function sampleTour(id = '00000000-0000-4000-8000-000000000042'): Tour {
+  return {
+    schemaVersion: 1,
+    id,
+    version: '1.0.0',
+    name: 'Sample hop',
+    description: '',
+    type: 'point-to-point',
+    tags: ['sample'],
+    favorite: false,
+    author: { name: null, source: 'user' },
+    createdAt: '2026-12-04T10:00:00.000Z',
+    updatedAt: '2026-12-04T10:00:00.000Z',
+    aircraft: { classId: aircraft.id, profile: aircraft },
+    plannedAt: '2027-06-15T06:00:00.000Z',
+    settings: {
+      avoidHubs: true,
+      allowClosed: false,
+      allowMilitary: false,
+      countries: [],
+      legMinNm: 40,
+      legMaxNm: 150,
+    },
+    generation: null,
+    stops: [
+      {
+        ident: 'EDFE',
+        name: 'Frankfurt-Egelsbach',
+        latitude: 49.96,
+        longitude: 8.64,
+        elevationFeet: 384,
+        isoCountry: 'DE',
+        role: 'departure',
+        origin: 'user',
+        classification: null,
+      },
+      {
+        ident: 'EDFM',
+        name: 'Mannheim City',
+        latitude: 49.47,
+        longitude: 8.51,
+        elevationFeet: 309,
+        isoCountry: 'DE',
+        role: 'destination',
+        origin: 'user',
+        classification: null,
+      },
+    ],
+    legs: [
+      {
+        from: 'EDFE',
+        to: 'EDFM',
+        distanceNm: 29.9,
+        courseTrue: 190,
+        courseMagnetic: 186,
+        variation: 4,
+        departAt: '2027-06-15T06:00:00.000Z',
+        arriveAt: '2027-06-15T06:31:00.000Z',
+        minutes: 31,
+        alternates: [],
+        waypoints: [],
+        rules: null,
+        booklet: null,
+      },
+    ],
+    rules: {
+      legOrder: 'in-order',
+      fullStop: true,
+      diversion: { allowed: true, credit: 'completed' },
+      teleportDetection: true,
+      flightRules: 'vfr',
+      validity: null,
+      allowedAircraft: null,
+    },
+    sideLoops: [],
+    event: null,
+    totals: { totalNm: 29.9, flightMinutes: 31, days: 1 },
+    score: null,
+    warnings: [{ code: 'no-alternate', leg: 0, radiusNm: 50 }],
+    provenance: { application: 'test', sources: [], method: null, at: '2026-12-04T10:00:00.000Z' },
+    progress: { status: 'planned', completedLegs: [], startedAt: null, completedAt: null },
+  };
+}

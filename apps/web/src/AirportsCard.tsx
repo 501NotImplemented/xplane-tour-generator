@@ -12,11 +12,11 @@ import {
   hasActiveFilters,
   type AirportDatabaseStatus,
   type AirportSummary,
-  type RouteCandidate,
 } from '@xtour/core';
 import { AirportFilters, NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { api } from './api-client';
 import { formatRunway, useLengthUnit } from './length-unit';
+import type { DrawnRoute } from './map/route-layers';
 
 /** MapLibre is most of the UI's size: load the map as its own chunk. */
 const AirportMap = lazy(() => import('./map/AirportMap'));
@@ -30,7 +30,7 @@ export function AirportsCard({
 }: {
   events: EventSource | undefined;
   /** The generator's chosen candidate, drawn on the map. */
-  route?: RouteCandidate | undefined;
+  route?: DrawnRoute | undefined;
 }) {
   const { t } = useTranslation();
   const [status, setStatus] = useState<AirportDatabaseStatus>();

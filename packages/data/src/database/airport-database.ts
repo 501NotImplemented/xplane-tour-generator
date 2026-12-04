@@ -200,8 +200,8 @@ export class AirportDatabase {
     }
     const rows = this.database
       .prepare(
-        `SELECT a.id, a.ident, a.name, a.latitude, a.longitude, a.kind, a.closed, a.iso_country,
-                a.installed_scenery, o.type AS airport_type,
+        `SELECT a.id, a.ident, a.name, a.latitude, a.longitude, a.elevation_ft, a.kind, a.closed,
+                a.iso_country, a.installed_scenery, o.type AS airport_type,
                 coalesce(o.scheduled_service, 0) AS scheduled_service,
                 o.name AS ourairports_name, o.keywords
          FROM airports a LEFT JOIN ourairports o ON o.id = a.ourairports_id
@@ -220,6 +220,7 @@ export class AirportDatabase {
       scheduledService: row.scheduled_service === 1,
       installedScenery: row.installed_scenery === 1,
       military: isMilitaryAirfield(row.ident, [row.name, row.ourairports_name, row.keywords]),
+      elevationFeet: row.elevation_ft,
       runways: runways.get(row.id) ?? [],
     }));
   }
@@ -480,6 +481,7 @@ interface PoolRow {
   name: string;
   latitude: number;
   longitude: number;
+  elevation_ft: number;
   kind: string;
   closed: number;
   iso_country: string | null;

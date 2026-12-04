@@ -6,22 +6,44 @@
  *   npx tsx apps/cli/src/main.ts mcp
  *
  * It opens the airport database the application keeps (in the
- * application's data folder) and saves tours next to it. Standard output
+ * application's data folder) and the tour library next to it; FMS plans go
+ * to the X-Plane folder of the application's settings. Standard output
  * belongs to the MCP protocol: messages for people go to standard error.
  */
 import { existsSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
-import { DatabaseAirportSource, TourApi, TourDraftFormat, TourStore } from '@xtour/api';
+import { DatabaseAirportSource, TourApi, TourLibrary } from '@xtour/api';
+import { Application, FmsFormat, TourFormat } from '@xtour/core';
 import { AirportDatabase } from '@xtour/data';
 import { detectPlatform, resolveAppDirectories } from '@xtour/platform';
-import { CliCommand, Usage } from './cli.constants';
+import { CliCommand, ExportFolder, Usage } from './cli.constants';
 import { createMcpServer } from './mcp-server';
 
 /** process.argv holds the node binary and the script before the command. */
 const FirstArgument = 2;
 const DatabaseFileName = 'airports.sqlite';
+/** The application's settings, where it keeps X-Plane's folder. */
+const SettingsFileName = 'settings.json';
+/** Overrides the folder from the settings. */
+const XPlaneFolderVariable = 'XTOUR_XPLANE';
+
+/** X-Plane's folder: from the environment, else from the application's settings. */
+async function xplaneFolder(configDirectory: string): Promise<string | undefined> {
+  const fromEnvironment = process.env[XPlaneFolderVariable];
+  if (fromEnvironment) return fromEnvironment;
+  try {
+    const settings = JSON.parse(
+      await readFile(path.join(configDirectory, SettingsFileName), 'utf8'),
+    ) as { xplane?: { installationPath?: unknown } };
+    const folder = settings.xplane?.installationPath;
+    return typeof folder === 'string' ? folder : undefined;
+  } catch {
+    return undefined;
+  }
+}
 
 async function main(): Promise<number> {
   const command = process.argv[FirstArgument] ?? CliCommand.help;
@@ -42,11 +64,16 @@ async function main(): Promise<number> {
     return 1;
   }
   const database = AirportDatabase.open(databaseFile);
+  const xplane = await xplaneFolder(directories.config);
   const api = new TourApi({
     airports: new DatabaseAirportSource(database),
-    tours: new TourStore(path.join(directories.data, TourDraftFormat.folder)),
+    tours: new TourLibrary(
+      path.join(directories.data, TourFormat.folder),
+      `${Application.displayName} ${Application.version}`,
+    ),
+    fmsFolder: () => (xplane ? path.join(xplane, ...FmsFormat.folder) : undefined),
   });
-  const server = createMcpServer(api);
+  const server = createMcpServer(api, { exportFolder: path.join(directories.data, ExportFolder) });
   await server.connect(new StdioServerTransport());
   process.stderr.write(`xtg: MCP server ready (${databaseFile})\n`);
   return new Promise<number>((resolve) => {

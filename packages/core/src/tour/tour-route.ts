@@ -1,0 +1,358 @@
+/**
+ * Making tours and changing their route (plan, section 4, "Route editing";
+ * milestone M5): a tour from a generator candidate, the basic edits (add,
+ * remove, reorder, replace a stop), and the tour again with its legs,
+ * alternates, times, warnings and score recalculated by route-builder.ts.
+ *
+ * Edits work on the airports the user can change: every stop of a
+ * point-to-point route, and every stop of a loop but its return, which
+ * always follows the departure.
+ */
+import { AircraftClasses } from '../generator/generator.constants';
+import type {
+  GeneratorAirport,
+  GeneratorRequest,
+  RouteCandidate,
+} from '../generator/generator-types';
+import { RouteTopology } from '../generator/generator.constants';
+import {
+  DiversionCredit,
+  FlightRules,
+  LegOrder,
+  StopOrigin,
+  StopRole,
+  TourFormat,
+  TourLimit,
+  TourSource,
+  TourStatus,
+  TourType,
+} from './tour.constants';
+import type {
+  Tour,
+  TourLeg,
+  TourProvenance,
+  TourRules,
+  TourSettings,
+  TourStop,
+  TourSummary,
+} from './tour-types';
+
+export const TourEditKind = {
+  add: 'add',
+  remove: 'remove',
+  move: 'move',
+  replace: 'replace',
+} as const;
+export type TourEditKind = (typeof TourEditKind)[keyof typeof TourEditKind];
+
+/** Positions count the airports the user can change, from 0. */
+export type TourEdit =
+  | { readonly kind: typeof TourEditKind.add; readonly index: number; readonly ident: string }
+  | { readonly kind: typeof TourEditKind.remove; readonly index: number }
+  | { readonly kind: typeof TourEditKind.move; readonly from: number; readonly to: number }
+  | { readonly kind: typeof TourEditKind.replace; readonly index: number; readonly ident: string };
+
+export const TourEditProblem = {
+  badIndex: 'bad-index',
+  tooFewStops: 'too-few-stops',
+  tooManyStops: 'too-many-stops',
+  /** The same airport twice in a row: a leg of no length. */
+  repeatedStop: 'repeated-stop',
+  unknownAirport: 'unknown-airport',
+} as const;
+export type TourEditProblem = (typeof TourEditProblem)[keyof typeof TourEditProblem];
+
+export class TourEditError extends Error {
+  constructor(
+    readonly problem: TourEditProblem,
+    message: string,
+  ) {
+    super(message);
+    this.name = 'TourEditError';
+  }
+}
+
+export const isLoopType = (type: Tour['type']): boolean => type === TourType.radialLoop;
+
+/** The idents the user can change: a loop without its return. */
+export function editableIdents(tour: Pick<Tour, 'type' | 'stops'>): string[] {
+  const idents = tour.stops.map((stop) => stop.ident);
+  return isLoopType(tour.type) ? idents.slice(0, -1) : idents;
+}
+
+/** The whole route after the edits, a loop's return included. */
+export function applyEdits(
+  editable: readonly string[],
+  loop: boolean,
+  edits: readonly TourEdit[],
+): string[] {
+  const list = [...editable];
+  const check = (index: number, length: number): void => {
+    if (!Number.isInteger(index) || index < 0 || index >= length) {
+      throw new TourEditError(
+        TourEditProblem.badIndex,
+        `No stop at position ${index}; positions run from 0 to ${length - 1}.`,
+      );
+    }
+  };
+  for (const edit of edits) {
+    switch (edit.kind) {
+      case TourEditKind.add:
+        check(edit.index, list.length + 1);
+        list.splice(edit.index, 0, edit.ident.toUpperCase());
+        break;
+      case TourEditKind.remove:
+        check(edit.index, list.length);
+        list.splice(edit.index, 1);
+        break;
+      case TourEditKind.move: {
+        check(edit.from, list.length);
+        check(edit.to, list.length);
+        const [moved] = list.splice(edit.from, 1);
+        list.splice(edit.to, 0, moved as string);
+        break;
+      }
+      case TourEditKind.replace:
+        check(edit.index, list.length);
+        list[edit.index] = edit.ident.toUpperCase();
+        break;
+    }
+  }
+  const route = loop && list.length > 0 ? [...list, list[0] as string] : list;
+  // A loop needs a stop besides its base: base, stop, base.
+  const minimum = loop ? TourLimit.minStops + 1 : TourLimit.minStops;
+  if (route.length < minimum) {
+    throw new TourEditError(TourEditProblem.tooFewStops, 'A route needs at least one leg.');
+  }
+  if (route.length > TourLimit.maxStops) {
+    throw new TourEditError(
+      TourEditProblem.tooManyStops,
+      `A route has at most ${TourLimit.maxStops} airports.`,
+    );
+  }
+  for (let index = 1; index < route.length; index += 1) {
+    if (route[index] === route[index - 1]) {
+      throw new TourEditError(
+        TourEditProblem.repeatedStop,
+        `${route[index]} follows itself; remove one of the two.`,
+      );
+    }
+  }
+  return route;
+}
+
+export function settingsFromRequest(request: GeneratorRequest): TourSettings {
+  const aircraft = AircraftClasses[request.aircraftClass];
+  return {
+    avoidHubs: request.avoidHubs ?? aircraft.avoidHubs,
+    allowClosed: request.allowClosed ?? false,
+    allowMilitary: request.allowMilitary ?? false,
+    countries: request.countries ?? [],
+    legMinNm: request.legMinNm ?? aircraft.legNm.min,
+    legMaxNm: request.legMaxNm ?? aircraft.legNm.max,
+  };
+}
+
+export function defaultRules(visualRules: boolean): TourRules {
+  return {
+    legOrder: LegOrder.inOrder,
+    fullStop: true,
+    diversion: { allowed: true, credit: DiversionCredit.completed },
+    teleportDetection: true,
+    flightRules: visualRules ? FlightRules.vfr : FlightRules.ifr,
+    validity: null,
+    allowedAircraft: null,
+  };
+}
+
+function roleOf(index: number, count: number, loop: boolean): TourStop['role'] {
+  if (index === 0) return StopRole.departure;
+  if (index < count - 1) return StopRole.stop;
+  return loop ? StopRole.return : StopRole.destination;
+}
+
+export function toStops(
+  route: readonly GeneratorAirport[],
+  loop: boolean,
+  originOf: (ident: string, index: number) => TourStop['origin'],
+): TourStop[] {
+  return route.map((airport, index) => ({
+    ident: airport.ident,
+    name: airport.name,
+    latitude: airport.latitude,
+    longitude: airport.longitude,
+    elevationFeet: airport.elevationFeet ?? null,
+    isoCountry: airport.isoCountry,
+    role: roleOf(index, route.length, loop),
+    origin: originOf(airport.ident, index),
+    classification: null,
+  }));
+}
+
+function toLegs(candidate: RouteCandidate, previous?: readonly TourLeg[]): TourLeg[] {
+  return candidate.legs.map((leg) => {
+    // Keep what the author attached to a leg that is still the same leg.
+    const same = previous?.find((old) => old.from === leg.from && old.to === leg.to);
+    return {
+      ...leg,
+      waypoints: same?.waypoints ?? [],
+      rules: same?.rules ?? null,
+      booklet: same?.booklet ?? null,
+    };
+  });
+}
+
+function routeFigures(candidate: RouteCandidate) {
+  return {
+    totals: {
+      totalNm: candidate.totalNm,
+      flightMinutes: candidate.flightMinutes,
+      days: candidate.days,
+    },
+    score: candidate.score,
+    warnings: candidate.warnings,
+  };
+}
+
+export interface NewTourOptions {
+  readonly id: string;
+  readonly name: string;
+  readonly now: Date;
+  readonly provenance: TourProvenance;
+  readonly description?: string;
+  readonly tags?: readonly string[];
+}
+
+/** A tour from a candidate the generator returned for `request`. */
+export function tourFromCandidate(
+  candidate: RouteCandidate,
+  request: GeneratorRequest,
+  rank: number,
+  options: NewTourOptions,
+): Tour {
+  const aircraft = AircraftClasses[request.aircraftClass];
+  const loop = request.topology === RouteTopology.radialLoop;
+  const last = candidate.airports.length - 1;
+  const chosen = (index: number): boolean => index === 0 || (!loop && index === last);
+  const at = options.now.toISOString();
+  return {
+    schemaVersion: TourFormat.schemaVersion,
+    id: options.id,
+    version: TourFormat.firstVersion,
+    name: options.name,
+    description: options.description ?? '',
+    type: loop ? TourType.radialLoop : TourType.pointToPoint,
+    tags: options.tags ?? [],
+    favorite: false,
+    author: { name: null, source: TourSource.generator },
+    createdAt: at,
+    updatedAt: at,
+    aircraft: { classId: aircraft.id, profile: aircraft },
+    plannedAt: request.plannedAt,
+    settings: settingsFromRequest(request),
+    generation: { request, rank, edited: false },
+    stops: toStops(candidate.airports, loop, (_ident, index) =>
+      chosen(index) || (loop && index === last) ? StopOrigin.user : StopOrigin.generator,
+    ),
+    legs: toLegs(candidate),
+    rules: defaultRules(aircraft.visualRules),
+    sideLoops: [],
+    event: null,
+    ...routeFigures(candidate),
+    provenance: options.provenance,
+    progress: { status: TourStatus.planned, completedLegs: [], startedAt: null, completedAt: null },
+  };
+}
+
+/**
+ * The tour with a new route (or a new planned time), its figures
+ * recalculated. `route` holds the airports in order, a loop's return
+ * included; `build` works the route out (route-builder.ts).
+ */
+export function rerouteTour(
+  tour: Tour,
+  route: readonly GeneratorAirport[],
+  build: (route: readonly GeneratorAirport[]) => RouteCandidate,
+  changes: {
+    readonly now: Date;
+    readonly provenance: TourProvenance;
+    readonly plannedAt?: string;
+    /** Idents the user put in with this change. */
+    readonly added?: readonly string[];
+  },
+): Tour {
+  const candidate = build(route);
+  const loop = isLoopType(tour.type);
+  const before = new Map(tour.stops.map((stop) => [stop.ident, stop.origin]));
+  const added = new Set(changes.added ?? []);
+  const sameRoute =
+    route.length === tour.stops.length &&
+    route.every((airport, index) => airport.ident === tour.stops[index]?.ident);
+  return {
+    ...tour,
+    version:
+      sameRoute && changes.plannedAt === undefined ? tour.version : nextVersion(tour.version),
+    updatedAt: changes.now.toISOString(),
+    plannedAt: changes.plannedAt ?? tour.plannedAt,
+    generation:
+      tour.generation === null
+        ? null
+        : { ...tour.generation, edited: tour.generation.edited || !sameRoute },
+    stops: toStops(route, loop, (ident) =>
+      added.has(ident) ? StopOrigin.user : (before.get(ident) ?? StopOrigin.user),
+    ),
+    legs: toLegs(candidate, tour.legs),
+    ...routeFigures(candidate),
+    provenance: changes.provenance,
+  };
+}
+
+/** "1.2.3" → "1.2.4"; anything else starts again at the first version. */
+export function nextVersion(version: string): string {
+  const match = /^(\d+)\.(\d+)\.(\d+)$/.exec(version);
+  if (match === null) return TourFormat.firstVersion;
+  return `${match[1]}.${match[2]}.${Number(match[3]) + 1}`;
+}
+
+/** Airports the user put in: never "a hub used because nothing else fit". */
+export function userChosen(tour: Pick<Tour, 'stops'>, added: readonly string[] = []): string[] {
+  return [
+    ...tour.stops.filter((stop) => stop.origin !== StopOrigin.generator).map((s) => s.ident),
+    ...added,
+  ];
+}
+
+export function summarizeTour(tour: Tour): TourSummary {
+  return {
+    id: tour.id,
+    name: tour.name,
+    type: tour.type,
+    tags: tour.tags,
+    favorite: tour.favorite,
+    status: tour.progress.status,
+    aircraftClass: tour.aircraft.classId,
+    route: tour.stops.map((stop) => stop.ident),
+    totalNm: tour.totals.totalNm,
+    days: tour.totals.days,
+    legs: tour.legs.length,
+    updatedAt: tour.updatedAt,
+  };
+}
+
+/** Words a library search matches: name, description, tags, idents and airport names. */
+export function tourMatches(tour: Tour, query: string): boolean {
+  const words = query
+    .toLocaleLowerCase()
+    .split(/\s+/)
+    .filter((word) => word !== '');
+  if (words.length === 0) return true;
+  const text = [
+    tour.name,
+    tour.description,
+    ...tour.tags,
+    ...tour.stops.flatMap((stop) => [stop.ident, stop.name]),
+  ]
+    .join(' ')
+    .toLocaleLowerCase();
+  return words.every((word) => text.includes(word));
+}

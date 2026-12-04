@@ -25,7 +25,6 @@ import {
   type AirportDetail,
   type AirportMapPoint,
   type AirportSearchFilters,
-  type RouteCandidate,
 } from '@xtour/core';
 import { api } from '../api-client';
 import { i18next } from '../i18n';
@@ -44,6 +43,7 @@ import { useLengthUnit } from '../length-unit';
 import { AirportInfoDetail, airportInfoElement } from './airport-info';
 import { MapLegend } from './MapLegend';
 import { addRouteLayers, setRoute } from './route-layers';
+import type { DrawnRoute } from './route-layers';
 
 maplibregl.setWorkerUrl(mapWorkerUrl);
 
@@ -56,7 +56,7 @@ export interface AirportMapProps {
   /** Reload the airports after each refresh of the database. */
   readonly refreshedAt: string | undefined;
   /** A route candidate to show, from the generator. */
-  readonly route?: RouteCandidate | undefined;
+  readonly route?: DrawnRoute | undefined;
 }
 
 export default function AirportMap({

@@ -5,14 +5,26 @@ export const CliCommand = {
   help: 'help',
 } as const;
 
-/** The five tools of the minimal MCP server (plan, section 23.4, Phase 1). */
+/**
+ * Tools of the MCP server: the five of Phase 1 (plan, section 23.4) and the
+ * tour tools of M5 (section 23.1). Deleting and importing stay in the UI.
+ */
 export const ToolName = {
   searchAirports: 'search_airports',
   getAirport: 'get_airport',
   generateCandidates: 'generate_candidates',
   getAlternates: 'get_alternates',
   saveTour: 'save_tour',
+  listTours: 'list_tours',
+  getTour: 'get_tour',
+  editTour: 'edit_tour',
+  updateTour: 'update_tour',
+  copyTour: 'copy_tour',
+  exportTour: 'export_tour',
 } as const;
+
+/** Folder of `.xtour` packages export_tour writes, in the data folder. */
+export const ExportFolder = 'exports';
 
 export const McpServerName = 'xplane-tour-generator';
 
@@ -27,7 +39,9 @@ Commands:
 export const Instructions =
   'Plans tours for X-Plane 12 from the airports X-Plane itself uses. Search airports, ' +
   'generate route candidates for an aircraft class (seeded: the same request, seed and ' +
-  'plannedAt give the same routes), look up alternates, and save a chosen candidate. ' +
+  'plannedAt give the same routes), look up alternates, save a chosen candidate as a ' +
+  'tour, then list, edit (add, remove, move, replace stops), copy and export tours ' +
+  '(X-Plane FMS plans or a .xtour package). ' +
   'Report every leg with its alternates and warnings. Never invent airports, ' +
   'frequencies, procedures or NOTAMs: only what the tools return. Tours in closed ' +
   'airspace (for example Ukraine) are for the simulator only; say so.';

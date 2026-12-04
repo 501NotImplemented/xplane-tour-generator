@@ -1,0 +1,63 @@
+import { describe, expect, it } from 'vitest';
+import { AircraftClassId, AircraftClasses } from '../generator.constants';
+import { WarningCode, type GeneratorAirport } from '../generator-types';
+import { buildRoute, routeContext } from '../route-builder';
+
+function field(
+  ident: string,
+  latitude: number,
+  longitude: number,
+  extra: Partial<GeneratorAirport> = {},
+): GeneratorAirport {
+  return {
+    ident,
+    name: `Field ${ident}`,
+    latitude,
+    longitude,
+    kind: 'land',
+    closed: false,
+    isoCountry: 'UA',
+    airportType: 'small_airport',
+    scheduledService: false,
+    installedScenery: false,
+    military: false,
+    runways: [{ lengthMeters: 900, surface: 'grass' }],
+    ...extra,
+  };
+}
+
+const a = field('A', 49, 30);
+const b = field('B', 49.5, 30); // 30 NM north of A
+const near = field('N', 49.6, 30.1);
+const far = field('F', 53, 30); // 240 NM north of A
+const strip = field('S', 49.2, 30, { runways: [{ lengthMeters: 300, surface: 'grass' }] });
+
+const context = routeContext({
+  aircraft: AircraftClasses[AircraftClassId.lightPiston],
+  plannedAt: new Date('2027-06-15T06:00:00Z'),
+  chosen: ['A'],
+  alternatePool: [a, b, near, far],
+});
+const codes = (route: GeneratorAirport[]) => buildRoute(route, context).warnings;
+
+describe('route builder', () => {
+  it('works out legs, times and alternates for any list of airports', () => {
+    const route = buildRoute([a, far, a], context);
+    expect(route.legs.map((leg) => [leg.from, leg.to])).toEqual([
+      ['A', 'F'],
+      ['F', 'A'],
+    ]);
+    expect(Math.round(route.totalNm)).toBe(480);
+    expect((route.legs[1]?.departAt ?? '') > (route.legs[0]?.arriveAt ?? '')).toBe(true);
+    expect(buildRoute([a, b], context).legs[0]?.alternates.map((alt) => alt.ident)).toEqual(['N']);
+  });
+
+  it('warns of legs outside the class range and airports the class cannot use', () => {
+    expect(codes([a, far])).toContainEqual({ code: WarningCode.legTooLong, leg: 0, limitNm: 150 });
+    expect(codes([a, b])).toContainEqual({ code: WarningCode.legTooShort, leg: 0, limitNm: 40 });
+    expect(codes([a, strip, far])).toContainEqual({
+      code: WarningCode.unsuitableAirport,
+      ident: 'S',
+    });
+  });
+});

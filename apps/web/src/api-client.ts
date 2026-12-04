@@ -22,8 +22,13 @@ import {
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
+  type GeneratorRequest,
   type GeneratorRequestInput,
   type GeneratorResult,
+  type Tour,
+  type TourEdit,
+  type TourSummary,
+  tourPath,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -48,8 +53,51 @@ function writeHeaders(): HeadersInit {
 
 async function expectOk(response: Response): Promise<Response> {
   if (response.status === HttpForbidden) markSessionExpired();
-  if (!response.ok) throw new Error(`${response.url}: HTTP ${response.status}`);
+  if (!response.ok) {
+    // The tour endpoints explain a refusal in words (`{ error: "…" }`).
+    const body = (await response.json().catch(() => undefined)) as { error?: unknown } | undefined;
+    throw new Error(
+      typeof body?.error === 'string' ? body.error : `${response.url}: HTTP ${response.status}`,
+    );
+  }
   return response;
+}
+
+async function send<T>(method: string, path: string, body?: unknown): Promise<T> {
+  // No content type without a body: the server refuses an empty JSON body.
+  const token = sessionStorage.getItem(TokenStorageKey) ?? '';
+  const init: RequestInit = { method, headers: { [ApiHeader.sessionToken]: token } };
+  if (body !== undefined) {
+    init.headers = writeHeaders();
+    init.body = JSON.stringify(body);
+  }
+  return (await expectOk(await fetch(path, init))).json() as Promise<T>;
+}
+
+export interface TourListing {
+  readonly tours: TourSummary[];
+  readonly problems: { readonly file: string; readonly message: string }[];
+}
+
+export interface ImportWarning {
+  readonly code: string;
+  readonly ident?: string;
+  readonly file?: string;
+  readonly nm?: number;
+}
+
+export interface ImportResult {
+  readonly tour: Tour;
+  readonly action: 'created' | 'replaced' | 'copied';
+  readonly warnings: ImportWarning[];
+}
+
+export interface TourChanges {
+  readonly name?: string;
+  readonly description?: string;
+  readonly tags?: string[];
+  readonly favorite?: boolean;
+  readonly plannedAt?: string;
 }
 
 export const api = {
@@ -140,6 +188,52 @@ export const api = {
         }),
       )
     ).json() as Promise<GeneratorResult>,
+
+  listTours: async (query: string, favorite: boolean): Promise<TourListing> => {
+    const params = new URLSearchParams();
+    if (query.trim() !== '') params.set('query', query.trim());
+    if (favorite) params.set('favorite', 'true');
+    const suffix = params.size > 0 ? `?${params.toString()}` : '';
+    return (
+      await expectOk(await fetch(`${ApiPath.tours}${suffix}`))
+    ).json() as Promise<TourListing>;
+  },
+
+  tour: async (id: string): Promise<Tour> =>
+    ((await (await expectOk(await fetch(tourPath(id)))).json()) as { tour: Tour }).tour,
+
+  saveTour: async (name: string, request: GeneratorRequest, rank: number): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', ApiPath.tours, { name, request, rank })).tour,
+
+  updateTour: async (id: string, changes: TourChanges): Promise<Tour> =>
+    (await send<{ tour: Tour }>('PATCH', tourPath(id), changes)).tour,
+
+  editTour: async (id: string, edits: TourEdit[]): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourEdits), { edits })).tour,
+
+  copyTour: async (id: string): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourCopy), {})).tour,
+
+  deleteTour: async (id: string): Promise<void> => {
+    await send('DELETE', tourPath(id));
+  },
+
+  exportFms: async (id: string): Promise<{ folder: string; files: string[] }> =>
+    send('POST', tourPath(id, ApiPath.tourFms)),
+
+  /** Address of the tour's `.xtour` package (a plain download). */
+  packageUrl: (id: string): string => tourPath(id, ApiPath.tourPackage),
+
+  importPackage: async (file: File): Promise<ImportResult> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.tourImport, {
+          method: 'POST',
+          headers: { ...writeHeaders(), 'content-type': 'application/octet-stream' },
+          body: file,
+        }),
+      )
+    ).json() as Promise<ImportResult>,
 
   events: (): EventSource => new EventSource(ApiPath.events),
 };

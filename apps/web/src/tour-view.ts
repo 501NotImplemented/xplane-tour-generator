@@ -1,0 +1,95 @@
+/**
+ * Texts and small conversions of the Tours card (M5), kept apart from the
+ * component so they can be tested without a browser.
+ */
+import type { TFunction } from 'i18next';
+import { CommonKey, RouteTopology, TourLimit, TourStatus, TourType, type Tour } from '@xtour/core';
+import type { ImportResult, ImportWarning } from './api-client';
+import type { DrawnRoute } from './map/route-layers';
+import type { DescribedRoute } from './route-description';
+
+const StatusKeys: Readonly<Record<TourStatus, CommonKey>> = {
+  [TourStatus.planned]: CommonKey.toursStatusPlanned,
+  [TourStatus.inProgress]: CommonKey.toursStatusInProgress,
+  [TourStatus.completed]: CommonKey.toursStatusCompleted,
+};
+
+export function statusText(status: TourStatus, t: TFunction): string {
+  return t(StatusKeys[status]);
+}
+
+/** "grid, An-2 ,, VFR" → ["grid", "An-2", "VFR"], within the schema's limits. */
+export function parseTags(text: string): string[] {
+  const tags = text
+    .split(',')
+    .map((tag) => tag.trim().slice(0, TourLimit.maxTagLength))
+    .filter((tag) => tag !== '');
+  return [...new Set(tags)].slice(0, TourLimit.maxTags);
+}
+
+export function topologyOf(tour: Pick<Tour, 'type'>): RouteTopology {
+  return tour.type === TourType.radialLoop ? RouteTopology.radialLoop : RouteTopology.pointToPoint;
+}
+
+/** The tour as the map draws it. */
+export function drawnTour(tour: Tour): DrawnRoute {
+  return { airports: tour.stops, legs: tour.legs };
+}
+
+/** The tour as the route descriptions read it. */
+export function describedTour(tour: Tour): DescribedRoute {
+  return {
+    airports: tour.stops,
+    legs: tour.legs,
+    totalNm: tour.totals.totalNm,
+    flightMinutes: tour.totals.flightMinutes,
+    days: tour.totals.days,
+  };
+}
+
+export function importWarningText(warning: ImportWarning, t: TFunction): string {
+  const ident = warning.ident ?? '';
+  const distance = Math.round(Math.abs(warning.nm ?? 0));
+  switch (warning.code) {
+    case 'unresolved-airport':
+      return t(CommonKey.toursWarnUnresolved, { ident });
+    case 'airport-moved':
+      return t(CommonKey.toursWarnMoved, { ident, distance });
+    case 'airport-renamed':
+      return t(CommonKey.toursWarnRenamed, { ident });
+    case 'distance-changed':
+      return t(CommonKey.toursWarnDistance, { distance });
+    case 'no-scenery':
+      return t(CommonKey.toursWarnNoScenery, { ident });
+    case 'skipped-file':
+      return t(CommonKey.toursWarnSkipped, { file: warning.file ?? '' });
+    case 'not-recalculated':
+      return t(CommonKey.toursWarnNotRecalculated);
+    default:
+      return warning.code;
+  }
+}
+
+export function importText(result: ImportResult, t: TFunction): string {
+  const name = result.tour.name;
+  switch (result.action) {
+    case 'replaced':
+      return t(CommonKey.toursImportReplaced, { name });
+    case 'copied':
+      return t(CommonKey.toursImportCopied, { name });
+    default:
+      return t(CommonKey.toursImported, { name });
+  }
+}
+
+/** "2027-06-15T06:00:00.000Z" → "2027-06-15T06:00" (datetime-local, read as UTC). */
+export function toDateTimeLocal(iso: string): string {
+  return iso.slice(0, 'YYYY-MM-DDTHH:mm'.length);
+}
+
+/** "2027-06-15T06:00" (UTC) → ISO 8601, or undefined when not a time. */
+export function fromDateTimeLocal(value: string): string | undefined {
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(value)) return undefined;
+  const time = Date.parse(`${value}:00Z`);
+  return Number.isNaN(time) ? undefined : new Date(time).toISOString();
+}

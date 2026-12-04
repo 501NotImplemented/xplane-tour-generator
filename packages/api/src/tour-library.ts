@@ -1,0 +1,264 @@
+/**
+ * The local tour library (plan, section 13; milestone M5): one canonical
+ * tour per file, `<id>.json`, in the application's `tours` folder.
+ *
+ * Nothing is lost silently (section 23.1): before a tour is changed, the
+ * version it replaces is kept in `history/<id>/`; a deleted tour is moved
+ * to `trash/`, not erased. A new tour never takes the file of another.
+ * Every file read passes the tour schema; a file that does not is listed
+ * as a problem, never half read.
+ *
+ * Saves of the M4 draft format (`xtour-draft`) are turned into tours the
+ * first time the library is read, and the draft files move to `history/`.
+ */
+import { randomUUID } from 'node:crypto';
+import { mkdir, readdir, readFile, rename, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import {
+  summarizeTour,
+  tourFromCandidate,
+  tourMatches,
+  TourFormat,
+  type GeneratorRequest,
+  type RouteCandidate,
+  type Tour,
+  type TourProvenance,
+  type TourStatus,
+  type TourSummary,
+} from '@xtour/core';
+import { TourDraftFormat } from './api.constants';
+import { TourSchema } from './tour-schema';
+
+const JsonIndent = 2;
+const FileExistsCode = 'EEXIST';
+const NotFoundCode = 'ENOENT';
+const Uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const DraftsFolder = 'drafts';
+
+/** "2026-12-04T21:12:22.123Z" → "20261204-211222123" */
+const stamp = (iso: string): string => iso.replace(/[-:.]/g, '').replace('T', '-').replace('Z', '');
+
+export const isTourId = (id: string): boolean => Uuid.test(id);
+
+export interface TourFilter {
+  readonly query?: string;
+  readonly tag?: string;
+  readonly favorite?: boolean;
+  readonly status?: TourStatus;
+}
+
+export interface LibraryProblem {
+  readonly file: string;
+  readonly message: string;
+}
+
+export interface TourListing {
+  readonly tours: readonly TourSummary[];
+  /** Files that are not valid tours; left where they are. */
+  readonly problems: readonly LibraryProblem[];
+}
+
+/** An M4 save, as tour-store wrote it. */
+interface TourDraft {
+  readonly format: typeof TourDraftFormat.name;
+  readonly name: string;
+  readonly savedAt: string;
+  readonly request: GeneratorRequest;
+  readonly rank: number;
+  readonly candidate: RouteCandidate;
+  readonly provenance: {
+    readonly sources: readonly string[];
+    readonly method?: string;
+    readonly at: string;
+  };
+}
+
+export class TourLibrary {
+  private migrated = false;
+
+  constructor(
+    readonly directory: string,
+    private readonly application: string,
+  ) {}
+
+  private file(id: string): string {
+    if (!isTourId(id)) throw new Error(`not a tour id: ${id}`);
+    return path.join(this.directory, `${id.toLowerCase()}${TourFormat.fileExtension}`);
+  }
+
+  async list(filter: TourFilter = {}): Promise<TourListing> {
+    const { tours, problems } = await this.readAll();
+    const tag = filter.tag?.toLocaleLowerCase();
+    const kept = tours.filter(
+      (tour) =>
+        (filter.query === undefined || tourMatches(tour, filter.query)) &&
+        (tag === undefined || tour.tags.some((t) => t.toLocaleLowerCase() === tag)) &&
+        (filter.favorite === undefined || tour.favorite === filter.favorite) &&
+        (filter.status === undefined || tour.progress.status === filter.status),
+    );
+    kept.sort(
+      (a, b) =>
+        Number(b.favorite) - Number(a.favorite) ||
+        b.updatedAt.localeCompare(a.updatedAt) ||
+        a.name.localeCompare(b.name),
+    );
+    return { tours: kept.map(summarizeTour), problems };
+  }
+
+  /** The tour, or undefined when the library has none with this id. */
+  async get(id: string): Promise<Tour | undefined> {
+    if (!isTourId(id)) return undefined;
+    await this.migrateDrafts();
+    let text: string;
+    try {
+      text = await readFile(this.file(id), 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === NotFoundCode) return undefined;
+      throw error;
+    }
+    return TourSchema.parse(JSON.parse(text));
+  }
+
+  /** Adds a new tour; fails if one with its id is already there. */
+  async create(tour: Tour): Promise<void> {
+    await mkdir(this.directory, { recursive: true });
+    await writeFile(this.file(tour.id), json(TourSchema.parse(tour)), {
+      encoding: 'utf8',
+      flag: 'wx',
+    });
+  }
+
+  /** Replaces a tour, keeping the version it replaces in the history. */
+  async update(tour: Tour): Promise<void> {
+    const file = this.file(tour.id);
+    const checked = TourSchema.parse(tour);
+    const previous = await readFile(file, 'utf8');
+    const history = path.join(this.directory, TourFormat.historyFolder, tour.id.toLowerCase());
+    await mkdir(history, { recursive: true });
+    const old = TourSchema.safeParse(JSON.parse(previous));
+    const oldStamp = old.success ? stamp(old.data.updatedAt) : stamp(new Date().toISOString());
+    await writeExclusive(
+      history,
+      `${oldStamp}-v${old.success ? old.data.version : 'unknown'}`,
+      previous,
+    );
+    const temporary = `${file}.${randomUUID()}.tmp`;
+    await writeFile(temporary, json(checked), 'utf8');
+    await rename(temporary, file);
+  }
+
+  /** Moves the tour to the trash folder. */
+  async remove(id: string, now: Date): Promise<boolean> {
+    const file = this.file(id);
+    const trash = path.join(this.directory, TourFormat.trashFolder);
+    await mkdir(trash, { recursive: true });
+    try {
+      await rename(
+        file,
+        path.join(
+          trash,
+          `${id.toLowerCase()}-${stamp(now.toISOString())}${TourFormat.fileExtension}`,
+        ),
+      );
+      return true;
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === NotFoundCode) return false;
+      throw error;
+    }
+  }
+
+  /** Earlier versions of a tour, newest first (file names). */
+  async history(id: string): Promise<string[]> {
+    if (!isTourId(id)) return [];
+    try {
+      const names = await readdir(
+        path.join(this.directory, TourFormat.historyFolder, id.toLowerCase()),
+      );
+      return names.sort().reverse();
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === NotFoundCode) return [];
+      throw error;
+    }
+  }
+
+  private async readAll(): Promise<{ tours: Tour[]; problems: LibraryProblem[] }> {
+    await this.migrateDrafts();
+    const tours: Tour[] = [];
+    const problems: LibraryProblem[] = [];
+    for (const name of await this.jsonFiles()) {
+      try {
+        const parsed = TourSchema.safeParse(
+          JSON.parse(await readFile(path.join(this.directory, name), 'utf8')),
+        );
+        if (parsed.success) tours.push(parsed.data);
+        else problems.push({ file: name, message: parsed.error.issues[0]?.message ?? 'invalid' });
+      } catch (error) {
+        problems.push({ file: name, message: (error as Error).message });
+      }
+    }
+    return { tours, problems };
+  }
+
+  private async jsonFiles(): Promise<string[]> {
+    try {
+      return (await readdir(this.directory, { withFileTypes: true }))
+        .filter((entry) => entry.isFile() && entry.name.endsWith(TourFormat.fileExtension))
+        .map((entry) => entry.name);
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === NotFoundCode) return [];
+      throw error;
+    }
+  }
+
+  /** M4 drafts become tours (once per library). */
+  private async migrateDrafts(): Promise<void> {
+    if (this.migrated) return;
+    this.migrated = true;
+    for (const name of await this.jsonFiles()) {
+      if (isTourId(name.slice(0, -TourFormat.fileExtension.length))) continue;
+      const file = path.join(this.directory, name);
+      let draft: TourDraft;
+      try {
+        draft = JSON.parse(await readFile(file, 'utf8')) as TourDraft;
+      } catch {
+        continue;
+      }
+      if (draft.format !== TourDraftFormat.name) continue;
+      const provenance: TourProvenance = {
+        application: this.application,
+        sources: draft.provenance.sources,
+        method: draft.provenance.method ?? null,
+        at: draft.provenance.at,
+      };
+      const tour = tourFromCandidate(draft.candidate, draft.request, draft.rank, {
+        id: randomUUID(),
+        name: draft.name,
+        now: new Date(draft.savedAt),
+        provenance,
+      });
+      const checked = TourSchema.safeParse(tour);
+      if (!checked.success) continue;
+      await this.create(checked.data);
+      const drafts = path.join(this.directory, TourFormat.historyFolder, DraftsFolder);
+      await mkdir(drafts, { recursive: true });
+      await rename(file, path.join(drafts, name));
+    }
+  }
+}
+
+function json(value: unknown): string {
+  return `${JSON.stringify(value, null, JsonIndent)}\n`;
+}
+
+/** Writes `<base>.json`, or `<base>-2.json`… when taken. */
+async function writeExclusive(directory: string, base: string, content: string): Promise<string> {
+  for (let clash = 1; ; clash += 1) {
+    const name = `${clash === 1 ? base : `${base}-${clash}`}${TourFormat.fileExtension}`;
+    try {
+      await writeFile(path.join(directory, name), content, { encoding: 'utf8', flag: 'wx' });
+      return name;
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== FileExistsCode) throw error;
+    }
+  }
+}

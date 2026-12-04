@@ -1,0 +1,177 @@
+/**
+ * The tour endpoints (M5): the library, editing, FMS export and `.xtour`
+ * packages, over the application API. Bodies are checked with the API's
+ * schemas; API errors become HTTP statuses with the API's message.
+ */
+import type { FastifyInstance, FastifyReply, RawServerDefault } from 'fastify';
+import { z } from 'zod';
+import {
+  ApiError,
+  ApiErrorCode,
+  CopyTourInput,
+  EditTourInput,
+  ListToursInput,
+  PackageError,
+  PackageErrorCode,
+  PackageLimit,
+  SaveTourInput,
+  TourIdInput,
+  UpdateTourInput,
+  type TourApi,
+} from '@xtour/api';
+import type { IncomingMessage, ServerResponse } from 'node:http';
+import { ApiPath } from '@xtour/core';
+import type { Logger } from '../logging';
+import { HttpStatus } from '../server.constants';
+
+const PackageMediaTypes = ['application/octet-stream', 'application/zip'];
+const PackageMediaType = 'application/zip';
+
+const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
+  [ApiErrorCode.notFound]: HttpStatus.notFound,
+  [ApiErrorCode.noSuchTour]: HttpStatus.notFound,
+  [ApiErrorCode.notUsable]: HttpStatus.unprocessable,
+  [ApiErrorCode.noSuchCandidate]: HttpStatus.unprocessable,
+  [ApiErrorCode.badEdit]: HttpStatus.unprocessable,
+  [ApiErrorCode.noFmsFolder]: HttpStatus.conflict,
+  [ApiErrorCode.noTourStore]: HttpStatus.serviceUnavailable,
+};
+
+/** Query strings carry text: "true" and "false" become booleans. */
+const ListQuery = ListToursInput.extend({
+  favorite: z
+    .enum(['true', 'false'])
+    .transform((value) => value === 'true')
+    .optional(),
+});
+
+function sendError(reply: FastifyReply, error: unknown): FastifyReply {
+  if (error instanceof ApiError) {
+    return reply.code(ApiErrorStatus[error.code]).send({ error: error.message, code: error.code });
+  }
+  if (error instanceof PackageError) {
+    const status =
+      error.code === PackageErrorCode.tooLarge ? HttpStatus.payloadTooLarge : HttpStatus.badRequest;
+    return reply.code(status).send({ error: error.message, code: error.code });
+  }
+  throw error;
+}
+
+type HttpApp = FastifyInstance<
+  RawServerDefault,
+  IncomingMessage,
+  ServerResponse<IncomingMessage>,
+  Logger
+>;
+
+export function registerTourRoutes(app: HttpApp, api: TourApi): void {
+  // A package arrives as the raw bytes of the file.
+  app.addContentTypeParser(
+    PackageMediaTypes,
+    { parseAs: 'buffer', bodyLimit: PackageLimit.maxPackageBytes },
+    (_request, body, done) => done(null, body),
+  );
+
+  const handle =
+    <T>(
+      schema: z.ZodType<T>,
+      read: (request: { params: unknown; body: unknown; query: unknown }) => unknown,
+      work: (input: T) => Promise<unknown>,
+    ) =>
+    async (request: { params: unknown; body: unknown; query: unknown }, reply: FastifyReply) => {
+      const input = schema.safeParse(read(request));
+      if (!input.success) {
+        return reply.code(HttpStatus.badRequest).send({ error: input.error.issues });
+      }
+      try {
+        return await work(input.data);
+      } catch (error) {
+        return sendError(reply, error);
+      }
+    };
+  const withId = (request: { params: unknown; body: unknown }) => ({
+    ...(request.body as object | undefined),
+    ...(request.params as object),
+  });
+
+  app.get(
+    ApiPath.tours,
+    handle(
+      ListQuery,
+      (request) => request.query,
+      (input) => api.listTours(input),
+    ),
+  );
+  app.post(
+    ApiPath.tours,
+    handle(
+      SaveTourInput,
+      (request) => request.body,
+      (input) => api.saveTour(input),
+    ),
+  );
+  app.get(
+    ApiPath.tour,
+    handle(
+      TourIdInput,
+      (request) => request.params,
+      (input) => api.getTour(input),
+    ),
+  );
+  app.patch(
+    ApiPath.tour,
+    handle(UpdateTourInput, withId, (input) => api.updateTour(input)),
+  );
+  app.delete(
+    ApiPath.tour,
+    handle(
+      TourIdInput,
+      (request) => request.params,
+      (input) => api.removeTour(input),
+    ),
+  );
+  app.post(
+    ApiPath.tourEdits,
+    handle(EditTourInput, withId, (input) => api.editTour(input)),
+  );
+  app.post(
+    ApiPath.tourCopy,
+    handle(CopyTourInput, withId, (input) => api.copyTour(input)),
+  );
+  app.post(
+    ApiPath.tourFms,
+    handle(
+      TourIdInput,
+      (request) => request.params,
+      (input) => api.exportFms(input),
+    ),
+  );
+
+  app.get(ApiPath.tourPackage, async (request, reply) => {
+    const input = TourIdInput.safeParse(request.params);
+    if (!input.success)
+      return reply.code(HttpStatus.badRequest).send({ error: input.error.issues });
+    try {
+      const { name, bytes } = await api.exportPackage(input.data);
+      return reply
+        .type(PackageMediaType)
+        .header('content-disposition', `attachment; filename*=UTF-8''${encodeURIComponent(name)}`)
+        .send(Buffer.from(bytes));
+    } catch (error) {
+      return sendError(reply, error);
+    }
+  });
+
+  app.post(ApiPath.tourImport, async (request, reply) => {
+    if (!Buffer.isBuffer(request.body)) {
+      return reply
+        .code(HttpStatus.badRequest)
+        .send({ error: `Send the .xtour file as ${PackageMediaType}.` });
+    }
+    try {
+      return await api.importPackage(new Uint8Array(request.body));
+    } catch (error) {
+      return sendError(reply, error);
+    }
+  });
+}

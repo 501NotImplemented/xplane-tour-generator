@@ -33,8 +33,17 @@ export function formatUtc(iso: string, language: string): string {
   }).format(new Date(iso));
 }
 
+/** A route as the descriptions read it: a candidate, or a tour's stops and totals. */
+export type DescribedRoute = Pick<RouteCandidate, 'legs' | 'totalNm' | 'flightMinutes' | 'days'> & {
+  readonly airports: readonly NamedAirport[];
+};
+interface NamedAirport {
+  readonly ident: string;
+  readonly name: string;
+}
+
 export function tourDescription(
-  candidate: RouteCandidate,
+  candidate: DescribedRoute,
   topology: RouteTopology,
   t: TFunction,
 ): string {
@@ -63,7 +72,7 @@ export function tourDescription(
 
 export function legDescription(
   leg: RouteLeg,
-  candidate: RouteCandidate,
+  candidate: { readonly airports: readonly NamedAirport[] },
   t: TFunction,
   language: string,
 ): string {

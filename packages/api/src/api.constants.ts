@@ -13,6 +13,7 @@ export const ApiLimit = {
   maxExcluded: 200,
   maxAlternates: 10,
   maxTourNameLength: 100,
+  maxEdits: 50,
   /** Seeds drawn by the server: 0 … 2³² − 1. */
   seedRange: 0x1_0000_0000,
 } as const;
@@ -22,6 +23,7 @@ export const SourceName = {
   aptDat: 'X-Plane apt.dat (the scenery pack X-Plane uses for each airport)',
   ourAirports: 'OurAirports (public domain)',
   generator: 'X-Plane Tour Generator route engine',
+  tourPackage: 'Imported .xtour package',
   magneticModel: 'World Magnetic Model 2025 (NOAA/BGS)',
 } as const;
 
@@ -31,7 +33,7 @@ export const GeneratorMethod =
   'distances on a sphere; magnetic variation from WMM2025; VFR legs within civil ' +
   'twilight (sun above −6°); leg times from a typical cruise speed per aircraft class.';
 
-/** Saved tours in the M4 draft format; M5 brings the canonical tour schema. */
+/** Saves of M4, before the canonical tour; the library turns them into tours. */
 export const TourDraftFormat = {
   name: 'xtour-draft',
   version: 1,

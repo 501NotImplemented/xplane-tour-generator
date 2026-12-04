@@ -13,7 +13,6 @@ import {
   TestPresetId,
   WarningCode,
   type GeneratorRequestInput,
-  type RouteCandidate,
   type RouteWarning,
   type TestPreset,
 } from '@xtour/core';
@@ -124,7 +123,9 @@ export interface RouteStop {
 }
 
 /** The stops of a route with their names: each airport is named once. */
-export function routeStops(candidate: RouteCandidate): RouteStop[] {
+export function routeStops(candidate: {
+  readonly airports: readonly { readonly ident: string; readonly name: string }[];
+}): RouteStop[] {
   const named = new Set<string>();
   return candidate.airports.map(({ ident, name }) => {
     if (named.has(ident)) return { ident };
@@ -146,6 +147,12 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
       return t(CommonKey.generatorWarningDark, { leg });
     case WarningCode.militaryAirport:
       return t(CommonKey.generatorWarningMilitary, { ident: warning.ident });
+    case WarningCode.unsuitableAirport:
+      return t(CommonKey.generatorWarningUnsuitable, { ident: warning.ident });
+    case WarningCode.legTooLong:
+      return t(CommonKey.generatorWarningLegTooLong, { leg, limit: warning.limitNm });
+    case WarningCode.legTooShort:
+      return t(CommonKey.generatorWarningLegTooShort, { leg, limit: warning.limitNm });
   }
 }
 

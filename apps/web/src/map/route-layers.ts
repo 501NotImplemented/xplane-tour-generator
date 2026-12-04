@@ -5,7 +5,18 @@
  */
 import type { GeoJSONSource, LngLatBoundsLike, Map as MapLibreMap } from 'maplibre-gl';
 import type { FeatureCollection, LineString, Point } from 'geojson';
-import type { RouteCandidate } from '@xtour/core';
+import type { RouteLeg } from '@xtour/core';
+
+/** What the map draws: airports in order, legs with their alternates (a candidate or a tour). */
+export interface DrawnRoute {
+  readonly airports: readonly {
+    readonly ident: string;
+    readonly name: string;
+    readonly latitude: number;
+    readonly longitude: number;
+  }[];
+  readonly legs: readonly Pick<RouteLeg, 'alternates'>[];
+}
 import { MapColor, MapLabel, RouteStyle } from './map.constants';
 
 export const RouteSourceId = {
@@ -37,7 +48,7 @@ const empty = <G extends LineString | Point, P>(): FeatureCollection<G, P> => ({
  * loop's return to its base is not a new stop, so the base keeps "0".
  * Alternates already on the route, or listed for two legs, appear once.
  */
-export function routeFeatures(candidate: RouteCandidate | undefined): RouteFeatures {
+export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures {
   if (candidate === undefined) {
     return { line: empty(), stops: empty(), alternates: empty() };
   }
@@ -147,7 +158,7 @@ export function addRouteLayers(map: MapLibreMap): void {
 }
 
 /** Shows the candidate (or clears the route) and fits the view to it. */
-export function setRoute(map: MapLibreMap, candidate: RouteCandidate | undefined): void {
+export function setRoute(map: MapLibreMap, candidate: DrawnRoute | undefined): void {
   const features = routeFeatures(candidate);
   map.getSource<GeoJSONSource>(RouteSourceId.line)?.setData(features.line);
   map.getSource<GeoJSONSource>(RouteSourceId.stops)?.setData(features.stops);

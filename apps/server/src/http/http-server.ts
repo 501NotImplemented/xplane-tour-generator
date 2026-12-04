@@ -19,7 +19,7 @@ import {
   type LocalesResponse,
   type XPlaneLinkStatus,
 } from '@xtour/core';
-import { GenerateCandidatesInput, TourApi } from '@xtour/api';
+import { GenerateCandidatesInput, TourApi, type TourLibrary } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
 import type { Logger } from '../logging';
 import type { LocaleStore } from '../i18n/locale-store';
@@ -27,6 +27,7 @@ import { HttpStatus, MillisecondsPerSecond } from '../server.constants';
 import type { EventHub } from './event-hub';
 import { AirportSearchQuery, searchFilters } from './airport-search-query';
 import type { RequestGuard } from './request-guard';
+import { registerTourRoutes } from './tour-routes';
 
 export interface HttpServerServices {
   readonly logger: Logger;
@@ -51,6 +52,10 @@ export interface HttpServerServices {
     | 'generatorPool'
     | 'ourAirportsSnapshot'
   >;
+  /** The tour library (M5); absent: the tour endpoints answer 503. */
+  readonly tours?: TourLibrary;
+  /** X-Plane's `Output/FMS plans` folder, when X-Plane is known. */
+  readonly fmsFolder?: () => string | undefined;
 }
 
 const UiLanguageBody = z.object({ language: z.string().min(1) });
@@ -66,7 +71,11 @@ export type HttpServer = Awaited<ReturnType<typeof createHttpServer>>;
 
 export async function createHttpServer(services: HttpServerServices) {
   // The application API shared with the CLI and the MCP server (M4).
-  const api = new TourApi({ airports: services.airports });
+  const api = new TourApi({
+    airports: services.airports,
+    ...(services.tours === undefined ? {} : { tours: services.tours }),
+    ...(services.fmsFolder === undefined ? {} : { fmsFolder: services.fmsFolder }),
+  });
   const app = Fastify({
     loggerInstance: services.logger,
     logController: new LogController({ disableRequestLogging: true }),
@@ -168,6 +177,8 @@ export async function createHttpServer(services: HttpServerServices) {
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
     return api.generateCandidates(body.data);
   });
+
+  registerTourRoutes(app, api);
 
   // Downloads a new OurAirports snapshot and refreshes; progress arrives as events.
   app.post(ApiPath.ourAirportsUpdate, async (_request, reply) => {

@@ -28,6 +28,8 @@ export interface GeneratorAirport {
   readonly installedScenery: boolean;
   /** By name and location indicator (military-airfield.ts). */
   readonly military: boolean;
+  /** Field elevation from apt.dat, feet (for flight plans). */
+  readonly elevationFeet?: number;
   /** Land and water runways; helipads left out. */
   readonly runways: readonly GeneratorRunway[];
 }
@@ -79,6 +81,11 @@ export const WarningCode = {
   darkLeg: 'dark-leg',
   /** A military airfield the user chose as departure or destination. */
   militaryAirport: 'military-airport',
+  /** Runway too short or surface wrong for the aircraft class (an airport the user chose). */
+  unsuitableAirport: 'unsuitable-airport',
+  /** A leg outside the leg range (after an edit): longer than the class flies, or very short. */
+  legTooLong: 'leg-too-long',
+  legTooShort: 'leg-too-short',
 } as const;
 export type WarningCode = (typeof WarningCode)[keyof typeof WarningCode];
 
@@ -88,6 +95,8 @@ export interface RouteWarning {
   readonly leg?: number;
   readonly ident?: string;
   readonly radiusNm?: number;
+  /** The leg range limit a leg breaks, nautical miles. */
+  readonly limitNm?: number;
 }
 
 export interface Alternate {

@@ -2,8 +2,8 @@
  * The M0 shell of the UI: proves the loop server → page → translations →
  * server works end to end. It shows the server status, lets the user switch
  * the language (stored in the server's settings and applied to the tray menu
- * too), reload translation files, and read the translation report. The map,
- * generator and tours replace most of this in later milestones.
+ * too), reload translation files, and read the translation report. The
+ * generator, the tour library and the map follow.
  */
 import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -13,7 +13,6 @@ import {
   ServerEvent,
   type HealthResponse,
   type LocalesResponse,
-  type RouteCandidate,
 } from '@xtour/core';
 import { api } from './api-client';
 import { noteServerStart, useSessionExpired } from './session';
@@ -21,6 +20,8 @@ import { i18next } from './i18n';
 import { AirportsCard } from './AirportsCard';
 import { GeneratorCard } from './GeneratorCard';
 import { SimulatorCard } from './SimulatorCard';
+import { ToursCard } from './ToursCard';
+import type { DrawnRoute } from './map/route-layers';
 
 const SecondsPerMinute = 60;
 const HealthRefreshMs = 30_000;
@@ -32,7 +33,9 @@ export function App() {
   const [locales, setLocales] = useState<LocalesResponse>();
   const [events, setEvents] = useState<EventSource>();
   const sessionExpired = useSessionExpired();
-  const [route, setRoute] = useState<RouteCandidate>();
+  const [route, setRoute] = useState<DrawnRoute>();
+  const [openTour, setOpenTour] = useState<string>();
+  const [toursRevision, setToursRevision] = useState(0);
 
   const refresh = useCallback(async () => {
     const [nextHealth, nextLocales] = await Promise.all([api.health(), api.locales()]);
@@ -98,7 +101,21 @@ export function App() {
 
       <SimulatorCard events={events} />
 
-      <GeneratorCard selected={route} onSelect={setRoute} />
+      <GeneratorCard
+        selected={route}
+        onSelect={setRoute}
+        onSaved={(tour) => {
+          setToursRevision((revision) => revision + 1);
+          setOpenTour(tour.id);
+        }}
+      />
+
+      <ToursCard
+        openId={openTour}
+        onOpen={setOpenTour}
+        onShow={setRoute}
+        revision={toursRevision}
+      />
 
       <AirportsCard events={events} route={route} />
 

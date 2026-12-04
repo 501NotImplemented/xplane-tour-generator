@@ -16,7 +16,15 @@ import { randomBytes } from 'node:crypto';
 import { mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import os from 'node:os';
-import { Application, CommonKey, I18nNamespace, ServerEvent } from '@xtour/core';
+import {
+  Application,
+  CommonKey,
+  FmsFormat,
+  I18nNamespace,
+  ServerEvent,
+  TourFormat,
+} from '@xtour/core';
+import { TourLibrary } from '@xtour/api';
 import { PlatformKind, detectPlatform, resolveAppDirectories } from '@xtour/platform';
 import path from 'node:path';
 import { AirportDatabaseService } from './airports/airport-database-service';
@@ -173,6 +181,12 @@ async function main(): Promise<void> {
     openWindow: () => windows.openOrFocus(),
     xplaneStatus: () => xplane.status(),
     airports,
+    tours: new TourLibrary(
+      path.join(directories.data, TourFormat.folder),
+      `${Application.displayName} ${Application.version}`,
+    ),
+    fmsFolder: () =>
+      installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
   });
 
   port = await listen(server, settings.server.port, logger);
