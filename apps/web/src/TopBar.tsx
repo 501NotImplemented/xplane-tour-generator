@@ -1,18 +1,48 @@
 /**
- * The bar across the top: the application's name, the sections, and what
- * the simulator and the recorder are doing (a click opens the Fly section).
+ * The bar across the top: the application's name, the sections, what the
+ * simulator and the recorder are doing (a click opens the Fly section), and
+ * the language.
  */
 import { useRef, type KeyboardEvent } from 'react';
+import {
+  BookOpen,
+  Languages,
+  Map as MapIcon,
+  Plane,
+  Route,
+  Settings,
+  TowerControl,
+  type LucideIcon,
+} from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import {
   Application,
   CommonKey,
   RecorderState,
+  type LocalesResponse,
   type RecorderStatus,
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import { Section, SectionLabels } from './shell.constants';
 import { formatXPlaneVersion } from './simulator-view';
+
+const IconSize = 18;
+const PercentScale = 100;
+
+const SectionIcons: Readonly<Record<Section, LucideIcon>> = {
+  [Section.plan]: Route,
+  [Section.tours]: MapIcon,
+  [Section.fly]: Plane,
+  [Section.flights]: BookOpen,
+  [Section.airports]: TowerControl,
+  [Section.settings]: Settings,
+};
+
+/** "українська", "English": each language in its own words. */
+function languageName(locale: string): string {
+  const name = new Intl.DisplayNames([locale], { type: 'language' }).of(locale) ?? locale;
+  return name.charAt(0).toLocaleUpperCase(locale) + name.slice(1);
+}
 
 const RecorderKeys: Readonly<Record<RecorderState, CommonKey>> = {
   [RecorderState.idle]: CommonKey.shellRecIdle,
@@ -26,13 +56,17 @@ export function TopBar({
   onSection,
   xplane,
   recorder,
+  locales,
+  onLanguage,
 }: {
   section: Section;
   onSection: (section: Section) => void;
   xplane: XPlaneLinkStatus | undefined;
   recorder: RecorderStatus | undefined;
+  locales: LocalesResponse | undefined;
+  onLanguage: (language: string) => void;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const tabs = useRef<HTMLDivElement>(null);
   const sections = Object.values(Section);
 
@@ -60,21 +94,25 @@ export function TopBar({
         ref={tabs}
         onKeyDown={onKeyDown}
       >
-        {sections.map((id) => (
-          <button
-            key={id}
-            type="button"
-            role="tab"
-            id={`tab-${id}`}
-            data-section={id}
-            aria-selected={id === section}
-            aria-controls={`panel-${id}`}
-            tabIndex={id === section ? 0 : -1}
-            onClick={() => onSection(id)}
-          >
-            {t(SectionLabels[id])}
-          </button>
-        ))}
+        {sections.map((id) => {
+          const Icon = SectionIcons[id];
+          return (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              id={`tab-${id}`}
+              data-section={id}
+              aria-selected={id === section}
+              aria-controls={`panel-${id}`}
+              tabIndex={id === section ? 0 : -1}
+              onClick={() => onSection(id)}
+            >
+              <Icon size={IconSize} strokeWidth={1.75} aria-hidden="true" />
+              <span>{t(SectionLabels[id])}</span>
+            </button>
+          );
+        })}
       </div>
       <button
         type="button"
@@ -95,6 +133,18 @@ export function TopBar({
           </span>
         )}
       </button>
+      <label className="language-select">
+        <Languages size={IconSize} strokeWidth={1.75} aria-hidden="true" />
+        <span className="visually-hidden">{t(CommonKey.settingsLanguage)}</span>
+        <select value={i18n.language} onChange={(event) => onLanguage(event.target.value)}>
+          {(locales?.locales ?? [{ locale: i18n.language, coverage: 1 }]).map((locale) => (
+            <option key={locale.locale} value={locale.locale}>
+              {languageName(locale.locale)}
+              {locale.coverage < 1 ? ` (${Math.round(locale.coverage * PercentScale)}%)` : ''}
+            </option>
+          ))}
+        </select>
+      </label>
     </header>
   );
 }

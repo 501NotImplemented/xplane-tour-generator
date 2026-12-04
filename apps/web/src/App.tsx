@@ -40,7 +40,7 @@ const AirportMap = lazy(() => import('./map/AirportMap'));
 const HealthRefreshMs = 30_000;
 
 export function App() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [health, setHealth] = useState<HealthResponse>();
   const [locales, setLocales] = useState<LocalesResponse>();
   const [events, setEvents] = useState<EventSource>();
@@ -125,7 +125,17 @@ export function App() {
 
   return (
     <div className="app">
-      <TopBar section={section} onSection={setSection} xplane={xplane} recorder={recorder} />
+      <TopBar
+        section={section}
+        onSection={setSection}
+        xplane={xplane}
+        recorder={recorder}
+        locales={locales}
+        onLanguage={(language) => {
+          // Stored in the server's settings, so the tray menu follows.
+          void api.setUiLanguage(language).then(() => i18n.changeLanguage(language));
+        }}
+      />
       {sessionExpired && (
         <p className="banner" role="alert">
           {t(CommonKey.appSessionExpired)}

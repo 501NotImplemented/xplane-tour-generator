@@ -2,9 +2,10 @@
  * The route generator (M3): a form for the request, a choice of the test
  * tours, and the candidates the server returns: a short description, score
  * parts, legs with times, magnetic courses and alternates, and warnings.
- * The chosen candidate is drawn on the map of the Airports card.
+ * The chosen candidate is drawn on the map. Choosing a test tour generates
+ * it at once and scrolls to its routes.
  */
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AircraftClassId,
@@ -37,6 +38,7 @@ import type { DrawnRoute } from './map/route-layers';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
+const ReducedMotion = '(prefers-reduced-motion: reduce)';
 
 /** "UKKK–UKBI–ZF30–UKKK": the route's idents, a start for the tour's name. */
 function defaultTourName(candidate: RouteCandidate): string {
@@ -65,27 +67,39 @@ export function GeneratorCard({
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
   const simulationOnly = TestPresets.find((item) => item.id === preset)?.simulationOnly ?? false;
 
-  const choosePreset = (id: TestPresetId | ''): void => {
-    setPreset(id);
-    const chosen = TestPresets.find((item) => item.id === id);
-    if (chosen) setForm(fromPreset(chosen));
-  };
+  const results = useRef<HTMLDivElement>(null);
 
-  const generate = async (): Promise<void> => {
+  const generate = async (request: GeneratorForm = form): Promise<void> => {
     setBusy(true);
     setError(undefined);
     try {
-      const departure = form.sameCountry
-        ? await api.airport(form.departure.trim().toUpperCase())
+      const departure = request.sameCountry
+        ? await api.airport(request.departure.trim().toUpperCase())
         : undefined;
-      const next = await api.generateRoutes(toRequestBody(form, departure?.isoCountry));
+      const next = await api.generateRoutes(toRequestBody(request, departure?.isoCountry));
       setResult(next);
       onSelect(next.candidates[0]);
+      // The routes come below the form: bring the best one into view.
+      requestAnimationFrame(() =>
+        results.current?.scrollIntoView({
+          behavior: window.matchMedia(ReducedMotion).matches ? 'auto' : 'smooth',
+          block: 'start',
+        }),
+      );
     } catch (failure) {
       setError(failure instanceof Error ? failure.message : String(failure));
     } finally {
       setBusy(false);
     }
+  };
+
+  const choosePreset = (id: TestPresetId | ''): void => {
+    setPreset(id);
+    const chosen = TestPresets.find((item) => item.id === id);
+    if (chosen === undefined) return;
+    const next = fromPreset(chosen);
+    setForm(next);
+    void generate(next);
   };
 
   const checkbox = (
@@ -228,6 +242,7 @@ export function GeneratorCard({
         </button>
       </form>
 
+      <div ref={results} className="generator-results" />
       {simulationOnly && <p className="warning-text">{t(CommonKey.generatorSimulationOnly)}</p>}
       {error && <p className="error">{t(CommonKey.generatorFailed, { error })}</p>}
       {result?.problem && <p className="error">{t(problemKey(result.problem))}</p>}
