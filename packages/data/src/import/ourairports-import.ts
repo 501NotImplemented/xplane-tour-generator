@@ -45,7 +45,8 @@ export async function readOurAirportsSnapshot(
 
 /**
  * Of the folders that hold a snapshot (the shipped one, a downloaded one),
- * the one with the newest date; the earlier folder wins a tie.
+ * the one with the newest date. On a tie the later folder wins: a download
+ * made on the day of the shipped snapshot is at least as fresh.
  */
 export async function newestOurAirportsDirectory(
   directories: readonly string[],
@@ -53,7 +54,7 @@ export async function newestOurAirportsDirectory(
   let best: { directory: string; date: string } | undefined;
   for (const directory of directories) {
     const snapshot = await readOurAirportsSnapshot(directory);
-    if (snapshot && (best === undefined || snapshot.date > best.date)) {
+    if (snapshot && (best === undefined || snapshot.date >= best.date)) {
       best = { directory, date: snapshot.date };
     }
   }

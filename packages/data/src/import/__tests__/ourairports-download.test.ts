@@ -74,7 +74,7 @@ describe('downloadOurAirports', () => {
 });
 
 describe('newestOurAirportsDirectory', () => {
-  it('picks the folder with the newest snapshot, the first on a tie', async () => {
+  it('picks the folder with the newest snapshot, the later one on a tie', async () => {
     const root = temporary();
     const shipped = path.join(root, 'shipped');
     const downloaded = path.join(root, 'downloaded');
@@ -86,7 +86,9 @@ describe('newestOurAirportsDirectory', () => {
     expect(await newestOurAirportsDirectory([shipped, downloaded])).toBe(shipped);
     writeSnapshot(downloaded, '2027-01-10');
     expect(await newestOurAirportsDirectory([shipped, downloaded])).toBe(downloaded);
-    writeSnapshot(downloaded, '2026-12-04');
+    writeSnapshot(shipped, '2027-02-01');
     expect(await newestOurAirportsDirectory([shipped, downloaded])).toBe(shipped);
+    writeSnapshot(downloaded, '2027-02-01');
+    expect(await newestOurAirportsDirectory([shipped, downloaded])).toBe(downloaded);
   });
 });
