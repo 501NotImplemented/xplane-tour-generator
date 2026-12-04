@@ -10,12 +10,12 @@ import {
   CommonKey,
   ServerEvent,
   hasActiveFilters,
-  metersToFeet,
   type AirportDatabaseStatus,
   type AirportSummary,
 } from '@xtour/core';
 import { AirportFilters, NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { api } from './api-client';
+import { formatRunway, useLengthUnit } from './length-unit';
 
 /** MapLibre is most of the UI's size: load the map as its own chunk. */
 const AirportMap = lazy(() => import('./map/AirportMap'));
@@ -32,6 +32,7 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
   const filters = useMemo(() => toSearchFilters(filterState), [filterState]);
   const searching = query.trim() !== '' || hasActiveFilters(filters);
   const [selectedIdent, setSelectedIdent] = useState<string>();
+  const { unit } = useLengthUnit();
 
   useEffect(() => {
     void api.airportDatabase().then(setStatus);
@@ -175,7 +176,7 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
                 .filter(Boolean)
                 .join(', ')}
               {airport.longestRunwayMeters !== null &&
-                ` · ${Math.round(metersToFeet(airport.longestRunwayMeters))} ft`}
+                ` · ${formatRunway(airport.longestRunwayMeters, unit, t)}`}
             </span>
             {airport.scheduledService && (
               <span className="muted"> · {t(CommonKey.airportsScheduled)}</span>

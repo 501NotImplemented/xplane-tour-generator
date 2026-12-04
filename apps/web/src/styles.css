@@ -87,6 +87,33 @@ input[type='search'] {
   padding: 4px;
 }
 
+.unit-switch {
+  display: inline-flex;
+}
+
+.unit-switch button {
+  padding: 4px 8px;
+  border: 1px solid var(--muted);
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.unit-switch button:first-child {
+  border-radius: 4px 0 0 4px;
+}
+
+.unit-switch button:last-child {
+  border-left: none;
+  border-radius: 0 4px 4px 0;
+}
+
+.unit-switch button[aria-pressed='true'] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
 .warning {
   border-left: 4px solid #c77700;
 }

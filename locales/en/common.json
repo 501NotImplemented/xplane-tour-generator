@@ -34,7 +34,7 @@
   },
   "map": {
     "title": "Airport map",
-    "longestRunway": "Longest runway: {{feet, number}} ft",
+    "longestRunway": "Longest runway: {{length}}",
     "baseMap": "Base map",
     "baseTopographic": "Topographic (online)",
     "baseSimple": "Simple (offline)",
@@ -79,12 +79,18 @@
     "surfaceWater": "Water",
     "minRunway": "Shortest runway",
     "minRunwayAny": "Any length",
-    "minRunwayFeet": "{{feet}} ft or longer",
+    "minRunwayLength": "{{length, number}} {{symbol}} or longer",
     "country": "Country",
     "countryAny": "Any country",
     "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Open only",
     "installedOnly": "Installed scenery",
     "scheduledOnly": "Airline service"
+  },
+  "units": {
+    "feet": "ft",
+    "meters": "m",
+    "length": "{{length, number}} {{symbol}}",
+    "switch": "Runway length unit"
   }
 }

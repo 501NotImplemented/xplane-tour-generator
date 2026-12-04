@@ -4,7 +4,8 @@
  * nodes with `textContent`, because airport names are data, not markup.
  */
 import type { TFunction } from 'i18next';
-import { CommonKey, metersToFeet, type AirportDetail } from '@xtour/core';
+import { CommonKey, type AirportDetail, type LengthUnit } from '@xtour/core';
+import { formatRunway } from '../length-unit';
 
 export const AirportInfoDetail = {
   /** The popup: place, runway, scenery and status. */
@@ -23,13 +24,14 @@ export function airportInfoLines(
   airport: AirportDetail,
   t: TFunction,
   detail: AirportInfoDetail,
+  unit: LengthUnit,
 ): string[] {
   const place = [airport.city, airport.countryName].filter(Boolean).join(', ');
   const runway =
     airport.longestRunwayMeters === null
       ? ''
       : t(CommonKey.mapLongestRunway, {
-          feet: Math.round(metersToFeet(airport.longestRunwayMeters)),
+          length: formatRunway(airport.longestRunwayMeters, unit, t),
         });
   const lines =
     detail === AirportInfoDetail.full
@@ -47,13 +49,14 @@ export function airportInfoElement(
   airport: AirportDetail,
   t: TFunction,
   detail: AirportInfoDetail,
+  unit: LengthUnit,
 ): HTMLElement {
   const root = document.createElement('div');
   root.className = 'airport-popup';
   const title = document.createElement('strong');
   title.textContent = airportTitle(airport);
   root.append(title);
-  for (const line of airportInfoLines(airport, t, detail)) {
+  for (const line of airportInfoLines(airport, t, detail, unit)) {
     const paragraph = document.createElement('div');
     paragraph.textContent = line;
     root.append(paragraph);

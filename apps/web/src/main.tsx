@@ -8,6 +8,7 @@ import { Application } from '@xtour/core';
 import { api, captureSessionToken } from './api-client';
 import { initializeI18n } from './i18n';
 import { App } from './App';
+import { LengthUnitProvider } from './length-unit';
 import './styles.css';
 
 async function start(): Promise<void> {
@@ -21,7 +22,9 @@ async function start(): Promise<void> {
   if (container === null) throw new Error('The page has no #root element.');
   createRoot(container).render(
     <StrictMode>
-      <App />
+      <LengthUnitProvider>
+        <App />
+      </LengthUnitProvider>
     </StrictMode>,
   );
 }

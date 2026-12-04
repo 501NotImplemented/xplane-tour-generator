@@ -39,6 +39,7 @@ import {
   setBaseMap,
 } from './map-style';
 import { loadBaseMap, saveBaseMap } from './base-map-choice';
+import { useLengthUnit } from '../length-unit';
 import { AirportInfoDetail, airportInfoElement } from './airport-info';
 import { MapLegend } from './MapLegend';
 
@@ -68,6 +69,9 @@ export default function AirportMap({
   onSelectRef.current = onSelect;
   const tRef = useRef(t);
   tRef.current = t;
+  const { unit } = useLengthUnit();
+  const unitRef = useRef(unit);
+  unitRef.current = unit;
   const [baseMap, setBaseMapChoice] = useState<BaseMap>(() => loadBaseMap());
   const initialBaseMap = useRef(baseMap);
 
@@ -97,7 +101,7 @@ export default function AirportMap({
       map.on('mouseleave', layer, () => (map.getCanvas().style.cursor = ''));
     }
     const stopHover = followHover(map, (airport) =>
-      airportInfoElement(airport, tRef.current, AirportInfoDetail.brief),
+      airportInfoElement(airport, tRef.current, AirportInfoDetail.brief, unitRef.current),
     );
     mapRef.current = map;
     return () => {
@@ -146,14 +150,14 @@ export default function AirportMap({
         loaded.flyTo({ center: at, zoom: Math.max(loaded.getZoom(), MapView.flyToZoom) });
         popupRef.current = new maplibregl.Popup({ offset: MapView.selectedRadius })
           .setLngLat(at)
-          .setDOMContent(airportInfoElement(airport, t, AirportInfoDetail.full))
+          .setDOMContent(airportInfoElement(airport, t, AirportInfoDetail.full, unit))
           .addTo(loaded);
       });
     });
     return () => {
       cancelled = true;
     };
-  }, [selectedIdent, t]);
+  }, [selectedIdent, t, unit]);
 
   return (
     <div className="map-frame">

@@ -7,19 +7,22 @@ import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   CommonKey,
-  FeetPerMeter,
+  LengthUnit,
   SurfaceGroup,
+  toMeters,
   type AirportSearchFilters,
   type CountrySummary,
 } from '@xtour/core';
 import { api } from './api-client';
-import { CountryCodeLength, RunwayFeetChoices } from './airport-filters.constants';
+import { CountryCodeLength } from './airport-filters.constants';
+import { RunwayChoices, nearestRunwayChoice, unitLabel, useLengthUnit } from './length-unit';
 
 /** What the controls hold; turned into AirportSearchFilters by `toSearchFilters`. */
 export interface FilterState {
   readonly kind: string;
   readonly surface: '' | SurfaceGroup;
-  readonly minRunwayFeet: number;
+  /** Meters; the control shows it in the chosen unit. */
+  readonly minRunwayMeters: number;
   /** ISO 3166-1 alpha-2, or '' for any. */
   readonly country: string;
   readonly openOnly: boolean;
@@ -30,7 +33,7 @@ export interface FilterState {
 export const NoFilters: FilterState = {
   kind: '',
   surface: '',
-  minRunwayFeet: 0,
+  minRunwayMeters: 0,
   country: '',
   openOnly: false,
   installedOnly: false,
@@ -54,9 +57,7 @@ export function toSearchFilters(state: FilterState): AirportSearchFilters {
   return {
     ...(state.kind === '' ? {} : { kinds: [state.kind] }),
     ...(state.surface === '' ? {} : { surfaces: SurfaceGroup[state.surface] }),
-    ...(state.minRunwayFeet > 0
-      ? { minRunwayMeters: Math.floor(state.minRunwayFeet / FeetPerMeter) }
-      : {}),
+    ...(state.minRunwayMeters > 0 ? { minRunwayMeters: state.minRunwayMeters } : {}),
     ...(country.length === CountryCodeLength ? { countries: [country] } : {}),
     ...(state.openOnly ? { openOnly: true } : {}),
     ...(state.installedOnly ? { installedOnly: true } : {}),
@@ -76,7 +77,12 @@ export function AirportFilters({
 }) {
   const { t, i18n } = useTranslation();
   const countries = useCountryOptions(i18n.language, refreshedAt);
+  const { unit, setUnit } = useLengthUnit();
   const set = (change: Partial<FilterState>) => onChange({ ...value, ...change });
+  const changeUnit = (next: LengthUnit) => {
+    setUnit(next);
+    set({ minRunwayMeters: nearestRunwayChoice(value.minRunwayMeters, next) });
+  };
 
   return (
     <div className="filters">
@@ -106,17 +112,29 @@ export function AirportFilters({
       </select>
       <select
         aria-label={t(CommonKey.airportsMinRunway)}
-        value={value.minRunwayFeet}
-        onChange={(event) => set({ minRunwayFeet: Number(event.target.value) })}
+        value={value.minRunwayMeters}
+        onChange={(event) => set({ minRunwayMeters: Number(event.target.value) })}
       >
-        {RunwayFeetChoices.map((feet) => (
-          <option key={feet} value={feet}>
-            {feet === 0
+        {RunwayChoices[unit].map((length) => (
+          <option key={length} value={toMeters(length, unit)}>
+            {length === 0
               ? t(CommonKey.airportsMinRunwayAny)
-              : t(CommonKey.airportsMinRunwayFeet, { feet })}
+              : t(CommonKey.airportsMinRunwayLength, { length, symbol: unitLabel(unit, t) })}
           </option>
         ))}
       </select>
+      <span className="unit-switch" role="group" aria-label={t(CommonKey.unitSwitch)}>
+        {Object.values(LengthUnit).map((option) => (
+          <button
+            key={option}
+            type="button"
+            aria-pressed={option === unit}
+            onClick={() => changeUnit(option)}
+          >
+            {unitLabel(option, t)}
+          </button>
+        ))}
+      </span>
       <select
         aria-label={t(CommonKey.airportsCountry)}
         value={value.country}
