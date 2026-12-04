@@ -68,6 +68,8 @@ async function connect(port: number) {
     send: (message: unknown) => socket.write(`${JSON.stringify(message)}\n`),
     next: async () => JSON.parse((await lines.next()).value as string) as Record<string, unknown>,
     close: () => socket.destroy(),
+    /** What a crashing X-Plane does: the OS resets the connection (RST). */
+    reset: () => socket.resetAndDestroy(),
   };
 }
 
@@ -113,5 +115,21 @@ describe('PluginLinkServer', () => {
     plugin.close();
     await expect.poll(() => server?.connectedPlugin).toBeUndefined();
     expect(changes()).toBe(2);
+  });
+
+  it('survives a connection reset by a crashing simulator', async () => {
+    const { port, received } = await start();
+    const plugin = await connect(port);
+    plugin.send(hello());
+    await plugin.next();
+    plugin.send(telemetry);
+    await expect.poll(() => received.length).toBe(1);
+    plugin.reset();
+    await expect.poll(() => server?.connectedPlugin).toBeUndefined();
+
+    const restarted = await connect(port);
+    restarted.send(hello());
+    expect(await restarted.next()).toMatchObject({ type: PluginMessageType.welcome });
+    restarted.close();
   });
 });

@@ -126,6 +126,10 @@ export class PluginLinkServer {
     socket.on('error', (error) =>
       this.logger.info({ error: error.message }, 'plugin socket error'),
     );
+    // readline re-emits its input's errors on the interface. A crashing
+    // X-Plane resets the connection (ECONNRESET); unhandled there, it would
+    // end the whole application. The socket handler above already logs it.
+    lines.on('error', () => undefined);
     socket.on('close', () => {
       clearTimeout(helloTimer);
       if (this.current?.socket === socket) {
