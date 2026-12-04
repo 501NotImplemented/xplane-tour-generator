@@ -6,8 +6,14 @@
  * airport of one source inside one transaction: a failed or interrupted
  * import leaves the previous data intact. Reads are search and details.
  */
-import { DatabaseSync, type StatementSync } from 'node:sqlite';
-import type { AirportDetail, AirportSummary, FrequencyDetail } from '@xtour/core';
+import { DatabaseSync, type SQLInputValue, type StatementSync } from 'node:sqlite';
+import {
+  hasActiveFilters,
+  type AirportDetail,
+  type AirportSearchFilters,
+  type AirportSummary,
+  type FrequencyDetail,
+} from '@xtour/core';
 import type { SurfaceCategory } from '../apt-dat/apt-dat.constants';
 import type { AirportKind, AptAirport, RunwayKind } from '../apt-dat/apt-dat-types';
 import { AirportMatcher, type MatchableOurAirport } from '../ourairports/airport-matcher';
@@ -87,11 +93,28 @@ export class AirportDatabase {
   /**
    * Airports for a typeahead: an exact code (ident, ICAO, IATA, FAA, local)
    * first, then names and codes that start with every word of the query.
-   * Open airports come before closed ones.
+   * Open airports come before closed ones. Filters narrow the result; with
+   * filters and no words, the airports with the longest runways come first.
    */
-  search(query: string, limit = DefaultSearchLimit): AirportSummary[] {
+  search(
+    query: string,
+    filters: AirportSearchFilters = {},
+    limit = DefaultSearchLimit,
+  ): AirportSummary[] {
     const words = searchWords(query);
-    if (words.length === 0) return [];
+    const filter = filterSql(filters);
+    if (words.length === 0) {
+      if (!hasActiveFilters(filters)) return [];
+      const rows = this.database
+        .prepare(
+          `SELECT ${SummaryColumns} FROM airports a ${SummaryJoins}
+           WHERE a.effective = 1 ${filter.sql}
+           ORDER BY a.closed, a.longest_runway_m IS NULL, a.longest_runway_m DESC, a.ident
+           LIMIT ?`,
+        )
+        .all(...filter.params, limit) as unknown as SummaryRow[];
+      return rows.map(toSummary);
+    }
 
     const results = new Map<string, AirportSummary>();
     if (words.length === 1) {
@@ -101,10 +124,11 @@ export class AirportDatabase {
           `SELECT ${SummaryColumns} FROM airports a ${SummaryJoins}
            WHERE a.effective = 1
              AND ? IN (a.ident, a.icao_code, a.iata_code, a.faa_code, a.local_code)
+             ${filter.sql}
            ORDER BY a.closed, a.ident = ? DESC
            LIMIT ?`,
         )
-        .all(code, code, limit) as unknown as SummaryRow[];
+        .all(code, ...filter.params, code, limit) as unknown as SummaryRow[];
       for (const row of exact) results.set(row.ident, toSummary(row));
     }
 
@@ -114,11 +138,11 @@ export class AirportDatabase {
       .prepare(
         `SELECT ${SummaryColumns} FROM airport_search s
          JOIN airports a ON a.id = s.rowid ${SummaryJoins}
-         WHERE airport_search MATCH ? AND a.effective = 1
+         WHERE airport_search MATCH ? AND a.effective = 1 ${filter.sql}
          ORDER BY a.closed, bm25(airport_search, 10.0, 1.0)
          LIMIT ?`,
       )
-      .all(match, limit) as unknown as SummaryRow[];
+      .all(match, ...filter.params, limit) as unknown as SummaryRow[];
     for (const row of found) {
       if (results.size >= limit) break;
       if (!results.has(row.ident)) results.set(row.ident, toSummary(row));
@@ -391,6 +415,43 @@ function searchText(values: {
   names: readonly (string | null)[];
 }): { codes: string; names: string } {
   return { codes: foldList(values.codes), names: foldList(values.names) };
+}
+
+/**
+ * The filters as SQL conditions on `a` (airports), `o` (ourairports),
+ * each starting with AND, and their parameters in order.
+ */
+function filterSql(filters: AirportSearchFilters): { sql: string; params: SQLInputValue[] } {
+  const conditions: string[] = [];
+  const params: SQLInputValue[] = [];
+  const inList = (column: string, values: readonly string[] | undefined) => {
+    if (!values || values.length === 0) return;
+    conditions.push(`AND ${column} IN (${values.map(() => '?').join(', ')})`);
+    params.push(...values);
+  };
+  inList('a.kind', filters.kinds);
+  inList('a.iso_country', filters.countries);
+  inList('o.type', filters.types);
+  if (filters.openOnly) conditions.push('AND a.closed = 0');
+  if (filters.installedOnly) conditions.push('AND a.installed_scenery = 1');
+  if (filters.scheduledOnly) conditions.push('AND o.scheduled_service = 1');
+
+  // Surface and length: both on the same runway.
+  const surfaces = filters.surfaces ?? [];
+  const minLength = filters.minRunwayMeters ?? 0;
+  if (surfaces.length > 0 || minLength > 0) {
+    let runway = `SELECT 1 FROM runways r WHERE r.airport_id = a.id AND r.kind <> 'helipad'`;
+    if (surfaces.length > 0) {
+      runway += ` AND r.surface IN (${surfaces.map(() => '?').join(', ')})`;
+      params.push(...surfaces);
+    }
+    if (minLength > 0) {
+      runway += ' AND r.length_m >= ?';
+      params.push(minLength);
+    }
+    conditions.push(`AND EXISTS (${runway})`);
+  }
+  return { sql: conditions.join(' '), params };
 }
 
 /** Removes a source with its airports, their runways, frequencies and search rows. */

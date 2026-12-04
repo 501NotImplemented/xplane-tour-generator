@@ -332,6 +332,97 @@ describe('AirportDatabase', () => {
     });
   });
 
+  describe('filters', () => {
+    const runway = (lengthMeters: number, surface: 'asphalt' | 'grass' | 'water') => ({
+      kind: surface === 'water' ? ('water' as const) : ('land' as const),
+      name: '09/27',
+      lengthMeters,
+      widthMeters: 30,
+      surface,
+      surfaceCode: 1,
+      ends: [
+        { number: '09', latitude: 50, longitude: 30, displacedThresholdMeters: 0 },
+        { number: '27', latitude: 50, longitude: 30.01, displacedThresholdMeters: 0 },
+      ],
+    });
+    const fields = [
+      airport('XBIG', 'Field Big', { runways: [runway(3000, 'asphalt'), runway(800, 'grass')] }),
+      airport('XGRS', 'Field Grass', { runways: [runway(1200, 'grass')] }),
+      airport('XSEA', 'Field Lake', { kind: 'seaplane-base', runways: [runway(2000, 'water')] }),
+      airport('XHEL', 'Field Pad', { kind: 'heliport' }),
+      airport('XOLD', 'Field Closed', { closed: true, runways: [runway(2500, 'asphalt')] }),
+      airport('XINS', 'Field Scenery', { guiLabel: '3D', runways: [runway(600, 'asphalt')] }),
+    ];
+    const idents = (found: { ident: string }[]) => found.map((item) => item.ident).sort();
+
+    it('narrow search words by kind, surface, length, openness and scenery', () => {
+      const db = openDatabase();
+      importAll(db, fields);
+      expect(idents(db.search('field', { kinds: ['heliport', 'seaplane-base'] }))).toEqual([
+        'XHEL',
+        'XSEA',
+      ]);
+      expect(idents(db.search('field', { surfaces: ['grass'] }))).toEqual(['XBIG', 'XGRS']);
+      // Both on one runway: XBIG's grass runway is only 800 m.
+      expect(idents(db.search('field', { surfaces: ['grass'], minRunwayMeters: 1000 }))).toEqual([
+        'XGRS',
+      ]);
+      expect(idents(db.search('field', { minRunwayMeters: 2000, openOnly: true }))).toEqual([
+        'XBIG',
+        'XSEA',
+      ]);
+      expect(idents(db.search('field', { installedOnly: true }))).toEqual(['XINS']);
+      expect(db.search('XBIG', { kinds: ['heliport'] })).toEqual([]);
+    });
+
+    it('list airports by filters alone, longest runway first', () => {
+      const db = openDatabase();
+      importAll(db, fields);
+      expect(db.search('', {})).toEqual([]);
+      expect(db.search('', { surfaces: ['asphalt'] }).map((item) => item.ident)).toEqual([
+        'XBIG',
+        'XINS',
+        'XOLD',
+      ]);
+    });
+
+    it('filter by country, type and airline service from OurAirports', () => {
+      const db = openDatabase();
+      db.replaceOurAirports(
+        '2026-12-04',
+        [
+          {
+            id: 1,
+            ident: 'XBIG',
+            type: 'large_airport',
+            name: 'Big',
+            latitude: 50,
+            longitude: 30,
+            isoCountry: 'UA',
+            isoRegion: null,
+            municipality: null,
+            scheduledService: true,
+            icaoCode: null,
+            iataCode: null,
+            gpsCode: null,
+            localCode: null,
+            keywords: null,
+            wikipediaLink: null,
+          },
+        ],
+        [],
+      );
+      importAll(db, [
+        fields[0] as AptAirport,
+        airport('XFAR', 'Field Far', { position: { latitude: -30, longitude: 30 } }),
+      ]);
+      expect(idents(db.search('field', { countries: ['UA'] }))).toEqual(['XBIG']);
+      expect(idents(db.search('', { types: ['large_airport'] }))).toEqual(['XBIG']);
+      expect(idents(db.search('', { scheduledOnly: true }))).toEqual(['XBIG']);
+      expect(db.search('', { countries: ['PL'] })).toEqual([]);
+    });
+  });
+
   it('keeps the first of two airports with the same ident', () => {
     const db = openDatabase();
     expect(importAll(db, [airport('DUPE', 'First'), airport('DUPE', 'Second')])).toBe(1);

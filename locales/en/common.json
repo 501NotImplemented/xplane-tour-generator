@@ -48,6 +48,24 @@
     "lastRefresh": "{{sources}} airport files, {{imported}} read again, {{removed}} removed.",
     "failedPacks": "Could not read: {{packs}}",
     "ourAirports": "Types and other names: OurAirports, snapshot of {{date}}.",
-    "scheduled": "airline service"
+    "scheduled": "airline service",
+    "kind": "Kind",
+    "kindAny": "Any kind",
+    "kindLand": "Airports",
+    "kindSeaplane": "Seaplane bases",
+    "kindHeliport": "Heliports",
+    "surface": "Runway surface",
+    "surfaceAny": "Any surface",
+    "surfacePaved": "Paved",
+    "surfaceUnpaved": "Unpaved",
+    "surfaceWater": "Water",
+    "minRunway": "Shortest runway",
+    "minRunwayAny": "Any length",
+    "minRunwayFeet": "{{feet}} ft or longer",
+    "country": "Country",
+    "countryHint": "Two-letter country code, e.g. UA, DE, US",
+    "openOnly": "Open only",
+    "installedOnly": "Installed scenery",
+    "scheduledOnly": "Airline service"
   }
 }

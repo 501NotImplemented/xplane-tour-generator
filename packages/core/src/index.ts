@@ -10,3 +10,4 @@ export * from './i18n/locale-validation';
 export * from './geo/geo.constants';
 export * from './geo/great-circle';
 export * from './airports/airport';
+export * from './airports/airport-search';

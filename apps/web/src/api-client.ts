@@ -15,6 +15,8 @@ import {
   type AirportSummary,
   type HealthResponse,
   type LocalesResponse,
+  airportSearchUrl,
+  type AirportSearchFilters,
 } from '@xtour/core';
 
 const TokenStorageKey = 'xtour.sessionToken';
@@ -73,8 +75,12 @@ export const api = {
     );
   },
 
-  searchAirports: async (query: string, signal?: AbortSignal): Promise<AirportSummary[]> => {
-    const url = `${ApiPath.airportSearch}?q=${encodeURIComponent(query)}`;
+  searchAirports: async (
+    query: string,
+    filters: AirportSearchFilters,
+    signal?: AbortSignal,
+  ): Promise<AirportSummary[]> => {
+    const url = airportSearchUrl(query, filters);
     const init: RequestInit = signal === undefined ? {} : { signal };
     return (await expectOk(await fetch(url, init))).json() as Promise<AirportSummary[]>;
   },

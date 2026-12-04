@@ -23,6 +23,7 @@ import type { Logger } from '../logging';
 import type { LocaleStore } from '../i18n/locale-store';
 import { HttpStatus, MillisecondsPerSecond } from '../server.constants';
 import type { EventHub } from './event-hub';
+import { AirportSearchQuery, searchFilters } from './airport-search-query';
 import type { RequestGuard } from './request-guard';
 
 export interface HttpServerServices {
@@ -40,12 +41,7 @@ export interface HttpServerServices {
 }
 
 const UiLanguageBody = z.object({ language: z.string().min(1) });
-const MaxSearchResults = 50;
 const MaxQueryLength = 100;
-const AirportSearchQuery = z.object({
-  q: z.string().max(MaxQueryLength),
-  limit: z.coerce.number().int().min(1).max(MaxSearchResults).optional(),
-});
 const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
 const RefreshBody = z.object({ force: z.boolean().optional() }).prefault({});
 const I18nResourcesParams = z.object({
@@ -122,7 +118,7 @@ export async function createHttpServer(services: HttpServerServices) {
     const query = AirportSearchQuery.safeParse(request.query);
     if (!query.success)
       return reply.code(HttpStatus.badRequest).send({ error: query.error.issues });
-    return services.airports.search(query.data.q, query.data.limit);
+    return services.airports.search(query.data.q, searchFilters(query.data), query.data.limit);
   });
 
   app.get(ApiPath.airport, async (request, reply) => {

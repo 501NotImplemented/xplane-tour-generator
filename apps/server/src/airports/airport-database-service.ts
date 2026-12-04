@@ -23,6 +23,7 @@ import path from 'node:path';
 import {
   AirportDatabaseState,
   type AirportDatabaseStatus,
+  type AirportSearchFilters,
   type AirportDetail,
   type AirportSummary,
 } from '@xtour/core';
@@ -72,8 +73,8 @@ export class AirportDatabaseService {
     return this.status;
   }
 
-  search(query: string, limit?: number): AirportSummary[] {
-    return this.database.search(query, limit);
+  search(query: string, filters?: AirportSearchFilters, limit?: number): AirportSummary[] {
+    return this.database.search(query, filters, limit);
   }
 
   airport(ident: string): AirportDetail | undefined {

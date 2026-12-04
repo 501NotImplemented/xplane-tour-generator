@@ -73,3 +73,21 @@ input[type='search'] {
 .installed {
   color: #15803d;
 }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.filters select {
+  font: inherit;
+  padding: 4px;
+}
+
+.filters input.country {
+  width: 4em;
+  text-transform: uppercase;
+}

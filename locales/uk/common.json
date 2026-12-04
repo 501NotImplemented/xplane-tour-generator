@@ -52,6 +52,24 @@
     "lastRefresh": "Файлів аеропортів: {{sources}}, перечитано: {{imported}}, вилучено: {{removed}}.",
     "failedPacks": "Не вдалося прочитати: {{packs}}",
     "ourAirports": "Типи й інші назви: OurAirports, знімок від {{date}}.",
-    "scheduled": "регулярні рейси"
+    "scheduled": "регулярні рейси",
+    "kind": "Тип",
+    "kindAny": "Будь-який тип",
+    "kindLand": "Аеродроми",
+    "kindSeaplane": "Гідроаеродроми",
+    "kindHeliport": "Вертодроми",
+    "surface": "Покриття смуги",
+    "surfaceAny": "Будь-яке покриття",
+    "surfacePaved": "Тверде",
+    "surfaceUnpaved": "Ґрунтове",
+    "surfaceWater": "Вода",
+    "minRunway": "Найкоротша смуга",
+    "minRunwayAny": "Будь-яка довжина",
+    "minRunwayFeet": "Від {{feet}} ft",
+    "country": "Країна",
+    "countryHint": "Дволітерний код країни, напр. UA, DE, US",
+    "openOnly": "Лише діючі",
+    "installedOnly": "Встановлені сценарії",
+    "scheduledOnly": "Регулярні рейси"
   }
 }

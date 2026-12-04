@@ -9,7 +9,9 @@ import {
   ApiPath,
   airportPath,
   i18nResourcesPath,
+  airportSearchUrl,
   type AirportDatabaseStatus,
+  type AirportSearchFilters,
   type AirportSummary,
 } from '@xtour/core';
 import { LocaleStore } from '../../i18n/locale-store';
@@ -62,7 +64,10 @@ async function createServer() {
       lastTelemetry: null,
     }),
     airports: {
-      search: (query) => (query === 'zhul' ? [zhuliany] : []),
+      search: (query, filters = {}) => {
+        searches.push({ query, filters });
+        return query === 'zhul' ? [zhuliany] : [];
+      },
       airport: (ident) => (ident === 'UKKK' ? { ...zhuliany, ...zhulianyDetail } : undefined),
       current: () => airportStatus,
       refresh: async (force = false) => {
@@ -118,6 +123,7 @@ const airportStatus: AirportDatabaseStatus = {
   ourAirportsSnapshot: '2026-12-04',
 };
 const refreshes: boolean[] = [];
+const searches: { query: string; filters: AirportSearchFilters }[] = [];
 
 describe('HTTP server', () => {
   it('reports health and serves the UI page', async () => {
@@ -201,6 +207,38 @@ describe('HTTP server', () => {
       headers,
     });
     expect(tooMany.statusCode).toBe(400);
+    await server.close();
+  });
+
+  it('passes search filters on, and refuses unknown ones', async () => {
+    const { server } = await createServer();
+    searches.length = 0;
+    const filters: AirportSearchFilters = {
+      kinds: ['land'],
+      surfaces: ['asphalt', 'concrete'],
+      minRunwayMeters: 1500,
+      countries: ['UA'],
+      types: ['large_airport'],
+      openOnly: true,
+      installedOnly: true,
+      scheduledOnly: true,
+    };
+    const found = await server.inject({
+      method: 'GET',
+      url: airportSearchUrl('', filters, 10),
+      headers,
+    });
+    expect(found.statusCode).toBe(200);
+    expect(searches).toEqual([{ query: '', filters }]);
+
+    for (const bad of ['kind=airship', 'surface=ice', 'country=UKR', 'minRunway=-1', 'open=yes']) {
+      const refused = await server.inject({
+        method: 'GET',
+        url: `${ApiPath.airportSearch}?q=a&${bad}`,
+        headers,
+      });
+      expect(refused.statusCode, bad).toBe(400);
+    }
     await server.close();
   });
 

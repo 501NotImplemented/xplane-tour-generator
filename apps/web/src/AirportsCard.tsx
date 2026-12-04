@@ -3,26 +3,31 @@
  * button to read X-Plane's data again (after installing custom scenery),
  * and a typeahead search. The map (M2) takes over the search later.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AirportDatabaseState,
   CommonKey,
   ServerEvent,
+  hasActiveFilters,
+  metersToFeet,
   type AirportDatabaseStatus,
   type AirportSummary,
 } from '@xtour/core';
+import { AirportFilters, NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { api } from './api-client';
 
 /** Wait this long after the last keystroke before searching. */
 const SearchDebounceMs = 150;
-const MetersPerFoot = 0.3048;
 
 export function AirportsCard({ events }: { events: EventSource | undefined }) {
   const { t } = useTranslation();
   const [status, setStatus] = useState<AirportDatabaseStatus>();
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<AirportSummary[]>([]);
+  const [filterState, setFilterState] = useState<FilterState>(NoFilters);
+  const filters = useMemo(() => toSearchFilters(filterState), [filterState]);
+  const searching = query.trim() !== '' || hasActiveFilters(filters);
 
   useEffect(() => {
     void api.airportDatabase().then(setStatus);
@@ -43,14 +48,14 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
   // A new import changes the data: search again with the same words.
   const refreshedAt = status?.lastRefresh?.finishedAt;
   useEffect(() => {
-    if (query.trim() === '') {
+    if (!searching) {
       setResults([]);
       return undefined;
     }
     const controller = new AbortController();
     const timer = setTimeout(() => {
       api
-        .searchAirports(query, controller.signal)
+        .searchAirports(query, filters, controller.signal)
         .then(setResults)
         .catch(() => undefined); // aborted by the next keystroke
     }, SearchDebounceMs);
@@ -58,7 +63,7 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
       clearTimeout(timer);
       controller.abort();
     };
-  }, [query, refreshedAt]);
+  }, [query, filters, searching, refreshedAt]);
 
   if (status === undefined) return null;
   const importing = status.state === AirportDatabaseState.importing;
@@ -119,7 +124,8 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
         aria-label={t(CommonKey.airportsSearch)}
         onChange={(event) => setQuery(event.target.value)}
       />
-      {query.trim() !== '' && results.length === 0 && (
+      <AirportFilters value={filterState} onChange={setFilterState} />
+      {searching && results.length === 0 && (
         <p className="muted">{t(CommonKey.airportsNoResults)}</p>
       )}
       <ul className="airports">
@@ -133,7 +139,7 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
                 .filter(Boolean)
                 .join(', ')}
               {airport.longestRunwayMeters !== null &&
-                ` · ${Math.round(airport.longestRunwayMeters / MetersPerFoot)} ft`}
+                ` · ${Math.round(metersToFeet(airport.longestRunwayMeters))} ft`}
             </span>
             {airport.scheduledService && (
               <span className="muted"> · {t(CommonKey.airportsScheduled)}</span>
