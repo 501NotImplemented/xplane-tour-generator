@@ -34,7 +34,17 @@
   },
   "map": {
     "title": "Airport map",
-    "longestRunway": "Longest runway: {{feet, number}} ft"
+    "longestRunway": "Longest runway: {{feet, number}} ft",
+    "baseMap": "Base map",
+    "baseTopographic": "Topographic (online)",
+    "baseSimple": "Simple (offline)",
+    "legendTitle": "Legend",
+    "legendAirport": "Airport",
+    "legendSeaplane": "Seaplane base",
+    "legendHeliport": "Heliport",
+    "legendClosed": "Closed",
+    "legendInstalled": "Scenery installed",
+    "legendCluster": "Group of airports (zoom in)"
   },
   "airports": {
     "title": "Airports",

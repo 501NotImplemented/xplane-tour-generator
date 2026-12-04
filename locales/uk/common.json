@@ -36,7 +36,17 @@
   },
   "map": {
     "title": "Мапа аеропортів",
-    "longestRunway": "Найдовша смуга: {{feet, number}} ft"
+    "longestRunway": "Найдовша смуга: {{feet, number}} ft",
+    "baseMap": "Підкладка",
+    "baseTopographic": "Топографічна (онлайн)",
+    "baseSimple": "Проста (офлайн)",
+    "legendTitle": "Легенда",
+    "legendAirport": "Аеропорт",
+    "legendSeaplane": "Гідроаеродром",
+    "legendHeliport": "Вертодром",
+    "legendClosed": "Закритий",
+    "legendInstalled": "Сценарій встановлено",
+    "legendCluster": "Група аеропортів (наблизьте)"
   },
   "airports": {
     "title": "Аеропорти",

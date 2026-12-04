@@ -8,7 +8,9 @@ const DevelopmentServerUrl = 'http://127.0.0.1:47615';
 
 export default defineConfig({
   plugins: [react()],
-  build: { outDir: 'dist', emptyOutDir: true },
+  // The map chunk is MapLibre (about 1.1 MB, loaded lazily from disk, never
+  // over the internet): warn only when a chunk grows past that.
+  build: { outDir: 'dist', emptyOutDir: true, chunkSizeWarningLimit: 1200 },
   // MapLibre starts its worker as a module worker (see map/AirportMap.tsx).
   worker: { format: 'es' },
   server: {

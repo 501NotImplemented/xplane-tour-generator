@@ -3,7 +3,7 @@
  * button to read X-Plane's data again (after installing custom scenery),
  * and a typeahead search. The map (M2) takes over the search later.
  */
-import { useEffect, useMemo, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AirportDatabaseState,
@@ -16,7 +16,9 @@ import {
 } from '@xtour/core';
 import { AirportFilters, NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { api } from './api-client';
-import { AirportMap } from './map/AirportMap';
+
+/** MapLibre is most of the UI's size: load the map as its own chunk. */
+const AirportMap = lazy(() => import('./map/AirportMap'));
 
 /** Wait this long after the last keystroke before searching. */
 const SearchDebounceMs = 150;
@@ -146,12 +148,14 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
         onChange={(event) => setQuery(event.target.value)}
       />
       <AirportFilters value={filterState} onChange={setFilterState} refreshedAt={refreshedAt} />
-      <AirportMap
-        filters={filters}
-        selectedIdent={selectedIdent}
-        onSelect={setSelectedIdent}
-        refreshedAt={refreshedAt}
-      />
+      <Suspense fallback={<div className="map-frame map-loading" />}>
+        <AirportMap
+          filters={filters}
+          selectedIdent={selectedIdent}
+          onSelect={setSelectedIdent}
+          refreshedAt={refreshedAt}
+        />
+      </Suspense>
       {searching && results.length === 0 && (
         <p className="muted">{t(CommonKey.airportsNoResults)}</p>
       )}

@@ -1,15 +1,18 @@
 /**
  * The world map (M2): Natural Earth land, lakes and borders shipped with the
  * application (no tile server), and every airport X-Plane uses as one GPU
- * layer. Zoomed out, airports gather into clusters; a click on a cluster
- * zooms into it, a click on an airport shows its details.
+ * layer. Zoomed out, airports gather into clusters that show how many they
+ * hold; a click on a cluster zooms into it. Zoomed in, airports carry their
+ * idents; resting the pointer on one shows its name, a click selects it.
  *
  * The airports follow the filters of the Airports card. A selected airport
  * (from the search list or a click) is highlighted and flown to.
+ *
+ * The page loads this module on its own (React.lazy): MapLibre is most of the
+ * UI's size, and the rest of the page need not wait for it.
  */
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import type { TFunction } from 'i18next';
 import * as maplibregl from 'maplibre-gl';
 import type { GeoJSONSource, Map as MapLibreMap, MapLayerMouseEvent } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
@@ -19,25 +22,31 @@ import mapWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import {
   AirportMapFlag,
   CommonKey,
-  metersToFeet,
   type AirportDetail,
   type AirportMapPoint,
   type AirportSearchFilters,
 } from '@xtour/core';
 import { api } from '../api-client';
-import { BaseMapUrl, MapColor, MapView } from './map.constants';
+import { i18next } from '../i18n';
+import { BaseMap, MapView } from './map.constants';
+import {
+  AirportProperty,
+  LayerId,
+  SourceId,
+  addAirportLayers,
+  baseStyle,
+  clusterCountText,
+  setBaseMap,
+} from './map-style';
+import { loadBaseMap, saveBaseMap } from './base-map-choice';
+import { AirportInfoDetail, airportInfoElement } from './airport-info';
+import { MapLegend } from './MapLegend';
 
-const SourceId = { land: 'land', lakes: 'lakes', borders: 'borders', airports: 'airports' };
-const LayerId = {
-  clusters: 'airport-clusters',
-  airports: 'airport-points',
-  selected: 'airport-selected',
-};
 maplibregl.setWorkerUrl(mapWorkerUrl);
 
 const Attribution = 'Made with Natural Earth · Airports: X-Plane, OurAirports';
 
-interface AirportMapProps {
+export interface AirportMapProps {
   readonly filters: AirportSearchFilters;
   readonly selectedIdent: string | undefined;
   readonly onSelect: (ident: string) => void;
@@ -45,44 +54,70 @@ interface AirportMapProps {
   readonly refreshedAt: string | undefined;
 }
 
-export function AirportMap({ filters, selectedIdent, onSelect, refreshedAt }: AirportMapProps) {
-  const { t } = useTranslation();
+export default function AirportMap({
+  filters,
+  selectedIdent,
+  onSelect,
+  refreshedAt,
+}: AirportMapProps) {
+  const { t, i18n } = useTranslation();
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | undefined>(undefined);
   const popupRef = useRef<maplibregl.Popup | undefined>(undefined);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  const tRef = useRef(t);
+  tRef.current = t;
+  const [baseMap, setBaseMapChoice] = useState<BaseMap>(() => loadBaseMap());
+  const initialBaseMap = useRef(baseMap);
 
   // Create the map once.
   useEffect(() => {
     if (container.current === null) return undefined;
     const map = new maplibregl.Map({
       container: container.current,
-      style: baseStyle(),
+      style: baseStyle(initialBaseMap.current),
       center: MapView.initialCenter,
       zoom: MapView.initialZoom,
       maxZoom: MapView.maxZoom,
       attributionControl: { customAttribution: Attribution, compact: true },
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
-    map.on('load', () => addAirportLayers(map));
+    // The language effect below writes the cluster counts for the current language.
+    map.on('load', () => addAirportLayers(map, i18next.language));
     map.on('click', LayerId.clusters, (event: MapLayerMouseEvent) => {
       void zoomIntoCluster(map, event);
     });
     map.on('click', LayerId.airports, (event: MapLayerMouseEvent) => {
-      const ident = event.features?.[0]?.properties['ident'];
+      const ident = event.features?.[0]?.properties[AirportProperty.ident];
       if (typeof ident === 'string') onSelectRef.current(ident);
     });
     for (const layer of [LayerId.clusters, LayerId.airports]) {
       map.on('mouseenter', layer, () => (map.getCanvas().style.cursor = 'pointer'));
       map.on('mouseleave', layer, () => (map.getCanvas().style.cursor = ''));
     }
+    const stopHover = followHover(map, (airport) =>
+      airportInfoElement(airport, tRef.current, AirportInfoDetail.brief),
+    );
     mapRef.current = map;
     return () => {
+      stopHover();
       map.remove();
       mapRef.current = undefined;
     };
   }, []);
+
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => setBaseMap(map, baseMap));
+    saveBaseMap(baseMap);
+  }, [baseMap]);
+
+  // Cluster counts are written the way the UI language writes numbers.
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) =>
+      map.setLayoutProperty(LayerId.clusterCounts, 'text-field', clusterCountText(i18n.language)),
+    );
+  }, [i18n.language]);
 
   // Load the airports whenever the filters or the data change.
   useEffect(() => {
@@ -111,7 +146,7 @@ export function AirportMap({ filters, selectedIdent, onSelect, refreshedAt }: Ai
         loaded.flyTo({ center: at, zoom: Math.max(loaded.getZoom(), MapView.flyToZoom) });
         popupRef.current = new maplibregl.Popup({ offset: MapView.selectedRadius })
           .setLngLat(at)
-          .setDOMContent(popupContent(airport, t))
+          .setDOMContent(airportInfoElement(airport, t, AirportInfoDetail.full))
           .addTo(loaded);
       });
     });
@@ -120,124 +155,79 @@ export function AirportMap({ filters, selectedIdent, onSelect, refreshedAt }: Ai
     };
   }, [selectedIdent, t]);
 
-  return <div className="map" ref={container} aria-label={t(CommonKey.mapTitle)} />;
+  return (
+    <div className="map-frame">
+      <div className="map" ref={container} aria-label={t(CommonKey.mapTitle)} />
+      <MapLegend />
+      <select
+        className="map-base-switch"
+        value={baseMap}
+        aria-label={t(CommonKey.mapBaseMap)}
+        onChange={(event) => setBaseMapChoice(event.target.value as BaseMap)}
+      >
+        <option value={BaseMap.topographic}>{t(CommonKey.mapBaseTopographic)}</option>
+        <option value={BaseMap.simple}>{t(CommonKey.mapBaseSimple)}</option>
+      </select>
+    </div>
+  );
 }
 
-function baseStyle(): maplibregl.StyleSpecification {
-  return {
-    version: 8,
-    sources: {
-      [SourceId.land]: { type: 'geojson', data: BaseMapUrl.land },
-      [SourceId.lakes]: { type: 'geojson', data: BaseMapUrl.lakes },
-      [SourceId.borders]: { type: 'geojson', data: BaseMapUrl.borders },
-    },
-    layers: [
-      { id: 'ocean', type: 'background', paint: { 'background-color': MapColor.ocean } },
-      { id: 'land', type: 'fill', source: SourceId.land, paint: { 'fill-color': MapColor.land } },
-      {
-        id: 'lakes',
-        type: 'fill',
-        source: SourceId.lakes,
-        paint: { 'fill-color': MapColor.lakes },
-      },
-      {
-        id: 'borders',
-        type: 'line',
-        source: SourceId.borders,
-        paint: { 'line-color': MapColor.borders, 'line-width': MapView.bordersWidth },
-      },
-    ],
+/**
+ * Shows a tooltip for the airport under the pointer. The map's rows carry no
+ * names, so the details are asked for after a short rest of the pointer and
+ * kept for the next time. Returns a function that stops following.
+ */
+function followHover(
+  map: MapLibreMap,
+  content: (airport: AirportDetail) => HTMLElement,
+): () => void {
+  const tooltip = new maplibregl.Popup({
+    closeButton: false,
+    closeOnClick: false,
+    className: 'airport-tooltip',
+    offset: MapView.hoverOffsetPixels,
+  });
+  const known = new Map<string, AirportDetail>();
+  let hovered: string | undefined;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+
+  const show = (airport: AirportDetail): void => {
+    if (hovered !== airport.ident) return;
+    tooltip
+      .setLngLat([airport.longitude, airport.latitude])
+      .setDOMContent(content(airport))
+      .addTo(map);
   };
-}
-
-function addAirportLayers(map: MapLibreMap): void {
-  map.addSource(SourceId.airports, {
-    type: 'geojson',
-    data: { type: 'FeatureCollection', features: [] },
-    cluster: true,
-    clusterMaxZoom: MapView.clusterMaxZoom,
-    clusterRadius: MapView.clusterRadiusPixels,
-  });
-  map.addSource(LayerId.selected, {
-    type: 'geojson',
-    data: { type: 'FeatureCollection', features: [] },
-  });
-  const [steps100, steps1000, steps10000] = MapView.clusterCountSteps;
-  // Clusters: circles that grow with the number of airports (no labels: the
-  // offline map has no font glyphs yet).
-  map.addLayer({
-    id: LayerId.clusters,
-    type: 'circle',
-    source: SourceId.airports,
-    filter: ['has', 'point_count'],
-    paint: {
-      'circle-color': MapColor.cluster,
-      'circle-opacity': 0.75,
-      'circle-stroke-color': MapColor.clusterStroke,
-      'circle-stroke-width': MapView.airportStrokeWidth,
-      'circle-radius': [
-        'step',
-        ['get', 'point_count'],
-        MapView.clusterRadius.base,
-        steps100,
-        MapView.clusterRadius.at100,
-        steps1000,
-        MapView.clusterRadius.at1000,
-        steps10000,
-        MapView.clusterRadius.at10000,
-      ],
-    },
-  });
-  map.addLayer({
-    id: LayerId.airports,
-    type: 'circle',
-    source: SourceId.airports,
-    filter: ['!', ['has', 'point_count']],
-    paint: {
-      'circle-color': [
-        'case',
-        ['==', ['get', 'closed'], true],
-        MapColor.closed,
-        ['==', ['get', 'kind'], 'heliport'],
-        MapColor.heliport,
-        ['==', ['get', 'kind'], 'seaplane-base'],
-        MapColor.seaplane,
-        MapColor.land_airport,
-      ],
-      'circle-radius': [
-        'step',
-        ['coalesce', ['get', 'runway'], 0],
-        MapView.airportRadius.small,
-        MapView.runwaySteps.medium,
-        MapView.airportRadius.medium,
-        MapView.runwaySteps.large,
-        MapView.airportRadius.large,
-      ],
-      'circle-stroke-color': [
-        'case',
-        ['==', ['get', 'installed'], true],
-        MapColor.installed,
-        MapColor.stroke,
-      ],
-      'circle-stroke-width': [
-        'case',
-        ['==', ['get', 'installed'], true],
-        MapView.installedStrokeWidth,
-        MapView.airportStrokeWidth,
-      ],
-    },
-  });
-  map.addLayer({
-    id: LayerId.selected,
-    type: 'circle',
-    source: LayerId.selected,
-    paint: {
-      'circle-color': 'rgba(0,0,0,0)',
-      'circle-radius': MapView.selectedRadius,
-      'circle-stroke-color': MapColor.selected,
-      'circle-stroke-width': MapView.selectedStrokeWidth,
-    },
-  });
+  const onMove = (event: MapLayerMouseEvent): void => {
+    const ident = event.features?.[0]?.properties[AirportProperty.ident];
+    if (typeof ident !== 'string' || ident === hovered) return;
+    hovered = ident;
+    clearTimeout(timer);
+    const cached = known.get(ident);
+    if (cached) {
+      show(cached);
+      return;
+    }
+    timer = setTimeout(() => {
+      void api.airport(ident).then((airport) => {
+        if (airport === undefined) return;
+        known.set(ident, airport);
+        show(airport);
+      });
+    }, MapView.hoverDelayMs);
+  };
+  const onLeave = (): void => {
+    hovered = undefined;
+    clearTimeout(timer);
+    tooltip.remove();
+  };
+  map.on('mousemove', LayerId.airports, onMove);
+  map.on('mouseleave', LayerId.airports, onLeave);
+  return () => {
+    onLeave();
+    map.off('mousemove', LayerId.airports, onMove);
+    map.off('mouseleave', LayerId.airports, onLeave);
+  };
 }
 
 function setAirports(map: MapLibreMap, points: readonly AirportMapPoint[]): void {
@@ -248,18 +238,18 @@ function setAirports(map: MapLibreMap, points: readonly AirportMapPoint[]): void
       type: 'Feature',
       geometry: { type: 'Point', coordinates: [longitude, latitude] },
       properties: {
-        ident,
-        kind,
-        runway,
-        closed: (flags & AirportMapFlag.closed) !== 0,
-        installed: (flags & AirportMapFlag.installed) !== 0,
+        [AirportProperty.ident]: ident,
+        [AirportProperty.kind]: kind,
+        [AirportProperty.runway]: runway,
+        [AirportProperty.closed]: (flags & AirportMapFlag.closed) !== 0,
+        [AirportProperty.installed]: (flags & AirportMapFlag.installed) !== 0,
       },
     })),
   });
 }
 
 function setSelected(map: MapLibreMap, at: [number, number] | undefined): void {
-  map.getSource<GeoJSONSource>(LayerId.selected)?.setData({
+  map.getSource<GeoJSONSource>(SourceId.selected)?.setData({
     type: 'FeatureCollection',
     features:
       at === undefined
@@ -283,29 +273,4 @@ function whenLoaded(map: MapLibreMap | undefined, action: (map: MapLibreMap) => 
   if (map === undefined) return;
   if (map.getSource(SourceId.airports)) action(map);
   else map.once('load', () => action(map));
-}
-
-/** The popup's contents, built as DOM nodes: airport names are data, not markup. */
-function popupContent(airport: AirportDetail, t: TFunction): HTMLElement {
-  const root = document.createElement('div');
-  root.className = 'airport-popup';
-  const title = document.createElement('strong');
-  title.textContent = `${airport.ident} ${airport.name}`;
-  root.append(title);
-  const lines = [
-    [airport.city, airport.countryName].filter(Boolean).join(', '),
-    airport.longestRunwayMeters === null
-      ? ''
-      : t(CommonKey.mapLongestRunway, {
-          feet: Math.round(metersToFeet(airport.longestRunwayMeters)),
-        }),
-    airport.installedScenery ? t(CommonKey.airportsInstalled) : '',
-    airport.closed ? t(CommonKey.airportsClosed) : '',
-  ].filter((line) => line !== '');
-  for (const line of lines) {
-    const paragraph = document.createElement('div');
-    paragraph.textContent = line;
-    root.append(paragraph);
-  }
-  return root;
 }

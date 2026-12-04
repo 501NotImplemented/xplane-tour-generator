@@ -6,6 +6,35 @@ export const BaseMapUrl = {
   borders: '/basemap/borders.geojson',
 } as const;
 
+/** The map under the airports. */
+export const BaseMap = {
+  /** OpenTopoMap raster tiles: relief, rivers, towns, roads (online). */
+  topographic: 'topographic',
+  /** Natural Earth land, lakes and borders shipped with the application (offline). */
+  simple: 'simple',
+} as const;
+export type BaseMap = (typeof BaseMap)[keyof typeof BaseMap];
+
+export const DefaultBaseMap: BaseMap = BaseMap.topographic;
+
+/**
+ * OpenTopoMap (opentopomap.org): tiles drawn from OpenStreetMap and SRTM
+ * elevation data. Free to use with this attribution; heavy use and bulk
+ * downloading are not allowed, so tiles are fetched only as the user views
+ * the map, never prefetched.
+ */
+export const TopoTiles = {
+  urls: [
+    'https://a.tile.opentopomap.org/{z}/{x}/{y}.png',
+    'https://b.tile.opentopomap.org/{z}/{x}/{y}.png',
+    'https://c.tile.opentopomap.org/{z}/{x}/{y}.png',
+  ],
+  tileSize: 256,
+  maxZoom: 17,
+  attribution:
+    'Map data: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM · Map style: © <a href="https://opentopomap.org">OpenTopoMap</a> (CC-BY-SA)',
+} as const;
+
 export const MapColor = {
   ocean: '#cfe3ef',
   land: '#f4f1ea',
@@ -13,6 +42,7 @@ export const MapColor = {
   borders: '#9a8f86',
   cluster: '#3b6ea8',
   clusterStroke: '#ffffff',
+  clusterText: '#ffffff',
   land_airport: '#2f5f9e',
   seaplane: '#178a8a',
   heliport: '#7a4ca0',
@@ -20,6 +50,8 @@ export const MapColor = {
   installed: '#1f9d55',
   stroke: '#ffffff',
   selected: '#e0662b',
+  labelText: '#1f2933',
+  labelHalo: '#ffffff',
 } as const;
 
 export const MapView = {
@@ -41,4 +73,23 @@ export const MapView = {
   installedStrokeWidth: 2,
   selectedRadius: 10,
   selectedStrokeWidth: 3,
+  /** Hover tooltip: wait this long before asking the server for the name. */
+  hoverDelayMs: 120,
+  hoverOffsetPixels: 8,
+} as const;
+
+/**
+ * Labels. The map ships no font glyphs: with no `glyphs` URL in the style,
+ * MapLibre draws every character with the browser's own fonts (TinySDF), so
+ * the stack below is a CSS font-family list, Cyrillic included.
+ */
+export const MapLabel = {
+  fontStack: ['Segoe UI', 'Noto Sans', 'DejaVu Sans', 'sans-serif'],
+  clusterTextSize: 11,
+  identTextSize: 11,
+  /** Airport idents appear from this zoom (clusters have dissolved by then). */
+  identMinZoom: 8,
+  /** Ident to the right of its circle, in ems. */
+  identOffset: [0.7, 0] as [number, number],
+  haloWidth: 1.4,
 } as const;

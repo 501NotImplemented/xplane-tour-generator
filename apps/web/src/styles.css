@@ -91,11 +91,62 @@ input[type='search'] {
   border-left: 4px solid #c77700;
 }
 
-.map {
+.map-frame {
+  position: relative;
   height: 460px;
   margin: 10px 0;
+}
+
+.map {
+  height: 100%;
   border-radius: 6px;
   overflow: hidden;
+}
+
+.map-loading {
+  border-radius: 6px;
+  background: #cfe3ef;
+}
+
+.map-legend {
+  position: absolute;
+  left: 8px;
+  /* Above the attribution line, which takes the bottom edge of the map. */
+  bottom: 40px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 88%);
+  color: #1f2933;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.map-legend ul {
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-legend .swatch {
+  display: inline-block;
+  box-sizing: border-box;
+  width: 11px;
+  height: 11px;
+  margin-right: 6px;
+  border: 2px solid;
+  border-radius: 50%;
+  vertical-align: -1px;
+}
+
+.map-base-switch {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: 0.85rem;
+}
+
+.airport-tooltip .maplibregl-popup-content {
+  padding: 4px 8px;
 }
 
 .airport-popup {
