@@ -34,6 +34,10 @@
     "connected": "Підключено до X-Plane {{version}} (плагін {{pluginVersion}}).",
     "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} фт · {{groundSpeedKnots}} вуз"
   },
+  "map": {
+    "title": "Мапа аеропортів",
+    "longestRunway": "Найдовша смуга: {{feet, number}} ft"
+  },
   "airports": {
     "title": "Аеропорти",
     "count_one": "{{count, number}} аеропорт у базі",

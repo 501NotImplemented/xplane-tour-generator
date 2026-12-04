@@ -15,7 +15,11 @@ import {
   type AirportSummary,
   type HealthResponse,
   type LocalesResponse,
+  airportMapUrl,
+  airportPath,
   airportSearchUrl,
+  type AirportDetail,
+  type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
 } from '@xtour/core';
@@ -24,6 +28,7 @@ import { markSessionExpired } from './session';
 const TokenStorageKey = 'xtour.sessionToken';
 /** The server's answer to a missing or wrong session token. */
 const HttpForbidden = 403;
+const HttpNotFound = 404;
 
 export function captureSessionToken(): void {
   const fragment = new URLSearchParams(window.location.hash.slice(1));
@@ -89,6 +94,24 @@ export const api = {
         body: '{}',
       }),
     );
+  },
+
+  /** Every airport that passes the filters, for the map. */
+  airportMap: async (
+    filters: AirportSearchFilters,
+    signal?: AbortSignal,
+  ): Promise<AirportMapPoint[]> => {
+    const init: RequestInit = signal === undefined ? {} : { signal };
+    return (await expectOk(await fetch(airportMapUrl(filters), init))).json() as Promise<
+      AirportMapPoint[]
+    >;
+  },
+
+  /** One airport with its details, or undefined when there is none. */
+  airport: async (ident: string): Promise<AirportDetail | undefined> => {
+    const response = await fetch(airportPath(ident));
+    if (response.status === HttpNotFound) return undefined;
+    return (await expectOk(response)).json() as Promise<AirportDetail>;
   },
 
   countries: async (): Promise<CountrySummary[]> =>

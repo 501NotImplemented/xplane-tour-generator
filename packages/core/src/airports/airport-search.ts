@@ -60,6 +60,30 @@ export function hasActiveFilters(filters: AirportSearchFilters): boolean {
   );
 }
 
+/**
+ * One airport on the map, kept short because the map loads every airport
+ * at once: [ident, longitude, latitude, kind, flags, longest runway in
+ * meters or null, OurAirports type or null]. Names come with the details.
+ */
+export type AirportMapPoint = readonly [
+  ident: string,
+  longitude: number,
+  latitude: number,
+  kind: string,
+  flags: number,
+  longestRunwayMeters: number | null,
+  airportType: string | null,
+];
+
+/** Bits of AirportMapPoint's flags. */
+export const AirportMapFlag = { closed: 1, installed: 2, scheduled: 4 } as const;
+
+/** The map endpoint's address for these filters. */
+export function airportMapUrl(filters: AirportSearchFilters = {}): string {
+  const search = airportSearchUrl('', filters);
+  return ApiPath.airportMap + search.slice(search.indexOf('?'));
+}
+
 /** The search endpoint's address for these words and filters. */
 export function airportSearchUrl(
   query: string,

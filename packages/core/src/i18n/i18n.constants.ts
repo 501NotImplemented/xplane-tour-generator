@@ -58,6 +58,8 @@ export const CommonKey = {
   airportsLastRefresh: 'airports.lastRefresh',
   airportsFailedPacks: 'airports.failedPacks',
   airportsOurAirports: 'airports.ourAirports',
+  mapTitle: 'map.title',
+  mapLongestRunway: 'map.longestRunway',
   airportsOurAirportsUpdate: 'airports.ourAirportsUpdate',
   airportsOurAirportsDownloading: 'airports.ourAirportsDownloading',
   airportsOurAirportsFailed: 'airports.ourAirportsFailed',

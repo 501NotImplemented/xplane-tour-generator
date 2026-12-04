@@ -16,6 +16,7 @@ import {
 } from '@xtour/core';
 import { AirportFilters, NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { api } from './api-client';
+import { AirportMap } from './map/AirportMap';
 
 /** Wait this long after the last keystroke before searching. */
 const SearchDebounceMs = 150;
@@ -28,6 +29,7 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
   const [filterState, setFilterState] = useState<FilterState>(NoFilters);
   const filters = useMemo(() => toSearchFilters(filterState), [filterState]);
   const searching = query.trim() !== '' || hasActiveFilters(filters);
+  const [selectedIdent, setSelectedIdent] = useState<string>();
 
   useEffect(() => {
     void api.airportDatabase().then(setStatus);
@@ -144,13 +146,24 @@ export function AirportsCard({ events }: { events: EventSource | undefined }) {
         onChange={(event) => setQuery(event.target.value)}
       />
       <AirportFilters value={filterState} onChange={setFilterState} refreshedAt={refreshedAt} />
+      <AirportMap
+        filters={filters}
+        selectedIdent={selectedIdent}
+        onSelect={setSelectedIdent}
+        refreshedAt={refreshedAt}
+      />
       {searching && results.length === 0 && (
         <p className="muted">{t(CommonKey.airportsNoResults)}</p>
       )}
       <ul className="airports">
         {results.map((airport) => (
-          <li key={airport.ident}>
-            <code>{airport.ident}</code> {airport.name}
+          <li
+            key={airport.ident}
+            className={airport.ident === selectedIdent ? 'selected' : undefined}
+          >
+            <button type="button" className="link" onClick={() => setSelectedIdent(airport.ident)}>
+              <code>{airport.ident}</code> {airport.name}
+            </button>
             {airport.iataCode && <span className="muted"> ({airport.iataCode})</span>}
             <span className="muted">
               {' · '}

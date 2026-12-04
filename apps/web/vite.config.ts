@@ -9,6 +9,8 @@ const DevelopmentServerUrl = 'http://127.0.0.1:47615';
 export default defineConfig({
   plugins: [react()],
   build: { outDir: 'dist', emptyOutDir: true },
+  // MapLibre starts its worker as a module worker (see map/AirportMap.tsx).
+  worker: { format: 'es' },
   server: {
     proxy: { '/api': { target: DevelopmentServerUrl, changeOrigin: true } },
   },

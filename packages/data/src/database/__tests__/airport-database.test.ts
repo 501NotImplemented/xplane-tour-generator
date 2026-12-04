@@ -375,6 +375,24 @@ describe('AirportDatabase', () => {
       expect(db.search('XBIG', { kinds: ['heliport'] })).toEqual([]);
     });
 
+    it('give every airport that passes them to the map, with flags', () => {
+      const db = openDatabase();
+      importAll(db, fields);
+      const points = db.mapPoints({ surfaces: ['asphalt'] });
+      expect(points.map((point) => point[0]).sort()).toEqual(['XBIG', 'XINS', 'XOLD']);
+      expect(points.find((point) => point[0] === 'XOLD')).toEqual([
+        'XOLD',
+        30,
+        50,
+        'land',
+        1,
+        2500,
+        null,
+      ]);
+      expect(points.find((point) => point[0] === 'XINS')?.[4]).toBe(2);
+      expect(db.mapPoints()).toHaveLength(fields.length);
+    });
+
     it('list airports by filters alone, longest runway first', () => {
       const db = openDatabase();
       importAll(db, fields);

@@ -39,7 +39,7 @@ export interface HttpServerServices {
   readonly xplaneStatus: () => XPlaneLinkStatus;
   readonly airports: Pick<
     AirportDatabaseService,
-    'search' | 'airport' | 'countries' | 'current' | 'refresh' | 'updateOurAirports'
+    'search' | 'mapPoints' | 'airport' | 'countries' | 'current' | 'refresh' | 'updateOurAirports'
   >;
 }
 
@@ -140,6 +140,14 @@ export async function createHttpServer(services: HttpServerServices) {
   app.get(ApiPath.airportDatabase, async () => services.airports.current());
 
   app.get(ApiPath.countries, async () => services.airports.countries());
+
+  // Every airport that passes the filters, for the map; words (q) are ignored.
+  app.get(ApiPath.airportMap, async (request, reply) => {
+    const query = AirportSearchQuery.safeParse(request.query);
+    if (!query.success)
+      return reply.code(HttpStatus.badRequest).send({ error: query.error.issues });
+    return services.airports.mapPoints(searchFilters(query.data));
+  });
 
   // Downloads a new OurAirports snapshot and refreshes; progress arrives as events.
   app.post(ApiPath.ourAirportsUpdate, async (_request, reply) => {

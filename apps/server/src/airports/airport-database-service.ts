@@ -25,6 +25,7 @@ import {
   type AirportDatabaseStatus,
   type AirportSearchFilters,
   type AirportDetail,
+  type AirportMapPoint,
   type AirportSummary,
   type CountrySummary,
 } from '@xtour/core';
@@ -89,6 +90,10 @@ export class AirportDatabaseService {
 
   search(query: string, filters?: AirportSearchFilters, limit?: number): AirportSummary[] {
     return this.database.search(query, filters, limit);
+  }
+
+  mapPoints(filters?: AirportSearchFilters): AirportMapPoint[] {
+    return this.database.mapPoints(filters);
   }
 
   countries(): CountrySummary[] {

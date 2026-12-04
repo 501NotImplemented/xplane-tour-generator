@@ -32,6 +32,10 @@
     "connected": "Connected to X-Plane {{version}} (plugin {{pluginVersion}}).",
     "position": "{{latitude}}, {{longitude}} · {{altitudeFeet}} ft · {{groundSpeedKnots}} kt"
   },
+  "map": {
+    "title": "Airport map",
+    "longestRunway": "Longest runway: {{feet, number}} ft"
+  },
   "airports": {
     "title": "Airports",
     "count_one": "{{count, number}} airport in the database",

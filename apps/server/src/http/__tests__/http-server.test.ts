@@ -9,6 +9,7 @@ import {
   ApiPath,
   airportPath,
   i18nResourcesPath,
+  airportMapUrl,
   airportSearchUrl,
   type AirportDatabaseStatus,
   type AirportSearchFilters,
@@ -70,6 +71,8 @@ async function createServer() {
       },
       airport: (ident) => (ident === 'UKKK' ? { ...zhuliany, ...zhulianyDetail } : undefined),
       countries: () => [{ code: 'UA', name: 'Ukraine', airportCount: 120 }],
+      mapPoints: (filters = {}) =>
+        filters.kinds?.includes('heliport') ? [] : [['UKKK', 30.45, 50.4, 'land', 2, 2310, null]],
       current: () => airportStatus,
       updateOurAirports: async () => {
         ourAirportsUpdates.push(true);
@@ -207,6 +210,14 @@ describe('HTTP server', () => {
     expect(found.json()).toEqual([zhuliany]);
     const detail = await server.inject({ method: 'GET', url: airportPath('UKKK'), headers });
     expect(detail.json()).toMatchObject({ ident: 'UKKK', elevationFeet: 557 });
+    const map = await server.inject({ method: 'GET', url: airportMapUrl(), headers });
+    expect(map.json()).toEqual([['UKKK', 30.45, 50.4, 'land', 2, 2310, null]]);
+    const heliports = await server.inject({
+      method: 'GET',
+      url: airportMapUrl({ kinds: ['heliport'] }),
+      headers,
+    });
+    expect(heliports.json()).toEqual([]);
     const countries = await server.inject({ method: 'GET', url: ApiPath.countries, headers });
     expect(countries.json()).toEqual([{ code: 'UA', name: 'Ukraine', airportCount: 120 }]);
     const missing = await server.inject({ method: 'GET', url: airportPath('NONE'), headers });

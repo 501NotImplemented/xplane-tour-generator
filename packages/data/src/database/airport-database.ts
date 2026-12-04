@@ -9,7 +9,9 @@
 import { DatabaseSync, type SQLInputValue, type StatementSync } from 'node:sqlite';
 import {
   hasActiveFilters,
+  AirportMapFlag,
   type AirportDetail,
+  type AirportMapPoint,
   type AirportSearchFilters,
   type AirportSummary,
   type CountrySummary,
@@ -149,6 +151,30 @@ export class AirportDatabase {
       if (!results.has(row.ident)) results.set(row.ident, toSummary(row));
     }
     return [...results.values()];
+  }
+
+  /** Every airport X-Plane uses that passes the filters, for the map. */
+  mapPoints(filters: AirportSearchFilters = {}): AirportMapPoint[] {
+    const filter = filterSql(filters);
+    const rows = this.database
+      .prepare(
+        `SELECT a.ident, a.longitude, a.latitude, a.kind, a.closed, a.installed_scenery,
+                coalesce(o.scheduled_service, 0) AS scheduled, a.longest_runway_m, o.type
+         FROM airports a ${SummaryJoins}
+         WHERE a.effective = 1 ${filter.sql}`,
+      )
+      .all(...filter.params) as unknown as MapRow[];
+    return rows.map((row) => [
+      row.ident,
+      row.longitude,
+      row.latitude,
+      row.kind,
+      (row.closed ? AirportMapFlag.closed : 0) |
+        (row.installed_scenery ? AirportMapFlag.installed : 0) |
+        (row.scheduled ? AirportMapFlag.scheduled : 0),
+      row.longest_runway_m === null ? null : Math.round(row.longest_runway_m),
+      row.type,
+    ]);
   }
 
   /** Countries with at least one airport X-Plane uses, by English name. */
@@ -399,6 +425,18 @@ export class AirportDatabase {
       insertSearch.run(airport.id, text.codes, text.names);
     }
   }
+}
+
+interface MapRow {
+  ident: string;
+  longitude: number;
+  latitude: number;
+  kind: string;
+  closed: number;
+  installed_scenery: number;
+  scheduled: number;
+  longest_runway_m: number | null;
+  type: string | null;
 }
 
 interface LinkRow {

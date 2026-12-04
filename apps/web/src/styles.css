@@ -90,3 +90,33 @@ input[type='search'] {
 .warning {
   border-left: 4px solid #c77700;
 }
+
+.map {
+  height: 460px;
+  margin: 10px 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.airport-popup {
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+
+button.link {
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+button.link:hover {
+  text-decoration: underline;
+}
+
+.airports li.selected {
+  font-weight: 600;
+}
