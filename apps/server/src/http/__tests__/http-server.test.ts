@@ -92,6 +92,7 @@ const zhuliany: AirportSummary = {
   city: 'Kiev',
   closed: false,
   longestRunwayMeters: 2310,
+  installedScenery: true,
 };
 const zhulianyDetail = {
   elevationFeet: 557,
@@ -101,10 +102,12 @@ const zhulianyDetail = {
   state: 'Kiev',
   runways: [],
   frequencies: [],
+  sceneryPacks: [{ packName: 'UKKK Zhuliany', kind: 'custom' }],
 };
 const airportStatus: AirportDatabaseStatus = {
   state: 'ready',
   airportCount: 38886,
+  progress: null,
   lastRefresh: null,
   error: null,
 };

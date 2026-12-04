@@ -24,8 +24,10 @@ function openDatabase(): AirportDatabase {
 }
 
 const source: DataSourceFile = {
-  kind: 'apt.dat-global',
+  kind: 'global',
   path: 'C:/X-Plane 12/apt.dat',
+  packName: 'Global Airports',
+  priority: 1,
   sizeBytes: 100,
   modifiedMs: 1,
 };
@@ -47,6 +49,7 @@ function airport(ident: string, name: string, extra: Partial<AptAirport> = {}): 
     state: null,
     city: null,
     closed: false,
+    guiLabel: null,
     runways: [],
     frequencies: [],
     ...extra,
@@ -83,10 +86,18 @@ const zhuliany = airport('UKKK', 'Zhuliany', {
   frequencies: [{ kind: 'tower', megahertz: 118.125, name: 'ZHULIANY TWR' }],
 });
 
-function importAll(target: AirportDatabase, airports: readonly AptAirport[], from = source) {
+/** Imports one source and finishes the refresh with the given sources present. */
+function importAll(
+  target: AirportDatabase,
+  airports: readonly AptAirport[],
+  from = source,
+  present: readonly DataSourceFile[] = [from],
+) {
   const transaction = target.beginImport(from);
   for (const item of airports) transaction.add(item);
-  return transaction.commit();
+  const count = transaction.commit();
+  target.finishRefresh(present);
+  return count;
 }
 
 describe('migrations', () => {
@@ -176,6 +187,88 @@ describe('AirportDatabase', () => {
     expect(db.airport('UKKK')?.name).toBe('Zhuliany');
     expect(db.airport('UKLL')).toBeUndefined();
     expect(db.isImported(source)).toBe(true);
+  });
+
+  describe('custom scenery', () => {
+    const pack = (packName: string, priority: number): DataSourceFile => ({
+      kind: 'custom',
+      path: `C:/X-Plane 12/Custom Scenery/${packName}/Earth nav data/apt.dat`,
+      packName,
+      priority,
+      sizeBytes: 10,
+      modifiedMs: 1,
+    });
+    const globalFile = { ...source, priority: 1 };
+    const egelsbach = pack('EDFE Egelsbach', 0);
+    const belowGlobal = pack('EDFE Old', 2);
+    const contents = new Map<DataSourceFile, AptAirport[]>([
+      [globalFile, [airport('EDFE', 'Frankfurt-Egelsbach'), airport('UKKK', 'Zhuliany')]],
+      [egelsbach, [airport('EDFE', 'Egelsbach (custom)')]],
+      [belowGlobal, [airport('EDFE', 'Egelsbach (old)'), airport('XNEW', 'Only In Old Pack')]],
+    ]);
+
+    function importScenery(db: AirportDatabase, present: readonly DataSourceFile[]) {
+      for (const from of present) {
+        const transaction = db.beginImport(from);
+        for (const item of contents.get(from) ?? []) transaction.add(item);
+        transaction.commit();
+      }
+      db.finishRefresh(present);
+    }
+
+    it('uses the airport of the highest pack, as X-Plane does', () => {
+      const db = openDatabase();
+      importScenery(db, [egelsbach, globalFile, belowGlobal]);
+      expect(db.airport('EDFE')?.name).toBe('Egelsbach (custom)');
+      expect(db.airport('EDFE')?.sceneryPacks.map((item) => item.packName)).toEqual([
+        'EDFE Egelsbach',
+        'Global Airports',
+        'EDFE Old',
+      ]);
+      expect(db.search('egelsbach').map((found) => found.name)).toEqual(['Egelsbach (custom)']);
+      expect(db.airportCount()).toBe(3);
+    });
+
+    it('lets the global data win over a pack listed below it', () => {
+      const db = openDatabase();
+      importScenery(db, [globalFile, belowGlobal]);
+      expect(db.airport('EDFE')?.name).toBe('Frankfurt-Egelsbach');
+      expect(db.airport('XNEW')?.name).toBe('Only In Old Pack');
+    });
+
+    it('marks airports a custom pack has as installed scenery', () => {
+      const db = openDatabase();
+      importScenery(db, [egelsbach, globalFile]);
+      expect(db.airport('EDFE')?.installedScenery).toBe(true);
+      expect(db.airport('UKKK')?.installedScenery).toBe(false);
+    });
+
+    it('counts a global airport marked 3D as installed scenery', () => {
+      const db = openDatabase();
+      importAll(db, [airport('ENRM', 'Rørvik Ryum', { guiLabel: '3D' }), airport('X2D', 'Flat')]);
+      expect(db.airport('ENRM')?.installedScenery).toBe(true);
+      expect(db.airport('X2D')?.installedScenery).toBe(false);
+    });
+
+    it('follows a new pack order without importing again', () => {
+      const db = openDatabase();
+      importScenery(db, [egelsbach, globalFile]);
+      db.finishRefresh([
+        { ...globalFile, priority: 0 },
+        { ...egelsbach, priority: 1 },
+      ]);
+      expect(db.airport('EDFE')?.name).toBe('Frankfurt-Egelsbach');
+    });
+
+    it('forgets a removed or disabled pack and its airports', () => {
+      const db = openDatabase();
+      importScenery(db, [egelsbach, globalFile, belowGlobal]);
+      expect(db.finishRefresh([globalFile])).toEqual({ removedSources: 2 });
+      expect(db.airport('EDFE')?.name).toBe('Frankfurt-Egelsbach');
+      expect(db.airport('EDFE')?.installedScenery).toBe(false);
+      expect(db.airport('XNEW')).toBeUndefined();
+      expect(db.search('only in old')).toEqual([]);
+    });
   });
 
   it('keeps the first of two airports with the same ident', () => {

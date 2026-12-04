@@ -90,6 +90,8 @@ export const AptDatMetadataKey = {
   datumLatitude: 'datum_lat',
   datumLongitude: 'datum_lon',
   closed: 'closed',
+  /** '3D' when the airport ships with 3D Gateway scenery, else '2D'. */
+  guiLabel: 'gui_label',
 } as const;
 
 /** Values Gateway airports carry for "not known". */

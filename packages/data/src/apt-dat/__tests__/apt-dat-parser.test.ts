@@ -13,6 +13,7 @@ const sample = `A
 1302 country NOR Norway
 1302 datum_lat 64.838333333
 1302 datum_lon 11.146111111
+1302 gui_label 3D
 1302 iata_code RVK
 1302 icao_code ENRM
 1302 region_code EN
@@ -76,6 +77,7 @@ describe('AptDatParser', () => {
       state: 'Nord-Trøndelag',
       city: 'Rørvik',
       closed: false,
+      guiLabel: '3D',
     });
   });
 

@@ -7,3 +7,4 @@ export * from './plugin-protocol.constants';
 export * from './plugin-messages';
 export * from './dataref-registry';
 export * from './installation';
+export * from './scenery-packs';

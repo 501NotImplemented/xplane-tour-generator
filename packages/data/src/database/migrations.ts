@@ -91,6 +91,98 @@ export const Migrations: readonly Migration[] = [
       );
     `,
   },
+  {
+    version: 2,
+    description: 'one airport row per source, scenery pack priority, effective and installed flags',
+    // Everything here is derived from X-Plane's files, so the tables are
+    // rebuilt and the next refresh imports them again.
+    sql: `
+      DROP TABLE airport_search;
+      DROP TABLE frequencies;
+      DROP TABLE runways;
+      DROP TABLE airports;
+      DROP TABLE data_sources;
+
+      CREATE TABLE data_sources (
+        id            INTEGER PRIMARY KEY,
+        kind          TEXT    NOT NULL,          -- 'global' | 'custom' (later 'ourairports')
+        path          TEXT    NOT NULL UNIQUE,
+        pack_name     TEXT    NOT NULL,
+        priority      INTEGER NOT NULL,          -- 0 wins: scenery_packs.ini order
+        size_bytes    INTEGER NOT NULL,
+        modified_ms   INTEGER NOT NULL,
+        imported_at   TEXT    NOT NULL,
+        airport_count INTEGER NOT NULL
+      );
+
+      CREATE TABLE airports (
+        id                INTEGER PRIMARY KEY,
+        ident             TEXT    NOT NULL,
+        kind              TEXT    NOT NULL,
+        name              TEXT    NOT NULL,
+        latitude          REAL    NOT NULL,
+        longitude         REAL    NOT NULL,
+        elevation_ft      REAL    NOT NULL,
+        icao_code         TEXT,
+        iata_code         TEXT,
+        faa_code          TEXT,
+        local_code        TEXT,
+        country_code      TEXT,
+        country_name      TEXT,
+        region_code       TEXT,
+        state             TEXT,
+        city              TEXT,
+        closed            INTEGER NOT NULL,
+        gui_label         TEXT,
+        longest_runway_m  REAL,
+        source_id         INTEGER NOT NULL REFERENCES data_sources(id),
+        -- The row X-Plane uses: from the highest-priority source that has the ident.
+        effective         INTEGER NOT NULL DEFAULT 0,
+        -- A custom pack has the airport, or the global file marks it 3D.
+        installed_scenery INTEGER NOT NULL DEFAULT 0,
+        UNIQUE (ident, source_id)
+      );
+      CREATE INDEX airports_ident ON airports(ident);
+      CREATE INDEX airports_source ON airports(source_id);
+      CREATE INDEX airports_effective_country ON airports(effective, country_code);
+      CREATE INDEX airports_effective_position ON airports(effective, latitude, longitude);
+      CREATE INDEX airports_icao ON airports(icao_code);
+      CREATE INDEX airports_iata ON airports(iata_code);
+
+      CREATE TABLE runways (
+        id               INTEGER PRIMARY KEY,
+        airport_id       INTEGER NOT NULL REFERENCES airports(id) ON DELETE CASCADE,
+        kind             TEXT    NOT NULL,
+        name             TEXT    NOT NULL,
+        length_m         REAL    NOT NULL,
+        width_m          REAL    NOT NULL,
+        surface          TEXT    NOT NULL,
+        surface_code     INTEGER NOT NULL,
+        end1_number      TEXT    NOT NULL,
+        end1_latitude    REAL    NOT NULL,
+        end1_longitude   REAL    NOT NULL,
+        end1_displaced_m REAL    NOT NULL,
+        end2_number      TEXT,
+        end2_latitude    REAL,
+        end2_longitude   REAL,
+        end2_displaced_m REAL
+      );
+      CREATE INDEX runways_airport ON runways(airport_id);
+
+      CREATE TABLE frequencies (
+        airport_id INTEGER NOT NULL REFERENCES airports(id) ON DELETE CASCADE,
+        kind       TEXT    NOT NULL,
+        megahertz  REAL    NOT NULL,
+        name       TEXT    NOT NULL
+      );
+      CREATE INDEX frequencies_airport ON frequencies(airport_id);
+
+      CREATE VIRTUAL TABLE airport_search USING fts5(
+        codes, names,
+        tokenize = 'unicode61 remove_diacritics 0'
+      );
+    `,
+  },
 ];
 
 /** Brings the database up to the newest schema; returns the version reached. */

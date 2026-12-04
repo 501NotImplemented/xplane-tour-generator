@@ -21,6 +21,8 @@ export interface AirportSummary {
   readonly closed: boolean;
   /** Longest land or water runway; null when the airport has only helipads. */
   readonly longestRunwayMeters: number | null;
+  /** A custom scenery pack has it, or X-Plane ships it with 3D Gateway scenery. */
+  readonly installedScenery: boolean;
 }
 
 export interface RunwayDetail {
@@ -48,6 +50,8 @@ export interface AirportDetail extends AirportSummary {
   readonly state: string | null;
   readonly runways: readonly RunwayDetail[];
   readonly frequencies: readonly FrequencyDetail[];
+  /** Every source that has this airport, the one X-Plane uses first. */
+  readonly sceneryPacks: readonly { readonly packName: string; readonly kind: string }[];
 }
 
 export const AirportDatabaseState = {
@@ -62,12 +66,20 @@ export type AirportDatabaseState = (typeof AirportDatabaseState)[keyof typeof Ai
 export interface AirportDatabaseStatus {
   readonly state: AirportDatabaseState;
   readonly airportCount: number;
-  /** The last refresh that finished (imported or found unchanged). */
+  /** While importing: sources checked so far, of all sources. */
+  readonly progress: { readonly done: number; readonly total: number } | null;
+  /** The last refresh that finished. */
   readonly lastRefresh: {
     readonly finishedAt: string;
     readonly milliseconds: number;
-    /** Sources that were read again; the others were unchanged. */
+    /** apt.dat files found: the global one and every scenery pack that has one. */
+    readonly sources: number;
+    /** Sources read again because they changed; the others were unchanged. */
     readonly importedSources: number;
+    /** Packs that were removed or disabled since the refresh before. */
+    readonly removedSources: number;
+    /** Packs whose apt.dat could not be read (see the log). */
+    readonly failedSources: readonly string[];
   } | null;
   readonly error: string | null;
 }

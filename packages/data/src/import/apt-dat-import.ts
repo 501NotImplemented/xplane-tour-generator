@@ -13,7 +13,8 @@ import { AptDatParser } from '../apt-dat/apt-dat-parser';
 import type { AptDatParseIssues } from '../apt-dat/apt-dat-types';
 import type { AirportDatabase, DataSourceFile } from '../database/airport-database';
 
-export const DataSourceKind = { aptDatGlobal: 'apt.dat-global' } as const;
+/** Where an apt.dat comes from; 'custom' sources mark their airports as installed scenery. */
+export const DataSourceKind = { global: 'global', custom: 'custom' } as const;
 
 export type AptDatImportResult =
   | { readonly kind: 'unchanged'; readonly source: DataSourceFile }
@@ -27,6 +28,9 @@ export type AptDatImportResult =
 
 export interface AptDatImportOptions {
   readonly sourceKind: string;
+  readonly packName: string;
+  /** 0 wins (scenery_packs.ini order). */
+  readonly priority: number;
   /** Import even when the file looks unchanged. */
   readonly force?: boolean;
 }
@@ -40,6 +44,8 @@ export async function importAptDat(
   const source: DataSourceFile = {
     kind: options.sourceKind,
     path: file,
+    packName: options.packName,
+    priority: options.priority,
     sizeBytes: info.size,
     modifiedMs: Math.trunc(info.mtimeMs),
   };

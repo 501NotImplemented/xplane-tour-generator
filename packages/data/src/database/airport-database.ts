@@ -16,6 +16,10 @@ import { migrate } from './migrations';
 export interface DataSourceFile {
   readonly kind: string;
   readonly path: string;
+  /** Folder name of the scenery pack, or "Global Airports". */
+  readonly packName: string;
+  /** 0 wins (scenery_packs.ini order). */
+  readonly priority: number;
   readonly sizeBytes: number;
   readonly modifiedMs: number;
 }
@@ -31,7 +35,7 @@ export interface AirportImport {
 export const DefaultSearchLimit = 20;
 
 const SummaryColumns = `a.ident, a.kind, a.name, a.latitude, a.longitude, a.icao_code, a.iata_code,
-  a.country_code, a.country_name, a.city, a.closed, a.longest_runway_m`;
+  a.country_code, a.country_name, a.city, a.closed, a.longest_runway_m, a.installed_scenery`;
 
 export class AirportDatabase {
   private readonly database: DatabaseSync;
@@ -53,7 +57,9 @@ export class AirportDatabase {
   }
 
   airportCount(): number {
-    const row = this.database.prepare('SELECT count(*) AS n FROM airports').get() as { n: number };
+    const row = this.database
+      .prepare('SELECT count(*) AS n FROM airports WHERE effective = 1')
+      .get() as { n: number };
     return row.n;
   }
 
@@ -84,7 +90,8 @@ export class AirportDatabase {
       const exact = this.database
         .prepare(
           `SELECT ${SummaryColumns} FROM airports a
-           WHERE ? IN (a.ident, a.icao_code, a.iata_code, a.faa_code, a.local_code)
+           WHERE a.effective = 1
+             AND ? IN (a.ident, a.icao_code, a.iata_code, a.faa_code, a.local_code)
            ORDER BY a.closed, a.ident = ? DESC
            LIMIT ?`,
         )
@@ -98,7 +105,7 @@ export class AirportDatabase {
       .prepare(
         `SELECT ${SummaryColumns} FROM airport_search s
          JOIN airports a ON a.id = s.rowid
-         WHERE airport_search MATCH ?
+         WHERE airport_search MATCH ? AND a.effective = 1
          ORDER BY a.closed, bm25(airport_search, 10.0, 1.0)
          LIMIT ?`,
       )
@@ -115,7 +122,7 @@ export class AirportDatabase {
       .prepare(
         `SELECT ${SummaryColumns}, a.id, a.elevation_ft, a.faa_code, a.local_code,
                 a.region_code, a.state
-         FROM airports a WHERE a.ident = ?`,
+         FROM airports a WHERE a.ident = ? AND a.effective = 1`,
       )
       .get(ident) as (SummaryRow & DetailRow) | undefined;
     if (row === undefined) return undefined;
@@ -128,6 +135,13 @@ export class AirportDatabase {
     const frequencies = this.database
       .prepare('SELECT kind, megahertz, name FROM frequencies WHERE airport_id = ? ORDER BY rowid')
       .all(row.id) as unknown as FrequencyDetail[];
+    const packs = this.database
+      .prepare(
+        `SELECT s.pack_name AS packName, s.kind FROM airports a
+         JOIN data_sources s ON s.id = a.source_id
+         WHERE a.ident = ? ORDER BY s.priority`,
+      )
+      .all(ident) as unknown as { packName: string; kind: string }[];
     return {
       ...toSummary(row),
       elevationFeet: row.elevation_ft,
@@ -143,8 +157,66 @@ export class AirportDatabase {
         surface: runway.surface,
       })),
       frequencies,
+      sceneryPacks: packs.map((pack) => ({ packName: pack.packName, kind: pack.kind })),
     };
   }
+
+  /**
+   * Ends a refresh: forgets sources that are gone (a pack removed or
+   * disabled), stores the current priorities, and recomputes which row of
+   * each airport X-Plane uses and which airports have installed scenery.
+   */
+  finishRefresh(current: readonly Pick<DataSourceFile, 'path' | 'packName' | 'priority'>[]): {
+    removedSources: number;
+  } {
+    const database = this.database;
+    database.exec('BEGIN');
+    try {
+      const known = database.prepare('SELECT id, path FROM data_sources').all() as {
+        id: number;
+        path: string;
+      }[];
+      const wanted = new Map(current.map((source) => [source.path, source]));
+      let removedSources = 0;
+      for (const source of known) {
+        const next = wanted.get(source.path);
+        if (next === undefined) {
+          deleteSource(database, source.id);
+          removedSources += 1;
+        } else {
+          database
+            .prepare('UPDATE data_sources SET priority = ?, pack_name = ? WHERE id = ?')
+            .run(next.priority, next.packName, source.id);
+        }
+      }
+      database.exec(`UPDATE airports SET effective = 0;
+        UPDATE airports SET effective = 1 WHERE id IN (
+          SELECT id FROM (
+            SELECT a.id, row_number() OVER (
+              PARTITION BY a.ident ORDER BY s.priority, a.id) AS rank
+            FROM airports a JOIN data_sources s ON s.id = a.source_id)
+          WHERE rank = 1);
+        UPDATE airports SET installed_scenery = ident IN (
+          SELECT a.ident FROM airports a JOIN data_sources s ON s.id = a.source_id
+          WHERE s.kind = 'custom' OR a.gui_label = '3D');`);
+      database.exec('COMMIT');
+      return { removedSources };
+    } catch (error) {
+      database.exec('ROLLBACK');
+      throw error;
+    }
+  }
+}
+
+/** Removes a source with its airports, their runways, frequencies and search rows. */
+function deleteSource(database: DatabaseSync, sourceId: number): void {
+  database
+    .prepare(
+      'DELETE FROM airport_search WHERE rowid IN (SELECT id FROM airports WHERE source_id = ?)',
+    )
+    .run(sourceId);
+  database.prepare('DELETE FROM airports WHERE source_id = ?').run(sourceId);
+  database.prepare('DELETE FROM data_sources WHERE id = ?').run(sourceId);
 }
 
 interface SummaryRow {
@@ -160,6 +232,7 @@ interface SummaryRow {
   city: string | null;
   closed: number;
   longest_runway_m: number | null;
+  installed_scenery: number;
 }
 
 interface DetailRow {
@@ -193,6 +266,7 @@ function toSummary(row: SummaryRow): AirportSummary {
     city: row.city,
     closed: row.closed !== 0,
     longestRunwayMeters: row.longest_runway_m,
+    installedScenery: row.installed_scenery !== 0,
   };
 }
 
@@ -214,9 +288,9 @@ class AirportImportTransaction implements AirportImport {
     this.insertAirport = database.prepare(
       `INSERT INTO airports (ident, kind, name, latitude, longitude, elevation_ft, icao_code,
          iata_code, faa_code, local_code, country_code, country_name, region_code, state, city,
-         closed, longest_runway_m, source_id)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-       ON CONFLICT(ident) DO NOTHING`,
+         closed, gui_label, longest_runway_m, source_id)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(ident, source_id) DO NOTHING`,
     );
     this.insertRunway = database.prepare(
       `INSERT INTO runways (airport_id, kind, name, length_m, width_m, surface, surface_code,
@@ -237,23 +311,18 @@ class AirportImportTransaction implements AirportImport {
     const previous = this.database
       .prepare('SELECT id FROM data_sources WHERE path = ?')
       .get(this.source.path) as { id: number } | undefined;
-    if (previous !== undefined) {
-      this.database
-        .prepare(
-          'DELETE FROM airport_search WHERE rowid IN (SELECT id FROM airports WHERE source_id = ?)',
-        )
-        .run(previous.id);
-      this.database.prepare('DELETE FROM airports WHERE source_id = ?').run(previous.id);
-      this.database.prepare('DELETE FROM data_sources WHERE id = ?').run(previous.id);
-    }
+    if (previous !== undefined) deleteSource(this.database, previous.id);
     const inserted = this.database
       .prepare(
-        `INSERT INTO data_sources (kind, path, size_bytes, modified_ms, imported_at, airport_count)
-         VALUES (?, ?, ?, ?, ?, 0)`,
+        `INSERT INTO data_sources (kind, path, pack_name, priority, size_bytes, modified_ms,
+           imported_at, airport_count)
+         VALUES (?, ?, ?, ?, ?, ?, ?, 0)`,
       )
       .run(
         this.source.kind,
         this.source.path,
+        this.source.packName,
+        this.source.priority,
         this.source.sizeBytes,
         this.source.modifiedMs,
         new Date().toISOString(),
@@ -282,6 +351,7 @@ class AirportImportTransaction implements AirportImport {
       airport.state,
       airport.city,
       airport.closed ? 1 : 0,
+      airport.guiLabel,
       longest,
       this.sourceId,
     );

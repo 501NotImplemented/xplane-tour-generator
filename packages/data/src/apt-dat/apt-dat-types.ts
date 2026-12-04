@@ -58,6 +58,8 @@ export interface AptAirport {
   readonly state: string | null;
   readonly city: string | null;
   readonly closed: boolean;
+  /** `gui_label`: '3D' for airports with 3D Gateway scenery, '2D' otherwise; null if absent. */
+  readonly guiLabel: string | null;
   readonly runways: readonly Runway[];
   readonly frequencies: readonly Frequency[];
 }

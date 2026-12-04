@@ -190,6 +190,7 @@ export class AptDatParser {
       state: meta(AptDatMetadataKey.state),
       city: meta(AptDatMetadataKey.city),
       closed: draft.closed || meta(AptDatMetadataKey.closed) === '1',
+      guiLabel: meta(AptDatMetadataKey.guiLabel),
       runways: draft.runways,
       frequencies: draft.frequencies,
     };

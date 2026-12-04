@@ -30,7 +30,11 @@ describe('importAptDat', () => {
     database = AirportDatabase.open(path.join(directory, 'airports.sqlite'));
     const file = path.join(directory, 'apt.dat');
     writeFileSync(file, aptDat('Zhuliany'));
-    const options = { sourceKind: DataSourceKind.aptDatGlobal };
+    const options = {
+      sourceKind: DataSourceKind.global,
+      packName: 'Global Airports',
+      priority: 0,
+    };
 
     const first = await importAptDat(database, file, options);
     expect(first).toMatchObject({
@@ -45,6 +49,7 @@ describe('importAptDat', () => {
     const later = new Date(Date.now() + 60_000);
     utimesSync(file, later, later);
     expect((await importAptDat(database, file, options)).kind).toBe('imported');
+    database.finishRefresh([{ path: file, packName: options.packName, priority: 0 }]);
     expect(database.airport('UKKK')?.name).toBe('Kyiv Zhuliany');
   });
 });
