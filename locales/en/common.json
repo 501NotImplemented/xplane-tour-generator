@@ -562,7 +562,6 @@
     "none": "Wikidata knows nothing notable within {{corridor}} NM of the course.",
     "tooLong": "Not looked for on legs over {{distance}} NM.",
     "failed": "Wikidata could not be reached.",
-    "source": "From Wikidata (CC0), within {{corridor}} NM of the course; names as Wikidata gives them.",
     "kind": {
       "castle": "castle",
       "palace": "palace",

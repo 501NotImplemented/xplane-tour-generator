@@ -586,7 +586,6 @@
     "none": "Wikidata не знає нічого помітного ближче {{corridor}} NM від курсу.",
     "tooLong": "Не шукається на етапах понад {{distance}} NM.",
     "failed": "Не вдалося звернутися до Wikidata.",
-    "source": "З Wikidata (CC0), не далі {{corridor}} NM від курсу; назви такі, як у Wikidata.",
     "kind": {
       "castle": "замок",
       "palace": "палац",

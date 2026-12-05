@@ -45,21 +45,16 @@ export function SightList({
       ) : sights.length === 0 ? (
         <p className="muted">{t(CommonKey.sightsNone, { corridor: SightLimit.corridorNm })}</p>
       ) : (
-        <>
-          <ul className="sights">
-            {sights.map((sight) => (
-              <li key={sight.id}>
-                <a href={sight.url} target="_blank" rel="noreferrer">
-                  {sight.name}
-                </a>
-                <span className="muted"> ({sightKind(sight, t)})</span>
-              </li>
-            ))}
-          </ul>
-          <p className="muted small">
-            {t(CommonKey.sightsSource, { corridor: SightLimit.corridorNm })}
-          </p>
-        </>
+        <ul className="sights">
+          {sights.map((sight) => (
+            <li key={sight.id}>
+              <a href={sight.url} target="_blank" rel="noreferrer">
+                {sight.name}
+              </a>
+              <span className="muted"> ({sightKind(sight, t)})</span>
+            </li>
+          ))}
+        </ul>
       )}
     </section>
   );

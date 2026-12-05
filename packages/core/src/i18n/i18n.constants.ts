@@ -518,7 +518,6 @@ export const CommonKey = {
   sightsNone: 'sights.none',
   sightsTooLong: 'sights.tooLong',
   sightsFailed: 'sights.failed',
-  sightsSource: 'sights.source',
   sightsKindCastle: 'sights.kind.castle',
   sightsKindPalace: 'sights.kind.palace',
   sightsKindFortress: 'sights.kind.fortress',
