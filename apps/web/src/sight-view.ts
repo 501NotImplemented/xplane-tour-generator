@@ -49,12 +49,41 @@ export function sightKind(sight: Sight, t: TFunction): string {
   return t(KindKeys[sight.kind]);
 }
 
-/** "6 NM north of EDFE", with "compulsory" where it is. */
+const MinutesPerDegree = 60;
+const TenthsPerMinute = 10;
+/** "05.3": two digits of minutes, a point and the tenth. */
+const MinutesWidth = 4;
+const DegreeDigits = { latitude: 2, longitude: 3 } as const;
+
+/** "49°59.0′", in tenths of a minute, as a GPS takes it. */
+function degreesMinutes(value: number, digits: number): string {
+  const tenths = Math.round(Math.abs(value) * MinutesPerDegree * TenthsPerMinute);
+  const perDegree = MinutesPerDegree * TenthsPerMinute;
+  const degrees = String(Math.floor(tenths / perDegree)).padStart(digits, '0');
+  const minutes = ((tenths % perDegree) / TenthsPerMinute).toFixed(1).padStart(MinutesWidth, '0');
+  return `${degrees}°${minutes}′`;
+}
+
+/** "N49°59.0′ E008°36.1′": degrees and decimal minutes, as on VFR charts and GPS units. */
+export function formatCoordinates(latitude: number, longitude: number): string {
+  return [
+    `${latitude < 0 ? 'S' : 'N'}${degreesMinutes(latitude, DegreeDigits.latitude)}`,
+    `${longitude < 0 ? 'W' : 'E'}${degreesMinutes(longitude, DegreeDigits.longitude)}`,
+  ].join(' ');
+}
+
+/**
+ * "6 NM north of EDFE", or "on the way, 38 NM from EDFE" for a point away
+ * from both airports; with "compulsory" where it is.
+ */
 export function reportingPointPlace(point: ReportingPoint, t: TFunction): string {
-  const where = t(CommonKey.vrpWhere, {
-    distance: Math.round(point.distanceNm),
-    direction: t(DirectionKeys[point.direction]),
-    airport: point.airport,
-  });
+  const distance = Math.round(point.distanceNm);
+  const where = point.onTheWay
+    ? t(CommonKey.vrpOnTheWay, { distance, airport: point.airport })
+    : t(CommonKey.vrpWhere, {
+        distance,
+        direction: t(DirectionKeys[point.direction]),
+        airport: point.airport,
+      });
   return point.compulsory ? `${where}, ${t(CommonKey.vrpCompulsory)}` : where;
 }

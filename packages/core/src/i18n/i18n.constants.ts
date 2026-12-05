@@ -539,6 +539,7 @@ export const CommonKey = {
   sightsKindNationalPark: 'sights.kind.national-park',
   vrpTitle: 'vrp.title',
   vrpWhere: 'vrp.where',
+  vrpOnTheWay: 'vrp.onTheWay',
   vrpCompulsory: 'vrp.compulsory',
   vrpNoKey: 'vrp.noKey',
   vrpNone: 'vrp.none',

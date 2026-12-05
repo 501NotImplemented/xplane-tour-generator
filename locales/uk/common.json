@@ -612,11 +612,12 @@
   "vrp": {
     "title": "Пункти донесення VFR (VRP)",
     "where": "{{distance}} NM на {{direction}} від {{airport}}",
+    "onTheWay": "на шляху, {{distance}} NM від {{airport}}",
     "compulsory": "обов’язковий",
     "noKey": "Додайте ключ openAIP у Налаштуваннях, щоб бачити пункти донесення VFR.",
     "none": "В openAIP немає пунктів донесення біля цього етапу.",
     "failed": "Не вдалося звернутися до openAIP, або він не прийняв ключ.",
-    "source": "З openAIP (CC BY-NC 4.0), не далі {{radius}} NM від аеродромів. Перед польотом звірте з офіційним AIP.",
+    "source": "З openAIP (CC BY-NC 4.0): до {{radius}} NM від аеродромів і до {{corridor}} NM від лінії шляху. Перед польотом звірте з офіційним AIP.",
     "direction": {
       "n": "північ",
       "ne": "північний схід",

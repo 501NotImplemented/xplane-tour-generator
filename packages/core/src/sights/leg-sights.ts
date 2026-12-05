@@ -42,8 +42,14 @@ export interface ReportingPoint {
   readonly latitude: number;
   readonly longitude: number;
   readonly compulsory: boolean;
-  /** The airport it is told from: the nearer end of the leg. */
+  /**
+   * Away from both airports, close to the course line: told by its
+   * distance along the course from the departure, not by a direction.
+   */
+  readonly onTheWay: boolean;
+  /** The airport it is told from: the nearer end, or the departure for a point on the way. */
   readonly airport: string;
+  /** From that airport: straight, or along the course for a point on the way. */
   readonly distanceNm: number;
   readonly direction: CompassPoint;
 }
@@ -229,10 +235,15 @@ export interface LegEnd extends GeoPoint {
   readonly ident: string;
 }
 
+/** Departure points first, then those on the way, then the destination's. */
+const Group = { departure: 0, onTheWay: 1, destination: 2 } as const;
+
 /**
- * The reporting points of a leg: around either end airport, and close to
- * the course line on the way; each told from the nearer end, departure
- * points first, each group from the airport outwards.
+ * The reporting points of a leg: around either end airport, each told
+ * from the nearer end by distance and compass point, and close to the
+ * course line on the way, told by the distance along the course; each
+ * group nearest first (on the way: in the order passed), at most
+ * `perAirport` in each.
  */
 export function legReportingPoints(
   from: LegEnd,
@@ -258,17 +269,23 @@ export function legReportingPoints(
     const end = fromNm <= toNm ? from : to;
     found.push({
       ...candidate,
-      airport: end.ident,
-      distanceNm: Math.min(fromNm, toNm),
+      onTheWay: !near,
+      airport: near ? end.ident : from.ident,
+      distanceNm: near ? Math.min(fromNm, toNm) : position.alongNm,
       direction: compassPoint(initialCourseTrue(end, candidate)),
     });
   }
-  const order = (point: ReportingPoint) => (point.airport === from.ident ? 0 : 1);
-  const sorted = found.sort((a, b) => order(a) - order(b) || a.distanceNm - b.distanceNm);
-  const shown = new Map<string, number>();
+  const group = (point: ReportingPoint) =>
+    point.onTheWay
+      ? Group.onTheWay
+      : point.airport === from.ident
+        ? Group.departure
+        : Group.destination;
+  const sorted = found.sort((a, b) => group(a) - group(b) || a.distanceNm - b.distanceNm);
+  const shown = new Map<number, number>();
   return sorted.filter((point) => {
-    const count = shown.get(point.airport) ?? 0;
-    shown.set(point.airport, count + 1);
+    const count = shown.get(group(point)) ?? 0;
+    shown.set(group(point), count + 1);
     return count < ReportingPointLimit.perAirport;
   });
 }

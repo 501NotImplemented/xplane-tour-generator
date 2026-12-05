@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { TFunction } from 'i18next';
 import { CourseSide, SightKind } from '@xtour/core';
-import { reportingPointPlace, sightKind } from '../sight-view';
+import { formatCoordinates, reportingPointPlace, sightKind } from '../sight-view';
 
 // Echoes the key and its values, so the test reads what would be said.
 const t = ((key: string, values?: Record<string, unknown>) =>
@@ -33,6 +33,7 @@ describe('sights and reporting points in words', () => {
       latitude: 50,
       longitude: 8.6,
       compulsory: true,
+      onTheWay: false,
       airport: 'EDFE',
       distanceNm: 6.2,
       direction: 'n' as const,
@@ -41,5 +42,13 @@ describe('sights and reporting points in words', () => {
       'vrp.where{"distance":6,"direction":"vrp.direction.n","airport":"EDFE"}, vrp.compulsory',
     );
     expect(reportingPointPlace({ ...point, compulsory: false }, t)).not.toContain('compulsory');
+    expect(reportingPointPlace({ ...point, onTheWay: true, distanceNm: 38.4 }, t)).toBe(
+      'vrp.onTheWay{"distance":38,"airport":"EDFE"}, vrp.compulsory',
+    );
+  });
+
+  it('writes coordinates in degrees and decimal minutes', () => {
+    expect(formatCoordinates(49.983333, 8.601389)).toBe('N49°59.0′ E008°36.1′');
+    expect(formatCoordinates(-33.9999, -70.5)).toBe('S34°00.0′ W070°30.0′');
   });
 });

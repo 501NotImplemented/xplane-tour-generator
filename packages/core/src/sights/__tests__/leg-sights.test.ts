@@ -93,19 +93,22 @@ describe('a leg and the points beside it', () => {
     expect(legSights(from, to, town).map((entry) => entry.id)).toEqual(['Q1', 'Q3']);
   });
 
-  it('tells reporting points from the nearer airport, departure first', () => {
+  it('tells reporting points near an airport from it, and those on the way by the distance along', () => {
     const points = legReportingPoints(from, to, [
       { name: 'ECHO', latitude: 0, longitude: 0.9, compulsory: true },
       { name: 'NOVEMBER', latitude: 0.1, longitude: 0, compulsory: false },
       { name: 'MIDWAY', latitude: 0.01, longitude: 0.55, compulsory: false },
       { name: 'FAR', latitude: 1, longitude: 0.5, compulsory: false },
     ]);
-    expect(points.map((point) => [point.name, point.airport, point.direction])).toEqual([
-      ['NOVEMBER', 'AAAA', 'n'],
-      ['ECHO', 'BBBB', 'w'],
-      ['MIDWAY', 'BBBB', 'w'],
+    expect(points.map((point) => [point.name, point.airport, point.onTheWay])).toEqual([
+      ['NOVEMBER', 'AAAA', false],
+      ['MIDWAY', 'AAAA', true],
+      ['ECHO', 'BBBB', false],
     ]);
     expect(points[0]?.distanceNm).toBeCloseTo(6, 0);
+    expect(points[0]?.direction).toBe('n');
+    // On the way: the distance along the course from the departure.
+    expect(points[1]?.distanceNm).toBeCloseTo(33, 0);
   });
 
   it('names compass points', () => {

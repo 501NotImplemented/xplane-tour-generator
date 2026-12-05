@@ -588,11 +588,12 @@
   "vrp": {
     "title": "VFR reporting points",
     "where": "{{distance}} NM {{direction}} of {{airport}}",
+    "onTheWay": "on the way, {{distance}} NM from {{airport}}",
     "compulsory": "compulsory",
     "noKey": "Add an openAIP key in Settings to see the VFR reporting points.",
     "none": "openAIP has no reporting points near this leg.",
     "failed": "openAIP could not be reached or did not accept the key.",
-    "source": "From openAIP (CC BY-NC 4.0), within {{radius}} NM of the airports. Check the official AIP before flying.",
+    "source": "From openAIP (CC BY-NC 4.0): within {{radius}} NM of the airports and {{corridor}} NM of the course. Check the official AIP before flying.",
     "direction": {
       "n": "north",
       "ne": "northeast",

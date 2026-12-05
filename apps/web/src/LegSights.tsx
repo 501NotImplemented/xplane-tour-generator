@@ -15,7 +15,7 @@ import {
   type Sight,
 } from '@xtour/core';
 import { api } from './api-client';
-import { reportingPointPlace, sightKind } from './sight-view';
+import { formatCoordinates, reportingPointPlace, sightKind } from './sight-view';
 
 const OpenAipSite = 'https://www.openaip.net';
 
@@ -85,7 +85,8 @@ export function ReportingPointList({
           <ul className="vrps">
             {found.points.map((point) => (
               <li key={`${point.name}|${point.latitude}|${point.longitude}`}>
-                <strong>{point.name}</strong>
+                <strong>{point.name}</strong>{' '}
+                <span className="figure">{formatCoordinates(point.latitude, point.longitude)}</span>
                 {' — '}
                 <span className="muted">{reportingPointPlace(point, t)}</span>
               </li>
@@ -93,7 +94,10 @@ export function ReportingPointList({
           </ul>
           <p className="muted small">
             <a href={OpenAipSite} target="_blank" rel="noreferrer">
-              {t(CommonKey.vrpSource, { radius: ReportingPointLimit.aroundAirportNm })}
+              {t(CommonKey.vrpSource, {
+                radius: ReportingPointLimit.aroundAirportNm,
+                corridor: ReportingPointLimit.corridorNm,
+              })}
             </a>
           </p>
         </>
