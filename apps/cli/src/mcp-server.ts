@@ -21,6 +21,7 @@ import {
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
+  ApplySeriesRulesInput,
   CreateSeriesInput,
   MoreSeriesInput,
   PreviewSeriesInput,
@@ -435,6 +436,42 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: writing,
     },
     (input) => answerLater(() => api.addToSeries(input)),
+  );
+
+  server.registerTool(
+    ToolName.applySeriesRules,
+    {
+      title: 'Apply rules to a series',
+      description:
+        'Gives every tour of the series the tour rules of one of its tours (tourId), and keeps ' +
+        'them for the tours added later. Leg rules are not copied.',
+      inputSchema: ApplySeriesRulesInput,
+      annotations: writing,
+    },
+    (input) => answerLater(() => api.applySeriesRules(input)),
+  );
+
+  server.registerTool(
+    ToolName.exportSeries,
+    {
+      title: 'Export a series for a catalog',
+      description:
+        'Writes one zip with every tour of the series as tours/<name>.xtour, as a catalog ' +
+        'holds them, and SERIES.md, the pull request description with each tour’s problems. ' +
+        'Tours made by a series are "not reviewed" until updated with reviewed: true.',
+      inputSchema: SeriesIdInput,
+      annotations: { ...writing, idempotentHint: true },
+    },
+    (input) =>
+      answerLater(async () => {
+        const folder = options.exportFolder;
+        if (folder === undefined) throw new Error('No export folder is set.');
+        const { name, bytes } = await api.exportSeriesPackage(input);
+        await mkdir(folder, { recursive: true });
+        const file = path.join(folder, name);
+        await writeFile(file, bytes);
+        return { folder, files: [file] };
+      }),
   );
 
   server.registerTool(

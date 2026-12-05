@@ -161,6 +161,7 @@ export interface SeriesView {
     readonly legs: number;
     readonly completedLegs: number;
     readonly status: TourStatus | null;
+    readonly reviewed: boolean;
   }[];
 }
 
@@ -201,6 +202,8 @@ export interface TourChanges {
   readonly plannedAt?: string;
   /** The tour rules, whole. */
   readonly rules?: TourRules;
+  /** A tour made by a series, looked over by its author. */
+  readonly reviewed?: true;
   /** Rules and waypoints of single legs. */
   readonly legs?: readonly {
     readonly index: number;
@@ -482,6 +485,11 @@ export const api = {
     send('POST', ApiPath.seriesMore.replace(':id', encodeURIComponent(id)), { count }),
   addToSeries: async (id: string, count: number, indexes: readonly number[]): Promise<SeriesView> =>
     send('POST', ApiPath.seriesAdd.replace(':id', encodeURIComponent(id)), { count, indexes }),
+  applySeriesRules: async (id: string, tourId: string): Promise<SeriesView> =>
+    send('POST', ApiPath.seriesRules.replace(':id', encodeURIComponent(id)), { tourId }),
+  /** The whole series for a catalog: its packages and the pull request text. */
+  seriesPackageUrl: (id: string): string =>
+    ApiPath.seriesPackage.replace(':id', encodeURIComponent(id)),
   removeSeries: async (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.seriesOne.replace(':id', encodeURIComponent(id))),
 

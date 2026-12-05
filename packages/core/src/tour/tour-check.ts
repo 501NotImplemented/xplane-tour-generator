@@ -39,6 +39,8 @@ export const CheckCode = {
   noAuthor: 'no-author',
   noBriefing: 'no-briefing',
   missingTranslation: 'missing-translation',
+  /** Made in bulk by a series and not looked over yet. */
+  notReviewed: 'not-reviewed',
 } as const;
 export type CheckCode = (typeof CheckCode)[keyof typeof CheckCode];
 
@@ -225,6 +227,9 @@ function checkTiming(tour: Tour, options: TourCheckOptions): CheckFinding[] {
 
 function checkAuthoring(tour: Tour, options: TourCheckOptions): CheckFinding[] {
   const found: CheckFinding[] = [];
+  if (tour.reviewed === false) {
+    found.push({ code: CheckCode.notReviewed, severity: CheckSeverity.problem });
+  }
   // The package licence (CC BY 4.0) asks to credit the author by name.
   if ((tour.author.name ?? '').trim() === '') {
     found.push({ code: CheckCode.noAuthor, severity: CheckSeverity.problem });

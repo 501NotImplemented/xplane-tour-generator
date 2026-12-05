@@ -10,6 +10,7 @@ import type {
   GeneratorRequest,
   RouteCandidate,
 } from '../generator/generator-types';
+import type { TourRules } from '../tour/tour-types';
 import type { SeriesFormat } from './series.constants';
 
 export interface SeriesTemplate {
@@ -42,6 +43,8 @@ export interface SeriesTemplate {
   readonly seed: number;
   /** Planned departure of every tour's first leg, ISO 8601 UTC. */
   readonly plannedAt: string;
+  /** Rules every tour of the series gets; absent: the class's defaults. */
+  readonly rules?: TourRules;
 }
 
 /** One tour of a series as planned: not saved yet. */

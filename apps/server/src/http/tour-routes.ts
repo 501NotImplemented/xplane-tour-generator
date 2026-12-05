@@ -14,6 +14,7 @@ import {
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
+  ApplySeriesRulesInput,
   CreateSeriesInput,
   MoreSeriesInput,
   PreviewSeriesInput,
@@ -289,6 +290,10 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
     ApiPath.seriesAdd,
     handle(AddToSeriesInput, withId, (input) => api.addToSeries(input)),
   );
+  app.post(
+    ApiPath.seriesRules,
+    handle(ApplySeriesRulesInput, withId, (input) => api.applySeriesRules(input)),
+  );
   app.delete(
     ApiPath.seriesOne,
     handle(
@@ -306,6 +311,21 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       (input) => api.checkTour(input),
     ),
   );
+
+  app.get(ApiPath.seriesPackage, async (request, reply) => {
+    const input = SeriesIdInput.safeParse(request.params);
+    if (!input.success)
+      return reply.code(HttpStatus.badRequest).send({ error: input.error.issues });
+    try {
+      const { name, bytes } = await api.exportSeriesPackage(input.data);
+      return reply
+        .type(PackageMediaType)
+        .header('content-disposition', `attachment; filename*=UTF-8''${encodeURIComponent(name)}`)
+        .send(Buffer.from(bytes));
+    } catch (error) {
+      return sendError(reply, error);
+    }
+  });
 
   app.get(ApiPath.tourPackage, async (request, reply) => {
     const input = TourIdInput.safeParse(request.params);

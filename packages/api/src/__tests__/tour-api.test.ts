@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
+import { strFromU8, unzipSync } from 'fflate';
 import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
@@ -885,6 +886,59 @@ describe('tour series', () => {
     await expect(api.getSeries({ id: view.series.id })).rejects.toMatchObject({
       code: ApiErrorCode.noSuchSeries,
     });
+  });
+
+  it('labels its tours not reviewed until the author marks them', async () => {
+    const { api, library } = await withSeries();
+    const preview = await api.previewSeries(input);
+    const view = await api.createSeries({ template: preview.template, count: 4, indexes: [0, 1] });
+    const id = present(view.tours[0]).tourId;
+    expect(present(await library.get(id)).reviewed).toBe(false);
+    expect(view.tours.every((tour) => !tour.reviewed)).toBe(true);
+    expect((await library.list()).tours.every((tour) => tour.reviewed === false)).toBe(true);
+    expect((await api.checkTour({ id })).findings.map((finding) => finding.code)).toContain(
+      'not-reviewed',
+    );
+    const reviewed = await api.updateTour(UpdateTourInput.parse({ id, reviewed: true }));
+    expect(reviewed.tour.reviewed).toBe(true);
+    expect((await api.getSeries({ id: view.series.id })).tours[0]?.reviewed).toBe(true);
+  });
+
+  it('gives every tour, and the ones made later, the rules of one tour', async () => {
+    const { api, library } = await withSeries();
+    const preview = await api.previewSeries(input);
+    const view = await api.createSeries({ template: preview.template, count: 4, indexes: [0, 1] });
+    const [first, second] = view.tours.map((tour) => tour.tourId);
+    const source = present(await library.get(present(first)));
+    const rules = { ...source.rules, legOrder: 'any-order' as const };
+    await library.update({ ...source, rules });
+    const applied = await api.applySeriesRules({ id: view.series.id, tourId: present(first) });
+    expect(applied.series.template.rules).toEqual(rules);
+    expect(present(await library.get(present(second))).rules).toEqual(rules);
+    const added = await api.addToSeries({ id: view.series.id, count: 1, indexes: [4] });
+    const later = present(await library.get(present(added.tours.at(-1)).tourId));
+    expect(later.rules).toEqual(rules);
+    await expect(
+      api.applySeriesRules({ id: view.series.id, tourId: '00000000-0000-4000-8000-000000000000' }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badSeries });
+  });
+
+  it('exports every tour as a catalog holds it, with the pull request text', async () => {
+    const { api } = await withSeries();
+    const preview = await api.previewSeries(input);
+    const view = await api.createSeries({ template: preview.template, count: 4, indexes: [0, 2] });
+    const { name, bytes } = await api.exportSeriesPackage({ id: view.series.id });
+    expect(name).toBe('field-loops.zip');
+    const files = unzipSync(bytes);
+    expect(Object.keys(files).sort()).toEqual([
+      'SERIES.md',
+      'tours/field-loops-01.xtour',
+      'tours/field-loops-03.xtour',
+    ]);
+    expect(readPackage(present(files['tours/field-loops-03.xtour'])).tour.name).toBe(
+      'Field loops 03',
+    );
+    expect(strFromU8(present(files['SERIES.md']))).toContain('## Series: Field loops (2 tours)');
   });
 
   it('refuses a template without an area, unknown airports and indexes not previewed', async () => {

@@ -7,19 +7,21 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { TFunction } from 'i18next';
 import {
+  catalogPackagePath,
   CheckCode,
   CheckSeverity,
   CommonKey,
+  submissionText,
   testFlightResults,
   type CheckFinding,
   type Tour,
 } from '@xtour/core';
 import { api } from './api-client';
 import { legResultText } from './flight-view';
-import { catalogPackagePath, submissionText } from './publish-view';
 
 const CodeKeys: Readonly<Record<CheckCode, CommonKey>> = {
   [CheckCode.unknownAirport]: CommonKey.checkUnknownAirport,
+  [CheckCode.notReviewed]: CommonKey.checkNotReviewed,
   [CheckCode.legTooLong]: CommonKey.checkLegTooLong,
   [CheckCode.legTooShort]: CommonKey.checkLegTooShort,
   [CheckCode.noAlternates]: CommonKey.checkNoAlternates,

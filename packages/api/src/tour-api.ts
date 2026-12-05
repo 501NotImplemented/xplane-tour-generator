@@ -13,6 +13,7 @@
 import { randomUUID } from 'node:crypto';
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { strToU8, zipSync } from 'fflate';
 import {
   AircraftClasses,
   Application,
@@ -25,6 +26,7 @@ import {
   applyEdits,
   buildRoute,
   canBeAlternate,
+  catalogPackagePath,
   checkTour,
   editableIdents,
   fileSlug,
@@ -69,6 +71,7 @@ import {
   GrandTourError,
   GrandTourFormat,
   planSeries,
+  seriesSubmissionText,
   SeriesError,
   SeriesErrorCode,
   SeriesFormat,
@@ -114,6 +117,7 @@ import {
   type GrandTourRequestInput,
   type ReplanGrandTourInput,
   type AddToSeriesInput,
+  type ApplySeriesRulesInput,
   type CreateSeriesInput,
   type MoreSeriesInput,
   type PreviewSeriesInput,
@@ -511,6 +515,7 @@ export class TourApi {
             },
           }),
       ...(input.rules === undefined ? {} : { rules: input.rules }),
+      ...(input.reviewed === true ? { reviewed: true } : {}),
       ...(input.briefings === undefined ? {} : { briefings: input.briefings }),
       ...(input.coverCredit === undefined || !original.cover
         ? {}
@@ -987,6 +992,54 @@ export class TourApi {
     return this.seriesView(updated);
   }
 
+  /**
+   * Gives every tour of the series the rules of one of them, and keeps
+   * them in the template for the tours made later.
+   */
+  async applySeriesRules(input: ApplySeriesRulesInput): Promise<SeriesView> {
+    const series = await this.series(input.id);
+    if (!series.tours.some((ref) => ref.tourId === input.tourId)) {
+      throw new ApiError(ApiErrorCode.badSeries, `Tour ${input.tourId} is not in the series.`);
+    }
+    const { rules } = await this.tour(input.tourId);
+    const at = this.now().toISOString();
+    for (const ref of series.tours) {
+      if (ref.tourId === input.tourId) continue;
+      const tour = await this.library().get(ref.tourId);
+      if (tour === undefined) continue;
+      await this.library().update({ ...tour, rules, updatedAt: at });
+    }
+    const updated: Series = { ...series, template: { ...series.template, rules }, updatedAt: at };
+    await this.seriesLibrary().save(updated);
+    return this.seriesView(updated);
+  }
+
+  /**
+   * Every tour of the series as a catalog would hold it, in one zip:
+   * `tours/<name>.xtour` for each, and `SERIES.md`, the pull request
+   * description with each tour's problems.
+   */
+  async exportSeriesPackage(input: SeriesIdInput): Promise<{ name: string; bytes: Uint8Array }> {
+    const series = await this.series(input.id);
+    const files: Record<string, Uint8Array> = {};
+    const checked: { tour: Tour; findings: readonly CheckFinding[] }[] = [];
+    for (const ref of series.tours) {
+      const tour = await this.library().get(ref.tourId);
+      if (tour === undefined) continue;
+      files[catalogPackagePath(tour)] = (await this.exportPackage({ id: tour.id })).bytes;
+      checked.push({ tour, findings: (await this.checkTour({ id: tour.id })).findings });
+    }
+    if (checked.length === 0) {
+      throw new ApiError(ApiErrorCode.badSeries, 'The series has no tours left to export.');
+    }
+    files[SeriesPackageFile.description] = strToU8(seriesSubmissionText(series.name, checked));
+    return {
+      name: `${fileSlug(series.name) || SeriesPackageFile.fallbackName}${SeriesPackageFile.extension}`,
+      // The packages are zips already: stored, not compressed again.
+      bytes: zipSync(files, { level: 0, mtime: new Date(series.updatedAt) }),
+    };
+  }
+
   /** Moves the series to the trash; its tours stay in the library. */
   async removeSeries(input: SeriesIdInput): Promise<RemoveTourResult> {
     const moved = await this.seriesLibrary().remove(input.id, this.now());
@@ -1072,7 +1125,12 @@ export class TourApi {
         provenance: this.tourProvenance(),
         tags: [tag],
       });
-      await this.library().create(tour);
+      // Made in bulk: labelled until the author has looked it over.
+      await this.library().create({
+        ...tour,
+        ...(template.rules === undefined ? {} : { rules: template.rules }),
+        reviewed: false,
+      });
       saved.push({ index, tourId: tour.id });
     }
     return saved;
@@ -1091,6 +1149,7 @@ export class TourApi {
         legs: tour?.legs.length ?? 0,
         completedLegs: tour?.progress.completedLegs.length ?? 0,
         status: tour?.progress.status ?? null,
+        reviewed: tour?.reviewed !== false,
       });
     }
     return { series, tours };
@@ -1515,6 +1574,13 @@ export function compareVersions(a: string, b: string): number {
 /** "UA: 138 airports" when the grand tour has no name of its own. */
 const GrandTourWord = 'airports';
 
+/** The zip of a whole series for a catalog. */
+const SeriesPackageFile = {
+  description: 'SERIES.md',
+  extension: '.zip',
+  fallbackName: 'series',
+} as const;
+
 /** Digits of a series tour's number in its name: "Grass loops 07". */
 const SeriesNumberDigits = 2;
 
@@ -1532,6 +1598,8 @@ export interface SeriesTourView extends SeriesTourRef {
   readonly legs: number;
   readonly completedLegs: number;
   readonly status: TourStatus | null;
+  /** False: made by the series and not looked over yet. */
+  readonly reviewed: boolean;
 }
 
 export interface SeriesView {

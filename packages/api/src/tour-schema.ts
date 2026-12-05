@@ -236,6 +236,7 @@ export const TourSchema = z
       })
       .nullable()
       .optional(),
+    reviewed: z.boolean().optional(),
   })
   .superRefine((tour, context) => {
     // Route continuity: leg n runs from stop n to stop n + 1.

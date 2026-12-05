@@ -1697,3 +1697,20 @@ dialog.fly-leg label:not(.choice) {
 .series-more-count {
   width: 4.5rem;
 }
+
+/* A tour made by a series that its author has not looked over yet. */
+.chip.not-reviewed {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0 0.4rem;
+  border: 1px solid #b7791f;
+  border-radius: 999px;
+  color: #b7791f;
+  font-size: 0.8em;
+}
+
+.not-reviewed-banner {
+  padding: 0.4rem 0.6rem;
+  border-left: 3px solid #b7791f;
+  background: rgb(183 121 31 / 10%);
+}

@@ -180,4 +180,12 @@ describe('the check before publishing', () => {
       CheckCode.noBriefing,
     ]);
   });
+
+  it('wants a tour made by a series reviewed before it is shared', () => {
+    const codes = (changes: Partial<Tour>) =>
+      checkTour(tour(changes), options).map((finding) => finding.code);
+    expect(codes({ reviewed: false })).toContain(CheckCode.notReviewed);
+    expect(codes({ reviewed: true })).not.toContain(CheckCode.notReviewed);
+    expect(codes({})).not.toContain(CheckCode.notReviewed);
+  });
 });

@@ -71,6 +71,8 @@ export const ApiPath = {
   seriesOne: '/api/series/:id',
   seriesMore: '/api/series/:id/more',
   seriesAdd: '/api/series/:id/tours',
+  seriesRules: '/api/series/:id/rules',
+  seriesPackage: '/api/series/:id/package',
   tourPackage: '/api/tours/:id/package',
   tourCheck: '/api/tours/:id/check',
   tourLegSelfReport: '/api/tours/:id/legs/:leg/self-report',

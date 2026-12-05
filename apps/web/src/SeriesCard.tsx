@@ -125,6 +125,7 @@ export function SeriesCard({
   const [preview, setPreview] = useState<SeriesPreview>();
   const [more, setMore] = useState<SeriesPreview>();
   const [moreCount, setMoreCount] = useState<number>(SeriesLimit.defaultTours);
+  const [rulesFrom, setRulesFrom] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
 
@@ -193,6 +194,11 @@ export function SeriesCard({
               <li key={tour.tourId} value={tour.index + 1}>
                 <span>
                   {tour.route.join(' → ')}{' '}
+                  {!tour.reviewed && tour.status !== null && (
+                    <span className="chip not-reviewed" title={t(CommonKey.toursNotReviewedHint)}>
+                      {t(CommonKey.toursNotReviewed)}
+                    </span>
+                  )}{' '}
                   <span className="muted small">
                     {tour.status === null
                       ? t(CommonKey.seriesTourMissing)
@@ -267,6 +273,52 @@ export function SeriesCard({
             >
               {t(CommonKey.seriesDelete)}
             </button>
+          </p>
+          <p className="series-rules">
+            <label title={t(CommonKey.seriesRulesHint)}>
+              {t(CommonKey.seriesRulesFrom)}{' '}
+              <select value={rulesFrom} onChange={(event) => setRulesFrom(event.target.value)}>
+                <option value="">—</option>
+                {opened.tours
+                  .filter((tour) => tour.status !== null)
+                  .map((tour) => (
+                    <option key={tour.tourId} value={tour.tourId}>
+                      {t(CommonKey.seriesTour, { number: tour.index + 1 })}
+                    </option>
+                  ))}
+              </select>
+            </label>{' '}
+            <button
+              type="button"
+              disabled={busy || rulesFrom === ''}
+              onClick={() =>
+                void run(async () => {
+                  const ok = await confirm({
+                    message: t(CommonKey.seriesRulesConfirm),
+                    action: t(CommonKey.seriesRulesApply),
+                  });
+                  if (!ok) return;
+                  open(await api.applySeriesRules(opened.series.id, rulesFrom));
+                  setRulesFrom('');
+                  onToursChanged();
+                })
+              }
+            >
+              {t(CommonKey.seriesRulesApply)}
+            </button>
+            {opened.series.template.rules !== undefined && (
+              <span className="muted small"> {t(CommonKey.seriesRulesShared)}</span>
+            )}
+          </p>
+          <p>
+            <a
+              className="button"
+              href={api.seriesPackageUrl(opened.series.id)}
+              download
+              title={t(CommonKey.seriesExportHint)}
+            >
+              {t(CommonKey.seriesExport)}
+            </a>
           </p>
           {more !== undefined && (
             <SeriesEntries

@@ -360,6 +360,10 @@ export const UpdateTourInput = z.object({
   rules: TourRulesSchema.optional().describe(
     'The tour rules, whole: what a flight must do to count',
   ),
+  reviewed: z
+    .literal(true)
+    .optional()
+    .describe('Marks a tour made by a series as looked over by its author'),
   legs: z
     .array(
       z.object({
@@ -574,6 +578,11 @@ export type SeriesIdInput = z.output<typeof SeriesIdInput>;
 
 export const MoreSeriesInput = SeriesIdInput.extend({ count: SeriesCount });
 export type MoreSeriesInput = z.output<typeof MoreSeriesInput>;
+
+export const ApplySeriesRulesInput = SeriesIdInput.extend({
+  tourId: TourId.describe('The tour of the series whose rules every tour gets'),
+});
+export type ApplySeriesRulesInput = z.output<typeof ApplySeriesRulesInput>;
 
 export const AddToSeriesInput = SeriesIdInput.extend({
   count: SeriesCount,

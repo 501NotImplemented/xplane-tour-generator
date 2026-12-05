@@ -37,6 +37,8 @@ export const ToolName = {
   getSeries: 'get_series',
   moreSeries: 'more_series',
   addToSeries: 'add_to_series',
+  applySeriesRules: 'apply_series_rules',
+  exportSeries: 'export_series',
 } as const;
 
 /** Folder of `.xtour` packages export_tour writes, in the data folder. */

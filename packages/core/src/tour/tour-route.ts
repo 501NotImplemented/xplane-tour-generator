@@ -385,6 +385,7 @@ export function summarizeTour(tour: Tour): TourSummary {
     ...(tour.picture === undefined ? {} : { picture: tour.picture }),
     ...(tour.cover === undefined || tour.cover === null ? {} : { cover: tour.cover }),
     ...briefingTitles(tour),
+    ...(tour.reviewed === false ? { reviewed: false as const } : {}),
   };
 }
 

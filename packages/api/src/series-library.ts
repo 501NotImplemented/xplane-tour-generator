@@ -18,6 +18,8 @@ import {
   type Series,
 } from '@xtour/core';
 
+import { TourRulesSchema } from './rule-schema';
+
 const JsonIndent = 2;
 const NotFoundCode = 'ENOENT';
 const Uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -54,6 +56,7 @@ export const SeriesSchema = z.object({
     legMaxNm: z.number().positive().exactOptional(),
     seed: z.number().int().nonnegative(),
     plannedAt: z.iso.datetime({ offset: true }),
+    rules: TourRulesSchema.exactOptional(),
   }),
   tours: z.array(z.object({ index: z.number().int().nonnegative(), tourId: z.uuid() })),
   planned: z.number().int().nonnegative().max(SeriesLimit.maxIndex),

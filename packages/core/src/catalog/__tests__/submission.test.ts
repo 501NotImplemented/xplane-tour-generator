@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { CheckCode, CheckSeverity, type Tour } from '@xtour/core';
-import { catalogPackagePath, submissionText } from '../publish-view';
+import { CheckCode, CheckSeverity } from '../../tour/tour-check';
+import type { Tour } from '../../tour/tour-types';
+import { catalogPackagePath, seriesSubmissionText, submissionText } from '../submission';
 
 const tour = {
   id: 'tour-id',
@@ -44,5 +45,22 @@ describe('the pull request description', () => {
     expect(text).toContain('- `no-alternates` (leg 2)');
     expect(text).toContain('- Leg 1 EDFE–EDOV: completed');
     expect(text).toContain('- [ ] I made this tour, or have the right to share it.');
+  });
+});
+
+describe('the pull request description of a series', () => {
+  it('lists every tour with its package and problems', () => {
+    const second = { ...tour, id: 'second', name: 'Hessen loop 02' } as Tour;
+    const text = seriesSubmissionText('Hessen loops', [
+      { tour, findings: [] },
+      {
+        tour: second,
+        findings: [{ code: CheckCode.notReviewed, severity: CheckSeverity.problem }],
+      },
+    ]);
+    expect(text).toContain('## Series: Hessen loops (2 tours)');
+    expect(text).toContain('| `tours/tour-tour-id.xtour` | none |');
+    expect(text).toContain('`tours/hessen-loop-02.xtour` | `not-reviewed` |');
+    expect(text).toContain('- [ ] I made these tours');
   });
 });

@@ -228,6 +228,11 @@ export interface Tour {
   readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
   /** The author's test flights; never in a package. */
   readonly testFly?: TestFlight | null | undefined;
+  /**
+   * False: made in bulk (a tour series) and not looked over by its author
+   * yet (plan, section 13). Absent or true: reviewed.
+   */
+  readonly reviewed?: boolean | undefined;
 }
 
 /** The short form the library lists. */
@@ -250,4 +255,6 @@ export interface TourSummary {
   readonly cover?: TourCover | undefined;
   /** The tour's name by language code, where the author gave one. */
   readonly titles?: Readonly<Record<string, string>> | undefined;
+  /** Present (false) only for a generated tour not reviewed yet. */
+  readonly reviewed?: false | undefined;
 }

@@ -494,6 +494,11 @@ function TourRow({
         {summary.favorite && '★ '}
         {summary.name}
       </button>
+      {summary.reviewed === false && (
+        <span className="chip not-reviewed" title={t(CommonKey.toursNotReviewedHint)}>
+          {t(CommonKey.toursNotReviewed)}
+        </span>
+      )}
       {/* Route and figures on their own lines: no separator starts a wrapped line. */}
       <span className="tour-row-route">
         <code className="tour-route-idents">{summary.route.join(' ')}</code>
@@ -617,6 +622,20 @@ function TourEditor({
             }}
           />
         )
+      )}
+      {tour.reviewed === false && (
+        <p className="not-reviewed-banner">
+          {t(CommonKey.toursNotReviewedHint)}{' '}
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() =>
+              void run(async () => onChanged(await api.updateTour(tour.id, { reviewed: true })))
+            }
+          >
+            {t(CommonKey.toursMarkReviewed)}
+          </button>
+        </p>
       )}
       {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
       {briefing !== undefined && <Markdown text={briefing} />}

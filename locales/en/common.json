@@ -289,7 +289,10 @@
     "author": "Author",
     "reverse": "Fly it in reverse",
     "reverseHint": "A new tour through the same airports the other way round: recalculated, with its own progress. Leg rules come along except the departure window and route; leg briefings do not.",
-    "reverseName": "{{name}} (reverse)"
+    "reverseName": "{{name}} (reverse)",
+    "notReviewed": "not reviewed",
+    "notReviewedHint": "Made by a tour series and not looked over by you yet: check the route, rules and briefing before you share it.",
+    "markReviewed": "Mark as reviewed"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",
@@ -668,7 +671,8 @@
     "planned-outside-validity": "the planned departure is outside the tour dates.",
     "no-author": "no author is named, and the CC BY 4.0 licence asks for one. Fill in \"Author\" below.",
     "no-briefing": "neither a briefing nor a description: the pilot has nothing to read about the tour.",
-    "missing-translation": "no briefing in {{language}}."
+    "missing-translation": "no briefing in {{language}}.",
+    "not-reviewed": "Made by a tour series and not reviewed yet: look it over and mark it as reviewed."
   },
   "testFly": {
     "start": "Test-fly",
@@ -855,6 +859,13 @@
     "tourMissing": "tour deleted",
     "tourLegs": "{{done}} of {{count}} legs flown",
     "showTour": "On the map",
-    "openTour": "Open"
+    "openTour": "Open",
+    "rulesFrom": "Take the rules of",
+    "rulesHint": "The tour rules (leg order, diversions, VFR or IFR, validity, allowed aircraft) are copied to every tour of the series and to the tours added later. Rules of single legs are not copied.",
+    "rulesApply": "Apply to the whole series",
+    "rulesConfirm": "The rules of the chosen tour will replace the rules of every other tour of the series, and new tours will get them too. Go on?",
+    "rulesShared": "The series has shared rules.",
+    "export": "Download the series for a catalog",
+    "exportHint": "A zip with the tours/*.xtour packages as a catalog holds them, and SERIES.md: the pull request description with each tour’s problems."
   }
 }

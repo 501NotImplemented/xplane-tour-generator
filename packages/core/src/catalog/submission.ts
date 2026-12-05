@@ -4,14 +4,11 @@
  * maintainers, so it is in English whatever the UI language; it tells
  * only what the tour itself says.
  */
-import {
-  CatalogPaths,
-  CheckSeverity,
-  fileSlug,
-  testFlightResults,
-  type CheckFinding,
-  type Tour,
-} from '@xtour/core';
+import { testFlightResults } from '../flight/test-fly';
+import { fileSlug } from '../tour/file-slug';
+import { CheckSeverity, type CheckFinding } from '../tour/tour-check';
+import type { Tour } from '../tour/tour-types';
+import { CatalogPaths } from './catalog-types';
 
 const IdPrefixLength = 8;
 
@@ -82,6 +79,48 @@ export function submissionText(tour: Tour, findings: readonly CheckFinding[]): s
     '- [ ] Its images and texts respect their sources’ licences.',
     '- [ ] It holds no content of IVAO, VATSIM or other organizations without their permission.',
     '',
+  ];
+  return lines.join('\n');
+}
+
+const Confirmations = [
+  '### Confirmations',
+  '',
+  '- [ ] I made these tours, or have the right to share them.',
+  '- [ ] Their images and texts respect their sources’ licences.',
+  '- [ ] They hold no content of IVAO, VATSIM or other organizations without their permission.',
+  '',
+];
+
+/**
+ * One pull request description for every tour of a series (plan,
+ * section 13): a line per tour with its package, and the problems of
+ * each tour's check.
+ */
+export function seriesSubmissionText(
+  name: string,
+  tours: readonly { readonly tour: Tour; readonly findings: readonly CheckFinding[] }[],
+): string {
+  const lines = [
+    `## Series: ${name} (${tours.length} tours)`,
+    '',
+    '| Tour | Route | Legs | NM | Package | Problems |',
+    '| --- | --- | --- | --- | --- | --- |',
+    ...tours.map(({ tour, findings }) => {
+      const problems = findings
+        .filter((finding) => finding.severity === CheckSeverity.problem)
+        .map((finding) => `\`${finding.code}\``);
+      return (
+        `| ${tour.name} | ${tour.stops.map((stop) => stop.ident).join(' ')} | ` +
+        `${tour.legs.length} | ${Math.round(tour.totals.totalNm)} | ` +
+        `\`${catalogPackagePath(tour)}\` | ${problems.join(', ') || 'none'} |`
+      );
+    }),
+    '',
+    `Aircraft classes: ${[...new Set(tours.map(({ tour }) => tour.aircraft.classId))].join(', ')}. ` +
+      'Licence CC BY 4.0 (each package’s LICENSE file).',
+    '',
+    ...Confirmations,
   ];
   return lines.join('\n');
 }
