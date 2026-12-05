@@ -494,8 +494,9 @@ function LegCard({
       </p>
       <p className="difficulty">
         <span className="dots" aria-hidden="true">
-          {'●'.repeat(difficulty)}
-          {'○'.repeat(MaxDifficulty - difficulty)}
+          {Array.from({ length: MaxDifficulty }, (_, at) => (
+            <span key={at} className={at < difficulty ? 'dot filled' : 'dot'} />
+          ))}
         </span>{' '}
         <strong>{t(BookletKey.legDifficulty, { value: difficulty })}</strong>
         <Mark kind="C" />

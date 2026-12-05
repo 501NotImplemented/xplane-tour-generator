@@ -322,8 +322,23 @@ body:has(.booklet) {
 }
 
 .booklet .difficulty .dots {
-  color: var(--booklet-route);
-  letter-spacing: 1px;
+  display: inline-flex;
+  gap: 2px;
+  vertical-align: -1px;
+}
+
+/* Drawn, not typed: the two circle characters differ in size between fonts. */
+.booklet .difficulty .dot {
+  width: 8pt;
+  height: 8pt;
+  box-sizing: border-box;
+  border: 1.2pt solid var(--booklet-route);
+  border-radius: 50%;
+}
+
+.booklet .difficulty .dot.filled {
+  background: var(--booklet-route);
+  print-color-adjust: exact;
 }
 
 .booklet .airport-block {

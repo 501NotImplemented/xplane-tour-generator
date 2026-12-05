@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { TestPresetId, TestPresets } from '@xtour/core';
 import type { SaveTourInput } from '../api-inputs';
-import { TestTourTag, addTestTours } from '../test-tours';
+import { TestTourTag, addTestTours, localizeTestTours } from '../test-tours';
 import type { TourApi } from '../tour-api';
 
 const folders: string[] = [];
@@ -78,5 +78,68 @@ describe('addTestTours', () => {
     const file = markerFile();
     writeFileSync(file, 'not json');
     expect(await addTestTours(fakeApi().api, text, file)).toHaveLength(TestPresets.length);
+  });
+
+  it('puts the name and text of every language into the briefings', async () => {
+    const updates: unknown[] = [];
+    const { api, saved } = fakeApi();
+    Object.assign(api, {
+      saveTour: async (input: SaveTourInput) => {
+        saved.push(input);
+        return { tour: { id: `tour-${saved.length}` } };
+      },
+      updateTour: async (input: unknown) => {
+        updates.push(input);
+        return { tour: {} };
+      },
+    });
+    const texts = (id: string) => ({
+      en: { name: `Name ${id}`, description: `About ${id}` },
+      uk: { name: `Назва ${id}`, description: `Про ${id}` },
+    });
+    await addTestTours(api, text, markerFile(), texts);
+    expect(saved[0]?.description).toBe('');
+    expect(updates[0]).toEqual({
+      id: 'tour-1',
+      briefings: {
+        en: { title: `Name ${TestPresets[0]?.id}`, text: `About ${TestPresets[0]?.id}` },
+        uk: { title: `Назва ${TestPresets[0]?.id}`, text: `Про ${TestPresets[0]?.id}` },
+      },
+    });
+  });
+});
+
+describe('localizeTestTours', () => {
+  it('moves the text of an older test tour into briefings', async () => {
+    const germany = TestPresetId.germany;
+    const tours: Record<string, { description: string; briefings?: unknown }> = {
+      old: { description: `Про ${germany}` },
+      done: { description: '', briefings: {} },
+      own: { description: 'My own words' },
+    };
+    const updates: unknown[] = [];
+    const api = {
+      listTours: async () => ({ tours: Object.keys(tours).map((id) => ({ id })) }),
+      getTour: async ({ id }: { id: string }) => ({ tour: { id, ...tours[id] } }),
+      updateTour: async (input: unknown) => {
+        updates.push(input);
+        return { tour: {} };
+      },
+    } as unknown as TourApi;
+    const texts = (id: string) => ({
+      en: { name: `Name ${id}`, description: `About ${id}` },
+      uk: { name: `Назва ${id}`, description: `Про ${id}` },
+    });
+    expect(await localizeTestTours(api, texts)).toEqual(['old']);
+    expect(updates).toEqual([
+      {
+        id: 'old',
+        description: '',
+        briefings: {
+          en: { title: `Name ${germany}`, text: `About ${germany}` },
+          uk: { title: `Назва ${germany}`, text: `Про ${germany}` },
+        },
+      },
+    ]);
   });
 });

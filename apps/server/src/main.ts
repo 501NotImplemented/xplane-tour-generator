@@ -32,6 +32,7 @@ import {
   TourApi,
   TourLibrary,
   addTestTours,
+  localizeTestTours,
   airportAboutLookup,
   findWikimediaPicture,
   httpFetchJson,
@@ -258,12 +259,21 @@ async function main(): Promise<void> {
   const addTheTestTours = (): void => {
     testTours = testTours.then(async () => {
       try {
+        const texts = (id: TestPresetId) =>
+          Object.fromEntries(
+            locales
+              .summaries()
+              .map((entry) => [entry.locale, testTourText(locales, entry.locale, id)]),
+          );
+        const localized = await localizeTestTours(testTourApi, texts);
+        if (localized.length > 0) logger.info({ localized }, 'test tours given briefings');
         const added = await addTestTours(
           testTourApi,
           (id) => testTourText(locales, settings.ui.language, id),
           path.join(directories.data, FileName.testTours),
+          texts,
         );
-        if (added.length === 0) return;
+        if (added.length === 0 && localized.length === 0) return;
         logger.info({ added }, 'test tours added');
         events.broadcast(ServerEvent.toursChanged, { added });
       } catch (error) {
