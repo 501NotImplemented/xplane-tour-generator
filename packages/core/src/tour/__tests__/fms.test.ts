@@ -7,6 +7,29 @@ const stop = (ident: string, latitude: number, longitude: number, elevation: num
 const leg = { waypoints: [] } as unknown as TourLeg;
 
 describe('FMS plans', () => {
+  it('writes a touch and go as an airport, a waypoint as a point', () => {
+    const text = legFms(
+      stop('EDFE', 49.96125, 8.643611, 364),
+      stop('EDFM', 49.4725, 8.514167, null),
+      {
+        waypoints: [
+          {
+            ident: 'EDFZ',
+            name: 'Mainz',
+            latitude: 49.969,
+            longitude: 8.147,
+            radiusNm: null,
+            touchAndGo: true,
+          },
+          { ident: null, name: null, latitude: 49.7, longitude: 8.4, radiusNm: 2 },
+        ],
+      } as unknown as TourLeg,
+      new Date('2026-12-04T00:00:00Z'),
+    );
+    expect(text).toContain('1 EDFZ DRCT 0.000000 49.969000 8.147000');
+    expect(text).toContain('28 WP2 DRCT 0.000000 49.700000 8.400000');
+  });
+
   it('names the AIRAC cycle in effect', () => {
     expect(airacCycle(new Date('2025-01-23T00:00:00Z'))).toBe('2501');
     expect(airacCycle(new Date('2025-01-22T23:59:00Z'))).toBe('2413');

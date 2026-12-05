@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { FlightRules } from '../tour.constants';
 import {
   LnmplnError,
+  LnmplnWaypointType,
   legCruiseFeet,
   legLnmpln,
   parseLnmpln,
@@ -65,6 +66,26 @@ describe('Little Navmap plans', () => {
     expect(xml).toContain('<Pos Lon="8.643611" Lat="49.961250" Alt="384.00"/>');
     // Alternates come before the waypoints, as the schema orders them.
     expect(xml.indexOf('<Alternates>')).toBeLessThan(xml.indexOf('<Waypoints>'));
+  });
+
+  it('writes a touch and go as an airport', () => {
+    const touch = {
+      ...leg,
+      waypoints: [
+        {
+          ident: 'EDFZ',
+          name: 'Mainz',
+          latitude: 49.969,
+          longitude: 8.147,
+          radiusNm: null,
+          touchAndGo: true,
+        },
+      ],
+    } as unknown as TourLeg;
+    const plan = parseLnmpln(legLnmpln(from, to, touch, options));
+    expect(plan.waypoints).toEqual([
+      expect.objectContaining({ ident: 'EDFZ', type: LnmplnWaypointType.airport }),
+    ]);
   });
 
   it('reads back what it wrote', () => {

@@ -339,7 +339,8 @@
     "detailNoLanding": "no landing",
     "detailExpectedLeg": "leg {{leg}} is next",
     "detailTeleports_one": "{{count}} position jump",
-    "detailTeleports_other": "{{count}} position jumps"
+    "detailTeleports_other": "{{count}} position jumps",
+    "ruleTouchAndGo": "Touch and go"
   },
   "shell": {
     "sections": "Sections",
@@ -540,15 +541,17 @@
     "formTimeLimit": "Time limit, min",
     "formTouchdown": "Touchdown at most, fpm",
     "formRoute": "Planned route",
-    "formWaypoints": "Waypoints",
-    "formWaypointsHint": "One per line: an airport and a radius in NM (\"EDFE 2\") or latitude, longitude and radius (\"50.12 8.46 1\"). Without a radius: 2 NM.",
+    "formWaypoints": "Waypoints and touch and go",
+    "formWaypointsHint": "One per line: an airport and a radius in NM (\"EDFE 2\") or latitude, longitude and radius (\"50.12 8.46 1\"). Without a radius: 2 NM. \"T&G EDLB\": a touch and go at the airport, then on to the destination.",
     "formSave": "Save rules",
     "formSaved": "Rules saved.",
     "formBadNumber": "{{field}}: enter a number in range.",
     "formBadOrder": "{{field}}: the first value is greater than the second.",
     "formBothNeeded": "{{field}}: fill in both values or neither.",
     "formBadWaypoint": "Waypoint \"{{line}}\": write an airport code or latitude and longitude, then the radius.",
-    "formUnknownWaypoint": "Waypoint \"{{line}}\": no such airport; give its latitude and longitude instead."
+    "formUnknownWaypoint": "Waypoint \"{{line}}\": no such airport; give its latitude and longitude instead.",
+    "touchAndGo": "Touch and go (touch down and take off again without stopping): {{list}}.",
+    "formTouchAndGoAirport": "Line \"{{line}}\": a touch and go needs an airport from the database; write \"T&G\" and the airport code, without a radius."
   },
   "briefing": {
     "title": "Briefing",

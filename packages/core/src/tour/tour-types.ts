@@ -42,14 +42,19 @@ export interface TourStop {
   readonly classification: string | null;
 }
 
-/** A point to pass on a leg (reserved: overfly waypoints and POIs come later). */
+/** A point to pass on a leg, or an airport to touch and go at. */
 export interface TourWaypoint {
   readonly ident: string | null;
   readonly name: string | null;
   readonly latitude: number;
   readonly longitude: number;
-  /** Pass within this radius, nautical miles. */
+  /** Pass within this radius, nautical miles (not used for a touch and go). */
   readonly radiusNm: number | null;
+  /**
+   * An airport to touch down at and take off again from without stopping;
+   * the leg goes on to its destination. Absent: a point to pass.
+   */
+  readonly touchAndGo?: boolean;
 }
 
 /** Rules of one leg; they override the tour's (reserved beyond the MVP). */

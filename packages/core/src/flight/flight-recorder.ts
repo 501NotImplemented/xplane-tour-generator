@@ -243,6 +243,8 @@ export class FlightRecorder {
             kind: FlightEventKind.touchdown,
             at: sinceStart(flight, atMs),
             ...(sink === undefined ? {} : { sinkRateFpm: sink }),
+            latitude: round(sample.latitude, TrackPrecision.coordinate),
+            longitude: round(sample.longitude, TrackPrecision.coordinate),
           });
           this.since = {};
           this.stateValue = RecorderState.landingRoll;

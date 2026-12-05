@@ -76,6 +76,15 @@ describe('FlightRecorder', () => {
     const flights = feed(target, stream(goAround).samples);
     expect(flights).toHaveLength(1);
     expect(flights[0]).toMatchObject({ takeoffs: 2, touchdowns: 2 });
+    // Each touchdown keeps its place, for the touch-and-go rule.
+    const touchdowns = (flights[0]?.events ?? []).filter(
+      (event) => event.kind === FlightEventKind.touchdown,
+    );
+    expect(touchdowns).toHaveLength(2);
+    for (const event of touchdowns) {
+      expect(event.latitude).toEqual(expect.any(Number));
+      expect(event.longitude).toEqual(expect.any(Number));
+    }
   });
 
   it('drops a taxi that never takes off', () => {

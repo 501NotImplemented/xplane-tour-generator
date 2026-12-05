@@ -321,6 +321,59 @@ describe('tour API', () => {
     await expect(
       api.updateTour({ id: tour.id, legs: [{ index: 40, rules: null, waypoints: [] }] }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badEdit });
+
+    // A touch and go takes its place and name from the database.
+    const base = briefed.stops[0];
+    const { tour: touched } = await api.updateTour({
+      id: tour.id,
+      legs: [
+        {
+          index: 1,
+          waypoints: [
+            {
+              ident: base?.ident.toLowerCase() ?? '',
+              name: 'whatever',
+              latitude: 0,
+              longitude: 0,
+              radiusNm: 5,
+              touchAndGo: true,
+            },
+            { ident: 'G33', name: null, latitude: 1, longitude: 1, radiusNm: 2 },
+          ],
+        },
+      ],
+    });
+    expect(touched.legs[1]?.waypoints).toEqual([
+      {
+        ident: base?.ident,
+        name: base?.name,
+        latitude: base?.latitude,
+        longitude: base?.longitude,
+        radiusNm: null,
+        touchAndGo: true,
+      },
+      { ident: 'G33', name: null, latitude: 1, longitude: 1, radiusNm: 2 },
+    ]);
+    await expect(
+      api.updateTour({
+        id: tour.id,
+        legs: [
+          {
+            index: 1,
+            waypoints: [
+              {
+                ident: 'ZZZZ',
+                name: null,
+                latitude: 1,
+                longitude: 1,
+                radiusNm: null,
+                touchAndGo: true,
+              },
+            ],
+          },
+        ],
+      }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
   });
 
   it('checks a tour before publishing and names its author', async () => {

@@ -176,6 +176,9 @@ const timeOf = (value: string | undefined): string => {
 };
 
 const waypointLine = (waypoint: TourWaypoint): string => {
+  if (waypoint.touchAndGo === true && waypoint.ident !== null) {
+    return `${TouchAndGoMark} ${waypoint.ident}`;
+  }
   const where = waypoint.ident ?? `${waypoint.latitude} ${waypoint.longitude}`;
   return waypoint.radiusNm === null ? where : `${where} ${waypoint.radiusNm}`;
 };
@@ -197,9 +200,14 @@ export function legRulesForm(leg: Pick<TourLeg, 'rules' | 'waypoints'>): LegRule
   };
 }
 
-/** A waypoint line: an ident to look up, or a point. */
+/** A waypoint line: an ident to look up, or a point, or a touch and go. */
 export type WaypointLine =
-  | { readonly ident: string; readonly radiusNm: number | null; readonly line: string }
+  | {
+      readonly ident: string;
+      readonly radiusNm: number | null;
+      readonly line: string;
+      readonly touchAndGo?: boolean;
+    }
   | {
       readonly latitude: number;
       readonly longitude: number;
@@ -208,6 +216,11 @@ export type WaypointLine =
     };
 
 const IdentPattern = /^[A-Za-z0-9_-]+$/;
+/** What starts a touch-and-go line ("T&G EDLB"); "TG" is taken too. */
+export const TouchAndGoMark = 'T&G';
+const TouchAndGoMarks: ReadonlySet<string> = new Set([TouchAndGoMark, 'TG']);
+/** The mark and the airport. */
+const TouchAndGoParts = 2;
 /** Latitude, longitude, radius. */
 const PointParts = 3;
 
@@ -219,6 +232,14 @@ export function waypointLines(text: string): FormResult<WaypointLine[]> {
     const parts = line.split(/[\s,;]+/);
     const numbers = parts.map(Number);
     const bad = fail<WaypointLine[]>({ key: CommonKey.rulesFormBadWaypoint, line });
+    if (TouchAndGoMarks.has((parts[0] ?? '').toUpperCase())) {
+      const ident = parts[1] ?? '';
+      if (parts.length !== TouchAndGoParts || !IdentPattern.test(ident)) {
+        return fail({ key: CommonKey.rulesFormTouchAndGoAirport, line });
+      }
+      lines.push({ ident: ident.toUpperCase(), radiusNm: null, line, touchAndGo: true });
+      continue;
+    }
     const radius = (value: number | undefined): number | null | undefined =>
       value === undefined
         ? null

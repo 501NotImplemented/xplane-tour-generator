@@ -359,7 +359,10 @@ export const UpdateTourInput = z.object({
           .array(WaypointSchema)
           .max(TourLimit.maxStops)
           .optional()
-          .describe('Points the track must pass within their radius'),
+          .describe(
+            'Points the track must pass within their radius, and airports with touchAndGo ' +
+              'to touch down at and take off from again, in the order flown',
+          ),
         booklet: LegBriefingSchema.nullable()
           .optional()
           .describe('The leg briefing, Markdown by language code, whole'),

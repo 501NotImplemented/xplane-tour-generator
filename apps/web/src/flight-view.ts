@@ -136,6 +136,7 @@ const RuleKeys: Readonly<Record<ValidationRule, CommonKey>> = {
   [ValidationRule.timeLimit]: CommonKey.flightsRuleTimeLimit,
   [ValidationRule.touchdownRate]: CommonKey.flightsRuleTouchdownRate,
   [ValidationRule.waypoints]: CommonKey.flightsRuleWaypoints,
+  [ValidationRule.touchAndGo]: CommonKey.flightsRuleTouchAndGo,
   [ValidationRule.routeString]: CommonKey.flightsRuleRouteString,
   [ValidationRule.flightRules]: CommonKey.flightsRuleFlightRules,
   [ValidationRule.validity]: CommonKey.flightsRuleValidity,

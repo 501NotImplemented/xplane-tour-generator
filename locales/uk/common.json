@@ -363,7 +363,8 @@
     "detailTeleports_one": "{{count}} стрибок позиції",
     "detailTeleports_few": "{{count}} стрибки позиції",
     "detailTeleports_many": "{{count}} стрибків позиції",
-    "detailTeleports_other": "{{count}} стрибка позиції"
+    "detailTeleports_other": "{{count}} стрибка позиції",
+    "ruleTouchAndGo": "Touch & Go"
   },
   "shell": {
     "sections": "Розділи",
@@ -566,15 +567,17 @@
     "formTimeLimit": "Ліміт часу, хв",
     "formTouchdown": "Торкання не більше, fpm",
     "formRoute": "Маршрут за планом",
-    "formWaypoints": "Точки проходження",
-    "formWaypointsHint": "По одній у рядку: код аеродрому й радіус у NM («EDFE 2») або широта, довгота й радіус («50.12 8.46 1»). Без радіуса — 2 NM.",
+    "formWaypoints": "Точки проходження й Touch & Go",
+    "formWaypointsHint": "По одній у рядку: код аеродрому й радіус у NM («EDFE 2») або широта, довгота й радіус («50.12 8.46 1»). Без радіуса — 2 NM. «T&G EDLB» — Touch & Go на аеродромі: торкнутися смуги й злетіти далі.",
     "formSave": "Зберегти правила",
     "formSaved": "Правила збережено.",
     "formBadNumber": "{{field}}: введіть число в допустимих межах.",
     "formBadOrder": "{{field}}: перше значення більше за друге.",
     "formBothNeeded": "{{field}}: заповніть обидва значення або жодного.",
     "formBadWaypoint": "Точка «{{line}}»: напишіть код аеродрому або широту й довготу, потім радіус.",
-    "formUnknownWaypoint": "Точка «{{line}}»: такого аеродрому немає; вкажіть широту й довготу."
+    "formUnknownWaypoint": "Точка «{{line}}»: такого аеродрому немає; вкажіть широту й довготу.",
+    "touchAndGo": "Touch & Go (торкнутися смуги й злетіти, не зупиняючись): {{list}}.",
+    "formTouchAndGoAirport": "Рядок «{{line}}»: Touch & Go можливий лише на аеродромі з бази; напишіть «T&G» і код аеродрому, без радіуса."
   },
   "briefing": {
     "title": "Брифінг",

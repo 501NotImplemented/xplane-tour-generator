@@ -119,6 +119,7 @@ export const ValidationRule = {
   timeLimit: 'time-limit',
   touchdownRate: 'touchdown-rate',
   waypoints: 'waypoints',
+  touchAndGo: 'touch-and-go',
   routeString: 'route-string',
   flightRules: 'flight-rules',
   validity: 'validity',

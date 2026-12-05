@@ -63,6 +63,10 @@ export const WaypointSchema = z.object({
   latitude: Latitude,
   longitude: Longitude,
   radiusNm: Distance.nullable(),
+  touchAndGo: z
+    .boolean()
+    .exactOptional()
+    .describe('An airport (by ident) to touch down at and take off from again; the leg goes on'),
 });
 
 export const DiversionRuleSchema = z.object({

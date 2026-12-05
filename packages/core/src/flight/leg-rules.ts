@@ -13,6 +13,7 @@
  * - time limit: takeoff to the last touchdown;
  * - touchdown rate: the sink rate at the last touchdown;
  * - waypoints: the track passes each within its radius;
+ * - touch and go: a touchdown, not the last one, near each such airport;
  * - validity, allowed aircraft: of the tour;
  * - route string and flight rules: shown, not verifiable from a track.
  *
@@ -22,6 +23,7 @@ import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
 import { FlightRules } from '../tour/tour.constants';
 import type { DiversionRule, LegRules, Tour, TourWaypoint } from '../tour/tour-types';
 import {
+  AirportMatchRadiusNm,
   FlightEventKind,
   RuleLimit,
   RuleOutcome,
@@ -267,6 +269,48 @@ function waypoints(required: readonly TourWaypoint[], points: readonly Point[]):
   };
 }
 
+/**
+ * Where the flight touched down, except the last touchdown (the landing
+ * that ends the leg). Flights recorded before touchdowns kept their place
+ * take it from the track point nearest in time.
+ */
+function touchAndGoPlaces(flight: FlightRecord, points: readonly Point[]): GeoPoint[] {
+  const touchdowns = flight.events.filter((event) => event.kind === FlightEventKind.touchdown);
+  return touchdowns.slice(0, -1).flatMap((event): GeoPoint[] => {
+    if (event.latitude !== undefined && event.longitude !== undefined) {
+      return [{ latitude: event.latitude, longitude: event.longitude }];
+    }
+    const nearest = points.reduce<Point | undefined>(
+      (best, p) =>
+        best === undefined || Math.abs(p.seconds - event.at) < Math.abs(best.seconds - event.at)
+          ? p
+          : best,
+      undefined,
+    );
+    return nearest === undefined ? [] : [nearest];
+  });
+}
+
+function touchAndGo(
+  required: readonly TourWaypoint[],
+  flight: FlightRecord,
+  points: readonly Point[],
+): RuleResult {
+  if (points.length === 0) {
+    return { rule: ValidationRule.touchAndGo, outcome: RuleOutcome.notVerifiable, detail: null };
+  }
+  const places = touchAndGoPlaces(flight, points);
+  const missed = required.filter(
+    (airport) =>
+      !places.some((place) => greatCircleDistanceNm(place, airport) <= AirportMatchRadiusNm),
+  );
+  return {
+    rule: ValidationRule.touchAndGo,
+    outcome: missed.length === 0 ? RuleOutcome.pass : RuleOutcome.fail,
+    detail: missed.length === 0 ? null : missed.map(waypointName).join(', '),
+  };
+}
+
 /** A date ("2027-06-15", the whole day) or an instant. */
 const startOf = (text: string): number => Date.parse(text);
 const endOf = (text: string): number =>
@@ -351,7 +395,10 @@ export function checkExtendedRules(
   if (rules.maxTouchdownFpm !== undefined) {
     results.push(touchdownRate(rules.maxTouchdownFpm, flight));
   }
-  if (leg.waypoints.length > 0) results.push(waypoints(leg.waypoints, points));
+  const passed = leg.waypoints.filter((waypoint) => waypoint.touchAndGo !== true);
+  const touched = leg.waypoints.filter((waypoint) => waypoint.touchAndGo === true);
+  if (passed.length > 0) results.push(waypoints(passed, points));
+  if (touched.length > 0) results.push(touchAndGo(touched, flight, points));
   if (rules.routeString !== undefined && rules.routeString.trim() !== '') {
     results.push({
       rule: ValidationRule.routeString,

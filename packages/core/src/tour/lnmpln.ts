@@ -178,14 +178,27 @@ export function legLnmpln(
   const waypoints = element(Depth.section, 'Waypoints', [
     ...point(Depth.entry, 'Waypoint', airport(from)),
     ...leg.waypoints.flatMap((waypoint, index) =>
-      point(Depth.entry, 'Waypoint', {
-        name: waypoint.name,
-        ident: waypoint.ident ?? `WP${index + 1}`,
-        type: LnmplnWaypointType.user,
-        latitude: waypoint.latitude,
-        longitude: waypoint.longitude,
-        altitudeFeet: cruise,
-      }),
+      point(
+        Depth.entry,
+        'Waypoint',
+        waypoint.touchAndGo === true && waypoint.ident !== null
+          ? {
+              name: waypoint.name,
+              ident: waypoint.ident,
+              type: LnmplnWaypointType.airport,
+              latitude: waypoint.latitude,
+              longitude: waypoint.longitude,
+              altitudeFeet: 0,
+            }
+          : {
+              name: waypoint.name,
+              ident: waypoint.ident ?? `WP${index + 1}`,
+              type: LnmplnWaypointType.user,
+              latitude: waypoint.latitude,
+              longitude: waypoint.longitude,
+              altitudeFeet: cruise,
+            },
+      ),
     ),
     ...point(Depth.entry, 'Waypoint', airport(to)),
   ]);

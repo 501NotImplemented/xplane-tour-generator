@@ -120,6 +120,21 @@ describe('the check before publishing', () => {
     ]);
   });
 
+  it('names a touch and go at an airport the database does not know', () => {
+    const waypoints = [
+      { ident: 'GONE', name: null, latitude: 50.5, longitude: 8, radiusNm: null, touchAndGo: true },
+      // A waypoint to pass need not be an airport.
+      { ident: 'POINT', name: null, latitude: 50.4, longitude: 8, radiusNm: 2 },
+    ];
+    const found = checkTour(tour({}, {}, [leg({ waypoints })]), {
+      ...options,
+      knows: (ident) => ident !== 'GONE' && ident !== 'POINT',
+    });
+    expect(found.filter((finding) => finding.code === CheckCode.unknownAirport)).toEqual([
+      expect.objectContaining({ values: { airport: 'GONE' } }),
+    ]);
+  });
+
   it('notes a waypoint far off the course', () => {
     const waypoints = [
       { ident: 'NEAR', name: null, latitude: 50.5, longitude: 8.05, radiusNm: 2 },

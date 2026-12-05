@@ -63,6 +63,7 @@ import {
   type GeneratorAirport,
   type GeneratorResult,
   type Tour,
+  type TourWaypoint,
   type TourPicture,
   type TourProvenance,
 } from '@xtour/core';
@@ -475,7 +476,9 @@ export class TourApi {
               return {
                 ...leg,
                 ...(change.rules === undefined ? {} : { rules: change.rules }),
-                ...(change.waypoints === undefined ? {} : { waypoints: change.waypoints }),
+                ...(change.waypoints === undefined
+                  ? {}
+                  : { waypoints: change.waypoints.map((point) => this.touchAndGoPoint(point)) }),
                 ...(change.booklet === undefined ? {} : { booklet: change.booklet }),
               };
             }),
@@ -852,6 +855,35 @@ export class TourApi {
   }
 
   /** The tour through `route`, every figure worked out again. */
+  /**
+   * A touch and go is at an airport of the database: its place and name
+   * come from there, whatever the caller sent. Other points stay as given.
+   */
+  private touchAndGoPoint(point: TourWaypoint): TourWaypoint {
+    if (point.touchAndGo !== true) {
+      const { ident, name, latitude, longitude, radiusNm } = point;
+      return { ident, name, latitude, longitude, radiusNm };
+    }
+    const ident = point.ident?.trim().toUpperCase() ?? '';
+    const airport = this.options.airports.generatorPool().find((each) => each.ident === ident);
+    if (airport === undefined) {
+      throw this.options.airports.airport(ident) === undefined
+        ? new ApiError(
+            ApiErrorCode.notFound,
+            `No airport ${ident || '(no ident)'} in the database.`,
+          )
+        : new ApiError(ApiErrorCode.notUsable, `${ident} is not a land airport.`);
+    }
+    return {
+      ident: airport.ident,
+      name: airport.name,
+      latitude: airport.latitude,
+      longitude: airport.longitude,
+      radiusNm: null,
+      touchAndGo: true,
+    };
+  }
+
   private reroute(
     tour: Tour,
     route: readonly string[],

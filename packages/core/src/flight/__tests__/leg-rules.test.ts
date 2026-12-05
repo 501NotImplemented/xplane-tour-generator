@@ -207,6 +207,67 @@ describe('extended leg rules', () => {
     });
   });
 
+  describe('touch and go', () => {
+    // MID lies on the course, halfway; FAR is off it.
+    const mid = { ident: 'MIDD', name: 'Mid', latitude: 50.5, longitude: 8, radiusNm: null };
+    const far = { ident: 'FARR', name: 'Far', latitude: 50.5, longitude: 9, radiusNm: null };
+    const atMid: FlightEvent = {
+      kind: FlightEventKind.touchdown,
+      at: FlightSeconds / 2,
+      latitude: 50.5,
+      longitude: 8.01,
+    };
+    const last: FlightEvent = { kind: FlightEventKind.touchdown, at: FlightSeconds };
+
+    it('passes with a touchdown near the airport before the landing', () => {
+      const checked = checkExtendedRules(
+        flight({ events: [Takeoff, atMid, last] }),
+        tour(null, {}, [{ ...mid, touchAndGo: true }]),
+        0,
+      );
+      expect(result(checked, ValidationRule.touchAndGo)?.outcome).toBe(RuleOutcome.pass);
+      // A touch and go is not a waypoint to pass as well.
+      expect(result(checked, ValidationRule.waypoints)).toBeUndefined();
+    });
+
+    it('fails without one, naming the airport; overflying is not enough', () => {
+      const checked = checkExtendedRules(
+        flight({ events: [Takeoff, last] }),
+        tour(null, {}, [{ ...mid, touchAndGo: true }]),
+        0,
+      );
+      expect(result(checked, ValidationRule.touchAndGo)).toMatchObject({
+        outcome: RuleOutcome.fail,
+        detail: 'MIDD',
+      });
+    });
+
+    it('does not count the landing that ends the leg', () => {
+      const atEnd: FlightEvent = { ...last, latitude: 50.5, longitude: 8 };
+      const checked = checkExtendedRules(
+        flight({ events: [Takeoff, atEnd] }),
+        tour(null, {}, [{ ...mid, touchAndGo: true }]),
+        0,
+      );
+      expect(result(checked, ValidationRule.touchAndGo)?.outcome).toBe(RuleOutcome.fail);
+    });
+
+    it('takes the place from the track for touchdowns recorded without one', () => {
+      const checked = checkExtendedRules(
+        flight({ events: [Takeoff, { kind: FlightEventKind.touchdown, at: 900 }, last] }),
+        tour(null, {}, [
+          { ...mid, touchAndGo: true },
+          { ...far, touchAndGo: true },
+        ]),
+        0,
+      );
+      expect(result(checked, ValidationRule.touchAndGo)).toMatchObject({
+        outcome: RuleOutcome.fail,
+        detail: 'FARR',
+      });
+    });
+  });
+
   it('checks the tour validity and the allowed aircraft', () => {
     const checked = checkExtendedRules(
       flight(),

@@ -176,10 +176,24 @@ export function legRuleLines(leg: TourLeg, locale: string): RuleLine[] {
   if (rules.maxTouchdownFpm !== undefined) {
     lines.push({ key: CommonKey.rulesTouchdown, values: { fpm: rules.maxTouchdownFpm } });
   }
-  if (leg.waypoints.length > 0) {
+  const passed = leg.waypoints.filter((waypoint) => waypoint.touchAndGo !== true);
+  const touched = leg.waypoints.filter((waypoint) => waypoint.touchAndGo === true);
+  if (passed.length > 0) {
     lines.push({
       key: CommonKey.rulesWaypoints,
-      values: { list: leg.waypoints.map((waypoint) => waypointText(waypoint, locale)).join(', ') },
+      values: { list: passed.map((waypoint) => waypointText(waypoint, locale)).join(', ') },
+    });
+  }
+  if (touched.length > 0) {
+    lines.push({
+      key: CommonKey.rulesTouchAndGo,
+      values: {
+        list: touched
+          .map((waypoint) =>
+            waypoint.name === null ? waypoint.ident : `${waypoint.ident} (${waypoint.name})`,
+          )
+          .join(', '),
+      },
     });
   }
   const route = rules.routeString?.trim() ?? '';

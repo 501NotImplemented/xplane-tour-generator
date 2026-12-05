@@ -140,6 +140,37 @@ describe('waypoint lines', () => {
     });
   });
 
+  it('reads touch-and-go lines and writes them back', () => {
+    expect(waypointLines('T&G edfz\ntg EDFE')).toEqual({
+      ok: true,
+      value: [
+        { ident: 'EDFZ', radiusNm: null, line: 'T&G edfz', touchAndGo: true },
+        { ident: 'EDFE', radiusNm: null, line: 'tg EDFE', touchAndGo: true },
+      ],
+    });
+    for (const line of ['T&G', 'T&G EDFZ 2', 'T&G 50 8']) {
+      expect(waypointLines(line)).toEqual({
+        ok: false,
+        error: { key: CommonKey.rulesFormTouchAndGoAirport, line },
+      });
+    }
+    const form = legRulesForm({
+      rules: null,
+      waypoints: [
+        {
+          ident: 'EDFZ',
+          name: null,
+          latitude: 49.9,
+          longitude: 8.1,
+          radiusNm: null,
+          touchAndGo: true,
+        },
+        { ident: 'LBE', name: null, latitude: 50, longitude: 8, radiusNm: 2 },
+      ],
+    });
+    expect(form.waypoints).toBe('T&G EDFZ\nLBE 2');
+  });
+
   it('names the line it cannot read', () => {
     for (const line of ['EDFE far', '95 8 1', 'two words here', 'LBE 0']) {
       expect(waypointLines(line)).toEqual({

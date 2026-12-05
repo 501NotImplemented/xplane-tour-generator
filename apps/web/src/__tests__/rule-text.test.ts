@@ -95,6 +95,28 @@ describe('rules in plain language', () => {
     expect(lines[7]?.values).toEqual({ route: 'DCT LBE DCT' });
   });
 
+  it('lists touch-and-go airports apart from the waypoints', () => {
+    const lines = legRuleLines(
+      leg({
+        waypoints: [
+          { ident: 'LBE', name: null, latitude: 50, longitude: 8, radiusNm: null },
+          {
+            ident: 'EDFZ',
+            name: 'Mainz-Finthen',
+            latitude: 49.9,
+            longitude: 8.1,
+            radiusNm: null,
+            touchAndGo: true,
+          },
+        ],
+      }),
+      'en',
+    );
+    expect(keys(lines)).toEqual([CommonKey.rulesWaypoints, CommonKey.rulesTouchAndGo]);
+    expect(lines[0]?.values).toEqual({ list: 'LBE (2 NM)' });
+    expect(lines[1]?.values).toEqual({ list: 'EDFZ (Mainz-Finthen)' });
+  });
+
   it('formats window times and dates in UTC', () => {
     expect(windowTime('2027-06-01T22:30:00Z', 'en')).toBe('Jun 1, 2027, 10:30 PM UTC');
     expect(windowTime('soon', 'en')).toBe('soon');
