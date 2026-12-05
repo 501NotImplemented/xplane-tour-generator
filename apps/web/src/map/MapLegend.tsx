@@ -8,12 +8,15 @@ const WideScreen = '(width >= 860px)';
 import { useTranslation } from 'react-i18next';
 import { CommonKey } from '@xtour/core';
 import { MapColor } from './map.constants';
+import type { LegMarks } from './leg-marks';
 
 export interface LegendEntry {
   readonly label: CommonKey;
   readonly fill: string;
   /** A coloured ring instead of the white one. */
   readonly ring?: string;
+  /** Drawn as a tinted area, not a dot. */
+  readonly area?: boolean;
 }
 
 export const LegendEntries: readonly LegendEntry[] = [
@@ -25,7 +28,16 @@ export const LegendEntries: readonly LegendEntry[] = [
   { label: CommonKey.mapLegendCluster, fill: MapColor.cluster },
 ];
 
-export function MapLegend() {
+/** Shown while an opened leg puts its marks on the map. */
+export const LegMarkLegendEntries: readonly LegendEntry[] = [
+  { label: CommonKey.mapLegendSight, fill: MapColor.sight },
+  { label: CommonKey.mapLegendReportingPoint, fill: MapColor.reportingPoint },
+  { label: CommonKey.mapLegendControlled, fill: MapColor.controlledAirspace, area: true },
+  { label: CommonKey.mapLegendRestricted, fill: MapColor.restrictedAirspace, area: true },
+  { label: CommonKey.mapLegendOtherAirspace, fill: MapColor.otherAirspace, area: true },
+];
+
+export function MapLegend({ legMarks }: { legMarks?: LegMarks }) {
   const { t } = useTranslation();
   // On a narrow screen the legend would cover the map: it starts folded there.
   const [open, setOpen] = useState(() => window.matchMedia(WideScreen).matches);
@@ -36,14 +48,15 @@ export function MapLegend() {
       </button>
       {open && (
         <ul>
-          {LegendEntries.map((entry) => (
+          {[...LegendEntries, ...(marked(legMarks) ? LegMarkLegendEntries : [])].map((entry) => (
             <li key={entry.label}>
               <span
-                className="swatch"
-                style={{
-                  background: entry.fill,
-                  borderColor: entry.ring ?? MapColor.stroke,
-                }}
+                className={entry.area === true ? 'swatch area' : 'swatch'}
+                style={
+                  entry.area === true
+                    ? { borderColor: entry.fill, color: entry.fill }
+                    : { background: entry.fill, borderColor: entry.ring ?? MapColor.stroke }
+                }
               />
               {t(entry.label)}
             </li>
@@ -51,5 +64,11 @@ export function MapLegend() {
         </ul>
       )}
     </div>
+  );
+}
+
+function marked(marks: LegMarks | undefined): boolean {
+  return (
+    marks !== undefined && marks.sights.length + marks.points.length + marks.airspaces.length > 0
   );
 }

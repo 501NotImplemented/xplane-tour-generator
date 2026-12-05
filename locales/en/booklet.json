@@ -85,6 +85,7 @@
     "wikipedia": "Airport and place texts: Wikipedia, CC BY-SA 4.0.",
     "sights": "Worth noting when planning the route: Wikidata (CC0), within {{corridor}} NM of the course.",
     "reportingPoints": "VFR reporting points: openAIP (www.openaip.net), CC BY-NC 4.0; check the official AIP.",
+    "airspaces": "Airspaces: openAIP (www.openaip.net), CC BY-NC 4.0; check limits and active times against the AIP and NOTAMs.",
     "made": "Made by {{application}} {{version}} on {{date}}."
   }
 }

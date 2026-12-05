@@ -45,6 +45,8 @@ import { AirportInfoDetail, airportInfoElement } from './airport-info';
 import { MapLegend } from './MapLegend';
 import { addRouteLayers, setRoute } from './route-layers';
 import { addFlightTrackLayers, setFlightTrack } from './flight-track-layers';
+import { addLegMarkLayers, setLegMarks } from './leg-mark-layers';
+import { useLegMarks } from './leg-marks';
 import type { DrawnRoute } from './route-layers';
 
 maplibregl.setWorkerUrl(mapWorkerUrl);
@@ -112,6 +114,7 @@ export default function AirportMap({
     // The language effect below writes the cluster counts for the current language.
     map.on('load', () => {
       addAirportLayers(map, i18next.language);
+      addLegMarkLayers(map);
       addRouteLayers(map);
       addFlightTrackLayers(map);
       // The panel and the fonts settle the map's size while it loads.
@@ -152,6 +155,12 @@ export default function AirportMap({
   useEffect(() => {
     whenLoaded(mapRef.current, (map) => setFlightTrack(map, flight));
   }, [flight]);
+
+  // What the opened legs pass: sights, reporting points, airspaces.
+  const legMarks = useLegMarks();
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => setLegMarks(map, legMarks));
+  }, [legMarks]);
 
   // The aircraft: a marker turned to its heading, removed when X-Plane goes away.
   const aircraftRef = useRef<maplibregl.Marker | undefined>(undefined);
@@ -220,7 +229,7 @@ export default function AirportMap({
   return (
     <div className="map-frame">
       <div className="map" ref={container} aria-label={t(CommonKey.mapTitle)} />
-      <MapLegend />
+      <MapLegend legMarks={legMarks} />
       <select
         className="map-base-switch"
         value={baseMap}

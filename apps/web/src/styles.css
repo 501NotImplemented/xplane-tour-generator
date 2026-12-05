@@ -1233,6 +1233,17 @@ dialog.fly-leg label:not(.choice) {
   vertical-align: -1px;
 }
 
+/* An airspace: a tinted square in its outline colour. */
+.map-legend .swatch.area {
+  border-width: 1.5px;
+  border-radius: 2px;
+  background: color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.airspaces .airspace-limits {
+  white-space: nowrap;
+}
+
 .map-base-switch {
   position: absolute;
   top: 12px;

@@ -53,7 +53,12 @@
     "legendHeliport": "Heliport",
     "legendClosed": "Closed",
     "legendInstalled": "Scenery installed",
-    "legendCluster": "Group of airports (zoom in)"
+    "legendCluster": "Group of airports (zoom in)",
+    "legendSight": "Sight on the way",
+    "legendReportingPoint": "VFR reporting point",
+    "legendControlled": "CTR, TMA, ATZ",
+    "legendRestricted": "R, D, P area",
+    "legendOtherAirspace": "Other airspace"
   },
   "airports": {
     "title": "Airports",
@@ -653,5 +658,33 @@
     "resultsHint": "The last flight of each leg. The rule details are in the logbook. These results never go into the .xtour package.",
     "clear": "Clear the test flight results",
     "badge": "test flight"
+  },
+  "airspace": {
+    "title": "Airspaces on the way",
+    "none": "The course line crosses no openAIP airspace below FL 195.",
+    "failed": "Could not ask openAIP which airspaces are on the way.",
+    "noKey": "Add an openAIP key in the settings to see the airspaces on the way.",
+    "source": "From openAIP (CC BY-NC 4.0): airspaces the straight course line crosses, below FL 195. Check limits and active times against the current AIP and NOTAMs.",
+    "class": "class {{class}}",
+    "along": "{{entry}}–{{exit}} NM from {{airport}}",
+    "whole": "the whole leg",
+    "kind": {
+      "restricted": "restricted area (R)",
+      "danger": "danger area (D)",
+      "prohibited": "prohibited area (P)",
+      "ctr": "CTR",
+      "tmz": "TMZ (transponder needed)",
+      "rmz": "RMZ (radio needed)",
+      "tma": "TMA",
+      "cta": "CTA",
+      "tra": "TRA (temporary reserved)",
+      "tsa": "TSA (temporary segregated)",
+      "atz": "ATZ",
+      "matz": "MATZ",
+      "gliding": "gliding sector",
+      "sporting": "aerial sporting area",
+      "military-training": "military training area",
+      "other": "other airspace"
+    }
   }
 }

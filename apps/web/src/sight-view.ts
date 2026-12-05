@@ -3,8 +3,12 @@
  * where they lie, in the UI language.
  */
 import {
+  AirspaceKind,
+  AirspaceLimit,
   CommonKey,
   SightKind,
+  limitText,
+  type LegAirspace,
   type CompassPoint,
   type ReportingPoint,
   type Sight,
@@ -86,4 +90,52 @@ export function reportingPointPlace(point: ReportingPoint, t: TFunction): string
         airport: point.airport,
       });
   return point.compulsory ? `${where}, ${t(CommonKey.vrpCompulsory)}` : where;
+}
+
+const AirspaceKindKeys: Readonly<Record<AirspaceKind, CommonKey>> = {
+  [AirspaceKind.restricted]: CommonKey.airspaceKindRestricted,
+  [AirspaceKind.danger]: CommonKey.airspaceKindDanger,
+  [AirspaceKind.prohibited]: CommonKey.airspaceKindProhibited,
+  [AirspaceKind.ctr]: CommonKey.airspaceKindCtr,
+  [AirspaceKind.tmz]: CommonKey.airspaceKindTmz,
+  [AirspaceKind.rmz]: CommonKey.airspaceKindRmz,
+  [AirspaceKind.tma]: CommonKey.airspaceKindTma,
+  [AirspaceKind.cta]: CommonKey.airspaceKindCta,
+  [AirspaceKind.tra]: CommonKey.airspaceKindTra,
+  [AirspaceKind.tsa]: CommonKey.airspaceKindTsa,
+  [AirspaceKind.atz]: CommonKey.airspaceKindAtz,
+  [AirspaceKind.matz]: CommonKey.airspaceKindMatz,
+  [AirspaceKind.gliding]: CommonKey.airspaceKindGliding,
+  [AirspaceKind.sporting]: CommonKey.airspaceKindSporting,
+  [AirspaceKind.militaryTraining]: CommonKey.airspaceKindMilitaryTraining,
+  [AirspaceKind.other]: CommonKey.airspaceKindOther,
+};
+
+/** "CTR, class D". */
+export function airspaceKind(airspace: LegAirspace, t: TFunction): string {
+  const kind = t(AirspaceKindKeys[airspace.kind]);
+  return airspace.icaoClass === null
+    ? kind
+    : `${kind}, ${t(CommonKey.airspaceClass, { class: airspace.icaoClass })}`;
+}
+
+/** "GND – 2500 ft MSL". */
+export function airspaceLimits(airspace: LegAirspace): string {
+  return `${limitText(airspace.lower)} – ${limitText(airspace.upper)}`;
+}
+
+/** "3–9 NM from EDFE", or "the whole leg". */
+export function airspaceAlong(
+  airspace: LegAirspace,
+  legNm: number,
+  from: string,
+  t: TFunction,
+): string {
+  if (airspace.entryNm === 0 && airspace.exitNm >= legNm - AirspaceLimit.sampleNm)
+    return t(CommonKey.airspaceWhole);
+  return t(CommonKey.airspaceAlong, {
+    entry: Math.round(airspace.entryNm),
+    exit: Math.round(airspace.exitNm),
+    airport: from,
+  });
 }

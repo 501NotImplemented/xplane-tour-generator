@@ -7,15 +7,25 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
+  AirspaceSource,
   CommonKey,
   ReportingPointLimit,
   ReportingPointSource,
   SightLimit,
+  type LegAirspaces,
   type LegReportingPoints,
   type Sight,
 } from '@xtour/core';
 import { api } from './api-client';
-import { formatCoordinates, reportingPointPlace, sightKind } from './sight-view';
+import {
+  airspaceAlong,
+  airspaceKind,
+  airspaceLimits,
+  formatCoordinates,
+  reportingPointPlace,
+  sightKind,
+} from './sight-view';
+import { NoMarks, setLegMarks } from './map/leg-marks';
 
 const OpenAipSite = 'https://www.openaip.net';
 
@@ -106,7 +116,58 @@ export function ReportingPointList({
   );
 }
 
-/** Loads and shows both for an opened leg. */
+export function AirspaceList({
+  found,
+  heading,
+  from,
+  distanceNm,
+}: {
+  found: Loading<LegAirspaces | null>;
+  heading: React.ReactNode;
+  from: string;
+  distanceNm: number;
+}) {
+  const { t } = useTranslation();
+  if (found === null) return null;
+  return (
+    <section className="leg-airspaces">
+      {heading}
+      {found === 'loading' ? (
+        <p className="muted">{t(CommonKey.legsLookingUp)}</p>
+      ) : found === 'failed' ? (
+        <p className="muted">{t(CommonKey.airspaceFailed)}</p>
+      ) : found.source === AirspaceSource.noKey ? (
+        <p className="muted">{t(CommonKey.airspaceNoKey)}</p>
+      ) : found.airspaces.length === 0 ? (
+        <p className="muted">{t(CommonKey.airspaceNone)}</p>
+      ) : (
+        <>
+          <ul className="airspaces">
+            {found.airspaces.map((airspace, index) => (
+              <li key={`${airspace.name}|${index}`}>
+                <strong>{airspace.name}</strong>{' '}
+                <span className="muted">({airspaceKind(airspace, t)})</span>{' '}
+                <span className="figure airspace-limits">{airspaceLimits(airspace)}</span>
+                {' — '}
+                <span className="muted">{airspaceAlong(airspace, distanceNm, from, t)}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="muted small">
+            <a href={OpenAipSite} target="_blank" rel="noreferrer">
+              {t(CommonKey.airspaceSource)}
+            </a>
+          </p>
+        </>
+      )}
+    </section>
+  );
+}
+
+const loaded = <T,>(value: Loading<T | null>): T | undefined =>
+  value === 'loading' || value === 'failed' || value === null ? undefined : value;
+
+/** Loads and shows what an opened leg passes, and puts it on the map. */
 export function LegSights({
   from,
   to,
@@ -119,11 +180,14 @@ export function LegSights({
   const { t, i18n } = useTranslation();
   const [sights, setSights] = useState<Loading<readonly Sight[] | null>>('loading');
   const [points, setPoints] = useState<Loading<LegReportingPoints | null>>('loading');
+  const [airspaces, setAirspaces] = useState<Loading<LegAirspaces | null>>('loading');
+  const [mapKey] = useState(() => Symbol(`${from}-${to}`));
 
   useEffect(() => {
     let live = true;
     setSights('loading');
     setPoints('loading');
+    setAirspaces('loading');
     if (distanceNm <= SightLimit.maxLegNm)
       api.legSights(from, to, i18n.language).then(
         (found) => live && setSights(found),
@@ -133,10 +197,23 @@ export function LegSights({
       (found) => live && setPoints(found),
       () => live && setPoints('failed'),
     );
+    api.legAirspaces(from, to).then(
+      (found) => live && setAirspaces(found),
+      () => live && setAirspaces('failed'),
+    );
     return () => {
       live = false;
     };
   }, [from, to, distanceNm, i18n.language]);
+
+  useEffect(() => {
+    setLegMarks(mapKey, {
+      sights: loaded(sights) ?? NoMarks.sights,
+      points: loaded(points)?.points ?? NoMarks.points,
+      airspaces: loaded(airspaces)?.airspaces ?? NoMarks.airspaces,
+    });
+  }, [mapKey, sights, points, airspaces]);
+  useEffect(() => () => setLegMarks(mapKey, undefined), [mapKey]);
 
   return (
     <div className="leg-on-the-way">
@@ -146,6 +223,12 @@ export function LegSights({
         heading={<h4>{t(CommonKey.sightsTitle)}</h4>}
       />
       <ReportingPointList found={points} heading={<h4>{t(CommonKey.vrpTitle)}</h4>} />
+      <AirspaceList
+        found={airspaces}
+        heading={<h4>{t(CommonKey.airspaceTitle)}</h4>}
+        from={from}
+        distanceNm={distanceNm}
+      />
     </div>
   );
 }

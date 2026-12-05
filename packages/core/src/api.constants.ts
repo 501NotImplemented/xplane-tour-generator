@@ -34,6 +34,7 @@ export const ApiPath = {
   metar: '/api/metar',
   legSights: '/api/legs/sights',
   legReportingPoints: '/api/legs/reporting-points',
+  legAirspaces: '/api/legs/airspaces',
   airportDatabase: '/api/airport-database',
   airportDatabaseRefresh: '/api/airport-database/refresh',
   countries: '/api/countries',

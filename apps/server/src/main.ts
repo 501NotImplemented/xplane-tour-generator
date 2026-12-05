@@ -35,6 +35,8 @@ import {
   localizeTestTours,
   airportAboutLookup,
   folderReportingPointStore,
+  folderAirspaceStore,
+  airspacesLookup,
   folderSightStore,
   httpFetchWithKey,
   legSightsLookup,
@@ -347,6 +349,12 @@ async function main(): Promise<void> {
       apiKey: () => settings.sources.openAipApiKey,
       fetchWithKey: httpFetchWithKey(WikimediaUserAgent),
       store: folderReportingPointStore(path.join(directories.data, FileName.reportingPoints)),
+      now: () => new Date(),
+    }),
+    legAirspaces: airspacesLookup({
+      apiKey: () => settings.sources.openAipApiKey,
+      fetchWithKey: httpFetchWithKey(WikimediaUserAgent),
+      store: folderAirspaceStore(path.join(directories.data, FileName.airspaces)),
       now: () => new Date(),
     }),
     sources: {

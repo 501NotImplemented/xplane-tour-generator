@@ -58,6 +58,25 @@ export const MapColor = {
   /** A recorded flight's track, and where it broke a rule. */
   track: '#1f2933',
   brokenRule: '#d62828',
+  /** What an opened leg passes (leg-mark-layers.ts). */
+  controlledAirspace: '#2b6cb0',
+  restrictedAirspace: '#c53030',
+  otherAirspace: '#7b6f9e',
+  sight: '#2f855a',
+  reportingPoint: '#1a365d',
+} as const;
+
+/** What an opened leg passes, on the map. */
+export const LegMarkStyle = {
+  airspaceOpacity: 0.12,
+  airspaceLineWidth: 1.2,
+  sightRadius: 4,
+  pointRadius: 4,
+  strokeWidth: 1.5,
+  labelSize: 11,
+  labelOffset: [0.8, 0] as [number, number],
+  /** Names appear from this zoom: a whole tour would be a blur of them. */
+  labelMinZoom: 9,
 } as const;
 
 /** A recorded flight on the map (Phase 3). */

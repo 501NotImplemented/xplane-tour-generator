@@ -38,6 +38,7 @@ export const FileName = {
   sights: 'sights',
   /** openAIP reporting points, one file per country. */
   reportingPoints: 'reporting-points',
+  airspaces: 'airspaces',
 } as const;
 
 export const JsonIndentation = 2;

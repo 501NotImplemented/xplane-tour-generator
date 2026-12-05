@@ -29,6 +29,7 @@ import {
   type AirportDatabaseStatus,
   type AirportDetail,
   type DifficultyFactor,
+  type LegAirspaces,
   type LegReportingPoints,
   type Sight,
   type Tour,
@@ -43,7 +44,7 @@ import { RuleList } from '../RuleList';
 import { Markdown } from '../MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from '../briefing-view';
 import { legRuleLines, tourRuleLines } from '../rule-text';
-import { ReportingPointList, SightList } from '../LegSights';
+import { AirspaceList, ReportingPointList, SightList } from '../LegSights';
 import { RouteMapSvg } from './RouteMapSvg';
 import './booklet.css';
 
@@ -80,6 +81,7 @@ interface Loaded {
   /** Per leg, in order: undefined where the lookup failed. */
   readonly sights: readonly (readonly Sight[] | null | undefined)[];
   readonly reportingPoints: readonly (LegReportingPoints | null | undefined)[];
+  readonly airspaces: readonly (LegAirspaces | null | undefined)[];
 }
 
 /**
@@ -117,7 +119,7 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
       return undefined;
     }
   };
-  const [details, abouts, database, sights, reportingPoints] = await Promise.all([
+  const [details, abouts, database, sights, reportingPoints, airspaces] = await Promise.all([
     Promise.all(idents.map((ident) => settled(api.airport(ident)))),
     Promise.all(describedIdents(tour).map((ident) => settled(api.airportAbout(ident, language)))),
     settled(api.airportDatabase()),
@@ -129,6 +131,7 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
       ),
     ),
     Promise.all(tour.legs.map((leg) => settled(inTime(api.legReportingPoints(leg.from, leg.to))))),
+    Promise.all(tour.legs.map((leg) => settled(inTime(api.legAirspaces(leg.from, leg.to))))),
   ]);
   return {
     tour,
@@ -144,6 +147,7 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
     database,
     sights,
     reportingPoints,
+    airspaces,
   };
 }
 
@@ -451,6 +455,9 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
           {loaded.reportingPoints.some((found) => found != null && found.points.length > 0) && (
             <li>{t(BookletKey.sourcesReportingPoints)}</li>
           )}
+          {loaded.airspaces.some((found) => found != null && found.airspaces.length > 0) && (
+            <li>{t(BookletKey.sourcesAirspaces)}</li>
+          )}
           <li>
             {t(BookletKey.sourcesMade, {
               application: Application.displayName,
@@ -555,6 +562,12 @@ function LegCard({
       <ReportingPointList
         found={orFailed(loaded.reportingPoints[index])}
         heading={<p className="rule-heading">{tc(CommonKey.vrpTitle)}</p>}
+      />
+      <AirspaceList
+        found={orFailed(loaded.airspaces[index])}
+        heading={<p className="rule-heading">{tc(CommonKey.airspaceTitle)}</p>}
+        from={leg.from}
+        distanceNm={leg.distanceNm}
       />
       {airportsShown.map((ident) => (
         <AirportBlock

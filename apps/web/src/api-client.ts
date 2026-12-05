@@ -22,6 +22,7 @@ import {
   type AirportDetail,
   type MetarReports,
   type LegReportingPoints,
+  type LegAirspaces,
   type Sight,
   type SourceSettings,
   airportAboutPath,
@@ -248,6 +249,11 @@ export const api = {
     );
     if (response.status === HttpNotFound) return null;
     return (await expectOk(response)).json() as Promise<LegReportingPoints>;
+  },
+  legAirspaces: async (from: string, to: string): Promise<LegAirspaces | null> => {
+    const response = await fetch(`${ApiPath.legAirspaces}?${new URLSearchParams({ from, to })}`);
+    if (response.status === HttpNotFound) return null;
+    return (await expectOk(response)).json() as Promise<LegAirspaces>;
   },
 
   /** Which outside sources are set up. */

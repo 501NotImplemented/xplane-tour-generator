@@ -36,6 +36,8 @@ export * from './tour/tour-check';
 export * from './booklet/booklet-model';
 export * from './sights/sights.constants';
 export * from './sights/leg-sights';
+export * from './sights/airspace.constants';
+export * from './sights/leg-airspaces';
 export * from './flight/flight.constants';
 export * from './flight/flight-types';
 export * from './flight/flight-recorder';

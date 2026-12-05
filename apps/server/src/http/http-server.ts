@@ -20,6 +20,7 @@ import {
   type I18nNamespace,
   type LocalesResponse,
   type LegReportingPoints,
+  type LegAirspaces,
   type MetarReports,
   type Sight,
   type SourceSettings,
@@ -104,6 +105,7 @@ export interface HttpServerServices {
     from: ReportingLegEnd,
     to: ReportingLegEnd,
   ) => Promise<LegReportingPoints>;
+  readonly legAirspaces?: (from: ReportingLegEnd, to: ReportingLegEnd) => Promise<LegAirspaces>;
   /** The user's keys of outside sources; absent: not offered. */
   readonly sources?: {
     readonly settings: () => SourceSettings;
@@ -299,6 +301,22 @@ export async function createHttpServer(services: HttpServerServices) {
       return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
     try {
       return await services.legReportingPoints(leg.from, leg.to);
+    } catch (error) {
+      services.logger.warn(
+        { err: error, from: leg.from.ident, to: leg.to.ident },
+        'openAIP lookup failed',
+      );
+      return reply.code(HttpStatus.badGateway).send({ error: 'openAIP lookup failed' });
+    }
+  });
+
+  app.get(ApiPath.legAirspaces, async (request, reply) => {
+    const leg = legEnds(request.query);
+    if ('error' in leg) return reply.code(leg.error).send({ error: 'two known airports needed' });
+    if (services.legAirspaces === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    try {
+      return await services.legAirspaces(leg.from, leg.to);
     } catch (error) {
       services.logger.warn(
         { err: error, from: leg.from.ident, to: leg.to.ident },
