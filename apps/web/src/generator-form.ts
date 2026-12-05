@@ -206,6 +206,7 @@ export function problemKey(problem: GeneratorProblem): CommonKey {
 }
 
 export const AircraftClassKeys: Readonly<Record<AircraftClassId, CommonKey>> = {
+  [AircraftClassId.ultralight]: CommonKey.generatorClassUltralight,
   [AircraftClassId.stol]: CommonKey.generatorClassStol,
   [AircraftClassId.lightPiston]: CommonKey.generatorClassLightPiston,
   [AircraftClassId.turboprop]: CommonKey.generatorClassTurboprop,

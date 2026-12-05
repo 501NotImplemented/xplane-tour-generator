@@ -195,6 +195,7 @@ export const CommonKey = {
   generatorDestination: 'generator.destination',
   generatorStops: 'generator.stops',
   generatorAircraft: 'generator.aircraft',
+  generatorClassUltralight: 'generator.classUltralight',
   generatorClassStol: 'generator.classStol',
   generatorClassLightPiston: 'generator.classLightPiston',
   generatorClassTurboprop: 'generator.classTurboprop',

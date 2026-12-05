@@ -42,7 +42,8 @@ const CountryCode = z
 const AircraftClass = z
   .enum(enumValues(AircraftClassId))
   .describe(
-    'Aircraft class: stol (An-2, Cub; 200 m strips), light-piston (C172), turboprop ' +
+    'Aircraft class: ultralight (microlight, trike, autogyro; 150 m strips, 15-60 NM legs), ' +
+      'stol (An-2, Cub; 200 m strips), light-piston (C172), turboprop ' +
       '(Kodiak, Caravan), regional-turboprop (ATR, Dash 8), jet',
   );
 const Instant = z.iso.datetime({ offset: true });

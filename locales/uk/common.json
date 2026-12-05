@@ -117,6 +117,7 @@
     "destination": "Аеродром призначення",
     "stops": "Зупинки",
     "aircraft": "Тип повітряного судна",
+    "classUltralight": "Надлегкий (мотодельтаплан, автожир)",
     "classStol": "STOL (Ан-2, Cub)",
     "classLightPiston": "Легкий поршневий (C172)",
     "classTurboprop": "Турбогвинтовий (Kodiak, Caravan)",

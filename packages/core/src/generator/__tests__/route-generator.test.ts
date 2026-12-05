@@ -217,6 +217,21 @@ describe('route generator', () => {
     expect(generateRoutes(loop, strips).problem).toBe(GeneratorProblem.departureUnsuitable);
   });
 
+  it('lets an ultralight use field strips too short for STOL', () => {
+    const fields = grid().map((airport) => ({
+      ...airport,
+      runways: [{ lengthMeters: 180, surface: 'grass' }],
+    }));
+    const ultralight = generateRoutes(
+      { ...loop, aircraftClass: AircraftClassId.ultralight },
+      fields,
+    );
+    expect(ultralight.problem).not.toBe(GeneratorProblem.departureUnsuitable);
+    expect(generateRoutes({ ...loop, aircraftClass: AircraftClassId.stol }, fields).problem).toBe(
+      GeneratorProblem.departureUnsuitable,
+    );
+  });
+
   it('uses closed airports only when allowed, and says so', () => {
     const pool = grid().map((airport) =>
       airport.ident === 'G6-6' ? airport : { ...airport, closed: true },

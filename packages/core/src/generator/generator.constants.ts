@@ -4,6 +4,7 @@
  */
 
 export const AircraftClassId = {
+  ultralight: 'ultralight',
   stol: 'stol',
   lightPiston: 'light-piston',
   turboprop: 'turboprop',
@@ -34,8 +35,19 @@ export interface AircraftClass {
   readonly visualRules: boolean;
 }
 
-/** The five built-in classes of section 8: editable defaults, not aircraft data. */
+/** The six built-in classes of section 8: editable defaults, not aircraft data. */
 export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> = {
+  /** Microlights, trikes, autogyros, light-sport: short hops from fields and strips. */
+  [AircraftClassId.ultralight]: {
+    id: AircraftClassId.ultralight,
+    minRunwayMeters: 150,
+    surfaces: [...RunwaySurfaces.paved, ...RunwaySurfaces.soft, ...RunwaySurfaces.rough],
+    legNm: { min: 15, max: 60 },
+    diversionNm: 20,
+    avoidHubs: true,
+    cruiseKts: 60,
+    visualRules: true,
+  },
   [AircraftClassId.stol]: {
     id: AircraftClassId.stol,
     minRunwayMeters: 200,

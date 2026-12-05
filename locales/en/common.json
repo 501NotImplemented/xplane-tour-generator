@@ -113,6 +113,7 @@
     "destination": "Destination airport",
     "stops": "Stops",
     "aircraft": "Aircraft type",
+    "classUltralight": "Ultralight (microlight, autogyro)",
     "classStol": "STOL (An-2, Cub)",
     "classLightPiston": "Light piston (C172)",
     "classTurboprop": "Turboprop (Kodiak, Caravan)",

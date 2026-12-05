@@ -83,6 +83,12 @@ describe('booklet model', () => {
       ClassMisfit.noRunway,
     ]);
     expect(fit(AircraftClassId.jet)?.minutes).toBeLessThan(fit(AircraftClassId.stol)?.minutes ?? 0);
+    expect(fit(AircraftClassId.ultralight)?.misfits).toEqual([
+      { misfit: ClassMisfit.legTooLong, idents: ['EDFE–EDFM'] },
+    ]);
+    expect(fit(AircraftClassId.stol)?.minutes).toBeLessThan(
+      fit(AircraftClassId.ultralight)?.minutes ?? 0,
+    );
   });
 
   it('ticks the checklist from progress of the same airports only', () => {
