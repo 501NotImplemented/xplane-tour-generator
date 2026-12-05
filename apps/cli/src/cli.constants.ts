@@ -26,6 +26,11 @@ export const ToolName = {
   exportTour: 'export_tour',
   importLnmpln: 'import_lnmpln',
   checkTour: 'check_tour',
+  previewGrandTour: 'preview_grand_tour',
+  createGrandTour: 'create_grand_tour',
+  listGrandTours: 'list_grand_tours',
+  getGrandTour: 'get_grand_tour',
+  replanGrandTour: 'replan_grand_tour',
 } as const;
 
 /** Folder of `.xtour` packages export_tour writes, in the data folder. */
@@ -52,6 +57,8 @@ export const Instructions =
   'plannedAt give the same routes), or let surprise_me draw one, look up alternates, save a chosen candidate as a ' +
   'tour, then list, edit (add, remove, move, replace stops), copy and export tours ' +
   '(X-Plane FMS plans or a .xtour package). ' +
+  'A grand tour (preview_grand_tour, then create_grand_tour) visits every matching airport ' +
+  'of a country or region in stages, each a tour of its own; get_grand_tour shows progress. ' +
   'Report every leg with its alternates and warnings. Never invent airports, ' +
   'frequencies, procedures or NOTAMs: only what the tools return. Tours in closed ' +
   'airspace (for example Ukraine) are for the simulator only; say so.';

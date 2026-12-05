@@ -66,6 +66,21 @@ import {
   type TourWaypoint,
   type TourPicture,
   type TourProvenance,
+  GrandTourError,
+  GrandTourFormat,
+  TourLimit,
+  grandTourProgress,
+  grandTourTargets,
+  planGrandTour,
+  stageVisits,
+  type AircraftClass,
+  type GrandStage,
+  type GrandStagePlan,
+  type GrandTour,
+  type GrandTourPlan,
+  type GrandTourRequest,
+  type GrandTourView,
+  type TourRules,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import {
@@ -85,11 +100,16 @@ import {
   type SearchAirportsInput,
   type TourIdInput,
   type UpdateTourInput,
+  type CreateGrandTourInput,
+  type GrandTourIdInput,
+  type GrandTourRequestInput,
+  type ReplanGrandTourInput,
 } from './api-inputs';
 import { ApiLimit } from './api.constants';
 import { calculatedRoutes, sourcedAirports, type Provenance } from './provenance';
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
+import type { GrandTourLibrary, GrandTourSummary } from './grand-tour-library';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
@@ -112,6 +132,9 @@ export const ApiErrorCode = {
   noSuchLeg: 'no-such-leg',
   /** Little Navmap's plan folder is not known here. */
   noLittleNavmap: 'no-little-navmap',
+  /** No airport matches the grand tour's area and filter, or too many do. */
+  badGrandTour: 'bad-grand-tour',
+  noSuchGrandTour: 'no-such-grand-tour',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -145,6 +168,10 @@ export interface TourApiOptions {
   readonly littleNavmapFolder?: () => Promise<string | undefined>;
   /** Opens a plan file in Little Navmap (the `.lnmpln` handler). */
   readonly openPlan?: (file: string) => void;
+  /** Grand tours; absent: they are not offered. */
+  readonly grandTours?: GrandTourLibrary;
+  /** Airports visited by the logbook and the recorder; absent: only the stages count. */
+  readonly visited?: () => Promise<readonly string[]>;
 }
 
 export interface WithProvenance {
@@ -620,46 +647,13 @@ export class TourApi {
       (input.plans.length === 1 && first !== undefined && first !== ''
         ? first.slice(0, ApiLimit.maxTourNameLength)
         : `${route[0]} – ${route.at(-1)}`);
-    const skeleton: Tour = {
-      schemaVersion: TourFormat.schemaVersion,
-      id: this.newId(),
-      version: TourFormat.firstVersion,
+    const skeleton = this.skeletonTour({
       name: cleanText(name),
-      description: '',
-      type: TourType.free,
-      tags: [],
-      favorite: false,
-      author: { name: null, source: TourSource.import },
-      createdAt: at,
-      updatedAt: at,
-      aircraft: { classId: aircraft.id, profile: aircraft },
-      plannedAt: input.plannedAt ?? at,
-      settings: {
-        avoidHubs: aircraft.avoidHubs,
-        allowClosed: false,
-        allowMilitary: false,
-        countries: [],
-        legMinNm: aircraft.legNm.min,
-        legMaxNm: aircraft.legNm.max,
-      },
-      generation: null,
-      stops: [],
-      legs: [],
+      aircraft,
       rules,
-      sideLoops: [],
-      event: null,
-      totals: { totalNm: 0, flightMinutes: 0, days: 0 },
-      score: null,
-      warnings: [],
-      provenance: this.tourProvenance(),
-      progress: {
-        status: TourStatus.planned,
-        completedLegs: [],
-        legs: [],
-        startedAt: null,
-        completedAt: null,
-      },
-    };
+      plannedAt: input.plannedAt ?? at,
+      source: TourSource.import,
+    });
     const routed = this.reroute(skeleton, route, { added: route });
     const tour: Tour = {
       ...routed,
@@ -668,6 +662,218 @@ export class TourApi {
     };
     await this.library().create(tour);
     return { tour: (await this.library().get(tour.id)) ?? tour, warnings };
+  }
+
+  // --- grand tours (plan, section 3.10) ---------------------------------------
+
+  /** What a grand tour would be: airports, stages, distance and time; nothing is saved. */
+  async previewGrandTour(input: GrandTourRequestInput): Promise<GrandTourPreview> {
+    const request = grandTourRequest(input);
+    const plan = this.planGrand(request, await this.visitedAirports([]));
+    return { request, ...plan, provenance: this.calculated() };
+  }
+
+  /** Plans a grand tour and saves each stage as a tour of the library. */
+  async createGrandTour(input: CreateGrandTourInput): Promise<GrandTourView> {
+    const library = this.grandLibrary();
+    const request = grandTourRequest(input);
+    const plan = this.planGrand(request, await this.visitedAirports([]));
+    if (plan.stages.length === 0) {
+      throw new ApiError(
+        ApiErrorCode.badGrandTour,
+        plan.area.length === 0
+          ? 'No airport matches the area and the filter.'
+          : 'Every airport of the area is visited already.',
+      );
+    }
+    const at = this.now().toISOString();
+    const name = cleanText(
+      input.name ?? `${request.countries.join(', ')}: ${plan.area.length} ${GrandTourWord}`,
+    );
+    const id = this.newId();
+    const stages = await this.saveStages(name, request, plan.stages, 1, input.plannedAt ?? at);
+    const grandTour: GrandTour = {
+      format: GrandTourFormat.name,
+      formatVersion: GrandTourFormat.version,
+      id,
+      name,
+      createdAt: at,
+      updatedAt: at,
+      request,
+      targets: plan.area,
+      unreachable: plan.unreachable,
+      stages,
+      replans: 0,
+    };
+    await library.save(grandTour);
+    return this.grandView(grandTour);
+  }
+
+  async listGrandTours(): Promise<{ readonly grandTours: readonly GrandTourSummary[] }> {
+    return { grandTours: await this.grandLibrary().list() };
+  }
+
+  /** The grand tour with its progress: targets by status, regions, stages. */
+  async getGrandTour(input: GrandTourIdInput): Promise<GrandTourView> {
+    return this.grandView(await this.grandTour(input.id));
+  }
+
+  /**
+   * Plans the airports not visited yet again: stages not started are
+   * replaced (their tours go to the trash), stages flown or being flown
+   * stay. The new stages start at `from`, or where the last kept stage
+   * ends, or at the home base.
+   */
+  async replanGrandTour(input: ReplanGrandTourInput): Promise<GrandTourView> {
+    const grandTour = await this.grandTour(input.id);
+    const tours = await this.stageTours(grandTour);
+    const kept = grandTour.stages.filter((stage) => {
+      const tour = tours.get(stage.tourId);
+      return tour !== undefined && tour.progress.status !== TourStatus.planned;
+    });
+    const dropped = grandTour.stages.filter(
+      (stage) => tours.get(stage.tourId)?.progress.status === TourStatus.planned,
+    );
+    const visited = await this.visitedAirports([...tours.values()]);
+    // Airports of stages being flown are theirs, not the new stages'.
+    for (const stage of kept) {
+      if (tours.get(stage.tourId)?.progress.status !== TourStatus.completed) {
+        for (const ident of stage.idents) visited.add(ident);
+      }
+    }
+    const from = input.from?.toUpperCase() ?? kept.at(-1)?.idents.at(-1) ?? grandTour.request.start;
+    const plan = this.planGrand(
+      { ...grandTour.request, start: from, skipVisited: true },
+      visited,
+      grandTour.request.returnHome ? grandTour.request.start : undefined,
+    );
+    for (const stage of dropped) await this.library().remove(stage.tourId, this.now());
+    const at = this.now().toISOString();
+    const stages = await this.saveStages(
+      grandTour.name,
+      grandTour.request,
+      plan.stages,
+      kept.length + 1,
+      at,
+    );
+    const area = grandTourTargets(this.options.airports.generatorPool(), grandTour.request).map(
+      (airport) => airport.ident,
+    );
+    const updated: GrandTour = {
+      ...grandTour,
+      updatedAt: at,
+      targets: area,
+      unreachable: plan.unreachable,
+      stages: [...kept.map((stage, index) => ({ ...stage, number: index + 1 })), ...stages],
+      replans: grandTour.replans + 1,
+    };
+    await this.grandLibrary().save(updated);
+    return this.grandView(updated);
+  }
+
+  /** Moves the grand tour to the trash; its stage tours stay in the library. */
+  async removeGrandTour(input: GrandTourIdInput): Promise<RemoveTourResult> {
+    const moved = await this.grandLibrary().remove(input.id, this.now());
+    if (!moved) throw this.noSuchGrandTour(input.id);
+    return { id: input.id, movedToTrash: true };
+  }
+
+  private planGrand(
+    request: GrandTourRequest,
+    visited: ReadonlySet<string>,
+    home?: string,
+  ): GrandTourPlan {
+    try {
+      return planGrandTour(this.options.airports.generatorPool(), request, visited, home);
+    } catch (error) {
+      if (error instanceof GrandTourError) {
+        throw new ApiError(
+          error.code === 'unknown-start' ? ApiErrorCode.notFound : ApiErrorCode.badGrandTour,
+          error.message,
+        );
+      }
+      throw error;
+    }
+  }
+
+  /** Each planned stage as a free-route tour, tagged with the grand tour's name. */
+  private async saveStages(
+    name: string,
+    request: GrandTourRequest,
+    plans: readonly GrandStagePlan[],
+    firstNumber: number,
+    plannedAt: string,
+  ): Promise<GrandStage[]> {
+    const aircraft = AircraftClasses[request.aircraftClass];
+    const last = firstNumber + plans.length - 1;
+    const tag = name.slice(0, TourLimit.maxTagLength);
+    const stages: GrandStage[] = [];
+    for (const [index, plan] of plans.entries()) {
+      const number = firstNumber + index;
+      const idents = plan.stops.map((stop) => stop.ident);
+      const skeleton = this.skeletonTour({
+        // Zero-padded, so the tour list sorts the parts in order: 01/24 … 24/24.
+        name: `${name} ${String(number).padStart(String(last).length, '0')}/${last}`.slice(
+          0,
+          TourLimit.maxNameLength,
+        ),
+        aircraft,
+        rules: defaultRules(aircraft.visualRules),
+        plannedAt,
+        source: TourSource.generator,
+        tags: [tag],
+        settings: {
+          avoidHubs: request.avoidHubs,
+          allowClosed: request.allowClosed,
+          allowMilitary: request.allowMilitary,
+          countries: [...request.countries],
+        },
+      });
+      const tour = this.reroute(skeleton, idents, { added: idents });
+      await this.library().create(tour);
+      stages.push({ number, tourId: tour.id, idents });
+    }
+    return stages;
+  }
+
+  private async grandView(grandTour: GrandTour): Promise<GrandTourView> {
+    const tours = await this.stageTours(grandTour);
+    const visited = await this.visitedAirports([]);
+    return grandTourProgress(grandTour, this.options.airports.generatorPool(), visited, tours);
+  }
+
+  private async stageTours(grandTour: GrandTour): Promise<Map<string, Tour>> {
+    const tours = new Map<string, Tour>();
+    for (const stage of grandTour.stages) {
+      const tour = await this.library().get(stage.tourId);
+      if (tour !== undefined) tours.set(stage.tourId, tour);
+    }
+    return tours;
+  }
+
+  /** The logbook's and the recorder's airports, and the given stages' completed legs. */
+  private async visitedAirports(stageTours: readonly Tour[]): Promise<Set<string>> {
+    const visited = new Set(this.options.visited === undefined ? [] : await this.options.visited());
+    for (const tour of stageTours) for (const ident of stageVisits(tour)) visited.add(ident);
+    return visited;
+  }
+
+  private async grandTour(id: string): Promise<GrandTour> {
+    const grandTour = await this.grandLibrary().get(id);
+    if (grandTour === undefined) throw this.noSuchGrandTour(id);
+    return grandTour;
+  }
+
+  private grandLibrary(): GrandTourLibrary {
+    const library = this.options.grandTours;
+    if (library === undefined || this.options.tours === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Grand tours are not available here.');
+    }
+    return library;
+  }
+
+  private noSuchGrandTour(id: string): ApiError {
+    return new ApiError(ApiErrorCode.noSuchGrandTour, `No grand tour ${id}.`);
   }
 
   /**
@@ -854,6 +1060,62 @@ export class TourApi {
     return { tour: copy, action: ImportAction.copied, warnings };
   }
 
+  /** An empty free-route tour, for `reroute` to fill with a route. */
+  private skeletonTour(options: {
+    readonly name: string;
+    readonly aircraft: AircraftClass;
+    readonly rules: TourRules;
+    readonly plannedAt: string;
+    readonly source: TourSource;
+    readonly tags?: readonly string[];
+    readonly description?: string;
+    readonly settings?: Partial<Tour['settings']>;
+  }): Tour {
+    const at = this.now().toISOString();
+    const { aircraft } = options;
+    return {
+      schemaVersion: TourFormat.schemaVersion,
+      id: this.newId(),
+      version: TourFormat.firstVersion,
+      name: options.name,
+      description: options.description ?? '',
+      type: TourType.free,
+      tags: [...(options.tags ?? [])],
+      favorite: false,
+      author: { name: null, source: options.source },
+      createdAt: at,
+      updatedAt: at,
+      aircraft: { classId: aircraft.id, profile: aircraft },
+      plannedAt: options.plannedAt,
+      settings: {
+        avoidHubs: aircraft.avoidHubs,
+        allowClosed: false,
+        allowMilitary: false,
+        countries: [],
+        legMinNm: aircraft.legNm.min,
+        legMaxNm: aircraft.legNm.max,
+        ...options.settings,
+      },
+      generation: null,
+      stops: [],
+      legs: [],
+      rules: options.rules,
+      sideLoops: [],
+      event: null,
+      totals: { totalNm: 0, flightMinutes: 0, days: 0 },
+      score: null,
+      warnings: [],
+      provenance: this.tourProvenance(),
+      progress: {
+        status: TourStatus.planned,
+        completedLegs: [],
+        legs: [],
+        startedAt: null,
+        completedAt: null,
+      },
+    };
+  }
+
   /**
    * A touch and go or a low pass is at an airport of the database: its
    * place, name and elevation come from there, whatever the caller sent.
@@ -1010,4 +1272,28 @@ export function compareVersions(a: string, b: string): number {
     if (difference !== 0) return difference;
   }
   return 0;
+}
+
+/** "UA: 138 airports" when the grand tour has no name of its own. */
+const GrandTourWord = 'airports';
+
+export interface GrandTourPreview extends GrandTourPlan, WithProvenance {
+  readonly request: GrandTourRequest;
+}
+
+/** The stored request: defaults filled in, codes in upper case. */
+function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
+  return {
+    countries: input.countries.map((code) => code.toUpperCase()),
+    regions: input.regions.map((code) => code.toUpperCase()),
+    aircraftClass: input.aircraftClass,
+    start: input.start.trim().toUpperCase(),
+    returnHome: input.returnHome,
+    stageLegs: input.stageLegs,
+    skipVisited: input.skipVisited,
+    onlyInstalledScenery: input.onlyInstalledScenery,
+    avoidHubs: input.avoidHubs ?? AircraftClasses[input.aircraftClass].avoidHubs,
+    allowClosed: input.allowClosed,
+    allowMilitary: input.allowMilitary,
+  };
 }

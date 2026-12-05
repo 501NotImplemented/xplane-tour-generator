@@ -6,6 +6,7 @@
 import { useRef, type KeyboardEvent } from 'react';
 import {
   BookOpen,
+  Flag,
   Languages,
   Map as MapIcon,
   Plane,
@@ -33,6 +34,7 @@ const PercentScale = 100;
 const SectionIcons: Readonly<Record<Section, LucideIcon>> = {
   [Section.plan]: Route,
   [Section.tours]: MapIcon,
+  [Section.grand]: Flag,
   [Section.catalog]: Library,
   [Section.fly]: Plane,
   [Section.flights]: BookOpen,

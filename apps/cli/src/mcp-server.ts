@@ -16,6 +16,10 @@ import {
   ApiError,
   ApiLimit,
   CopyTourInput,
+  CreateGrandTourInput,
+  GrandTourIdInput,
+  GrandTourRequestInput,
+  ReplanGrandTourInput,
   ImportLnmplnInput,
   ReverseTourInput,
   EditTourInput,
@@ -36,6 +40,7 @@ import {
   LnmplnFormat,
   TourLimit,
   type GeneratorAirport,
+  type GrandTourView,
   type RouteCandidate,
   type Tour,
 } from '@xtour/core';
@@ -277,6 +282,81 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.previewGrandTour,
+    {
+      title: 'Preview a grand tour',
+      description:
+        'A "visit every airport" tour of a country or its regions (ISO 3166-2, e.g. UA-46) for ' +
+        'an aircraft class: how many airports match, how many are visited already, the ' +
+        'stages, legs, connecting stops, distance and flying time, and the regions with ' +
+        'their airport counts. Nothing is saved; create_grand_tour saves it.',
+      inputSchema: GrandTourRequestInput,
+      annotations: reading,
+    },
+    (input) =>
+      answerLater(async () => {
+        const preview = await api.previewGrandTour(input);
+        return {
+          ...preview,
+          stages: preview.stages.map((stage) => stage.stops.map((s) => s.ident)),
+        };
+      }),
+  );
+
+  server.registerTool(
+    ToolName.createGrandTour,
+    {
+      title: 'Create a grand tour',
+      description:
+        'Plans the grand tour (nearest neighbour and 2-opt order, connecting stops where ' +
+        'targets are farther apart than a leg) and saves every stage as a tour of the library, ' +
+        'tagged with the grand tour name. Returns the grand tour with its progress.',
+      inputSchema: CreateGrandTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => slimGrand(await api.createGrandTour(input))),
+  );
+
+  server.registerTool(
+    ToolName.listGrandTours,
+    {
+      title: 'List grand tours',
+      description: 'Grand tours, newest first, with their countries, targets and stages.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(() => api.listGrandTours()),
+  );
+
+  server.registerTool(
+    ToolName.getGrandTour,
+    {
+      title: 'Get grand tour',
+      description:
+        'Progress of a grand tour: airports visited (logbook, recorder, flown stages), in the ' +
+        'stage being flown and remaining, counts per region, and each stage with its tour id ' +
+        'and completed legs.',
+      inputSchema: GrandTourIdInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => slimGrand(await api.getGrandTour(input))),
+  );
+
+  server.registerTool(
+    ToolName.replanGrandTour,
+    {
+      title: 'Re-plan a grand tour',
+      description:
+        'Plans the airports not visited yet again, from `from` or where the last stage being ' +
+        'flown ends: stages not started are replaced (their tours go to the trash), stages ' +
+        'flown or being flown stay.',
+      inputSchema: ReplanGrandTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => slimGrand(await api.replanGrandTour(input))),
+  );
+
+  server.registerTool(
     ToolName.exportTour,
     {
       title: 'Export tour',
@@ -366,5 +446,13 @@ export function slim(result: GenerateCandidatesResult) {
       ...candidate,
       airports: candidate.airports.map(slimAirport),
     })),
+  };
+}
+
+/** A grand tour without the targets' places: idents, regions and status are enough. */
+export function slimGrand(view: GrandTourView) {
+  return {
+    ...view,
+    targets: view.targets.map(({ ident, region, status }) => ({ ident, region, status })),
   };
 }

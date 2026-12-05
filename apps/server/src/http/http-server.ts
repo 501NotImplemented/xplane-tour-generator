@@ -35,6 +35,7 @@ import {
   type MetarAirport,
   type ReportingLegEnd,
   type SightsLeg,
+  type GrandTourLibrary,
   type TourApiOptions,
   type TourLibrary,
   CatalogService,
@@ -98,6 +99,8 @@ export interface HttpServerServices {
   readonly fmsFolder?: () => string | undefined;
   /** Little Navmap's plan folder, and opening a plan there. */
   readonly littleNavmapFolder?: TourApiOptions['littleNavmapFolder'];
+  /** Grand tours (plan, section 3.10); absent: not offered. */
+  readonly grandTours?: GrandTourLibrary;
   readonly openPlan?: TourApiOptions['openPlan'];
   /** Online lookups (tour pictures); absent in tests and offline use. */
   readonly findPicture?: TourApiOptions['findPicture'];
@@ -178,6 +181,12 @@ export async function createHttpServer(services: HttpServerServices) {
       ? {}
       : { littleNavmapFolder: services.littleNavmapFolder }),
     ...(services.openPlan === undefined ? {} : { openPlan: services.openPlan }),
+    ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
+    ...(services.flights === undefined
+      ? {}
+      : {
+          visited: async () => (await services.flights?.pilotHistory())?.visited ?? [],
+        }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
   });
   const app = Fastify({

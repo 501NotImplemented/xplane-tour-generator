@@ -56,6 +56,9 @@ import {
   selfReportPath,
   tourPath,
   type CheckFinding,
+  type GrandTourPlan,
+  type GrandTourRequest,
+  type GrandTourView,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -112,6 +115,24 @@ export async function send<T>(method: string, path: string, body?: unknown): Pro
     init.body = JSON.stringify(body);
   }
   return (await expectOk(await fetch(path, init))).json() as Promise<T>;
+}
+
+/** What the grand tour form sends; the server fills in what is left out. */
+export type GrandTourRequestBody = Omit<GrandTourRequest, 'avoidHubs'> & {
+  readonly avoidHubs?: boolean;
+};
+
+export interface GrandTourPreview extends GrandTourPlan {
+  readonly request: GrandTourRequest;
+}
+
+export interface GrandTourSummary {
+  readonly id: string;
+  readonly name: string;
+  readonly countries: readonly string[];
+  readonly targets: number;
+  readonly stages: number;
+  readonly updatedAt: string;
 }
 
 export interface TourListing {
@@ -392,6 +413,21 @@ export const api = {
     readonly name?: string;
   }): Promise<{ tour: Tour; warnings: ImportWarning[] }> =>
     send('POST', ApiPath.tourImportLnmpln, input),
+
+  // Grand tours (plan, section 3.10).
+  grandTourPreview: async (request: GrandTourRequestBody): Promise<GrandTourPreview> =>
+    send('POST', ApiPath.grandTourPreview, request),
+  createGrandTour: async (
+    request: GrandTourRequestBody & { readonly name?: string },
+  ): Promise<GrandTourView> => send('POST', ApiPath.grandTours, request),
+  grandTours: async (): Promise<{ grandTours: GrandTourSummary[] }> =>
+    send('GET', ApiPath.grandTours),
+  grandTour: async (id: string): Promise<GrandTourView> =>
+    send('GET', ApiPath.grandTour.replace(':id', encodeURIComponent(id))),
+  replanGrandTour: async (id: string): Promise<GrandTourView> =>
+    send('POST', ApiPath.grandTourReplan.replace(':id', encodeURIComponent(id)), {}),
+  removeGrandTour: async (id: string): Promise<unknown> =>
+    send('DELETE', ApiPath.grandTour.replace(':id', encodeURIComponent(id))),
 
   /** Address of the tour's printable booklet page. */
   bookletUrl: (id: string, language: string): string => bookletPagePath(id, language),

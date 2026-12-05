@@ -22,6 +22,8 @@ export interface GeneratorAirport {
   readonly closed: boolean;
   /** ISO 3166-1 alpha-2 */
   readonly isoCountry: string | null;
+  /** ISO 3166-2 (OurAirports' `iso_region`); absent when unmatched. */
+  readonly isoRegion?: string;
   /** OurAirports type; null when unmatched. */
   readonly airportType: string | null;
   readonly scheduledService: boolean;

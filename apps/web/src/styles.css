@@ -1576,3 +1576,95 @@ dialog.fly-leg label:not(.choice) {
   text-align: left;
   font-weight: 600;
 }
+
+/* Grand tour: the form, the preview and the progress of its parts. */
+.grand-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+}
+
+.grand-form .wide {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.grand-form input.ident {
+  width: 6rem;
+  text-transform: uppercase;
+}
+
+.grand-preview,
+.grand-progress {
+  margin: 0.75rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.grand-progress progress {
+  width: 100%;
+}
+
+.grand-regions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  border: none;
+  padding: 0;
+}
+
+.grand-regions legend,
+.grand-regions p {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.grand-list,
+.grand-region-list,
+.grand-legend {
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0;
+}
+
+.grand-region-list,
+.grand-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.grand-legend li::before {
+  content: '';
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin-right: 0.35rem;
+  border-radius: 50%;
+}
+
+.grand-legend .status-visited::before {
+  background: #2f9e44;
+}
+
+.grand-legend .status-planned::before {
+  background: #c2187a;
+}
+
+.grand-legend .status-remaining::before {
+  background: #8a96a3;
+}
+
+.grand-parts {
+  padding-left: 1.5rem;
+}
+
+.grand-parts li.current {
+  font-weight: 600;
+}
+
+.grand-parts li.done {
+  color: var(--muted, inherit);
+}

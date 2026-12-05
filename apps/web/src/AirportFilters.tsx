@@ -183,7 +183,10 @@ export function AirportFilters({
  * knows every ISO code; OurAirports' English name is the fallback) and
  * sorted by that name.
  */
-function useCountryOptions(language: string, refreshedAt: string | undefined): CountrySummary[] {
+export function useCountryOptions(
+  language: string,
+  refreshedAt: string | undefined,
+): CountrySummary[] {
   const [countries, setCountries] = useState<CountrySummary[]>([]);
   useEffect(() => {
     void api

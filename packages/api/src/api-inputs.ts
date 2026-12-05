@@ -10,6 +10,7 @@ import {
   AircraftClassId,
   CoverFormat,
   GeneratorLimit,
+  GrandTourLimit,
   LnmplnFormat,
   RouteTopology,
   seedFromText,
@@ -402,3 +403,72 @@ export const EditTourInput = z.object({
     ),
 });
 export type EditTourInput = z.output<typeof EditTourInput>;
+
+// --- grand tours (plan, section 3.10) ----------------------------------------
+
+const RegionCode = z
+  .string()
+  .trim()
+  .toUpperCase()
+  .regex(/^[A-Z]{2}-[A-Z0-9-]{1,6}$/)
+  .describe('ISO 3166-2 region code as OurAirports gives it, e.g. UA-46 or US-AK');
+
+export const GrandTourRequestInput = z.object({
+  countries: z
+    .array(CountryCode)
+    .min(1)
+    .max(GrandTourLimit.maxCountries)
+    .describe('The area: every matching airport of these countries'),
+  regions: z
+    .array(RegionCode)
+    .max(GrandTourLimit.maxRegions)
+    .default([])
+    .describe(
+      'Only these regions of the countries; airports without a known region are left out then',
+    ),
+  aircraftClass: AircraftClass,
+  start: Ident.describe('The home base: the first stage starts there'),
+  returnHome: z.boolean().default(false).describe('The last stage ends back at the start'),
+  stageLegs: z
+    .number()
+    .int()
+    .min(GrandTourLimit.minStageLegs)
+    .max(GrandTourLimit.maxStageLegs)
+    .default(GrandTourLimit.defaultStageLegs)
+    .describe('Legs per stage; each stage is a tour of its own'),
+  skipVisited: z
+    .boolean()
+    .default(true)
+    .describe('Leave out airports already visited (logbook and recorded flights)'),
+  onlyInstalledScenery: z
+    .boolean()
+    .default(false)
+    .describe('Only airports with a custom scenery pack installed'),
+  avoidHubs: z.boolean().optional().describe("Leave out large hubs; default: the class's own"),
+  allowClosed: z.boolean().default(false),
+  allowMilitary: z.boolean().default(false),
+});
+export type GrandTourRequestInput = z.output<typeof GrandTourRequestInput>;
+
+export const CreateGrandTourInput = GrandTourRequestInput.extend({
+  name: z
+    .string()
+    .trim()
+    .min(1)
+    .max(GrandTourLimit.maxNameLength)
+    .optional()
+    .describe('Name of the grand tour; its stages are named after it'),
+  plannedAt: Instant.optional().describe('Departure of the first stage, ISO 8601; default now'),
+});
+export type CreateGrandTourInput = z.output<typeof CreateGrandTourInput>;
+
+export const GrandTourIdInput = z.object({ id: TourId.describe('The grand tour id') });
+export type GrandTourIdInput = z.output<typeof GrandTourIdInput>;
+
+export const ReplanGrandTourInput = GrandTourIdInput.extend({
+  from: Ident.optional().describe(
+    'Where the new stages start; default: where the last stage being flown ends, ' +
+      'or the home base',
+  ),
+});
+export type ReplanGrandTourInput = z.output<typeof ReplanGrandTourInput>;

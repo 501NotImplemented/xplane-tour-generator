@@ -4,6 +4,7 @@ import { CommonKey } from '@xtour/core';
 export const Section = {
   plan: 'plan',
   tours: 'tours',
+  grand: 'grand',
   catalog: 'catalog',
   fly: 'fly',
   flights: 'flights',
@@ -15,6 +16,7 @@ export type Section = (typeof Section)[keyof typeof Section];
 export const SectionLabels: Readonly<Record<Section, CommonKey>> = {
   [Section.plan]: CommonKey.shellPlan,
   [Section.tours]: CommonKey.shellTours,
+  [Section.grand]: CommonKey.shellGrand,
   [Section.catalog]: CommonKey.shellCatalog,
   [Section.fly]: CommonKey.shellFly,
   [Section.flights]: CommonKey.shellFlights,

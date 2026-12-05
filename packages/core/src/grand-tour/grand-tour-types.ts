@@ -1,0 +1,95 @@
+/**
+ * The Country Grand Tour (plan, section 3.10): every airport of an area
+ * that matches the filters, split into stages. Each stage is an ordinary
+ * tour of the library; the grand tour keeps the area, the filter and the
+ * ordered stages, and works out the progress from the airports visited.
+ */
+import type { AircraftClassId } from '../generator/generator.constants';
+import type { GrandTargetStatus, GrandTourFormat } from './grand-tour.constants';
+
+/** What the pilot asks for. */
+export interface GrandTourRequest {
+  /** ISO 3166-1 alpha-2. */
+  readonly countries: readonly string[];
+  /** ISO 3166-2 codes (OurAirports' `iso_region`); empty: the whole countries. */
+  readonly regions: readonly string[];
+  readonly aircraftClass: AircraftClassId;
+  /** The home base: where the first stage starts. */
+  readonly start: string;
+  /** The last stage ends back at the start. */
+  readonly returnHome: boolean;
+  readonly stageLegs: number;
+  /** Airports already visited are left out of the targets. */
+  readonly skipVisited: boolean;
+  /** Only airports with a custom scenery pack installed. */
+  readonly onlyInstalledScenery: boolean;
+  readonly avoidHubs: boolean;
+  readonly allowClosed: boolean;
+  readonly allowMilitary: boolean;
+}
+
+/** One stop of the planned route. */
+export interface GrandRouteStop {
+  readonly ident: string;
+  /** A stop on the way between two targets that are too far apart. */
+  readonly connector: boolean;
+}
+
+export interface GrandStagePlan {
+  /** The stage's airports in order, its start included. */
+  readonly stops: readonly GrandRouteStop[];
+  readonly distanceNm: number;
+}
+
+/** What planning gives: shown before anything is saved. */
+export interface GrandTourPlan {
+  /** Every airport of the area by the filter, visited ones included. */
+  readonly area: readonly string[];
+  /** The airports this plan flies to (not visited, reachable). */
+  readonly targets: readonly string[];
+  /** Targets left out because they were visited already. */
+  readonly skippedVisited: number;
+  /** Targets no connecting stops reach within the aircraft's leg length. */
+  readonly unreachable: readonly string[];
+  readonly stages: readonly GrandStagePlan[];
+  readonly legs: number;
+  readonly connectors: number;
+  readonly distanceNm: number;
+  /** At the class's cruise speed, without taxi or climb. */
+  readonly flightMinutes: number;
+  /** Target airports by region code, for the area's overview. */
+  readonly regions: readonly { readonly code: string; readonly count: number }[];
+}
+
+export interface GrandStage {
+  readonly number: number;
+  /** The stage's tour in the library. */
+  readonly tourId: string;
+  readonly idents: readonly string[];
+}
+
+/** The stored grand tour (`grand-tours/<id>.json`). */
+export interface GrandTour {
+  readonly format: typeof GrandTourFormat.name;
+  readonly formatVersion: number;
+  readonly id: string;
+  readonly name: string;
+  readonly createdAt: string;
+  readonly updatedAt: string;
+  readonly request: GrandTourRequest;
+  /** Every airport of the area by the filter when last planned, visited ones included. */
+  readonly targets: readonly string[];
+  readonly unreachable: readonly string[];
+  readonly stages: readonly GrandStage[];
+  /** How many times the unflown stages were planned again. */
+  readonly replans: number;
+}
+
+export interface GrandTarget {
+  readonly ident: string;
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly region: string | null;
+  readonly status: GrandTargetStatus;
+}

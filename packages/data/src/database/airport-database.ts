@@ -206,7 +206,7 @@ export class AirportDatabase {
         `SELECT a.id, a.ident, a.name, a.latitude, a.longitude, a.elevation_ft, a.kind, a.closed,
                 a.iso_country, a.installed_scenery, a.gateway_3d, o.type AS airport_type,
                 coalesce(o.scheduled_service, 0) AS scheduled_service,
-                o.name AS ourairports_name, o.keywords
+                o.name AS ourairports_name, o.keywords, o.iso_region
          FROM airports a LEFT JOIN ourairports o ON o.id = a.ourairports_id
          WHERE a.effective = 1 AND a.kind = 'land'`,
       )
@@ -219,6 +219,7 @@ export class AirportDatabase {
       kind: row.kind,
       closed: row.closed === 1,
       isoCountry: row.iso_country,
+      ...(row.iso_region === null ? {} : { isoRegion: row.iso_region }),
       airportType: row.airport_type,
       scheduledService: row.scheduled_service === 1,
       installedScenery: row.installed_scenery === 1,
@@ -526,6 +527,7 @@ interface PoolRow {
   scheduled_service: number;
   ourairports_name: string | null;
   keywords: string | null;
+  iso_region: string | null;
 }
 
 interface MapRow {

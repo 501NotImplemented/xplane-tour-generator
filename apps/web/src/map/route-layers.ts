@@ -5,7 +5,7 @@
  */
 import type { GeoJSONSource, LngLatBoundsLike, Map as MapLibreMap } from 'maplibre-gl';
 import type { FeatureCollection, LineString, Point } from 'geojson';
-import type { RouteLeg } from '@xtour/core';
+import { GrandTargetStatus, type RouteLeg } from '@xtour/core';
 
 /** What the map draws: airports in order, legs with their alternates (a candidate or a tour). */
 export interface DrawnRoute {
@@ -16,6 +16,13 @@ export interface DrawnRoute {
     readonly longitude: number;
   }[];
   readonly legs: readonly Pick<RouteLeg, 'alternates'>[];
+  /** A grand tour's target airports, coloured by status (visited, planned, remaining). */
+  readonly targets?: readonly {
+    readonly ident: string;
+    readonly latitude: number;
+    readonly longitude: number;
+    readonly status: GrandTargetStatus;
+  }[];
 }
 import { MapColor, MapLabel, RouteStyle } from './map.constants';
 
@@ -23,9 +30,11 @@ export const RouteSourceId = {
   line: 'route-line',
   stops: 'route-stops',
   alternates: 'route-alternates',
+  targets: 'route-targets',
 } as const;
 
 export const RouteLayerId = {
+  targets: 'route-targets',
   line: 'route-line',
   alternates: 'route-alternates',
   stops: 'route-stops',
@@ -36,6 +45,7 @@ export interface RouteFeatures {
   readonly line: FeatureCollection<LineString>;
   readonly stops: FeatureCollection<Point, { label: string; ident: string }>;
   readonly alternates: FeatureCollection<Point, { ident: string }>;
+  readonly targets: FeatureCollection<Point, { ident: string; status: GrandTargetStatus }>;
 }
 
 const empty = <G extends LineString | Point, P>(): FeatureCollection<G, P> => ({
@@ -50,7 +60,7 @@ const empty = <G extends LineString | Point, P>(): FeatureCollection<G, P> => ({
  */
 export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures {
   if (candidate === undefined) {
-    return { line: empty(), stops: empty(), alternates: empty() };
+    return { line: empty(), stops: empty(), alternates: empty(), targets: empty() };
   }
   const coordinates = candidate.airports.map((airport) => [airport.longitude, airport.latitude]);
   const seen = new Set<string>();
@@ -85,14 +95,24 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
     },
     stops: { type: 'FeatureCollection', features: stops },
     alternates: { type: 'FeatureCollection', features: alternates },
+    targets: {
+      type: 'FeatureCollection',
+      features: (candidate.targets ?? []).map((target) => ({
+        type: 'Feature',
+        geometry: { type: 'Point', coordinates: [target.longitude, target.latitude] },
+        properties: { ident: target.ident, status: target.status },
+      })),
+    },
   };
 }
 
 /** West, south, east and north of the route and its alternates. */
 export function routeBounds(features: RouteFeatures): LngLatBoundsLike | undefined {
-  const points = [...features.stops.features, ...features.alternates.features].map(
-    (feature) => feature.geometry.coordinates,
-  );
+  const points = [
+    ...features.stops.features,
+    ...features.alternates.features,
+    ...features.targets.features,
+  ].map((feature) => feature.geometry.coordinates);
   if (points.length === 0) return undefined;
   const longitudes = points.map(([longitude]) => longitude as number);
   const latitudes = points.map(([, latitude]) => latitude as number);
@@ -108,6 +128,25 @@ export function addRouteLayers(map: MapLibreMap): void {
   for (const id of Object.values(RouteSourceId)) {
     map.addSource(id, { type: 'geojson', data: empty() });
   }
+  map.addLayer({
+    id: RouteLayerId.targets,
+    type: 'circle',
+    source: RouteSourceId.targets,
+    paint: {
+      'circle-color': [
+        'match',
+        ['get', 'status'],
+        GrandTargetStatus.visited,
+        MapColor.targetVisited,
+        GrandTargetStatus.planned,
+        MapColor.route,
+        MapColor.targetRemaining,
+      ],
+      'circle-radius': RouteStyle.targetRadius,
+      'circle-stroke-color': MapColor.stroke,
+      'circle-stroke-width': RouteStyle.alternateStrokeWidth,
+    },
+  });
   map.addLayer({
     id: RouteLayerId.line,
     type: 'line',
@@ -167,6 +206,7 @@ export function setRoute(
   map.getSource<GeoJSONSource>(RouteSourceId.line)?.setData(features.line);
   map.getSource<GeoJSONSource>(RouteSourceId.stops)?.setData(features.stops);
   map.getSource<GeoJSONSource>(RouteSourceId.alternates)?.setData(features.alternates);
+  map.getSource<GeoJSONSource>(RouteSourceId.targets)?.setData(features.targets);
   const bounds = routeBounds(features);
   if (bounds !== undefined) map.fitBounds(bounds, { padding: RouteStyle.fitPadding, animate });
 }

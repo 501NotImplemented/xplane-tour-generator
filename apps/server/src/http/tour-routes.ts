@@ -9,6 +9,10 @@ import {
   ApiError,
   ApiErrorCode,
   CopyTourInput,
+  CreateGrandTourInput,
+  GrandTourIdInput,
+  GrandTourRequestInput,
+  ReplanGrandTourInput,
   ReverseTourInput,
   FindTourPictureInput,
   EditTourInput,
@@ -46,6 +50,8 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.badPlan]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchLeg]: HttpStatus.notFound,
   [ApiErrorCode.noLittleNavmap]: HttpStatus.conflict,
+  [ApiErrorCode.badGrandTour]: HttpStatus.unprocessable,
+  [ApiErrorCode.noSuchGrandTour]: HttpStatus.notFound,
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
@@ -200,6 +206,45 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       ImportLnmplnInput,
       (request) => request.body,
       (input) => api.importLnmpln(input),
+    ),
+  );
+
+  // Grand tours (plan, section 3.10).
+  app.get(ApiPath.grandTours, async () => api.listGrandTours());
+  app.post(
+    ApiPath.grandTourPreview,
+    handle(
+      GrandTourRequestInput,
+      (request) => request.body,
+      (input) => api.previewGrandTour(input),
+    ),
+  );
+  app.post(
+    ApiPath.grandTours,
+    handle(
+      CreateGrandTourInput,
+      (request) => request.body,
+      (input) => api.createGrandTour(input),
+    ),
+  );
+  app.get(
+    ApiPath.grandTour,
+    handle(
+      GrandTourIdInput,
+      (request) => request.params,
+      (input) => api.getGrandTour(input),
+    ),
+  );
+  app.post(
+    ApiPath.grandTourReplan,
+    handle(ReplanGrandTourInput, withId, (input) => api.replanGrandTour(input)),
+  );
+  app.delete(
+    ApiPath.grandTour,
+    handle(
+      GrandTourIdInput,
+      (request) => request.params,
+      (input) => api.removeGrandTour(input),
     ),
   );
 

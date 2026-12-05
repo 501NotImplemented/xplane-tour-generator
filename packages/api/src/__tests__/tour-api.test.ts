@@ -19,6 +19,7 @@ import { GenerateCandidatesInput, SaveTourInput, UpdateTourInput } from '../api-
 import { ProvenanceKind } from '../provenance';
 import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
+import { GrandTourLibrary } from '../grand-tour-library';
 import { readPackage, writePackage } from '../tour-package';
 
 /** A 900 m grass strip; a grid of them 0.5° apart around 49°N 30°E. */
@@ -697,5 +698,106 @@ describe('tour API', () => {
     await expect(
       api.saveTour({ name: 'x', rank: 1 } as Parameters<TourApi['saveTour']>[0]),
     ).rejects.toMatchObject({ code: ApiErrorCode.noTourStore });
+  });
+});
+
+describe('grand tours', () => {
+  async function withGrandTours(visited: readonly string[] = []) {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-grand-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    let tick = 0;
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      visited: async () => visited,
+      now: () => new Date(now.getTime() + (tick += 1) * 1000),
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    return { api, library };
+  }
+  const request = {
+    countries: ['ua'],
+    regions: [],
+    aircraftClass: AircraftClassId.lightPiston,
+    start: 'g00',
+    returnHome: false,
+    stageLegs: 10,
+    skipVisited: true,
+    onlyInstalledScenery: false,
+    allowClosed: false,
+    allowMilitary: false,
+  };
+
+  it('previews, then saves every part as a tour', async () => {
+    const { api, library } = await withGrandTours(['G11']);
+    const preview = await api.previewGrandTour(request);
+    // 100 fields, the start and the visited one left out, the military one not usable.
+    expect(preview.area).toHaveLength(99);
+    expect(preview.targets).toHaveLength(98);
+    expect(preview.skippedVisited).toBe(1);
+    expect(preview.stages).toHaveLength(10);
+    expect(preview.request.start).toBe('G00');
+    expect((await library.list()).tours).toHaveLength(0);
+
+    const view = await api.createGrandTour({ ...request, name: 'Every field' });
+    expect(view.grandTour.stages).toHaveLength(10);
+    expect(view.counts).toMatchObject({ total: 99, visited: 1 });
+    expect(view.currentStage).toBe(1);
+    const tours = (await library.list()).tours;
+    expect(tours).toHaveLength(10);
+    const first = present(await library.get(present(view.grandTour.stages[0]).tourId));
+    expect(first.name).toBe('Every field 01/10');
+    expect(first.tags).toEqual(['Every field']);
+    expect(first.stops.map((stop) => stop.ident)).toEqual(view.grandTour.stages[0]?.idents);
+    expect((await api.listGrandTours()).grandTours).toEqual([
+      expect.objectContaining({ name: 'Every field', targets: 99, stages: 10 }),
+    ]);
+    expect((await api.getGrandTour({ id: view.grandTour.id })).counts.planned).toBeGreaterThan(0);
+  });
+
+  it('re-plans the parts not started and keeps the ones being flown', async () => {
+    const { api, library } = await withGrandTours();
+    const view = await api.createGrandTour(request);
+    const [first, second] = view.grandTour.stages;
+    const firstTour = present(await library.get(present(first).tourId));
+    await library.update({
+      ...firstTour,
+      progress: {
+        ...firstTour.progress,
+        status: 'in-progress',
+        completedLegs: [0, 1],
+      },
+    });
+    const replanned = await api.replanGrandTour({ id: view.grandTour.id });
+    expect(replanned.grandTour.replans).toBe(1);
+    expect(replanned.grandTour.stages[0]).toEqual(first);
+    // The second part was not started: its tour went to the trash.
+    expect(await library.get(present(second).tourId)).toBeUndefined();
+    expect(replanned.grandTour.stages[1]?.idents[0]).toBe(present(first).idents.at(-1));
+    const newAirports = replanned.grandTour.stages
+      .slice(1)
+      .flatMap((stage) => stage.idents.slice(1));
+    for (const ident of present(first).idents) expect(newAirports).not.toContain(ident);
+    // Two legs flown: two targets (the start is not one).
+    expect(replanned.counts.visited).toBe(2);
+
+    await api.removeGrandTour({ id: view.grandTour.id });
+    expect((await api.listGrandTours()).grandTours).toEqual([]);
+    await expect(api.getGrandTour({ id: view.grandTour.id })).rejects.toMatchObject({
+      code: ApiErrorCode.noSuchGrandTour,
+    });
+    // Its parts stay in the library.
+    expect(await library.get(present(first).tourId)).toBeDefined();
+  });
+
+  it('refuses an unknown start and an area without airports', async () => {
+    const { api } = await withGrandTours();
+    await expect(api.previewGrandTour({ ...request, start: 'NONE' })).rejects.toMatchObject({
+      code: ApiErrorCode.notFound,
+    });
+    await expect(api.createGrandTour({ ...request, countries: ['PL'] })).rejects.toMatchObject({
+      code: ApiErrorCode.badGrandTour,
+    });
   });
 });

@@ -64,6 +64,9 @@ export const MapColor = {
   otherAirspace: '#7b6f9e',
   sight: '#2f855a',
   reportingPoint: '#1a365d',
+  /** A grand tour's targets: visited, and still to visit (planned ones take the route colour). */
+  targetVisited: '#2f9e44',
+  targetRemaining: '#8a96a3',
 } as const;
 
 /** What an opened leg passes, on the map. */
@@ -92,6 +95,8 @@ export const RouteStyle = {
   stopStrokeWidth: 2,
   alternateRadius: 7,
   alternateStrokeWidth: 2,
+  /** A grand tour's target airport. */
+  targetRadius: 5,
   labelSize: 13,
   labelHaloWidth: 2,
   labelOffset: [0.9, 0] as [number, number],
