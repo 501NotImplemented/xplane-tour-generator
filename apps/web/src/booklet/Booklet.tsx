@@ -36,6 +36,8 @@ import { ChartLinks } from '../ChartLinks';
 import { AircraftClassKeys } from '../generator-form';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from '../route-description';
 import { formatVariation, frequencyLabel, legAltitude, runwaySurfaceKey } from '../leg-view';
+import { RuleList } from '../RuleList';
+import { legRuleLines, tourRuleLines } from '../rule-text';
 import { RouteMapSvg } from './RouteMapSvg';
 import './booklet.css';
 
@@ -221,6 +223,10 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
         {tour.description !== '' && <p className="description">{tour.description}</p>}
         <h3>{t(BookletKey.overviewHowTitle)}</h3>
         <p>{t(BookletKey.overviewHow)}</p>
+        <RuleList
+          lines={tourRuleLines(tour.rules, language)}
+          heading={<h3>{tc(CommonKey.rulesTitle)}</h3>}
+        />
       </section>
 
       <section className="sheet">
@@ -483,6 +489,10 @@ function LegCard({
           ? t(BookletKey.legEasy)
           : factors.map((factor) => t(FactorKeys[factor])).join(' ')}
       </p>
+      <RuleList
+        lines={legRuleLines(leg, language)}
+        heading={<p className="rule-heading">{tc(CommonKey.rulesLegTitle)}</p>}
+      />
       {airportsShown.map((ident) => (
         <AirportBlock
           key={ident}

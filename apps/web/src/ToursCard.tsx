@@ -41,6 +41,8 @@ import {
 } from './tour-list-view';
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
+import { RuleList } from './RuleList';
+import { legRuleLines, tourRuleLines } from './rule-text';
 import { tourDescription } from './route-description';
 import {
   describedTour,
@@ -786,6 +788,11 @@ function TourEditor({
         </button>
       </form>
 
+      <RuleList
+        lines={tourRuleLines(tour.rules, i18n.language)}
+        heading={<h4>{t(CommonKey.rulesTitle)}</h4>}
+      />
+
       <h4>{t(CommonKey.toursLegs)}</h4>
       <LegTable
         legs={tour.legs}
@@ -796,62 +803,68 @@ function TourEditor({
           return outcome === undefined ? undefined : `leg-${outcome}`;
         }}
         details={(leg, index) => (
-          <p className="leg-actions">
-            {results.has(index) && (
-              <strong className={`leg-result ${results.get(index)?.outcome ?? ''}`}>
-                {' '}
-                {legResultText(results.get(index) as LegProgress, t)}
-              </strong>
-            )}
-            {(results.get(index)?.outcome ?? LegOutcome.failed) === LegOutcome.failed && (
-              <>
-                {' '}
-                <button
-                  type="button"
-                  disabled={busy}
-                  onClick={async () => {
-                    const confirmed = await confirm({
-                      message: t(CommonKey.toursMarkFlownConfirm, { from: leg.from, to: leg.to }),
-                      action: t(CommonKey.toursMarkFlown),
-                    });
-                    if (!confirmed) return;
-                    void run(async () => onChanged(await api.selfReportLeg(tour.id, index)));
-                  }}
-                >
-                  {t(CommonKey.toursMarkFlown)}
-                </button>
-              </>
-            )}
-            {simulatorConnected && (
-              <>
-                {' '}
-                <button
-                  type="button"
-                  disabled={busy}
-                  onClick={() =>
-                    void run(async () => {
-                      const loaded = await api.loadLeg(tour.id, index);
-                      onMessage({ text: t(CommonKey.toursLegLoaded, { ...loaded }) });
-                    })
-                  }
-                >
-                  {t(CommonKey.toursLoadLeg)}
-                </button>
-              </>
-            )}
-            {canStartFlights && (
-              <>
-                {' '}
-                <button
-                  type="button"
-                  disabled={busy}
-                  onClick={() => setFlyTarget({ tourId: tour.id, index, leg })}
-                >
-                  {t(CommonKey.flyLegButton)}
-                </button>
-              </>
-            )}
-          </p>
+          <>
+            <RuleList
+              lines={legRuleLines(leg, i18n.language)}
+              heading={<p className="rule-heading">{t(CommonKey.rulesLegTitle)}</p>}
+            />
+            <p className="leg-actions">
+              {results.has(index) && (
+                <strong className={`leg-result ${results.get(index)?.outcome ?? ''}`}>
+                  {' '}
+                  {legResultText(results.get(index) as LegProgress, t)}
+                </strong>
+              )}
+              {(results.get(index)?.outcome ?? LegOutcome.failed) === LegOutcome.failed && (
+                <>
+                  {' '}
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={async () => {
+                      const confirmed = await confirm({
+                        message: t(CommonKey.toursMarkFlownConfirm, { from: leg.from, to: leg.to }),
+                        action: t(CommonKey.toursMarkFlown),
+                      });
+                      if (!confirmed) return;
+                      void run(async () => onChanged(await api.selfReportLeg(tour.id, index)));
+                    }}
+                  >
+                    {t(CommonKey.toursMarkFlown)}
+                  </button>
+                </>
+              )}
+              {simulatorConnected && (
+                <>
+                  {' '}
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() =>
+                      void run(async () => {
+                        const loaded = await api.loadLeg(tour.id, index);
+                        onMessage({ text: t(CommonKey.toursLegLoaded, { ...loaded }) });
+                      })
+                    }
+                  >
+                    {t(CommonKey.toursLoadLeg)}
+                  </button>
+                </>
+              )}
+              {canStartFlights && (
+                <>
+                  {' '}
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() => setFlyTarget({ tourId: tour.id, index, leg })}
+                  >
+                    {t(CommonKey.flyLegButton)}
+                  </button>
+                </>
+              )}
+            </p>
+          </>
         )}
       />
       {flyTarget !== undefined && (

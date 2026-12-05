@@ -460,5 +460,36 @@
       "transparent": "unmarked",
       "unknown": "unknown surface"
     }
+  },
+  "rules": {
+    "title": "Tour rules",
+    "legTitle": "Leg rules",
+    "fullStop": "A leg counts when the aircraft takes off from its departure airport and comes to a full stop at its destination (within {{radius}} NM of each).",
+    "inOrder": "Fly the legs in order.",
+    "anyOrder": "The legs may be flown in any order.",
+    "diversionCompleted": "A landing at one of the leg's alternates completes the leg, marked as a diversion.",
+    "diversionPartial": "A landing at one of the leg's alternates completes the leg, marked as a diversion (partial credit).",
+    "diversionRefly": "After a landing at an alternate the leg has to be flown again.",
+    "diversionNone": "A landing at an alternate does not complete the leg.",
+    "teleportFails": "Moving the aircraft (slew, map placement, reposition) in flight fails the leg.",
+    "teleportNoted": "Moving the aircraft in flight is recorded but does not fail the leg.",
+    "noted": "Pause, time acceleration and replay are recorded but do not fail a leg.",
+    "flightRules": "Fly under {{rules}} (not checked from the track).",
+    "validity": "Flights count from {{from}} to {{to}}.",
+    "validityFrom": "Flights count from {{from}}.",
+    "validityTo": "Flights count until {{to}}.",
+    "aircraftTypes": "Aircraft types allowed: {{types}}.",
+    "aircraftMtow": "Maximum takeoff weight up to {{kg}} kg.",
+    "aircraftCategories": "Aircraft categories: {{categories}} (not checked).",
+    "altitudeBetween": "Cruise between {{min}} and {{max}} ft.",
+    "altitudeAbove": "Cruise at or above {{min}} ft.",
+    "altitudeBelow": "Cruise at or below {{max}} ft.",
+    "altitudeHow": "The altitude is checked farther than {{nm}} NM from the leg's airports, with {{feet}} ft of slack; it is broken when it stays outside for more than {{seconds}} s.",
+    "speedLimit": "Below {{below}} ft, indicated airspeed no more than {{max}} kt ({{tolerance}} kt of slack, more than {{seconds}} s breaks it).",
+    "departureWindow": "Take off between {{from}} and {{to}}.",
+    "timeLimit": "From takeoff to landing in no more than {{minutes}} min.",
+    "touchdown": "Touch down at no more than {{fpm}} fpm.",
+    "waypoints": "Pass over: {{list}}.",
+    "routeString": "Planned route: {{route}} (not checked from the track)."
   }
 }

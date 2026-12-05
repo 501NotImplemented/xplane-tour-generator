@@ -356,6 +356,18 @@ body:has(.booklet) {
   color: var(--booklet-soft);
 }
 
+.booklet .rule-heading {
+  margin: 4px 0 0;
+  font-size: 9.5pt;
+  font-weight: 600;
+}
+
+.booklet .rule-list {
+  margin: 2px 0 6px;
+  padding-left: 16px;
+  font-size: 9.5pt;
+}
+
 /* ------------------------------------------------- checklist and sources */
 
 .booklet .checklist {
