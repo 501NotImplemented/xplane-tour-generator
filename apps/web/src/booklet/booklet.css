@@ -122,13 +122,6 @@ body:has(.booklet) {
   font-size: 9pt;
 }
 
-.booklet .mark {
-  margin-left: 1px;
-  font-family: var(--figures);
-  font-size: 6.5pt;
-  color: var(--booklet-soft);
-}
-
 /* ---------------------------------------------------------------- cover */
 
 .booklet .cover-kicker {

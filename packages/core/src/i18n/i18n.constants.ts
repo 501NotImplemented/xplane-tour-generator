@@ -572,7 +572,6 @@ export const BookletKey = {
   checklistNotes: 'checklist.notes',
   sourcesTitle: 'sources.title',
   sourcesDisclaimer: 'sources.disclaimer',
-  sourcesMarks: 'sources.marks',
   sourcesAirports: 'sources.airports',
   sourcesMagnetic: 'sources.magnetic',
   sourcesTimes: 'sources.times',

@@ -146,10 +146,6 @@ export function Booklet({ tourId }: { tourId: string }) {
   return <BookletPages loaded={loaded} onMapReady={onMapReady} />;
 }
 
-function Mark({ kind }: { kind: 'S' | 'C' }) {
-  return <sup className="mark">{kind}</sup>;
-}
-
 function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () => void }) {
   const { t, i18n } = useTranslation(I18nNamespace.booklet);
   const { t: tc } = useTranslation();
@@ -253,31 +249,24 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
               <th scope="col">{t(BookletKey.tableRoute)}</th>
               <th scope="col" className="number">
                 {t(BookletKey.tableDistance)}
-                <Mark kind="C" />
               </th>
               <th scope="col" className="number">
                 {t(BookletKey.tableCourseTrue)}
-                <Mark kind="C" />
               </th>
               <th scope="col" className="number">
                 {t(BookletKey.tableCourseMagnetic)}
-                <Mark kind="C" />
               </th>
               <th scope="col" className="number">
                 {t(BookletKey.tableVariation)}
-                <Mark kind="C" />
               </th>
               <th scope="col" className="number">
                 {t(BookletKey.tableTime)}
-                <Mark kind="C" />
               </th>
               <th scope="col" className="number">
                 {t(BookletKey.tableAltitude)}
-                <Mark kind="C" />
               </th>
               <th scope="col" className="number">
                 {t(BookletKey.tableDifficulty)}
-                <Mark kind="C" />
               </th>
             </tr>
           </thead>
@@ -339,12 +328,8 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
               <th scope="col">{t(BookletKey.aircraftClass)}</th>
               <th scope="col" className="number">
                 {t(BookletKey.aircraftTime)}
-                <Mark kind="C" />
               </th>
-              <th scope="col">
-                {t(BookletKey.aircraftFit)}
-                <Mark kind="C" />
-              </th>
+              <th scope="col">{t(BookletKey.aircraftFit)}</th>
             </tr>
           </thead>
           <tbody>
@@ -393,7 +378,6 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
       <section className="sheet sources">
         <h2>{t(BookletKey.sourcesTitle)}</h2>
         <p className="disclaimer">{t(BookletKey.sourcesDisclaimer)}</p>
-        <p>{t(BookletKey.sourcesMarks)}</p>
         <ul>
           <li>
             {t(BookletKey.sourcesAirports, {
@@ -479,7 +463,6 @@ function LegCard({
           variation: formatVariation(leg.variation),
           duration: formatDuration(leg.minutes, tc),
         })}
-        <Mark kind="C" />
         <br />
         {t(BookletKey.legTimes, {
           depart: formatUtc(leg.departAt, language),
@@ -499,7 +482,6 @@ function LegCard({
           ))}
         </span>{' '}
         <strong>{t(BookletKey.legDifficulty, { value: difficulty })}</strong>
-        <Mark kind="C" />
         {' — '}
         {factors.length === 0
           ? t(BookletKey.legEasy)
@@ -554,7 +536,6 @@ function AirportBlock({
       {airport !== undefined && (
         <p className="airport-facts">
           {tc(CommonKey.legsElevation, { feet: Math.round(airport.elevationFeet) })}
-          <Mark kind="S" />
           {runways.length > 0 && (
             <>
               {' · '}
@@ -589,13 +570,11 @@ function AirportBlock({
       {about?.airport != null && (
         <p className="wiki-extract" lang={about.airport.language}>
           <strong>{about.airport.title}.</strong> {about.airport.text}
-          <Mark kind="S" />
         </p>
       )}
       {about?.place != null && (
         <p className="wiki-extract" lang={about.place.language}>
           <strong>{about.place.title}.</strong> {about.place.text}
-          <Mark kind="S" />
         </p>
       )}
     </div>

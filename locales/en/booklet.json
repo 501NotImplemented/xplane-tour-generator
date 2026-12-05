@@ -75,7 +75,6 @@
   "sources": {
     "title": "Limitations and sources",
     "disclaimer": "For flight simulation only. Not for real-world navigation: use current charts, NOTAMs and weather.",
-    "marks": "Marks in the tables: S — from a source, C — calculated by the application.",
     "airports": "Airports, runways and frequencies: X-Plane apt.dat and OurAirports ({{date}}).",
     "magnetic": "Magnetic courses: World Magnetic Model, at each leg’s departure on its date.",
     "times": "Times: block time at the class cruise speed ({{speed}} kt) with taxi, climb and circuit.",
