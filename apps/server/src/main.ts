@@ -35,10 +35,12 @@ import {
   airportAboutLookup,
   findWikimediaPicture,
   httpFetchJson,
+  oneAtATime,
   metarLookup,
   type TestTourText,
 } from '@xtour/api';
 import { PlatformKind, detectPlatform, resolveAppDirectories } from '@xtour/platform';
+import { bookletPrinter } from './booklet-printer';
 import path from 'node:path';
 import { AirportDatabaseService } from './airports/airport-database-service';
 import { resolveAssetPaths } from './assets';
@@ -231,7 +233,9 @@ async function main(): Promise<void> {
     },
   });
   // Online lookups: tour pictures (Wikimedia).
+  // Wikipedia and Commons, one request at a time; the weather service apart.
   const fetchJson = httpFetchJson();
+  const wikimediaJson = oneAtATime(fetchJson);
   // The three test tours, in the library once the airports are ready.
   const testTourApi = new TourApi({ airports, tours });
   let testTours: Promise<void> = Promise.resolve();
@@ -282,10 +286,17 @@ async function main(): Promise<void> {
     tours,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
-    aboutAirport: airportAboutLookup(fetchJson),
+    aboutAirport: airportAboutLookup(wikimediaJson),
+    printBooklet: bookletPrinter({
+      platform,
+      env: process.env,
+      origin: () => `http://${LoopbackHost}:${port}`,
+      workDirectory: os.tmpdir(),
+      logger,
+    }),
     metars: metarLookup(fetchJson),
     findPicture: (places, avoid) =>
-      findWikimediaPicture(places, { fetchJson, now: () => new Date() }, avoid),
+      findWikimediaPicture(places, { fetchJson: wikimediaJson, now: () => new Date() }, avoid),
   });
 
   port = await listen(server, settings.server.port, logger);

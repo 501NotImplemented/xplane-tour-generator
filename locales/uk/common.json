@@ -261,7 +261,11 @@
     "pictureBy": "Фото: {{author}}, {{license}}",
     "pictureUnknownAuthor": "автора не вказано",
     "pictureSource": "Wikimedia Commons",
-    "pictureAnother": "Інше фото"
+    "pictureAnother": "Інше фото",
+    "booklet": "Відкрити буклет",
+    "bookletPdf": "Зберегти буклет у PDF",
+    "bookletPrinting": "Друкую буклет… (до пів хвилини)",
+    "bookletSaved": "Буклет збережено як {{file}} у завантаженнях."
   },
   "recorder": {
     "idle": "Запис: готовий; почнеться, щойно літак рушить.",

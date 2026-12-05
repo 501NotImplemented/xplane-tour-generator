@@ -22,6 +22,7 @@ import {
   type AirportDetail,
   type MetarReports,
   airportAboutPath,
+  bookletPagePath,
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
@@ -271,6 +272,21 @@ export const api = {
 
   exportFms: async (id: string): Promise<{ folder: string; files: string[] }> =>
     send('POST', tourPath(id, ApiPath.tourFms)),
+
+  /** Address of the tour's printable booklet page. */
+  bookletUrl: (id: string, language: string): string => bookletPagePath(id, language),
+
+  /** The tour's booklet printed to PDF by the server (takes a few seconds). */
+  bookletPdf: async (id: string, language: string): Promise<Blob> =>
+    (
+      await expectOk(
+        await fetch(tourPath(id, ApiPath.tourBooklet), {
+          method: 'POST',
+          headers: writeHeaders(),
+          body: JSON.stringify({ language }),
+        }),
+      )
+    ).blob(),
 
   /** Address of the tour's `.xtour` package (a plain download). */
   packageUrl: (id: string): string => tourPath(id, ApiPath.tourPackage),

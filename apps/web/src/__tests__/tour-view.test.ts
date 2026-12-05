@@ -4,6 +4,7 @@ import path from 'node:path';
 import i18next from 'i18next';
 import type { Tour } from '@xtour/core';
 import {
+  bookletFileName,
   fromDateTimeLocal,
   importText,
   importWarningText,
@@ -79,5 +80,14 @@ describe('tour view', () => {
       text: "Not in X-Plane's navigation data: UA0012, ZZZZ",
       error: true,
     });
+  });
+
+  it('names the booklet file after the tour, safely', () => {
+    expect(bookletFileName('Довкола Франкфурта, без EDDF')).toBe(
+      'Довкола Франкфурта, без EDDF.pdf',
+    );
+    expect(bookletFileName('A/B: "test"?')).toBe('A B test.pdf');
+    expect(bookletFileName('Loop.  ')).toBe('Loop.pdf');
+    expect(bookletFileName('???')).toBe('booklet.pdf');
   });
 });

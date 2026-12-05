@@ -120,3 +120,21 @@ export function xplaneCheckMessage(
     error: true,
   };
 }
+
+const MaxFileNameLength = 80;
+const ForbiddenInFileNames = /[<>:"/\\|?*]/g;
+const FirstPrintable = ' ';
+
+/** "Довкола Франкфурта, без EDDF.pdf": the tour's name, safe as a Windows file name. */
+export function bookletFileName(tourName: string): string {
+  const safe = [...tourName]
+    .map((character) => (character < FirstPrintable ? ' ' : character))
+    .join('')
+    .replace(ForbiddenInFileNames, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/[. ]+$/, '')
+    .slice(0, MaxFileNameLength)
+    .trim();
+  return `${safe === '' ? 'booklet' : safe}.pdf`;
+}

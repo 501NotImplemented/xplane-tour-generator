@@ -1,0 +1,403 @@
+/*
+ * The tour booklet: A4 pages, printed light whatever the UI theme. On
+ * screen the pages sit on a grey desk; in print each .sheet starts a page
+ * and a leg card is never split.
+ */
+
+@page {
+  size: A4;
+  margin: 14mm 14mm 16mm;
+}
+
+.booklet {
+  --booklet-ink: #17222c;
+  --booklet-soft: #52626f;
+  --booklet-rule: #cfd8de;
+  --booklet-tint: #f2f5f7;
+  --booklet-route: #c2187a;
+  --booklet-land: #eef1e6;
+  --booklet-sea: #d6e6f0;
+  --booklet-border: #8d8478;
+
+  color-scheme: light;
+  color: var(--booklet-ink);
+  font-family: var(--text);
+  font-size: 10.5pt;
+  line-height: 1.45;
+}
+
+/* The page behind the sheets; the UI's own background is themed. */
+:root:has(.booklet),
+body:has(.booklet) {
+  background: #9aa5ad;
+}
+
+.booklet-message {
+  padding: 2rem;
+  font-family: var(--text);
+}
+
+.booklet-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  background: #16212b;
+}
+
+.booklet-toolbar button {
+  font: inherit;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #16212b;
+  cursor: pointer;
+}
+
+.booklet .sheet,
+.booklet .leg-cards {
+  box-sizing: border-box;
+  width: 210mm;
+  margin: 12px auto;
+  padding: 14mm;
+  background: #ffffff;
+  box-shadow: 0 1px 6px rgb(0 0 0 / 25%);
+}
+
+.booklet h1,
+.booklet h2,
+.booklet h3,
+.booklet h4 {
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.booklet h1 {
+  font-size: 30pt;
+  margin: 4px 0 8px;
+}
+
+.booklet h2 {
+  font-size: 16pt;
+  margin: 14px 0 6px;
+  padding-bottom: 3px;
+  border-bottom: 2px solid var(--booklet-route);
+}
+
+.booklet h2:first-child {
+  margin-top: 0;
+}
+
+.booklet h3 {
+  font-size: 12pt;
+  margin: 10px 0 4px;
+}
+
+.booklet h4 {
+  font-size: 10.5pt;
+  margin: 6px 0 2px;
+}
+
+.booklet p {
+  margin: 4px 0;
+}
+
+.booklet code,
+.booklet .number,
+.booklet .metrics dd {
+  font-family: var(--figures);
+  font-size: 0.92em;
+}
+
+.booklet .muted,
+.booklet .caption {
+  color: var(--booklet-soft);
+}
+
+.booklet .caption {
+  font-size: 9pt;
+}
+
+.booklet .mark {
+  margin-left: 1px;
+  font-family: var(--figures);
+  font-size: 6.5pt;
+  color: var(--booklet-soft);
+}
+
+/* ---------------------------------------------------------------- cover */
+
+.booklet .cover-kicker {
+  color: var(--booklet-route);
+  font-weight: 700;
+}
+
+.booklet .cover-subtitle {
+  color: var(--booklet-soft);
+  font-size: 12pt;
+}
+
+.booklet .metrics {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin: 14px 0;
+  border-top: 1px solid var(--booklet-rule);
+  border-bottom: 1px solid var(--booklet-rule);
+}
+
+.booklet .metrics > div {
+  padding: 8px 6px;
+}
+
+.booklet .metrics > div + div {
+  border-left: 1px solid var(--booklet-rule);
+}
+
+.booklet .metrics dt {
+  color: var(--booklet-soft);
+  font-size: 9pt;
+}
+
+.booklet .metrics dd {
+  margin: 2px 0 0;
+  font-family: var(--text);
+  font-size: 15pt;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.booklet .cover-photo {
+  margin: 0;
+}
+
+.booklet .cover-photo img {
+  display: block;
+  width: 100%;
+  max-height: 150mm;
+  object-fit: cover;
+}
+
+.booklet .cover-photo figcaption {
+  margin-top: 3px;
+  color: var(--booklet-soft);
+  font-size: 8pt;
+}
+
+.booklet .description {
+  white-space: pre-line;
+}
+
+/* ------------------------------------------------------------------ map */
+
+.booklet .route-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--booklet-rule);
+}
+
+.booklet .route-map .sea {
+  fill: var(--booklet-sea);
+}
+
+.booklet .route-map .land {
+  fill: var(--booklet-land);
+  stroke: #b9c2b0;
+  stroke-width: 0.8;
+}
+
+.booklet .route-map .lakes {
+  fill: var(--booklet-sea);
+  stroke: #a9c2d3;
+  stroke-width: 0.6;
+}
+
+.booklet .route-map .borders {
+  fill: none;
+  stroke: var(--booklet-border);
+  stroke-width: 1.2;
+  stroke-dasharray: 6 3;
+}
+
+.booklet .route-map .leg {
+  stroke: var(--booklet-route);
+  stroke-width: 3;
+}
+
+.booklet .route-map .stop {
+  fill: #ffffff;
+  stroke: var(--booklet-route);
+  stroke-width: 3;
+}
+
+.booklet .route-map .stop-label {
+  font-family: var(--figures);
+  font-size: 15px;
+  font-weight: 700;
+  fill: var(--booklet-ink);
+  paint-order: stroke;
+  stroke: #ffffff;
+  stroke-width: 4px;
+}
+
+.booklet .route-map .leg-number {
+  fill: var(--booklet-route);
+}
+
+.booklet .route-map .leg-number-text {
+  fill: #ffffff;
+  font-family: var(--figures);
+  font-size: 13px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+/* --------------------------------------------------------------- tables */
+
+.booklet table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9.5pt;
+}
+
+.booklet th {
+  text-align: left;
+  vertical-align: bottom;
+  color: var(--booklet-soft);
+  font-weight: 700;
+  border-bottom: 1.5px solid var(--booklet-ink);
+  padding: 3px 4px;
+}
+
+.booklet td {
+  padding: 4px;
+  border-bottom: 1px solid var(--booklet-rule);
+  vertical-align: top;
+}
+
+.booklet .number {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.booklet tfoot td {
+  font-weight: 700;
+  border-bottom: none;
+  border-top: 1.5px solid var(--booklet-ink);
+}
+
+.booklet tr {
+  break-inside: avoid;
+}
+
+.booklet .booklet-aircraft tr.planned td {
+  background: var(--booklet-tint);
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------ leg cards */
+
+.booklet .leg-card {
+  break-inside: avoid;
+  padding: 8px 0 10px;
+  border-bottom: 1px solid var(--booklet-rule);
+}
+
+.booklet .leg-card:first-child {
+  padding-top: 0;
+}
+
+.booklet .leg-card h3 {
+  margin-top: 0;
+}
+
+.booklet .leg-figures {
+  font-size: 10pt;
+}
+
+.booklet .difficulty .dots {
+  color: var(--booklet-route);
+  letter-spacing: 1px;
+}
+
+.booklet .airport-block {
+  margin: 6px 0;
+  padding: 6px 8px;
+  background: var(--booklet-tint);
+  border-left: 3px solid var(--booklet-route);
+}
+
+.booklet .airport-facts {
+  font-size: 9.5pt;
+}
+
+.booklet .wiki-extract {
+  font-size: 9.5pt;
+}
+
+.booklet .alternates {
+  font-size: 9.5pt;
+  color: var(--booklet-soft);
+}
+
+/* ------------------------------------------------- checklist and sources */
+
+.booklet .checklist {
+  list-style: none;
+  padding: 0;
+  columns: 2;
+}
+
+.booklet .checklist li {
+  break-inside: avoid;
+  padding: 2px 0;
+}
+
+.booklet .checklist .box {
+  font-size: 13pt;
+}
+
+.booklet .notes .note-line {
+  height: 9mm;
+  border-bottom: 1px solid var(--booklet-rule);
+}
+
+.booklet .disclaimer {
+  font-weight: 700;
+}
+
+.booklet .sources ul {
+  padding-left: 18px;
+}
+
+/* ---------------------------------------------------------------- print */
+
+@media print {
+  :root:has(.booklet),
+  body:has(.booklet) {
+    background: #ffffff;
+  }
+
+  .booklet-toolbar {
+    display: none;
+  }
+
+  .booklet .sheet,
+  .booklet .leg-cards {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    break-after: page;
+  }
+
+  .booklet .sheet:last-child {
+    break-after: auto;
+  }
+}

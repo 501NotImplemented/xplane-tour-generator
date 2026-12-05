@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   articleOf,
   findWikimediaPicture,
+  oneAtATime,
   plainText,
   type FetchJson,
   type PicturePlace,
@@ -140,5 +141,24 @@ describe('Wikimedia tour pictures', () => {
     expect(
       (await findWikimediaPicture(strip, { fetchJson, now }, ['Drift River airstrip.jpg']))?.title,
     ).toBe('Drift River 2.jpg');
+  });
+});
+
+describe('one Wikimedia request at a time', () => {
+  it('starts a request only when the one before has ended, even a failed one', async () => {
+    let running = 0;
+    let most = 0;
+    const slow: FetchJson = async (url) => {
+      running += 1;
+      most = Math.max(most, running);
+      await new Promise((resolve) => setTimeout(resolve, 5));
+      running -= 1;
+      if (url === 'bad') throw new Error('429');
+      return url;
+    };
+    const queued = oneAtATime(slow);
+    const results = await Promise.allSettled([queued('a'), queued('bad'), queued('c')]);
+    expect(results.map((result) => result.status)).toEqual(['fulfilled', 'rejected', 'fulfilled']);
+    expect(most).toBe(1);
   });
 });

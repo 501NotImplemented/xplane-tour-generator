@@ -4,10 +4,11 @@
  */
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { Application } from '@xtour/core';
+import { Application, BookletPage } from '@xtour/core';
 import { api, captureSessionToken } from './api-client';
 import { initializeI18n } from './i18n';
 import { App } from './App';
+import { Booklet } from './booklet/Booklet';
 import { ConfirmProvider } from './ConfirmDialog';
 import { LengthUnitProvider } from './length-unit';
 import '@fontsource/arsenal/400.css';
@@ -21,7 +22,10 @@ async function start(): Promise<void> {
   // The window title is how the tray finds this window to focus it.
   document.title = Application.displayName;
   const health = await api.health();
-  await initializeI18n(health.uiLanguage);
+  // `/?booklet=<tour id>&lang=uk`: the printable booklet of one tour.
+  const query = new URLSearchParams(window.location.search);
+  const booklet = query.get(BookletPage.tourParameter);
+  await initializeI18n(query.get(BookletPage.languageParameter) ?? health.uiLanguage);
 
   const container = document.getElementById('root');
   if (container === null) throw new Error('The page has no #root element.');
@@ -29,7 +33,7 @@ async function start(): Promise<void> {
     <StrictMode>
       <LengthUnitProvider>
         <ConfirmProvider>
-          <App />
+          {booklet === null ? <App /> : <Booklet tourId={booklet} />}
         </ConfirmProvider>
       </LengthUnitProvider>
     </StrictMode>,

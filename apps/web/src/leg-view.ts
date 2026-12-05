@@ -74,3 +74,12 @@ export function frequencyLabel(frequency: FrequencyDetail): string {
   if (call !== undefined) return call;
   return frequency.name.trim() === '' ? frequency.kind.toUpperCase() : frequency.name;
 }
+
+const VariationDecimals = 1;
+
+/** "3.4° E", "1.2° W": magnetic variation as charts give it. */
+export function formatVariation(degreesEast: number): string {
+  const rounded = Number(degreesEast.toFixed(VariationDecimals));
+  if (rounded === 0) return '0°';
+  return `${Math.abs(rounded).toFixed(VariationDecimals)}° ${rounded > 0 ? 'E' : 'W'}`;
+}

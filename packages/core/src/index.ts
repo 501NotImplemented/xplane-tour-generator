@@ -30,6 +30,7 @@ export * from './tour/tour-route';
 export * from './tour/file-slug';
 export * from './tour/fms';
 export * from './tour/vfr-altitude';
+export * from './booklet/booklet-model';
 export * from './flight/flight.constants';
 export * from './flight/flight-types';
 export * from './flight/flight-recorder';

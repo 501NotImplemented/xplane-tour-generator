@@ -43,6 +43,7 @@ import {
   topologyOf,
   tourIdents,
   xplaneCheckMessage,
+  bookletFileName,
 } from './tour-view';
 
 interface Message {
@@ -324,7 +325,7 @@ function TourEditor({
   flying: boolean;
   onRecorder: ((status: RecorderStatus) => void) | undefined;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const confirm = useConfirm();
   const results = new Map(legResults(tour).map((entry) => [entry.index, entry]));
   const [busy, setBusy] = useState(false);
@@ -451,6 +452,29 @@ function TourEditor({
         <a className="button" href={api.packageUrl(tour.id)} download>
           {t(CommonKey.toursDownloadPackage)}
         </a>{' '}
+        <a
+          className="button"
+          href={api.bookletUrl(tour.id, i18n.language)}
+          target="_blank"
+          rel="noreferrer"
+        >
+          {t(CommonKey.toursBooklet)}
+        </a>{' '}
+        <button
+          type="button"
+          disabled={busy}
+          onClick={() =>
+            void run(async () => {
+              onMessage({ text: t(CommonKey.toursBookletPrinting) });
+              const pdf = await api.bookletPdf(tour.id, i18n.language);
+              const file = bookletFileName(tour.name);
+              saveBlob(pdf, file);
+              onMessage({ text: t(CommonKey.toursBookletSaved, { file }) });
+            })
+          }
+        >
+          {t(CommonKey.toursBookletPdf)}
+        </button>{' '}
         {simulatorConnected && (
           <>
             <button
@@ -740,4 +764,14 @@ function TourPictureView({
       </figcaption>
     </figure>
   );
+}
+
+/** Hands a file to the browser's downloads. */
+function saveBlob(blob: Blob, file: string): void {
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = file;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url));
 }

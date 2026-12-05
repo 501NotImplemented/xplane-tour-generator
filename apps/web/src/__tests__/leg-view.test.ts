@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { CommonKey, type RouteLeg } from '@xtour/core';
 import {
   compactDuration,
+  formatVariation,
   frequencyLabel,
   legAltitude,
   runwaySurfaceKey,
@@ -46,6 +47,12 @@ describe('leg table', () => {
     expect(compactDuration(81)).toBe('1:21');
     expect(compactDuration(40)).toBe('0:40');
     expect(compactDuration(120)).toBe('2:00');
+  });
+
+  it('writes variation as charts do', () => {
+    expect(formatVariation(3.44)).toBe('3.4° E');
+    expect(formatVariation(-12.06)).toBe('12.1° W');
+    expect(formatVariation(0.02)).toBe('0°');
   });
 
   it('names surfaces and radio calls', () => {

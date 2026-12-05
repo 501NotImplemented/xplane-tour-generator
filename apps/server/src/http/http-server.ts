@@ -77,6 +77,8 @@ export interface HttpServerServices {
   readonly findPicture?: TourApiOptions['findPicture'];
   /** What Wikipedia says about an airport; absent: the endpoint answers 503. */
   readonly aboutAirport?: (airport: AboutAirport, language: string) => Promise<AirportAbout>;
+  /** The tour booklet as a PDF; absent: the endpoint answers 503. */
+  readonly printBooklet?: (tourId: string, language: string) => Promise<Buffer>;
   /** The latest METARs; absent: the endpoint answers 503. */
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
 }
@@ -85,6 +87,8 @@ const UiLanguageBody = z.object({ language: z.string().min(1) });
 const MaxQueryLength = 100;
 const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
 const AboutQuery = z.object({ language: z.string().min(1).max(MaxQueryLength).optional() });
+const BookletParams = z.object({ id: z.string().min(1).max(MaxQueryLength) });
+const BookletBody = z.object({ language: z.string().min(1).max(MaxQueryLength) });
 const MaxMetarAirports = 10;
 const MetarQuery = z.object({
   idents: z
@@ -205,8 +209,31 @@ export async function createHttpServer(services: HttpServerServices) {
     try {
       return await services.aboutAirport(airport, query.data.language ?? services.uiLanguage());
     } catch (error) {
-      services.logger.warn({ error, ident: airport.ident }, 'Wikipedia lookup failed');
+      services.logger.warn({ err: error, ident: airport.ident }, 'Wikipedia lookup failed');
       return reply.code(HttpStatus.badGateway).send({ error: 'Wikipedia lookup failed' });
+    }
+  });
+
+  app.post(ApiPath.tourBooklet, async (request, reply) => {
+    const params = BookletParams.safeParse(request.params);
+    const body = BookletBody.safeParse(request.body);
+    if (!params.success || !body.success)
+      return reply.code(HttpStatus.badRequest).send({ error: 'tour id and language needed' });
+    if (services.printBooklet === undefined || services.tours === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'booklets are not offered' });
+    const tour = await services.tours.get(params.data.id);
+    if (tour === undefined) return reply.code(HttpStatus.notFound).send({ error: 'unknown tour' });
+    try {
+      const pdf = await services.printBooklet(tour.id, body.data.language);
+      return reply
+        .type('application/pdf')
+        .header('Content-Disposition', `attachment; filename="booklet.pdf"`)
+        .send(pdf);
+    } catch (error) {
+      services.logger.error({ err: error, tourId: tour.id }, 'booklet could not be printed');
+      return reply
+        .code(HttpStatus.serviceUnavailable)
+        .send({ error: error instanceof Error ? error.message : 'booklet could not be printed' });
     }
   });
 
@@ -222,7 +249,7 @@ export async function createHttpServer(services: HttpServerServices) {
     try {
       return await services.metars(airports);
     } catch (error) {
-      services.logger.warn({ error }, 'METAR lookup failed');
+      services.logger.warn({ err: error }, 'METAR lookup failed');
       return reply.code(HttpStatus.badGateway).send({ error: 'METAR lookup failed' });
     }
   });

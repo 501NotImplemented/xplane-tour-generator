@@ -1,0 +1,89 @@
+{
+  "title": "Tour booklet",
+  "print": "Print or save as PDF",
+  "loading": "Preparing the booklet…",
+  "notFound": "This tour is not in the library.",
+  "cover": {
+    "subtitle": "{{aircraft}} · first leg {{date}} UTC",
+    "version": "Version {{version}}",
+    "legs": "Legs",
+    "distance": "Distance, NM",
+    "time": "In the air",
+    "days": "Days",
+    "airports": "Airports",
+    "photo": "Photo: {{author}}, {{license}}, Wikimedia Commons",
+    "unknownAuthor": "author unknown"
+  },
+  "overview": {
+    "title": "The tour",
+    "howTitle": "How to use this booklet",
+    "how": "Fly the legs in order. Each leg card gives the figures for planning, what the destination is like and what makes the leg harder. Tick the checklist as you go: printed again after flying, it shows the legs the application has recorded."
+  },
+  "map": {
+    "title": "Route",
+    "caption": "Legs numbered in the order they are flown."
+  },
+  "table": {
+    "title": "Legs",
+    "route": "Route",
+    "distance": "NM",
+    "courseTrue": "TC",
+    "courseMagnetic": "MC",
+    "variation": "Var",
+    "time": "Time",
+    "altitude": "Alt, ft",
+    "difficulty": "Diff.",
+    "total": "Total"
+  },
+  "leg": {
+    "title": "Leg {{number}}: {{from}} → {{to}}",
+    "figures": "{{distance, number}} NM · course {{course}}° M, true {{courseTrue}}°, variation {{variation}} · {{duration}}",
+    "times": "{{depart}} – {{arrive}} UTC",
+    "altitude": "Suggested VFR altitude {{feet, number}} ft",
+    "departure": "Departure",
+    "destination": "Destination",
+    "difficulty": "Difficulty {{value}} of 5",
+    "easy": "Nothing on this leg adds to the difficulty."
+  },
+  "factor": {
+    "longLeg": "Long leg for this aircraft class: check fuel and reserve.",
+    "noSuitableRunway": "No runway at the destination suits this aircraft class.",
+    "shortRunway": "Short runway for the class: fly a stabilised approach and be ready to go around.",
+    "unpavedRunway": "Unpaved runway: use soft-field technique.",
+    "highField": "High field: density altitude lengthens take-off and landing.",
+    "noAlternate": "No alternate nearby: decide early whether to go on."
+  },
+  "aircraft": {
+    "title": "Aircraft",
+    "intro": "How each aircraft class would do on this tour. Times are at the class cruise speed.",
+    "class": "Class",
+    "time": "In the air",
+    "fit": "Fit",
+    "planned": "planned for this class",
+    "suits": "suits the tour",
+    "legTooLong": "legs too long: {{list}}",
+    "legTooShort": "legs too short for it: {{list}}",
+    "noRunway": "no usable runway at {{list}}"
+  },
+  "checklist": {
+    "title": "Completion checklist",
+    "completed": "flown",
+    "diversion": "flown, diverted",
+    "failed": "not completed",
+    "notes": "Notes"
+  },
+  "sources": {
+    "title": "Limitations and sources",
+    "disclaimer": "For flight simulation only. Not for real-world navigation: use current charts, NOTAMs and weather.",
+    "marks": "Marks in the tables: S — from a source, C — calculated by the application.",
+    "airports": "Airports, runways and frequencies: X-Plane apt.dat and OurAirports ({{date}}).",
+    "magnetic": "Magnetic courses: World Magnetic Model, at each leg’s departure on its date.",
+    "times": "Times: block time at the class cruise speed ({{speed}} kt) with taxi, climb and circuit.",
+    "altitude": "Altitudes: semicircular rule above both airports; terrain between them is not checked.",
+    "difficulty": "Difficulty: one point per factor — leg length, runway length and surface, field elevation, alternates.",
+    "map": "Base map: Natural Earth.",
+    "photo": "Cover photo: {{title}}, {{author}}, {{license}}, Wikimedia Commons, retrieved {{date}}.",
+    "wikipedia": "Airport and place texts: Wikipedia, CC BY-SA 4.0.",
+    "made": "Made by {{application}} {{version}} on {{date}}."
+  }
+}

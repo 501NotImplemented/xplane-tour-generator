@@ -241,7 +241,11 @@
     "pictureBy": "Photo: {{author}}, {{license}}",
     "pictureUnknownAuthor": "author not named",
     "pictureSource": "Wikimedia Commons",
-    "pictureAnother": "Another photo"
+    "pictureAnother": "Another photo",
+    "booklet": "Open booklet",
+    "bookletPdf": "Save booklet as PDF",
+    "bookletPrinting": "Printing the booklet… (up to half a minute)",
+    "bookletSaved": "Booklet saved as {{file}} in your downloads."
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",

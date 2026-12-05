@@ -41,6 +41,7 @@ export const ApiPath = {
   tourEdits: '/api/tours/:id/edits',
   tourCopy: '/api/tours/:id/copy',
   tourPicture: '/api/tours/:id/picture',
+  tourBooklet: '/api/tours/:id/booklet',
   tourFms: '/api/tours/:id/fms',
   tourPackage: '/api/tours/:id/package',
   tourLegSelfReport: '/api/tours/:id/legs/:leg/self-report',
@@ -68,6 +69,17 @@ export function flightPath(id: string): string {
 /** Path of one airport's details. */
 export function airportPath(ident: string): string {
   return ApiPath.airport.replace(':ident', encodeURIComponent(ident));
+}
+
+/** The booklet page's address: `/?booklet=<tour id>&lang=<language>`. */
+export const BookletPage = { tourParameter: 'booklet', languageParameter: 'lang' } as const;
+
+/** Path of a tour's printable booklet, in the given UI language. */
+export function bookletPagePath(tourId: string, language: string): string {
+  return `/?${new URLSearchParams({
+    [BookletPage.tourParameter]: tourId,
+    [BookletPage.languageParameter]: language,
+  })}`;
 }
 
 /** Path of what Wikipedia says about one airport. */

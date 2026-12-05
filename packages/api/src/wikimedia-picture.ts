@@ -255,3 +255,17 @@ export function httpFetchJson(userAgent: string = WikimediaUserAgent): FetchJson
     return response.json();
   };
 }
+
+/**
+ * Wikimedia asks API clients to send one request at a time
+ * (mediawiki.org, "Wikimedia APIs/Rate limits"); a booklet looks up every
+ * airport at once, so its requests wait in this queue.
+ */
+export function oneAtATime(fetchJson: FetchJson): FetchJson {
+  let queue: Promise<unknown> = Promise.resolve();
+  return (url) => {
+    const result = queue.then(() => fetchJson(url));
+    queue = result.catch(() => undefined);
+    return result;
+  };
+}
