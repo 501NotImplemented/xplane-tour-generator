@@ -31,10 +31,12 @@ export interface LegAirport {
 
 /** The suggested VFR altitude of a leg, for VFR aircraft classes only. */
 export function legAltitude(
-  leg: RouteLeg,
+  leg: RouteLeg & { readonly ifr?: { readonly cruiseFeet: number } },
   airports: readonly LegAirport[],
   visualRules: boolean,
 ): number | undefined {
+  // A leg with an IFR route flies its planned level (section 22).
+  if (leg.ifr !== undefined) return leg.ifr.cruiseFeet;
   if (!visualRules) return undefined;
   const elevation = (ident: string) =>
     airports.find((airport) => airport.ident === ident)?.elevationFeet;

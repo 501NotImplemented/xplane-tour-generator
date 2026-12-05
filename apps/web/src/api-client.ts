@@ -434,6 +434,13 @@ export const api = {
   exportFms: async (id: string): Promise<{ folder: string; files: string[] }> =>
     send('POST', tourPath(id, ApiPath.tourFms)),
 
+  /** IFR routes from X-Plane's navdata for every leg (section 22). */
+  planIfrRoutes: async (id: string): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourIfr), {})).tour,
+  /** The legs planned direct again. */
+  clearIfrRoutes: async (id: string): Promise<Tour> =>
+    (await send<{ tour: Tour }>('DELETE', tourPath(id, ApiPath.tourIfr))).tour,
+
   /** One Little Navmap plan per leg into Little Navmap's plan folder. */
   exportLnmpln: async (id: string): Promise<{ folder: string; files: string[] }> =>
     send('POST', tourPath(id, ApiPath.tourLnmpln)),

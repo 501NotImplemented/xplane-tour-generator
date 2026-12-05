@@ -83,6 +83,24 @@ describe('route layers', () => {
     ]);
   });
 
+  it('draws a leg with an IFR route along its points', () => {
+    const point = { ident: 'WEST1', region: 'ED', kind: 'fix' as const, airway: null };
+    const features = routeFeatures({
+      ...loop,
+      legs: [
+        {
+          ...(loop.legs[0] as (typeof loop.legs)[number]),
+          ifr: { points: [{ ...point, latitude: 49.7, longitude: 8.55 }] },
+        },
+      ],
+    });
+    expect(features.line.features[0]?.geometry.coordinates.slice(0, 3)).toEqual([
+      [8.6, 49.9],
+      [8.55, 49.7],
+      [8.5, 49.5],
+    ]);
+  });
+
   it('shows each alternate once and leaves out airports on the route', () => {
     const features = routeFeatures(loop);
     expect(features.alternates.features.map((feature) => feature.properties.ident)).toEqual([

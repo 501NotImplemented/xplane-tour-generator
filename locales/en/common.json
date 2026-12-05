@@ -440,7 +440,8 @@
     "bad-manifest": "The package's list of files cannot be read.",
     "checksum": "A file in the package was changed or damaged.",
     "bad-tour": "The tour in the package cannot be read.",
-    "bad-series": "The series cannot be made: it needs a country, a base with a radius, or departure airports."
+    "bad-series": "The series cannot be made: it needs a country, a base with a radius, or departure airports.",
+    "no-navdata": "X-Plane's navdata (earth_awy.dat, CIFP) was not found: set the X-Plane folder in Settings."
   },
   "testTours": {
     "alaska": "A loop of short legs from Merrill Field, Anchorage, in a light piston aircraft in mid-January. The airfields are far apart, many have gravel runways, and some legs have no alternate within reach: check the fuel before every leg. Daylight lasts only about six hours, so start each leg early.",
@@ -454,7 +455,7 @@
     "courseHint": "Magnetic course at the departure",
     "time": "Time",
     "altitude": "Alt, ft",
-    "altitudeHint": "Altitude: a suggested VFR cruising level by the semicircular rule, above both airports only. Check the terrain on the chart.",
+    "altitudeHint": "Altitude: a suggested VFR cruising level by the semicircular rule, above both airports only; for a leg with an IFR route, its level. Check the terrain on the chart.",
     "details": "Details",
     "detailsOf": "Details of leg {{number}}",
     "simBrief": "Plan {{from}} → {{to}} in SimBrief",
@@ -867,5 +868,28 @@
     "rulesShared": "The series has shared rules.",
     "export": "Download the series for a catalog",
     "exportHint": "A zip with the tours/*.xtour packages as a catalog holds them, and SERIES.md: the pull request description with each tour’s problems."
+  },
+  "ifr": {
+    "title": "IFR route",
+    "plan": "Plan IFR routes",
+    "replan": "Plan IFR routes again",
+    "clear": "Clear IFR routes",
+    "planned_one": "IFR route planned for {{count}} leg (AIRAC {{cycle}}).",
+    "planned_other": "IFR routes planned for {{count}} legs (AIRAC {{cycle}}).",
+    "cleared": "IFR routes cleared: the legs are direct again.",
+    "hint": "SID, airways, STAR and approach from your X-Plane's navdata (Custom Data first). FMS and Little Navmap plans name the procedures; the aircraft's FMS loads them from its own database.",
+    "route": "Route",
+    "cruise": "Cruise level",
+    "departure": "Departure",
+    "arrival": "Arrival",
+    "approach": "Approach",
+    "transition": "transition {{name}}",
+    "runway": "runway {{runway}}",
+    "noSid": "no SID",
+    "noStar": "no STAR",
+    "noApproach": "no approach procedure",
+    "distance": "{{nm}} NM along the route",
+    "cycle": "Data: AIRAC {{cycle}} from X-Plane",
+    "direct": "direct (DCT)"
   }
 }

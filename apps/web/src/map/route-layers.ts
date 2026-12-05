@@ -5,7 +5,7 @@
  */
 import type { GeoJSONSource, LngLatBoundsLike, Map as MapLibreMap } from 'maplibre-gl';
 import type { FeatureCollection, LineString, Point } from 'geojson';
-import { GrandTargetStatus, type RouteLeg } from '@xtour/core';
+import { GrandTargetStatus, type IfrRoute, type RouteLeg } from '@xtour/core';
 
 /** What the map draws: airports in order, legs with their alternates (a candidate or a tour). */
 export interface DrawnRoute {
@@ -15,7 +15,10 @@ export interface DrawnRoute {
     readonly latitude: number;
     readonly longitude: number;
   }[];
-  readonly legs: readonly Pick<RouteLeg, 'alternates'>[];
+  /** A leg with an IFR route is drawn along its points (section 22). */
+  readonly legs: readonly (Pick<RouteLeg, 'alternates'> & {
+    readonly ifr?: Pick<IfrRoute, 'points'>;
+  })[];
   /** A grand tour's target airports, coloured by status (visited, planned, remaining). */
   readonly targets?: readonly {
     readonly ident: string;
@@ -62,7 +65,10 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
   if (candidate === undefined) {
     return { line: empty(), stops: empty(), alternates: empty(), targets: empty() };
   }
-  const coordinates = candidate.airports.map((airport) => [airport.longitude, airport.latitude]);
+  const coordinates = candidate.airports.flatMap((airport, index) => [
+    [airport.longitude, airport.latitude],
+    ...(candidate.legs[index]?.ifr?.points ?? []).map((point) => [point.longitude, point.latitude]),
+  ]);
   const seen = new Set<string>();
   const stops: RouteFeatures['stops']['features'] = [];
   candidate.airports.forEach((airport, index) => {

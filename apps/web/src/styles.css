@@ -725,6 +725,27 @@ dialog.fly-leg label:not(.choice) {
   margin: 4px 0 10px;
 }
 
+/* A leg's IFR route (plan, section 22). */
+.leg-ifr dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 12px;
+  margin: 4px 0;
+}
+
+.leg-ifr dt {
+  color: var(--ink-soft);
+}
+
+.leg-ifr dd {
+  margin: 0;
+}
+
+.leg-ifr code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .rules-editor > summary {
   cursor: pointer;
   color: var(--ink-soft);

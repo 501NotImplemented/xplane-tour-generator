@@ -33,6 +33,7 @@ const ErrorKeys: Readonly<Record<string, CommonKey>> = {
   'not-followed': CommonKey.catalogNotFollowedError,
   'bad-tour': CommonKey.errorBadTour,
   'bad-series': CommonKey.errorBadSeries,
+  'no-navdata': CommonKey.errorNoNavdata,
 };
 
 export function errorText(failure: unknown, t: TFunction): string {

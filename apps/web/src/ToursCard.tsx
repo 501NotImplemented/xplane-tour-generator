@@ -9,6 +9,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   CommonKey,
+  FlightRules,
   LegOutcome,
   TourEditKind,
   TourType,
@@ -43,6 +44,7 @@ import {
 } from './tour-list-view';
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
+import { LegIfrRoute } from './LegIfrRoute';
 import { LittleNavmapImport } from './LittleNavmapImport';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
@@ -552,6 +554,7 @@ function TourEditor({
   const { t, i18n } = useTranslation();
   const confirm = useConfirm();
   const results = new Map(legResults(tour).map((entry) => [entry.index, entry]));
+  const hasIfr = tour.legs.some((leg) => leg.ifr !== undefined);
   const [busy, setBusy] = useState(false);
   const [flyTarget, setFlyTarget] = useState<FlyLegTarget>();
   const [name, setName] = useState(tour.name);
@@ -732,6 +735,45 @@ function TourEditor({
         >
           {t(CommonKey.lnmExport)}
         </button>{' '}
+        {(tour.rules.flightRules !== FlightRules.vfr || hasIfr) && (
+          <>
+            <button
+              type="button"
+              disabled={busy}
+              title={t(CommonKey.ifrHint)}
+              onClick={() =>
+                void run(async () => {
+                  const planned = await api.planIfrRoutes(tour.id);
+                  onChanged(planned);
+                  onMessage({
+                    text: t(CommonKey.ifrPlanned, {
+                      count: planned.legs.length,
+                      cycle: planned.legs[0]?.ifr?.cycle ?? '?',
+                    }),
+                  });
+                })
+              }
+            >
+              {t(hasIfr ? CommonKey.ifrReplan : CommonKey.ifrPlan)}
+            </button>{' '}
+          </>
+        )}
+        {hasIfr && (
+          <>
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() =>
+                void run(async () => {
+                  onChanged(await api.clearIfrRoutes(tour.id));
+                  onMessage({ text: t(CommonKey.ifrCleared) });
+                })
+              }
+            >
+              {t(CommonKey.ifrClear)}
+            </button>{' '}
+          </>
+        )}
         <a className="button" href={api.packageUrl(tour.id)} download>
           {t(CommonKey.toursDownloadPackage)}
         </a>{' '}
@@ -958,6 +1000,7 @@ function TourEditor({
         }}
         details={(leg, index) => (
           <>
+            {leg.ifr !== undefined && <LegIfrRoute route={leg.ifr} />}
             <RuleList
               lines={legRuleLines(leg, i18n.language)}
               heading={<p className="rule-heading">{t(CommonKey.rulesLegTitle)}</p>}

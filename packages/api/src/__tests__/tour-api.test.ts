@@ -977,4 +977,21 @@ describe('IFR routes', () => {
       code: ApiErrorCode.noNavdata,
     });
   });
+
+  it('keeps the route of a leg whose airports stay when the tour is worked out again', async () => {
+    const { api, library } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const saved = await api.saveTour(
+      SaveTourInput.parse({ name: 'Grid loop', request: generated.request, rank: 1 }),
+    );
+    const routed = new TourApi({
+      airports: source,
+      tours: library,
+      navdata: testNavdata(),
+    });
+    const { tour } = await routed.planIfrRoutes({ id: saved.tour.id });
+    expect(tour.legs.every((leg) => leg.ifr !== undefined)).toBe(true);
+    const later = await routed.updateTour({ id: tour.id, plannedAt: '2027-06-16T06:00:00Z' });
+    expect(later.tour.legs.map((leg) => leg.ifr)).toEqual(tour.legs.map((leg) => leg.ifr));
+  });
 });
