@@ -239,7 +239,7 @@
     "fly": "Fly this tour",
     "flying": "Being flown: finished flights are checked against its next leg.",
     "stopFlying": "Stop flying it",
-    "legCompleted": "✓ flown",
+    "legCompleted": "✓ completed",
     "legDiversion": "↪ diverted to {{ident}}",
     "legFailed": "✗ not valid; fly it again",
     "selfReported": "(self-reported)",

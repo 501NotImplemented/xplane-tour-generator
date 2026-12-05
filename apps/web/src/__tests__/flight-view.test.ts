@@ -111,10 +111,10 @@ describe('flight view', () => {
     expect(legResultText(entry, t)).toBe('↪ diverted to EDFZ (self-reported)');
     expect(
       legResultText({ ...entry, outcome: LegOutcome.completed, evidence: Evidence.verified }, t),
-    ).toBe('✓ flown');
+    ).toBe('✓ completed');
     expect(
       legResultText({ ...entry, outcome: LegOutcome.completed, evidence: Evidence.matched }, t),
-    ).toBe('✓ flown (X-Plane logbook)');
+    ).toBe('✓ completed (X-Plane logbook)');
   });
 
   it('lists a flight and the leg it counted for', async () => {
@@ -125,7 +125,7 @@ describe('flight view', () => {
     expect(flightText({ ...flight, endReason: FlightEndReason.crashed, arrival: null }, t)).toBe(
       '2027-06-15 07:12 · C172 · N172SP · EDFE → — · 31.2 NM · 40 min · crashed',
     );
-    expect(flightLegText(flight, t)).toBe('Hesse loop, leg 1 EDFE → EDFM: ✓ flown');
+    expect(flightLegText(flight, t)).toBe('Hesse loop, leg 1 EDFE → EDFM: ✓ completed');
     expect(flightLegText({ ...flight, validation: null }, t)).toBe(
       'Not a leg of the tour being flown.',
     );

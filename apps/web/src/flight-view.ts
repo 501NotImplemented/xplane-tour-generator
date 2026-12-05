@@ -60,7 +60,7 @@ export function durationText(seconds: number): string {
   return hours > 0 ? `${hours} h ${rest} min` : `${rest} min`;
 }
 
-/** "✓ flown", "↪ diverted to EDFZ (self-reported)". */
+/** "✓ completed", "↪ diverted to EDFZ (self-reported)". */
 export function legResultText(entry: LegProgress, t: TFunction): string {
   const outcome =
     entry.outcome === LegOutcome.completed
@@ -95,7 +95,7 @@ export function flightText(flight: FlightSummary, t: TFunction): string {
   return end === undefined ? line : `${line} · ${t(end)}`;
 }
 
-/** "Hesse loop, leg 2 EDFM → XEDFS: ✓ flown", or "not a leg of the tour". */
+/** "Hesse loop, leg 2 EDFM → XEDFS: ✓ completed", or "not a leg of the tour". */
 export function flightLegText(flight: FlightSummary, t: TFunction): string {
   const validation = flight.validation;
   if (validation === null) return t(CommonKey.flightsNotMatched);
