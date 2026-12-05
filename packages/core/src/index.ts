@@ -15,6 +15,7 @@ export * from './airports/airport';
 export * from './airports/airport-search';
 export * from './airports/metar-report';
 export * from './airports/ukrainian-airfields';
+export * from './airports/chart-sources';
 export * from './generator/generator.constants';
 export * from './generator/generator-types';
 export * from './generator/airport-suitability';

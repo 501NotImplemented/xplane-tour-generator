@@ -16,6 +16,7 @@ import {
   type WikipediaExtract,
 } from '@xtour/core';
 import { api } from './api-client';
+import { ChartLinks } from './ChartLinks';
 import { frequencyLabel, runwaySurfaceKey } from './leg-view';
 
 const MetarRadiusNm = 50;
@@ -160,6 +161,7 @@ function AirportFacts({ ident }: { ident: string }) {
           )}
         </ul>
       )}
+      {airport !== undefined && <ChartLinks airport={airport} />}
       {about === 'loading' && <p className="muted">{t(CommonKey.legsLookingUp)}</p>}
       {about === 'failed' && <p className="muted">{t(CommonKey.legsWikipediaFailed)}</p>}
       {typeof about === 'object' && (

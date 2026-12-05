@@ -32,6 +32,7 @@ import {
   type TourLeg,
 } from '@xtour/core';
 import { api } from '../api-client';
+import { ChartLinks } from '../ChartLinks';
 import { AircraftClassKeys } from '../generator-form';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from '../route-description';
 import { formatVariation, frequencyLabel, legAltitude, runwaySurfaceKey } from '../leg-view';
@@ -551,6 +552,7 @@ function AirportBlock({
           )}
         </p>
       )}
+      {airport !== undefined && <ChartLinks airport={airport} print />}
       {about?.airport != null && (
         <p className="wiki-extract" lang={about.airport.language}>
           <strong>{about.airport.title}.</strong> {about.airport.text}

@@ -1223,6 +1223,10 @@ dialog.fly-leg label:not(.choice) {
   color: inherit;
 }
 
+.leg-briefing .chart-links {
+  margin: 4px 0;
+}
+
 .leg-briefing .small {
   font-size: 0.85em;
 }
