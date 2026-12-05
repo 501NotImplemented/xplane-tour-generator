@@ -451,6 +451,8 @@ a.button,
   display: inline-flex;
   gap: 6px;
   align-items: center;
+  /* A button stretched by its grid cell keeps its label in the middle. */
+  justify-content: center;
   min-height: 32px;
   padding: 4px 12px;
   border: 1px solid var(--rule);
