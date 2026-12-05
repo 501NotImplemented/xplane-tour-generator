@@ -174,6 +174,7 @@ export function App() {
               canStartFlights={canStartFlights}
               activeTourId={recorder?.activeTourId ?? null}
               onRecorder={setRecorder}
+              locales={locales?.locales.map((entry) => entry.locale) ?? []}
             />,
           )}
           {panel(

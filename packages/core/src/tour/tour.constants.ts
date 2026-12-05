@@ -95,4 +95,6 @@ export const TourLimit = {
   minStops: 2,
   maxAuthorLength: 100,
   maxBookletLength: 20_000,
+  /** Briefing languages of a tour or a leg. */
+  maxBriefingLanguages: 20,
 } as const;

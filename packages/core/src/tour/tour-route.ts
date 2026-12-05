@@ -353,10 +353,24 @@ export function summarizeTour(tour: Tour): TourSummary {
     legs: tour.legs.length,
     updatedAt: tour.updatedAt,
     ...(tour.picture === undefined ? {} : { picture: tour.picture }),
+    ...briefingTitles(tour),
   };
 }
 
-/** Words a library search matches: name, description, tags, idents and airport names. */
+/** The titles the briefings give, when any does. */
+function briefingTitles(tour: Tour): { titles?: Record<string, string> } {
+  const titles = Object.fromEntries(
+    Object.entries(tour.briefings ?? {}).flatMap(([language, briefing]) =>
+      briefing.title.trim() === '' ? [] : [[language, briefing.title.trim()]],
+    ),
+  );
+  return Object.keys(titles).length === 0 ? {} : { titles };
+}
+
+/**
+ * Words a library search matches: name, description, tags, idents, airport
+ * names, and the briefings' titles and texts in every language.
+ */
 export function tourMatches(tour: Tour, query: string): boolean {
   const words = query
     .toLocaleLowerCase()
@@ -368,6 +382,7 @@ export function tourMatches(tour: Tour, query: string): boolean {
     tour.description,
     ...tour.tags,
     ...tour.stops.flatMap((stop) => [stop.ident, stop.name]),
+    ...Object.values(tour.briefings ?? {}).flatMap((briefing) => [briefing.title, briefing.text]),
   ]
     .join(' ')
     .toLocaleLowerCase();

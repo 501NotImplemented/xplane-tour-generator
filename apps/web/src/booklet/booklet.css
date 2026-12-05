@@ -362,6 +362,27 @@ body:has(.booklet) {
   font-weight: 600;
 }
 
+.booklet .markdown p,
+.booklet .markdown ul,
+.booklet .markdown ol {
+  margin: 2px 0 6px;
+}
+
+.booklet .markdown ul,
+.booklet .markdown ol {
+  padding-left: 16px;
+}
+
+.booklet .markdown blockquote {
+  margin: 4px 0;
+  padding-left: 8px;
+  border-left: 2px solid var(--booklet-soft);
+}
+
+.booklet .leg-card .markdown {
+  font-size: 9.5pt;
+}
+
 .booklet .rule-list {
   margin: 2px 0 6px;
   padding-left: 16px;

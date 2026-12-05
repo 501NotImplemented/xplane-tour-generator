@@ -42,6 +42,9 @@ import {
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { RuleList } from './RuleList';
+import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
+import { Markdown } from './MarkdownText';
+import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from './briefing-view';
 import { LegRulesEditor, TourRulesEditor } from './RulesEditor';
 import { legRuleLines, tourRuleLines } from './rule-text';
 import { tourDescription } from './route-description';
@@ -66,6 +69,9 @@ interface Message {
   readonly details?: readonly string[];
 }
 
+/** A leg briefing's # heading: under the leg rows' h4. */
+const LegBriefingHeading = 5;
+
 /** Wait this long after typing before searching. */
 const SearchDelayMs = 200;
 
@@ -78,6 +84,7 @@ export function ToursCard({
   canStartFlights = false,
   activeTourId = null,
   onRecorder,
+  locales = [],
 }: {
   /** The tour to open (a saved candidate, for example). */
   openId: string | undefined;
@@ -93,6 +100,8 @@ export function ToursCard({
   /** The tour being flown (M7). */
   activeTourId?: string | null;
   onRecorder?: (status: RecorderStatus) => void;
+  /** Installed UI languages: briefings are offered in them. */
+  locales?: readonly string[];
 }) {
   const { t, i18n } = useTranslation();
   const [query, setQuery] = useState('');
@@ -195,7 +204,15 @@ export function ToursCard({
 
   const language = i18n.language;
   const countryName = useMemo(() => countryNamer(language), [language]);
-  const all = listing?.tours ?? [];
+  // Each tour by its name in the UI language, where the author gave one.
+  const all = useMemo(
+    () =>
+      (listing?.tours ?? []).map((summary) => ({
+        ...summary,
+        name: titleIn(summary.titles, summary.name, language),
+      })),
+    [listing, language],
+  );
   const facets = useMemo(
     () => tourFacets(all, countryName, language),
     [all, countryName, language],
@@ -358,6 +375,7 @@ export function ToursCard({
           canStartFlights={canStartFlights}
           flying={activeTourId === tour.id}
           onRecorder={onRecorder}
+          locales={locales}
           onRemoved={() => {
             close();
             setChanges((count) => count + 1);
@@ -485,6 +503,7 @@ function TourEditor({
   canStartFlights,
   flying,
   onRecorder,
+  locales,
 }: {
   tour: Tour;
   onChanged: (tour: Tour) => void;
@@ -496,6 +515,7 @@ function TourEditor({
   canStartFlights: boolean;
   flying: boolean;
   onRecorder: ((status: RecorderStatus) => void) | undefined;
+  locales: readonly string[];
 }) {
   const { t, i18n } = useTranslation();
   const confirm = useConfirm();
@@ -542,11 +562,12 @@ function TourEditor({
     });
 
   const newIdent = ident.trim().toUpperCase();
+  const briefing = briefingTextIn(tour.briefings, i18n.language);
   return (
     <div className="tour-editor">
       <h3>
         {tour.favorite && '★ '}
-        {tour.name}{' '}
+        {titleIn(briefingTitles(tour.briefings), tour.name, i18n.language)}{' '}
         <span className="muted">
           {t(CommonKey.toursVersion, { version: tour.version })}
           {tour.generation?.edited === true && ` · ${t(CommonKey.toursEdited)}`}
@@ -565,6 +586,7 @@ function TourEditor({
         />
       )}
       {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
+      {briefing !== undefined && <Markdown text={briefing} />}
       <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
       {tour.warnings.length > 0 && (
         <ul className="warnings">
@@ -831,6 +853,27 @@ function TourEditor({
                 })
               }
             />
+            {legBriefingIn(leg.booklet, i18n.language) !== undefined && (
+              <>
+                <p className="rule-heading">{t(CommonKey.briefingLegTitle)}</p>
+                <Markdown
+                  text={legBriefingIn(leg.booklet, i18n.language) ?? ''}
+                  headingBase={LegBriefingHeading}
+                />
+              </>
+            )}
+            <LegBriefingEditor
+              key={`briefing-${tour.id}-${leg.from}-${leg.to}`}
+              booklet={leg.booklet}
+              locales={locales}
+              busy={busy}
+              onSave={(booklet) =>
+                run(async () => {
+                  onChanged(await api.updateTour(tour.id, { legs: [{ index, booklet }] }));
+                  onMessage({ text: t(CommonKey.briefingSaved) });
+                })
+              }
+            />
             <p className="leg-actions">
               {results.has(index) && (
                 <strong className={`leg-result ${results.get(index)?.outcome ?? ''}`}>
@@ -897,6 +940,20 @@ function TourEditor({
           onStarted={(text) => onMessage({ text })}
         />
       )}
+
+      <TourBriefingEditor
+        key={`briefing-${tour.id}`}
+        name={tour.name}
+        briefings={tour.briefings}
+        locales={locales}
+        busy={busy}
+        onSave={(briefings) =>
+          run(async () => {
+            onChanged(await api.updateTour(tour.id, { briefings }));
+            onMessage({ text: t(CommonKey.briefingSaved) });
+          })
+        }
+      />
 
       <form
         className="tour-details"

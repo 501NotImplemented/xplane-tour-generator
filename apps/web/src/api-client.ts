@@ -43,6 +43,7 @@ import {
   type LegRules,
   type TourRules,
   type TourWaypoint,
+  type TourBriefing,
   type TourSummary,
   type XPlaneLinkStatus,
   flightPath,
@@ -135,9 +136,13 @@ export interface TourChanges {
   /** Rules and waypoints of single legs. */
   readonly legs?: readonly {
     readonly index: number;
-    readonly rules: LegRules | null;
-    readonly waypoints: readonly TourWaypoint[];
+    readonly rules?: LegRules | null;
+    readonly waypoints?: readonly TourWaypoint[];
+    /** The leg briefing, Markdown by language code, whole. */
+    readonly booklet?: Readonly<Record<string, string>> | null;
   }[];
+  /** The tour briefings by language code, whole. */
+  readonly briefings?: Readonly<Record<string, TourBriefing>>;
 }
 
 export const api = {

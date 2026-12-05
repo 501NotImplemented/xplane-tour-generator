@@ -18,6 +18,7 @@ import {
 } from '@xtour/core';
 import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
 import { ApiLimit } from './api.constants';
+import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
 import { LegRulesSchema, TourRulesSchema, WaypointSchema } from './rule-schema';
 
 /** ISO 3166-1 alpha-2. */
@@ -266,16 +267,25 @@ export const UpdateTourInput = z.object({
     .array(
       z.object({
         index: z.number().int().min(0).max(TourLimit.maxStops).describe('Leg number, from 0'),
-        rules: LegRulesSchema.nullable().describe('The leg rules, whole; null: none of its own'),
+        rules: LegRulesSchema.nullable()
+          .optional()
+          .describe('The leg rules, whole; null: none of its own'),
         waypoints: z
           .array(WaypointSchema)
           .max(TourLimit.maxStops)
+          .optional()
           .describe('Points the track must pass within their radius'),
+        booklet: LegBriefingSchema.nullable()
+          .optional()
+          .describe('The leg briefing, Markdown by language code, whole'),
       }),
     )
     .max(TourLimit.maxStops)
     .optional()
-    .describe('Rules and waypoints of single legs; the other legs keep theirs'),
+    .describe('Rules, waypoints and briefing of single legs; what is left out stays'),
+  briefings: BriefingsSchema.optional().describe(
+    'The tour briefing by language code, whole: a title and Markdown text each',
+  ),
 });
 export type UpdateTourInput = z.output<typeof UpdateTourInput>;
 

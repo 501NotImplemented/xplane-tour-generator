@@ -335,14 +335,19 @@ export class TourApi {
       ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
       ...(input.favorite === undefined ? {} : { favorite: input.favorite }),
       ...(input.rules === undefined ? {} : { rules: input.rules }),
+      ...(input.briefings === undefined ? {} : { briefings: input.briefings }),
       ...(legChanges.size === 0
         ? {}
         : {
             legs: original.legs.map((leg, index) => {
               const change = legChanges.get(index);
-              return change === undefined
-                ? leg
-                : { ...leg, rules: change.rules, waypoints: change.waypoints };
+              if (change === undefined) return leg;
+              return {
+                ...leg,
+                ...(change.rules === undefined ? {} : { rules: change.rules }),
+                ...(change.waypoints === undefined ? {} : { waypoints: change.waypoints }),
+                ...(change.booklet === undefined ? {} : { booklet: change.booklet }),
+              };
             }),
           }),
       updatedAt: this.now().toISOString(),

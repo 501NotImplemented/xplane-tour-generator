@@ -733,6 +733,75 @@ dialog.fly-leg label:not(.choice) {
   width: auto;
 }
 
+.markdown > :first-child {
+  margin-top: 0;
+}
+
+.markdown p,
+.markdown ul,
+.markdown ol {
+  margin: 4px 0 8px;
+}
+
+.markdown ul,
+.markdown ol {
+  padding-left: 20px;
+}
+
+.markdown blockquote {
+  margin: 6px 0;
+  padding: 2px 10px;
+  border-left: 3px solid var(--rule);
+  color: var(--ink-soft);
+}
+
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  margin: 10px 0 4px;
+  color: var(--ink);
+  font-size: 1em;
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.briefing-editor {
+  margin: 8px 0 12px;
+}
+
+.briefing-editor > summary {
+  cursor: pointer;
+  color: var(--ink-soft);
+}
+
+.briefing-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.briefing-columns label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.briefing-preview {
+  min-height: 60px;
+  padding: 6px 10px;
+  border: 1px dashed var(--rule);
+  border-radius: 4px;
+  font-size: 0.95em;
+}
+
+.briefing-preview > span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink-soft);
+  font-size: 0.85em;
+}
+
 /* ------------------------------------------------------------ sections */
 
 .card + .card {

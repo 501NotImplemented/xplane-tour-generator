@@ -65,7 +65,7 @@ export interface LegRules {
 export interface TourLeg extends RouteLeg {
   readonly waypoints: readonly TourWaypoint[];
   readonly rules: LegRules | null;
-  /** Booklet text by language code (reserved, section 9). */
+  /** The leg's briefing, Markdown by language code (section 9). */
   readonly booklet: Readonly<Record<string, string>> | null;
 }
 
@@ -140,6 +140,14 @@ export interface TourPicture {
   readonly retrievedAt: string;
 }
 
+/** The author's briefing in one language: a title and Markdown text. */
+export interface TourBriefing {
+  /** The tour's name in this language; '' keeps the tour name. */
+  readonly title: string;
+  /** Markdown: headings, paragraphs, lists, emphasis, links (no HTML). */
+  readonly text: string;
+}
+
 export interface Tour {
   readonly schemaVersion: typeof TourFormat.schemaVersion;
   /** UUID; stays the same across edits and versions. */
@@ -189,6 +197,8 @@ export interface Tour {
   readonly progress: TourProgress;
   /** Not looked for yet when absent; null when none was found. */
   readonly picture?: TourPicture | null | undefined;
+  /** Briefings by language code ("en", "uk"); absent in older tours. */
+  readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
 }
 
 /** The short form the library lists. */
@@ -208,4 +218,6 @@ export interface TourSummary {
   readonly legs: number;
   readonly updatedAt: string;
   readonly picture?: TourPicture | null | undefined;
+  /** The tour's name by language code, where the author gave one. */
+  readonly titles?: Readonly<Record<string, string>> | undefined;
 }

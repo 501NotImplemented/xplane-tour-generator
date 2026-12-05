@@ -37,6 +37,8 @@ import { AircraftClassKeys } from '../generator-form';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from '../route-description';
 import { formatVariation, frequencyLabel, legAltitude, runwaySurfaceKey } from '../leg-view';
 import { RuleList } from '../RuleList';
+import { Markdown } from '../MarkdownText';
+import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from '../briefing-view';
 import { legRuleLines, tourRuleLines } from '../rule-text';
 import { RouteMapSvg } from './RouteMapSvg';
 import './booklet.css';
@@ -109,6 +111,9 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
   };
 }
 
+/** Where a briefing's # heading sits: under the h2 of a page, the h3 of a leg card. */
+const BriefingHeading = { overview: 3, leg: 4 } as const;
+
 export function Booklet({ tourId }: { tourId: string }) {
   const { t, i18n } = useTranslation(I18nNamespace.booklet);
   const [loaded, setLoaded] = useState<Loaded | 'missing'>();
@@ -126,10 +131,13 @@ export function Booklet({ tourId }: { tourId: string }) {
   }, [tourId, i18n.language]);
 
   useEffect(() => {
-    if (typeof loaded === 'object') document.title = `${loaded.tour.name} — ${t(BookletKey.title)}`;
+    if (typeof loaded === 'object') {
+      const name = titleIn(briefingTitles(loaded.tour.briefings), loaded.tour.name, i18n.language);
+      document.title = `${name} — ${t(BookletKey.title)}`;
+    }
     if (loaded === 'missing' || (typeof loaded === 'object' && mapReady))
       document.body.dataset['bookletReady'] = 'true';
-  }, [loaded, mapReady, t]);
+  }, [loaded, mapReady, t, i18n.language]);
 
   const onMapReady = useCallback(() => setMapReady(true), []);
 
@@ -176,7 +184,7 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
 
       <section className="sheet cover">
         <p className="cover-kicker">{t(BookletKey.title)}</p>
-        <h1>{tour.name}</h1>
+        <h1>{titleIn(briefingTitles(tour.briefings), tour.name, language)}</h1>
         <p className="cover-subtitle">
           {t(BookletKey.coverSubtitle, {
             aircraft: tc(AircraftClassKeys[tour.aircraft.classId]),
@@ -221,6 +229,13 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
         </p>
         <h2>{t(BookletKey.overviewTitle)}</h2>
         {tour.description !== '' && <p className="description">{tour.description}</p>}
+        {briefingTextIn(tour.briefings, language) !== undefined && (
+          <Markdown
+            text={briefingTextIn(tour.briefings, language) ?? ''}
+            headingBase={BriefingHeading.overview}
+            className="markdown briefing"
+          />
+        )}
         <h3>{t(BookletKey.overviewHowTitle)}</h3>
         <p>{t(BookletKey.overviewHow)}</p>
         <RuleList
@@ -489,6 +504,13 @@ function LegCard({
           ? t(BookletKey.legEasy)
           : factors.map((factor) => t(FactorKeys[factor])).join(' ')}
       </p>
+      {legBriefingIn(leg.booklet, language) !== undefined && (
+        <Markdown
+          text={legBriefingIn(leg.booklet, language) ?? ''}
+          headingBase={BriefingHeading.leg}
+          className="markdown briefing"
+        />
+      )}
       <RuleList
         lines={legRuleLines(leg, language)}
         heading={<p className="rule-heading">{tc(CommonKey.rulesLegTitle)}</p>}

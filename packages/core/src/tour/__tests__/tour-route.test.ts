@@ -64,6 +64,11 @@ describe('tour helpers', () => {
     expect(tourMatches(tour, 'an-2 zhuliany')).toBe(true);
     expect(tourMatches(tour, 'lviv')).toBe(false);
     expect(tourMatches(tour, '  ')).toBe(true);
+    const briefed = {
+      ...tour,
+      briefings: { en: { title: 'Around Kyiv', text: 'Watch the **Dnipro** bends.' } },
+    } as unknown as Tour;
+    expect(tourMatches(briefed, 'around dnipro')).toBe(true);
   });
 
   it('makes file names from any script', () => {

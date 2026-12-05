@@ -528,5 +528,19 @@
     "formBothNeeded": "{{field}}: fill in both values or neither.",
     "formBadWaypoint": "Waypoint \"{{line}}\": write an airport code or latitude and longitude, then the radius.",
     "formUnknownWaypoint": "Waypoint \"{{line}}\": no such airport; give its latitude and longitude instead."
+  },
+  "briefing": {
+    "title": "Briefing",
+    "legTitle": "Leg briefing",
+    "edit": "Change the briefing and the title",
+    "editLeg": "Change the leg briefing",
+    "language": "Language",
+    "titleField": "Tour name in this language",
+    "text": "Text (Markdown)",
+    "help": "# heading, **bold**, *italic*, - list, 1. numbered, > quote, [link](https://…). No HTML.",
+    "preview": "Preview",
+    "empty": "The text shows here as you type.",
+    "save": "Save briefing",
+    "saved": "Briefing saved."
   }
 }

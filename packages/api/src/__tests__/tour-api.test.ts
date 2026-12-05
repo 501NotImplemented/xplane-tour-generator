@@ -260,6 +260,23 @@ describe('tour API', () => {
       edits: [{ kind: 'remove', index: last - 1 }],
     });
     expect(edited.legs[1]?.rules?.maxTouchdownFpm).toBe(300);
+
+    // Briefings: a leg's text alone leaves its rules; titles reach the list.
+    const { tour: briefed } = await api.updateTour(
+      UpdateTourInput.parse({
+        id: tour.id,
+        briefings: { uk: { title: 'Правила', text: '# Вітаємо\n<b>Без</b> HTML' } },
+        legs: [{ index: 1, booklet: { en: 'Fuel at the **first** stop.' } }],
+      }),
+    );
+    expect(briefed.briefings?.['uk']?.text).toBe('# Вітаємо\nБез HTML');
+    expect(briefed.legs[1]?.booklet).toEqual({ en: 'Fuel at the **first** stop.' });
+    expect(briefed.legs[1]?.rules?.maxTouchdownFpm).toBe(300);
+    const listed = await api.listTours({ query: 'вітаємо' });
+    expect(listed.tours[0]?.titles).toEqual({ uk: 'Правила' });
+    expect(() =>
+      UpdateTourInput.parse({ id: tour.id, briefings: { 'not a code': { title: '', text: '' } } }),
+    ).toThrow();
     await expect(
       api.updateTour({ id: tour.id, legs: [{ index: 40, rules: null, waypoints: [] }] }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badEdit });

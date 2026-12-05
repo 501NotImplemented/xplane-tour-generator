@@ -25,6 +25,7 @@ import {
 } from '@xtour/core';
 import { ApiLimit } from './api.constants';
 import { CompleteGeneratorRequest, toGeneratorRequest } from './api-inputs';
+import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
 import {
   AltitudeFeet,
   cleanText,
@@ -50,7 +51,6 @@ const Bound = {
   fullCircle: 360,
   halfCircle: 180,
   countryCode: 2,
-  languageCode: 16,
   stationName: 200,
   classification: 40,
   source: 500,
@@ -103,9 +103,7 @@ const Leg = z.object({
   alternates: z.array(Alternate).max(ApiLimit.maxAlternates),
   waypoints: z.array(WaypointSchema).max(TourLimit.maxStops),
   rules: LegRulesSchema.nullable(),
-  booklet: z
-    .record(z.string().max(Bound.languageCode), Text(TourLimit.maxBookletLength))
-    .nullable(),
+  booklet: LegBriefingSchema.nullable(),
 });
 
 const Stop = z.object({
@@ -220,6 +218,7 @@ export const TourSchema = z
       completedAt: Instant.nullable(),
     }),
     picture: Picture.nullable().optional(),
+    briefings: BriefingsSchema.optional(),
   })
   .superRefine((tour, context) => {
     // Route continuity: leg n runs from stop n to stop n + 1.
