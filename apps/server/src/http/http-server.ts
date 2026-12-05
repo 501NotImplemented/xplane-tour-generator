@@ -4,7 +4,8 @@
  * delegate to the services passed in, so the same services can later be
  * reached from the CLI and the MCP server (plan, section 15).
  */
-import Fastify, { LogController } from 'fastify';
+import type { IncomingMessage, ServerResponse } from 'node:http';
+import Fastify, { LogController, type FastifyInstance, type RawServerDefault } from 'fastify';
 import fastifyStatic from '@fastify/static';
 import { z } from 'zod';
 import {
@@ -40,8 +41,15 @@ import { registerTourRoutes } from './tour-routes';
 import { registerXPlaneRoutes } from './xplane-routes';
 import { registerFlightRoutes } from './flight-routes';
 import type { FlightService } from '../flight/flight-service';
-import type { UkrainianAirfieldsService } from '../airports/ukrainian-airfields-service';
 import type { XPlaneService } from '../xplane/xplane-service';
+
+/** The server as route modules receive it. */
+export type HttpApp = FastifyInstance<
+  RawServerDefault,
+  IncomingMessage,
+  ServerResponse<IncomingMessage>,
+  Logger
+>;
 
 export interface HttpServerServices {
   readonly logger: Logger;
@@ -52,8 +60,8 @@ export interface HttpServerServices {
   readonly startedAt: number;
   readonly uiLanguage: () => string;
   readonly setUiLanguage: (language: string) => Promise<void>;
-  /** The Ukrainian airfields repository (Phase 2); absent: not offered. */
-  readonly ukrainianAirfields?: UkrainianAirfieldsService;
+  /** Routes of the author's own builds only (src/personal.ts); absent: none. */
+  readonly personalRoutes?: (app: HttpApp) => void;
   readonly openWindow: () => void;
   readonly xplaneStatus: () => XPlaneLinkStatus;
   /** Plugin install and simulator commands (M6); absent: those endpoints are not offered. */
@@ -87,8 +95,6 @@ export interface HttpServerServices {
 }
 
 /** Longest folder path the settings take (Windows allows 32767). */
-const MaxPathLength = 1024;
-const RepositoryBody = z.object({ repository: z.string().max(MaxPathLength).nullable() });
 const UiLanguageBody = z.object({ language: z.string().min(1) });
 const MaxQueryLength = 100;
 const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
@@ -168,17 +174,7 @@ export async function createHttpServer(services: HttpServerServices) {
     return reply.code(HttpStatus.noContent).send();
   });
 
-  const ukrainianAirfields = services.ukrainianAirfields;
-  if (ukrainianAirfields !== undefined) {
-    app.get(ApiPath.ukrainianAirfields, async () => ukrainianAirfields.get());
-    app.put(ApiPath.ukrainianAirfields, async (request, reply) => {
-      const body = RepositoryBody.safeParse(request.body);
-      if (!body.success) {
-        return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
-      }
-      return ukrainianAirfields.setRepository(body.data.repository);
-    });
-  }
+  services.personalRoutes?.(app);
 
   app.get(ApiPath.i18nLocales, async (): Promise<LocalesResponse> => ({
     sourceLocale: SourceLocale,

@@ -1,6 +1,13 @@
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 import type { UkrainianAirfield } from '@xtour/core';
-import { UkrainianAirfieldsService } from '../ukrainian-airfields-service';
+import {
+  readRepositoryFolder,
+  UkrainianAirfieldsService,
+  writeRepositoryFolder,
+} from '../ukrainian-airfields-service';
 
 const Alupka: UkrainianAirfield = {
   ident: 'UKFL',
@@ -52,5 +59,21 @@ describe('UkrainianAirfieldsService', () => {
     });
     expect(repository()).toBe('D:/Empty');
     expect((await target.setRepository('')).repository).toBeNull();
+  });
+});
+
+describe('repository folder file', () => {
+  it('saves the folder and reads it back; a missing or broken file: none', async () => {
+    const folder = await mkdtemp(path.join(os.tmpdir(), 'xtour-personal-'));
+    try {
+      const file = path.join(folder, 'personal.json');
+      expect(await readRepositoryFolder(file)).toBeNull();
+      await writeRepositoryFolder(file, 'D:/Repo');
+      expect(await readRepositoryFolder(file)).toBe('D:/Repo');
+      await writeFile(file, '{ not json');
+      expect(await readRepositoryFolder(file)).toBeNull();
+    } finally {
+      await rm(folder, { recursive: true, force: true });
+    }
   });
 });

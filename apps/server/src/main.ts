@@ -46,7 +46,10 @@ import { AirportDatabaseService } from './airports/airport-database-service';
 import { resolveAssetPaths } from './assets';
 import { FlightService } from './flight/flight-service';
 import { XPlaneLogbookReader } from './flight/xplane-logbook-reader';
-import { UkrainianAirfieldsService } from './airports/ukrainian-airfields-service';
+import { personalFeatures, personalRoutes } from './personal';
+
+/** Set to true by the bundler (see scripts/build-server.mjs). */
+declare const XTOUR_BUNDLED: boolean | undefined;
 import { EventHub } from './http/event-hub';
 import { createHttpServer, type HttpServer } from './http/http-server';
 import { RequestGuard } from './http/request-guard';
@@ -278,6 +281,16 @@ async function main(): Promise<void> {
     logger,
   });
 
+  // Personal features of the author's builds only (src/personal.ts). The
+  // check stays here, not in personal.ts, so the bundler drops their code.
+  const personal =
+    typeof XTOUR_BUNDLED === 'undefined' && personalFeatures()
+      ? await personalRoutes({
+          configDirectory: directories.config,
+          xplaneRoot: () => installationPath,
+        })
+      : undefined;
+
   const server = await createHttpServer({
     logger,
     guard: new RequestGuard(sessionToken, portOf),
@@ -295,15 +308,7 @@ async function main(): Promise<void> {
     xplaneStatus: () => xplane.status(),
     xplane: xplaneService,
     flights: flightService,
-    ukrainianAirfields: new UkrainianAirfieldsService({
-      repository: () => settings.sources.ukrainianAirfields,
-      saveRepository: async (folder) => {
-        settings = { ...settings, sources: { ...settings.sources, ukrainianAirfields: folder } };
-        await settingsStore.save(settings);
-      },
-      xplaneRoot: () => installationPath,
-      now: () => Date.now(),
-    }),
+    ...(personal === undefined ? {} : { personalRoutes: personal }),
     airports,
     tours,
     fmsFolder: () =>

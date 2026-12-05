@@ -13,16 +13,15 @@ import {
   TestPresetId,
   TourLimit,
   LandingSource,
-  PreferredSource,
   WarningCode,
   type GeneratorRequest,
   type LastLanding,
-  type UkrainianAirfields,
   type GeneratorRequestInput,
   type RouteCandidate,
   type RouteWarning,
   type TestPreset,
 } from '@xtour/core';
+import { PersonalFeatures } from './personal';
 
 export interface GeneratorForm {
   readonly topology: RouteTopology;
@@ -44,8 +43,8 @@ export interface GeneratorForm {
   readonly sameCountry: boolean;
   /** Stops only at airports not yet visited (X-Plane's logbook, recorded flights). */
   readonly avoidVisited: boolean;
-  /** Prefer the airfields of the XPlaneUkrainianAirfields repository as stops. */
-  readonly preferUkrainianAirfields: boolean;
+  /** Prefer the personal source's airports as stops (src/personal.ts). */
+  readonly preferPersonal: boolean;
 }
 
 export const DefaultGeneratorForm: GeneratorForm = {
@@ -63,7 +62,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   allowMilitary: false,
   sameCountry: false,
   avoidVisited: false,
-  preferUkrainianAirfields: false,
+  preferPersonal: false,
 };
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the field's format). */
@@ -93,7 +92,7 @@ export function fromPreset(preset: TestPreset): GeneratorForm {
     plannedAt: request.plannedAt?.slice(0, MinutePrecision) ?? '',
     allowClosed: request.allowClosed ?? false,
     sameCountry: (request.countries?.length ?? 0) > 0,
-    preferUkrainianAirfields: preset.preferredSource === PreferredSource.ukrainianAirfields,
+    preferPersonal: PersonalFeatures && preset.id === TestPresetId.ukraine,
     ...(request.avoidHubs === undefined ? {} : { avoidHubs: request.avoidHubs }),
   };
 }
@@ -131,25 +130,13 @@ export function toRequestBody(
     ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
     ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
     ...(form.avoidVisited && visited.length > 0 ? { avoided: [...visited] } : {}),
-    ...(form.preferUkrainianAirfields && preferred.length > 0
-      ? { preferred: [...new Set(preferred)] }
-      : {}),
+    ...(form.preferPersonal && preferred.length > 0 ? { preferred: [...new Set(preferred)] } : {}),
     ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
     ...(seed === '' ? {} : { seed: /^\d+$/.test(seed) ? Number(seed) : seed }),
   };
 }
 
 const DayLength = 'YYYY-MM-DD'.length;
-
-/** "824 airfields, 717 installed", or why there are none. */
-export function ukrainianAirfieldsText(source: UkrainianAirfields, t: TFunction): string {
-  if (source.repository === null) return t(CommonKey.generatorUaNoFolder);
-  if (source.problem !== null) return t(CommonKey.generatorUaNotFound);
-  return t(CommonKey.generatorUaCount, {
-    count: source.airfields.length,
-    installed: source.airfields.filter((airfield) => airfield.installed).length,
-  });
-}
 
 /** "Your last landing: EDFE, 2027-06-16 (X-Plane logbook)". */
 export function lastLandingText(landing: LastLanding, t: TFunction): string {

@@ -37,7 +37,6 @@ import {
   type LegStartsResponse,
   type LoadLegResponse,
   type PilotHistory,
-  type UkrainianAirfields,
   type RecorderStatus,
   type Tour,
   type TourEdit,
@@ -79,7 +78,7 @@ export class ApiRequestError extends Error {
   }
 }
 
-async function expectOk(response: Response): Promise<Response> {
+export async function expectOk(response: Response): Promise<Response> {
   if (response.status === HttpForbidden) markSessionExpired();
   if (!response.ok) {
     // A refusal comes with words (`{ error: "…" }`) and often a code the page translates.
@@ -93,7 +92,7 @@ async function expectOk(response: Response): Promise<Response> {
   return response;
 }
 
-async function send<T>(method: string, path: string, body?: unknown): Promise<T> {
+export async function send<T>(method: string, path: string, body?: unknown): Promise<T> {
   // No content type without a body: the server refuses an empty JSON body.
   const token = sessionStorage.getItem(TokenStorageKey) ?? '';
   const init: RequestInit = { method, headers: { [ApiHeader.sessionToken]: token } };
@@ -345,13 +344,6 @@ export const api = {
   /** Visited airports and the last landing (X-Plane's logbook and the recorder). */
   pilotHistory: async (): Promise<PilotHistory> =>
     (await expectOk(await fetch(ApiPath.pilotHistory))).json() as Promise<PilotHistory>,
-
-  /** The Ukrainian airfields repository and its airfields. */
-  ukrainianAirfields: async (): Promise<UkrainianAirfields> =>
-    (await expectOk(await fetch(ApiPath.ukrainianAirfields))).json() as Promise<UkrainianAirfields>,
-
-  setUkrainianAirfields: async (repository: string | null): Promise<UkrainianAirfields> =>
-    send('PUT', ApiPath.ukrainianAirfields, { repository }),
 
   /** Marks a leg (0-based) as flown without a recording. */
   selfReportLeg: async (tourId: string, leg: number): Promise<Tour> =>

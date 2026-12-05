@@ -1,15 +1,9 @@
 /**
  * The author's `XPlaneUkrainianAirfields` scenery repository (Phase 2): a
- * folder per oblast, a scenery pack per airfield. It is a preferred source
- * for the Ukraine preset: its airfields get a bonus when the generator
- * chooses stops, and the pack's install status is shown.
+ * folder per oblast, a scenery pack per airfield. A personal feature of the
+ * author's own builds (`npm run dev:personal`), never in a public build:
+ * its airfields are preferred stops of the Ukraine preset.
  */
-
-/** Where a preset's preferred airports come from. */
-export const PreferredSource = {
-  ukrainianAirfields: 'ukrainian-airfields',
-} as const;
-export type PreferredSource = (typeof PreferredSource)[keyof typeof PreferredSource];
 
 export interface UkrainianAirfield {
   /** The ident X-Plane uses (apt.dat header row). */
@@ -22,6 +16,9 @@ export interface UkrainianAirfield {
   /** The pack is in `Custom Scenery` and enabled in scenery_packs.ini. */
   readonly installed: boolean;
 }
+
+/** GET and PUT: the repository and its airfields (personal builds only). */
+export const UkrainianAirfieldsPath = '/api/ukrainian-airfields';
 
 /** GET /api/ukrainian-airfields */
 export interface UkrainianAirfields {

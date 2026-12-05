@@ -1,12 +1,27 @@
 /**
- * The Ukrainian airfields repository (Phase 2): its folder is a setting,
- * its airfields are read on demand and kept until the folder changes or a
- * minute has passed (packs get installed while the application runs).
+ * The Ukrainian airfields repository (Phase 2, the author's own builds
+ * only): its folder is kept in personal.json, its airfields are read on
+ * demand and kept until the folder changes or a minute has passed (packs
+ * get installed while the application runs).
  */
-import type { UkrainianAirfield, UkrainianAirfields } from '@xtour/core';
+import { readFile, writeFile } from 'node:fs/promises';
+import { z } from 'zod';
+import {
+  UkrainianAirfieldsPath,
+  type UkrainianAirfield,
+  type UkrainianAirfields,
+} from '@xtour/core';
 import { readUkrainianAirfields } from '@xtour/xplane';
+import type { HttpApp } from '../http/http-server';
+import { HttpStatus } from '../server.constants';
 
 const CacheMs = 60_000;
+const MaxPathLength = 1024;
+const JsonIndent = 2;
+// Schemas are made where used, so a bundle without the personal features
+// carries none of this module.
+const repositoryBody = () => z.object({ repository: z.string().max(MaxPathLength).nullable() });
+const personalFile = () => z.object({ ukrainianAirfields: z.string().nullable().default(null) });
 
 export interface UkrainianAirfieldsServiceOptions {
   readonly repository: () => string | null;
@@ -40,4 +55,35 @@ export class UkrainianAirfieldsService {
     this.cached = undefined;
     return this.get();
   }
+}
+
+/** The repository folder saved in a JSON file; a missing or broken file: none. */
+export async function readRepositoryFolder(file: string): Promise<string | null> {
+  try {
+    const parsed = personalFile().safeParse(JSON.parse(await readFile(file, 'utf8')));
+    return parsed.success ? parsed.data.ukrainianAirfields : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function writeRepositoryFolder(file: string, folder: string | null): Promise<void> {
+  await writeFile(
+    file,
+    `${JSON.stringify({ ukrainianAirfields: folder }, null, JsonIndent)}
+`,
+  );
+}
+
+/** GET and PUT of the repository and its airfields. */
+export function registerUkrainianAirfieldsRoutes(
+  app: HttpApp,
+  service: UkrainianAirfieldsService,
+): void {
+  app.get(UkrainianAirfieldsPath, async () => service.get());
+  app.put(UkrainianAirfieldsPath, async (request, reply) => {
+    const body = repositoryBody().safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    return service.setRepository(body.data.repository);
+  });
 }

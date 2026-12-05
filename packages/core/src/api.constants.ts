@@ -50,7 +50,6 @@ export const ApiPath = {
   flights: '/api/flights',
   flight: '/api/flights/:id',
   pilotHistory: '/api/pilot/history',
-  ukrainianAirfields: '/api/ukrainian-airfields',
 } as const;
 
 /** Path of one tour, or of an operation on it (`ApiPath.tourEdits`, …). */

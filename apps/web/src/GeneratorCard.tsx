@@ -18,12 +18,19 @@ import {
   type GeneratorRequest,
   type GeneratorResult,
   type PilotHistory,
-  type UkrainianAirfields,
   type Tour,
   type RouteCandidate,
   type TestPresetId,
 } from '@xtour/core';
 import { api } from './api-client';
+import {
+  PersonalFeatures,
+  personalText,
+  setUkrainianAirfields,
+  ukrainianAirfields,
+  ukrainianAirfieldsText,
+  type UkrainianAirfields,
+} from './personal';
 import { errorText } from './error-text';
 import {
   AircraftClassKeys,
@@ -31,7 +38,6 @@ import {
   PresetKeys,
   fromPreset,
   lastLandingText,
-  ukrainianAirfieldsText,
   problemKey,
   routeStops,
   toRequestBody,
@@ -78,7 +84,8 @@ export function GeneratorCard({
   const [uaSource, setUaSource] = useState<UkrainianAirfields>();
   const [uaFolder, setUaFolder] = useState('');
   useEffect(() => {
-    api.ukrainianAirfields().then(
+    if (!PersonalFeatures) return;
+    ukrainianAirfields().then(
       (source) => {
         setUaSource(source);
         setUaFolder(source.repository ?? '');
@@ -88,7 +95,7 @@ export function GeneratorCard({
   }, []);
   const saveUaFolder = async (): Promise<void> => {
     try {
-      const source = await api.setUkrainianAirfields(uaFolder);
+      const source = await setUkrainianAirfields(uaFolder);
       setUaSource(source);
     } catch (failure) {
       setError(errorText(failure, t));
@@ -104,9 +111,10 @@ export function GeneratorCard({
         : undefined;
       // Fresh, so a flight just landed counts as visited.
       const visited = request.avoidVisited ? (await api.pilotHistory()).visited : [];
-      const preferred = request.preferUkrainianAirfields
-        ? (await api.ukrainianAirfields()).airfields.map((airfield) => airfield.ident)
-        : [];
+      const preferred =
+        PersonalFeatures && request.preferPersonal
+          ? (await ukrainianAirfields()).airfields.map((airfield) => airfield.ident)
+          : [];
       const next = await api.generateRoutes(
         toRequestBody(request, departure?.isoCountry, visited, preferred),
       );
@@ -143,8 +151,8 @@ export function GeneratorCard({
       | 'allowMilitary'
       | 'sameCountry'
       | 'avoidVisited'
-      | 'preferUkrainianAirfields',
-    label: CommonKey,
+      | 'preferPersonal',
+    label: CommonKey | { readonly text: string },
     hint?: CommonKey,
   ) => (
     <label {...(hint === undefined ? {} : { title: t(hint) })}>
@@ -153,7 +161,7 @@ export function GeneratorCard({
         checked={form[key]}
         onChange={(event) => update({ [key]: event.target.checked })}
       />{' '}
-      {t(label)}
+      {typeof label === 'string' ? t(label) : label.text}
     </label>
   );
 
@@ -300,22 +308,23 @@ export function GeneratorCard({
           CommonKey.generatorAvoidVisited,
           CommonKey.generatorAvoidVisitedHint,
         )}
-        {checkbox('preferUkrainianAirfields', CommonKey.generatorPreferUa)}
-        {form.preferUkrainianAirfields && uaSource !== undefined && (
+        {PersonalFeatures &&
+          checkbox('preferPersonal', { text: personalText('preferUa', i18n.language) })}
+        {PersonalFeatures && form.preferPersonal && uaSource !== undefined && (
           <div className="ua-source">
             <p className={uaSource.problem === null ? 'muted' : 'warning-text'}>
-              {ukrainianAirfieldsText(uaSource, t)}
+              {ukrainianAirfieldsText(uaSource, i18n.language)}
             </p>
             {(uaSource.repository === null || uaSource.problem !== null) && (
               <span className="ua-folder">
                 <input
-                  aria-label={t(CommonKey.generatorUaFolder)}
-                  placeholder={t(CommonKey.generatorUaFolder)}
+                  aria-label={personalText('uaFolder', i18n.language)}
+                  placeholder={personalText('uaFolder', i18n.language)}
                   value={uaFolder}
                   onChange={(event) => setUaFolder(event.target.value)}
                 />{' '}
                 <button type="button" onClick={() => void saveUaFolder()}>
-                  {t(CommonKey.generatorUaSave)}
+                  {personalText('uaSave', i18n.language)}
                 </button>
               </span>
             )}

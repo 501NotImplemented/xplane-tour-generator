@@ -25,6 +25,9 @@ const applicationConstants = readFileSync(
 if (!applicationConstants.includes(`version: '${version}'`)) {
   fail(`package.json says ${version}; application.constants.ts must say the same.`);
 }
+if (process.env.XTOUR_PERSONAL === '1') {
+  fail('XTOUR_PERSONAL is set: personal features must not go into a public release.');
+}
 if (!existsSync(executable)) fail('No dist/XTourGenerator.exe: run npm run build:sea first.');
 if (!existsSync(path.join(dist, 'plugin', 'plugin.json'))) {
   fail('The executable carries no X-Plane plugin: run npm run plugin:build, then build again.');

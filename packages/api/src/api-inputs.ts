@@ -135,7 +135,7 @@ const generatorFields = {
     .array(Ident)
     .max(ApiLimit.maxAvoided)
     .optional()
-    .describe('Airports to prefer as stops (a preset source such as the Ukrainian airfields)'),
+    .describe('Airports to prefer as stops'),
   candidates: z.number().int().min(1).max(GeneratorLimit.maxCandidates).optional(),
 };
 

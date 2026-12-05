@@ -17,6 +17,9 @@ import path from 'node:path';
 const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
 
+if (process.env.XTOUR_PERSONAL === '1') {
+  throw new Error('XTOUR_PERSONAL is set: a bundled server never carries personal features.');
+}
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
 

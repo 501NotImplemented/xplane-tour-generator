@@ -15,6 +15,7 @@
   "scripts": {
     "dev": "npm run build -w @xtour/web && npm run dev -w @xtour/server",
     "dev:web": "npm run dev -w @xtour/web",
+    "dev:personal": "node scripts/dev-personal.mjs",
     "build": "npm run build -w @xtour/web && node scripts/build-server.mjs",
     "build:tray": "node scripts/build-tray-helper.mjs",
     "build:sea": "npm run build:tray && npm run build && node scripts/build-sea.mjs",
