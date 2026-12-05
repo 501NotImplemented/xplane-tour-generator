@@ -34,6 +34,10 @@ export const FileName = {
   testTours: 'test-tours.json',
   /** Folder for a snapshot fetched by Update from OurAirports. */
   ourAirportsDownload: 'ourairports',
+  /** Sights found along legs (Wikidata), one file per leg and language. */
+  sights: 'sights',
+  /** openAIP reporting points, one file per country. */
+  reportingPoints: 'reporting-points',
 } as const;
 
 export const JsonIndentation = 2;
@@ -66,3 +70,6 @@ export const CommandLineSwitch = {
 
 /** process.argv holds the node binary and the script before user arguments. */
 export const FirstUserArgumentIndex = 2;
+
+/** A Wikidata query over a dense box can take tens of seconds. */
+export const SparqlTimeoutMs = 30_000;

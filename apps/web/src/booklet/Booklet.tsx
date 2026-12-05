@@ -20,6 +20,7 @@ import {
   CommonKey,
   I18nNamespace,
   LegOutcome,
+  SightLimit,
   checklist,
   classFits,
   legDifficulty,
@@ -28,6 +29,8 @@ import {
   type AirportDatabaseStatus,
   type AirportDetail,
   type DifficultyFactor,
+  type LegReportingPoints,
+  type Sight,
   type Tour,
   type TourLeg,
 } from '@xtour/core';
@@ -40,6 +43,7 @@ import { RuleList } from '../RuleList';
 import { Markdown } from '../MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from '../briefing-view';
 import { legRuleLines, tourRuleLines } from '../rule-text';
+import { ReportingPointList, SightList } from '../LegSights';
 import { RouteMapSvg } from './RouteMapSvg';
 import './booklet.css';
 
@@ -73,7 +77,29 @@ interface Loaded {
   readonly airports: ReadonlyMap<string, AirportDetail>;
   readonly abouts: ReadonlyMap<string, AirportAbout>;
   readonly database: AirportDatabaseStatus | undefined;
+  /** Per leg, in order: undefined where the lookup failed. */
+  readonly sights: readonly (readonly Sight[] | null | undefined)[];
+  readonly reportingPoints: readonly (LegReportingPoints | null | undefined)[];
 }
+
+/**
+ * Waits for a slow lookup only so long: the printed page must be ready
+ * before the printer gives up. The server keeps what arrives later, so the
+ * next print has it.
+ */
+const SlowLookupMs = 40_000;
+function inTime<T>(work: Promise<T>): Promise<T> {
+  return Promise.race([
+    work,
+    new Promise<T>((_, reject) =>
+      setTimeout(() => reject(new Error('lookup took too long')), SlowLookupMs),
+    ),
+  ]);
+}
+
+/** A lookup that failed (undefined) is told as such; null (unknown airport) stays. */
+const orFailed = <T,>(value: T | undefined): T | 'failed' =>
+  value === undefined ? 'failed' : value;
 
 /** The airports a booklet describes: each leg's destination and the first departure. */
 function describedIdents(tour: Tour): string[] {
@@ -91,10 +117,18 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
       return undefined;
     }
   };
-  const [details, abouts, database] = await Promise.all([
+  const [details, abouts, database, sights, reportingPoints] = await Promise.all([
     Promise.all(idents.map((ident) => settled(api.airport(ident)))),
     Promise.all(describedIdents(tour).map((ident) => settled(api.airportAbout(ident, language)))),
     settled(api.airportDatabase()),
+    Promise.all(
+      tour.legs.map((leg) =>
+        leg.distanceNm > SightLimit.maxLegNm
+          ? Promise.resolve([])
+          : settled(inTime(api.legSights(leg.from, leg.to, language))),
+      ),
+    ),
+    Promise.all(tour.legs.map((leg) => settled(inTime(api.legReportingPoints(leg.from, leg.to))))),
   ]);
   return {
     tour,
@@ -108,6 +142,8 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
       }),
     ),
     database,
+    sights,
+    reportingPoints,
   };
 }
 
@@ -409,6 +445,12 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
           {[...loaded.abouts.values()].some(
             (about) => about.airport !== null || about.place !== null,
           ) && <li>{t(BookletKey.sourcesWikipedia)}</li>}
+          {loaded.sights.some((sights) => sights != null && sights.length > 0) && (
+            <li>{t(BookletKey.sourcesSights, { corridor: SightLimit.corridorNm })}</li>
+          )}
+          {loaded.reportingPoints.some((found) => found != null && found.points.length > 0) && (
+            <li>{t(BookletKey.sourcesReportingPoints)}</li>
+          )}
           <li>
             {t(BookletKey.sourcesMade, {
               application: Application.displayName,
@@ -504,6 +546,16 @@ function LegCard({
       <RuleList
         lines={legRuleLines(leg, language)}
         heading={<p className="rule-heading">{tc(CommonKey.rulesLegTitle)}</p>}
+      />
+      <SightList
+        sights={orFailed(loaded.sights[index])}
+        from={leg.from}
+        distanceNm={leg.distanceNm}
+        heading={<p className="rule-heading">{tc(CommonKey.sightsTitle)}</p>}
+      />
+      <ReportingPointList
+        found={orFailed(loaded.reportingPoints[index])}
+        heading={<p className="rule-heading">{tc(CommonKey.vrpTitle)}</p>}
       />
       {airportsShown.map((ident) => (
         <AirportBlock

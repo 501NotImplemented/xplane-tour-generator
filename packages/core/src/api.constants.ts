@@ -16,6 +16,9 @@ export const ApiPath = {
   events: '/api/events',
   instanceOpenWindow: '/api/instance/open-window',
   settingsUiLanguage: '/api/settings/ui-language',
+  /** Which outside sources are set up; never their keys. */
+  settingsSources: '/api/settings/sources',
+  settingsOpenAipKey: '/api/settings/sources/openaip-key',
   i18nLocales: '/api/i18n/locales',
   i18nResources: '/api/i18n/resources/:locale/:namespace',
   i18nReload: '/api/i18n/reload',
@@ -29,6 +32,8 @@ export const ApiPath = {
   airport: '/api/airports/:ident',
   airportAbout: '/api/airports/:ident/about',
   metar: '/api/metar',
+  legSights: '/api/legs/sights',
+  legReportingPoints: '/api/legs/reporting-points',
   airportDatabase: '/api/airport-database',
   airportDatabaseRefresh: '/api/airport-database/refresh',
   countries: '/api/countries',
@@ -87,6 +92,11 @@ export function bookletPagePath(tourId: string, language: string): string {
 /** Path of what Wikipedia says about one airport. */
 export function airportAboutPath(ident: string): string {
   return ApiPath.airportAbout.replace(':ident', encodeURIComponent(ident));
+}
+
+/** Which outside sources the user has set up (`ApiPath.settingsSources`). */
+export interface SourceSettings {
+  readonly openAipKey: boolean;
 }
 
 /** Builds the concrete path of a namespace file for i18next's HTTP loading. */

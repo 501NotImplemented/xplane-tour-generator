@@ -245,11 +245,14 @@ export const WikimediaUserAgent = 'XTourGenerator/0.1 (X-Plane tour planner)';
 const RequestTimeoutMs = 15_000;
 
 /** `fetchJson` over the network. */
-export function httpFetchJson(userAgent: string = WikimediaUserAgent): FetchJson {
+export function httpFetchJson(
+  userAgent: string = WikimediaUserAgent,
+  timeoutMs: number = RequestTimeoutMs,
+): FetchJson {
   return async (url) => {
     const response = await fetch(url, {
       headers: { 'User-Agent': userAgent, Accept: 'application/json' },
-      signal: AbortSignal.timeout(RequestTimeoutMs),
+      signal: AbortSignal.timeout(timeoutMs),
     });
     if (!response.ok) throw new Error(`${response.status} from ${new URL(url).hostname}`);
     return response.json();

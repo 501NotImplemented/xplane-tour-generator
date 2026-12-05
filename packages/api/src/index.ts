@@ -15,3 +15,5 @@ export * from './test-tours';
 export * from './wikimedia-picture';
 export * from './airport-about';
 export * from './metar';
+export * from './wikidata-sights';
+export * from './openaip-reporting-points';

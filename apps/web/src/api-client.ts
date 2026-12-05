@@ -21,6 +21,9 @@ import {
   type AirportAbout,
   type AirportDetail,
   type MetarReports,
+  type LegReportingPoints,
+  type Sight,
+  type SourceSettings,
   airportAboutPath,
   bookletPagePath,
   type AirportMapPoint,
@@ -225,6 +228,40 @@ export const api = {
         await fetch(`${ApiPath.metar}?${new URLSearchParams({ idents: idents.join(',') })}`),
       )
     ).json() as Promise<MetarReports>,
+
+  /** Sights along a leg (Wikidata), in the language where Wikidata has it; null: an airport is unknown. */
+  legSights: async (from: string, to: string, language: string): Promise<Sight[] | null> => {
+    const response = await fetch(
+      `${ApiPath.legSights}?${new URLSearchParams({ from, to, language })}`,
+    );
+    if (response.status === HttpNotFound) return null;
+    return (await expectOk(response)).json() as Promise<Sight[]>;
+  },
+
+  /** VFR reporting points of a leg (openAIP, with the user's key); null: an airport is unknown. */
+  legReportingPoints: async (from: string, to: string): Promise<LegReportingPoints | null> => {
+    const response = await fetch(
+      `${ApiPath.legReportingPoints}?${new URLSearchParams({ from, to })}`,
+    );
+    if (response.status === HttpNotFound) return null;
+    return (await expectOk(response)).json() as Promise<LegReportingPoints>;
+  },
+
+  /** Which outside sources are set up. */
+  sourceSettings: async (): Promise<SourceSettings> =>
+    (await expectOk(await fetch(ApiPath.settingsSources))).json() as Promise<SourceSettings>,
+
+  /** Keeps the openAIP key on the server; null removes it. */
+  setOpenAipKey: async (key: string | null): Promise<SourceSettings> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.settingsOpenAipKey, {
+          method: 'PUT',
+          headers: writeHeaders(),
+          body: JSON.stringify({ key }),
+        }),
+      )
+    ).json() as Promise<SourceSettings>,
 
   countries: async (): Promise<CountrySummary[]> =>
     (await expectOk(await fetch(ApiPath.countries))).json() as Promise<CountrySummary[]>,

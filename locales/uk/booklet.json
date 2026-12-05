@@ -83,6 +83,8 @@
     "map": "Підкладка мапи: Natural Earth.",
     "photo": "Фото на обкладинці: {{title}}, {{author}}, {{license}}, Wikimedia Commons, отримано {{date}}.",
     "wikipedia": "Тексти про аеродроми й місця: Вікіпедія, CC BY-SA 4.0.",
+    "sights": "Що побачити дорогою: Wikidata (CC0), не далі {{corridor}} NM від курсу.",
+    "reportingPoints": "Пункти донесення VFR: openAIP (www.openaip.net), CC BY-NC 4.0; звірте з офіційним AIP.",
     "made": "Створено в {{application}} {{version}}, {{date}}."
   }
 }

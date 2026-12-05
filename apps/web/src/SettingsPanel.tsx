@@ -2,8 +2,14 @@
  * Settings: theme, translation files and their report, and the version.
  * The language is chosen in the top bar.
  */
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey, type HealthResponse, type LocalesResponse } from '@xtour/core';
+import {
+  CommonKey,
+  type HealthResponse,
+  type LocalesResponse,
+  type SourceSettings,
+} from '@xtour/core';
 import { api } from './api-client';
 import { Theme } from './theme';
 
@@ -71,6 +77,8 @@ export function SettingsPanel({
         </button>
       </p>
 
+      <SourcesSettings />
+
       <h3>{t(CommonKey.shellAbout)}</h3>
       <p>{t(CommonKey.statusServerRunning)}</p>
       {health && (
@@ -83,5 +91,70 @@ export function SettingsPanel({
         </p>
       )}
     </section>
+  );
+}
+
+/** Keys of outside data sources; the page never sees a saved key again. */
+function SourcesSettings() {
+  const { t } = useTranslation();
+  const [sources, setSources] = useState<SourceSettings>();
+  const [key, setKey] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    api.sourceSettings().then(setSources, () => undefined);
+  }, []);
+
+  const save = async (next: string | null) => {
+    setBusy(true);
+    setFailed(false);
+    try {
+      setSources(await api.setOpenAipKey(next));
+      setKey('');
+    } catch {
+      setFailed(true);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  if (sources === undefined) return null;
+  return (
+    <>
+      <h3>{t(CommonKey.sourcesTitle)}</h3>
+      <form
+        className="source-key"
+        onSubmit={(event) => {
+          event.preventDefault();
+          if (key.trim() !== '') void save(key.trim());
+        }}
+      >
+        <label>
+          <span>{t(CommonKey.sourcesOpenAip)}</span>
+          <input
+            type="password"
+            autoComplete="off"
+            spellCheck={false}
+            value={key}
+            onChange={(event) => setKey(event.target.value)}
+          />
+        </label>{' '}
+        <button type="submit" disabled={busy || key.trim() === ''}>
+          {t(CommonKey.sourcesSaveKey)}
+        </button>{' '}
+        {sources.openAipKey && (
+          <button type="button" disabled={busy} onClick={() => void save(null)}>
+            {t(CommonKey.sourcesRemoveKey)}
+          </button>
+        )}
+      </form>
+      <p className={failed ? 'error' : 'muted'}>
+        {failed
+          ? t(CommonKey.sourcesFailed)
+          : t(sources.openAipKey ? CommonKey.sourcesOpenAipSet : CommonKey.sourcesOpenAipNone)}
+      </p>
+      <p className="muted small">{t(CommonKey.sourcesOpenAipHint)}</p>
+    </>
   );
 }

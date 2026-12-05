@@ -52,6 +52,13 @@ export const SettingsSchema = z.object({
       pluginLinkToken: z.string().nullable().default(null),
     })
     .prefault({}),
+  /** Keys of outside data sources the user signed up for. */
+  sources: z
+    .object({
+      /** openAIP API key (www.openaip.net, free, non-commercial use): VFR reporting points. */
+      openAipApiKey: z.string().nullable().default(null),
+    })
+    .prefault({}),
 });
 export type Settings = z.infer<typeof SettingsSchema>;
 

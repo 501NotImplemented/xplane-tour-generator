@@ -556,5 +556,67 @@
     "byAuthor": "Cover image by the tour's author",
     "saved": "Cover saved.",
     "removed": "Cover removed."
+  },
+  "sights": {
+    "title": "Sights on the way",
+    "left": "{{distance}} NM left",
+    "right": "{{distance}} NM right",
+    "on": "on the course",
+    "along": "{{distance}} NM from {{from}}",
+    "none": "Wikidata knows nothing notable within {{corridor}} NM of the course.",
+    "tooLong": "Not looked for on legs over {{distance}} NM.",
+    "failed": "Wikidata could not be reached.",
+    "source": "From Wikidata (CC0), within {{corridor}} NM of the course; names as Wikidata gives them.",
+    "kind": {
+      "castle": "castle",
+      "palace": "palace",
+      "fortress": "fortress",
+      "ruins": "ruins",
+      "cathedral": "cathedral",
+      "monastery": "monastery",
+      "monument": "monument",
+      "tower": "tower",
+      "lighthouse": "lighthouse",
+      "bridge": "bridge",
+      "dam": "dam",
+      "power-plant": "nuclear power plant",
+      "lake": "lake",
+      "reservoir": "reservoir",
+      "waterfall": "waterfall",
+      "mountain": "mountain",
+      "volcano": "volcano",
+      "island": "island",
+      "national-park": "national park"
+    },
+    "lookingUp": "Asking Wikidata… The first lookup of a leg can take up to a minute; then it is kept."
+  },
+  "vrp": {
+    "title": "VFR reporting points",
+    "where": "{{distance}} NM {{direction}} of {{airport}}",
+    "compulsory": "compulsory",
+    "noKey": "Add an openAIP key in Settings to see the VFR reporting points.",
+    "none": "openAIP has no reporting points near this leg.",
+    "failed": "openAIP could not be reached or did not accept the key.",
+    "source": "From openAIP (CC BY-NC 4.0), within {{radius}} NM of the airports. Check the official AIP before flying.",
+    "direction": {
+      "n": "north",
+      "ne": "northeast",
+      "e": "east",
+      "se": "southeast",
+      "s": "south",
+      "sw": "southwest",
+      "w": "west",
+      "nw": "northwest"
+    }
+  },
+  "sources": {
+    "title": "Data sources",
+    "openAip": "openAIP key",
+    "openAipHint": "For the VFR reporting points of each leg. A free key: sign up at openaip.net, then Profile → API Clients. openAIP data is for non-commercial use only (CC BY-NC 4.0). The key stays on this computer.",
+    "openAipSet": "A key is saved.",
+    "openAipNone": "No key yet.",
+    "saveKey": "Save key",
+    "removeKey": "Remove key",
+    "failed": "The key could not be saved."
   }
 }

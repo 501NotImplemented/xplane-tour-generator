@@ -9,6 +9,7 @@ import { Fragment, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CommonKey, type RouteLeg } from '@xtour/core';
 import { LegBriefing } from './LegBriefing';
+import { LegSights } from './LegSights';
 import { compactDuration, legAltitude, simBriefUrl, type LegAirport } from './leg-view';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from './route-description';
 
@@ -124,6 +125,7 @@ export function LegTable<Leg extends RouteLeg>({
                       )}
                     </p>
                     {details?.(leg, index)}
+                    <LegSights from={leg.from} to={leg.to} distanceNm={leg.distanceNm} />
                     <LegBriefing from={leg.from} to={leg.to} departureToo={index === 0} />
                   </td>
                 </tr>

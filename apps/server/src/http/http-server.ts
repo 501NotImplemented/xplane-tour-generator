@@ -19,7 +19,10 @@ import {
   type HealthResponse,
   type I18nNamespace,
   type LocalesResponse,
+  type LegReportingPoints,
   type MetarReports,
+  type Sight,
+  type SourceSettings,
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import {
@@ -27,6 +30,8 @@ import {
   TourApi,
   type AboutAirport,
   type MetarAirport,
+  type ReportingLegEnd,
+  type SightsLeg,
   type TourApiOptions,
   type TourLibrary,
 } from '@xtour/api';
@@ -92,6 +97,18 @@ export interface HttpServerServices {
   readonly printBooklet?: (tourId: string, language: string) => Promise<Buffer>;
   /** The latest METARs; absent: the endpoint answers 503. */
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
+  /** Sights along a leg (Wikidata); absent: the endpoint answers 503. */
+  readonly legSights?: (leg: SightsLeg, language: string) => Promise<Sight[]>;
+  /** VFR reporting points of a leg (openAIP); absent: the endpoint answers 503. */
+  readonly legReportingPoints?: (
+    from: ReportingLegEnd,
+    to: ReportingLegEnd,
+  ) => Promise<LegReportingPoints>;
+  /** The user's keys of outside sources; absent: not offered. */
+  readonly sources?: {
+    readonly settings: () => SourceSettings;
+    readonly setOpenAipKey: (key: string | null) => Promise<void>;
+  };
 }
 
 /** Longest folder path the settings take (Windows allows 32767). */
@@ -109,6 +126,20 @@ const MetarQuery = z.object({
     .max(MaxQueryLength)
     .transform((value) => [...new Set(value.split(',').filter((ident) => ident !== ''))])
     .pipe(z.array(z.string()).min(1).max(MaxMetarAirports)),
+});
+const LegQuery = z.object({
+  from: z.string().min(1).max(MaxQueryLength),
+  to: z.string().min(1).max(MaxQueryLength),
+  language: z.string().min(1).max(MaxQueryLength).optional(),
+});
+const MaxKeyLength = 200;
+const OpenAipKeyBody = z.object({
+  key: z
+    .string()
+    .trim()
+    .max(MaxKeyLength)
+    .regex(/^[!-~]*$/)
+    .nullable(),
 });
 const RefreshBody = z.object({ force: z.boolean().optional() }).prefault({});
 const I18nResourcesParams = z.object({
@@ -226,6 +257,70 @@ export async function createHttpServer(services: HttpServerServices) {
       services.logger.warn({ err: error, ident: airport.ident }, 'Wikipedia lookup failed');
       return reply.code(HttpStatus.badGateway).send({ error: 'Wikipedia lookup failed' });
     }
+  });
+
+  /** Both ends of a leg from the query, or the reply already sent. */
+  const legEnds = (query: unknown) => {
+    const parsed = LegQuery.safeParse(query);
+    if (!parsed.success) return { error: HttpStatus.badRequest } as const;
+    const from = services.airports.airport(parsed.data.from);
+    const to = services.airports.airport(parsed.data.to);
+    if (from === undefined || to === undefined) return { error: HttpStatus.notFound } as const;
+    const end = (airport: typeof from) => ({
+      ident: airport.ident,
+      latitude: airport.latitude,
+      longitude: airport.longitude,
+      country: airport.isoCountry,
+    });
+    return { from: end(from), to: end(to), language: parsed.data.language } as const;
+  };
+
+  app.get(ApiPath.legSights, async (request, reply) => {
+    const leg = legEnds(request.query);
+    if ('error' in leg) return reply.code(leg.error).send({ error: 'two known airports needed' });
+    if (services.legSights === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    try {
+      return await services.legSights(leg, leg.language ?? services.uiLanguage());
+    } catch (error) {
+      services.logger.warn(
+        { err: error, from: leg.from.ident, to: leg.to.ident },
+        'Wikidata lookup failed',
+      );
+      return reply.code(HttpStatus.badGateway).send({ error: 'Wikidata lookup failed' });
+    }
+  });
+
+  app.get(ApiPath.legReportingPoints, async (request, reply) => {
+    const leg = legEnds(request.query);
+    if ('error' in leg) return reply.code(leg.error).send({ error: 'two known airports needed' });
+    if (services.legReportingPoints === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    try {
+      return await services.legReportingPoints(leg.from, leg.to);
+    } catch (error) {
+      services.logger.warn(
+        { err: error, from: leg.from.ident, to: leg.to.ident },
+        'openAIP lookup failed',
+      );
+      return reply.code(HttpStatus.badGateway).send({ error: 'openAIP lookup failed' });
+    }
+  });
+
+  app.get(ApiPath.settingsSources, async (_request, reply) => {
+    if (services.sources === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    return services.sources.settings();
+  });
+
+  app.put(ApiPath.settingsOpenAipKey, async (request, reply) => {
+    const body = OpenAipKeyBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not a key' });
+    if (services.sources === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    const key = body.data.key === null || body.data.key === '' ? null : body.data.key;
+    await services.sources.setOpenAipKey(key);
+    return services.sources.settings();
   });
 
   app.post(ApiPath.tourBooklet, async (request, reply) => {

@@ -33,6 +33,8 @@ export * from './tour/file-slug';
 export * from './tour/fms';
 export * from './tour/vfr-altitude';
 export * from './booklet/booklet-model';
+export * from './sights/sights.constants';
+export * from './sights/leg-sights';
 export * from './flight/flight.constants';
 export * from './flight/flight-types';
 export * from './flight/flight-recorder';

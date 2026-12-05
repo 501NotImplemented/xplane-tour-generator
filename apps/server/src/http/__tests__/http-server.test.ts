@@ -37,7 +37,7 @@ afterEach(async () => {
   await rm(temporary, { recursive: true, force: true });
 });
 
-async function createServer() {
+async function createServer(extra: Partial<Parameters<typeof createHttpServer>[0]> = {}) {
   const locales = new LocaleStore({ builtIn: builtInLocales, user: temporary }, logger);
   await locales.reload();
   let language = 'en';
@@ -91,6 +91,7 @@ async function createServer() {
       generatorPool: () => generatorPool,
       ourAirportsSnapshot: () => null,
     },
+    ...extra,
   });
   return {
     server,
@@ -362,6 +363,58 @@ describe('HTTP server', () => {
     expect(again.request).toEqual(result.request);
     expect((await generate({ ...request, aircraftClass: 'balloon' })).statusCode).toBe(400);
     expect((await generate({ ...request, plannedAt: 'tomorrow' })).statusCode).toBe(400);
+    await server.close();
+  });
+
+  it('keeps the openAIP key on the server: the page only learns whether there is one', async () => {
+    let key: string | null = null;
+    const { server } = await createServer({
+      sources: {
+        settings: () => ({ openAipKey: key !== null }),
+        setOpenAipKey: async (next) => {
+          key = next;
+        },
+      },
+    });
+    const put = (body: unknown) =>
+      server.inject({
+        method: 'PUT',
+        url: ApiPath.settingsOpenAipKey,
+        headers: { ...headers, [ApiHeader.sessionToken]: token },
+        payload: body as object,
+      });
+    expect((await put({ key: ' abc123 ' })).json()).toEqual({ openAipKey: true });
+    expect(key).toBe('abc123');
+    expect((await put({ key: 'two words' })).statusCode).toBe(400);
+    expect((await server.inject({ url: ApiPath.settingsSources, headers })).json()).toEqual({
+      openAipKey: true,
+    });
+    expect((await put({ key: null })).json()).toEqual({ openAipKey: false });
+    await server.close();
+  });
+
+  it('looks up the sights and reporting points of a leg between known airports', async () => {
+    const asked: string[] = [];
+    const { server } = await createServer({
+      legSights: async (leg, language) => {
+        asked.push(`${leg.from.ident}-${leg.to.ident} ${language}`);
+        return [];
+      },
+      legReportingPoints: async () => ({ source: 'no-key', points: [] }),
+    });
+    const sights = await server.inject({
+      url: `${ApiPath.legSights}?from=UKKK&to=UKKK&language=uk`,
+      headers,
+    });
+    expect(sights.json()).toEqual([]);
+    expect(asked).toEqual(['UKKK-UKKK uk']);
+    const unknown = await server.inject({ url: `${ApiPath.legSights}?from=UKKK&to=XXXX`, headers });
+    expect(unknown.statusCode).toBe(404);
+    const points = await server.inject({
+      url: `${ApiPath.legReportingPoints}?from=UKKK&to=UKKK`,
+      headers,
+    });
+    expect(points.json()).toEqual({ source: 'no-key', points: [] });
     await server.close();
   });
 });

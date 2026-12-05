@@ -1,0 +1,274 @@
+/**
+ * What a leg passes: sights (castles, lakes, mountains) near the course
+ * line, from Wikidata, and the VFR reporting points around its airports,
+ * from openAIP. Every one comes from a source with a link; nothing is
+ * guessed. This module holds the types and the geometry, free of any
+ * network access.
+ */
+import { MeanEarthRadiusMeters, MetersPerNauticalMile } from '../geo/geo.constants';
+import { greatCircleDistanceMeters, initialCourseTrue, type GeoPoint } from '../geo/great-circle';
+import {
+  CompassPoint,
+  CourseSide,
+  ReportingPointLimit,
+  SightLimit,
+  type ReportingPointSource,
+  type SightKind,
+} from './sights.constants';
+
+/** A sight near a leg. */
+export interface Sight {
+  /** Wikidata item, e.g. "Q151510". */
+  readonly id: string;
+  /** In the UI language, else English: as Wikidata names it. */
+  readonly name: string;
+  readonly kind: SightKind;
+  readonly latitude: number;
+  readonly longitude: number;
+  /** From the departure, along the course. */
+  readonly alongNm: number;
+  /** Off the course line. */
+  readonly offNm: number;
+  readonly side: CourseSide;
+  /** The Wikipedia article in the UI language, else the Wikidata page. */
+  readonly url: string;
+  /** Wikipedia articles about it: how well known it is. */
+  readonly sitelinks: number;
+}
+
+/** A VFR reporting point near a leg. */
+export interface ReportingPoint {
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly compulsory: boolean;
+  /** The airport it is told from: the nearer end of the leg. */
+  readonly airport: string;
+  readonly distanceNm: number;
+  readonly direction: CompassPoint;
+}
+
+export interface LegReportingPoints {
+  readonly source: ReportingPointSource;
+  readonly points: readonly ReportingPoint[];
+}
+
+/** Where a point lies against a leg's course line. */
+export interface CoursePosition {
+  readonly alongNm: number;
+  /** Signed: positive right of the course. */
+  readonly crossNm: number;
+}
+
+const DegreesPerHalfTurn = 180;
+const FullTurnDegrees = 360;
+const toRadians = (degrees: number): number => (degrees * Math.PI) / DegreesPerHalfTurn;
+const toDegrees = (radians: number): number => (radians * DegreesPerHalfTurn) / Math.PI;
+
+/** Along-track and cross-track distance of a point from the great circle from → to. */
+export function coursePosition(from: GeoPoint, to: GeoPoint, point: GeoPoint): CoursePosition {
+  const angular = greatCircleDistanceMeters(from, point) / MeanEarthRadiusMeters;
+  const bearing = toRadians(initialCourseTrue(from, point) - initialCourseTrue(from, to));
+  const cross = Math.asin(Math.sin(angular) * Math.sin(bearing));
+  const along = Math.acos(Math.min(1, Math.cos(angular) / Math.cos(cross)));
+  const sign = Math.cos(bearing) < 0 ? -1 : 1;
+  const toNm = (radians: number) => (radians * MeanEarthRadiusMeters) / MetersPerNauticalMile;
+  return { alongNm: sign * toNm(along), crossNm: toNm(cross) };
+}
+
+/** The point a fraction of the way along the great circle. */
+export function intermediatePoint(from: GeoPoint, to: GeoPoint, fraction: number): GeoPoint {
+  const delta = greatCircleDistanceMeters(from, to) / MeanEarthRadiusMeters;
+  if (delta === 0) return from;
+  const a = Math.sin((1 - fraction) * delta) / Math.sin(delta);
+  const b = Math.sin(fraction * delta) / Math.sin(delta);
+  const phi1 = toRadians(from.latitude);
+  const phi2 = toRadians(to.latitude);
+  const l1 = toRadians(from.longitude);
+  const l2 = toRadians(to.longitude);
+  const x = a * Math.cos(phi1) * Math.cos(l1) + b * Math.cos(phi2) * Math.cos(l2);
+  const y = a * Math.cos(phi1) * Math.sin(l1) + b * Math.cos(phi2) * Math.sin(l2);
+  const z = a * Math.sin(phi1) + b * Math.sin(phi2);
+  return {
+    latitude: toDegrees(Math.atan2(z, Math.hypot(x, y))),
+    longitude: toDegrees(Math.atan2(y, x)),
+  };
+}
+
+export interface GeoBox {
+  readonly south: number;
+  readonly west: number;
+  readonly north: number;
+  readonly east: number;
+}
+
+const MinutesPerDegree = 60;
+
+/**
+ * Boxes that together cover the leg's corridor: one per stretch of about
+ * `segmentNm`, each widened by the corridor. Empty for a leg too long to
+ * look along or one across the antimeridian.
+ */
+export function corridorBoxes(
+  from: GeoPoint,
+  to: GeoPoint,
+  corridorNm: number = SightLimit.corridorNm,
+): GeoBox[] {
+  const lengthNm = greatCircleDistanceMeters(from, to) / MetersPerNauticalMile;
+  if (lengthNm > SightLimit.maxLegNm) return [];
+  if (Math.abs(to.longitude - from.longitude) > DegreesPerHalfTurn) return [];
+  const count = Math.max(1, Math.ceil(lengthNm / SightLimit.segmentNm));
+  const boxes: GeoBox[] = [];
+  for (let index = 0; index < count; index += 1) {
+    const start = intermediatePoint(from, to, index / count);
+    const end = intermediatePoint(from, to, (index + 1) / count);
+    // A nautical mile is a minute of latitude; of longitude it shrinks with the latitude.
+    const marginLatitude = corridorNm / MinutesPerDegree;
+    const widest = Math.max(Math.abs(start.latitude), Math.abs(end.latitude)) + marginLatitude;
+    const marginLongitude =
+      marginLatitude / Math.cos(toRadians(Math.min(widest, SightLimit.maxBoxLatitude)));
+    boxes.push({
+      south: Math.min(start.latitude, end.latitude) - marginLatitude,
+      north: Math.max(start.latitude, end.latitude) + marginLatitude,
+      west: Math.min(start.longitude, end.longitude) - marginLongitude,
+      east: Math.max(start.longitude, end.longitude) + marginLongitude,
+    });
+  }
+  return boxes;
+}
+
+/** A found item before it is placed against the leg. */
+export interface SightCandidate {
+  readonly id: string;
+  readonly name: string;
+  readonly kind: SightKind;
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly url: string;
+  readonly sitelinks: number;
+}
+
+const sideOf = (crossNm: number): CourseSide =>
+  Math.abs(crossNm) < ReportingPointLimit.onCourseNm
+    ? CourseSide.on
+    : crossNm > 0
+      ? CourseSide.right
+      : CourseSide.left;
+
+/**
+ * The sights worth a look on the leg: inside the corridor, not at the end
+ * airports, one per item, the best known chosen and then put in the order
+ * they are passed.
+ */
+export function legSights(
+  from: GeoPoint,
+  to: GeoPoint,
+  candidates: readonly SightCandidate[],
+  corridorNm: number = SightLimit.corridorNm,
+  perLeg: number = SightLimit.perLeg,
+): Sight[] {
+  const lengthNm = greatCircleDistanceMeters(from, to) / MetersPerNauticalMile;
+  const byId = new Map<string, Sight>();
+  for (const candidate of candidates) {
+    if (byId.has(candidate.id)) continue;
+    const position = coursePosition(from, to, candidate);
+    const offNm = Math.abs(position.crossNm);
+    if (offNm > corridorNm) continue;
+    if (position.alongNm < 0 || position.alongNm > lengthNm) continue;
+    const nearEnd =
+      greatCircleDistanceMeters(from, candidate) / MetersPerNauticalMile <
+        SightLimit.airportClearanceNm ||
+      greatCircleDistanceMeters(to, candidate) / MetersPerNauticalMile <
+        SightLimit.airportClearanceNm;
+    if (nearEnd) continue;
+    byId.set(candidate.id, {
+      ...candidate,
+      alongNm: position.alongNm,
+      offNm,
+      side: sideOf(position.crossNm),
+    });
+  }
+  const ofKind = new Map<SightKind, number>();
+  const chosen: Sight[] = [];
+  for (const sight of [...byId.values()].sort(
+    (a, b) => b.sitelinks - a.sitelinks || a.offNm - b.offNm,
+  )) {
+    if (chosen.length >= perLeg) break;
+    const count = ofKind.get(sight.kind) ?? 0;
+    if (count >= SightLimit.perKind) continue;
+    const sameplace = chosen.some(
+      (other) =>
+        greatCircleDistanceMeters(other, sight) / MetersPerNauticalMile < SightLimit.clusterNm,
+    );
+    if (sameplace) continue;
+    ofKind.set(sight.kind, count + 1);
+    chosen.push(sight);
+  }
+  return chosen.sort((a, b) => a.alongNm - b.alongNm);
+}
+
+/** The compass point of a true course. */
+export function compassPoint(courseTrue: number): CompassPoint {
+  const sector = FullTurnDegrees / CompassPoint.length;
+  const index = Math.round(
+    (((courseTrue % FullTurnDegrees) + FullTurnDegrees) % FullTurnDegrees) / sector,
+  );
+  return CompassPoint[index % CompassPoint.length] ?? CompassPoint[0];
+}
+
+/** A reporting point as the source gives it. */
+export interface ReportingPointCandidate {
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly compulsory: boolean;
+}
+
+/** An end airport of the leg. */
+export interface LegEnd extends GeoPoint {
+  readonly ident: string;
+}
+
+/**
+ * The reporting points of a leg: around either end airport, and close to
+ * the course line on the way; each told from the nearer end, departure
+ * points first, each group from the airport outwards.
+ */
+export function legReportingPoints(
+  from: LegEnd,
+  to: LegEnd,
+  candidates: readonly ReportingPointCandidate[],
+): ReportingPoint[] {
+  const lengthNm = greatCircleDistanceMeters(from, to) / MetersPerNauticalMile;
+  const found: ReportingPoint[] = [];
+  const seen = new Set<string>();
+  for (const candidate of candidates) {
+    const fromNm = greatCircleDistanceMeters(from, candidate) / MetersPerNauticalMile;
+    const toNm = greatCircleDistanceMeters(to, candidate) / MetersPerNauticalMile;
+    const position = coursePosition(from, to, candidate);
+    const onTheWay =
+      Math.abs(position.crossNm) <= ReportingPointLimit.corridorNm &&
+      position.alongNm >= 0 &&
+      position.alongNm <= lengthNm;
+    const near = Math.min(fromNm, toNm) <= ReportingPointLimit.aroundAirportNm;
+    if (!near && !onTheWay) continue;
+    const key = [candidate.name, candidate.latitude, candidate.longitude].join('|');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const end = fromNm <= toNm ? from : to;
+    found.push({
+      ...candidate,
+      airport: end.ident,
+      distanceNm: Math.min(fromNm, toNm),
+      direction: compassPoint(initialCourseTrue(end, candidate)),
+    });
+  }
+  const order = (point: ReportingPoint) => (point.airport === from.ident ? 0 : 1);
+  const sorted = found.sort((a, b) => order(a) - order(b) || a.distanceNm - b.distanceNm);
+  const shown = new Map<string, number>();
+  return sorted.filter((point) => {
+    const count = shown.get(point.airport) ?? 0;
+    shown.set(point.airport, count + 1);
+    return count < ReportingPointLimit.perAirport;
+  });
+}

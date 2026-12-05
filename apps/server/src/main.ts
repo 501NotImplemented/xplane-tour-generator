@@ -34,6 +34,12 @@ import {
   addTestTours,
   localizeTestTours,
   airportAboutLookup,
+  folderReportingPointStore,
+  folderSightStore,
+  httpFetchWithKey,
+  legSightsLookup,
+  reportingPointsLookup,
+  WikimediaUserAgent,
   findWikimediaPicture,
   httpFetchJson,
   oneAtATime,
@@ -70,6 +76,7 @@ import {
   LoopbackHost,
   SessionTokenBytes,
   LogbookPollMs,
+  SparqlTimeoutMs,
 } from './server.constants';
 import { SettingsStore, type Settings } from './settings';
 import { InstanceFile, handOffToRunningInstance } from './single-instance';
@@ -332,6 +339,23 @@ async function main(): Promise<void> {
       logger,
     }),
     metars: metarLookup(fetchJson),
+    legSights: legSightsLookup({
+      fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),
+      store: folderSightStore(path.join(directories.data, FileName.sights)),
+    }),
+    legReportingPoints: reportingPointsLookup({
+      apiKey: () => settings.sources.openAipApiKey,
+      fetchWithKey: httpFetchWithKey(WikimediaUserAgent),
+      store: folderReportingPointStore(path.join(directories.data, FileName.reportingPoints)),
+      now: () => new Date(),
+    }),
+    sources: {
+      settings: () => ({ openAipKey: settings.sources.openAipApiKey !== null }),
+      setOpenAipKey: async (key) => {
+        settings = { ...settings, sources: { ...settings.sources, openAipApiKey: key } };
+        await settingsStore.save(settings);
+      },
+    },
     findPicture: (places, avoid) =>
       findWikimediaPicture(places, { fetchJson: wikimediaJson, now: () => new Date() }, avoid),
   });

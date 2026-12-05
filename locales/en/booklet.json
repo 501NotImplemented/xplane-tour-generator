@@ -83,6 +83,8 @@
     "map": "Base map: Natural Earth.",
     "photo": "Cover photo: {{title}}, {{author}}, {{license}}, Wikimedia Commons, retrieved {{date}}.",
     "wikipedia": "Airport and place texts: Wikipedia, CC BY-SA 4.0.",
+    "sights": "Sights on the way: Wikidata (CC0), within {{corridor}} NM of the course.",
+    "reportingPoints": "VFR reporting points: openAIP (www.openaip.net), CC BY-NC 4.0; check the official AIP.",
     "made": "Made by {{application}} {{version}} on {{date}}."
   }
 }
