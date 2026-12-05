@@ -549,7 +549,6 @@ function LegCard({
       />
       <SightList
         sights={orFailed(loaded.sights[index])}
-        from={leg.from}
         distanceNm={leg.distanceNm}
         heading={<p className="rule-heading">{tc(CommonKey.sightsTitle)}</p>}
       />

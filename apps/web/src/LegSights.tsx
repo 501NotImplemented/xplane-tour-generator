@@ -15,7 +15,7 @@ import {
   type Sight,
 } from '@xtour/core';
 import { api } from './api-client';
-import { reportingPointPlace, sightPlace } from './sight-view';
+import { reportingPointPlace, sightKind } from './sight-view';
 
 const OpenAipSite = 'https://www.openaip.net';
 
@@ -23,13 +23,11 @@ export type Loading<T> = T | 'loading' | 'failed';
 
 export function SightList({
   sights,
-  from,
   distanceNm,
   heading,
 }: {
   /** null: an airport of the leg is unknown, so there is nothing to tell. */
   sights: Loading<readonly Sight[] | null>;
-  from: string;
   distanceNm: number;
   heading: React.ReactNode;
 }) {
@@ -54,8 +52,7 @@ export function SightList({
                 <a href={sight.url} target="_blank" rel="noreferrer">
                   {sight.name}
                 </a>
-                {' — '}
-                <span className="muted">{sightPlace(sight, from, t)}</span>
+                <span className="muted"> ({sightKind(sight, t)})</span>
               </li>
             ))}
           </ul>
@@ -146,7 +143,6 @@ export function LegSights({
     <div className="leg-on-the-way">
       <SightList
         sights={sights}
-        from={from}
         distanceNm={distanceNm}
         heading={<h4>{t(CommonKey.sightsTitle)}</h4>}
       />

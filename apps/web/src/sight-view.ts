@@ -4,7 +4,6 @@
  */
 import {
   CommonKey,
-  CourseSide,
   SightKind,
   type CompassPoint,
   type ReportingPoint,
@@ -45,19 +44,9 @@ const DirectionKeys: Readonly<Record<CompassPoint, CommonKey>> = {
   nw: CommonKey.vrpDirectionNw,
 };
 
-const SideKeys: Readonly<Record<CourseSide, CommonKey>> = {
-  [CourseSide.left]: CommonKey.sightsLeft,
-  [CourseSide.right]: CommonKey.sightsRight,
-  [CourseSide.on]: CommonKey.sightsOn,
-};
-
-/** "castle, 2 NM left, 34 NM from EDFE". */
-export function sightPlace(sight: Sight, from: string, t: TFunction): string {
-  return [
-    t(KindKeys[sight.kind]),
-    t(SideKeys[sight.side], { distance: Math.round(sight.offNm) }),
-    t(CommonKey.sightsAlong, { distance: Math.round(sight.alongNm), from }),
-  ].join(', ');
+/** "castle". */
+export function sightKind(sight: Sight, t: TFunction): string {
+  return t(KindKeys[sight.kind]);
 }
 
 /** "6 NM north of EDFE", with "compulsory" where it is. */

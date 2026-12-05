@@ -558,11 +558,7 @@
     "removed": "Cover removed."
   },
   "sights": {
-    "title": "Sights on the way",
-    "left": "{{distance}} NM left",
-    "right": "{{distance}} NM right",
-    "on": "on the course",
-    "along": "{{distance}} NM from {{from}}",
+    "title": "Worth noting when planning the route",
     "none": "Wikidata knows nothing notable within {{corridor}} NM of the course.",
     "tooLong": "Not looked for on legs over {{distance}} NM.",
     "failed": "Wikidata could not be reached.",
