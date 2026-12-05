@@ -31,6 +31,12 @@ export const ToolName = {
   listGrandTours: 'list_grand_tours',
   getGrandTour: 'get_grand_tour',
   replanGrandTour: 'replan_grand_tour',
+  previewSeries: 'preview_series',
+  createSeries: 'create_series',
+  listSeries: 'list_series',
+  getSeries: 'get_series',
+  moreSeries: 'more_series',
+  addToSeries: 'add_to_series',
 } as const;
 
 /** Folder of `.xtour` packages export_tour writes, in the data folder. */
@@ -59,6 +65,8 @@ export const Instructions =
   '(X-Plane FMS plans or a .xtour package). ' +
   'A grand tour (preview_grand_tour, then create_grand_tour) visits every matching airport ' +
   'of a country or region in stages, each a tour of its own; get_grand_tour shows progress. ' +
+  'A series (preview_series, then create_series with the indexes to keep) makes many tours ' +
+  'from one template: an area (countries, or a base and radius), a shape and a stop surface. ' +
   'Report every leg with its alternates and warnings. Never invent airports, ' +
   'frequencies, procedures or NOTAMs: only what the tools return. Tours in closed ' +
   'airspace (for example Ukraine) are for the simulator only; say so.';

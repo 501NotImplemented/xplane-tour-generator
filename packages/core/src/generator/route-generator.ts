@@ -30,6 +30,7 @@ import {
   MinimumProgressShare,
   RouteTopology,
   SpokeSpread,
+  StopSurfaces,
   type AircraftClass,
 } from './generator.constants';
 import {
@@ -107,7 +108,23 @@ export function generateRoutes(
   const budget = hub ? (spokeStops + 1) * legMax : (stops + 1) * legMax;
   const reach = reachOf(departure, destination, Math.min(budget, maxTotalNm), radius);
   const avoided = new Set((request.avoided ?? []).map((ident) => ident.toUpperCase()));
-  const regional = usable.filter((airport) => reach(airport, 0) && !avoided.has(airport.ident));
+  const area = request.within === undefined ? undefined : byIdent.get(request.within.ident);
+  if (request.within !== undefined && area === undefined) {
+    return failed(request, GeneratorProblem.noRoute);
+  }
+  const surfaces =
+    request.stopSurface === undefined ? undefined : StopSurfaces[request.stopSurface];
+  const regional = usable.filter(
+    (airport) =>
+      reach(airport, 0) &&
+      !avoided.has(airport.ident) &&
+      (area === undefined ||
+        request.within === undefined ||
+        greatCircleDistanceNm(area, airport) <= request.within.radiusNm) &&
+      (surfaces === undefined ||
+        airport.runways.some((runway) => surfaces.includes(runway.surface))) &&
+      (request.sceneryOnly !== true || airport.installedScenery),
+  );
   const alternatePool = usable.filter((airport) => reach(airport, aircraft.diversionNm));
 
   const basePlan = {

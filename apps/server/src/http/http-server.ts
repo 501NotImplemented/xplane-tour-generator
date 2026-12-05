@@ -36,6 +36,7 @@ import {
   type ReportingLegEnd,
   type SightsLeg,
   type GrandTourLibrary,
+  type SeriesLibrary,
   type TourApiOptions,
   type TourLibrary,
   CatalogService,
@@ -101,6 +102,8 @@ export interface HttpServerServices {
   readonly littleNavmapFolder?: TourApiOptions['littleNavmapFolder'];
   /** Grand tours (plan, section 3.10); absent: not offered. */
   readonly grandTours?: GrandTourLibrary;
+  /** Tour series (plan, section 13); absent: not offered. */
+  readonly series?: SeriesLibrary;
   readonly openPlan?: TourApiOptions['openPlan'];
   /** Online lookups (tour pictures); absent in tests and offline use. */
   readonly findPicture?: TourApiOptions['findPicture'];
@@ -182,6 +185,7 @@ export async function createHttpServer(services: HttpServerServices) {
       : { littleNavmapFolder: services.littleNavmapFolder }),
     ...(services.openPlan === undefined ? {} : { openPlan: services.openPlan }),
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
+    ...(services.series === undefined ? {} : { series: services.series }),
     ...(services.flights === undefined
       ? {}
       : {

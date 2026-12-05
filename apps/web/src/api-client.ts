@@ -59,6 +59,10 @@ import {
   type GrandTourPlan,
   type GrandTourRequest,
   type GrandTourView,
+  type Series,
+  type SeriesEntry,
+  type SeriesTemplate,
+  type TourStatus,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -124,6 +128,40 @@ export type GrandTourRequestBody = Omit<GrandTourRequest, 'avoidHubs'> & {
 
 export interface GrandTourPreview extends GrandTourPlan {
   readonly request: GrandTourRequest;
+}
+
+/** What the series form sends; the server draws the seed and takes the time when absent. */
+export type SeriesTemplateBody = Omit<SeriesTemplate, 'seed' | 'plannedAt'> & {
+  readonly seed?: number;
+  readonly plannedAt?: string;
+};
+
+export interface SeriesPreview {
+  readonly template: SeriesTemplate;
+  readonly entries: readonly SeriesEntry[];
+}
+
+export interface SeriesSummary {
+  readonly id: string;
+  readonly name: string;
+  readonly countries: readonly string[];
+  readonly base: string | null;
+  readonly tours: number;
+  readonly updatedAt: string;
+}
+
+export interface SeriesView {
+  readonly series: Series;
+  readonly tours: readonly {
+    readonly index: number;
+    readonly tourId: string;
+    readonly name: string | null;
+    readonly route: readonly string[];
+    readonly totalNm: number | null;
+    readonly legs: number;
+    readonly completedLegs: number;
+    readonly status: TourStatus | null;
+  }[];
 }
 
 export interface GrandTourSummary {
@@ -428,6 +466,24 @@ export const api = {
     send('POST', ApiPath.grandTourReplan.replace(':id', encodeURIComponent(id)), {}),
   removeGrandTour: async (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.grandTour.replace(':id', encodeURIComponent(id))),
+
+  // Tour series (plan, section 13).
+  previewSeries: async (template: SeriesTemplateBody, count: number): Promise<SeriesPreview> =>
+    send('POST', ApiPath.seriesPreview, { ...template, count }),
+  createSeries: async (
+    template: SeriesTemplate,
+    count: number,
+    indexes: readonly number[],
+  ): Promise<SeriesView> => send('POST', ApiPath.series, { template, count, indexes }),
+  seriesList: async (): Promise<{ series: SeriesSummary[] }> => send('GET', ApiPath.series),
+  series: async (id: string): Promise<SeriesView> =>
+    send('GET', ApiPath.seriesOne.replace(':id', encodeURIComponent(id))),
+  moreSeries: async (id: string, count: number): Promise<SeriesPreview> =>
+    send('POST', ApiPath.seriesMore.replace(':id', encodeURIComponent(id)), { count }),
+  addToSeries: async (id: string, count: number, indexes: readonly number[]): Promise<SeriesView> =>
+    send('POST', ApiPath.seriesAdd.replace(':id', encodeURIComponent(id)), { count, indexes }),
+  removeSeries: async (id: string): Promise<unknown> =>
+    send('DELETE', ApiPath.seriesOne.replace(':id', encodeURIComponent(id))),
 
   /** Address of the tour's printable booklet page. */
   bookletUrl: (id: string, language: string): string => bookletPagePath(id, language),

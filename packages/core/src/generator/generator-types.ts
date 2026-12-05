@@ -4,7 +4,7 @@
  * and writes candidates: routes with their legs, alternates, warnings and a
  * score that shows its parts.
  */
-import type { AircraftClassId, RouteTopology } from './generator.constants';
+import type { AircraftClassId, RouteTopology, StopSurface } from './generator.constants';
 
 export interface GeneratorRunway {
   readonly lengthMeters: number;
@@ -81,6 +81,12 @@ export interface GeneratorRequest {
    * list for the same reason as `avoided`.
    */
   readonly preferred?: readonly string[];
+  /** Stops only within this many nautical miles of an airport (a series' area). */
+  readonly within?: { readonly ident: string; readonly radiusNm: number };
+  /** Stops only with a runway of this surface. */
+  readonly stopSurface?: StopSurface;
+  /** Stops only at airports with installed custom scenery. */
+  readonly sceneryOnly?: boolean;
   readonly candidates?: number;
   readonly seed: number;
   /** Planned departure of the first leg, ISO 8601 UTC: daylight and magnetic variation. */

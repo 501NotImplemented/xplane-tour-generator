@@ -29,6 +29,7 @@ import { FlightsCard } from './FlightsCard';
 import { FlyingPanel } from './FlyingPanel';
 import { GeneratorCard } from './GeneratorCard';
 import { GrandTourCard } from './GrandTourCard';
+import { SeriesCard } from './SeriesCard';
 import { SettingsPanel } from './SettingsPanel';
 import { SimulatorCard } from './SimulatorCard';
 import { ToursCard } from './ToursCard';
@@ -191,6 +192,23 @@ export function App() {
               }}
               onToursChanged={() => {
                 // An open tour would redraw the map over the grand tour.
+                setOpenTour(undefined);
+                setToursRevision((revision) => revision + 1);
+              }}
+              refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
+            />,
+          )}
+          {panel(
+            Section.series,
+            <SeriesCard
+              onShow={setRoute}
+              onOpenTour={(id) => {
+                setToursRevision((revision) => revision + 1);
+                setOpenTour(id);
+                setSection(Section.tours);
+              }}
+              onToursChanged={() => {
+                // An open tour would redraw the map over the series.
                 setOpenTour(undefined);
                 setToursRevision((revision) => revision + 1);
               }}

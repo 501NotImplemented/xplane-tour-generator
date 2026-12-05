@@ -13,6 +13,11 @@ import {
   GrandTourIdInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
+  AddToSeriesInput,
+  CreateSeriesInput,
+  MoreSeriesInput,
+  PreviewSeriesInput,
+  SeriesIdInput,
   ReverseTourInput,
   FindTourPictureInput,
   EditTourInput,
@@ -52,6 +57,8 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.noLittleNavmap]: HttpStatus.conflict,
   [ApiErrorCode.badGrandTour]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchGrandTour]: HttpStatus.notFound,
+  [ApiErrorCode.badSeries]: HttpStatus.unprocessable,
+  [ApiErrorCode.noSuchSeries]: HttpStatus.notFound,
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
@@ -245,6 +252,49 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       GrandTourIdInput,
       (request) => request.params,
       (input) => api.removeGrandTour(input),
+    ),
+  );
+
+  // Tour series (plan, section 13).
+  app.get(ApiPath.series, async () => api.listSeries());
+  app.post(
+    ApiPath.seriesPreview,
+    handle(
+      PreviewSeriesInput,
+      (request) => request.body,
+      (input) => api.previewSeries(input),
+    ),
+  );
+  app.post(
+    ApiPath.series,
+    handle(
+      CreateSeriesInput,
+      (request) => request.body,
+      (input) => api.createSeries(input),
+    ),
+  );
+  app.get(
+    ApiPath.seriesOne,
+    handle(
+      SeriesIdInput,
+      (request) => request.params,
+      (input) => api.getSeries(input),
+    ),
+  );
+  app.post(
+    ApiPath.seriesMore,
+    handle(MoreSeriesInput, withId, (input) => api.moreSeries(input)),
+  );
+  app.post(
+    ApiPath.seriesAdd,
+    handle(AddToSeriesInput, withId, (input) => api.addToSeries(input)),
+  );
+  app.delete(
+    ApiPath.seriesOne,
+    handle(
+      SeriesIdInput,
+      (request) => request.params,
+      (input) => api.removeSeries(input),
     ),
   );
 

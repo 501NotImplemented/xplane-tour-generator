@@ -1668,3 +1668,32 @@ dialog.fly-leg label:not(.choice) {
 .grand-parts li.done {
   color: var(--muted, inherit);
 }
+
+/* Tour series: tours for review with a tick each, and the saved tours. */
+.series-preview {
+  margin: 0.75rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.series-entries {
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0 0.75rem;
+  max-height: 24rem;
+  overflow-y: auto;
+}
+
+.series-entries li {
+  padding: 0.2rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.series-tours {
+  padding-left: 1.75rem;
+}
+
+.series-more-count {
+  width: 4.5rem;
+}

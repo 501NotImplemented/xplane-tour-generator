@@ -365,7 +365,8 @@
     "about": "Application",
     "translations": "Translations",
     "catalog": "Catalog",
-    "grand": "Grand tour"
+    "grand": "Grand tour",
+    "series": "Series"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -435,7 +436,8 @@
     "missing-file": "The package is incomplete: a file it lists is missing.",
     "bad-manifest": "The package's list of files cannot be read.",
     "checksum": "A file in the package was changed or damaged.",
-    "bad-tour": "The tour in the package cannot be read."
+    "bad-tour": "The tour in the package cannot be read.",
+    "bad-series": "The series cannot be made: it needs a country, a base with a radius, or departure airports."
   },
   "testTours": {
     "alaska": "A loop of short legs from Merrill Field, Anchorage, in a light piston aircraft in mid-January. The airfields are far apart, many have gravel runways, and some legs have no alternate within reach: check the fuel before every leg. Daylight lasts only about six hours, so start each leg early.",
@@ -817,5 +819,42 @@
     "openPart": "Open",
     "defaultName_one": "{{country}}: {{count}} airport",
     "defaultName_other": "{{country}}: {{count}} airports"
+  },
+  "series": {
+    "title": "Tour series",
+    "intro": "Many tours from one pattern: an area (a country, or a base and a radius), a route shape, the number of stops and the runway surface. Look the tours over first, untick the ones you do not like and save the rest: each becomes an ordinary tour in Tours.",
+    "new": "New series",
+    "name": "Name",
+    "namePlaceholder": "Alaska gravel strips",
+    "country": "Country",
+    "base": "Base",
+    "baseHint": "Centre of the area: departures and stops lie within the radius of it",
+    "radius": "Radius, NM",
+    "departures": "Departure airports",
+    "departuresHint": "Idents separated by commas or spaces; the tours take them in turn. Empty: departures are drawn in the area.",
+    "count": "Tours",
+    "surface": "Runway at stops",
+    "surfaceAny": "any",
+    "distinct": "Do not repeat stops across tours",
+    "preview": "Generate",
+    "working": "Generating…",
+    "needArea": "Give a country, a base with a radius, or departure airports.",
+    "tour": "Tour {{number}}",
+    "noRoute": "no route found",
+    "noRouteHint": "Some tours found no route: the area ran out of airports. Widen the radius, change the runway surface, or untick “Do not repeat stops across tours”.",
+    "selectAll": "Tick all",
+    "selectNone": "Untick all",
+    "save_one": "Save {{count}} tour",
+    "save_other": "Save {{count}} tours",
+    "tours_one": "{{count}} tour",
+    "tours_other": "{{count}} tours",
+    "more": "More tours",
+    "moreHint": "The next tours of the series by the same pattern, without the earlier tours' stops",
+    "delete": "Delete series",
+    "deleteConfirm": "Delete the series “{{name}}”? Its tours stay in Tours.",
+    "tourMissing": "tour deleted",
+    "tourLegs": "{{done}} of {{count}} legs flown",
+    "showTour": "On the map",
+    "openTour": "Open"
   }
 }

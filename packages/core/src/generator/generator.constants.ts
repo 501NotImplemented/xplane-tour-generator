@@ -20,6 +20,19 @@ export const RunwaySurfaces = {
   rough: ['dirt', 'lakebed', 'snow', 'unknown'],
 } as const;
 
+/** A series' choice of stops by runway surface (plan, section 13). */
+export const StopSurface = {
+  paved: 'paved',
+  unpaved: 'unpaved',
+} as const;
+export type StopSurface = (typeof StopSurface)[keyof typeof StopSurface];
+
+/** The apt.dat surfaces of each stop surface. */
+export const StopSurfaces: Readonly<Record<StopSurface, readonly string[]>> = {
+  paved: RunwaySurfaces.paved,
+  unpaved: ['grass', 'gravel', 'dirt', 'lakebed', 'snow'],
+};
+
 export interface AircraftClass {
   readonly id: AircraftClassId;
   readonly minRunwayMeters: number;

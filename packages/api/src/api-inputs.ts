@@ -14,6 +14,8 @@ import {
   LnmplnFormat,
   RouteTopology,
   seedFromText,
+  SeriesLimit,
+  StopSurface,
   TourEditKind,
   TourLimit,
   TourStatus,
@@ -155,6 +157,15 @@ const generatorFields = {
     .max(ApiLimit.maxAvoided)
     .optional()
     .describe('Airports to prefer as stops'),
+  within: z
+    .object({ ident: Ident, radiusNm: z.number().positive().max(ApiLimit.maxLegNm) })
+    .optional()
+    .describe('Stops only within radiusNm of this airport'),
+  stopSurface: z
+    .enum(enumValues(StopSurface))
+    .optional()
+    .describe('Stops only with a paved or an unpaved runway'),
+  sceneryOnly: z.boolean().optional().describe('Stops only at airports with installed scenery'),
   candidates: z.number().int().min(1).max(GeneratorLimit.maxCandidates).optional(),
 };
 
@@ -472,3 +483,100 @@ export const ReplanGrandTourInput = GrandTourIdInput.extend({
   ),
 });
 export type ReplanGrandTourInput = z.output<typeof ReplanGrandTourInput>;
+
+// --- tour series (plan, section 13) ----------------------------------------
+
+export const SeriesTemplateInput = z.object({
+  name: z
+    .string()
+    .trim()
+    .min(1)
+    .max(SeriesLimit.maxNameLength)
+    .describe('Name of the series; its tours are named after it'),
+  aircraftClass: AircraftClass,
+  topology: z.enum(enumValues(RouteTopology)),
+  stops: z
+    .number()
+    .int()
+    .min(0)
+    .max(GeneratorLimit.maxStops)
+    .describe('Stops of each tour, or spokes of a hub-and-spoke tour'),
+  spokeStops: z.number().int().min(1).max(GeneratorLimit.maxSpokeStops).optional(),
+  countries: z
+    .array(CountryCode)
+    .max(SeriesLimit.maxCountries)
+    .default([])
+    .describe('Every airport of the tours in these countries'),
+  base: Ident.optional().describe('Centre of the area; with radiusNm'),
+  radiusNm: z
+    .number()
+    .positive()
+    .max(SeriesLimit.maxRadiusNm)
+    .optional()
+    .describe('Departures and stops within this distance of the base, NM'),
+  departures: z
+    .array(Ident)
+    .max(SeriesLimit.maxDepartures)
+    .default([])
+    .describe('Departures taken in turn; empty: drawn from the area'),
+  stopSurface: z.enum(enumValues(StopSurface)).optional(),
+  sceneryOnly: z.boolean().default(false).describe('Only airports with installed scenery'),
+  distinctStops: z
+    .boolean()
+    .default(true)
+    .describe('No airport is a stop in two tours of the series'),
+  skipVisited: z.boolean().default(false).describe('Airports already landed at are not stops'),
+  avoidHubs: z.boolean().optional(),
+  allowClosed: z.boolean().default(false),
+  allowMilitary: z.boolean().default(false),
+  legMinNm: z.number().positive().max(ApiLimit.maxLegNm).optional(),
+  legMaxNm: z.number().positive().max(ApiLimit.maxLegNm).optional(),
+  seed: z
+    .union([z.number().int().nonnegative(), z.string().trim().min(1)])
+    .optional()
+    .describe('Same seed, same tours; drawn when absent'),
+  plannedAt: Instant.optional().describe("Departure of each tour's first leg; default now"),
+});
+export type SeriesTemplateInput = z.output<typeof SeriesTemplateInput>;
+
+const SeriesCount = z
+  .number()
+  .int()
+  .min(SeriesLimit.minTours)
+  .max(SeriesLimit.maxTours)
+  .default(SeriesLimit.defaultTours)
+  .describe('How many tours to make');
+
+const SeriesIndexes = z
+  .array(
+    z
+      .number()
+      .int()
+      .min(0)
+      .max(SeriesLimit.maxIndex - 1),
+  )
+  .min(1)
+  .max(SeriesLimit.maxTours)
+  .describe('Which of the previewed tours to save, by index');
+
+export const PreviewSeriesInput = SeriesTemplateInput.extend({ count: SeriesCount });
+export type PreviewSeriesInput = z.output<typeof PreviewSeriesInput>;
+
+export const CreateSeriesInput = z.object({
+  template: SeriesTemplateInput.describe('The template as preview_series returned it'),
+  count: SeriesCount,
+  indexes: SeriesIndexes,
+});
+export type CreateSeriesInput = z.output<typeof CreateSeriesInput>;
+
+export const SeriesIdInput = z.object({ id: TourId.describe('The series id') });
+export type SeriesIdInput = z.output<typeof SeriesIdInput>;
+
+export const MoreSeriesInput = SeriesIdInput.extend({ count: SeriesCount });
+export type MoreSeriesInput = z.output<typeof MoreSeriesInput>;
+
+export const AddToSeriesInput = SeriesIdInput.extend({
+  count: SeriesCount,
+  indexes: SeriesIndexes,
+});
+export type AddToSeriesInput = z.output<typeof AddToSeriesInput>;

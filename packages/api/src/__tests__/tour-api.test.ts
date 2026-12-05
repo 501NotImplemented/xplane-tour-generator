@@ -15,11 +15,17 @@ import {
   type GeneratorAirport,
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
-import { GenerateCandidatesInput, SaveTourInput, UpdateTourInput } from '../api-inputs';
+import {
+  GenerateCandidatesInput,
+  PreviewSeriesInput,
+  SaveTourInput,
+  UpdateTourInput,
+} from '../api-inputs';
 import { ProvenanceKind } from '../provenance';
 import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
 import { GrandTourLibrary } from '../grand-tour-library';
+import { SeriesLibrary } from '../series-library';
 import { readPackage, writePackage } from '../tour-package';
 
 /** A 900 m grass strip; a grid of them 0.5° apart around 49°N 30°E. */
@@ -799,5 +805,99 @@ describe('grand tours', () => {
     await expect(api.createGrandTour({ ...request, countries: ['PL'] })).rejects.toMatchObject({
       code: ApiErrorCode.badGrandTour,
     });
+  });
+});
+
+describe('tour series', () => {
+  async function withSeries(visited: readonly string[] = []) {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-series-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    let tick = 0;
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      series: new SeriesLibrary(path.join(directory, 'series')),
+      visited: async () => visited,
+      now: () => new Date(now.getTime() + (tick += 1) * 1000),
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 300).padStart(12, '0')}`,
+    });
+    return { api, library };
+  }
+  const input = PreviewSeriesInput.parse({
+    name: 'Field loops',
+    aircraftClass: AircraftClassId.lightPiston,
+    topology: 'radial-loop',
+    stops: 3,
+    countries: ['UA'],
+    seed: 'fields',
+    count: 4,
+  });
+
+  it('previews, then saves the chosen tours and the series', async () => {
+    const { api, library } = await withSeries();
+    const preview = await api.previewSeries(input);
+    expect(preview.entries).toHaveLength(4);
+    expect(preview.entries.every((entry) => entry.candidate !== null)).toBe(true);
+    expect(typeof preview.template.seed).toBe('number');
+    expect((await library.list()).tours).toHaveLength(0);
+
+    const view = await api.createSeries({
+      template: preview.template,
+      count: 4,
+      indexes: [0, 2, 3],
+    });
+    expect(view.series.tours.map((tour) => tour.index)).toEqual([0, 2, 3]);
+    expect(view.series.planned).toBe(4);
+    const first = present(await library.get(present(view.tours[0]).tourId));
+    expect(first.name).toBe('Field loops 01');
+    expect(first.tags).toEqual(['Field loops']);
+    expect(first.stops.map((stop) => stop.ident)).toEqual(
+      preview.entries[0]?.candidate?.airports.map((airport) => airport.ident),
+    );
+    expect(view.tours[1]?.name).toBe('Field loops 03');
+    expect((await api.listSeries()).series).toEqual([
+      expect.objectContaining({ name: 'Field loops', tours: 3, countries: ['UA'] }),
+    ]);
+  });
+
+  it('makes more tours later, numbered on, without stops of the earlier ones', async () => {
+    const { api } = await withSeries();
+    const preview = await api.previewSeries(input);
+    const view = await api.createSeries({ template: preview.template, count: 4, indexes: [0] });
+    const more = await api.moreSeries({ id: view.series.id, count: 2 });
+    expect(more.entries.map((entry) => entry.index)).toEqual([4, 5]);
+    const earlier = new Set(
+      preview.entries.flatMap(
+        (entry) => entry.candidate?.airports.slice(1, -1).map((a) => a.ident) ?? [],
+      ),
+    );
+    for (const entry of more.entries) {
+      for (const airport of entry.candidate?.airports.slice(1, -1) ?? []) {
+        expect(earlier.has(airport.ident)).toBe(false);
+      }
+    }
+    const added = await api.addToSeries({ id: view.series.id, count: 2, indexes: [5] });
+    expect(added.series.planned).toBe(6);
+    expect(added.tours.map((tour) => tour.name)).toEqual(['Field loops 01', 'Field loops 06']);
+
+    await api.removeSeries({ id: view.series.id });
+    expect((await api.listSeries()).series).toEqual([]);
+    await expect(api.getSeries({ id: view.series.id })).rejects.toMatchObject({
+      code: ApiErrorCode.noSuchSeries,
+    });
+  });
+
+  it('refuses a template without an area, unknown airports and indexes not previewed', async () => {
+    const { api } = await withSeries();
+    await expect(api.previewSeries({ ...input, countries: [] })).rejects.toMatchObject({
+      code: ApiErrorCode.badSeries,
+    });
+    await expect(api.previewSeries({ ...input, departures: ['NONE'] })).rejects.toMatchObject({
+      code: ApiErrorCode.notFound,
+    });
+    const preview = await api.previewSeries(input);
+    await expect(
+      api.createSeries({ template: preview.template, count: 4, indexes: [7] }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badSeries });
   });
 });

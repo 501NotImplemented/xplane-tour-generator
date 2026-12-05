@@ -20,6 +20,11 @@ import {
   GrandTourIdInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
+  AddToSeriesInput,
+  CreateSeriesInput,
+  MoreSeriesInput,
+  PreviewSeriesInput,
+  SeriesIdInput,
   ImportLnmplnInput,
   ReverseTourInput,
   EditTourInput,
@@ -33,6 +38,7 @@ import {
   TourIdInput,
   UpdateTourInput,
   type GenerateCandidatesResult,
+  type SeriesPreview,
   type TourApi,
 } from '@xtour/api';
 import {
@@ -357,6 +363,81 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.previewSeries,
+    {
+      title: 'Preview a tour series',
+      description:
+        'Makes `count` tours from one template for review: an area (countries, or a base ' +
+        'airport and radiusNm), a shape (point-to-point, radial-loop, hub-and-spoke) with ' +
+        'its stops, optionally a stop surface (paved, unpaved), installed scenery only, and ' +
+        'departures taken in turn. With distinctStops no airport is a stop twice. Nothing is ' +
+        'saved; send the returned template and the indexes to keep to create_series.',
+      inputSchema: PreviewSeriesInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => slimSeries(await api.previewSeries(input))),
+  );
+
+  server.registerTool(
+    ToolName.createSeries,
+    {
+      title: 'Create a tour series',
+      description:
+        'Saves the chosen tours of a preview (same template and count) as tours of the ' +
+        'library, named and tagged after the series, and keeps the series with its template.',
+      inputSchema: CreateSeriesInput,
+      annotations: writing,
+    },
+    (input) => answerLater(() => api.createSeries(input)),
+  );
+
+  server.registerTool(
+    ToolName.listSeries,
+    {
+      title: 'List tour series',
+      description: 'Tour series, newest first, with their area and number of tours.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(() => api.listSeries()),
+  );
+
+  server.registerTool(
+    ToolName.getSeries,
+    {
+      title: 'Get tour series',
+      description: 'A series with its template and its tours: route, distance and progress.',
+      inputSchema: SeriesIdInput,
+      annotations: reading,
+    },
+    (input) => answerLater(() => api.getSeries(input)),
+  );
+
+  server.registerTool(
+    ToolName.moreSeries,
+    {
+      title: 'Preview more tours of a series',
+      description:
+        'The next `count` tours of a saved series, for review; add_to_series saves the chosen ' +
+        'ones (same count).',
+      inputSchema: MoreSeriesInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => slimSeries(await api.moreSeries(input))),
+  );
+
+  server.registerTool(
+    ToolName.addToSeries,
+    {
+      title: 'Add tours to a series',
+      description: 'Saves the chosen tours of more_series into the series.',
+      inputSchema: AddToSeriesInput,
+      annotations: writing,
+    },
+    (input) => answerLater(() => api.addToSeries(input)),
+  );
+
+  server.registerTool(
     ToolName.exportTour,
     {
       title: 'Export tour',
@@ -445,6 +526,22 @@ export function slim(result: GenerateCandidatesResult) {
     candidates: result.candidates.map((candidate: RouteCandidate) => ({
       ...candidate,
       airports: candidate.airports.map(slimAirport),
+    })),
+  };
+}
+
+/** A series preview with each tour as its route, distance and score. */
+export function slimSeries(preview: SeriesPreview) {
+  return {
+    ...preview,
+    entries: preview.entries.map((entry) => ({
+      index: entry.index,
+      route: entry.candidate?.airports.map((airport) => airport.ident) ?? [],
+      totalNm: entry.candidate?.totalNm ?? null,
+      flightMinutes: entry.candidate?.flightMinutes ?? null,
+      score: entry.candidate?.score.total ?? null,
+      warnings: entry.candidate?.warnings.length ?? 0,
+      problem: entry.problem,
     })),
   };
 }

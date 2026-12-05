@@ -15,8 +15,14 @@ import { readFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
-import { DatabaseAirportSource, GrandTourLibrary, TourApi, TourLibrary } from '@xtour/api';
-import { Application, FmsFormat, GrandTourFormat, TourFormat } from '@xtour/core';
+import {
+  DatabaseAirportSource,
+  GrandTourLibrary,
+  SeriesLibrary,
+  TourApi,
+  TourLibrary,
+} from '@xtour/api';
+import { Application, FmsFormat, GrandTourFormat, SeriesFormat, TourFormat } from '@xtour/core';
 import { AirportDatabase } from '@xtour/data';
 import {
   detectPlatform,
@@ -92,6 +98,7 @@ async function main(): Promise<number> {
       `${Application.displayName} ${Application.version}`,
     ),
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
+    series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     fmsFolder: () => (xplane ? path.join(xplane, ...FmsFormat.folder) : undefined),
     littleNavmapFolder: async () => {
       const environment = { platform, homeDirectory: os.homedir(), env: process.env };

@@ -68,6 +68,11 @@ import {
   type TourProvenance,
   GrandTourError,
   GrandTourFormat,
+  planSeries,
+  SeriesError,
+  SeriesErrorCode,
+  SeriesFormat,
+  SeriesLimit,
   TourLimit,
   grandTourProgress,
   grandTourTargets,
@@ -80,6 +85,10 @@ import {
   type GrandTourPlan,
   type GrandTourRequest,
   type GrandTourView,
+  type Series,
+  type SeriesEntry,
+  type SeriesTemplate,
+  type SeriesTourRef,
   type TourRules,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
@@ -104,12 +113,19 @@ import {
   type GrandTourIdInput,
   type GrandTourRequestInput,
   type ReplanGrandTourInput,
+  type AddToSeriesInput,
+  type CreateSeriesInput,
+  type MoreSeriesInput,
+  type PreviewSeriesInput,
+  type SeriesIdInput,
+  type SeriesTemplateInput,
 } from './api-inputs';
 import { ApiLimit } from './api.constants';
 import { calculatedRoutes, sourcedAirports, type Provenance } from './provenance';
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
 import type { GrandTourLibrary, GrandTourSummary } from './grand-tour-library';
+import type { SeriesLibrary, SeriesSummary } from './series-library';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
@@ -135,6 +151,9 @@ export const ApiErrorCode = {
   /** No airport matches the grand tour's area and filter, or too many do. */
   badGrandTour: 'bad-grand-tour',
   noSuchGrandTour: 'no-such-grand-tour',
+  /** A series template without an area, or tour indexes not previewed. */
+  badSeries: 'bad-series',
+  noSuchSeries: 'no-such-series',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -172,6 +191,8 @@ export interface TourApiOptions {
   readonly grandTours?: GrandTourLibrary;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
+  /** Tour series; absent: they are not offered. */
+  readonly series?: SeriesLibrary;
 }
 
 export interface WithProvenance {
@@ -876,6 +897,223 @@ export class TourApi {
     return new ApiError(ApiErrorCode.noSuchGrandTour, `No grand tour ${id}.`);
   }
 
+  // --- tour series (plan, section 13) -----------------------------------------
+
+  /** The first `count` tours of a template, for review; nothing is saved. */
+  async previewSeries(input: PreviewSeriesInput): Promise<SeriesPreview> {
+    const { count, ...rest } = input;
+    const template = this.seriesTemplate(rest);
+    return {
+      template,
+      entries: this.planSeriesTours(template, await this.seriesVisited(template), count),
+      provenance: this.calculated(),
+    };
+  }
+
+  /** Saves the chosen tours of a preview and the series with its template. */
+  async createSeries(
+    input: Omit<CreateSeriesInput, 'template'> & {
+      readonly template: SeriesTemplateInput | SeriesTemplate;
+    },
+  ): Promise<SeriesView> {
+    const library = this.seriesLibrary();
+    const template = this.seriesTemplate(input.template);
+    const entries = this.planSeriesTours(template, await this.seriesVisited(template), input.count);
+    const at = this.now().toISOString();
+    const saved = await this.saveSeriesTours(template, entries, input.indexes);
+    const series: Series = {
+      format: SeriesFormat.name,
+      formatVersion: SeriesFormat.version,
+      id: this.newId(),
+      name: template.name,
+      createdAt: at,
+      updatedAt: at,
+      template,
+      tours: saved,
+      planned: input.count,
+    };
+    await library.save(series);
+    return this.seriesView(series);
+  }
+
+  async listSeries(): Promise<{ readonly series: readonly SeriesSummary[] }> {
+    return { series: await this.seriesLibrary().list() };
+  }
+
+  async getSeries(input: SeriesIdInput): Promise<SeriesView> {
+    return this.seriesView(await this.series(input.id));
+  }
+
+  /** The next `count` tours of a series, for review; nothing is saved. */
+  async moreSeries(input: MoreSeriesInput): Promise<SeriesPreview> {
+    const series = await this.series(input.id);
+    const to = Math.min(series.planned + input.count, SeriesLimit.maxIndex);
+    if (to <= series.planned) {
+      throw new ApiError(
+        ApiErrorCode.badSeries,
+        `A series holds at most ${SeriesLimit.maxIndex} tours.`,
+      );
+    }
+    return {
+      template: series.template,
+      entries: this.planSeriesTours(
+        series.template,
+        await this.seriesVisited(series.template),
+        to,
+        series.planned,
+      ),
+      provenance: this.calculated(),
+    };
+  }
+
+  /** Saves the chosen tours of `moreSeries` (same count) into the series. */
+  async addToSeries(input: AddToSeriesInput): Promise<SeriesView> {
+    const series = await this.series(input.id);
+    const to = Math.min(series.planned + input.count, SeriesLimit.maxIndex);
+    const entries = this.planSeriesTours(
+      series.template,
+      await this.seriesVisited(series.template),
+      to,
+      series.planned,
+    );
+    const saved = await this.saveSeriesTours(series.template, entries, input.indexes);
+    const updated: Series = {
+      ...series,
+      updatedAt: this.now().toISOString(),
+      tours: [...series.tours, ...saved],
+      planned: to,
+    };
+    await this.seriesLibrary().save(updated);
+    return this.seriesView(updated);
+  }
+
+  /** Moves the series to the trash; its tours stay in the library. */
+  async removeSeries(input: SeriesIdInput): Promise<RemoveTourResult> {
+    const moved = await this.seriesLibrary().remove(input.id, this.now());
+    if (!moved) throw this.noSuchSeries(input.id);
+    return { id: input.id, movedToTrash: true };
+  }
+
+  private seriesTemplate(input: SeriesTemplateInput | SeriesTemplate): SeriesTemplate {
+    const { seed, plannedAt, ...rest } = input;
+    // Leave absent options out rather than set to undefined (exactOptionalPropertyTypes).
+    const given = Object.fromEntries(
+      Object.entries(rest).filter(([, value]) => value !== undefined),
+    ) as unknown as Omit<SeriesTemplate, 'seed' | 'plannedAt'>;
+    return {
+      ...given,
+      name: cleanText(given.name),
+      ...(given.base === undefined ? {} : { base: given.base.toUpperCase() }),
+      departures: given.departures.map((ident) => ident.toUpperCase()),
+      seed:
+        seed === undefined
+          ? (this.options.drawSeed ?? (() => Math.floor(Math.random() * ApiLimit.seedRange)))()
+          : typeof seed === 'string'
+            ? seedFromText(seed)
+            : seed,
+      plannedAt: new Date(plannedAt ?? this.now()).toISOString(),
+    };
+  }
+
+  private async seriesVisited(template: SeriesTemplate): Promise<readonly string[]> {
+    return template.skipVisited ? [...(await this.visitedAirports([]))] : [];
+  }
+
+  private planSeriesTours(
+    template: SeriesTemplate,
+    visited: readonly string[],
+    to: number,
+    from = 0,
+  ): SeriesEntry[] {
+    try {
+      return planSeries(template, this.options.airports.generatorPool(), visited, to, from);
+    } catch (error) {
+      if (error instanceof SeriesError) {
+        throw new ApiError(
+          error.code === SeriesErrorCode.unknownAirport
+            ? ApiErrorCode.notFound
+            : ApiErrorCode.badSeries,
+          error.message,
+        );
+      }
+      throw error;
+    }
+  }
+
+  /** The chosen entries as tours of the library, named and tagged after the series. */
+  private async saveSeriesTours(
+    template: SeriesTemplate,
+    entries: readonly SeriesEntry[],
+    indexes: readonly number[],
+  ): Promise<SeriesTourRef[]> {
+    const byIndex = new Map(entries.map((entry) => [entry.index, entry]));
+    const chosen = [...new Set(indexes)].sort((a, b) => a - b);
+    for (const index of chosen) {
+      if (byIndex.get(index)?.candidate === null || !byIndex.has(index)) {
+        throw new ApiError(
+          ApiErrorCode.badSeries,
+          `Tour ${index + 1} was not previewed or has no route.`,
+        );
+      }
+    }
+    const tag = template.name.slice(0, TourLimit.maxTagLength);
+    const saved: SeriesTourRef[] = [];
+    for (const index of chosen) {
+      const entry = byIndex.get(index);
+      if (entry === undefined || entry.candidate === null || entry.request === null) continue;
+      const tour = tourFromCandidate(entry.candidate, entry.request, 1, {
+        id: this.newId(),
+        // Zero-padded, so the tour list sorts the tours in order.
+        name: `${template.name} ${String(index + 1).padStart(SeriesNumberDigits, '0')}`.slice(
+          0,
+          TourLimit.maxNameLength,
+        ),
+        now: this.now(),
+        provenance: this.tourProvenance(),
+        tags: [tag],
+      });
+      await this.library().create(tour);
+      saved.push({ index, tourId: tour.id });
+    }
+    return saved;
+  }
+
+  private async seriesView(series: Series): Promise<SeriesView> {
+    const tours: SeriesTourView[] = [];
+    for (const ref of series.tours) {
+      const tour = await this.library().get(ref.tourId);
+      tours.push({
+        index: ref.index,
+        tourId: ref.tourId,
+        name: tour?.name ?? null,
+        route: tour?.stops.map((stop) => stop.ident) ?? [],
+        totalNm: tour?.totals.totalNm ?? null,
+        legs: tour?.legs.length ?? 0,
+        completedLegs: tour?.progress.completedLegs.length ?? 0,
+        status: tour?.progress.status ?? null,
+      });
+    }
+    return { series, tours };
+  }
+
+  private async series(id: string): Promise<Series> {
+    const series = await this.seriesLibrary().get(id);
+    if (series === undefined) throw this.noSuchSeries(id);
+    return series;
+  }
+
+  private seriesLibrary(): SeriesLibrary {
+    const library = this.options.series;
+    if (library === undefined || this.options.tours === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Tour series are not available here.');
+    }
+    return library;
+  }
+
+  private noSuchSeries(id: string): ApiError {
+    return new ApiError(ApiErrorCode.noSuchSeries, `No series ${id}.`);
+  }
+
   /**
    * Looks for a picture of the tour once: found, it is kept with the tour;
    * none found, that is kept too (null), so it is not looked for again.
@@ -1276,6 +1514,30 @@ export function compareVersions(a: string, b: string): number {
 
 /** "UA: 138 airports" when the grand tour has no name of its own. */
 const GrandTourWord = 'airports';
+
+/** Digits of a series tour's number in its name: "Grass loops 07". */
+const SeriesNumberDigits = 2;
+
+export interface SeriesPreview extends WithProvenance {
+  /** Complete: the seed and the time drawn, to send back with `createSeries`. */
+  readonly template: SeriesTemplate;
+  readonly entries: readonly SeriesEntry[];
+}
+
+export interface SeriesTourView extends SeriesTourRef {
+  /** Null when the tour was deleted from the library. */
+  readonly name: string | null;
+  readonly route: readonly string[];
+  readonly totalNm: number | null;
+  readonly legs: number;
+  readonly completedLegs: number;
+  readonly status: TourStatus | null;
+}
+
+export interface SeriesView {
+  readonly series: Series;
+  readonly tours: readonly SeriesTourView[];
+}
 
 export interface GrandTourPreview extends GrandTourPlan, WithProvenance {
   readonly request: GrandTourRequest;

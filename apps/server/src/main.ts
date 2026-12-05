@@ -26,12 +26,14 @@ import {
   ServerEvent,
   TestPresetId,
   GrandTourFormat,
+  SeriesFormat,
   TourFormat,
 } from '@xtour/core';
 import {
   FlightLibrary,
   TourApi,
   GrandTourLibrary,
+  SeriesLibrary,
   TourLibrary,
   addTestTours,
   localizeTestTours,
@@ -342,6 +344,7 @@ async function main(): Promise<void> {
     airports,
     tours,
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
+    series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
     littleNavmapFolder: async () => {
