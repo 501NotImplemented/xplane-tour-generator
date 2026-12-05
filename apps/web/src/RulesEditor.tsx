@@ -223,7 +223,7 @@ async function resolveWaypoints(
       continue;
     }
     const known = kept.find((waypoint) => waypoint.ident?.toUpperCase() === line.ident);
-    if (known !== undefined && line.touchAndGo !== true) {
+    if (known !== undefined && line.action === undefined) {
       waypoints.push({
         ident: known.ident,
         name: known.name,
@@ -238,8 +238,8 @@ async function resolveWaypoints(
       return {
         error: {
           key:
-            line.touchAndGo === true
-              ? CommonKey.rulesFormTouchAndGoAirport
+            line.action !== undefined
+              ? CommonKey.rulesFormActionAirport
               : CommonKey.rulesFormUnknownWaypoint,
           line: line.line,
         },
@@ -251,7 +251,7 @@ async function resolveWaypoints(
       latitude: airport.latitude,
       longitude: airport.longitude,
       radiusNm: line.radiusNm,
-      ...(line.touchAndGo === true ? { touchAndGo: true } : {}),
+      ...(line.action === undefined ? {} : { action: line.action }),
     });
   }
   return { waypoints };

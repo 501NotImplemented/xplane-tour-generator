@@ -14,13 +14,15 @@
  * - touchdown rate: the sink rate at the last touchdown;
  * - waypoints: the track passes each within its radius;
  * - touch and go: a touchdown, not the last one, near each such airport;
+ * - low pass: in the air, low over each such airport (no elevation stored:
+ *   not verifiable);
  * - validity, allowed aircraft: of the tour;
  * - route string and flight rules: shown, not verifiable from a track.
  *
  * Honest and explainable, not cheat-proof (section 11).
  */
 import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
-import { FlightRules } from '../tour/tour.constants';
+import { FlightRules, WaypointAction } from '../tour/tour.constants';
 import type { DiversionRule, LegRules, Tour, TourWaypoint } from '../tour/tour-types';
 import {
   AirportMatchRadiusNm,
@@ -311,6 +313,26 @@ function touchAndGo(
   };
 }
 
+function lowPass(required: readonly TourWaypoint[], points: readonly Point[]): RuleResult {
+  if (points.length === 0 || required.some((airport) => airport.elevationFeet === undefined)) {
+    return { rule: ValidationRule.lowPass, outcome: RuleOutcome.notVerifiable, detail: null };
+  }
+  const missed = required.filter(
+    (airport) =>
+      !points.some(
+        (p) =>
+          p.airborne &&
+          p.feet - (airport.elevationFeet ?? 0) <= RuleLimit.lowPassMaxHeightFeet &&
+          greatCircleDistanceNm(p, airport) <= RuleLimit.lowPassRadiusNm,
+      ),
+  );
+  return {
+    rule: ValidationRule.lowPass,
+    outcome: missed.length === 0 ? RuleOutcome.pass : RuleOutcome.fail,
+    detail: missed.length === 0 ? null : missed.map(waypointName).join(', '),
+  };
+}
+
 /** A date ("2027-06-15", the whole day) or an instant. */
 const startOf = (text: string): number => Date.parse(text);
 const endOf = (text: string): number =>
@@ -395,10 +417,12 @@ export function checkExtendedRules(
   if (rules.maxTouchdownFpm !== undefined) {
     results.push(touchdownRate(rules.maxTouchdownFpm, flight));
   }
-  const passed = leg.waypoints.filter((waypoint) => waypoint.touchAndGo !== true);
-  const touched = leg.waypoints.filter((waypoint) => waypoint.touchAndGo === true);
+  const passed = leg.waypoints.filter((waypoint) => waypoint.action === undefined);
+  const touched = leg.waypoints.filter((waypoint) => waypoint.action === WaypointAction.touchAndGo);
+  const low = leg.waypoints.filter((waypoint) => waypoint.action === WaypointAction.lowPass);
   if (passed.length > 0) results.push(waypoints(passed, points));
   if (touched.length > 0) results.push(touchAndGo(touched, flight, points));
+  if (low.length > 0) results.push(lowPass(low, points));
   if (rules.routeString !== undefined && rules.routeString.trim() !== '') {
     results.push({
       rule: ValidationRule.routeString,

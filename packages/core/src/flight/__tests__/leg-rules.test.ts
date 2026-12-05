@@ -222,7 +222,7 @@ describe('extended leg rules', () => {
     it('passes with a touchdown near the airport before the landing', () => {
       const checked = checkExtendedRules(
         flight({ events: [Takeoff, atMid, last] }),
-        tour(null, {}, [{ ...mid, touchAndGo: true }]),
+        tour(null, {}, [{ ...mid, action: 'touch-and-go' as const }]),
         0,
       );
       expect(result(checked, ValidationRule.touchAndGo)?.outcome).toBe(RuleOutcome.pass);
@@ -233,7 +233,7 @@ describe('extended leg rules', () => {
     it('fails without one, naming the airport; overflying is not enough', () => {
       const checked = checkExtendedRules(
         flight({ events: [Takeoff, last] }),
-        tour(null, {}, [{ ...mid, touchAndGo: true }]),
+        tour(null, {}, [{ ...mid, action: 'touch-and-go' as const }]),
         0,
       );
       expect(result(checked, ValidationRule.touchAndGo)).toMatchObject({
@@ -246,7 +246,7 @@ describe('extended leg rules', () => {
       const atEnd: FlightEvent = { ...last, latitude: 50.5, longitude: 8 };
       const checked = checkExtendedRules(
         flight({ events: [Takeoff, atEnd] }),
-        tour(null, {}, [{ ...mid, touchAndGo: true }]),
+        tour(null, {}, [{ ...mid, action: 'touch-and-go' as const }]),
         0,
       );
       expect(result(checked, ValidationRule.touchAndGo)?.outcome).toBe(RuleOutcome.fail);
@@ -256,8 +256,8 @@ describe('extended leg rules', () => {
       const checked = checkExtendedRules(
         flight({ events: [Takeoff, { kind: FlightEventKind.touchdown, at: 900 }, last] }),
         tour(null, {}, [
-          { ...mid, touchAndGo: true },
-          { ...far, touchAndGo: true },
+          { ...mid, action: 'touch-and-go' as const },
+          { ...far, action: 'touch-and-go' as const },
         ]),
         0,
       );
@@ -265,6 +265,59 @@ describe('extended leg rules', () => {
         outcome: RuleOutcome.fail,
         detail: 'FARR',
       });
+    });
+  });
+
+  describe('low pass', () => {
+    // Halfway, on the course, field at 300 ft.
+    const field = {
+      ident: 'MIDD',
+      name: 'Mid',
+      latitude: 50.5,
+      longitude: 8,
+      radiusNm: null,
+      action: 'low-pass' as const,
+      elevationFeet: 300,
+    };
+    const low = (height: number) => (fraction: number) =>
+      Math.abs(fraction - 0.5) < 0.01 ? 300 + height : 5000;
+
+    it('passes low over the field, fails when too high', () => {
+      const passed = checkExtendedRules(
+        flight({ track: track(low(400)) }),
+        tour(null, {}, [field]),
+        0,
+      );
+      expect(result(passed, ValidationRule.lowPass)?.outcome).toBe(RuleOutcome.pass);
+      const high = checkExtendedRules(
+        flight({ track: track(low(800)) }),
+        tour(null, {}, [field]),
+        0,
+      );
+      expect(result(high, ValidationRule.lowPass)).toMatchObject({
+        outcome: RuleOutcome.fail,
+        detail: 'MIDD',
+      });
+      // Neither a waypoint to pass nor a touch and go.
+      expect(result(passed, ValidationRule.waypoints)).toBeUndefined();
+      expect(result(passed, ValidationRule.touchAndGo)).toBeUndefined();
+    });
+
+    it('cannot be judged without the field elevation', () => {
+      const withoutElevation = {
+        ident: field.ident,
+        name: field.name,
+        latitude: field.latitude,
+        longitude: field.longitude,
+        radiusNm: null,
+        action: field.action,
+      };
+      const checked = checkExtendedRules(
+        flight({ track: track(low(400)) }),
+        tour(null, {}, [withoutElevation]),
+        0,
+      );
+      expect(result(checked, ValidationRule.lowPass)?.outcome).toBe(RuleOutcome.notVerifiable);
     });
   });
 

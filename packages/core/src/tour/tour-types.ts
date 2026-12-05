@@ -26,6 +26,7 @@ import type {
   TourStatus,
   TourType,
   TourFormat,
+  WaypointAction,
 } from './tour.constants';
 
 export interface TourStop {
@@ -42,19 +43,21 @@ export interface TourStop {
   readonly classification: string | null;
 }
 
-/** A point to pass on a leg, or an airport to touch and go at. */
+/** A point to pass on a leg, or an airport for a touch and go or a low pass. */
 export interface TourWaypoint {
   readonly ident: string | null;
   readonly name: string | null;
   readonly latitude: number;
   readonly longitude: number;
-  /** Pass within this radius, nautical miles (not used for a touch and go). */
+  /** Pass within this radius, nautical miles (not used with an action). */
   readonly radiusNm: number | null;
   /**
-   * An airport to touch down at and take off again from without stopping;
+   * What to do at this airport on the way: a touch and go or a low pass;
    * the leg goes on to its destination. Absent: a point to pass.
    */
-  readonly touchAndGo?: boolean;
+  readonly action?: WaypointAction;
+  /** The airport's field elevation, feet: how low a low pass is. */
+  readonly elevationFeet?: number;
 }
 
 /** Rules of one leg; they override the tour's (reserved beyond the MVP). */

@@ -181,7 +181,7 @@ export function legLnmpln(
       point(
         Depth.entry,
         'Waypoint',
-        waypoint.touchAndGo === true && waypoint.ident !== null
+        waypoint.action !== undefined && waypoint.ident !== null
           ? {
               name: waypoint.name,
               ident: waypoint.ident,

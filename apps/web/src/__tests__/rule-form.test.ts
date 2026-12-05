@@ -144,14 +144,21 @@ describe('waypoint lines', () => {
     expect(waypointLines('T&G edfz\ntg EDFE')).toEqual({
       ok: true,
       value: [
-        { ident: 'EDFZ', radiusNm: null, line: 'T&G edfz', touchAndGo: true },
-        { ident: 'EDFE', radiusNm: null, line: 'tg EDFE', touchAndGo: true },
+        { ident: 'EDFZ', radiusNm: null, line: 'T&G edfz', action: 'touch-and-go' as const },
+        { ident: 'EDFE', radiusNm: null, line: 'tg EDFE', action: 'touch-and-go' as const },
       ],
     });
-    for (const line of ['T&G', 'T&G EDFZ 2', 'T&G 50 8']) {
+    expect(waypointLines('LP edfz\nlow EDFE')).toEqual({
+      ok: true,
+      value: [
+        { ident: 'EDFZ', radiusNm: null, line: 'LP edfz', action: 'low-pass' },
+        { ident: 'EDFE', radiusNm: null, line: 'low EDFE', action: 'low-pass' },
+      ],
+    });
+    for (const line of ['T&G', 'T&G EDFZ 2', 'T&G 50 8', 'LP']) {
       expect(waypointLines(line)).toEqual({
         ok: false,
-        error: { key: CommonKey.rulesFormTouchAndGoAirport, line },
+        error: { key: CommonKey.rulesFormActionAirport, line },
       });
     }
     const form = legRulesForm({
@@ -163,7 +170,7 @@ describe('waypoint lines', () => {
           latitude: 49.9,
           longitude: 8.1,
           radiusNm: null,
-          touchAndGo: true,
+          action: 'touch-and-go' as const,
         },
         { ident: 'LBE', name: null, latitude: 50, longitude: 8, radiusNm: 2 },
       ],

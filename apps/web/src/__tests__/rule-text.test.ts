@@ -95,7 +95,7 @@ describe('rules in plain language', () => {
     expect(lines[7]?.values).toEqual({ route: 'DCT LBE DCT' });
   });
 
-  it('lists touch-and-go airports apart from the waypoints', () => {
+  it('lists touch-and-go and low-pass airports apart from the waypoints', () => {
     const lines = legRuleLines(
       leg({
         waypoints: [
@@ -106,15 +106,28 @@ describe('rules in plain language', () => {
             latitude: 49.9,
             longitude: 8.1,
             radiusNm: null,
-            touchAndGo: true,
+            action: 'touch-and-go' as const,
+          },
+          {
+            ident: 'EDFE',
+            name: null,
+            latitude: 49.9,
+            longitude: 8.6,
+            radiusNm: null,
+            action: 'low-pass' as const,
           },
         ],
       }),
       'en',
     );
-    expect(keys(lines)).toEqual([CommonKey.rulesWaypoints, CommonKey.rulesTouchAndGo]);
+    expect(keys(lines)).toEqual([
+      CommonKey.rulesWaypoints,
+      CommonKey.rulesTouchAndGo,
+      CommonKey.rulesLowPass,
+    ]);
     expect(lines[0]?.values).toEqual({ list: 'LBE (2 NM)' });
     expect(lines[1]?.values).toEqual({ list: 'EDFZ (Mainz-Finthen)' });
+    expect(lines[2]?.values).toEqual({ list: 'EDFE', feet: '500' });
   });
 
   it('formats window times and dates in UTC', () => {

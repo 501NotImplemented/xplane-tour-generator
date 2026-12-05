@@ -340,7 +340,8 @@
     "detailExpectedLeg": "leg {{leg}} is next",
     "detailTeleports_one": "{{count}} position jump",
     "detailTeleports_other": "{{count}} position jumps",
-    "ruleTouchAndGo": "Touch and go"
+    "ruleTouchAndGo": "Touch and go",
+    "ruleLowPass": "Low pass"
   },
   "shell": {
     "sections": "Sections",
@@ -541,8 +542,8 @@
     "formTimeLimit": "Time limit, min",
     "formTouchdown": "Touchdown at most, fpm",
     "formRoute": "Planned route",
-    "formWaypoints": "Waypoints and touch and go",
-    "formWaypointsHint": "One per line: an airport and a radius in NM (\"EDFE 2\") or latitude, longitude and radius (\"50.12 8.46 1\"). Without a radius: 2 NM. \"T&G EDLB\": a touch and go at the airport, then on to the destination.",
+    "formWaypoints": "Waypoints, touch and go, low pass",
+    "formWaypointsHint": "One per line: an airport and a radius in NM (\"EDFE 2\") or latitude, longitude and radius (\"50.12 8.46 1\"). Without a radius: 2 NM. \"T&G EDLB\": a touch and go at the airport. \"LP EDLB\": a low pass over its runway without touching down.",
     "formSave": "Save rules",
     "formSaved": "Rules saved.",
     "formBadNumber": "{{field}}: enter a number in range.",
@@ -551,7 +552,8 @@
     "formBadWaypoint": "Waypoint \"{{line}}\": write an airport code or latitude and longitude, then the radius.",
     "formUnknownWaypoint": "Waypoint \"{{line}}\": no such airport; give its latitude and longitude instead.",
     "touchAndGo": "Touch and go (touch down and take off again without stopping): {{list}}.",
-    "formTouchAndGoAirport": "Line \"{{line}}\": a touch and go needs an airport from the database; write \"T&G\" and the airport code, without a radius."
+    "lowPass": "Low pass (fly low along the runway without touching down, below {{feet}} ft above the field): {{list}}.",
+    "formActionAirport": "Line \"{{line}}\": a touch and go or a low pass needs an airport from the database; write \"T&G\" or \"LP\" and the airport code, without a radius."
   },
   "briefing": {
     "title": "Briefing",

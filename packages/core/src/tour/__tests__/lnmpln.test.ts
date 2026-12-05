@@ -78,7 +78,7 @@ describe('Little Navmap plans', () => {
           latitude: 49.969,
           longitude: 8.147,
           radiusNm: null,
-          touchAndGo: true,
+          action: 'touch-and-go' as const,
         },
       ],
     } as unknown as TourLeg;

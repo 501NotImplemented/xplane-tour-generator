@@ -6,7 +6,7 @@
  * ("06:00") or instants; validity in days ("2027-06-15") or instants.
  */
 import { z } from 'zod';
-import { DiversionCredit, FlightRules, LegOrder, TourLimit } from '@xtour/core';
+import { DiversionCredit, FlightRules, LegOrder, TourLimit, WaypointAction } from '@xtour/core';
 import { ApiLimit } from './api.constants';
 
 const enumValues = <T extends Record<string, string>>(values: T) =>
@@ -63,10 +63,16 @@ export const WaypointSchema = z.object({
   latitude: Latitude,
   longitude: Longitude,
   radiusNm: Distance.nullable(),
-  touchAndGo: z
-    .boolean()
+  action: z
+    .enum(enumValues(WaypointAction))
     .exactOptional()
-    .describe('An airport (by ident) to touch down at and take off from again; the leg goes on'),
+    .describe(
+      'At an airport (by ident) on the way: touch-and-go (touch down, take off again) or ' +
+        'low-pass (low along the runway, no touchdown); the leg goes on',
+    ),
+  elevationFeet: AltitudeFeet.exactOptional().describe(
+    "The airport's field elevation, feet; filled in from the database",
+  ),
 });
 
 export const DiversionRuleSchema = z.object({

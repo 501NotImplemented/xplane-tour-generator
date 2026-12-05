@@ -478,7 +478,7 @@ export class TourApi {
                 ...(change.rules === undefined ? {} : { rules: change.rules }),
                 ...(change.waypoints === undefined
                   ? {}
-                  : { waypoints: change.waypoints.map((point) => this.touchAndGoPoint(point)) }),
+                  : { waypoints: change.waypoints.map((point) => this.airportPoint(point)) }),
                 ...(change.booklet === undefined ? {} : { booklet: change.booklet }),
               };
             }),
@@ -854,13 +854,13 @@ export class TourApi {
     return { tour: copy, action: ImportAction.copied, warnings };
   }
 
-  /** The tour through `route`, every figure worked out again. */
   /**
-   * A touch and go is at an airport of the database: its place and name
-   * come from there, whatever the caller sent. Other points stay as given.
+   * A touch and go or a low pass is at an airport of the database: its
+   * place, name and elevation come from there, whatever the caller sent.
+   * Other points stay as given.
    */
-  private touchAndGoPoint(point: TourWaypoint): TourWaypoint {
-    if (point.touchAndGo !== true) {
+  private airportPoint(point: TourWaypoint): TourWaypoint {
+    if (point.action === undefined) {
       const { ident, name, latitude, longitude, radiusNm } = point;
       return { ident, name, latitude, longitude, radiusNm };
     }
@@ -880,10 +880,12 @@ export class TourApi {
       latitude: airport.latitude,
       longitude: airport.longitude,
       radiusNm: null,
-      touchAndGo: true,
+      action: point.action,
+      ...(airport.elevationFeet === undefined ? {} : { elevationFeet: airport.elevationFeet }),
     };
   }
 
+  /** The tour through `route`, every figure worked out again. */
   private reroute(
     tour: Tour,
     route: readonly string[],

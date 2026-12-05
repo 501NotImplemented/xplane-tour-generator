@@ -15,6 +15,7 @@ import {
   type TourLeg,
   type TourRules,
   type TourWaypoint,
+  WaypointAction,
 } from '@xtour/core';
 
 export interface RuleLine {
@@ -176,23 +177,30 @@ export function legRuleLines(leg: TourLeg, locale: string): RuleLine[] {
   if (rules.maxTouchdownFpm !== undefined) {
     lines.push({ key: CommonKey.rulesTouchdown, values: { fpm: rules.maxTouchdownFpm } });
   }
-  const passed = leg.waypoints.filter((waypoint) => waypoint.touchAndGo !== true);
-  const touched = leg.waypoints.filter((waypoint) => waypoint.touchAndGo === true);
+  const passed = leg.waypoints.filter((waypoint) => waypoint.action === undefined);
   if (passed.length > 0) {
     lines.push({
       key: CommonKey.rulesWaypoints,
       values: { list: passed.map((waypoint) => waypointText(waypoint, locale)).join(', ') },
     });
   }
-  if (touched.length > 0) {
+  for (const [action, key] of [
+    [WaypointAction.touchAndGo, CommonKey.rulesTouchAndGo],
+    [WaypointAction.lowPass, CommonKey.rulesLowPass],
+  ] as const) {
+    const airports = leg.waypoints.filter((waypoint) => waypoint.action === action);
+    if (airports.length === 0) continue;
     lines.push({
-      key: CommonKey.rulesTouchAndGo,
+      key,
       values: {
-        list: touched
+        list: airports
           .map((waypoint) =>
             waypoint.name === null ? waypoint.ident : `${waypoint.ident} (${waypoint.name})`,
           )
           .join(', '),
+        ...(action === WaypointAction.lowPass
+          ? { feet: number(RuleLimit.lowPassMaxHeightFeet, locale) }
+          : {}),
       },
     });
   }

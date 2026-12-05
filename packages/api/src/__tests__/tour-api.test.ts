@@ -336,23 +336,32 @@ describe('tour API', () => {
               latitude: 0,
               longitude: 0,
               radiusNm: 5,
-              touchAndGo: true,
+              action: 'touch-and-go' as const,
             },
             { ident: 'G33', name: null, latitude: 1, longitude: 1, radiusNm: 2 },
+            {
+              ident: base?.ident ?? '',
+              name: null,
+              latitude: 0,
+              longitude: 0,
+              radiusNm: null,
+              action: 'low-pass' as const,
+            },
           ],
         },
       ],
     });
-    expect(touched.legs[1]?.waypoints).toEqual([
+    expect(touched.legs[1]?.waypoints).toMatchObject([
       {
         ident: base?.ident,
         name: base?.name,
         latitude: base?.latitude,
         longitude: base?.longitude,
         radiusNm: null,
-        touchAndGo: true,
+        action: 'touch-and-go' as const,
       },
       { ident: 'G33', name: null, latitude: 1, longitude: 1, radiusNm: 2 },
+      { ident: base?.ident, name: base?.name, latitude: base?.latitude, action: 'low-pass' },
     ]);
     await expect(
       api.updateTour({
@@ -367,7 +376,7 @@ describe('tour API', () => {
                 latitude: 1,
                 longitude: 1,
                 radiusNm: null,
-                touchAndGo: true,
+                action: 'touch-and-go' as const,
               },
             ],
           },

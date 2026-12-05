@@ -122,7 +122,14 @@ describe('the check before publishing', () => {
 
   it('names a touch and go at an airport the database does not know', () => {
     const waypoints = [
-      { ident: 'GONE', name: null, latitude: 50.5, longitude: 8, radiusNm: null, touchAndGo: true },
+      {
+        ident: 'GONE',
+        name: null,
+        latitude: 50.5,
+        longitude: 8,
+        radiusNm: null,
+        action: 'touch-and-go' as const,
+      },
       // A waypoint to pass need not be an airport.
       { ident: 'POINT', name: null, latitude: 50.4, longitude: 8, radiusNm: 2 },
     ];

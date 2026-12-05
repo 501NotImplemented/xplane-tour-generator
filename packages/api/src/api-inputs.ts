@@ -360,8 +360,8 @@ export const UpdateTourInput = z.object({
           .max(TourLimit.maxStops)
           .optional()
           .describe(
-            'Points the track must pass within their radius, and airports with touchAndGo ' +
-              'to touch down at and take off from again, in the order flown',
+            'Points the track must pass within their radius, and airports with an action ' +
+              '(touch-and-go, low-pass) on the way, in the order flown',
           ),
         booklet: LegBriefingSchema.nullable()
           .optional()

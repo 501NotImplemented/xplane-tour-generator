@@ -87,6 +87,15 @@ export const TourSource = {
 } as const;
 export type TourSource = (typeof TourSource)[keyof typeof TourSource];
 
+/** What a leg's waypoint asks for at an airport, instead of passing a point. */
+export const WaypointAction = {
+  /** Touch down and take off again without stopping; the leg goes on. */
+  touchAndGo: 'touch-and-go',
+  /** Fly low along the runway without touching down; the leg goes on. */
+  lowPass: 'low-pass',
+} as const;
+export type WaypointAction = (typeof WaypointAction)[keyof typeof WaypointAction];
+
 export const TourLimit = {
   maxNameLength: 100,
   maxDescriptionLength: 4000,

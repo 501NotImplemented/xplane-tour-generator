@@ -120,6 +120,7 @@ export const ValidationRule = {
   touchdownRate: 'touchdown-rate',
   waypoints: 'waypoints',
   touchAndGo: 'touch-and-go',
+  lowPass: 'low-pass',
   routeString: 'route-string',
   flightRules: 'flight-rules',
   validity: 'validity',
@@ -139,6 +140,10 @@ export const RuleLimit = {
   breakSeconds: 20,
   /** A waypoint without its own radius is passed within this distance, NM. */
   waypointRadiusNm: 2,
+  /** A low pass: in the air within this distance of the airport, NM… */
+  lowPassRadiusNm: 1,
+  /** …and at most this high above its field, feet. */
+  lowPassMaxHeightFeet: 500,
   /** The track segment shown for a touchdown: this long before it, seconds. */
   touchdownSegmentSeconds: 10,
 } as const;

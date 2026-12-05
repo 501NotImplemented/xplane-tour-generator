@@ -13,6 +13,7 @@ import {
   type TourLeg,
   type TourRules,
   type TourWaypoint,
+  WaypointAction,
 } from '@xtour/core';
 
 /** What a landing at an alternate counts for, as one choice. */
@@ -176,8 +177,8 @@ const timeOf = (value: string | undefined): string => {
 };
 
 const waypointLine = (waypoint: TourWaypoint): string => {
-  if (waypoint.touchAndGo === true && waypoint.ident !== null) {
-    return `${TouchAndGoMark} ${waypoint.ident}`;
+  if (waypoint.action !== undefined && waypoint.ident !== null) {
+    return `${ActionMarks[waypoint.action]} ${waypoint.ident}`;
   }
   const where = waypoint.ident ?? `${waypoint.latitude} ${waypoint.longitude}`;
   return waypoint.radiusNm === null ? where : `${where} ${waypoint.radiusNm}`;
@@ -206,7 +207,7 @@ export type WaypointLine =
       readonly ident: string;
       readonly radiusNm: number | null;
       readonly line: string;
-      readonly touchAndGo?: boolean;
+      readonly action?: WaypointAction;
     }
   | {
       readonly latitude: number;
@@ -216,11 +217,20 @@ export type WaypointLine =
     };
 
 const IdentPattern = /^[A-Za-z0-9_-]+$/;
-/** What starts a touch-and-go line ("T&G EDLB"); "TG" is taken too. */
-export const TouchAndGoMark = 'T&G';
-const TouchAndGoMarks: ReadonlySet<string> = new Set([TouchAndGoMark, 'TG']);
+/** What starts a line for an airport action ("T&G EDLB", "LP EDLB"), as written back. */
+export const ActionMarks: Readonly<Record<WaypointAction, string>> = {
+  [WaypointAction.touchAndGo]: 'T&G',
+  [WaypointAction.lowPass]: 'LP',
+};
+/** Every mark read, upper case: the written one and its other spellings. */
+const ActionOfMark: ReadonlyMap<string, WaypointAction> = new Map([
+  ['T&G', WaypointAction.touchAndGo],
+  ['TG', WaypointAction.touchAndGo],
+  ['LP', WaypointAction.lowPass],
+  ['LOW', WaypointAction.lowPass],
+]);
 /** The mark and the airport. */
-const TouchAndGoParts = 2;
+const ActionParts = 2;
 /** Latitude, longitude, radius. */
 const PointParts = 3;
 
@@ -232,12 +242,13 @@ export function waypointLines(text: string): FormResult<WaypointLine[]> {
     const parts = line.split(/[\s,;]+/);
     const numbers = parts.map(Number);
     const bad = fail<WaypointLine[]>({ key: CommonKey.rulesFormBadWaypoint, line });
-    if (TouchAndGoMarks.has((parts[0] ?? '').toUpperCase())) {
+    const action = ActionOfMark.get((parts[0] ?? '').toUpperCase());
+    if (action !== undefined) {
       const ident = parts[1] ?? '';
-      if (parts.length !== TouchAndGoParts || !IdentPattern.test(ident)) {
-        return fail({ key: CommonKey.rulesFormTouchAndGoAirport, line });
+      if (parts.length !== ActionParts || !IdentPattern.test(ident)) {
+        return fail({ key: CommonKey.rulesFormActionAirport, line });
       }
-      lines.push({ ident: ident.toUpperCase(), radiusNm: null, line, touchAndGo: true });
+      lines.push({ ident: ident.toUpperCase(), radiusNm: null, line, action });
       continue;
     }
     const radius = (value: number | undefined): number | null | undefined =>

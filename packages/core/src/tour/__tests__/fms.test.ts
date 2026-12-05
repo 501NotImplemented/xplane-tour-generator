@@ -19,7 +19,7 @@ describe('FMS plans', () => {
             latitude: 49.969,
             longitude: 8.147,
             radiusNm: null,
-            touchAndGo: true,
+            action: 'touch-and-go' as const,
           },
           { ident: null, name: null, latitude: 49.7, longitude: 8.4, radiusNm: 2 },
         ],

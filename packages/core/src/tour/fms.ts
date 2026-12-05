@@ -82,7 +82,7 @@ export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date
     ),
     ...leg.waypoints.map((point, index) =>
       entry(
-        point.touchAndGo === true && point.ident !== null ? EntryType.airport : EntryType.latLon,
+        point.action !== undefined && point.ident !== null ? EntryType.airport : EntryType.latLon,
         point.ident ?? `WP${index + 1}`,
         Via.direct,
         0,

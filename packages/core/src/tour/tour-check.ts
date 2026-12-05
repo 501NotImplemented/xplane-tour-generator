@@ -74,14 +74,14 @@ const hhmm = (instant: string): string => {
 const rounded = (value: number): number => Math.round(value);
 
 function checkAirports(tour: Tour, options: TourCheckOptions): CheckFinding[] {
-  const touchAndGo = tour.legs.flatMap((leg) =>
+  const atAirports = tour.legs.flatMap((leg) =>
     leg.waypoints.flatMap((waypoint) =>
-      waypoint.touchAndGo === true
+      waypoint.action !== undefined
         ? [waypoint.ident ?? `${waypoint.latitude}, ${waypoint.longitude}`]
         : [],
     ),
   );
-  const idents = [...new Set([...tour.stops.map((stop) => stop.ident), ...touchAndGo])];
+  const idents = [...new Set([...tour.stops.map((stop) => stop.ident), ...atAirports])];
   return idents
     .filter((ident) => !options.knows(ident))
     .map((ident) => ({
