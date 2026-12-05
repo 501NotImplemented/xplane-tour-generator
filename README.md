@@ -19,6 +19,7 @@ icon; its window opens in Chrome. A small plugin connects X-Plane to it.
 | ------------------------ | --------------------------------------------------------------- |
 | `npm install`            | Install dependencies                                            |
 | `npm run dev`            | Build the UI and run the application from source                |
+| `npm run dev:personal`   | The same, with the author's personal features (never released)  |
 | `npm run dev:web`        | UI with hot reload (next to a running `npm run dev`)            |
 | `npm run check`          | Typecheck, lint, formatting and tests (what CI runs)            |
 | `npm run build:sea`      | Build `dist/XTourGenerator.exe`                                 |
@@ -42,6 +43,7 @@ plans or `.xtour` packages; deleting and importing stay in the UI.
 | What                                 | Where                                    |
 | ------------------------------------ | ---------------------------------------- |
 | Settings                             | `%APPDATA%\XTourGenerator\settings.json` |
+| Personal features (author's builds)  | `%APPDATA%\XTourGenerator\personal.json` |
 | Airport database, logs, translations | `%LOCALAPPDATA%\XTourGenerator\`         |
 | Tours (with history and trash)       | `%LOCALAPPDATA%\XTourGenerator\tours\`   |
 | Recorded flights                     | `%LOCALAPPDATA%\XTourGenerator\flights\` |
