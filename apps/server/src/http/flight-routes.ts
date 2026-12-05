@@ -17,7 +17,11 @@ import {
 const MaxFlightsListed = 500;
 
 const EnabledBody = z.object({ enabled: z.boolean() });
-const ActiveTourBody = z.object({ tourId: z.uuid().nullable() });
+const ActiveTourBody = z.object({
+  tourId: z.uuid().nullable(),
+  /** Flown by its author as a test: results apart from the progress. */
+  testFly: z.boolean().optional(),
+});
 const FlightParams = z.object({ id: z.uuid() });
 const FlightsQuery = z.object({
   limit: z.coerce.number().int().min(1).max(MaxFlightsListed).optional(),
@@ -77,7 +81,7 @@ export function registerFlightRoutes(app: HttpApp, flights: FlightService): void
     handle(
       ActiveTourBody,
       (request) => request.body,
-      (input) => flights.setActiveTour(input.tourId),
+      (input) => flights.setActiveTour(input.tourId, input.testFly ?? false),
     ),
   );
   app.get(
@@ -103,6 +107,14 @@ export function registerFlightRoutes(app: HttpApp, flights: FlightService): void
       SelfReportParams,
       (request) => request.params,
       async (input) => ({ tour: await flights.selfReport(input.id, input.leg) }),
+    ),
+  );
+  app.delete(
+    ApiPath.tourTestFlight,
+    handle(
+      FlightParams,
+      (request) => request.params,
+      async (input) => ({ tour: await flights.clearTestFlight(input.id) }),
     ),
   );
 }

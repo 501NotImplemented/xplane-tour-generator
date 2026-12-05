@@ -642,5 +642,16 @@
     "no-author": "no author is named, and the CC BY 4.0 licence asks for one. Fill in \"Author\" below.",
     "no-briefing": "neither a briefing nor a description: the pilot has nothing to read about the tour.",
     "missing-translation": "no briefing in {{language}}."
+  },
+  "testFly": {
+    "start": "Test-fly",
+    "stop": "End the test flight",
+    "flying": "Test flight: legs are judged by the tour rules, but the tour progress does not change.",
+    "hint": "For the author: fly any legs in any order and see how the rules judge them, without touching the tour progress.",
+    "started": "The test flight has begun: fly any leg of the tour in X-Plane; the result shows up here.",
+    "results": "Test flight",
+    "resultsHint": "The last flight of each leg. The rule details are in the logbook. These results never go into the .xtour package.",
+    "clear": "Clear the test flight results",
+    "badge": "test flight"
   }
 }

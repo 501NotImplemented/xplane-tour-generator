@@ -31,6 +31,14 @@ describe('tour packages', () => {
     expect(read.skipped).toEqual([]);
   });
 
+  it("leaves the author's test flights out", () => {
+    const tested = {
+      ...sampleTour(),
+      testFly: { startedAt: '2026-12-04T10:00:00.000Z', legs: [] },
+    };
+    expect(readPackage(writePackage(tested, options)).tour.testFly).toBeUndefined();
+  });
+
   it('gives the same bytes for the same tour', () => {
     expect(writePackage(sampleTour(), options)).toEqual(writePackage(sampleTour(), options));
   });

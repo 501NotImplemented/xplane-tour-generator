@@ -411,9 +411,13 @@ export const api = {
   setRecording: async (enabled: boolean): Promise<RecorderStatus> =>
     send('PUT', ApiPath.recorder, { enabled }),
 
-  /** The tour being flown; null: none. */
-  setActiveTour: async (tourId: string | null): Promise<RecorderStatus> =>
-    send('PUT', ApiPath.recorderActiveTour, { tourId }),
+  /** The tour being flown; null: none. `testFly`: the author's test, apart from the progress. */
+  setActiveTour: async (tourId: string | null, testFly = false): Promise<RecorderStatus> =>
+    send('PUT', ApiPath.recorderActiveTour, { tourId, testFly }),
+
+  /** Forgets the author's test results of a tour. */
+  clearTestFlight: async (tourId: string): Promise<Tour> =>
+    (await send<{ tour: Tour }>('DELETE', tourPath(tourId, ApiPath.tourTestFlight))).tour,
 
   flights: async (): Promise<FlightSummary[]> =>
     (await expectOk(await fetch(ApiPath.flights))).json() as Promise<FlightSummary[]>,

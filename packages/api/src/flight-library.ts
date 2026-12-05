@@ -109,7 +109,10 @@ export const FlightSchema = z.object({
   application: Text,
 });
 
-const ActiveTour = z.object({ tourId: z.uuid().nullable() });
+const ActiveTour = z.object({
+  tourId: z.uuid().nullable(),
+  testFly: z.boolean().default(false),
+});
 
 /** "2027-06-15T07:00:00.000Z" → "20270615-070000" */
 const stamp = (iso: string): string =>
@@ -184,25 +187,34 @@ export class FlightLibrary {
   }
 
   async activeTour(): Promise<string | null> {
+    return (await this.readActiveTour())?.tourId ?? null;
+  }
+
+  /** Whether the active tour is flown as the author's test. */
+  async activeTestFly(): Promise<boolean> {
+    return (await this.readActiveTour())?.testFly ?? false;
+  }
+
+  private async readActiveTour(): Promise<z.output<typeof ActiveTour> | undefined> {
     try {
       const text = await readFile(this.activeTourFile, 'utf8');
       const parsed = ActiveTour.safeParse(JSON.parse(text));
-      return parsed.success ? parsed.data.tourId : null;
+      return parsed.success ? parsed.data : undefined;
     } catch (error) {
-      if ((error as NodeJS.ErrnoException).code === NotFoundCode) return null;
-      if (error instanceof SyntaxError) return null;
+      if ((error as NodeJS.ErrnoException).code === NotFoundCode) return undefined;
+      if (error instanceof SyntaxError) return undefined;
       throw error;
     }
   }
 
-  async setActiveTour(tourId: string | null): Promise<void> {
+  async setActiveTour(tourId: string | null, testFly = false): Promise<void> {
     await mkdir(this.directory, { recursive: true });
     if (tourId === null) {
       await rm(this.activeTourFile, { force: true });
       return;
     }
     const temporary = `${this.activeTourFile}.${randomUUID()}.tmp`;
-    await writeFile(temporary, json({ tourId }), 'utf8');
+    await writeFile(temporary, json({ tourId, testFly }), 'utf8');
     await rename(temporary, this.activeTourFile);
   }
 

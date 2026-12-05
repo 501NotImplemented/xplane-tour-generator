@@ -138,6 +138,8 @@ export interface RecorderStatus {
   readonly enabled: boolean;
   readonly state: RecorderState;
   readonly activeTourId: string | null;
+  /** The active tour is flown by its author as a test: results apart from its progress. */
+  readonly testFly: boolean;
   /** The flight being recorded. */
   readonly current: {
     readonly startedAt: string;

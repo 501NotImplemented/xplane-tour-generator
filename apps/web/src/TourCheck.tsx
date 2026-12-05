@@ -6,8 +6,16 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { TFunction } from 'i18next';
-import { CheckCode, CheckSeverity, CommonKey, type CheckFinding } from '@xtour/core';
+import {
+  CheckCode,
+  CheckSeverity,
+  CommonKey,
+  testFlightResults,
+  type CheckFinding,
+  type Tour,
+} from '@xtour/core';
 import { api } from './api-client';
+import { legResultText } from './flight-view';
 
 const CodeKeys: Readonly<Record<CheckCode, CommonKey>> = {
   [CheckCode.unknownAirport]: CommonKey.checkUnknownAirport,
@@ -108,5 +116,40 @@ export function TourCheck({ tourId, updatedAt }: { tourId: string; updatedAt: st
         </>
       )}
     </details>
+  );
+}
+
+/**
+ * The author's test flights (plan, section 13): each leg's last result,
+ * apart from the tour's progress. Shown once there is one.
+ */
+export function TestFlightResults({
+  tour,
+  busy,
+  onClear,
+}: {
+  tour: Tour;
+  busy: boolean;
+  onClear: () => Promise<void>;
+}) {
+  const { t } = useTranslation();
+  const results = testFlightResults(tour);
+  if (results.length === 0) return null;
+  return (
+    <section className="test-flight">
+      <p className="check-heading">{t(CommonKey.testFlyResults)}</p>
+      <ul className="check-findings">
+        {results.map((entry) => (
+          <li key={entry.index}>
+            {t(CommonKey.checkLeg, { number: entry.index + 1 })} ({entry.from}–{entry.to}):{' '}
+            <span className={`leg-result ${entry.outcome}`}>{legResultText(entry, t)}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="muted small">{t(CommonKey.testFlyResultsHint)}</p>
+      <button type="button" disabled={busy} onClick={() => void onClear()}>
+        {t(CommonKey.testFlyClear)}
+      </button>
+    </section>
   );
 }

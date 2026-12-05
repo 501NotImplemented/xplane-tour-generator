@@ -173,6 +173,7 @@ export function App() {
               simulatorConnected={xplane?.connected === true}
               canStartFlights={canStartFlights}
               activeTourId={recorder?.activeTourId ?? null}
+              activeTestFly={recorder?.testFly ?? false}
               onRecorder={setRecorder}
               locales={locales?.locales.map((entry) => entry.locale) ?? []}
             />,

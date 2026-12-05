@@ -170,6 +170,31 @@ describe('FlightService', () => {
     expect(airborne.length).toBeLessThan(80);
   });
 
+  it('keeps a test flight apart from the progress, in any leg order', async () => {
+    const target = service();
+    await target.load();
+    await target.setActiveTour(TourId, true);
+    expect(target.status().testFly).toBe(true);
+    expect(tours.get(TourId)?.progress.status).toBe(TourStatus.planned);
+
+    // The second leg first: a test flight takes any leg.
+    flyNorth(target, { latitude: B.latitude - 0.005, longitude: B.longitude }, 11);
+    await target.settled();
+    const tour = tours.get(TourId);
+    expect(tour?.progress.legs).toEqual([]);
+    expect(tour?.testFly?.legs).toEqual([
+      expect.objectContaining({ index: 1, outcome: LegOutcome.completed }),
+    ]);
+
+    // A new service reads the test mode back; clearing forgets the results.
+    const again = service();
+    await again.load();
+    expect(again.status().testFly).toBe(true);
+    expect((await again.clearTestFlight(TourId)).testFly).toBeUndefined();
+    await again.setActiveTour(TourId);
+    expect(again.status().testFly).toBe(false);
+  });
+
   it('names the places from the tour stops when the database lacks them', async () => {
     const target = service([]);
     await target.load();

@@ -229,6 +229,13 @@ export const TourSchema = z
       .nullable()
       .optional(),
     briefings: BriefingsSchema.optional(),
+    testFly: z
+      .object({
+        startedAt: Instant,
+        legs: z.array(LegResult).max(TourLimit.maxStops),
+      })
+      .nullable()
+      .optional(),
   })
   .superRefine((tour, context) => {
     // Route continuity: leg n runs from stop n to stop n + 1.

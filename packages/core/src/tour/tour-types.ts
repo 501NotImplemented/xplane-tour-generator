@@ -125,6 +125,13 @@ export interface TourProgress {
  * A free-licence photo for the tour from Wikimedia Commons. Only its address
  * and credit are kept: the page loads it online.
  */
+/** The author's test flights (plan, section 13): apart from the progress. */
+export interface TestFlight {
+  readonly startedAt: string;
+  /** One result per leg, the last flight of it. */
+  readonly legs: readonly LegProgress[];
+}
+
 export interface TourPicture {
   /** A thumbnail about 960 px wide. */
   readonly imageUrl: string;
@@ -211,6 +218,8 @@ export interface Tour {
   readonly cover?: TourCover | null | undefined;
   /** Briefings by language code ("en", "uk"); absent in older tours. */
   readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
+  /** The author's test flights; never in a package. */
+  readonly testFly?: TestFlight | null | undefined;
 }
 
 /** The short form the library lists. */

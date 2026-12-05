@@ -74,6 +74,9 @@ export function FlyingPanel({
     <div className="card flying-panel">
       <p className="flying-tour">
         <span className="label">{t(CommonKey.flyingTour)}</span> {tour.name}
+        {recorder?.testFly === true && (
+          <span className="muted"> ({t(CommonKey.testFlyBadge)})</span>
+        )}
       </p>
       <ol
         className="leg-track"

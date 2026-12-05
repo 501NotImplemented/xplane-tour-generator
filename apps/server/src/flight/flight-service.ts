@@ -26,6 +26,9 @@ import {
   selfReportedLeg,
   startTour,
   validateLeg,
+  testFlyView,
+  recordTestResult,
+  withoutTestFlight,
   visitedAirports,
   type FlightPlace,
   type FlightRecord,
@@ -121,6 +124,8 @@ export class FlightService {
   private readonly recorder: FlightRecorder;
   private enabled = true;
   private activeTourId: string | null = null;
+  /** The active tour is flown as the author's test (plan, section 13). */
+  private activeTestFly = false;
   private lastFlight: FlightSummary | null = null;
   private queue: Promise<void> = Promise.resolve();
   /** When the UI last heard about the flight under way. */
@@ -136,6 +141,7 @@ export class FlightService {
   /** Reads the active tour and the last flight. */
   async load(): Promise<void> {
     this.activeTourId = await this.options.flights.activeTour();
+    this.activeTestFly = this.activeTourId !== null && (await this.options.flights.activeTestFly());
     this.lastFlight = (await this.options.flights.list(1))[0] ?? null;
   }
 
@@ -149,6 +155,7 @@ export class FlightService {
       enabled: this.enabled,
       state: this.recorder.state,
       activeTourId: this.activeTourId,
+      testFly: this.activeTestFly,
       current:
         current === null
           ? null
@@ -209,18 +216,32 @@ export class FlightService {
     return this.status();
   }
 
-  /** Chooses the tour being flown; null: none (flights go to the logbook only). */
-  async setActiveTour(tourId: string | null): Promise<RecorderStatus> {
+  /**
+   * Chooses the tour being flown; null: none (flights go to the logbook
+   * only). A test flight (`testFly`) leaves the tour's progress alone: its
+   * results go to the tour's test results, and the logbook is not matched.
+   */
+  async setActiveTour(tourId: string | null, testFly = false): Promise<RecorderStatus> {
+    const test = tourId !== null && testFly;
     if (tourId !== null) {
       const tour = await this.tour(tourId);
-      const started = startTour(tour, this.options.now());
+      const started = test ? tour : startTour(tour, this.options.now());
       if (started !== tour) await this.options.tours.update(started);
     }
-    await this.options.flights.setActiveTour(tourId);
+    await this.options.flights.setActiveTour(tourId, test);
     this.activeTourId = tourId;
-    if (tourId !== null) await this.matchLogbook(true);
+    this.activeTestFly = test;
+    if (tourId !== null && !test) await this.matchLogbook(true);
     this.changed();
     return this.status();
+  }
+
+  /** Forgets the author's test results of a tour. */
+  async clearTestFlight(tourId: string): Promise<Tour> {
+    const tour = await this.tour(tourId);
+    const cleared = { ...withoutTestFlight(tour), updatedAt: this.options.now().toISOString() };
+    await this.options.tours.update(cleared);
+    return cleared;
   }
 
   /** A leg flown without a recording (section 11, "Completion handling"). */
@@ -257,7 +278,8 @@ export class FlightService {
    */
   async matchLogbook(always = false): Promise<Tour | undefined> {
     const read = await this.readLogbook();
-    if ((!read.changed && !always) || this.activeTourId === null) return undefined;
+    if ((!read.changed && !always) || this.activeTourId === null || this.activeTestFly)
+      return undefined;
     const tour = await this.options.tours.get(this.activeTourId);
     if (tour === undefined) return undefined;
     const matched = matchLogbook(tour, read.entries, this.options.now());
@@ -324,13 +346,19 @@ export class FlightService {
       arrival: recorded.arrival === null ? null : name(recorded.arrival),
     };
 
-    const legIndex = tour === undefined ? undefined : matchLeg(flight, tour);
-    if (tour !== undefined && legIndex !== undefined) {
-      const validation = validateLeg(flight, tour, legIndex);
+    // A test flight is judged as if nothing were flown yet, in any order.
+    const test = this.activeTestFly;
+    const judged = tour === undefined ? undefined : test ? testFlyView(tour) : tour;
+    const legIndex = judged === undefined ? undefined : matchLeg(flight, judged);
+    if (tour !== undefined && judged !== undefined && legIndex !== undefined) {
+      const validation = validateLeg(flight, judged, legIndex);
       flight = { ...flight, validation };
       const now = this.options.now();
+      const result = legProgressOf(validation, flight.id, flight.endedAt);
       await this.options.tours.update(
-        recordLegResult(tour, legProgressOf(validation, flight.id, flight.endedAt), now),
+        test
+          ? { ...recordTestResult(tour, result, now), updatedAt: now.toISOString() }
+          : recordLegResult(tour, result, now),
       );
     }
     await this.options.flights.save(flight);

@@ -44,7 +44,7 @@ import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
-import { TourCheck } from './TourCheck';
+import { TestFlightResults, TourCheck } from './TourCheck';
 import { Markdown } from './MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from './briefing-view';
 import { LegRulesEditor, TourRulesEditor } from './RulesEditor';
@@ -85,6 +85,7 @@ export function ToursCard({
   simulatorConnected = false,
   canStartFlights = false,
   activeTourId = null,
+  activeTestFly = false,
   onRecorder,
   locales = [],
 }: {
@@ -101,6 +102,8 @@ export function ToursCard({
   canStartFlights?: boolean;
   /** The tour being flown (M7). */
   activeTourId?: string | null;
+  /** The active tour is flown as the author's test. */
+  activeTestFly?: boolean;
   onRecorder?: (status: RecorderStatus) => void;
   /** Installed UI languages: briefings are offered in them. */
   locales?: readonly string[];
@@ -376,6 +379,7 @@ export function ToursCard({
           simulatorConnected={simulatorConnected}
           canStartFlights={canStartFlights}
           flying={activeTourId === tour.id}
+          testFlying={activeTourId === tour.id && activeTestFly}
           onRecorder={onRecorder}
           locales={locales}
           onRemoved={() => {
@@ -508,6 +512,7 @@ function TourEditor({
   simulatorConnected,
   canStartFlights,
   flying,
+  testFlying,
   onRecorder,
   locales,
 }: {
@@ -520,6 +525,8 @@ function TourEditor({
   simulatorConnected: boolean;
   canStartFlights: boolean;
   flying: boolean;
+  /** Flown as the author's test: results apart from the progress. */
+  testFlying: boolean;
   onRecorder: ((status: RecorderStatus) => void) | undefined;
   locales: readonly string[];
 }) {
@@ -611,7 +618,7 @@ function TourEditor({
       )}
 
       <p className={flying ? 'flying' : undefined}>
-        {flying && `${t(CommonKey.toursFlying)} `}
+        {flying && `${t(testFlying ? CommonKey.testFlyFlying : CommonKey.toursFlying)} `}
         <button
           type="button"
           disabled={busy}
@@ -622,8 +629,28 @@ function TourEditor({
             })
           }
         >
-          {flying ? t(CommonKey.toursStopFlying) : t(CommonKey.toursFly)}
+          {flying
+            ? t(testFlying ? CommonKey.testFlyStop : CommonKey.toursStopFlying)
+            : t(CommonKey.toursFly)}
         </button>
+        {!flying && (
+          <>
+            {' '}
+            <button
+              type="button"
+              disabled={busy}
+              title={t(CommonKey.testFlyHint)}
+              onClick={() =>
+                void run(async () => {
+                  onRecorder?.(await api.setActiveTour(tour.id, true));
+                  onMessage({ text: t(CommonKey.testFlyStarted) });
+                })
+              }
+            >
+              {t(CommonKey.testFlyStart)}
+            </button>
+          </>
+        )}
       </p>
 
       <div className="tour-actions">
@@ -735,6 +762,15 @@ function TourEditor({
         </button>
       </div>
       <TourCheck tourId={tour.id} updatedAt={tour.updatedAt} />
+      <TestFlightResults
+        tour={tour}
+        busy={busy}
+        onClear={() =>
+          run(async () => {
+            onChanged(await api.clearTestFlight(tour.id));
+          })
+        }
+      />
 
       <h4>{t(CommonKey.toursStops)}</h4>
       <ol className="tour-stops" start={0}>

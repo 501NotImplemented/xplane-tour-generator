@@ -72,6 +72,9 @@ describe('FlightLibrary', () => {
     expect(await library.activeTour()).toBeNull();
     await library.setActiveTour(Second);
     expect(await library.activeTour()).toBe(Second);
+    expect(await library.activeTestFly()).toBe(false);
+    await library.setActiveTour(Second, true);
+    expect(await library.activeTestFly()).toBe(true);
     expect(await library.list()).toEqual([]);
     await library.setActiveTour(null);
     expect(await library.activeTour()).toBeNull();

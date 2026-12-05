@@ -50,6 +50,7 @@ const status: RecorderStatus = {
   enabled: true,
   state: RecorderState.airborne,
   activeTourId: null,
+  testFly: false,
   current,
   lastFlight: null,
 };

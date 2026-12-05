@@ -18,6 +18,7 @@ import {
   CoverFormat,
   fileSlug,
   tourFms,
+  withoutTestFlight,
   type CoverMediaType,
   type Tour,
 } from '@xtour/core';
@@ -114,7 +115,7 @@ export const coverPackageName = (mediaType: CoverMediaType): string =>
 export function writePackage(tour: Tour, options: PackageOptions): Uint8Array {
   const slug = fileSlug(tour.name);
   const files: Record<string, Uint8Array> = {
-    [PackageFile.tour]: strToU8(`${JSON.stringify(tour, null, JsonIndent)}\n`),
+    [PackageFile.tour]: strToU8(`${JSON.stringify(withoutTestFlight(tour), null, JsonIndent)}\n`),
     [PackageFile.license]: strToU8(DefaultLicense.text),
   };
   if (options.cover !== undefined) {
