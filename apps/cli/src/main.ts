@@ -21,6 +21,7 @@ import { AirportDatabase } from '@xtour/data';
 import { detectPlatform, resolveAppDirectories } from '@xtour/platform';
 import { CliCommand, ExportFolder, Usage } from './cli.constants';
 import { createMcpServer } from './mcp-server';
+import { parseCatalogArguments, runCatalogCommand } from './catalog-command';
 
 /** process.argv holds the node binary and the script before the command. */
 const FirstArgument = 2;
@@ -47,6 +48,19 @@ async function xplaneFolder(configDirectory: string): Promise<string | undefined
 
 async function main(): Promise<number> {
   const command = process.argv[FirstArgument] ?? CliCommand.help;
+  if (command === CliCommand.catalog) {
+    const parsed = parseCatalogArguments(process.argv.slice(FirstArgument + 1));
+    if (parsed === undefined) {
+      process.stderr.write(`${Usage}
+`);
+      return 1;
+    }
+    return runCatalogCommand({
+      ...parsed,
+      now: new Date(),
+      write: (text) => process.stdout.write(text),
+    });
+  }
   if (command !== CliCommand.mcp) {
     process.stderr.write(`${Usage}\n`);
     return command === CliCommand.help ? 0 : 1;

@@ -19,6 +19,7 @@ const ErrorKeys: Readonly<Record<string, CommonKey>> = {
   'no-aircraft': CommonKey.errorNoAircraft,
   'no-start': CommonKey.errorNoStart,
   'no-such-airport': CommonKey.errorNoSuchAirport,
+  'not-found': CommonKey.errorNoSuchAirport,
   'no-such-tour': CommonKey.errorNoSuchTour,
   'no-fms-folder': CommonKey.errorNoFmsFolder,
   'too-large': CommonKey.errorTooLarge,
@@ -28,6 +29,8 @@ const ErrorKeys: Readonly<Record<string, CommonKey>> = {
   'missing-file': CommonKey.errorMissingFile,
   'bad-manifest': CommonKey.errorBadManifest,
   checksum: CommonKey.errorChecksum,
+  installed: CommonKey.catalogInstalledError,
+  'not-followed': CommonKey.catalogNotFollowedError,
   'bad-tour': CommonKey.errorBadTour,
 };
 

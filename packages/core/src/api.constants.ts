@@ -18,6 +18,9 @@ export const ApiPath = {
   settingsUiLanguage: '/api/settings/ui-language',
   /** Which outside sources are set up; never their keys. */
   settingsSources: '/api/settings/sources',
+  settingsCatalogs: '/api/settings/catalogs',
+  catalog: '/api/catalog',
+  catalogInstall: '/api/catalog/install',
   settingsOpenAipKey: '/api/settings/sources/openaip-key',
   i18nLocales: '/api/i18n/locales',
   i18nResources: '/api/i18n/resources/:locale/:namespace',
@@ -46,6 +49,7 @@ export const ApiPath = {
   tour: '/api/tours/:id',
   tourEdits: '/api/tours/:id/edits',
   tourCopy: '/api/tours/:id/copy',
+  tourReverse: '/api/tours/:id/reverse',
   tourPicture: '/api/tours/:id/picture',
   tourCover: '/api/tours/:id/cover',
   tourBooklet: '/api/tours/:id/booklet',

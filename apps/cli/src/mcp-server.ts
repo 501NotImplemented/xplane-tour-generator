@@ -15,6 +15,7 @@ import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js';
 import {
   ApiError,
   CopyTourInput,
+  ReverseTourInput,
   EditTourInput,
   GenerateCandidatesInput,
   GetAirportInput,
@@ -179,6 +180,19 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: writing,
     },
     (input) => answerLater(async () => brief((await api.copyTour(input)).tour)),
+  );
+
+  server.registerTool(
+    ToolName.reverseTour,
+    {
+      title: 'Reverse tour',
+      description:
+        'A new tour flying the same stops the other way round, recalculated, with its own ' +
+        'progress; leg rules that do not depend on the direction come along. The original stays.',
+      inputSchema: ReverseTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => brief((await api.reverseTour(input)).tour)),
   );
 
   server.registerTool(

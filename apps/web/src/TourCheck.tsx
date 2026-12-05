@@ -16,6 +16,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { legResultText } from './flight-view';
+import { catalogPackagePath, submissionText } from './publish-view';
 
 const CodeKeys: Readonly<Record<CheckCode, CommonKey>> = {
   [CheckCode.unknownAirport]: CommonKey.checkUnknownAirport,
@@ -151,5 +152,68 @@ export function TestFlightResults({
         {t(CommonKey.testFlyClear)}
       </button>
     </section>
+  );
+}
+
+/**
+ * Submitting the tour to a catalog (Phase 4): the package to save, where
+ * it goes in the catalog repository, and the pull request description,
+ * made from the tour and its check.
+ */
+export function PublishPanel({ tour }: { tour: Tour }) {
+  const { t } = useTranslation();
+  const [open, setOpen] = useState(false);
+  const [findings, setFindings] = useState<readonly CheckFinding[] | undefined>();
+  const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    if (!open) return undefined;
+    let live = true;
+    setCopied(false);
+    api.checkTour(tour.id).then(
+      (found) => live && setFindings(found),
+      () => live && setFindings([]),
+    );
+    return () => {
+      live = false;
+    };
+  }, [open, tour.id, tour.updatedAt]);
+
+  const text = findings === undefined ? '' : submissionText(tour, findings);
+  const problems = (findings ?? []).some((finding) => finding.severity === CheckSeverity.problem);
+  return (
+    <details
+      className="tour-check publish"
+      onToggle={(event) => setOpen((event.currentTarget as HTMLDetailsElement).open)}
+    >
+      <summary>{t(CommonKey.publishTitle)}</summary>
+      <p className="muted">{t(CommonKey.publishIntro)}</p>
+      {problems && <p className="error">{t(CommonKey.publishProblems)}</p>}
+      <p>
+        {t(CommonKey.publishPath, { path: catalogPackagePath(tour) })}{' '}
+        <a className="button" href={api.packageUrl(tour.id)} download>
+          {t(CommonKey.publishSave)}
+        </a>
+      </p>
+      {findings === undefined ? (
+        <p className="muted">{t(CommonKey.checkRunning)}</p>
+      ) : (
+        <>
+          <textarea
+            className="publish-description"
+            readOnly
+            value={text}
+            aria-label={t(CommonKey.publishTitle)}
+          />
+          <button
+            type="button"
+            onClick={() => void navigator.clipboard.writeText(text).then(() => setCopied(true))}
+          >
+            {t(CommonKey.publishCopy)}
+          </button>{' '}
+          {copied && <span className="success">{t(CommonKey.publishCopied)}</span>}
+        </>
+      )}
+    </details>
   );
 }

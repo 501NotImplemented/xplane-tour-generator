@@ -36,6 +36,8 @@ import {
   airportAboutLookup,
   folderReportingPointStore,
   folderAirspaceStore,
+  folderCatalogCache,
+  httpFetchBytes,
   airspacesLookup,
   folderSightStore,
   httpFetchWithKey,
@@ -357,6 +359,15 @@ async function main(): Promise<void> {
       store: folderAirspaceStore(path.join(directories.data, FileName.airspaces)),
       now: () => new Date(),
     }),
+    catalogs: {
+      settings: () => ({ urls: settings.catalogs.urls }),
+      setUrls: async (urls) => {
+        settings = { ...settings, catalogs: { urls: [...urls] } };
+        await settingsStore.save(settings);
+      },
+      fetchBytes: httpFetchBytes(WikimediaUserAgent),
+      cache: folderCatalogCache(path.join(directories.data, FileName.catalogs)),
+    },
     sources: {
       settings: () => ({ openAipKey: settings.sources.openAipApiKey !== null }),
       setOpenAipKey: async (key) => {

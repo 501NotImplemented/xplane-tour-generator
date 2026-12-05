@@ -38,6 +38,7 @@ export * from './sights/sights.constants';
 export * from './sights/leg-sights';
 export * from './sights/airspace.constants';
 export * from './sights/leg-airspaces';
+export * from './catalog/catalog-types';
 export * from './flight/flight.constants';
 export * from './flight/flight-types';
 export * from './flight/flight-recorder';

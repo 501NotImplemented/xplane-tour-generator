@@ -6,6 +6,7 @@
  * Every section stays mounted while hidden, so a half-filled form, an open
  * tour or a search survives a look at another section.
  */
+import { CatalogCard } from './CatalogCard';
 import { Suspense, lazy, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
@@ -176,6 +177,16 @@ export function App() {
               activeTestFly={recorder?.testFly ?? false}
               onRecorder={setRecorder}
               locales={locales?.locales.map((entry) => entry.locale) ?? []}
+            />,
+          )}
+          {panel(
+            Section.catalog,
+            <CatalogCard
+              onInstalled={(id) => {
+                setToursRevision((revision) => revision + 1);
+                setOpenTour(id);
+                setSection(Section.tours);
+              }}
             />,
           )}
           {panel(

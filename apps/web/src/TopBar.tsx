@@ -13,6 +13,7 @@ import {
   Settings,
   TowerControl,
   type LucideIcon,
+  Library,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import {
@@ -32,6 +33,7 @@ const PercentScale = 100;
 const SectionIcons: Readonly<Record<Section, LucideIcon>> = {
   [Section.plan]: Route,
   [Section.tours]: MapIcon,
+  [Section.catalog]: Library,
   [Section.fly]: Plane,
   [Section.flights]: BookOpen,
   [Section.airports]: TowerControl,
@@ -116,9 +118,11 @@ export function TopBar({
               aria-controls={`panel-${id}`}
               tabIndex={id === section ? 0 : -1}
               onClick={() => onSection(id)}
+              aria-label={t(SectionLabels[id])}
+              title={t(SectionLabels[id])}
             >
               <Icon size={IconSize} strokeWidth={1.75} aria-hidden="true" />
-              <span>{t(SectionLabels[id])}</span>
+              <span className="section-label">{t(SectionLabels[id])}</span>
             </button>
           );
         })}

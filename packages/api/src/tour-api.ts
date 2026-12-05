@@ -32,6 +32,11 @@ import {
   isLoopType,
   magneticVariation,
   rerouteTour,
+  keepProgress,
+  reversedLegExtras,
+  reversedRoute,
+  withoutTestFlight,
+  TourFormat,
   routeContext,
   tourFms,
   tourFromCandidate,
@@ -52,6 +57,7 @@ import type { AirportSource } from './airport-source';
 import {
   toGeneratorRequest,
   type CopyTourInput,
+  type ReverseTourInput,
   type EditTourInput,
   type FindTourPictureInput,
   type GenerateCandidatesInput,
@@ -343,6 +349,42 @@ export class TourApi {
     return { tour };
   }
 
+  /**
+   * The tour flown the other way round, as a new tour beside the original:
+   * stops in reverse order, every figure worked out again, its own
+   * progress. Leg rules come along where they do not depend on the
+   * direction (reversedLegExtras).
+   */
+  async reverseTour(input: ReverseTourInput): Promise<TourResult> {
+    const original = await this.tour(input.id);
+    const at = this.now().toISOString();
+    const rerouted = this.reroute(withoutTestFlight(original), reversedRoute(original), {});
+    const tour: Tour = {
+      ...rerouted,
+      id: this.newId(),
+      version: TourFormat.firstVersion,
+      name: cleanText(input.name ?? `${original.name} (reverse)`),
+      createdAt: at,
+      updatedAt: at,
+      favorite: false,
+      legs: reversedLegExtras(original.legs, rerouted.legs),
+      progress: {
+        status: 'planned',
+        completedLegs: [],
+        legs: [],
+        startedAt: null,
+        completedAt: null,
+      },
+    };
+    await this.library().create(tour);
+    if (original.cover) {
+      const bytes = await this.library().readCover(original.id, original.cover.mediaType);
+      if (bytes !== undefined)
+        await this.library().writeCover(tour.id, original.cover.mediaType, bytes);
+    }
+    return { tour };
+  }
+
   async updateTour(input: UpdateTourInput): Promise<TourResult> {
     const original = await this.tour(input.id);
     const legChanges = new Map((input.legs ?? []).map((change) => [change.index, change]));
@@ -613,7 +655,12 @@ export class TourApi {
       return { tour, action: ImportAction.created, warnings };
     }
     if (compareVersions(tour.version, existing.version) > 0) {
-      const replacement = { ...tour, progress: existing.progress, favorite: existing.favorite };
+      // The legs that did not change keep what was flown on them.
+      const replacement = {
+        ...tour,
+        progress: keepProgress(existing.progress, tour.legs, this.now()),
+        favorite: existing.favorite,
+      };
       await library.update(replacement);
       await keepCover(replacement.id);
       return { tour: replacement, action: ImportAction.replaced, warnings };

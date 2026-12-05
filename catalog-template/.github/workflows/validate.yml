@@ -1,0 +1,34 @@
+# Checks every pull request to the catalog: each package under tours/ must
+# be a valid .xtour with an author and the CC BY 4.0 licence, no two may
+# share a tour id, and index.json must be the one the packages give
+# (build it with the same command, without --check, and commit it).
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: catalog
+      - uses: actions/checkout@v4
+        with:
+          repository: 501NotImplemented/xplane-tour-generator
+          path: app
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        working-directory: app
+      - run: npx tsx apps/cli/src/main.ts catalog ../catalog --check
+        working-directory: app

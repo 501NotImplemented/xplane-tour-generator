@@ -23,6 +23,8 @@ import {
   type MetarReports,
   type LegReportingPoints,
   type LegAirspaces,
+  type CatalogSettings,
+  type CatalogView,
   type Sight,
   type SourceSettings,
   airportAboutPath,
@@ -335,6 +337,19 @@ export const api = {
 
   copyTour: async (id: string): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourCopy), {})).tour,
+  reverseTour: async (id: string, name: string): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourReverse), { name })).tour,
+
+  /** The catalogs the user follows. */
+  catalogSettings: async (): Promise<CatalogSettings> => send('GET', ApiPath.settingsCatalogs),
+  setCatalogUrls: async (urls: readonly string[]): Promise<CatalogSettings> =>
+    send('PUT', ApiPath.settingsCatalogs, { urls }),
+  /** Their tours; `refresh` reads every index again. */
+  catalog: async (refresh = false): Promise<CatalogView[]> =>
+    send('GET', `${ApiPath.catalog}?${new URLSearchParams({ refresh: String(refresh) })}`),
+  /** Downloads a tour (or its newer version) into the library. */
+  installFromCatalog: async (url: string, id: string): Promise<{ id: string; version: string }> =>
+    send('POST', ApiPath.catalogInstall, { url, id }),
 
   deleteTour: async (id: string): Promise<void> => {
     await send('DELETE', tourPath(id));

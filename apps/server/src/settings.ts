@@ -59,6 +59,12 @@ export const SettingsSchema = z.object({
       openAipApiKey: z.string().nullable().default(null),
     })
     .prefault({}),
+  /** Community catalogs (Phase 4): addresses of their `index.json`. */
+  catalogs: z
+    .object({
+      urls: z.array(z.string()).default([]),
+    })
+    .prefault({}),
 });
 export type Settings = z.infer<typeof SettingsSchema>;
 

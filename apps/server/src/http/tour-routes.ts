@@ -9,6 +9,7 @@ import {
   ApiError,
   ApiErrorCode,
   CopyTourInput,
+  ReverseTourInput,
   FindTourPictureInput,
   EditTourInput,
   ListToursInput,
@@ -151,6 +152,10 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   app.post(
     ApiPath.tourCopy,
     handle(CopyTourInput, withId, (input) => api.copyTour(input)),
+  );
+  app.post(
+    ApiPath.tourReverse,
+    handle(ReverseTourInput, withId, (input) => api.reverseTour(input)),
   );
   app.post(
     ApiPath.tourFms,

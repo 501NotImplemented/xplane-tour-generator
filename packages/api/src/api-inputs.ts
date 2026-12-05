@@ -255,6 +255,14 @@ export const CopyTourInput = z.object({
 });
 export type CopyTourInput = z.output<typeof CopyTourInput>;
 
+export const ReverseTourInput = z.object({
+  id: TourId,
+  name: TourName.optional().describe(
+    'Name of the reversed tour; default: the name with " (reverse)"',
+  ),
+});
+export type ReverseTourInput = z.output<typeof ReverseTourInput>;
+
 export const UpdateTourInput = z.object({
   id: TourId,
   name: TourName.optional(),

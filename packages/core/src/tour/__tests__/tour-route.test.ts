@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { applyEdits, nextVersion, TourEditKind, TourEditProblem, tourMatches } from '../tour-route';
+import {
+  applyEdits,
+  nextVersion,
+  reversedLegExtras,
+  reversedRoute,
+  TourEditKind,
+  TourEditProblem,
+  tourMatches,
+} from '../tour-route';
+import type { TourLeg } from '../tour-types';
 import { fileSlug } from '../file-slug';
 import type { Tour } from '../tour-types';
 
@@ -75,5 +84,31 @@ describe('tour helpers', () => {
     expect(fileSlug('Alaska in January')).toBe('alaska-in-january');
     expect(fileSlug('Коло від Києва!')).toBe('коло-від-києва');
     expect(fileSlug('***')).toBe('tour');
+  });
+});
+
+describe('a tour flown the other way round', () => {
+  it('reverses the stops; a loop keeps its base at both ends', () => {
+    const stops = ['A', 'B', 'C', 'A'].map((ident) => ({ ident }));
+    expect(reversedRoute({ stops } as unknown as Tour)).toEqual(['A', 'C', 'B', 'A']);
+  });
+
+  it('carries leg rules and waypoints to the mirrored leg, not the time or briefing', () => {
+    const leg = (from: string, to: string, extra: Partial<TourLeg> = {}) =>
+      ({ from, to, waypoints: [], rules: null, booklet: null, ...extra }) as unknown as TourLeg;
+    const wp = (ident: string) => ({ ident, name: null, latitude: 0, longitude: 0, radiusNm: 1 });
+    const original = [
+      leg('A', 'B', {
+        rules: { maxTouchdownFpm: 300, departureWindow: { from: '06:00', to: '08:00' } },
+        waypoints: [wp('ONE'), wp('TWO')],
+        booklet: { en: 'Follow the river.' },
+      }),
+      leg('B', 'C', { rules: { routeString: 'DCT' } }),
+    ];
+    const [cb, ba] = reversedLegExtras(original, [leg('C', 'B'), leg('B', 'A')]);
+    expect(cb?.rules).toBeNull();
+    expect(ba?.rules).toEqual({ maxTouchdownFpm: 300 });
+    expect(ba?.waypoints.map((point) => point.ident)).toEqual(['TWO', 'ONE']);
+    expect(ba?.booklet).toBeNull();
   });
 });

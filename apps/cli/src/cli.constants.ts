@@ -2,6 +2,7 @@
 
 export const CliCommand = {
   mcp: 'mcp',
+  catalog: 'catalog',
   help: 'help',
 } as const;
 
@@ -20,6 +21,7 @@ export const ToolName = {
   editTour: 'edit_tour',
   updateTour: 'update_tour',
   copyTour: 'copy_tour',
+  reverseTour: 'reverse_tour',
   exportTour: 'export_tour',
   checkTour: 'check_tour',
 } as const;
@@ -35,6 +37,11 @@ Commands:
   mcp    Run the MCP server on standard input and output, for Claude Code
          and other MCP clients. It reads the airport database the
          application keeps; start the application once to build it.
+  catalog <folder> [--name <name>] [--check]
+         Build <folder>/index.json from the .xtour packages under
+         <folder>/tours, for a tour catalog repository. Fails when a
+         package has a problem; with --check, also when the committed
+         index is not the one the packages give (for the catalog's CI).
   help   Show this text.`;
 
 export const Instructions =

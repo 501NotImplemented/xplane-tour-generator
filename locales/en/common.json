@@ -277,7 +277,10 @@
     "bookletPdf": "Save booklet as PDF",
     "bookletPrinting": "Printing the booklet… (up to half a minute)",
     "bookletSaved": "Booklet saved as {{file}} in your downloads.",
-    "author": "Author"
+    "author": "Author",
+    "reverse": "Fly it in reverse",
+    "reverseHint": "A new tour through the same airports the other way round: recalculated, with its own progress. Leg rules come along except the departure window and route; leg briefings do not.",
+    "reverseName": "{{name}} (reverse)"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",
@@ -349,7 +352,8 @@
     "themeDay": "Day",
     "themeNight": "Night",
     "about": "Application",
-    "translations": "Translations"
+    "translations": "Translations",
+    "catalog": "Catalog"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -686,5 +690,44 @@
       "military-training": "military training area",
       "other": "other airspace"
     }
+  },
+  "catalog": {
+    "title": "Tour catalog",
+    "intro": "Tours other pilots share. A catalog is the address of its index.json file; you can follow several. A downloaded tour works offline.",
+    "sources": "Catalogs ({{count}})",
+    "url": "Catalog address",
+    "urlHint": "An https://… address of the catalog’s index.json. Add only catalogs you trust: their tours go into your library.",
+    "addSource": "Add",
+    "removeSource": "remove",
+    "search": "Search the catalogs",
+    "refresh": "Refresh the lists",
+    "filterLanguage": "Briefing language",
+    "filterLength": "Length",
+    "upTo": "up to {{distance}} NM",
+    "loading": "Reading the catalogs…",
+    "tourCount": "tours: {{count}}",
+    "failed": "could not be read ({{error}})",
+    "offline": "showing the list of {{date}}: the catalog cannot be reached now ({{error}})",
+    "noMatch": "No tour fits the filter.",
+    "facts": "{{legs}} legs, {{distance}} NM",
+    "authors": "by {{authors}}",
+    "languages": "briefing: {{languages}}",
+    "download": "Download to the library",
+    "update": "Update {{from}} → {{version}}",
+    "inLibrary": "In the library (v{{version}})",
+    "open": "Open",
+    "downloaded": "“{{name}}” is in the library.",
+    "updated": "“{{name}}” is updated to {{version}}; progress on unchanged legs is kept.",
+    "installedError": "This version is already in the library.",
+    "notFollowedError": "This catalog is not in the list."
+  },
+  "publish": {
+    "title": "Submit to a catalog",
+    "intro": "A tour enters a catalog through a pull request on GitHub: save the package, add it to the catalog repository’s tours/ folder and paste the description below.",
+    "path": "Path in the repository: {{path}}",
+    "save": "Save the .xtour package",
+    "copy": "Copy the description",
+    "copied": "Description copied.",
+    "problems": "The check found problems: fix them before submitting."
   }
 }

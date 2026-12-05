@@ -18,3 +18,5 @@ export * from './metar';
 export * from './wikidata-sights';
 export * from './openaip-reporting-points';
 export * from './openaip-airspaces';
+export * from './catalog';
+export * from './catalog-client';

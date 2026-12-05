@@ -287,6 +287,17 @@ body {
   }
 }
 
+/*
+ * Seven sections do not fit beside the status in a narrower window: the
+ * sections other than the open one show their icon only (the name is in
+ * the tooltip and to screen readers).
+ */
+@media (860px <= width < 1250px) {
+  .sections button:not([aria-selected='true']) .section-label {
+    display: none;
+  }
+}
+
 @media (width < 860px) {
   .app {
     height: auto;
@@ -1483,4 +1494,64 @@ dialog.fly-leg label:not(.choice) {
 .leg-table tfoot td {
   border-bottom: none;
   font-size: 0.9em;
+}
+
+/* The community catalog (Phase 4). */
+.catalog-urls {
+  margin: 0.4rem 0;
+  padding-left: 1.2rem;
+}
+
+.catalog-urls code {
+  word-break: break-all;
+}
+
+.catalog-add {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.catalog-add label {
+  display: flex;
+  flex: 1 1 16rem;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.catalog-toolbar {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.6rem 0;
+}
+
+.catalog-toolbar input {
+  flex: 1;
+}
+
+.catalog-tours {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.catalog-tour {
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.catalog-description {
+  margin: 0.35rem 0;
+}
+
+.catalog-actions {
+  margin-top: 0.35rem;
+}
+
+.publish-description {
+  width: 100%;
+  min-height: 10rem;
+  font-family: ui-monospace, monospace;
+  font-size: 0.85em;
 }

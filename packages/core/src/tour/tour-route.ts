@@ -29,6 +29,7 @@ import {
   TourType,
 } from './tour.constants';
 import type {
+  LegRules,
   Tour,
   TourLeg,
   TourProvenance,
@@ -388,4 +389,35 @@ export function tourMatches(tour: Tour, query: string): boolean {
     .join(' ')
     .toLocaleLowerCase();
   return words.every((word) => text.includes(word));
+}
+
+/** The stops of a tour flown the other way round: a loop keeps its base at both ends. */
+export function reversedRoute(tour: Pick<Tour, 'stops'>): string[] {
+  return tour.stops.map((stop) => stop.ident).reverse();
+}
+
+/**
+ * What the author attached to each leg, carried to the same leg flown the
+ * other way: its rules, except those tied to the direction or the time of
+ * day (departure window, route string), and its waypoints in reverse
+ * order. Leg briefings are left behind: they were written for the other
+ * direction.
+ */
+export function reversedLegExtras(
+  original: readonly TourLeg[],
+  legs: readonly TourLeg[],
+): TourLeg[] {
+  return legs.map((leg) => {
+    const mirror = original.find((old) => old.from === leg.to && old.to === leg.from);
+    if (mirror === undefined) return leg;
+    const kept: { -readonly [Key in keyof LegRules]: LegRules[Key] } = { ...mirror.rules };
+    delete kept.departureWindow;
+    delete kept.routeString;
+    return {
+      ...leg,
+      waypoints: [...mirror.waypoints].reverse(),
+      rules: Object.keys(kept).length === 0 ? null : kept,
+      booklet: null,
+    };
+  });
 }

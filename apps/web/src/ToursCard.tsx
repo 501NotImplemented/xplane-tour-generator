@@ -44,7 +44,7 @@ import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
-import { TestFlightResults, TourCheck } from './TourCheck';
+import { PublishPanel, TestFlightResults, TourCheck } from './TourCheck';
 import { Markdown } from './MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from './briefing-view';
 import { LegRulesEditor, TourRulesEditor } from './RulesEditor';
@@ -741,6 +741,23 @@ function TourEditor({
         <button
           type="button"
           disabled={busy}
+          title={t(CommonKey.toursReverseHint)}
+          onClick={() =>
+            void run(async () => {
+              const reversed = await api.reverseTour(
+                tour.id,
+                t(CommonKey.toursReverseName, { name: tour.name }),
+              );
+              onChanged(reversed);
+              onOpen(reversed.id);
+            })
+          }
+        >
+          {t(CommonKey.toursReverse)}
+        </button>{' '}
+        <button
+          type="button"
+          disabled={busy}
           className="danger-quiet"
           onClick={async () => {
             const confirmed = await confirm({
@@ -762,6 +779,7 @@ function TourEditor({
         </button>
       </div>
       <TourCheck tourId={tour.id} updatedAt={tour.updatedAt} />
+      <PublishPanel tour={tour} />
       <TestFlightResults
         tour={tour}
         busy={busy}

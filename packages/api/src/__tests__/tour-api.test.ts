@@ -223,6 +223,43 @@ describe('tour API', () => {
     });
   });
 
+  it('reverses a tour into a new one, carrying the leg rules that fit', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Loop', request: generated.request, rank: 1 }),
+    );
+    const first = tour.legs[0];
+    if (first === undefined) throw new Error('no legs');
+    await api.updateTour(
+      UpdateTourInput.parse({
+        id: tour.id,
+        legs: [
+          {
+            index: 0,
+            rules: { maxTouchdownFpm: 300, departureWindow: { from: '06:00', to: '08:00' } },
+            booklet: { en: 'Follow the river.' },
+          },
+        ],
+      }),
+    );
+    const { tour: reversed } = await api.reverseTour({ id: tour.id });
+    const route = tour.stops.map((stop) => stop.ident);
+    expect(reversed.id).not.toBe(tour.id);
+    expect(reversed.name).toBe('Loop (reverse)');
+    expect(reversed.version).toBe('1.0.0');
+    expect(reversed.stops.map((stop) => stop.ident)).toEqual([...route].reverse());
+    expect(reversed.progress.legs).toEqual([]);
+    // The first leg, flown back, is now the last.
+    const back = reversed.legs.at(-1);
+    expect([back?.from, back?.to]).toEqual([first.to, first.from]);
+    expect(back?.rules).toEqual({ maxTouchdownFpm: 300 });
+    expect(back?.booklet).toBeNull();
+    expect((await api.getTour({ id: tour.id })).tour.stops.map((stop) => stop.ident)).toEqual(
+      route,
+    );
+  });
+
   it('sets the tour rules and a leg rules, which a route edit keeps', async () => {
     const { api } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);

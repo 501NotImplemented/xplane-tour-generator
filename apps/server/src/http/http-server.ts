@@ -24,6 +24,7 @@ import {
   type MetarReports,
   type Sight,
   type SourceSettings,
+  type CatalogSettings,
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import {
@@ -35,6 +36,9 @@ import {
   type SightsLeg,
   type TourApiOptions,
   type TourLibrary,
+  CatalogService,
+  type CatalogCache,
+  type FetchBytes,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
 import type { Logger } from '../logging';
@@ -44,6 +48,7 @@ import type { EventHub } from './event-hub';
 import { AirportSearchQuery, searchFilters } from './airport-search-query';
 import type { RequestGuard } from './request-guard';
 import { registerTourRoutes } from './tour-routes';
+import { registerCatalogRoutes } from './catalog-routes';
 import { registerXPlaneRoutes } from './xplane-routes';
 import { registerFlightRoutes } from './flight-routes';
 import type { FlightService } from '../flight/flight-service';
@@ -106,6 +111,13 @@ export interface HttpServerServices {
     to: ReportingLegEnd,
   ) => Promise<LegReportingPoints>;
   readonly legAirspaces?: (from: ReportingLegEnd, to: ReportingLegEnd) => Promise<LegAirspaces>;
+  /** The community catalogs the user follows; absent: not offered. */
+  readonly catalogs?: {
+    readonly settings: () => CatalogSettings;
+    readonly setUrls: (urls: readonly string[]) => Promise<void>;
+    readonly fetchBytes: FetchBytes;
+    readonly cache: CatalogCache;
+  };
   /** The user's keys of outside sources; absent: not offered. */
   readonly sources?: {
     readonly settings: () => SourceSettings;
@@ -405,6 +417,22 @@ export async function createHttpServer(services: HttpServerServices) {
   registerTourRoutes(app, api);
   if (services.xplane !== undefined) registerXPlaneRoutes(app, services.xplane);
   if (services.flights !== undefined) registerFlightRoutes(app, services.flights);
+  const catalogs = services.catalogs;
+  const library = services.tours;
+  if (catalogs !== undefined && library !== undefined) {
+    registerCatalogRoutes(app, {
+      settings: catalogs.settings,
+      setUrls: catalogs.setUrls,
+      service: new CatalogService({
+        urls: () => catalogs.settings().urls,
+        fetchBytes: catalogs.fetchBytes,
+        cache: catalogs.cache,
+        installedVersion: async (id) => (await library.get(id))?.version,
+        importPackage: (bytes) => api.importPackage(bytes),
+        now: () => new Date(),
+      }),
+    });
+  }
 
   // Downloads a new OurAirports snapshot and refreshes; progress arrives as events.
   app.post(ApiPath.ourAirportsUpdate, async (_request, reply) => {
