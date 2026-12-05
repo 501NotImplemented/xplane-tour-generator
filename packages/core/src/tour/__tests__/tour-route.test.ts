@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  legSpokes,
   applyEdits,
   nextVersion,
   reversedLegExtras,
@@ -110,5 +111,12 @@ describe('a tour flown the other way round', () => {
     expect(ba?.rules).toEqual({ maxTouchdownFpm: 300 });
     expect(ba?.waypoints.map((point) => point.ident)).toEqual(['TWO', 'ONE']);
     expect(ba?.booklet).toBeNull();
+  });
+});
+
+describe('hub and spoke tours', () => {
+  it('numbers the spokes by each leg that leaves the base', () => {
+    expect(legSpokes(['B', 'X', 'B', 'Y', 'Z', 'B', 'W', 'B'])).toEqual([1, 1, 2, 2, 2, 3, 3]);
+    expect(legSpokes(['B'])).toEqual([]);
   });
 });

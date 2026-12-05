@@ -74,7 +74,30 @@ export class TourEditError extends Error {
   }
 }
 
-export const isLoopType = (type: Tour['type']): boolean => type === TourType.radialLoop;
+/** Tours that end where they began: the return is kept when the route is edited. */
+export const isLoopType = (type: Tour['type']): boolean =>
+  type === TourType.radialLoop || type === TourType.hubAndSpoke;
+
+/**
+ * Hub and Spoke: the spoke (1-based) each leg belongs to. A new spoke
+ * starts with every leg that leaves the base.
+ */
+export function legSpokes(route: readonly string[]): number[] {
+  const base = route[0];
+  const spokes: number[] = [];
+  let spoke = 0;
+  for (let leg = 0; leg < route.length - 1; leg += 1) {
+    if (route[leg] === base) spoke += 1;
+    spokes.push(spoke);
+  }
+  return spokes;
+}
+
+const TourTypeOfTopology: Readonly<Record<RouteTopology, TourType>> = {
+  [RouteTopology.pointToPoint]: TourType.pointToPoint,
+  [RouteTopology.radialLoop]: TourType.radialLoop,
+  [RouteTopology.hubAndSpoke]: TourType.hubAndSpoke,
+};
 
 /** The idents the user can change: a loop without its return. */
 export function editableIdents(tour: Pick<Tour, 'type' | 'stops'>): string[] {
@@ -233,7 +256,8 @@ export function tourFromCandidate(
   options: NewTourOptions,
 ): Tour {
   const aircraft = AircraftClasses[request.aircraftClass];
-  const loop = request.topology === RouteTopology.radialLoop;
+  const loop = request.topology !== RouteTopology.pointToPoint;
+  const hub = request.topology === RouteTopology.hubAndSpoke;
   const last = candidate.airports.length - 1;
   const chosen = (index: number): boolean => index === 0 || (!loop && index === last);
   const at = options.now.toISOString();
@@ -243,7 +267,7 @@ export function tourFromCandidate(
     version: TourFormat.firstVersion,
     name: options.name,
     description: options.description ?? '',
-    type: loop ? TourType.radialLoop : TourType.pointToPoint,
+    type: TourTypeOfTopology[request.topology],
     tags: options.tags ?? [],
     favorite: false,
     author: { name: null, source: TourSource.generator },
@@ -253,11 +277,16 @@ export function tourFromCandidate(
     plannedAt: request.plannedAt,
     settings: settingsFromRequest(request),
     generation: { request, rank, edited: false },
-    stops: toStops(candidate.airports, loop, (_ident, index) =>
-      chosen(index) || (loop && index === last) ? StopOrigin.user : StopOrigin.generator,
+    // The base is the user's at every return to it.
+    stops: toStops(candidate.airports, loop, (ident, index) =>
+      chosen(index) || (loop && index === last) || ident === candidate.airports[0]?.ident
+        ? StopOrigin.user
+        : StopOrigin.generator,
     ),
     legs: toLegs(candidate),
-    rules: defaultRules(aircraft.visualRules),
+    rules: hub
+      ? { ...defaultRules(aircraft.visualRules), legOrder: LegOrder.anyOrder }
+      : defaultRules(aircraft.visualRules),
     sideLoops: [],
     event: null,
     ...routeFigures(candidate),

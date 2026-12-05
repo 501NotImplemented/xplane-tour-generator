@@ -4,7 +4,13 @@
  * UTC, courses magnetic with the true course alongside.
  */
 import type { TFunction } from 'i18next';
-import { CommonKey, RouteTopology, type RouteCandidate, type RouteLeg } from '@xtour/core';
+import {
+  CommonKey,
+  RouteTopology,
+  type RouteCandidate,
+  type RouteLeg,
+  legSpokes,
+} from '@xtour/core';
 
 const MinutesPerHour = 60;
 const CourseDigits = 3;
@@ -54,13 +60,19 @@ export function tourDescription(
   const route =
     topology === RouteTopology.radialLoop
       ? t(CommonKey.generatorTourLoop, { ident: first.ident, name: first.name, count: stops })
-      : t(CommonKey.generatorTourPointToPoint, {
-          from: first.ident,
-          fromName: first.name,
-          to: last.ident,
-          toName: last.name,
-          count: stops,
-        });
+      : topology === RouteTopology.hubAndSpoke
+        ? t(CommonKey.generatorTourHub, {
+            ident: first.ident,
+            name: first.name,
+            count: legSpokes(candidate.airports.map((airport) => airport.ident)).at(-1) ?? 0,
+          })
+        : t(CommonKey.generatorTourPointToPoint, {
+            from: first.ident,
+            fromName: first.name,
+            to: last.ident,
+            toName: last.name,
+            count: stops,
+          });
   const totals = t(CommonKey.generatorTourTotals, {
     count: candidate.legs.length,
     distance: Math.round(candidate.totalNm),

@@ -24,6 +24,8 @@ export const TourFormat = {
 export const TourType = {
   pointToPoint: 'point-to-point',
   radialLoop: 'radial-loop',
+  /** Separate routes from one base, each back to it; flown in any order. */
+  hubAndSpoke: 'hub-and-spoke',
   /** One-way delivery flight; its stops carry a classification. */
   ferry: 'ferry',
   eventDestination: 'event-destination',

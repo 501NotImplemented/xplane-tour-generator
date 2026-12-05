@@ -15,6 +15,7 @@ import {
   TourLimit,
   editableIdents,
   isLoopType,
+  legSpokes,
   legResults,
   type LegProgress,
   type RecorderStatus,
@@ -407,6 +408,7 @@ export function ToursCard({
 const TourTypeKeys: Readonly<Record<TourType, CommonKey>> = {
   [TourType.pointToPoint]: CommonKey.generatorTopologyPointToPoint,
   [TourType.radialLoop]: CommonKey.generatorTopologyRadialLoop,
+  [TourType.hubAndSpoke]: CommonKey.generatorTopologyHub,
   [TourType.ferry]: CommonKey.toursTypeFerry,
   [TourType.eventDestination]: CommonKey.toursTypeEvent,
   [TourType.free]: CommonKey.toursTypeFree,
@@ -928,6 +930,9 @@ function TourEditor({
         legs={tour.legs}
         airports={tour.stops}
         visualRules={tour.aircraft.profile.visualRules}
+        {...(tour.type === TourType.hubAndSpoke
+          ? { spokes: legSpokes(tour.stops.map((stop) => stop.ident)) }
+          : {})}
         rowClass={(index) => {
           const outcome = results.get(index)?.outcome;
           return outcome === undefined ? undefined : `leg-${outcome}`;

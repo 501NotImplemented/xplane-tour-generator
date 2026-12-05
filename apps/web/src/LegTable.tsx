@@ -21,6 +21,7 @@ export function LegTable<Leg extends RouteLeg>({
   visualRules,
   rowClass,
   details,
+  spokes,
 }: {
   legs: readonly Leg[];
   airports: readonly LegAirport[];
@@ -30,6 +31,8 @@ export function LegTable<Leg extends RouteLeg>({
   rowClass?: (index: number) => string | undefined;
   /** What the opened row shows after the times and alternates. */
   details?: (leg: Leg, index: number) => ReactNode;
+  /** Hub and spoke: the spoke of each leg; a heading row starts each spoke. */
+  spokes?: readonly number[];
 }) {
   const { t, i18n } = useTranslation();
   const [open, setOpen] = useState<ReadonlySet<number>>(new Set());
@@ -75,6 +78,13 @@ export function LegTable<Leg extends RouteLeg>({
           const extra = rowClass?.(index);
           return (
             <Fragment key={index}>
+              {spokes !== undefined && spokes[index] !== spokes[index - 1] && (
+                <tr className="spoke-row">
+                  <th scope="rowgroup" colSpan={Columns}>
+                    {t(CommonKey.legsSpoke, { number: spokes[index] })}
+                  </th>
+                </tr>
+              )}
               <tr className={[extra, opened ? 'opened' : undefined].filter(Boolean).join(' ')}>
                 <td>{index + 1}</td>
                 <td>

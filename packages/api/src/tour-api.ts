@@ -42,6 +42,9 @@ import {
   tourFromCandidate,
   tourLnmpln,
   parseLnmpln,
+  seedFromText,
+  surpriseRoutes,
+  type SurpriseRequest,
   planWaypoints,
   defaultRules,
   FlightRules,
@@ -73,6 +76,7 @@ import {
   type GenerateCandidatesInput,
   type GetAirportInput,
   type GetAlternatesInput,
+  type SurpriseInput,
   type ImportLnmplnInput,
   type LegInput,
   type ListToursInput,
@@ -267,6 +271,29 @@ export class TourApi {
       throw new ApiError(ApiErrorCode.notFound, `No airport ${input.ident} in the database.`);
     }
     return { airport, provenance: this.sourced() };
+  }
+
+  /**
+   * Surprise Me: the shape, the base (when not given), the stops and the
+   * destination are drawn from the seed; the result carries the complete
+   * request it ran, to save a candidate or make the same routes again.
+   */
+  surprise(input: SurpriseInput): GenerateCandidatesResult {
+    const { seed, plannedAt, ...rest } = input;
+    const given = Object.fromEntries(
+      Object.entries(rest).filter(([, value]) => value !== undefined),
+    ) as unknown as Omit<SurpriseRequest, 'seed' | 'plannedAt'>;
+    const drawn =
+      seed === undefined
+        ? (this.options.drawSeed ?? (() => Math.floor(Math.random() * ApiLimit.seedRange)))()
+        : typeof seed === 'string'
+          ? seedFromText(seed)
+          : seed;
+    const result = surpriseRoutes(
+      { ...given, seed: drawn, plannedAt: new Date(plannedAt ?? this.now()).toISOString() },
+      this.options.airports.generatorPool(),
+    );
+    return { ...result, provenance: this.calculated() };
   }
 
   generateCandidates(input: GenerateCandidatesInput): GenerateCandidatesResult {

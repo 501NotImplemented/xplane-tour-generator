@@ -44,6 +44,8 @@ export const ApiPath = {
   airportMap: '/api/airport-map',
   ourAirportsUpdate: '/api/airport-database/ourairports-update',
   generatorCandidates: '/api/generator/candidates',
+  /** POST: Surprise Me, route candidates of a drawn request. */
+  generatorSurprise: '/api/generator/surprise',
   tours: '/api/tours',
   tourImport: '/api/tours/import',
   tour: '/api/tours/:id',

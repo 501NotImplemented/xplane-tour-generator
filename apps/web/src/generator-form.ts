@@ -27,7 +27,10 @@ export interface GeneratorForm {
   readonly topology: RouteTopology;
   readonly departure: string;
   readonly destination: string;
+  /** Stops, or the number of spokes of a hub and spoke tour. */
   readonly stops: number;
+  /** Hub and spoke: stops on each spoke. */
+  readonly spokeStops: number;
   readonly aircraftClass: AircraftClassId;
   /** Empty: the server draws a new seed. Digits: that seed. Text: a seed made from it. */
   readonly seed: string;
@@ -52,6 +55,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   departure: '',
   destination: '',
   stops: GeneratorLimit.defaultStops,
+  spokeStops: GeneratorLimit.defaultSpokeStops,
   aircraftClass: AircraftClassId.lightPiston,
   seed: '',
   plannedAt: '',
@@ -114,14 +118,16 @@ export function toRequestBody(
 ): GeneratorRequestInput {
   const seed = form.seed.trim();
   const destination = form.destination.trim().toUpperCase();
-  const loop = form.topology === RouteTopology.radialLoop;
+  const pointToPoint = form.topology === RouteTopology.pointToPoint;
+  const hub = form.topology === RouteTopology.hubAndSpoke;
   const maxTotalNm = positive(form.maxTotalNm);
-  const maxRadiusNm = loop ? positive(form.maxRadiusNm) : undefined;
+  const maxRadiusNm = pointToPoint ? undefined : positive(form.maxRadiusNm);
   return {
     topology: form.topology,
     departure: form.departure.trim().toUpperCase(),
-    ...(!loop && destination !== '' ? { destination } : {}),
+    ...(pointToPoint && destination !== '' ? { destination } : {}),
     stops: form.stops,
+    ...(hub ? { spokeStops: form.spokeStops } : {}),
     aircraftClass: form.aircraftClass,
     avoidHubs: form.avoidHubs,
     allowClosed: form.allowClosed,
@@ -133,6 +139,55 @@ export function toRequestBody(
     ...(form.preferPersonal && preferred.length > 0 ? { preferred: [...new Set(preferred)] } : {}),
     ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
     ...(seed === '' ? {} : { seed: /^\d+$/.test(seed) ? Number(seed) : seed }),
+  };
+}
+
+/**
+ * Surprise Me's request: the aircraft class and the limits of the form; the
+ * base only when one is typed. The seed is always new: each press is a new
+ * surprise, and the form then holds what was drawn.
+ */
+export function toSurpriseBody(
+  form: GeneratorForm,
+  departureCountry: string | null | undefined,
+  visited: readonly string[] = [],
+  preferred: readonly string[] = [],
+): {
+  aircraftClass: AircraftClassId;
+  departure?: string;
+  countries?: string[];
+  avoidHubs: boolean;
+  allowClosed: boolean;
+  allowMilitary: boolean;
+  avoided?: string[];
+  preferred?: string[];
+  plannedAt?: string;
+} {
+  const departure = form.departure.trim().toUpperCase();
+  return {
+    aircraftClass: form.aircraftClass,
+    ...(departure === '' ? {} : { departure }),
+    ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
+    avoidHubs: form.avoidHubs,
+    allowClosed: form.allowClosed,
+    allowMilitary: form.allowMilitary,
+    ...(form.avoidVisited && visited.length > 0 ? { avoided: [...visited] } : {}),
+    ...(form.preferPersonal && preferred.length > 0 ? { preferred: [...new Set(preferred)] } : {}),
+    ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
+  };
+}
+
+/** The form holding what a request (a surprise) chose, to make it again or change it. */
+export function withRequest(form: GeneratorForm, request: GeneratorRequest): GeneratorForm {
+  return {
+    ...form,
+    topology: request.topology,
+    departure: request.departure,
+    destination: request.destination ?? '',
+    stops: request.stops,
+    spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
+    seed: String(request.seed),
+    plannedAt: request.plannedAt.slice(0, MinutePrecision),
   };
 }
 
@@ -270,7 +325,9 @@ export function defaultTourName(
   const route =
     topology === RouteTopology.radialLoop
       ? t(CommonKey.generatorNameLoop, { name: first.name })
-      : t(CommonKey.generatorNamePointToPoint, { from: first.name, to: last.name });
+      : topology === RouteTopology.hubAndSpoke
+        ? t(CommonKey.generatorNameHub, { name: first.name })
+        : t(CommonKey.generatorNamePointToPoint, { from: first.name, to: last.name });
   const countries = routeCountries(candidate, language);
   const name =
     countries === undefined ? route : t(CommonKey.generatorNameInCountry, { countries, route });

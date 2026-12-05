@@ -182,7 +182,16 @@
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "loop from {{name}}",
     "namePointToPoint": "{{from}} to {{to}}",
-    "nameInCountry": "{{countries}}: {{route}}"
+    "nameInCountry": "{{countries}}: {{route}}",
+    "topologyHub": "Hub and spoke",
+    "spokes": "Spokes",
+    "spokeStops": "Stops per spoke",
+    "spokeStopsHint": "How many airfields each spoke visits before it returns to the base",
+    "surprise": "Surprise me",
+    "surpriseHint": "A random tour: shape, base (unless given), stops and destination. Aircraft, date and limits come from the form.",
+    "nameHub": "spokes from {{name}}",
+    "tourHub_one": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spoke, back to the base; fly it in any order.",
+    "tourHub_other": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spokes, each back to the base; fly them in any order."
   },
   "tours": {
     "title": "Tours",
@@ -470,7 +479,8 @@
       "snow": "snow",
       "transparent": "unmarked",
       "unknown": "unknown surface"
-    }
+    },
+    "spoke": "Spoke {{number}}"
   },
   "rules": {
     "title": "Tour rules",

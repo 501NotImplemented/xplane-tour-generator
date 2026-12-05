@@ -357,6 +357,62 @@ describe('tour API', () => {
     });
   });
 
+  it('saves a hub and spoke tour, flown in any order', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates({
+      ...loopRequest,
+      topology: RouteTopology.hubAndSpoke,
+      stops: 3,
+      spokeStops: 1,
+    });
+    expect(generated.candidates.length).toBeGreaterThan(0);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Spokes', request: generated.request, rank: 1 }),
+    );
+    expect(tour.type).toBe(TourType.hubAndSpoke);
+    expect(tour.rules.legOrder).toBe('any-order');
+    expect(tour.stops.filter((stop) => stop.ident === 'G55')).toHaveLength(4);
+    expect(tour.stops.at(-1)?.role).toBe('return');
+    // Taking a spoke out (its stop and the return after it) keeps the final return.
+    const { tour: edited } = await api.editTour({
+      id: tour.id,
+      edits: [
+        { kind: 'remove', index: 1 },
+        { kind: 'remove', index: 1 },
+      ],
+    });
+    expect(edited.stops.map((stop) => stop.ident)).toEqual([
+      'G55',
+      ...tour.stops.slice(3).map((stop) => stop.ident),
+    ]);
+    expect(edited.stops.at(-1)?.ident).toBe('G55');
+  });
+
+  it('surprises with a request that saves like any other', async () => {
+    const { api } = await withLibrary();
+    const result = api.surprise({
+      aircraftClass: AircraftClassId.lightPiston,
+      seed: 'surprise',
+      plannedAt: '2027-06-15T06:00:00Z',
+    });
+    expect(result.candidates.length).toBeGreaterThan(0);
+    expect(result.provenance.kind).toBe(ProvenanceKind.calculated);
+    expect(
+      api.surprise({
+        aircraftClass: AircraftClassId.lightPiston,
+        seed: 'surprise',
+        plannedAt: '2027-06-15T06:00:00Z',
+      }).request,
+    ).toEqual(result.request);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Surprise', request: result.request, rank: 1 }),
+    );
+    expect(tour.stops[0]?.ident).toBe(result.request.departure);
+    expect(
+      api.surprise({ aircraftClass: AircraftClassId.lightPiston, departure: 'NOPE' }).problem,
+    ).toBe('unknown-departure');
+  });
+
   it('writes Little Navmap plans and opens one leg there', async () => {
     const { api, library } = await withLibrary();
     const base = path.join(present(directory), 'Little Navmap Files', 'Flight Plans');

@@ -22,6 +22,8 @@ export * from './generator/airport-suitability';
 export * from './generator/seeded-random';
 export * from './generator/route-builder';
 export * from './generator/route-generator';
+export * from './generator/surprise';
+export * from './generator/surprise.constants';
 export * from './generator/military-airfield';
 export * from './generator/alternates';
 export * from './generator/schedule';

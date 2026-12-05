@@ -299,6 +299,20 @@ export const api = {
       )
     ).json() as Promise<GeneratorResult>,
 
+  /** Surprise Me: routes of a drawn request, which the result carries. */
+  surprise: async (request: {
+    readonly aircraftClass: string;
+    readonly departure?: string;
+    readonly countries?: readonly string[];
+    readonly avoidHubs?: boolean;
+    readonly allowClosed?: boolean;
+    readonly allowMilitary?: boolean;
+    readonly avoided?: readonly string[];
+    readonly preferred?: readonly string[];
+    readonly seed?: number | string;
+    readonly plannedAt?: string;
+  }): Promise<GeneratorResult> => send('POST', ApiPath.generatorSurprise, request),
+
   listTours: async (query: string, favorite: boolean): Promise<TourListing> => {
     const params = new URLSearchParams();
     if (query.trim() !== '') params.set('query', query.trim());

@@ -36,7 +36,9 @@ export function parseTags(text: string): string[] {
 }
 
 export function topologyOf(tour: Pick<Tour, 'type'>): RouteTopology {
-  return tour.type === TourType.radialLoop ? RouteTopology.radialLoop : RouteTopology.pointToPoint;
+  if (tour.type === TourType.radialLoop) return RouteTopology.radialLoop;
+  if (tour.type === TourType.hubAndSpoke) return RouteTopology.hubAndSpoke;
+  return RouteTopology.pointToPoint;
 }
 
 /** The tour as the map draws it. */

@@ -29,6 +29,7 @@ import {
 } from '@xtour/core';
 import {
   GenerateCandidatesInput,
+  SurpriseInput,
   TourApi,
   type AboutAirport,
   type MetarAirport,
@@ -419,6 +420,11 @@ export async function createHttpServer(services: HttpServerServices) {
     const body = GenerateCandidatesInput.safeParse(request.body);
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
     return api.generateCandidates(body.data);
+  });
+  app.post(ApiPath.generatorSurprise, async (request, reply): Promise<GeneratorResult> => {
+    const body = SurpriseInput.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    return api.surprise(body.data);
   });
 
   registerTourRoutes(app, api);

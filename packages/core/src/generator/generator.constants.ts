@@ -103,6 +103,8 @@ export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> =
 export const RouteTopology = {
   pointToPoint: 'point-to-point',
   radialLoop: 'radial-loop',
+  /** Separate routes from one base, each back to it (plan, section 3.3). */
+  hubAndSpoke: 'hub-and-spoke',
 } as const;
 export type RouteTopology = (typeof RouteTopology)[keyof typeof RouteTopology];
 
@@ -115,6 +117,20 @@ export const GeneratorLimit = {
   attemptsPerCandidate: 60,
   /** Alternates kept per leg (section 4: 2–3, configurable). */
   alternatesPerLeg: 3,
+  /** Hub and Spoke: spokes of a tour, and stops on one spoke before it returns. */
+  maxSpokes: 8,
+  maxSpokeStops: 3,
+  defaultSpokeStops: 1,
+} as const;
+
+/**
+ * Hub and Spoke: a spoke whose first stop lies within this many degrees of
+ * an earlier spoke's (as seen from the base) is drawn less often, so the
+ * spokes go out in different directions.
+ */
+export const SpokeSpread = {
+  sameDirectionDegrees: 45,
+  sameDirectionWeight: 0.2,
 } as const;
 
 /** OurAirports types the hub rule reads (section 5). */

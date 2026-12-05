@@ -94,7 +94,10 @@ export type GetAirportInput = z.output<typeof GetAirportInput>;
 const generatorFields = {
   topology: z
     .enum(enumValues(RouteTopology))
-    .describe('point-to-point (needs a destination) or radial-loop (returns to the departure)'),
+    .describe(
+      'point-to-point (needs a destination), radial-loop (returns to the departure) or ' +
+        'hub-and-spoke (separate out-and-back routes from the departure)',
+    ),
   departure: Ident,
   destination: Ident.optional().describe('Point-to-point only'),
   stops: z
@@ -102,7 +105,17 @@ const generatorFields = {
     .int()
     .min(0)
     .max(GeneratorLimit.maxStops)
-    .describe('Intermediate stops (point-to-point) or stops before returning (loop)'),
+    .describe(
+      'Intermediate stops (point-to-point), stops before returning (loop), or the number of ' +
+        'spokes (hub-and-spoke)',
+    ),
+  spokeStops: z
+    .number()
+    .int()
+    .min(1)
+    .max(GeneratorLimit.maxSpokeStops)
+    .optional()
+    .describe('Hub-and-spoke only: stops on each spoke before it returns; default 1'),
   aircraftClass: AircraftClass,
   legMinNm: z.number().positive().max(ApiLimit.maxLegNm).optional().describe('Shortest leg, NM'),
   legMaxNm: z.number().positive().max(ApiLimit.maxLegNm).optional().describe('Longest leg, NM'),
@@ -183,6 +196,30 @@ export function toGeneratorRequest(
     seed: seed === undefined ? drawSeed() : typeof seed === 'string' ? seedFromText(seed) : seed,
   };
 }
+
+// --- surprise_me -------------------------------------------------------------
+
+export const SurpriseInput = z.object({
+  aircraftClass: AircraftClass,
+  departure: Ident.optional().describe('The base; absent: drawn too'),
+  countries: z
+    .array(CountryCode)
+    .max(ApiLimit.maxListItems)
+    .optional()
+    .describe('Only these countries for every airport of the route'),
+  avoidHubs: z.boolean().optional(),
+  allowClosed: z.boolean().optional(),
+  allowMilitary: z.boolean().optional(),
+  avoided: generatorFields.avoided,
+  preferred: generatorFields.preferred,
+  candidates: generatorFields.candidates,
+  seed: z
+    .union([z.number().int().nonnegative(), z.string().trim().min(1)])
+    .optional()
+    .describe('Same seed, same surprise; absent: a new one'),
+  plannedAt: Instant.optional().describe('Departure of the first leg, ISO 8601; default now'),
+});
+export type SurpriseInput = z.output<typeof SurpriseInput>;
 
 // --- get_alternates ----------------------------------------------------------
 

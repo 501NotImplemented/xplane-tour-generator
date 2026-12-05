@@ -12,6 +12,7 @@ import {
   AircraftClasses,
   CommonKey,
   GeneratorLimit,
+  legSpokes,
   RouteTopology,
   TestPresets,
   TourLimit,
@@ -41,6 +42,8 @@ import {
   problemKey,
   routeStops,
   toRequestBody,
+  toSurpriseBody,
+  withRequest,
   warningText,
   withAircraftClass,
   type GeneratorForm,
@@ -72,6 +75,7 @@ export function GeneratorCard({
   const [error, setError] = useState<string>();
   const update = (change: Partial<GeneratorForm>): void => setForm({ ...form, ...change });
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
+  const hub = form.topology === RouteTopology.hubAndSpoke;
 
   const results = useRef<HTMLDivElement>(null);
   // Where the pilot last landed and where they have been (logbook, recorder).
@@ -122,6 +126,41 @@ export function GeneratorCard({
       setChosen(0);
       onSelect(next.candidates[0]);
       // The routes come below the form: bring the best one into view.
+      requestAnimationFrame(() =>
+        results.current?.scrollIntoView({
+          behavior: window.matchMedia(ReducedMotion).matches ? 'auto' : 'smooth',
+          block: 'start',
+        }),
+      );
+    } catch (failure) {
+      setError(errorText(failure, t));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  /** Surprise Me: the server draws the shape, base, stops and destination. */
+  const surprise = async (): Promise<void> => {
+    setBusy(true);
+    setError(undefined);
+    try {
+      const departure =
+        form.sameCountry && form.departure.trim() !== ''
+          ? await api.airport(form.departure.trim().toUpperCase())
+          : undefined;
+      const visited = form.avoidVisited ? (await api.pilotHistory()).visited : [];
+      const preferred =
+        PersonalFeatures && form.preferPersonal
+          ? (await ukrainianAirfields()).airfields.map((airfield) => airfield.ident)
+          : [];
+      const next = await api.surprise(
+        toSurpriseBody(form, departure?.isoCountry, visited, preferred),
+      );
+      setForm(withRequest(form, next.request));
+      setPreset('');
+      setResult(next);
+      setChosen(0);
+      onSelect(next.candidates[0]);
       requestAnimationFrame(() =>
         results.current?.scrollIntoView({
           behavior: window.matchMedia(ReducedMotion).matches ? 'auto' : 'smooth',
@@ -201,6 +240,7 @@ export function GeneratorCard({
             <option value={RouteTopology.pointToPoint}>
               {t(CommonKey.generatorTopologyPointToPoint)}
             </option>
+            <option value={RouteTopology.hubAndSpoke}>{t(CommonKey.generatorTopologyHub)}</option>
           </select>
         </label>
         <label>
@@ -234,15 +274,27 @@ export function GeneratorCard({
           </label>
         )}
         <label>
-          {t(CommonKey.generatorStops)}{' '}
+          {t(hub ? CommonKey.generatorSpokes : CommonKey.generatorStops)}{' '}
           <input
             type="number"
-            min={0}
-            max={GeneratorLimit.maxStops}
+            min={hub ? 1 : 0}
+            max={hub ? GeneratorLimit.maxSpokes : GeneratorLimit.maxStops}
             value={form.stops}
             onChange={(event) => update({ stops: Number(event.target.value) })}
           />
         </label>
+        {hub && (
+          <label title={t(CommonKey.generatorSpokeStopsHint)}>
+            {t(CommonKey.generatorSpokeStops)}{' '}
+            <input
+              type="number"
+              min={1}
+              max={GeneratorLimit.maxSpokeStops}
+              value={form.spokeStops}
+              onChange={(event) => update({ spokeStops: Number(event.target.value) })}
+            />
+          </label>
+        )}
         <label className="aircraft-field">
           {t(CommonKey.generatorAircraft)}{' '}
           <select
@@ -332,6 +384,14 @@ export function GeneratorCard({
         )}
         <button type="submit" className="primary" disabled={busy}>
           {busy ? t(CommonKey.generatorGenerating) : t(CommonKey.generatorGenerate)}
+        </button>{' '}
+        <button
+          type="button"
+          disabled={busy}
+          title={t(CommonKey.generatorSurpriseHint)}
+          onClick={() => void surprise()}
+        >
+          {t(CommonKey.generatorSurprise)}
         </button>
       </form>
 
@@ -491,6 +551,9 @@ function Candidate({
             legs={candidate.legs}
             airports={candidate.airports}
             visualRules={AircraftClasses[request.aircraftClass].visualRules}
+            {...(topology === RouteTopology.hubAndSpoke
+              ? { spokes: legSpokes(candidate.airports.map((airport) => airport.ident)) }
+              : {})}
           />
         </>
       )}

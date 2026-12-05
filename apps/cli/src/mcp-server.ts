@@ -25,6 +25,7 @@ import {
   ListToursInput,
   SaveTourInput,
   SearchAirportsInput,
+  SurpriseInput,
   TourIdInput,
   UpdateTourInput,
   type GenerateCandidatesResult,
@@ -100,13 +101,30 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     {
       title: 'Generate route candidates',
       description:
-        'Point-to-point or loop routes for an aircraft class, best first, with legs (times ' +
+        'Point-to-point, loop or hub-and-spoke routes for an aircraft class, best first, ' +
+        'with legs (times ' +
         'in UTC, true and magnetic courses), alternates per leg, warnings and the score ' +
         'with its parts. The returned request (seed, plannedAt) makes the same routes again.',
       inputSchema: GenerateCandidatesInput,
       annotations: reading,
     },
     (input) => answer(() => slim(api.generateCandidates(input))),
+  );
+
+  server.registerTool(
+    ToolName.surpriseMe,
+    {
+      title: 'Surprise me',
+      description:
+        'Draws a route the pilot did not plan: its shape (point-to-point, loop or ' +
+        'hub-and-spoke), the base when none is given, the stops and the destination, within ' +
+        'the aircraft class and countries given, then returns the candidates as ' +
+        'generate_candidates does. The returned request makes the same routes again and is ' +
+        'what save_tour takes.',
+      inputSchema: SurpriseInput,
+      annotations: reading,
+    },
+    (input) => answer(() => slim(api.surprise(input))),
   );
 
   server.registerTool(

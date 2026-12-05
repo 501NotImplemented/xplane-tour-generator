@@ -345,3 +345,40 @@ describe('route generator', () => {
     );
   });
 });
+
+describe('hub and spoke', () => {
+  const hub: GeneratorRequest = {
+    ...loop,
+    topology: RouteTopology.hubAndSpoke,
+    stops: 3,
+    spokeStops: 1,
+  };
+
+  it('flies out from the base and back, spoke after spoke', () => {
+    const result = generateRoutes(hub, grid());
+    expect(result.candidates.length).toBeGreaterThan(0);
+    expect(result.request.spokeStops).toBe(1);
+    for (const route of idents(result)) {
+      // Base, stop, base, stop, base, stop, base.
+      expect(route).toHaveLength(7);
+      expect(route.filter((_ident, index) => index % 2 === 0)).toEqual(Array(4).fill('G6-6'));
+      const stops = route.filter((ident) => ident !== 'G6-6');
+      expect(new Set(stops).size).toBe(stops.length);
+    }
+  });
+
+  it('takes several stops on a spoke, and clamps what it is asked', () => {
+    const result = generateRoutes({ ...hub, stops: 99, spokeStops: 2 }, grid());
+    expect(result.request.stops).toBe(8);
+    const two = generateRoutes({ ...hub, stops: 2, spokeStops: 2 }, grid());
+    for (const route of idents(two)) {
+      expect(route).toHaveLength(7);
+      expect([route[0], route[3], route[6]]).toEqual(['G6-6', 'G6-6', 'G6-6']);
+    }
+  });
+
+  it('is the same for the same seed, and leaves spokeStops out of other shapes', () => {
+    expect(idents(generateRoutes(hub, grid()))).toEqual(idents(generateRoutes(hub, grid())));
+    expect(generateRoutes({ ...loop, spokeStops: 2 }, grid()).request.spokeStops).toBeUndefined();
+  });
+});

@@ -14,6 +14,7 @@ export const ToolName = {
   searchAirports: 'search_airports',
   getAirport: 'get_airport',
   generateCandidates: 'generate_candidates',
+  surpriseMe: 'surprise_me',
   getAlternates: 'get_alternates',
   saveTour: 'save_tour',
   listTours: 'list_tours',
@@ -48,7 +49,7 @@ Commands:
 export const Instructions =
   'Plans tours for X-Plane 12 from the airports X-Plane itself uses. Search airports, ' +
   'generate route candidates for an aircraft class (seeded: the same request, seed and ' +
-  'plannedAt give the same routes), look up alternates, save a chosen candidate as a ' +
+  'plannedAt give the same routes), or let surprise_me draw one, look up alternates, save a chosen candidate as a ' +
   'tour, then list, edit (add, remove, move, replace stops), copy and export tours ' +
   '(X-Plane FMS plans or a .xtour package). ' +
   'Report every leg with its alternates and warnings. Never invent airports, ' +

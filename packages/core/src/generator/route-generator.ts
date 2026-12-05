@@ -1,6 +1,8 @@
 /**
- * The route generator (plan, section 4; milestone M3): Point-to-Point and
- * Radial Loop routes from a pool of airports.
+ * The route generator (plan, section 4; milestone M3): Point-to-Point,
+ * Radial Loop and Hub and Spoke routes from a pool of airports. A Hub and
+ * Spoke route is the spokes one after the other: base, stops, base, stops,
+ * base…
  *
  * A candidate is a seeded random walk. From the current airport the next
  * stop is drawn among the airports whose leg falls in the class's leg range
@@ -19,7 +21,7 @@
  * legs wait for civil daylight, and legs that cannot have it are marked.
  * Courses and bearings carry the magnetic variation of the planned date.
  */
-import { greatCircleDistanceNm } from '../geo/great-circle';
+import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { fitsAircraft, isHub } from './airport-suitability';
 import {
   AircraftClasses,
@@ -27,6 +29,7 @@ import {
   GeneratorLimit,
   MinimumProgressShare,
   RouteTopology,
+  SpokeSpread,
   type AircraftClass,
 } from './generator.constants';
 import {
@@ -51,6 +54,8 @@ interface Plan {
   readonly plannedAt: Date;
   readonly departure: GeneratorAirport;
   readonly destination: GeneratorAirport | undefined;
+  /** Hub and spoke: stops on each spoke. */
+  readonly spokeStops: number;
   /** Airports a stop may be. */
   readonly stopPool: readonly GeneratorAirport[];
   /** Airports an alternate may be. */
@@ -89,16 +94,25 @@ export function generateRoutes(
       (countries === undefined ||
         (airport.isoCountry !== null && countries.has(airport.isoCountry))),
   );
-  const stops = Math.min(Math.max(0, Math.floor(request.stops)), GeneratorLimit.maxStops);
+  const hub = request.topology === RouteTopology.hubAndSpoke;
+  const stops = hub
+    ? clamp(request.stops, 1, GeneratorLimit.maxSpokes)
+    : clamp(request.stops, 0, GeneratorLimit.maxStops);
+  const spokeStops = hub
+    ? clamp(request.spokeStops ?? GeneratorLimit.defaultSpokeStops, 1, GeneratorLimit.maxSpokeStops)
+    : 0;
   const maxTotalNm = request.maxTotalNm ?? Number.POSITIVE_INFINITY;
   const radius = destination === undefined ? request.maxRadiusNm : undefined;
-  const reach = reachOf(departure, destination, Math.min((stops + 1) * legMax, maxTotalNm), radius);
+  // A spoke is a small loop: its stops lie within half of its length.
+  const budget = hub ? (spokeStops + 1) * legMax : (stops + 1) * legMax;
+  const reach = reachOf(departure, destination, Math.min(budget, maxTotalNm), radius);
   const avoided = new Set((request.avoided ?? []).map((ident) => ident.toUpperCase()));
   const regional = usable.filter((airport) => reach(airport, 0) && !avoided.has(airport.ident));
   const alternatePool = usable.filter((airport) => reach(airport, aircraft.diversionNm));
 
   const basePlan = {
-    request: { ...request, stops },
+    request: hub ? { ...request, stops, spokeStops } : withoutSpokeStops({ ...request, stops }),
+    spokeStops,
     aircraft,
     legMin,
     legMax,
@@ -116,6 +130,17 @@ export function generateRoutes(
   }
   return failed(basePlan.request, GeneratorProblem.noRoute);
 }
+
+function withoutSpokeStops(request: GeneratorRequest): GeneratorRequest {
+  const copy: { -readonly [Key in keyof GeneratorRequest]?: GeneratorRequest[Key] } = {
+    ...request,
+  };
+  delete copy.spokeStops;
+  return copy as GeneratorRequest;
+}
+
+const clamp = (value: number, min: number, max: number): number =>
+  Math.min(Math.max(min, Math.floor(value)), max);
 
 function failed(request: GeneratorRequest, problem: GeneratorProblem): GeneratorResult {
   return { request, candidates: [], problem };
@@ -177,12 +202,93 @@ function identsOf(candidate: RouteCandidate): string {
 
 /** One random route, or undefined when the walk got stuck. */
 function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
-  const { departure, destination, legMin, legMax } = plan;
-  const stops = plan.request.stops;
+  const { departure, destination } = plan;
+  if (plan.request.topology === RouteTopology.hubAndSpoke) return walkSpokes(plan, random);
   const end = destination ?? departure;
-  const route = [departure];
-  const used = new Set([departure.ident, end.ident]);
+  const segment = walkSegment(plan, random, {
+    start: departure,
+    end,
+    stops: plan.request.stops,
+    used: new Set([departure.ident, end.ident]),
+    flown: 0,
+    towardEnd: destination !== undefined,
+  });
+  return segment === undefined ? undefined : [departure, ...segment.airports];
+}
+
+/**
+ * Hub and Spoke: spoke after spoke, each a small loop from the base with
+ * `spokeStops` stops. No airport but the base is used twice, and a spoke
+ * that starts out the way an earlier one went is drawn less often.
+ */
+function walkSpokes(plan: Plan, random: Random): GeneratorAirport[] | undefined {
+  const hub = plan.departure;
+  const route = [hub];
+  const used = new Set([hub.ident]);
+  const directions: number[] = [];
   let flown = 0;
+  for (let spoke = 0; spoke < plan.request.stops; spoke += 1) {
+    const segment = walkSegment(plan, random, {
+      start: hub,
+      end: hub,
+      stops: plan.spokeStops,
+      used,
+      flown,
+      towardEnd: false,
+      firstStopWeight: (airport) => {
+        const course = initialCourseTrue(hub, airport);
+        return directions.some(
+          (other) => angleBetween(course, other) < SpokeSpread.sameDirectionDegrees,
+        )
+          ? SpokeSpread.sameDirectionWeight
+          : 1;
+      },
+    });
+    if (segment === undefined) return undefined;
+    const first = segment.airports[0];
+    if (first !== undefined) directions.push(initialCourseTrue(hub, first));
+    flown = segment.flown;
+    route.push(...segment.airports);
+  }
+  return route;
+}
+
+const FullTurn = 360;
+const HalfTurn = 180;
+
+/** The smaller angle between two courses, degrees. */
+function angleBetween(a: number, b: number): number {
+  const difference = Math.abs(a - b) % FullTurn;
+  return difference > HalfTurn ? FullTurn - difference : difference;
+}
+
+interface Segment {
+  readonly start: GeneratorAirport;
+  readonly end: GeneratorAirport;
+  readonly stops: number;
+  /** Airports not to use as stops; the walk adds its stops to it. */
+  readonly used: Set<string>;
+  /** Nautical miles flown before this segment. */
+  readonly flown: number;
+  /** Each leg must bring the end closer (point-to-point). */
+  readonly towardEnd: boolean;
+  /** An extra factor on the choice of the first stop. */
+  readonly firstStopWeight?: (airport: GeneratorAirport) => number;
+}
+
+/**
+ * The stops from `start` to `end` and the end itself, with the miles flown
+ * so far; undefined when the walk got stuck.
+ */
+function walkSegment(
+  plan: Plan,
+  random: Random,
+  segment: Segment,
+): { airports: GeneratorAirport[]; flown: number } | undefined {
+  const { legMin, legMax } = plan;
+  const { end, stops, used } = segment;
+  const route = [segment.start];
+  let flown = segment.flown;
   const middle = (legMin + legMax) * Half;
   const halfRange = Math.max((legMax - legMin) * Half, 1);
   const preferred = new Set((plan.request.preferred ?? []).map((ident) => ident.toUpperCase()));
@@ -200,9 +306,10 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
       if (toEnd > legsAfter * legMax) continue;
       if (flown + leg + toEnd > plan.maxTotalNm) continue;
       if (legsAfter === 1 && toEnd < legMin) continue;
-      if (destination !== undefined && toEndNow - toEnd < MinimumProgressShare * leg) continue;
+      if (segment.towardEnd && toEndNow - toEnd < MinimumProgressShare * leg) continue;
       choices.push({ airport, leg });
     }
+    const firstWeight = stop === 0 ? segment.firstStopWeight : undefined;
     const pick = weightedPick(
       choices,
       ({ airport, leg }) =>
@@ -212,7 +319,8 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
           : airport.gateway3d === true
             ? ChoiceWeight.gateway3d
             : 1) *
-        (preferred.has(airport.ident) ? ChoiceWeight.preferred : 1),
+        (preferred.has(airport.ident) ? ChoiceWeight.preferred : 1) *
+        (firstWeight === undefined ? 1 : firstWeight(airport)),
       random,
     );
     if (pick === undefined) return undefined;
@@ -225,5 +333,5 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
   if (finalLeg < legMin || finalLeg > legMax) return undefined;
   if (flown + finalLeg > plan.maxTotalNm) return undefined;
   route.push(end);
-  return route;
+  return { airports: route.slice(1), flown: flown + finalLeg };
 }

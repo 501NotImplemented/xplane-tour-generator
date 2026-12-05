@@ -42,8 +42,13 @@ export interface GeneratorRequest {
   readonly departure: string;
   /** Point-to-point only. */
   readonly destination?: string;
-  /** Intermediate stops (point-to-point) or stops before returning (radial loop). */
+  /**
+   * Intermediate stops (point-to-point), stops before returning (radial
+   * loop), or the number of spokes (hub and spoke).
+   */
   readonly stops: number;
+  /** Hub and spoke: stops on each spoke before it returns to the base (default 1). */
+  readonly spokeStops?: number;
   readonly aircraftClass: AircraftClassId;
   /** Overrides of the class's leg range, in nautical miles. */
   readonly legMinNm?: number;
@@ -56,7 +61,7 @@ export interface GeneratorRequest {
   readonly allowMilitary?: boolean;
   /** Longest route, nautical miles. */
   readonly maxTotalNm?: number;
-  /** Radial loop: farthest a stop may be from the base, nautical miles. */
+  /** Radial loop, hub and spoke: farthest a stop may be from the base, nautical miles. */
   readonly maxRadiusNm?: number;
   /** Only these countries (ISO alpha-2) for stops and alternates. */
   readonly countries?: readonly string[];

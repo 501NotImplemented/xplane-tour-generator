@@ -1569,3 +1569,10 @@ dialog.fly-leg label:not(.choice) {
   margin: 0.25rem 0 0.5rem;
   padding-left: 1.5rem;
 }
+
+/* Hub and spoke: a heading row before each spoke's legs. */
+.leg-table .spoke-row th {
+  padding-top: 0.5rem;
+  text-align: left;
+  font-weight: 600;
+}
