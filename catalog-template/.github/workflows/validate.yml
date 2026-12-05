@@ -2,12 +2,16 @@
 # be a valid .xtour with an author and the CC BY 4.0 licence, no two may
 # share a tour id, and index.json must be the one the packages give
 # (build it with the same command, without --check, and commit it).
+#
+# While the application's repository is private, the checkout needs a
+# token that can read it: a repository secret APP_REPO_TOKEN.
 name: Validate
 
 on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -23,6 +27,7 @@ jobs:
         with:
           repository: 501NotImplemented/xplane-tour-generator
           path: app
+          token: ${{ secrets.APP_REPO_TOKEN || github.token }}
       - uses: actions/setup-node@v4
         with:
           node-version: 24

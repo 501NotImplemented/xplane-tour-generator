@@ -50,6 +50,13 @@ export interface CatalogSettings {
   readonly urls: readonly string[];
 }
 
+/**
+ * The shared catalog (github.com/501NotImplemented/xplane-tours), followed
+ * by default; the user may stop following it.
+ */
+export const SharedCatalogUrl =
+  'https://raw.githubusercontent.com/501NotImplemented/xplane-tours/main/index.json';
+
 /** Where things are in a catalog repository. */
 export const CatalogPaths = {
   /** The index, at the catalog's root. */

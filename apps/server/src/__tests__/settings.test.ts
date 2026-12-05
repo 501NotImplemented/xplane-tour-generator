@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import { SharedCatalogUrl } from '@xtour/core';
 import { SettingsStore } from '../settings';
 
 let temporary: string;
@@ -27,6 +28,13 @@ describe('SettingsStore', () => {
     const result = await new SettingsStore(temporary).load();
     expect(result.kind).toBe('loaded');
     expect(result.settings.ui).toEqual({ language: 'uk', openWindowOnStart: true });
+    expect(result.settings.catalogs.urls).toEqual([SharedCatalogUrl]);
+  });
+
+  it('keeps a catalog list the user emptied', async () => {
+    await writeFile(path.join(temporary, 'settings.json'), '{"catalogs":{"urls":[]}}');
+    const result = await new SettingsStore(temporary).load();
+    expect(result.settings.catalogs.urls).toEqual([]);
   });
 
   it('keeps an invalid file untouched and starts with defaults', async () => {

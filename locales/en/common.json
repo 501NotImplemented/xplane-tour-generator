@@ -698,6 +698,7 @@
     "url": "Catalog address",
     "urlHint": "An https://… address of the catalog’s index.json. Add only catalogs you trust: their tours go into your library.",
     "addSource": "Add",
+    "addShared": "Follow the shared catalog",
     "removeSource": "remove",
     "search": "Search the catalogs",
     "refresh": "Refresh the lists",

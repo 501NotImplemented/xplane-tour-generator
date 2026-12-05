@@ -9,6 +9,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   CatalogSettingsLimit,
+  SharedCatalogUrl,
   CommonKey,
   type AircraftClassId,
   type CatalogView,
@@ -146,6 +147,17 @@ export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void
               </li>
             ))}
           </ul>
+        )}
+        {urls !== undefined && !urls.includes(SharedCatalogUrl) && (
+          <p>
+            <button
+              type="button"
+              disabled={busy || urls.length >= CatalogSettingsLimit.maxCatalogs}
+              onClick={() => void saveUrls([SharedCatalogUrl, ...urls])}
+            >
+              {t(CommonKey.catalogAddShared)}
+            </button>
+          </p>
         )}
         <form
           className="catalog-add"

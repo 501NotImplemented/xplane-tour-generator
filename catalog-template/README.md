@@ -6,9 +6,15 @@ shared by their authors. Each tour is one `.xtour` package under `tours/`;
 
 ## Following this catalog
 
-In the application, open **Catalog**, add the address of this
-repository's `index.json` (its "raw" address on GitHub, or the GitHub
-Pages address) and download the tours you like. A downloaded tour works
+In the application, open **Catalog** and download the tours you like.
+The application follows this catalog by default; its address is
+
+```
+https://raw.githubusercontent.com/501NotImplemented/xplane-tours/main/index.json
+```
+
+Another catalog in the same format is added there by the address of its
+`index.json`. A downloaded tour works
 offline; a newer version in the catalog can replace it and keeps the
 progress of the legs that did not change.
 

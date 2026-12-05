@@ -635,6 +635,7 @@ export const CommonKey = {
   catalogUrl: 'catalog.url',
   catalogUrlHint: 'catalog.urlHint',
   catalogAddSource: 'catalog.addSource',
+  catalogAddShared: 'catalog.addShared',
   catalogRemoveSource: 'catalog.removeSource',
   catalogSearch: 'catalog.search',
   catalogRefresh: 'catalog.refresh',

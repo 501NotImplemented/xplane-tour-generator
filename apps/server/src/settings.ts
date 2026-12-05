@@ -10,7 +10,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
-import { SourceLocale } from '@xtour/core';
+import { SharedCatalogUrl, SourceLocale } from '@xtour/core';
 import { DefaultPluginLinkPort } from '@xtour/xplane';
 import {
   AnyFreePort,
@@ -62,7 +62,7 @@ export const SettingsSchema = z.object({
   /** Community catalogs (Phase 4): addresses of their `index.json`. */
   catalogs: z
     .object({
-      urls: z.array(z.string()).default([]),
+      urls: z.array(z.string()).default([SharedCatalogUrl]),
     })
     .prefault({}),
 });
