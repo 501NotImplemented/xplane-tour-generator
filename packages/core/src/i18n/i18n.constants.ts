@@ -368,6 +368,7 @@ export const CommonKey = {
   flightsRuleValidity: 'flights.ruleValidity',
   flightsRuleAllowedAircraft: 'flights.ruleAllowedAircraft',
   flightsDetailRefly: 'flights.detailRefly',
+  flightsSegment: 'flights.segment',
   flightsDetailAirborne: 'flights.detailAirborne',
   flightsDetailNoLanding: 'flights.detailNoLanding',
   flightsDetailExpectedLeg: 'flights.detailExpectedLeg',

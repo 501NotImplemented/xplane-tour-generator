@@ -14,6 +14,7 @@ import {
   ServerEvent,
   type HealthResponse,
   type LocalesResponse,
+  type FlightRecord,
   type RecorderStatus,
   type XPlaneLinkStatus,
 } from '@xtour/core';
@@ -49,6 +50,8 @@ export function App() {
   const [theme, setTheme] = useTheme();
   const [section, setSectionState] = useState<Section>(loadSection);
   const [route, setRoute] = useState<DrawnRoute>();
+  // The recorded flight opened in Flights, drawn on the map while that section is shown.
+  const [openFlight, setOpenFlight] = useState<FlightRecord>();
   const [openTour, setOpenTour] = useState<string>();
   const [toursRevision, setToursRevision] = useState(0);
   const [xplane, setXPlane] = useState<XPlaneLinkStatus>();
@@ -192,7 +195,10 @@ export function App() {
               />
             </>,
           )}
-          {panel(Section.flights, <FlightsCard lastFlightId={lastFlightId} />)}
+          {panel(
+            Section.flights,
+            <FlightsCard lastFlightId={lastFlightId} onOpen={setOpenFlight} />,
+          )}
           {panel(
             Section.airports,
             <AirportsCard
@@ -220,6 +226,7 @@ export function App() {
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
               route={route}
               aircraft={aircraft}
+              flight={section === Section.flights ? openFlight : undefined}
             />
           </Suspense>
         </section>

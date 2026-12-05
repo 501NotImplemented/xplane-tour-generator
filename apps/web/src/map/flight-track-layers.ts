@@ -1,0 +1,127 @@
+/**
+ * A recorded flight on the map (Phase 3): its track as a thin line, and
+ * over it in red each part of the track that broke a rule of its leg
+ * (`RuleResult.segment`), so a failed leg shows where it went wrong.
+ */
+import type { GeoJSONSource, LngLatBoundsLike, Map as MapLibreMap } from 'maplibre-gl';
+import type { FeatureCollection, LineString } from 'geojson';
+import {
+  RuleOutcome,
+  TrackPointField,
+  type FlightRecord,
+  type TrackPoint,
+  type TrackSegment,
+} from '@xtour/core';
+import { MapColor, RouteStyle, TrackStyle } from './map.constants';
+
+export const TrackSourceId = { track: 'flight-track', broken: 'flight-track-broken' } as const;
+/** A line needs two points. */
+const LinePoints = 2;
+
+export const TrackLayerId = { track: 'flight-track', broken: 'flight-track-broken' } as const;
+
+export interface TrackFeatures {
+  readonly track: FeatureCollection<LineString>;
+  /** One line per broken rule, with the rule's name. */
+  readonly broken: FeatureCollection<LineString, { rule: string }>;
+}
+
+const empty = <P>(): FeatureCollection<LineString, P> => ({
+  type: 'FeatureCollection',
+  features: [],
+});
+
+const coordinate = (point: TrackPoint): [number, number] => [
+  point[TrackPointField.longitude],
+  point[TrackPointField.latitude],
+];
+
+/** The track points of a segment, with the points around it so even a moment shows. */
+export function segmentPoints(track: readonly TrackPoint[], segment: TrackSegment): TrackPoint[] {
+  const at = (point: TrackPoint) => point[TrackPointField.secondsSinceStart];
+  let first = track.findIndex((point) => at(point) >= segment.fromSeconds);
+  if (first === -1) return [];
+  let last = first;
+  while (last + 1 < track.length && at(track[last + 1] as TrackPoint) <= segment.toSeconds) {
+    last += 1;
+  }
+  // A single point is not a line: take its neighbours.
+  if (first === last) {
+    first = Math.max(0, first - 1);
+    last = Math.min(track.length - 1, last + 1);
+  }
+  return track.slice(first, last + 1);
+}
+
+export function trackFeatures(flight: FlightRecord | undefined): TrackFeatures {
+  if (flight === undefined || flight.track.length < LinePoints) {
+    return { track: empty(), broken: empty() };
+  }
+  const broken: TrackFeatures['broken']['features'] = [];
+  for (const rule of flight.validation?.rules ?? []) {
+    if (rule.outcome !== RuleOutcome.fail || rule.segment === undefined) continue;
+    const points = segmentPoints(flight.track, rule.segment);
+    if (points.length < LinePoints) continue;
+    broken.push({
+      type: 'Feature',
+      geometry: { type: 'LineString', coordinates: points.map(coordinate) },
+      properties: { rule: rule.rule },
+    });
+  }
+  return {
+    track: {
+      type: 'FeatureCollection',
+      features: [
+        {
+          type: 'Feature',
+          geometry: { type: 'LineString', coordinates: flight.track.map(coordinate) },
+          properties: {},
+        },
+      ],
+    },
+    broken: { type: 'FeatureCollection', features: broken },
+  };
+}
+
+/** West, south, east and north of the track. */
+export function trackBounds(features: TrackFeatures): LngLatBoundsLike | undefined {
+  const points = features.track.features.flatMap((feature) => feature.geometry.coordinates);
+  if (points.length === 0) return undefined;
+  const longitudes = points.map(([longitude]) => longitude as number);
+  const latitudes = points.map(([, latitude]) => latitude as number);
+  return [
+    Math.min(...longitudes),
+    Math.min(...latitudes),
+    Math.max(...longitudes),
+    Math.max(...latitudes),
+  ];
+}
+
+export function addFlightTrackLayers(map: MapLibreMap): void {
+  for (const id of Object.values(TrackSourceId)) {
+    map.addSource(id, { type: 'geojson', data: empty() });
+  }
+  map.addLayer({
+    id: TrackLayerId.broken,
+    type: 'line',
+    source: TrackSourceId.broken,
+    layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': MapColor.brokenRule, 'line-width': TrackStyle.brokenWidth },
+  });
+  map.addLayer({
+    id: TrackLayerId.track,
+    type: 'line',
+    source: TrackSourceId.track,
+    layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': MapColor.track, 'line-width': TrackStyle.lineWidth },
+  });
+}
+
+/** Shows the flight (or clears it) and fits the view to its track. */
+export function setFlightTrack(map: MapLibreMap, flight: FlightRecord | undefined): void {
+  const features = trackFeatures(flight);
+  map.getSource<GeoJSONSource>(TrackSourceId.track)?.setData(features.track);
+  map.getSource<GeoJSONSource>(TrackSourceId.broken)?.setData(features.broken);
+  const bounds = trackBounds(features);
+  if (bounds !== undefined) map.fitBounds(bounds, { padding: RouteStyle.fitPadding });
+}

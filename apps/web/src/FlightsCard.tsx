@@ -1,18 +1,29 @@
 /**
  * Recorded flights (M7), newest first: when, which aircraft, from where to
  * where, and what the flight counted for. Opening one lists every rule its
- * leg was checked against.
+ * leg was checked against, and draws its track on the map with the parts
+ * that broke a rule in red.
  */
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey, type FlightRecord, type FlightSummary } from '@xtour/core';
+import { CommonKey, RuleOutcome, type FlightRecord, type FlightSummary } from '@xtour/core';
 import { api } from './api-client';
 import { flightLegText, flightText, ruleText } from './flight-view';
 
-export function FlightsCard({ lastFlightId }: { lastFlightId: string | undefined }) {
+export interface FlightsCardProps {
+  readonly lastFlightId: string | undefined;
+  /** The flight opened in the list, to draw on the map; undefined when none is. */
+  readonly onOpen: (flight: FlightRecord | undefined) => void;
+}
+
+export function FlightsCard({ lastFlightId, onOpen }: FlightsCardProps) {
   const { t } = useTranslation();
   const [flights, setFlights] = useState<FlightSummary[]>();
-  const [open, setOpen] = useState<FlightRecord>();
+  const [open, setOpenFlight] = useState<FlightRecord>();
+  const setOpen = (flight: FlightRecord | undefined) => {
+    setOpenFlight(flight);
+    onOpen(flight);
+  };
   const [error, setError] = useState<string>();
 
   useEffect(() => {
@@ -50,7 +61,12 @@ export function FlightsCard({ lastFlightId }: { lastFlightId: string | undefined
             {open?.id === flight.id && open.validation !== null && (
               <ul className="rules">
                 {open.validation.rules.map((rule) => (
-                  <li key={rule.rule}>{ruleText(rule, t)}</li>
+                  <li
+                    key={rule.rule}
+                    className={rule.outcome === RuleOutcome.fail ? 'rule-failed' : undefined}
+                  >
+                    {ruleText(rule, t)}
+                  </li>
                 ))}
               </ul>
             )}

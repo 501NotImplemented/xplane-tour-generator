@@ -298,6 +298,7 @@
     "ruleValidity": "Tour dates",
     "ruleAllowedAircraft": "Allowed aircraft",
     "detailRefly": "fly the leg again",
+    "segment": "({{span}} into the flight, red on the map)",
     "detailAirborne": "recording began in the air",
     "detailNoLanding": "no landing",
     "detailExpectedLeg": "leg {{leg}} is next",

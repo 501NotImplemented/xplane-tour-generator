@@ -176,9 +176,30 @@ function detailText(rule: RuleResult, t: TFunction): string | null {
   return detail;
 }
 
-/** "✓ Departure: EDFE", "✗ Destination: 14 NM", "• Pause: 120 s". */
+const SecondsPerHour = 3600;
+const TwoDigits = 2;
+
+/** Time since the flight started: "12:05", or "1:02:05" past an hour. */
+export function flightClock(seconds: number): string {
+  const whole = Math.max(0, Math.round(seconds));
+  const hours = Math.floor(whole / SecondsPerHour);
+  const minutes = Math.floor((whole % SecondsPerHour) / SecondsPerMinute);
+  const rest = whole % SecondsPerMinute;
+  const pad = (value: number) => String(value).padStart(TwoDigits, '0');
+  return hours > 0 ? `${hours}:${pad(minutes)}:${pad(rest)}` : `${minutes}:${pad(rest)}`;
+}
+
+/**
+ * "✓ Departure: EDFE", "✗ Destination: 14 NM", "• Pause: 120 s",
+ * "✗ Altitude band: 9000 ft (12:00–18:00 into the flight)".
+ */
 export function ruleText(rule: RuleResult, t: TFunction): string {
   const detail = detailText(rule, t);
   const name = t(RuleKeys[rule.rule]);
-  return `${OutcomeMarks[rule.outcome]} ${detail === null ? name : `${name}: ${detail}`}`;
+  const text = `${OutcomeMarks[rule.outcome]} ${detail === null ? name : `${name}: ${detail}`}`;
+  const segment = rule.segment;
+  if (segment === undefined) return text;
+  const from = flightClock(segment.fromSeconds);
+  const to = flightClock(segment.toSeconds);
+  return `${text} ${t(CommonKey.flightsSegment, { span: from === to ? from : `${from}–${to}` })}`;
 }

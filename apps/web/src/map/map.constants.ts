@@ -55,6 +55,15 @@ export const MapColor = {
   /** The GPS course line: magenta, as on the moving maps in the cockpit. */
   route: '#c2187a',
   alternate: '#5f3dc4',
+  /** A recorded flight's track, and where it broke a rule. */
+  track: '#1f2933',
+  brokenRule: '#d62828',
+} as const;
+
+/** A recorded flight on the map (Phase 3). */
+export const TrackStyle = {
+  lineWidth: 2,
+  brokenWidth: 7,
 } as const;
 
 /** A route candidate on the map (M3). */

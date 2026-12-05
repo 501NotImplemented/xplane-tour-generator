@@ -318,6 +318,7 @@
     "ruleValidity": "Дати туру",
     "ruleAllowedAircraft": "Дозволені повітряні судна",
     "detailRefly": "етап треба пролетіти знову",
+    "segment": "({{span}} від початку польоту, червоним на карті)",
     "detailAirborne": "запис почався в повітрі",
     "detailNoLanding": "без посадки",
     "detailExpectedLeg": "наступний — етап {{leg}}",

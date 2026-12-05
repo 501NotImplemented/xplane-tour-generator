@@ -863,6 +863,11 @@ dialog.fly-leg label:not(.choice) {
   list-style: none;
 }
 
+.flights .rules .rule-failed {
+  color: var(--red);
+  font-weight: 600;
+}
+
 /* ------------------------------------------------------------- flying */
 
 .flying-panel.empty {

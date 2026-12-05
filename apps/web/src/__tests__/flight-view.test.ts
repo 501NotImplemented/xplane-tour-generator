@@ -152,6 +152,20 @@ describe('flight view', () => {
         t,
       ),
     ).toBe('✗ Full-stop landing: crashed');
+    expect(
+      ruleText(
+        {
+          rule: ValidationRule.altitudeBand,
+          outcome: RuleOutcome.fail,
+          detail: '9000 ft',
+          segment: { fromSeconds: 720, toSeconds: 3725 },
+        },
+        t,
+      ),
+    ).toBe('✗ Altitude band: 9000 ft (12:00–1:02:05 into the flight, red on the map)');
+    expect(
+      ruleText({ rule: ValidationRule.diversion, outcome: RuleOutcome.fail, detail: 'refly' }, t),
+    ).toBe('✗ Diversion: fly the leg again');
     const uk = await translator('uk');
     expect(
       ruleText({ rule: ValidationRule.teleport, outcome: RuleOutcome.fail, detail: '3' }, uk),

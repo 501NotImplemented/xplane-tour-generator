@@ -25,6 +25,7 @@ import {
   type AirportDetail,
   type AirportMapPoint,
   type AirportSearchFilters,
+  type FlightRecord,
 } from '@xtour/core';
 import { api } from '../api-client';
 import { i18next } from '../i18n';
@@ -43,6 +44,7 @@ import { useLengthUnit } from '../length-unit';
 import { AirportInfoDetail, airportInfoElement } from './airport-info';
 import { MapLegend } from './MapLegend';
 import { addRouteLayers, setRoute } from './route-layers';
+import { addFlightTrackLayers, setFlightTrack } from './flight-track-layers';
 import type { DrawnRoute } from './route-layers';
 
 maplibregl.setWorkerUrl(mapWorkerUrl);
@@ -59,6 +61,8 @@ export interface AirportMapProps {
   readonly route?: DrawnRoute | undefined;
   /** The user's aircraft in X-Plane, while connected. */
   readonly aircraft?: AircraftPosition | undefined;
+  /** A recorded flight to show, with the parts that broke a rule. */
+  readonly flight?: FlightRecord | undefined;
 }
 
 export interface AircraftPosition {
@@ -74,6 +78,7 @@ export default function AirportMap({
   refreshedAt,
   route,
   aircraft,
+  flight,
 }: AirportMapProps) {
   const { t, i18n } = useTranslation();
   const container = useRef<HTMLDivElement>(null);
@@ -108,6 +113,7 @@ export default function AirportMap({
     map.on('load', () => {
       addAirportLayers(map, i18next.language);
       addRouteLayers(map);
+      addFlightTrackLayers(map);
       // The panel and the fonts settle the map's size while it loads.
       map.resize();
       setRoute(map, routeRef.current, false);
@@ -142,6 +148,10 @@ export default function AirportMap({
   useEffect(() => {
     whenLoaded(mapRef.current, (map) => setRoute(map, route));
   }, [route]);
+
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => setFlightTrack(map, flight));
+  }, [flight]);
 
   // The aircraft: a marker turned to its heading, removed when X-Plane goes away.
   const aircraftRef = useRef<maplibregl.Marker | undefined>(undefined);
