@@ -341,6 +341,13 @@ export function summarizeTour(tour: Tour): TourSummary {
     status: tour.progress.status,
     aircraftClass: tour.aircraft.classId,
     route: tour.stops.map((stop) => stop.ident),
+    countries: [
+      ...new Set(
+        tour.stops.flatMap((stop) =>
+          stop.isoCountry === null ? [] : [stop.isoCountry.toUpperCase()],
+        ),
+      ),
+    ],
     totalNm: tour.totals.totalNm,
     days: tour.totals.days,
     legs: tour.legs.length,

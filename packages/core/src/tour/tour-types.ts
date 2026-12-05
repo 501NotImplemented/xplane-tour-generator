@@ -201,6 +201,8 @@ export interface TourSummary {
   readonly status: TourStatus;
   readonly aircraftClass: AircraftClassId;
   readonly route: readonly string[];
+  /** ISO alpha-2 countries of the stops, in flying order, each once. */
+  readonly countries: readonly string[];
   readonly totalNm: number;
   readonly days: number;
   readonly legs: number;
