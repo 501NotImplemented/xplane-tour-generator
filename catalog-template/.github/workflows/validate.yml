@@ -3,8 +3,8 @@
 # share a tour id, and index.json must be the one the packages give
 # (build it with the same command, without --check, and commit it).
 #
-# While the application's repository is private, the checkout needs a
-# token that can read it: a repository secret APP_REPO_TOKEN.
+# The application's repository is public; a repository secret
+# APP_REPO_TOKEN is used for the checkout only if one is set.
 name: Validate
 
 on:
