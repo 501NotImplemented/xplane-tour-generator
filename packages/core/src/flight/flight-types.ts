@@ -32,8 +32,11 @@ export interface FlightSample {
   readonly inReplay: number;
 }
 
-/** [seconds since start, latitude, longitude, altitude ft, ground speed kt, true heading, on ground 0|1] */
-export type TrackPoint = readonly [number, number, number, number, number, number, number];
+/**
+ * [seconds since start, latitude, longitude, altitude ft, ground speed kt,
+ * true heading, on ground 0|1, indicated airspeed kt (since Phase 3)]
+ */
+export type TrackPoint = readonly [number, number, number, number, number, number, number, number?];
 
 export interface FlightEvent {
   readonly kind: FlightEventKind;
@@ -45,6 +48,8 @@ export interface FlightEvent {
   readonly rate?: number;
   /** Teleport: how far the position jumped, NM. */
   readonly distanceNm?: number;
+  /** Touchdown: sink rate just before it, feet per minute (positive down). */
+  readonly sinkRateFpm?: number;
   readonly latitude?: number;
   readonly longitude?: number;
 }
@@ -57,11 +62,19 @@ export interface FlightPlace {
   readonly name: string | null;
 }
 
+/** A part of the track, by seconds since the flight started. */
+export interface TrackSegment {
+  readonly fromSeconds: number;
+  readonly toSeconds: number;
+}
+
 export interface RuleResult {
   readonly rule: ValidationRule;
   readonly outcome: RuleOutcome;
   /** Ident, count or distance the rule is about; shown with the result. */
   readonly detail: string | null;
+  /** Where the track broke the rule (Phase 3 rules). */
+  readonly segment?: TrackSegment;
 }
 
 /** A flight checked against one leg of a tour. */

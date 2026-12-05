@@ -37,6 +37,7 @@ import type { FlightEvent, FlightRecord, FlightSample, TrackPoint } from './flig
 
 const MsPerSecond = 1000;
 const SecondsPerHour = 3600;
+const SecondsPerMinute = 60;
 const NormalRate = 1;
 const OnGround = 1;
 const InAir = 0;
@@ -237,7 +238,12 @@ export class FlightRecorder {
         if (onGround) {
           const flight = this.flight as Building;
           flight.touchdowns += 1;
-          flight.events.push({ kind: FlightEventKind.touchdown, at: sinceStart(flight, atMs) });
+          const sink = this.sinkRateFpm(sample, atMs);
+          flight.events.push({
+            kind: FlightEventKind.touchdown,
+            at: sinceStart(flight, atMs),
+            ...(sink === undefined ? {} : { sinkRateFpm: sink }),
+          });
           this.since = {};
           this.stateValue = RecorderState.landingRoll;
         }
@@ -262,6 +268,14 @@ export class FlightRecorder {
         }
         return undefined;
     }
+  }
+
+  /** Between the previous sample and this one, feet per minute; positive: descending. */
+  private sinkRateFpm(sample: FlightSample, atMs: number): number | undefined {
+    const last = this.last;
+    if (last === undefined || atMs <= last.atMs) return undefined;
+    const minutes = (atMs - last.atMs) / MsPerSecond / SecondsPerMinute;
+    return Math.round(metersToFeet(last.sample.elevationMeters - sample.elevationMeters) / minutes);
   }
 
   private begin(sample: FlightSample, atMs: number, airborne: boolean): void {
@@ -309,6 +323,7 @@ export class FlightRecorder {
       Math.round(metersPerSecondToKnots(sample.groundSpeedMetersPerSecond)),
       Math.round(sample.trueHeadingDegrees),
       sample.onGroundAny === OnGround ? OnGround : InAir,
+      Math.round(sample.indicatedAirspeedKnots),
     ]);
   }
 

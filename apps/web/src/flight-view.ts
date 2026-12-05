@@ -5,6 +5,7 @@
 import type { TFunction } from 'i18next';
 import {
   CommonKey,
+  DiversionCredit,
   FlightEndReason,
   LegOutcome,
   RecorderState,
@@ -128,6 +129,17 @@ const RuleKeys: Readonly<Record<ValidationRule, CommonKey>> = {
   [ValidationRule.pause]: CommonKey.flightsRulePause,
   [ValidationRule.timeAcceleration]: CommonKey.flightsRuleTimeAcceleration,
   [ValidationRule.replay]: CommonKey.flightsRuleReplay,
+  [ValidationRule.diversion]: CommonKey.flightsRuleDiversion,
+  [ValidationRule.altitudeBand]: CommonKey.flightsRuleAltitudeBand,
+  [ValidationRule.speedLimit]: CommonKey.flightsRuleSpeedLimit,
+  [ValidationRule.departureWindow]: CommonKey.flightsRuleDepartureWindow,
+  [ValidationRule.timeLimit]: CommonKey.flightsRuleTimeLimit,
+  [ValidationRule.touchdownRate]: CommonKey.flightsRuleTouchdownRate,
+  [ValidationRule.waypoints]: CommonKey.flightsRuleWaypoints,
+  [ValidationRule.routeString]: CommonKey.flightsRuleRouteString,
+  [ValidationRule.flightRules]: CommonKey.flightsRuleFlightRules,
+  [ValidationRule.validity]: CommonKey.flightsRuleValidity,
+  [ValidationRule.allowedAircraft]: CommonKey.flightsRuleAllowedAircraft,
 };
 
 const OutcomeMarks: Readonly<Record<RuleOutcome, string>> = {
@@ -153,6 +165,10 @@ function detailText(rule: RuleResult, t: TFunction): string | null {
   if (rule.rule === ValidationRule.teleport) {
     return t(CommonKey.flightsDetailTeleports, { count: Number(detail) });
   }
+  if (rule.rule === ValidationRule.diversion && detail === DiversionCredit.refly) {
+    return t(CommonKey.flightsDetailRefly);
+  }
+  if (rule.rule === ValidationRule.flightRules) return detail.toUpperCase();
   if (rule.rule === ValidationRule.fullStop) {
     const end = EndKeys[detail as FlightEndReason];
     return end === undefined ? detail : t(end);

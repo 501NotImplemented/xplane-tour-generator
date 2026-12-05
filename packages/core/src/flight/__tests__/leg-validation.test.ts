@@ -29,7 +29,13 @@ const Alternate = { ident: 'ALT1', latitude: 50.45, longitude: 8.9 };
 const Now = new Date('2027-06-15T12:00:00Z');
 
 const leg = (from: typeof A, to: typeof A, alternates: (typeof A)[] = []) =>
-  ({ from: from.ident, to: to.ident, alternates }) as unknown as TourLeg;
+  ({
+    from: from.ident,
+    to: to.ident,
+    alternates,
+    waypoints: [],
+    rules: null,
+  }) as unknown as TourLeg;
 
 function tour(changes: Partial<Tour['rules']> = {}): Tour {
   return {
@@ -41,6 +47,9 @@ function tour(changes: Partial<Tour['rules']> = {}): Tour {
       legOrder: LegOrder.inOrder,
       diversion: { allowed: true, credit: 'completed' },
       teleportDetection: true,
+      flightRules: 'any',
+      validity: null,
+      allowedAircraft: null,
       ...changes,
     },
     progress: {
@@ -97,7 +106,16 @@ describe('leg validation', () => {
     const result = validateLeg(flight(A, B), tour(), 0);
     expect(result.outcome).toBe(LegOutcome.completed);
     expect(result.rules.every((rule) => rule.outcome === RuleOutcome.pass)).toBe(true);
-    expect(result.rules.map((rule) => rule.rule)).toEqual(Object.values(ValidationRule));
+    expect(result.rules.map((rule) => rule.rule)).toEqual([
+      ValidationRule.departure,
+      ValidationRule.destination,
+      ValidationRule.fullStop,
+      ValidationRule.legOrder,
+      ValidationRule.teleport,
+      ValidationRule.pause,
+      ValidationRule.timeAcceleration,
+      ValidationRule.replay,
+    ]);
   });
 
   it('credits a full stop at a listed alternate as a diversion, when the tour allows it', () => {

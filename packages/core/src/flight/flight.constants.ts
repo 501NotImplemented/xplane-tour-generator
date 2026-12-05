@@ -89,6 +89,8 @@ export const TrackPointField = {
   groundSpeedKnots: 4,
   headingTrue: 5,
   onGround: 6,
+  /** Absent in flights recorded before Phase 3. */
+  indicatedAirspeedKnots: 7,
 } as const;
 
 /** Decimals kept per stored value: about 1 m of position. */
@@ -109,8 +111,36 @@ export const ValidationRule = {
   pause: 'pause',
   timeAcceleration: 'time-acceleration',
   replay: 'replay',
+  // Phase 3: checked only when the tour or the leg sets them.
+  diversion: 'diversion',
+  altitudeBand: 'altitude-band',
+  speedLimit: 'speed-limit',
+  departureWindow: 'departure-window',
+  timeLimit: 'time-limit',
+  touchdownRate: 'touchdown-rate',
+  waypoints: 'waypoints',
+  routeString: 'route-string',
+  flightRules: 'flight-rules',
+  validity: 'validity',
+  allowedAircraft: 'allowed-aircraft',
 } as const;
 export type ValidationRule = (typeof ValidationRule)[keyof typeof ValidationRule];
+
+/** Leg rules (Phase 3): first values, to be tuned on recorded flights. */
+export const RuleLimit = {
+  /** Track closer than this to the leg's airports is climb or descent, not cruise, NM. */
+  cruiseExcludeNm: 10,
+  /** Slack on an altitude band, feet. */
+  altitudeToleranceFeet: 200,
+  /** Slack on a speed limit, knots. */
+  speedToleranceKnots: 5,
+  /** A rule is broken when the track stays outside it this long, seconds. */
+  breakSeconds: 20,
+  /** A waypoint without its own radius is passed within this distance, NM. */
+  waypointRadiusNm: 2,
+  /** The track segment shown for a touchdown: this long before it, seconds. */
+  touchdownSegmentSeconds: 10,
+} as const;
 
 export const RuleOutcome = {
   pass: 'pass',

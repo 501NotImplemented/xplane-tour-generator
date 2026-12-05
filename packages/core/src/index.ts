@@ -36,5 +36,6 @@ export * from './flight/flight.constants';
 export * from './flight/flight-types';
 export * from './flight/flight-recorder';
 export * from './flight/leg-validation';
+export * from './flight/leg-rules';
 export * from './flight/init-flight';
 export * from './flight/xplane-logbook';

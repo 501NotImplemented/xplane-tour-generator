@@ -27,7 +27,9 @@ const NotFoundCode = 'ENOENT';
 const MaxText = 512;
 const MaxEvents = 10_000;
 const MaxTrackPoints = 200_000;
-const TrackTupleLength = 7;
+/** Seven values; an eighth, indicated airspeed, since Phase 3. */
+const TrackTupleMinLength = 7;
+const TrackTupleMaxLength = 8;
 const DefaultListLimit = 50;
 const MaxListLimit = 500;
 const MaxLatitude = 90;
@@ -56,6 +58,7 @@ const LegValidationSchema = z.object({
         rule: z.enum(values(ValidationRule)),
         outcome: z.enum(values(RuleOutcome)),
         detail: Text.nullable(),
+        segment: z.object({ fromSeconds: z.number(), toSeconds: z.number() }).exactOptional(),
       }),
     )
     .max(Object.keys(ValidationRule).length),
@@ -87,6 +90,7 @@ export const FlightSchema = z.object({
         seconds: z.number().exactOptional(),
         rate: z.number().exactOptional(),
         distanceNm: z.number().exactOptional(),
+        sinkRateFpm: z.number().exactOptional(),
         latitude: z.number().exactOptional(),
         longitude: z.number().exactOptional(),
       }),
@@ -96,7 +100,8 @@ export const FlightSchema = z.object({
     .array(
       z
         .array(z.number())
-        .length(TrackTupleLength)
+        .min(TrackTupleMinLength)
+        .max(TrackTupleMaxLength)
         .transform((point) => point as unknown as FlightRecord['track'][number]),
     )
     .max(MaxTrackPoints),

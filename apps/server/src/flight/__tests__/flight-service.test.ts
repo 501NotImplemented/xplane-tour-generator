@@ -34,13 +34,16 @@ const baseTour = {
   name: 'Test tour',
   stops: [A, B, C],
   legs: [
-    { from: 'AAAA', to: 'BBBB', alternates: [] },
-    { from: 'BBBB', to: 'CCCC', alternates: [] },
+    { from: 'AAAA', to: 'BBBB', alternates: [], waypoints: [], rules: null },
+    { from: 'BBBB', to: 'CCCC', alternates: [], waypoints: [], rules: null },
   ],
   rules: {
     legOrder: LegOrder.inOrder,
     diversion: { allowed: true, credit: 'completed' },
     teleportDetection: true,
+    flightRules: 'any',
+    validity: null,
+    allowedAircraft: null,
   },
   progress: {
     status: TourStatus.planned,

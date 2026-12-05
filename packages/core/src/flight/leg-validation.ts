@@ -11,13 +11,14 @@
  * - full stop: it ended stopped on the ground, not in a touch-and-go;
  * - leg order: in-order tours fly the next open leg;
  * - teleport: no position jump (fails the leg when the tour detects them);
- * - pause, time acceleration, replay: noted, never failing (MVP).
+ * - pause, time acceleration, replay: noted, never failing (MVP);
+ * - the extended rules the tour or the leg sets (Phase 3, leg-rules.ts).
  *
  * Every rule is listed with its outcome, so a result explains itself.
  * Validation is honest and explainable, not cheat-proof (section 11).
  */
 import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
-import { LegOrder, TourStatus } from '../tour/tour.constants';
+import { DiversionCredit, LegOrder, TourStatus } from '../tour/tour.constants';
 import type { Tour, TourLeg, TourProgress } from '../tour/tour-types';
 import {
   AirportMatchRadiusNm,
@@ -29,6 +30,7 @@ import {
   ValidationRule,
 } from './flight.constants';
 import type { FlightRecord, LegProgress, LegValidation, RuleResult } from './flight-types';
+import { checkExtendedRules, effectiveDiversion } from './leg-rules';
 
 const near = (a: GeoPoint, b: GeoPoint): boolean =>
   greatCircleDistanceNm(a, b) <= AirportMatchRadiusNm;
@@ -117,7 +119,7 @@ export function validateLeg(flight: FlightRecord, tour: Tour, legIndex: number):
   } else if (near(arrival, to)) {
     rule(ValidationRule.destination, RuleOutcome.pass, to.ident);
   } else {
-    const alternate = tour.rules.diversion.allowed
+    const alternate = effectiveDiversion(tour, legIndex).allowed
       ? leg.alternates.find((candidate) => near(arrival, candidate))
       : undefined;
     if (alternate === undefined)
@@ -125,6 +127,10 @@ export function validateLeg(flight: FlightRecord, tour: Tour, legIndex: number):
     else {
       diversionTo = alternate.ident;
       rule(ValidationRule.destination, RuleOutcome.pass, alternate.ident);
+      // The author asks for the leg to be flown again after a diversion.
+      if (effectiveDiversion(tour, legIndex).credit === DiversionCredit.refly) {
+        rule(ValidationRule.diversion, RuleOutcome.fail, DiversionCredit.refly);
+      }
     }
   }
 
@@ -164,6 +170,7 @@ export function validateLeg(flight: FlightRecord, tour: Tour, legIndex: number):
     const any = events(kind).length > 0;
     rule(name, any ? RuleOutcome.noted : RuleOutcome.pass, any ? `${Math.round(seconds)} s` : null);
   }
+  rules.push(...checkExtendedRules(flight, tour, legIndex));
 
   const failed = rules.some((result) => result.outcome === RuleOutcome.fail);
   return {
