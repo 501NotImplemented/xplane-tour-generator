@@ -73,6 +73,28 @@ describe('airport about', () => {
     expect(about.place).toMatchObject({ title: 'Варшава', language: 'uk' });
   });
 
+  it('gives no text for an article only in another language', async () => {
+    const about = await findAirportAbout(
+      {
+        ident: 'EPBC',
+        icaoCode: 'EPBC',
+        wikipediaLink: 'https://pl.wikipedia.org/wiki/Lotnisko_Warszawa-Babice',
+      },
+      'uk',
+      vi.fn(async (url: string) => {
+        const asked = new URL(url);
+        if (asked.searchParams.get('ids') === 'Q1')
+          return {
+            entities: { Q1: { sitelinks: { plwiki: { title: 'Lotnisko' } }, claims: {} } },
+          };
+        if (asked.searchParams.get('prop') === 'pageprops')
+          return { query: { pages: [{ pageprops: { wikibase_item: 'Q1' } }] } };
+        throw new Error(`unexpected ${url}`);
+      }),
+    );
+    expect(about).toEqual({ airport: null, place: null });
+  });
+
   it('finds the item by ICAO code without a link', async () => {
     const about = await findAirportAbout(
       { ident: 'EPBC', icaoCode: null, wikipediaLink: null },
@@ -109,8 +131,8 @@ describe('airport about', () => {
   });
 
   it('orders languages and cuts long text at a sentence', () => {
-    expect(languagesFor('uk', 'pl')).toEqual(['uk', 'en', 'pl']);
-    expect(languagesFor('en', 'en')).toEqual(['en']);
+    expect(languagesFor('uk')).toEqual(['uk', 'en']);
+    expect(languagesFor('en')).toEqual(['en']);
     const long = `${'Word '.repeat(150)}end. ${'More '.repeat(100)}`;
     expect(shortened(long).endsWith('end.')).toBe(true);
   });

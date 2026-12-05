@@ -4,8 +4,9 @@
  *
  * The airport's Wikidata item comes from its Wikipedia link (OurAirports)
  * or, without one, from its ICAO code (Wikidata P239). The text is the
- * opening of the item's article in the UI language, else English, else the
- * linked language. The place is the item's "place served by transport hub"
+ * opening of the item's article in the UI language, else English; an
+ * article only in another language (a German-only airfield) gives no text,
+ * since nothing is translated. The place is the item's "place served by transport hub"
  * (P931), told the same way. Only what Wikipedia has is shown: nothing is
  * made up, and an airport without an article has no text.
  */
@@ -98,9 +99,9 @@ async function item(fetchJson: FetchJson, id: string): Promise<Item | undefined>
   return { sitelinks, served };
 }
 
-/** The languages to tell in, best first, without repeats. */
-export function languagesFor(uiLanguage: string, linked: string | undefined): string[] {
-  return [...new Set([uiLanguage, FallbackLanguage, ...(linked === undefined ? [] : [linked])])];
+/** The languages to tell in, best first, without repeats: the reader's, then English. */
+export function languagesFor(uiLanguage: string): string[] {
+  return [...new Set([uiLanguage, FallbackLanguage])];
 }
 
 /** The opening sentences of an article, cut at a sentence end. */
@@ -153,9 +154,6 @@ export async function findAirportAbout(
   uiLanguage: string,
   fetchJson: FetchJson,
 ): Promise<AirportAbout> {
-  const linked = airport.wikipediaLink === null ? undefined : articleOf(airport.wikipediaLink)?.api;
-  const linkedLanguage =
-    linked === undefined ? undefined : /^https:\/\/([a-z-]+)\./.exec(linked)?.[1];
   const icao = airport.icaoCode ?? (IcaoCode.test(airport.ident) ? airport.ident : null);
   const id =
     (airport.wikipediaLink === null
@@ -165,7 +163,7 @@ export async function findAirportAbout(
   if (id === undefined) return { airport: null, place: null };
   const found = await item(fetchJson, id);
   if (found === undefined) return { airport: null, place: null };
-  const languages = languagesFor(uiLanguage, linkedLanguage);
+  const languages = languagesFor(uiLanguage);
   const about = await extractOf(fetchJson, found, languages);
   const served = found.served === undefined ? undefined : await item(fetchJson, found.served);
   const place = served === undefined ? null : await extractOf(fetchJson, served, languages);
