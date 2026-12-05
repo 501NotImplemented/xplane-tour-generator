@@ -76,7 +76,7 @@ export type AirportMapPoint = readonly [
 ];
 
 /** Bits of AirportMapPoint's flags. */
-export const AirportMapFlag = { closed: 1, installed: 2, scheduled: 4 } as const;
+export const AirportMapFlag = { closed: 1, installed: 2, scheduled: 4, gateway3d: 8 } as const;
 
 /** The map endpoint's address for these filters. */
 export function airportMapUrl(filters: AirportSearchFilters = {}): string {

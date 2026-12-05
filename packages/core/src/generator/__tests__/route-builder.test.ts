@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { AircraftClassId, AircraftClasses } from '../generator.constants';
+import { AircraftClassId, AircraftClasses, SceneryValue } from '../generator.constants';
 import { WarningCode, type GeneratorAirport } from '../generator-types';
-import { buildRoute, routeContext } from '../route-builder';
+import { buildRoute, routeContext, sceneryValue } from '../route-builder';
 
 function field(
   ident: string,
@@ -41,6 +41,13 @@ const context = routeContext({
 const codes = (route: GeneratorAirport[]) => buildRoute(route, context).warnings;
 
 describe('route builder', () => {
+  it('values custom scenery above Gateway 3D, and both above none', () => {
+    expect(sceneryValue({ installedScenery: true, gateway3d: true })).toBe(SceneryValue.installed);
+    expect(sceneryValue({ installedScenery: false, gateway3d: true })).toBe(SceneryValue.gateway3d);
+    expect(sceneryValue({ installedScenery: false })).toBe(SceneryValue.none);
+    expect(SceneryValue.installed).toBeGreaterThan(SceneryValue.gateway3d);
+  });
+
   it('works out legs, times and alternates for any list of airports', () => {
     const route = buildRoute([a, far, a], context);
     expect(route.legs.map((leg) => [leg.from, leg.to])).toEqual([

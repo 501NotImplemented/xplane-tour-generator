@@ -5,6 +5,7 @@ import {
   AircraftClasses,
   CommonKey,
   GeneratorProblem,
+  LandingSource,
   RouteTopology,
   TestPresetId,
   TestPresets,
@@ -19,6 +20,7 @@ import {
   defaultTourDescription,
   defaultTourName,
   fromPreset,
+  lastLandingText,
   problemKey,
   routeStops,
   toRequestBody,
@@ -36,6 +38,28 @@ function present<T>(value: T | undefined): T {
 }
 
 describe('generator form', () => {
+  it('avoids the visited airports only when asked to', () => {
+    const visited = ['EDFE', 'EDFM'];
+    expect(toRequestBody(DefaultGeneratorForm, null, visited).avoided).toBeUndefined();
+    expect(
+      toRequestBody({ ...DefaultGeneratorForm, avoidVisited: true }, null, visited).avoided,
+    ).toEqual(visited);
+    expect(toRequestBody({ ...DefaultGeneratorForm, avoidVisited: true }, null).avoided).toBe(
+      undefined,
+    );
+  });
+
+  it('says where the last landing was and how it is known', () => {
+    expect(
+      lastLandingText(
+        { ident: 'EDFE', at: '2027-06-16T18:00:00.000Z', source: LandingSource.recorder },
+        t,
+      ),
+    ).toBe(
+      `${CommonKey.generatorContinueHint} ${JSON.stringify({ ident: 'EDFE', date: '2027-06-16', source: CommonKey.generatorSourceRecorder })}`,
+    );
+  });
+
   it('sends a loop without destination, seed or countries when none are given', () => {
     const body = toRequestBody(
       { ...DefaultGeneratorForm, departure: ' edfe ', destination: 'EDDF' },

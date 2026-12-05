@@ -52,7 +52,7 @@ export const DefaultSearchLimit = 20;
 
 const SummaryColumns = `a.ident, a.kind, a.name, a.latitude, a.longitude, a.icao_code, a.iata_code,
   a.country_code, coalesce(a.country_name, c.name) AS country_name, a.iso_country, a.city,
-  a.closed, a.longest_runway_m, a.installed_scenery, o.type AS airport_type,
+  a.closed, a.longest_runway_m, a.installed_scenery, a.gateway_3d, o.type AS airport_type,
   coalesce(o.scheduled_service, 0) AS scheduled_service`;
 /** Joins SummaryColumns needs; `a` is the airport. */
 const SummaryJoins = `LEFT JOIN ourairports o ON o.id = a.ourairports_id
@@ -163,7 +163,7 @@ export class AirportDatabase {
     const filter = filterSql(filters);
     const rows = this.database
       .prepare(
-        `SELECT a.ident, a.longitude, a.latitude, a.kind, a.closed, a.installed_scenery,
+        `SELECT a.ident, a.longitude, a.latitude, a.kind, a.closed, a.installed_scenery, a.gateway_3d,
                 coalesce(o.scheduled_service, 0) AS scheduled, a.longest_runway_m, o.type
          FROM airports a ${SummaryJoins}
          WHERE a.effective = 1 ${filter.sql}`,
@@ -176,6 +176,7 @@ export class AirportDatabase {
       row.kind,
       (row.closed ? AirportMapFlag.closed : 0) |
         (row.installed_scenery ? AirportMapFlag.installed : 0) |
+        (row.gateway_3d ? AirportMapFlag.gateway3d : 0) |
         (row.scheduled ? AirportMapFlag.scheduled : 0),
       row.longest_runway_m === null ? null : Math.round(row.longest_runway_m),
       row.type,
@@ -203,7 +204,7 @@ export class AirportDatabase {
     const rows = this.database
       .prepare(
         `SELECT a.id, a.ident, a.name, a.latitude, a.longitude, a.elevation_ft, a.kind, a.closed,
-                a.iso_country, a.installed_scenery, o.type AS airport_type,
+                a.iso_country, a.installed_scenery, a.gateway_3d, o.type AS airport_type,
                 coalesce(o.scheduled_service, 0) AS scheduled_service,
                 o.name AS ourairports_name, o.keywords
          FROM airports a LEFT JOIN ourairports o ON o.id = a.ourairports_id
@@ -221,6 +222,7 @@ export class AirportDatabase {
       airportType: row.airport_type,
       scheduledService: row.scheduled_service === 1,
       installedScenery: row.installed_scenery === 1,
+      gateway3d: row.gateway_3d === 1,
       military: isMilitaryAirfield(row.ident, [row.name, row.ourairports_name, row.keywords]),
       elevationFeet: row.elevation_ft,
       runways: runways.get(row.id) ?? [],
@@ -353,7 +355,9 @@ export class AirportDatabase {
           WHERE rank = 1);
         UPDATE airports SET installed_scenery = ident IN (
           SELECT a.ident FROM airports a JOIN data_sources s ON s.id = a.source_id
-          WHERE s.kind = 'custom' OR a.gui_label = '3D');`);
+          WHERE s.kind = 'custom');
+        UPDATE airports SET gateway_3d = ident IN (
+          SELECT ident FROM airports WHERE gui_label = '3D');`);
       this.linkOurAirports();
       database.exec('COMMIT');
       return { removedSources };
@@ -517,6 +521,7 @@ interface PoolRow {
   closed: number;
   iso_country: string | null;
   installed_scenery: number;
+  gateway_3d: number;
   airport_type: string | null;
   scheduled_service: number;
   ourairports_name: string | null;
@@ -530,6 +535,7 @@ interface MapRow {
   kind: string;
   closed: number;
   installed_scenery: number;
+  gateway_3d: number;
   scheduled: number;
   longest_runway_m: number | null;
   type: string | null;
@@ -629,6 +635,7 @@ interface SummaryRow {
   closed: number;
   longest_runway_m: number | null;
   installed_scenery: number;
+  gateway_3d: number;
   airport_type: string | null;
   scheduled_service: number;
 }
@@ -670,6 +677,7 @@ function toSummary(row: SummaryRow): AirportSummary {
     closed: row.closed !== 0,
     longestRunwayMeters: row.longest_runway_m,
     installedScenery: row.installed_scenery !== 0,
+    gateway3d: row.gateway_3d !== 0,
   };
 }
 

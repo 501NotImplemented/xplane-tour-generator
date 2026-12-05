@@ -244,6 +244,18 @@ export const Migrations: readonly Migration[] = [
       UPDATE data_sources SET modified_ms = -1;
     `,
   },
+  {
+    version: 5,
+    description: 'Gateway 3D scenery apart from installed custom scenery (Phase 2)',
+    sql: `
+      ALTER TABLE airports ADD COLUMN gateway_3d INTEGER NOT NULL DEFAULT 0;
+      UPDATE airports SET gateway_3d = ident IN (
+        SELECT ident FROM airports WHERE gui_label = '3D');
+      UPDATE airports SET installed_scenery = ident IN (
+        SELECT a.ident FROM airports a JOIN data_sources s ON s.id = a.source_id
+        WHERE s.kind = 'custom');
+    `,
+  },
 ];
 
 /** Brings the database up to the newest schema; returns the version reached. */

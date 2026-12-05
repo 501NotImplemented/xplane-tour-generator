@@ -18,16 +18,21 @@ import {
   RecorderState,
   FlightRecorder,
   greatCircleDistanceNm,
+  lastLanding,
   legProgressOf,
   matchLeg,
+  matchLogbook,
   recordLegResult,
   selfReportedLeg,
   startTour,
   validateLeg,
+  visitedAirports,
   type FlightPlace,
   type FlightRecord,
   type FlightSample,
   type FlightSummary,
+  type LogbookEntry,
+  type PilotHistory,
   type RecorderStatus,
   type Tour,
   type XPlaneAircraft,
@@ -42,6 +47,8 @@ const DegreesPerNm = 1 / NmPerDegree;
 /** The current flight's distance is shown to a tenth of a NM. */
 const DistanceTenths = 10;
 const UserAircraftIndex = 0;
+/** Recorded flights that count for the visited airports. */
+const HistoryFlights = 500;
 
 export const FlightServiceErrorCode = {
   noSuchTour: 'no-such-tour',
@@ -80,6 +87,13 @@ export interface FlightServiceOptions {
   readonly application: string;
   readonly now: () => Date;
   readonly logger: Logger;
+  /** X-Plane's logbooks; absent: none read. `changed`: the files differ from the last read. */
+  readonly logbook?: () => Promise<{
+    readonly entries: readonly LogbookEntry[];
+    readonly changed: boolean;
+  }>;
+  /** A tour's progress changed without the UI asking (logbook matches). */
+  readonly onTourChanged?: (tour: Tour) => void;
   /** The recorder status changed: tell the UI (and the tray). */
   readonly onChanged: (status: RecorderStatus) => void;
 }
@@ -204,6 +218,7 @@ export class FlightService {
     }
     await this.options.flights.setActiveTour(tourId);
     this.activeTourId = tourId;
+    if (tourId !== null) await this.matchLogbook(true);
     this.changed();
     return this.status();
   }
@@ -222,6 +237,38 @@ export class FlightService {
     );
     await this.options.tours.update(updated);
     return updated;
+  }
+
+  /** Visited airports and the last landing, from X-Plane's logbook and the recorder. */
+  async pilotHistory(): Promise<PilotHistory> {
+    const entries = (await this.readLogbook()).entries;
+    const flights = await this.options.flights.list(HistoryFlights);
+    return {
+      visited: visitedAirports(entries, flights),
+      lastLanding: lastLanding(entries, flights),
+      logbookFlights: entries.length,
+    };
+  }
+
+  /**
+   * Matches the active tour's open legs to X-Plane's logbook (Evidence
+   * "matched"). Quiet unless the logbook changed or `always`; returns the
+   * tour when its progress changed.
+   */
+  async matchLogbook(always = false): Promise<Tour | undefined> {
+    const read = await this.readLogbook();
+    if ((!read.changed && !always) || this.activeTourId === null) return undefined;
+    const tour = await this.options.tours.get(this.activeTourId);
+    if (tour === undefined) return undefined;
+    const matched = matchLogbook(tour, read.entries, this.options.now());
+    if (matched === tour) return undefined;
+    await this.options.tours.update(matched);
+    this.options.logger.info(
+      { tour: tour.id, legs: matched.progress.completedLegs.length },
+      'legs matched to the X-Plane logbook',
+    );
+    this.options.onTourChanged?.(matched);
+    return matched;
   }
 
   listFlights(limit?: number): Promise<FlightSummary[]> {
@@ -300,6 +347,16 @@ export class FlightService {
       'flight recorded',
     );
     this.changed();
+  }
+
+  private async readLogbook(): Promise<{ entries: readonly LogbookEntry[]; changed: boolean }> {
+    if (this.options.logbook === undefined) return { entries: [], changed: false };
+    try {
+      return await this.options.logbook();
+    } catch (error) {
+      this.options.logger.warn({ err: error }, 'the X-Plane logbook could not be read');
+      return { entries: [], changed: false };
+    }
   }
 
   private async tour(id: string): Promise<Tour> {

@@ -12,6 +12,7 @@ import {
   ClosedAirspaceCountries,
   GeneratorLimit,
   ScoreScale,
+  SceneryValue,
   ScoreWeight,
   SizeBuckets,
   type AircraftClass,
@@ -60,6 +61,14 @@ export interface RouteContextOptions {
 }
 
 /** A context that works variation and alternates out once per airport. */
+/** Custom scenery counts fully, Gateway 3D partly (SceneryValue). */
+export function sceneryValue(
+  airport: Pick<GeneratorAirport, 'installedScenery' | 'gateway3d'>,
+): number {
+  if (airport.installedScenery) return SceneryValue.installed;
+  return airport.gateway3d === true ? SceneryValue.gateway3d : SceneryValue.none;
+}
+
 export function routeContext(options: RouteContextOptions): RouteContext {
   const { aircraft, plannedAt } = options;
   const variations = new Map<string, number>();
@@ -198,7 +207,7 @@ export function score(
     surfaces.size / Math.min(SurfaceVarietyCap, airports.length),
     sizes.size / Math.min(SizeVarietyCap, airports.length),
   ]);
-  const scenery = mean(airports.map((airport) => (airport.installedScenery ? 1 : 0)));
+  const scenery = mean(airports.map(sceneryValue));
   const gaSuitability = context.avoidHubs
     ? mean(airports.map((airport) => (isHub(airport) || airport.scheduledService ? 0 : 1)))
     : 1;

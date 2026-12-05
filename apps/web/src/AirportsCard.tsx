@@ -167,6 +167,9 @@ export function AirportsCard({
             {airport.installedScenery && (
               <span className="installed"> · {t(CommonKey.airportsInstalled)}</span>
             )}
+            {airport.gateway3d && !airport.installedScenery && (
+              <span className="muted"> · {t(CommonKey.airportsGateway3d)}</span>
+            )}
             {airport.closed && <span className="error"> · {t(CommonKey.airportsClosed)}</span>}
           </li>
         ))}

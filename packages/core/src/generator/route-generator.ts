@@ -93,7 +93,8 @@ export function generateRoutes(
   const maxTotalNm = request.maxTotalNm ?? Number.POSITIVE_INFINITY;
   const radius = destination === undefined ? request.maxRadiusNm : undefined;
   const reach = reachOf(departure, destination, Math.min((stops + 1) * legMax, maxTotalNm), radius);
-  const regional = usable.filter((airport) => reach(airport, 0));
+  const avoided = new Set((request.avoided ?? []).map((ident) => ident.toUpperCase()));
+  const regional = usable.filter((airport) => reach(airport, 0) && !avoided.has(airport.ident));
   const alternatePool = usable.filter((airport) => reach(airport, aircraft.diversionNm));
 
   const basePlan = {
@@ -184,6 +185,7 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
   let flown = 0;
   const middle = (legMin + legMax) * Half;
   const halfRange = Math.max((legMax - legMin) * Half, 1);
+  const preferred = new Set((plan.request.preferred ?? []).map((ident) => ident.toUpperCase()));
 
   for (let stop = 0; stop < stops; stop += 1) {
     const current = route[route.length - 1] as GeneratorAirport;
@@ -205,7 +207,12 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
       choices,
       ({ airport, leg }) =>
         (ChoiceWeight.floor + Math.max(0, 1 - Math.abs(leg - middle) / halfRange)) *
-        (airport.installedScenery ? ChoiceWeight.installedScenery : 1),
+        (airport.installedScenery
+          ? ChoiceWeight.installedScenery
+          : airport.gateway3d === true
+            ? ChoiceWeight.gateway3d
+            : 1) *
+        (preferred.has(airport.ident) ? ChoiceWeight.preferred : 1),
       random,
     );
     if (pick === undefined) return undefined;

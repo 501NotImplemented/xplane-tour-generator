@@ -8,3 +8,4 @@ export * from './plugin-messages';
 export * from './dataref-registry';
 export * from './installation';
 export * from './scenery-packs';
+export * from './ukrainian-airfields';

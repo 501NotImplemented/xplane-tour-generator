@@ -454,7 +454,7 @@ export class TourApi {
       if (airport.name !== stop.name) {
         warnings.push({ code: ImportWarningCode.airportRenamed, ident: stop.ident });
       }
-      if (!airport.installedScenery) {
+      if (!airport.installedScenery && !airport.gateway3d) {
         warnings.push({ code: ImportWarningCode.noScenery, ident: stop.ident });
       }
     }

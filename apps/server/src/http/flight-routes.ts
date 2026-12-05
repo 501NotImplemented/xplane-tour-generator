@@ -96,6 +96,7 @@ export function registerFlightRoutes(app: HttpApp, flights: FlightService): void
       (input) => flights.flight(input.id),
     ),
   );
+  app.get(ApiPath.pilotHistory, async () => flights.pilotHistory());
   app.post(
     ApiPath.tourLegSelfReport,
     handle(

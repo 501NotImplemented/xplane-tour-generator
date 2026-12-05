@@ -52,6 +52,12 @@ export const SettingsSchema = z.object({
       pluginLinkToken: z.string().nullable().default(null),
     })
     .prefault({}),
+  sources: z
+    .object({
+      /** The `XPlaneUkrainianAirfields` repository folder; null: not used. */
+      ukrainianAirfields: z.string().nullable().default(null),
+    })
+    .prefault({}),
 });
 export type Settings = z.infer<typeof SettingsSchema>;
 

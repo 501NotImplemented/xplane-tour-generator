@@ -124,6 +124,18 @@ const generatorFields = {
     .describe('Loop only: farthest stop from the base, NM'),
   countries: z.array(CountryCode).max(ApiLimit.maxListItems).optional(),
   excluded: z.array(Ident).max(ApiLimit.maxExcluded).optional().describe('Airports never to use'),
+  avoided: z
+    .array(Ident)
+    .max(ApiLimit.maxAvoided)
+    .optional()
+    .describe(
+      'Airports not to stop at (already visited); still fine as departure, destination or alternate',
+    ),
+  preferred: z
+    .array(Ident)
+    .max(ApiLimit.maxAvoided)
+    .optional()
+    .describe('Airports to prefer as stops (a preset source such as the Ukrainian airfields)'),
   candidates: z.number().int().min(1).max(GeneratorLimit.maxCandidates).optional(),
 };
 

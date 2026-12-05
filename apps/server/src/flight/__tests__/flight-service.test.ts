@@ -6,7 +6,10 @@ import os from 'node:os';
 import path from 'node:path';
 import pino from 'pino';
 import {
+  Evidence,
   KnotsPerMeterPerSecond,
+  parseXPlaneLogbook,
+  type LogbookEntry,
   LegOrder,
   LegOutcome,
   RecorderState,
@@ -64,8 +67,12 @@ afterEach(async () => {
 });
 
 let ids = 0;
-function service(airports: readonly (typeof A)[] = [A, B, C]) {
+function service(
+  airports: readonly (typeof A)[] = [A, B, C],
+  logbook?: () => Promise<{ entries: readonly LogbookEntry[]; changed: boolean }>,
+) {
   return new FlightService({
+    ...(logbook === undefined ? {} : { logbook }),
     flights: new FlightLibrary(directory),
     tours: {
       get: async (id) => tours.get(id),
@@ -206,5 +213,41 @@ describe('FlightService', () => {
     await expect(
       target.setActiveTour('22222222-2222-4222-8222-222222222222'),
     ).rejects.toMatchObject({ code: FlightServiceErrorCode.noSuchTour });
+  });
+
+  it('gives the visited airports and the last landing from the logbook and the recorder', async () => {
+    const entries = parseXPlaneLogbook(
+      '2 270614  EDFE  EDFM   1   0.5   0.5   0.0   0.0   D-EABC  C172',
+    );
+    const target = service([A, B, C], async () => ({ entries, changed: false }));
+    flyNorth(target, A, 12);
+    await target.settled();
+    expect(await target.pilotHistory()).toEqual({
+      visited: ['AAAA', 'BBBB', 'EDFE', 'EDFM'],
+      lastLanding: expect.objectContaining({ ident: 'BBBB', source: 'recorder' }),
+      logbookFlights: 1,
+    });
+    expect((await service().pilotHistory()).logbookFlights).toBe(0);
+  });
+
+  it('matches the active tour to new logbook lines, once', async () => {
+    const entries = parseXPlaneLogbook(
+      '2 270615  AAAA  BBBB   1   0.5   0.5   0.0   0.0   D-EABC  C172',
+    );
+    let changed = false;
+    const target = service([A, B, C], async () => ({ entries, changed }));
+    await target.setActiveTour(TourId);
+    expect(tours.get(TourId)?.progress.legs).toEqual([
+      expect.objectContaining({ index: 0, evidence: Evidence.matched }),
+    ]);
+    changed = true;
+    expect(await target.matchLogbook()).toBeUndefined();
+  });
+
+  it('keeps going when the logbook cannot be read', async () => {
+    const target = service([A, B, C], async () => {
+      throw new Error('locked');
+    });
+    expect((await target.pilotHistory()).visited).toEqual([]);
   });
 });

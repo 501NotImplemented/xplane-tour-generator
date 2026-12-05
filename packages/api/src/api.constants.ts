@@ -11,6 +11,8 @@ export const ApiLimit = {
   maxLegNm: 5000,
   maxTotalNm: 50_000,
   maxExcluded: 200,
+  /** Visited airports a request may avoid. */
+  maxAvoided: 5000,
   maxAlternates: 10,
   maxTourNameLength: 100,
   maxEdits: 50,

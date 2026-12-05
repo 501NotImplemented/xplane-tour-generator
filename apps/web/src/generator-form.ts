@@ -12,8 +12,12 @@ import {
   RouteTopology,
   TestPresetId,
   TourLimit,
+  LandingSource,
+  PreferredSource,
   WarningCode,
   type GeneratorRequest,
+  type LastLanding,
+  type UkrainianAirfields,
   type GeneratorRequestInput,
   type RouteCandidate,
   type RouteWarning,
@@ -38,6 +42,10 @@ export interface GeneratorForm {
   readonly allowMilitary: boolean;
   /** Stops and alternates only in the departure's country. */
   readonly sameCountry: boolean;
+  /** Stops only at airports not yet visited (X-Plane's logbook, recorded flights). */
+  readonly avoidVisited: boolean;
+  /** Prefer the airfields of the XPlaneUkrainianAirfields repository as stops. */
+  readonly preferUkrainianAirfields: boolean;
 }
 
 export const DefaultGeneratorForm: GeneratorForm = {
@@ -54,6 +62,8 @@ export const DefaultGeneratorForm: GeneratorForm = {
   allowClosed: false,
   allowMilitary: false,
   sameCountry: false,
+  avoidVisited: false,
+  preferUkrainianAirfields: false,
 };
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the field's format). */
@@ -83,6 +93,7 @@ export function fromPreset(preset: TestPreset): GeneratorForm {
     plannedAt: request.plannedAt?.slice(0, MinutePrecision) ?? '',
     allowClosed: request.allowClosed ?? false,
     sameCountry: (request.countries?.length ?? 0) > 0,
+    preferUkrainianAirfields: preset.preferredSource === PreferredSource.ukrainianAirfields,
     ...(request.avoidHubs === undefined ? {} : { avoidHubs: request.avoidHubs }),
   };
 }
@@ -92,10 +103,15 @@ const positive = (text: string): number | undefined => {
   return text.trim() !== '' && Number.isFinite(value) && value > 0 ? value : undefined;
 };
 
-/** The request for the server; `departureCountry` is needed only for `sameCountry`. */
+/**
+ * The request for the server; `departureCountry` is needed only for
+ * `sameCountry`, `visited` only for `avoidVisited`.
+ */
 export function toRequestBody(
   form: GeneratorForm,
   departureCountry: string | null | undefined,
+  visited: readonly string[] = [],
+  preferred: readonly string[] = [],
 ): GeneratorRequestInput {
   const seed = form.seed.trim();
   const destination = form.destination.trim().toUpperCase();
@@ -114,9 +130,38 @@ export function toRequestBody(
     ...(maxTotalNm === undefined ? {} : { maxTotalNm }),
     ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
     ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
+    ...(form.avoidVisited && visited.length > 0 ? { avoided: [...visited] } : {}),
+    ...(form.preferUkrainianAirfields && preferred.length > 0
+      ? { preferred: [...new Set(preferred)] }
+      : {}),
     ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
     ...(seed === '' ? {} : { seed: /^\d+$/.test(seed) ? Number(seed) : seed }),
   };
+}
+
+const DayLength = 'YYYY-MM-DD'.length;
+
+/** "824 airfields, 717 installed", or why there are none. */
+export function ukrainianAirfieldsText(source: UkrainianAirfields, t: TFunction): string {
+  if (source.repository === null) return t(CommonKey.generatorUaNoFolder);
+  if (source.problem !== null) return t(CommonKey.generatorUaNotFound);
+  return t(CommonKey.generatorUaCount, {
+    count: source.airfields.length,
+    installed: source.airfields.filter((airfield) => airfield.installed).length,
+  });
+}
+
+/** "Your last landing: EDFE, 2027-06-16 (X-Plane logbook)". */
+export function lastLandingText(landing: LastLanding, t: TFunction): string {
+  return t(CommonKey.generatorContinueHint, {
+    ident: landing.ident,
+    date: landing.at.slice(0, DayLength),
+    source: t(
+      landing.source === LandingSource.logbook
+        ? CommonKey.generatorSourceLogbook
+        : CommonKey.generatorSourceRecorder,
+    ),
+  });
 }
 
 export interface RouteStop {

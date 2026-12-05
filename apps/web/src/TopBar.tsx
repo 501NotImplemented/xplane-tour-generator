@@ -84,6 +84,15 @@ export function TopBar({
   const connected = xplane?.connected === true;
   const recording = recorder !== undefined && recorder.enabled;
   const flying = recording && recorder.state !== RecorderState.idle;
+  const simText = connected
+    ? t(CommonKey.shellSimOnline, { version: formatXPlaneVersion(xplane.xplaneVersion ?? 0) })
+    : t(CommonKey.shellSimOffline);
+  const recorderText =
+    recorder === undefined
+      ? undefined
+      : recording
+        ? t(RecorderKeys[recorder.state])
+        : t(CommonKey.shellRecOff);
   return (
     <header className="top-bar">
       <span className="brand">{Application.displayName}</span>
@@ -118,19 +127,13 @@ export function TopBar({
         type="button"
         className={`sim-status${connected ? ' connected' : ''}${flying ? ' flying' : ''}`}
         onClick={() => onSection(Section.fly)}
+        // In a narrow window only the lamp shows: the words come as a tooltip.
+        title={recorderText === undefined ? simText : `${simText} · ${recorderText}`}
       >
         <span className="lamp" aria-hidden="true" />
-        <span>
-          {connected
-            ? t(CommonKey.shellSimOnline, {
-                version: formatXPlaneVersion(xplane.xplaneVersion ?? 0),
-              })
-            : t(CommonKey.shellSimOffline)}
-        </span>
-        {recorder !== undefined && (
-          <span className="recorder-state">
-            {recording ? t(RecorderKeys[recorder.state]) : t(CommonKey.shellRecOff)}
-          </span>
+        <span className="sim-text">{simText}</span>
+        {recorderText !== undefined && (
+          <span className="recorder-state sim-text">{recorderText}</span>
         )}
       </button>
       <label className="language-select">

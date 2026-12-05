@@ -22,6 +22,9 @@ export const EventStreamKeepAliveMs = 15000;
 
 export const MillisecondsPerSecond = 1000;
 
+/** How often X-Plane's logbook is checked for new lines (only its size and time are read). */
+export const LogbookPollMs = 30_000;
+
 export const FileName = {
   settings: 'settings.json',
   instance: 'instance.json',

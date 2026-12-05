@@ -237,6 +237,37 @@ describe('route generator', () => {
     }
   });
 
+  it('chooses preferred airports more often', () => {
+    const pool = grid();
+    const preferred = pool.filter((airport) => airport.ident.endsWith('-7')).map((a) => a.ident);
+    const count = (result: ReturnType<typeof generateRoutes>) =>
+      idents(result)
+        .flat()
+        .filter((ident) => preferred.includes(ident)).length;
+    let plain = 0;
+    let favoured = 0;
+    for (let seed = 1; seed <= 6; seed += 1) {
+      plain += count(generateRoutes({ ...loop, seed }, pool));
+      favoured += count(generateRoutes({ ...loop, seed, preferred }, pool));
+    }
+    expect(favoured).toBeGreaterThan(plain);
+  });
+
+  it('stops only at airports not avoided, though the base may be one', () => {
+    const pool = grid();
+    const visited = [
+      'G6-6',
+      ...pool.filter((airport) => airport.latitude < 50).map((a) => a.ident),
+    ];
+    const result = generateRoutes({ ...loop, avoided: visited }, pool);
+    expect(result.candidates.length).toBeGreaterThan(0);
+    for (const candidate of result.candidates) {
+      const stops = candidate.airports.slice(1, -1).map((airport) => airport.ident);
+      expect(stops.some((ident) => visited.includes(ident))).toBe(false);
+      expect(candidate.airports[0]?.ident).toBe('G6-6');
+    }
+  });
+
   it('leaves military airfields out unless allowed, and names them when used', () => {
     const pool = grid().map((airport, index) =>
       index % 2 === 0 && airport.ident !== 'G6-6' ? { ...airport, military: true } : airport,

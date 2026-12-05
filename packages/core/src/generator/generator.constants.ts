@@ -130,8 +130,19 @@ export const ScoreScale = 100;
  */
 export const ChoiceWeight = {
   floor: 0.15,
-  /** Bonus factor for an airport with installed scenery. */
+  /** Bonus factor for an airport with installed (custom) scenery. */
   installedScenery: 1.6,
+  /** Bonus factor for an airport with 3D Gateway scenery (shipped with X-Plane). */
+  gateway3d: 1.3,
+  /** Bonus factor for an airport of the request's preferred list. */
+  preferred: 2,
+} as const;
+
+/** What an airport's scenery adds to the scenery part of the score, 0 to 1. */
+export const SceneryValue = {
+  installed: 1,
+  gateway3d: 0.6,
+  none: 0,
 } as const;
 
 /** A point-to-point leg must bring the destination this much closer (share of the leg). */

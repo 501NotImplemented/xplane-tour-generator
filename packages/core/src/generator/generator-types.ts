@@ -25,7 +25,10 @@ export interface GeneratorAirport {
   /** OurAirports type; null when unmatched. */
   readonly airportType: string | null;
   readonly scheduledService: boolean;
+  /** A custom scenery pack has it. */
   readonly installedScenery: boolean;
+  /** 3D scenery from the Scenery Gateway, shipped with X-Plane; absent: no. */
+  readonly gateway3d?: boolean;
   /** By name and location indicator (military-airfield.ts). */
   readonly military: boolean;
   /** Field elevation from apt.dat, feet (for flight plans). */
@@ -58,6 +61,19 @@ export interface GeneratorRequest {
   /** Only these countries (ISO alpha-2) for stops and alternates. */
   readonly countries?: readonly string[];
   readonly excluded?: readonly string[];
+  /**
+   * Airports not to stop at, though they may be the departure, the
+   * destination or an alternate: the airports already visited ("only
+   * airports I have not visited"). The client sends the list, so a saved
+   * request gives the same routes again.
+   */
+  readonly avoided?: readonly string[];
+  /**
+   * Airports to prefer as stops (a preset's preferred source, such as the
+   * Ukrainian airfields repository): they are chosen more often. Sent as a
+   * list for the same reason as `avoided`.
+   */
+  readonly preferred?: readonly string[];
   readonly candidates?: number;
   readonly seed: number;
   /** Planned departure of the first leg, ISO 8601 UTC: daylight and magnetic variation. */

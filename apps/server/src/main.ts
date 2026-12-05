@@ -45,6 +45,8 @@ import path from 'node:path';
 import { AirportDatabaseService } from './airports/airport-database-service';
 import { resolveAssetPaths } from './assets';
 import { FlightService } from './flight/flight-service';
+import { XPlaneLogbookReader } from './flight/xplane-logbook-reader';
+import { UkrainianAirfieldsService } from './airports/ukrainian-airfields-service';
 import { EventHub } from './http/event-hub';
 import { createHttpServer, type HttpServer } from './http/http-server';
 import { RequestGuard } from './http/request-guard';
@@ -63,6 +65,7 @@ import {
   FirstUserArgumentIndex,
   LoopbackHost,
   SessionTokenBytes,
+  LogbookPollMs,
 } from './server.constants';
 import { SettingsStore, type Settings } from './settings';
 import { InstanceFile, handOffToRunningInstance } from './single-instance';
@@ -207,6 +210,7 @@ async function main(): Promise<void> {
     now: () => new Date(),
   });
   await xplaneService.refreshPluginState();
+  const logbookReader = new XPlaneLogbookReader(() => installationPath);
   const flightService: FlightService = new FlightService({
     flights: new FlightLibrary(path.join(directories.data, FlightFormat.folder)),
     tours,
@@ -215,12 +219,21 @@ async function main(): Promise<void> {
     application: `${Application.displayName} ${Application.version}`,
     now: () => new Date(),
     logger,
+    logbook: () => logbookReader.read(),
+    onTourChanged: (tour) => events.broadcast(ServerEvent.toursChanged, { changed: [tour.id] }),
     onChanged: (status) => {
       tray.setRecording(status.enabled);
       events.broadcast(ServerEvent.recorder, status);
     },
   });
   await flightService.load();
+  // X-Plane writes its logbook when a flight ends: look for new lines now and then.
+  const logbookTimer = setInterval(() => {
+    flightService.matchLogbook().catch((error: unknown) => {
+      logger.warn({ err: error }, 'logbook matching failed');
+    });
+  }, LogbookPollMs);
+  logbookTimer.unref();
   const airports = new AirportDatabaseService({
     databaseFile: path.join(directories.data, FileName.airportDatabase),
     xplaneRoot: installationPath,
@@ -282,6 +295,15 @@ async function main(): Promise<void> {
     xplaneStatus: () => xplane.status(),
     xplane: xplaneService,
     flights: flightService,
+    ukrainianAirfields: new UkrainianAirfieldsService({
+      repository: () => settings.sources.ukrainianAirfields,
+      saveRepository: async (folder) => {
+        settings = { ...settings, sources: { ...settings.sources, ukrainianAirfields: folder } };
+        await settingsStore.save(settings);
+      },
+      xplaneRoot: () => installationPath,
+      now: () => Date.now(),
+    }),
     airports,
     tours,
     fmsFolder: () =>
@@ -318,6 +340,7 @@ async function main(): Promise<void> {
     stopping = true;
     logger.info({ reason }, 'stopping');
     tray.stop();
+    clearInterval(logbookTimer);
     flightService.connectionLost();
     await flightService.settled();
     await pluginLink.close();

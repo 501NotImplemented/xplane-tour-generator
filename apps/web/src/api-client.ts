@@ -36,6 +36,8 @@ import {
   type FlyLegResponse,
   type LegStartsResponse,
   type LoadLegResponse,
+  type PilotHistory,
+  type UkrainianAirfields,
   type RecorderStatus,
   type Tour,
   type TourEdit,
@@ -339,6 +341,17 @@ export const api = {
 
   flight: async (id: string): Promise<FlightRecord> =>
     (await expectOk(await fetch(flightPath(id)))).json() as Promise<FlightRecord>,
+
+  /** Visited airports and the last landing (X-Plane's logbook and the recorder). */
+  pilotHistory: async (): Promise<PilotHistory> =>
+    (await expectOk(await fetch(ApiPath.pilotHistory))).json() as Promise<PilotHistory>,
+
+  /** The Ukrainian airfields repository and its airfields. */
+  ukrainianAirfields: async (): Promise<UkrainianAirfields> =>
+    (await expectOk(await fetch(ApiPath.ukrainianAirfields))).json() as Promise<UkrainianAirfields>,
+
+  setUkrainianAirfields: async (repository: string | null): Promise<UkrainianAirfields> =>
+    send('PUT', ApiPath.ukrainianAirfields, { repository }),
 
   /** Marks a leg (0-based) as flown without a recording. */
   selfReportLeg: async (tourId: string, leg: number): Promise<Tour> =>

@@ -117,6 +117,7 @@ const zhuliany: AirportSummary = {
   closed: false,
   longestRunwayMeters: 2310,
   installedScenery: true,
+  gateway3d: false,
 };
 /** Three grass strips in a row, 1.5° of longitude (about 58 NM) apart. */
 const generatorPool: GeneratorAirport[] = ['XA', 'XB', 'XC'].map((ident, index) => ({

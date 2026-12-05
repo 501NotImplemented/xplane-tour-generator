@@ -28,8 +28,10 @@ export interface AirportSummary {
   readonly closed: boolean;
   /** Longest land or water runway; null when the airport has only helipads. */
   readonly longestRunwayMeters: number | null;
-  /** A custom scenery pack has it, or X-Plane ships it with 3D Gateway scenery. */
+  /** A custom scenery pack (Custom Scenery folder) has it. */
   readonly installedScenery: boolean;
+  /** X-Plane ships it with 3D scenery from the Scenery Gateway (apt.dat `gui_label 3D`). */
+  readonly gateway3d: boolean;
 }
 
 export interface RunwayDetail {

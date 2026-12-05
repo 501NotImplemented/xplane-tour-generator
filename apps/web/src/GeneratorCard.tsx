@@ -5,7 +5,7 @@
  * The chosen candidate is drawn on the map. Choosing a test tour generates
  * it at once and scrolls to its routes.
  */
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AircraftClassId,
@@ -17,6 +17,8 @@ import {
   TourLimit,
   type GeneratorRequest,
   type GeneratorResult,
+  type PilotHistory,
+  type UkrainianAirfields,
   type Tour,
   type RouteCandidate,
   type TestPresetId,
@@ -28,6 +30,8 @@ import {
   DefaultGeneratorForm,
   PresetKeys,
   fromPreset,
+  lastLandingText,
+  ukrainianAirfieldsText,
   problemKey,
   routeStops,
   toRequestBody,
@@ -64,6 +68,32 @@ export function GeneratorCard({
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
 
   const results = useRef<HTMLDivElement>(null);
+  // Where the pilot last landed and where they have been (logbook, recorder).
+  const [history, setHistory] = useState<PilotHistory>();
+  useEffect(() => {
+    api.pilotHistory().then(setHistory, () => setHistory(undefined));
+  }, []);
+  const lastLanding = history?.lastLanding ?? null;
+  // The Ukrainian airfields repository, a preferred source of the Ukraine preset.
+  const [uaSource, setUaSource] = useState<UkrainianAirfields>();
+  const [uaFolder, setUaFolder] = useState('');
+  useEffect(() => {
+    api.ukrainianAirfields().then(
+      (source) => {
+        setUaSource(source);
+        setUaFolder(source.repository ?? '');
+      },
+      () => setUaSource(undefined),
+    );
+  }, []);
+  const saveUaFolder = async (): Promise<void> => {
+    try {
+      const source = await api.setUkrainianAirfields(uaFolder);
+      setUaSource(source);
+    } catch (failure) {
+      setError(errorText(failure, t));
+    }
+  };
 
   const generate = async (request: GeneratorForm = form): Promise<void> => {
     setBusy(true);
@@ -72,7 +102,14 @@ export function GeneratorCard({
       const departure = request.sameCountry
         ? await api.airport(request.departure.trim().toUpperCase())
         : undefined;
-      const next = await api.generateRoutes(toRequestBody(request, departure?.isoCountry));
+      // Fresh, so a flight just landed counts as visited.
+      const visited = request.avoidVisited ? (await api.pilotHistory()).visited : [];
+      const preferred = request.preferUkrainianAirfields
+        ? (await api.ukrainianAirfields()).airfields.map((airfield) => airfield.ident)
+        : [];
+      const next = await api.generateRoutes(
+        toRequestBody(request, departure?.isoCountry, visited, preferred),
+      );
       setResult(next);
       setChosen(0);
       onSelect(next.candidates[0]);
@@ -100,10 +137,17 @@ export function GeneratorCard({
   };
 
   const checkbox = (
-    key: 'avoidHubs' | 'allowClosed' | 'allowMilitary' | 'sameCountry',
+    key:
+      | 'avoidHubs'
+      | 'allowClosed'
+      | 'allowMilitary'
+      | 'sameCountry'
+      | 'avoidVisited'
+      | 'preferUkrainianAirfields',
     label: CommonKey,
+    hint?: CommonKey,
   ) => (
-    <label>
+    <label {...(hint === undefined ? {} : { title: t(hint) })}>
       <input
         type="checkbox"
         checked={form[key]}
@@ -160,6 +204,16 @@ export function GeneratorCard({
             onChange={(event) => update({ departure: event.target.value })}
           />
         </label>
+        {lastLanding !== null && (
+          <button
+            type="button"
+            className="link"
+            title={lastLandingText(lastLanding, t)}
+            onClick={() => update({ departure: lastLanding.ident })}
+          >
+            {t(CommonKey.generatorContinueFrom, { ident: lastLanding.ident })}
+          </button>
+        )}
         {pointToPoint && (
           <label>
             {t(CommonKey.generatorDestination)}{' '}
@@ -181,7 +235,7 @@ export function GeneratorCard({
             onChange={(event) => update({ stops: Number(event.target.value) })}
           />
         </label>
-        <label>
+        <label className="aircraft-field">
           {t(CommonKey.generatorAircraft)}{' '}
           <select
             value={form.aircraftClass}
@@ -226,14 +280,47 @@ export function GeneratorCard({
             />
           </label>
         )}
-        <label title={t(CommonKey.generatorSeedHint)}>
+        <label className="seed-field">
           {t(CommonKey.generatorSeed)}{' '}
-          <input value={form.seed} onChange={(event) => update({ seed: event.target.value })} />
+          <input
+            value={form.seed}
+            aria-describedby="seed-hint"
+            onChange={(event) => update({ seed: event.target.value })}
+          />
+          <small id="seed-hint" className="field-hint">
+            {t(CommonKey.generatorSeedHint)}
+          </small>
         </label>
         {checkbox('avoidHubs', CommonKey.generatorAvoidHubs)}
         {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
         {checkbox('allowMilitary', CommonKey.generatorAllowMilitary)}
         {checkbox('sameCountry', CommonKey.generatorSameCountry)}
+        {checkbox(
+          'avoidVisited',
+          CommonKey.generatorAvoidVisited,
+          CommonKey.generatorAvoidVisitedHint,
+        )}
+        {checkbox('preferUkrainianAirfields', CommonKey.generatorPreferUa)}
+        {form.preferUkrainianAirfields && uaSource !== undefined && (
+          <div className="ua-source">
+            <p className={uaSource.problem === null ? 'muted' : 'warning-text'}>
+              {ukrainianAirfieldsText(uaSource, t)}
+            </p>
+            {(uaSource.repository === null || uaSource.problem !== null) && (
+              <span className="ua-folder">
+                <input
+                  aria-label={t(CommonKey.generatorUaFolder)}
+                  placeholder={t(CommonKey.generatorUaFolder)}
+                  value={uaFolder}
+                  onChange={(event) => setUaFolder(event.target.value)}
+                />{' '}
+                <button type="button" onClick={() => void saveUaFolder()}>
+                  {t(CommonKey.generatorUaSave)}
+                </button>
+              </span>
+            )}
+          </div>
+        )}
         <button type="submit" className="primary" disabled={busy}>
           {busy ? t(CommonKey.generatorGenerating) : t(CommonKey.generatorGenerate)}
         </button>

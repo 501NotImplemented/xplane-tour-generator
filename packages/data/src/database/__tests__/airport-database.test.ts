@@ -3,6 +3,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
+import { AirportMapFlag } from '@xtour/core';
 import type { AptAirport } from '../../apt-dat/apt-dat-types';
 import type { OurAirport } from '../../ourairports/ourairports';
 import { AirportDatabase, type DataSourceFile } from '../airport-database';
@@ -266,11 +267,11 @@ describe('AirportDatabase', () => {
       expect(db.airport('UKKK')?.installedScenery).toBe(false);
     });
 
-    it('counts a global airport marked 3D as installed scenery', () => {
+    it('tells Gateway 3D scenery apart from installed custom scenery', () => {
       const db = openDatabase();
       importAll(db, [airport('ENRM', 'Rørvik Ryum', { guiLabel: '3D' }), airport('X2D', 'Flat')]);
-      expect(db.airport('ENRM')?.installedScenery).toBe(true);
-      expect(db.airport('X2D')?.installedScenery).toBe(false);
+      expect(db.airport('ENRM')).toMatchObject({ installedScenery: false, gateway3d: true });
+      expect(db.airport('X2D')).toMatchObject({ installedScenery: false, gateway3d: false });
     });
 
     it('follows a new pack order without importing again', () => {
@@ -393,7 +394,8 @@ describe('AirportDatabase', () => {
         'XBIG',
         'XSEA',
       ]);
-      expect(idents(db.search('field', { installedOnly: true }))).toEqual(['XINS']);
+      // XINS is Gateway 3D, not a custom pack.
+      expect(idents(db.search('field', { installedOnly: true }))).toEqual([]);
       expect(db.search('XBIG', { kinds: ['heliport'] })).toEqual([]);
     });
 
@@ -410,7 +412,10 @@ describe('AirportDatabase', () => {
         ]),
       );
       expect(pool.find((item) => item.ident === 'XOLD')?.closed).toBe(true);
-      expect(pool.find((item) => item.ident === 'XINS')?.installedScenery).toBe(true);
+      expect(pool.find((item) => item.ident === 'XINS')).toMatchObject({
+        installedScenery: false,
+        gateway3d: true,
+      });
     });
 
     it('give every airport that passes them to the map, with flags', () => {
@@ -427,7 +432,7 @@ describe('AirportDatabase', () => {
         2500,
         null,
       ]);
-      expect(points.find((point) => point[0] === 'XINS')?.[4]).toBe(2);
+      expect(points.find((point) => point[0] === 'XINS')?.[4]).toBe(AirportMapFlag.gateway3d);
       expect(db.mapPoints()).toHaveLength(fields.length);
     });
 

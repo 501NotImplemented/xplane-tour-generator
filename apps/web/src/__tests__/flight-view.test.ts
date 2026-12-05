@@ -112,6 +112,9 @@ describe('flight view', () => {
     expect(
       legResultText({ ...entry, outcome: LegOutcome.completed, evidence: Evidence.verified }, t),
     ).toBe('✓ flown');
+    expect(
+      legResultText({ ...entry, outcome: LegOutcome.completed, evidence: Evidence.matched }, t),
+    ).toBe('✓ flown (X-Plane logbook)');
   });
 
   it('lists a flight and the leg it counted for', async () => {

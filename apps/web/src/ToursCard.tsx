@@ -286,10 +286,11 @@ function TourRow({
         {summary.favorite && '★ '}
         {summary.name}
       </button>
-      <span className="muted">
-        {' · '}
-        <code>{summary.route.join(' ')}</code>
-        {' · '}
+      {/* Route and figures on their own lines: no separator starts a wrapped line. */}
+      <span className="tour-row-route">
+        <code className="tour-route-idents">{summary.route.join(' ')}</code>
+      </span>
+      <span className="muted tour-row-facts">
         {t(CommonKey.generatorSummary, {
           count: summary.legs,
           distance: Math.round(summary.totalNm),
@@ -533,43 +534,55 @@ function TourEditor({
       <ol className="tour-stops" start={0}>
         {editable.map((stopIdent, index) => (
           <li key={`${index}-${stopIdent}`}>
-            <code>{stopIdent}</code>
-            <span className="route-name"> {names[index]?.name}</span>{' '}
-            <span className="stop-buttons">
-              <button
-                type="button"
-                title={t(CommonKey.toursMoveUp)}
-                aria-label={t(CommonKey.toursMoveUp)}
-                disabled={busy || index === 0}
-                onClick={() => void edit([{ kind: TourEditKind.move, from: index, to: index - 1 }])}
-              >
-                ↑
-              </button>
-              <button
-                type="button"
-                title={t(CommonKey.toursMoveDown)}
-                aria-label={t(CommonKey.toursMoveDown)}
-                disabled={busy || index === editable.length - 1}
-                onClick={() => void edit([{ kind: TourEditKind.move, from: index, to: index + 1 }])}
-              >
-                ↓
-              </button>
-              <button
-                type="button"
-                title={t(CommonKey.toursRemove)}
-                aria-label={t(CommonKey.toursRemove)}
-                disabled={busy}
-                onClick={() => void edit([{ kind: TourEditKind.remove, index }])}
-              >
-                ✕
-              </button>
-              <button
-                type="button"
-                disabled={busy || newIdent === ''}
-                onClick={() => void edit([{ kind: TourEditKind.replace, index, ident: newIdent }])}
-              >
-                {t(CommonKey.toursReplace)} {newIdent}
-              </button>
+            <span className="stop-row">
+              <code>{stopIdent}</code>
+              <span className="route-name">{names[index]?.name}</span>
+              <span className="stop-buttons">
+                <button
+                  type="button"
+                  title={t(CommonKey.toursMoveUp)}
+                  aria-label={t(CommonKey.toursMoveUp)}
+                  disabled={busy || index === 0}
+                  onClick={() =>
+                    void edit([{ kind: TourEditKind.move, from: index, to: index - 1 }])
+                  }
+                >
+                  ↑
+                </button>
+                <button
+                  type="button"
+                  title={t(CommonKey.toursMoveDown)}
+                  aria-label={t(CommonKey.toursMoveDown)}
+                  disabled={busy || index === editable.length - 1}
+                  onClick={() =>
+                    void edit([{ kind: TourEditKind.move, from: index, to: index + 1 }])
+                  }
+                >
+                  ↓
+                </button>
+                <button
+                  type="button"
+                  className="remove"
+                  title={t(CommonKey.toursRemove)}
+                  aria-label={t(CommonKey.toursRemove)}
+                  disabled={busy}
+                  onClick={() => void edit([{ kind: TourEditKind.remove, index }])}
+                >
+                  ✕
+                </button>
+                {/* Only once a code is typed below: a column of greyed buttons is noise. */}
+                {newIdent !== '' && (
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() =>
+                      void edit([{ kind: TourEditKind.replace, index, ident: newIdent }])
+                    }
+                  >
+                    {t(CommonKey.toursReplace)} {newIdent}
+                  </button>
+                )}
+              </span>
             </span>
           </li>
         ))}

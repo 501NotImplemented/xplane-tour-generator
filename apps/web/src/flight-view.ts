@@ -67,9 +67,10 @@ export function legResultText(entry: LegProgress, t: TFunction): string {
       : entry.outcome === LegOutcome.diversion
         ? t(CommonKey.toursLegDiversion, { ident: entry.diversionTo ?? '' })
         : t(CommonKey.toursLegFailed);
-  return entry.evidence === Evidence.selfReported
-    ? `${outcome} ${t(CommonKey.toursSelfReported)}`
-    : outcome;
+  if (entry.evidence === Evidence.selfReported)
+    return `${outcome} ${t(CommonKey.toursSelfReported)}`;
+  if (entry.evidence === Evidence.matched) return `${outcome} ${t(CommonKey.toursMatched)}`;
+  return outcome;
 }
 
 const EndKeys: Partial<Record<FlightEndReason, CommonKey>> = {

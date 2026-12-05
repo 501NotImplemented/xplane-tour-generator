@@ -39,6 +39,7 @@ export function airportInfoLines(
           place,
           runway,
           airport.installedScenery ? t(CommonKey.airportsInstalled) : '',
+          airport.gateway3d ? t(CommonKey.airportsGateway3d) : '',
           airport.closed ? t(CommonKey.airportsClosed) : '',
         ]
       : [runway, airport.closed ? t(CommonKey.airportsClosed) : ''];

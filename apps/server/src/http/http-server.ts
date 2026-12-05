@@ -40,6 +40,7 @@ import { registerTourRoutes } from './tour-routes';
 import { registerXPlaneRoutes } from './xplane-routes';
 import { registerFlightRoutes } from './flight-routes';
 import type { FlightService } from '../flight/flight-service';
+import type { UkrainianAirfieldsService } from '../airports/ukrainian-airfields-service';
 import type { XPlaneService } from '../xplane/xplane-service';
 
 export interface HttpServerServices {
@@ -51,6 +52,8 @@ export interface HttpServerServices {
   readonly startedAt: number;
   readonly uiLanguage: () => string;
   readonly setUiLanguage: (language: string) => Promise<void>;
+  /** The Ukrainian airfields repository (Phase 2); absent: not offered. */
+  readonly ukrainianAirfields?: UkrainianAirfieldsService;
   readonly openWindow: () => void;
   readonly xplaneStatus: () => XPlaneLinkStatus;
   /** Plugin install and simulator commands (M6); absent: those endpoints are not offered. */
@@ -83,6 +86,9 @@ export interface HttpServerServices {
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
 }
 
+/** Longest folder path the settings take (Windows allows 32767). */
+const MaxPathLength = 1024;
+const RepositoryBody = z.object({ repository: z.string().max(MaxPathLength).nullable() });
 const UiLanguageBody = z.object({ language: z.string().min(1) });
 const MaxQueryLength = 100;
 const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
@@ -161,6 +167,18 @@ export async function createHttpServer(services: HttpServerServices) {
     services.events.broadcast(ServerEvent.uiLanguageChanged, { uiLanguage: body.data.language });
     return reply.code(HttpStatus.noContent).send();
   });
+
+  const ukrainianAirfields = services.ukrainianAirfields;
+  if (ukrainianAirfields !== undefined) {
+    app.get(ApiPath.ukrainianAirfields, async () => ukrainianAirfields.get());
+    app.put(ApiPath.ukrainianAirfields, async (request, reply) => {
+      const body = RepositoryBody.safeParse(request.body);
+      if (!body.success) {
+        return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+      }
+      return ukrainianAirfields.setRepository(body.data.repository);
+    });
+  }
 
   app.get(ApiPath.i18nLocales, async (): Promise<LocalesResponse> => ({
     sourceLocale: SourceLocale,
