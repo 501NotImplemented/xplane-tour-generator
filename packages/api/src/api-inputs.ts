@@ -10,6 +10,7 @@ import {
   AircraftClassId,
   CoverFormat,
   GeneratorLimit,
+  LnmplnFormat,
   RouteTopology,
   seedFromText,
   TourEditKind,
@@ -262,6 +263,32 @@ export const ReverseTourInput = z.object({
   ),
 });
 export type ReverseTourInput = z.output<typeof ReverseTourInput>;
+
+export const ImportLnmplnInput = z.object({
+  plans: z
+    .array(
+      z.object({
+        name: z.string().max(ApiLimit.maxFileNameLength).describe('File name, for messages'),
+        text: z.string().max(LnmplnFormat.maxBytes).describe('The .lnmpln file (XML)'),
+      }),
+    )
+    .min(1)
+    .max(TourLimit.maxStops)
+    .describe('Little Navmap plans, one leg each, in the order they are flown'),
+  aircraftClass: AircraftClass,
+  name: TourName.optional().describe('Name of the tour; default: from the plans'),
+  plannedAt: z.iso
+    .datetime({ offset: true })
+    .optional()
+    .describe('ISO 8601 time of the first departure; default: now'),
+});
+export type ImportLnmplnInput = z.output<typeof ImportLnmplnInput>;
+
+export const LegInput = z.object({
+  id: TourId,
+  leg: z.number().int().nonnegative().max(TourLimit.maxStops).describe('Leg number, 0-based'),
+});
+export type LegInput = z.output<typeof LegInput>;
 
 export const UpdateTourInput = z.object({
   id: TourId,

@@ -31,6 +31,7 @@ export * from './tour/tour-types';
 export * from './tour/tour-route';
 export * from './tour/file-slug';
 export * from './tour/fms';
+export * from './tour/lnmpln';
 export * from './tour/vfr-altitude';
 export * from './tour/tour-check';
 export * from './booklet/booklet-model';

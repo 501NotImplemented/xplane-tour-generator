@@ -1,0 +1,367 @@
+/**
+ * Little Navmap flight plans (plan, Phase 5, "Little Navmap `.lnmpln`
+ * export"): one `.lnmpln` file per leg, and tours made from such files.
+ *
+ * The format is Little Navmap's XML (schema:
+ * https://www.littlenavmap.org/schema/lnmpln.xsd):
+ *
+ *   <LittleNavmap>
+ *     <Flightplan>
+ *       <Header> FlightplanType, CruisingAlt, CruisingAltF, Comment,
+ *                CreationDate, FileVersion, ProgramName, ProgramVersion,
+ *                Documentation </Header>
+ *       <Alternates><Alternate> Name, Ident, Type, Pos </Alternate></Alternates>
+ *       <Waypoints><Waypoint> Name, Ident, Type, Pos </Waypoint></Waypoints>
+ *     </Flightplan>
+ *   </LittleNavmap>
+ *
+ * `Pos` carries Lon, Lat and Alt (feet) as attributes. The first and the
+ * last waypoint are the airports of the leg; the ones between are points
+ * to pass, written as user points.
+ */
+import { Application } from '../application.constants';
+import { FlightRules } from './tour.constants';
+import type { Tour, TourLeg, TourStop, TourWaypoint } from './tour-types';
+import { VfrAltitude, suggestedVfrAltitude } from './vfr-altitude';
+
+export const LnmplnFormat = {
+  extension: '.lnmpln',
+  fileVersion: '1.2',
+  schema: 'https://www.littlenavmap.org/schema/lnmpln.xsd',
+  documentation: 'https://www.littlenavmap.org/lnmpln.html',
+  /** Little Navmap's own folder for plans, below the user's documents. */
+  folder: ['Little Navmap Files', 'Flight Plans'],
+  coordinateDecimals: 6,
+  altitudeDecimals: 2,
+  cruiseDecimals: 8,
+  /** A plan file is read up to this size. */
+  maxBytes: 1_000_000,
+} as const;
+
+/** Waypoint types of the schema. */
+export const LnmplnWaypointType = {
+  airport: 'AIRPORT',
+  unknown: 'UNKNOWN',
+  waypoint: 'WAYPOINT',
+  vor: 'VOR',
+  ndb: 'NDB',
+  user: 'USER',
+} as const;
+
+const PlanType = { vfr: 'VFR', ifr: 'IFR' } as const;
+/** IFR levels sit 500 ft below the VFR ones in the same direction. */
+const IfrBelowVfrFeet = 500;
+const LegNumberDigits = 2;
+const Indent = '  ';
+/** Nesting of the plan's sections and of their entries. */
+const Depth = { section: 2, entry: 3 } as const;
+const HexPrefixLength = 2;
+/** A plan has a departure and a destination at least. */
+const MinPoints = 2;
+
+const xmlText = (text: string): string =>
+  text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/** Little Navmap idents have no spaces. */
+const planIdent = (ident: string): string => ident.replace(/\s+/g, '');
+
+const position = (latitude: number, longitude: number, altitudeFeet: number): string =>
+  `<Pos Lon="${longitude.toFixed(LnmplnFormat.coordinateDecimals)}" Lat="${latitude.toFixed(
+    LnmplnFormat.coordinateDecimals,
+  )}" Alt="${altitudeFeet.toFixed(LnmplnFormat.altitudeDecimals)}"/>`;
+
+function element(depth: number, name: string, children: readonly string[]): string[] {
+  const pad = Indent.repeat(depth);
+  return [`${pad}<${name}>`, ...children, `${pad}</${name}>`];
+}
+
+const leaf = (depth: number, name: string, value: string): string =>
+  `${Indent.repeat(depth)}<${name}>${xmlText(value)}</${name}>`;
+
+interface PlanPoint {
+  readonly name: string | null;
+  readonly ident: string;
+  readonly type: string;
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly altitudeFeet: number;
+}
+
+function point(depth: number, tag: string, entry: PlanPoint): string[] {
+  return element(depth, tag, [
+    ...(entry.name === null || entry.name === '' ? [] : [leaf(depth + 1, 'Name', entry.name)]),
+    leaf(depth + 1, 'Ident', planIdent(entry.ident)),
+    leaf(depth + 1, 'Type', entry.type),
+    `${Indent.repeat(depth + 1)}${position(entry.latitude, entry.longitude, entry.altitudeFeet)}`,
+  ]);
+}
+
+/**
+ * The leg's cruising altitude, feet: the semicircular level above both
+ * airports (vfr-altitude.ts; 500 ft lower for IFR), kept inside the leg's
+ * altitude band when it has one.
+ */
+export function legCruiseFeet(
+  from: Pick<TourStop, 'elevationFeet'>,
+  to: Pick<TourStop, 'elevationFeet'>,
+  leg: Pick<TourLeg, 'courseMagnetic' | 'rules'>,
+  rules: FlightRules,
+): number {
+  const vfr =
+    suggestedVfrAltitude(leg.courseMagnetic, [from.elevationFeet, to.elevationFeet]) ??
+    VfrAltitude.minimumFeet;
+  const level = rules === FlightRules.ifr ? vfr - IfrBelowVfrFeet : vfr;
+  const band = leg.rules?.altitudeBand;
+  if (band?.maxFeet != null && level > band.maxFeet) return band.maxFeet;
+  if (band?.minFeet != null && level < band.minFeet) return band.minFeet;
+  return level;
+}
+
+export interface LnmplnLegOptions {
+  readonly tourName: string;
+  /** 0-based. */
+  readonly index: number;
+  readonly legCount: number;
+  readonly flightRules: FlightRules;
+  readonly createdAt: Date;
+}
+
+/** The `.lnmpln` file of one leg. */
+export function legLnmpln(
+  from: TourStop,
+  to: TourStop,
+  leg: TourLeg,
+  options: LnmplnLegOptions,
+): string {
+  const cruise = legCruiseFeet(from, to, leg, options.flightRules);
+  const type = options.flightRules === FlightRules.ifr ? PlanType.ifr : PlanType.vfr;
+  const header = element(Depth.section, 'Header', [
+    leaf(Depth.entry, 'FlightplanType', type),
+    leaf(Depth.entry, 'CruisingAlt', String(Math.round(cruise))),
+    leaf(Depth.entry, 'CruisingAltF', cruise.toFixed(LnmplnFormat.cruiseDecimals)),
+    leaf(
+      Depth.entry,
+      'Comment',
+      `${options.tourName}, leg ${options.index + 1} of ${options.legCount}: ${from.ident} to ${to.ident}`,
+    ),
+    leaf(Depth.entry, 'CreationDate', options.createdAt.toISOString().replace(/\.\d{3}Z$/, 'Z')),
+    leaf(Depth.entry, 'FileVersion', LnmplnFormat.fileVersion),
+    leaf(Depth.entry, 'ProgramName', Application.displayName),
+    leaf(Depth.entry, 'ProgramVersion', Application.version),
+    leaf(Depth.entry, 'Documentation', LnmplnFormat.documentation),
+  ]);
+  const alternates =
+    leg.alternates.length === 0
+      ? []
+      : element(
+          Depth.section,
+          'Alternates',
+          leg.alternates.flatMap((alternate) =>
+            point(Depth.entry, 'Alternate', {
+              name: alternate.name,
+              ident: alternate.ident,
+              type: LnmplnWaypointType.airport,
+              latitude: alternate.latitude,
+              longitude: alternate.longitude,
+              altitudeFeet: 0,
+            }),
+          ),
+        );
+  const airport = (stop: TourStop): PlanPoint => ({
+    name: stop.name,
+    ident: stop.ident,
+    type: LnmplnWaypointType.airport,
+    latitude: stop.latitude,
+    longitude: stop.longitude,
+    altitudeFeet: stop.elevationFeet ?? 0,
+  });
+  const waypoints = element(Depth.section, 'Waypoints', [
+    ...point(Depth.entry, 'Waypoint', airport(from)),
+    ...leg.waypoints.flatMap((waypoint, index) =>
+      point(Depth.entry, 'Waypoint', {
+        name: waypoint.name,
+        ident: waypoint.ident ?? `WP${index + 1}`,
+        type: LnmplnWaypointType.user,
+        latitude: waypoint.latitude,
+        longitude: waypoint.longitude,
+        altitudeFeet: cruise,
+      }),
+    ),
+    ...point(Depth.entry, 'Waypoint', airport(to)),
+  ]);
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    `<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="${LnmplnFormat.schema}">`,
+    ...element(1, 'Flightplan', [...header, ...alternates, ...waypoints]),
+    '</LittleNavmap>',
+    '',
+  ].join('\n');
+}
+
+export interface LnmplnFile {
+  /** File name only, for example "hessen-loop-01-EDFE-EDLB.lnmpln". */
+  readonly name: string;
+  readonly content: string;
+}
+
+/** One `.lnmpln` file per leg; `slug` starts every file name. */
+export function tourLnmpln(tour: Tour, slug: string, createdAt: Date): LnmplnFile[] {
+  const flightRules =
+    tour.rules.flightRules === FlightRules.ifr ? FlightRules.ifr : FlightRules.vfr;
+  return tour.legs.map((leg, index) => {
+    const from = tour.stops[index] as TourStop;
+    const to = tour.stops[index + 1] as TourStop;
+    const number = String(index + 1).padStart(LegNumberDigits, '0');
+    return {
+      name: `${slug}-${number}-${planIdent(from.ident)}-${planIdent(to.ident)}${LnmplnFormat.extension}`,
+      content: legLnmpln(from, to, leg, {
+        tourName: tour.name,
+        index,
+        legCount: tour.legs.length,
+        flightRules,
+        createdAt,
+      }),
+    };
+  });
+}
+
+// --- Reading -------------------------------------------------------------
+
+export const LnmplnErrorCode = {
+  /** Not a Little Navmap plan. */
+  notAPlan: 'not-a-plan',
+  /** The plan does not start and end at an airport. */
+  noAirports: 'no-airports',
+} as const;
+export type LnmplnErrorCode = (typeof LnmplnErrorCode)[keyof typeof LnmplnErrorCode];
+
+export class LnmplnError extends Error {
+  constructor(
+    readonly code: LnmplnErrorCode,
+    message: string,
+  ) {
+    super(message);
+    this.name = 'LnmplnError';
+  }
+}
+
+export interface LnmplnPoint {
+  readonly name: string | null;
+  readonly ident: string;
+  readonly type: string;
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly altitudeFeet: number | null;
+}
+
+/** What a plan file says about its leg. */
+export interface LnmplnPlan {
+  readonly flightRules: FlightRules | null;
+  readonly cruiseFeet: number | null;
+  readonly departure: LnmplnPoint;
+  readonly destination: LnmplnPoint;
+  /** Points between the airports, in order. */
+  readonly waypoints: readonly LnmplnPoint[];
+  readonly alternates: readonly string[];
+}
+
+const Entities: Readonly<Record<string, string>> = {
+  amp: '&',
+  lt: '<',
+  gt: '>',
+  quot: '"',
+  apos: "'",
+};
+const HexRadix = 16;
+const DecimalRadix = 10;
+
+function decode(text: string): string {
+  return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (whole, entity: string) => {
+    if (entity.startsWith('#x') || entity.startsWith('#X'))
+      return String.fromCodePoint(Number.parseInt(entity.slice(HexPrefixLength), HexRadix));
+    if (entity.startsWith('#'))
+      return String.fromCodePoint(Number.parseInt(entity.slice(1), DecimalRadix));
+    return Entities[entity.toLowerCase()] ?? whole;
+  });
+}
+
+const blocks = (xml: string, tag: string): string[] =>
+  [...xml.matchAll(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`, 'g'))].map(
+    (match) => match[1] ?? '',
+  );
+
+function child(xml: string, tag: string): string | null {
+  const match = new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`).exec(xml);
+  return match === null ? null : decode((match[1] ?? '').trim());
+}
+
+function attribute(tagText: string, name: string): number | null {
+  const match = new RegExp(`\\s${name}="([^"]*)"`).exec(tagText);
+  if (match === null) return null;
+  const value = Number(match[1]);
+  return Number.isFinite(value) ? value : null;
+}
+
+function readPoint(xml: string): LnmplnPoint | undefined {
+  const ident = child(xml, 'Ident');
+  const pos = /<Pos\s[^>]*>/.exec(xml)?.[0];
+  if (ident === null || ident === '' || pos === undefined) return undefined;
+  const latitude = attribute(pos, 'Lat');
+  const longitude = attribute(pos, 'Lon');
+  if (latitude === null || longitude === null) return undefined;
+  const name = child(xml, 'Name');
+  return {
+    name: name === '' ? null : name,
+    ident,
+    type: (child(xml, 'Type') ?? LnmplnWaypointType.unknown).toUpperCase(),
+    latitude,
+    longitude,
+    altitudeFeet: attribute(pos, 'Alt'),
+  };
+}
+
+/** Reads a `.lnmpln` file; throws LnmplnError when it is not a usable plan. */
+export function parseLnmpln(xml: string): LnmplnPlan {
+  const plan = blocks(xml, 'Flightplan')[0];
+  if (!/<LittleNavmap[\s>]/.test(xml) || plan === undefined) {
+    throw new LnmplnError(LnmplnErrorCode.notAPlan, 'Not a Little Navmap flight plan.');
+  }
+  const header = blocks(plan, 'Header')[0] ?? '';
+  const type = child(header, 'FlightplanType')?.toUpperCase();
+  const cruise = Number(child(header, 'CruisingAltF') ?? child(header, 'CruisingAlt'));
+  const points = blocks(blocks(plan, 'Waypoints')[0] ?? '', 'Waypoint')
+    .map(readPoint)
+    .filter((entry): entry is LnmplnPoint => entry !== undefined);
+  const departure = points[0];
+  const destination = points.at(-1);
+  if (
+    departure === undefined ||
+    destination === undefined ||
+    points.length < MinPoints ||
+    departure.type !== LnmplnWaypointType.airport ||
+    destination.type !== LnmplnWaypointType.airport
+  ) {
+    throw new LnmplnError(LnmplnErrorCode.noAirports, 'The plan must start and end at an airport.');
+  }
+  return {
+    flightRules:
+      type === PlanType.ifr ? FlightRules.ifr : type === PlanType.vfr ? FlightRules.vfr : null,
+    cruiseFeet: Number.isFinite(cruise) && cruise > 0 ? cruise : null,
+    departure,
+    destination,
+    waypoints: points.slice(1, -1),
+    alternates: blocks(blocks(plan, 'Alternates')[0] ?? '', 'Alternate')
+      .map((entry) => child(entry, 'Ident'))
+      .filter((ident): ident is string => ident !== null && ident !== ''),
+  };
+}
+
+/** A plan's points between the airports, as a leg's waypoints. */
+export const planWaypoints = (plan: LnmplnPlan): TourWaypoint[] =>
+  plan.waypoints.map((entry) => ({
+    ident: entry.ident,
+    name: entry.name,
+    latitude: entry.latitude,
+    longitude: entry.longitude,
+    radiusNm: null,
+  }));

@@ -73,6 +73,8 @@ export function importWarningText(warning: ImportWarning, t: TFunction): string 
       return t(CommonKey.toursWarnSkipped, { file: warning.file ?? '' });
     case 'not-recalculated':
       return t(CommonKey.toursWarnNotRecalculated);
+    case 'added-leg':
+      return t(CommonKey.lnmWarnAddedLeg, { ident });
     default:
       return warning.code;
   }

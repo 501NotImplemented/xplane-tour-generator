@@ -16,6 +16,7 @@ export const ApiLimit = {
   maxAlternates: 10,
   maxTourNameLength: 100,
   maxEdits: 50,
+  maxFileNameLength: 260,
   /** Seeds drawn by the server: 0 … 2³² − 1. */
   seedRange: 0x1_0000_0000,
 } as const;

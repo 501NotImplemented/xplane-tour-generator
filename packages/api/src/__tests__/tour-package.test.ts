@@ -17,12 +17,13 @@ const refusedWith = (code: string, bytes: Uint8Array) =>
   expect(() => readPackage(bytes)).toThrow(expect.objectContaining({ code }));
 
 describe('tour packages', () => {
-  it('packs the tour, a manifest with checksums, a license and an FMS plan per leg', () => {
+  it('packs the tour, a manifest with checksums, a license and FMS and Little Navmap plans per leg', () => {
     const files = unzipSync(writePackage(sampleTour(), options));
     expect(Object.keys(files).sort()).toEqual([
       'LICENSE',
       'manifest.json',
       'plans/sample-hop-01-EDFE-EDFM.fms',
+      'plans/sample-hop-01-EDFE-EDFM.lnmpln',
       'tour.json',
     ]);
     const read = readPackage(writePackage(sampleTour(), options));

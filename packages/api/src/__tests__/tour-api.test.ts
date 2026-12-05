@@ -5,6 +5,9 @@ import path from 'node:path';
 import {
   AircraftClassId,
   CheckCode,
+  FlightRules,
+  TourType,
+  parseLnmpln,
   RouteTopology,
   seedFromText,
   type AirportDetail,
@@ -352,6 +355,102 @@ describe('tour API', () => {
     await expect(withoutXPlane.exportFms({ id: tour.id })).rejects.toMatchObject({
       code: ApiErrorCode.noFmsFolder,
     });
+  });
+
+  it('writes Little Navmap plans and opens one leg there', async () => {
+    const { api, library } = await withLibrary();
+    const base = path.join(present(directory), 'Little Navmap Files', 'Flight Plans');
+    const opened: string[] = [];
+    const withLnm = new TourApi({
+      airports: source,
+      tours: library,
+      now: () => now,
+      littleNavmapFolder: async () => base,
+      openPlan: (file) => void opened.push(file),
+    });
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Grid loop', request: generated.request, rank: 1 }),
+    );
+    const result = await withLnm.exportLnmpln({ id: tour.id });
+    expect(result.folder).toBe(path.join(base, 'grid-loop'));
+    expect(result.files).toHaveLength(tour.legs.length);
+    expect(path.basename(present(result.files[0]))).toMatch(/^grid-loop-01-G55-G\d\d\.lnmpln$/);
+    const plan = parseLnmpln(await readFile(present(result.files[0]), 'utf8'));
+    expect(plan.departure.ident).toBe('G55');
+
+    const { file } = await withLnm.openLegInLittleNavmap({ id: tour.id, leg: 1 });
+    expect(opened).toEqual([file]);
+    expect(path.basename(file)).toMatch(/^grid-loop-02-/);
+    await expect(
+      withLnm.openLegInLittleNavmap({ id: tour.id, leg: tour.legs.length }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.noSuchLeg });
+    await expect(api.exportLnmpln({ id: tour.id })).rejects.toMatchObject({
+      code: ApiErrorCode.noLittleNavmap,
+    });
+  });
+
+  it('makes a tour of Little Navmap plans, joining them up', async () => {
+    const { api } = await withLibrary();
+    const point = (ident: string, type: string, lat: number, lon: number) =>
+      `<Waypoint><Ident>${ident}</Ident><Type>${type}</Type><Pos Lon="${lon}" Lat="${lat}" Alt="0"/></Waypoint>`;
+    const planText = (type: string, points: readonly string[]) =>
+      `<LittleNavmap><Flightplan><Header><FlightplanType>${type}</FlightplanType>` +
+      `<CruisingAlt>4500</CruisingAlt></Header><Waypoints>${points.join('')}</Waypoints>` +
+      `</Flightplan></LittleNavmap>`;
+    const { tour, warnings } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [
+        {
+          name: 'first.lnmpln',
+          text: planText('VFR', [
+            point('G55', 'AIRPORT', 49.5, 30),
+            point('Bridge', 'USER', 49.6, 30.2),
+            point('G56', 'AIRPORT', 49.5, 30.6),
+          ]),
+        },
+        {
+          name: 'second.lnmpln',
+          text: planText('VFR', [
+            point('g66', 'AIRPORT', 50, 30.6),
+            point('G65', 'AIRPORT', 50, 30),
+          ]),
+        },
+      ],
+    });
+    expect(tour.type).toBe(TourType.free);
+    expect(tour.name).toBe('G55 – G65');
+    expect(tour.version).toBe('1.0.0');
+    expect(tour.author.source).toBe('import');
+    expect(tour.rules.flightRules).toBe(FlightRules.vfr);
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(['G55', 'G56', 'G66', 'G65']);
+    expect(warnings).toEqual([{ code: 'added-leg', ident: 'G66' }]);
+    expect(tour.legs[0]?.waypoints).toEqual([
+      { ident: 'Bridge', name: null, latitude: 49.6, longitude: 30.2, radiusNm: null },
+    ]);
+    expect(tour.legs[1]?.waypoints).toEqual([]);
+    expect(tour.legs[0]?.distanceNm).toBeGreaterThan(0);
+
+    await expect(
+      api.importLnmpln({
+        aircraftClass: AircraftClassId.lightPiston,
+        plans: [{ name: 'odd.lnmpln', text: '<gpx/>' }],
+      }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badPlan, message: /^odd\.lnmpln: / });
+    await expect(
+      api.importLnmpln({
+        aircraftClass: AircraftClassId.lightPiston,
+        plans: [
+          {
+            name: 'x.lnmpln',
+            text: planText('VFR', [
+              point('G55', 'AIRPORT', 49.5, 30),
+              point('ZZZZ', 'AIRPORT', 1, 1),
+            ]),
+          },
+        ],
+      }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
   });
 
   it('looks for a tour picture once, keeps it, and finds another on request', async () => {

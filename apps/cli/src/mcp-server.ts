@@ -7,14 +7,16 @@
  * Candidates are sent with slim airports (no runway lists): the model needs
  * names, places and status, and every token of a long route counts.
  */
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js';
 import {
   ApiError,
+  ApiLimit,
   CopyTourInput,
+  ImportLnmplnInput,
   ReverseTourInput,
   EditTourInput,
   GenerateCandidatesInput,
@@ -28,20 +30,35 @@ import {
   type GenerateCandidatesResult,
   type TourApi,
 } from '@xtour/api';
-import { Application, type GeneratorAirport, type RouteCandidate, type Tour } from '@xtour/core';
+import {
+  Application,
+  LnmplnFormat,
+  TourLimit,
+  type GeneratorAirport,
+  type RouteCandidate,
+  type Tour,
+} from '@xtour/core';
 import { Instructions, McpServerName, ToolName } from './cli.constants';
 
 const reading = { readOnlyHint: true, openWorldHint: false } as const;
 const writing = { readOnlyHint: false, destructiveHint: false, idempotentHint: false } as const;
 
-const ExportFormat = { fms: 'fms', xtour: 'xtour' } as const;
+const ExportFormat = { fms: 'fms', lnmpln: 'lnmpln', xtour: 'xtour' } as const;
 const ExportTourInput = TourIdInput.extend({
   format: z
-    .enum([ExportFormat.fms, ExportFormat.xtour])
+    .enum([ExportFormat.fms, ExportFormat.lnmpln, ExportFormat.xtour])
     .describe(
       "fms: one X-Plane flight plan per leg into X-Plane's Output/FMS plans; " +
+        "lnmpln: one Little Navmap plan per leg into Little Navmap's plan folder; " +
         'xtour: the tour as a .xtour package in the exports folder',
     ),
+});
+const ImportLnmplnFilesInput = ImportLnmplnInput.omit({ plans: true }).extend({
+  files: z
+    .array(z.string().min(1).max(ApiLimit.maxFileNameLength))
+    .min(1)
+    .max(TourLimit.maxStops)
+    .describe('Paths of .lnmpln files, one leg each, in the order they are flown'),
 });
 
 export interface McpServerOptions {
@@ -196,6 +213,37 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.importLnmpln,
+    {
+      title: 'Import Little Navmap plans',
+      description:
+        'A new tour from Little Navmap .lnmpln files, one leg each, flown in the order given. ' +
+        'Every airport must be in the database; the route is worked out again and the points ' +
+        "between the airports become the legs' waypoints. Plans that do not join up get a leg " +
+        'between them, listed as a warning.',
+      inputSchema: ImportLnmplnFilesInput,
+      annotations: writing,
+    },
+    (input) =>
+      answerLater(async () => {
+        const plans = await Promise.all(
+          input.files.map(async (file) => {
+            if ((await stat(file)).size > LnmplnFormat.maxBytes)
+              throw new Error(`${file} is larger than a flight plan.`);
+            return { name: path.basename(file), text: await readFile(file, 'utf8') };
+          }),
+        );
+        const result = await api.importLnmpln({
+          aircraftClass: input.aircraftClass,
+          plans,
+          ...(input.name === undefined ? {} : { name: input.name }),
+          ...(input.plannedAt === undefined ? {} : { plannedAt: input.plannedAt }),
+        });
+        return { tour: brief(result.tour), warnings: result.warnings };
+      }),
+  );
+
+  server.registerTool(
     ToolName.checkTour,
     {
       title: 'Check tour',
@@ -215,7 +263,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     {
       title: 'Export tour',
       description:
-        "Writes the tour's X-Plane FMS plans (one per leg) or its .xtour package and " +
+        "Writes the tour's X-Plane FMS plans or Little Navmap plans (one per leg), or its " +
+        '.xtour package, and ' +
         'returns the file paths.',
       inputSchema: ExportTourInput,
       annotations: { ...writing, idempotentHint: true },
@@ -223,6 +272,7 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     (input) =>
       answerLater(async () => {
         if (input.format === ExportFormat.fms) return api.exportFms({ id: input.id });
+        if (input.format === ExportFormat.lnmpln) return api.exportLnmpln({ id: input.id });
         const folder = options.exportFolder;
         if (folder === undefined) throw new Error('No export folder is set.');
         const { name, bytes } = await api.exportPackage({ id: input.id });

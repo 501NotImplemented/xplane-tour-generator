@@ -18,6 +18,7 @@ import {
   CoverFormat,
   fileSlug,
   tourFms,
+  tourLnmpln,
   withoutTestFlight,
   type CoverMediaType,
   type Tour,
@@ -122,6 +123,9 @@ export function writePackage(tour: Tour, options: PackageOptions): Uint8Array {
     files[coverPackageName(options.cover.mediaType)] = options.cover.bytes;
   }
   for (const plan of tourFms(tour, slug, options.cycleAt)) {
+    files[`${PackageFile.plansFolder}/${plan.name}`] = strToU8(plan.content);
+  }
+  for (const plan of tourLnmpln(tour, slug, options.now)) {
     files[`${PackageFile.plansFolder}/${plan.name}`] = strToU8(plan.content);
   }
   const countries = [

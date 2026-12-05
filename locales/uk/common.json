@@ -754,5 +754,28 @@
     "copy": "Скопіювати опис",
     "copied": "Опис скопійовано.",
     "problems": "Перевірка знайшла проблеми: виправте їх перед поданням."
+  },
+  "lnm": {
+    "export": "Плани для Little Navmap",
+    "exported_one": "{{count}} план Little Navmap записано в {{folder}}",
+    "exported_few": "{{count}} плани Little Navmap записано в {{folder}}",
+    "exported_many": "{{count}} планів Little Navmap записано в {{folder}}",
+    "exported_other": "{{count}} плану Little Navmap записано в {{folder}}",
+    "openLeg": "Відкрити в Little Navmap",
+    "opened": "План етапу відкрито в Little Navmap: {{file}}",
+    "import": "Імпортувати з Little Navmap…",
+    "importHint": "Плани .lnmpln, по одному на етап; аеродроми мають бути в базі",
+    "importOrder": "Розставте плани в порядку польоту. Якщо план не починається там, де закінчився попередній, між ними з’явиться етап.",
+    "importUp": "Вище: {{file}}",
+    "importDown": "Нижче: {{file}}",
+    "importName": "Назва туру",
+    "importNameHint": "з планів",
+    "importSubmit_one": "Створити тур з {{count}} плану",
+    "importSubmit_few": "Створити тур з {{count}} планів",
+    "importSubmit_many": "Створити тур з {{count}} планів",
+    "importSubmit_other": "Створити тур з {{count}} плану",
+    "importTooLarge": "{{file}} завеликий для плану польоту.",
+    "imported": "Тур «{{name}}» створено з планів Little Navmap.",
+    "warnAddedLeg": "Плани не стикуються: додано етап до {{ident}}."
   }
 }

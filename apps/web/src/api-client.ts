@@ -358,6 +358,27 @@ export const api = {
   exportFms: async (id: string): Promise<{ folder: string; files: string[] }> =>
     send('POST', tourPath(id, ApiPath.tourFms)),
 
+  /** One Little Navmap plan per leg into Little Navmap's plan folder. */
+  exportLnmpln: async (id: string): Promise<{ folder: string; files: string[] }> =>
+    send('POST', tourPath(id, ApiPath.tourLnmpln)),
+
+  /** Writes one leg's (0-based) Little Navmap plan and opens it there. */
+  openLegInLittleNavmap: async (id: string, leg: number): Promise<{ file: string }> =>
+    send(
+      'POST',
+      ApiPath.tourLegLittleNavmap
+        .replace(':id', encodeURIComponent(id))
+        .replace(':leg', String(leg)),
+    ),
+
+  /** A new tour from Little Navmap plans, one leg each, in flying order. */
+  importLnmpln: async (input: {
+    readonly plans: readonly { readonly name: string; readonly text: string }[];
+    readonly aircraftClass: string;
+    readonly name?: string;
+  }): Promise<{ tour: Tour; warnings: ImportWarning[] }> =>
+    send('POST', ApiPath.tourImportLnmpln, input),
+
   /** Address of the tour's printable booklet page. */
   bookletUrl: (id: string, language: string): string => bookletPagePath(id, language),
 

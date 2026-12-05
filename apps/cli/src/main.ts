@@ -18,7 +18,12 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { DatabaseAirportSource, TourApi, TourLibrary } from '@xtour/api';
 import { Application, FmsFormat, TourFormat } from '@xtour/core';
 import { AirportDatabase } from '@xtour/data';
-import { detectPlatform, resolveAppDirectories } from '@xtour/platform';
+import {
+  detectPlatform,
+  littleNavmapPlansFolder,
+  littleNavmapSettingsFile,
+  resolveAppDirectories,
+} from '@xtour/platform';
 import { CliCommand, ExportFolder, Usage } from './cli.constants';
 import { createMcpServer } from './mcp-server';
 import { parseCatalogArguments, runCatalogCommand } from './catalog-command';
@@ -65,8 +70,9 @@ async function main(): Promise<number> {
     process.stderr.write(`${Usage}\n`);
     return command === CliCommand.help ? 0 : 1;
   }
+  const platform = detectPlatform();
   const directories = resolveAppDirectories({
-    platform: detectPlatform(),
+    platform,
     homeDirectory: os.homedir(),
     env: process.env,
   });
@@ -86,6 +92,13 @@ async function main(): Promise<number> {
       `${Application.displayName} ${Application.version}`,
     ),
     fmsFolder: () => (xplane ? path.join(xplane, ...FmsFormat.folder) : undefined),
+    littleNavmapFolder: async () => {
+      const environment = { platform, homeDirectory: os.homedir(), env: process.env };
+      const settingsText = await readFile(littleNavmapSettingsFile(environment), 'utf8').catch(
+        () => undefined,
+      );
+      return littleNavmapPlansFolder(environment, settingsText);
+    },
   });
   const server = createMcpServer(api, { exportFolder: path.join(directories.data, ExportFolder) });
   await server.connect(new StdioServerTransport());

@@ -1555,3 +1555,17 @@ dialog.fly-leg label:not(.choice) {
   font-family: ui-monospace, monospace;
   font-size: 0.85em;
 }
+
+/* A tour from Little Navmap plans: the picked files in flying order. */
+.lnm-import {
+  flex-basis: 100%;
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.lnm-import ol {
+  margin: 0.25rem 0 0.5rem;
+  padding-left: 1.5rem;
+}

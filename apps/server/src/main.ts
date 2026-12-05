@@ -13,7 +13,7 @@
  * only "Quit" in the tray (or a termination signal) stops it.
  */
 import { randomBytes, randomUUID } from 'node:crypto';
-import { mkdir } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import os from 'node:os';
 import {
@@ -50,7 +50,14 @@ import {
   metarLookup,
   type TestTourText,
 } from '@xtour/api';
-import { PlatformKind, detectPlatform, resolveAppDirectories } from '@xtour/platform';
+import {
+  PlatformKind,
+  detectPlatform,
+  littleNavmapPlansFolder,
+  littleNavmapSettingsFile,
+  openFile,
+  resolveAppDirectories,
+} from '@xtour/platform';
 import { bookletPrinter } from './booklet-printer';
 import path from 'node:path';
 import { AirportDatabaseService } from './airports/airport-database-service';
@@ -334,6 +341,14 @@ async function main(): Promise<void> {
     tours,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
+    littleNavmapFolder: async () => {
+      const environment = { platform, homeDirectory: os.homedir(), env: process.env };
+      const settingsText = await readFile(littleNavmapSettingsFile(environment), 'utf8').catch(
+        () => undefined,
+      );
+      return littleNavmapPlansFolder(environment, settingsText);
+    },
+    openPlan: (file) => openFile(platform, file),
     aboutAirport: airportAboutLookup(wikimediaJson),
     printBooklet: bookletPrinter({
       platform,

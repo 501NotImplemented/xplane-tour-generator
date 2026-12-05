@@ -54,6 +54,12 @@ export const ApiPath = {
   tourCover: '/api/tours/:id/cover',
   tourBooklet: '/api/tours/:id/booklet',
   tourFms: '/api/tours/:id/fms',
+  /** POST: one Little Navmap plan per leg into Little Navmap's plan folder. */
+  tourLnmpln: '/api/tours/:id/lnmpln',
+  /** POST: writes the leg's Little Navmap plan and opens it there. */
+  tourLegLittleNavmap: '/api/tours/:id/legs/:leg/little-navmap',
+  /** POST: a tour from Little Navmap plans. */
+  tourImportLnmpln: '/api/tours/import-lnmpln',
   tourPackage: '/api/tours/:id/package',
   tourCheck: '/api/tours/:id/check',
   tourLegSelfReport: '/api/tours/:id/legs/:leg/self-report',

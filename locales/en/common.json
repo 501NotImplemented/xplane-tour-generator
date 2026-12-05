@@ -730,5 +730,24 @@
     "copy": "Copy the description",
     "copied": "Description copied.",
     "problems": "The check found problems: fix them before submitting."
+  },
+  "lnm": {
+    "export": "Plans for Little Navmap",
+    "exported_one": "{{count}} Little Navmap plan written to {{folder}}",
+    "exported_other": "{{count}} Little Navmap plans written to {{folder}}",
+    "openLeg": "Open in Little Navmap",
+    "opened": "The leg's plan is open in Little Navmap: {{file}}",
+    "import": "Import from Little Navmap…",
+    "importHint": "Plans in .lnmpln, one per leg; their airports must be in the database",
+    "importOrder": "Put the plans in the order they are flown. Where a plan does not start where the previous one ended, a leg is added between them.",
+    "importUp": "Up: {{file}}",
+    "importDown": "Down: {{file}}",
+    "importName": "Tour name",
+    "importNameHint": "from the plans",
+    "importSubmit_one": "Make a tour of {{count}} plan",
+    "importSubmit_other": "Make a tour of {{count}} plans",
+    "importTooLarge": "{{file}} is too large for a flight plan.",
+    "imported": "Made the tour “{{name}}” from Little Navmap plans.",
+    "warnAddedLeg": "The plans did not join up: a leg to {{ident}} was added."
   }
 }

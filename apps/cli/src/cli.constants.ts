@@ -23,6 +23,7 @@ export const ToolName = {
   copyTour: 'copy_tour',
   reverseTour: 'reverse_tour',
   exportTour: 'export_tour',
+  importLnmpln: 'import_lnmpln',
   checkTour: 'check_tour',
 } as const;
 

@@ -95,6 +95,9 @@ export interface HttpServerServices {
   readonly tours?: TourLibrary;
   /** X-Plane's `Output/FMS plans` folder, when X-Plane is known. */
   readonly fmsFolder?: () => string | undefined;
+  /** Little Navmap's plan folder, and opening a plan there. */
+  readonly littleNavmapFolder?: TourApiOptions['littleNavmapFolder'];
+  readonly openPlan?: TourApiOptions['openPlan'];
   /** Online lookups (tour pictures); absent in tests and offline use. */
   readonly findPicture?: TourApiOptions['findPicture'];
   /** What Wikipedia says about an airport; absent: the endpoint answers 503. */
@@ -170,6 +173,10 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.tours === undefined ? {} : { tours: services.tours }),
     ...(services.fmsFolder === undefined ? {} : { fmsFolder: services.fmsFolder }),
     ...(services.findPicture === undefined ? {} : { findPicture: services.findPicture }),
+    ...(services.littleNavmapFolder === undefined
+      ? {}
+      : { littleNavmapFolder: services.littleNavmapFolder }),
+    ...(services.openPlan === undefined ? {} : { openPlan: services.openPlan }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
   });
   const app = Fastify({

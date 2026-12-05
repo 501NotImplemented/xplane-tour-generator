@@ -42,6 +42,7 @@ import {
 } from './tour-list-view';
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
+import { LittleNavmapImport } from './LittleNavmapImport';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
 import { PublishPanel, TestFlightResults, TourCheck } from './TourCheck';
@@ -294,7 +295,18 @@ export function ToursCard({
               if (file) void importFile(file);
             }}
           />
-        </label>
+        </label>{' '}
+        <LittleNavmapImport
+          onImported={(imported, warnings) => {
+            setMessage({
+              text: t(CommonKey.lnmImported, { name: imported.name }),
+              details: warnings.map((warning) => importWarningText(warning, t)),
+            });
+            setChanges((count) => count + 1);
+            onOpen(imported.id);
+          }}
+          onError={(text) => setMessage({ text, error: true })}
+        />
       </div>
       {all.length > 1 && (
         <div className="tours-filters">
@@ -682,6 +694,23 @@ function TourEditor({
         >
           {t(CommonKey.toursExportFms)}
         </button>{' '}
+        <button
+          type="button"
+          disabled={busy}
+          onClick={() =>
+            void run(async () => {
+              const result = await api.exportLnmpln(tour.id);
+              onMessage({
+                text: t(CommonKey.lnmExported, {
+                  count: result.files.length,
+                  folder: result.folder,
+                }),
+              });
+            })
+          }
+        >
+          {t(CommonKey.lnmExport)}
+        </button>{' '}
         <a className="button" href={api.packageUrl(tour.id)} download>
           {t(CommonKey.toursDownloadPackage)}
         </a>{' '}
@@ -983,7 +1012,19 @@ function TourEditor({
                     {t(CommonKey.toursLoadLeg)}
                   </button>
                 </>
-              )}
+              )}{' '}
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() =>
+                  void run(async () => {
+                    const opened = await api.openLegInLittleNavmap(tour.id, index);
+                    onMessage({ text: t(CommonKey.lnmOpened, { file: opened.file }) });
+                  })
+                }
+              >
+                {t(CommonKey.lnmOpenLeg)}
+              </button>
               {canStartFlights && (
                 <>
                   {' '}

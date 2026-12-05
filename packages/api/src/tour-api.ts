@@ -40,6 +40,16 @@ import {
   routeContext,
   tourFms,
   tourFromCandidate,
+  tourLnmpln,
+  parseLnmpln,
+  planWaypoints,
+  defaultRules,
+  FlightRules,
+  LnmplnError,
+  TourSource,
+  TourStatus,
+  TourType,
+  type LnmplnPlan,
   userChosen,
   type Alternate,
   type AirportDetail,
@@ -63,6 +73,8 @@ import {
   type GenerateCandidatesInput,
   type GetAirportInput,
   type GetAlternatesInput,
+  type ImportLnmplnInput,
+  type LegInput,
   type ListToursInput,
   type SaveTourInput,
   type SearchAirportsInput,
@@ -90,6 +102,11 @@ export const ApiErrorCode = {
   /** Not a JPEG, PNG or WebP image, or too large. */
   badCover: 'bad-cover',
   noCover: 'no-cover',
+  /** A file is not a Little Navmap plan from airport to airport. */
+  badPlan: 'bad-plan',
+  noSuchLeg: 'no-such-leg',
+  /** Little Navmap's plan folder is not known here. */
+  noLittleNavmap: 'no-little-navmap',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -119,6 +136,10 @@ export interface TourApiOptions {
   ) => Promise<TourPicture | null>;
   /** The languages the application speaks, for the check before publishing. */
   readonly languages?: () => readonly string[];
+  /** Little Navmap's folder for flight plans. */
+  readonly littleNavmapFolder?: () => Promise<string | undefined>;
+  /** Opens a plan file in Little Navmap (the `.lnmpln` handler). */
+  readonly openPlan?: (file: string) => void;
 }
 
 export interface WithProvenance {
@@ -159,6 +180,11 @@ export interface RemoveTourResult {
   readonly movedToTrash: boolean;
 }
 
+export interface ImportPlansResult {
+  readonly tour: Tour;
+  readonly warnings: readonly ImportWarning[];
+}
+
 export interface ExportFmsResult {
   readonly folder: string;
   readonly files: readonly string[];
@@ -171,6 +197,8 @@ export const ImportWarningCode = {
   distanceChanged: 'distance-changed',
   noScenery: 'no-scenery',
   skippedFile: 'skipped-file',
+  /** Plans did not join up: a leg between them was added (`ident`: where it ends). */
+  addedLeg: 'added-leg',
   /** Not every airport is in the database: the route keeps the package's figures. */
   notRecalculated: 'not-recalculated',
 } as const;
@@ -488,6 +516,131 @@ export class TourApi {
   }
 
   /**
+   * One Little Navmap plan per leg, into Little Navmap's plan folder (or
+   * `folder`), in a folder named after the tour.
+   */
+  async exportLnmpln(input: TourIdInput & { readonly folder?: string }): Promise<ExportFmsResult> {
+    const tour = await this.tour(input.id);
+    const folder = await this.plansFolder(tour, input.folder);
+    await mkdir(folder, { recursive: true });
+    const files: string[] = [];
+    for (const plan of tourLnmpln(tour, fileSlug(tour.name), this.now())) {
+      const file = path.join(folder, plan.name);
+      await writeFile(file, plan.content, 'utf8');
+      files.push(file);
+    }
+    return { folder, files };
+  }
+
+  /** Writes one leg's Little Navmap plan and opens it in Little Navmap. */
+  async openLegInLittleNavmap(input: LegInput): Promise<{ readonly file: string }> {
+    const tour = await this.tour(input.id);
+    const plan = tourLnmpln(tour, fileSlug(tour.name), this.now())[input.leg];
+    if (plan === undefined) {
+      throw new ApiError(ApiErrorCode.noSuchLeg, `The tour has no leg ${input.leg + 1}.`);
+    }
+    const folder = await this.plansFolder(tour);
+    await mkdir(folder, { recursive: true });
+    const file = path.join(folder, plan.name);
+    await writeFile(file, plan.content, 'utf8');
+    this.options.openPlan?.(file);
+    return { file };
+  }
+
+  /**
+   * A tour from Little Navmap plans, one leg each, flown in the order given.
+   * The airports must be in the database; the route is worked out again,
+   * with the plans' points between the airports as the legs' waypoints.
+   */
+  async importLnmpln(input: ImportLnmplnInput): Promise<ImportPlansResult> {
+    const plans = input.plans.map((file): LnmplnPlan => {
+      try {
+        return parseLnmpln(file.text);
+      } catch (error) {
+        if (error instanceof LnmplnError)
+          throw new ApiError(ApiErrorCode.badPlan, `${file.name}: ${error.message}`);
+        throw error;
+      }
+    });
+    const ident = (point: { readonly ident: string }) => point.ident.trim().toUpperCase();
+    const route: string[] = [];
+    const waypoints = new Map<number, ReturnType<typeof planWaypoints>>();
+    const warnings: ImportWarning[] = [];
+    for (const plan of plans) {
+      const departure = ident(plan.departure);
+      const last = route.at(-1);
+      if (last === undefined) route.push(departure);
+      else if (last !== departure) {
+        route.push(departure);
+        warnings.push({ code: ImportWarningCode.addedLeg, ident: departure });
+      }
+      waypoints.set(route.length - 1, planWaypoints(plan));
+      route.push(ident(plan.destination));
+    }
+    const aircraft = AircraftClasses[input.aircraftClass];
+    const rules = plans.every((plan) => plan.flightRules === FlightRules.ifr)
+      ? { ...defaultRules(false), flightRules: FlightRules.ifr }
+      : plans.every((plan) => plan.flightRules === FlightRules.vfr)
+        ? { ...defaultRules(true), flightRules: FlightRules.vfr }
+        : defaultRules(aircraft.visualRules);
+    const at = this.now().toISOString();
+    const first = input.plans[0]?.name.replace(/\.lnmpln$/i, '').trim();
+    const name =
+      input.name ??
+      (input.plans.length === 1 && first !== undefined && first !== ''
+        ? first.slice(0, ApiLimit.maxTourNameLength)
+        : `${route[0]} – ${route.at(-1)}`);
+    const skeleton: Tour = {
+      schemaVersion: TourFormat.schemaVersion,
+      id: this.newId(),
+      version: TourFormat.firstVersion,
+      name: cleanText(name),
+      description: '',
+      type: TourType.free,
+      tags: [],
+      favorite: false,
+      author: { name: null, source: TourSource.import },
+      createdAt: at,
+      updatedAt: at,
+      aircraft: { classId: aircraft.id, profile: aircraft },
+      plannedAt: input.plannedAt ?? at,
+      settings: {
+        avoidHubs: aircraft.avoidHubs,
+        allowClosed: false,
+        allowMilitary: false,
+        countries: [],
+        legMinNm: aircraft.legNm.min,
+        legMaxNm: aircraft.legNm.max,
+      },
+      generation: null,
+      stops: [],
+      legs: [],
+      rules,
+      sideLoops: [],
+      event: null,
+      totals: { totalNm: 0, flightMinutes: 0, days: 0 },
+      score: null,
+      warnings: [],
+      provenance: this.tourProvenance(),
+      progress: {
+        status: TourStatus.planned,
+        completedLegs: [],
+        legs: [],
+        startedAt: null,
+        completedAt: null,
+      },
+    };
+    const routed = this.reroute(skeleton, route, { added: route });
+    const tour: Tour = {
+      ...routed,
+      version: TourFormat.firstVersion,
+      legs: routed.legs.map((leg, index) => ({ ...leg, waypoints: waypoints.get(index) ?? [] })),
+    };
+    await this.library().create(tour);
+    return { tour: (await this.library().get(tour.id)) ?? tour, warnings };
+  }
+
+  /**
    * Looks for a picture of the tour once: found, it is kept with the tour;
    * none found, that is kept too (null), so it is not looked for again.
    * `again` looks once more, for a tour that has a picture or none.
@@ -717,6 +870,18 @@ export class TourApi {
       ...(options.added === undefined ? {} : { added: options.added }),
     });
     return options.keepVersion === true ? { ...rerouted, version: tour.version } : rerouted;
+  }
+
+  /** Where a tour's Little Navmap plans go: a folder per tour. */
+  private async plansFolder(tour: Tour, folder?: string): Promise<string> {
+    const base = folder ?? (await this.options.littleNavmapFolder?.());
+    if (base === undefined) {
+      throw new ApiError(
+        ApiErrorCode.noLittleNavmap,
+        "Little Navmap's folder for flight plans is not known here.",
+      );
+    }
+    return path.join(base, fileSlug(tour.name));
   }
 
   private library(): TourLibrary {

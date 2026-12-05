@@ -12,6 +12,8 @@ import {
   ReverseTourInput,
   FindTourPictureInput,
   EditTourInput,
+  ImportLnmplnInput,
+  LegInput,
   ListToursInput,
   PackageError,
   PackageErrorCode,
@@ -22,7 +24,7 @@ import {
   type TourApi,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { ApiPath, CoverFormat, CoverMediaType } from '@xtour/core';
+import { ApiPath, CoverFormat, CoverMediaType, LnmplnFormat, TourLimit } from '@xtour/core';
 import type { Logger } from '../logging';
 import { HttpStatus } from '../server.constants';
 
@@ -41,7 +43,13 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.noTourStore]: HttpStatus.serviceUnavailable,
   [ApiErrorCode.badCover]: HttpStatus.unprocessable,
   [ApiErrorCode.noCover]: HttpStatus.notFound,
+  [ApiErrorCode.badPlan]: HttpStatus.unprocessable,
+  [ApiErrorCode.noSuchLeg]: HttpStatus.notFound,
+  [ApiErrorCode.noLittleNavmap]: HttpStatus.conflict,
 };
+
+/** Little Navmap plans arrive as JSON text, up to a full tour of them. */
+const PlansBodyLimit = LnmplnFormat.maxBytes * TourLimit.maxStops;
 
 /** Query strings carry text: "true" and "false" become booleans. */
 const ListQuery = ListToursInput.extend({
@@ -163,6 +171,35 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       TourIdInput,
       (request) => request.params,
       (input) => api.exportFms(input),
+    ),
+  );
+
+  app.post(
+    ApiPath.tourLnmpln,
+    handle(
+      TourIdInput,
+      (request) => request.params,
+      (input) => api.exportLnmpln(input),
+    ),
+  );
+  app.post(
+    ApiPath.tourLegLittleNavmap,
+    handle(
+      LegInput,
+      (request) => {
+        const params = request.params as { id?: string; leg?: string };
+        return { id: params.id, leg: Number(params.leg) };
+      },
+      (input) => api.openLegInLittleNavmap(input),
+    ),
+  );
+  app.post(
+    ApiPath.tourImportLnmpln,
+    { bodyLimit: PlansBodyLimit },
+    handle(
+      ImportLnmplnInput,
+      (request) => request.body,
+      (input) => api.importLnmpln(input),
     ),
   );
 
