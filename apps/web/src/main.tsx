@@ -11,8 +11,6 @@ import { App } from './App';
 import { Booklet } from './booklet/Booklet';
 import { ConfirmProvider } from './ConfirmDialog';
 import { LengthUnitProvider } from './length-unit';
-import '@fontsource/arsenal/400.css';
-import '@fontsource/arsenal/700.css';
 import '@fontsource/b612-mono/400.css';
 import '@fontsource/b612-mono/700.css';
 import './styles.css';

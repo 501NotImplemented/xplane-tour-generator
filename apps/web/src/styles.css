@@ -3,8 +3,8 @@
  *
  * The map fills the window; the panel on the left holds one section at a
  * time. Magenta is the GPS course line and nothing else: the route on the
- * map, the leg being flown, the section open now. Text is Arsenal (Latin and
- * Cyrillic); idents and figures are B612 Mono, the Airbus cockpit face.
+ * map, the leg being flown, the section open now. Text is Segoe UI, the
+ * system face; idents and figures are B612 Mono, the Airbus cockpit face.
  */
 
 :root,
@@ -51,7 +51,7 @@
 }
 
 :root {
-  --text: 'Arsenal', 'Segoe UI', system-ui, sans-serif;
+  --text: 'Segoe UI', system-ui, sans-serif;
   --figures: 'B612 Mono', 'Cascadia Mono', Consolas, monospace;
   --step--1: 0.8125rem;
   --step-0: 1rem;

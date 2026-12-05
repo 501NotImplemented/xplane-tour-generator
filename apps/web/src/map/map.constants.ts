@@ -101,7 +101,7 @@ export const MapView = {
  * the stack below is a CSS font-family list, Cyrillic included.
  */
 export const MapLabel = {
-  fontStack: ['Arsenal', 'Segoe UI', 'Noto Sans', 'sans-serif'],
+  fontStack: ['Segoe UI', 'Noto Sans', 'sans-serif'],
   clusterTextSize: 11,
   identTextSize: 11,
   /** Airport idents appear from this zoom (clusters have dissolved by then). */

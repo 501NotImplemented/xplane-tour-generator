@@ -97,7 +97,7 @@ ${DataAndRuntime}
 
 Fonts
 -----
-Arsenal (Andrij Shevchenko) and B612 Mono (Airbus, Intactile Design):
+B612 Mono (Airbus, Intactile Design):
 SIL Open Font License 1.1.
 
 Packages
