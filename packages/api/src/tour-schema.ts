@@ -11,11 +11,8 @@
 import { z } from 'zod';
 import {
   AircraftClassId,
-  DiversionCredit,
   Evidence,
-  FlightRules,
   LegOutcome,
-  LegOrder,
   StopOrigin,
   StopRole,
   TourFormat,
@@ -28,55 +25,44 @@ import {
 } from '@xtour/core';
 import { ApiLimit } from './api.constants';
 import { CompleteGeneratorRequest, toGeneratorRequest } from './api-inputs';
+import {
+  AltitudeFeet,
+  cleanText,
+  Distance,
+  Ident,
+  Instant,
+  Latitude,
+  LegRulesSchema,
+  Longitude,
+  Name,
+  Text,
+  TourRulesSchema,
+  WaypointSchema,
+} from './rule-schema';
+
+export { cleanText };
 
 const enumValues = <T extends Record<string, string>>(values: T) =>
   Object.values(values) as [T[keyof T], ...T[keyof T][]];
 
-/** Control characters other than tab and line feed. */
-// eslint-disable-next-line no-control-regex
-const ControlCharacters = /[\u0000-\u0008\u000B-\u001F\u007F]/g;
-const HtmlTag = /<\/?[a-zA-Z!][^>]*>/g;
-
-/** Sanitized text: no control characters, no HTML tags, trimmed. */
-export function cleanText(text: string): string {
-  return text.replace(ControlCharacters, '').replace(HtmlTag, '').trim();
-}
-
 /** Bounds of the values: guards against nonsense, not rules. */
 const Bound = {
-  latitude: 90,
-  longitude: 180,
   fullCircle: 360,
   halfCircle: 180,
   countryCode: 2,
   languageCode: 16,
   stationName: 200,
   classification: 40,
-  routeString: 1000,
   source: 500,
   url: 2000,
   profileNm: 5000,
   cruiseKts: 700,
-  minAltitudeFeet: -2000,
-  maxAltitudeFeet: 60_000,
   percent: 100,
   warningsPerStop: 10,
 } as const;
 
-const Text = (max: number) => z.string().max(max).transform(cleanText);
-const Name = (max: number) => Text(max).pipe(z.string().min(1));
-const Instant = z.iso.datetime({ offset: true });
-// Kept as X-Plane writes it: a few apt.dat idents are lowercase ("hcsh"),
-// and the airport is found, and started at, only by its own spelling.
-const Ident = z
-  .string()
-  .regex(/^[A-Za-z0-9_-]+$/, 'letters, digits, dashes')
-  .max(ApiLimit.maxIdentLength);
-const Latitude = z.number().min(-Bound.latitude).max(Bound.latitude);
-const Longitude = z.number().min(-Bound.longitude).max(Bound.longitude);
 const Degrees = z.number().min(0).max(Bound.fullCircle);
 const Variation = z.number().min(-Bound.halfCircle).max(Bound.halfCircle);
-const Distance = z.number().min(0).max(ApiLimit.maxTotalNm);
 const Count = z.number().int().min(0);
 const Percent = z.number().min(0).max(Bound.percent);
 const Version = z.string().regex(/^\d+\.\d+\.\d+$/, 'semantic version such as 1.0.0');
@@ -104,35 +90,6 @@ const Alternate = z.object({
   longestRunwayMeters: z.number().min(0).max(ApiLimit.maxRunwayMeters),
 });
 
-const Waypoint = z.object({
-  ident: Ident.nullable(),
-  name: Text(ApiLimit.maxTourNameLength).nullable(),
-  latitude: Latitude,
-  longitude: Longitude,
-  radiusNm: Distance.nullable(),
-});
-
-const DiversionRule = z.object({
-  allowed: z.boolean(),
-  credit: z.enum(enumValues(DiversionCredit)),
-});
-
-const AltitudeFeet = z.number().min(Bound.minAltitudeFeet).max(Bound.maxAltitudeFeet);
-
-const LegRules = z.object({
-  altitudeBand: z
-    .object({ minFeet: AltitudeFeet.nullable(), maxFeet: AltitudeFeet.nullable() })
-    .exactOptional(),
-  speedLimit: z
-    .object({ maxKts: z.number().positive().max(Bound.cruiseKts), belowFeet: AltitudeFeet })
-    .exactOptional(),
-  departureWindow: z.object({ from: Instant, to: Instant }).exactOptional(),
-  timeLimitMinutes: z.number().positive().exactOptional(),
-  maxTouchdownFpm: z.number().positive().exactOptional(),
-  routeString: Text(Bound.routeString).exactOptional(),
-  diversion: DiversionRule.exactOptional(),
-});
-
 const Leg = z.object({
   from: Ident,
   to: Ident,
@@ -144,8 +101,8 @@ const Leg = z.object({
   arriveAt: Instant,
   minutes: Count,
   alternates: z.array(Alternate).max(ApiLimit.maxAlternates),
-  waypoints: z.array(Waypoint).max(TourLimit.maxStops),
-  rules: LegRules.nullable(),
+  waypoints: z.array(WaypointSchema).max(TourLimit.maxStops),
+  rules: LegRulesSchema.nullable(),
   booklet: z
     .record(z.string().max(Bound.languageCode), Text(TourLimit.maxBookletLength))
     .nullable(),
@@ -241,21 +198,7 @@ export const TourSchema = z
       .nullable(),
     stops: z.array(Stop).min(TourLimit.minStops).max(TourLimit.maxStops),
     legs: z.array(Leg).min(1).max(TourLimit.maxStops),
-    rules: z.object({
-      legOrder: z.enum(enumValues(LegOrder)),
-      fullStop: z.literal(true),
-      diversion: DiversionRule,
-      teleportDetection: z.boolean(),
-      flightRules: z.enum(enumValues(FlightRules)),
-      validity: z.object({ from: Instant.nullable(), to: Instant.nullable() }).nullable(),
-      allowedAircraft: z
-        .object({
-          categories: z.array(Name(TourLimit.maxTagLength)).max(ApiLimit.maxListItems),
-          icaoTypes: z.array(Ident).max(ApiLimit.maxListItems),
-          maxMtowKg: z.number().positive().nullable(),
-        })
-        .nullable(),
-    }),
+    rules: TourRulesSchema,
     sideLoops: z.array(z.unknown()).max(0),
     event: z
       .object({ name: Name(TourLimit.maxNameLength), url: z.url().max(Bound.url).nullable() })

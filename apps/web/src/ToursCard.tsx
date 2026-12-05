@@ -42,6 +42,7 @@ import {
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { RuleList } from './RuleList';
+import { LegRulesEditor, TourRulesEditor } from './RulesEditor';
 import { legRuleLines, tourRuleLines } from './rule-text';
 import { tourDescription } from './route-description';
 import {
@@ -792,6 +793,17 @@ function TourEditor({
         lines={tourRuleLines(tour.rules, i18n.language)}
         heading={<h4>{t(CommonKey.rulesTitle)}</h4>}
       />
+      <TourRulesEditor
+        key={tour.id}
+        rules={tour.rules}
+        busy={busy}
+        onSave={(rules) =>
+          run(async () => {
+            onChanged(await api.updateTour(tour.id, { rules }));
+            onMessage({ text: t(CommonKey.rulesFormSaved) });
+          })
+        }
+      />
 
       <h4>{t(CommonKey.toursLegs)}</h4>
       <LegTable
@@ -807,6 +819,17 @@ function TourEditor({
             <RuleList
               lines={legRuleLines(leg, i18n.language)}
               heading={<p className="rule-heading">{t(CommonKey.rulesLegTitle)}</p>}
+            />
+            <LegRulesEditor
+              key={`${tour.id}-${leg.from}-${leg.to}`}
+              leg={leg}
+              busy={busy}
+              onSave={(rules, waypoints) =>
+                run(async () => {
+                  onChanged(await api.updateTour(tour.id, { legs: [{ index, rules, waypoints }] }));
+                  onMessage({ text: t(CommonKey.rulesFormSaved) });
+                })
+              }
             />
             <p className="leg-actions">
               {results.has(index) && (

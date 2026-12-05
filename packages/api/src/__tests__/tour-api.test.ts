@@ -11,7 +11,7 @@ import {
   type GeneratorAirport,
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
-import { GenerateCandidatesInput, SaveTourInput } from '../api-inputs';
+import { GenerateCandidatesInput, SaveTourInput, UpdateTourInput } from '../api-inputs';
 import { ProvenanceKind } from '../provenance';
 import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
@@ -220,6 +220,49 @@ describe('tour API', () => {
     await expect(api.getTour({ id: copy.id })).rejects.toMatchObject({
       code: ApiErrorCode.noSuchTour,
     });
+  });
+
+  it('sets the tour rules and a leg rules, which a route edit keeps', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Rules', request: generated.request, rank: 1 }),
+    );
+    const input = UpdateTourInput.parse({
+      id: tour.id,
+      rules: {
+        ...tour.rules,
+        legOrder: 'any-order',
+        validity: { from: '2027-06-01', to: null },
+        allowedAircraft: { categories: [], icaoTypes: ['C172'], maxMtowKg: null },
+      },
+      legs: [
+        {
+          index: 1,
+          rules: {
+            altitudeBand: { minFeet: 3000, maxFeet: 5500 },
+            departureWindow: { from: '06:00', to: '09:30' },
+            maxTouchdownFpm: 300,
+          },
+          waypoints: [{ ident: 'G33', name: null, latitude: 1, longitude: 1, radiusNm: 2 }],
+        },
+      ],
+    });
+    const { tour: updated } = await api.updateTour(input);
+    expect(updated.rules.legOrder).toBe('any-order');
+    expect(updated.legs[0]?.rules).toBeNull();
+    expect(updated.legs[1]?.rules?.departureWindow).toEqual({ from: '06:00', to: '09:30' });
+    expect((await api.getTour({ id: tour.id })).tour.legs[1]?.waypoints).toHaveLength(1);
+
+    const last = updated.stops.length - 1;
+    const { tour: edited } = await api.editTour({
+      id: tour.id,
+      edits: [{ kind: 'remove', index: last - 1 }],
+    });
+    expect(edited.legs[1]?.rules?.maxTouchdownFpm).toBe(300);
+    await expect(
+      api.updateTour({ id: tour.id, legs: [{ index: 40, rules: null, waypoints: [] }] }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badEdit });
   });
 
   it('writes one FMS plan per leg', async () => {

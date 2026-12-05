@@ -40,6 +40,9 @@ import {
   type RecorderStatus,
   type Tour,
   type TourEdit,
+  type LegRules,
+  type TourRules,
+  type TourWaypoint,
   type TourSummary,
   type XPlaneLinkStatus,
   flightPath,
@@ -127,6 +130,14 @@ export interface TourChanges {
   readonly tags?: string[];
   readonly favorite?: boolean;
   readonly plannedAt?: string;
+  /** The tour rules, whole. */
+  readonly rules?: TourRules;
+  /** Rules and waypoints of single legs. */
+  readonly legs?: readonly {
+    readonly index: number;
+    readonly rules: LegRules | null;
+    readonly waypoints: readonly TourWaypoint[];
+  }[];
 }
 
 export const api = {

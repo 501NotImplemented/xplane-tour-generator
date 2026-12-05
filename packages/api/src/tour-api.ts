@@ -323,12 +323,28 @@ export class TourApi {
 
   async updateTour(input: UpdateTourInput): Promise<TourResult> {
     const original = await this.tour(input.id);
+    const legChanges = new Map((input.legs ?? []).map((change) => [change.index, change]));
+    const missing = [...legChanges.keys()].find((index) => index >= original.legs.length);
+    if (missing !== undefined) {
+      throw new ApiError(ApiErrorCode.badEdit, `the tour has no leg ${missing + 1}`);
+    }
     let tour: Tour = {
       ...original,
       ...(input.name === undefined ? {} : { name: cleanText(input.name) }),
       ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
       ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
       ...(input.favorite === undefined ? {} : { favorite: input.favorite }),
+      ...(input.rules === undefined ? {} : { rules: input.rules }),
+      ...(legChanges.size === 0
+        ? {}
+        : {
+            legs: original.legs.map((leg, index) => {
+              const change = legChanges.get(index);
+              return change === undefined
+                ? leg
+                : { ...leg, rules: change.rules, waypoints: change.waypoints };
+            }),
+          }),
       updatedAt: this.now().toISOString(),
     };
     const plannedAt =

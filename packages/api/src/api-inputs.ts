@@ -18,6 +18,7 @@ import {
 } from '@xtour/core';
 import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
 import { ApiLimit } from './api.constants';
+import { LegRulesSchema, TourRulesSchema, WaypointSchema } from './rule-schema';
 
 /** ISO 3166-1 alpha-2. */
 const CountryCodeLength = 2;
@@ -258,6 +259,23 @@ export const UpdateTourInput = z.object({
   tags: Tags.optional(),
   favorite: z.boolean().optional(),
   plannedAt: Instant.optional().describe('New departure of the first leg; times are recalculated'),
+  rules: TourRulesSchema.optional().describe(
+    'The tour rules, whole: what a flight must do to count',
+  ),
+  legs: z
+    .array(
+      z.object({
+        index: z.number().int().min(0).max(TourLimit.maxStops).describe('Leg number, from 0'),
+        rules: LegRulesSchema.nullable().describe('The leg rules, whole; null: none of its own'),
+        waypoints: z
+          .array(WaypointSchema)
+          .max(TourLimit.maxStops)
+          .describe('Points the track must pass within their radius'),
+      }),
+    )
+    .max(TourLimit.maxStops)
+    .optional()
+    .describe('Rules and waypoints of single legs; the other legs keep theirs'),
 });
 export type UpdateTourInput = z.output<typeof UpdateTourInput>;
 
