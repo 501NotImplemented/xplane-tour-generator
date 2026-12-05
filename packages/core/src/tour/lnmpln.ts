@@ -18,9 +18,17 @@
  * `Pos` carries Lon, Lat and Alt (feet) as attributes. The first and the
  * last waypoint are the airports of the leg; the ones between are points
  * to pass, written as user points.
+ *
+ * A leg with an IFR route (section 22) adds `<Procedures>` (SID, STAR,
+ * Approach by name, runway and transition) and its airway points, each
+ * with `Region` and the `Airway` flown to it; Little Navmap loads the
+ * procedures from its own navdata.
  */
 import { Application } from '../application.constants';
 import { FlightRules } from './tour.constants';
+import { approachRank } from '../navdata/cifp';
+import { ApproachTypes, NavPointKind, RunwayPrefix } from '../navdata/navdata.constants';
+import type { IfrRoute } from '../navdata/navdata-types';
 import type { Tour, TourLeg, TourStop, TourWaypoint } from './tour-types';
 import { VfrAltitude, suggestedVfrAltitude } from './vfr-altitude';
 
@@ -81,6 +89,8 @@ const leaf = (depth: number, name: string, value: string): string =>
 interface PlanPoint {
   readonly name: string | null;
   readonly ident: string;
+  readonly region?: string;
+  readonly airway?: string;
   readonly type: string;
   readonly latitude: number;
   readonly longitude: number;
@@ -91,6 +101,8 @@ function point(depth: number, tag: string, entry: PlanPoint): string[] {
   return element(depth, tag, [
     ...(entry.name === null || entry.name === '' ? [] : [leaf(depth + 1, 'Name', entry.name)]),
     leaf(depth + 1, 'Ident', planIdent(entry.ident)),
+    ...(entry.region === undefined ? [] : [leaf(depth + 1, 'Region', entry.region)]),
+    ...(entry.airway === undefined ? [] : [leaf(depth + 1, 'Airway', entry.airway)]),
     leaf(depth + 1, 'Type', entry.type),
     `${Indent.repeat(depth + 1)}${position(entry.latitude, entry.longitude, entry.altitudeFeet)}`,
   ]);
@@ -117,6 +129,49 @@ export function legCruiseFeet(
   return level;
 }
 
+const PointType = {
+  [NavPointKind.fix]: LnmplnWaypointType.waypoint,
+  [NavPointKind.vor]: LnmplnWaypointType.vor,
+  [NavPointKind.ndb]: LnmplnWaypointType.ndb,
+} as const;
+
+const runwayName = (runway: string | null): string | null =>
+  runway === null ? null : runway.replace(RunwayPrefix, '');
+
+function procedures(route: IfrRoute): string[] {
+  const depth = Depth.entry + 1;
+  const part = (tag: string, name: string, runway: string | null, transition: string | null) =>
+    element(Depth.entry, tag, [
+      leaf(depth, 'Name', name),
+      ...(runwayName(runway) === null ? [] : [leaf(depth, 'Runway', runwayName(runway) as string)]),
+      ...(transition === null ? [] : [leaf(depth, 'Transition', transition)]),
+    ]);
+  const approach = route.approach;
+  const children = [
+    ...(route.sid === null
+      ? []
+      : part('SID', route.sid.name, route.departureRunway, route.sid.transition)),
+    ...(route.star === null
+      ? []
+      : part('STAR', route.star.name, route.arrivalRunway, route.star.transition)),
+    ...(approach === null
+      ? []
+      : element(Depth.entry, 'Approach', [
+          leaf(depth, 'Name', approach.name),
+          leaf(depth, 'ARINC', approach.name),
+          ...(runwayName(route.arrivalRunway) === null
+            ? []
+            : [leaf(depth, 'Runway', runwayName(route.arrivalRunway) as string)]),
+          leaf(depth, 'Type', ApproachTypes[approachRank(approach.name)]?.label ?? approach.name),
+          ...(approach.name.includes('-')
+            ? [leaf(depth, 'Suffix', approach.name.split('-')[1] as string)]
+            : []),
+          ...(approach.transition === null ? [] : [leaf(depth, 'Transition', approach.transition)]),
+        ])),
+  ];
+  return children.length === 0 ? [] : element(Depth.section, 'Procedures', children);
+}
+
 export interface LnmplnLegOptions {
   readonly tourName: string;
   /** 0-based. */
@@ -133,8 +188,10 @@ export function legLnmpln(
   leg: TourLeg,
   options: LnmplnLegOptions,
 ): string {
-  const cruise = legCruiseFeet(from, to, leg, options.flightRules);
-  const type = options.flightRules === FlightRules.ifr ? PlanType.ifr : PlanType.vfr;
+  const route = leg.ifr;
+  const cruise = route?.cruiseFeet ?? legCruiseFeet(from, to, leg, options.flightRules);
+  const type =
+    options.flightRules === FlightRules.ifr || route !== undefined ? PlanType.ifr : PlanType.vfr;
   const header = element(Depth.section, 'Header', [
     leaf(Depth.entry, 'FlightplanType', type),
     leaf(Depth.entry, 'CruisingAlt', String(Math.round(cruise))),
@@ -175,40 +232,56 @@ export function legLnmpln(
     longitude: stop.longitude,
     altitudeFeet: stop.elevationFeet ?? 0,
   });
+  const middle: PlanPoint[] =
+    route !== undefined
+      ? route.points.map((entry) => ({
+          name: null,
+          ident: entry.ident,
+          region: entry.region,
+          ...(entry.airway === null ? {} : { airway: entry.airway }),
+          type: PointType[entry.kind],
+          latitude: entry.latitude,
+          longitude: entry.longitude,
+          altitudeFeet: cruise,
+        }))
+      : leg.waypoints.map((waypoint, index) => passPoint(waypoint, index, cruise));
   const waypoints = element(Depth.section, 'Waypoints', [
     ...point(Depth.entry, 'Waypoint', airport(from)),
-    ...leg.waypoints.flatMap((waypoint, index) =>
-      point(
-        Depth.entry,
-        'Waypoint',
-        waypoint.action !== undefined && waypoint.ident !== null
-          ? {
-              name: waypoint.name,
-              ident: waypoint.ident,
-              type: LnmplnWaypointType.airport,
-              latitude: waypoint.latitude,
-              longitude: waypoint.longitude,
-              altitudeFeet: 0,
-            }
-          : {
-              name: waypoint.name,
-              ident: waypoint.ident ?? `WP${index + 1}`,
-              type: LnmplnWaypointType.user,
-              latitude: waypoint.latitude,
-              longitude: waypoint.longitude,
-              altitudeFeet: cruise,
-            },
-      ),
-    ),
+    ...middle.flatMap((entry) => point(Depth.entry, 'Waypoint', entry)),
     ...point(Depth.entry, 'Waypoint', airport(to)),
   ]);
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     `<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="${LnmplnFormat.schema}">`,
-    ...element(1, 'Flightplan', [...header, ...alternates, ...waypoints]),
+    ...element(1, 'Flightplan', [
+      ...header,
+      ...(route === undefined ? [] : procedures(route)),
+      ...alternates,
+      ...waypoints,
+    ]),
     '</LittleNavmap>',
     '',
   ].join('\n');
+}
+
+function passPoint(waypoint: TourWaypoint, index: number, cruise: number): PlanPoint {
+  return waypoint.action !== undefined && waypoint.ident !== null
+    ? {
+        name: waypoint.name,
+        ident: waypoint.ident,
+        type: LnmplnWaypointType.airport,
+        latitude: waypoint.latitude,
+        longitude: waypoint.longitude,
+        altitudeFeet: 0,
+      }
+    : {
+        name: waypoint.name,
+        ident: waypoint.ident ?? `WP${index + 1}`,
+        type: LnmplnWaypointType.user,
+        latitude: waypoint.latitude,
+        longitude: waypoint.longitude,
+        altitudeFeet: cruise,
+      };
 }
 
 export interface LnmplnFile {

@@ -12,6 +12,7 @@ export * from './grand-tour-library';
 export * from './series-library';
 export * from './tour-package';
 export * from './tour-api';
+export * from './navdata-source';
 export * from './flight-library';
 export * from './test-tours';
 export * from './wikimedia-picture';

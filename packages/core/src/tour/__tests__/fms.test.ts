@@ -1,12 +1,45 @@
 import { describe, expect, it } from 'vitest';
 import { airacCycle, legFms, tourFms } from '../fms';
 import type { Tour, TourLeg, TourStop } from '../tour-types';
+import { IfrRouteFixture } from './ifr-route.fixture';
 
 const stop = (ident: string, latitude: number, longitude: number, elevation: number | null) =>
   ({ ident, latitude, longitude, elevationFeet: elevation }) as TourStop;
 const leg = { waypoints: [] } as unknown as TourLeg;
 
 describe('FMS plans', () => {
+  it('names the procedures of an IFR route and lists its airways', () => {
+    const text = legFms(
+      stop('AAAA', 50, 10, 500),
+      stop('BBBB', 50, 13, 400),
+      { waypoints: [], ifr: IfrRouteFixture } as unknown as TourLeg,
+      new Date('2026-12-04T00:00:00Z'),
+    );
+    expect(text).toBe(
+      [
+        'I',
+        '1100 Version',
+        'CYCLE 2612',
+        'ADEP AAAA',
+        'DEPRWY RW25',
+        'SID DEP1A',
+        'ADES BBBB',
+        'DESRWY RW27L',
+        'STAR ARR1A',
+        'STARTRANS EAST1',
+        'APP I27L-Y',
+        'APPTRANS BB002',
+        'NUMENR 4',
+        '1 AAAA ADEP 500.000000 50.000000 10.000000',
+        // The SID's last fix (WEST1) is the SID's own.
+        '3 VOR UL1 25000.000000 50.000000 11.800000',
+        '11 EAST1 UM2 25000.000000 50.000000 12.700000',
+        '1 BBBB ADES 400.000000 50.000000 13.000000',
+        '',
+      ].join('\n'),
+    );
+  });
+
   it('writes a touch and go as an airport, a waypoint as a point', () => {
     const text = legFms(
       stop('EDFE', 49.96125, 8.643611, 364),

@@ -11,6 +11,7 @@
 import { z } from 'zod';
 import {
   AircraftClassId,
+  NavPointKind,
   CoverFormat,
   CoverMediaType,
   Evidence,
@@ -61,6 +62,10 @@ const Bound = {
   cruiseKts: 700,
   percent: 100,
   warningsPerStop: 10,
+  procedureName: 12,
+  approachLabel: 30,
+  routePoints: 400,
+  routeString: 4000,
 } as const;
 
 const Degrees = z.number().min(0).max(Bound.fullCircle);
@@ -92,6 +97,49 @@ const Alternate = z.object({
   longestRunwayMeters: z.number().min(0).max(ApiLimit.maxRunwayMeters),
 });
 
+const ProcedureName = z
+  .string()
+  .regex(/^[A-Za-z0-9-]+$/, 'letters, digits, dashes')
+  .max(Bound.procedureName);
+const NavIdent = z
+  .string()
+  .regex(/^[A-Za-z0-9]+$/, 'letters and digits')
+  .max(Bound.procedureName);
+
+/** An IFR route (section 22), as navdata gave it. */
+const IfrRoute = z.object({
+  cycle: z
+    .string()
+    .regex(/^\d{4}$/)
+    .nullable(),
+  cruiseFeet: AltitudeFeet,
+  departureRunway: ProcedureName.nullable(),
+  sid: z.object({ name: ProcedureName, transition: ProcedureName.nullable() }).nullable(),
+  points: z
+    .array(
+      z.object({
+        ident: NavIdent,
+        region: NavIdent,
+        kind: z.enum(enumValues(NavPointKind)),
+        latitude: Latitude,
+        longitude: Longitude,
+        airway: ProcedureName.nullable(),
+      }),
+    )
+    .max(Bound.routePoints),
+  star: z.object({ name: ProcedureName, transition: ProcedureName.nullable() }).nullable(),
+  arrivalRunway: ProcedureName.nullable(),
+  approach: z
+    .object({
+      name: ProcedureName,
+      label: Text(Bound.approachLabel),
+      transition: ProcedureName.nullable(),
+    })
+    .nullable(),
+  routeString: Text(Bound.routeString),
+  distanceNm: Distance,
+});
+
 const Leg = z.object({
   from: Ident,
   to: Ident,
@@ -106,6 +154,7 @@ const Leg = z.object({
   waypoints: z.array(WaypointSchema).max(TourLimit.maxStops),
   rules: LegRulesSchema.nullable(),
   booklet: LegBriefingSchema.nullable(),
+  ifr: IfrRoute.exactOptional(),
 });
 
 const Stop = z.object({

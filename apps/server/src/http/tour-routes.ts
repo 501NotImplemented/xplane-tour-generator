@@ -15,6 +15,7 @@ import {
   ReplanGrandTourInput,
   AddToSeriesInput,
   ApplySeriesRulesInput,
+  PlanIfrRoutesInput,
   CreateSeriesInput,
   MoreSeriesInput,
   PreviewSeriesInput,
@@ -60,6 +61,7 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.noSuchGrandTour]: HttpStatus.notFound,
   [ApiErrorCode.badSeries]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchSeries]: HttpStatus.notFound,
+  [ApiErrorCode.noNavdata]: HttpStatus.conflict,
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
@@ -194,6 +196,18 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       TourIdInput,
       (request) => request.params,
       (input) => api.exportLnmpln(input),
+    ),
+  );
+  app.post(
+    ApiPath.tourIfr,
+    handle(PlanIfrRoutesInput, withId, (input) => api.planIfrRoutes(input)),
+  );
+  app.delete(
+    ApiPath.tourIfr,
+    handle(
+      TourIdInput,
+      (request) => request.params,
+      (input) => api.clearIfrRoutes(input),
     ),
   );
   app.post(

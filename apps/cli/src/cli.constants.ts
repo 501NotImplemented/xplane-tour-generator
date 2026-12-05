@@ -39,6 +39,8 @@ export const ToolName = {
   addToSeries: 'add_to_series',
   applySeriesRules: 'apply_series_rules',
   exportSeries: 'export_series',
+  planIfrRoutes: 'plan_ifr_routes',
+  clearIfrRoutes: 'clear_ifr_routes',
 } as const;
 
 /** Folder of `.xtour` packages export_tour writes, in the data folder. */

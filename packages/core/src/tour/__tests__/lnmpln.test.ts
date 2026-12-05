@@ -10,6 +10,7 @@ import {
   tourLnmpln,
 } from '../lnmpln';
 import type { Tour, TourLeg, TourStop } from '../tour-types';
+import { IfrRouteFixture } from './ifr-route.fixture';
 
 const stop = (
   ident: string,
@@ -66,6 +67,27 @@ describe('Little Navmap plans', () => {
     expect(xml).toContain('<Pos Lon="8.643611" Lat="49.961250" Alt="384.00"/>');
     // Alternates come before the waypoints, as the schema orders them.
     expect(xml.indexOf('<Alternates>')).toBeLessThan(xml.indexOf('<Waypoints>'));
+  });
+
+  it('writes the procedures and airways of an IFR route', () => {
+    const xml = legLnmpln(from, to, { ...leg, ifr: IfrRouteFixture } as TourLeg, options);
+    expect(xml).toContain('<FlightplanType>IFR</FlightplanType>');
+    expect(xml).toContain('<CruisingAlt>25000</CruisingAlt>');
+    expect(xml).toMatch(/<SID>\s*<Name>DEP1A<\/Name>\s*<Runway>25<\/Runway>\s*<\/SID>/);
+    expect(xml).toMatch(
+      /<STAR>\s*<Name>ARR1A<\/Name>\s*<Runway>27L<\/Runway>\s*<Transition>EAST1<\/Transition>/,
+    );
+    expect(xml).toContain('<ARINC>I27L-Y</ARINC>');
+    expect(xml).toContain('<Type>ILS</Type>');
+    expect(xml).toContain('<Suffix>Y</Suffix>');
+    expect(xml).toMatch(
+      /<Ident>VOR<\/Ident>\s*<Region>ZZ<\/Region>\s*<Airway>UL1<\/Airway>\s*<Type>VOR<\/Type>/,
+    );
+    // The procedures come before the alternates and waypoints.
+    expect(xml.indexOf('<Procedures>')).toBeLessThan(xml.indexOf('<Alternates>'));
+    const plan = parseLnmpln(xml);
+    expect(plan.flightRules).toBe(FlightRules.ifr);
+    expect(plan.waypoints.map((point) => point.ident)).toEqual(['WEST1', 'VOR', 'EAST1']);
   });
 
   it('writes a touch and go as an airport', () => {

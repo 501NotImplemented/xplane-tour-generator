@@ -15,3 +15,4 @@ export * from './ourairports/ourairports';
 export * from './ourairports/airport-matcher';
 export * from './import/ourairports-import';
 export * from './import/ourairports-download';
+export * from './navdata/navdata-service';

@@ -58,6 +58,8 @@ export const ApiPath = {
   tourFms: '/api/tours/:id/fms',
   /** POST: one Little Navmap plan per leg into Little Navmap's plan folder. */
   tourLnmpln: '/api/tours/:id/lnmpln',
+  /** POST: IFR routes from X-Plane's navdata for the legs; DELETE: direct again. */
+  tourIfr: '/api/tours/:id/ifr',
   /** POST: writes the leg's Little Navmap plan and opens it there. */
   tourLegLittleNavmap: '/api/tours/:id/legs/:leg/little-navmap',
   /** POST: a tour from Little Navmap plans. */

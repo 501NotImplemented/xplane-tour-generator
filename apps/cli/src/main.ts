@@ -23,7 +23,7 @@ import {
   TourLibrary,
 } from '@xtour/api';
 import { Application, FmsFormat, GrandTourFormat, SeriesFormat, TourFormat } from '@xtour/core';
-import { AirportDatabase } from '@xtour/data';
+import { AirportDatabase, NavdataService } from '@xtour/data';
 import {
   detectPlatform,
   littleNavmapPlansFolder,
@@ -39,6 +39,8 @@ const FirstArgument = 2;
 const DatabaseFileName = 'airports.sqlite';
 /** The application's settings, where it keeps X-Plane's folder. */
 const SettingsFileName = 'settings.json';
+/** The application's approach index (server FileName.approachIndex). */
+const ApproachIndexFile = 'navdata-approaches.json';
 /** Overrides the folder from the settings. */
 const XPlaneFolderVariable = 'XTOUR_XPLANE';
 
@@ -100,6 +102,12 @@ async function main(): Promise<number> {
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     fmsFolder: () => (xplane ? path.join(xplane, ...FmsFormat.folder) : undefined),
+    // The index the application keeps is read, or made once per AIRAC cycle.
+    navdata: new NavdataService({
+      xplaneRoot: () => xplane ?? null,
+      indexFile: path.join(directories.data, ApproachIndexFile),
+      logger: { info: () => undefined, warn: () => undefined },
+    }),
     littleNavmapFolder: async () => {
       const environment = { platform, homeDirectory: os.homedir(), env: process.env };
       const settingsText = await readFile(littleNavmapSettingsFile(environment), 'utf8').catch(

@@ -104,6 +104,8 @@ export interface HttpServerServices {
   readonly grandTours?: GrandTourLibrary;
   /** Tour series (plan, section 13); absent: not offered. */
   readonly series?: SeriesLibrary;
+  /** X-Plane's navdata for IFR routes (plan, section 22); absent: legs stay direct. */
+  readonly navdata?: TourApiOptions['navdata'];
   readonly openPlan?: TourApiOptions['openPlan'];
   /** Online lookups (tour pictures); absent in tests and offline use. */
   readonly findPicture?: TourApiOptions['findPicture'];
@@ -186,6 +188,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.openPlan === undefined ? {} : { openPlan: services.openPlan }),
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),
+    ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.flights === undefined
       ? {}
       : {

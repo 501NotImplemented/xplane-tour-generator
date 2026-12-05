@@ -64,6 +64,7 @@ import {
 } from '@xtour/platform';
 import { bookletPrinter } from './booklet-printer';
 import path from 'node:path';
+import { NavdataService } from '@xtour/data';
 import { AirportDatabaseService } from './airports/airport-database-service';
 import { resolveAssetPaths } from './assets';
 import { FlightService } from './flight/flight-service';
@@ -237,6 +238,13 @@ async function main(): Promise<void> {
   });
   await xplaneService.refreshPluginState();
   const logbookReader = new XPlaneLogbookReader(() => installationPath);
+  const navdata = new NavdataService({
+    xplaneRoot: () => installationPath,
+    indexFile: path.join(directories.data, FileName.approachIndex),
+    logger,
+  });
+  // IFR tours need to know which airports have approaches: find out early.
+  void navdata.indexApproaches();
   const flightService: FlightService = new FlightService({
     flights: new FlightLibrary(path.join(directories.data, FlightFormat.folder)),
     tours,
@@ -345,6 +353,7 @@ async function main(): Promise<void> {
     tours,
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
+    navdata,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
     littleNavmapFolder: async () => {

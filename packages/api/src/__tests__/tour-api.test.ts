@@ -27,6 +27,8 @@ import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
+import { testNavdata } from './navdata-fixture';
+import { sampleTour } from './tour-fixture';
 import { readPackage, writePackage } from '../tour-package';
 
 /** A 900 m grass strip; a grid of them 0.5° apart around 49°N 30°E. */
@@ -953,5 +955,26 @@ describe('tour series', () => {
     await expect(
       api.createSeries({ template: preview.template, count: 4, indexes: [7] }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badSeries });
+  });
+});
+
+describe('IFR routes', () => {
+  it('plans the legs from navdata, keeps them in the library, and clears them', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    await library.create(sampleTour());
+    const api = new TourApi({ airports: source, tours: library, navdata: testNavdata() });
+    const { tour } = await api.planIfrRoutes({ id: sampleTour().id });
+    expect(tour.legs[0]?.ifr?.cycle).toBe('2612');
+    expect((await library.get(tour.id))?.legs[0]?.ifr).toEqual(tour.legs[0]?.ifr);
+    await expect(api.planIfrRoutes({ id: tour.id, legs: [3] })).rejects.toMatchObject({
+      code: ApiErrorCode.badEdit,
+    });
+    const cleared = await api.clearIfrRoutes({ id: tour.id });
+    expect(cleared.tour.legs[0]).not.toHaveProperty('ifr');
+    const without = new TourApi({ airports: source, tours: library });
+    await expect(without.planIfrRoutes({ id: tour.id })).rejects.toMatchObject({
+      code: ApiErrorCode.noNavdata,
+    });
   });
 });

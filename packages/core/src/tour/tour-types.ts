@@ -15,6 +15,7 @@ import type {
   ScoreBreakdown,
 } from '../generator/generator-types';
 import type { LegProgress } from '../flight/flight-types';
+import type { IfrRoute } from '../navdata/navdata-types';
 import type {
   CoverMediaType,
   DiversionCredit,
@@ -76,6 +77,11 @@ export interface TourLeg extends RouteLeg {
   readonly rules: LegRules | null;
   /** The leg's briefing, Markdown by language code (section 9). */
   readonly booklet: Readonly<Record<string, string>> | null;
+  /**
+   * The IFR route from X-Plane's navdata (section 22): SID, airways,
+   * STAR and approach. Absent: the leg is planned direct.
+   */
+  readonly ifr?: IfrRoute;
 }
 
 export interface DiversionRule {

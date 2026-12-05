@@ -12,10 +12,21 @@
  *   1 EDFE ADEP 364.000000 49.961250 8.643611
  *   1 EDFM ADES 309.000000 49.472500 8.514167
  *
- * Entry types: 1 airport, 28 latitude/longitude point. The via column is
- * ADEP, ADES or DRCT (direct). Altitudes are in feet: field elevation for
- * airports.
+ * Entry types: 1 airport, 2 NDB, 3 VOR, 11 fix, 28 latitude/longitude
+ * point. The via column is ADEP, ADES, DRCT (direct) or the airway flown
+ * to the entry. Altitudes are in feet: field elevation for airports.
+ *
+ * A leg with an IFR route (section 22) names its procedures as X-Plane
+ * writes them, and the FMS loads them from its own navdata:
+ *
+ *   ADEP EDDS / DEPRWY RW25 / SID ETAS4B / SIDTRANS … /
+ *   ADES EDDF / DESRWY RW25L / STAR SPES4B / STARTRANS … /
+ *   APP I25L / APPTRANS CHA
+ *
+ * The SID's last fix is the SID's own, so the entries start after it.
  */
+import { NavPointKind } from '../navdata/navdata.constants';
+import type { IfrRoute } from '../navdata/navdata-types';
 import type { Tour, TourLeg, TourStop } from './tour-types';
 
 export const FmsFormat = {
@@ -27,7 +38,12 @@ export const FmsFormat = {
   altitudeDecimals: 6,
 } as const;
 
-const EntryType = { airport: 1, latLon: 28 } as const;
+const EntryType = { airport: 1, ndb: 2, vor: 3, fix: 11, latLon: 28 } as const;
+const PointEntryType = {
+  [NavPointKind.fix]: EntryType.fix,
+  [NavPointKind.vor]: EntryType.vor,
+  [NavPointKind.ndb]: EntryType.ndb,
+} as const;
 const Via = { departure: 'ADEP', destination: 'ADES', direct: 'DRCT' } as const;
 
 const MsPerDay = 86_400_000;
@@ -69,8 +85,56 @@ function entry(
   ].join(' ');
 }
 
+function ifrEntries(route: IfrRoute): string[] {
+  const points = route.sid === null ? route.points : route.points.slice(1);
+  return points.map((point) =>
+    entry(
+      PointEntryType[point.kind],
+      point.ident,
+      point.airway ?? Via.direct,
+      route.cruiseFeet,
+      point.latitude,
+      point.longitude,
+    ),
+  );
+}
+
+function ifrDeparture(route: IfrRoute): string[] {
+  return [
+    ...(route.departureRunway === null ? [] : [`DEPRWY ${route.departureRunway}`]),
+    ...(route.sid === null ? [] : [`SID ${route.sid.name}`]),
+    ...(route.sid?.transition == null ? [] : [`SIDTRANS ${route.sid.transition}`]),
+  ];
+}
+
+function ifrArrival(route: IfrRoute): string[] {
+  return [
+    ...(route.arrivalRunway === null ? [] : [`DESRWY ${route.arrivalRunway}`]),
+    ...(route.star === null ? [] : [`STAR ${route.star.name}`]),
+    ...(route.star?.transition == null ? [] : [`STARTRANS ${route.star.transition}`]),
+    ...(route.approach === null ? [] : [`APP ${route.approach.name}`]),
+    ...(route.approach?.transition == null ? [] : [`APPTRANS ${route.approach.transition}`]),
+  ];
+}
+
 /** The FMS file of one leg. */
 export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date): string {
+  const route = leg.ifr;
+  const middle =
+    route !== undefined
+      ? ifrEntries(route)
+      : leg.waypoints.map((point, index) =>
+          entry(
+            point.action !== undefined && point.ident !== null
+              ? EntryType.airport
+              : EntryType.latLon,
+            point.ident ?? `WP${index + 1}`,
+            Via.direct,
+            0,
+            point.latitude,
+            point.longitude,
+          ),
+        );
   const entries = [
     entry(
       EntryType.airport,
@@ -80,16 +144,7 @@ export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date
       from.latitude,
       from.longitude,
     ),
-    ...leg.waypoints.map((point, index) =>
-      entry(
-        point.action !== undefined && point.ident !== null ? EntryType.airport : EntryType.latLon,
-        point.ident ?? `WP${index + 1}`,
-        Via.direct,
-        0,
-        point.latitude,
-        point.longitude,
-      ),
-    ),
+    ...middle,
     entry(
       EntryType.airport,
       to.ident,
@@ -102,9 +157,11 @@ export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date
   return [
     'I',
     `${FmsFormat.version} Version`,
-    `CYCLE ${airacCycle(cycleAt)}`,
+    `CYCLE ${route?.cycle ?? airacCycle(cycleAt)}`,
     `ADEP ${fmsIdent(from.ident)}`,
+    ...(route === undefined ? [] : ifrDeparture(route)),
     `ADES ${fmsIdent(to.ident)}`,
+    ...(route === undefined ? [] : ifrArrival(route)),
     `NUMENR ${entries.length}`,
     ...entries,
     '',

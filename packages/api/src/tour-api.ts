@@ -111,6 +111,7 @@ import {
   type SaveTourInput,
   type SearchAirportsInput,
   type TourIdInput,
+  type PlanIfrRoutesInput,
   type UpdateTourInput,
   type CreateGrandTourInput,
   type GrandTourIdInput,
@@ -130,6 +131,12 @@ import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
 import type { GrandTourLibrary, GrandTourSummary } from './grand-tour-library';
 import type { SeriesLibrary, SeriesSummary } from './series-library';
+import {
+  instrumentPool,
+  withIfrRoutes,
+  withoutIfrRoutes,
+  type NavdataSource,
+} from './navdata-source';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
@@ -158,6 +165,8 @@ export const ApiErrorCode = {
   /** A series template without an area, or tour indexes not previewed. */
   badSeries: 'bad-series',
   noSuchSeries: 'no-such-series',
+  /** X-Plane's navdata (earth_awy.dat, CIFP) was not found. */
+  noNavdata: 'no-navdata',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -197,6 +206,8 @@ export interface TourApiOptions {
   readonly visited?: () => Promise<readonly string[]>;
   /** Tour series; absent: they are not offered. */
   readonly series?: SeriesLibrary;
+  /** X-Plane's navdata for IFR routes (section 22); absent: legs stay direct. */
+  readonly navdata?: NavdataSource;
 }
 
 export interface WithProvenance {
@@ -344,7 +355,7 @@ export class TourApi {
           : seed;
     const result = surpriseRoutes(
       { ...given, seed: drawn, plannedAt: new Date(plannedAt ?? this.now()).toISOString() },
-      this.options.airports.generatorPool(),
+      this.routePool(given.aircraftClass, [given.departure]),
     );
     return { ...result, provenance: this.calculated() };
   }
@@ -352,7 +363,7 @@ export class TourApi {
   generateCandidates(input: GenerateCandidatesInput): GenerateCandidatesResult {
     const request = toGeneratorRequest(input, this.options.drawSeed, this.now);
     return {
-      ...generateRoutes(request, this.options.airports.generatorPool()),
+      ...generateRoutes(request, this.routePool(request.aircraftClass, [request.departure])),
       provenance: this.calculated(),
     };
   }
@@ -399,7 +410,10 @@ export class TourApi {
   async saveTour(input: SaveTourInput): Promise<TourResult> {
     const library = this.library();
     const request = toGeneratorRequest(input.request);
-    const result = generateRoutes(request, this.options.airports.generatorPool());
+    const result = generateRoutes(
+      request,
+      this.routePool(request.aircraftClass, [request.departure]),
+    );
     const candidate = result.candidates[input.rank - 1];
     if (candidate === undefined) {
       throw new ApiError(
@@ -415,8 +429,67 @@ export class TourApi {
       ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
       ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
     });
-    await library.create(tour);
+    await library.create(await this.ifrIfInstrument(tour));
     return { tour: (await library.get(tour.id)) ?? tour };
+  }
+
+  /**
+   * IFR routes for the legs of a tour (all, or the ones given) from
+   * X-Plane's navdata: SID, airways, STAR and approach (section 22).
+   */
+  async planIfrRoutes(input: PlanIfrRoutesInput): Promise<TourResult> {
+    const original = await this.tour(input.id);
+    const missing = (input.legs ?? []).find((index) => index >= original.legs.length);
+    if (missing !== undefined) {
+      throw new ApiError(ApiErrorCode.badEdit, `the tour has no leg ${missing + 1}`);
+    }
+    const routed =
+      this.options.navdata === undefined
+        ? undefined
+        : await withIfrRoutes(original, this.options.navdata, input.legs);
+    if (routed === undefined) {
+      throw new ApiError(
+        ApiErrorCode.noNavdata,
+        "X-Plane's navdata (earth_awy.dat, CIFP) was not found: set the X-Plane folder.",
+      );
+    }
+    const tour = { ...routed, updatedAt: this.now().toISOString() };
+    await this.library().update(tour);
+    return { tour };
+  }
+
+  /** The legs flown direct again. */
+  async clearIfrRoutes(input: TourIdInput): Promise<TourResult> {
+    const tour = {
+      ...withoutIfrRoutes(await this.tour(input.id)),
+      updatedAt: this.now().toISOString(),
+    };
+    await this.library().update(tour);
+    return { tour };
+  }
+
+  /** The airports a route may use: IFR classes need an instrument approach (section 22). */
+  private routePool(
+    classId: SurpriseRequest['aircraftClass'],
+    keep: readonly (string | undefined)[],
+  ): readonly GeneratorAirport[] {
+    return instrumentPool(
+      this.options.airports.generatorPool(),
+      classId,
+      this.options.navdata?.approachAirports(),
+      keep,
+    );
+  }
+
+  /** A new tour of an IFR class gets its IFR routes, when the navdata is there. */
+  private async ifrIfInstrument(tour: Tour): Promise<Tour> {
+    if (tour.aircraft.profile.visualRules || this.options.navdata === undefined) return tour;
+    try {
+      return (await withIfrRoutes(tour, this.options.navdata)) ?? tour;
+    } catch {
+      // The tour is saved direct; IFR routes can be asked for again.
+      return tour;
+    }
   }
 
   async listTours(input: ListToursInput = {}): Promise<TourListing> {
@@ -1079,7 +1152,13 @@ export class TourApi {
     from = 0,
   ): SeriesEntry[] {
     try {
-      return planSeries(template, this.options.airports.generatorPool(), visited, to, from);
+      return planSeries(
+        template,
+        this.routePool(template.aircraftClass, [template.base, ...template.departures]),
+        visited,
+        to,
+        from,
+      );
     } catch (error) {
       if (error instanceof SeriesError) {
         throw new ApiError(
@@ -1126,11 +1205,13 @@ export class TourApi {
         tags: [tag],
       });
       // Made in bulk: labelled until the author has looked it over.
-      await this.library().create({
-        ...tour,
-        ...(template.rules === undefined ? {} : { rules: template.rules }),
-        reviewed: false,
-      });
+      await this.library().create(
+        await this.ifrIfInstrument({
+          ...tour,
+          ...(template.rules === undefined ? {} : { rules: template.rules }),
+          reviewed: false,
+        }),
+      );
       saved.push({ index, tourId: tour.id });
     }
     return saved;

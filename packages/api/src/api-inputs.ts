@@ -293,6 +293,16 @@ export type ListToursInput = z.output<typeof ListToursInput>;
 export const TourIdInput = z.object({ id: TourId });
 export type TourIdInput = z.output<typeof TourIdInput>;
 
+export const PlanIfrRoutesInput = z.object({
+  id: TourId,
+  legs: z
+    .array(z.number().int().min(0).max(TourLimit.maxStops))
+    .max(TourLimit.maxStops)
+    .optional()
+    .describe('Leg numbers, 0-based; all legs when left out'),
+});
+export type PlanIfrRoutesInput = z.output<typeof PlanIfrRoutesInput>;
+
 export const FindTourPictureInput = z.object({
   id: TourId,
   again: z.boolean().optional().describe('Look for another picture than the one shown'),

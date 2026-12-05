@@ -27,6 +27,7 @@ import {
   PreviewSeriesInput,
   SeriesIdInput,
   ImportLnmplnInput,
+  PlanIfrRoutesInput,
   ReverseTourInput,
   EditTourInput,
   GenerateCandidatesInput,
@@ -475,6 +476,36 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.planIfrRoutes,
+    {
+      title: 'Plan IFR routes',
+      description:
+        "IFR routes for a tour's legs (all, or the 0-based legs given) from X-Plane's own " +
+        'navdata (Custom Data before default data): runway, SID, airways, STAR, approach and ' +
+        'cruise level per leg; FMS and Little Navmap exports then carry them. Returns each ' +
+        "leg's route field and procedures.",
+      inputSchema: PlanIfrRoutesInput,
+      annotations: { ...writing, idempotentHint: true },
+    },
+    (input) =>
+      answerLater(async () => {
+        const { tour } = await api.planIfrRoutes(input);
+        return { ...brief(tour), legs: ifrLegs(tour) };
+      }),
+  );
+
+  server.registerTool(
+    ToolName.clearIfrRoutes,
+    {
+      title: 'Clear IFR routes',
+      description: "Removes the IFR routes of a tour's legs: they are planned direct again.",
+      inputSchema: TourIdInput,
+      annotations: { ...writing, idempotentHint: true },
+    },
+    (input) => answerLater(async () => brief((await api.clearIfrRoutes(input)).tour)),
+  );
+
+  server.registerTool(
     ToolName.exportTour,
     {
       title: 'Export tour',
@@ -519,6 +550,25 @@ async function answerLater(work: () => Promise<unknown>): Promise<CallToolResult
 }
 
 /** What a write tool returns: enough to name the tour and see its route. */
+/** Each leg's IFR route, without the points' coordinates. */
+function ifrLegs(tour: Tour) {
+  return tour.legs.map((leg) => ({
+    from: leg.from,
+    to: leg.to,
+    ...(leg.ifr === undefined
+      ? { ifr: null }
+      : {
+          route: leg.ifr.routeString,
+          cruiseFeet: leg.ifr.cruiseFeet,
+          departureRunway: leg.ifr.departureRunway,
+          arrivalRunway: leg.ifr.arrivalRunway,
+          approach: leg.ifr.approach?.label ?? null,
+          distanceNm: leg.ifr.distanceNm,
+          cycle: leg.ifr.cycle,
+        }),
+  }));
+}
+
 export function brief(tour: Tour) {
   return {
     id: tour.id,

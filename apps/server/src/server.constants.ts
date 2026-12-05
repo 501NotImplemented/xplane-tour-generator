@@ -40,6 +40,8 @@ export const FileName = {
   reportingPoints: 'reporting-points',
   airspaces: 'airspaces',
   catalogs: 'catalogs',
+  /** Airports with an instrument approach in X-Plane's CIFP, by AIRAC cycle. */
+  approachIndex: 'navdata-approaches.json',
 } as const;
 
 export const JsonIndentation = 2;
