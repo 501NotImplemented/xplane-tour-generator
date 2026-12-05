@@ -161,6 +161,15 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
     ),
   );
 
+  app.get(
+    ApiPath.tourCheck,
+    handle(
+      TourIdInput,
+      (request) => request.params,
+      (input) => api.checkTour(input),
+    ),
+  );
+
   app.get(ApiPath.tourPackage, async (request, reply) => {
     const input = TourIdInput.safeParse(request.params);
     if (!input.success)

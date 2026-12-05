@@ -52,6 +52,7 @@ import {
   flightPath,
   selfReportPath,
   tourPath,
+  type CheckFinding,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -133,6 +134,8 @@ export interface TourChanges {
   readonly description?: string;
   readonly tags?: string[];
   readonly favorite?: boolean;
+  /** Who made the tour; empty or null: nobody named. */
+  readonly authorName?: string | null;
   readonly plannedAt?: string;
   /** The tour rules, whole. */
   readonly rules?: TourRules;
@@ -311,6 +314,11 @@ export const api = {
 
   updateTour: async (id: string, changes: TourChanges): Promise<Tour> =>
     (await send<{ tour: Tour }>('PATCH', tourPath(id), changes)).tour,
+
+  /** What to fix or look at before the tour is shared. */
+  checkTour: async (id: string): Promise<readonly CheckFinding[]> =>
+    (await send<{ findings: readonly CheckFinding[] }>('GET', tourPath(id, ApiPath.tourCheck)))
+      .findings,
 
   editTour: async (id: string, edits: TourEdit[]): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourEdits), { edits })).tour,

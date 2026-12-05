@@ -50,6 +50,7 @@ export const ApiPath = {
   tourBooklet: '/api/tours/:id/booklet',
   tourFms: '/api/tours/:id/fms',
   tourPackage: '/api/tours/:id/package',
+  tourCheck: '/api/tours/:id/check',
   tourLegSelfReport: '/api/tours/:id/legs/:leg/self-report',
   recorder: '/api/recorder',
   recorderActiveTour: '/api/recorder/active-tour',

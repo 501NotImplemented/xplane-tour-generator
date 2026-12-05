@@ -182,6 +182,21 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.checkTour,
+    {
+      title: 'Check tour',
+      description:
+        'What to fix or look at before a tour is shared: unknown airports, legs too long ' +
+        'for the aircraft, legs without alternates, VFR legs after dark, leg rules the plan ' +
+        'cannot meet, tour dates, a missing author or briefing language. Problems first, ' +
+        'then notes; an empty list means nothing was found.',
+      inputSchema: TourIdInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.checkTour(input)),
+  );
+
+  server.registerTool(
     ToolName.exportTour,
     {
       title: 'Export tour',

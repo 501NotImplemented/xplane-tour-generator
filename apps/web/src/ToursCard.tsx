@@ -44,6 +44,7 @@ import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
+import { TourCheck } from './TourCheck';
 import { Markdown } from './MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from './briefing-view';
 import { LegRulesEditor, TourRulesEditor } from './RulesEditor';
@@ -529,6 +530,7 @@ function TourEditor({
   const [flyTarget, setFlyTarget] = useState<FlyLegTarget>();
   const [name, setName] = useState(tour.name);
   const [description, setDescription] = useState(tour.description);
+  const [authorName, setAuthorName] = useState(tour.author.name ?? '');
   const [tags, setTags] = useState(tour.tags.join(', '));
   const [plannedAt, setPlannedAt] = useState(toDateTimeLocal(tour.plannedAt));
   const [ident, setIdent] = useState('');
@@ -560,6 +562,7 @@ function TourEditor({
         await api.updateTour(tour.id, {
           name: name.trim(),
           description,
+          authorName: authorName.trim() === '' ? null : authorName.trim(),
           tags: parseTags(tags),
           ...(time === undefined || time === tour.plannedAt ? {} : { plannedAt: time }),
         }),
@@ -731,6 +734,7 @@ function TourEditor({
           {t(CommonKey.toursClose)}
         </button>
       </div>
+      <TourCheck tourId={tour.id} updatedAt={tour.updatedAt} />
 
       <h4>{t(CommonKey.toursStops)}</h4>
       <ol className="tour-stops" start={0}>
@@ -1008,6 +1012,14 @@ function TourEditor({
             type="datetime-local"
             value={plannedAt}
             onChange={(event) => setPlannedAt(event.target.value)}
+          />
+        </label>
+        <label>
+          {t(CommonKey.toursAuthor)}{' '}
+          <input
+            value={authorName}
+            maxLength={TourLimit.maxAuthorLength}
+            onChange={(event) => setAuthorName(event.target.value)}
           />
         </label>
         <label>

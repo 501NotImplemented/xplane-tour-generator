@@ -159,6 +159,21 @@ const TwoDigits = 2;
 const pad = (value: number): string => String(value).padStart(TwoDigits, '0');
 const hhmm = (date: Date): string => `${pad(date.getUTCHours())}:${pad(date.getUTCMinutes())}Z`;
 
+/** Whether a takeoff at `at` is inside the window: times of day UTC, or instants. */
+export function insideDepartureWindow(
+  window: NonNullable<LegRules['departureWindow']>,
+  at: Date,
+): boolean {
+  const from = minuteOfDay(window.from);
+  const to = minuteOfDay(window.to);
+  if (from !== undefined && to !== undefined) {
+    const minute = at.getUTCHours() * MinutesPerHour + at.getUTCMinutes();
+    // A window may run over midnight ("22:00" to "02:00").
+    return from <= to ? minute >= from && minute <= to : minute >= from || minute <= to;
+  }
+  return at.getTime() >= Date.parse(window.from) && at.getTime() <= Date.parse(window.to);
+}
+
 function departureWindow(
   window: NonNullable<LegRules['departureWindow']>,
   flight: FlightRecord,
@@ -172,16 +187,7 @@ function departureWindow(
     };
   }
   const at = new Date(Date.parse(flight.startedAt) + takeoff.at * MsPerSecond);
-  const from = minuteOfDay(window.from);
-  const to = minuteOfDay(window.to);
-  let inside: boolean;
-  if (from !== undefined && to !== undefined) {
-    const minute = at.getUTCHours() * MinutesPerHour + at.getUTCMinutes();
-    // A window may run over midnight ("22:00" to "02:00").
-    inside = from <= to ? minute >= from && minute <= to : minute >= from || minute <= to;
-  } else {
-    inside = at.getTime() >= Date.parse(window.from) && at.getTime() <= Date.parse(window.to);
-  }
+  const inside = insideDepartureWindow(window, at);
   return {
     rule: ValidationRule.departureWindow,
     outcome: inside ? RuleOutcome.pass : RuleOutcome.fail,
@@ -266,14 +272,27 @@ const startOf = (text: string): number => Date.parse(text);
 const endOf = (text: string): number =>
   text.length === DayLength ? Date.parse(`${text}T23:59:59.999Z`) : Date.parse(text);
 
+/** Whether an instant (ms) is within the tour's dates; a date counts whole. */
+export function insideValidity(
+  window: NonNullable<Tour['rules']['validity']>,
+  at: number,
+): boolean {
+  return (
+    (window.from === null || at >= startOf(window.from)) &&
+    (window.to === null || at <= endOf(window.to))
+  );
+}
+
+/** The last moment of the tour's dates, or null when it has no end. */
+export function validityEnd(window: NonNullable<Tour['rules']['validity']>): number | null {
+  return window.to === null ? null : endOf(window.to);
+}
+
 function validity(
   window: NonNullable<Tour['rules']['validity']>,
   flight: FlightRecord,
 ): RuleResult {
-  const at = Date.parse(flight.startedAt);
-  const inside =
-    (window.from === null || at >= startOf(window.from)) &&
-    (window.to === null || at <= endOf(window.to));
+  const inside = insideValidity(window, Date.parse(flight.startedAt));
   return {
     rule: ValidationRule.validity,
     outcome: inside ? RuleOutcome.pass : RuleOutcome.fail,

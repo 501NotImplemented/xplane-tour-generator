@@ -21,6 +21,7 @@ export const ToolName = {
   updateTour: 'update_tour',
   copyTour: 'copy_tour',
   exportTour: 'export_tour',
+  checkTour: 'check_tour',
 } as const;
 
 /** Folder of `.xtour` packages export_tour writes, in the data folder. */

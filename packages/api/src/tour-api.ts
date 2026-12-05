@@ -16,6 +16,7 @@ import path from 'node:path';
 import {
   AircraftClasses,
   Application,
+  BuiltInLocales,
   CoverFormat,
   GeneratorLimit,
   TourEditError,
@@ -24,6 +25,7 @@ import {
   applyEdits,
   buildRoute,
   canBeAlternate,
+  checkTour,
   editableIdents,
   fileSlug,
   generateRoutes,
@@ -38,6 +40,7 @@ import {
   type AirportDetail,
   type AirportSearchFilters,
   type AirportSummary,
+  type CheckFinding,
   type CoverMediaType,
   type GeneratorAirport,
   type GeneratorResult,
@@ -108,6 +111,8 @@ export interface TourApiOptions {
     places: readonly PicturePlace[],
     avoid: readonly string[],
   ) => Promise<TourPicture | null>;
+  /** The languages the application speaks, for the check before publishing. */
+  readonly languages?: () => readonly string[];
 }
 
 export interface WithProvenance {
@@ -134,6 +139,12 @@ export interface GetAlternatesResult extends WithProvenance {
 
 export interface TourResult {
   readonly tour: Tour;
+}
+
+export interface CheckTourResult {
+  readonly id: string;
+  /** Problems first, then notes; empty when nothing was found. */
+  readonly findings: readonly CheckFinding[];
 }
 
 export interface RemoveTourResult {
@@ -345,6 +356,14 @@ export class TourApi {
       ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
       ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
       ...(input.favorite === undefined ? {} : { favorite: input.favorite }),
+      ...(input.authorName === undefined
+        ? {}
+        : {
+            author: {
+              ...original.author,
+              name: cleanText(input.authorName ?? '').trim() || null,
+            },
+          }),
       ...(input.rules === undefined ? {} : { rules: input.rules }),
       ...(input.briefings === undefined ? {} : { briefings: input.briefings }),
       ...(input.coverCredit === undefined || !original.cover
@@ -494,6 +513,20 @@ export class TourApi {
   }
 
   /** The tour as a `.xtour` package, and a file name for it. */
+  /** What to fix or look at before the tour is shared (plan, section 13). */
+  async checkTour(input: TourIdInput): Promise<CheckTourResult> {
+    const tour = await this.tour(input.id);
+    const known = new Set(this.options.airports.generatorPool().map((airport) => airport.ident));
+    return {
+      id: tour.id,
+      findings: checkTour(tour, {
+        now: this.now(),
+        knows: (ident) => known.has(ident),
+        languages: this.options.languages?.() ?? BuiltInLocales,
+      }),
+    };
+  }
+
   async exportPackage(input: TourIdInput): Promise<{ name: string; bytes: Uint8Array }> {
     const tour = await this.tour(input.id);
     const now = this.now();

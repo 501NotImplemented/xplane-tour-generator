@@ -791,6 +791,26 @@ dialog.fly-leg label:not(.choice) {
   margin: 8px 0 12px;
 }
 
+/* The check before publishing, folded under the tour actions. */
+.tour-check {
+  margin: 10px 0 12px;
+}
+
+.tour-check > summary {
+  cursor: pointer;
+  color: var(--ink-soft);
+}
+
+.tour-check .check-heading {
+  margin: 8px 0 2px;
+  font-weight: 600;
+}
+
+.tour-check .check-findings {
+  margin: 0 0 6px;
+  padding-left: 20px;
+}
+
 .briefing-editor > summary {
   cursor: pointer;
   color: var(--ink-soft);

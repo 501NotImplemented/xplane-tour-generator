@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {
   AircraftClassId,
+  CheckCode,
   RouteTopology,
   seedFromText,
   type AirportDetail,
@@ -280,6 +281,22 @@ describe('tour API', () => {
     await expect(
       api.updateTour({ id: tour.id, legs: [{ index: 40, rules: null, waypoints: [] }] }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badEdit });
+  });
+
+  it('checks a tour before publishing and names its author', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Check', request: generated.request, rank: 1 }),
+    );
+    const codes = async () =>
+      (await api.checkTour({ id: tour.id })).findings.map((finding) => finding.code);
+    expect(await codes()).toContain(CheckCode.noAuthor);
+    const { tour: named } = await api.updateTour({ id: tour.id, authorName: '  Pilot  ' });
+    expect(named.author.name).toBe('Pilot');
+    expect(await codes()).not.toContain(CheckCode.noAuthor);
+    const { tour: anonymous } = await api.updateTour({ id: tour.id, authorName: '' });
+    expect(anonymous.author.name).toBeNull();
   });
 
   it('writes one FMS plan per leg', async () => {

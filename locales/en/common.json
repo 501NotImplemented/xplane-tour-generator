@@ -271,7 +271,8 @@
     "booklet": "Open booklet",
     "bookletPdf": "Save booklet as PDF",
     "bookletPrinting": "Printing the booklet… (up to half a minute)",
-    "bookletSaved": "Booklet saved as {{file}} in your downloads."
+    "bookletSaved": "Booklet saved as {{file}} in your downloads.",
+    "author": "Author"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",
@@ -614,5 +615,32 @@
     "saveKey": "Save key",
     "removeKey": "Remove key",
     "failed": "The key could not be saved."
+  },
+  "check": {
+    "title": "Check before publishing",
+    "running": "Checking the tour…",
+    "failed": "The tour could not be checked.",
+    "none": "Nothing found: the tour is ready to publish.",
+    "problems": "Worth fixing",
+    "notes": "Worth a look",
+    "hint": "The check never blocks an export: you decide. The list is updated after every change to the tour.",
+    "leg": "Leg {{number}}",
+    "unknown-airport": "{{airport}} is not in the airport database; other pilots will not find it.",
+    "leg-too-long": "{{distance}} NM, longer than the {{max}} NM limit for this aircraft type.",
+    "leg-too-short": "{{distance}} NM, shorter than the usual {{min}} NM for this aircraft type.",
+    "no-alternates": "no alternate airports.",
+    "departs-in-dark": "departs {{airport}} at {{at}}, outside daylight (VFR).",
+    "arrives-in-dark": "arrives at {{airport}} at {{at}}, outside daylight (VFR).",
+    "legs-overlap": "departs before the previous leg ends.",
+    "outside-departure-window": "the planned departure at {{at}} is outside the departure window {{from}}–{{to}} UTC.",
+    "time-limit-too-short": "the time limit of {{limit}} min is shorter than the planned {{planned}} min.",
+    "altitude-band-inverted": "the lower altitude limit {{min}} ft is above the upper {{max}} ft.",
+    "waypoint-off-course": "waypoint {{waypoint}} is {{distance}} NM off the course line; check that it is in the right place.",
+    "validity-inverted": "the tour starts after it ends.",
+    "validity-ended": "the tour is valid until {{to}}, which has passed.",
+    "planned-outside-validity": "the planned departure is outside the tour dates.",
+    "no-author": "no author is named, and the CC BY 4.0 licence asks for one. Fill in \"Author\" below.",
+    "no-briefing": "neither a briefing nor a description: the pilot has nothing to read about the tour.",
+    "missing-translation": "no briefing in {{language}}."
   }
 }

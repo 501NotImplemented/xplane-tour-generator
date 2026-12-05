@@ -261,6 +261,12 @@ export const UpdateTourInput = z.object({
   description: z.string().max(TourLimit.maxDescriptionLength).optional(),
   tags: Tags.optional(),
   favorite: z.boolean().optional(),
+  authorName: z
+    .string()
+    .max(TourLimit.maxAuthorLength)
+    .nullable()
+    .optional()
+    .describe('Who made the tour, as the licence credits them; empty or null: nobody named'),
   plannedAt: Instant.optional().describe('New departure of the first leg; times are recalculated'),
   coverCredit: z
     .string()

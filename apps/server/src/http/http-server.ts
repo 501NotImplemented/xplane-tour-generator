@@ -156,6 +156,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.tours === undefined ? {} : { tours: services.tours }),
     ...(services.fmsFolder === undefined ? {} : { fmsFolder: services.fmsFolder }),
     ...(services.findPicture === undefined ? {} : { findPicture: services.findPicture }),
+    languages: () => services.locales.summaries().map((entry) => entry.locale),
   });
   const app = Fastify({
     loggerInstance: services.logger,
