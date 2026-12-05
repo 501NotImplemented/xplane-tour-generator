@@ -98,3 +98,28 @@ export const TourLimit = {
   /** Briefing languages of a tour or a leg. */
   maxBriefingLanguages: 20,
 } as const;
+
+/** The author's cover image of a tour: stored beside the library, packed in `.xtour`. */
+export const CoverFormat = {
+  /** Library subfolder: `<tour id>.<extension>`. */
+  folder: 'covers',
+  /** In a package: `media/cover.<extension>`. */
+  packageName: 'media/cover',
+  maxMegabytes: 5,
+  maxBytes: 5 * 1024 * 1024,
+  maxCreditLength: 300,
+} as const;
+
+/** Images a cover may be: shown by every browser, none can run code (no SVG). */
+export const CoverMediaType = {
+  jpeg: 'image/jpeg',
+  png: 'image/png',
+  webp: 'image/webp',
+} as const;
+export type CoverMediaType = (typeof CoverMediaType)[keyof typeof CoverMediaType];
+
+export const CoverExtension: Readonly<Record<CoverMediaType, string>> = {
+  [CoverMediaType.jpeg]: 'jpg',
+  [CoverMediaType.png]: 'png',
+  [CoverMediaType.webp]: 'webp',
+};

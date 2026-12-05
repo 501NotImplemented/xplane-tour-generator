@@ -542,5 +542,18 @@
     "empty": "The text shows here as you type.",
     "save": "Save briefing",
     "saved": "Briefing saved."
+  },
+  "cover": {
+    "edit": "Cover image",
+    "choose": "Choose an image (JPEG, PNG or WebP)",
+    "hint": "It replaces the Wikimedia photo in the tour view and on the booklet cover, and travels in .xtour packages. Use only an image you may share.",
+    "tooLarge": "The image is larger than {{megabytes}} MB.",
+    "credit": "Credit and licence",
+    "creditHint": "Photo: name, CC BY 4.0",
+    "saveCredit": "Save credit",
+    "remove": "Remove the cover",
+    "byAuthor": "Cover image by the tour's author",
+    "saved": "Cover saved.",
+    "removed": "Cover removed."
   }
 }

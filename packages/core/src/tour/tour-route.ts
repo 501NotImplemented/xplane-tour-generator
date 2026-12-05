@@ -353,6 +353,7 @@ export function summarizeTour(tour: Tour): TourSummary {
     legs: tour.legs.length,
     updatedAt: tour.updatedAt,
     ...(tour.picture === undefined ? {} : { picture: tour.picture }),
+    ...(tour.cover === undefined || tour.cover === null ? {} : { cover: tour.cover }),
     ...briefingTitles(tour),
   };
 }

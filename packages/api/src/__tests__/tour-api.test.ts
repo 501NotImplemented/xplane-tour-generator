@@ -337,6 +337,53 @@ describe('tour API', () => {
     expect(again.tour.picture?.title).toBe('b.jpg');
   });
 
+  it('keeps a cover image: set, read, copied, packed, imported, removed', async () => {
+    const { api, library } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Covered', request: generated.request, rank: 1 }),
+    );
+    const png = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 1, 2, 3]);
+    await expect(
+      api.setCover({ id: tour.id, bytes: new TextEncoder().encode('<svg onload=alert(1)>') }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badCover });
+    await expect(api.readCover({ id: tour.id })).rejects.toMatchObject({
+      code: ApiErrorCode.noCover,
+    });
+
+    const { tour: covered } = await api.setCover({ id: tour.id, bytes: png });
+    expect(covered.cover).toMatchObject({ mediaType: 'image/png', credit: '' });
+    expect(covered.cover?.version).toMatch(/^[0-9a-f]{16}$/);
+    const { tour: credited } = await api.updateTour({ id: tour.id, coverCredit: 'Photo: me' });
+    expect(credited.cover?.credit).toBe('Photo: me');
+    expect((await api.readCover({ id: tour.id })).bytes).toEqual(png);
+    expect((await api.listTours({ query: 'covered' })).tours[0]?.cover?.mediaType).toBe(
+      'image/png',
+    );
+
+    const { tour: copy } = await api.copyTour({ id: tour.id });
+    expect((await api.readCover({ id: copy.id })).bytes).toEqual(png);
+
+    const { bytes } = await api.exportPackage({ id: tour.id });
+    expect(readPackage(bytes).media['media/cover.png']).toEqual(png);
+    const imported = await api.importPackage(bytes);
+    expect(imported.tour.cover?.credit).toBe('Photo: me');
+    expect((await api.readCover({ id: imported.tour.id })).bytes).toEqual(png);
+
+    // A package that names a cover it does not carry gives none.
+    const bare = await api.importPackage(
+      writePackage(
+        { ...credited, id: '00000000-0000-4000-8000-000000000002' },
+        { now, cycleAt: now },
+      ),
+    );
+    expect(bare.tour.cover).toBeNull();
+
+    const { tour: plain } = await api.removeCover({ id: tour.id });
+    expect(plain.cover).toBeNull();
+    expect(await library.readCover(tour.id, 'image/png')).toBeUndefined();
+  });
+
   it('imports a package: new, newer version, or a copy, with warnings', async () => {
     const { api } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);

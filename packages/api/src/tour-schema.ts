@@ -11,6 +11,8 @@
 import { z } from 'zod';
 import {
   AircraftClassId,
+  CoverFormat,
+  CoverMediaType,
   Evidence,
   LegOutcome,
   StopOrigin,
@@ -218,6 +220,14 @@ export const TourSchema = z
       completedAt: Instant.nullable(),
     }),
     picture: Picture.nullable().optional(),
+    cover: z
+      .object({
+        mediaType: z.enum(enumValues(CoverMediaType)),
+        version: z.string().regex(/^[0-9a-f]{16}$/),
+        credit: Text(CoverFormat.maxCreditLength),
+      })
+      .nullable()
+      .optional(),
     briefings: BriefingsSchema.optional(),
   })
   .superRefine((tour, context) => {

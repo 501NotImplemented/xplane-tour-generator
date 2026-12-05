@@ -141,6 +141,8 @@ export interface TourChanges {
     /** The leg briefing, Markdown by language code, whole. */
     readonly booklet?: Readonly<Record<string, string>> | null;
   }[];
+  /** Who made the cover image, and its licence. */
+  readonly coverCredit?: string;
   /** The tour briefings by language code, whole. */
   readonly briefings?: Readonly<Record<string, TourBriefing>>;
 }
@@ -308,6 +310,23 @@ export const api = {
   /** Address of the tour's `.xtour` package (a plain download). */
   packageUrl: (id: string): string => tourPath(id, ApiPath.tourPackage),
 
+  /** Sets the author's cover image; the server tells its type from the bytes. */
+  setCover: async (id: string, file: Blob): Promise<Tour> =>
+    (
+      (await (
+        await expectOk(
+          await fetch(tourPath(id, ApiPath.tourCover), {
+            method: 'PUT',
+            headers: { ...writeHeaders(), 'content-type': 'application/octet-stream' },
+            body: file,
+          }),
+        )
+      ).json()) as { tour: Tour }
+    ).tour,
+
+  removeCover: async (id: string): Promise<Tour> =>
+    (await send<{ tour: Tour }>('DELETE', tourPath(id, ApiPath.tourCover))).tour,
+
   importPackage: async (file: File): Promise<ImportResult> =>
     (
       await expectOk(
@@ -367,3 +386,7 @@ export const api = {
 
   events: (): EventSource => new EventSource(ApiPath.events),
 };
+
+/** The address of a tour's cover image; the version makes a new image a new address. */
+export const coverUrl = (id: string, version: string): string =>
+  `${tourPath(id, ApiPath.tourCover)}?v=${encodeURIComponent(version)}`;

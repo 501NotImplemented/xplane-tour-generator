@@ -16,6 +16,7 @@ import type {
 } from '../generator/generator-types';
 import type { LegProgress } from '../flight/flight-types';
 import type {
+  CoverMediaType,
   DiversionCredit,
   FlightRules,
   LegOrder,
@@ -140,6 +141,15 @@ export interface TourPicture {
   readonly retrievedAt: string;
 }
 
+/** The author's own cover image; the file is kept apart from the tour. */
+export interface TourCover {
+  readonly mediaType: CoverMediaType;
+  /** Changes with the image (the start of its SHA-256), so pages load the new one. */
+  readonly version: string;
+  /** Who made the image and under which licence; '' when the author made it. */
+  readonly credit: string;
+}
+
 /** The author's briefing in one language: a title and Markdown text. */
 export interface TourBriefing {
   /** The tour's name in this language; '' keeps the tour name. */
@@ -197,6 +207,8 @@ export interface Tour {
   readonly progress: TourProgress;
   /** Not looked for yet when absent; null when none was found. */
   readonly picture?: TourPicture | null | undefined;
+  /** The author's cover image; absent or null: none (the photo is used). */
+  readonly cover?: TourCover | null | undefined;
   /** Briefings by language code ("en", "uk"); absent in older tours. */
   readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
 }
@@ -218,6 +230,7 @@ export interface TourSummary {
   readonly legs: number;
   readonly updatedAt: string;
   readonly picture?: TourPicture | null | undefined;
+  readonly cover?: TourCover | undefined;
   /** The tour's name by language code, where the author gave one. */
   readonly titles?: Readonly<Record<string, string>> | undefined;
 }

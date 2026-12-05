@@ -8,6 +8,7 @@
 import { z } from 'zod';
 import {
   AircraftClassId,
+  CoverFormat,
   GeneratorLimit,
   RouteTopology,
   seedFromText,
@@ -260,6 +261,11 @@ export const UpdateTourInput = z.object({
   tags: Tags.optional(),
   favorite: z.boolean().optional(),
   plannedAt: Instant.optional().describe('New departure of the first leg; times are recalculated'),
+  coverCredit: z
+    .string()
+    .max(CoverFormat.maxCreditLength)
+    .optional()
+    .describe("Who made the tour's cover image, and its licence"),
   rules: TourRulesSchema.optional().describe(
     'The tour rules, whole: what a flight must do to count',
   ),

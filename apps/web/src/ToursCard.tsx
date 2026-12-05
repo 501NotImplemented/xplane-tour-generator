@@ -23,7 +23,8 @@ import {
   type TourPicture,
   type TourSummary,
 } from '@xtour/core';
-import { api, type ImportWarning, type TourListing } from './api-client';
+import { api, coverUrl, type ImportWarning, type TourListing } from './api-client';
+import { CoverEditor, CoverView } from './CoverEditor';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
 import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
@@ -457,14 +458,18 @@ function TourRow({
   const { t } = useTranslation();
   return (
     <li className={open ? 'selected tour-row' : 'tour-row'}>
-      {summary.picture && (
-        <img
-          className="tour-thumb"
-          src={summary.picture.imageUrl}
-          alt=""
-          loading="lazy"
-          referrerPolicy="no-referrer"
-        />
+      {summary.cover ? (
+        <img className="tour-thumb" src={coverUrl(summary.id, summary.cover.version)} alt="" />
+      ) : (
+        summary.picture && (
+          <img
+            className="tour-thumb"
+            src={summary.picture.imageUrl}
+            alt=""
+            loading="lazy"
+            referrerPolicy="no-referrer"
+          />
+        )
       )}
       <button type="button" className="link" onClick={onOpen}>
         {summary.favorite && '★ '}
@@ -573,17 +578,21 @@ function TourEditor({
           {tour.generation?.edited === true && ` · ${t(CommonKey.toursEdited)}`}
         </span>
       </h3>
-      {tour.picture && (
-        <TourPictureView
-          picture={tour.picture}
-          onAnother={async () => {
-            try {
-              onChanged(await api.findTourPicture(tour.id, true));
-            } catch (failure) {
-              onMessage({ text: errorText(failure, t), error: true });
-            }
-          }}
-        />
+      {tour.cover ? (
+        <CoverView tourId={tour.id} cover={tour.cover} />
+      ) : (
+        tour.picture && (
+          <TourPictureView
+            picture={tour.picture}
+            onAnother={async () => {
+              try {
+                onChanged(await api.findTourPicture(tour.id, true));
+              } catch (failure) {
+                onMessage({ text: errorText(failure, t), error: true });
+              }
+            }}
+          />
+        )
       )}
       {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
       {briefing !== undefined && <Markdown text={briefing} />}
@@ -941,6 +950,29 @@ function TourEditor({
         />
       )}
 
+      <CoverEditor
+        key={`cover-${tour.id}`}
+        tour={tour}
+        busy={busy}
+        onChoose={(file) =>
+          run(async () => {
+            onChanged(await api.setCover(tour.id, file));
+            onMessage({ text: t(CommonKey.coverSaved) });
+          })
+        }
+        onCredit={(coverCredit) =>
+          run(async () => {
+            onChanged(await api.updateTour(tour.id, { coverCredit }));
+            onMessage({ text: t(CommonKey.coverSaved) });
+          })
+        }
+        onRemove={() =>
+          run(async () => {
+            onChanged(await api.removeCover(tour.id));
+            onMessage({ text: t(CommonKey.coverRemoved) });
+          })
+        }
+      />
       <TourBriefingEditor
         key={`briefing-${tour.id}`}
         name={tour.name}

@@ -12,7 +12,15 @@
  */
 import { createHash } from 'node:crypto';
 import { strFromU8, strToU8, unzipSync, zipSync, type Unzipped } from 'fflate';
-import { Application, fileSlug, tourFms, type Tour } from '@xtour/core';
+import {
+  Application,
+  CoverExtension,
+  CoverFormat,
+  fileSlug,
+  tourFms,
+  type CoverMediaType,
+  type Tour,
+} from '@xtour/core';
 import { z } from 'zod';
 import { TourSchema } from './tour-schema';
 import {
@@ -32,7 +40,7 @@ const AllowedFiles: readonly RegExp[] = [
   /^LICENSE(\.(txt|md))?$/,
   /^briefing\/[a-z]{2}(-[A-Za-z]{2})?\.md$/,
   /^locales\/[a-z]{2}(-[A-Za-z]{2})?\.json$/,
-  /^media\/[\w-]+\.(png|jpe?g)$/,
+  /^media\/[\w-]+\.(png|jpe?g|webp)$/,
   /^plans\/[\w.-]+\.(fms|lnmpln)$/,
 ];
 /** Anything that could run or render: the package is refused. */
@@ -94,7 +102,13 @@ export interface PackageOptions {
   readonly now: Date;
   /** Date the FMS plans take their AIRAC cycle from. */
   readonly cycleAt: Date;
+  /** The author's cover image, packed as `media/cover.<extension>`. */
+  readonly cover?: { readonly mediaType: CoverMediaType; readonly bytes: Uint8Array };
 }
+
+/** A cover's name in a package. */
+export const coverPackageName = (mediaType: CoverMediaType): string =>
+  `${CoverFormat.packageName}.${CoverExtension[mediaType]}`;
 
 /** The `.xtour` archive of a tour. */
 export function writePackage(tour: Tour, options: PackageOptions): Uint8Array {
@@ -103,6 +117,9 @@ export function writePackage(tour: Tour, options: PackageOptions): Uint8Array {
     [PackageFile.tour]: strToU8(`${JSON.stringify(tour, null, JsonIndent)}\n`),
     [PackageFile.license]: strToU8(DefaultLicense.text),
   };
+  if (options.cover !== undefined) {
+    files[coverPackageName(options.cover.mediaType)] = options.cover.bytes;
+  }
   for (const plan of tourFms(tour, slug, options.cycleAt)) {
     files[`${PackageFile.plansFolder}/${plan.name}`] = strToU8(plan.content);
   }
@@ -145,6 +162,8 @@ export interface ReadPackage {
   readonly manifest: PackageManifest;
   /** Files left out: allowed in packages, not used by this version. */
   readonly skipped: readonly string[];
+  /** Media files the manifest vouches for, by name (`media/cover.jpg`). */
+  readonly media: Readonly<Record<string, Uint8Array>>;
 }
 
 /** Unpacks and checks a `.xtour` archive. Throws PackageError. */
@@ -238,7 +257,12 @@ export function readPackage(bytes: Uint8Array): ReadPackage {
       if (!skipped.includes(name)) skipped.push(name);
     }
   }
-  return { tour: tour.data, manifest: manifest.data, skipped: skipped.sort() };
+  const media = Object.fromEntries(
+    Object.entries(files).filter(
+      ([name]) => name.startsWith('media/') && manifest.data.files[name] !== undefined,
+    ),
+  );
+  return { tour: tour.data, manifest: manifest.data, skipped: skipped.sort(), media };
 }
 
 function parseJson(bytes: Uint8Array): unknown {

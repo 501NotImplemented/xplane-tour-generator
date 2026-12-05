@@ -16,6 +16,7 @@ import path from 'node:path';
 import {
   AircraftClasses,
   Application,
+  CoverFormat,
   GeneratorLimit,
   TourEditError,
   TourEditKind,
@@ -37,6 +38,7 @@ import {
   type AirportDetail,
   type AirportSearchFilters,
   type AirportSummary,
+  type CoverMediaType,
   type GeneratorAirport,
   type GeneratorResult,
   type Tour,
@@ -62,7 +64,8 @@ import { ApiLimit } from './api.constants';
 import { calculatedRoutes, sourcedAirports, type Provenance } from './provenance';
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
-import { readPackage, writePackage } from './tour-package';
+import { coverPackageName, readPackage, writePackage } from './tour-package';
+import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
 
 export const ApiErrorCode = {
@@ -75,6 +78,9 @@ export const ApiErrorCode = {
   badEdit: 'bad-edit',
   /** X-Plane's folder is not known, so there is nowhere to put FMS plans. */
   noFmsFolder: 'no-fms-folder',
+  /** Not a JPEG, PNG or WebP image, or too large. */
+  badCover: 'bad-cover',
+  noCover: 'no-cover',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -318,6 +324,11 @@ export class TourApi {
       },
     };
     await this.library().create(tour);
+    if (original.cover) {
+      const bytes = await this.library().readCover(original.id, original.cover.mediaType);
+      if (bytes !== undefined)
+        await this.library().writeCover(tour.id, original.cover.mediaType, bytes);
+    }
     return { tour };
   }
 
@@ -336,6 +347,9 @@ export class TourApi {
       ...(input.favorite === undefined ? {} : { favorite: input.favorite }),
       ...(input.rules === undefined ? {} : { rules: input.rules }),
       ...(input.briefings === undefined ? {} : { briefings: input.briefings }),
+      ...(input.coverCredit === undefined || !original.cover
+        ? {}
+        : { cover: { ...original.cover, credit: cleanText(input.coverCredit) } }),
       ...(legChanges.size === 0
         ? {}
         : {
@@ -438,13 +452,66 @@ export class TourApi {
     return { tour: updated };
   }
 
+  /** Sets the author's cover image (JPEG, PNG or WebP, told from its bytes). */
+  async setCover(input: TourIdInput & { readonly bytes: Uint8Array }): Promise<TourResult> {
+    const tour = await this.tour(input.id);
+    if (input.bytes.byteLength > CoverFormat.maxBytes) {
+      throw new ApiError(ApiErrorCode.badCover, 'The image is larger than 5 MB.');
+    }
+    const mediaType = coverMediaType(input.bytes);
+    if (mediaType === undefined) {
+      throw new ApiError(ApiErrorCode.badCover, 'The image is not a JPEG, PNG or WebP file.');
+    }
+    await this.library().writeCover(tour.id, mediaType, input.bytes);
+    const updated: Tour = {
+      ...tour,
+      cover: { mediaType, version: coverVersion(input.bytes), credit: tour.cover?.credit ?? '' },
+      updatedAt: this.now().toISOString(),
+    };
+    await this.library().update(updated);
+    return { tour: updated };
+  }
+
+  /** Removes the author's cover image; the photo is shown again. */
+  async removeCover(input: TourIdInput): Promise<TourResult> {
+    const tour = await this.tour(input.id);
+    await this.library().removeCover(tour.id);
+    const updated: Tour = { ...tour, cover: null, updatedAt: this.now().toISOString() };
+    await this.library().update(updated);
+    return { tour: updated };
+  }
+
+  /** The cover image's bytes and type. */
+  async readCover(input: TourIdInput): Promise<{ mediaType: CoverMediaType; bytes: Uint8Array }> {
+    const tour = await this.tour(input.id);
+    const bytes = tour.cover
+      ? await this.library().readCover(tour.id, tour.cover.mediaType)
+      : undefined;
+    if (!tour.cover || bytes === undefined) {
+      throw new ApiError(ApiErrorCode.noCover, `The tour ${input.id} has no cover image.`);
+    }
+    return { mediaType: tour.cover.mediaType, bytes };
+  }
+
   /** The tour as a `.xtour` package, and a file name for it. */
   async exportPackage(input: TourIdInput): Promise<{ name: string; bytes: Uint8Array }> {
     const tour = await this.tour(input.id);
     const now = this.now();
     return {
       name: `${fileSlug(tour.name)}.xtour`,
-      bytes: writePackage(tour, { now, cycleAt: now }),
+      bytes: writePackage(tour, {
+        now,
+        cycleAt: now,
+        ...(tour.cover
+          ? await this.library()
+              .readCover(tour.id, tour.cover.mediaType)
+              .then((bytes) =>
+                bytes === undefined || !tour.cover
+                  ? {}
+                  : { cover: { mediaType: tour.cover.mediaType, bytes } },
+              )
+          : {}),
+      }),
     };
   }
 
@@ -494,18 +561,33 @@ export class TourApi {
       warnings.push({ code: ImportWarningCode.notRecalculated });
     }
 
+    // The cover comes only as a checked image the manifest vouches for.
+    const coverBytes = tour.cover ? read.media[coverPackageName(tour.cover.mediaType)] : undefined;
+    const cover =
+      tour.cover && coverBytes !== undefined && coverMediaType(coverBytes) === tour.cover.mediaType
+        ? { ...tour.cover, version: coverVersion(coverBytes) }
+        : null;
+    tour = { ...tour, cover };
+    const keepCover = async (id: string): Promise<void> => {
+      if (cover === null || coverBytes === undefined) await library.removeCover(id);
+      else await library.writeCover(id, cover.mediaType, coverBytes);
+    };
+
     const existing = await library.get(tour.id);
     if (existing === undefined) {
       await library.create(tour);
+      await keepCover(tour.id);
       return { tour, action: ImportAction.created, warnings };
     }
     if (compareVersions(tour.version, existing.version) > 0) {
       const replacement = { ...tour, progress: existing.progress, favorite: existing.favorite };
       await library.update(replacement);
+      await keepCover(replacement.id);
       return { tour: replacement, action: ImportAction.replaced, warnings };
     }
     const copy = { ...tour, id: this.newId() };
     await library.create(copy);
+    await keepCover(copy.id);
     return { tour: copy, action: ImportAction.copied, warnings };
   }
 

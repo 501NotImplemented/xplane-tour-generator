@@ -8,19 +8,25 @@
  * Every file read passes the tour schema; a file that does not is listed
  * as a problem, never half read.
  *
+ * The author's cover image of a tour lives in `covers/<id>.<extension>`;
+ * a deleted tour's cover goes to `trash/` with it.
+ *
  * Saves of the M4 draft format (`xtour-draft`) are turned into tours the
  * first time the library is read, and the draft files move to `history/`.
  */
 import { randomUUID } from 'node:crypto';
-import { mkdir, readdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
+  CoverExtension,
+  CoverFormat,
   summarizeTour,
   tourFromCandidate,
   tourMatches,
   TourFormat,
   type GeneratorRequest,
   type RouteCandidate,
+  type CoverMediaType,
   type Tour,
   type TourProvenance,
   type TourStatus,
@@ -153,17 +159,58 @@ export class TourLibrary {
     const trash = path.join(this.directory, TourFormat.trashFolder);
     await mkdir(trash, { recursive: true });
     try {
-      await rename(
-        file,
-        path.join(
-          trash,
-          `${id.toLowerCase()}-${stamp(now.toISOString())}${TourFormat.fileExtension}`,
-        ),
-      );
+      const base = `${id.toLowerCase()}-${stamp(now.toISOString())}`;
+      await rename(file, path.join(trash, `${base}${TourFormat.fileExtension}`));
+      for (const [mediaType, extension] of Object.entries(CoverExtension)) {
+        try {
+          await rename(
+            this.coverFile(id, mediaType as CoverMediaType),
+            path.join(trash, `${base}.${extension}`),
+          );
+        } catch (error) {
+          if ((error as NodeJS.ErrnoException).code !== NotFoundCode) throw error;
+        }
+      }
       return true;
     } catch (error) {
       if ((error as NodeJS.ErrnoException).code === NotFoundCode) return false;
       throw error;
+    }
+  }
+
+  private coverFile(id: string, mediaType: CoverMediaType): string {
+    if (!isTourId(id)) throw new Error(`not a tour id: ${id}`);
+    return path.join(
+      this.directory,
+      CoverFormat.folder,
+      `${id.toLowerCase()}.${CoverExtension[mediaType]}`,
+    );
+  }
+
+  /** Stores the tour's cover image, replacing one of any type. */
+  async writeCover(id: string, mediaType: CoverMediaType, bytes: Uint8Array): Promise<void> {
+    await this.removeCover(id);
+    const file = this.coverFile(id, mediaType);
+    await mkdir(path.dirname(file), { recursive: true });
+    const temporary = `${file}.${randomUUID()}.tmp`;
+    await writeFile(temporary, bytes);
+    await rename(temporary, file);
+  }
+
+  /** The tour's cover image, or undefined when there is none. */
+  async readCover(id: string, mediaType: CoverMediaType): Promise<Uint8Array | undefined> {
+    try {
+      return new Uint8Array(await readFile(this.coverFile(id, mediaType)));
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === NotFoundCode) return undefined;
+      throw error;
+    }
+  }
+
+  /** Removes the tour's cover image of every type. */
+  async removeCover(id: string): Promise<void> {
+    for (const mediaType of Object.keys(CoverExtension) as CoverMediaType[]) {
+      await rm(this.coverFile(id, mediaType), { force: true });
     }
   }
 

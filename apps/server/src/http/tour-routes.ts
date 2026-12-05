@@ -21,12 +21,14 @@ import {
   type TourApi,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { ApiPath } from '@xtour/core';
+import { ApiPath, CoverFormat, CoverMediaType } from '@xtour/core';
 import type { Logger } from '../logging';
 import { HttpStatus } from '../server.constants';
 
 const PackageMediaTypes = ['application/octet-stream', 'application/zip'];
 const PackageMediaType = 'application/zip';
+/** A cover arrives as raw bytes; its type is told from the bytes, not from this. */
+const CoverUploadTypes = Object.values(CoverMediaType);
 
 const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.notFound]: HttpStatus.notFound,
@@ -36,6 +38,8 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.badEdit]: HttpStatus.unprocessable,
   [ApiErrorCode.noFmsFolder]: HttpStatus.conflict,
   [ApiErrorCode.noTourStore]: HttpStatus.serviceUnavailable,
+  [ApiErrorCode.badCover]: HttpStatus.unprocessable,
+  [ApiErrorCode.noCover]: HttpStatus.notFound,
 };
 
 /** Query strings carry text: "true" and "false" become booleans. */
@@ -70,6 +74,11 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   app.addContentTypeParser(
     PackageMediaTypes,
     { parseAs: 'buffer', bodyLimit: PackageLimit.maxPackageBytes },
+    (_request, body, done) => done(null, body),
+  );
+  app.addContentTypeParser(
+    CoverUploadTypes,
+    { parseAs: 'buffer', bodyLimit: CoverFormat.maxBytes },
     (_request, body, done) => done(null, body),
   );
 
@@ -166,6 +175,48 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       return sendError(reply, error);
     }
   });
+
+  app.get(ApiPath.tourCover, async (request, reply) => {
+    const input = TourIdInput.safeParse(request.params);
+    if (!input.success)
+      return reply.code(HttpStatus.badRequest).send({ error: input.error.issues });
+    try {
+      const { mediaType, bytes } = await api.readCover(input.data);
+      // The address carries the version: a new image gets a new address.
+      return reply
+        .type(mediaType)
+        .header('x-content-type-options', 'nosniff')
+        .header('cache-control', 'private, max-age=31536000, immutable')
+        .send(Buffer.from(bytes));
+    } catch (error) {
+      return sendError(reply, error);
+    }
+  });
+
+  app.put(ApiPath.tourCover, async (request, reply) => {
+    const input = TourIdInput.safeParse(request.params);
+    if (!input.success)
+      return reply.code(HttpStatus.badRequest).send({ error: input.error.issues });
+    if (!Buffer.isBuffer(request.body)) {
+      return reply
+        .code(HttpStatus.badRequest)
+        .send({ error: `Send the image as ${CoverUploadTypes.join(', ')}.` });
+    }
+    try {
+      return await api.setCover({ ...input.data, bytes: new Uint8Array(request.body) });
+    } catch (error) {
+      return sendError(reply, error);
+    }
+  });
+
+  app.delete(
+    ApiPath.tourCover,
+    handle(
+      TourIdInput,
+      (request) => request.params,
+      (input) => api.removeCover(input),
+    ),
+  );
 
   app.post(ApiPath.tourImport, async (request, reply) => {
     if (!Buffer.isBuffer(request.body)) {

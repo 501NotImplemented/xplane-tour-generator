@@ -41,6 +41,7 @@ export const ApiPath = {
   tourEdits: '/api/tours/:id/edits',
   tourCopy: '/api/tours/:id/copy',
   tourPicture: '/api/tours/:id/picture',
+  tourCover: '/api/tours/:id/cover',
   tourBooklet: '/api/tours/:id/booklet',
   tourFms: '/api/tours/:id/fms',
   tourPackage: '/api/tours/:id/package',

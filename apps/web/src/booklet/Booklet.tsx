@@ -31,7 +31,7 @@ import {
   type Tour,
   type TourLeg,
 } from '@xtour/core';
-import { api } from '../api-client';
+import { api, coverUrl } from '../api-client';
 import { ChartLinks } from '../ChartLinks';
 import { AircraftClassKeys } from '../generator-form';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from '../route-description';
@@ -202,7 +202,14 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
           <Metric label={t(BookletKey.coverDays)} value={tour.totals.days} />
           <Metric label={t(BookletKey.coverAirports)} value={uniqueAirports} />
         </dl>
-        {tour.picture ? (
+        {tour.cover ? (
+          <figure className="cover-photo">
+            <img src={coverUrl(tour.id, tour.cover.version)} alt="" />
+            <figcaption>
+              {tour.cover.credit === '' ? tc(CommonKey.coverByAuthor) : tour.cover.credit}
+            </figcaption>
+          </figure>
+        ) : tour.picture ? (
           <figure className="cover-photo">
             <img src={tour.picture.imageUrl} alt={tour.picture.title} />
             <figcaption>
