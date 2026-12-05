@@ -86,6 +86,8 @@ export const WarningCode = {
   /** A leg outside the leg range (after an edit): longer than the class flies, or very short. */
   legTooLong: 'leg-too-long',
   legTooShort: 'leg-too-short',
+  /** A stop in a country whose airspace is closed to civil flights: fly it in the simulator only. */
+  simulationOnly: 'simulation-only',
 } as const;
 export type WarningCode = (typeof WarningCode)[keyof typeof WarningCode];
 

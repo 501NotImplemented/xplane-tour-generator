@@ -5,7 +5,7 @@
  * alternates, warnings, FMS export, the package download, copy and delete.
  * The open tour is drawn on the map of the Airports card.
  */
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   CommonKey,
@@ -19,15 +19,18 @@ import {
   type RecorderStatus,
   type Tour,
   type TourEdit,
+  type TourPicture,
   type TourSummary,
 } from '@xtour/core';
 import { api, type ImportWarning, type TourListing } from './api-client';
 import { useConfirm } from './ConfirmDialog';
+import { errorText } from './error-text';
 import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import { legResultText } from './flight-view';
 import { routeStops, warningText } from './generator-form';
 import type { DrawnRoute } from './map/route-layers';
-import { alternatesText, legDescription, tourDescription } from './route-description';
+import { LegTable } from './LegTable';
+import { tourDescription } from './route-description';
 import {
   describedTour,
   drawnTour,
@@ -50,9 +53,6 @@ interface Message {
 
 /** Wait this long after typing before searching. */
 const SearchDelayMs = 200;
-
-const errorText = (failure: unknown): string =>
-  failure instanceof Error ? failure.message : String(failure);
 
 export function ToursCard({
   openId,
@@ -93,7 +93,7 @@ export function ToursCard({
         api
           .listTours(query, favoritesOnly)
           .then(setListing, (failure: unknown) =>
-            setMessage({ text: errorText(failure), error: true }),
+            setMessage({ text: errorText(failure, t), error: true }),
           );
       },
       query === '' ? 0 : SearchDelayMs,
@@ -111,7 +111,7 @@ export function ToursCard({
         setTour(opened);
         onShow(drawnTour(opened));
       },
-      (failure: unknown) => setMessage({ text: errorText(failure), error: true }),
+      (failure: unknown) => setMessage({ text: errorText(failure, t), error: true }),
     );
     // `revision` also changes when a flight updated a tour's progress.
   }, [openId, onShow, revision]);
@@ -140,9 +140,33 @@ export function ToursCard({
       setChanges((count) => count + 1);
       onOpen(result.tour.id);
     } catch (failure) {
-      setMessage({ text: errorText(failure), error: true });
+      setMessage({ text: errorText(failure, t), error: true });
     }
   };
+
+  // Pictures of tours not looked for yet (new, generated, imported): one at
+  // a time, once per tour, then the list is read again.
+  const pictureLookups = useRef(new Set<string>());
+  useEffect(() => {
+    const missing = (listing?.tours ?? []).filter(
+      (summary) => summary.picture === undefined && !pictureLookups.current.has(summary.id),
+    );
+    if (missing.length === 0) return;
+    for (const summary of missing) pictureLookups.current.add(summary.id);
+    void (async () => {
+      let found = false;
+      for (const summary of missing) {
+        try {
+          const updated = await api.findTourPicture(summary.id);
+          found ||= updated.picture !== undefined;
+          setTour((current) => (current?.id === updated.id ? updated : current));
+        } catch {
+          // Offline or Commons unreachable: the tour stays without a picture.
+        }
+      }
+      if (found) setChanges((count) => count + 1);
+    })();
+  }, [listing]);
 
   const problems = listing?.problems ?? [];
   return (
@@ -247,7 +271,16 @@ function TourRow({
 }) {
   const { t } = useTranslation();
   return (
-    <li className={open ? 'selected' : undefined}>
+    <li className={open ? 'selected tour-row' : 'tour-row'}>
+      {summary.picture && (
+        <img
+          className="tour-thumb"
+          src={summary.picture.imageUrl}
+          alt=""
+          loading="lazy"
+          referrerPolicy="no-referrer"
+        />
+      )}
       <button type="button" className="link" onClick={onOpen}>
         {summary.favorite && '★ '}
         {summary.name}
@@ -291,7 +324,7 @@ function TourEditor({
   flying: boolean;
   onRecorder: ((status: RecorderStatus) => void) | undefined;
 }) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const confirm = useConfirm();
   const results = new Map(legResults(tour).map((entry) => [entry.index, entry]));
   const [busy, setBusy] = useState(false);
@@ -313,7 +346,7 @@ function TourEditor({
     try {
       await work();
     } catch (failure) {
-      onMessage({ text: errorText(failure), error: true });
+      onMessage({ text: errorText(failure, t), error: true });
     } finally {
       setBusy(false);
     }
@@ -346,6 +379,19 @@ function TourEditor({
           {tour.generation?.edited === true && ` · ${t(CommonKey.toursEdited)}`}
         </span>
       </h3>
+      {tour.picture && (
+        <TourPictureView
+          picture={tour.picture}
+          onAnother={async () => {
+            try {
+              onChanged(await api.findTourPicture(tour.id, true));
+            } catch (failure) {
+              onMessage({ text: errorText(failure, t), error: true });
+            }
+          }}
+        />
+      )}
+      {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
       <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
       {tour.warnings.length > 0 && (
         <ul className="warnings">
@@ -536,14 +582,16 @@ function TourEditor({
       </form>
 
       <h4>{t(CommonKey.toursLegs)}</h4>
-      <ol className="legs">
-        {tour.legs.map((leg, index) => (
-          <li key={index}>
-            {legDescription(leg, { airports: tour.stops }, t, i18n.language)}
-            <span className="muted">
-              {' · '}
-              {alternatesText(leg, t)}
-            </span>
+      <LegTable
+        legs={tour.legs}
+        airports={tour.stops}
+        visualRules={tour.aircraft.profile.visualRules}
+        rowClass={(index) => {
+          const outcome = results.get(index)?.outcome;
+          return outcome === undefined ? undefined : `leg-${outcome}`;
+        }}
+        details={(leg, index) => (
+          <p className="leg-actions">
             {results.has(index) && (
               <strong className={`leg-result ${results.get(index)?.outcome ?? ''}`}>
                 {' '}
@@ -598,9 +646,9 @@ function TourEditor({
                 </button>
               </>
             )}
-          </li>
-        ))}
-      </ol>
+          </p>
+        )}
+      />
       {flyTarget !== undefined && (
         <FlyLegDialog
           target={flyTarget}
@@ -650,5 +698,46 @@ function TourEditor({
         </button>
       </form>
     </div>
+  );
+}
+
+/** The tour's photo with its credit, as the licence asks. */
+function TourPictureView({
+  picture,
+  onAnother,
+}: {
+  picture: TourPicture;
+  onAnother: () => Promise<void>;
+}) {
+  const { t } = useTranslation();
+  const [busy, setBusy] = useState(false);
+  return (
+    <figure className="tour-picture">
+      <a href={picture.pageUrl} target="_blank" rel="noreferrer">
+        <img src={picture.imageUrl} alt={picture.title} referrerPolicy="no-referrer" />
+      </a>
+      <figcaption className="muted">
+        {t(CommonKey.toursPictureBy, {
+          author: picture.author ?? t(CommonKey.toursPictureUnknownAuthor),
+          license: picture.license,
+        })}
+        {' · '}
+        <a href={picture.pageUrl} target="_blank" rel="noreferrer">
+          {t(CommonKey.toursPictureSource)}
+        </a>{' '}
+        <button
+          type="button"
+          className="link"
+          disabled={busy}
+          onClick={async () => {
+            setBusy(true);
+            await onAnother();
+            setBusy(false);
+          }}
+        >
+          {t(CommonKey.toursPictureAnother)}
+        </button>
+      </figcaption>
+    </figure>
   );
 }

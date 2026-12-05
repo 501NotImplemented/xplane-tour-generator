@@ -10,10 +10,14 @@ import {
   TestPresets,
   WarningCode,
   type GeneratorAirport,
+  type GeneratorRequest,
   type RouteCandidate,
 } from '@xtour/core';
 import {
   DefaultGeneratorForm,
+  candidateKey,
+  defaultTourDescription,
+  defaultTourName,
   fromPreset,
   problemKey,
   routeStops,
@@ -138,5 +142,62 @@ describe('generator form', () => {
       { ident: 'UKBI', name: 'Bila Tserkva' },
       { ident: 'UKKK' },
     ]);
+  });
+});
+
+describe('saving a candidate', () => {
+  const airport = (ident: string, name: string, isoCountry: string | null): GeneratorAirport => ({
+    ident,
+    name,
+    latitude: 50,
+    longitude: 8,
+    kind: 'land',
+    closed: false,
+    isoCountry,
+    airportType: 'small_airport',
+    scheduledService: false,
+    installedScenery: false,
+    military: false,
+    runways: [],
+  });
+  const egelsbach = airport('EDFE', 'Frankfurt-Egelsbach', 'DE');
+  const route = (airports: GeneratorAirport[]): RouteCandidate =>
+    ({ airports, legs: [], totalNm: 0, flightMinutes: 0, days: 1 }) as unknown as RouteCandidate;
+
+  it('names a loop by its country and departure, not by idents', () => {
+    const loop = route([egelsbach, airport('EDFM', 'Mannheim City', 'DE'), egelsbach]);
+    const name = defaultTourName(loop, RouteTopology.radialLoop, t, 'en');
+    expect(name).toMatch(new RegExp(`^${CommonKey.generatorNameInCountry} `));
+    expect(name).toContain('"countries":"Germany"');
+    expect(name).toContain(CommonKey.generatorNameLoop);
+    expect(name).not.toContain('EDFM');
+  });
+
+  it('names a route across countries, and one without countries by its ends', () => {
+    const across = route([egelsbach, airport('LFST', 'Strasbourg', 'FR')]);
+    expect(defaultTourName(across, RouteTopology.pointToPoint, t, 'en')).toContain(
+      '"countries":"Germany and France"',
+    );
+    const unknown = route([airport('X1', 'One', null), airport('X2', 'Two', null)]);
+    expect(defaultTourName(unknown, RouteTopology.pointToPoint, t, 'en')).toBe(
+      `${CommonKey.generatorNamePointToPoint} {"from":"One","to":"Two"}`,
+    );
+  });
+
+  it('lists every airport with its ident in the description', () => {
+    const loop = route([egelsbach, airport('EDFM', 'Mannheim City', 'DE'), egelsbach]);
+    expect(defaultTourDescription(loop)).toBe(
+      'EDFE Frankfurt-Egelsbach → EDFM Mannheim City → EDFE Frankfurt-Egelsbach',
+    );
+  });
+
+  it('keys candidates by request and route, so a new route gets a fresh card', () => {
+    const request = { seed: 1, plannedAt: '2027-01-15T18:30:00.000Z' } as GeneratorRequest;
+    const first = route([egelsbach]);
+    const second = route([airport('PAMR', 'Merrill Field', 'US')]);
+    expect(candidateKey(request, first, 0)).not.toBe(candidateKey(request, second, 0));
+    expect(candidateKey(request, first, 0)).not.toBe(
+      candidateKey({ ...request, seed: 2 }, first, 0),
+    );
   });
 });

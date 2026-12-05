@@ -40,6 +40,7 @@ import {
   type GeneratorAirport,
   type GeneratorResult,
   type Tour,
+  type TourPicture,
   type TourProvenance,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
@@ -47,6 +48,7 @@ import {
   toGeneratorRequest,
   type CopyTourInput,
   type EditTourInput,
+  type FindTourPictureInput,
   type GenerateCandidatesInput,
   type GetAirportInput,
   type GetAlternatesInput,
@@ -61,6 +63,7 @@ import { calculatedRoutes, sourcedAirports, type Provenance } from './provenance
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
 import { readPackage, writePackage } from './tour-package';
+import type { PicturePlace } from './wikimedia-picture';
 
 export const ApiErrorCode = {
   notFound: 'not-found',
@@ -94,6 +97,11 @@ export interface TourApiOptions {
   readonly now?: () => Date;
   readonly drawSeed?: () => number;
   readonly newId?: () => string;
+  /** Looks for a tour picture online (Wikimedia); absent: tours get none. */
+  readonly findPicture?: (
+    places: readonly PicturePlace[],
+    avoid: readonly string[],
+  ) => Promise<TourPicture | null>;
 }
 
 export interface WithProvenance {
@@ -200,7 +208,10 @@ export class TourApi {
   }
 
   getAirport(input: GetAirportInput): GetAirportResult {
-    const airport = this.options.airports.airport(input.ident.toUpperCase());
+    // As typed first: a few X-Plane idents are lowercase ("hcsh").
+    const airport =
+      this.options.airports.airport(input.ident) ??
+      this.options.airports.airport(input.ident.toUpperCase());
     if (airport === undefined) {
       throw new ApiError(ApiErrorCode.notFound, `No airport ${input.ident} in the database.`);
     }
@@ -378,6 +389,32 @@ export class TourApi {
       files.push(file);
     }
     return { folder, files };
+  }
+
+  /**
+   * Looks for a picture of the tour once: found, it is kept with the tour;
+   * none found, that is kept too (null), so it is not looked for again.
+   * `again` looks once more, for a tour that has a picture or none.
+   */
+  async findTourPicture(input: FindTourPictureInput): Promise<TourResult> {
+    const tour = await this.tour(input.id);
+    const find = this.options.findPicture;
+    if (find === undefined || (tour.picture !== undefined && input.again !== true)) {
+      return { tour };
+    }
+    const places: PicturePlace[] = tour.stops.map((stop) => ({
+      ident: stop.ident,
+      name: stop.name,
+      latitude: stop.latitude,
+      longitude: stop.longitude,
+      wikipediaLink: this.options.airports.airport(stop.ident)?.wikipediaLink ?? null,
+    }));
+    // Looking again means another photo than the one shown.
+    const avoid = input.again === true && tour.picture ? [tour.picture.title] : [];
+    const picture = (await find(places, avoid)) ?? tour.picture ?? null;
+    const updated: Tour = { ...tour, picture };
+    await this.library().update(updated);
+    return { tour: updated };
   }
 
   /** The tour as a `.xtour` package, and a file name for it. */

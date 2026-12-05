@@ -13,13 +13,22 @@ import {
   Application,
   ServerEvent,
   SourceLocale,
+  type AirportAbout,
   type GeneratorResult,
   type HealthResponse,
   type I18nNamespace,
   type LocalesResponse,
+  type MetarReports,
   type XPlaneLinkStatus,
 } from '@xtour/core';
-import { GenerateCandidatesInput, TourApi, type TourLibrary } from '@xtour/api';
+import {
+  GenerateCandidatesInput,
+  TourApi,
+  type AboutAirport,
+  type MetarAirport,
+  type TourApiOptions,
+  type TourLibrary,
+} from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
 import type { Logger } from '../logging';
 import type { LocaleStore } from '../i18n/locale-store';
@@ -64,11 +73,27 @@ export interface HttpServerServices {
   readonly tours?: TourLibrary;
   /** X-Plane's `Output/FMS plans` folder, when X-Plane is known. */
   readonly fmsFolder?: () => string | undefined;
+  /** Online lookups (tour pictures); absent in tests and offline use. */
+  readonly findPicture?: TourApiOptions['findPicture'];
+  /** What Wikipedia says about an airport; absent: the endpoint answers 503. */
+  readonly aboutAirport?: (airport: AboutAirport, language: string) => Promise<AirportAbout>;
+  /** The latest METARs; absent: the endpoint answers 503. */
+  readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
 }
 
 const UiLanguageBody = z.object({ language: z.string().min(1) });
 const MaxQueryLength = 100;
 const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
+const AboutQuery = z.object({ language: z.string().min(1).max(MaxQueryLength).optional() });
+const MaxMetarAirports = 10;
+const MetarQuery = z.object({
+  idents: z
+    .string()
+    .min(1)
+    .max(MaxQueryLength)
+    .transform((value) => [...new Set(value.split(',').filter((ident) => ident !== ''))])
+    .pipe(z.array(z.string()).min(1).max(MaxMetarAirports)),
+});
 const RefreshBody = z.object({ force: z.boolean().optional() }).prefault({});
 const I18nResourcesParams = z.object({
   locale: z.string().min(1),
@@ -83,6 +108,7 @@ export async function createHttpServer(services: HttpServerServices) {
     airports: services.airports,
     ...(services.tours === undefined ? {} : { tours: services.tours }),
     ...(services.fmsFolder === undefined ? {} : { fmsFolder: services.fmsFolder }),
+    ...(services.findPicture === undefined ? {} : { findPicture: services.findPicture }),
   });
   const app = Fastify({
     loggerInstance: services.logger,
@@ -164,6 +190,41 @@ export async function createHttpServer(services: HttpServerServices) {
     if (airport === undefined)
       return reply.code(HttpStatus.notFound).send({ error: 'unknown airport' });
     return airport;
+  });
+
+  app.get(ApiPath.airportAbout, async (request, reply) => {
+    const params = AirportParams.safeParse(request.params);
+    const query = AboutQuery.safeParse(request.query);
+    if (!query.success)
+      return reply.code(HttpStatus.badRequest).send({ error: query.error.issues });
+    const airport = params.success ? services.airports.airport(params.data.ident) : undefined;
+    if (airport === undefined)
+      return reply.code(HttpStatus.notFound).send({ error: 'unknown airport' });
+    if (services.aboutAirport === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    try {
+      return await services.aboutAirport(airport, query.data.language ?? services.uiLanguage());
+    } catch (error) {
+      services.logger.warn({ error, ident: airport.ident }, 'Wikipedia lookup failed');
+      return reply.code(HttpStatus.badGateway).send({ error: 'Wikipedia lookup failed' });
+    }
+  });
+
+  app.get(ApiPath.metar, async (request, reply) => {
+    const query = MetarQuery.safeParse(request.query);
+    if (!query.success)
+      return reply.code(HttpStatus.badRequest).send({ error: query.error.issues });
+    if (services.metars === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    const airports = query.data.idents
+      .map((ident) => services.airports.airport(ident))
+      .filter((airport) => airport !== undefined);
+    try {
+      return await services.metars(airports);
+    } catch (error) {
+      services.logger.warn({ error }, 'METAR lookup failed');
+      return reply.code(HttpStatus.badGateway).send({ error: 'METAR lookup failed' });
+    }
   });
 
   app.get(ApiPath.airportDatabase, async () => services.airports.current());

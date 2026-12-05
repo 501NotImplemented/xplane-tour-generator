@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- X-Plane Tour Generator: a tour drawn as the map draws it, a magenta
+       course line through white stops, with an aircraft on the first leg. -->
+  <rect width="256" height="256" rx="56" fill="#16212b"/>
+  <polygon points="62,184 100,70 190,90 200,186" fill="none" stroke="#e0218f"
+           stroke-width="18" stroke-linejoin="round"/>
+  <g fill="#ffffff" stroke="#16212b" stroke-width="7">
+    <circle cx="100" cy="70" r="17"/>
+    <circle cx="190" cy="90" r="17"/>
+    <circle cx="200" cy="186" r="17"/>
+    <circle cx="62" cy="184" r="23"/>
+  </g>
+  <circle cx="62" cy="184" r="9" fill="#e0218f"/>
+  <path transform="translate(83 124) rotate(18) scale(0.82)" fill="#ffffff" stroke="#16212b"
+        stroke-width="8" stroke-linejoin="round" paint-order="stroke"
+        d="M0,-38 C5,-38 7,-31 7,-24 L7,-9 L38,7 L38,16 L7,8 L7,24 L16,32 L16,38 L0,34 L-16,38 L-16,32 L-7,24 L-7,8 L-38,16 L-38,7 L-7,-9 L-7,-24 C-7,-31 -5,-38 0,-38 Z"/>
+</svg>

@@ -60,4 +60,14 @@ describe('route builder', () => {
       ident: 'S',
     });
   });
+
+  it('marks a route through closed airspace as simulation-only, first and once', () => {
+    expect(codes([a, b, a])[0]).toEqual({ code: WarningCode.simulationOnly, ident: 'UA' });
+    expect(codes([a, b, a]).filter((w) => w.code === WarningCode.simulationOnly)).toHaveLength(1);
+    const polish = [
+      field('P', 50, 20, { isoCountry: 'PL' }),
+      field('Q', 50.8, 20, { isoCountry: 'PL' }),
+    ];
+    expect(codes(polish).map((w) => w.code)).not.toContain(WarningCode.simulationOnly);
+  });
 });

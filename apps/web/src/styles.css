@@ -976,3 +976,186 @@ dialog.fly-leg label:not(.choice) {
     animation: none !important;
   }
 }
+
+/* The author's words: their line breaks are kept. */
+.tour-description {
+  white-space: pre-line;
+}
+
+/* Tour photos: a strip in the list, a wide picture in the open tour. */
+.tour-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 10px;
+  align-items: start;
+}
+
+.tour-row > :not(.tour-thumb) {
+  grid-column: 2;
+}
+
+.tour-thumb {
+  grid-row: span 2;
+  width: 72px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--inset);
+}
+
+.tour-picture {
+  margin: 8px 0 12px;
+}
+
+.tour-picture img {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: var(--inset);
+}
+
+.tour-picture figcaption {
+  margin-top: 4px;
+  font-size: 0.85em;
+}
+
+/* ------------------------------------------------------------ leg table */
+
+.leg-table {
+  width: 100%;
+  margin: 6px 0 12px;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+
+.leg-table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink-soft);
+  border-bottom: 1px solid var(--rule);
+  padding: 4px;
+  vertical-align: bottom;
+}
+
+/* Headers may wrap ("Alt, ft"): the side panel is narrow. */
+.leg-table th.number {
+  white-space: normal;
+}
+
+.leg-table td {
+  padding: 5px 4px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+
+.leg-table .number {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.leg-table .leg-name {
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+/* Flown legs, as the tour's progress records them. */
+.leg-table tr.leg-completed > td {
+  background: color-mix(in srgb, var(--green) 12%, transparent);
+}
+
+.leg-table tr.leg-diversion > td {
+  background: color-mix(in srgb, var(--amber) 12%, transparent);
+}
+
+.leg-table tr.leg-failed > td {
+  background: color-mix(in srgb, var(--red) 10%, transparent);
+}
+
+.leg-table tr.opened > td {
+  border-bottom-color: transparent;
+}
+
+.leg-table .leg-details > td {
+  background: var(--inset);
+  padding: 6px 10px 10px;
+}
+
+.leg-table .leg-details p {
+  margin: 4px 0;
+}
+
+/* What the sources tell about a leg's airports. */
+.leg-briefing {
+  margin-top: 8px;
+  max-width: 78ch;
+}
+
+.leg-briefing h4 {
+  margin: 10px 0 2px;
+  font-size: 1em;
+}
+
+.leg-briefing .facts {
+  margin: 2px 0 4px;
+  padding-left: 18px;
+}
+
+.leg-briefing .wiki-extract a {
+  color: inherit;
+}
+
+.leg-briefing .small {
+  font-size: 0.85em;
+}
+
+.leg-briefing .metars {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 10px;
+  margin: 4px 0;
+}
+
+.leg-briefing .metars dd {
+  margin: 0;
+}
+
+.metar-raw {
+  overflow-wrap: anywhere;
+}
+
+/* Flight categories in the colours charts and briefings use for them. */
+.flight-category {
+  display: inline-block;
+  padding: 0 5px;
+  border-radius: 3px;
+  font-family: var(--figures);
+  font-size: 0.8em;
+  font-weight: 600;
+  color: var(--surface);
+  background: var(--ink-soft);
+}
+
+.flight-category.vfr {
+  background: var(--green);
+}
+
+.flight-category.mvfr {
+  background: var(--blue);
+}
+
+.flight-category.ifr {
+  background: var(--red);
+}
+
+.flight-category.lifr {
+  background: var(--magenta);
+}
+
+.leg-table tfoot td {
+  border-bottom: none;
+  font-size: 0.9em;
+}

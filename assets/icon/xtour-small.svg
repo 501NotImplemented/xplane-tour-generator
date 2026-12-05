@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- The tray and small sizes: the same tour, heavier lines, no aircraft. -->
+  <rect width="256" height="256" rx="48" fill="#16212b"/>
+  <polygon points="56,196 92,56 200,80 204,196" fill="none" stroke="#ff2fa3"
+           stroke-width="30" stroke-linejoin="round"/>
+  <g fill="#ffffff">
+    <circle cx="92" cy="56" r="28"/>
+    <circle cx="200" cy="80" r="28"/>
+    <circle cx="204" cy="196" r="28"/>
+    <circle cx="56" cy="196" r="34"/>
+  </g>
+</svg>

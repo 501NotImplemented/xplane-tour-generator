@@ -4,13 +4,16 @@
 // 1. Every file under dist/web, dist/locales, dist/tray and dist/ourairports becomes a SEA
 //    asset; a manifest asset lists them so the server can extract them.
 // 2. `node --experimental-sea-config` produces the preparation blob.
-// 3. A copy of the running node binary receives the blob (postject).
+// 3. A copy of the running node binary receives the blob (postject). On
+//    Windows it then gets the application's icon and version information
+//    (resedit), so Explorer and Task Manager show it as the application.
 // 4. On Windows, the copy is switched to the GUI subsystem so that starting
 //    it opens no console window.
 import { execFileSync } from 'node:child_process';
 import {
   copyFileSync,
   openSync,
+  readFileSync,
   readSync,
   readdirSync,
   writeFileSync,
@@ -18,6 +21,7 @@ import {
   closeSync,
 } from 'node:fs';
 import path from 'node:path';
+import * as ResEdit from 'resedit';
 
 const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
@@ -66,8 +70,57 @@ execFileSync(
   { stdio: 'inherit' },
 );
 
+// After the injection: postject cannot read the file resedit rewrites.
+if (isWindows) brandWindowsExecutable(executable);
 if (isWindows) setWindowsGuiSubsystem(executable);
 console.log(`Single executable written to ${executable}`);
+
+/**
+ * Replaces node's icon and version strings with the application's. Node's
+ * signature is dropped: it would no longer match the changed file anyway.
+ */
+function brandWindowsExecutable(file) {
+  const EnglishUs = 1033;
+  const UnicodeCodePage = 1200;
+  const version = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8')).version;
+  const icon = ResEdit.Data.IconFile.from(
+    readFileSync(path.join(root, 'apps', 'server', 'tray-helper', 'app.ico')),
+  );
+  const exe = ResEdit.NtExecutable.from(readFileSync(file), { ignoreCert: true });
+  const resources = ResEdit.NtExecutableResource.from(exe);
+  // Node's own icon group, so the file's first icon is replaced.
+  const iconGroup = ResEdit.Resource.IconGroupEntry.fromEntries(resources.entries)[0];
+  ResEdit.Resource.IconGroupEntry.replaceIconsForResource(
+    resources.entries,
+    iconGroup?.id ?? 1,
+    iconGroup?.lang ?? EnglishUs,
+    icon.icons.map((item) => item.data),
+  );
+  const info = ResEdit.Resource.VersionInfo.fromEntries(resources.entries)[0];
+  if (info !== undefined) {
+    const strings = {
+      FileDescription: 'X-Plane Tour Generator',
+      ProductName: 'X-Plane Tour Generator',
+      CompanyName: '',
+      LegalCopyright: '',
+      InternalName: 'XTourGenerator',
+      OriginalFilename: path.basename(file),
+      FileVersion: version,
+      ProductVersion: version,
+    };
+    const languages = info.getAllLanguagesForStringValues();
+    for (const language of languages.length > 0
+      ? languages
+      : [{ lang: EnglishUs, codepage: UnicodeCodePage }]) {
+      info.setStringValues(language, strings);
+    }
+    info.setFileVersion(version);
+    info.setProductVersion(version);
+    info.outputToResourceEntries(resources.entries);
+  }
+  resources.outputResource(exe);
+  writeFileSync(file, Buffer.from(exe.generate()));
+}
 
 function listFiles(directory) {
   let entries;

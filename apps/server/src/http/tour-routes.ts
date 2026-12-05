@@ -9,6 +9,7 @@ import {
   ApiError,
   ApiErrorCode,
   CopyTourInput,
+  FindTourPictureInput,
   EditTourInput,
   ListToursInput,
   PackageError,
@@ -133,6 +134,10 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   app.post(
     ApiPath.tourEdits,
     handle(EditTourInput, withId, (input) => api.editTour(input)),
+  );
+  app.post(
+    ApiPath.tourPicture,
+    handle(FindTourPictureInput, withId, (input) => api.findTourPicture(input)),
   );
   app.post(
     ApiPath.tourCopy,

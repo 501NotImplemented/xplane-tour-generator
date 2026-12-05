@@ -64,6 +64,22 @@ export interface AirportDetail extends AirportSummary {
   readonly sceneryPacks: readonly { readonly packName: string; readonly kind: string }[];
 }
 
+/** A few sentences about an airport or the place it serves, from Wikipedia. */
+export interface WikipediaExtract {
+  readonly title: string;
+  /** The article's opening sentences, plain text. */
+  readonly text: string;
+  readonly url: string;
+  /** The Wikipedia language the text is in: the UI language, else English. */
+  readonly language: string;
+}
+
+/** What Wikipedia says about an airport and the place it serves (Wikidata P931). */
+export interface AirportAbout {
+  readonly airport: WikipediaExtract | null;
+  readonly place: WikipediaExtract | null;
+}
+
 /** A country that has airports in the database, for the country filter. */
 export interface CountrySummary {
   /** ISO 3166-1 alpha-2 */

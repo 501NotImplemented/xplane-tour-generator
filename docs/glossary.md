@@ -10,3 +10,4 @@ The same words in the interface, the translations and the assistant.
 | Fly this leg | Летіти цей етап    | Starts the leg in X-Plane                        |
 | Alternate    | Запасний аеродром  | Diversion airport of a leg                       |
 | Diversion    | Відхід на запасний | A leg completed at a listed alternate            |
+| Flights      | Льотна книга       | The list of recorded flights (the tab)           |

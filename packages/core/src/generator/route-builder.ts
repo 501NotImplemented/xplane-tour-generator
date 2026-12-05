@@ -9,6 +9,7 @@ import { magneticVariation, toMagnetic } from '../geo/magnetic';
 import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
 import { alternatesNear } from './alternates';
 import {
+  ClosedAirspaceCountries,
   GeneratorLimit,
   ScoreScale,
   ScoreWeight,
@@ -142,6 +143,12 @@ export function buildRoute(
     });
   }
   const unique = uniqueAirports(route);
+  const closedCountry = unique.find(
+    (airport) => airport.isoCountry !== null && ClosedAirspaceCountries.has(airport.isoCountry),
+  )?.isoCountry;
+  if (closedCountry != null) {
+    warnings.unshift({ code: WarningCode.simulationOnly, ident: closedCountry });
+  }
   for (const airport of unique) {
     if (context.avoidHubs && isHub(airport) && !context.chosen.has(airport.ident)) {
       warnings.push({ code: WarningCode.hubUsed, ident: airport.ident });

@@ -66,11 +66,12 @@ const Bound = {
 const Text = (max: number) => z.string().max(max).transform(cleanText);
 const Name = (max: number) => Text(max).pipe(z.string().min(1));
 const Instant = z.iso.datetime({ offset: true });
+// Kept as X-Plane writes it: a few apt.dat idents are lowercase ("hcsh"),
+// and the airport is found, and started at, only by its own spelling.
 const Ident = z
   .string()
   .regex(/^[A-Za-z0-9_-]+$/, 'letters, digits, dashes')
-  .max(ApiLimit.maxIdentLength)
-  .transform((ident) => ident.toUpperCase());
+  .max(ApiLimit.maxIdentLength);
 const Latitude = z.number().min(-Bound.latitude).max(Bound.latitude);
 const Longitude = z.number().min(-Bound.longitude).max(Bound.longitude);
 const Degrees = z.number().min(0).max(Bound.fullCircle);
@@ -193,6 +194,17 @@ const Score = z.object({
   total: Percent,
 });
 
+const Picture = z.object({
+  imageUrl: z.url().max(Bound.url),
+  pageUrl: z.url().max(Bound.url),
+  title: Name(Bound.source),
+  author: Text(Bound.source).nullable(),
+  license: Name(Bound.source),
+  licenseUrl: z.url().max(Bound.url).nullable(),
+  near: Ident,
+  retrievedAt: Instant,
+});
+
 export const TourSchema = z
   .object({
     schemaVersion: z.literal(TourFormat.schemaVersion),
@@ -264,6 +276,7 @@ export const TourSchema = z
       startedAt: Instant.nullable(),
       completedAt: Instant.nullable(),
     }),
+    picture: Picture.nullable().optional(),
   })
   .superRefine((tour, context) => {
     // Route continuity: leg n runs from stop n to stop n + 1.

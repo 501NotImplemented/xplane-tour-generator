@@ -227,6 +227,12 @@ export type ListToursInput = z.output<typeof ListToursInput>;
 export const TourIdInput = z.object({ id: TourId });
 export type TourIdInput = z.output<typeof TourIdInput>;
 
+export const FindTourPictureInput = z.object({
+  id: TourId,
+  again: z.boolean().optional().describe('Look for another picture than the one shown'),
+});
+export type FindTourPictureInput = z.output<typeof FindTourPictureInput>;
+
 export const CopyTourInput = z.object({
   id: TourId,
   name: TourName.optional().describe('Name of the copy; default: the name with " (2)"'),

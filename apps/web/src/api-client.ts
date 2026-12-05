@@ -18,7 +18,10 @@ import {
   airportMapUrl,
   airportPath,
   airportSearchUrl,
+  type AirportAbout,
   type AirportDetail,
+  type MetarReports,
+  airportAboutPath,
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
@@ -62,13 +65,26 @@ function writeHeaders(): HeadersInit {
   return { [ApiHeader.sessionToken]: token, 'content-type': 'application/json' };
 }
 
+/** A refused request: the server's words, and its error code when it gave one. */
+export class ApiRequestError extends Error {
+  constructor(
+    message: string,
+    readonly code: string | undefined,
+  ) {
+    super(message);
+    this.name = 'ApiRequestError';
+  }
+}
+
 async function expectOk(response: Response): Promise<Response> {
   if (response.status === HttpForbidden) markSessionExpired();
   if (!response.ok) {
-    // The tour endpoints explain a refusal in words (`{ error: "…" }`).
-    const body = (await response.json().catch(() => undefined)) as { error?: unknown } | undefined;
-    throw new Error(
+    // A refusal comes with words (`{ error: "…" }`) and often a code the page translates.
+    const body = (await response.json().catch(() => undefined)) as
+      { error?: unknown; code?: unknown } | undefined;
+    throw new ApiRequestError(
       typeof body?.error === 'string' ? body.error : `${response.url}: HTTP ${response.status}`,
+      typeof body?.code === 'string' ? body.code : undefined,
     );
   }
   return response;
@@ -175,6 +191,21 @@ export const api = {
     return (await expectOk(response)).json() as Promise<AirportDetail>;
   },
 
+  /** What Wikipedia says about an airport and the place it serves. */
+  airportAbout: async (ident: string, language: string): Promise<AirportAbout> => {
+    const response = await fetch(`${airportAboutPath(ident)}?${new URLSearchParams({ language })}`);
+    if (response.status === HttpNotFound) return { airport: null, place: null };
+    return (await expectOk(response)).json() as Promise<AirportAbout>;
+  },
+
+  /** The latest real-world METARs of the airports, or of the stations nearest to them. */
+  metars: async (idents: readonly string[]): Promise<MetarReports> =>
+    (
+      await expectOk(
+        await fetch(`${ApiPath.metar}?${new URLSearchParams({ idents: idents.join(',') })}`),
+      )
+    ).json() as Promise<MetarReports>,
+
   countries: async (): Promise<CountrySummary[]> =>
     (await expectOk(await fetch(ApiPath.countries))).json() as Promise<CountrySummary[]>,
 
@@ -213,14 +244,23 @@ export const api = {
   tour: async (id: string): Promise<Tour> =>
     ((await (await expectOk(await fetch(tourPath(id)))).json()) as { tour: Tour }).tour,
 
-  saveTour: async (name: string, request: GeneratorRequest, rank: number): Promise<Tour> =>
-    (await send<{ tour: Tour }>('POST', ApiPath.tours, { name, request, rank })).tour,
+  saveTour: async (
+    name: string,
+    request: GeneratorRequest,
+    rank: number,
+    description?: string,
+  ): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', ApiPath.tours, { name, request, rank, description })).tour,
 
   updateTour: async (id: string, changes: TourChanges): Promise<Tour> =>
     (await send<{ tour: Tour }>('PATCH', tourPath(id), changes)).tour,
 
   editTour: async (id: string, edits: TourEdit[]): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourEdits), { edits })).tour,
+
+  /** Looks up the tour's picture once; `again` asks for another photo. */
+  findTourPicture: async (id: string, again = false): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourPicture), { again })).tour,
 
   copyTour: async (id: string): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourCopy), {})).tour,

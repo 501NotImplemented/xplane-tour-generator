@@ -87,6 +87,9 @@ export function App() {
     events.addEventListener(ServerEvent.recorder, (event) => {
       setRecorder(JSON.parse(event.data) as RecorderStatus);
     });
+    events.addEventListener(ServerEvent.toursChanged, () => {
+      setToursRevision((revision) => revision + 1);
+    });
     events.addEventListener(ServerEvent.localesReloaded, () => {
       void i18next.reloadResources().then(() => i18next.changeLanguage(i18next.language));
       void refresh();
@@ -149,7 +152,6 @@ export function App() {
           {panel(
             Section.plan,
             <GeneratorCard
-              selected={route}
               onSelect={setRoute}
               onSaved={(tour) => {
                 setToursRevision((revision) => revision + 1);

@@ -17,15 +17,27 @@ import { mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import os from 'node:os';
 import {
+  AirportDatabaseState,
   Application,
   CommonKey,
   FlightFormat,
   FmsFormat,
   I18nNamespace,
   ServerEvent,
+  TestPresetId,
   TourFormat,
 } from '@xtour/core';
-import { FlightLibrary, TourLibrary } from '@xtour/api';
+import {
+  FlightLibrary,
+  TourApi,
+  TourLibrary,
+  addTestTours,
+  airportAboutLookup,
+  findWikimediaPicture,
+  httpFetchJson,
+  metarLookup,
+  type TestTourText,
+} from '@xtour/api';
 import { PlatformKind, detectPlatform, resolveAppDirectories } from '@xtour/platform';
 import path from 'node:path';
 import { AirportDatabaseService } from './airports/airport-database-service';
@@ -213,8 +225,32 @@ async function main(): Promise<void> {
     ourAirportsDirectory: assets.ourAirports,
     ourAirportsDownloadDirectory: path.join(directories.data, FileName.ourAirportsDownload),
     logger,
-    onStatusChanged: (status) => events.broadcast(ServerEvent.airportDatabase, status),
+    onStatusChanged: (status) => {
+      events.broadcast(ServerEvent.airportDatabase, status);
+      if (status.state === AirportDatabaseState.ready) addTheTestTours();
+    },
   });
+  // Online lookups: tour pictures (Wikimedia).
+  const fetchJson = httpFetchJson();
+  // The three test tours, in the library once the airports are ready.
+  const testTourApi = new TourApi({ airports, tours });
+  let testTours: Promise<void> = Promise.resolve();
+  const addTheTestTours = (): void => {
+    testTours = testTours.then(async () => {
+      try {
+        const added = await addTestTours(
+          testTourApi,
+          (id) => testTourText(locales, settings.ui.language, id),
+          path.join(directories.data, FileName.testTours),
+        );
+        if (added.length === 0) return;
+        logger.info({ added }, 'test tours added');
+        events.broadcast(ServerEvent.toursChanged, { added });
+      } catch (error) {
+        logger.error({ err: error }, 'test tours could not be added');
+      }
+    });
+  };
   const windows = new UiWindowController({
     platform,
     browserProfileDirectory: directories.browserProfile,
@@ -246,6 +282,10 @@ async function main(): Promise<void> {
     tours,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
+    aboutAirport: airportAboutLookup(fetchJson),
+    metars: metarLookup(fetchJson),
+    findPicture: (places, avoid) =>
+      findWikimediaPicture(places, { fetchJson, now: () => new Date() }, avoid),
   });
 
   port = await listen(server, settings.server.port, logger);
@@ -350,6 +390,29 @@ function createTray(
     return new NoTrayIcon();
   }
   return new HelperProcessTrayIcon(helperPath, events, logger);
+}
+
+const TestTourKeys: Readonly<Record<TestPresetId, { name: CommonKey; description: CommonKey }>> = {
+  [TestPresetId.alaska]: {
+    name: CommonKey.generatorPresetAlaska,
+    description: CommonKey.testTourAlaska,
+  },
+  [TestPresetId.ukraine]: {
+    name: CommonKey.generatorPresetUkraine,
+    description: CommonKey.testTourUkraine,
+  },
+  [TestPresetId.germany]: {
+    name: CommonKey.generatorPresetGermany,
+    description: CommonKey.testTourGermany,
+  },
+};
+
+function testTourText(locales: LocaleStore, language: string, id: TestPresetId): TestTourText {
+  const keys = TestTourKeys[id];
+  return {
+    name: locales.translate(language, I18nNamespace.common, keys.name),
+    description: locales.translate(language, I18nNamespace.common, keys.description),
+  };
 }
 
 function trayLabels(locales: LocaleStore, language: string) {

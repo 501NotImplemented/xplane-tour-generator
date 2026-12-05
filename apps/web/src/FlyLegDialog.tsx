@@ -16,6 +16,7 @@ import {
   type TourLeg,
 } from '@xtour/core';
 import { api } from './api-client';
+import { errorText } from './error-text';
 
 export interface FlyLegTarget {
   readonly tourId: string;
@@ -81,7 +82,7 @@ export function FlyLegDialog({
         setStart(answer.suggested === null ? '' : startValue(answer.suggested));
       },
       (error: unknown) => {
-        if (current) setProblem(error instanceof Error ? error.message : String(error));
+        if (current) setProblem(errorText(error, t));
       },
     );
     return () => {
@@ -126,7 +127,7 @@ export function FlyLegDialog({
         setProblem(t(OutcomeKey[answer.outcome] ?? CommonKey.flyLegOutcomeUnknown, values));
       }
     } catch (error) {
-      setProblem(error instanceof Error ? error.message : String(error));
+      setProblem(errorText(error, t));
     } finally {
       setWaiting(false);
     }

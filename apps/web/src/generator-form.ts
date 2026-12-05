@@ -11,8 +11,11 @@ import {
   GeneratorProblem,
   RouteTopology,
   TestPresetId,
+  TourLimit,
   WarningCode,
+  type GeneratorRequest,
   type GeneratorRequestInput,
+  type RouteCandidate,
   type RouteWarning,
   type TestPreset,
 } from '@xtour/core';
@@ -153,6 +156,8 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
       return t(CommonKey.generatorWarningLegTooLong, { leg, limit: warning.limitNm });
     case WarningCode.legTooShort:
       return t(CommonKey.generatorWarningLegTooShort, { leg, limit: warning.limitNm });
+    case WarningCode.simulationOnly:
+      return t(CommonKey.generatorSimulationOnly);
   }
 }
 
@@ -181,3 +186,71 @@ export const PresetKeys: Readonly<Record<TestPresetId, CommonKey>> = {
   [TestPresetId.ukraine]: CommonKey.generatorPresetUkraine,
   [TestPresetId.germany]: CommonKey.generatorPresetGermany,
 };
+
+/** Tells candidates of different requests and routes apart. */
+export function candidateKey(
+  request: GeneratorRequest,
+  candidate: RouteCandidate,
+  index: number,
+): string {
+  const route = candidate.airports.map((airport) => airport.ident).join('-');
+  return `${request.seed}|${request.plannedAt}|${index}|${route}`;
+}
+
+/** How many countries a default name lists before it stops. */
+const NamedCountries = 3;
+
+/** The route's countries in the order it reaches them, named in the UI language. */
+function routeCountries(candidate: RouteCandidate, language: string): string | undefined {
+  const codes = [
+    ...new Set(
+      candidate.airports.flatMap((airport) =>
+        airport.isoCountry === null ? [] : [airport.isoCountry],
+      ),
+    ),
+  ];
+  if (codes.length === 0 || codes.length > NamedCountries) return undefined;
+  let names: Intl.DisplayNames | undefined;
+  try {
+    names = new Intl.DisplayNames([language], { type: 'region', fallback: 'code' });
+  } catch {
+    names = undefined;
+  }
+  return new Intl.ListFormat(language, { type: 'conjunction' }).format(
+    codes.map((code) => names?.of(code) ?? code),
+  );
+}
+
+/**
+ * A name a pilot would give the tour: "Germany: loop from Egelsbach",
+ * "Ukraine: Kyiv/Zhuliany to Lviv". The idents go to the description.
+ */
+export function defaultTourName(
+  candidate: RouteCandidate,
+  topology: RouteTopology,
+  t: TFunction,
+  language: string,
+): string {
+  const first = candidate.airports[0];
+  const last = candidate.airports[candidate.airports.length - 1];
+  if (first === undefined || last === undefined) return '';
+  const route =
+    topology === RouteTopology.radialLoop
+      ? t(CommonKey.generatorNameLoop, { name: first.name })
+      : t(CommonKey.generatorNamePointToPoint, { from: first.name, to: last.name });
+  const countries = routeCountries(candidate, language);
+  const name =
+    countries === undefined ? route : t(CommonKey.generatorNameInCountry, { countries, route });
+  return name.slice(0, TourLimit.maxNameLength);
+}
+
+/**
+ * Every airport of the route with its ident and name. The tour's numbers are
+ * shown from its own data, so they are not repeated here.
+ */
+export function defaultTourDescription(candidate: RouteCandidate): string {
+  return candidate.airports
+    .map((airport) => `${airport.ident} ${airport.name}`)
+    .join(' → ')
+    .slice(0, TourLimit.maxDescriptionLength);
+}

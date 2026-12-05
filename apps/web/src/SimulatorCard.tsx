@@ -15,6 +15,7 @@ import {
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import { api } from './api-client';
+import { errorText } from './error-text';
 import { useConfirm } from './ConfirmDialog';
 import { currentFlightText, recorderText } from './flight-view';
 import { aircraftLabel, formatXPlaneVersion } from './simulator-view';
@@ -81,7 +82,7 @@ export function SimulatorCard({
       })
       .catch((failure: unknown) =>
         setMessage({
-          text: failure instanceof Error ? failure.message : String(failure),
+          text: errorText(failure, t),
           error: true,
         }),
       )
@@ -156,7 +157,7 @@ export function SimulatorCard({
                 .then((next) => onRecorder?.(next))
                 .catch((failure: unknown) =>
                   setMessage({
-                    text: failure instanceof Error ? failure.message : String(failure),
+                    text: errorText(failure, t),
                     error: true,
                   }),
                 )

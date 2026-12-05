@@ -22,6 +22,7 @@ icon; its window opens in Chrome. A small plugin connects X-Plane to it.
 | `npm run dev:web`        | UI with hot reload (next to a running `npm run dev`)            |
 | `npm run check`          | Typecheck, lint, formatting and tests (what CI runs)            |
 | `npm run build:sea`      | Build `dist/XTourGenerator.exe`                                 |
+| `npm run package`        | Build the `.exe` and the release zip in `dist/release`          |
 | `npm run plugin:build`   | Build the X-Plane plugin                                        |
 | `npm run plugin:install` | Install the plugin into X-Plane (the application can do it too) |
 

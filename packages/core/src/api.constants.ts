@@ -27,6 +27,8 @@ export const ApiPath = {
   xplaneLegStarts: '/api/xplane/leg-starts',
   airportSearch: '/api/airports/search',
   airport: '/api/airports/:ident',
+  airportAbout: '/api/airports/:ident/about',
+  metar: '/api/metar',
   airportDatabase: '/api/airport-database',
   airportDatabaseRefresh: '/api/airport-database/refresh',
   countries: '/api/countries',
@@ -38,6 +40,7 @@ export const ApiPath = {
   tour: '/api/tours/:id',
   tourEdits: '/api/tours/:id/edits',
   tourCopy: '/api/tours/:id/copy',
+  tourPicture: '/api/tours/:id/picture',
   tourFms: '/api/tours/:id/fms',
   tourPackage: '/api/tours/:id/package',
   tourLegSelfReport: '/api/tours/:id/legs/:leg/self-report',
@@ -67,6 +70,11 @@ export function airportPath(ident: string): string {
   return ApiPath.airport.replace(':ident', encodeURIComponent(ident));
 }
 
+/** Path of what Wikipedia says about one airport. */
+export function airportAboutPath(ident: string): string {
+  return ApiPath.airportAbout.replace(':ident', encodeURIComponent(ident));
+}
+
 /** Builds the concrete path of a namespace file for i18next's HTTP loading. */
 export function i18nResourcesPath(locale: string, namespace: string): string {
   return ApiPath.i18nResources
@@ -91,6 +99,8 @@ export const ServerEvent = {
   airportDatabase: 'airport-database',
   /** The recorder's status (RecorderStatus): state changes and finished flights. */
   recorder: 'recorder',
+  /** Tours were added or changed outside the page (the test tours). */
+  toursChanged: 'tours-changed',
 } as const;
 export type ServerEvent = (typeof ServerEvent)[keyof typeof ServerEvent];
 

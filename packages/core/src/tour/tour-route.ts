@@ -345,6 +345,7 @@ export function summarizeTour(tour: Tour): TourSummary {
     days: tour.totals.days,
     legs: tour.legs.length,
     updatedAt: tour.updatedAt,
+    ...(tour.picture === undefined ? {} : { picture: tour.picture }),
   };
 }
 

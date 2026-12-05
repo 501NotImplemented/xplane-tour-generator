@@ -240,6 +240,43 @@ describe('tour API', () => {
     });
   });
 
+  it('looks for a tour picture once, keeps it, and finds another on request', async () => {
+    const { library } = await withLibrary();
+    const asked: (readonly string[])[] = [];
+    const picture = (title: string) => ({
+      imageUrl: `https://upload.wikimedia.org/${title}`,
+      pageUrl: `https://commons.wikimedia.org/wiki/File:${title}`,
+      title,
+      author: 'Ann',
+      license: 'CC0',
+      licenseUrl: null,
+      near: 'G55',
+      retrievedAt: now.toISOString(),
+    });
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      findPicture: async (places, avoid) => {
+        asked.push(avoid);
+        expect(places[0]?.ident).toBe('G55');
+        return avoid.length === 0 ? picture('a.jpg') : picture('b.jpg');
+      },
+    });
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Pictured', request: generated.request, rank: 1 }),
+    );
+    expect(tour.picture).toBeUndefined();
+    expect((await api.findTourPicture({ id: tour.id })).tour.picture?.title).toBe('a.jpg');
+    // Kept: not looked for again.
+    await api.findTourPicture({ id: tour.id });
+    expect(asked).toHaveLength(1);
+    expect((await api.getTour({ id: tour.id })).tour.picture?.title).toBe('a.jpg');
+    const again = await api.findTourPicture({ id: tour.id, again: true });
+    expect(asked[1]).toEqual(['a.jpg']);
+    expect(again.tour.picture?.title).toBe('b.jpg');
+  });
+
   it('imports a package: new, newer version, or a copy, with warnings', async () => {
     const { api } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);

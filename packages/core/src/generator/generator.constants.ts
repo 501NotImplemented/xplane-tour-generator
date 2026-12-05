@@ -155,3 +155,11 @@ export const Schedule = {
   daylightSearchHours: 48,
   nightStopHours: 6,
 } as const;
+
+/**
+ * Countries whose airspace is closed to civil flights in reality (ISO
+ * 3166-1 alpha-2). A route through one is marked simulation-only (plan,
+ * section 4, "Ukraine test tour"); a static list until the airspace
+ * module exists (Phase 7).
+ */
+export const ClosedAirspaceCountries: ReadonlySet<string> = new Set(['UA']);

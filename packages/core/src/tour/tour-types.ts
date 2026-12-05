@@ -120,6 +120,26 @@ export interface TourProgress {
   readonly completedAt: string | null;
 }
 
+/**
+ * A free-licence photo for the tour from Wikimedia Commons. Only its address
+ * and credit are kept: the page loads it online.
+ */
+export interface TourPicture {
+  /** A thumbnail about 960 px wide. */
+  readonly imageUrl: string;
+  /** The file's page on Commons: author, licence, full size. */
+  readonly pageUrl: string;
+  readonly title: string;
+  /** Plain text; null when Commons names none. */
+  readonly author: string | null;
+  /** "CC BY-SA 4.0", "Public domain"… */
+  readonly license: string;
+  readonly licenseUrl: string | null;
+  /** The airport the photo was found for. */
+  readonly near: string;
+  readonly retrievedAt: string;
+}
+
 export interface Tour {
   readonly schemaVersion: typeof TourFormat.schemaVersion;
   /** UUID; stays the same across edits and versions. */
@@ -167,6 +187,8 @@ export interface Tour {
   readonly warnings: readonly RouteWarning[];
   readonly provenance: TourProvenance;
   readonly progress: TourProgress;
+  /** Not looked for yet when absent; null when none was found. */
+  readonly picture?: TourPicture | null | undefined;
 }
 
 /** The short form the library lists. */
@@ -183,4 +205,5 @@ export interface TourSummary {
   readonly days: number;
   readonly legs: number;
   readonly updatedAt: string;
+  readonly picture?: TourPicture | null | undefined;
 }

@@ -9,6 +9,7 @@ import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AircraftClassId,
+  AircraftClasses,
   CommonKey,
   GeneratorLimit,
   RouteTopology,
@@ -21,6 +22,7 @@ import {
   type TestPresetId,
 } from '@xtour/core';
 import { api } from './api-client';
+import { errorText } from './error-text';
 import {
   AircraftClassKeys,
   DefaultGeneratorForm,
@@ -32,28 +34,21 @@ import {
   warningText,
   withAircraftClass,
   type GeneratorForm,
+  candidateKey,
+  defaultTourDescription,
+  defaultTourName,
 } from './generator-form';
-import { alternatesText, formatUtc, legDescription, tourDescription } from './route-description';
-import type { DrawnRoute } from './map/route-layers';
+import { LegTable } from './LegTable';
+import { formatUtc, tourDescription } from './route-description';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
 const ReducedMotion = '(prefers-reduced-motion: reduce)';
 
-/** "UKKK–UKBI–ZF30–UKKK": the route's idents, a start for the tour's name. */
-function defaultTourName(candidate: RouteCandidate): string {
-  return candidate.airports
-    .map((airport) => airport.ident)
-    .join('–')
-    .slice(0, TourLimit.maxNameLength);
-}
-
 export function GeneratorCard({
-  selected,
   onSelect,
   onSaved,
 }: {
-  selected: DrawnRoute | undefined;
   onSelect: (candidate: RouteCandidate | undefined) => void;
   onSaved: (tour: Tour) => void;
 }) {
@@ -61,11 +56,12 @@ export function GeneratorCard({
   const [form, setForm] = useState<GeneratorForm>(DefaultGeneratorForm);
   const [preset, setPreset] = useState<TestPresetId | ''>('');
   const [result, setResult] = useState<GeneratorResult>();
+  // Kept here, not taken from the map: the map also shows opened tours.
+  const [chosen, setChosen] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
   const update = (change: Partial<GeneratorForm>): void => setForm({ ...form, ...change });
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
-  const simulationOnly = TestPresets.find((item) => item.id === preset)?.simulationOnly ?? false;
 
   const results = useRef<HTMLDivElement>(null);
 
@@ -78,6 +74,7 @@ export function GeneratorCard({
         : undefined;
       const next = await api.generateRoutes(toRequestBody(request, departure?.isoCountry));
       setResult(next);
+      setChosen(0);
       onSelect(next.candidates[0]);
       // The routes come below the form: bring the best one into view.
       requestAnimationFrame(() =>
@@ -87,7 +84,7 @@ export function GeneratorCard({
         }),
       );
     } catch (failure) {
-      setError(failure instanceof Error ? failure.message : String(failure));
+      setError(errorText(failure, t));
     } finally {
       setBusy(false);
     }
@@ -243,7 +240,6 @@ export function GeneratorCard({
       </form>
 
       <div ref={results} className="generator-results" />
-      {simulationOnly && <p className="warning-text">{t(CommonKey.generatorSimulationOnly)}</p>}
       {error && <p className="error">{t(CommonKey.generatorFailed, { error })}</p>}
       {result?.problem && <p className="error">{t(problemKey(result.problem))}</p>}
       {result && (
@@ -270,12 +266,16 @@ export function GeneratorCard({
         <ol className="candidates">
           {result.candidates.map((candidate, index) => (
             <Candidate
-              key={index}
+              // A new route is a new card: its name and save message start afresh.
+              key={candidateKey(result.request, candidate, index)}
               candidate={candidate}
               request={result.request}
               rank={index + 1}
-              selected={candidate === selected}
-              onSelect={() => onSelect(candidate)}
+              selected={index === chosen}
+              onSelect={() => {
+                setChosen(index);
+                onSelect(candidate);
+              }}
               onSaved={onSaved}
             />
           ))}
@@ -303,18 +303,23 @@ function Candidate({
   const { t, i18n } = useTranslation();
   const { score } = candidate;
   const topology = request.topology;
-  const [name, setName] = useState(() => defaultTourName(candidate));
+  const [name, setName] = useState(() => defaultTourName(candidate, topology, t, i18n.language));
   const [saving, setSaving] = useState(false);
   const [saveMessage, setSaveMessage] = useState<{ text: string; error: boolean }>();
   const save = async (): Promise<void> => {
     setSaving(true);
     try {
-      const tour = await api.saveTour(name.trim(), request, rank);
+      const tour = await api.saveTour(
+        name.trim(),
+        request,
+        rank,
+        defaultTourDescription(candidate),
+      );
       setSaveMessage({ text: t(CommonKey.toursSaved, { name: tour.name }), error: false });
       onSaved(tour);
     } catch (failure) {
       setSaveMessage({
-        text: failure instanceof Error ? failure.message : String(failure),
+        text: errorText(failure, t),
         error: true,
       });
     } finally {
@@ -352,29 +357,6 @@ function Candidate({
       )}
       {selected && (
         <>
-          <p>{tourDescription(candidate, topology, t)}</p>
-          <p className="muted">
-            {t(CommonKey.generatorScoreParts, {
-              legFit: Math.round(score.legFit),
-              variety: Math.round(score.variety),
-              scenery: Math.round(score.scenery),
-              gaSuitability: Math.round(score.gaSuitability),
-              alternates: Math.round(score.alternates),
-              spread: Math.round(score.spread),
-              daylight: Math.round(score.daylight),
-            })}
-          </p>
-          <ol className="legs">
-            {candidate.legs.map((leg, index) => (
-              <li key={index}>
-                {legDescription(leg, candidate, t, i18n.language)}
-                <span className="muted">
-                  {' · '}
-                  {alternatesText(leg, t)}
-                </span>
-              </li>
-            ))}
-          </ol>
           <form
             className="save-tour"
             onSubmit={(event) => {
@@ -397,6 +379,23 @@ function Candidate({
               <span className={saveMessage.error ? 'error' : 'muted'}> {saveMessage.text}</span>
             )}
           </form>
+          <p>{tourDescription(candidate, topology, t)}</p>
+          <p className="muted">
+            {t(CommonKey.generatorScoreParts, {
+              legFit: Math.round(score.legFit),
+              variety: Math.round(score.variety),
+              scenery: Math.round(score.scenery),
+              gaSuitability: Math.round(score.gaSuitability),
+              alternates: Math.round(score.alternates),
+              spread: Math.round(score.spread),
+              daylight: Math.round(score.daylight),
+            })}
+          </p>
+          <LegTable
+            legs={candidate.legs}
+            airports={candidate.airports}
+            visualRules={AircraftClasses[request.aircraftClass].visualRules}
+          />
         </>
       )}
     </li>

@@ -11,3 +11,7 @@ export * from './tour-library';
 export * from './tour-package';
 export * from './tour-api';
 export * from './flight-library';
+export * from './test-tours';
+export * from './wikimedia-picture';
+export * from './airport-about';
+export * from './metar';

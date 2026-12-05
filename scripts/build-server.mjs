@@ -45,7 +45,13 @@ await cp(path.join(root, 'data', 'ourairports'), path.join(dist, 'ourairports'),
 });
 
 const trayBuild = path.join(root, 'apps', 'server', 'build', 'tray');
-if (existsSync(trayBuild)) await cp(trayBuild, path.join(dist, 'tray'), { recursive: true });
+if (existsSync(trayBuild)) {
+  // Not the `.old` copy a rebuild leaves while the application runs.
+  await cp(trayBuild, path.join(dist, 'tray'), {
+    recursive: true,
+    filter: (source) => !source.endsWith('.old'),
+  });
+}
 
 // Only the files the installer copies: plugin.json and <platform>/XTourGenerator.xpl.
 const pluginBuild = path.join(root, 'apps', 'xplane-plugin', 'build', 'XTourGenerator');

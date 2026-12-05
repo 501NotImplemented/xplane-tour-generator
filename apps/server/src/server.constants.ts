@@ -27,6 +27,8 @@ export const FileName = {
   instance: 'instance.json',
   serverLog: 'server.log',
   airportDatabase: 'airports.sqlite',
+  /** Which test tours were added to the library already. */
+  testTours: 'test-tours.json',
   /** Folder for a snapshot fetched by Update from OurAirports. */
   ourAirportsDownload: 'ourairports',
 } as const;
@@ -45,6 +47,7 @@ export const HttpStatus = {
   payloadTooLarge: 413,
   misdirectedRequest: 421,
   unprocessable: 422,
+  badGateway: 502,
   serviceUnavailable: 503,
 } as const;
 

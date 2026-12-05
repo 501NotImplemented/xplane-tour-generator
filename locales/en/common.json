@@ -104,7 +104,7 @@
     "duration": "{{hours}} h {{minutes}} min"
   },
   "generator": {
-    "title": "Route generator",
+    "title": "Plan",
     "topology": "Route",
     "topologyPointToPoint": "From A to B",
     "topologyRadialLoop": "Loop from a base",
@@ -166,7 +166,10 @@
     "tourDays_one": "in {{count, number}} day.",
     "tourDays_other": "over {{count, number}} days.",
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, course {{course}}° M (true {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
-    "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M"
+    "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
+    "nameLoop": "loop from {{name}}",
+    "namePointToPoint": "{{from}} to {{to}}",
+    "nameInCountry": "{{countries}}: {{route}}"
   },
   "tours": {
     "title": "Tours",
@@ -234,7 +237,11 @@
     "legFailed": "✗ not valid; fly it again",
     "selfReported": "(self-reported)",
     "markFlown": "Mark as flown",
-    "markFlownConfirm": "Mark {{from}} → {{to}} as flown without a recording? It is shown as self-reported."
+    "markFlownConfirm": "Mark {{from}} → {{to}} as flown without a recording? It is shown as self-reported.",
+    "pictureBy": "Photo: {{author}}, {{license}}",
+    "pictureUnknownAuthor": "author not named",
+    "pictureSource": "Wikimedia Commons",
+    "pictureAnother": "Another photo"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",
@@ -339,6 +346,74 @@
       "missing-ramp": "The scenery X-Plane uses for {{from}} has no parking spot “{{start}}”. Choose another start position.",
       "missing-runway": "The scenery X-Plane uses for {{from}} has no runway {{start}}. Choose another start position.",
       "unknown": "X-Plane gave an answer this version does not know. Try again; if it repeats, look in X-Plane's Log.txt."
+    }
+  },
+  "errors": {
+    "not-connected": "X-Plane is not connected. Start X-Plane with the plugin installed.",
+    "timeout": "X-Plane did not answer in time. Try again.",
+    "disconnected": "X-Plane went away before it answered.",
+    "failed": "The plugin could not do it; X-Plane's Log.txt says why.",
+    "bad-answer": "The plugin answered something unexpected. Update the plugin.",
+    "no-xplane": "X-Plane 12 was not found on this computer.",
+    "no-bundle": "This build of the application carries no plugin.",
+    "xplane-running": "Close X-Plane first: it holds the plugin open.",
+    "locked": "The plugin file is in use, probably by X-Plane. Close X-Plane and try again.",
+    "no-aircraft": "Load an aircraft in X-Plane first: the new flight uses it.",
+    "no-start": "The departure has no parking spot or runway to start from.",
+    "no-such-airport": "The airport is not in the airport database. Refresh it in Airports.",
+    "no-such-tour": "The tour is not in the library any more.",
+    "no-fms-folder": "X-Plane's folder is not known, so there is nowhere to put the FMS plans.",
+    "too-large": "The file is too large for a tour package.",
+    "not-zip": "This is not a tour package (.xtour).",
+    "unsafe-path": "The package has a file outside its own folder, so it was refused.",
+    "forbidden-file": "The package holds a script, a program or a web page, so it was refused.",
+    "missing-file": "The package is incomplete: a file it lists is missing.",
+    "bad-manifest": "The package's list of files cannot be read.",
+    "checksum": "A file in the package was changed or damaged.",
+    "bad-tour": "The tour in the package cannot be read."
+  },
+  "testTours": {
+    "alaska": "A loop of short legs from Merrill Field, Anchorage, in a light piston aircraft in mid-January. The airfields are far apart, many have gravel runways, and some legs have no alternate within reach: check the fuel before every leg. Daylight lasts only about six hours, so start each leg early.",
+    "ukraine": "A loop around Kyiv from Zhuliany for a STOL aircraft such as the An-2, over small strips once used for crop spraying. Closed airfields are allowed, so expect unkept grass. Ukrainian airspace is closed to civil flights: this tour is for the simulator only.",
+    "germany": "A loop from Frankfurt-Egelsbach in a light piston aircraft that keeps clear of Frankfurt Main (EDDF): no leg lands at or diverts to a major hub. Plan each departure and arrival around the busy Frankfurt airspace."
+  },
+  "legs": {
+    "from": "From",
+    "to": "To",
+    "course": "Course",
+    "courseHint": "Magnetic course at the departure",
+    "time": "Time",
+    "altitude": "Alt, ft",
+    "altitudeHint": "Altitude: a suggested VFR cruising level by the semicircular rule, above both airports only. Check the terrain on the chart.",
+    "details": "Details",
+    "detailsOf": "Details of leg {{number}}",
+    "simBrief": "Plan {{from}} → {{to}} in SimBrief",
+    "times": "{{depart}} – {{arrive}} UTC",
+    "courseTrue": "true course {{course}}°",
+    "elevation": "Elevation {{feet, number}} ft",
+    "runways": "Runways",
+    "runway": "{{name}}: {{length, number}} × {{width, number}} m, {{surface}}",
+    "frequencies": "Frequencies",
+    "lookingUp": "Looking up…",
+    "fromWikipedia": "From Wikipedia, the free encyclopedia (CC BY-SA 4.0)",
+    "wikipediaFailed": "Wikipedia could not be reached.",
+    "metar": "Get METAR",
+    "metarAgain": "Refresh METAR",
+    "metarHint": "The weather now, real-world, from the Aviation Weather Center (NOAA)",
+    "metarNearest": "nearest report: {{station}}, {{distance}} NM away",
+    "metarNone": "no weather station within {{radius}} NM",
+    "metarFailed": "The Aviation Weather Center could not be reached.",
+    "surface": {
+      "asphalt": "asphalt",
+      "concrete": "concrete",
+      "grass": "grass",
+      "dirt": "dirt",
+      "gravel": "gravel",
+      "lakebed": "dry lakebed",
+      "water": "water",
+      "snow": "snow",
+      "transparent": "unmarked",
+      "unknown": "unknown surface"
     }
   }
 }

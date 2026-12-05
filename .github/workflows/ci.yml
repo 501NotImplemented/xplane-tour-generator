@@ -1,10 +1,11 @@
-# Core checks on Windows and Linux from the start (plan, section 2), and the
-# Windows single executable as a build artifact.
+# Core checks on Windows and Linux from the start (plan, section 2), the
+# Windows release zip as a build artifact, and a GitHub release for a v* tag.
 name: CI
 
 on:
   push:
     branches: [main]
+    tags: ['v*']
   pull_request:
 
 permissions:
@@ -38,12 +39,30 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm run build:sea
+      # The executable carries the plugin, so it is built first.
+      - run: node scripts/build-plugin.mjs
+      - run: npm run package
       - uses: actions/upload-artifact@v4
         with:
           name: XTourGenerator-windows
-          path: dist/XTourGenerator.exe
+          path: dist/release/*.zip
           if-no-files-found: error
+
+  release:
+    name: Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [package-windows, plugin]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: XTourGenerator-windows
+          path: release
+      - run: gh release create "$GITHUB_REF_NAME" release/*.zip --repo "$GITHUB_REPOSITORY" --draft --title "$GITHUB_REF_NAME" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
 
   plugin:
     name: X-Plane plugin (${{ matrix.os }})
