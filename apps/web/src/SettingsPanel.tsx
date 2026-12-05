@@ -139,10 +139,10 @@ function SourcesSettings() {
             value={key}
             onChange={(event) => setKey(event.target.value)}
           />
-        </label>{' '}
-        <button type="submit" disabled={busy || key.trim() === ''}>
+        </label>
+        <button type="submit" className="primary" disabled={busy || key.trim() === ''}>
           {t(CommonKey.sourcesSaveKey)}
-        </button>{' '}
+        </button>
         {sources.openAipKey && (
           <button type="button" disabled={busy} onClick={() => void save(null)}>
             {t(CommonKey.sourcesRemoveKey)}

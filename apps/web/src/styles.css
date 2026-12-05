@@ -511,6 +511,27 @@ input[type='checkbox'] {
   accent-color: var(--blue);
 }
 
+/* An outside source's key: the name above, the field and its buttons in a row. */
+.source-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: flex-end;
+  margin: 8px 0;
+}
+
+.source-key label {
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 360px;
+}
+
+.source-key input {
+  width: 100%;
+}
+
 input[type='search'] {
   width: 100%;
 }
