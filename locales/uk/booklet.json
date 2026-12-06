@@ -84,7 +84,7 @@
     "photo": "Фото на обкладинці: {{title}}, {{author}}, {{license}}, Wikimedia Commons, отримано {{date}}.",
     "wikipedia": "Тексти про аеродроми й місця: Вікіпедія, CC BY-SA 4.0.",
     "sights": "Варто звернути увагу при побудові маршруту: Wikidata (CC0), не далі {{corridor}} NM від курсу.",
-    "reportingPoints": "Пункти донесення VFR: openAIP (www.openaip.net), CC BY-NC 4.0; звірте з офіційним AIP.",
+    "reportingPoints": "Контрольні пункти VFR: openAIP (www.openaip.net), CC BY-NC 4.0; звірте з офіційним AIP.",
     "airspaces": "Повітряні простори: openAIP (www.openaip.net), CC BY-NC 4.0; межі й час дії звірте з AIP і NOTAM.",
     "made": "Створено в {{application}} {{version}}, {{date}}."
   }

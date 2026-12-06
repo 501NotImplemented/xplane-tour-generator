@@ -59,7 +59,7 @@ describe('tour view', () => {
       'EDFE is 2 NM from where the package puts it',
     );
     expect(importWarningText({ code: 'unresolved-airport', ident: 'GONE' }, uk)).toBe(
-      'GONE немає в базі аеропортів',
+      'GONE немає в базі аеродромів',
     );
     expect(statusText('in-progress', uk)).toBe('у процесі');
   });
@@ -74,7 +74,7 @@ describe('tour view', () => {
     ] as unknown as Tour['stops'];
     expect(tourIdents({ stops })).toEqual(['UKKK', 'UA0012']);
     expect(xplaneCheckMessage({ found: ['UKKK', 'UKBB', 'UKKJ'], missing: [] }, uk).text).toBe(
-      'X-Plane знає всі 3 аеропорти цього туру.',
+      'X-Plane знає всі 3 аеродроми цього туру.',
     );
     expect(xplaneCheckMessage({ found: ['UKKK'], missing: ['UA0012', 'ZZZZ'] }, en)).toEqual({
       text: "Not in X-Plane's navigation data: UA0012, ZZZZ",
