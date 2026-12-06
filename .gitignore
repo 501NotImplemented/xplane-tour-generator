@@ -7,3 +7,8 @@ coverage/
 *.log
 .env
 .claude/settings.local.json
+
+# Plans and status: kept locally, not published
+docs/milestones/
+docs/features/
+docs/xplane-checks.md
