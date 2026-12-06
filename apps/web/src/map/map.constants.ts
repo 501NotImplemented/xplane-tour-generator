@@ -67,6 +67,15 @@ export const MapColor = {
   /** A grand tour's targets: visited, and still to visit (planned ones take the route colour). */
   targetVisited: '#2f9e44',
   targetRemaining: '#8a96a3',
+  /** The country or region a route is limited to (area-layers.ts). */
+  areaLimit: '#7c2d12',
+} as const;
+
+/** The area a route is limited to, on the map. */
+export const AreaStyle = {
+  fillOpacity: 0.12,
+  lineWidth: 2.4,
+  dash: [3, 1.5] as readonly number[],
 } as const;
 
 /** What an opened leg passes, on the map. */

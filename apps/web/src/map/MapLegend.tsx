@@ -38,11 +38,21 @@ export const LegMarkLegendEntries: readonly LegendEntry[] = [
   { label: CommonKey.mapLegendOtherAirspace, fill: MapColor.otherAirspace, area: true },
 ];
 
+/** Shown while the route keeps to a country or region. */
+export const AreaLegendEntry: LegendEntry = {
+  label: CommonKey.mapLegendArea,
+  fill: MapColor.areaLimit,
+  area: true,
+};
+
 export function MapLegend({
   legMarks,
+  area = false,
   onCheckFrameRate,
 }: {
   legMarks?: LegMarks;
+  /** An area limit is outlined on the map. */
+  area?: boolean;
   /** Moves the map and times its frames (frame-rate.ts). */
   onCheckFrameRate?: () => Promise<FrameRateResult>;
 }) {
@@ -57,7 +67,11 @@ export function MapLegend({
       </button>
       {open && (
         <ul>
-          {[...LegendEntries, ...(marked(legMarks) ? LegMarkLegendEntries : [])].map((entry) => (
+          {[
+            ...LegendEntries,
+            ...(area ? [AreaLegendEntry] : []),
+            ...(marked(legMarks) ? LegMarkLegendEntries : []),
+          ].map((entry) => (
             <li key={entry.label}>
               <span
                 className={entry.area === true ? 'swatch area' : 'swatch'}

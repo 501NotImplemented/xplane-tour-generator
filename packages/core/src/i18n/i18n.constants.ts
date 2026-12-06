@@ -167,6 +167,7 @@ export const CommonKey = {
   mapLegendClosed: 'map.legendClosed',
   mapLegendInstalled: 'map.legendInstalled',
   mapLegendCluster: 'map.legendCluster',
+  mapLegendArea: 'map.legendArea',
   airportsOurAirportsUpdate: 'airports.ourAirportsUpdate',
   airportsOurAirportsDownloading: 'airports.ourAirportsDownloading',
   airportsOurAirportsFailed: 'airports.ourAirportsFailed',

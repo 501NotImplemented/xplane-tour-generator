@@ -60,6 +60,7 @@
     "legendClosed": "Закритий",
     "legendInstalled": "Сценарій встановлено",
     "legendCluster": "Група аеродромів (наблизьте)",
+    "legendArea": "Область, у межах якої маршрут",
     "legendSight": "Пам’ятка на шляху",
     "legendReportingPoint": "Контрольний пункт VFR (VRP)",
     "legendControlled": "CTR, TMA, ATZ",

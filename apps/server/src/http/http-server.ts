@@ -15,6 +15,7 @@ import {
   ServerEvent,
   SourceLocale,
   type AirportAbout,
+  type AreaOutline,
   type GeneratorResult,
   type HealthResponse,
   type I18nNamespace,
@@ -123,6 +124,8 @@ export interface HttpServerServices {
     to: ReportingLegEnd,
   ) => Promise<LegReportingPoints>;
   readonly legAirspaces?: (from: ReportingLegEnd, to: ReportingLegEnd) => Promise<LegAirspaces>;
+  /** A country's or region's outline (data/areas); absent: the endpoint answers 503. */
+  readonly areaOutline?: (code: string) => Promise<AreaOutline | undefined>;
   /** The community catalogs the user follows; absent: not offered. */
   readonly catalogs?: {
     readonly settings: () => CatalogSettings;
@@ -441,6 +444,19 @@ export async function createHttpServer(services: HttpServerServices) {
     const body = SurpriseInput.safeParse(request.body);
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
     return api.surprise(body.data);
+  });
+
+  // The outline of a country or region the map draws for an area limit.
+  app.get(ApiPath.areaOutline, async (request, reply) => {
+    const { code } = request.params as { code: string };
+    if (services.areaOutline === undefined) {
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'no area outlines' });
+    }
+    const outline = await services.areaOutline(code);
+    if (outline === undefined) {
+      return reply.code(HttpStatus.notFound).send({ error: `no outline of ${code}` });
+    }
+    return outline;
   });
 
   registerTourRoutes(app, api);

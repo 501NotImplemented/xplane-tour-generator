@@ -8,6 +8,7 @@ import {
   ApiHeader,
   ApiPath,
   airportPath,
+  areaOutlinePath,
   i18nResourcesPath,
   airportMapUrl,
   airportSearchUrl,
@@ -254,6 +255,25 @@ describe('HTTP server', () => {
       headers,
     });
     expect(tooMany.statusCode).toBe(400);
+    await server.close();
+  });
+
+  it('sends the outline of a country or region, and 404 for one it lacks', async () => {
+    const outline = { code: 'ZZ-01', name: 'North', polygons: [] };
+    const { server } = await createServer({
+      areaOutline: async (code) => (code === 'ZZ-01' ? outline : undefined),
+    });
+    const found = await server.inject({ method: 'GET', url: areaOutlinePath('ZZ-01'), headers });
+    expect(found.json()).toEqual(outline);
+    const missing = await server.inject({ method: 'GET', url: areaOutlinePath('ZZ'), headers });
+    expect(missing.statusCode).toBe(404);
+    await server.close();
+  });
+
+  it('answers 503 for outlines when it has none', async () => {
+    const { server } = await createServer();
+    const none = await server.inject({ method: 'GET', url: areaOutlinePath('ZZ'), headers });
+    expect(none.statusCode).toBe(503);
     await server.close();
   });
 

@@ -84,10 +84,13 @@ export function drawnGrandTour(view: GrandTourView, part?: number): DrawnRoute {
           },
         ];
   });
+  const { countries, regions } = view.grandTour.request;
   return {
     airports,
     legs: [],
     targets: part === undefined ? view.targets : [],
+    // The regions when the grand tour keeps to some, else its countries.
+    areas: regions.length > 0 ? regions : countries,
   };
 }
 

@@ -6,6 +6,7 @@
 //   dist/locales/        built-in translations
 //   dist/tray/           the tray helper, when it has been built (Windows)
 //   dist/ourairports/    the OurAirports snapshot (data/ourairports)
+//   dist/areas/          country and region outlines (data/areas)
 //   dist/plugin/         the X-Plane plugin, when it has been built (npm run plugin:build)
 //
 // CommonJS because Node's single-executable feature runs a CommonJS main script.
@@ -43,6 +44,11 @@ if (!existsSync(webDist)) throw new Error('Build the UI first: npm run build -w 
 await cp(webDist, path.join(dist, 'web'), { recursive: true });
 await cp(path.join(root, 'locales'), path.join(dist, 'locales'), { recursive: true });
 await cp(path.join(root, 'data', 'ourairports'), path.join(dist, 'ourairports'), {
+  recursive: true,
+  filter: (source) => !source.endsWith('.md'),
+});
+
+await cp(path.join(root, 'data', 'areas'), path.join(dist, 'areas'), {
   recursive: true,
   filter: (source) => !source.endsWith('.md'),
 });
