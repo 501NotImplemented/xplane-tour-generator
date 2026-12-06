@@ -15,6 +15,7 @@ import {
   type CatalogView,
 } from '@xtour/core';
 import { api } from './api-client';
+import { CatalogPreview } from './CatalogPreview';
 import { titleIn } from './briefing-view';
 import {
   CatalogAction,
@@ -296,6 +297,7 @@ function CatalogTourRow({
   const { t, i18n } = useTranslation();
   const { tour } = listed;
   const action = catalogAction(tour);
+  const [previewing, setPreviewing] = useState(false);
   return (
     <li className="catalog-tour">
       <strong>{titleIn(tour.titles, tour.name, i18n.language)}</strong>{' '}
@@ -322,6 +324,9 @@ function CatalogTourRow({
       </div>
       {tour.description !== '' && <p className="catalog-description">{tour.description}</p>}
       <div className="catalog-actions">
+        <button type="button" aria-expanded={previewing} onClick={() => setPreviewing(!previewing)}>
+          {t(previewing ? CommonKey.catalogPreviewHide : CommonKey.catalogPreview)}
+        </button>{' '}
         {action === CatalogAction.inLibrary ? (
           <>
             <span className="muted small">
@@ -342,6 +347,7 @@ function CatalogTourRow({
           </button>
         )}
       </div>
+      {previewing && <CatalogPreview url={listed.url} id={tour.id} />}
     </li>
   );
 }

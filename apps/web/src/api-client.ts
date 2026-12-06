@@ -423,6 +423,9 @@ export const api = {
   /** Their tours; `refresh` reads every index again. */
   catalog: async (refresh = false): Promise<CatalogView[]> =>
     send('GET', `${ApiPath.catalog}?${new URLSearchParams({ refresh: String(refresh) })}`),
+  /** A catalog tour read from its checked package, not imported. */
+  catalogPreview: async (url: string, id: string): Promise<CatalogPreview> =>
+    send('POST', ApiPath.catalogPreview, { url, id }),
   /** Downloads a tour (or its newer version) into the library. */
   installFromCatalog: async (url: string, id: string): Promise<{ id: string; version: string }> =>
     send('POST', ApiPath.catalogInstall, { url, id }),
@@ -598,6 +601,13 @@ export const api = {
 
   events: (): EventSource => new EventSource(ApiPath.events),
 };
+
+/** A catalog tour as its package has it (CatalogService.preview). */
+export interface CatalogPreview {
+  readonly tour: Tour;
+  /** The author's cover image as a `data:` address, with its credit. */
+  readonly cover: { readonly url: string; readonly credit: string } | null;
+}
 
 /** The address of a tour's cover image; the version makes a new image a new address. */
 export const coverUrl = (id: string, version: string): string =>

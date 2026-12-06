@@ -16,6 +16,10 @@ import { ApiPath, CatalogSettingsLimit, type CatalogSettings } from '@xtour/core
 import type { Logger } from '../logging';
 import { HttpStatus } from '../server.constants';
 
+interface HttpReply {
+  code(status: number): { send(body: unknown): unknown };
+}
+
 type HttpApp = FastifyInstance<
   RawServerDefault,
   IncomingMessage,
@@ -38,7 +42,7 @@ const UrlsBody = z.object({
   urls: z.array(CatalogUrl).max(CatalogSettingsLimit.maxCatalogs),
 });
 const BrowseQuery = z.object({ refresh: z.enum(['true', 'false']).optional() });
-const InstallBody = z.object({ url: CatalogUrl, id: z.uuid() });
+const TourBody = z.object({ url: CatalogUrl, id: z.uuid() });
 
 const CatalogErrorStatus: Readonly<Record<CatalogErrorCode, number>> = {
   [CatalogErrorCode.notFollowed]: HttpStatus.badRequest,
@@ -63,27 +67,40 @@ export function registerCatalogRoutes(app: HttpApp, catalog: CatalogRoutesServic
     return catalog.service.browse(query.success && query.data.refresh === 'true');
   });
 
-  app.post(ApiPath.catalogInstall, async (request, reply) => {
-    const body = InstallBody.safeParse(request.body);
-    if (!body.success)
-      return reply
-        .code(HttpStatus.badRequest)
-        .send({ error: 'catalog address and tour id needed' });
-    try {
-      return await catalog.service.install(body.data.url, body.data.id);
-    } catch (error) {
-      if (error instanceof CatalogError)
+  /** Downloads a tour of a catalog and does something with it; errors as answers. */
+  const withTour =
+    <T>(work: (url: string, id: string) => Promise<T>) =>
+    async (request: { body: unknown; log: Logger }, reply: HttpReply): Promise<unknown> => {
+      const body = TourBody.safeParse(request.body);
+      if (!body.success)
         return reply
-          .code(CatalogErrorStatus[error.code])
-          .send({ error: error.message, code: error.code });
-      if (error instanceof PackageError)
+          .code(HttpStatus.badRequest)
+          .send({ error: 'catalog address and tour id needed' });
+      try {
+        return await work(body.data.url, body.data.id);
+      } catch (error) {
+        if (error instanceof CatalogError)
+          return reply
+            .code(CatalogErrorStatus[error.code])
+            .send({ error: error.message, code: error.code });
+        if (error instanceof PackageError)
+          return reply
+            .code(HttpStatus.unprocessable)
+            .send({ error: error.message, code: error.code });
+        request.log.warn({ err: error, url: body.data.url }, 'catalog download failed');
         return reply
-          .code(HttpStatus.unprocessable)
-          .send({ error: error.message, code: error.code });
-      request.log.warn({ err: error, url: body.data.url }, 'catalog download failed');
-      return reply
-        .code(HttpStatus.badGateway)
-        .send({ error: error instanceof Error ? error.message : 'download failed' });
-    }
-  });
+          .code(HttpStatus.badGateway)
+          .send({ error: error instanceof Error ? error.message : 'download failed' });
+      }
+    };
+
+  app.post(
+    ApiPath.catalogInstall,
+    withTour((url, id) => catalog.service.install(url, id)),
+  );
+  // A look at a tour before downloading it: nothing is stored.
+  app.post(
+    ApiPath.catalogPreview,
+    withTour((url, id) => catalog.service.preview(url, id)),
+  );
 }
