@@ -212,7 +212,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Update tour',
       description:
         'Changes name, description, tags, favorite or the planned departure (times are ' +
-        'worked out again). The version replaced is kept in the history.',
+        'worked out again), the rules, briefings and the scenery the tour recommends or ' +
+        'requires. The version replaced is kept in the history.',
       inputSchema: UpdateTourInput,
       annotations: writing,
     },

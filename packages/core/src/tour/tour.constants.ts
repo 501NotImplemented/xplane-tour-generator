@@ -108,6 +108,8 @@ export const TourLimit = {
   maxBookletLength: 20_000,
   /** Briefing languages of a tour or a leg. */
   maxBriefingLanguages: 20,
+  /** Scenery a tour recommends or requires. */
+  maxScenery: 20,
 } as const;
 
 /** The author's cover image of a tour: stored beside the library, packed in `.xtour`. */

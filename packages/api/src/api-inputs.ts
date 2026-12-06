@@ -24,6 +24,7 @@ import {
 import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
 import { ApiLimit } from './api.constants';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
+import { SceneryListSchema } from './scenery-schema';
 import { LegRulesSchema, TourRulesSchema, WaypointSchema } from './rule-schema';
 
 /** ISO 3166-1 alpha-2. */
@@ -402,6 +403,10 @@ export const UpdateTourInput = z.object({
     .describe('Rules, waypoints and briefing of single legs; what is left out stays'),
   briefings: BriefingsSchema.optional().describe(
     'The tour briefing by language code, whole: a title and Markdown text each',
+  ),
+  scenery: SceneryListSchema.optional().describe(
+    'Scenery the tour recommends or requires, whole: a name, an http(s) link, the airport ' +
+      'it is for (or null), payware or not, required or only recommended',
   ),
 });
 export type UpdateTourInput = z.output<typeof UpdateTourInput>;

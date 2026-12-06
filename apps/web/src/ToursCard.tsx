@@ -48,6 +48,7 @@ import { LegIfrRoute } from './LegIfrRoute';
 import { LittleNavmapImport } from './LittleNavmapImport';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
+import { SceneryEditor, SceneryList } from './TourScenery';
 import { PublishPanel, TestFlightResults, TourCheck } from './TourCheck';
 import { Markdown } from './MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from './briefing-view';
@@ -997,6 +998,7 @@ function TourEditor({
         </button>
       </form>
 
+      <SceneryList scenery={tour.scenery} />
       <RuleList
         lines={tourRuleLines(tour.rules, i18n.language)}
         heading={<h4>{t(CommonKey.rulesTitle)}</h4>}
@@ -1176,6 +1178,17 @@ function TourEditor({
           run(async () => {
             onChanged(await api.updateTour(tour.id, { briefings }));
             onMessage({ text: t(CommonKey.briefingSaved) });
+          })
+        }
+      />
+      <SceneryEditor
+        key={`scenery-${tour.id}`}
+        scenery={tour.scenery}
+        busy={busy}
+        onSave={(scenery) =>
+          run(async () => {
+            onChanged(await api.updateTour(tour.id, { scenery }));
+            onMessage({ text: t(CommonKey.scenerySaved) });
           })
         }
       />
