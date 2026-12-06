@@ -7,13 +7,22 @@
  */
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import type { CatalogTour, CatalogView } from '@xtour/core';
+import type { CatalogTour, CatalogView, Tour } from '@xtour/core';
 import { CatalogIndex, packageUrl, sha256Hex } from './catalog';
 import { CatalogLimit } from './catalog.constants';
 
 export { CatalogLimit };
 import { compareVersions } from './tour-api';
 import { PackageLimit } from './tour-package.constants';
+import { coverPackageName, readPackage } from './tour-package';
+import { coverMediaType } from './tour-cover';
+
+/** A catalog tour as its package has it, not imported. */
+export interface CatalogPreview {
+  readonly tour: Tour;
+  /** The author's cover image as a `data:` address, with its credit. */
+  readonly cover: { readonly url: string; readonly credit: string } | null;
+}
 
 /** Hosts a catalog may be read from over plain HTTP: the user's own machine, for testing. */
 const LocalHosts = new Set(['localhost', '127.0.0.1', '[::1]']);
@@ -125,6 +134,40 @@ export class CatalogService {
    * library; a newer version replaces the one there.
    */
   async install(url: string, id: string): Promise<{ id: string; version: string }> {
+    const { entry } = await this.entry(url, id);
+    const installed = await this.options.installedVersion(id);
+    if (installed !== undefined && compareVersions(entry.version, installed) <= 0) {
+      throw new CatalogError(CatalogErrorCode.installed, 'This version is already in the library.');
+    }
+    await this.options.importPackage(await this.download(url, entry));
+    return { id, version: entry.version };
+  }
+
+  /**
+   * A tour of a catalog as its package has it, checked the same way as for
+   * a download but kept out of the library: the briefing, the rules, the
+   * route and the cover image (as a data address, its type told from its
+   * bytes).
+   */
+  async preview(url: string, id: string): Promise<CatalogPreview> {
+    const { entry } = await this.entry(url, id);
+    const read = readPackage(await this.download(url, entry));
+    const tour = read.tour;
+    const coverBytes = tour.cover ? read.media[coverPackageName(tour.cover.mediaType)] : undefined;
+    const coverType = coverBytes === undefined ? undefined : coverMediaType(coverBytes);
+    return {
+      tour,
+      cover:
+        coverBytes !== undefined && coverType !== undefined && coverType === tour.cover?.mediaType
+          ? {
+              url: `data:${coverType};base64,${Buffer.from(coverBytes).toString('base64')}`,
+              credit: tour.cover.credit,
+            }
+          : null,
+    };
+  }
+
+  private async entry(url: string, id: string): Promise<{ entry: CatalogIndex['tours'][number] }> {
     if (!this.options.urls().includes(url)) {
       throw new CatalogError(CatalogErrorCode.notFollowed, 'This catalog is not in the settings.');
     }
@@ -133,10 +176,10 @@ export class CatalogService {
     if (entry === undefined) {
       throw new CatalogError(CatalogErrorCode.noSuchTour, `No tour ${id} in the catalog.`);
     }
-    const installed = await this.options.installedVersion(id);
-    if (installed !== undefined && compareVersions(entry.version, installed) <= 0) {
-      throw new CatalogError(CatalogErrorCode.installed, 'This version is already in the library.');
-    }
+    return { entry };
+  }
+
+  private async download(url: string, entry: CatalogIndex['tours'][number]): Promise<Uint8Array> {
     const bytes = await this.options.fetchBytes(
       packageUrl(url, entry),
       PackageLimit.maxPackageBytes,
@@ -147,8 +190,7 @@ export class CatalogService {
         'The downloaded package does not match the catalog index.',
       );
     }
-    await this.options.importPackage(bytes);
-    return { id, version: entry.version };
+    return bytes;
   }
 
   private async view(url: string, refresh: boolean): Promise<CatalogView> {

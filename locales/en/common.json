@@ -747,7 +747,12 @@
     "downloaded": "“{{name}}” is in the library.",
     "updated": "“{{name}}” is updated to {{version}}; progress on unchanged legs is kept.",
     "installedError": "This version is already in the library.",
-    "notFollowedError": "This catalog is not in the list."
+    "notFollowedError": "This catalog is not in the list.",
+    "preview": "Look inside",
+    "previewHide": "Hide",
+    "previewLoading": "Fetching the tour…",
+    "previewLegs": "Legs",
+    "previewLeg": "{{distance}} NM"
   },
   "publish": {
     "title": "Submit to a catalog",

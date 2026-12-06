@@ -773,7 +773,12 @@
     "downloaded": "Тур «{{name}}» у бібліотеці.",
     "updated": "Тур «{{name}}» оновлено до {{version}}; прогрес незмінених етапів збережено.",
     "installedError": "Ця версія вже є в бібліотеці.",
-    "notFollowedError": "Цього каталогу немає в списку."
+    "notFollowedError": "Цього каталогу немає в списку.",
+    "preview": "Переглянути",
+    "previewHide": "Сховати",
+    "previewLoading": "Завантажую тур…",
+    "previewLegs": "Етапи",
+    "previewLeg": "{{distance}} NM"
   },
   "publish": {
     "title": "Подати до каталогу",

@@ -19,6 +19,8 @@ section becomes the notes of the GitHub release.
   ("Import flight plans…"); the ends of a GPX track are taken as the
   nearest airports.
 - The community tour catalog, and tours flown in reverse.
+- "Look inside" a catalog tour before downloading it: its cover image,
+  briefing, legs and rules, read from the checked package.
 - Airspaces on the way, sights and VFR reporting points for each leg.
 - Map editing of an open tour: the popup of an airport adds it where it
   lengthens the route least, or removes it when it is a stop; the map keeps

@@ -21,6 +21,7 @@ export const ApiPath = {
   settingsCatalogs: '/api/settings/catalogs',
   catalog: '/api/catalog',
   catalogInstall: '/api/catalog/install',
+  catalogPreview: '/api/catalog/preview',
   settingsOpenAipKey: '/api/settings/sources/openaip-key',
   i18nLocales: '/api/i18n/locales',
   i18nResources: '/api/i18n/resources/:locale/:namespace',
