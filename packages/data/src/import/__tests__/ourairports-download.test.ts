@@ -39,25 +39,34 @@ function fakeFetch(airports: string, countries: string): FetchText {
   return async (url) => (url.endsWith(OurAirportsDownload.airports) ? airports : countries);
 }
 
-describe('downloadOurAirports', () => {
-  it('stores a snapshot dated today that the importer reads', async () => {
-    const target = path.join(temporary(), 'ourairports');
-    const snapshot = await downloadOurAirports(target, {
-      fetch: fakeFetch(
-        airportsCsv(OurAirportsDownload.minimumAirports),
-        countriesCsv(OurAirportsDownload.minimumCountries),
-      ),
-      today: new Date('2027-01-10T12:00:00Z'),
-    });
-    expect(snapshot.date).toBe('2027-01-10');
+// The importer reads a snapshot of the smallest size a download accepts:
+// tens of thousands of rows into SQLite, which takes longer than vitest's
+// 5 s on a busy machine.
+const ImportTimeoutMs = 30_000;
 
-    database = AirportDatabase.open(path.join(directory ?? '', 'airports.sqlite'));
-    expect(await importOurAirports(database, target)).toMatchObject({
-      kind: 'imported',
-      snapshot: '2027-01-10',
-      airports: OurAirportsDownload.minimumAirports,
-    });
-  });
+describe('downloadOurAirports', () => {
+  it(
+    'stores a snapshot dated today that the importer reads',
+    { timeout: ImportTimeoutMs },
+    async () => {
+      const target = path.join(temporary(), 'ourairports');
+      const snapshot = await downloadOurAirports(target, {
+        fetch: fakeFetch(
+          airportsCsv(OurAirportsDownload.minimumAirports),
+          countriesCsv(OurAirportsDownload.minimumCountries),
+        ),
+        today: new Date('2027-01-10T12:00:00Z'),
+      });
+      expect(snapshot.date).toBe('2027-01-10');
+
+      database = AirportDatabase.open(path.join(directory ?? '', 'airports.sqlite'));
+      expect(await importOurAirports(database, target)).toMatchObject({
+        kind: 'imported',
+        snapshot: '2027-01-10',
+        airports: OurAirportsDownload.minimumAirports,
+      });
+    },
+  );
 
   it('keeps the previous snapshot when a download looks broken', async () => {
     const target = temporary();
