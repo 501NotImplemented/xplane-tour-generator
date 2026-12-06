@@ -581,6 +581,47 @@ describe('tour API', () => {
     ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
   });
 
+  it('makes a tour from X-Plane FMS and GPX files, finding GPX ends by position', async () => {
+    const { api } = await withLibrary();
+    const fms = [
+      'I',
+      '1100 Version',
+      'CYCLE 2612',
+      'ADEP G55',
+      'ADES G56',
+      'NUMENR 3',
+      '1 G55 ADEP 300.000000 49.500000 30.000000',
+      '28 BRIDGE DRCT 0.000000 49.600000 30.200000',
+      '1 G56 ADES 300.000000 49.500000 30.600000',
+    ].join('\n');
+    // A track: its ends lie within a mile of G56 and G66, with no names.
+    const gpx =
+      '<?xml version="1.0"?><gpx version="1.1" creator="test"><trk><trkseg>' +
+      '<trkpt lat="49.505" lon="30.6"/><trkpt lat="49.8" lon="30.6"/>' +
+      '<trkpt lat="50.005" lon="30.6"/></trkseg></trk></gpx>';
+    const { tour, warnings } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [
+        { name: 'first.fms', text: fms },
+        { name: 'second.gpx', text: gpx },
+      ],
+    });
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(['G55', 'G56', 'G66']);
+    expect(warnings).toEqual([]);
+    expect(tour.legs[0]?.waypoints).toEqual([
+      { ident: 'BRIDGE', name: null, latitude: 49.6, longitude: 30.2, radiusNm: null },
+    ]);
+    expect(tour.legs[1]?.waypoints).toEqual([]);
+
+    const nowhere = '<gpx><rte><rtept lat="10" lon="10"/><rtept lat="10.1" lon="10"/></rte></gpx>';
+    await expect(
+      api.importLnmpln({
+        aircraftClass: AircraftClassId.lightPiston,
+        plans: [{ name: 'far.gpx', text: nowhere }],
+      }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badPlan, message: /^far\.gpx: no airport/ });
+  });
+
   it('looks for a tour picture once, keeps it, and finds another on request', async () => {
     const { library } = await withLibrary();
     const asked: (readonly string[])[] = [];

@@ -15,6 +15,9 @@ section becomes the notes of the GitHub release.
 - Touch-and-go and low pass points on legs, checked by the recorder.
 - Surprise Me and Hub and Spoke tours.
 - Little Navmap plans: export a tour, open a leg, import a plan.
+- A tour from X-Plane `.fms` and GPX files as well as Little Navmap plans
+  ("Import flight plans…"); the ends of a GPX track are taken as the
+  nearest airports.
 - The community tour catalog, and tours flown in reverse.
 - Airspaces on the way, sights and VFR reporting points for each leg.
 - Extended tour and leg rules: altitude band, touchdown rate, speed limit

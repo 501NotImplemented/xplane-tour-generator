@@ -45,7 +45,7 @@ import {
 } from '@xtour/api';
 import {
   Application,
-  LnmplnFormat,
+  PlanFileMaxBytes,
   TourLimit,
   type GeneratorAirport,
   type GrandTourView,
@@ -72,7 +72,7 @@ const ImportLnmplnFilesInput = ImportLnmplnInput.omit({ plans: true }).extend({
     .array(z.string().min(1).max(ApiLimit.maxFileNameLength))
     .min(1)
     .max(TourLimit.maxStops)
-    .describe('Paths of .lnmpln files, one leg each, in the order they are flown'),
+    .describe('Paths of .lnmpln, .fms or .gpx files, one leg each, in the order they are flown'),
 });
 
 export interface McpServerOptions {
@@ -246,10 +246,12 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   server.registerTool(
     ToolName.importLnmpln,
     {
-      title: 'Import Little Navmap plans',
+      title: 'Import flight plans',
       description:
-        'A new tour from Little Navmap .lnmpln files, one leg each, flown in the order given. ' +
-        'Every airport must be in the database; the route is worked out again and the points ' +
+        'A new tour from flight plan files, one leg each, flown in the order given: Little ' +
+        'Navmap .lnmpln, X-Plane .fms or GPX (a route, waypoints or a track, whose ends are ' +
+        'taken as the nearest airports). Every airport must be in the database; the route ' +
+        'is worked out again and the points ' +
         "between the airports become the legs' waypoints. Plans that do not join up get a leg " +
         'between them, listed as a warning.',
       inputSchema: ImportLnmplnFilesInput,
@@ -259,7 +261,7 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       answerLater(async () => {
         const plans = await Promise.all(
           input.files.map(async (file) => {
-            if ((await stat(file)).size > LnmplnFormat.maxBytes)
+            if ((await stat(file)).size > PlanFileMaxBytes)
               throw new Error(`${file} is larger than a flight plan.`);
             return { name: path.basename(file), text: await readFile(file, 'utf8') };
           }),

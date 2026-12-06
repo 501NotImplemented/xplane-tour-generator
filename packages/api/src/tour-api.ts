@@ -43,7 +43,9 @@ import {
   tourFms,
   tourFromCandidate,
   tourLnmpln,
-  parseLnmpln,
+  parsePlanFile,
+  AirportMatchRadiusNm,
+  greatCircleDistanceNm,
   seedFromText,
   surpriseRoutes,
   type SurpriseRequest,
@@ -54,7 +56,6 @@ import {
   TourSource,
   TourStatus,
   TourType,
-  type LnmplnPlan,
   userChosen,
   type Alternate,
   type AirportDetail,
@@ -140,6 +141,9 @@ import {
 import { coverPackageName, readPackage, writePackage } from './tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
+
+/** Decimals of a position in messages: about 10 m. */
+const PositionDecimals = 4;
 
 export const ApiErrorCode = {
   notFound: 'not-found',
@@ -704,26 +708,52 @@ export class TourApi {
   }
 
   /**
-   * A tour from Little Navmap plans, one leg each, flown in the order given.
-   * The airports must be in the database; the route is worked out again,
-   * with the plans' points between the airports as the legs' waypoints.
+   * A tour from flight plan files (Little Navmap, X-Plane FMS, GPX), one leg
+   * each, flown in the order given. The ends must be airports of the
+   * database, by ident or, failing that, the nearest within the match
+   * radius; the route is worked out again, with the points between the
+   * airports as the legs' waypoints.
    */
   async importLnmpln(input: ImportLnmplnInput): Promise<ImportPlansResult> {
-    const plans = input.plans.map((file): LnmplnPlan => {
+    const plans = input.plans.map((file) => {
       try {
-        return parseLnmpln(file.text);
+        return { file, plan: parsePlanFile(file.name, file.text) };
       } catch (error) {
         if (error instanceof LnmplnError)
           throw new ApiError(ApiErrorCode.badPlan, `${file.name}: ${error.message}`);
         throw error;
       }
     });
-    const ident = (point: { readonly ident: string }) => point.ident.trim().toUpperCase();
+    const pool = this.options.airports.generatorPool();
+    const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
+    const ident = (
+      point: { readonly ident: string; readonly latitude: number; readonly longitude: number },
+      fileName: string,
+    ): string => {
+      const typed = point.ident.trim();
+      for (const candidate of [typed, typed.toUpperCase()]) {
+        if (byIdent.has(candidate)) return candidate;
+      }
+      let nearest: { ident: string; distance: number } | undefined;
+      for (const airport of pool) {
+        const distance = greatCircleDistanceNm(point, airport);
+        if (distance <= AirportMatchRadiusNm && distance < (nearest?.distance ?? Infinity))
+          nearest = { ident: airport.ident, distance };
+      }
+      if (nearest !== undefined) return nearest.ident;
+      // An ident the database does not know: the route check names it.
+      if (typed !== '') return typed.toUpperCase();
+      throw new ApiError(
+        ApiErrorCode.badPlan,
+        `${fileName}: no airport within ${AirportMatchRadiusNm} NM of ` +
+          `${point.latitude.toFixed(PositionDecimals)}, ${point.longitude.toFixed(PositionDecimals)}.`,
+      );
+    };
     const route: string[] = [];
     const waypoints = new Map<number, ReturnType<typeof planWaypoints>>();
     const warnings: ImportWarning[] = [];
-    for (const plan of plans) {
-      const departure = ident(plan.departure);
+    for (const { file, plan } of plans) {
+      const departure = ident(plan.departure, file.name);
       const last = route.at(-1);
       if (last === undefined) route.push(departure);
       else if (last !== departure) {
@@ -731,16 +761,16 @@ export class TourApi {
         warnings.push({ code: ImportWarningCode.addedLeg, ident: departure });
       }
       waypoints.set(route.length - 1, planWaypoints(plan));
-      route.push(ident(plan.destination));
+      route.push(ident(plan.destination, file.name));
     }
     const aircraft = AircraftClasses[input.aircraftClass];
-    const rules = plans.every((plan) => plan.flightRules === FlightRules.ifr)
+    const rules = plans.every(({ plan }) => plan.flightRules === FlightRules.ifr)
       ? { ...defaultRules(false), flightRules: FlightRules.ifr }
-      : plans.every((plan) => plan.flightRules === FlightRules.vfr)
+      : plans.every(({ plan }) => plan.flightRules === FlightRules.vfr)
         ? { ...defaultRules(true), flightRules: FlightRules.vfr }
         : defaultRules(aircraft.visualRules);
     const at = this.now().toISOString();
-    const first = input.plans[0]?.name.replace(/\.lnmpln$/i, '').trim();
+    const first = input.plans[0]?.name.replace(/\.(lnmpln|fms|gpx)$/i, '').trim();
     const name =
       input.name ??
       (input.plans.length === 1 && first !== undefined && first !== ''

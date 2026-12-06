@@ -11,7 +11,7 @@ import {
   CoverFormat,
   GeneratorLimit,
   GrandTourLimit,
-  LnmplnFormat,
+  PlanFileMaxBytes,
   RouteTopology,
   seedFromText,
   SeriesLimit,
@@ -328,12 +328,15 @@ export const ImportLnmplnInput = z.object({
     .array(
       z.object({
         name: z.string().max(ApiLimit.maxFileNameLength).describe('File name, for messages'),
-        text: z.string().max(LnmplnFormat.maxBytes).describe('The .lnmpln file (XML)'),
+        text: z
+          .string()
+          .max(PlanFileMaxBytes)
+          .describe('The plan file: Little Navmap .lnmpln, X-Plane .fms or GPX'),
       }),
     )
     .min(1)
     .max(TourLimit.maxStops)
-    .describe('Little Navmap plans, one leg each, in the order they are flown'),
+    .describe('Flight plan files, one leg each, in the order they are flown'),
   aircraftClass: AircraftClass,
   name: TourName.optional().describe('Name of the tour; default: from the plans'),
   plannedAt: z.iso

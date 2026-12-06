@@ -760,8 +760,8 @@
     "exported_other": "{{count}} Little Navmap plans written to {{folder}}",
     "openLeg": "Open in Little Navmap",
     "opened": "The leg's plan is open in Little Navmap: {{file}}",
-    "import": "Import from Little Navmap…",
-    "importHint": "Plans in .lnmpln, one per leg; their airports must be in the database",
+    "import": "Import flight plans…",
+    "importHint": "Little Navmap .lnmpln, X-Plane .fms or .gpx, one per leg; their airports must be in the database. A GPX track gives only its two ends.",
     "importOrder": "Put the plans in the order they are flown. Where a plan does not start where the previous one ended, a leg is added between them.",
     "importUp": "Up: {{file}}",
     "importDown": "Down: {{file}}",
@@ -770,7 +770,7 @@
     "importSubmit_one": "Make a tour of {{count}} plan",
     "importSubmit_other": "Make a tour of {{count}} plans",
     "importTooLarge": "{{file}} is too large for a flight plan.",
-    "imported": "Made the tour “{{name}}” from Little Navmap plans.",
+    "imported": "Made the tour “{{name}}” from flight plans.",
     "warnAddedLeg": "The plans did not join up: a leg to {{ident}} was added."
   },
   "grand": {
