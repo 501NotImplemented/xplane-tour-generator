@@ -55,12 +55,14 @@ import { LegRulesEditor, TourRulesEditor } from './RulesEditor';
 import { legRuleLines, tourRuleLines } from './rule-text';
 import { tourDescription } from './route-description';
 import {
+  addOnMapEdit,
   describedTour,
   drawnTour,
   fromDateTimeLocal,
   importText,
   importWarningText,
   parseTags,
+  removeOnMapEdit,
   statusText,
   toDateTimeLocal,
   topologyOf,
@@ -144,6 +146,24 @@ export function ToursCard({
     return () => clearTimeout(timer);
   }, [query, favoritesOnly, revision, changes]);
 
+  // The open tour on the map, with its route editable from the airport popup.
+  const editOnMapRef = useRef<(tour: Tour, edit: TourEdit) => void>(undefined);
+  const onMap = useCallback(
+    (next: Tour): DrawnRoute => ({
+      ...drawnTour(next),
+      key: next.id,
+      edit: {
+        canRemove: (ident) => removeOnMapEdit(next, ident) !== undefined,
+        add: (airport) => editOnMapRef.current?.(next, addOnMapEdit(next, airport)),
+        remove: (ident) => {
+          const edit = removeOnMapEdit(next, ident);
+          if (edit !== undefined) editOnMapRef.current?.(next, edit);
+        },
+      },
+    }),
+    [],
+  );
+
   useEffect(() => {
     if (openId === undefined) {
       setTour(undefined);
@@ -152,21 +172,28 @@ export function ToursCard({
     api.tour(openId).then(
       (opened) => {
         setTour(opened);
-        onShow(drawnTour(opened));
+        onShow(onMap(opened));
       },
       (failure: unknown) => setMessage({ text: errorText(failure, t), error: true }),
     );
     // `revision` also changes when a flight updated a tour's progress.
-  }, [openId, onShow, revision]);
+  }, [openId, onShow, onMap, revision]);
 
   const changed = useCallback(
     (next: Tour) => {
       setTour(next);
-      onShow(drawnTour(next));
+      onShow(onMap(next));
       setChanges((count) => count + 1);
     },
-    [onShow],
+    [onShow, onMap],
   );
+  editOnMapRef.current = (target, edit) => {
+    api
+      .editTour(target.id, [edit])
+      .then(changed, (failure: unknown) =>
+        setMessage({ text: errorText(failure, t), error: true }),
+      );
+  };
 
   const close = (): void => {
     onOpen(undefined);

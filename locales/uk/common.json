@@ -60,7 +60,9 @@
     "legendReportingPoint": "Контрольний пункт VFR (VRP)",
     "legendControlled": "CTR, TMA, ATZ",
     "legendRestricted": "Зона R, D, P",
-    "legendOtherAirspace": "Інший повітряний простір"
+    "legendOtherAirspace": "Інший повітряний простір",
+    "addToTour": "Додати у відкритий тур",
+    "removeFromTour": "Прибрати з відкритого туру"
   },
   "airports": {
     "title": "Аеродроми",

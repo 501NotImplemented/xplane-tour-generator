@@ -4,6 +4,8 @@ import path from 'node:path';
 import i18next from 'i18next';
 import type { Tour } from '@xtour/core';
 import {
+  addOnMapEdit,
+  removeOnMapEdit,
   bookletFileName,
   fromDateTimeLocal,
   importText,
@@ -89,5 +91,30 @@ describe('tour view', () => {
     expect(bookletFileName('A/B: "test"?')).toBe('A B test.pdf');
     expect(bookletFileName('Loop.  ')).toBe('Loop.pdf');
     expect(bookletFileName('???')).toBe('booklet.pdf');
+  });
+});
+
+describe('map editing', () => {
+  // Made-up airfields on a line of latitude.
+  const stop = (ident: string, longitude: number) => ({ ident, latitude: 50, longitude });
+  const loop = {
+    type: 'radial-loop',
+    stops: [stop('BASE', 0), stop('ZZAA', 2), stop('ZZBB', 4), stop('BASE', 0)],
+  } as unknown as Tour;
+  const line = {
+    type: 'point-to-point',
+    stops: [stop('ZZAA', 0), stop('ZZBB', 2), stop('ZZAA', 4)],
+  } as unknown as Tour;
+
+  it('adds an airport where it lengthens the route least', () => {
+    expect(addOnMapEdit(loop, stop('NEW', 3))).toEqual({ kind: 'add', index: 2, ident: 'NEW' });
+    expect(addOnMapEdit(line, stop('NEW', 5))).toEqual({ kind: 'add', index: 3, ident: 'NEW' });
+  });
+
+  it("removes a stop's last visit, never a loop's base or an airport off the route", () => {
+    expect(removeOnMapEdit(loop, 'ZZBB')).toEqual({ kind: 'remove', index: 2 });
+    expect(removeOnMapEdit(loop, 'BASE')).toBeUndefined();
+    expect(removeOnMapEdit(loop, 'NONE')).toBeUndefined();
+    expect(removeOnMapEdit(line, 'ZZAA')).toEqual({ kind: 'remove', index: 2 });
   });
 });

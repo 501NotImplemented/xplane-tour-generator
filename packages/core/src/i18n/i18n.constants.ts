@@ -151,6 +151,8 @@ export const CommonKey = {
   airportsOurAirports: 'airports.ourAirports',
   mapTitle: 'map.title',
   mapLongestRunway: 'map.longestRunway',
+  mapAddToTour: 'map.addToTour',
+  mapRemoveFromTour: 'map.removeFromTour',
   mapBaseMap: 'map.baseMap',
   mapBaseTopographic: 'map.baseTopographic',
   mapBaseSimple: 'map.baseSimple',

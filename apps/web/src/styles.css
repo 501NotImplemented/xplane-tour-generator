@@ -1317,6 +1317,12 @@ dialog.fly-leg label:not(.choice) {
   line-height: 1.4;
 }
 
+/* Map editing of the open tour, under the airport's details. */
+.airport-popup .popup-action {
+  margin-top: 6px;
+  width: 100%;
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     scroll-behavior: auto !important;

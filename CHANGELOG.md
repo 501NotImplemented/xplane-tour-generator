@@ -20,6 +20,9 @@ section becomes the notes of the GitHub release.
   nearest airports.
 - The community tour catalog, and tours flown in reverse.
 - Airspaces on the way, sights and VFR reporting points for each leg.
+- Map editing of an open tour: the popup of an airport adds it where it
+  lengthens the route least, or removes it when it is a stop; the map keeps
+  its view while the tour changes.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport
