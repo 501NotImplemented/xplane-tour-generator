@@ -1,11 +1,14 @@
-# Core checks on Windows and Linux from the start (plan, section 2), the
-# Windows release zip as a build artifact, and a GitHub release for a v* tag.
+# Core checks on Windows and Linux, the Windows release zip as a build
+# artifact, and a GitHub release when a release branch reaches main.
+#
+# Branches (docs/releasing.md): fixes and features are merged into
+# release/<version>; the release branch is merged into main, and the push to
+# main publishes v<version> with the zip and the CHANGELOG.md section.
 name: CI
 
 on:
   push:
-    branches: [main]
-    tags: ['v*']
+    branches: [main, 'release/**']
   pull_request:
 
 permissions:
@@ -27,6 +30,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      # The release needs notes: CHANGELOG.md must have this version's section.
+      - run: node scripts/release-notes.mjs
 
   package-windows:
     name: Package (Windows .exe)
@@ -50,17 +55,38 @@ jobs:
 
   release:
     name: Release
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [package-windows, plugin]
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v4
+      - name: Version
+        id: version
+        run: |
+          version=$(node -p "require('./package.json').version")
+          echo "tag=v$version" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if gh release view "v$version" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+            echo "v$version is already released; nothing to publish."
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: steps.version.outputs.exists != 'true'
+        run: node scripts/release-notes.mjs notes.md
+      - if: steps.version.outputs.exists != 'true'
+        uses: actions/download-artifact@v4
         with:
           name: XTourGenerator-windows
           path: release
-      - run: gh release create "$GITHUB_REF_NAME" release/*.zip --repo "$GITHUB_REPOSITORY" --draft --title "$GITHUB_REF_NAME" --generate-notes
+      - if: steps.version.outputs.exists != 'true'
+        run: >
+          gh release create "${{ steps.version.outputs.tag }}" release/*.zip
+          --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA"
+          --title "X-Plane Tour Generator ${{ steps.version.outputs.version }}"
+          --notes-file notes.md
         env:
           GH_TOKEN: ${{ github.token }}
 

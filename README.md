@@ -64,4 +64,5 @@ packages/xplane/    X-Plane folder, scenery packs, plugin protocol
 locales/            translations (English is the source, Ukrainian)
 ```
 
-Tests sit next to the code, in `__tests__` folders.
+Tests sit next to the code, in `__tests__` folders. Branches and releases:
+[docs/releasing.md](docs/releasing.md); what changed: [CHANGELOG.md](CHANGELOG.md).

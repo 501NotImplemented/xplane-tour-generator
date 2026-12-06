@@ -1,0 +1,28 @@
+# Changelog
+
+What changed for the user in each release. A fix or feature branch adds
+its lines under the version of the release branch it is merged into; the
+section becomes the notes of the GitHub release.
+
+## 0.2.0
+
+### Added
+
+- IFR routes from X-Plane navdata: departure runway, SID, airways, STAR
+  and approach on each leg, in the FMS plans and in Little Navmap.
+- Tour series, and the country grand tour: every airport of a country,
+  split into tours, with the visited ones marked on the map.
+- Touch-and-go and low pass points on legs, checked by the recorder.
+- Surprise Me and Hub and Spoke tours.
+- Little Navmap plans: export a tour, open a leg, import a plan.
+- The community tour catalog, and tours flown in reverse.
+- Airspaces on the way, sights and VFR reporting points for each leg.
+- Extended tour and leg rules: altitude band, touchdown rate, speed limit
+  below a level; a test flight for the tour's author.
+
+### Changed
+
+- Ukrainian terms follow R. O. Hilchenko's English-Ukrainian dictionary of
+  aviation terms: «аеродром», «льотна книжка», «ЗПС», «крейсерський
+  ешелон» and others.
+- Button labels stay centered when a button is stretched.
