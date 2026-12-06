@@ -35,7 +35,7 @@ import {
   type TourApi,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { ApiPath, CoverFormat, CoverMediaType, LnmplnFormat, TourLimit } from '@xtour/core';
+import { ApiPath, CoverFormat, CoverMediaType, PlanFileMaxBytes, TourLimit } from '@xtour/core';
 import type { Logger } from '../logging';
 import { HttpStatus } from '../server.constants';
 
@@ -65,7 +65,7 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
-const PlansBodyLimit = LnmplnFormat.maxBytes * TourLimit.maxStops;
+const PlansBodyLimit = PlanFileMaxBytes * TourLimit.maxStops;
 
 /** Query strings carry text: "true" and "false" become booleans. */
 const ListQuery = ListToursInput.extend({

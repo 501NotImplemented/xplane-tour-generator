@@ -788,8 +788,8 @@
     "exported_other": "{{count}} плану Little Navmap записано в {{folder}}",
     "openLeg": "Відкрити в Little Navmap",
     "opened": "План етапу відкрито в Little Navmap: {{file}}",
-    "import": "Імпортувати з Little Navmap…",
-    "importHint": "Плани .lnmpln, по одному на етап; аеродроми мають бути в базі",
+    "import": "Імпортувати плани польоту…",
+    "importHint": "Little Navmap .lnmpln, X-Plane .fms або .gpx, по одному на етап; аеродроми мають бути в базі. З треку GPX беруться лише два кінці.",
     "importOrder": "Розставте плани в порядку польоту. Якщо план не починається там, де закінчився попередній, між ними з’явиться етап.",
     "importUp": "Вище: {{file}}",
     "importDown": "Нижче: {{file}}",
@@ -800,7 +800,7 @@
     "importSubmit_many": "Створити тур з {{count}} планів",
     "importSubmit_other": "Створити тур з {{count}} плану",
     "importTooLarge": "{{file}} завеликий для плану польоту.",
-    "imported": "Тур «{{name}}» створено з планів Little Navmap.",
+    "imported": "Тур «{{name}}» створено з планів польоту.",
     "warnAddedLeg": "Плани не стикуються: додано етап до {{ident}}."
   },
   "grand": {
