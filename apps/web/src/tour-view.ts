@@ -8,9 +8,14 @@ import {
   RouteTopology,
   TourLimit,
   TourStatus,
+  TourEditKind,
   TourType,
+  cheapestInsertion,
+  isLoopType,
   type FindAirportsResponse,
+  type GeoPoint,
   type Tour,
+  type TourEdit,
 } from '@xtour/core';
 import type { ImportResult, ImportWarning } from './api-client';
 import type { DrawnRoute } from './map/route-layers';
@@ -44,6 +49,38 @@ export function topologyOf(tour: Pick<Tour, 'type'>): RouteTopology {
 /** The tour as the map draws it. */
 export function drawnTour(tour: Tour): DrawnRoute {
   return { airports: tour.stops, legs: tour.legs };
+}
+
+/** The stops the user can change (editableIdents), with their places. */
+function editableStops(tour: Pick<Tour, 'type' | 'stops'>): Tour['stops'] {
+  return isLoopType(tour.type) ? tour.stops.slice(0, -1) : tour.stops;
+}
+
+/** Map editing: the airport added where it lengthens the route least. */
+export function addOnMapEdit(
+  tour: Pick<Tour, 'type' | 'stops'>,
+  airport: GeoPoint & { readonly ident: string },
+): TourEdit {
+  return {
+    kind: TourEditKind.add,
+    index: cheapestInsertion(editableStops(tour), isLoopType(tour.type), airport),
+    ident: airport.ident,
+  };
+}
+
+/**
+ * Map editing: the airport taken out of the route, or undefined when it is
+ * not a stop the user can remove. A loop keeps its base; an airport flown
+ * to more than once loses its last visit.
+ */
+export function removeOnMapEdit(
+  tour: Pick<Tour, 'type' | 'stops'>,
+  ident: string,
+): TourEdit | undefined {
+  const idents = editableStops(tour).map((stop) => stop.ident);
+  const index = idents.lastIndexOf(ident);
+  if (index === -1 || (isLoopType(tour.type) && index === 0)) return undefined;
+  return { kind: TourEditKind.remove, index };
 }
 
 /** The tour as the route descriptions read it. */

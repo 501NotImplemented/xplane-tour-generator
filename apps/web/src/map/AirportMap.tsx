@@ -57,6 +57,8 @@ export interface AirportMapProps {
   readonly filters: AirportSearchFilters;
   readonly selectedIdent: string | undefined;
   readonly onSelect: (ident: string) => void;
+  /** Clears the selection: after a map edit, so the airport can be picked again. */
+  readonly onDeselect?: () => void;
   /** Reload the airports after each refresh of the database. */
   readonly refreshedAt: string | undefined;
   /** A route candidate to show, from the generator. */
@@ -77,6 +79,7 @@ export default function AirportMap({
   filters,
   selectedIdent,
   onSelect,
+  onDeselect,
   refreshedAt,
   route,
   aircraft,
@@ -88,6 +91,8 @@ export default function AirportMap({
   const popupRef = useRef<maplibregl.Popup | undefined>(undefined);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  const onDeselectRef = useRef(onDeselect);
+  onDeselectRef.current = onDeselect;
   // A route may be chosen before the map has loaded (the Fly section at start).
   const routeRef = useRef(route);
   routeRef.current = route;
@@ -148,8 +153,12 @@ export default function AirportMap({
     saveBaseMap(baseMap);
   }, [baseMap]);
 
+  // A tour edited on the map is redrawn where the user is looking.
+  const routeKeyRef = useRef<string | undefined>(undefined);
   useEffect(() => {
-    whenLoaded(mapRef.current, (map) => setRoute(map, route));
+    const sameRoute = route?.key !== undefined && route.key === routeKeyRef.current;
+    routeKeyRef.current = route?.key;
+    whenLoaded(mapRef.current, (map) => setRoute(map, route, true, !sameRoute));
   }, [route]);
 
   useEffect(() => {
@@ -215,10 +224,24 @@ export default function AirportMap({
       whenLoaded(map, (loaded) => {
         setSelected(loaded, at);
         loaded.flyTo({ center: at, zoom: Math.max(loaded.getZoom(), MapView.flyToZoom) });
-        popupRef.current = new maplibregl.Popup({ offset: MapView.selectedRadius })
+        const content = airportInfoElement(airport, t, AirportInfoDetail.full, unit);
+        const popup = new maplibregl.Popup({ offset: MapView.selectedRadius })
           .setLngLat(at)
-          .setDOMContent(airportInfoElement(airport, t, AirportInfoDetail.full, unit))
-          .addTo(loaded);
+          .setDOMContent(content);
+        // An open tour can be changed from here; the route redraws itself.
+        const edit = routeRef.current?.edit;
+        if (edit !== undefined) {
+          const removable = edit.canRemove(airport.ident);
+          content.append(
+            editButton(t(removable ? CommonKey.mapRemoveFromTour : CommonKey.mapAddToTour), () => {
+              popup.remove();
+              onDeselectRef.current?.();
+              if (removable) edit.remove(airport.ident);
+              else edit.add(airport);
+            }),
+          );
+        }
+        popupRef.current = popup.addTo(loaded);
       });
     });
     return () => {
@@ -241,6 +264,15 @@ export default function AirportMap({
       </select>
     </div>
   );
+}
+
+function editButton(label: string, onClick: () => void): HTMLElement {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'popup-action';
+  button.textContent = label;
+  button.addEventListener('click', onClick);
+  return button;
 }
 
 /** A small aircraft seen from above, nose up; the marker turns it to the heading. */

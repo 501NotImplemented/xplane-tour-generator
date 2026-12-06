@@ -58,7 +58,9 @@
     "legendReportingPoint": "VFR reporting point",
     "legendControlled": "CTR, TMA, ATZ",
     "legendRestricted": "R, D, P area",
-    "legendOtherAirspace": "Other airspace"
+    "legendOtherAirspace": "Other airspace",
+    "addToTour": "Add to the open tour",
+    "removeFromTour": "Remove from the open tour"
   },
   "airports": {
     "title": "Airports",

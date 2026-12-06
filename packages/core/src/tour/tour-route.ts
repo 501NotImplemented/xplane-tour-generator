@@ -9,6 +9,7 @@
  * always follows the departure.
  */
 import { keepProgress } from '../flight/leg-validation';
+import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
 import { AircraftClasses } from '../generator/generator.constants';
 import type {
   GeneratorAirport,
@@ -103,6 +104,38 @@ const TourTypeOfTopology: Readonly<Record<RouteTopology, TourType>> = {
 export function editableIdents(tour: Pick<Tour, 'type' | 'stops'>): string[] {
   const idents = tour.stops.map((stop) => stop.ident);
   return isLoopType(tour.type) ? idents.slice(0, -1) : idents;
+}
+
+/**
+ * Where a new airport costs the fewest extra miles (map editing): the
+ * position in editableIdents to add it before. A loop keeps its base first
+ * and closes back to it, so the airport goes after the base at the
+ * earliest; a point-to-point route may also start or end there.
+ */
+export function cheapestInsertion(
+  editable: readonly GeoPoint[],
+  loop: boolean,
+  point: GeoPoint,
+): number {
+  const distance = greatCircleDistanceNm;
+  const first = editable[0];
+  if (first === undefined) return 0;
+  let best = { index: editable.length, cost: Infinity };
+  const consider = (index: number, cost: number): void => {
+    if (cost < best.cost) best = { index, cost };
+  };
+  if (!loop) consider(0, distance(point, first));
+  for (let index = 1; index <= editable.length; index += 1) {
+    const before = editable[index - 1] ?? first;
+    const after = editable[index] ?? (loop ? first : undefined);
+    consider(
+      index,
+      after === undefined
+        ? distance(before, point)
+        : distance(before, point) + distance(point, after) - distance(before, after),
+    );
+  }
+  return best.index;
 }
 
 /** The whole route after the edits, a loop's return included. */

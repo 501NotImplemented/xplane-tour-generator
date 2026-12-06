@@ -272,6 +272,7 @@ export function App() {
               onSelect={(ident) => {
                 setSelectedIdent(ident);
               }}
+              onDeselect={() => setSelectedIdent(undefined)}
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
               route={route}
               aircraft={aircraft}
