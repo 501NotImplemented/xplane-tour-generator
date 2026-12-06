@@ -48,6 +48,7 @@ import { addFlightTrackLayers, setFlightTrack } from './flight-track-layers';
 import { addLegMarkLayers, setLegMarks } from './leg-mark-layers';
 import { useLegMarks } from './leg-marks';
 import type { DrawnRoute } from './route-layers';
+import { measureFrameRate } from './frame-rate';
 
 maplibregl.setWorkerUrl(mapWorkerUrl);
 
@@ -102,6 +103,8 @@ export default function AirportMap({
   const unitRef = useRef(unit);
   unitRef.current = unit;
   const [baseMap, setBaseMapChoice] = useState<BaseMap>(() => loadBaseMap());
+  // How many airports the map holds: the frame-rate check reports it.
+  const airportCountRef = useRef(0);
   const initialBaseMap = useRef(baseMap);
 
   // Create the map once.
@@ -204,7 +207,12 @@ export default function AirportMap({
     const controller = new AbortController();
     void api
       .airportMap(filters, controller.signal)
-      .then((points) => whenLoaded(mapRef.current, (map) => setAirports(map, points)))
+      .then((points) =>
+        whenLoaded(mapRef.current, (map) => {
+          airportCountRef.current = points.length;
+          setAirports(map, points);
+        }),
+      )
       .catch(() => undefined); // aborted by the next change
     return () => controller.abort();
   }, [filters, refreshedAt]);
@@ -252,7 +260,14 @@ export default function AirportMap({
   return (
     <div className="map-frame">
       <div className="map" ref={container} aria-label={t(CommonKey.mapTitle)} />
-      <MapLegend legMarks={legMarks} />
+      <MapLegend
+        legMarks={legMarks}
+        onCheckFrameRate={async () => {
+          const map = mapRef.current;
+          if (map === undefined) throw new Error('no map');
+          return measureFrameRate(map, airportCountRef.current);
+        }}
+      />
       <select
         className="map-base-switch"
         value={baseMap}

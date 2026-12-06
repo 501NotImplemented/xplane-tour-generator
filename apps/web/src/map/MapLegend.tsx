@@ -9,6 +9,7 @@ import { useTranslation } from 'react-i18next';
 import { CommonKey } from '@xtour/core';
 import { MapColor } from './map.constants';
 import type { LegMarks } from './leg-marks';
+import { FrameRateCheck, type FrameRateResult } from './frame-rate';
 
 export interface LegendEntry {
   readonly label: CommonKey;
@@ -37,8 +38,16 @@ export const LegMarkLegendEntries: readonly LegendEntry[] = [
   { label: CommonKey.mapLegendOtherAirspace, fill: MapColor.otherAirspace, area: true },
 ];
 
-export function MapLegend({ legMarks }: { legMarks?: LegMarks }) {
+export function MapLegend({
+  legMarks,
+  onCheckFrameRate,
+}: {
+  legMarks?: LegMarks;
+  /** Moves the map and times its frames (frame-rate.ts). */
+  onCheckFrameRate?: () => Promise<FrameRateResult>;
+}) {
   const { t } = useTranslation();
+  const [frameRate, setFrameRate] = useState<FrameRateResult | 'running'>();
   // On a narrow screen the legend would cover the map: it starts folded there.
   const [open, setOpen] = useState(() => window.matchMedia(WideScreen).matches);
   return (
@@ -62,6 +71,34 @@ export function MapLegend({ legMarks }: { legMarks?: LegMarks }) {
             </li>
           ))}
         </ul>
+      )}
+      {open && onCheckFrameRate !== undefined && (
+        <p className="frame-rate">
+          <button
+            type="button"
+            className="link"
+            disabled={frameRate === 'running'}
+            onClick={() => {
+              setFrameRate('running');
+              onCheckFrameRate().then(setFrameRate, () => setFrameRate(undefined));
+            }}
+          >
+            {t(CommonKey.mapFrameRateCheck)}
+          </button>
+          {frameRate !== undefined && (
+            <span className={frameRate !== 'running' && !frameRate.passed ? 'error' : undefined}>
+              {' '}
+              {frameRate === 'running'
+                ? t(CommonKey.mapFrameRateRunning)
+                : t(frameRate.passed ? CommonKey.mapFrameRatePassed : CommonKey.mapFrameRateSlow, {
+                    average: frameRate.averageFps,
+                    slow: frameRate.slowFps,
+                    airports: frameRate.airports,
+                    target: FrameRateCheck.targetFps,
+                  })}
+            </span>
+          )}
+        </p>
       )}
     </div>
   );

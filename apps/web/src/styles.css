@@ -1306,6 +1306,12 @@ dialog.fly-leg label:not(.choice) {
   vertical-align: -1px;
 }
 
+/* The frame-rate check under the legend: a line, kept narrow. */
+.map-legend .frame-rate {
+  max-width: 260px;
+  margin: 4px 0 0;
+}
+
 /* An airspace: a tinted square in its outline colour. */
 .map-legend .swatch.area {
   border-width: 1.5px;

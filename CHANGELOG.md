@@ -25,6 +25,9 @@ section becomes the notes of the GitHub release.
   link, airport and whether it is payware; the tour, its package and the
   catalog preview show the list, and whether the reader has a custom
   scenery installed for each airport.
+- "Check the frame rate" under the map legend: moves the map over the
+  densest airports for about ten seconds and reports the frames a second
+  against the target of 50.
 - Airspaces on the way, sights and VFR reporting points for each leg.
 - Map editing of an open tour: the popup of an airport adds it where it
   lengthens the route least, or removes it when it is a stop; the map keeps
