@@ -143,3 +143,27 @@ export const MapLabel = {
   identOffset: [0.7, 0] as [number, number],
   haloWidth: 1.4,
 } as const;
+
+/** The map's frame-rate check (frame-rate.ts). */
+export const FrameRateCheck = {
+  /** The plan's target, frames a second. */
+  targetFps: 50,
+  /** The slow figure: the frame time 95 % of the frames are faster than. */
+  slowShare: 0.95,
+} as const;
+
+interface CameraStep {
+  readonly center: readonly [number, number];
+  readonly zoom: number;
+  readonly durationMs: number;
+}
+
+/** Europe, across to the United States (most airports), into Chicago and New York, out again. */
+export const FrameRatePath: readonly CameraStep[] = [
+  { center: [15, 50], zoom: 2, durationMs: 0 },
+  { center: [15, 50], zoom: 5, durationMs: 2000 },
+  { center: [-90, 40], zoom: 4, durationMs: 3000 },
+  { center: [-87.9, 41.9], zoom: 8, durationMs: 2000 },
+  { center: [-74, 40.7], zoom: 8, durationMs: 2000 },
+  { center: [0, 30], zoom: 2, durationMs: 2000 },
+];
