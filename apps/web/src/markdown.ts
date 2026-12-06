@@ -1,13 +1,18 @@
 /**
  * A small Markdown subset for briefings: headings (#, ##, ###),
  * paragraphs, bullet and numbered lists, quotes, **bold**, *italic*,
- * `code` and [links](https://…). Parsed into a model the page renders as
+ * `code`, [links](https://…) and airport facts ({{UKLL runways}},
+ * briefing-facts.ts in the core, filled in from the airport database when
+ * shown). Parsed into a model the page renders as
  * React elements, so author text never becomes HTML; links go only to
  * http, https and mailto addresses.
  */
 
+import { BriefingFactSource, briefingFact, type BriefingFactField } from '@xtour/core';
+
 export type Inline =
   | { readonly kind: 'text'; readonly text: string }
+  | { readonly kind: 'fact'; readonly ident: string; readonly field: BriefingFactField }
   | { readonly kind: 'strong'; readonly children: readonly Inline[] }
   | { readonly kind: 'em'; readonly children: readonly Inline[] }
   | { readonly kind: 'code'; readonly text: string }
@@ -29,9 +34,10 @@ const Numbered = /^\s*\d{1,3}[.)]\s+(.*)$/;
 const Quote = /^\s*>\s?(.*)$/;
 const SafeHref = /^(https?:\/\/|mailto:)[^\s<>"]+$/i;
 
-// One inline token: bold, italic (* or _), code, or a link.
-const Token =
+// One inline token: bold, italic (* or _), code, a link, or an airport fact.
+const MarkToken =
   /(\*\*(?=\S)([^*]*?\S)\*\*)|(\*(?=\S)([^*]*?\S)\*)|(\b_(?=\S)([^_]*?\S)_\b)|(`([^`]+)`)|(\[([^\]]+)\]\(([^)\s]+)\))/;
+const Token = new RegExp(`${MarkToken.source}|(${BriefingFactSource})`);
 
 export function parseInline(text: string): Inline[] {
   const out: Inline[] = [];
@@ -43,12 +49,15 @@ export function parseInline(text: string): Inline[] {
       break;
     }
     if (match.index > 0) out.push({ kind: 'text', text: rest.slice(0, match.index) });
-    const [whole, , bold, , italic, , underscored, , code, , label, href] = match;
+    const [whole, , bold, , italic, , underscored, , code, , label, href, fact, ident, field] =
+      match;
     if (bold !== undefined) out.push({ kind: 'strong', children: parseInline(bold) });
     else if (italic !== undefined) out.push({ kind: 'em', children: parseInline(italic) });
     else if (underscored !== undefined)
       out.push({ kind: 'em', children: parseInline(underscored) });
     else if (code !== undefined) out.push({ kind: 'code', text: code });
+    else if (fact !== undefined && ident !== undefined)
+      out.push({ kind: 'fact', ...briefingFact(ident, field) });
     else if (label !== undefined && href !== undefined) {
       out.push(
         SafeHref.test(href)
@@ -132,7 +141,11 @@ export function parseMarkdown(text: string): Block[] {
 export function plainText(inlines: readonly Inline[]): string {
   return inlines
     .map((inline) =>
-      inline.kind === 'text' || inline.kind === 'code' ? inline.text : plainText(inline.children),
+      inline.kind === 'text' || inline.kind === 'code'
+        ? inline.text
+        : inline.kind === 'fact'
+          ? inline.ident
+          : plainText(inline.children),
     )
     .join('');
 }

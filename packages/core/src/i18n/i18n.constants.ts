@@ -504,6 +504,8 @@ export const CommonKey = {
   briefingTitleField: 'briefing.titleField',
   briefingText: 'briefing.text',
   briefingHelp: 'briefing.help',
+  briefingFactsHelp: 'briefing.factsHelp',
+  briefingFactUnknown: 'briefing.factUnknown',
   briefingPreview: 'briefing.preview',
   briefingEmpty: 'briefing.empty',
   briefingSave: 'briefing.save',

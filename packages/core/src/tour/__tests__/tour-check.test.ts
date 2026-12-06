@@ -142,6 +142,27 @@ describe('the check before publishing', () => {
     ]);
   });
 
+  it('names an airport a briefing refers to that the database does not know', () => {
+    const found = checkTour(
+      tour(
+        {
+          briefings: {
+            en: { title: 'Check tour', text: 'Land at {{aaaa runways}}, then {{GONE}}.' },
+            uk: { title: 'Перевірка', text: 'Летіть на північ.' },
+          },
+        },
+        {},
+        [leg({ booklet: { en: 'Watch {{LOST frequencies}}.' } })],
+      ),
+      { ...options, knows: (ident) => ident !== 'GONE' && ident !== 'LOST' },
+    );
+    expect(
+      found
+        .filter((finding) => finding.code === CheckCode.unknownAirport)
+        .map((finding) => finding.values?.airport),
+    ).toEqual(['GONE', 'LOST']);
+  });
+
   it('notes a waypoint far off the course', () => {
     const waypoints = [
       { ident: 'NEAR', name: null, latitude: 50.5, longitude: 8.05, radiusNm: 2 },

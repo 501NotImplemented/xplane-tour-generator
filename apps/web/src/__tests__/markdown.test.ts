@@ -59,6 +59,21 @@ describe('markdown', () => {
     ]);
   });
 
+  it('reads airport facts, and leaves them alone inside code', () => {
+    expect(
+      parseInline('Runways {{ukll runways}}, call {{UKLL}}; `{{UKLL}}` {{UKLL wind}}'),
+    ).toEqual([
+      { kind: 'text', text: 'Runways ' },
+      { kind: 'fact', ident: 'UKLL', field: 'runways' },
+      { kind: 'text', text: ', call ' },
+      { kind: 'fact', ident: 'UKLL', field: 'name' },
+      { kind: 'text', text: '; ' },
+      { kind: 'code', text: '{{UKLL}}' },
+      { kind: 'text', text: ' {{UKLL wind}}' },
+    ]);
+    expect(plainText(parseInline('At {{UKLL elevation}}'))).toBe('At UKLL');
+  });
+
   it('gives nothing for blank text and keeps a lone star', () => {
     expect(parseMarkdown('  \n\n ')).toEqual([]);
     expect(parseInline('5 * 3')).toEqual([{ kind: 'text', text: '5 * 3' }]);

@@ -38,6 +38,7 @@ export * from './tour/file-slug';
 export * from './tour/fms';
 export * from './tour/lnmpln';
 export * from './tour/plan-files';
+export * from './tour/briefing-facts';
 export * from './tour/vfr-altitude';
 export * from './navdata/navdata.constants';
 export * from './navdata/navdata-types';

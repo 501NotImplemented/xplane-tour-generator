@@ -6,6 +6,7 @@
  *
  * Pure: whether an airport is known comes from the caller.
  */
+import { briefingFactIdents } from './briefing-facts';
 import { insideDepartureWindow, insideValidity, validityEnd } from '../flight/leg-rules';
 import { greatCircleDistanceNm } from '../geo/great-circle';
 import { isCivilDaylight } from '../geo/sun';
@@ -83,7 +84,15 @@ function checkAirports(tour: Tour, options: TourCheckOptions): CheckFinding[] {
         : [],
     ),
   );
-  const idents = [...new Set([...tour.stops.map((stop) => stop.ident), ...atAirports])];
+  // Airports the briefings refer to (briefing-facts.ts): unknown ones show
+  // as a bare ident to every reader.
+  const inBriefings = [
+    ...Object.values(tour.briefings ?? {}).map((briefing) => briefing.text),
+    ...tour.legs.flatMap((leg) => Object.values(leg.booklet ?? {})),
+  ].flatMap(briefingFactIdents);
+  const idents = [
+    ...new Set([...tour.stops.map((stop) => stop.ident), ...atAirports, ...inBriefings]),
+  ];
   return idents
     .filter((ident) => !options.knows(ident))
     .map((ident) => ({

@@ -5,9 +5,14 @@
  */
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey, TourLimit, type TourBriefing } from '@xtour/core';
+import { BriefingFactField, CommonKey, TourLimit, type TourBriefing } from '@xtour/core';
 import { Markdown } from './MarkdownText';
 import { briefingLanguages, languageName } from './briefing-view';
+
+/** An airport for the examples of fact references in the help line. */
+const FactExampleIdent = 'UKLL';
+const factExample = (field?: BriefingFactField): string =>
+  `{{${FactExampleIdent}${field === undefined ? '' : ` ${field}`}}}`;
 
 function LanguageSelect({
   value,
@@ -58,6 +63,14 @@ function TextWithPreview({
           onChange={(event) => onChange(event.target.value)}
         />
         <small className="muted">{t(CommonKey.briefingHelp)}</small>
+        <small className="muted">
+          {t(CommonKey.briefingFactsHelp, {
+            name: factExample(),
+            elevation: factExample(BriefingFactField.elevation),
+            runways: factExample(BriefingFactField.runways),
+            frequencies: factExample(BriefingFactField.frequencies),
+          })}
+        </small>
       </label>
       <div className="briefing-preview" aria-live="polite">
         <span>{t(CommonKey.briefingPreview)}</span>
