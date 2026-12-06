@@ -229,5 +229,6 @@ export function setRoute(
   map.getSource<GeoJSONSource>(RouteSourceId.alternates)?.setData(features.alternates);
   map.getSource<GeoJSONSource>(RouteSourceId.targets)?.setData(features.targets);
   const bounds = routeBounds(features);
-  if (fit && bounds !== undefined) map.fitBounds(bounds, { padding: RouteStyle.fitPadding, animate });
+  if (fit && bounds !== undefined)
+    map.fitBounds(bounds, { padding: RouteStyle.fitPadding, animate });
 }
