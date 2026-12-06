@@ -50,6 +50,7 @@ import {
   type TourRules,
   type TourWaypoint,
   type TourBriefing,
+  type TourScenery,
   type TourSummary,
   type XPlaneLinkStatus,
   flightPath,
@@ -216,6 +217,8 @@ export interface TourChanges {
   readonly coverCredit?: string;
   /** The tour briefings by language code, whole. */
   readonly briefings?: Readonly<Record<string, TourBriefing>>;
+  /** The scenery the tour recommends or requires, whole. */
+  readonly scenery?: readonly TourScenery[];
 }
 
 export const api = {

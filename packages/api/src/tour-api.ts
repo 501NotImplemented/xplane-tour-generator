@@ -594,6 +594,14 @@ export class TourApi {
       ...(input.rules === undefined ? {} : { rules: input.rules }),
       ...(input.reviewed === true ? { reviewed: true } : {}),
       ...(input.briefings === undefined ? {} : { briefings: input.briefings }),
+      ...(input.scenery === undefined
+        ? {}
+        : {
+            scenery: input.scenery.map((item) => ({
+              ...item,
+              ident: item.ident === null ? null : this.sceneryIdent(item.ident),
+            })),
+          }),
       ...(input.coverCredit === undefined || !original.cover
         ? {}
         : { cover: { ...original.cover, credit: cleanText(input.coverCredit) } }),
@@ -1522,6 +1530,17 @@ export class TourApi {
         completedAt: null,
       },
     };
+  }
+
+  /**
+   * The airport a scenery is for, spelt as the database has it; one the
+   * database lacks stays as typed, in capitals: the scenery may bring it.
+   */
+  private sceneryIdent(ident: string): string {
+    const typed = ident.trim();
+    const airport =
+      this.options.airports.airport(typed) ?? this.options.airports.airport(typed.toUpperCase());
+    return airport?.ident ?? typed.toUpperCase();
   }
 
   /**

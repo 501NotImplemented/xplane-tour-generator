@@ -29,6 +29,7 @@ import {
 import { ApiLimit } from './api.constants';
 import { CompleteGeneratorRequest, toGeneratorRequest } from './api-inputs';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
+import { SceneryListSchema } from './scenery-schema';
 import {
   AltitudeFeet,
   cleanText,
@@ -278,6 +279,7 @@ export const TourSchema = z
       .nullable()
       .optional(),
     briefings: BriefingsSchema.optional(),
+    scenery: SceneryListSchema.optional(),
     testFly: z
       .object({
         startedAt: Instant,

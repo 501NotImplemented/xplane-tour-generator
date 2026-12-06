@@ -179,6 +179,22 @@ export interface TourBriefing {
   readonly text: string;
 }
 
+/**
+ * Scenery the author recommends or requires for the tour (plan, section
+ * 12, "recommended scenery"): a link to where it is had, never the files.
+ */
+export interface TourScenery {
+  readonly name: string;
+  /** Its page: the Scenery Gateway, the forum's download, a shop. */
+  readonly url: string;
+  /** The airport it is for; null: a region, a mesh, a library. */
+  readonly ident: string | null;
+  /** Bought rather than free. */
+  readonly payware: boolean;
+  /** The tour is not flown as meant without it; false: recommended. */
+  readonly required: boolean;
+}
+
 export interface Tour {
   readonly schemaVersion: typeof TourFormat.schemaVersion;
   /** UUID; stays the same across edits and versions. */
@@ -232,6 +248,8 @@ export interface Tour {
   readonly cover?: TourCover | null | undefined;
   /** Briefings by language code ("en", "uk"); absent in older tours. */
   readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
+  /** Scenery the author recommends or requires; absent in older tours. */
+  readonly scenery?: readonly TourScenery[] | undefined;
   /** The author's test flights; never in a package. */
   readonly testFly?: TestFlight | null | undefined;
   /**

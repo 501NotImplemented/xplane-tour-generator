@@ -32,6 +32,22 @@ describe('tour packages', () => {
     expect(read.skipped).toEqual([]);
   });
 
+  it('carries the scenery the tour recommends, and refuses a link that is not http(s)', () => {
+    const item = {
+      name: 'EDFE Egelsbach',
+      url: 'https://example.org/edfe',
+      ident: 'EDFE',
+      payware: false,
+      required: true,
+    };
+    const scenic = { ...sampleTour(), scenery: [item] };
+    expect(readPackage(writePackage(scenic, options)).tour.scenery).toEqual([item]);
+    const unsafe = { ...sampleTour(), scenery: [{ ...item, url: 'file:///C:/x' }] };
+    expect(() => readPackage(writePackage(unsafe, options))).toThrow(
+      expect.objectContaining({ code: PackageErrorCode.badTour }),
+    );
+  });
+
   it("leaves the author's test flights out", () => {
     const tested = {
       ...sampleTour(),

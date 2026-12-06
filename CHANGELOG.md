@@ -21,6 +21,10 @@ section becomes the notes of the GitHub release.
 - The community tour catalog, and tours flown in reverse.
 - "Look inside" a catalog tour before downloading it: its cover image,
   briefing, legs and rules, read from the checked package.
+- Scenery a tour recommends or requires: the author lists each one's name,
+  link, airport and whether it is payware; the tour, its package and the
+  catalog preview show the list, and whether the reader has a custom
+  scenery installed for each airport.
 - Airspaces on the way, sights and VFR reporting points for each leg.
 - Map editing of an open tour: the popup of an airport adds it where it
   lengthens the route least, or removes it when it is a stop; the map keeps

@@ -3,7 +3,8 @@
  * screenshots, briefing preview, and required scenery"): the server fetches
  * the package, checks it against the index and reads it without importing
  * it. Shown: the author's cover image, the briefing in the UI language, the
- * legs and the rules.
+ * legs, the scenery the tour asks for (and whether the reader has it) and
+ * the rules.
  */
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -14,6 +15,7 @@ import { errorText } from './error-text';
 import { Markdown } from './MarkdownText';
 import { RuleList } from './RuleList';
 import { tourRuleLines } from './rule-text';
+import { SceneryList } from './TourScenery';
 
 export function CatalogPreview({ url, id }: { url: string; id: string }) {
   const { t, i18n } = useTranslation();
@@ -60,6 +62,7 @@ export function CatalogPreview({ url, id }: { url: string; id: string }) {
           </li>
         ))}
       </ol>
+      <SceneryList scenery={tour.scenery} />
       <RuleList
         lines={tourRuleLines(tour.rules, i18n.language)}
         heading={<h4>{t(CommonKey.rulesTitle)}</h4>}

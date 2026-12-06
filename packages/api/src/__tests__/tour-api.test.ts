@@ -332,6 +332,50 @@ describe('tour API', () => {
       api.updateTour({ id: tour.id, legs: [{ index: 40, rules: null, waypoints: [] }] }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badEdit });
 
+    // Scenery: idents as the database spells them; only http(s) links.
+    const { tour: scenic } = await api.updateTour(
+      UpdateTourInput.parse({
+        id: tour.id,
+        scenery: [
+          {
+            name: ' Field <i>G33</i> ',
+            url: 'https://example.org/g33',
+            ident: 'g33',
+            payware: false,
+            required: true,
+          },
+          {
+            name: 'Mesh',
+            url: 'http://example.org/mesh',
+            ident: null,
+            payware: true,
+            required: false,
+          },
+          {
+            name: 'New strip',
+            url: 'https://example.org/new',
+            ident: 'zz9',
+            payware: false,
+            required: false,
+          },
+        ],
+      }),
+    );
+    expect(scenic.scenery?.map((item) => [item.name, item.ident])).toEqual([
+      ['Field G33', 'G33'],
+      ['Mesh', null],
+      ['New strip', 'ZZ9'],
+    ]);
+    expect(scenic.briefings?.['uk']?.title).toBe('Правила');
+    expect(() =>
+      UpdateTourInput.parse({
+        id: tour.id,
+        scenery: [
+          { name: 'Bad', url: 'javascript:alert(1)', ident: null, payware: false, required: false },
+        ],
+      }),
+    ).toThrow();
+
     // A touch and go takes its place and name from the database.
     const base = briefed.stops[0];
     const { tour: touched } = await api.updateTour({

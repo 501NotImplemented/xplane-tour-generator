@@ -788,6 +788,39 @@ dialog.fly-leg label:not(.choice) {
   width: auto;
 }
 
+/* The scenery a tour asks for: one row of fields each in the editor. */
+.scenery-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 10px;
+  align-items: end;
+  margin: 0;
+  padding: 6px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+
+.scenery-row p {
+  margin: 0;
+}
+
+.scenery-list li {
+  margin-bottom: 4px;
+}
+
+.scenery-installed,
+.scenery-missing {
+  font-size: 0.85em;
+}
+
+.scenery-installed {
+  color: var(--green);
+}
+
+.scenery-missing {
+  color: var(--amber);
+}
+
 /* An airport a briefing refers to that the reader's database lacks. */
 .markdown .fact.unknown {
   text-decoration: underline dotted;
