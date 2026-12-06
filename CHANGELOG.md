@@ -25,6 +25,9 @@ section becomes the notes of the GitHub release.
   link, airport and whether it is payware; the tour, its package and the
   catalog preview show the list, and whether the reader has a custom
   scenery installed for each airport.
+- The country or region a route keeps to is outlined on the map: the
+  generator's countries, a grand tour's country or regions (Natural Earth,
+  about 1.7 MB of outlines shipped with the application).
 - "Check the frame rate" under the map legend: moves the map over the
   densest airports for about ten seconds and reports the frames a second
   against the target of 50.

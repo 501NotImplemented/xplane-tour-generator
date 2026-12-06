@@ -25,6 +25,7 @@ import {
   type AirportDetail,
   type AirportMapPoint,
   type AirportSearchFilters,
+  type AreaOutline,
   type FlightRecord,
 } from '@xtour/core';
 import { api } from '../api-client';
@@ -49,6 +50,7 @@ import { addLegMarkLayers, setLegMarks } from './leg-mark-layers';
 import { useLegMarks } from './leg-marks';
 import type { DrawnRoute } from './route-layers';
 import { measureFrameRate } from './frame-rate';
+import { addAreaLayers, setAreas } from './area-layers';
 
 maplibregl.setWorkerUrl(mapWorkerUrl);
 
@@ -122,6 +124,7 @@ export default function AirportMap({
     // The language effect below writes the cluster counts for the current language.
     map.on('load', () => {
       addAirportLayers(map, i18next.language);
+      addAreaLayers(map, LayerId.clusters);
       addLegMarkLayers(map);
       addRouteLayers(map);
       addFlightTrackLayers(map);
@@ -167,6 +170,23 @@ export default function AirportMap({
   useEffect(() => {
     whenLoaded(mapRef.current, (map) => setFlightTrack(map, flight));
   }, [flight]);
+
+  // The countries or regions the route keeps to, outlined.
+  const areaKey = (route?.areas ?? []).join(',');
+  const [areaShown, setAreaShown] = useState(false);
+  useEffect(() => {
+    let live = true;
+    const codes = areaKey === '' ? [] : areaKey.split(',');
+    void Promise.all(codes.map(outlineOf)).then((found) => {
+      if (!live) return;
+      const shown = found.filter((outline) => outline !== undefined);
+      setAreaShown(shown.length > 0);
+      whenLoaded(mapRef.current, (map) => setAreas(map, shown));
+    });
+    return () => {
+      live = false;
+    };
+  }, [areaKey]);
 
   // What the opened legs pass: sights, reporting points, airspaces.
   const legMarks = useLegMarks();
@@ -262,6 +282,7 @@ export default function AirportMap({
       <div className="map" ref={container} aria-label={t(CommonKey.mapTitle)} />
       <MapLegend
         legMarks={legMarks}
+        area={areaShown}
         onCheckFrameRate={async () => {
           const map = mapRef.current;
           if (map === undefined) throw new Error('no map');
@@ -359,6 +380,21 @@ function followHover(
     map.off('mousemove', LayerId.airports, onMove);
     map.off('mouseleave', LayerId.airports, onLeave);
   };
+}
+
+/** Outlines asked for while the page is open: a grand tour shows its area often. */
+const outlines = new Map<string, Promise<AreaOutline | undefined>>();
+
+function outlineOf(code: string): Promise<AreaOutline | undefined> {
+  let found = outlines.get(code);
+  if (found === undefined) {
+    found = api.areaOutline(code).catch(() => {
+      outlines.delete(code);
+      return undefined;
+    });
+    outlines.set(code, found);
+  }
+  return found;
 }
 
 function setAirports(map: MapLibreMap, points: readonly AirportMapPoint[]): void {

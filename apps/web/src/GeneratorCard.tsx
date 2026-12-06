@@ -53,16 +53,25 @@ import {
 } from './generator-form';
 import { LegTable } from './LegTable';
 import { formatUtc, tourDescription } from './route-description';
+import type { DrawnRoute } from './map/route-layers';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
 const ReducedMotion = '(prefers-reduced-motion: reduce)';
 
+/** A candidate on the map, with the countries the request kept it to outlined. */
+export function shownCandidate(
+  candidate: RouteCandidate | undefined,
+  request: Pick<GeneratorRequest, 'countries'>,
+): DrawnRoute | undefined {
+  return candidate === undefined ? undefined : { ...candidate, areas: request.countries ?? [] };
+}
+
 export function GeneratorCard({
   onSelect,
   onSaved,
 }: {
-  onSelect: (candidate: RouteCandidate | undefined) => void;
+  onSelect: (route: DrawnRoute | undefined) => void;
   onSaved: (tour: Tour) => void;
 }) {
   const { t, i18n } = useTranslation();
@@ -124,7 +133,7 @@ export function GeneratorCard({
       );
       setResult(next);
       setChosen(0);
-      onSelect(next.candidates[0]);
+      onSelect(shownCandidate(next.candidates[0], next.request));
       // The routes come below the form: bring the best one into view.
       requestAnimationFrame(() =>
         results.current?.scrollIntoView({
@@ -160,7 +169,7 @@ export function GeneratorCard({
       setPreset('');
       setResult(next);
       setChosen(0);
-      onSelect(next.candidates[0]);
+      onSelect(shownCandidate(next.candidates[0], next.request));
       requestAnimationFrame(() =>
         results.current?.scrollIntoView({
           behavior: window.matchMedia(ReducedMotion).matches ? 'auto' : 'smooth',
@@ -430,7 +439,7 @@ export function GeneratorCard({
               selected={index === chosen}
               onSelect={() => {
                 setChosen(index);
-                onSelect(candidate);
+                onSelect(shownCandidate(candidate, result.request));
               }}
               onSaved={onSaved}
             />

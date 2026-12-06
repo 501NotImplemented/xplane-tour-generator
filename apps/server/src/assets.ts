@@ -1,6 +1,7 @@
 /**
  * Where the server finds the files it ships with: the built UI, the built-in
- * locales, the tray helper, the OurAirports snapshot and the X-Plane plugin.
+ * locales, the tray helper, the OurAirports snapshot, the area outlines and
+ * the X-Plane plugin.
  *
  * The same server code runs in three shapes, and each keeps those files in a
  * different place:
@@ -22,6 +23,8 @@ export const AssetLayout = {
   locales: 'locales',
   trayHelper: path.join('tray', 'XTourTray.exe'),
   ourAirports: 'ourairports',
+  /** Country and region outlines (data/areas). */
+  areas: 'areas',
   /** The X-Plane plugin as its build lays it out: plugin.json and <platform>/XTourGenerator.xpl. */
   plugin: 'plugin',
   /** SEA asset listing every other asset key. */
@@ -35,6 +38,7 @@ export interface AssetPaths {
   readonly builtInLocales: string;
   readonly trayHelper: string;
   readonly ourAirports: string;
+  readonly areas: string;
   readonly plugin: string;
 }
 
@@ -56,6 +60,7 @@ export async function resolveAssetPaths(dataDirectory: string): Promise<AssetPat
     builtInLocales: path.join(repositoryRoot, 'locales'),
     trayHelper: path.join(repositoryRoot, 'apps', 'server', 'build', AssetLayout.trayHelper),
     ourAirports: path.join(repositoryRoot, 'data', 'ourairports'),
+    areas: path.join(repositoryRoot, 'data', 'areas'),
     plugin: path.join(repositoryRoot, 'apps', 'xplane-plugin', 'build', 'XTourGenerator'),
   };
 }
@@ -66,6 +71,7 @@ function pathsUnder(root: string): AssetPaths {
     builtInLocales: path.join(root, AssetLayout.locales),
     trayHelper: path.join(root, AssetLayout.trayHelper),
     ourAirports: path.join(root, AssetLayout.ourAirports),
+    areas: path.join(root, AssetLayout.areas),
     plugin: path.join(root, AssetLayout.plugin),
   };
 }

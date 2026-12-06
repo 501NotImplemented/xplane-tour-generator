@@ -35,6 +35,7 @@ export const ApiPath = {
   airportSearch: '/api/airports/search',
   airport: '/api/airports/:ident',
   airportAbout: '/api/airports/:ident/about',
+  areaOutline: '/api/areas/:code',
   metar: '/api/metar',
   legSights: '/api/legs/sights',
   legReportingPoints: '/api/legs/reporting-points',
@@ -121,6 +122,11 @@ export function bookletPagePath(tourId: string, language: string): string {
 /** Path of what Wikipedia says about one airport. */
 export function airportAboutPath(ident: string): string {
   return ApiPath.airportAbout.replace(':ident', encodeURIComponent(ident));
+}
+
+/** Path of a country's or region's outline. */
+export function areaOutlinePath(code: string): string {
+  return ApiPath.areaOutline.replace(':code', encodeURIComponent(code));
 }
 
 /** Which outside sources the user has set up (`ApiPath.settingsSources`). */

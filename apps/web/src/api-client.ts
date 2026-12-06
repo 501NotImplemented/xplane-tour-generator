@@ -19,6 +19,7 @@ import {
   airportPath,
   airportSearchUrl,
   type AirportAbout,
+  type AreaOutline,
   type AirportDetail,
   type MetarReports,
   type LegReportingPoints,
@@ -28,6 +29,7 @@ import {
   type Sight,
   type SourceSettings,
   airportAboutPath,
+  areaOutlinePath,
   bookletPagePath,
   type AirportMapPoint,
   type AirportSearchFilters,
@@ -283,6 +285,13 @@ export const api = {
     const response = await fetch(airportPath(ident));
     if (response.status === HttpNotFound) return undefined;
     return (await expectOk(response)).json() as Promise<AirportDetail>;
+  },
+
+  /** A country's or region's outline; undefined when the application has none. */
+  areaOutline: async (code: string): Promise<AreaOutline | undefined> => {
+    const response = await fetch(areaOutlinePath(code));
+    if (response.status === HttpNotFound) return undefined;
+    return (await expectOk(response)).json() as Promise<AreaOutline>;
   },
 
   /** What Wikipedia says about an airport and the place it serves. */

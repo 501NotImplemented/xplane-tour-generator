@@ -58,6 +58,7 @@
     "legendClosed": "Closed",
     "legendInstalled": "Scenery installed",
     "legendCluster": "Group of airports (zoom in)",
+    "legendArea": "Area the route keeps to",
     "legendSight": "Sight on the way",
     "legendReportingPoint": "VFR reporting point",
     "legendControlled": "CTR, TMA, ATZ",

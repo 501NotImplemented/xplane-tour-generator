@@ -98,6 +98,7 @@ import { SettingsStore, type Settings } from './settings';
 import { InstanceFile, handOffToRunningInstance } from './single-instance';
 import { HelperProcessTrayIcon, NoTrayIcon, type TrayIcon } from './tray/tray-icon';
 import { UiWindowController } from './ui-window-controller';
+import { AreaOutlines } from './areas/area-outlines';
 import { PluginInstaller } from './xplane/plugin-installer';
 import { PluginLinkServer } from './xplane/plugin-link-server';
 import { XPlaneService } from './xplane/xplane-service';
@@ -331,6 +332,7 @@ async function main(): Promise<void> {
         })
       : undefined;
 
+  const areaOutlines = new AreaOutlines(assets.areas);
   const server = await createHttpServer({
     logger,
     guard: new RequestGuard(sessionToken, portOf),
@@ -338,6 +340,7 @@ async function main(): Promise<void> {
     locales,
     webRoot: assets.webRoot,
     startedAt: Date.now(),
+    areaOutline: (code) => areaOutlines.outline(code),
     uiLanguage: () => settings.ui.language,
     setUiLanguage: async (language) => {
       settings = { ...settings, ui: { ...settings.ui, language } };

@@ -24,6 +24,8 @@ export interface DrawnRoute {
    * selected airport offers to add it, or to remove it when it is a stop.
    */
   readonly edit?: RouteEditing;
+  /** Countries ("UA") or regions ("UA-46") the route is limited to: their outlines are drawn. */
+  readonly areas?: readonly string[];
   /** What the route belongs to (a tour's id): a changed route of the same keeps the map's view. */
   readonly key?: string;
   /** A grand tour's target airports, coloured by status (visited, planned, remaining). */
