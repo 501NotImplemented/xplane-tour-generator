@@ -788,6 +788,12 @@ dialog.fly-leg label:not(.choice) {
   width: auto;
 }
 
+/* An airport a briefing refers to that the reader's database lacks. */
+.markdown .fact.unknown {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
 .markdown > :first-child {
   margin-top: 0;
 }

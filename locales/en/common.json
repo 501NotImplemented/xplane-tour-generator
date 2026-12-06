@@ -574,7 +574,9 @@
     "preview": "Preview",
     "empty": "The text shows here as you type.",
     "save": "Save briefing",
-    "saved": "Briefing saved."
+    "saved": "Briefing saved.",
+    "factsHelp": "Airport facts, filled in from each reader's airport database: {{name}} the name, {{elevation}}, {{runways}}, {{frequencies}}.",
+    "factUnknown": "{{ident}} is not in your airport database."
   },
   "cover": {
     "edit": "Cover image",
