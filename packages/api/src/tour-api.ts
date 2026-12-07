@@ -1768,6 +1768,22 @@ export class TourApi {
     };
   }
 
+  /** A saved timetable's routes and source line, for an airline tour. */
+  async timetableTour(id: string): Promise<{
+    readonly routes: readonly [string, string][];
+    readonly source: string;
+  }> {
+    const timetable = await this.options.timetables?.get(id);
+    if (timetable === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No timetable ${id}.`);
+    }
+    const dates = [timetable.validFrom, timetable.validTo].filter((date) => date !== null);
+    return {
+      routes: timetableRoutes(timetable.lines),
+      source: dates.length === 0 ? timetable.title : `${timetable.title} (${dates.join(' – ')})`,
+    };
+  }
+
   /** The pilot's timetables, newest first. */
   async listTimetables(): Promise<{ readonly timetables: readonly TimetableSummary[] }> {
     const all = (await this.options.timetables?.list()) ?? [];

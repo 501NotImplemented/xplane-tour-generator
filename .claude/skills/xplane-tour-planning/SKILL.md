@@ -118,8 +118,8 @@ cut) and wants to fly it:
   or times that make no sense, a speed no airliner flies, unsure lines), fix
   the lines, then `save` true. Ask whether the times are local or Moscow time
   when the timetable does not say.
-- **Plan** with `plan_airline_tour` without `code`, with the `routes` and the
-  `source` that `import_timetable` gave: the routes, a `name`, and
+- **Plan** with `plan_airline_tour` without `code`: `timetableId` of the saved
+  timetable (or the `routes` and the `source` that `import_timetable` gave): the routes, a `name`, and
   `source` saying which timetable it is ("Aerosvit timetable, summer 1998");
   `save` false first, then true once the pilot agrees. The times are not used:
   the tour is scheduled as usual; say so.
