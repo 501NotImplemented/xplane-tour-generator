@@ -14,9 +14,9 @@ import {
   TourLimit,
   type Tour,
 } from '@xtour/core';
+import { AircraftClassSelect } from './AircraftClassSelect';
 import { api, type ImportWarning } from './api-client';
 import { errorText } from './error-text';
-import { AircraftClassKeys } from './generator-form';
 
 interface PickedPlan {
   readonly name: string;
@@ -127,19 +127,7 @@ export function LittleNavmapImport({
               </li>
             ))}
           </ol>
-          <label>
-            {t(CommonKey.generatorAircraft)}{' '}
-            <select
-              value={aircraftClass}
-              onChange={(event) => setAircraftClass(event.target.value as AircraftClassId)}
-            >
-              {Object.values(AircraftClassId).map((id) => (
-                <option key={id} value={id}>
-                  {t(AircraftClassKeys[id])}
-                </option>
-              ))}
-            </select>
-          </label>{' '}
+          <AircraftClassSelect value={aircraftClass} onChange={setAircraftClass} />{' '}
           <label>
             {t(CommonKey.lnmImportName)}{' '}
             <input
