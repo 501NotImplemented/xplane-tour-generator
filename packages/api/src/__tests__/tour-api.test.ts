@@ -250,6 +250,47 @@ describe('tour API', () => {
     ).toThrow(expect.objectContaining({ code: ApiErrorCode.badHybrid }));
   });
 
+  it('plans an event tour to land before the event opens, and saves it as one', async () => {
+    const { api } = await withLibrary();
+    const event = {
+      name: 'Grid fly-in',
+      url: 'https://example.org/fly-in',
+      startDate: '2027-07-20',
+      endDate: '2027-07-26',
+    };
+    const input = GenerateCandidatesInput.parse({
+      topology: RouteTopology.pointToPoint,
+      departure: 'g00',
+      destination: 'g99',
+      stops: 6,
+      aircraftClass: AircraftClassId.lightPiston,
+      seed: 5,
+      event,
+    });
+    const generated = api.generateCandidates(input);
+    expect(generated.candidates.length).toBeGreaterThan(0);
+    for (const candidate of generated.candidates) {
+      const arrival = present(candidate.legs.at(-1)).arriveAt;
+      expect(Date.parse(arrival)).toBeLessThan(Date.parse('2027-07-20T00:00:00Z'));
+    }
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'To the fly-in', request: generated.request, rank: 1 }),
+    );
+    expect(tour.type).toBe('event-destination');
+    expect(tour.event).toEqual(event);
+    const fixed = api.generateCandidates({ ...input, plannedAt: '2027-07-25T07:00:00.000Z' });
+    expect(fixed.request.plannedAt).toBe('2027-07-25T07:00:00.000Z');
+    expect(() =>
+      api.generateCandidates(GenerateCandidatesInput.parse({ ...input, destination: undefined })),
+    ).toThrow(expect.objectContaining({ code: ApiErrorCode.badEvent }));
+    expect(
+      GenerateCandidatesInput.safeParse({
+        ...input,
+        event: { ...event, endDate: '2027-07-01' },
+      }).success,
+    ).toBe(false);
+  });
+
   it('saves the candidate the engine makes again, never one sent by the caller', async () => {
     const { api } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);

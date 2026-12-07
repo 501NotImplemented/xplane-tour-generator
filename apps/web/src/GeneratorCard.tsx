@@ -288,6 +288,48 @@ export function GeneratorCard({
             />
           </label>
         )}
+        {pointToPoint && (
+          <details className="generator-event" open={form.eventName !== ''}>
+            <summary title={t(CommonKey.generatorEventHint)}>{t(CommonKey.generatorEvent)}</summary>
+            <p className="muted small">{t(CommonKey.generatorEventHint)}</p>
+            <label>
+              {t(CommonKey.generatorEventName)}{' '}
+              <input
+                value={form.eventName}
+                maxLength={TourLimit.maxNameLength}
+                onChange={(event) => update({ eventName: event.target.value })}
+              />
+            </label>{' '}
+            <label>
+              {t(CommonKey.generatorEventStart)}{' '}
+              <input
+                type="date"
+                required={form.eventName.trim() !== ''}
+                value={form.eventStart}
+                onChange={(event) => update({ eventStart: event.target.value })}
+              />
+            </label>{' '}
+            <label>
+              {t(CommonKey.generatorEventEnd)}{' '}
+              <input
+                type="date"
+                required={form.eventName.trim() !== ''}
+                min={form.eventStart}
+                value={form.eventEnd}
+                onChange={(event) => update({ eventEnd: event.target.value })}
+              />
+            </label>{' '}
+            <label>
+              {t(CommonKey.generatorEventUrl)}{' '}
+              <input
+                type="url"
+                placeholder="https://"
+                value={form.eventUrl}
+                onChange={(event) => update({ eventUrl: event.target.value })}
+              />
+            </label>
+          </details>
+        )}
         <label>
           {t(hub ? CommonKey.generatorSpokes : CommonKey.generatorStops)}{' '}
           <input

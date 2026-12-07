@@ -4,6 +4,7 @@
  * and writes candidates: routes with their legs, alternates, warnings and a
  * score that shows its parts.
  */
+import type { TourEvent } from '../event/event';
 import type {
   AircraftClassId,
   RouteTopology,
@@ -52,6 +53,11 @@ export interface GeneratorRequest {
   readonly departure: string;
   /** Point-to-point only. */
   readonly destination?: string;
+  /**
+   * An event at the destination (event.ts): the tour is planned to land
+   * before its first day and is an Event Destination tour.
+   */
+  readonly event?: TourEvent | undefined;
   /**
    * Intermediate stops (point-to-point), stops before returning (radial
    * loop), or the number of spokes (hub and spoke).

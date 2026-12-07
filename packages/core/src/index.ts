@@ -71,3 +71,4 @@ export * from './grand-tour/grand-tour';
 export * from './grand-tour/grand-tour.constants';
 export * from './grand-tour/grand-tour-types';
 export * from './grand-tour/grand-tour-progress';
+export * from './event/event';

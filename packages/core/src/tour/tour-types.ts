@@ -242,8 +242,16 @@ export interface Tour {
   readonly rules: TourRules;
   /** Reserved (section 9). */
   readonly sideLoops: readonly unknown[];
-  /** Event Destination tours (reserved). */
-  readonly event: { readonly name: string; readonly url: string | null } | null;
+  /**
+   * Event Destination tours (event.ts): the event flown to; the dates are
+   * absent in tours made before they were kept.
+   */
+  readonly event: {
+    readonly name: string;
+    readonly url: string | null;
+    readonly startDate?: string | undefined;
+    readonly endDate?: string | undefined;
+  } | null;
   readonly totals: {
     readonly totalNm: number;
     readonly flightMinutes: number;

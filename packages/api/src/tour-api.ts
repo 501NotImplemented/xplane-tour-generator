@@ -105,6 +105,8 @@ import {
   type SeriesTemplate,
   type LegRules,
   sharedLegRules,
+  daysLate,
+  shiftDays,
   withSharedLegRules,
   type SeriesTourRef,
   type TourRules,
@@ -183,6 +185,8 @@ export const ApiErrorCode = {
   /** No airport matches the grand tour's area and filter, or too many do. */
   badGrandTour: 'bad-grand-tour',
   noSuchGrandTour: 'no-such-grand-tour',
+  /** An event tour without the event airport as its destination. */
+  badEvent: 'bad-event',
   /** A series template without an area, or tour indexes not previewed. */
   badSeries: 'bad-series',
   noSuchSeries: 'no-such-series',
@@ -425,15 +429,34 @@ export class TourApi {
   }
 
   generateCandidates(input: GenerateCandidatesInput): GenerateCandidatesResult {
-    const request = toGeneratorRequest(
-      this.withScoreWeights(input),
-      this.options.drawSeed,
-      this.now,
-    );
-    return {
-      ...generateRoutes(request, this.routePool(request.aircraftClass, [request.departure])),
-      provenance: this.calculated(),
-    };
+    if (input.event !== undefined && input.destination === undefined) {
+      throw new ApiError(
+        ApiErrorCode.badEvent,
+        'An event tour needs the event airport as its destination.',
+      );
+    }
+    let request = toGeneratorRequest(this.withScoreWeights(input), this.options.drawSeed, this.now);
+    const pool = this.routePool(request.aircraftClass, [request.departure]);
+    let result = generateRoutes(request, pool);
+    const { event } = request;
+    if (event !== undefined && input.plannedAt === undefined) {
+      // Plan to land the day before the event opens: start that morning,
+      // then move the whole tour back by the days its legs take.
+      const dayBefore = shiftDays(`${event.startDate}T${EventDepartureTime}`, -1);
+      request = { ...request, plannedAt: dayBefore };
+      result = generateRoutes(request, pool);
+      const late = Math.max(
+        0,
+        ...result.candidates.map((candidate) =>
+          daysLate(candidate.legs.at(-1)?.arriveAt ?? request.plannedAt, event.startDate),
+        ),
+      );
+      if (late > 0) {
+        request = { ...request, plannedAt: shiftDays(dayBefore, -late) };
+        result = generateRoutes(request, pool);
+      }
+    }
+    return { ...result, provenance: this.calculated() };
   }
 
   /** The test presets: requests of the built-in test tours, to start from or adapt. */
@@ -2003,6 +2026,8 @@ export function compareVersions(a: string, b: string): number {
 
 /** "Grand tour UA" when the grand tour has no name of its own; its size is shown beside it. */
 const GrandTourWord = 'Grand tour';
+/** An event tour's first leg leaves at this time of day, UTC, before any shift. */
+const EventDepartureTime = '07:00:00Z';
 
 /** A grand tour needs countries or a drawn area. */
 function needsArea(request: GrandTourRequest): void {

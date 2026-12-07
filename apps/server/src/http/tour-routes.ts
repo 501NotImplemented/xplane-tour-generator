@@ -62,6 +62,7 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.noLittleNavmap]: HttpStatus.conflict,
   [ApiErrorCode.badGrandTour]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchGrandTour]: HttpStatus.notFound,
+  [ApiErrorCode.badEvent]: HttpStatus.unprocessable,
   [ApiErrorCode.badSeries]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchSeries]: HttpStatus.notFound,
   [ApiErrorCode.noNavdata]: HttpStatus.conflict,
