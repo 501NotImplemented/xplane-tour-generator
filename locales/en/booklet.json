@@ -6,6 +6,9 @@
   "cover": {
     "subtitle": "{{aircraft}} · first leg {{date}} UTC",
     "version": "Version {{version}}",
+    "event": "Flying to",
+    "eventArrival": "landing {{date}} UTC",
+    "eventPast": "the tour lands after the event: its details are not current",
     "legs": "Legs",
     "distance": "Distance, NM",
     "time": "In the air",

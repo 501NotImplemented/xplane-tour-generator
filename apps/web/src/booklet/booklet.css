@@ -134,6 +134,11 @@ body:has(.booklet) {
   font-size: 12pt;
 }
 
+.booklet .cover-event {
+  margin: 4pt 0 0;
+  font-size: 12pt;
+}
+
 .booklet .metrics {
   display: grid;
   grid-template-columns: repeat(5, 1fr);

@@ -88,6 +88,9 @@ section becomes the notes of the GitHub release.
   read from), plus the pilot's own events (`events.json` in the data
   folder). API `/api/event-catalog`, MCP tools `list_events`,
   `add_event`, `remove_event`.
+- The booklet of an event tour names the event on the cover with its
+  days and when the last leg lands, and says when the tour lands after
+  the event.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport
