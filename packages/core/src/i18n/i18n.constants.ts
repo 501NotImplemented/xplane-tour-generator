@@ -976,6 +976,7 @@ export const CommonKey = {
   airlinesTourSaved: 'airlines.tourSaved',
   airlinesTourOpen: 'airlines.tourOpen',
   shellAirlines: 'shell.airlines',
+  generatorEventArrivalChecked: 'generator.eventArrivalChecked',
   ferryBriefingTitle: 'ferryBriefing.title',
   ferryBriefingRoute: 'ferryBriefing.route',
   ferryBriefingLegs: 'ferryBriefing.legs',

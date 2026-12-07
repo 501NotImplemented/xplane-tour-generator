@@ -273,7 +273,8 @@
     "clearCustomsHint": "More realistic: a leg into another country (unless both are in the Schengen area) leaves from and lands at an airport of entry, with customs and border control. The generator adds one as a stop where needed. Lists of airports of entry: {{countries}}; elsewhere a border leg is only flagged.",
     "clearCustomsNone": "none yet",
     "warningCustomsMissing": "Leg {{leg}} crosses a border, but {{ident}} is not an airport of entry",
-    "warningCustomsNotCovered": "Leg {{leg}}: no list of airports of entry for {{country}}, so customs are not checked"
+    "warningCustomsNotCovered": "Leg {{leg}}: no list of airports of entry for {{country}}, so customs are not checked",
+    "eventArrivalChecked": "Arrival page and overflow airfields checked on {{date}}."
   },
   "tours": {
     "title": "Tours",

@@ -81,6 +81,11 @@ section becomes the notes of the GitHub release.
   section's figures. The main planning tools now carry a worked example
   each, and the planning skill covers the weather check, ferry flights
   and statistics.
+- Event catalog: AERO, SUN 'n FUN and AirVenture 2027 link the
+  organiser's page where the year's arrival procedure is published, with
+  the day it was checked; AERO's partner airfields (Mengen, Leutkirch,
+  Konstanz, Neuhausen ob Eck, Biberach) come first among the last leg's
+  alternates.
 
 ## 0.2.0
 

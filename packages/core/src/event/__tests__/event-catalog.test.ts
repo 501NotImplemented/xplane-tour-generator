@@ -33,6 +33,17 @@ describe('the event catalog', () => {
     expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b)));
   });
 
+  it('gives an arrival page or overflow airfields only with the day they were read', () => {
+    for (const event of EventCatalog) {
+      if (event.arrivalUrl === undefined && event.alternates === undefined) continue;
+      expect(event.arrivalCheckedOn, event.id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(event.startDate, event.id).toBeDefined();
+      for (const ident of event.alternates ?? []) expect(ident).not.toBe(event.ident);
+    }
+    const aero = EventCatalog.find((event) => event.id === 'aero-friedrichshafen-2027');
+    expect(aero?.alternates).toEqual(['EDTM', 'EDNL', 'EDTZ', 'EDSN', 'EDMB']);
+  });
+
   it('sorts every event, past ones too', () => {
     const ids = sortedEvents(EventCatalog).map((event) => event.id);
     expect(ids[0]).toBe('sun-n-fun-2027');
