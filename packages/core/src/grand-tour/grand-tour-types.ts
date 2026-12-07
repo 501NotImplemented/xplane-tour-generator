@@ -58,7 +58,12 @@ export interface GrandTourPlan {
   /** At the class's cruise speed, without taxi or climb. */
   readonly flightMinutes: number;
   /** Target airports by region code, for the area's overview. */
-  readonly regions: readonly { readonly code: string; readonly count: number }[];
+  readonly regions: readonly {
+    readonly code: string;
+    /** The region's name (OurAirports), when known. */
+    readonly name?: string | undefined;
+    readonly count: number;
+  }[];
 }
 
 export interface GrandStage {

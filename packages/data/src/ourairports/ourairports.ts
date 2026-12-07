@@ -54,7 +54,18 @@ export interface OurCountry {
 export interface OurAirportsSnapshot {
   /** Download date, YYYY-MM-DD. */
   readonly date: string;
-  readonly files: { readonly airports: string; readonly countries: string };
+  readonly files: {
+    readonly airports: string;
+    readonly countries: string;
+    /** regions.csv; snapshots made before it was added lack it. */
+    readonly regions?: string | undefined;
+  };
+}
+
+/** An ISO 3166-2 region ("UA-46") and its English name ("Lviv Oblast"). */
+export interface OurRegion {
+  readonly code: string;
+  readonly name: string;
 }
 
 /** Reads airports.csv; rows without a name or a usable position are left out. */
@@ -99,6 +110,12 @@ export function readOurCountries(csv: string): OurCountry[] {
       continent: row['continent'] ?? '',
       keywords: orNull(row['keywords']),
     }));
+}
+
+export function readOurRegions(csv: string): OurRegion[] {
+  return parseCsvRecords(csv)
+    .filter((row) => (row['code'] ?? '') !== '' && (row['name'] ?? '') !== '')
+    .map((row) => ({ code: row['code'] ?? '', name: row['name'] ?? '' }));
 }
 
 /** Number() reads an empty field as 0; a missing coordinate must not become the equator. */

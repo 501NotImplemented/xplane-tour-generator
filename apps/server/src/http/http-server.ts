@@ -98,6 +98,8 @@ export interface HttpServerServices {
     | 'generatorPool'
     | 'ourAirportsSnapshot'
   >;
+  /** Region names (OurAirports) for grand tours; absent: regions show their codes. */
+  readonly regionName?: (code: string) => string | undefined;
   /** The tour library (M5); absent: the tour endpoints answer 503. */
   readonly tours?: TourLibrary;
   /** X-Plane's `Output/FMS plans` folder, when X-Plane is known. */
@@ -212,6 +214,7 @@ export async function createHttpServer(services: HttpServerServices) {
         }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
     ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),
+    ...(services.regionName === undefined ? {} : { regionName: services.regionName }),
   });
   const app = Fastify({
     loggerInstance: services.logger,

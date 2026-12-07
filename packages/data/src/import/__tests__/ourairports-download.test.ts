@@ -4,7 +4,11 @@ import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { AirportDatabase } from '../../database/airport-database';
 import { OurAirportsDownload, downloadOurAirports, type FetchText } from '../ourairports-download';
-import { importOurAirports, newestOurAirportsDirectory } from '../ourairports-import';
+import {
+  importOurAirports,
+  newestOurAirportsDirectory,
+  readOurAirportsRegions,
+} from '../ourairports-import';
 
 let directory: string | undefined;
 let database: AirportDatabase | undefined;
@@ -35,8 +39,23 @@ function countriesCsv(rows: number): string {
   return `${lines.join('\n')}\n`;
 }
 
-function fakeFetch(airports: string, countries: string): FetchText {
-  return async (url) => (url.endsWith(OurAirportsDownload.airports) ? airports : countries);
+function regionsCsv(rows: number): string {
+  const lines = ['id,code,local_code,name,continent,iso_country,wikipedia_link,keywords'];
+  for (let i = 0; i < rows; i += 1) lines.push(`${i},C0-${i},${i},Region ${i},EU,C0,,`);
+  return `${lines.join('\n')}\n`;
+}
+
+function fakeFetch(
+  airports: string,
+  countries: string,
+  regions = regionsCsv(OurAirportsDownload.minimumRegions),
+): FetchText {
+  return async (url) =>
+    url.endsWith(OurAirportsDownload.airports)
+      ? airports
+      : url.endsWith(OurAirportsDownload.regions)
+        ? regions
+        : countries;
 }
 
 // The importer reads a snapshot of the smallest size a download accepts:
@@ -65,6 +84,7 @@ describe('downloadOurAirports', () => {
         snapshot: '2027-01-10',
         airports: OurAirportsDownload.minimumAirports,
       });
+      expect((await readOurAirportsRegions(target)).get('C0-1')).toBe('Region 1');
     },
   );
 
@@ -77,6 +97,15 @@ describe('downloadOurAirports', () => {
     await expect(
       downloadOurAirports(target, { fetch: fakeFetch('<html>Not found</html>', countriesCsv(1)) }),
     ).rejects.toThrow('lacks the columns');
+    await expect(
+      downloadOurAirports(target, {
+        fetch: fakeFetch(
+          airportsCsv(OurAirportsDownload.minimumAirports),
+          countriesCsv(300),
+          regionsCsv(5),
+        ),
+      }),
+    ).rejects.toThrow('has only 5 rows');
     expect(readFileSync(path.join(target, 'snapshot.json'), 'utf8')).toBe('{"date":"2026-12-04"}');
     expect(existsSync(path.join(target, 'airports.csv.gz'))).toBe(false);
   });

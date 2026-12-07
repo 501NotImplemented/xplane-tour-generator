@@ -822,6 +822,7 @@ export const CommonKey = {
   grandStatusPlanned: 'grand.statusPlanned',
   grandStatusRemaining: 'grand.statusRemaining',
   grandByRegion: 'grand.byRegion',
+  grandRegionUnknown: 'grand.regionUnknown',
   grandShowAll: 'grand.showAll',
   grandReplan: 'grand.replan',
   grandReplanHint: 'grand.replanHint',

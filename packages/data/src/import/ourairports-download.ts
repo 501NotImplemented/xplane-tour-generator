@@ -1,6 +1,6 @@
 /**
- * "Update from OurAirports": downloads the current airports.csv and
- * countries.csv into a folder of the application's own, as a snapshot
+ * "Update from OurAirports": downloads the current airports.csv,
+ * countries.csv and regions.csv into a folder of the application's own, as a snapshot
  * dated today (same layout as the shipped one in data/ourairports). The
  * next refresh imports whichever snapshot is newer.
  *
@@ -19,10 +19,13 @@ export const OurAirportsDownload = {
   baseUrl: 'https://davidmegginson.github.io/ourairports-data/',
   airports: 'airports.csv',
   countries: 'countries.csv',
+  regions: 'regions.csv',
   timeoutMs: 120_000,
   /** The real file has over 80,000 rows; far fewer means a broken download. */
   minimumAirports: 50_000,
   minimumCountries: 200,
+  /** The real file has nearly 4,000 rows. */
+  minimumRegions: 3_000,
 } as const;
 
 const AirportColumns = [
@@ -35,6 +38,7 @@ const AirportColumns = [
   'iso_country',
 ];
 const CountryColumns = ['code', 'name', 'continent'];
+const RegionColumns = ['code', 'name', 'iso_country'];
 const IsoDateLength = 10;
 const JsonIndent = 2;
 
@@ -53,9 +57,10 @@ export async function downloadOurAirports(
 ): Promise<OurAirportsSnapshot> {
   const get = options.fetch ?? fetchText;
   const signal = AbortSignal.timeout(OurAirportsDownload.timeoutMs);
-  const [airports, countries] = await Promise.all([
+  const [airports, countries, regions] = await Promise.all([
     get(OurAirportsDownload.baseUrl + OurAirportsDownload.airports, signal),
     get(OurAirportsDownload.baseUrl + OurAirportsDownload.countries, signal),
+    get(OurAirportsDownload.baseUrl + OurAirportsDownload.regions, signal),
   ]);
   check(
     airports,
@@ -69,12 +74,14 @@ export async function downloadOurAirports(
     CountryColumns,
     OurAirportsDownload.minimumCountries,
   );
+  check(regions, OurAirportsDownload.regions, RegionColumns, OurAirportsDownload.minimumRegions);
 
   const snapshot: OurAirportsSnapshot = {
     date: (options.today ?? new Date()).toISOString().slice(0, IsoDateLength),
     files: {
       airports: `${OurAirportsDownload.airports}.gz`,
       countries: `${OurAirportsDownload.countries}.gz`,
+      regions: `${OurAirportsDownload.regions}.gz`,
     },
   };
   await mkdir(directory, { recursive: true });
@@ -82,6 +89,7 @@ export async function downloadOurAirports(
   // leaves the previous snapshot.json, which only names files it already had.
   await replaceFile(path.join(directory, snapshot.files.airports), gzipSync(airports));
   await replaceFile(path.join(directory, snapshot.files.countries), gzipSync(countries));
+  await replaceFile(path.join(directory, `${OurAirportsDownload.regions}.gz`), gzipSync(regions));
   await replaceFile(
     path.join(directory, OurAirportsSnapshotFile),
     `${JSON.stringify({ ...snapshot, source: OurAirportsDownload.baseUrl }, null, JsonIndent)}\n`,

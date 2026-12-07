@@ -40,6 +40,8 @@ export interface GrandTourView {
   readonly counts: GrandTourCounts;
   readonly regions: readonly {
     readonly code: string;
+    /** The region's name (OurAirports), when known. */
+    readonly name?: string | undefined;
     readonly total: number;
     readonly visited: number;
   }[];
