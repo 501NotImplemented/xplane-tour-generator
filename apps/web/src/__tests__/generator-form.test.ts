@@ -18,6 +18,7 @@ import {
 import {
   DefaultGeneratorForm,
   eventOf,
+  flyInBases,
   isOwnEvent,
   ownEventOf,
   withCatalogEvent,
@@ -292,5 +293,12 @@ describe('calendar events in the form', () => {
     expect(isOwnEvent({ ...byId('farnborough'), id: '00000000-0000-4000-8000-000000000001' })).toBe(
       true,
     );
+  });
+});
+
+describe('fly-in bases', () => {
+  it('splits by spaces and commas, upper-cases and keeps each once', () => {
+    expect(flyInBases(' ukll, EPRZ;lzkz  ukll ')).toEqual(['UKLL', 'EPRZ', 'LZKZ']);
+    expect(flyInBases('')).toEqual([]);
   });
 });

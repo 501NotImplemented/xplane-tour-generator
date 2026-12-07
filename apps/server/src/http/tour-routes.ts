@@ -13,6 +13,7 @@ import {
   GrandTourIdInput,
   AddEventInput,
   EventIdInput,
+  PlanFlyInInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -284,6 +285,14 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       EventIdInput,
       (request) => request.params,
       (input) => api.removeEvent(input),
+    ),
+  );
+  app.post(
+    ApiPath.flyIn,
+    handle(
+      PlanFlyInInput,
+      (request) => request.body,
+      (input) => api.planFlyIn(input),
     ),
   );
   app.get(ApiPath.grandTours, async () => api.listGrandTours());

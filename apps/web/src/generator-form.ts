@@ -246,6 +246,15 @@ export function ownEventOf(
   };
 }
 
+/** The bases of a fly-in group as typed: idents split by spaces or commas, each once. */
+export function flyInBases(text: string): string[] {
+  const idents = text
+    .split(/[\s,;]+/u)
+    .map((ident) => ident.trim().toUpperCase())
+    .filter((ident) => ident !== '');
+  return [...new Set(idents)];
+}
+
 /** An event the pilot added, not one of the built-in catalog. */
 export function isOwnEvent(event: CatalogEvent): boolean {
   return !EventCatalog.some((entry) => entry.id === event.id);
