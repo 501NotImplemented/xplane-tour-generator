@@ -1,14 +1,22 @@
 /**
- * A tour from Little Navmap plans: the user picks `.lnmpln` files (one leg
- * each), puts them in the order they are flown, chooses the aircraft class,
- * and the server works the route out again.
+ * A tour from flight plan files: the user picks Little Navmap `.lnmpln`,
+ * X-Plane `.fms` or GPX files (one leg each), puts them in the order they
+ * are flown, chooses the aircraft class, and the server works the route out
+ * again.
  */
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AircraftClassId, CommonKey, LnmplnFormat, TourLimit, type Tour } from '@xtour/core';
+import {
+  AircraftClassId,
+  CommonKey,
+  PlanFileExtensions,
+  PlanFileMaxBytes,
+  TourLimit,
+  type Tour,
+} from '@xtour/core';
+import { AircraftClassSelect } from './AircraftClassSelect';
 import { api, type ImportWarning } from './api-client';
 import { errorText } from './error-text';
-import { AircraftClassKeys } from './generator-form';
 
 interface PickedPlan {
   readonly name: string;
@@ -29,7 +37,7 @@ export function LittleNavmapImport({
   const [busy, setBusy] = useState(false);
 
   const pick = async (files: readonly File[]): Promise<void> => {
-    const tooLarge = files.find((file) => file.size > LnmplnFormat.maxBytes);
+    const tooLarge = files.find((file) => file.size > PlanFileMaxBytes);
     if (tooLarge !== undefined) {
       onError(t(CommonKey.lnmImportTooLarge, { file: tooLarge.name }));
       return;
@@ -76,7 +84,7 @@ export function LittleNavmapImport({
         {t(CommonKey.lnmImport)}
         <input
           type="file"
-          accept={LnmplnFormat.extension}
+          accept={PlanFileExtensions.join(',')}
           multiple
           onChange={(event) => {
             const files = [...(event.target.files ?? [])];
@@ -119,19 +127,7 @@ export function LittleNavmapImport({
               </li>
             ))}
           </ol>
-          <label>
-            {t(CommonKey.generatorAircraft)}{' '}
-            <select
-              value={aircraftClass}
-              onChange={(event) => setAircraftClass(event.target.value as AircraftClassId)}
-            >
-              {Object.values(AircraftClassId).map((id) => (
-                <option key={id} value={id}>
-                  {t(AircraftClassKeys[id])}
-                </option>
-              ))}
-            </select>
-          </label>{' '}
+          <AircraftClassSelect value={aircraftClass} onChange={setAircraftClass} />{' '}
           <label>
             {t(CommonKey.lnmImportName)}{' '}
             <input

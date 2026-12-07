@@ -8,6 +8,7 @@
  * an edit or an import recalculates them by the same rule (route-builder.ts).
  */
 import type { AircraftClass, AircraftClassId } from '../generator/generator.constants';
+import type { HybridSection } from '../generator/hybrid';
 import type {
   GeneratorRequest,
   RouteLeg,
@@ -104,6 +105,12 @@ export interface TourRules {
     readonly icaoTypes: readonly string[];
     readonly maxMtowKg: number | null;
   } | null;
+  /**
+   * Clear customs at the border: a leg into another country (both not in
+   * Schengen) leaves from and lands at an airport of entry (customs.ts).
+   * Absent in older tours: off.
+   */
+  readonly customs?: boolean | undefined;
 }
 
 /** What a route is recalculated against after an edit. */
@@ -179,6 +186,22 @@ export interface TourBriefing {
   readonly text: string;
 }
 
+/**
+ * Scenery the author recommends or requires for the tour (plan, section
+ * 12, "recommended scenery"): a link to where it is had, never the files.
+ */
+export interface TourScenery {
+  readonly name: string;
+  /** Its page: the Scenery Gateway, the forum's download, a shop. */
+  readonly url: string;
+  /** The airport it is for; null: a region, a mesh, a library. */
+  readonly ident: string | null;
+  /** Bought rather than free. */
+  readonly payware: boolean;
+  /** The tour is not flown as meant without it; false: recommended. */
+  readonly required: boolean;
+}
+
 export interface Tour {
   readonly schemaVersion: typeof TourFormat.schemaVersion;
   /** UUID; stays the same across edits and versions. */
@@ -208,6 +231,10 @@ export interface Tour {
     readonly rank: number;
     /** The route was changed after it was generated. */
     readonly edited: boolean;
+    /** A hybrid: the pieces of the candidates it was joined from. */
+    readonly hybrid?: readonly HybridSection[] | undefined;
+    /** The other runs a hybrid's pieces came from: run 1 is the first. */
+    readonly hybridRequests?: readonly GeneratorRequest[] | undefined;
   } | null;
   /** Ordered; a loop ends with its departure again (role "return"). */
   readonly stops: readonly TourStop[];
@@ -215,8 +242,18 @@ export interface Tour {
   readonly rules: TourRules;
   /** Reserved (section 9). */
   readonly sideLoops: readonly unknown[];
-  /** Event Destination tours (reserved). */
-  readonly event: { readonly name: string; readonly url: string | null } | null;
+  /**
+   * Event Destination tours (event.ts): the event flown to; the dates are
+   * absent in tours made before they were kept.
+   */
+  readonly event: {
+    readonly name: string;
+    readonly url: string | null;
+    readonly startDate?: string | undefined;
+    readonly endDate?: string | undefined;
+    /** The year's arrival procedure, a link (TourEvent). */
+    readonly arrivalUrl?: string | undefined;
+  } | null;
   readonly totals: {
     readonly totalNm: number;
     readonly flightMinutes: number;
@@ -232,6 +269,8 @@ export interface Tour {
   readonly cover?: TourCover | null | undefined;
   /** Briefings by language code ("en", "uk"); absent in older tours. */
   readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
+  /** Scenery the author recommends or requires; absent in older tours. */
+  readonly scenery?: readonly TourScenery[] | undefined;
   /** The author's test flights; never in a package. */
   readonly testFly?: TestFlight | null | undefined;
   /**

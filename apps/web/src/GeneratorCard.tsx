@@ -8,7 +8,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
-  AircraftClassId,
   AircraftClasses,
   CommonKey,
   GeneratorLimit,
@@ -23,6 +22,9 @@ import {
   type RouteCandidate,
   type TestPresetId,
 } from '@xtour/core';
+import { AircraftClassSelect } from './AircraftClassSelect';
+import { EventPicker } from './EventPicker';
+import { FlyInGroup } from './FlyInGroup';
 import { api } from './api-client';
 import {
   PersonalFeatures,
@@ -34,7 +36,6 @@ import {
 } from './personal';
 import { errorText } from './error-text';
 import {
-  AircraftClassKeys,
   DefaultGeneratorForm,
   PresetKeys,
   fromPreset,
@@ -46,29 +47,44 @@ import {
   withRequest,
   warningText,
   withAircraftClass,
+  withCatalogEvent,
   type GeneratorForm,
   candidateKey,
   defaultTourDescription,
   defaultTourName,
+  customsHint,
 } from './generator-form';
+import { HybridBuilder } from './HybridBuilder';
+import { hybridCandidateCount, hybridRuns, runKey, withRun } from './hybrid-view';
 import { LegTable } from './LegTable';
 import { formatUtc, tourDescription } from './route-description';
+import type { DrawnRoute } from './map/route-layers';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
 const ReducedMotion = '(prefers-reduced-motion: reduce)';
 
+/** A candidate on the map, with the countries the request kept it to outlined. */
+export function shownCandidate(
+  candidate: RouteCandidate | undefined,
+  request: Pick<GeneratorRequest, 'countries'>,
+): DrawnRoute | undefined {
+  return candidate === undefined ? undefined : { ...candidate, areas: request.countries ?? [] };
+}
+
 export function GeneratorCard({
   onSelect,
   onSaved,
 }: {
-  onSelect: (candidate: RouteCandidate | undefined) => void;
+  onSelect: (route: DrawnRoute | undefined) => void;
   onSaved: (tour: Tour) => void;
 }) {
   const { t, i18n } = useTranslation();
   const [form, setForm] = useState<GeneratorForm>(DefaultGeneratorForm);
   const [preset, setPreset] = useState<TestPresetId | ''>('');
   const [result, setResult] = useState<GeneratorResult>();
+  // Runs of this session, newest first, to go back to (candidate history).
+  const [runs, setRuns] = useState<GeneratorResult[]>([]);
   // Kept here, not taken from the map: the map also shows opened tours.
   const [chosen, setChosen] = useState(0);
   const [busy, setBusy] = useState(false);
@@ -123,8 +139,9 @@ export function GeneratorCard({
         toRequestBody(request, departure?.isoCountry, visited, preferred),
       );
       setResult(next);
+      setRuns((current) => withRun(current, next));
       setChosen(0);
-      onSelect(next.candidates[0]);
+      onSelect(shownCandidate(next.candidates[0], next.request));
       // The routes come below the form: bring the best one into view.
       requestAnimationFrame(() =>
         results.current?.scrollIntoView({
@@ -159,8 +176,9 @@ export function GeneratorCard({
       setForm(withRequest(form, next.request));
       setPreset('');
       setResult(next);
+      setRuns((current) => withRun(current, next));
       setChosen(0);
-      onSelect(next.candidates[0]);
+      onSelect(shownCandidate(next.candidates[0], next.request));
       requestAnimationFrame(() =>
         results.current?.scrollIntoView({
           behavior: window.matchMedia(ReducedMotion).matches ? 'auto' : 'smooth',
@@ -273,6 +291,59 @@ export function GeneratorCard({
             />
           </label>
         )}
+        {pointToPoint && (
+          <details className="generator-event" open={form.eventName !== ''}>
+            <summary title={t(CommonKey.generatorEventHint)}>{t(CommonKey.generatorEvent)}</summary>
+            <p className="muted small">{t(CommonKey.generatorEventHint)}</p>
+            <EventPicker form={form} onPick={(event) => setForm(withCatalogEvent(form, event))} />
+            <label>
+              {t(CommonKey.generatorEventName)}{' '}
+              <input
+                value={form.eventName}
+                maxLength={TourLimit.maxNameLength}
+                onChange={(event) => update({ eventName: event.target.value })}
+              />
+            </label>{' '}
+            <label>
+              {t(CommonKey.generatorEventStart)}{' '}
+              <input
+                type="date"
+                required={form.eventName.trim() !== ''}
+                value={form.eventStart}
+                onChange={(event) => update({ eventStart: event.target.value })}
+              />
+            </label>{' '}
+            <label>
+              {t(CommonKey.generatorEventEnd)}{' '}
+              <input
+                type="date"
+                required={form.eventName.trim() !== ''}
+                min={form.eventStart}
+                value={form.eventEnd}
+                onChange={(event) => update({ eventEnd: event.target.value })}
+              />
+            </label>{' '}
+            <label>
+              {t(CommonKey.generatorEventUrl)}{' '}
+              <input
+                type="url"
+                placeholder="https://"
+                value={form.eventUrl}
+                onChange={(event) => update({ eventUrl: event.target.value })}
+              />
+            </label>
+            <label>
+              {t(CommonKey.generatorEventArrival)}{' '}
+              <input
+                type="url"
+                placeholder="https://"
+                value={form.eventArrivalUrl}
+                onChange={(event) => update({ eventArrivalUrl: event.target.value })}
+              />
+            </label>
+            <FlyInGroup form={form} />
+          </details>
+        )}
         <label>
           {t(hub ? CommonKey.generatorSpokes : CommonKey.generatorStops)}{' '}
           <input
@@ -295,21 +366,10 @@ export function GeneratorCard({
             />
           </label>
         )}
-        <label className="aircraft-field">
-          {t(CommonKey.generatorAircraft)}{' '}
-          <select
-            value={form.aircraftClass}
-            onChange={(event) =>
-              setForm(withAircraftClass(form, event.target.value as AircraftClassId))
-            }
-          >
-            {Object.values(AircraftClassId).map((id) => (
-              <option key={id} value={id}>
-                {t(AircraftClassKeys[id])}
-              </option>
-            ))}
-          </select>
-        </label>
+        <AircraftClassSelect
+          value={form.aircraftClass}
+          onChange={(id) => setForm(withAircraftClass(form, id))}
+        />
         <label title={t(CommonKey.generatorPlannedAtHint)}>
           {t(CommonKey.generatorPlannedAt)}{' '}
           <input
@@ -355,6 +415,14 @@ export function GeneratorCard({
         {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
         {checkbox('allowMilitary', CommonKey.generatorAllowMilitary)}
         {checkbox('sameCountry', CommonKey.generatorSameCountry)}
+        <label title={customsHint(t, i18n.language)}>
+          <input
+            type="checkbox"
+            checked={form.clearCustoms}
+            onChange={(event) => update({ clearCustoms: event.target.checked })}
+          />{' '}
+          {t(CommonKey.generatorClearCustoms)}
+        </label>
         {checkbox(
           'avoidVisited',
           CommonKey.generatorAvoidVisited,
@@ -396,6 +464,35 @@ export function GeneratorCard({
       </form>
 
       <div ref={results} className="generator-results" />
+      {runs.length > 1 && result && (
+        <label className="generator-runs">
+          {t(CommonKey.generatorRunsTitle)}{' '}
+          <select
+            value={runKey(result)}
+            onChange={(event) => {
+              const run = runs.find((entry) => runKey(entry) === event.target.value);
+              if (run === undefined) return;
+              setResult(run);
+              setChosen(0);
+              onSelect(shownCandidate(run.candidates[0], run.request));
+            }}
+          >
+            {!runs.some((entry) => runKey(entry) === runKey(result)) && (
+              <option value={runKey(result)}>—</option>
+            )}
+            {runs.map((run) => (
+              <option key={runKey(run)} value={runKey(run)}>
+                {t(CommonKey.generatorRunsItem, {
+                  route: (run.candidates[0]?.airports ?? [])
+                    .map((airport) => airport.ident)
+                    .join(' '),
+                  seed: run.request.seed,
+                })}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       {error && <p className="error">{t(CommonKey.generatorFailed, { error })}</p>}
       {result?.problem && <p className="error">{t(problemKey(result.problem))}</p>}
       {result && (
@@ -430,13 +527,24 @@ export function GeneratorCard({
               selected={index === chosen}
               onSelect={() => {
                 setChosen(index);
-                onSelect(candidate);
+                onSelect(shownCandidate(candidate, result.request));
               }}
               onSaved={onSaved}
             />
           ))}
         </ol>
       )}
+      {result &&
+        result.candidates.length > 0 &&
+        hybridCandidateCount(hybridRuns(result, runs)) > 1 && (
+          <HybridBuilder
+            // A new run starts the pieces afresh.
+            key={runKey(result)}
+            runs={hybridRuns(result, runs)}
+            onShow={onSelect}
+            onSaved={onSaved}
+          />
+        )}
     </section>
   );
 }

@@ -10,10 +10,14 @@ import {
   DiversionCredit,
   FlightRules,
   LegOrder,
+  needsCustoms,
   RuleLimit,
+  StopClassification,
   type DiversionRule,
   type TourLeg,
   type TourRules,
+  type Tour,
+  type TourStop,
   type TourWaypoint,
   WaypointAction,
 } from '@xtour/core';
@@ -116,6 +120,7 @@ export function tourRuleLines(rules: TourRules, locale: string): RuleLine[] {
       });
     }
   }
+  if (rules.customs === true) lines.push({ key: CommonKey.rulesCustoms });
   return lines;
 }
 
@@ -127,10 +132,64 @@ const waypointText = (waypoint: TourWaypoint, locale: string): string => {
   return `${name} (${number(waypoint.radiusNm ?? RuleLimit.waypointRadiusNm, locale)} NM)`;
 };
 
-/** What one leg adds to the tour's rules; empty when it adds nothing. */
-export function legRuleLines(leg: TourLeg, locale: string): RuleLine[] {
-  const rules = leg.rules ?? {};
+/** A country code in the UI language ("PL" → "Poland"); the code when unknown. */
+export function countryName(code: string, locale: string): string {
+  try {
+    return new Intl.DisplayNames([locale], { type: 'region', fallback: 'code' }).of(code) ?? code;
+  } catch {
+    return code;
+  }
+}
+
+/** The leg's airports, when the tour clears customs at the border. */
+export interface LegCustoms {
+  readonly from: TourStop;
+  readonly to: TourStop;
+}
+
+/** A leg's airports for legRuleLines, or undefined when the tour does not clear customs. */
+export function legCustoms(
+  tour: Pick<Tour, 'rules' | 'stops'>,
+  index: number,
+): LegCustoms | undefined {
+  const from = tour.stops[index];
+  const to = tour.stops[index + 1];
+  return tour.rules.customs === true && from !== undefined && to !== undefined
+    ? { from, to }
+    : undefined;
+}
+
+/**
+ * Clear customs: why the leg's destination is a customs stop, and what a
+ * leg across a border asks for.
+ */
+function customsLines(leg: TourLeg, customs: LegCustoms, locale: string): RuleLine[] {
   const lines: RuleLine[] = [];
+  const { from, to } = customs;
+  if (to.classification === StopClassification.customs) {
+    lines.push({ key: CommonKey.rulesCustomsStop, values: { ident: to.ident } });
+  }
+  if (needsCustoms(from.isoCountry, to.isoCountry, new Date(leg.departAt))) {
+    lines.push({
+      key: CommonKey.rulesCustomsLeg,
+      values: {
+        fromCountry: countryName(from.isoCountry ?? '', locale),
+        toCountry: countryName(to.isoCountry ?? '', locale),
+        from: from.ident,
+        to: to.ident,
+      },
+    });
+  }
+  return lines;
+}
+
+/**
+ * What one leg adds to the tour's rules; empty when it adds nothing.
+ * `customs`: the leg's airports, when the tour clears customs.
+ */
+export function legRuleLines(leg: TourLeg, locale: string, customs?: LegCustoms): RuleLine[] {
+  const rules = leg.rules ?? {};
+  const lines: RuleLine[] = customs === undefined ? [] : customsLines(leg, customs, locale);
   const band = rules.altitudeBand;
   if (band !== undefined && (band.minFeet !== null || band.maxFeet !== null)) {
     const min = band.minFeet === null ? undefined : number(band.minFeet, locale);

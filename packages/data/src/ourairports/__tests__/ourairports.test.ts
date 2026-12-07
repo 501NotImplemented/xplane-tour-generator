@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { readOurAirports, readOurCountries } from '../ourairports';
+import { readOurAirports, readOurCountries, readOurRegions } from '../ourairports';
 
 const header =
   '"id","ident","type","name","latitude_deg","longitude_deg","elevation_ft","continent","iso_country","iso_region","municipality","scheduled_service","icao_code","iata_code","gps_code","local_code","home_link","wikipedia_link","keywords"';
@@ -40,6 +40,20 @@ describe('readOurCountries', () => {
 `;
     expect(readOurCountries(csv)).toEqual([
       { code: 'UA', name: 'Ukraine', continent: 'EU', keywords: 'Аеропорти України' },
+    ]);
+  });
+});
+
+describe('readOurRegions', () => {
+  it('reads region codes and names, leaving out rows without a name', () => {
+    const csv = `"id","code","local_code","name","continent","iso_country","wikipedia_link","keywords"
+1,"UA-46",46,"Lviv Oblast","EU","UA","",""
+2,"UA-99",99,"","EU","UA","",""
+3,"UA-U-A","U-A","(unassigned)","EU","UA","",""
+`;
+    expect(readOurRegions(csv)).toEqual([
+      { code: 'UA-46', name: 'Lviv Oblast' },
+      { code: 'UA-U-A', name: '(unassigned)' },
     ]);
   });
 });

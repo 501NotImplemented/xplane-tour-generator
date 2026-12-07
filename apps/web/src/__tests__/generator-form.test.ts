@@ -4,6 +4,7 @@ import {
   AircraftClassId,
   AircraftClasses,
   CommonKey,
+  EventCatalog,
   GeneratorProblem,
   LandingSource,
   RouteTopology,
@@ -16,6 +17,11 @@ import {
 } from '@xtour/core';
 import {
   DefaultGeneratorForm,
+  eventOf,
+  flyInBases,
+  isOwnEvent,
+  ownEventOf,
+  withCatalogEvent,
   candidateKey,
   defaultTourDescription,
   defaultTourName,
@@ -26,6 +32,7 @@ import {
   toRequestBody,
   warningText,
   withAircraftClass,
+  withRequest,
 } from '../generator-form';
 
 const t = ((key: string, values?: Record<string, unknown>) =>
@@ -73,7 +80,21 @@ describe('generator form', () => {
       avoidHubs: true,
       allowClosed: false,
       allowMilitary: false,
+      clearCustoms: true,
     });
+  });
+
+  it('clears customs by default and keeps the choice of a request that has none', () => {
+    expect(DefaultGeneratorForm.clearCustoms).toBe(true);
+    const off = { ...DefaultGeneratorForm, clearCustoms: false };
+    expect(toRequestBody(off, null).clearCustoms).toBe(false);
+    const body: Record<string, unknown> = { ...toRequestBody(off, null) };
+    delete body.clearCustoms;
+    const request = { ...body, seed: 1, plannedAt: '2027-05-01T08:00:00Z' } as GeneratorRequest;
+    // A surprise's request names no customs choice: the form keeps its own.
+    expect(withRequest(DefaultGeneratorForm, request).clearCustoms).toBe(true);
+    expect(withRequest(off, request).clearCustoms).toBe(false);
+    expect(withRequest(off, { ...request, clearCustoms: true }).clearCustoms).toBe(true);
   });
 
   it('sends the destination, the departure country and the seed when asked', () => {
@@ -223,5 +244,77 @@ describe('saving a candidate', () => {
     expect(candidateKey(request, first, 0)).not.toBe(
       candidateKey({ ...request, seed: 2 }, first, 0),
     );
+  });
+});
+
+describe('an event to fly to', () => {
+  const form = {
+    ...DefaultGeneratorForm,
+    eventName: ' Grid fly-in ',
+    eventStart: '2027-07-20',
+    eventEnd: '2027-07-26',
+    eventUrl: '',
+  };
+
+  it('goes into the request only with a name and both dates', () => {
+    expect(eventOf(form)).toEqual({
+      event: { name: 'Grid fly-in', url: null, startDate: '2027-07-20', endDate: '2027-07-26' },
+    });
+    expect(eventOf({ ...form, eventEnd: '' })).toEqual({});
+    expect(eventOf({ ...form, eventName: ' ' })).toEqual({});
+  });
+});
+
+describe('calendar events in the form', () => {
+  const byId = (id: string) => {
+    const event = EventCatalog.find((entry) => entry.id === id);
+    if (event === undefined) throw new Error(id);
+    return event;
+  };
+
+  it('fills the destination, name, website and dates; clears dates not published', () => {
+    const dated = withCatalogEvent(DefaultGeneratorForm, byId('airventure-2027'));
+    expect(dated).toMatchObject({
+      destination: 'KOSH',
+      eventName: 'EAA AirVenture Oshkosh',
+      eventStart: '2027-07-26',
+      eventEnd: '2027-08-01',
+    });
+    const undated = withCatalogEvent(dated, byId('farnborough'));
+    expect(undated).toMatchObject({ destination: 'EGLF', eventStart: '', eventEnd: '' });
+    expect(eventOf(undated)).toEqual({});
+  });
+
+  it('keeps the event in the form as an own event, and tells own from built-in', () => {
+    expect(ownEventOf(DefaultGeneratorForm)).toBeUndefined();
+    const form = { ...withCatalogEvent(DefaultGeneratorForm, byId('farnborough')), eventUrl: '' };
+    expect(ownEventOf(form)).toEqual({ name: 'Farnborough International Airshow', ident: 'EGLF' });
+    expect(isOwnEvent(byId('farnborough'))).toBe(false);
+    expect(isOwnEvent({ ...byId('farnborough'), id: '00000000-0000-4000-8000-000000000001' })).toBe(
+      true,
+    );
+  });
+});
+
+describe('fly-in bases', () => {
+  it('splits by spaces and commas, upper-cases and keeps each once', () => {
+    expect(flyInBases(' ukll, EPRZ;lzkz  ukll ')).toEqual(['UKLL', 'EPRZ', 'LZKZ']);
+    expect(flyInBases('')).toEqual([]);
+  });
+});
+
+describe('the arrival procedure link', () => {
+  it('goes into the request only when given', () => {
+    const form = {
+      ...DefaultGeneratorForm,
+      destination: 'KOSH',
+      eventName: 'AirVenture',
+      eventStart: '2027-07-26',
+      eventEnd: '2027-08-01',
+    };
+    expect(eventOf(form).event?.arrivalUrl).toBeUndefined();
+    expect(
+      eventOf({ ...form, eventArrivalUrl: ' https://example.org/notam ' }).event?.arrivalUrl,
+    ).toBe('https://example.org/notam');
   });
 });

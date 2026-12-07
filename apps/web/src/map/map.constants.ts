@@ -67,6 +67,25 @@ export const MapColor = {
   /** A grand tour's targets: visited, and still to visit (planned ones take the route colour). */
   targetVisited: '#2f9e44',
   targetRemaining: '#8a96a3',
+  /** The country or region a route is limited to (area-layers.ts). */
+  areaLimit: '#7c2d12',
+  /** An area being drawn for a grand tour (draw-layers.ts). */
+  drawnArea: '#b7791f',
+} as const;
+
+/** An area being drawn on the map. */
+export const DrawStyle = {
+  fillOpacity: 0.15,
+  lineWidth: 2.4,
+  cornerRadius: 5,
+  cornerStroke: 2,
+} as const;
+
+/** The area a route is limited to, on the map. */
+export const AreaStyle = {
+  fillOpacity: 0.12,
+  lineWidth: 2.4,
+  dash: [3, 1.5] as readonly number[],
 } as const;
 
 /** What an opened leg passes, on the map. */
@@ -143,3 +162,27 @@ export const MapLabel = {
   identOffset: [0.7, 0] as [number, number],
   haloWidth: 1.4,
 } as const;
+
+/** The map's frame-rate check (frame-rate.ts). */
+export const FrameRateCheck = {
+  /** The plan's target, frames a second. */
+  targetFps: 50,
+  /** The slow figure: the frame time 95 % of the frames are faster than. */
+  slowShare: 0.95,
+} as const;
+
+interface CameraStep {
+  readonly center: readonly [number, number];
+  readonly zoom: number;
+  readonly durationMs: number;
+}
+
+/** Europe, across to the United States (most airports), into Chicago and New York, out again. */
+export const FrameRatePath: readonly CameraStep[] = [
+  { center: [15, 50], zoom: 2, durationMs: 0 },
+  { center: [15, 50], zoom: 5, durationMs: 2000 },
+  { center: [-90, 40], zoom: 4, durationMs: 3000 },
+  { center: [-87.9, 41.9], zoom: 8, durationMs: 2000 },
+  { center: [-74, 40.7], zoom: 8, durationMs: 2000 },
+  { center: [0, 30], zoom: 2, durationMs: 2000 },
+];

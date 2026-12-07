@@ -4,12 +4,21 @@
  * and writes candidates: routes with their legs, alternates, warnings and a
  * score that shows its parts.
  */
-import type { AircraftClassId, RouteTopology, StopSurface } from './generator.constants';
+import type { TourEvent } from '../event/event';
+import type {
+  AircraftClassId,
+  RouteTopology,
+  RunwayKindName,
+  ScoreWeights,
+  StopSurface,
+} from './generator.constants';
 
 export interface GeneratorRunway {
   readonly lengthMeters: number;
   /** apt.dat surface: asphalt, concrete, grass, dirt, gravel, water, ... */
   readonly surface: string;
+  /** land, water or helipad; absent: land. */
+  readonly kind?: RunwayKindName;
 }
 
 export interface GeneratorAirport {
@@ -35,7 +44,7 @@ export interface GeneratorAirport {
   readonly military: boolean;
   /** Field elevation from apt.dat, feet (for flight plans). */
   readonly elevationFeet?: number;
-  /** Land and water runways; helipads left out. */
+  /** Land and water runways and helipads. */
   readonly runways: readonly GeneratorRunway[];
 }
 
@@ -44,6 +53,11 @@ export interface GeneratorRequest {
   readonly departure: string;
   /** Point-to-point only. */
   readonly destination?: string;
+  /**
+   * An event at the destination (event.ts): the tour is planned to land
+   * before its first day and is an Event Destination tour.
+   */
+  readonly event?: TourEvent | undefined;
   /**
    * Intermediate stops (point-to-point), stops before returning (radial
    * loop), or the number of spokes (hub and spoke).
@@ -87,6 +101,14 @@ export interface GeneratorRequest {
   readonly stopSurface?: StopSurface;
   /** Stops only at airports with installed custom scenery. */
   readonly sceneryOnly?: boolean;
+  /**
+   * Clear customs at the border: a leg into another country (both not in
+   * Schengen) leaves from and lands at an airport of entry, put in as a
+   * stop where needed (customs.ts). Absent: off.
+   */
+  readonly clearCustoms?: boolean;
+  /** The user's weights of the score's parts; absent: balanced. */
+  readonly scoreWeights?: ScoreWeights;
   readonly candidates?: number;
   readonly seed: number;
   /** Planned departure of the first leg, ISO 8601 UTC: daylight and magnetic variation. */
@@ -117,6 +139,10 @@ export const WarningCode = {
   legTooShort: 'leg-too-short',
   /** A stop in a country whose airspace is closed to civil flights: fly it in the simulator only. */
   simulationOnly: 'simulation-only',
+  /** Clear customs: a border leg's airport (`ident`) is not an airport of entry. */
+  customsMissing: 'customs-missing',
+  /** Clear customs: a border leg's country (`ident`) has no list of airports of entry. */
+  customsNotCovered: 'customs-not-covered',
 } as const;
 export type WarningCode = (typeof WarningCode)[keyof typeof WarningCode];
 

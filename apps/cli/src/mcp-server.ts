@@ -15,9 +15,14 @@ import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js';
 import {
   ApiError,
   ApiLimit,
+  ComposeHybridInput,
   CopyTourInput,
+  SaveHybridTourInput,
   CreateGrandTourInput,
   GrandTourIdInput,
+  AddEventInput,
+  EventIdInput,
+  PlanFlyInInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -40,19 +45,22 @@ import {
   TourIdInput,
   UpdateTourInput,
   type GenerateCandidatesResult,
+  type HybridResult,
   type SeriesPreview,
   type TourApi,
 } from '@xtour/api';
 import {
   Application,
-  LnmplnFormat,
+  customsCoverage,
+  PlanFileMaxBytes,
   TourLimit,
   type GeneratorAirport,
+  SeriesPresets,
   type GrandTourView,
   type RouteCandidate,
   type Tour,
 } from '@xtour/core';
-import { Instructions, McpServerName, ToolName } from './cli.constants';
+import { AuthoringGuide, Instructions, McpServerName, ToolName } from './cli.constants';
 
 const reading = { readOnlyHint: true, openWorldHint: false } as const;
 const writing = { readOnlyHint: false, destructiveHint: false, idempotentHint: false } as const;
@@ -72,7 +80,7 @@ const ImportLnmplnFilesInput = ImportLnmplnInput.omit({ plans: true }).extend({
     .array(z.string().min(1).max(ApiLimit.maxFileNameLength))
     .min(1)
     .max(TourLimit.maxStops)
-    .describe('Paths of .lnmpln files, one leg each, in the order they are flown'),
+    .describe('Paths of .lnmpln, .fms or .gpx files, one leg each, in the order they are flown'),
 });
 
 export interface McpServerOptions {
@@ -138,6 +146,106 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: reading,
     },
     (input) => answer(() => slim(api.surprise(input))),
+  );
+
+  server.registerTool(
+    ToolName.composeHybrid,
+    {
+      title: 'Compose a hybrid',
+      description:
+        'Joins pieces of candidates into one route (Hybrid Tour Builder): each piece is a ' +
+        'candidate rank and the indexes of its first and last airport (0 is the departure). ' +
+        'Pieces may come from other runs of the same aircraft class: list their requests in ' +
+        'otherRequests and give the piece run 1, 2, … (0 or none is request). Pieces that ' +
+        'do not meet are joined by a direct leg, a loop comes back to its base. Returns the ' +
+        'route built and scored like the candidates of request, notes on joins and repeated ' +
+        'stops, and the scores of the candidates used, to compare. Pass every request ' +
+        'exactly as generate_candidates returned it.',
+      inputSchema: ComposeHybridInput,
+      annotations: reading,
+    },
+    (input) => answer(() => slimHybrid(api.composeHybrid(input))),
+  );
+
+  server.registerTool(
+    ToolName.saveHybridTour,
+    {
+      title: 'Save a hybrid tour',
+      description:
+        'Saves the route compose_hybrid gives for the same requests and pieces as a new ' +
+        'tour; never overwrites. The tour remembers its pieces and the other runs.',
+      inputSchema: SaveHybridTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => brief((await api.saveHybridTour(input)).tour)),
+  );
+
+  server.registerTool(
+    ToolName.getPresets,
+    {
+      title: 'Get presets',
+      description:
+        'The built-in test tours as generation requests (Alaska in winter and on floats, ' +
+        'Ukrainian An-2 airfields, around Frankfurt): to run as they are or to adapt.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answer(() => api.getPresets()),
+  );
+
+  server.registerTool(
+    ToolName.getRouteWarnings,
+    {
+      title: 'Get route warnings',
+      description:
+        "A saved tour's route warnings: legs without alternates, legs too long or too " +
+        'short for the aircraft, VFR legs after dark, hubs, closed or military airports, ' +
+        'simulation-only airspace. Each warning names its leg (from 0) or airport.',
+      inputSchema: TourIdInput,
+      annotations: reading,
+    },
+    (input) => answerLater(() => api.routeWarnings(input)),
+  );
+
+  server.registerTool(
+    ToolName.getLogbookStats,
+    {
+      title: 'Get logbook stats',
+      description:
+        "Airports the pilot has visited (X-Plane's logbooks and flights the application " +
+        'recorded), their number, the last landing and the logbook lines. Pass visited as ' +
+        "avoided to generate_candidates for 'only airports I have not been to'.",
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(() => api.logbookStats()),
+  );
+
+  server.registerTool(
+    ToolName.authoringGuide,
+    {
+      title: 'Authoring guide',
+      description:
+        'How to make a tour ready to share: name and author, briefings with airport ' +
+        'fact references, rules, scenery, the check before publishing and the export.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => json({ guide: AuthoringGuide }),
+  );
+
+  server.registerTool(
+    ToolName.listCustomsCountries,
+    {
+      title: 'List customs countries',
+      description:
+        'What the "clear customs" rule (clearCustoms) knows: the Schengen members with the ' +
+        'day their air borders opened, and the countries with a list of airports of entry, ' +
+        'each with its source. A border leg to a country not listed is not covered.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => json(customsCoverage()),
   );
 
   server.registerTool(
@@ -212,7 +320,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Update tour',
       description:
         'Changes name, description, tags, favorite or the planned departure (times are ' +
-        'worked out again). The version replaced is kept in the history.',
+        'worked out again), the rules, briefings and the scenery the tour recommends or ' +
+        'requires. The version replaced is kept in the history.',
       inputSchema: UpdateTourInput,
       annotations: writing,
     },
@@ -246,10 +355,12 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   server.registerTool(
     ToolName.importLnmpln,
     {
-      title: 'Import Little Navmap plans',
+      title: 'Import flight plans',
       description:
-        'A new tour from Little Navmap .lnmpln files, one leg each, flown in the order given. ' +
-        'Every airport must be in the database; the route is worked out again and the points ' +
+        'A new tour from flight plan files, one leg each, flown in the order given: Little ' +
+        'Navmap .lnmpln, X-Plane .fms or GPX (a route, waypoints or a track, whose ends are ' +
+        'taken as the nearest airports). Every airport must be in the database; the route ' +
+        'is worked out again and the points ' +
         "between the airports become the legs' waypoints. Plans that do not join up get a leg " +
         'between them, listed as a warning.',
       inputSchema: ImportLnmplnFilesInput,
@@ -259,7 +370,7 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       answerLater(async () => {
         const plans = await Promise.all(
           input.files.map(async (file) => {
-            if ((await stat(file)).size > LnmplnFormat.maxBytes)
+            if ((await stat(file)).size > PlanFileMaxBytes)
               throw new Error(`${file} is larger than a flight plan.`);
             return { name: path.basename(file), text: await readFile(file, 'utf8') };
           }),
@@ -365,6 +476,96 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.exportGrandTour,
+    {
+      title: 'Export a grand tour',
+      description:
+        'Writes the whole grand tour as one .xtour package (each stage a tour package inside) ' +
+        'to the export folder and returns its path. It is imported in the app under Grand tour.',
+      inputSchema: GrandTourIdInput,
+      annotations: { ...writing, idempotentHint: true },
+    },
+    (input) =>
+      answerLater(async () => {
+        const folder = options.exportFolder;
+        if (folder === undefined) throw new Error('No export folder is set.');
+        const { name, bytes } = await api.exportGrandTourPackage(input);
+        await mkdir(folder, { recursive: true });
+        const file = path.join(folder, name);
+        await writeFile(file, bytes);
+        return { folder, files: [file] };
+      }),
+  );
+
+  server.registerTool(
+    ToolName.listEvents,
+    {
+      title: 'List events',
+      description:
+        'Airshows, fly-ins and festivals with their host airport (ident): the built-in ' +
+        "catalog and the pilot's own. Dated events not over yet come first; the others " +
+        'carry when they usually take place (recurrence) and the pilot gives the dates. ' +
+        'Pass one to generate_candidates as event {name, url, startDate, endDate} with the ' +
+        'ident as the destination. all: true keeps past editions too.',
+      inputSchema: z.object({ all: z.boolean().default(false) }),
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.listEvents(input.all)),
+  );
+
+  server.registerTool(
+    ToolName.addEvent,
+    {
+      title: 'Add an own event',
+      description:
+        "Keeps an event in the pilot's own list: a name, the host airport, both dates or " +
+        'none, the website and when it usually takes place.',
+      inputSchema: AddEventInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => api.addEvent(input)),
+  );
+
+  server.registerTool(
+    ToolName.removeEvent,
+    {
+      title: 'Remove an own event',
+      description: "Removes one of the pilot's own events (the built-in catalog stays).",
+      inputSchema: EventIdInput,
+      annotations: { ...writing, destructiveHint: true },
+    },
+    (input) => answerLater(async () => api.removeEvent(input)),
+  );
+
+  server.registerTool(
+    ToolName.planFlyIn,
+    {
+      title: 'Plan a fly-in group',
+      description:
+        'One event tour from each base (2 to 10) to the same event: the request of ' +
+        'generate_candidates with the event and its airport as the destination; each base ' +
+        'replaces the departure. The best route from each is saved with the tag ' +
+        '"fly-in: <event>"; bases that give no route are listed with the reason.',
+      inputSchema: PlanFlyInInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => api.planFlyIn(input)),
+  );
+
+  server.registerTool(
+    ToolName.listSeriesPresets,
+    {
+      title: 'List series presets',
+      description:
+        'Series templates shipped with the application: pass one as preview_series input ' +
+        '(with a count), changing what the pilot wants changed.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answer(() => ({ presets: SeriesPresets })),
+  );
+
+  server.registerTool(
     ToolName.previewSeries,
     {
       title: 'Preview a tour series',
@@ -445,7 +646,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Apply rules to a series',
       description:
         'Gives every tour of the series the tour rules of one of its tours (tourId), and keeps ' +
-        'them for the tours added later. Leg rules are not copied.',
+        'them for the tours added later. With leg, the rules of that leg go to every leg of every ' +
+        'tour (each leg keeps its own route string), and to the tours added later too.',
       inputSchema: ApplySeriesRulesInput,
       annotations: writing,
     },
@@ -614,6 +816,14 @@ export function slim(result: GenerateCandidatesResult) {
       ...candidate,
       airports: candidate.airports.map(slimAirport),
     })),
+  };
+}
+
+/** A hybrid with slim airports, as candidates are sent. */
+export function slimHybrid(result: HybridResult) {
+  return {
+    ...result,
+    candidate: { ...result.candidate, airports: result.candidate.airports.map(slimAirport) },
   };
 }
 

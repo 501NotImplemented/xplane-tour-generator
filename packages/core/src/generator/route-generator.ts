@@ -21,6 +21,7 @@
  * legs wait for civil daylight, and legs that cannot have it are marked.
  * Courses and bearings carry the magnetic variation of the planned date.
  */
+import { withCustomsStops } from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { fitsAircraft, isHub } from './airport-suitability';
 import {
@@ -40,7 +41,7 @@ import {
   type GeneratorResult,
   type RouteCandidate,
 } from './generator-types';
-import { buildRoute, routeContext } from './route-builder';
+import { buildRoute, routeContext, type RouteContext } from './route-builder';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 
 const Half = 0.5;
@@ -61,12 +62,43 @@ interface Plan {
   readonly stopPool: readonly GeneratorAirport[];
   /** Airports an alternate may be. */
   readonly alternatePool: readonly GeneratorAirport[];
+  /** Airports that suit the aircraft and the rules: where a customs stop is taken from. */
+  readonly customsPool: readonly GeneratorAirport[];
 }
 
 export function generateRoutes(
   request: GeneratorRequest,
   pool: readonly GeneratorAirport[],
 ): GeneratorResult {
+  const planned = planOf(request, pool);
+  if (!('basePlan' in planned)) return planned;
+  const { basePlan, passes } = planned;
+  for (const stopPool of passes) {
+    const candidates = buildCandidates({ ...basePlan, stopPool });
+    if (candidates.length > 0) return { request: basePlan.request, candidates };
+  }
+  return failed(basePlan.request, GeneratorProblem.noRoute);
+}
+
+/**
+ * The context the generator scores its candidates in, for a route made of
+ * them (a hybrid): the same leg range, hubs, weights and alternates.
+ */
+export function generatorContext(
+  request: GeneratorRequest,
+  pool: readonly GeneratorAirport[],
+): RouteContext | undefined {
+  const planned = planOf(request, pool);
+  return 'basePlan' in planned ? contextOf(planned.basePlan) : undefined;
+}
+
+type BasePlan = Omit<Plan, 'stopPool'>;
+
+/** What a request asks of the pool, or why it cannot be planned. */
+function planOf(
+  request: GeneratorRequest,
+  pool: readonly GeneratorAirport[],
+): GeneratorResult | { basePlan: BasePlan; passes: (readonly GeneratorAirport[])[] } {
   const aircraft = AircraftClasses[request.aircraftClass];
   const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
   const departure = byIdent.get(request.departure.toUpperCase());
@@ -127,7 +159,7 @@ export function generateRoutes(
   );
   const alternatePool = usable.filter((airport) => reach(airport, aircraft.diversionNm));
 
-  const basePlan = {
+  const basePlan: BasePlan = {
     request: hub ? { ...request, stops, spokeStops } : withoutSpokeStops({ ...request, stops }),
     spokeStops,
     aircraft,
@@ -139,13 +171,10 @@ export function generateRoutes(
     departure,
     destination,
     alternatePool: avoidHubs ? alternatePool.filter((airport) => !isHub(airport)) : alternatePool,
+    customsPool: usable,
   };
   const passes = avoidHubs ? [regional.filter((airport) => !isHub(airport)), regional] : [regional];
-  for (const stopPool of passes) {
-    const candidates = buildCandidates({ ...basePlan, stopPool });
-    if (candidates.length > 0) return { request: basePlan.request, candidates };
-  }
-  return failed(basePlan.request, GeneratorProblem.noRoute);
+  return { basePlan, passes };
 }
 
 function withoutSpokeStops(request: GeneratorRequest): GeneratorRequest {
@@ -193,10 +222,22 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
   const attempts = wanted * GeneratorLimit.attemptsPerCandidate;
   const routes = new Map<string, GeneratorAirport[]>();
   for (let attempt = 0; attempt < attempts; attempt += 1) {
-    const route = walk(plan, random);
+    const walked = walk(plan, random);
+    const route =
+      walked !== undefined && plan.request.clearCustoms === true
+        ? withCustomsStops(walked, plan.customsPool, plan.plannedAt).airports
+        : walked;
     if (route !== undefined) routes.set(route.map((airport) => airport.ident).join(' '), route);
   }
-  const context = routeContext({
+  const context = contextOf(plan);
+  return [...routes.values()]
+    .map((route) => buildRoute(route, context))
+    .sort((a, b) => b.score.total - a.score.total || identsOf(a).localeCompare(identsOf(b)))
+    .slice(0, wanted);
+}
+
+function contextOf(plan: BasePlan): RouteContext {
+  return routeContext({
     aircraft: plan.aircraft,
     plannedAt: plan.plannedAt,
     legMin: plan.legMin,
@@ -206,11 +247,9 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
     // picked can be "a hub used because nothing else fit".
     chosen: [plan.departure.ident, ...(plan.destination ? [plan.destination.ident] : [])],
     alternatePool: plan.alternatePool,
+    scoreWeights: plan.request.scoreWeights,
+    customs: plan.request.clearCustoms,
   });
-  return [...routes.values()]
-    .map((route) => buildRoute(route, context))
-    .sort((a, b) => b.score.total - a.score.total || identsOf(a).localeCompare(identsOf(b)))
-    .slice(0, wanted);
 }
 
 function identsOf(candidate: RouteCandidate): string {

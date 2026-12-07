@@ -18,6 +18,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { legResultText } from './flight-view';
+import { countryName } from './rule-text';
 
 const CodeKeys: Readonly<Record<CheckCode, CommonKey>> = {
   [CheckCode.unknownAirport]: CommonKey.checkUnknownAirport,
@@ -38,6 +39,8 @@ const CodeKeys: Readonly<Record<CheckCode, CommonKey>> = {
   [CheckCode.noAuthor]: CommonKey.checkNoAuthor,
   [CheckCode.noBriefing]: CommonKey.checkNoBriefing,
   [CheckCode.missingTranslation]: CommonKey.checkMissingTranslation,
+  [CheckCode.customsMissing]: CommonKey.checkCustomsMissing,
+  [CheckCode.customsNotCovered]: CommonKey.checkCustomsNotCovered,
 };
 
 /** A language code by its name in the UI language: "uk" → "українська". */
@@ -54,6 +57,7 @@ export function findingText(finding: CheckFinding, t: TFunction, uiLanguage: str
   const values = { ...finding.values };
   if (typeof values.language === 'string')
     values.language = languageName(values.language, uiLanguage);
+  if (typeof values.country === 'string') values.country = countryName(values.country, uiLanguage);
   const text = t(CodeKeys[finding.code], values);
   // The texts start in lower case, to follow "Leg 2:"; alone, they start a sentence.
   return finding.leg === undefined

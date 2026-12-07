@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { greatCircleDistanceNm } from '../../geo/great-circle';
 import { AircraftClassId, AircraftClasses } from '../../generator/generator.constants';
 import type { GeneratorAirport } from '../../generator/generator-types';
-import { GrandTourLimit } from '../grand-tour.constants';
+import { GrandStageBy, GrandTourLimit } from '../grand-tour.constants';
 import type { GrandTourRequest } from '../grand-tour-types';
 import {
   connectingStops,
@@ -204,3 +204,71 @@ function present<T>(value: T | undefined): T {
   if (value === undefined) throw new Error('missing');
   return value;
 }
+
+describe('stages by flying hours or by region', () => {
+  const cruise = AircraftClasses[AircraftClassId.lightPiston].cruiseKts;
+  const legsOf = (plan: ReturnType<typeof planGrandTour>) =>
+    plan.stages.map((stage) => stage.stops.length - 1);
+
+  it('cuts a stage before it would pass the hours, each part starting where the last ended', () => {
+    const plan = planGrandTour(pool, { ...request, stageBy: GrandStageBy.hours, stageHours: 1 });
+    for (const stage of plan.stages) {
+      const minutes = (stage.distanceNm / cruise) * 60;
+      expect(stage.stops.length - 1 === 1 || minutes <= 60).toBe(true);
+      expect(stage.stops.length - 1).toBeLessThanOrEqual(request.stageLegs);
+    }
+    plan.stages.slice(1).forEach((stage, index) => {
+      const before = plan.stages[index]?.stops;
+      expect(stage.stops[0]?.ident).toBe(before?.[before.length - 1]?.ident);
+    });
+    expect(legsOf(plan).reduce((sum, legs) => sum + legs, 0)).toBe(plan.legs);
+  });
+
+  it('starts a new stage where the route enters another region', () => {
+    const plan = planGrandTour(pool, {
+      ...request,
+      stageBy: GrandStageBy.region,
+      stageLegs: GrandTourLimit.maxStageLegs,
+    });
+    const regionOf = (ident: string) => pool.find((airport) => airport.ident === ident)?.isoRegion;
+    for (const stage of plan.stages) {
+      const regions = new Set(stage.stops.slice(1).map((stop) => regionOf(stop.ident)));
+      expect(regions.size).toBe(1);
+    }
+    expect(plan.stages.length).toBeGreaterThan(1);
+  });
+
+  it('keeps every N legs for grand tours saved before', () => {
+    const plan = planGrandTour(pool, request);
+    expect(
+      legsOf(plan)
+        .slice(0, -1)
+        .every((legs) => legs === request.stageLegs),
+    ).toBe(true);
+  });
+});
+
+describe('a drawn area', () => {
+  // Around the grid's first two columns (longitude 27 and 27.6), every row.
+  const polygon = [
+    [26.8, 47.8],
+    [27.8, 47.8],
+    [27.8, 51.2],
+    [26.8, 51.2],
+  ] as const;
+
+  it('keeps the targets inside it, within the countries when there are any', () => {
+    const inside = grandTourTargets(pool, { ...request, polygon });
+    expect(inside.length).toBeGreaterThan(0);
+    for (const airport of inside) expect(airport.longitude).toBeLessThan(27.8);
+    expect(grandTourTargets(pool, { ...request, countries: [], polygon })).toEqual(inside);
+    expect(grandTourTargets(pool, { ...request, countries: ['PL'], polygon })).toEqual([]);
+  });
+
+  it('needs countries or an area of three corners at least', () => {
+    expect(grandTourTargets(pool, { ...request, countries: [] })).toEqual([]);
+    expect(
+      grandTourTargets(pool, { ...request, countries: [], polygon: polygon.slice(0, 2) }),
+    ).toEqual([]);
+  });
+});

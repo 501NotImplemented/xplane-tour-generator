@@ -15,6 +15,7 @@ import {
   type CatalogView,
 } from '@xtour/core';
 import { api } from './api-client';
+import { CatalogPreview } from './CatalogPreview';
 import { titleIn } from './briefing-view';
 import {
   CatalogAction,
@@ -247,7 +248,9 @@ export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void
               <strong>{view.name ?? new URL(view.url).hostname}</strong>
               {': '}
               {view.error === null
-                ? t(CommonKey.catalogTourCount, { count: view.tours.length })
+                ? view.tours.length === 0
+                  ? t(CommonKey.catalogEmpty)
+                  : t(CommonKey.catalogTourCount, { count: view.tours.length })
                 : view.fetchedAt === null
                   ? t(CommonKey.catalogFailed, { error: view.error })
                   : t(CommonKey.catalogOffline, {
@@ -296,6 +299,7 @@ function CatalogTourRow({
   const { t, i18n } = useTranslation();
   const { tour } = listed;
   const action = catalogAction(tour);
+  const [previewing, setPreviewing] = useState(false);
   return (
     <li className="catalog-tour">
       <strong>{titleIn(tour.titles, tour.name, i18n.language)}</strong>{' '}
@@ -305,7 +309,7 @@ function CatalogTourRow({
       </div>
       <div className="muted small">
         {[
-          t(CommonKey.catalogFacts, { legs: tour.legs, distance: tour.totalNm }),
+          t(CommonKey.generatorSummary, { count: tour.legs, distance: tour.totalNm }),
           t(AircraftClassKeys[tour.aircraftClass as AircraftClassId] ?? tour.aircraftClass),
           tour.countries.map(countryName).join(', '),
           tour.authors.length > 0
@@ -322,6 +326,9 @@ function CatalogTourRow({
       </div>
       {tour.description !== '' && <p className="catalog-description">{tour.description}</p>}
       <div className="catalog-actions">
+        <button type="button" aria-expanded={previewing} onClick={() => setPreviewing(!previewing)}>
+          {t(previewing ? CommonKey.catalogPreviewHide : CommonKey.catalogPreview)}
+        </button>{' '}
         {action === CatalogAction.inLibrary ? (
           <>
             <span className="muted small">
@@ -342,6 +349,7 @@ function CatalogTourRow({
           </button>
         )}
       </div>
+      {previewing && <CatalogPreview url={listed.url} id={tour.id} />}
     </li>
   );
 }

@@ -31,6 +31,16 @@ import {
   editableIdents,
   fileSlug,
   generateRoutes,
+  generatorContext,
+  hybridAirports,
+  HybridError,
+  sectionRun,
+  type GeneratorRequest,
+  type HybridPreview,
+  type PilotHistory,
+  type RouteWarning,
+  type TestPreset,
+  TestPresets,
   isLoopType,
   magneticVariation,
   rerouteTour,
@@ -43,10 +53,13 @@ import {
   tourFms,
   tourFromCandidate,
   tourLnmpln,
-  parseLnmpln,
+  parsePlanFile,
+  AirportMatchRadiusNm,
+  greatCircleDistanceNm,
   seedFromText,
   surpriseRoutes,
   type SurpriseRequest,
+  type ScoreWeights,
   planWaypoints,
   defaultRules,
   FlightRules,
@@ -54,7 +67,6 @@ import {
   TourSource,
   TourStatus,
   TourType,
-  type LnmplnPlan,
   userChosen,
   type Alternate,
   type AirportDetail,
@@ -76,6 +88,7 @@ import {
   SeriesErrorCode,
   SeriesFormat,
   SeriesLimit,
+  RouteTopology,
   TourLimit,
   grandTourProgress,
   grandTourTargets,
@@ -91,6 +104,15 @@ import {
   type Series,
   type SeriesEntry,
   type SeriesTemplate,
+  type LegRules,
+  sharedLegRules,
+  EventCatalog,
+  sortedEvents,
+  upcomingEvents,
+  type CatalogEvent,
+  daysLate,
+  shiftDays,
+  withSharedLegRules,
   type SeriesTourRef,
   type TourRules,
 } from '@xtour/core';
@@ -109,6 +131,8 @@ import {
   type LegInput,
   type ListToursInput,
   type SaveTourInput,
+  type ComposeHybridInput,
+  type SaveHybridTourInput,
   type SearchAirportsInput,
   type TourIdInput,
   type PlanIfrRoutesInput,
@@ -119,6 +143,9 @@ import {
   type ReplanGrandTourInput,
   type AddToSeriesInput,
   type ApplySeriesRulesInput,
+  type AddEventInput,
+  type PlanFlyInInput,
+  type EventIdInput,
   type CreateSeriesInput,
   type MoreSeriesInput,
   type PreviewSeriesInput,
@@ -126,7 +153,7 @@ import {
   type SeriesTemplateInput,
 } from './api-inputs';
 import { ApiLimit } from './api.constants';
-import { calculatedRoutes, sourcedAirports, type Provenance } from './provenance';
+import { calculatedRoutes, ProvenanceKind, sourcedAirports, type Provenance } from './provenance';
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
 import type { GrandTourLibrary, GrandTourSummary } from './grand-tour-library';
@@ -138,8 +165,13 @@ import {
   type NavdataSource,
 } from './navdata-source';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
+import { MaxOwnEvents, type EventLibrary } from './event-library';
+import { readGrandTourPackage, writeGrandTourPackage } from './grand-tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
+
+/** Decimals of a position in messages: about 10 m. */
+const PositionDecimals = 4;
 
 export const ApiErrorCode = {
   notFound: 'not-found',
@@ -162,9 +194,13 @@ export const ApiErrorCode = {
   /** No airport matches the grand tour's area and filter, or too many do. */
   badGrandTour: 'bad-grand-tour',
   noSuchGrandTour: 'no-such-grand-tour',
+  /** An event tour without the event airport as its destination. */
+  badEvent: 'bad-event',
   /** A series template without an area, or tour indexes not previewed. */
   badSeries: 'bad-series',
   noSuchSeries: 'no-such-series',
+  /** Hybrid pieces that are not in the candidates. */
+  badHybrid: 'bad-hybrid',
   /** X-Plane's navdata (earth_awy.dat, CIFP) was not found. */
   noNavdata: 'no-navdata',
 } as const;
@@ -202,12 +238,43 @@ export interface TourApiOptions {
   readonly openPlan?: (file: string) => void;
   /** Grand tours; absent: they are not offered. */
   readonly grandTours?: GrandTourLibrary;
+  /** The pilot's own events; absent: only the built-in catalog. */
+  readonly ownEvents?: EventLibrary;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
   /** Tour series; absent: they are not offered. */
   readonly series?: SeriesLibrary;
   /** X-Plane's navdata for IFR routes (section 22); absent: legs stay direct. */
   readonly navdata?: NavdataSource;
+  /**
+   * The user's score weights (settings), for a request that brings none;
+   * absent or undefined: balanced.
+   */
+  readonly scoreWeights?: () => ScoreWeights | undefined;
+  /** Visited airports and the last landing (X-Plane's logbook, the recorder); absent: none known. */
+  readonly pilotHistory?: () => Promise<PilotHistory>;
+  /** The name of an ISO 3166-2 region (OurAirports), to label a grand tour's regions. */
+  readonly regionName?: (code: string) => string | undefined;
+}
+
+export type HybridResult = HybridPreview & WithProvenance;
+
+/** The pilot's record for planning: where they have been, from X-Plane's logbook and the recorder. */
+export interface LogbookStats extends WithProvenance {
+  readonly visitedCount: number;
+  /** Idents, sorted. */
+  readonly visited: readonly string[];
+  readonly lastLanding: PilotHistory['lastLanding'];
+  /** Flight lines in X-Plane's logbooks. */
+  readonly logbookFlights: number;
+}
+
+/** A saved tour's route warnings, as its route was last worked out. */
+export interface RouteWarningsResult {
+  readonly id: string;
+  readonly name: string;
+  readonly legs: number;
+  readonly warnings: readonly RouteWarning[];
 }
 
 export interface WithProvenance {
@@ -230,6 +297,17 @@ export interface GetAlternatesResult extends WithProvenance {
   /** Magnetic variation at the airport, degrees east. */
   readonly variation: number;
   readonly alternates: readonly Alternate[];
+}
+
+/** A fly-in group: the tours saved, and the bases that gave none. */
+export interface FlyInResult {
+  readonly tag: string;
+  readonly tours: readonly {
+    readonly base: string;
+    readonly tourId: string;
+    readonly name: string;
+  }[];
+  readonly failed: readonly { readonly base: string; readonly reason: string }[];
 }
 
 export interface TourResult {
@@ -295,6 +373,14 @@ export interface ImportTourResult {
   readonly warnings: readonly ImportWarning[];
 }
 
+/** A whole grand tour read from its package: the grand tour, and each part as a tour import. */
+export interface ImportGrandTourResult {
+  readonly view: GrandTourView;
+  /** Created, or copied (new id) when the library has it already: never overwritten. */
+  readonly action: ImportAction;
+  readonly stages: readonly { readonly number: number; readonly result: ImportTourResult }[];
+}
+
 /** An airport this far from where the package put it has moved. */
 const MovedNm = 1;
 /** A route this much longer or shorter than in the package has changed. */
@@ -354,18 +440,171 @@ export class TourApi {
           ? seedFromText(seed)
           : seed;
     const result = surpriseRoutes(
-      { ...given, seed: drawn, plannedAt: new Date(plannedAt ?? this.now()).toISOString() },
+      {
+        ...this.withScoreWeights(given),
+        seed: drawn,
+        plannedAt: new Date(plannedAt ?? this.now()).toISOString(),
+      },
       this.routePool(given.aircraftClass, [given.departure]),
     );
     return { ...result, provenance: this.calculated() };
   }
 
   generateCandidates(input: GenerateCandidatesInput): GenerateCandidatesResult {
-    const request = toGeneratorRequest(input, this.options.drawSeed, this.now);
+    if (input.event !== undefined && input.destination === undefined) {
+      throw new ApiError(
+        ApiErrorCode.badEvent,
+        'An event tour needs the event airport as its destination.',
+      );
+    }
+    let request = toGeneratorRequest(this.withScoreWeights(input), this.options.drawSeed, this.now);
+    const pool = this.routePool(request.aircraftClass, [request.departure]);
+    let result = generateRoutes(request, pool);
+    const { event } = request;
+    if (event !== undefined && input.plannedAt === undefined) {
+      // Plan to land the day before the event opens: start that morning,
+      // then move the whole tour back by the days its legs take.
+      const dayBefore = shiftDays(`${event.startDate}T${EventDepartureTime}`, -1);
+      request = { ...request, plannedAt: dayBefore };
+      result = generateRoutes(request, pool);
+      const late = Math.max(
+        0,
+        ...result.candidates.map((candidate) =>
+          daysLate(candidate.legs.at(-1)?.arriveAt ?? request.plannedAt, event.startDate),
+        ),
+      );
+      if (late > 0) {
+        request = { ...request, plannedAt: shiftDays(dayBefore, -late) };
+        result = generateRoutes(request, pool);
+      }
+    }
+    return { ...result, provenance: this.calculated() };
+  }
+
+  /** The test presets: requests of the built-in test tours, to start from or adapt. */
+  getPresets(): { readonly presets: readonly TestPreset[] } {
+    return { presets: TestPresets };
+  }
+
+  async routeWarnings(input: TourIdInput): Promise<RouteWarningsResult> {
+    const tour = await this.tour(input.id);
+    return { id: tour.id, name: tour.name, legs: tour.legs.length, warnings: tour.warnings };
+  }
+
+  async logbookStats(): Promise<LogbookStats> {
+    const history = (await this.options.pilotHistory?.()) ?? {
+      visited: [],
+      lastLanding: null,
+      logbookFlights: 0,
+    };
     return {
-      ...generateRoutes(request, this.routePool(request.aircraftClass, [request.departure])),
+      visitedCount: history.visited.length,
+      visited: history.visited,
+      lastLanding: history.lastLanding,
+      logbookFlights: history.logbookFlights,
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ["X-Plane's logbooks (Output/logbooks)", 'flights recorded by the application'],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /**
+   * A route joined from pieces of candidates, built and scored like them.
+   * The pieces may come from other runs (`otherRequests`) of the same
+   * aircraft class; the route is scored in the context of `request`.
+   */
+  composeHybrid(input: ComposeHybridInput): HybridResult {
+    const request = toGeneratorRequest(input.request);
+    const others = (input.otherRequests ?? []).map((other) => toGeneratorRequest(other));
+    const otherClass = others.find((other) => other.aircraftClass !== request.aircraftClass);
+    if (otherClass !== undefined) {
+      throw new ApiError(
+        ApiErrorCode.badHybrid,
+        `A run for ${otherClass.aircraftClass} cannot join a hybrid for ${request.aircraftClass}.`,
+      );
+    }
+    // Each run with its own pool, as it was generated, so its candidates come out the same.
+    const poolOf = (each: GeneratorRequest) =>
+      this.routePool(each.aircraftClass, [each.departure, each.destination]);
+    const pool = poolOf(request);
+    const result = generateRoutes(request, pool);
+    const context = generatorContext(result.request, pool);
+    if (context === undefined || result.candidates.length === 0) {
+      throw new ApiError(ApiErrorCode.noSuchCandidate, 'The request gives no candidates.');
+    }
+    const runs = [result, ...others.map((other) => generateRoutes(other, poolOf(other)))];
+    let route;
+    try {
+      route = hybridAirports(
+        runs.map((run) => run.candidates),
+        input.sections,
+        request.topology,
+        { departure: request.departure, destination: request.destination },
+      );
+    } catch (error) {
+      if (error instanceof HybridError) throw new ApiError(ApiErrorCode.badHybrid, error.message);
+      throw error;
+    }
+    const used = new Map<string, { run: number; rank: number }>();
+    for (const section of input.sections) {
+      const run = sectionRun(section);
+      used.set(`${run}:${section.rank}`, { run, rank: section.rank });
+    }
+    return {
+      request: result.request,
+      candidate: buildRoute(route.airports, context),
+      notes: route.notes,
+      sources: [...used.values()].map(({ run, rank }) => {
+        const source = runs[run]?.candidates[rank - 1];
+        return { run, rank, total: source?.score.total ?? 0, totalNm: source?.totalNm ?? 0 };
+      }),
       provenance: this.calculated(),
     };
+  }
+
+  /** Saves a hybrid as a new tour; the tour remembers its pieces and their runs. */
+  async saveHybridTour(input: SaveHybridTourInput): Promise<TourResult> {
+    const library = this.library();
+    const hybrid = this.composeHybrid(input);
+    const own = input.sections.find((section) => sectionRun(section) === 0);
+    const first = own?.rank ?? 1;
+    const made = tourFromCandidate(hybrid.candidate, hybrid.request, first, {
+      id: this.newId(),
+      name: cleanText(input.name),
+      now: this.now(),
+      provenance: this.tourProvenance(),
+      ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
+      ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
+    });
+    const others = (input.otherRequests ?? []).map((other) => toGeneratorRequest(other));
+    const tour: Tour = {
+      ...made,
+      generation: {
+        request: hybrid.request,
+        rank: first,
+        edited: false,
+        hybrid: input.sections,
+        ...(others.length === 0 ? {} : { hybridRequests: others }),
+      },
+    };
+    await library.create(await this.ifrIfInstrument(tour));
+    return { tour: (await library.get(tour.id)) ?? tour };
+  }
+
+  /**
+   * A request with the user's weights when it brings none, so the result's
+   * request (saved with a tour) gives the same order again.
+   */
+  private withScoreWeights<T extends { readonly scoreWeights?: ScoreWeights | undefined }>(
+    request: T,
+  ): T {
+    if (request.scoreWeights !== undefined) return request;
+    const weights = this.options.scoreWeights?.();
+    return weights === undefined || Object.keys(weights).length === 0
+      ? request
+      : { ...request, scoreWeights: weights };
   }
 
   getAlternates(input: GetAlternatesInput): GetAlternatesResult {
@@ -590,6 +829,14 @@ export class TourApi {
       ...(input.rules === undefined ? {} : { rules: input.rules }),
       ...(input.reviewed === true ? { reviewed: true } : {}),
       ...(input.briefings === undefined ? {} : { briefings: input.briefings }),
+      ...(input.scenery === undefined
+        ? {}
+        : {
+            scenery: input.scenery.map((item) => ({
+              ...item,
+              ident: item.ident === null ? null : this.sceneryIdent(item.ident),
+            })),
+          }),
       ...(input.coverCredit === undefined || !original.cover
         ? {}
         : { cover: { ...original.cover, credit: cleanText(input.coverCredit) } }),
@@ -613,11 +860,14 @@ export class TourApi {
     };
     const plannedAt =
       input.plannedAt === undefined ? undefined : new Date(input.plannedAt).toISOString();
-    if (plannedAt !== undefined && plannedAt !== original.plannedAt) {
+    const newTime = plannedAt !== undefined && plannedAt !== original.plannedAt;
+    // The customs rule changes the route's warnings and which stops are customs stops.
+    const customsChanged = (tour.rules.customs === true) !== (original.rules.customs === true);
+    if (newTime || customsChanged) {
       tour = this.reroute(
         tour,
         tour.stops.map((stop) => stop.ident),
-        { plannedAt },
+        newTime ? { plannedAt } : {},
       );
     }
     await this.library().update(tour);
@@ -704,26 +954,52 @@ export class TourApi {
   }
 
   /**
-   * A tour from Little Navmap plans, one leg each, flown in the order given.
-   * The airports must be in the database; the route is worked out again,
-   * with the plans' points between the airports as the legs' waypoints.
+   * A tour from flight plan files (Little Navmap, X-Plane FMS, GPX), one leg
+   * each, flown in the order given. The ends must be airports of the
+   * database, by ident or, failing that, the nearest within the match
+   * radius; the route is worked out again, with the points between the
+   * airports as the legs' waypoints.
    */
   async importLnmpln(input: ImportLnmplnInput): Promise<ImportPlansResult> {
-    const plans = input.plans.map((file): LnmplnPlan => {
+    const plans = input.plans.map((file) => {
       try {
-        return parseLnmpln(file.text);
+        return { file, plan: parsePlanFile(file.name, file.text) };
       } catch (error) {
         if (error instanceof LnmplnError)
           throw new ApiError(ApiErrorCode.badPlan, `${file.name}: ${error.message}`);
         throw error;
       }
     });
-    const ident = (point: { readonly ident: string }) => point.ident.trim().toUpperCase();
+    const pool = this.options.airports.generatorPool();
+    const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
+    const ident = (
+      point: { readonly ident: string; readonly latitude: number; readonly longitude: number },
+      fileName: string,
+    ): string => {
+      const typed = point.ident.trim();
+      for (const candidate of [typed, typed.toUpperCase()]) {
+        if (byIdent.has(candidate)) return candidate;
+      }
+      let nearest: { ident: string; distance: number } | undefined;
+      for (const airport of pool) {
+        const distance = greatCircleDistanceNm(point, airport);
+        if (distance <= AirportMatchRadiusNm && distance < (nearest?.distance ?? Infinity))
+          nearest = { ident: airport.ident, distance };
+      }
+      if (nearest !== undefined) return nearest.ident;
+      // An ident the database does not know: the route check names it.
+      if (typed !== '') return typed.toUpperCase();
+      throw new ApiError(
+        ApiErrorCode.badPlan,
+        `${fileName}: no airport within ${AirportMatchRadiusNm} NM of ` +
+          `${point.latitude.toFixed(PositionDecimals)}, ${point.longitude.toFixed(PositionDecimals)}.`,
+      );
+    };
     const route: string[] = [];
     const waypoints = new Map<number, ReturnType<typeof planWaypoints>>();
     const warnings: ImportWarning[] = [];
-    for (const plan of plans) {
-      const departure = ident(plan.departure);
+    for (const { file, plan } of plans) {
+      const departure = ident(plan.departure, file.name);
       const last = route.at(-1);
       if (last === undefined) route.push(departure);
       else if (last !== departure) {
@@ -731,16 +1007,16 @@ export class TourApi {
         warnings.push({ code: ImportWarningCode.addedLeg, ident: departure });
       }
       waypoints.set(route.length - 1, planWaypoints(plan));
-      route.push(ident(plan.destination));
+      route.push(ident(plan.destination, file.name));
     }
     const aircraft = AircraftClasses[input.aircraftClass];
-    const rules = plans.every((plan) => plan.flightRules === FlightRules.ifr)
+    const rules = plans.every(({ plan }) => plan.flightRules === FlightRules.ifr)
       ? { ...defaultRules(false), flightRules: FlightRules.ifr }
-      : plans.every((plan) => plan.flightRules === FlightRules.vfr)
+      : plans.every(({ plan }) => plan.flightRules === FlightRules.vfr)
         ? { ...defaultRules(true), flightRules: FlightRules.vfr }
         : defaultRules(aircraft.visualRules);
     const at = this.now().toISOString();
-    const first = input.plans[0]?.name.replace(/\.lnmpln$/i, '').trim();
+    const first = input.plans[0]?.name.replace(/\.(lnmpln|fms|gpx)$/i, '').trim();
     const name =
       input.name ??
       (input.plans.length === 1 && first !== undefined && first !== ''
@@ -768,14 +1044,21 @@ export class TourApi {
   /** What a grand tour would be: airports, stages, distance and time; nothing is saved. */
   async previewGrandTour(input: GrandTourRequestInput): Promise<GrandTourPreview> {
     const request = grandTourRequest(input);
+    needsArea(request);
     const plan = this.planGrand(request, await this.visitedAirports([]));
-    return { request, ...plan, provenance: this.calculated() };
+    return {
+      request,
+      ...plan,
+      regions: this.namedRegions(plan.regions),
+      provenance: this.calculated(),
+    };
   }
 
   /** Plans a grand tour and saves each stage as a tour of the library. */
   async createGrandTour(input: CreateGrandTourInput): Promise<GrandTourView> {
     const library = this.grandLibrary();
     const request = grandTourRequest(input);
+    needsArea(request);
     const plan = this.planGrand(request, await this.visitedAirports([]));
     if (plan.stages.length === 0) {
       throw new ApiError(
@@ -787,7 +1070,10 @@ export class TourApi {
     }
     const at = this.now().toISOString();
     const name = cleanText(
-      input.name ?? `${request.countries.join(', ')}: ${plan.area.length} ${GrandTourWord}`,
+      input.name ??
+        (request.countries.length === 0
+          ? GrandTourWord
+          : `${GrandTourWord} ${request.countries.join(', ')}`),
     );
     const id = this.newId();
     const stages = await this.saveStages(name, request, plan.stages, 1, input.plannedAt ?? at);
@@ -806,6 +1092,167 @@ export class TourApi {
     };
     await library.save(grandTour);
     return this.grandView(grandTour);
+  }
+
+  /** The whole grand tour in one `.xtour`: each part's tour package inside. */
+  async exportGrandTourPackage(
+    input: GrandTourIdInput,
+  ): Promise<{ name: string; bytes: Uint8Array }> {
+    const grandTour = await this.grandTour(input.id);
+    const stages = new Map<number, Uint8Array>();
+    for (const stage of grandTour.stages) {
+      try {
+        stages.set(stage.number, (await this.exportPackage({ id: stage.tourId })).bytes);
+      } catch (error) {
+        if (error instanceof ApiError && error.code === ApiErrorCode.noSuchTour) {
+          throw new ApiError(
+            ApiErrorCode.badGrandTour,
+            `Part ${stage.number} is no longer in the library; re-plan the grand tour first.`,
+          );
+        }
+        throw error;
+      }
+    }
+    return {
+      name: `${fileSlug(grandTour.name) || GrandTourWord}.xtour`,
+      bytes: writeGrandTourPackage(grandTour, stages, this.now()),
+    };
+  }
+
+  /**
+   * Reads a whole grand tour's package (PackageError when it is refused):
+   * every part goes into the library as a tour import would, and the grand
+   * tour names the tours that came of them. Nothing is written until the
+   * whole package has passed its checks.
+   */
+  async importGrandTourPackage(bytes: Uint8Array): Promise<ImportGrandTourResult> {
+    const library = this.grandLibrary();
+    const read = readGrandTourPackage(bytes);
+    const existing = await library.get(read.grandTour.id);
+    const stages: { number: number; result: ImportTourResult }[] = [];
+    for (const stage of read.stages) {
+      stages.push({ number: stage.number, result: await this.importPackage(stage.bytes) });
+    }
+    const tourIds = new Map(stages.map((stage) => [stage.number, stage.result.tour.id]));
+    const at = this.now().toISOString();
+    const grandTour: GrandTour = {
+      ...read.grandTour,
+      id: existing === undefined ? read.grandTour.id : this.newId(),
+      name: cleanText(read.grandTour.name),
+      updatedAt: existing === undefined ? read.grandTour.updatedAt : at,
+      stages: read.grandTour.stages.map((stage) => ({
+        ...stage,
+        tourId: tourIds.get(stage.number) ?? stage.tourId,
+      })),
+    };
+    await library.save(grandTour);
+    return {
+      view: await this.grandView(grandTour),
+      action: existing === undefined ? ImportAction.created : ImportAction.copied,
+      stages,
+    };
+  }
+
+  // --- events (plan, section 3.9) ---------------------------------------------
+
+  /** Built-in and own events not over yet, soonest first; `all` keeps past ones too. */
+  async listEvents(all = false): Promise<{ readonly events: readonly CatalogEvent[] }> {
+    const own = (await this.options.ownEvents?.list()) ?? [];
+    const events = [...EventCatalog, ...own];
+    return {
+      events: all ? sortedEvents(events) : upcomingEvents(events, this.now()),
+    };
+  }
+
+  async addEvent(input: AddEventInput): Promise<CatalogEvent> {
+    const library = this.eventLibrary();
+    const own = await library.list();
+    if (own.length >= MaxOwnEvents) {
+      throw new ApiError(ApiErrorCode.badEvent, `At most ${MaxOwnEvents} own events.`);
+    }
+    const event: CatalogEvent = {
+      id: this.newId(),
+      name: cleanText(input.name),
+      ident: input.ident.trim().toUpperCase(),
+      ...(input.startDate === undefined ? {} : { startDate: input.startDate }),
+      ...(input.endDate === undefined ? {} : { endDate: input.endDate }),
+      recurrence: cleanText(input.recurrence),
+      url: input.url,
+      ...(input.arrivalUrl === undefined ? {} : { arrivalUrl: input.arrivalUrl }),
+      source: null,
+    };
+    await library.save([...own, event]);
+    return event;
+  }
+
+  async removeEvent(input: EventIdInput): Promise<RemoveTourResult> {
+    const library = this.eventLibrary();
+    const own = await library.list();
+    if (!own.some((event) => event.id === input.id)) {
+      throw new ApiError(ApiErrorCode.notFound, `No own event ${input.id}.`);
+    }
+    await library.save(own.filter((event) => event.id !== input.id));
+    return { id: input.id, movedToTrash: false };
+  }
+
+  /**
+   * A fly-in group: the same event tour from each base, saved as tours
+   * that share the tag `fly-in: <event>`. A base that gives no route is
+   * reported, the others are kept.
+   */
+  async planFlyIn(input: PlanFlyInInput): Promise<FlyInResult> {
+    const { event, destination } = input.request;
+    if (event === undefined || destination === undefined) {
+      throw new ApiError(
+        ApiErrorCode.badEvent,
+        'A fly-in group needs the event and its airport as the destination.',
+      );
+    }
+    const bases = [...new Set(input.bases.map((base) => base.trim().toUpperCase()))];
+    const target = destination.trim().toUpperCase();
+    const name = cleanText(event.name);
+    const tag = `fly-in: ${name}`.slice(0, TourLimit.maxTagLength);
+    const tours: FlyInResult['tours'][number][] = [];
+    const failed: FlyInResult['failed'][number][] = [];
+    for (const base of bases) {
+      if (base === target) {
+        failed.push({ base, reason: 'The base is the event airport.' });
+        continue;
+      }
+      try {
+        const result = this.generateCandidates({
+          ...input.request,
+          topology: RouteTopology.pointToPoint,
+          departure: base,
+        });
+        const best = result.candidates[0];
+        if (best === undefined) {
+          failed.push({ base, reason: result.problem ?? 'No route.' });
+          continue;
+        }
+        const library = this.library();
+        const tour = tourFromCandidate(best, result.request, 1, {
+          id: this.newId(),
+          name: `${name} from ${base}`.slice(0, TourLimit.maxNameLength),
+          now: this.now(),
+          provenance: this.tourProvenance(),
+          tags: [tag],
+        });
+        await library.create(await this.ifrIfInstrument(tour));
+        tours.push({ base, tourId: tour.id, name: tour.name });
+      } catch (error) {
+        if (!(error instanceof ApiError) || error.code === ApiErrorCode.noTourStore) throw error;
+        failed.push({ base, reason: error.message });
+      }
+    }
+    return { tag, tours, failed };
+  }
+
+  private eventLibrary(): EventLibrary {
+    if (this.options.ownEvents === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Own events are not available here.');
+    }
+    return this.options.ownEvents;
   }
 
   async listGrandTours(): Promise<{ readonly grandTours: readonly GrandTourSummary[] }> {
@@ -938,7 +1385,25 @@ export class TourApi {
   private async grandView(grandTour: GrandTour): Promise<GrandTourView> {
     const tours = await this.stageTours(grandTour);
     const visited = await this.visitedAirports([]);
-    return grandTourProgress(grandTour, this.options.airports.generatorPool(), visited, tours);
+    const progress = grandTourProgress(
+      grandTour,
+      this.options.airports.generatorPool(),
+      visited,
+      tours,
+    );
+    return { ...progress, regions: this.namedRegions(progress.regions) };
+  }
+
+  /** Regions with their names, where the region names are known. */
+  private namedRegions<Region extends { readonly code: string }>(
+    regions: readonly Region[],
+  ): Region[] {
+    const nameOf = this.options.regionName;
+    if (nameOf === undefined) return [...regions];
+    return regions.map((region) => {
+      const name = nameOf(region.code);
+      return name === undefined ? region : { ...region, name };
+    });
   }
 
   private async stageTours(grandTour: GrandTour): Promise<Map<string, Tour>> {
@@ -1074,15 +1539,31 @@ export class TourApi {
     if (!series.tours.some((ref) => ref.tourId === input.tourId)) {
       throw new ApiError(ApiErrorCode.badSeries, `Tour ${input.tourId} is not in the series.`);
     }
-    const { rules } = await this.tour(input.tourId);
+    const source = await this.tour(input.tourId);
+    const { rules } = source;
+    let legRules: LegRules | null | undefined;
+    if (input.leg !== undefined) {
+      const leg = source.legs[input.leg];
+      if (leg === undefined) {
+        throw new ApiError(ApiErrorCode.badSeries, `The tour has no leg ${input.leg + 1}.`);
+      }
+      legRules = sharedLegRules(leg.rules);
+    }
     const at = this.now().toISOString();
     for (const ref of series.tours) {
-      if (ref.tourId === input.tourId) continue;
+      if (ref.tourId === input.tourId && legRules === undefined) continue;
       const tour = await this.library().get(ref.tourId);
       if (tour === undefined) continue;
-      await this.library().update({ ...tour, rules, updatedAt: at });
+      const ruled = legRules === undefined ? tour : withSharedLegRules(tour, legRules);
+      await this.library().update({ ...ruled, rules, updatedAt: at });
     }
-    const updated: Series = { ...series, template: { ...series.template, rules }, updatedAt: at };
+    const template: SeriesTemplate = { ...series.template, rules };
+    if (legRules === null) delete (template as { legRules?: LegRules }).legRules;
+    const updated: Series = {
+      ...series,
+      template: legRules === undefined || legRules === null ? template : { ...template, legRules },
+      updatedAt: at,
+    };
     await this.seriesLibrary().save(updated);
     return this.seriesView(updated);
   }
@@ -1209,6 +1690,9 @@ export class TourApi {
         await this.ifrIfInstrument({
           ...tour,
           ...(template.rules === undefined ? {} : { rules: template.rules }),
+          ...(template.legRules === undefined
+            ? {}
+            : { legs: withSharedLegRules(tour, template.legRules).legs }),
           reviewed: false,
         }),
       );
@@ -1495,6 +1979,17 @@ export class TourApi {
   }
 
   /**
+   * The airport a scenery is for, spelt as the database has it; one the
+   * database lacks stays as typed, in capitals: the scenery may bring it.
+   */
+  private sceneryIdent(ident: string): string {
+    const typed = ident.trim();
+    const airport =
+      this.options.airports.airport(typed) ?? this.options.airports.airport(typed.toUpperCase());
+    return airport?.ident ?? typed.toUpperCase();
+  }
+
+  /**
    * A touch and go or a low pass is at an airport of the database: its
    * place, name and elevation come from there, whatever the caller sent.
    * Other points stay as given.
@@ -1563,6 +2058,7 @@ export class TourApi {
       avoidHubs: settings.avoidHubs,
       chosen: userChosen(tour, options.added),
       alternatePool: pool.filter((airport) => canBeAlternate(airport, rules)),
+      customs: tour.rules.customs === true,
     });
     const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context), {
       now: this.now(),
@@ -1652,8 +2148,17 @@ export function compareVersions(a: string, b: string): number {
   return 0;
 }
 
-/** "UA: 138 airports" when the grand tour has no name of its own. */
-const GrandTourWord = 'airports';
+/** "Grand tour UA" when the grand tour has no name of its own; its size is shown beside it. */
+const GrandTourWord = 'Grand tour';
+/** An event tour's first leg leaves at this time of day, UTC, before any shift. */
+const EventDepartureTime = '07:00:00Z';
+
+/** A grand tour needs countries or a drawn area. */
+function needsArea(request: GrandTourRequest): void {
+  if (request.countries.length === 0 && request.polygon === undefined) {
+    throw new ApiError(ApiErrorCode.badGrandTour, 'Choose a country or draw an area on the map.');
+  }
+}
 
 /** The zip of a whole series for a catalog. */
 const SeriesPackageFile = {
@@ -1701,6 +2206,11 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     start: input.start.trim().toUpperCase(),
     returnHome: input.returnHome,
     stageLegs: input.stageLegs,
+    ...(input.polygon === undefined
+      ? {}
+      : { polygon: input.polygon.map(([longitude, latitude]) => [longitude, latitude] as const) }),
+    ...(input.stageBy === undefined ? {} : { stageBy: input.stageBy }),
+    ...(input.stageHours === undefined ? {} : { stageHours: input.stageHours }),
     skipVisited: input.skipVisited,
     onlyInstalledScenery: input.onlyInstalledScenery,
     avoidHubs: input.avoidHubs ?? AircraftClasses[input.aircraftClass].avoidHubs,

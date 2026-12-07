@@ -134,6 +134,11 @@ body:has(.booklet) {
   font-size: 12pt;
 }
 
+.booklet .cover-event {
+  margin: 4pt 0 0;
+  font-size: 12pt;
+}
+
 .booklet .metrics {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -395,6 +400,58 @@ body:has(.booklet) {
   margin: 2px 0 6px;
   padding-left: 16px;
   font-size: 9.5pt;
+}
+
+/* -------------------------------------------- grand tour map (GrandBooklet) */
+
+.booklet .route-map .leg.thin {
+  stroke-width: 1.5;
+}
+
+.booklet .route-map .stop.visited,
+.booklet .map-legend .dot.visited {
+  fill: var(--booklet-route);
+  background: var(--booklet-route);
+}
+
+.booklet .route-map .stop.planned,
+.booklet .map-legend .dot.planned {
+  fill: #e0a030;
+  background: #e0a030;
+}
+
+.booklet .route-map .stop.remaining,
+.booklet .map-legend .dot.remaining {
+  fill: #ffffff;
+  background: #ffffff;
+}
+
+.booklet .route-map .stop.home,
+.booklet .map-legend .dot.home {
+  fill: var(--booklet-ink);
+  background: var(--booklet-ink);
+}
+
+.booklet .route-map .stop.visited,
+.booklet .route-map .stop.planned,
+.booklet .route-map .stop.remaining,
+.booklet .route-map .stop.home {
+  stroke-width: 1.5;
+}
+
+.booklet .map-legend .dot {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  border: 1px solid var(--booklet-route);
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+@media print {
+  .booklet .no-print {
+    display: none;
+  }
 }
 
 /* ------------------------------------------------- checklist and sources */

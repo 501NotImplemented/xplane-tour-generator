@@ -156,6 +156,14 @@ export function TourRulesEditor({
           />{' '}
           {t(CommonKey.rulesFormTeleport)}
         </label>
+        <label className="wide checkbox" title={t(CommonKey.rulesFormCustomsHint)}>
+          <input
+            type="checkbox"
+            checked={form.customs}
+            onChange={(event) => set('customs', event.target.checked)}
+          />{' '}
+          {t(CommonKey.rulesFormCustoms)}
+        </label>
         <Field label={CommonKey.rulesFormValidFrom}>
           <input
             type="date"

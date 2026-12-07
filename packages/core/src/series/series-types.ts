@@ -10,7 +10,7 @@ import type {
   GeneratorRequest,
   RouteCandidate,
 } from '../generator/generator-types';
-import type { TourRules } from '../tour/tour-types';
+import type { LegRules, TourRules } from '../tour/tour-types';
 import type { SeriesFormat } from './series.constants';
 
 export interface SeriesTemplate {
@@ -31,6 +31,8 @@ export interface SeriesTemplate {
   readonly stopSurface?: StopSurface;
   /** Stops (and drawn departures) only with installed custom scenery. */
   readonly sceneryOnly: boolean;
+  /** Clear customs at the border (customs.ts); absent in older templates: off. */
+  readonly clearCustoms?: boolean | undefined;
   /** No airport is a stop in two tours of the series. */
   readonly distinctStops: boolean;
   /** Airports the pilot has landed at are not stops. */
@@ -45,6 +47,8 @@ export interface SeriesTemplate {
   readonly plannedAt: string;
   /** Rules every tour of the series gets; absent: the class's defaults. */
   readonly rules?: TourRules;
+  /** Rules every leg of every tour gets (sharedLegRules); absent: none. */
+  readonly legRules?: LegRules | undefined;
 }
 
 /** One tour of a series as planned: not saved yet. */

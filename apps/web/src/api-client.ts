@@ -19,6 +19,7 @@ import {
   airportPath,
   airportSearchUrl,
   type AirportAbout,
+  type AreaOutline,
   type AirportDetail,
   type MetarReports,
   type LegReportingPoints,
@@ -27,8 +28,14 @@ import {
   type CatalogView,
   type Sight,
   type SourceSettings,
+  type ScoreWeights,
+  type HybridPreview,
+  type HybridSection,
+  type ScoreWeightSettings,
   airportAboutPath,
+  areaOutlinePath,
   bookletPagePath,
+  grandBookletPagePath,
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
@@ -50,6 +57,7 @@ import {
   type TourRules,
   type TourWaypoint,
   type TourBriefing,
+  type TourScenery,
   type TourSummary,
   type XPlaneLinkStatus,
   flightPath,
@@ -63,6 +71,7 @@ import {
   type SeriesEntry,
   type SeriesTemplate,
   type TourStatus,
+  type CatalogEvent,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -108,6 +117,15 @@ export async function expectOk(response: Response): Promise<Response> {
     );
   }
   return response;
+}
+
+/** An own event as the server takes it (AddEventInput). */
+export interface OwnEventBody {
+  readonly name: string;
+  readonly ident: string;
+  readonly startDate?: string;
+  readonly endDate?: string;
+  readonly url?: string;
 }
 
 export async function send<T>(method: string, path: string, body?: unknown): Promise<T> {
@@ -186,6 +204,13 @@ export interface ImportWarning {
   readonly nm?: number;
 }
 
+/** A whole grand tour read from its package (TourApi.importGrandTourPackage). */
+export interface ImportGrandTourResult {
+  readonly view: GrandTourView;
+  readonly action: ImportResult['action'];
+  readonly stages: readonly { readonly number: number; readonly result: ImportResult }[];
+}
+
 export interface ImportResult {
   readonly tour: Tour;
   readonly action: 'created' | 'replaced' | 'copied';
@@ -216,6 +241,8 @@ export interface TourChanges {
   readonly coverCredit?: string;
   /** The tour briefings by language code, whole. */
   readonly briefings?: Readonly<Record<string, TourBriefing>>;
+  /** The scenery the tour recommends or requires, whole. */
+  readonly scenery?: readonly TourScenery[];
 }
 
 export const api = {
@@ -282,6 +309,13 @@ export const api = {
     return (await expectOk(response)).json() as Promise<AirportDetail>;
   },
 
+  /** A country's or region's outline; undefined when the application has none. */
+  areaOutline: async (code: string): Promise<AreaOutline | undefined> => {
+    const response = await fetch(areaOutlinePath(code));
+    if (response.status === HttpNotFound) return undefined;
+    return (await expectOk(response)).json() as Promise<AreaOutline>;
+  },
+
   /** What Wikipedia says about an airport and the place it serves. */
   airportAbout: async (ident: string, language: string): Promise<AirportAbout> => {
     const response = await fetch(`${airportAboutPath(ident)}?${new URLSearchParams({ language })}`);
@@ -319,6 +353,23 @@ export const api = {
     if (response.status === HttpNotFound) return null;
     return (await expectOk(response)).json() as Promise<LegAirspaces>;
   },
+
+  /** The user's score weights ({} is balanced). */
+  scoreWeights: async (): Promise<ScoreWeightSettings> =>
+    (
+      await expectOk(await fetch(ApiPath.settingsScoreWeights))
+    ).json() as Promise<ScoreWeightSettings>,
+
+  setScoreWeights: async (weights: ScoreWeights): Promise<ScoreWeightSettings> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.settingsScoreWeights, {
+          method: 'PUT',
+          headers: writeHeaders(),
+          body: JSON.stringify({ weights }),
+        }),
+      )
+    ).json() as Promise<ScoreWeightSettings>,
 
   /** Which outside sources are set up. */
   sourceSettings: async (): Promise<SourceSettings> =>
@@ -369,6 +420,7 @@ export const api = {
     readonly avoidHubs?: boolean;
     readonly allowClosed?: boolean;
     readonly allowMilitary?: boolean;
+    readonly clearCustoms?: boolean;
     readonly avoided?: readonly string[];
     readonly preferred?: readonly string[];
     readonly seed?: number | string;
@@ -395,6 +447,38 @@ export const api = {
     description?: string,
   ): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', ApiPath.tours, { name, request, rank, description })).tour,
+
+  /**
+   * A route joined from pieces of candidates, built and scored by the server
+   * in the context of `request`; pieces with a `run` come from `otherRequests`.
+   */
+  composeHybrid: async (
+    request: GeneratorRequest,
+    sections: readonly HybridSection[],
+    otherRequests: readonly GeneratorRequest[] = [],
+  ): Promise<HybridPreview> =>
+    send<HybridPreview>('POST', ApiPath.generatorHybrid, {
+      request,
+      sections,
+      ...(otherRequests.length === 0 ? {} : { otherRequests }),
+    }),
+
+  saveHybridTour: async (
+    name: string,
+    request: GeneratorRequest,
+    sections: readonly HybridSection[],
+    otherRequests: readonly GeneratorRequest[] = [],
+    description?: string,
+  ): Promise<Tour> =>
+    (
+      await send<{ tour: Tour }>('POST', ApiPath.tourHybrid, {
+        name,
+        request,
+        sections,
+        ...(otherRequests.length === 0 ? {} : { otherRequests }),
+        description,
+      })
+    ).tour,
 
   updateTour: async (id: string, changes: TourChanges): Promise<Tour> =>
     (await send<{ tour: Tour }>('PATCH', tourPath(id), changes)).tour,
@@ -423,6 +507,9 @@ export const api = {
   /** Their tours; `refresh` reads every index again. */
   catalog: async (refresh = false): Promise<CatalogView[]> =>
     send('GET', `${ApiPath.catalog}?${new URLSearchParams({ refresh: String(refresh) })}`),
+  /** A catalog tour read from its checked package, not imported. */
+  catalogPreview: async (url: string, id: string): Promise<CatalogPreview> =>
+    send('POST', ApiPath.catalogPreview, { url, id }),
   /** Downloads a tour (or its newer version) into the library. */
   installFromCatalog: async (url: string, id: string): Promise<{ id: string; version: string }> =>
     send('POST', ApiPath.catalogInstall, { url, id }),
@@ -477,6 +564,23 @@ export const api = {
   removeGrandTour: async (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.grandTour.replace(':id', encodeURIComponent(id))),
 
+  // Events (plan, section 3.9).
+  eventCatalog: async (): Promise<{ events: CatalogEvent[] }> => send('GET', ApiPath.eventCatalog),
+  addEvent: async (event: OwnEventBody): Promise<CatalogEvent> =>
+    send('POST', ApiPath.eventCatalog, event),
+  removeEvent: async (id: string): Promise<unknown> =>
+    send('DELETE', ApiPath.eventCatalogOne.replace(':id', encodeURIComponent(id))),
+
+  /** A fly-in group: one event tour from each base. */
+  planFlyIn: async (
+    bases: readonly string[],
+    request: GeneratorRequestInput,
+  ): Promise<{
+    tag: string;
+    tours: { base: string; tourId: string; name: string }[];
+    failed: { base: string; reason: string }[];
+  }> => send('POST', ApiPath.flyIn, { bases, request }),
+
   // Tour series (plan, section 13).
   previewSeries: async (template: SeriesTemplateBody, count: number): Promise<SeriesPreview> =>
     send('POST', ApiPath.seriesPreview, { ...template, count }),
@@ -492,8 +596,12 @@ export const api = {
     send('POST', ApiPath.seriesMore.replace(':id', encodeURIComponent(id)), { count }),
   addToSeries: async (id: string, count: number, indexes: readonly number[]): Promise<SeriesView> =>
     send('POST', ApiPath.seriesAdd.replace(':id', encodeURIComponent(id)), { count, indexes }),
-  applySeriesRules: async (id: string, tourId: string): Promise<SeriesView> =>
-    send('POST', ApiPath.seriesRules.replace(':id', encodeURIComponent(id)), { tourId }),
+  applySeriesRules: async (id: string, tourId: string, leg?: number): Promise<SeriesView> =>
+    send(
+      'POST',
+      ApiPath.seriesRules.replace(':id', encodeURIComponent(id)),
+      leg === undefined ? { tourId } : { tourId, leg },
+    ),
   /** The whole series for a catalog: its packages and the pull request text. */
   seriesPackageUrl: (id: string): string =>
     ApiPath.seriesPackage.replace(':id', encodeURIComponent(id)),
@@ -502,6 +610,7 @@ export const api = {
 
   /** Address of the tour's printable booklet page. */
   bookletUrl: (id: string, language: string): string => bookletPagePath(id, language),
+  grandBookletUrl: (id: string, language: string): string => grandBookletPagePath(id, language),
 
   /** The tour's booklet printed to PDF by the server (takes a few seconds). */
   bookletPdf: async (id: string, language: string): Promise<Blob> =>
@@ -534,6 +643,21 @@ export const api = {
 
   removeCover: async (id: string): Promise<Tour> =>
     (await send<{ tour: Tour }>('DELETE', tourPath(id, ApiPath.tourCover))).tour,
+
+  /** Address of the whole grand tour's `.xtour` package (a plain download). */
+  grandTourPackageUrl: (id: string): string =>
+    ApiPath.grandTourPackage.replace(':id', encodeURIComponent(id)),
+
+  importGrandTour: async (file: File): Promise<ImportGrandTourResult> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.grandTourImport, {
+          method: 'POST',
+          headers: { ...writeHeaders(), 'content-type': 'application/octet-stream' },
+          body: file,
+        }),
+      )
+    ).json() as Promise<ImportGrandTourResult>,
 
   importPackage: async (file: File): Promise<ImportResult> =>
     (
@@ -598,6 +722,13 @@ export const api = {
 
   events: (): EventSource => new EventSource(ApiPath.events),
 };
+
+/** A catalog tour as its package has it (CatalogService.preview). */
+export interface CatalogPreview {
+  readonly tour: Tour;
+  /** The author's cover image as a `data:` address, with its credit. */
+  readonly cover: { readonly url: string; readonly credit: string } | null;
+}
 
 /** The address of a tour's cover image; the version makes a new image a new address. */
 export const coverUrl = (id: string, version: string): string =>

@@ -32,6 +32,8 @@ export interface TourRulesForm {
   readonly diversion: DiversionChoice;
   readonly teleportDetection: boolean;
   readonly flightRules: FlightRules;
+  /** Clear customs at the border. */
+  readonly customs: boolean;
   /** "YYYY-MM-DD" or ''. */
   readonly validFrom: string;
   readonly validTo: string;
@@ -132,6 +134,7 @@ export function tourRulesForm(rules: TourRules): TourRulesForm {
     diversion: choiceOf(rules.diversion),
     teleportDetection: rules.teleportDetection,
     flightRules: rules.flightRules,
+    customs: rules.customs === true,
     validFrom: dayOf(rules.validity?.from ?? null),
     validTo: dayOf(rules.validity?.to ?? null),
     icaoTypes: rules.allowedAircraft?.icaoTypes.join(', ') ?? '',
@@ -152,8 +155,11 @@ export function tourRulesFromForm(form: TourRulesForm, current: TourRules): Form
   const categories = list(form.categories);
   const diversion =
     form.diversion === DiversionChoice.tour ? current.diversion : ruleOf(form.diversion);
+  const rest: { -readonly [Key in keyof TourRules]: TourRules[Key] } = { ...current };
+  delete rest.customs;
   return ok({
-    ...current,
+    ...rest,
+    ...(form.customs ? { customs: true } : {}),
     legOrder: form.legOrder,
     diversion,
     teleportDetection: form.teleportDetection,

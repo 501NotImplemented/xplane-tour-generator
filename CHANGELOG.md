@@ -1,0 +1,139 @@
+# Changelog
+
+What changed for the user in each release. A fix or feature branch adds
+its lines under the version of the release branch it is merged into; the
+section becomes the notes of the GitHub release.
+
+## 0.2.0
+
+### Added
+
+- IFR routes from X-Plane navdata: departure runway, SID, airways, STAR
+  and approach on each leg, in the FMS plans and in Little Navmap.
+- Tour series, and the country grand tour: every airport of a country,
+  split into tours, with the visited ones marked on the map.
+- Touch-and-go and low pass points on legs, checked by the recorder.
+- Surprise Me and Hub and Spoke tours.
+- Little Navmap plans: export a tour, open a leg, import a plan.
+- A tour from X-Plane `.fms` and GPX files as well as Little Navmap plans
+  ("Import flight plans…"); the ends of a GPX track are taken as the
+  nearest airports.
+- The community tour catalog, and tours flown in reverse.
+- "Look inside" a catalog tour before downloading it: its cover image,
+  briefing, legs and rules, read from the checked package.
+- Scenery a tour recommends or requires: the author lists each one's name,
+  link, airport and whether it is payware; the tour, its package and the
+  catalog preview show the list, and whether the reader has a custom
+  scenery installed for each airport.
+- The country or region a route keeps to is outlined on the map: the
+  generator's countries, a grand tour's country or regions (Natural Earth,
+  about 1.7 MB of outlines shipped with the application).
+- Seaplane and helicopter classes: a seaplane on floats lands on water
+  runways only (stops and alternates), a helicopter on helipads, heliports
+  and any runway; an "Alaska on floats" test tour from Lake Hood.
+- Route score weights in Settings: how much leg lengths, runway variety,
+  scenery, small airfields, alternates, spread and daylight count when
+  candidates are ordered; 0 turns a part off. Surprise Me uses them, the
+  API and MCP take them per request, and a saved tour keeps its weights.
+- Hybrid Tour Builder: join pieces of the candidates of one run (for
+  example the start of one, the middle of another and the end of a third)
+  into a route that is checked and scored like them, compared with the
+  candidates it came from, and saved as a tour. Earlier runs of the
+  session can be brought back from a list. Pieces can also come from
+  earlier runs of the session for the same aircraft class; the saved tour
+  keeps those runs with its pieces.
+- MCP tools `compose_hybrid`, `save_hybrid_tour`, `get_presets`,
+  `get_route_warnings`, `get_logbook_stats` and `authoring_guide`, and the
+  `xplane-tour-planning` skill for Claude Code.
+- "Check the frame rate" under the map legend: moves the map over the
+  densest airports for about ten seconds and reports the frames a second
+  against the target of 50.
+- Airspaces on the way, sights and VFR reporting points for each leg.
+- Map editing of an open tour: the popup of an airport adds it where it
+  lengthens the route least, or removes it when it is a stop; the map keeps
+  its view while the tour changes.
+- Clear customs at the border, on by default: a leg into another country,
+  unless both are in the Schengen area, leaves from and lands at an airport
+  of entry. The generator puts one in as a stop and the leg card says why;
+  the tour rules, the check before publishing and the recorder check it.
+  Lists of airports of entry, with their sources, for Ukraine, Poland,
+  Slovakia, Hungary, Romania and Moldova; elsewhere a border leg is only
+  flagged. MCP tool `list_customs_countries`. Border legs take airports of
+  entry as alternates first, and Surprise Me and tour series clear customs
+  too.
+- Grand tour parts cut by flying hours (at the class's cruise speed) or
+  one per region, besides every N legs; N is then the most legs a part
+  may have. Two built-in grand tours to start from: every airport in
+  Ukraine (a part per oblast) and every public airport in Poland.
+- A whole grand tour in one `.xtour` package, each part a tour package
+  inside: Download package and Import a grand tour in the Grand tour card,
+  `GET /api/grand-tours/:id/package`, `POST /api/grand-tours/import`, MCP
+  tool `export_grand_tour`. A grand tour booklet to print: a map of every
+  part over the targets by status, the parts as a checklist, the regions.
+- A grand tour's area drawn on the map: every airport inside it, across
+  borders too, or only a chosen country's airports in it (`polygon` in
+  the API and MCP).
+- Tour series: one leg's rules for every leg of every tour (each leg
+  keeps its route string), kept for tours added later; three series
+  templates to start from (grass strips of Ukraine, weekends around Lviv,
+  regional routes of Poland), MCP tool `list_series_presets`.
+- Event Destination tours, first part: fly to an event (name, dates,
+  website) at the destination; the tour is planned to land the day
+  before it opens, saved as an event tour, and the tour view says when it
+  is planned after the event.
+- Event calendar: "From the calendar" in Fly to an event fills the
+  destination, name, website and dates from 26 airshows and fly-ins
+  (AirVenture, AERO, RIAT, Farnborough, Duxford, Avalon and more; dates
+  only where the organiser has published them, with the page they were
+  read from), plus the pilot's own events (`events.json` in the data
+  folder). API `/api/event-catalog`, MCP tools `list_events`,
+  `add_event`, `remove_event`.
+- The booklet of an event tour names the event on the cover with its
+  days and when the last leg lands, and says when the tour lands after
+  the event.
+- Fly-in groups: the same event tour from 2 to 10 bases, one tour each,
+  saved with the tag "fly-in: <event>" (Fly to an event → Fly-in group;
+  API `/api/fly-in`, MCP tool `plan_fly_in`).
+- The year's arrival procedure of an event (a NOTAM or the organiser's
+  arrival page) as a link: given in Fly to an event, kept in the tour,
+  shown in the tour view and on the booklet cover; never reproduced.
+- Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
+  `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
+  reader's airport database; the check before publishing names an airport
+  it does not know.
+- Extended tour and leg rules: altitude band, touchdown rate, speed limit
+  below a level; a test flight for the tour's author.
+
+### Changed
+
+- The README describes what the application does for a pilot; building
+  from source moved to `docs/development.md`.
+- Ukrainian terms follow R. O. Hilchenko's English-Ukrainian dictionary of
+  aviation terms: «аеродром», «льотна книжка», «ЗПС», «крейсерський
+  ешелон» and others.
+- Button labels stay centered when a button is stretched.
+
+### Fixed
+
+- When the application stops answering, the page says so and keeps
+  checking, instead of showing "running".
+- Each section keeps its own route on the map; switching sections no longer
+  shows a route from another one.
+- A wide leg table scrolls inside its panel instead of overflowing it.
+- A grand tour's default name is "Grand tour of <country>".
+- Catalog: leg and tour counts agree with the number ("1 leg", "2 tours");
+  an empty catalog says "no tours".
+- Series: the count beside "More tours" has a label; the runway surface
+  filter reads "Runway surface at stops".
+- The planner's examples are called "Ready example" instead of "Test tour".
+- Grand tours show regions by name ("Lviv Oblast", from OurAirports
+  regions.csv, now shipped and updated with "Update from OurAirports"),
+  in columns; the unassigned region reads "Region unknown". Card buttons
+  wrap with spacing, deleting kept apart.
+- The aircraft type list groups VFR and IFR classes, names each class with
+  typical types ("Light piston — C172, PA-28, SR22") and says under it what
+  the generator does with it: leg lengths, runways, cruise speed, rules.
+- Translation audit: Ukrainian units are фт, вуз and фт/хв throughout;
+  typographic apostrophes; «мапа» for the app's map; leg counts in
+  grand tours and series agree with the number; gender-neutral wording
+  for visited airports; clearer daylight warning and sights title.

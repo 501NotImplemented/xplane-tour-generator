@@ -77,4 +77,70 @@ describe('route builder', () => {
     ];
     expect(codes(polish).map((w) => w.code)).not.toContain(WarningCode.simulationOnly);
   });
+
+  it('weighs the score parts as the user asks, and leaves a part out at 0', () => {
+    const options = {
+      aircraft: AircraftClasses[AircraftClassId.lightPiston],
+      plannedAt: new Date('2027-06-15T06:00:00Z'),
+      chosen: ['A'],
+      alternatePool: [a, b, near, far],
+    };
+    const route = [a, b, near, a];
+    const balanced = buildRoute(route, routeContext(options)).score;
+    const onlyScenery = buildRoute(
+      route,
+      routeContext({
+        ...options,
+        scoreWeights: {
+          legFit: 0,
+          variety: 0,
+          gaSuitability: 0,
+          alternates: 0,
+          spread: 0,
+          daylight: 0,
+        },
+      }),
+    ).score;
+    // The parts stay as they are; only the total follows the weights.
+    expect(onlyScenery.legFit).toBe(balanced.legFit);
+    expect(onlyScenery.total).toBe(onlyScenery.scenery);
+    const allOff = buildRoute(
+      route,
+      routeContext({
+        ...options,
+        scoreWeights: {
+          legFit: 0,
+          variety: 0,
+          scenery: 0,
+          gaSuitability: 0,
+          alternates: 0,
+          spread: 0,
+          daylight: 0,
+        },
+      }),
+    ).score;
+    expect(allOff.total).toBe(0);
+  });
+});
+
+describe('alternates of a border leg that clears customs', () => {
+  const from = field('EPRZ', 50.11, 22.02, { isoCountry: 'PL' });
+  const to = field('UA-0002', 49.9, 24.2);
+  const close = field('UA-0001', 49.95, 24.25);
+  const entry = field('UKLL', 49.81, 23.96);
+  const options = {
+    aircraft: AircraftClasses[AircraftClassId.lightPiston],
+    plannedAt: new Date('2027-06-15T06:00:00Z'),
+    alternatePool: [from, to, close, entry],
+    alternatesPerLeg: 1,
+  };
+  const alternates = (customs: boolean) =>
+    buildRoute([from, to], routeContext({ ...options, customs })).legs[0]?.alternates.map(
+      (alternate) => alternate.ident,
+    );
+
+  it('puts airports of entry first, so a diversion can still clear customs', () => {
+    expect(alternates(false)).toEqual(['UA-0001']);
+    expect(alternates(true)).toEqual(['UKLL']);
+  });
 });

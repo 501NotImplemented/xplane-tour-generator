@@ -2,6 +2,14 @@
 
 export const ApiLimit = {
   maxIdentLength: 12,
+  /** A link the pilot gives, such as an event's website. */
+  maxUrlLength: 2000,
+  /** When an event usually takes place, in words. */
+  maxRecurrenceLength: 200,
+  maxEventNoteLength: 500,
+  /** Bases of one fly-in group: one tour each. */
+  minFlyInBases: 2,
+  maxFlyInBases: 10,
   maxQueryLength: 100,
   maxSearchResults: 50,
   defaultSearchResults: 20,

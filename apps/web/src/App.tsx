@@ -35,6 +35,7 @@ import { SimulatorCard } from './SimulatorCard';
 import { ToursCard } from './ToursCard';
 import { TopBar } from './TopBar';
 import type { AircraftPosition } from './map/AirportMap';
+import type { DrawnCorner } from './map/draw-layers';
 import type { DrawnRoute } from './map/route-layers';
 import { Section, SectionLabels, loadSection, saveSection } from './shell.constants';
 import { useTheme } from './theme';
@@ -48,11 +49,28 @@ export function App() {
   const { t, i18n } = useTranslation();
   const [health, setHealth] = useState<HealthResponse>();
   const [locales, setLocales] = useState<LocalesResponse>();
+  // The application's server did not answer the last health check.
+  const [serverDown, setServerDown] = useState(false);
   const [events, setEvents] = useState<EventSource>();
   const sessionExpired = useSessionExpired();
   const [theme, setTheme] = useTheme();
   const [section, setSectionState] = useState<Section>(loadSection);
-  const [route, setRoute] = useState<DrawnRoute>();
+  // Each section draws its own route; the map shows the one of the section in view.
+  const [routes, setRoutes] = useState<Partial<Record<Section, DrawnRoute>>>({});
+  const showRoute = useMemo(() => {
+    const setter =
+      (of: Section) =>
+      (next: DrawnRoute | undefined): void =>
+        setRoutes((current) => ({ ...current, [of]: next }));
+    return {
+      plan: setter(Section.plan),
+      tours: setter(Section.tours),
+      grand: setter(Section.grand),
+      series: setter(Section.series),
+      fly: setter(Section.fly),
+    };
+  }, []);
+  const route = routes[section];
   // The recorded flight opened in Flights, drawn on the map while that section is shown.
   const [openFlight, setOpenFlight] = useState<FlightRecord>();
   const [openTour, setOpenTour] = useState<string>();
@@ -64,6 +82,9 @@ export function App() {
   const [filterState, setFilterState] = useState<FilterState>(NoFilters);
   const filters = useMemo(() => toSearchFilters(filterState), [filterState]);
   const [selectedIdent, setSelectedIdent] = useState<string>();
+  // An area drawn on the map for a grand tour.
+  const [drawnArea, setDrawnArea] = useState<readonly DrawnCorner[]>([]);
+  const [drawingArea, setDrawingArea] = useState(false);
 
   const setSection = useCallback((next: Section) => {
     setSectionState(next);
@@ -71,9 +92,16 @@ export function App() {
   }, []);
 
   const refresh = useCallback(async () => {
-    const [nextHealth, nextLocales] = await Promise.all([api.health(), api.locales()]);
-    setHealth(nextHealth);
-    setLocales(nextLocales);
+    try {
+      const [nextHealth, nextLocales] = await Promise.all([api.health(), api.locales()]);
+      setHealth(nextHealth);
+      setLocales(nextLocales);
+      setServerDown(false);
+    } catch {
+      // The application was closed or is restarting: say so instead of failing quietly.
+      setHealth(undefined);
+      setServerDown(true);
+    }
   }, []);
 
   useEffect(() => {
@@ -148,6 +176,11 @@ export function App() {
           void api.setUiLanguage(language).then(() => i18n.changeLanguage(language));
         }}
       />
+      {serverDown && !sessionExpired && (
+        <p className="banner" role="alert">
+          {t(CommonKey.appServerDown)}
+        </p>
+      )}
       {sessionExpired && (
         <p className="banner" role="alert">
           {t(CommonKey.appSessionExpired)}
@@ -158,7 +191,7 @@ export function App() {
           {panel(
             Section.plan,
             <GeneratorCard
-              onSelect={setRoute}
+              onSelect={showRoute.plan}
               onSaved={(tour) => {
                 setToursRevision((revision) => revision + 1);
                 setOpenTour(tour.id);
@@ -171,7 +204,7 @@ export function App() {
             <ToursCard
               openId={openTour}
               onOpen={setOpenTour}
-              onShow={setRoute}
+              onShow={showRoute.tours}
               revision={toursRevision}
               simulatorConnected={xplane?.connected === true}
               canStartFlights={canStartFlights}
@@ -184,7 +217,7 @@ export function App() {
           {panel(
             Section.grand,
             <GrandTourCard
-              onShow={setRoute}
+              onShow={showRoute.grand}
               onOpenTour={(id) => {
                 setToursRevision((revision) => revision + 1);
                 setOpenTour(id);
@@ -196,12 +229,16 @@ export function App() {
                 setToursRevision((revision) => revision + 1);
               }}
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
+              area={drawnArea}
+              drawing={drawingArea}
+              onDrawing={setDrawingArea}
+              onArea={setDrawnArea}
             />,
           )}
           {panel(
             Section.series,
             <SeriesCard
-              onShow={setRoute}
+              onShow={showRoute.series}
               onOpenTour={(id) => {
                 setToursRevision((revision) => revision + 1);
                 setOpenTour(id);
@@ -232,7 +269,7 @@ export function App() {
                 recorder={recorder}
                 revision={toursRevision}
                 visible={section === Section.fly}
-                onShow={setRoute}
+                onShow={showRoute.fly}
                 onOpenTours={() => setSection(Section.tours)}
                 canStartFlights={canStartFlights}
               />
@@ -272,10 +309,20 @@ export function App() {
               onSelect={(ident) => {
                 setSelectedIdent(ident);
               }}
+              onDeselect={() => setSelectedIdent(undefined)}
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
               route={route}
               aircraft={aircraft}
               flight={section === Section.flights ? openFlight : undefined}
+              drawing={
+                section === Section.grand
+                  ? {
+                      corners: drawnArea,
+                      active: drawingArea,
+                      onAdd: (corner) => setDrawnArea((corners) => [...corners, corner]),
+                    }
+                  : undefined
+              }
             />
           </Suspense>
         </section>

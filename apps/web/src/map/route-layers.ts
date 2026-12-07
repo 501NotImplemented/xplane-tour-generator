@@ -19,6 +19,15 @@ export interface DrawnRoute {
   readonly legs: readonly (Pick<RouteLeg, 'alternates'> & {
     readonly ifr?: Pick<IfrRoute, 'points'>;
   })[];
+  /**
+   * The route can be changed from the map (an open tour): the popup of a
+   * selected airport offers to add it, or to remove it when it is a stop.
+   */
+  readonly edit?: RouteEditing;
+  /** Countries ("UA") or regions ("UA-46") the route is limited to: their outlines are drawn. */
+  readonly areas?: readonly string[];
+  /** What the route belongs to (a tour's id): a changed route of the same keeps the map's view. */
+  readonly key?: string;
   /** A grand tour's target airports, coloured by status (visited, planned, remaining). */
   readonly targets?: readonly {
     readonly ident: string;
@@ -28,6 +37,13 @@ export interface DrawnRoute {
   }[];
 }
 import { MapColor, MapLabel, RouteStyle } from './map.constants';
+
+export interface RouteEditing {
+  /** Whether the airport can be removed from the route. */
+  readonly canRemove: (ident: string) => boolean;
+  readonly add: (airport: { ident: string; latitude: number; longitude: number }) => void;
+  readonly remove: (ident: string) => void;
+}
 
 export const RouteSourceId = {
   line: 'route-line',
@@ -207,6 +223,7 @@ export function setRoute(
   map: MapLibreMap,
   candidate: DrawnRoute | undefined,
   animate = true,
+  fit = true,
 ): void {
   const features = routeFeatures(candidate);
   map.getSource<GeoJSONSource>(RouteSourceId.line)?.setData(features.line);
@@ -214,5 +231,6 @@ export function setRoute(
   map.getSource<GeoJSONSource>(RouteSourceId.alternates)?.setData(features.alternates);
   map.getSource<GeoJSONSource>(RouteSourceId.targets)?.setData(features.targets);
   const bounds = routeBounds(features);
-  if (bounds !== undefined) map.fitBounds(bounds, { padding: RouteStyle.fitPadding, animate });
+  if (fit && bounds !== undefined)
+    map.fitBounds(bounds, { padding: RouteStyle.fitPadding, animate });
 }

@@ -4,7 +4,7 @@ import path from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { afterEach, describe, expect, it } from 'vitest';
 import { AirportDatabase } from '../../database/airport-database';
-import { importOurAirports } from '../ourairports-import';
+import { importOurAirports, readOurAirportsRegions } from '../ourairports-import';
 
 let directory: string | undefined;
 let database: AirportDatabase | undefined;
@@ -50,5 +50,31 @@ describe('importOurAirports', () => {
     writeSnapshot('2027-01-10');
     expect((await importOurAirports(database, directory)).kind).toBe('imported');
     expect(database.ourAirportsSnapshot()).toBe('2027-01-10');
+  });
+});
+
+describe('readOurAirportsRegions', () => {
+  it('reads the region names of a snapshot, none when it has no regions file', async () => {
+    directory = mkdtempSync(path.join(os.tmpdir(), 'xtour-oa-'));
+    writeSnapshot('2026-12-04');
+    expect((await readOurAirportsRegions(directory)).size).toBe(0);
+    writeFileSync(
+      path.join(directory, 'regions.csv.gz'),
+      gzipSync(`"id","code","local_code","name","continent","iso_country","wikipedia_link","keywords"
+1,"UA-46",46,"Lviv Oblast","EU","UA","",""
+`),
+    );
+    writeFileSync(
+      path.join(directory, 'snapshot.json'),
+      JSON.stringify({
+        date: '2026-12-04',
+        files: {
+          airports: 'airports.csv.gz',
+          countries: 'countries.csv',
+          regions: 'regions.csv.gz',
+        },
+      }),
+    );
+    expect(await readOurAirportsRegions(directory)).toEqual(new Map([['UA-46', 'Lviv Oblast']]));
   });
 });

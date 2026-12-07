@@ -20,6 +20,8 @@ import {
   legResults,
   type LegProgress,
   type RecorderStatus,
+  EventTiming,
+  eventTiming,
   type Tour,
   type TourEdit,
   type TourPicture,
@@ -48,19 +50,22 @@ import { LegIfrRoute } from './LegIfrRoute';
 import { LittleNavmapImport } from './LittleNavmapImport';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
+import { SceneryEditor, SceneryList } from './TourScenery';
 import { PublishPanel, TestFlightResults, TourCheck } from './TourCheck';
 import { Markdown } from './MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from './briefing-view';
 import { LegRulesEditor, TourRulesEditor } from './RulesEditor';
-import { legRuleLines, tourRuleLines } from './rule-text';
+import { legCustoms, legRuleLines, tourRuleLines } from './rule-text';
 import { tourDescription } from './route-description';
 import {
+  addOnMapEdit,
   describedTour,
   drawnTour,
   fromDateTimeLocal,
   importText,
   importWarningText,
   parseTags,
+  removeOnMapEdit,
   statusText,
   toDateTimeLocal,
   topologyOf,
@@ -144,6 +149,24 @@ export function ToursCard({
     return () => clearTimeout(timer);
   }, [query, favoritesOnly, revision, changes]);
 
+  // The open tour on the map, with its route editable from the airport popup.
+  const editOnMapRef = useRef<(tour: Tour, edit: TourEdit) => void>(undefined);
+  const onMap = useCallback(
+    (next: Tour): DrawnRoute => ({
+      ...drawnTour(next),
+      key: next.id,
+      edit: {
+        canRemove: (ident) => removeOnMapEdit(next, ident) !== undefined,
+        add: (airport) => editOnMapRef.current?.(next, addOnMapEdit(next, airport)),
+        remove: (ident) => {
+          const edit = removeOnMapEdit(next, ident);
+          if (edit !== undefined) editOnMapRef.current?.(next, edit);
+        },
+      },
+    }),
+    [],
+  );
+
   useEffect(() => {
     if (openId === undefined) {
       setTour(undefined);
@@ -152,21 +175,28 @@ export function ToursCard({
     api.tour(openId).then(
       (opened) => {
         setTour(opened);
-        onShow(drawnTour(opened));
+        onShow(onMap(opened));
       },
       (failure: unknown) => setMessage({ text: errorText(failure, t), error: true }),
     );
     // `revision` also changes when a flight updated a tour's progress.
-  }, [openId, onShow, revision]);
+  }, [openId, onShow, onMap, revision]);
 
   const changed = useCallback(
     (next: Tour) => {
       setTour(next);
-      onShow(drawnTour(next));
+      onShow(onMap(next));
       setChanges((count) => count + 1);
     },
-    [onShow],
+    [onShow, onMap],
   );
+  editOnMapRef.current = (target, edit) => {
+    api
+      .editTour(target.id, [edit])
+      .then(changed, (failure: unknown) =>
+        setMessage({ text: errorText(failure, t), error: true }),
+      );
+  };
 
   const close = (): void => {
     onOpen(undefined);
@@ -641,6 +671,7 @@ function TourEditor({
         </p>
       )}
       {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
+      {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}
       {briefing !== undefined && <Markdown text={briefing} />}
       <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
       {tour.warnings.length > 0 && (
@@ -970,6 +1001,7 @@ function TourEditor({
         </button>
       </form>
 
+      <SceneryList scenery={tour.scenery} />
       <RuleList
         lines={tourRuleLines(tour.rules, i18n.language)}
         heading={<h4>{t(CommonKey.rulesTitle)}</h4>}
@@ -1002,7 +1034,7 @@ function TourEditor({
           <>
             {leg.ifr !== undefined && <LegIfrRoute route={leg.ifr} />}
             <RuleList
-              lines={legRuleLines(leg, i18n.language)}
+              lines={legRuleLines(leg, i18n.language, legCustoms(tour, index))}
               heading={<p className="rule-heading">{t(CommonKey.rulesLegTitle)}</p>}
             />
             <LegRulesEditor
@@ -1152,6 +1184,17 @@ function TourEditor({
           })
         }
       />
+      <SceneryEditor
+        key={`scenery-${tour.id}`}
+        scenery={tour.scenery}
+        busy={busy}
+        onSave={(scenery) =>
+          run(async () => {
+            onChanged(await api.updateTour(tour.id, { scenery }));
+            onMessage({ text: t(CommonKey.scenerySaved) });
+          })
+        }
+      />
 
       <form
         className="tour-details"
@@ -1254,4 +1297,40 @@ function saveBlob(blob: Blob, file: string): void {
   link.download = file;
   link.click();
   setTimeout(() => URL.revokeObjectURL(url));
+}
+
+/** An Event Destination tour's event, with a note when the tour is flown after it. */
+function EventLine({
+  event,
+  plannedAt,
+}: {
+  readonly event: NonNullable<Tour['event']>;
+  readonly plannedAt: string;
+}) {
+  const { t } = useTranslation();
+  const { startDate, endDate } = event;
+  const dated = startDate !== undefined && endDate !== undefined;
+  const past = dated && eventTiming({ startDate, endDate }, plannedAt) === EventTiming.after;
+  return (
+    <p className="tour-event">
+      {t(CommonKey.toursEvent)}{' '}
+      {event.url === null ? (
+        <strong>{event.name}</strong>
+      ) : (
+        <a href={event.url} target="_blank" rel="noreferrer">
+          <strong>{event.name}</strong>
+        </a>
+      )}
+      {dated && ` · ${event.startDate} – ${event.endDate}`}
+      {event.arrivalUrl !== undefined && (
+        <>
+          {' · '}
+          <a href={event.arrivalUrl} target="_blank" rel="noreferrer">
+            {t(CommonKey.toursEventArrival)}
+          </a>
+        </>
+      )}
+      {past && <span className="muted"> · {t(CommonKey.toursEventPast)}</span>}
+    </p>
+  );
 }

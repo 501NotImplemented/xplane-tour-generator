@@ -4,6 +4,7 @@
  * event names, declared once so both sides cannot drift apart.
  */
 import type { LocaleIssue } from './i18n/locale-validation';
+import type { ScoreWeights } from './generator/generator.constants';
 import type {
   AirportStarts,
   FlightStart,
@@ -19,8 +20,11 @@ export const ApiPath = {
   /** Which outside sources are set up; never their keys. */
   settingsSources: '/api/settings/sources',
   settingsCatalogs: '/api/settings/catalogs',
+  /** The user's weights of the route score (section 4). */
+  settingsScoreWeights: '/api/settings/score-weights',
   catalog: '/api/catalog',
   catalogInstall: '/api/catalog/install',
+  catalogPreview: '/api/catalog/preview',
   settingsOpenAipKey: '/api/settings/sources/openaip-key',
   i18nLocales: '/api/i18n/locales',
   i18nResources: '/api/i18n/resources/:locale/:namespace',
@@ -34,6 +38,7 @@ export const ApiPath = {
   airportSearch: '/api/airports/search',
   airport: '/api/airports/:ident',
   airportAbout: '/api/airports/:ident/about',
+  areaOutline: '/api/areas/:code',
   metar: '/api/metar',
   legSights: '/api/legs/sights',
   legReportingPoints: '/api/legs/reporting-points',
@@ -41,11 +46,17 @@ export const ApiPath = {
   airportDatabase: '/api/airport-database',
   airportDatabaseRefresh: '/api/airport-database/refresh',
   countries: '/api/countries',
+  /** Schengen members and the airports of entry the customs rule knows. */
+  customs: '/api/customs',
   airportMap: '/api/airport-map',
   ourAirportsUpdate: '/api/airport-database/ourairports-update',
   generatorCandidates: '/api/generator/candidates',
   /** POST: Surprise Me, route candidates of a drawn request. */
   generatorSurprise: '/api/generator/surprise',
+  /** POST: a route joined from pieces of a request's candidates (Hybrid Tour Builder). */
+  generatorHybrid: '/api/generator/hybrid',
+  /** POST: save a hybrid as a new tour. */
+  tourHybrid: '/api/tours/hybrid',
   tours: '/api/tours',
   tourImport: '/api/tours/import',
   tour: '/api/tours/:id',
@@ -68,6 +79,16 @@ export const ApiPath = {
   grandTourPreview: '/api/grand-tours/preview',
   grandTour: '/api/grand-tours/:id',
   grandTourReplan: '/api/grand-tours/:id/replan',
+  /** GET: the whole grand tour as one `.xtour`, its parts inside. */
+  grandTourPackage: '/api/grand-tours/:id/package',
+  /** POST: a whole grand tour's `.xtour` into the library. */
+  grandTourImport: '/api/grand-tours/import',
+  /** GET: the event catalog and the pilot's own (`?all=true` keeps past ones); POST: an own event. */
+  eventCatalog: '/api/event-catalog',
+  /** DELETE: an own event. */
+  eventCatalogOne: '/api/event-catalog/:id',
+  /** POST: a fly-in group, one event tour from each base. */
+  flyIn: '/api/fly-in',
   series: '/api/series',
   seriesPreview: '/api/series/preview',
   seriesOne: '/api/series/:id',
@@ -107,7 +128,11 @@ export function airportPath(ident: string): string {
 }
 
 /** The booklet page's address: `/?booklet=<tour id>&lang=<language>`. */
-export const BookletPage = { tourParameter: 'booklet', languageParameter: 'lang' } as const;
+export const BookletPage = {
+  tourParameter: 'booklet',
+  grandTourParameter: 'grand-booklet',
+  languageParameter: 'lang',
+} as const;
 
 /** Path of a tour's printable booklet, in the given UI language. */
 export function bookletPagePath(tourId: string, language: string): string {
@@ -117,14 +142,32 @@ export function bookletPagePath(tourId: string, language: string): string {
   })}`;
 }
 
+/** Path of a grand tour's printable booklet, in the given UI language. */
+export function grandBookletPagePath(grandTourId: string, language: string): string {
+  return `/?${new URLSearchParams({
+    [BookletPage.grandTourParameter]: grandTourId,
+    [BookletPage.languageParameter]: language,
+  })}`;
+}
+
 /** Path of what Wikipedia says about one airport. */
 export function airportAboutPath(ident: string): string {
   return ApiPath.airportAbout.replace(':ident', encodeURIComponent(ident));
 }
 
+/** Path of a country's or region's outline. */
+export function areaOutlinePath(code: string): string {
+  return ApiPath.areaOutline.replace(':code', encodeURIComponent(code));
+}
+
 /** Which outside sources the user has set up (`ApiPath.settingsSources`). */
 export interface SourceSettings {
   readonly openAipKey: boolean;
+}
+
+/** The user's score weights (`ApiPath.settingsScoreWeights`); {} is balanced. */
+export interface ScoreWeightSettings {
+  readonly weights: ScoreWeights;
 }
 
 /** Builds the concrete path of a namespace file for i18next's HTTP loading. */

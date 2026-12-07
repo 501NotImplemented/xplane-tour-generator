@@ -7,11 +7,13 @@ import {
   AircraftClassId,
   AircraftClasses,
   CommonKey,
+  CustomsCountries,
   GeneratorLimit,
   GeneratorProblem,
   RouteTopology,
   TestPresetId,
   TourLimit,
+  type TourEvent,
   LandingSource,
   WarningCode,
   type GeneratorRequest,
@@ -20,13 +22,23 @@ import {
   type RouteCandidate,
   type RouteWarning,
   type TestPreset,
+  EventCatalog,
+  type CatalogEvent,
 } from '@xtour/core';
 import { PersonalFeatures } from './personal';
+import { countryName } from './rule-text';
 
 export interface GeneratorForm {
   readonly topology: RouteTopology;
   readonly departure: string;
   readonly destination: string;
+  /** An event at the destination (point to point): name, dates, website; '' when none. */
+  readonly eventName: string;
+  readonly eventStart: string;
+  readonly eventEnd: string;
+  readonly eventUrl: string;
+  /** The year's arrival procedure, a link; '' when none. */
+  readonly eventArrivalUrl: string;
   /** Stops, or the number of spokes of a hub and spoke tour. */
   readonly stops: number;
   /** Hub and spoke: stops on each spoke. */
@@ -48,12 +60,19 @@ export interface GeneratorForm {
   readonly avoidVisited: boolean;
   /** Prefer the personal source's airports as stops (src/personal.ts). */
   readonly preferPersonal: boolean;
+  /** Clear customs at the border: on by default, it is more realistic. */
+  readonly clearCustoms: boolean;
 }
 
 export const DefaultGeneratorForm: GeneratorForm = {
   topology: RouteTopology.radialLoop,
   departure: '',
   destination: '',
+  eventName: '',
+  eventStart: '',
+  eventEnd: '',
+  eventUrl: '',
+  eventArrivalUrl: '',
   stops: GeneratorLimit.defaultStops,
   spokeStops: GeneratorLimit.defaultSpokeStops,
   aircraftClass: AircraftClassId.lightPiston,
@@ -67,6 +86,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   sameCountry: false,
   avoidVisited: false,
   preferPersonal: false,
+  clearCustoms: true,
 };
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the field's format). */
@@ -126,12 +146,14 @@ export function toRequestBody(
     topology: form.topology,
     departure: form.departure.trim().toUpperCase(),
     ...(pointToPoint && destination !== '' ? { destination } : {}),
+    ...(pointToPoint ? eventOf(form) : {}),
     stops: form.stops,
     ...(hub ? { spokeStops: form.spokeStops } : {}),
     aircraftClass: form.aircraftClass,
     avoidHubs: form.avoidHubs,
     allowClosed: form.allowClosed,
     allowMilitary: form.allowMilitary,
+    clearCustoms: form.clearCustoms,
     ...(maxTotalNm === undefined ? {} : { maxTotalNm }),
     ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
     ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
@@ -159,6 +181,7 @@ export function toSurpriseBody(
   avoidHubs: boolean;
   allowClosed: boolean;
   allowMilitary: boolean;
+  clearCustoms: boolean;
   avoided?: string[];
   preferred?: string[];
   plannedAt?: string;
@@ -171,10 +194,76 @@ export function toSurpriseBody(
     avoidHubs: form.avoidHubs,
     allowClosed: form.allowClosed,
     allowMilitary: form.allowMilitary,
+    clearCustoms: form.clearCustoms,
     ...(form.avoidVisited && visited.length > 0 ? { avoided: [...visited] } : {}),
     ...(form.preferPersonal && preferred.length > 0 ? { preferred: [...new Set(preferred)] } : {}),
     ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
   };
+}
+
+/** The event part of a request: only with a name and both dates. */
+export function eventOf(form: GeneratorForm): { event?: TourEvent } {
+  const name = form.eventName.trim();
+  if (name === '' || form.eventStart === '' || form.eventEnd === '') return {};
+  const url = form.eventUrl.trim();
+  const arrival = form.eventArrivalUrl.trim();
+  return {
+    event: {
+      name,
+      url: url === '' ? null : url,
+      startDate: form.eventStart,
+      endDate: form.eventEnd,
+      ...(arrival === '' ? {} : { arrivalUrl: arrival }),
+    },
+  };
+}
+
+/**
+ * The form flying to a calendar event: its airport as the destination, its
+ * name, website and dates. An event without published dates clears them,
+ * for the pilot to give from the event's website.
+ */
+export function withCatalogEvent(form: GeneratorForm, event: CatalogEvent): GeneratorForm {
+  return {
+    ...form,
+    destination: event.ident,
+    eventName: event.name,
+    eventUrl: event.url ?? '',
+    eventStart: event.startDate ?? '',
+    eventEnd: event.endDate ?? '',
+    eventArrivalUrl: event.arrivalUrl ?? '',
+  };
+}
+
+/** The event in the form, to keep in the pilot's own list; undefined without a name or airport. */
+export function ownEventOf(
+  form: GeneratorForm,
+): { name: string; ident: string; startDate?: string; endDate?: string; url?: string } | undefined {
+  const name = form.eventName.trim();
+  const ident = form.destination.trim().toUpperCase();
+  if (name === '' || ident === '') return undefined;
+  const url = form.eventUrl.trim();
+  const dated = form.eventStart !== '' && form.eventEnd !== '';
+  return {
+    name,
+    ident,
+    ...(dated ? { startDate: form.eventStart, endDate: form.eventEnd } : {}),
+    ...(url === '' ? {} : { url }),
+  };
+}
+
+/** The bases of a fly-in group as typed: idents split by spaces or commas, each once. */
+export function flyInBases(text: string): string[] {
+  const idents = text
+    .split(/[\s,;]+/u)
+    .map((ident) => ident.trim().toUpperCase())
+    .filter((ident) => ident !== '');
+  return [...new Set(idents)];
+}
+
+/** An event the pilot added, not one of the built-in catalog. */
+export function isOwnEvent(event: CatalogEvent): boolean {
+  return !EventCatalog.some((entry) => entry.id === event.id);
 }
 
 /** The form holding what a request (a surprise) chose, to make it again or change it. */
@@ -184,8 +273,14 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     topology: request.topology,
     departure: request.departure,
     destination: request.destination ?? '',
+    eventName: request.event?.name ?? '',
+    eventStart: request.event?.startDate ?? '',
+    eventEnd: request.event?.endDate ?? '',
+    eventUrl: request.event?.url ?? '',
+    eventArrivalUrl: request.event?.arrivalUrl ?? '',
     stops: request.stops,
     spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
+    clearCustoms: request.clearCustoms ?? form.clearCustoms,
     seed: String(request.seed),
     plannedAt: request.plannedAt.slice(0, MinutePrecision),
   };
@@ -245,6 +340,10 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
       return t(CommonKey.generatorWarningLegTooShort, { leg, limit: warning.limitNm });
     case WarningCode.simulationOnly:
       return t(CommonKey.generatorSimulationOnly);
+    case WarningCode.customsMissing:
+      return t(CommonKey.generatorWarningCustomsMissing, { leg, ident: warning.ident });
+    case WarningCode.customsNotCovered:
+      return t(CommonKey.generatorWarningCustomsNotCovered, { leg, country: warning.ident });
   }
 }
 
@@ -267,10 +366,13 @@ export const AircraftClassKeys: Readonly<Record<AircraftClassId, CommonKey>> = {
   [AircraftClassId.turboprop]: CommonKey.generatorClassTurboprop,
   [AircraftClassId.regionalTurboprop]: CommonKey.generatorClassRegionalTurboprop,
   [AircraftClassId.jet]: CommonKey.generatorClassJet,
+  [AircraftClassId.seaplane]: CommonKey.generatorClassSeaplane,
+  [AircraftClassId.helicopter]: CommonKey.generatorClassHelicopter,
 };
 
 export const PresetKeys: Readonly<Record<TestPresetId, CommonKey>> = {
   [TestPresetId.alaska]: CommonKey.generatorPresetAlaska,
+  [TestPresetId.alaskaFloats]: CommonKey.generatorPresetAlaskaFloats,
   [TestPresetId.ukraine]: CommonKey.generatorPresetUkraine,
   [TestPresetId.germany]: CommonKey.generatorPresetGermany,
 };
@@ -343,4 +445,17 @@ export function defaultTourDescription(candidate: RouteCandidate): string {
     .map((airport) => `${airport.ident} ${airport.name}`)
     .join(' → ')
     .slice(0, TourLimit.maxDescriptionLength);
+}
+
+/**
+ * The hint of "Clear customs at the border": why it is more realistic, and
+ * the countries with a list of airports of entry (elsewhere it cannot check).
+ */
+export function customsHint(t: TFunction, language: string): string {
+  const names = CustomsCountries.map((country) => countryName(country.country, language));
+  const countries =
+    names.length === 0
+      ? t(CommonKey.generatorClearCustomsNone)
+      : new Intl.ListFormat(language, { type: 'conjunction' }).format(names);
+  return t(CommonKey.generatorClearCustomsHint, { countries });
 }

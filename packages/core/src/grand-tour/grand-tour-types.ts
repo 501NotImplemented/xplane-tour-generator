@@ -5,11 +5,11 @@
  * ordered stages, and works out the progress from the airports visited.
  */
 import type { AircraftClassId } from '../generator/generator.constants';
-import type { GrandTargetStatus, GrandTourFormat } from './grand-tour.constants';
+import type { GrandStageBy, GrandTargetStatus, GrandTourFormat } from './grand-tour.constants';
 
 /** What the pilot asks for. */
 export interface GrandTourRequest {
-  /** ISO 3166-1 alpha-2. */
+  /** ISO 3166-1 alpha-2; may be empty when `polygon` gives the area. */
   readonly countries: readonly string[];
   /** ISO 3166-2 codes (OurAirports' `iso_region`); empty: the whole countries. */
   readonly regions: readonly string[];
@@ -18,7 +18,20 @@ export interface GrandTourRequest {
   readonly start: string;
   /** The last stage ends back at the start. */
   readonly returnHome: boolean;
+  /**
+   * Legs per stage; with `stageBy` hours or region, the most legs a stage
+   * may have.
+   */
   readonly stageLegs: number;
+  /** How stages are cut; absent (older grand tours): every `stageLegs` legs. */
+  readonly stageBy?: GrandStageBy | undefined;
+  /** Flying hours per stage, with `stageBy` hours. */
+  readonly stageHours?: number | undefined;
+  /**
+   * An area drawn by the pilot: corners as [longitude, latitude], the ring
+   * closing by itself. With countries too, an airport must be in both.
+   */
+  readonly polygon?: readonly (readonly [number, number])[] | undefined;
   /** Airports already visited are left out of the targets. */
   readonly skipVisited: boolean;
   /** Only airports with a custom scenery pack installed. */
@@ -58,7 +71,12 @@ export interface GrandTourPlan {
   /** At the class's cruise speed, without taxi or climb. */
   readonly flightMinutes: number;
   /** Target airports by region code, for the area's overview. */
-  readonly regions: readonly { readonly code: string; readonly count: number }[];
+  readonly regions: readonly {
+    readonly code: string;
+    /** The region's name (OurAirports), when known. */
+    readonly name?: string | undefined;
+    readonly count: number;
+  }[];
 }
 
 export interface GrandStage {

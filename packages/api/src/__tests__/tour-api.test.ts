@@ -5,6 +5,9 @@ import os from 'node:os';
 import path from 'node:path';
 import {
   AircraftClassId,
+  GrandStageBy,
+  GrandTourExamples,
+  SeriesPresets,
   CheckCode,
   FlightRules,
   TourType,
@@ -17,8 +20,13 @@ import {
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
 import {
+  AddEventInput,
+  PlanFlyInInput,
+  ComposeHybridInput,
   GenerateCandidatesInput,
+  GrandTourRequestInput,
   PreviewSeriesInput,
+  SaveHybridTourInput,
   SaveTourInput,
   UpdateTourInput,
 } from '../api-inputs';
@@ -27,6 +35,7 @@ import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
+import { EventFile, EventLibrary } from '../event-library';
 import { testNavdata } from './navdata-fixture';
 import { sampleTour } from './tour-fixture';
 import { readPackage, writePackage } from '../tour-package';
@@ -156,6 +165,172 @@ describe('tour API', () => {
       api.getAlternates({ ident, aircraftClass: AircraftClassId.stol });
     expect(ask('NONE')).toThrow(expect.objectContaining({ code: ApiErrorCode.notFound }));
     expect(ask('HELI')).toThrow(expect.objectContaining({ code: ApiErrorCode.notUsable }));
+  });
+
+  it('joins pieces of candidates into a hybrid, compares it, and saves it as a tour', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const first = present(generated.candidates[0]);
+    const second = present(generated.candidates[1]);
+    const sections = [
+      { rank: 1, from: 0, to: 2 },
+      { rank: 2, from: 2, to: 4 },
+    ];
+    const hybrid = api.composeHybrid(
+      ComposeHybridInput.parse({ request: generated.request, sections }),
+    );
+    const expected = [
+      ...first.airports.slice(0, 3).map((airport) => airport.ident),
+      ...second.airports
+        .slice(2, 5)
+        .map((airport) => airport.ident)
+        .filter((ident, index) => index > 0 || ident !== first.airports[2]?.ident),
+    ];
+    expect(hybrid.candidate.airports.map((airport) => airport.ident)).toEqual(expected);
+    expect(hybrid.candidate.score.total).toBeGreaterThan(0);
+    expect(hybrid.sources.map((source) => [source.run, source.rank])).toEqual([
+      [0, 1],
+      [0, 2],
+    ]);
+    expect(hybrid.sources[0]?.total).toBe(first.score.total);
+
+    const { tour } = await api.saveHybridTour(
+      SaveHybridTourInput.parse({ name: 'Hybrid', request: generated.request, sections }),
+    );
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(expected);
+    expect(tour.generation).toMatchObject({ rank: 1, hybrid: sections });
+    expect(() =>
+      api.composeHybrid(
+        ComposeHybridInput.parse({
+          request: generated.request,
+          sections: [{ rank: 9, from: 0, to: 1 }],
+        }),
+      ),
+    ).toThrow(expect.objectContaining({ code: ApiErrorCode.badHybrid }));
+  });
+
+  it('takes hybrid pieces from another run and keeps that run with the saved tour', async () => {
+    const { api } = await withLibrary();
+    const own = api.generateCandidates(loopRequest);
+    const other = api.generateCandidates({ ...loopRequest, seed: 8 });
+    const mine = present(own.candidates[0]);
+    const theirs = present(other.candidates[1]);
+    const sections = [
+      { rank: 1, from: 0, to: 2 },
+      { run: 1, rank: 2, from: 2, to: 4 },
+    ];
+    const input = { request: own.request, otherRequests: [other.request], sections };
+    const hybrid = api.composeHybrid(ComposeHybridInput.parse(input));
+    const idents = hybrid.candidate.airports.map((airport) => airport.ident);
+    expect(idents.slice(0, 3)).toEqual(mine.airports.slice(0, 3).map((airport) => airport.ident));
+    expect(idents).toEqual(expect.arrayContaining([theirs.airports[3]?.ident]));
+    expect(hybrid.sources).toEqual([
+      { run: 0, rank: 1, total: mine.score.total, totalNm: mine.totalNm },
+      { run: 1, rank: 2, total: theirs.score.total, totalNm: theirs.totalNm },
+    ]);
+    // Scored in the context of the hybrid's own request.
+    expect(hybrid.request).toEqual(own.request);
+
+    const { tour } = await api.saveHybridTour(
+      SaveHybridTourInput.parse({ ...input, name: 'Two runs' }),
+    );
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(idents);
+    expect(tour.generation).toMatchObject({
+      rank: 1,
+      hybrid: sections,
+      hybridRequests: [other.request],
+    });
+
+    const refuse = (change: object) => () =>
+      api.composeHybrid(ComposeHybridInput.parse({ ...input, ...change }));
+    expect(refuse({ otherRequests: [] })).toThrow(
+      expect.objectContaining({ code: ApiErrorCode.badHybrid }),
+    );
+    expect(
+      refuse({
+        otherRequests: [{ ...other.request, aircraftClass: AircraftClassId.stol }],
+      }),
+    ).toThrow(expect.objectContaining({ code: ApiErrorCode.badHybrid }));
+  });
+
+  it('plans a fly-in group: one event tour from each base, sharing a tag', async () => {
+    const { api, library } = await withLibrary();
+    const input = PlanFlyInInput.parse({
+      bases: ['g00', 'G09', 'g00', 'G99', 'NOPE'],
+      request: {
+        topology: RouteTopology.pointToPoint,
+        departure: 'G00',
+        destination: 'G99',
+        stops: 4,
+        aircraftClass: AircraftClassId.lightPiston,
+        seed: 3,
+        event: {
+          name: 'Grid fly-in',
+          url: null,
+          startDate: '2027-07-20',
+          endDate: '2027-07-26',
+        },
+      },
+    });
+    const result = await api.planFlyIn(input);
+    expect(result.tag).toBe('fly-in: Grid fly-in');
+    expect(result.tours.map((tour) => tour.base)).toEqual(['G00', 'G09']);
+    expect(result.failed.map((entry) => entry.base)).toEqual(['G99', 'NOPE']);
+    for (const { tourId } of result.tours) {
+      const tour = present(await library.get(tourId));
+      expect(tour.tags).toEqual(['fly-in: Grid fly-in']);
+      expect(tour.type).toBe('event-destination');
+      expect(present(tour.stops.at(-1)).ident).toBe('G99');
+      expect(Date.parse(present(tour.legs.at(-1)).arriveAt)).toBeLessThan(
+        Date.parse('2027-07-20T00:00:00Z'),
+      );
+    }
+    await expect(
+      api.planFlyIn(
+        PlanFlyInInput.parse({ ...input, request: { ...input.request, event: undefined } }),
+      ),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badEvent });
+  });
+
+  it('plans an event tour to land before the event opens, and saves it as one', async () => {
+    const { api } = await withLibrary();
+    const event = {
+      name: 'Grid fly-in',
+      url: 'https://example.org/fly-in',
+      startDate: '2027-07-20',
+      endDate: '2027-07-26',
+    };
+    const input = GenerateCandidatesInput.parse({
+      topology: RouteTopology.pointToPoint,
+      departure: 'g00',
+      destination: 'g99',
+      stops: 6,
+      aircraftClass: AircraftClassId.lightPiston,
+      seed: 5,
+      event,
+    });
+    const generated = api.generateCandidates(input);
+    expect(generated.candidates.length).toBeGreaterThan(0);
+    for (const candidate of generated.candidates) {
+      const arrival = present(candidate.legs.at(-1)).arriveAt;
+      expect(Date.parse(arrival)).toBeLessThan(Date.parse('2027-07-20T00:00:00Z'));
+    }
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'To the fly-in', request: generated.request, rank: 1 }),
+    );
+    expect(tour.type).toBe('event-destination');
+    expect(tour.event).toEqual(event);
+    const fixed = api.generateCandidates({ ...input, plannedAt: '2027-07-25T07:00:00.000Z' });
+    expect(fixed.request.plannedAt).toBe('2027-07-25T07:00:00.000Z');
+    expect(() =>
+      api.generateCandidates(GenerateCandidatesInput.parse({ ...input, destination: undefined })),
+    ).toThrow(expect.objectContaining({ code: ApiErrorCode.badEvent }));
+    expect(
+      GenerateCandidatesInput.safeParse({
+        ...input,
+        event: { ...event, endDate: '2027-07-01' },
+      }).success,
+    ).toBe(false);
   });
 
   it('saves the candidate the engine makes again, never one sent by the caller', async () => {
@@ -331,6 +506,50 @@ describe('tour API', () => {
     await expect(
       api.updateTour({ id: tour.id, legs: [{ index: 40, rules: null, waypoints: [] }] }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badEdit });
+
+    // Scenery: idents as the database spells them; only http(s) links.
+    const { tour: scenic } = await api.updateTour(
+      UpdateTourInput.parse({
+        id: tour.id,
+        scenery: [
+          {
+            name: ' Field <i>G33</i> ',
+            url: 'https://example.org/g33',
+            ident: 'g33',
+            payware: false,
+            required: true,
+          },
+          {
+            name: 'Mesh',
+            url: 'http://example.org/mesh',
+            ident: null,
+            payware: true,
+            required: false,
+          },
+          {
+            name: 'New strip',
+            url: 'https://example.org/new',
+            ident: 'zz9',
+            payware: false,
+            required: false,
+          },
+        ],
+      }),
+    );
+    expect(scenic.scenery?.map((item) => [item.name, item.ident])).toEqual([
+      ['Field G33', 'G33'],
+      ['Mesh', null],
+      ['New strip', 'ZZ9'],
+    ]);
+    expect(scenic.briefings?.['uk']?.title).toBe('Правила');
+    expect(() =>
+      UpdateTourInput.parse({
+        id: tour.id,
+        scenery: [
+          { name: 'Bad', url: 'javascript:alert(1)', ident: null, payware: false, required: false },
+        ],
+      }),
+    ).toThrow();
 
     // A touch and go takes its place and name from the database.
     const base = briefed.stops[0];
@@ -581,6 +800,47 @@ describe('tour API', () => {
     ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
   });
 
+  it('makes a tour from X-Plane FMS and GPX files, finding GPX ends by position', async () => {
+    const { api } = await withLibrary();
+    const fms = [
+      'I',
+      '1100 Version',
+      'CYCLE 2612',
+      'ADEP G55',
+      'ADES G56',
+      'NUMENR 3',
+      '1 G55 ADEP 300.000000 49.500000 30.000000',
+      '28 BRIDGE DRCT 0.000000 49.600000 30.200000',
+      '1 G56 ADES 300.000000 49.500000 30.600000',
+    ].join('\n');
+    // A track: its ends lie within a mile of G56 and G66, with no names.
+    const gpx =
+      '<?xml version="1.0"?><gpx version="1.1" creator="test"><trk><trkseg>' +
+      '<trkpt lat="49.505" lon="30.6"/><trkpt lat="49.8" lon="30.6"/>' +
+      '<trkpt lat="50.005" lon="30.6"/></trkseg></trk></gpx>';
+    const { tour, warnings } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [
+        { name: 'first.fms', text: fms },
+        { name: 'second.gpx', text: gpx },
+      ],
+    });
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(['G55', 'G56', 'G66']);
+    expect(warnings).toEqual([]);
+    expect(tour.legs[0]?.waypoints).toEqual([
+      { ident: 'BRIDGE', name: null, latitude: 49.6, longitude: 30.2, radiusNm: null },
+    ]);
+    expect(tour.legs[1]?.waypoints).toEqual([]);
+
+    const nowhere = '<gpx><rte><rtept lat="10" lon="10"/><rtept lat="10.1" lon="10"/></rte></gpx>';
+    await expect(
+      api.importLnmpln({
+        aircraftClass: AircraftClassId.lightPiston,
+        plans: [{ name: 'far.gpx', text: nowhere }],
+      }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badPlan, message: /^far\.gpx: no airport/ });
+  });
+
   it('looks for a tour picture once, keeps it, and finds another on request', async () => {
     const { library } = await withLibrary();
     const asked: (readonly string[])[] = [];
@@ -800,6 +1060,75 @@ describe('grand tours', () => {
     expect(await library.get(present(first).tourId)).toBeDefined();
   });
 
+  it('keeps how the parts are cut, and older grand tours cut every N legs', async () => {
+    const { api } = await withGrandTours();
+    const byHours = await api.createGrandTour({
+      ...request,
+      stageBy: GrandStageBy.hours,
+      stageHours: 1,
+    });
+    expect(byHours.grandTour.request).toMatchObject({ stageBy: 'hours', stageHours: 1 });
+    const reloaded = await api.getGrandTour({ id: byHours.grandTour.id });
+    expect(reloaded.grandTour.request.stageBy).toBe(GrandStageBy.hours);
+    expect(byHours.grandTour.stages.length).toBeGreaterThan(10);
+
+    const legacy = await api.createGrandTour(request);
+    expect(legacy.grandTour.request).not.toHaveProperty('stageBy');
+  });
+
+  it('exports the whole grand tour as one package and imports it, a copy when it is there', async () => {
+    const { api, library } = await withGrandTours();
+    const view = await api.createGrandTour({ ...request, name: 'Every field' });
+    const { name, bytes } = await api.exportGrandTourPackage({ id: view.grandTour.id });
+    expect(name).toBe('every-field.xtour');
+    await expect(api.importPackage(bytes)).rejects.toMatchObject({ code: 'missing-file' });
+
+    const copy = await api.importGrandTourPackage(bytes);
+    expect(copy.action).toBe('copied');
+    expect(copy.view.grandTour.id).not.toBe(view.grandTour.id);
+    expect(copy.stages).toHaveLength(view.grandTour.stages.length);
+    const copiedIds = copy.view.grandTour.stages.map((stage) => stage.tourId);
+    for (const id of copiedIds) expect(await library.get(id)).toBeDefined();
+    expect(copiedIds).not.toEqual(view.grandTour.stages.map((stage) => stage.tourId));
+    expect(copy.view.grandTour.stages.map((stage) => stage.idents)).toEqual(
+      view.grandTour.stages.map((stage) => stage.idents),
+    );
+
+    const first = directory;
+    const fresh = await withGrandTours();
+    if (first) await rm(first, { recursive: true, force: true });
+    const created = await fresh.api.importGrandTourPackage(bytes);
+    expect(created.action).toBe('created');
+    expect(created.view.grandTour.id).toBe(view.grandTour.id);
+    expect(created.view.grandTour.stages).toEqual(view.grandTour.stages);
+    expect((await fresh.api.listGrandTours()).grandTours).toHaveLength(1);
+  });
+
+  it('takes an area drawn on the map, with or without countries', async () => {
+    const { api } = await withGrandTours();
+    // Around the first two columns (longitude 27 and 27.6) of the grid.
+    const polygon: [number, number][] = [
+      [26.8, 46.8],
+      [27.8, 46.8],
+      [27.8, 52],
+      [26.8, 52],
+    ];
+    const drawn = await api.createGrandTour({ ...request, countries: [], polygon });
+    expect(drawn.grandTour.name).toBe('Grand tour');
+    expect(drawn.grandTour.request.polygon).toEqual(polygon);
+    for (const target of drawn.targets) expect(target.longitude).toBeLessThan(27.8);
+    expect(drawn.counts.total).toBe(19);
+    await expect(api.previewGrandTour({ ...request, countries: [] })).rejects.toMatchObject({
+      code: ApiErrorCode.badGrandTour,
+    });
+  });
+
+  it('takes every built-in example as a request', () => {
+    for (const example of GrandTourExamples) {
+      expect(GrandTourRequestInput.safeParse(example.request).success).toBe(true);
+    }
+  });
+
   it('refuses an unknown start and an area without airports', async () => {
     const { api } = await withGrandTours();
     await expect(api.previewGrandTour({ ...request, start: 'NONE' })).rejects.toMatchObject({
@@ -925,6 +1254,52 @@ describe('tour series', () => {
     ).rejects.toMatchObject({ code: ApiErrorCode.badSeries });
   });
 
+  it('takes every series preset as a template', () => {
+    for (const preset of SeriesPresets) {
+      expect(PreviewSeriesInput.safeParse({ ...preset.template, count: 2 }).success).toBe(true);
+    }
+  });
+
+  it("gives every leg the rules of one leg, each leg's route string kept", async () => {
+    const { api, library } = await withSeries();
+    const preview = await api.previewSeries(input);
+    const view = await api.createSeries({ template: preview.template, count: 4, indexes: [0, 1] });
+    const first = present(view.tours[0]).tourId;
+    const second = present(view.tours[1]).tourId;
+    const source = present(await library.get(present(first)));
+    const shared = { maxTouchdownFpm: 300, altitudeBand: { minFeet: 1000, maxFeet: 3000 } };
+    await library.update({
+      ...source,
+      legs: source.legs.map((leg, index) =>
+        index === 0 ? { ...leg, rules: { ...shared, routeString: 'DCT' } } : leg,
+      ),
+    });
+    const other = present(await library.get(present(second)));
+    await library.update({
+      ...other,
+      legs: other.legs.map((leg, index) =>
+        index === 1 ? { ...leg, rules: { routeString: 'OWN' } } : leg,
+      ),
+    });
+
+    const applied = await api.applySeriesRules({ id: view.series.id, tourId: first, leg: 0 });
+    expect(applied.series.template.legRules).toEqual(shared);
+    const ruled = present(await library.get(present(second)));
+    expect(ruled.legs.map((leg) => leg.rules)).toEqual(
+      ruled.legs.map((_, index) => (index === 1 ? { ...shared, routeString: 'OWN' } : shared)),
+    );
+    expect(present(await library.get(first)).legs[0]?.rules).toEqual({
+      ...shared,
+      routeString: 'DCT',
+    });
+    const added = await api.addToSeries({ id: view.series.id, count: 1, indexes: [4] });
+    const later = present(await library.get(present(added.tours.at(-1)).tourId));
+    expect(later.legs.every((leg) => leg.rules?.maxTouchdownFpm === 300)).toBe(true);
+    await expect(
+      api.applySeriesRules({ id: view.series.id, tourId: first, leg: 99 }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badSeries });
+  });
+
   it('exports every tour as a catalog holds it, with the pull request text', async () => {
     const { api } = await withSeries();
     const preview = await api.previewSeries(input);
@@ -993,5 +1368,135 @@ describe('IFR routes', () => {
     expect(tour.legs.every((leg) => leg.ifr !== undefined)).toBe(true);
     const later = await routed.updateTour({ id: tour.id, plannedAt: '2027-06-16T06:00:00Z' });
     expect(later.tour.legs.map((leg) => leg.ifr)).toEqual(tour.legs.map((leg) => leg.ifr));
+  });
+});
+
+describe('clear customs at the border', () => {
+  const borderPool: GeneratorAirport[] = [
+    { ...field('PL-0001', 49.68, 21.75), isoCountry: 'PL' },
+    { ...field('EPRZ', 50.11, 22.02), isoCountry: 'PL' },
+    field('UKLL', 49.81, 23.96),
+    field('UA-0001', 49.3, 25.2),
+  ];
+  const borderSource: AirportSource = {
+    ...source,
+    airport: (ident) =>
+      borderPool.some((airport) => airport.ident === ident)
+        ? ({ ident } as AirportDetail)
+        : undefined,
+    generatorPool: () => borderPool,
+  };
+
+  it('saves the customs stops and rule, and works them out again when the rule changes', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const api = new TourApi({
+      airports: borderSource,
+      tours: new TourLibrary(path.join(directory, 'tours'), 'test'),
+      now: () => now,
+      newId: () => '00000000-0000-4000-8000-000000000999',
+    });
+    const generated = api.generateCandidates(
+      GenerateCandidatesInput.parse({
+        topology: RouteTopology.pointToPoint,
+        departure: 'PL-0001',
+        destination: 'UA-0001',
+        stops: 0,
+        aircraftClass: AircraftClassId.lightPiston,
+        clearCustoms: true,
+        seed: 1,
+        plannedAt: '2027-06-15T06:00:00Z',
+      }),
+    );
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Customs', request: generated.request, rank: 1 }),
+    );
+    expect(tour.rules.customs).toBe(true);
+    expect(tour.stops.map((stop) => [stop.ident, stop.classification])).toEqual([
+      ['PL-0001', null],
+      ['EPRZ', 'customs'],
+      ['UKLL', 'customs'],
+      ['UA-0001', null],
+    ]);
+
+    const { tour: direct } = await api.editTour({
+      id: tour.id,
+      edits: [
+        { kind: 'remove', index: 1 },
+        { kind: 'remove', index: 1 },
+      ],
+    });
+    expect(direct.warnings.filter((warning) => warning.code === 'customs-missing')).toEqual([
+      { code: 'customs-missing', leg: 0, ident: 'PL-0001' },
+      { code: 'customs-missing', leg: 0, ident: 'UA-0001' },
+    ]);
+    const off: Record<string, unknown> = { ...direct.rules };
+    delete off.customs;
+    const { tour: relaxed } = await api.updateTour(
+      UpdateTourInput.parse({ id: tour.id, rules: off }),
+    );
+    expect(relaxed.warnings.some((warning) => warning.code === 'customs-missing')).toBe(false);
+  });
+});
+
+describe('events', () => {
+  async function withEvents() {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-events-'));
+    const api = new TourApi({
+      airports: source,
+      now: () => now,
+      ownEvents: new EventLibrary(directory),
+    });
+    return { api, folder: directory };
+  }
+
+  it('lists the catalog: dated events not over yet, then the others', async () => {
+    const api = new TourApi({ airports: source, now: () => now });
+    const ids = (await api.listEvents()).events.map((event) => event.id);
+    expect(ids.slice(0, 2)).toEqual(['riat-2027', 'airventure-2027']);
+    expect(ids).toContain('farnborough');
+    expect(ids).not.toContain('sun-n-fun-2027');
+    expect((await api.listEvents(true)).events.map((event) => event.id)[0]).toBe('sun-n-fun-2027');
+    await expect(
+      api.addEvent(AddEventInput.parse({ name: 'Fly-in', ident: 'EDFE' })),
+    ).rejects.toMatchObject({ code: ApiErrorCode.noTourStore });
+  });
+
+  it('keeps own events, with dates or without, and removes them', async () => {
+    const { api, folder } = await withEvents();
+    const dated = await api.addEvent(
+      AddEventInput.parse({
+        name: ' Club fly-in ',
+        ident: 'edfe',
+        startDate: '2027-06-20',
+        endDate: '2027-06-21',
+      }),
+    );
+    expect(dated).toMatchObject({ name: 'Club fly-in', ident: 'EDFE', source: null, url: null });
+    const undated = await api.addEvent(
+      AddEventInput.parse({ name: 'Grass days', ident: 'EDFM', recurrence: 'Every August' }),
+    );
+    expect(undated.startDate).toBeUndefined();
+    const ids = (await api.listEvents()).events.map((event) => event.id);
+    expect(ids[0]).toBe(dated.id);
+    expect(ids).toContain(undated.id);
+    const stored = JSON.parse(await readFile(path.join(folder, EventFile.name), 'utf8'));
+    expect(stored.events).toHaveLength(2);
+
+    await api.removeEvent({ id: dated.id });
+    expect((await api.listEvents()).events.map((event) => event.id)).not.toContain(dated.id);
+    await expect(api.removeEvent({ id: dated.id })).rejects.toMatchObject({
+      code: ApiErrorCode.notFound,
+    });
+    expect(() =>
+      AddEventInput.parse({ name: 'Half', ident: 'EDFE', startDate: '2027-06-20' }),
+    ).toThrow();
+    expect(() =>
+      AddEventInput.parse({
+        name: 'Backwards',
+        ident: 'EDFE',
+        startDate: '2027-06-21',
+        endDate: '2027-06-20',
+      }),
+    ).toThrow();
   });
 });

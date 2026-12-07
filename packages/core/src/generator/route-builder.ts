@@ -4,6 +4,13 @@
  * builds its candidates with it, and editing a tour (M5) builds the edited
  * route with it, so a route is worked out by one rule wherever it comes from.
  */
+import {
+  checkCustomsLeg,
+  customsStopIndexes,
+  CustomsStatus,
+  isAirportOfEntry,
+  needsCustoms,
+} from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { magneticVariation, toMagnetic } from '../geo/magnetic';
 import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
@@ -13,9 +20,12 @@ import {
   GeneratorLimit,
   ScoreScale,
   SceneryValue,
-  ScoreWeight,
+  ScoreParts,
   SizeBuckets,
+  scoreWeightsOf,
   type AircraftClass,
+  type ScorePart,
+  type ScoreWeights,
 } from './generator.constants';
 import {
   WarningCode,
@@ -44,8 +54,16 @@ export interface RouteContext {
   readonly chosen: ReadonlySet<string>;
   /** Magnetic variation at an airport on the planned date, degrees east. */
   readonly variationAt: (airport: GeneratorAirport) => number;
-  /** Alternates of a leg, best first; never the leg's departure. */
-  readonly alternatesFor: (from: string, to: GeneratorAirport) => Alternate[];
+  /**
+   * Alternates of a leg, best first; never the leg's departure. With
+   * ntryFirst (a border leg that clears customs), airports of entry come
+   * first, so a diversion still lands where customs can be cleared.
+   */
+  readonly alternatesFor: (from: string, to: GeneratorAirport, entryFirst?: boolean) => Alternate[];
+  /** The weight of each part of the score; absent: balanced. */
+  readonly scoreWeights?: Readonly<Record<ScorePart, number>>;
+  /** Clear customs at the border: border legs are checked (customs.ts). */
+  readonly customs?: boolean;
 }
 
 export interface RouteContextOptions {
@@ -58,6 +76,8 @@ export interface RouteContextOptions {
   /** Airports that may be alternates (already filtered by the rules). */
   readonly alternatePool: readonly GeneratorAirport[];
   readonly alternatesPerLeg?: number;
+  readonly scoreWeights?: ScoreWeights | undefined;
+  readonly customs?: boolean | undefined;
 }
 
 /** A context that works variation and alternates out once per airport. */
@@ -82,7 +102,7 @@ export function routeContext(options: RouteContextOptions): RouteContext {
   };
   const near = new Map<string, Alternate[]>();
   const perLeg = options.alternatesPerLeg ?? GeneratorLimit.alternatesPerLeg;
-  const alternatesFor = (from: string, to: GeneratorAirport): Alternate[] => {
+  const alternatesFor = (from: string, to: GeneratorAirport, entryFirst = false): Alternate[] => {
     let list = near.get(to.ident);
     if (list === undefined) {
       list = alternatesNear(
@@ -94,7 +114,14 @@ export function routeContext(options: RouteContextOptions): RouteContext {
       );
       near.set(to.ident, list);
     }
-    return list.filter((alternate) => alternate.ident !== from).slice(0, perLeg);
+    const others = list.filter((alternate) => alternate.ident !== from);
+    const ordered = entryFirst
+      ? [
+          ...others.filter((alternate) => isAirportOfEntry(alternate.ident)),
+          ...others.filter((alternate) => !isAirportOfEntry(alternate.ident)),
+        ]
+      : others;
+    return ordered.slice(0, perLeg);
   };
   return {
     aircraft,
@@ -105,6 +132,8 @@ export function routeContext(options: RouteContextOptions): RouteContext {
     chosen: new Set(options.chosen ?? []),
     variationAt,
     alternatesFor,
+    scoreWeights: scoreWeightsOf(options.scoreWeights),
+    ...(options.customs === true ? { customs: true } : {}),
   };
 }
 
@@ -122,7 +151,9 @@ export function buildRoute(
   const warnings: RouteWarning[] = [];
   for (const [index, { from, to, distanceNm }] of pairs.entries()) {
     const times = schedule.legs[index] as (typeof schedule.legs)[number];
-    const legAlternates = context.alternatesFor(from.ident, to);
+    const borderLeg =
+      context.customs === true && needsCustoms(from.isoCountry, to.isoCountry, times.departAt);
+    const legAlternates = context.alternatesFor(from.ident, to, borderLeg);
     if (legAlternates.length === 0) {
       warnings.push({
         code: WarningCode.noAlternate,
@@ -135,6 +166,17 @@ export function buildRoute(
       warnings.push({ code: WarningCode.legTooLong, leg: index, limitNm: context.legMax });
     } else if (distanceNm < context.legMin) {
       warnings.push({ code: WarningCode.legTooShort, leg: index, limitNm: context.legMin });
+    }
+    if (context.customs === true) {
+      const customs = checkCustomsLeg(from, to, times.departAt);
+      for (const ident of customs.missing) {
+        warnings.push({ code: WarningCode.customsMissing, leg: index, ident });
+      }
+      if (customs.status === CustomsStatus.notCovered) {
+        for (const ident of customs.notCovered) {
+          warnings.push({ code: WarningCode.customsNotCovered, leg: index, ident });
+        }
+      }
     }
     const courseTrue = initialCourseTrue(from, to);
     const variation = context.variationAt(from);
@@ -158,8 +200,19 @@ export function buildRoute(
   if (closedCountry != null) {
     warnings.unshift({ code: WarningCode.simulationOnly, ident: closedCountry });
   }
+  // An airport of entry the rule asks for is not "a hub used because nothing else fit".
+  const forCustoms = new Set(
+    context.customs === true
+      ? customsStopIndexes(route, context.plannedAt).map((index) => route[index]?.ident)
+      : [],
+  );
   for (const airport of unique) {
-    if (context.avoidHubs && isHub(airport) && !context.chosen.has(airport.ident)) {
+    if (
+      context.avoidHubs &&
+      isHub(airport) &&
+      !context.chosen.has(airport.ident) &&
+      !forCustoms.has(airport.ident)
+    ) {
       warnings.push({ code: WarningCode.hubUsed, ident: airport.ident });
     }
     if (!fitsAircraft(airport, context.aircraft)) {
@@ -188,7 +241,7 @@ function uniqueAirports(route: readonly GeneratorAirport[]): GeneratorAirport[] 
 
 /** P0 baseline score (section 4): each part 0–100, and their weighted mean. */
 export function score(
-  context: Pick<RouteContext, 'legMin' | 'legMax' | 'aircraft' | 'avoidHubs'>,
+  context: Pick<RouteContext, 'legMin' | 'legMax' | 'aircraft' | 'avoidHubs' | 'scoreWeights'>,
   airports: readonly GeneratorAirport[],
   legs: readonly Pick<RouteLeg, 'distanceNm' | 'alternates'>[],
   darkLegs = 0,
@@ -216,11 +269,12 @@ export function score(
   const daylight = legs.length === 0 ? 1 : 1 - darkLegs / legs.length;
 
   const parts = { legFit, variety, scenery, gaSuitability, alternates, spread, daylight };
+  const weightOf = context.scoreWeights ?? scoreWeightsOf();
   let weighted = 0;
   let weights = 0;
-  for (const key of Object.keys(ScoreWeight) as (keyof typeof ScoreWeight)[]) {
-    weighted += parts[key] * ScoreWeight[key];
-    weights += ScoreWeight[key];
+  for (const key of ScoreParts) {
+    weighted += parts[key] * weightOf[key];
+    weights += weightOf[key];
   }
   return {
     legFit: asScore(legFit),
@@ -230,7 +284,8 @@ export function score(
     alternates: asScore(alternates),
     spread: asScore(spread),
     daylight: asScore(daylight),
-    total: asScore(weighted / weights),
+    // Every part turned off: no part says anything, so the total is 0.
+    total: asScore(weights === 0 ? 0 : weighted / weights),
   };
 }
 

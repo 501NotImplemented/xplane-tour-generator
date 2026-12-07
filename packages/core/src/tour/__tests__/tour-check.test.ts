@@ -142,6 +142,27 @@ describe('the check before publishing', () => {
     ]);
   });
 
+  it('names an airport a briefing refers to that the database does not know', () => {
+    const found = checkTour(
+      tour(
+        {
+          briefings: {
+            en: { title: 'Check tour', text: 'Land at {{aaaa runways}}, then {{GONE}}.' },
+            uk: { title: 'Перевірка', text: 'Летіть на північ.' },
+          },
+        },
+        {},
+        [leg({ booklet: { en: 'Watch {{LOST frequencies}}.' } })],
+      ),
+      { ...options, knows: (ident) => ident !== 'GONE' && ident !== 'LOST' },
+    );
+    expect(
+      found
+        .filter((finding) => finding.code === CheckCode.unknownAirport)
+        .map((finding) => finding.values?.airport),
+    ).toEqual(['GONE', 'LOST']);
+  });
+
   it('notes a waypoint far off the course', () => {
     const waypoints = [
       { ident: 'NEAR', name: null, latitude: 50.5, longitude: 8.05, radiusNm: 2 },
@@ -187,5 +208,31 @@ describe('the check before publishing', () => {
     expect(codes({ reviewed: false })).toContain(CheckCode.notReviewed);
     expect(codes({ reviewed: true })).not.toContain(CheckCode.notReviewed);
     expect(codes({})).not.toContain(CheckCode.notReviewed);
+  });
+
+  it('wants border legs to clear customs at airports of entry', () => {
+    const across = (from: string, fromCountry: string, to: string, toCountry: string) =>
+      tour(
+        {
+          stops: [
+            { ...A, ident: from, isoCountry: fromCountry },
+            { ...B, ident: to, isoCountry: toCountry },
+          ],
+        } as unknown as Partial<Tour>,
+        { customs: true },
+        [leg({ from, to })],
+      );
+    expect(checkTour(across('EPRZ', 'PL', 'UKLL', 'UA'), options)).toEqual([]);
+    expect(checkTour(across('PL-0001', 'PL', 'UKLL', 'UA'), options)).toEqual([
+      {
+        code: CheckCode.customsMissing,
+        severity: CheckSeverity.problem,
+        leg: 0,
+        values: { airport: 'PL-0001' },
+      },
+    ]);
+    expect(codes(checkTour(across('UKLL', 'UA', 'LZ-0001', 'XK'), options))).toEqual([
+      CheckCode.customsNotCovered,
+    ]);
   });
 });

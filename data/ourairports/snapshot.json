@@ -3,6 +3,7 @@
   "source": "https://davidmegginson.github.io/ourairports-data/",
   "files": {
     "airports": "airports.csv.gz",
-    "countries": "countries.csv.gz"
+    "countries": "countries.csv.gz",
+    "regions": "regions.csv.gz"
   }
 }

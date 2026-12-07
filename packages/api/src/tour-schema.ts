@@ -11,6 +11,7 @@
 import { z } from 'zod';
 import {
   AircraftClassId,
+  RunwayKindName,
   NavPointKind,
   CoverFormat,
   CoverMediaType,
@@ -25,10 +26,12 @@ import {
   TourType,
   WarningCode,
   type Tour,
+  HybridLimit,
 } from '@xtour/core';
 import { ApiLimit } from './api.constants';
-import { CompleteGeneratorRequest, toGeneratorRequest } from './api-inputs';
+import { CompleteGeneratorRequest, HybridSectionSchema, toGeneratorRequest } from './api-inputs';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
+import { SceneryListSchema } from './scenery-schema';
 import {
   AltitudeFeet,
   cleanText,
@@ -84,6 +87,11 @@ const AircraftProfile = z.object({
   avoidHubs: z.boolean(),
   cruiseKts: z.number().positive().max(Bound.cruiseKts),
   visualRules: z.boolean(),
+  runwayKinds: z
+    .array(z.enum(enumValues(RunwayKindName)))
+    .min(1)
+    .max(ApiLimit.maxListItems)
+    .optional(),
 });
 
 const Alternate = z.object({
@@ -243,6 +251,12 @@ export const TourSchema = z
         request: CompleteGeneratorRequest.transform((request) => toGeneratorRequest(request)),
         rank: z.number().int().min(1),
         edited: z.boolean(),
+        hybrid: z.array(HybridSectionSchema).min(1).max(HybridLimit.maxSections).optional(),
+        hybridRequests: z
+          .array(CompleteGeneratorRequest.transform((request) => toGeneratorRequest(request)))
+          .min(1)
+          .max(HybridLimit.maxOtherRuns)
+          .optional(),
       })
       .nullable(),
     stops: z.array(Stop).min(TourLimit.minStops).max(TourLimit.maxStops),
@@ -250,7 +264,13 @@ export const TourSchema = z
     rules: TourRulesSchema,
     sideLoops: z.array(z.unknown()).max(0),
     event: z
-      .object({ name: Name(TourLimit.maxNameLength), url: z.url().max(Bound.url).nullable() })
+      .object({
+        name: Name(TourLimit.maxNameLength),
+        url: z.url().max(Bound.url).nullable(),
+        startDate: z.iso.date().exactOptional(),
+        endDate: z.iso.date().exactOptional(),
+        arrivalUrl: z.url().max(Bound.url).exactOptional(),
+      })
       .nullable(),
     totals: z.object({ totalNm: Distance, flightMinutes: Count, days: Count }),
     score: Score.nullable(),
@@ -278,6 +298,7 @@ export const TourSchema = z
       .nullable()
       .optional(),
     briefings: BriefingsSchema.optional(),
+    scenery: SceneryListSchema.optional(),
     testFly: z
       .object({
         startedAt: Instant,

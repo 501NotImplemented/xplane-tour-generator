@@ -11,10 +11,12 @@ import { z } from 'zod';
 import {
   AllI18nNamespaces,
   ApiPath,
+  customsCoverage,
   Application,
   ServerEvent,
   SourceLocale,
   type AirportAbout,
+  type AreaOutline,
   type GeneratorResult,
   type HealthResponse,
   type I18nNamespace,
@@ -25,10 +27,13 @@ import {
   type Sight,
   type SourceSettings,
   type CatalogSettings,
+  type ScoreWeights,
+  type ScoreWeightSettings,
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import {
   GenerateCandidatesInput,
+  ScoreWeightsSchema,
   SurpriseInput,
   TourApi,
   type AboutAirport,
@@ -37,6 +42,7 @@ import {
   type SightsLeg,
   type GrandTourLibrary,
   type SeriesLibrary,
+  type EventLibrary,
   type TourApiOptions,
   type TourLibrary,
   CatalogService,
@@ -94,6 +100,8 @@ export interface HttpServerServices {
     | 'generatorPool'
     | 'ourAirportsSnapshot'
   >;
+  /** Region names (OurAirports) for grand tours; absent: regions show their codes. */
+  readonly regionName?: (code: string) => string | undefined;
   /** The tour library (M5); absent: the tour endpoints answer 503. */
   readonly tours?: TourLibrary;
   /** X-Plane's `Output/FMS plans` folder, when X-Plane is known. */
@@ -104,6 +112,7 @@ export interface HttpServerServices {
   readonly grandTours?: GrandTourLibrary;
   /** Tour series (plan, section 13); absent: not offered. */
   readonly series?: SeriesLibrary;
+  readonly ownEvents?: EventLibrary;
   /** X-Plane's navdata for IFR routes (plan, section 22); absent: legs stay direct. */
   readonly navdata?: TourApiOptions['navdata'];
   readonly openPlan?: TourApiOptions['openPlan'];
@@ -123,12 +132,20 @@ export interface HttpServerServices {
     to: ReportingLegEnd,
   ) => Promise<LegReportingPoints>;
   readonly legAirspaces?: (from: ReportingLegEnd, to: ReportingLegEnd) => Promise<LegAirspaces>;
+  /** A country's or region's outline (data/areas); absent: the endpoint answers 503. */
+  readonly areaOutline?: (code: string) => Promise<AreaOutline | undefined>;
   /** The community catalogs the user follows; absent: not offered. */
   readonly catalogs?: {
     readonly settings: () => CatalogSettings;
     readonly setUrls: (urls: readonly string[]) => Promise<void>;
     readonly fetchBytes: FetchBytes;
     readonly cache: CatalogCache;
+  };
+  /** The user's score weights; absent: not offered (generation stays balanced). */
+  readonly scoreWeights?: {
+    readonly get: () => ScoreWeights;
+    /** {} goes back to balanced. */
+    readonly set: (weights: ScoreWeights) => Promise<void>;
   };
   /** The user's keys of outside sources; absent: not offered. */
   readonly sources?: {
@@ -159,6 +176,10 @@ const LegQuery = z.object({
   language: z.string().min(1).max(MaxQueryLength).optional(),
 });
 const MaxKeyLength = 200;
+/** {} (every part balanced) or weights that leave at least one part on. */
+const ScoreWeightsBody = z.object({
+  weights: z.union([z.object({}).strict(), ScoreWeightsSchema]),
+});
 const OpenAipKeyBody = z.object({
   key: z
     .string()
@@ -188,6 +209,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.openPlan === undefined ? {} : { openPlan: services.openPlan }),
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),
+    ...(services.ownEvents === undefined ? {} : { ownEvents: services.ownEvents }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.flights === undefined
       ? {}
@@ -195,6 +217,8 @@ export async function createHttpServer(services: HttpServerServices) {
           visited: async () => (await services.flights?.pilotHistory())?.visited ?? [],
         }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
+    ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),
+    ...(services.regionName === undefined ? {} : { regionName: services.regionName }),
   });
   const app = Fastify({
     loggerInstance: services.logger,
@@ -362,6 +386,21 @@ export async function createHttpServer(services: HttpServerServices) {
     }
   });
 
+  app.get(ApiPath.settingsScoreWeights, async (_request, reply) => {
+    if (services.scoreWeights === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    return { weights: services.scoreWeights.get() } satisfies ScoreWeightSettings;
+  });
+
+  app.put(ApiPath.settingsScoreWeights, async (request, reply) => {
+    const body = ScoreWeightsBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not weights' });
+    if (services.scoreWeights === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    await services.scoreWeights.set(body.data.weights);
+    return { weights: services.scoreWeights.get() } satisfies ScoreWeightSettings;
+  });
+
   app.get(ApiPath.settingsSources, async (_request, reply) => {
     if (services.sources === undefined)
       return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
@@ -421,6 +460,7 @@ export async function createHttpServer(services: HttpServerServices) {
   app.get(ApiPath.airportDatabase, async () => services.airports.current());
 
   app.get(ApiPath.countries, async () => services.airports.countries());
+  app.get(ApiPath.customs, async () => customsCoverage());
 
   // Every airport that passes the filters, for the map; words (q) are ignored.
   app.get(ApiPath.airportMap, async (request, reply) => {
@@ -441,6 +481,19 @@ export async function createHttpServer(services: HttpServerServices) {
     const body = SurpriseInput.safeParse(request.body);
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
     return api.surprise(body.data);
+  });
+
+  // The outline of a country or region the map draws for an area limit.
+  app.get(ApiPath.areaOutline, async (request, reply) => {
+    const { code } = request.params as { code: string };
+    if (services.areaOutline === undefined) {
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'no area outlines' });
+    }
+    const outline = await services.areaOutline(code);
+    if (outline === undefined) {
+      return reply.code(HttpStatus.notFound).send({ error: `no outline of ${code}` });
+    }
+    return outline;
   });
 
   registerTourRoutes(app, api);

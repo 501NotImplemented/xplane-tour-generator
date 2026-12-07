@@ -37,6 +37,7 @@ import {
   importAptDat,
   importOurAirports,
   newestOurAirportsDirectory,
+  readOurAirportsRegions,
 } from '@xtour/data';
 import {
   SceneryPacksFile,
@@ -68,6 +69,7 @@ export class AirportDatabaseService {
   private running: Promise<AirportDatabaseStatus> | undefined;
   private downloading: Promise<AirportDatabaseStatus> | undefined;
   private pool: readonly GeneratorAirport[] | undefined;
+  private regionNames: ReadonlyMap<string, string> = new Map();
 
   constructor(private readonly options: AirportDatabaseServiceOptions) {
     this.database = AirportDatabase.open(options.databaseFile);
@@ -112,6 +114,11 @@ export class AirportDatabaseService {
   }
 
   /** Date of the OurAirports snapshot the airports were matched with. */
+  /** The English name of an ISO 3166-2 region (OurAirports), when known. */
+  regionName(code: string): string | undefined {
+    return this.regionNames.get(code);
+  }
+
   ourAirportsSnapshot(): string | null {
     return this.status.ourAirportsSnapshot;
   }
@@ -264,6 +271,7 @@ export class AirportDatabaseService {
       ]);
       if (directory === undefined) throw new Error('no OurAirports snapshot found');
       const result = await importOurAirports(this.database, directory);
+      this.regionNames = await readOurAirportsRegions(directory);
       if (result.kind === 'imported') {
         this.options.logger.info(result, 'OurAirports snapshot imported');
       }

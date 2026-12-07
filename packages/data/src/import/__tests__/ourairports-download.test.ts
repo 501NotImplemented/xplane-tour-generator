@@ -4,7 +4,11 @@ import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { AirportDatabase } from '../../database/airport-database';
 import { OurAirportsDownload, downloadOurAirports, type FetchText } from '../ourairports-download';
-import { importOurAirports, newestOurAirportsDirectory } from '../ourairports-import';
+import {
+  importOurAirports,
+  newestOurAirportsDirectory,
+  readOurAirportsRegions,
+} from '../ourairports-import';
 
 let directory: string | undefined;
 let database: AirportDatabase | undefined;
@@ -35,29 +39,54 @@ function countriesCsv(rows: number): string {
   return `${lines.join('\n')}\n`;
 }
 
-function fakeFetch(airports: string, countries: string): FetchText {
-  return async (url) => (url.endsWith(OurAirportsDownload.airports) ? airports : countries);
+function regionsCsv(rows: number): string {
+  const lines = ['id,code,local_code,name,continent,iso_country,wikipedia_link,keywords'];
+  for (let i = 0; i < rows; i += 1) lines.push(`${i},C0-${i},${i},Region ${i},EU,C0,,`);
+  return `${lines.join('\n')}\n`;
 }
 
-describe('downloadOurAirports', () => {
-  it('stores a snapshot dated today that the importer reads', async () => {
-    const target = path.join(temporary(), 'ourairports');
-    const snapshot = await downloadOurAirports(target, {
-      fetch: fakeFetch(
-        airportsCsv(OurAirportsDownload.minimumAirports),
-        countriesCsv(OurAirportsDownload.minimumCountries),
-      ),
-      today: new Date('2027-01-10T12:00:00Z'),
-    });
-    expect(snapshot.date).toBe('2027-01-10');
+function fakeFetch(
+  airports: string,
+  countries: string,
+  regions = regionsCsv(OurAirportsDownload.minimumRegions),
+): FetchText {
+  return async (url) =>
+    url.endsWith(OurAirportsDownload.airports)
+      ? airports
+      : url.endsWith(OurAirportsDownload.regions)
+        ? regions
+        : countries;
+}
 
-    database = AirportDatabase.open(path.join(directory ?? '', 'airports.sqlite'));
-    expect(await importOurAirports(database, target)).toMatchObject({
-      kind: 'imported',
-      snapshot: '2027-01-10',
-      airports: OurAirportsDownload.minimumAirports,
-    });
-  });
+// The importer reads a snapshot of the smallest size a download accepts:
+// tens of thousands of rows into SQLite, which takes longer than vitest's
+// 5 s on a busy machine.
+const ImportTimeoutMs = 30_000;
+
+describe('downloadOurAirports', () => {
+  it(
+    'stores a snapshot dated today that the importer reads',
+    { timeout: ImportTimeoutMs },
+    async () => {
+      const target = path.join(temporary(), 'ourairports');
+      const snapshot = await downloadOurAirports(target, {
+        fetch: fakeFetch(
+          airportsCsv(OurAirportsDownload.minimumAirports),
+          countriesCsv(OurAirportsDownload.minimumCountries),
+        ),
+        today: new Date('2027-01-10T12:00:00Z'),
+      });
+      expect(snapshot.date).toBe('2027-01-10');
+
+      database = AirportDatabase.open(path.join(directory ?? '', 'airports.sqlite'));
+      expect(await importOurAirports(database, target)).toMatchObject({
+        kind: 'imported',
+        snapshot: '2027-01-10',
+        airports: OurAirportsDownload.minimumAirports,
+      });
+      expect((await readOurAirportsRegions(target)).get('C0-1')).toBe('Region 1');
+    },
+  );
 
   it('keeps the previous snapshot when a download looks broken', async () => {
     const target = temporary();
@@ -68,6 +97,15 @@ describe('downloadOurAirports', () => {
     await expect(
       downloadOurAirports(target, { fetch: fakeFetch('<html>Not found</html>', countriesCsv(1)) }),
     ).rejects.toThrow('lacks the columns');
+    await expect(
+      downloadOurAirports(target, {
+        fetch: fakeFetch(
+          airportsCsv(OurAirportsDownload.minimumAirports),
+          countriesCsv(300),
+          regionsCsv(5),
+        ),
+      }),
+    ).rejects.toThrow('has only 5 rows');
     expect(readFileSync(path.join(target, 'snapshot.json'), 'utf8')).toBe('{"date":"2026-12-04"}');
     expect(existsSync(path.join(target, 'airports.csv.gz'))).toBe(false);
   });

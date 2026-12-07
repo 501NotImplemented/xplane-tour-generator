@@ -14,7 +14,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import * as maplibregl from 'maplibre-gl';
-import type { GeoJSONSource, Map as MapLibreMap, MapLayerMouseEvent } from 'maplibre-gl';
+import type {
+  GeoJSONSource,
+  Map as MapLibreMap,
+  MapLayerMouseEvent,
+  MapMouseEvent,
+} from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 // Bundled, MapLibre looks for its worker next to the bundle, where the build
 // does not put it: let Vite build the worker and tell MapLibre where it is.
@@ -25,6 +30,7 @@ import {
   type AirportDetail,
   type AirportMapPoint,
   type AirportSearchFilters,
+  type AreaOutline,
   type FlightRecord,
 } from '@xtour/core';
 import { api } from '../api-client';
@@ -48,6 +54,9 @@ import { addFlightTrackLayers, setFlightTrack } from './flight-track-layers';
 import { addLegMarkLayers, setLegMarks } from './leg-mark-layers';
 import { useLegMarks } from './leg-marks';
 import type { DrawnRoute } from './route-layers';
+import { measureFrameRate } from './frame-rate';
+import { addAreaLayers, setAreas } from './area-layers';
+import { addDrawLayers, setDrawnArea, type DrawnCorner } from './draw-layers';
 
 maplibregl.setWorkerUrl(mapWorkerUrl);
 
@@ -57,6 +66,8 @@ export interface AirportMapProps {
   readonly filters: AirportSearchFilters;
   readonly selectedIdent: string | undefined;
   readonly onSelect: (ident: string) => void;
+  /** Clears the selection: after a map edit, so the airport can be picked again. */
+  readonly onDeselect?: () => void;
   /** Reload the airports after each refresh of the database. */
   readonly refreshedAt: string | undefined;
   /** A route candidate to show, from the generator. */
@@ -65,6 +76,14 @@ export interface AirportMapProps {
   readonly aircraft?: AircraftPosition | undefined;
   /** A recorded flight to show, with the parts that broke a rule. */
   readonly flight?: FlightRecord | undefined;
+  /** An area drawn for a grand tour; while `active`, a click adds a corner. */
+  readonly drawing?: AreaDrawing | undefined;
+}
+
+export interface AreaDrawing {
+  readonly corners: readonly DrawnCorner[];
+  readonly active: boolean;
+  readonly onAdd: (corner: DrawnCorner) => void;
 }
 
 export interface AircraftPosition {
@@ -77,10 +96,12 @@ export default function AirportMap({
   filters,
   selectedIdent,
   onSelect,
+  onDeselect,
   refreshedAt,
   route,
   aircraft,
   flight,
+  drawing,
 }: AirportMapProps) {
   const { t, i18n } = useTranslation();
   const container = useRef<HTMLDivElement>(null);
@@ -88,15 +109,21 @@ export default function AirportMap({
   const popupRef = useRef<maplibregl.Popup | undefined>(undefined);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  const onDeselectRef = useRef(onDeselect);
+  onDeselectRef.current = onDeselect;
   // A route may be chosen before the map has loaded (the Fly section at start).
   const routeRef = useRef(route);
   routeRef.current = route;
+  const drawingRef = useRef(drawing);
+  drawingRef.current = drawing;
   const tRef = useRef(t);
   tRef.current = t;
   const { unit } = useLengthUnit();
   const unitRef = useRef(unit);
   unitRef.current = unit;
   const [baseMap, setBaseMapChoice] = useState<BaseMap>(() => loadBaseMap());
+  // How many airports the map holds: the frame-rate check reports it.
+  const airportCountRef = useRef(0);
   const initialBaseMap = useRef(baseMap);
 
   // Create the map once.
@@ -114,23 +141,36 @@ export default function AirportMap({
     // The language effect below writes the cluster counts for the current language.
     map.on('load', () => {
       addAirportLayers(map, i18next.language);
+      addAreaLayers(map, LayerId.clusters);
       addLegMarkLayers(map);
       addRouteLayers(map);
       addFlightTrackLayers(map);
+      addDrawLayers(map);
+      setDrawnArea(map, drawingRef.current?.corners ?? []);
       // The panel and the fonts settle the map's size while it loads.
       map.resize();
       setRoute(map, routeRef.current, false);
     });
+    // While an area is drawn, every click is a corner: airports are not picked.
+    map.on('click', (event: MapMouseEvent) => {
+      const current = drawingRef.current;
+      if (current?.active === true) current.onAdd([event.lngLat.lng, event.lngLat.lat]);
+    });
     map.on('click', LayerId.clusters, (event: MapLayerMouseEvent) => {
+      if (drawingRef.current?.active === true) return;
       void zoomIntoCluster(map, event);
     });
     map.on('click', LayerId.airports, (event: MapLayerMouseEvent) => {
+      if (drawingRef.current?.active === true) return;
       const ident = event.features?.[0]?.properties[AirportProperty.ident];
       if (typeof ident === 'string') onSelectRef.current(ident);
     });
     for (const layer of [LayerId.clusters, LayerId.airports]) {
-      map.on('mouseenter', layer, () => (map.getCanvas().style.cursor = 'pointer'));
-      map.on('mouseleave', layer, () => (map.getCanvas().style.cursor = ''));
+      const drawingCursor = () => (drawingRef.current?.active === true ? 'crosshair' : '');
+      map.on('mouseenter', layer, () => {
+        map.getCanvas().style.cursor = drawingCursor() || 'pointer';
+      });
+      map.on('mouseleave', layer, () => (map.getCanvas().style.cursor = drawingCursor()));
     }
     const stopHover = followHover(map, (airport) =>
       airportInfoElement(airport, tRef.current, AirportInfoDetail.brief, unitRef.current),
@@ -148,13 +188,43 @@ export default function AirportMap({
     saveBaseMap(baseMap);
   }, [baseMap]);
 
+  // A tour edited on the map is redrawn where the user is looking.
+  const routeKeyRef = useRef<string | undefined>(undefined);
   useEffect(() => {
-    whenLoaded(mapRef.current, (map) => setRoute(map, route));
+    const sameRoute = route?.key !== undefined && route.key === routeKeyRef.current;
+    routeKeyRef.current = route?.key;
+    whenLoaded(mapRef.current, (map) => setRoute(map, route, true, !sameRoute));
   }, [route]);
 
   useEffect(() => {
     whenLoaded(mapRef.current, (map) => setFlightTrack(map, flight));
   }, [flight]);
+
+  const corners = drawing?.corners;
+  const drawingActive = drawing?.active === true;
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => {
+      setDrawnArea(map, corners ?? []);
+      map.getCanvas().style.cursor = drawingActive ? 'crosshair' : '';
+    });
+  }, [corners, drawingActive]);
+
+  // The countries or regions the route keeps to, outlined.
+  const areaKey = (route?.areas ?? []).join(',');
+  const [areaShown, setAreaShown] = useState(false);
+  useEffect(() => {
+    let live = true;
+    const codes = areaKey === '' ? [] : areaKey.split(',');
+    void Promise.all(codes.map(outlineOf)).then((found) => {
+      if (!live) return;
+      const shown = found.filter((outline) => outline !== undefined);
+      setAreaShown(shown.length > 0);
+      whenLoaded(mapRef.current, (map) => setAreas(map, shown));
+    });
+    return () => {
+      live = false;
+    };
+  }, [areaKey]);
 
   // What the opened legs pass: sights, reporting points, airspaces.
   const legMarks = useLegMarks();
@@ -195,7 +265,12 @@ export default function AirportMap({
     const controller = new AbortController();
     void api
       .airportMap(filters, controller.signal)
-      .then((points) => whenLoaded(mapRef.current, (map) => setAirports(map, points)))
+      .then((points) =>
+        whenLoaded(mapRef.current, (map) => {
+          airportCountRef.current = points.length;
+          setAirports(map, points);
+        }),
+      )
       .catch(() => undefined); // aborted by the next change
     return () => controller.abort();
   }, [filters, refreshedAt]);
@@ -215,10 +290,24 @@ export default function AirportMap({
       whenLoaded(map, (loaded) => {
         setSelected(loaded, at);
         loaded.flyTo({ center: at, zoom: Math.max(loaded.getZoom(), MapView.flyToZoom) });
-        popupRef.current = new maplibregl.Popup({ offset: MapView.selectedRadius })
+        const content = airportInfoElement(airport, t, AirportInfoDetail.full, unit);
+        const popup = new maplibregl.Popup({ offset: MapView.selectedRadius })
           .setLngLat(at)
-          .setDOMContent(airportInfoElement(airport, t, AirportInfoDetail.full, unit))
-          .addTo(loaded);
+          .setDOMContent(content);
+        // An open tour can be changed from here; the route redraws itself.
+        const edit = routeRef.current?.edit;
+        if (edit !== undefined) {
+          const removable = edit.canRemove(airport.ident);
+          content.append(
+            editButton(t(removable ? CommonKey.mapRemoveFromTour : CommonKey.mapAddToTour), () => {
+              popup.remove();
+              onDeselectRef.current?.();
+              if (removable) edit.remove(airport.ident);
+              else edit.add(airport);
+            }),
+          );
+        }
+        popupRef.current = popup.addTo(loaded);
       });
     });
     return () => {
@@ -229,7 +318,15 @@ export default function AirportMap({
   return (
     <div className="map-frame">
       <div className="map" ref={container} aria-label={t(CommonKey.mapTitle)} />
-      <MapLegend legMarks={legMarks} />
+      <MapLegend
+        legMarks={legMarks}
+        area={areaShown}
+        onCheckFrameRate={async () => {
+          const map = mapRef.current;
+          if (map === undefined) throw new Error('no map');
+          return measureFrameRate(map, airportCountRef.current);
+        }}
+      />
       <select
         className="map-base-switch"
         value={baseMap}
@@ -241,6 +338,15 @@ export default function AirportMap({
       </select>
     </div>
   );
+}
+
+function editButton(label: string, onClick: () => void): HTMLElement {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'popup-action';
+  button.textContent = label;
+  button.addEventListener('click', onClick);
+  return button;
 }
 
 /** A small aircraft seen from above, nose up; the marker turns it to the heading. */
@@ -312,6 +418,21 @@ function followHover(
     map.off('mousemove', LayerId.airports, onMove);
     map.off('mouseleave', LayerId.airports, onLeave);
   };
+}
+
+/** Outlines asked for while the page is open: a grand tour shows its area often. */
+const outlines = new Map<string, Promise<AreaOutline | undefined>>();
+
+function outlineOf(code: string): Promise<AreaOutline | undefined> {
+  let found = outlines.get(code);
+  if (found === undefined) {
+    found = api.areaOutline(code).catch(() => {
+      outlines.delete(code);
+      return undefined;
+    });
+    outlines.set(code, found);
+  }
+  return found;
 }
 
 function setAirports(map: MapLibreMap, points: readonly AirportMapPoint[]): void {

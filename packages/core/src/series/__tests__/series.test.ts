@@ -9,7 +9,13 @@ import {
 import type { GeneratorAirport } from '../../generator/generator-types';
 import { generateRoutes } from '../../generator/route-generator';
 import type { SeriesTemplate } from '../series-types';
-import { planSeries, SeriesError, SeriesErrorCode, seriesTourSeed } from '../series';
+import {
+  planSeries,
+  SeriesError,
+  SeriesErrorCode,
+  seriesTourSeed,
+  sharedLegRules,
+} from '../series';
 
 function field(
   ident: string,
@@ -171,5 +177,33 @@ describe('planSeries', () => {
   it('gives neighbouring indexes different seeds', () => {
     expect(seriesTourSeed(1, 0)).not.toBe(seriesTourSeed(1, 1));
     expect(seriesTourSeed(1, 0)).not.toBe(seriesTourSeed(2, 0));
+  });
+});
+
+describe('a series clearing customs', () => {
+  it('asks each tour to clear customs; older templates do not', () => {
+    const [entry] = planSeries({ ...template, clearCustoms: true }, pool, [], 1);
+    expect(entry?.request?.clearCustoms).toBe(true);
+    expect(planSeries(template, pool, [], 1)[0]?.request?.clearCustoms).toBeUndefined();
+  });
+});
+
+describe('leg rules shared across a series', () => {
+  it("leaves a leg's route string and a departure window by date with that leg", () => {
+    expect(
+      sharedLegRules({
+        maxTouchdownFpm: 300,
+        routeString: 'DCT',
+        departureWindow: { from: '06:00', to: '10:00' },
+      }),
+    ).toEqual({ maxTouchdownFpm: 300, departureWindow: { from: '06:00', to: '10:00' } });
+    expect(
+      sharedLegRules({
+        timeLimitMinutes: 90,
+        departureWindow: { from: '2027-06-15T06:00:00Z', to: '2027-06-15T10:00:00Z' },
+      }),
+    ).toEqual({ timeLimitMinutes: 90 });
+    expect(sharedLegRules({ routeString: 'DCT' })).toBeNull();
+    expect(sharedLegRules(null)).toBeNull();
   });
 });

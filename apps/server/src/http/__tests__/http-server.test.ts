@@ -8,6 +8,7 @@ import {
   ApiHeader,
   ApiPath,
   airportPath,
+  areaOutlinePath,
   i18nResourcesPath,
   airportMapUrl,
   airportSearchUrl,
@@ -16,6 +17,7 @@ import {
   type AirportSummary,
   type GeneratorAirport,
   type GeneratorResult,
+  type ScoreWeights,
   seedFromText,
 } from '@xtour/core';
 import { LocaleStore } from '../../i18n/locale-store';
@@ -166,7 +168,7 @@ describe('HTTP server', () => {
   it('reports health and serves the UI page', async () => {
     const { server } = await createServer();
     const health = await server.inject({ method: 'GET', url: ApiPath.health, headers });
-    expect(health.json()).toMatchObject({ version: '0.1.0', uiLanguage: 'en' });
+    expect(health.json()).toMatchObject({ version: '0.2.0', uiLanguage: 'en' });
     const page = await server.inject({ method: 'GET', url: '/', headers });
     expect(page.statusCode).toBe(200);
     await server.close();
@@ -254,6 +256,25 @@ describe('HTTP server', () => {
       headers,
     });
     expect(tooMany.statusCode).toBe(400);
+    await server.close();
+  });
+
+  it('sends the outline of a country or region, and 404 for one it lacks', async () => {
+    const outline = { code: 'ZZ-01', name: 'North', polygons: [] };
+    const { server } = await createServer({
+      areaOutline: async (code) => (code === 'ZZ-01' ? outline : undefined),
+    });
+    const found = await server.inject({ method: 'GET', url: areaOutlinePath('ZZ-01'), headers });
+    expect(found.json()).toEqual(outline);
+    const missing = await server.inject({ method: 'GET', url: areaOutlinePath('ZZ'), headers });
+    expect(missing.statusCode).toBe(404);
+    await server.close();
+  });
+
+  it('answers 503 for outlines when it has none', async () => {
+    const { server } = await createServer();
+    const none = await server.inject({ method: 'GET', url: areaOutlinePath('ZZ'), headers });
+    expect(none.statusCode).toBe(503);
     await server.close();
   });
 
@@ -363,6 +384,65 @@ describe('HTTP server', () => {
     expect(again.request).toEqual(result.request);
     expect((await generate({ ...request, aircraftClass: 'balloon' })).statusCode).toBe(400);
     expect((await generate({ ...request, plannedAt: 'tomorrow' })).statusCode).toBe(400);
+    await server.close();
+  });
+
+  it('keeps the score weights in the settings and orders new routes by them', async () => {
+    let weights: ScoreWeights = {};
+    const { server } = await createServer({
+      scoreWeights: {
+        get: () => weights,
+        set: async (next) => {
+          weights = next;
+        },
+      },
+    });
+    const write = { ...headers, [ApiHeader.sessionToken]: token };
+    const put = (body: unknown) =>
+      server.inject({
+        method: 'PUT',
+        url: ApiPath.settingsScoreWeights,
+        headers: write,
+        payload: body as object,
+      });
+    expect((await server.inject({ url: ApiPath.settingsScoreWeights, headers })).json()).toEqual({
+      weights: {},
+    });
+    expect((await put({ weights: { scenery: 3, spread: 0 } })).json()).toEqual({
+      weights: { scenery: 3, spread: 0 },
+    });
+    expect((await put({ weights: { scenery: 9 } })).statusCode).toBe(400);
+    const allOff = {
+      legFit: 0,
+      variety: 0,
+      scenery: 0,
+      gaSuitability: 0,
+      alternates: 0,
+      spread: 0,
+      daylight: 0,
+    };
+    expect((await put({ weights: allOff })).statusCode).toBe(400);
+    expect(weights).toEqual({ scenery: 3, spread: 0 });
+
+    const generated = await server.inject({
+      method: 'POST',
+      url: ApiPath.generatorCandidates,
+      headers: write,
+      payload: {
+        topology: 'point-to-point',
+        departure: 'XA',
+        destination: 'XC',
+        stops: 1,
+        aircraftClass: 'light-piston',
+        seed: 'test',
+      },
+    });
+    // The request that comes back carries the weights, so a saved tour keeps them.
+    expect(generated.json<GeneratorResult>().request.scoreWeights).toEqual({
+      scenery: 3,
+      spread: 0,
+    });
+    expect((await put({ weights: {} })).json()).toEqual({ weights: {} });
     await server.close();
   });
 

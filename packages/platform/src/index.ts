@@ -8,3 +8,4 @@ export * from './app-directories';
 export * from './ui-window';
 export * from './print-to-pdf';
 export * from './little-navmap';
+export * from './xplane-logbook-reader';

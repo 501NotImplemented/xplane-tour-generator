@@ -34,6 +34,7 @@ import {
   TourApi,
   GrandTourLibrary,
   SeriesLibrary,
+  EventLibrary,
   TourLibrary,
   addTestTours,
   localizeTestTours,
@@ -61,6 +62,7 @@ import {
   littleNavmapSettingsFile,
   openFile,
   resolveAppDirectories,
+  XPlaneLogbookReader,
 } from '@xtour/platform';
 import { bookletPrinter } from './booklet-printer';
 import path from 'node:path';
@@ -68,7 +70,6 @@ import { NavdataService } from '@xtour/data';
 import { AirportDatabaseService } from './airports/airport-database-service';
 import { resolveAssetPaths } from './assets';
 import { FlightService } from './flight/flight-service';
-import { XPlaneLogbookReader } from './flight/xplane-logbook-reader';
 import { personalFeatures, personalRoutes } from './personal';
 
 /** Set to true by the bundler (see scripts/build-server.mjs). */
@@ -98,6 +99,7 @@ import { SettingsStore, type Settings } from './settings';
 import { InstanceFile, handOffToRunningInstance } from './single-instance';
 import { HelperProcessTrayIcon, NoTrayIcon, type TrayIcon } from './tray/tray-icon';
 import { UiWindowController } from './ui-window-controller';
+import { AreaOutlines } from './areas/area-outlines';
 import { PluginInstaller } from './xplane/plugin-installer';
 import { PluginLinkServer } from './xplane/plugin-link-server';
 import { XPlaneService } from './xplane/xplane-service';
@@ -331,6 +333,7 @@ async function main(): Promise<void> {
         })
       : undefined;
 
+  const areaOutlines = new AreaOutlines(assets.areas);
   const server = await createHttpServer({
     logger,
     guard: new RequestGuard(sessionToken, portOf),
@@ -338,6 +341,8 @@ async function main(): Promise<void> {
     locales,
     webRoot: assets.webRoot,
     startedAt: Date.now(),
+    areaOutline: (code) => areaOutlines.outline(code),
+    regionName: (code) => airports.regionName(code),
     uiLanguage: () => settings.ui.language,
     setUiLanguage: async (language) => {
       settings = { ...settings, ui: { ...settings.ui, language } };
@@ -353,6 +358,7 @@ async function main(): Promise<void> {
     tours,
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
+    ownEvents: new EventLibrary(directories.data),
     navdata,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
@@ -397,6 +403,13 @@ async function main(): Promise<void> {
       },
       fetchBytes: httpFetchBytes(WikimediaUserAgent),
       cache: folderCatalogCache(path.join(directories.data, FileName.catalogs)),
+    },
+    scoreWeights: {
+      get: () => settings.generator.scoreWeights,
+      set: async (weights) => {
+        settings = { ...settings, generator: { ...settings.generator, scoreWeights: weights } };
+        await settingsStore.save(settings);
+      },
     },
     sources: {
       settings: () => ({ openAipKey: settings.sources.openAipApiKey !== null }),
@@ -518,6 +531,10 @@ const TestTourKeys: Readonly<Record<TestPresetId, { name: CommonKey; description
   [TestPresetId.alaska]: {
     name: CommonKey.generatorPresetAlaska,
     description: CommonKey.testTourAlaska,
+  },
+  [TestPresetId.alaskaFloats]: {
+    name: CommonKey.generatorPresetAlaskaFloats,
+    description: CommonKey.testTourAlaskaFloats,
   },
   [TestPresetId.ukraine]: {
     name: CommonKey.generatorPresetUkraine,

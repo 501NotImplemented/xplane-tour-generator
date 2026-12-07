@@ -6,27 +6,32 @@
  * arrives (Phase 7) the control zone cannot be checked, so a medium airport
  * with scheduled service counts as a hub; runway length alone never does.
  */
-import { HubType, type AircraftClass } from './generator.constants';
+import { HubType, RunwayKindName, runwayKindsOf, type AircraftClass } from './generator.constants';
 import type { GeneratorAirport } from './generator-types';
 
-const LandKind = 'land';
-
-/** The longest runway this class can use: long enough and of a surface it takes. */
+/**
+ * The longest runway this class can use: of a kind it lands on (a seaplane
+ * on water, a helicopter on a helipad or a runway) and a surface it takes.
+ */
 export function usableRunwayMeters(airport: GeneratorAirport, aircraft: AircraftClass): number {
+  const kinds = runwayKindsOf(aircraft);
   let longest = 0;
   for (const runway of airport.runways) {
-    if (aircraft.surfaces.includes(runway.surface) && runway.lengthMeters > longest) {
+    const kind = runway.kind ?? RunwayKindName.land;
+    if (
+      kinds.includes(kind) &&
+      aircraft.surfaces.includes(runway.surface) &&
+      runway.lengthMeters > longest
+    ) {
       longest = runway.lengthMeters;
     }
   }
   return longest;
 }
 
-/** Land airports only in the MVP: water runways and helipads come with Phase 5 (section 8). */
+/** The class has a runway there long enough (Phase 5: water runways and helipads too). */
 export function fitsAircraft(airport: GeneratorAirport, aircraft: AircraftClass): boolean {
-  return (
-    airport.kind === LandKind && usableRunwayMeters(airport, aircraft) >= aircraft.minRunwayMeters
-  );
+  return usableRunwayMeters(airport, aircraft) >= aircraft.minRunwayMeters;
 }
 
 export function isHub(airport: GeneratorAirport): boolean {

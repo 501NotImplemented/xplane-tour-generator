@@ -10,20 +10,26 @@ import {
   AircraftClassId,
   CoverFormat,
   GeneratorLimit,
+  GrandStageBy,
   GrandTourLimit,
-  LnmplnFormat,
+  HybridLimit,
+  PlanFileMaxBytes,
+  anyScorePartOn,
   RouteTopology,
+  ScoreWeightLimit,
   seedFromText,
   SeriesLimit,
   StopSurface,
   TourEditKind,
   TourLimit,
   TourStatus,
+  validEventDates,
   type GeneratorRequest,
 } from '@xtour/core';
 import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
 import { ApiLimit } from './api.constants';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
+import { SceneryListSchema } from './scenery-schema';
 import { LegRulesSchema, TourRulesSchema, WaypointSchema } from './rule-schema';
 
 /** ISO 3166-1 alpha-2. */
@@ -94,6 +100,21 @@ export type GetAirportInput = z.output<typeof GetAirportInput>;
 
 // --- generate_candidates ---------------------------------------------------
 
+const ScoreWeightValue = z.number().min(ScoreWeightLimit.min).max(ScoreWeightLimit.max).optional();
+
+/** The user's weights of the score's parts: 0 turns a part off, at least one stays on. */
+export const ScoreWeightsSchema = z
+  .object({
+    legFit: ScoreWeightValue.describe('How close legs are to the leg range'),
+    variety: ScoreWeightValue.describe('Mix of runway surfaces and sizes'),
+    scenery: ScoreWeightValue.describe('Airports with installed or 3D Gateway scenery'),
+    gaSuitability: ScoreWeightValue.describe('Small airfields rather than hubs'),
+    alternates: ScoreWeightValue.describe('Legs with alternates'),
+    spread: ScoreWeightValue.describe('Stops spread over the region'),
+    daylight: ScoreWeightValue.describe('VFR legs in civil daylight'),
+  })
+  .refine((weights) => anyScorePartOn(weights), 'At least one weight must be above 0');
+
 const generatorFields = {
   topology: z
     .enum(enumValues(RouteTopology))
@@ -103,6 +124,28 @@ const generatorFields = {
     ),
   departure: Ident,
   destination: Ident.optional().describe('Point-to-point only'),
+  event: z
+    .object({
+      name: z.string().trim().min(1).max(TourLimit.maxNameLength),
+      url: z
+        .url({ protocol: /^https?$/ })
+        .max(ApiLimit.maxUrlLength)
+        .nullable()
+        .default(null)
+        .describe("The event's official website"),
+      startDate: z.iso.date().describe('First day of the event, YYYY-MM-DD'),
+      endDate: z.iso.date().describe('Last day of the event, YYYY-MM-DD'),
+      arrivalUrl: z
+        .url({ protocol: /^https?$/ })
+        .max(ApiLimit.maxUrlLength)
+        .optional()
+        .describe("The year's arrival procedure: a NOTAM or the organiser's arrival page"),
+    })
+    .refine(validEventDates, 'The event must not end before it starts.')
+    .optional()
+    .describe(
+      'An airshow, fly-in or festival at the destination (point to point): the tour lands before its first day unless plannedAt is given',
+    ),
   stops: z
     .number()
     .int()
@@ -166,6 +209,18 @@ const generatorFields = {
     .optional()
     .describe('Stops only with a paved or an unpaved runway'),
   sceneryOnly: z.boolean().optional().describe('Stops only at airports with installed scenery'),
+  clearCustoms: z
+    .boolean()
+    .optional()
+    .describe(
+      'Clear customs at the border (more realistic; the app turns it on by default): a leg ' +
+        'into another country, unless both are in Schengen, leaves from and lands at an ' +
+        'airport of entry, put in as a stop where needed. Only countries with a list of ' +
+        'airports of entry are covered; list_customs_countries names them',
+    ),
+  scoreWeights: ScoreWeightsSchema.optional().describe(
+    'Weights 0-5 of the score parts that order the candidates; absent: balanced (all 1)',
+  ),
   candidates: z.number().int().min(1).max(GeneratorLimit.maxCandidates).optional(),
 };
 
@@ -222,9 +277,11 @@ export const SurpriseInput = z.object({
   avoidHubs: z.boolean().optional(),
   allowClosed: z.boolean().optional(),
   allowMilitary: z.boolean().optional(),
+  clearCustoms: generatorFields.clearCustoms,
   avoided: generatorFields.avoided,
   preferred: generatorFields.preferred,
   candidates: generatorFields.candidates,
+  scoreWeights: generatorFields.scoreWeights,
   seed: z
     .union([z.number().int().nonnegative(), z.string().trim().min(1)])
     .optional()
@@ -278,6 +335,61 @@ export const SaveTourInput = z.object({
 });
 export type SaveTourInput = z.output<typeof SaveTourInput>;
 
+// --- hybrid tours --------------------------------------------------------------
+
+const AirportIndex = z.number().int().min(0).max(TourLimit.maxStops);
+
+export const HybridSectionSchema = z
+  .object({
+    run: z
+      .number()
+      .int()
+      .min(0)
+      .max(HybridLimit.maxOtherRuns)
+      .optional()
+      .describe(
+        'The run the candidate comes from: 0 or absent is `request`, 1 is the first of `otherRequests`',
+      ),
+    rank: z
+      .number()
+      .int()
+      .min(1)
+      .max(GeneratorLimit.maxCandidates)
+      .describe('The candidate: 1 is the first one returned'),
+    from: AirportIndex.describe(
+      "Index of the piece's first airport in the candidate (0 is the departure)",
+    ),
+    to: AirportIndex.describe("Index of the piece's last airport in the candidate"),
+  })
+  .refine((section) => section.to > section.from, 'to must come after from');
+
+export const ComposeHybridInput = z.object({
+  request: CompleteGeneratorRequest.describe(
+    'The request exactly as generate_candidates returned it (with its seed and plannedAt)',
+  ),
+  otherRequests: z
+    .array(CompleteGeneratorRequest)
+    .max(HybridLimit.maxOtherRuns)
+    .optional()
+    .describe(
+      'Other runs to take pieces from, each request exactly as generate_candidates returned it, ' +
+        'for the same aircraft class. The hybrid is scored in the context of `request`',
+    ),
+  sections: z
+    .array(HybridSectionSchema)
+    .min(1)
+    .max(HybridLimit.maxSections)
+    .describe('Pieces of the candidates, joined in this order'),
+});
+export type ComposeHybridInput = z.output<typeof ComposeHybridInput>;
+
+export const SaveHybridTourInput = ComposeHybridInput.extend({
+  name: TourName.describe('Name of the tour'),
+  description: z.string().max(TourLimit.maxDescriptionLength).optional(),
+  tags: Tags.optional(),
+});
+export type SaveHybridTourInput = z.output<typeof SaveHybridTourInput>;
+
 export const ListToursInput = z.object({
   query: z
     .string()
@@ -328,12 +440,15 @@ export const ImportLnmplnInput = z.object({
     .array(
       z.object({
         name: z.string().max(ApiLimit.maxFileNameLength).describe('File name, for messages'),
-        text: z.string().max(LnmplnFormat.maxBytes).describe('The .lnmpln file (XML)'),
+        text: z
+          .string()
+          .max(PlanFileMaxBytes)
+          .describe('The plan file: Little Navmap .lnmpln, X-Plane .fms or GPX'),
       }),
     )
     .min(1)
     .max(TourLimit.maxStops)
-    .describe('Little Navmap plans, one leg each, in the order they are flown'),
+    .describe('Flight plan files, one leg each, in the order they are flown'),
   aircraftClass: AircraftClass,
   name: TourName.optional().describe('Name of the tour; default: from the plans'),
   plannedAt: z.iso
@@ -400,6 +515,10 @@ export const UpdateTourInput = z.object({
   briefings: BriefingsSchema.optional().describe(
     'The tour briefing by language code, whole: a title and Markdown text each',
   ),
+  scenery: SceneryListSchema.optional().describe(
+    'Scenery the tour recommends or requires, whole: a name, an http(s) link, the airport ' +
+      'it is for (or null), payware or not, required or only recommended',
+  ),
 });
 export type UpdateTourInput = z.output<typeof UpdateTourInput>;
 
@@ -438,12 +557,24 @@ const RegionCode = z
   .regex(/^[A-Z]{2}-[A-Z0-9-]{1,6}$/)
   .describe('ISO 3166-2 region code as OurAirports gives it, e.g. UA-46 or US-AK');
 
+const Longitude = z.number().min(-GrandTourLimit.maxLongitude).max(GrandTourLimit.maxLongitude);
+const Latitude = z.number().min(-GrandTourLimit.maxLatitude).max(GrandTourLimit.maxLatitude);
+export const GrandPolygon = z
+  .array(z.tuple([Longitude, Latitude]))
+  .min(GrandTourLimit.minPolygonPoints)
+  .max(GrandTourLimit.maxPolygonPoints);
+
 export const GrandTourRequestInput = z.object({
   countries: z
     .array(CountryCode)
-    .min(1)
     .max(GrandTourLimit.maxCountries)
-    .describe('The area: every matching airport of these countries'),
+    .default([])
+    .describe(
+      'The area: every matching airport of these countries; may be empty when polygon gives the area',
+    ),
+  polygon: GrandPolygon.optional().describe(
+    'An area drawn on the map, corners as [longitude, latitude]; with countries too, an airport must be in both',
+  ),
   regions: z
     .array(RegionCode)
     .max(GrandTourLimit.maxRegions)
@@ -460,7 +591,23 @@ export const GrandTourRequestInput = z.object({
     .min(GrandTourLimit.minStageLegs)
     .max(GrandTourLimit.maxStageLegs)
     .default(GrandTourLimit.defaultStageLegs)
-    .describe('Legs per stage; each stage is a tour of its own'),
+    .describe(
+      'Legs per stage; each stage is a tour of its own. With stageBy hours or region: the most legs a stage may have',
+    ),
+  stageBy: z
+    .enum(Object.values(GrandStageBy) as [GrandStageBy, ...GrandStageBy[]])
+    .optional()
+    .describe(
+      'How stages are cut; default legs: every stageLegs legs, by flying hours (stageHours at cruise speed) or one stage per region (ISO 3166-2)',
+    ),
+  stageHours: z
+    .number()
+    .min(GrandTourLimit.minStageHours)
+    .max(GrandTourLimit.maxStageHours)
+    .optional()
+    .describe(
+      `With stageBy hours: the most flying hours of a stage at cruise speed; default ${GrandTourLimit.defaultStageHours}`,
+    ),
   skipVisited: z
     .boolean()
     .default(true)
@@ -535,6 +682,10 @@ export const SeriesTemplateInput = z.object({
     .describe('Departures taken in turn; empty: drawn from the area'),
   stopSurface: z.enum(enumValues(StopSurface)).optional(),
   sceneryOnly: z.boolean().default(false).describe('Only airports with installed scenery'),
+  clearCustoms: z
+    .boolean()
+    .optional()
+    .describe('Clear customs at the border on each tour, as clearCustoms in generate_candidates'),
   distinctStops: z
     .boolean()
     .default(true)
@@ -591,6 +742,14 @@ export type MoreSeriesInput = z.output<typeof MoreSeriesInput>;
 
 export const ApplySeriesRulesInput = SeriesIdInput.extend({
   tourId: TourId.describe('The tour of the series whose rules every tour gets'),
+  leg: z
+    .number()
+    .int()
+    .nonnegative()
+    .optional()
+    .describe(
+      "A leg of that tour (from 0) whose rules every leg of every tour gets, the legs' own route strings kept; absent: leg rules stay as they are",
+    ),
 });
 export type ApplySeriesRulesInput = z.output<typeof ApplySeriesRulesInput>;
 
@@ -599,3 +758,63 @@ export const AddToSeriesInput = SeriesIdInput.extend({
   indexes: SeriesIndexes,
 });
 export type AddToSeriesInput = z.output<typeof AddToSeriesInput>;
+
+// --- events (plan, section 3.9) ----------------------------------------------
+
+export const AddEventInput = z
+  .object({
+    name: z.string().trim().min(1).max(TourLimit.maxNameLength),
+    ident: Ident.describe('The host airport'),
+    startDate: z.iso
+      .date()
+      .optional()
+      .describe('First day, YYYY-MM-DD; with endDate or not at all'),
+    endDate: z.iso.date().optional().describe('Last day, YYYY-MM-DD'),
+    url: z
+      .url({ protocol: /^https?$/ })
+      .max(ApiLimit.maxUrlLength)
+      .nullable()
+      .default(null)
+      .describe("The event's official website"),
+    arrivalUrl: z
+      .url({ protocol: /^https?$/ })
+      .max(ApiLimit.maxUrlLength)
+      .optional()
+      .describe("The year's arrival procedure: a NOTAM or the organiser's arrival page"),
+    recurrence: z
+      .string()
+      .trim()
+      .max(ApiLimit.maxRecurrenceLength)
+      .default('')
+      .describe('When it usually takes place'),
+  })
+  .refine(
+    (event) =>
+      event.startDate === undefined && event.endDate === undefined
+        ? true
+        : event.startDate !== undefined &&
+          event.endDate !== undefined &&
+          validEventDates({ startDate: event.startDate, endDate: event.endDate }),
+    'Give both dates or none; the event must not end before it starts.',
+  );
+export type AddEventInput = z.output<typeof AddEventInput>;
+
+/**
+ * A fly-in group (plan, section 3.9): one tour from each base to the same
+ * event, from the same request; the tours share a tag.
+ */
+export const PlanFlyInInput = z.object({
+  bases: z
+    .array(Ident)
+    .min(ApiLimit.minFlyInBases)
+    .max(ApiLimit.maxFlyInBases)
+    .describe('The departure airport of each tour, each once'),
+  request: GenerateCandidatesInput.describe(
+    'The point-to-point request with the event and its airport as the destination; ' +
+      'its departure is replaced by each base',
+  ),
+});
+export type PlanFlyInInput = z.output<typeof PlanFlyInInput>;
+
+export const EventIdInput = z.object({ id: TourId.describe("The pilot's own event") });
+export type EventIdInput = z.output<typeof EventIdInput>;

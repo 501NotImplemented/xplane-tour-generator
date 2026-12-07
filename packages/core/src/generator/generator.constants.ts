@@ -10,6 +10,9 @@ export const AircraftClassId = {
   turboprop: 'turboprop',
   regionalTurboprop: 'regional-turboprop',
   jet: 'jet',
+  /** Floats: water runways only (plan, Phase 5, the Alaska float-plane variant). */
+  seaplane: 'seaplane',
+  helicopter: 'helicopter',
 } as const;
 export type AircraftClassId = (typeof AircraftClassId)[keyof typeof AircraftClassId];
 
@@ -19,6 +22,14 @@ export const RunwaySurfaces = {
   soft: ['grass', 'gravel'],
   rough: ['dirt', 'lakebed', 'snow', 'unknown'],
 } as const;
+
+/** The kinds of runway in apt.dat: land (row 100), water (101), helipad (102). */
+export const RunwayKindName = {
+  land: 'land',
+  water: 'water',
+  helipad: 'helipad',
+} as const;
+export type RunwayKindName = (typeof RunwayKindName)[keyof typeof RunwayKindName];
 
 /** A series' choice of stops by runway surface (plan, section 13). */
 export const StopSurface = {
@@ -46,9 +57,16 @@ export interface AircraftClass {
   readonly cruiseKts: number;
   /** Flown VFR: legs keep to civil daylight (section 4). */
   readonly visualRules: boolean;
+  /** The runways it uses; absent (classes saved before Phase 5): land runways. */
+  readonly runwayKinds?: readonly RunwayKindName[] | undefined;
 }
 
-/** The six built-in classes of section 8: editable defaults, not aircraft data. */
+/** The kinds of runway a class lands on. */
+export function runwayKindsOf(aircraft: AircraftClass): readonly RunwayKindName[] {
+  return aircraft.runwayKinds ?? [RunwayKindName.land];
+}
+
+/** The built-in classes of section 8: editable defaults, not aircraft data. */
 export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> = {
   /** Microlights, trikes, autogyros, light-sport: short hops from fields and strips. */
   [AircraftClassId.ultralight]: {
@@ -111,6 +129,30 @@ export const AircraftClasses: Readonly<Record<AircraftClassId, AircraftClass>> =
     cruiseKts: 430,
     visualRules: false,
   },
+  /** A Beaver or an Otter on floats: lakes, rivers and seaplane bases. */
+  [AircraftClassId.seaplane]: {
+    id: AircraftClassId.seaplane,
+    minRunwayMeters: 500,
+    surfaces: ['water'],
+    legNm: { min: 15, max: 120 },
+    diversionNm: 40,
+    avoidHubs: true,
+    cruiseKts: 100,
+    visualRules: true,
+    runwayKinds: [RunwayKindName.water],
+  },
+  /** Helipads, heliports, and the runways of any airport. */
+  [AircraftClassId.helicopter]: {
+    id: AircraftClassId.helicopter,
+    minRunwayMeters: 10,
+    surfaces: [...RunwaySurfaces.paved, ...RunwaySurfaces.soft, ...RunwaySurfaces.rough],
+    legNm: { min: 10, max: 100 },
+    diversionNm: 30,
+    avoidHubs: true,
+    cruiseKts: 110,
+    visualRules: true,
+    runwayKinds: [RunwayKindName.land, RunwayKindName.helipad],
+  },
 };
 
 export const RouteTopology = {
@@ -162,6 +204,39 @@ export const ScoreWeight = {
   spread: 1,
   daylight: 1,
 } as const;
+
+/** A part of the score (section 4), as `ScoreBreakdown` names it. */
+export type ScorePart = keyof typeof ScoreWeight;
+export const ScoreParts = Object.keys(ScoreWeight) as readonly ScorePart[];
+
+/**
+ * The user's weights (section 4, "users should be able to adjust weights
+ * and disable criteria"): 0 turns a part off; a part left out keeps its
+ * balanced weight.
+ */
+export type ScoreWeights = { readonly [Part in ScorePart]?: number | undefined };
+
+export const ScoreWeightLimit = {
+  min: 0,
+  max: 5,
+  step: 0.5,
+} as const;
+
+/** Every part's weight: the user's where given, else the balanced one. */
+export function scoreWeightsOf(custom?: ScoreWeights): Readonly<Record<ScorePart, number>> {
+  const weights = { ...ScoreWeight } as Record<ScorePart, number>;
+  for (const part of ScoreParts) {
+    const value = custom?.[part];
+    if (value !== undefined) weights[part] = value;
+  }
+  return weights;
+}
+
+/** Whether the weights leave at least one part on (all off gives no order). */
+export function anyScorePartOn(custom?: ScoreWeights): boolean {
+  const weights = scoreWeightsOf(custom);
+  return ScoreParts.some((part) => weights[part] > 0);
+}
 
 export const ScoreScale = 100;
 

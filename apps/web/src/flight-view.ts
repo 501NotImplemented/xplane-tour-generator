@@ -142,6 +142,7 @@ const RuleKeys: Readonly<Record<ValidationRule, CommonKey>> = {
   [ValidationRule.flightRules]: CommonKey.flightsRuleFlightRules,
   [ValidationRule.validity]: CommonKey.flightsRuleValidity,
   [ValidationRule.allowedAircraft]: CommonKey.flightsRuleAllowedAircraft,
+  [ValidationRule.customs]: CommonKey.flightsRuleCustoms,
 };
 
 const OutcomeMarks: Readonly<Record<RuleOutcome, string>> = {

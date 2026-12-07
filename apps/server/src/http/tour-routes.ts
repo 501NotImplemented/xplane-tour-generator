@@ -11,6 +11,9 @@ import {
   CopyTourInput,
   CreateGrandTourInput,
   GrandTourIdInput,
+  AddEventInput,
+  EventIdInput,
+  PlanFlyInInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -26,16 +29,19 @@ import {
   ImportLnmplnInput,
   LegInput,
   ListToursInput,
+  GrandPackageLimit,
   PackageError,
   PackageErrorCode,
   PackageLimit,
   SaveTourInput,
+  ComposeHybridInput,
+  SaveHybridTourInput,
   TourIdInput,
   UpdateTourInput,
   type TourApi,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { ApiPath, CoverFormat, CoverMediaType, LnmplnFormat, TourLimit } from '@xtour/core';
+import { ApiPath, CoverFormat, CoverMediaType, PlanFileMaxBytes, TourLimit } from '@xtour/core';
 import type { Logger } from '../logging';
 import { HttpStatus } from '../server.constants';
 
@@ -59,15 +65,24 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.noLittleNavmap]: HttpStatus.conflict,
   [ApiErrorCode.badGrandTour]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchGrandTour]: HttpStatus.notFound,
+  [ApiErrorCode.badEvent]: HttpStatus.unprocessable,
   [ApiErrorCode.badSeries]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchSeries]: HttpStatus.notFound,
   [ApiErrorCode.noNavdata]: HttpStatus.conflict,
+  [ApiErrorCode.badHybrid]: HttpStatus.unprocessable,
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
-const PlansBodyLimit = LnmplnFormat.maxBytes * TourLimit.maxStops;
+const PlansBodyLimit = PlanFileMaxBytes * TourLimit.maxStops;
 
 /** Query strings carry text: "true" and "false" become booleans. */
+const EventsQuery = z.object({
+  all: z
+    .enum(['true', 'false'])
+    .transform((value) => value === 'true')
+    .default(false),
+});
+
 const ListQuery = ListToursInput.extend({
   favorite: z
     .enum(['true', 'false'])
@@ -143,6 +158,22 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       SaveTourInput,
       (request) => request.body,
       (input) => api.saveTour(input),
+    ),
+  );
+  app.post(
+    ApiPath.generatorHybrid,
+    handle(
+      ComposeHybridInput,
+      (request) => request.body,
+      async (input) => api.composeHybrid(input),
+    ),
+  );
+  app.post(
+    ApiPath.tourHybrid,
+    handle(
+      SaveHybridTourInput,
+      (request) => request.body,
+      (input) => api.saveHybridTour(input),
     ),
   );
   app.get(
@@ -232,6 +263,38 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   );
 
   // Grand tours (plan, section 3.10).
+  app.get(
+    ApiPath.eventCatalog,
+    handle(
+      EventsQuery,
+      (request) => request.query,
+      (input) => api.listEvents(input.all),
+    ),
+  );
+  app.post(
+    ApiPath.eventCatalog,
+    handle(
+      AddEventInput,
+      (request) => request.body,
+      (input) => api.addEvent(input),
+    ),
+  );
+  app.delete(
+    ApiPath.eventCatalogOne,
+    handle(
+      EventIdInput,
+      (request) => request.params,
+      (input) => api.removeEvent(input),
+    ),
+  );
+  app.post(
+    ApiPath.flyIn,
+    handle(
+      PlanFlyInInput,
+      (request) => request.body,
+      (input) => api.planFlyIn(input),
+    ),
+  );
   app.get(ApiPath.grandTours, async () => api.listGrandTours());
   app.post(
     ApiPath.grandTourPreview,
@@ -396,6 +459,38 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       (request) => request.params,
       (input) => api.removeCover(input),
     ),
+  );
+
+  app.get(ApiPath.grandTourPackage, async (request, reply) => {
+    const input = GrandTourIdInput.safeParse(request.params);
+    if (!input.success)
+      return reply.code(HttpStatus.badRequest).send({ error: input.error.issues });
+    try {
+      const { name, bytes } = await api.exportGrandTourPackage(input.data);
+      return reply
+        .type(PackageMediaType)
+        .header('content-disposition', `attachment; filename*=UTF-8''${encodeURIComponent(name)}`)
+        .send(Buffer.from(bytes));
+    } catch (error) {
+      return sendError(reply, error);
+    }
+  });
+
+  app.post(
+    ApiPath.grandTourImport,
+    { bodyLimit: GrandPackageLimit.maxPackageBytes },
+    async (request, reply) => {
+      if (!Buffer.isBuffer(request.body)) {
+        return reply
+          .code(HttpStatus.badRequest)
+          .send({ error: `Send the .xtour file as ${PackageMediaType}.` });
+      }
+      try {
+        return await api.importGrandTourPackage(new Uint8Array(request.body));
+      } catch (error) {
+        return sendError(reply, error);
+      }
+    },
   );
 
   app.post(ApiPath.tourImport, async (request, reply) => {

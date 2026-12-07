@@ -87,6 +87,46 @@ describe('the catalogs the user follows', () => {
     expect(imported).toEqual([bytes]);
   });
 
+  it('shows a tour from its checked package with its cover, without importing it', async () => {
+    // A PNG signature is enough for the type check.
+    const png = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 1, 2, 3]);
+    const tour = {
+      ...sampleTour(),
+      author: { name: 'Pilot', source: 'user' as const },
+      cover: {
+        mediaType: 'image/png' as const,
+        version: '0123456789abcdef',
+        credit: 'Photo: Pilot',
+      },
+    };
+    const bytes = writePackage(tour, {
+      now,
+      cycleAt: now,
+      cover: { mediaType: 'image/png', bytes: png },
+    });
+    const { index, problems } = buildCatalogIndex([{ path: 'tours/sample-hop.xtour', bytes }], {
+      name: 'Test catalog',
+      now,
+    });
+    expect(problems).toEqual([]);
+    const { catalogService, imported } = service({
+      files: { [IndexUrl]: json(index), [PackageAddress]: bytes },
+    });
+    const preview = await catalogService.preview(IndexUrl, tour.id);
+    expect(preview.tour.id).toBe(tour.id);
+    expect(preview.cover).toEqual({
+      url: `data:image/png;base64,${Buffer.from(png).toString('base64')}`,
+      credit: 'Photo: Pilot',
+    });
+    expect(imported).toEqual([]);
+
+    const plain = catalog();
+    const { catalogService: other } = service({
+      files: { [IndexUrl]: json(plain.index), [PackageAddress]: plain.bytes },
+    });
+    expect((await other.preview(IndexUrl, plain.tour.id)).cover).toBeNull();
+  });
+
   it('refuses a package that does not match the index', async () => {
     const { index, tour } = catalog();
     const other = writePackage(

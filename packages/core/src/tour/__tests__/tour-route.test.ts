@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  cheapestInsertion,
   legSpokes,
   applyEdits,
   nextVersion,
@@ -118,5 +119,24 @@ describe('hub and spoke tours', () => {
   it('numbers the spokes by each leg that leaves the base', () => {
     expect(legSpokes(['B', 'X', 'B', 'Y', 'Z', 'B', 'W', 'B'])).toEqual([1, 1, 2, 2, 2, 3, 3]);
     expect(legSpokes(['B'])).toEqual([]);
+  });
+});
+
+describe('cheapestInsertion', () => {
+  // Made-up places on a line of latitude, one degree apart.
+  const at = (longitude: number) => ({ latitude: 50, longitude });
+
+  it('puts an airport between the stops it lies between', () => {
+    expect(cheapestInsertion([at(0), at(2), at(4)], false, at(3))).toBe(2);
+  });
+
+  it('lets a point-to-point route start or end at the new airport', () => {
+    expect(cheapestInsertion([at(1), at(2)], false, at(0))).toBe(0);
+    expect(cheapestInsertion([at(1), at(2)], false, at(3))).toBe(2);
+  });
+
+  it('keeps a loop starting at its base, closing back to it', () => {
+    expect(cheapestInsertion([at(0), at(2), at(4)], true, at(-1))).toBe(3);
+    expect(cheapestInsertion([], true, at(1))).toBe(0);
   });
 });
