@@ -534,12 +534,24 @@ const RegionCode = z
   .regex(/^[A-Z]{2}-[A-Z0-9-]{1,6}$/)
   .describe('ISO 3166-2 region code as OurAirports gives it, e.g. UA-46 or US-AK');
 
+const Longitude = z.number().min(-GrandTourLimit.maxLongitude).max(GrandTourLimit.maxLongitude);
+const Latitude = z.number().min(-GrandTourLimit.maxLatitude).max(GrandTourLimit.maxLatitude);
+export const GrandPolygon = z
+  .array(z.tuple([Longitude, Latitude]))
+  .min(GrandTourLimit.minPolygonPoints)
+  .max(GrandTourLimit.maxPolygonPoints);
+
 export const GrandTourRequestInput = z.object({
   countries: z
     .array(CountryCode)
-    .min(1)
     .max(GrandTourLimit.maxCountries)
-    .describe('The area: every matching airport of these countries'),
+    .default([])
+    .describe(
+      'The area: every matching airport of these countries; may be empty when polygon gives the area',
+    ),
+  polygon: GrandPolygon.optional().describe(
+    'An area drawn on the map, corners as [longitude, latitude]; with countries too, an airport must be in both',
+  ),
   regions: z
     .array(RegionCode)
     .max(GrandTourLimit.maxRegions)

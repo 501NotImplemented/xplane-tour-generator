@@ -247,3 +247,28 @@ describe('stages by flying hours or by region', () => {
     ).toBe(true);
   });
 });
+
+describe('a drawn area', () => {
+  // Around the grid's first two columns (longitude 27 and 27.6), every row.
+  const polygon = [
+    [26.8, 47.8],
+    [27.8, 47.8],
+    [27.8, 51.2],
+    [26.8, 51.2],
+  ] as const;
+
+  it('keeps the targets inside it, within the countries when there are any', () => {
+    const inside = grandTourTargets(pool, { ...request, polygon });
+    expect(inside.length).toBeGreaterThan(0);
+    for (const airport of inside) expect(airport.longitude).toBeLessThan(27.8);
+    expect(grandTourTargets(pool, { ...request, countries: [], polygon })).toEqual(inside);
+    expect(grandTourTargets(pool, { ...request, countries: ['PL'], polygon })).toEqual([]);
+  });
+
+  it('needs countries or an area of three corners at least', () => {
+    expect(grandTourTargets(pool, { ...request, countries: [] })).toEqual([]);
+    expect(
+      grandTourTargets(pool, { ...request, countries: [], polygon: polygon.slice(0, 2) }),
+    ).toEqual([]);
+  });
+});

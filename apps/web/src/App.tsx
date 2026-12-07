@@ -35,6 +35,7 @@ import { SimulatorCard } from './SimulatorCard';
 import { ToursCard } from './ToursCard';
 import { TopBar } from './TopBar';
 import type { AircraftPosition } from './map/AirportMap';
+import type { DrawnCorner } from './map/draw-layers';
 import type { DrawnRoute } from './map/route-layers';
 import { Section, SectionLabels, loadSection, saveSection } from './shell.constants';
 import { useTheme } from './theme';
@@ -81,6 +82,9 @@ export function App() {
   const [filterState, setFilterState] = useState<FilterState>(NoFilters);
   const filters = useMemo(() => toSearchFilters(filterState), [filterState]);
   const [selectedIdent, setSelectedIdent] = useState<string>();
+  // An area drawn on the map for a grand tour.
+  const [drawnArea, setDrawnArea] = useState<readonly DrawnCorner[]>([]);
+  const [drawingArea, setDrawingArea] = useState(false);
 
   const setSection = useCallback((next: Section) => {
     setSectionState(next);
@@ -225,6 +229,10 @@ export function App() {
                 setToursRevision((revision) => revision + 1);
               }}
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
+              area={drawnArea}
+              drawing={drawingArea}
+              onDrawing={setDrawingArea}
+              onArea={setDrawnArea}
             />,
           )}
           {panel(
@@ -306,6 +314,15 @@ export function App() {
               route={route}
               aircraft={aircraft}
               flight={section === Section.flights ? openFlight : undefined}
+              drawing={
+                section === Section.grand
+                  ? {
+                      corners: drawnArea,
+                      active: drawingArea,
+                      onAdd: (corner) => setDrawnArea((corners) => [...corners, corner]),
+                    }
+                  : undefined
+              }
             />
           </Suspense>
         </section>

@@ -26,6 +26,7 @@ import {
 } from './api-client';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
+import type { DrawnCorner } from './map/draw-layers';
 import type { DrawnRoute } from './map/route-layers';
 import { byRegionLabel, regionLabel } from './region-label';
 import { drawnTour } from './tour-view';
@@ -60,8 +61,19 @@ const EmptyForm: GrandForm = {
   name: '',
 };
 
-const requestOf = (form: GrandForm): GrandTourRequestBody => ({
-  countries: [form.country],
+/** Corners a drawn area needs. */
+const hasArea = (area: readonly DrawnCorner[]): boolean =>
+  area.length >= GrandTourLimit.minPolygonPoints;
+
+const requestOf = (form: GrandForm, area: readonly DrawnCorner[] = []): GrandTourRequestBody => ({
+  countries: form.country === '' ? [] : [form.country],
+  ...(hasArea(area)
+    ? {
+        polygon: area
+          .slice(0, GrandTourLimit.maxPolygonPoints)
+          .map(([longitude, latitude]) => [longitude, latitude] as const),
+      }
+    : {}),
   regions: [...form.regions],
   aircraftClass: form.aircraftClass,
   start: form.start.trim().toUpperCase(),
@@ -108,12 +120,22 @@ export function GrandTourCard({
   onOpenTour,
   onToursChanged,
   refreshedAt,
+  area,
+  drawing,
+  onDrawing,
+  onArea,
 }: {
   readonly onShow: (route: DrawnRoute | undefined) => void;
   readonly onOpenTour: (id: string) => void;
   /** Creating or replanning saves part tours; the tours list reloads. */
   readonly onToursChanged: () => void;
   readonly refreshedAt: string | undefined;
+  /** The area drawn on the map, corners as [longitude, latitude]. */
+  readonly area: readonly DrawnCorner[];
+  /** While true, clicks on the map add corners. */
+  readonly drawing: boolean;
+  readonly onDrawing: (drawing: boolean) => void;
+  readonly onArea: (corners: readonly DrawnCorner[]) => void;
 }) {
   const { t, i18n } = useTranslation();
   const confirm = useConfirm();
@@ -137,6 +159,9 @@ export function GrandTourCard({
     setForm((current) => ({ ...current, ...change }));
     setPreview(undefined);
   };
+
+  // A changed area makes the preview stale.
+  useEffect(() => setPreview(undefined), [area]);
 
   const run = async (work: () => Promise<void>) => {
     setBusy(true);
@@ -256,7 +281,7 @@ export function GrandTourCard({
           className="grand-form"
           onSubmit={(event) => {
             event.preventDefault();
-            void run(async () => setPreview(await api.grandTourPreview(requestOf(form))));
+            void run(async () => setPreview(await api.grandTourPreview(requestOf(form, area))));
           }}
         >
           <label>
@@ -294,7 +319,7 @@ export function GrandTourCard({
           <label>
             {t(CommonKey.grandCountry)}{' '}
             <select
-              required
+              required={!hasArea(area)}
               value={form.country}
               onChange={(event) => update({ country: event.target.value, regions: [] })}
             >
@@ -306,6 +331,36 @@ export function GrandTourCard({
               ))}
             </select>
           </label>
+          <fieldset className="grand-area">
+            <legend>{t(CommonKey.grandArea)}</legend>
+            <p className="muted small">
+              {drawing
+                ? t(CommonKey.grandAreaDrawingHint)
+                : hasArea(area)
+                  ? t(CommonKey.grandAreaCorners, { count: area.length })
+                  : t(CommonKey.grandAreaHint)}
+            </p>
+            <button type="button" aria-pressed={drawing} onClick={() => onDrawing(!drawing)}>
+              {t(drawing ? CommonKey.grandAreaDone : CommonKey.grandAreaDraw)}
+            </button>{' '}
+            <button
+              type="button"
+              disabled={area.length === 0}
+              onClick={() => onArea(area.slice(0, -1))}
+            >
+              {t(CommonKey.grandAreaUndo)}
+            </button>{' '}
+            <button
+              type="button"
+              disabled={area.length === 0}
+              onClick={() => {
+                onArea([]);
+                onDrawing(false);
+              }}
+            >
+              {t(CommonKey.grandAreaClear)}
+            </button>
+          </fieldset>
           <AircraftClassSelect
             value={form.aircraftClass}
             onChange={(id) => update({ aircraftClass: id })}
@@ -456,10 +511,16 @@ export function GrandTourCard({
                   void run(async () => {
                     const country =
                       countries.find((entry) => entry.code === form.country)?.name ?? form.country;
-                    const name = form.name.trim() || t(CommonKey.grandDefaultName, { country });
-                    const view = await api.createGrandTour({ ...requestOf(form), name });
+                    const name =
+                      form.name.trim() ||
+                      (form.country === ''
+                        ? t(CommonKey.grandDefaultAreaName)
+                        : t(CommonKey.grandDefaultName, { country }));
+                    const view = await api.createGrandTour({ ...requestOf(form, area), name });
                     setPreview(undefined);
                     setForm(EmptyForm);
+                    onArea([]);
+                    onDrawing(false);
                     open(view);
                     onToursChanged();
                     await reload();

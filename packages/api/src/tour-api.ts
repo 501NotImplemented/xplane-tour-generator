@@ -996,6 +996,7 @@ export class TourApi {
   /** What a grand tour would be: airports, stages, distance and time; nothing is saved. */
   async previewGrandTour(input: GrandTourRequestInput): Promise<GrandTourPreview> {
     const request = grandTourRequest(input);
+    needsArea(request);
     const plan = this.planGrand(request, await this.visitedAirports([]));
     return {
       request,
@@ -1009,6 +1010,7 @@ export class TourApi {
   async createGrandTour(input: CreateGrandTourInput): Promise<GrandTourView> {
     const library = this.grandLibrary();
     const request = grandTourRequest(input);
+    needsArea(request);
     const plan = this.planGrand(request, await this.visitedAirports([]));
     if (plan.stages.length === 0) {
       throw new ApiError(
@@ -1019,7 +1021,12 @@ export class TourApi {
       );
     }
     const at = this.now().toISOString();
-    const name = cleanText(input.name ?? `${GrandTourWord} ${request.countries.join(', ')}`);
+    const name = cleanText(
+      input.name ??
+        (request.countries.length === 0
+          ? GrandTourWord
+          : `${GrandTourWord} ${request.countries.join(', ')}`),
+    );
     const id = this.newId();
     const stages = await this.saveStages(name, request, plan.stages, 1, input.plannedAt ?? at);
     const grandTour: GrandTour = {
@@ -1975,6 +1982,13 @@ export function compareVersions(a: string, b: string): number {
 /** "Grand tour UA" when the grand tour has no name of its own; its size is shown beside it. */
 const GrandTourWord = 'Grand tour';
 
+/** A grand tour needs countries or a drawn area. */
+function needsArea(request: GrandTourRequest): void {
+  if (request.countries.length === 0 && request.polygon === undefined) {
+    throw new ApiError(ApiErrorCode.badGrandTour, 'Choose a country or draw an area on the map.');
+  }
+}
+
 /** The zip of a whole series for a catalog. */
 const SeriesPackageFile = {
   description: 'SERIES.md',
@@ -2021,6 +2035,9 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     start: input.start.trim().toUpperCase(),
     returnHome: input.returnHome,
     stageLegs: input.stageLegs,
+    ...(input.polygon === undefined
+      ? {}
+      : { polygon: input.polygon.map(([longitude, latitude]) => [longitude, latitude] as const) }),
     ...(input.stageBy === undefined ? {} : { stageBy: input.stageBy }),
     ...(input.stageHours === undefined ? {} : { stageHours: input.stageHours }),
     skipVisited: input.skipVisited,

@@ -14,7 +14,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import * as maplibregl from 'maplibre-gl';
-import type { GeoJSONSource, Map as MapLibreMap, MapLayerMouseEvent } from 'maplibre-gl';
+import type {
+  GeoJSONSource,
+  Map as MapLibreMap,
+  MapLayerMouseEvent,
+  MapMouseEvent,
+} from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 // Bundled, MapLibre looks for its worker next to the bundle, where the build
 // does not put it: let Vite build the worker and tell MapLibre where it is.
@@ -51,6 +56,7 @@ import { useLegMarks } from './leg-marks';
 import type { DrawnRoute } from './route-layers';
 import { measureFrameRate } from './frame-rate';
 import { addAreaLayers, setAreas } from './area-layers';
+import { addDrawLayers, setDrawnArea, type DrawnCorner } from './draw-layers';
 
 maplibregl.setWorkerUrl(mapWorkerUrl);
 
@@ -70,6 +76,14 @@ export interface AirportMapProps {
   readonly aircraft?: AircraftPosition | undefined;
   /** A recorded flight to show, with the parts that broke a rule. */
   readonly flight?: FlightRecord | undefined;
+  /** An area drawn for a grand tour; while `active`, a click adds a corner. */
+  readonly drawing?: AreaDrawing | undefined;
+}
+
+export interface AreaDrawing {
+  readonly corners: readonly DrawnCorner[];
+  readonly active: boolean;
+  readonly onAdd: (corner: DrawnCorner) => void;
 }
 
 export interface AircraftPosition {
@@ -87,6 +101,7 @@ export default function AirportMap({
   route,
   aircraft,
   flight,
+  drawing,
 }: AirportMapProps) {
   const { t, i18n } = useTranslation();
   const container = useRef<HTMLDivElement>(null);
@@ -99,6 +114,8 @@ export default function AirportMap({
   // A route may be chosen before the map has loaded (the Fly section at start).
   const routeRef = useRef(route);
   routeRef.current = route;
+  const drawingRef = useRef(drawing);
+  drawingRef.current = drawing;
   const tRef = useRef(t);
   tRef.current = t;
   const { unit } = useLengthUnit();
@@ -128,20 +145,32 @@ export default function AirportMap({
       addLegMarkLayers(map);
       addRouteLayers(map);
       addFlightTrackLayers(map);
+      addDrawLayers(map);
+      setDrawnArea(map, drawingRef.current?.corners ?? []);
       // The panel and the fonts settle the map's size while it loads.
       map.resize();
       setRoute(map, routeRef.current, false);
     });
+    // While an area is drawn, every click is a corner: airports are not picked.
+    map.on('click', (event: MapMouseEvent) => {
+      const current = drawingRef.current;
+      if (current?.active === true) current.onAdd([event.lngLat.lng, event.lngLat.lat]);
+    });
     map.on('click', LayerId.clusters, (event: MapLayerMouseEvent) => {
+      if (drawingRef.current?.active === true) return;
       void zoomIntoCluster(map, event);
     });
     map.on('click', LayerId.airports, (event: MapLayerMouseEvent) => {
+      if (drawingRef.current?.active === true) return;
       const ident = event.features?.[0]?.properties[AirportProperty.ident];
       if (typeof ident === 'string') onSelectRef.current(ident);
     });
     for (const layer of [LayerId.clusters, LayerId.airports]) {
-      map.on('mouseenter', layer, () => (map.getCanvas().style.cursor = 'pointer'));
-      map.on('mouseleave', layer, () => (map.getCanvas().style.cursor = ''));
+      const drawingCursor = () => (drawingRef.current?.active === true ? 'crosshair' : '');
+      map.on('mouseenter', layer, () => {
+        map.getCanvas().style.cursor = drawingCursor() || 'pointer';
+      });
+      map.on('mouseleave', layer, () => (map.getCanvas().style.cursor = drawingCursor()));
     }
     const stopHover = followHover(map, (airport) =>
       airportInfoElement(airport, tRef.current, AirportInfoDetail.brief, unitRef.current),
@@ -170,6 +199,15 @@ export default function AirportMap({
   useEffect(() => {
     whenLoaded(mapRef.current, (map) => setFlightTrack(map, flight));
   }, [flight]);
+
+  const corners = drawing?.corners;
+  const drawingActive = drawing?.active === true;
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => {
+      setDrawnArea(map, corners ?? []);
+      map.getCanvas().style.cursor = drawingActive ? 'crosshair' : '';
+    });
+  }, [corners, drawingActive]);
 
   // The countries or regions the route keeps to, outlined.
   const areaKey = (route?.areas ?? []).join(',');

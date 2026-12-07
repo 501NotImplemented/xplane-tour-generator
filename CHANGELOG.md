@@ -70,6 +70,9 @@ section becomes the notes of the GitHub release.
   `GET /api/grand-tours/:id/package`, `POST /api/grand-tours/import`, MCP
   tool `export_grand_tour`. A grand tour booklet to print: a map of every
   part over the targets by status, the parts as a checklist, the regions.
+- A grand tour's area drawn on the map: every airport inside it, across
+  borders too, or only a chosen country's airports in it (`polygon` in
+  the API and MCP).
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

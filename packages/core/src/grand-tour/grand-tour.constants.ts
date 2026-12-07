@@ -23,6 +23,12 @@ export const GrandTourLimit = {
   minStageHours: 1,
   maxStageHours: 20,
   defaultStageHours: 4,
+  /** Corners of a drawn area. */
+  minPolygonPoints: 3,
+  maxPolygonPoints: 100,
+  /** Bounds of a corner, degrees. */
+  maxLongitude: 180,
+  maxLatitude: 90,
   /** Connecting stops tried between two targets farther apart than a leg. */
   maxConnectors: 4,
   /** 2-opt passes over the whole route; each pass is O(n²). */
