@@ -35,6 +35,7 @@ import {
   GrandTourLibrary,
   SeriesLibrary,
   EventLibrary,
+  AirlineData,
   TourLibrary,
   addTestTours,
   localizeTestTours,
@@ -359,6 +360,10 @@ async function main(): Promise<void> {
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
+    airlineData: new AirlineData(
+      path.join(directories.data, 'airlines'),
+      httpFetchBytes(WikimediaUserAgent),
+    ),
     navdata,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),

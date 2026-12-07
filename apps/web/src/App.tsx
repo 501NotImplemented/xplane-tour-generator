@@ -30,6 +30,7 @@ import { FlyingPanel } from './FlyingPanel';
 import { GeneratorCard } from './GeneratorCard';
 import { GrandTourCard } from './GrandTourCard';
 import { SeriesCard } from './SeriesCard';
+import { AirlineCard } from './AirlineCard';
 import { SettingsPanel } from './SettingsPanel';
 import { SimulatorCard } from './SimulatorCard';
 import { ToursCard } from './ToursCard';
@@ -67,6 +68,7 @@ export function App() {
       tours: setter(Section.tours),
       grand: setter(Section.grand),
       series: setter(Section.series),
+      airlines: setter(Section.airlines),
       fly: setter(Section.fly),
     };
   }, []);
@@ -252,6 +254,7 @@ export function App() {
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
             />,
           )}
+          {panel(Section.airlines, <AirlineCard onShow={showRoute.airlines} />)}
           {panel(
             Section.catalog,
             <CatalogCard

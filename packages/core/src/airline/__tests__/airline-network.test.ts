@@ -1,0 +1,127 @@
+import { describe, expect, it } from 'vitest';
+import { AircraftClassId, AircraftClasses } from '../../generator/generator.constants';
+import type { GeneratorAirport } from '../../generator/generator-types';
+import {
+  RouteGap,
+  airlineHubs,
+  airlinePairs,
+  airlineRoutes,
+  parseVrsAirlines,
+  parseVrsRoutes,
+  vrsRoutePaths,
+} from '../airline-network';
+
+const routesCsv = [
+  `${String.fromCharCode(0xfeff)}Callsign,Code,Number,AirlineCode,AirportCodes`,
+  'LOT1,LOT,1,LOT,EPWA-KORD',
+  'LOT2,LOT,2,LOT,KORD-EPWA',
+  'LOT3,LOT,3,LOT,EPWA-EPKK-EPGD',
+  'LOT4,LOT,4,LOT,epwa-EPRZ',
+  'LOT5,LOT,5,LOT,EPWA-EPWR',
+  'LOT6,LOT,6,LOT,EPWA-LKPR',
+  'LOT7,LOT,7,LOT,CYHM-KJFK',
+  'LOT8,LOT,8,LOT,EPWA',
+  '',
+].join('\r\n');
+
+function airport(
+  ident: string,
+  latitude: number,
+  longitude: number,
+  metres = 2500,
+): GeneratorAirport {
+  return {
+    ident,
+    name: ident,
+    latitude,
+    longitude,
+    kind: 'land',
+    closed: false,
+    isoCountry: 'PL',
+    airportType: 'large_airport',
+    scheduledService: true,
+    installedScenery: false,
+    military: false,
+    runways: [{ lengthMeters: metres, surface: 'asphalt' }],
+  };
+}
+
+const airports = new Map(
+  [
+    airport('EPWA', 52.17, 20.97),
+    airport('EPKK', 50.08, 19.78),
+    airport('EPGD', 54.38, 18.47),
+    airport('EPRZ', 50.11, 22.02),
+    airport('EPWR', 51.1, 16.89, 600),
+    airport('KORD', 41.98, -87.9),
+    airport('CYHM', 43.17, -79.93),
+    airport('KJFK', 40.64, -73.78),
+  ].map((entry) => [entry.ident, entry]),
+);
+
+describe('airline networks from VRS standing-data', () => {
+  it('reads airlines and flights, upper-casing airports and skipping one-airport rows', () => {
+    expect(
+      parseVrsAirlines(
+        'Code,Name,ICAO,IATA,PositioningFlightPattern\nLOT,LOT Polish Airlines,LOT,LO,\n',
+      ),
+    ).toEqual([{ code: 'LOT', name: 'LOT Polish Airlines', icao: 'LOT', iata: 'LO' }]);
+    const flights = parseVrsRoutes(routesCsv);
+    expect(flights).toHaveLength(7);
+    expect(flights.find((flight) => flight.callsign === 'LOT4')?.airports).toEqual([
+      'EPWA',
+      'EPRZ',
+    ]);
+  });
+
+  it('counts a route once in either direction, and each leg of a multi-stop flight', () => {
+    const pairs = airlinePairs(parseVrsRoutes(routesCsv));
+    expect(pairs.find((pair) => pair.from === 'EPWA' && pair.to === 'KORD')?.flights).toEqual([
+      'LOT1',
+      'LOT2',
+    ]);
+    expect(pairs.map((pair) => `${pair.from}-${pair.to}`)).toContain('EPGD-EPKK');
+    expect(pairs).toHaveLength(7);
+  });
+
+  it('finds the hubs and keeps only routes through them when asked', () => {
+    const pairs = airlinePairs(parseVrsRoutes(routesCsv));
+    const hubs = airlineHubs(pairs);
+    expect(hubs).toEqual(['EPWA']);
+    const routes = airlineRoutes(pairs, {
+      airport: (ident) => airports.get(ident),
+      aircraft: AircraftClasses[AircraftClassId.jet],
+      hubs,
+      hubsOnly: true,
+    });
+    expect(routes.every((route) => route.viaHub)).toBe(true);
+    expect(routes.map((route) => `${route.from}-${route.to}`)).not.toContain('CYHM-KJFK');
+    const all = airlineRoutes(pairs, {
+      airport: (ident) => airports.get(ident),
+      aircraft: AircraftClasses[AircraftClassId.jet],
+      hubs,
+      hubsOnly: false,
+    });
+    expect(all).toHaveLength(pairs.length);
+  });
+
+  it('says why the class cannot fly a route', () => {
+    const pairs = airlinePairs(parseVrsRoutes(routesCsv));
+    const routes = airlineRoutes(pairs, {
+      airport: (ident) => airports.get(ident),
+      aircraft: AircraftClasses[AircraftClassId.regionalTurboprop],
+      hubs: ['EPWA'],
+      hubsOnly: true,
+    });
+    const gap = (to: string) => routes.find((route) => route.to === to || route.from === to)?.gap;
+    expect(gap('LKPR')).toBe(RouteGap.unknownAirport);
+    expect(gap('EPWR')).toBe(RouteGap.unsuitable);
+    expect(gap('KORD')).toBe(RouteGap.tooLong);
+    expect(gap('EPRZ')).toBeNull();
+  });
+
+  it('names the files of an airline', () => {
+    expect(vrsRoutePaths('LOT').all).toBe('routes/schema-01/L/LOT-all.csv');
+    expect(vrsRoutePaths('AAL').split[3]).toBe('routes/schema-01/A/AAL-3.csv');
+  });
+});

@@ -108,6 +108,12 @@ import {
   sharedLegRules,
   EventCatalog,
   sortedEvents,
+  VrsSource,
+  airlineHubs,
+  airlinePairs,
+  airlineRoutes,
+  type Airline,
+  type AirlineRoute,
   upcomingEvents,
   type CatalogEvent,
   daysLate,
@@ -145,6 +151,8 @@ import {
   type ApplySeriesRulesInput,
   type AddEventInput,
   type PlanFlyInInput,
+  type SearchAirlinesInput,
+  type AirlineNetworkInput,
   type EventIdInput,
   type CreateSeriesInput,
   type MoreSeriesInput,
@@ -165,6 +173,7 @@ import {
   type NavdataSource,
 } from './navdata-source';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
+import type { AirlineData } from './airline-data';
 import { MaxOwnEvents, type EventLibrary } from './event-library';
 import { readGrandTourPackage, writeGrandTourPackage } from './grand-tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
@@ -203,6 +212,8 @@ export const ApiErrorCode = {
   badHybrid: 'bad-hybrid',
   /** X-Plane's navdata (earth_awy.dat, CIFP) was not found. */
   noNavdata: 'no-navdata',
+  /** Airline data is not here and could not be downloaded, or the airline has no routes. */
+  noAirlineData: 'no-airline-data',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -240,6 +251,8 @@ export interface TourApiOptions {
   readonly grandTours?: GrandTourLibrary;
   /** The pilot's own events; absent: only the built-in catalog. */
   readonly ownEvents?: EventLibrary;
+  /** Airline routes data, downloaded on request (section 22.1). */
+  readonly airlineData?: AirlineData;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
   /** Tour series; absent: they are not offered. */
@@ -297,6 +310,43 @@ export interface GetAlternatesResult extends WithProvenance {
   /** Magnetic variation at the airport, degrees east. */
   readonly variation: number;
   readonly alternates: readonly Alternate[];
+}
+
+/** Where airline routes come from, shown with them. */
+export interface AirlineSourceInfo {
+  readonly name: string;
+  readonly site: string;
+  readonly license: string;
+  /** What the data is and is not. */
+  readonly caveat: string;
+}
+
+const AirlineSourceCaveat =
+  'Flight numbers seen by the community with their airports; a route stays in with no date of when it was last flown, so old and charter routes may be listed.';
+
+export interface AirlineSearchResult {
+  /** When the airline list was downloaded; null before the first download. */
+  readonly fetchedAt: string | null;
+  readonly source: AirlineSourceInfo;
+  readonly airlines: readonly Airline[];
+}
+
+export interface AirlineNetworkResult {
+  readonly airline: Airline;
+  readonly fetchedAt: string;
+  readonly source: AirlineSourceInfo;
+  readonly hubs: readonly string[];
+  readonly hubsOnly: boolean;
+  /** Routes in the data, before the hub filter. */
+  readonly allRoutes: number;
+  readonly routes: readonly AirlineRoute[];
+  /** The airports of the routes the database knows, to draw them. */
+  readonly airports: readonly {
+    readonly ident: string;
+    readonly name: string;
+    readonly latitude: number;
+    readonly longitude: number;
+  }[];
 }
 
 /** A fly-in group: the tours saved, and the bases that gave none. */
@@ -1247,6 +1297,117 @@ export class TourApi {
       }
     }
     return { tag, tours, failed };
+  }
+
+  // --- airline routes (plan, section 22.1) -----------------------------------
+
+  private airlineSource(): AirlineSourceInfo {
+    return {
+      name: VrsSource.name,
+      site: VrsSource.site,
+      license: VrsSource.license,
+      caveat: AirlineSourceCaveat,
+    };
+  }
+
+  private airlines(): AirlineData {
+    if (this.options.airlineData === undefined) {
+      throw new ApiError(ApiErrorCode.noAirlineData, 'Airline routes are not available here.');
+    }
+    return this.options.airlineData;
+  }
+
+  /** Airlines by code (exact first) or by name; nothing before the list is downloaded. */
+  async searchAirlines(input: SearchAirlinesInput): Promise<AirlineSearchResult> {
+    const { fetchedAt, airlines } = await this.airlines().airlines();
+    const query = input.query.trim().toUpperCase();
+    const byCode = (airline: Airline): boolean =>
+      airline.code === query || airline.icao === query || airline.iata === query;
+    const found =
+      query === ''
+        ? airlines
+        : [
+            ...airlines.filter(byCode),
+            ...airlines.filter(
+              (airline) => !byCode(airline) && airline.name.toUpperCase().includes(query),
+            ),
+          ];
+    return {
+      fetchedAt,
+      source: this.airlineSource(),
+      airlines: found.slice(0, ApiLimit.maxAirlineResults),
+    };
+  }
+
+  /** Downloads the airline list again. */
+  async refreshAirlines(): Promise<AirlineSearchResult> {
+    try {
+      await this.airlines().refreshAirlines();
+    } catch (error) {
+      if (error instanceof ApiError) throw error;
+      throw new ApiError(
+        ApiErrorCode.noAirlineData,
+        `The airline list could not be downloaded: ${(error as Error).message}`,
+      );
+    }
+    return this.searchAirlines({ query: '' });
+  }
+
+  /**
+   * An airline's routes for an aircraft class: downloaded the first time
+   * (or with `refresh`), the hubs, and why the class cannot fly a route.
+   */
+  async airlineNetwork(input: AirlineNetworkInput): Promise<AirlineNetworkResult> {
+    const data = this.airlines();
+    const code = input.code.toUpperCase();
+    const airline = (await data.airlines()).airlines.find((entry) => entry.code === code) ?? {
+      code,
+      name: code,
+      icao: '',
+      iata: '',
+    };
+    let kept = input.refresh ? undefined : await data.routes(code);
+    if (kept === undefined) {
+      try {
+        kept = await data.refreshRoutes(code);
+      } catch (error) {
+        throw new ApiError(ApiErrorCode.noAirlineData, (error as Error).message);
+      }
+    }
+    const pairs = airlinePairs(kept.flights);
+    const hubs = airlineHubs(pairs);
+    const pool = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const routes = airlineRoutes(pairs, {
+      airport: (ident) => pool.get(ident),
+      aircraft: AircraftClasses[input.aircraftClass],
+      hubs,
+      hubsOnly: input.hubsOnly,
+    });
+    const idents = new Set(routes.flatMap((route) => [route.from, route.to]));
+    return {
+      airline,
+      fetchedAt: kept.fetchedAt,
+      source: this.airlineSource(),
+      hubs,
+      hubsOnly: input.hubsOnly,
+      allRoutes: pairs.length,
+      routes,
+      airports: [...idents].flatMap((ident) => {
+        const airport = pool.get(ident);
+        return airport === undefined
+          ? []
+          : [
+              {
+                ident,
+                name: airport.name,
+                latitude: airport.latitude,
+                longitude: airport.longitude,
+              },
+            ];
+      }),
+    };
   }
 
   private eventLibrary(): EventLibrary {

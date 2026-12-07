@@ -72,6 +72,9 @@ import {
   type SeriesTemplate,
   type TourStatus,
   type CatalogEvent,
+  type Airline,
+  type AirlineRoute,
+  type AircraftClassId,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -117,6 +120,31 @@ export async function expectOk(response: Response): Promise<Response> {
     );
   }
   return response;
+}
+
+/** Where airline routes come from (TourApi's AirlineSourceInfo). */
+export interface AirlineSource {
+  readonly name: string;
+  readonly site: string;
+  readonly license: string;
+  readonly caveat: string;
+}
+
+export interface AirlineSearch {
+  readonly fetchedAt: string | null;
+  readonly source: AirlineSource;
+  readonly airlines: Airline[];
+}
+
+export interface AirlineNetwork {
+  readonly airline: Airline;
+  readonly fetchedAt: string;
+  readonly source: AirlineSource;
+  readonly hubs: string[];
+  readonly hubsOnly: boolean;
+  readonly allRoutes: number;
+  readonly routes: AirlineRoute[];
+  readonly airports: { ident: string; name: string; latitude: number; longitude: number }[];
 }
 
 /** An own event as the server takes it (AddEventInput). */
@@ -580,6 +608,17 @@ export const api = {
     tours: { base: string; tourId: string; name: string }[];
     failed: { base: string; reason: string }[];
   }> => send('POST', ApiPath.flyIn, { bases, request }),
+
+  // Airline routes (plan, section 22.1).
+  airlines: async (query: string): Promise<AirlineSearch> =>
+    send('GET', `${ApiPath.airlines}?query=${encodeURIComponent(query)}`),
+  refreshAirlines: async (): Promise<AirlineSearch> => send('POST', ApiPath.airlinesRefresh, {}),
+  airlineNetwork: async (request: {
+    code: string;
+    aircraftClass: AircraftClassId;
+    hubsOnly: boolean;
+    refresh?: boolean;
+  }): Promise<AirlineNetwork> => send('POST', ApiPath.airlineNetwork, request),
 
   // Tour series (plan, section 13).
   previewSeries: async (template: SeriesTemplateBody, count: number): Promise<SeriesPreview> =>

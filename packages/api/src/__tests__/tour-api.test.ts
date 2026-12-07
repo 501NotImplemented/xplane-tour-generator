@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { strFromU8, unzipSync } from 'fflate';
+import { strFromU8, strToU8, unzipSync } from 'fflate';
 import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
@@ -21,6 +21,7 @@ import {
 import type { AirportSource } from '../airport-source';
 import {
   AddEventInput,
+  AirlineNetworkInput,
   PlanFlyInInput,
   ComposeHybridInput,
   GenerateCandidatesInput,
@@ -36,6 +37,7 @@ import { TourLibrary } from '../tour-library';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
 import { EventFile, EventLibrary } from '../event-library';
+import { AirlineData } from '../airline-data';
 import { testNavdata } from './navdata-fixture';
 import { sampleTour } from './tour-fixture';
 import { readPackage, writePackage } from '../tour-package';
@@ -1498,5 +1500,82 @@ describe('events', () => {
         endDate: '2027-06-20',
       }),
     ).toThrow();
+  });
+});
+
+describe('airline routes', () => {
+  const header = 'Callsign,Code,Number,AirlineCode,AirportCodes';
+  // G55 is the hub: five routes; one pair goes nowhere near it.
+  const routes = [
+    header,
+    'GRD1,GRD,1,GRD,G55-G56',
+    'GRD2,GRD,2,GRD,G56-G55',
+    'GRD3,GRD,3,GRD,G55-G65',
+    'GRD4,GRD,4,GRD,G55-G45-G44',
+    'GRD5,GRD,5,GRD,G55-G99',
+    'GRD6,GRD,6,GRD,G55-XXXX',
+    'GRD7,GRD,7,GRD,G00-G01',
+  ].join('\n');
+
+  async function withAirlines(online = true) {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airlines-'));
+    const api = new TourApi({
+      airports: source,
+      now: () => now,
+      airlineData: new AirlineData(directory, async (url) => {
+        if (!online) throw new Error('offline');
+        if (url.endsWith('airlines.csv')) {
+          return strToU8('Code,Name,ICAO,IATA\nGRD,Grid Air,GRD,GR\n');
+        }
+        if (url.endsWith('GRD-all.csv')) return strToU8(routes);
+        throw new Error('404');
+      }),
+    });
+    return api;
+  }
+
+  it('searches the downloaded list by code or name', async () => {
+    const api = await withAirlines();
+    expect((await api.searchAirlines({ query: 'grid' })).fetchedAt).toBeNull();
+    await api.refreshAirlines();
+    const found = await api.searchAirlines({ query: 'GR' });
+    expect(found.airlines.map((airline) => airline.code)).toEqual(['GRD']);
+    expect(found.source.license).toBe('CC0 1.0');
+  });
+
+  it("gives an airline's routes through its hubs, with gaps, and all of them on request", async () => {
+    const api = await withAirlines();
+    await api.refreshAirlines();
+    const network = await api.airlineNetwork(
+      AirlineNetworkInput.parse({ code: 'grd', aircraftClass: AircraftClassId.lightPiston }),
+    );
+    expect(network.airline.name).toBe('Grid Air');
+    expect(network.hubs).toEqual(['G55']);
+    expect(network.allRoutes).toBe(7);
+    expect(network.routes.every((route) => route.viaHub)).toBe(true);
+    const gap = (to: string) => network.routes.find((route) => route.to === to)?.gap;
+    expect(gap('XXXX')).toBe('unknown-airport');
+    expect(gap('G99')).toBe('too-long');
+    expect(gap('G56')).toBeNull();
+    const all = await api.airlineNetwork(
+      AirlineNetworkInput.parse({
+        code: 'GRD',
+        aircraftClass: AircraftClassId.lightPiston,
+        hubsOnly: false,
+      }),
+    );
+    expect(all.routes).toHaveLength(7);
+  });
+
+  it('says when the data cannot be downloaded', async () => {
+    const api = await withAirlines(false);
+    await expect(api.refreshAirlines()).rejects.toMatchObject({
+      code: ApiErrorCode.noAirlineData,
+    });
+    await expect(
+      api.airlineNetwork(
+        AirlineNetworkInput.parse({ code: 'GRD', aircraftClass: AircraftClassId.lightPiston }),
+      ),
+    ).rejects.toMatchObject({ code: ApiErrorCode.noAirlineData });
   });
 });

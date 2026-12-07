@@ -432,6 +432,29 @@
     "ruleLowPass": "Low pass",
     "ruleCustoms": "Customs at the border"
   },
+  "airlines": {
+    "title": "Airline routes",
+    "intro": "Fly the routes of a real airline. Routes come from VRS standing-data: flight numbers seen by the community with the airports they fly. A route stays in with no date of when it was last flown, so old and charter routes may be listed: untick what you do not want.",
+    "download": "Download the airline list",
+    "dataFrom": "Data from {{date}} · {{source}} ({{license}})",
+    "refresh": "Download again",
+    "search": "Airline",
+    "searchPlaceholder": "LOT, LO or a name",
+    "show": "Show routes",
+    "hubsOnly": "Only routes through the hubs",
+    "hubs": "Hubs: {{hubs}}",
+    "count": "{{shown}} of {{all}} routes",
+    "flyable": "Routes to fly",
+    "gaps": "Not flyable with this aircraft",
+    "gapUnknown": "airport not in the database",
+    "gapClosed": "airport closed",
+    "gapUnsuitable": "runway unsuitable",
+    "gapTooLong": "too long for one leg",
+    "tickAll": "Tick all",
+    "untickAll": "Untick all",
+    "none": "No routes.",
+    "ticked": "{{count}} ticked"
+  },
   "shell": {
     "sections": "Sections",
     "plan": "Plan",
@@ -455,7 +478,8 @@
     "translations": "Translations",
     "catalog": "Catalog",
     "grand": "Grand tour",
-    "series": "Series"
+    "series": "Series",
+    "airlines": "Airlines"
   },
   "dialog": {
     "cancel": "Cancel"

@@ -16,6 +16,7 @@ import {
   TowerControl,
   type LucideIcon,
   Library,
+  Waypoints,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import {
@@ -37,6 +38,7 @@ const SectionIcons: Readonly<Record<Section, LucideIcon>> = {
   [Section.tours]: MapIcon,
   [Section.grand]: Flag,
   [Section.series]: Layers,
+  [Section.airlines]: Waypoints,
   [Section.catalog]: Library,
   [Section.fly]: Plane,
   [Section.flights]: BookOpen,

@@ -23,6 +23,8 @@ import {
   AddEventInput,
   EventIdInput,
   PlanFlyInInput,
+  SearchAirlinesInput,
+  AirlineNetworkInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -535,6 +537,49 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: { ...writing, destructiveHint: true },
     },
     (input) => answerLater(async () => api.removeEvent(input)),
+  );
+
+  server.registerTool(
+    ToolName.searchAirlines,
+    {
+      title: 'Search airlines',
+      description:
+        'Airlines of the downloaded VRS standing-data list (CC0), by ICAO or IATA code or ' +
+        'part of the name. fetchedAt null: the list was never downloaded; ask the pilot ' +
+        'before calling refresh_airlines.',
+      inputSchema: SearchAirlinesInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.searchAirlines(input)),
+  );
+
+  server.registerTool(
+    ToolName.refreshAirlines,
+    {
+      title: 'Download the airline list',
+      description:
+        'Downloads the airline list of VRS standing-data again (goes online; a few hundred ' +
+        'kilobytes). Only when the pilot asks.',
+      inputSchema: z.object({}),
+      annotations: { ...writing, idempotentHint: true, openWorldHint: true },
+    },
+    () => answerLater(async () => api.refreshAirlines()),
+  );
+
+  server.registerTool(
+    ToolName.airlineNetwork,
+    {
+      title: "An airline's routes",
+      description:
+        "An airline's routes for an aircraft class: each airport pair once, its distance, " +
+        'whether it passes a hub, and why the class cannot fly it (gap). Downloaded from VRS ' +
+        'standing-data the first time (online) and kept; refresh downloads again. hubsOnly ' +
+        '(default) keeps the routes through the hubs: the data keeps old and charter routes ' +
+        'with no date, so say so to the pilot and let them drop routes.',
+      inputSchema: AirlineNetworkInput,
+      annotations: { ...writing, idempotentHint: true, openWorldHint: true },
+    },
+    (input) => answerLater(async () => api.airlineNetwork(input)),
   );
 
   server.registerTool(

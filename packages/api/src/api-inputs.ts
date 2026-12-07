@@ -830,5 +830,36 @@ export const PlanFlyInInput = z.object({
 });
 export type PlanFlyInInput = z.output<typeof PlanFlyInInput>;
 
+// --- airline routes (plan, section 22.1) ---------------------------------------
+
+export const SearchAirlinesInput = z.object({
+  query: z
+    .string()
+    .trim()
+    .max(ApiLimit.maxQueryLength)
+    .default('')
+    .describe('An ICAO or IATA code (LOT, LO) or part of the name'),
+});
+export type SearchAirlinesInput = z.output<typeof SearchAirlinesInput>;
+
+export const AirlineNetworkInput = z.object({
+  code: z
+    .string()
+    .trim()
+    .regex(/^[A-Za-z0-9]{2,4}$/u)
+    .max(ApiLimit.maxAirlineCodeLength)
+    .describe('The airline code search_airlines gives (ICAO, else IATA)'),
+  aircraftClass: AircraftClass,
+  hubsOnly: z
+    .boolean()
+    .default(true)
+    .describe("Only routes through the airline's hubs (the airports with the most routes)"),
+  refresh: z
+    .boolean()
+    .default(false)
+    .describe("Download the airline's routes again even when they are kept"),
+});
+export type AirlineNetworkInput = z.output<typeof AirlineNetworkInput>;
+
 export const EventIdInput = z.object({ id: TourId.describe("The pilot's own event") });
 export type EventIdInput = z.output<typeof EventIdInput>;
