@@ -1032,7 +1032,9 @@
     "partMissing": "tour deleted",
     "showPart": "On the map",
     "openPart": "Open",
-    "defaultName": "Grand tour of {{country}}"
+    "defaultName": "Grand tour of {{country}}",
+    "routesFlown": "{{flown}} of {{total}} routes flown ({{percent}} %)",
+    "routesFlownHint": "Either way, in the tour or not: from your logbook and recorded flights."
   },
   "series": {
     "title": "Tour series",

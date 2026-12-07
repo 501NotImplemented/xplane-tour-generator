@@ -1,7 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { AircraftClassId, AircraftClasses } from '../../generator/generator.constants';
 import type { GeneratorAirport } from '../../generator/generator-types';
-import { airlineTourStages, chainAirlineRoutes, type AirlineChainStop } from '../airline-tour';
+import {
+  airlineRouteProgress,
+  airlineTourStages,
+  chainAirlineRoutes,
+  type AirlineChainStop,
+} from '../airline-tour';
 
 function airport(ident: string, latitude: number, longitude: number): GeneratorAirport {
   return {
@@ -142,5 +147,26 @@ describe('the airline tour in parts', () => {
     ]);
     expect(stages[0]?.stops[2]?.positioning).toBe(true);
     expect(stages[1]?.distanceNm).toBeGreaterThan(0);
+  });
+});
+
+describe('airline network progress', () => {
+  it('counts a route flown in either direction, in the tour or not, once', () => {
+    const progress = airlineRouteProgress(
+      [
+        ['EPWA', 'EPKK'],
+        ['EPKK', 'EPWA'],
+        ['EPWA', 'EPGD'],
+        ['EPWA', 'EPRZ'],
+      ],
+      [
+        ['epkk', 'EPWA'],
+        ['EPGD', 'EPWA'],
+        ['EPGD', 'EPWA'],
+        ['EPWA', 'LKPR'],
+      ],
+    );
+    expect(progress).toMatchObject({ total: 3, flown: 2, percent: 66 });
+    expect(progress.routes.find((route) => route.to === 'EPRZ')?.flown).toBe(false);
   });
 });

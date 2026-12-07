@@ -457,7 +457,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       description:
         'Progress of a grand tour: airports visited (logbook, recorder, flown stages), in the ' +
         'stage being flown and remaining, counts per region, and each stage with its tour id ' +
-        'and completed legs.',
+        'and completed legs. An airline tour also gives airline: its routes, each flown or ' +
+        'not (either direction, in the tour or outside it), and the count.',
       inputSchema: GrandTourIdInput,
       annotations: reading,
     },

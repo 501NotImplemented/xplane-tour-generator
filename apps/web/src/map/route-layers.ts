@@ -34,6 +34,8 @@ export interface DrawnRoute {
    * line instead of one line through the airports in order.
    */
   readonly segments?: readonly (readonly [string, string])[];
+  /** Network lines already flown (an airline tour's progress), drawn in the visited colour. */
+  readonly doneSegments?: readonly (readonly [string, string])[];
   readonly targets?: readonly {
     readonly ident: string;
     readonly latitude: number;
@@ -89,11 +91,13 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
   const where = new Map(
     candidate.airports.map((airport) => [airport.ident, [airport.longitude, airport.latitude]]),
   );
-  const network = candidate.segments?.flatMap(([from, to]) => {
+  const lineOf = ([from, to]: readonly [string, string]) => {
     const a = where.get(from);
     const b = where.get(to);
     return a === undefined || b === undefined ? [] : [[a, b]];
-  });
+  };
+  const network = candidate.segments?.flatMap(lineOf);
+  const done = (candidate.doneSegments ?? []).flatMap(lineOf);
   const coordinates = candidate.airports.flatMap((airport, index) => [
     [airport.longitude, airport.latitude],
     ...(candidate.legs[index]?.ifr?.points ?? []).map((point) => [point.longitude, point.latitude]),
@@ -127,11 +131,18 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
   return {
     line: {
       type: 'FeatureCollection',
-      features: (network ?? [coordinates]).map((line) => ({
-        type: 'Feature' as const,
-        geometry: { type: 'LineString' as const, coordinates: line },
-        properties: {},
-      })),
+      features: [
+        ...(network ?? [coordinates]).map((line) => ({
+          type: 'Feature' as const,
+          geometry: { type: 'LineString' as const, coordinates: line },
+          properties: { done: false },
+        })),
+        ...done.map((line) => ({
+          type: 'Feature' as const,
+          geometry: { type: 'LineString' as const, coordinates: line },
+          properties: { done: true },
+        })),
+      ],
     },
     stops: { type: 'FeatureCollection', features: stops },
     alternates: { type: 'FeatureCollection', features: alternates },
@@ -192,7 +203,10 @@ export function addRouteLayers(map: MapLibreMap): void {
     type: 'line',
     source: RouteSourceId.line,
     layout: { 'line-join': 'round', 'line-cap': 'round' },
-    paint: { 'line-color': MapColor.route, 'line-width': RouteStyle.lineWidth },
+    paint: {
+      'line-color': ['case', ['get', 'done'], MapColor.targetVisited, MapColor.route],
+      'line-width': RouteStyle.lineWidth,
+    },
   });
   map.addLayer({
     id: RouteLayerId.alternates,

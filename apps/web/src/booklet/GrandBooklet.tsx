@@ -27,9 +27,20 @@ const Half = 2;
 
 /** The map's legs: each part from target to target (connecting stops are not targets). */
 export function grandMapLegs(view: GrandTourView): {
-  legs: { from: string; to: string }[];
+  legs: { from: string; to: string; done?: boolean }[];
   numbers: (number | null)[];
 } {
+  if (view.airline !== undefined) {
+    // An airline tour: its network, flown routes apart, no part numbers.
+    return {
+      legs: view.airline.routes.map((route) => ({
+        from: route.from,
+        to: route.to,
+        done: route.flown,
+      })),
+      numbers: view.airline.routes.map(() => null),
+    };
+  }
   const known = new Set(view.targets.map((target) => target.ident));
   if (view.start !== null) known.add(view.start.ident);
   const legs: { from: string; to: string }[] = [];
@@ -129,6 +140,15 @@ function GrandPages({ view, onMapReady }: { view: GrandTourView; onMapReady: () 
               {number(counts.visited)} ({counts.percent}%)
             </dd>
           </div>
+          {view.airline !== undefined && (
+            <div>
+              <dt>{t(BookletKey.grandRoutesFlown)}</dt>
+              <dd>
+                {number(view.airline.flown)} / {number(view.airline.total)} ({view.airline.percent}
+                %)
+              </dd>
+            </div>
+          )}
           <div>
             <dt>{t(BookletKey.grandParts)}</dt>
             <dd>{number(view.stages.length)}</dd>
@@ -145,6 +165,12 @@ function GrandPages({ view, onMapReady }: { view: GrandTourView; onMapReady: () 
           <span className={`dot ${GrandTargetStatus.remaining}`} />{' '}
           {t(BookletKey.grandLegendRemaining)} <span className="dot home" />{' '}
           {t(BookletKey.grandLegendHome)}
+          {view.airline !== undefined && (
+            <>
+              {' · '}
+              {t(BookletKey.grandLegendRoutes)}
+            </>
+          )}
         </p>
         <p className="muted">{t(BookletKey.grandMapCaption)}</p>
       </section>

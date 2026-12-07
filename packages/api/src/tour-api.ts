@@ -81,6 +81,7 @@ import {
   type TourPicture,
   type TourProvenance,
   GrandStageBy,
+  LegOutcome,
   GrandTourError,
   GrandTourFormat,
   GrandTourLimit,
@@ -115,6 +116,7 @@ import {
   VrsSource,
   airlineHubs,
   airlinePairs,
+  airlineRouteProgress,
   airlineTourStages,
   chainAirlineRoutes,
   type AirlineChainStop,
@@ -263,6 +265,11 @@ export interface TourApiOptions {
   readonly airlineData?: AirlineData;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
+  /**
+   * Airport pairs flown by the logbook and the recorder (airline route
+   * progress); absent: the pilot history's, else only the stages count.
+   */
+  readonly flown?: () => Promise<readonly (readonly [string, string])[]>;
   /** Tour series; absent: they are not offered. */
   readonly series?: SeriesLibrary;
   /** X-Plane's navdata for IFR routes (section 22); absent: legs stay direct. */
@@ -1455,9 +1462,11 @@ export class TourApi {
       GrandTourLimit.maxNameLength,
     );
     const stages = await this.saveStages(name, request, plan.stages, 1, input.plannedAt ?? at);
-    const routes = input.routes.map(
-      ([from, to]) => [from.toUpperCase(), to.toUpperCase()] as const,
-    );
+    // Routes to an airport not in the database cannot be flown: not part of the network.
+    const unknown = new Set(plan.unknown.map(([a, b]) => `${a}-${b}`));
+    const routes = input.routes
+      .map(([from, to]) => [from.toUpperCase(), to.toUpperCase()] as const)
+      .filter(([from, to]) => !unknown.has(`${from}-${to}`));
     const grandTour: GrandTour = {
       format: GrandTourFormat.name,
       formatVersion: GrandTourFormat.version,
@@ -1724,7 +1733,18 @@ export class TourApi {
       visited,
       tours,
     );
-    return { ...progress, regions: this.namedRegions(progress.regions) };
+    return {
+      ...progress,
+      regions: this.namedRegions(progress.regions),
+      ...(grandTour.airline === undefined
+        ? {}
+        : {
+            airline: airlineRouteProgress(grandTour.airline.routes, [
+              ...(await this.flownRoutes()),
+              ...stageRoutes([...tours.values()]),
+            ]),
+          }),
+    };
   }
 
   /** Regions with their names, where the region names are known. */
@@ -1753,6 +1773,12 @@ export class TourApi {
     const visited = new Set(this.options.visited === undefined ? [] : await this.options.visited());
     for (const tour of stageTours) for (const ident of stageVisits(tour)) visited.add(ident);
     return visited;
+  }
+
+  /** Airport pairs flown, from the logbook and the recorder. */
+  private async flownRoutes(): Promise<readonly (readonly [string, string])[]> {
+    if (this.options.flown !== undefined) return this.options.flown();
+    return (await this.options.pilotHistory?.())?.flown ?? [];
   }
 
   private async grandTour(id: string): Promise<GrandTour> {
@@ -2550,6 +2576,15 @@ export interface AirlineTourPreview extends AirlineTourPlan, WithProvenance {
 
 export interface GrandTourPreview extends GrandTourPlan, WithProvenance {
   readonly request: GrandTourRequest;
+}
+
+/** Legs of these tours flown to their destination (a diversion did not fly the route). */
+function stageRoutes(tours: readonly Tour[]): [string, string][] {
+  return tours.flatMap((tour) =>
+    tour.progress.legs
+      .filter((leg) => leg.outcome === LegOutcome.completed)
+      .map((leg): [string, string] => [leg.from, leg.to]),
+  );
 }
 
 /** The stored request: defaults filled in, codes in upper case. */
