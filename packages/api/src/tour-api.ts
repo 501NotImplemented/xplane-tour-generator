@@ -16,6 +16,10 @@ import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
   AircraftClasses,
+  FerryError,
+  planFerry,
+  type FerryPlan,
+  type FuelUnit,
   Application,
   BuiltInLocales,
   CoverFormat,
@@ -157,6 +161,7 @@ import {
   type GenerateCandidatesInput,
   type GetAirportInput,
   type GetAlternatesInput,
+  type PlanFerryInput,
   type SurpriseInput,
   type ImportLnmplnInput,
   type LegInput,
@@ -346,6 +351,24 @@ export interface GetAlternatesResult extends WithProvenance {
   /** Magnetic variation at the airport, degrees east. */
   readonly variation: number;
   readonly alternates: readonly Alternate[];
+}
+
+/** A ferry plan with its two ends and the profile it was planned for. */
+export interface PlanFerryResult extends FerryPlan, WithProvenance {
+  readonly departure: FerryEnd;
+  readonly destination: FerryEnd;
+  readonly profile: {
+    readonly id: string;
+    readonly name: string;
+    readonly fuelUnit: FuelUnit;
+    readonly missing: readonly RequiredPerformance[];
+  };
+}
+
+export interface FerryEnd {
+  readonly ident: string;
+  readonly name: string;
+  readonly isoCountry: string | null;
 }
 
 /** Where airline routes come from, shown with them. */
@@ -1652,6 +1675,71 @@ export class TourApi {
       throw error;
     }
     return this.saveAircraftProfile({ profile: performance });
+  }
+
+  /**
+   * A ferry flight: legs within the profile's range plus reserve, fewest
+   * stops first, with alternates and overnight stops (Phase 9).
+   */
+  async planFerry(input: PlanFerryInput): Promise<PlanFerryResult> {
+    const profile = await this.profileLibrary().get(input.profileId);
+    if (profile === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${input.profileId}.`);
+    }
+    const pool = this.options.airports.generatorPool();
+    const find = (ident: string): GeneratorAirport => {
+      const upper = ident.toUpperCase();
+      const airport = pool.find((each) => each.ident === upper);
+      if (airport === undefined) {
+        throw new ApiError(ApiErrorCode.notFound, `No land airport ${ident} in the database.`);
+      }
+      return airport;
+    };
+    const departure = find(input.departure);
+    const destination = find(input.destination);
+    try {
+      const plan = planFerry(
+        departure,
+        destination,
+        pool,
+        profile,
+        AircraftClasses[input.aircraftClass],
+        {
+          ...(input.reserveMinutes === undefined ? {} : { reserveMinutes: input.reserveMinutes }),
+          ...(input.reservePercent === undefined ? {} : { reservePercent: input.reservePercent }),
+          ...(input.crewDayHours === undefined ? {} : { crewDayHours: input.crewDayHours }),
+          at: input.at === undefined ? this.now() : new Date(input.at),
+        },
+      );
+      return {
+        ...plan,
+        departure: {
+          ident: departure.ident,
+          name: departure.name,
+          isoCountry: departure.isoCountry,
+        },
+        destination: {
+          ident: destination.ident,
+          name: destination.name,
+          isoCountry: destination.isoCountry,
+        },
+        profile: {
+          id: profile.id,
+          name: profile.name,
+          fuelUnit: profile.fuelUnit,
+          missing: missingPerformance(profile),
+        },
+        provenance: this.calculated(),
+      };
+    } catch (error) {
+      if (!(error instanceof FerryError)) throw error;
+      throw new ApiError(
+        error.reason === 'missing-performance' || error.reason === 'no-range'
+          ? ApiErrorCode.badPerformance
+          : ApiErrorCode.notUsable,
+        error.message,
+      );
+    }
   }
 
   async removeAircraftProfile(input: AircraftProfileIdInput): Promise<RemoveTourResult> {

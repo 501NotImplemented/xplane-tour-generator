@@ -124,6 +124,8 @@ export const ApiPath = {
   aircraftProfileImport: '/api/aircraft-profiles/import',
   /** DELETE: remove one. */
   aircraftProfile: '/api/aircraft-profiles/:id',
+  /** POST: a ferry flight plan (Phase 9). */
+  ferryPlan: '/api/ferry/plan',
   /** GET: totals, places, groups, and the airline tours' progress. */
   pilotStatistics: '/api/pilot/statistics',
   /** GET: the companion's state; PUT {enabled}: turn it on or off. */

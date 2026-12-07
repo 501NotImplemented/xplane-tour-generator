@@ -52,6 +52,7 @@ export const ToolName = {
   importAircraftProfile: 'import_aircraft_profile',
   saveAircraftProfile: 'save_aircraft_profile',
   removeAircraftProfile: 'remove_aircraft_profile',
+  planFerry: 'plan_ferry',
   exportSeries: 'export_series',
   planIfrRoutes: 'plan_ifr_routes',
   clearIfrRoutes: 'clear_ifr_routes',

@@ -9,6 +9,8 @@ import { AircraftPerformanceSchema } from './aircraft-profile-library';
 import { z } from 'zod';
 import {
   AircraftClassId,
+  FerryDefaults,
+  FerryLimit,
   CoverFormat,
   GeneratorLimit,
   GrandStageBy,
@@ -960,4 +962,33 @@ export type SaveAircraftProfileInput = z.output<typeof SaveAircraftProfileInput>
 
 export const AircraftProfileIdInput = z.object({ id: TourId.describe('An aircraft profile') });
 export type AircraftProfileIdInput = z.output<typeof AircraftProfileIdInput>;
+
+export const PlanFerryInput = z.object({
+  departure: Ident.describe('Where the ferry starts'),
+  destination: Ident.describe('Where the aircraft is delivered'),
+  profileId: TourId.describe('The aircraft profile (list_aircraft_profiles) for fuel and speed'),
+  aircraftClass: AircraftClass.describe('For the runways and surfaces the aircraft can use'),
+  reserveMinutes: z
+    .number()
+    .min(0)
+    .max(FerryLimit.maxReserveMinutes)
+    .optional()
+    .describe(
+      `Final reserve at cruise fuel flow, minutes; default ${FerryDefaults.reserveMinutes}`,
+    ),
+  reservePercent: z
+    .number()
+    .min(0)
+    .max(FerryLimit.maxReservePercent)
+    .optional()
+    .describe(`Contingency, percent of the trip fuel; default ${FerryDefaults.reservePercent}`),
+  crewDayHours: z
+    .number()
+    .min(FerryLimit.minCrewDayHours)
+    .max(FerryLimit.maxCrewDayHours)
+    .optional()
+    .describe(`Flying hours a day before an overnight stop; default ${FerryDefaults.crewDayHours}`),
+  at: Instant.optional().describe('When the ferry starts; default now'),
+});
+export type PlanFerryInput = z.output<typeof PlanFerryInput>;
 export type EventIdInput = z.output<typeof EventIdInput>;
