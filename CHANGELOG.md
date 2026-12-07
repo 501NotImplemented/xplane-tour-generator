@@ -77,3 +77,7 @@ section becomes the notes of the GitHub release.
 - Series: the count beside "More tours" has a label; the runway surface
   filter reads "Runway surface at stops".
 - The planner's examples are called "Ready example" instead of "Test tour".
+- Translation audit: Ukrainian units are фт, вуз and фт/хв throughout;
+  typographic apostrophes; «мапа» for the app's map; leg counts in
+  grand tours and series agree with the number; gender-neutral wording
+  for visited airports; clearer daylight warning and sights title.
