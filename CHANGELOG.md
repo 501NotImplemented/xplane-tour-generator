@@ -52,6 +52,9 @@ section becomes the notes of the GitHub release.
   airline network's progress, from X-Plane's logbook and the recorded
   flights (each flight counted once). Local only. API
   `/api/pilot/statistics`.
+- Coverage map: while Statistics is open, the map shows every airport
+  you have flown from or to, the routes between them, and the countries
+  visited outlined.
 
 ## 0.2.0
 

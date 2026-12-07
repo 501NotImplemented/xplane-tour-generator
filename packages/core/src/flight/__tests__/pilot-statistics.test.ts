@@ -65,6 +65,11 @@ describe('pilot statistics', () => {
       since: '2026-03-07',
       sources: { logbook: 3, recorded: 1 },
     });
+    expect(statistics.places.map((place) => place.ident)).toEqual(['EPRZ', 'UKKK', 'UKLL']);
+    expect(statistics.routes).toEqual([
+      ['UKKK', 'UKLL'],
+      ['UKLL', 'EPRZ'],
+    ]);
     expect(statistics.byAircraft.map((group) => group.name)).toEqual([
       'Cessna 172SP',
       'Piper PA-28',
