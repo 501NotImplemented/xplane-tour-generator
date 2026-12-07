@@ -38,6 +38,10 @@ section becomes the notes of the GitHub release.
   frequencies and weather, the alternates and the leg checklist. Off by
   default; turn it on in Settings and pair the tablet with the code
   shown there.
+- Companion window inside X-Plane (also in VR): Plugins → X-Plane Tour
+  Generator → Companion window shows the same leg, destination, weather
+  and checklist without leaving the simulator. Needs the plugin of this
+  version.
 
 ## 0.2.0
 

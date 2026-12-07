@@ -35,6 +35,7 @@ add_library(XTourGenerator MODULE
   src/server_link.cpp
   src/telemetry_sampler.cpp
   src/plugin_menu.cpp
+  src/companion_window.cpp
 )
 target_include_directories(XTourGenerator PRIVATE
   ${xplane_sdk_SOURCE_DIR}/CHeaders/XPLM
