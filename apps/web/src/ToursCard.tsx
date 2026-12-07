@@ -53,7 +53,7 @@ import { PublishPanel, TestFlightResults, TourCheck } from './TourCheck';
 import { Markdown } from './MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from './briefing-view';
 import { LegRulesEditor, TourRulesEditor } from './RulesEditor';
-import { legRuleLines, tourRuleLines } from './rule-text';
+import { legCustoms, legRuleLines, tourRuleLines } from './rule-text';
 import { tourDescription } from './route-description';
 import {
   addOnMapEdit,
@@ -1031,7 +1031,7 @@ function TourEditor({
           <>
             {leg.ifr !== undefined && <LegIfrRoute route={leg.ifr} />}
             <RuleList
-              lines={legRuleLines(leg, i18n.language)}
+              lines={legRuleLines(leg, i18n.language, legCustoms(tour, index))}
               heading={<p className="rule-heading">{t(CommonKey.rulesLegTitle)}</p>}
             />
             <LegRulesEditor

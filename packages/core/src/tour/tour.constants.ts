@@ -43,6 +43,13 @@ export const StopRole = {
 } as const;
 export type StopRole = (typeof StopRole)[keyof typeof StopRole];
 
+/** Why a stop is there, beyond being on the way (`TourStop.classification`). */
+export const StopClassification = {
+  /** An airport of entry for customs and border control (customs.ts). */
+  customs: 'customs',
+} as const;
+export type StopClassification = (typeof StopClassification)[keyof typeof StopClassification];
+
 /** Who put an airport into the route. */
 export const StopOrigin = {
   user: 'user',

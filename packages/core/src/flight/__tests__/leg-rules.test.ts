@@ -365,3 +365,48 @@ describe('extended leg rules', () => {
     expect(validateLeg(flight({}, Alternate), tour(null), 0).outcome).toBe(LegOutcome.diversion);
   });
 });
+
+describe('clear customs at the border', () => {
+  const across = (from: string, fromCountry: string, to: string, toCountry: string): Tour => {
+    const base = tour(null, { customs: true });
+    return {
+      ...base,
+      stops: [
+        { ...A, ident: from, isoCountry: fromCountry },
+        { ...B, ident: to, isoCountry: toCountry },
+      ],
+    } as unknown as Tour;
+  };
+  const customsOf = (made: Tour, record: FlightRecord = flight({ track: track() })) =>
+    checkExtendedRules(record, made, 0).find((result) => result.rule === ValidationRule.customs);
+
+  it('passes a border leg between two airports of entry', () => {
+    expect(customsOf(across('EPRZ', 'PL', 'UKLL', 'UA'))).toEqual({
+      rule: ValidationRule.customs,
+      outcome: RuleOutcome.pass,
+      detail: 'UKLL',
+    });
+  });
+
+  it('fails a border leg from an airport that is not one', () => {
+    expect(customsOf(across('PL-0001', 'PL', 'UKLL', 'UA'))?.outcome).toBe(RuleOutcome.fail);
+    expect(customsOf(across('EPRZ', 'PL', 'UA-0001', 'UA'))).toMatchObject({
+      outcome: RuleOutcome.fail,
+      detail: 'UA-0001',
+    });
+  });
+
+  it('cannot judge a landing at an alternate no list names', () => {
+    const diverted = flight({ track: track() }, { ...Alternate });
+    expect(customsOf(across('EPRZ', 'PL', 'UKLL', 'UA'), diverted)?.outcome).toBe(
+      RuleOutcome.notVerifiable,
+    );
+  });
+
+  it('says nothing about a leg inside Schengen or one country, or with the rule off', () => {
+    expect(customsOf(across('PL-0001', 'PL', 'LZ-0001', 'SK'))).toBeUndefined();
+    expect(customsOf(across('UA-0002', 'UA', 'UA-0001', 'UA'))).toBeUndefined();
+    const off = { ...across('PL-0001', 'PL', 'UKLL', 'UA'), rules: tour(null).rules } as Tour;
+    expect(customsOf(off)).toBeUndefined();
+  });
+});

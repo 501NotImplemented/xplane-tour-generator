@@ -5,9 +5,12 @@ import {
   DiversionCredit,
   FlightRules,
   LegOrder,
+  StopClassification,
+  type Tour,
   type TourLeg,
+  type TourStop,
 } from '@xtour/core';
-import { legRuleLines, ruleDate, tourRuleLines, windowTime } from '../rule-text';
+import { legCustoms, legRuleLines, ruleDate, tourRuleLines, windowTime } from '../rule-text';
 
 const keys = (lines: readonly { key: string }[]) => lines.map((line) => line.key);
 
@@ -134,5 +137,37 @@ describe('rules in plain language', () => {
     expect(windowTime('2027-06-01T22:30:00Z', 'en')).toBe('Jun 1, 2027, 10:30 PM UTC');
     expect(windowTime('soon', 'en')).toBe('soon');
     expect(ruleDate('2027-06-15', 'uk')).toBe('15 червня 2027 р.');
+  });
+});
+
+describe('customs in plain language', () => {
+  const stop = (ident: string, isoCountry: string, classification: string | null = null) =>
+    ({ ident, isoCountry, classification }) as TourStop;
+
+  it('says the tour rule when the tour clears customs', () => {
+    expect(keys(tourRuleLines({ ...defaultRules(true), customs: true }, 'en'))).toContain(
+      CommonKey.rulesCustoms,
+    );
+  });
+
+  it('says why a customs stop is there and what a border leg asks for', () => {
+    const stops = [
+      stop('PL-0001', 'PL'),
+      stop('EPRZ', 'PL', StopClassification.customs),
+      stop('UKLL', 'UA'),
+    ];
+    const made = { rules: { ...defaultRules(true), customs: true }, stops } as unknown as Tour;
+    const first = leg({ from: 'PL-0001', to: 'EPRZ', departAt: '2027-06-15T06:00:00Z' });
+    const border = leg({ from: 'EPRZ', to: 'UKLL', departAt: '2027-06-15T08:00:00Z' });
+    expect(legRuleLines(first, 'en', legCustoms(made, 0))).toEqual([
+      { key: CommonKey.rulesCustomsStop, values: { ident: 'EPRZ' } },
+    ]);
+    expect(legRuleLines(border, 'en', legCustoms(made, 1))).toEqual([
+      {
+        key: CommonKey.rulesCustomsLeg,
+        values: { fromCountry: 'Poland', toCountry: 'Ukraine', from: 'EPRZ', to: 'UKLL' },
+      },
+    ]);
+    expect(legCustoms({ ...made, rules: defaultRules(true) }, 1)).toBeUndefined();
   });
 });

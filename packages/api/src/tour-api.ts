@@ -803,11 +803,14 @@ export class TourApi {
     };
     const plannedAt =
       input.plannedAt === undefined ? undefined : new Date(input.plannedAt).toISOString();
-    if (plannedAt !== undefined && plannedAt !== original.plannedAt) {
+    const newTime = plannedAt !== undefined && plannedAt !== original.plannedAt;
+    // The customs rule changes the route's warnings and which stops are customs stops.
+    const customsChanged = (tour.rules.customs === true) !== (original.rules.customs === true);
+    if (newTime || customsChanged) {
       tour = this.reroute(
         tour,
         tour.stops.map((stop) => stop.ident),
-        { plannedAt },
+        newTime ? { plannedAt } : {},
       );
     }
     await this.library().update(tour);
@@ -1811,6 +1814,7 @@ export class TourApi {
       avoidHubs: settings.avoidHubs,
       chosen: userChosen(tour, options.added),
       alternatePool: pool.filter((airport) => canBeAlternate(airport, rules)),
+      customs: tour.rules.customs === true,
     });
     const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context), {
       now: this.now(),

@@ -7,6 +7,7 @@ import {
   AircraftClassId,
   AircraftClasses,
   CommonKey,
+  CustomsCountries,
   GeneratorLimit,
   GeneratorProblem,
   RouteTopology,
@@ -22,6 +23,7 @@ import {
   type TestPreset,
 } from '@xtour/core';
 import { PersonalFeatures } from './personal';
+import { countryName } from './rule-text';
 
 export interface GeneratorForm {
   readonly topology: RouteTopology;
@@ -48,6 +50,8 @@ export interface GeneratorForm {
   readonly avoidVisited: boolean;
   /** Prefer the personal source's airports as stops (src/personal.ts). */
   readonly preferPersonal: boolean;
+  /** Clear customs at the border: on by default, it is more realistic. */
+  readonly clearCustoms: boolean;
 }
 
 export const DefaultGeneratorForm: GeneratorForm = {
@@ -67,6 +71,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   sameCountry: false,
   avoidVisited: false,
   preferPersonal: false,
+  clearCustoms: true,
 };
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the field's format). */
@@ -132,6 +137,7 @@ export function toRequestBody(
     avoidHubs: form.avoidHubs,
     allowClosed: form.allowClosed,
     allowMilitary: form.allowMilitary,
+    clearCustoms: form.clearCustoms,
     ...(maxTotalNm === undefined ? {} : { maxTotalNm }),
     ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
     ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
@@ -186,6 +192,7 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     destination: request.destination ?? '',
     stops: request.stops,
     spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
+    clearCustoms: request.clearCustoms ?? form.clearCustoms,
     seed: String(request.seed),
     plannedAt: request.plannedAt.slice(0, MinutePrecision),
   };
@@ -245,6 +252,10 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
       return t(CommonKey.generatorWarningLegTooShort, { leg, limit: warning.limitNm });
     case WarningCode.simulationOnly:
       return t(CommonKey.generatorSimulationOnly);
+    case WarningCode.customsMissing:
+      return t(CommonKey.generatorWarningCustomsMissing, { leg, ident: warning.ident });
+    case WarningCode.customsNotCovered:
+      return t(CommonKey.generatorWarningCustomsNotCovered, { leg, country: warning.ident });
   }
 }
 
@@ -346,4 +357,17 @@ export function defaultTourDescription(candidate: RouteCandidate): string {
     .map((airport) => `${airport.ident} ${airport.name}`)
     .join(' → ')
     .slice(0, TourLimit.maxDescriptionLength);
+}
+
+/**
+ * The hint of "Clear customs at the border": why it is more realistic, and
+ * the countries with a list of airports of entry (elsewhere it cannot check).
+ */
+export function customsHint(t: TFunction, language: string): string {
+  const names = CustomsCountries.map((country) => countryName(country.country, language));
+  const countries =
+    names.length === 0
+      ? t(CommonKey.generatorClearCustomsNone)
+      : new Intl.ListFormat(language, { type: 'conjunction' }).format(names);
+  return t(CommonKey.generatorClearCustomsHint, { countries });
 }

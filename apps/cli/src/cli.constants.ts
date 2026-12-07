@@ -47,6 +47,7 @@ export const ToolName = {
   getRouteWarnings: 'get_route_warnings',
   getLogbookStats: 'get_logbook_stats',
   authoringGuide: 'authoring_guide',
+  listCustomsCountries: 'list_customs_countries',
 } as const;
 
 /**

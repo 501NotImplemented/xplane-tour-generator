@@ -48,6 +48,7 @@ import {
 } from '@xtour/api';
 import {
   Application,
+  customsCoverage,
   PlanFileMaxBytes,
   TourLimit,
   type GeneratorAirport,
@@ -227,6 +228,20 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: reading,
     },
     () => json({ guide: AuthoringGuide }),
+  );
+
+  server.registerTool(
+    ToolName.listCustomsCountries,
+    {
+      title: 'List customs countries',
+      description:
+        'What the "clear customs" rule (clearCustoms) knows: the Schengen members with the ' +
+        'day their air borders opened, and the countries with a list of airports of entry, ' +
+        'each with its source. A border leg to a country not listed is not covered.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => json(customsCoverage()),
   );
 
   server.registerTool(

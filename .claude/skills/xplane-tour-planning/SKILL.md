@@ -46,6 +46,11 @@ user wants an example.
   too short.
 - **Closed airspace.** Routes in closed airspace (for example Ukraine) are for
   the simulator only. Say so every time.
+- **Customs.** Pass `clearCustoms: true` unless the user does not want it: a leg
+  into another country (unless both are in Schengen) then leaves from and lands at
+  an airport of entry, added as a stop where needed. Say which stops are there for
+  customs, and report `customs-missing` and `customs-not-covered` warnings.
+  `list_customs_countries` names the countries with a list and its sources.
 - **Hybrid.** When the user likes parts of several candidates, call
   `compose_hybrid`. Each piece is a candidate rank and the indexes of its first
   and last airport, where 0 is the departure. Pieces may also come from

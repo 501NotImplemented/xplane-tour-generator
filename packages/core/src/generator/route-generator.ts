@@ -21,6 +21,7 @@
  * legs wait for civil daylight, and legs that cannot have it are marked.
  * Courses and bearings carry the magnetic variation of the planned date.
  */
+import { withCustomsStops } from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { fitsAircraft, isHub } from './airport-suitability';
 import {
@@ -61,6 +62,8 @@ interface Plan {
   readonly stopPool: readonly GeneratorAirport[];
   /** Airports an alternate may be. */
   readonly alternatePool: readonly GeneratorAirport[];
+  /** Airports that suit the aircraft and the rules: where a customs stop is taken from. */
+  readonly customsPool: readonly GeneratorAirport[];
 }
 
 export function generateRoutes(
@@ -168,6 +171,7 @@ function planOf(
     departure,
     destination,
     alternatePool: avoidHubs ? alternatePool.filter((airport) => !isHub(airport)) : alternatePool,
+    customsPool: usable,
   };
   const passes = avoidHubs ? [regional.filter((airport) => !isHub(airport)), regional] : [regional];
   return { basePlan, passes };
@@ -218,7 +222,11 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
   const attempts = wanted * GeneratorLimit.attemptsPerCandidate;
   const routes = new Map<string, GeneratorAirport[]>();
   for (let attempt = 0; attempt < attempts; attempt += 1) {
-    const route = walk(plan, random);
+    const walked = walk(plan, random);
+    const route =
+      walked !== undefined && plan.request.clearCustoms === true
+        ? withCustomsStops(walked, plan.customsPool, plan.plannedAt).airports
+        : walked;
     if (route !== undefined) routes.set(route.map((airport) => airport.ident).join(' '), route);
   }
   const context = contextOf(plan);
@@ -240,6 +248,7 @@ function contextOf(plan: BasePlan): RouteContext {
     chosen: [plan.departure.ident, ...(plan.destination ? [plan.destination.ident] : [])],
     alternatePool: plan.alternatePool,
     scoreWeights: plan.request.scoreWeights,
+    customs: plan.request.clearCustoms,
   });
 }
 

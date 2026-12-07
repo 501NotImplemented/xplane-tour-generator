@@ -52,6 +52,13 @@ section becomes the notes of the GitHub release.
 - Map editing of an open tour: the popup of an airport adds it where it
   lengthens the route least, or removes it when it is a stop; the map keeps
   its view while the tour changes.
+- Clear customs at the border, on by default: a leg into another country,
+  unless both are in the Schengen area, leaves from and lands at an airport
+  of entry. The generator puts one in as a stop and the leg card says why;
+  the tour rules, the check before publishing and the recorder check it.
+  Lists of airports of entry, with their sources, for Ukraine, Poland,
+  Slovakia, Hungary, Romania and Moldova; elsewhere a border leg is only
+  flagged. MCP tool `list_customs_countries`.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

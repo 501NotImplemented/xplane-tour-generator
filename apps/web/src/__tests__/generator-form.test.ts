@@ -26,6 +26,7 @@ import {
   toRequestBody,
   warningText,
   withAircraftClass,
+  withRequest,
 } from '../generator-form';
 
 const t = ((key: string, values?: Record<string, unknown>) =>
@@ -73,7 +74,21 @@ describe('generator form', () => {
       avoidHubs: true,
       allowClosed: false,
       allowMilitary: false,
+      clearCustoms: true,
     });
+  });
+
+  it('clears customs by default and keeps the choice of a request that has none', () => {
+    expect(DefaultGeneratorForm.clearCustoms).toBe(true);
+    const off = { ...DefaultGeneratorForm, clearCustoms: false };
+    expect(toRequestBody(off, null).clearCustoms).toBe(false);
+    const body: Record<string, unknown> = { ...toRequestBody(off, null) };
+    delete body.clearCustoms;
+    const request = { ...body, seed: 1, plannedAt: '2027-05-01T08:00:00Z' } as GeneratorRequest;
+    // A surprise's request names no customs choice: the form keeps its own.
+    expect(withRequest(DefaultGeneratorForm, request).clearCustoms).toBe(true);
+    expect(withRequest(off, request).clearCustoms).toBe(false);
+    expect(withRequest(off, { ...request, clearCustoms: true }).clearCustoms).toBe(true);
   });
 
   it('sends the destination, the departure country and the seed when asked', () => {

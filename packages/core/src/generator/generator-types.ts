@@ -95,6 +95,12 @@ export interface GeneratorRequest {
   readonly stopSurface?: StopSurface;
   /** Stops only at airports with installed custom scenery. */
   readonly sceneryOnly?: boolean;
+  /**
+   * Clear customs at the border: a leg into another country (both not in
+   * Schengen) leaves from and lands at an airport of entry, put in as a
+   * stop where needed (customs.ts). Absent: off.
+   */
+  readonly clearCustoms?: boolean;
   /** The user's weights of the score's parts; absent: balanced. */
   readonly scoreWeights?: ScoreWeights;
   readonly candidates?: number;
@@ -127,6 +133,10 @@ export const WarningCode = {
   legTooShort: 'leg-too-short',
   /** A stop in a country whose airspace is closed to civil flights: fly it in the simulator only. */
   simulationOnly: 'simulation-only',
+  /** Clear customs: a border leg's airport (`ident`) is not an airport of entry. */
+  customsMissing: 'customs-missing',
+  /** Clear customs: a border leg's country (`ident`) has no list of airports of entry. */
+  customsNotCovered: 'customs-not-covered',
 } as const;
 export type WarningCode = (typeof WarningCode)[keyof typeof WarningCode];
 
