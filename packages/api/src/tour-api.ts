@@ -2084,7 +2084,8 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
             ),
           }
         : routed;
-      await this.library().create(tour);
+      // Jets and turboprops get their IFR routes, when the navdata is there.
+      await this.library().create(await this.ifrIfInstrument(tour));
       stages.push({ number, tourId: tour.id, idents });
     }
     return stages;
