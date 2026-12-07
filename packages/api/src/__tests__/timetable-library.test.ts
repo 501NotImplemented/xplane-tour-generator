@@ -54,6 +54,11 @@ describe('timetables read from a picture', () => {
     expect((await api.listTimetables()).timetables).toEqual([
       expect.objectContaining({ title: 'Lviv airport, departures', lines: 3, routes: 1 }),
     ]);
+    expect(await api.timetableTour('00000000-0000-4000-8000-000000000301')).toEqual({
+      routes: [['UKLL', 'UKKK']],
+      source: check.source,
+    });
+    await expect(api.timetableTour('00000000-0000-4000-8000-000000000999')).rejects.toThrow();
   });
 
   it('refuses a line with no departure city when there is no origin', async () => {

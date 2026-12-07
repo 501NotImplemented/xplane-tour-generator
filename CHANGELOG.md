@@ -32,7 +32,8 @@ section becomes the notes of the GitHub release.
   the checks that point at a line read wrong: no airport, the same airport
   twice, days or times that make no sense, a speed no airliner flies.
   Kept in the data folder (the lines as read, never the picture); MCP
-  tools `import_timetable` and `list_timetables`.
+  tools `import_timetable` and `list_timetables`; `plan_airline_tour`
+  takes a saved timetable (`timetableId`) for its routes and source.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network

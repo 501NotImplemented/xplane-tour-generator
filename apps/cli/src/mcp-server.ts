@@ -650,14 +650,29 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         ' Example: airline_network {"code":"PS","aircraftClass":"regional-turboprop"}, the pilot keeps some routes, then {"code":"PS","aircraftClass":"regional-turboprop","routes":[["UKBB","UKLL"],["UKBB","UKOO"]],"partLegs":6,"save":false}; save with save true once they agree.' +
         ' A timetable the pilot shows as a picture (a scan or a newspaper cut): read it, show the pilot the flights read, find each city\'s airport of that time with search_airports, then {"aircraftClass":"jet","routes":[["UKBB","EGLL"]],"name":"Aerosvit 1998","source":"Aerosvit timetable, summer 1998","save":false}, no code.',
       inputSchema: AirlineTourInput.extend({
+        routes: AirlineTourInput.shape.routes.optional(),
+        timetableId: z
+          .uuid()
+          .optional()
+          .describe(
+            'A saved timetable (list_timetables): its routes and its source, instead of routes',
+          ),
         save: z.boolean().default(true).describe('Save it; false: only show the plan'),
       }),
       annotations: { ...writing, idempotentHint: false, openWorldHint: false },
     },
-    ({ save, ...input }) =>
-      answerLater(async () =>
-        save ? slimGrand(await api.createAirlineTour(input)) : api.previewAirlineTour(input),
-      ),
+    ({ save, timetableId, routes, ...rest }) =>
+      answerLater(async () => {
+        const fromTimetable =
+          timetableId === undefined ? undefined : await api.timetableTour(timetableId);
+        const picked = routes ?? fromTimetable?.routes;
+        if (picked === undefined || picked.length === 0) {
+          throw new Error('Give the routes, or a timetableId whose lines name airports.');
+        }
+        const source = rest.source ?? fromTimetable?.source;
+        const input = { ...rest, routes: [...picked], ...(source === undefined ? {} : { source }) };
+        return save ? slimGrand(await api.createAirlineTour(input)) : api.previewAirlineTour(input);
+      }),
   );
 
   server.registerTool(
