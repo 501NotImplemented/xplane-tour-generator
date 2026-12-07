@@ -510,7 +510,8 @@
     "grand": "Grand tour",
     "series": "Series",
     "airlines": "Airlines",
-    "statistics": "Statistics"
+    "statistics": "Statistics",
+    "ferry": "Ferry"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -1204,5 +1205,32 @@
     "group": "{{flights}} flights, {{hours}} h",
     "airlines": "Airline networks",
     "airlineProgress": "{{name}} ({{airline}}): {{flown}} of {{total}} routes flown, {{percent}} %"
+  },
+  "profiles": {
+    "title": "Aircraft profiles",
+    "intro": "Fuel and speed for ferry flights: import your Little Navmap performance files or type the values. Nothing is filled in for you: a value you leave empty stays missing.",
+    "none": "No profiles yet.",
+    "import": "Import a Little Navmap file (.lnmperf)",
+    "importHint": "Little Navmap keeps the profile it collects in flight in %APPDATA%\\ABarthel\\little_navmap_collected.lnmperf.",
+    "add": "New profile",
+    "edit": "Edit",
+    "remove": "Remove",
+    "save": "Save profile",
+    "cancel": "Cancel",
+    "failed": "That did not work: {{reason}}",
+    "name": "Name",
+    "type": "ICAO type",
+    "fuelUnit": "Fuel in",
+    "pounds": "pounds",
+    "gallons": "gallons",
+    "jetFuel": "Jet fuel",
+    "usableFuel": "Usable fuel",
+    "taxiFuel": "Taxi fuel",
+    "cruiseSpeed": "Cruise speed, knots TAS",
+    "cruiseFuelFlow": "Cruise fuel flow per hour",
+    "summary": "{{type}} · usable {{fuel}} · cruise {{speed}} kt at {{flow}}/h",
+    "unknown": "?",
+    "missing": "A ferry plan still needs: {{values}}",
+    "fromFile": "from {{file}}"
   }
 }

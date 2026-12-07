@@ -27,6 +27,7 @@ import { NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { AirportsCard } from './AirportsCard';
 import { FlightsCard } from './FlightsCard';
 import { StatisticsCard } from './StatisticsCard';
+import { AircraftProfilesCard } from './AircraftProfilesCard';
 import { FlyingPanel } from './FlyingPanel';
 import { GeneratorCard } from './GeneratorCard';
 import { GrandTourCard } from './GrandTourCard';
@@ -308,6 +309,7 @@ export function App() {
             Section.statistics,
             <StatisticsCard lastFlightId={lastFlightId} onShow={showRoute.statistics} />,
           )}
+          {panel(Section.ferry, <AircraftProfilesCard />)}
           {panel(
             Section.airports,
             <AirportsCard

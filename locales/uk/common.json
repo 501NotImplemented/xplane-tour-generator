@@ -534,7 +534,8 @@
     "grand": "Великий тур",
     "series": "Серії",
     "airlines": "Авіакомпанії",
-    "statistics": "Статистика"
+    "statistics": "Статистика",
+    "ferry": "Перегін"
   },
   "dialog": {
     "cancel": "Скасувати"
@@ -1260,5 +1261,32 @@
     "group": "польотів: {{flights}}, год: {{hours}}",
     "airlines": "Мережі авіакомпаній",
     "airlineProgress": "{{name}} ({{airline}}): пролетіли {{flown}} з {{total}} маршрутів, {{percent}} %"
+  },
+  "profiles": {
+    "title": "Профілі літаків",
+    "intro": "Пальне і швидкість для перегонів: імпортуйте файли продуктивності Little Navmap або введіть значення. Нічого не підставляється за вас: порожнє значення лишається відсутнім.",
+    "none": "Профілів ще немає.",
+    "import": "Імпортувати файл Little Navmap (.lnmperf)",
+    "importHint": "Профіль, який Little Navmap збирає в польоті, лежить у %APPDATA%\\ABarthel\\little_navmap_collected.lnmperf.",
+    "add": "Новий профіль",
+    "edit": "Змінити",
+    "remove": "Видалити",
+    "save": "Зберегти профіль",
+    "cancel": "Скасувати",
+    "failed": "Не вийшло: {{reason}}",
+    "name": "Назва",
+    "type": "Тип ICAO",
+    "fuelUnit": "Пальне в",
+    "pounds": "фунтах",
+    "gallons": "галонах",
+    "jetFuel": "Гасове пальне",
+    "usableFuel": "Доступне пальне",
+    "taxiFuel": "Пальне на руління",
+    "cruiseSpeed": "Крейсерська швидкість, вузли TAS",
+    "cruiseFuelFlow": "Витрата на крейсері за годину",
+    "summary": "{{type}} · доступно {{fuel}} · крейсер {{speed}} вуз. при {{flow}}/год",
+    "unknown": "?",
+    "missing": "Для перегону ще бракує: {{values}}",
+    "fromFile": "з {{file}}"
   }
 }

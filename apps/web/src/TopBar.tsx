@@ -7,6 +7,7 @@ import { useRef, type KeyboardEvent } from 'react';
 import {
   BookOpen,
   ChartColumn,
+  Fuel,
   Flag,
   Languages,
   Layers,
@@ -44,6 +45,7 @@ const SectionIcons: Readonly<Record<Section, LucideIcon>> = {
   [Section.fly]: Plane,
   [Section.flights]: BookOpen,
   [Section.statistics]: ChartColumn,
+  [Section.ferry]: Fuel,
   [Section.airports]: TowerControl,
   [Section.settings]: Settings,
 };
