@@ -228,15 +228,17 @@ export function SeriesCard({
             ))}
           </ol>
           <p>
-            <input
-              type="number"
-              className="series-more-count"
-              aria-label={t(CommonKey.seriesCount)}
-              min={SeriesLimit.minTours}
-              max={SeriesLimit.maxTours}
-              value={moreCount}
-              onChange={(event) => setMoreCount(Number(event.target.value))}
-            />{' '}
+            <label>
+              {t(CommonKey.seriesCount)}{' '}
+              <input
+                type="number"
+                className="series-more-count"
+                min={SeriesLimit.minTours}
+                max={SeriesLimit.maxTours}
+                value={moreCount}
+                onChange={(event) => setMoreCount(Number(event.target.value))}
+              />
+            </label>{' '}
             <button
               type="button"
               disabled={busy}

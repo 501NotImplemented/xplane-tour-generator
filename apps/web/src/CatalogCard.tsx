@@ -248,7 +248,9 @@ export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void
               <strong>{view.name ?? new URL(view.url).hostname}</strong>
               {': '}
               {view.error === null
-                ? t(CommonKey.catalogTourCount, { count: view.tours.length })
+                ? view.tours.length === 0
+                  ? t(CommonKey.catalogEmpty)
+                  : t(CommonKey.catalogTourCount, { count: view.tours.length })
                 : view.fetchedAt === null
                   ? t(CommonKey.catalogFailed, { error: view.error })
                   : t(CommonKey.catalogOffline, {
@@ -307,7 +309,7 @@ function CatalogTourRow({
       </div>
       <div className="muted small">
         {[
-          t(CommonKey.catalogFacts, { legs: tour.legs, distance: tour.totalNm }),
+          t(CommonKey.generatorSummary, { count: tour.legs, distance: tour.totalNm }),
           t(AircraftClassKeys[tour.aircraftClass as AircraftClassId] ?? tour.aircraftClass),
           tour.countries.map(countryName).join(', '),
           tour.authors.length > 0

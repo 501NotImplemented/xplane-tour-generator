@@ -92,7 +92,7 @@ export function SettingsPanel({
       <SourcesSettings />
 
       <h3>{t(CommonKey.shellAbout)}</h3>
-      <p>{t(CommonKey.statusServerRunning)}</p>
+      <p>{t(health ? CommonKey.statusServerRunning : CommonKey.appServerDown)}</p>
       {health && (
         <p className="muted">
           {t(CommonKey.statusVersion, { version: health.version })}.{' '}

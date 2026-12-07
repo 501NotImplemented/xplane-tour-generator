@@ -1,7 +1,8 @@
 {
   "app": {
     "tagline": "IVAO-style tours for X-Plane 12: generate, fly, validate.",
-    "sessionExpired": "The application restarted after this page opened, so it no longer accepts changes from here. Open the window again from the tray icon."
+    "sessionExpired": "The application restarted after this page opened, so it no longer accepts changes from here. Open the window again from the tray icon.",
+    "serverDown": "The application does not answer. If it was closed, start it again; this page checks every half minute."
   },
   "status": {
     "serverRunning": "The local server is running.",
@@ -187,7 +188,7 @@
     "maxTotal": "Longest tour in total, NM",
     "maxRadius": "Farthest from the departure airport, NM",
     "allowMilitary": "Military airfields may be stops",
-    "preset": "Test tour",
+    "preset": "Ready example",
     "presetNone": "—",
     "presetAlaska": "Alaska in January",
     "presetAlaskaFloats": "Alaska on floats",
@@ -800,11 +801,12 @@
     "filterLength": "Length",
     "upTo": "up to {{distance}} NM",
     "loading": "Reading the catalogs…",
-    "tourCount": "tours: {{count}}",
+    "empty": "no tours",
+    "tourCount_one": "{{count, number}} tour",
+    "tourCount_other": "{{count, number}} tours",
     "failed": "could not be read ({{error}})",
     "offline": "showing the list of {{date}}: the catalog cannot be reached now ({{error}})",
     "noMatch": "No tour fits the filter.",
-    "facts": "{{legs}} legs, {{distance}} NM",
     "authors": "by {{authors}}",
     "languages": "briefing: {{languages}}",
     "download": "Download to the library",
@@ -898,8 +900,7 @@
     "partMissing": "tour deleted",
     "showPart": "On the map",
     "openPart": "Open",
-    "defaultName_one": "{{country}}: {{count}} airport",
-    "defaultName_other": "{{country}}: {{count}} airports"
+    "defaultName": "Grand tour of {{country}}"
   },
   "series": {
     "title": "Tour series",
@@ -914,8 +915,8 @@
     "departures": "Departure airports",
     "departuresHint": "Idents separated by commas or spaces; the tours take them in turn. Empty: departures are drawn in the area.",
     "count": "Tours",
-    "surface": "Runway at stops",
-    "surfaceAny": "any",
+    "surface": "Runway surface at stops",
+    "surfaceAny": "Any",
     "distinct": "Do not repeat stops across tours",
     "preview": "Generate",
     "working": "Generating…",

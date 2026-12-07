@@ -63,3 +63,17 @@ section becomes the notes of the GitHub release.
   aviation terms: «аеродром», «льотна книжка», «ЗПС», «крейсерський
   ешелон» and others.
 - Button labels stay centered when a button is stretched.
+
+### Fixed
+
+- When the application stops answering, the page says so and keeps
+  checking, instead of showing "running".
+- Each section keeps its own route on the map; switching sections no longer
+  shows a route from another one.
+- A wide leg table scrolls inside its panel instead of overflowing it.
+- A grand tour's default name is "Grand tour of <country>".
+- Catalog: leg and tour counts agree with the number ("1 leg", "2 tours");
+  an empty catalog says "no tours".
+- Series: the count beside "More tours" has a label; the runway surface
+  filter reads "Runway surface at stops".
+- The planner's examples are called "Ready example" instead of "Test tour".
