@@ -269,6 +269,7 @@ export const TourSchema = z
         url: z.url().max(Bound.url).nullable(),
         startDate: z.iso.date().exactOptional(),
         endDate: z.iso.date().exactOptional(),
+        arrivalUrl: z.url().max(Bound.url).exactOptional(),
       })
       .nullable(),
     totals: z.object({ totalNm: Distance, flightMinutes: Count, days: Count }),

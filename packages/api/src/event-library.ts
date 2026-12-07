@@ -30,6 +30,7 @@ const Stored = z.object({
         recurrence: z.string().max(ApiLimit.maxRecurrenceLength),
         url: z.url().max(ApiLimit.maxUrlLength).nullable(),
         source: z.null(),
+        arrivalUrl: z.url().max(ApiLimit.maxUrlLength).exactOptional(),
         note: z.string().max(ApiLimit.maxEventNoteLength).exactOptional(),
       }),
     )

@@ -302,3 +302,19 @@ describe('fly-in bases', () => {
     expect(flyInBases('')).toEqual([]);
   });
 });
+
+describe('the arrival procedure link', () => {
+  it('goes into the request only when given', () => {
+    const form = {
+      ...DefaultGeneratorForm,
+      destination: 'KOSH',
+      eventName: 'AirVenture',
+      eventStart: '2027-07-26',
+      eventEnd: '2027-08-01',
+    };
+    expect(eventOf(form).event?.arrivalUrl).toBeUndefined();
+    expect(
+      eventOf({ ...form, eventArrivalUrl: ' https://example.org/notam ' }).event?.arrivalUrl,
+    ).toBe('https://example.org/notam');
+  });
+});

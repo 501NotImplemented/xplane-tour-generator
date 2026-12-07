@@ -27,6 +27,8 @@ export interface CatalogEvent {
     readonly checkedOn: string;
   } | null;
   readonly note?: string | undefined;
+  /** The year's arrival procedure (a NOTAM, an arrival page): a link only. */
+  readonly arrivalUrl?: string | undefined;
 }
 
 const CheckedOn = '2026-12-07';

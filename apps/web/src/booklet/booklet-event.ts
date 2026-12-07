@@ -11,6 +11,8 @@ export interface BookletEvent {
   readonly days: string;
   /** When the last leg lands (UTC, ISO); the planned time without legs. */
   readonly arriveAt: string;
+  /** The year's arrival procedure, a link; null when none. */
+  readonly arrivalUrl: string | null;
   /** Where the arrival falls; null without dates. */
   readonly timing: EventTiming | null;
 }
@@ -26,6 +28,7 @@ export function bookletEvent(
   return {
     name: event.name,
     url: event.url,
+    arrivalUrl: event.arrivalUrl ?? null,
     days: dated ? `${startDate} – ${endDate}` : '',
     arriveAt,
     timing: dated ? eventTiming({ startDate, endDate }, arriveAt) : null,

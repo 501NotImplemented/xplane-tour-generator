@@ -94,6 +94,9 @@ section becomes the notes of the GitHub release.
 - Fly-in groups: the same event tour from 2 to 10 bases, one tour each,
   saved with the tag "fly-in: <event>" (Fly to an event → Fly-in group;
   API `/api/fly-in`, MCP tool `plan_fly_in`).
+- The year's arrival procedure of an event (a NOTAM or the organiser's
+  arrival page) as a link: given in Fly to an event, kept in the tour,
+  shown in the tour view and on the booklet cover; never reproduced.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

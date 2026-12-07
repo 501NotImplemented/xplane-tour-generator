@@ -16,6 +16,11 @@ export interface TourEvent {
   /** The first and last day, `YYYY-MM-DD`, the event's local dates. */
   readonly startDate: string;
   readonly endDate: string;
+  /**
+   * The arrival procedure of that year (a NOTAM, the organiser's arrival
+   * page), as a link only: the procedure itself is never reproduced.
+   */
+  readonly arrivalUrl?: string | undefined;
 }
 
 const MsPerDay = 86_400_000;

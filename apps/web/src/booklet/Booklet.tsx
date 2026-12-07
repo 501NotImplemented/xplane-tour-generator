@@ -244,6 +244,12 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
             {event.days !== '' && ` · ${event.days}`}
             {' · '}
             {t(BookletKey.coverEventArrival, { date: formatUtc(event.arriveAt, language) })}
+            {event.arrivalUrl !== null && (
+              <>
+                {' · '}
+                <a href={event.arrivalUrl}>{t(BookletKey.coverEventProcedure)}</a>
+              </>
+            )}
             {isAfterEvent(event) && <> · {t(BookletKey.coverEventPast)}</>}
           </p>
         )}

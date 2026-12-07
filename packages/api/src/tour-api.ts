@@ -1178,6 +1178,7 @@ export class TourApi {
       ...(input.endDate === undefined ? {} : { endDate: input.endDate }),
       recurrence: cleanText(input.recurrence),
       url: input.url,
+      ...(input.arrivalUrl === undefined ? {} : { arrivalUrl: input.arrivalUrl }),
       source: null,
     };
     await library.save([...own, event]);
