@@ -163,6 +163,7 @@ const Leg = z.object({
   rules: LegRulesSchema.nullable(),
   booklet: LegBriefingSchema.nullable(),
   ifr: IfrRoute.exactOptional(),
+  positioning: z.boolean().exactOptional(),
 });
 
 const Stop = z.object({

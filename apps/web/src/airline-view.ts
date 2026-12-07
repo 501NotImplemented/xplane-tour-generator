@@ -46,3 +46,23 @@ export function drawnNetwork(
     key: `airline-${network.airline.code}`,
   };
 }
+
+/** The ticked flyable routes, as the airline tour takes them. */
+export function tickedRoutes(
+  routes: readonly AirlineRoute[],
+  unticked: ReadonlySet<string>,
+): [string, string][] {
+  return splitRoutes(routes)
+    .flyable.filter((route) => !unticked.has(routeKey(route)))
+    .map((route) => [route.from, route.to]);
+}
+
+/** Airports a tour of these routes may start at: the hubs first, then the rest alphabetically. */
+export function startAirports(
+  routes: readonly (readonly [string, string])[],
+  hubs: readonly string[],
+): string[] {
+  const used = new Set(routes.flat());
+  const first = hubs.filter((hub) => used.has(hub));
+  return [...first, ...[...used].filter((ident) => !first.includes(ident)).sort()];
+}

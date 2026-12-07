@@ -83,6 +83,11 @@ export interface TourLeg extends RouteLeg {
    * STAR and approach. Absent: the leg is planned direct.
    */
   readonly ifr?: IfrRoute;
+  /**
+   * A positioning leg of an airline tour: flown to reach the next route,
+   * not one of the airline's routes (section 22.1).
+   */
+  readonly positioning?: boolean;
 }
 
 export interface DiversionRule {

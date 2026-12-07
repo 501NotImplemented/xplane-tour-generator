@@ -76,6 +76,8 @@ export function App() {
   // The recorded flight opened in Flights, drawn on the map while that section is shown.
   const [openFlight, setOpenFlight] = useState<FlightRecord>();
   const [openTour, setOpenTour] = useState<string>();
+  /** A grand tour saved in another section (an airline tour), to open in Grand tours. */
+  const [openGrand, setOpenGrand] = useState<string>();
   const [toursRevision, setToursRevision] = useState(0);
   const [xplane, setXPlane] = useState<XPlaneLinkStatus>();
   const [recorder, setRecorder] = useState<RecorderStatus>();
@@ -235,6 +237,7 @@ export function App() {
               drawing={drawingArea}
               onDrawing={setDrawingArea}
               onArea={setDrawnArea}
+              openId={openGrand}
             />,
           )}
           {panel(
@@ -254,7 +257,18 @@ export function App() {
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
             />,
           )}
-          {panel(Section.airlines, <AirlineCard onShow={showRoute.airlines} />)}
+          {panel(
+            Section.airlines,
+            <AirlineCard
+              onShow={showRoute.airlines}
+              onSaved={(id) => {
+                setOpenTour(undefined);
+                setToursRevision((revision) => revision + 1);
+                setOpenGrand(id);
+                setSection(Section.grand);
+              }}
+            />,
+          )}
           {panel(
             Section.catalog,
             <CatalogCard

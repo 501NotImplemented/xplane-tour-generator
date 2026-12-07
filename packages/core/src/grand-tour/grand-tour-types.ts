@@ -46,6 +46,8 @@ export interface GrandRouteStop {
   readonly ident: string;
   /** A stop on the way between two targets that are too far apart. */
   readonly connector: boolean;
+  /** An airline tour: the leg that lands here is a positioning leg, not a route. */
+  readonly positioning?: boolean | undefined;
 }
 
 export interface GrandStagePlan {
@@ -86,6 +88,14 @@ export interface GrandStage {
   readonly idents: readonly string[];
 }
 
+/** The airline network an airline grand tour flies (plan, section 22.1). */
+export interface GrandTourAirline {
+  readonly code: string;
+  readonly name: string;
+  /** The routes picked to fly, each an airport pair. */
+  readonly routes: readonly (readonly [string, string])[];
+}
+
 /** The stored grand tour (`grand-tours/<id>.json`). */
 export interface GrandTour {
   readonly format: typeof GrandTourFormat.name;
@@ -101,6 +111,8 @@ export interface GrandTour {
   readonly stages: readonly GrandStage[];
   /** How many times the unflown stages were planned again. */
   readonly replans: number;
+  /** An airline network tour; absent: a tour of an area's airports. */
+  readonly airline?: GrandTourAirline | undefined;
 }
 
 export interface GrandTarget {

@@ -94,6 +94,14 @@ export function LegTable<Leg extends RouteLeg>({
                   </td>
                   <td>
                     <code>{leg.to}</code> <span className="leg-name">{name(leg.to)}</span>
+                    {'positioning' in leg && leg.positioning === true && (
+                      <>
+                        {' '}
+                        <span className="muted small" title={t(CommonKey.toursPositioningHint)}>
+                          ({t(CommonKey.toursPositioning)})
+                        </span>
+                      </>
+                    )}
                   </td>
                   <td className="number">{Math.round(leg.distanceNm)}</td>
                   <td className="number">{formatCourse(leg.courseMagnetic)}°</td>

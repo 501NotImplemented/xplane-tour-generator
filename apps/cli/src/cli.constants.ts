@@ -47,6 +47,7 @@ export const ToolName = {
   searchAirlines: 'search_airlines',
   refreshAirlines: 'refresh_airlines',
   airlineNetwork: 'airline_network',
+  planAirlineTour: 'plan_airline_tour',
   exportSeries: 'export_series',
   planIfrRoutes: 'plan_ifr_routes',
   clearIfrRoutes: 'clear_ifr_routes',

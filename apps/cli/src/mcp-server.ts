@@ -25,6 +25,7 @@ import {
   PlanFlyInInput,
   SearchAirlinesInput,
   AirlineNetworkInput,
+  AirlineTourInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -580,6 +581,28 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: { ...writing, idempotentHint: true, openWorldHint: true },
     },
     (input) => answerLater(async () => api.airlineNetwork(input)),
+  );
+
+  server.registerTool(
+    ToolName.planAirlineTour,
+    {
+      title: 'Plan an airline network tour',
+      description:
+        'Chains the given routes of an airline (from airline_network, the ones the pilot kept) ' +
+        'into one tour: every route once in either direction, each leg leaving where the last ' +
+        'landed; where the chain breaks, positioning legs (marked as such), as few as possible. ' +
+        'Cut into parts of partLegs legs. With save false, only the plan (nothing saved); ' +
+        'otherwise saved as a grand tour of the airline, each part a tour of the library ' +
+        '(get_grand_tour, replan_grand_tour work on it).',
+      inputSchema: AirlineTourInput.extend({
+        save: z.boolean().default(true).describe('Save it; false: only show the plan'),
+      }),
+      annotations: { ...writing, idempotentHint: false, openWorldHint: false },
+    },
+    ({ save, ...input }) =>
+      answerLater(async () =>
+        save ? slimGrand(await api.createAirlineTour(input)) : api.previewAirlineTour(input),
+      ),
   );
 
   server.registerTool(

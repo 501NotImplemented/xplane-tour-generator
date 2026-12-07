@@ -11,6 +11,7 @@ import {
   CoverFormat,
   GeneratorLimit,
   GrandStageBy,
+  AirlineTourDefaultPartLegs,
   GrandTourLimit,
   HybridLimit,
   PlanFileMaxBytes,
@@ -860,6 +861,35 @@ export const AirlineNetworkInput = z.object({
     .describe("Download the airline's routes again even when they are kept"),
 });
 export type AirlineNetworkInput = z.output<typeof AirlineNetworkInput>;
+
+export const AirlineTourInput = z.object({
+  code: AirlineNetworkInput.shape.code,
+  aircraftClass: AircraftClass,
+  routes: z
+    .array(z.tuple([Ident, Ident]))
+    .min(1)
+    .max(ApiLimit.maxAirlineTourRoutes)
+    .describe('The routes to fly, each two airport idents (airline_network gives them)'),
+  start: Ident.optional().describe(
+    'Where the tour starts; default: an end of the network. An airport with an even number of routes cannot start an open chain, so the nearest end is taken',
+  ),
+  partLegs: z
+    .number()
+    .int()
+    .min(GrandTourLimit.minStageLegs)
+    .max(GrandTourLimit.maxStageLegs)
+    .default(AirlineTourDefaultPartLegs)
+    .describe('Legs per part; each part is a tour of its own'),
+  name: z
+    .string()
+    .trim()
+    .min(1)
+    .max(GrandTourLimit.maxNameLength)
+    .optional()
+    .describe("Name of the tour; default: the airline's name"),
+  plannedAt: Instant.optional().describe('Departure of the first part, ISO 8601; default now'),
+});
+export type AirlineTourInput = z.output<typeof AirlineTourInput>;
 
 export const EventIdInput = z.object({ id: TourId.describe("The pilot's own event") });
 export type EventIdInput = z.output<typeof EventIdInput>;
