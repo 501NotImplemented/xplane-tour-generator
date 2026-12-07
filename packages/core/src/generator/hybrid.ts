@@ -58,8 +58,6 @@ export const HybridErrorCode = {
   noSection: 'no-section',
   /** A run or rank no candidate has, or airports outside the candidate. */
   badSection: 'bad-section',
-  /** A run for another aircraft class than the hybrid's request. */
-  otherAircraft: 'other-aircraft',
   /** The pieces leave fewer than two airports. */
   tooShort: 'too-short',
 } as const;
