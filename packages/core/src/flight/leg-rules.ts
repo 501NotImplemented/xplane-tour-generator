@@ -17,13 +17,23 @@
  * - low pass: in the air, low over each such airport (no elevation stored:
  *   not verifiable);
  * - validity, allowed aircraft: of the tour;
+ * - customs: a border leg left from and landed at an airport of entry (the
+ *   landing: the destination or the alternate the flight ended at);
  * - route string and flight rules: shown, not verifiable from a track.
  *
  * Honest and explainable, not cheat-proof (section 11).
  */
+import { isAirportOfEntry, needsCustoms, ShippedCustoms } from '../customs/customs';
 import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
 import { FlightRules, WaypointAction } from '../tour/tour.constants';
-import type { DiversionRule, LegRules, Tour, TourWaypoint } from '../tour/tour-types';
+import type {
+  DiversionRule,
+  LegRules,
+  Tour,
+  TourLeg,
+  TourStop,
+  TourWaypoint,
+} from '../tour/tour-types';
 import {
   AirportMatchRadiusNm,
   FlightEventKind,
@@ -389,6 +399,44 @@ function allowedAircraft(
   };
 }
 
+/**
+ * Clear customs: on a border leg the departure and the airport landed at
+ * (the destination or an alternate) are airports of entry. A country
+ * without a list, or a landing at an alternate no list names, cannot be
+ * judged: not verifiable.
+ */
+function customs(
+  flight: FlightRecord,
+  from: TourStop,
+  to: TourStop,
+  leg: TourLeg,
+): RuleResult | undefined {
+  if (!needsCustoms(from.isoCountry, to.isoCountry, new Date(flight.startedAt))) return undefined;
+  const result = (outcome: RuleOutcome, detail: string | null): RuleResult => ({
+    rule: ValidationRule.customs,
+    outcome,
+    detail,
+  });
+  const covered = (country: string | null) =>
+    country !== null && ShippedCustoms.covered.has(country.toUpperCase());
+  if (covered(from.isoCountry) && !isAirportOfEntry(from.ident)) {
+    return result(RuleOutcome.fail, from.ident);
+  }
+  const arrival = flight.arrival;
+  if (arrival === null) return result(RuleOutcome.notVerifiable, null);
+  const landed = [to, ...leg.alternates].find(
+    (airport) => greatCircleDistanceNm(arrival, airport) <= AirportMatchRadiusNm,
+  );
+  if (landed === undefined) return result(RuleOutcome.notVerifiable, null);
+  if (isAirportOfEntry(landed.ident)) {
+    return covered(from.isoCountry)
+      ? result(RuleOutcome.pass, landed.ident)
+      : result(RuleOutcome.notVerifiable, landed.ident);
+  }
+  if (landed === to && covered(to.isoCountry)) return result(RuleOutcome.fail, to.ident);
+  return result(RuleOutcome.notVerifiable, landed.ident);
+}
+
 /** The Phase 3 rules the tour or the leg sets, checked against the flight. */
 export function checkExtendedRules(
   flight: FlightRecord,
@@ -440,6 +488,10 @@ export function checkExtendedRules(
   if (tour.rules.validity !== null) results.push(validity(tour.rules.validity, flight));
   if (tour.rules.allowedAircraft !== null) {
     results.push(allowedAircraft(tour.rules.allowedAircraft, flight));
+  }
+  if (tour.rules.customs === true) {
+    const cleared = customs(flight, from, to, leg);
+    if (cleared !== undefined) results.push(cleared);
   }
   return results;
 }

@@ -43,7 +43,7 @@ import { formatVariation, frequencyLabel, legAltitude, runwaySurfaceKey } from '
 import { RuleList } from '../RuleList';
 import { Markdown } from '../MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from '../briefing-view';
-import { legRuleLines, tourRuleLines } from '../rule-text';
+import { legCustoms, legRuleLines, tourRuleLines } from '../rule-text';
 import { AirspaceList, ReportingPointList, SightList } from '../LegSights';
 import { RouteMapSvg } from './RouteMapSvg';
 import './booklet.css';
@@ -551,7 +551,7 @@ function LegCard({
         />
       )}
       <RuleList
-        lines={legRuleLines(leg, language)}
+        lines={legRuleLines(leg, language, legCustoms(loaded.tour, index))}
         heading={<p className="rule-heading">{tc(CommonKey.rulesLegTitle)}</p>}
       />
       <SightList

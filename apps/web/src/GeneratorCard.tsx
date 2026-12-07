@@ -49,6 +49,7 @@ import {
   candidateKey,
   defaultTourDescription,
   defaultTourName,
+  customsHint,
 } from './generator-form';
 import { HybridBuilder } from './HybridBuilder';
 import { hybridCandidateCount, hybridRuns, runKey, withRun } from './hybrid-view';
@@ -358,6 +359,14 @@ export function GeneratorCard({
         {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
         {checkbox('allowMilitary', CommonKey.generatorAllowMilitary)}
         {checkbox('sameCountry', CommonKey.generatorSameCountry)}
+        <label title={customsHint(t, i18n.language)}>
+          <input
+            type="checkbox"
+            checked={form.clearCustoms}
+            onChange={(event) => update({ clearCustoms: event.target.checked })}
+          />{' '}
+          {t(CommonKey.generatorClearCustoms)}
+        </label>
         {checkbox(
           'avoidVisited',
           CommonKey.generatorAvoidVisited,

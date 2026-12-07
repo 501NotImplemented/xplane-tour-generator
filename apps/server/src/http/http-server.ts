@@ -11,6 +11,7 @@ import { z } from 'zod';
 import {
   AllI18nNamespaces,
   ApiPath,
+  customsCoverage,
   Application,
   ServerEvent,
   SourceLocale,
@@ -456,6 +457,7 @@ export async function createHttpServer(services: HttpServerServices) {
   app.get(ApiPath.airportDatabase, async () => services.airports.current());
 
   app.get(ApiPath.countries, async () => services.airports.countries());
+  app.get(ApiPath.customs, async () => customsCoverage());
 
   // Every airport that passes the filters, for the map; words (q) are ignored.
   app.get(ApiPath.airportMap, async (request, reply) => {

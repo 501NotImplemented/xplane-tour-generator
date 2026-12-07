@@ -105,6 +105,12 @@ export interface TourRules {
     readonly icaoTypes: readonly string[];
     readonly maxMtowKg: number | null;
   } | null;
+  /**
+   * Clear customs at the border: a leg into another country (both not in
+   * Schengen) leaves from and lands at an airport of entry (customs.ts).
+   * Absent in older tours: off.
+   */
+  readonly customs?: boolean | undefined;
 }
 
 /** What a route is recalculated against after an edit. */

@@ -4,6 +4,7 @@
  * builds its candidates with it, and editing a tour (M5) builds the edited
  * route with it, so a route is worked out by one rule wherever it comes from.
  */
+import { checkCustomsLeg, customsStopIndexes, CustomsStatus } from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { magneticVariation, toMagnetic } from '../geo/magnetic';
 import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
@@ -51,6 +52,8 @@ export interface RouteContext {
   readonly alternatesFor: (from: string, to: GeneratorAirport) => Alternate[];
   /** The weight of each part of the score; absent: balanced. */
   readonly scoreWeights?: Readonly<Record<ScorePart, number>>;
+  /** Clear customs at the border: border legs are checked (customs.ts). */
+  readonly customs?: boolean;
 }
 
 export interface RouteContextOptions {
@@ -64,6 +67,7 @@ export interface RouteContextOptions {
   readonly alternatePool: readonly GeneratorAirport[];
   readonly alternatesPerLeg?: number;
   readonly scoreWeights?: ScoreWeights | undefined;
+  readonly customs?: boolean | undefined;
 }
 
 /** A context that works variation and alternates out once per airport. */
@@ -112,6 +116,7 @@ export function routeContext(options: RouteContextOptions): RouteContext {
     variationAt,
     alternatesFor,
     scoreWeights: scoreWeightsOf(options.scoreWeights),
+    ...(options.customs === true ? { customs: true } : {}),
   };
 }
 
@@ -143,6 +148,17 @@ export function buildRoute(
     } else if (distanceNm < context.legMin) {
       warnings.push({ code: WarningCode.legTooShort, leg: index, limitNm: context.legMin });
     }
+    if (context.customs === true) {
+      const customs = checkCustomsLeg(from, to, times.departAt);
+      for (const ident of customs.missing) {
+        warnings.push({ code: WarningCode.customsMissing, leg: index, ident });
+      }
+      if (customs.status === CustomsStatus.notCovered) {
+        for (const ident of customs.notCovered) {
+          warnings.push({ code: WarningCode.customsNotCovered, leg: index, ident });
+        }
+      }
+    }
     const courseTrue = initialCourseTrue(from, to);
     const variation = context.variationAt(from);
     legs.push({
@@ -165,8 +181,19 @@ export function buildRoute(
   if (closedCountry != null) {
     warnings.unshift({ code: WarningCode.simulationOnly, ident: closedCountry });
   }
+  // An airport of entry the rule asks for is not "a hub used because nothing else fit".
+  const forCustoms = new Set(
+    context.customs === true
+      ? customsStopIndexes(route, context.plannedAt).map((index) => route[index]?.ident)
+      : [],
+  );
   for (const airport of unique) {
-    if (context.avoidHubs && isHub(airport) && !context.chosen.has(airport.ident)) {
+    if (
+      context.avoidHubs &&
+      isHub(airport) &&
+      !context.chosen.has(airport.ident) &&
+      !forCustoms.has(airport.ident)
+    ) {
       warnings.push({ code: WarningCode.hubUsed, ident: airport.ident });
     }
     if (!fitsAircraft(airport, context.aircraft)) {

@@ -185,6 +185,15 @@ const generatorFields = {
     .optional()
     .describe('Stops only with a paved or an unpaved runway'),
   sceneryOnly: z.boolean().optional().describe('Stops only at airports with installed scenery'),
+  clearCustoms: z
+    .boolean()
+    .optional()
+    .describe(
+      'Clear customs at the border (more realistic; the app turns it on by default): a leg ' +
+        'into another country, unless both are in Schengen, leaves from and lands at an ' +
+        'airport of entry, put in as a stop where needed. Only countries with a list of ' +
+        'airports of entry are covered; list_customs_countries names them',
+    ),
   scoreWeights: ScoreWeightsSchema.optional().describe(
     'Weights 0-5 of the score parts that order the candidates; absent: balanced (all 1)',
   ),

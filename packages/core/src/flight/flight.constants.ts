@@ -125,6 +125,8 @@ export const ValidationRule = {
   flightRules: 'flight-rules',
   validity: 'validity',
   allowedAircraft: 'allowed-aircraft',
+  /** Clear customs: a border leg leaves from and lands at an airport of entry. */
+  customs: 'customs',
 } as const;
 export type ValidationRule = (typeof ValidationRule)[keyof typeof ValidationRule];
 

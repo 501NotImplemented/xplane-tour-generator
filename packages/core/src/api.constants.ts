@@ -46,6 +46,8 @@ export const ApiPath = {
   airportDatabase: '/api/airport-database',
   airportDatabaseRefresh: '/api/airport-database/refresh',
   countries: '/api/countries',
+  /** Schengen members and the airports of entry the customs rule knows. */
+  customs: '/api/customs',
   airportMap: '/api/airport-map',
   ourAirportsUpdate: '/api/airport-database/ourairports-update',
   generatorCandidates: '/api/generator/candidates',

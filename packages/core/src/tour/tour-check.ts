@@ -6,6 +6,7 @@
  *
  * Pure: whether an airport is known comes from the caller.
  */
+import { checkCustomsLeg, CustomsStatus } from '../customs/customs';
 import { briefingFactIdents } from './briefing-facts';
 import { insideDepartureWindow, insideValidity, validityEnd } from '../flight/leg-rules';
 import { greatCircleDistanceNm } from '../geo/great-circle';
@@ -42,6 +43,10 @@ export const CheckCode = {
   missingTranslation: 'missing-translation',
   /** Made in bulk by a series and not looked over yet. */
   notReviewed: 'not-reviewed',
+  /** Clear customs: a border leg's airport is not an airport of entry. */
+  customsMissing: 'customs-missing',
+  /** Clear customs: a border leg's country has no list of airports of entry. */
+  customsNotCovered: 'customs-not-covered',
 } as const;
 export type CheckCode = (typeof CheckCode)[keyof typeof CheckCode];
 
@@ -145,6 +150,18 @@ function checkLeg(
       airport: leg.to,
       at: hhmm(leg.arriveAt),
     });
+  }
+
+  if (tour.rules.customs === true && from !== undefined && to !== undefined) {
+    const customs = checkCustomsLeg(from, to, new Date(leg.departAt));
+    for (const airport of customs.missing) {
+      add(CheckCode.customsMissing, CheckSeverity.problem, { airport });
+    }
+    if (customs.status === CustomsStatus.notCovered) {
+      for (const country of customs.notCovered) {
+        add(CheckCode.customsNotCovered, CheckSeverity.note, { country });
+      }
+    }
   }
 
   const rules = leg.rules;

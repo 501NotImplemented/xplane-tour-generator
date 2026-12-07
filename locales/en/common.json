@@ -244,7 +244,12 @@
     "surpriseHint": "A random tour: shape, base (unless given), stops and destination. Aircraft, date and limits come from the form.",
     "nameHub": "spokes from {{name}}",
     "tourHub_one": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spoke, back to the base; fly it in any order.",
-    "tourHub_other": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spokes, each back to the base; fly them in any order."
+    "tourHub_other": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spokes, each back to the base; fly them in any order.",
+    "clearCustoms": "Clear customs at the border",
+    "clearCustomsHint": "More realistic: a leg into another country (unless both are in the Schengen area) leaves from and lands at an airport of entry, with customs and border control. The generator adds one as a stop where needed. Lists of airports of entry: {{countries}}; elsewhere a border leg is only flagged.",
+    "clearCustomsNone": "none yet",
+    "warningCustomsMissing": "Leg {{leg}} crosses a border, but {{ident}} is not an airport of entry",
+    "warningCustomsNotCovered": "Leg {{leg}}: no list of airports of entry for {{country}}, so customs are not checked"
   },
   "tours": {
     "title": "Tours",
@@ -397,7 +402,8 @@
     "detailTeleports_one": "{{count}} position jump",
     "detailTeleports_other": "{{count}} position jumps",
     "ruleTouchAndGo": "Touch and go",
-    "ruleLowPass": "Low pass"
+    "ruleLowPass": "Low pass",
+    "ruleCustoms": "Customs at the border"
   },
   "shell": {
     "sections": "Sections",
@@ -614,7 +620,12 @@
     "formUnknownWaypoint": "Waypoint \"{{line}}\": no such airport; give its latitude and longitude instead.",
     "touchAndGo": "Touch and go (touch down and take off again without stopping): {{list}}.",
     "lowPass": "Low pass (fly low along the runway without touching down, below {{feet}} ft above the field): {{list}}.",
-    "formActionAirport": "Line \"{{line}}\": a touch and go or a low pass needs an airport from the database; write \"T&G\" or \"LP\" and the airport code, without a radius."
+    "formActionAirport": "Line \"{{line}}\": a touch and go or a low pass needs an airport from the database; write \"T&G\" or \"LP\" and the airport code, without a radius.",
+    "customs": "A leg into another country (unless both are in the Schengen area) leaves from and lands at an airport of entry, with customs and border control.",
+    "customsLeg": "Border crossing {{fromCountry}} → {{toCountry}}: clear customs at {{from}} and {{to}}.",
+    "customsStop": "{{ident}} is on the route as an airport of entry, for customs and border control.",
+    "formCustoms": "Clear customs at the border",
+    "formCustomsHint": "A leg into another country (unless both are in the Schengen area) leaves from and lands at an airport of entry. More realistic; only countries with a list of airports of entry are checked."
   },
   "briefing": {
     "title": "Briefing",
@@ -768,7 +779,9 @@
     "no-author": "no author is named, and the CC BY 4.0 licence asks for one. Fill in \"Author\" below.",
     "no-briefing": "neither a briefing nor a description: the pilot has nothing to read about the tour.",
     "missing-translation": "no briefing in {{language}}.",
-    "not-reviewed": "Made by a tour series and not reviewed yet: look it over and mark it as reviewed."
+    "not-reviewed": "Made by a tour series and not reviewed yet: look it over and mark it as reviewed.",
+    "customs-missing": "crosses a border, but {{airport}} is not an airport of entry (customs rule).",
+    "customs-not-covered": "no list of airports of entry for {{country}}: the customs rule cannot check this leg."
   },
   "testFly": {
     "start": "Test-fly",

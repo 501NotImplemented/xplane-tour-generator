@@ -112,4 +112,11 @@ export const TourRulesSchema = z.object({
       maxMtowKg: z.number().positive().max(RuleBound.maxMtowKg).nullable(),
     })
     .nullable(),
+  customs: z
+    .boolean()
+    .exactOptional()
+    .describe(
+      'Clear customs at the border: a leg into another country (both not in Schengen) ' +
+        'leaves from and lands at an airport of entry',
+    ),
 });

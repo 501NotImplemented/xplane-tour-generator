@@ -8,6 +8,7 @@
  * point-to-point route, and every stop of a loop but its return, which
  * always follows the departure.
  */
+import { customsStopIndexes } from '../customs/customs';
 import { keepProgress } from '../flight/leg-validation';
 import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
 import { AircraftClasses } from '../generator/generator.constants';
@@ -21,6 +22,7 @@ import {
   DiversionCredit,
   FlightRules,
   LegOrder,
+  StopClassification,
   StopOrigin,
   StopRole,
   TourFormat,
@@ -229,11 +231,18 @@ function roleOf(index: number, count: number, loop: boolean): TourStop['role'] {
   return loop ? StopRole.return : StopRole.destination;
 }
 
+/**
+ * The stops of a route. With `customsAt` (the tour clears customs), the
+ * airports of entry next to a border leg are classified as customs stops,
+ * so the leg card can say why they are there.
+ */
 export function toStops(
   route: readonly GeneratorAirport[],
   loop: boolean,
   originOf: (ident: string, index: number) => TourStop['origin'],
+  customsAt?: Date,
 ): TourStop[] {
+  const customs = new Set(customsAt === undefined ? [] : customsStopIndexes(route, customsAt));
   return route.map((airport, index) => ({
     ident: airport.ident,
     name: airport.name,
@@ -243,7 +252,7 @@ export function toStops(
     isoCountry: airport.isoCountry,
     role: roleOf(index, route.length, loop),
     origin: originOf(airport.ident, index),
-    classification: null,
+    classification: customs.has(index) ? StopClassification.customs : null,
   }));
 }
 
@@ -313,15 +322,21 @@ export function tourFromCandidate(
     settings: settingsFromRequest(request),
     generation: { request, rank, edited: false },
     // The base is the user's at every return to it.
-    stops: toStops(candidate.airports, loop, (ident, index) =>
-      chosen(index) || (loop && index === last) || ident === candidate.airports[0]?.ident
-        ? StopOrigin.user
-        : StopOrigin.generator,
+    stops: toStops(
+      candidate.airports,
+      loop,
+      (ident, index) =>
+        chosen(index) || (loop && index === last) || ident === candidate.airports[0]?.ident
+          ? StopOrigin.user
+          : StopOrigin.generator,
+      request.clearCustoms === true ? new Date(request.plannedAt) : undefined,
     ),
     legs: toLegs(candidate),
-    rules: hub
-      ? { ...defaultRules(aircraft.visualRules), legOrder: LegOrder.anyOrder }
-      : defaultRules(aircraft.visualRules),
+    rules: {
+      ...defaultRules(aircraft.visualRules),
+      ...(hub ? { legOrder: LegOrder.anyOrder } : {}),
+      ...(request.clearCustoms === true ? { customs: true } : {}),
+    },
     sideLoops: [],
     event: null,
     ...routeFigures(candidate),
@@ -371,8 +386,11 @@ export function rerouteTour(
       tour.generation === null
         ? null
         : { ...tour.generation, edited: tour.generation.edited || !sameRoute },
-    stops: toStops(route, loop, (ident) =>
-      added.has(ident) ? StopOrigin.user : (before.get(ident) ?? StopOrigin.user),
+    stops: toStops(
+      route,
+      loop,
+      (ident) => (added.has(ident) ? StopOrigin.user : (before.get(ident) ?? StopOrigin.user)),
+      tour.rules.customs === true ? new Date(changes.plannedAt ?? tour.plannedAt) : undefined,
     ),
     legs,
     ...routeFigures(candidate),
