@@ -1642,6 +1642,35 @@ describe('airline routes', () => {
     expect(again.grandTour.stages[0]?.idents[0]).toBe('G00');
   });
 
+  it('gives a jet airline tour its IFR routes when the navdata is there', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-ifr-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      navdata: testNavdata(),
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    const view = await api.createAirlineTour(
+      AirlineTourInput.parse({
+        aircraftClass: AircraftClassId.jet,
+        routes: [
+          ['G00', 'G55'],
+          ['G55', 'G05'],
+        ],
+      }),
+    );
+    const legs = (
+      await Promise.all(
+        view.grandTour.stages.map(async (stage) => present(await library.get(stage.tourId))),
+      )
+    ).flatMap((tour) => tour.legs);
+    expect(legs.length).toBeGreaterThan(0);
+    expect(legs.every((leg) => leg.ifr?.cycle === '2612')).toBe(true);
+  });
+
   it("flies out-and-backs from the hub, and the pilot's own list with no airline", async () => {
     directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-own-'));
     const library = new TourLibrary(path.join(directory, 'tours'), 'test');

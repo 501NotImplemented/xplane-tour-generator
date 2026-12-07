@@ -23,6 +23,8 @@ section becomes the notes of the GitHub release.
   legs (or your number), re-planned like any grand tour. API
   `/api/airlines/tour`, MCP tool `plan_airline_tour`. A part keeps its positioning marks
   when it is edited, on every leg that still joins the same two airports.
+  Jets and regional turboprops get IFR routes from X-Plane's navdata on
+  every leg, when the navdata is there; VFR classes stay direct.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network
