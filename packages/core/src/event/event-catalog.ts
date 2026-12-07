@@ -31,9 +31,17 @@ export interface CatalogEvent {
   readonly arrivalUrl?: string | undefined;
   /** Overflow airports, from the organiser or the NOTAM (TourEvent.alternates). */
   readonly alternates?: readonly string[] | undefined;
+  /** When the arrival page and the overflow airfields were read, `YYYY-MM-DD`. */
+  readonly arrivalCheckedOn?: string | undefined;
 }
 
 const CheckedOn = '2026-12-07';
+/**
+ * Arrival pages and overflow airfields, read on the organisers' own pages
+ * on this day. Each link is the organiser's page where that edition's
+ * procedure (the NOTAM, the AIP supplement) is published, not an older year's.
+ */
+const ArrivalsCheckedOn = '2026-12-08';
 
 export const EventCatalog: readonly CatalogEvent[] = [
   {
@@ -49,6 +57,10 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://flysnf.org/plan-your-visit/frequently-asked-questions/',
       checkedOn: CheckedOn,
     },
+    // SUN 'n FUN, "2027 SUN 'n FUN NOTAM" ("coming March 2027"), read ArrivalsCheckedOn.
+    arrivalUrl: 'https://flysnf.org/flying-in/notams',
+    arrivalCheckedOn: ArrivalsCheckedOn,
+    note: "The arrival procedure (the Lake Parker arrival) is in the year's FAA NOTAM, posted on the linked SUN 'n FUN page; the 2027 NOTAM is due in March 2027.",
   },
   {
     id: 'aero-friedrichshafen-2027',
@@ -63,6 +75,11 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://www.aero-expo.com/media-press/press-releases/aero-2027-builds-on-the-success-of-this-years-aero',
       checkedOn: CheckedOn,
     },
+    // AERO, "Arrival by private plane" (the AERO 2027 page), read ArrivalsCheckedOn.
+    arrivalUrl: 'https://www.aero-expo.com/visit/travel/arrival-by-private-plane',
+    arrivalCheckedOn: ArrivalsCheckedOn,
+    alternates: ['EDTM', 'EDNL', 'EDTZ', 'EDSN', 'EDMB'],
+    note: "Own aircraft need an arrival and departure slot (pre-registration from mid-February 2027, booking from mid-March); the 2027 VFR and IFR supplements are published on the arrival page. The organiser's partner airfields, most with a shuttle, are the last leg's first alternates: Mengen, Leutkirch, Konstanz, Neuhausen ob Eck, Biberach. Ultralights go to the AERO UL airfield Markdorf (not in the airport database).",
   },
   {
     id: 'riat-2027',
@@ -92,7 +109,11 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://www.eaa.org/eaa/about-eaa/eaa-media-room/airventure-news-releases/airventure-dates-through-2029',
       checkedOn: CheckedOn,
     },
-    note: 'The arrival procedure is in the AirVenture NOTAM of the year: read it on the EAA site.',
+    // EAA, "FAA Notice – AirVenture Flight Procedures" ("Check back for 2027 Notice"), read ArrivalsCheckedOn.
+    arrivalUrl:
+      'https://www.eaa.org/airventure/eaa-fly-in-flying-to-oshkosh/eaa-airventure-oshkosh-notam',
+    arrivalCheckedOn: ArrivalsCheckedOn,
+    note: 'The arrival procedure is the FAA AirVenture Notice of the year, on the linked EAA page; the 2027 Notice is not out yet (it usually comes in May).',
   },
   ...(
     [

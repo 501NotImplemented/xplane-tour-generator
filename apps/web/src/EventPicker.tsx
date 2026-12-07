@@ -109,6 +109,9 @@ export function EventPicker({
             t(CommonKey.generatorEventUsually, { when: chosen.recurrence })}
           {chosen.startDate === undefined && <> {t(CommonKey.generatorEventDatesNeeded)}</>}
           {chosen.note !== undefined && <> {chosen.note}</>}
+          {chosen.arrivalCheckedOn !== undefined && (
+            <> {t(CommonKey.generatorEventArrivalChecked, { date: chosen.arrivalCheckedOn })}</>
+          )}
           {chosen.source !== null && (
             <>
               {' '}
