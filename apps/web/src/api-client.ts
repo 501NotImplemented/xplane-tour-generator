@@ -30,6 +30,7 @@ import {
   type SourceSettings,
   type CompanionStatus,
   type TafReports,
+  type PilotStatisticsResponse,
   type ScoreWeights,
   type HybridPreview,
   type HybridSection,
@@ -828,6 +829,11 @@ export const api = {
     (await expectOk(await fetch(flightPath(id)))).json() as Promise<FlightRecord>,
 
   /** Visited airports and the last landing (X-Plane's logbook and the recorder). */
+  pilotStatistics: async (): Promise<PilotStatisticsResponse> =>
+    (
+      await expectOk(await fetch(ApiPath.pilotStatistics))
+    ).json() as Promise<PilotStatisticsResponse>,
+
   pilotHistory: async (): Promise<PilotHistory> =>
     (await expectOk(await fetch(ApiPath.pilotHistory))).json() as Promise<PilotHistory>,
 

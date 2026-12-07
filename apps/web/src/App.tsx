@@ -26,6 +26,7 @@ import { useAirportDatabase } from './airport-database';
 import { NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { AirportsCard } from './AirportsCard';
 import { FlightsCard } from './FlightsCard';
+import { StatisticsCard } from './StatisticsCard';
 import { FlyingPanel } from './FlyingPanel';
 import { GeneratorCard } from './GeneratorCard';
 import { GrandTourCard } from './GrandTourCard';
@@ -302,6 +303,7 @@ export function App() {
             Section.flights,
             <FlightsCard lastFlightId={lastFlightId} onOpen={setOpenFlight} />,
           )}
+          {panel(Section.statistics, <StatisticsCard lastFlightId={lastFlightId} />)}
           {panel(
             Section.airports,
             <AirportsCard

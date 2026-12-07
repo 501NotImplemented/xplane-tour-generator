@@ -31,6 +31,8 @@ import {
   type ScoreWeights,
   type ScoreWeightSettings,
   type XPlaneLinkStatus,
+  airlineRouteProgress,
+  type PilotStatisticsResponse,
 } from '@xtour/core';
 import {
   GenerateCandidatesInput,
@@ -461,6 +463,30 @@ export async function createHttpServer(services: HttpServerServices) {
         .code(HttpStatus.serviceUnavailable)
         .send({ error: error instanceof Error ? error.message : 'booklet could not be printed' });
     }
+  });
+
+  app.get(ApiPath.pilotStatistics, async (_request, reply) => {
+    if (services.flights === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    const { statistics, flown } = await services.flights.statistics((ident) =>
+      services.airports.airport(ident),
+    );
+    const airlines: PilotStatisticsResponse['airlines'][number][] = [];
+    for (const summary of (await services.grandTours?.list()) ?? []) {
+      if (summary.airline === undefined) continue;
+      const grand = await services.grandTours?.get(summary.id);
+      if (grand?.airline === undefined) continue;
+      const progress = airlineRouteProgress(grand.airline.routes, flown);
+      airlines.push({
+        id: grand.id,
+        name: grand.name,
+        airline: grand.airline.name,
+        total: progress.total,
+        flown: progress.flown,
+        percent: progress.percent,
+      });
+    }
+    return { ...statistics, airlines } satisfies PilotStatisticsResponse;
   });
 
   app.get(ApiPath.taf, async (request, reply) => {
