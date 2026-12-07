@@ -992,6 +992,34 @@ describe('grand tours', () => {
     expect(legacy.grandTour.request).not.toHaveProperty('stageBy');
   });
 
+  it('exports the whole grand tour as one package and imports it, a copy when it is there', async () => {
+    const { api, library } = await withGrandTours();
+    const view = await api.createGrandTour({ ...request, name: 'Every field' });
+    const { name, bytes } = await api.exportGrandTourPackage({ id: view.grandTour.id });
+    expect(name).toBe('every-field.xtour');
+    await expect(api.importPackage(bytes)).rejects.toMatchObject({ code: 'missing-file' });
+
+    const copy = await api.importGrandTourPackage(bytes);
+    expect(copy.action).toBe('copied');
+    expect(copy.view.grandTour.id).not.toBe(view.grandTour.id);
+    expect(copy.stages).toHaveLength(view.grandTour.stages.length);
+    const copiedIds = copy.view.grandTour.stages.map((stage) => stage.tourId);
+    for (const id of copiedIds) expect(await library.get(id)).toBeDefined();
+    expect(copiedIds).not.toEqual(view.grandTour.stages.map((stage) => stage.tourId));
+    expect(copy.view.grandTour.stages.map((stage) => stage.idents)).toEqual(
+      view.grandTour.stages.map((stage) => stage.idents),
+    );
+
+    const first = directory;
+    const fresh = await withGrandTours();
+    if (first) await rm(first, { recursive: true, force: true });
+    const created = await fresh.api.importGrandTourPackage(bytes);
+    expect(created.action).toBe('created');
+    expect(created.view.grandTour.id).toBe(view.grandTour.id);
+    expect(created.view.grandTour.stages).toEqual(view.grandTour.stages);
+    expect((await fresh.api.listGrandTours()).grandTours).toHaveLength(1);
+  });
+
   it('takes every built-in example as a request', () => {
     for (const example of GrandTourExamples) {
       expect(GrandTourRequestInput.safeParse(example.request).success).toBe(true);

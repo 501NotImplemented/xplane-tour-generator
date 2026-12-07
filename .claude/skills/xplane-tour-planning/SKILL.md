@@ -70,7 +70,8 @@ user wants an example.
 - **Export:** `export_tour` writes FMS plans (`fms`), Little Navmap plans
   (`lnmpln`) or a `.xtour` package (`xtour`).
 - **Grand tours and series:**
-  - grand tours: `preview_grand_tour`, then `create_grand_tour`; parts every
+  - grand tours: `preview_grand_tour`, then `create_grand_tour`; `export_grand_tour`
+    writes the whole grand tour as one `.xtour`; parts every
     `stageLegs` legs, or `stageBy` `hours` (with `stageHours`) or `region`;
   - series: `preview_series`, then `create_series` with the indexes to keep.
 

@@ -894,6 +894,13 @@
     "country": "Country",
     "start": "Home airport",
     "startHint": "Where the first part starts",
+    "import": "Import a grand tour…",
+    "importHint": "A whole grand tour's .xtour package, its parts inside",
+    "imported": "Imported \"{{name}}\" with {{count}} parts.",
+    "importCopied": "\"{{name}}\" was here already: imported as a copy with {{count}} parts.",
+    "booklet": "Booklet",
+    "download": "Download package",
+    "downloadHint": "The whole grand tour as one .xtour, each part a tour package inside",
     "example": "Start from an example",
     "examples": {
       "ua-every-airport": "Every airport in Ukraine",

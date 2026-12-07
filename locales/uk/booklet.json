@@ -87,5 +87,27 @@
     "reportingPoints": "Контрольні пункти VFR: openAIP (www.openaip.net), CC BY-NC 4.0; звірте з офіційним AIP.",
     "airspaces": "Повітряні простори: openAIP (www.openaip.net), CC BY-NC 4.0; межі й час дії звірте з AIP і NOTAM.",
     "made": "Створено в {{application}} {{version}}, {{date}}."
+  },
+  "grand": {
+    "title": "Буклет гранд-туру",
+    "notFound": "Цього гранд-туру немає в бібліотеці.",
+    "subtitle": "{{aircraft}} · з {{start}}",
+    "airports": "Аеродроми",
+    "visited": "Відвідано",
+    "parts": "Частини",
+    "mapCaption": "Кожна частина вздовж маршруту, з номером посередині; проміжні зупинки не показано.",
+    "legendVisited": "відвідано",
+    "legendPlanned": "у частині, яку летять",
+    "legendRemaining": "ще відвідати",
+    "legendHome": "домашній аеродром",
+    "checklistTitle": "Частини",
+    "checklistIntro": "Позначайте частину, коли її пролетіли. Кожна частина — тур із власним буклетом.",
+    "part": "Частина {{number}}",
+    "partLegs": "пролетіли етапів: {{done}} з {{count}}",
+    "partGone": "її туру вже немає в бібліотеці",
+    "partBooklet": "її буклет",
+    "regionsTitle": "Області",
+    "region": "Область",
+    "sourcesVisits": "Відвідування: журнал польотів, записані польоти і пролетілі етапи частин, на час друку."
   }
 }

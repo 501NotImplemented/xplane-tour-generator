@@ -87,5 +87,27 @@
     "reportingPoints": "VFR reporting points: openAIP (www.openaip.net), CC BY-NC 4.0; check the official AIP.",
     "airspaces": "Airspaces: openAIP (www.openaip.net), CC BY-NC 4.0; check limits and active times against the AIP and NOTAMs.",
     "made": "Made by {{application}} {{version}} on {{date}}."
+  },
+  "grand": {
+    "title": "Grand tour booklet",
+    "notFound": "This grand tour is not in the library.",
+    "subtitle": "{{aircraft}} · from {{start}}",
+    "airports": "Airports",
+    "visited": "Visited",
+    "parts": "Parts",
+    "mapCaption": "Every part along the route, numbered in the middle; connecting stops are left out.",
+    "legendVisited": "visited",
+    "legendPlanned": "in the part being flown",
+    "legendRemaining": "still to visit",
+    "legendHome": "home base",
+    "checklistTitle": "Parts",
+    "checklistIntro": "Tick a part when it is flown. Each part is a tour with its own booklet.",
+    "part": "Part {{number}}",
+    "partLegs": "{{done}} of {{count}} legs flown",
+    "partGone": "its tour is no longer in the library",
+    "partBooklet": "its booklet",
+    "regionsTitle": "Regions",
+    "region": "Region",
+    "sourcesVisits": "Visits: the logbook, recorded flights and the parts' completed legs, as of printing."
   }
 }

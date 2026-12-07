@@ -27,17 +27,29 @@ import { z } from 'zod';
 import { TourSchema } from './tour-schema';
 import {
   DefaultLicense,
+  GrandPackageFile,
+  GrandPackageFormat,
+  GrandPackageLimit,
   ManifestBound,
   PackageFile,
   PackageFormat,
   PackageLimit,
 } from './tour-package.constants';
 
-export { DefaultLicense, PackageFile, PackageFormat, PackageLimit };
+export {
+  DefaultLicense,
+  GrandPackageFile,
+  GrandPackageFormat,
+  GrandPackageLimit,
+  PackageFile,
+  PackageFormat,
+  PackageLimit,
+};
 
 /** Files a package may hold, by folder and extension. */
 const AllowedFiles: readonly RegExp[] = [
   /^tour\.json$/,
+  /^grand-tour\.json$/,
   /^manifest\.json$/,
   /^LICENSE(\.(txt|md))?$/,
   /^briefing\/[a-z]{2}(-[A-Za-z]{2})?\.md$/,
@@ -218,6 +230,12 @@ export function readPackage(bytes: Uint8Array): ReadPackage {
 
   const manifestBytes = files[PackageFile.manifest];
   const tourBytes = files[PackageFile.tour];
+  if (tourBytes === undefined && files[GrandPackageFile.grandTour] !== undefined) {
+    throw new PackageError(
+      PackageErrorCode.missingFile,
+      'This is a whole grand tour: import it under Grand tour.',
+    );
+  }
   if (manifestBytes === undefined || tourBytes === undefined) {
     throw new PackageError(
       PackageErrorCode.missingFile,

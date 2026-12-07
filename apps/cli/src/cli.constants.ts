@@ -31,6 +31,7 @@ export const ToolName = {
   listGrandTours: 'list_grand_tours',
   getGrandTour: 'get_grand_tour',
   replanGrandTour: 'replan_grand_tour',
+  exportGrandTour: 'export_grand_tour',
   previewSeries: 'preview_series',
   createSeries: 'create_series',
   listSeries: 'list_series',
@@ -100,7 +101,8 @@ export const Instructions =
   'tour, then list, edit (add, remove, move, replace stops), copy and export tours ' +
   '(X-Plane FMS plans or a .xtour package). ' +
   'A grand tour (preview_grand_tour, then create_grand_tour) visits every matching airport ' +
-  'of a country or region in stages, each a tour of its own; get_grand_tour shows progress. ' +
+  'of a country or region in stages, each a tour of its own; get_grand_tour shows progress, ' +
+  'export_grand_tour writes it as one .xtour package. ' +
   'A series (preview_series, then create_series with the indexes to keep) makes many tours ' +
   'from one template: an area (countries, or a base and radius), a shape and a stop surface. ' +
   'compose_hybrid joins pieces of several candidates; save_hybrid_tour saves it. ' +

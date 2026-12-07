@@ -35,11 +35,15 @@ function loadBaseMap(): Promise<Record<keyof Layers, MapGeometry[]>> {
 
 export interface MapStop extends MapPoint {
   readonly ident: string;
+  /** A class name for the stop's dot: a grand tour's target status. */
+  readonly status?: string;
 }
 
 const Width = 1000;
 const Height = 620;
 const StopRadius = 7;
+/** Many airports (a grand tour): small dots, no codes. */
+const CompactStopRadius = 3.5;
 const NumberRadius = 12;
 const LabelOffset = 11;
 const Half = 2;
@@ -48,9 +52,15 @@ export function RouteMapSvg({
   stops,
   legs,
   onReady,
+  compact = false,
+  legNumbers,
 }: {
   stops: readonly MapStop[];
   legs: readonly { readonly from: string; readonly to: string }[];
+  /** Small dots without codes, for a map of many airports. */
+  compact?: boolean;
+  /** The number shown on each leg (null: none); absent: legs numbered 1, 2, 3… */
+  legNumbers?: readonly (number | null)[];
   /** Called once the base map is drawn (or could not be loaded). */
   onReady?: () => void;
 }) {
@@ -86,10 +96,10 @@ export function RouteMapSvg({
   const unique = stops.filter(
     (stop, index) => stops.findIndex((other) => other.ident === stop.ident) === index,
   );
-  const ends = legs.flatMap((leg) => {
+  const ends = legs.flatMap((leg, index) => {
     const from = at(leg.from);
     const to = at(leg.to);
-    return from === undefined || to === undefined ? [] : [{ from, to }];
+    return from === undefined || to === undefined ? [] : [{ from, to, index }];
   });
 
   return (
@@ -102,28 +112,44 @@ export function RouteMapSvg({
           <path className="borders" d={layers.borders} />
         </>
       )}
-      {ends.map(({ from, to }, index) => (
-        <line key={index} className="leg" x1={from[0]} y1={from[1]} x2={to[0]} y2={to[1]} />
+      {ends.map(({ from, to, index }) => (
+        <line
+          key={index}
+          className={compact ? 'leg thin' : 'leg'}
+          x1={from[0]}
+          y1={from[1]}
+          x2={to[0]}
+          y2={to[1]}
+        />
       ))}
       {unique.map((stop) => {
         const [x, y] = project(view, stop.longitude, stop.latitude);
         return (
           <g key={stop.ident}>
-            <circle className="stop" cx={x} cy={y} r={StopRadius} />
-            <text className="stop-label" x={x + LabelOffset} y={y - LabelOffset}>
-              {stop.ident}
-            </text>
+            <circle
+              className={stop.status === undefined ? 'stop' : `stop ${stop.status}`}
+              cx={x}
+              cy={y}
+              r={compact ? CompactStopRadius : StopRadius}
+            />
+            {!compact && (
+              <text className="stop-label" x={x + LabelOffset} y={y - LabelOffset}>
+                {stop.ident}
+              </text>
+            )}
           </g>
         );
       })}
-      {ends.map(({ from, to }, index) => {
+      {ends.map(({ from, to, index }) => {
+        const label = legNumbers === undefined ? index + 1 : legNumbers[index];
+        if (label === null || label === undefined) return null;
         const x = (from[0] + to[0]) / Half;
         const y = (from[1] + to[1]) / Half;
         return (
           <g key={index}>
             <circle className="leg-number" cx={x} cy={y} r={NumberRadius} />
             <text className="leg-number-text" x={x} y={y}>
-              {index + 1}
+              {label}
             </text>
           </g>
         );

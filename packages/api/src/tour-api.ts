@@ -152,6 +152,7 @@ import {
   type NavdataSource,
 } from './navdata-source';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
+import { readGrandTourPackage, writeGrandTourPackage } from './grand-tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
 
@@ -341,6 +342,14 @@ export interface ImportTourResult {
   readonly tour: Tour;
   readonly action: ImportAction;
   readonly warnings: readonly ImportWarning[];
+}
+
+/** A whole grand tour read from its package: the grand tour, and each part as a tour import. */
+export interface ImportGrandTourResult {
+  readonly view: GrandTourView;
+  /** Created, or copied (new id) when the library has it already: never overwritten. */
+  readonly action: ImportAction;
+  readonly stages: readonly { readonly number: number; readonly result: ImportTourResult }[];
 }
 
 /** An airport this far from where the package put it has moved. */
@@ -1028,6 +1037,65 @@ export class TourApi {
     };
     await library.save(grandTour);
     return this.grandView(grandTour);
+  }
+
+  /** The whole grand tour in one `.xtour`: each part's tour package inside. */
+  async exportGrandTourPackage(
+    input: GrandTourIdInput,
+  ): Promise<{ name: string; bytes: Uint8Array }> {
+    const grandTour = await this.grandTour(input.id);
+    const stages = new Map<number, Uint8Array>();
+    for (const stage of grandTour.stages) {
+      try {
+        stages.set(stage.number, (await this.exportPackage({ id: stage.tourId })).bytes);
+      } catch (error) {
+        if (error instanceof ApiError && error.code === ApiErrorCode.noSuchTour) {
+          throw new ApiError(
+            ApiErrorCode.badGrandTour,
+            `Part ${stage.number} is no longer in the library; re-plan the grand tour first.`,
+          );
+        }
+        throw error;
+      }
+    }
+    return {
+      name: `${fileSlug(grandTour.name) || GrandTourWord}.xtour`,
+      bytes: writeGrandTourPackage(grandTour, stages, this.now()),
+    };
+  }
+
+  /**
+   * Reads a whole grand tour's package (PackageError when it is refused):
+   * every part goes into the library as a tour import would, and the grand
+   * tour names the tours that came of them. Nothing is written until the
+   * whole package has passed its checks.
+   */
+  async importGrandTourPackage(bytes: Uint8Array): Promise<ImportGrandTourResult> {
+    const library = this.grandLibrary();
+    const read = readGrandTourPackage(bytes);
+    const existing = await library.get(read.grandTour.id);
+    const stages: { number: number; result: ImportTourResult }[] = [];
+    for (const stage of read.stages) {
+      stages.push({ number: stage.number, result: await this.importPackage(stage.bytes) });
+    }
+    const tourIds = new Map(stages.map((stage) => [stage.number, stage.result.tour.id]));
+    const at = this.now().toISOString();
+    const grandTour: GrandTour = {
+      ...read.grandTour,
+      id: existing === undefined ? read.grandTour.id : this.newId(),
+      name: cleanText(read.grandTour.name),
+      updatedAt: existing === undefined ? read.grandTour.updatedAt : at,
+      stages: read.grandTour.stages.map((stage) => ({
+        ...stage,
+        tourId: tourIds.get(stage.number) ?? stage.tourId,
+      })),
+    };
+    await library.save(grandTour);
+    return {
+      view: await this.grandView(grandTour),
+      action: existing === undefined ? ImportAction.created : ImportAction.copied,
+      stages,
+    };
   }
 
   async listGrandTours(): Promise<{ readonly grandTours: readonly GrandTourSummary[] }> {

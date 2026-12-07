@@ -11,6 +11,7 @@ export * from './tour-library';
 export * from './grand-tour-library';
 export * from './series-library';
 export * from './tour-package';
+export * from './grand-tour-package';
 export * from './tour-api';
 export * from './navdata-source';
 export * from './flight-library';

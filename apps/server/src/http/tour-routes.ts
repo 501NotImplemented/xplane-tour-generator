@@ -26,6 +26,7 @@ import {
   ImportLnmplnInput,
   LegInput,
   ListToursInput,
+  GrandPackageLimit,
   PackageError,
   PackageErrorCode,
   PackageLimit,
@@ -415,6 +416,38 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       (request) => request.params,
       (input) => api.removeCover(input),
     ),
+  );
+
+  app.get(ApiPath.grandTourPackage, async (request, reply) => {
+    const input = GrandTourIdInput.safeParse(request.params);
+    if (!input.success)
+      return reply.code(HttpStatus.badRequest).send({ error: input.error.issues });
+    try {
+      const { name, bytes } = await api.exportGrandTourPackage(input.data);
+      return reply
+        .type(PackageMediaType)
+        .header('content-disposition', `attachment; filename*=UTF-8''${encodeURIComponent(name)}`)
+        .send(Buffer.from(bytes));
+    } catch (error) {
+      return sendError(reply, error);
+    }
+  });
+
+  app.post(
+    ApiPath.grandTourImport,
+    { bodyLimit: GrandPackageLimit.maxPackageBytes },
+    async (request, reply) => {
+      if (!Buffer.isBuffer(request.body)) {
+        return reply
+          .code(HttpStatus.badRequest)
+          .send({ error: `Send the .xtour file as ${PackageMediaType}.` });
+      }
+      try {
+        return await api.importGrandTourPackage(new Uint8Array(request.body));
+      } catch (error) {
+        return sendError(reply, error);
+      }
+    },
   );
 
   app.post(ApiPath.tourImport, async (request, reply) => {
