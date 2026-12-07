@@ -24,6 +24,8 @@ import {
   AircraftProfileLibrary,
   AirlineData,
   httpFetchBytes,
+  httpFetchJson,
+  tafLookup,
   WikimediaUserAgent,
   TourApi,
   TourLibrary,
@@ -34,6 +36,7 @@ import {
   FmsFormat,
   GrandTourFormat,
   lastLanding,
+  pilotStatistics,
   SeriesFormat,
   TourFormat,
   flownRoutes,
@@ -114,8 +117,9 @@ async function main(): Promise<number> {
   const xplane = await xplaneFolder(directories.config);
   const logbook = new XPlaneLogbookReader(() => xplane ?? null);
   const flights = new FlightLibrary(path.join(directories.data, FlightFormat.folder));
+  const airports = new DatabaseAirportSource(database);
   const api = new TourApi({
-    airports: new DatabaseAirportSource(database),
+    airports,
     tours: new TourLibrary(
       path.join(directories.data, TourFormat.folder),
       `${Application.displayName} ${Application.version}`,
@@ -135,6 +139,11 @@ async function main(): Promise<number> {
       indexFile: path.join(directories.data, ApproachIndexFile),
       logger: { info: () => undefined, warn: () => undefined },
     }),
+    tafs: tafLookup(httpFetchJson()),
+    pilotStatistics: async () =>
+      pilotStatistics((await logbook.read()).entries, await flights.list(HistoryFlights), (ident) =>
+        airports.airport(ident),
+      ),
     pilotHistory: async () => {
       const entries = (await logbook.read()).entries;
       const recorded = await flights.list(HistoryFlights);
