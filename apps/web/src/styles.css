@@ -1802,3 +1802,26 @@ dialog.fly-leg label:not(.choice) {
   border-left: 3px solid #b7791f;
   background: rgb(183 121 31 / 10%);
 }
+
+/* Hybrid Tour Builder: pieces of the candidates, one per row. */
+.hybrid-builder {
+  margin-top: 16px;
+}
+
+.hybrid-builder summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hybrid-sections {
+  padding-left: 1.5em;
+}
+
+.hybrid-sections li {
+  margin: 6px 0;
+}
+
+.generator-runs {
+  display: block;
+  margin: 8px 0;
+}

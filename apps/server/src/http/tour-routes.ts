@@ -30,6 +30,8 @@ import {
   PackageErrorCode,
   PackageLimit,
   SaveTourInput,
+  ComposeHybridInput,
+  SaveHybridTourInput,
   TourIdInput,
   UpdateTourInput,
   type TourApi,
@@ -62,6 +64,7 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.badSeries]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchSeries]: HttpStatus.notFound,
   [ApiErrorCode.noNavdata]: HttpStatus.conflict,
+  [ApiErrorCode.badHybrid]: HttpStatus.unprocessable,
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
@@ -143,6 +146,22 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       SaveTourInput,
       (request) => request.body,
       (input) => api.saveTour(input),
+    ),
+  );
+  app.post(
+    ApiPath.generatorHybrid,
+    handle(
+      ComposeHybridInput,
+      (request) => request.body,
+      async (input) => api.composeHybrid(input),
+    ),
+  );
+  app.post(
+    ApiPath.tourHybrid,
+    handle(
+      SaveHybridTourInput,
+      (request) => request.body,
+      (input) => api.saveHybridTour(input),
     ),
   );
   app.get(

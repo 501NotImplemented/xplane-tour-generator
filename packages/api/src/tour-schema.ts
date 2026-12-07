@@ -26,9 +26,10 @@ import {
   TourType,
   WarningCode,
   type Tour,
+  HybridLimit,
 } from '@xtour/core';
 import { ApiLimit } from './api.constants';
-import { CompleteGeneratorRequest, toGeneratorRequest } from './api-inputs';
+import { CompleteGeneratorRequest, HybridSectionSchema, toGeneratorRequest } from './api-inputs';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
 import { SceneryListSchema } from './scenery-schema';
 import {
@@ -250,6 +251,7 @@ export const TourSchema = z
         request: CompleteGeneratorRequest.transform((request) => toGeneratorRequest(request)),
         rank: z.number().int().min(1),
         edited: z.boolean(),
+        hybrid: z.array(HybridSectionSchema).min(1).max(HybridLimit.maxSections).optional(),
       })
       .nullable(),
     stops: z.array(Stop).min(TourLimit.minStops).max(TourLimit.maxStops),

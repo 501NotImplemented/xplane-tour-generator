@@ -31,6 +31,10 @@ import {
   editableIdents,
   fileSlug,
   generateRoutes,
+  generatorContext,
+  hybridAirports,
+  HybridError,
+  type HybridPreview,
   isLoopType,
   magneticVariation,
   rerouteTour,
@@ -111,6 +115,8 @@ import {
   type LegInput,
   type ListToursInput,
   type SaveTourInput,
+  type ComposeHybridInput,
+  type SaveHybridTourInput,
   type SearchAirportsInput,
   type TourIdInput,
   type PlanIfrRoutesInput,
@@ -170,6 +176,8 @@ export const ApiErrorCode = {
   /** A series template without an area, or tour indexes not previewed. */
   badSeries: 'bad-series',
   noSuchSeries: 'no-such-series',
+  /** Hybrid pieces that are not in the candidates. */
+  badHybrid: 'bad-hybrid',
   /** X-Plane's navdata (earth_awy.dat, CIFP) was not found. */
   noNavdata: 'no-navdata',
 } as const;
@@ -219,6 +227,8 @@ export interface TourApiOptions {
    */
   readonly scoreWeights?: () => ScoreWeights | undefined;
 }
+
+export type HybridResult = HybridPreview & WithProvenance;
 
 export interface WithProvenance {
   readonly provenance: Provenance;
@@ -384,6 +394,59 @@ export class TourApi {
       ...generateRoutes(request, this.routePool(request.aircraftClass, [request.departure])),
       provenance: this.calculated(),
     };
+  }
+
+  /** A route joined from pieces of a request's candidates, built and scored like them. */
+  composeHybrid(input: ComposeHybridInput): HybridResult {
+    const request = toGeneratorRequest(input.request);
+    const pool = this.routePool(request.aircraftClass, [request.departure, request.destination]);
+    const result = generateRoutes(request, pool);
+    const context = generatorContext(result.request, pool);
+    if (context === undefined || result.candidates.length === 0) {
+      throw new ApiError(ApiErrorCode.noSuchCandidate, 'The request gives no candidates.');
+    }
+    let route;
+    try {
+      route = hybridAirports(result.candidates, input.sections, request.topology, {
+        departure: request.departure,
+        destination: request.destination,
+      });
+    } catch (error) {
+      if (error instanceof HybridError) throw new ApiError(ApiErrorCode.badHybrid, error.message);
+      throw error;
+    }
+    const ranks = [...new Set(input.sections.map((section) => section.rank))];
+    return {
+      request: result.request,
+      candidate: buildRoute(route.airports, context),
+      notes: route.notes,
+      sources: ranks.map((rank) => {
+        const source = result.candidates[rank - 1];
+        return { rank, total: source?.score.total ?? 0, totalNm: source?.totalNm ?? 0 };
+      }),
+      provenance: this.calculated(),
+    };
+  }
+
+  /** Saves a hybrid as a new tour; the tour remembers its pieces. */
+  async saveHybridTour(input: SaveHybridTourInput): Promise<TourResult> {
+    const library = this.library();
+    const hybrid = this.composeHybrid(input);
+    const first = input.sections[0]?.rank ?? 1;
+    const made = tourFromCandidate(hybrid.candidate, hybrid.request, first, {
+      id: this.newId(),
+      name: cleanText(input.name),
+      now: this.now(),
+      provenance: this.tourProvenance(),
+      ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
+      ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
+    });
+    const tour: Tour = {
+      ...made,
+      generation: { request: hybrid.request, rank: first, edited: false, hybrid: input.sections },
+    };
+    await library.create(await this.ifrIfInstrument(tour));
+    return { tour: (await library.get(tour.id)) ?? tour };
   }
 
   /**

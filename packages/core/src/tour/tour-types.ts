@@ -8,6 +8,7 @@
  * an edit or an import recalculates them by the same rule (route-builder.ts).
  */
 import type { AircraftClass, AircraftClassId } from '../generator/generator.constants';
+import type { HybridSection } from '../generator/hybrid';
 import type {
   GeneratorRequest,
   RouteLeg,
@@ -224,6 +225,8 @@ export interface Tour {
     readonly rank: number;
     /** The route was changed after it was generated. */
     readonly edited: boolean;
+    /** A hybrid: the pieces of the request's candidates it was joined from. */
+    readonly hybrid?: readonly HybridSection[] | undefined;
   } | null;
   /** Ordered; a loop ends with its departure again (role "return"). */
   readonly stops: readonly TourStop[];

@@ -1,0 +1,285 @@
+/**
+ * The Hybrid Tour Builder (plan, section 4): pieces of the candidates of one
+ * run joined into a route, built, checked and scored by the server, shown
+ * beside the candidates it came from, and saved as a tour.
+ */
+import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import {
+  AircraftClasses,
+  CommonKey,
+  legSpokes,
+  RouteTopology,
+  TourLimit,
+  type GeneratorResult,
+  type HybridPreview,
+  type HybridSection,
+  type Tour,
+} from '@xtour/core';
+import { api } from './api-client';
+import { errorText } from './error-text';
+import { defaultTourDescription, routeStops, warningText } from './generator-form';
+import { canAddSection, fixedSection, hybridNoteText, startingSections } from './hybrid-view';
+import { LegTable } from './LegTable';
+import { tourDescription } from './route-description';
+import type { DrawnRoute } from './map/route-layers';
+
+export function HybridBuilder({
+  result,
+  onShow,
+  onSaved,
+}: {
+  result: GeneratorResult;
+  onShow: (route: DrawnRoute) => void;
+  onSaved: (tour: Tour) => void;
+}) {
+  const { t } = useTranslation();
+  const { candidates, request } = result;
+  const [sections, setSections] = useState<HybridSection[]>(() => startingSections(candidates));
+  const [hybrid, setHybrid] = useState<HybridPreview>();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string>();
+  const [name, setName] = useState('');
+  const [saveMessage, setSaveMessage] = useState<{ text: string; error: boolean }>();
+
+  const change = (index: number, next: Partial<HybridSection>) => {
+    setHybrid(undefined);
+    setSaveMessage(undefined);
+    setSections((current) =>
+      current.map((section, at) =>
+        at === index ? fixedSection({ ...section, ...next }, candidates) : section,
+      ),
+    );
+  };
+
+  const compose = async (): Promise<void> => {
+    setBusy(true);
+    setError(undefined);
+    setSaveMessage(undefined);
+    try {
+      const next = await api.composeHybrid(request, sections);
+      setHybrid(next);
+      setName(
+        t(CommonKey.generatorHybridSaveName, {
+          route: next.candidate.airports.map((airport) => airport.ident).join(' '),
+        }).slice(0, TourLimit.maxNameLength),
+      );
+      onShow({
+        airports: next.candidate.airports,
+        legs: next.candidate.legs,
+        ...(request.countries?.length ? { areas: request.countries } : {}),
+      });
+    } catch (failure) {
+      setHybrid(undefined);
+      setError(errorText(failure, t));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const save = async (): Promise<void> => {
+    if (hybrid === undefined) return;
+    setBusy(true);
+    try {
+      const tour = await api.saveHybridTour(
+        name.trim(),
+        request,
+        sections,
+        defaultTourDescription(hybrid.candidate),
+      );
+      setSaveMessage({ text: t(CommonKey.toursSaved, { name: tour.name }), error: false });
+      onSaved(tour);
+    } catch (failure) {
+      setSaveMessage({ text: errorText(failure, t), error: true });
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const candidate = hybrid?.candidate;
+  return (
+    <details className="hybrid-builder">
+      <summary>{t(CommonKey.generatorHybridTitle)}</summary>
+      <p className="muted small">{t(CommonKey.generatorHybridHint)}</p>
+      <form
+        onSubmit={(event) => {
+          event.preventDefault();
+          void compose();
+        }}
+      >
+        <ol className="hybrid-sections">
+          {sections.map((section, index) => {
+            const airports = candidates[section.rank - 1]?.airports ?? [];
+            return (
+              <li key={index}>
+                <select
+                  aria-label={t(CommonKey.generatorHybridCandidate, { rank: section.rank })}
+                  value={section.rank}
+                  onChange={(event) => change(index, { rank: Number(event.target.value) })}
+                >
+                  {candidates.map((_, at) => (
+                    <option key={at} value={at + 1}>
+                      {t(CommonKey.generatorHybridCandidate, { rank: at + 1 })}
+                    </option>
+                  ))}
+                </select>{' '}
+                <label>
+                  {t(CommonKey.generatorHybridFrom)}{' '}
+                  <select
+                    value={section.from}
+                    onChange={(event) => change(index, { from: Number(event.target.value) })}
+                  >
+                    {airports.slice(0, -1).map((airport, at) => (
+                      <option key={at} value={at}>
+                        {airport.ident}
+                      </option>
+                    ))}
+                  </select>
+                </label>{' '}
+                <label>
+                  {t(CommonKey.generatorHybridTo)}{' '}
+                  <select
+                    value={section.to}
+                    onChange={(event) => change(index, { to: Number(event.target.value) })}
+                  >
+                    {airports.map((airport, at) =>
+                      at > section.from ? (
+                        <option key={at} value={at}>
+                          {airport.ident}
+                        </option>
+                      ) : null,
+                    )}
+                  </select>
+                </label>{' '}
+                {sections.length > 1 && (
+                  <button
+                    type="button"
+                    className="link"
+                    onClick={() => {
+                      setHybrid(undefined);
+                      setSections((current) => current.filter((_, at) => at !== index));
+                    }}
+                  >
+                    {t(CommonKey.generatorHybridRemove)}
+                  </button>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+        <p>
+          <button
+            type="button"
+            disabled={!canAddSection(sections)}
+            onClick={() => {
+              setHybrid(undefined);
+              setSections((current) => {
+                const last = current.at(-1);
+                const rank = last === undefined ? 1 : (last.rank % candidates.length) + 1;
+                return [...current, fixedSection({ rank, from: last?.to ?? 0, to: 0 }, candidates)];
+              });
+            }}
+          >
+            {t(CommonKey.generatorHybridAdd)}
+          </button>{' '}
+          <button type="submit" className="primary" disabled={busy}>
+            {busy && hybrid === undefined
+              ? t(CommonKey.generatorHybridComposing)
+              : t(CommonKey.generatorHybridCompose)}
+          </button>
+        </p>
+      </form>
+      {error && <p className="error">{error}</p>}
+      {hybrid && candidate && (
+        <div className="hybrid-result">
+          <p>
+            {routeStops(candidate).map((stop, index) => (
+              <span key={index} className="route-stop">
+                {index > 0 && ' → '}
+                <code>{stop.ident}</code>
+              </span>
+            ))}
+          </p>
+          <p>
+            <strong>
+              {t(CommonKey.generatorHybridResult, {
+                summary: t(CommonKey.generatorSummary, {
+                  count: candidate.legs.length,
+                  distance: Math.round(candidate.totalNm),
+                }),
+                score: Math.round(candidate.score.total),
+              })}
+            </strong>
+          </p>
+          <ul className="muted">
+            {hybrid.sources.map((source) => (
+              <li key={source.rank}>
+                {t(CommonKey.generatorHybridSource, {
+                  rank: source.rank,
+                  score: Math.round(source.total),
+                  distance: Math.round(source.totalNm),
+                })}
+              </li>
+            ))}
+          </ul>
+          {(hybrid.notes.length > 0 || candidate.warnings.length > 0) && (
+            <ul className="warnings">
+              {hybrid.notes.map((note, index) => (
+                <li key={`note-${index}`} className="muted">
+                  {hybridNoteText(note, t)}
+                </li>
+              ))}
+              {candidate.warnings.map((warning, index) => (
+                <li key={`warning-${index}`} className="error">
+                  {warningText(warning, t)}
+                </li>
+              ))}
+            </ul>
+          )}
+          <p>{tourDescription(candidate, request.topology, t)}</p>
+          <p className="muted">
+            {t(CommonKey.generatorScoreParts, {
+              legFit: Math.round(candidate.score.legFit),
+              variety: Math.round(candidate.score.variety),
+              scenery: Math.round(candidate.score.scenery),
+              gaSuitability: Math.round(candidate.score.gaSuitability),
+              alternates: Math.round(candidate.score.alternates),
+              spread: Math.round(candidate.score.spread),
+              daylight: Math.round(candidate.score.daylight),
+            })}
+          </p>
+          <LegTable
+            legs={candidate.legs}
+            airports={candidate.airports}
+            visualRules={AircraftClasses[request.aircraftClass].visualRules}
+            {...(request.topology === RouteTopology.hubAndSpoke
+              ? { spokes: legSpokes(candidate.airports.map((airport) => airport.ident)) }
+              : {})}
+          />
+          <form
+            className="save-tour"
+            onSubmit={(event) => {
+              event.preventDefault();
+              void save();
+            }}
+          >
+            <label>
+              {t(CommonKey.toursSaveName)}{' '}
+              <input
+                value={name}
+                maxLength={TourLimit.maxNameLength}
+                onChange={(event) => setName(event.target.value)}
+              />
+            </label>{' '}
+            <button type="submit" disabled={busy || name.trim() === ''}>
+              {t(CommonKey.toursSaveAs)}
+            </button>
+            {saveMessage && (
+              <span className={saveMessage.error ? 'error' : 'muted'}> {saveMessage.text}</span>
+            )}
+          </form>
+        </div>
+      )}
+    </details>
+  );
+}

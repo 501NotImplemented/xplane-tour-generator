@@ -51,6 +51,10 @@ export const ApiPath = {
   generatorCandidates: '/api/generator/candidates',
   /** POST: Surprise Me, route candidates of a drawn request. */
   generatorSurprise: '/api/generator/surprise',
+  /** POST: a route joined from pieces of a request's candidates (Hybrid Tour Builder). */
+  generatorHybrid: '/api/generator/hybrid',
+  /** POST: save a hybrid as a new tour. */
+  tourHybrid: '/api/tours/hybrid',
   tours: '/api/tours',
   tourImport: '/api/tours/import',
   tour: '/api/tours/:id',

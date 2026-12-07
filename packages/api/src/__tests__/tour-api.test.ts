@@ -17,8 +17,10 @@ import {
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
 import {
+  ComposeHybridInput,
   GenerateCandidatesInput,
   PreviewSeriesInput,
+  SaveHybridTourInput,
   SaveTourInput,
   UpdateTourInput,
 } from '../api-inputs';
@@ -156,6 +158,45 @@ describe('tour API', () => {
       api.getAlternates({ ident, aircraftClass: AircraftClassId.stol });
     expect(ask('NONE')).toThrow(expect.objectContaining({ code: ApiErrorCode.notFound }));
     expect(ask('HELI')).toThrow(expect.objectContaining({ code: ApiErrorCode.notUsable }));
+  });
+
+  it('joins pieces of candidates into a hybrid, compares it, and saves it as a tour', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const first = present(generated.candidates[0]);
+    const second = present(generated.candidates[1]);
+    const sections = [
+      { rank: 1, from: 0, to: 2 },
+      { rank: 2, from: 2, to: 4 },
+    ];
+    const hybrid = api.composeHybrid(
+      ComposeHybridInput.parse({ request: generated.request, sections }),
+    );
+    const expected = [
+      ...first.airports.slice(0, 3).map((airport) => airport.ident),
+      ...second.airports
+        .slice(2, 5)
+        .map((airport) => airport.ident)
+        .filter((ident, index) => index > 0 || ident !== first.airports[2]?.ident),
+    ];
+    expect(hybrid.candidate.airports.map((airport) => airport.ident)).toEqual(expected);
+    expect(hybrid.candidate.score.total).toBeGreaterThan(0);
+    expect(hybrid.sources.map((source) => source.rank)).toEqual([1, 2]);
+    expect(hybrid.sources[0]?.total).toBe(first.score.total);
+
+    const { tour } = await api.saveHybridTour(
+      SaveHybridTourInput.parse({ name: 'Hybrid', request: generated.request, sections }),
+    );
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(expected);
+    expect(tour.generation).toMatchObject({ rank: 1, hybrid: sections });
+    expect(() =>
+      api.composeHybrid(
+        ComposeHybridInput.parse({
+          request: generated.request,
+          sections: [{ rank: 9, from: 0, to: 1 }],
+        }),
+      ),
+    ).toThrow(expect.objectContaining({ code: ApiErrorCode.badHybrid }));
   });
 
   it('saves the candidate the engine makes again, never one sent by the caller', async () => {
