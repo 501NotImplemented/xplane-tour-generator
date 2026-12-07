@@ -28,3 +28,4 @@ export * from './openaip-airspaces';
 export * from './catalog';
 export * from './catalog-client';
 export * from './airline-data';
+export * from './timetable-library';

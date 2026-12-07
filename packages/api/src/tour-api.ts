@@ -154,9 +154,16 @@ import {
   type AircraftPerformance,
   type AircraftProfile,
   type RequiredPerformance,
+  checkTimetable,
+  timetableRoutes,
+  TimetableFormat,
+  type Timetable,
+  type TimetableFinding,
+  type TimetableLine,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import type { AircraftProfileLibrary } from './aircraft-profile-library';
+import type { ImportTimetableInput, TimetableLibrary } from './timetable-library';
 import type {
   ImportLnmPerfInput,
   SaveAircraftProfileInput,
@@ -300,6 +307,8 @@ export interface TourApiOptions {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft performance profiles (ferry flights). */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  /** The pilot's timetables, read from pictures; absent: not offered. */
+  readonly timetables?: TimetableLibrary;
   /** TAFs for airports (aviationweather.gov); absent: no weather check. */
   readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
   /** The pilot's statistics from the logbook and the recorder; absent: not offered. */
@@ -1699,6 +1708,84 @@ export class TourApi {
     };
   }
 
+  /**
+   * A timetable read from a picture or a page: the lines checked against the
+   * airport database (what to look at again), the routes they give, and the
+   * source line for an airline tour. Saved only with `save`.
+   */
+  async importTimetable(
+    input: ImportTimetableInput & { readonly save: boolean },
+  ): Promise<TimetableImport> {
+    const library = this.options.timetables;
+    if (input.save && library === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Timetables are not available here.');
+    }
+    const at = this.now().toISOString();
+    const previous = input.id === undefined ? undefined : await library?.get(input.id);
+    const origin = input.origin;
+    const lines: TimetableLine[] = input.lines.map((line) => ({
+      ...line,
+      from: line.from ?? origin?.city ?? '',
+      fromIdent:
+        line.fromIdent !== undefined
+          ? line.fromIdent
+          : line.from === undefined
+            ? (origin?.ident ?? null)
+            : null,
+    }));
+    const unnamed = lines.findIndex((line) => line.from === '');
+    if (unnamed >= 0) {
+      throw new ApiError(
+        ApiErrorCode.badEdit,
+        `Line ${unnamed + 1} names no departure city, and the timetable gives no origin.`,
+      );
+    }
+    const timetable: Timetable = {
+      format: TimetableFormat.name,
+      formatVersion: TimetableFormat.version,
+      id: previous?.id ?? this.newId(),
+      title: cleanText(input.title),
+      issuer: input.issuer,
+      validFrom: input.validFrom,
+      validTo: input.validTo,
+      timeBasis: input.timeBasis,
+      currency: input.currency,
+      layout: input.layout,
+      pictureName: input.pictureName,
+      lines,
+      createdAt: previous?.createdAt ?? at,
+      updatedAt: at,
+    };
+    const findings = checkTimetable(lines, (ident) => this.options.airports.airport(ident));
+    if (input.save && library !== undefined) await library.save(timetable);
+    const dates = [timetable.validFrom, timetable.validTo].filter((date) => date !== null);
+    return {
+      timetable,
+      saved: input.save,
+      findings,
+      routes: timetableRoutes(lines),
+      source: dates.length === 0 ? timetable.title : `${timetable.title} (${dates.join(' – ')})`,
+    };
+  }
+
+  /** The pilot's timetables, newest first. */
+  async listTimetables(): Promise<{ readonly timetables: readonly TimetableSummary[] }> {
+    const all = (await this.options.timetables?.list()) ?? [];
+    return {
+      timetables: [...all]
+        .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
+        .map((timetable) => ({
+          id: timetable.id,
+          title: timetable.title,
+          validFrom: timetable.validFrom,
+          validTo: timetable.validTo,
+          lines: timetable.lines.length,
+          routes: timetableRoutes(timetable.lines).length,
+          updatedAt: timetable.updatedAt,
+        })),
+    };
+  }
+
   private profileLibrary(): AircraftProfileLibrary {
     if (this.options.aircraftProfiles === undefined) {
       throw new ApiError(ApiErrorCode.noTourStore, 'Aircraft profiles are not available here.');
@@ -2979,4 +3066,26 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     allowClosed: input.allowClosed,
     allowMilitary: input.allowMilitary,
   };
+}
+
+/** What importing a timetable gives back. */
+export interface TimetableImport {
+  readonly timetable: Timetable;
+  readonly saved: boolean;
+  /** Lines to look at again with the pilot. */
+  readonly findings: readonly TimetableFinding[];
+  /** The airport pairs, for plan_airline_tour. */
+  readonly routes: readonly [string, string][];
+  /** The source line for plan_airline_tour. */
+  readonly source: string;
+}
+
+export interface TimetableSummary {
+  readonly id: string;
+  readonly title: string;
+  readonly validFrom: string | null;
+  readonly validTo: string | null;
+  readonly lines: number;
+  readonly routes: number;
+  readonly updatedAt: string;
 }
