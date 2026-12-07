@@ -22,6 +22,10 @@ section becomes the notes of the GitHub release.
   positioning leg, marked as such. Saved as a grand tour in parts of 8
   legs (or your number), re-planned like any grand tour. API
   `/api/airlines/tour`, MCP tool `plan_airline_tour`.
+- Airline network progress: "37 of 112 routes flown", counting a route
+  flown either way, in the tour or outside it (X-Plane's logbook and
+  recorded flights). The map and the grand tour booklet draw the network
+  with flown routes apart from the rest.
 
 ## 0.2.0
 

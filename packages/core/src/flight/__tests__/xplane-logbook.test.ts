@@ -5,6 +5,7 @@ import { Evidence, LegOutcome } from '../flight.constants';
 import { recordLegResult, selfReportedLeg } from '../leg-validation';
 import {
   LandingSource,
+  flownRoutes,
   lastLanding,
   matchLogbook,
   parseXPlaneLogbook,
@@ -65,6 +66,22 @@ describe('visitedAirports', () => {
       '2 260307  AAAA  ZZZZ   0   0.1   0.0   0.0   0.0   N1  C172',
     );
     expect(visitedAirports(first === undefined ? [] : [first], [])).toEqual(['AAAA']);
+  });
+});
+
+describe('flownRoutes', () => {
+  it('takes landed logbook flights and recorded flights, not a flight back to where it left', () => {
+    const entries = parseXPlaneLogbook(Logbook);
+    expect(
+      flownRoutes(entries, [
+        { departure: 'eddf', arrival: null },
+        { departure: 'CCCC', arrival: 'edfe' },
+      ]),
+    ).toEqual([
+      ['AAAA', 'BBBB'],
+      ['BBBB', 'CCCC'],
+      ['CCCC', 'EDFE'],
+    ]);
   });
 });
 

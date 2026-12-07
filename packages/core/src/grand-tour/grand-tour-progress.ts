@@ -7,6 +7,7 @@
  * outside the tour: the caller passes the airports visited by the logbook
  * and the recorder, and the stages' completed legs are added here.
  */
+import type { AirlineRouteProgress } from '../airline/airline-tour';
 import type { GeneratorAirport } from '../generator/generator-types';
 import { TourStatus } from '../tour/tour.constants';
 import type { Tour } from '../tour/tour-types';
@@ -48,6 +49,8 @@ export interface GrandTourView {
   readonly stages: readonly GrandStageView[];
   /** The first stage not completed, by number; null when all are. */
   readonly currentStage: number | null;
+  /** An airline tour: the network's routes flown (section 22.1). */
+  readonly airline?: AirlineRouteProgress | undefined;
 }
 
 const Percent = 100;

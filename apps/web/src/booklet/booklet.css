@@ -408,6 +408,12 @@ body:has(.booklet) {
   stroke-width: 1.5;
 }
 
+/* An airline route not flown yet: grey and dashed; flown ones keep the route colour. */
+.booklet .route-map .leg.todo {
+  stroke: #9aa3ad;
+  stroke-dasharray: 5 4;
+}
+
 .booklet .route-map .stop.visited,
 .booklet .map-legend .dot.visited {
   fill: var(--booklet-route);

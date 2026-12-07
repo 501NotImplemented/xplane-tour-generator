@@ -97,6 +97,28 @@ export function visitedAirports(
 }
 
 /**
+ * Airport pairs flown, departure to landing, from the logbook and the
+ * recorded flights; a flight back to where it left is not a route.
+ */
+export function flownRoutes(
+  entries: readonly LogbookEntry[],
+  flights: readonly Pick<FlightSummary, 'departure' | 'arrival'>[],
+): [string, string][] {
+  const pairs: [string, string][] = [];
+  for (const entry of entries) {
+    if (entry.landings > 0 && entry.from !== '' && entry.to !== '') {
+      pairs.push([ident(entry.from), ident(entry.to)]);
+    }
+  }
+  for (const flight of flights) {
+    if (flight.departure !== null && flight.arrival !== null) {
+      pairs.push([ident(flight.departure), ident(flight.arrival)]);
+    }
+  }
+  return pairs.filter(([from, to]) => from !== to);
+}
+
+/**
  * Where the pilot last landed. The logbook knows only the day; on the same
  * day its last line wins, because X-Plane writes a line for recorded flights
  * too, after they end.
@@ -172,4 +194,6 @@ export interface PilotHistory {
   readonly lastLanding: LastLanding | null;
   /** Flight lines read from X-Plane's logbooks; 0 when none were found. */
   readonly logbookFlights: number;
+  /** Airport pairs flown, departure to landing (airline route progress). */
+  readonly flown?: readonly (readonly [string, string])[];
 }

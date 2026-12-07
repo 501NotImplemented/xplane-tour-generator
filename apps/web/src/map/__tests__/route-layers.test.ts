@@ -112,4 +112,18 @@ describe('route layers', () => {
   it('bounds the stops and the alternates', () => {
     expect(routeBounds(routeFeatures(loop))).toEqual([7.0, 49.5, 8.6, 50.9]);
   });
+
+  it('draws a network line by line, the flown ones marked done', () => {
+    const features = routeFeatures({
+      airports: [base, airport('EDDF', 8.57, 50.03), airport('EDDS', 9.22, 48.69)],
+      legs: [],
+      segments: [['EDFE', 'EDDF']],
+      doneSegments: [['EDFE', 'EDDS']],
+    });
+    expect(features.line.features.map((feature) => feature.properties)).toEqual([
+      { done: false },
+      { done: true },
+    ]);
+    expect(features.stops.features[0]?.properties.label).toBe('EDFE');
+  });
 });

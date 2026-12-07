@@ -1576,6 +1576,8 @@ describe('airline routes', () => {
       airports: source,
       tours: library,
       grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      // Flown outside the tour, the other way round.
+      flown: async () => [['G56', 'G55']],
       now: () => new Date(now.getTime() + (tick += 1) * 1000),
       newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
     });
@@ -1602,7 +1604,7 @@ describe('airline routes', () => {
     expect(preview.jumps).toBe(0);
 
     const view = await api.createAirlineTour(input);
-    expect(view.grandTour.airline?.routes).toHaveLength(6);
+    expect(view.grandTour.airline?.routes).toHaveLength(5);
     expect(view.grandTour.name).toBe('GRD (GRD)');
     expect(view.stages.length).toBe(Math.ceil(preview.legs / 3));
     const tours = await Promise.all(
@@ -1612,6 +1614,8 @@ describe('airline routes', () => {
     expect(legs).toHaveLength(preview.legs);
     expect(legs.filter((leg) => leg.positioning === true)).toHaveLength(preview.positioning);
     expect((await api.listGrandTours()).grandTours[0]?.airline).toBe('GRD');
+    expect(view.airline).toMatchObject({ total: 5, flown: 1 });
+    expect(view.airline?.routes.find((route) => route.to === 'G56')?.flown).toBe(true);
 
     // Nothing flown yet: planned again from G00, every route still in.
     const again = await api.replanGrandTour({ id: view.grandTour.id, from: 'G00' });

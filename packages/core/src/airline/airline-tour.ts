@@ -320,3 +320,48 @@ export function airlineTourStages(
   }
   return stages;
 }
+
+/** Where an airline network stands (plan, section 22.1, slice 3). */
+export interface AirlineRouteProgress {
+  readonly total: number;
+  readonly flown: number;
+  /** Flown share, whole percent. */
+  readonly percent: number;
+  /** Each route of the network and whether it was flown, in either direction. */
+  readonly routes: readonly {
+    readonly from: string;
+    readonly to: string;
+    readonly flown: boolean;
+  }[];
+}
+
+const Percent = 100;
+
+/**
+ * The network's routes flown: a route counts once flown either way, in the
+ * tour or outside it.
+ */
+export function airlineRouteProgress(
+  routes: readonly (readonly [string, string])[],
+  flown: Iterable<readonly [string, string]>,
+): AirlineRouteProgress {
+  const done = new Set<string>();
+  for (const [a, b] of flown) done.add(pairKey(a.toUpperCase(), b.toUpperCase()));
+  const seen = new Set<string>();
+  const list: { from: string; to: string; flown: boolean }[] = [];
+  for (const [rawA, rawB] of routes) {
+    const a = rawA.toUpperCase();
+    const b = rawB.toUpperCase();
+    const key = pairKey(a, b);
+    if (a === b || seen.has(key)) continue;
+    seen.add(key);
+    list.push({ from: a, to: b, flown: done.has(key) });
+  }
+  const count = list.filter((route) => route.flown).length;
+  return {
+    total: list.length,
+    flown: count,
+    percent: list.length === 0 ? 0 : Math.floor((count / list.length) * Percent),
+    routes: list,
+  };
+}

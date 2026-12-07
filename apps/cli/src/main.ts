@@ -35,6 +35,7 @@ import {
   lastLanding,
   SeriesFormat,
   TourFormat,
+  flownRoutes,
   visitedAirports,
 } from '@xtour/core';
 import { AirportDatabase, NavdataService } from '@xtour/data';
@@ -139,6 +140,7 @@ async function main(): Promise<number> {
         visited: visitedAirports(entries, recorded),
         lastLanding: lastLanding(entries, recorded),
         logbookFlights: entries.length,
+        flown: flownRoutes(entries, recorded),
       };
     },
     littleNavmapFolder: async () => {

@@ -254,6 +254,10 @@ describe('FlightService', () => {
       visited: ['AAAA', 'BBBB', 'EDFE', 'EDFM'],
       lastLanding: expect.objectContaining({ ident: 'BBBB', source: 'recorder' }),
       logbookFlights: 1,
+      flown: [
+        ['EDFE', 'EDFM'],
+        ['AAAA', 'BBBB'],
+      ],
     });
     expect((await service().pilotHistory()).logbookFlights).toBe(0);
   });

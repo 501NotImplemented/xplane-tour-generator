@@ -106,6 +106,22 @@ export function drawnGrandTour(view: GrandTourView, part?: number): DrawnRoute {
         ];
   });
   const { countries, regions } = view.grandTour.request;
+  if (view.airline !== undefined && part === undefined) {
+    // An airline tour: the whole network, flown routes apart from the rest.
+    const routes = view.airline.routes;
+    return {
+      airports: [...byIdent.values()].map((target) => ({
+        ident: target.ident,
+        name: target.name,
+        latitude: target.latitude,
+        longitude: target.longitude,
+      })),
+      legs: [],
+      segments: routes.filter((route) => !route.flown).map((route) => [route.from, route.to]),
+      doneSegments: routes.filter((route) => route.flown).map((route) => [route.from, route.to]),
+      key: `grand-${view.grandTour.id}`,
+    };
+  }
   return {
     airports,
     legs: [],
@@ -583,6 +599,21 @@ function GrandProgress({
   return (
     <div className="grand-progress">
       <h3>{view.grandTour.name}</h3>
+      {view.airline !== undefined && (
+        <>
+          <progress max={Math.max(1, view.airline.total)} value={view.airline.flown} />
+          <p>
+            <strong>
+              {t(CommonKey.grandRoutesFlown, {
+                flown: view.airline.flown,
+                total: view.airline.total,
+                percent: view.airline.percent,
+              })}
+            </strong>{' '}
+            <span className="muted small">{t(CommonKey.grandRoutesFlownHint)}</span>
+          </p>
+        </>
+      )}
       <progress max={Math.max(1, counts.total)} value={counts.visited} />
       <p>
         {t(CommonKey.grandVisited, {

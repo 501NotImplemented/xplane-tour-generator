@@ -29,6 +29,7 @@ import {
   testFlyView,
   recordTestResult,
   withoutTestFlight,
+  flownRoutes,
   visitedAirports,
   type FlightPlace,
   type FlightRecord,
@@ -268,6 +269,7 @@ export class FlightService {
       visited: visitedAirports(entries, flights),
       lastLanding: lastLanding(entries, flights),
       logbookFlights: entries.length,
+      flown: flownRoutes(entries, flights),
     };
   }
 

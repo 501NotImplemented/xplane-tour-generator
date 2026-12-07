@@ -1080,7 +1080,9 @@
     "partMissing": "тур видалено",
     "showPart": "На мапі",
     "openPart": "Відкрити",
-    "defaultName": "Великий тур: {{country}}"
+    "defaultName": "Великий тур: {{country}}",
+    "routesFlown": "Пролетіли {{flown}} з {{total}} маршрутів ({{percent}} %)",
+    "routesFlownHint": "В будь-якому напрямку, у турі чи ні: з вашого бортжурналу й записаних польотів."
   },
   "series": {
     "title": "Серії турів",

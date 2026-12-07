@@ -37,4 +37,24 @@ describe('the grand tour booklet map', () => {
     ]);
     expect(numbers).toEqual([1, null, 2, null]);
   });
+
+  it("draws an airline tour's network, each route flown or not, without part numbers", () => {
+    const view = {
+      start: target('HOME'),
+      targets: ['AAAA', 'BBBB'].map(target),
+      stages: [stage(1, ['HOME', 'AAAA', 'BBBB'])],
+      airline: {
+        total: 2,
+        flown: 1,
+        percent: 50,
+        routes: [
+          { from: 'AAAA', to: 'HOME', flown: true },
+          { from: 'AAAA', to: 'BBBB', flown: false },
+        ],
+      },
+    } as unknown as GrandTourView;
+    const { legs, numbers } = grandMapLegs(view);
+    expect(legs.map((leg) => leg.done)).toEqual([true, false]);
+    expect(numbers).toEqual([null, null]);
+  });
 });
