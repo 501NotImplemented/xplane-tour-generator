@@ -53,7 +53,21 @@ describe('the aircraft profiles', () => {
   });
 
   it('refuses a negative fuel or an empty name', () => {
-    const { id: _id, updatedAt: _at, ...body } = profile('x', 'Baron');
+    const { cruise, climb, descent, ...rest } = profile('x', 'Baron');
+    const body = {
+      name: rest.name,
+      aircraftType: rest.aircraftType,
+      source: rest.source,
+      fileName: rest.fileName,
+      fuelUnit: rest.fuelUnit,
+      jetFuel: rest.jetFuel,
+      usableFuel: rest.usableFuel,
+      taxiFuel: rest.taxiFuel,
+      minRunwayFeet: rest.minRunwayFeet,
+      cruise,
+      climb,
+      descent,
+    };
     expect(AircraftPerformanceSchema.safeParse(body).success).toBe(true);
     expect(AircraftPerformanceSchema.safeParse({ ...body, usableFuel: -1 }).success).toBe(false);
     expect(AircraftPerformanceSchema.safeParse({ ...body, name: ' ' }).success).toBe(false);

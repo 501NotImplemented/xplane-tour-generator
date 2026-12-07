@@ -143,6 +143,11 @@ import {
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import type { AircraftProfileLibrary } from './aircraft-profile-library';
+import type {
+  ImportLnmPerfInput,
+  SaveAircraftProfileInput,
+  AircraftProfileIdInput,
+} from './api-inputs';
 import {
   toGeneratorRequest,
   type CopyTourInput,
@@ -181,9 +186,6 @@ import {
   type PreviewSeriesInput,
   type SeriesIdInput,
   type SeriesTemplateInput,
-  ImportLnmPerfInput,
-  SaveAircraftProfileInput,
-  AircraftProfileIdInput,
 } from './api-inputs';
 import { ApiLimit } from './api.constants';
 import { calculatedRoutes, ProvenanceKind, sourcedAirports, type Provenance } from './provenance';
