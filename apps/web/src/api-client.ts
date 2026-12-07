@@ -29,6 +29,8 @@ import {
   type Sight,
   type SourceSettings,
   type ScoreWeights,
+  type HybridPreview,
+  type HybridSection,
   type ScoreWeightSettings,
   airportAboutPath,
   areaOutlinePath,
@@ -426,6 +428,28 @@ export const api = {
     description?: string,
   ): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', ApiPath.tours, { name, request, rank, description })).tour,
+
+  /** A route joined from pieces of the request's candidates, built and scored by the server. */
+  composeHybrid: async (
+    request: GeneratorRequest,
+    sections: readonly HybridSection[],
+  ): Promise<HybridPreview> =>
+    send<HybridPreview>('POST', ApiPath.generatorHybrid, { request, sections }),
+
+  saveHybridTour: async (
+    name: string,
+    request: GeneratorRequest,
+    sections: readonly HybridSection[],
+    description?: string,
+  ): Promise<Tour> =>
+    (
+      await send<{ tour: Tour }>('POST', ApiPath.tourHybrid, {
+        name,
+        request,
+        sections,
+        description,
+      })
+    ).tour,
 
   updateTour: async (id: string, changes: TourChanges): Promise<Tour> =>
     (await send<{ tour: Tour }>('PATCH', tourPath(id), changes)).tour,

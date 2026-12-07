@@ -29,6 +29,7 @@ export * from './generator/military-airfield';
 export * from './generator/alternates';
 export * from './generator/schedule';
 export * from './generator/test-presets';
+export * from './generator/hybrid';
 export * from './series/series.constants';
 export * from './series/series-types';
 export * from './series/series';

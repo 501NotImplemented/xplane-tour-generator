@@ -40,7 +40,7 @@ import {
   type GeneratorResult,
   type RouteCandidate,
 } from './generator-types';
-import { buildRoute, routeContext } from './route-builder';
+import { buildRoute, routeContext, type RouteContext } from './route-builder';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 
 const Half = 0.5;
@@ -67,6 +67,35 @@ export function generateRoutes(
   request: GeneratorRequest,
   pool: readonly GeneratorAirport[],
 ): GeneratorResult {
+  const planned = planOf(request, pool);
+  if (!('basePlan' in planned)) return planned;
+  const { basePlan, passes } = planned;
+  for (const stopPool of passes) {
+    const candidates = buildCandidates({ ...basePlan, stopPool });
+    if (candidates.length > 0) return { request: basePlan.request, candidates };
+  }
+  return failed(basePlan.request, GeneratorProblem.noRoute);
+}
+
+/**
+ * The context the generator scores its candidates in, for a route made of
+ * them (a hybrid): the same leg range, hubs, weights and alternates.
+ */
+export function generatorContext(
+  request: GeneratorRequest,
+  pool: readonly GeneratorAirport[],
+): RouteContext | undefined {
+  const planned = planOf(request, pool);
+  return 'basePlan' in planned ? contextOf(planned.basePlan) : undefined;
+}
+
+type BasePlan = Omit<Plan, 'stopPool'>;
+
+/** What a request asks of the pool, or why it cannot be planned. */
+function planOf(
+  request: GeneratorRequest,
+  pool: readonly GeneratorAirport[],
+): GeneratorResult | { basePlan: BasePlan; passes: (readonly GeneratorAirport[])[] } {
   const aircraft = AircraftClasses[request.aircraftClass];
   const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
   const departure = byIdent.get(request.departure.toUpperCase());
@@ -127,7 +156,7 @@ export function generateRoutes(
   );
   const alternatePool = usable.filter((airport) => reach(airport, aircraft.diversionNm));
 
-  const basePlan = {
+  const basePlan: BasePlan = {
     request: hub ? { ...request, stops, spokeStops } : withoutSpokeStops({ ...request, stops }),
     spokeStops,
     aircraft,
@@ -141,11 +170,7 @@ export function generateRoutes(
     alternatePool: avoidHubs ? alternatePool.filter((airport) => !isHub(airport)) : alternatePool,
   };
   const passes = avoidHubs ? [regional.filter((airport) => !isHub(airport)), regional] : [regional];
-  for (const stopPool of passes) {
-    const candidates = buildCandidates({ ...basePlan, stopPool });
-    if (candidates.length > 0) return { request: basePlan.request, candidates };
-  }
-  return failed(basePlan.request, GeneratorProblem.noRoute);
+  return { basePlan, passes };
 }
 
 function withoutSpokeStops(request: GeneratorRequest): GeneratorRequest {
@@ -196,7 +221,15 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
     const route = walk(plan, random);
     if (route !== undefined) routes.set(route.map((airport) => airport.ident).join(' '), route);
   }
-  const context = routeContext({
+  const context = contextOf(plan);
+  return [...routes.values()]
+    .map((route) => buildRoute(route, context))
+    .sort((a, b) => b.score.total - a.score.total || identsOf(a).localeCompare(identsOf(b)))
+    .slice(0, wanted);
+}
+
+function contextOf(plan: BasePlan): RouteContext {
+  return routeContext({
     aircraft: plan.aircraft,
     plannedAt: plan.plannedAt,
     legMin: plan.legMin,
@@ -208,10 +241,6 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
     alternatePool: plan.alternatePool,
     scoreWeights: plan.request.scoreWeights,
   });
-  return [...routes.values()]
-    .map((route) => buildRoute(route, context))
-    .sort((a, b) => b.score.total - a.score.total || identsOf(a).localeCompare(identsOf(b)))
-    .slice(0, wanted);
 }
 
 function identsOf(candidate: RouteCandidate): string {

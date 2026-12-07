@@ -35,6 +35,11 @@ section becomes the notes of the GitHub release.
   scenery, small airfields, alternates, spread and daylight count when
   candidates are ordered; 0 turns a part off. Surprise Me uses them, the
   API and MCP take them per request, and a saved tour keeps its weights.
+- Hybrid Tour Builder: join pieces of the candidates of one run (for
+  example the start of one, the middle of another and the end of a third)
+  into a route that is checked and scored like them, compared with the
+  candidates it came from, and saved as a tour. Earlier runs of the
+  session can be brought back from a list.
 - "Check the frame rate" under the map legend: moves the map over the
   densest airports for about ten seconds and reports the frames a second
   against the target of 50.

@@ -51,6 +51,8 @@ import {
   defaultTourDescription,
   defaultTourName,
 } from './generator-form';
+import { HybridBuilder } from './HybridBuilder';
+import { runKey, withRun } from './hybrid-view';
 import { LegTable } from './LegTable';
 import { formatUtc, tourDescription } from './route-description';
 import type { DrawnRoute } from './map/route-layers';
@@ -78,6 +80,8 @@ export function GeneratorCard({
   const [form, setForm] = useState<GeneratorForm>(DefaultGeneratorForm);
   const [preset, setPreset] = useState<TestPresetId | ''>('');
   const [result, setResult] = useState<GeneratorResult>();
+  // Runs of this session, newest first, to go back to (candidate history).
+  const [runs, setRuns] = useState<GeneratorResult[]>([]);
   // Kept here, not taken from the map: the map also shows opened tours.
   const [chosen, setChosen] = useState(0);
   const [busy, setBusy] = useState(false);
@@ -132,6 +136,7 @@ export function GeneratorCard({
         toRequestBody(request, departure?.isoCountry, visited, preferred),
       );
       setResult(next);
+      setRuns((current) => withRun(current, next));
       setChosen(0);
       onSelect(shownCandidate(next.candidates[0], next.request));
       // The routes come below the form: bring the best one into view.
@@ -168,6 +173,7 @@ export function GeneratorCard({
       setForm(withRequest(form, next.request));
       setPreset('');
       setResult(next);
+      setRuns((current) => withRun(current, next));
       setChosen(0);
       onSelect(shownCandidate(next.candidates[0], next.request));
       requestAnimationFrame(() =>
@@ -405,6 +411,35 @@ export function GeneratorCard({
       </form>
 
       <div ref={results} className="generator-results" />
+      {runs.length > 1 && result && (
+        <label className="generator-runs">
+          {t(CommonKey.generatorRunsTitle)}{' '}
+          <select
+            value={runKey(result)}
+            onChange={(event) => {
+              const run = runs.find((entry) => runKey(entry) === event.target.value);
+              if (run === undefined) return;
+              setResult(run);
+              setChosen(0);
+              onSelect(shownCandidate(run.candidates[0], run.request));
+            }}
+          >
+            {!runs.some((entry) => runKey(entry) === runKey(result)) && (
+              <option value={runKey(result)}>—</option>
+            )}
+            {runs.map((run) => (
+              <option key={runKey(run)} value={runKey(run)}>
+                {t(CommonKey.generatorRunsItem, {
+                  route: (run.candidates[0]?.airports ?? [])
+                    .map((airport) => airport.ident)
+                    .join(' '),
+                  seed: run.request.seed,
+                })}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       {error && <p className="error">{t(CommonKey.generatorFailed, { error })}</p>}
       {result?.problem && <p className="error">{t(problemKey(result.problem))}</p>}
       {result && (
@@ -445,6 +480,15 @@ export function GeneratorCard({
             />
           ))}
         </ol>
+      )}
+      {result && result.candidates.length > 1 && (
+        <HybridBuilder
+          // A new run starts the pieces afresh.
+          key={runKey(result)}
+          result={result}
+          onShow={onSelect}
+          onSaved={onSaved}
+        />
       )}
     </section>
   );

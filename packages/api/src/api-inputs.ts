@@ -11,6 +11,7 @@ import {
   CoverFormat,
   GeneratorLimit,
   GrandTourLimit,
+  HybridLimit,
   PlanFileMaxBytes,
   anyScorePartOn,
   RouteTopology,
@@ -299,6 +300,44 @@ export const SaveTourInput = z.object({
   tags: Tags.optional(),
 });
 export type SaveTourInput = z.output<typeof SaveTourInput>;
+
+// --- hybrid tours --------------------------------------------------------------
+
+const AirportIndex = z.number().int().min(0).max(TourLimit.maxStops);
+
+export const HybridSectionSchema = z
+  .object({
+    rank: z
+      .number()
+      .int()
+      .min(1)
+      .max(GeneratorLimit.maxCandidates)
+      .describe('The candidate: 1 is the first one returned'),
+    from: AirportIndex.describe(
+      "Index of the piece's first airport in the candidate (0 is the departure)",
+    ),
+    to: AirportIndex.describe("Index of the piece's last airport in the candidate"),
+  })
+  .refine((section) => section.to > section.from, 'to must come after from');
+
+export const ComposeHybridInput = z.object({
+  request: CompleteGeneratorRequest.describe(
+    'The request exactly as generate_candidates returned it (with its seed and plannedAt)',
+  ),
+  sections: z
+    .array(HybridSectionSchema)
+    .min(1)
+    .max(HybridLimit.maxSections)
+    .describe('Pieces of the candidates, joined in this order'),
+});
+export type ComposeHybridInput = z.output<typeof ComposeHybridInput>;
+
+export const SaveHybridTourInput = ComposeHybridInput.extend({
+  name: TourName.describe('Name of the tour'),
+  description: z.string().max(TourLimit.maxDescriptionLength).optional(),
+  tags: Tags.optional(),
+});
+export type SaveHybridTourInput = z.output<typeof SaveHybridTourInput>;
 
 export const ListToursInput = z.object({
   query: z
