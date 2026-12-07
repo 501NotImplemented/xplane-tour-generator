@@ -5,20 +5,11 @@
  * machine's IPv4 addresses on the home network.
  */
 import { networkInterfaces } from 'node:os';
-import type { CompanionPairing, PairingCode } from './companion-pairing';
+import type { CompanionStatus } from '@xtour/core';
+import type { CompanionPairing } from './companion-pairing';
 import type { CompanionServer } from './companion-server';
 
-export interface CompanionStatus {
-  readonly enabled: boolean;
-  readonly running: boolean;
-  readonly port: number;
-  /** Where the tablet opens the page. */
-  readonly urls: readonly string[];
-  readonly code: PairingCode | null;
-  readonly devices: number;
-  /** Why the listener did not start (the port taken…). */
-  readonly error: string | null;
-}
+export type { CompanionStatus };
 
 export interface CompanionControl {
   status(): CompanionStatus;

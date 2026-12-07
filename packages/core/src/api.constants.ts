@@ -115,6 +115,12 @@ export const ApiPath = {
   flights: '/api/flights',
   flight: '/api/flights/:id',
   pilotHistory: '/api/pilot/history',
+  /** GET: the companion's state; PUT {enabled}: turn it on or off. */
+  companion: '/api/companion',
+  /** POST: a new pairing code. */
+  companionCode: '/api/companion/code',
+  /** POST: forget every paired device. */
+  companionForget: '/api/companion/forget',
 } as const;
 
 /** Path of one tour, or of an operation on it (`ApiPath.tourEdits`, …). */
@@ -173,6 +179,19 @@ export function areaOutlinePath(code: string): string {
 /** Which outside sources the user has set up (`ApiPath.settingsSources`). */
 export interface SourceSettings {
   readonly openAipKey: boolean;
+}
+
+/** The second-screen companion as the app shows it (`ApiPath.companion`). */
+export interface CompanionStatus {
+  readonly enabled: boolean;
+  readonly running: boolean;
+  readonly port: number;
+  /** Where the tablet opens the page. */
+  readonly urls: readonly string[];
+  readonly code: { readonly code: string; readonly expiresAt: string } | null;
+  readonly devices: number;
+  /** Why the listener did not start (the port taken…). */
+  readonly error: string | null;
 }
 
 /** The user's score weights (`ApiPath.settingsScoreWeights`); {} is balanced. */

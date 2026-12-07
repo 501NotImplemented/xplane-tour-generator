@@ -18,6 +18,7 @@ import { existsSync } from 'node:fs';
 import os from 'node:os';
 import {
   AirportDatabaseState,
+  companionState,
   Application,
   CommonKey,
   FlightFormat,
@@ -66,6 +67,10 @@ import {
   XPlaneLogbookReader,
 } from '@xtour/platform';
 import { bookletPrinter } from './booklet-printer';
+import { CompanionPairing } from './companion/companion-pairing';
+import { CompanionServer } from './companion/companion-server';
+import { companionPage } from './companion/companion-page';
+import { companionControl } from './companion/companion-control';
 import path from 'node:path';
 import { NavdataService } from '@xtour/data';
 import { AirportDatabaseService } from './airports/airport-database-service';
@@ -335,6 +340,39 @@ async function main(): Promise<void> {
       : undefined;
 
   const areaOutlines = new AreaOutlines(assets.areas);
+  const metars = metarLookup(fetchJson);
+
+  // The second-screen companion: its own listener on the home network,
+  // only while it is on (plan, section 22.1, item 2).
+  const companionPairing = new CompanionPairing();
+  const companionServer = new CompanionServer({
+    pairing: companionPairing,
+    page: () =>
+      companionPage(
+        (key) => locales.translate(settings.ui.language, I18nNamespace.common, key),
+        settings.ui.language,
+      ),
+    state: async () => {
+      const status = flightService.status();
+      const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
+      const airport = (ident: string) => airports.airport(ident);
+      const view = companionState({ tour, status, airport, metar: null, now: new Date() });
+      const destination = view.current?.to.ident;
+      const known = destination === undefined ? undefined : airports.airport(destination);
+      if (known === undefined || destination === undefined) return view;
+      const metar = await metars([known]).catch(() => undefined);
+      return { ...view, metar: metar?.[destination] ?? null };
+    },
+  });
+  const companion = companionControl({
+    pairing: companionPairing,
+    server: companionServer,
+    settings: () => settings.companion,
+    saveEnabled: async (enabled) => {
+      settings = { ...settings, companion: { ...settings.companion, enabled } };
+      await settingsStore.save(settings);
+    },
+  });
   const server = await createHttpServer({
     logger,
     guard: new RequestGuard(sessionToken, portOf),
@@ -383,7 +421,8 @@ async function main(): Promise<void> {
       workDirectory: os.tmpdir(),
       logger,
     }),
-    metars: metarLookup(fetchJson),
+    metars,
+    companion,
     legSights: legSightsLookup({
       fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),
       store: folderSightStore(path.join(directories.data, FileName.sights)),
@@ -440,6 +479,14 @@ async function main(): Promise<void> {
     );
   }
 
+  await companion.startIfEnabled();
+  const companionStatus = companion.status();
+  if (companionStatus.error !== null) {
+    logger.error({ error: companionStatus.error }, 'companion could not start');
+  } else if (companionStatus.running) {
+    logger.info({ urls: companionStatus.urls }, 'companion listening');
+  }
+
   let stopping = false;
   const stop = async (reason: string): Promise<void> => {
     if (stopping) return;
@@ -450,6 +497,7 @@ async function main(): Promise<void> {
     flightService.connectionLost();
     await flightService.settled();
     await pluginLink.close();
+    await companionServer.stop().catch(() => undefined);
     await server.close();
     airports.close();
     await instanceFile.removeIfOwnedBy(process.pid);

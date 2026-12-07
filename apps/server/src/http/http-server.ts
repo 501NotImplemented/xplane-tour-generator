@@ -61,6 +61,8 @@ import { registerTourRoutes } from './tour-routes';
 import { registerCatalogRoutes } from './catalog-routes';
 import { registerXPlaneRoutes } from './xplane-routes';
 import { registerFlightRoutes } from './flight-routes';
+import { registerCompanionRoutes } from './companion-routes';
+import type { CompanionControl } from '../companion/companion-control';
 import type { FlightService } from '../flight/flight-service';
 import type { XPlaneService } from '../xplane/xplane-service';
 
@@ -149,6 +151,8 @@ export interface HttpServerServices {
     /** {} goes back to balanced. */
     readonly set: (weights: ScoreWeights) => Promise<void>;
   };
+  /** The second-screen companion; absent: not offered. */
+  readonly companion?: CompanionControl;
   /** The user's keys of outside sources; absent: not offered. */
   readonly sources?: {
     readonly settings: () => SourceSettings;
@@ -503,6 +507,7 @@ export async function createHttpServer(services: HttpServerServices) {
   registerTourRoutes(app, api);
   if (services.xplane !== undefined) registerXPlaneRoutes(app, services.xplane);
   if (services.flights !== undefined) registerFlightRoutes(app, services.flights);
+  if (services.companion !== undefined) registerCompanionRoutes(app, services.companion);
   const catalogs = services.catalogs;
   const library = services.tours;
   if (catalogs !== undefined && library !== undefined) {
