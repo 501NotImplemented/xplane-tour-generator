@@ -61,6 +61,13 @@ section becomes the notes of the GitHub release.
   says what a ferry plan still needs. API `/api/aircraft-profiles`;
   MCP tools `list_aircraft_profiles`, `import_aircraft_profile`,
   `save_aircraft_profile`, `remove_aircraft_profile`.
+- Ferry flight planner: legs from departure to destination that each fit
+  the profile's fuel with taxi fuel, a 45-minute final reserve and 10 %
+  contingency (both changeable); fewest stops, then shortest. Stops
+  prefer paved runways at controlled airports or airports of entry, each
+  marked "fuel not verified"; every leg lists alternates within the
+  reserve's reach and its flying day (overnight stops after 8 flying
+  hours, changeable). API `POST /api/ferry/plan`, MCP tool `plan_ferry`.
 
 ## 0.2.0
 

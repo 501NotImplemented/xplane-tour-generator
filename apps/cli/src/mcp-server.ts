@@ -52,6 +52,7 @@ import {
   type HybridResult,
   type SeriesPreview,
   SaveAircraftProfileInput,
+  PlanFerryInput,
   AircraftProfileIdInput,
   MaxLnmPerfLength,
   type TourApi,
@@ -672,6 +673,29 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: true },
     },
     (input) => answerLater(async () => api.removeAircraftProfile(input)),
+  );
+
+  server.registerTool(
+    ToolName.planFerry,
+    {
+      title: 'Plan a ferry flight',
+      description:
+        "A ferry flight from departure to destination for one of the pilot's aircraft profiles: " +
+        'legs that each fit the usable fuel with taxi fuel, a final reserve (default 45 min at ' +
+        'cruise fuel flow) and a contingency (default 10 % of the trip fuel); the fewest stops, ' +
+        'then the shortest way. Stops prefer paved runways at large or medium airports or ' +
+        'airports of entry; fuel at a stop is never verified, so say so. Each leg has up to 3 ' +
+        "alternates within the reserve's reach (an empty list is a warning), its fuel figures " +
+        "in the profile's unit and its flying day; the legs are split into days by crewDayHours. " +
+        'Still air and cruise speed throughout. Warnings: no-alternate, other-stop (not a ' +
+        'preferred stop), customs-missing, customs-not-covered. If the profile lacks a value the ' +
+        'call fails with bad-performance: ask the pilot for it, never guess. Example: a Baron ' +
+        'from Wick (EGPC) to Goose Bay (CYYR): {"departure":"EGPC","destination":"CYYR",' +
+        '"profileId":"<id>","aircraftClass":"light-piston"}.',
+      inputSchema: PlanFerryInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.planFerry(input)),
   );
 
   server.registerTool(

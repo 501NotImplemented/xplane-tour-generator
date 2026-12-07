@@ -44,6 +44,7 @@ import {
   UpdateTourInput,
   type TourApi,
   SaveAircraftProfileInput,
+  PlanFerryInput,
   ImportLnmPerfInput,
   AircraftProfileIdInput,
 } from '@xtour/api';
@@ -361,6 +362,14 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       ImportLnmPerfInput,
       (request) => request.body,
       (input) => api.importLnmPerf(input),
+    ),
+  );
+  app.post(
+    ApiPath.ferryPlan,
+    handle(
+      PlanFerryInput,
+      (request) => request.body,
+      (input) => api.planFerry(input),
     ),
   );
   app.delete(

@@ -89,6 +89,65 @@ describe('MCP server', () => {
     ]);
   });
 
+  it('plans a ferry flight within range plus reserve, and refuses a missing value', async () => {
+    const client = await connect();
+    const unset = { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null };
+    const profile = {
+      name: 'Cub',
+      aircraftType: 'J3',
+      source: 'manual',
+      fileName: null,
+      fuelUnit: 'lbs',
+      jetFuel: false,
+      usableFuel: 150,
+      taxiFuel: 10,
+      cruise: { speedKts: 120, fuelFlowPerHour: 60 },
+      climb: unset,
+      descent: unset,
+      minRunwayFeet: null,
+    };
+    const saved = JSON.parse(
+      text(await client.callTool({ name: ToolName.saveAircraftProfile, arguments: { profile } })),
+    ) as { id: string };
+    const plan = JSON.parse(
+      text(
+        await client.callTool({
+          name: ToolName.planFerry,
+          arguments: {
+            departure: 'G00',
+            destination: 'G99',
+            profileId: saved.id,
+            aircraftClass: 'light-piston',
+          },
+        }),
+      ),
+    ) as {
+      rangeNm: number;
+      legs: { distanceNm: number; alternates: unknown[] }[];
+      stops: { stopClass: string; fuelVerified: boolean }[];
+    };
+    expect(plan.legs.length).toBeGreaterThan(1);
+    expect(plan.legs.every((leg) => leg.distanceNm <= plan.rangeNm)).toBe(true);
+    expect(plan.legs.every((leg) => leg.alternates.length > 0)).toBe(true);
+    expect(plan.stops.every((stop) => stop.stopClass === 'other' && !stop.fuelVerified)).toBe(true);
+
+    const lacking = await client.callTool({
+      name: ToolName.saveAircraftProfile,
+      arguments: { profile: { ...profile, usableFuel: null } },
+    });
+    const refused = await client.callTool({
+      name: ToolName.planFerry,
+      arguments: {
+        departure: 'G00',
+        destination: 'G99',
+        profileId: (JSON.parse(text(lacking)) as { id: string }).id,
+        aircraftClass: 'light-piston',
+      },
+    });
+    expect(refused.isError).toBe(true);
+    expect(text(refused)).toContain('usableFuel');
+  });
+
   it('offers every tool of the plan with its input schema', async () => {
     const client = await connect();
     const { tools } = await client.listTools();
