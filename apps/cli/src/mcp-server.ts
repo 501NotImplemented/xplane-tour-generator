@@ -22,6 +22,7 @@ import {
   GrandTourIdInput,
   AddEventInput,
   EventIdInput,
+  PlanFlyInInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -534,6 +535,21 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: { ...writing, destructiveHint: true },
     },
     (input) => answerLater(async () => api.removeEvent(input)),
+  );
+
+  server.registerTool(
+    ToolName.planFlyIn,
+    {
+      title: 'Plan a fly-in group',
+      description:
+        'One event tour from each base (2 to 10) to the same event: the request of ' +
+        'generate_candidates with the event and its airport as the destination; each base ' +
+        'replaces the departure. The best route from each is saved with the tag ' +
+        '"fly-in: <event>"; bases that give no route are listed with the reason.',
+      inputSchema: PlanFlyInInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => api.planFlyIn(input)),
   );
 
   server.registerTool(

@@ -24,6 +24,7 @@ import {
 } from '@xtour/core';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { EventPicker } from './EventPicker';
+import { FlyInGroup } from './FlyInGroup';
 import { api } from './api-client';
 import {
   PersonalFeatures,
@@ -331,6 +332,7 @@ export function GeneratorCard({
                 onChange={(event) => update({ eventUrl: event.target.value })}
               />
             </label>
+            <FlyInGroup form={form} />
           </details>
         )}
         <label>

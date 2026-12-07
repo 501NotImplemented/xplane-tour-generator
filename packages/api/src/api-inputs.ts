@@ -789,5 +789,22 @@ export const AddEventInput = z
   );
 export type AddEventInput = z.output<typeof AddEventInput>;
 
+/**
+ * A fly-in group (plan, section 3.9): one tour from each base to the same
+ * event, from the same request; the tours share a tag.
+ */
+export const PlanFlyInInput = z.object({
+  bases: z
+    .array(Ident)
+    .min(ApiLimit.minFlyInBases)
+    .max(ApiLimit.maxFlyInBases)
+    .describe('The departure airport of each tour, each once'),
+  request: GenerateCandidatesInput.describe(
+    'The point-to-point request with the event and its airport as the destination; ' +
+      'its departure is replaced by each base',
+  ),
+});
+export type PlanFlyInInput = z.output<typeof PlanFlyInInput>;
+
 export const EventIdInput = z.object({ id: TourId.describe("The pilot's own event") });
 export type EventIdInput = z.output<typeof EventIdInput>;

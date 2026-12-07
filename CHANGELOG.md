@@ -91,6 +91,9 @@ section becomes the notes of the GitHub release.
 - The booklet of an event tour names the event on the cover with its
   days and when the last leg lands, and says when the tour lands after
   the event.
+- Fly-in groups: the same event tour from 2 to 10 bases, one tour each,
+  saved with the tag "fly-in: <event>" (Fly to an event → Fly-in group;
+  API `/api/fly-in`, MCP tool `plan_fly_in`).
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

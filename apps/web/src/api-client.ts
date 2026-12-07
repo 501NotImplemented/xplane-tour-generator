@@ -571,6 +571,16 @@ export const api = {
   removeEvent: async (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.eventCatalogOne.replace(':id', encodeURIComponent(id))),
 
+  /** A fly-in group: one event tour from each base. */
+  planFlyIn: async (
+    bases: readonly string[],
+    request: GeneratorRequestInput,
+  ): Promise<{
+    tag: string;
+    tours: { base: string; tourId: string; name: string }[];
+    failed: { base: string; reason: string }[];
+  }> => send('POST', ApiPath.flyIn, { bases, request }),
+
   // Tour series (plan, section 13).
   previewSeries: async (template: SeriesTemplateBody, count: number): Promise<SeriesPreview> =>
     send('POST', ApiPath.seriesPreview, { ...template, count }),

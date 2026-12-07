@@ -21,6 +21,7 @@ import {
 import type { AirportSource } from '../airport-source';
 import {
   AddEventInput,
+  PlanFlyInInput,
   ComposeHybridInput,
   GenerateCandidatesInput,
   GrandTourRequestInput,
@@ -250,6 +251,45 @@ describe('tour API', () => {
         otherRequests: [{ ...other.request, aircraftClass: AircraftClassId.stol }],
       }),
     ).toThrow(expect.objectContaining({ code: ApiErrorCode.badHybrid }));
+  });
+
+  it('plans a fly-in group: one event tour from each base, sharing a tag', async () => {
+    const { api, library } = await withLibrary();
+    const input = PlanFlyInInput.parse({
+      bases: ['g00', 'G09', 'g00', 'G99', 'NOPE'],
+      request: {
+        topology: RouteTopology.pointToPoint,
+        departure: 'G00',
+        destination: 'G99',
+        stops: 4,
+        aircraftClass: AircraftClassId.lightPiston,
+        seed: 3,
+        event: {
+          name: 'Grid fly-in',
+          url: null,
+          startDate: '2027-07-20',
+          endDate: '2027-07-26',
+        },
+      },
+    });
+    const result = await api.planFlyIn(input);
+    expect(result.tag).toBe('fly-in: Grid fly-in');
+    expect(result.tours.map((tour) => tour.base)).toEqual(['G00', 'G09']);
+    expect(result.failed.map((entry) => entry.base)).toEqual(['G99', 'NOPE']);
+    for (const { tourId } of result.tours) {
+      const tour = present(await library.get(tourId));
+      expect(tour.tags).toEqual(['fly-in: Grid fly-in']);
+      expect(tour.type).toBe('event-destination');
+      expect(present(tour.stops.at(-1)).ident).toBe('G99');
+      expect(Date.parse(present(tour.legs.at(-1)).arriveAt)).toBeLessThan(
+        Date.parse('2027-07-20T00:00:00Z'),
+      );
+    }
+    await expect(
+      api.planFlyIn(
+        PlanFlyInInput.parse({ ...input, request: { ...input.request, event: undefined } }),
+      ),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badEvent });
   });
 
   it('plans an event tour to land before the event opens, and saves it as one', async () => {

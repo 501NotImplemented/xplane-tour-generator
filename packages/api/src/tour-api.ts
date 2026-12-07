@@ -88,6 +88,7 @@ import {
   SeriesErrorCode,
   SeriesFormat,
   SeriesLimit,
+  RouteTopology,
   TourLimit,
   grandTourProgress,
   grandTourTargets,
@@ -143,6 +144,7 @@ import {
   type AddToSeriesInput,
   type ApplySeriesRulesInput,
   type AddEventInput,
+  type PlanFlyInInput,
   type EventIdInput,
   type CreateSeriesInput,
   type MoreSeriesInput,
@@ -295,6 +297,17 @@ export interface GetAlternatesResult extends WithProvenance {
   /** Magnetic variation at the airport, degrees east. */
   readonly variation: number;
   readonly alternates: readonly Alternate[];
+}
+
+/** A fly-in group: the tours saved, and the bases that gave none. */
+export interface FlyInResult {
+  readonly tag: string;
+  readonly tours: readonly {
+    readonly base: string;
+    readonly tourId: string;
+    readonly name: string;
+  }[];
+  readonly failed: readonly { readonly base: string; readonly reason: string }[];
 }
 
 export interface TourResult {
@@ -1179,6 +1192,59 @@ export class TourApi {
     }
     await library.save(own.filter((event) => event.id !== input.id));
     return { id: input.id, movedToTrash: false };
+  }
+
+  /**
+   * A fly-in group: the same event tour from each base, saved as tours
+   * that share the tag `fly-in: <event>`. A base that gives no route is
+   * reported, the others are kept.
+   */
+  async planFlyIn(input: PlanFlyInInput): Promise<FlyInResult> {
+    const { event, destination } = input.request;
+    if (event === undefined || destination === undefined) {
+      throw new ApiError(
+        ApiErrorCode.badEvent,
+        'A fly-in group needs the event and its airport as the destination.',
+      );
+    }
+    const bases = [...new Set(input.bases.map((base) => base.trim().toUpperCase()))];
+    const target = destination.trim().toUpperCase();
+    const name = cleanText(event.name);
+    const tag = `fly-in: ${name}`.slice(0, TourLimit.maxTagLength);
+    const tours: FlyInResult['tours'][number][] = [];
+    const failed: FlyInResult['failed'][number][] = [];
+    for (const base of bases) {
+      if (base === target) {
+        failed.push({ base, reason: 'The base is the event airport.' });
+        continue;
+      }
+      try {
+        const result = this.generateCandidates({
+          ...input.request,
+          topology: RouteTopology.pointToPoint,
+          departure: base,
+        });
+        const best = result.candidates[0];
+        if (best === undefined) {
+          failed.push({ base, reason: result.problem ?? 'No route.' });
+          continue;
+        }
+        const library = this.library();
+        const tour = tourFromCandidate(best, result.request, 1, {
+          id: this.newId(),
+          name: `${name} from ${base}`.slice(0, TourLimit.maxNameLength),
+          now: this.now(),
+          provenance: this.tourProvenance(),
+          tags: [tag],
+        });
+        await library.create(await this.ifrIfInstrument(tour));
+        tours.push({ base, tourId: tour.id, name: tour.name });
+      } catch (error) {
+        if (!(error instanceof ApiError) || error.code === ApiErrorCode.noTourStore) throw error;
+        failed.push({ base, reason: error.message });
+      }
+    }
+    return { tag, tours, failed };
   }
 
   private eventLibrary(): EventLibrary {

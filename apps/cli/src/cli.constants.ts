@@ -43,6 +43,7 @@ export const ToolName = {
   listEvents: 'list_events',
   addEvent: 'add_event',
   removeEvent: 'remove_event',
+  planFlyIn: 'plan_fly_in',
   exportSeries: 'export_series',
   planIfrRoutes: 'plan_ifr_routes',
   clearIfrRoutes: 'clear_ifr_routes',

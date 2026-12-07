@@ -87,6 +87,8 @@ export const ApiPath = {
   eventCatalog: '/api/event-catalog',
   /** DELETE: an own event. */
   eventCatalogOne: '/api/event-catalog/:id',
+  /** POST: a fly-in group, one event tour from each base. */
+  flyIn: '/api/fly-in',
   series: '/api/series',
   seriesPreview: '/api/series/preview',
   seriesOne: '/api/series/:id',
