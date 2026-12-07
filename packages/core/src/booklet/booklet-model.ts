@@ -8,7 +8,12 @@
  * found, at most 5, so the reader can see why a leg scores what it does.
  */
 import type { AircraftClass } from '../generator/generator.constants';
-import { AircraftClasses, RunwaySurfaces } from '../generator/generator.constants';
+import {
+  AircraftClasses,
+  RunwayKindName,
+  RunwaySurfaces,
+  runwayKindsOf,
+} from '../generator/generator.constants';
 import type { RouteLeg } from '../generator/generator-types';
 import { legMinutes } from '../generator/schedule';
 import type { Tour } from '../tour/tour-types';
@@ -56,7 +61,6 @@ export const BookletThresholds = {
 } as const;
 
 const Paved: readonly string[] = RunwaySurfaces.paved;
-const LandRunway = 'land';
 
 /** The longest runway the class can use, or undefined. */
 export function bestRunway(
@@ -65,7 +69,7 @@ export function bestRunway(
 ): BookletRunway | undefined {
   const usable = airport.runways.filter(
     (runway) =>
-      runway.kind === LandRunway &&
+      (runwayKindsOf(profile) as readonly string[]).includes(runway.kind) &&
       profile.surfaces.includes(runway.surface as never) &&
       runway.lengthMeters >= profile.minRunwayMeters,
   );
@@ -91,7 +95,9 @@ export function legFactors(
     else {
       if (runway.lengthMeters < profile.minRunwayMeters * BookletThresholds.shortRunwayMargin)
         factors.push(DifficultyFactor.shortRunway);
-      if (!Paved.includes(runway.surface)) factors.push(DifficultyFactor.unpavedRunway);
+      // Water and helipads are what a seaplane or a helicopter is made for.
+      if (runway.kind === RunwayKindName.land && !Paved.includes(runway.surface))
+        factors.push(DifficultyFactor.unpavedRunway);
     }
     if ((destination.elevationFeet ?? 0) >= BookletThresholds.highFieldFeet)
       factors.push(DifficultyFactor.highField);

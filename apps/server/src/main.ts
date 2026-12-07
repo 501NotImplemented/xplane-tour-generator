@@ -522,6 +522,10 @@ const TestTourKeys: Readonly<Record<TestPresetId, { name: CommonKey; description
     name: CommonKey.generatorPresetAlaska,
     description: CommonKey.testTourAlaska,
   },
+  [TestPresetId.alaskaFloats]: {
+    name: CommonKey.generatorPresetAlaskaFloats,
+    description: CommonKey.testTourAlaskaFloats,
+  },
   [TestPresetId.ukraine]: {
     name: CommonKey.generatorPresetUkraine,
     description: CommonKey.testTourUkraine,

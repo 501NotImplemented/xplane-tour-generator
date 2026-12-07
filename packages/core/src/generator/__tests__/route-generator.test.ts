@@ -65,6 +65,29 @@ function present<T>(value: T | undefined): T {
 }
 
 describe('route generator', () => {
+  it('flies a seaplane from lake to lake, past the land strips between them', () => {
+    const lakes = grid().map((airport, index) =>
+      index % 3 === 0
+        ? {
+            ...airport,
+            kind: 'seaplane-base',
+            runways: [{ lengthMeters: 1000, surface: 'water', kind: 'water' as const }],
+          }
+        : airport,
+    );
+    const base = lakes.find((airport) => airport.kind === 'seaplane-base');
+    const result = generateRoutes(
+      { ...loop, departure: base?.ident ?? '', aircraftClass: AircraftClassId.seaplane },
+      lakes,
+    );
+    expect(result.problem).toBeUndefined();
+    expect(result.candidates.length).toBeGreaterThan(0);
+    const kinds = new Map(lakes.map((airport) => [airport.ident, airport.kind]));
+    for (const candidate of result.candidates) {
+      for (const stop of candidate.airports) expect(kinds.get(stop.ident)).toBe('seaplane-base');
+    }
+  });
+
   it('gives the same candidates for the same seed', () => {
     const pool = grid();
     expect(idents(generateRoutes(loop, pool))).toEqual(idents(generateRoutes(loop, pool)));

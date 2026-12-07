@@ -191,14 +191,19 @@ export class AirportDatabase {
     const runways = new Map<number, GeneratorRunway[]>();
     const runwayRows = this.database
       .prepare(
-        `SELECT r.airport_id, r.length_m, r.surface FROM runways r
+        `SELECT r.airport_id, r.length_m, r.surface, r.kind FROM runways r
          JOIN airports a ON a.id = r.airport_id
-         WHERE a.effective = 1 AND a.kind = 'land' AND r.kind = 'land'`,
+         WHERE a.effective = 1`,
       )
-      .all() as unknown as { airport_id: number; length_m: number; surface: string }[];
+      .all() as unknown as {
+      airport_id: number;
+      length_m: number;
+      surface: string;
+      kind: RunwayKind;
+    }[];
     for (const row of runwayRows) {
       const list = runways.get(row.airport_id) ?? [];
-      list.push({ lengthMeters: row.length_m, surface: row.surface });
+      list.push({ lengthMeters: row.length_m, surface: row.surface, kind: row.kind });
       runways.set(row.airport_id, list);
     }
     const rows = this.database
@@ -208,7 +213,7 @@ export class AirportDatabase {
                 coalesce(o.scheduled_service, 0) AS scheduled_service,
                 o.name AS ourairports_name, o.keywords, o.iso_region
          FROM airports a LEFT JOIN ourairports o ON o.id = a.ourairports_id
-         WHERE a.effective = 1 AND a.kind = 'land'`,
+         WHERE a.effective = 1`,
       )
       .all() as unknown as PoolRow[];
     return rows.map((row) => ({

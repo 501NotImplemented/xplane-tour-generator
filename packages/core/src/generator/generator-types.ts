@@ -4,12 +4,19 @@
  * and writes candidates: routes with their legs, alternates, warnings and a
  * score that shows its parts.
  */
-import type { AircraftClassId, RouteTopology, StopSurface } from './generator.constants';
+import type {
+  AircraftClassId,
+  RouteTopology,
+  RunwayKindName,
+  StopSurface,
+} from './generator.constants';
 
 export interface GeneratorRunway {
   readonly lengthMeters: number;
   /** apt.dat surface: asphalt, concrete, grass, dirt, gravel, water, ... */
   readonly surface: string;
+  /** land, water or helipad; absent: land. */
+  readonly kind?: RunwayKindName;
 }
 
 export interface GeneratorAirport {
@@ -35,7 +42,7 @@ export interface GeneratorAirport {
   readonly military: boolean;
   /** Field elevation from apt.dat, feet (for flight plans). */
   readonly elevationFeet?: number;
-  /** Land and water runways; helipads left out. */
+  /** Land and water runways and helipads. */
   readonly runways: readonly GeneratorRunway[];
 }
 

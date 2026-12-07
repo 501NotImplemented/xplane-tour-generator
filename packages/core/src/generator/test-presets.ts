@@ -1,5 +1,5 @@
 /**
- * The three test tours of the MVP (plan, section 4, "Test tour presets"):
+ * The test tours of the MVP, and the float-plane variant of Phase 5 (plan, section 4, "Test tour presets"):
  * fixed region, constraints, seed and planned time, so they serve both as
  * demos and as reproducible regression cases.
  */
@@ -8,6 +8,8 @@ import type { GeneratorRequestInput } from './generator-types';
 
 export const TestPresetId = {
   alaska: 'alaska',
+  /** The Phase 5 float-plane variant: water runways only. */
+  alaskaFloats: 'alaska-floats',
   ukraine: 'ukraine',
   germany: 'germany',
 } as const;
@@ -33,6 +35,21 @@ export const TestPresets: readonly TestPreset[] = [
       countries: ['US'],
       seed: 'alaska',
       plannedAt: '2027-01-15T18:30:00.000Z',
+    },
+    simulationOnly: false,
+  },
+  {
+    id: TestPresetId.alaskaFloats,
+    // Lakes and rivers around Anchorage from Lake Hood, in July: in January
+    // the lakes are frozen (09:00 local).
+    request: {
+      topology: RouteTopology.radialLoop,
+      departure: 'PALH',
+      stops: 4,
+      aircraftClass: AircraftClassId.seaplane,
+      countries: ['US'],
+      seed: 'alaska-floats',
+      plannedAt: '2027-07-15T17:00:00.000Z',
     },
     simulationOnly: false,
   },

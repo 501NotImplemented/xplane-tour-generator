@@ -19,6 +19,8 @@ export const IfrCeilingFeet: Readonly<Record<AircraftClassId, number>> = {
   [AircraftClassId.turboprop]: 25_000,
   [AircraftClassId.regionalTurboprop]: 25_000,
   [AircraftClassId.jet]: 39_000,
+  [AircraftClassId.seaplane]: 10_000,
+  [AircraftClassId.helicopter]: 8000,
 };
 
 const Thousand = 1000;

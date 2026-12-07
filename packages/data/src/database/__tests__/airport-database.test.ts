@@ -399,18 +399,19 @@ describe('AirportDatabase', () => {
       expect(db.search('XBIG', { kinds: ['heliport'] })).toEqual([]);
     });
 
-    it('give the generator land airports with their land runways only', () => {
+    it('give the generator every airport, seaplane bases and heliports too, runways with their kind', () => {
       const db = openDatabase();
       importAll(db, fields);
       const pool = db.generatorPool();
-      expect(idents(pool)).toEqual(['XBIG', 'XGRS', 'XINS', 'XOLD']);
+      expect(idents(pool)).toEqual(['XBIG', 'XGRS', 'XHEL', 'XINS', 'XOLD', 'XSEA']);
       const big = pool.find((item) => item.ident === 'XBIG');
       expect(big?.runways).toEqual(
         expect.arrayContaining([
-          { lengthMeters: 3000, surface: 'asphalt' },
-          { lengthMeters: 800, surface: 'grass' },
+          { lengthMeters: 3000, surface: 'asphalt', kind: 'land' },
+          { lengthMeters: 800, surface: 'grass', kind: 'land' },
         ]),
       );
+      expect(pool.find((item) => item.ident === 'XSEA')?.kind).toBe('seaplane-base');
       expect(pool.find((item) => item.ident === 'XOLD')?.closed).toBe(true);
       expect(pool.find((item) => item.ident === 'XINS')).toMatchObject({
         installedScenery: false,

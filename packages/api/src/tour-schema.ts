@@ -11,6 +11,7 @@
 import { z } from 'zod';
 import {
   AircraftClassId,
+  RunwayKindName,
   NavPointKind,
   CoverFormat,
   CoverMediaType,
@@ -85,6 +86,11 @@ const AircraftProfile = z.object({
   avoidHubs: z.boolean(),
   cruiseKts: z.number().positive().max(Bound.cruiseKts),
   visualRules: z.boolean(),
+  runwayKinds: z
+    .array(z.enum(enumValues(RunwayKindName)))
+    .min(1)
+    .max(ApiLimit.maxListItems)
+    .optional(),
 });
 
 const Alternate = z.object({
