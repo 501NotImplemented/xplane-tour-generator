@@ -22,6 +22,7 @@ import {
   SeriesLibrary,
   EventLibrary,
   AircraftProfileLibrary,
+  TimetableLibrary,
   AirlineData,
   httpFetchBytes,
   httpFetchJson,
@@ -128,6 +129,7 @@ async function main(): Promise<number> {
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
     aircraftProfiles: new AircraftProfileLibrary(directories.data),
+    timetables: new TimetableLibrary(directories.data),
     airlineData: new AirlineData(
       path.join(directories.data, 'airlines'),
       httpFetchBytes(WikimediaUserAgent),

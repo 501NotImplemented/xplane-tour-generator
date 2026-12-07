@@ -26,6 +26,7 @@ import {
   SearchAirlinesInput,
   AirlineNetworkInput,
   AirlineTourInput,
+  ImportTimetableInput,
   RefreshAirlinesInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
@@ -657,6 +658,39 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       answerLater(async () =>
         save ? slimGrand(await api.createAirlineTour(input)) : api.previewAirlineTour(input),
       ),
+  );
+
+  server.registerTool(
+    ToolName.importTimetable,
+    {
+      title: 'Import a timetable read from a picture',
+      description:
+        'A timetable the pilot showed as a picture (a scan, a photo, a newspaper cut) or a ' +
+        'page, as you read it: every line with the cities as printed, the airports you matched ' +
+        '(search_airports; null when not sure), days and times as printed, and reading unsure ' +
+        'where the print is hard to read. Answers the findings (lines to look at again with the ' +
+        'pilot: no-airport, bad-days, bad-time, too-fast, too-slow, unsure), the routes and a ' +
+        'source line; pass both to plan_airline_tour without code. With save false nothing is ' +
+        'kept: show the pilot the lines and the findings first, then save true.' +
+        ' Example (an airport board): {"title":"Lviv airport, departures","validFrom":"1964-12-01","validTo":"1965-05-14","layout":"airport-board","origin":{"city":"Львов","ident":"UKLL"},"lines":[{"to":"Киев","toIdent":"UKKK","days":"еж.","departs":"7-45","arrives":"9-15","fare":"12"}],"save":false}',
+      inputSchema: ImportTimetableInput.extend({
+        save: z.boolean().default(false).describe('Keep it; false (default): only the check'),
+      }),
+      annotations: { ...writing, idempotentHint: false, openWorldHint: false },
+    },
+    (input) => answerLater(async () => api.importTimetable(input)),
+  );
+
+  server.registerTool(
+    ToolName.listTimetables,
+    {
+      title: 'List timetables',
+      description:
+        "The pilot's timetables read from pictures, newest first, with their lines and routes counted.",
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(async () => api.listTimetables()),
   );
 
   server.registerTool(

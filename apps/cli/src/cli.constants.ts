@@ -49,6 +49,8 @@ export const ToolName = {
   airlineNetwork: 'airline_network',
   planAirlineTour: 'plan_airline_tour',
   listAircraftProfiles: 'list_aircraft_profiles',
+  importTimetable: 'import_timetable',
+  listTimetables: 'list_timetables',
   importAircraftProfile: 'import_aircraft_profile',
   saveAircraftProfile: 'save_aircraft_profile',
   removeAircraftProfile: 'remove_aircraft_profile',
