@@ -34,9 +34,11 @@ The `.exe` takes `--no-window`, `--no-tray` and `--log-to-console`.
 Claude Code picks up the MCP server from `.mcp.json` in this folder
 (approve it when asked). It works on the airport database and tour library
 of the application, so start the application once first. With it a model
-can search airports, generate and save tours, edit them and export FMS
-plans or `.xtour` packages; deleting and importing stay in the UI.
-`XTOUR_XPLANE` sets the X-Plane folder.
+can search airports, generate and save tours, join pieces of candidates
+into a hybrid, edit tours, read the visited airports and export FMS plans
+or `.xtour` packages; deleting and importing stay in the UI.
+`XTOUR_XPLANE` sets the X-Plane folder. The `xplane-tour-planning` skill
+in `.claude/skills` shows Claude how to plan and author tours with it.
 
 ## Where the files are
 

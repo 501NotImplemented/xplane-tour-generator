@@ -41,7 +41,38 @@ export const ToolName = {
   exportSeries: 'export_series',
   planIfrRoutes: 'plan_ifr_routes',
   clearIfrRoutes: 'clear_ifr_routes',
+  composeHybrid: 'compose_hybrid',
+  saveHybridTour: 'save_hybrid_tour',
+  getPresets: 'get_presets',
+  getRouteWarnings: 'get_route_warnings',
+  getLogbookStats: 'get_logbook_stats',
+  authoringGuide: 'authoring_guide',
 } as const;
+
+/**
+ * authoring_guide: how a tour is made ready to share (plan, section 23.1,
+ * "authoring help"). Facts come from the tools, never from this text.
+ */
+export const AuthoringGuide = `Making a tour ready to share in a catalog:
+
+1. Route. Start from generate_candidates, surprise_me or a series; join pieces of several
+   candidates with compose_hybrid and save_hybrid_tour; change stops with edit_tour.
+   get_route_warnings and check_tour list what to look at.
+2. Name, description, tags and author (update_tour: name, description, tags, authorName).
+   The author name is how the licence credits them; ask the user, never invent one.
+3. Briefings (update_tour: briefings for the tour, legs[].briefing for a leg), Markdown by
+   language code. Write airport facts as references the reader's application fills in
+   from its own database, never as numbers: {{UKLL}} for the name, {{UKLL elevation}},
+   {{UKLL runways}}, {{UKLL frequencies}}. Write in each language the user asks for.
+4. Rules (update_tour: rules for the tour, legs[].rules for a leg): order of legs,
+   diversions, VFR or IFR, altitude band, touchdown rate, speed below a level. Only
+   rules the user asked for; check_tour says when a leg cannot meet one.
+5. Scenery (update_tour: scenery): name, https link, airport ident and whether it is
+   payware or required. Only scenery the user names, with links they give or that you
+   can show come from the scenery's own page.
+6. Planned date (update_tour: plannedAt) when daylight matters; times are recalculated.
+7. check_tour until it shows no problems, then export_tour with format xtour for the
+   catalog. A tour in closed airspace (Ukraine) stays marked simulation only.`;
 
 /** Folder of `.xtour` packages export_tour writes, in the data folder. */
 export const ExportFolder = 'exports';
@@ -71,6 +102,9 @@ export const Instructions =
   'of a country or region in stages, each a tour of its own; get_grand_tour shows progress. ' +
   'A series (preview_series, then create_series with the indexes to keep) makes many tours ' +
   'from one template: an area (countries, or a base and radius), a shape and a stop surface. ' +
+  'compose_hybrid joins pieces of several candidates; save_hybrid_tour saves it. ' +
+  'get_presets lists ready requests, get_logbook_stats the airports already visited ' +
+  '(for avoided), authoring_guide how to make a tour ready to share. ' +
   'Report every leg with its alternates and warnings. Never invent airports, ' +
   'frequencies, procedures or NOTAMs: only what the tools return. Tours in closed ' +
   'airspace (for example Ukraine) are for the simulator only; say so.';

@@ -35,6 +35,10 @@ import {
   hybridAirports,
   HybridError,
   type HybridPreview,
+  type PilotHistory,
+  type RouteWarning,
+  type TestPreset,
+  TestPresets,
   isLoopType,
   magneticVariation,
   rerouteTour,
@@ -134,7 +138,7 @@ import {
   type SeriesTemplateInput,
 } from './api-inputs';
 import { ApiLimit } from './api.constants';
-import { calculatedRoutes, sourcedAirports, type Provenance } from './provenance';
+import { calculatedRoutes, ProvenanceKind, sourcedAirports, type Provenance } from './provenance';
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
 import type { GrandTourLibrary, GrandTourSummary } from './grand-tour-library';
@@ -226,9 +230,29 @@ export interface TourApiOptions {
    * absent or undefined: balanced.
    */
   readonly scoreWeights?: () => ScoreWeights | undefined;
+  /** Visited airports and the last landing (X-Plane's logbook, the recorder); absent: none known. */
+  readonly pilotHistory?: () => Promise<PilotHistory>;
 }
 
 export type HybridResult = HybridPreview & WithProvenance;
+
+/** The pilot's record for planning: where they have been, from X-Plane's logbook and the recorder. */
+export interface LogbookStats extends WithProvenance {
+  readonly visitedCount: number;
+  /** Idents, sorted. */
+  readonly visited: readonly string[];
+  readonly lastLanding: PilotHistory['lastLanding'];
+  /** Flight lines in X-Plane's logbooks. */
+  readonly logbookFlights: number;
+}
+
+/** A saved tour's route warnings, as its route was last worked out. */
+export interface RouteWarningsResult {
+  readonly id: string;
+  readonly name: string;
+  readonly legs: number;
+  readonly warnings: readonly RouteWarning[];
+}
 
 export interface WithProvenance {
   readonly provenance: Provenance;
@@ -393,6 +417,35 @@ export class TourApi {
     return {
       ...generateRoutes(request, this.routePool(request.aircraftClass, [request.departure])),
       provenance: this.calculated(),
+    };
+  }
+
+  /** The test presets: requests of the built-in test tours, to start from or adapt. */
+  getPresets(): { readonly presets: readonly TestPreset[] } {
+    return { presets: TestPresets };
+  }
+
+  async routeWarnings(input: TourIdInput): Promise<RouteWarningsResult> {
+    const tour = await this.tour(input.id);
+    return { id: tour.id, name: tour.name, legs: tour.legs.length, warnings: tour.warnings };
+  }
+
+  async logbookStats(): Promise<LogbookStats> {
+    const history = (await this.options.pilotHistory?.()) ?? {
+      visited: [],
+      lastLanding: null,
+      logbookFlights: 0,
+    };
+    return {
+      visitedCount: history.visited.length,
+      visited: history.visited,
+      lastLanding: history.lastLanding,
+      logbookFlights: history.logbookFlights,
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ["X-Plane's logbooks (Output/logbooks)", 'flights recorded by the application'],
+        at: this.now().toISOString(),
+      },
     };
   }
 

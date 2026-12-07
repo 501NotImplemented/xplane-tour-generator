@@ -15,7 +15,9 @@ import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js';
 import {
   ApiError,
   ApiLimit,
+  ComposeHybridInput,
   CopyTourInput,
+  SaveHybridTourInput,
   CreateGrandTourInput,
   GrandTourIdInput,
   GrandTourRequestInput,
@@ -40,6 +42,7 @@ import {
   TourIdInput,
   UpdateTourInput,
   type GenerateCandidatesResult,
+  type HybridResult,
   type SeriesPreview,
   type TourApi,
 } from '@xtour/api';
@@ -52,7 +55,7 @@ import {
   type RouteCandidate,
   type Tour,
 } from '@xtour/core';
-import { Instructions, McpServerName, ToolName } from './cli.constants';
+import { AuthoringGuide, Instructions, McpServerName, ToolName } from './cli.constants';
 
 const reading = { readOnlyHint: true, openWorldHint: false } as const;
 const writing = { readOnlyHint: false, destructiveHint: false, idempotentHint: false } as const;
@@ -138,6 +141,90 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: reading,
     },
     (input) => answer(() => slim(api.surprise(input))),
+  );
+
+  server.registerTool(
+    ToolName.composeHybrid,
+    {
+      title: 'Compose a hybrid',
+      description:
+        'Joins pieces of the candidates of one request into one route (Hybrid Tour ' +
+        'Builder): each piece is a candidate rank and the indexes of its first and last ' +
+        'airport (0 is the departure). Pieces that do not meet are joined by a direct leg, ' +
+        'a loop comes back to its base. Returns the route built and scored like the ' +
+        'candidates, notes on joins and repeated stops, and the scores of the candidates ' +
+        'used, to compare. Pass the request exactly as generate_candidates returned it.',
+      inputSchema: ComposeHybridInput,
+      annotations: reading,
+    },
+    (input) => answer(() => slimHybrid(api.composeHybrid(input))),
+  );
+
+  server.registerTool(
+    ToolName.saveHybridTour,
+    {
+      title: 'Save a hybrid tour',
+      description:
+        'Saves the route compose_hybrid gives for the same request and pieces as a new ' +
+        'tour; never overwrites. The tour remembers its pieces.',
+      inputSchema: SaveHybridTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => brief((await api.saveHybridTour(input)).tour)),
+  );
+
+  server.registerTool(
+    ToolName.getPresets,
+    {
+      title: 'Get presets',
+      description:
+        'The built-in test tours as generation requests (Alaska in winter and on floats, ' +
+        'Ukrainian An-2 airfields, around Frankfurt): to run as they are or to adapt.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answer(() => api.getPresets()),
+  );
+
+  server.registerTool(
+    ToolName.getRouteWarnings,
+    {
+      title: 'Get route warnings',
+      description:
+        "A saved tour's route warnings: legs without alternates, legs too long or too " +
+        'short for the aircraft, VFR legs after dark, hubs, closed or military airports, ' +
+        'simulation-only airspace. Each warning names its leg (from 0) or airport.',
+      inputSchema: TourIdInput,
+      annotations: reading,
+    },
+    (input) => answerLater(() => api.routeWarnings(input)),
+  );
+
+  server.registerTool(
+    ToolName.getLogbookStats,
+    {
+      title: 'Get logbook stats',
+      description:
+        "Airports the pilot has visited (X-Plane's logbooks and flights the application " +
+        'recorded), their number, the last landing and the logbook lines. Pass visited as ' +
+        "avoided to generate_candidates for 'only airports I have not been to'.",
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(() => api.logbookStats()),
+  );
+
+  server.registerTool(
+    ToolName.authoringGuide,
+    {
+      title: 'Authoring guide',
+      description:
+        'How to make a tour ready to share: name and author, briefings with airport ' +
+        'fact references, rules, scenery, the check before publishing and the export.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => json({ guide: AuthoringGuide }),
   );
 
   server.registerTool(
@@ -617,6 +704,14 @@ export function slim(result: GenerateCandidatesResult) {
       ...candidate,
       airports: candidate.airports.map(slimAirport),
     })),
+  };
+}
+
+/** A hybrid with slim airports, as candidates are sent. */
+export function slimHybrid(result: HybridResult) {
+  return {
+    ...result,
+    candidate: { ...result.candidate, airports: result.candidate.airports.map(slimAirport) },
   };
 }
 

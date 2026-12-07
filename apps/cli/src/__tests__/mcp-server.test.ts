@@ -51,6 +51,7 @@ async function connect() {
     airports: source,
     tours: new TourLibrary(directory, 'test'),
     now: () => new Date('2027-06-15T06:00:00.000Z'),
+    pilotHistory: async () => ({ visited: ['G00', 'G11'], lastLanding: null, logbookFlights: 3 }),
   });
   const [clientSide, serverSide] = InMemoryTransport.createLinkedPair();
   await createMcpServer(api, { exportFolder: path.join(directory, 'exports') }).connect(serverSide);
@@ -63,7 +64,7 @@ const text = (result: Awaited<ReturnType<Client['callTool']>>): string =>
   (result.content as { type: string; text: string }[])[0]?.text ?? '';
 
 describe('MCP server', () => {
-  it('offers the five tools of the plan with their input schemas', async () => {
+  it('offers every tool of the plan with its input schema', async () => {
     const client = await connect();
     const { tools } = await client.listTools();
     expect(tools.map((tool) => tool.name).sort()).toEqual(Object.values(ToolName).sort());
@@ -128,6 +129,65 @@ describe('MCP server', () => {
     });
     const files = (JSON.parse(text(exported)) as { files: string[] }).files;
     expect(files[0]).toMatch(/mcp-loop\.xtour$/);
+  });
+
+  it('composes a hybrid of two candidates, saves it, and reads its warnings', async () => {
+    const client = await connect();
+    const generated = JSON.parse(
+      text(
+        await client.callTool({
+          name: ToolName.generateCandidates,
+          arguments: {
+            topology: 'radial-loop',
+            departure: 'G55',
+            stops: 3,
+            aircraftClass: 'light-piston',
+            seed: 'mcp',
+          },
+        }),
+      ),
+    ) as { request: object };
+    const sections = [
+      { rank: 1, from: 0, to: 2 },
+      { rank: 2, from: 2, to: 4 },
+    ];
+    const hybrid = await client.callTool({
+      name: ToolName.composeHybrid,
+      arguments: { request: generated.request, sections },
+    });
+    expect(hybrid.isError).toBeFalsy();
+    const composed = JSON.parse(text(hybrid)) as {
+      candidate: { airports: { runways?: unknown }[]; score: { total: number } };
+      sources: { rank: number }[];
+    };
+    expect(composed.candidate.airports[0]?.runways).toBeUndefined();
+    expect(composed.sources.map((source) => source.rank)).toEqual([1, 2]);
+
+    const saved = await client.callTool({
+      name: ToolName.saveHybridTour,
+      arguments: { name: 'MCP hybrid', request: generated.request, sections },
+    });
+    expect(saved.isError).toBeFalsy();
+    const tour = JSON.parse(text(saved)) as { id: string };
+    const warnings = await client.callTool({
+      name: ToolName.getRouteWarnings,
+      arguments: { id: tour.id },
+    });
+    expect(JSON.parse(text(warnings))).toMatchObject({ id: tour.id, name: 'MCP hybrid' });
+  });
+
+  it('gives the presets, the logbook and the authoring guide', async () => {
+    const client = await connect();
+    const presets = JSON.parse(
+      text(await client.callTool({ name: ToolName.getPresets, arguments: {} })),
+    ) as { presets: { id: string }[] };
+    expect(presets.presets.map((preset) => preset.id)).toContain('alaska-floats');
+    const stats = JSON.parse(
+      text(await client.callTool({ name: ToolName.getLogbookStats, arguments: {} })),
+    ) as { visitedCount: number; logbookFlights: number };
+    expect(stats).toMatchObject({ visitedCount: 2, logbookFlights: 3 });
+    const guide = text(await client.callTool({ name: ToolName.authoringGuide, arguments: {} }));
+    expect(guide).toContain('{{UKLL runways}}');
   });
 
   it('answers a bad request or an unknown airport with an error, not a crash', async () => {

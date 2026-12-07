@@ -17,18 +17,29 @@ import path from 'node:path';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import {
   DatabaseAirportSource,
+  FlightLibrary,
   GrandTourLibrary,
   SeriesLibrary,
   TourApi,
   TourLibrary,
 } from '@xtour/api';
-import { Application, FmsFormat, GrandTourFormat, SeriesFormat, TourFormat } from '@xtour/core';
+import {
+  Application,
+  FlightFormat,
+  FmsFormat,
+  GrandTourFormat,
+  lastLanding,
+  SeriesFormat,
+  TourFormat,
+  visitedAirports,
+} from '@xtour/core';
 import { AirportDatabase, NavdataService } from '@xtour/data';
 import {
   detectPlatform,
   littleNavmapPlansFolder,
   littleNavmapSettingsFile,
   resolveAppDirectories,
+  XPlaneLogbookReader,
 } from '@xtour/platform';
 import { CliCommand, ExportFolder, Usage } from './cli.constants';
 import { createMcpServer } from './mcp-server';
@@ -41,6 +52,8 @@ const DatabaseFileName = 'airports.sqlite';
 const SettingsFileName = 'settings.json';
 /** The application's approach index (server FileName.approachIndex). */
 const ApproachIndexFile = 'navdata-approaches.json';
+/** Recorded flights read for the pilot's history (as the application does). */
+const HistoryFlights = 500;
 /** Overrides the folder from the settings. */
 const XPlaneFolderVariable = 'XTOUR_XPLANE';
 
@@ -93,6 +106,8 @@ async function main(): Promise<number> {
   }
   const database = AirportDatabase.open(databaseFile);
   const xplane = await xplaneFolder(directories.config);
+  const logbook = new XPlaneLogbookReader(() => xplane ?? null);
+  const flights = new FlightLibrary(path.join(directories.data, FlightFormat.folder));
   const api = new TourApi({
     airports: new DatabaseAirportSource(database),
     tours: new TourLibrary(
@@ -108,6 +123,15 @@ async function main(): Promise<number> {
       indexFile: path.join(directories.data, ApproachIndexFile),
       logger: { info: () => undefined, warn: () => undefined },
     }),
+    pilotHistory: async () => {
+      const entries = (await logbook.read()).entries;
+      const recorded = await flights.list(HistoryFlights);
+      return {
+        visited: visitedAirports(entries, recorded),
+        lastLanding: lastLanding(entries, recorded),
+        logbookFlights: entries.length,
+      };
+    },
     littleNavmapFolder: async () => {
       const environment = { platform, homeDirectory: os.homedir(), env: process.env };
       const settingsText = await readFile(littleNavmapSettingsFile(environment), 'utf8').catch(

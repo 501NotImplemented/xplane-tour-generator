@@ -61,6 +61,7 @@ import {
   littleNavmapSettingsFile,
   openFile,
   resolveAppDirectories,
+  XPlaneLogbookReader,
 } from '@xtour/platform';
 import { bookletPrinter } from './booklet-printer';
 import path from 'node:path';
@@ -68,7 +69,6 @@ import { NavdataService } from '@xtour/data';
 import { AirportDatabaseService } from './airports/airport-database-service';
 import { resolveAssetPaths } from './assets';
 import { FlightService } from './flight/flight-service';
-import { XPlaneLogbookReader } from './flight/xplane-logbook-reader';
 import { personalFeatures, personalRoutes } from './personal';
 
 /** Set to true by the bundler (see scripts/build-server.mjs). */
