@@ -9,7 +9,7 @@ import type { GrandStageBy, GrandTargetStatus, GrandTourFormat } from './grand-t
 
 /** What the pilot asks for. */
 export interface GrandTourRequest {
-  /** ISO 3166-1 alpha-2. */
+  /** ISO 3166-1 alpha-2; may be empty when `polygon` gives the area. */
   readonly countries: readonly string[];
   /** ISO 3166-2 codes (OurAirports' `iso_region`); empty: the whole countries. */
   readonly regions: readonly string[];
@@ -27,6 +27,11 @@ export interface GrandTourRequest {
   readonly stageBy?: GrandStageBy | undefined;
   /** Flying hours per stage, with `stageBy` hours. */
   readonly stageHours?: number | undefined;
+  /**
+   * An area drawn by the pilot: corners as [longitude, latitude], the ring
+   * closing by itself. With countries too, an airport must be in both.
+   */
+  readonly polygon?: readonly (readonly [number, number])[] | undefined;
   /** Airports already visited are left out of the targets. */
   readonly skipVisited: boolean;
   /** Only airports with a custom scenery pack installed. */

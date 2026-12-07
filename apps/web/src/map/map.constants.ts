@@ -69,6 +69,16 @@ export const MapColor = {
   targetRemaining: '#8a96a3',
   /** The country or region a route is limited to (area-layers.ts). */
   areaLimit: '#7c2d12',
+  /** An area being drawn for a grand tour (draw-layers.ts). */
+  drawnArea: '#b7791f',
+} as const;
+
+/** An area being drawn on the map. */
+export const DrawStyle = {
+  fillOpacity: 0.15,
+  lineWidth: 2.4,
+  cornerRadius: 5,
+  cornerStroke: 2,
 } as const;
 
 /** The area a route is limited to, on the map. */

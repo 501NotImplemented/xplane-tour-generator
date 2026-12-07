@@ -30,7 +30,17 @@ export const GrandTourSchema = z.object({
   createdAt: z.iso.datetime({ offset: true }),
   updatedAt: z.iso.datetime({ offset: true }),
   request: z.object({
-    countries: z.array(z.string()).min(1),
+    countries: z.array(z.string()),
+    polygon: z
+      .array(
+        z.tuple([
+          z.number().min(-GrandTourLimit.maxLongitude).max(GrandTourLimit.maxLongitude),
+          z.number().min(-GrandTourLimit.maxLatitude).max(GrandTourLimit.maxLatitude),
+        ]),
+      )
+      .min(GrandTourLimit.minPolygonPoints)
+      .max(GrandTourLimit.maxPolygonPoints)
+      .exactOptional(),
     regions: z.array(z.string()),
     aircraftClass: z.enum(
       Object.values(AircraftClassId) as [AircraftClassId, ...AircraftClassId[]],

@@ -1020,6 +1020,25 @@ describe('grand tours', () => {
     expect((await fresh.api.listGrandTours()).grandTours).toHaveLength(1);
   });
 
+  it('takes an area drawn on the map, with or without countries', async () => {
+    const { api } = await withGrandTours();
+    // Around the first two columns (longitude 27 and 27.6) of the grid.
+    const polygon: [number, number][] = [
+      [26.8, 46.8],
+      [27.8, 46.8],
+      [27.8, 52],
+      [26.8, 52],
+    ];
+    const drawn = await api.createGrandTour({ ...request, countries: [], polygon });
+    expect(drawn.grandTour.name).toBe('Grand tour');
+    expect(drawn.grandTour.request.polygon).toEqual(polygon);
+    for (const target of drawn.targets) expect(target.longitude).toBeLessThan(27.8);
+    expect(drawn.counts.total).toBe(19);
+    await expect(api.previewGrandTour({ ...request, countries: [] })).rejects.toMatchObject({
+      code: ApiErrorCode.badGrandTour,
+    });
+  });
+
   it('takes every built-in example as a request', () => {
     for (const example of GrandTourExamples) {
       expect(GrandTourRequestInput.safeParse(example.request).success).toBe(true);

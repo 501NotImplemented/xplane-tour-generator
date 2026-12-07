@@ -13,6 +13,7 @@
  */
 import { greatCircleDistanceNm } from '../geo/great-circle';
 import { fitsAircraft, isHub } from '../generator/airport-suitability';
+import { insidePolygon } from '../sights/leg-airspaces';
 import { AircraftClasses, type AircraftClass } from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
 import { GrandStageBy, GrandTourLimit } from './grand-tour.constants';
@@ -62,11 +63,14 @@ export function grandTourTargets(
   const countries = new Set(request.countries.map((code) => code.toUpperCase()));
   const regions = new Set(request.regions.map((code) => code.toUpperCase()));
   const start = request.start.toUpperCase();
+  const polygon = request.polygon ?? [];
+  if (countries.size === 0 && polygon.length < GrandTourLimit.minPolygonPoints) return [];
   return pool.filter(
     (airport) =>
       airport.ident !== start &&
-      airport.isoCountry !== null &&
-      countries.has(airport.isoCountry) &&
+      (countries.size === 0 ||
+        (airport.isoCountry !== null && countries.has(airport.isoCountry))) &&
+      (polygon.length < GrandTourLimit.minPolygonPoints || insidePolygon(airport, polygon)) &&
       (regions.size === 0 || (airport.isoRegion !== undefined && regions.has(airport.isoRegion))) &&
       (!request.onlyInstalledScenery || airport.installedScenery) &&
       usable(airport, aircraft, request),
