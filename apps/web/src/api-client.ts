@@ -71,6 +71,7 @@ import {
   type SeriesEntry,
   type SeriesTemplate,
   type TourStatus,
+  type CatalogEvent,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -116,6 +117,15 @@ export async function expectOk(response: Response): Promise<Response> {
     );
   }
   return response;
+}
+
+/** An own event as the server takes it (AddEventInput). */
+export interface OwnEventBody {
+  readonly name: string;
+  readonly ident: string;
+  readonly startDate?: string;
+  readonly endDate?: string;
+  readonly url?: string;
 }
 
 export async function send<T>(method: string, path: string, body?: unknown): Promise<T> {
@@ -553,6 +563,13 @@ export const api = {
     send('POST', ApiPath.grandTourReplan.replace(':id', encodeURIComponent(id)), {}),
   removeGrandTour: async (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.grandTour.replace(':id', encodeURIComponent(id))),
+
+  // Events (plan, section 3.9).
+  eventCatalog: async (): Promise<{ events: CatalogEvent[] }> => send('GET', ApiPath.eventCatalog),
+  addEvent: async (event: OwnEventBody): Promise<CatalogEvent> =>
+    send('POST', ApiPath.eventCatalog, event),
+  removeEvent: async (id: string): Promise<unknown> =>
+    send('DELETE', ApiPath.eventCatalogOne.replace(':id', encodeURIComponent(id))),
 
   // Tour series (plan, section 13).
   previewSeries: async (template: SeriesTemplateBody, count: number): Promise<SeriesPreview> =>

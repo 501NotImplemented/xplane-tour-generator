@@ -23,6 +23,7 @@ import {
   type TestPresetId,
 } from '@xtour/core';
 import { AircraftClassSelect } from './AircraftClassSelect';
+import { EventPicker } from './EventPicker';
 import { api } from './api-client';
 import {
   PersonalFeatures,
@@ -45,6 +46,7 @@ import {
   withRequest,
   warningText,
   withAircraftClass,
+  withCatalogEvent,
   type GeneratorForm,
   candidateKey,
   defaultTourDescription,
@@ -292,6 +294,7 @@ export function GeneratorCard({
           <details className="generator-event" open={form.eventName !== ''}>
             <summary title={t(CommonKey.generatorEventHint)}>{t(CommonKey.generatorEvent)}</summary>
             <p className="muted small">{t(CommonKey.generatorEventHint)}</p>
+            <EventPicker form={form} onPick={(event) => setForm(withCatalogEvent(form, event))} />
             <label>
               {t(CommonKey.generatorEventName)}{' '}
               <input

@@ -34,6 +34,7 @@ import {
   TourApi,
   GrandTourLibrary,
   SeriesLibrary,
+  EventLibrary,
   TourLibrary,
   addTestTours,
   localizeTestTours,
@@ -357,6 +358,7 @@ async function main(): Promise<void> {
     tours,
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
+    ownEvents: new EventLibrary(directories.data),
     navdata,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),

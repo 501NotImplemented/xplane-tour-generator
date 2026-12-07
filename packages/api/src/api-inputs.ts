@@ -753,3 +753,41 @@ export const AddToSeriesInput = SeriesIdInput.extend({
   indexes: SeriesIndexes,
 });
 export type AddToSeriesInput = z.output<typeof AddToSeriesInput>;
+
+// --- events (plan, section 3.9) ----------------------------------------------
+
+export const AddEventInput = z
+  .object({
+    name: z.string().trim().min(1).max(TourLimit.maxNameLength),
+    ident: Ident.describe('The host airport'),
+    startDate: z.iso
+      .date()
+      .optional()
+      .describe('First day, YYYY-MM-DD; with endDate or not at all'),
+    endDate: z.iso.date().optional().describe('Last day, YYYY-MM-DD'),
+    url: z
+      .url({ protocol: /^https?$/ })
+      .max(ApiLimit.maxUrlLength)
+      .nullable()
+      .default(null)
+      .describe("The event's official website"),
+    recurrence: z
+      .string()
+      .trim()
+      .max(ApiLimit.maxRecurrenceLength)
+      .default('')
+      .describe('When it usually takes place'),
+  })
+  .refine(
+    (event) =>
+      event.startDate === undefined && event.endDate === undefined
+        ? true
+        : event.startDate !== undefined &&
+          event.endDate !== undefined &&
+          validEventDates({ startDate: event.startDate, endDate: event.endDate }),
+    'Give both dates or none; the event must not end before it starts.',
+  );
+export type AddEventInput = z.output<typeof AddEventInput>;
+
+export const EventIdInput = z.object({ id: TourId.describe("The pilot's own event") });
+export type EventIdInput = z.output<typeof EventIdInput>;

@@ -20,6 +20,7 @@ import {
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
 import {
+  AddEventInput,
   ComposeHybridInput,
   GenerateCandidatesInput,
   GrandTourRequestInput,
@@ -33,6 +34,7 @@ import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
+import { EventFile, EventLibrary } from '../event-library';
 import { testNavdata } from './navdata-fixture';
 import { sampleTour } from './tour-fixture';
 import { readPackage, writePackage } from '../tour-package';
@@ -1393,5 +1395,68 @@ describe('clear customs at the border', () => {
       UpdateTourInput.parse({ id: tour.id, rules: off }),
     );
     expect(relaxed.warnings.some((warning) => warning.code === 'customs-missing')).toBe(false);
+  });
+});
+
+describe('events', () => {
+  async function withEvents() {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-events-'));
+    const api = new TourApi({
+      airports: source,
+      now: () => now,
+      ownEvents: new EventLibrary(directory),
+    });
+    return { api, folder: directory };
+  }
+
+  it('lists the catalog: dated events not over yet, then the others', async () => {
+    const api = new TourApi({ airports: source, now: () => now });
+    const ids = (await api.listEvents()).events.map((event) => event.id);
+    expect(ids.slice(0, 2)).toEqual(['riat-2027', 'airventure-2027']);
+    expect(ids).toContain('farnborough');
+    expect(ids).not.toContain('sun-n-fun-2027');
+    expect((await api.listEvents(true)).events.map((event) => event.id)[0]).toBe('sun-n-fun-2027');
+    await expect(
+      api.addEvent(AddEventInput.parse({ name: 'Fly-in', ident: 'EDFE' })),
+    ).rejects.toMatchObject({ code: ApiErrorCode.noTourStore });
+  });
+
+  it('keeps own events, with dates or without, and removes them', async () => {
+    const { api, folder } = await withEvents();
+    const dated = await api.addEvent(
+      AddEventInput.parse({
+        name: ' Club fly-in ',
+        ident: 'edfe',
+        startDate: '2027-06-20',
+        endDate: '2027-06-21',
+      }),
+    );
+    expect(dated).toMatchObject({ name: 'Club fly-in', ident: 'EDFE', source: null, url: null });
+    const undated = await api.addEvent(
+      AddEventInput.parse({ name: 'Grass days', ident: 'EDFM', recurrence: 'Every August' }),
+    );
+    expect(undated.startDate).toBeUndefined();
+    const ids = (await api.listEvents()).events.map((event) => event.id);
+    expect(ids[0]).toBe(dated.id);
+    expect(ids).toContain(undated.id);
+    const stored = JSON.parse(await readFile(path.join(folder, EventFile.name), 'utf8'));
+    expect(stored.events).toHaveLength(2);
+
+    await api.removeEvent({ id: dated.id });
+    expect((await api.listEvents()).events.map((event) => event.id)).not.toContain(dated.id);
+    await expect(api.removeEvent({ id: dated.id })).rejects.toMatchObject({
+      code: ApiErrorCode.notFound,
+    });
+    expect(() =>
+      AddEventInput.parse({ name: 'Half', ident: 'EDFE', startDate: '2027-06-20' }),
+    ).toThrow();
+    expect(() =>
+      AddEventInput.parse({
+        name: 'Backwards',
+        ident: 'EDFE',
+        startDate: '2027-06-21',
+        endDate: '2027-06-20',
+      }),
+    ).toThrow();
   });
 });

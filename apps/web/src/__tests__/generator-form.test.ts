@@ -4,6 +4,7 @@ import {
   AircraftClassId,
   AircraftClasses,
   CommonKey,
+  EventCatalog,
   GeneratorProblem,
   LandingSource,
   RouteTopology,
@@ -17,6 +18,9 @@ import {
 import {
   DefaultGeneratorForm,
   eventOf,
+  isOwnEvent,
+  ownEventOf,
+  withCatalogEvent,
   candidateKey,
   defaultTourDescription,
   defaultTourName,
@@ -257,5 +261,36 @@ describe('an event to fly to', () => {
     });
     expect(eventOf({ ...form, eventEnd: '' })).toEqual({});
     expect(eventOf({ ...form, eventName: ' ' })).toEqual({});
+  });
+});
+
+describe('calendar events in the form', () => {
+  const byId = (id: string) => {
+    const event = EventCatalog.find((entry) => entry.id === id);
+    if (event === undefined) throw new Error(id);
+    return event;
+  };
+
+  it('fills the destination, name, website and dates; clears dates not published', () => {
+    const dated = withCatalogEvent(DefaultGeneratorForm, byId('airventure-2027'));
+    expect(dated).toMatchObject({
+      destination: 'KOSH',
+      eventName: 'EAA AirVenture Oshkosh',
+      eventStart: '2027-07-26',
+      eventEnd: '2027-08-01',
+    });
+    const undated = withCatalogEvent(dated, byId('farnborough'));
+    expect(undated).toMatchObject({ destination: 'EGLF', eventStart: '', eventEnd: '' });
+    expect(eventOf(undated)).toEqual({});
+  });
+
+  it('keeps the event in the form as an own event, and tells own from built-in', () => {
+    expect(ownEventOf(DefaultGeneratorForm)).toBeUndefined();
+    const form = { ...withCatalogEvent(DefaultGeneratorForm, byId('farnborough')), eventUrl: '' };
+    expect(ownEventOf(form)).toEqual({ name: 'Farnborough International Airshow', ident: 'EGLF' });
+    expect(isOwnEvent(byId('farnborough'))).toBe(false);
+    expect(isOwnEvent({ ...byId('farnborough'), id: '00000000-0000-4000-8000-000000000001' })).toBe(
+      true,
+    );
   });
 });

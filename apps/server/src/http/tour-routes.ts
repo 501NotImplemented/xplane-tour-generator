@@ -11,6 +11,8 @@ import {
   CopyTourInput,
   CreateGrandTourInput,
   GrandTourIdInput,
+  AddEventInput,
+  EventIdInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -73,6 +75,13 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
 const PlansBodyLimit = PlanFileMaxBytes * TourLimit.maxStops;
 
 /** Query strings carry text: "true" and "false" become booleans. */
+const EventsQuery = z.object({
+  all: z
+    .enum(['true', 'false'])
+    .transform((value) => value === 'true')
+    .default(false),
+});
+
 const ListQuery = ListToursInput.extend({
   favorite: z
     .enum(['true', 'false'])
@@ -253,6 +262,30 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   );
 
   // Grand tours (plan, section 3.10).
+  app.get(
+    ApiPath.eventCatalog,
+    handle(
+      EventsQuery,
+      (request) => request.query,
+      (input) => api.listEvents(input.all),
+    ),
+  );
+  app.post(
+    ApiPath.eventCatalog,
+    handle(
+      AddEventInput,
+      (request) => request.body,
+      (input) => api.addEvent(input),
+    ),
+  );
+  app.delete(
+    ApiPath.eventCatalogOne,
+    handle(
+      EventIdInput,
+      (request) => request.params,
+      (input) => api.removeEvent(input),
+    ),
+  );
   app.get(ApiPath.grandTours, async () => api.listGrandTours());
   app.post(
     ApiPath.grandTourPreview,

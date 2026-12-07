@@ -105,6 +105,10 @@ import {
   type SeriesTemplate,
   type LegRules,
   sharedLegRules,
+  EventCatalog,
+  sortedEvents,
+  upcomingEvents,
+  type CatalogEvent,
   daysLate,
   shiftDays,
   withSharedLegRules,
@@ -138,6 +142,8 @@ import {
   type ReplanGrandTourInput,
   type AddToSeriesInput,
   type ApplySeriesRulesInput,
+  type AddEventInput,
+  type EventIdInput,
   type CreateSeriesInput,
   type MoreSeriesInput,
   type PreviewSeriesInput,
@@ -157,6 +163,7 @@ import {
   type NavdataSource,
 } from './navdata-source';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
+import { MaxOwnEvents, type EventLibrary } from './event-library';
 import { readGrandTourPackage, writeGrandTourPackage } from './grand-tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
@@ -229,6 +236,8 @@ export interface TourApiOptions {
   readonly openPlan?: (file: string) => void;
   /** Grand tours; absent: they are not offered. */
   readonly grandTours?: GrandTourLibrary;
+  /** The pilot's own events; absent: only the built-in catalog. */
+  readonly ownEvents?: EventLibrary;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
   /** Tour series; absent: they are not offered. */
@@ -1129,6 +1138,54 @@ export class TourApi {
       action: existing === undefined ? ImportAction.created : ImportAction.copied,
       stages,
     };
+  }
+
+  // --- events (plan, section 3.9) ---------------------------------------------
+
+  /** Built-in and own events not over yet, soonest first; `all` keeps past ones too. */
+  async listEvents(all = false): Promise<{ readonly events: readonly CatalogEvent[] }> {
+    const own = (await this.options.ownEvents?.list()) ?? [];
+    const events = [...EventCatalog, ...own];
+    return {
+      events: all ? sortedEvents(events) : upcomingEvents(events, this.now()),
+    };
+  }
+
+  async addEvent(input: AddEventInput): Promise<CatalogEvent> {
+    const library = this.eventLibrary();
+    const own = await library.list();
+    if (own.length >= MaxOwnEvents) {
+      throw new ApiError(ApiErrorCode.badEvent, `At most ${MaxOwnEvents} own events.`);
+    }
+    const event: CatalogEvent = {
+      id: this.newId(),
+      name: cleanText(input.name),
+      ident: input.ident.trim().toUpperCase(),
+      ...(input.startDate === undefined ? {} : { startDate: input.startDate }),
+      ...(input.endDate === undefined ? {} : { endDate: input.endDate }),
+      recurrence: cleanText(input.recurrence),
+      url: input.url,
+      source: null,
+    };
+    await library.save([...own, event]);
+    return event;
+  }
+
+  async removeEvent(input: EventIdInput): Promise<RemoveTourResult> {
+    const library = this.eventLibrary();
+    const own = await library.list();
+    if (!own.some((event) => event.id === input.id)) {
+      throw new ApiError(ApiErrorCode.notFound, `No own event ${input.id}.`);
+    }
+    await library.save(own.filter((event) => event.id !== input.id));
+    return { id: input.id, movedToTrash: false };
+  }
+
+  private eventLibrary(): EventLibrary {
+    if (this.options.ownEvents === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Own events are not available here.');
+    }
+    return this.options.ownEvents;
   }
 
   async listGrandTours(): Promise<{ readonly grandTours: readonly GrandTourSummary[] }> {
