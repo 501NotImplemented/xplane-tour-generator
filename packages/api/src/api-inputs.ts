@@ -23,6 +23,7 @@ import {
   TourEditKind,
   TourLimit,
   TourStatus,
+  validEventDates,
   type GeneratorRequest,
 } from '@xtour/core';
 import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
@@ -123,6 +124,23 @@ const generatorFields = {
     ),
   departure: Ident,
   destination: Ident.optional().describe('Point-to-point only'),
+  event: z
+    .object({
+      name: z.string().trim().min(1).max(TourLimit.maxNameLength),
+      url: z
+        .url({ protocol: /^https?$/ })
+        .max(ApiLimit.maxUrlLength)
+        .nullable()
+        .default(null)
+        .describe("The event's official website"),
+      startDate: z.iso.date().describe('First day of the event, YYYY-MM-DD'),
+      endDate: z.iso.date().describe('Last day of the event, YYYY-MM-DD'),
+    })
+    .refine(validEventDates, 'The event must not end before it starts.')
+    .optional()
+    .describe(
+      'An airshow, fly-in or festival at the destination (point to point): the tour lands before its first day unless plannedAt is given',
+    ),
   stops: z
     .number()
     .int()

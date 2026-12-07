@@ -77,6 +77,10 @@ section becomes the notes of the GitHub release.
   keeps its route string), kept for tours added later; three series
   templates to start from (grass strips of Ukraine, weekends around Lviv,
   regional routes of Poland), MCP tool `list_series_presets`.
+- Event Destination tours, first part: fly to an event (name, dates,
+  website) at the destination; the tour is planned to land the day
+  before it opens, saved as an event tour, and the tour view says when it
+  is planned after the event.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

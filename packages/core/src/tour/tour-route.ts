@@ -311,7 +311,10 @@ export function tourFromCandidate(
     version: TourFormat.firstVersion,
     name: options.name,
     description: options.description ?? '',
-    type: TourTypeOfTopology[request.topology],
+    type:
+      request.event === undefined
+        ? TourTypeOfTopology[request.topology]
+        : TourType.eventDestination,
     tags: options.tags ?? [],
     favorite: false,
     author: { name: null, source: TourSource.generator },
@@ -338,7 +341,15 @@ export function tourFromCandidate(
       ...(request.clearCustoms === true ? { customs: true } : {}),
     },
     sideLoops: [],
-    event: null,
+    event:
+      request.event === undefined
+        ? null
+        : {
+            name: request.event.name,
+            url: request.event.url,
+            startDate: request.event.startDate,
+            endDate: request.event.endDate,
+          },
     ...routeFigures(candidate),
     provenance: options.provenance,
     progress: {

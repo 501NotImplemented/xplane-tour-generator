@@ -264,7 +264,12 @@ export const TourSchema = z
     rules: TourRulesSchema,
     sideLoops: z.array(z.unknown()).max(0),
     event: z
-      .object({ name: Name(TourLimit.maxNameLength), url: z.url().max(Bound.url).nullable() })
+      .object({
+        name: Name(TourLimit.maxNameLength),
+        url: z.url().max(Bound.url).nullable(),
+        startDate: z.iso.date().exactOptional(),
+        endDate: z.iso.date().exactOptional(),
+      })
       .nullable(),
     totals: z.object({ totalNm: Distance, flightMinutes: Count, days: Count }),
     score: Score.nullable(),

@@ -13,6 +13,7 @@ import {
   RouteTopology,
   TestPresetId,
   TourLimit,
+  type TourEvent,
   LandingSource,
   WarningCode,
   type GeneratorRequest,
@@ -29,6 +30,11 @@ export interface GeneratorForm {
   readonly topology: RouteTopology;
   readonly departure: string;
   readonly destination: string;
+  /** An event at the destination (point to point): name, dates, website; '' when none. */
+  readonly eventName: string;
+  readonly eventStart: string;
+  readonly eventEnd: string;
+  readonly eventUrl: string;
   /** Stops, or the number of spokes of a hub and spoke tour. */
   readonly stops: number;
   /** Hub and spoke: stops on each spoke. */
@@ -58,6 +64,10 @@ export const DefaultGeneratorForm: GeneratorForm = {
   topology: RouteTopology.radialLoop,
   departure: '',
   destination: '',
+  eventName: '',
+  eventStart: '',
+  eventEnd: '',
+  eventUrl: '',
   stops: GeneratorLimit.defaultStops,
   spokeStops: GeneratorLimit.defaultSpokeStops,
   aircraftClass: AircraftClassId.lightPiston,
@@ -131,6 +141,7 @@ export function toRequestBody(
     topology: form.topology,
     departure: form.departure.trim().toUpperCase(),
     ...(pointToPoint && destination !== '' ? { destination } : {}),
+    ...(pointToPoint ? eventOf(form) : {}),
     stops: form.stops,
     ...(hub ? { spokeStops: form.spokeStops } : {}),
     aircraftClass: form.aircraftClass,
@@ -185,6 +196,21 @@ export function toSurpriseBody(
   };
 }
 
+/** The event part of a request: only with a name and both dates. */
+export function eventOf(form: GeneratorForm): { event?: TourEvent } {
+  const name = form.eventName.trim();
+  if (name === '' || form.eventStart === '' || form.eventEnd === '') return {};
+  const url = form.eventUrl.trim();
+  return {
+    event: {
+      name,
+      url: url === '' ? null : url,
+      startDate: form.eventStart,
+      endDate: form.eventEnd,
+    },
+  };
+}
+
 /** The form holding what a request (a surprise) chose, to make it again or change it. */
 export function withRequest(form: GeneratorForm, request: GeneratorRequest): GeneratorForm {
   return {
@@ -192,6 +218,10 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     topology: request.topology,
     departure: request.departure,
     destination: request.destination ?? '',
+    eventName: request.event?.name ?? '',
+    eventStart: request.event?.startDate ?? '',
+    eventEnd: request.event?.endDate ?? '',
+    eventUrl: request.event?.url ?? '',
     stops: request.stops,
     spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
     clearCustoms: request.clearCustoms ?? form.clearCustoms,

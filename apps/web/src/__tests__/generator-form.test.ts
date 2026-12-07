@@ -16,6 +16,7 @@ import {
 } from '@xtour/core';
 import {
   DefaultGeneratorForm,
+  eventOf,
   candidateKey,
   defaultTourDescription,
   defaultTourName,
@@ -238,5 +239,23 @@ describe('saving a candidate', () => {
     expect(candidateKey(request, first, 0)).not.toBe(
       candidateKey({ ...request, seed: 2 }, first, 0),
     );
+  });
+});
+
+describe('an event to fly to', () => {
+  const form = {
+    ...DefaultGeneratorForm,
+    eventName: ' Grid fly-in ',
+    eventStart: '2027-07-20',
+    eventEnd: '2027-07-26',
+    eventUrl: '',
+  };
+
+  it('goes into the request only with a name and both dates', () => {
+    expect(eventOf(form)).toEqual({
+      event: { name: 'Grid fly-in', url: null, startDate: '2027-07-20', endDate: '2027-07-26' },
+    });
+    expect(eventOf({ ...form, eventEnd: '' })).toEqual({});
+    expect(eventOf({ ...form, eventName: ' ' })).toEqual({});
   });
 });

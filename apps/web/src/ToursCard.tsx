@@ -20,6 +20,8 @@ import {
   legResults,
   type LegProgress,
   type RecorderStatus,
+  EventTiming,
+  eventTiming,
   type Tour,
   type TourEdit,
   type TourPicture,
@@ -669,6 +671,7 @@ function TourEditor({
         </p>
       )}
       {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
+      {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}
       {briefing !== undefined && <Markdown text={briefing} />}
       <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
       {tour.warnings.length > 0 && (
@@ -1294,4 +1297,32 @@ function saveBlob(blob: Blob, file: string): void {
   link.download = file;
   link.click();
   setTimeout(() => URL.revokeObjectURL(url));
+}
+
+/** An Event Destination tour's event, with a note when the tour is flown after it. */
+function EventLine({
+  event,
+  plannedAt,
+}: {
+  readonly event: NonNullable<Tour['event']>;
+  readonly plannedAt: string;
+}) {
+  const { t } = useTranslation();
+  const { startDate, endDate } = event;
+  const dated = startDate !== undefined && endDate !== undefined;
+  const past = dated && eventTiming({ startDate, endDate }, plannedAt) === EventTiming.after;
+  return (
+    <p className="tour-event">
+      {t(CommonKey.toursEvent)}{' '}
+      {event.url === null ? (
+        <strong>{event.name}</strong>
+      ) : (
+        <a href={event.url} target="_blank" rel="noreferrer">
+          <strong>{event.name}</strong>
+        </a>
+      )}
+      {dated && ` · ${event.startDate} – ${event.endDate}`}
+      {past && <span className="muted"> · {t(CommonKey.toursEventPast)}</span>}
+    </p>
+  );
 }
