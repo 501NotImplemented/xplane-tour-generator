@@ -81,6 +81,13 @@ section becomes the notes of the GitHub release.
   website) at the destination; the tour is planned to land the day
   before it opens, saved as an event tour, and the tour view says when it
   is planned after the event.
+- Event calendar: "From the calendar" in Fly to an event fills the
+  destination, name, website and dates from 26 airshows and fly-ins
+  (AirVenture, AERO, RIAT, Farnborough, Duxford, Avalon and more; dates
+  only where the organiser has published them, with the page they were
+  read from), plus the pilot's own events (`events.json` in the data
+  folder). API `/api/event-catalog`, MCP tools `list_events`,
+  `add_event`, `remove_event`.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

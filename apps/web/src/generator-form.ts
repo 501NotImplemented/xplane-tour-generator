@@ -22,6 +22,8 @@ import {
   type RouteCandidate,
   type RouteWarning,
   type TestPreset,
+  EventCatalog,
+  type CatalogEvent,
 } from '@xtour/core';
 import { PersonalFeatures } from './personal';
 import { countryName } from './rule-text';
@@ -209,6 +211,44 @@ export function eventOf(form: GeneratorForm): { event?: TourEvent } {
       endDate: form.eventEnd,
     },
   };
+}
+
+/**
+ * The form flying to a calendar event: its airport as the destination, its
+ * name, website and dates. An event without published dates clears them,
+ * for the pilot to give from the event's website.
+ */
+export function withCatalogEvent(form: GeneratorForm, event: CatalogEvent): GeneratorForm {
+  return {
+    ...form,
+    destination: event.ident,
+    eventName: event.name,
+    eventUrl: event.url ?? '',
+    eventStart: event.startDate ?? '',
+    eventEnd: event.endDate ?? '',
+  };
+}
+
+/** The event in the form, to keep in the pilot's own list; undefined without a name or airport. */
+export function ownEventOf(
+  form: GeneratorForm,
+): { name: string; ident: string; startDate?: string; endDate?: string; url?: string } | undefined {
+  const name = form.eventName.trim();
+  const ident = form.destination.trim().toUpperCase();
+  if (name === '' || ident === '') return undefined;
+  const url = form.eventUrl.trim();
+  const dated = form.eventStart !== '' && form.eventEnd !== '';
+  return {
+    name,
+    ident,
+    ...(dated ? { startDate: form.eventStart, endDate: form.eventEnd } : {}),
+    ...(url === '' ? {} : { url }),
+  };
+}
+
+/** An event the pilot added, not one of the built-in catalog. */
+export function isOwnEvent(event: CatalogEvent): boolean {
+  return !EventCatalog.some((entry) => entry.id === event.id);
 }
 
 /** The form holding what a request (a surprise) chose, to make it again or change it. */

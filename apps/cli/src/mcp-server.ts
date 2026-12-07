@@ -20,6 +20,8 @@ import {
   SaveHybridTourInput,
   CreateGrandTourInput,
   GrandTourIdInput,
+  AddEventInput,
+  EventIdInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -492,6 +494,46 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         await writeFile(file, bytes);
         return { folder, files: [file] };
       }),
+  );
+
+  server.registerTool(
+    ToolName.listEvents,
+    {
+      title: 'List events',
+      description:
+        'Airshows, fly-ins and festivals with their host airport (ident): the built-in ' +
+        "catalog and the pilot's own. Dated events not over yet come first; the others " +
+        'carry when they usually take place (recurrence) and the pilot gives the dates. ' +
+        'Pass one to generate_candidates as event {name, url, startDate, endDate} with the ' +
+        'ident as the destination. all: true keeps past editions too.',
+      inputSchema: z.object({ all: z.boolean().default(false) }),
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.listEvents(input.all)),
+  );
+
+  server.registerTool(
+    ToolName.addEvent,
+    {
+      title: 'Add an own event',
+      description:
+        "Keeps an event in the pilot's own list: a name, the host airport, both dates or " +
+        'none, the website and when it usually takes place.',
+      inputSchema: AddEventInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => api.addEvent(input)),
+  );
+
+  server.registerTool(
+    ToolName.removeEvent,
+    {
+      title: 'Remove an own event',
+      description: "Removes one of the pilot's own events (the built-in catalog stays).",
+      inputSchema: EventIdInput,
+      annotations: { ...writing, destructiveHint: true },
+    },
+    (input) => answerLater(async () => api.removeEvent(input)),
   );
 
   server.registerTool(

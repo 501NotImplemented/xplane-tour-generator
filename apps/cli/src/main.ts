@@ -20,6 +20,7 @@ import {
   FlightLibrary,
   GrandTourLibrary,
   SeriesLibrary,
+  EventLibrary,
   TourApi,
   TourLibrary,
 } from '@xtour/api';
@@ -116,6 +117,7 @@ async function main(): Promise<number> {
     ),
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
+    ownEvents: new EventLibrary(directories.data),
     fmsFolder: () => (xplane ? path.join(xplane, ...FmsFormat.folder) : undefined),
     // The index the application keeps is read, or made once per AIRAC cycle.
     navdata: new NavdataService({

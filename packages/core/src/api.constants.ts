@@ -83,6 +83,10 @@ export const ApiPath = {
   grandTourPackage: '/api/grand-tours/:id/package',
   /** POST: a whole grand tour's `.xtour` into the library. */
   grandTourImport: '/api/grand-tours/import',
+  /** GET: the event catalog and the pilot's own (`?all=true` keeps past ones); POST: an own event. */
+  eventCatalog: '/api/event-catalog',
+  /** DELETE: an own event. */
+  eventCatalogOne: '/api/event-catalog/:id',
   series: '/api/series',
   seriesPreview: '/api/series/preview',
   seriesOne: '/api/series/:id',

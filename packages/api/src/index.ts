@@ -9,6 +9,7 @@ export * from './provenance';
 export * from './tour-schema';
 export * from './tour-library';
 export * from './grand-tour-library';
+export * from './event-library';
 export * from './series-library';
 export * from './tour-package';
 export * from './grand-tour-package';
