@@ -79,6 +79,7 @@ export const GrandTourSchema = z.object({
         .enum(Object.values(AirlineTourStyle) as [AirlineTourStyle, ...AirlineTourStyle[]])
         .exactOptional(),
       hub: z.string().min(1).exactOptional(),
+      source: z.string().min(1).max(GrandTourLimit.maxSourceLength).exactOptional(),
     })
     .exactOptional(),
 });

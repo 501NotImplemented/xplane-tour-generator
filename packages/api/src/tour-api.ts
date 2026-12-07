@@ -1631,6 +1631,7 @@ export class TourApi {
         ...(input.style === AirlineTourStyle.outAndBack
           ? { style: input.style, hub: plan.stops[0]?.ident ?? '' }
           : {}),
+        ...(input.source === undefined ? {} : { source: cleanText(input.source) }),
       },
     };
     await library.save(grandTour);

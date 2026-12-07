@@ -612,6 +612,11 @@ function GrandProgress({
             </strong>{' '}
             <span className="muted small">{t(CommonKey.grandRoutesFlownHint)}</span>
           </p>
+          {view.grandTour.airline?.source !== undefined && (
+            <p className="muted small">
+              {t(CommonKey.grandRoutesSource, { source: view.grandTour.airline.source })}
+            </p>
+          )}
         </>
       )}
       <progress max={Math.max(1, counts.total)} value={counts.visited} />
