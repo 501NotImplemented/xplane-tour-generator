@@ -991,4 +991,10 @@ export const PlanFerryInput = z.object({
   at: Instant.optional().describe('When the ferry starts; default now'),
 });
 export type PlanFerryInput = z.output<typeof PlanFerryInput>;
+
+export const SaveFerryInput = PlanFerryInput.extend({
+  name: TourName.optional().describe('Name of the tour; default the route and the aircraft'),
+  description: z.string().max(TourLimit.maxDescriptionLength).optional(),
+});
+export type SaveFerryInput = z.output<typeof SaveFerryInput>;
 export type EventIdInput = z.output<typeof EventIdInput>;

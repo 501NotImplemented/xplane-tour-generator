@@ -32,7 +32,8 @@ const MissingKeys: Readonly<Record<RequiredPerformance, CommonKey>> = {
   cruiseFuelFlow: CommonKey.profilesCruiseFuelFlow,
 };
 
-export function AircraftProfilesCard() {
+/** `onChanged`: a profile was added, changed or removed. */
+export function AircraftProfilesCard({ onChanged }: { readonly onChanged?: () => void }) {
   const { t } = useTranslation();
   const [profiles, setProfiles] = useState<readonly ListedProfile[]>();
   const [editing, setEditing] = useState<{ id?: string; draft: ProfileDraft }>();
@@ -54,6 +55,7 @@ export function AircraftProfilesCard() {
     try {
       await action();
       await reload();
+      onChanged?.();
     } catch (failure) {
       setError(t(CommonKey.profilesFailed, { reason: errorText(failure, t) }));
     } finally {

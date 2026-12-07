@@ -122,6 +122,8 @@ export interface HttpServerServices {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft profiles (ferry flights); absent: not offered. */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  /** The app's texts for a saved ferry tour's briefing. */
+  readonly ferryText?: TourApiOptions['ferryText'];
   readonly airlineData?: AirlineData;
   /** X-Plane's navdata for IFR routes (plan, section 22); absent: legs stay direct. */
   readonly navdata?: TourApiOptions['navdata'];
@@ -239,6 +241,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.aircraftProfiles === undefined
       ? {}
       : { aircraftProfiles: services.aircraftProfiles }),
+    ...(services.ferryText === undefined ? {} : { ferryText: services.ferryText }),
     ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.flights === undefined
