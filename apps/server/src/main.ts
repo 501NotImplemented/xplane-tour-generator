@@ -421,6 +421,10 @@ async function main(): Promise<void> {
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
     aircraftProfiles: new AircraftProfileLibrary(directories.data),
+    ferryText: {
+      locales: () => locales.summaries().map((entry) => entry.locale),
+      text: (locale, key) => locales.translate(locale, I18nNamespace.common, key),
+    },
     airlineData: new AirlineData(
       path.join(directories.data, 'airlines'),
       httpFetchBytes(WikimediaUserAgent),

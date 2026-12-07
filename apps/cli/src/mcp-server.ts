@@ -53,6 +53,7 @@ import {
   type SeriesPreview,
   SaveAircraftProfileInput,
   PlanFerryInput,
+  SaveFerryInput,
   AircraftProfileIdInput,
   MaxLnmPerfLength,
   type TourApi,
@@ -696,6 +697,21 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: reading,
     },
     (input) => answerLater(async () => api.planFerry(input)),
+  );
+
+  server.registerTool(
+    ToolName.saveFerry,
+    {
+      title: 'Save a ferry flight as a tour',
+      description:
+        'Plans the ferry as plan_ferry does and saves it in the library as a one-way tour of ' +
+        'type ferry: each stop says why it is there (fuel, customs, overnight), each leg keeps ' +
+        'the ferry alternates, and the tour carries the Ferry Flight Briefing when the app has ' +
+        'its texts. Show the pilot the plan_ferry result first and save only when they agree.',
+      inputSchema: SaveFerryInput,
+      annotations: { ...writing, idempotentHint: false, openWorldHint: false },
+    },
+    (input) => answerLater(async () => brief((await api.saveFerry(input)).tour)),
   );
 
   server.registerTool(

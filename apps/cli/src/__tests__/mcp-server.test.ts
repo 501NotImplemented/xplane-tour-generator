@@ -51,6 +51,8 @@ async function connect() {
     airports: source,
     tours: new TourLibrary(directory, 'test'),
     aircraftProfiles: new AircraftProfileLibrary(directory),
+    // Each key as its own text: enough to see the briefing is written in every language.
+    ferryText: { locales: () => ['en', 'uk'], text: (_locale, key) => key },
     now: () => new Date('2027-06-15T06:00:00.000Z'),
     pilotHistory: async () => ({ visited: ['G00', 'G11'], lastLanding: null, logbookFlights: 3 }),
   });
@@ -130,6 +132,33 @@ describe('MCP server', () => {
     expect(plan.legs.every((leg) => leg.distanceNm <= plan.rangeNm)).toBe(true);
     expect(plan.legs.every((leg) => leg.alternates.length > 0)).toBe(true);
     expect(plan.stops.every((stop) => stop.stopClass === 'other' && !stop.fuelVerified)).toBe(true);
+
+    const saved2 = await client.callTool({
+      name: ToolName.saveFerry,
+      arguments: {
+        departure: 'G00',
+        destination: 'G99',
+        profileId: saved.id,
+        aircraftClass: 'light-piston',
+        name: 'Cub delivery',
+      },
+    });
+    const tourId = (JSON.parse(text(saved2)) as { id: string }).id;
+    const tour = JSON.parse(
+      text(await client.callTool({ name: ToolName.getTour, arguments: { id: tourId } })),
+    ) as {
+      type: string;
+      warnings: { code: string }[];
+      stops: { classification: string | null }[];
+      briefings?: Record<string, { text: string }>;
+    };
+    expect(tour.type).toBe('ferry');
+    expect(tour.warnings.some((warning) => warning.code === 'no-alternate')).toBe(false);
+    expect(tour.stops.slice(1, -1).every((stop) => stop.classification?.startsWith('fuel'))).toBe(
+      true,
+    );
+    expect(Object.keys(tour.briefings ?? {})).toEqual(['en', 'uk']);
+    expect(tour.briefings?.en?.text).toContain('ferryBriefing.assumption.stillAir');
 
     const lacking = await client.callTool({
       name: ToolName.saveAircraftProfile,

@@ -100,6 +100,8 @@ export interface FerryLeg {
 export interface FerryStop {
   readonly ident: string;
   readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
   readonly isoCountry: string | null;
   readonly stopClass: StopClass;
   readonly purposes: readonly StopPurpose[];
@@ -135,6 +137,8 @@ export interface FerryPlan {
   readonly crewDayHours: number;
   /** Taxi fuel used; 0 when the profile does not give it. */
   readonly taxiFuel: number;
+  /** The shortest runway used: the profile's minimum or the class's. */
+  readonly runwayMeters: number;
   readonly warnings: readonly { readonly code: FerryWarning; readonly ident: string }[];
 }
 
@@ -383,6 +387,8 @@ export function planFerry(
     return {
       ident: airport.ident,
       name: airport.name,
+      latitude: airport.latitude,
+      longitude: airport.longitude,
       isoCountry: airport.isoCountry,
       stopClass,
       purposes,
@@ -410,6 +416,7 @@ export function planFerry(
     reservePercent,
     crewDayHours,
     taxiFuel: fuel.taxi,
+    runwayMeters,
     // Each warning once.
     warnings: unique,
   };

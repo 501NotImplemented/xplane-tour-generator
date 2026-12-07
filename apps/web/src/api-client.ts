@@ -34,6 +34,7 @@ import {
   type AircraftPerformance,
   type AircraftProfile,
   type RequiredPerformance,
+  type FerryPlanView,
   type ScoreWeights,
   type HybridPreview,
   type HybridSection,
@@ -162,6 +163,17 @@ export interface OwnEventBody {
   readonly startDate?: string;
   readonly endDate?: string;
   readonly url?: string;
+}
+
+/** What the ferry planner asks for (POST /api/ferry/plan). */
+export interface FerryRequest {
+  readonly departure: string;
+  readonly destination: string;
+  readonly profileId: string;
+  readonly aircraftClass: AircraftClassId;
+  readonly reserveMinutes?: number;
+  readonly reservePercent?: number;
+  readonly crewDayHours?: number;
 }
 
 export async function send<T>(method: string, path: string, body?: unknown): Promise<T> {
@@ -849,6 +861,13 @@ export const api = {
     send('POST', ApiPath.aircraftProfileImport, request),
   removeAircraftProfile: (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.aircraftProfile.replace(':id', encodeURIComponent(id))),
+
+  /** A ferry flight plan with its briefing (nothing saved). */
+  planFerry: (request: FerryRequest): Promise<FerryPlanView> =>
+    send('POST', ApiPath.ferryPlan, request),
+  /** Plans the ferry again and saves it as a one-way tour. */
+  saveFerry: async (request: FerryRequest & { name?: string }): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', ApiPath.ferrySave, request)).tour,
 
   pilotHistory: async (): Promise<PilotHistory> =>
     (await expectOk(await fetch(ApiPath.pilotHistory))).json() as Promise<PilotHistory>,

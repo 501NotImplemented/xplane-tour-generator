@@ -16,10 +16,16 @@ import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
   AircraftClasses,
+  WarningCode,
+  FerryBriefingKey,
   FerryError,
+  ferryBriefing,
+  ferryBriefingMarkdown,
+  fillText,
   planFerry,
   type FerryPlan,
-  type FuelUnit,
+  type FerryPlanView,
+  type FerryEnd,
   Application,
   BuiltInLocales,
   CoverFormat,
@@ -162,6 +168,7 @@ import {
   type GetAirportInput,
   type GetAlternatesInput,
   type PlanFerryInput,
+  type SaveFerryInput,
   type SurpriseInput,
   type ImportLnmplnInput,
   type LegInput,
@@ -287,6 +294,14 @@ export interface TourApiOptions {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft performance profiles (ferry flights). */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  /**
+   * The app's texts, for the briefing a saved ferry tour keeps in each
+   * language; absent: the tour is saved without one.
+   */
+  readonly ferryText?: {
+    readonly locales: () => readonly string[];
+    readonly text: (locale: string, key: string) => string;
+  };
   /** Airline routes data, downloaded on request (section 22.1). */
   readonly airlineData?: AirlineData;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
@@ -353,23 +368,8 @@ export interface GetAlternatesResult extends WithProvenance {
   readonly alternates: readonly Alternate[];
 }
 
-/** A ferry plan with its two ends and the profile it was planned for. */
-export interface PlanFerryResult extends FerryPlan, WithProvenance {
-  readonly departure: FerryEnd;
-  readonly destination: FerryEnd;
-  readonly profile: {
-    readonly id: string;
-    readonly name: string;
-    readonly fuelUnit: FuelUnit;
-    readonly missing: readonly RequiredPerformance[];
-  };
-}
-
-export interface FerryEnd {
-  readonly ident: string;
-  readonly name: string;
-  readonly isoCountry: string | null;
-}
+/** A ferry plan as the API answers it. */
+export interface PlanFerryResult extends FerryPlanView, WithProvenance {}
 
 /** Where airline routes come from, shown with them. */
 export interface AirlineSourceInfo {
@@ -1679,9 +1679,92 @@ export class TourApi {
 
   /**
    * A ferry flight: legs within the profile's range plus reserve, fewest
-   * stops first, with alternates and overnight stops (Phase 9).
+   * stops first, with alternates, overnight stops and the briefing (Phase 9).
    */
   async planFerry(input: PlanFerryInput): Promise<PlanFerryResult> {
+    return (await this.ferry(input)).result;
+  }
+
+  /**
+   * Plans a ferry flight and saves it as a one-way ferry tour: its stops
+   * say why they are there, its legs keep the ferry's alternates, and its
+   * briefing is the Ferry Flight Briefing in each language there is.
+   */
+  async saveFerry(input: SaveFerryInput): Promise<TourResult> {
+    const library = this.library();
+    const { result, profile, aircraft } = await this.ferry(input);
+    const route = [result.departure.ident, ...result.legs.map((leg) => leg.to)];
+    const plannedAt = (input.at === undefined ? this.now() : new Date(input.at)).toISOString();
+    const skeleton = this.skeletonTour({
+      name: cleanText(
+        input.name ?? `${result.departure.ident} – ${result.destination.ident} (${profile.name})`,
+      ).slice(0, ApiLimit.maxTourNameLength),
+      aircraft,
+      rules: { ...defaultRules(aircraft.visualRules), customs: true },
+      plannedAt,
+      source: TourSource.generator,
+      tags: ['ferry'],
+      ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
+      settings: {
+        avoidHubs: false,
+        legMinNm: Math.min(
+          aircraft.legNm.min,
+          ...result.legs.map((leg) => Math.floor(leg.distanceNm)),
+        ),
+        legMaxNm: Math.ceil(result.rangeNm),
+      },
+    });
+    const routed = this.reroute(skeleton, route, { added: route, plannedAt });
+    const purposes = new Map(result.stops.map((stop) => [stop.ident, stop.purposes.join('+')]));
+    const text = this.options.ferryText;
+    const unit = result.profile.fuelUnit;
+    const tour: Tour = {
+      ...routed,
+      type: TourType.ferry,
+      stops: routed.stops.map((stop) => ({
+        ...stop,
+        classification: purposes.get(stop.ident) ?? stop.classification,
+      })),
+      legs: routed.legs.map((leg, index) => ({
+        ...leg,
+        alternates: result.legs[index]?.alternates ?? leg.alternates,
+      })),
+      totals: { ...routed.totals, days: result.days },
+      // The generator looked for alternates in its own smaller radius; the ferry's are on the legs.
+      warnings: routed.warnings.filter(
+        (warning) =>
+          warning.code !== WarningCode.noAlternate ||
+          (warning.leg !== undefined && (result.legs[warning.leg]?.alternates.length ?? 0) === 0),
+      ),
+      ...(text === undefined
+        ? {}
+        : {
+            briefings: Object.fromEntries(
+              text.locales().map((locale) => {
+                const say = (key: string, values?: Readonly<Record<string, string | number>>) =>
+                  fillText(text.text(locale, key), values);
+                return [
+                  locale,
+                  {
+                    title: '',
+                    text: `# ${say(FerryBriefingKey.title)}
+
+${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
+                  },
+                ];
+              }),
+            ),
+          }),
+    };
+    await library.create(tour);
+    return { tour: (await library.get(tour.id)) ?? tour };
+  }
+
+  private async ferry(input: PlanFerryInput): Promise<{
+    readonly result: PlanFerryResult;
+    readonly profile: AircraftProfile;
+    readonly aircraft: AircraftClass;
+  }> {
     const profile = await this.profileLibrary().get(input.profileId);
     if (profile === undefined) {
       throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${input.profileId}.`);
@@ -1697,40 +1780,15 @@ export class TourApi {
     };
     const departure = find(input.departure);
     const destination = find(input.destination);
+    const aircraft = AircraftClasses[input.aircraftClass];
+    let plan: FerryPlan;
     try {
-      const plan = planFerry(
-        departure,
-        destination,
-        pool,
-        profile,
-        AircraftClasses[input.aircraftClass],
-        {
-          ...(input.reserveMinutes === undefined ? {} : { reserveMinutes: input.reserveMinutes }),
-          ...(input.reservePercent === undefined ? {} : { reservePercent: input.reservePercent }),
-          ...(input.crewDayHours === undefined ? {} : { crewDayHours: input.crewDayHours }),
-          at: input.at === undefined ? this.now() : new Date(input.at),
-        },
-      );
-      return {
-        ...plan,
-        departure: {
-          ident: departure.ident,
-          name: departure.name,
-          isoCountry: departure.isoCountry,
-        },
-        destination: {
-          ident: destination.ident,
-          name: destination.name,
-          isoCountry: destination.isoCountry,
-        },
-        profile: {
-          id: profile.id,
-          name: profile.name,
-          fuelUnit: profile.fuelUnit,
-          missing: missingPerformance(profile),
-        },
-        provenance: this.calculated(),
-      };
+      plan = planFerry(departure, destination, pool, profile, aircraft, {
+        ...(input.reserveMinutes === undefined ? {} : { reserveMinutes: input.reserveMinutes }),
+        ...(input.reservePercent === undefined ? {} : { reservePercent: input.reservePercent }),
+        ...(input.crewDayHours === undefined ? {} : { crewDayHours: input.crewDayHours }),
+        at: input.at === undefined ? this.now() : new Date(input.at),
+      });
     } catch (error) {
       if (!(error instanceof FerryError)) throw error;
       throw new ApiError(
@@ -1740,6 +1798,30 @@ export class TourApi {
         error.message,
       );
     }
+    const end = (airport: GeneratorAirport): FerryEnd => ({
+      ident: airport.ident,
+      name: airport.name,
+      latitude: airport.latitude,
+      longitude: airport.longitude,
+      isoCountry: airport.isoCountry,
+    });
+    return {
+      profile,
+      aircraft,
+      result: {
+        ...plan,
+        departure: end(departure),
+        destination: end(destination),
+        profile: {
+          id: profile.id,
+          name: profile.name,
+          fuelUnit: profile.fuelUnit,
+          missing: missingPerformance(profile),
+        },
+        briefing: ferryBriefing(plan, profile),
+        provenance: this.calculated(),
+      },
+    };
   }
 
   async removeAircraftProfile(input: AircraftProfileIdInput): Promise<RemoveTourResult> {

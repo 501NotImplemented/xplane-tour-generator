@@ -126,6 +126,8 @@ export const ApiPath = {
   aircraftProfile: '/api/aircraft-profiles/:id',
   /** POST: a ferry flight plan (Phase 9). */
   ferryPlan: '/api/ferry/plan',
+  /** POST: plans a ferry flight and saves it as a tour. */
+  ferrySave: '/api/ferry/save',
   /** GET: totals, places, groups, and the airline tours' progress. */
   pilotStatistics: '/api/pilot/statistics',
   /** GET: the companion's state; PUT {enabled}: turn it on or off. */

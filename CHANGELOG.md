@@ -68,6 +68,14 @@ section becomes the notes of the GitHub release.
   marked "fuel not verified"; every leg lists alternates within the
   reserve's reach and its flying day (overnight stops after 8 flying
   hours, changeable). API `POST /api/ferry/plan`, MCP tool `plan_ferry`.
+- Ferry Flight Briefing and planner page: under the aircraft profiles,
+  plan a ferry from one airport to another and see each leg's fuel, its
+  alternates and its day, the stops and why they are made, every
+  assumption (still air, reserve, taxi fuel, crew day, fuel not
+  verified) and every value the profile lacks; the route is drawn on
+  the map. "Save as a tour" keeps it as a one-way ferry tour with the
+  briefing in each language. API `POST /api/ferry/save`, MCP tool
+  `save_ferry`.
 
 ## 0.2.0
 

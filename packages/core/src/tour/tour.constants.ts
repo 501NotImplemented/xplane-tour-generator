@@ -47,6 +47,10 @@ export type StopRole = (typeof StopRole)[keyof typeof StopRole];
 export const StopClassification = {
   /** An airport of entry for customs and border control (customs.ts). */
   customs: 'customs',
+  /** Ferry flights: a stop for fuel; several reasons are joined by "+". */
+  fuel: 'fuel',
+  /** Ferry flights: the crew's day ends here. */
+  overnight: 'overnight',
 } as const;
 export type StopClassification = (typeof StopClassification)[keyof typeof StopClassification];
 
