@@ -10,6 +10,8 @@ import {
   AircraftClassId,
   AircraftClasses,
   CommonKey,
+  GrandStageBy,
+  GrandTourExamples,
   GrandTargetStatus,
   GrandTourLimit,
   type GrandTourView,
@@ -37,6 +39,8 @@ interface GrandForm {
   readonly start: string;
   readonly returnHome: boolean;
   readonly stageLegs: number;
+  readonly stageBy: GrandStageBy;
+  readonly stageHours: number;
   readonly skipVisited: boolean;
   readonly onlyInstalledScenery: boolean;
   readonly name: string;
@@ -49,6 +53,8 @@ const EmptyForm: GrandForm = {
   start: '',
   returnHome: true,
   stageLegs: GrandTourLimit.defaultStageLegs,
+  stageBy: GrandStageBy.legs,
+  stageHours: GrandTourLimit.defaultStageHours,
   skipVisited: true,
   onlyInstalledScenery: false,
   name: '',
@@ -61,6 +67,8 @@ const requestOf = (form: GrandForm): GrandTourRequestBody => ({
   start: form.start.trim().toUpperCase(),
   returnHome: form.returnHome,
   stageLegs: form.stageLegs,
+  stageBy: form.stageBy,
+  stageHours: form.stageHours,
   skipVisited: form.skipVisited,
   onlyInstalledScenery: form.onlyInstalledScenery,
   allowClosed: false,
@@ -220,6 +228,38 @@ export function GrandTourCard({
           }}
         >
           <label>
+            {t(CommonKey.grandExample)}{' '}
+            <select
+              value=""
+              onChange={(event) => {
+                const example = GrandTourExamples.find((item) => item.id === event.target.value);
+                if (example === undefined) return;
+                const { request } = example;
+                update({
+                  country: request.countries[0],
+                  regions: [],
+                  aircraftClass: request.aircraftClass,
+                  start: request.start,
+                  returnHome: request.returnHome,
+                  stageLegs: request.stageLegs,
+                  stageBy: request.stageBy,
+                  stageHours:
+                    'stageHours' in request ? request.stageHours : GrandTourLimit.defaultStageHours,
+                  skipVisited: request.skipVisited,
+                  onlyInstalledScenery: request.onlyInstalledScenery,
+                  name: t(`grand.examples.${example.id}`),
+                });
+              }}
+            >
+              <option value="">—</option>
+              {GrandTourExamples.map((example) => (
+                <option key={example.id} value={example.id}>
+                  {t(`grand.examples.${example.id}`)}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
             {t(CommonKey.grandCountry)}{' '}
             <select
               required
@@ -249,7 +289,37 @@ export function GrandTourCard({
             />
           </label>
           <label>
-            {t(CommonKey.grandStageLegs)}{' '}
+            {t(CommonKey.grandStageBy)}{' '}
+            <select
+              value={form.stageBy}
+              onChange={(event) => update({ stageBy: event.target.value as GrandStageBy })}
+            >
+              <option value={GrandStageBy.legs}>{t(CommonKey.grandStageByLegs)}</option>
+              <option value={GrandStageBy.hours}>{t(CommonKey.grandStageByHours)}</option>
+              <option value={GrandStageBy.region}>{t(CommonKey.grandStageByRegion)}</option>
+            </select>
+          </label>
+          {form.stageBy === GrandStageBy.hours && (
+            <label>
+              {t(CommonKey.grandStageHours)}{' '}
+              <input
+                type="number"
+                min={GrandTourLimit.minStageHours}
+                max={GrandTourLimit.maxStageHours}
+                step={0.5}
+                value={form.stageHours}
+                onChange={(event) => update({ stageHours: Number(event.target.value) })}
+              />
+            </label>
+          )}
+          <label
+            title={form.stageBy === GrandStageBy.legs ? undefined : t(CommonKey.grandStageMaxHint)}
+          >
+            {t(
+              form.stageBy === GrandStageBy.legs
+                ? CommonKey.grandStageLegs
+                : CommonKey.grandStageMaxLegs,
+            )}{' '}
             <input
               type="number"
               min={GrandTourLimit.minStageLegs}

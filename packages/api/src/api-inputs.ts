@@ -10,6 +10,7 @@ import {
   AircraftClassId,
   CoverFormat,
   GeneratorLimit,
+  GrandStageBy,
   GrandTourLimit,
   HybridLimit,
   PlanFileMaxBytes,
@@ -555,7 +556,23 @@ export const GrandTourRequestInput = z.object({
     .min(GrandTourLimit.minStageLegs)
     .max(GrandTourLimit.maxStageLegs)
     .default(GrandTourLimit.defaultStageLegs)
-    .describe('Legs per stage; each stage is a tour of its own'),
+    .describe(
+      'Legs per stage; each stage is a tour of its own. With stageBy hours or region: the most legs a stage may have',
+    ),
+  stageBy: z
+    .enum(Object.values(GrandStageBy) as [GrandStageBy, ...GrandStageBy[]])
+    .optional()
+    .describe(
+      'How stages are cut; default legs: every stageLegs legs, by flying hours (stageHours at cruise speed) or one stage per region (ISO 3166-2)',
+    ),
+  stageHours: z
+    .number()
+    .min(GrandTourLimit.minStageHours)
+    .max(GrandTourLimit.maxStageHours)
+    .optional()
+    .describe(
+      `With stageBy hours: the most flying hours of a stage at cruise speed; default ${GrandTourLimit.defaultStageHours}`,
+    ),
   skipVisited: z
     .boolean()
     .default(true)

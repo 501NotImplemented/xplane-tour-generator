@@ -15,7 +15,7 @@ import { greatCircleDistanceNm } from '../geo/great-circle';
 import { fitsAircraft, isHub } from '../generator/airport-suitability';
 import { AircraftClasses, type AircraftClass } from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
-import { GrandTourLimit } from './grand-tour.constants';
+import { GrandStageBy, GrandTourLimit } from './grand-tour.constants';
 import type {
   GrandRouteStop,
   GrandStagePlan,
@@ -257,7 +257,7 @@ export function planGrandTour(
   }
   if (request.returnHome && at.ident !== homeAirport.ident) goTo(homeAirport);
 
-  const stages = cutStages(route, request.stageLegs, byIdent);
+  const stages = cutStages(route, request, byIdent, aircraft.cruiseKts);
   const distanceNm = stages.reduce((sum, stage) => sum + stage.distanceNm, 0);
   return {
     area: all.map((airport) => airport.ident),
@@ -273,22 +273,56 @@ export function planGrandTour(
   };
 }
 
-/** The route in stages of `legs` legs; each stage starts where the one before ended. */
+/**
+ * The route in stages; each stage starts where the one before ended.
+ * Every `stageLegs` legs; or, by hours, before a leg that would take the
+ * stage past `stageHours` at cruise speed; or, by region, before the leg to
+ * a target in another region than the stage's first target. A stage never
+ * has more than `stageLegs` legs, nor fewer than one.
+ */
 function cutStages(
   route: readonly GrandRouteStop[],
-  legs: number,
+  request: GrandTourRequest,
   byIdent: ReadonlyMap<string, GeneratorAirport>,
+  cruiseKts: number,
 ): GrandStagePlan[] {
+  const by = request.stageBy ?? GrandStageBy.legs;
+  const maxLegs = request.stageLegs;
+  const maxMinutes = (request.stageHours ?? GrandTourLimit.defaultStageHours) * MinutesPerHour;
+  const legNm = (index: number): number => {
+    const from = byIdent.get(route[index - 1]?.ident ?? '');
+    const to = byIdent.get(route[index]?.ident ?? '');
+    return from === undefined || to === undefined ? 0 : greatCircleDistanceNm(from, to);
+  };
+  const regionOf = (stop: GrandRouteStop | undefined): string | undefined =>
+    stop === undefined || stop.connector ? undefined : byIdent.get(stop.ident)?.isoRegion;
+
   const stages: GrandStagePlan[] = [];
-  for (let first = 0; first < route.length - 1; first += legs) {
-    const stops = route.slice(first, first + legs + 1);
-    let distanceNm = 0;
-    for (let index = 1; index < stops.length; index += 1) {
-      const from = byIdent.get(stops[index - 1]?.ident ?? '');
-      const to = byIdent.get(stops[index]?.ident ?? '');
-      if (from !== undefined && to !== undefined) distanceNm += greatCircleDistanceNm(from, to);
+  let first = 0;
+  let distanceNm = 0;
+  let region: string | undefined;
+  for (let index = 1; index < route.length; index += 1) {
+    const legs = index - 1 - first;
+    const nm = legNm(index);
+    const next = regionOf(route[index]);
+    const cut =
+      legs > 0 &&
+      (legs >= maxLegs ||
+        (by === GrandStageBy.hours &&
+          ((distanceNm + nm) / cruiseKts) * MinutesPerHour > maxMinutes) ||
+        (by === GrandStageBy.region &&
+          next !== undefined &&
+          region !== undefined &&
+          next !== region));
+    if (cut) {
+      stages.push({ stops: route.slice(first, index), distanceNm });
+      first = index - 1;
+      distanceNm = 0;
+      region = undefined;
     }
-    stages.push({ stops, distanceNm });
+    distanceNm += nm;
+    region ??= next;
   }
+  if (route.length > 1) stages.push({ stops: route.slice(first), distanceNm });
   return stages;
 }

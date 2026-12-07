@@ -5,7 +5,7 @@
  * ordered stages, and works out the progress from the airports visited.
  */
 import type { AircraftClassId } from '../generator/generator.constants';
-import type { GrandTargetStatus, GrandTourFormat } from './grand-tour.constants';
+import type { GrandStageBy, GrandTargetStatus, GrandTourFormat } from './grand-tour.constants';
 
 /** What the pilot asks for. */
 export interface GrandTourRequest {
@@ -18,7 +18,15 @@ export interface GrandTourRequest {
   readonly start: string;
   /** The last stage ends back at the start. */
   readonly returnHome: boolean;
+  /**
+   * Legs per stage; with `stageBy` hours or region, the most legs a stage
+   * may have.
+   */
   readonly stageLegs: number;
+  /** How stages are cut; absent (older grand tours): every `stageLegs` legs. */
+  readonly stageBy?: GrandStageBy | undefined;
+  /** Flying hours per stage, with `stageBy` hours. */
+  readonly stageHours?: number | undefined;
   /** Airports already visited are left out of the targets. */
   readonly skipVisited: boolean;
   /** Only airports with a custom scenery pack installed. */
