@@ -78,6 +78,13 @@ export interface RouteContextOptions {
   readonly alternatesPerLeg?: number;
   readonly scoreWeights?: ScoreWeights | undefined;
   readonly customs?: boolean | undefined;
+  /**
+   * An event's overflow airports (plan, section 3.9): at the event airport
+   * they come first among the alternates, in the event's order, when they
+   * are within diversion range and usable.
+   */
+  readonly eventAlternates?:
+    { readonly at: string; readonly idents: readonly string[] } | undefined;
 }
 
 /** A context that works variation and alternates out once per airport. */
@@ -114,7 +121,17 @@ export function routeContext(options: RouteContextOptions): RouteContext {
       );
       near.set(to.ident, list);
     }
-    const others = list.filter((alternate) => alternate.ident !== from);
+    const event = options.eventAlternates;
+    const usable = list.filter((alternate) => alternate.ident !== from);
+    const others =
+      event === undefined || event.at !== to.ident
+        ? usable
+        : [
+            ...event.idents.flatMap((ident) =>
+              usable.filter((alternate) => alternate.ident === ident),
+            ),
+            ...usable.filter((alternate) => !event.idents.includes(alternate.ident)),
+          ];
     const ordered = entryFirst
       ? [
           ...others.filter((alternate) => isAirportOfEntry(alternate.ident)),

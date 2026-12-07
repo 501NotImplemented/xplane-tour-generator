@@ -8,7 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { CommonKey } from '@xtour/core';
 import { api } from './api-client';
 import { errorText } from './error-text';
-import { eventOf, flyInBases, toRequestBody, type GeneratorForm } from './generator-form';
+import { eventOf, identList, toRequestBody, type GeneratorForm } from './generator-form';
 
 /** Fewer bases make a plain event tour. */
 const MinBases = 2;
@@ -21,7 +21,7 @@ export function FlyInGroup({ form }: { form: GeneratorForm }) {
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<FlyInResult>();
   const [error, setError] = useState<string>();
-  const bases = flyInBases(text);
+  const bases = identList(text);
   const ready =
     bases.length >= MinBases && eventOf(form).event !== undefined && form.destination.trim() !== '';
 

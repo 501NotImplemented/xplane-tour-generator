@@ -8,6 +8,10 @@ section becomes the notes of the GitHub release.
 
 ### Added
 
+- An event's overflow airports: nearby airports that take its overflow
+  traffic, given in Fly to an event (or kept with your own events), come
+  first among the last leg's alternates.
+
 ## 0.2.0
 
 ### Added

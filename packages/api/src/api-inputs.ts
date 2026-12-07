@@ -140,6 +140,13 @@ const generatorFields = {
         .max(ApiLimit.maxUrlLength)
         .optional()
         .describe("The year's arrival procedure: a NOTAM or the organiser's arrival page"),
+      alternates: z
+        .array(Ident)
+        .max(ApiLimit.maxEventAlternates)
+        .optional()
+        .describe(
+          "Airports that take the event's overflow traffic, as the organiser or the NOTAM lists them: first among the last leg's alternates",
+        ),
     })
     .refine(validEventDates, 'The event must not end before it starts.')
     .optional()
@@ -781,6 +788,13 @@ export const AddEventInput = z
       .max(ApiLimit.maxUrlLength)
       .optional()
       .describe("The year's arrival procedure: a NOTAM or the organiser's arrival page"),
+    alternates: z
+      .array(Ident)
+      .max(ApiLimit.maxEventAlternates)
+      .optional()
+      .describe(
+        "Airports that take the event's overflow traffic, as the organiser or the NOTAM lists them: first among the last leg's alternates",
+      ),
     recurrence: z
       .string()
       .trim()

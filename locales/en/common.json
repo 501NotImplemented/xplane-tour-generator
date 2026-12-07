@@ -130,6 +130,8 @@
     "eventEnd": "Last day",
     "eventUrl": "Website",
     "eventArrival": "Arrival procedure (link)",
+    "eventAlternates": "Overflow airports",
+    "eventAlternatesHint": "Airports near the event that take its overflow traffic, as the organiser or the NOTAM lists them: they come first among the last leg's alternates.",
     "eventCalendar": "From the calendar",
     "eventCalendarNone": "— choose an event —",
     "eventOwn": "My events",

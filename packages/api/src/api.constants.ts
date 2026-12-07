@@ -7,6 +7,8 @@ export const ApiLimit = {
   /** When an event usually takes place, in words. */
   maxRecurrenceLength: 200,
   maxEventNoteLength: 500,
+  /** Overflow airports an event lists. */
+  maxEventAlternates: 10,
   /** Bases of one fly-in group: one tour each. */
   minFlyInBases: 2,
   maxFlyInBases: 10,
