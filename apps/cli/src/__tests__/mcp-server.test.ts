@@ -1,10 +1,10 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { mkdtemp, rm } from 'node:fs/promises';
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
-import { TourApi, TourLibrary, type AirportSource } from '@xtour/api';
+import { AircraftProfileLibrary, TourApi, TourLibrary, type AirportSource } from '@xtour/api';
 import type { AirportDetail, AirportSummary, GeneratorAirport } from '@xtour/core';
 import { ToolName } from '../cli.constants';
 import { createMcpServer } from '../mcp-server';
@@ -50,6 +50,7 @@ async function connect() {
   const api = new TourApi({
     airports: source,
     tours: new TourLibrary(directory, 'test'),
+    aircraftProfiles: new AircraftProfileLibrary(directory),
     now: () => new Date('2027-06-15T06:00:00.000Z'),
     pilotHistory: async () => ({ visited: ['G00', 'G11'], lastLanding: null, logbookFlights: 3 }),
   });
@@ -64,6 +65,30 @@ const text = (result: Awaited<ReturnType<Client['callTool']>>): string =>
   (result.content as { type: string; text: string }[])[0]?.text ?? '';
 
 describe('MCP server', () => {
+  it('imports a Little Navmap performance file and says what a ferry plan lacks', async () => {
+    const client = await connect();
+    const file = path.join(directory ?? '', 'collected.lnmperf');
+    await writeFile(
+      file,
+      '<LittleNavmap><AircraftPerf><Options><Name>An-28</Name><AircraftType>AN28</AircraftType>' +
+        '<FuelAsVolume>0</FuelAsVolume><JetFuel>1</JetFuel></Options><Perf>' +
+        '<UsableFuelLbsGal>0.000</UsableFuelLbsGal><Cruise><FuelFlowLbsGalPerHour>0.000' +
+        '</FuelFlowLbsGalPerHour><SpeedKtsTAS>0.000</SpeedKtsTAS></Cruise></Perf>' +
+        '</AircraftPerf></LittleNavmap>',
+    );
+    const imported = await client.callTool({
+      name: ToolName.importAircraftProfile,
+      arguments: { file },
+    });
+    expect(JSON.parse(text(imported))).toMatchObject({ name: 'An-28', jetFuel: true });
+    const listed = await client.callTool({ name: ToolName.listAircraftProfiles, arguments: {} });
+    expect(JSON.parse(text(listed)).profiles[0].missing).toEqual([
+      'usableFuel',
+      'cruiseSpeed',
+      'cruiseFuelFlow',
+    ]);
+  });
+
   it('offers every tool of the plan with its input schema', async () => {
     const client = await connect();
     const { tools } = await client.listTools();

@@ -38,6 +38,7 @@ import {
   GrandTourLibrary,
   SeriesLibrary,
   EventLibrary,
+  AircraftProfileLibrary,
   AirlineData,
   TourLibrary,
   addTestTours,
@@ -419,6 +420,7 @@ async function main(): Promise<void> {
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
+    aircraftProfiles: new AircraftProfileLibrary(directories.data),
     airlineData: new AirlineData(
       path.join(directories.data, 'airlines'),
       httpFetchBytes(WikimediaUserAgent),

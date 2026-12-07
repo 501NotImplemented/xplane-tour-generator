@@ -31,6 +31,9 @@ import {
   type CompanionStatus,
   type TafReports,
   type PilotStatisticsResponse,
+  type AircraftPerformance,
+  type AircraftProfile,
+  type RequiredPerformance,
   type ScoreWeights,
   type HybridPreview,
   type HybridSection,
@@ -833,6 +836,19 @@ export const api = {
     (
       await expectOk(await fetch(ApiPath.pilotStatistics))
     ).json() as Promise<PilotStatisticsResponse>,
+
+  /** The pilot's aircraft performance profiles, each with what a ferry plan still needs. */
+  aircraftProfiles: (): Promise<{
+    profiles: (AircraftProfile & { missing: RequiredPerformance[] })[];
+  }> => send('GET', ApiPath.aircraftProfiles),
+  saveAircraftProfile: (request: {
+    id?: string;
+    profile: AircraftPerformance;
+  }): Promise<AircraftProfile> => send('POST', ApiPath.aircraftProfiles, request),
+  importLnmPerf: (request: { fileName: string; text: string }): Promise<AircraftProfile> =>
+    send('POST', ApiPath.aircraftProfileImport, request),
+  removeAircraftProfile: (id: string): Promise<unknown> =>
+    send('DELETE', ApiPath.aircraftProfile.replace(':id', encodeURIComponent(id))),
 
   pilotHistory: async (): Promise<PilotHistory> =>
     (await expectOk(await fetch(ApiPath.pilotHistory))).json() as Promise<PilotHistory>,

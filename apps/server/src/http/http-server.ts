@@ -52,6 +52,7 @@ import {
   CatalogService,
   type CatalogCache,
   type FetchBytes,
+  type AircraftProfileLibrary,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
 import type { Logger } from '../logging';
@@ -119,6 +120,8 @@ export interface HttpServerServices {
   /** Tour series (plan, section 13); absent: not offered. */
   readonly series?: SeriesLibrary;
   readonly ownEvents?: EventLibrary;
+  /** The pilot's aircraft profiles (ferry flights); absent: not offered. */
+  readonly aircraftProfiles?: AircraftProfileLibrary;
   readonly airlineData?: AirlineData;
   /** X-Plane's navdata for IFR routes (plan, section 22); absent: legs stay direct. */
   readonly navdata?: TourApiOptions['navdata'];
@@ -233,6 +236,9 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),
     ...(services.ownEvents === undefined ? {} : { ownEvents: services.ownEvents }),
+    ...(services.aircraftProfiles === undefined
+      ? {}
+      : { aircraftProfiles: services.aircraftProfiles }),
     ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.flights === undefined

@@ -43,6 +43,9 @@ import {
   TourIdInput,
   UpdateTourInput,
   type TourApi,
+  SaveAircraftProfileInput,
+  ImportLnmPerfInput,
+  AircraftProfileIdInput,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { ApiPath, CoverFormat, CoverMediaType, PlanFileMaxBytes, TourLimit } from '@xtour/core';
@@ -75,6 +78,7 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.noSuchSeries]: HttpStatus.notFound,
   [ApiErrorCode.noNavdata]: HttpStatus.conflict,
   [ApiErrorCode.badHybrid]: HttpStatus.unprocessable,
+  [ApiErrorCode.badPerformance]: HttpStatus.unprocessable,
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
@@ -341,6 +345,32 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
     ),
   );
   app.get(ApiPath.grandTours, async () => api.listGrandTours());
+  // Aircraft performance profiles for ferry flights (Phase 9).
+  app.get(ApiPath.aircraftProfiles, async () => api.listAircraftProfiles());
+  app.post(
+    ApiPath.aircraftProfiles,
+    handle(
+      SaveAircraftProfileInput,
+      (request) => request.body,
+      (input) => api.saveAircraftProfile(input),
+    ),
+  );
+  app.post(
+    ApiPath.aircraftProfileImport,
+    handle(
+      ImportLnmPerfInput,
+      (request) => request.body,
+      (input) => api.importLnmPerf(input),
+    ),
+  );
+  app.delete(
+    ApiPath.aircraftProfile,
+    handle(
+      AircraftProfileIdInput,
+      (request) => request.params,
+      (input) => api.removeAircraftProfile(input),
+    ),
+  );
   app.post(
     ApiPath.grandTourPreview,
     handle(

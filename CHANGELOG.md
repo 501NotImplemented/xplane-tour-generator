@@ -55,6 +55,12 @@ section becomes the notes of the GitHub release.
 - Coverage map: while Statistics is open, the map shows every airport
   you have flown from or to, the routes between them, and the countries
   visited outlined.
+- Aircraft performance profiles for ferry flights (new Ferry section):
+  import a Little Navmap `.lnmperf` file or type usable fuel, cruise
+  speed and fuel flow; nothing is filled in for you, and each profile
+  says what a ferry plan still needs. API `/api/aircraft-profiles`;
+  MCP tools `list_aircraft_profiles`, `import_aircraft_profile`,
+  `save_aircraft_profile`, `remove_aircraft_profile`.
 
 ## 0.2.0
 

@@ -11,6 +11,7 @@ export const Section = {
   fly: 'fly',
   flights: 'flights',
   statistics: 'statistics',
+  ferry: 'ferry',
   airports: 'airports',
   settings: 'settings',
 } as const;
@@ -26,6 +27,7 @@ export const SectionLabels: Readonly<Record<Section, CommonKey>> = {
   [Section.fly]: CommonKey.shellFly,
   [Section.flights]: CommonKey.shellFlights,
   [Section.statistics]: CommonKey.shellStatistics,
+  [Section.ferry]: CommonKey.shellFerry,
   [Section.airports]: CommonKey.shellAirports,
   [Section.settings]: CommonKey.shellSettings,
 };

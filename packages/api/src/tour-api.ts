@@ -134,8 +134,20 @@ import {
   withSharedLegRules,
   type SeriesTourRef,
   type TourRules,
+  missingPerformance,
+  parseLnmPerf,
+  LnmPerfError,
+  type AircraftPerformance,
+  type AircraftProfile,
+  type RequiredPerformance,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
+import type { AircraftProfileLibrary } from './aircraft-profile-library';
+import type {
+  ImportLnmPerfInput,
+  SaveAircraftProfileInput,
+  AircraftProfileIdInput,
+} from './api-inputs';
 import {
   toGeneratorRequest,
   type CopyTourInput,
@@ -229,6 +241,8 @@ export const ApiErrorCode = {
   noNavdata: 'no-navdata',
   /** Airline data is not here and could not be downloaded, or the airline has no routes. */
   noAirlineData: 'no-airline-data',
+  /** Not a Little Navmap performance file. */
+  badPerformance: 'bad-performance',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -266,6 +280,8 @@ export interface TourApiOptions {
   readonly grandTours?: GrandTourLibrary;
   /** The pilot's own events; absent: only the built-in catalog. */
   readonly ownEvents?: EventLibrary;
+  /** The pilot's aircraft performance profiles (ferry flights). */
+  readonly aircraftProfiles?: AircraftProfileLibrary;
   /** Airline routes data, downloaded on request (section 22.1). */
   readonly airlineData?: AirlineData;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
@@ -1592,6 +1608,57 @@ export class TourApi {
       distanceNm,
       flightMinutes: (distanceNm / aircraft.cruiseKts) * MinutesPerHour,
     };
+  }
+
+  private profileLibrary(): AircraftProfileLibrary {
+    if (this.options.aircraftProfiles === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Aircraft profiles are not available here.');
+    }
+    return this.options.aircraftProfiles;
+  }
+
+  /** The pilot's aircraft profiles, each with what a ferry plan still lacks. */
+  async listAircraftProfiles(): Promise<{
+    readonly profiles: readonly (AircraftProfile & { readonly missing: RequiredPerformance[] })[];
+  }> {
+    const profiles = await this.profileLibrary().list();
+    return {
+      profiles: profiles.map((profile) => ({ ...profile, missing: missingPerformance(profile) })),
+    };
+  }
+
+  async saveAircraftProfile(input: SaveAircraftProfileInput): Promise<AircraftProfile> {
+    const library = this.profileLibrary();
+    if (input.id !== undefined && (await library.get(input.id)) === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${input.id}.`);
+    }
+    const profile: AircraftProfile = {
+      ...input.profile,
+      id: input.id ?? this.newId(),
+      updatedAt: this.now().toISOString(),
+    };
+    await library.save(profile);
+    return profile;
+  }
+
+  /** Reads a Little Navmap performance file into a new profile. */
+  async importLnmPerf(input: ImportLnmPerfInput): Promise<AircraftProfile> {
+    let performance: AircraftPerformance;
+    try {
+      performance = parseLnmPerf(input.text, input.fileName);
+    } catch (error) {
+      if (error instanceof LnmPerfError)
+        throw new ApiError(ApiErrorCode.badPerformance, error.message);
+      throw error;
+    }
+    return this.saveAircraftProfile({ profile: performance });
+  }
+
+  async removeAircraftProfile(input: AircraftProfileIdInput): Promise<RemoveTourResult> {
+    if (!(await this.profileLibrary().remove(input.id))) {
+      throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${input.id}.`);
+    }
+    return { id: input.id, movedToTrash: false };
   }
 
   private eventLibrary(): EventLibrary {
