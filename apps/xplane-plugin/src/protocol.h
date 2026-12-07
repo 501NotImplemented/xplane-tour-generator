@@ -30,6 +30,8 @@ inline constexpr char kSimEvent[] = "sim-event";
 inline constexpr char kAircraft[] = "aircraft";
 inline constexpr char kCommand[] = "command";
 inline constexpr char kCommandResult[] = "command-result";
+inline constexpr char kCompanionRequest[] = "companion-request";
+inline constexpr char kCompanion[] = "companion";
 }  // namespace message
 
 namespace field {
@@ -54,6 +56,10 @@ inline constexpr char kFound[] = "found";
 inline constexpr char kFms[] = "fms";
 inline constexpr char kFlight[] = "flight";
 inline constexpr char kCode[] = "code";
+inline constexpr char kTitle[] = "title";
+inline constexpr char kLines[] = "lines";
+inline constexpr char kText[] = "text";
+inline constexpr char kStyle[] = "style";
 }  // namespace field
 
 namespace sim_event {
@@ -72,6 +78,9 @@ inline constexpr char kInitFlight[] = "init-flight";
 
 // Commands carry at most this many idents (MaxFindAirportsIdents).
 inline constexpr std::size_t kMaxFindAirportsIdents = 64;
+
+// The companion window takes at most this many lines (MaxCompanionLines).
+inline constexpr std::size_t kMaxCompanionLines = 80;
 
 // Telemetry: field name in the message, dataref read for it, its type.
 // String: a byte array holding a zero-terminated string.

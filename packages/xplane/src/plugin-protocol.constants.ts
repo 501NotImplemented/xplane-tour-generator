@@ -17,6 +17,8 @@
  * 2 (M6): aircraft message, server commands and their results, more telemetry.
  * 3 (M8): init-flight; commands run before the flight model, where X-Plane
  * allows a new flight to start.
+ * Still 3 with the companion window's messages: they only add to it; a
+ * plugin without the window never sends companion-request.
  */
 export const PluginProtocolVersion = 3;
 
@@ -46,6 +48,10 @@ export const PluginMessageType = {
   command: 'command',
   /** plugin → server: the outcome of one command, by its id. */
   commandResult: 'command-result',
+  /** plugin → server: the companion window is open; send what it shows. */
+  companionRequest: 'companion-request',
+  /** server → plugin: the companion window's text, in the UI language. */
+  companion: 'companion',
 } as const;
 export type PluginMessageType = (typeof PluginMessageType)[keyof typeof PluginMessageType];
 
@@ -69,6 +75,20 @@ export const PluginCommandKind = {
   initFlight: 'init-flight',
 } as const;
 export type PluginCommandKind = (typeof PluginCommandKind)[keyof typeof PluginCommandKind];
+
+/** How the companion window draws a line. */
+export const CompanionLineStyle = {
+  heading: 'heading',
+  text: 'text',
+  muted: 'muted',
+  warn: 'warn',
+  ok: 'ok',
+} as const;
+export type CompanionLineStyle = (typeof CompanionLineStyle)[keyof typeof CompanionLineStyle];
+
+/** The companion window takes at most this many lines of this many characters. */
+export const MaxCompanionLines = 80;
+export const MaxCompanionLineLength = 300;
 
 /** A command not answered this soon has failed. */
 export const PluginCommandTimeoutMs = 5000;

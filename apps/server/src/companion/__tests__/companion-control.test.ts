@@ -21,7 +21,7 @@ function control(failStart = false) {
       },
       running: () => running,
     },
-    settings: () => ({ enabled, port: 47616 }),
+    settings: () => ({ enabled, port: 47617 }),
     saveEnabled: async (value) => {
       enabled = value;
     },
@@ -38,7 +38,7 @@ describe('turning the companion on and off', () => {
     expect(on).toMatchObject({
       enabled: true,
       running: true,
-      urls: ['http://192.168.1.20:47616/'],
+      urls: ['http://192.168.1.20:47617/'],
     });
     expect(on.code?.code).toBe('000042');
     pairing.pair('000042');

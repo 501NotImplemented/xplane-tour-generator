@@ -34,6 +34,7 @@ import {
   type AircraftMessage,
   type CommandMessage,
   type CommandResultMessage,
+  type CompanionMessage,
   type HelloMessage,
   type PluginCommand,
   type RejectedMessage,
@@ -52,6 +53,8 @@ export interface PluginLinkListeners {
   readonly onTelemetry: (sample: TelemetryMessage) => void;
   readonly onSimEvent: (event: SimEventMessage) => void;
   readonly onAircraft?: (aircraft: AircraftMessage) => void;
+  /** The companion window asks for its text; absent: the request is ignored. */
+  readonly onCompanionRequest?: () => Promise<Omit<CompanionMessage, 'type'>>;
   /** A plugin was refused; `reason` is what it was told. */
   readonly onRefused?: (reason: string, pluginVersion: string | undefined) => void;
 }
@@ -197,6 +200,9 @@ export class PluginLinkServer {
         case PluginMessageType.commandResult:
           this.settle(socket, message.data);
           break;
+        case PluginMessageType.companionRequest:
+          void this.answerCompanion(socket);
+          break;
       }
     });
 
@@ -263,6 +269,20 @@ export class PluginLinkServer {
     socket.end(`${JSON.stringify(rejected)}\n`);
     this.listeners.onRefused?.(reason, pluginVersion);
     return undefined;
+  }
+
+  /** Sends the companion window's text to the plugin that asked, if it is still there. */
+  private async answerCompanion(socket: net.Socket): Promise<void> {
+    if (this.listeners.onCompanionRequest === undefined) return;
+    try {
+      const view = await this.listeners.onCompanionRequest();
+      if (this.current?.socket !== socket || socket.destroyed) return;
+      const message: CompanionMessage = { type: PluginMessageType.companion, ...view };
+      socket.write(`${JSON.stringify(message)}
+`);
+    } catch (error) {
+      this.logger.warn({ err: error }, 'companion text for the plugin failed');
+    }
   }
 
   private settle(socket: net.Socket, result: CommandResultMessage): void {

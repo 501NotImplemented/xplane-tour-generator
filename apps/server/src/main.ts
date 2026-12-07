@@ -19,6 +19,8 @@ import os from 'node:os';
 import {
   AirportDatabaseState,
   companionState,
+  type CompanionState,
+  type MetarReport,
   Application,
   CommonKey,
   FlightFormat,
@@ -71,6 +73,7 @@ import { CompanionPairing } from './companion/companion-pairing';
 import { CompanionServer } from './companion/companion-server';
 import { companionPage } from './companion/companion-page';
 import { companionControl } from './companion/companion-control';
+import { companionLines } from './companion/companion-lines';
 import path from 'node:path';
 import { NavdataService } from '@xtour/data';
 import { AirportDatabaseService } from './airports/airport-database-service';
@@ -115,6 +118,10 @@ import {
   writePluginConnectionFile,
   type InstallationLookup,
 } from './xplane/xplane-integration';
+
+/** How long the companion keeps the destination's METAR before asking again. */
+const CompanionMetarMinutes = 5;
+const MillisecondsPerMinute = 60_000;
 
 /** Set once the log is open; until then errors can only go to stderr. */
 let reportFatal: ReportFatal | undefined;
@@ -217,6 +224,7 @@ async function main(): Promise<void> {
         flightService.aircraft({ icao, tailNumber, relativePath, maxWeightKg });
         broadcastXPlane();
       },
+      onCompanionRequest: async () => companionLines(await companionNow(), companionText),
       onRefused: (reason) => {
         xplane.recordRefusal(reason);
         broadcastXPlane();
@@ -344,25 +352,37 @@ async function main(): Promise<void> {
 
   // The second-screen companion: its own listener on the home network,
   // only while it is on (plan, section 22.1, item 2).
+  // The tablet and the window inside X-Plane both ask every few seconds;
+  // the destination's METAR is looked up again only after a while.
+  let companionMetar: { ident: string; at: number; report: MetarReport | null } | undefined;
+  const companionNow = async (): Promise<CompanionState> => {
+    const status = flightService.status();
+    const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
+    const airport = (ident: string) => airports.airport(ident);
+    const view = companionState({ tour, status, airport, metar: null, now: new Date() });
+    const destination = view.current?.to.ident;
+    const known = destination === undefined ? undefined : airports.airport(destination);
+    if (known === undefined || destination === undefined) return view;
+    const fresh =
+      companionMetar?.ident === destination &&
+      Date.now() - companionMetar.at < CompanionMetarMinutes * MillisecondsPerMinute;
+    if (!fresh) {
+      const reports = await metars([known]).catch(() => undefined);
+      companionMetar = {
+        ident: destination,
+        at: Date.now(),
+        report: reports?.[destination] ?? null,
+      };
+    }
+    return { ...view, metar: companionMetar?.report ?? null };
+  };
+  const companionText = (key: string): string =>
+    locales.translate(settings.ui.language, I18nNamespace.common, key);
   const companionPairing = new CompanionPairing();
   const companionServer = new CompanionServer({
     pairing: companionPairing,
-    page: () =>
-      companionPage(
-        (key) => locales.translate(settings.ui.language, I18nNamespace.common, key),
-        settings.ui.language,
-      ),
-    state: async () => {
-      const status = flightService.status();
-      const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
-      const airport = (ident: string) => airports.airport(ident);
-      const view = companionState({ tour, status, airport, metar: null, now: new Date() });
-      const destination = view.current?.to.ident;
-      const known = destination === undefined ? undefined : airports.airport(destination);
-      if (known === undefined || destination === undefined) return view;
-      const metar = await metars([known]).catch(() => undefined);
-      return { ...view, metar: metar?.[destination] ?? null };
-    },
+    page: () => companionPage(companionText, settings.ui.language),
+    state: companionNow,
   });
   const companion = companionControl({
     pairing: companionPairing,

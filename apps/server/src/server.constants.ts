@@ -10,7 +10,7 @@ export const LoopbackHostNames = ['127.0.0.1', 'localhost'] as const;
 /** Preferred port; when it is taken the server falls back to any free port. */
 export const DefaultServerPort = 47615;
 /** The companion page's port, on every network interface, only while it is on. */
-export const DefaultCompanionPort = 47616;
+export const DefaultCompanionPort = 47617;
 /** Every network interface: the companion is for a tablet on the home network. */
 export const AllInterfacesHost = '0.0.0.0';
 export const AnyFreePort = 0;
