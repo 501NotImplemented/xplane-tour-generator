@@ -36,6 +36,7 @@ import {
   type TourLeg,
 } from '@xtour/core';
 import { api, coverUrl } from '../api-client';
+import { bookletEvent, isAfterEvent } from './booklet-event';
 import { ChartLinks } from '../ChartLinks';
 import { AircraftClassKeys } from '../generator-form';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from '../route-description';
@@ -208,6 +209,7 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
     longitude: stop.longitude,
   }));
   const firstDeparture = tour.legs[0]?.departAt ?? tour.plannedAt;
+  const event = bookletEvent(tour);
   const uniqueAirports = new Set(tour.stops.map((stop) => stop.ident)).size;
 
   return (
@@ -229,6 +231,22 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
           {' · '}
           {t(BookletKey.coverVersion, { version: tour.version })}
         </p>
+        {event !== null && (
+          <p className="cover-event">
+            {t(BookletKey.coverEvent)}{' '}
+            {event.url === null ? (
+              <strong>{event.name}</strong>
+            ) : (
+              <a href={event.url}>
+                <strong>{event.name}</strong>
+              </a>
+            )}
+            {event.days !== '' && ` · ${event.days}`}
+            {' · '}
+            {t(BookletKey.coverEventArrival, { date: formatUtc(event.arriveAt, language) })}
+            {isAfterEvent(event) && <> · {t(BookletKey.coverEventPast)}</>}
+          </p>
+        )}
         <dl className="metrics">
           <Metric label={t(BookletKey.coverLegs)} value={tour.legs.length} />
           <Metric

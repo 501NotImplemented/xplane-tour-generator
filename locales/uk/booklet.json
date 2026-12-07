@@ -5,6 +5,9 @@
   "notFound": "Цього туру немає в бібліотеці.",
   "cover": {
     "subtitle": "{{aircraft}} · перший етап {{date}} UTC",
+    "event": "Летимо на",
+    "eventArrival": "посадка {{date}} UTC",
+    "eventPast": "тур прилітає після події: її відомості вже не актуальні",
     "version": "Версія {{version}}",
     "legs": "Етапи",
     "distance": "Відстань, NM",
