@@ -58,7 +58,9 @@ section becomes the notes of the GitHub release.
   the tour rules, the check before publishing and the recorder check it.
   Lists of airports of entry, with their sources, for Ukraine, Poland,
   Slovakia, Hungary, Romania and Moldova; elsewhere a border leg is only
-  flagged. MCP tool `list_customs_countries`.
+  flagged. MCP tool `list_customs_countries`. Border legs take airports of
+  entry as alternates first, and Surprise Me and tour series clear customs
+  too.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

@@ -41,6 +41,8 @@ export interface SurpriseRequest {
   readonly avoidHubs?: boolean;
   readonly allowClosed?: boolean;
   readonly allowMilitary?: boolean;
+  /** Clear customs at the border (customs.ts); absent: off. */
+  readonly clearCustoms?: boolean;
   readonly avoided?: readonly string[];
   readonly preferred?: readonly string[];
   readonly candidates?: number;
@@ -92,6 +94,7 @@ export function surpriseDraw(
     avoidHubs,
     ...(input.allowClosed === undefined ? {} : { allowClosed: input.allowClosed }),
     ...(input.allowMilitary === undefined ? {} : { allowMilitary: input.allowMilitary }),
+    ...(input.clearCustoms === true ? { clearCustoms: true } : {}),
     ...(input.countries?.length ? { countries: [...input.countries] } : {}),
     ...(input.avoided?.length ? { avoided: [...input.avoided] } : {}),
     ...(input.preferred?.length ? { preferred: [...input.preferred] } : {}),

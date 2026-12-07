@@ -122,3 +122,25 @@ describe('route builder', () => {
     expect(allOff.total).toBe(0);
   });
 });
+
+describe('alternates of a border leg that clears customs', () => {
+  const from = field('EPRZ', 50.11, 22.02, { isoCountry: 'PL' });
+  const to = field('UA-0002', 49.9, 24.2);
+  const close = field('UA-0001', 49.95, 24.25);
+  const entry = field('UKLL', 49.81, 23.96);
+  const options = {
+    aircraft: AircraftClasses[AircraftClassId.lightPiston],
+    plannedAt: new Date('2027-06-15T06:00:00Z'),
+    alternatePool: [from, to, close, entry],
+    alternatesPerLeg: 1,
+  };
+  const alternates = (customs: boolean) =>
+    buildRoute([from, to], routeContext({ ...options, customs })).legs[0]?.alternates.map(
+      (alternate) => alternate.ident,
+    );
+
+  it('puts airports of entry first, so a diversion can still clear customs', () => {
+    expect(alternates(false)).toEqual(['UA-0001']);
+    expect(alternates(true)).toEqual(['UKLL']);
+  });
+});

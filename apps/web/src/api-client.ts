@@ -402,6 +402,7 @@ export const api = {
     readonly avoidHubs?: boolean;
     readonly allowClosed?: boolean;
     readonly allowMilitary?: boolean;
+    readonly clearCustoms?: boolean;
     readonly avoided?: readonly string[];
     readonly preferred?: readonly string[];
     readonly seed?: number | string;

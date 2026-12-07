@@ -31,6 +31,8 @@ export interface SeriesTemplate {
   readonly stopSurface?: StopSurface;
   /** Stops (and drawn departures) only with installed custom scenery. */
   readonly sceneryOnly: boolean;
+  /** Clear customs at the border (customs.ts); absent in older templates: off. */
+  readonly clearCustoms?: boolean | undefined;
   /** No airport is a stop in two tours of the series. */
   readonly distinctStops: boolean;
   /** Airports the pilot has landed at are not stops. */

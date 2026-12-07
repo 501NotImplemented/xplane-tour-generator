@@ -47,6 +47,7 @@ export const SeriesSchema = z.object({
     departures: z.array(Ident).max(SeriesLimit.maxDepartures),
     stopSurface: enumOf(StopSurface).exactOptional(),
     sceneryOnly: z.boolean(),
+    clearCustoms: z.boolean().exactOptional(),
     distinctStops: z.boolean(),
     skipVisited: z.boolean(),
     avoidHubs: z.boolean().exactOptional(),

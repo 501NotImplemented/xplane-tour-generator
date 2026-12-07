@@ -6,6 +6,7 @@
  */
 import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { customsHint } from './generator-form';
 import {
   AircraftClassId,
   CommonKey,
@@ -42,6 +43,7 @@ interface SeriesForm {
   readonly count: number;
   readonly surface: StopSurface | '';
   readonly sceneryOnly: boolean;
+  readonly clearCustoms: boolean;
   readonly distinctStops: boolean;
   readonly skipVisited: boolean;
 }
@@ -61,6 +63,7 @@ const EmptyForm: SeriesForm = {
   count: SeriesLimit.defaultTours,
   surface: '',
   sceneryOnly: false,
+  clearCustoms: true,
   distinctStops: true,
   skipVisited: false,
 };
@@ -94,6 +97,7 @@ function templateOf(form: SeriesForm): SeriesTemplateBody | undefined {
     departures,
     ...(form.surface === '' ? {} : { stopSurface: form.surface }),
     sceneryOnly: form.sceneryOnly,
+    clearCustoms: form.clearCustoms,
     distinctStops: form.distinctStops,
     skipVisited: form.skipVisited,
     allowClosed: false,
@@ -504,6 +508,14 @@ export function SeriesCard({
               onChange={(event) => update({ sceneryOnly: event.target.checked })}
             />{' '}
             {t(CommonKey.grandOnlyScenery)}
+          </label>
+          <label className="check" title={customsHint(t, i18n.language)}>
+            <input
+              type="checkbox"
+              checked={form.clearCustoms}
+              onChange={(event) => update({ clearCustoms: event.target.checked })}
+            />{' '}
+            {t(CommonKey.generatorClearCustoms)}
           </label>
           <p className="wide">
             <button type="submit" disabled={busy}>

@@ -84,3 +84,10 @@ describe('Surprise Me', () => {
     );
   });
 });
+
+describe('Surprise Me clearing customs', () => {
+  it('passes the choice on to the request, and leaves it out when off', () => {
+    expect(surpriseRoutes({ ...input, clearCustoms: true }, pool).request.clearCustoms).toBe(true);
+    expect(surpriseRoutes(input, pool).request.clearCustoms).toBeUndefined();
+  });
+});
