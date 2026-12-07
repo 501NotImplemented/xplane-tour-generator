@@ -6,11 +6,21 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   CommonKey,
+  ScoreParts,
+  ScoreWeightLimit,
   type HealthResponse,
+  type ScorePart,
   type LocalesResponse,
   type SourceSettings,
 } from '@xtour/core';
 import { api } from './api-client';
+import {
+  anyPartOn,
+  isBalanced,
+  weightDraft,
+  weightsToSave,
+  type WeightDraft,
+} from './score-weights-view';
 import { Theme } from './theme';
 
 const SecondsPerMinute = 60;
@@ -77,6 +87,8 @@ export function SettingsPanel({
         </button>
       </p>
 
+      <ScoringSettings />
+
       <SourcesSettings />
 
       <h3>{t(CommonKey.shellAbout)}</h3>
@@ -91,6 +103,99 @@ export function SettingsPanel({
         </p>
       )}
     </section>
+  );
+}
+
+const ScorePartKeys: Readonly<Record<ScorePart, CommonKey>> = {
+  legFit: CommonKey.scoringLegFit,
+  variety: CommonKey.scoringVariety,
+  scenery: CommonKey.scoringScenery,
+  gaSuitability: CommonKey.scoringGaSuitability,
+  alternates: CommonKey.scoringAlternates,
+  spread: CommonKey.scoringSpread,
+  daylight: CommonKey.scoringDaylight,
+};
+
+/** The weights of the route score's parts (section 4). */
+function ScoringSettings() {
+  const { t } = useTranslation();
+  const [draft, setDraft] = useState<WeightDraft>();
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState<{ key: CommonKey; error: boolean }>();
+
+  useEffect(() => {
+    api.scoreWeights().then(
+      (settings) => setDraft(weightDraft(settings.weights)),
+      () => undefined,
+    );
+  }, []);
+
+  const save = async (next: WeightDraft) => {
+    setBusy(true);
+    setMessage(undefined);
+    try {
+      setDraft(weightDraft((await api.setScoreWeights(weightsToSave(next))).weights));
+      setMessage({ key: CommonKey.scoringSaved, error: false });
+    } catch {
+      setMessage({ key: CommonKey.scoringFailed, error: true });
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  if (draft === undefined) return null;
+  const allOff = !anyPartOn(draft);
+  return (
+    <>
+      <h3>{t(CommonKey.scoringTitle)}</h3>
+      <p className="muted small">{t(CommonKey.scoringHint)}</p>
+      <form
+        className="score-weights"
+        onSubmit={(event) => {
+          event.preventDefault();
+          if (!allOff) void save(draft);
+        }}
+      >
+        {ScoreParts.map((part) => (
+          <label key={part}>
+            <span>{t(ScorePartKeys[part])}</span>
+            <input
+              type="range"
+              min={ScoreWeightLimit.min}
+              max={ScoreWeightLimit.max}
+              step={ScoreWeightLimit.step}
+              value={draft[part]}
+              onChange={(event) => {
+                setMessage(undefined);
+                setDraft({ ...draft, [part]: Number(event.target.value) });
+              }}
+            />
+            <output>{draft[part]}</output>
+          </label>
+        ))}
+        <p>
+          <button type="submit" className="primary" disabled={busy || allOff}>
+            {t(CommonKey.scoringSave)}
+          </button>{' '}
+          <button
+            type="button"
+            disabled={busy || isBalanced(draft)}
+            onClick={() => void save(weightDraft(undefined))}
+          >
+            {t(CommonKey.scoringReset)}
+          </button>
+        </p>
+      </form>
+      <p className={allOff || message?.error ? 'error' : 'muted'}>
+        {allOff
+          ? t(CommonKey.scoringAllOff)
+          : message
+            ? t(message.key)
+            : isBalanced(draft)
+              ? t(CommonKey.scoringBalanced)
+              : null}
+      </p>
+    </>
   );
 }
 

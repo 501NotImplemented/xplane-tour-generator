@@ -401,6 +401,13 @@ async function main(): Promise<void> {
       fetchBytes: httpFetchBytes(WikimediaUserAgent),
       cache: folderCatalogCache(path.join(directories.data, FileName.catalogs)),
     },
+    scoreWeights: {
+      get: () => settings.generator.scoreWeights,
+      set: async (weights) => {
+        settings = { ...settings, generator: { ...settings.generator, scoreWeights: weights } };
+        await settingsStore.save(settings);
+      },
+    },
     sources: {
       settings: () => ({ openAipKey: settings.sources.openAipApiKey !== null }),
       setOpenAipKey: async (key) => {

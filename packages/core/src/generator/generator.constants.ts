@@ -205,6 +205,39 @@ export const ScoreWeight = {
   daylight: 1,
 } as const;
 
+/** A part of the score (section 4), as `ScoreBreakdown` names it. */
+export type ScorePart = keyof typeof ScoreWeight;
+export const ScoreParts = Object.keys(ScoreWeight) as readonly ScorePart[];
+
+/**
+ * The user's weights (section 4, "users should be able to adjust weights
+ * and disable criteria"): 0 turns a part off; a part left out keeps its
+ * balanced weight.
+ */
+export type ScoreWeights = { readonly [Part in ScorePart]?: number | undefined };
+
+export const ScoreWeightLimit = {
+  min: 0,
+  max: 5,
+  step: 0.5,
+} as const;
+
+/** Every part's weight: the user's where given, else the balanced one. */
+export function scoreWeightsOf(custom?: ScoreWeights): Readonly<Record<ScorePart, number>> {
+  const weights = { ...ScoreWeight } as Record<ScorePart, number>;
+  for (const part of ScoreParts) {
+    const value = custom?.[part];
+    if (value !== undefined) weights[part] = value;
+  }
+  return weights;
+}
+
+/** Whether the weights leave at least one part on (all off gives no order). */
+export function anyScorePartOn(custom?: ScoreWeights): boolean {
+  const weights = scoreWeightsOf(custom);
+  return ScoreParts.some((part) => weights[part] > 0);
+}
+
 export const ScoreScale = 100;
 
 /**

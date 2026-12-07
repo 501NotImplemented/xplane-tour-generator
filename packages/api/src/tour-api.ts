@@ -49,6 +49,7 @@ import {
   seedFromText,
   surpriseRoutes,
   type SurpriseRequest,
+  type ScoreWeights,
   planWaypoints,
   defaultRules,
   FlightRules,
@@ -212,6 +213,11 @@ export interface TourApiOptions {
   readonly series?: SeriesLibrary;
   /** X-Plane's navdata for IFR routes (section 22); absent: legs stay direct. */
   readonly navdata?: NavdataSource;
+  /**
+   * The user's score weights (settings), for a request that brings none;
+   * absent or undefined: balanced.
+   */
+  readonly scoreWeights?: () => ScoreWeights | undefined;
 }
 
 export interface WithProvenance {
@@ -358,18 +364,40 @@ export class TourApi {
           ? seedFromText(seed)
           : seed;
     const result = surpriseRoutes(
-      { ...given, seed: drawn, plannedAt: new Date(plannedAt ?? this.now()).toISOString() },
+      {
+        ...this.withScoreWeights(given),
+        seed: drawn,
+        plannedAt: new Date(plannedAt ?? this.now()).toISOString(),
+      },
       this.routePool(given.aircraftClass, [given.departure]),
     );
     return { ...result, provenance: this.calculated() };
   }
 
   generateCandidates(input: GenerateCandidatesInput): GenerateCandidatesResult {
-    const request = toGeneratorRequest(input, this.options.drawSeed, this.now);
+    const request = toGeneratorRequest(
+      this.withScoreWeights(input),
+      this.options.drawSeed,
+      this.now,
+    );
     return {
       ...generateRoutes(request, this.routePool(request.aircraftClass, [request.departure])),
       provenance: this.calculated(),
     };
+  }
+
+  /**
+   * A request with the user's weights when it brings none, so the result's
+   * request (saved with a tour) gives the same order again.
+   */
+  private withScoreWeights<T extends { readonly scoreWeights?: ScoreWeights | undefined }>(
+    request: T,
+  ): T {
+    if (request.scoreWeights !== undefined) return request;
+    const weights = this.options.scoreWeights?.();
+    return weights === undefined || Object.keys(weights).length === 0
+      ? request
+      : { ...request, scoreWeights: weights };
   }
 
   getAlternates(input: GetAlternatesInput): GetAlternatesResult {

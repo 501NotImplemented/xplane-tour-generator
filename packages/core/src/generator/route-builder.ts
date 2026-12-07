@@ -13,9 +13,12 @@ import {
   GeneratorLimit,
   ScoreScale,
   SceneryValue,
-  ScoreWeight,
+  ScoreParts,
   SizeBuckets,
+  scoreWeightsOf,
   type AircraftClass,
+  type ScorePart,
+  type ScoreWeights,
 } from './generator.constants';
 import {
   WarningCode,
@@ -46,6 +49,8 @@ export interface RouteContext {
   readonly variationAt: (airport: GeneratorAirport) => number;
   /** Alternates of a leg, best first; never the leg's departure. */
   readonly alternatesFor: (from: string, to: GeneratorAirport) => Alternate[];
+  /** The weight of each part of the score; absent: balanced. */
+  readonly scoreWeights?: Readonly<Record<ScorePart, number>>;
 }
 
 export interface RouteContextOptions {
@@ -58,6 +63,7 @@ export interface RouteContextOptions {
   /** Airports that may be alternates (already filtered by the rules). */
   readonly alternatePool: readonly GeneratorAirport[];
   readonly alternatesPerLeg?: number;
+  readonly scoreWeights?: ScoreWeights | undefined;
 }
 
 /** A context that works variation and alternates out once per airport. */
@@ -105,6 +111,7 @@ export function routeContext(options: RouteContextOptions): RouteContext {
     chosen: new Set(options.chosen ?? []),
     variationAt,
     alternatesFor,
+    scoreWeights: scoreWeightsOf(options.scoreWeights),
   };
 }
 
@@ -188,7 +195,7 @@ function uniqueAirports(route: readonly GeneratorAirport[]): GeneratorAirport[] 
 
 /** P0 baseline score (section 4): each part 0–100, and their weighted mean. */
 export function score(
-  context: Pick<RouteContext, 'legMin' | 'legMax' | 'aircraft' | 'avoidHubs'>,
+  context: Pick<RouteContext, 'legMin' | 'legMax' | 'aircraft' | 'avoidHubs' | 'scoreWeights'>,
   airports: readonly GeneratorAirport[],
   legs: readonly Pick<RouteLeg, 'distanceNm' | 'alternates'>[],
   darkLegs = 0,
@@ -216,11 +223,12 @@ export function score(
   const daylight = legs.length === 0 ? 1 : 1 - darkLegs / legs.length;
 
   const parts = { legFit, variety, scenery, gaSuitability, alternates, spread, daylight };
+  const weightOf = context.scoreWeights ?? scoreWeightsOf();
   let weighted = 0;
   let weights = 0;
-  for (const key of Object.keys(ScoreWeight) as (keyof typeof ScoreWeight)[]) {
-    weighted += parts[key] * ScoreWeight[key];
-    weights += ScoreWeight[key];
+  for (const key of ScoreParts) {
+    weighted += parts[key] * weightOf[key];
+    weights += weightOf[key];
   }
   return {
     legFit: asScore(legFit),
@@ -230,7 +238,8 @@ export function score(
     alternates: asScore(alternates),
     spread: asScore(spread),
     daylight: asScore(daylight),
-    total: asScore(weighted / weights),
+    // Every part turned off: no part says anything, so the total is 0.
+    total: asScore(weights === 0 ? 0 : weighted / weights),
   };
 }
 

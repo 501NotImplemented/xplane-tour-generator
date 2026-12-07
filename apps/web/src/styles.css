@@ -545,6 +545,20 @@ input[type='checkbox'] {
   width: 100%;
 }
 
+/* One row per part of the route score: name, slider, value. */
+.score-weights label {
+  display: grid;
+  grid-template-columns: minmax(10em, 14em) minmax(8em, 18em) 2.5em;
+  gap: 8px;
+  align-items: center;
+  margin: 4px 0;
+}
+
+.score-weights output {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
 input[type='search'] {
   width: 100%;
 }

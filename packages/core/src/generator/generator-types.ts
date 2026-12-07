@@ -8,6 +8,7 @@ import type {
   AircraftClassId,
   RouteTopology,
   RunwayKindName,
+  ScoreWeights,
   StopSurface,
 } from './generator.constants';
 
@@ -94,6 +95,8 @@ export interface GeneratorRequest {
   readonly stopSurface?: StopSurface;
   /** Stops only at airports with installed custom scenery. */
   readonly sceneryOnly?: boolean;
+  /** The user's weights of the score's parts; absent: balanced. */
+  readonly scoreWeights?: ScoreWeights;
   readonly candidates?: number;
   readonly seed: number;
   /** Planned departure of the first leg, ISO 8601 UTC: daylight and magnetic variation. */

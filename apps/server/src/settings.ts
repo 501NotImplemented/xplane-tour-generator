@@ -12,6 +12,7 @@ import path from 'node:path';
 import { z } from 'zod';
 import { SharedCatalogUrl, SourceLocale } from '@xtour/core';
 import { DefaultPluginLinkPort } from '@xtour/xplane';
+import { ScoreWeightsSchema } from '@xtour/api';
 import {
   AnyFreePort,
   DefaultServerPort,
@@ -57,6 +58,13 @@ export const SettingsSchema = z.object({
     .object({
       /** openAIP API key (www.openaip.net, free, non-commercial use): VFR reporting points. */
       openAipApiKey: z.string().nullable().default(null),
+    })
+    .prefault({}),
+  /** The route generator. */
+  generator: z
+    .object({
+      /** Weights of the score's parts (section 4); {} or absent: balanced. */
+      scoreWeights: z.union([z.object({}).strict(), ScoreWeightsSchema]).default({}),
     })
     .prefault({}),
   /** Community catalogs (Phase 4): addresses of their `index.json`. */
