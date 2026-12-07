@@ -28,6 +28,9 @@ section becomes the notes of the GitHub release.
 - The country or region a route keeps to is outlined on the map: the
   generator's countries, a grand tour's country or regions (Natural Earth,
   about 1.7 MB of outlines shipped with the application).
+- Seaplane and helicopter classes: a seaplane on floats lands on water
+  runways only (stops and alternates), a helicopter on helipads, heliports
+  and any runway; an "Alaska on floats" test tour from Lake Hood.
 - "Check the frame rate" under the map legend: moves the map over the
   densest airports for about ten seconds and reports the frames a second
   against the target of 50.

@@ -131,6 +131,8 @@
     "classTurboprop": "Turboprop (Kodiak, Caravan)",
     "classRegionalTurboprop": "Regional turboprop (ATR, Dash 8)",
     "classJet": "Jet",
+    "classSeaplane": "Seaplane on floats (Beaver, Otter)",
+    "classHelicopter": "Helicopter",
     "seed": "Route variant (optional)",
     "seedHint": "A number or a word that picks one set of routes. The same variant with the same settings gives the same routes again, so a tour can be repeated or shared. Leave it empty for new routes each time.",
     "avoidHubs": "Avoid large airports",
@@ -169,6 +171,7 @@
     "preset": "Test tour",
     "presetNone": "—",
     "presetAlaska": "Alaska in January",
+    "presetAlaskaFloats": "Alaska on floats",
     "presetUkraine": "Ukraine: An-2 strips",
     "presetGermany": "Around Frankfurt, without EDDF",
     "simulationOnly": "Simulation only: the real airspace is closed to civil flights.",
@@ -452,6 +455,7 @@
   },
   "testTours": {
     "alaska": "A loop of short legs from Merrill Field, Anchorage, in a light piston aircraft in mid-January. The airfields are far apart, many have gravel runways, and some legs have no alternate within reach: check the fuel before every leg. Daylight lasts only about six hours, so start each leg early.",
+    "alaskaFloats": "A summer loop on floats from Lake Hood, Anchorage, the busiest seaplane base in the world. Every stop is a lake or a river with a water runway; land and take off on the water only. Watch the wind on the lakes and the shore when you dock.",
     "ukraine": "A loop around Kyiv from Zhuliany for a STOL aircraft such as the An-2, over small strips once used for crop spraying. Closed airfields are allowed, so expect unkept grass. Ukrainian airspace is closed to civil flights: this tour is for the simulator only.",
     "germany": "A loop from Frankfurt-Egelsbach in a light piston aircraft that keeps clear of Frankfurt Main (EDDF): no leg lands at or diverts to a major hub. Plan each departure and arrival around the busy Frankfurt airspace."
   },

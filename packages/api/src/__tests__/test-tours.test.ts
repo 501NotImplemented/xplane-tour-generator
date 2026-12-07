@@ -58,10 +58,9 @@ describe('addTestTours', () => {
     const file = markerFile();
     writeFileSync(file, JSON.stringify({ added: [TestPresetId.alaska] }));
     const { api, saved } = fakeApi();
-    expect(await addTestTours(api, text, file)).toEqual([
-      TestPresetId.ukraine,
-      TestPresetId.germany,
-    ]);
+    expect(await addTestTours(api, text, file)).toEqual(
+      TestPresets.map((preset) => preset.id).filter((id) => id !== TestPresetId.alaska),
+    );
     expect(saved.map((input) => input.name)).not.toContain(`Name ${TestPresetId.alaska}`);
   });
 

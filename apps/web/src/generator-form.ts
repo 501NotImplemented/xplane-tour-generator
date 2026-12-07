@@ -267,10 +267,13 @@ export const AircraftClassKeys: Readonly<Record<AircraftClassId, CommonKey>> = {
   [AircraftClassId.turboprop]: CommonKey.generatorClassTurboprop,
   [AircraftClassId.regionalTurboprop]: CommonKey.generatorClassRegionalTurboprop,
   [AircraftClassId.jet]: CommonKey.generatorClassJet,
+  [AircraftClassId.seaplane]: CommonKey.generatorClassSeaplane,
+  [AircraftClassId.helicopter]: CommonKey.generatorClassHelicopter,
 };
 
 export const PresetKeys: Readonly<Record<TestPresetId, CommonKey>> = {
   [TestPresetId.alaska]: CommonKey.generatorPresetAlaska,
+  [TestPresetId.alaskaFloats]: CommonKey.generatorPresetAlaskaFloats,
   [TestPresetId.ukraine]: CommonKey.generatorPresetUkraine,
   [TestPresetId.germany]: CommonKey.generatorPresetGermany,
 };
