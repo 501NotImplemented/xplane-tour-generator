@@ -176,6 +176,44 @@ describe('MCP server', () => {
     expect(JSON.parse(text(warnings))).toMatchObject({ id: tour.id, name: 'MCP hybrid' });
   });
 
+  it('composes a hybrid from the candidates of two runs', async () => {
+    const client = await connect();
+    const run = async (seed: string) =>
+      JSON.parse(
+        text(
+          await client.callTool({
+            name: ToolName.generateCandidates,
+            arguments: {
+              topology: 'radial-loop',
+              departure: 'G55',
+              stops: 3,
+              aircraftClass: 'light-piston',
+              seed,
+            },
+          }),
+        ),
+      ) as { request: object };
+    const own = await run('mcp');
+    const other = await run('other');
+    const hybrid = await client.callTool({
+      name: ToolName.composeHybrid,
+      arguments: {
+        request: own.request,
+        otherRequests: [other.request],
+        sections: [
+          { rank: 1, from: 0, to: 2 },
+          { run: 1, rank: 1, from: 2, to: 4 },
+        ],
+      },
+    });
+    expect(hybrid.isError).toBeFalsy();
+    const composed = JSON.parse(text(hybrid)) as { sources: { run: number; rank: number }[] };
+    expect(composed.sources).toMatchObject([
+      { run: 0, rank: 1 },
+      { run: 1, rank: 1 },
+    ]);
+  });
+
   it('gives the presets, the logbook and the authoring guide', async () => {
     const client = await connect();
     const presets = JSON.parse(

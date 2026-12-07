@@ -260,6 +260,8 @@ export const CommonKey = {
   generatorHybridComposing: 'generator.hybridComposing',
   generatorHybridResult: 'generator.hybridResult',
   generatorHybridSource: 'generator.hybridSource',
+  generatorHybridSourceOther: 'generator.hybridSourceOther',
+  generatorHybridThisRun: 'generator.hybridThisRun',
   generatorHybridJoined: 'generator.hybridJoined',
   generatorHybridReturned: 'generator.hybridReturned',
   generatorHybridRepeated: 'generator.hybridRepeated',

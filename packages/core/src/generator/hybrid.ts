@@ -1,7 +1,9 @@
 /**
  * The Hybrid Tour Builder (plan, section 4, "Hybrid Tour Builder"): a route
- * made of pieces of the candidates of one generation, for example the first
- * third of candidate 1, the middle of candidate 2 and the end of candidate 3.
+ * made of pieces of candidates, for example the first third of candidate 1,
+ * the middle of candidate 2 and the end of candidate 3. The pieces may come
+ * from several runs of the generator (requests); the first run's request
+ * is the hybrid's own, and the route is scored in its context.
  *
  * Pieces are joined in the order given. Where a piece starts at the airport
  * the previous one ended at, they simply meet; otherwise a direct leg joins
@@ -16,6 +18,8 @@ import type { GeneratorAirport, GeneratorRequest, RouteCandidate } from './gener
 
 /** A piece of a candidate: its airports `from` to `to` (indices, inclusive). */
 export interface HybridSection {
+  /** The run the candidate comes from: 0 (or absent) is the hybrid's own request. */
+  readonly run?: number | undefined;
   /** The candidate's rank, 1 for the best. */
   readonly rank: number;
   readonly from: number;
@@ -24,6 +28,8 @@ export interface HybridSection {
 
 export const HybridLimit = {
   maxSections: 10,
+  /** Runs besides the hybrid's own request that pieces may come from. */
+  maxOtherRuns: 9,
   /** A route has a departure and at least one more airport. */
   minAirports: 2,
 } as const;
@@ -50,8 +56,10 @@ export interface HybridNote {
 
 export const HybridErrorCode = {
   noSection: 'no-section',
-  /** A rank no candidate has, or airports outside the candidate. */
+  /** A run or rank no candidate has, or airports outside the candidate. */
   badSection: 'bad-section',
+  /** A run for another aircraft class than the hybrid's request. */
+  otherAircraft: 'other-aircraft',
   /** The pieces leave fewer than two airports. */
   tooShort: 'too-short',
 } as const;
@@ -78,14 +86,25 @@ export interface HybridPreview {
   readonly candidate: RouteCandidate;
   readonly notes: readonly HybridNote[];
   readonly sources: readonly {
+    /** 0 is the hybrid's own request. */
+    readonly run: number;
     readonly rank: number;
     readonly total: number;
     readonly totalNm: number;
   }[];
 }
 
+/** The run a section comes from: 0 when it names none. */
+export function sectionRun(section: HybridSection): number {
+  return section.run ?? 0;
+}
+
+/**
+ * The airports of a hybrid. `runs` holds the candidates of each run, the
+ * hybrid's own request first; a section's `run` picks one of them.
+ */
 export function hybridAirports(
-  candidates: readonly RouteCandidate[],
+  runs: readonly (readonly RouteCandidate[])[],
   sections: readonly HybridSection[],
   topology: RouteTopology,
   ends: { readonly departure: string; readonly destination?: string | undefined },
@@ -94,7 +113,8 @@ export function hybridAirports(
   const route: GeneratorAirport[] = [];
   const notes: HybridNote[] = [];
   for (const section of sections) {
-    const candidate = candidates[section.rank - 1];
+    const run = sectionRun(section);
+    const candidate = Number.isInteger(run) ? runs[run]?.[section.rank - 1] : undefined;
     if (
       candidate === undefined ||
       !Number.isInteger(section.from) ||
@@ -105,7 +125,9 @@ export function hybridAirports(
     ) {
       throw new HybridError(
         HybridErrorCode.badSection,
-        `Candidate ${section.rank} has no airports ${section.from} to ${section.to}.`,
+        run === 0
+          ? `Candidate ${section.rank} has no airports ${section.from} to ${section.to}.`
+          : `Candidate ${section.rank} of run ${run} has no airports ${section.from} to ${section.to}.`,
       );
     }
     const piece = candidate.airports.slice(section.from, section.to + 1);

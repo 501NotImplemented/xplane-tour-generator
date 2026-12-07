@@ -39,7 +39,9 @@ section becomes the notes of the GitHub release.
   example the start of one, the middle of another and the end of a third)
   into a route that is checked and scored like them, compared with the
   candidates it came from, and saved as a tour. Earlier runs of the
-  session can be brought back from a list.
+  session can be brought back from a list. Pieces can also come from
+  earlier runs of the session for the same aircraft class; the saved tour
+  keeps those runs with its pieces.
 - MCP tools `compose_hybrid`, `save_hybrid_tour`, `get_presets`,
   `get_route_warnings`, `get_logbook_stats` and `authoring_guide`, and the
   `xplane-tour-planning` skill for Claude Code.

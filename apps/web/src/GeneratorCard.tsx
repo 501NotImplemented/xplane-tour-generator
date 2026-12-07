@@ -51,7 +51,7 @@ import {
   defaultTourName,
 } from './generator-form';
 import { HybridBuilder } from './HybridBuilder';
-import { runKey, withRun } from './hybrid-view';
+import { hybridCandidateCount, hybridRuns, runKey, withRun } from './hybrid-view';
 import { LegTable } from './LegTable';
 import { formatUtc, tourDescription } from './route-description';
 import type { DrawnRoute } from './map/route-layers';
@@ -469,15 +469,17 @@ export function GeneratorCard({
           ))}
         </ol>
       )}
-      {result && result.candidates.length > 1 && (
-        <HybridBuilder
-          // A new run starts the pieces afresh.
-          key={runKey(result)}
-          result={result}
-          onShow={onSelect}
-          onSaved={onSaved}
-        />
-      )}
+      {result &&
+        result.candidates.length > 0 &&
+        hybridCandidateCount(hybridRuns(result, runs)) > 1 && (
+          <HybridBuilder
+            // A new run starts the pieces afresh.
+            key={runKey(result)}
+            runs={hybridRuns(result, runs)}
+            onShow={onSelect}
+            onSaved={onSaved}
+          />
+        )}
     </section>
   );
 }

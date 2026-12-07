@@ -429,17 +429,26 @@ export const api = {
   ): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', ApiPath.tours, { name, request, rank, description })).tour,
 
-  /** A route joined from pieces of the request's candidates, built and scored by the server. */
+  /**
+   * A route joined from pieces of candidates, built and scored by the server
+   * in the context of `request`; pieces with a `run` come from `otherRequests`.
+   */
   composeHybrid: async (
     request: GeneratorRequest,
     sections: readonly HybridSection[],
+    otherRequests: readonly GeneratorRequest[] = [],
   ): Promise<HybridPreview> =>
-    send<HybridPreview>('POST', ApiPath.generatorHybrid, { request, sections }),
+    send<HybridPreview>('POST', ApiPath.generatorHybrid, {
+      request,
+      sections,
+      ...(otherRequests.length === 0 ? {} : { otherRequests }),
+    }),
 
   saveHybridTour: async (
     name: string,
     request: GeneratorRequest,
     sections: readonly HybridSection[],
+    otherRequests: readonly GeneratorRequest[] = [],
     description?: string,
   ): Promise<Tour> =>
     (
@@ -447,6 +456,7 @@ export const api = {
         name,
         request,
         sections,
+        ...(otherRequests.length === 0 ? {} : { otherRequests }),
         description,
       })
     ).tour,

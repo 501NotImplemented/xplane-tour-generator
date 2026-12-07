@@ -307,6 +307,15 @@ const AirportIndex = z.number().int().min(0).max(TourLimit.maxStops);
 
 export const HybridSectionSchema = z
   .object({
+    run: z
+      .number()
+      .int()
+      .min(0)
+      .max(HybridLimit.maxOtherRuns)
+      .optional()
+      .describe(
+        'The run the candidate comes from: 0 or absent is `request`, 1 is the first of `otherRequests`',
+      ),
     rank: z
       .number()
       .int()
@@ -324,6 +333,14 @@ export const ComposeHybridInput = z.object({
   request: CompleteGeneratorRequest.describe(
     'The request exactly as generate_candidates returned it (with its seed and plannedAt)',
   ),
+  otherRequests: z
+    .array(CompleteGeneratorRequest)
+    .max(HybridLimit.maxOtherRuns)
+    .optional()
+    .describe(
+      'Other runs to take pieces from, each request exactly as generate_candidates returned it, ' +
+        'for the same aircraft class. The hybrid is scored in the context of `request`',
+    ),
   sections: z
     .array(HybridSectionSchema)
     .min(1)

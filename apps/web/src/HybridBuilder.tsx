@@ -1,7 +1,8 @@
 /**
- * The Hybrid Tour Builder (plan, section 4): pieces of the candidates of one
- * run joined into a route, built, checked and scored by the server, shown
- * beside the candidates it came from, and saved as a tour.
+ * The Hybrid Tour Builder (plan, section 4): pieces of candidates joined
+ * into a route, built, checked and scored by the server, shown beside the
+ * candidates it came from, and saved as a tour. The pieces come from the run
+ * shown and from earlier runs of the session for the same aircraft class.
  */
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -19,23 +20,38 @@ import {
 import { api } from './api-client';
 import { errorText } from './error-text';
 import { defaultTourDescription, routeStops, warningText } from './generator-form';
-import { canAddSection, fixedSection, hybridNoteText, startingSections } from './hybrid-view';
+import {
+  canAddSection,
+  candidateChoice,
+  fixedSection,
+  hybridNoteText,
+  hybridPayload,
+  hybridRunOf,
+  parseCandidateChoice,
+  runKey,
+  startingSections,
+} from './hybrid-view';
 import { LegTable } from './LegTable';
 import { tourDescription } from './route-description';
 import type { DrawnRoute } from './map/route-layers';
 
 export function HybridBuilder({
-  result,
+  runs,
   onShow,
   onSaved,
 }: {
-  result: GeneratorResult;
+  /** The run shown first, then earlier runs of the same aircraft class (`hybridRuns`). */
+  runs: readonly GeneratorResult[];
   onShow: (route: DrawnRoute) => void;
   onSaved: (tour: Tour) => void;
 }) {
   const { t } = useTranslation();
-  const { candidates, request } = result;
-  const [sections, setSections] = useState<HybridSection[]>(() => startingSections(candidates));
+  const shown = runs[0];
+  const request = shown?.request;
+  const runCandidates = runs.map((run) => run.candidates);
+  const [sections, setSections] = useState<HybridSection[]>(() =>
+    startingSections(shown?.candidates ?? []),
+  );
   const [hybrid, setHybrid] = useState<HybridPreview>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
@@ -47,9 +63,20 @@ export function HybridBuilder({
     setSaveMessage(undefined);
     setSections((current) =>
       current.map((section, at) =>
-        at === index ? fixedSection({ ...section, ...next }, candidates) : section,
+        at === index ? fixedSection({ ...section, ...next }, runCandidates) : section,
       ),
     );
+  };
+
+  if (shown === undefined || request === undefined) return null;
+  const runName = (run: number): string => {
+    const other = runs[run];
+    return run === 0 || other === undefined
+      ? t(CommonKey.generatorHybridThisRun)
+      : t(CommonKey.generatorRunsItem, {
+          route: (other.candidates[0]?.airports ?? []).map((airport) => airport.ident).join(' '),
+          seed: other.request.seed,
+        });
   };
 
   const compose = async (): Promise<void> => {
@@ -57,7 +84,8 @@ export function HybridBuilder({
     setError(undefined);
     setSaveMessage(undefined);
     try {
-      const next = await api.composeHybrid(request, sections);
+      const payload = hybridPayload(sections, runs);
+      const next = await api.composeHybrid(request, payload.sections, payload.otherRequests);
       setHybrid(next);
       setName(
         t(CommonKey.generatorHybridSaveName, {
@@ -81,10 +109,12 @@ export function HybridBuilder({
     if (hybrid === undefined) return;
     setBusy(true);
     try {
+      const payload = hybridPayload(sections, runs);
       const tour = await api.saveHybridTour(
         name.trim(),
         request,
-        sections,
+        payload.sections,
+        payload.otherRequests,
         defaultTourDescription(hybrid.candidate),
       );
       setSaveMessage({ text: t(CommonKey.toursSaved, { name: tour.name }), error: false });
@@ -109,19 +139,32 @@ export function HybridBuilder({
       >
         <ol className="hybrid-sections">
           {sections.map((section, index) => {
-            const airports = candidates[section.rank - 1]?.airports ?? [];
+            const airports = runCandidates[section.run ?? 0]?.[section.rank - 1]?.airports ?? [];
             return (
               <li key={index}>
                 <select
                   aria-label={t(CommonKey.generatorHybridCandidate, { rank: section.rank })}
-                  value={section.rank}
-                  onChange={(event) => change(index, { rank: Number(event.target.value) })}
+                  value={candidateChoice(section)}
+                  onChange={(event) => change(index, parseCandidateChoice(event.target.value))}
                 >
-                  {candidates.map((_, at) => (
-                    <option key={at} value={at + 1}>
-                      {t(CommonKey.generatorHybridCandidate, { rank: at + 1 })}
-                    </option>
-                  ))}
+                  {runs.length === 1
+                    ? shown.candidates.map((_, at) => (
+                        <option key={at} value={candidateChoice({ rank: at + 1 })}>
+                          {t(CommonKey.generatorHybridCandidate, { rank: at + 1 })}
+                        </option>
+                      ))
+                    : runs.map((run, runIndex) => (
+                        <optgroup key={runKey(run)} label={runName(runIndex)}>
+                          {run.candidates.map((_, at) => (
+                            <option
+                              key={at}
+                              value={candidateChoice({ run: runIndex, rank: at + 1 })}
+                            >
+                              {t(CommonKey.generatorHybridCandidate, { rank: at + 1 })}
+                            </option>
+                          ))}
+                        </optgroup>
+                      ))}
                 </select>{' '}
                 <label>
                   {t(CommonKey.generatorHybridFrom)}{' '}
@@ -175,8 +218,13 @@ export function HybridBuilder({
               setHybrid(undefined);
               setSections((current) => {
                 const last = current.at(-1);
-                const rank = last === undefined ? 1 : (last.rank % candidates.length) + 1;
-                return [...current, fixedSection({ rank, from: last?.to ?? 0, to: 0 }, candidates)];
+                const run = last?.run ?? 0;
+                const count = runCandidates[run]?.length ?? 1;
+                const rank = last === undefined ? 1 : (last.rank % count) + 1;
+                return [
+                  ...current,
+                  fixedSection({ run, rank, from: last?.to ?? 0, to: 0 }, runCandidates),
+                ];
               });
             }}
           >
@@ -212,15 +260,23 @@ export function HybridBuilder({
             </strong>
           </p>
           <ul className="muted">
-            {hybrid.sources.map((source) => (
-              <li key={source.rank}>
-                {t(CommonKey.generatorHybridSource, {
-                  rank: source.rank,
-                  score: Math.round(source.total),
-                  distance: Math.round(source.totalNm),
-                })}
-              </li>
-            ))}
+            {hybrid.sources.map((source) => {
+              const figures = {
+                rank: source.rank,
+                score: Math.round(source.total),
+                distance: Math.round(source.totalNm),
+              };
+              return (
+                <li key={`${source.run}:${source.rank}`}>
+                  {source.run === 0
+                    ? t(CommonKey.generatorHybridSource, figures)
+                    : t(CommonKey.generatorHybridSourceOther, {
+                        ...figures,
+                        run: runName(hybridRunOf(source.run, sections)),
+                      })}
+                </li>
+              );
+            })}
           </ul>
           {(hybrid.notes.length > 0 || candidate.warnings.length > 0) && (
             <ul className="warnings">
