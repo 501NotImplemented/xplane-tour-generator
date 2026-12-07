@@ -34,6 +34,8 @@ import {
   generatorContext,
   hybridAirports,
   HybridError,
+  sectionRun,
+  type GeneratorRequest,
   type HybridPreview,
   type PilotHistory,
   type RouteWarning,
@@ -451,43 +453,66 @@ export class TourApi {
     };
   }
 
-  /** A route joined from pieces of a request's candidates, built and scored like them. */
+  /**
+   * A route joined from pieces of candidates, built and scored like them.
+   * The pieces may come from other runs (`otherRequests`) of the same
+   * aircraft class; the route is scored in the context of `request`.
+   */
   composeHybrid(input: ComposeHybridInput): HybridResult {
     const request = toGeneratorRequest(input.request);
-    const pool = this.routePool(request.aircraftClass, [request.departure, request.destination]);
+    const others = (input.otherRequests ?? []).map((other) => toGeneratorRequest(other));
+    const otherClass = others.find((other) => other.aircraftClass !== request.aircraftClass);
+    if (otherClass !== undefined) {
+      throw new ApiError(
+        ApiErrorCode.badHybrid,
+        `A run for ${otherClass.aircraftClass} cannot join a hybrid for ${request.aircraftClass}.`,
+      );
+    }
+    // Each run with its own pool, as it was generated, so its candidates come out the same.
+    const poolOf = (each: GeneratorRequest) =>
+      this.routePool(each.aircraftClass, [each.departure, each.destination]);
+    const pool = poolOf(request);
     const result = generateRoutes(request, pool);
     const context = generatorContext(result.request, pool);
     if (context === undefined || result.candidates.length === 0) {
       throw new ApiError(ApiErrorCode.noSuchCandidate, 'The request gives no candidates.');
     }
+    const runs = [result, ...others.map((other) => generateRoutes(other, poolOf(other)))];
     let route;
     try {
-      route = hybridAirports(result.candidates, input.sections, request.topology, {
-        departure: request.departure,
-        destination: request.destination,
-      });
+      route = hybridAirports(
+        runs.map((run) => run.candidates),
+        input.sections,
+        request.topology,
+        { departure: request.departure, destination: request.destination },
+      );
     } catch (error) {
       if (error instanceof HybridError) throw new ApiError(ApiErrorCode.badHybrid, error.message);
       throw error;
     }
-    const ranks = [...new Set(input.sections.map((section) => section.rank))];
+    const used = new Map<string, { run: number; rank: number }>();
+    for (const section of input.sections) {
+      const run = sectionRun(section);
+      used.set(`${run}:${section.rank}`, { run, rank: section.rank });
+    }
     return {
       request: result.request,
       candidate: buildRoute(route.airports, context),
       notes: route.notes,
-      sources: ranks.map((rank) => {
-        const source = result.candidates[rank - 1];
-        return { rank, total: source?.score.total ?? 0, totalNm: source?.totalNm ?? 0 };
+      sources: [...used.values()].map(({ run, rank }) => {
+        const source = runs[run]?.candidates[rank - 1];
+        return { run, rank, total: source?.score.total ?? 0, totalNm: source?.totalNm ?? 0 };
       }),
       provenance: this.calculated(),
     };
   }
 
-  /** Saves a hybrid as a new tour; the tour remembers its pieces. */
+  /** Saves a hybrid as a new tour; the tour remembers its pieces and their runs. */
   async saveHybridTour(input: SaveHybridTourInput): Promise<TourResult> {
     const library = this.library();
     const hybrid = this.composeHybrid(input);
-    const first = input.sections[0]?.rank ?? 1;
+    const own = input.sections.find((section) => sectionRun(section) === 0);
+    const first = own?.rank ?? 1;
     const made = tourFromCandidate(hybrid.candidate, hybrid.request, first, {
       id: this.newId(),
       name: cleanText(input.name),
@@ -496,9 +521,16 @@ export class TourApi {
       ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
       ...(input.tags === undefined ? {} : { tags: input.tags.map(cleanText) }),
     });
+    const others = (input.otherRequests ?? []).map((other) => toGeneratorRequest(other));
     const tour: Tour = {
       ...made,
-      generation: { request: hybrid.request, rank: first, edited: false, hybrid: input.sections },
+      generation: {
+        request: hybrid.request,
+        rank: first,
+        edited: false,
+        hybrid: input.sections,
+        ...(others.length === 0 ? {} : { hybridRequests: others }),
+      },
     };
     await library.create(await this.ifrIfInstrument(tour));
     return { tour: (await library.get(tour.id)) ?? tour };

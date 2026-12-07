@@ -148,12 +148,14 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     {
       title: 'Compose a hybrid',
       description:
-        'Joins pieces of the candidates of one request into one route (Hybrid Tour ' +
-        'Builder): each piece is a candidate rank and the indexes of its first and last ' +
-        'airport (0 is the departure). Pieces that do not meet are joined by a direct leg, ' +
-        'a loop comes back to its base. Returns the route built and scored like the ' +
-        'candidates, notes on joins and repeated stops, and the scores of the candidates ' +
-        'used, to compare. Pass the request exactly as generate_candidates returned it.',
+        'Joins pieces of candidates into one route (Hybrid Tour Builder): each piece is a ' +
+        'candidate rank and the indexes of its first and last airport (0 is the departure). ' +
+        'Pieces may come from other runs of the same aircraft class: list their requests in ' +
+        'otherRequests and give the piece run 1, 2, … (0 or none is request). Pieces that ' +
+        'do not meet are joined by a direct leg, a loop comes back to its base. Returns the ' +
+        'route built and scored like the candidates of request, notes on joins and repeated ' +
+        'stops, and the scores of the candidates used, to compare. Pass every request ' +
+        'exactly as generate_candidates returned it.',
       inputSchema: ComposeHybridInput,
       annotations: reading,
     },
@@ -165,8 +167,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     {
       title: 'Save a hybrid tour',
       description:
-        'Saves the route compose_hybrid gives for the same request and pieces as a new ' +
-        'tour; never overwrites. The tour remembers its pieces.',
+        'Saves the route compose_hybrid gives for the same requests and pieces as a new ' +
+        'tour; never overwrites. The tour remembers its pieces and the other runs.',
       inputSchema: SaveHybridTourInput,
       annotations: writing,
     },

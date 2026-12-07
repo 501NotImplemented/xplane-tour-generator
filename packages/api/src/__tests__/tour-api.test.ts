@@ -181,7 +181,10 @@ describe('tour API', () => {
     ];
     expect(hybrid.candidate.airports.map((airport) => airport.ident)).toEqual(expected);
     expect(hybrid.candidate.score.total).toBeGreaterThan(0);
-    expect(hybrid.sources.map((source) => source.rank)).toEqual([1, 2]);
+    expect(hybrid.sources.map((source) => [source.run, source.rank])).toEqual([
+      [0, 1],
+      [0, 2],
+    ]);
     expect(hybrid.sources[0]?.total).toBe(first.score.total);
 
     const { tour } = await api.saveHybridTour(
@@ -196,6 +199,50 @@ describe('tour API', () => {
           sections: [{ rank: 9, from: 0, to: 1 }],
         }),
       ),
+    ).toThrow(expect.objectContaining({ code: ApiErrorCode.badHybrid }));
+  });
+
+  it('takes hybrid pieces from another run and keeps that run with the saved tour', async () => {
+    const { api } = await withLibrary();
+    const own = api.generateCandidates(loopRequest);
+    const other = api.generateCandidates({ ...loopRequest, seed: 8 });
+    const mine = present(own.candidates[0]);
+    const theirs = present(other.candidates[1]);
+    const sections = [
+      { rank: 1, from: 0, to: 2 },
+      { run: 1, rank: 2, from: 2, to: 4 },
+    ];
+    const input = { request: own.request, otherRequests: [other.request], sections };
+    const hybrid = api.composeHybrid(ComposeHybridInput.parse(input));
+    const idents = hybrid.candidate.airports.map((airport) => airport.ident);
+    expect(idents.slice(0, 3)).toEqual(mine.airports.slice(0, 3).map((airport) => airport.ident));
+    expect(idents).toEqual(expect.arrayContaining([theirs.airports[3]?.ident]));
+    expect(hybrid.sources).toEqual([
+      { run: 0, rank: 1, total: mine.score.total, totalNm: mine.totalNm },
+      { run: 1, rank: 2, total: theirs.score.total, totalNm: theirs.totalNm },
+    ]);
+    // Scored in the context of the hybrid's own request.
+    expect(hybrid.request).toEqual(own.request);
+
+    const { tour } = await api.saveHybridTour(
+      SaveHybridTourInput.parse({ ...input, name: 'Two runs' }),
+    );
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(idents);
+    expect(tour.generation).toMatchObject({
+      rank: 1,
+      hybrid: sections,
+      hybridRequests: [other.request],
+    });
+
+    const refuse = (change: object) => () =>
+      api.composeHybrid(ComposeHybridInput.parse({ ...input, ...change }));
+    expect(refuse({ otherRequests: [] })).toThrow(
+      expect.objectContaining({ code: ApiErrorCode.badHybrid }),
+    );
+    expect(
+      refuse({
+        otherRequests: [{ ...other.request, aircraftClass: AircraftClassId.stol }],
+      }),
     ).toThrow(expect.objectContaining({ code: ApiErrorCode.badHybrid }));
   });
 

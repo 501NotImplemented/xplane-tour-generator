@@ -48,8 +48,11 @@ user wants an example.
   the simulator only. Say so every time.
 - **Hybrid.** When the user likes parts of several candidates, call
   `compose_hybrid`. Each piece is a candidate rank and the indexes of its first
-  and last airport, where 0 is the departure. Show the hybrid's score beside
-  the candidates it came from, and the notes on joins and repeated stops.
+  and last airport, where 0 is the departure. Pieces may also come from
+  another run of the same aircraft class: pass its request in `otherRequests`
+  and give the piece `run` 1, 2, …; the hybrid is scored with the settings of
+  `request`. Show the hybrid's score beside the candidates it came from, and
+  the notes on joins and repeated stops.
 
 ## 3. Save, edit, export
 

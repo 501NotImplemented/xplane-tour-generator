@@ -225,8 +225,10 @@ export interface Tour {
     readonly rank: number;
     /** The route was changed after it was generated. */
     readonly edited: boolean;
-    /** A hybrid: the pieces of the request's candidates it was joined from. */
+    /** A hybrid: the pieces of the candidates it was joined from. */
     readonly hybrid?: readonly HybridSection[] | undefined;
+    /** The other runs a hybrid's pieces came from: run 1 is the first. */
+    readonly hybridRequests?: readonly GeneratorRequest[] | undefined;
   } | null;
   /** Ordered; a loop ends with its departure again (role "return"). */
   readonly stops: readonly TourStop[];

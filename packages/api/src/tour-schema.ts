@@ -252,6 +252,11 @@ export const TourSchema = z
         rank: z.number().int().min(1),
         edited: z.boolean(),
         hybrid: z.array(HybridSectionSchema).min(1).max(HybridLimit.maxSections).optional(),
+        hybridRequests: z
+          .array(CompleteGeneratorRequest.transform((request) => toGeneratorRequest(request)))
+          .min(1)
+          .max(HybridLimit.maxOtherRuns)
+          .optional(),
       })
       .nullable(),
     stops: z.array(Stop).min(TourLimit.minStops).max(TourLimit.maxStops),

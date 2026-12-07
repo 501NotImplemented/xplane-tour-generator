@@ -34,7 +34,7 @@ const loop = RouteTopology.radialLoop;
 describe('hybrid tour builder', () => {
   it('joins a third of each of three candidates, with a leg where they do not meet', () => {
     const route = hybridAirports(
-      loops,
+      [loops],
       [
         { rank: 1, from: 0, to: 1 },
         { rank: 2, from: 2, to: 3 },
@@ -52,7 +52,7 @@ describe('hybrid tour builder', () => {
 
   it('lets pieces that meet run on, and brings a loop back to its base', () => {
     const route = hybridAirports(
-      [candidate('B', 'P1', 'X', 'P3', 'B'), candidate('B', 'Q1', 'X', 'Q3', 'B')],
+      [[candidate('B', 'P1', 'X', 'P3', 'B'), candidate('B', 'Q1', 'X', 'Q3', 'B')]],
       [
         { rank: 1, from: 0, to: 2 },
         { rank: 2, from: 2, to: 3 },
@@ -66,7 +66,7 @@ describe('hybrid tour builder', () => {
 
   it('notes a stop used twice and ends that are not the request’s', () => {
     const route = hybridAirports(
-      [candidate('A', 'S', 'T', 'Z'), candidate('A', 'U', 'S', 'Y')],
+      [[candidate('A', 'S', 'T', 'Z'), candidate('A', 'U', 'S', 'Y')]],
       [
         { rank: 1, from: 0, to: 2 },
         { rank: 2, from: 1, to: 3 },
@@ -80,9 +80,28 @@ describe('hybrid tour builder', () => {
     expect(route.notes.some((note) => note.code === HybridNoteCode.returned)).toBe(false);
   });
 
+  it('takes pieces from the candidates of other runs', () => {
+    const other = [candidate('C', 'S1', 'S2', 'C'), candidate('C', 'T1', 'T2', 'T3', 'C')];
+    const route = hybridAirports(
+      [loops, other],
+      [
+        { rank: 1, from: 0, to: 2 },
+        { run: 1, rank: 2, from: 1, to: 3 },
+        { run: 0, rank: 3, from: 3, to: 4 },
+      ],
+      loop,
+      { departure: 'B' },
+    );
+    expect(idents(route)).toEqual(['B', 'P1', 'P2', 'T1', 'T2', 'T3', 'R3', 'B']);
+    expect(route.notes).toEqual([
+      { code: HybridNoteCode.joined, leg: 2 },
+      { code: HybridNoteCode.joined, leg: 5 },
+    ]);
+  });
+
   it('refuses pieces outside the candidates', () => {
-    const refuse = (sections: { rank: number; from: number; to: number }[]) => () =>
-      hybridAirports(loops, sections, loop, { departure: 'B' });
+    const refuse = (sections: { run?: number; rank: number; from: number; to: number }[]) => () =>
+      hybridAirports([loops], sections, loop, { departure: 'B' });
     expect(refuse([])).toThrow(expect.objectContaining({ code: HybridErrorCode.noSection }));
     expect(refuse([{ rank: 4, from: 0, to: 1 }])).toThrow(
       expect.objectContaining({ code: HybridErrorCode.badSection }),
@@ -91,6 +110,9 @@ describe('hybrid tour builder', () => {
       expect.objectContaining({ code: HybridErrorCode.badSection }),
     );
     expect(refuse([{ rank: 1, from: 3, to: 5 }])).toThrow(
+      expect.objectContaining({ code: HybridErrorCode.badSection }),
+    );
+    expect(refuse([{ run: 1, rank: 1, from: 0, to: 1 }])).toThrow(
       expect.objectContaining({ code: HybridErrorCode.badSection }),
     );
   });
