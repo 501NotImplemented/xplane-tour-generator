@@ -45,6 +45,14 @@ export interface PilotStatistics {
   } | null;
   /** The first day flown, "2026-03-07"; null without flights. */
   readonly since: string | null;
+  /** The visited airports the database knows, for the coverage map. */
+  readonly places: readonly {
+    readonly ident: string;
+    readonly latitude: number;
+    readonly longitude: number;
+  }[];
+  /** Each pair of airports flown between, once (either way), for the coverage map. */
+  readonly routes: readonly (readonly [string, string])[];
   /** Where the flights came from: logbook lines, and recorded flights the logbook lacks. */
   readonly sources: { readonly logbook: number; readonly recorded: number };
 }
@@ -128,6 +136,20 @@ export function pilotStatistics(
     if (flight.from !== '') visited.add(flight.from);
     if (flight.landed && flight.to !== '') visited.add(flight.to);
   }
+  const places: { ident: string; latitude: number; longitude: number }[] = [];
+  for (const code of [...visited].sort()) {
+    const known = airport(code);
+    if (known !== undefined)
+      places.push({ ident: code, latitude: known.latitude, longitude: known.longitude });
+  }
+  const placed = new Set(places.map((place) => place.ident));
+  const pairs = new Map<string, readonly [string, string]>();
+  for (const flight of flights) {
+    if (!flight.landed || flight.from === flight.to) continue;
+    if (!placed.has(flight.from) || !placed.has(flight.to)) continue;
+    const key = [flight.from, flight.to].sort().join(' ');
+    if (!pairs.has(key)) pairs.set(key, [flight.from, flight.to]);
+  }
   const countries = new Map<string, number>();
   const regions = new Set<string>();
   for (const code of visited) {
@@ -168,6 +190,8 @@ export function pilotStatistics(
         ? null
         : { from: longest.from, to: longest.to, distanceNm: Math.round(longest.distanceNm) },
     since: days[0] ?? null,
+    places,
+    routes: [...pairs.values()],
     sources: { logbook: logged.length, recorded: extra.length },
   };
 }

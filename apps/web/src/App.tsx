@@ -71,6 +71,7 @@ export function App() {
       series: setter(Section.series),
       airlines: setter(Section.airlines),
       fly: setter(Section.fly),
+      statistics: setter(Section.statistics),
     };
   }, []);
   const route = routes[section];
@@ -303,7 +304,10 @@ export function App() {
             Section.flights,
             <FlightsCard lastFlightId={lastFlightId} onOpen={setOpenFlight} />,
           )}
-          {panel(Section.statistics, <StatisticsCard lastFlightId={lastFlightId} />)}
+          {panel(
+            Section.statistics,
+            <StatisticsCard lastFlightId={lastFlightId} onShow={showRoute.statistics} />,
+          )}
           {panel(
             Section.airports,
             <AirportsCard

@@ -9,15 +9,30 @@ import { useTranslation } from 'react-i18next';
 import { CommonKey, type PilotStatisticsResponse, type StatisticsGroup } from '@xtour/core';
 import { api } from './api-client';
 import { countryNamer } from './tour-list-view';
+import type { DrawnRoute } from './map/route-layers';
+import { coverageRoute } from './coverage-view';
 
-export function StatisticsCard({ lastFlightId }: { lastFlightId: string | undefined }) {
+export function StatisticsCard({
+  lastFlightId,
+  onShow,
+}: {
+  lastFlightId: string | undefined;
+  /** The coverage map: where the pilot has been, drawn while the section is shown. */
+  onShow: (route: DrawnRoute | undefined) => void;
+}) {
   const { t, i18n } = useTranslation();
   const [statistics, setStatistics] = useState<PilotStatisticsResponse>();
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    api.pilotStatistics().then(setStatistics, () => setFailed(true));
-  }, [lastFlightId]);
+    api.pilotStatistics().then(
+      (next) => {
+        setStatistics(next);
+        onShow(coverageRoute(next));
+      },
+      () => setFailed(true),
+    );
+  }, [lastFlightId, onShow]);
 
   if (statistics === undefined) {
     return failed ? <p className="error">{t(CommonKey.statisticsFailed)}</p> : null;
