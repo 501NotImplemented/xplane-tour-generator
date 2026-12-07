@@ -23,4 +23,7 @@ aviation terms (2009).
 | Restricted area     | Зона з особливим режимом польотів | Airspace type R                                   |
 | Flight rules        | Правила польотів                  | VFR or IFR                                        |
 | Chart               | Карта                             | An aeronautical chart                             |
+| Map (in the app)    | Мапа                              | The app's map pane, not a chart                   |
+| Scenery             | Сценарій                          | A scenery package; never «сценерія»               |
+| ft, kt, fpm         | фт, вуз, фт/хв                    | Units in Ukrainian text; NM stays NM              |
 | Ferry flight        | Перегінний політ                  | A tour type: moving an aircraft to a new base     |
