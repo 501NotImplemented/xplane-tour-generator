@@ -62,6 +62,8 @@ export const ToolName = {
   getPresets: 'get_presets',
   getRouteWarnings: 'get_route_warnings',
   getLogbookStats: 'get_logbook_stats',
+  getPilotStatistics: 'get_pilot_statistics',
+  checkWeather: 'check_weather',
   authoringGuide: 'authoring_guide',
   listCustomsCountries: 'list_customs_countries',
 } as const;

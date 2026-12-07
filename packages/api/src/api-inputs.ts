@@ -992,6 +992,32 @@ export const PlanFerryInput = z.object({
 });
 export type PlanFerryInput = z.output<typeof PlanFerryInput>;
 
+export const CheckWeatherInput = z
+  .object({
+    tourId: TourId.optional().describe('A saved tour: its legs at their planned times'),
+    legs: z
+      .array(
+        z.object({
+          from: Ident,
+          to: Ident,
+          departAt: Instant.describe('Planned departure, ISO 8601 UTC'),
+          arriveAt: Instant.describe('Planned arrival, ISO 8601 UTC'),
+        }),
+      )
+      .min(1)
+      .max(TourLimit.maxStops)
+      .optional()
+      .describe('Legs not saved as a tour, for example those of a generate_candidates candidate'),
+    visualRules: z
+      .boolean()
+      .optional()
+      .describe("Check against VFR minima (true) or IFR minima; default the tour's rules, or VFR"),
+  })
+  .refine((input) => (input.tourId === undefined) !== (input.legs === undefined), {
+    message: 'Give either tourId or legs',
+  });
+export type CheckWeatherInput = z.output<typeof CheckWeatherInput>;
+
 export const SaveFerryInput = PlanFerryInput.extend({
   name: TourName.optional().describe('Name of the tour; default the route and the aircraft'),
   description: z.string().max(TourLimit.maxDescriptionLength).optional(),

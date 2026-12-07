@@ -5,7 +5,13 @@ import path from 'node:path';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { AircraftProfileLibrary, TourApi, TourLibrary, type AirportSource } from '@xtour/api';
-import type { AirportDetail, AirportSummary, GeneratorAirport } from '@xtour/core';
+import type {
+  AirportDetail,
+  AirportSummary,
+  GeneratorAirport,
+  PilotStatistics,
+  TafReport,
+} from '@xtour/core';
 import { ToolName } from '../cli.constants';
 import { createMcpServer } from '../mcp-server';
 
@@ -40,6 +46,28 @@ const source: AirportSource = {
   ourAirportsSnapshot: () => null,
 };
 
+/** A TAF for 2027-06-15, one prevailing period. */
+function taf(station: string, visibilityKm: number, ceilingFeet: number | null): TafReport {
+  return {
+    station,
+    distanceNm: 0,
+    raw: `TAF ${station}`,
+    validFrom: '2027-06-15T00:00:00Z',
+    validTo: '2027-06-16T00:00:00Z',
+    periods: [
+      {
+        from: '2027-06-15T00:00:00Z',
+        to: '2027-06-16T00:00:00Z',
+        temporary: false,
+        probability: null,
+        visibilityKm,
+        ceilingFeet,
+        weather: null,
+      },
+    ],
+  };
+}
+
 let directory: string | undefined;
 afterEach(async () => {
   if (directory) await rm(directory, { recursive: true, force: true });
@@ -53,6 +81,13 @@ async function connect() {
     aircraftProfiles: new AircraftProfileLibrary(directory),
     // Each key as its own text: enough to see the briefing is written in every language.
     ferryText: { locales: () => ['en', 'uk'], text: (_locale, key) => key },
+    // G00 under low cloud all day, G11 clear; nothing else has a TAF.
+    tafs: async () => ({
+      G00: taf('G00', 4, 400),
+      G11: taf('G11', 10, null),
+    }),
+    pilotStatistics: async () =>
+      ({ flights: 3, hours: 4.5, countries: ['UA'] }) as unknown as PilotStatistics,
     now: () => new Date('2027-06-15T06:00:00.000Z'),
     pilotHistory: async () => ({ visited: ['G00', 'G11'], lastLanding: null, logbookFlights: 3 }),
   });
@@ -175,6 +210,37 @@ describe('MCP server', () => {
     });
     expect(refused.isError).toBe(true);
     expect(text(refused)).toContain('usableFuel');
+  });
+
+  it('checks the weather of legs against the TAFs and gives the statistics', async () => {
+    const client = await connect();
+    const weather = JSON.parse(
+      text(
+        await client.callTool({
+          name: ToolName.checkWeather,
+          arguments: {
+            legs: [
+              {
+                from: 'G11',
+                to: 'G00',
+                departAt: '2027-06-15T09:00:00Z',
+                arriveAt: '2027-06-15T10:00:00Z',
+              },
+            ],
+          },
+        }),
+      ),
+    ) as { below: number; legs: { departure: { status: string }; arrival: { status: string } }[] };
+    expect(weather.below).toBe(1);
+    expect(weather.legs[0]?.departure.status).toBe('ok');
+    expect(weather.legs[0]?.arrival.status).toBe('below');
+    const neither = await client.callTool({ name: ToolName.checkWeather, arguments: {} });
+    expect(neither.isError).toBe(true);
+    const statistics = JSON.parse(
+      text(await client.callTool({ name: ToolName.getPilotStatistics, arguments: {} })),
+    ) as { flights: number; provenance: { kind: string } };
+    expect(statistics.flights).toBe(3);
+    expect(statistics.provenance.kind).toBe('sourced');
   });
 
   it('offers every tool of the plan with its input schema', async () => {

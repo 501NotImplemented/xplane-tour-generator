@@ -16,6 +16,10 @@ import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
   AircraftClasses,
+  candidateWeather,
+  type CandidateWeather,
+  type PilotStatistics,
+  type TafReports,
   WarningCode,
   FerryBriefingKey,
   FerryError,
@@ -158,6 +162,7 @@ import type {
   SaveAircraftProfileInput,
   AircraftProfileIdInput,
 } from './api-inputs';
+import type { MetarAirport } from './metar';
 import {
   toGeneratorRequest,
   type CopyTourInput,
@@ -168,6 +173,7 @@ import {
   type GetAirportInput,
   type GetAlternatesInput,
   type PlanFerryInput,
+  type CheckWeatherInput,
   type SaveFerryInput,
   type SurpriseInput,
   type ImportLnmplnInput,
@@ -294,6 +300,10 @@ export interface TourApiOptions {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft performance profiles (ferry flights). */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  /** TAFs for airports (aviationweather.gov); absent: no weather check. */
+  readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
+  /** The pilot's statistics from the logbook and the recorder; absent: not offered. */
+  readonly pilotStatistics?: () => Promise<PilotStatistics>;
   /**
    * The app's texts, for the briefing a saved ferry tour keeps in each
    * language; absent: the tour is saved without one.
@@ -604,6 +614,61 @@ export class TourApi {
   async routeWarnings(input: TourIdInput): Promise<RouteWarningsResult> {
     const tour = await this.tour(input.id);
     return { id: tour.id, name: tour.name, legs: tour.legs.length, warnings: tour.warnings };
+  }
+
+  /** Flights, hours, landings, distance, places and records (the Statistics section). */
+  async pilotStatistics(): Promise<PilotStatistics & WithProvenance> {
+    if (this.options.pilotStatistics === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Statistics are not available here.');
+    }
+    return {
+      ...(await this.options.pilotStatistics()),
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ["X-Plane's logbooks (Output/logbooks)", 'flights recorded by the application'],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /**
+   * Each leg's departure and arrival against the TAFs at the planned times,
+   * VFR or IFR minima (the weather check of route candidates).
+   */
+  async checkWeather(input: CheckWeatherInput): Promise<CandidateWeather & WithProvenance> {
+    if (this.options.tafs === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'The weather check is not available here.');
+    }
+    let legs: readonly { from: string; to: string; departAt: string; arriveAt: string }[];
+    let visualRules = input.visualRules ?? true;
+    if (input.tourId === undefined) {
+      legs = (input.legs ?? []).map((leg) => ({
+        ...leg,
+        from: leg.from.toUpperCase(),
+        to: leg.to.toUpperCase(),
+      }));
+    } else {
+      const tour = await this.tour(input.tourId);
+      legs = tour.legs;
+      visualRules =
+        input.visualRules ??
+        (tour.rules.flightRules === FlightRules.any
+          ? tour.aircraft.profile.visualRules
+          : tour.rules.flightRules === FlightRules.vfr);
+    }
+    const idents = [...new Set(legs.flatMap((leg) => [leg.from, leg.to]))];
+    const airports = idents
+      .map((ident) => this.options.airports.airport(ident))
+      .filter((airport) => airport !== undefined);
+    const tafs = await this.options.tafs(airports);
+    return {
+      ...candidateWeather(legs, tafs, visualRules),
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ['aviationweather.gov TAFs'],
+        at: this.now().toISOString(),
+      },
+    };
   }
 
   async logbookStats(): Promise<LogbookStats> {

@@ -76,6 +76,11 @@ section becomes the notes of the GitHub release.
   the map. "Save as a tour" keeps it as a one-way ferry tour with the
   briefing in each language. API `POST /api/ferry/save`, MCP tool
   `save_ferry`.
+- MCP: `check_weather` checks a saved tour's legs, or any legs with
+  times, against the TAFs; `get_pilot_statistics` gives the Statistics
+  section's figures. The main planning tools now carry a worked example
+  each, and the planning skill covers the weather check, ferry flights
+  and statistics.
 
 ## 0.2.0
 
