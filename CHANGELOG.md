@@ -81,6 +81,9 @@ section becomes the notes of the GitHub release.
   regions.csv, now shipped and updated with "Update from OurAirports"),
   in columns; the unassigned region reads "Region unknown". Card buttons
   wrap with spacing, deleting kept apart.
+- The aircraft type list groups VFR and IFR classes, names each class with
+  typical types ("Light piston — C172, PA-28, SR22") and says under it what
+  the generator does with it: leg lengths, runways, cruise speed, rules.
 - Translation audit: Ukrainian units are фт, вуз and фт/хв throughout;
   typographic apostrophes; «мапа» for the app's map; leg counts in
   grand tours and series agree with the number; gender-neutral wording

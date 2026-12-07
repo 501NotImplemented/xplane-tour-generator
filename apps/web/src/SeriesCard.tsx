@@ -15,6 +15,7 @@ import {
   StopSurface,
   type SeriesEntry,
 } from '@xtour/core';
+import { AircraftClassSelect } from './AircraftClassSelect';
 import { useCountryOptions } from './AirportFilters';
 import {
   api,
@@ -25,7 +26,6 @@ import {
 } from './api-client';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
-import { AircraftClassKeys } from './generator-form';
 import type { DrawnRoute } from './map/route-layers';
 import { drawnTour } from './tour-view';
 
@@ -389,19 +389,10 @@ export function SeriesCard({
               ))}
             </select>
           </label>
-          <label>
-            {t(CommonKey.generatorAircraft)}{' '}
-            <select
-              value={form.aircraftClass}
-              onChange={(event) => update({ aircraftClass: event.target.value as AircraftClassId })}
-            >
-              {Object.values(AircraftClassId).map((id) => (
-                <option key={id} value={id}>
-                  {t(AircraftClassKeys[id])}
-                </option>
-              ))}
-            </select>
-          </label>
+          <AircraftClassSelect
+            value={form.aircraftClass}
+            onChange={(id) => update({ aircraftClass: id })}
+          />
           <label title={t(CommonKey.seriesBaseHint)}>
             {t(CommonKey.seriesBase)}{' '}
             <input

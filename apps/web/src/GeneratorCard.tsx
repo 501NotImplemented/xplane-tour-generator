@@ -8,7 +8,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
-  AircraftClassId,
   AircraftClasses,
   CommonKey,
   GeneratorLimit,
@@ -23,6 +22,7 @@ import {
   type RouteCandidate,
   type TestPresetId,
 } from '@xtour/core';
+import { AircraftClassSelect } from './AircraftClassSelect';
 import { api } from './api-client';
 import {
   PersonalFeatures,
@@ -34,7 +34,6 @@ import {
 } from './personal';
 import { errorText } from './error-text';
 import {
-  AircraftClassKeys,
   DefaultGeneratorForm,
   PresetKeys,
   fromPreset,
@@ -310,21 +309,10 @@ export function GeneratorCard({
             />
           </label>
         )}
-        <label className="aircraft-field">
-          {t(CommonKey.generatorAircraft)}{' '}
-          <select
-            value={form.aircraftClass}
-            onChange={(event) =>
-              setForm(withAircraftClass(form, event.target.value as AircraftClassId))
-            }
-          >
-            {Object.values(AircraftClassId).map((id) => (
-              <option key={id} value={id}>
-                {t(AircraftClassKeys[id])}
-              </option>
-            ))}
-          </select>
-        </label>
+        <AircraftClassSelect
+          value={form.aircraftClass}
+          onChange={(id) => setForm(withAircraftClass(form, id))}
+        />
         <label title={t(CommonKey.generatorPlannedAtHint)}>
           {t(CommonKey.generatorPlannedAt)}{' '}
           <input

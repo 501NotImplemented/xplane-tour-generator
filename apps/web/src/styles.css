@@ -947,9 +947,14 @@ dialog.fly-leg label:not(.choice) {
   align-items: end;
 }
 
-/* Aircraft type names are long ("Регіональний турбогвинтовий (ATR, Dash 8)"). */
-.generator-form .aircraft-field {
+/* The aircraft type field is long ("Регіональний турбогвинтовий — ATR 72,
+   Dash 8") and carries its summary under it: a whole row of any form grid. */
+.aircraft-field {
   grid-column: 1 / -1;
+}
+
+.aircraft-field select {
+  max-width: 100%;
 }
 
 .generator-form label {
