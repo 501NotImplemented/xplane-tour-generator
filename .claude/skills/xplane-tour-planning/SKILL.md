@@ -70,7 +70,8 @@ user wants an example.
 - **Export:** `export_tour` writes FMS plans (`fms`), Little Navmap plans
   (`lnmpln`) or a `.xtour` package (`xtour`).
 - **Grand tours and series:**
-  - grand tours: `preview_grand_tour`, then `create_grand_tour`;
+  - grand tours: `preview_grand_tour`, then `create_grand_tour`; parts every
+    `stageLegs` legs, or `stageBy` `hours` (with `stageHours`) or `region`;
   - series: `preview_series`, then `create_series` with the indexes to keep.
 
 ## 4. Authoring a tour to share

@@ -61,6 +61,10 @@ section becomes the notes of the GitHub release.
   flagged. MCP tool `list_customs_countries`. Border legs take airports of
   entry as alternates first, and Surprise Me and tour series clear customs
   too.
+- Grand tour parts cut by flying hours (at the class's cruise speed) or
+  one per region, besides every N legs; N is then the most legs a part
+  may have. Two built-in grand tours to start from: every airport in
+  Ukraine (a part per oblast) and every public airport in Poland.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

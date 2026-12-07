@@ -1953,6 +1953,8 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     start: input.start.trim().toUpperCase(),
     returnHome: input.returnHome,
     stageLegs: input.stageLegs,
+    ...(input.stageBy === undefined ? {} : { stageBy: input.stageBy }),
+    ...(input.stageHours === undefined ? {} : { stageHours: input.stageHours }),
     skipVisited: input.skipVisited,
     onlyInstalledScenery: input.onlyInstalledScenery,
     avoidHubs: input.avoidHubs ?? AircraftClasses[input.aircraftClass].avoidHubs,

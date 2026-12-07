@@ -8,7 +8,13 @@
 import { mkdir, readdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
-import { AircraftClassId, GrandTourFormat, GrandTourLimit, type GrandTour } from '@xtour/core';
+import {
+  AircraftClassId,
+  GrandStageBy,
+  GrandTourFormat,
+  GrandTourLimit,
+  type GrandTour,
+} from '@xtour/core';
 
 const JsonIndent = 2;
 const NotFoundCode = 'ENOENT';
@@ -32,6 +38,14 @@ export const GrandTourSchema = z.object({
     start: z.string().min(1),
     returnHome: z.boolean(),
     stageLegs: z.number().int().min(GrandTourLimit.minStageLegs).max(GrandTourLimit.maxStageLegs),
+    stageBy: z
+      .enum(Object.values(GrandStageBy) as [GrandStageBy, ...GrandStageBy[]])
+      .exactOptional(),
+    stageHours: z
+      .number()
+      .min(GrandTourLimit.minStageHours)
+      .max(GrandTourLimit.maxStageHours)
+      .exactOptional(),
     skipVisited: z.boolean(),
     onlyInstalledScenery: z.boolean(),
     avoidHubs: z.boolean(),

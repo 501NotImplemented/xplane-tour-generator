@@ -5,6 +5,8 @@ import os from 'node:os';
 import path from 'node:path';
 import {
   AircraftClassId,
+  GrandStageBy,
+  GrandTourExamples,
   CheckCode,
   FlightRules,
   TourType,
@@ -19,6 +21,7 @@ import type { AirportSource } from '../airport-source';
 import {
   ComposeHybridInput,
   GenerateCandidatesInput,
+  GrandTourRequestInput,
   PreviewSeriesInput,
   SaveHybridTourInput,
   SaveTourInput,
@@ -971,6 +974,28 @@ describe('grand tours', () => {
     });
     // Its parts stay in the library.
     expect(await library.get(present(first).tourId)).toBeDefined();
+  });
+
+  it('keeps how the parts are cut, and older grand tours cut every N legs', async () => {
+    const { api } = await withGrandTours();
+    const byHours = await api.createGrandTour({
+      ...request,
+      stageBy: GrandStageBy.hours,
+      stageHours: 1,
+    });
+    expect(byHours.grandTour.request).toMatchObject({ stageBy: 'hours', stageHours: 1 });
+    const reloaded = await api.getGrandTour({ id: byHours.grandTour.id });
+    expect(reloaded.grandTour.request.stageBy).toBe(GrandStageBy.hours);
+    expect(byHours.grandTour.stages.length).toBeGreaterThan(10);
+
+    const legacy = await api.createGrandTour(request);
+    expect(legacy.grandTour.request).not.toHaveProperty('stageBy');
+  });
+
+  it('takes every built-in example as a request', () => {
+    for (const example of GrandTourExamples) {
+      expect(GrandTourRequestInput.safeParse(example.request).success).toBe(true);
+    }
   });
 
   it('refuses an unknown start and an area without airports', async () => {

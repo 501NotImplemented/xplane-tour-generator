@@ -894,6 +894,18 @@
     "country": "Country",
     "start": "Home airport",
     "startHint": "Where the first part starts",
+    "example": "Start from an example",
+    "examples": {
+      "ua-every-airport": "Every airport in Ukraine",
+      "pl-public-airports": "Every public airport in Poland"
+    },
+    "stageBy": "Parts",
+    "stageByLegs": "Every N legs",
+    "stageByHours": "By flying hours",
+    "stageByRegion": "One per region",
+    "stageHours": "Flying hours per part",
+    "stageMaxLegs": "At most legs per part",
+    "stageMaxHint": "A part never has more legs than this, whatever cuts it",
     "stageLegs": "Legs per part",
     "returnHome": "Return home at the end",
     "skipVisited": "Skip airports already visited",
