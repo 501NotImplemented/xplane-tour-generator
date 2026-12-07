@@ -31,6 +31,10 @@ const Stored = z.object({
         url: z.url().max(ApiLimit.maxUrlLength).nullable(),
         source: z.null(),
         arrivalUrl: z.url().max(ApiLimit.maxUrlLength).exactOptional(),
+        alternates: z
+          .array(z.string().min(1).max(ApiLimit.maxIdentLength))
+          .max(ApiLimit.maxEventAlternates)
+          .exactOptional(),
         note: z.string().max(ApiLimit.maxEventNoteLength).exactOptional(),
       }),
     )

@@ -208,6 +208,8 @@ export const CommonKey = {
   generatorEventEnd: 'generator.eventEnd',
   generatorEventUrl: 'generator.eventUrl',
   generatorEventArrival: 'generator.eventArrival',
+  generatorEventAlternates: 'generator.eventAlternates',
+  generatorEventAlternatesHint: 'generator.eventAlternatesHint',
   generatorEventCalendar: 'generator.eventCalendar',
   generatorEventCalendarNone: 'generator.eventCalendarNone',
   generatorEventOwn: 'generator.eventOwn',

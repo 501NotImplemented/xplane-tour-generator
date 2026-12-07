@@ -29,6 +29,8 @@ export interface CatalogEvent {
   readonly note?: string | undefined;
   /** The year's arrival procedure (a NOTAM, an arrival page): a link only. */
   readonly arrivalUrl?: string | undefined;
+  /** Overflow airports, from the organiser or the NOTAM (TourEvent.alternates). */
+  readonly alternates?: readonly string[] | undefined;
 }
 
 const CheckedOn = '2026-12-07';

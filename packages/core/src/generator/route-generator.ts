@@ -249,6 +249,14 @@ function contextOf(plan: BasePlan): RouteContext {
     alternatePool: plan.alternatePool,
     scoreWeights: plan.request.scoreWeights,
     customs: plan.request.clearCustoms,
+    ...(plan.destination !== undefined && plan.request.event?.alternates !== undefined
+      ? {
+          eventAlternates: {
+            at: plan.destination.ident,
+            idents: plan.request.event.alternates.map((ident) => ident.toUpperCase()),
+          },
+        }
+      : {}),
   });
 }
 

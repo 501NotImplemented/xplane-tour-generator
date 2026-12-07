@@ -18,7 +18,7 @@ import {
 import {
   DefaultGeneratorForm,
   eventOf,
-  flyInBases,
+  identList,
   isOwnEvent,
   ownEventOf,
   withCatalogEvent,
@@ -296,10 +296,10 @@ describe('calendar events in the form', () => {
   });
 });
 
-describe('fly-in bases', () => {
+describe('ident lists', () => {
   it('splits by spaces and commas, upper-cases and keeps each once', () => {
-    expect(flyInBases(' ukll, EPRZ;lzkz  ukll ')).toEqual(['UKLL', 'EPRZ', 'LZKZ']);
-    expect(flyInBases('')).toEqual([]);
+    expect(identList(' ukll, EPRZ;lzkz  ukll ')).toEqual(['UKLL', 'EPRZ', 'LZKZ']);
+    expect(identList('')).toEqual([]);
   });
 });
 
@@ -316,5 +316,20 @@ describe('the arrival procedure link', () => {
     expect(
       eventOf({ ...form, eventArrivalUrl: ' https://example.org/notam ' }).event?.arrivalUrl,
     ).toBe('https://example.org/notam');
+  });
+});
+
+describe("the event's overflow airports", () => {
+  it('go into the request as idents, and come back into the form', () => {
+    const form = {
+      ...DefaultGeneratorForm,
+      destination: 'KOSH',
+      eventName: 'AirVenture',
+      eventStart: '2027-07-26',
+      eventEnd: '2027-08-01',
+      eventAlternates: 'kfld, katw',
+    };
+    expect(eventOf(form).event?.alternates).toEqual(['KFLD', 'KATW']);
+    expect(eventOf({ ...form, eventAlternates: ' ' }).event?.alternates).toBeUndefined();
   });
 });

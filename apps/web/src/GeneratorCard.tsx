@@ -341,6 +341,14 @@ export function GeneratorCard({
                 onChange={(event) => update({ eventArrivalUrl: event.target.value })}
               />
             </label>
+            <label title={t(CommonKey.generatorEventAlternatesHint)}>
+              {t(CommonKey.generatorEventAlternates)}{' '}
+              <input
+                value={form.eventAlternates}
+                placeholder="KFLD KATW"
+                onChange={(event) => update({ eventAlternates: event.target.value })}
+              />
+            </label>
             <FlyInGroup form={form} />
           </details>
         )}

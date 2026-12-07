@@ -1179,6 +1179,7 @@ export class TourApi {
       recurrence: cleanText(input.recurrence),
       url: input.url,
       ...(input.arrivalUrl === undefined ? {} : { arrivalUrl: input.arrivalUrl }),
+      ...(input.alternates === undefined ? {} : { alternates: input.alternates }),
       source: null,
     };
     await library.save([...own, event]);

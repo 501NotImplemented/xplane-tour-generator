@@ -39,6 +39,8 @@ export interface GeneratorForm {
   readonly eventUrl: string;
   /** The year's arrival procedure, a link; '' when none. */
   readonly eventArrivalUrl: string;
+  /** The event's overflow airports, as typed (idents); '' when none. */
+  readonly eventAlternates: string;
   /** Stops, or the number of spokes of a hub and spoke tour. */
   readonly stops: number;
   /** Hub and spoke: stops on each spoke. */
@@ -73,6 +75,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   eventEnd: '',
   eventUrl: '',
   eventArrivalUrl: '',
+  eventAlternates: '',
   stops: GeneratorLimit.defaultStops,
   spokeStops: GeneratorLimit.defaultSpokeStops,
   aircraftClass: AircraftClassId.lightPiston,
@@ -207,6 +210,7 @@ export function eventOf(form: GeneratorForm): { event?: TourEvent } {
   if (name === '' || form.eventStart === '' || form.eventEnd === '') return {};
   const url = form.eventUrl.trim();
   const arrival = form.eventArrivalUrl.trim();
+  const alternates = identList(form.eventAlternates);
   return {
     event: {
       name,
@@ -214,6 +218,7 @@ export function eventOf(form: GeneratorForm): { event?: TourEvent } {
       startDate: form.eventStart,
       endDate: form.eventEnd,
       ...(arrival === '' ? {} : { arrivalUrl: arrival }),
+      ...(alternates.length === 0 ? {} : { alternates }),
     },
   };
 }
@@ -232,6 +237,7 @@ export function withCatalogEvent(form: GeneratorForm, event: CatalogEvent): Gene
     eventStart: event.startDate ?? '',
     eventEnd: event.endDate ?? '',
     eventArrivalUrl: event.arrivalUrl ?? '',
+    eventAlternates: (event.alternates ?? []).join(' '),
   };
 }
 
@@ -252,8 +258,8 @@ export function ownEventOf(
   };
 }
 
-/** The bases of a fly-in group as typed: idents split by spaces or commas, each once. */
-export function flyInBases(text: string): string[] {
+/** Airport idents as typed (fly-in bases, overflow airports): split by spaces or commas, each once. */
+export function identList(text: string): string[] {
   const idents = text
     .split(/[\s,;]+/u)
     .map((ident) => ident.trim().toUpperCase())
@@ -278,6 +284,7 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     eventEnd: request.event?.endDate ?? '',
     eventUrl: request.event?.url ?? '',
     eventArrivalUrl: request.event?.arrivalUrl ?? '',
+    eventAlternates: (request.event?.alternates ?? []).join(' '),
     stops: request.stops,
     spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
     clearCustoms: request.clearCustoms ?? form.clearCustoms,
