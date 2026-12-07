@@ -27,6 +27,10 @@ section becomes the notes of the GitHub release.
   every leg, when the navdata is there; VFR classes stay direct.
   Your own list can say where it comes from (`source`, such as the
   timetable you read from a scan), shown with the tour's progress.
+- Timetables (first part): the days and times of a printed timetable
+  understood ("еж.", "1,3,5,7", "x6", "Mo-Fr"; "15-45", "3:45 PM"), and
+  the checks that point at a line read wrong: no airport, the same airport
+  twice, days or times that make no sense, a speed no airliner flies.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network
