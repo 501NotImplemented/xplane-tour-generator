@@ -7,6 +7,7 @@ import pino from 'pino';
 import {
   ApiHeader,
   ApiPath,
+  Application,
   airportPath,
   areaOutlinePath,
   i18nResourcesPath,
@@ -168,7 +169,7 @@ describe('HTTP server', () => {
   it('reports health and serves the UI page', async () => {
     const { server } = await createServer();
     const health = await server.inject({ method: 'GET', url: ApiPath.health, headers });
-    expect(health.json()).toMatchObject({ version: '0.2.0', uiLanguage: 'en' });
+    expect(health.json()).toMatchObject({ version: Application.version, uiLanguage: 'en' });
     const page = await server.inject({ method: 'GET', url: '/', headers });
     expect(page.statusCode).toBe(200);
     await server.close();
