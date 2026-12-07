@@ -1628,6 +1628,14 @@ describe('airline routes', () => {
     expect(view.airline).toMatchObject({ total: 5, flown: 1 });
     expect(view.airline?.routes.find((route) => route.to === 'G56')?.flown).toBe(true);
 
+    // Planned again for another time, a part keeps its positioning marks.
+    const marked = present(tours.find((tour) => tour.legs.some((leg) => leg.positioning === true)));
+    const moved = await api.updateTour({ id: marked.id, plannedAt: '2027-03-01T09:00:00Z' });
+    expect(moved.tour.plannedAt).not.toBe(marked.plannedAt);
+    expect(moved.tour.legs.map((leg) => leg.positioning === true)).toEqual(
+      marked.legs.map((leg) => leg.positioning === true),
+    );
+
     // Nothing flown yet: planned again from G00, every route still in.
     const again = await api.replanGrandTour({ id: view.grandTour.id, from: 'G00' });
     expect(again.grandTour.replans).toBe(1);
