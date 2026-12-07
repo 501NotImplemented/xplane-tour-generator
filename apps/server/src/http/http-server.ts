@@ -43,6 +43,7 @@ import {
   type GrandTourLibrary,
   type SeriesLibrary,
   type EventLibrary,
+  type AirlineData,
   type TourApiOptions,
   type TourLibrary,
   CatalogService,
@@ -113,6 +114,7 @@ export interface HttpServerServices {
   /** Tour series (plan, section 13); absent: not offered. */
   readonly series?: SeriesLibrary;
   readonly ownEvents?: EventLibrary;
+  readonly airlineData?: AirlineData;
   /** X-Plane's navdata for IFR routes (plan, section 22); absent: legs stay direct. */
   readonly navdata?: TourApiOptions['navdata'];
   readonly openPlan?: TourApiOptions['openPlan'];
@@ -210,6 +212,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),
     ...(services.ownEvents === undefined ? {} : { ownEvents: services.ownEvents }),
+    ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.flights === undefined
       ? {}

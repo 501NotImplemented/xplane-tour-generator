@@ -14,6 +14,8 @@ import {
   AddEventInput,
   EventIdInput,
   PlanFlyInInput,
+  SearchAirlinesInput,
+  AirlineNetworkInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -66,6 +68,7 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.badGrandTour]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchGrandTour]: HttpStatus.notFound,
   [ApiErrorCode.badEvent]: HttpStatus.unprocessable,
+  [ApiErrorCode.noAirlineData]: HttpStatus.serviceUnavailable,
   [ApiErrorCode.badSeries]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchSeries]: HttpStatus.notFound,
   [ApiErrorCode.noNavdata]: HttpStatus.conflict,
@@ -293,6 +296,29 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       PlanFlyInInput,
       (request) => request.body,
       (input) => api.planFlyIn(input),
+    ),
+  );
+  app.get(
+    ApiPath.airlines,
+    handle(
+      SearchAirlinesInput,
+      (request) => request.query,
+      (input) => api.searchAirlines(input),
+    ),
+  );
+  app.post(ApiPath.airlinesRefresh, async (_request, reply) => {
+    try {
+      return await api.refreshAirlines();
+    } catch (error) {
+      return sendError(reply, error);
+    }
+  });
+  app.post(
+    ApiPath.airlineNetwork,
+    handle(
+      AirlineNetworkInput,
+      (request) => request.body,
+      (input) => api.airlineNetwork(input),
     ),
   );
   app.get(ApiPath.grandTours, async () => api.listGrandTours());

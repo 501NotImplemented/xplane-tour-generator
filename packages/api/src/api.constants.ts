@@ -9,6 +9,9 @@ export const ApiLimit = {
   maxEventNoteLength: 500,
   /** Overflow airports an event lists. */
   maxEventAlternates: 10,
+  /** Airlines a search returns at most. */
+  maxAirlineResults: 30,
+  maxAirlineCodeLength: 4,
   /** Bases of one fly-in group: one tour each. */
   minFlyInBases: 2,
   maxFlyInBases: 10,

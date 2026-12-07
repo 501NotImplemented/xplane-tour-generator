@@ -1,0 +1,199 @@
+/**
+ * Airline routes (plan, section 22.1): an airline's network from VRS
+ * standing-data (CC0), flight numbers seen by the community with the
+ * airports they fly. A flight number keeps its route with no "last seen"
+ * date, so old and charter routes stay in; the network is narrowed to the
+ * airline's hubs by default and the pilot unticks what they do not want.
+ *
+ * A route is an airport pair: A→B and B→A are one route.
+ */
+import { greatCircleDistanceNm } from '../geo/great-circle';
+import { fitsAircraft } from '../generator/airport-suitability';
+import type { AircraftClass } from '../generator/generator.constants';
+import type { GeneratorAirport } from '../generator/generator-types';
+
+export interface Airline {
+  /** The code VRS files the airline under: ICAO, else IATA. */
+  readonly code: string;
+  readonly name: string;
+  readonly icao: string;
+  readonly iata: string;
+}
+
+/** One flight number and the airports it flies, in order. */
+export interface AirlineFlight {
+  readonly callsign: string;
+  readonly airports: readonly string[];
+}
+
+export interface AirlinePair {
+  /** The two airports, in alphabetical order. */
+  readonly from: string;
+  readonly to: string;
+  /** Flight numbers that fly it (either way). */
+  readonly flights: readonly string[];
+}
+
+export const RouteGap = {
+  /** An airport the database does not know. */
+  unknownAirport: 'unknown-airport',
+  closed: 'closed',
+  /** A runway too short or unusable for the aircraft class. */
+  unsuitable: 'unsuitable',
+  /** Longer than the aircraft class flies in one leg. */
+  tooLong: 'too-long',
+} as const;
+export type RouteGap = (typeof RouteGap)[keyof typeof RouteGap];
+
+export interface AirlineRoute extends AirlinePair {
+  readonly distanceNm: number | null;
+  /** Why the route cannot be flown with the class; null when it can. */
+  readonly gap: RouteGap | null;
+  /** Through one of the airline's hubs. */
+  readonly viaHub: boolean;
+}
+
+export const AirlineLimit = {
+  /** A hub has at least this share of the busiest airport's routes. */
+  hubShare: 0.4,
+  /** And at least this many routes. */
+  minHubRoutes: 5,
+} as const;
+
+/** A route has a departure and at least one more airport. */
+const MinRouteAirports = 2;
+
+/** CSV fields of one line (VRS files quote nothing; a stray BOM is dropped). */
+/** A byte order mark some files start with. */
+const ByteOrderMark = 0xfeff;
+const fields = (line: string): string[] =>
+  (line.charCodeAt(0) === ByteOrderMark ? line.slice(1) : line).trim().split(',');
+
+/** Lines after the header, empty ones skipped. */
+function rows(text: string): string[][] {
+  return text
+    .split(/\r?\n/u)
+    .slice(1)
+    .filter((line) => line.trim() !== '')
+    .map(fields);
+}
+
+/** `airlines/schema-01/airlines.csv`: Code,Name,ICAO,IATA,… */
+export function parseVrsAirlines(text: string): Airline[] {
+  return rows(text)
+    .filter(([code, name]) => code !== undefined && code !== '' && name !== undefined)
+    .map(([code = '', name = '', icao = '', iata = '']) => ({ code, name, icao, iata }));
+}
+
+/** `routes/schema-01/<L>/<code>-*.csv`: Callsign,Code,Number,AirlineCode,AirportCodes */
+export function parseVrsRoutes(text: string): AirlineFlight[] {
+  return rows(text).flatMap(([callsign = '', , , , codes = '']) => {
+    const airports = codes
+      .split('-')
+      .map((code) => code.trim().toUpperCase())
+      .filter((code) => code !== '');
+    return callsign === '' || airports.length < MinRouteAirports ? [] : [{ callsign, airports }];
+  });
+}
+
+/** Every airport pair the flights fly, each once, with the flights that fly it. */
+export function airlinePairs(flights: readonly AirlineFlight[]): AirlinePair[] {
+  const pairs = new Map<string, { from: string; to: string; flights: Set<string> }>();
+  for (const flight of flights) {
+    for (let index = 1; index < flight.airports.length; index += 1) {
+      const a = flight.airports[index - 1] ?? '';
+      const b = flight.airports[index] ?? '';
+      if (a === b) continue;
+      const [from, to] = a < b ? [a, b] : [b, a];
+      const key = `${from}-${to}`;
+      const pair = pairs.get(key) ?? { from, to, flights: new Set<string>() };
+      pair.flights.add(flight.callsign);
+      pairs.set(key, pair);
+    }
+  }
+  return [...pairs.values()]
+    .map((pair) => ({ from: pair.from, to: pair.to, flights: [...pair.flights].sort() }))
+    .sort((a, b) => a.from.localeCompare(b.from) || a.to.localeCompare(b.to));
+}
+
+/** The airline's hubs: the airports with the most routes, busiest first. */
+export function airlineHubs(
+  pairs: readonly AirlinePair[],
+  share: number = AirlineLimit.hubShare,
+): string[] {
+  const counts = new Map<string, number>();
+  for (const pair of pairs) {
+    counts.set(pair.from, (counts.get(pair.from) ?? 0) + 1);
+    counts.set(pair.to, (counts.get(pair.to) ?? 0) + 1);
+  }
+  const most = Math.max(0, ...counts.values());
+  const least = Math.max(AirlineLimit.minHubRoutes, most * share);
+  return [...counts.entries()]
+    .filter(([, count]) => count >= least)
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([ident]) => ident);
+}
+
+/** Why the class cannot fly between the two airports; null when it can. */
+function gapOf(
+  a: GeneratorAirport | undefined,
+  b: GeneratorAirport | undefined,
+  aircraft: AircraftClass,
+): RouteGap | null {
+  if (a === undefined || b === undefined) return RouteGap.unknownAirport;
+  if (a.closed || b.closed) return RouteGap.closed;
+  if (!fitsAircraft(a, aircraft) || !fitsAircraft(b, aircraft)) return RouteGap.unsuitable;
+  if (greatCircleDistanceNm(a, b) > aircraft.legNm.max) return RouteGap.tooLong;
+  return null;
+}
+
+/**
+ * The routes with their distance, whether they pass a hub and why the
+ * class cannot fly one. With `hubsOnly`, only the routes through a hub.
+ */
+export function airlineRoutes(
+  pairs: readonly AirlinePair[],
+  options: {
+    readonly airport: (ident: string) => GeneratorAirport | undefined;
+    readonly aircraft: AircraftClass;
+    readonly hubs: readonly string[];
+    readonly hubsOnly: boolean;
+  },
+): AirlineRoute[] {
+  const hubs = new Set(options.hubs);
+  return pairs.flatMap((pair) => {
+    const viaHub = hubs.has(pair.from) || hubs.has(pair.to);
+    if (options.hubsOnly && !viaHub) return [];
+    const a = options.airport(pair.from);
+    const b = options.airport(pair.to);
+    return [
+      {
+        ...pair,
+        distanceNm: a === undefined || b === undefined ? null : greatCircleDistanceNm(a, b),
+        gap: gapOf(a, b, options.aircraft),
+        viaHub,
+      },
+    ];
+  });
+}
+
+/** Airlines with more routes than one file holds are split by the first digit. */
+const VrsSplitFiles = 10;
+
+/** VRS standing-data, where its files are served from (CC0 1.0). */
+export const VrsSource = {
+  name: 'VRS standing-data',
+  site: 'https://github.com/vradarserver/standing-data',
+  raw: 'https://github.com/vradarserver/standing-data/raw/refs/heads/main/',
+  airlines: 'airlines/schema-01/airlines.csv',
+  license: 'CC0 1.0',
+} as const;
+
+/** The files of an airline's routes: one file, or else up to ten split by the first digit. */
+export function vrsRoutePaths(code: string): { readonly all: string; readonly split: string[] } {
+  const base = `routes/schema-01/${code.charAt(0).toUpperCase()}/${code}`;
+  return {
+    all: `${base}-all.csv`,
+    split: Array.from({ length: VrsSplitFiles }, (_, digit) => `${base}-${digit}.csv`),
+  };
+}

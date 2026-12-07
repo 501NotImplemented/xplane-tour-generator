@@ -1,0 +1,149 @@
+/**
+ * Airline routes data (plan, section 22.1): VRS standing-data's airline
+ * list and each airline's routes, downloaded only when the pilot asks and
+ * kept in the data folder with the time they were fetched.
+ */
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { strFromU8 } from 'fflate';
+import {
+  VrsSource,
+  parseVrsAirlines,
+  parseVrsRoutes,
+  vrsRoutePaths,
+  type Airline,
+  type AirlineFlight,
+} from '@xtour/core';
+import type { FetchBytes } from './catalog-client';
+
+const NotFoundCode = 'ENOENT';
+const JsonIndent = 2;
+/** The airline list is a few hundred kilobytes; one airline's routes at most a few megabytes. */
+const MaxAirlinesBytes = 8_000_000;
+const MaxRoutesBytes = 16_000_000;
+
+export const AirlineFile = {
+  airlines: 'airlines.csv',
+  meta: 'meta.json',
+  routes: 'routes',
+} as const;
+
+interface Meta {
+  /** When the airline list was fetched; per airline, when its routes were. */
+  readonly airlinesAt: string | null;
+  readonly routesAt: Readonly<Record<string, string>>;
+}
+
+const EmptyMeta: Meta = { airlinesAt: null, routesAt: {} };
+
+async function readText(file: string): Promise<string | undefined> {
+  try {
+    return await readFile(file, 'utf8');
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === NotFoundCode) return undefined;
+    throw error;
+  }
+}
+
+async function writeAtomic(file: string, text: string): Promise<void> {
+  await mkdir(path.dirname(file), { recursive: true });
+  const temporary = `${file}.tmp`;
+  await writeFile(temporary, text, 'utf8');
+  await rename(temporary, file);
+}
+
+/** A route file name of a code, safe as a file name (codes are letters and digits). */
+const safeCode = (code: string): string => code.toUpperCase().replace(/[^A-Z0-9]/gu, '');
+
+export class AirlineData {
+  constructor(
+    private readonly folder: string,
+    private readonly fetchBytes: FetchBytes,
+    private readonly now: () => Date = () => new Date(),
+  ) {}
+
+  private async meta(): Promise<Meta> {
+    const text = await readText(path.join(this.folder, AirlineFile.meta));
+    if (text === undefined) return EmptyMeta;
+    try {
+      const parsed = JSON.parse(text) as Partial<Meta>;
+      return { airlinesAt: parsed.airlinesAt ?? null, routesAt: parsed.routesAt ?? {} };
+    } catch {
+      return EmptyMeta;
+    }
+  }
+
+  private async saveMeta(meta: Meta): Promise<void> {
+    await writeAtomic(
+      path.join(this.folder, AirlineFile.meta),
+      `${JSON.stringify(meta, null, JsonIndent)}\n`,
+    );
+  }
+
+  /** The airline list as last fetched, and when; empty before the first download. */
+  async airlines(): Promise<{ readonly fetchedAt: string | null; readonly airlines: Airline[] }> {
+    const meta = await this.meta();
+    const text = await readText(path.join(this.folder, AirlineFile.airlines));
+    return {
+      fetchedAt: meta.airlinesAt,
+      airlines: text === undefined ? [] : parseVrsAirlines(text),
+    };
+  }
+
+  /** Downloads the airline list again. */
+  async refreshAirlines(): Promise<string> {
+    const bytes = await this.fetchBytes(`${VrsSource.raw}${VrsSource.airlines}`, MaxAirlinesBytes);
+    await writeAtomic(path.join(this.folder, AirlineFile.airlines), strFromU8(bytes));
+    const fetchedAt = this.now().toISOString();
+    await this.saveMeta({ ...(await this.meta()), airlinesAt: fetchedAt });
+    return fetchedAt;
+  }
+
+  /** An airline's routes as kept; undefined when they were never downloaded. */
+  async routes(
+    code: string,
+  ): Promise<{ readonly fetchedAt: string; readonly flights: AirlineFlight[] } | undefined> {
+    const meta = await this.meta();
+    const fetchedAt = meta.routesAt[safeCode(code)];
+    const text = await readText(this.routesFile(code));
+    return fetchedAt === undefined || text === undefined
+      ? undefined
+      : { fetchedAt, flights: parseVrsRoutes(text) };
+  }
+
+  /**
+   * Downloads an airline's routes: the one file, or else the files split by
+   * the first digit (those missing are skipped). None at all: no routes.
+   */
+  async refreshRoutes(
+    code: string,
+  ): Promise<{ readonly fetchedAt: string; readonly flights: AirlineFlight[] }> {
+    const paths = vrsRoutePaths(safeCode(code));
+    const fetch = async (file: string): Promise<string | undefined> => {
+      try {
+        return strFromU8(await this.fetchBytes(`${VrsSource.raw}${file}`, MaxRoutesBytes));
+      } catch {
+        return undefined;
+      }
+    };
+    let texts = [await fetch(paths.all)].filter((text) => text !== undefined);
+    if (texts.length === 0) {
+      texts = (await Promise.all(paths.split.map(fetch))).filter((text) => text !== undefined);
+    }
+    if (texts.length === 0) throw new Error(`${VrsSource.name} has no routes for ${code}.`);
+    // One file: the header once, then every file's rows.
+    const [first = '', ...rest] = texts;
+    const text = [first, ...rest.map((other) => other.split(/\r?\n/u).slice(1).join('\n'))].join(
+      '\n',
+    );
+    await writeAtomic(this.routesFile(code), text);
+    const fetchedAt = this.now().toISOString();
+    const meta = await this.meta();
+    await this.saveMeta({ ...meta, routesAt: { ...meta.routesAt, [safeCode(code)]: fetchedAt } });
+    return { fetchedAt, flights: parseVrsRoutes(text) };
+  }
+
+  private routesFile(code: string): string {
+    return path.join(this.folder, AirlineFile.routes, `${safeCode(code)}.csv`);
+  }
+}

@@ -29,6 +29,11 @@ export interface DrawnRoute {
   /** What the route belongs to (a tour's id): a changed route of the same keeps the map's view. */
   readonly key?: string;
   /** A grand tour's target airports, coloured by status (visited, planned, remaining). */
+  /**
+   * A network (an airline's routes): each pair of airports drawn as its own
+   * line instead of one line through the airports in order.
+   */
+  readonly segments?: readonly (readonly [string, string])[];
   readonly targets?: readonly {
     readonly ident: string;
     readonly latitude: number;
@@ -81,6 +86,14 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
   if (candidate === undefined) {
     return { line: empty(), stops: empty(), alternates: empty(), targets: empty() };
   }
+  const where = new Map(
+    candidate.airports.map((airport) => [airport.ident, [airport.longitude, airport.latitude]]),
+  );
+  const network = candidate.segments?.flatMap(([from, to]) => {
+    const a = where.get(from);
+    const b = where.get(to);
+    return a === undefined || b === undefined ? [] : [[a, b]];
+  });
   const coordinates = candidate.airports.flatMap((airport, index) => [
     [airport.longitude, airport.latitude],
     ...(candidate.legs[index]?.ifr?.points ?? []).map((point) => [point.longitude, point.latitude]),
@@ -93,7 +106,10 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
     stops.push({
       type: 'Feature',
       geometry: { type: 'Point', coordinates: [airport.longitude, airport.latitude] },
-      properties: { label: `${index} ${airport.ident}`, ident: airport.ident },
+      properties: {
+        label: network === undefined ? `${index} ${airport.ident}` : airport.ident,
+        ident: airport.ident,
+      },
     });
   });
   const alternates: RouteFeatures['alternates']['features'] = [];
@@ -111,9 +127,11 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
   return {
     line: {
       type: 'FeatureCollection',
-      features: [
-        { type: 'Feature', geometry: { type: 'LineString', coordinates }, properties: {} },
-      ],
+      features: (network ?? [coordinates]).map((line) => ({
+        type: 'Feature' as const,
+        geometry: { type: 'LineString' as const, coordinates: line },
+        properties: {},
+      })),
     },
     stops: { type: 'FeatureCollection', features: stops },
     alternates: { type: 'FeatureCollection', features: alternates },

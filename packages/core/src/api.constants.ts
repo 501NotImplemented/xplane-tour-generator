@@ -89,6 +89,12 @@ export const ApiPath = {
   eventCatalogOne: '/api/event-catalog/:id',
   /** POST: a fly-in group, one event tour from each base. */
   flyIn: '/api/fly-in',
+  /** GET `?query=`: airlines of the downloaded list. */
+  airlines: '/api/airlines',
+  /** POST: download the airline list again. */
+  airlinesRefresh: '/api/airlines/refresh',
+  /** POST: an airline's routes for an aircraft class (downloaded the first time). */
+  airlineNetwork: '/api/airlines/network',
   series: '/api/series',
   seriesPreview: '/api/series/preview',
   seriesOne: '/api/series/:id',

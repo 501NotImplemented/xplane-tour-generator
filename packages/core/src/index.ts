@@ -73,3 +73,4 @@ export * from './grand-tour/grand-tour-types';
 export * from './grand-tour/grand-tour-progress';
 export * from './event/event';
 export * from './event/event-catalog';
+export * from './airline/airline-network';

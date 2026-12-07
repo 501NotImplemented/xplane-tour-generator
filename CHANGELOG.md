@@ -11,6 +11,12 @@ section becomes the notes of the GitHub release.
 - An event's overflow airports: nearby airports that take its overflow
   traffic, given in Fly to an event (or kept with your own events), come
   first among the last leg's alternates.
+- Airlines: find a real airline and see its routes for your aircraft
+  class, through its hubs or all of them, with the ones the class cannot
+  fly and why, and the network on the map; untick the routes you do not
+  want. Routes come from VRS standing-data (CC0), downloaded only when
+  you ask and labelled with their date. API `/api/airlines`, MCP tools
+  `search_airlines`, `refresh_airlines`, `airline_network`.
 
 ## 0.2.0
 
