@@ -161,7 +161,11 @@ export function FerryPlannerCard({
               ))}
             </select>
           </label>
-          <AircraftClassSelect value={aircraftClass} onChange={setAircraftClass} />
+          <AircraftClassSelect
+            value={aircraftClass}
+            onChange={setAircraftClass}
+            hint={t(CommonKey.ferryClassHint)}
+          />
           {number(
             reserveMinutes,
             setReserveMinutes,

@@ -12,10 +12,13 @@ export function AircraftClassSelect({
   value,
   onChange,
   className,
+  hint,
 }: {
   readonly value: AircraftClassId;
   readonly onChange: (id: AircraftClassId) => void;
   readonly className?: string | undefined;
+  /** Replaces what the generator does with the class (the ferry planner uses it for runways only). */
+  readonly hint?: string;
 }) {
   const { t } = useTranslation();
   const { unit } = useLengthUnit();
@@ -33,7 +36,7 @@ export function AircraftClassSelect({
           </optgroup>
         ))}
       </select>
-      <span className="field-hint">{aircraftClassSummary(value, unit, t)}</span>
+      <span className="field-hint">{hint ?? aircraftClassSummary(value, unit, t)}</span>
     </label>
   );
 }

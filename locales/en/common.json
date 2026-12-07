@@ -1294,6 +1294,7 @@
     "planning": "Planning…",
     "name": "Tour name",
     "save": "Save as a tour",
-    "saved": "Saved as “{{name}}” in Tours."
+    "saved": "Saved as “{{name}}” in Tours.",
+    "classHint": "For runways only: the runway length and surfaces this type uses. Range, speed and fuel come from the profile; legs are flown at any hour."
   }
 }

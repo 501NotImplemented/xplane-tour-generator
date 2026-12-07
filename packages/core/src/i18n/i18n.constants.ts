@@ -1021,6 +1021,7 @@ export const CommonKey = {
   ferryReservePercent: 'ferry.reservePercent',
   ferryCrewDayHours: 'ferry.crewDayHours',
   ferryPlan: 'ferry.plan',
+  ferryClassHint: 'ferry.classHint',
   ferryPlanning: 'ferry.planning',
   ferryName: 'ferry.name',
   ferrySave: 'ferry.save',
