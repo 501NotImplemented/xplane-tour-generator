@@ -79,3 +79,4 @@ export * from './airline/airline-tour';
 export * from './airline/openflights';
 export * from './companion/companion-state';
 export * from './weather/taf';
+export * from './aircraft/aircraft-performance';
