@@ -21,8 +21,9 @@ export const CompanionPath = {
 const HttpStatus = { ok: 200, unauthorized: 401, forbidden: 403, badRequest: 400 } as const;
 const BearerPrefix = 'Bearer ';
 const MaxBodyBytes = 1024;
+const MaxCodeLength = 16;
 
-const PairBody = z.object({ code: z.string().trim().min(1).max(16) });
+const PairBody = z.object({ code: z.string().trim().min(1).max(MaxCodeLength) });
 
 export interface CompanionServerOptions {
   readonly pairing: CompanionPairing;

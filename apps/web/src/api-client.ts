@@ -28,6 +28,7 @@ import {
   type CatalogView,
   type Sight,
   type SourceSettings,
+  type CompanionStatus,
   type ScoreWeights,
   type HybridPreview,
   type HybridSection,
@@ -445,6 +446,35 @@ export const api = {
         }),
       )
     ).json() as Promise<SourceSettings>,
+
+  /** The second-screen companion. */
+  companion: async (): Promise<CompanionStatus> =>
+    (await expectOk(await fetch(ApiPath.companion))).json() as Promise<CompanionStatus>,
+
+  setCompanionEnabled: async (enabled: boolean): Promise<CompanionStatus> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.companion, {
+          method: 'PUT',
+          headers: writeHeaders(),
+          body: JSON.stringify({ enabled }),
+        }),
+      )
+    ).json() as Promise<CompanionStatus>,
+
+  newCompanionCode: async (): Promise<CompanionStatus> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.companionCode, { method: 'POST', headers: writeHeaders() }),
+      )
+    ).json() as Promise<CompanionStatus>,
+
+  forgetCompanionDevices: async (): Promise<CompanionStatus> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.companionForget, { method: 'POST', headers: writeHeaders() }),
+      )
+    ).json() as Promise<CompanionStatus>,
 
   countries: async (): Promise<CountrySummary[]> =>
     (await expectOk(await fetch(ApiPath.countries))).json() as Promise<CountrySummary[]>,

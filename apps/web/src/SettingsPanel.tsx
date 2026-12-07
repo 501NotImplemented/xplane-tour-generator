@@ -22,6 +22,7 @@ import {
   type WeightDraft,
 } from './score-weights-view';
 import { Theme } from './theme';
+import { CompanionSettings } from './CompanionSettings';
 
 const SecondsPerMinute = 60;
 
@@ -90,6 +91,8 @@ export function SettingsPanel({
       <ScoringSettings />
 
       <SourcesSettings />
+
+      <CompanionSettings />
 
       <h3>{t(CommonKey.shellAbout)}</h3>
       <p>{t(health ? CommonKey.statusServerRunning : CommonKey.appServerDown)}</p>
