@@ -968,9 +968,7 @@ export class TourApi {
       );
     }
     const at = this.now().toISOString();
-    const name = cleanText(
-      input.name ?? `${request.countries.join(', ')}: ${plan.area.length} ${GrandTourWord}`,
-    );
+    const name = cleanText(input.name ?? `${GrandTourWord} ${request.countries.join(', ')}`);
     const id = this.newId();
     const stages = await this.saveStages(name, request, plan.stages, 1, input.plannedAt ?? at);
     const grandTour: GrandTour = {
@@ -1845,8 +1843,8 @@ export function compareVersions(a: string, b: string): number {
   return 0;
 }
 
-/** "UA: 138 airports" when the grand tour has no name of its own. */
-const GrandTourWord = 'airports';
+/** "Grand tour UA" when the grand tour has no name of its own; its size is shown beside it. */
+const GrandTourWord = 'Grand tour';
 
 /** The zip of a whole series for a catalog. */
 const SeriesPackageFile = {

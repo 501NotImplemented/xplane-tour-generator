@@ -1440,6 +1440,10 @@ dialog.fly-leg label:not(.choice) {
 
 /* ------------------------------------------------------------ leg table */
 
+.leg-table-scroll {
+  overflow-x: auto;
+}
+
 .leg-table {
   width: 100%;
   margin: 6px 0 12px;

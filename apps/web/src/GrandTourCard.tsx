@@ -362,12 +362,7 @@ export function GrandTourCard({
                   void run(async () => {
                     const country =
                       countries.find((entry) => entry.code === form.country)?.name ?? form.country;
-                    const name =
-                      form.name.trim() ||
-                      t(CommonKey.grandDefaultName, {
-                        country,
-                        count: preview.area.length,
-                      });
+                    const name = form.name.trim() || t(CommonKey.grandDefaultName, { country });
                     const view = await api.createGrandTour({ ...requestOf(form), name });
                     setPreview(undefined);
                     setForm(EmptyForm);
