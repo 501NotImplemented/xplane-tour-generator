@@ -82,3 +82,4 @@ export * from './weather/taf';
 export * from './aircraft/aircraft-performance';
 export * from './ferry/ferry-route';
 export * from './ferry/ferry-briefing';
+export * from './timetable/timetable';
