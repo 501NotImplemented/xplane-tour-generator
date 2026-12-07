@@ -79,6 +79,10 @@ export const ApiPath = {
   grandTourPreview: '/api/grand-tours/preview',
   grandTour: '/api/grand-tours/:id',
   grandTourReplan: '/api/grand-tours/:id/replan',
+  /** GET: the whole grand tour as one `.xtour`, its parts inside. */
+  grandTourPackage: '/api/grand-tours/:id/package',
+  /** POST: a whole grand tour's `.xtour` into the library. */
+  grandTourImport: '/api/grand-tours/import',
   series: '/api/series',
   seriesPreview: '/api/series/preview',
   seriesOne: '/api/series/:id',
@@ -118,12 +122,24 @@ export function airportPath(ident: string): string {
 }
 
 /** The booklet page's address: `/?booklet=<tour id>&lang=<language>`. */
-export const BookletPage = { tourParameter: 'booklet', languageParameter: 'lang' } as const;
+export const BookletPage = {
+  tourParameter: 'booklet',
+  grandTourParameter: 'grand-booklet',
+  languageParameter: 'lang',
+} as const;
 
 /** Path of a tour's printable booklet, in the given UI language. */
 export function bookletPagePath(tourId: string, language: string): string {
   return `/?${new URLSearchParams({
     [BookletPage.tourParameter]: tourId,
+    [BookletPage.languageParameter]: language,
+  })}`;
+}
+
+/** Path of a grand tour's printable booklet, in the given UI language. */
+export function grandBookletPagePath(grandTourId: string, language: string): string {
+  return `/?${new URLSearchParams({
+    [BookletPage.grandTourParameter]: grandTourId,
     [BookletPage.languageParameter]: language,
   })}`;
 }

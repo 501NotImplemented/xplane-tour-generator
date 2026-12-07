@@ -22,6 +22,25 @@ export const PackageFormat = {
   compression: 9,
 } as const;
 
+/** A whole grand tour in one package (grand-tour-package.ts). */
+export const GrandPackageFormat = {
+  name: 'xtour-grand-tour',
+  manifestVersion: 1,
+} as const;
+
+export const GrandPackageFile = {
+  grandTour: 'grand-tour.json',
+  stagesFolder: 'stages',
+} as const;
+
+/** One part's package is small; a grand tour may have hundreds of parts. */
+export const GrandPackageLimit = {
+  maxPackageBytes: 50 * 1024 * 1024,
+  maxUnpackedBytes: 60 * 1024 * 1024,
+  /** Parts, the grand tour, the manifest and the license. */
+  maxFiles: 1100,
+} as const;
+
 /** Bounds of manifest values: guards against nonsense. */
 export const ManifestBound = {
   text: 200,

@@ -472,6 +472,28 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.exportGrandTour,
+    {
+      title: 'Export a grand tour',
+      description:
+        'Writes the whole grand tour as one .xtour package (each stage a tour package inside) ' +
+        'to the export folder and returns its path. It is imported in the app under Grand tour.',
+      inputSchema: GrandTourIdInput,
+      annotations: { ...writing, idempotentHint: true },
+    },
+    (input) =>
+      answerLater(async () => {
+        const folder = options.exportFolder;
+        if (folder === undefined) throw new Error('No export folder is set.');
+        const { name, bytes } = await api.exportGrandTourPackage(input);
+        await mkdir(folder, { recursive: true });
+        const file = path.join(folder, name);
+        await writeFile(file, bytes);
+        return { folder, files: [file] };
+      }),
+  );
+
+  server.registerTool(
     ToolName.previewSeries,
     {
       title: 'Preview a tour series',

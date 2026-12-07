@@ -65,6 +65,11 @@ section becomes the notes of the GitHub release.
   one per region, besides every N legs; N is then the most legs a part
   may have. Two built-in grand tours to start from: every airport in
   Ukraine (a part per oblast) and every public airport in Poland.
+- A whole grand tour in one `.xtour` package, each part a tour package
+  inside: Download package and Import a grand tour in the Grand tour card,
+  `GET /api/grand-tours/:id/package`, `POST /api/grand-tours/import`, MCP
+  tool `export_grand_tour`. A grand tour booklet to print: a map of every
+  part over the targets by status, the parts as a checklist, the regions.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport

@@ -9,6 +9,7 @@ import { api, captureSessionToken } from './api-client';
 import { initializeI18n } from './i18n';
 import { App } from './App';
 import { Booklet } from './booklet/Booklet';
+import { GrandBooklet } from './booklet/GrandBooklet';
 import { ConfirmProvider } from './ConfirmDialog';
 import { LengthUnitProvider } from './length-unit';
 import '@fontsource/b612-mono/400.css';
@@ -20,9 +21,11 @@ async function start(): Promise<void> {
   // The window title is how the tray finds this window to focus it.
   document.title = Application.displayName;
   const health = await api.health();
-  // `/?booklet=<tour id>&lang=uk`: the printable booklet of one tour.
+  // `/?booklet=<tour id>&lang=uk`: the printable booklet of one tour;
+  // `/?grand-booklet=<id>`: a grand tour's.
   const query = new URLSearchParams(window.location.search);
   const booklet = query.get(BookletPage.tourParameter);
+  const grandBooklet = query.get(BookletPage.grandTourParameter);
   await initializeI18n(query.get(BookletPage.languageParameter) ?? health.uiLanguage);
 
   const container = document.getElementById('root');
@@ -31,7 +34,13 @@ async function start(): Promise<void> {
     <StrictMode>
       <LengthUnitProvider>
         <ConfirmProvider>
-          {booklet === null ? <App /> : <Booklet tourId={booklet} />}
+          {booklet !== null ? (
+            <Booklet tourId={booklet} />
+          ) : grandBooklet !== null ? (
+            <GrandBooklet grandTourId={grandBooklet} />
+          ) : (
+            <App />
+          )}
         </ConfirmProvider>
       </LengthUnitProvider>
     </StrictMode>,

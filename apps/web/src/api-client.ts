@@ -35,6 +35,7 @@ import {
   airportAboutPath,
   areaOutlinePath,
   bookletPagePath,
+  grandBookletPagePath,
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
@@ -191,6 +192,13 @@ export interface ImportWarning {
   readonly ident?: string;
   readonly file?: string;
   readonly nm?: number;
+}
+
+/** A whole grand tour read from its package (TourApi.importGrandTourPackage). */
+export interface ImportGrandTourResult {
+  readonly view: GrandTourView;
+  readonly action: ImportResult['action'];
+  readonly stages: readonly { readonly number: number; readonly result: ImportResult }[];
 }
 
 export interface ImportResult {
@@ -571,6 +579,7 @@ export const api = {
 
   /** Address of the tour's printable booklet page. */
   bookletUrl: (id: string, language: string): string => bookletPagePath(id, language),
+  grandBookletUrl: (id: string, language: string): string => grandBookletPagePath(id, language),
 
   /** The tour's booklet printed to PDF by the server (takes a few seconds). */
   bookletPdf: async (id: string, language: string): Promise<Blob> =>
@@ -603,6 +612,21 @@ export const api = {
 
   removeCover: async (id: string): Promise<Tour> =>
     (await send<{ tour: Tour }>('DELETE', tourPath(id, ApiPath.tourCover))).tour,
+
+  /** Address of the whole grand tour's `.xtour` package (a plain download). */
+  grandTourPackageUrl: (id: string): string =>
+    ApiPath.grandTourPackage.replace(':id', encodeURIComponent(id)),
+
+  importGrandTour: async (file: File): Promise<ImportGrandTourResult> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.grandTourImport, {
+          method: 'POST',
+          headers: { ...writeHeaders(), 'content-type': 'application/octet-stream' },
+          body: file,
+        }),
+      )
+    ).json() as Promise<ImportGrandTourResult>,
 
   importPackage: async (file: File): Promise<ImportResult> =>
     (
