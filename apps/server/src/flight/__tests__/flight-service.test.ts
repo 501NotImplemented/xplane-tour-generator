@@ -262,6 +262,21 @@ describe('FlightService', () => {
     expect((await service().pilotHistory()).logbookFlights).toBe(0);
   });
 
+  it('gives the statistics of the logbook and the recorder, with the routes flown', async () => {
+    const entries = parseXPlaneLogbook(
+      '2 260307  EDFE  EDFM   1   1.5   1.5   0.0   0.0   D-EABC  C172',
+    );
+    const target = service([A, B, C], async () => ({ entries, changed: false }));
+    flyNorth(target, A, 12);
+    await target.settled();
+    const { statistics, flown } = await target.statistics(() => undefined);
+    expect(statistics).toMatchObject({ flights: 2, sources: { logbook: 1, recorded: 1 } });
+    expect(flown).toEqual([
+      ['EDFE', 'EDFM'],
+      ['AAAA', 'BBBB'],
+    ]);
+  });
+
   it('matches the active tour to new logbook lines, once', async () => {
     const entries = parseXPlaneLogbook(
       '2 270615  AAAA  BBBB   1   0.5   0.5   0.0   0.0   D-EABC  C172',

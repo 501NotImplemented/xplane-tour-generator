@@ -1,0 +1,173 @@
+/**
+ * The pilot's statistics (plan, section 22.1, item 3, slice 2): totals,
+ * airports, countries and regions, by aircraft and by year, from X-Plane's
+ * own logbook and the application's recorded flights. Local only; no
+ * comparison with other pilots.
+ *
+ * The logbook is the main source. A recorded flight counts too unless the
+ * logbook already has it: a line of the same UTC day between the same two
+ * airports. Logbook lines have no distance, so theirs is the great-circle
+ * distance between the two airports; a recorded flight has its flown track.
+ */
+import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
+import type { FlightSummary } from './flight-types';
+import type { LogbookEntry } from './xplane-logbook';
+
+export interface StatisticsAirport extends GeoPoint {
+  readonly isoCountry: string | null;
+  readonly isoRegion: string | null;
+}
+
+export interface StatisticsGroup {
+  readonly name: string;
+  readonly flights: number;
+  readonly hours: number;
+}
+
+export interface PilotStatistics {
+  readonly flights: number;
+  readonly hours: number;
+  readonly landings: number;
+  readonly distanceNm: number;
+  /** Airports departed from or landed at. */
+  readonly airports: number;
+  /** Country codes with how many airports in each, most first. */
+  readonly countries: readonly { readonly code: string; readonly airports: number }[];
+  readonly regions: number;
+  /** Most hours first. */
+  readonly byAircraft: readonly StatisticsGroup[];
+  /** Oldest first. */
+  readonly byYear: readonly StatisticsGroup[];
+  readonly longest: {
+    readonly from: string;
+    readonly to: string;
+    readonly distanceNm: number;
+  } | null;
+  /** The first day flown, "2026-03-07"; null without flights. */
+  readonly since: string | null;
+  /** Where the flights came from: logbook lines, and recorded flights the logbook lacks. */
+  readonly sources: { readonly logbook: number; readonly recorded: number };
+}
+
+type RecordedFlight = Pick<
+  FlightSummary,
+  'startedAt' | 'aircraft' | 'departure' | 'arrival' | 'distanceNm' | 'airborneSeconds'
+>;
+
+interface Flight {
+  readonly day: string;
+  readonly from: string;
+  readonly to: string;
+  readonly landed: boolean;
+  readonly landings: number;
+  readonly hours: number;
+  readonly distanceNm: number;
+  readonly aircraft: string;
+}
+
+const SecondsPerHour = 3600;
+const IsoDayLength = 'YYYY-MM-DD'.length;
+const IsoYearLength = 'YYYY'.length;
+const HoursDecimals = 10;
+const Unknown = '?';
+
+const round = (value: number): number => Math.round(value * HoursDecimals) / HoursDecimals;
+const ident = (text: string | null): string => (text ?? '').trim().toUpperCase();
+
+function group(flights: readonly Flight[], key: (flight: Flight) => string): StatisticsGroup[] {
+  const groups = new Map<string, { flights: number; hours: number }>();
+  for (const flight of flights) {
+    const name = key(flight);
+    const entry = groups.get(name) ?? { flights: 0, hours: 0 };
+    groups.set(name, { flights: entry.flights + 1, hours: entry.hours + flight.hours });
+  }
+  return [...groups].map(([name, entry]) => ({
+    name,
+    flights: entry.flights,
+    hours: round(entry.hours),
+  }));
+}
+
+export function pilotStatistics(
+  entries: readonly LogbookEntry[],
+  recorded: readonly RecordedFlight[],
+  airport: (ident: string) => StatisticsAirport | undefined,
+): PilotStatistics {
+  const between = (from: string, to: string): number => {
+    const a = airport(from);
+    const b = airport(to);
+    return a === undefined || b === undefined || from === to ? 0 : greatCircleDistanceNm(a, b);
+  };
+  const logged: Flight[] = entries.map((entry) => ({
+    day: entry.date,
+    from: ident(entry.from),
+    to: ident(entry.to),
+    landed: entry.landings > 0,
+    landings: entry.landings,
+    hours: entry.hours,
+    distanceNm: entry.landings > 0 ? between(ident(entry.from), ident(entry.to)) : 0,
+    aircraft: entry.aircraftType.trim() || Unknown,
+  }));
+  const inLogbook = new Set(logged.map((flight) => `${flight.day} ${flight.from} ${flight.to}`));
+  const extra: Flight[] = recorded
+    .map((flight) => ({
+      day: flight.startedAt.slice(0, IsoDayLength),
+      from: ident(flight.departure),
+      to: ident(flight.arrival),
+      landed: flight.arrival !== null,
+      landings: flight.arrival === null ? 0 : 1,
+      hours: flight.airborneSeconds / SecondsPerHour,
+      distanceNm: flight.distanceNm,
+      aircraft: flight.aircraft?.trim() || Unknown,
+    }))
+    .filter((flight) => !inLogbook.has(`${flight.day} ${flight.from} ${flight.to}`));
+  const flights = [...logged, ...extra];
+
+  const visited = new Set<string>();
+  for (const flight of flights) {
+    if (flight.from !== '') visited.add(flight.from);
+    if (flight.landed && flight.to !== '') visited.add(flight.to);
+  }
+  const countries = new Map<string, number>();
+  const regions = new Set<string>();
+  for (const code of visited) {
+    const known = airport(code);
+    if (known?.isoCountry)
+      countries.set(known.isoCountry, (countries.get(known.isoCountry) ?? 0) + 1);
+    if (known?.isoRegion) regions.add(known.isoRegion);
+  }
+  const longest = flights.reduce<Flight | undefined>(
+    (best, flight) =>
+      flight.landed && flight.from !== flight.to && flight.distanceNm > (best?.distanceNm ?? 0)
+        ? flight
+        : best,
+    undefined,
+  );
+  const days = flights
+    .map((flight) => flight.day)
+    .filter((day) => day !== '')
+    .sort();
+  return {
+    flights: flights.length,
+    hours: round(flights.reduce((sum, flight) => sum + flight.hours, 0)),
+    landings: flights.reduce((sum, flight) => sum + flight.landings, 0),
+    distanceNm: Math.round(flights.reduce((sum, flight) => sum + flight.distanceNm, 0)),
+    airports: visited.size,
+    countries: [...countries]
+      .map(([code, count]) => ({ code, airports: count }))
+      .sort((a, b) => b.airports - a.airports || a.code.localeCompare(b.code)),
+    regions: regions.size,
+    byAircraft: group(flights, (flight) => flight.aircraft).sort(
+      (a, b) => b.hours - a.hours || a.name.localeCompare(b.name),
+    ),
+    byYear: group(flights, (flight) => flight.day.slice(0, IsoYearLength) || Unknown).sort((a, b) =>
+      a.name.localeCompare(b.name),
+    ),
+    longest:
+      longest === undefined
+        ? null
+        : { from: longest.from, to: longest.to, distanceNm: Math.round(longest.distanceNm) },
+    since: days[0] ?? null,
+    sources: { logbook: logged.length, recorded: extra.length },
+  };
+}

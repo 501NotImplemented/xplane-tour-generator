@@ -4,6 +4,7 @@
  * event names, declared once so both sides cannot drift apart.
  */
 import type { LocaleIssue } from './i18n/locale-validation';
+import type { PilotStatistics } from './flight/pilot-statistics';
 import type { ScoreWeights } from './generator/generator.constants';
 import type {
   AirportStarts,
@@ -117,6 +118,8 @@ export const ApiPath = {
   flights: '/api/flights',
   flight: '/api/flights/:id',
   pilotHistory: '/api/pilot/history',
+  /** GET: totals, places, groups, and the airline tours' progress. */
+  pilotStatistics: '/api/pilot/statistics',
   /** GET: the companion's state; PUT {enabled}: turn it on or off. */
   companion: '/api/companion',
   /** POST: a new pairing code. */
@@ -181,6 +184,19 @@ export function areaOutlinePath(code: string): string {
 /** Which outside sources the user has set up (`ApiPath.settingsSources`). */
 export interface SourceSettings {
   readonly openAipKey: boolean;
+}
+
+/** The statistics page (`ApiPath.pilotStatistics`). */
+export interface PilotStatisticsResponse extends PilotStatistics {
+  /** Each airline tour's routes flown, in the tour or outside it. */
+  readonly airlines: readonly {
+    readonly id: string;
+    readonly name: string;
+    readonly airline: string;
+    readonly total: number;
+    readonly flown: number;
+    readonly percent: number;
+  }[];
 }
 
 /** The second-screen companion as the app shows it (`ApiPath.companion`). */
