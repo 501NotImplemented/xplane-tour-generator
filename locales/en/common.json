@@ -1128,5 +1128,38 @@
     "distance": "{{nm}} NM along the route",
     "cycle": "Data: AIRAC {{cycle}} from X-Plane",
     "direct": "direct (DCT)"
+  },
+  "companion": {
+    "title": "Tour companion",
+    "pairIntro": "Enter the code shown in X-Plane Tour Generator, under Settings → Companion.",
+    "code": "Code",
+    "pair": "Pair",
+    "wrongCode": "That code did not work. Ask the app for a new one.",
+    "noTour": "No tour is active. Start one in the app.",
+    "current": "Now",
+    "next": "Next",
+    "leg": "leg",
+    "positioning": "Positioning leg",
+    "to": "Destination",
+    "elevation": "Elevation",
+    "runways": "Runways",
+    "alternates": "Alternates",
+    "weather": "Weather at the destination",
+    "noWeather": "No METAR found.",
+    "checklist": "Legs",
+    "flight": "Recording",
+    "allDone": "Every leg is flown.",
+    "updated": "Updated",
+    "offline": "The app does not answer; trying again…",
+    "app": {
+      "title": "Companion",
+      "intro": "A read-only page for a tablet or phone on your home network: the current and next leg, the destination, its weather and your checklist. Off by default; while on, the page can be opened from your network.",
+      "enable": "Turn the companion on",
+      "open": "Open on the tablet: {{urls}}",
+      "code": "Pairing code: {{code}} (until {{time}})",
+      "newCode": "New code",
+      "devices": "Paired devices: {{count}}",
+      "forget": "Forget all devices"
+    }
   }
 }
