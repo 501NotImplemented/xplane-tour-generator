@@ -11,6 +11,7 @@ import type { AirportDatabase } from '../database/airport-database';
 import {
   readOurAirports,
   readOurCountries,
+  readOurRegions,
   type OurAirportsSnapshot,
 } from '../ourairports/ourairports';
 
@@ -85,6 +86,20 @@ export async function importOurAirports(
     countries: countries.length,
     milliseconds: Date.now() - started,
   };
+}
+
+/**
+ * The region names of a snapshot (ISO 3166-2 code to English name), empty
+ * when the snapshot has no regions file. They are small and only labels, so
+ * they are read into memory rather than the database.
+ */
+export async function readOurAirportsRegions(
+  directory: string,
+): Promise<ReadonlyMap<string, string>> {
+  const snapshot = await readOurAirportsSnapshot(directory);
+  if (snapshot?.files.regions === undefined) return new Map();
+  const regions = readOurRegions(await readText(path.join(directory, snapshot.files.regions)));
+  return new Map(regions.map((region) => [region.code, region.name]));
 }
 
 /** A CSV file, gzip-compressed when its name ends in .gz. */

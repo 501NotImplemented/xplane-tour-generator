@@ -341,6 +341,7 @@ async function main(): Promise<void> {
     webRoot: assets.webRoot,
     startedAt: Date.now(),
     areaOutline: (code) => areaOutlines.outline(code),
+    regionName: (code) => airports.regionName(code),
     uiLanguage: () => settings.ui.language,
     setUiLanguage: async (language) => {
       settings = { ...settings, ui: { ...settings.ui, language } };

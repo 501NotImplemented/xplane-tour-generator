@@ -227,7 +227,7 @@ export function SeriesCard({
               </li>
             ))}
           </ol>
-          <p>
+          <p className="card-actions">
             <label>
               {t(CommonKey.seriesCount)}{' '}
               <input

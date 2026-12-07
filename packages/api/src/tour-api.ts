@@ -232,6 +232,8 @@ export interface TourApiOptions {
   readonly scoreWeights?: () => ScoreWeights | undefined;
   /** Visited airports and the last landing (X-Plane's logbook, the recorder); absent: none known. */
   readonly pilotHistory?: () => Promise<PilotHistory>;
+  /** The name of an ISO 3166-2 region (OurAirports), to label a grand tour's regions. */
+  readonly regionName?: (code: string) => string | undefined;
 }
 
 export type HybridResult = HybridPreview & WithProvenance;
@@ -951,7 +953,12 @@ export class TourApi {
   async previewGrandTour(input: GrandTourRequestInput): Promise<GrandTourPreview> {
     const request = grandTourRequest(input);
     const plan = this.planGrand(request, await this.visitedAirports([]));
-    return { request, ...plan, provenance: this.calculated() };
+    return {
+      request,
+      ...plan,
+      regions: this.namedRegions(plan.regions),
+      provenance: this.calculated(),
+    };
   }
 
   /** Plans a grand tour and saves each stage as a tour of the library. */
@@ -1118,7 +1125,25 @@ export class TourApi {
   private async grandView(grandTour: GrandTour): Promise<GrandTourView> {
     const tours = await this.stageTours(grandTour);
     const visited = await this.visitedAirports([]);
-    return grandTourProgress(grandTour, this.options.airports.generatorPool(), visited, tours);
+    const progress = grandTourProgress(
+      grandTour,
+      this.options.airports.generatorPool(),
+      visited,
+      tours,
+    );
+    return { ...progress, regions: this.namedRegions(progress.regions) };
+  }
+
+  /** Regions with their names, where the region names are known. */
+  private namedRegions<Region extends { readonly code: string }>(
+    regions: readonly Region[],
+  ): Region[] {
+    const nameOf = this.options.regionName;
+    if (nameOf === undefined) return [...regions];
+    return regions.map((region) => {
+      const name = nameOf(region.code);
+      return name === undefined ? region : { ...region, name };
+    });
   }
 
   private async stageTours(grandTour: GrandTour): Promise<Map<string, Tour>> {

@@ -25,6 +25,7 @@ import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
 import { AircraftClassKeys } from './generator-form';
 import type { DrawnRoute } from './map/route-layers';
+import { byRegionLabel, regionLabel } from './region-label';
 import { drawnTour } from './tour-view';
 
 const MinutesPerHour = 60;
@@ -336,8 +337,8 @@ export function GrandTourCard({
               <fieldset className="grand-regions">
                 <legend>{t(CommonKey.grandRegions)}</legend>
                 <p className="muted small">{t(CommonKey.grandRegionsHint)}</p>
-                {preview.regions.map((region) => (
-                  <label key={region.code} className="check">
+                {byRegionLabel(preview.regions, t, i18n.language).map((region) => (
+                  <label key={region.code} className="check" title={region.code}>
                     <input
                       type="checkbox"
                       checked={form.regions.includes(region.code)}
@@ -349,7 +350,7 @@ export function GrandTourCard({
                         })
                       }
                     />{' '}
-                    {region.code} ({region.count})
+                    {regionLabel(region, t)} ({region.count})
                   </label>
                 ))}
               </fieldset>
@@ -410,7 +411,7 @@ function GrandProgress({
   readonly onReplan: () => void;
   readonly onRemove: () => void;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { counts } = view;
   const unreachable = view.grandTour.unreachable;
   return (
@@ -447,15 +448,18 @@ function GrandProgress({
         <details>
           <summary>{t(CommonKey.grandByRegion)}</summary>
           <ul className="grand-region-list small">
-            {view.regions.map((region) => (
-              <li key={region.code}>
-                {region.code}: {region.visited}/{region.total}
+            {byRegionLabel(view.regions, t, i18n.language).map((region) => (
+              <li key={region.code} title={region.code}>
+                <span>{regionLabel(region, t)}</span>{' '}
+                <span className="figure">
+                  {region.visited}/{region.total}
+                </span>
               </li>
             ))}
           </ul>
         </details>
       )}
-      <p>
+      <p className="card-actions">
         <button type="button" onClick={() => onShow(drawnGrandTour(view))}>
           {t(CommonKey.grandShowAll)}
         </button>{' '}

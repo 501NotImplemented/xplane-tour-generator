@@ -1699,6 +1699,19 @@ dialog.fly-leg label:not(.choice) {
   width: 100%;
 }
 
+/* A row of a card's actions: spaced when it wraps, deleting kept apart. */
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.card-actions .danger {
+  margin-left: auto;
+}
+
 .grand-regions {
   display: flex;
   flex-wrap: wrap;
@@ -1721,11 +1734,29 @@ dialog.fly-leg label:not(.choice) {
   margin: 0.25rem 0;
 }
 
-.grand-region-list,
 .grand-legend {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
+}
+
+/* Region names in columns, each with its visited count at the right. */
+.grand-region-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 0.25rem 1.25rem;
+}
+
+.grand-region-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 1px dotted var(--rule);
+}
+
+.grand-region-list .figure {
+  color: var(--ink-soft);
+  white-space: nowrap;
 }
 
 .grand-legend li::before {
