@@ -173,3 +173,11 @@ describe('planSeries', () => {
     expect(seriesTourSeed(1, 0)).not.toBe(seriesTourSeed(2, 0));
   });
 });
+
+describe('a series clearing customs', () => {
+  it('asks each tour to clear customs; older templates do not', () => {
+    const [entry] = planSeries({ ...template, clearCustoms: true }, pool, [], 1);
+    expect(entry?.request?.clearCustoms).toBe(true);
+    expect(planSeries(template, pool, [], 1)[0]?.request?.clearCustoms).toBeUndefined();
+  });
+});

@@ -165,6 +165,7 @@ export function toSurpriseBody(
   avoidHubs: boolean;
   allowClosed: boolean;
   allowMilitary: boolean;
+  clearCustoms: boolean;
   avoided?: string[];
   preferred?: string[];
   plannedAt?: string;
@@ -177,6 +178,7 @@ export function toSurpriseBody(
     avoidHubs: form.avoidHubs,
     allowClosed: form.allowClosed,
     allowMilitary: form.allowMilitary,
+    clearCustoms: form.clearCustoms,
     ...(form.avoidVisited && visited.length > 0 ? { avoided: [...visited] } : {}),
     ...(form.preferPersonal && preferred.length > 0 ? { preferred: [...new Set(preferred)] } : {}),
     ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),

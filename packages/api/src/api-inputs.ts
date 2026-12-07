@@ -253,6 +253,7 @@ export const SurpriseInput = z.object({
   avoidHubs: z.boolean().optional(),
   allowClosed: z.boolean().optional(),
   allowMilitary: z.boolean().optional(),
+  clearCustoms: generatorFields.clearCustoms,
   avoided: generatorFields.avoided,
   preferred: generatorFields.preferred,
   candidates: generatorFields.candidates,
@@ -629,6 +630,10 @@ export const SeriesTemplateInput = z.object({
     .describe('Departures taken in turn; empty: drawn from the area'),
   stopSurface: z.enum(enumValues(StopSurface)).optional(),
   sceneryOnly: z.boolean().default(false).describe('Only airports with installed scenery'),
+  clearCustoms: z
+    .boolean()
+    .optional()
+    .describe('Clear customs at the border on each tour, as clearCustoms in generate_candidates'),
   distinctStops: z
     .boolean()
     .default(true)

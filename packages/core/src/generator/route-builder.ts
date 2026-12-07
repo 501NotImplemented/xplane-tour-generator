@@ -4,7 +4,13 @@
  * builds its candidates with it, and editing a tour (M5) builds the edited
  * route with it, so a route is worked out by one rule wherever it comes from.
  */
-import { checkCustomsLeg, customsStopIndexes, CustomsStatus } from '../customs/customs';
+import {
+  checkCustomsLeg,
+  customsStopIndexes,
+  CustomsStatus,
+  isAirportOfEntry,
+  needsCustoms,
+} from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { magneticVariation, toMagnetic } from '../geo/magnetic';
 import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
@@ -48,8 +54,12 @@ export interface RouteContext {
   readonly chosen: ReadonlySet<string>;
   /** Magnetic variation at an airport on the planned date, degrees east. */
   readonly variationAt: (airport: GeneratorAirport) => number;
-  /** Alternates of a leg, best first; never the leg's departure. */
-  readonly alternatesFor: (from: string, to: GeneratorAirport) => Alternate[];
+  /**
+   * Alternates of a leg, best first; never the leg's departure. With
+   * ntryFirst (a border leg that clears customs), airports of entry come
+   * first, so a diversion still lands where customs can be cleared.
+   */
+  readonly alternatesFor: (from: string, to: GeneratorAirport, entryFirst?: boolean) => Alternate[];
   /** The weight of each part of the score; absent: balanced. */
   readonly scoreWeights?: Readonly<Record<ScorePart, number>>;
   /** Clear customs at the border: border legs are checked (customs.ts). */
@@ -92,7 +102,7 @@ export function routeContext(options: RouteContextOptions): RouteContext {
   };
   const near = new Map<string, Alternate[]>();
   const perLeg = options.alternatesPerLeg ?? GeneratorLimit.alternatesPerLeg;
-  const alternatesFor = (from: string, to: GeneratorAirport): Alternate[] => {
+  const alternatesFor = (from: string, to: GeneratorAirport, entryFirst = false): Alternate[] => {
     let list = near.get(to.ident);
     if (list === undefined) {
       list = alternatesNear(
@@ -104,7 +114,14 @@ export function routeContext(options: RouteContextOptions): RouteContext {
       );
       near.set(to.ident, list);
     }
-    return list.filter((alternate) => alternate.ident !== from).slice(0, perLeg);
+    const others = list.filter((alternate) => alternate.ident !== from);
+    const ordered = entryFirst
+      ? [
+          ...others.filter((alternate) => isAirportOfEntry(alternate.ident)),
+          ...others.filter((alternate) => !isAirportOfEntry(alternate.ident)),
+        ]
+      : others;
+    return ordered.slice(0, perLeg);
   };
   return {
     aircraft,
@@ -134,7 +151,9 @@ export function buildRoute(
   const warnings: RouteWarning[] = [];
   for (const [index, { from, to, distanceNm }] of pairs.entries()) {
     const times = schedule.legs[index] as (typeof schedule.legs)[number];
-    const legAlternates = context.alternatesFor(from.ident, to);
+    const borderLeg =
+      context.customs === true && needsCustoms(from.isoCountry, to.isoCountry, times.departAt);
+    const legAlternates = context.alternatesFor(from.ident, to, borderLeg);
     if (legAlternates.length === 0) {
       warnings.push({
         code: WarningCode.noAlternate,

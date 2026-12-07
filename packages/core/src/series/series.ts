@@ -181,6 +181,7 @@ function seriesRequest(
       : {}),
     ...(template.stopSurface === undefined ? {} : { stopSurface: template.stopSurface }),
     ...(template.sceneryOnly ? { sceneryOnly: true } : {}),
+    ...(template.clearCustoms === true ? { clearCustoms: true } : {}),
     candidates: SeriesLimit.candidatesPerTour,
     seed: Math.floor(random() * Uint32),
     plannedAt: template.plannedAt,
