@@ -27,6 +27,7 @@ const network: AirlineNetwork = {
     site: 'https://example.org',
     license: 'CC0 1.0',
     caveat: '',
+    historic: false,
   },
   hubs: ['EPWA'],
   hubsOnly: true,

@@ -4,6 +4,7 @@
  * tour of the library; the grand tour keeps the area, the filter and the
  * ordered stages, and works out the progress from the airports visited.
  */
+import type { AirlineTourStyle } from '../airline/airline-tour';
 import type { AircraftClassId } from '../generator/generator.constants';
 import type { GrandStageBy, GrandTargetStatus, GrandTourFormat } from './grand-tour.constants';
 
@@ -94,6 +95,10 @@ export interface GrandTourAirline {
   readonly name: string;
   /** The routes picked to fly, each an airport pair. */
   readonly routes: readonly (readonly [string, string])[];
+  /** How they are flown; absent: one chain. */
+  readonly style?: AirlineTourStyle | undefined;
+  /** Out-and-backs: the hub every leg leaves from or returns to. */
+  readonly hub?: string | undefined;
 }
 
 /** The stored grand tour (`grand-tours/<id>.json`). */

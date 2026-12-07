@@ -1529,6 +1529,17 @@ describe('airline routes', () => {
           return strToU8('Code,Name,ICAO,IATA\nGRD,Grid Air,GRD,GR\n');
         }
         if (url.endsWith('GRD-all.csv')) return strToU8(routes);
+        if (url.endsWith('airlines.dat')) {
+          return strToU8('7,"Old Grid",\\N,"OG","OGD","","Ukraine","N"' + '\n');
+        }
+        if (url.endsWith('airports.dat')) {
+          return strToU8(
+            '1,"Field","X","Ukraine","F55","G55",49.5,30,0,2,"E","x","airport","x"' + '\n',
+          );
+        }
+        if (url.endsWith('routes.dat')) {
+          return strToU8(['OG,7,F55,1,G56,2,,0,AN2', 'OG,7,G56,2,F55,1,,0,AN2'].join('\n'));
+        }
         throw new Error('404');
       }),
     });
@@ -1537,9 +1548,9 @@ describe('airline routes', () => {
 
   it('searches the downloaded list by code or name', async () => {
     const api = await withAirlines();
-    expect((await api.searchAirlines({ query: 'grid' })).fetchedAt).toBeNull();
+    expect((await api.searchAirlines({ query: 'grid', historic: false })).fetchedAt).toBeNull();
     await api.refreshAirlines();
-    const found = await api.searchAirlines({ query: 'GR' });
+    const found = await api.searchAirlines({ query: 'GR', historic: false });
     expect(found.airlines.map((airline) => airline.code)).toEqual(['GRD']);
     expect(found.source.license).toBe('CC0 1.0');
   });
@@ -1621,6 +1632,55 @@ describe('airline routes', () => {
     const again = await api.replanGrandTour({ id: view.grandTour.id, from: 'G00' });
     expect(again.grandTour.replans).toBe(1);
     expect(again.grandTour.stages[0]?.idents[0]).toBe('G00');
+  });
+
+  it("flies out-and-backs from the hub, and the pilot's own list with no airline", async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-own-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    const view = await api.createAirlineTour(
+      AirlineTourInput.parse({
+        aircraftClass: AircraftClassId.lightPiston,
+        style: 'out-and-back',
+        routes: [
+          ['G55', 'G56'],
+          ['G65', 'G55'],
+          ['G00', 'G01'],
+        ],
+        partLegs: 4,
+      }),
+    );
+    expect(view.grandTour.name).toBe('My routes');
+    expect(view.grandTour.airline).toMatchObject({ code: '', style: 'out-and-back', hub: 'G55' });
+    expect(view.grandTour.airline?.routes).toHaveLength(2);
+    expect(view.stages.map((stage) => stage.idents)).toEqual([['G55', 'G65', 'G55', 'G56', 'G55']]);
+    const again = await api.replanGrandTour({ id: view.grandTour.id, from: 'G00' });
+    expect(again.grandTour.stages[0]?.idents[0]).toBe('G55');
+  });
+
+  it('gives historic airlines from OpenFlights, airports turned into ICAO idents', async () => {
+    const api = await withAirlines();
+    expect((await api.searchAirlines({ query: 'old', historic: true })).fetchedAt).toBeNull();
+    const list = await api.refreshAirlines({ historic: true });
+    expect(list.source).toMatchObject({ name: 'OpenFlights', historic: true });
+    expect(list.airlines).toEqual([{ code: 'OGD', name: 'Old Grid', icao: 'OGD', iata: 'OG' }]);
+    const network = await api.airlineNetwork(
+      AirlineNetworkInput.parse({
+        code: 'OGD',
+        aircraftClass: AircraftClassId.lightPiston,
+        hubsOnly: false,
+        historic: true,
+      }),
+    );
+    expect(network.airline.name).toBe('Old Grid');
+    expect(network.routes.map((route) => [route.from, route.to])).toEqual([['G55', 'G56']]);
+    expect(network.source.historic).toBe(true);
   });
 
   it('says when the data cannot be downloaded', async () => {

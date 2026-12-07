@@ -12,6 +12,7 @@ import {
   GeneratorLimit,
   GrandStageBy,
   AirlineTourDefaultPartLegs,
+  AirlineTourStyle,
   GrandTourLimit,
   HybridLimit,
   PlanFileMaxBytes,
@@ -840,8 +841,25 @@ export const SearchAirlinesInput = z.object({
     .max(ApiLimit.maxQueryLength)
     .default('')
     .describe('An ICAO or IATA code (LOT, LO) or part of the name'),
+  // A query string brings "true"/"false"; MCP a boolean.
+  historic: z
+    .union([z.boolean(), z.enum(['true', 'false']).transform((value) => value === 'true')])
+    .default(false)
+    .describe(
+      'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
 });
 export type SearchAirlinesInput = z.output<typeof SearchAirlinesInput>;
+
+export const RefreshAirlinesInput = z.object({
+  historic: z
+    .boolean()
+    .default(false)
+    .describe(
+      'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
+});
+export type RefreshAirlinesInput = z.output<typeof RefreshAirlinesInput>;
 
 export const AirlineNetworkInput = z.object({
   code: z
@@ -859,11 +877,34 @@ export const AirlineNetworkInput = z.object({
     .boolean()
     .default(false)
     .describe("Download the airline's routes again even when they are kept"),
+  historic: z
+    .boolean()
+    .default(false)
+    .describe(
+      'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
 });
 export type AirlineNetworkInput = z.output<typeof AirlineNetworkInput>;
 
 export const AirlineTourInput = z.object({
-  code: AirlineNetworkInput.shape.code,
+  code: AirlineNetworkInput.shape.code
+    .optional()
+    .describe("The airline code; absent: the pilot's own list of routes"),
+  historic: z
+    .boolean()
+    .default(false)
+    .describe(
+      'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
+
+  style: z
+    .enum(Object.values(AirlineTourStyle) as [AirlineTourStyle, ...AirlineTourStyle[]])
+    .default(AirlineTourStyle.chain)
+    .describe(
+      'chain: every route once, positioning legs where the chain breaks; out-and-back: from ' +
+        'the hub (start, default the airport with the most routes) to each destination and ' +
+        'back, routes away from the hub left out',
+    ),
   aircraftClass: AircraftClass,
   routes: z
     .array(z.tuple([Ident, Ident]))

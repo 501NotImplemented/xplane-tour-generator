@@ -468,7 +468,22 @@
     "tourJumps": "{{count}} positioning legs are too long for this aircraft class and no stops bridge them: the tour jumps there.",
     "tourUnknown": "Left out, an airport not in the database: {{routes}}",
     "tourSaved": "Saved as a grand tour in {{count}} parts.",
-    "tourOpen": "Open it"
+    "tourOpen": "Open it",
+    "current": "Current airlines",
+    "historic": "Historic airlines (2014)",
+    "historicNote": "Routes as of June 2014 from OpenFlights (openflights.org, ODbL 1.0): of historical value only, for airlines that are gone or have changed, such as Malév, Air Berlin or Transaero.",
+    "downloadHistoric": "Download the historic airlines (a few MB)",
+    "tourIntroOutAndBack": "From the hub to each destination and back, as the airline flies them, swept clockwise from north. Routes that do not touch the hub are left out.",
+    "tourStyle": "Fly them as",
+    "tourStyleChain": "One chain",
+    "tourStyleOutAndBack": "Out-and-backs from the hub",
+    "tourHub": "Hub",
+    "tourHubBusiest": "The airport with the most routes",
+    "tourSkipped": "Left out, not from the hub: {{routes}}",
+    "ownTitle": "Your own routes",
+    "ownIntro": "Paste a list or a CSV: one route per line, airports joined by a dash, a comma or spaces. A line with more airports is a multi-stop route. Lines that are not airports, like a header, are skipped.",
+    "ownRead": "Routes read: {{count}}.",
+    "ownSkipped": "Lines skipped: {{lines}}."
   },
   "shell": {
     "sections": "Sections",

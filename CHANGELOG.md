@@ -26,6 +26,13 @@ section becomes the notes of the GitHub release.
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network
   with flown routes apart from the rest.
+- Airline tours as out-and-backs: from the hub to each destination and
+  back, swept clockwise from north.
+- Historic airlines: OpenFlights' routes as of June 2014 (ODbL), for
+  airlines that are gone or have changed, such as Malév or Air Berlin;
+  downloaded when you ask.
+- Your own routes: paste a list or a CSV (one route per line, multi-stop
+  lines too) and plan it as a tour, as a chain or as out-and-backs.
 
 ## 0.2.0
 

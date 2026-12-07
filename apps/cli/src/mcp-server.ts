@@ -26,6 +26,7 @@ import {
   SearchAirlinesInput,
   AirlineNetworkInput,
   AirlineTourInput,
+  RefreshAirlinesInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -561,11 +562,12 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Download the airline list',
       description:
         'Downloads the airline list of VRS standing-data again (goes online; a few hundred ' +
-        'kilobytes). Only when the pilot asks.',
-      inputSchema: z.object({}),
+        'kilobytes), or with historic the OpenFlights files of historic airlines (routes as ' +
+        'of June 2014, a few megabytes). Only when the pilot asks.',
+      inputSchema: RefreshAirlinesInput,
       annotations: { ...writing, idempotentHint: true, openWorldHint: true },
     },
-    () => answerLater(async () => api.refreshAirlines()),
+    (input) => answerLater(async () => api.refreshAirlines(input)),
   );
 
   server.registerTool(

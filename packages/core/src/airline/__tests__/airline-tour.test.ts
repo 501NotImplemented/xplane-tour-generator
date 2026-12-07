@@ -3,6 +3,8 @@ import { AircraftClassId, AircraftClasses } from '../../generator/generator.cons
 import type { GeneratorAirport } from '../../generator/generator-types';
 import {
   airlineRouteProgress,
+  busiestAirport,
+  hubOutAndBacks,
   airlineTourStages,
   chainAirlineRoutes,
   type AirlineChainStop,
@@ -168,5 +170,31 @@ describe('airline network progress', () => {
     );
     expect(progress).toMatchObject({ total: 3, flown: 2, percent: 66 });
     expect(progress.routes.find((route) => route.to === 'EPRZ')?.flown).toBe(false);
+  });
+});
+
+describe('hub out-and-backs', () => {
+  it('flies from the hub to each destination and back, clockwise from north', () => {
+    const routes = [
+      ['EPKK', 'EPWA'],
+      ['EPWA', 'EPGD'],
+      ['EPWA', 'EPRZ'],
+      ['LKPR', 'EDDB'],
+      ['EPWA', 'XXXX'],
+    ] as const;
+    expect(busiestAirport(routes)).toBe('EPWA');
+    const chain = hubOutAndBacks(routes, { airport: (ident) => byIdent.get(ident), hub: 'epwa' });
+    expect(chain.stops.map((stop) => stop.ident)).toEqual([
+      'EPWA',
+      'EPRZ',
+      'EPWA',
+      'EPKK',
+      'EPWA',
+      'EPGD',
+      'EPWA',
+    ]);
+    expect(chain.positioning).toBe(0);
+    expect(chain.skipped).toEqual([['LKPR', 'EDDB']]);
+    expect(chain.unknown).toEqual([['EPWA', 'XXXX']]);
   });
 });
