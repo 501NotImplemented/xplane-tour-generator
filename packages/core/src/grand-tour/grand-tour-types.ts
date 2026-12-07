@@ -99,6 +99,11 @@ export interface GrandTourAirline {
   readonly style?: AirlineTourStyle | undefined;
   /** Out-and-backs: the hub every leg leaves from or returns to. */
   readonly hub?: string | undefined;
+  /**
+   * Where the pilot's own routes come from, such as a timetable they read
+   * from a scan: "Aerosvit timetable, summer 1998".
+   */
+  readonly source?: string | undefined;
 }
 
 /** The stored grand tour (`grand-tours/<id>.json`). */

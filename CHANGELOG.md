@@ -25,6 +25,8 @@ section becomes the notes of the GitHub release.
   when it is edited, on every leg that still joins the same two airports.
   Jets and regional turboprops get IFR routes from X-Plane's navdata on
   every leg, when the navdata is there; VFR classes stay direct.
+  Your own list can say where it comes from (`source`, such as the
+  timetable you read from a scan), shown with the tour's progress.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network

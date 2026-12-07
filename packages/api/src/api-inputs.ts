@@ -931,6 +931,15 @@ export const AirlineTourInput = z.object({
     .max(GrandTourLimit.maxNameLength)
     .optional()
     .describe("Name of the tour; default: the airline's name"),
+  source: z
+    .string()
+    .trim()
+    .min(1)
+    .max(GrandTourLimit.maxSourceLength)
+    .optional()
+    .describe(
+      'Where the routes come from, kept with the tour: the timetable read from a scan or a page ("Aerosvit timetable, summer 1998")',
+    ),
   plannedAt: Instant.optional().describe('Departure of the first part, ISO 8601; default now'),
 });
 export type AirlineTourInput = z.output<typeof AirlineTourInput>;

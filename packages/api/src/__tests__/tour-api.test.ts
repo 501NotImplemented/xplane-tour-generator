@@ -1691,9 +1691,11 @@ describe('airline routes', () => {
           ['G00', 'G01'],
         ],
         partLegs: 4,
+        source: 'Lviv airport timetable, winter 1964/65',
       }),
     );
     expect(view.grandTour.name).toBe('My routes');
+    expect(view.grandTour.airline?.source).toBe('Lviv airport timetable, winter 1964/65');
     expect(view.grandTour.airline).toMatchObject({ code: '', style: 'out-and-back', hub: 'G55' });
     expect(view.grandTour.airline?.routes).toHaveLength(2);
     expect(view.stages.map((stage) => stage.idents)).toEqual([['G55', 'G65', 'G55', 'G56', 'G55']]);

@@ -100,7 +100,27 @@ user wants an example.
 - **Save** with `save_ferry` only when the pilot agrees: it makes a one-way
   tour of type ferry with the briefing.
 
-## 5. Authoring a tour to share
+## 5. A timetable from a picture
+
+When the pilot shows a timetable as a picture (a scan, a photo, a newspaper
+cut) and wants to fly it:
+
+- **Read it yourself** and show the pilot what you read as a table: flight
+  number, from, to, days and times where the picture has them. Mark every
+  line you could not read for sure, and ask about them; never guess a city.
+- **Airports of that time.** An old timetable names cities or IATA codes.
+  Find each airport with `search_airports`, and ask the pilot where a city
+  had more than one airport or the airport has since moved or closed (Kyiv:
+  Zhuliany or Boryspil). An airport missing from the database is reported,
+  not replaced.
+- **Plan** with `plan_airline_tour` without `code`: the routes, a `name`, and
+  `source` saying which timetable it is ("Aerosvit timetable, summer 1998");
+  `save` false first, then true once the pilot agrees. The times are not used:
+  the tour is scheduled as usual; say so.
+- **Their own pictures only.** Read what the pilot shows you; never download
+  timetable scans from archives for them.
+
+## 6. Authoring a tour to share
 
 Call `authoring_guide` and follow it:
 

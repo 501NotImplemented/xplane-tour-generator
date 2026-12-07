@@ -646,7 +646,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'Cut into parts of partLegs legs. With save false, only the plan (nothing saved); ' +
         'otherwise saved as a grand tour of the airline, each part a tour of the library ' +
         '(get_grand_tour, replan_grand_tour work on it).' +
-        ' Example: airline_network {"code":"PS","aircraftClass":"regional-turboprop"}, the pilot keeps some routes, then {"code":"PS","aircraftClass":"regional-turboprop","routes":[["UKBB","UKLL"],["UKBB","UKOO"]],"partLegs":6,"save":false}; save with save true once they agree.',
+        ' Example: airline_network {"code":"PS","aircraftClass":"regional-turboprop"}, the pilot keeps some routes, then {"code":"PS","aircraftClass":"regional-turboprop","routes":[["UKBB","UKLL"],["UKBB","UKOO"]],"partLegs":6,"save":false}; save with save true once they agree.' +
+        ' A timetable the pilot shows as a picture (a scan or a newspaper cut): read it, show the pilot the flights read, find each city\'s airport of that time with search_airports, then {"aircraftClass":"jet","routes":[["UKBB","EGLL"]],"name":"Aerosvit 1998","source":"Aerosvit timetable, summer 1998","save":false}, no code.',
       inputSchema: AirlineTourInput.extend({
         save: z.boolean().default(true).describe('Save it; false: only show the plan'),
       }),
