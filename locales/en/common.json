@@ -682,6 +682,23 @@
     "removeKey": "Remove key",
     "failed": "The key could not be saved."
   },
+  "scoring": {
+    "title": "Route score",
+    "hint": "How much each part counts when the planner orders its candidates. 0 turns a part off; 1 is the balanced default. Surprise Me uses the same weights; a saved tour keeps the weights it was made with.",
+    "legFit": "Leg lengths",
+    "variety": "Variety of runways",
+    "scenery": "Scenery",
+    "gaSuitability": "Small airfields",
+    "alternates": "Alternates",
+    "spread": "Spread over the region",
+    "daylight": "Daylight",
+    "save": "Save weights",
+    "reset": "Back to balanced",
+    "saved": "Saved. The next routes are ordered by these weights.",
+    "balanced": "Balanced: every part counts the same.",
+    "allOff": "Leave at least one part above 0.",
+    "failed": "Could not save the weights."
+  },
   "check": {
     "title": "Check before publishing",
     "running": "Checking the tour…",

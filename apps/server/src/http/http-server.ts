@@ -26,10 +26,13 @@ import {
   type Sight,
   type SourceSettings,
   type CatalogSettings,
+  type ScoreWeights,
+  type ScoreWeightSettings,
   type XPlaneLinkStatus,
 } from '@xtour/core';
 import {
   GenerateCandidatesInput,
+  ScoreWeightsSchema,
   SurpriseInput,
   TourApi,
   type AboutAirport,
@@ -133,6 +136,12 @@ export interface HttpServerServices {
     readonly fetchBytes: FetchBytes;
     readonly cache: CatalogCache;
   };
+  /** The user's score weights; absent: not offered (generation stays balanced). */
+  readonly scoreWeights?: {
+    readonly get: () => ScoreWeights;
+    /** {} goes back to balanced. */
+    readonly set: (weights: ScoreWeights) => Promise<void>;
+  };
   /** The user's keys of outside sources; absent: not offered. */
   readonly sources?: {
     readonly settings: () => SourceSettings;
@@ -162,6 +171,10 @@ const LegQuery = z.object({
   language: z.string().min(1).max(MaxQueryLength).optional(),
 });
 const MaxKeyLength = 200;
+/** {} (every part balanced) or weights that leave at least one part on. */
+const ScoreWeightsBody = z.object({
+  weights: z.union([z.object({}).strict(), ScoreWeightsSchema]),
+});
 const OpenAipKeyBody = z.object({
   key: z
     .string()
@@ -198,6 +211,7 @@ export async function createHttpServer(services: HttpServerServices) {
           visited: async () => (await services.flights?.pilotHistory())?.visited ?? [],
         }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
+    ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),
   });
   const app = Fastify({
     loggerInstance: services.logger,
@@ -363,6 +377,21 @@ export async function createHttpServer(services: HttpServerServices) {
       );
       return reply.code(HttpStatus.badGateway).send({ error: 'openAIP lookup failed' });
     }
+  });
+
+  app.get(ApiPath.settingsScoreWeights, async (_request, reply) => {
+    if (services.scoreWeights === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    return { weights: services.scoreWeights.get() } satisfies ScoreWeightSettings;
+  });
+
+  app.put(ApiPath.settingsScoreWeights, async (request, reply) => {
+    const body = ScoreWeightsBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not weights' });
+    if (services.scoreWeights === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    await services.scoreWeights.set(body.data.weights);
+    return { weights: services.scoreWeights.get() } satisfies ScoreWeightSettings;
   });
 
   app.get(ApiPath.settingsSources, async (_request, reply) => {

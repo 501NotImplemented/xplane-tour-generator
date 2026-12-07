@@ -13,7 +13,12 @@
  */
 import { greatCircleDistanceNm } from '../geo/great-circle';
 import { fitsAircraft, isHub } from './airport-suitability';
-import { AircraftClasses, RouteTopology, type AircraftClassId } from './generator.constants';
+import {
+  AircraftClasses,
+  RouteTopology,
+  type AircraftClassId,
+  type ScoreWeights,
+} from './generator.constants';
 import {
   GeneratorProblem,
   type GeneratorAirport,
@@ -39,6 +44,7 @@ export interface SurpriseRequest {
   readonly avoided?: readonly string[];
   readonly preferred?: readonly string[];
   readonly candidates?: number;
+  readonly scoreWeights?: ScoreWeights;
 }
 
 const Uint32 = 0x1_0000_0000;
@@ -90,6 +96,7 @@ export function surpriseDraw(
     ...(input.avoided?.length ? { avoided: [...input.avoided] } : {}),
     ...(input.preferred?.length ? { preferred: [...input.preferred] } : {}),
     ...(input.candidates === undefined ? {} : { candidates: input.candidates }),
+    ...(input.scoreWeights === undefined ? {} : { scoreWeights: input.scoreWeights }),
     plannedAt: input.plannedAt,
   };
 

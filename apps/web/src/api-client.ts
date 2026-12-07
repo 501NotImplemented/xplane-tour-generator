@@ -28,6 +28,8 @@ import {
   type CatalogView,
   type Sight,
   type SourceSettings,
+  type ScoreWeights,
+  type ScoreWeightSettings,
   airportAboutPath,
   areaOutlinePath,
   bookletPagePath,
@@ -331,6 +333,23 @@ export const api = {
     if (response.status === HttpNotFound) return null;
     return (await expectOk(response)).json() as Promise<LegAirspaces>;
   },
+
+  /** The user's score weights ({} is balanced). */
+  scoreWeights: async (): Promise<ScoreWeightSettings> =>
+    (
+      await expectOk(await fetch(ApiPath.settingsScoreWeights))
+    ).json() as Promise<ScoreWeightSettings>,
+
+  setScoreWeights: async (weights: ScoreWeights): Promise<ScoreWeightSettings> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.settingsScoreWeights, {
+          method: 'PUT',
+          headers: writeHeaders(),
+          body: JSON.stringify({ weights }),
+        }),
+      )
+    ).json() as Promise<ScoreWeightSettings>,
 
   /** Which outside sources are set up. */
   sourceSettings: async (): Promise<SourceSettings> =>

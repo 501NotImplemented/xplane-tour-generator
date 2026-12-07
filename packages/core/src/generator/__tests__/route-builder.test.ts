@@ -77,4 +77,48 @@ describe('route builder', () => {
     ];
     expect(codes(polish).map((w) => w.code)).not.toContain(WarningCode.simulationOnly);
   });
+
+  it('weighs the score parts as the user asks, and leaves a part out at 0', () => {
+    const options = {
+      aircraft: AircraftClasses[AircraftClassId.lightPiston],
+      plannedAt: new Date('2027-06-15T06:00:00Z'),
+      chosen: ['A'],
+      alternatePool: [a, b, near, far],
+    };
+    const route = [a, b, near, a];
+    const balanced = buildRoute(route, routeContext(options)).score;
+    const onlyScenery = buildRoute(
+      route,
+      routeContext({
+        ...options,
+        scoreWeights: {
+          legFit: 0,
+          variety: 0,
+          gaSuitability: 0,
+          alternates: 0,
+          spread: 0,
+          daylight: 0,
+        },
+      }),
+    ).score;
+    // The parts stay as they are; only the total follows the weights.
+    expect(onlyScenery.legFit).toBe(balanced.legFit);
+    expect(onlyScenery.total).toBe(onlyScenery.scenery);
+    const allOff = buildRoute(
+      route,
+      routeContext({
+        ...options,
+        scoreWeights: {
+          legFit: 0,
+          variety: 0,
+          scenery: 0,
+          gaSuitability: 0,
+          alternates: 0,
+          spread: 0,
+          daylight: 0,
+        },
+      }),
+    ).score;
+    expect(allOff.total).toBe(0);
+  });
 });

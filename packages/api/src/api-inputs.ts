@@ -12,7 +12,9 @@ import {
   GeneratorLimit,
   GrandTourLimit,
   PlanFileMaxBytes,
+  anyScorePartOn,
   RouteTopology,
+  ScoreWeightLimit,
   seedFromText,
   SeriesLimit,
   StopSurface,
@@ -95,6 +97,21 @@ export type GetAirportInput = z.output<typeof GetAirportInput>;
 
 // --- generate_candidates ---------------------------------------------------
 
+const ScoreWeightValue = z.number().min(ScoreWeightLimit.min).max(ScoreWeightLimit.max).optional();
+
+/** The user's weights of the score's parts: 0 turns a part off, at least one stays on. */
+export const ScoreWeightsSchema = z
+  .object({
+    legFit: ScoreWeightValue.describe('How close legs are to the leg range'),
+    variety: ScoreWeightValue.describe('Mix of runway surfaces and sizes'),
+    scenery: ScoreWeightValue.describe('Airports with installed or 3D Gateway scenery'),
+    gaSuitability: ScoreWeightValue.describe('Small airfields rather than hubs'),
+    alternates: ScoreWeightValue.describe('Legs with alternates'),
+    spread: ScoreWeightValue.describe('Stops spread over the region'),
+    daylight: ScoreWeightValue.describe('VFR legs in civil daylight'),
+  })
+  .refine((weights) => anyScorePartOn(weights), 'At least one weight must be above 0');
+
 const generatorFields = {
   topology: z
     .enum(enumValues(RouteTopology))
@@ -167,6 +184,9 @@ const generatorFields = {
     .optional()
     .describe('Stops only with a paved or an unpaved runway'),
   sceneryOnly: z.boolean().optional().describe('Stops only at airports with installed scenery'),
+  scoreWeights: ScoreWeightsSchema.optional().describe(
+    'Weights 0-5 of the score parts that order the candidates; absent: balanced (all 1)',
+  ),
   candidates: z.number().int().min(1).max(GeneratorLimit.maxCandidates).optional(),
 };
 
@@ -226,6 +246,7 @@ export const SurpriseInput = z.object({
   avoided: generatorFields.avoided,
   preferred: generatorFields.preferred,
   candidates: generatorFields.candidates,
+  scoreWeights: generatorFields.scoreWeights,
   seed: z
     .union([z.number().int().nonnegative(), z.string().trim().min(1)])
     .optional()

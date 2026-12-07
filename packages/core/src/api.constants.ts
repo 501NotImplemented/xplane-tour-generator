@@ -4,6 +4,7 @@
  * event names, declared once so both sides cannot drift apart.
  */
 import type { LocaleIssue } from './i18n/locale-validation';
+import type { ScoreWeights } from './generator/generator.constants';
 import type {
   AirportStarts,
   FlightStart,
@@ -19,6 +20,8 @@ export const ApiPath = {
   /** Which outside sources are set up; never their keys. */
   settingsSources: '/api/settings/sources',
   settingsCatalogs: '/api/settings/catalogs',
+  /** The user's weights of the route score (section 4). */
+  settingsScoreWeights: '/api/settings/score-weights',
   catalog: '/api/catalog',
   catalogInstall: '/api/catalog/install',
   catalogPreview: '/api/catalog/preview',
@@ -132,6 +135,11 @@ export function areaOutlinePath(code: string): string {
 /** Which outside sources the user has set up (`ApiPath.settingsSources`). */
 export interface SourceSettings {
   readonly openAipKey: boolean;
+}
+
+/** The user's score weights (`ApiPath.settingsScoreWeights`); {} is balanced. */
+export interface ScoreWeightSettings {
+  readonly weights: ScoreWeights;
 }
 
 /** Builds the concrete path of a namespace file for i18next's HTTP loading. */

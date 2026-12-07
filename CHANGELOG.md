@@ -31,6 +31,10 @@ section becomes the notes of the GitHub release.
 - Seaplane and helicopter classes: a seaplane on floats lands on water
   runways only (stops and alternates), a helicopter on helipads, heliports
   and any runway; an "Alaska on floats" test tour from Lake Hood.
+- Route score weights in Settings: how much leg lengths, runway variety,
+  scenery, small airfields, alternates, spread and daylight count when
+  candidates are ordered; 0 turns a part off. Surprise Me uses them, the
+  API and MCP take them per request, and a saved tour keeps its weights.
 - "Check the frame rate" under the map legend: moves the map over the
   densest airports for about ten seconds and reports the frames a second
   against the target of 50.

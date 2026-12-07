@@ -206,6 +206,7 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
     // picked can be "a hub used because nothing else fit".
     chosen: [plan.departure.ident, ...(plan.destination ? [plan.destination.ident] : [])],
     alternatePool: plan.alternatePool,
+    scoreWeights: plan.request.scoreWeights,
   });
   return [...routes.values()]
     .map((route) => buildRoute(route, context))
