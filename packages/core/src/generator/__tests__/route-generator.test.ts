@@ -405,3 +405,46 @@ describe('hub and spoke', () => {
     expect(generateRoutes({ ...loop, spokeStops: 2 }, grid()).request.spokeStops).toBeUndefined();
   });
 });
+
+describe('clear customs at the border', () => {
+  const pool = [
+    field('PL-0001', 49.68, 21.75, { isoCountry: 'PL' }),
+    field('EPRZ', 50.11, 22.02, { isoCountry: 'PL' }),
+    field('UKLL', 49.81, 23.96),
+    field('UA-0001', 49.3, 25.2),
+  ];
+  const request: GeneratorRequest = {
+    topology: RouteTopology.pointToPoint,
+    departure: 'PL-0001',
+    destination: 'UA-0001',
+    stops: 0,
+    aircraftClass: AircraftClassId.lightPiston,
+    seed: 1,
+    plannedAt: '2027-06-15T06:00:00.000Z',
+  };
+
+  it('puts in an airport of entry on each side of the border', () => {
+    const result = generateRoutes({ ...request, clearCustoms: true }, pool);
+    expect(idents(result)[0]).toEqual(['PL-0001', 'EPRZ', 'UKLL', 'UA-0001']);
+    const warnings = present(result.candidates[0]).warnings;
+    expect(warnings.some((warning) => warning.code === WarningCode.customsMissing)).toBe(false);
+  });
+
+  it('flies straight across without the rule', () => {
+    const result = generateRoutes(request, pool);
+    expect(idents(result)[0]).toEqual(['PL-0001', 'UA-0001']);
+  });
+
+  it('warns when no airport of entry suits the aircraft', () => {
+    const result = generateRoutes(
+      { ...request, clearCustoms: true },
+      pool.filter((airport) => airport.ident !== 'EPRZ'),
+    );
+    expect(idents(result)[0]).toEqual(['PL-0001', 'UKLL', 'UA-0001']);
+    expect(present(result.candidates[0]).warnings).toContainEqual({
+      code: WarningCode.customsMissing,
+      leg: 0,
+      ident: 'PL-0001',
+    });
+  });
+});

@@ -209,4 +209,30 @@ describe('the check before publishing', () => {
     expect(codes({ reviewed: true })).not.toContain(CheckCode.notReviewed);
     expect(codes({})).not.toContain(CheckCode.notReviewed);
   });
+
+  it('wants border legs to clear customs at airports of entry', () => {
+    const across = (from: string, fromCountry: string, to: string, toCountry: string) =>
+      tour(
+        {
+          stops: [
+            { ...A, ident: from, isoCountry: fromCountry },
+            { ...B, ident: to, isoCountry: toCountry },
+          ],
+        } as unknown as Partial<Tour>,
+        { customs: true },
+        [leg({ from, to })],
+      );
+    expect(checkTour(across('EPRZ', 'PL', 'UKLL', 'UA'), options)).toEqual([]);
+    expect(checkTour(across('PL-0001', 'PL', 'UKLL', 'UA'), options)).toEqual([
+      {
+        code: CheckCode.customsMissing,
+        severity: CheckSeverity.problem,
+        leg: 0,
+        values: { airport: 'PL-0001' },
+      },
+    ]);
+    expect(codes(checkTour(across('UKLL', 'UA', 'LZ-0001', 'XK'), options))).toEqual([
+      CheckCode.customsNotCovered,
+    ]);
+  });
 });

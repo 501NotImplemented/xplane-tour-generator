@@ -1168,3 +1168,70 @@ describe('IFR routes', () => {
     expect(later.tour.legs.map((leg) => leg.ifr)).toEqual(tour.legs.map((leg) => leg.ifr));
   });
 });
+
+describe('clear customs at the border', () => {
+  const borderPool: GeneratorAirport[] = [
+    { ...field('PL-0001', 49.68, 21.75), isoCountry: 'PL' },
+    { ...field('EPRZ', 50.11, 22.02), isoCountry: 'PL' },
+    field('UKLL', 49.81, 23.96),
+    field('UA-0001', 49.3, 25.2),
+  ];
+  const borderSource: AirportSource = {
+    ...source,
+    airport: (ident) =>
+      borderPool.some((airport) => airport.ident === ident)
+        ? ({ ident } as AirportDetail)
+        : undefined,
+    generatorPool: () => borderPool,
+  };
+
+  it('saves the customs stops and rule, and works them out again when the rule changes', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const api = new TourApi({
+      airports: borderSource,
+      tours: new TourLibrary(path.join(directory, 'tours'), 'test'),
+      now: () => now,
+      newId: () => '00000000-0000-4000-8000-000000000999',
+    });
+    const generated = api.generateCandidates(
+      GenerateCandidatesInput.parse({
+        topology: RouteTopology.pointToPoint,
+        departure: 'PL-0001',
+        destination: 'UA-0001',
+        stops: 0,
+        aircraftClass: AircraftClassId.lightPiston,
+        clearCustoms: true,
+        seed: 1,
+        plannedAt: '2027-06-15T06:00:00Z',
+      }),
+    );
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Customs', request: generated.request, rank: 1 }),
+    );
+    expect(tour.rules.customs).toBe(true);
+    expect(tour.stops.map((stop) => [stop.ident, stop.classification])).toEqual([
+      ['PL-0001', null],
+      ['EPRZ', 'customs'],
+      ['UKLL', 'customs'],
+      ['UA-0001', null],
+    ]);
+
+    const { tour: direct } = await api.editTour({
+      id: tour.id,
+      edits: [
+        { kind: 'remove', index: 1 },
+        { kind: 'remove', index: 1 },
+      ],
+    });
+    expect(direct.warnings.filter((warning) => warning.code === 'customs-missing')).toEqual([
+      { code: 'customs-missing', leg: 0, ident: 'PL-0001' },
+      { code: 'customs-missing', leg: 0, ident: 'UA-0001' },
+    ]);
+    const off: Record<string, unknown> = { ...direct.rules };
+    delete off.customs;
+    const { tour: relaxed } = await api.updateTour(
+      UpdateTourInput.parse({ id: tour.id, rules: off }),
+    );
+    expect(relaxed.warnings.some((warning) => warning.code === 'customs-missing')).toBe(false);
+  });
+});

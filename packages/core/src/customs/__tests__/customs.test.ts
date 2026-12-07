@@ -40,7 +40,7 @@ const krosno = airport('EPKR', 'PL', 49.68, 21.75);
 const rzeszow = airport('EPRZ', 'PL', 50.11, 22.02);
 const lviv = airport('UKLL', 'UA', 49.81, 23.96);
 const uzhhorod = airport('UKLU', 'UA', 48.63, 22.26);
-const ternopil = airport('UKLO', 'UA', 49.52, 25.7);
+const smallField = airport('UA-0001', 'UA', 49.52, 25.7);
 const kosice = airport('LZKZ', 'SK', 48.66, 21.24);
 
 describe('Schengen', () => {
@@ -63,9 +63,9 @@ describe('Schengen', () => {
 describe('checkCustomsLeg', () => {
   it('passes a leg between two airports of entry and names the ones that are not', () => {
     expect(checkCustomsLeg(rzeszow, lviv, at, data).status).toBe(CustomsStatus.ok);
-    expect(checkCustomsLeg(krosno, ternopil, at, data)).toEqual({
+    expect(checkCustomsLeg(krosno, smallField, at, data)).toEqual({
       status: CustomsStatus.missing,
-      missing: ['EPKR', 'UKLO'],
+      missing: ['EPKR', 'UA-0001'],
       notCovered: [],
     });
     expect(checkCustomsLeg(krosno, kosice, at, data).status).toBe(CustomsStatus.none);
@@ -81,33 +81,33 @@ describe('checkCustomsLeg', () => {
 });
 
 describe('withCustomsStops', () => {
-  const pool = [krosno, rzeszow, lviv, uzhhorod, ternopil, kosice];
+  const pool = [krosno, rzeszow, lviv, uzhhorod, smallField, kosice];
 
   it('puts in an airport of entry on each side of the border', () => {
-    const result = withCustomsStops([krosno, ternopil], pool, at, data);
-    expect(result.airports.map((stop) => stop.ident)).toEqual(['EPKR', 'EPRZ', 'UKLL', 'UKLO']);
+    const result = withCustomsStops([krosno, smallField], pool, at, data);
+    expect(result.airports.map((stop) => stop.ident)).toEqual(['EPKR', 'EPRZ', 'UKLL', 'UA-0001']);
     expect(result.inserted).toEqual(['EPRZ', 'UKLL']);
   });
 
   it('leaves a route that already clears customs alone', () => {
-    const result = withCustomsStops([rzeszow, lviv, ternopil], pool, at, data);
+    const result = withCustomsStops([rzeszow, lviv, smallField], pool, at, data);
     expect(result.inserted).toEqual([]);
   });
 
   it('enters where an exit has no airport of entry in the pool', () => {
-    const result = withCustomsStops([krosno, ternopil], [krosno, lviv, ternopil], at, data);
-    expect(result.airports.map((stop) => stop.ident)).toEqual(['EPKR', 'UKLL', 'UKLO']);
+    const result = withCustomsStops([krosno, smallField], [krosno, lviv, smallField], at, data);
+    expect(result.airports.map((stop) => stop.ident)).toEqual(['EPKR', 'UKLL', 'UA-0001']);
   });
 
   it('clears only the covered side of a leg from a country without a list', () => {
-    const result = withCustomsStops([kosice, ternopil], pool, at, data);
-    expect(result.airports.map((stop) => stop.ident)).toEqual(['LZKZ', 'UKLU', 'UKLO']);
+    const result = withCustomsStops([kosice, smallField], pool, at, data);
+    expect(result.airports.map((stop) => stop.ident)).toEqual(['LZKZ', 'UKLU', 'UA-0001']);
   });
 });
 
 describe('customsStopIndexes', () => {
   it('marks the stops that are there for customs', () => {
-    expect(customsStopIndexes([krosno, rzeszow, lviv, ternopil], at, data)).toEqual([1, 2]);
-    expect(customsStopIndexes([rzeszow, lviv, ternopil], at, data)).toEqual([1]);
+    expect(customsStopIndexes([krosno, rzeszow, lviv, smallField], at, data)).toEqual([1, 2]);
+    expect(customsStopIndexes([rzeszow, lviv, smallField], at, data)).toEqual([1]);
   });
 });
