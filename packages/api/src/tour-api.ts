@@ -103,6 +103,9 @@ import {
   type Series,
   type SeriesEntry,
   type SeriesTemplate,
+  type LegRules,
+  sharedLegRules,
+  withSharedLegRules,
   type SeriesTourRef,
   type TourRules,
 } from '@xtour/core';
@@ -1389,15 +1392,31 @@ export class TourApi {
     if (!series.tours.some((ref) => ref.tourId === input.tourId)) {
       throw new ApiError(ApiErrorCode.badSeries, `Tour ${input.tourId} is not in the series.`);
     }
-    const { rules } = await this.tour(input.tourId);
+    const source = await this.tour(input.tourId);
+    const { rules } = source;
+    let legRules: LegRules | null | undefined;
+    if (input.leg !== undefined) {
+      const leg = source.legs[input.leg];
+      if (leg === undefined) {
+        throw new ApiError(ApiErrorCode.badSeries, `The tour has no leg ${input.leg + 1}.`);
+      }
+      legRules = sharedLegRules(leg.rules);
+    }
     const at = this.now().toISOString();
     for (const ref of series.tours) {
-      if (ref.tourId === input.tourId) continue;
+      if (ref.tourId === input.tourId && legRules === undefined) continue;
       const tour = await this.library().get(ref.tourId);
       if (tour === undefined) continue;
-      await this.library().update({ ...tour, rules, updatedAt: at });
+      const ruled = legRules === undefined ? tour : withSharedLegRules(tour, legRules);
+      await this.library().update({ ...ruled, rules, updatedAt: at });
     }
-    const updated: Series = { ...series, template: { ...series.template, rules }, updatedAt: at };
+    const template: SeriesTemplate = { ...series.template, rules };
+    if (legRules === null) delete (template as { legRules?: LegRules }).legRules;
+    const updated: Series = {
+      ...series,
+      template: legRules === undefined || legRules === null ? template : { ...template, legRules },
+      updatedAt: at,
+    };
     await this.seriesLibrary().save(updated);
     return this.seriesView(updated);
   }
@@ -1524,6 +1543,9 @@ export class TourApi {
         await this.ifrIfInstrument({
           ...tour,
           ...(template.rules === undefined ? {} : { rules: template.rules }),
+          ...(template.legRules === undefined
+            ? {}
+            : { legs: withSharedLegRules(tour, template.legRules).legs }),
           reviewed: false,
         }),
       );

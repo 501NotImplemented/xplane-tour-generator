@@ -569,8 +569,12 @@ export const api = {
     send('POST', ApiPath.seriesMore.replace(':id', encodeURIComponent(id)), { count }),
   addToSeries: async (id: string, count: number, indexes: readonly number[]): Promise<SeriesView> =>
     send('POST', ApiPath.seriesAdd.replace(':id', encodeURIComponent(id)), { count, indexes }),
-  applySeriesRules: async (id: string, tourId: string): Promise<SeriesView> =>
-    send('POST', ApiPath.seriesRules.replace(':id', encodeURIComponent(id)), { tourId }),
+  applySeriesRules: async (id: string, tourId: string, leg?: number): Promise<SeriesView> =>
+    send(
+      'POST',
+      ApiPath.seriesRules.replace(':id', encodeURIComponent(id)),
+      leg === undefined ? { tourId } : { tourId, leg },
+    ),
   /** The whole series for a catalog: its packages and the pull request text. */
   seriesPackageUrl: (id: string): string =>
     ApiPath.seriesPackage.replace(':id', encodeURIComponent(id)),

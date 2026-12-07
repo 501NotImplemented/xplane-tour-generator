@@ -1005,6 +1005,16 @@
     "tourLegs_other": "{{done}} of {{count}} legs flown",
     "showTour": "On the map",
     "openTour": "Open",
+    "preset": "Start from a template",
+    "presets": {
+      "ua-grass-loops": "Grass strips of Ukraine",
+      "lviv-weekends": "Weekends around Lviv",
+      "pl-regional-routes": "Regional routes of Poland"
+    },
+    "legRulesFrom": "and every leg gets the rules of",
+    "legRulesHint": "Optional: the rules of one leg of that tour (altitude band, touchdown, speed, time limit) for every leg of every tour; each leg keeps its own route string.",
+    "legRulesShared": "Every leg has shared rules.",
+    "leg": "leg {{number}}",
     "rulesFrom": "Take the rules of",
     "rulesHint": "The tour rules (leg order, diversions, VFR or IFR, validity, allowed aircraft) are copied to every tour of the series and to the tours added later. Rules of single legs are not copied.",
     "rulesApply": "Apply to the whole series",

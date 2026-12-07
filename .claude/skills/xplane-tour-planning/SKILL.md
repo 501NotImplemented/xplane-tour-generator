@@ -73,7 +73,9 @@ user wants an example.
   - grand tours: `preview_grand_tour`, then `create_grand_tour`; `export_grand_tour`
     writes the whole grand tour as one `.xtour`; parts every
     `stageLegs` legs, or `stageBy` `hours` (with `stageHours`) or `region`;
-  - series: `preview_series`, then `create_series` with the indexes to keep.
+  - series: `preview_series` (`list_series_presets` gives ready templates), then
+    `create_series` with the indexes to keep; `apply_series_rules` with `leg` shares
+    one leg's rules with every leg.
 
 ## 4. Authoring a tour to share
 

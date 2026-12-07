@@ -73,6 +73,10 @@ section becomes the notes of the GitHub release.
 - A grand tour's area drawn on the map: every airport inside it, across
   borders too, or only a chosen country's airports in it (`polygon` in
   the API and MCP).
+- Tour series: one leg's rules for every leg of every tour (each leg
+  keeps its route string), kept for tours added later; three series
+  templates to start from (grass strips of Ukraine, weekends around Lviv,
+  regional routes of Poland), MCP tool `list_series_presets`.
 - Airport facts in briefings: `{{UKLL runways}}`, `{{UKLL frequencies}}`,
   `{{UKLL elevation}}` or `{{UKLL}}` for the name, filled in from each
   reader's airport database; the check before publishing names an airport
