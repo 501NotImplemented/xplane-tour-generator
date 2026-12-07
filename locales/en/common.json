@@ -509,7 +509,8 @@
     "catalog": "Catalog",
     "grand": "Grand tour",
     "series": "Series",
-    "airlines": "Airlines"
+    "airlines": "Airlines",
+    "statistics": "Statistics"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -1181,5 +1182,27 @@
     "statusMarginal": "marginal VFR",
     "statusNoForecast": "no forecast yet",
     "statusNoTaf": "no TAF within 50 NM"
+  },
+  "statistics": {
+    "title": "Statistics",
+    "intro": "From X-Plane’s logbook and the flights this application recorded; nothing leaves this computer.",
+    "none": "No flights yet. Fly in X-Plane: its logbook and the recorder fill this page.",
+    "failed": "The statistics could not be read.",
+    "flights": "Flights",
+    "hours": "Hours",
+    "landings": "Landings",
+    "distance": "Distance",
+    "airports": "Airports",
+    "countries": "Countries",
+    "regions": "Regions",
+    "since": "Flying since {{date}}.",
+    "longest": "Longest flight: {{from}} → {{to}}, {{distance}}.",
+    "sources": "{{logbook}} lines of X-Plane’s logbook and {{recorded}} recorded flights it does not have.",
+    "byCountry": "Airports by country",
+    "byAircraft": "By aircraft",
+    "byYear": "By year",
+    "group": "{{flights}} flights, {{hours}} h",
+    "airlines": "Airline networks",
+    "airlineProgress": "{{name}} ({{airline}}): {{flown}} of {{total}} routes flown, {{percent}} %"
   }
 }

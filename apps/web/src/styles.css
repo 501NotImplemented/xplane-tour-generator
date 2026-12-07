@@ -1875,3 +1875,25 @@ dialog.fly-leg label:not(.choice) {
   max-height: 16rem;
   overflow-y: auto;
 }
+
+/* Statistics: the totals as a grid of figures. */
+.statistics-totals {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7em, 1fr));
+  gap: 0.5em 1em;
+  margin: 0.5em 0 1em;
+}
+
+.statistics-totals dd {
+  margin: 0;
+  font-size: 1.4em;
+}
+
+.statistics-list {
+  padding-left: 1.2em;
+}
+
+.statistics progress {
+  display: block;
+  width: 100%;
+}

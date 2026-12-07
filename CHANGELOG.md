@@ -47,6 +47,11 @@ section becomes the notes of the GitHub release.
   "below the minima", "a spell below (TEMPO)", "marginal VFR" or "no
   forecast yet" beyond a TAF's reach; candidates re-ranked by it, never
   removed. API `/api/taf`.
+- Statistics: flights, hours, landings, distance, airports, countries
+  and regions, by aircraft and by year, the longest flight and each
+  airline network's progress, from X-Plane's logbook and the recorded
+  flights (each flight counted once). Local only. API
+  `/api/pilot/statistics`.
 
 ## 0.2.0
 
