@@ -1161,5 +1161,25 @@
       "devices": "Paired devices: {{count}}",
       "forget": "Forget all devices"
     }
+  },
+  "weather": {
+    "check": "Check the weather",
+    "checking": "Reading the forecasts…",
+    "failed": "The forecasts could not be read. Check the connection and try again.",
+    "hint": "Each leg’s departure and arrival against the TAF: VFR minima (5 km, ceiling 1000 ft), or for IFR an approach minimum (800 m, 200 ft). Only within a TAF’s reach (about a day ahead); it warns and re-ranks, it never removes a route.",
+    "ranked": "Ranked with the weather: routes with fewer airports below the minima come first.",
+    "summary": "Weather: {{below}} below the minima, {{caution}} worth a look, {{unknown}} without a forecast yet.",
+    "clear": "Weather: within the minima wherever a forecast reaches.",
+    "noneYet": "No forecast reaches these legs yet; TAFs cover about a day ahead.",
+    "departure": "departure",
+    "arrival": "arrival",
+    "legEnd": "Leg {{leg}}, {{end}} {{ident}}: {{status}}",
+    "details": "visibility {{visibility}} km, ceiling {{ceiling}} ft",
+    "station": "TAF of {{station}}, {{distance}} NM away",
+    "statusBelow": "below the minima",
+    "statusTemporaryBelow": "a spell below the minima (TEMPO or PROB)",
+    "statusMarginal": "marginal VFR",
+    "statusNoForecast": "no forecast yet",
+    "statusNoTaf": "no TAF within 50 NM"
   }
 }

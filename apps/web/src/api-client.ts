@@ -29,6 +29,7 @@ import {
   type Sight,
   type SourceSettings,
   type CompanionStatus,
+  type TafReports,
   type ScoreWeights,
   type HybridPreview,
   type HybridSection,
@@ -446,6 +447,14 @@ export const api = {
         }),
       )
     ).json() as Promise<SourceSettings>,
+
+  /** The airports' TAFs for the weather check (null: none near). */
+  tafs: async (idents: readonly string[]): Promise<TafReports> =>
+    (
+      await expectOk(
+        await fetch(`${ApiPath.taf}?${new URLSearchParams({ idents: idents.join(',') })}`),
+      )
+    ).json() as Promise<TafReports>,
 
   /** The second-screen companion. */
   companion: async (): Promise<CompanionStatus> =>

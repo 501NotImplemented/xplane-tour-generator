@@ -42,6 +42,11 @@ section becomes the notes of the GitHub release.
   Generator → Companion window shows the same leg, destination, weather
   and checklist without leaving the simulator. Needs the plugin of this
   version.
+- Weather check of route candidates: each leg's departure and arrival
+  against the TAFs (aviationweather.gov), VFR or IFR minima, with
+  "below the minima", "a spell below (TEMPO)", "marginal VFR" or "no
+  forecast yet" beyond a TAF's reach; candidates re-ranked by it, never
+  removed. API `/api/taf`.
 
 ## 0.2.0
 

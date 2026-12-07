@@ -20,6 +20,7 @@ import {
   type PilotHistory,
   type Tour,
   type RouteCandidate,
+  type CandidateWeather,
   type TestPresetId,
 } from '@xtour/core';
 import { AircraftClassSelect } from './AircraftClassSelect';
@@ -59,6 +60,7 @@ import { hybridCandidateCount, hybridRuns, runKey, withRun } from './hybrid-view
 import { LegTable } from './LegTable';
 import { formatUtc, tourDescription } from './route-description';
 import type { DrawnRoute } from './map/route-layers';
+import { WeatherCheckBar, WeatherLegs, WeatherSummary, useWeatherCheck } from './CandidateWeather';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
@@ -89,6 +91,7 @@ export function GeneratorCard({
   const [chosen, setChosen] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
+  const weatherCheck = useWeatherCheck(result);
   const update = (change: Partial<GeneratorForm>): void => setForm({ ...form, ...change });
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
   const hub = form.topology === RouteTopology.hubAndSpoke;
@@ -523,23 +526,30 @@ export function GeneratorCard({
           </button>
         </p>
       )}
+      {result && result.candidates.length > 0 && <WeatherCheckBar check={weatherCheck} />}
       {result && result.candidates.length > 0 && (
         <ol className="candidates">
-          {result.candidates.map((candidate, index) => (
-            <Candidate
-              // A new route is a new card: its name and save message start afresh.
-              key={candidateKey(result.request, candidate, index)}
-              candidate={candidate}
-              request={result.request}
-              rank={index + 1}
-              selected={index === chosen}
-              onSelect={() => {
-                setChosen(index);
-                onSelect(shownCandidate(candidate, result.request));
-              }}
-              onSaved={onSaved}
-            />
-          ))}
+          {weatherCheck.order.map((index) => {
+            const candidate = result.candidates[index];
+            if (candidate === undefined) return null;
+            const weather = weatherCheck.weather?.[index];
+            return (
+              <Candidate
+                // A new route is a new card: its name and save message start afresh.
+                key={candidateKey(result.request, candidate, index)}
+                candidate={candidate}
+                {...(weather === undefined ? {} : { weather })}
+                request={result.request}
+                rank={index + 1}
+                selected={index === chosen}
+                onSelect={() => {
+                  setChosen(index);
+                  onSelect(shownCandidate(candidate, result.request));
+                }}
+                onSaved={onSaved}
+              />
+            );
+          })}
         </ol>
       )}
       {result &&
@@ -559,6 +569,7 @@ export function GeneratorCard({
 
 function Candidate({
   candidate,
+  weather,
   request,
   rank,
   selected,
@@ -566,6 +577,8 @@ function Candidate({
   onSaved,
 }: {
   candidate: RouteCandidate;
+  /** The weather check's finding, once checked. */
+  weather?: CandidateWeather;
   request: GeneratorRequest;
   rank: number;
   selected: boolean;
@@ -618,6 +631,7 @@ function Candidate({
         {' · '}
         {t(CommonKey.generatorScore, { score: Math.round(score.total) })}
       </span>
+      {weather !== undefined && <WeatherSummary weather={weather} />}
       {candidate.warnings.length > 0 && (
         <ul className="warnings">
           {candidate.warnings.map((warning, index) => (
@@ -651,6 +665,7 @@ function Candidate({
               <span className={saveMessage.error ? 'error' : 'muted'}> {saveMessage.text}</span>
             )}
           </form>
+          {weather !== undefined && <WeatherLegs weather={weather} />}
           <p>{tourDescription(candidate, topology, t)}</p>
           <p className="muted">
             {t(CommonKey.generatorScoreParts, {

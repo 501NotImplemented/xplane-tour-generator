@@ -24,6 +24,7 @@ import {
   type LegReportingPoints,
   type LegAirspaces,
   type MetarReports,
+  type TafReports,
   type Sight,
   type SourceSettings,
   type CatalogSettings,
@@ -128,6 +129,8 @@ export interface HttpServerServices {
   readonly printBooklet?: (tourId: string, language: string) => Promise<Buffer>;
   /** The latest METARs; absent: the endpoint answers 503. */
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
+  /** TAFs for the weather check; absent: the endpoint answers 503. */
+  readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
   /** Sights along a leg (Wikidata); absent: the endpoint answers 503. */
   readonly legSights?: (leg: SightsLeg, language: string) => Promise<Sight[]>;
   /** VFR reporting points of a leg (openAIP); absent: the endpoint answers 503. */
@@ -168,6 +171,9 @@ const AboutQuery = z.object({ language: z.string().min(1).max(MaxQueryLength).op
 const BookletParams = z.object({ id: z.string().min(1).max(MaxQueryLength) });
 const BookletBody = z.object({ language: z.string().min(1).max(MaxQueryLength) });
 const MaxMetarAirports = 10;
+/** A few candidates' airports at once. */
+const MaxTafAirports = 100;
+const MaxTafQueryLength = 1000;
 const MetarQuery = z.object({
   idents: z
     .string()
@@ -175,6 +181,15 @@ const MetarQuery = z.object({
     .max(MaxQueryLength)
     .transform((value) => [...new Set(value.split(',').filter((ident) => ident !== ''))])
     .pipe(z.array(z.string()).min(1).max(MaxMetarAirports)),
+});
+
+const TafQuery = z.object({
+  idents: z
+    .string()
+    .min(1)
+    .max(MaxTafQueryLength)
+    .transform((value) => [...new Set(value.split(',').filter((ident) => ident !== ''))])
+    .pipe(z.array(z.string()).min(1).max(MaxTafAirports)),
 });
 const LegQuery = z.object({
   from: z.string().min(1).max(MaxQueryLength),
@@ -445,6 +460,23 @@ export async function createHttpServer(services: HttpServerServices) {
       return reply
         .code(HttpStatus.serviceUnavailable)
         .send({ error: error instanceof Error ? error.message : 'booklet could not be printed' });
+    }
+  });
+
+  app.get(ApiPath.taf, async (request, reply) => {
+    const query = TafQuery.safeParse(request.query);
+    if (!query.success)
+      return reply.code(HttpStatus.badRequest).send({ error: query.error.issues });
+    if (services.tafs === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    const airports = query.data.idents
+      .map((ident) => services.airports.airport(ident))
+      .filter((airport) => airport !== undefined);
+    try {
+      return await services.tafs(airports);
+    } catch (error) {
+      services.logger.warn({ err: error }, 'TAF lookup failed');
+      return reply.code(HttpStatus.badGateway).send({ error: 'TAF lookup failed' });
     }
   });
 
