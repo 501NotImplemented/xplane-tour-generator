@@ -267,6 +267,8 @@ function toLegs(candidate: RouteCandidate, previous?: readonly TourLeg[]): TourL
       booklet: same?.booklet ?? null,
       // The same two airports: the IFR route still fits (section 22).
       ...(same?.ifr === undefined ? {} : { ifr: same.ifr }),
+      // Still the same two airports: still a positioning leg (section 22.1).
+      ...(same?.positioning === true ? { positioning: true } : {}),
     };
   });
 }
