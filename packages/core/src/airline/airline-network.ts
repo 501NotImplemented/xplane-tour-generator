@@ -5,7 +5,7 @@
  * date, so old and charter routes stay in; the network is narrowed to the
  * airline's hubs by default and the pilot unticks what they do not want.
  *
- * A route is an airport pair: A→B and B→A are one route.
+ * A route is an airport pair: A\u2192B and B\u2192A are one route.
  */
 import { greatCircleDistanceNm } from '../geo/great-circle';
 import { fitsAircraft } from '../generator/airport-suitability';
@@ -196,4 +196,39 @@ export function vrsRoutePaths(code: string): { readonly all: string; readonly sp
     all: `${base}-all.csv`,
     split: Array.from({ length: VrsSplitFiles }, (_, digit) => `${base}-${digit}.csv`),
   };
+}
+
+/** An airport ident in a pasted list: letters and digits, as X-Plane names fields. */
+const ListIdent = /^[A-Z0-9]{3,7}$/u;
+
+/**
+ * The pilot's own route list (plan, section 22.1, slice 4): one route per
+ * line, airports joined by "-", ",", ";", ">", "\u2192" or spaces; a line with
+ * more airports is a multi-stop route, each leg a route. Lines that are not
+ * airports (a CSV header, a note) are skipped and their numbers returned.
+ */
+export function parseRouteList(text: string): {
+  readonly routes: [string, string][];
+  readonly skippedLines: number[];
+} {
+  const routes: [string, string][] = [];
+  const skippedLines: number[] = [];
+  text.split(/\r?\n/u).forEach((line, index) => {
+    if (line.trim() === '' || line.trim().startsWith('#')) return;
+    const idents = line
+      .replace(/^\uFEFF/u, '')
+      .split(/[\s,;>\u2192-]+/u)
+      .map((part) => part.trim().toUpperCase())
+      .filter((part) => part !== '');
+    if (idents.length < MinRouteAirports || !idents.every((ident) => ListIdent.test(ident))) {
+      skippedLines.push(index + 1);
+      return;
+    }
+    for (let at = 1; at < idents.length; at += 1) {
+      const from = idents[at - 1] ?? '';
+      const to = idents[at] ?? '';
+      if (from !== to) routes.push([from, to]);
+    }
+  });
+  return { routes, skippedLines };
 }

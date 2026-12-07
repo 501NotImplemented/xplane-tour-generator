@@ -10,7 +10,7 @@
  * longer than the aircraft flies gets connecting stops. The plan is
  * deterministic: the same routes give the same chain.
  */
-import { greatCircleDistanceNm } from '../geo/great-circle';
+import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { fitsAircraft } from '../generator/airport-suitability';
 import type { AircraftClass } from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
@@ -35,7 +35,18 @@ export interface AirlineChain {
   readonly unknown: readonly (readonly [string, string])[];
   /** Positioning legs no connecting stops could bridge: the chain jumps there. */
   readonly jumps: number;
+  /** Out-and-backs: routes left out because they do not touch the hub. */
+  readonly skipped: readonly (readonly [string, string])[];
 }
+
+/** How the routes are flown (plan, section 22.1). */
+export const AirlineTourStyle = {
+  /** One chain, every route once, positioning legs where it breaks. */
+  chain: 'chain',
+  /** From the hub to each destination and back, as the airline flies them. */
+  outAndBack: 'out-and-back',
+} as const;
+export type AirlineTourStyle = (typeof AirlineTourStyle)[keyof typeof AirlineTourStyle];
 
 interface Edge {
   readonly a: string;
@@ -175,7 +186,9 @@ export function chainAirlineRoutes(
     }
     edges.push({ a, b, positioning: false });
   }
-  if (edges.length === 0) return { stops: [], routes: 0, positioning: 0, unknown, jumps: 0 };
+  if (edges.length === 0) {
+    return { stops: [], routes: 0, positioning: 0, unknown, jumps: 0, skipped: [] };
+  }
 
   const cache = new Map<string, number>();
   const distance = (a: string, b: string): number => {
@@ -274,6 +287,72 @@ export function chainAirlineRoutes(
     positioning: stops.filter((stop) => stop.positioning).length,
     unknown,
     jumps,
+    skipped: [],
+  };
+}
+
+/** The airport with the most routes; the first alphabetically on a tie. */
+export function busiestAirport(routes: readonly (readonly [string, string])[]): string | undefined {
+  const counts = new Map<string, number>();
+  for (const [a, b] of routes) {
+    counts.set(a.toUpperCase(), (counts.get(a.toUpperCase()) ?? 0) + 1);
+    counts.set(b.toUpperCase(), (counts.get(b.toUpperCase()) ?? 0) + 1);
+  }
+  return [...counts].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]))[0]?.[0];
+}
+
+/**
+ * Hub out-and-backs: from the hub to each destination and back, the
+ * destinations swept clockwise from north. Routes that do not touch the
+ * hub are left out (`skipped`).
+ */
+export function hubOutAndBacks(
+  routes: readonly (readonly [string, string])[],
+  options: {
+    readonly airport: (ident: string) => GeneratorAirport | undefined;
+    readonly hub: string;
+  },
+): AirlineChain {
+  const hub = options.hub.toUpperCase();
+  const home = options.airport(hub);
+  const unknown: (readonly [string, string])[] = [];
+  const skipped: (readonly [string, string])[] = [];
+  const destinations = new Map<string, GeneratorAirport>();
+  for (const [rawA, rawB] of routes) {
+    const a = rawA.toUpperCase();
+    const b = rawB.toUpperCase();
+    if (a === b) continue;
+    if (a !== hub && b !== hub) {
+      skipped.push([a, b]);
+      continue;
+    }
+    const other = a === hub ? b : a;
+    const airport = options.airport(other);
+    if (home === undefined || airport === undefined) {
+      unknown.push([a, b]);
+      continue;
+    }
+    destinations.set(other, airport);
+  }
+  if (home === undefined || destinations.size === 0) {
+    return { stops: [], routes: 0, positioning: 0, unknown, jumps: 0, skipped };
+  }
+  const order = [...destinations.values()].sort(
+    (x, y) =>
+      initialCourseTrue(home, x) - initialCourseTrue(home, y) || x.ident.localeCompare(y.ident),
+  );
+  const stops: AirlineChainStop[] = [{ ident: hub, positioning: false }];
+  for (const destination of order) {
+    stops.push({ ident: destination.ident, positioning: false });
+    stops.push({ ident: hub, positioning: false });
+  }
+  return {
+    stops,
+    routes: stops.length - 1,
+    positioning: 0,
+    unknown,
+    jumps: 0,
+    skipped,
   };
 }
 

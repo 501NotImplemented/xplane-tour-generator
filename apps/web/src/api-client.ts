@@ -128,6 +128,8 @@ export interface AirlineSource {
   readonly site: string;
   readonly license: string;
   readonly caveat: string;
+  /** OpenFlights' historic routes (2014). */
+  readonly historic: boolean;
 }
 
 export interface AirlineSearch {
@@ -213,7 +215,10 @@ export interface SeriesView {
 
 /** An airline tour to plan (TourApi.createAirlineTour). */
 export interface AirlineTourBody {
-  readonly code: string;
+  /** Absent: the pilot's own route list. */
+  readonly code?: string;
+  readonly historic?: boolean;
+  readonly style?: 'chain' | 'out-and-back';
   readonly aircraftClass: AircraftClassId;
   readonly routes: readonly (readonly [string, string])[];
   readonly start?: string;
@@ -229,6 +234,7 @@ export interface AirlineTourPreview {
   readonly positioning: number;
   readonly jumps: number;
   readonly unknown: readonly (readonly [string, string])[];
+  readonly skipped: readonly (readonly [string, string])[];
   readonly legs: number;
   readonly distanceNm: number;
   readonly flightMinutes: number;
@@ -635,14 +641,16 @@ export const api = {
   }> => send('POST', ApiPath.flyIn, { bases, request }),
 
   // Airline routes (plan, section 22.1).
-  airlines: async (query: string): Promise<AirlineSearch> =>
-    send('GET', `${ApiPath.airlines}?query=${encodeURIComponent(query)}`),
-  refreshAirlines: async (): Promise<AirlineSearch> => send('POST', ApiPath.airlinesRefresh, {}),
+  airlines: async (query: string, historic = false): Promise<AirlineSearch> =>
+    send('GET', `${ApiPath.airlines}?query=${encodeURIComponent(query)}&historic=${historic}`),
+  refreshAirlines: async (historic = false): Promise<AirlineSearch> =>
+    send('POST', ApiPath.airlinesRefresh, { historic }),
   airlineNetwork: async (request: {
     code: string;
     aircraftClass: AircraftClassId;
     hubsOnly: boolean;
     refresh?: boolean;
+    historic?: boolean;
   }): Promise<AirlineNetwork> => send('POST', ApiPath.airlineNetwork, request),
   airlineTourPreview: async (request: AirlineTourBody): Promise<AirlineTourPreview> =>
     send('POST', ApiPath.airlineTourPreview, request),

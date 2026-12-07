@@ -10,6 +10,7 @@ import path from 'node:path';
 import { z } from 'zod';
 import {
   AircraftClassId,
+  AirlineTourStyle,
   GrandStageBy,
   GrandTourFormat,
   GrandTourLimit,
@@ -70,9 +71,14 @@ export const GrandTourSchema = z.object({
   replans: z.number().int().nonnegative(),
   airline: z
     .object({
-      code: z.string().min(1),
+      // Empty: the pilot's own route list.
+      code: z.string(),
       name: z.string(),
       routes: z.array(z.tuple([z.string().min(1), z.string().min(1)])),
+      style: z
+        .enum(Object.values(AirlineTourStyle) as [AirlineTourStyle, ...AirlineTourStyle[]])
+        .exactOptional(),
+      hub: z.string().min(1).exactOptional(),
     })
     .exactOptional(),
 });

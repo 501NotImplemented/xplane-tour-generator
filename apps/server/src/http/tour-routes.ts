@@ -17,6 +17,7 @@ import {
   SearchAirlinesInput,
   AirlineNetworkInput,
   AirlineTourInput,
+  RefreshAirlinesInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -307,13 +308,14 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       (input) => api.searchAirlines(input),
     ),
   );
-  app.post(ApiPath.airlinesRefresh, async (_request, reply) => {
-    try {
-      return await api.refreshAirlines();
-    } catch (error) {
-      return sendError(reply, error);
-    }
-  });
+  app.post(
+    ApiPath.airlinesRefresh,
+    handle(
+      RefreshAirlinesInput,
+      (request) => request.body ?? {},
+      (input) => api.refreshAirlines(input),
+    ),
+  );
   app.post(
     ApiPath.airlineNetwork,
     handle(

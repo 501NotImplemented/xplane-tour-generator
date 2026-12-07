@@ -7,12 +7,17 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { strFromU8 } from 'fflate';
 import {
+  OpenFlightsSource,
   VrsSource,
+  openFlightsAirportIdents,
+  parseOpenFlightsAirlines,
+  parseOpenFlightsRoutes,
   parseVrsAirlines,
   parseVrsRoutes,
   vrsRoutePaths,
   type Airline,
   type AirlineFlight,
+  type HistoricAirline,
 } from '@xtour/core';
 import type { FetchBytes } from './catalog-client';
 
@@ -26,15 +31,19 @@ export const AirlineFile = {
   airlines: 'airlines.csv',
   meta: 'meta.json',
   routes: 'routes',
+  /** OpenFlights' files (historic airlines), as downloaded. */
+  historic: 'openflights',
 } as const;
 
 interface Meta {
   /** When the airline list was fetched; per airline, when its routes were. */
   readonly airlinesAt: string | null;
   readonly routesAt: Readonly<Record<string, string>>;
+  /** When OpenFlights' files were fetched (historic airlines). */
+  readonly historicAt?: string | null;
 }
 
-const EmptyMeta: Meta = { airlinesAt: null, routesAt: {} };
+const EmptyMeta: Meta = { airlinesAt: null, routesAt: {}, historicAt: null };
 
 async function readText(file: string): Promise<string | undefined> {
   try {
@@ -67,7 +76,11 @@ export class AirlineData {
     if (text === undefined) return EmptyMeta;
     try {
       const parsed = JSON.parse(text) as Partial<Meta>;
-      return { airlinesAt: parsed.airlinesAt ?? null, routesAt: parsed.routesAt ?? {} };
+      return {
+        airlinesAt: parsed.airlinesAt ?? null,
+        routesAt: parsed.routesAt ?? {},
+        historicAt: parsed.historicAt ?? null,
+      };
     } catch {
       return EmptyMeta;
     }
@@ -141,6 +154,53 @@ export class AirlineData {
     const meta = await this.meta();
     await this.saveMeta({ ...meta, routesAt: { ...meta.routesAt, [safeCode(code)]: fetchedAt } });
     return { fetchedAt, flights: parseVrsRoutes(text) };
+  }
+
+  /** Historic airlines (OpenFlights) as last fetched, and when; empty before the first download. */
+  async historicAirlines(): Promise<{
+    readonly fetchedAt: string | null;
+    readonly airlines: HistoricAirline[];
+  }> {
+    const meta = await this.meta();
+    const text = await readText(this.historicFile(OpenFlightsSource.airlines));
+    return {
+      fetchedAt: meta.historicAt ?? null,
+      airlines: text === undefined ? [] : parseOpenFlightsAirlines(text),
+    };
+  }
+
+  /** Downloads OpenFlights' airline, route and airport files again (a few megabytes). */
+  async refreshHistoric(): Promise<string> {
+    for (const file of [
+      OpenFlightsSource.airlines,
+      OpenFlightsSource.routes,
+      OpenFlightsSource.airports,
+    ]) {
+      const bytes = await this.fetchBytes(`${OpenFlightsSource.raw}${file}`, MaxRoutesBytes);
+      await writeAtomic(this.historicFile(file), strFromU8(bytes));
+    }
+    const fetchedAt = this.now().toISOString();
+    await this.saveMeta({ ...(await this.meta()), historicAt: fetchedAt });
+    return fetchedAt;
+  }
+
+  /** A historic airline's routes; undefined before the files are downloaded. */
+  async historicRoutes(
+    code: string,
+  ): Promise<{ readonly fetchedAt: string; readonly flights: AirlineFlight[] } | undefined> {
+    const { fetchedAt, airlines } = await this.historicAirlines();
+    const airline = airlines.find((entry) => entry.code === code.toUpperCase());
+    const routes = await readText(this.historicFile(OpenFlightsSource.routes));
+    const airports = await readText(this.historicFile(OpenFlightsSource.airports));
+    if (fetchedAt === null || airline === undefined || routes === undefined) return undefined;
+    return {
+      fetchedAt,
+      flights: parseOpenFlightsRoutes(routes, airline, openFlightsAirportIdents(airports ?? '')),
+    };
+  }
+
+  private historicFile(file: string): string {
+    return path.join(this.folder, AirlineFile.historic, file);
   }
 
   private routesFile(code: string): string {

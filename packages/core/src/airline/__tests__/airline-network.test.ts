@@ -6,6 +6,7 @@ import {
   airlineHubs,
   airlinePairs,
   airlineRoutes,
+  parseRouteList,
   parseVrsAirlines,
   parseVrsRoutes,
   vrsRoutePaths,
@@ -123,5 +124,28 @@ describe('airline networks from VRS standing-data', () => {
   it('names the files of an airline', () => {
     expect(vrsRoutePaths('LOT').all).toBe('routes/schema-01/L/LOT-all.csv');
     expect(vrsRoutePaths('AAL').split[3]).toBe('routes/schema-01/A/AAL-3.csv');
+  });
+});
+
+describe("the pilot's own route list", () => {
+  it('reads pairs and multi-stop lines, skipping a header and notes', () => {
+    const list = parseRouteList(
+      [
+        'From,To',
+        'epwa,EPKK',
+        'EPWA - EPGD - EPRZ',
+        '# summer',
+        '',
+        'EPWA → LKPR',
+        'nonsense',
+      ].join('\n'),
+    );
+    expect(list.routes).toEqual([
+      ['EPWA', 'EPKK'],
+      ['EPWA', 'EPGD'],
+      ['EPGD', 'EPRZ'],
+      ['EPWA', 'LKPR'],
+    ]);
+    expect(list.skippedLines).toEqual([1, 7]);
   });
 });
