@@ -5,6 +5,7 @@
  */
 import { z } from 'zod';
 import {
+  type CompanionLineStyle,
   MaxFindAirportsIdents,
   MaxFlightDescriptionBytes,
   MaxFlightPlanBytes,
@@ -72,8 +73,13 @@ export const CommandResultMessageSchema = z.object({
 });
 export type CommandResultMessage = z.infer<typeof CommandResultMessageSchema>;
 
+export const CompanionRequestMessageSchema = z.object({
+  type: z.literal(PluginMessageType.companionRequest),
+});
+
 /** Every message the plugin may send after its hello. */
 export const PluginToServerMessageSchema = z.discriminatedUnion('type', [
+  CompanionRequestMessageSchema,
   TelemetryMessageSchema,
   SimEventMessageSchema,
   AircraftMessageSchema,
@@ -84,6 +90,13 @@ export type PluginToServerMessage = z.infer<typeof PluginToServerMessageSchema>;
 export interface WelcomeMessage {
   readonly type: typeof PluginMessageType.welcome;
   readonly protocol: number;
+}
+
+/** server → plugin: what the companion window shows. */
+export interface CompanionMessage {
+  readonly type: typeof PluginMessageType.companion;
+  readonly title: string;
+  readonly lines: readonly { readonly text: string; readonly style: CompanionLineStyle }[];
 }
 
 export interface RejectedMessage {

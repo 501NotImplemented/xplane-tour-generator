@@ -8,7 +8,7 @@ function app() {
   let status: CompanionStatus = {
     enabled: false,
     running: false,
-    port: 47616,
+    port: 47617,
     urls: [],
     code: null,
     devices: 2,
