@@ -5,6 +5,7 @@
  * hands them to the SDK as tool input schemas, so a model sees the same
  * rules, with the descriptions below.
  */
+import { AircraftPerformanceSchema } from './aircraft-profile-library';
 import { z } from 'zod';
 import {
   AircraftClassId,
@@ -933,4 +934,30 @@ export const AirlineTourInput = z.object({
 export type AirlineTourInput = z.output<typeof AirlineTourInput>;
 
 export const EventIdInput = z.object({ id: TourId.describe("The pilot's own event") });
+
+/** A Little Navmap performance file's text, at most this long. */
+export const MaxLnmPerfLength = 200_000;
+const MaxFileNameLength = 260;
+
+export const ImportLnmPerfInput = z.object({
+  fileName: z
+    .string()
+    .trim()
+    .min(1)
+    .max(MaxFileNameLength)
+    .describe("The .lnmperf file's name, for the briefing"),
+  text: z.string().min(1).max(MaxLnmPerfLength).describe('The whole .lnmperf file (XML)'),
+});
+export type ImportLnmPerfInput = z.output<typeof ImportLnmPerfInput>;
+
+export const SaveAircraftProfileInput = z.object({
+  id: TourId.optional().describe('A profile to replace; absent: a new one'),
+  profile: AircraftPerformanceSchema.describe(
+    'Fuel in fuelUnit (lbs or gal) and per hour; speeds are true airspeed in knots; null: not known',
+  ),
+});
+export type SaveAircraftProfileInput = z.output<typeof SaveAircraftProfileInput>;
+
+export const AircraftProfileIdInput = z.object({ id: TourId.describe('An aircraft profile') });
+export type AircraftProfileIdInput = z.output<typeof AircraftProfileIdInput>;
 export type EventIdInput = z.output<typeof EventIdInput>;

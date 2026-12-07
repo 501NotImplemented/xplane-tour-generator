@@ -118,6 +118,12 @@ export const ApiPath = {
   flights: '/api/flights',
   flight: '/api/flights/:id',
   pilotHistory: '/api/pilot/history',
+  /** GET: the aircraft profiles; POST {id?, profile}: save one. */
+  aircraftProfiles: '/api/aircraft-profiles',
+  /** POST {fileName, text}: a Little Navmap performance file into a new profile. */
+  aircraftProfileImport: '/api/aircraft-profiles/import',
+  /** DELETE: remove one. */
+  aircraftProfile: '/api/aircraft-profiles/:id',
   /** GET: totals, places, groups, and the airline tours' progress. */
   pilotStatistics: '/api/pilot/statistics',
   /** GET: the companion's state; PUT {enabled}: turn it on or off. */

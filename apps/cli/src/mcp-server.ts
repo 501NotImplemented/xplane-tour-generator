@@ -51,6 +51,9 @@ import {
   type GenerateCandidatesResult,
   type HybridResult,
   type SeriesPreview,
+  SaveAircraftProfileInput,
+  AircraftProfileIdInput,
+  MaxLnmPerfLength,
   type TourApi,
 } from '@xtour/api';
 import {
@@ -606,6 +609,69 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       answerLater(async () =>
         save ? slimGrand(await api.createAirlineTour(input)) : api.previewAirlineTour(input),
       ),
+  );
+
+  server.registerTool(
+    ToolName.listAircraftProfiles,
+    {
+      title: 'List aircraft profiles',
+      description:
+        "The pilot's aircraft performance profiles for ferry flights (fuel in lbs or gal, " +
+        'speeds as true airspeed in knots), each with `missing`: what a ferry plan still needs ' +
+        '(usableFuel, cruiseSpeed, cruiseFuelFlow). Never fill a missing value yourself: ask ' +
+        'the pilot, then save_aircraft_profile.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(async () => api.listAircraftProfiles()),
+  );
+
+  server.registerTool(
+    ToolName.importAircraftProfile,
+    {
+      title: 'Import a Little Navmap performance file',
+      description:
+        "A new aircraft profile from one of the pilot's Little Navmap .lnmperf files (for " +
+        'example %APPDATA%\\ABarthel\\little_navmap_collected.lnmperf on Windows). Values ' +
+        'Little Navmap leaves at 0 stay missing.',
+      inputSchema: z.object({
+        file: z.string().min(1).describe('Path of the .lnmperf file'),
+      }),
+      annotations: writing,
+    },
+    ({ file }) =>
+      answerLater(async () => {
+        if ((await stat(file)).size > MaxLnmPerfLength)
+          throw new Error(`${file} is larger than a performance file.`);
+        return api.importLnmPerf({
+          fileName: path.basename(file),
+          text: await readFile(file, 'utf8'),
+        });
+      }),
+  );
+
+  server.registerTool(
+    ToolName.saveAircraftProfile,
+    {
+      title: 'Save an aircraft profile',
+      description:
+        'Saves a profile typed by the pilot, or replaces one (id). Only values the pilot gave ' +
+        'or that come from a source they named; null for anything not known.',
+      inputSchema: SaveAircraftProfileInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => api.saveAircraftProfile(input)),
+  );
+
+  server.registerTool(
+    ToolName.removeAircraftProfile,
+    {
+      title: 'Remove an aircraft profile',
+      description: 'Removes an aircraft profile for good (it is not moved to a trash).',
+      inputSchema: AircraftProfileIdInput,
+      annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: true },
+    },
+    (input) => answerLater(async () => api.removeAircraftProfile(input)),
   );
 
   server.registerTool(
