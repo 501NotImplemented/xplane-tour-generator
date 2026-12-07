@@ -25,6 +25,7 @@ import { generateRoutes } from '../generator/route-generator';
 import { seededRandom, weightedPick, type Random } from '../generator/seeded-random';
 import { SurpriseLimit } from '../generator/surprise.constants';
 import { SeriesLimit } from './series.constants';
+import type { LegRules, Tour } from '../tour/tour-types';
 import type { SeriesEntry, SeriesTemplate } from './series-types';
 
 export const SeriesErrorCode = {
@@ -228,4 +229,48 @@ export function planSeries(
     if (index >= from) entries.push(entry);
   }
   return entries;
+}
+
+/** A departure window by date belongs to one leg; one by time of day may be shared. */
+const DateTimeMark = 'T';
+
+/**
+ * A leg's rules as every leg of a series gets them (plan, section 13):
+ * its route string and a departure window by date stay with that leg.
+ * Null when nothing is left to share.
+ */
+export function sharedLegRules(rules: LegRules | null): LegRules | null {
+  if (rules === null) return null;
+  const shared: { -readonly [Key in keyof LegRules]: LegRules[Key] } = { ...rules };
+  delete shared.routeString;
+  const window = shared.departureWindow;
+  if (
+    window !== undefined &&
+    (window.from.includes(DateTimeMark) || window.to.includes(DateTimeMark))
+  ) {
+    delete shared.departureWindow;
+  }
+  return Object.keys(shared).length === 0 ? null : shared;
+}
+
+/**
+ * Every leg of the tour with the shared rules; a leg keeps its own route
+ * string. Null shared rules clear what a leg shared, the route string kept.
+ */
+export function withSharedLegRules(tour: Tour, shared: LegRules | null): Tour {
+  return {
+    ...tour,
+    legs: tour.legs.map((leg) => {
+      const own = leg.rules?.routeString;
+      const rules: LegRules | null =
+        shared === null
+          ? own === undefined
+            ? null
+            : { routeString: own }
+          : own === undefined
+            ? shared
+            : { ...shared, routeString: own };
+      return { ...leg, rules };
+    }),
+  };
 }

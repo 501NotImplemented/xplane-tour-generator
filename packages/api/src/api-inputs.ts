@@ -719,6 +719,14 @@ export type MoreSeriesInput = z.output<typeof MoreSeriesInput>;
 
 export const ApplySeriesRulesInput = SeriesIdInput.extend({
   tourId: TourId.describe('The tour of the series whose rules every tour gets'),
+  leg: z
+    .number()
+    .int()
+    .nonnegative()
+    .optional()
+    .describe(
+      "A leg of that tour (from 0) whose rules every leg of every tour gets, the legs' own route strings kept; absent: leg rules stay as they are",
+    ),
 });
 export type ApplySeriesRulesInput = z.output<typeof ApplySeriesRulesInput>;
 

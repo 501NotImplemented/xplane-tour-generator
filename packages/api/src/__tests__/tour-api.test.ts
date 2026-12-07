@@ -7,6 +7,7 @@ import {
   AircraftClassId,
   GrandStageBy,
   GrandTourExamples,
+  SeriesPresets,
   CheckCode,
   FlightRules,
   TourType,
@@ -1167,6 +1168,52 @@ describe('tour series', () => {
     expect(later.rules).toEqual(rules);
     await expect(
       api.applySeriesRules({ id: view.series.id, tourId: '00000000-0000-4000-8000-000000000000' }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badSeries });
+  });
+
+  it('takes every series preset as a template', () => {
+    for (const preset of SeriesPresets) {
+      expect(PreviewSeriesInput.safeParse({ ...preset.template, count: 2 }).success).toBe(true);
+    }
+  });
+
+  it("gives every leg the rules of one leg, each leg's route string kept", async () => {
+    const { api, library } = await withSeries();
+    const preview = await api.previewSeries(input);
+    const view = await api.createSeries({ template: preview.template, count: 4, indexes: [0, 1] });
+    const first = present(view.tours[0]).tourId;
+    const second = present(view.tours[1]).tourId;
+    const source = present(await library.get(present(first)));
+    const shared = { maxTouchdownFpm: 300, altitudeBand: { minFeet: 1000, maxFeet: 3000 } };
+    await library.update({
+      ...source,
+      legs: source.legs.map((leg, index) =>
+        index === 0 ? { ...leg, rules: { ...shared, routeString: 'DCT' } } : leg,
+      ),
+    });
+    const other = present(await library.get(present(second)));
+    await library.update({
+      ...other,
+      legs: other.legs.map((leg, index) =>
+        index === 1 ? { ...leg, rules: { routeString: 'OWN' } } : leg,
+      ),
+    });
+
+    const applied = await api.applySeriesRules({ id: view.series.id, tourId: first, leg: 0 });
+    expect(applied.series.template.legRules).toEqual(shared);
+    const ruled = present(await library.get(present(second)));
+    expect(ruled.legs.map((leg) => leg.rules)).toEqual(
+      ruled.legs.map((_, index) => (index === 1 ? { ...shared, routeString: 'OWN' } : shared)),
+    );
+    expect(present(await library.get(first)).legs[0]?.rules).toEqual({
+      ...shared,
+      routeString: 'DCT',
+    });
+    const added = await api.addToSeries({ id: view.series.id, count: 1, indexes: [4] });
+    const later = present(await library.get(present(added.tours.at(-1)).tourId));
+    expect(later.legs.every((leg) => leg.rules?.maxTouchdownFpm === 300)).toBe(true);
+    await expect(
+      api.applySeriesRules({ id: view.series.id, tourId: first, leg: 99 }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badSeries });
   });
 

@@ -10,6 +10,8 @@ import { customsHint } from './generator-form';
 import {
   AircraftClassId,
   CommonKey,
+  SeriesPresets,
+  type SeriesPreset,
   GeneratorLimit,
   RouteTopology,
   SeriesLimit,
@@ -30,7 +32,7 @@ import { errorText } from './error-text';
 import type { DrawnRoute } from './map/route-layers';
 import { drawnTour } from './tour-view';
 
-interface SeriesForm {
+export interface SeriesForm {
   readonly name: string;
   readonly country: string;
   readonly aircraftClass: AircraftClassId;
@@ -50,7 +52,7 @@ interface SeriesForm {
 
 const DefaultStops = 3;
 
-const EmptyForm: SeriesForm = {
+export const EmptyForm: SeriesForm = {
   name: '',
   country: '',
   aircraftClass: AircraftClassId.lightPiston,
@@ -79,7 +81,27 @@ const identsOf = (text: string): string[] =>
     .map((ident) => ident.trim().toUpperCase())
     .filter((ident) => ident !== '');
 
-function templateOf(form: SeriesForm): SeriesTemplateBody | undefined {
+/** The form as a built-in template fills it; `name` in the UI language. */
+export function presetForm(preset: SeriesPreset, name: string): Partial<SeriesForm> {
+  const { template } = preset;
+  return {
+    name,
+    country: template.countries[0] ?? '',
+    aircraftClass: template.aircraftClass,
+    topology: template.topology,
+    stops: template.stops,
+    base: 'base' in template ? template.base : '',
+    radiusNm: 'radiusNm' in template ? String(template.radiusNm) : '',
+    departures: template.departures.join(' '),
+    surface: 'stopSurface' in template ? template.stopSurface : '',
+    sceneryOnly: template.sceneryOnly,
+    clearCustoms: template.clearCustoms,
+    distinctStops: template.distinctStops,
+    skipVisited: template.skipVisited,
+  };
+}
+
+export function templateOf(form: SeriesForm): SeriesTemplateBody | undefined {
   const base = form.base.trim().toUpperCase();
   const radius = Number(form.radiusNm);
   const area = base !== '' && radius > 0;
@@ -130,6 +152,7 @@ export function SeriesCard({
   const [more, setMore] = useState<SeriesPreview>();
   const [moreCount, setMoreCount] = useState<number>(SeriesLimit.defaultTours);
   const [rulesFrom, setRulesFrom] = useState('');
+  const [legFrom, setLegFrom] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
 
@@ -283,7 +306,13 @@ export function SeriesCard({
           <p className="series-rules">
             <label title={t(CommonKey.seriesRulesHint)}>
               {t(CommonKey.seriesRulesFrom)}{' '}
-              <select value={rulesFrom} onChange={(event) => setRulesFrom(event.target.value)}>
+              <select
+                value={rulesFrom}
+                onChange={(event) => {
+                  setRulesFrom(event.target.value);
+                  setLegFrom('');
+                }}
+              >
                 <option value="">—</option>
                 {opened.tours
                   .filter((tour) => tour.status !== null)
@@ -292,6 +321,24 @@ export function SeriesCard({
                       {t(CommonKey.seriesTour, { number: tour.index + 1 })}
                     </option>
                   ))}
+              </select>
+            </label>{' '}
+            <label title={t(CommonKey.seriesLegRulesHint)}>
+              {t(CommonKey.seriesLegRulesFrom)}{' '}
+              <select
+                value={legFrom}
+                disabled={rulesFrom === ''}
+                onChange={(event) => setLegFrom(event.target.value)}
+              >
+                <option value="">—</option>
+                {Array.from(
+                  { length: opened.tours.find((tour) => tour.tourId === rulesFrom)?.legs ?? 0 },
+                  (_, index) => (
+                    <option key={index} value={index}>
+                      {t(CommonKey.seriesLeg, { number: index + 1 })}
+                    </option>
+                  ),
+                )}
               </select>
             </label>{' '}
             <button
@@ -304,8 +351,15 @@ export function SeriesCard({
                     action: t(CommonKey.seriesRulesApply),
                   });
                   if (!ok) return;
-                  open(await api.applySeriesRules(opened.series.id, rulesFrom));
+                  open(
+                    await api.applySeriesRules(
+                      opened.series.id,
+                      rulesFrom,
+                      legFrom === '' ? undefined : Number(legFrom),
+                    ),
+                  );
                   setRulesFrom('');
+                  setLegFrom('');
                   onToursChanged();
                 })
               }
@@ -314,6 +368,9 @@ export function SeriesCard({
             </button>
             {opened.series.template.rules !== undefined && (
               <span className="muted small"> {t(CommonKey.seriesRulesShared)}</span>
+            )}
+            {opened.series.template.legRules !== undefined && (
+              <span className="muted small"> {t(CommonKey.seriesLegRulesShared)}</span>
             )}
           </p>
           <p>
@@ -369,6 +426,24 @@ export function SeriesCard({
             });
           }}
         >
+          <label className="wide">
+            {t(CommonKey.seriesPreset)}{' '}
+            <select
+              value=""
+              onChange={(event) => {
+                const preset = SeriesPresets.find((item) => item.id === event.target.value);
+                if (preset !== undefined)
+                  update(presetForm(preset, t(`series.presets.${preset.id}`)));
+              }}
+            >
+              <option value="">—</option>
+              {SeriesPresets.map((preset) => (
+                <option key={preset.id} value={preset.id}>
+                  {t(`series.presets.${preset.id}`)}
+                </option>
+              ))}
+            </select>
+          </label>
           <label className="wide">
             {t(CommonKey.seriesName)}{' '}
             <input

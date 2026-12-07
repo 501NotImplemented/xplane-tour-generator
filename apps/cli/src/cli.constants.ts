@@ -39,6 +39,7 @@ export const ToolName = {
   moreSeries: 'more_series',
   addToSeries: 'add_to_series',
   applySeriesRules: 'apply_series_rules',
+  listSeriesPresets: 'list_series_presets',
   exportSeries: 'export_series',
   planIfrRoutes: 'plan_ifr_routes',
   clearIfrRoutes: 'clear_ifr_routes',

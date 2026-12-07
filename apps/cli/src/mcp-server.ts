@@ -52,6 +52,7 @@ import {
   PlanFileMaxBytes,
   TourLimit,
   type GeneratorAirport,
+  SeriesPresets,
   type GrandTourView,
   type RouteCandidate,
   type Tour,
@@ -494,6 +495,19 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.listSeriesPresets,
+    {
+      title: 'List series presets',
+      description:
+        'Series templates shipped with the application: pass one as preview_series input ' +
+        '(with a count), changing what the pilot wants changed.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answer(() => ({ presets: SeriesPresets })),
+  );
+
+  server.registerTool(
     ToolName.previewSeries,
     {
       title: 'Preview a tour series',
@@ -574,7 +588,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Apply rules to a series',
       description:
         'Gives every tour of the series the tour rules of one of its tours (tourId), and keeps ' +
-        'them for the tours added later. Leg rules are not copied.',
+        'them for the tours added later. With leg, the rules of that leg go to every leg of every ' +
+        'tour (each leg keeps its own route string), and to the tours added later too.',
       inputSchema: ApplySeriesRulesInput,
       annotations: writing,
     },
