@@ -1,0 +1,25 @@
+/** Locale keys of the companion page (common.json, `companion.*`). */
+export const CompanionKeys = [
+  'companion.title',
+  'companion.pairIntro',
+  'companion.code',
+  'companion.pair',
+  'companion.wrongCode',
+  'companion.noTour',
+  'companion.current',
+  'companion.next',
+  'companion.leg',
+  'companion.positioning',
+  'companion.to',
+  'companion.elevation',
+  'companion.runways',
+  'companion.alternates',
+  'companion.weather',
+  'companion.noWeather',
+  'companion.checklist',
+  'companion.flight',
+  'companion.allDone',
+  'companion.updated',
+  'companion.offline',
+] as const;
+export type CompanionKey = (typeof CompanionKeys)[number];

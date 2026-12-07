@@ -33,6 +33,11 @@ section becomes the notes of the GitHub release.
   downloaded when you ask.
 - Your own routes: paste a list or a CSV (one route per line, multi-stop
   lines too) and plan it as a tour, as a chain or as out-and-backs.
+- Companion: a read-only page for a tablet or phone on your home
+  network with the current and next leg, the destination's runways,
+  frequencies and weather, the alternates and the leg checklist. Off by
+  default; turn it on in Settings and pair the tablet with the code
+  shown there.
 
 ## 0.2.0
 
