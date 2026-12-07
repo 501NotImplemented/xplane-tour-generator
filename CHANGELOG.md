@@ -40,6 +40,9 @@ section becomes the notes of the GitHub release.
   into a route that is checked and scored like them, compared with the
   candidates it came from, and saved as a tour. Earlier runs of the
   session can be brought back from a list.
+- MCP tools `compose_hybrid`, `save_hybrid_tour`, `get_presets`,
+  `get_route_warnings`, `get_logbook_stats` and `authoring_guide`, and the
+  `xplane-tour-planning` skill for Claude Code.
 - "Check the frame rate" under the map legend: moves the map over the
   densest airports for about ten seconds and reports the frames a second
   against the target of 50.
