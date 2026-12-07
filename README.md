@@ -92,7 +92,7 @@ and library as the app. Nothing in the app needs an AI to work.
 
 ## Get it
 
-- Windows 11 and X-Plane 12.4 or newer.
+- Windows 11 and X-Plane 12.4.4 or newer.
 - Download the latest release from the
   [Releases page](https://github.com/501NotImplemented/xplane-tour-generator/releases),
   unzip it and run `XTourGenerator.exe`. The app lives in the tray and
