@@ -106,6 +106,8 @@ section becomes the notes of the GitHub release.
 
 ### Changed
 
+- The README describes what the application does for a pilot; building
+  from source moved to `docs/development.md`.
 - Ukrainian terms follow R. O. Hilchenko's English-Ukrainian dictionary of
   aviation terms: «аеродром», «льотна книжка», «ЗПС», «крейсерський
   ешелон» and others.
