@@ -12,6 +12,8 @@ export const ApiLimit = {
   /** Airlines a search returns at most. */
   maxAirlineResults: 30,
   maxAirlineCodeLength: 4,
+  /** Routes an airline tour flies at most. */
+  maxAirlineTourRoutes: 1000,
   /** Bases of one fly-in group: one tour each. */
   minFlyInBases: 2,
   maxFlyInBases: 10,

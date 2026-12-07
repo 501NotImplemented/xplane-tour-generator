@@ -6,17 +6,44 @@
  */
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AircraftClassId, CommonKey, type Airline } from '@xtour/core';
+import {
+  AircraftClassId,
+  AirlineTourDefaultPartLegs,
+  CommonKey,
+  GrandTourLimit,
+  type Airline,
+} from '@xtour/core';
 import { AircraftClassSelect } from './AircraftClassSelect';
-import { api, type AirlineNetwork, type AirlineSearch } from './api-client';
-import { GapKeys, drawnNetwork, routeKey, splitRoutes } from './airline-view';
+import {
+  api,
+  type AirlineNetwork,
+  type AirlineSearch,
+  type AirlineTourBody,
+  type AirlineTourPreview,
+} from './api-client';
+import {
+  GapKeys,
+  drawnNetwork,
+  routeKey,
+  splitRoutes,
+  startAirports,
+  tickedRoutes,
+} from './airline-view';
 import { errorText } from './error-text';
 import type { DrawnRoute } from './map/route-layers';
 
 /** Typing pauses this long before the search runs. */
 const SearchDelayMs = 200;
+const MinutesPerHour = 60;
 
-export function AirlineCard({ onShow }: { onShow: (route: DrawnRoute | undefined) => void }) {
+export function AirlineCard({
+  onShow,
+  onSaved,
+}: {
+  onShow: (route: DrawnRoute | undefined) => void;
+  /** An airline tour was saved as a grand tour: open it there. */
+  onSaved: (grandTourId: string) => void;
+}) {
   const { t, i18n } = useTranslation();
   const [search, setSearch] = useState<AirlineSearch>();
   const [query, setQuery] = useState('');
@@ -27,6 +54,10 @@ export function AirlineCard({ onShow }: { onShow: (route: DrawnRoute | undefined
   const [unticked, setUnticked] = useState<ReadonlySet<string>>(new Set());
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
+  const [start, setStart] = useState('');
+  const [partLegs, setPartLegs] = useState<number>(AirlineTourDefaultPartLegs);
+  const [preview, setPreview] = useState<AirlineTourPreview>();
+  const [saved, setSaved] = useState<{ id: string; parts: number }>();
 
   const run = async (work: () => Promise<void>): Promise<void> => {
     setBusy(true);
@@ -49,6 +80,8 @@ export function AirlineCard({ onShow }: { onShow: (route: DrawnRoute | undefined
 
   useEffect(() => {
     onShow(network === undefined ? undefined : drawnNetwork(network, unticked));
+    setPreview(undefined);
+    setSaved(undefined);
   }, [network, unticked, onShow]);
 
   const showRoutes = (refresh = false): Promise<void> =>
@@ -62,6 +95,7 @@ export function AirlineCard({ onShow }: { onShow: (route: DrawnRoute | undefined
       });
       setNetwork(next);
       setUnticked(new Set());
+      setStart(next.hubs[0] ?? '');
     });
 
   const toggle = (key: string): void =>
@@ -76,6 +110,15 @@ export function AirlineCard({ onShow }: { onShow: (route: DrawnRoute | undefined
     new Date(iso).toLocaleDateString(i18n.language, { dateStyle: 'medium' });
   const split = network === undefined ? undefined : splitRoutes(network.routes);
   const ticked = split?.flyable.filter((route) => !unticked.has(routeKey(route))).length ?? 0;
+  const routes = network === undefined ? [] : tickedRoutes(network.routes, unticked);
+  const starts = network === undefined ? [] : startAirports(routes, network.hubs);
+  const body = (): AirlineTourBody => ({
+    code: network?.airline.code ?? '',
+    aircraftClass,
+    routes,
+    partLegs,
+    ...(start !== '' && starts.includes(start) ? { start } : {}),
+  });
 
   return (
     <section className="card airlines">
@@ -209,6 +252,97 @@ export function AirlineCard({ onShow }: { onShow: (route: DrawnRoute | undefined
                 ))}
               </ul>
             </>
+          )}
+          {routes.length > 0 && (
+            <div className="airline-tour">
+              <h4>{t(CommonKey.airlinesTourTitle)}</h4>
+              <p className="muted small">{t(CommonKey.airlinesTourIntro)}</p>
+              <label>
+                {t(CommonKey.airlinesTourStart)}{' '}
+                <select
+                  value={starts.includes(start) ? start : ''}
+                  onChange={(change) => {
+                    setStart(change.target.value);
+                    setPreview(undefined);
+                  }}
+                >
+                  <option value="">{t(CommonKey.airlinesTourStartAny)}</option>
+                  {starts.map((ident) => (
+                    <option key={ident} value={ident}>
+                      {ident}
+                    </option>
+                  ))}
+                </select>
+              </label>{' '}
+              <label>
+                {t(CommonKey.airlinesTourPartLegs)}{' '}
+                <input
+                  type="number"
+                  min={GrandTourLimit.minStageLegs}
+                  max={GrandTourLimit.maxStageLegs}
+                  value={partLegs}
+                  onChange={(change) => {
+                    setPartLegs(Number(change.target.value));
+                    setPreview(undefined);
+                  }}
+                />
+              </label>{' '}
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() =>
+                  void run(async () => setPreview(await api.airlineTourPreview(body())))
+                }
+              >
+                {t(CommonKey.airlinesTourPreview)}
+              </button>{' '}
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() =>
+                  void run(async () => {
+                    const view = await api.createAirlineTour(body());
+                    setSaved({ id: view.grandTour.id, parts: view.grandTour.stages.length });
+                  })
+                }
+              >
+                {t(CommonKey.airlinesTourSave)}
+              </button>
+              {preview !== undefined && (
+                <div className="small">
+                  <p>
+                    {t(CommonKey.airlinesTourSummary, {
+                      routes: preview.routes,
+                      positioning: preview.positioning,
+                      parts: preview.stages.length,
+                      distance: Math.round(preview.distanceNm).toLocaleString(i18n.language),
+                      hours: Math.round(preview.flightMinutes / MinutesPerHour),
+                    })}{' '}
+                    {t(CommonKey.airlinesTourStarts, { ident: preview.stops[0]?.ident ?? '' })}
+                  </p>
+                  {preview.jumps > 0 && (
+                    <p className="error">
+                      {t(CommonKey.airlinesTourJumps, { count: preview.jumps })}
+                    </p>
+                  )}
+                  {preview.unknown.length > 0 && (
+                    <p className="muted">
+                      {t(CommonKey.airlinesTourUnknown, {
+                        routes: preview.unknown.map(([a, b]) => `${a}–${b}`).join(', '),
+                      })}
+                    </p>
+                  )}
+                </div>
+              )}
+              {saved !== undefined && (
+                <p className="small">
+                  {t(CommonKey.airlinesTourSaved, { count: saved.parts })}{' '}
+                  <button type="button" className="link" onClick={() => onSaved(saved.id)}>
+                    {t(CommonKey.airlinesTourOpen)}
+                  </button>
+                </p>
+              )}
+            </div>
           )}
           {split.gaps.length > 0 && (
             <details>

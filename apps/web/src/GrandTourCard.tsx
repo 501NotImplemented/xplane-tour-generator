@@ -124,8 +124,11 @@ export function GrandTourCard({
   drawing,
   onDrawing,
   onArea,
+  openId,
 }: {
   readonly onShow: (route: DrawnRoute | undefined) => void;
+  /** A grand tour saved elsewhere (an airline tour) to open; the list reloads. */
+  readonly openId?: string | undefined;
   readonly onOpenTour: (id: string) => void;
   /** Creating or replanning saves part tours; the tours list reloads. */
   readonly onToursChanged: () => void;
@@ -179,6 +182,15 @@ export function GrandTourCard({
     setOpened(view);
     onShow(drawnGrandTour(view));
   };
+
+  useEffect(() => {
+    if (openId === undefined) return;
+    void run(async () => {
+      open(await api.grandTour(openId));
+      await reload();
+    });
+    // Only a new id opens; run and open are new on every render.
+  }, [openId, reload]);
 
   const hours = (minutes: number) => Math.round(minutes / MinutesPerHour);
   const number = (value: number) => value.toLocaleString(i18n.language);

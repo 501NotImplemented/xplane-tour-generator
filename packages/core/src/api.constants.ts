@@ -95,6 +95,10 @@ export const ApiPath = {
   airlinesRefresh: '/api/airlines/refresh',
   /** POST: an airline's routes for an aircraft class (downloaded the first time). */
   airlineNetwork: '/api/airlines/network',
+  /** POST: what an airline tour of the given routes would be; nothing is saved. */
+  airlineTourPreview: '/api/airlines/tour/preview',
+  /** POST: the airline tour saved as a grand tour, its parts as tours. */
+  airlineTour: '/api/airlines/tour',
   series: '/api/series',
   seriesPreview: '/api/series/preview',
   seriesOne: '/api/series/:id',

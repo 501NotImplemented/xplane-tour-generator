@@ -211,10 +211,35 @@ export interface SeriesView {
   }[];
 }
 
+/** An airline tour to plan (TourApi.createAirlineTour). */
+export interface AirlineTourBody {
+  readonly code: string;
+  readonly aircraftClass: AircraftClassId;
+  readonly routes: readonly (readonly [string, string])[];
+  readonly start?: string;
+  readonly partLegs: number;
+}
+
+/** What an airline tour would be (TourApi.previewAirlineTour). */
+export interface AirlineTourPreview {
+  readonly airline: { readonly code: string; readonly name: string };
+  readonly stops: readonly { readonly ident: string; readonly positioning: boolean }[];
+  readonly stages: readonly unknown[];
+  readonly routes: number;
+  readonly positioning: number;
+  readonly jumps: number;
+  readonly unknown: readonly (readonly [string, string])[];
+  readonly legs: number;
+  readonly distanceNm: number;
+  readonly flightMinutes: number;
+}
+
 export interface GrandTourSummary {
   readonly id: string;
   readonly name: string;
   readonly countries: readonly string[];
+  /** An airline tour: the airline's name. */
+  readonly airline?: string;
   readonly targets: number;
   readonly stages: number;
   readonly updatedAt: string;
@@ -619,6 +644,10 @@ export const api = {
     hubsOnly: boolean;
     refresh?: boolean;
   }): Promise<AirlineNetwork> => send('POST', ApiPath.airlineNetwork, request),
+  airlineTourPreview: async (request: AirlineTourBody): Promise<AirlineTourPreview> =>
+    send('POST', ApiPath.airlineTourPreview, request),
+  createAirlineTour: async (request: AirlineTourBody): Promise<GrandTourView> =>
+    send('POST', ApiPath.airlineTour, request),
 
   // Tour series (plan, section 13).
   previewSeries: async (template: SeriesTemplateBody, count: number): Promise<SeriesPreview> =>

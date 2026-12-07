@@ -22,6 +22,7 @@ import type { AirportSource } from '../airport-source';
 import {
   AddEventInput,
   AirlineNetworkInput,
+  AirlineTourInput,
   PlanFlyInInput,
   ComposeHybridInput,
   GenerateCandidatesInput,
@@ -1565,6 +1566,57 @@ describe('airline routes', () => {
       }),
     );
     expect(all.routes).toHaveLength(7);
+  });
+
+  it('chains the routes into an airline tour with positioning legs, and plans the rest again', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-tour-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    let tick = 0;
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      now: () => new Date(now.getTime() + (tick += 1) * 1000),
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    const input = AirlineTourInput.parse({
+      code: 'grd',
+      aircraftClass: AircraftClassId.lightPiston,
+      routes: [
+        ['G55', 'G56'],
+        ['G55', 'G65'],
+        ['G55', 'G45'],
+        ['G45', 'G44'],
+        ['G00', 'G01'],
+        ['G55', 'XXXX'],
+      ],
+      start: 'G56',
+      partLegs: 3,
+    });
+    const preview = await api.previewAirlineTour(input);
+    expect(preview.airline).toEqual({ code: 'GRD', name: 'GRD' });
+    expect(preview.routes).toBe(5);
+    expect(preview.unknown).toEqual([['G55', 'XXXX']]);
+    expect(preview.stops[0]?.ident).toBe('G56');
+    expect(preview.positioning).toBeGreaterThan(0);
+    expect(preview.jumps).toBe(0);
+
+    const view = await api.createAirlineTour(input);
+    expect(view.grandTour.airline?.routes).toHaveLength(6);
+    expect(view.grandTour.name).toBe('GRD (GRD)');
+    expect(view.stages.length).toBe(Math.ceil(preview.legs / 3));
+    const tours = await Promise.all(
+      view.grandTour.stages.map(async (stage) => present(await library.get(stage.tourId))),
+    );
+    const legs = tours.flatMap((tour) => tour.legs);
+    expect(legs).toHaveLength(preview.legs);
+    expect(legs.filter((leg) => leg.positioning === true)).toHaveLength(preview.positioning);
+    expect((await api.listGrandTours()).grandTours[0]?.airline).toBe('GRD');
+
+    // Nothing flown yet: planned again from G00, every route still in.
+    const again = await api.replanGrandTour({ id: view.grandTour.id, from: 'G00' });
+    expect(again.grandTour.replans).toBe(1);
+    expect(again.grandTour.stages[0]?.idents[0]).toBe('G00');
   });
 
   it('says when the data cannot be downloaded', async () => {

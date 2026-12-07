@@ -1,7 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { CommonKey, RouteGap, type AirlineRoute } from '@xtour/core';
 import type { AirlineNetwork } from '../api-client';
-import { GapKeys, drawnNetwork, routeKey, splitRoutes } from '../airline-view';
+import {
+  GapKeys,
+  drawnNetwork,
+  routeKey,
+  splitRoutes,
+  startAirports,
+  tickedRoutes,
+} from '../airline-view';
 
 const route = (from: string, to: string, gap: AirlineRoute['gap'] = null): AirlineRoute => ({
   from,
@@ -49,5 +56,15 @@ describe('the Airlines section', () => {
     expect(drawn?.segments).toEqual([['EPKK', 'EPWA']]);
     expect(drawn?.airports.map((airport) => airport.ident).sort()).toEqual(['EPKK', 'EPWA']);
     expect(drawnNetwork(network, new Set(['EPGD-EPWA', 'EPKK-EPWA']))).toBeUndefined();
+  });
+
+  it('gives the ticked routes to the tour, and the hubs first as places to start', () => {
+    const routes = tickedRoutes(network.routes, new Set(['EPGD-EPWA']));
+    expect(routes).toEqual([['EPKK', 'EPWA']]);
+    expect(startAirports([...routes, ['EPGD', 'EPWA']], ['EPWA', 'EPRZ'])).toEqual([
+      'EPWA',
+      'EPGD',
+      'EPKK',
+    ]);
   });
 });

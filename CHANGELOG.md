@@ -17,6 +17,11 @@ section becomes the notes of the GitHub release.
   want. Routes come from VRS standing-data (CC0), downloaded only when
   you ask and labelled with their date. API `/api/airlines`, MCP tools
   `search_airlines`, `refresh_airlines`, `airline_network`.
+- Airline network tours: the routes you kept, chained so each leg leaves
+  where the last one landed, every route once; where the chain breaks, a
+  positioning leg, marked as such. Saved as a grand tour in parts of 8
+  legs (or your number), re-planned like any grand tour. API
+  `/api/airlines/tour`, MCP tool `plan_airline_tour`.
 
 ## 0.2.0
 

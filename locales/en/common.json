@@ -377,7 +377,9 @@
     "reverseName": "{{name}} (reverse)",
     "notReviewed": "not reviewed",
     "notReviewedHint": "Made by a tour series and not looked over by you yet: check the route, rules and briefing before you share it.",
-    "markReviewed": "Mark as reviewed"
+    "markReviewed": "Mark as reviewed",
+    "positioning": "Positioning leg",
+    "positioningHint": "Flown to reach the next route of the airline, not one of its routes."
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",
@@ -453,7 +455,20 @@
     "tickAll": "Tick all",
     "untickAll": "Untick all",
     "none": "No routes.",
-    "ticked": "{{count}} ticked"
+    "ticked": "{{count}} ticked",
+    "tourTitle": "Plan the tour",
+    "tourIntro": "Every ticked route once, in either direction, each leg leaving where the last one landed. Where the chain breaks, a positioning leg takes you to the next route; it is marked as such in the tour.",
+    "tourStart": "Start at",
+    "tourStartAny": "Wherever the chain begins",
+    "tourPartLegs": "Legs per part",
+    "tourPreview": "Preview",
+    "tourSave": "Save the tour",
+    "tourSummary": "{{routes}} routes, {{positioning}} positioning legs, {{parts}} parts · {{distance}} NM, about {{hours}} h in the air",
+    "tourStarts": "Starts at {{ident}}.",
+    "tourJumps": "{{count}} positioning legs are too long for this aircraft class and no stops bridge them: the tour jumps there.",
+    "tourUnknown": "Left out, an airport not in the database: {{routes}}",
+    "tourSaved": "Saved as a grand tour in {{count}} parts.",
+    "tourOpen": "Open it"
   },
   "shell": {
     "sections": "Sections",

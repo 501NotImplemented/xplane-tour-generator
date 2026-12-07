@@ -68,12 +68,21 @@ export const GrandTourSchema = z.object({
     z.object({ number: z.number().int().positive(), tourId: z.uuid(), idents: Idents }),
   ),
   replans: z.number().int().nonnegative(),
+  airline: z
+    .object({
+      code: z.string().min(1),
+      name: z.string(),
+      routes: z.array(z.tuple([z.string().min(1), z.string().min(1)])),
+    })
+    .exactOptional(),
 });
 
 export interface GrandTourSummary {
   readonly id: string;
   readonly name: string;
   readonly countries: readonly string[];
+  /** An airline tour: the airline's name. */
+  readonly airline?: string;
   readonly targets: number;
   readonly stages: number;
   readonly updatedAt: string;
@@ -108,6 +117,7 @@ export class GrandTourLibrary {
         id: tour.id,
         name: tour.name,
         countries: tour.request.countries,
+        ...(tour.airline === undefined ? {} : { airline: tour.airline.name }),
         targets: tour.targets.length,
         stages: tour.stages.length,
         updatedAt: tour.updatedAt,
