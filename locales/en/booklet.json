@@ -8,6 +8,7 @@
     "version": "Version {{version}}",
     "event": "Flying to",
     "eventArrival": "landing {{date}} UTC",
+    "eventProcedure": "arrival procedure",
     "eventPast": "the tour lands after the event: its details are not current",
     "legs": "Legs",
     "distance": "Distance, NM",

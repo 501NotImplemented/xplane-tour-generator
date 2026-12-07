@@ -135,6 +135,11 @@ const generatorFields = {
         .describe("The event's official website"),
       startDate: z.iso.date().describe('First day of the event, YYYY-MM-DD'),
       endDate: z.iso.date().describe('Last day of the event, YYYY-MM-DD'),
+      arrivalUrl: z
+        .url({ protocol: /^https?$/ })
+        .max(ApiLimit.maxUrlLength)
+        .optional()
+        .describe("The year's arrival procedure: a NOTAM or the organiser's arrival page"),
     })
     .refine(validEventDates, 'The event must not end before it starts.')
     .optional()
@@ -771,6 +776,11 @@ export const AddEventInput = z
       .nullable()
       .default(null)
       .describe("The event's official website"),
+    arrivalUrl: z
+      .url({ protocol: /^https?$/ })
+      .max(ApiLimit.maxUrlLength)
+      .optional()
+      .describe("The year's arrival procedure: a NOTAM or the organiser's arrival page"),
     recurrence: z
       .string()
       .trim()

@@ -332,6 +332,15 @@ export function GeneratorCard({
                 onChange={(event) => update({ eventUrl: event.target.value })}
               />
             </label>
+            <label>
+              {t(CommonKey.generatorEventArrival)}{' '}
+              <input
+                type="url"
+                placeholder="https://"
+                value={form.eventArrivalUrl}
+                onChange={(event) => update({ eventArrivalUrl: event.target.value })}
+              />
+            </label>
             <FlyInGroup form={form} />
           </details>
         )}

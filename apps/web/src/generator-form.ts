@@ -37,6 +37,8 @@ export interface GeneratorForm {
   readonly eventStart: string;
   readonly eventEnd: string;
   readonly eventUrl: string;
+  /** The year's arrival procedure, a link; '' when none. */
+  readonly eventArrivalUrl: string;
   /** Stops, or the number of spokes of a hub and spoke tour. */
   readonly stops: number;
   /** Hub and spoke: stops on each spoke. */
@@ -70,6 +72,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   eventStart: '',
   eventEnd: '',
   eventUrl: '',
+  eventArrivalUrl: '',
   stops: GeneratorLimit.defaultStops,
   spokeStops: GeneratorLimit.defaultSpokeStops,
   aircraftClass: AircraftClassId.lightPiston,
@@ -203,12 +206,14 @@ export function eventOf(form: GeneratorForm): { event?: TourEvent } {
   const name = form.eventName.trim();
   if (name === '' || form.eventStart === '' || form.eventEnd === '') return {};
   const url = form.eventUrl.trim();
+  const arrival = form.eventArrivalUrl.trim();
   return {
     event: {
       name,
       url: url === '' ? null : url,
       startDate: form.eventStart,
       endDate: form.eventEnd,
+      ...(arrival === '' ? {} : { arrivalUrl: arrival }),
     },
   };
 }
@@ -226,6 +231,7 @@ export function withCatalogEvent(form: GeneratorForm, event: CatalogEvent): Gene
     eventUrl: event.url ?? '',
     eventStart: event.startDate ?? '',
     eventEnd: event.endDate ?? '',
+    eventArrivalUrl: event.arrivalUrl ?? '',
   };
 }
 
@@ -271,6 +277,7 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     eventStart: request.event?.startDate ?? '',
     eventEnd: request.event?.endDate ?? '',
     eventUrl: request.event?.url ?? '',
+    eventArrivalUrl: request.event?.arrivalUrl ?? '',
     stops: request.stops,
     spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
     clearCustoms: request.clearCustoms ?? form.clearCustoms,

@@ -349,6 +349,9 @@ export function tourFromCandidate(
             url: request.event.url,
             startDate: request.event.startDate,
             endDate: request.event.endDate,
+            ...(request.event.arrivalUrl === undefined
+              ? {}
+              : { arrivalUrl: request.event.arrivalUrl }),
           },
     ...routeFigures(candidate),
     provenance: options.provenance,

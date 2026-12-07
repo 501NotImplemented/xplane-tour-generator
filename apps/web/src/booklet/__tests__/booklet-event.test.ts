@@ -23,6 +23,7 @@ describe('the event on the booklet cover', () => {
     expect(shown).toEqual({
       name: event.name,
       url: event.url,
+      arrivalUrl: null,
       days: '2027-07-26 – 2027-08-01',
       arriveAt: '2027-07-25T10:30:00Z',
       timing: EventTiming.before,
@@ -44,5 +45,15 @@ describe('the event on the booklet cover', () => {
       plannedAt: '2027-06-01T07:00:00Z',
     });
     expect(undated).toMatchObject({ days: '', arriveAt: '2027-06-01T07:00:00Z', timing: null });
+  });
+});
+
+describe('the arrival procedure on the cover', () => {
+  it('is the link the tour keeps', () => {
+    const arrivalUrl = 'https://example.org/notam.pdf';
+    expect(
+      bookletEvent({ event: { ...event, arrivalUrl }, legs, plannedAt: '2027-07-24T07:00:00Z' })
+        ?.arrivalUrl,
+    ).toBe(arrivalUrl);
   });
 });

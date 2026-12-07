@@ -251,6 +251,8 @@ export interface Tour {
     readonly url: string | null;
     readonly startDate?: string | undefined;
     readonly endDate?: string | undefined;
+    /** The year's arrival procedure, a link (TourEvent). */
+    readonly arrivalUrl?: string | undefined;
   } | null;
   readonly totals: {
     readonly totalNm: number;

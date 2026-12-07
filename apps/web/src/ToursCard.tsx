@@ -1322,6 +1322,14 @@ function EventLine({
         </a>
       )}
       {dated && ` · ${event.startDate} – ${event.endDate}`}
+      {event.arrivalUrl !== undefined && (
+        <>
+          {' · '}
+          <a href={event.arrivalUrl} target="_blank" rel="noreferrer">
+            {t(CommonKey.toursEventArrival)}
+          </a>
+        </>
+      )}
       {past && <span className="muted"> · {t(CommonKey.toursEventPast)}</span>}
     </p>
   );

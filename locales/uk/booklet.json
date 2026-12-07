@@ -7,6 +7,7 @@
     "subtitle": "{{aircraft}} · перший етап {{date}} UTC",
     "event": "Летимо на",
     "eventArrival": "посадка {{date}} UTC",
+    "eventProcedure": "процедура прильоту",
     "eventPast": "тур прилітає після події: її відомості вже не актуальні",
     "version": "Версія {{version}}",
     "legs": "Етапи",
