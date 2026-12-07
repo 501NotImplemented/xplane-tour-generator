@@ -57,6 +57,7 @@ import {
   httpFetchJson,
   oneAtATime,
   metarLookup,
+  tafLookup,
   type TestTourText,
 } from '@xtour/api';
 import {
@@ -442,6 +443,7 @@ async function main(): Promise<void> {
       logger,
     }),
     metars,
+    tafs: tafLookup(fetchJson),
     companion,
     legSights: legSightsLookup({
       fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),

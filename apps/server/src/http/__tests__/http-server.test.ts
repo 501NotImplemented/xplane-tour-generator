@@ -474,6 +474,21 @@ describe('HTTP server', () => {
     await server.close();
   });
 
+  it('gives the TAFs of known airports only, many at once', async () => {
+    const asked: string[][] = [];
+    const { server } = await createServer({
+      tafs: async (airports) => {
+        asked.push(airports.map((airport) => airport.ident));
+        return Object.fromEntries(airports.map((airport) => [airport.ident, null]));
+      },
+    });
+    const idents = ['UKKK', 'XXXX', ...Array.from({ length: 60 }, () => 'UKKK')].join(',');
+    const answer = await server.inject({ url: `${ApiPath.taf}?idents=${idents}`, headers });
+    expect(answer.json()).toEqual({ UKKK: null });
+    expect(asked).toEqual([['UKKK']]);
+    await server.close();
+  });
+
   it('looks up the sights and reporting points of a leg between known airports', async () => {
     const asked: string[] = [];
     const { server } = await createServer({
