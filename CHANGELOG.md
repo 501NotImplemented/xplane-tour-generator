@@ -8,6 +8,11 @@ section becomes the notes of the GitHub release.
 
 ### Added
 
+- Event catalog: 31 more fly-ins and airshows worldwide (Paris, Dubai,
+  Abbotsford, Cosford, Shuttleworth, Sanicole, Pardubice's Aviation Fair
+  at Hradec Králové, Triple Tree, Valdez, Buckeye, Omaka, the Blue Angels'
+  2027 shows and more), 18 of them with their 2027 dates as read on the
+  organisers' pages; each says whether it is an airshow or a fly-in.
 - An event's overflow airports: nearby airports that take its overflow
   traffic, given in Fly to an event (or kept with your own events), come
   first among the last leg's alternates.
