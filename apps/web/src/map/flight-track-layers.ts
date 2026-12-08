@@ -4,21 +4,30 @@
  * (`RuleResult.segment`), so a failed leg shows where it went wrong.
  */
 import type { GeoJSONSource, LngLatBoundsLike, Map as MapLibreMap } from 'maplibre-gl';
-import type { FeatureCollection, LineString } from 'geojson';
+import type { FeatureCollection, LineString, Point } from 'geojson';
 import {
   RuleOutcome,
   TrackPointField,
   type FlightRecord,
+  type ReplayPoint,
   type TrackPoint,
   type TrackSegment,
 } from '@xtour/core';
 import { MapColor, RouteStyle, TrackStyle } from './map.constants';
 
-export const TrackSourceId = { track: 'flight-track', broken: 'flight-track-broken' } as const;
+export const TrackSourceId = {
+  track: 'flight-track',
+  broken: 'flight-track-broken',
+  replay: 'flight-replay',
+} as const;
 /** A line needs two points. */
 const LinePoints = 2;
 
-export const TrackLayerId = { track: 'flight-track', broken: 'flight-track-broken' } as const;
+export const TrackLayerId = {
+  track: 'flight-track',
+  broken: 'flight-track-broken',
+  replay: 'flight-replay',
+} as const;
 
 export interface TrackFeatures {
   readonly track: FeatureCollection<LineString>;
@@ -115,6 +124,41 @@ export function addFlightTrackLayers(map: MapLibreMap): void {
     layout: { 'line-join': 'round', 'line-cap': 'round' },
     paint: { 'line-color': MapColor.track, 'line-width': TrackStyle.lineWidth },
   });
+  map.addLayer({
+    id: TrackLayerId.replay,
+    type: 'circle',
+    source: TrackSourceId.replay,
+    paint: {
+      'circle-radius': TrackStyle.replayRadius,
+      'circle-color': ['case', ['get', 'gap'], MapColor.replayGap, MapColor.replay],
+      'circle-stroke-color': MapColor.track,
+      'circle-stroke-width': TrackStyle.replayStrokeWidth,
+    },
+  });
+}
+
+/** The replay's aircraft as a map point; none when nothing is replayed. */
+export function replayFeatures(
+  point: ReplayPoint | undefined,
+): FeatureCollection<Point, { gap: boolean }> {
+  return {
+    type: 'FeatureCollection',
+    features:
+      point === undefined
+        ? []
+        : [
+            {
+              type: 'Feature',
+              geometry: { type: 'Point', coordinates: [point.longitude, point.latitude] },
+              properties: { gap: point.gap },
+            },
+          ],
+  };
+}
+
+/** Moves the replay's aircraft (or takes it away). */
+export function setReplayPoint(map: MapLibreMap, point: ReplayPoint | undefined): void {
+  map.getSource<GeoJSONSource>(TrackSourceId.replay)?.setData(replayFeatures(point));
 }
 
 /** Shows the flight (or clears it) and fits the view to its track. */

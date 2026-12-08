@@ -1928,3 +1928,19 @@ dialog.fly-leg label:not(.choice) {
 .timetable-doubt {
   background: color-mix(in srgb, var(--error, #c33) 12%, transparent);
 }
+
+/* Route Replay (Phase 10). */
+.flight-replay {
+  margin: 0.4rem 0;
+}
+
+.flight-replay-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.flight-replay-controls input[type='range'] {
+  flex: 1 1 10rem;
+}
