@@ -18,6 +18,7 @@ import { MapColor, RouteStyle, TrackStyle } from './map.constants';
 export const TrackSourceId = {
   track: 'flight-track',
   broken: 'flight-track-broken',
+  offRoute: 'flight-track-off-route',
   replay: 'flight-replay',
 } as const;
 /** A line needs two points. */
@@ -26,6 +27,7 @@ const LinePoints = 2;
 export const TrackLayerId = {
   track: 'flight-track',
   broken: 'flight-track-broken',
+  offRoute: 'flight-track-off-route',
   replay: 'flight-replay',
 } as const;
 
@@ -111,6 +113,13 @@ export function addFlightTrackLayers(map: MapLibreMap): void {
     map.addSource(id, { type: 'geojson', data: empty() });
   }
   map.addLayer({
+    id: TrackLayerId.offRoute,
+    type: 'line',
+    source: TrackSourceId.offRoute,
+    layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': MapColor.offRoute, 'line-width': TrackStyle.offRouteWidth },
+  });
+  map.addLayer({
     id: TrackLayerId.broken,
     type: 'line',
     source: TrackSourceId.broken,
@@ -154,6 +163,38 @@ export function replayFeatures(
             },
           ],
   };
+}
+
+/** The stretches of the track far off the route (Route Fidelity Score). */
+export function offRouteFeatures(
+  flight: FlightRecord | undefined,
+  segments: readonly TrackSegment[],
+): FeatureCollection<LineString> {
+  if (flight === undefined) return empty();
+  return {
+    type: 'FeatureCollection',
+    features: segments.flatMap((segment) => {
+      const points = segmentPoints(flight.track, segment);
+      return points.length < LinePoints
+        ? []
+        : [
+            {
+              type: 'Feature' as const,
+              geometry: { type: 'LineString' as const, coordinates: points.map(coordinate) },
+              properties: {},
+            },
+          ];
+    }),
+  };
+}
+
+/** Draws the stretches far off the route (or clears them). */
+export function setOffRoute(
+  map: MapLibreMap,
+  flight: FlightRecord | undefined,
+  segments: readonly TrackSegment[],
+): void {
+  map.getSource<GeoJSONSource>(TrackSourceId.offRoute)?.setData(offRouteFeatures(flight, segments));
 }
 
 /** Moves the replay's aircraft (or takes it away). */

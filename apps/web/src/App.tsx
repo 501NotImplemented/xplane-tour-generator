@@ -17,6 +17,7 @@ import {
   type LocalesResponse,
   type FlightRecord,
   type ReplayPoint,
+  type TrackSegment,
   type RecorderStatus,
   type XPlaneLinkStatus,
 } from '@xtour/core';
@@ -81,6 +82,7 @@ export function App() {
   // The recorded flight opened in Flights, drawn on the map while that section is shown.
   const [openFlight, setOpenFlight] = useState<FlightRecord>();
   const [replayPoint, setReplayPoint] = useState<ReplayPoint>();
+  const [offRoute, setOffRoute] = useState<readonly TrackSegment[]>([]);
   const [openTour, setOpenTour] = useState<string>();
   /** A grand tour saved in another section (an airline tour), to open in Grand tours. */
   const [openGrand, setOpenGrand] = useState<string>();
@@ -310,6 +312,7 @@ export function App() {
               lastFlightId={lastFlightId}
               onOpen={setOpenFlight}
               onReplay={setReplayPoint}
+              onOffRoute={setOffRoute}
             />,
           )}
           {panel(
@@ -347,6 +350,7 @@ export function App() {
               aircraft={aircraft}
               flight={section === Section.flights ? openFlight : undefined}
               replayPoint={section === Section.flights ? replayPoint : undefined}
+              offRoute={section === Section.flights ? offRoute : undefined}
               drawing={
                 section === Section.grand
                   ? {
