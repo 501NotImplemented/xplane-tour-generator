@@ -246,6 +246,8 @@ export interface AirlineTourBody {
   readonly name?: string;
   /** Where the routes come from (a timetable). */
   readonly source?: string;
+  /** A saved timetable: its legs leave on the days and at the times printed. */
+  readonly timetableId?: string;
 }
 
 /** A timetable as the pilot edits it: the record without its id and dates. */

@@ -427,7 +427,8 @@ export function TimetableCard({
             {check.findings.length === 0
               ? t(CommonKey.timetableAllGood)
               : t(CommonKey.timetableToCheck, { count: findings.size })}{' '}
-            {t(CommonKey.timetableRoutes, { count: check.routes.length })}
+            {t(CommonKey.timetableRoutes, { count: check.routes.length })}{' '}
+            {t(check.saved ? CommonKey.timetableTimesSaved : CommonKey.timetableTimesUnsaved)}
           </p>
           {check.routes.length > 0 && (
             <AirlineTourPlanner
@@ -438,6 +439,7 @@ export function TimetableCard({
               onSaved={onSaved}
               name={check.timetable.title}
               source={check.source}
+              timetableId={check.saved ? check.timetable.id : undefined}
             />
           )}
         </>

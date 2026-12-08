@@ -85,3 +85,4 @@ export * from './ferry/ferry-route';
 export * from './ferry/ferry-briefing';
 export * from './timetable/timetable';
 export * from './timetable/timetable-csv';
+export * from './timetable/timetable-schedule';
