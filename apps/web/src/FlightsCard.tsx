@@ -12,8 +12,10 @@ import {
   type FlightRecord,
   type FlightSummary,
   type ReplayPoint,
+  type TrackSegment,
 } from '@xtour/core';
 import { api } from './api-client';
+import { FlightFidelity } from './FlightFidelity';
 import { FlightReplay } from './FlightReplay';
 import { flightLegText, flightText, ruleText } from './flight-view';
 
@@ -23,9 +25,11 @@ export interface FlightsCardProps {
   readonly onOpen: (flight: FlightRecord | undefined) => void;
   /** The opened flight's replay position, for the map. */
   readonly onReplay: (point: ReplayPoint | undefined) => void;
+  /** The opened flight's stretches far off its route, for the map. */
+  readonly onOffRoute: (segments: readonly TrackSegment[]) => void;
 }
 
-export function FlightsCard({ lastFlightId, onOpen, onReplay }: FlightsCardProps) {
+export function FlightsCard({ lastFlightId, onOpen, onReplay, onOffRoute }: FlightsCardProps) {
   const { t } = useTranslation();
   const [flights, setFlights] = useState<FlightSummary[]>();
   const [open, setOpenFlight] = useState<FlightRecord>();
@@ -68,6 +72,7 @@ export function FlightsCard({ lastFlightId, onOpen, onReplay }: FlightsCardProps
               {flightLegText(flight, t)}
             </div>
             {open?.id === flight.id && <FlightReplay flight={open} onPoint={onReplay} />}
+            {open?.id === flight.id && <FlightFidelity flight={open} onOffRoute={onOffRoute} />}
             {open?.id === flight.id && open.validation !== null && (
               <ul className="rules">
                 {open.validation.rules.map((rule) => (

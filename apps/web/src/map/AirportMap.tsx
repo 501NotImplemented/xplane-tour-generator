@@ -33,6 +33,7 @@ import {
   type AreaOutline,
   type FlightRecord,
   type ReplayPoint,
+  type TrackSegment,
 } from '@xtour/core';
 import { api } from '../api-client';
 import { i18next } from '../i18n';
@@ -51,7 +52,12 @@ import { useLengthUnit } from '../length-unit';
 import { AirportInfoDetail, airportInfoElement } from './airport-info';
 import { MapLegend } from './MapLegend';
 import { addRouteLayers, setRoute } from './route-layers';
-import { addFlightTrackLayers, setFlightTrack, setReplayPoint } from './flight-track-layers';
+import {
+  addFlightTrackLayers,
+  setFlightTrack,
+  setOffRoute,
+  setReplayPoint,
+} from './flight-track-layers';
 import { addLegMarkLayers, setLegMarks } from './leg-mark-layers';
 import { useLegMarks } from './leg-marks';
 import type { DrawnRoute } from './route-layers';
@@ -79,6 +85,8 @@ export interface AirportMapProps {
   readonly flight?: FlightRecord | undefined;
   /** Where the replayed flight is (Route Replay); undefined: none. */
   readonly replayPoint?: ReplayPoint | undefined;
+  /** The flight's stretches far off its route (Route Fidelity Score). */
+  readonly offRoute?: readonly TrackSegment[] | undefined;
   /** An area drawn for a grand tour; while `active`, a click adds a corner. */
   readonly drawing?: AreaDrawing | undefined;
 }
@@ -105,6 +113,7 @@ export default function AirportMap({
   aircraft,
   flight,
   replayPoint,
+  offRoute,
   drawing,
 }: AirportMapProps) {
   const { t, i18n } = useTranslation();
@@ -207,6 +216,10 @@ export default function AirportMap({
   useEffect(() => {
     whenLoaded(mapRef.current, (map) => setReplayPoint(map, replayPoint));
   }, [replayPoint]);
+
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => setOffRoute(map, flight, offRoute ?? []));
+  }, [flight, offRoute]);
 
   const corners = drawing?.corners;
   const drawingActive = drawing?.active === true;

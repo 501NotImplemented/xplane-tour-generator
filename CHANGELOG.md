@@ -62,6 +62,13 @@ section becomes the notes of the GitHub release.
   300× or by dragging along it, with altitude, ground speed, airspeed and
   heading at each moment. Where the track has no data the replay says so,
   lists the gaps, and keeps the aircraft (grey) where it was last recorded.
+- Route Fidelity Score: a recorded flight that flew a tour leg gets a mark
+  out of 100 against the planned leg, part by part: distance off the route
+  line (as a great circle, mean and worst), waypoints passed within 2 NM,
+  the cruise altitude held longest against the IFR one, and the right
+  airports. Parts the leg cannot judge (speed, SID and STAR tracks) are
+  left out with the reason, not counted as zero; stretches more than 5 NM
+  off the route are orange on the map.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network

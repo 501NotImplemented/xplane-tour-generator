@@ -59,6 +59,7 @@ export const MapColor = {
   track: '#1f2933',
   brokenRule: '#d62828',
   replay: '#f4a261',
+  offRoute: '#f77f00',
   replayGap: '#adb5bd',
   /** What an opened leg passes (leg-mark-layers.ts). */
   controlledAirspace: '#2b6cb0',
@@ -107,6 +108,7 @@ export const LegMarkStyle = {
 export const TrackStyle = {
   lineWidth: 2,
   brokenWidth: 7,
+  offRouteWidth: 5,
   replayRadius: 7,
   replayStrokeWidth: 2,
 } as const;
