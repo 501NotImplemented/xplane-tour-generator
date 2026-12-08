@@ -522,6 +522,12 @@ const MovedNm = 1;
 const ChangedNm = 1;
 const NmPerDegree = 60;
 const MinutesPerHour = 60;
+/** A timetable an airline tour flies: its lines, clock and currency. */
+interface FlownTimetable {
+  readonly lines: readonly TimetableLine[];
+  readonly basis: TimeBasis;
+  readonly currency: string | null;
+}
 /** "2026-12-08" of an ISO instant. */
 const IsoDateLength = 10;
 const HalfTurnDegrees = 180;
@@ -1631,7 +1637,9 @@ export class TourApi {
       plan.stages,
       1,
       input.plannedAt ?? at,
-      timetable === undefined ? undefined : { lines: timetable.lines, basis: timetable.timeBasis },
+      timetable === undefined
+        ? undefined
+        : { lines: timetable.lines, basis: timetable.timeBasis, currency: timetable.currency },
     );
     // Routes to an airport not in the database cannot be flown, and out-and-backs
     // leave out routes away from the hub: neither is part of the network.
@@ -2179,7 +2187,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     plans: readonly GrandStagePlan[],
     firstNumber: number,
     plannedAt: string,
-    timetable?: { readonly lines: readonly TimetableLine[]; readonly basis: TimeBasis },
+    timetable?: FlownTimetable,
   ): Promise<GrandStage[]> {
     const aircraft = AircraftClasses[request.aircraftClass];
     // A timetable's parts follow on: each leaves when the last one has landed.
@@ -2231,11 +2239,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
    * The legs a timetable line flies leave on the days and at the times
    * printed; the others follow on after a turnaround (timetable-schedule.ts).
    */
-  private flyTimetable(
-    tour: Tour,
-    timetable: { readonly lines: readonly TimetableLine[]; readonly basis: TimeBasis },
-    ready: Date,
-  ): Tour {
+  private flyTimetable(tour: Tour, timetable: FlownTimetable, ready: Date): Tour {
     const byIdent = new Map(
       this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
     );
@@ -2248,14 +2252,26 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     );
     const legs = tour.legs.map((leg, index) => {
       const time = times[index];
-      return time === undefined
-        ? leg
-        : {
-            ...leg,
-            departAt: time.departAt.toISOString(),
-            arriveAt: time.arriveAt.toISOString(),
-            minutes: time.minutes,
-          };
+      if (time === undefined) return leg;
+      const line = time.line === undefined ? undefined : timetable.lines[time.line];
+      return {
+        ...leg,
+        departAt: time.departAt.toISOString(),
+        arriveAt: time.arriveAt.toISOString(),
+        minutes: time.minutes,
+        ...(line === undefined
+          ? {}
+          : {
+              timetable: {
+                flightNumber: line.flightNumber,
+                days: line.days,
+                departs: line.departs,
+                arrives: line.arrives,
+                fare: line.fare,
+                currency: line.fare === null ? null : timetable.currency,
+              },
+            }),
+      };
     });
     const days = new Set(legs.map((leg) => leg.departAt.slice(0, IsoDateLength))).size;
     return {

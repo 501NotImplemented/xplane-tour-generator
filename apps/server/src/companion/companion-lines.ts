@@ -55,6 +55,9 @@ function legLines(t: (key: CompanionKey) => string, title: string, leg: Companio
     },
   ];
   if (leg.positioning) lines.push({ text: t('companion.positioning'), style: 'warn' });
+  if (leg.timetable !== null) {
+    lines.push({ text: `${t('companion.timetable')}: ${leg.timetable}`, style: 'text' });
+  }
   lines.push({
     text: `${Math.round(leg.distanceNm)} NM · ${Math.round(leg.courseMagnetic)}${Degrees} · ${leg.minutes} min · ${zulu(leg.departAt)} -> ${zulu(leg.arriveAt)}`,
     style: 'text',

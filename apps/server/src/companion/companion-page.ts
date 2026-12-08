@@ -112,6 +112,7 @@ const CompanionScript = `'use strict';
   function leg(title, l) {
     add(app, el('h2', title + ' · ' + S['companion.leg'] + ' ' + (l.index + 1)));
     if (l.positioning) add(app, el('p', S['companion.positioning'], 'warn'));
+    if (l.timetable) add(app, el('p', S['companion.timetable'] + ': ' + l.timetable));
     add(app, el('p', Math.round(l.distanceNm) + ' NM · ' + Math.round(l.courseMagnetic) + '° · '
       + l.minutes + ' min · ' + time(l.departAt) + ' → ' + time(l.arriveAt), 'mono'));
     airport(app, l.to, S['companion.to']);

@@ -50,6 +50,9 @@ section becomes the notes of the GitHub release.
   arrival; positioning legs follow on after a turnaround. Moscow time is
   taken as UTC+3; a local time by the airport's longitude, as the app has
   no time zones. MCP `plan_airline_tour` with `timetableId` does the same.
+- The timetable flight on its leg: flight number, days, times and fare as
+  printed ("№ 105 · еж. · 7-45 – 9-15 · 12 руб."), under the leg in the
+  tour and on the companion page; kept when the tour is planned again.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network

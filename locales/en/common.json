@@ -380,7 +380,8 @@
     "notReviewedHint": "Made by a tour series and not looked over by you yet: check the route, rules and briefing before you share it.",
     "markReviewed": "Mark as reviewed",
     "positioning": "Positioning leg",
-    "positioningHint": "Flown to reach the next route of the airline, not one of its routes."
+    "positioningHint": "Flown to reach the next route of the airline, not one of its routes.",
+    "timetableFlight": "Timetable: {{flight}}"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",
@@ -1144,6 +1145,7 @@
     "next": "Next",
     "leg": "leg",
     "positioning": "Positioning leg",
+    "timetable": "Timetable",
     "to": "Destination",
     "elevation": "Elevation",
     "runways": "Runways",
