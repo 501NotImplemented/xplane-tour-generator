@@ -48,6 +48,7 @@ import {
   SaveFerryInput,
   ImportLnmPerfInput,
   AircraftProfileIdInput,
+  ImportTimetableInput,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { ApiPath, CoverFormat, CoverMediaType, PlanFileMaxBytes, TourLimit } from '@xtour/core';
@@ -347,6 +348,24 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
     ),
   );
   app.get(ApiPath.grandTours, async () => api.listGrandTours());
+  // Timetables read from pictures (plan, section 22.1).
+  app.get(ApiPath.timetables, async () => api.listTimetables());
+  app.post(
+    ApiPath.timetables,
+    handle(
+      ImportTimetableInput.extend({ save: z.boolean().default(false) }),
+      (request) => request.body,
+      (input) => api.importTimetable(input),
+    ),
+  );
+  app.get(
+    ApiPath.timetable,
+    handle(
+      z.object({ id: z.uuid() }),
+      (request) => request.params,
+      (input) => api.getTimetable(input),
+    ),
+  );
   // Aircraft performance profiles for ferry flights (Phase 9).
   app.get(ApiPath.aircraftProfiles, async () => api.listAircraftProfiles());
   app.post(

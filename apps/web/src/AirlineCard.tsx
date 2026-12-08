@@ -13,6 +13,7 @@ import { AircraftClassSelect } from './AircraftClassSelect';
 import { api, type AirlineNetwork, type AirlineSearch } from './api-client';
 import { GapKeys, drawnNetwork, routeKey, splitRoutes, tickedRoutes } from './airline-view';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
+import { TimetableCard } from './TimetableCard';
 import { errorText } from './error-text';
 import type { DrawnRoute } from './map/route-layers';
 
@@ -308,6 +309,7 @@ export function AirlineCard({
           />
         )}
       </details>
+      <TimetableCard aircraftClass={aircraftClass} onSaved={onSaved} />
     </section>
   );
 }
