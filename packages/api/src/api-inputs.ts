@@ -941,6 +941,12 @@ export const AirlineTourInput = z.object({
       'Where the routes come from, kept with the tour: the timetable read from a scan or a page ("Aerosvit timetable, summer 1998")',
     ),
   plannedAt: Instant.optional().describe('Departure of the first part, ISO 8601; default now'),
+  timetableId: z
+    .uuid()
+    .optional()
+    .describe(
+      'A saved timetable (list_timetables): its legs leave on the days and at the times printed, from plannedAt on',
+    ),
 });
 export type AirlineTourInput = z.output<typeof AirlineTourInput>;
 

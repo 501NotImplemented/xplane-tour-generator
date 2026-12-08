@@ -1017,6 +1017,8 @@ export const CommonKey = {
   timetableSave: 'timetable.save',
   timetableSaved: 'timetable.saved',
   timetableAllGood: 'timetable.allGood',
+  timetableTimesSaved: 'timetable.timesSaved',
+  timetableTimesUnsaved: 'timetable.timesUnsaved',
   timetableToCheck: 'timetable.toCheck',
   timetableRoutes: 'timetable.routes',
   timetableIssueUnread: 'timetable.issue.unread',

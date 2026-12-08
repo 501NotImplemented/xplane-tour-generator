@@ -156,6 +156,8 @@ import {
   type RequiredPerformance,
   checkTimetable,
   timetableRoutes,
+  timetableSchedule,
+  type TimeBasis,
   TimetableFormat,
   type Timetable,
   type TimetableFinding,
@@ -520,6 +522,8 @@ const MovedNm = 1;
 const ChangedNm = 1;
 const NmPerDegree = 60;
 const MinutesPerHour = 60;
+/** "2026-12-08" of an ISO instant. */
+const IsoDateLength = 10;
 const HalfTurnDegrees = 180;
 const Half = 0.5;
 const DegreesPerRadian = HalfTurnDegrees / Math.PI;
@@ -1614,7 +1618,21 @@ export class TourApi {
     const name = cleanText(
       input.name ?? (airline.code === '' ? airline.name : `${airline.name} (${airline.code})`),
     ).slice(0, GrandTourLimit.maxNameLength);
-    const stages = await this.saveStages(name, request, plan.stages, 1, input.plannedAt ?? at);
+    const timetable =
+      input.timetableId === undefined
+        ? undefined
+        : await this.options.timetables?.get(input.timetableId);
+    if (input.timetableId !== undefined && timetable === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No timetable ${input.timetableId}.`);
+    }
+    const stages = await this.saveStages(
+      name,
+      request,
+      plan.stages,
+      1,
+      input.plannedAt ?? at,
+      timetable === undefined ? undefined : { lines: timetable.lines, basis: timetable.timeBasis },
+    );
     // Routes to an airport not in the database cannot be flown, and out-and-backs
     // leave out routes away from the hub: neither is part of the network.
     const unknown = new Set([...plan.unknown, ...plan.skipped].map(([a, b]) => `${a}-${b}`));
@@ -2161,8 +2179,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     plans: readonly GrandStagePlan[],
     firstNumber: number,
     plannedAt: string,
+    timetable?: { readonly lines: readonly TimetableLine[]; readonly basis: TimeBasis },
   ): Promise<GrandStage[]> {
     const aircraft = AircraftClasses[request.aircraftClass];
+    // A timetable's parts follow on: each leaves when the last one has landed.
+    let ready = new Date(plannedAt);
     const last = firstNumber + plans.length - 1;
     const tag = name.slice(0, TourLimit.maxTagLength);
     const stages: GrandStage[] = [];
@@ -2189,7 +2210,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       });
       const routed = this.reroute(skeleton, idents, { added: idents });
       // An airline tour marks the legs that only reach the next route.
-      const tour = plan.stops.some((stop) => stop.positioning === true)
+      const marked = plan.stops.some((stop) => stop.positioning === true)
         ? {
             ...routed,
             legs: routed.legs.map((leg, legIndex) =>
@@ -2197,11 +2218,56 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
             ),
           }
         : routed;
+      const tour = timetable === undefined ? marked : this.flyTimetable(marked, timetable, ready);
+      ready = new Date(tour.legs.at(-1)?.arriveAt ?? tour.plannedAt);
       // Jets and turboprops get their IFR routes, when the navdata is there.
       await this.library().create(await this.ifrIfInstrument(tour));
       stages.push({ number, tourId: tour.id, idents });
     }
     return stages;
+  }
+
+  /**
+   * The legs a timetable line flies leave on the days and at the times
+   * printed; the others follow on after a turnaround (timetable-schedule.ts).
+   */
+  private flyTimetable(
+    tour: Tour,
+    timetable: { readonly lines: readonly TimetableLine[]; readonly basis: TimeBasis },
+    ready: Date,
+  ): Tour {
+    const byIdent = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const times = timetableSchedule(
+      tour.legs.map((leg) => ({ from: leg.from, to: leg.to, minutes: leg.minutes })),
+      timetable.lines,
+      timetable.basis,
+      ready,
+      (ident) => byIdent.get(ident)?.longitude,
+    );
+    const legs = tour.legs.map((leg, index) => {
+      const time = times[index];
+      return time === undefined
+        ? leg
+        : {
+            ...leg,
+            departAt: time.departAt.toISOString(),
+            arriveAt: time.arriveAt.toISOString(),
+            minutes: time.minutes,
+          };
+    });
+    const days = new Set(legs.map((leg) => leg.departAt.slice(0, IsoDateLength))).size;
+    return {
+      ...tour,
+      plannedAt: legs[0]?.departAt ?? tour.plannedAt,
+      legs,
+      totals: {
+        ...tour.totals,
+        flightMinutes: legs.reduce((sum, leg) => sum + leg.minutes, 0),
+        days: Math.max(days, 1),
+      },
+    };
   }
 
   private async grandView(grandTour: GrandTour): Promise<GrandTourView> {

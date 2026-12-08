@@ -1345,6 +1345,8 @@
     "save": "Save",
     "saved": "Saved: “{{title}}”.",
     "allGood": "Nothing to look at again.",
+    "timesSaved": "The legs it flies leave on the days and at the times printed.",
+    "timesUnsaved": "Save the timetable to fly it on the days and at the times printed.",
     "toCheck": "Lines to look at again: {{count}}.",
     "routes": "Routes: {{count}}.",
     "issue": {

@@ -44,6 +44,12 @@ section becomes the notes of the GitHub release.
   look at again, Save keeps the timetable, and its routes are planned as a
   tour named after it. CSV in and out to share a timetable or type it in a
   spreadsheet. API `/api/timetables`.
+- Timetable days and times: an airline tour made from a saved timetable
+  flies it as printed. A leg a timetable line flies leaves on the next day
+  that flight operates, at the printed time, and lands at the printed
+  arrival; positioning legs follow on after a turnaround. Moscow time is
+  taken as UTC+3; a local time by the airport's longitude, as the app has
+  no time zones. MCP `plan_airline_tour` with `timetableId` does the same.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network

@@ -121,8 +121,10 @@ cut) and wants to fly it:
 - **Plan** with `plan_airline_tour` without `code`: `timetableId` of the saved
   timetable (or the `routes` and the `source` that `import_timetable` gave): the routes, a `name`, and
   `source` saying which timetable it is ("Aerosvit timetable, summer 1998");
-  `save` false first, then true once the pilot agrees. The times are not used:
-  the tour is scheduled as usual; say so.
+  `save` false first, then true once the pilot agrees. With `timetableId` the
+  saved tour flies the printed days and times (from `plannedAt` on; local
+  times by the airport's longitude, Moscow time UTC+3); the preview and a tour
+  from `routes` alone keep the usual schedule. Say which.
 - **Their own pictures only.** Read what the pilot shows you; never download
   timetable scans from archives for them.
 

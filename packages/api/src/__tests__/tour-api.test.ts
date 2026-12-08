@@ -37,6 +37,7 @@ import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
+import { ImportTimetableInput, TimetableLibrary } from '../timetable-library';
 import { EventFile, EventLibrary } from '../event-library';
 import { AirlineData } from '../airline-data';
 import { testNavdata } from './navdata-fixture';
@@ -1705,6 +1706,60 @@ describe('airline routes', () => {
     expect(view.stages.map((stage) => stage.idents)).toEqual([['G55', 'G65', 'G55', 'G56', 'G55']]);
     const again = await api.replanGrandTour({ id: view.grandTour.id, from: 'G00' });
     expect(again.grandTour.stages[0]?.idents[0]).toBe('G55');
+  });
+
+  it('flies a saved timetable on the days and at the times printed', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-timetable-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const timetables = new TimetableLibrary(directory);
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      timetables,
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    const imported = await api.importTimetable({
+      ...ImportTimetableInput.parse({
+        title: 'Board',
+        timeBasis: 'moscow',
+        layout: 'airport-board',
+        origin: { city: 'Fifty-six', ident: 'G56' },
+        lines: [
+          { to: 'Fifty-five', toIdent: 'G55', days: '1, 3, 5', departs: '9-00', arrives: '10-00' },
+        ],
+      }),
+      save: true,
+    });
+    // Tuesday 15 June 2027, 06:00 UTC: the next flight is Wednesday, 09:00 Moscow time.
+    const view = await api.createAirlineTour(
+      AirlineTourInput.parse({
+        aircraftClass: AircraftClassId.lightPiston,
+        routes: imported.routes,
+        start: 'G56',
+        plannedAt: now.toISOString(),
+        timetableId: imported.timetable.id,
+      }),
+    );
+    const tour = present(await library.get(present(view.grandTour.stages[0]).tourId));
+    expect(tour.legs[0]).toMatchObject({
+      from: 'G56',
+      to: 'G55',
+      departAt: '2027-06-16T06:00:00.000Z',
+      arriveAt: '2027-06-16T07:00:00.000Z',
+      minutes: 60,
+    });
+    expect(tour.plannedAt).toBe('2027-06-16T06:00:00.000Z');
+    await expect(
+      api.createAirlineTour(
+        AirlineTourInput.parse({
+          aircraftClass: AircraftClassId.lightPiston,
+          routes: imported.routes,
+          timetableId: '00000000-0000-4000-8000-000000000999',
+        }),
+      ),
+    ).rejects.toThrow(/timetable/i);
   });
 
   it('gives historic airlines from OpenFlights, airports turned into ICAO idents', async () => {

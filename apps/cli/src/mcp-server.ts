@@ -651,12 +651,10 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         ' A timetable the pilot shows as a picture (a scan or a newspaper cut): read it, show the pilot the flights read, find each city\'s airport of that time with search_airports, then {"aircraftClass":"jet","routes":[["UKBB","EGLL"]],"name":"Aerosvit 1998","source":"Aerosvit timetable, summer 1998","save":false}, no code.',
       inputSchema: AirlineTourInput.extend({
         routes: AirlineTourInput.shape.routes.optional(),
-        timetableId: z
-          .uuid()
-          .optional()
-          .describe(
-            'A saved timetable (list_timetables): its routes and its source, instead of routes',
-          ),
+        timetableId: AirlineTourInput.shape.timetableId.describe(
+          'A saved timetable (list_timetables): its routes and its source, instead of routes; ' +
+            'the legs it flies leave on the days and at the times printed',
+        ),
         save: z.boolean().default(true).describe('Save it; false: only show the plan'),
       }),
       annotations: { ...writing, idempotentHint: false, openWorldHint: false },
@@ -670,7 +668,12 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
           throw new Error('Give the routes, or a timetableId whose lines name airports.');
         }
         const source = rest.source ?? fromTimetable?.source;
-        const input = { ...rest, routes: [...picked], ...(source === undefined ? {} : { source }) };
+        const input = {
+          ...rest,
+          routes: [...picked],
+          ...(source === undefined ? {} : { source }),
+          ...(timetableId === undefined ? {} : { timetableId }),
+        };
         return save ? slimGrand(await api.createAirlineTour(input)) : api.previewAirlineTour(input);
       }),
   );
