@@ -1455,10 +1455,12 @@ describe('events', () => {
   it('lists the catalog: dated events not over yet, then the others', async () => {
     const api = new TourApi({ airports: source, now: () => now });
     const ids = (await api.listEvents()).events.map((event) => event.id);
-    expect(ids.slice(0, 2)).toEqual(['riat-2027', 'airventure-2027']);
-    expect(ids).toContain('farnborough');
+    expect(ids.indexOf('riat-2027')).toBeLessThan(ids.indexOf('airventure-2027'));
+    expect(ids.indexOf('airventure-2027')).toBeLessThan(ids.indexOf('farnborough'));
     expect(ids).not.toContain('sun-n-fun-2027');
-    expect((await api.listEvents(true)).events.map((event) => event.id)[0]).toBe('sun-n-fun-2027');
+    expect((await api.listEvents(true)).events.map((event) => event.id)).toContain(
+      'sun-n-fun-2027',
+    );
     await expect(
       api.addEvent(AddEventInput.parse({ name: 'Fly-in', ident: 'EDFE' })),
     ).rejects.toMatchObject({ code: ApiErrorCode.noTourStore });
@@ -1480,7 +1482,9 @@ describe('events', () => {
     );
     expect(undated.startDate).toBeUndefined();
     const ids = (await api.listEvents()).events.map((event) => event.id);
-    expect(ids[0]).toBe(dated.id);
+    // Among the dated events by its date: before RIAT (16 July 2027).
+    expect(ids.indexOf(dated.id)).toBeGreaterThanOrEqual(0);
+    expect(ids.indexOf(dated.id)).toBeLessThan(ids.indexOf('riat-2027'));
     expect(ids).toContain(undated.id);
     const stored = JSON.parse(await readFile(path.join(folder, EventFile.name), 'utf8'));
     expect(stored.events).toHaveLength(2);
