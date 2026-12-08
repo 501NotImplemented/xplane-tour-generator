@@ -99,6 +99,8 @@ export interface TimetableFlight {
   readonly departs: string | null;
   readonly arrives: string | null;
   readonly fare: string | null;
+  /** The aircraft type as printed; absent in tours made before it was kept. */
+  readonly aircraft?: string | null;
   /** The timetable's currency ("rub."); null: not printed. */
   readonly currency: string | null;
 }

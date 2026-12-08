@@ -22,6 +22,8 @@ export const TimetableLimit = {
   maxLines: 500,
   maxText: 200,
   maxShortText: 40,
+  minStops: 2,
+  maxStops: 20,
 } as const;
 
 const text = z.string().trim().min(1).max(TimetableLimit.maxText);
@@ -41,6 +43,10 @@ export const TimetableLineSchema = z.object({
   fromIdent: ident.nullable().describe('The airport the departure city was matched to; null: none'),
   toIdent: ident.nullable().describe('The airport the arrival city was matched to; null: none'),
   flightNumber: short.nullable(),
+  aircraft: short
+    .nullable()
+    .default(null)
+    .describe('The aircraft type as printed ("Ил-18"); null: not printed'),
   days: short.nullable().describe('As printed: "еж.", "1,3,5,7", "x6", "Mo-Fr"'),
   departs: short.nullable().describe('As printed: "15-45", "3:45 PM"'),
   arrives: short.nullable(),
@@ -122,7 +128,9 @@ export const ImportTimetableInput = z.object({
     .describe('local, moscow, or unknown: ask the pilot when the timetable does not say'),
   currency: short.nullable().default(null),
   layout: values(TimetableLayout).describe(
-    'airport-board: one airport, the origin in the heading; advert: routes, no times',
+    'airport-board: one airport, the origin in the heading; advert: routes, no times; ' +
+      'system: an airline system timetable (city pairs, multi-stop flights); flight: one ' +
+      "flight number's stops down the page; text: pasted tables, CSV, a PDF's text",
   ),
   pictureName: text.nullable().default(null).describe("The picture's file name, if known"),
   origin: z
@@ -135,6 +143,7 @@ export const ImportTimetableInput = z.object({
         from: text.optional(),
         fromIdent: ident.nullable().optional(),
         flightNumber: short.nullable().default(null),
+        aircraft: short.nullable().default(null),
         days: short.nullable().default(null),
         departs: short.nullable().default(null),
         arrives: short.nullable().default(null),
@@ -143,7 +152,40 @@ export const ImportTimetableInput = z.object({
         reading: values(LineReading).default(LineReading.sure),
       }),
     )
-    .min(1)
-    .max(TimetableLimit.maxLines),
+    .max(TimetableLimit.maxLines)
+    .default([]),
+  flights: z
+    .array(
+      z.object({
+        flightNumber: short.nullable().default(null),
+        aircraft: short.nullable().default(null),
+        days: short.nullable().default(null),
+        remarks: text.nullable().default(null),
+        reading: values(LineReading).default(LineReading.sure),
+        stops: z
+          .array(
+            z.object({
+              city: text.describe('As printed'),
+              ident: ident.nullable().describe('The airport matched; null: none yet'),
+              arrives: short
+                .nullable()
+                .default(null)
+                .describe('Arrival there; null at the first stop'),
+              departs: short
+                .nullable()
+                .default(null)
+                .describe('Departure from there; null at the last'),
+            }),
+          )
+          .min(TimetableLimit.minStops)
+          .max(TimetableLimit.maxStops),
+      }),
+    )
+    .max(TimetableLimit.maxLines)
+    .default([])
+    .describe(
+      "Multi-stop flights (system timetables, a flight's route down the page): each flight its " +
+        'stops in order; every leg becomes a line with the same flight number',
+    ),
 });
 export type ImportTimetableInput = z.output<typeof ImportTimetableInput>;

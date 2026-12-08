@@ -46,6 +46,7 @@ export const lvivLines: readonly TimetableLine[] = rows.map(
     fromIdent: 'UKLL',
     toIdent,
     flightNumber: null,
+    aircraft: null,
     days,
     departs,
     arrives,

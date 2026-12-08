@@ -19,6 +19,7 @@ export const TimetableCsvColumns = [
   'fare',
   'remarks',
   'reading',
+  'aircraft',
 ] as const;
 
 const Readings = new Set<string>(Object.values(LineReading));
@@ -44,6 +45,7 @@ export function timetableCsv(lines: readonly TimetableLine[]): string {
       line.fare,
       line.remarks,
       line.reading,
+      line.aircraft,
     ]
       .map(csvField)
       .join(','),
@@ -66,7 +68,10 @@ export function parseTimetableCsv(text: string): {
     .split(/\r?\n/u)
     .forEach((row, index) => {
       if (row.trim() === '') return;
-      const fields = csvFields(row).map((field) => field.trim());
+      // A table pasted from a spreadsheet: tab-separated.
+      const fields = (row.includes('\t') ? row.split('\t') : csvFields(row)).map((field) =>
+        field.trim(),
+      );
       if (index === 0 && fields[0]?.toLowerCase() === TimetableCsvColumns[0]) return;
       const field = (column: number): string | null => {
         const value = fields[column] ?? '';
@@ -99,6 +104,7 @@ export function parseTimetableCsv(text: string): {
         departs: field(TimetableCsvColumns.indexOf('departs')),
         arrives: field(TimetableCsvColumns.indexOf('arrives')),
         fare: field(TimetableCsvColumns.indexOf('fare')),
+        aircraft: field(TimetableCsvColumns.indexOf('aircraft')),
         remarks: field(TimetableCsvColumns.indexOf('remarks')),
         reading:
           reading !== null && Readings.has(reading) ? (reading as LineReading) : LineReading.sure,

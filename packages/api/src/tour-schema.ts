@@ -173,6 +173,7 @@ const Leg = z.object({
       departs: TimetableText.nullable(),
       arrives: TimetableText.nullable(),
       fare: TimetableText.nullable(),
+      aircraft: TimetableText.nullable().exactOptional(),
       currency: TimetableText.nullable(),
     })
     .exactOptional(),

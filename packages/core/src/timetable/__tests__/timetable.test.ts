@@ -3,6 +3,7 @@ import {
   LineReading,
   TimetableIssue,
   checkTimetable,
+  flightLines,
   parseDays,
   parseTime,
   timetableRoutes,
@@ -93,5 +94,41 @@ describe('checking a timetable read from a picture', () => {
         { ...line(9), reading: LineReading.unread },
       ]),
     ).toEqual([['UKLL', 'UUWW']]);
+  });
+
+  it('turns a multi-stop flight into a line for each leg, same flight number', () => {
+    const lines = flightLines({
+      flightNumber: '33',
+      aircraft: 'Ил-18',
+      days: 'еж.',
+      remarks: null,
+      reading: LineReading.sure,
+      stops: [
+        { city: 'Львов', ident: 'UKLL', arrives: null, departs: '7-45' },
+        { city: 'Киев', ident: 'UKKK', arrives: '9-15', departs: '10-05' },
+        { city: 'Москва', ident: 'UUWW', arrives: '12-00', departs: null },
+      ],
+    });
+    expect(lines).toEqual([
+      expect.objectContaining({
+        fromIdent: 'UKLL',
+        toIdent: 'UKKK',
+        flightNumber: '33',
+        aircraft: 'Ил-18',
+        departs: '7-45',
+        arrives: '9-15',
+        fare: null,
+      }),
+      expect.objectContaining({
+        fromIdent: 'UKKK',
+        toIdent: 'UUWW',
+        departs: '10-05',
+        arrives: '12-00',
+      }),
+    ]);
+    expect(timetableRoutes(lines)).toEqual([
+      ['UKLL', 'UKKK'],
+      ['UKKK', 'UUWW'],
+    ]);
   });
 });
