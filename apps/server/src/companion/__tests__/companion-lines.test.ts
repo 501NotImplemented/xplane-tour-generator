@@ -36,6 +36,7 @@ const state = (overrides: Partial<CompanionState> = {}): CompanionState => ({
   current: leg,
   next: null,
   metar: null,
+  liveRules: [],
   checklist: [
     { index: 0, from: 'EDFE', to: 'EDFM', outcome: 'completed' },
     { index: 1, from: 'EDFM', to: 'EDFZ', outcome: null },
@@ -69,6 +70,26 @@ describe('the companion window text', () => {
       '<checklist>',
       '[x] 1. EDFE -> EDFM',
       '[ ] 2. EDFM -> EDFZ',
+    ]);
+  });
+
+  it('gives the rules checked on the flight so far', () => {
+    const view = companionLines(
+      state({
+        liveRules: [
+          { rule: 'altitude-band', state: 'broken', detail: '9000 ft' },
+          { rule: 'time-limit', state: 'passing', detail: '15 / 20 min' },
+          { rule: 'touchdown-rate', state: 'after-landing', detail: null },
+        ],
+      }),
+      t,
+    );
+    const at = view.lines.findIndex((line) => line.text === '<rules>');
+    expect(view.lines.slice(at, at + 4)).toEqual([
+      { text: '<rules>', style: 'heading' },
+      { text: '<flights.ruleAltitudeBand>: <ruleBroken> (9000 ft)', style: 'warn' },
+      { text: '<flights.ruleTimeLimit>: <rulePassing> (15 / 20 min)', style: 'ok' },
+      { text: '<flights.ruleTouchdownRate>: <ruleAfterLanding>', style: 'muted' },
     ]);
   });
 

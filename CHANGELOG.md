@@ -59,6 +59,10 @@ section becomes the notes of the GitHub release.
   Generator → Companion window shows the same leg, destination, weather
   and checklist without leaving the simulator. Needs the plugin of this
   version.
+- Companion live rules: during the flight, the page and the window show
+  each rule of the leg as passing or broken so far (altitude band, speed
+  limit, departure window, time limit, tour dates, allowed aircraft);
+  touchdown rate, waypoints and customs are checked after landing.
 - Weather check of route candidates: each leg's departure and arrival
   against the TAFs (aviationweather.gov), VFR or IFR minima, with
   "below the minima", "a spell below (TEMPO)", "marginal VFR" or "no

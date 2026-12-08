@@ -151,6 +151,11 @@ export class FlightService {
     this.lastFlight = (await this.options.flights.list(1))[0] ?? null;
   }
 
+  /** The flight so far, for the companion's live rule check; null when none. */
+  snapshot(): FlightRecord | null {
+    return this.recorder.snapshot(Date.now());
+  }
+
   status(): RecorderStatus {
     const current = this.recorder.current();
     const departure =
