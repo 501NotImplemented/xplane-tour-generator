@@ -7,7 +7,7 @@
  */
 import { Fragment, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey, type RouteLeg } from '@xtour/core';
+import { CommonKey, timetableFlightSummary, type RouteLeg, type TourLeg } from '@xtour/core';
 import { LegBriefing } from './LegBriefing';
 import { LegSights } from './LegSights';
 import { compactDuration, legAltitude, simBriefUrl, type LegAirport } from './leg-view';
@@ -102,6 +102,11 @@ export function LegTable<Leg extends RouteLeg>({
                         </span>
                       </>
                     )}
+                    {timetableText(leg) !== null && (
+                      <div className="muted small">
+                        {t(CommonKey.toursTimetableFlight, { flight: timetableText(leg) })}
+                      </div>
+                    )}
                   </td>
                   <td className="number">{Math.round(leg.distanceNm)}</td>
                   <td className="number">{formatCourse(leg.courseMagnetic)}°</td>
@@ -166,4 +171,11 @@ export function LegTable<Leg extends RouteLeg>({
       </table>
     </div>
   );
+}
+
+/** A tour leg's timetable flight as printed; null: none (or not a tour leg). */
+function timetableText(leg: RouteLeg | TourLeg): string | null {
+  return 'timetable' in leg && leg.timetable !== undefined
+    ? timetableFlightSummary(leg.timetable)
+    : null;
 }

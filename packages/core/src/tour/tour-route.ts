@@ -269,6 +269,8 @@ function toLegs(candidate: RouteCandidate, previous?: readonly TourLeg[]): TourL
       ...(same?.ifr === undefined ? {} : { ifr: same.ifr }),
       // Still the same two airports: still a positioning leg (section 22.1).
       ...(same?.positioning === true ? { positioning: true } : {}),
+      // And still the timetable flight between them.
+      ...(same?.timetable === undefined ? {} : { timetable: same.timetable }),
     };
   });
 }

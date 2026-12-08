@@ -10,6 +10,7 @@ export const CompanionKeys = [
   'companion.next',
   'companion.leg',
   'companion.positioning',
+  'companion.timetable',
   'companion.to',
   'companion.elevation',
   'companion.runways',

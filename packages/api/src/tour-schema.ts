@@ -29,6 +29,7 @@ import {
   HybridLimit,
 } from '@xtour/core';
 import { ApiLimit } from './api.constants';
+import { TimetableLimit } from './timetable-library';
 import { CompleteGeneratorRequest, HybridSectionSchema, toGeneratorRequest } from './api-inputs';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
 import { SceneryListSchema } from './scenery-schema';
@@ -74,6 +75,7 @@ const Bound = {
 const Degrees = z.number().min(0).max(Bound.fullCircle);
 const Variation = z.number().min(-Bound.halfCircle).max(Bound.halfCircle);
 const Count = z.number().int().min(0);
+const TimetableText = z.string().trim().min(1).max(TimetableLimit.maxShortText);
 const Percent = z.number().min(0).max(Bound.percent);
 const Version = z.string().regex(/^\d+\.\d+\.\d+$/, 'semantic version such as 1.0.0');
 const Country = z.string().length(Bound.countryCode).nullable();
@@ -164,6 +166,16 @@ const Leg = z.object({
   booklet: LegBriefingSchema.nullable(),
   ifr: IfrRoute.exactOptional(),
   positioning: z.boolean().exactOptional(),
+  timetable: z
+    .object({
+      flightNumber: TimetableText.nullable(),
+      days: TimetableText.nullable(),
+      departs: TimetableText.nullable(),
+      arrives: TimetableText.nullable(),
+      fare: TimetableText.nullable(),
+      currency: TimetableText.nullable(),
+    })
+    .exactOptional(),
 });
 
 const Stop = z.object({

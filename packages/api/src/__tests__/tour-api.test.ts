@@ -1724,10 +1724,19 @@ describe('airline routes', () => {
       ...ImportTimetableInput.parse({
         title: 'Board',
         timeBasis: 'moscow',
+        currency: 'руб.',
         layout: 'airport-board',
         origin: { city: 'Fifty-six', ident: 'G56' },
         lines: [
-          { to: 'Fifty-five', toIdent: 'G55', days: '1, 3, 5', departs: '9-00', arrives: '10-00' },
+          {
+            to: 'Fifty-five',
+            toIdent: 'G55',
+            days: '1, 3, 5',
+            departs: '9-00',
+            arrives: '10-00',
+            fare: '12',
+            flightNumber: '105',
+          },
         ],
       }),
       save: true,
@@ -1749,8 +1758,19 @@ describe('airline routes', () => {
       departAt: '2027-06-16T06:00:00.000Z',
       arriveAt: '2027-06-16T07:00:00.000Z',
       minutes: 60,
+      timetable: {
+        flightNumber: '105',
+        days: '1, 3, 5',
+        departs: '9-00',
+        arrives: '10-00',
+        fare: '12',
+        currency: 'руб.',
+      },
     });
     expect(tour.plannedAt).toBe('2027-06-16T06:00:00.000Z');
+    // Planned again for another time: still the same timetable flight.
+    const moved = await api.updateTour({ id: tour.id, plannedAt: '2027-07-01T09:00:00Z' });
+    expect(moved.tour.legs[0]?.timetable?.flightNumber).toBe('105');
     await expect(
       api.createAirlineTour(
         AirlineTourInput.parse({

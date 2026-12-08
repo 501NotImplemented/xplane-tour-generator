@@ -88,6 +88,19 @@ export interface TourLeg extends RouteLeg {
    * not one of the airline's routes (section 22.1).
    */
   readonly positioning?: boolean;
+  /** The timetable flight the leg flies, as printed (section 22.1, slice 5). */
+  readonly timetable?: TimetableFlight;
+}
+
+/** A timetable line as printed, kept on the leg that flies it. */
+export interface TimetableFlight {
+  readonly flightNumber: string | null;
+  readonly days: string | null;
+  readonly departs: string | null;
+  readonly arrives: string | null;
+  readonly fare: string | null;
+  /** The timetable's currency ("rub."); null: not printed. */
+  readonly currency: string | null;
 }
 
 export interface DiversionRule {

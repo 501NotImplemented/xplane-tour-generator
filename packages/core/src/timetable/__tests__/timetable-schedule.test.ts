@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { TimeBasis } from '../timetable';
-import { timetableOffsetMinutes, timetableSchedule } from '../timetable-schedule';
+import {
+  timetableFlightSummary,
+  timetableOffsetMinutes,
+  timetableSchedule,
+} from '../timetable-schedule';
 import { lvivLines } from './lviv-1964.fixture';
 
 const longitudes: Readonly<Record<string, number>> = {
@@ -78,5 +82,28 @@ describe('flying a timetable as printed', () => {
     // 13:00 Moscow time: the 14:25 daily flight, not 18:40 or tomorrow's 07:45.
     expect(kyiv?.departAt).toEqual(new Date('1965-03-01T11:25:00Z'));
     expect(kyiv?.minutes).toBe(70);
+  });
+
+  it('sums up a timetable flight as printed', () => {
+    expect(
+      timetableFlightSummary({
+        flightNumber: '105',
+        days: 'еж.',
+        departs: '7-45',
+        arrives: '9-15',
+        fare: '12',
+        currency: 'руб.',
+      }),
+    ).toBe('№ 105 · еж. · 7-45 – 9-15 · 12 руб.');
+    expect(
+      timetableFlightSummary({
+        flightNumber: null,
+        days: null,
+        departs: '8-00',
+        arrives: null,
+        fare: null,
+        currency: null,
+      }),
+    ).toBe('8-00');
   });
 });

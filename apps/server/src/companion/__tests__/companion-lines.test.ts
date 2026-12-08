@@ -22,6 +22,7 @@ const leg: CompanionLeg = {
   arriveAt: '2027-06-15T07:40:00.000Z',
   alternates: [{ ident: 'EDFZ', name: 'Mainz', distanceNm: 12.2, bearingMagnetic: 297 }],
   positioning: true,
+  timetable: '№ 105 · еж. · 7-00 – 7-40',
 };
 
 const state = (overrides: Partial<CompanionState> = {}): CompanionState => ({
@@ -60,6 +61,7 @@ describe('the companion window text', () => {
       '1 / 2 · VFR',
       '<current> · <leg> 2: EDFE -> EDFM',
       '<positioning>',
+      '<timetable>: № 105 · еж. · 7-00 – 7-40',
       '40 NM · 197° · 40 min · 07:00Z -> 07:40Z',
       '<to>: EDFM Mannheim · <elevation> 308 ft',
       '<runways>: 09/27 (1066 m, asphalt)',

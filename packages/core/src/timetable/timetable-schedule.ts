@@ -8,6 +8,7 @@
  * timetables' clock), and a local time is taken in the zone of the
  * airport's longitude (15° an hour), an approximation the briefing says.
  */
+import type { TimetableFlight } from '../tour/tour-types';
 import { parseDays, parseTime, TimeBasis, type TimetableLine } from './timetable';
 
 const MsPerMinute = 60_000;
@@ -123,4 +124,22 @@ function flight(
     }
   });
   return best;
+}
+
+/**
+ * A leg's timetable flight in one line, as printed: "№ 105 · еж. ·
+ * 7-45 – 9-15 · 12 руб." (the reader's own words are not needed).
+ */
+export function timetableFlightSummary(flight: TimetableFlight): string {
+  const times = [flight.departs, flight.arrives].filter((time) => time !== null).join(' – ');
+  const fare =
+    flight.fare === null ? null : [flight.fare, flight.currency].filter(Boolean).join(' ');
+  return [
+    flight.flightNumber === null ? null : `№ ${flight.flightNumber}`,
+    flight.days,
+    times,
+    fare,
+  ]
+    .filter((part) => part !== null && part !== '')
+    .join(' · ');
 }

@@ -12,6 +12,7 @@ import { checklist, type ChecklistLine } from '../booklet/booklet-model';
 import type { FlightRecord, RecorderStatus } from '../flight/flight-types';
 import { liveRules, type LiveRule } from './companion-rules';
 import type { Tour, TourRules } from '../tour/tour-types';
+import { timetableFlightSummary } from '../timetable/timetable-schedule';
 
 export interface CompanionAirport {
   readonly ident: string;
@@ -47,6 +48,8 @@ export interface CompanionLeg {
   }[];
   /** An airline tour's positioning leg. */
   readonly positioning: boolean;
+  /** The timetable flight it flies, as printed; null: none. */
+  readonly timetable: string | null;
 }
 
 export interface CompanionState {
@@ -163,6 +166,7 @@ export function companionState(input: {
         bearingMagnetic,
       })),
       positioning: found.positioning === true,
+      timetable: found.timetable === undefined ? null : timetableFlightSummary(found.timetable),
     };
   };
   const index = currentLegIndex(tour);
