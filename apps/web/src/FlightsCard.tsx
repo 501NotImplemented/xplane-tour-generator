@@ -6,17 +6,26 @@
  */
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey, RuleOutcome, type FlightRecord, type FlightSummary } from '@xtour/core';
+import {
+  CommonKey,
+  RuleOutcome,
+  type FlightRecord,
+  type FlightSummary,
+  type ReplayPoint,
+} from '@xtour/core';
 import { api } from './api-client';
+import { FlightReplay } from './FlightReplay';
 import { flightLegText, flightText, ruleText } from './flight-view';
 
 export interface FlightsCardProps {
   readonly lastFlightId: string | undefined;
   /** The flight opened in the list, to draw on the map; undefined when none is. */
   readonly onOpen: (flight: FlightRecord | undefined) => void;
+  /** The opened flight's replay position, for the map. */
+  readonly onReplay: (point: ReplayPoint | undefined) => void;
 }
 
-export function FlightsCard({ lastFlightId, onOpen }: FlightsCardProps) {
+export function FlightsCard({ lastFlightId, onOpen, onReplay }: FlightsCardProps) {
   const { t } = useTranslation();
   const [flights, setFlights] = useState<FlightSummary[]>();
   const [open, setOpenFlight] = useState<FlightRecord>();
@@ -58,6 +67,7 @@ export function FlightsCard({ lastFlightId, onOpen }: FlightsCardProps) {
             >
               {flightLegText(flight, t)}
             </div>
+            {open?.id === flight.id && <FlightReplay flight={open} onPoint={onReplay} />}
             {open?.id === flight.id && open.validation !== null && (
               <ul className="rules">
                 {open.validation.rules.map((rule) => (

@@ -58,6 +58,10 @@ section becomes the notes of the GitHub release.
   one flight number) becomes a line for each leg; pasted text and files.
   The aircraft type as printed is kept on each line and shown with the leg.
   A table pasted from a spreadsheet (tab-separated) reads like CSV.
+- Route Replay: an opened recorded flight plays back on the map, at 1× to
+  300× or by dragging along it, with altitude, ground speed, airspeed and
+  heading at each moment. Where the track has no data the replay says so,
+  lists the gaps, and keeps the aircraft (grey) where it was last recorded.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network

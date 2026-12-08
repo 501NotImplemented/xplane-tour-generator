@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { RuleOutcome, ValidationRule, type FlightRecord, type TrackPoint } from '@xtour/core';
-import { segmentPoints, trackBounds, trackFeatures } from '../flight-track-layers';
+import { replayFeatures, segmentPoints, trackBounds, trackFeatures } from '../flight-track-layers';
 
 const track: TrackPoint[] = Array.from({ length: 10 }, (_, second) => [
   second * 10,
@@ -46,5 +46,22 @@ describe('flight track on the map', () => {
     expect(features.broken.features[0]?.geometry.coordinates).toHaveLength(5);
     expect(trackBounds(features)).toEqual([8, 50, 8, 50.09]);
     expect(trackFeatures(undefined).track.features).toEqual([]);
+  });
+
+  it('puts the replayed aircraft on the map, grey in a gap', () => {
+    expect(replayFeatures(undefined).features).toEqual([]);
+    const [feature] = replayFeatures({
+      seconds: 5,
+      latitude: 50,
+      longitude: 24,
+      altitudeFeet: 3000,
+      groundSpeedKnots: 120,
+      headingTrue: 90,
+      indicatedAirspeedKnots: null,
+      onGround: false,
+      gap: true,
+    }).features;
+    expect(feature?.geometry.coordinates).toEqual([24, 50]);
+    expect(feature?.properties.gap).toBe(true);
   });
 });

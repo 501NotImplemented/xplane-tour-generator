@@ -58,6 +58,8 @@ export const MapColor = {
   /** A recorded flight's track, and where it broke a rule. */
   track: '#1f2933',
   brokenRule: '#d62828',
+  replay: '#f4a261',
+  replayGap: '#adb5bd',
   /** What an opened leg passes (leg-mark-layers.ts). */
   controlledAirspace: '#2b6cb0',
   restrictedAirspace: '#c53030',
@@ -105,6 +107,8 @@ export const LegMarkStyle = {
 export const TrackStyle = {
   lineWidth: 2,
   brokenWidth: 7,
+  replayRadius: 7,
+  replayStrokeWidth: 2,
 } as const;
 
 /** A route candidate on the map (M3). */
