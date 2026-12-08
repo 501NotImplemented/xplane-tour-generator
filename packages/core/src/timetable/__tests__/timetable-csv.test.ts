@@ -13,7 +13,7 @@ describe('timetable CSV', () => {
     ];
     const text = timetableCsv(lines);
     expect(text.split('\n')[0]).toBe(
-      'from,from_ident,to,to_ident,flight,days,departs,arrives,fare,remarks,reading',
+      'from,from_ident,to,to_ident,flight,days,departs,arrives,fare,remarks,reading,aircraft',
     );
     expect(parseTimetableCsv(text)).toEqual({ lines, skippedLines: [] });
   });
@@ -35,5 +35,12 @@ describe('timetable CSV', () => {
     expect(lines[1]).toMatchObject({ from: 'Львов', fromIdent: null, to: 'Ужгород' });
     expect(skippedLines).toEqual([2, 3]);
     expect(parseTimetableCsv('\uFEFFfrom,from_ident,to\nLviv,UKLL,Kyiv').lines).toHaveLength(1);
+  });
+
+  it('reads a table pasted from a spreadsheet, tab-separated, with the aircraft', () => {
+    const { lines } = parseTimetableCsv(
+      'Львов\tUKLL\tКиев, Жуляны\tUKKK\t33\tеж.\t7-45\t9-15\t12\t\t\tИл-18\n',
+    );
+    expect(lines[0]).toMatchObject({ to: 'Киев, Жуляны', flightNumber: '33', aircraft: 'Ил-18' });
   });
 });

@@ -70,4 +70,34 @@ describe('timetables read from a picture', () => {
     });
     await expect(api.importTimetable({ ...input, save: false })).rejects.toThrow(/line 1/i);
   });
+
+  it('takes multi-stop flights of a system timetable, each leg a line', async () => {
+    const api = new TourApi({ airports, newId: () => '00000000-0000-4000-8000-000000000302' });
+    const input = ImportTimetableInput.parse({
+      title: 'Aeroflot, Ukrainian directorate, summer 1965',
+      layout: 'system',
+      flights: [
+        {
+          flightNumber: '33',
+          aircraft: 'Ил-18',
+          days: 'еж.',
+          stops: [
+            { city: 'Львов', ident: 'UKLL', departs: '7-45' },
+            { city: 'Киев', ident: 'UKKK', arrives: '9-15' },
+          ],
+        },
+      ],
+    });
+    const check = await api.importTimetable({ ...input, save: false });
+    expect(check.timetable.lines).toEqual([
+      expect.objectContaining({ from: 'Львов', to: 'Киев', flightNumber: '33', aircraft: 'Ил-18' }),
+    ]);
+    expect(check.routes).toEqual([['UKLL', 'UKKK']]);
+    await expect(
+      api.importTimetable({
+        ...ImportTimetableInput.parse({ title: 'Empty', layout: 'text' }),
+        save: false,
+      }),
+    ).rejects.toThrow(/no lines/i);
+  });
 });

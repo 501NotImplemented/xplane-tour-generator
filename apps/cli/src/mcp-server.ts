@@ -690,7 +690,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'pilot: no-airport, bad-days, bad-time, too-fast, too-slow, unsure), the routes and a ' +
         'source line; pass both to plan_airline_tour without code. With save false nothing is ' +
         'kept: show the pilot the lines and the findings first, then save true.' +
-        ' Example (an airport board): {"title":"Lviv airport, departures","validFrom":"1964-12-01","validTo":"1965-05-14","layout":"airport-board","origin":{"city":"Львов","ident":"UKLL"},"lines":[{"to":"Киев","toIdent":"UKKK","days":"еж.","departs":"7-45","arrives":"9-15","fare":"12"}],"save":false}',
+        ' Example (an airport board): {"title":"Lviv airport, departures","validFrom":"1964-12-01","validTo":"1965-05-14","layout":"airport-board","origin":{"city":"Львов","ident":"UKLL"},"lines":[{"to":"Киев","toIdent":"UKKK","days":"еж.","departs":"7-45","arrives":"9-15","fare":"12"}],"save":false}.' +
+        ' A system timetable or a flight\'s stops down the page: "layout":"system" (or "flight"), "flights":[{"flightNumber":"33","aircraft":"Ил-18","days":"еж.","stops":[{"city":"Львов","ident":"UKLL","departs":"7-45"},{"city":"Киев","ident":"UKKK","arrives":"9-15","departs":"10-05"},{"city":"Москва","ident":null,"arrives":"12-00"}]}]; each leg becomes a line.',
       inputSchema: ImportTimetableInput.extend({
         save: z.boolean().default(false).describe('Keep it; false (default): only the check'),
       }),

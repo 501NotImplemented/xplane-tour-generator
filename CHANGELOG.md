@@ -53,6 +53,11 @@ section becomes the notes of the GitHub release.
 - The timetable flight on its leg: flight number, days, times and fare as
   printed ("№ 105 · еж. · 7-45 – 9-15 · 12 руб."), under the leg in the
   tour and on the companion page; kept when the tour is planned again.
+- More timetable layouts: an airline's system timetable and one flight's
+  stops down the page, where a multi-stop flight ("Lviv – Kyiv – Moscow",
+  one flight number) becomes a line for each leg; pasted text and files.
+  The aircraft type as printed is kept on each line and shown with the leg.
+  A table pasted from a spreadsheet (tab-separated) reads like CSV.
 - Airline network progress: "37 of 112 routes flown", counting a route
   flown either way, in the tour or outside it (X-Plane's logbook and
   recorded flights). The map and the grand tour booklet draw the network

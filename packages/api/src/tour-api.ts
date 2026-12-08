@@ -157,6 +157,7 @@ import {
   checkTimetable,
   timetableRoutes,
   timetableSchedule,
+  flightLines,
   type TimeBasis,
   TimetableFormat,
   type Timetable,
@@ -165,7 +166,11 @@ import {
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import type { AircraftProfileLibrary } from './aircraft-profile-library';
-import type { ImportTimetableInput, TimetableLibrary } from './timetable-library';
+import {
+  TimetableLimit,
+  type ImportTimetableInput,
+  type TimetableLibrary,
+} from './timetable-library';
 import type {
   ImportLnmPerfInput,
   SaveAircraftProfileInput,
@@ -1749,16 +1754,26 @@ export class TourApi {
     const at = this.now().toISOString();
     const previous = input.id === undefined ? undefined : await library?.get(input.id);
     const origin = input.origin;
-    const lines: TimetableLine[] = input.lines.map((line) => ({
-      ...line,
-      from: line.from ?? origin?.city ?? '',
-      fromIdent:
-        line.fromIdent !== undefined
-          ? line.fromIdent
-          : line.from === undefined
-            ? (origin?.ident ?? null)
-            : null,
-    }));
+    const lines: TimetableLine[] = [
+      ...input.lines.map((line) => ({
+        ...line,
+        from: line.from ?? origin?.city ?? '',
+        fromIdent:
+          line.fromIdent !== undefined
+            ? line.fromIdent
+            : line.from === undefined
+              ? (origin?.ident ?? null)
+              : null,
+      })),
+      // Each leg of a multi-stop flight a line of its own.
+      ...input.flights.flatMap((flight) => flightLines(flight)),
+    ];
+    if (lines.length === 0) {
+      throw new ApiError(ApiErrorCode.badEdit, 'The timetable has no lines and no flights.');
+    }
+    if (lines.length > TimetableLimit.maxLines) {
+      throw new ApiError(ApiErrorCode.badEdit, `At most ${TimetableLimit.maxLines} lines.`);
+    }
     const unnamed = lines.findIndex((line) => line.from === '');
     if (unnamed >= 0) {
       throw new ApiError(
@@ -2268,6 +2283,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
                 departs: line.departs,
                 arrives: line.arrives,
                 fare: line.fare,
+                aircraft: line.aircraft,
                 currency: line.fare === null ? null : timetable.currency,
               },
             }),

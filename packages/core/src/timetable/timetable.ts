@@ -14,6 +14,12 @@ export const TimetableLayout = {
   airportBoard: 'airport-board',
   /** An advertisement or free text: routes, usually with no times. */
   advert: 'advert',
+  /** An airline's system timetable: city-pair tables, flight numbers, multi-stop flights. */
+  system: 'system',
+  /** One flight number's route: its stops with times down the page. */
+  flight: 'flight',
+  /** Text and files: pasted tables, CSV, a PDF's text, a current timetable. */
+  text: 'text',
 } as const;
 export type TimetableLayout = (typeof TimetableLayout)[keyof typeof TimetableLayout];
 
@@ -33,6 +39,8 @@ export interface TimetableLine {
   readonly fromIdent: string | null;
   readonly toIdent: string | null;
   readonly flightNumber: string | null;
+  /** The aircraft type as printed ("Ил-18", "An-24"); null: not printed. */
+  readonly aircraft: string | null;
   /** The days as printed ("еж.", "1,3,5,7", "x6"). */
   readonly days: string | null;
   /** The times as printed ("15-45"). */
@@ -233,4 +241,52 @@ export function timetableRoutes(lines: readonly TimetableLine[]): [string, strin
     routes.push([from, to]);
   }
   return routes;
+}
+
+/** One stop of a multi-stop flight, as printed: arrival and departure times there. */
+export interface TimetableStop {
+  readonly city: string;
+  readonly ident: string | null;
+  readonly arrives: string | null;
+  readonly departs: string | null;
+}
+
+/**
+ * A flight number's route down the page ("Lviv – Kyiv – Moscow", layouts 2
+ * and 3): its stops in order, and what holds for every leg.
+ */
+export interface TimetableFlightStops {
+  readonly flightNumber: string | null;
+  readonly aircraft: string | null;
+  readonly days: string | null;
+  readonly remarks: string | null;
+  readonly reading: LineReading;
+  readonly stops: readonly TimetableStop[];
+}
+
+/**
+ * Each leg of a multi-stop flight as a line of its own, same flight
+ * number: from a stop's departure to the next stop's arrival.
+ */
+export function flightLines(flight: TimetableFlightStops): TimetableLine[] {
+  return flight.stops.slice(1).flatMap((to, index): TimetableLine[] => {
+    const from = flight.stops[index];
+    if (from === undefined) return [];
+    return [
+      {
+        from: from.city,
+        fromIdent: from.ident,
+        to: to.city,
+        toIdent: to.ident,
+        flightNumber: flight.flightNumber,
+        aircraft: flight.aircraft,
+        days: flight.days,
+        departs: from.departs,
+        arrives: to.arrives,
+        fare: null,
+        remarks: flight.remarks,
+        reading: flight.reading,
+      },
+    ];
+  });
 }

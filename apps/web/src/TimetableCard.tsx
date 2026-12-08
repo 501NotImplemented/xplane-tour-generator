@@ -28,6 +28,7 @@ const emptyLine: TimetableLine = {
   to: '',
   toIdent: null,
   flightNumber: null,
+  aircraft: null,
   days: null,
   departs: null,
   arrives: null,
@@ -51,7 +52,8 @@ const emptyDraft: TimetableDraft = {
 /** Empty text is null, as the timetable keeps it. */
 const orNull = (value: string): string | null => (value.trim() === '' ? null : value);
 
-type TextColumn = 'from' | 'to' | 'flightNumber' | 'days' | 'departs' | 'arrives' | 'fare';
+type TextColumn =
+  'from' | 'to' | 'flightNumber' | 'aircraft' | 'days' | 'departs' | 'arrives' | 'fare';
 type IdentColumn = 'fromIdent' | 'toIdent';
 
 const IssueKeys: Readonly<Record<TimetableFinding['issue'], CommonKey>> = {
@@ -270,6 +272,9 @@ export function TimetableCard({
               {t(CommonKey.timetableLayoutBoard)}
             </option>
             <option value={TimetableLayout.advert}>{t(CommonKey.timetableLayoutAdvert)}</option>
+            <option value={TimetableLayout.system}>{t(CommonKey.timetableLayoutSystem)}</option>
+            <option value={TimetableLayout.flight}>{t(CommonKey.timetableLayoutFlight)}</option>
+            <option value={TimetableLayout.text}>{t(CommonKey.timetableLayoutText)}</option>
           </select>
         </label>
         {draft.layout === TimetableLayout.airportBoard && (
@@ -318,6 +323,7 @@ export function TimetableCard({
                 <th>{t(CommonKey.timetableTo)}</th>
                 <th>ICAO</th>
                 <th>{t(CommonKey.timetableFlight)}</th>
+                <th>{t(CommonKey.timetableAircraft)}</th>
                 <th>{t(CommonKey.timetableDays)}</th>
                 <th>{t(CommonKey.timetableDeparts)}</th>
                 <th>{t(CommonKey.timetableArrives)}</th>
@@ -337,6 +343,7 @@ export function TimetableCard({
                     <td>{text(index, 'to', line)}</td>
                     <td>{ident(index, 'toIdent', line)}</td>
                     <td>{text(index, 'flightNumber', line)}</td>
+                    <td>{text(index, 'aircraft', line)}</td>
                     <td>{text(index, 'days', line)}</td>
                     <td>{text(index, 'departs', line)}</td>
                     <td>{text(index, 'arrives', line)}</td>

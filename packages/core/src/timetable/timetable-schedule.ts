@@ -138,6 +138,7 @@ export function timetableFlightSummary(flight: TimetableFlight): string {
     flight.flightNumber === null ? null : `№ ${flight.flightNumber}`,
     flight.days,
     times,
+    flight.aircraft ?? null,
     fare,
   ]
     .filter((part) => part !== null && part !== '')
