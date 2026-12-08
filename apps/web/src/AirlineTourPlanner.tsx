@@ -26,6 +26,8 @@ export function AirlineTourPlanner({
   historic,
   aircraftClass,
   onSaved,
+  name,
+  source,
 }: {
   readonly routes: readonly (readonly [string, string])[];
   /** Offered first as places to start. */
@@ -35,6 +37,9 @@ export function AirlineTourPlanner({
   readonly historic: boolean;
   readonly aircraftClass: AircraftClassId;
   readonly onSaved: (grandTourId: string) => void;
+  /** The tour's name and where its routes come from (a timetable). */
+  readonly name?: string | undefined;
+  readonly source?: string | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const [style, setStyle] = useState<AirlineTourStyle>(AirlineTourStyle.chain);
@@ -59,6 +64,8 @@ export function AirlineTourPlanner({
     routes,
     partLegs,
     style,
+    ...(name === undefined ? {} : { name }),
+    ...(source === undefined ? {} : { source }),
     ...(start !== '' && starts.includes(start) ? { start } : {}),
   });
   const run = async (work: () => Promise<void>): Promise<void> => {

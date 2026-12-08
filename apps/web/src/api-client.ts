@@ -33,6 +33,8 @@ import {
   type PilotStatisticsResponse,
   type AircraftPerformance,
   type AircraftProfile,
+  type Timetable,
+  type TimetableFinding,
   type RequiredPerformance,
   type FerryPlanView,
   type ScoreWeights,
@@ -241,6 +243,34 @@ export interface AirlineTourBody {
   readonly routes: readonly (readonly [string, string])[];
   readonly start?: string;
   readonly partLegs: number;
+  readonly name?: string;
+  /** Where the routes come from (a timetable). */
+  readonly source?: string;
+}
+
+/** A timetable as the pilot edits it: the record without its id and dates. */
+export type TimetableDraft = Omit<
+  Timetable,
+  'format' | 'formatVersion' | 'id' | 'createdAt' | 'updatedAt'
+> & { readonly id?: string };
+
+/** What checking (and saving) a timetable gives back (TourApi.importTimetable). */
+export interface TimetableCheck {
+  readonly timetable: Timetable;
+  readonly saved: boolean;
+  readonly findings: readonly TimetableFinding[];
+  readonly routes: readonly [string, string][];
+  readonly source: string;
+}
+
+export interface TimetableSummary {
+  readonly id: string;
+  readonly title: string;
+  readonly validFrom: string | null;
+  readonly validTo: string | null;
+  readonly lines: number;
+  readonly routes: number;
+  readonly updatedAt: string;
 }
 
 /** What an airline tour would be (TourApi.previewAirlineTour). */
@@ -861,6 +891,15 @@ export const api = {
     send('POST', ApiPath.aircraftProfileImport, request),
   removeAircraftProfile: (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.aircraftProfile.replace(':id', encodeURIComponent(id))),
+
+  /** The pilot's timetables read from pictures, newest first. */
+  timetables: async (): Promise<readonly TimetableSummary[]> =>
+    (await send<{ timetables: TimetableSummary[] }>('GET', ApiPath.timetables)).timetables,
+  timetable: (id: string): Promise<Timetable> =>
+    send('GET', ApiPath.timetable.replace(':id', encodeURIComponent(id))),
+  /** Checks the lines against the airports; saves them with `save`. */
+  checkTimetable: (draft: TimetableDraft, save: boolean): Promise<TimetableCheck> =>
+    send('POST', ApiPath.timetables, { ...draft, save }),
 
   /** A ferry flight plan with its briefing (nothing saved). */
   planFerry: (request: FerryRequest): Promise<FerryPlanView> =>

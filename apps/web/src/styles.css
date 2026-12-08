@@ -1897,3 +1897,34 @@ dialog.fly-leg label:not(.choice) {
   display: block;
   width: 100%;
 }
+
+/* A timetable from a picture: the picture beside the grid of its lines. */
+/* Side by side where there is room; the picture above the grid in a narrow panel. */
+.timetable-split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.timetable-picture {
+  flex: 1 1 16rem;
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+.timetable-grid {
+  flex: 2 1 24rem;
+  min-width: 0;
+  overflow-x: auto;
+}
+.timetable-grid input {
+  width: 100%;
+  min-width: 4rem;
+}
+.timetable-grid input.ident {
+  min-width: 3.5rem;
+  text-transform: uppercase;
+}
+.timetable-doubt {
+  background: color-mix(in srgb, var(--error, #c33) 12%, transparent);
+}

@@ -1768,6 +1768,15 @@ export class TourApi {
     };
   }
 
+  /** One saved timetable. */
+  async getTimetable(input: { readonly id: string }): Promise<Timetable> {
+    const timetable = await this.options.timetables?.get(input.id);
+    if (timetable === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No timetable ${input.id}.`);
+    }
+    return timetable;
+  }
+
   /** A saved timetable's routes and source line, for an airline tour. */
   async timetableTour(id: string): Promise<{
     readonly routes: readonly [string, string][];
