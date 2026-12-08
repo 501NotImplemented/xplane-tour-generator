@@ -58,6 +58,10 @@ section becomes the notes of the GitHub release.
   one flight number) becomes a line for each leg; pasted text and files.
   The aircraft type as printed is kept on each line and shown with the leg.
   A table pasted from a spreadsheet (tab-separated) reads like CSV.
+- Where to find timetables, in the timetable screen: links to
+  timetableimages.com (scans, complete Aeroflot timetables 1955–1964) and
+  avitta.site (flights as tables, 1970 on), with how to read a page in.
+  Links only: the app does not fetch or keep their pages.
 - Route Replay: an opened recorded flight plays back on the map, at 1× to
   300× or by dragging along it, with altitude, ground speed, airspeed and
   heading at each moment. Where the track has no data the replay says so,

@@ -120,6 +120,10 @@ cut) and wants to fly it:
   when the timetable does not say. A multi-stop flight ("Lviv – Kyiv –
   Moscow", one flight number) goes in `flights` with its stops in order;
   write the aircraft type as printed ("Ил-18") on the line or the flight.
+- **No timetable at hand?** Point the pilot to timetableimages.com (scans,
+  Aeroflot 1955–1964 complete) or avitta.site (tables, 1970 on): they open
+  a page and show it to you. Do not fetch those sites yourself; neither
+  allows reuse of its data.
 - **Plan** with `plan_airline_tour` without `code`: `timetableId` of the saved
   timetable (or the `routes` and the `source` that `import_timetable` gave): the routes, a `name`, and
   `source` saying which timetable it is ("Aerosvit timetable, summer 1998");
