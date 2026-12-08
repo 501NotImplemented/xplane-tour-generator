@@ -17,10 +17,17 @@ import {
   type AircraftClassId,
   type TimetableFinding,
   type TimetableLine,
+  TimetableSourceId,
+  TimetableSources,
 } from '@xtour/core';
 import { api, type TimetableCheck, type TimetableDraft, type TimetableSummary } from './api-client';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
 import { errorText } from './error-text';
+
+const SourceNoteKeys: Readonly<Record<TimetableSourceId, CommonKey>> = {
+  [TimetableSourceId.timetableImages]: CommonKey.timetableSourceTimetableImages,
+  [TimetableSourceId.avitta]: CommonKey.timetableSourceAvitta,
+};
 
 const emptyLine: TimetableLine = {
   from: '',
@@ -200,6 +207,29 @@ export function TimetableCard({
     <details className="airline-own timetable">
       <summary>{t(CommonKey.timetableTitle)}</summary>
       <p className="muted small">{t(CommonKey.timetableIntro)}</p>
+      <details>
+        <summary>{t(CommonKey.timetableSources)}</summary>
+        <p className="muted small">{t(CommonKey.timetableSourcesIntro)}</p>
+        <ul className="small">
+          {TimetableSources.map((source) => (
+            <li key={source.id}>
+              <a href={source.url} target="_blank" rel="noreferrer">
+                {source.name}
+              </a>{' '}
+              <span className="muted">({t(CommonKey.timetableSourceBy, { by: source.by })})</span>:{' '}
+              {t(SourceNoteKeys[source.id])}{' '}
+              {source.links.map((link) => (
+                <span key={link.url}>
+                  {' · '}
+                  <a href={link.url} target="_blank" rel="noreferrer">
+                    {link.label}
+                  </a>
+                </span>
+              ))}
+            </li>
+          ))}
+        </ul>
+      </details>
       {saved.length > 0 && (
         <p>
           <label>
