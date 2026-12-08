@@ -3,7 +3,7 @@
  * 2): the same state as the tablet page, as lines of text in the UI
  * language. The plugin only draws them; all wording is decided here.
  */
-import type { CompanionLeg, CompanionState } from '@xtour/core';
+import { LiveRuleState, type CompanionLeg, type CompanionState, type LiveRule } from '@xtour/core';
 import {
   CompanionLineStyle,
   MaxCompanionLineLength,
@@ -20,6 +20,31 @@ const IsoTimeStart = 11;
 
 function zulu(iso: string): string {
   return `${iso.slice(IsoTimeStart, IsoTimeStart + TimeDigits + 1 + TimeDigits)}Z`;
+}
+
+/** "altitude-band" → the rule's name key, "flights.ruleAltitudeBand". */
+export function ruleNameKey(rule: LiveRule['rule']): CompanionKey {
+  const camel = rule.replace(/(^|-)(\w)/gu, (_, __, letter: string) => letter.toUpperCase());
+  return `flights.rule${camel}` as CompanionKey;
+}
+
+const RuleStates: Readonly<Record<LiveRuleState, { key: CompanionKey; style: Line['style'] }>> = {
+  [LiveRuleState.passing]: { key: 'companion.rulePassing', style: 'ok' },
+  [LiveRuleState.broken]: { key: 'companion.ruleBroken', style: 'warn' },
+  [LiveRuleState.afterLanding]: { key: 'companion.ruleAfterLanding', style: 'muted' },
+  [LiveRuleState.shown]: { key: 'companion.ruleShown', style: 'muted' },
+};
+
+function ruleLines(t: (key: CompanionKey) => string, rules: readonly LiveRule[]): Line[] {
+  if (rules.length === 0) return [];
+  return [
+    { text: t('companion.rules'), style: CompanionLineStyle.heading },
+    ...rules.map((rule): Line => {
+      const state = RuleStates[rule.state];
+      const detail = rule.detail === null ? '' : ` (${rule.detail})`;
+      return { text: `${t(ruleNameKey(rule.rule))}: ${t(state.key)}${detail}`, style: state.style };
+    }),
+  ];
 }
 
 function legLines(t: (key: CompanionKey) => string, title: string, leg: CompanionLeg): Line[] {
@@ -87,6 +112,7 @@ export function companionLines(
   }
   if (state.current === null) lines.push({ text: t('companion.allDone'), style: 'ok' });
   else lines.push(...legLines(t, t('companion.current'), state.current));
+  lines.push(...ruleLines(t, state.liveRules));
   lines.push({ text: t('companion.weather'), style: 'heading' });
   lines.push({
     text: state.metar === null ? t('companion.noWeather') : state.metar.raw,

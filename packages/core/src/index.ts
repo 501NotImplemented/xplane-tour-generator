@@ -78,6 +78,7 @@ export * from './airline/airline-network';
 export * from './airline/airline-tour';
 export * from './airline/openflights';
 export * from './companion/companion-state';
+export * from './companion/companion-rules';
 export * from './weather/taf';
 export * from './aircraft/aircraft-performance';
 export * from './ferry/ferry-route';

@@ -9,7 +9,8 @@
 import type { AirportDetail } from '../airports/airport';
 import type { MetarReport } from '../airports/metar-report';
 import { checklist, type ChecklistLine } from '../booklet/booklet-model';
-import type { RecorderStatus } from '../flight/flight-types';
+import type { FlightRecord, RecorderStatus } from '../flight/flight-types';
+import { liveRules, type LiveRule } from './companion-rules';
 import type { Tour, TourRules } from '../tour/tour-types';
 
 export interface CompanionAirport {
@@ -69,6 +70,8 @@ export interface CompanionState {
   readonly next: CompanionLeg | null;
   /** The current leg's destination weather; null when unknown. */
   readonly metar: MetarReport | null;
+  /** The current leg's rules checked on the flight so far; empty when no flight. */
+  readonly liveRules: readonly LiveRule[];
   readonly checklist: readonly ChecklistLine[];
   readonly at: string;
 }
@@ -110,6 +113,8 @@ export function companionState(input: {
   readonly status: RecorderStatus;
   readonly airport: (ident: string) => AirportDetail | undefined;
   readonly metar: MetarReport | null;
+  /** The flight so far (FlightRecorder.snapshot); absent: no live check. */
+  readonly flight?: FlightRecord | null;
   readonly now: Date;
 }): CompanionState {
   const { tour, status } = input;
@@ -129,6 +134,7 @@ export function companionState(input: {
       current: null,
       next: null,
       metar: null,
+      liveRules: [],
       checklist: [],
       at: input.now.toISOString(),
     };
@@ -172,6 +178,10 @@ export function companionState(input: {
     current: leg(index),
     next: leg(index === undefined ? undefined : index + 1),
     metar: index === undefined ? null : input.metar,
+    liveRules:
+      index === undefined || input.flight === undefined || input.flight === null
+        ? []
+        : liveRules(input.flight, tour, index),
     checklist: checklist(tour),
     at: input.now.toISOString(),
   };

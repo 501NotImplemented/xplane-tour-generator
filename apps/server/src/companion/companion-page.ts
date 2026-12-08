@@ -136,6 +136,19 @@ const CompanionScript = `'use strict';
     }
     if (state.current === null) add(app, el('p', S['companion.allDone'], 'ok'));
     else leg(S['companion.current'], state.current);
+    if (state.liveRules.length > 0) {
+      add(app, el('h2', S['companion.rules']));
+      var rules = add(app, el('div', null, 'card'));
+      state.liveRules.forEach(function (rule) {
+        var name = 'flights.rule' + rule.rule.split('-').map(function (part) {
+          return part.charAt(0).toUpperCase() + part.slice(1);
+        }).join('');
+        var stateKey = { passing: 'rulePassing', broken: 'ruleBroken', 'after-landing': 'ruleAfterLanding', shown: 'ruleShown' }[rule.state];
+        var style = rule.state === 'broken' ? 'warn' : rule.state === 'passing' ? 'ok' : 'muted';
+        add(rules, el('div', S[name] + ': ' + S['companion.' + stateKey]
+          + (rule.detail === null ? '' : ' (' + rule.detail + ')'), style));
+      });
+    }
     add(app, el('h2', S['companion.weather']));
     add(app, el('p', state.metar === null ? S['companion.noWeather'] : state.metar.raw, 'mono'));
     if (state.next !== null) leg(S['companion.next'], state.next);

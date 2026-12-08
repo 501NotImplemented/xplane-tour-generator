@@ -1164,7 +1164,12 @@
       "newCode": "New code",
       "devices": "Paired devices: {{count}}",
       "forget": "Forget all devices"
-    }
+    },
+    "rules": "Rules so far",
+    "rulePassing": "passing",
+    "ruleBroken": "broken",
+    "ruleAfterLanding": "checked after landing",
+    "ruleShown": "shown only"
   },
   "weather": {
     "check": "Check the weather",

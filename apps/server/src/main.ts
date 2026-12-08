@@ -362,7 +362,14 @@ async function main(): Promise<void> {
     const status = flightService.status();
     const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
     const airport = (ident: string) => airports.airport(ident);
-    const view = companionState({ tour, status, airport, metar: null, now: new Date() });
+    const view = companionState({
+      tour,
+      status,
+      airport,
+      metar: null,
+      flight: flightService.snapshot(),
+      now: new Date(),
+    });
     const destination = view.current?.to.ident;
     const known = destination === undefined ? undefined : airports.airport(destination);
     if (known === undefined || destination === undefined) return view;

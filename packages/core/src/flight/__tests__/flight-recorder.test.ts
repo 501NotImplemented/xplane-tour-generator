@@ -61,6 +61,25 @@ describe('FlightRecorder', () => {
     expect(target.state).toBe(RecorderState.idle);
   });
 
+  it('gives the flight so far without changing it', () => {
+    const target = recorder();
+    expect(target.snapshot(0)).toBeNull();
+    const { samples } = stream(circuit(600));
+    const half = samples.slice(0, Math.floor(samples.length / 2));
+    feed(target, half);
+    const last = present(half.at(-1));
+    const before = target.state;
+    const now = present(target.snapshot(last.atMs) ?? undefined);
+    expect(now).toMatchObject({ id: 'live', takeoffs: 1, touchdowns: 0, arrival: null });
+    expect(now.track.length).toBeGreaterThan(0);
+    expect(target.state).toBe(before);
+    // Recording goes on and ends as before, with its own id.
+    const flights = feed(target, samples.slice(half.length));
+    expect(flights).toHaveLength(1);
+    expect(present(flights[0]).id).not.toBe('live');
+    expect(present(flights[0]).track.length).toBeGreaterThan(now.track.length);
+  });
+
   it('keeps recording through a touch-and-go', () => {
     const target = recorder();
     const goAround: Phase[] = [

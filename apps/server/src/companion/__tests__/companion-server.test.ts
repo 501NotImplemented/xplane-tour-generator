@@ -9,6 +9,7 @@ const state = {
   current: null,
   next: null,
   metar: null,
+  liveRules: [],
   checklist: [],
   at: '2027-06-15T09:00:00.000Z',
 } satisfies CompanionState;
