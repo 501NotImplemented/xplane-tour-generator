@@ -229,11 +229,11 @@ export function ToursCard({
       // A new tour starts at its top, not where the last one was scrolled.
       const section = sectionRef.current;
       if (section !== null) panel.scrollTop = Math.max(0, section.offsetTop - panel.clientTop);
-    } else if (listScroll.current !== undefined && tour === undefined) {
+    } else if (listScroll.current !== undefined) {
       panel.scrollTop = listScroll.current;
       listScroll.current = undefined;
     }
-  }, [openId, tour]);
+  }, [openId]);
 
   const importFile = async (file: File): Promise<void> => {
     try {
@@ -301,10 +301,12 @@ export function ToursCard({
   );
   const shown = groups.reduce((count, group) => count + group.tours.length, 0);
   const problems = listing?.problems ?? [];
+  // Hidden as soon as a tour is asked for, not once it has loaded: no flash of the list.
+  const listShown = openId === undefined;
   return (
     <section className="card tours" ref={sectionRef}>
       <h2>{t(CommonKey.toursTitle)}</h2>
-      {tour === undefined && (
+      {listShown && (
         <div className="tours-toolbar">
           <input
             type="search"
@@ -346,7 +348,7 @@ export function ToursCard({
           />
         </div>
       )}
-      {tour === undefined && (
+      {listShown && (
         <TourFilters
           tours={all}
           filter={filter}
@@ -358,7 +360,7 @@ export function ToursCard({
           countryName={countryName}
         />
       )}
-      {tour !== undefined && (
+      {!listShown && tour !== undefined && (
         <TourNavigation
           neighbours={tourNeighbours(groups, tour.id)}
           onBack={close}
@@ -385,7 +387,7 @@ export function ToursCard({
           })}
         </p>
       )}
-      {tour && (
+      {!listShown && tour && (
         <TourEditor
           key={tour.id}
           tour={tour}
@@ -405,14 +407,14 @@ export function ToursCard({
           }}
         />
       )}
-      {tour === undefined && listing && shown === 0 && (
+      {listShown && listing && shown === 0 && (
         <p className="muted">
           {query === '' && !favoritesOnly && !isFiltered(filter)
             ? t(CommonKey.toursEmpty)
             : t(CommonKey.toursNoMatch)}
         </p>
       )}
-      {tour === undefined &&
+      {listShown &&
         groups.map((group) => (
           <div key={group.heading ?? ''} className="tour-group">
             {group.heading !== null && <h3 className="tour-group-heading">{group.heading}</h3>}
