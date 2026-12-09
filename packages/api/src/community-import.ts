@@ -23,7 +23,9 @@
  * 6. A tour longer than a tour may be is cut into parts.
  */
 import {
+  AircraftClasses,
   AircraftClassId,
+  greatCircleDistanceNm,
   LnmplnWaypointType,
   TourLimit,
   splitAtAirports,
@@ -245,35 +247,129 @@ export function withoutStop(legs: readonly CommunityLeg[], ident: string): Commu
   return result;
 }
 
-/** Words in the aircraft named by the author, first match wins. */
-const AircraftWords: readonly (readonly [RegExp, AircraftClassId])[] = [
+/**
+ * Aircraft models: a name the author gives says which class flies the
+ * tour. First match wins, so the more specific names come first.
+ */
+const AircraftModels: readonly (readonly [RegExp, AircraftClassId])[] = [
   [
-    /helicopter|\bH1[2-7]\d\b|\bEC1\d\d\b|\bR(22|44|66)\b|\bBell\b|Cabri|Robinson|Airbus H/i,
+    /\bH1[2-7]\d\b|\bEC1\d\d\b|\bR(22|44|66)\b|\bBell \d|Cabri|Robinson|Airbus H\d/i,
     AircraftClassId.helicopter,
   ],
-  [/float|seaplane|amphib/i, AircraftClassId.seaplane],
+  [/Savage|Pipistrel|Shock Ultra|Zlin Norden|\bIcon A5\b/i, AircraftClassId.ultralight],
   [
-    /ultralight|\bULM\b|Savage|Pipistrel|Shock Ultra|Zlin Norden|\bIcon\b/i,
-    AircraftClassId.ultralight,
+    /Carbon ?Cub|Super Cub|\bCub\b|Husky|Draco|Maule|Beaver|Otter\b(?! Twin)/i,
+    AircraftClassId.stol,
   ],
-  [/\bSTOL\b|Cub\b|Husky|Draco|Carbon ?Cub|Super Cub|Beaver|Maule|Bush/i, AircraftClassId.stol],
   [/\bATR\b|Dash ?8|Q400|Saab 340|Twin Otter|Dornier 228/i, AircraftClassId.regionalTurboprop],
-  [/King ?Air|\bTBM\b|PC-?12|PC-?6|Caravan|Kodiak|Turbo ?prop|Porter/i, AircraftClassId.turboprop],
   [
-    /\bA3[1-8]\d|\bB?7[0-8]7\b|\bA2[02]\d|Boeing|Airbus|CRJ|\bE1[79]\d|Citation|Longitude|\bjet\b|Concorde|Vision Jet|\bHondaJet/i,
+    /King ?Air|\bTBM\b|PC-?12|PC-?6|Caravan|Cessna 208|Kodiak|Porter|\bDC-?3\b|\bC-?47\b/i,
+    AircraftClassId.turboprop,
+  ],
+  [
+    /\bA3[1-8]\d|A32NX|\bB?7[0-8]7\b|\bA2[02]\d|CRJ|\bE1[79]\d|Citation|Longitude|Concorde|Vision Jet|HondaJet|Eurofighter|Vulcan|Learjet|Phenom/i,
     AircraftClassId.jet,
+  ],
+  [
+    /Cessna 1[5-8]\d|\bC1[5-8]\d\b|PA-?28|Piper|SR2[02]|Cirrus|DA-?[24]0|Bonanza|Mooney/i,
+    AircraftClassId.lightPiston,
   ],
 ];
 
-/** The aircraft class for the aircraft an author names; a light piston when nothing matches. */
-export function aircraftClassFor(
-  ...texts: readonly (string | null | undefined)[]
-): AircraftClassId {
-  for (const text of texts) {
-    if (text === null || text === undefined || text === '') continue;
-    for (const [pattern, classId] of AircraftWords) {
-      if (pattern.test(text)) return classId;
-    }
+/**
+ * Words that only hint at a class ("a bush trip", "airliner"): taken when
+ * the tour's legs fit the class, since authors use them loosely.
+ */
+const AircraftWords: readonly (readonly [RegExp, AircraftClassId])[] = [
+  [/helicopter/i, AircraftClassId.helicopter],
+  [/float ?plane|seaplane|amphib/i, AircraftClassId.seaplane],
+  [/ultralight|\bULM\b/i, AircraftClassId.ultralight],
+  [/\bSTOL\b|\bbush\b/i, AircraftClassId.stol],
+  [/turbo ?prop/i, AircraftClassId.turboprop],
+  [/\bjets?\b|airliner|Boeing|Airbus/i, AircraftClassId.jet],
+];
+
+/** Classes picked by leg length alone, in order of preference. */
+const ByLegLength: readonly AircraftClassId[] = [
+  AircraftClassId.lightPiston,
+  AircraftClassId.stol,
+  AircraftClassId.ultralight,
+  AircraftClassId.turboprop,
+  AircraftClassId.regionalTurboprop,
+  AircraftClassId.jet,
+];
+
+const legsFit = (classId: AircraftClassId, legNm: number): boolean => {
+  const range = AircraftClasses[classId].legNm;
+  return legNm >= range.min && legNm <= range.max;
+};
+
+const firstMatch = (
+  table: readonly (readonly [RegExp, AircraftClassId])[],
+  text: string | null | undefined,
+): AircraftClassId | undefined =>
+  text === null || text === undefined ? undefined : table.find(([word]) => word.test(text))?.[1];
+
+/** What the author says about a tour, and how long its legs are. */
+export interface AircraftHints {
+  /** The aircraft the author names for the tour. */
+  readonly aircraft?: string | null | undefined;
+  readonly title?: string | null | undefined;
+  readonly description?: string | null | undefined;
+  /** The tour's median leg, nautical miles; null when it is not known. */
+  readonly medianLegNm: number | null;
+}
+
+/**
+ * The aircraft class of an imported tour:
+ * 1. a model in the aircraft the author names, or in the title;
+ * 2. a model or a hinting word in the description, when the legs fit
+ *    the class (descriptions mention other aircraft too);
+ * 3. the class whose legs fit the median leg;
+ * 4. a light piston.
+ */
+export function aircraftClassFor(hints: AircraftHints): AircraftClassId {
+  const named =
+    firstMatch(AircraftModels, hints.aircraft) ??
+    firstMatch(AircraftModels, hints.title) ??
+    firstMatch(AircraftWords, hints.aircraft);
+  if (named !== undefined) return named;
+  const legNm = hints.medianLegNm;
+  const fits = (classId: AircraftClassId | undefined): classId is AircraftClassId =>
+    classId !== undefined && (legNm === null || legsFit(classId, legNm));
+  for (const candidate of [
+    firstMatch(AircraftWords, hints.title),
+    firstMatch(AircraftModels, hints.description),
+    firstMatch(AircraftWords, hints.description),
+  ]) {
+    if (fits(candidate)) return candidate;
+  }
+  if (legNm !== null && legNm > 0) {
+    const byLength = ByLegLength.find((classId) => legsFit(classId, legNm));
+    if (byLength !== undefined) return byLength;
+    return legNm > AircraftClasses[AircraftClassId.jet].legNm.min
+      ? AircraftClassId.jet
+      : AircraftClassId.ultralight;
   }
   return AircraftClassId.lightPiston;
+}
+
+const Half = 0.5;
+
+/** The median great-circle leg of plans whose ends have positions; null when none has. */
+export function medianLegNm(plans: readonly LnmplnPlan[]): number | null {
+  const lengths = plans
+    .filter((plan) =>
+      [plan.departure, plan.destination].every(
+        (end) => Number.isFinite(end.latitude) && Number.isFinite(end.longitude),
+      ),
+    )
+    .map((plan) => greatCircleDistanceNm(plan.departure, plan.destination))
+    .sort((a, b) => a - b);
+  if (lengths.length === 0) return null;
+  // The two middle lengths (one and the same for an odd count), averaged.
+  const middle = (lengths.length - 1) * Half;
+  const low = lengths[Math.floor(middle)] as number;
+  const high = lengths[Math.ceil(middle)] as number;
+  return (low + high) * Half;
 }
