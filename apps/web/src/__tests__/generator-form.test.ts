@@ -30,6 +30,7 @@ import {
   problemKey,
   routeStops,
   toRequestBody,
+  warningLines,
   warningText,
   withAircraftClass,
   withRequest,
@@ -331,5 +332,25 @@ describe("the event's overflow airports", () => {
     };
     expect(eventOf(form).event?.alternates).toEqual(['KFLD', 'KATW']);
     expect(eventOf({ ...form, eventAlternates: ' ' }).event?.alternates).toBeUndefined();
+  });
+});
+
+describe('warning lines', () => {
+  it('says a repeated leg warning once, naming its legs, problems first', () => {
+    const lines = warningLines(
+      [
+        { code: WarningCode.legTooShort, leg: 0, limitNm: 40 },
+        { code: WarningCode.legTooShort, leg: 1, limitNm: 40 },
+        { code: WarningCode.legTooShort, leg: 5, limitNm: 40 },
+        { code: WarningCode.legTooLong, leg: 3, limitNm: 150 },
+        { code: WarningCode.closedAirport, ident: 'EDXX' },
+      ],
+      t,
+    );
+    expect(lines.map((line) => [line.problem, line.text])).toEqual([
+      [true, 'generator.warningClosed {"ident":"EDXX"}'],
+      [false, 'generator.warningLegsTooShort {"legs":"1, 2, 6","limit":40}'],
+      [false, 'generator.warningLegTooLong {"leg":4,"limit":150}'],
+    ]);
   });
 });

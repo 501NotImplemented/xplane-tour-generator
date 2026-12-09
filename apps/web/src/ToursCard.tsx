@@ -34,7 +34,7 @@ import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
 import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import { legResultText } from './flight-view';
-import { AircraftClassKeys, routeStops, warningText } from './generator-form';
+import { AircraftClassKeys, routeStops } from './generator-form';
 import {
   countryNamer,
   DefaultTourSort,
@@ -48,6 +48,7 @@ import {
   type TourListFilter,
 } from './tour-list-view';
 import { TourFilters } from './TourFilters';
+import { WarningList } from './WarningList';
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { LegIfrRoute } from './LegIfrRoute';
@@ -636,15 +637,7 @@ function TourEditor({
       {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}
       {briefing !== undefined && <Markdown text={briefing} />}
       <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
-      {tour.warnings.length > 0 && (
-        <ul className="warnings">
-          {tour.warnings.map((warning, index) => (
-            <li key={index} className="error">
-              {warningText(warning, t)}
-            </li>
-          ))}
-        </ul>
-      )}
+      <WarningList warnings={tour.warnings} folded />
 
       <p className={flying ? 'flying' : undefined}>
         {flying && `${t(testFlying ? CommonKey.testFlyFlying : CommonKey.toursFlying)} `}

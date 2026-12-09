@@ -354,6 +354,58 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
   }
 }
 
+/** Warnings that stop a leg being flown as planned; the rest are notes. */
+const ProblemCodes: ReadonlySet<WarningCode> = new Set<WarningCode>([
+  WarningCode.closedAirport,
+  WarningCode.unsuitableAirport,
+  WarningCode.customsMissing,
+  WarningCode.simulationOnly,
+]);
+
+/** Leg warnings said once for several legs ("Legs 1, 2, 4 are shorter…"). */
+const GroupedLegKeys: Partial<Record<WarningCode, CommonKey>> = {
+  [WarningCode.legTooShort]: CommonKey.generatorWarningLegsTooShort,
+  [WarningCode.legTooLong]: CommonKey.generatorWarningLegsTooLong,
+  [WarningCode.noAlternate]: CommonKey.generatorWarningLegsNoAlternate,
+  [WarningCode.darkLeg]: CommonKey.generatorWarningLegsDark,
+};
+
+/** One line of the warnings: the same warning of several legs said once. */
+export interface WarningLine {
+  readonly key: string;
+  readonly problem: boolean;
+  readonly text: string;
+}
+
+/**
+ * The warnings as lines, problems first: a leg warning that repeats
+ * with the same limit becomes one line naming its legs.
+ */
+export function warningLines(warnings: readonly RouteWarning[], t: TFunction): WarningLine[] {
+  const groups = new Map<string, RouteWarning[]>();
+  for (const warning of warnings) {
+    const grouped = GroupedLegKeys[warning.code] !== undefined && warning.leg !== undefined;
+    const key = grouped
+      ? `${warning.code}:${warning.limitNm ?? ''}:${warning.radiusNm ?? ''}`
+      : `${warning.code}:${warning.leg ?? ''}:${warning.ident ?? ''}`;
+    groups.set(key, [...(groups.get(key) ?? []), warning]);
+  }
+  const lines = [...groups.entries()].map(([key, members]): WarningLine => {
+    const first = members[0] as RouteWarning;
+    const groupKey = GroupedLegKeys[first.code];
+    const text =
+      members.length > 1 && groupKey !== undefined
+        ? t(groupKey, {
+            legs: members.map((warning) => (warning.leg ?? 0) + 1).join(', '),
+            limit: first.limitNm,
+            radius: first.radiusNm,
+          })
+        : warningText(first, t);
+    return { key, problem: ProblemCodes.has(first.code), text };
+  });
+  return [...lines.filter((line) => line.problem), ...lines.filter((line) => !line.problem)];
+}
+
 const ProblemKeys: Readonly<Record<GeneratorProblem, CommonKey>> = {
   [GeneratorProblem.unknownDeparture]: CommonKey.generatorProblemUnknownDeparture,
   [GeneratorProblem.unknownDestination]: CommonKey.generatorProblemUnknownDestination,

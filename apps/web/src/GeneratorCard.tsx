@@ -7,6 +7,7 @@
  */
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { WarningList } from './WarningList';
 import {
   AircraftClasses,
   CommonKey,
@@ -46,7 +47,6 @@ import {
   toRequestBody,
   toSurpriseBody,
   withRequest,
-  warningText,
   withAircraftClass,
   withCatalogEvent,
   type GeneratorForm,
@@ -632,15 +632,7 @@ function Candidate({
         {t(CommonKey.generatorScore, { score: Math.round(score.total) })}
       </span>
       {weather !== undefined && <WeatherSummary weather={weather} />}
-      {candidate.warnings.length > 0 && (
-        <ul className="warnings">
-          {candidate.warnings.map((warning, index) => (
-            <li key={index} className="error">
-              {warningText(warning, t)}
-            </li>
-          ))}
-        </ul>
-      )}
+      <WarningList warnings={candidate.warnings} />
       {selected && (
         <>
           <form

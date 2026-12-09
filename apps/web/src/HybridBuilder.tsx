@@ -19,7 +19,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { errorText } from './error-text';
-import { defaultTourDescription, routeStops, warningText } from './generator-form';
+import { defaultTourDescription, routeStops, warningLines } from './generator-form';
 import {
   canAddSection,
   candidateChoice,
@@ -285,9 +285,9 @@ export function HybridBuilder({
                   {hybridNoteText(note, t)}
                 </li>
               ))}
-              {candidate.warnings.map((warning, index) => (
-                <li key={`warning-${index}`} className="error">
-                  {warningText(warning, t)}
+              {warningLines(candidate.warnings, t).map((line) => (
+                <li key={line.key} className={line.problem ? 'error' : 'warning-note'}>
+                  {line.text}
                 </li>
               ))}
             </ul>
