@@ -391,6 +391,27 @@ export function ToursCard({
           })}
         </p>
       )}
+      {/* Above the list: with hundreds of tours, below it would be out of sight. */}
+      {tour && (
+        <TourEditor
+          key={tour.id}
+          tour={tour}
+          onChanged={changed}
+          onMessage={setMessage}
+          onOpen={onOpen}
+          onClose={close}
+          simulatorConnected={simulatorConnected}
+          canStartFlights={canStartFlights}
+          flying={activeTourId === tour.id}
+          testFlying={activeTourId === tour.id && activeTestFly}
+          onRecorder={onRecorder}
+          locales={locales}
+          onRemoved={() => {
+            close();
+            setChanges((count) => count + 1);
+          }}
+        />
+      )}
       {listing && shown === 0 && (
         <p className="muted">
           {query === '' && !favoritesOnly && !filtered
@@ -414,26 +435,6 @@ export function ToursCard({
           </ul>
         </div>
       ))}
-      {tour && (
-        <TourEditor
-          key={tour.id}
-          tour={tour}
-          onChanged={changed}
-          onMessage={setMessage}
-          onOpen={onOpen}
-          onClose={close}
-          simulatorConnected={simulatorConnected}
-          canStartFlights={canStartFlights}
-          flying={activeTourId === tour.id}
-          testFlying={activeTourId === tour.id && activeTestFly}
-          onRecorder={onRecorder}
-          locales={locales}
-          onRemoved={() => {
-            close();
-            setChanges((count) => count + 1);
-          }}
-        />
-      )}
     </section>
   );
 }
@@ -596,6 +597,11 @@ function TourEditor({
   const [ident, setIdent] = useState('');
   const [addAt, setAddAt] = useState(-1);
 
+  // Opened from far down the list: bring the details into view.
+  const editorRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    editorRef.current?.scrollIntoView?.({ behavior: 'smooth', block: 'start' });
+  }, []);
   const editable = editableIdents(tour);
   const loop = isLoopType(tour.type);
   const names = routeStops({ airports: tour.stops });
@@ -632,7 +638,7 @@ function TourEditor({
   const newIdent = ident.trim().toUpperCase();
   const briefing = briefingTextIn(tour.briefings, i18n.language);
   return (
-    <div className="tour-editor">
+    <div className="tour-editor" ref={editorRef}>
       <h3>
         {tour.favorite && '★ '}
         {titleIn(briefingTitles(tour.briefings), tour.name, i18n.language)}{' '}
