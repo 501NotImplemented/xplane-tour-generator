@@ -1048,6 +1048,103 @@ dialog.fly-leg label:not(.choice) {
   min-width: 0;
 }
 
+.tours-filters .country-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+/* Whose tours: a switch above the filters, each side with its count. */
+.tour-source {
+  display: flex;
+  margin: 10px 0 0;
+}
+
+.tour-source .count {
+  margin-left: 0.3em;
+  opacity: 0.75;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Several countries: a button that opens a searchable list of checkboxes. */
+.country-picker details {
+  position: relative;
+}
+
+.country-picker summary {
+  overflow: hidden;
+  padding: 4px 8px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.country-picker-panel {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 2px);
+  left: 0;
+  width: max(100%, 16rem);
+  padding: 6px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 18%);
+  color: var(--ink);
+}
+
+.country-picker-panel input[type='search'] {
+  width: 100%;
+}
+
+.country-picker-panel ul {
+  max-height: 16rem;
+  margin: 6px 0 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.country-picker-panel label {
+  display: block;
+  padding: 2px 0;
+  color: var(--ink);
+  font-size: var(--step-0);
+}
+
+/* The conditions set, each removable. */
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 6px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.filter-chips .chip {
+  padding: 2px 10px;
+  border: 1px solid var(--blue);
+  border-radius: 999px;
+  background: var(--inset);
+  color: var(--ink);
+  font-size: var(--step--1);
+  cursor: pointer;
+}
+
+.filter-chips .chip:hover {
+  background: var(--blue);
+  color: var(--on-blue);
+}
+
 .tour-group-heading {
   margin: 14px 0 4px;
   font-size: var(--step-0);
