@@ -1179,6 +1179,22 @@ dialog.fly-leg label:not(.choice) {
   color: var(--on-blue);
 }
 
+/* An open tour: back to the list, and the tours on either side. */
+.tour-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.tour-navigation-steps {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
 .tour-group-heading {
   margin: 14px 0 4px;
   font-size: var(--step-0);

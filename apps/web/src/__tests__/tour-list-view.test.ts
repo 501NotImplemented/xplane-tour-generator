@@ -14,6 +14,7 @@ import {
   tourFacets,
   TourSort,
   TourSource,
+  tourNeighbours,
   withoutChip,
   type GroupLabels,
 } from '../tour-list-view';
@@ -195,6 +196,25 @@ describe('tour list', () => {
     expect(one(TourSort.name)?.[0]).toBe('Alaska in January');
     expect(one(TourSort.distance)?.[0]).toBe('Around Frankfurt');
     expect(sortTours([], TourSort.name, Labels, 'en')).toEqual([]);
+  });
+
+  it("finds an open tour's neighbours across the groups as shown", () => {
+    const groups = sortTours(Tours, TourSort.country, Labels, 'en');
+    // Germany: Around Frankfurt; No country: Hand-made; Ukraine: Carpathians, Kyiv loop; …
+    expect(tourNeighbours(groups, 'Hand-made')).toEqual({
+      position: 2,
+      count: 5,
+      previous: 'Around Frankfurt',
+      next: 'Carpathians',
+    });
+    expect(tourNeighbours(groups, 'Around Frankfurt').previous).toBeUndefined();
+    expect(tourNeighbours(groups, 'Alaska in January').next).toBeUndefined();
+    expect(tourNeighbours(groups, 'gone')).toEqual({
+      position: 0,
+      count: 5,
+      previous: undefined,
+      next: undefined,
+    });
   });
 
   it('names countries in the UI language', () => {

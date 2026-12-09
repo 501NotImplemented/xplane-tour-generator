@@ -403,6 +403,26 @@ export function sortTours(
   }
 }
 
+/** Where an open tour sits in the list as shown, and the tours on either side. */
+export interface TourNeighbours {
+  /** 1-based; 0 when the tour is not in the list (filtered out). */
+  readonly position: number;
+  readonly count: number;
+  readonly previous: string | undefined;
+  readonly next: string | undefined;
+}
+
+export function tourNeighbours(groups: readonly TourGroup[], id: string): TourNeighbours {
+  const ids = groups.flatMap((group) => group.tours.map((tour) => tour.id));
+  const index = ids.indexOf(id);
+  return {
+    position: index + 1,
+    count: ids.length,
+    previous: index > 0 ? ids[index - 1] : undefined,
+    next: index >= 0 ? ids[index + 1] : undefined,
+  };
+}
+
 /** Country names in the UI language ("UA" → "Україна"); the code when unknown. */
 export function countryNamer(locale: string): (code: string) => string {
   let names: Intl.DisplayNames | undefined;

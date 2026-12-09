@@ -5,7 +5,7 @@
  * alternates, warnings, FMS export, the package download, copy and delete.
  * The open tour is drawn on the map of the Airports card.
  */
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   CommonKey,
@@ -44,7 +44,9 @@ import {
   readSavedFilter,
   shortRoute,
   sortTours,
+  tourNeighbours,
   TourSort,
+  type TourNeighbours,
   type TourListFilter,
 } from './tour-list-view';
 import { TourFilters } from './TourFilters';
@@ -203,10 +205,35 @@ export function ToursCard({
       );
   };
 
+  // The open tour takes the place of the list; back, the list is where it was.
+  const sectionRef = useRef<HTMLElement>(null);
+  const listScroll = useRef<number | undefined>(undefined);
+  const scroller = (): Element | null => scrollParent(sectionRef.current);
+  // The tour looked at last stays marked in the list on the way back.
+  const [lastOpened, setLastOpened] = useState<string>();
+  useEffect(() => {
+    if (tour !== undefined) setLastOpened(tour.id);
+  }, [tour]);
+  const openFromList = (id: string): void => {
+    listScroll.current ??= scroller()?.scrollTop;
+    onOpen(id);
+  };
   const close = (): void => {
     onOpen(undefined);
     onShow(undefined);
   };
+  useLayoutEffect(() => {
+    const panel = scroller();
+    if (panel === null) return;
+    if (openId !== undefined) {
+      // A new tour starts at its top, not where the last one was scrolled.
+      const section = sectionRef.current;
+      if (section !== null) panel.scrollTop = Math.max(0, section.offsetTop - panel.clientTop);
+    } else if (listScroll.current !== undefined && tour === undefined) {
+      panel.scrollTop = listScroll.current;
+      listScroll.current = undefined;
+    }
+  }, [openId, tour]);
 
   const importFile = async (file: File): Promise<void> => {
     try {
@@ -275,58 +302,69 @@ export function ToursCard({
   const shown = groups.reduce((count, group) => count + group.tours.length, 0);
   const problems = listing?.problems ?? [];
   return (
-    <section className="card tours">
+    <section className="card tours" ref={sectionRef}>
       <h2>{t(CommonKey.toursTitle)}</h2>
-      <div className="tours-toolbar">
-        <input
-          type="search"
-          placeholder={t(CommonKey.toursSearch)}
-          aria-label={t(CommonKey.toursSearch)}
-          value={query}
-          onChange={(event) => setQuery(event.target.value)}
-        />{' '}
-        <label>
+      {tour === undefined && (
+        <div className="tours-toolbar">
           <input
-            type="checkbox"
-            checked={favoritesOnly}
-            onChange={(event) => setFavoritesOnly(event.target.checked)}
+            type="search"
+            placeholder={t(CommonKey.toursSearch)}
+            aria-label={t(CommonKey.toursSearch)}
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
           />{' '}
-          {t(CommonKey.toursFavoritesOnly)}
-        </label>{' '}
-        <label className="file-button">
-          {t(CommonKey.toursImport)}
-          <input
-            type="file"
-            accept=".xtour"
-            onChange={(event) => {
-              const file = event.target.files?.[0];
-              event.target.value = '';
-              if (file) void importFile(file);
+          <label>
+            <input
+              type="checkbox"
+              checked={favoritesOnly}
+              onChange={(event) => setFavoritesOnly(event.target.checked)}
+            />{' '}
+            {t(CommonKey.toursFavoritesOnly)}
+          </label>{' '}
+          <label className="file-button">
+            {t(CommonKey.toursImport)}
+            <input
+              type="file"
+              accept=".xtour"
+              onChange={(event) => {
+                const file = event.target.files?.[0];
+                event.target.value = '';
+                if (file) void importFile(file);
+              }}
+            />
+          </label>{' '}
+          <LittleNavmapImport
+            onImported={(imported, warnings) => {
+              setMessage({
+                text: t(CommonKey.lnmImported, { name: imported.name }),
+                details: warnings.map((warning) => importWarningText(warning, t)),
+              });
+              setChanges((count) => count + 1);
+              onOpen(imported.id);
             }}
+            onError={(text) => setMessage({ text, error: true })}
           />
-        </label>{' '}
-        <LittleNavmapImport
-          onImported={(imported, warnings) => {
-            setMessage({
-              text: t(CommonKey.lnmImported, { name: imported.name }),
-              details: warnings.map((warning) => importWarningText(warning, t)),
-            });
-            setChanges((count) => count + 1);
-            onOpen(imported.id);
-          }}
-          onError={(text) => setMessage({ text, error: true })}
+        </div>
+      )}
+      {tour === undefined && (
+        <TourFilters
+          tours={all}
+          filter={filter}
+          onFilter={setFilter}
+          sort={sort}
+          onSort={setSort}
+          sortKeys={SortKeys}
+          typeKeys={TourTypeKeys}
+          countryName={countryName}
         />
-      </div>
-      <TourFilters
-        tours={all}
-        filter={filter}
-        onFilter={setFilter}
-        sort={sort}
-        onSort={setSort}
-        sortKeys={SortKeys}
-        typeKeys={TourTypeKeys}
-        countryName={countryName}
-      />
+      )}
+      {tour !== undefined && (
+        <TourNavigation
+          neighbours={tourNeighbours(groups, tour.id)}
+          onBack={close}
+          onOpen={(id) => onOpen(id)}
+        />
+      )}
       {message && (
         <div className={message.error ? 'error' : 'muted'} role="status">
           {message.text}
@@ -347,7 +385,6 @@ export function ToursCard({
           })}
         </p>
       )}
-      {/* Above the list: with hundreds of tours, below it would be out of sight. */}
       {tour && (
         <TourEditor
           key={tour.id}
@@ -368,29 +405,30 @@ export function ToursCard({
           }}
         />
       )}
-      {listing && shown === 0 && (
+      {tour === undefined && listing && shown === 0 && (
         <p className="muted">
           {query === '' && !favoritesOnly && !isFiltered(filter)
             ? t(CommonKey.toursEmpty)
             : t(CommonKey.toursNoMatch)}
         </p>
       )}
-      {groups.map((group) => (
-        <div key={group.heading ?? ''} className="tour-group">
-          {group.heading !== null && <h3 className="tour-group-heading">{group.heading}</h3>}
-          <ul className="tour-list">
-            {group.tours.map((summary) => (
-              <TourRow
-                key={summary.id}
-                summary={summary}
-                countryName={countryName}
-                open={summary.id === tour?.id}
-                onOpen={() => onOpen(summary.id)}
-              />
-            ))}
-          </ul>
-        </div>
-      ))}
+      {tour === undefined &&
+        groups.map((group) => (
+          <div key={group.heading ?? ''} className="tour-group">
+            {group.heading !== null && <h3 className="tour-group-heading">{group.heading}</h3>}
+            <ul className="tour-list">
+              {group.tours.map((summary) => (
+                <TourRow
+                  key={summary.id}
+                  summary={summary}
+                  countryName={countryName}
+                  open={summary.id === lastOpened}
+                  onOpen={() => openFromList(summary.id)}
+                />
+              ))}
+            </ul>
+          </div>
+        ))}
     </section>
   );
 }
@@ -552,11 +590,6 @@ function TourEditor({
   const [ident, setIdent] = useState('');
   const [addAt, setAddAt] = useState(-1);
 
-  // Opened from far down the list: bring the details into view.
-  const editorRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    editorRef.current?.scrollIntoView?.({ behavior: 'smooth', block: 'start' });
-  }, []);
   const editable = editableIdents(tour);
   const loop = isLoopType(tour.type);
   const names = routeStops({ airports: tour.stops });
@@ -593,7 +626,7 @@ function TourEditor({
   const newIdent = ident.trim().toUpperCase();
   const briefing = briefingTextIn(tour.briefings, i18n.language);
   return (
-    <div className="tour-editor" ref={editorRef}>
+    <div className="tour-editor">
       <h3>
         {tour.favorite && '★ '}
         {titleIn(briefingTitles(tour.briefings), tour.name, i18n.language)}{' '}
@@ -1312,5 +1345,61 @@ function EventLine({
       )}
       {past && <span className="muted"> · {t(CommonKey.toursEventPast)}</span>}
     </p>
+  );
+}
+
+/** The nearest ancestor that scrolls (the side panel); null when the page itself does. */
+function scrollParent(element: Element | null): Element | null {
+  for (let node = element?.parentElement ?? null; node !== null; node = node.parentElement) {
+    const overflow = getComputedStyle(node).overflowY;
+    if ((overflow === 'auto' || overflow === 'scroll') && node.scrollHeight > node.clientHeight) {
+      return node;
+    }
+  }
+  return document.scrollingElement;
+}
+
+/** Back to the list, and the tours before and after the open one as the list shows them. */
+function TourNavigation({
+  neighbours,
+  onBack,
+  onOpen,
+}: {
+  neighbours: TourNeighbours;
+  onBack: () => void;
+  onOpen: (id: string) => void;
+}) {
+  const { t } = useTranslation();
+  const { previous, next } = neighbours;
+  return (
+    <nav className="tour-navigation">
+      <button type="button" onClick={onBack}>
+        {t(CommonKey.toursBackToList)}
+      </button>
+      {neighbours.position > 0 && (
+        <span className="tour-navigation-steps">
+          <button
+            type="button"
+            disabled={previous === undefined}
+            onClick={() => previous !== undefined && onOpen(previous)}
+          >
+            {t(CommonKey.toursPreviousTour)}
+          </button>
+          <span className="muted">
+            {t(CommonKey.toursListPosition, {
+              position: neighbours.position,
+              count: neighbours.count,
+            })}
+          </span>
+          <button
+            type="button"
+            disabled={next === undefined}
+            onClick={() => next !== undefined && onOpen(next)}
+          >
+            {t(CommonKey.toursNextTour)}
+          </button>
+        </span>
+      )}
+    </nav>
   );
 }
