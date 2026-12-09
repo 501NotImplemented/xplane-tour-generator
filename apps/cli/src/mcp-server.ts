@@ -64,6 +64,7 @@ import {
   Application,
   customsCoverage,
   PlanFileMaxBytes,
+  planFileText,
   TourLimit,
   type GeneratorAirport,
   SeriesPresets,
@@ -91,7 +92,9 @@ const ImportLnmplnFilesInput = ImportLnmplnInput.omit({ plans: true }).extend({
     .array(z.string().min(1).max(ApiLimit.maxFileNameLength))
     .min(1)
     .max(TourLimit.maxStops)
-    .describe('Paths of .lnmpln, .fms or .gpx files, one leg each, in the order they are flown'),
+    .describe(
+      'Paths of .lnmpln, .fms, .gpx or MSFS .pln files, one leg each, in the order they are flown',
+    ),
 });
 
 export interface McpServerOptions {
@@ -411,7 +414,7 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Import flight plans',
       description:
         'A new tour from flight plan files, one leg each, flown in the order given: Little ' +
-        'Navmap .lnmpln, X-Plane .fms or GPX (a route, waypoints or a track, whose ends are ' +
+        'Navmap .lnmpln, X-Plane .fms, Microsoft Flight Simulator .pln or GPX (a route, waypoints or a track, whose ends are ' +
         'taken as the nearest airports). Every airport must be in the database; the route ' +
         'is worked out again and the points ' +
         "between the airports become the legs' waypoints. Plans that do not join up get a leg " +
@@ -425,7 +428,7 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
           input.files.map(async (file) => {
             if ((await stat(file)).size > PlanFileMaxBytes)
               throw new Error(`${file} is larger than a flight plan.`);
-            return { name: path.basename(file), text: await readFile(file, 'utf8') };
+            return { name: path.basename(file), text: planFileText(await readFile(file)) };
           }),
         );
         const result = await api.importLnmpln({
@@ -433,6 +436,9 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
           plans,
           ...(input.name === undefined ? {} : { name: input.name }),
           ...(input.plannedAt === undefined ? {} : { plannedAt: input.plannedAt }),
+          ...(input.splitAtAirports === undefined
+            ? {}
+            : { splitAtAirports: input.splitAtAirports }),
         });
         return { tour: brief(result.tour), warnings: result.warnings };
       }),

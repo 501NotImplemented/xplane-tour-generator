@@ -455,7 +455,7 @@ export const ImportLnmplnInput = z.object({
         text: z
           .string()
           .max(PlanFileMaxBytes)
-          .describe('The plan file: Little Navmap .lnmpln, X-Plane .fms or GPX'),
+          .describe('The plan file: Little Navmap .lnmpln, X-Plane .fms, GPX or MSFS .pln'),
       }),
     )
     .min(1)
@@ -467,6 +467,13 @@ export const ImportLnmplnInput = z.object({
     .datetime({ offset: true })
     .optional()
     .describe('ISO 8601 time of the first departure; default: now'),
+  splitAtAirports: z
+    .boolean()
+    .optional()
+    .describe(
+      'Cut a plan at the airports between its ends, one leg each (a tour in one file); ' +
+        'default: false, airports between the ends are waypoints',
+    ),
 });
 export type ImportLnmplnInput = z.output<typeof ImportLnmplnInput>;
 

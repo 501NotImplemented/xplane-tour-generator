@@ -1,6 +1,16 @@
 import { describe, expect, it } from 'vitest';
 import { LnmplnError, LnmplnWaypointType } from '../lnmpln';
-import { PlanFileFormat, parseFms, parseGpx, parsePlanFile, planFileFormat } from '../plan-files';
+import { FlightRules } from '../tour.constants';
+import {
+  PlanFileFormat,
+  parseFms,
+  parseGpx,
+  parseMsfsPln,
+  parsePlanFile,
+  planFileFormat,
+  planFileText,
+  splitAtAirports,
+} from '../plan-files';
 
 // Made-up airports and points: none of this is real navdata.
 const fms1100 = [
@@ -117,6 +127,106 @@ describe('parseGpx', () => {
   });
 });
 
+// Made-up airports and points, in the shape MSFS 2020 saves.
+const waypoint = (id: string, type: string, position: string | null): string =>
+  `<ATCWaypoint id="${id}"><ATCWaypointType>${type}</ATCWaypointType>` +
+  (position === null ? '' : `<WorldPosition>${position}</WorldPosition>`) +
+  `<ICAO><ICAOIdent>${id}</ICAOIdent></ICAO></ATCWaypoint>`;
+const msfs = (body: string, head = ''): string =>
+  '<?xml version="1.0" encoding="UTF-8"?><SimBase.Document Type="AceXML" version="1,0">' +
+  `<FlightPlan.FlightPlan>${head}${body}</FlightPlan.FlightPlan></SimBase.Document>`;
+const msfs2020 = msfs(
+  waypoint('ZZAA', 'Airport', 'N48° 6\' 0.00",E25° 6\' 0.00",+000410.00') +
+    waypoint('KILO', 'Intersection', 'N48° 12\' 0.00",E25° 18\' 0.00",+004500.00') +
+    waypoint('Lake', 'User', 'S1° 30\' 0.00",W2° 15\' 0.00",+0000-2') +
+    waypoint('ZZBB', 'Airport', 'N48° 24\' 0.00",E25° 36\' 0.00",+000980.00'),
+  '<FPType>VFR</FPType><CruisingAlt>4500</CruisingAlt>',
+);
+
+describe('parseMsfsPln', () => {
+  it('reads the airports at the ends and the points between, with their heights', () => {
+    const plan = parseMsfsPln(msfs2020);
+    expect(plan.departure).toMatchObject({ ident: 'ZZAA', latitude: 48.1, longitude: 25.1 });
+    expect(plan.destination).toMatchObject({ ident: 'ZZBB', type: LnmplnWaypointType.airport });
+    expect(plan.waypoints.map((point) => [point.ident, point.type, point.altitudeFeet])).toEqual([
+      ['KILO', LnmplnWaypointType.waypoint, 4500],
+      ['Lake', LnmplnWaypointType.user, null],
+    ]);
+    expect(plan.waypoints[1]).toMatchObject({ latitude: -1.5, longitude: -2.25 });
+    expect(plan).toMatchObject({ flightRules: FlightRules.vfr, cruiseFeet: 4500 });
+  });
+
+  it('takes the ends from DepartureID and DestinationID when there are no waypoints (MSFS 2024)', () => {
+    const plan = parseMsfsPln(
+      msfs(
+        '',
+        '<DepartureID>ZZAA</DepartureID><DestinationID>ZZBB</DestinationID>' +
+          '<DepartureLLA>N48° 6\' 0.00",E25° 6\' 0.00",+000410.00</DepartureLLA>',
+      ),
+    );
+    expect(plan.departure).toMatchObject({ ident: 'ZZAA', latitude: 48.1 });
+    expect(plan.destination.ident).toBe('ZZBB');
+    expect(plan.destination.latitude).toBeNaN();
+    expect(plan.flightRules).toBeNull();
+  });
+
+  it('keeps an airport without a position by its ident and leaves out other such points', () => {
+    const plan = parseMsfsPln(
+      msfs(
+        waypoint('ZZAA', 'Airport', null) +
+          waypoint('NOPOS', 'Intersection', null) +
+          waypoint('ZZBB', 'Airport', null),
+      ),
+    );
+    expect([plan.departure.ident, plan.destination.ident]).toEqual(['ZZAA', 'ZZBB']);
+    expect(plan.waypoints).toEqual([]);
+  });
+
+  it('refuses what is not an MSFS plan, or one without airports at its ends', () => {
+    expect(() => parseMsfsPln('<LittleNavmap/>')).toThrow(/Microsoft Flight Simulator/);
+    expect(() =>
+      parseMsfsPln(msfs(waypoint('KILO', 'Intersection', 'N1° 0\' 0",E1° 0\' 0"'))),
+    ).toThrow(LnmplnError);
+  });
+
+  it('reads a Little Navmap plan saved under a .pln name', () => {
+    const lnm =
+      '<LittleNavmap><Flightplan><Waypoints>' +
+      '<Waypoint><Ident>ZZAA</Ident><Type>AIRPORT</Type><Pos Lon="25.1" Lat="48.1"/></Waypoint>' +
+      '<Waypoint><Ident>ZZBB</Ident><Type>AIRPORT</Type><Pos Lon="25.6" Lat="48.4"/></Waypoint>' +
+      '</Waypoints></Flightplan></LittleNavmap>';
+    expect(parsePlanFile('leg.pln', lnm).destination.ident).toBe('ZZBB');
+  });
+});
+
+describe('splitAtAirports', () => {
+  it('cuts a one-file tour at the airports between its ends', () => {
+    const plan = parseMsfsPln(
+      msfs(
+        waypoint('ZZAA', 'Airport', 'N48° 6\' 0",E25° 6\' 0"') +
+          waypoint('KILO', 'Intersection', 'N48° 12\' 0",E25° 18\' 0"') +
+          waypoint('ZZCC', 'Airport', 'N48° 18\' 0",E25° 24\' 0"') +
+          waypoint('ZZBB', 'Airport', 'N48° 24\' 0",E25° 36\' 0"'),
+      ),
+    );
+    const legs = splitAtAirports(plan);
+    expect(legs.map((leg) => [leg.departure.ident, leg.destination.ident])).toEqual([
+      ['ZZAA', 'ZZCC'],
+      ['ZZCC', 'ZZBB'],
+    ]);
+    expect(legs[0]?.waypoints.map((point) => point.ident)).toEqual(['KILO']);
+    expect(splitAtAirports(parseFms(fms1100))).toHaveLength(1);
+  });
+});
+
+describe('planFileText', () => {
+  it('reads UTF-16 with a byte order mark, and UTF-8 otherwise', () => {
+    const utf16 = new Uint8Array([0xff, 0xfe, 0x3c, 0x00, 0x61, 0x00]);
+    expect(planFileText(utf16)).toBe('<a');
+    expect(planFileText(new TextEncoder().encode('Zürich'))).toBe('Zürich');
+  });
+});
+
 describe('parsePlanFile', () => {
   it('tells the format by the extension, else by the content', () => {
     expect(planFileFormat('a.FMS', '')).toBe(PlanFileFormat.fms);
@@ -124,11 +234,13 @@ describe('parsePlanFile', () => {
     expect(planFileFormat('plan', fms1100)).toBe(PlanFileFormat.fms);
     expect(planFileFormat('plan', '<gpx></gpx>')).toBe(PlanFileFormat.gpx);
     expect(planFileFormat('plan', '<LittleNavmap/>')).toBe(PlanFileFormat.lnmpln);
+    expect(planFileFormat('a.PLN', '')).toBe(PlanFileFormat.msfs);
+    expect(planFileFormat('plan', msfs2020)).toBe(PlanFileFormat.msfs);
     expect(planFileFormat('plan.txt', 'text')).toBeUndefined();
   });
 
   it('reads each format, and names the supported ones when it cannot', () => {
     expect(parsePlanFile('leg.fms', fms1100).destination.ident).toBe('ZZBB');
-    expect(() => parsePlanFile('leg.txt', 'text')).toThrow(/\.lnmpln, \.fms or \.gpx/);
+    expect(() => parsePlanFile('leg.txt', 'text')).toThrow(/\.lnmpln, \.fms, \.gpx or MSFS \.pln/);
   });
 });

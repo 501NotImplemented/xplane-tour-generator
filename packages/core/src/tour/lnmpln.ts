@@ -444,10 +444,13 @@ export function parseLnmpln(xml: string): LnmplnPlan {
 
 /** A plan's points between the airports, as a leg's waypoints. */
 export const planWaypoints = (plan: LnmplnPlan): TourWaypoint[] =>
-  plan.waypoints.map((entry) => ({
-    ident: entry.ident,
-    name: entry.name,
-    latitude: entry.latitude,
-    longitude: entry.longitude,
-    radiusNm: null,
-  }));
+  // An airport of an MSFS 2024 plan may have no position (plan-files.ts).
+  plan.waypoints
+    .filter((entry) => Number.isFinite(entry.latitude) && Number.isFinite(entry.longitude))
+    .map((entry) => ({
+      ident: entry.ident,
+      name: entry.name,
+      latitude: entry.latitude,
+      longitude: entry.longitude,
+      radiusNm: null,
+    }));

@@ -68,6 +68,7 @@ import {
   tourFromCandidate,
   tourLnmpln,
   parsePlanFile,
+  splitAtAirports,
   AirportMatchRadiusNm,
   greatCircleDistanceNm,
   seedFromText,
@@ -1165,9 +1166,12 @@ export class TourApi {
    * airports as the legs' waypoints.
    */
   async importLnmpln(input: ImportLnmplnInput): Promise<ImportPlansResult> {
-    const plans = input.plans.map((file) => {
+    const plans = input.plans.flatMap((file) => {
       try {
-        return { file, plan: parsePlanFile(file.name, file.text) };
+        const plan = parsePlanFile(file.name, file.text);
+        return input.splitAtAirports === true
+          ? splitAtAirports(plan).map((leg) => ({ file, plan: leg }))
+          : [{ file, plan }];
       } catch (error) {
         if (error instanceof LnmplnError)
           throw new ApiError(ApiErrorCode.badPlan, `${file.name}: ${error.message}`);
@@ -1220,7 +1224,7 @@ export class TourApi {
         ? { ...defaultRules(true), flightRules: FlightRules.vfr }
         : defaultRules(aircraft.visualRules);
     const at = this.now().toISOString();
-    const first = input.plans[0]?.name.replace(/\.(lnmpln|fms|gpx)$/i, '').trim();
+    const first = input.plans[0]?.name.replace(/\.(lnmpln|fms|gpx|pln)$/i, '').trim();
     const name =
       input.name ??
       (input.plans.length === 1 && first !== undefined && first !== ''
