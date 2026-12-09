@@ -249,10 +249,12 @@ function tourName(title: string, set: PlanSet, sets: number, part: number, parts
   return `${truncate(withFolder, TourLimit.maxNameLength - suffix.length)}${suffix}`;
 }
 
-function description(meta: TourMeta, origin: TourOrigin): string {
-  const credit = `Imported from ${origin.site}: "${origin.title}" by ${origin.author} (${origin.url}).`;
-  const text = (meta.description ?? '').trim();
-  return truncate(text === '' ? credit : `${text}\n\n${credit}`, TourLimit.maxDescriptionLength);
+/**
+ * The author's own text. The credit is the tour's origin, which the
+ * application shows apart from the description.
+ */
+function description(meta: TourMeta): string {
+  return truncate((meta.description ?? '').trim(), TourLimit.maxDescriptionLength);
 }
 
 const reasonFor = (set: PlanSet): string =>
@@ -314,7 +316,7 @@ export async function importTourFolder(
         }
         await api.updateTour({
           id,
-          description: description(meta, origin),
+          description: description(meta),
           tags: [CommunityImport.tag],
           ...(coverSet ? { coverCredit: `${origin.author}, ${origin.site}` } : {}),
         });

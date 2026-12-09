@@ -149,7 +149,7 @@ describe('runImportTours', () => {
     expect(tour.origin).toMatchObject({ author: 'Someone', site: 'example.org', version: '1.0' });
     expect(tour.author.name).toBe('Someone');
     expect(tour.tags).toEqual(['community']);
-    expect(tour.description).toMatch(/^Fly the fields\.\n\nImported from example\.org/);
+    expect(tour.description).toBe('Fly the fields.');
     expect(tour.cover).toMatchObject({ mediaType: 'image/webp', credit: 'Someone, example.org' });
 
     // A second run: nothing new.

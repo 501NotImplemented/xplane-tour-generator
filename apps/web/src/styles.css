@@ -1395,9 +1395,39 @@ dialog.fly-leg label:not(.choice) {
 }
 
 /* The credit of an imported tour: the original and its author. */
+/* Where an imported tour comes from: set apart from the author's text. */
 .tour-origin {
-  margin: 0.25rem 0 0.5rem;
+  margin: 0.75rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--blue);
+  border-radius: 4px;
+  background: var(--inset);
   font-size: 0.9em;
+}
+
+.tour-origin p {
+  margin: 0.15rem 0;
+}
+
+.tour-origin-label {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--ink-soft);
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* The original's title reads as a placeholder chip. */
+.tour-origin-title {
+  padding: 0.05rem 0.4rem;
+  border: 1px dashed var(--blue);
+  border-radius: 3px;
+  background: var(--surface);
+  font-weight: 600;
+  white-space: normal;
 }
 
 /* Tour photos: a strip in the list, a wide picture in the open tour. */
