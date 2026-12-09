@@ -718,6 +718,40 @@ dialog.fly-leg label:not(.choice) {
   padding-left: 20px;
 }
 
+/* Notes: worth knowing, nothing stops the flight. */
+.warnings .warning-note {
+  color: var(--amber);
+}
+
+/* An open tour's warnings fold into one line unless one is a problem. */
+.tour-warnings {
+  margin: 8px 0;
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--amber);
+  border-radius: 4px;
+  background: var(--inset);
+}
+
+.tour-warnings.has-problems {
+  border-left-color: var(--red);
+}
+
+.tour-warnings summary {
+  color: var(--amber);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tour-warnings.has-problems summary {
+  color: var(--red);
+}
+
+.tour-warnings p {
+  margin: 4px 0 0;
+  font-size: var(--step--1);
+}
+
 .candidates .legs > li,
 .tour-editor .legs > li {
   margin: 4px 0;
