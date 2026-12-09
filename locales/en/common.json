@@ -379,6 +379,9 @@
     "notReviewed": "not reviewed",
     "notReviewedHint": "Made by a tour series and not looked over by you yet: check the route, rules and briefing before you share it.",
     "markReviewed": "Mark as reviewed",
+    "origin": "Based on a tour from {{site}}:",
+    "originBy": "by",
+    "originLicense": "Shared under: {{license}}",
     "positioning": "Positioning leg",
     "positioningHint": "Flown to reach the next route of the airline, not one of its routes.",
     "timetableFlight": "Timetable: {{flight}}"

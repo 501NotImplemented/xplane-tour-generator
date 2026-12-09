@@ -876,6 +876,38 @@ describe('tour API', () => {
     expect(whole.tour.stops.map((stop) => stop.ident)).toEqual(['G55', 'G66']);
   });
 
+  it('keeps where an imported tour came from, and names its author', async () => {
+    const { api } = await withLibrary();
+    const origin = {
+      site: 'example.org',
+      url: 'https://example.org/tours/1',
+      title: 'Grid tour',
+      author: 'Someone',
+      authorUrl: 'https://example.org/someone',
+      license: 'CC BY 4.0',
+      version: '1.2',
+      retrievedAt: '2026-12-09T00:00:00Z',
+    };
+    const fms = [
+      'I',
+      '1100 Version',
+      'CYCLE 2612',
+      'ADEP G55',
+      'ADES G56',
+      'NUMENR 2',
+      '1 G55 ADEP 300.000000 49.500000 30.000000',
+      '1 G56 ADES 300.000000 49.500000 30.600000',
+    ].join('\n');
+    const { tour } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [{ name: 'leg.fms', text: fms }],
+      origin,
+    });
+    expect(tour.origin).toEqual(origin);
+    expect(tour.author).toEqual({ name: 'Someone', source: 'import' });
+    expect((await api.getTour({ id: tour.id })).tour.origin).toEqual(origin);
+  });
+
   it('looks for a tour picture once, keeps it, and finds another on request', async () => {
     const { library } = await withLibrary();
     const asked: (readonly string[])[] = [];

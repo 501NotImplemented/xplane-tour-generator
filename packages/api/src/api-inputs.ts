@@ -34,6 +34,7 @@ import {
 import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
 import { ApiLimit } from './api.constants';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
+import { OriginSchema } from './origin-schema';
 import { SceneryListSchema } from './scenery-schema';
 import { LegRulesSchema, TourRulesSchema, WaypointSchema } from './rule-schema';
 
@@ -467,6 +468,9 @@ export const ImportLnmplnInput = z.object({
     .datetime({ offset: true })
     .optional()
     .describe('ISO 8601 time of the first departure; default: now'),
+  origin: OriginSchema.optional().describe(
+    'Where the plans were published, by whom and under which terms; kept with the tour',
+  ),
   splitAtAirports: z
     .boolean()
     .optional()

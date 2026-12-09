@@ -1242,6 +1242,12 @@ export class TourApi {
       ...routed,
       version: TourFormat.firstVersion,
       legs: routed.legs.map((leg, index) => ({ ...leg, waypoints: waypoints.get(index) ?? [] })),
+      ...(input.origin === undefined
+        ? {}
+        : {
+            origin: input.origin,
+            author: { name: input.origin.author, source: TourSource.import },
+          }),
     };
     await this.library().create(tour);
     return { tour: (await this.library().get(tour.id)) ?? tour, warnings };

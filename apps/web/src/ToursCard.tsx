@@ -24,6 +24,7 @@ import {
   eventTiming,
   type Tour,
   type TourEdit,
+  type TourOrigin,
   type TourPicture,
   type TourSummary,
 } from '@xtour/core';
@@ -670,6 +671,7 @@ function TourEditor({
           </button>
         </p>
       )}
+      {tour.origin && <TourOriginView origin={tour.origin} />}
       {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
       {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}
       {briefing !== undefined && <Markdown text={briefing} />}
@@ -1249,6 +1251,29 @@ function TourEditor({
 }
 
 /** The tour's photo with its credit, as the licence asks. */
+/** Who made the tour this one was imported from, with links to the original. */
+function TourOriginView({ origin }: { readonly origin: TourOrigin }) {
+  const { t } = useTranslation();
+  return (
+    <p className="tour-origin">
+      {t(CommonKey.toursOrigin, { site: origin.site })}{' '}
+      <a href={origin.url} target="_blank" rel="noreferrer">
+        {origin.title}
+      </a>
+      {origin.version !== null && ` v${origin.version}`} {t(CommonKey.toursOriginBy)}{' '}
+      {origin.authorUrl === null ? (
+        origin.author
+      ) : (
+        <a href={origin.authorUrl} target="_blank" rel="noreferrer">
+          {origin.author}
+        </a>
+      )}
+      <br />
+      <span className="muted">{t(CommonKey.toursOriginLicense, { license: origin.license })}</span>
+    </p>
+  );
+}
+
 function TourPictureView({
   picture,
   onAnother,

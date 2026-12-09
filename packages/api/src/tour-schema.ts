@@ -32,6 +32,7 @@ import { ApiLimit } from './api.constants';
 import { TimetableLimit } from './timetable-library';
 import { CompleteGeneratorRequest, HybridSectionSchema, toGeneratorRequest } from './api-inputs';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
+import { OriginSchema } from './origin-schema';
 import { SceneryListSchema } from './scenery-schema';
 import {
   AltitudeFeet,
@@ -311,6 +312,7 @@ export const TourSchema = z
       })
       .nullable()
       .optional(),
+    origin: OriginSchema.optional(),
     briefings: BriefingsSchema.optional(),
     scenery: SceneryListSchema.optional(),
     testFly: z
