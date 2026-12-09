@@ -345,4 +345,6 @@ export interface TourSummary {
   readonly titles?: Readonly<Record<string, string>> | undefined;
   /** Present (false) only for a generated tour not reviewed yet. */
   readonly reviewed?: false | undefined;
+  /** Where an imported tour comes from: the list tells them from the pilot's own. */
+  readonly origin?: { readonly site: string; readonly author: string } | undefined;
 }

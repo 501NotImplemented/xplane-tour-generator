@@ -39,12 +39,15 @@ import {
   countryNamer,
   DefaultTourSort,
   filterTours,
+  isFiltered,
   NoTourFilter,
+  readSavedFilter,
+  shortRoute,
   sortTours,
-  tourFacets,
   TourSort,
   type TourListFilter,
 } from './tour-list-view';
+import { TourFilters } from './TourFilters';
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { LegIfrRoute } from './LegIfrRoute';
@@ -253,10 +256,6 @@ export function ToursCard({
       })),
     [listing, language],
   );
-  const facets = useMemo(
-    () => tourFacets(all, countryName, language),
-    [all, countryName, language],
-  );
   const groups = useMemo(
     () =>
       sortTours(
@@ -273,31 +272,6 @@ export function ToursCard({
     [all, filter, sort, countryName, language, t],
   );
   const shown = groups.reduce((count, group) => count + group.tours.length, 0);
-  const filtered = filter !== NoTourFilter && Object.values(filter).some((value) => value !== '');
-  const select = <K extends keyof TourListFilter>(
-    key: K,
-    label: CommonKey,
-    values: readonly TourListFilter[K][],
-    text: (value: TourListFilter[K]) => string,
-  ) => (
-    <label>
-      {t(label)}
-      <select
-        value={filter[key]}
-        onChange={(event) =>
-          setFilter({ ...filter, [key]: event.target.value as TourListFilter[K] })
-        }
-      >
-        <option value="">{t(CommonKey.toursFilterAny)}</option>
-        {[...new Set([...values, ...(filter[key] === '' ? [] : [filter[key]])])].map((value) => (
-          <option key={value} value={value}>
-            {text(value)}
-          </option>
-        ))}
-      </select>
-    </label>
-  );
-
   const problems = listing?.problems ?? [];
   return (
     <section className="card tours">
@@ -342,35 +316,16 @@ export function ToursCard({
           onError={(text) => setMessage({ text, error: true })}
         />
       </div>
-      {all.length > 1 && (
-        <div className="tours-filters">
-          {select('country', CommonKey.toursFilterCountry, facets.countries, countryName)}
-          {select('type', CommonKey.toursFilterType, facets.types, (type) =>
-            type === '' ? '' : t(TourTypeKeys[type]),
-          )}
-          {select('aircraftClass', CommonKey.toursFilterAircraft, facets.aircraftClasses, (id) =>
-            id === '' ? '' : t(AircraftClassKeys[id]),
-          )}
-          {select('status', CommonKey.toursFilterStatus, facets.statuses, (status) =>
-            status === '' ? '' : statusText(status, t),
-          )}
-          <label>
-            {t(CommonKey.toursSort)}
-            <select value={sort} onChange={(event) => setSort(event.target.value as TourSort)}>
-              {Object.values(TourSort).map((value) => (
-                <option key={value} value={value}>
-                  {t(SortKeys[value])}
-                </option>
-              ))}
-            </select>
-          </label>
-          {filtered && (
-            <button type="button" onClick={() => setFilter(NoTourFilter)}>
-              {t(CommonKey.toursFilterClear)} ({all.length})
-            </button>
-          )}
-        </div>
-      )}
+      <TourFilters
+        tours={all}
+        filter={filter}
+        onFilter={setFilter}
+        sort={sort}
+        onSort={setSort}
+        sortKeys={SortKeys}
+        typeKeys={TourTypeKeys}
+        countryName={countryName}
+      />
       {message && (
         <div className={message.error ? 'error' : 'muted'} role="status">
           {message.text}
@@ -414,7 +369,7 @@ export function ToursCard({
       )}
       {listing && shown === 0 && (
         <p className="muted">
-          {query === '' && !favoritesOnly && !filtered
+          {query === '' && !favoritesOnly && !isFiltered(filter)
             ? t(CommonKey.toursEmpty)
             : t(CommonKey.toursNoMatch)}
         </p>
@@ -470,17 +425,7 @@ function saveListChoice(key: string, value: unknown): void {
 
 function loadFilter(): TourListFilter {
   try {
-    const saved = JSON.parse(localStorage.getItem(FilterStorageKey) ?? 'null') as unknown;
-    if (typeof saved !== 'object' || saved === null) return NoTourFilter;
-    const fields = saved as Record<string, unknown>;
-    const text = (key: keyof TourListFilter) =>
-      typeof fields[key] === 'string' ? (fields[key] as string) : '';
-    return {
-      country: text('country'),
-      type: text('type') as TourListFilter['type'],
-      aircraftClass: text('aircraftClass') as TourListFilter['aircraftClass'],
-      status: text('status') as TourListFilter['status'],
-    };
+    return readSavedFilter(JSON.parse(localStorage.getItem(FilterStorageKey) ?? 'null'));
   } catch {
     return NoTourFilter;
   }
@@ -509,6 +454,7 @@ function TourRow({
   onOpen: () => void;
 }) {
   const { t } = useTranslation();
+  const route = shortRoute(summary.route);
   return (
     <li className={open ? 'selected tour-row' : 'tour-row'}>
       {summary.cover ? (
@@ -535,7 +481,15 @@ function TourRow({
       )}
       {/* Route and figures on their own lines: no separator starts a wrapped line. */}
       <span className="tour-row-route">
-        <code className="tour-route-idents">{summary.route.join(' ')}</code>
+        <code className="tour-route-idents" title={summary.route.join(' ')}>
+          {route.idents.join(' ')}
+        </code>
+        {route.hidden > 0 && (
+          <span className="muted" title={summary.route.join(' ')}>
+            {' '}
+            {t(CommonKey.toursRouteHidden, { count: route.hidden })}
+          </span>
+        )}
       </span>
       <span className="muted tour-row-facts">
         {t(CommonKey.generatorSummary, {

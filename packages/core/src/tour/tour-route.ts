@@ -457,6 +457,9 @@ export function summarizeTour(tour: Tour): TourSummary {
     ...(tour.cover === undefined || tour.cover === null ? {} : { cover: tour.cover }),
     ...briefingTitles(tour),
     ...(tour.reviewed === false ? { reviewed: false as const } : {}),
+    ...(tour.origin === undefined
+      ? {}
+      : { origin: { site: tour.origin.site, author: tour.origin.author } }),
   };
 }
 
