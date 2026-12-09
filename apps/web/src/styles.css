@@ -1394,6 +1394,12 @@ dialog.fly-leg label:not(.choice) {
   white-space: pre-line;
 }
 
+/* The credit of an imported tour: the original and its author. */
+.tour-origin {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 0.9em;
+}
+
 /* Tour photos: a strip in the list, a wide picture in the open tour. */
 .tour-row {
   display: grid;

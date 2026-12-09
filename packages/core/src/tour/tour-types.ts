@@ -189,6 +189,27 @@ export interface TourPicture {
   readonly retrievedAt: string;
 }
 
+/**
+ * Where a tour imported from someone else's work came from: the page it
+ * was published on, its author and the terms it was shared under. The
+ * tour names them wherever it is shown, and a package keeps them.
+ */
+export interface TourOrigin {
+  /** The site or publication, such as "flightsim.to". */
+  readonly site: string;
+  /** The page of the original. */
+  readonly url: string;
+  /** The original's title there. */
+  readonly title: string;
+  readonly author: string;
+  readonly authorUrl: string | null;
+  /** "CC BY-SA 4.0", or the site's terms, in plain text. */
+  readonly license: string;
+  /** The original's version, as its author numbered it. */
+  readonly version: string | null;
+  readonly retrievedAt: string;
+}
+
 /** The author's own cover image; the file is kept apart from the tour. */
 export interface TourCover {
   readonly mediaType: CoverMediaType;
@@ -287,6 +308,8 @@ export interface Tour {
   readonly picture?: TourPicture | null | undefined;
   /** The author's cover image; absent or null: none (the photo is used). */
   readonly cover?: TourCover | null | undefined;
+  /** The original this tour was imported from; absent: the tour's own. */
+  readonly origin?: TourOrigin | undefined;
   /** Briefings by language code ("en", "uk"); absent in older tours. */
   readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
   /** Scenery the author recommends or requires; absent in older tours. */
