@@ -677,8 +677,8 @@ function TourEditor({
           </button>
         </p>
       )}
-      {tour.origin && <TourOriginView origin={tour.origin} />}
       {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
+      {tour.origin && <TourOriginView origin={tour.origin} />}
       {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}
       {briefing !== undefined && <Markdown text={briefing} />}
       <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
@@ -1261,22 +1261,24 @@ function TourEditor({
 function TourOriginView({ origin }: { readonly origin: TourOrigin }) {
   const { t } = useTranslation();
   return (
-    <p className="tour-origin">
-      {t(CommonKey.toursOrigin, { site: origin.site })}{' '}
-      <a href={origin.url} target="_blank" rel="noreferrer">
-        {origin.title}
-      </a>
-      {origin.version !== null && ` v${origin.version}`} {t(CommonKey.toursOriginBy)}{' '}
-      {origin.authorUrl === null ? (
-        origin.author
-      ) : (
-        <a href={origin.authorUrl} target="_blank" rel="noreferrer">
-          {origin.author}
+    <aside className="tour-origin" aria-label={t(CommonKey.toursOriginHeading)}>
+      <span className="tour-origin-label">{t(CommonKey.toursOriginHeading)}</span>
+      <p>
+        {t(CommonKey.toursOrigin, { site: origin.site })}{' '}
+        <a className="tour-origin-title" href={origin.url} target="_blank" rel="noreferrer">
+          {origin.title}
         </a>
-      )}
-      <br />
-      <span className="muted">{t(CommonKey.toursOriginLicense, { license: origin.license })}</span>
-    </p>
+        {origin.version !== null && ` v${origin.version}`} {t(CommonKey.toursOriginBy)}{' '}
+        {origin.authorUrl === null ? (
+          <strong>{origin.author}</strong>
+        ) : (
+          <a href={origin.authorUrl} target="_blank" rel="noreferrer">
+            <strong>{origin.author}</strong>
+          </a>
+        )}
+      </p>
+      <p className="muted">{t(CommonKey.toursOriginLicense, { license: origin.license })}</p>
+    </aside>
   );
 }
 

@@ -1226,6 +1226,7 @@ export const CommonKey = {
   toursNotReviewedHint: 'tours.notReviewedHint',
   toursMarkReviewed: 'tours.markReviewed',
   toursOrigin: 'tours.origin',
+  toursOriginHeading: 'tours.originHeading',
   toursOriginBy: 'tours.originBy',
   toursOriginLicense: 'tours.originLicense',
   seriesTitle: 'series.title',
