@@ -18,6 +18,7 @@ import {
   CommunityImport,
   PlanSetKind,
   aircraftClassFor,
+  medianLegNm,
   choosePlanSets,
   tourParts,
   withoutStop,
@@ -289,10 +290,15 @@ export async function importTourFolder(
     .filter((set) => !wanted.includes(set))
     .map((set) => ({ set: set.folder || '.', reason: reasonFor(set) }));
   const imported: ImportedTour[] = [];
-  const aircraftClass = aircraftClassFor(meta.aircraft, meta.title, meta.description);
   const cover = (await readdir(folder)).find((name) => CoverFile.test(name));
   const coverBytes = cover === undefined ? undefined : await readFile(path.join(folder, cover));
   for (const set of wanted) {
+    const aircraftClass = aircraftClassFor({
+      aircraft: meta.aircraft,
+      title: meta.title,
+      description: meta.description,
+      medianLegNm: medianLegNm(set.legs.map((leg) => leg.plan)),
+    });
     const parts = tourParts(set.legs);
     for (const [index, partLegs] of parts.entries()) {
       const name = tourName(meta.title, set, wanted.length, index + 1, parts.length);

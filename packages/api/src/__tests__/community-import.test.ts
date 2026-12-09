@@ -3,6 +3,7 @@ import { AircraftClassId, LnmplnWaypointType, type LnmplnPlan } from '@xtour/cor
 import {
   PlanSetKind,
   aircraftClassFor,
+  medianLegNm,
   choosePlanSets,
   tourParts,
   withoutStop,
@@ -127,13 +128,64 @@ describe('withoutStop', () => {
 });
 
 describe('aircraftClassFor', () => {
-  it('takes the class from the aircraft the author names, else a light piston', () => {
-    expect(aircraftClassFor('Cessna 172')).toBe(AircraftClassId.lightPiston);
-    expect(aircraftClassFor('Airbus H125')).toBe(AircraftClassId.helicopter);
-    expect(aircraftClassFor('Daher TBM 930')).toBe(AircraftClassId.turboprop);
-    expect(aircraftClassFor('Fenix A320')).toBe(AircraftClassId.jet);
-    expect(aircraftClassFor('Savage Cub')).toBe(AircraftClassId.ultralight);
-    expect(aircraftClassFor('Any', null, 'Bush trip')).toBe(AircraftClassId.stol);
-    expect(aircraftClassFor(null, undefined, '')).toBe(AircraftClassId.lightPiston);
+  it('takes a model the author names, whatever the legs', () => {
+    const named = (aircraft: string) => aircraftClassFor({ aircraft, medianLegNm: 500 });
+    expect(named('Cessna 172')).toBe(AircraftClassId.lightPiston);
+    expect(named('HPG Airbus H160')).toBe(AircraftClassId.helicopter);
+    expect(named('Daher TBM 930')).toBe(AircraftClassId.turboprop);
+    expect(named('FlyByWire A32NX')).toBe(AircraftClassId.jet);
+    expect(named('Zlin Savage Cub')).toBe(AircraftClassId.ultralight);
+    expect(named('Douglas DC-3')).toBe(AircraftClassId.turboprop);
+    expect(aircraftClassFor({ title: 'Airbus A380 routes', medianLegNm: 2000 })).toBe(
+      AircraftClassId.jet,
+    );
+  });
+
+  it('takes a word of the description only when the legs fit its class', () => {
+    expect(aircraftClassFor({ description: 'A bush trip', medianLegNm: 50 })).toBe(
+      AircraftClassId.stol,
+    );
+    expect(aircraftClassFor({ description: 'A bush trip', medianLegNm: 120 })).toBe(
+      AircraftClassId.lightPiston,
+    );
+    // "Bush" in a tour of 200 NM legs: a turboprop by its legs.
+    expect(aircraftClassFor({ description: 'Bush flying', medianLegNm: 200 })).toBe(
+      AircraftClassId.turboprop,
+    );
+    expect(aircraftClassFor({ description: 'Fly it with any Airbus', medianLegNm: 1300 })).toBe(
+      AircraftClassId.jet,
+    );
+    expect(aircraftClassFor({ description: 'helicopter tour', medianLegNm: 30 })).toBe(
+      AircraftClassId.helicopter,
+    );
+  });
+
+  it('picks by the legs when nothing is said, a light piston when nothing is known', () => {
+    expect(aircraftClassFor({ medianLegNm: 90 })).toBe(AircraftClassId.lightPiston);
+    expect(aircraftClassFor({ medianLegNm: 300 })).toBe(AircraftClassId.regionalTurboprop);
+    expect(aircraftClassFor({ medianLegNm: 5000 })).toBe(AircraftClassId.jet);
+    expect(aircraftClassFor({ medianLegNm: 10 })).toBe(AircraftClassId.ultralight);
+    expect(aircraftClassFor({ medianLegNm: null })).toBe(AircraftClassId.lightPiston);
+  });
+});
+
+describe('medianLegNm', () => {
+  it('is the middle great-circle leg of the plans with positions', () => {
+    const at = (latitude: number) => ({
+      ...plan('ZZAA', 'ZZBB').departure,
+      latitude,
+      longitude: 0,
+    });
+    const leg = (from: number, to: number) => ({
+      ...plan('ZZAA', 'ZZBB'),
+      departure: at(from),
+      destination: at(to),
+    });
+    // One degree of latitude is 60 NM.
+    expect(medianLegNm([leg(0, 1), leg(0, 2), leg(0, 4)])).toBeCloseTo(120, 0);
+    expect(medianLegNm([leg(0, 1), leg(0, 3)])).toBeCloseTo(120, 0);
+    expect(
+      medianLegNm([{ ...leg(0, 1), destination: { ...at(1), latitude: Number.NaN } }]),
+    ).toBeNull();
   });
 });
