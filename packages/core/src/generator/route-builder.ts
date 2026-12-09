@@ -273,9 +273,10 @@ export function score(
   const sizes = new Set(
     airports.map((airport) => sizeBucket(usableRunwayMeters(airport, context.aircraft))),
   );
+  // More kinds than the cap (a world tour) is full marks, not more.
   const variety = mean([
-    surfaces.size / Math.min(SurfaceVarietyCap, airports.length),
-    sizes.size / Math.min(SizeVarietyCap, airports.length),
+    clamp01(surfaces.size / Math.min(SurfaceVarietyCap, airports.length)),
+    clamp01(sizes.size / Math.min(SizeVarietyCap, airports.length)),
   ]);
   const scenery = mean(airports.map(sceneryValue));
   const gaSuitability = context.avoidHubs

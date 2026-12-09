@@ -25,7 +25,7 @@
  * procedures from its own navdata.
  */
 import { Application } from '../application.constants';
-import { FlightRules } from './tour.constants';
+import { FlightRules, TourLimit } from './tour.constants';
 import { approachRank } from '../navdata/cifp';
 import { ApproachTypes, NavPointKind, RunwayPrefix } from '../navdata/navdata.constants';
 import type { IfrRoute } from '../navdata/navdata-types';
@@ -442,15 +442,51 @@ export function parseLnmpln(xml: string): LnmplnPlan {
   };
 }
 
-/** A plan's points between the airports, as a leg's waypoints. */
+/** The longest waypoint ident a tour keeps (the API's ident limit). */
+const MaxWaypointIdentLength = 12;
+/** Characters a waypoint ident may hold; the rest become dashes. */
+const NotIdent = /[^A-Za-z0-9_-]+/g;
+
+/**
+ * A waypoint ident a tour can keep: user points of other planners are
+ * named freely ("Lake Tahoe", "N47.5/W122"). The original stays as the
+ * point's name.
+ */
+function waypointIdent(ident: string, number: number): string {
+  const clean = ident
+    .replace(NotIdent, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, MaxWaypointIdentLength)
+    .replace(/-+$/, '');
+  return clean === '' ? `WP${number}` : clean;
+}
+
+/** Every n-th of `items`, the first and last kept, at most `max` of them. */
+function thinned<T>(items: readonly T[], max: number): T[] {
+  if (items.length <= max) return [...items];
+  const step = (items.length - 1) / (max - 1);
+  return Array.from({ length: max }, (_, index) => items[Math.round(index * step)] as T);
+}
+
+/**
+ * A plan's points between the airports, as a leg's waypoints: those with a
+ * position (an airport of an MSFS 2024 plan may have none), at most as many
+ * as a leg may hold (an airway route of an IFR plan can have more: every
+ * n-th is kept, which still shows its way).
+ */
 export const planWaypoints = (plan: LnmplnPlan): TourWaypoint[] =>
-  // An airport of an MSFS 2024 plan may have no position (plan-files.ts).
-  plan.waypoints
-    .filter((entry) => Number.isFinite(entry.latitude) && Number.isFinite(entry.longitude))
-    .map((entry) => ({
-      ident: entry.ident,
-      name: entry.name,
+  thinned(
+    plan.waypoints.filter(
+      (entry) => Number.isFinite(entry.latitude) && Number.isFinite(entry.longitude),
+    ),
+    TourLimit.maxStops,
+  ).map((entry, index) => {
+    const ident = waypointIdent(entry.ident, index + 1);
+    return {
+      ident,
+      name: entry.name ?? (ident === entry.ident ? null : entry.ident),
       latitude: entry.latitude,
       longitude: entry.longitude,
       radiusNm: null,
-    }));
+    };
+  });
