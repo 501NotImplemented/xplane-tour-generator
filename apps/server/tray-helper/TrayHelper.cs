@@ -144,52 +144,25 @@ internal static class TrayHelper
     }
 }
 
-// Finds a top-level window by its exact title and brings it to the foreground.
-// Windows only lets the process that received the last input steal the
-// foreground; attaching to the foreground thread's input queue is the
-// documented way around that for a helper acting on the user's request.
+// Brings the top-level window with this exact title to the foreground.
+// One FindWindow call, no walk over other programs' windows, and no
+// attaching to another thread's input: Windows hands over the foreground
+// when the user has just clicked this helper (its tray icon or menu);
+// otherwise it flashes the window's taskbar button instead, which is enough.
 internal static class WindowFocus
 {
     private const int RestoreCommand = 9;
 
-    private delegate bool EnumWindowsCallback(IntPtr window, IntPtr parameter);
-
-    [DllImport("user32.dll")] private static extern bool EnumWindows(EnumWindowsCallback callback, IntPtr parameter);
-    [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern int GetWindowText(IntPtr window, StringBuilder text, int maxCount);
-    [DllImport("user32.dll")] private static extern int GetWindowTextLength(IntPtr window);
-    [DllImport("user32.dll")] private static extern bool IsWindowVisible(IntPtr window);
+    [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern IntPtr FindWindow(string className, string title);
     [DllImport("user32.dll")] private static extern bool IsIconic(IntPtr window);
     [DllImport("user32.dll")] private static extern bool ShowWindow(IntPtr window, int command);
     [DllImport("user32.dll")] private static extern bool SetForegroundWindow(IntPtr window);
-    [DllImport("user32.dll")] private static extern bool BringWindowToTop(IntPtr window);
-    [DllImport("user32.dll")] private static extern IntPtr GetForegroundWindow();
-    [DllImport("user32.dll")] private static extern uint GetWindowThreadProcessId(IntPtr window, IntPtr processId);
-    [DllImport("user32.dll")] private static extern bool AttachThreadInput(uint attach, uint attachTo, bool doAttach);
-    [DllImport("kernel32.dll")] private static extern uint GetCurrentThreadId();
 
     public static void BringToFront(string title)
     {
-        IntPtr found = IntPtr.Zero;
-        EnumWindows(delegate(IntPtr window, IntPtr parameter)
-        {
-            if (!IsWindowVisible(window)) return true;
-            int length = GetWindowTextLength(window);
-            if (length != title.Length) return true;
-            StringBuilder text = new StringBuilder(length + 1);
-            GetWindowText(window, text, text.Capacity);
-            if (text.ToString() != title) return true;
-            found = window;
-            return false;
-        }, IntPtr.Zero);
-
+        IntPtr found = FindWindow(null, title);
         if (found == IntPtr.Zero) return;
         if (IsIconic(found)) ShowWindow(found, RestoreCommand);
-
-        uint foregroundThread = GetWindowThreadProcessId(GetForegroundWindow(), IntPtr.Zero);
-        uint ownThread = GetCurrentThreadId();
-        bool attached = foregroundThread != ownThread && AttachThreadInput(ownThread, foregroundThread, true);
-        BringWindowToTop(found);
         SetForegroundWindow(found);
-        if (attached) AttachThreadInput(ownThread, foregroundThread, false);
     }
 }
