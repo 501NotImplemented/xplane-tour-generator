@@ -11,7 +11,7 @@
  * belongs to the MCP protocol: messages for people go to standard error.
  */
 import { existsSync } from 'node:fs';
-import { readFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
@@ -54,10 +54,13 @@ import {
 import { CliCommand, ExportFolder, Usage } from './cli.constants';
 import { createMcpServer } from './mcp-server';
 import { parseCatalogArguments, runCatalogCommand } from './catalog-command';
+import { parseImportToursArguments, runImportTours } from './import-tours-command';
 
 /** process.argv holds the node binary and the script before the command. */
 const FirstArgument = 2;
 const DatabaseFileName = 'airports.sqlite';
+/** Indent of the --report file. */
+const ReportIndent = 2;
 /** The application's settings, where it keeps X-Plane's folder. */
 const SettingsFileName = 'settings.json';
 /** The application's approach index (server FileName.approachIndex). */
@@ -82,6 +85,51 @@ async function xplaneFolder(configDirectory: string): Promise<string | undefined
   }
 }
 
+/**
+ * `import-tours`. With `--data` everything is that folder's: its library
+ * and its own airport database (`airports.sqlite`, a copy), so a trial
+ * run never opens the application's database, which the running
+ * application and its MCP servers hold. Without it, the tours go to the
+ * application's library: close the application first.
+ */
+async function importTours(appData: string): Promise<number> {
+  const parsed = parseImportToursArguments(process.argv.slice(FirstArgument + 1));
+  if (parsed === undefined) {
+    process.stderr.write(`${Usage}\n`);
+    return 1;
+  }
+  const dataFolder = parsed.data ?? appData;
+  const databaseFile = path.join(dataFolder, DatabaseFileName);
+  if (!existsSync(databaseFile)) {
+    process.stderr.write(
+      `No airport database at ${databaseFile}. ` +
+        (parsed.data === undefined
+          ? 'Start the application once to build it.\n'
+          : "Copy the application's airports.sqlite there (with the application closed).\n"),
+    );
+    return 1;
+  }
+  const database = AirportDatabase.open(databaseFile);
+  try {
+    const api = new TourApi({
+      airports: new DatabaseAirportSource(database),
+      tours: new TourLibrary(
+        path.join(dataFolder, TourFormat.folder),
+        `${Application.displayName} ${Application.version}`,
+      ),
+    });
+    const reports = await runImportTours(api, dataFolder, parsed, (text) =>
+      process.stderr.write(text),
+    );
+    if (parsed.report !== undefined) {
+      await writeFile(parsed.report, `${JSON.stringify(reports, null, ReportIndent)}\n`, 'utf8');
+    }
+    return 0;
+  } finally {
+    database.close();
+  }
+}
+
 async function main(): Promise<number> {
   const command = process.argv[FirstArgument] ?? CliCommand.help;
   if (command === CliCommand.catalog) {
@@ -96,6 +144,14 @@ async function main(): Promise<number> {
       now: new Date(),
       write: (text) => process.stdout.write(text),
     });
+  }
+  if (command === CliCommand.importTours) {
+    const directories = resolveAppDirectories({
+      platform: detectPlatform(),
+      homeDirectory: os.homedir(),
+      env: process.env,
+    });
+    return importTours(directories.data);
   }
   if (command !== CliCommand.mcp) {
     process.stderr.write(`${Usage}\n`);

@@ -79,6 +79,7 @@ import {
   defaultRules,
   FlightRules,
   LnmplnError,
+  type LnmplnPlan,
   TourSource,
   TourStatus,
   TourType,
@@ -539,6 +540,13 @@ const IsoDateLength = 10;
 const HalfTurnDegrees = 180;
 const Half = 0.5;
 const DegreesPerRadian = HalfTurnDegrees / Math.PI;
+
+/** A tour name from a plan file's name: without the extension; '' when nothing is left. */
+const planName = (fileName: string): string =>
+  fileName
+    .replace(/\.(lnmpln|fms|gpx|pln)$/i, '')
+    .trim()
+    .slice(0, ApiLimit.maxTourNameLength);
 
 export class TourApi {
   private readonly now: () => Date;
@@ -1178,6 +1186,29 @@ export class TourApi {
         throw error;
       }
     });
+    // One file cut at its airports is still named after the file.
+    const single = input.plans.length === 1 ? input.plans[0]?.name : undefined;
+    return this.importPlans({
+      ...input,
+      plans,
+      ...(input.name === undefined && single !== undefined ? { name: planName(single) } : {}),
+    });
+  }
+
+  /**
+   * A tour from plans already read, one leg each, in the order flown (the
+   * batch import picks and cuts them itself); see importLnmpln.
+   */
+  async importPlans(
+    input: Omit<ImportLnmplnInput, 'plans' | 'splitAtAirports'> & {
+      readonly plans: readonly {
+        readonly file: { readonly name: string };
+        readonly plan: LnmplnPlan;
+      }[];
+    },
+  ): Promise<ImportPlansResult> {
+    const { plans } = input;
+    if (plans.length === 0) throw new ApiError(ApiErrorCode.badPlan, 'No plans to import.');
     const pool = this.options.airports.generatorPool();
     const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
     const ident = (
@@ -1224,12 +1255,8 @@ export class TourApi {
         ? { ...defaultRules(true), flightRules: FlightRules.vfr }
         : defaultRules(aircraft.visualRules);
     const at = this.now().toISOString();
-    const first = input.plans[0]?.name.replace(/\.(lnmpln|fms|gpx|pln)$/i, '').trim();
-    const name =
-      input.name ??
-      (input.plans.length === 1 && first !== undefined && first !== ''
-        ? first.slice(0, ApiLimit.maxTourNameLength)
-        : `${route[0]} – ${route.at(-1)}`);
+    const first = plans.length === 1 ? planName(plans[0]?.file.name ?? '') : '';
+    const name = input.name ?? (first === '' ? `${route[0]} – ${route.at(-1)}` : first);
     const skeleton = this.skeletonTour({
       name: cleanText(name),
       aircraft,

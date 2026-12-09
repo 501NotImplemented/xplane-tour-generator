@@ -3,6 +3,7 @@
 export const CliCommand = {
   mcp: 'mcp',
   catalog: 'catalog',
+  importTours: 'import-tours',
   help: 'help',
 } as const;
 
@@ -111,6 +112,15 @@ Commands:
          <folder>/tours, for a tour catalog repository. Fails when a
          package has a problem; with --check, also when the committed
          index is not the one the packages give (for the catalog's CI).
+  import-tours <folder> [--data <dir>] [--only <a,b>] [--limit <n>]
+         [--collections] [--msfs-only] [--report <file>]
+         Import downloaded community tours: one folder each, with the
+         author's plan files and a meta.json that names the original, its
+         author and terms. Each tour credits its author and keeps the
+         author's cover. --data puts the tours in another data folder's
+         library (try it there first); --collections also imports single
+         flights and short ones; --msfs-only also downloads made for MSFS
+         only. A second run imports only what is new.
   help   Show this text.`;
 
 export const Instructions =

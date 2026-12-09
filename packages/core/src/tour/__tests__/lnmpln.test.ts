@@ -123,6 +123,39 @@ describe('Little Navmap plans', () => {
     ]);
   });
 
+  it('makes freely named points into idents a tour keeps, and thins very long routes', () => {
+    const point = (ident: string, name: string | null = null) => ({
+      name,
+      ident,
+      type: LnmplnWaypointType.user,
+      latitude: 49,
+      longitude: 8,
+      altitudeFeet: null,
+    });
+    const plan = parseLnmpln(legLnmpln(from, to, leg, options));
+    const named = planWaypoints({
+      ...plan,
+      waypoints: [
+        point('Lake Tahoe'),
+        point('N47.5/W122.25 long name'),
+        point('...'),
+        point('OK', 'Ok'),
+      ],
+    });
+    expect(named.map((waypoint) => [waypoint.ident, waypoint.name])).toEqual([
+      ['Lake-Tahoe', 'Lake Tahoe'],
+      ['N47-5-W122-2', 'N47.5/W122.25 long name'],
+      ['WP3', '...'],
+      ['OK', 'Ok'],
+    ]);
+    const long = planWaypoints({
+      ...plan,
+      waypoints: Array.from({ length: 121 }, (_, index) => point(`P${index}`)),
+    });
+    expect(long).toHaveLength(60);
+    expect([long[0]?.ident, long.at(-1)?.ident]).toEqual(['P0', 'P120']);
+  });
+
   it('reads a plan saved by Little Navmap', () => {
     const plan = parseLnmpln(`<?xml version="1.0" encoding="UTF-8"?>
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
