@@ -1,6 +1,6 @@
 /**
  * A tour from flight plan files: the user picks Little Navmap `.lnmpln`,
- * X-Plane `.fms` or GPX files (one leg each), puts them in the order they
+ * X-Plane `.fms`, GPX or Microsoft Flight Simulator `.pln` files (one leg each), puts them in the order they
  * are flown, chooses the aircraft class, and the server works the route out
  * again.
  */
@@ -11,6 +11,7 @@ import {
   CommonKey,
   PlanFileExtensions,
   PlanFileMaxBytes,
+  planFileText,
   TourLimit,
   type Tour,
 } from '@xtour/core';
@@ -43,7 +44,10 @@ export function LittleNavmapImport({
       return;
     }
     const read = await Promise.all(
-      files.map(async (file) => ({ name: file.name, text: await file.text() })),
+      files.map(async (file) => ({
+        name: file.name,
+        text: planFileText(new Uint8Array(await file.arrayBuffer())),
+      })),
     );
     setPlans(
       read

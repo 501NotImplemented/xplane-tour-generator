@@ -845,6 +845,37 @@ describe('tour API', () => {
     ).rejects.toMatchObject({ code: ApiErrorCode.badPlan, message: /^far\.gpx: no airport/ });
   });
 
+  it('makes a tour of one MSFS plan, cut at its airports when asked', async () => {
+    const { api } = await withLibrary();
+    const waypoint = (id: string, type: string, position: string | null) =>
+      `<ATCWaypoint id="${id}"><ATCWaypointType>${type}</ATCWaypointType>` +
+      (position === null ? '' : `<WorldPosition>${position}</WorldPosition>`) +
+      `<ICAO><ICAOIdent>${id}</ICAOIdent></ICAO></ATCWaypoint>`;
+    // G56 has no position, as MSFS 2024 saves it: it is found by its ident.
+    const pln =
+      '<SimBase.Document><FlightPlan.FlightPlan><FPType>VFR</FPType>' +
+      waypoint('G55', 'Airport', 'N49° 30\' 0.00",E30° 0\' 0.00",+000300.00') +
+      waypoint('BRIDGE', 'User', 'N49° 36\' 0.00",E30° 12\' 0.00",+000000.00') +
+      waypoint('G56', 'Airport', null) +
+      waypoint('G66', 'Airport', 'N50° 0\' 0.00",E30° 36\' 0.00",+000300.00') +
+      '</FlightPlan.FlightPlan></SimBase.Document>';
+    const split = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [{ name: 'Grand tour.pln', text: pln }],
+      splitAtAirports: true,
+    });
+    expect(split.tour.name).toBe('Grand tour');
+    expect(split.tour.stops.map((stop) => stop.ident)).toEqual(['G55', 'G56', 'G66']);
+    expect(split.tour.legs[0]?.waypoints.map((point) => point.ident)).toEqual(['BRIDGE']);
+    expect(split.warnings).toEqual([]);
+
+    const whole = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [{ name: 'one.pln', text: pln }],
+    });
+    expect(whole.tour.stops.map((stop) => stop.ident)).toEqual(['G55', 'G66']);
+  });
+
   it('looks for a tour picture once, keeps it, and finds another on request', async () => {
     const { library } = await withLibrary();
     const asked: (readonly string[])[] = [];
