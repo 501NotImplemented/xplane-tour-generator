@@ -1530,6 +1530,8 @@
     "xplaneLandings": "landings: {{count}}",
     "xplaneMore": "Show {{count}} more",
     "xplaneNone": "X-Plane's logbook has no flights, or none is read: see Settings.",
-    "recordedTitle": "Recorded by the app"
+    "recordedTitle": "Recorded by the app",
+    "xplaneAircraft": "Aircraft types",
+    "xplaneLatest": "Latest flight: {{date}}."
   }
 }

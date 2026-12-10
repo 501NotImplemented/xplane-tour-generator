@@ -2,17 +2,18 @@
  * X-Plane's own logbook in the Logbook section: every line as X-Plane
  * wrote it, newest first, a page at a time. Read-only: X-Plane owns it.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CommonKey, type LogbookEntry } from '@xtour/core';
 import { api } from './api-client';
+import { logbookTotals } from './logbook-totals';
 
 /** Lines shown at first, and added by each "Show more". */
 const PageSize = 50;
 const HoursDigits = 1;
 
 export function XPlaneLogbookList({ revision }: { readonly revision?: string | undefined }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [entries, setEntries] = useState<readonly LogbookEntry[]>();
   const [shown, setShown] = useState(PageSize);
 
@@ -23,6 +24,9 @@ export function XPlaneLogbookList({ revision }: { readonly revision?: string | u
     );
   }, [revision]);
 
+  const totals = useMemo(() => logbookTotals(entries ?? []), [entries]);
+  const number = (value: number) => value.toLocaleString(i18n.language);
+
   if (entries === undefined) return null;
   return (
     <section className="card xplane-logbook">
@@ -30,7 +34,22 @@ export function XPlaneLogbookList({ revision }: { readonly revision?: string | u
       {entries.length === 0 ? (
         <p className="muted">{t(CommonKey.logbookXplaneNone)}</p>
       ) : (
-        <p className="muted small">{t(CommonKey.logbookXplaneCount, { count: entries.length })}</p>
+        <>
+          <dl className="statistics-totals">
+            <Total label={t(CommonKey.statisticsFlights)} value={number(totals.flights)} />
+            <Total label={t(CommonKey.statisticsHours)} value={number(totals.hours)} />
+            <Total label={t(CommonKey.statisticsLandings)} value={number(totals.landings)} />
+            <Total label={t(CommonKey.statisticsAirports)} value={number(totals.airports)} />
+            <Total label={t(CommonKey.logbookXplaneAircraft)} value={number(totals.aircraft)} />
+          </dl>
+          <p className="muted small">
+            {totals.since !== undefined &&
+              `${t(CommonKey.statisticsSince, { date: totals.since })} `}
+            {totals.latest !== undefined &&
+              `${t(CommonKey.logbookXplaneLatest, { date: totals.latest })} `}
+            {t(CommonKey.logbookXplaneCount, { count: entries.length })}
+          </p>
+        </>
       )}
       <table className="logbook-table">
         <tbody>
@@ -65,5 +84,14 @@ export function XPlaneLogbookList({ revision }: { readonly revision?: string | u
         </p>
       )}
     </section>
+  );
+}
+
+function Total({ label, value }: { readonly label: string; readonly value: string }) {
+  return (
+    <div>
+      <dt className="muted">{label}</dt>
+      <dd className="figure">{value}</dd>
+    </div>
   );
 }
