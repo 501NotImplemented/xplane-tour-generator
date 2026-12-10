@@ -3,6 +3,7 @@ import { AircraftClassId, AircraftClasses } from '../../generator/generator.cons
 import type { GeneratorAirport } from '../../generator/generator-types';
 import {
   RouteGap,
+  airlineFacts,
   airlineHubs,
   airlinePairs,
   airlineRoutes,
@@ -147,5 +148,32 @@ describe("the pilot's own route list", () => {
       ['EPWA', 'LKPR'],
     ]);
     expect(list.skippedLines).toEqual([1, 7]);
+  });
+});
+
+describe('airlineFacts', () => {
+  it('gives the busiest airport as the base and counts the routes', () => {
+    expect(airlineFacts(parseVrsRoutes(routesCsv))).toEqual({ base: 'EPWA', routes: 7 });
+  });
+
+  it('has no base without routes', () => {
+    expect(airlineFacts([])).toEqual({ base: undefined, routes: 0 });
+  });
+});
+
+describe('parseVrsAirlines', () => {
+  it('keeps a quoted name with a comma whole', () => {
+    expect(
+      parseVrsAirlines(
+        [
+          'Code,Name,ICAO,IATA',
+          'EVY,"34 Squadron, RAAF",EVY,',
+          'LOT,LOT Polish Airlines,LOT,LO',
+        ].join('\n'),
+      ),
+    ).toEqual([
+      { code: 'EVY', name: '34 Squadron, RAAF', icao: 'EVY', iata: '' },
+      { code: 'LOT', name: 'LOT Polish Airlines', icao: 'LOT', iata: 'LO' },
+    ]);
   });
 });

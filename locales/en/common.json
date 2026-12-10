@@ -612,7 +612,21 @@
     "ownTitle": "Your own routes",
     "ownIntro": "Paste a list or a CSV: one route per line, airports joined by a dash, a comma or spaces. A line with more airports is a multi-stop route. Lines that are not airports, like a header, are skipped.",
     "ownRead": "Routes read: {{count}}.",
-    "ownSkipped": "Lines skipped: {{lines}}."
+    "ownSkipped": "Lines skipped: {{lines}}.",
+    "back": "← All airlines",
+    "colCode": "Code",
+    "colName": "Airline",
+    "colCountry": "Country",
+    "colBase": "Base",
+    "colRoutes": "Routes",
+    "notOpened": "Base and routes show once the airline has been opened.",
+    "shownOf": "{{shown}} of {{total}} shown: type a name or a code to find the others.",
+    "planTour": "Plan a tour",
+    "colFrom": "From",
+    "colTo": "To",
+    "colFlights": "Flights",
+    "loading": "Loading the routes…",
+    "open": "Open {{name}}"
   },
   "shell": {
     "sections": "Sections",

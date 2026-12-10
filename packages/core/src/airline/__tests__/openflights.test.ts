@@ -38,8 +38,22 @@ describe('OpenFlights historic airlines', () => {
 
   it('keeps airlines with a code, the first with each code', () => {
     expect(parseOpenFlightsAirlines(airlines)).toEqual([
-      { id: '596', code: 'AEW', name: 'Aerosvit Airlines', icao: 'AEW', iata: 'VV' },
-      { id: '597', code: 'MAH', name: 'Malev, Hungarian', icao: 'MAH', iata: 'MA' },
+      {
+        id: '596',
+        code: 'AEW',
+        name: 'Aerosvit Airlines',
+        icao: 'AEW',
+        iata: 'VV',
+        country: 'Ukraine',
+      },
+      {
+        id: '597',
+        code: 'MAH',
+        name: 'Malev, Hungarian',
+        icao: 'MAH',
+        iata: 'MA',
+        country: 'Hungary',
+      },
     ]);
   });
 

@@ -149,7 +149,15 @@ export interface AirlineSource {
 export interface AirlineSearch {
   readonly fetchedAt: string | null;
   readonly source: AirlineSource;
-  readonly airlines: Airline[];
+  /** How many the search found; a page of them is listed. */
+  readonly total: number;
+  readonly airlines: ListedAirline[];
+}
+
+/** An airline in the list: base and routes once its routes were downloaded. */
+export interface ListedAirline extends Airline {
+  readonly base?: string;
+  readonly routes?: number;
 }
 
 export interface AirlineNetwork {

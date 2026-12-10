@@ -59,3 +59,12 @@ export const TourDraftFormat = {
   folder: 'tours',
   extension: '.json',
 } as const;
+
+/** Where an airline comes in the browsed list: lower first. */
+export const AirlineBrowseRank = {
+  opened: 0,
+  /** Both codes: an airline that flies. */
+  flying: 1,
+  /** An IATA code alone: reservation systems and the like. */
+  other: 2,
+} as const;

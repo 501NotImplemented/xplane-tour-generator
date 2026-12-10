@@ -184,6 +184,27 @@ export class AirlineData {
     return fetchedAt;
   }
 
+  /** The codes whose routes are kept: the airlines the pilot already opened. */
+  async keptRouteCodes(): Promise<ReadonlySet<string>> {
+    return new Set(Object.keys((await this.meta()).routesAt));
+  }
+
+  /**
+   * Several historic airlines' flights at once, the files read one time;
+   * empty before they are downloaded.
+   */
+  async historicFlightsOf(
+    airlines: readonly HistoricAirline[],
+  ): Promise<ReadonlyMap<string, AirlineFlight[]>> {
+    const routes = await readText(this.historicFile(OpenFlightsSource.routes));
+    if (routes === undefined || airlines.length === 0) return new Map();
+    const airports = await readText(this.historicFile(OpenFlightsSource.airports));
+    const idents = openFlightsAirportIdents(airports ?? '');
+    return new Map(
+      airlines.map((airline) => [airline.code, parseOpenFlightsRoutes(routes, airline, idents)]),
+    );
+  }
+
   /** A historic airline's routes; undefined before the files are downloaded. */
   async historicRoutes(
     code: string,
