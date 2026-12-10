@@ -8,6 +8,8 @@
  * Little Navmap writes an unset value as 0; it is read as missing.
  */
 
+import { parseRunwayType, type LnmRunwayType } from './runway-need';
+
 export const FuelUnit = { pounds: 'lbs', gallons: 'gal' } as const;
 export type FuelUnit = (typeof FuelUnit)[keyof typeof FuelUnit];
 
@@ -36,6 +38,8 @@ export interface AircraftPerformance {
   readonly climb: FlightPhasePerformance & { readonly verticalSpeedFpm: number | null };
   readonly descent: FlightPhasePerformance & { readonly verticalSpeedFpm: number | null };
   readonly minRunwayFeet: number | null;
+  /** Little Navmap's `RunwayType`; null when not given. */
+  readonly runwayType?: LnmRunwayType | null | undefined;
 }
 
 /** A stored profile. */
@@ -118,5 +122,6 @@ export function parseLnmPerf(xml: string, fileName: string | null = null): Aircr
     climb: phase(perf, 'Climb'),
     descent: phase(perf, 'Descent'),
     minRunwayFeet: positive(element(perf, 'MinRunwayLengthFt')),
+    runwayType: parseRunwayType(text(element(perf, 'RunwayType'))),
   };
 }

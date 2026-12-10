@@ -116,6 +116,7 @@ export interface HttpServerServices {
   readonly fmsFolder?: () => string | undefined;
   /** Little Navmap's plan folder, and opening a plan there. */
   readonly littleNavmapFolder?: TourApiOptions['littleNavmapFolder'];
+  readonly littleNavmapPerformance?: TourApiOptions['littleNavmapPerformance'];
   /** Grand tours (plan, section 3.10); absent: not offered. */
   readonly grandTours?: GrandTourLibrary;
   /** Tour series (plan, section 13); absent: not offered. */
@@ -237,6 +238,9 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.littleNavmapFolder === undefined
       ? {}
       : { littleNavmapFolder: services.littleNavmapFolder }),
+    ...(services.littleNavmapPerformance === undefined
+      ? {}
+      : { littleNavmapPerformance: services.littleNavmapPerformance }),
     ...(services.openPlan === undefined ? {} : { openPlan: services.openPlan }),
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),

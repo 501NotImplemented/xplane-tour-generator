@@ -15,6 +15,8 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
+  tourAircraftPerformance,
+  type TourAircraftPerformance,
   AircraftClasses,
   candidateWeather,
   type CandidateWeather,
@@ -309,6 +311,8 @@ export interface TourApiOptions {
   readonly languages?: () => readonly string[];
   /** Little Navmap's folder for flight plans. */
   readonly littleNavmapFolder?: () => Promise<string | undefined>;
+  /** The aircraft performance Little Navmap has open; undefined when it has none. */
+  readonly littleNavmapPerformance?: () => Promise<AircraftPerformance | undefined>;
   /** Opens a plan file in Little Navmap (the `.lnmpln` handler). */
   readonly openPlan?: (file: string) => void;
   /** Grand tours; absent: they are not offered. */
@@ -1078,10 +1082,26 @@ export class TourApi {
     if (input.aircraftClass !== undefined && input.aircraftClass !== tour.aircraft.classId) {
       tour = {
         ...tour,
-        aircraft: { classId: input.aircraftClass, profile: AircraftClasses[input.aircraftClass] },
+        aircraft: {
+          ...tour.aircraft,
+          classId: input.aircraftClass,
+          profile: AircraftClasses[input.aircraftClass],
+        },
       };
     }
-    const aircraftChanged = tour.aircraft.classId !== original.aircraft.classId;
+    if (input.aircraftPerformance !== undefined) {
+      const aircraft = { classId: tour.aircraft.classId, profile: tour.aircraft.profile };
+      tour = {
+        ...tour,
+        aircraft:
+          input.aircraftPerformance === null
+            ? aircraft
+            : { ...aircraft, performance: await this.littleNavmapAircraft() },
+      };
+    }
+    const aircraftChanged =
+      tour.aircraft.classId !== original.aircraft.classId ||
+      JSON.stringify(tour.aircraft.performance) !== JSON.stringify(original.aircraft.performance);
     const plannedAt =
       input.plannedAt === undefined ? undefined : new Date(input.plannedAt).toISOString();
     const newTime = plannedAt !== undefined && plannedAt !== original.plannedAt;
@@ -1100,6 +1120,19 @@ export class TourApi {
     }
     await this.library().update(tour);
     return { tour };
+  }
+
+  /** The aircraft Little Navmap has open, as a tour keeps it. */
+  private async littleNavmapAircraft(): Promise<TourAircraftPerformance> {
+    const performance = await this.options.littleNavmapPerformance?.();
+    if (performance === undefined) {
+      throw new ApiError(
+        ApiErrorCode.notFound,
+        'Little Navmap has no aircraft performance file open: open one there ' +
+          '(Aircraft > Open Aircraft Performance) and try again.',
+      );
+    }
+    return tourAircraftPerformance(performance, this.now());
   }
 
   /** Adds, removes, moves or replaces stops; every figure is worked out again. */
@@ -3045,7 +3078,12 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
         ? new ApiError(ApiErrorCode.notFound, `No airport ${ident} in the database.`)
         : new ApiError(ApiErrorCode.notUsable, `${ident} is not a land airport.`);
     });
-    const aircraft = tour.aircraft.profile;
+    const performance = tour.aircraft.performance;
+    // The pilot's own cruise speed times the legs, when their file gives one.
+    const aircraft =
+      performance?.cruiseKts == null
+        ? tour.aircraft.profile
+        : { ...tour.aircraft.profile, cruiseKts: performance.cruiseKts };
     const settings = tour.settings;
     const rules = {
       aircraft,
@@ -3064,6 +3102,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       chosen: userChosen(tour, options.added),
       alternatePool: pool.filter((airport) => canBeAlternate(airport, rules)),
       customs: tour.rules.customs === true,
+      runwayNeed: performance,
     });
     const paths = options.paths ?? keptPaths(tour.legs, route);
     const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context, paths), {

@@ -9,6 +9,7 @@
  */
 import type { AircraftClass, AircraftClassId } from '../generator/generator.constants';
 import type { HybridSection } from '../generator/hybrid';
+import type { TourAircraftPerformance } from '../aircraft/runway-need';
 import type {
   GeneratorRequest,
   RouteLeg,
@@ -261,6 +262,11 @@ export interface Tour {
     readonly classId: AircraftClassId;
     /** The class as it was when the tour was made. */
     readonly profile: AircraftClass;
+    /**
+     * The pilot's aircraft from Little Navmap: runways are checked against
+     * it, and its cruise speed times the legs. Absent: runways are not checked.
+     */
+    readonly performance?: TourAircraftPerformance | undefined;
   };
   /** Planned departure of the first leg, ISO 8601 UTC. */
   readonly plannedAt: string;

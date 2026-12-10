@@ -10,6 +10,7 @@
  */
 import { z } from 'zod';
 import {
+  LnmRunwayType,
   AircraftClassId,
   RunwayKindName,
   NavPointKind,
@@ -250,7 +251,21 @@ export const TourSchema = z
     }),
     createdAt: Instant,
     updatedAt: Instant,
-    aircraft: z.object({ classId: z.enum(enumValues(AircraftClassId)), profile: AircraftProfile }),
+    aircraft: z.object({
+      classId: z.enum(enumValues(AircraftClassId)),
+      profile: AircraftProfile,
+      performance: z
+        .object({
+          name: Text(TourLimit.maxAuthorLength),
+          aircraftType: Text(TourLimit.maxAuthorLength).nullable(),
+          fileName: Text(TourLimit.maxAuthorLength).nullable(),
+          minRunwayMeters: z.number().positive().nullable(),
+          runwayType: z.enum(enumValues(LnmRunwayType)).nullable(),
+          cruiseKts: z.number().positive().nullable(),
+          readAt: Instant,
+        })
+        .optional(),
+    }),
     plannedAt: Instant,
     settings: z.object({
       avoidHubs: z.boolean(),

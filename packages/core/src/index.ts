@@ -83,6 +83,7 @@ export * from './companion/companion-state';
 export * from './companion/companion-rules';
 export * from './weather/taf';
 export * from './aircraft/aircraft-performance';
+export * from './aircraft/runway-need';
 export * from './ferry/ferry-route';
 export * from './ferry/ferry-briefing';
 export * from './timetable/timetable';

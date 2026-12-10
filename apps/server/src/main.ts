@@ -31,6 +31,7 @@ import {
   GrandTourFormat,
   SeriesFormat,
   TourFormat,
+  parseLnmPerf,
 } from '@xtour/core';
 import {
   FlightLibrary,
@@ -65,6 +66,7 @@ import {
 import {
   PlatformKind,
   detectPlatform,
+  littleNavmapPerformanceFile,
   littleNavmapPlansFolder,
   littleNavmapSettingsFile,
   openFile,
@@ -447,6 +449,16 @@ async function main(): Promise<void> {
         () => undefined,
       );
       return littleNavmapPlansFolder(environment, settingsText);
+    },
+    littleNavmapPerformance: async () => {
+      const environment = { platform, homeDirectory: os.homedir(), env: process.env };
+      const settingsText = await readFile(littleNavmapSettingsFile(environment), 'utf8').catch(
+        () => undefined,
+      );
+      const file = littleNavmapPerformanceFile(settingsText);
+      if (file === undefined) return undefined;
+      const text = await readFile(file, 'utf8').catch(() => undefined);
+      return text === undefined ? undefined : parseLnmPerf(text, path.basename(file));
     },
     openPlan: (file) => openFile(platform, file),
     aboutAirport: airportAboutLookup(wikimediaJson),

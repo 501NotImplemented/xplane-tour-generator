@@ -13,9 +13,11 @@ import {
 } from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue, type GeoPoint } from '../geo/great-circle';
 import { magneticVariation, toMagnetic } from '../geo/magnetic';
-import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
+import { isHub, usableRunwayMeters } from './airport-suitability';
 import { alternatesNear } from './alternates';
+import { runwayFit, type TourAircraftPerformance } from '../aircraft/runway-need';
 import {
+  AircraftClassId,
   ClosedAirspaceCountries,
   GeneratorLimit,
   ScoreScale,
@@ -64,7 +66,27 @@ export interface RouteContext {
   readonly scoreWeights?: Readonly<Record<ScorePart, number>>;
   /** Clear customs at the border: border legs are checked (customs.ts). */
   readonly customs?: boolean;
+  /**
+   * The runway the pilot's aircraft needs, from its Little Navmap
+   * performance file; absent: runways are not checked.
+   */
+  readonly runwayNeed?: RunwayNeed;
 }
+
+/** What runway an aircraft needs (runway-need.ts). */
+export type RunwayNeed = Pick<TourAircraftPerformance, 'name' | 'minRunwayMeters' | 'runwayType'>;
+
+/**
+ * Classes flown from field to field: a short hop is a normal leg for them,
+ * not one to warn of.
+ */
+const NoShortestLeg: ReadonlySet<AircraftClassId> = new Set([
+  AircraftClassId.ultralight,
+  AircraftClassId.stol,
+  AircraftClassId.lightPiston,
+  AircraftClassId.seaplane,
+  AircraftClassId.helicopter,
+]);
 
 export interface RouteContextOptions {
   readonly aircraft: AircraftClass;
@@ -78,6 +100,7 @@ export interface RouteContextOptions {
   readonly alternatesPerLeg?: number;
   readonly scoreWeights?: ScoreWeights | undefined;
   readonly customs?: boolean | undefined;
+  readonly runwayNeed?: RunwayNeed | undefined;
   /**
    * An event's overflow airports (plan, section 3.9): at the event airport
    * they come first among the alternates, in the event's order, when they
@@ -151,6 +174,7 @@ export function routeContext(options: RouteContextOptions): RouteContext {
     alternatesFor,
     scoreWeights: scoreWeightsOf(options.scoreWeights),
     ...(options.customs === true ? { customs: true } : {}),
+    ...(options.runwayNeed === undefined ? {} : { runwayNeed: options.runwayNeed }),
   };
 }
 
@@ -187,7 +211,7 @@ export function buildRoute(
     if (times.dark) warnings.push({ code: WarningCode.darkLeg, leg: index });
     if (distanceNm > context.legMax) {
       warnings.push({ code: WarningCode.legTooLong, leg: index, limitNm: context.legMax });
-    } else if (distanceNm < context.legMin) {
+    } else if (distanceNm < context.legMin && !NoShortestLeg.has(context.aircraft.id)) {
       warnings.push({ code: WarningCode.legTooShort, leg: index, limitNm: context.legMin });
     }
     if (context.customs === true) {
@@ -238,8 +262,17 @@ export function buildRoute(
     ) {
       warnings.push({ code: WarningCode.hubUsed, ident: airport.ident });
     }
-    if (!fitsAircraft(airport, context.aircraft)) {
-      warnings.push({ code: WarningCode.unsuitableAirport, ident: airport.ident });
+    const need = context.runwayNeed;
+    const fit = need === undefined ? undefined : runwayFit(airport, need);
+    if (need !== undefined && fit !== undefined && !fit.fits) {
+      warnings.push({
+        code: WarningCode.unsuitableAirport,
+        ident: airport.ident,
+        longestMeters: fit.longestMeters,
+        needMeters: need.minRunwayMeters,
+        runwayType: need.runwayType,
+        aircraftName: need.name,
+      });
     }
     if (airport.closed) warnings.push({ code: WarningCode.closedAirport, ident: airport.ident });
     if (airport.military) {
