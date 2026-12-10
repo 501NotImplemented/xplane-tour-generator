@@ -51,6 +51,20 @@ describe('choosePlanSets', () => {
     expect(set?.breaks).toBe(0);
   });
 
+  it('takes the copy that says where the plan starts and ends over the original', () => {
+    const unplaced = file('tour.pln', 'ZZAA', 'ZZBB');
+    const blind = {
+      ...unplaced,
+      plan: {
+        ...unplaced.plan,
+        departure: { ...unplaced.plan.departure, latitude: NaN, longitude: NaN },
+      },
+    };
+    const [set] = choosePlanSets([blind, file('tour.lnmpln', 'ZZAA', 'ZZBB')]);
+    expect(set?.skipped).toEqual(['tour.pln']);
+    expect(set?.legs[0]?.file).toBe('tour.lnmpln');
+  });
+
   it('cuts a one-file tour at its airports and keeps the points between', () => {
     const [set] = choosePlanSets([file('tour.pln', 'ZZAA', 'KILOS', 'ZZBB', 'ZZCC', 'ZZDD')]);
     expect(route(set?.legs ?? [])).toEqual(['ZZAA-ZZBB', 'ZZBB-ZZCC', 'ZZCC-ZZDD']);
