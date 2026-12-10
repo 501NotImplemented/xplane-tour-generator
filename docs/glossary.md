@@ -27,3 +27,5 @@ aviation terms (2009).
 | Scenery             | Сценарій                          | A scenery package; never «сценерія»               |
 | ft, kt, fpm         | фт, вуз, фт/хв                    | Units in Ukrainian text; NM stays NM              |
 | Ferry flight        | Перегінний політ                  | A tour type: moving an aircraft to a new base     |
+| Positioning leg     | Сполучний етап                    | A leg flown only to reach the next one            |
+| Flown (leg, tour)   | Виконаний (етап, тур)             | Never «пролетений»: no such word                  |

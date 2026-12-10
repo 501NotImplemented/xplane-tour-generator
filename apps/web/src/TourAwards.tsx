@@ -96,6 +96,16 @@ export function AwardBadge({ award }: { award: TourAward }) {
 
 function AwardFacts({ award, named = true }: { award: TourAward; named?: boolean }) {
   const { t, i18n } = useTranslation();
+  const certificate = (
+    <a
+      href={api.certificateUrl(award.tourId, award.tourVersion, i18n.language)}
+      target="_blank"
+      rel="noreferrer"
+      className="small"
+    >
+      {t(CommonKey.awardsCertificate)}
+    </a>
+  );
   const day = new Date(award.completedAt).toLocaleDateString(i18n.language, {
     day: 'numeric',
     month: 'short',
@@ -113,6 +123,7 @@ function AwardFacts({ award, named = true }: { award: TourAward; named?: boolean
         })}
       </span>
       <span className="small">{t(EvidenceKeys[awardEvidence(award)], { ...award.evidence })}</span>
+      {certificate}
     </>
   );
 }

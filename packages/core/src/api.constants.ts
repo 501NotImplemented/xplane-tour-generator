@@ -180,7 +180,19 @@ export const BookletPage = {
   tourParameter: 'booklet',
   grandTourParameter: 'grand-booklet',
   languageParameter: 'lang',
+  /** A tour award's certificate: `/?certificate=<tour id>&version=<version>`. */
+  certificateParameter: 'certificate',
+  versionParameter: 'version',
 } as const;
+
+/** Path of a tour award's printable certificate, in the given UI language. */
+export function certificatePagePath(tourId: string, version: string, language: string): string {
+  return `/?${new URLSearchParams({
+    [BookletPage.certificateParameter]: tourId,
+    [BookletPage.versionParameter]: version,
+    [BookletPage.languageParameter]: language,
+  })}`;
+}
 
 /** Path of a tour's printable booklet, in the given UI language. */
 export function bookletPagePath(tourId: string, language: string): string {

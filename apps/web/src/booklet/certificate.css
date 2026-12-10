@@ -1,0 +1,100 @@
+/* A tour award's certificate: one landscape page, printed light. */
+@page {
+  size: A4 landscape;
+  margin: 12mm;
+}
+
+.certificate-desk {
+  color-scheme: light;
+  min-height: 100vh;
+  padding: 1.5em;
+  background: #d9dde0;
+  color: #17222c;
+  font-family: var(--text, system-ui, sans-serif);
+}
+
+.certificate-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75em;
+  margin: 0 auto 1em;
+  max-width: 277mm;
+}
+
+.certificate-tools label {
+  display: flex;
+  gap: 0.5em;
+  align-items: center;
+}
+
+.certificate {
+  box-sizing: border-box;
+  width: 277mm;
+  min-height: 186mm;
+  margin: 0 auto;
+  padding: 14mm 20mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2em;
+  text-align: center;
+  background: #fffdf7;
+  border: 3mm double #8d8478;
+  font-size: 13pt;
+}
+
+.certificate .award-badge {
+  width: 34mm;
+  height: 34mm;
+}
+
+.certificate-kind {
+  margin: 0.4em 0 0;
+  font-size: 11pt;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #52626f;
+}
+
+.certificate-pilot {
+  margin: 0.3em 0 0;
+  font-size: 22pt;
+  font-weight: 600;
+}
+
+.certificate-tour {
+  margin: 0.1em 0 0.3em;
+  font-size: 26pt;
+}
+
+.certificate-evidence {
+  font-style: italic;
+}
+
+.certificate-footer {
+  margin-top: 1.5em;
+  font-size: 9pt;
+  color: #52626f;
+}
+
+.certificate-note {
+  padding: 2em;
+}
+
+@media print {
+  .no-print {
+    display: none;
+  }
+
+  .certificate-desk {
+    padding: 0;
+    background: none;
+  }
+
+  .certificate {
+    width: auto;
+    min-height: 180mm;
+  }
+}
