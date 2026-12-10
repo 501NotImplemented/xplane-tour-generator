@@ -1075,6 +1075,13 @@ export class TourApi {
           }),
       updatedAt: this.now().toISOString(),
     };
+    if (input.aircraftClass !== undefined && input.aircraftClass !== tour.aircraft.classId) {
+      tour = {
+        ...tour,
+        aircraft: { classId: input.aircraftClass, profile: AircraftClasses[input.aircraftClass] },
+      };
+    }
+    const aircraftChanged = tour.aircraft.classId !== original.aircraft.classId;
     const plannedAt =
       input.plannedAt === undefined ? undefined : new Date(input.plannedAt).toISOString();
     const newTime = plannedAt !== undefined && plannedAt !== original.plannedAt;
@@ -1084,7 +1091,7 @@ export class TourApi {
     const waypointsChanged = [...legChanges.values()].some(
       (change) => change.waypoints !== undefined,
     );
-    if (newTime || customsChanged || waypointsChanged) {
+    if (newTime || customsChanged || waypointsChanged || aircraftChanged) {
       tour = this.reroute(
         tour,
         tour.stops.map((stop) => stop.ident),

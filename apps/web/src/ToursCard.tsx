@@ -59,6 +59,7 @@ import { ContinueBlock, ListOrderBar, TourGroupView } from './TourListParts';
 import { WarningList } from './WarningList';
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
+import { AircraftClassSelect } from './AircraftClassSelect';
 import { LegIfrRoute } from './LegIfrRoute';
 import { LittleNavmapImport } from './LittleNavmapImport';
 import { RuleList } from './RuleList';
@@ -722,6 +723,13 @@ function TourEditor({
       {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}
       {briefing !== undefined && <Markdown text={briefing} />}
       <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
+      <AircraftClassSelect
+        className="tour-aircraft"
+        value={tour.aircraft.classId}
+        onChange={(aircraftClass) =>
+          void run(async () => onChanged(await api.updateTour(tour.id, { aircraftClass })))
+        }
+      />
       <WarningList warnings={tour.warnings} folded />
 
       <p className={flying ? 'flying' : undefined}>

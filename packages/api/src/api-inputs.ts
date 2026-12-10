@@ -512,6 +512,9 @@ export const UpdateTourInput = z.object({
     .literal(true)
     .optional()
     .describe('Marks a tour made by a series as looked over by its author'),
+  aircraftClass: AircraftClass.optional().describe(
+    'The aircraft the tour is flown in; times and runway warnings are worked out again',
+  ),
   legs: z
     .array(
       z.object({
