@@ -440,7 +440,7 @@ export function ToursCard({
             view={view}
             onView={setView}
             folded={groupIds.length === 0 ? undefined : groupIds.some((id) => folded.has(id))}
-            onFoldAll={(fold) => setToggled(new Set(fold ? [] : groups.map((group) => group.id)))}
+            onFoldAll={(fold) => setToggled(new Set(fold ? [] : groupIds))}
           />
           <ContinueBlock tours={toursInProgress(filtered)} onOpen={openFromList} />
         </>
@@ -483,7 +483,8 @@ const FilterStorageKey = 'xtour.tours.filter';
 /** Before 0.3.0: one "sort" that also grouped. */
 const OldSortStorageKey = 'xtour.tours.sort';
 const ViewStorageKey = 'xtour.tours.view';
-const ToggledStorageKey = 'xtour.tours.toggled';
+// v2: countries start folded too; what v1 kept meant the opposite for them.
+const ToggledStorageKey = 'xtour.tours.toggled.v2';
 
 /** The groups changed by the pilot, with these flipped once more. */
 function toggledOver(toggled: ReadonlySet<string>, ids: readonly string[]): Set<string> {

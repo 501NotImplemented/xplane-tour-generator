@@ -587,19 +587,23 @@ export function groupsOf(groups: readonly TourGroup[], id: string): string[] {
 }
 
 /**
- * The groups shown folded: a continent (or type, or aircraft) starts
- * folded, a country inside it open, so a long list is a short index and a
- * click away from its tours. `toggled` holds the groups the pilot changed.
+ * The groups shown folded: every group with a heading starts folded, a
+ * continent and each country in it, so a long list is a short index and a
+ * click or two away from its tours. `toggled` holds the groups the pilot
+ * opened.
  */
 export function foldedGroups(
   groups: readonly TourGroup[],
   toggled: ReadonlySet<string>,
 ): Set<string> {
   const folded = new Set<string>();
-  for (const group of groups) {
-    if (group.heading !== null && !toggled.has(group.id)) folded.add(group.id);
-    for (const inner of group.groups) if (toggled.has(inner.id)) folded.add(inner.id);
-  }
+  const visit = (list: readonly TourGroup[]): void => {
+    for (const group of list) {
+      if (group.heading !== null && !toggled.has(group.id)) folded.add(group.id);
+      visit(group.groups);
+    }
+  };
+  visit(groups);
   return folded;
 }
 
