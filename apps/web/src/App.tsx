@@ -372,6 +372,7 @@ export function App() {
                     activeTestFly={recorder?.testFly ?? false}
                     onRecorder={setRecorder}
                     locales={locales?.locales.map((entry) => entry.locale) ?? []}
+                    onGrandImported={showGrand}
                   />
                 </div>
                 <div hidden={toursView !== ToursView.grand}>

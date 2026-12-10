@@ -193,7 +193,6 @@ export function GrandTourCard({
   const [preview, setPreview] = useState<GrandTourPreview>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
-  const [imported, setImported] = useState<string>();
   const [newKind, setNewKind] = useState<NewKind>(NewKind.area);
 
   const reload = useCallback(async () => {
@@ -267,35 +266,7 @@ export function GrandTourCard({
                 {t(CommonKey.grandNew)}
               </button>
             )}{' '}
-            <label className="file-button" title={t(CommonKey.grandImportHint)}>
-              {t(CommonKey.grandImport)}
-              <input
-                type="file"
-                accept=".xtour"
-                disabled={busy}
-                onChange={(event) => {
-                  const file = event.target.files?.[0];
-                  event.target.value = '';
-                  if (file === undefined) return;
-                  void run(async () => {
-                    const result = await api.importGrandTour(file);
-                    setImported(
-                      t(
-                        result.action === 'copied'
-                          ? CommonKey.grandImportCopied
-                          : CommonKey.grandImported,
-                        { name: result.view.grandTour.name, count: result.stages.length },
-                      ),
-                    );
-                    open(result.view);
-                    onToursChanged();
-                    await reload();
-                  });
-                }}
-              />
-            </label>
           </p>
-          {imported !== undefined && <p className="muted">{imported}</p>}
           {list.length === 0 && <p className="muted">{t(CommonKey.grandNone)}</p>}
 
           {list.length > 0 && (
