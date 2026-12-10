@@ -347,4 +347,9 @@ export interface TourSummary {
   readonly reviewed?: false | undefined;
   /** Where an imported tour comes from: the list tells them from the pilot's own. */
   readonly origin?: { readonly site: string; readonly author: string } | undefined;
+  /** Legs flown so far (a diversion counted); absent in older summaries. */
+  readonly legsFlown?: number | undefined;
+  /** A tour in progress: the first leg not flown yet. */
+  readonly nextLeg?:
+    { readonly index: number; readonly from: string; readonly to: string } | undefined;
 }

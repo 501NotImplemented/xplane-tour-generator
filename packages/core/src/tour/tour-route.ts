@@ -460,7 +460,18 @@ export function summarizeTour(tour: Tour): TourSummary {
     ...(tour.origin === undefined
       ? {}
       : { origin: { site: tour.origin.site, author: tour.origin.author } }),
+    legsFlown: tour.progress.completedLegs.length,
+    ...nextLegOf(tour),
   };
+}
+
+/** The first leg not flown yet, for a tour in progress. */
+function nextLegOf(tour: Tour): { nextLeg?: { index: number; from: string; to: string } } {
+  if (tour.progress.status !== TourStatus.inProgress) return {};
+  const flown = new Set(tour.progress.completedLegs);
+  const index = tour.legs.findIndex((_, position) => !flown.has(position));
+  const leg = tour.legs[index];
+  return leg === undefined ? {} : { nextLeg: { index, from: leg.from, to: leg.to } };
 }
 
 /** The titles the briefings give, when any does. */

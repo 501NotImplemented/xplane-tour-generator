@@ -1,10 +1,10 @@
 /**
  * The tour library list: filters (whose tours, continent, countries,
  * tour type, aircraft class, status, length), the count each choice
- * would give, and the order, with group headings when ordered by country,
- * type or aircraft. Pure, so it is tested without a page.
+ * would give, the groups (continent and country, type, aircraft) and the
+ * order inside them. Pure, so it is tested without a page.
  */
-import type { TourStatus, TourSummary, TourType, AircraftClassId } from '@xtour/core';
+import { TourStatus, type TourSummary, type TourType, type AircraftClassId } from '@xtour/core';
 import { Continent, continentOf } from './country-continents';
 
 /** Whose tours: the pilot's own, imported from a community site, or both. */
@@ -70,17 +70,76 @@ export const NoTourFilter: TourListFilter = {
   distance: '',
 };
 
-export const TourSort = {
+/** How the list is cut into groups. */
+export const TourGrouping = {
+  none: 'none',
+  /** Continent, then country inside it. */
   country: 'country',
   type: 'type',
   aircraft: 'aircraft',
-  recent: 'recent',
+} as const;
+export type TourGrouping = (typeof TourGrouping)[keyof typeof TourGrouping];
+
+/** How the tours of a group follow each other. */
+export const TourOrder = {
   name: 'name',
   distance: 'distance',
+  legs: 'legs',
+  days: 'days',
+  updated: 'updated',
+  progress: 'progress',
 } as const;
-export type TourSort = (typeof TourSort)[keyof typeof TourSort];
+export type TourOrder = (typeof TourOrder)[keyof typeof TourOrder];
 
-export const DefaultTourSort: TourSort = TourSort.country;
+export interface TourListView {
+  readonly grouping: TourGrouping;
+  readonly order: TourOrder;
+  readonly descending: boolean;
+}
+
+/** The direction each order starts in: the newest and the furthest along first. */
+export const OrderDescending: Readonly<Record<TourOrder, boolean>> = {
+  name: false,
+  distance: false,
+  legs: false,
+  days: false,
+  updated: true,
+  progress: true,
+};
+
+export const DefaultTourListView: TourListView = {
+  grouping: TourGrouping.country,
+  order: TourOrder.name,
+  descending: false,
+};
+
+/** The single "sort" of earlier versions, as a view. */
+const OldSorts: Readonly<Record<string, TourListView>> = {
+  country: DefaultTourListView,
+  type: { grouping: TourGrouping.type, order: TourOrder.name, descending: false },
+  aircraft: { grouping: TourGrouping.aircraft, order: TourOrder.name, descending: false },
+  recent: { grouping: TourGrouping.none, order: TourOrder.updated, descending: true },
+  name: { grouping: TourGrouping.none, order: TourOrder.name, descending: false },
+  distance: { grouping: TourGrouping.none, order: TourOrder.distance, descending: false },
+};
+
+/** A saved view; an old single sort or anything unknown read sensibly. */
+export function readSavedView(saved: unknown): TourListView {
+  if (typeof saved === 'string') return OldSorts[saved] ?? DefaultTourListView;
+  if (saved === null || typeof saved !== 'object') return DefaultTourListView;
+  const view = saved as Partial<Record<keyof TourListView, unknown>>;
+  const grouping = Object.values(TourGrouping).includes(view.grouping as TourGrouping)
+    ? (view.grouping as TourGrouping)
+    : DefaultTourListView.grouping;
+  const order = Object.values(TourOrder).includes(view.order as TourOrder)
+    ? (view.order as TourOrder)
+    : DefaultTourListView.order;
+  return {
+    grouping,
+    order,
+    descending: typeof view.descending === 'boolean' ? view.descending : OrderDescending[order],
+  };
+}
 
 /** The figure of a tour a band filter looks at. */
 const BandFigure: Readonly<Record<TourBandKey, (tour: TourSummary) => number>> = {
@@ -345,14 +404,23 @@ export function shortRoute(
 }
 
 export interface TourGroup {
+  /** Stable across renders: what a folded group is remembered by. */
+  readonly id: string;
   /** The heading over the group; null: one list without headings. */
   readonly heading: string | null;
+  /** Tours in the group and in its subgroups. */
+  readonly count: number;
   readonly tours: readonly TourSummary[];
+  /** Countries of a continent; empty otherwise. */
+  readonly groups: readonly TourGroup[];
 }
 
 export interface GroupLabels {
+  readonly continent: (continent: Continent) => string;
   readonly country: (code: string) => string;
   readonly noCountry: string;
+  /** Countries of a continent with a single tour each, together. */
+  readonly otherCountries: string;
   readonly type: (type: TourType) => string;
   readonly aircraft: (classId: AircraftClassId) => string;
 }
@@ -360,47 +428,188 @@ export interface GroupLabels {
 /** A tour's group by country: where it starts. */
 const homeCountry = (tour: TourSummary): string | undefined => tour.countries[0];
 
-/**
- * The tours in order. By country, type or aircraft they come in groups,
- * headings sorted by name, and by name within a group; the other orders
- * give one list.
- */
-export function sortTours(
+/** Share of the legs flown; 0 for a tour without legs. */
+export function progressShare(tour: TourSummary): number {
+  return tour.legs === 0 ? 0 : (tour.legsFlown ?? 0) / tour.legs;
+}
+
+const OrderFigure: Readonly<
+  Record<Exclude<TourOrder, 'name' | 'updated'>, (tour: TourSummary) => number>
+> = {
+  distance: (tour) => tour.totalNm,
+  legs: (tour) => tour.legs,
+  days: (tour) => tour.days,
+  progress: progressShare,
+};
+
+/** Favourites first, then the order chosen; the name settles ties. */
+export function tourComparator(
+  view: Pick<TourListView, 'order' | 'descending'>,
+  locale: string,
+): (a: TourSummary, b: TourSummary) => number {
+  const byName = (a: TourSummary, b: TourSummary) => a.name.localeCompare(b.name, locale);
+  const sign = view.descending ? -1 : 1;
+  const primary = (a: TourSummary, b: TourSummary): number => {
+    switch (view.order) {
+      case TourOrder.name:
+        return byName(a, b);
+      case TourOrder.updated:
+        return a.updatedAt.localeCompare(b.updatedAt);
+      default: {
+        const figure = OrderFigure[view.order];
+        return figure(a) - figure(b);
+      }
+    }
+  };
+  return (a, b) => Number(b.favorite) - Number(a.favorite) || sign * primary(a, b) || byName(a, b);
+}
+
+/** Tours cut into groups by a key, the groups by their heading. */
+function cut(
   tours: readonly TourSummary[],
-  sort: TourSort,
+  idPrefix: string,
+  heading: (tour: TourSummary) => { readonly key: string; readonly text: string },
+  compare: (a: TourSummary, b: TourSummary) => number,
+  locale: string,
+): TourGroup[] {
+  const groups = new Map<string, { text: string; tours: TourSummary[] }>();
+  for (const tour of tours) {
+    const { key, text } = heading(tour);
+    const group = groups.get(key) ?? { text, tours: [] };
+    group.tours.push(tour);
+    groups.set(key, group);
+  }
+  return [...groups.entries()]
+    .sort(([, a], [, b]) => a.text.localeCompare(b.text, locale))
+    .map(([key, group]) => ({
+      id: `${idPrefix}${key}`,
+      heading: group.text,
+      count: group.tours.length,
+      tours: group.tours.sort(compare),
+      groups: [],
+    }));
+}
+
+const NoCountryKey = '-';
+const OtherKey = '*';
+/** Countries with one tour are put together once a continent has this many. */
+const LoneCountries = 2;
+
+/** The list as shown: grouped and ordered as the view says. */
+export function arrangeTours(
+  tours: readonly TourSummary[],
+  view: TourListView,
   labels: GroupLabels,
   locale: string,
 ): TourGroup[] {
-  const byName = (a: TourSummary, b: TourSummary) => a.name.localeCompare(b.name, locale);
-  const list = (compare: (a: TourSummary, b: TourSummary) => number): TourGroup[] =>
-    tours.length === 0 ? [] : [{ heading: null, tours: [...tours].sort(compare) }];
-  const grouped = (heading: (tour: TourSummary) => string): TourGroup[] => {
-    const groups = new Map<string, TourSummary[]>();
-    for (const tour of tours) {
-      const key = heading(tour);
-      groups.set(key, [...(groups.get(key) ?? []), tour]);
-    }
-    return [...groups.entries()]
-      .sort(([a], [b]) => a.localeCompare(b, locale))
-      .map(([key, members]) => ({ heading: key, tours: members.sort(byName) }));
-  };
-  switch (sort) {
-    case TourSort.country:
-      return grouped((tour) => {
-        const home = homeCountry(tour);
-        return home === undefined ? labels.noCountry : labels.country(home);
-      });
-    case TourSort.type:
-      return grouped((tour) => labels.type(tour.type));
-    case TourSort.aircraft:
-      return grouped((tour) => labels.aircraft(tour.aircraftClass));
-    case TourSort.recent:
-      return list((a, b) => b.updatedAt.localeCompare(a.updatedAt));
-    case TourSort.name:
-      return list(byName);
-    case TourSort.distance:
-      return list((a, b) => a.totalNm - b.totalNm);
+  if (tours.length === 0) return [];
+  const compare = tourComparator(view, locale);
+  switch (view.grouping) {
+    case TourGrouping.none:
+      return [
+        {
+          id: 'all',
+          heading: null,
+          count: tours.length,
+          tours: [...tours].sort(compare),
+          groups: [],
+        },
+      ];
+    case TourGrouping.type:
+      return cut(
+        tours,
+        'type:',
+        (tour) => ({ key: tour.type, text: labels.type(tour.type) }),
+        compare,
+        locale,
+      );
+    case TourGrouping.aircraft:
+      return cut(
+        tours,
+        'aircraft:',
+        (tour) => ({ key: tour.aircraftClass, text: labels.aircraft(tour.aircraftClass) }),
+        compare,
+        locale,
+      );
+    case TourGrouping.country:
+      return byContinent(tours, labels, compare, locale);
   }
+}
+
+function byContinent(
+  tours: readonly TourSummary[],
+  labels: GroupLabels,
+  compare: (a: TourSummary, b: TourSummary) => number,
+  locale: string,
+): TourGroup[] {
+  const continents = cut(
+    tours,
+    'continent:',
+    (tour) => {
+      const home = homeCountry(tour);
+      const continent = home === undefined ? undefined : continentOf(home);
+      return continent === undefined
+        ? { key: NoCountryKey, text: labels.noCountry }
+        : { key: continent, text: labels.continent(continent) };
+    },
+    compare,
+    locale,
+  );
+  const sorted = [
+    ...continents.filter((group) => group.id !== `continent:${NoCountryKey}`),
+    ...continents.filter((group) => group.id === `continent:${NoCountryKey}`),
+  ];
+  return sorted.map((continent) => {
+    if (continent.id === `continent:${NoCountryKey}`) return continent;
+    const countries = cut(
+      continent.tours,
+      `${continent.id}/`,
+      (tour) => {
+        const home = homeCountry(tour) ?? NoCountryKey;
+        return { key: home, text: labels.country(home) };
+      },
+      compare,
+      locale,
+    );
+    const lone = countries.filter((country) => country.count === 1);
+    const kept =
+      lone.length < LoneCountries ? countries : countries.filter((country) => country.count > 1);
+    const others: TourGroup[] =
+      lone.length < LoneCountries
+        ? []
+        : [
+            {
+              id: `${continent.id}/${OtherKey}`,
+              heading: labels.otherCountries,
+              count: lone.length,
+              tours: lone.flatMap((country) => country.tours).sort(compare),
+              groups: [],
+            },
+          ];
+    return { ...continent, tours: [], groups: [...kept, ...others] };
+  });
+}
+
+/** The tours as shown, top to bottom, through every level of groups. */
+export function tourSequence(groups: readonly TourGroup[]): TourSummary[] {
+  return groups.flatMap((group) => [...group.tours, ...tourSequence(group.groups)]);
+}
+
+/** The ids of the groups that hold a tour, outermost first. */
+export function groupsOf(groups: readonly TourGroup[], id: string): string[] {
+  for (const group of groups) {
+    if (group.tours.some((tour) => tour.id === id)) return [group.id];
+    const inner = groupsOf(group.groups, id);
+    if (inner.length > 0) return [group.id, ...inner];
+  }
+  return [];
+}
+
+/** Tours in progress, the most recently flown first: the list's "Continue". */
+export function toursInProgress(tours: readonly TourSummary[]): TourSummary[] {
+  return tours
+    .filter((tour) => tour.status === TourStatus.inProgress)
+    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
 }
 
 /** Where an open tour sits in the list as shown, and the tours on either side. */
@@ -413,7 +622,7 @@ export interface TourNeighbours {
 }
 
 export function tourNeighbours(groups: readonly TourGroup[], id: string): TourNeighbours {
-  const ids = groups.flatMap((group) => group.tours.map((tour) => tour.id));
+  const ids = tourSequence(groups).map((tour) => tour.id);
   const index = ids.indexOf(id);
   return {
     position: index + 1,

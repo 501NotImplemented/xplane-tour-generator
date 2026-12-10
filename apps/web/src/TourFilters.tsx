@@ -18,7 +18,6 @@ import {
   TourBands,
   tourFacetCounts,
   tourFacets,
-  TourSort,
   TourSource,
   withoutChip,
   type FilterChip,
@@ -73,9 +72,6 @@ export function TourFilters({
   tours,
   filter,
   onFilter,
-  sort,
-  onSort,
-  sortKeys,
   typeKeys,
   countryName,
 }: {
@@ -83,9 +79,6 @@ export function TourFilters({
   tours: readonly TourSummary[];
   filter: TourListFilter;
   onFilter: (filter: TourListFilter) => void;
-  sort: TourSort;
-  onSort: (sort: TourSort) => void;
-  sortKeys: Readonly<Record<TourSort, CommonKey>>;
   typeKeys: Readonly<Record<TourType, CommonKey>>;
   countryName: (code: string) => string;
 }) {
@@ -227,16 +220,6 @@ export function TourFilters({
           {bandSelect('legs')}
           {bandSelect('days')}
           {bandSelect('distance')}
-          <label>
-            {t(CommonKey.toursSort)}
-            <select value={sort} onChange={(event) => onSort(event.target.value as TourSort)}>
-              {Object.values(TourSort).map((value) => (
-                <option key={value} value={value}>
-                  {t(sortKeys[value])}
-                </option>
-              ))}
-            </select>
-          </label>
         </div>
       )}
       {chips.length > 0 && (
