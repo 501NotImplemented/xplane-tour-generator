@@ -135,6 +135,7 @@ import {
   sortedEvents,
   VrsSource,
   OpenFlightsSource,
+  airlineFacts,
   airlineHubs,
   airlinePairs,
   airlineRouteProgress,
@@ -225,7 +226,7 @@ import {
   type SeriesIdInput,
   type SeriesTemplateInput,
 } from './api-inputs';
-import { ApiLimit } from './api.constants';
+import { AirlineBrowseRank, ApiLimit } from './api.constants';
 import { calculatedRoutes, ProvenanceKind, sourcedAirports, type Provenance } from './provenance';
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
@@ -426,7 +427,15 @@ export interface AirlineSearchResult {
   /** When the airline list was downloaded; null before the first download. */
   readonly fetchedAt: string | null;
   readonly source: AirlineSourceInfo;
-  readonly airlines: readonly Airline[];
+  /** How many the search found; at most a page of them is listed. */
+  readonly total: number;
+  readonly airlines: readonly ListedAirline[];
+}
+
+/** An airline in the list: its base and routes once its routes were downloaded. */
+export interface ListedAirline extends Airline {
+  readonly base?: string;
+  readonly routes?: number;
 }
 
 export interface AirlineNetworkResult {
@@ -1755,30 +1764,73 @@ export class TourApi {
     return this.options.airlineData;
   }
 
-  /** Airlines by code (exact first) or by name; nothing before the list is downloaded. */
+  /**
+   * Airlines by code (exact first) or by name; nothing before the list is
+   * downloaded. With no words, those already opened come first. Each gives
+   * its country where the data says, and its base and number of routes
+   * where its routes are at hand.
+   */
   async searchAirlines(input: SearchAirlinesInput): Promise<AirlineSearchResult> {
     const data = this.airlines();
-    const { fetchedAt, airlines } = input.historic
-      ? await data.historicAirlines()
-      : await data.airlines();
+    const historicList = await data.historicAirlines();
+    const { fetchedAt, airlines } = input.historic ? historicList : await data.airlines();
+    const kept = input.historic ? new Set<string>() : await data.keptRouteCodes();
     const query = input.query.trim().toUpperCase();
     const byCode = (airline: Airline): boolean =>
       airline.code === query || airline.icao === query || airline.iata === query;
     const found =
       query === ''
-        ? airlines
+        ? [...airlines].sort(
+            (a, b) => browseRank(a, kept) - browseRank(b, kept) || a.name.localeCompare(b.name),
+          )
         : [
             ...airlines.filter(byCode),
             ...airlines.filter(
               (airline) => !byCode(airline) && airline.name.toUpperCase().includes(query),
             ),
           ];
+    const page = found.slice(0, ApiLimit.maxAirlineResults);
+    // The current list names no country: OpenFlights does, where it was downloaded.
+    const countries = new Map(
+      historicList.airlines.flatMap((airline) =>
+        airline.icao === '' || airline.country === undefined
+          ? []
+          : [[airline.icao, airline.country] as const],
+      ),
+    );
+    const flights = input.historic
+      ? await data.historicFlightsOf(
+          historicList.airlines.filter((airline) => page.includes(airline)),
+        )
+      : new Map(
+          await Promise.all(
+            page
+              .filter((airline) => kept.has(airline.code))
+              .map(
+                async (airline) =>
+                  [airline.code, (await data.routes(airline.code))?.flights ?? []] as const,
+              ),
+          ),
+        );
     return {
       fetchedAt,
       source: this.airlineSource(input.historic),
-      airlines: found
-        .slice(0, ApiLimit.maxAirlineResults)
-        .map(({ code, name, icao, iata }) => ({ code, name, icao, iata })),
+      total: found.length,
+      airlines: page.map(({ code, name, icao, iata, country }) => {
+        const known = country ?? countries.get(icao);
+        const network = flights.get(code);
+        const facts = network === undefined ? undefined : airlineFacts(network);
+        return {
+          code,
+          name,
+          icao,
+          iata,
+          ...(known === undefined ? {} : { country: known }),
+          ...(facts === undefined
+            ? {}
+            : { routes: facts.routes, ...(facts.base === undefined ? {} : { base: facts.base }) }),
+        };
+      }),
     };
   }
 
@@ -3592,4 +3644,16 @@ function keptPaths(
     byPair.set(key, [...(byPair.get(key) ?? []), leg.waypoints]);
   }
   return route.slice(1).map((to, index) => byPair.get(`${route[index] ?? ''}>${to}`)?.shift());
+}
+
+/**
+ * Where an airline comes when the list is browsed: those already opened,
+ * then airlines with both codes (the ones that fly), then the rest
+ * (reservation systems and the like, with an IATA code alone).
+ */
+function browseRank(airline: Airline, kept: ReadonlySet<string>): number {
+  if (kept.has(airline.code)) return AirlineBrowseRank.opened;
+  return airline.icao !== '' && airline.iata !== ''
+    ? AirlineBrowseRank.flying
+    : AirlineBrowseRank.other;
 }

@@ -1,24 +1,30 @@
 /**
- * Airlines (plan, section 22.1): find an airline, current (VRS) or
- * historic (OpenFlights, 2014), see its routes for an aircraft class,
- * through its hubs or all, untick the ones not wanted, and the network on
- * the map; or paste your own list of routes. Either is planned as a tour.
- * The data is downloaded only when the pilot asks, and says where it comes
- * from and how old it is.
+ * Airlines (plan, section 22.1). A list to browse: each airline's code,
+ * name, country, and its base and number of routes once they were
+ * downloaded. Opening one shows its routes in a table and on the map, for
+ * My aircraft, with "Plan a tour" a click away. Or paste your own list of
+ * routes. The data is downloaded only when the pilot asks, and says where
+ * it comes from and how old it is.
  */
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { AircraftClassId, CommonKey, parseRouteList, type Airline } from '@xtour/core';
-import { AircraftClassSelect } from './AircraftClassSelect';
-import { api, type AirlineNetwork, type AirlineSearch } from './api-client';
-import { GapKeys, drawnNetwork, routeKey, splitRoutes, tickedRoutes } from './airline-view';
+import { api, type AirlineNetwork, type AirlineSearch, type ListedAirline } from './api-client';
+import {
+  GapKeys,
+  badgeHue,
+  drawnNetwork,
+  routeKey,
+  splitRoutes,
+  tickedRoutes,
+} from './airline-view';
+import { AirlineSearchDelayMs } from './airline.constants';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
+import { BusyLabel } from './BusyLabel';
+import { MyAircraftPicker } from './MyAircraftPicker';
 import { TimetableCard } from './TimetableCard';
 import { errorText } from './error-text';
 import type { DrawnRoute } from './map/route-layers';
-
-/** Typing pauses this long before the search runs. */
-const SearchDelayMs = 200;
 
 export function AirlineCard({
   onShow,
@@ -31,7 +37,7 @@ export function AirlineCard({
   const { t, i18n } = useTranslation();
   const [search, setSearch] = useState<AirlineSearch>();
   const [query, setQuery] = useState('');
-  const [airline, setAirline] = useState<Airline>();
+  const [airline, setAirline] = useState<ListedAirline>();
   const [aircraftClass, setAircraftClass] = useState<AircraftClassId>(AircraftClassId.jet);
   const [hubsOnly, setHubsOnly] = useState(true);
   const [network, setNetwork] = useState<AirlineNetwork>();
@@ -40,6 +46,7 @@ export function AirlineCard({
   const [error, setError] = useState<string>();
   const [historic, setHistoric] = useState(false);
   const [ownText, setOwnText] = useState('');
+  const planner = useRef<HTMLDivElement>(null);
 
   const run = async (work: () => Promise<void>): Promise<void> => {
     setBusy(true);
@@ -58,19 +65,18 @@ export function AirlineCard({
       api
         .airlines(query, historic)
         .then(setSearch, (failure: unknown) => setError(errorText(failure, t)));
-    }, SearchDelayMs);
+    }, AirlineSearchDelayMs);
     return () => clearTimeout(timer);
-  }, [query, historic, t]);
+  }, [query, historic, t, network]);
 
   useEffect(() => {
     onShow(network === undefined ? undefined : drawnNetwork(network, unticked));
   }, [network, unticked, onShow]);
 
-  const showRoutes = (refresh = false): Promise<void> =>
+  const loadRoutes = (opened: Airline, refresh = false): Promise<void> =>
     run(async () => {
-      if (airline === undefined) return;
       const next = await api.airlineNetwork({
-        code: airline.code,
+        code: opened.code,
         aircraftClass,
         hubsOnly,
         refresh,
@@ -79,6 +85,17 @@ export function AirlineCard({
       setNetwork(next);
       setUnticked(new Set());
     });
+
+  // Opening an airline asks for its routes; so does another class or "hubs only".
+  useEffect(() => {
+    if (airline !== undefined) void loadRoutes(airline);
+    // loadRoutes is new on every render.
+  }, [airline, aircraftClass, hubsOnly]);
+
+  const close = () => {
+    setAirline(undefined);
+    setNetwork(undefined);
+  };
 
   const toggle = (key: string): void =>
     setUnticked((current) => {
@@ -99,44 +116,186 @@ export function AirlineCard({
   const own = useMemo(() => parseRouteList(ownText), [ownText]);
   const refreshList = (): Promise<void> =>
     run(async () => setSearch(await api.refreshAirlines(historic)));
+  const number = (value: number) => value.toLocaleString(i18n.language);
+
+  const aircraft = (
+    <MyAircraftPicker onResolved={(resolved) => setAircraftClass(resolved.aircraftClass)} />
+  );
+
+  if (airline !== undefined)
+    return (
+      <section className="card airlines">
+        <p>
+          <button type="button" className="link" onClick={close}>
+            {t(CommonKey.airlinesBack)}
+          </button>
+        </p>
+        <h2 className="airline-heading">
+          <AirlineBadge airline={airline} /> {airline.name}
+        </h2>
+        {airline.country !== undefined && <p className="muted small">{airline.country}</p>}
+        {aircraft}
+        <label>
+          <input
+            type="checkbox"
+            checked={hubsOnly}
+            onChange={(change) => setHubsOnly(change.target.checked)}
+          />{' '}
+          {t(CommonKey.airlinesHubsOnly)}
+        </label>
+        {error !== undefined && <p className="error small">{error}</p>}
+        {network === undefined && busy && (
+          <p className="muted">
+            <BusyLabel busy>{t(CommonKey.airlinesLoading)}</BusyLabel>
+          </p>
+        )}
+        {network !== undefined && split !== undefined && (
+          <div className="airline-network">
+            <p className="muted small">
+              {t(CommonKey.airlinesDataFrom, {
+                date: date(network.fetchedAt),
+                source: network.source.name,
+                license: network.source.license,
+              })}{' '}
+              <button
+                type="button"
+                className="link"
+                disabled={busy}
+                onClick={() => void loadRoutes(airline, true)}
+              >
+                {t(CommonKey.airlinesRefresh)}
+              </button>
+            </p>
+            <p className="small">
+              {network.hubs.length > 0 &&
+                `${t(CommonKey.airlinesHubs, { hubs: network.hubs.join(', ') })} · `}
+              {t(CommonKey.airlinesCount, {
+                shown: network.routes.length,
+                all: network.allRoutes,
+              })}
+            </p>
+            <p className="airline-actions">
+              <button
+                type="button"
+                className="primary"
+                disabled={routes.length === 0}
+                onClick={() =>
+                  planner.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                }
+              >
+                {t(CommonKey.airlinesPlanTour)}
+              </button>{' '}
+              <span className="muted small">{t(CommonKey.airlinesTicked, { count: ticked })}</span>
+            </p>
+            <h3>
+              {t(CommonKey.airlinesFlyable)} ({split.flyable.length})
+            </h3>
+            {split.flyable.length === 0 ? (
+              <p className="muted small">{t(CommonKey.airlinesNone)}</p>
+            ) : (
+              <>
+                <button type="button" className="link" onClick={() => setUnticked(new Set())}>
+                  {t(CommonKey.airlinesTickAll)}
+                </button>{' '}
+                <button
+                  type="button"
+                  className="link"
+                  onClick={() => setUnticked(new Set(split.flyable.map(routeKey)))}
+                >
+                  {t(CommonKey.airlinesUntickAll)}
+                </button>
+                <table className="airline-table route-table">
+                  <thead>
+                    <tr>
+                      <th aria-label={t(CommonKey.airlinesTicked, { count: ticked })} />
+                      <th>{t(CommonKey.airlinesColFrom)}</th>
+                      <th>{t(CommonKey.airlinesColTo)}</th>
+                      <th className="figure">NM</th>
+                      <th className="figure">{t(CommonKey.airlinesColFlights)}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {split.flyable.map((route) => {
+                      const key = routeKey(route);
+                      return (
+                        <tr key={key}>
+                          <td>
+                            <input
+                              type="checkbox"
+                              aria-label={`${route.from} – ${route.to}`}
+                              checked={!unticked.has(key)}
+                              onChange={() => toggle(key)}
+                            />
+                          </td>
+                          <td>
+                            <code>{route.from}</code>
+                          </td>
+                          <td>
+                            <code>{route.to}</code>
+                          </td>
+                          <td className="figure">
+                            {route.distanceNm === null ? '' : Math.round(route.distanceNm)}
+                          </td>
+                          <td className="figure">{route.flights.length}</td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </>
+            )}
+            {split.gaps.length > 0 && (
+              <details>
+                <summary>
+                  {t(CommonKey.airlinesGaps)} ({split.gaps.length})
+                </summary>
+                <ul className="airline-routes small">
+                  {split.gaps.map((route) => (
+                    <li key={routeKey(route)}>
+                      {route.from} – {route.to}: {route.gap === null ? '' : t(GapKeys[route.gap])}
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            )}
+            <div ref={planner}>
+              {routes.length > 0 && (
+                <AirlineTourPlanner
+                  routes={routes}
+                  hubs={network.hubs}
+                  code={network.airline.code}
+                  historic={historic}
+                  aircraftClass={aircraftClass}
+                  onSaved={onSaved}
+                />
+              )}
+            </div>
+          </div>
+        )}
+      </section>
+    );
 
   return (
     <section className="card airlines">
       <h2>{t(CommonKey.airlinesTitle)}</h2>
       <p className="muted small">{t(CommonKey.airlinesIntro)}</p>
-      <p>
-        <label>
-          <input
-            type="radio"
-            name="airline-source"
-            checked={!historic}
-            onChange={() => {
-              setHistoric(false);
-              setAirline(undefined);
-              setNetwork(undefined);
-            }}
-          />{' '}
+      <div className="segmented" role="group" aria-label={t(CommonKey.airlinesTitle)}>
+        <button type="button" aria-pressed={!historic} onClick={() => setHistoric(false)}>
           {t(CommonKey.airlinesCurrent)}
-        </label>{' '}
-        <label>
-          <input
-            type="radio"
-            name="airline-source"
-            checked={historic}
-            onChange={() => {
-              setHistoric(true);
-              setAirline(undefined);
-              setNetwork(undefined);
-            }}
-          />{' '}
+        </button>
+        <button type="button" aria-pressed={historic} onClick={() => setHistoric(true)}>
           {t(CommonKey.airlinesHistoric)}
-        </label>
-      </p>
+        </button>
+      </div>
       {historic && <p className="muted small">{t(CommonKey.airlinesHistoricNote)}</p>}
       {search !== undefined && search.fetchedAt === null ? (
-        <button type="button" disabled={busy} onClick={() => void refreshList()}>
-          {t(historic ? CommonKey.airlinesDownloadHistoric : CommonKey.airlinesDownload)}
-        </button>
+        <p>
+          <button type="button" disabled={busy} onClick={() => void refreshList()}>
+            <BusyLabel busy={busy}>
+              {t(historic ? CommonKey.airlinesDownloadHistoric : CommonKey.airlinesDownload)}
+            </BusyLabel>
+          </button>
+        </p>
       ) : (
         search !== undefined && (
           <p className="muted small">
@@ -156,133 +315,63 @@ export function AirlineCard({
           </p>
         )
       )}
+      {error !== undefined && <p className="error small">{error}</p>}
       {search?.fetchedAt != null && (
         <>
-          <label>
-            {t(CommonKey.airlinesSearch)}{' '}
-            <input
-              value={query}
-              placeholder={t(CommonKey.airlinesSearchPlaceholder)}
-              onChange={(change) => setQuery(change.target.value)}
-            />
-          </label>
-          <ul className="airline-results">
-            {search.airlines.map((entry) => (
-              <li key={entry.code}>
-                <label>
-                  <input
-                    type="radio"
-                    name="airline"
-                    checked={airline?.code === entry.code}
-                    onChange={() => setAirline(entry)}
-                  />{' '}
-                  {entry.name} ({[entry.icao, entry.iata].filter((code) => code !== '').join(' / ')}
-                  )
-                </label>
-              </li>
-            ))}
-          </ul>
-          <AircraftClassSelect value={aircraftClass} onChange={setAircraftClass} />
-          <label>
-            <input
-              type="checkbox"
-              checked={hubsOnly}
-              onChange={(change) => setHubsOnly(change.target.checked)}
-            />{' '}
-            {t(CommonKey.airlinesHubsOnly)}
-          </label>{' '}
-          <button
-            type="button"
-            disabled={busy || airline === undefined}
-            onClick={() => void showRoutes()}
-          >
-            {t(CommonKey.airlinesShow)}
-          </button>
+          <input
+            type="search"
+            className="airline-search"
+            value={query}
+            aria-label={t(CommonKey.airlinesSearch)}
+            placeholder={t(CommonKey.airlinesSearchPlaceholder)}
+            onChange={(change) => setQuery(change.target.value)}
+          />
+          <table className="airline-table">
+            <thead>
+              <tr>
+                <th>{t(CommonKey.airlinesColCode)}</th>
+                <th>{t(CommonKey.airlinesColName)}</th>
+                <th>{t(CommonKey.airlinesColCountry)}</th>
+                <th title={t(CommonKey.airlinesNotOpened)}>{t(CommonKey.airlinesColBase)}</th>
+                <th className="figure" title={t(CommonKey.airlinesNotOpened)}>
+                  {t(CommonKey.airlinesColRoutes)}
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {search.airlines.map((entry) => (
+                <tr key={entry.code}>
+                  <td>
+                    <AirlineBadge airline={entry} />
+                  </td>
+                  <td>
+                    <button
+                      type="button"
+                      className="link"
+                      aria-label={t(CommonKey.airlinesOpen, { name: entry.name })}
+                      onClick={() => setAirline(entry)}
+                    >
+                      {entry.name}
+                    </button>
+                  </td>
+                  <td className="muted">{entry.country ?? ''}</td>
+                  <td>{entry.base === undefined ? '' : <code>{entry.base}</code>}</td>
+                  <td className="figure">
+                    {entry.routes === undefined ? '' : number(entry.routes)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {search.total > search.airlines.length && (
+            <p className="muted small">
+              {t(CommonKey.airlinesShownOf, {
+                shown: number(search.airlines.length),
+                total: number(search.total),
+              })}
+            </p>
+          )}
         </>
-      )}
-      {error !== undefined && <p className="error small">{error}</p>}
-      {network !== undefined && split !== undefined && (
-        <div className="airline-network">
-          <h3>{network.airline.name}</h3>
-          <p className="muted small">
-            {t(CommonKey.airlinesDataFrom, {
-              date: date(network.fetchedAt),
-              source: network.source.name,
-              license: network.source.license,
-            })}{' '}
-            <button
-              type="button"
-              className="link"
-              disabled={busy}
-              onClick={() => void showRoutes(true)}
-            >
-              {t(CommonKey.airlinesRefresh)}
-            </button>
-          </p>
-          <p className="small">
-            {t(CommonKey.airlinesHubs, { hubs: network.hubs.join(', ') })} ·{' '}
-            {t(CommonKey.airlinesCount, { shown: network.routes.length, all: network.allRoutes })}
-          </p>
-          <h4>
-            {t(CommonKey.airlinesFlyable)} ({split.flyable.length}) ·{' '}
-            {t(CommonKey.airlinesTicked, { count: ticked })}
-          </h4>
-          {split.flyable.length === 0 ? (
-            <p className="muted small">{t(CommonKey.airlinesNone)}</p>
-          ) : (
-            <>
-              <button type="button" className="link" onClick={() => setUnticked(new Set())}>
-                {t(CommonKey.airlinesTickAll)}
-              </button>{' '}
-              <button
-                type="button"
-                className="link"
-                onClick={() => setUnticked(new Set(split.flyable.map(routeKey)))}
-              >
-                {t(CommonKey.airlinesUntickAll)}
-              </button>
-              <ul className="airline-routes">
-                {split.flyable.map((route) => (
-                  <li key={routeKey(route)}>
-                    <label>
-                      <input
-                        type="checkbox"
-                        checked={!unticked.has(routeKey(route))}
-                        onChange={() => toggle(routeKey(route))}
-                      />{' '}
-                      {route.from} – {route.to}
-                      {route.distanceNm === null ? '' : ` · ${Math.round(route.distanceNm)} NM`}
-                    </label>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
-          {routes.length > 0 && (
-            <AirlineTourPlanner
-              routes={routes}
-              hubs={network.hubs}
-              code={network.airline.code}
-              historic={historic}
-              aircraftClass={aircraftClass}
-              onSaved={onSaved}
-            />
-          )}
-          {split.gaps.length > 0 && (
-            <details>
-              <summary>
-                {t(CommonKey.airlinesGaps)} ({split.gaps.length})
-              </summary>
-              <ul className="airline-routes small">
-                {split.gaps.map((route) => (
-                  <li key={routeKey(route)}>
-                    {route.from} – {route.to}: {route.gap === null ? '' : t(GapKeys[route.gap])}
-                  </li>
-                ))}
-              </ul>
-            </details>
-          )}
-        </div>
       )}
       <details className="airline-own">
         <summary>{t(CommonKey.airlinesOwnTitle)}</summary>
@@ -298,7 +387,7 @@ export function AirlineCard({
           {own.skippedLines.length > 0 &&
             ` ${t(CommonKey.airlinesOwnSkipped, { lines: own.skippedLines.join(', ') })}`}
         </p>
-        <AircraftClassSelect value={aircraftClass} onChange={setAircraftClass} />
+        {aircraft}
         {own.routes.length > 0 && (
           <AirlineTourPlanner
             routes={own.routes}
@@ -311,5 +400,19 @@ export function AirlineCard({
       </details>
       <TimetableCard aircraftClass={aircraftClass} onSaved={onSaved} />
     </section>
+  );
+}
+
+/** The airline's code on a steady colour: in place of a logo, which the data has not. */
+function AirlineBadge({ airline }: { readonly airline: Airline }) {
+  const codes = [airline.icao, airline.iata].filter((code) => code !== '');
+  return (
+    <span
+      className="airline-badge"
+      style={{ ['--badge-hue' as string]: String(badgeHue(airline.code)) }}
+      title={codes.join(' / ')}
+    >
+      {airline.code}
+    </span>
   );
 }

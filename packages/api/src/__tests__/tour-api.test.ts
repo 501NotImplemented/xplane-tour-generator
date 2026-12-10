@@ -1825,6 +1825,17 @@ describe('airline routes', () => {
     expect(all.routes).toHaveLength(7);
   });
 
+  it('lists an opened airline first, with its base and number of routes', async () => {
+    const api = await withAirlines();
+    await api.refreshAirlines();
+    await api.airlineNetwork(
+      AirlineNetworkInput.parse({ code: 'GRD', aircraftClass: AircraftClassId.lightPiston }),
+    );
+    const listed = await api.searchAirlines({ query: '', historic: false });
+    expect(listed.total).toBeGreaterThan(0);
+    expect(listed.airlines[0]).toMatchObject({ code: 'GRD', base: 'G55', routes: 7 });
+  });
+
   it('chains the routes into an airline tour with positioning legs, and plans the rest again', async () => {
     directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-tour-'));
     const library = new TourLibrary(path.join(directory, 'tours'), 'test');
@@ -2028,7 +2039,9 @@ describe('airline routes', () => {
     expect((await api.searchAirlines({ query: 'old', historic: true })).fetchedAt).toBeNull();
     const list = await api.refreshAirlines({ historic: true });
     expect(list.source).toMatchObject({ name: 'OpenFlights', historic: true });
-    expect(list.airlines).toEqual([{ code: 'OGD', name: 'Old Grid', icao: 'OGD', iata: 'OG' }]);
+    expect(list.airlines).toEqual([
+      { code: 'OGD', name: 'Old Grid', icao: 'OGD', iata: 'OG', country: 'Ukraine', routes: 1 },
+    ]);
     const network = await api.airlineNetwork(
       AirlineNetworkInput.parse({
         code: 'OGD',

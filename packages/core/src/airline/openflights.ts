@@ -9,6 +9,7 @@
  * airports.dat turns IATA codes into ICAO idents.
  */
 import type { Airline, AirlineFlight } from './airline-network';
+import { csvFields } from './csv';
 
 export const OpenFlightsSource = {
   name: 'OpenFlights',
@@ -21,39 +22,11 @@ export const OpenFlightsSource = {
 } as const;
 
 /** OpenFlights writes a missing value as \N. */
-const NoValue = '\\N';
 const IataLength = 2;
 const IcaoLength = 3;
 const AirportIataLength = 3;
 
-/** Fields of a CSV line; quoted fields may hold commas, "" is a quote. */
-export function csvFields(line: string): string[] {
-  const fields: string[] = [];
-  let field = '';
-  let quoted = false;
-  for (let index = 0; index < line.length; index += 1) {
-    const char = line[index];
-    if (quoted) {
-      if (char === '"' && line[index + 1] === '"') {
-        field += '"';
-        index += 1;
-      } else if (char === '"') {
-        quoted = false;
-      } else {
-        field += char;
-      }
-    } else if (char === '"') {
-      quoted = true;
-    } else if (char === ',') {
-      fields.push(field);
-      field = '';
-    } else {
-      field += char;
-    }
-  }
-  fields.push(field);
-  return fields.map((value) => (value === NoValue ? '' : value.trim()));
-}
+export { csvFields } from './csv';
 
 const lines = (text: string): string[][] =>
   text
@@ -74,7 +47,7 @@ export interface HistoricAirline extends Airline {
 export function parseOpenFlightsAirlines(text: string): HistoricAirline[] {
   const taken = new Set<string>();
   const airlines: HistoricAirline[] = [];
-  for (const [id = '', name = '', , rawIata = '', rawIcao = ''] of lines(text)) {
+  for (const [id = '', name = '', , rawIata = '', rawIcao = '', , country = ''] of lines(text)) {
     const iata = rawIata.toUpperCase();
     const icao = rawIcao.toUpperCase();
     const validIata = /^[A-Z0-9]+$/u.test(iata) && iata.length === IataLength ? iata : '';
@@ -82,7 +55,14 @@ export function parseOpenFlightsAirlines(text: string): HistoricAirline[] {
     const code = validIcao === '' ? validIata : validIcao;
     if (code === '' || name === '' || taken.has(code)) continue;
     taken.add(code);
-    airlines.push({ id, code, name, icao: validIcao, iata: validIata });
+    airlines.push({
+      id,
+      code,
+      name,
+      icao: validIcao,
+      iata: validIata,
+      ...(country.trim() === '' ? {} : { country: country.trim() }),
+    });
   }
   return airlines;
 }

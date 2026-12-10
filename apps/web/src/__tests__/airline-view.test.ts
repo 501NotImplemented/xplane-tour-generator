@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { CommonKey, RouteGap, type AirlineRoute } from '@xtour/core';
 import type { AirlineNetwork } from '../api-client';
 import {
+  badgeHue,
   GapKeys,
   drawnNetwork,
   routeKey,
@@ -67,5 +68,14 @@ describe('the Airlines section', () => {
       'EPGD',
       'EPKK',
     ]);
+  });
+});
+
+describe('badgeHue', () => {
+  it('gives the same code the same hue, within the wheel', () => {
+    expect(badgeHue('PSO')).toBe(badgeHue('PSO'));
+    expect(badgeHue('PSO')).not.toBe(badgeHue('AUA'));
+    expect(badgeHue('LOT')).toBeGreaterThanOrEqual(0);
+    expect(badgeHue('LOT')).toBeLessThan(360);
   });
 });

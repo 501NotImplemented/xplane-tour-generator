@@ -6,6 +6,7 @@
 import { CommonKey, RouteGap, type AirlineRoute } from '@xtour/core';
 import type { AirlineNetwork } from './api-client';
 import type { DrawnRoute } from './map/route-layers';
+import { FullHue, HueHashFactor } from './airline.constants';
 
 /** A route's key: its two airports. */
 export const routeKey = (route: Pick<AirlineRoute, 'from' | 'to'>): string =>
@@ -65,4 +66,11 @@ export function startAirports(
   const used = new Set(routes.flat());
   const first = hubs.filter((hub) => used.has(hub));
   return [...first, ...[...used].filter((ident) => !first.includes(ident)).sort()];
+}
+
+/** A steady colour for an airline's badge, from its code: the same airline, the same hue. */
+export function badgeHue(code: string): number {
+  let hash = 0;
+  for (const char of code) hash = (hash * HueHashFactor + char.charCodeAt(0)) % FullHue;
+  return hash;
 }

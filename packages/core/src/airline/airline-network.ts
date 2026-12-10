@@ -11,6 +11,7 @@ import { greatCircleDistanceNm } from '../geo/great-circle';
 import { fitsAircraft } from '../generator/airport-suitability';
 import type { AircraftClass } from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
+import { csvFields } from './csv';
 
 export interface Airline {
   /** The code VRS files the airline under: ICAO, else IATA. */
@@ -18,6 +19,16 @@ export interface Airline {
   readonly name: string;
   readonly icao: string;
   readonly iata: string;
+  /** The country it is registered in, in English, where the data says. */
+  readonly country?: string | undefined;
+}
+
+/** What the airline list shows of a network already downloaded. */
+export interface AirlineFacts {
+  /** The busiest airport; undefined with no routes. */
+  readonly base: string | undefined;
+  /** Airport pairs flown, either way counted once. */
+  readonly routes: number;
 }
 
 /** One flight number and the airports it flies, in order. */
@@ -67,7 +78,7 @@ const MinRouteAirports = 2;
 /** A byte order mark some files start with. */
 const ByteOrderMark = 0xfeff;
 const fields = (line: string): string[] =>
-  (line.charCodeAt(0) === ByteOrderMark ? line.slice(1) : line).trim().split(',');
+  csvFields((line.charCodeAt(0) === ByteOrderMark ? line.slice(1) : line).trim());
 
 /** Lines after the header, empty ones skipped. */
 function rows(text: string): string[][] {
@@ -231,4 +242,10 @@ export function parseRouteList(text: string): {
     }
   });
   return { routes, skippedLines };
+}
+
+/** The base and the number of routes of an airline's flights. */
+export function airlineFacts(flights: readonly AirlineFlight[]): AirlineFacts {
+  const pairs = airlinePairs(flights);
+  return { base: airlineHubs(pairs)[0], routes: pairs.length };
 }
