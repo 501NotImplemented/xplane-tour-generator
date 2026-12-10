@@ -84,6 +84,7 @@ import { AutosaveDelayMs, EditPartLabels } from './tour-page.constants';
 import { ViewTabs } from './ViewTabs';
 import { LegIfrRoute } from './LegIfrRoute';
 import { LittleNavmapImport } from './LittleNavmapImport';
+import { PlanFolderImport } from './PlanFolderImport';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
 import { SceneryEditor, SceneryList } from './TourScenery';
@@ -493,6 +494,17 @@ export function ToursCard({
                 details: warnings.map((warning) => importWarningText(warning, t)),
               });
               setChanges((count) => count + 1);
+              onOpen(imported.id);
+            }}
+            onError={(text) => setMessage({ text, error: true })}
+          />{' '}
+          <PlanFolderImport
+            onImported={(imported, warnings, count) => {
+              setMessage({
+                text: t(CommonKey.planFolderImported, { name: imported.name, count }),
+                details: warnings.map((warning) => importWarningText(warning, t)),
+              });
+              setChanges((changes) => changes + 1);
               onOpen(imported.id);
             }}
             onError={(text) => setMessage({ text, error: true })}

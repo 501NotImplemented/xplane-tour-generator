@@ -1,7 +1,7 @@
 import { AircraftProfileLibrary } from '../aircraft-profile-library';
 import { afterEach, describe, expect, it } from 'vitest';
 import { strFromU8, strToU8, unzipSync } from 'fflate';
-import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
+import { mkdir, mkdtemp, readdir, readFile, rm, utimes, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import {
@@ -832,6 +832,99 @@ describe('tour API', () => {
     await expect(api.exportLnmpln({ id: tour.id })).rejects.toMatchObject({
       code: ApiErrorCode.noLittleNavmap,
     });
+  });
+
+  it('makes a tour of a folder of plans, and updates it from the folder again', async () => {
+    const { library } = await withLibrary();
+    const folder = path.join(present(directory), 'New folder');
+    await mkdir(folder, { recursive: true });
+    const point = (ident: string, lat: number, lon: number) =>
+      `<Waypoint><Name>${ident} field</Name><Ident>${ident}</Ident><Type>AIRPORT</Type>` +
+      `<Pos Lon="${lon}" Lat="${lat}" Alt="0"/></Waypoint>`;
+    const plan = (...points: string[]) =>
+      '<LittleNavmap><Flightplan><AircraftPerformance><Type>C172</Type>' +
+      `</AircraftPerformance><Waypoints>${points.join('')}</Waypoints></Flightplan></LittleNavmap>`;
+    const saved = async (name: string, text: string, day: string) => {
+      const file = path.join(folder, name);
+      await writeFile(file, text);
+      const at = new Date(`${day}T12:00:00Z`);
+      await utimes(file, at, at);
+    };
+    // Named against the order flown: the airports put them right (G65 first: no plan lands there).
+    await saved('b.lnmpln', plan(point('G56', 49.5, 30.6), point('G66', 50, 30.6)), '2026-03-02');
+    await saved('a.lnmpln', plan(point('G55', 49.5, 30), point('G56', 49.5, 30.6)), '2026-03-01');
+    await saved('c.lnmpln', plan(point('G65', 50, 30), point('G55', 49.5, 30)), '2026-03-03');
+    await writeFile(path.join(folder, 'readme.txt'), 'Round the grid.');
+    await writeFile(path.join(folder, 'photo.jpg'), 'JFIF');
+    const line = (date: string, line: number) => ({
+      date,
+      from: 'G55',
+      to: 'G56',
+      landings: 1,
+      hours: 1,
+      tailNumber: 'N1',
+      aircraftType: 'C172',
+      line,
+    });
+    // The first was flown long before the plan was saved: not this tour's.
+    const logbook = [line('2025-01-01', 1), line('2026-03-01', 2)];
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+      logbookEntries: async () => logbook,
+    });
+
+    const preview = await api.previewPlanFolder({ folder });
+    expect(preview.name).toBe('New folder');
+    const [shown] = preview.tours;
+    expect(shown?.suggestedName).toBe('G65 field – G66 field');
+    expect(shown?.legs.map((leg) => `${leg.from}-${leg.to}`)).toEqual([
+      'G65-G55',
+      'G55-G56',
+      'G56-G66',
+    ]);
+    expect(shown?.gaps).toEqual([]);
+    expect(shown?.skipped).toEqual(['photo.jpg']);
+    expect(shown?.description).toBe('Round the grid.');
+    expect(shown?.aircraftClass).toBe(AircraftClassId.lightPiston);
+    expect(shown?.flown).toEqual([{ leg: 1, date: '2026-03-01' }]);
+    expect(shown?.existing).toBeNull();
+
+    const [made] = (
+      await api.importPlanFolder({ folder, tours: [{ folder: '', name: 'Grid round' }] })
+    ).results;
+    const tour = present(made?.tour);
+    expect(tour.name).toBe('Grid round');
+    expect(tour.description).toBe('Round the grid.');
+    expect(tour.sourceFolder).toBe(folder);
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(['G65', 'G55', 'G56', 'G66']);
+    expect(tour.progress.completedLegs).toEqual([1]);
+    expect(tour.progress.startedAt).toBe('2026-03-01T00:00:00.000Z');
+    expect(made?.flownLegs).toBe(1);
+
+    // A leg more in the folder, not joining: the same tour, a positioning leg to it, the flown leg kept.
+    await saved('d.lnmpln', plan(point('G55', 49.5, 30), point('G56', 49.5, 30.6)), '2026-03-04');
+    const again = await api.previewPlanFolder({ folder });
+    expect(again.tours[0]?.existing).toMatchObject({
+      tourId: tour.id,
+      sameFolder: true,
+      legsFlown: 1,
+    });
+    const [updated] = (await api.importPlanFolder({ folder })).results;
+    expect(updated?.updated).toBe(true);
+    expect(updated?.tour.id).toBe(tour.id);
+    expect(updated?.tour.name).toBe('Grid round');
+    expect(updated?.tour.legs.map((leg) => leg.positioning === true)).toEqual([
+      false,
+      false,
+      false,
+      true,
+      false,
+    ]);
+    expect(updated?.tour.progress.completedLegs).toEqual([1]);
+    expect((await library.list()).tours).toHaveLength(1);
   });
 
   it('makes a tour of Little Navmap plans, joining them up', async () => {

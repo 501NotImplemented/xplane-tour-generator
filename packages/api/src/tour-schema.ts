@@ -329,6 +329,7 @@ export const TourSchema = z
       .nullable()
       .optional(),
     origin: OriginSchema.optional(),
+    sourceFolder: z.string().max(ApiLimit.maxPathLength).optional(),
     briefings: BriefingsSchema.optional(),
     scenery: SceneryListSchema.optional(),
     testFly: z

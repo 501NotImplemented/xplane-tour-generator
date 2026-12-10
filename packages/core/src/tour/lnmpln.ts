@@ -350,6 +350,8 @@ export interface LnmplnPlan {
   /** Points between the airports, in order. */
   readonly waypoints: readonly LnmplnPoint[];
   readonly alternates: readonly string[];
+  /** The aircraft's ICAO type designator the plan was made for ("DA62"), when it says. */
+  readonly aircraftType?: string | undefined;
 }
 
 const Entities: Readonly<Record<string, string>> = {
@@ -440,7 +442,16 @@ export function parseLnmpln(xml: string): LnmplnPlan {
     alternates: blocks(blocks(plan, 'Alternates')[0] ?? '', 'Alternate')
       .map((entry) => child(entry, 'Ident'))
       .filter((ident): ident is string => ident !== null && ident !== ''),
+    ...aircraftTypeOf(plan),
   };
+}
+
+/** The `<AircraftPerformance><Type>` of a plan, when it has one. */
+function aircraftTypeOf(plan: string): { aircraftType?: string } {
+  const type = child(blocks(plan, 'AircraftPerformance')[0] ?? '', 'Type')
+    ?.trim()
+    .toUpperCase();
+  return type === undefined || type === '' ? {} : { aircraftType: type };
 }
 
 /** The longest waypoint ident a tour keeps (the API's ident limit). */

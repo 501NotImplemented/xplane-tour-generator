@@ -17,6 +17,13 @@ section becomes the notes of the GitHub release.
 - Little Navmap's logbook counts too: its X-Plane flights that X-Plane's
   own logbook lacks join the logbook, the statistics, the passport and
   the visited airports, marked "Little Navmap".
+- Tour from a folder: pick or drop a folder with a tour's flight plans
+  (Little Navmap, X-Plane, MSFS, GPX), one per leg, in any order. The
+  legs are put in the order flown by their airports; plans that do not
+  join get a positioning leg; legs your logbooks have flown already can
+  be marked flown; each folder inside becomes a tour of its own. Picking
+  the same folder again updates its tour and keeps the flown legs. The
+  MCP server has it too (`preview_plan_folder`, `import_plan_folder`).
 
 ## 0.4.1
 

@@ -203,6 +203,7 @@ async function main(): Promise<number> {
       pilotStatistics((await logbook.read()).entries, await flights.list(HistoryFlights), (ident) =>
         airports.airport(ident),
       ),
+    logbookEntries: async () => (await logbook.read()).entries,
     pilotHistory: async () => {
       const entries = (await logbook.read()).entries;
       const recorded = await flights.list(HistoryFlights);

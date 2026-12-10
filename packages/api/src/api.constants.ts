@@ -33,6 +33,8 @@ export const ApiLimit = {
   maxTourNameLength: 100,
   maxEdits: 50,
   maxFileNameLength: 260,
+  /** A folder's or file's whole path on disk. */
+  maxPathLength: 1024,
   /** Seeds drawn by the server: 0 … 2³² − 1. */
   seedRange: 0x1_0000_0000,
 } as const;

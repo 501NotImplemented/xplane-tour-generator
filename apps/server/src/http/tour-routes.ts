@@ -31,6 +31,8 @@ import {
   FindTourPictureInput,
   EditTourInput,
   ImportLnmplnInput,
+  ImportPlanFolderInput,
+  PreviewPlanFolderInput,
   LegInput,
   ListToursInput,
   GrandPackageLimit,
@@ -273,6 +275,25 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       ImportLnmplnInput,
       (request) => request.body,
       (input) => api.importLnmpln(input),
+    ),
+  );
+
+  app.post(
+    ApiPath.planFolderPreview,
+    { bodyLimit: PlansBodyLimit },
+    handle(
+      PreviewPlanFolderInput,
+      (request) => request.body,
+      (input) => api.previewPlanFolder(input),
+    ),
+  );
+  app.post(
+    ApiPath.planFolderImport,
+    { bodyLimit: PlansBodyLimit },
+    handle(
+      ImportPlanFolderInput,
+      (request) => request.body,
+      (input) => api.importPlanFolder(input),
     ),
   );
 

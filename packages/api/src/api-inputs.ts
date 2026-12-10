@@ -19,6 +19,7 @@ import {
   GrandTourLimit,
   HybridLimit,
   PlanFileMaxBytes,
+  PlanFolderLimit,
   anyScorePartOn,
   RouteTopology,
   ScoreWeightLimit,
@@ -480,6 +481,79 @@ export const ImportLnmplnInput = z.object({
     ),
 });
 export type ImportLnmplnInput = z.output<typeof ImportLnmplnInput>;
+
+/** Where a folder of plans comes from: a folder on disk, or its files read by the page. */
+const PlanFolderSource = {
+  folder: z
+    .string()
+    .min(1)
+    .max(ApiLimit.maxPathLength)
+    .optional()
+    .describe('The folder of flight plans, a whole path on disk'),
+  name: z
+    .string()
+    .max(ApiLimit.maxFileNameLength)
+    .optional()
+    .describe("The folder's name, when its files are given instead"),
+  files: z
+    .array(
+      z.object({
+        path: z.string().max(ApiLimit.maxPathLength),
+        text: z.string().max(PlanFileMaxBytes),
+        modifiedMs: z.number().nonnegative(),
+      }),
+    )
+    .max(PlanFolderLimit.maxFiles)
+    .optional()
+    .describe("The folder's files, paths below it with '/'; instead of folder"),
+  splitAtAirports: z
+    .boolean()
+    .optional()
+    .describe('Cut a plan that stops at airports on its way into legs; default true'),
+};
+
+export const PreviewPlanFolderInput = z.object(PlanFolderSource);
+export type PreviewPlanFolderInput = z.output<typeof PreviewPlanFolderInput>;
+
+export const ImportPlanFolderInput = z.object({
+  ...PlanFolderSource,
+  tours: z
+    .array(
+      z.object({
+        folder: z
+          .string()
+          .max(ApiLimit.maxPathLength)
+          .describe("The tour's folder as the preview gives it; '' for the folder itself"),
+        name: TourName.optional().describe("Default: the preview's suggested name"),
+        description: z.string().max(TourLimit.maxDescriptionLength).optional(),
+        legs: z
+          .array(z.string().max(ApiLimit.maxPathLength))
+          .max(TourLimit.maxStops)
+          .optional()
+          .describe("The legs' ids from the preview, in the order flown; default the preview's"),
+        aircraftClass: AircraftClass.optional().describe("Default: the plans' aircraft type's"),
+        profileId: z.uuid().optional().describe('An aircraft profile to check the runways with'),
+        positioning: z
+          .boolean()
+          .optional()
+          .describe('Mark legs added between plans that do not join as positioning; default true'),
+        markFlown: z
+          .boolean()
+          .optional()
+          .describe('Mark the legs the logbooks have flown already as flown; default true'),
+        update: z
+          .boolean()
+          .optional()
+          .describe(
+            'Update the tour made of this folder before, keeping its flown legs; default true',
+          ),
+      }),
+    )
+    .max(PlanFolderLimit.maxFiles)
+    .optional()
+    .describe('The tours to import; default every tour of the preview as it suggests'),
+});
+export type ImportPlanFolderInput = z.output<typeof ImportPlanFolderInput>;
 
 export const LegInput = z.object({
   id: TourId,
