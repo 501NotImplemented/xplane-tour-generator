@@ -6,9 +6,6 @@
 import { useLayoutEffect, useRef, useState, type KeyboardEvent, type RefObject } from 'react';
 import {
   BookOpen,
-  Fuel,
-  Gauge,
-  Flag,
   Languages,
   Map as MapIcon,
   Plane,
@@ -16,8 +13,6 @@ import {
   Settings,
   TowerControl,
   type LucideIcon,
-  Library,
-  Waypoints,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import {
@@ -37,13 +32,8 @@ const PercentScale = 100;
 const SectionIcons: Readonly<Record<Section, LucideIcon>> = {
   [Section.plan]: Route,
   [Section.tours]: MapIcon,
-  [Section.grand]: Flag,
-  [Section.airlines]: Waypoints,
-  [Section.catalog]: Library,
   [Section.fly]: Plane,
   [Section.flights]: BookOpen,
-  [Section.ferry]: Fuel,
-  [Section.aircraft]: Gauge,
   [Section.airports]: TowerControl,
   [Section.settings]: Settings,
 };

@@ -23,6 +23,7 @@ import {
   type WeightDraft,
 } from './score-weights-view';
 import { Theme } from './theme';
+import { SettingsView } from './shell.constants';
 import { CompanionSettings } from './CompanionSettings';
 
 const SecondsPerMinute = 60;
@@ -34,11 +35,14 @@ const ThemeKeys: Readonly<Record<Theme, CommonKey>> = {
 };
 
 export function SettingsPanel({
+  view,
   health,
   locales,
   theme,
   onTheme,
 }: {
+  /** General settings, or where the files are (the aircraft profiles are a card of their own). */
+  view: typeof SettingsView.general | typeof SettingsView.paths;
   health: HealthResponse | undefined;
   locales: LocalesResponse | undefined;
   theme: Theme;
@@ -46,6 +50,12 @@ export function SettingsPanel({
 }) {
   const { t } = useTranslation();
 
+  if (view === SettingsView.paths)
+    return (
+      <section className="card settings">
+        <PathsSettings />
+      </section>
+    );
   return (
     <section className="card settings">
       <h2>{t(CommonKey.shellSettings)}</h2>
@@ -67,8 +77,6 @@ export function SettingsPanel({
       </div>
 
       <ScoringSettings />
-
-      <PathsSettings />
 
       <SourcesSettings />
 
@@ -316,7 +324,7 @@ function PathsSettings() {
     logbook.trim() !== (paths.logbook ?? '') || profiles.trim() !== (paths.aircraftProfiles ?? '');
   return (
     <>
-      <h3>{t(CommonKey.pathsTitle)}</h3>
+      <h2>{t(CommonKey.pathsTitle)}</h2>
       <form
         className="settings-paths"
         onSubmit={(event) => {
