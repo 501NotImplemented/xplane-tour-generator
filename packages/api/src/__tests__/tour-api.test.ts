@@ -869,6 +869,14 @@ describe('tour API', () => {
     expect(edited.stops.map((stop) => stop.ident)).toEqual(['G55', 'ZZZZ', 'G56', 'G66']);
     expect(edited.stops[2]).toMatchObject({ latitude: 48.8, notInXPlane: true });
     expect(missing(edited.warnings)).toEqual(['ZZZZ', 'G56']);
+
+    // Through a package: the fields come back where they were, not to X-Plane's G56.
+    const { bytes } = await api.exportPackage({ id: edited.id });
+    await api.removeTour({ id: edited.id });
+    const back = await api.importPackage(bytes);
+    expect(back.warnings.map((warning) => warning.code)).not.toContain('airport-moved');
+    expect(back.tour.stops[2]).toMatchObject({ ident: 'G56', latitude: 48.8, notInXPlane: true });
+    expect(missing(back.tour.warnings)).toEqual(['ZZZZ', 'G56']);
   });
 
   it('makes a tour from X-Plane FMS and GPX files, finding GPX ends by position', async () => {
