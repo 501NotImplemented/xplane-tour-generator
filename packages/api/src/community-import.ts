@@ -14,8 +14,8 @@
  *    that stops at airports on its way is cut there, one leg each.
  * 3. A file that flies the whole route the other files fly leg by leg is
  *    left out.
- * 3a. Folders of one plan each that join up into one route, each ending
- *    where the next starts, are one tour; so are folders of short flights
+ * 3a. Folders that join up into one route, each ending where the next
+ *    starts (the stages of a tour, the parts of a series), are one tour; so are folders of short flights
  *    side by side (a pack: a country's sightseeing flights, an airline's
  *    routes), whether they join up or not. A stage whose file is named after its two ends
  *    ("VFR North Coates (EG0E) to Seething (EGSJ)") is one flight: the
@@ -389,7 +389,6 @@ function stageSets(
   for (const [folder, files] of byFolder) {
     if (folder === '') continue;
     const own = folderSet(folder, files).kind === PlanSetKind.short;
-    if (!own && planCount(files) !== 1) continue;
     if (own) short.add(folder);
     // Stages that join up are siblings; flights of a pack may sit deeper.
     const parent = own ? packOf(folder) : parentOf(folder);
@@ -400,7 +399,9 @@ function stageSets(
   for (const [parent, folders] of byParent) {
     if (folders.length < MinStageFolders) continue;
     const files = folders.flatMap((folder) => byFolder.get(folder) ?? []);
-    const set = folderSet(parent, files, true);
+    // A file named after its ends is one flight when each folder is a stage.
+    const stages = folders.every((folder) => planCount(byFolder.get(folder) ?? []) === 1);
+    const set = folderSet(parent, files, stages);
     // Stages that join up are one tour. Flights of a pack (a sightseeing
     // flight, an airline's route each) are its legs even where they do not:
     // whole tours side by side that happen to share an airport stay apart.
