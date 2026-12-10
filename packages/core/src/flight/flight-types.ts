@@ -8,6 +8,8 @@ import type { XPlaneAircraft } from '../api.constants';
 import type {
   Evidence,
   FlightEndReason,
+  FailureFields,
+  FailureSystem,
   FlightEventKind,
   FlightFormat,
   LegOutcome,
@@ -30,7 +32,24 @@ export interface FlightSample {
   readonly simSpeedActual: number;
   readonly groundSpeedMultiplier: number;
   readonly inReplay: number;
+  // Absent from an older plugin: the badges' facts (landing, sun, weather).
+  readonly verticalSpeedFeetPerMinute?: number | undefined;
+  readonly verticalG?: number | undefined;
+  readonly sunPitchDegrees?: number | undefined;
+  /** Where the wind blows from, degrees true. */
+  readonly windDirectionDegrees?: number | undefined;
+  readonly windSpeedMetersPerSecond?: number | undefined;
+  readonly temperatureCelsius?: number | undefined;
+  readonly visibilityStatuteMiles?: number | undefined;
+  readonly precipitationRatio?: number | undefined;
+  readonly gearHandleDown?: number | undefined;
 }
+
+/** A telemetry field of one of X-Plane's failures (FailureFields). */
+export type FailureField = (typeof FailureFields)[FailureSystem][number];
+/** A sample with X-Plane's failures, failure_enum each (6: failed). */
+export type FlightSampleWithFailures = FlightSample &
+  Partial<Readonly<Record<FailureField, number | undefined>>>;
 
 /**
  * [seconds since start, latitude, longitude, altitude ft, ground speed kt,
@@ -50,6 +69,25 @@ export interface FlightEvent {
   readonly distanceNm?: number;
   /** Touchdown: sink rate just before it, feet per minute (positive down). */
   readonly sinkRateFpm?: number;
+  /** Touchdown: the highest G in the two seconds after it. */
+  readonly gForce?: number;
+  /** Touchdown: the wind across and along the aircraft's heading, knots (along: + headwind). */
+  readonly crosswindKnots?: number;
+  readonly headwindKnots?: number;
+  /** Touchdown and take-off: the sun's height at the sim's time, degrees. */
+  readonly sunPitchDegrees?: number;
+  /** Touchdown and take-off: the air temperature outside, °C. */
+  readonly temperatureC?: number;
+  /** Touchdown: the reported visibility, statute miles, and rain on the aircraft (0-1). */
+  readonly visibilitySm?: number;
+  readonly precipitation?: number;
+  /** Touchdown: the gear handle was down (aircraft whose gear retracts). */
+  readonly gearDown?: boolean;
+  /** Failure: what failed; for an engine, which one (from 0). */
+  readonly system?: FailureSystem;
+  readonly engine?: number;
+  /** Failure: it began in the air. */
+  readonly airborne?: boolean;
   readonly latitude?: number;
   readonly longitude?: number;
 }

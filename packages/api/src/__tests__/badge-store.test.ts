@@ -27,4 +27,11 @@ describe('BadgeStore', () => {
       true,
     );
   });
+
+  it('reads the flights again from an older file, keeping what was told', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-badges-'));
+    const old = { format: BadgeFile.format, version: 1, seen: ['mriya:1'], flights: { f1: null } };
+    await writeFile(path.join(directory, BadgeFile.name), JSON.stringify(old), 'utf8');
+    expect(await new BadgeStore(directory).read()).toEqual({ seen: ['mriya:1'], flights: {} });
+  });
 });

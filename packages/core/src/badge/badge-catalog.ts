@@ -29,7 +29,8 @@ import {
   UkraineRegionOf,
   UkraineRegions,
 } from './badge.constants';
-import type { FlightFacts } from './flight-facts';
+import { FailureSystem } from '../flight/flight.constants';
+import type { FlightFacts, LandingFacts } from './flight-facts';
 
 /** What a badge needs to know of an airport. */
 export interface BadgeAirport {
@@ -188,6 +189,59 @@ function hamburger(): Counter {
   };
 }
 
+/** Landings of the flight that `fit`. */
+const landingsThat = (fit: (landing: LandingFacts) => boolean): (() => Counter) =>
+  sum((facts) => (facts.landingDetails ?? []).filter(fit).length);
+
+const greaser = (landing: LandingFacts): boolean =>
+  landing.bounces === 0 &&
+  landing.sinkRateFpm !== null &&
+  landing.sinkRateFpm <= BadgeLimit.greaserFpm;
+
+/** Greasers in a row, across flights: the longest run so far. */
+function hatTrick(): Counter {
+  let run = 0;
+  let best = 0;
+  return (item) => {
+    const facts = flightOf(item);
+    for (const landing of facts?.landingDetails ?? []) {
+      if (landing.sinkRateFpm === null) continue;
+      run = greaser(landing) ? run + 1 : 0;
+      best = Math.max(best, run);
+    }
+    return best;
+  };
+}
+
+/** The strongest crosswind of a clean landing so far, knots. */
+function strongestCrosswind(): Counter {
+  let best = 0;
+  return (item) => {
+    const facts = flightOf(item);
+    if (facts !== undefined && !facts.crashed) {
+      for (const landing of facts.landingDetails ?? []) {
+        if (landing.bounces === 0 && landing.crosswindKnots !== null)
+          best = Math.max(best, landing.crosswindKnots);
+      }
+    }
+    return best;
+  };
+}
+
+/** An emergency: a failure that began in the air, and a stop with no crash. */
+const survived = (facts: FlightFacts, system: FailureSystem): boolean =>
+  facts.fullStop === true && (facts.failedInAir ?? []).includes(system);
+
+/** Every engine failed (one of one counts). */
+const allEnginesOut = (facts: FlightFacts): boolean =>
+  survived(facts, FailureSystem.engine) &&
+  facts.engines !== null &&
+  facts.engines !== undefined &&
+  (facts.enginesFailed ?? 0) >= facts.engines;
+
+const anyEmergency = (facts: FlightFacts): boolean =>
+  Object.values(FailureSystem).some((system) => survived(facts, system));
+
 const counts = BadgeLadder.count;
 const once = BadgeLadder.once;
 const AllClasses = Object.values(AircraftClassId);
@@ -299,6 +353,24 @@ export const BadgeCatalog: readonly BadgeDefinition[] = [
   ),
   badge('hamburger', BadgeFamily.airports, counts, hamburger),
 
+  // Landings, from the recorder's touchdowns (none when time was accelerated).
+  badge('greaser', BadgeFamily.landings, counts, landingsThat(greaser), track),
+  badge('hat-trick', BadgeFamily.landings, [BadgeLimit.hatTrick], hatTrick, track),
+  badge(
+    'crosswind-cowboy',
+    BadgeFamily.landings,
+    BadgeLadder.crosswindKnots,
+    strongestCrosswind,
+    track,
+  ),
+  badge(
+    'night-owl',
+    BadgeFamily.landings,
+    counts,
+    landingsThat((landing) => landing.night === true),
+    track,
+  ),
+
   // Aircraft, by the ICAO type of a recorded flight.
   badge('bug-smasher', BadgeFamily.aircraft, counts, ofClass(AircraftClassId.lightPiston), track),
   badge('bush-pilot', BadgeFamily.aircraft, counts, ofClass(AircraftClassId.stol), track),
@@ -390,6 +462,101 @@ export const BadgeCatalog: readonly BadgeDefinition[] = [
     { trackOnly: true, certificate: true },
   ),
 
+  // Time and weather at the aircraft.
+  badge(
+    'in-the-soup',
+    BadgeFamily.conditions,
+    counts,
+    landingsThat(
+      (landing) =>
+        landing.visibilitySm !== null && landing.visibilitySm < BadgeLimit.lowVisibilitySm,
+    ),
+    track,
+  ),
+  badge(
+    'singing-in-the-rain',
+    BadgeFamily.conditions,
+    counts,
+    landingsThat(
+      (landing) => landing.precipitation !== null && landing.precipitation >= BadgeLimit.rainRatio,
+    ),
+    track,
+  ),
+  badge(
+    'brass-monkey',
+    BadgeFamily.conditions,
+    once,
+    flightsThat((facts) =>
+      (facts.groundTemperaturesC ?? []).some((celsius) => celsius <= BadgeLimit.coldCelsius),
+    ),
+    track,
+  ),
+  badge(
+    'desert-heat',
+    BadgeFamily.conditions,
+    once,
+    flightsThat((facts) =>
+      (facts.groundTemperaturesC ?? []).some((celsius) => celsius >= BadgeLimit.hotCelsius),
+    ),
+    track,
+  ),
+
+  // Emergencies: X-Plane's own failures, begun in the air, ended in a stop.
+  badge(
+    'engine-out',
+    BadgeFamily.emergencies,
+    once,
+    flightsThat((facts) => survived(facts, FailureSystem.engine) && !allEnginesOut(facts)),
+    track,
+  ),
+  badge('dead-stick', BadgeFamily.emergencies, once, flightsThat(allEnginesOut), track),
+  badge(
+    'fire-in-the-hole',
+    BadgeFamily.emergencies,
+    once,
+    flightsThat((facts) => survived(facts, FailureSystem.engineFire)),
+    track,
+  ),
+  badge(
+    'gear-up-ego-down',
+    BadgeFamily.emergencies,
+    once,
+    flightsThat(
+      (facts) =>
+        survived(facts, FailureSystem.gear) ||
+        (facts.fullStop === true && (facts.landingDetails ?? []).some((landing) => landing.gearUp)),
+    ),
+    track,
+  ),
+  badge(
+    'partial-panel',
+    BadgeFamily.emergencies,
+    once,
+    flightsThat((facts) => survived(facts, FailureSystem.instruments)),
+    track,
+  ),
+  badge(
+    'hydraulic-hero',
+    BadgeFamily.emergencies,
+    once,
+    flightsThat((facts) => survived(facts, FailureSystem.hydraulics)),
+    track,
+  ),
+  badge(
+    'lights-out',
+    BadgeFamily.emergencies,
+    once,
+    flightsThat((facts) => survived(facts, FailureSystem.electrical)),
+    track,
+  ),
+  badge(
+    'off-field-hero',
+    BadgeFamily.emergencies,
+    once,
+    flightsThat((facts) => facts.offField === true && anyEmergency(facts)),
+    track,
+  ),
+
   // Endurance.
   badge(
     'logbook-filler',
@@ -479,6 +646,45 @@ export const BadgeCatalog: readonly BadgeDefinition[] = [
       return airport !== undefined && airport.elevationFeet <= BadgeLimit.belowSeaLevelFeet;
     }),
     secret,
+  ),
+  badge(
+    'kangaroo',
+    BadgeFamily.hidden,
+    once,
+    landingsThat((landing) => landing.bounces >= BadgeLimit.kangarooBounces),
+    secretTrack,
+  ),
+  badge(
+    'crater-maker',
+    BadgeFamily.hidden,
+    once,
+    flightsThat(
+      (facts) =>
+        !facts.crashed &&
+        (facts.landingDetails ?? []).some(
+          (landing) => landing.sinkRateFpm !== null && landing.sinkRateFpm > BadgeLimit.craterFpm,
+        ),
+    ),
+    secretTrack,
+  ),
+  badge(
+    'miracle-on-the-hudson',
+    BadgeFamily.hidden,
+    once,
+    flightsThat(
+      (facts) => allEnginesOut(facts) && (facts.engines ?? 0) > 1 && facts.offField === true,
+    ),
+    secretTrack,
+  ),
+  badge(
+    'murphys-law',
+    BadgeFamily.hidden,
+    once,
+    flightsThat(
+      (facts) =>
+        facts.fullStop === true && (facts.failedInAir ?? []).length >= BadgeLimit.murphySystems,
+    ),
+    secretTrack,
   ),
   badge(
     'unscheduled-landing',

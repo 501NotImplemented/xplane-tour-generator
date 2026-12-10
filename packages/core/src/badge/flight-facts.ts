@@ -9,8 +9,13 @@
  * the badges that need one ignore it.
  */
 import { greatCircleDistanceNm } from '../geo/great-circle';
-import { FlightEndReason, FlightEventKind, TrackPointField } from '../flight/flight.constants';
-import type { FlightRecord } from '../flight/flight-types';
+import {
+  FlightEndReason,
+  FlightEventKind,
+  TrackPointField,
+  type FailureSystem,
+} from '../flight/flight.constants';
+import type { FlightEvent, FlightRecord } from '../flight/flight-types';
 import type { LogbookEntry } from '../flight/xplane-logbook';
 import {
   BadgeEvidence,
@@ -47,6 +52,35 @@ export interface FlightFacts {
   readonly lines: readonly GlobeLine[];
   /** Hidden places the track passed (`HiddenPlaces` ids, "bermuda", "north-pole", "south-pole"). */
   readonly places: readonly string[];
+  // Since the recorder's badge telemetry (absent from older flights and logbook lines).
+  /** Each landing (touch-and-goes too; none when time was accelerated). */
+  readonly landingDetails?: readonly LandingFacts[];
+  /** The air on the ground at take-offs and landings, °C. */
+  readonly groundTemperaturesC?: readonly number[];
+  /** X-Plane's systems that failed in the air. */
+  readonly failedInAir?: readonly FailureSystem[];
+  /** Different engines that failed in the air. */
+  readonly enginesFailed?: number;
+  /** The aircraft's engines; null when the plugin did not say. */
+  readonly engines?: number | null;
+  /** Stopped after landing, with no crash. */
+  readonly fullStop?: boolean;
+  /** …and no airport within 3 NM. */
+  readonly offField?: boolean;
+}
+
+/** One landing: from its first touchdown to the next take-off or the stop. */
+export interface LandingFacts {
+  readonly sinkRateFpm: number | null;
+  readonly crosswindKnots: number | null;
+  /** The sun below civil twilight; null when unknown. */
+  readonly night: boolean | null;
+  readonly visibilitySm: number | null;
+  readonly precipitation: number | null;
+  /** Touched again after leaving the ground for a moment. */
+  readonly bounces: number;
+  /** The gear handle was up (aircraft whose gear retracts). */
+  readonly gearUp: boolean;
 }
 
 const SecondsPerHour = 3600;
@@ -177,6 +211,80 @@ export function factsOfFlight(record: FlightRecord, timeZone?: string): FlightFa
         : null,
     lines: [...lines],
     places: [...places],
+    ...recorderFacts(record),
+  };
+}
+
+/** The landings of a flight: touchdowns with the bounces that followed. */
+function landingsOf(events: readonly FlightEvent[]): LandingFacts[] {
+  const landings: LandingFacts[] = [];
+  let open: { first: FlightEvent; bounces: number; last: number } | undefined;
+  let leftAt: number | undefined;
+  const close = () => {
+    if (open === undefined) return;
+    const { first, bounces } = open;
+    landings.push({
+      sinkRateFpm: first.sinkRateFpm ?? null,
+      crosswindKnots: first.crosswindKnots ?? null,
+      night:
+        first.sunPitchDegrees === undefined
+          ? null
+          : first.sunPitchDegrees <= BadgeLimit.nightSunDegrees,
+      visibilitySm: first.visibilitySm ?? null,
+      precipitation: first.precipitation ?? null,
+      bounces,
+      gearUp: first.gearDown === false,
+    });
+    open = undefined;
+  };
+  for (const event of events) {
+    if (event.kind === FlightEventKind.takeoff) leftAt = event.at;
+    if (event.kind !== FlightEventKind.touchdown) continue;
+    // Off the ground for a moment and down again: the same landing, bounced.
+    const bounced =
+      open !== undefined &&
+      leftAt !== undefined &&
+      leftAt - open.last <= BadgeLimit.bounceSeconds &&
+      event.at - leftAt <= BadgeLimit.bounceSeconds;
+    if (bounced && open !== undefined) {
+      open.bounces += 1;
+      open.last = event.at;
+      continue;
+    }
+    close();
+    open = { first: event, bounces: 0, last: event.at };
+  }
+  close();
+  return landings;
+}
+
+/** What the badge telemetry adds: landings, temperatures, failures. */
+function recorderFacts(record: FlightRecord): Partial<FlightFacts> {
+  const events = record.events;
+  const accelerated = events.some((event) => event.kind === FlightEventKind.timeAcceleration);
+  const failures = events.filter(
+    (event) => event.kind === FlightEventKind.failure && event.airborne === true,
+  );
+  const temperatures = events
+    .filter(
+      (event) =>
+        (event.kind === FlightEventKind.takeoff || event.kind === FlightEventKind.touchdown) &&
+        event.temperatureC !== undefined,
+    )
+    .map((event) => event.temperatureC as number);
+  const fullStop = record.endReason === FlightEndReason.fullStop && record.arrival !== null;
+  return {
+    landingDetails: accelerated ? [] : landingsOf(events),
+    groundTemperaturesC: temperatures,
+    failedInAir: [
+      ...new Set(failures.flatMap((event) => (event.system === undefined ? [] : [event.system]))),
+    ],
+    enginesFailed: new Set(
+      failures.flatMap((event) => (event.engine === undefined ? [] : [event.engine])),
+    ).size,
+    engines: record.aircraft?.engines ?? null,
+    fullStop,
+    offField: fullStop && record.arrival?.ident === null,
   };
 }
 

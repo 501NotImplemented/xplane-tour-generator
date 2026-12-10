@@ -8,10 +8,13 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   CalendarDays,
+  CloudSun,
   Flag,
   Globe,
   Plane,
+  MapPin,
   PlaneLanding,
+  Siren,
   Sparkles,
   Timer,
   type LucideIcon,
@@ -34,9 +37,12 @@ import {
 } from './badge-medal.constants';
 
 const FamilyIcons: Readonly<Record<BadgeFamily, LucideIcon>> = {
-  [BadgeFamily.airports]: PlaneLanding,
+  [BadgeFamily.airports]: MapPin,
+  [BadgeFamily.landings]: PlaneLanding,
   [BadgeFamily.aircraft]: Plane,
   [BadgeFamily.geography]: Globe,
+  [BadgeFamily.conditions]: CloudSun,
+  [BadgeFamily.emergencies]: Siren,
   [BadgeFamily.endurance]: Timer,
   [BadgeFamily.tours]: Flag,
   [BadgeFamily.seasonal]: CalendarDays,
@@ -187,6 +193,9 @@ export function BadgesCard({ lastFlightId }: { lastFlightId: string | undefined 
         return (
           <section key={family} className="badge-family">
             <h3>{t(`badgesPage.family.${family}`)}</h3>
+            {family === BadgeFamily.emergencies && (
+              <p className="muted small">{t(CommonKey.badgesNote)}</p>
+            )}
             {badges.length > 0 && (
               <ul className="badge-grid">
                 {badges.map((badge) => (

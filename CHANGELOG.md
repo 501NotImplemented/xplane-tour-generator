@@ -36,6 +36,18 @@ section becomes the notes of the GitHub release.
   ones that need no track; a flight with a teleport or replay earns
   none. A note tells each new level once; the first time, how many your
   past flights already earned. Kept in `badges.json`.
+- Badges for landings, time and weather, and emergencies (20 more, 74
+  in all): Greaser (60 fpm or softer), Hat Trick, Crosswind Cowboy (15,
+  20, 25 kt), Night Owl, In the Soup, Singing in the Rain, Brass Monkey,
+  Desert Heat; Engine Out, Dead Stick, Fire in the Hole, Gear Up Ego
+  Down, Partial Panel, Hydraulic Hero, Lights Out, Off-Field Hero; and
+  hidden Kangaroo, Crater Maker, Miracle on the Hudson, Murphy's Law.
+  The recorder now keeps each touchdown's sink rate (from the
+  variometer), G, crosswind, the sun, visibility, rain, temperature and
+  gear, and X-Plane's own failures that began in the flight. An
+  emergency counts when the failure began in the air and the flight
+  ended in a stop without a crash. These need the updated plugin; an
+  older plugin still works, without them.
 - Helicopter ICAO types (R22, R44, Bell 407, S-76 and more) are
   helicopters now, not light pistons.
 - Event catalog: arrival pages of the organisers (read 2026-12-10) for

@@ -13,7 +13,11 @@ import {
   PluginMessageType,
   SimEventKind,
 } from './plugin-protocol.constants';
-import { TelemetryDataRefs, type TelemetryField } from './dataref-registry';
+import {
+  TelemetryDataRefs,
+  type OptionalTelemetryField,
+  type TelemetryField,
+} from './dataref-registry';
 
 /** Strings from the simulator: trimmed of padding, bounded. */
 const MaxSimTextLength = 512;
@@ -32,8 +36,12 @@ export const HelloMessageSchema = z.object({
 export type HelloMessage = z.infer<typeof HelloMessageSchema>;
 
 const telemetryFields = Object.fromEntries(
-  Object.keys(TelemetryDataRefs).map((field) => [field, z.number()]),
-) as Record<TelemetryField, z.ZodNumber>;
+  Object.entries(TelemetryDataRefs).map(([field, definition]) => [
+    field,
+    'optional' in definition ? z.number().optional() : z.number(),
+  ]),
+) as Record<Exclude<TelemetryField, OptionalTelemetryField>, z.ZodNumber> &
+  Record<OptionalTelemetryField, z.ZodOptional<z.ZodNumber>>;
 
 export const TelemetryMessageSchema = z.object({
   type: z.literal(PluginMessageType.telemetry),
@@ -59,6 +67,9 @@ export const AircraftMessageSchema = z.object({
   /** Path of the .acf file relative to the X-Plane folder. */
   relativePath: simText,
   maxWeightKg: z.number(),
+  /** Absent from an older plugin. */
+  engines: z.number().int().optional(),
+  retractableGear: z.number().int().optional(),
 });
 export type AircraftMessage = z.infer<typeof AircraftMessageSchema>;
 

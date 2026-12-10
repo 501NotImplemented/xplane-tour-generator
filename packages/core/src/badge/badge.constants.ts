@@ -7,8 +7,11 @@
 /** Families: how the badges page groups them, and the shape each is drawn in. */
 export const BadgeFamily = {
   airports: 'airports',
+  landings: 'landings',
   aircraft: 'aircraft',
   geography: 'geography',
+  conditions: 'conditions',
+  emergencies: 'emergencies',
   endurance: 'endurance',
   tours: 'tours',
   seasonal: 'seasonal',
@@ -19,6 +22,8 @@ export type BadgeFamily = (typeof BadgeFamily)[keyof typeof BadgeFamily];
 /** Levels: six steps at most (decided with the user 2026-12-10). */
 export const BadgeLadder = {
   count: [1, 5, 10, 25, 50, 100],
+  /** "Crosswind Cowboy": the strongest crosswind landed in, knots. */
+  crosswindKnots: [15, 20, 25],
   hours: [10, 50, 100, 250, 500, 1000],
   nauticalMiles: [1000, 5000, 10_000, 25_000, 50_000, 100_000],
   once: [1],
@@ -72,6 +77,27 @@ export const BadgeLimit = {
   poleLatitude: 89,
   /** Below sea level: an airport this low or lower, feet. */
   belowSeaLevelFeet: -500,
+  /** "Greaser": a touchdown this soft or softer, feet per minute. */
+  greaserFpm: 60,
+  /** "Hat Trick": greasers in a row. */
+  hatTrick: 3,
+  /** "Crater Maker": a touchdown harder than this that was not a crash, fpm. */
+  craterFpm: 600,
+  /** A touchdown left again within this long, and touched again soon after, is a bounce, s. */
+  bounceSeconds: 8,
+  /** "Kangaroo": bounces in one landing. */
+  kangarooBounces: 2,
+  /** Night: the sun this far below the horizon or more (civil twilight), degrees. */
+  nightSunDegrees: -6,
+  /** "In the Soup": a landing in visibility below this, statute miles. */
+  lowVisibilitySm: 3,
+  /** "Singing in the Rain": rain on the aircraft at least this much (0-1). */
+  rainRatio: 0.3,
+  /** "Brass Monkey" and "Desert Heat": the air on the ground this cold or this hot, °C. */
+  coldCelsius: -20,
+  hotCelsius: 40,
+  /** "Murphy's Law": different systems failed in one flight. */
+  murphySystems: 3,
 } as const;
 
 /**

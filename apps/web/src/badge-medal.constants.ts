@@ -23,8 +23,11 @@ export const Medal = {
 /** Corners of each family's shape; 0 is a circle. */
 export const FamilyCorners: Readonly<Record<BadgeFamily, number>> = {
   [BadgeFamily.airports]: 0,
+  [BadgeFamily.landings]: 0,
   [BadgeFamily.aircraft]: 6,
   [BadgeFamily.geography]: 8,
+  [BadgeFamily.conditions]: 10,
+  [BadgeFamily.emergencies]: 3,
   [BadgeFamily.endurance]: 5,
   [BadgeFamily.tours]: 4,
   [BadgeFamily.seasonal]: 12,
