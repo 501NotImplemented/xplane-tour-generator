@@ -126,7 +126,7 @@
   "generator": {
     "title": "Планування туру",
     "topology": "Схема маршруту",
-    "topologyPointToPoint": "З A до B",
+    "topologyPointToPoint": "З точки A в точку B",
     "topologyRadialLoop": "Коло від бази",
     "departure": "Аеродром вильоту",
     "event": "Летіти на подію",
@@ -234,7 +234,7 @@
     "warningClosed": "{{ident}} закритий",
     "problemUnknownDeparture": "Аеродрому вильоту немає в базі.",
     "problemUnknownDestination": "Аеродрому призначення немає в базі.",
-    "problemNoDestination": "Маршрут з A до B потребує аеродрому призначення.",
+    "problemNoDestination": "Маршрут з точки A в точку B потребує аеродрому призначення.",
     "problemDepartureUnsuitable": "Аеродром вильоту не підходить для цього типу повітряного судна (довжина чи покриття смуги).",
     "problemNoRoute": "Жоден маршрут не підходить. Спробуйте менше зупинок, інший тип повітряного судна або дозвольте великі аеропорти.",
     "failed": "Генератор не спрацював: {{error}}",
