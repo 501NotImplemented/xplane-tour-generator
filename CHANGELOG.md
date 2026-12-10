@@ -22,6 +22,14 @@ section becomes the notes of the GitHub release.
   a logbook; one: some legs marked by hand), on the tour's page and in
   Statistics. One per version of a tour, kept in `awards.json` when the
   tour is changed or deleted. MCP tool `list_awards`.
+- Event catalog: arrival pages of the organisers (read 2026-12-10) for
+  Classic Fighters Omaka, Abbotsford, Shuttleworth, Popham, Aviatická
+  pouť, Triple Tree, Valdez, the AOPA Buckeye fly-in, SleapKosh and
+  Blakesburg; the alternates the organisers name for Omaka (Woodbourne,
+  Picton) and Blakesburg (Ottumwa, Oskaloosa, Albia, Centerville,
+  Bloomfield) come first on the last leg. Dittinger Flugtage says it
+  takes no fly-in aircraft. SleapKosh and Blakesburg get their 2027
+  dates from the organisers' pages.
 
 ## 0.5.0
 
