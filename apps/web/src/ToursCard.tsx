@@ -61,6 +61,8 @@ import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { LnmAircraft } from './LnmAircraft';
+import { TourPageTabs, tourPagePanelId } from './TourPageTabs';
+import { TourPage } from './tour-page';
 import { LegIfrRoute } from './LegIfrRoute';
 import { LittleNavmapImport } from './LittleNavmapImport';
 import { RuleList } from './RuleList';
@@ -414,7 +416,6 @@ export function ToursCard({
           onChanged={changed}
           onMessage={setMessage}
           onOpen={onOpen}
-          onClose={close}
           simulatorConnected={simulatorConnected}
           canStartFlights={canStartFlights}
           flying={activeTourId === tour.id}
@@ -607,7 +608,6 @@ function TourEditor({
   onChanged,
   onMessage,
   onOpen,
-  onClose,
   onRemoved,
   simulatorConnected,
   canStartFlights,
@@ -620,7 +620,6 @@ function TourEditor({
   onChanged: (tour: Tour) => void;
   onMessage: (message: Message | undefined) => void;
   onOpen: (id: string) => void;
-  onClose: () => void;
   onRemoved: () => void;
   simulatorConnected: boolean;
   canStartFlights: boolean;
@@ -643,6 +642,7 @@ function TourEditor({
   const [plannedAt, setPlannedAt] = useState(toDateTimeLocal(tour.plannedAt));
   const [ident, setIdent] = useState('');
   const [addAt, setAddAt] = useState(-1);
+  const [page, setPage] = useState<TourPage>(TourPage.info);
 
   const editable = editableIdents(tour);
   const loop = isLoopType(tour.type);
@@ -682,521 +682,701 @@ function TourEditor({
   return (
     <div className="tour-editor">
       <h3>
-        {tour.favorite && '★ '}
-        {titleIn(briefingTitles(tour.briefings), tour.name, i18n.language)}{' '}
-        <span className="muted">
-          {t(CommonKey.toursVersion, { version: tour.version })}
-          {tour.generation?.edited === true && ` · ${t(CommonKey.toursEdited)}`}
-        </span>
-      </h3>
-      {tour.cover ? (
-        <CoverView tourId={tour.id} cover={tour.cover} />
-      ) : (
-        tour.picture && (
-          <TourPictureView
-            picture={tour.picture}
-            onAnother={async () => {
-              try {
-                onChanged(await api.findTourPicture(tour.id, true));
-              } catch (failure) {
-                onMessage({ text: errorText(failure, t), error: true });
-              }
-            }}
-          />
-        )
-      )}
-      {tour.reviewed === false && (
-        <p className="not-reviewed-banner">
-          {t(CommonKey.toursNotReviewedHint)}{' '}
-          <button
-            type="button"
-            disabled={busy}
-            onClick={() =>
-              void run(async () => onChanged(await api.updateTour(tour.id, { reviewed: true })))
-            }
-          >
-            {t(CommonKey.toursMarkReviewed)}
-          </button>
-        </p>
-      )}
-      {tour.description.trim() !== '' && <p className="tour-description">{tour.description}</p>}
-      {tour.origin && <TourOriginView origin={tour.origin} />}
-      {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}
-      {briefing !== undefined && <Markdown text={briefing} />}
-      <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
-      <AircraftClassSelect
-        className="tour-aircraft"
-        value={tour.aircraft.classId}
-        onChange={(aircraftClass) =>
-          void run(async () => onChanged(await api.updateTour(tour.id, { aircraftClass })))
-        }
-      />
-      <LnmAircraft
-        performance={tour.aircraft.performance}
-        busy={busy}
-        onChange={(aircraftPerformance) =>
-          void run(async () => onChanged(await api.updateTour(tour.id, { aircraftPerformance })))
-        }
-      />
-      <WarningList warnings={tour.warnings} folded />
-
-      <p className={flying ? 'flying' : undefined}>
-        {flying && `${t(testFlying ? CommonKey.testFlyFlying : CommonKey.toursFlying)} `}
         <button
           type="button"
+          className="favorite-toggle"
           disabled={busy}
-          onClick={() =>
-            void run(async () => {
-              onRecorder?.(await api.setActiveTour(flying ? null : tour.id));
-              if (!flying) onChanged(await api.tour(tour.id));
-            })
-          }
-        >
-          {flying
-            ? t(testFlying ? CommonKey.testFlyStop : CommonKey.toursStopFlying)
-            : t(CommonKey.toursFly)}
-        </button>
-        {!flying && (
-          <>
-            {' '}
-            <button
-              type="button"
-              disabled={busy}
-              title={t(CommonKey.testFlyHint)}
-              onClick={() =>
-                void run(async () => {
-                  onRecorder?.(await api.setActiveTour(tour.id, true));
-                  onMessage({ text: t(CommonKey.testFlyStarted) });
-                })
-              }
-            >
-              {t(CommonKey.testFlyStart)}
-            </button>
-          </>
-        )}
-      </p>
-
-      <div className="tour-actions">
-        <button
-          type="button"
-          disabled={busy}
+          aria-pressed={tour.favorite}
+          title={t(CommonKey.toursFavorite)}
+          aria-label={t(CommonKey.toursFavorite)}
           onClick={() =>
             void run(async () =>
               onChanged(await api.updateTour(tour.id, { favorite: !tour.favorite })),
             )
           }
         >
-          {tour.favorite ? '★' : '☆'} {t(CommonKey.toursFavorite)}
+          {tour.favorite ? '★' : '☆'}
         </button>{' '}
-        <button
-          type="button"
-          disabled={busy}
-          onClick={() =>
-            void run(async () => {
-              const result = await api.exportFms(tour.id);
-              onMessage({
-                text: t(CommonKey.toursExportedFms, {
-                  count: result.files.length,
-                  folder: result.folder,
-                }),
-              });
-            })
-          }
-        >
-          {t(CommonKey.toursExportFms)}
-        </button>{' '}
-        <button
-          type="button"
-          disabled={busy}
-          onClick={() =>
-            void run(async () => {
-              const result = await api.exportLnmpln(tour.id);
-              onMessage({
-                text: t(CommonKey.lnmExported, {
-                  count: result.files.length,
-                  folder: result.folder,
-                }),
-              });
-            })
-          }
-        >
-          {t(CommonKey.lnmExport)}
-        </button>{' '}
-        {(tour.rules.flightRules !== FlightRules.vfr || hasIfr) && (
+        {titleIn(briefingTitles(tour.briefings), tour.name, i18n.language)}{' '}
+        <span className="muted">
+          {t(CommonKey.toursVersion, { version: tour.version })}
+          {tour.generation?.edited === true && ` · ${t(CommonKey.toursEdited)}`}
+        </span>
+      </h3>
+      <TourPageTabs tourId={tour.id} page={page} onPage={setPage} />
+      <div className="tour-page" role="tabpanel" id={tourPagePanelId(tour.id)}>
+        {page === TourPage.info ? (
           <>
-            <button
-              type="button"
-              disabled={busy}
-              title={t(CommonKey.ifrHint)}
-              onClick={() =>
-                void run(async () => {
-                  const planned = await api.planIfrRoutes(tour.id);
-                  onChanged(planned);
-                  onMessage({
-                    text: t(CommonKey.ifrPlanned, {
-                      count: planned.legs.length,
-                      cycle: planned.legs[0]?.ifr?.cycle ?? '?',
-                    }),
-                  });
-                })
-              }
-            >
-              {t(hasIfr ? CommonKey.ifrReplan : CommonKey.ifrPlan)}
-            </button>{' '}
-          </>
-        )}
-        {hasIfr && (
-          <>
-            <button
-              type="button"
-              disabled={busy}
-              onClick={() =>
-                void run(async () => {
-                  onChanged(await api.clearIfrRoutes(tour.id));
-                  onMessage({ text: t(CommonKey.ifrCleared) });
-                })
-              }
-            >
-              {t(CommonKey.ifrClear)}
-            </button>{' '}
-          </>
-        )}
-        <a className="button" href={api.packageUrl(tour.id)} download>
-          {t(CommonKey.toursDownloadPackage)}
-        </a>{' '}
-        <a
-          className="button"
-          href={api.bookletUrl(tour.id, i18n.language)}
-          target="_blank"
-          rel="noreferrer"
-        >
-          {t(CommonKey.toursBooklet)}
-        </a>{' '}
-        <button
-          type="button"
-          disabled={busy}
-          onClick={() =>
-            void run(async () => {
-              onMessage({ text: t(CommonKey.toursBookletPrinting) });
-              const pdf = await api.bookletPdf(tour.id, i18n.language);
-              const file = bookletFileName(tour.name);
-              saveBlob(pdf, file);
-              onMessage({ text: t(CommonKey.toursBookletSaved, { file }) });
-            })
-          }
-        >
-          {t(CommonKey.toursBookletPdf)}
-        </button>{' '}
-        {simulatorConnected && (
-          <>
-            <button
-              type="button"
-              disabled={busy}
-              onClick={() =>
-                void run(async () => {
-                  const result = await api.findAirportsInXPlane(tourIdents(tour));
-                  onMessage(xplaneCheckMessage(result, t));
-                })
-              }
-            >
-              {t(CommonKey.toursCheckInXPlane)}
-            </button>{' '}
-          </>
-        )}
-        <button
-          type="button"
-          disabled={busy}
-          onClick={() =>
-            void run(async () => {
-              // Shows the copy and reads the list again (it has one more tour).
-              const copy = await api.copyTour(tour.id);
-              onChanged(copy);
-              onOpen(copy.id);
-            })
-          }
-        >
-          {t(CommonKey.toursCopy)}
-        </button>{' '}
-        <button
-          type="button"
-          disabled={busy}
-          title={t(CommonKey.toursReverseHint)}
-          onClick={() =>
-            void run(async () => {
-              const reversed = await api.reverseTour(
-                tour.id,
-                t(CommonKey.toursReverseName, { name: tour.name }),
-              );
-              onChanged(reversed);
-              onOpen(reversed.id);
-            })
-          }
-        >
-          {t(CommonKey.toursReverse)}
-        </button>{' '}
-        <button
-          type="button"
-          disabled={busy}
-          className="danger-quiet"
-          onClick={async () => {
-            const confirmed = await confirm({
-              message: t(CommonKey.toursDeleteConfirm, { name: tour.name }),
-              action: t(CommonKey.toursDelete),
-              danger: true,
-            });
-            if (!confirmed) return;
-            void run(async () => {
-              await api.deleteTour(tour.id);
-              onRemoved();
-            });
-          }}
-        >
-          {t(CommonKey.toursDelete)}
-        </button>{' '}
-        <button type="button" onClick={onClose}>
-          {t(CommonKey.toursClose)}
-        </button>
-      </div>
-      <TourCheck tourId={tour.id} updatedAt={tour.updatedAt} />
-      <PublishPanel tour={tour} />
-      <TestFlightResults
-        tour={tour}
-        busy={busy}
-        onClear={() =>
-          run(async () => {
-            onChanged(await api.clearTestFlight(tour.id));
-          })
-        }
-      />
-
-      <h4>{t(CommonKey.toursStops)}</h4>
-      <ol className="tour-stops" start={0}>
-        {editable.map((stopIdent, index) => (
-          <li key={`${index}-${stopIdent}`}>
-            <span className="stop-row">
-              <code>{stopIdent}</code>
-              <span className="route-name">{names[index]?.name}</span>
-              <span className="stop-buttons">
-                <button
-                  type="button"
-                  title={t(CommonKey.toursMoveUp)}
-                  aria-label={t(CommonKey.toursMoveUp)}
-                  disabled={busy || index === 0}
-                  onClick={() =>
-                    void edit([{ kind: TourEditKind.move, from: index, to: index - 1 }])
-                  }
-                >
-                  ↑
-                </button>
-                <button
-                  type="button"
-                  title={t(CommonKey.toursMoveDown)}
-                  aria-label={t(CommonKey.toursMoveDown)}
-                  disabled={busy || index === editable.length - 1}
-                  onClick={() =>
-                    void edit([{ kind: TourEditKind.move, from: index, to: index + 1 }])
-                  }
-                >
-                  ↓
-                </button>
-                <button
-                  type="button"
-                  className="remove"
-                  title={t(CommonKey.toursRemove)}
-                  aria-label={t(CommonKey.toursRemove)}
-                  disabled={busy}
-                  onClick={() => void edit([{ kind: TourEditKind.remove, index }])}
-                >
-                  ✕
-                </button>
-                {/* Only once a code is typed below: a column of greyed buttons is noise. */}
-                {newIdent !== '' && (
-                  <button
-                    type="button"
-                    disabled={busy}
-                    onClick={() =>
-                      void edit([{ kind: TourEditKind.replace, index, ident: newIdent }])
+            {tour.cover ? (
+              <CoverView tourId={tour.id} cover={tour.cover} />
+            ) : (
+              tour.picture && (
+                <TourPictureView
+                  picture={tour.picture}
+                  onAnother={async () => {
+                    try {
+                      onChanged(await api.findTourPicture(tour.id, true));
+                    } catch (failure) {
+                      onMessage({ text: errorText(failure, t), error: true });
                     }
-                  >
-                    {t(CommonKey.toursReplace)} {newIdent}
-                  </button>
-                )}
-              </span>
-            </span>
-          </li>
-        ))}
-        {loop && (
-          <li className="muted">{t(CommonKey.toursReturnStop, { ident: editable[0] ?? '' })}</li>
-        )}
-      </ol>
-      <form
-        className="add-stop"
-        onSubmit={(event) => {
-          event.preventDefault();
-          const index = addAt < 0 ? editable.length : addAt;
-          void edit([{ kind: TourEditKind.add, index, ident: newIdent }]);
-        }}
-      >
-        <input
-          aria-label={t(CommonKey.toursIdent)}
-          placeholder={t(CommonKey.toursIdent)}
-          value={ident}
-          size={8}
-          onChange={(event) => setIdent(event.target.value)}
-        />{' '}
-        <select value={addAt} onChange={(event) => setAddAt(Number(event.target.value))}>
-          {editable.map((stopIdent, index) => (
-            <option key={index} value={index}>
-              {t(CommonKey.toursAddBefore, { ident: stopIdent })}
-            </option>
-          ))}
-          <option value={-1}>{t(CommonKey.toursAddAtEnd)}</option>
-        </select>{' '}
-        <button type="submit" disabled={busy || newIdent === ''}>
-          {t(CommonKey.toursAddStop)}
-        </button>
-      </form>
-
-      <SceneryList scenery={tour.scenery} />
-      <RuleList
-        lines={tourRuleLines(tour.rules, i18n.language)}
-        heading={<h4>{t(CommonKey.rulesTitle)}</h4>}
-      />
-      <TourRulesEditor
-        key={tour.id}
-        rules={tour.rules}
-        busy={busy}
-        onSave={(rules) =>
-          run(async () => {
-            onChanged(await api.updateTour(tour.id, { rules }));
-            onMessage({ text: t(CommonKey.rulesFormSaved) });
-          })
-        }
-      />
-
-      <h4>{t(CommonKey.toursLegs)}</h4>
-      <LegTable
-        legs={tour.legs}
-        airports={tour.stops}
-        visualRules={tour.aircraft.profile.visualRules}
-        {...(tour.type === TourType.hubAndSpoke
-          ? { spokes: legSpokes(tour.stops.map((stop) => stop.ident)) }
-          : {})}
-        notes={legWarnings(tour.warnings, tour.legs, t)}
-        rowClass={(index) => {
-          const outcome = results.get(index)?.outcome;
-          return outcome === undefined ? undefined : `leg-${outcome}`;
-        }}
-        details={(leg, index) => (
-          <>
-            {leg.ifr !== undefined && <LegIfrRoute route={leg.ifr} />}
-            <RuleList
-              lines={legRuleLines(leg, i18n.language, legCustoms(tour, index))}
-              heading={<p className="rule-heading">{t(CommonKey.rulesLegTitle)}</p>}
-            />
-            <LegRulesEditor
-              key={`${tour.id}-${leg.from}-${leg.to}`}
-              leg={leg}
-              busy={busy}
-              onSave={(rules, waypoints) =>
-                run(async () => {
-                  onChanged(await api.updateTour(tour.id, { legs: [{ index, rules, waypoints }] }));
-                  onMessage({ text: t(CommonKey.rulesFormSaved) });
-                })
-              }
-            />
-            {legBriefingIn(leg.booklet, i18n.language) !== undefined && (
-              <>
-                <p className="rule-heading">{t(CommonKey.briefingLegTitle)}</p>
-                <Markdown
-                  text={legBriefingIn(leg.booklet, i18n.language) ?? ''}
-                  headingBase={LegBriefingHeading}
+                  }}
                 />
-              </>
+              )
             )}
-            <LegBriefingEditor
-              key={`briefing-${tour.id}-${leg.from}-${leg.to}`}
-              booklet={leg.booklet}
-              locales={locales}
-              busy={busy}
-              onSave={(booklet) =>
-                run(async () => {
-                  onChanged(await api.updateTour(tour.id, { legs: [{ index, booklet }] }));
-                  onMessage({ text: t(CommonKey.briefingSaved) });
-                })
-              }
-            />
-            <p className="leg-actions">
-              {results.has(index) && (
-                <strong className={`leg-result ${results.get(index)?.outcome ?? ''}`}>
-                  {' '}
-                  {legResultText(results.get(index) as LegProgress, t)}
-                </strong>
-              )}
-              {(results.get(index)?.outcome ?? LegOutcome.failed) === LegOutcome.failed && (
-                <>
-                  {' '}
-                  <button
-                    type="button"
-                    disabled={busy}
-                    onClick={async () => {
-                      const confirmed = await confirm({
-                        message: t(CommonKey.toursMarkFlownConfirm, { from: leg.from, to: leg.to }),
-                        action: t(CommonKey.toursMarkFlown),
-                      });
-                      if (!confirmed) return;
-                      void run(async () => onChanged(await api.selfReportLeg(tour.id, index)));
-                    }}
-                  >
-                    {t(CommonKey.toursMarkFlown)}
-                  </button>
-                </>
-              )}
-              {simulatorConnected && (
-                <>
-                  {' '}
-                  <button
-                    type="button"
-                    disabled={busy}
-                    onClick={() =>
-                      void run(async () => {
-                        const loaded = await api.loadLeg(tour.id, index);
-                        onMessage({ text: t(CommonKey.toursLegLoaded, { ...loaded }) });
-                      })
-                    }
-                  >
-                    {t(CommonKey.toursLoadLeg)}
-                  </button>
-                </>
-              )}{' '}
+            {tour.reviewed === false && (
+              <p className="not-reviewed-banner">
+                {t(CommonKey.toursNotReviewedHint)}{' '}
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() =>
+                    void run(async () =>
+                      onChanged(await api.updateTour(tour.id, { reviewed: true })),
+                    )
+                  }
+                >
+                  {t(CommonKey.toursMarkReviewed)}
+                </button>
+              </p>
+            )}
+            {tour.description.trim() !== '' && (
+              <p className="tour-description">{tour.description}</p>
+            )}
+            {tour.origin && <TourOriginView origin={tour.origin} />}
+            {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}
+            {briefing !== undefined && <Markdown text={briefing} />}
+            <p>{tourDescription(describedTour(tour), topologyOf(tour), t)}</p>
+            <p className="tour-aircraft-line">
+              {t(CommonKey.toursAircraftClass, {
+                name: t(AircraftClassKeys[tour.aircraft.classId]),
+              })}
+            </p>
+            <LnmAircraft performance={tour.aircraft.performance} busy={busy} readOnly />
+            <WarningList warnings={tour.warnings} folded />
+
+            <p className={flying ? 'flying' : undefined}>
+              {flying && `${t(testFlying ? CommonKey.testFlyFlying : CommonKey.toursFlying)} `}
               <button
                 type="button"
                 disabled={busy}
                 onClick={() =>
                   void run(async () => {
-                    const opened = await api.openLegInLittleNavmap(tour.id, index);
-                    onMessage({ text: t(CommonKey.lnmOpened, { file: opened.file }) });
+                    onRecorder?.(await api.setActiveTour(flying ? null : tour.id));
+                    if (!flying) onChanged(await api.tour(tour.id));
                   })
                 }
               >
-                {t(CommonKey.lnmOpenLeg)}
+                {flying
+                  ? t(testFlying ? CommonKey.testFlyStop : CommonKey.toursStopFlying)
+                  : t(CommonKey.toursFly)}
               </button>
-              {canStartFlights && (
+              {!flying && (
                 <>
                   {' '}
                   <button
                     type="button"
                     disabled={busy}
-                    onClick={() => setFlyTarget({ tourId: tour.id, index, leg })}
+                    title={t(CommonKey.testFlyHint)}
+                    onClick={() =>
+                      void run(async () => {
+                        onRecorder?.(await api.setActiveTour(tour.id, true));
+                        onMessage({ text: t(CommonKey.testFlyStarted) });
+                      })
+                    }
                   >
-                    {t(CommonKey.flyLegButton)}
+                    {t(CommonKey.testFlyStart)}
                   </button>
                 </>
               )}
             </p>
+
+            <div className="tour-actions" role="group" aria-labelledby="tour-actions-export">
+              <span className="tour-actions-label" id="tour-actions-export">
+                {t(CommonKey.toursActionsExport)}
+              </span>{' '}
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() =>
+                  void run(async () => {
+                    const result = await api.exportFms(tour.id);
+                    onMessage({
+                      text: t(CommonKey.toursExportedFms, {
+                        count: result.files.length,
+                        folder: result.folder,
+                      }),
+                    });
+                  })
+                }
+              >
+                {t(CommonKey.toursExportFms)}
+              </button>{' '}
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() =>
+                  void run(async () => {
+                    const result = await api.exportLnmpln(tour.id);
+                    onMessage({
+                      text: t(CommonKey.lnmExported, {
+                        count: result.files.length,
+                        folder: result.folder,
+                      }),
+                    });
+                  })
+                }
+              >
+                {t(CommonKey.lnmExport)}
+              </button>{' '}
+              <a className="button" href={api.packageUrl(tour.id)} download>
+                {t(CommonKey.toursDownloadPackage)}
+              </a>{' '}
+              <a
+                className="button"
+                href={api.bookletUrl(tour.id, i18n.language)}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {t(CommonKey.toursBooklet)}
+              </a>{' '}
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() =>
+                  void run(async () => {
+                    onMessage({ text: t(CommonKey.toursBookletPrinting) });
+                    const pdf = await api.bookletPdf(tour.id, i18n.language);
+                    const file = bookletFileName(tour.name);
+                    saveBlob(pdf, file);
+                    onMessage({ text: t(CommonKey.toursBookletSaved, { file }) });
+                  })
+                }
+              >
+                {t(CommonKey.toursBookletPdf)}
+              </button>
+            </div>
+            <div className="tour-actions" role="group" aria-labelledby="tour-actions-more">
+              <span className="tour-actions-label" id="tour-actions-more">
+                {t(CommonKey.toursActionsMore)}
+              </span>{' '}
+              {simulatorConnected && (
+                <>
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() =>
+                      void run(async () => {
+                        const result = await api.findAirportsInXPlane(tourIdents(tour));
+                        onMessage(xplaneCheckMessage(result, t));
+                      })
+                    }
+                  >
+                    {t(CommonKey.toursCheckInXPlane)}
+                  </button>{' '}
+                </>
+              )}
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() =>
+                  void run(async () => {
+                    // Shows the copy and reads the list again (it has one more tour).
+                    const copy = await api.copyTour(tour.id);
+                    onChanged(copy);
+                    onOpen(copy.id);
+                  })
+                }
+              >
+                {t(CommonKey.toursCopy)}
+              </button>{' '}
+              <button
+                type="button"
+                disabled={busy}
+                title={t(CommonKey.toursReverseHint)}
+                onClick={() =>
+                  void run(async () => {
+                    const reversed = await api.reverseTour(
+                      tour.id,
+                      t(CommonKey.toursReverseName, { name: tour.name }),
+                    );
+                    onChanged(reversed);
+                    onOpen(reversed.id);
+                  })
+                }
+              >
+                {t(CommonKey.toursReverse)}
+              </button>
+            </div>
+            <TestFlightResults
+              tour={tour}
+              busy={busy}
+              onClear={() =>
+                run(async () => {
+                  onChanged(await api.clearTestFlight(tour.id));
+                })
+              }
+            />
+
+            <h4>{t(CommonKey.toursLegs)}</h4>
+            <LegTable
+              legs={tour.legs}
+              airports={tour.stops}
+              visualRules={tour.aircraft.profile.visualRules}
+              {...(tour.type === TourType.hubAndSpoke
+                ? { spokes: legSpokes(tour.stops.map((stop) => stop.ident)) }
+                : {})}
+              notes={legWarnings(tour.warnings, tour.legs, t)}
+              rowClass={(index) => {
+                const outcome = results.get(index)?.outcome;
+                return outcome === undefined ? undefined : `leg-${outcome}`;
+              }}
+              details={(leg, index) => (
+                <>
+                  {leg.ifr !== undefined && <LegIfrRoute route={leg.ifr} />}
+                  <RuleList
+                    lines={legRuleLines(leg, i18n.language, legCustoms(tour, index))}
+                    heading={<p className="rule-heading">{t(CommonKey.rulesLegTitle)}</p>}
+                  />
+                  {legBriefingIn(leg.booklet, i18n.language) !== undefined && (
+                    <>
+                      <p className="rule-heading">{t(CommonKey.briefingLegTitle)}</p>
+                      <Markdown
+                        text={legBriefingIn(leg.booklet, i18n.language) ?? ''}
+                        headingBase={LegBriefingHeading}
+                      />
+                    </>
+                  )}
+                  <p className="leg-actions">
+                    {results.has(index) && (
+                      <strong className={`leg-result ${results.get(index)?.outcome ?? ''}`}>
+                        {' '}
+                        {legResultText(results.get(index) as LegProgress, t)}
+                      </strong>
+                    )}
+                    {(results.get(index)?.outcome ?? LegOutcome.failed) === LegOutcome.failed && (
+                      <>
+                        {' '}
+                        <button
+                          type="button"
+                          disabled={busy}
+                          onClick={async () => {
+                            const confirmed = await confirm({
+                              message: t(CommonKey.toursMarkFlownConfirm, {
+                                from: leg.from,
+                                to: leg.to,
+                              }),
+                              action: t(CommonKey.toursMarkFlown),
+                            });
+                            if (!confirmed) return;
+                            void run(async () =>
+                              onChanged(await api.selfReportLeg(tour.id, index)),
+                            );
+                          }}
+                        >
+                          {t(CommonKey.toursMarkFlown)}
+                        </button>
+                      </>
+                    )}
+                    {simulatorConnected && (
+                      <>
+                        {' '}
+                        <button
+                          type="button"
+                          disabled={busy}
+                          onClick={() =>
+                            void run(async () => {
+                              const loaded = await api.loadLeg(tour.id, index);
+                              onMessage({ text: t(CommonKey.toursLegLoaded, { ...loaded }) });
+                            })
+                          }
+                        >
+                          {t(CommonKey.toursLoadLeg)}
+                        </button>
+                      </>
+                    )}{' '}
+                    <button
+                      type="button"
+                      disabled={busy}
+                      onClick={() =>
+                        void run(async () => {
+                          const opened = await api.openLegInLittleNavmap(tour.id, index);
+                          onMessage({ text: t(CommonKey.lnmOpened, { file: opened.file }) });
+                        })
+                      }
+                    >
+                      {t(CommonKey.lnmOpenLeg)}
+                    </button>
+                    {canStartFlights && (
+                      <>
+                        {' '}
+                        <button
+                          type="button"
+                          disabled={busy}
+                          onClick={() => setFlyTarget({ tourId: tour.id, index, leg })}
+                        >
+                          {t(CommonKey.flyLegButton)}
+                        </button>
+                      </>
+                    )}
+                  </p>
+                </>
+              )}
+            />
+            <details className="tour-rules">
+              <summary>{t(CommonKey.rulesTitle)}</summary>
+              <RuleList lines={tourRuleLines(tour.rules, i18n.language)} />
+            </details>
+            <SceneryList scenery={tour.scenery} />
+          </>
+        ) : (
+          <>
+            <h4>{t(CommonKey.toursSectionDetails)}</h4>
+            <form
+              className="tour-details"
+              onSubmit={(event) => {
+                event.preventDefault();
+                void saveDetails();
+              }}
+            >
+              <label>
+                {t(CommonKey.toursName)}{' '}
+                <input
+                  value={name}
+                  maxLength={TourLimit.maxNameLength}
+                  onChange={(event) => setName(event.target.value)}
+                />
+              </label>
+              <label>
+                {t(CommonKey.toursPlannedAt)}{' '}
+                <input
+                  type="datetime-local"
+                  value={plannedAt}
+                  onChange={(event) => setPlannedAt(event.target.value)}
+                />
+              </label>
+              <label>
+                {t(CommonKey.toursAuthor)}{' '}
+                <input
+                  value={authorName}
+                  maxLength={TourLimit.maxAuthorLength}
+                  onChange={(event) => setAuthorName(event.target.value)}
+                />
+              </label>
+              <label>
+                {t(CommonKey.toursTags)}{' '}
+                <input value={tags} onChange={(event) => setTags(event.target.value)} />
+              </label>
+              <label>
+                {t(CommonKey.toursDescription)}
+                <textarea
+                  value={description}
+                  rows={3}
+                  maxLength={TourLimit.maxDescriptionLength}
+                  onChange={(event) => setDescription(event.target.value)}
+                />
+              </label>
+              <button type="submit" disabled={busy || name.trim() === ''}>
+                {t(CommonKey.toursSaveDetails)}
+              </button>
+            </form>
+
+            <h4>{t(CommonKey.toursSectionAircraft)}</h4>
+            <AircraftClassSelect
+              className="tour-aircraft"
+              value={tour.aircraft.classId}
+              onChange={(aircraftClass) =>
+                void run(async () => onChanged(await api.updateTour(tour.id, { aircraftClass })))
+              }
+            />
+            <LnmAircraft
+              performance={tour.aircraft.performance}
+              busy={busy}
+              onChange={(aircraftPerformance) =>
+                void run(async () =>
+                  onChanged(await api.updateTour(tour.id, { aircraftPerformance })),
+                )
+              }
+            />
+            <WarningList warnings={tour.warnings} folded />
+
+            <h4>{t(CommonKey.toursStops)}</h4>
+            <ol className="tour-stops" start={0}>
+              {editable.map((stopIdent, index) => (
+                <li key={`${index}-${stopIdent}`}>
+                  <span className="stop-row">
+                    <code>{stopIdent}</code>
+                    <span className="route-name">{names[index]?.name}</span>
+                    <span className="stop-buttons">
+                      <button
+                        type="button"
+                        title={t(CommonKey.toursMoveUp)}
+                        aria-label={t(CommonKey.toursMoveUp)}
+                        disabled={busy || index === 0}
+                        onClick={() =>
+                          void edit([{ kind: TourEditKind.move, from: index, to: index - 1 }])
+                        }
+                      >
+                        ↑
+                      </button>
+                      <button
+                        type="button"
+                        title={t(CommonKey.toursMoveDown)}
+                        aria-label={t(CommonKey.toursMoveDown)}
+                        disabled={busy || index === editable.length - 1}
+                        onClick={() =>
+                          void edit([{ kind: TourEditKind.move, from: index, to: index + 1 }])
+                        }
+                      >
+                        ↓
+                      </button>
+                      <button
+                        type="button"
+                        className="remove"
+                        title={t(CommonKey.toursRemove)}
+                        aria-label={t(CommonKey.toursRemove)}
+                        disabled={busy}
+                        onClick={() => void edit([{ kind: TourEditKind.remove, index }])}
+                      >
+                        ✕
+                      </button>
+                      {/* Only once a code is typed below: a column of greyed buttons is noise. */}
+                      {newIdent !== '' && (
+                        <button
+                          type="button"
+                          disabled={busy}
+                          onClick={() =>
+                            void edit([{ kind: TourEditKind.replace, index, ident: newIdent }])
+                          }
+                        >
+                          {t(CommonKey.toursReplace)} {newIdent}
+                        </button>
+                      )}
+                    </span>
+                  </span>
+                </li>
+              ))}
+              {loop && (
+                <li className="muted">
+                  {t(CommonKey.toursReturnStop, { ident: editable[0] ?? '' })}
+                </li>
+              )}
+            </ol>
+            <form
+              className="add-stop"
+              onSubmit={(event) => {
+                event.preventDefault();
+                const index = addAt < 0 ? editable.length : addAt;
+                void edit([{ kind: TourEditKind.add, index, ident: newIdent }]);
+              }}
+            >
+              <input
+                aria-label={t(CommonKey.toursIdent)}
+                placeholder={t(CommonKey.toursIdent)}
+                value={ident}
+                size={8}
+                onChange={(event) => setIdent(event.target.value)}
+              />{' '}
+              <select value={addAt} onChange={(event) => setAddAt(Number(event.target.value))}>
+                {editable.map((stopIdent, index) => (
+                  <option key={index} value={index}>
+                    {t(CommonKey.toursAddBefore, { ident: stopIdent })}
+                  </option>
+                ))}
+                <option value={-1}>{t(CommonKey.toursAddAtEnd)}</option>
+              </select>{' '}
+              <button type="submit" disabled={busy || newIdent === ''}>
+                {t(CommonKey.toursAddStop)}
+              </button>
+            </form>
+            {(tour.rules.flightRules !== FlightRules.vfr || hasIfr) && (
+              <p className="tour-actions">
+                <button
+                  type="button"
+                  disabled={busy}
+                  title={t(CommonKey.ifrHint)}
+                  onClick={() =>
+                    void run(async () => {
+                      const planned = await api.planIfrRoutes(tour.id);
+                      onChanged(planned);
+                      onMessage({
+                        text: t(CommonKey.ifrPlanned, {
+                          count: planned.legs.length,
+                          cycle: planned.legs[0]?.ifr?.cycle ?? '?',
+                        }),
+                      });
+                    })
+                  }
+                >
+                  {t(hasIfr ? CommonKey.ifrReplan : CommonKey.ifrPlan)}
+                </button>{' '}
+                {hasIfr && (
+                  <>
+                    <button
+                      type="button"
+                      disabled={busy}
+                      onClick={() =>
+                        void run(async () => {
+                          onChanged(await api.clearIfrRoutes(tour.id));
+                          onMessage({ text: t(CommonKey.ifrCleared) });
+                        })
+                      }
+                    >
+                      {t(CommonKey.ifrClear)}
+                    </button>{' '}
+                  </>
+                )}
+              </p>
+            )}
+
+            <RuleList
+              lines={tourRuleLines(tour.rules, i18n.language)}
+              heading={<h4>{t(CommonKey.rulesTitle)}</h4>}
+            />
+            <TourRulesEditor
+              key={tour.id}
+              rules={tour.rules}
+              busy={busy}
+              onSave={(rules) =>
+                run(async () => {
+                  onChanged(await api.updateTour(tour.id, { rules }));
+                  onMessage({ text: t(CommonKey.rulesFormSaved) });
+                })
+              }
+            />
+
+            <h4>{t(CommonKey.toursLegs)}</h4>
+            <LegTable
+              legs={tour.legs}
+              airports={tour.stops}
+              visualRules={tour.aircraft.profile.visualRules}
+              {...(tour.type === TourType.hubAndSpoke
+                ? { spokes: legSpokes(tour.stops.map((stop) => stop.ident)) }
+                : {})}
+              notes={legWarnings(tour.warnings, tour.legs, t)}
+              rowClass={(index) => {
+                const outcome = results.get(index)?.outcome;
+                return outcome === undefined ? undefined : `leg-${outcome}`;
+              }}
+              details={(leg, index) => (
+                <>
+                  <RuleList
+                    lines={legRuleLines(leg, i18n.language, legCustoms(tour, index))}
+                    heading={<p className="rule-heading">{t(CommonKey.rulesLegTitle)}</p>}
+                  />
+                  <LegRulesEditor
+                    key={`${tour.id}-${leg.from}-${leg.to}`}
+                    leg={leg}
+                    busy={busy}
+                    onSave={(rules, waypoints) =>
+                      run(async () => {
+                        onChanged(
+                          await api.updateTour(tour.id, { legs: [{ index, rules, waypoints }] }),
+                        );
+                        onMessage({ text: t(CommonKey.rulesFormSaved) });
+                      })
+                    }
+                  />
+                  {legBriefingIn(leg.booklet, i18n.language) !== undefined && (
+                    <>
+                      <p className="rule-heading">{t(CommonKey.briefingLegTitle)}</p>
+                      <Markdown
+                        text={legBriefingIn(leg.booklet, i18n.language) ?? ''}
+                        headingBase={LegBriefingHeading}
+                      />
+                    </>
+                  )}
+                  <LegBriefingEditor
+                    key={`briefing-${tour.id}-${leg.from}-${leg.to}`}
+                    booklet={leg.booklet}
+                    locales={locales}
+                    busy={busy}
+                    onSave={(booklet) =>
+                      run(async () => {
+                        onChanged(await api.updateTour(tour.id, { legs: [{ index, booklet }] }));
+                        onMessage({ text: t(CommonKey.briefingSaved) });
+                      })
+                    }
+                  />
+                </>
+              )}
+            />
+
+            <h4>{t(CommonKey.toursSectionDesign)}</h4>
+            <CoverEditor
+              key={`cover-${tour.id}`}
+              tour={tour}
+              busy={busy}
+              onChoose={(file) =>
+                run(async () => {
+                  onChanged(await api.setCover(tour.id, file));
+                  onMessage({ text: t(CommonKey.coverSaved) });
+                })
+              }
+              onCredit={(coverCredit) =>
+                run(async () => {
+                  onChanged(await api.updateTour(tour.id, { coverCredit }));
+                  onMessage({ text: t(CommonKey.coverSaved) });
+                })
+              }
+              onRemove={() =>
+                run(async () => {
+                  onChanged(await api.removeCover(tour.id));
+                  onMessage({ text: t(CommonKey.coverRemoved) });
+                })
+              }
+            />
+            <TourBriefingEditor
+              key={`briefing-${tour.id}`}
+              name={tour.name}
+              briefings={tour.briefings}
+              locales={locales}
+              busy={busy}
+              onSave={(briefings) =>
+                run(async () => {
+                  onChanged(await api.updateTour(tour.id, { briefings }));
+                  onMessage({ text: t(CommonKey.briefingSaved) });
+                })
+              }
+            />
+            <SceneryEditor
+              key={`scenery-${tour.id}`}
+              scenery={tour.scenery}
+              busy={busy}
+              onSave={(scenery) =>
+                run(async () => {
+                  onChanged(await api.updateTour(tour.id, { scenery }));
+                  onMessage({ text: t(CommonKey.scenerySaved) });
+                })
+              }
+            />
+
+            <h4>{t(CommonKey.toursSectionPublish)}</h4>
+            <TourCheck tourId={tour.id} updatedAt={tour.updatedAt} />
+            <PublishPanel tour={tour} />
+            <div className="tour-actions">
+              <button
+                type="button"
+                disabled={busy}
+                className="danger-quiet"
+                onClick={async () => {
+                  const confirmed = await confirm({
+                    message: t(CommonKey.toursDeleteConfirm, { name: tour.name }),
+                    action: t(CommonKey.toursDelete),
+                    danger: true,
+                  });
+                  if (!confirmed) return;
+                  void run(async () => {
+                    await api.deleteTour(tour.id);
+                    onRemoved();
+                  });
+                }}
+              >
+                {t(CommonKey.toursDelete)}
+              </button>
+            </div>
           </>
         )}
-      />
+      </div>
       {flyTarget !== undefined && (
         <FlyLegDialog
           target={flyTarget}
@@ -1204,103 +1384,6 @@ function TourEditor({
           onStarted={(text) => onMessage({ text })}
         />
       )}
-
-      <CoverEditor
-        key={`cover-${tour.id}`}
-        tour={tour}
-        busy={busy}
-        onChoose={(file) =>
-          run(async () => {
-            onChanged(await api.setCover(tour.id, file));
-            onMessage({ text: t(CommonKey.coverSaved) });
-          })
-        }
-        onCredit={(coverCredit) =>
-          run(async () => {
-            onChanged(await api.updateTour(tour.id, { coverCredit }));
-            onMessage({ text: t(CommonKey.coverSaved) });
-          })
-        }
-        onRemove={() =>
-          run(async () => {
-            onChanged(await api.removeCover(tour.id));
-            onMessage({ text: t(CommonKey.coverRemoved) });
-          })
-        }
-      />
-      <TourBriefingEditor
-        key={`briefing-${tour.id}`}
-        name={tour.name}
-        briefings={tour.briefings}
-        locales={locales}
-        busy={busy}
-        onSave={(briefings) =>
-          run(async () => {
-            onChanged(await api.updateTour(tour.id, { briefings }));
-            onMessage({ text: t(CommonKey.briefingSaved) });
-          })
-        }
-      />
-      <SceneryEditor
-        key={`scenery-${tour.id}`}
-        scenery={tour.scenery}
-        busy={busy}
-        onSave={(scenery) =>
-          run(async () => {
-            onChanged(await api.updateTour(tour.id, { scenery }));
-            onMessage({ text: t(CommonKey.scenerySaved) });
-          })
-        }
-      />
-
-      <form
-        className="tour-details"
-        onSubmit={(event) => {
-          event.preventDefault();
-          void saveDetails();
-        }}
-      >
-        <label>
-          {t(CommonKey.toursName)}{' '}
-          <input
-            value={name}
-            maxLength={TourLimit.maxNameLength}
-            onChange={(event) => setName(event.target.value)}
-          />
-        </label>
-        <label>
-          {t(CommonKey.toursPlannedAt)}{' '}
-          <input
-            type="datetime-local"
-            value={plannedAt}
-            onChange={(event) => setPlannedAt(event.target.value)}
-          />
-        </label>
-        <label>
-          {t(CommonKey.toursAuthor)}{' '}
-          <input
-            value={authorName}
-            maxLength={TourLimit.maxAuthorLength}
-            onChange={(event) => setAuthorName(event.target.value)}
-          />
-        </label>
-        <label>
-          {t(CommonKey.toursTags)}{' '}
-          <input value={tags} onChange={(event) => setTags(event.target.value)} />
-        </label>
-        <label>
-          {t(CommonKey.toursDescription)}
-          <textarea
-            value={description}
-            rows={3}
-            maxLength={TourLimit.maxDescriptionLength}
-            onChange={(event) => setDescription(event.target.value)}
-          />
-        </label>
-        <button type="submit" disabled={busy || name.trim() === ''}>
-          {t(CommonKey.toursSaveDetails)}
-        </button>
-      </form>
     </div>
   );
 }
