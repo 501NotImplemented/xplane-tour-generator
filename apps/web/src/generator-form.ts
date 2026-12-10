@@ -406,6 +406,33 @@ export function warningLines(warnings: readonly RouteWarning[], t: TFunction): W
   return [...lines.filter((line) => line.problem), ...lines.filter((line) => !line.problem)];
 }
 
+/**
+ * The warnings of each leg, for a mark in its row: those about the leg,
+ * and those about the airport it lands at.
+ */
+export function legWarnings(
+  warnings: readonly RouteWarning[],
+  legs: readonly { readonly to: string }[],
+  t: TFunction,
+): Map<number, WarningLine[]> {
+  const byLeg = new Map<number, WarningLine[]>();
+  const add = (index: number, warning: RouteWarning, key: string) =>
+    byLeg.set(index, [
+      ...(byLeg.get(index) ?? []),
+      { key, problem: ProblemCodes.has(warning.code), text: warningText(warning, t) },
+    ]);
+  warnings.forEach((warning, order) => {
+    const key = `${warning.code}:${order}`;
+    if (warning.leg !== undefined) add(warning.leg, warning, key);
+    else if (warning.ident !== undefined) {
+      legs.forEach((leg, index) => {
+        if (leg.to.toUpperCase() === warning.ident?.toUpperCase()) add(index, warning, key);
+      });
+    }
+  });
+  return byLeg;
+}
+
 const ProblemKeys: Readonly<Record<GeneratorProblem, CommonKey>> = {
   [GeneratorProblem.unknownDeparture]: CommonKey.generatorProblemUnknownDeparture,
   [GeneratorProblem.unknownDestination]: CommonKey.generatorProblemUnknownDestination,
