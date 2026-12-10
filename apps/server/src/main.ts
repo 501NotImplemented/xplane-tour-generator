@@ -31,6 +31,7 @@ import {
   GrandTourFormat,
   SeriesFormat,
   TourFormat,
+  mergeLogbooks,
   parseLnmPerf,
 } from '@xtour/core';
 import {
@@ -69,6 +70,8 @@ import {
   littleNavmapPerformanceFile,
   littleNavmapPlansFolder,
   littleNavmapSettingsFile,
+  littleNavmapLogbookFile,
+  LittleNavmapLogbookReader,
   openFile,
   resolveAppDirectories,
   XPlaneLogbookReader,
@@ -264,6 +267,12 @@ async function main(): Promise<void> {
     () => installationPath,
     () => settings.paths.logbook,
   );
+  // Little Navmap's logbook, where Little Navmap keeps it: its X-Plane flights count too.
+  const lnmLogbookReader = new LittleNavmapLogbookReader(() =>
+    littleNavmapLogbookFile(
+      littleNavmapSettingsFile({ platform, homeDirectory: os.homedir(), env: process.env }),
+    ),
+  );
   const navdata = new NavdataService({
     xplaneRoot: () => installationPath,
     indexFile: path.join(directories.data, FileName.approachIndex),
@@ -279,7 +288,19 @@ async function main(): Promise<void> {
     application: `${Application.displayName} ${Application.version}`,
     now: () => new Date(),
     logger,
-    logbook: () => logbookReader.read(),
+    logbook: async () => {
+      const [xplane, littleNavmap] = await Promise.all([
+        logbookReader.read(),
+        lnmLogbookReader.read().catch((error: unknown) => {
+          logger.warn({ err: error }, "Little Navmap's logbook could not be read");
+          return { entries: [], changed: false };
+        }),
+      ]);
+      return {
+        entries: mergeLogbooks(xplane.entries, littleNavmap.entries),
+        changed: xplane.changed || littleNavmap.changed,
+      };
+    },
     onTourChanged: (tour) => events.broadcast(ServerEvent.toursChanged, { changed: [tour.id] }),
     onChanged: (status) => {
       tray.setRecording(status.enabled);

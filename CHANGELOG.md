@@ -14,6 +14,9 @@ section becomes the notes of the GitHub release.
   marked, naming the airports.
 - A saved tour's page checks the weather too: each leg's departure and
   arrival at the planned times against the TAFs, by the tour's rules.
+- Little Navmap's logbook counts too: its X-Plane flights that X-Plane's
+  own logbook lacks join the logbook, the statistics, the passport and
+  the visited airports, marked "Little Navmap".
 
 ## 0.4.1
 

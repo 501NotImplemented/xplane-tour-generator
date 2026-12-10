@@ -1607,12 +1607,13 @@
     "sourceRecorded": "Recorded",
     "sourceXplane": "X-Plane",
     "sourceBoth": "Recorded · X-Plane",
-    "sourceHint": "Recorded: written by this app with the track and the tour's rules. X-Plane: a line of X-Plane's own logbook.",
+    "sourceHint": "Recorded: written by this app with the track and the tour's rules. X-Plane: a line of X-Plane's own logbook. Little Navmap: an X-Plane flight from Little Navmap's logbook that X-Plane's lacks.",
     "filter": "Show",
     "filterAll": "All",
     "filterRecorded": "Recorded",
-    "filterXplane": "X-Plane logbook",
-    "empty": "No flights yet. Fly with the plugin connected and the recording starts by itself."
+    "filterXplane": "Logbooks",
+    "empty": "No flights yet. Fly with the plugin connected and the recording starts by itself.",
+    "sourceLnm": "Little Navmap"
   },
   "ready": {
     "title": "Getting ready",

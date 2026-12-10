@@ -69,6 +69,7 @@ export * from './flight/leg-rules';
 export * from './flight/test-fly';
 export * from './flight/init-flight';
 export * from './flight/xplane-logbook';
+export * from './flight/lnm-logbook';
 export * from './flight/pilot-statistics';
 export * from './grand-tour/grand-tour';
 export * from './grand-tour/grand-tour.constants';

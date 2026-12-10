@@ -1510,6 +1510,7 @@ export const CommonKey = {
   toursRunwayUnfit: 'tours.runwayUnfit',
   toursRunwayUnfitHint: 'tours.runwayUnfitHint',
   weatherTourHint: 'weather.tourHint',
+  logbookSourceLnm: 'logbook.sourceLnm',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

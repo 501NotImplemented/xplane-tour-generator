@@ -1665,12 +1665,13 @@
     "sourceRecorded": "Записано",
     "sourceXplane": "X-Plane",
     "sourceBoth": "Записано · X-Plane",
-    "sourceHint": "«Записано»: застосунок записав трек і перевірив правила туру. «X-Plane»: рядок із журналу польотів самого X-Plane.",
+    "sourceHint": "«Записано»: застосунок записав трек і перевірив правила туру. «X-Plane»: рядок із журналу польотів самого X-Plane. «Little Navmap»: політ у X-Plane із журналу Little Navmap, якого немає в журналі X-Plane.",
     "filter": "Показати",
     "filterAll": "Усі",
     "filterRecorded": "Записані",
-    "filterXplane": "Журнал X-Plane",
-    "empty": "Польотів ще немає. Літайте з підключеним плагіном: запис почнеться сам."
+    "filterXplane": "Журнали",
+    "empty": "Польотів ще немає. Літайте з підключеним плагіном: запис почнеться сам.",
+    "sourceLnm": "Little Navmap"
   },
   "ready": {
     "title": "Підготовка",

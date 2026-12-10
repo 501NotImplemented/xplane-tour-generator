@@ -2751,6 +2751,11 @@ dialog.fly-leg label:not(.choice) {
   white-space: nowrap;
 }
 
+.source-mark.little-navmap {
+  border-color: color-mix(in srgb, var(--ink-soft) 45%, var(--rule));
+  font-style: italic;
+}
+
 .source-mark.recorded,
 .source-mark.both {
   border-color: color-mix(in srgb, var(--blue) 45%, var(--rule));
