@@ -60,6 +60,7 @@ import {
   type LegStartsResponse,
   type LoadLegResponse,
   type PilotHistory,
+  type LogbookEntry,
   type RecorderStatus,
   type Tour,
   type TourEdit,
@@ -951,6 +952,9 @@ export const api = {
   /** Plans the ferry again and saves it as a one-way tour. */
   saveFerry: async (request: FerryRequest & { name?: string }): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', ApiPath.ferrySave, request)).tour,
+
+  /** X-Plane's logbook lines, newest first. */
+  pilotLogbook: (): Promise<{ entries: LogbookEntry[] }> => send('GET', ApiPath.pilotLogbook),
 
   pilotHistory: async (): Promise<PilotHistory> =>
     (await expectOk(await fetch(ApiPath.pilotHistory))).json() as Promise<PilotHistory>,
