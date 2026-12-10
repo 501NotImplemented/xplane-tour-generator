@@ -282,7 +282,7 @@
   },
   "tours": {
     "title": "Tours",
-    "search": "Search tours",
+    "search": "Name, ICAO, airport, author",
     "favoritesOnly": "Favorites only",
     "empty": "No tours yet. Generate a route and save it as a tour.",
     "noMatch": "No tour matches.",

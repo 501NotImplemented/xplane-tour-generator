@@ -718,6 +718,16 @@ dialog.fly-leg label:not(.choice) {
   padding-left: 20px;
 }
 
+/* A leg's warnings: a mark by its number, the text on hover. */
+.leg-note {
+  color: var(--amber);
+  cursor: help;
+}
+
+.leg-note.problem {
+  color: var(--red);
+}
+
 /* Notes: worth knowing, nothing stops the flight. */
 .warnings .warning-note {
   color: var(--amber);

@@ -22,6 +22,7 @@ export function LegTable<Leg extends RouteLeg>({
   rowClass,
   details,
   spokes,
+  notes,
 }: {
   legs: readonly Leg[];
   airports: readonly LegAirport[];
@@ -33,6 +34,8 @@ export function LegTable<Leg extends RouteLeg>({
   details?: (leg: Leg, index: number) => ReactNode;
   /** Hub and spoke: the spoke of each leg; a heading row starts each spoke. */
   spokes?: readonly number[];
+  /** Warnings of each leg, marked by its number. */
+  notes?: ReadonlyMap<number, readonly { readonly text: string; readonly problem: boolean }[]>;
 }) {
   const { t, i18n } = useTranslation();
   const [open, setOpen] = useState<ReadonlySet<number>>(new Set());
@@ -88,7 +91,10 @@ export function LegTable<Leg extends RouteLeg>({
                   </tr>
                 )}
                 <tr className={[extra, opened ? 'opened' : undefined].filter(Boolean).join(' ')}>
-                  <td>{index + 1}</td>
+                  <td>
+                    {index + 1}
+                    <LegNote notes={notes?.get(index)} />
+                  </td>
                   <td>
                     <code>{leg.from}</code> <span className="leg-name">{name(leg.from)}</span>
                   </td>
@@ -178,4 +184,22 @@ function timetableText(leg: RouteLeg | TourLeg): string | null {
   return 'timetable' in leg && leg.timetable !== undefined
     ? timetableFlightSummary(leg.timetable)
     : null;
+}
+
+/** A mark beside a leg's number; its warnings on hover and for screen readers. */
+function LegNote({
+  notes,
+}: {
+  notes: readonly { readonly text: string; readonly problem: boolean }[] | undefined;
+}) {
+  if (notes === undefined || notes.length === 0) return null;
+  const text = notes.map((note) => note.text).join('\n');
+  const problem = notes.some((note) => note.problem);
+  return (
+    <span className={problem ? 'leg-note problem' : 'leg-note'} title={text}>
+      {' '}
+      <span aria-hidden="true">⚠</span>
+      <span className="visually-hidden">{text}</span>
+    </span>
+  );
 }

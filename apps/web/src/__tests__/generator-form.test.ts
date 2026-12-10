@@ -30,6 +30,7 @@ import {
   problemKey,
   routeStops,
   toRequestBody,
+  legWarnings,
   warningLines,
   warningText,
   withAircraftClass,
@@ -352,5 +353,20 @@ describe('warning lines', () => {
       [false, 'generator.warningLegsTooShort {"legs":"1, 2, 6","limit":40}'],
       [false, 'generator.warningLegTooLong {"leg":4,"limit":150}'],
     ]);
+  });
+});
+
+describe('leg warnings', () => {
+  it('marks a leg by its own warnings and by those of the airport it lands at', () => {
+    const notes = legWarnings(
+      [
+        { code: WarningCode.legTooShort, leg: 1, limitNm: 40 },
+        { code: WarningCode.closedAirport, ident: 'EDXX' },
+      ],
+      [{ to: 'EDAA' }, { to: 'EDXX' }, { to: 'EDBB' }],
+      t,
+    );
+    expect([...notes.keys()]).toEqual([1]);
+    expect(notes.get(1)?.map((note) => note.problem)).toEqual([false, true]);
   });
 });

@@ -69,11 +69,18 @@ describe('tour helpers', () => {
       name: 'Коло від Києва',
       description: 'Short hops',
       tags: ['An-2'],
+      author: { name: 'Olena' },
       stops: [{ ident: 'UKKK', name: 'Kyiv Zhuliany' }],
     } as unknown as Tour;
     expect(tourMatches(tour, 'києва ukkk')).toBe(true);
     expect(tourMatches(tour, 'an-2 zhuliany')).toBe(true);
     expect(tourMatches(tour, 'lviv')).toBe(false);
+    expect(tourMatches(tour, 'olena')).toBe(true);
+    const imported = {
+      ...tour,
+      origin: { author: 'EgemenYILMAZ', site: 'flightsim.to', title: 'Hungary VFR' },
+    } as unknown as Tour;
+    expect(tourMatches(imported, 'egemen flightsim')).toBe(true);
     expect(tourMatches(tour, '  ')).toBe(true);
     const briefed = {
       ...tour,

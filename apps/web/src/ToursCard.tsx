@@ -34,7 +34,7 @@ import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
 import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import { legResultText } from './flight-view';
-import { AircraftClassKeys, routeStops } from './generator-form';
+import { AircraftClassKeys, legWarnings, routeStops } from './generator-form';
 import {
   countryNamer,
   DefaultTourSort,
@@ -1016,6 +1016,7 @@ function TourEditor({
         {...(tour.type === TourType.hubAndSpoke
           ? { spokes: legSpokes(tour.stops.map((stop) => stop.ident)) }
           : {})}
+        notes={legWarnings(tour.warnings, tour.legs, t)}
         rowClass={(index) => {
           const outcome = results.get(index)?.outcome;
           return outcome === undefined ? undefined : `leg-${outcome}`;
