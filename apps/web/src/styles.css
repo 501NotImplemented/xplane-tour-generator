@@ -577,6 +577,19 @@ input[type='checkbox'] {
   width: 100%;
 }
 
+/* Paths the pilot sets: a wide field under each name, its hint below. */
+.settings-paths label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 640px;
+  margin-top: 8px;
+}
+
+.settings-paths input {
+  width: 100%;
+}
+
 /* One row per part of the route score: name, slider, value. */
 .score-weights label {
   display: grid;

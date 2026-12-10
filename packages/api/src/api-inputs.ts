@@ -516,12 +516,14 @@ export const UpdateTourInput = z.object({
     'The aircraft class the tour is flown in; times are worked out again',
   ),
   aircraftPerformance: z
-    .enum(['littleNavmap'])
+    .union([z.literal('littleNavmap'), z.object({ profileId: z.uuid() })])
     .nullable()
     .optional()
     .describe(
       "'littleNavmap': take the aircraft Little Navmap has open (its .lnmperf: runway " +
-        'length and type, cruise speed) and check the runways against it; null: stop checking',
+        'length and type, cruise speed) and check the runways against it; ' +
+        '{ profileId }: take one of the aircraft profiles (list_aircraft_profiles); ' +
+        'null: stop checking',
     ),
   legs: z
     .array(

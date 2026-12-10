@@ -46,6 +46,11 @@ export interface AircraftPerformance {
 export interface AircraftProfile extends AircraftPerformance {
   readonly id: string;
   readonly updatedAt: string;
+  /**
+   * Read from the pilot's folder of `.lnmperf` files: it changes with its
+   * file, and is not kept or removed here.
+   */
+  readonly fromFolder?: true | undefined;
 }
 
 /** What a ferry plan needs at least; anything else only refines it. */

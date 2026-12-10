@@ -457,7 +457,9 @@
     "expandAll": "Expand all",
     "continue": "Continue",
     "continueLeg": "Leg {{number}} of {{count}}: {{from}} → {{to}}",
-    "continueFlown": "{{flown}} of {{count}} legs flown"
+    "continueFlown": "{{flown}} of {{count}} legs flown",
+    "lnmAircraftProfile": "Aircraft profile",
+    "lnmAircraftPick": "— pick a profile —"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",
@@ -1348,7 +1350,11 @@
     "summary": "{{type}} · usable {{fuel}} · cruise {{speed}} kt at {{flow}}/h",
     "unknown": "?",
     "missing": "A ferry plan still needs: {{values}}",
-    "fromFile": "from {{file}}"
+    "fromFile": "from {{file}}",
+    "fromFolder": "from the profile folder",
+    "unreadable": "{{count}} files of the profile folder could not be read.",
+    "folderHint": "Set a folder of .lnmperf files in Settings to have all of them here at once.",
+    "copy": "Edit a copy"
   },
   "ferryBriefing": {
     "title": "Ferry Flight Briefing",
@@ -1491,5 +1497,17 @@
     "start": "Start",
     "startFinish": "Start / finish",
     "footer": "{{count}} legs · flight plans, booklet and tracking in X-Plane Tour Generator"
+  },
+  "paths": {
+    "title": "Where your files are",
+    "logbook": "X-Plane logbook: a file or a folder",
+    "logbookHint": "Empty: the logbooks in X-Plane’s Output/logbooks folder. Give a path when you keep the logbook elsewhere, for example a backup copy.",
+    "logbookReading": "Reading {{path}}: {{count}} logbook files.",
+    "logbookNone": "No logbook is read: X-Plane was not found and no path is given.",
+    "profiles": "Folder of aircraft profiles (Little Navmap .lnmperf)",
+    "profilesHint": "Every .lnmperf file in it and its subfolders is an aircraft profile, read again as the file changes.",
+    "profilesMissing": "There is no such folder.",
+    "save": "Save paths",
+    "failed": "Could not save the paths."
   }
 }

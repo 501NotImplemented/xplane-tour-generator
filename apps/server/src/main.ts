@@ -13,7 +13,7 @@
  * only "Quit" in the tray (or a termination signal) stops it.
  */
 import { randomBytes, randomUUID } from 'node:crypto';
-import { mkdir, readFile } from 'node:fs/promises';
+import { mkdir, readFile, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import os from 'node:os';
 import {
@@ -72,6 +72,7 @@ import {
   openFile,
   resolveAppDirectories,
   XPlaneLogbookReader,
+  logbookFiles,
 } from '@xtour/platform';
 import { bookletPrinter } from './booklet-printer';
 import { CompanionPairing } from './companion/companion-pairing';
@@ -258,7 +259,10 @@ async function main(): Promise<void> {
     now: () => new Date(),
   });
   await xplaneService.refreshPluginState();
-  const logbookReader = new XPlaneLogbookReader(() => installationPath);
+  const logbookReader = new XPlaneLogbookReader(
+    () => installationPath,
+    () => settings.paths.logbook,
+  );
   const navdata = new NavdataService({
     xplaneRoot: () => installationPath,
     indexFile: path.join(directories.data, FileName.approachIndex),
@@ -430,7 +434,10 @@ async function main(): Promise<void> {
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
-    aircraftProfiles: new AircraftProfileLibrary(directories.data),
+    aircraftProfiles: new AircraftProfileLibrary(
+      directories.data,
+      () => settings.paths.aircraftProfiles,
+    ),
     timetables: new TimetableLibrary(directories.data),
     ferryText: {
       locales: () => locales.summaries().map((entry) => entry.locale),
@@ -502,6 +509,27 @@ async function main(): Promise<void> {
       set: async (weights) => {
         settings = { ...settings, generator: { ...settings.generator, scoreWeights: weights } };
         await settingsStore.save(settings);
+      },
+    },
+    paths: {
+      settings: async () => {
+        const logbookRead = logbookReader.where();
+        const folder = settings.paths.aircraftProfiles;
+        return {
+          ...settings.paths,
+          logbookRead,
+          logbookFiles: logbookRead === null ? 0 : (await logbookFiles(logbookRead)).length,
+          aircraftProfilesFound:
+            folder !== null && (await stat(folder).catch(() => null))?.isDirectory() === true,
+        };
+      },
+      set: async (paths) => {
+        settings = { ...settings, paths };
+        await settingsStore.save(settings);
+        // The flights match the logbook again with the new file.
+        await flightService.matchLogbook().catch((error: unknown) => {
+          logger.warn({ err: error }, 'logbook matching failed');
+        });
       },
     },
     sources: {

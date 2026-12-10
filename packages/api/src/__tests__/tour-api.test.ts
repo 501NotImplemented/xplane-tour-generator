@@ -1,3 +1,4 @@
+import { AircraftProfileLibrary } from '../aircraft-profile-library';
 import { afterEach, describe, expect, it } from 'vitest';
 import { strFromU8, strToU8, unzipSync } from 'fflate';
 import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
@@ -437,6 +438,48 @@ describe('tour API', () => {
     );
     await expect(
       api.updateTour(UpdateTourInput.parse({ id: tour.id, aircraftPerformance: 'littleNavmap' })),
+    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
+  });
+
+  it("checks a tour's runways against one of the pilot's aircraft profiles", async () => {
+    const profiles = new AircraftProfileLibrary(await mkdtemp(path.join(os.tmpdir(), 'xtour-p-')));
+    const api = new TourApi({
+      airports: source,
+      tours: new TourLibrary(path.join(await mkdtemp(path.join(os.tmpdir(), 'xtour-t-'))), 'test'),
+      aircraftProfiles: profiles,
+      now: () => now,
+    });
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Loop', request: generated.request, rank: 1 }),
+    );
+    const saved = await api.saveAircraftProfile({
+      profile: {
+        name: 'Skyhawk',
+        aircraftType: 'C172',
+        source: 'manual',
+        fileName: null,
+        fuelUnit: 'gal',
+        jetFuel: false,
+        usableFuel: 53,
+        taxiFuel: null,
+        cruise: { speedKts: 115, fuelFlowPerHour: 9 },
+        climb: { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null },
+        descent: { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null },
+        minRunwayFeet: 1500,
+      },
+    });
+    const { tour: checked } = await api.updateTour(
+      UpdateTourInput.parse({ id: tour.id, aircraftPerformance: { profileId: saved.id } }),
+    );
+    expect(checked.aircraft.performance).toMatchObject({ name: 'Skyhawk', cruiseKts: 115 });
+    await expect(
+      api.updateTour(
+        UpdateTourInput.parse({
+          id: tour.id,
+          aircraftPerformance: { profileId: '00000000-0000-4000-8000-000000000999' },
+        }),
+      ),
     ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
   });
 

@@ -45,4 +45,27 @@ ${Line}
     expect((await new XPlaneLogbookReader(() => null).read()).entries).toEqual([]);
     expect((await new XPlaneLogbookReader(() => root).read()).entries).toEqual([]);
   });
+
+  it('reads the logbook file or folder the pilot named, outside X-Plane', async () => {
+    const file = path.join(root, 'backup', 'My logbook.txt');
+    await mkdir(path.dirname(file), { recursive: true });
+    await writeFile(file, `${Line}\n`);
+    const fromFile = new XPlaneLogbookReader(
+      () => null,
+      () => file,
+    );
+    expect(fromFile.where()).toBe(file);
+    expect((await fromFile.read()).entries.map((entry) => entry.to)).toEqual(['EDFM']);
+    const fromFolder = new XPlaneLogbookReader(
+      () => root,
+      () => path.dirname(file),
+    );
+    expect((await fromFolder.read()).entries).toHaveLength(1);
+    expect(
+      new XPlaneLogbookReader(
+        () => root,
+        () => ' ',
+      ).where(),
+    ).toBe(path.join(root, ...LogbookFolder));
+  });
 });

@@ -479,7 +479,9 @@
     "expandAll": "Розгорнути все",
     "continue": "Продовжити",
     "continueLeg": "Етап {{number}} з {{count}}: {{from}} → {{to}}",
-    "continueFlown": "Пройдено {{flown}} з {{count}} етапів"
+    "continueFlown": "Пройдено {{flown}} з {{count}} етапів",
+    "lnmAircraftProfile": "Профіль літака",
+    "lnmAircraftPick": "— виберіть профіль —"
   },
   "recorder": {
     "idle": "Запис: готовий; почнеться, щойно повітряне судно рушить.",
@@ -1404,7 +1406,11 @@
     "summary": "{{type}} · доступно {{fuel}} · крейсер {{speed}} вуз. при {{flow}}/год",
     "unknown": "?",
     "missing": "Для перегону ще бракує: {{values}}",
-    "fromFile": "з {{file}}"
+    "fromFile": "з {{file}}",
+    "fromFolder": "з папки профілів",
+    "unreadable": "Не вдалося прочитати файлів із папки профілів: {{count}}.",
+    "folderHint": "Укажіть у налаштуваннях папку з файлами .lnmperf, щоб усі вони були тут одразу.",
+    "copy": "Змінити копію"
   },
   "ferryBriefing": {
     "title": "Брифінг перегону",
@@ -1547,5 +1553,17 @@
     "start": "Старт",
     "startFinish": "Старт / фініш",
     "footer": "{{count}} етапів · плани польоту, буклет і відстеження в X-Plane Tour Generator"
+  },
+  "paths": {
+    "title": "Де лежать ваші файли",
+    "logbook": "Логбук X-Plane: файл або папка",
+    "logbookHint": "Порожньо — логбуки з теки Output/logbooks у X-Plane. Вкажіть шлях, якщо логбук лежить деінде, наприклад резервна копія.",
+    "logbookReading": "Читається {{path}}: файлів логбука — {{count}}.",
+    "logbookNone": "Логбук не читається: X-Plane не знайдено, шлях не вказано.",
+    "profiles": "Папка профілів літаків (Little Navmap .lnmperf)",
+    "profilesHint": "Кожен файл .lnmperf у ній і в підпапках стає профілем літака й перечитується, коли файл змінюється.",
+    "profilesMissing": "Такої папки немає.",
+    "save": "Зберегти шляхи",
+    "failed": "Не вдалося зберегти шляхи."
   }
 }

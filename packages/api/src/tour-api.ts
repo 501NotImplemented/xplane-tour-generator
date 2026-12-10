@@ -1103,7 +1103,13 @@ export class TourApi {
         aircraft:
           input.aircraftPerformance === null
             ? aircraft
-            : { ...aircraft, performance: await this.littleNavmapAircraft() },
+            : {
+                ...aircraft,
+                performance:
+                  input.aircraftPerformance === 'littleNavmap'
+                    ? await this.littleNavmapAircraft()
+                    : await this.profileAircraft(input.aircraftPerformance.profileId),
+              },
       };
     }
     const aircraftChanged =
@@ -1130,6 +1136,15 @@ export class TourApi {
   }
 
   /** The aircraft Little Navmap has open, as a tour keeps it. */
+  /** One of the pilot's aircraft profiles, as a tour checks its runways against it. */
+  private async profileAircraft(id: string): Promise<TourAircraftPerformance> {
+    const profile = await this.profileLibrary().get(id);
+    if (profile === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${id}.`);
+    }
+    return tourAircraftPerformance(profile, this.now());
+  }
+
   private async littleNavmapAircraft(): Promise<TourAircraftPerformance> {
     const performance = await this.options.littleNavmapPerformance?.();
     if (performance === undefined) {
@@ -1998,21 +2013,29 @@ export class TourApi {
   /** The pilot's aircraft profiles, each with what a ferry plan still lacks. */
   async listAircraftProfiles(): Promise<{
     readonly profiles: readonly (AircraftProfile & { readonly missing: RequiredPerformance[] })[];
+    /** Files of the pilot's profile folder that are not Little Navmap performance files. */
+    readonly unreadable: number;
   }> {
-    const profiles = await this.profileLibrary().list();
+    const library = this.profileLibrary();
+    const profiles = await library.list();
+    const { unreadable } = await library.fromFolder();
     return {
       profiles: profiles.map((profile) => ({ ...profile, missing: missingPerformance(profile) })),
+      unreadable,
     };
   }
 
   async saveAircraftProfile(input: SaveAircraftProfileInput): Promise<AircraftProfile> {
     const library = this.profileLibrary();
-    if (input.id !== undefined && (await library.get(input.id)) === undefined) {
+    const existing = input.id === undefined ? undefined : await library.get(input.id);
+    if (input.id !== undefined && existing === undefined) {
       throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${input.id}.`);
     }
+    // A profile of the pilot's folder follows its file: a change is a copy kept here.
+    const keep = existing === undefined || existing.fromFolder === true ? undefined : input.id;
     const profile: AircraftProfile = {
       ...input.profile,
-      id: input.id ?? this.newId(),
+      id: keep ?? this.newId(),
       updatedAt: this.now().toISOString(),
     };
     await library.save(profile);

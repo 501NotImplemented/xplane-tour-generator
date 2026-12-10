@@ -27,6 +27,8 @@ export const ApiPath = {
   catalogInstall: '/api/catalog/install',
   catalogPreview: '/api/catalog/preview',
   settingsOpenAipKey: '/api/settings/sources/openaip-key',
+  /** Where the logbook and the aircraft profiles are read from. */
+  settingsPaths: '/api/settings/paths',
   i18nLocales: '/api/i18n/locales',
   i18nResources: '/api/i18n/resources/:locale/:namespace',
   i18nReload: '/api/i18n/reload',
@@ -193,6 +195,20 @@ export function airportAboutPath(ident: string): string {
 /** Path of a country's or region's outline. */
 export function areaOutlinePath(code: string): string {
   return ApiPath.areaOutline.replace(':code', encodeURIComponent(code));
+}
+
+/** Files the app reads where the pilot keeps them (`ApiPath.settingsPaths`). */
+export interface PathSettings {
+  /** The logbook file or folder the pilot chose; null: X-Plane's own. */
+  readonly logbook: string | null;
+  /** The folder of `.lnmperf` files; null: none. */
+  readonly aircraftProfiles: string | null;
+  /** What is read now: the chosen logbook, else X-Plane's Output/logbooks. */
+  readonly logbookRead: string | null;
+  /** Logbook files found there. */
+  readonly logbookFiles: number;
+  /** Whether the profile folder is there. */
+  readonly aircraftProfilesFound: boolean;
 }
 
 /** Which outside sources the user has set up (`ApiPath.settingsSources`). */

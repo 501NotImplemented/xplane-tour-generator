@@ -36,13 +36,17 @@ const MissingKeys: Readonly<Record<RequiredPerformance, CommonKey>> = {
 export function AircraftProfilesCard({ onChanged }: { readonly onChanged?: () => void }) {
   const { t } = useTranslation();
   const [profiles, setProfiles] = useState<readonly ListedProfile[]>();
+  const [unreadable, setUnreadable] = useState(0);
   const [editing, setEditing] = useState<{ id?: string; draft: ProfileDraft }>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
 
   const reload = () =>
     api.aircraftProfiles().then(
-      (answer) => setProfiles(answer.profiles),
+      (answer) => {
+        setProfiles(answer.profiles);
+        setUnreadable(answer.unreadable);
+      },
       (failure: unknown) => setError(errorText(failure, t)),
     );
   useEffect(() => {
@@ -93,6 +97,9 @@ export function AircraftProfilesCard({ onChanged }: { readonly onChanged?: () =>
                 {t(CommonKey.profilesFromFile, { file: profile.fileName })}
               </span>
             )}
+            {profile.fromFolder === true && (
+              <span className="muted"> · {t(CommonKey.profilesFromFolder)}</span>
+            )}
             <div className="muted">{summary(profile, t)}</div>
             {profile.missing.length > 0 && (
               <div className="warning-text">
@@ -104,17 +111,29 @@ export function AircraftProfilesCard({ onChanged }: { readonly onChanged?: () =>
             <button
               type="button"
               disabled={busy}
-              onClick={() => setEditing({ id: profile.id, draft: profileDraft(profile) })}
+              onClick={() =>
+                // A folder's profile follows its file: changes make a copy kept here.
+                setEditing(
+                  profile.fromFolder === true
+                    ? { draft: profileDraft(profile) }
+                    : { id: profile.id, draft: profileDraft(profile) },
+                )
+              }
             >
-              {t(CommonKey.profilesEdit)}
-            </button>{' '}
-            <button
-              type="button"
-              disabled={busy}
-              onClick={() => void run(() => api.removeAircraftProfile(profile.id))}
-            >
-              {t(CommonKey.profilesRemove)}
+              {t(profile.fromFolder === true ? CommonKey.profilesCopy : CommonKey.profilesEdit)}
             </button>
+            {profile.fromFolder !== true && (
+              <>
+                {' '}
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() => void run(() => api.removeAircraftProfile(profile.id))}
+                >
+                  {t(CommonKey.profilesRemove)}
+                </button>
+              </>
+            )}
           </li>
         ))}
       </ul>
@@ -134,6 +153,10 @@ export function AircraftProfilesCard({ onChanged }: { readonly onChanged?: () =>
         </label>
       </p>
       <p className="muted small">{t(CommonKey.profilesImportHint)}</p>
+      <p className="muted small">{t(CommonKey.profilesFolderHint)}</p>
+      {unreadable > 0 && (
+        <p className="warning-text">{t(CommonKey.profilesUnreadable, { count: unreadable })}</p>
+      )}
       {editing === undefined ? (
         <p>
           <button
