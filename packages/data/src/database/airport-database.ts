@@ -58,6 +58,16 @@ const SummaryColumns = `a.ident, a.kind, a.name, a.latitude, a.longitude, a.icao
 const SummaryJoins = `LEFT JOIN ourairports o ON o.id = a.ourairports_id
   LEFT JOIN countries c ON c.code = a.iso_country`;
 
+/**
+ * Size counts in the text search: "Kyiv" brings up Boryspil and Zhuliany
+ * before the city's helipads and the oblast's strips, whose names match
+ * as well or better. bm25 is lower for a better match, so the bonus is
+ * taken off; a big enough bonus to lift an airliner airport over a few
+ * words more, not over a match on its code (codes weigh ten times).
+ */
+const SearchSizeBonus = `(CASE o.type WHEN 'large_airport' THEN 8 WHEN 'medium_airport' THEN 5
+  ELSE 0 END + CASE WHEN coalesce(o.scheduled_service, 0) = 1 THEN 3 ELSE 0 END)`;
+
 const MetadataKey = { ourAirportsSnapshot: 'ourairports.snapshot' } as const;
 
 export class AirportDatabase {
@@ -147,7 +157,7 @@ export class AirportDatabase {
         `SELECT ${SummaryColumns} FROM airport_search s
          JOIN airports a ON a.id = s.rowid ${SummaryJoins}
          WHERE airport_search MATCH ? AND a.effective = 1 ${filter.sql}
-         ORDER BY a.closed, bm25(airport_search, 10.0, 1.0)
+         ORDER BY a.closed, bm25(airport_search, 10.0, 1.0) - ${SearchSizeBonus}
          LIMIT ?`,
       )
       .all(match, ...filter.params, limit) as unknown as SummaryRow[];
