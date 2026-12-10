@@ -175,6 +175,13 @@ export interface HttpServerServices {
       readonly logbook: string | null;
       readonly aircraftProfiles: string | null;
     }) => Promise<void>;
+    /** Shows the Windows dialog; null: closed without a pick. */
+    readonly pick: (request: {
+      readonly kind: 'file' | 'folder';
+      readonly title: string;
+      readonly initial: string | null;
+      readonly filter?: string;
+    }) => Promise<string | null>;
   };
   /** The user's keys of outside sources; absent: not offered. */
   readonly sources?: {
@@ -225,6 +232,13 @@ const ScoreWeightsBody = z.object({
 const MaxPathLength = 32_767;
 const PathValue = z.string().trim().max(MaxPathLength).nullable();
 const PathsBody = z.object({ logbook: PathValue, aircraftProfiles: PathValue });
+const MaxDialogText = 200;
+const PickPathBody = z.object({
+  kind: z.enum(['file', 'folder']),
+  title: z.string().trim().min(1).max(MaxDialogText),
+  initial: PathValue,
+  filter: z.string().max(MaxDialogText).optional(),
+});
 const OpenAipKeyBody = z.object({
   key: z
     .string()
@@ -479,6 +493,20 @@ export async function createHttpServer(services: HttpServerServices) {
       aircraftProfiles: blank(body.data.aircraftProfiles),
     });
     return services.paths.settings();
+  });
+
+  app.post(ApiPath.settingsPickPath, async (request, reply) => {
+    const body = PickPathBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not a request' });
+    if (services.paths === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    const { filter, ...rest } = body.data;
+    const path = await services.paths.pick({
+      ...rest,
+      initial: rest.initial === '' ? null : rest.initial,
+      ...(filter === undefined ? {} : { filter }),
+    });
+    return { path };
   });
 
   app.put(ApiPath.settingsOpenAipKey, async (request, reply) => {

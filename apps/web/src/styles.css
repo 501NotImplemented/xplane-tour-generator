@@ -577,17 +577,24 @@ input[type='checkbox'] {
   width: 100%;
 }
 
-/* Paths the pilot sets: a wide field under each name, its hint below. */
+/* Paths the pilot sets: the name, then the field with its pick buttons, the hint below. */
 .settings-paths label {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  max-width: 640px;
-  margin-top: 8px;
+  display: block;
+  margin-top: 10px;
 }
 
-.settings-paths input {
-  width: 100%;
+.settings-paths .path-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  max-width: 720px;
+  margin-top: 4px;
+}
+
+.settings-paths .path-row input {
+  flex: 1 1 260px;
+  min-width: 0;
 }
 
 /* One row per part of the route score: name, slider, value. */

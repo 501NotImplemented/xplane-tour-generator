@@ -1510,7 +1510,14 @@
     "profilesHint": "Every .lnmperf file in it and its subfolders is an aircraft profile, read again as the file changes.",
     "profilesMissing": "There is no such folder.",
     "save": "Save paths",
-    "failed": "Could not save the paths."
+    "failed": "Could not save the paths.",
+    "pickFile": "Choose a file…",
+    "pickFolder": "Choose a folder…",
+    "pickLogbook": "X-Plane's logbook",
+    "pickProfiles": "Folder of aircraft profiles",
+    "logbookFilter": "X-Plane logbook (*.txt)|*.txt|All files|*.*",
+    "pickFailed": "The dialog could not be opened.",
+    "default": "Use X-Plane’s"
   },
   "logbook": {
     "views": "Logbook pages",

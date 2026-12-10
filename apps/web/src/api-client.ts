@@ -491,6 +491,14 @@ export const api = {
   /** Where the logbook and the aircraft profiles are read from. */
   pathSettings: (): Promise<PathSettings> => send('GET', ApiPath.settingsPaths),
 
+  /** The Windows dialog, shown by the app; null: closed without a pick. */
+  pickPath: (request: {
+    kind: 'file' | 'folder';
+    title: string;
+    initial: string | null;
+    filter?: string;
+  }): Promise<{ path: string | null }> => send('POST', ApiPath.settingsPickPath, request),
+
   setPaths: (paths: {
     logbook: string | null;
     aircraftProfiles: string | null;

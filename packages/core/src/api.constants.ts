@@ -29,6 +29,8 @@ export const ApiPath = {
   settingsOpenAipKey: '/api/settings/sources/openaip-key',
   /** Where the logbook and the aircraft profiles are read from. */
   settingsPaths: '/api/settings/paths',
+  /** POST: the Windows dialog to pick a file or folder; answers the path picked. */
+  settingsPickPath: '/api/settings/paths/pick',
   i18nLocales: '/api/i18n/locales',
   i18nResources: '/api/i18n/resources/:locale/:namespace',
   i18nReload: '/api/i18n/reload',
