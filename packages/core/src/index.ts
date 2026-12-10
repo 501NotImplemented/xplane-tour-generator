@@ -96,3 +96,5 @@ export * from './timetable/timetable-csv';
 export * from './timetable/timetable-schedule';
 export * from './timetable/timetable-sources';
 export * from './award/tour-award';
+export * from './cycling/cycling-race';
+export * from './cycling/cycling-editions';

@@ -19,6 +19,8 @@ import {
   type AirportDetail,
   type AirportSummary,
   type GeneratorAirport,
+  CyclingRace,
+  type CyclingEdition,
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
 import {
@@ -2284,5 +2286,69 @@ describe('airline routes', () => {
         AirlineNetworkInput.parse({ code: 'GRD', aircraftClass: AircraftClassId.lightPiston }),
       ),
     ).rejects.toMatchObject({ code: ApiErrorCode.noAirlineData });
+  });
+});
+
+describe('cycling race tours', () => {
+  it('makes a tour of a race edition, with transfers and climbs', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const pool = source.generatorPool();
+    const [first, second, third] = pool;
+    if (first === undefined || second === undefined || third === undefined) throw new Error('pool');
+    const at = (airport: GeneratorAirport, name: string) => ({
+      name,
+      qid: 'Q1',
+      latitude: airport.latitude,
+      longitude: airport.longitude,
+    });
+    const edition: CyclingEdition = {
+      id: 'test-race-2027',
+      race: CyclingRace.giro,
+      year: 2027,
+      sources: [{ name: 'Organiser', url: 'https://example.org/', checkedOn: '2026-12-10' }],
+      restDays: [],
+      stages: [
+        {
+          number: 1,
+          date: '2027-05-08',
+          start: at(first, 'Uno'),
+          finish: at(second, 'Due'),
+          kind: 'flat',
+          km: 150,
+          climbs: [
+            {
+              ...at(second, 'Passo'),
+              category: '1',
+              elevationMeters: 1500,
+            },
+          ],
+        },
+        {
+          number: 2,
+          date: '2027-05-09',
+          start: at(third, 'Tre'),
+          finish: at(first, 'Uno'),
+          kind: null,
+          km: null,
+          climbs: [],
+        },
+      ],
+    };
+    const api = new TourApi({ airports: source, tours: library, cyclingEditions: [edition] });
+    expect(api.listCyclingEditions().editions.map((entry) => entry.raceName)).toEqual([
+      "Giro d'Italia",
+    ]);
+    const input = { edition: edition.id, aircraftClass: AircraftClassId.lightPiston };
+    const preview = api.previewCyclingTour(input);
+    expect(preview.legs.map((leg) => leg.stage)).toEqual([1, null, 2]);
+    const { tour } = await api.createCyclingTour(input);
+    expect(tour.name).toBe("Giro d'Italia 2027");
+    expect(tour.legs[1]?.positioning).toBe(true);
+    expect(tour.legs[0]?.waypoints[0]?.name).toBe('Passo (1500 m)');
+    expect(tour.legs[0]?.booklet?.en).toContain('Stage 1');
+    await expect(api.createCyclingTour({ ...input, edition: 'none' })).rejects.toBeInstanceOf(
+      ApiError,
+    );
   });
 });

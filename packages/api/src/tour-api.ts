@@ -27,6 +27,14 @@ import {
   candidateWeather,
   type CandidateWeather,
   type PilotStatistics,
+  CyclingEditions,
+  CyclingRaceNames,
+  planCyclingEdition,
+  stageTitle,
+  type CyclingEdition,
+  type CyclingPlan,
+  type CyclingRace,
+  type CyclingStage,
   type TourAward,
   withNewAwards,
   type MetarReports,
@@ -194,7 +202,7 @@ import type {
   AircraftProfileIdInput,
 } from './api-inputs';
 import type { MetarAirport } from './metar';
-import type { ImportPlanFolderInput, PreviewPlanFolderInput } from './api-inputs';
+import type { CyclingTourInput, ImportPlanFolderInput, PreviewPlanFolderInput } from './api-inputs';
 import {
   flownPlans,
   planFolderTour,
@@ -340,6 +348,8 @@ export interface TourApiOptions {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft performance profiles (ferry flights). */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  /** Cycling race editions; absent: the ones the app ships. */
+  readonly cyclingEditions?: readonly CyclingEdition[];
   /** The pilot's tour awards; absent: not offered. */
   readonly awards?: AwardLibrary;
   /** The pilot's timetables, read from pictures; absent: not offered. */
@@ -523,6 +533,69 @@ export type ImportedPlans = Omit<ImportLnmplnInput, 'plans' | 'splitAtAirports'>
 export interface ImportPlansResult {
   readonly tour: Tour;
   readonly warnings: readonly ImportWarning[];
+}
+
+export interface CyclingEditionSummary {
+  readonly id: string;
+  readonly race: CyclingRace;
+  readonly raceName: string;
+  readonly year: number;
+  readonly stages: readonly {
+    readonly number: number;
+    readonly date: string;
+    readonly start: string;
+    readonly finish: string;
+    readonly kind: string | null;
+    readonly km: number | null;
+    readonly climbs: readonly string[];
+  }[];
+  readonly restDays: readonly string[];
+  readonly sources: CyclingEdition['sources'];
+}
+
+export interface CyclingPreviewAirport {
+  readonly ident: string;
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+}
+
+export interface CyclingTourPreview extends WithProvenance {
+  readonly edition: string;
+  readonly legs: readonly {
+    readonly from: CyclingPreviewAirport;
+    readonly to: CyclingPreviewAirport;
+    /** null: a transfer between stages. */
+    readonly stage: number | null;
+    readonly title: string | null;
+    readonly climbs: readonly {
+      readonly name: string;
+      readonly latitude: number;
+      readonly longitude: number;
+    }[];
+    readonly distanceNm: number;
+  }[];
+  readonly skipped: CyclingPlan['skipped'];
+  readonly circuits: readonly number[];
+}
+
+/** A stage's briefing: the stage, its kind and length, the climbs to pass. */
+function stageBriefing(stage: CyclingStage): string {
+  const facts = [stage.kind, stage.km === null ? null : `${stage.km} km`].filter(
+    (fact) => fact !== null,
+  );
+  const lines = [`**${stageTitle(stage)}**${facts.length === 0 ? '' : ` (${facts.join(', ')})`}`];
+  if (stage.climbs.length > 0) {
+    lines.push(
+      '',
+      'Climbs to fly over:',
+      ...stage.climbs.map(
+        (climb) =>
+          `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${climb.category === 'summit' ? ' (summit finish)' : ` (category ${climb.category})`}`,
+      ),
+    );
+  }
+  return lines.join('\n');
 }
 
 export interface ExportFmsResult {
@@ -1684,6 +1757,153 @@ export class TourApi {
           }),
     };
     return { tour, warnings };
+  }
+
+  // --- cycling grand tour routes (plan, section 22) ---------------------------
+
+  private editions(): readonly CyclingEdition[] {
+    return this.options.cyclingEditions ?? CyclingEditions;
+  }
+
+  /** The race editions known, each with its source; none is guessed. */
+  listCyclingEditions(): { editions: CyclingEditionSummary[] } & WithProvenance {
+    return {
+      editions: this.editions().map((edition) => ({
+        id: edition.id,
+        race: edition.race,
+        raceName: CyclingRaceNames[edition.race],
+        year: edition.year,
+        stages: edition.stages.map((stage) => ({
+          number: stage.number,
+          date: stage.date,
+          start: stage.start.name,
+          finish: stage.finish.name,
+          kind: stage.kind,
+          km: stage.km,
+          climbs: stage.climbs.map((climb) => climb.name),
+        })),
+        restDays: edition.restDays,
+        sources: edition.sources,
+      })),
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: [
+          ...new Set(this.editions().flatMap((edition) => edition.sources.map((s) => s.url))),
+          'Wikidata (places of towns and climbs, CC0)',
+        ],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /** The legs a race edition gives for an aircraft class; nothing is saved. */
+  previewCyclingTour(input: CyclingTourInput): CyclingTourPreview {
+    const { edition, plan } = this.cyclingPlan(input);
+    const pool = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const stages = new Map(edition.stages.map((stage) => [stage.number, stage]));
+    const place = (ident: string) => {
+      const airport = pool.get(ident);
+      return {
+        ident,
+        name: airport?.name ?? ident,
+        latitude: airport?.latitude ?? 0,
+        longitude: airport?.longitude ?? 0,
+      };
+    };
+    return {
+      edition: edition.id,
+      legs: plan.legs.map((leg) => {
+        const stage = leg.stage === null ? undefined : stages.get(leg.stage);
+        const from = place(leg.from);
+        const to = place(leg.to);
+        return {
+          from,
+          to,
+          stage: leg.stage,
+          title: stage === undefined ? null : stageTitle(stage),
+          climbs: leg.waypoints.map((waypoint) => ({
+            name: waypoint.name ?? '',
+            latitude: waypoint.latitude,
+            longitude: waypoint.longitude,
+          })),
+          distanceNm: Math.round(greatCircleDistanceNm(from, to)),
+        };
+      }),
+      skipped: plan.skipped,
+      circuits: plan.circuits,
+      provenance: this.calculated(),
+    };
+  }
+
+  /** A tour of a race edition's stages, saved to the library. */
+  async createCyclingTour(input: CyclingTourInput): Promise<TourResult> {
+    const { edition, plan } = this.cyclingPlan(input);
+    if (plan.legs.length === 0) {
+      throw new ApiError(
+        ApiErrorCode.badEdit,
+        'No stage has an airport for this aircraft near its start and finish.',
+      );
+    }
+    const aircraft = AircraftClasses[input.aircraftClass];
+    const raceName = `${CyclingRaceNames[edition.race]} ${edition.year}`;
+    const stages = new Map(edition.stages.map((stage) => [stage.number, stage]));
+    const route = [plan.legs[0]?.from ?? '', ...plan.legs.map((leg) => leg.to)];
+    const source = edition.sources[0];
+    const description = [
+      `The stages of the ${raceName}, one leg from the airport nearest each stage's start to the one nearest its finish, with the stage's climbs as points to pass.`,
+      source === undefined
+        ? ''
+        : `Stages: ${source.name} (${source.url}), read on ${source.checkedOn}. Towns and climbs placed from Wikidata.`,
+      edition.restDays.length === 0 ? '' : `Rest days: ${edition.restDays.join(', ')}.`,
+    ]
+      .filter((line) => line !== '')
+      .join('\n\n');
+    const skeleton = this.skeletonTour({
+      name: cleanText(input.name ?? raceName),
+      aircraft,
+      rules: defaultRules(aircraft.visualRules),
+      plannedAt: input.plannedAt ?? this.now().toISOString(),
+      source: TourSource.generator,
+      tags: ['cycling', edition.race],
+      description,
+    });
+    const routed = this.reroute(skeleton, route, {
+      added: route,
+      paths: plan.legs.map((leg) => leg.waypoints),
+    });
+    const tour: Tour = {
+      ...routed,
+      version: TourFormat.firstVersion,
+      legs: routed.legs.map((leg, index) => {
+        const planned = plan.legs[index];
+        const stage =
+          planned?.stage === null || planned === undefined ? undefined : stages.get(planned.stage);
+        return {
+          ...leg,
+          waypoints: planned?.waypoints ?? [],
+          ...(planned?.stage === null ? { positioning: true } : {}),
+          ...(stage === undefined ? {} : { booklet: { en: stageBriefing(stage) } }),
+        };
+      }),
+    };
+    await this.library().create(tour);
+    return { tour: (await this.library().get(tour.id)) ?? tour };
+  }
+
+  private cyclingPlan(input: CyclingTourInput): { edition: CyclingEdition; plan: CyclingPlan } {
+    const edition = this.editions().find((entry) => entry.id === input.edition);
+    if (edition === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No race edition ${input.edition}.`);
+    }
+    const plan = planCyclingEdition(
+      edition,
+      this.options.airports.generatorPool(),
+      AircraftClasses[input.aircraftClass],
+      input.stages,
+    );
+    return { edition, plan };
   }
 
   // --- grand tours (plan, section 3.10) ---------------------------------------

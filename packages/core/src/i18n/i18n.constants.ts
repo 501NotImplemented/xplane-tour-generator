@@ -1552,6 +1552,21 @@ export const CommonKey = {
   awardsEvidenceTrack: 'awards.evidenceTrack',
   awardsEvidenceLogbook: 'awards.evidenceLogbook',
   awardsEvidenceMixed: 'awards.evidenceMixed',
+  shellCycling: 'shell.cycling',
+  cyclingTitle: 'cycling.title',
+  cyclingStages: 'cycling.stages',
+  cyclingSummary: 'cycling.summary',
+  cyclingIntro: 'cycling.intro',
+  cyclingNone: 'cycling.none',
+  cyclingEdition: 'cycling.edition',
+  cyclingSource: 'cycling.source',
+  cyclingPlaces: 'cycling.places',
+  cyclingStageLine: 'cycling.stageLine',
+  cyclingRestDays: 'cycling.restDays',
+  cyclingSkipped: 'cycling.skipped',
+  cyclingTransfer: 'cycling.transfer',
+  cyclingName: 'cycling.name',
+  cyclingSave: 'cycling.save',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

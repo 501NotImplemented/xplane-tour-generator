@@ -1147,3 +1147,22 @@ export const SaveFerryInput = PlanFerryInput.extend({
 });
 export type SaveFerryInput = z.output<typeof SaveFerryInput>;
 export type EventIdInput = z.output<typeof EventIdInput>;
+
+export const CyclingTourInput = z.object({
+  edition: z
+    .string()
+    .max(ApiLimit.maxTourNameLength)
+    .describe('Edition id from list_cycling_editions'),
+  aircraftClass: AircraftClass,
+  stages: z
+    .array(z.number().int().min(0).max(TourLimit.maxStops))
+    .max(TourLimit.maxStops)
+    .optional()
+    .describe('Stage numbers to fly; all when left out'),
+  name: TourName.optional().describe('Default: the race and year'),
+  plannedAt: z.iso
+    .datetime({ offset: true })
+    .optional()
+    .describe('ISO 8601 time of the first departure; default: now'),
+});
+export type CyclingTourInput = z.output<typeof CyclingTourInput>;

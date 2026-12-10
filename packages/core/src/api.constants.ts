@@ -83,6 +83,9 @@ export const ApiPath = {
   /** POST: a tour from Little Navmap plans. */
   tourImportLnmpln: '/api/tours/import-lnmpln',
   planFolderPreview: '/api/tours/plan-folder/preview',
+  cyclingEditions: '/api/cycling/editions',
+  cyclingPreview: '/api/cycling/preview',
+  cyclingTours: '/api/cycling/tours',
   planFolderImport: '/api/tours/plan-folder/import',
   grandTours: '/api/grand-tours',
   grandTourPreview: '/api/grand-tours/preview',

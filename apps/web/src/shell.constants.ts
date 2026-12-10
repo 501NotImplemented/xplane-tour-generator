@@ -31,6 +31,7 @@ export const PlanMode = {
   grand: 'grand',
   airline: 'airline',
   ferry: 'ferry',
+  cycling: 'cycling',
 } as const;
 export type PlanMode = (typeof PlanMode)[keyof typeof PlanMode];
 
@@ -39,6 +40,7 @@ export const PlanModeLabels: Readonly<Record<PlanMode, CommonKey>> = {
   [PlanMode.grand]: CommonKey.shellGrand,
   [PlanMode.airline]: CommonKey.shellAirlines,
   [PlanMode.ferry]: CommonKey.shellFerry,
+  [PlanMode.cycling]: CommonKey.shellCycling,
 };
 
 /** The pages of Tours: the tours, the grand tours, the catalogs to take from. */

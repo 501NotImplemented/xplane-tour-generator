@@ -1,0 +1,176 @@
+/**
+ * Cycling grand tour routes (plan, section 22, "Cycling grand tour
+ * routes"): a race edition's stages, each flown as a leg from the airport
+ * nearest the stage's start town to the one nearest its finish, with the
+ * stage's climbs as points to pass on the way. Stages come only from the
+ * organiser's route page (with the day it was read); towns and climbs are
+ * placed from Wikidata (CC0). Race names are plain references, never
+ * branding.
+ */
+import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
+import { fitsAircraft, isHub } from '../generator/airport-suitability';
+import type { AircraftClass } from '../generator/generator.constants';
+import type { GeneratorAirport } from '../generator/generator-types';
+import type { TourWaypoint } from '../tour/tour-types';
+
+export const CyclingRace = {
+  tourDeFrance: 'tour-de-france',
+  giro: 'giro-d-italia',
+  vuelta: 'vuelta-a-espana',
+} as const;
+export type CyclingRace = (typeof CyclingRace)[keyof typeof CyclingRace];
+
+/** The race as a plain name, for the tour's name and description. */
+export const CyclingRaceNames: Readonly<Record<CyclingRace, string>> = {
+  [CyclingRace.tourDeFrance]: 'Tour de France',
+  [CyclingRace.giro]: "Giro d'Italia",
+  [CyclingRace.vuelta]: 'Vuelta a España',
+};
+
+/** A town or a climb, placed by its Wikidata item. */
+export interface CyclingPlace extends GeoPoint {
+  readonly name: string;
+  /** Wikidata item: "Q90". */
+  readonly qid: string;
+}
+
+export interface CyclingClimb extends CyclingPlace {
+  /** As the organiser grades it: "HC", "1", "2"…; "summit" for a summit finish. */
+  readonly category: string;
+  readonly elevationMeters: number | null;
+}
+
+export interface CyclingStage {
+  /** 0: a prologue. */
+  readonly number: number;
+  readonly date: string;
+  readonly start: CyclingPlace;
+  readonly finish: CyclingPlace;
+  /** "flat", "mountain", "individual time trial"…, as the organiser says; null: not said. */
+  readonly kind: string | null;
+  readonly km: number | null;
+  readonly climbs: readonly CyclingClimb[];
+}
+
+export interface CyclingEdition {
+  /** "tour-de-france-2027". */
+  readonly id: string;
+  readonly race: CyclingRace;
+  readonly year: number;
+  readonly sources: readonly {
+    readonly name: string;
+    readonly url: string;
+    readonly checkedOn: string;
+  }[];
+  readonly stages: readonly CyclingStage[];
+  readonly restDays: readonly string[];
+}
+
+export const CyclingLimit = {
+  /** An airport for a town is looked for within this distance, NM. */
+  townAirportNm: 40,
+  /** An airport with installed scenery is taken over a nearer one within this much more, NM. */
+  sceneryBonusNm: 8,
+  /** A climb is passed within this distance, NM. */
+  climbRadiusNm: 2,
+} as const;
+
+const FeetPerMeter = 3.280_84;
+
+/** The airport for a town: the nearest one the aircraft can use, installed scenery preferred. */
+export function townAirport(
+  town: GeoPoint,
+  pool: readonly GeneratorAirport[],
+  aircraft: AircraftClass,
+): { airport: GeneratorAirport; distanceNm: number } | undefined {
+  let best: { airport: GeneratorAirport; distanceNm: number; rank: number } | undefined;
+  for (const airport of pool) {
+    if (airport.closed || airport.military || !fitsAircraft(airport, aircraft)) continue;
+    if (aircraft.avoidHubs && isHub(airport)) continue;
+    const distanceNm = greatCircleDistanceNm(town, airport);
+    if (distanceNm > CyclingLimit.townAirportNm) continue;
+    const rank = distanceNm - (airport.installedScenery ? CyclingLimit.sceneryBonusNm : 0);
+    if (best === undefined || rank < best.rank) best = { airport, distanceNm, rank };
+  }
+  return best === undefined ? undefined : { airport: best.airport, distanceNm: best.distanceNm };
+}
+
+/** A stage's climbs as points to pass, in the order the organiser lists them. */
+export function climbWaypoints(stage: CyclingStage): TourWaypoint[] {
+  return stage.climbs.map((climb) => ({
+    ident: null,
+    name:
+      climb.elevationMeters === null ? climb.name : `${climb.name} (${climb.elevationMeters} m)`,
+    latitude: climb.latitude,
+    longitude: climb.longitude,
+    radiusNm: CyclingLimit.climbRadiusNm,
+    ...(climb.elevationMeters === null
+      ? {}
+      : { elevationFeet: Math.round(climb.elevationMeters * FeetPerMeter) }),
+  }));
+}
+
+/** One planned leg: a stage, or a transfer between two stages. */
+export interface CyclingLeg {
+  readonly from: string;
+  readonly to: string;
+  /** The stage flown; null: a transfer from one stage's finish to the next's start. */
+  readonly stage: number | null;
+  readonly waypoints: readonly TourWaypoint[];
+}
+
+export interface CyclingPlan {
+  readonly legs: readonly CyclingLeg[];
+  /** Stages with no airport near the start or the finish, left out. */
+  readonly skipped: readonly { readonly stage: number; readonly town: string }[];
+  /** Stages whose start and finish share an airport (a time trial loop): flown as a circuit. */
+  readonly circuits: readonly number[];
+}
+
+/**
+ * The legs of an edition for an aircraft: each stage from the start
+ * town's airport to the finish town's, a transfer leg where the next
+ * stage starts elsewhere. `stages`: the stage numbers to fly; all when
+ * absent.
+ */
+export function planCyclingEdition(
+  edition: CyclingEdition,
+  pool: readonly GeneratorAirport[],
+  aircraft: AircraftClass,
+  stages?: readonly number[],
+): CyclingPlan {
+  const legs: CyclingLeg[] = [];
+  const skipped: { stage: number; town: string }[] = [];
+  const circuits: number[] = [];
+  const wanted = stages === undefined ? undefined : new Set(stages);
+  for (const stage of edition.stages) {
+    if (wanted !== undefined && !wanted.has(stage.number)) continue;
+    const start = townAirport(stage.start, pool, aircraft);
+    const finish = townAirport(stage.finish, pool, aircraft);
+    if (start === undefined || finish === undefined) {
+      skipped.push({
+        stage: stage.number,
+        town: start === undefined ? stage.start.name : stage.finish.name,
+      });
+      continue;
+    }
+    const last = legs.at(-1)?.to;
+    if (last !== undefined && last !== start.airport.ident) {
+      legs.push({ from: last, to: start.airport.ident, stage: null, waypoints: [] });
+    }
+    if (start.airport.ident === finish.airport.ident) circuits.push(stage.number);
+    legs.push({
+      from: start.airport.ident,
+      to: finish.airport.ident,
+      stage: stage.number,
+      waypoints: climbWaypoints(stage),
+    });
+  }
+  return { legs, skipped, circuits };
+}
+
+/** "Stage 5, 8 Jul: Lille – Arras": a leg's briefing line, in English. */
+export function stageTitle(stage: CyclingStage): string {
+  const label = stage.number === 0 ? 'Prologue' : `Stage ${stage.number}`;
+  return `${label}, ${stage.date}: ${stage.start.name} – ${stage.finish.name}`;
+}

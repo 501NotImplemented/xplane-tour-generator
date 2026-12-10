@@ -675,7 +675,8 @@
     "planModes": "What to plan",
     "toursViews": "Tours pages",
     "settingsViews": "Settings pages",
-    "settingsPaths": "Files"
+    "settingsPaths": "Files",
+    "cycling": "Cycling race"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -1703,5 +1704,23 @@
     "title_other": "Tour awards ({{count}})",
     "facts_one": "version {{version}}, finished {{day}}, {{count}} leg, {{nm}} NM",
     "facts_other": "version {{version}}, finished {{day}}, {{count}} legs, {{nm}} NM"
+  },
+  "cycling": {
+    "title": "Fly a cycling race",
+    "intro": "A cycling grand tour as a tour: each stage a leg from the airport nearest the start town to the one nearest the finish (installed scenery preferred), the stage's climbs as points to fly over. Transfers between stages are positioning legs. Only editions whose route the organiser has published.",
+    "none": "No race edition is known yet.",
+    "edition": "Race",
+    "source": "Stages as read on {{day}}:",
+    "places": "Towns and climbs placed from Wikidata.",
+    "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
+    "restDays": "Rest days: {{days}}.",
+    "skipped": "Left out, no airport for this aircraft near: {{stages}}.",
+    "transfer": "Transfer {{from}} → {{to}}",
+    "name": "Tour name",
+    "save": "Save as a tour",
+    "stages_one": "Stages: {{count}} of {{total}}",
+    "stages_other": "Stages: {{count}} of {{total}}",
+    "summary_one": "{{count}} stage leg and {{transfers}} transfers, {{nm}} NM.",
+    "summary_other": "{{count}} stage legs and {{transfers}} transfers, {{nm}} NM."
   }
 }

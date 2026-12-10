@@ -23,6 +23,7 @@ import {
   AddToSeriesInput,
   ApplySeriesRulesInput,
   PlanIfrRoutesInput,
+  CyclingTourInput,
   CreateSeriesInput,
   MoreSeriesInput,
   PreviewSeriesInput,
@@ -278,6 +279,23 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
     ),
   );
 
+  app.get(ApiPath.cyclingEditions, async () => api.listCyclingEditions());
+  app.post(
+    ApiPath.cyclingPreview,
+    handle(
+      CyclingTourInput,
+      (request) => request.body,
+      async (input) => api.previewCyclingTour(input),
+    ),
+  );
+  app.post(
+    ApiPath.cyclingTours,
+    handle(
+      CyclingTourInput,
+      (request) => request.body,
+      (input) => api.createCyclingTour(input),
+    ),
+  );
   app.post(
     ApiPath.planFolderPreview,
     { bodyLimit: PlansBodyLimit },
