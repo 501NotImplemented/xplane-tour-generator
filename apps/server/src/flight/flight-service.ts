@@ -33,7 +33,7 @@ import {
   visitedAirports,
   type FlightPlace,
   type FlightRecord,
-  type FlightSample,
+  type FlightSampleWithFailures,
   type FlightSummary,
   type LogbookEntry,
   type PilotHistory,
@@ -181,7 +181,7 @@ export class FlightService {
     };
   }
 
-  telemetry(sample: FlightSample): void {
+  telemetry(sample: FlightSampleWithFailures): void {
     if (!this.enabled) return;
     const before = this.recorder.state;
     const atMs = this.options.now().getTime();

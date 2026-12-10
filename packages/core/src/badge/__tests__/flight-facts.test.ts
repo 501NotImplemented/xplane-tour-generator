@@ -106,6 +106,99 @@ describe('factsOfFlight', () => {
   });
 });
 
+describe('factsOfFlight, with the badge telemetry', () => {
+  const touchdown = (at: number, extra: object = {}) => ({
+    kind: FlightEventKind.touchdown,
+    at,
+    sinkRateFpm: 50,
+    crosswindKnots: 12,
+    sunPitchDegrees: -12,
+    visibilitySm: 2,
+    precipitation: 0.6,
+    temperatureC: -22,
+    ...extra,
+  });
+
+  it('groups bounces into one landing and keeps each landing apart', () => {
+    const facts = factsOfFlight(
+      record({
+        events: [
+          { kind: FlightEventKind.takeoff, at: 10 },
+          // A touch-and-go: down, rolled 20 s, up again.
+          touchdown(100),
+          { kind: FlightEventKind.takeoff, at: 120 },
+          // Bounced twice, then down for good.
+          touchdown(300, { sinkRateFpm: 400 }),
+          { kind: FlightEventKind.takeoff, at: 302 },
+          touchdown(305),
+          { kind: FlightEventKind.takeoff, at: 307 },
+          touchdown(310),
+        ],
+      }),
+    );
+    expect(facts?.landingDetails).toEqual([
+      {
+        sinkRateFpm: 50,
+        crosswindKnots: 12,
+        night: true,
+        visibilitySm: 2,
+        precipitation: 0.6,
+        bounces: 0,
+        gearUp: false,
+      },
+      {
+        sinkRateFpm: 400,
+        crosswindKnots: 12,
+        night: true,
+        visibilitySm: 2,
+        precipitation: 0.6,
+        bounces: 2,
+        gearUp: false,
+      },
+    ]);
+    expect(facts?.groundTemperaturesC).toEqual([-22, -22, -22, -22]);
+  });
+
+  it('drops the landings of a flight with time accelerated', () => {
+    const facts = factsOfFlight(
+      record({
+        events: [
+          touchdown(100),
+          { kind: FlightEventKind.timeAcceleration, at: 50, seconds: 60, rate: 4 },
+        ],
+      }),
+    );
+    expect(facts?.landingDetails).toEqual([]);
+  });
+
+  it('keeps the failures begun in the air and how the flight ended', () => {
+    const facts = factsOfFlight(
+      record({
+        aircraft: {
+          icao: 'BE58',
+          tailNumber: '',
+          relativePath: 'a.acf',
+          maxWeightKg: 2500,
+          engines: 2,
+        },
+        arrival: { latitude: 0, longitude: 0, ident: null, name: null },
+        events: [
+          { kind: FlightEventKind.failure, at: 5, system: 'electrical', airborne: false },
+          { kind: FlightEventKind.failure, at: 100, system: 'engine', engine: 0, airborne: true },
+          { kind: FlightEventKind.failure, at: 120, system: 'engine', engine: 1, airborne: true },
+        ],
+      }),
+    );
+    expect(facts).toMatchObject({
+      failedInAir: ['engine'],
+      enginesFailed: 2,
+      engines: 2,
+      fullStop: true,
+      offField: true,
+    });
+  });
+});
+
 describe('factsOfLogbook', () => {
   it('has airports and hours but no real day', () => {
     const facts = factsOfLogbook(

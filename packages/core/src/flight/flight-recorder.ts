@@ -26,19 +26,41 @@ import type { XPlaneAircraft } from '../api.constants';
 import { greatCircleDistanceNm } from '../geo/great-circle';
 import { metersPerSecondToKnots, metersToFeet } from '../units.constants';
 import {
+  FailedValue,
+  FailureFields,
   FlightEndReason,
   FlightEventKind,
   FlightFormat,
   RecorderLimit,
   RecorderState,
   TrackPrecision,
+  type FailureSystem,
 } from './flight.constants';
-import type { FlightEvent, FlightRecord, FlightSample, TrackPoint } from './flight-types';
+import type {
+  FlightEvent,
+  FlightRecord,
+  FlightSample,
+  FlightSampleWithFailures,
+  TrackPoint,
+} from './flight-types';
 
 const MsPerSecond = 1000;
 const SecondsPerHour = 3600;
 const SecondsPerMinute = 60;
 const NormalRate = 1;
+const DegreesPerHalfTurn = 180;
+const DegreesToRadians = Math.PI / DegreesPerHalfTurn;
+const GDecimals = 2;
+const WeatherDecimals = 1;
+
+type Mutable<T> = { -readonly [K in keyof T]: T[K] };
+const FailureList = Object.entries(FailureFields).flatMap(([system, fields]) =>
+  fields.map((field, slot) => ({
+    field,
+    system: system as FailureSystem,
+    engine: field.includes('Engine') ? slot : undefined,
+  })),
+);
 const OnGround = 1;
 const InAir = 0;
 
@@ -61,6 +83,8 @@ interface Building {
   distanceNm: number;
   maxAltitudeFeet: number;
   lastPointMs: number;
+  /** Failure fields already noted in this flight. */
+  readonly failed: Set<string>;
 }
 
 export interface RecorderOptions {
@@ -86,6 +110,8 @@ export class FlightRecorder {
   private aircraft: XPlaneAircraft | null = null;
   private last: { sample: FlightSample; atMs: number } | undefined;
   private readonly open = new Map<FlightEventKind, Interval>();
+  /** The last touchdown, while its highest G is still looked for. */
+  private landing: { event: Mutable<FlightEvent>; untilMs: number } | undefined;
   /** When each pending condition began (taxi start, liftoff, stop, parked). */
   private since: {
     moving?: number | undefined;
@@ -117,7 +143,7 @@ export class FlightRecorder {
   }
 
   /** One sample; returns the flight when this sample finished it. */
-  feed(sample: FlightSample, atMs: number): FlightRecord | undefined {
+  feed(sample: FlightSampleWithFailures, atMs: number): FlightRecord | undefined {
     if (sample.inReplay === OnGround) {
       // Replay shows an old part of the flight: not recorded, only noted,
       // and the next live sample is not compared with a replayed position.
@@ -142,6 +168,8 @@ export class FlightRecorder {
     else this.closeInterval(FlightEventKind.timeAcceleration, atMs);
 
     this.measure(sample, atMs, rate);
+    this.noteFailures(sample, atMs);
+    this.noteLandingG(sample, atMs);
     const before = this.stateValue;
     const finished = this.step(sample, atMs);
     if (finished === undefined) this.recordPoint(sample, atMs, before !== this.stateValue);
@@ -222,7 +250,7 @@ export class FlightRecorder {
         if (!onGround) {
           this.since.parked = undefined;
           this.since.offGround ??= atMs;
-          if (held(this.since.offGround, RecorderLimit.liftoffSeconds)) this.takeOff();
+          if (held(this.since.offGround, RecorderLimit.liftoffSeconds)) this.takeOff(sample);
           return undefined;
         }
         this.since.offGround = undefined;
@@ -239,13 +267,19 @@ export class FlightRecorder {
           const flight = this.flight as Building;
           flight.touchdowns += 1;
           const sink = this.sinkRateFpm(sample, atMs);
-          flight.events.push({
+          const event: Mutable<FlightEvent> = {
             kind: FlightEventKind.touchdown,
             at: sinceStart(flight, atMs),
             ...(sink === undefined ? {} : { sinkRateFpm: sink }),
+            ...touchdownConditions(sample, flight.aircraft),
             latitude: round(sample.latitude, TrackPrecision.coordinate),
             longitude: round(sample.longitude, TrackPrecision.coordinate),
-          });
+          };
+          flight.events.push(event);
+          this.landing = {
+            event,
+            untilMs: atMs + RecorderLimit.touchdownGSeconds * MsPerSecond,
+          };
           this.since = {};
           this.stateValue = RecorderState.landingRoll;
         }
@@ -255,7 +289,7 @@ export class FlightRecorder {
         if (!onGround) {
           this.since.stopped = undefined;
           this.since.offGround ??= atMs;
-          if (held(this.since.offGround, RecorderLimit.liftoffSeconds)) this.takeOff();
+          if (held(this.since.offGround, RecorderLimit.liftoffSeconds)) this.takeOff(sample);
           return undefined;
         }
         this.since.offGround = undefined;
@@ -275,6 +309,9 @@ export class FlightRecorder {
   /** Between the previous sample and this one, feet per minute; positive: descending. */
   private sinkRateFpm(sample: FlightSample, atMs: number): number | undefined {
     const last = this.last;
+    // The variometer just before the wheels touched, when the plugin sends it.
+    const indicated = last?.sample.verticalSpeedFeetPerMinute;
+    if (indicated !== undefined) return Math.round(-indicated);
     if (last === undefined || atMs <= last.atMs) return undefined;
     const minutes = (atMs - last.atMs) / MsPerSecond / SecondsPerMinute;
     return Math.round(metersToFeet(last.sample.elevationMeters - sample.elevationMeters) / minutes);
@@ -294,16 +331,18 @@ export class FlightRecorder {
       distanceNm: 0,
       maxAltitudeFeet: 0,
       lastPointMs: Number.NEGATIVE_INFINITY,
+      failed: new Set(),
     };
     this.since = {};
   }
 
-  private takeOff(): void {
+  private takeOff(sample: FlightSample): void {
     const flight = this.flight as Building;
     flight.takeoffs += 1;
     flight.events.push({
       kind: FlightEventKind.takeoff,
       at: sinceStart(flight, this.since.offGround ?? flight.startMs),
+      ...sunAndTemperature(sample),
     });
     this.since = {};
     this.stateValue = RecorderState.airborne;
@@ -327,6 +366,34 @@ export class FlightRecorder {
       sample.onGroundAny === OnGround ? OnGround : InAir,
       Math.round(sample.indicatedAirspeedKnots),
     ]);
+  }
+
+  /** X-Plane's failures that began during the flight, each once. */
+  private noteFailures(sample: FlightSampleWithFailures, atMs: number): void {
+    const flight = this.flight;
+    if (flight === undefined) return;
+    for (const failure of FailureList) {
+      if (sample[failure.field] !== FailedValue || flight.failed.has(failure.field)) continue;
+      flight.failed.add(failure.field);
+      flight.events.push({
+        kind: FlightEventKind.failure,
+        at: sinceStart(flight, atMs),
+        system: failure.system,
+        ...(failure.engine === undefined ? {} : { engine: failure.engine }),
+        airborne: this.stateValue === RecorderState.airborne,
+      });
+    }
+  }
+
+  /** The highest G of the last touchdown, in the seconds after it. */
+  private noteLandingG(sample: FlightSample, atMs: number): void {
+    const landing = this.landing;
+    if (landing === undefined || sample.verticalG === undefined) return;
+    if (atMs > landing.untilMs) {
+      this.landing = undefined;
+      return;
+    }
+    landing.event.gForce = round(Math.max(landing.event.gForce ?? 0, sample.verticalG), GDecimals);
   }
 
   private openInterval(kind: FlightEventKind, atMs: number, rate: number): void {
@@ -424,8 +491,44 @@ export class FlightRecorder {
 
   private reset(): void {
     this.flight = undefined;
+    this.landing = undefined;
     this.open.clear();
     this.since = {};
     this.stateValue = RecorderState.idle;
   }
+}
+
+/** The sun's height and the air temperature, when the plugin sends them. */
+function sunAndTemperature(
+  sample: FlightSample,
+): Pick<FlightEvent, 'sunPitchDegrees' | 'temperatureC'> {
+  return {
+    ...(sample.sunPitchDegrees === undefined
+      ? {}
+      : { sunPitchDegrees: round(sample.sunPitchDegrees, WeatherDecimals) }),
+    ...(sample.temperatureCelsius === undefined
+      ? {}
+      : { temperatureC: round(sample.temperatureCelsius, WeatherDecimals) }),
+  };
+}
+
+/** The wind, the weather, the sun and the gear as the wheels touch. */
+function touchdownConditions(
+  sample: FlightSample,
+  aircraft: XPlaneAircraft | null,
+): Partial<FlightEvent> {
+  const conditions: Mutable<Partial<FlightEvent>> = { ...sunAndTemperature(sample) };
+  if (sample.windDirectionDegrees !== undefined && sample.windSpeedMetersPerSecond !== undefined) {
+    const knots = metersPerSecondToKnots(sample.windSpeedMetersPerSecond);
+    const angle = (sample.windDirectionDegrees - sample.trueHeadingDegrees) * DegreesToRadians;
+    conditions.crosswindKnots = round(Math.abs(knots * Math.sin(angle)), WeatherDecimals);
+    conditions.headwindKnots = round(knots * Math.cos(angle), WeatherDecimals);
+  }
+  if (sample.visibilityStatuteMiles !== undefined)
+    conditions.visibilitySm = round(sample.visibilityStatuteMiles, WeatherDecimals);
+  if (sample.precipitationRatio !== undefined)
+    conditions.precipitation = round(sample.precipitationRatio, GDecimals);
+  if (aircraft?.retractableGear === true && sample.gearHandleDown !== undefined)
+    conditions.gearDown = sample.gearHandleDown === 1;
+  return conditions;
 }

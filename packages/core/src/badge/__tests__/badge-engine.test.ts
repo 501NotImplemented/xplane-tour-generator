@@ -106,4 +106,77 @@ describe('pilotBadges', () => {
     expect(state(items, 'area-51')).toMatchObject({ hidden: true, level: 1 });
     expect(state(items, 'mriya')?.level).toBe(1);
   });
+
+  const landing = (extra = {}) => ({
+    sinkRateFpm: 40,
+    crosswindKnots: 5,
+    night: false,
+    visibilitySm: 10,
+    precipitation: 0,
+    bounces: 0,
+    gearUp: false,
+    ...extra,
+  });
+
+  it('counts greasers, a hat trick, and the strongest crosswind', () => {
+    const items = [
+      flight({ landingDetails: [landing(), landing({ crosswindKnots: 21 })] }),
+      flight({ landingDetails: [landing({ night: true })] }),
+      flight({ landingDetails: [landing({ sinkRateFpm: 300, crosswindKnots: 30, bounces: 1 })] }),
+    ];
+    expect(state(items, 'greaser')?.value).toBe(3);
+    expect(state(items, 'hat-trick')?.level).toBe(1);
+    // The bounced 30 kt one does not count.
+    expect(state(items, 'crosswind-cowboy')).toMatchObject({ level: 2, value: 21, next: 25 });
+    expect(state(items, 'night-owl')?.level).toBe(1);
+  });
+
+  it('breaks the hat trick on a hard landing', () => {
+    const items = [
+      flight({ landingDetails: [landing(), landing()] }),
+      flight({ landingDetails: [landing({ sinkRateFpm: 250 }), landing()] }),
+    ];
+    expect(state(items, 'hat-trick')).toMatchObject({ level: 0, value: 2 });
+  });
+
+  it('gives emergency badges only for a failure in the air that ended in a stop', () => {
+    const engineOut = flight({
+      failedInAir: ['engine'],
+      enginesFailed: 1,
+      engines: 2,
+      fullStop: true,
+    });
+    expect(state([engineOut], 'engine-out')?.level).toBe(1);
+    expect(state([engineOut], 'dead-stick')?.level).toBe(0);
+    const glider = flight({
+      failedInAir: ['engine'],
+      enginesFailed: 1,
+      engines: 1,
+      fullStop: true,
+      offField: true,
+    });
+    expect(state([glider], 'dead-stick')?.level).toBe(1);
+    expect(state([glider], 'off-field-hero')?.level).toBe(1);
+    expect(state([glider], 'miracle-on-the-hudson')?.level).toBe(0);
+    const crashed = flight({ failedInAir: ['engine-fire'], fullStop: false, crashed: true });
+    expect(state([crashed], 'fire-in-the-hole')?.level).toBe(0);
+    const murphy = flight({
+      failedInAir: ['electrical', 'hydraulics', 'instruments'],
+      fullStop: true,
+    });
+    expect(state([murphy], 'murphys-law')?.level).toBe(1);
+    expect(state([murphy], 'lights-out')?.level).toBe(1);
+  });
+
+  it('finds a gear-up landing, a kangaroo and a crater', () => {
+    const items = [
+      flight({
+        fullStop: true,
+        landingDetails: [landing({ gearUp: true, sinkRateFpm: 700, bounces: 2 })],
+      }),
+    ];
+    expect(state(items, 'gear-up-ego-down')?.level).toBe(1);
+    expect(state(items, 'kangaroo')?.level).toBe(1);
+    expect(state(items, 'crater-maker')?.level).toBe(1);
+  });
 });

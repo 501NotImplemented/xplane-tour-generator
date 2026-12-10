@@ -332,6 +332,10 @@ export interface XPlaneAircraft {
   /** The .acf file, relative to the X-Plane folder. */
   readonly relativePath: string;
   readonly maxWeightKg: number;
+  /** Engines, from the .acf; absent from an older plugin or record. */
+  readonly engines?: number;
+  /** The gear retracts; absent from an older plugin or record. */
+  readonly retractableGear?: boolean;
 }
 
 /** The companion plugin in X-Plane against the one the application ships (M6). */

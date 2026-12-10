@@ -232,8 +232,15 @@ async function main(): Promise<void> {
       onAircraft: (aircraft) => {
         logger.info({ icao: aircraft.icao, path: aircraft.relativePath }, 'aircraft');
         xplane.recordAircraft(aircraft);
-        const { icao, tailNumber, relativePath, maxWeightKg } = aircraft;
-        flightService.aircraft({ icao, tailNumber, relativePath, maxWeightKg });
+        const { icao, tailNumber, relativePath, maxWeightKg, engines, retractableGear } = aircraft;
+        flightService.aircraft({
+          icao,
+          tailNumber,
+          relativePath,
+          maxWeightKg,
+          ...(engines === undefined ? {} : { engines }),
+          ...(retractableGear === undefined ? {} : { retractableGear: retractableGear === 1 }),
+        });
         broadcastXPlane();
       },
       onCompanionRequest: async () => companionLines(await companionNow(), companionText),

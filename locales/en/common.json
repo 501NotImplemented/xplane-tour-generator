@@ -1738,13 +1738,17 @@
     "alreadyHad_other": "Your past flights have already earned {{count}} badges: see Logbook → Badges.",
     "family": {
       "airports": "Airports",
+      "landings": "Landings",
       "aircraft": "Aircraft",
       "geography": "Geography",
+      "conditions": "Time and weather",
+      "emergencies": "Emergencies",
       "endurance": "Endurance",
       "tours": "Tours",
       "seasonal": "Days",
       "hidden": "Hidden"
-    }
+    },
+    "note": "Emergencies count X-Plane's own failures that began in the air, then a stop without a crash; an add-on aircraft's own systems are not seen. Landings need the plugin of version 0.6.0 or later, and do not count when time was accelerated."
   },
   "badges": {
     "grass-roots": {
@@ -1962,6 +1966,86 @@
     "lawn-dart": {
       "name": "Lawn Dart",
       "text": "A crash within a minute of taking off."
+    },
+    "greaser": {
+      "name": "Greaser",
+      "text": "A touchdown at 60 fpm or softer."
+    },
+    "hat-trick": {
+      "name": "Hat Trick",
+      "text": "Three greasers in a row."
+    },
+    "crosswind-cowboy": {
+      "name": "Crosswind Cowboy",
+      "text": "Land with a crosswind of 15, 20 and 25 kt."
+    },
+    "night-owl": {
+      "name": "Night Owl",
+      "text": "Landings after dark."
+    },
+    "in-the-soup": {
+      "name": "In the Soup",
+      "text": "Landings in visibility under 3 miles."
+    },
+    "singing-in-the-rain": {
+      "name": "Singing in the Rain",
+      "text": "Landings in the rain."
+    },
+    "brass-monkey": {
+      "name": "Brass Monkey",
+      "text": "Take off or land at −20 °C or colder."
+    },
+    "desert-heat": {
+      "name": "Desert Heat",
+      "text": "Take off or land at 40 °C or hotter."
+    },
+    "engine-out": {
+      "name": "Engine Out",
+      "text": "A safe landing after an engine failed in flight (multi-engine)."
+    },
+    "dead-stick": {
+      "name": "Dead Stick",
+      "text": "A safe landing with every engine failed."
+    },
+    "fire-in-the-hole": {
+      "name": "Fire in the Hole",
+      "text": "A safe landing after an engine fire."
+    },
+    "gear-up-ego-down": {
+      "name": "Gear Up, Ego Down",
+      "text": "A landing with the gear up, or after a gear failure."
+    },
+    "partial-panel": {
+      "name": "Partial Panel",
+      "text": "A safe landing after an instrument failure: vacuum, pitot, static, attitude."
+    },
+    "hydraulic-hero": {
+      "name": "Hydraulic Hero",
+      "text": "A safe landing after a hydraulic failure."
+    },
+    "lights-out": {
+      "name": "Lights Out",
+      "text": "A safe landing after an electrical failure."
+    },
+    "off-field-hero": {
+      "name": "Off-Field Hero",
+      "text": "An emergency landing away from any airport, and a stop."
+    },
+    "kangaroo": {
+      "name": "Kangaroo",
+      "text": "Two bounces or more in one landing."
+    },
+    "crater-maker": {
+      "name": "Crater Maker",
+      "text": "A touchdown harder than 600 fpm that still held together."
+    },
+    "miracle-on-the-hudson": {
+      "name": "Miracle on the Hudson",
+      "text": "Every engine of a multi-engine aircraft out, and a safe landing away from airports."
+    },
+    "murphys-law": {
+      "name": "Murphy’s Law",
+      "text": "Three different systems failed in one flight, and you still landed."
     }
   }
 }

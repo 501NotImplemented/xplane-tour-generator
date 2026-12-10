@@ -8,7 +8,7 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
-import { BadgeEvidence, GlobeLine, type FlightFacts } from '@xtour/core';
+import { BadgeEvidence, FailureSystem, GlobeLine, type FlightFacts } from '@xtour/core';
 
 const JsonIndent = 0;
 const NotFoundCode = 'ENOENT';
@@ -20,7 +20,8 @@ const Saturday = 6;
 export const BadgeFile = {
   name: 'badges.json',
   format: 'xtour-badges',
-  version: 1,
+  /** 2: the facts of the recorder's badge telemetry (landings, failures). */
+  version: 2,
 } as const;
 
 const Text = z.string().max(MaxText);
@@ -41,6 +42,25 @@ const StoredFacts = z.object({
   crashAfterTakeoffSeconds: z.number().min(0).nullable(),
   lines: z.array(z.enum(GlobeLine)),
   places: z.array(Text),
+  landingDetails: z
+    .array(
+      z.object({
+        sinkRateFpm: z.number().nullable(),
+        crosswindKnots: z.number().nullable(),
+        night: z.boolean().nullable(),
+        visibilitySm: z.number().nullable(),
+        precipitation: z.number().nullable(),
+        bounces: z.number().int().min(0),
+        gearUp: z.boolean(),
+      }),
+    )
+    .exactOptional(),
+  groundTemperaturesC: z.array(z.number()).exactOptional(),
+  failedInAir: z.array(z.enum(FailureSystem)).exactOptional(),
+  enginesFailed: z.number().int().min(0).exactOptional(),
+  engines: z.number().int().min(0).nullable().exactOptional(),
+  fullStop: z.boolean().exactOptional(),
+  offField: z.boolean().exactOptional(),
 });
 
 const Stored = z.object({
@@ -84,7 +104,9 @@ export class BadgeStore {
       parsed = undefined;
     }
     if (parsed?.success === true) {
-      return { seen: parsed.data.seen ?? null, flights: parsed.data.flights };
+      // An older file's facts lack what newer badges need: read the flights again.
+      const current = parsed.data.version >= BadgeFile.version;
+      return { seen: parsed.data.seen ?? null, flights: current ? parsed.data.flights : {} };
     }
     await rename(this.file, path.join(this.folder, `badges.unreadable-${Date.now()}.json`));
     return { seen: null, flights: {} };
