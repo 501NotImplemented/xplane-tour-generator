@@ -26,9 +26,25 @@ feature/<name>        one feature, branched from the release branch
    same way with `<major>.<minor>.<patch+1>`.
 2. When the release branch is done, merge it into main with
    `git merge --no-ff release/<version>` and push main.
-3. CI builds the Windows zip and publishes the GitHub release
-   `v<version>`, with the version's section of `CHANGELOG.md` as its
+3. CI builds the Windows zip on a Windows runner and the Linux tarball
+   on an Ubuntu runner (`npm run package` makes the archive of the
+   platform it runs on), starts the Linux binary once to check that it
+   serves the page, and publishes the GitHub release `v<version>` with
+   both archives and the version's section of `CHANGELOG.md` as its
    notes. A version already released is not published again.
+
+The release carries:
+
+- `XTourGenerator-<version>-windows.zip`: `XTourGenerator.exe` with the
+  Windows plugin, `README.txt`, `THIRD-PARTY-NOTICES.txt`.
+- `XTourGenerator-<version>-linux.tar.gz`: a folder
+  `XTourGenerator-<version>/` with `xtour-generator` (x86-64, the Linux
+  plugin inside), `README.txt`, `THIRD-PARTY-NOTICES.txt`.
+
+Not yet checked on Linux by hand: the path picker (Windows-only, it
+refuses on Linux), printing a booklet to PDF with Chrome or Chromium,
+reading X-Plane's logbooks, Little Navmap's paths, and the plugin
+running in X-Plane on Linux.
 
 CI checks every branch the same way, including that `CHANGELOG.md` has a
 section for the version in `package.json`.
