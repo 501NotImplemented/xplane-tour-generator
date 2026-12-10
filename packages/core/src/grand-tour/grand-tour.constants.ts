@@ -13,6 +13,8 @@ export const GrandTourFormat = {
 export const GrandTourLimit = {
   /** More target airports than this: the area or the filter must be narrower. */
   maxTargets: 1500,
+  /** An airline tour's source note (the timetable it was read from). */
+  maxSourceLength: 200,
   maxCountries: 5,
   maxRegions: 40,
   /** Legs per stage. */

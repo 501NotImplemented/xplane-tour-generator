@@ -10,10 +10,13 @@ import path from 'node:path';
 import { z } from 'zod';
 import {
   AircraftClassId,
+  AirlineTourStyle,
   GrandStageBy,
   GrandTourFormat,
   GrandTourLimit,
   type GrandTour,
+  type TourCover,
+  type TourPicture,
 } from '@xtour/core';
 
 const JsonIndent = 2;
@@ -68,15 +71,65 @@ export const GrandTourSchema = z.object({
     z.object({ number: z.number().int().positive(), tourId: z.uuid(), idents: Idents }),
   ),
   replans: z.number().int().nonnegative(),
+  airline: z
+    .object({
+      // Empty: the pilot's own route list.
+      code: z.string(),
+      name: z.string(),
+      routes: z.array(z.tuple([z.string().min(1), z.string().min(1)])),
+      style: z
+        .enum(Object.values(AirlineTourStyle) as [AirlineTourStyle, ...AirlineTourStyle[]])
+        .exactOptional(),
+      hub: z.string().min(1).exactOptional(),
+      fleetClasses: z
+        .array(z.enum(Object.values(AircraftClassId) as [AircraftClassId, ...AircraftClassId[]]))
+        .exactOptional(),
+      source: z.string().min(1).max(GrandTourLimit.maxSourceLength).exactOptional(),
+    })
+    .exactOptional(),
+  authored: z
+    .object({
+      source: z.string().min(1).max(GrandTourLimit.maxSourceLength),
+      url: z.url().max(GrandTourLimit.maxSourceLength).exactOptional(),
+    })
+    .exactOptional(),
+  series: z.object({ id: z.string().min(1) }).exactOptional(),
 });
 
 export interface GrandTourSummary {
   readonly id: string;
   readonly name: string;
   readonly countries: readonly string[];
+  /** An airline tour: the airline's name. */
+  readonly airline?: string;
+  /** A route someone else laid out: where it comes from. */
+  readonly authored?: string;
+  /** Made from a series template: the series' id. */
+  readonly series?: string;
   readonly targets: number;
   readonly stages: number;
   readonly updatedAt: string;
+}
+
+/** A grand tour in the list, with what its stage tours say: for its card. */
+export interface GrandTourListEntry extends GrandTourSummary {
+  /** The first stage with a cover or a photo: the card's picture. */
+  readonly pictureTour?:
+    | {
+        readonly id: string;
+        readonly cover?: TourCover | undefined;
+        readonly picture?: TourPicture | null | undefined;
+      }
+    | undefined;
+  /** The airports in flying order, every stage's. */
+  readonly route: readonly string[];
+  readonly legs: number;
+  readonly legsFlown: number;
+  readonly totalNm: number;
+  readonly aircraftClass?: AircraftClassId | undefined;
+  /** Countries of the stops, in flying order, each once. */
+  readonly stopCountries: readonly string[];
+  readonly stagesDone: number;
 }
 
 export class GrandTourLibrary {
@@ -108,6 +161,9 @@ export class GrandTourLibrary {
         id: tour.id,
         name: tour.name,
         countries: tour.request.countries,
+        ...(tour.airline === undefined ? {} : { airline: tour.airline.name }),
+        ...(tour.authored === undefined ? {} : { authored: tour.authored.source }),
+        ...(tour.series === undefined ? {} : { series: tour.series.id }),
         targets: tour.targets.length,
         stages: tour.stages.length,
         updatedAt: tour.updatedAt,

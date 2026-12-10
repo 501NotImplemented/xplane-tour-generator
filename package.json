@@ -1,6 +1,6 @@
 {
   "name": "xplane-tour-generator",
-  "version": "0.2.0",
+  "version": "0.4.0",
   "private": true,
   "description": "IVAO-style tours for single-player X-Plane 12: generate, fly, validate, share.",
   "license": "UNLICENSED",

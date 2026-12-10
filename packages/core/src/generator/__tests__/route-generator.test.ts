@@ -65,6 +65,35 @@ function present<T>(value: T | undefined): T {
 }
 
 describe('route generator', () => {
+  it("puts an event's overflow airports first among the last leg's alternates", () => {
+    const pool = grid();
+    const request: GeneratorRequest = {
+      ...loop,
+      topology: RouteTopology.pointToPoint,
+      departure: 'G0-0',
+      destination: 'G11-11',
+      stops: 3,
+    };
+    const lastAlternates = (result: ReturnType<typeof generateRoutes>): string[] =>
+      present(present(result.candidates[0]).legs.at(-1)).alternates.map(
+        (alternate) => alternate.ident,
+      );
+    const plain = lastAlternates(generateRoutes(request, pool));
+    expect(plain.length).toBeGreaterThan(1);
+    const overflow = present(plain.at(-1));
+    const event = {
+      name: 'Grid fly-in',
+      url: null,
+      startDate: '2027-07-20',
+      endDate: '2027-07-26',
+      alternates: [overflow.toLowerCase(), 'FAR-AWAY'],
+    };
+    const withEvent = lastAlternates(generateRoutes({ ...request, event }, pool));
+    expect(withEvent[0]).toBe(overflow);
+    expect(withEvent).not.toContain('FAR-AWAY');
+    expect([...withEvent].sort()).toEqual([...plain].sort());
+  });
+
   it('flies a seaplane from lake to lake, past the land strips between them', () => {
     const lakes = grid().map((airport, index) =>
       index % 3 === 0

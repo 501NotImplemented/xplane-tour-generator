@@ -18,7 +18,7 @@ import {
 import {
   DefaultGeneratorForm,
   eventOf,
-  flyInBases,
+  identList,
   isOwnEvent,
   ownEventOf,
   withCatalogEvent,
@@ -30,6 +30,8 @@ import {
   problemKey,
   routeStops,
   toRequestBody,
+  legWarnings,
+  warningLines,
   warningText,
   withAircraftClass,
   withRequest,
@@ -296,10 +298,10 @@ describe('calendar events in the form', () => {
   });
 });
 
-describe('fly-in bases', () => {
+describe('ident lists', () => {
   it('splits by spaces and commas, upper-cases and keeps each once', () => {
-    expect(flyInBases(' ukll, EPRZ;lzkz  ukll ')).toEqual(['UKLL', 'EPRZ', 'LZKZ']);
-    expect(flyInBases('')).toEqual([]);
+    expect(identList(' ukll, EPRZ;lzkz  ukll ')).toEqual(['UKLL', 'EPRZ', 'LZKZ']);
+    expect(identList('')).toEqual([]);
   });
 });
 
@@ -316,5 +318,55 @@ describe('the arrival procedure link', () => {
     expect(
       eventOf({ ...form, eventArrivalUrl: ' https://example.org/notam ' }).event?.arrivalUrl,
     ).toBe('https://example.org/notam');
+  });
+});
+
+describe("the event's overflow airports", () => {
+  it('go into the request as idents, and come back into the form', () => {
+    const form = {
+      ...DefaultGeneratorForm,
+      destination: 'KOSH',
+      eventName: 'AirVenture',
+      eventStart: '2027-07-26',
+      eventEnd: '2027-08-01',
+      eventAlternates: 'kfld, katw',
+    };
+    expect(eventOf(form).event?.alternates).toEqual(['KFLD', 'KATW']);
+    expect(eventOf({ ...form, eventAlternates: ' ' }).event?.alternates).toBeUndefined();
+  });
+});
+
+describe('warning lines', () => {
+  it('says a repeated leg warning once, naming its legs, problems first', () => {
+    const lines = warningLines(
+      [
+        { code: WarningCode.legTooShort, leg: 0, limitNm: 40 },
+        { code: WarningCode.legTooShort, leg: 1, limitNm: 40 },
+        { code: WarningCode.legTooShort, leg: 5, limitNm: 40 },
+        { code: WarningCode.legTooLong, leg: 3, limitNm: 150 },
+        { code: WarningCode.closedAirport, ident: 'EDXX' },
+      ],
+      t,
+    );
+    expect(lines.map((line) => [line.problem, line.text])).toEqual([
+      [true, 'generator.warningClosed {"ident":"EDXX"}'],
+      [false, 'generator.warningLegsTooShort {"legs":"1, 2, 6","limit":40}'],
+      [false, 'generator.warningLegTooLong {"leg":4,"limit":150}'],
+    ]);
+  });
+});
+
+describe('leg warnings', () => {
+  it('marks a leg by its own warnings and by those of the airport it lands at', () => {
+    const notes = legWarnings(
+      [
+        { code: WarningCode.legTooShort, leg: 1, limitNm: 40 },
+        { code: WarningCode.closedAirport, ident: 'EDXX' },
+      ],
+      [{ to: 'EDAA' }, { to: 'EDXX' }, { to: 'EDBB' }],
+      t,
+    );
+    expect([...notes.keys()]).toEqual([1]);
+    expect(notes.get(1)?.map((note) => note.problem)).toEqual([false, true]);
   });
 });

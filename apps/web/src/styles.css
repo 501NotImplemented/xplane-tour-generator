@@ -104,7 +104,8 @@ body {
   display: flex;
   gap: 4px;
   overflow-x: auto;
-  scrollbar-width: none;
+  /* Icons only and still too wide: the bar scrolls, and shows it can. */
+  scrollbar-width: thin;
 }
 
 .sections button {
@@ -234,8 +235,36 @@ body {
 .workspace {
   display: grid;
   flex: 1;
-  grid-template-columns: var(--panel-width) 1fr;
+  grid-template-columns: var(--panel-width) 0 1fr;
   min-height: 0;
+}
+
+/* The edge between the panel and the map: a wide grip over a thin line. */
+.panel-resizer {
+  position: relative;
+  z-index: 5;
+  width: 10px;
+  margin-left: -5px;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.panel-resizer::after {
+  content: '';
+  position: absolute;
+  inset: 0 4px;
+  background: transparent;
+  transition: background 0.15s;
+}
+
+.panel-resizer:hover::after,
+.panel-resizer:focus-visible::after,
+.panel-resizer.dragging::after {
+  background: var(--blue);
+}
+
+.panel-resizer:focus-visible {
+  outline: none;
 }
 
 .panel {
@@ -269,31 +298,40 @@ body {
 }
 
 /*
- * Six sections with Ukrainian labels need about 1400 px beside the status:
- * below that the status keeps only its lamp, so no section scrolls out of
- * sight.
+ * Where the section names do not fit (measured by TopBar), the sections
+ * other than the open one show their icon only; the name is in the
+ * tooltip and to screen readers.
  */
-@media (width < 1400px) {
+.sections[data-compact='true'] button:not([aria-selected='true']) .section-label {
+  display: none;
+}
+
+/* The status shows a short word instead of the whole line by default… */
+.sim-status .sim-text {
+  display: none;
+}
+
+/* …and the whole line, with the brand, in a wide window. */
+@media (width < 1500px) {
   .top-bar {
     gap: 16px;
+  }
+
+  .brand {
+    display: none;
   }
 
   .sections button {
     padding: 0 9px;
   }
-
-  .sim-status .sim-text {
-    display: none;
-  }
 }
 
-/*
- * Seven sections do not fit beside the status in a narrower window: the
- * sections other than the open one show their icon only (the name is in
- * the tooltip and to screen readers).
- */
-@media (860px <= width < 1250px) {
-  .sections button:not([aria-selected='true']) .section-label {
+@media (width >= 1500px) {
+  .sim-status .sim-text {
+    display: inline;
+  }
+
+  .sim-status .sim-short {
     display: none;
   }
 }
@@ -323,6 +361,10 @@ body {
 
   .workspace {
     grid-template-columns: 1fr;
+  }
+
+  .panel-resizer {
+    display: none;
   }
 
   .map-pane {
@@ -545,6 +587,26 @@ input[type='checkbox'] {
   width: 100%;
 }
 
+/* Paths the pilot sets: the name, then the field with its pick buttons, the hint below. */
+.settings-paths label {
+  display: block;
+  margin-top: 10px;
+}
+
+.settings-paths .path-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  max-width: 720px;
+  margin-top: 4px;
+}
+
+.settings-paths .path-row input {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
 /* One row per part of the route score: name, slider, value. */
 .score-weights label {
   display: grid;
@@ -599,6 +661,8 @@ input[type='search'] {
 }
 
 .segmented button[aria-checked='true'],
+.segmented button[aria-selected='true'],
+.segmented button[aria-pressed='true'],
 .unit-switch button[aria-pressed='true'] {
   border-color: var(--blue);
   background: var(--blue);
@@ -716,6 +780,50 @@ dialog.fly-leg label:not(.choice) {
 .tour-editor .warnings {
   margin: 6px 0;
   padding-left: 20px;
+}
+
+/* A leg's warnings: a mark by its number, the text on hover. */
+.leg-note {
+  color: var(--amber);
+  cursor: help;
+}
+
+.leg-note.problem {
+  color: var(--red);
+}
+
+/* Notes: worth knowing, nothing stops the flight. */
+.warnings .warning-note {
+  color: var(--amber);
+}
+
+/* An open tour's warnings fold into one line unless one is a problem. */
+.tour-warnings {
+  margin: 8px 0;
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--amber);
+  border-radius: 4px;
+  background: var(--inset);
+}
+
+.tour-warnings.has-problems {
+  border-left-color: var(--red);
+}
+
+.tour-warnings summary {
+  color: var(--amber);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tour-warnings.has-problems summary {
+  color: var(--red);
+}
+
+.tour-warnings p {
+  margin: 4px 0 0;
+  font-size: var(--step--1);
 }
 
 .candidates .legs > li,
@@ -1048,9 +1156,215 @@ dialog.fly-leg label:not(.choice) {
   min-width: 0;
 }
 
-.tour-group-heading {
-  margin: 14px 0 4px;
+.tours-filters .country-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+/* Whose tours: a switch above the filters, each side with its count. */
+.tour-source {
+  display: flex;
+  margin: 10px 0 0;
+}
+
+.tour-source .count {
+  margin-left: 0.3em;
+  opacity: 0.75;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Several countries: a button that opens a searchable list of checkboxes. */
+.country-picker details {
+  position: relative;
+}
+
+.country-picker summary {
+  overflow: hidden;
+  padding: 4px 8px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.country-picker-panel {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 2px);
+  left: 0;
+  width: max(100%, 16rem);
+  padding: 6px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 18%);
+  color: var(--ink);
+}
+
+.country-picker-panel input[type='search'] {
+  width: 100%;
+}
+
+.country-picker-panel ul {
+  max-height: 16rem;
+  margin: 6px 0 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.country-picker-panel label {
+  display: block;
+  padding: 2px 0;
+  color: var(--ink);
   font-size: var(--step-0);
+}
+
+/* The conditions set, each removable. */
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 6px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.filter-chips .chip {
+  padding: 2px 10px;
+  border: 1px solid var(--blue);
+  border-radius: 999px;
+  background: var(--inset);
+  color: var(--ink);
+  font-size: var(--step--1);
+  cursor: pointer;
+}
+
+.filter-chips .chip:hover {
+  background: var(--blue);
+  color: var(--on-blue);
+}
+
+/* An open tour: back to the list, and the tours on either side. */
+.tour-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.tour-navigation-steps {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.tour-group-heading {
+  /* Kept in view while its tours scroll by; a country under its continent. */
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin: 14px 0 4px;
+  background: var(--surface);
+  font-size: var(--step-0);
+}
+
+.tour-group.depth-1 > .tour-group-heading {
+  top: 2.1em;
+  z-index: 1;
+  margin: 8px 0 2px 12px;
+  font-size: var(--step--1);
+}
+
+.tour-group.depth-1 > .tour-list {
+  margin-left: 12px;
+}
+
+.tour-group-heading button {
+  width: 100%;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  /* Buttons centre their content; a group's name starts at the left. */
+  justify-content: flex-start;
+  cursor: pointer;
+}
+
+.tour-group-heading .count {
+  margin-left: 4px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: var(--rule);
+  font-size: 0.8em;
+  font-weight: 500;
+}
+
+.list-order {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: end;
+  margin: 10px 0 4px;
+}
+
+.list-order label {
+  display: grid;
+  gap: 2px;
+}
+
+.order-direction {
+  min-width: 2.2em;
+  font-weight: 700;
+}
+
+.continue-block {
+  margin: 10px 0;
+  padding: 8px 12px;
+  border-left: 4px solid var(--blue);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--blue) 8%, transparent);
+}
+
+.continue-block h3 {
+  margin: 0 0 6px;
+  font-size: var(--step-0);
+}
+
+.continue-block ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.continue-block li {
+  display: grid;
+  grid-template-columns: 1fr 90px;
+  gap: 0 10px;
+  align-items: center;
+}
+
+.continue-block li .small {
+  grid-column: 1 / -1;
+}
+
+.continue-block progress {
+  width: 90px;
 }
 
 .tour-editor {
@@ -1394,6 +1708,42 @@ dialog.fly-leg label:not(.choice) {
   white-space: pre-line;
 }
 
+/* The credit of an imported tour: the original and its author. */
+/* Where an imported tour comes from: set apart from the author's text. */
+.tour-origin {
+  margin: 0.75rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--blue);
+  border-radius: 4px;
+  background: var(--inset);
+  font-size: 0.9em;
+}
+
+.tour-origin p {
+  margin: 0.15rem 0;
+}
+
+.tour-origin-label {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--ink-soft);
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* The original's title reads as a placeholder chip. */
+.tour-origin-title {
+  padding: 0.05rem 0.4rem;
+  border: 1px dashed var(--blue);
+  border-radius: 3px;
+  background: var(--surface);
+  font-weight: 600;
+  white-space: normal;
+}
+
 /* Tour photos: a strip in the list, a wide picture in the open tour. */
 .tour-row {
   display: grid;
@@ -1731,7 +2081,6 @@ dialog.fly-leg label:not(.choice) {
   margin: 0;
 }
 
-.grand-list,
 .grand-region-list,
 .grand-legend {
   list-style: none;
@@ -1794,7 +2143,7 @@ dialog.fly-leg label:not(.choice) {
 }
 
 .grand-parts li.done {
-  color: var(--muted, inherit);
+  color: var(--ink-soft);
 }
 
 /* Tour series: tours for review with a tick each, and the saved tours. */
@@ -1864,4 +2213,606 @@ dialog.fly-leg label:not(.choice) {
 .generator-runs {
   display: block;
   margin: 8px 0;
+}
+
+/* Airlines: the search results and the route lists scroll inside the card. */
+.airline-results,
+.airline-routes {
+  list-style: none;
+  margin: 0.4rem 0;
+  padding: 0;
+  max-height: 16rem;
+  overflow-y: auto;
+}
+
+/* Statistics: the totals as a grid of figures. */
+.statistics-totals {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7em, 1fr));
+  gap: 0.5em 1em;
+  margin: 0.5em 0 1em;
+}
+
+.statistics-totals dd {
+  margin: 0;
+  font-size: 1.4em;
+}
+
+.statistics-list {
+  padding-left: 1.2em;
+}
+
+.statistics progress {
+  display: block;
+  width: 100%;
+}
+
+/* The passport: a continent tally, then a stamp per country. */
+.passport-continents {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12em, 1fr));
+  gap: 0.25em 1em;
+}
+
+.passport-stamps {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5em, 1fr));
+  gap: 0.75em;
+}
+
+.passport-stamp {
+  --stamp-color: hsl(var(--stamp-hue) 55% 42%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.15em;
+  padding: 0.5em 0.4em;
+  border: 2px dashed var(--stamp-color);
+  border-radius: 0.6em;
+  color: var(--stamp-color);
+}
+
+/* Stamps lean a little this way and that, as a passport's do. */
+.passport-stamp:nth-child(odd) {
+  transform: rotate(-2deg);
+}
+
+.passport-stamp:nth-child(even) {
+  transform: rotate(1.5deg);
+}
+
+.passport-code {
+  font-size: 1.5em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.passport-country {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.passport-first {
+  font-size: 0.85em;
+}
+
+/* A timetable from a picture: the picture beside the grid of its lines. */
+/* Side by side where there is room; the picture above the grid in a narrow panel. */
+.timetable-split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.timetable-picture {
+  flex: 1 1 16rem;
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+.timetable-grid {
+  flex: 2 1 24rem;
+  min-width: 0;
+  overflow-x: auto;
+}
+.timetable-grid input {
+  width: 100%;
+  min-width: 4rem;
+}
+.timetable-grid input.ident {
+  min-width: 3.5rem;
+  text-transform: uppercase;
+}
+.timetable-doubt {
+  background: color-mix(in srgb, var(--error, #c33) 12%, transparent);
+}
+
+/* Route Replay (Phase 10). */
+.flight-replay {
+  margin: 0.4rem 0;
+}
+
+.flight-replay-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.flight-replay-controls input[type='range'] {
+  flex: 1 1 10rem;
+}
+
+/* The cover made from the route. */
+.poster-maker {
+  display: grid;
+  gap: 8px;
+}
+
+.tour-poster {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 25%);
+}
+
+.tour-pages,
+.view-tabs {
+  margin: 4px 0 12px;
+}
+
+.tour-aircraft-line {
+  margin-bottom: 0;
+}
+
+.tour-actions-label {
+  color: var(--ink-soft);
+  margin-right: 4px;
+}
+
+.favorite-toggle {
+  border: none;
+  background: none;
+  padding: 0 2px;
+  font-size: 1.1em;
+  color: var(--blue);
+}
+
+.tour-rules > summary {
+  cursor: pointer;
+  margin: 12px 0 4px;
+}
+
+/* X-Plane's logbook: one compact row per flight. */
+.logbook-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.logbook-table td {
+  padding: 3px 6px 3px 0;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--rule);
+}
+
+/* Forms of the ferry planner and the aircraft profiles: each label above
+   its field, fields in columns as wide as the panel allows. */
+.stacked-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 12px 16px;
+  align-items: start;
+}
+
+.stacked-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.stacked-form label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  align-self: end;
+  padding-bottom: 6px;
+}
+
+.stacked-form input:not([type='checkbox']),
+.stacked-form select {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.stacked-form .ferry-wide,
+.stacked-form .aircraft-field,
+.stacked-form > p {
+  grid-column: 1 / -1;
+}
+
+.stacked-form > p {
+  margin: 0;
+}
+
+/* Getting ready, at the top of Planning. */
+.card.readiness {
+  margin-bottom: 16px;
+}
+
+.readiness h3.ready-optional {
+  margin: 12px 0 4px;
+  font-size: 0.9em;
+  color: var(--ink-soft);
+}
+
+.ready-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.ready-steps > li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ready-steps > li > svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+.ready-steps > li > span {
+  flex: 1 1 12em;
+}
+
+.ready-done {
+  color: var(--green);
+}
+
+.ready-todo {
+  color: var(--ink-soft);
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation: none;
+  }
+}
+
+/* A button with a short list of actions under it. */
+.menu-button {
+  position: relative;
+  display: inline-block;
+}
+
+.menu-button > summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  padding: 4px 10px 4px 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.menu-button > summary:hover {
+  border-color: var(--ink-soft);
+}
+
+.menu-button > summary::-webkit-details-marker {
+  display: none;
+}
+
+.menu-button[data-disabled] > summary {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.menu-chevron {
+  width: 14px;
+  height: 14px;
+}
+
+.menu-list {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 14em;
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 18%);
+}
+
+.menu-list > button,
+.menu-list > a {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+  text-align: left;
+  justify-content: flex-start;
+  border: none;
+  background: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.menu-list > button:hover,
+.menu-list > a:hover {
+  background: var(--inset);
+}
+
+/* The open tour's name and what to do with it, kept in view while scrolling. */
+.tour-header {
+  position: sticky;
+  top: -1px;
+  z-index: 10;
+  margin: -16px -16px 10px;
+  padding: 12px 16px 10px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.tour-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+/* The tabs of a tour's edit page, with the autosave mark beside them. */
+.edit-parts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+
+.save-mark {
+  color: var(--ink-soft);
+  font-size: 0.9em;
+}
+
+/* An airport field with the airports found under it. */
+.airport-picker {
+  position: relative;
+  display: inline-block;
+}
+
+.airport-picker-list {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 2px);
+  left: 0;
+  width: max-content;
+  min-width: 100%;
+  max-width: 26em;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 18%);
+}
+
+.airport-picker-list > li {
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.airport-picker-list > li > code {
+  margin-right: 6px;
+}
+
+.airport-picker-list > li:hover,
+.airport-picker-list > li[aria-selected='true'] {
+  background: var(--inset);
+}
+
+/* The planning form's less used fields, folded. */
+.generator-more {
+  grid-column: 1 / -1;
+}
+
+.generator-more[open] {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+  align-items: end;
+}
+
+.generator-more > summary {
+  grid-column: 1 / -1;
+  cursor: pointer;
+  color: var(--ink-soft);
+}
+
+.generator-form .airport-picker {
+  display: block;
+}
+
+.generator-form .airport-picker > input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* A pressed button's action runs. */
+.busy-ring {
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: -2px;
+}
+
+/* The note at the panel's foot: seen wherever the page is scrolled. */
+.toast-host {
+  position: sticky;
+  bottom: 12px;
+  z-index: 30;
+  padding: 0 16px;
+  pointer-events: none;
+}
+
+.toast {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 8px 10px 14px;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--green);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 18%);
+  pointer-events: auto;
+}
+
+.toast.error {
+  border-left-color: var(--red);
+}
+
+.toast-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.toast-text ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.toast-close {
+  flex: none;
+  display: inline-flex;
+  padding: 2px;
+  border: none;
+  background: none;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.toast-close svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Where a logbook row came from. */
+.source-mark {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 0 6px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  color: var(--ink-soft);
+  font-size: 0.8em;
+  white-space: nowrap;
+}
+
+.source-mark.recorded,
+.source-mark.both {
+  border-color: color-mix(in srgb, var(--blue) 45%, var(--rule));
+  color: var(--blue);
+}
+
+.flights .segmented {
+  margin: 8px 0 4px;
+}
+
+/* Airlines: the list to browse and an opened airline's routes. */
+.airline-search {
+  width: 100%;
+  margin: 8px 0;
+}
+
+.airline-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+
+.airline-table th,
+.airline-table td {
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.airline-table th {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.airline-table .figure {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.airline-table button.link {
+  text-align: left;
+}
+
+.airline-badge {
+  display: inline-block;
+  min-width: 3.2em;
+  padding: 2px 6px;
+  border-radius: var(--radius);
+  background: hsl(var(--badge-hue) 55% 42%);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85em;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.airline-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.airline-actions {
+  margin: 10px 0;
 }

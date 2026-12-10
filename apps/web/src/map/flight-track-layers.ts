@@ -4,21 +4,32 @@
  * (`RuleResult.segment`), so a failed leg shows where it went wrong.
  */
 import type { GeoJSONSource, LngLatBoundsLike, Map as MapLibreMap } from 'maplibre-gl';
-import type { FeatureCollection, LineString } from 'geojson';
+import type { FeatureCollection, LineString, Point } from 'geojson';
 import {
   RuleOutcome,
   TrackPointField,
   type FlightRecord,
+  type ReplayPoint,
   type TrackPoint,
   type TrackSegment,
 } from '@xtour/core';
 import { MapColor, RouteStyle, TrackStyle } from './map.constants';
 
-export const TrackSourceId = { track: 'flight-track', broken: 'flight-track-broken' } as const;
+export const TrackSourceId = {
+  track: 'flight-track',
+  broken: 'flight-track-broken',
+  offRoute: 'flight-track-off-route',
+  replay: 'flight-replay',
+} as const;
 /** A line needs two points. */
 const LinePoints = 2;
 
-export const TrackLayerId = { track: 'flight-track', broken: 'flight-track-broken' } as const;
+export const TrackLayerId = {
+  track: 'flight-track',
+  broken: 'flight-track-broken',
+  offRoute: 'flight-track-off-route',
+  replay: 'flight-replay',
+} as const;
 
 export interface TrackFeatures {
   readonly track: FeatureCollection<LineString>;
@@ -102,6 +113,13 @@ export function addFlightTrackLayers(map: MapLibreMap): void {
     map.addSource(id, { type: 'geojson', data: empty() });
   }
   map.addLayer({
+    id: TrackLayerId.offRoute,
+    type: 'line',
+    source: TrackSourceId.offRoute,
+    layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': MapColor.offRoute, 'line-width': TrackStyle.offRouteWidth },
+  });
+  map.addLayer({
     id: TrackLayerId.broken,
     type: 'line',
     source: TrackSourceId.broken,
@@ -115,6 +133,73 @@ export function addFlightTrackLayers(map: MapLibreMap): void {
     layout: { 'line-join': 'round', 'line-cap': 'round' },
     paint: { 'line-color': MapColor.track, 'line-width': TrackStyle.lineWidth },
   });
+  map.addLayer({
+    id: TrackLayerId.replay,
+    type: 'circle',
+    source: TrackSourceId.replay,
+    paint: {
+      'circle-radius': TrackStyle.replayRadius,
+      'circle-color': ['case', ['get', 'gap'], MapColor.replayGap, MapColor.replay],
+      'circle-stroke-color': MapColor.track,
+      'circle-stroke-width': TrackStyle.replayStrokeWidth,
+    },
+  });
+}
+
+/** The replay's aircraft as a map point; none when nothing is replayed. */
+export function replayFeatures(
+  point: ReplayPoint | undefined,
+): FeatureCollection<Point, { gap: boolean }> {
+  return {
+    type: 'FeatureCollection',
+    features:
+      point === undefined
+        ? []
+        : [
+            {
+              type: 'Feature',
+              geometry: { type: 'Point', coordinates: [point.longitude, point.latitude] },
+              properties: { gap: point.gap },
+            },
+          ],
+  };
+}
+
+/** The stretches of the track far off the route (Route Fidelity Score). */
+export function offRouteFeatures(
+  flight: FlightRecord | undefined,
+  segments: readonly TrackSegment[],
+): FeatureCollection<LineString> {
+  if (flight === undefined) return empty();
+  return {
+    type: 'FeatureCollection',
+    features: segments.flatMap((segment) => {
+      const points = segmentPoints(flight.track, segment);
+      return points.length < LinePoints
+        ? []
+        : [
+            {
+              type: 'Feature' as const,
+              geometry: { type: 'LineString' as const, coordinates: points.map(coordinate) },
+              properties: {},
+            },
+          ];
+    }),
+  };
+}
+
+/** Draws the stretches far off the route (or clears them). */
+export function setOffRoute(
+  map: MapLibreMap,
+  flight: FlightRecord | undefined,
+  segments: readonly TrackSegment[],
+): void {
+  map.getSource<GeoJSONSource>(TrackSourceId.offRoute)?.setData(offRouteFeatures(flight, segments));
+}
+
+/** Moves the replay's aircraft (or takes it away). */
+export function setReplayPoint(map: MapLibreMap, point: ReplayPoint | undefined): void {
+  map.getSource<GeoJSONSource>(TrackSourceId.replay)?.setData(replayFeatures(point));
 }
 
 /** Shows the flight (or clears it) and fits the view to its track. */

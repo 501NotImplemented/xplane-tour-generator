@@ -13,11 +13,14 @@
  * only "Quit" in the tray (or a termination signal) stops it.
  */
 import { randomBytes, randomUUID } from 'node:crypto';
-import { mkdir, readFile } from 'node:fs/promises';
+import { mkdir, readFile, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import os from 'node:os';
 import {
   AirportDatabaseState,
+  companionState,
+  type CompanionState,
+  type MetarReport,
   Application,
   CommonKey,
   FlightFormat,
@@ -28,6 +31,7 @@ import {
   GrandTourFormat,
   SeriesFormat,
   TourFormat,
+  parseLnmPerf,
 } from '@xtour/core';
 import {
   FlightLibrary,
@@ -35,6 +39,9 @@ import {
   GrandTourLibrary,
   SeriesLibrary,
   EventLibrary,
+  AircraftProfileLibrary,
+  TimetableLibrary,
+  AirlineData,
   TourLibrary,
   addTestTours,
   localizeTestTours,
@@ -53,18 +60,27 @@ import {
   httpFetchJson,
   oneAtATime,
   metarLookup,
+  tafLookup,
   type TestTourText,
 } from '@xtour/api';
 import {
   PlatformKind,
   detectPlatform,
+  littleNavmapPerformanceFile,
   littleNavmapPlansFolder,
   littleNavmapSettingsFile,
   openFile,
   resolveAppDirectories,
   XPlaneLogbookReader,
+  logbookFiles,
+  pickPath,
 } from '@xtour/platform';
 import { bookletPrinter } from './booklet-printer';
+import { CompanionPairing } from './companion/companion-pairing';
+import { CompanionServer } from './companion/companion-server';
+import { companionPage } from './companion/companion-page';
+import { companionControl } from './companion/companion-control';
+import { companionLines } from './companion/companion-lines';
 import path from 'node:path';
 import { NavdataService } from '@xtour/data';
 import { AirportDatabaseService } from './airports/airport-database-service';
@@ -109,6 +125,10 @@ import {
   writePluginConnectionFile,
   type InstallationLookup,
 } from './xplane/xplane-integration';
+
+/** How long the companion keeps the destination's METAR before asking again. */
+const CompanionMetarMinutes = 5;
+const MillisecondsPerMinute = 60_000;
 
 /** Set once the log is open; until then errors can only go to stderr. */
 let reportFatal: ReportFatal | undefined;
@@ -211,6 +231,7 @@ async function main(): Promise<void> {
         flightService.aircraft({ icao, tailNumber, relativePath, maxWeightKg });
         broadcastXPlane();
       },
+      onCompanionRequest: async () => companionLines(await companionNow(), companionText),
       onRefused: (reason) => {
         xplane.recordRefusal(reason);
         broadcastXPlane();
@@ -239,7 +260,10 @@ async function main(): Promise<void> {
     now: () => new Date(),
   });
   await xplaneService.refreshPluginState();
-  const logbookReader = new XPlaneLogbookReader(() => installationPath);
+  const logbookReader = new XPlaneLogbookReader(
+    () => installationPath,
+    () => settings.paths.logbook,
+  );
   const navdata = new NavdataService({
     xplaneRoot: () => installationPath,
     indexFile: path.join(directories.data, FileName.approachIndex),
@@ -334,6 +358,58 @@ async function main(): Promise<void> {
       : undefined;
 
   const areaOutlines = new AreaOutlines(assets.areas);
+  const metars = metarLookup(fetchJson);
+
+  // The second-screen companion: its own listener on the home network,
+  // only while it is on (plan, section 22.1, item 2).
+  // The tablet and the window inside X-Plane both ask every few seconds;
+  // the destination's METAR is looked up again only after a while.
+  let companionMetar: { ident: string; at: number; report: MetarReport | null } | undefined;
+  const companionNow = async (): Promise<CompanionState> => {
+    const status = flightService.status();
+    const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
+    const airport = (ident: string) => airports.airport(ident);
+    const view = companionState({
+      tour,
+      status,
+      airport,
+      metar: null,
+      flight: flightService.snapshot(),
+      now: new Date(),
+    });
+    const destination = view.current?.to.ident;
+    const known = destination === undefined ? undefined : airports.airport(destination);
+    if (known === undefined || destination === undefined) return view;
+    const fresh =
+      companionMetar?.ident === destination &&
+      Date.now() - companionMetar.at < CompanionMetarMinutes * MillisecondsPerMinute;
+    if (!fresh) {
+      const reports = await metars([known]).catch(() => undefined);
+      companionMetar = {
+        ident: destination,
+        at: Date.now(),
+        report: reports?.[destination] ?? null,
+      };
+    }
+    return { ...view, metar: companionMetar?.report ?? null };
+  };
+  const companionText = (key: string): string =>
+    locales.translate(settings.ui.language, I18nNamespace.common, key);
+  const companionPairing = new CompanionPairing();
+  const companionServer = new CompanionServer({
+    pairing: companionPairing,
+    page: () => companionPage(companionText, settings.ui.language),
+    state: companionNow,
+  });
+  const companion = companionControl({
+    pairing: companionPairing,
+    server: companionServer,
+    settings: () => settings.companion,
+    saveEnabled: async (enabled) => {
+      settings = { ...settings, companion: { ...settings.companion, enabled } };
+      await settingsStore.save(settings);
+    },
+  });
   const server = await createHttpServer({
     logger,
     guard: new RequestGuard(sessionToken, portOf),
@@ -359,6 +435,19 @@ async function main(): Promise<void> {
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
+    aircraftProfiles: new AircraftProfileLibrary(
+      directories.data,
+      () => settings.paths.aircraftProfiles,
+    ),
+    timetables: new TimetableLibrary(directories.data),
+    ferryText: {
+      locales: () => locales.summaries().map((entry) => entry.locale),
+      text: (locale, key) => locales.translate(locale, I18nNamespace.common, key),
+    },
+    airlineData: new AirlineData(
+      path.join(directories.data, 'airlines'),
+      httpFetchBytes(WikimediaUserAgent),
+    ),
     navdata,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
@@ -369,6 +458,16 @@ async function main(): Promise<void> {
       );
       return littleNavmapPlansFolder(environment, settingsText);
     },
+    littleNavmapPerformance: async () => {
+      const environment = { platform, homeDirectory: os.homedir(), env: process.env };
+      const settingsText = await readFile(littleNavmapSettingsFile(environment), 'utf8').catch(
+        () => undefined,
+      );
+      const file = littleNavmapPerformanceFile(settingsText);
+      if (file === undefined) return undefined;
+      const text = await readFile(file, 'utf8').catch(() => undefined);
+      return text === undefined ? undefined : parseLnmPerf(text, path.basename(file));
+    },
     openPlan: (file) => openFile(platform, file),
     aboutAirport: airportAboutLookup(wikimediaJson),
     printBooklet: bookletPrinter({
@@ -378,7 +477,9 @@ async function main(): Promise<void> {
       workDirectory: os.tmpdir(),
       logger,
     }),
-    metars: metarLookup(fetchJson),
+    metars,
+    tafs: tafLookup(fetchJson),
+    companion,
     legSights: legSightsLookup({
       fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),
       store: folderSightStore(path.join(directories.data, FileName.sights)),
@@ -411,6 +512,40 @@ async function main(): Promise<void> {
         await settingsStore.save(settings);
       },
     },
+    paths: {
+      settings: async () => {
+        const logbookRead = logbookReader.where();
+        const folder = settings.paths.aircraftProfiles;
+        return {
+          ...settings.paths,
+          xplane: settings.xplane.installationPath,
+          xplaneInUse: installationPath,
+          logbookRead,
+          logbookFiles: logbookRead === null ? 0 : (await logbookFiles(logbookRead)).length,
+          aircraftProfilesFound:
+            folder !== null && (await stat(folder).catch(() => null))?.isDirectory() === true,
+        };
+      },
+      set: async ({ xplane, ...paths }) => {
+        settings = {
+          ...settings,
+          paths,
+          // Read at start: the new folder is used after a restart.
+          ...(xplane === undefined
+            ? {}
+            : { xplane: { ...settings.xplane, installationPath: xplane } }),
+        };
+        await settingsStore.save(settings);
+        // The flights match the logbook again with the new file.
+        await flightService.matchLogbook().catch((error: unknown) => {
+          logger.warn({ err: error }, 'logbook matching failed');
+        });
+      },
+      pick: (request) => pickPath(request),
+      isXPlaneFolder: async (folder) =>
+        (await stat(path.join(folder, 'Resources', 'plugins')).catch(() => null))?.isDirectory() ===
+        true,
+    },
     sources: {
       settings: () => ({ openAipKey: settings.sources.openAipApiKey !== null }),
       setOpenAipKey: async (key) => {
@@ -435,6 +570,14 @@ async function main(): Promise<void> {
     );
   }
 
+  await companion.startIfEnabled();
+  const companionStatus = companion.status();
+  if (companionStatus.error !== null) {
+    logger.error({ error: companionStatus.error }, 'companion could not start');
+  } else if (companionStatus.running) {
+    logger.info({ urls: companionStatus.urls }, 'companion listening');
+  }
+
   let stopping = false;
   const stop = async (reason: string): Promise<void> => {
     if (stopping) return;
@@ -445,6 +588,7 @@ async function main(): Promise<void> {
     flightService.connectionLost();
     await flightService.settled();
     await pluginLink.close();
+    await companionServer.stop().catch(() => undefined);
     await server.close();
     airports.close();
     await instanceFile.removeIfOwnedBy(process.pid);

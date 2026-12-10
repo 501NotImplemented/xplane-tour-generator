@@ -112,6 +112,8 @@
     "partBooklet": "its booklet",
     "regionsTitle": "Regions",
     "region": "Region",
-    "sourcesVisits": "Visits: the logbook, recorded flights and the parts' completed legs, as of printing."
+    "sourcesVisits": "Visits: the logbook, recorded flights and the parts' completed legs, as of printing.",
+    "routesFlown": "Routes flown",
+    "legendRoutes": "solid lines: routes flown, dashed: not yet"
   }
 }

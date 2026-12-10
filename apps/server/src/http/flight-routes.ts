@@ -101,6 +101,7 @@ export function registerFlightRoutes(app: HttpApp, flights: FlightService): void
     ),
   );
   app.get(ApiPath.pilotHistory, async () => flights.pilotHistory());
+  app.get(ApiPath.pilotLogbook, async () => flights.logbook());
   app.post(
     ApiPath.tourLegSelfReport,
     handle(

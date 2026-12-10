@@ -21,6 +21,12 @@ export interface TourEvent {
    * page), as a link only: the procedure itself is never reproduced.
    */
   readonly arrivalUrl?: string | undefined;
+  /**
+   * Airports near the event that take its overflow traffic, as the
+   * organiser or the year's NOTAM lists them: first among the last leg's
+   * alternates.
+   */
+  readonly alternates?: readonly string[] | undefined;
 }
 
 const MsPerDay = 86_400_000;

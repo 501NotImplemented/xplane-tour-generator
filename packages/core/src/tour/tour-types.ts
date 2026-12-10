@@ -9,6 +9,7 @@
  */
 import type { AircraftClass, AircraftClassId } from '../generator/generator.constants';
 import type { HybridSection } from '../generator/hybrid';
+import type { TourAircraftPerformance } from '../aircraft/runway-need';
 import type {
   GeneratorRequest,
   RouteLeg,
@@ -16,6 +17,7 @@ import type {
   ScoreBreakdown,
 } from '../generator/generator-types';
 import type { LegProgress } from '../flight/flight-types';
+import type { GeoBox } from '../sights/leg-sights';
 import type { IfrRoute } from '../navdata/navdata-types';
 import type {
   CoverMediaType,
@@ -43,6 +45,8 @@ export interface TourStop {
   readonly origin: StopOrigin;
   /** Ferry flights: fuel stop, night stop, customs… (reserved; null in M5). */
   readonly classification: string | null;
+  /** Not in X-Plane's airports: kept where the imported plan puts it, to be added. */
+  readonly notInXPlane?: true;
 }
 
 /** A point to pass on a leg, or an airport for a touch and go or a low pass. */
@@ -83,6 +87,26 @@ export interface TourLeg extends RouteLeg {
    * STAR and approach. Absent: the leg is planned direct.
    */
   readonly ifr?: IfrRoute;
+  /**
+   * A positioning leg of an airline tour: flown to reach the next route,
+   * not one of the airline's routes (section 22.1).
+   */
+  readonly positioning?: boolean;
+  /** The timetable flight the leg flies, as printed (section 22.1, slice 5). */
+  readonly timetable?: TimetableFlight;
+}
+
+/** A timetable line as printed, kept on the leg that flies it. */
+export interface TimetableFlight {
+  readonly flightNumber: string | null;
+  readonly days: string | null;
+  readonly departs: string | null;
+  readonly arrives: string | null;
+  readonly fare: string | null;
+  /** The aircraft type as printed; absent in tours made before it was kept. */
+  readonly aircraft?: string | null;
+  /** The timetable's currency ("rub."); null: not printed. */
+  readonly currency: string | null;
 }
 
 export interface DiversionRule {
@@ -169,6 +193,27 @@ export interface TourPicture {
   readonly retrievedAt: string;
 }
 
+/**
+ * Where a tour imported from someone else's work came from: the page it
+ * was published on, its author and the terms it was shared under. The
+ * tour names them wherever it is shown, and a package keeps them.
+ */
+export interface TourOrigin {
+  /** The site or publication, such as "flightsim.to". */
+  readonly site: string;
+  /** The page of the original. */
+  readonly url: string;
+  /** The original's title there. */
+  readonly title: string;
+  readonly author: string;
+  readonly authorUrl: string | null;
+  /** "CC BY-SA 4.0", or the site's terms, in plain text. */
+  readonly license: string;
+  /** The original's version, as its author numbered it. */
+  readonly version: string | null;
+  readonly retrievedAt: string;
+}
+
 /** The author's own cover image; the file is kept apart from the tour. */
 export interface TourCover {
   readonly mediaType: CoverMediaType;
@@ -220,6 +265,11 @@ export interface Tour {
     readonly classId: AircraftClassId;
     /** The class as it was when the tour was made. */
     readonly profile: AircraftClass;
+    /**
+     * The pilot's aircraft from Little Navmap: runways are checked against
+     * it, and its cruise speed times the legs. Absent: runways are not checked.
+     */
+    readonly performance?: TourAircraftPerformance | undefined;
   };
   /** Planned departure of the first leg, ISO 8601 UTC. */
   readonly plannedAt: string;
@@ -267,6 +317,8 @@ export interface Tour {
   readonly picture?: TourPicture | null | undefined;
   /** The author's cover image; absent or null: none (the photo is used). */
   readonly cover?: TourCover | null | undefined;
+  /** The original this tour was imported from; absent: the tour's own. */
+  readonly origin?: TourOrigin | undefined;
   /** Briefings by language code ("en", "uk"); absent in older tours. */
   readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
   /** Scenery the author recommends or requires; absent in older tours. */
@@ -302,4 +354,13 @@ export interface TourSummary {
   readonly titles?: Readonly<Record<string, string>> | undefined;
   /** Present (false) only for a generated tour not reviewed yet. */
   readonly reviewed?: false | undefined;
+  /** Where an imported tour comes from: the list tells them from the pilot's own. */
+  readonly origin?: { readonly site: string; readonly author: string } | undefined;
+  /** Legs flown so far (a diversion counted); absent in older summaries. */
+  readonly legsFlown?: number | undefined;
+  /** The box round its airports, degrees: the list can keep the tours in the map's view. */
+  readonly area?: GeoBox | undefined;
+  /** A tour in progress: the first leg not flown yet. */
+  readonly nextLeg?:
+    { readonly index: number; readonly from: string; readonly to: string } | undefined;
 }

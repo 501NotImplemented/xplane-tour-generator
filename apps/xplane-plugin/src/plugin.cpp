@@ -19,6 +19,10 @@
 // before the flight model (protocol 3): the only flight loop phase where
 // XPLMInitFlight may start a new flight.
 //
+// While the companion window is open, the flight loop asks the application
+// for its text every few seconds (companion-request); the answer replaces
+// what the window shows.
+//
 // Every XPLM call happens on the main thread; see server_link.h. Exceptions
 // never cross into X-Plane: each callback catches everything.
 #include <XPLMDataAccess.h>
@@ -36,7 +40,10 @@
 #include <nlohmann/json.hpp>
 #include <optional>
 #include <string>
+#include <utility>
+#include <vector>
 
+#include "companion_window.h"
 #include "plugin_menu.h"
 #include "protocol.h"
 #include "server_link.h"
@@ -58,6 +65,10 @@ constexpr float kFlightLoopIntervalSeconds = 0.2f;
 // After a new flight starts, its flight plan waits this long before it goes
 // into the FMS/GPS, so the new aircraft's avionics have started.
 constexpr double kFlightPlanDelaySeconds = 2.0;
+// The companion window asks for new text this often while it is open.
+constexpr double kCompanionRefreshSeconds = 5.0;
+constexpr char kCompanionWaiting[] =
+    "Waiting for X-Plane Tour Generator. Start the application; it connects by itself.";
 // XPLMGetPluginInfo writes paths into a caller buffer of at least this size.
 constexpr std::size_t kPathBufferSize = 512;
 
@@ -153,7 +164,7 @@ bool CarriesAircraftIndex(int message) {
 // XPluginDisable, so a disabled plugin holds no resources.
 class Bridge {
  public:
-  Bridge() : menu_([this] { ToggleLink(); }) {
+  Bridge() : menu_([this] { ToggleLink(); }, [this] { ToggleCompanion(); }) {
     XPLMCreateFlightLoop_t loop{};
     loop.structSize = sizeof(loop);
     loop.phase = xplm_FlightLoop_Phase_BeforeFlightModel;
@@ -165,6 +176,7 @@ class Bridge {
   }
 
   ~Bridge() {
+    companion_.reset();
     link_.reset();
     if (flightLoop_ != nullptr) XPLMDestroyFlightLoop(flightLoop_);
   }
@@ -205,6 +217,7 @@ class Bridge {
     }
     if (!link_) {
       menu_.SetStatus(linkEnabled_ ? refusal_.empty() ? "no connection file" : refusal_ : "off");
+      if (companion_ && companion_->Visible()) companion_->SetWaiting(kCompanionWaiting);
       return;
     }
 
@@ -215,6 +228,7 @@ class Bridge {
     if (!link_) return;  // refused by the server
 
     if (accepted_) link_->Post(Dump(sampler_->Sample(XPLMGetElapsedTime())));
+    RequestCompanion();
     menu_.SetStatus(accepted_ ? "connected" : "waiting for the application");
   }
 
@@ -231,6 +245,8 @@ class Bridge {
       SendAircraft();
     } else if (type == protocol::message::kCommand) {
       RunCommand(json);
+    } else if (type == protocol::message::kCompanion) {
+      ShowCompanion(json);
     } else if (type == protocol::message::kRejected) {
       refusal_ = "refused: " + json.value(protocol::field::kReason, std::string("unknown"));
       Log("The application " + refusal_ + ". Fix it, then re-enable the link in the menu.");
@@ -314,6 +330,39 @@ class Bridge {
     }
   }
 
+  void ToggleCompanion() {
+    if (!companion_) companion_ = std::make_unique<CompanionWindow>();
+    companion_->Toggle();
+    companionAskedAt_ = 0;  // ask at once
+    if (companion_->Visible() && !accepted_) companion_->SetWaiting(kCompanionWaiting);
+  }
+
+  void RequestCompanion() {
+    if (!companion_ || !companion_->Visible()) return;
+    if (!accepted_) {
+      companion_->SetWaiting(kCompanionWaiting);
+      return;
+    }
+    const double now = XPLMGetElapsedTime();
+    if (companionAskedAt_ != 0 && now - companionAskedAt_ < kCompanionRefreshSeconds) return;
+    companionAskedAt_ = now;
+    link_->Post(Dump(nlohmann::json{{protocol::field::kType, protocol::message::kCompanionRequest}}));
+  }
+
+  void ShowCompanion(const nlohmann::json& json) {
+    if (!companion_) return;
+    std::vector<CompanionLine> lines;
+    const auto items = json.value(protocol::field::kLines, nlohmann::json::array());
+    for (const auto& item : items) {
+      if (lines.size() >= protocol::kMaxCompanionLines) break;
+      if (!item.is_object()) continue;
+      lines.push_back(CompanionLine{
+          item.value(protocol::field::kText, std::string()),
+          CompanionWindow::StyleOf(item.value(protocol::field::kStyle, std::string()))});
+    }
+    companion_->SetContent(json.value(protocol::field::kTitle, std::string()), std::move(lines));
+  }
+
   void ToggleLink() {
     linkEnabled_ = !linkEnabled_;
     menu_.SetLinkEnabled(linkEnabled_);
@@ -328,6 +377,9 @@ class Bridge {
   std::unique_ptr<TelemetrySampler> sampler_;
   std::unique_ptr<AircraftReader> aircraft_;
   std::unique_ptr<ServerLink> link_;
+  // Made the first time the user opens it from the menu.
+  std::unique_ptr<CompanionWindow> companion_;
+  double companionAskedAt_ = 0;
   bool linkEnabled_ = true;
   bool accepted_ = false;
   std::string refusal_;

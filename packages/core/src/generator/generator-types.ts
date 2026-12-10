@@ -4,6 +4,7 @@
  * and writes candidates: routes with their legs, alternates, warnings and a
  * score that shows its parts.
  */
+import type { LnmRunwayType } from '../aircraft/runway-need';
 import type { TourEvent } from '../event/event';
 import type {
   AircraftClassId,
@@ -46,6 +47,11 @@ export interface GeneratorAirport {
   readonly elevationFeet?: number;
   /** Land and water runways and helipads. */
   readonly runways: readonly GeneratorRunway[];
+  /**
+   * Not in X-Plane's airports: a field a plan flies to that X-Plane does
+   * not have (yet), placed where the plan puts it. No runways are known.
+   */
+  readonly notInXPlane?: boolean;
 }
 
 export interface GeneratorRequest {
@@ -132,13 +138,18 @@ export const WarningCode = {
   darkLeg: 'dark-leg',
   /** A military airfield the user chose as departure or destination. */
   militaryAirport: 'military-airport',
-  /** Runway too short or surface wrong for the aircraft class (an airport the user chose). */
+  /**
+   * No runway the pilot's aircraft takes, by its Little Navmap performance
+   * file (runway length and type); not checked without one.
+   */
   unsuitableAirport: 'unsuitable-airport',
   /** A leg outside the leg range (after an edit): longer than the class flies, or very short. */
   legTooLong: 'leg-too-long',
   legTooShort: 'leg-too-short',
   /** A stop in a country whose airspace is closed to civil flights: fly it in the simulator only. */
   simulationOnly: 'simulation-only',
+  /** A stop X-Plane does not have: its scenery has to be added before it is flown. */
+  notInXPlane: 'not-in-xplane',
   /** Clear customs: a border leg's airport (`ident`) is not an airport of entry. */
   customsMissing: 'customs-missing',
   /** Clear customs: a border leg's country (`ident`) has no list of airports of entry. */
@@ -154,6 +165,14 @@ export interface RouteWarning {
   readonly radiusNm?: number;
   /** The leg range limit a leg breaks, nautical miles. */
   readonly limitNm?: number;
+  /** An unsuitable airport: its longest runway the aircraft takes, meters (0: none). */
+  readonly longestMeters?: number;
+  /** An unsuitable airport: the runway the aircraft needs, meters; null: any length. */
+  readonly needMeters?: number | null;
+  /** An unsuitable airport: the runway type the aircraft needs (Little Navmap's). */
+  readonly runwayType?: LnmRunwayType | null;
+  /** An unsuitable airport: the aircraft, as its performance file names it. */
+  readonly aircraftName?: string;
 }
 
 export interface Alternate {

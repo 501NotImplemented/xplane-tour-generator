@@ -24,12 +24,16 @@ import {
   type LegReportingPoints,
   type LegAirspaces,
   type MetarReports,
+  type TafReports,
   type Sight,
   type SourceSettings,
+  type PathSettings,
   type CatalogSettings,
   type ScoreWeights,
   type ScoreWeightSettings,
   type XPlaneLinkStatus,
+  airlineRouteProgress,
+  type PilotStatisticsResponse,
 } from '@xtour/core';
 import {
   GenerateCandidatesInput,
@@ -43,11 +47,14 @@ import {
   type GrandTourLibrary,
   type SeriesLibrary,
   type EventLibrary,
+  type AirlineData,
   type TourApiOptions,
   type TourLibrary,
   CatalogService,
   type CatalogCache,
   type FetchBytes,
+  type AircraftProfileLibrary,
+  type TimetableLibrary,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
 import type { Logger } from '../logging';
@@ -60,6 +67,8 @@ import { registerTourRoutes } from './tour-routes';
 import { registerCatalogRoutes } from './catalog-routes';
 import { registerXPlaneRoutes } from './xplane-routes';
 import { registerFlightRoutes } from './flight-routes';
+import { registerCompanionRoutes } from './companion-routes';
+import type { CompanionControl } from '../companion/companion-control';
 import type { FlightService } from '../flight/flight-service';
 import type { XPlaneService } from '../xplane/xplane-service';
 
@@ -108,11 +117,19 @@ export interface HttpServerServices {
   readonly fmsFolder?: () => string | undefined;
   /** Little Navmap's plan folder, and opening a plan there. */
   readonly littleNavmapFolder?: TourApiOptions['littleNavmapFolder'];
+  readonly littleNavmapPerformance?: TourApiOptions['littleNavmapPerformance'];
   /** Grand tours (plan, section 3.10); absent: not offered. */
   readonly grandTours?: GrandTourLibrary;
   /** Tour series (plan, section 13); absent: not offered. */
   readonly series?: SeriesLibrary;
   readonly ownEvents?: EventLibrary;
+  /** The pilot's aircraft profiles (ferry flights); absent: not offered. */
+  readonly aircraftProfiles?: AircraftProfileLibrary;
+  /** The pilot's timetables read from pictures; absent: not offered. */
+  readonly timetables?: TimetableLibrary;
+  /** The app's texts for a saved ferry tour's briefing. */
+  readonly ferryText?: TourApiOptions['ferryText'];
+  readonly airlineData?: AirlineData;
   /** X-Plane's navdata for IFR routes (plan, section 22); absent: legs stay direct. */
   readonly navdata?: TourApiOptions['navdata'];
   readonly openPlan?: TourApiOptions['openPlan'];
@@ -124,6 +141,8 @@ export interface HttpServerServices {
   readonly printBooklet?: (tourId: string, language: string) => Promise<Buffer>;
   /** The latest METARs; absent: the endpoint answers 503. */
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
+  /** TAFs for the weather check; absent: the endpoint answers 503. */
+  readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
   /** Sights along a leg (Wikidata); absent: the endpoint answers 503. */
   readonly legSights?: (leg: SightsLeg, language: string) => Promise<Sight[]>;
   /** VFR reporting points of a leg (openAIP); absent: the endpoint answers 503. */
@@ -147,6 +166,27 @@ export interface HttpServerServices {
     /** {} goes back to balanced. */
     readonly set: (weights: ScoreWeights) => Promise<void>;
   };
+  /** The second-screen companion; absent: not offered. */
+  readonly companion?: CompanionControl;
+  /** Where the logbook and the aircraft profiles are read from; absent: not offered. */
+  readonly paths?: {
+    readonly settings: () => Promise<PathSettings>;
+    readonly set: (paths: {
+      readonly logbook: string | null;
+      readonly aircraftProfiles: string | null;
+      /** Absent: unchanged. */
+      readonly xplane?: string | null;
+    }) => Promise<void>;
+    /** Whether the folder holds an X-Plane (its Resources/plugins). */
+    readonly isXPlaneFolder: (folder: string) => Promise<boolean>;
+    /** Shows the Windows dialog; null: closed without a pick. */
+    readonly pick: (request: {
+      readonly kind: 'file' | 'folder';
+      readonly title: string;
+      readonly initial: string | null;
+      readonly filter?: string;
+    }) => Promise<string | null>;
+  };
   /** The user's keys of outside sources; absent: not offered. */
   readonly sources?: {
     readonly settings: () => SourceSettings;
@@ -162,6 +202,9 @@ const AboutQuery = z.object({ language: z.string().min(1).max(MaxQueryLength).op
 const BookletParams = z.object({ id: z.string().min(1).max(MaxQueryLength) });
 const BookletBody = z.object({ language: z.string().min(1).max(MaxQueryLength) });
 const MaxMetarAirports = 10;
+/** A few candidates' airports at once. */
+const MaxTafAirports = 100;
+const MaxTafQueryLength = 1000;
 const MetarQuery = z.object({
   idents: z
     .string()
@@ -169,6 +212,15 @@ const MetarQuery = z.object({
     .max(MaxQueryLength)
     .transform((value) => [...new Set(value.split(',').filter((ident) => ident !== ''))])
     .pipe(z.array(z.string()).min(1).max(MaxMetarAirports)),
+});
+
+const TafQuery = z.object({
+  idents: z
+    .string()
+    .min(1)
+    .max(MaxTafQueryLength)
+    .transform((value) => [...new Set(value.split(',').filter((ident) => ident !== ''))])
+    .pipe(z.array(z.string()).min(1).max(MaxTafAirports)),
 });
 const LegQuery = z.object({
   from: z.string().min(1).max(MaxQueryLength),
@@ -179,6 +231,21 @@ const MaxKeyLength = 200;
 /** {} (every part balanced) or weights that leave at least one part on. */
 const ScoreWeightsBody = z.object({
   weights: z.union([z.object({}).strict(), ScoreWeightsSchema]),
+});
+/** Longest path Windows takes. */
+const MaxPathLength = 32_767;
+const PathValue = z.string().trim().max(MaxPathLength).nullable();
+const PathsBody = z.object({
+  logbook: PathValue,
+  aircraftProfiles: PathValue,
+  xplane: PathValue.optional(),
+});
+const MaxDialogText = 200;
+const PickPathBody = z.object({
+  kind: z.enum(['file', 'folder']),
+  title: z.string().trim().min(1).max(MaxDialogText),
+  initial: PathValue,
+  filter: z.string().max(MaxDialogText).optional(),
 });
 const OpenAipKeyBody = z.object({
   key: z
@@ -206,15 +273,25 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.littleNavmapFolder === undefined
       ? {}
       : { littleNavmapFolder: services.littleNavmapFolder }),
+    ...(services.littleNavmapPerformance === undefined
+      ? {}
+      : { littleNavmapPerformance: services.littleNavmapPerformance }),
     ...(services.openPlan === undefined ? {} : { openPlan: services.openPlan }),
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),
     ...(services.ownEvents === undefined ? {} : { ownEvents: services.ownEvents }),
+    ...(services.aircraftProfiles === undefined
+      ? {}
+      : { aircraftProfiles: services.aircraftProfiles }),
+    ...(services.timetables === undefined ? {} : { timetables: services.timetables }),
+    ...(services.ferryText === undefined ? {} : { ferryText: services.ferryText }),
+    ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.flights === undefined
       ? {}
       : {
           visited: async () => (await services.flights?.pilotHistory())?.visited ?? [],
+          flown: async () => (await services.flights?.pilotHistory())?.flown ?? [],
         }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
     ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),
@@ -407,6 +484,43 @@ export async function createHttpServer(services: HttpServerServices) {
     return services.sources.settings();
   });
 
+  app.get(ApiPath.settingsPaths, async (_request, reply) => {
+    if (services.paths === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    return services.paths.settings();
+  });
+
+  app.put(ApiPath.settingsPaths, async (request, reply) => {
+    const body = PathsBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not paths' });
+    if (services.paths === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    const blank = (value: string | null) => (value === null || value === '' ? null : value);
+    const xplane = body.data.xplane === undefined ? undefined : blank(body.data.xplane);
+    if (typeof xplane === 'string' && !(await services.paths.isXPlaneFolder(xplane)))
+      return reply.code(HttpStatus.badRequest).send({ error: 'not-xplane-folder' });
+    await services.paths.set({
+      logbook: blank(body.data.logbook),
+      aircraftProfiles: blank(body.data.aircraftProfiles),
+      ...(xplane === undefined ? {} : { xplane }),
+    });
+    return services.paths.settings();
+  });
+
+  app.post(ApiPath.settingsPickPath, async (request, reply) => {
+    const body = PickPathBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not a request' });
+    if (services.paths === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    const { filter, ...rest } = body.data;
+    const path = await services.paths.pick({
+      ...rest,
+      initial: rest.initial === '' ? null : rest.initial,
+      ...(filter === undefined ? {} : { filter }),
+    });
+    return { path };
+  });
+
   app.put(ApiPath.settingsOpenAipKey, async (request, reply) => {
     const body = OpenAipKeyBody.safeParse(request.body);
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not a key' });
@@ -437,6 +551,47 @@ export async function createHttpServer(services: HttpServerServices) {
       return reply
         .code(HttpStatus.serviceUnavailable)
         .send({ error: error instanceof Error ? error.message : 'booklet could not be printed' });
+    }
+  });
+
+  app.get(ApiPath.pilotStatistics, async (_request, reply) => {
+    if (services.flights === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    const { statistics, flown } = await services.flights.statistics((ident) =>
+      services.airports.airport(ident),
+    );
+    const airlines: PilotStatisticsResponse['airlines'][number][] = [];
+    for (const summary of (await services.grandTours?.list()) ?? []) {
+      if (summary.airline === undefined) continue;
+      const grand = await services.grandTours?.get(summary.id);
+      if (grand?.airline === undefined) continue;
+      const progress = airlineRouteProgress(grand.airline.routes, flown);
+      airlines.push({
+        id: grand.id,
+        name: grand.name,
+        airline: grand.airline.name,
+        total: progress.total,
+        flown: progress.flown,
+        percent: progress.percent,
+      });
+    }
+    return { ...statistics, airlines } satisfies PilotStatisticsResponse;
+  });
+
+  app.get(ApiPath.taf, async (request, reply) => {
+    const query = TafQuery.safeParse(request.query);
+    if (!query.success)
+      return reply.code(HttpStatus.badRequest).send({ error: query.error.issues });
+    if (services.tafs === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    const airports = query.data.idents
+      .map((ident) => services.airports.airport(ident))
+      .filter((airport) => airport !== undefined);
+    try {
+      return await services.tafs(airports);
+    } catch (error) {
+      services.logger.warn({ err: error }, 'TAF lookup failed');
+      return reply.code(HttpStatus.badGateway).send({ error: 'TAF lookup failed' });
     }
   });
 
@@ -499,6 +654,7 @@ export async function createHttpServer(services: HttpServerServices) {
   registerTourRoutes(app, api);
   if (services.xplane !== undefined) registerXPlaneRoutes(app, services.xplane);
   if (services.flights !== undefined) registerFlightRoutes(app, services.flights);
+  if (services.companion !== undefined) registerCompanionRoutes(app, services.companion);
   const catalogs = services.catalogs;
   const library = services.tours;
   if (catalogs !== undefined && library !== undefined) {

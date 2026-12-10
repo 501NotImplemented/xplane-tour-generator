@@ -1,0 +1,76 @@
+/**
+ * The Airlines section (plan, section 22.1): an airline's routes as the
+ * card lists them and the map draws them, apart from the component so
+ * they can be tested without a page.
+ */
+import { CommonKey, RouteGap, type AirlineRoute } from '@xtour/core';
+import type { AirlineNetwork } from './api-client';
+import type { DrawnRoute } from './map/route-layers';
+import { FullHue, HueHashFactor } from './airline.constants';
+
+/** A route's key: its two airports. */
+export const routeKey = (route: Pick<AirlineRoute, 'from' | 'to'>): string =>
+  `${route.from}-${route.to}`;
+
+export const GapKeys: Readonly<Record<RouteGap, CommonKey>> = {
+  [RouteGap.unknownAirport]: CommonKey.airlinesGapUnknown,
+  [RouteGap.closed]: CommonKey.airlinesGapClosed,
+  [RouteGap.unsuitable]: CommonKey.airlinesGapUnsuitable,
+  [RouteGap.tooLong]: CommonKey.airlinesGapTooLong,
+};
+
+/** The routes the class can fly, and those it cannot, each list as the API ordered it. */
+export function splitRoutes(routes: readonly AirlineRoute[]): {
+  readonly flyable: AirlineRoute[];
+  readonly gaps: AirlineRoute[];
+} {
+  return {
+    flyable: routes.filter((route) => route.gap === null),
+    gaps: routes.filter((route) => route.gap !== null),
+  };
+}
+
+/** The ticked flyable routes on the map, each its own line; undefined when none. */
+export function drawnNetwork(
+  network: AirlineNetwork,
+  unticked: ReadonlySet<string>,
+): DrawnRoute | undefined {
+  const ticked = splitRoutes(network.routes).flyable.filter(
+    (route) => !unticked.has(routeKey(route)),
+  );
+  if (ticked.length === 0) return undefined;
+  const used = new Set(ticked.flatMap((route) => [route.from, route.to]));
+  return {
+    airports: network.airports.filter((airport) => used.has(airport.ident)),
+    legs: [],
+    segments: ticked.map((route) => [route.from, route.to] as const),
+    key: `airline-${network.airline.code}`,
+  };
+}
+
+/** The ticked flyable routes, as the airline tour takes them. */
+export function tickedRoutes(
+  routes: readonly AirlineRoute[],
+  unticked: ReadonlySet<string>,
+): [string, string][] {
+  return splitRoutes(routes)
+    .flyable.filter((route) => !unticked.has(routeKey(route)))
+    .map((route) => [route.from, route.to]);
+}
+
+/** Airports a tour of these routes may start at: the hubs first, then the rest alphabetically. */
+export function startAirports(
+  routes: readonly (readonly [string, string])[],
+  hubs: readonly string[],
+): string[] {
+  const used = new Set(routes.flat());
+  const first = hubs.filter((hub) => used.has(hub));
+  return [...first, ...[...used].filter((ident) => !first.includes(ident)).sort()];
+}
+
+/** A steady colour for an airline's badge, from its code: the same airline, the same hue. */
+export function badgeHue(code: string): number {
+  let hash = 0;
+  for (const char of code) hash = (hash * HueHashFactor + char.charCodeAt(0)) % FullHue;
+  return hash;
+}

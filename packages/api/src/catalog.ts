@@ -10,8 +10,8 @@
  */
 import { createHash } from 'node:crypto';
 import { z } from 'zod';
-import { CatalogPaths, summarizeTour, type Tour } from '@xtour/core';
-import { DefaultLicense, ManifestBound, PackageLimit } from './tour-package.constants';
+import { CatalogPaths, summarizeTour, TourLimit, type Tour } from '@xtour/core';
+import { DefaultLicense, ManifestBound } from './tour-package.constants';
 import { PackageError, readPackage } from './tour-package';
 
 export const CatalogFormat = {
@@ -49,7 +49,7 @@ export const CatalogEntrySchema = z.object({
   countries: z.array(Code).max(ManifestBound.countries),
   aircraftClass: Word,
   type: Word,
-  route: z.array(Code).max(PackageLimit.maxFiles),
+  route: z.array(Code).max(TourLimit.maxStops),
   legs: z.number().int().nonnegative(),
   totalNm: z.number().nonnegative(),
   flightMinutes: z.number().nonnegative(),

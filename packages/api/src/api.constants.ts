@@ -7,6 +7,13 @@ export const ApiLimit = {
   /** When an event usually takes place, in words. */
   maxRecurrenceLength: 200,
   maxEventNoteLength: 500,
+  /** Overflow airports an event lists. */
+  maxEventAlternates: 10,
+  /** Airlines a search returns at most. */
+  maxAirlineResults: 30,
+  maxAirlineCodeLength: 4,
+  /** Routes an airline tour flies at most. */
+  maxAirlineTourRoutes: 1000,
   /** Bases of one fly-in group: one tour each. */
   minFlyInBases: 2,
   maxFlyInBases: 10,
@@ -17,7 +24,8 @@ export const ApiLimit = {
   /** Longer than any runway on Earth; a guard against nonsense, not a rule. */
   maxRunwayMeters: 20_000,
   maxLegNm: 5000,
-  maxTotalNm: 50_000,
+  /** A guard against nonsense: a tour round the world many times over is still a tour. */
+  maxTotalNm: 1_000_000,
   maxExcluded: 200,
   /** Visited airports a request may avoid. */
   maxAvoided: 5000,
@@ -50,4 +58,13 @@ export const TourDraftFormat = {
   version: 1,
   folder: 'tours',
   extension: '.json',
+} as const;
+
+/** Where an airline comes in the browsed list: lower first. */
+export const AirlineBrowseRank = {
+  opened: 0,
+  /** Both codes: an airline that flies. */
+  flying: 1,
+  /** An IATA code alone: reservation systems and the like. */
+  other: 2,
 } as const;

@@ -23,6 +23,11 @@ import {
   AddEventInput,
   EventIdInput,
   PlanFlyInInput,
+  SearchAirlinesInput,
+  AirlineNetworkInput,
+  AirlineTourInput,
+  ImportTimetableInput,
+  RefreshAirlinesInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -47,12 +52,19 @@ import {
   type GenerateCandidatesResult,
   type HybridResult,
   type SeriesPreview,
+  SaveAircraftProfileInput,
+  PlanFerryInput,
+  CheckWeatherInput,
+  SaveFerryInput,
+  AircraftProfileIdInput,
+  MaxLnmPerfLength,
   type TourApi,
 } from '@xtour/api';
 import {
   Application,
   customsCoverage,
   PlanFileMaxBytes,
+  planFileText,
   TourLimit,
   type GeneratorAirport,
   SeriesPresets,
@@ -80,7 +92,9 @@ const ImportLnmplnFilesInput = ImportLnmplnInput.omit({ plans: true }).extend({
     .array(z.string().min(1).max(ApiLimit.maxFileNameLength))
     .min(1)
     .max(TourLimit.maxStops)
-    .describe('Paths of .lnmpln, .fms or .gpx files, one leg each, in the order they are flown'),
+    .describe(
+      'Paths of .lnmpln, .fms, .gpx or MSFS .pln files, one leg each, in the order they are flown',
+    ),
 });
 
 export interface McpServerOptions {
@@ -99,7 +113,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     {
       title: 'Search airports',
       description:
-        'Airports X-Plane uses, by words (ident, IATA, name, city) and filters. Up to 50 results.',
+        'Airports X-Plane uses, by words (ident, IATA, name, city) and filters. Up to 50 results.' +
+        ' Example: {"query":"Lviv","countries":["UA"],"limit":5}.',
       inputSchema: SearchAirportsInput,
       annotations: reading,
     },
@@ -125,7 +140,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'Point-to-point, loop or hub-and-spoke routes for an aircraft class, best first, ' +
         'with legs (times ' +
         'in UTC, true and magnetic courses), alternates per leg, warnings and the score ' +
-        'with its parts. The returned request (seed, plannedAt) makes the same routes again.',
+        'with its parts. The returned request (seed, plannedAt) makes the same routes again.' +
+        ' Example, a VFR loop from Lviv in a C172: {"topology":"radial-loop","departure":"UKLL","stops":4,"aircraftClass":"light-piston","countries":["UA"],"plannedAt":"2027-06-01T07:00:00Z"}; show the pilot the candidates, then save_tour with the returned request and the rank they pick.',
       inputSchema: GenerateCandidatesInput,
       annotations: reading,
     },
@@ -141,7 +157,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'hub-and-spoke), the base when none is given, the stops and the destination, within ' +
         'the aircraft class and countries given, then returns the candidates as ' +
         'generate_candidates does. The returned request makes the same routes again and is ' +
-        'what save_tour takes.',
+        'what save_tour takes.' +
+        ' Example: {"aircraftClass":"stol","countries":["NO"]}.',
       inputSchema: SurpriseInput,
       annotations: reading,
     },
@@ -160,7 +177,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'do not meet are joined by a direct leg, a loop comes back to its base. Returns the ' +
         'route built and scored like the candidates of request, notes on joins and repeated ' +
         'stops, and the scores of the candidates used, to compare. Pass every request ' +
-        'exactly as generate_candidates returned it.',
+        'exactly as generate_candidates returned it.' +
+        ' Example, airports 0-3 of candidate 1 and then 2-5 of candidate 2 of a second run: {"request":<run 0>,"otherRequests":[<run 1>],"sections":[{"rank":1,"from":0,"to":3},{"run":1,"rank":2,"from":2,"to":5}]}.',
       inputSchema: ComposeHybridInput,
       annotations: reading,
     },
@@ -222,6 +240,42 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.getPilotStatistics,
+    {
+      title: 'Get pilot statistics',
+      description:
+        "The pilot's flying in numbers, from X-Plane's logbooks and the flights the application " +
+        'recorded (a flight in both counted once): flights, hours, landings, distance (NM), ' +
+        'airports, countries and regions, by aircraft and by year, the longest flight, the first ' +
+        'flight, every place and route flown, and how many flights came from each source. Use it ' +
+        'for "how much have I flown", "which countries are left", or to pick a new region.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(() => api.pilotStatistics()),
+  );
+
+  server.registerTool(
+    ToolName.checkWeather,
+    {
+      title: 'Check the weather of a tour',
+      description:
+        "Each leg's departure and arrival against the TAFs (aviationweather.gov) at the planned " +
+        'times, sampled 30 min either side, against VFR minima (5 km, 1000 ft) or IFR minima ' +
+        '(0.8 km, 200 ft). Per airport a status: ok, marginal (VFR only: under 8 km or 3000 ft), ' +
+        'below, temporary-below (a TEMPO or PROB spell below), no-forecast (beyond the TAF) or ' +
+        'no-taf; totals below, caution and unknown. A forecast, not a briefing: say so. Give ' +
+        'tourId for a saved tour, or legs with ' +
+        'times, for example a candidate of generate_candidates: {"legs":[{"from":"EGLL",' +
+        '"to":"EHAM","departAt":"2027-05-01T09:00:00Z","arriveAt":"2027-05-01T10:10:00Z"}],' +
+        '"visualRules":false}. TAFs reach about 30 hours ahead.',
+      inputSchema: CheckWeatherInput,
+      annotations: { ...reading, openWorldHint: true },
+    },
+    (input) => answerLater(() => api.checkWeather(input)),
+  );
+
+  server.registerTool(
     ToolName.authoringGuide,
     {
       title: 'Authoring guide',
@@ -267,7 +321,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Save tour',
       description:
         'Saves candidate number `rank` of a request as a new tour in the library; never ' +
-        'overwrites. Pass the request exactly as generate_candidates returned it.',
+        'overwrites. Pass the request exactly as generate_candidates returned it.' +
+        ' Example: {"name":"Lviv loop","request":<the request generate_candidates returned>,"rank":2,"tags":["vfr"]}.',
       inputSchema: SaveTourInput,
       annotations: writing,
     },
@@ -307,7 +362,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       description:
         'Adds, removes, moves or replaces stops of a tour; legs, times, alternates, ' +
         'warnings and score are worked out again. The version replaced is kept in the ' +
-        "library's history.",
+        "library's history." +
+        ' Example, add UKLI before the third airport: {"id":"<tour id>","edits":[{"kind":"add","index":2,"ident":"UKLI"}]}.',
       inputSchema: EditTourInput,
       annotations: writing,
     },
@@ -358,7 +414,7 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Import flight plans',
       description:
         'A new tour from flight plan files, one leg each, flown in the order given: Little ' +
-        'Navmap .lnmpln, X-Plane .fms or GPX (a route, waypoints or a track, whose ends are ' +
+        'Navmap .lnmpln, X-Plane .fms, Microsoft Flight Simulator .pln or GPX (a route, waypoints or a track, whose ends are ' +
         'taken as the nearest airports). Every airport must be in the database; the route ' +
         'is worked out again and the points ' +
         "between the airports become the legs' waypoints. Plans that do not join up get a leg " +
@@ -372,7 +428,7 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
           input.files.map(async (file) => {
             if ((await stat(file)).size > PlanFileMaxBytes)
               throw new Error(`${file} is larger than a flight plan.`);
-            return { name: path.basename(file), text: await readFile(file, 'utf8') };
+            return { name: path.basename(file), text: planFileText(await readFile(file)) };
           }),
         );
         const result = await api.importLnmpln({
@@ -380,6 +436,9 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
           plans,
           ...(input.name === undefined ? {} : { name: input.name }),
           ...(input.plannedAt === undefined ? {} : { plannedAt: input.plannedAt }),
+          ...(input.splitAtAirports === undefined
+            ? {}
+            : { splitAtAirports: input.splitAtAirports }),
         });
         return { tour: brief(result.tour), warnings: result.warnings };
       }),
@@ -408,7 +467,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'A "visit every airport" tour of a country or its regions (ISO 3166-2, e.g. UA-46) for ' +
         'an aircraft class: how many airports match, how many are visited already, the ' +
         'stages, legs, connecting stops, distance and flying time, and the regions with ' +
-        'their airport counts. Nothing is saved; create_grand_tour saves it.',
+        'their airport counts. Nothing is saved; create_grand_tour saves it.' +
+        ' Example, every airport of the Lviv region in a STOL aircraft from Lviv: {"regions":["UA-46"],"aircraftClass":"stol","start":"UKLL","stageLegs":5}.',
       inputSchema: GrandTourRequestInput,
       annotations: reading,
     },
@@ -454,7 +514,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       description:
         'Progress of a grand tour: airports visited (logbook, recorder, flown stages), in the ' +
         'stage being flown and remaining, counts per region, and each stage with its tour id ' +
-        'and completed legs.',
+        'and completed legs. An airline tour also gives airline: its routes, each flown or ' +
+        'not (either direction, in the tour or outside it), and the count.',
       inputSchema: GrandTourIdInput,
       annotations: reading,
     },
@@ -538,6 +599,227 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.searchAirlines,
+    {
+      title: 'Search airlines',
+      description:
+        'Airlines of the downloaded VRS standing-data list (CC0), by ICAO or IATA code or ' +
+        'part of the name. fetchedAt null: the list was never downloaded; ask the pilot ' +
+        'before calling refresh_airlines.',
+      inputSchema: SearchAirlinesInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.searchAirlines(input)),
+  );
+
+  server.registerTool(
+    ToolName.refreshAirlines,
+    {
+      title: 'Download the airline list',
+      description:
+        'Downloads the airline list of VRS standing-data again (goes online; a few hundred ' +
+        'kilobytes), or with historic the OpenFlights files of historic airlines (routes as ' +
+        'of June 2014, a few megabytes). Only when the pilot asks.',
+      inputSchema: RefreshAirlinesInput,
+      annotations: { ...writing, idempotentHint: true, openWorldHint: true },
+    },
+    (input) => answerLater(async () => api.refreshAirlines(input)),
+  );
+
+  server.registerTool(
+    ToolName.airlineNetwork,
+    {
+      title: "An airline's routes",
+      description:
+        "An airline's routes for an aircraft class: each airport pair once, its distance, " +
+        'whether it passes a hub, and why the class cannot fly it (gap). Downloaded from VRS ' +
+        'standing-data the first time (online) and kept; refresh downloads again. hubsOnly ' +
+        '(default) keeps the routes through the hubs: the data keeps old and charter routes ' +
+        'with no date, so say so to the pilot and let them drop routes.',
+      inputSchema: AirlineNetworkInput,
+      annotations: { ...writing, idempotentHint: true, openWorldHint: true },
+    },
+    (input) => answerLater(async () => api.airlineNetwork(input)),
+  );
+
+  server.registerTool(
+    ToolName.planAirlineTour,
+    {
+      title: 'Plan an airline network tour',
+      description:
+        'Chains the given routes of an airline (from airline_network, the ones the pilot kept) ' +
+        'into one tour: every route once in either direction, each leg leaving where the last ' +
+        'landed; where the chain breaks, positioning legs (marked as such), as few as possible. ' +
+        'Cut into parts of partLegs legs. With save false, only the plan (nothing saved); ' +
+        'otherwise saved as a grand tour of the airline, each part a tour of the library ' +
+        '(get_grand_tour, replan_grand_tour work on it).' +
+        ' Example: airline_network {"code":"PS","aircraftClass":"regional-turboprop"}, the pilot keeps some routes, then {"code":"PS","aircraftClass":"regional-turboprop","routes":[["UKBB","UKLL"],["UKBB","UKOO"]],"partLegs":6,"save":false}; save with save true once they agree.' +
+        ' A timetable the pilot shows as a picture (a scan or a newspaper cut): read it, show the pilot the flights read, find each city\'s airport of that time with search_airports, then {"aircraftClass":"jet","routes":[["UKBB","EGLL"]],"name":"Aerosvit 1998","source":"Aerosvit timetable, summer 1998","save":false}, no code.',
+      inputSchema: AirlineTourInput.extend({
+        routes: AirlineTourInput.shape.routes.optional(),
+        timetableId: AirlineTourInput.shape.timetableId.describe(
+          'A saved timetable (list_timetables): its routes and its source, instead of routes; ' +
+            'the legs it flies leave on the days and at the times printed',
+        ),
+        save: z.boolean().default(true).describe('Save it; false: only show the plan'),
+      }),
+      annotations: { ...writing, idempotentHint: false, openWorldHint: false },
+    },
+    ({ save, timetableId, routes, ...rest }) =>
+      answerLater(async () => {
+        const fromTimetable =
+          timetableId === undefined ? undefined : await api.timetableTour(timetableId);
+        const picked = routes ?? fromTimetable?.routes;
+        if (picked === undefined || picked.length === 0) {
+          throw new Error('Give the routes, or a timetableId whose lines name airports.');
+        }
+        const source = rest.source ?? fromTimetable?.source;
+        const input = {
+          ...rest,
+          routes: [...picked],
+          ...(source === undefined ? {} : { source }),
+          ...(timetableId === undefined ? {} : { timetableId }),
+        };
+        return save ? slimGrand(await api.createAirlineTour(input)) : api.previewAirlineTour(input);
+      }),
+  );
+
+  server.registerTool(
+    ToolName.importTimetable,
+    {
+      title: 'Import a timetable read from a picture',
+      description:
+        'A timetable the pilot showed as a picture (a scan, a photo, a newspaper cut) or a ' +
+        'page, as you read it: every line with the cities as printed, the airports you matched ' +
+        '(search_airports; null when not sure), days and times as printed, and reading unsure ' +
+        'where the print is hard to read. Answers the findings (lines to look at again with the ' +
+        'pilot: no-airport, bad-days, bad-time, too-fast, too-slow, unsure), the routes and a ' +
+        'source line; pass both to plan_airline_tour without code. With save false nothing is ' +
+        'kept: show the pilot the lines and the findings first, then save true.' +
+        ' Example (an airport board): {"title":"Lviv airport, departures","validFrom":"1964-12-01","validTo":"1965-05-14","layout":"airport-board","origin":{"city":"Львов","ident":"UKLL"},"lines":[{"to":"Киев","toIdent":"UKKK","days":"еж.","departs":"7-45","arrives":"9-15","fare":"12"}],"save":false}.' +
+        ' A system timetable or a flight\'s stops down the page: "layout":"system" (or "flight"), "flights":[{"flightNumber":"33","aircraft":"Ил-18","days":"еж.","stops":[{"city":"Львов","ident":"UKLL","departs":"7-45"},{"city":"Киев","ident":"UKKK","arrives":"9-15","departs":"10-05"},{"city":"Москва","ident":null,"arrives":"12-00"}]}]; each leg becomes a line.',
+      inputSchema: ImportTimetableInput.extend({
+        save: z.boolean().default(false).describe('Keep it; false (default): only the check'),
+      }),
+      annotations: { ...writing, idempotentHint: false, openWorldHint: false },
+    },
+    (input) => answerLater(async () => api.importTimetable(input)),
+  );
+
+  server.registerTool(
+    ToolName.listTimetables,
+    {
+      title: 'List timetables',
+      description:
+        "The pilot's timetables read from pictures, newest first, with their lines and routes counted.",
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(async () => api.listTimetables()),
+  );
+
+  server.registerTool(
+    ToolName.listAircraftProfiles,
+    {
+      title: 'List aircraft profiles',
+      description:
+        "The pilot's aircraft performance profiles for ferry flights (fuel in lbs or gal, " +
+        'speeds as true airspeed in knots), each with `missing`: what a ferry plan still needs ' +
+        '(usableFuel, cruiseSpeed, cruiseFuelFlow). Never fill a missing value yourself: ask ' +
+        'the pilot, then save_aircraft_profile.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(async () => api.listAircraftProfiles()),
+  );
+
+  server.registerTool(
+    ToolName.importAircraftProfile,
+    {
+      title: 'Import a Little Navmap performance file',
+      description:
+        "A new aircraft profile from one of the pilot's Little Navmap .lnmperf files (for " +
+        'example %APPDATA%\\ABarthel\\little_navmap_collected.lnmperf on Windows). Values ' +
+        'Little Navmap leaves at 0 stay missing.',
+      inputSchema: z.object({
+        file: z.string().min(1).describe('Path of the .lnmperf file'),
+      }),
+      annotations: writing,
+    },
+    ({ file }) =>
+      answerLater(async () => {
+        if ((await stat(file)).size > MaxLnmPerfLength)
+          throw new Error(`${file} is larger than a performance file.`);
+        return api.importLnmPerf({
+          fileName: path.basename(file),
+          text: await readFile(file, 'utf8'),
+        });
+      }),
+  );
+
+  server.registerTool(
+    ToolName.saveAircraftProfile,
+    {
+      title: 'Save an aircraft profile',
+      description:
+        'Saves a profile typed by the pilot, or replaces one (id). Only values the pilot gave ' +
+        'or that come from a source they named; null for anything not known.',
+      inputSchema: SaveAircraftProfileInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => api.saveAircraftProfile(input)),
+  );
+
+  server.registerTool(
+    ToolName.removeAircraftProfile,
+    {
+      title: 'Remove an aircraft profile',
+      description: 'Removes an aircraft profile for good (it is not moved to a trash).',
+      inputSchema: AircraftProfileIdInput,
+      annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: true },
+    },
+    (input) => answerLater(async () => api.removeAircraftProfile(input)),
+  );
+
+  server.registerTool(
+    ToolName.planFerry,
+    {
+      title: 'Plan a ferry flight',
+      description:
+        "A ferry flight from departure to destination for one of the pilot's aircraft profiles: " +
+        'legs that each fit the usable fuel with taxi fuel, a final reserve (default 45 min at ' +
+        'cruise fuel flow) and a contingency (default 10 % of the trip fuel); the fewest stops, ' +
+        'then the shortest way. Stops prefer paved runways at large or medium airports or ' +
+        'airports of entry; fuel at a stop is never verified, so say so. Each leg has up to 3 ' +
+        "alternates within the reserve's reach (an empty list is a warning), its fuel figures " +
+        "in the profile's unit and its flying day; the legs are split into days by crewDayHours. " +
+        'Still air and cruise speed throughout. Warnings: no-alternate, other-stop (not a ' +
+        'preferred stop), customs-missing, customs-not-covered. If the profile lacks a value the ' +
+        'call fails with bad-performance: ask the pilot for it, never guess. Example: a Baron ' +
+        'from Wick (EGPC) to Goose Bay (CYYR): {"departure":"EGPC","destination":"CYYR",' +
+        '"profileId":"<id>","aircraftClass":"light-piston"}.',
+      inputSchema: PlanFerryInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.planFerry(input)),
+  );
+
+  server.registerTool(
+    ToolName.saveFerry,
+    {
+      title: 'Save a ferry flight as a tour',
+      description:
+        'Plans the ferry as plan_ferry does and saves it in the library as a one-way tour of ' +
+        'type ferry: each stop says why it is there (fuel, customs, overnight), each leg keeps ' +
+        'the ferry alternates, and the tour carries the Ferry Flight Briefing when the app has ' +
+        'its texts. Show the pilot the plan_ferry result first and save only when they agree.',
+      inputSchema: SaveFerryInput,
+      annotations: { ...writing, idempotentHint: false, openWorldHint: false },
+    },
+    (input) => answerLater(async () => brief((await api.saveFerry(input)).tour)),
+  );
+
+  server.registerTool(
     ToolName.planFlyIn,
     {
       title: 'Plan a fly-in group',
@@ -545,7 +827,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'One event tour from each base (2 to 10) to the same event: the request of ' +
         'generate_candidates with the event and its airport as the destination; each base ' +
         'replaces the departure. The best route from each is saved with the tag ' +
-        '"fly-in: <event>"; bases that give no route are listed with the reason.',
+        '"fly-in: <event>"; bases that give no route are listed with the reason.' +
+        ' Example: {"bases":["EDDF","LFPG"],"request":<a generate_candidates request with the event and its airport as destination>}.',
       inputSchema: PlanFlyInInput,
       annotations: writing,
     },
@@ -574,7 +857,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'airport and radiusNm), a shape (point-to-point, radial-loop, hub-and-spoke) with ' +
         'its stops, optionally a stop surface (paved, unpaved), installed scenery only, and ' +
         'departures taken in turn. With distinctStops no airport is a stop twice. Nothing is ' +
-        'saved; send the returned template and the indexes to keep to create_series.',
+        'saved; send the returned template and the indexes to keep to create_series.' +
+        ' Example, ten gravel-strip loops around Anchorage: {"name":"Alaska gravel strips","aircraftClass":"stol","topology":"radial-loop","stops":3,"base":"PAMR","radiusNm":150,"stopSurface":"unpaved","count":10}.',
       inputSchema: PreviewSeriesInput,
       annotations: reading,
     },

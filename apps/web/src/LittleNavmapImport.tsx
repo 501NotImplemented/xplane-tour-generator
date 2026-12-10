@@ -1,16 +1,16 @@
 /**
  * A tour from flight plan files: the user picks Little Navmap `.lnmpln`,
- * X-Plane `.fms` or GPX files (one leg each), puts them in the order they
+ * X-Plane `.fms`, GPX or Microsoft Flight Simulator `.pln` files (one leg each), puts them in the order they
  * are flown, chooses the aircraft class, and the server works the route out
  * again.
  */
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AircraftClassId,
   CommonKey,
-  PlanFileExtensions,
   PlanFileMaxBytes,
+  planFileText,
   TourLimit,
   type Tour,
 } from '@xtour/core';
@@ -26,7 +26,10 @@ interface PickedPlan {
 export function LittleNavmapImport({
   onImported,
   onError,
+  picked,
 }: {
+  /** Plan files picked with Tours' one Import: each new list is read. */
+  readonly picked?: { readonly files: readonly File[] } | undefined;
   readonly onImported: (tour: Tour, warnings: readonly ImportWarning[]) => void;
   readonly onError: (text: string) => void;
 }) {
@@ -43,7 +46,10 @@ export function LittleNavmapImport({
       return;
     }
     const read = await Promise.all(
-      files.map(async (file) => ({ name: file.name, text: await file.text() })),
+      files.map(async (file) => ({
+        name: file.name,
+        text: planFileText(new Uint8Array(await file.arrayBuffer())),
+      })),
     );
     setPlans(
       read
@@ -51,6 +57,11 @@ export function LittleNavmapImport({
         .slice(0, TourLimit.maxStops),
     );
   };
+
+  useEffect(() => {
+    if (picked !== undefined && picked.files.length > 0) void pick(picked.files);
+    // A new list of picked files is read once.
+  }, [picked]);
 
   const move = (index: number, by: number): void => {
     const next = [...plans];
@@ -80,19 +91,6 @@ export function LittleNavmapImport({
 
   return (
     <>
-      <label className="file-button" title={t(CommonKey.lnmImportHint)}>
-        {t(CommonKey.lnmImport)}
-        <input
-          type="file"
-          accept={PlanFileExtensions.join(',')}
-          multiple
-          onChange={(event) => {
-            const files = [...(event.target.files ?? [])];
-            event.target.value = '';
-            if (files.length > 0) void pick(files);
-          }}
-        />
-      </label>
       {plans.length > 0 && (
         <form
           className="lnm-import"

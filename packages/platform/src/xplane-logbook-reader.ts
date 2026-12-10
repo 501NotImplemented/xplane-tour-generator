@@ -1,7 +1,8 @@
 /**
- * Reads X-Plane's logbooks (`Output/logbooks/*.txt`, one per pilot) and
- * keeps them until a file changes: each read only looks at the files'
- * sizes and times. Read-only: X-Plane owns these files.
+ * Reads X-Plane's logbooks (`Output/logbooks/*.txt`, one per pilot, or a
+ * file or folder the pilot names anywhere else) and keeps them until a
+ * file changes: each read only looks at the files' sizes and times.
+ * Read-only: X-Plane owns these files.
  */
 import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
@@ -20,12 +21,26 @@ export class XPlaneLogbookReader {
   private signature = '';
   private entries: readonly LogbookEntry[] = [];
 
-  /** `xplaneRoot` null: no X-Plane found, no logbook. */
-  constructor(private readonly xplaneRoot: () => string | null) {}
+  /**
+   * `xplaneRoot` null: no X-Plane found. `chosen`: the logbook file or
+   * folder the pilot named, which wins over the installation's.
+   */
+  constructor(
+    private readonly xplaneRoot: () => string | null,
+    private readonly chosen: () => string | null = () => null,
+  ) {}
+
+  /** The file or folder read: the pilot's choice, else the installation's. */
+  where(): string | null {
+    const chosen = this.chosen();
+    if (chosen !== null && chosen.trim() !== '') return chosen;
+    const root = this.xplaneRoot();
+    return root === null ? null : path.join(root, ...LogbookFolder);
+  }
 
   async read(): Promise<LogbookRead> {
-    const root = this.xplaneRoot();
-    const files = root === null ? [] : await logbookFiles(path.join(root, ...LogbookFolder));
+    const where = this.where();
+    const files = where === null ? [] : await logbookFiles(where);
     const signature = files.map((file) => `${file.path}|${file.size}|${file.mtimeMs}`).join('\n');
     if (signature === this.signature) return { entries: this.entries, changed: false };
     const texts = await Promise.all(
@@ -43,7 +58,15 @@ interface LogbookFile {
   readonly mtimeMs: number;
 }
 
-async function logbookFiles(folder: string): Promise<LogbookFile[]> {
+/** The logbook files at `where`: the file itself, or a folder's `.txt` files. */
+export async function logbookFiles(where: string): Promise<LogbookFile[]> {
+  try {
+    const info = await stat(where);
+    if (info.isFile()) return [{ path: where, size: info.size, mtimeMs: info.mtimeMs }];
+  } catch {
+    return [];
+  }
+  const folder = where;
   let names: string[];
   try {
     names = await readdir(folder);

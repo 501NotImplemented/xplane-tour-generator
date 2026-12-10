@@ -29,6 +29,7 @@ import {
   testFlyView,
   recordTestResult,
   withoutTestFlight,
+  flownRoutes,
   visitedAirports,
   type FlightPlace,
   type FlightRecord,
@@ -36,6 +37,9 @@ import {
   type FlightSummary,
   type LogbookEntry,
   type PilotHistory,
+  type PilotStatistics,
+  type StatisticsAirport,
+  pilotStatistics,
   type RecorderStatus,
   type Tour,
   type XPlaneAircraft,
@@ -52,6 +56,8 @@ const DistanceTenths = 10;
 const UserAircraftIndex = 0;
 /** Recorded flights that count for the visited airports. */
 const HistoryFlights = 500;
+/** Every recorded flight counts in the statistics (the library keeps them all). */
+const StatisticsFlights = 100_000;
 
 export const FlightServiceErrorCode = {
   noSuchTour: 'no-such-tour',
@@ -143,6 +149,11 @@ export class FlightService {
     this.activeTourId = await this.options.flights.activeTour();
     this.activeTestFly = this.activeTourId !== null && (await this.options.flights.activeTestFly());
     this.lastFlight = (await this.options.flights.list(1))[0] ?? null;
+  }
+
+  /** The flight so far, for the companion's live rule check; null when none. */
+  snapshot(): FlightRecord | null {
+    return this.recorder.snapshot(Date.now());
   }
 
   status(): RecorderStatus {
@@ -261,6 +272,12 @@ export class FlightService {
   }
 
   /** Visited airports and the last landing, from X-Plane's logbook and the recorder. */
+  /** X-Plane's logbook lines, newest first (the last line of the file is the latest). */
+  async logbook(): Promise<{ readonly entries: readonly LogbookEntry[] }> {
+    const entries = (await this.readLogbook()).entries;
+    return { entries: [...entries].reverse() };
+  }
+
   async pilotHistory(): Promise<PilotHistory> {
     const entries = (await this.readLogbook()).entries;
     const flights = await this.options.flights.list(HistoryFlights);
@@ -268,6 +285,19 @@ export class FlightService {
       visited: visitedAirports(entries, flights),
       lastLanding: lastLanding(entries, flights),
       logbookFlights: entries.length,
+      flown: flownRoutes(entries, flights),
+    };
+  }
+
+  /** Totals, places and groups from X-Plane's logbook and the recorder, and the routes flown. */
+  async statistics(
+    airport: (ident: string) => StatisticsAirport | undefined,
+  ): Promise<{ statistics: PilotStatistics; flown: [string, string][] }> {
+    const entries = (await this.readLogbook()).entries;
+    const flights = await this.options.flights.list(StatisticsFlights);
+    return {
+      statistics: pilotStatistics(entries, flights, airport),
+      flown: flownRoutes(entries, flights),
     };
   }
 

@@ -11,11 +11,13 @@ import {
   isAirportOfEntry,
   needsCustoms,
 } from '../customs/customs';
-import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
+import { greatCircleDistanceNm, initialCourseTrue, type GeoPoint } from '../geo/great-circle';
 import { magneticVariation, toMagnetic } from '../geo/magnetic';
-import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
+import { isHub, usableRunwayMeters } from './airport-suitability';
 import { alternatesNear } from './alternates';
+import { runwayFit, type TourAircraftPerformance } from '../aircraft/runway-need';
 import {
+  AircraftClassId,
   ClosedAirspaceCountries,
   GeneratorLimit,
   ScoreScale,
@@ -64,7 +66,27 @@ export interface RouteContext {
   readonly scoreWeights?: Readonly<Record<ScorePart, number>>;
   /** Clear customs at the border: border legs are checked (customs.ts). */
   readonly customs?: boolean;
+  /**
+   * The runway the pilot's aircraft needs, from its Little Navmap
+   * performance file; absent: runways are not checked.
+   */
+  readonly runwayNeed?: RunwayNeed;
 }
+
+/** What runway an aircraft needs (runway-need.ts). */
+export type RunwayNeed = Pick<TourAircraftPerformance, 'name' | 'minRunwayMeters' | 'runwayType'>;
+
+/**
+ * Classes flown from field to field: a short hop is a normal leg for them,
+ * not one to warn of.
+ */
+const NoShortestLeg: ReadonlySet<AircraftClassId> = new Set([
+  AircraftClassId.ultralight,
+  AircraftClassId.stol,
+  AircraftClassId.lightPiston,
+  AircraftClassId.seaplane,
+  AircraftClassId.helicopter,
+]);
 
 export interface RouteContextOptions {
   readonly aircraft: AircraftClass;
@@ -78,6 +100,14 @@ export interface RouteContextOptions {
   readonly alternatesPerLeg?: number;
   readonly scoreWeights?: ScoreWeights | undefined;
   readonly customs?: boolean | undefined;
+  readonly runwayNeed?: RunwayNeed | undefined;
+  /**
+   * An event's overflow airports (plan, section 3.9): at the event airport
+   * they come first among the alternates, in the event's order, when they
+   * are within diversion range and usable.
+   */
+  readonly eventAlternates?:
+    { readonly at: string; readonly idents: readonly string[] } | undefined;
 }
 
 /** A context that works variation and alternates out once per airport. */
@@ -114,7 +144,17 @@ export function routeContext(options: RouteContextOptions): RouteContext {
       );
       near.set(to.ident, list);
     }
-    const others = list.filter((alternate) => alternate.ident !== from);
+    const event = options.eventAlternates;
+    const usable = list.filter((alternate) => alternate.ident !== from);
+    const others =
+      event === undefined || event.at !== to.ident
+        ? usable
+        : [
+            ...event.idents.flatMap((ident) =>
+              usable.filter((alternate) => alternate.ident === ident),
+            ),
+            ...usable.filter((alternate) => !event.idents.includes(alternate.ident)),
+          ];
     const ordered = entryFirst
       ? [
           ...others.filter((alternate) => isAirportOfEntry(alternate.ident)),
@@ -134,6 +174,7 @@ export function routeContext(options: RouteContextOptions): RouteContext {
     alternatesFor,
     scoreWeights: scoreWeightsOf(options.scoreWeights),
     ...(options.customs === true ? { customs: true } : {}),
+    ...(options.runwayNeed === undefined ? {} : { runwayNeed: options.runwayNeed }),
   };
 }
 
@@ -141,10 +182,16 @@ export function routeContext(options: RouteContextOptions): RouteContext {
 export function buildRoute(
   route: readonly GeneratorAirport[],
   context: RouteContext,
+  /**
+   * The points each leg passes between its airports (an imported plan's
+   * waypoints): the leg is as long as the way through them. A loop over
+   * the Everest from Lukla back to Lukla is not 0 NM.
+   */
+  paths: readonly (readonly GeoPoint[] | undefined)[] = [],
 ): RouteCandidate {
   const pairs = route.slice(1).map((to, index) => {
     const from = route[index] as GeneratorAirport;
-    return { from, to, distanceNm: greatCircleDistanceNm(from, to) };
+    return { from, to, distanceNm: pathDistanceNm(from, paths[index] ?? [], to) };
   });
   const schedule = scheduleLegs(pairs, context.aircraft, context.plannedAt);
   const legs: RouteLeg[] = [];
@@ -164,7 +211,7 @@ export function buildRoute(
     if (times.dark) warnings.push({ code: WarningCode.darkLeg, leg: index });
     if (distanceNm > context.legMax) {
       warnings.push({ code: WarningCode.legTooLong, leg: index, limitNm: context.legMax });
-    } else if (distanceNm < context.legMin) {
+    } else if (distanceNm < context.legMin && !NoShortestLeg.has(context.aircraft.id)) {
       warnings.push({ code: WarningCode.legTooShort, leg: index, limitNm: context.legMin });
     }
     if (context.customs === true) {
@@ -207,6 +254,11 @@ export function buildRoute(
       : [],
   );
   for (const airport of unique) {
+    if (airport.notInXPlane === true) {
+      // Nothing else is known of it: its runways come with its scenery.
+      warnings.push({ code: WarningCode.notInXPlane, ident: airport.ident });
+      continue;
+    }
     if (
       context.avoidHubs &&
       isHub(airport) &&
@@ -215,8 +267,17 @@ export function buildRoute(
     ) {
       warnings.push({ code: WarningCode.hubUsed, ident: airport.ident });
     }
-    if (!fitsAircraft(airport, context.aircraft)) {
-      warnings.push({ code: WarningCode.unsuitableAirport, ident: airport.ident });
+    const need = context.runwayNeed;
+    const fit = need === undefined ? undefined : runwayFit(airport, need);
+    if (need !== undefined && fit !== undefined && !fit.fits) {
+      warnings.push({
+        code: WarningCode.unsuitableAirport,
+        ident: airport.ident,
+        longestMeters: fit.longestMeters,
+        needMeters: need.minRunwayMeters,
+        runwayType: need.runwayType,
+        aircraftName: need.name,
+      });
     }
     if (airport.closed) warnings.push({ code: WarningCode.closedAirport, ident: airport.ident });
     if (airport.military) {
@@ -233,6 +294,17 @@ export function buildRoute(
     score: score(context, unique, legs, darkLegs),
     warnings,
   };
+}
+
+/** The length of the way from one point through others to the last. */
+export function pathDistanceNm(from: GeoPoint, through: readonly GeoPoint[], to: GeoPoint): number {
+  const points = [from, ...through, to];
+  return points
+    .slice(1)
+    .reduce(
+      (sum, point, index) => sum + greatCircleDistanceNm(points[index] as GeoPoint, point),
+      0,
+    );
 }
 
 function uniqueAirports(route: readonly GeneratorAirport[]): GeneratorAirport[] {
@@ -256,9 +328,10 @@ export function score(
   const sizes = new Set(
     airports.map((airport) => sizeBucket(usableRunwayMeters(airport, context.aircraft))),
   );
+  // More kinds than the cap (a world tour) is full marks, not more.
   const variety = mean([
-    surfaces.size / Math.min(SurfaceVarietyCap, airports.length),
-    sizes.size / Math.min(SizeVarietyCap, airports.length),
+    clamp01(surfaces.size / Math.min(SurfaceVarietyCap, airports.length)),
+    clamp01(sizes.size / Math.min(SizeVarietyCap, airports.length)),
   ]);
   const scenery = mean(airports.map(sceneryValue));
   const gaSuitability = context.avoidHubs

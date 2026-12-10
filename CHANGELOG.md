@@ -4,6 +4,215 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.4.0
+
+### Changed
+
+- Six sections instead of eleven: Plan, Tours, Fly, Logbook, Airport
+  database, Settings. Every import (a tour, a community pack, a
+  timetable) is in one place; a tour opens on its own page with an
+  overview and an editing tab.
+- A "Getting ready" card in Settings lists what is still to set up
+  (X-Plane folder, airport database, logbook) and leads to each.
+- One logbook: X-Plane's own lines and the flights the application
+  recorded in one list, with totals and a filter by source.
+- Pending actions show a spinner on their button, and messages appear
+  at the foot of the panel and go away by themselves.
+- Search puts airliner airports first among equal matches: "Kyiv" gives
+  Boryspil and Zhuliany before the city's helipads.
+- Transparent runways (Gateway airports drawn over photos) count as
+  paved: Katowice, Larnaca and others had been unusable.
+
+### Added
+
+- My aircraft: pick an aircraft profile or a class once; planning, the
+  ferry planner and the tour list use it. A profile gets a class, guessed
+  from its fuel and speed.
+- Tour list filters: tours for my aircraft, and only tours in the map
+  view, following the map as it moves; search finds authors, ICAO idents
+  and descriptions too.
+- Airlines page: a list of airlines with code, country, base and number
+  of routes; an airline opens with its routes in a table and on the map.
+- Airline tours flown as the airline's fleet: each route with the
+  aircraft the airline would use (a jet for an airliner route, a regional
+  turboprop for a short hop; for historic airlines the types they flew),
+  the tour split into parts by aircraft. Planning again keeps them.
+- Passport in Statistics: a stamp for every country landed in, with the
+  day and airport of the first landing, and the countries of each
+  continent.
+
+0.3.0 was not published on its own: everything listed under 0.3.0 in
+[CHANGELOG.md](https://github.com/501NotImplemented/xplane-tour-generator/blob/main/CHANGELOG.md#030)
+is in this release too.
+
+## 0.3.0
+
+### Added
+
+- Event catalog: 31 more fly-ins and airshows worldwide (Paris, Dubai,
+  Abbotsford, Cosford, Shuttleworth, Sanicole, Pardubice's Aviation Fair
+  at Hradec Králové, Triple Tree, Valdez, Buckeye, Omaka, the Blue Angels'
+  2027 shows and more), 18 of them with their 2027 dates as read on the
+  organisers' pages; each says whether it is an airshow or a fly-in.
+- An event's overflow airports: nearby airports that take its overflow
+  traffic, given in Fly to an event (or kept with your own events), come
+  first among the last leg's alternates.
+- Airlines: find a real airline and see its routes for your aircraft
+  class, through its hubs or all of them, with the ones the class cannot
+  fly and why, and the network on the map; untick the routes you do not
+  want. Routes come from VRS standing-data (CC0), downloaded only when
+  you ask and labelled with their date. API `/api/airlines`, MCP tools
+  `search_airlines`, `refresh_airlines`, `airline_network`.
+- Airline network tours: the routes you kept, chained so each leg leaves
+  where the last one landed, every route once; where the chain breaks, a
+  positioning leg, marked as such. Saved as a grand tour in parts of 8
+  legs (or your number), re-planned like any grand tour. API
+  `/api/airlines/tour`, MCP tool `plan_airline_tour`. A part keeps its positioning marks
+  when it is edited, on every leg that still joins the same two airports.
+  Jets and regional turboprops get IFR routes from X-Plane's navdata on
+  every leg, when the navdata is there; VFR classes stay direct.
+  Your own list can say where it comes from (`source`, such as the
+  timetable you read from a scan), shown with the tour's progress.
+- Timetables (first part): the days and times of a printed timetable
+  understood ("еж.", "1,3,5,7", "x6", "Mo-Fr"; "15-45", "3:45 PM"), and
+  the checks that point at a line read wrong: no airport, the same airport
+  twice, days or times that make no sense, a speed no airliner flies.
+  Kept in the data folder (the lines as read, never the picture); MCP
+  tools `import_timetable` and `list_timetables`; `plan_airline_tour`
+  takes a saved timetable (`timetableId`) for its routes and source.
+- Timetable from a picture, in the Airlines tab: the picture (kept in the
+  browser, never sent) beside a grid of the lines; Check marks the lines to
+  look at again, Save keeps the timetable, and its routes are planned as a
+  tour named after it. CSV in and out to share a timetable or type it in a
+  spreadsheet. API `/api/timetables`.
+- Timetable days and times: an airline tour made from a saved timetable
+  flies it as printed. A leg a timetable line flies leaves on the next day
+  that flight operates, at the printed time, and lands at the printed
+  arrival; positioning legs follow on after a turnaround. Moscow time is
+  taken as UTC+3; a local time by the airport's longitude, as the app has
+  no time zones. MCP `plan_airline_tour` with `timetableId` does the same.
+- The timetable flight on its leg: flight number, days, times and fare as
+  printed ("№ 105 · еж. · 7-45 – 9-15 · 12 руб."), under the leg in the
+  tour and on the companion page; kept when the tour is planned again.
+- More timetable layouts: an airline's system timetable and one flight's
+  stops down the page, where a multi-stop flight ("Lviv – Kyiv – Moscow",
+  one flight number) becomes a line for each leg; pasted text and files.
+  The aircraft type as printed is kept on each line and shown with the leg.
+  A table pasted from a spreadsheet (tab-separated) reads like CSV.
+- Where to find timetables, in the timetable screen: links to
+  timetableimages.com (scans, complete Aeroflot timetables 1955–1964) and
+  avitta.site (flights as tables, 1970 on), with how to read a page in.
+  Links only: the app does not fetch or keep their pages.
+- Route Replay: an opened recorded flight plays back on the map, at 1× to
+  300× or by dragging along it, with altitude, ground speed, airspeed and
+  heading at each moment. Where the track has no data the replay says so,
+  lists the gaps, and keeps the aircraft (grey) where it was last recorded.
+- Route Fidelity Score: a recorded flight that flew a tour leg gets a mark
+  out of 100 against the planned leg, part by part: distance off the route
+  line (as a great circle, mean and worst), waypoints passed within 2 NM,
+  the cruise altitude held longest against the IFR one, and the right
+  airports. Parts the leg cannot judge (speed, SID and STAR tracks) are
+  left out with the reason, not counted as zero; stretches more than 5 NM
+  off the route are orange on the map.
+- Airline network progress: "37 of 112 routes flown", counting a route
+  flown either way, in the tour or outside it (X-Plane's logbook and
+  recorded flights). The map and the grand tour booklet draw the network
+  with flown routes apart from the rest.
+- Airline tours as out-and-backs: from the hub to each destination and
+  back, swept clockwise from north.
+- Historic airlines: OpenFlights' routes as of June 2014 (ODbL), for
+  airlines that are gone or have changed, such as Malév or Air Berlin;
+  downloaded when you ask.
+- Your own routes: paste a list or a CSV (one route per line, multi-stop
+  lines too) and plan it as a tour, as a chain or as out-and-backs.
+- Companion: a read-only page for a tablet or phone on your home
+  network with the current and next leg, the destination's runways,
+  frequencies and weather, the alternates and the leg checklist. Off by
+  default; turn it on in Settings and pair the tablet with the code
+  shown there.
+- Companion window inside X-Plane (also in VR): Plugins → X-Plane Tour
+  Generator → Companion window shows the same leg, destination, weather
+  and checklist without leaving the simulator. Needs the plugin of this
+  version.
+- Companion live rules: during the flight, the page and the window show
+  each rule of the leg as passing or broken so far (altitude band, speed
+  limit, departure window, time limit, tour dates, allowed aircraft);
+  touchdown rate, waypoints and customs are checked after landing.
+- Weather check of route candidates: each leg's departure and arrival
+  against the TAFs (aviationweather.gov), VFR or IFR minima, with
+  "below the minima", "a spell below (TEMPO)", "marginal VFR" or "no
+  forecast yet" beyond a TAF's reach; candidates re-ranked by it, never
+  removed. API `/api/taf`.
+- Statistics: flights, hours, landings, distance, airports, countries
+  and regions, by aircraft and by year, the longest flight and each
+  airline network's progress, from X-Plane's logbook and the recorded
+  flights (each flight counted once). Local only. API
+  `/api/pilot/statistics`.
+- Coverage map: while Statistics is open, the map shows every airport
+  you have flown from or to, the routes between them, and the countries
+  visited outlined.
+- Aircraft performance profiles for ferry flights (new Ferry section):
+  import a Little Navmap `.lnmperf` file or type usable fuel, cruise
+  speed and fuel flow; nothing is filled in for you, and each profile
+  says what a ferry plan still needs. API `/api/aircraft-profiles`;
+  MCP tools `list_aircraft_profiles`, `import_aircraft_profile`,
+  `save_aircraft_profile`, `remove_aircraft_profile`.
+- Ferry flight planner: legs from departure to destination that each fit
+  the profile's fuel with taxi fuel, a 45-minute final reserve and 10 %
+  contingency (both changeable); fewest stops, then shortest. Stops
+  prefer paved runways at controlled airports or airports of entry, each
+  marked "fuel not verified"; every leg lists alternates within the
+  reserve's reach and its flying day (overnight stops after 8 flying
+  hours, changeable). API `POST /api/ferry/plan`, MCP tool `plan_ferry`.
+- Ferry Flight Briefing and planner page: under the aircraft profiles,
+  plan a ferry from one airport to another and see each leg's fuel, its
+  alternates and its day, the stops and why they are made, every
+  assumption (still air, reserve, taxi fuel, crew day, fuel not
+  verified) and every value the profile lacks; the route is drawn on
+  the map. "Save as a tour" keeps it as a one-way ferry tour with the
+  briefing in each language. API `POST /api/ferry/save`, MCP tool
+  `save_ferry`.
+- MCP: `check_weather` checks a saved tour's legs, or any legs with
+  times, against the TAFs; `get_pilot_statistics` gives the Statistics
+  section's figures. The main planning tools now carry a worked example
+  each, and the planning skill covers the weather check, ferry flights
+  and statistics.
+- Event catalog: AERO, SUN 'n FUN and AirVenture 2027 link the
+  organiser's page where the year's arrival procedure is published, with
+  the day it was checked; AERO's partner airfields (Mengen, Leutkirch,
+  Konstanz, Neuhausen ob Eck, Biberach) come first among the last leg's
+  alternates.
+- Airports a tour's plan names that X-Plane does not have stay in the
+  tour, where the plan puts them, with a warning to add their scenery
+  before flying the leg, instead of being left out.
+- Settings → Where your files are: X-Plane's logbook can be a file or a
+  folder anywhere (a backup copy, another installation), read instead of
+  `Output/logbooks`; and a folder of Little Navmap `.lnmperf` files,
+  each one an aircraft profile read as its file changes, so they need
+  not be imported one by one. API `/api/settings/paths`.
+- A tour's aircraft picked from the aircraft profiles on the tour's Edit
+  page, as well as taken from Little Navmap. API `updateTour`
+  `aircraftPerformance: { profileId }`.
+- Long tours from someone else (more than 60 legs, a flight round the
+  world) appear in Grand tour too, whole as their author laid them out,
+  with their source and page; they are never planned again.
+
+### Changed
+
+- A tour's page has two tabs: Overview (what the tour is, the legs, the
+  fly button) and Edit (details, aircraft, stops, rules, design,
+  publishing). The favourite is a star by the name.
+- The tour list starts folded, every country under its continent; Expand
+  all opens it.
+- No limit of 60 stops: a tour may be as long as its route (a world tour
+  of 437 legs is one tour). A package holds two plan files for every leg.
+- The logbook and the statistics are one section, Logbook, with a
+  Flights and a Statistics tab.
+- Sections renamed: Airport database (was Airports), Ferry flight (was
+  Ferry).
+- Legs over the date line are drawn across the Pacific, not round the
+  world.
+
 ## 0.2.0
 
 ### Added

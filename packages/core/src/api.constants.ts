@@ -4,6 +4,7 @@
  * event names, declared once so both sides cannot drift apart.
  */
 import type { LocaleIssue } from './i18n/locale-validation';
+import type { PilotStatistics } from './flight/pilot-statistics';
 import type { ScoreWeights } from './generator/generator.constants';
 import type {
   AirportStarts,
@@ -26,6 +27,10 @@ export const ApiPath = {
   catalogInstall: '/api/catalog/install',
   catalogPreview: '/api/catalog/preview',
   settingsOpenAipKey: '/api/settings/sources/openaip-key',
+  /** Where the logbook and the aircraft profiles are read from. */
+  settingsPaths: '/api/settings/paths',
+  /** POST: the Windows dialog to pick a file or folder; answers the path picked. */
+  settingsPickPath: '/api/settings/paths/pick',
   i18nLocales: '/api/i18n/locales',
   i18nResources: '/api/i18n/resources/:locale/:namespace',
   i18nReload: '/api/i18n/reload',
@@ -40,6 +45,8 @@ export const ApiPath = {
   airportAbout: '/api/airports/:ident/about',
   areaOutline: '/api/areas/:code',
   metar: '/api/metar',
+  /** GET ?idents=: the airports' TAFs (or the nearest station's), for the weather check. */
+  taf: '/api/taf',
   legSights: '/api/legs/sights',
   legReportingPoints: '/api/legs/reporting-points',
   legAirspaces: '/api/legs/airspaces',
@@ -89,6 +96,16 @@ export const ApiPath = {
   eventCatalogOne: '/api/event-catalog/:id',
   /** POST: a fly-in group, one event tour from each base. */
   flyIn: '/api/fly-in',
+  /** GET `?query=`: airlines of the downloaded list. */
+  airlines: '/api/airlines',
+  /** POST: download the airline list again. */
+  airlinesRefresh: '/api/airlines/refresh',
+  /** POST: an airline's routes for an aircraft class (downloaded the first time). */
+  airlineNetwork: '/api/airlines/network',
+  /** POST: what an airline tour of the given routes would be; nothing is saved. */
+  airlineTourPreview: '/api/airlines/tour/preview',
+  /** POST: the airline tour saved as a grand tour, its parts as tours. */
+  airlineTour: '/api/airlines/tour',
   series: '/api/series',
   seriesPreview: '/api/series/preview',
   seriesOne: '/api/series/:id',
@@ -105,6 +122,30 @@ export const ApiPath = {
   flights: '/api/flights',
   flight: '/api/flights/:id',
   pilotHistory: '/api/pilot/history',
+  /** GET: X-Plane's logbook as read, newest flight first. */
+  pilotLogbook: '/api/pilot/logbook',
+  /** GET: the aircraft profiles; POST {id?, profile}: save one. */
+  aircraftProfiles: '/api/aircraft-profiles',
+  /** POST {fileName, text}: a Little Navmap performance file into a new profile. */
+  aircraftProfileImport: '/api/aircraft-profiles/import',
+  /** DELETE: remove one. */
+  aircraftProfile: '/api/aircraft-profiles/:id',
+  /** GET: the pilot's timetables; POST {save, …}: check a timetable read from a picture, and save it. */
+  timetables: '/api/timetables',
+  /** GET: one timetable. */
+  timetable: '/api/timetables/:id',
+  /** POST: a ferry flight plan (Phase 9). */
+  ferryPlan: '/api/ferry/plan',
+  /** POST: plans a ferry flight and saves it as a tour. */
+  ferrySave: '/api/ferry/save',
+  /** GET: totals, places, groups, and the airline tours' progress. */
+  pilotStatistics: '/api/pilot/statistics',
+  /** GET: the companion's state; PUT {enabled}: turn it on or off. */
+  companion: '/api/companion',
+  /** POST: a new pairing code. */
+  companionCode: '/api/companion/code',
+  /** POST: forget every paired device. */
+  companionForget: '/api/companion/forget',
 } as const;
 
 /** Path of one tour, or of an operation on it (`ApiPath.tourEdits`, …). */
@@ -160,9 +201,53 @@ export function areaOutlinePath(code: string): string {
   return ApiPath.areaOutline.replace(':code', encodeURIComponent(code));
 }
 
+/** Files the app reads where the pilot keeps them (`ApiPath.settingsPaths`). */
+export interface PathSettings {
+  /** The logbook file or folder the pilot chose; null: X-Plane's own. */
+  readonly logbook: string | null;
+  /** The folder of `.lnmperf` files; null: none. */
+  readonly aircraftProfiles: string | null;
+  /** What is read now: the chosen logbook, else X-Plane's Output/logbooks. */
+  readonly logbookRead: string | null;
+  /** Logbook files found there. */
+  readonly logbookFiles: number;
+  /** Whether the profile folder is there. */
+  readonly aircraftProfilesFound: boolean;
+  /** The X-Plane folder saved; null: found again at the next start. */
+  readonly xplane: string | null;
+  /** The X-Plane folder in use since the app started. */
+  readonly xplaneInUse: string | null;
+}
+
 /** Which outside sources the user has set up (`ApiPath.settingsSources`). */
 export interface SourceSettings {
   readonly openAipKey: boolean;
+}
+
+/** The statistics page (`ApiPath.pilotStatistics`). */
+export interface PilotStatisticsResponse extends PilotStatistics {
+  /** Each airline tour's routes flown, in the tour or outside it. */
+  readonly airlines: readonly {
+    readonly id: string;
+    readonly name: string;
+    readonly airline: string;
+    readonly total: number;
+    readonly flown: number;
+    readonly percent: number;
+  }[];
+}
+
+/** The second-screen companion as the app shows it (`ApiPath.companion`). */
+export interface CompanionStatus {
+  readonly enabled: boolean;
+  readonly running: boolean;
+  readonly port: number;
+  /** Where the tablet opens the page. */
+  readonly urls: readonly string[];
+  readonly code: { readonly code: string; readonly expiresAt: string } | null;
+  readonly devices: number;
+  /** Why the listener did not start (the port taken…). */
+  readonly error: string | null;
 }
 
 /** The user's score weights (`ApiPath.settingsScoreWeights`); {} is balanced. */

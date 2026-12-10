@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { GeneratorAirport, RouteCandidate } from '@xtour/core';
-import { routeBounds, routeFeatures } from '../route-layers';
+import { acrossDateLine, routeBounds, routeFeatures } from '../route-layers';
 
 const airport = (ident: string, longitude: number, latitude: number): GeneratorAirport => ({
   ident,
@@ -101,6 +101,28 @@ describe('route layers', () => {
     ]);
   });
 
+  it('draws a loop out of one airport through its waypoints', () => {
+    const base = loop.airports[0] as (typeof loop.airports)[number];
+    const features = routeFeatures({
+      airports: [base, base],
+      legs: [
+        {
+          alternates: [],
+          waypoints: [
+            { latitude: 50.2, longitude: 9.1 },
+            { latitude: 50.4, longitude: 8.2 },
+          ],
+        },
+      ],
+    });
+    expect(features.line.features[0]?.geometry.coordinates).toEqual([
+      [base.longitude, base.latitude],
+      [9.1, 50.2],
+      [8.2, 50.4],
+      [base.longitude, base.latitude],
+    ]);
+  });
+
   it('shows each alternate once and leaves out airports on the route', () => {
     const features = routeFeatures(loop);
     expect(features.alternates.features.map((feature) => feature.properties.ident)).toEqual([
@@ -111,5 +133,44 @@ describe('route layers', () => {
 
   it('bounds the stops and the alternates', () => {
     expect(routeBounds(routeFeatures(loop))).toEqual([7.0, 49.5, 8.6, 50.9]);
+  });
+
+  it('draws a network line by line, the flown ones marked done', () => {
+    const features = routeFeatures({
+      airports: [base, airport('EDDF', 8.57, 50.03), airport('EDDS', 9.22, 48.69)],
+      legs: [],
+      segments: [['EDFE', 'EDDF']],
+      doneSegments: [['EDFE', 'EDDS']],
+    });
+    expect(features.line.features.map((feature) => feature.properties)).toEqual([
+      { done: false },
+      { done: true },
+    ]);
+    expect(features.stops.features[0]?.properties.label).toBe('EDFE');
+  });
+});
+
+describe('acrossDateLine', () => {
+  it('crosses the date line the short way, Petropavlovsk to Adak and on', () => {
+    expect(
+      acrossDateLine([
+        [158.45, 53.17],
+        [-176.65, 51.88],
+        [-170, 52],
+      ]),
+    ).toEqual([
+      [158.45, 53.17],
+      [183.35, 51.88],
+      [190, 52],
+    ]);
+    expect(
+      acrossDateLine([
+        [10, 50],
+        [20, 51],
+      ]),
+    ).toEqual([
+      [10, 50],
+      [20, 51],
+    ]);
   });
 });

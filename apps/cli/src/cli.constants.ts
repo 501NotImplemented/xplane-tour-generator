@@ -3,6 +3,7 @@
 export const CliCommand = {
   mcp: 'mcp',
   catalog: 'catalog',
+  importTours: 'import-tours',
   help: 'help',
 } as const;
 
@@ -44,6 +45,18 @@ export const ToolName = {
   addEvent: 'add_event',
   removeEvent: 'remove_event',
   planFlyIn: 'plan_fly_in',
+  searchAirlines: 'search_airlines',
+  refreshAirlines: 'refresh_airlines',
+  airlineNetwork: 'airline_network',
+  planAirlineTour: 'plan_airline_tour',
+  listAircraftProfiles: 'list_aircraft_profiles',
+  importTimetable: 'import_timetable',
+  listTimetables: 'list_timetables',
+  importAircraftProfile: 'import_aircraft_profile',
+  saveAircraftProfile: 'save_aircraft_profile',
+  removeAircraftProfile: 'remove_aircraft_profile',
+  planFerry: 'plan_ferry',
+  saveFerry: 'save_ferry',
   exportSeries: 'export_series',
   planIfrRoutes: 'plan_ifr_routes',
   clearIfrRoutes: 'clear_ifr_routes',
@@ -52,6 +65,8 @@ export const ToolName = {
   getPresets: 'get_presets',
   getRouteWarnings: 'get_route_warnings',
   getLogbookStats: 'get_logbook_stats',
+  getPilotStatistics: 'get_pilot_statistics',
+  checkWeather: 'check_weather',
   authoringGuide: 'authoring_guide',
   listCustomsCountries: 'list_customs_countries',
 } as const;
@@ -97,6 +112,14 @@ Commands:
          <folder>/tours, for a tour catalog repository. Fails when a
          package has a problem; with --check, also when the committed
          index is not the one the packages give (for the catalog's CI).
+  import-tours <folder> [--data <dir>] [--only <a,b>] [--limit <n>]
+         [--msfs-only] [--report <file>]
+         Import downloaded community tours: one folder each, with the
+         author's plan files and a meta.json that names the original, its
+         author and terms. Each tour credits its author and keeps the
+         author's cover. --data puts the tours in another data folder's
+         library (try it there first); --msfs-only also downloads made
+         for MSFS only. A second run imports only what is new.
   help   Show this text.`;
 
 export const Instructions =

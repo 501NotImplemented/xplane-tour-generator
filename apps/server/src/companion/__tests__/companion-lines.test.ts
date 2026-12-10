@@ -1,0 +1,107 @@
+import { describe, expect, it } from 'vitest';
+import type { CompanionLeg, CompanionState, TourRules } from '@xtour/core';
+import { MaxCompanionLines } from '@xtour/xplane';
+import { companionLines } from '../companion-lines';
+
+const t = (key: string) => `<${key.replace('companion.', '')}>`;
+
+const leg: CompanionLeg = {
+  index: 1,
+  from: { ident: 'EDFE', name: 'Egelsbach', elevationFeet: 384, runways: [], frequencies: [] },
+  to: {
+    ident: 'EDFM',
+    name: 'Mannheim',
+    elevationFeet: 308,
+    runways: [{ name: '09/27', lengthMeters: 1066, surface: 'asphalt' }],
+    frequencies: [{ kind: 'TWR', megahertz: 129.1, name: 'Mannheim Tower' }],
+  },
+  distanceNm: 39.6,
+  courseMagnetic: 196.6,
+  minutes: 40,
+  departAt: '2027-06-15T07:00:00.000Z',
+  arriveAt: '2027-06-15T07:40:00.000Z',
+  alternates: [{ ident: 'EDFZ', name: 'Mainz', distanceNm: 12.2, bearingMagnetic: 297 }],
+  positioning: true,
+  timetable: '№ 105 · еж. · 7-00 – 7-40',
+};
+
+const state = (overrides: Partial<CompanionState> = {}): CompanionState => ({
+  tour: {
+    id: 'tour-1',
+    name: 'Rhine',
+    legs: 2,
+    completed: 1,
+    rules: { flightRules: 'VFR' } as unknown as TourRules,
+  },
+  flight: null,
+  current: leg,
+  next: null,
+  metar: null,
+  liveRules: [],
+  checklist: [
+    { index: 0, from: 'EDFE', to: 'EDFM', outcome: 'completed' },
+    { index: 1, from: 'EDFM', to: 'EDFZ', outcome: null },
+  ],
+  at: '2027-06-15T07:10:00.000Z',
+  ...overrides,
+});
+
+describe('the companion window text', () => {
+  it('says when no tour is active', () => {
+    expect(companionLines(state({ tour: null }), t)).toEqual({
+      title: '<title>',
+      lines: [{ text: '<noTour>', style: 'muted' }],
+    });
+  });
+
+  it('gives the current leg, its destination, the weather and the checklist', () => {
+    const view = companionLines(state(), t);
+    expect(view.title).toBe('Rhine');
+    expect(view.lines.map((line) => line.text)).toEqual([
+      '1 / 2 · VFR',
+      '<current> · <leg> 2: EDFE -> EDFM',
+      '<positioning>',
+      '<timetable>: № 105 · еж. · 7-00 – 7-40',
+      '40 NM · 197° · 40 min · 07:00Z -> 07:40Z',
+      '<to>: EDFM Mannheim · <elevation> 308 ft',
+      '<runways>: 09/27 (1066 m, asphalt)',
+      'TWR 129.100 Mannheim Tower',
+      '<alternates>: EDFZ (12 NM, 297°)',
+      '<weather>',
+      '<noWeather>',
+      '<checklist>',
+      '[x] 1. EDFE -> EDFM',
+      '[ ] 2. EDFM -> EDFZ',
+    ]);
+  });
+
+  it('gives the rules checked on the flight so far', () => {
+    const view = companionLines(
+      state({
+        liveRules: [
+          { rule: 'altitude-band', state: 'broken', detail: '9000 ft' },
+          { rule: 'time-limit', state: 'passing', detail: '15 / 20 min' },
+          { rule: 'touchdown-rate', state: 'after-landing', detail: null },
+        ],
+      }),
+      t,
+    );
+    const at = view.lines.findIndex((line) => line.text === '<rules>');
+    expect(view.lines.slice(at, at + 4)).toEqual([
+      { text: '<rules>', style: 'heading' },
+      { text: '<flights.ruleAltitudeBand>: <ruleBroken> (9000 ft)', style: 'warn' },
+      { text: '<flights.ruleTimeLimit>: <rulePassing> (15 / 20 min)', style: 'ok' },
+      { text: '<flights.ruleTouchdownRate>: <ruleAfterLanding>', style: 'muted' },
+    ]);
+  });
+
+  it('keeps to the number of lines the plugin takes', () => {
+    const checklist = Array.from({ length: 200 }, (_, index) => ({
+      index,
+      from: 'EDFE',
+      to: 'EDFM',
+      outcome: null,
+    }));
+    expect(companionLines(state({ checklist }), t).lines).toHaveLength(MaxCompanionLines);
+  });
+});

@@ -1,0 +1,82 @@
+import { describe, expect, it } from 'vitest';
+import { CommonKey, RouteGap, type AirlineRoute } from '@xtour/core';
+import type { AirlineNetwork } from '../api-client';
+import {
+  badgeHue,
+  GapKeys,
+  drawnNetwork,
+  routeKey,
+  splitRoutes,
+  startAirports,
+  tickedRoutes,
+} from '../airline-view';
+
+const route = (from: string, to: string, gap: AirlineRoute['gap'] = null): AirlineRoute => ({
+  from,
+  to,
+  flights: [],
+  distanceNm: 100,
+  fleetClass: null,
+  gap,
+  viaHub: true,
+});
+
+const network: AirlineNetwork = {
+  airline: { code: 'LOT', name: 'LOT Polish Airlines', icao: 'LOT', iata: 'LO' },
+  fetchedAt: '2026-12-07T12:00:00Z',
+  source: {
+    name: 'VRS standing-data',
+    site: 'https://example.org',
+    license: 'CC0 1.0',
+    caveat: '',
+    historic: false,
+  },
+  hubs: ['EPWA'],
+  hubsOnly: true,
+  allRoutes: 4,
+  routes: [
+    route('EPKK', 'EPWA'),
+    route('EPGD', 'EPWA'),
+    route('EPWA', 'XXXX', RouteGap.unknownAirport),
+  ],
+  airports: [
+    { ident: 'EPWA', name: 'Warsaw', latitude: 52.17, longitude: 20.97 },
+    { ident: 'EPKK', name: 'Kraków', latitude: 50.08, longitude: 19.78 },
+    { ident: 'EPGD', name: 'Gdańsk', latitude: 54.38, longitude: 18.47 },
+  ],
+};
+
+describe('the Airlines section', () => {
+  it('splits the routes it can fly from the gaps, each gap with its reason', () => {
+    const split = splitRoutes(network.routes);
+    expect(split.flyable.map(routeKey)).toEqual(['EPKK-EPWA', 'EPGD-EPWA']);
+    expect(split.gaps.map(routeKey)).toEqual(['EPWA-XXXX']);
+    expect(GapKeys[RouteGap.tooLong]).toBe(CommonKey.airlinesGapTooLong);
+  });
+
+  it('draws the ticked routes as separate lines, and nothing when none is ticked', () => {
+    const drawn = drawnNetwork(network, new Set(['EPGD-EPWA']));
+    expect(drawn?.segments).toEqual([['EPKK', 'EPWA']]);
+    expect(drawn?.airports.map((airport) => airport.ident).sort()).toEqual(['EPKK', 'EPWA']);
+    expect(drawnNetwork(network, new Set(['EPGD-EPWA', 'EPKK-EPWA']))).toBeUndefined();
+  });
+
+  it('gives the ticked routes to the tour, and the hubs first as places to start', () => {
+    const routes = tickedRoutes(network.routes, new Set(['EPGD-EPWA']));
+    expect(routes).toEqual([['EPKK', 'EPWA']]);
+    expect(startAirports([...routes, ['EPGD', 'EPWA']], ['EPWA', 'EPRZ'])).toEqual([
+      'EPWA',
+      'EPGD',
+      'EPKK',
+    ]);
+  });
+});
+
+describe('badgeHue', () => {
+  it('gives the same code the same hue, within the wheel', () => {
+    expect(badgeHue('PSO')).toBe(badgeHue('PSO'));
+    expect(badgeHue('PSO')).not.toBe(badgeHue('AUA'));
+    expect(badgeHue('LOT')).toBeGreaterThanOrEqual(0);
+    expect(badgeHue('LOT')).toBeLessThan(360);
+  });
+});

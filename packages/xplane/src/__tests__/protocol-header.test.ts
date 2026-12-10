@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
   AircraftDataRefs,
+  MaxCompanionLines,
   MaxFindAirportsIdents,
   PluginCommandKind,
   PluginConnectionFileName,
@@ -40,6 +41,7 @@ describe('protocol.h', () => {
 
   it('has the same command limits', () => {
     expect(header).toMatch(new RegExp(`kMaxFindAirportsIdents = ${MaxFindAirportsIdents};`));
+    expect(header).toMatch(new RegExp(`kMaxCompanionLines = ${MaxCompanionLines};`));
   });
 
   it.each([

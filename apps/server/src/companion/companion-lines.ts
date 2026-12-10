@@ -1,0 +1,139 @@
+/**
+ * The companion window inside X-Plane (plan, section 22.1, item 2, slice
+ * 2): the same state as the tablet page, as lines of text in the UI
+ * language. The plugin only draws them; all wording is decided here.
+ */
+import { LiveRuleState, type CompanionLeg, type CompanionState, type LiveRule } from '@xtour/core';
+import {
+  CompanionLineStyle,
+  MaxCompanionLineLength,
+  MaxCompanionLines,
+  type CompanionMessage,
+} from '@xtour/xplane';
+import type { CompanionKey } from './companion.constants';
+
+type Line = CompanionMessage['lines'][number];
+const Degrees = '°';
+const FrequencyDecimals = 3;
+const TimeDigits = 2;
+const IsoTimeStart = 11;
+
+function zulu(iso: string): string {
+  return `${iso.slice(IsoTimeStart, IsoTimeStart + TimeDigits + 1 + TimeDigits)}Z`;
+}
+
+/** "altitude-band" → the rule's name key, "flights.ruleAltitudeBand". */
+export function ruleNameKey(rule: LiveRule['rule']): CompanionKey {
+  const camel = rule.replace(/(^|-)(\w)/gu, (_, __, letter: string) => letter.toUpperCase());
+  return `flights.rule${camel}` as CompanionKey;
+}
+
+const RuleStates: Readonly<Record<LiveRuleState, { key: CompanionKey; style: Line['style'] }>> = {
+  [LiveRuleState.passing]: { key: 'companion.rulePassing', style: 'ok' },
+  [LiveRuleState.broken]: { key: 'companion.ruleBroken', style: 'warn' },
+  [LiveRuleState.afterLanding]: { key: 'companion.ruleAfterLanding', style: 'muted' },
+  [LiveRuleState.shown]: { key: 'companion.ruleShown', style: 'muted' },
+};
+
+function ruleLines(t: (key: CompanionKey) => string, rules: readonly LiveRule[]): Line[] {
+  if (rules.length === 0) return [];
+  return [
+    { text: t('companion.rules'), style: CompanionLineStyle.heading },
+    ...rules.map((rule): Line => {
+      const state = RuleStates[rule.state];
+      const detail = rule.detail === null ? '' : ` (${rule.detail})`;
+      return { text: `${t(ruleNameKey(rule.rule))}: ${t(state.key)}${detail}`, style: state.style };
+    }),
+  ];
+}
+
+function legLines(t: (key: CompanionKey) => string, title: string, leg: CompanionLeg): Line[] {
+  const lines: Line[] = [
+    {
+      text: `${title} · ${t('companion.leg')} ${leg.index + 1}: ${leg.from.ident} -> ${leg.to.ident}`,
+      style: CompanionLineStyle.heading,
+    },
+  ];
+  if (leg.positioning) lines.push({ text: t('companion.positioning'), style: 'warn' });
+  if (leg.timetable !== null) {
+    lines.push({ text: `${t('companion.timetable')}: ${leg.timetable}`, style: 'text' });
+  }
+  lines.push({
+    text: `${Math.round(leg.distanceNm)} NM · ${Math.round(leg.courseMagnetic)}${Degrees} · ${leg.minutes} min · ${zulu(leg.departAt)} -> ${zulu(leg.arriveAt)}`,
+    style: 'text',
+  });
+  const to = leg.to;
+  const elevation =
+    to.elevationFeet === null ? '' : ` · ${t('companion.elevation')} ${to.elevationFeet} ft`;
+  lines.push({ text: `${t('companion.to')}: ${to.ident} ${to.name}${elevation}`, style: 'text' });
+  if (to.runways.length > 0) {
+    const runways = to.runways
+      .map((runway) => `${runway.name} (${runway.lengthMeters} m, ${runway.surface})`)
+      .join(', ');
+    lines.push({ text: `${t('companion.runways')}: ${runways}`, style: 'text' });
+  }
+  for (const frequency of to.frequencies) {
+    lines.push({
+      text: `${frequency.kind} ${frequency.megahertz.toFixed(FrequencyDecimals)} ${frequency.name}`,
+      style: 'muted',
+    });
+  }
+  if (leg.alternates.length > 0) {
+    const alternates = leg.alternates
+      .map(
+        (alternate) =>
+          `${alternate.ident} (${Math.round(alternate.distanceNm)} NM, ${Math.round(alternate.bearingMagnetic)}${Degrees})`,
+      )
+      .join(' · ');
+    lines.push({ text: `${t('companion.alternates')}: ${alternates}`, style: 'text' });
+  }
+  return lines;
+}
+
+/** The window's title and lines, bounded to what the plugin takes. */
+export function companionLines(
+  state: CompanionState,
+  t: (key: CompanionKey) => string,
+): Omit<CompanionMessage, 'type'> {
+  if (state.tour === null) {
+    return {
+      title: t('companion.title'),
+      lines: [{ text: t('companion.noTour'), style: 'muted' }],
+    };
+  }
+  const lines: Line[] = [
+    {
+      text: `${state.tour.completed} / ${state.tour.legs} · ${state.tour.rules.flightRules}`,
+      style: 'muted',
+    },
+  ];
+  if (state.flight !== null) {
+    lines.push({
+      text: `${t('companion.flight')}: ${state.flight.state} · ${state.flight.airborneMinutes} min · ${state.flight.distanceNm} NM`,
+      style: 'ok',
+    });
+  }
+  if (state.current === null) lines.push({ text: t('companion.allDone'), style: 'ok' });
+  else lines.push(...legLines(t, t('companion.current'), state.current));
+  lines.push(...ruleLines(t, state.liveRules));
+  lines.push({ text: t('companion.weather'), style: 'heading' });
+  lines.push({
+    text: state.metar === null ? t('companion.noWeather') : state.metar.raw,
+    style: state.metar === null ? 'muted' : 'text',
+  });
+  if (state.next !== null) lines.push(...legLines(t, t('companion.next'), state.next));
+  lines.push({ text: t('companion.checklist'), style: 'heading' });
+  for (const line of state.checklist) {
+    lines.push({
+      text: `${line.outcome === null ? '[ ]' : '[x]'} ${line.index + 1}. ${line.from} -> ${line.to}`,
+      style: line.outcome === null ? 'text' : 'muted',
+    });
+  }
+  return {
+    title: state.tour.name.slice(0, MaxCompanionLineLength),
+    lines: lines.slice(0, MaxCompanionLines).map((line) => ({
+      ...line,
+      text: line.text.slice(0, MaxCompanionLineLength),
+    })),
+  };
+}

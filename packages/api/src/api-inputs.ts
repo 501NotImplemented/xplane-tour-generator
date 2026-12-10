@@ -5,12 +5,17 @@
  * hands them to the SDK as tool input schemas, so a model sees the same
  * rules, with the descriptions below.
  */
+import { AircraftPerformanceSchema } from './aircraft-profile-library';
 import { z } from 'zod';
 import {
   AircraftClassId,
+  FerryDefaults,
+  FerryLimit,
   CoverFormat,
   GeneratorLimit,
   GrandStageBy,
+  AirlineTourDefaultPartLegs,
+  AirlineTourStyle,
   GrandTourLimit,
   HybridLimit,
   PlanFileMaxBytes,
@@ -29,6 +34,7 @@ import {
 import { AirportKind, OurAirportType, SurfaceCategory } from '@xtour/data';
 import { ApiLimit } from './api.constants';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
+import { OriginSchema } from './origin-schema';
 import { SceneryListSchema } from './scenery-schema';
 import { LegRulesSchema, TourRulesSchema, WaypointSchema } from './rule-schema';
 
@@ -140,6 +146,13 @@ const generatorFields = {
         .max(ApiLimit.maxUrlLength)
         .optional()
         .describe("The year's arrival procedure: a NOTAM or the organiser's arrival page"),
+      alternates: z
+        .array(Ident)
+        .max(ApiLimit.maxEventAlternates)
+        .optional()
+        .describe(
+          "Airports that take the event's overflow traffic, as the organiser or the NOTAM lists them: first among the last leg's alternates",
+        ),
     })
     .refine(validEventDates, 'The event must not end before it starts.')
     .optional()
@@ -443,7 +456,7 @@ export const ImportLnmplnInput = z.object({
         text: z
           .string()
           .max(PlanFileMaxBytes)
-          .describe('The plan file: Little Navmap .lnmpln, X-Plane .fms or GPX'),
+          .describe('The plan file: Little Navmap .lnmpln, X-Plane .fms, GPX or MSFS .pln'),
       }),
     )
     .min(1)
@@ -455,6 +468,16 @@ export const ImportLnmplnInput = z.object({
     .datetime({ offset: true })
     .optional()
     .describe('ISO 8601 time of the first departure; default: now'),
+  origin: OriginSchema.optional().describe(
+    'Where the plans were published, by whom and under which terms; kept with the tour',
+  ),
+  splitAtAirports: z
+    .boolean()
+    .optional()
+    .describe(
+      'Cut a plan at the airports between its ends, one leg each (a tour in one file); ' +
+        'default: false, airports between the ends are waypoints',
+    ),
 });
 export type ImportLnmplnInput = z.output<typeof ImportLnmplnInput>;
 
@@ -489,6 +512,19 @@ export const UpdateTourInput = z.object({
     .literal(true)
     .optional()
     .describe('Marks a tour made by a series as looked over by its author'),
+  aircraftClass: AircraftClass.optional().describe(
+    'The aircraft class the tour is flown in; times are worked out again',
+  ),
+  aircraftPerformance: z
+    .union([z.literal('littleNavmap'), z.object({ profileId: z.uuid() })])
+    .nullable()
+    .optional()
+    .describe(
+      "'littleNavmap': take the aircraft Little Navmap has open (its .lnmperf: runway " +
+        'length and type, cruise speed) and check the runways against it; ' +
+        '{ profileId }: take one of the aircraft profiles (list_aircraft_profiles); ' +
+        'null: stop checking',
+    ),
   legs: z
     .array(
       z.object({
@@ -498,7 +534,7 @@ export const UpdateTourInput = z.object({
           .describe('The leg rules, whole; null: none of its own'),
         waypoints: z
           .array(WaypointSchema)
-          .max(TourLimit.maxStops)
+          .max(TourLimit.maxWaypoints)
           .optional()
           .describe(
             'Points the track must pass within their radius, and airports with an action ' +
@@ -781,6 +817,13 @@ export const AddEventInput = z
       .max(ApiLimit.maxUrlLength)
       .optional()
       .describe("The year's arrival procedure: a NOTAM or the organiser's arrival page"),
+    alternates: z
+      .array(Ident)
+      .max(ApiLimit.maxEventAlternates)
+      .optional()
+      .describe(
+        "Airports that take the event's overflow traffic, as the organiser or the NOTAM lists them: first among the last leg's alternates",
+      ),
     recurrence: z
       .string()
       .trim()
@@ -816,5 +859,211 @@ export const PlanFlyInInput = z.object({
 });
 export type PlanFlyInInput = z.output<typeof PlanFlyInInput>;
 
+// --- airline routes (plan, section 22.1) ---------------------------------------
+
+export const SearchAirlinesInput = z.object({
+  query: z
+    .string()
+    .trim()
+    .max(ApiLimit.maxQueryLength)
+    .default('')
+    .describe('An ICAO or IATA code (LOT, LO) or part of the name'),
+  // A query string brings "true"/"false"; MCP a boolean.
+  historic: z
+    .union([z.boolean(), z.enum(['true', 'false']).transform((value) => value === 'true')])
+    .default(false)
+    .describe(
+      'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
+});
+export type SearchAirlinesInput = z.output<typeof SearchAirlinesInput>;
+
+export const RefreshAirlinesInput = z.object({
+  historic: z
+    .boolean()
+    .default(false)
+    .describe(
+      'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
+});
+export type RefreshAirlinesInput = z.output<typeof RefreshAirlinesInput>;
+
+export const AirlineNetworkInput = z.object({
+  code: z
+    .string()
+    .trim()
+    .regex(/^[A-Za-z0-9]{2,4}$/u)
+    .max(ApiLimit.maxAirlineCodeLength)
+    .describe('The airline code search_airlines gives (ICAO, else IATA)'),
+  aircraftClass: AircraftClass.optional().describe(
+    'Absent: each route with the aircraft the airline would fly it with, as its fleet (a jet for an airliner route, a regional turboprop for a short one)',
+  ),
+  hubsOnly: z
+    .boolean()
+    .default(true)
+    .describe("Only routes through the airline's hubs (the airports with the most routes)"),
+  refresh: z
+    .boolean()
+    .default(false)
+    .describe("Download the airline's routes again even when they are kept"),
+  historic: z
+    .boolean()
+    .default(false)
+    .describe(
+      'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
+});
+export type AirlineNetworkInput = z.output<typeof AirlineNetworkInput>;
+
+export const AirlineTourInput = z.object({
+  code: AirlineNetworkInput.shape.code
+    .optional()
+    .describe("The airline code; absent: the pilot's own list of routes"),
+  historic: z
+    .boolean()
+    .default(false)
+    .describe(
+      'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
+
+  style: z
+    .enum(Object.values(AirlineTourStyle) as [AirlineTourStyle, ...AirlineTourStyle[]])
+    .default(AirlineTourStyle.chain)
+    .describe(
+      'chain: every route once, positioning legs where the chain breaks; out-and-back: from ' +
+        'the hub (start, default the airport with the most routes) to each destination and ' +
+        'back, routes away from the hub left out',
+    ),
+  aircraftClass: AircraftClass.optional().describe(
+    'Absent: each route with the aircraft the airline would fly it with; the parts are split by aircraft, each part its own class',
+  ),
+  routes: z
+    .array(z.tuple([Ident, Ident]))
+    .min(1)
+    .max(ApiLimit.maxAirlineTourRoutes)
+    .describe('The routes to fly, each two airport idents (airline_network gives them)'),
+  start: Ident.optional().describe(
+    'Where the tour starts; default: an end of the network. An airport with an even number of routes cannot start an open chain, so the nearest end is taken',
+  ),
+  partLegs: z
+    .number()
+    .int()
+    .min(GrandTourLimit.minStageLegs)
+    .max(GrandTourLimit.maxStageLegs)
+    .default(AirlineTourDefaultPartLegs)
+    .describe('Legs per part; each part is a tour of its own'),
+  name: z
+    .string()
+    .trim()
+    .min(1)
+    .max(GrandTourLimit.maxNameLength)
+    .optional()
+    .describe("Name of the tour; default: the airline's name"),
+  source: z
+    .string()
+    .trim()
+    .min(1)
+    .max(GrandTourLimit.maxSourceLength)
+    .optional()
+    .describe(
+      'Where the routes come from, kept with the tour: the timetable read from a scan or a page ("Aerosvit timetable, summer 1998")',
+    ),
+  plannedAt: Instant.optional().describe('Departure of the first part, ISO 8601; default now'),
+  timetableId: z
+    .uuid()
+    .optional()
+    .describe(
+      'A saved timetable (list_timetables): its legs leave on the days and at the times printed, from plannedAt on',
+    ),
+});
+export type AirlineTourInput = z.output<typeof AirlineTourInput>;
+
 export const EventIdInput = z.object({ id: TourId.describe("The pilot's own event") });
+
+/** A Little Navmap performance file's text, at most this long. */
+export const MaxLnmPerfLength = 200_000;
+const MaxFileNameLength = 260;
+
+export const ImportLnmPerfInput = z.object({
+  fileName: z
+    .string()
+    .trim()
+    .min(1)
+    .max(MaxFileNameLength)
+    .describe("The .lnmperf file's name, for the briefing"),
+  text: z.string().min(1).max(MaxLnmPerfLength).describe('The whole .lnmperf file (XML)'),
+});
+export type ImportLnmPerfInput = z.output<typeof ImportLnmPerfInput>;
+
+export const SaveAircraftProfileInput = z.object({
+  id: TourId.optional().describe('A profile to replace; absent: a new one'),
+  profile: AircraftPerformanceSchema.describe(
+    'Fuel in fuelUnit (lbs or gal) and per hour; speeds are true airspeed in knots; null: not known',
+  ),
+});
+export type SaveAircraftProfileInput = z.output<typeof SaveAircraftProfileInput>;
+
+export const AircraftProfileIdInput = z.object({ id: TourId.describe('An aircraft profile') });
+export type AircraftProfileIdInput = z.output<typeof AircraftProfileIdInput>;
+
+export const PlanFerryInput = z.object({
+  departure: Ident.describe('Where the ferry starts'),
+  destination: Ident.describe('Where the aircraft is delivered'),
+  profileId: TourId.describe('The aircraft profile (list_aircraft_profiles) for fuel and speed'),
+  aircraftClass: AircraftClass.describe('For the runways and surfaces the aircraft can use'),
+  reserveMinutes: z
+    .number()
+    .min(0)
+    .max(FerryLimit.maxReserveMinutes)
+    .optional()
+    .describe(
+      `Final reserve at cruise fuel flow, minutes; default ${FerryDefaults.reserveMinutes}`,
+    ),
+  reservePercent: z
+    .number()
+    .min(0)
+    .max(FerryLimit.maxReservePercent)
+    .optional()
+    .describe(`Contingency, percent of the trip fuel; default ${FerryDefaults.reservePercent}`),
+  crewDayHours: z
+    .number()
+    .min(FerryLimit.minCrewDayHours)
+    .max(FerryLimit.maxCrewDayHours)
+    .optional()
+    .describe(`Flying hours a day before an overnight stop; default ${FerryDefaults.crewDayHours}`),
+  at: Instant.optional().describe('When the ferry starts; default now'),
+});
+export type PlanFerryInput = z.output<typeof PlanFerryInput>;
+
+export const CheckWeatherInput = z
+  .object({
+    tourId: TourId.optional().describe('A saved tour: its legs at their planned times'),
+    legs: z
+      .array(
+        z.object({
+          from: Ident,
+          to: Ident,
+          departAt: Instant.describe('Planned departure, ISO 8601 UTC'),
+          arriveAt: Instant.describe('Planned arrival, ISO 8601 UTC'),
+        }),
+      )
+      .min(1)
+      .max(TourLimit.maxStops)
+      .optional()
+      .describe('Legs not saved as a tour, for example those of a generate_candidates candidate'),
+    visualRules: z
+      .boolean()
+      .optional()
+      .describe("Check against VFR minima (true) or IFR minima; default the tour's rules, or VFR"),
+  })
+  .refine((input) => (input.tourId === undefined) !== (input.legs === undefined), {
+    message: 'Give either tourId or legs',
+  });
+export type CheckWeatherInput = z.output<typeof CheckWeatherInput>;
+
+export const SaveFerryInput = PlanFerryInput.extend({
+  name: TourName.optional().describe('Name of the tour; default the route and the aircraft'),
+  description: z.string().max(TourLimit.maxDescriptionLength).optional(),
+});
+export type SaveFerryInput = z.output<typeof SaveFerryInput>;
 export type EventIdInput = z.output<typeof EventIdInput>;

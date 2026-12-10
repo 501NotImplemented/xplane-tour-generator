@@ -13,6 +13,14 @@
  * airports; `ADEP` and `ADES` name them when the entries start or end
  * elsewhere (after a SID, before a STAR).
  *
+ * Microsoft Flight Simulator `.pln` (2020 and 2024): `ATCWaypoint`s with a
+ * type (Airport, VOR, NDB, Intersection, User) and a `WorldPosition` such
+ * as `N47° 15' 33.12",W122° 30' 0.00",+000100.00`. Plans of MSFS 2024 may
+ * leave the positions out, or carry only `DepartureID` and
+ * `DestinationID`: an airport without a position is then found by its
+ * ident alone (its latitude and longitude are NaN; it is not a leg's
+ * waypoint), and any other point without one is left out.
+ *
  * GPX: a route (`rte`/`rtept`), else waypoints (`wpt`), else a track
  * (`trk`/`trkpt`). Points carry `lat` and `lon`, and a `name` as the ident.
  * GPX does not say which points are airports: the ends are looked up by
@@ -28,11 +36,13 @@ import {
   type LnmplnPlan,
   type LnmplnPoint,
 } from './lnmpln';
+import { FlightRules } from './tour.constants';
 
 export const PlanFileFormat = {
   lnmpln: LnmplnFormat.extension,
   fms: '.fms',
   gpx: '.gpx',
+  msfs: '.pln',
 } as const;
 export type PlanFileFormat = (typeof PlanFileFormat)[keyof typeof PlanFileFormat];
 
@@ -216,6 +226,148 @@ export function parseGpx(xml: string): LnmplnPlan {
   };
 }
 
+const MsfsTypes: Readonly<Record<string, string>> = {
+  airport: LnmplnWaypointType.airport,
+  vor: LnmplnWaypointType.vor,
+  ndb: LnmplnWaypointType.ndb,
+  intersection: LnmplnWaypointType.waypoint,
+  user: LnmplnWaypointType.user,
+};
+const MinutesPerDegree = 60;
+const SecondsPerDegree = 3600;
+/** `N47° 15' 33.12"`: hemisphere, degrees, minutes, seconds. */
+const MsfsAngle = /^\s*([NSEW])\s*(\d+)\D+(\d+)\D+([\d.]+)/;
+/** `+000100.00`; some exporters write `+0000-2`. */
+const MsfsAltitude = /^\s*([+-]?\d+(?:\.\d+)?)/;
+
+function msfsTag(xml: string, tag: string): string | null {
+  const match = new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`).exec(xml);
+  return match === null ? null : decode((match[1] ?? '').trim());
+}
+
+function msfsAngle(text: string): number {
+  const match = MsfsAngle.exec(text);
+  if (match === null) return Number(text);
+  const value =
+    Number(match[2]) + Number(match[3]) / MinutesPerDegree + Number(match[4]) / SecondsPerDegree;
+  return match[1] === 'S' || match[1] === 'W' ? -value : value;
+}
+
+/** A `WorldPosition` (or `DepartureLLA`): latitude, longitude and feet; null if unreadable. */
+function msfsPosition(
+  text: string | null,
+): { latitude: number; longitude: number; altitudeFeet: number | null } | null {
+  if (text === null || text === '') return null;
+  const [lat = '', lon = '', alt = ''] = text.split(',');
+  const latitude = msfsAngle(lat);
+  const longitude = msfsAngle(lon);
+  if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return null;
+  const feet = Number(MsfsAltitude.exec(alt)?.[1]);
+  return { latitude, longitude, altitudeFeet: Number.isFinite(feet) && feet > 0 ? feet : null };
+}
+
+/** Reads a Microsoft Flight Simulator `.pln` file (MSFS 2020 or 2024). */
+export function parseMsfsPln(xml: string): LnmplnPlan {
+  const plan = /<FlightPlan\.FlightPlan(?:\s[^>]*)?>([\s\S]*?)<\/FlightPlan\.FlightPlan>/.exec(
+    xml,
+  )?.[1];
+  if (!/<SimBase\.Document[\s>]/.test(xml) || plan === undefined) {
+    throw notAPlan('a Microsoft Flight Simulator flight plan');
+  }
+  const points: LnmplnPoint[] = [];
+  for (const match of plan.matchAll(/<ATCWaypoint(\s[^>]*)?>([\s\S]*?)<\/ATCWaypoint>/g)) {
+    const body = match[2] ?? '';
+    const type =
+      MsfsTypes[(msfsTag(body, 'ATCWaypointType') ?? '').toLowerCase()] ?? LnmplnWaypointType.user;
+    const ident = (
+      msfsTag(body, 'ICAOIdent') ?? decode(/\sid="([^"]*)"/.exec(match[1] ?? '')?.[1] ?? '')
+    ).trim();
+    const position = msfsPosition(msfsTag(body, 'WorldPosition'));
+    if (position !== null) {
+      points.push(point(ident, type, position.latitude, position.longitude, position.altitudeFeet));
+    } else if (type === LnmplnWaypointType.airport && ident !== '') {
+      points.push(point(ident, type, Number.NaN, Number.NaN, null));
+    }
+  }
+  const end = (tag: 'Departure' | 'Destination', candidate: LnmplnPoint | undefined) => {
+    if (candidate?.type === LnmplnWaypointType.airport) return candidate;
+    const ident = msfsTag(plan, `${tag}ID`) ?? '';
+    if (ident === '') return undefined;
+    const position = msfsPosition(msfsTag(plan, `${tag}LLA`));
+    return point(
+      ident,
+      LnmplnWaypointType.airport,
+      position?.latitude ?? Number.NaN,
+      position?.longitude ?? Number.NaN,
+      null,
+    );
+  };
+  const departure = end('Departure', points[0]);
+  const destination = end('Destination', points.at(-1));
+  if (departure === undefined || destination === undefined) throw noEnds();
+  const middle = points.slice(
+    points[0] === departure ? 1 : 0,
+    points.length > 1 && points.at(-1) === destination ? -1 : undefined,
+  );
+  const rules = (msfsTag(plan, 'FPType') ?? '').toUpperCase();
+  const cruise = Number(msfsTag(plan, 'CruisingAlt'));
+  return {
+    flightRules: rules === 'IFR' ? FlightRules.ifr : rules === 'VFR' ? FlightRules.vfr : null,
+    cruiseFeet: Number.isFinite(cruise) && cruise > 0 ? cruise : null,
+    departure,
+    destination,
+    // Airports without a position stay: splitAtAirports cuts the plan at them.
+    waypoints: middle,
+    alternates: [],
+  };
+}
+
+/**
+ * A plan that stops at airports on its way, cut there into one plan per
+ * leg (community tours often come as one file). A plan without airports
+ * between its ends is returned as it is.
+ */
+const sameAirport = (a: LnmplnPoint, b: LnmplnPoint): boolean =>
+  a.ident.toUpperCase() === b.ident.toUpperCase();
+
+export function splitAtAirports(plan: LnmplnPlan): LnmplnPlan[] {
+  const legs: LnmplnPlan[] = [];
+  let from = plan.departure;
+  let between: LnmplnPoint[] = [];
+  for (const entry of plan.waypoints) {
+    if (entry.type !== LnmplnWaypointType.airport) {
+      between.push(entry);
+      continue;
+    }
+    // The same airport written twice in a row is no leg: nothing is flown.
+    if (sameAirport(entry, from) && between.length === 0) continue;
+    legs.push({ ...plan, departure: from, destination: entry, waypoints: between });
+    from = entry;
+    between = [];
+  }
+  const repeated = sameAirport(plan.destination, from) && between.length === 0;
+  if (!(repeated && legs.length > 0)) {
+    legs.push({ ...plan, departure: from, destination: plan.destination, waypoints: between });
+  }
+  return legs;
+}
+
+const BomHigh = 0xff;
+const BomLow = 0xfe;
+const Utf16LeBom = [BomHigh, BomLow];
+const Utf16BeBom = [BomLow, BomHigh];
+
+/**
+ * The text of a plan file's bytes: MSFS saves some plans as UTF-16 (with a
+ * byte order mark); everything else is read as UTF-8.
+ */
+export function planFileText(bytes: Uint8Array): string {
+  const starts = (bom: readonly number[]): boolean => bom.every((byte, at) => bytes[at] === byte);
+  if (starts(Utf16LeBom)) return new TextDecoder('utf-16le').decode(bytes);
+  if (starts(Utf16BeBom)) return new TextDecoder('utf-16be').decode(bytes);
+  return new TextDecoder('utf-8').decode(bytes);
+}
+
 /** The format of a plan file: by its extension, else by its first bytes. */
 export function planFileFormat(name: string, text: string): PlanFileFormat | undefined {
   const lower = name.toLowerCase();
@@ -224,6 +376,7 @@ export function planFileFormat(name: string, text: string): PlanFileFormat | und
   if (/<LittleNavmap[\s/>]/.test(text)) return PlanFileFormat.lnmpln;
   if (/<gpx[\s/>]/.test(text)) return PlanFileFormat.gpx;
   if (/^[IA]\r?\n\d+\s+version/i.test(text.trimStart())) return PlanFileFormat.fms;
+  if (/<SimBase\.Document[\s>]/.test(text)) return PlanFileFormat.msfs;
   return undefined;
 }
 
@@ -236,7 +389,10 @@ export function parsePlanFile(name: string, text: string): LnmplnPlan {
       return parseFms(text);
     case PlanFileFormat.gpx:
       return parseGpx(text);
+    case PlanFileFormat.msfs:
+      // Some tools save a Little Navmap plan under a .pln name.
+      return /<LittleNavmap[\s/>]/.test(text) ? parseLnmpln(text) : parseMsfsPln(text);
     case undefined:
-      throw notAPlan('a flight plan (.lnmpln, .fms or .gpx)');
+      throw notAPlan('a flight plan (.lnmpln, .fms, .gpx or MSFS .pln)');
   }
 }

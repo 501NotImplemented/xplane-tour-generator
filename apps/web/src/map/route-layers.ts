@@ -15,9 +15,13 @@ export interface DrawnRoute {
     readonly latitude: number;
     readonly longitude: number;
   }[];
-  /** A leg with an IFR route is drawn along its points (section 22). */
+  /**
+   * A leg with an IFR route is drawn along its points (section 22); else
+   * through its waypoints, so a loop out of one airport shows where it goes.
+   */
   readonly legs: readonly (Pick<RouteLeg, 'alternates'> & {
     readonly ifr?: Pick<IfrRoute, 'points'>;
+    readonly waypoints?: readonly { readonly latitude: number; readonly longitude: number }[];
   })[];
   /**
    * The route can be changed from the map (an open tour): the popup of a
@@ -29,6 +33,13 @@ export interface DrawnRoute {
   /** What the route belongs to (a tour's id): a changed route of the same keeps the map's view. */
   readonly key?: string;
   /** A grand tour's target airports, coloured by status (visited, planned, remaining). */
+  /**
+   * A network (an airline's routes): each pair of airports drawn as its own
+   * line instead of one line through the airports in order.
+   */
+  readonly segments?: readonly (readonly [string, string])[];
+  /** Network lines already flown (an airline tour's progress), drawn in the visited colour. */
+  readonly doneSegments?: readonly (readonly [string, string])[];
   readonly targets?: readonly {
     readonly ident: string;
     readonly latitude: number;
@@ -72,6 +83,29 @@ const empty = <G extends LineString | Point, P>(): FeatureCollection<G, P> => ({
   features: [],
 });
 
+const FullTurn = 360;
+const HalfTurn = 180;
+
+/**
+ * A line's points with each longitude within half a turn of the one before
+ * (beyond ±180 where it must be): a leg over the date line, Petropavlovsk
+ * to Adak, crosses the Pacific instead of every continent the other way.
+ */
+export function acrossDateLine(line: readonly (readonly number[])[]): number[][] {
+  const result: number[][] = [];
+  for (const point of line) {
+    const [longitude = 0, latitude = 0] = point;
+    const before = result.at(-1)?.[0];
+    let unwrapped = longitude;
+    if (before !== undefined) {
+      while (unwrapped - before > HalfTurn) unwrapped -= FullTurn;
+      while (before - unwrapped > HalfTurn) unwrapped += FullTurn;
+    }
+    result.push([unwrapped, latitude]);
+  }
+  return result;
+}
+
 /**
  * The candidate as GeoJSON. Stops are numbered from 0 (the departure); a
  * loop's return to its base is not a new stop, so the base keeps "0".
@@ -81,10 +115,24 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
   if (candidate === undefined) {
     return { line: empty(), stops: empty(), alternates: empty(), targets: empty() };
   }
-  const coordinates = candidate.airports.flatMap((airport, index) => [
-    [airport.longitude, airport.latitude],
-    ...(candidate.legs[index]?.ifr?.points ?? []).map((point) => [point.longitude, point.latitude]),
-  ]);
+  const where = new Map(
+    candidate.airports.map((airport) => [airport.ident, [airport.longitude, airport.latitude]]),
+  );
+  const lineOf = ([from, to]: readonly [string, string]) => {
+    const a = where.get(from);
+    const b = where.get(to);
+    return a === undefined || b === undefined ? [] : [acrossDateLine([a, b])];
+  };
+  const network = candidate.segments?.flatMap(lineOf);
+  const done = (candidate.doneSegments ?? []).flatMap(lineOf);
+  const coordinates = acrossDateLine(
+    candidate.airports.flatMap((airport, index) => [
+      [airport.longitude, airport.latitude],
+      ...(candidate.legs[index]?.ifr?.points ?? candidate.legs[index]?.waypoints ?? []).map(
+        (point) => [point.longitude, point.latitude],
+      ),
+    ]),
+  );
   const seen = new Set<string>();
   const stops: RouteFeatures['stops']['features'] = [];
   candidate.airports.forEach((airport, index) => {
@@ -93,7 +141,10 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
     stops.push({
       type: 'Feature',
       geometry: { type: 'Point', coordinates: [airport.longitude, airport.latitude] },
-      properties: { label: `${index} ${airport.ident}`, ident: airport.ident },
+      properties: {
+        label: network === undefined ? `${index} ${airport.ident}` : airport.ident,
+        ident: airport.ident,
+      },
     });
   });
   const alternates: RouteFeatures['alternates']['features'] = [];
@@ -112,7 +163,16 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
     line: {
       type: 'FeatureCollection',
       features: [
-        { type: 'Feature', geometry: { type: 'LineString', coordinates }, properties: {} },
+        ...(network ?? [coordinates]).map((line) => ({
+          type: 'Feature' as const,
+          geometry: { type: 'LineString' as const, coordinates: line },
+          properties: { done: false },
+        })),
+        ...done.map((line) => ({
+          type: 'Feature' as const,
+          geometry: { type: 'LineString' as const, coordinates: line },
+          properties: { done: true },
+        })),
       ],
     },
     stops: { type: 'FeatureCollection', features: stops },
@@ -174,7 +234,10 @@ export function addRouteLayers(map: MapLibreMap): void {
     type: 'line',
     source: RouteSourceId.line,
     layout: { 'line-join': 'round', 'line-cap': 'round' },
-    paint: { 'line-color': MapColor.route, 'line-width': RouteStyle.lineWidth },
+    paint: {
+      'line-color': ['case', ['get', 'done'], MapColor.targetVisited, MapColor.route],
+      'line-width': RouteStyle.lineWidth,
+    },
   });
   map.addLayer({
     id: RouteLayerId.alternates,

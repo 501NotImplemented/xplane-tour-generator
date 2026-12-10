@@ -1,5 +1,6 @@
+import { AircraftProfileLibrary } from '../aircraft-profile-library';
 import { afterEach, describe, expect, it } from 'vitest';
-import { strFromU8, unzipSync } from 'fflate';
+import { strFromU8, strToU8, unzipSync } from 'fflate';
 import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
@@ -21,6 +22,8 @@ import {
 import type { AirportSource } from '../airport-source';
 import {
   AddEventInput,
+  AirlineNetworkInput,
+  AirlineTourInput,
   PlanFlyInInput,
   ComposeHybridInput,
   GenerateCandidatesInput,
@@ -35,7 +38,9 @@ import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
+import { ImportTimetableInput, TimetableLibrary } from '../timetable-library';
 import { EventFile, EventLibrary } from '../event-library';
+import { AirlineData } from '../airline-data';
 import { testNavdata } from './navdata-fixture';
 import { sampleTour } from './tour-fixture';
 import { readPackage, writePackage } from '../tour-package';
@@ -411,6 +416,73 @@ describe('tour API', () => {
     });
   });
 
+  it('flies a saved tour in another aircraft: its times and warnings follow', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Loop', request: generated.request, rank: 1 }),
+    );
+    const { tour: jet } = await api.updateTour(
+      UpdateTourInput.parse({ id: tour.id, aircraftClass: 'jet' }),
+    );
+    expect(jet.aircraft.classId).toBe('jet');
+    expect(jet.stops.map((stop) => stop.ident)).toEqual(tour.stops.map((stop) => stop.ident));
+    expect(jet.totals.flightMinutes).toBeLessThan(tour.totals.flightMinutes);
+  });
+
+  it("checks a tour's runways against the aircraft Little Navmap has open", async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Loop', request: generated.request, rank: 1 }),
+    );
+    await expect(
+      api.updateTour(UpdateTourInput.parse({ id: tour.id, aircraftPerformance: 'littleNavmap' })),
+    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
+  });
+
+  it("checks a tour's runways against one of the pilot's aircraft profiles", async () => {
+    const profiles = new AircraftProfileLibrary(await mkdtemp(path.join(os.tmpdir(), 'xtour-p-')));
+    const api = new TourApi({
+      airports: source,
+      tours: new TourLibrary(path.join(await mkdtemp(path.join(os.tmpdir(), 'xtour-t-'))), 'test'),
+      aircraftProfiles: profiles,
+      now: () => now,
+    });
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Loop', request: generated.request, rank: 1 }),
+    );
+    const saved = await api.saveAircraftProfile({
+      profile: {
+        name: 'Skyhawk',
+        aircraftType: 'C172',
+        source: 'manual',
+        fileName: null,
+        fuelUnit: 'gal',
+        jetFuel: false,
+        usableFuel: 53,
+        taxiFuel: null,
+        cruise: { speedKts: 115, fuelFlowPerHour: 9 },
+        climb: { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null },
+        descent: { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null },
+        minRunwayFeet: 1500,
+      },
+    });
+    const { tour: checked } = await api.updateTour(
+      UpdateTourInput.parse({ id: tour.id, aircraftPerformance: { profileId: saved.id } }),
+    );
+    expect(checked.aircraft.performance).toMatchObject({ name: 'Skyhawk', cruiseKts: 115 });
+    await expect(
+      api.updateTour(
+        UpdateTourInput.parse({
+          id: tour.id,
+          aircraftPerformance: { profileId: '00000000-0000-4000-8000-000000000999' },
+        }),
+      ),
+    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
+  });
+
   it('reverses a tour into a new one, carrying the leg rules that fit', async () => {
     const { api } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);
@@ -784,20 +856,70 @@ describe('tour API', () => {
         plans: [{ name: 'odd.lnmpln', text: '<gpx/>' }],
       }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badPlan, message: /^odd\.lnmpln: / });
-    await expect(
-      api.importLnmpln({
-        aircraftClass: AircraftClassId.lightPiston,
-        plans: [
-          {
-            name: 'x.lnmpln',
-            text: planText('VFR', [
-              point('G55', 'AIRPORT', 49.5, 30),
-              point('ZZZZ', 'AIRPORT', 1, 1),
-            ]),
-          },
-        ],
-      }),
-    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
+  });
+
+  it('keeps a field X-Plane does not have where the plan puts it, with a warning', async () => {
+    const { api } = await withLibrary();
+    const point = (ident: string, lat: number, lon: number) =>
+      `<Waypoint><Name>Strip ${ident}</Name><Ident>${ident}</Ident><Type>AIRPORT</Type>` +
+      `<Pos Lon="${lon}" Lat="${lat}" Alt="0"/></Waypoint>`;
+    const planText = (points: readonly string[]) =>
+      `<LittleNavmap><Flightplan><Header><FlightplanType>VFR</FlightplanType>` +
+      `<CruisingAlt>4500</CruisingAlt></Header><Waypoints>${points.join('')}</Waypoints>` +
+      `</Flightplan></LittleNavmap>`;
+    // ZZZZ is nowhere in X-Plane; X-Plane's G56 lies 40 NM from where the plan's G56 is.
+    const { tour } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [
+        { name: 'a.lnmpln', text: planText([point('G55', 49.5, 30), point('ZZZZ', 49.75, 30.3)]) },
+        {
+          name: 'b.lnmpln',
+          text: planText([point('ZZZZ', 49.75, 30.3), point('G56', 48.8, 30.6)]),
+        },
+      ],
+    });
+    expect(tour.stops.map((stop) => [stop.ident, stop.notInXPlane ?? false])).toEqual([
+      ['G55', false],
+      ['ZZZZ', true],
+      ['G56', true],
+    ]);
+    expect(tour.stops[1]).toMatchObject({ name: 'Strip ZZZZ', latitude: 49.75, longitude: 30.3 });
+    expect(tour.stops[2]).toMatchObject({ latitude: 48.8, longitude: 30.6 });
+    const missing = (warnings: readonly { code: string; ident?: string }[]) =>
+      warnings.filter((warning) => warning.code === 'not-in-xplane').map((w) => w.ident);
+    expect(missing(tour.warnings)).toEqual(['ZZZZ', 'G56']);
+
+    // A note where an airport should be (an airborne start): the nearest field.
+    const { tour: airborne } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [
+        {
+          name: 'c.lnmpln',
+          text: planText([point('Airborne S', 49.6, 30.05), point('G56', 49.5, 30.6)]),
+        },
+      ],
+    });
+    expect(airborne.stops.map((stop) => [stop.ident, stop.notInXPlane ?? false])).toEqual([
+      ['MIL1', false],
+      ['G56', false],
+    ]);
+
+    // An edit routes the tour again: the fields stay where they were.
+    const { tour: edited } = await api.editTour({
+      id: tour.id,
+      edits: [{ kind: 'add', index: 3, ident: 'G66' }],
+    });
+    expect(edited.stops.map((stop) => stop.ident)).toEqual(['G55', 'ZZZZ', 'G56', 'G66']);
+    expect(edited.stops[2]).toMatchObject({ latitude: 48.8, notInXPlane: true });
+    expect(missing(edited.warnings)).toEqual(['ZZZZ', 'G56']);
+
+    // Through a package: the fields come back where they were, not to X-Plane's G56.
+    const { bytes } = await api.exportPackage({ id: edited.id });
+    await api.removeTour({ id: edited.id });
+    const back = await api.importPackage(bytes);
+    expect(back.warnings.map((warning) => warning.code)).not.toContain('airport-moved');
+    expect(back.tour.stops[2]).toMatchObject({ ident: 'G56', latitude: 48.8, notInXPlane: true });
+    expect(missing(back.tour.warnings)).toEqual(['ZZZZ', 'G56']);
   });
 
   it('makes a tour from X-Plane FMS and GPX files, finding GPX ends by position', async () => {
@@ -839,6 +961,69 @@ describe('tour API', () => {
         plans: [{ name: 'far.gpx', text: nowhere }],
       }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badPlan, message: /^far\.gpx: no airport/ });
+  });
+
+  it('makes a tour of one MSFS plan, cut at its airports when asked', async () => {
+    const { api } = await withLibrary();
+    const waypoint = (id: string, type: string, position: string | null) =>
+      `<ATCWaypoint id="${id}"><ATCWaypointType>${type}</ATCWaypointType>` +
+      (position === null ? '' : `<WorldPosition>${position}</WorldPosition>`) +
+      `<ICAO><ICAOIdent>${id}</ICAOIdent></ICAO></ATCWaypoint>`;
+    // G56 has no position, as MSFS 2024 saves it: it is found by its ident.
+    const pln =
+      '<SimBase.Document><FlightPlan.FlightPlan><FPType>VFR</FPType>' +
+      waypoint('G55', 'Airport', 'N49° 30\' 0.00",E30° 0\' 0.00",+000300.00') +
+      waypoint('BRIDGE', 'User', 'N49° 36\' 0.00",E30° 12\' 0.00",+000000.00') +
+      waypoint('G56', 'Airport', null) +
+      waypoint('G66', 'Airport', 'N50° 0\' 0.00",E30° 36\' 0.00",+000300.00') +
+      '</FlightPlan.FlightPlan></SimBase.Document>';
+    const split = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [{ name: 'Grand tour.pln', text: pln }],
+      splitAtAirports: true,
+    });
+    expect(split.tour.name).toBe('Grand tour');
+    expect(split.tour.stops.map((stop) => stop.ident)).toEqual(['G55', 'G56', 'G66']);
+    expect(split.tour.legs[0]?.waypoints.map((point) => point.ident)).toEqual(['BRIDGE']);
+    expect(split.warnings).toEqual([]);
+
+    const whole = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [{ name: 'one.pln', text: pln }],
+    });
+    expect(whole.tour.stops.map((stop) => stop.ident)).toEqual(['G55', 'G66']);
+  });
+
+  it('keeps where an imported tour came from, and names its author', async () => {
+    const { api } = await withLibrary();
+    const origin = {
+      site: 'example.org',
+      url: 'https://example.org/tours/1',
+      title: 'Grid tour',
+      author: 'Someone',
+      authorUrl: 'https://example.org/someone',
+      license: 'CC BY 4.0',
+      version: '1.2',
+      retrievedAt: '2026-12-09T00:00:00Z',
+    };
+    const fms = [
+      'I',
+      '1100 Version',
+      'CYCLE 2612',
+      'ADEP G55',
+      'ADES G56',
+      'NUMENR 2',
+      '1 G55 ADEP 300.000000 49.500000 30.000000',
+      '1 G56 ADES 300.000000 49.500000 30.600000',
+    ].join('\n');
+    const { tour } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [{ name: 'leg.fms', text: fms }],
+      origin,
+    });
+    expect(tour.origin).toEqual(origin);
+    expect(tour.author).toEqual({ name: 'Someone', source: 'import' });
+    expect((await api.getTour({ id: tour.id })).tour.origin).toEqual(origin);
   });
 
   it('looks for a tour picture once, keeps it, and finds another on request', async () => {
@@ -985,6 +1170,41 @@ describe('grand tours', () => {
     });
     return { api, library };
   }
+  it("keeps an author's whole route as a grand tour, never planned again", async () => {
+    const { api } = await withGrandTours();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Round the world', request: generated.request, rank: 1 }),
+    );
+    const { grandTour } = await api.createAuthoredGrandTour({
+      name: 'Round the world',
+      tourIds: [tour.id],
+      source: 'Round the world — Pilot, flightsim.to',
+      url: 'https://flightsim.to/file/1/round-the-world',
+    });
+    expect(grandTour.stages).toEqual([
+      { number: 1, tourId: tour.id, idents: tour.stops.map((stop) => stop.ident) },
+    ]);
+    expect(grandTour.authored?.source).toBe('Round the world — Pilot, flightsim.to');
+    expect((await api.listGrandTours()).grandTours[0]?.authored).toBe(
+      'Round the world — Pilot, flightsim.to',
+    );
+    // The list carries the stage tours' route and figures, for the card.
+    expect((await api.listGrandTours()).grandTours[0]).toMatchObject({
+      route: tour.stops.map((stop) => stop.ident),
+      legs: tour.legs.length,
+      legsFlown: 0,
+      stagesDone: 0,
+      aircraftClass: tour.aircraft.classId,
+    });
+    await expect(api.replanGrandTour({ id: grandTour.id })).rejects.toMatchObject({
+      code: ApiErrorCode.badGrandTour,
+    });
+    await expect(
+      api.createAuthoredGrandTour({ name: 'None', tourIds: [], source: 'x' }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badGrandTour });
+  });
+
   const request = {
     countries: ['ua'],
     regions: [],
@@ -1149,6 +1369,7 @@ describe('tour series', () => {
       airports: source,
       tours: library,
       series: new SeriesLibrary(path.join(directory, 'series')),
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
       visited: async () => visited,
       now: () => new Date(now.getTime() + (tick += 1) * 1000),
       newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 300).padStart(12, '0')}`,
@@ -1212,11 +1433,35 @@ describe('tour series', () => {
     expect(added.series.planned).toBe(6);
     expect(added.tours.map((tour) => tour.name)).toEqual(['Field loops 01', 'Field loops 06']);
 
+    // The series is a grand tour: its kept tours are the parts.
+    const grand = (await api.listGrandTours()).grandTours;
+    expect(grand).toEqual([
+      expect.objectContaining({ name: 'Field loops', series: view.series.id, stages: 2 }),
+    ]);
+    const grandView = await api.getGrandTour({ id: present(grand[0]).id });
+    expect(grandView.grandTour.stages.map((stage) => stage.tourId)).toEqual(
+      added.tours.map((tour) => tour.tourId),
+    );
+    await expect(api.replanGrandTour({ id: present(grand[0]).id })).rejects.toMatchObject({
+      code: ApiErrorCode.badGrandTour,
+    });
+
     await api.removeSeries({ id: view.series.id });
     expect((await api.listSeries()).series).toEqual([]);
+    expect((await api.listGrandTours()).grandTours).toEqual([]);
     await expect(api.getSeries({ id: view.series.id })).rejects.toMatchObject({
       code: ApiErrorCode.noSuchSeries,
     });
+  });
+
+  it('removes the series with its grand tour; the tours stay', async () => {
+    const { api, library } = await withSeries();
+    const preview = await api.previewSeries(input);
+    const view = await api.createSeries({ template: preview.template, count: 4, indexes: [0] });
+    const grand = present((await api.listGrandTours()).grandTours[0]);
+    await api.removeGrandTour({ id: grand.id });
+    expect((await api.listSeries()).series).toEqual([]);
+    expect(await library.get(present(view.tours[0]).tourId)).toBeDefined();
   });
 
   it('labels its tours not reviewed until the author marks them', async () => {
@@ -1452,10 +1697,12 @@ describe('events', () => {
   it('lists the catalog: dated events not over yet, then the others', async () => {
     const api = new TourApi({ airports: source, now: () => now });
     const ids = (await api.listEvents()).events.map((event) => event.id);
-    expect(ids.slice(0, 2)).toEqual(['riat-2027', 'airventure-2027']);
-    expect(ids).toContain('farnborough');
+    expect(ids.indexOf('riat-2027')).toBeLessThan(ids.indexOf('airventure-2027'));
+    expect(ids.indexOf('airventure-2027')).toBeLessThan(ids.indexOf('farnborough'));
     expect(ids).not.toContain('sun-n-fun-2027');
-    expect((await api.listEvents(true)).events.map((event) => event.id)[0]).toBe('sun-n-fun-2027');
+    expect((await api.listEvents(true)).events.map((event) => event.id)).toContain(
+      'sun-n-fun-2027',
+    );
     await expect(
       api.addEvent(AddEventInput.parse({ name: 'Fly-in', ident: 'EDFE' })),
     ).rejects.toMatchObject({ code: ApiErrorCode.noTourStore });
@@ -1477,7 +1724,9 @@ describe('events', () => {
     );
     expect(undated.startDate).toBeUndefined();
     const ids = (await api.listEvents()).events.map((event) => event.id);
-    expect(ids[0]).toBe(dated.id);
+    // Among the dated events by its date: before RIAT (16 July 2027).
+    expect(ids.indexOf(dated.id)).toBeGreaterThanOrEqual(0);
+    expect(ids.indexOf(dated.id)).toBeLessThan(ids.indexOf('riat-2027'));
     expect(ids).toContain(undated.id);
     const stored = JSON.parse(await readFile(path.join(folder, EventFile.name), 'utf8'));
     expect(stored.events).toHaveLength(2);
@@ -1498,5 +1747,372 @@ describe('events', () => {
         endDate: '2027-06-20',
       }),
     ).toThrow();
+  });
+});
+
+describe('airline routes', () => {
+  const header = 'Callsign,Code,Number,AirlineCode,AirportCodes';
+  // G55 is the hub: five routes; one pair goes nowhere near it.
+  const routes = [
+    header,
+    'GRD1,GRD,1,GRD,G55-G56',
+    'GRD2,GRD,2,GRD,G56-G55',
+    'GRD3,GRD,3,GRD,G55-G65',
+    'GRD4,GRD,4,GRD,G55-G45-G44',
+    'GRD5,GRD,5,GRD,G55-G99',
+    'GRD6,GRD,6,GRD,G55-XXXX',
+    'GRD7,GRD,7,GRD,G00-G01',
+  ].join('\n');
+
+  async function withAirlines(online = true) {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airlines-'));
+    const api = new TourApi({
+      airports: source,
+      now: () => now,
+      airlineData: new AirlineData(directory, async (url) => {
+        if (!online) throw new Error('offline');
+        if (url.endsWith('airlines.csv')) {
+          return strToU8('Code,Name,ICAO,IATA\nGRD,Grid Air,GRD,GR\n');
+        }
+        if (url.endsWith('GRD-all.csv')) return strToU8(routes);
+        if (url.endsWith('airlines.dat')) {
+          return strToU8('7,"Old Grid",\\N,"OG","OGD","","Ukraine","N"' + '\n');
+        }
+        if (url.endsWith('airports.dat')) {
+          return strToU8(
+            '1,"Field","X","Ukraine","F55","G55",49.5,30,0,2,"E","x","airport","x"' + '\n',
+          );
+        }
+        if (url.endsWith('routes.dat')) {
+          return strToU8(['OG,7,F55,1,G56,2,,0,AN2', 'OG,7,G56,2,F55,1,,0,AN2'].join('\n'));
+        }
+        throw new Error('404');
+      }),
+    });
+    return api;
+  }
+
+  it('searches the downloaded list by code or name', async () => {
+    const api = await withAirlines();
+    expect((await api.searchAirlines({ query: 'grid', historic: false })).fetchedAt).toBeNull();
+    await api.refreshAirlines();
+    const found = await api.searchAirlines({ query: 'GR', historic: false });
+    expect(found.airlines.map((airline) => airline.code)).toEqual(['GRD']);
+    expect(found.source.license).toBe('CC0 1.0');
+  });
+
+  it("gives an airline's routes through its hubs, with gaps, and all of them on request", async () => {
+    const api = await withAirlines();
+    await api.refreshAirlines();
+    const network = await api.airlineNetwork(
+      AirlineNetworkInput.parse({ code: 'grd', aircraftClass: AircraftClassId.lightPiston }),
+    );
+    expect(network.airline.name).toBe('Grid Air');
+    expect(network.hubs).toEqual(['G55']);
+    expect(network.allRoutes).toBe(7);
+    expect(network.routes.every((route) => route.viaHub)).toBe(true);
+    const gap = (to: string) => network.routes.find((route) => route.to === to)?.gap;
+    expect(gap('XXXX')).toBe('unknown-airport');
+    expect(gap('G99')).toBe('too-long');
+    expect(gap('G56')).toBeNull();
+    const all = await api.airlineNetwork(
+      AirlineNetworkInput.parse({
+        code: 'GRD',
+        aircraftClass: AircraftClassId.lightPiston,
+        hubsOnly: false,
+      }),
+    );
+    expect(all.routes).toHaveLength(7);
+  });
+
+  it('lists an opened airline first, with its base and number of routes', async () => {
+    const api = await withAirlines();
+    await api.refreshAirlines();
+    await api.airlineNetwork(
+      AirlineNetworkInput.parse({ code: 'GRD', aircraftClass: AircraftClassId.lightPiston }),
+    );
+    const listed = await api.searchAirlines({ query: '', historic: false });
+    expect(listed.total).toBeGreaterThan(0);
+    expect(listed.airlines[0]).toMatchObject({ code: 'GRD', base: 'G55', routes: 7 });
+  });
+
+  it('flies an airline tour as the fleet: parts split by aircraft, each its own', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-fleet-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 300).padStart(12, '0')}`,
+    });
+    const input = AirlineTourInput.parse({
+      code: 'grd',
+      routes: [
+        ['G55', 'G56'],
+        ['G55', 'G65'],
+        ['G55', 'G45'],
+        ['G45', 'G44'],
+        ['G00', 'G01'],
+      ],
+      partLegs: 3,
+    });
+    const preview = await api.previewAirlineTour(input);
+    expect(preview.fleet?.reduce((sum, part) => sum + part.routes, 0)).toBe(preview.routes);
+    const view = await api.createAirlineTour(input);
+    expect(view.stages).toHaveLength(
+      (preview.fleet ?? []).reduce((sum, part) => sum + part.parts, 0),
+    );
+    const classes = await Promise.all(
+      view.grandTour.stages.map(
+        async (stage) => present(await library.get(stage.tourId)).aircraft.classId,
+      ),
+    );
+    const expected = (preview.fleet ?? []).flatMap((part) =>
+      Array.from({ length: part.parts }, () => part.aircraftClass),
+    );
+    expect(classes).toEqual(expected);
+    expect(view.grandTour.airline?.fleetClasses).toHaveLength(5);
+
+    // Planned again, each route keeps its aircraft.
+    const again = await api.replanGrandTour({ id: view.grandTour.id });
+    const replanned = await Promise.all(
+      again.grandTour.stages.map(
+        async (stage) => present(await library.get(stage.tourId)).aircraft.classId,
+      ),
+    );
+    expect(new Set(replanned)).toEqual(new Set(classes));
+    expect(again.grandTour.airline?.fleetClasses).toEqual(view.grandTour.airline?.fleetClasses);
+  });
+
+  it('chains the routes into an airline tour with positioning legs, and plans the rest again', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-tour-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    let tick = 0;
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      // Flown outside the tour, the other way round.
+      flown: async () => [['G56', 'G55']],
+      now: () => new Date(now.getTime() + (tick += 1) * 1000),
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    const input = AirlineTourInput.parse({
+      code: 'grd',
+      aircraftClass: AircraftClassId.lightPiston,
+      routes: [
+        ['G55', 'G56'],
+        ['G55', 'G65'],
+        ['G55', 'G45'],
+        ['G45', 'G44'],
+        ['G00', 'G01'],
+        ['G55', 'XXXX'],
+      ],
+      start: 'G56',
+      partLegs: 3,
+    });
+    const preview = await api.previewAirlineTour(input);
+    expect(preview.airline).toEqual({ code: 'GRD', name: 'GRD' });
+    expect(preview.routes).toBe(5);
+    expect(preview.unknown).toEqual([['G55', 'XXXX']]);
+    expect(preview.stops[0]?.ident).toBe('G56');
+    expect(preview.positioning).toBeGreaterThan(0);
+    expect(preview.jumps).toBe(0);
+
+    const view = await api.createAirlineTour(input);
+    expect(view.grandTour.airline?.routes).toHaveLength(5);
+    expect(view.grandTour.name).toBe('GRD (GRD)');
+    expect(view.stages.length).toBe(Math.ceil(preview.legs / 3));
+    const tours = await Promise.all(
+      view.grandTour.stages.map(async (stage) => present(await library.get(stage.tourId))),
+    );
+    const legs = tours.flatMap((tour) => tour.legs);
+    expect(legs).toHaveLength(preview.legs);
+    expect(legs.filter((leg) => leg.positioning === true)).toHaveLength(preview.positioning);
+    expect((await api.listGrandTours()).grandTours[0]?.airline).toBe('GRD');
+    expect(view.airline).toMatchObject({ total: 5, flown: 1 });
+    expect(view.airline?.routes.find((route) => route.to === 'G56')?.flown).toBe(true);
+
+    // Planned again for another time, a part keeps its positioning marks.
+    const marked = present(tours.find((tour) => tour.legs.some((leg) => leg.positioning === true)));
+    const moved = await api.updateTour({ id: marked.id, plannedAt: '2027-03-01T09:00:00Z' });
+    expect(moved.tour.plannedAt).not.toBe(marked.plannedAt);
+    expect(moved.tour.legs.map((leg) => leg.positioning === true)).toEqual(
+      marked.legs.map((leg) => leg.positioning === true),
+    );
+
+    // Nothing flown yet: planned again from G00, every route still in.
+    const again = await api.replanGrandTour({ id: view.grandTour.id, from: 'G00' });
+    expect(again.grandTour.replans).toBe(1);
+    expect(again.grandTour.stages[0]?.idents[0]).toBe('G00');
+  });
+
+  it('gives a jet airline tour its IFR routes when the navdata is there', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-ifr-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      navdata: testNavdata(),
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    const view = await api.createAirlineTour(
+      AirlineTourInput.parse({
+        aircraftClass: AircraftClassId.jet,
+        routes: [
+          ['G00', 'G55'],
+          ['G55', 'G05'],
+        ],
+      }),
+    );
+    const legs = (
+      await Promise.all(
+        view.grandTour.stages.map(async (stage) => present(await library.get(stage.tourId))),
+      )
+    ).flatMap((tour) => tour.legs);
+    expect(legs.length).toBeGreaterThan(0);
+    expect(legs.every((leg) => leg.ifr?.cycle === '2612')).toBe(true);
+  });
+
+  it("flies out-and-backs from the hub, and the pilot's own list with no airline", async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-own-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    const view = await api.createAirlineTour(
+      AirlineTourInput.parse({
+        aircraftClass: AircraftClassId.lightPiston,
+        style: 'out-and-back',
+        routes: [
+          ['G55', 'G56'],
+          ['G65', 'G55'],
+          ['G00', 'G01'],
+        ],
+        partLegs: 4,
+        source: 'Lviv airport timetable, winter 1964/65',
+      }),
+    );
+    expect(view.grandTour.name).toBe('My routes');
+    expect(view.grandTour.airline?.source).toBe('Lviv airport timetable, winter 1964/65');
+    expect(view.grandTour.airline).toMatchObject({ code: '', style: 'out-and-back', hub: 'G55' });
+    expect(view.grandTour.airline?.routes).toHaveLength(2);
+    expect(view.stages.map((stage) => stage.idents)).toEqual([['G55', 'G65', 'G55', 'G56', 'G55']]);
+    const again = await api.replanGrandTour({ id: view.grandTour.id, from: 'G00' });
+    expect(again.grandTour.stages[0]?.idents[0]).toBe('G55');
+  });
+
+  it('flies a saved timetable on the days and at the times printed', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-timetable-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const timetables = new TimetableLibrary(directory);
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      timetables,
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 100).padStart(12, '0')}`,
+    });
+    const imported = await api.importTimetable({
+      ...ImportTimetableInput.parse({
+        title: 'Board',
+        timeBasis: 'moscow',
+        currency: 'руб.',
+        layout: 'airport-board',
+        origin: { city: 'Fifty-six', ident: 'G56' },
+        lines: [
+          {
+            to: 'Fifty-five',
+            toIdent: 'G55',
+            days: '1, 3, 5',
+            departs: '9-00',
+            arrives: '10-00',
+            fare: '12',
+            flightNumber: '105',
+          },
+        ],
+      }),
+      save: true,
+    });
+    // Tuesday 15 June 2027, 06:00 UTC: the next flight is Wednesday, 09:00 Moscow time.
+    const view = await api.createAirlineTour(
+      AirlineTourInput.parse({
+        aircraftClass: AircraftClassId.lightPiston,
+        routes: imported.routes,
+        start: 'G56',
+        plannedAt: now.toISOString(),
+        timetableId: imported.timetable.id,
+      }),
+    );
+    const tour = present(await library.get(present(view.grandTour.stages[0]).tourId));
+    expect(tour.legs[0]).toMatchObject({
+      from: 'G56',
+      to: 'G55',
+      departAt: '2027-06-16T06:00:00.000Z',
+      arriveAt: '2027-06-16T07:00:00.000Z',
+      minutes: 60,
+      timetable: {
+        flightNumber: '105',
+        days: '1, 3, 5',
+        departs: '9-00',
+        arrives: '10-00',
+        fare: '12',
+        currency: 'руб.',
+      },
+    });
+    expect(tour.plannedAt).toBe('2027-06-16T06:00:00.000Z');
+    // Planned again for another time: still the same timetable flight.
+    const moved = await api.updateTour({ id: tour.id, plannedAt: '2027-07-01T09:00:00Z' });
+    expect(moved.tour.legs[0]?.timetable?.flightNumber).toBe('105');
+    await expect(
+      api.createAirlineTour(
+        AirlineTourInput.parse({
+          aircraftClass: AircraftClassId.lightPiston,
+          routes: imported.routes,
+          timetableId: '00000000-0000-4000-8000-000000000999',
+        }),
+      ),
+    ).rejects.toThrow(/timetable/i);
+  });
+
+  it('gives historic airlines from OpenFlights, airports turned into ICAO idents', async () => {
+    const api = await withAirlines();
+    expect((await api.searchAirlines({ query: 'old', historic: true })).fetchedAt).toBeNull();
+    const list = await api.refreshAirlines({ historic: true });
+    expect(list.source).toMatchObject({ name: 'OpenFlights', historic: true });
+    expect(list.airlines).toEqual([
+      { code: 'OGD', name: 'Old Grid', icao: 'OGD', iata: 'OG', country: 'Ukraine', routes: 1 },
+    ]);
+    const network = await api.airlineNetwork(
+      AirlineNetworkInput.parse({
+        code: 'OGD',
+        aircraftClass: AircraftClassId.lightPiston,
+        hubsOnly: false,
+        historic: true,
+      }),
+    );
+    expect(network.airline.name).toBe('Old Grid');
+    expect(network.routes.map((route) => [route.from, route.to])).toEqual([['G55', 'G56']]);
+    expect(network.source.historic).toBe(true);
+  });
+
+  it('says when the data cannot be downloaded', async () => {
+    const api = await withAirlines(false);
+    await expect(api.refreshAirlines()).rejects.toMatchObject({
+      code: ApiErrorCode.noAirlineData,
+    });
+    await expect(
+      api.airlineNetwork(
+        AirlineNetworkInput.parse({ code: 'GRD', aircraftClass: AircraftClassId.lightPiston }),
+      ),
+    ).rejects.toMatchObject({ code: ApiErrorCode.noAirlineData });
   });
 });

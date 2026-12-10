@@ -27,23 +27,24 @@ import {
   type CatalogFilter,
   type ListedTour,
 } from './catalog-view';
+import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
+import { useToast } from './Toast';
 import { AircraftClassKeys } from './generator-form';
 import { countryNamer } from './tour-list-view';
 import { formatUtc } from './route-description';
 import { LengthSteps } from './catalog.constants';
 
-type Message = { readonly text: string; readonly error?: boolean } | undefined;
-
 export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void }) {
   const { t, i18n } = useTranslation();
+  const confirm = useConfirm();
   const language = i18n.language;
   const [urls, setUrls] = useState<readonly string[] | undefined>();
   const [views, setViews] = useState<readonly CatalogView[] | 'loading'>('loading');
   const [filter, setFilter] = useState<CatalogFilter>(NoCatalogFilter);
   const [newUrl, setNewUrl] = useState('');
   const [busy, setBusy] = useState(false);
-  const [message, setMessage] = useState<Message>();
+  const setMessage = useToast();
   const countryName = useMemo(() => countryNamer(language), [language]);
   const languageName = useMemo(() => {
     const names = new Intl.DisplayNames([language], { type: 'language' });
@@ -141,7 +142,15 @@ export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void
                   type="button"
                   className="link"
                   disabled={busy}
-                  onClick={() => void saveUrls(urls.filter((other) => other !== url))}
+                  onClick={() =>
+                    void confirm({
+                      message: t(CommonKey.catalogRemoveSourceConfirm, { url }),
+                      action: t(CommonKey.catalogRemoveSource),
+                      danger: true,
+                    }).then((ok) => {
+                      if (ok) void saveUrls(urls.filter((other) => other !== url));
+                    })
+                  }
                 >
                   {t(CommonKey.catalogRemoveSource)}
                 </button>
@@ -194,12 +203,6 @@ export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void
         </form>
         <p className="muted small">{t(CommonKey.catalogUrlHint)}</p>
       </details>
-
-      {message !== undefined && (
-        <p className={message.error === true ? 'error' : 'success'} role="status">
-          {message.text}
-        </p>
-      )}
 
       {urls !== undefined && urls.length > 0 && (
         <>

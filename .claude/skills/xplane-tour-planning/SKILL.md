@@ -1,6 +1,6 @@
 ---
 name: xplane-tour-planning
-description: Plan X-Plane 12 tours with the X-Plane Tour Generator MCP server (xplane-tour-generator) - clarify region, aircraft, days and VFR or IFR, generate and compare route candidates, join pieces into a hybrid, save, edit and export tours, and make a tour ready to share. Use when the user asks for a flying tour, a route or a series of legs in X-Plane, a grand tour of a country, a tour series, or help authoring a tour for the catalog.
+description: Plan X-Plane 12 tours with the X-Plane Tour Generator MCP server (xplane-tour-generator) - clarify region, aircraft, days and VFR or IFR, generate and compare route candidates, check them against the forecast, join pieces into a hybrid, save, edit and export tours, plan ferry flights for the pilot's aircraft, and make a tour ready to share. Use when the user asks for a flying tour, a route or a series of legs in X-Plane, a grand tour of a country, a tour series, a ferry or delivery flight, their flying statistics, or help authoring a tour for the catalog.
 ---
 
 # Planning X-Plane tours
@@ -26,7 +26,9 @@ Ask only what is missing, in one short message:
   Ask how many days the user has.
 - **Preferences:** whether to avoid airports already visited (`get_logbook_stats`,
   then pass `visited` as `avoided`), stay in one country, or prefer installed
-  scenery (`scoreWeights` with a higher `scenery`).
+  scenery (`scoreWeights` with a higher `scenery`). `get_pilot_statistics`
+  answers "how much have I flown" and shows the countries and regions already
+  flown, to suggest new ones.
 
 `get_presets` gives ready requests (Alaska in winter, Alaska on floats,
 Ukrainian An-2 airfields, around Frankfurt). They are a good start when the
@@ -44,6 +46,11 @@ user wants an example.
 - **Report every leg's alternates.** Say so when a leg has none.
 - **Read the warnings.** Report each one: dark VFR legs, hubs, legs too long or
   too short.
+- **Weather.** When the first legs are within about 30 hours, offer
+  `check_weather` with the candidate's legs and times (or `tourId` once saved).
+  Report each leg end that is `below`, `temporary-below` or `marginal`, and the
+  ones with no forecast. It is a forecast check, not a weather briefing: say
+  so, and never re-rank or drop a candidate without telling the user why.
 - **Closed airspace.** Routes in closed airspace (for example Ukraine) are for
   the simulator only. Say so every time.
 - **Customs.** Pass `clearCustoms: true` unless the user does not want it: a leg
@@ -77,7 +84,57 @@ user wants an example.
     `create_series` with the indexes to keep; `apply_series_rules` with `leg` shares
     one leg's rules with every leg.
 
-## 4. Authoring a tour to share
+## 4. Ferry flights
+
+- **Aircraft data first.** `list_aircraft_profiles`; each profile's `missing`
+  names what a ferry plan still needs. Get it from the pilot: a Little Navmap
+  `.lnmperf` file (`import_aircraft_profile`) or values they type
+  (`save_aircraft_profile`). Never fill a value yourself.
+- **Plan.** `plan_ferry` with departure, destination, the profile and the
+  aircraft class (for runways); `reserveMinutes`, `reservePercent` and
+  `crewDayHours` only when the pilot names them.
+- **Report** each leg (distance, time, fuel needed and left, its day and its
+  alternates), each stop and why it is made, every warning, and the whole
+  `briefing`: every assumption and every missing value. Say every time that
+  fuel at a stop is not verified, and that the plan assumes still air.
+- **Save** with `save_ferry` only when the pilot agrees: it makes a one-way
+  tour of type ferry with the briefing.
+
+## 5. A timetable from a picture
+
+When the pilot shows a timetable as a picture (a scan, a photo, a newspaper
+cut) and wants to fly it:
+
+- **Read it yourself** and show the pilot what you read as a table: flight
+  number, from, to, days and times where the picture has them. Mark every
+  line you could not read for sure, and ask about them; never guess a city.
+- **Airports of that time.** An old timetable names cities or IATA codes.
+  Find each airport with `search_airports`, and ask the pilot where a city
+  had more than one airport or the airport has since moved or closed (Kyiv:
+  Zhuliany or Boryspil). An airport missing from the database is reported,
+  not replaced.
+- **Check** with `import_timetable` (`save` false): every line as printed, the
+  airports matched. Go through its `findings` with the pilot (no airport, days
+  or times that make no sense, a speed no airliner flies, unsure lines), fix
+  the lines, then `save` true. Ask whether the times are local or Moscow time
+  when the timetable does not say. A multi-stop flight ("Lviv – Kyiv –
+  Moscow", one flight number) goes in `flights` with its stops in order;
+  write the aircraft type as printed ("Ил-18") on the line or the flight.
+- **No timetable at hand?** Point the pilot to timetableimages.com (scans,
+  Aeroflot 1955–1964 complete) or avitta.site (tables, 1970 on): they open
+  a page and show it to you. Do not fetch those sites yourself; neither
+  allows reuse of its data.
+- **Plan** with `plan_airline_tour` without `code`: `timetableId` of the saved
+  timetable (or the `routes` and the `source` that `import_timetable` gave): the routes, a `name`, and
+  `source` saying which timetable it is ("Aerosvit timetable, summer 1998");
+  `save` false first, then true once the pilot agrees. With `timetableId` the
+  saved tour flies the printed days and times (from `plannedAt` on; local
+  times by the airport's longitude, Moscow time UTC+3); the preview and a tour
+  from `routes` alone keep the usual schedule. Say which.
+- **Their own pictures only.** Read what the pilot shows you; never download
+  timetable scans from archives for them.
+
+## 6. Authoring a tour to share
 
 Call `authoring_guide` and follow it:
 

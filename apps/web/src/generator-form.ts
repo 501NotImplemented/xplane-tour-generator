@@ -20,6 +20,7 @@ import {
   type LastLanding,
   type GeneratorRequestInput,
   type RouteCandidate,
+  type LnmRunwayType,
   type RouteWarning,
   type TestPreset,
   EventCatalog,
@@ -39,6 +40,8 @@ export interface GeneratorForm {
   readonly eventUrl: string;
   /** The year's arrival procedure, a link; '' when none. */
   readonly eventArrivalUrl: string;
+  /** The event's overflow airports, as typed (idents); '' when none. */
+  readonly eventAlternates: string;
   /** Stops, or the number of spokes of a hub and spoke tour. */
   readonly stops: number;
   /** Hub and spoke: stops on each spoke. */
@@ -73,6 +76,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   eventEnd: '',
   eventUrl: '',
   eventArrivalUrl: '',
+  eventAlternates: '',
   stops: GeneratorLimit.defaultStops,
   spokeStops: GeneratorLimit.defaultSpokeStops,
   aircraftClass: AircraftClassId.lightPiston,
@@ -207,6 +211,7 @@ export function eventOf(form: GeneratorForm): { event?: TourEvent } {
   if (name === '' || form.eventStart === '' || form.eventEnd === '') return {};
   const url = form.eventUrl.trim();
   const arrival = form.eventArrivalUrl.trim();
+  const alternates = identList(form.eventAlternates);
   return {
     event: {
       name,
@@ -214,6 +219,7 @@ export function eventOf(form: GeneratorForm): { event?: TourEvent } {
       startDate: form.eventStart,
       endDate: form.eventEnd,
       ...(arrival === '' ? {} : { arrivalUrl: arrival }),
+      ...(alternates.length === 0 ? {} : { alternates }),
     },
   };
 }
@@ -232,6 +238,7 @@ export function withCatalogEvent(form: GeneratorForm, event: CatalogEvent): Gene
     eventStart: event.startDate ?? '',
     eventEnd: event.endDate ?? '',
     eventArrivalUrl: event.arrivalUrl ?? '',
+    eventAlternates: (event.alternates ?? []).join(' '),
   };
 }
 
@@ -252,8 +259,8 @@ export function ownEventOf(
   };
 }
 
-/** The bases of a fly-in group as typed: idents split by spaces or commas, each once. */
-export function flyInBases(text: string): string[] {
+/** Airport idents as typed (fly-in bases, overflow airports): split by spaces or commas, each once. */
+export function identList(text: string): string[] {
   const idents = text
     .split(/[\s,;]+/u)
     .map((ident) => ident.trim().toUpperCase())
@@ -278,6 +285,7 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     eventEnd: request.event?.endDate ?? '',
     eventUrl: request.event?.url ?? '',
     eventArrivalUrl: request.event?.arrivalUrl ?? '',
+    eventAlternates: (request.event?.alternates ?? []).join(' '),
     stops: request.stops,
     spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
     clearCustoms: request.clearCustoms ?? form.clearCustoms,
@@ -332,8 +340,20 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
       return t(CommonKey.generatorWarningDark, { leg });
     case WarningCode.militaryAirport:
       return t(CommonKey.generatorWarningMilitary, { ident: warning.ident });
+    case WarningCode.notInXPlane:
+      return t(CommonKey.generatorWarningNotInXPlane, { ident: warning.ident });
     case WarningCode.unsuitableAirport:
-      return t(CommonKey.generatorWarningUnsuitable, { ident: warning.ident });
+      return warning.aircraftName === undefined
+        ? t(CommonKey.generatorWarningUnsuitable, { ident: warning.ident })
+        : t(CommonKey.generatorWarningRunway, {
+            ident: warning.ident,
+            aircraft: warning.aircraftName,
+            need: runwayNeedText(warning.runwayType ?? null, warning.needMeters ?? null, t),
+            have:
+              (warning.longestMeters ?? 0) > 0
+                ? t(CommonKey.generatorRunwayHave, lengths(warning.longestMeters ?? 0))
+                : t(CommonKey.generatorRunwayHaveNone),
+          });
     case WarningCode.legTooLong:
       return t(CommonKey.generatorWarningLegTooLong, { leg, limit: warning.limitNm });
     case WarningCode.legTooShort:
@@ -345,6 +365,118 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
     case WarningCode.customsNotCovered:
       return t(CommonKey.generatorWarningCustomsNotCovered, { leg, country: warning.ident });
   }
+}
+
+const FeetPerMeter = 3.28084;
+const lengths = (meters: number) => ({
+  meters: Math.round(meters),
+  feet: Math.round(meters * FeetPerMeter),
+});
+
+const RunwayTypeKeys: Readonly<Record<LnmRunwayType, CommonKey>> = {
+  hard: CommonKey.generatorRunwayTypeHard,
+  soft: CommonKey.generatorRunwayTypeSoft,
+  water: CommonKey.generatorRunwayTypeWater,
+  amphibian: CommonKey.generatorRunwayTypeAmphibian,
+};
+
+/** The runway an aircraft needs, as its Little Navmap file says: "a hard runway of 1640 ft…". */
+export function runwayNeedText(
+  type: LnmRunwayType | null,
+  meters: number | null,
+  t: TFunction,
+): string {
+  const typeText = t(type === null ? CommonKey.generatorRunwayTypeAny : RunwayTypeKeys[type]);
+  return meters === null
+    ? typeText
+    : t(CommonKey.generatorRunwayNeedLength, { type: typeText, ...lengths(meters) });
+}
+
+/**
+ * A runway warning from before runways were checked against the pilot's
+ * Little Navmap aircraft: it came from a guessed class, so it is not shown.
+ */
+const guessedRunway = (warning: RouteWarning): boolean =>
+  warning.code === WarningCode.unsuitableAirport && warning.aircraftName === undefined;
+
+/** Warnings that stop a leg being flown as planned; the rest are notes. */
+const ProblemCodes: ReadonlySet<WarningCode> = new Set<WarningCode>([
+  WarningCode.closedAirport,
+  WarningCode.unsuitableAirport,
+  WarningCode.customsMissing,
+  WarningCode.simulationOnly,
+]);
+
+/** Leg warnings said once for several legs ("Legs 1, 2, 4 are shorter…"). */
+const GroupedLegKeys: Partial<Record<WarningCode, CommonKey>> = {
+  [WarningCode.legTooShort]: CommonKey.generatorWarningLegsTooShort,
+  [WarningCode.legTooLong]: CommonKey.generatorWarningLegsTooLong,
+  [WarningCode.noAlternate]: CommonKey.generatorWarningLegsNoAlternate,
+  [WarningCode.darkLeg]: CommonKey.generatorWarningLegsDark,
+};
+
+/** One line of the warnings: the same warning of several legs said once. */
+export interface WarningLine {
+  readonly key: string;
+  readonly problem: boolean;
+  readonly text: string;
+}
+
+/**
+ * The warnings as lines, problems first: a leg warning that repeats
+ * with the same limit becomes one line naming its legs.
+ */
+export function warningLines(warnings: readonly RouteWarning[], t: TFunction): WarningLine[] {
+  const groups = new Map<string, RouteWarning[]>();
+  for (const warning of warnings.filter((each) => !guessedRunway(each))) {
+    const grouped = GroupedLegKeys[warning.code] !== undefined && warning.leg !== undefined;
+    const key = grouped
+      ? `${warning.code}:${warning.limitNm ?? ''}:${warning.radiusNm ?? ''}`
+      : `${warning.code}:${warning.leg ?? ''}:${warning.ident ?? ''}`;
+    groups.set(key, [...(groups.get(key) ?? []), warning]);
+  }
+  const lines = [...groups.entries()].map(([key, members]): WarningLine => {
+    const first = members[0] as RouteWarning;
+    const groupKey = GroupedLegKeys[first.code];
+    const text =
+      members.length > 1 && groupKey !== undefined
+        ? t(groupKey, {
+            legs: members.map((warning) => (warning.leg ?? 0) + 1).join(', '),
+            limit: first.limitNm,
+            radius: first.radiusNm,
+          })
+        : warningText(first, t);
+    return { key, problem: ProblemCodes.has(first.code), text };
+  });
+  return [...lines.filter((line) => line.problem), ...lines.filter((line) => !line.problem)];
+}
+
+/**
+ * The warnings of each leg, for a mark in its row: those about the leg,
+ * and those about the airport it lands at.
+ */
+export function legWarnings(
+  warnings: readonly RouteWarning[],
+  legs: readonly { readonly to: string }[],
+  t: TFunction,
+): Map<number, WarningLine[]> {
+  const byLeg = new Map<number, WarningLine[]>();
+  const add = (index: number, warning: RouteWarning, key: string) =>
+    byLeg.set(index, [
+      ...(byLeg.get(index) ?? []),
+      { key, problem: ProblemCodes.has(warning.code), text: warningText(warning, t) },
+    ]);
+  warnings.forEach((warning, order) => {
+    if (guessedRunway(warning)) return;
+    const key = `${warning.code}:${order}`;
+    if (warning.leg !== undefined) add(warning.leg, warning, key);
+    else if (warning.ident !== undefined) {
+      legs.forEach((leg, index) => {
+        if (leg.to.toUpperCase() === warning.ident?.toUpperCase()) add(index, warning, key);
+      });
+    }
+  });
+  return byLeg;
 }
 
 const ProblemKeys: Readonly<Record<GeneratorProblem, CommonKey>> = {

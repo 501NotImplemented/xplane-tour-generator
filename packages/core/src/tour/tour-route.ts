@@ -31,6 +31,7 @@ import {
   TourStatus,
   TourType,
 } from './tour.constants';
+import type { GeoBox } from '../sights/leg-sights';
 import type {
   LegRules,
   Tour,
@@ -253,7 +254,33 @@ export function toStops(
     role: roleOf(index, route.length, loop),
     origin: originOf(airport.ident, index),
     classification: customs.has(index) ? StopClassification.customs : null,
+    ...(airport.notInXPlane === true ? { notInXPlane: true as const } : {}),
   }));
+}
+
+/** A field X-Plane does not have, as the route builder takes it: where it is, nothing more. */
+export function airportNotInXPlane(stop: {
+  readonly ident: string;
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly isoCountry: string | null;
+}): GeneratorAirport {
+  return {
+    ident: stop.ident,
+    name: stop.name,
+    latitude: stop.latitude,
+    longitude: stop.longitude,
+    kind: 'land',
+    closed: false,
+    isoCountry: stop.isoCountry,
+    airportType: null,
+    scheduledService: false,
+    installedScenery: false,
+    military: false,
+    runways: [],
+    notInXPlane: true,
+  };
 }
 
 function toLegs(candidate: RouteCandidate, previous?: readonly TourLeg[]): TourLeg[] {
@@ -267,6 +294,10 @@ function toLegs(candidate: RouteCandidate, previous?: readonly TourLeg[]): TourL
       booklet: same?.booklet ?? null,
       // The same two airports: the IFR route still fits (section 22).
       ...(same?.ifr === undefined ? {} : { ifr: same.ifr }),
+      // Still the same two airports: still a positioning leg (section 22.1).
+      ...(same?.positioning === true ? { positioning: true } : {}),
+      // And still the timetable flight between them.
+      ...(same?.timetable === undefined ? {} : { timetable: same.timetable }),
     };
   });
 }
@@ -453,7 +484,37 @@ export function summarizeTour(tour: Tour): TourSummary {
     ...(tour.cover === undefined || tour.cover === null ? {} : { cover: tour.cover }),
     ...briefingTitles(tour),
     ...(tour.reviewed === false ? { reviewed: false as const } : {}),
+    ...(tour.origin === undefined
+      ? {}
+      : { origin: { site: tour.origin.site, author: tour.origin.author } }),
+    legsFlown: tour.progress.completedLegs.length,
+    ...areaOf(tour),
+    ...nextLegOf(tour),
   };
+}
+
+/** The box round the stops; none for a tour without any. */
+function areaOf(tour: Tour): { area?: GeoBox } {
+  if (tour.stops.length === 0) return {};
+  const latitudes = tour.stops.map((stop) => stop.latitude);
+  const longitudes = tour.stops.map((stop) => stop.longitude);
+  return {
+    area: {
+      south: Math.min(...latitudes),
+      west: Math.min(...longitudes),
+      north: Math.max(...latitudes),
+      east: Math.max(...longitudes),
+    },
+  };
+}
+
+/** The first leg not flown yet, for a tour in progress. */
+function nextLegOf(tour: Tour): { nextLeg?: { index: number; from: string; to: string } } {
+  if (tour.progress.status !== TourStatus.inProgress) return {};
+  const flown = new Set(tour.progress.completedLegs);
+  const index = tour.legs.findIndex((_, position) => !flown.has(position));
+  const leg = tour.legs[index];
+  return leg === undefined ? {} : { nextLeg: { index, from: leg.from, to: leg.to } };
 }
 
 /** The titles the briefings give, when any does. */
@@ -480,6 +541,8 @@ export function tourMatches(tour: Tour, query: string): boolean {
     tour.name,
     tour.description,
     ...tour.tags,
+    tour.author.name ?? '',
+    ...(tour.origin === undefined ? [] : [tour.origin.author, tour.origin.site, tour.origin.title]),
     ...tour.stops.flatMap((stop) => [stop.ident, stop.name]),
     ...Object.values(tour.briefings ?? {}).flatMap((briefing) => [briefing.title, briefing.text]),
   ]

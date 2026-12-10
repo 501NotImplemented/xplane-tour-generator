@@ -15,7 +15,24 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
+  tourAircraftPerformance,
+  airportNotInXPlane,
+  type TourAircraftPerformance,
   AircraftClasses,
+  candidateWeather,
+  type CandidateWeather,
+  type PilotStatistics,
+  type TafReports,
+  WarningCode,
+  FerryBriefingKey,
+  FerryError,
+  ferryBriefing,
+  ferryBriefingMarkdown,
+  fillText,
+  planFerry,
+  type FerryPlan,
+  type FerryPlanView,
+  type FerryEnd,
   Application,
   BuiltInLocales,
   CoverFormat,
@@ -25,6 +42,7 @@ import {
   alternatesNear,
   applyEdits,
   buildRoute,
+  type GeoPoint,
   canBeAlternate,
   catalogPackagePath,
   checkTour,
@@ -54,6 +72,7 @@ import {
   tourFromCandidate,
   tourLnmpln,
   parsePlanFile,
+  splitAtAirports,
   AirportMatchRadiusNm,
   greatCircleDistanceNm,
   seedFromText,
@@ -64,6 +83,7 @@ import {
   defaultRules,
   FlightRules,
   LnmplnError,
+  type LnmplnPlan,
   TourSource,
   TourStatus,
   TourType,
@@ -80,8 +100,12 @@ import {
   type TourWaypoint,
   type TourPicture,
   type TourProvenance,
+  GrandStageBy,
+  LegOutcome,
   GrandTourError,
   GrandTourFormat,
+  GrandTourLimit,
+  AircraftClassId,
   planSeries,
   seriesSubmissionText,
   SeriesError,
@@ -98,6 +122,7 @@ import {
   type GrandStage,
   type GrandStagePlan,
   type GrandTour,
+  type GrandTourAirline,
   type GrandTourPlan,
   type GrandTourRequest,
   type GrandTourView,
@@ -108,6 +133,22 @@ import {
   sharedLegRules,
   EventCatalog,
   sortedEvents,
+  VrsSource,
+  OpenFlightsSource,
+  airlineFacts,
+  airlineHubs,
+  airlinePairs,
+  airlineRouteProgress,
+  airlineTourStages,
+  busiestAirport,
+  hubOutAndBacks,
+  AirlineTourStyle,
+  chainAirlineRoutes,
+  type AirlineChainStop,
+  airlineRoutes,
+  routeFleetClass,
+  type Airline,
+  type AirlineRoute,
   upcomingEvents,
   type CatalogEvent,
   daysLate,
@@ -115,8 +156,35 @@ import {
   withSharedLegRules,
   type SeriesTourRef,
   type TourRules,
+  missingPerformance,
+  parseLnmPerf,
+  LnmPerfError,
+  type AircraftPerformance,
+  type AircraftProfile,
+  type RequiredPerformance,
+  checkTimetable,
+  timetableRoutes,
+  timetableSchedule,
+  flightLines,
+  type TimeBasis,
+  TimetableFormat,
+  type Timetable,
+  type TimetableFinding,
+  type TimetableLine,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
+import type { AircraftProfileLibrary } from './aircraft-profile-library';
+import {
+  TimetableLimit,
+  type ImportTimetableInput,
+  type TimetableLibrary,
+} from './timetable-library';
+import type {
+  ImportLnmPerfInput,
+  SaveAircraftProfileInput,
+  AircraftProfileIdInput,
+} from './api-inputs';
+import type { MetarAirport } from './metar';
 import {
   toGeneratorRequest,
   type CopyTourInput,
@@ -126,6 +194,9 @@ import {
   type GenerateCandidatesInput,
   type GetAirportInput,
   type GetAlternatesInput,
+  type PlanFerryInput,
+  type CheckWeatherInput,
+  type SaveFerryInput,
   type SurpriseInput,
   type ImportLnmplnInput,
   type LegInput,
@@ -145,6 +216,10 @@ import {
   type ApplySeriesRulesInput,
   type AddEventInput,
   type PlanFlyInInput,
+  type SearchAirlinesInput,
+  type AirlineNetworkInput,
+  type AirlineTourInput,
+  type RefreshAirlinesInput,
   type EventIdInput,
   type CreateSeriesInput,
   type MoreSeriesInput,
@@ -152,11 +227,11 @@ import {
   type SeriesIdInput,
   type SeriesTemplateInput,
 } from './api-inputs';
-import { ApiLimit } from './api.constants';
+import { AirlineBrowseRank, ApiLimit } from './api.constants';
 import { calculatedRoutes, ProvenanceKind, sourcedAirports, type Provenance } from './provenance';
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
-import type { GrandTourLibrary, GrandTourSummary } from './grand-tour-library';
+import type { GrandTourLibrary, GrandTourListEntry } from './grand-tour-library';
 import type { SeriesLibrary, SeriesSummary } from './series-library';
 import {
   instrumentPool,
@@ -165,6 +240,7 @@ import {
   type NavdataSource,
 } from './navdata-source';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
+import type { AirlineData } from './airline-data';
 import { MaxOwnEvents, type EventLibrary } from './event-library';
 import { readGrandTourPackage, writeGrandTourPackage } from './grand-tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
@@ -203,6 +279,10 @@ export const ApiErrorCode = {
   badHybrid: 'bad-hybrid',
   /** X-Plane's navdata (earth_awy.dat, CIFP) was not found. */
   noNavdata: 'no-navdata',
+  /** Airline data is not here and could not be downloaded, or the airline has no routes. */
+  noAirlineData: 'no-airline-data',
+  /** Not a Little Navmap performance file. */
+  badPerformance: 'bad-performance',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -234,14 +314,39 @@ export interface TourApiOptions {
   readonly languages?: () => readonly string[];
   /** Little Navmap's folder for flight plans. */
   readonly littleNavmapFolder?: () => Promise<string | undefined>;
+  /** The aircraft performance Little Navmap has open; undefined when it has none. */
+  readonly littleNavmapPerformance?: () => Promise<AircraftPerformance | undefined>;
   /** Opens a plan file in Little Navmap (the `.lnmpln` handler). */
   readonly openPlan?: (file: string) => void;
   /** Grand tours; absent: they are not offered. */
   readonly grandTours?: GrandTourLibrary;
   /** The pilot's own events; absent: only the built-in catalog. */
   readonly ownEvents?: EventLibrary;
+  /** The pilot's aircraft performance profiles (ferry flights). */
+  readonly aircraftProfiles?: AircraftProfileLibrary;
+  /** The pilot's timetables, read from pictures; absent: not offered. */
+  readonly timetables?: TimetableLibrary;
+  /** TAFs for airports (aviationweather.gov); absent: no weather check. */
+  readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
+  /** The pilot's statistics from the logbook and the recorder; absent: not offered. */
+  readonly pilotStatistics?: () => Promise<PilotStatistics>;
+  /**
+   * The app's texts, for the briefing a saved ferry tour keeps in each
+   * language; absent: the tour is saved without one.
+   */
+  readonly ferryText?: {
+    readonly locales: () => readonly string[];
+    readonly text: (locale: string, key: string) => string;
+  };
+  /** Airline routes data, downloaded on request (section 22.1). */
+  readonly airlineData?: AirlineData;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
+  /**
+   * Airport pairs flown by the logbook and the recorder (airline route
+   * progress); absent: the pilot history's, else only the stages count.
+   */
+  readonly flown?: () => Promise<readonly (readonly [string, string])[]>;
   /** Tour series; absent: they are not offered. */
   readonly series?: SeriesLibrary;
   /** X-Plane's navdata for IFR routes (section 22); absent: legs stay direct. */
@@ -297,6 +402,59 @@ export interface GetAlternatesResult extends WithProvenance {
   /** Magnetic variation at the airport, degrees east. */
   readonly variation: number;
   readonly alternates: readonly Alternate[];
+}
+
+/** A ferry plan as the API answers it. */
+export interface PlanFerryResult extends FerryPlanView, WithProvenance {}
+
+/** Where airline routes come from, shown with them. */
+export interface AirlineSourceInfo {
+  readonly name: string;
+  readonly site: string;
+  readonly license: string;
+  /** What the data is and is not. */
+  readonly caveat: string;
+  /** OpenFlights' historic routes (2014), not current ones. */
+  readonly historic: boolean;
+}
+
+const HistoricSourceCaveat =
+  'Historic: routes as of June 2014, of historical value only. Data from OpenFlights (openflights.org), ODbL 1.0.';
+
+const AirlineSourceCaveat =
+  'Flight numbers seen by the community with their airports; a route stays in with no date of when it was last flown, so old and charter routes may be listed.';
+
+export interface AirlineSearchResult {
+  /** When the airline list was downloaded; null before the first download. */
+  readonly fetchedAt: string | null;
+  readonly source: AirlineSourceInfo;
+  /** How many the search found; at most a page of them is listed. */
+  readonly total: number;
+  readonly airlines: readonly ListedAirline[];
+}
+
+/** An airline in the list: its base and routes once its routes were downloaded. */
+export interface ListedAirline extends Airline {
+  readonly base?: string;
+  readonly routes?: number;
+}
+
+export interface AirlineNetworkResult {
+  readonly airline: Airline;
+  readonly fetchedAt: string;
+  readonly source: AirlineSourceInfo;
+  readonly hubs: readonly string[];
+  readonly hubsOnly: boolean;
+  /** Routes in the data, before the hub filter. */
+  readonly allRoutes: number;
+  readonly routes: readonly AirlineRoute[];
+  /** The airports of the routes the database knows, to draw them. */
+  readonly airports: readonly {
+    readonly ident: string;
+    readonly name: string;
+    readonly latitude: number;
+    readonly longitude: number;
+  }[];
 }
 
 /** A fly-in group: the tours saved, and the bases that gave none. */
@@ -386,9 +544,34 @@ const MovedNm = 1;
 /** A route this much longer or shorter than in the package has changed. */
 const ChangedNm = 1;
 const NmPerDegree = 60;
+const MinutesPerHour = 60;
+/** A timetable an airline tour flies: its lines, clock and currency. */
+interface FlownTimetable {
+  readonly lines: readonly TimetableLine[];
+  readonly basis: TimeBasis;
+  readonly currency: string | null;
+}
+/** "2026-12-08" of an ISO instant. */
+const IsoDateLength = 10;
 const HalfTurnDegrees = 180;
 const Half = 0.5;
 const DegreesPerRadian = HalfTurnDegrees / Math.PI;
+
+/** A tour name from a plan file's name: without the extension; '' when nothing is left. */
+const planName = (fileName: string): string =>
+  fileName
+    .replace(/\.(lnmpln|fms|gpx|pln)$/i, '')
+    .trim()
+    .slice(0, ApiLimit.maxTourNameLength);
+
+/** An imported plan's airport this close to the database's one of that ident is it. */
+const SameIdentNm = 20;
+
+/** A plan's end named by a note, not a code, flies from the nearest field this close. */
+const NoteAirportNm = 30;
+
+/** What a field's ident looks like: ICAO, FAA and X-Plane's own codes. */
+const AirportCode = /^[A-Z0-9]{2,8}$/u;
 
 export class TourApi {
   private readonly now: () => Date;
@@ -489,6 +672,61 @@ export class TourApi {
   async routeWarnings(input: TourIdInput): Promise<RouteWarningsResult> {
     const tour = await this.tour(input.id);
     return { id: tour.id, name: tour.name, legs: tour.legs.length, warnings: tour.warnings };
+  }
+
+  /** Flights, hours, landings, distance, places and records (the Statistics section). */
+  async pilotStatistics(): Promise<PilotStatistics & WithProvenance> {
+    if (this.options.pilotStatistics === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Statistics are not available here.');
+    }
+    return {
+      ...(await this.options.pilotStatistics()),
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ["X-Plane's logbooks (Output/logbooks)", 'flights recorded by the application'],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /**
+   * Each leg's departure and arrival against the TAFs at the planned times,
+   * VFR or IFR minima (the weather check of route candidates).
+   */
+  async checkWeather(input: CheckWeatherInput): Promise<CandidateWeather & WithProvenance> {
+    if (this.options.tafs === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'The weather check is not available here.');
+    }
+    let legs: readonly { from: string; to: string; departAt: string; arriveAt: string }[];
+    let visualRules = input.visualRules ?? true;
+    if (input.tourId === undefined) {
+      legs = (input.legs ?? []).map((leg) => ({
+        ...leg,
+        from: leg.from.toUpperCase(),
+        to: leg.to.toUpperCase(),
+      }));
+    } else {
+      const tour = await this.tour(input.tourId);
+      legs = tour.legs;
+      visualRules =
+        input.visualRules ??
+        (tour.rules.flightRules === FlightRules.any
+          ? tour.aircraft.profile.visualRules
+          : tour.rules.flightRules === FlightRules.vfr);
+    }
+    const idents = [...new Set(legs.flatMap((leg) => [leg.from, leg.to]))];
+    const airports = idents
+      .map((ident) => this.options.airports.airport(ident))
+      .filter((airport) => airport !== undefined);
+    const tafs = await this.options.tafs(airports);
+    return {
+      ...candidateWeather(legs, tafs, visualRules),
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ['aviationweather.gov TAFs'],
+        at: this.now().toISOString(),
+      },
+    };
   }
 
   async logbookStats(): Promise<LogbookStats> {
@@ -858,12 +1096,45 @@ export class TourApi {
           }),
       updatedAt: this.now().toISOString(),
     };
+    if (input.aircraftClass !== undefined && input.aircraftClass !== tour.aircraft.classId) {
+      tour = {
+        ...tour,
+        aircraft: {
+          ...tour.aircraft,
+          classId: input.aircraftClass,
+          profile: AircraftClasses[input.aircraftClass],
+        },
+      };
+    }
+    if (input.aircraftPerformance !== undefined) {
+      const aircraft = { classId: tour.aircraft.classId, profile: tour.aircraft.profile };
+      tour = {
+        ...tour,
+        aircraft:
+          input.aircraftPerformance === null
+            ? aircraft
+            : {
+                ...aircraft,
+                performance:
+                  input.aircraftPerformance === 'littleNavmap'
+                    ? await this.littleNavmapAircraft()
+                    : await this.profileAircraft(input.aircraftPerformance.profileId),
+              },
+      };
+    }
+    const aircraftChanged =
+      tour.aircraft.classId !== original.aircraft.classId ||
+      JSON.stringify(tour.aircraft.performance) !== JSON.stringify(original.aircraft.performance);
     const plannedAt =
       input.plannedAt === undefined ? undefined : new Date(input.plannedAt).toISOString();
     const newTime = plannedAt !== undefined && plannedAt !== original.plannedAt;
     // The customs rule changes the route's warnings and which stops are customs stops.
     const customsChanged = (tour.rules.customs === true) !== (original.rules.customs === true);
-    if (newTime || customsChanged) {
+    // New waypoints make a leg longer or shorter: its time and the schedule follow.
+    const waypointsChanged = [...legChanges.values()].some(
+      (change) => change.waypoints !== undefined,
+    );
+    if (newTime || customsChanged || waypointsChanged || aircraftChanged) {
       tour = this.reroute(
         tour,
         tour.stops.map((stop) => stop.ident),
@@ -872,6 +1143,28 @@ export class TourApi {
     }
     await this.library().update(tour);
     return { tour };
+  }
+
+  /** The aircraft Little Navmap has open, as a tour keeps it. */
+  /** One of the pilot's aircraft profiles, as a tour checks its runways against it. */
+  private async profileAircraft(id: string): Promise<TourAircraftPerformance> {
+    const profile = await this.profileLibrary().get(id);
+    if (profile === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${id}.`);
+    }
+    return tourAircraftPerformance(profile, this.now());
+  }
+
+  private async littleNavmapAircraft(): Promise<TourAircraftPerformance> {
+    const performance = await this.options.littleNavmapPerformance?.();
+    if (performance === undefined) {
+      throw new ApiError(
+        ApiErrorCode.notFound,
+        'Little Navmap has no aircraft performance file open: open one there ' +
+          '(Aircraft > Open Aircraft Performance) and try again.',
+      );
+    }
+    return tourAircraftPerformance(performance, this.now());
   }
 
   /** Adds, removes, moves or replaces stops; every figure is worked out again. */
@@ -961,34 +1254,100 @@ export class TourApi {
    * airports as the legs' waypoints.
    */
   async importLnmpln(input: ImportLnmplnInput): Promise<ImportPlansResult> {
-    const plans = input.plans.map((file) => {
+    const plans = input.plans.flatMap((file) => {
       try {
-        return { file, plan: parsePlanFile(file.name, file.text) };
+        const plan = parsePlanFile(file.name, file.text);
+        return input.splitAtAirports === true
+          ? splitAtAirports(plan).map((leg) => ({ file, plan: leg }))
+          : [{ file, plan }];
       } catch (error) {
         if (error instanceof LnmplnError)
           throw new ApiError(ApiErrorCode.badPlan, `${file.name}: ${error.message}`);
         throw error;
       }
     });
+    // One file cut at its airports is still named after the file.
+    const single = input.plans.length === 1 ? input.plans[0]?.name : undefined;
+    return this.importPlans({
+      ...input,
+      plans,
+      ...(input.name === undefined && single !== undefined ? { name: planName(single) } : {}),
+    });
+  }
+
+  /**
+   * A tour from plans already read, one leg each, in the order flown (the
+   * batch import picks and cuts them itself); see importLnmpln.
+   */
+  async importPlans(
+    input: Omit<ImportLnmplnInput, 'plans' | 'splitAtAirports'> & {
+      readonly plans: readonly {
+        readonly file: { readonly name: string };
+        readonly plan: LnmplnPlan;
+      }[];
+    },
+  ): Promise<ImportPlansResult> {
+    const { plans } = input;
+    if (plans.length === 0) throw new ApiError(ApiErrorCode.badPlan, 'No plans to import.');
     const pool = this.options.airports.generatorPool();
     const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
+    const notInXPlane = new Map<string, GeneratorAirport>();
     const ident = (
-      point: { readonly ident: string; readonly latitude: number; readonly longitude: number },
+      point: {
+        readonly ident: string;
+        readonly name?: string | null;
+        readonly latitude: number;
+        readonly longitude: number;
+      },
       fileName: string,
     ): string => {
       const typed = point.ident.trim();
+      const placed = Number.isFinite(point.latitude) && Number.isFinite(point.longitude);
       for (const candidate of [typed, typed.toUpperCase()]) {
-        if (byIdent.has(candidate)) return candidate;
+        const known = byIdent.get(candidate);
+        // The same ident far from where the plan puts it is another airport
+        // (an MSFS strip code that X-Plane gives to a field states away).
+        if (known !== undefined && (!placed || greatCircleDistanceNm(point, known) <= SameIdentNm))
+          return candidate;
       }
-      let nearest: { ident: string; distance: number } | undefined;
+      let nearest: { airport: GeneratorAirport; distance: number } | undefined;
       for (const airport of pool) {
-        const distance = greatCircleDistanceNm(point, airport);
-        if (distance <= AirportMatchRadiusNm && distance < (nearest?.distance ?? Infinity))
-          nearest = { ident: airport.ident, distance };
+        const distance = placed ? greatCircleDistanceNm(point, airport) : Infinity;
+        if (distance < (nearest?.distance ?? Infinity)) nearest = { airport, distance };
       }
-      if (nearest !== undefined) return nearest.ident;
-      // An ident the database does not know: the route check names it.
-      if (typed !== '') return typed.toUpperCase();
+      if (nearest !== undefined && nearest.distance <= AirportMatchRadiusNm) {
+        return nearest.airport.ident;
+      }
+      // A field X-Plane does not have (an MSFS bush strip, or one closed
+      // since): kept where the plan puts it, with a warning, to be added.
+      const own = typed.toUpperCase();
+      // An airport's code, not a note ("Airborne start", "Turn right").
+      if (AirportCode.test(own) && placed) {
+        notInXPlane.set(
+          own,
+          airportNotInXPlane({
+            ident: own,
+            name: cleanText(point.name ?? '') || own,
+            latitude: point.latitude,
+            longitude: point.longitude,
+            isoCountry: nearest?.airport.isoCountry ?? null,
+          }),
+        );
+        return own;
+      }
+      // A note where an airport should be ("Airborne start" over the sights):
+      // the flight starts or ends at the nearest field.
+      if (!AirportCode.test(own) && nearest !== undefined && nearest.distance <= NoteAirportNm) {
+        return nearest.airport.ident;
+      }
+      // No position to keep it at (MSFS 2024 saves some airports by ident
+      // alone): the batch import leaves it out.
+      if (typed !== '') {
+        throw new ApiError(
+          ApiErrorCode.notFound,
+          `No airport ${typed.toUpperCase()} in the database.`,
+        );
+      }
       throw new ApiError(
         ApiErrorCode.badPlan,
         `${fileName}: no airport within ${AirportMatchRadiusNm} NM of ` +
@@ -1016,12 +1375,8 @@ export class TourApi {
         ? { ...defaultRules(true), flightRules: FlightRules.vfr }
         : defaultRules(aircraft.visualRules);
     const at = this.now().toISOString();
-    const first = input.plans[0]?.name.replace(/\.(lnmpln|fms|gpx)$/i, '').trim();
-    const name =
-      input.name ??
-      (input.plans.length === 1 && first !== undefined && first !== ''
-        ? first.slice(0, ApiLimit.maxTourNameLength)
-        : `${route[0]} – ${route.at(-1)}`);
+    const first = plans.length === 1 ? planName(plans[0]?.file.name ?? '') : '';
+    const name = input.name ?? (first === '' ? `${route[0]} – ${route.at(-1)}` : first);
     const skeleton = this.skeletonTour({
       name: cleanText(name),
       aircraft,
@@ -1029,11 +1384,21 @@ export class TourApi {
       plannedAt: input.plannedAt ?? at,
       source: TourSource.import,
     });
-    const routed = this.reroute(skeleton, route, { added: route });
+    const routed = this.reroute(skeleton, route, {
+      added: route,
+      paths: route.slice(1).map((_, index) => waypoints.get(index)),
+      notInXPlane,
+    });
     const tour: Tour = {
       ...routed,
       version: TourFormat.firstVersion,
       legs: routed.legs.map((leg, index) => ({ ...leg, waypoints: waypoints.get(index) ?? [] })),
+      ...(input.origin === undefined
+        ? {}
+        : {
+            origin: input.origin,
+            author: { name: input.origin.author, source: TourSource.import },
+          }),
     };
     await this.library().create(tour);
     return { tour: (await this.library().get(tour.id)) ?? tour, warnings };
@@ -1092,6 +1457,130 @@ export class TourApi {
     };
     await library.save(grandTour);
     return this.grandView(grandTour);
+  }
+
+  /**
+   * A grand tour of tours already in the library, flown in their order:
+   * a route someone else laid out (a community tour round the world) cut
+   * into stages. It keeps its route and is never planned again.
+   */
+  async createAuthoredGrandTour(input: {
+    readonly name: string;
+    readonly tourIds: readonly string[];
+    readonly source: string;
+    readonly url?: string | undefined;
+  }): Promise<GrandTourView> {
+    const grandTour: GrandTour = {
+      ...(await this.grandTourOfTours(input.name, input.tourIds)),
+      authored: {
+        source: cleanText(input.source).slice(0, GrandTourLimit.maxSourceLength),
+        ...(input.url === undefined ? {} : { url: input.url }),
+      },
+    };
+    await this.grandLibrary().save(grandTour);
+    return this.grandView(grandTour);
+  }
+
+  /**
+   * A grand tour whose parts are the given tours, as they are: the
+   * airports of their stops are its targets.
+   */
+  private async grandTourOfTours(
+    name: string,
+    tourIds: readonly string[],
+    keep?: GrandTour,
+  ): Promise<GrandTour> {
+    const tours: Tour[] = [];
+    for (const id of tourIds) {
+      const tour = await this.library().get(id);
+      if (tour === undefined) throw new ApiError(ApiErrorCode.noSuchTour, `No tour ${id}.`);
+      tours.push(tour);
+    }
+    const first = tours[0];
+    const lastStop = tours.at(-1)?.stops.at(-1);
+    if (first === undefined || lastStop === undefined) {
+      throw new ApiError(ApiErrorCode.badGrandTour, 'A grand tour needs at least one stage.');
+    }
+    const idents = tours.flatMap((tour) => tour.stops.map((stop) => stop.ident));
+    const byCountry = new Map<string, number>();
+    for (const tour of tours) {
+      for (const stop of tour.stops) {
+        if (stop.isoCountry !== null) {
+          byCountry.set(stop.isoCountry, (byCountry.get(stop.isoCountry) ?? 0) + 1);
+        }
+      }
+    }
+    const countries = [...byCountry]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, GrandTourLimit.maxCountries)
+      .map(([code]) => code);
+    const longest = Math.max(...tours.map((tour) => tour.legs.length));
+    const start = first.stops[0]?.ident ?? lastStop.ident;
+    const at = this.now().toISOString();
+    return {
+      format: GrandTourFormat.name,
+      formatVersion: GrandTourFormat.version,
+      id: keep?.id ?? this.newId(),
+      name: cleanText(name).slice(0, GrandTourLimit.maxNameLength),
+      createdAt: keep?.createdAt ?? at,
+      updatedAt: at,
+      request: {
+        countries,
+        regions: [],
+        aircraftClass: first.aircraft.classId,
+        start,
+        returnHome: lastStop.ident === start,
+        stageLegs: Math.min(
+          Math.max(longest, GrandTourLimit.minStageLegs),
+          GrandTourLimit.maxStageLegs,
+        ),
+        skipVisited: false,
+        onlyInstalledScenery: false,
+        avoidHubs: false,
+        allowClosed: true,
+        allowMilitary: true,
+      },
+      targets: [...new Set(idents)],
+      unreachable: [],
+      stages: tours.map((tour, index) => ({
+        number: index + 1,
+        tourId: tour.id,
+        idents: tour.stops.map((stop) => stop.ident),
+      })),
+      replans: 0,
+    };
+  }
+
+  /** The grand tour made of a series' tours, if it has one. */
+  private async seriesGrandTour(seriesId: string): Promise<GrandTour | undefined> {
+    if (this.options.grandTours === undefined) return undefined;
+    for (const summary of await this.grandLibrary().list()) {
+      if (summary.series !== seriesId) continue;
+      return this.grandLibrary().get(summary.id);
+    }
+    return undefined;
+  }
+
+  /**
+   * Keeps the series' grand tour in step with its tours: made with the
+   * first kept tour, its parts the series' tours still in the library.
+   */
+  private async syncSeriesGrandTour(series: Series): Promise<void> {
+    if (this.options.grandTours === undefined) return;
+    const kept: string[] = [];
+    for (const ref of series.tours) {
+      if ((await this.library().get(ref.tourId)) !== undefined) kept.push(ref.tourId);
+    }
+    const existing = await this.seriesGrandTour(series.id);
+    if (kept.length === 0) {
+      if (existing !== undefined) await this.grandLibrary().remove(existing.id, this.now());
+      return;
+    }
+    const grandTour: GrandTour = {
+      ...(await this.grandTourOfTours(series.name, kept, existing)),
+      series: { id: series.id },
+    };
+    await this.grandLibrary().save(grandTour);
   }
 
   /** The whole grand tour in one `.xtour`: each part's tour package inside. */
@@ -1179,6 +1668,7 @@ export class TourApi {
       recurrence: cleanText(input.recurrence),
       url: input.url,
       ...(input.arrivalUrl === undefined ? {} : { arrivalUrl: input.arrivalUrl }),
+      ...(input.alternates === undefined ? {} : { alternates: input.alternates }),
       source: null,
     };
     await library.save([...own, event]);
@@ -1248,6 +1738,788 @@ export class TourApi {
     return { tag, tours, failed };
   }
 
+  // --- airline routes (plan, section 22.1) -----------------------------------
+
+  private airlineSource(historic = false): AirlineSourceInfo {
+    return historic
+      ? {
+          name: OpenFlightsSource.name,
+          site: OpenFlightsSource.site,
+          license: OpenFlightsSource.license,
+          caveat: HistoricSourceCaveat,
+          historic: true,
+        }
+      : {
+          name: VrsSource.name,
+          site: VrsSource.site,
+          license: VrsSource.license,
+          caveat: AirlineSourceCaveat,
+          historic: false,
+        };
+  }
+
+  private airlines(): AirlineData {
+    if (this.options.airlineData === undefined) {
+      throw new ApiError(ApiErrorCode.noAirlineData, 'Airline routes are not available here.');
+    }
+    return this.options.airlineData;
+  }
+
+  /**
+   * Airlines by code (exact first) or by name; nothing before the list is
+   * downloaded. With no words, those already opened come first. Each gives
+   * its country where the data says, and its base and number of routes
+   * where its routes are at hand.
+   */
+  async searchAirlines(input: SearchAirlinesInput): Promise<AirlineSearchResult> {
+    const data = this.airlines();
+    const historicList = await data.historicAirlines();
+    const { fetchedAt, airlines } = input.historic ? historicList : await data.airlines();
+    const kept = input.historic ? new Set<string>() : await data.keptRouteCodes();
+    const query = input.query.trim().toUpperCase();
+    const byCode = (airline: Airline): boolean =>
+      airline.code === query || airline.icao === query || airline.iata === query;
+    const found =
+      query === ''
+        ? [...airlines].sort(
+            (a, b) => browseRank(a, kept) - browseRank(b, kept) || a.name.localeCompare(b.name),
+          )
+        : [
+            ...airlines.filter(byCode),
+            ...airlines.filter(
+              (airline) => !byCode(airline) && airline.name.toUpperCase().includes(query),
+            ),
+          ];
+    const page = found.slice(0, ApiLimit.maxAirlineResults);
+    // The current list names no country: OpenFlights does, where it was downloaded.
+    const countries = new Map(
+      historicList.airlines.flatMap((airline) =>
+        airline.icao === '' || airline.country === undefined
+          ? []
+          : [[airline.icao, airline.country] as const],
+      ),
+    );
+    const flights = input.historic
+      ? await data.historicFlightsOf(
+          historicList.airlines.filter((airline) => page.includes(airline)),
+        )
+      : new Map(
+          await Promise.all(
+            page
+              .filter((airline) => kept.has(airline.code))
+              .map(
+                async (airline) =>
+                  [airline.code, (await data.routes(airline.code))?.flights ?? []] as const,
+              ),
+          ),
+        );
+    return {
+      fetchedAt,
+      source: this.airlineSource(input.historic),
+      total: found.length,
+      airlines: page.map(({ code, name, icao, iata, country }) => {
+        const known = country ?? countries.get(icao);
+        const network = flights.get(code);
+        const facts = network === undefined ? undefined : airlineFacts(network);
+        return {
+          code,
+          name,
+          icao,
+          iata,
+          ...(known === undefined ? {} : { country: known }),
+          ...(facts === undefined
+            ? {}
+            : { routes: facts.routes, ...(facts.base === undefined ? {} : { base: facts.base }) }),
+        };
+      }),
+    };
+  }
+
+  /** Downloads the airline list again. */
+  async refreshAirlines(
+    input: RefreshAirlinesInput = { historic: false },
+  ): Promise<AirlineSearchResult> {
+    try {
+      if (input.historic) await this.airlines().refreshHistoric();
+      else await this.airlines().refreshAirlines();
+    } catch (error) {
+      if (error instanceof ApiError) throw error;
+      throw new ApiError(
+        ApiErrorCode.noAirlineData,
+        `The airline list could not be downloaded: ${(error as Error).message}`,
+      );
+    }
+    return this.searchAirlines({ query: '', historic: input.historic });
+  }
+
+  /**
+   * An airline's routes for an aircraft class: downloaded the first time
+   * (or with `refresh`), the hubs, and why the class cannot fly a route.
+   */
+  async airlineNetwork(input: AirlineNetworkInput): Promise<AirlineNetworkResult> {
+    const data = this.airlines();
+    const code = input.code.toUpperCase();
+    const list = input.historic ? await data.historicAirlines() : await data.airlines();
+    const found = list.airlines.find((entry) => entry.code === code);
+    const airline =
+      found === undefined
+        ? { code, name: code, icao: '', iata: '' }
+        : { code: found.code, name: found.name, icao: found.icao, iata: found.iata };
+    if (input.historic) {
+      // The historic files hold every airline: downloaded together, from the search.
+      if (input.refresh) await this.refreshAirlines({ historic: true });
+    }
+    let kept = input.historic
+      ? await data.historicRoutes(code)
+      : input.refresh
+        ? undefined
+        : await data.routes(code);
+    if (kept === undefined && input.historic) {
+      throw new ApiError(
+        ApiErrorCode.noAirlineData,
+        `${OpenFlightsSource.name} has no routes for ${code}; download the historic airlines first.`,
+      );
+    }
+    if (kept === undefined) {
+      try {
+        kept = await data.refreshRoutes(code);
+      } catch (error) {
+        throw new ApiError(ApiErrorCode.noAirlineData, (error as Error).message);
+      }
+    }
+    const pairs = airlinePairs(kept.flights);
+    const hubs = airlineHubs(pairs);
+    const pool = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const routes = airlineRoutes(pairs, {
+      airport: (ident) => pool.get(ident),
+      aircraft:
+        input.aircraftClass === undefined ? undefined : AircraftClasses[input.aircraftClass],
+      hubs,
+      hubsOnly: input.hubsOnly,
+    });
+    const idents = new Set(routes.flatMap((route) => [route.from, route.to]));
+    return {
+      airline,
+      fetchedAt: kept.fetchedAt,
+      source: this.airlineSource(input.historic),
+      hubs,
+      hubsOnly: input.hubsOnly,
+      allRoutes: pairs.length,
+      routes,
+      airports: [...idents].flatMap((ident) => {
+        const airport = pool.get(ident);
+        return airport === undefined
+          ? []
+          : [
+              {
+                ident,
+                name: airport.name,
+                latitude: airport.latitude,
+                longitude: airport.longitude,
+              },
+            ];
+      }),
+    };
+  }
+
+  /** What an airline tour would be: the chain, its parts, distance and time; nothing is saved. */
+  async previewAirlineTour(input: AirlineTourInput): Promise<AirlineTourPreview> {
+    const airline = await this.airlineNamed(input.code, input.historic);
+    const plan = this.planAirline({
+      ...input,
+      aircraftClass: input.aircraftClass,
+      fleet: await this.fleetClassesOf(input),
+      start: input.start,
+    });
+    return { airline, ...plan, provenance: this.calculated() };
+  }
+
+  /**
+   * Chains the routes into one tour, every route once with positioning legs
+   * where the chain breaks, and saves it as a grand tour of the airline:
+   * each part a tour of the library (plan, section 22.1).
+   */
+  async createAirlineTour(input: AirlineTourInput): Promise<GrandTourView> {
+    const library = this.grandLibrary();
+    const airline = await this.airlineNamed(input.code, input.historic);
+    const fleet = await this.fleetClassesOf(input);
+    const plan = this.planAirline({
+      ...input,
+      aircraftClass: input.aircraftClass,
+      fleet,
+      start: input.start,
+    });
+    const request: GrandTourRequest = {
+      countries: [],
+      regions: [],
+      // By the fleet: the class of most routes stands for the tour.
+      aircraftClass: input.aircraftClass ?? plan.fleet?.[0]?.aircraftClass ?? AircraftClassId.jet,
+      start: plan.stops[0]?.ident ?? '',
+      returnHome: false,
+      stageLegs: input.partLegs,
+      stageBy: GrandStageBy.legs,
+      skipVisited: false,
+      onlyInstalledScenery: false,
+      avoidHubs: false,
+      allowClosed: false,
+      allowMilitary: false,
+    };
+    const at = this.now().toISOString();
+    const name = cleanText(
+      input.name ?? (airline.code === '' ? airline.name : `${airline.name} (${airline.code})`),
+    ).slice(0, GrandTourLimit.maxNameLength);
+    const timetable =
+      input.timetableId === undefined
+        ? undefined
+        : await this.options.timetables?.get(input.timetableId);
+    if (input.timetableId !== undefined && timetable === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No timetable ${input.timetableId}.`);
+    }
+    const stages = await this.saveStages(
+      name,
+      request,
+      plan.stages,
+      1,
+      input.plannedAt ?? at,
+      timetable === undefined
+        ? undefined
+        : { lines: timetable.lines, basis: timetable.timeBasis, currency: timetable.currency },
+    );
+    // Routes to an airport not in the database cannot be flown, and out-and-backs
+    // leave out routes away from the hub: neither is part of the network.
+    const unknown = new Set([...plan.unknown, ...plan.skipped].map(([a, b]) => `${a}-${b}`));
+    const flown = input.routes
+      .map(([from, to], index) => ({
+        route: [from.toUpperCase(), to.toUpperCase()] as const,
+        aircraftClass: fleet?.[index],
+      }))
+      .filter(({ route: [from, to] }) => !unknown.has(`${from}-${to}`));
+    const routes = flown.map((entry) => entry.route);
+    const fleetClasses =
+      fleet === undefined
+        ? undefined
+        : flown.map((entry) => entry.aircraftClass ?? AircraftClassId.jet);
+    const grandTour: GrandTour = {
+      format: GrandTourFormat.name,
+      formatVersion: GrandTourFormat.version,
+      id: this.newId(),
+      name,
+      createdAt: at,
+      updatedAt: at,
+      request,
+      targets: [...new Set(plan.stops.map((stop) => stop.ident))],
+      unreachable: [],
+      stages,
+      replans: 0,
+      airline: {
+        code: airline.code,
+        name: airline.name,
+        routes,
+        ...(input.style === AirlineTourStyle.outAndBack
+          ? { style: input.style, hub: plan.stops[0]?.ident ?? '' }
+          : {}),
+        ...(fleetClasses === undefined ? {} : { fleetClasses }),
+        ...(input.source === undefined ? {} : { source: cleanText(input.source) }),
+      },
+    };
+    await library.save(grandTour);
+    return this.grandView(grandTour);
+  }
+
+  /**
+   * The airline's name from the downloaded list; its code when the list does
+   * not have it. No code: the pilot's own route list.
+   */
+  private async airlineNamed(
+    rawCode: string | undefined,
+    historic: boolean,
+  ): Promise<{ code: string; name: string }> {
+    if (rawCode === undefined) return { code: '', name: OwnRoutesWord };
+    const code = rawCode.toUpperCase();
+    const data = this.options.airlineData;
+    const list =
+      data === undefined
+        ? []
+        : historic
+          ? (await data.historicAirlines()).airlines
+          : (await data.airlines()).airlines;
+    return { code, name: list.find((entry) => entry.code === code)?.name ?? code };
+  }
+
+  /** The routes chained and cut into parts; an error when none can be flown. */
+  private planAirline(options: {
+    readonly routes: readonly (readonly [string, string])[];
+    readonly aircraftClass: AircraftClassId | undefined;
+    /** Flown as the fleet: each route's aircraft, in the order of `routes`. */
+    readonly fleet?: readonly AircraftClassId[] | undefined;
+    readonly partLegs: number;
+    readonly start: string | undefined;
+    readonly style: AirlineTourStyle;
+  }): AirlineTourPlan {
+    if (options.aircraftClass === undefined) return this.planAirlineFleet(options);
+    const { routes, partLegs, start } = options;
+    const pool = this.options.airports.generatorPool();
+    const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
+    const aircraft = AircraftClasses[options.aircraftClass];
+    const airport = (ident: string) => byIdent.get(ident);
+    const chain =
+      options.style === AirlineTourStyle.outAndBack
+        ? hubOutAndBacks(routes, { airport, hub: start ?? busiestAirport(routes) ?? '' })
+        : chainAirlineRoutes(routes, { airport, aircraft, connectors: pool, start });
+    if (chain.routes === 0) {
+      throw new ApiError(
+        ApiErrorCode.badGrandTour,
+        options.style === AirlineTourStyle.outAndBack
+          ? 'No route from the hub has both airports in the database.'
+          : 'None of the routes has both airports in the database.',
+      );
+    }
+    const stages = airlineTourStages(chain.stops, partLegs, (ident) => byIdent.get(ident));
+    const distanceNm = stages.reduce((sum, stage) => sum + stage.distanceNm, 0);
+    return {
+      stops: chain.stops,
+      stages,
+      routes: chain.routes,
+      positioning: chain.positioning,
+      jumps: chain.jumps,
+      unknown: chain.unknown,
+      skipped: chain.skipped,
+      legs: chain.stops.length - 1,
+      distanceNm,
+      flightMinutes: (distanceNm / aircraft.cruiseKts) * MinutesPerHour,
+    };
+  }
+
+  /**
+   * An airline tour flown as the airline's fleet: the routes grouped by the
+   * aircraft each would be flown with (routeFleetClass, a jet for the ones
+   * no class reaches), the busiest group first, each group its own chain
+   * in parts of that aircraft; a group starts where the last one ended
+   * when it can.
+   */
+  private planAirlineFleet(options: {
+    readonly routes: readonly (readonly [string, string])[];
+    readonly fleet?: readonly AircraftClassId[] | undefined;
+    readonly partLegs: number;
+    readonly start: string | undefined;
+    readonly style: AirlineTourStyle;
+  }): AirlineTourPlan {
+    const byIdent = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const groups = new Map<AircraftClassId, (readonly [string, string])[]>();
+    for (const [index, route] of options.routes.entries()) {
+      const [from, to] = route;
+      const aircraftClass =
+        options.fleet?.[index] ??
+        routeFleetClass(byIdent.get(from.toUpperCase()), byIdent.get(to.toUpperCase())) ??
+        AircraftClassId.jet;
+      groups.set(aircraftClass, [...(groups.get(aircraftClass) ?? []), route]);
+    }
+    const ordered = [...groups.entries()].sort((a, b) => b[1].length - a[1].length);
+    const plans: { readonly aircraftClass: AircraftClassId; readonly plan: AirlineTourPlan }[] = [];
+    const unknown: (readonly [string, string])[] = [];
+    let start = options.start;
+    for (const [aircraftClass, routes] of ordered) {
+      const touches = (ident: string | undefined) =>
+        ident !== undefined &&
+        routes.some(([from, to]) => from.toUpperCase() === ident || to.toUpperCase() === ident);
+      try {
+        const plan = this.planAirline({
+          ...options,
+          fleet: undefined,
+          routes,
+          aircraftClass,
+          start: touches(start) ? start : undefined,
+        });
+        plans.push({ aircraftClass, plan });
+        start = plan.stops.at(-1)?.ident ?? start;
+      } catch (error) {
+        // A group whose airports are all unknown: its routes are left out.
+        if (!(error instanceof ApiError)) throw error;
+        unknown.push(...routes);
+      }
+    }
+    if (plans.length === 0) {
+      throw new ApiError(
+        ApiErrorCode.badGrandTour,
+        'None of the routes has both airports in the database.',
+      );
+    }
+    const sum = (value: (plan: AirlineTourPlan) => number) =>
+      plans.reduce((total, entry) => total + value(entry.plan), 0);
+    return {
+      stops: plans.flatMap((entry) => entry.plan.stops),
+      stages: plans.flatMap((entry) =>
+        entry.plan.stages.map((stage) => ({ ...stage, aircraftClass: entry.aircraftClass })),
+      ),
+      routes: sum((plan) => plan.routes),
+      positioning: sum((plan) => plan.positioning),
+      jumps: sum((plan) => plan.jumps),
+      unknown: [...unknown, ...plans.flatMap((entry) => entry.plan.unknown)],
+      skipped: plans.flatMap((entry) => entry.plan.skipped),
+      legs: sum((plan) => plan.legs),
+      distanceNm: sum((plan) => plan.distanceNm),
+      flightMinutes: sum((plan) => plan.flightMinutes),
+      fleet: plans.map((entry) => ({
+        aircraftClass: entry.aircraftClass,
+        routes: entry.plan.routes,
+        parts: entry.plan.stages.length,
+      })),
+    };
+  }
+
+  /**
+   * Flown as the fleet (no class picked): each route's aircraft, in the
+   * order of the routes. A historic airline's routes name the types it flew
+   * (OpenFlights), so a route gets the class of those; otherwise the class
+   * comes from leg length and runways. Undefined: one class for all.
+   */
+  private async fleetClassesOf(input: AirlineTourInput): Promise<AircraftClassId[] | undefined> {
+    if (input.aircraftClass !== undefined) return undefined;
+    const pool = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const kept =
+      input.code !== undefined && input.historic
+        ? await this.airlines().historicRoutes(input.code)
+        : undefined;
+    const equipment = new Map(
+      airlinePairs(kept?.flights ?? []).map((pair) => [
+        `${pair.from}-${pair.to}`,
+        pair.equipment ?? [],
+      ]),
+    );
+    return input.routes.map(([a, b]) => {
+      const [from, to] = [a.toUpperCase(), b.toUpperCase()].sort() as [string, string];
+      return (
+        routeFleetClass(pool.get(from), pool.get(to), equipment.get(`${from}-${to}`)) ??
+        AircraftClassId.jet
+      );
+    });
+  }
+
+  /**
+   * A timetable read from a picture or a page: the lines checked against the
+   * airport database (what to look at again), the routes they give, and the
+   * source line for an airline tour. Saved only with `save`.
+   */
+  async importTimetable(
+    input: ImportTimetableInput & { readonly save: boolean },
+  ): Promise<TimetableImport> {
+    const library = this.options.timetables;
+    if (input.save && library === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Timetables are not available here.');
+    }
+    const at = this.now().toISOString();
+    const previous = input.id === undefined ? undefined : await library?.get(input.id);
+    const origin = input.origin;
+    const lines: TimetableLine[] = [
+      ...input.lines.map((line) => ({
+        ...line,
+        from: line.from ?? origin?.city ?? '',
+        fromIdent:
+          line.fromIdent !== undefined
+            ? line.fromIdent
+            : line.from === undefined
+              ? (origin?.ident ?? null)
+              : null,
+      })),
+      // Each leg of a multi-stop flight a line of its own.
+      ...input.flights.flatMap((flight) => flightLines(flight)),
+    ];
+    if (lines.length === 0) {
+      throw new ApiError(ApiErrorCode.badEdit, 'The timetable has no lines and no flights.');
+    }
+    if (lines.length > TimetableLimit.maxLines) {
+      throw new ApiError(ApiErrorCode.badEdit, `At most ${TimetableLimit.maxLines} lines.`);
+    }
+    const unnamed = lines.findIndex((line) => line.from === '');
+    if (unnamed >= 0) {
+      throw new ApiError(
+        ApiErrorCode.badEdit,
+        `Line ${unnamed + 1} names no departure city, and the timetable gives no origin.`,
+      );
+    }
+    const timetable: Timetable = {
+      format: TimetableFormat.name,
+      formatVersion: TimetableFormat.version,
+      id: previous?.id ?? this.newId(),
+      title: cleanText(input.title),
+      issuer: input.issuer,
+      validFrom: input.validFrom,
+      validTo: input.validTo,
+      timeBasis: input.timeBasis,
+      currency: input.currency,
+      layout: input.layout,
+      pictureName: input.pictureName,
+      lines,
+      createdAt: previous?.createdAt ?? at,
+      updatedAt: at,
+    };
+    const findings = checkTimetable(lines, (ident) => this.options.airports.airport(ident));
+    if (input.save && library !== undefined) await library.save(timetable);
+    const dates = [timetable.validFrom, timetable.validTo].filter((date) => date !== null);
+    return {
+      timetable,
+      saved: input.save,
+      findings,
+      routes: timetableRoutes(lines),
+      source: dates.length === 0 ? timetable.title : `${timetable.title} (${dates.join(' – ')})`,
+    };
+  }
+
+  /** One saved timetable. */
+  async getTimetable(input: { readonly id: string }): Promise<Timetable> {
+    const timetable = await this.options.timetables?.get(input.id);
+    if (timetable === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No timetable ${input.id}.`);
+    }
+    return timetable;
+  }
+
+  /** A saved timetable's routes and source line, for an airline tour. */
+  async timetableTour(id: string): Promise<{
+    readonly routes: readonly [string, string][];
+    readonly source: string;
+  }> {
+    const timetable = await this.options.timetables?.get(id);
+    if (timetable === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No timetable ${id}.`);
+    }
+    const dates = [timetable.validFrom, timetable.validTo].filter((date) => date !== null);
+    return {
+      routes: timetableRoutes(timetable.lines),
+      source: dates.length === 0 ? timetable.title : `${timetable.title} (${dates.join(' – ')})`,
+    };
+  }
+
+  /** The pilot's timetables, newest first. */
+  async listTimetables(): Promise<{ readonly timetables: readonly TimetableSummary[] }> {
+    const all = (await this.options.timetables?.list()) ?? [];
+    return {
+      timetables: [...all]
+        .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
+        .map((timetable) => ({
+          id: timetable.id,
+          title: timetable.title,
+          validFrom: timetable.validFrom,
+          validTo: timetable.validTo,
+          lines: timetable.lines.length,
+          routes: timetableRoutes(timetable.lines).length,
+          updatedAt: timetable.updatedAt,
+        })),
+    };
+  }
+
+  private profileLibrary(): AircraftProfileLibrary {
+    if (this.options.aircraftProfiles === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Aircraft profiles are not available here.');
+    }
+    return this.options.aircraftProfiles;
+  }
+
+  /** The pilot's aircraft profiles, each with what a ferry plan still lacks. */
+  async listAircraftProfiles(): Promise<{
+    readonly profiles: readonly (AircraftProfile & { readonly missing: RequiredPerformance[] })[];
+    /** Files of the pilot's profile folder that are not Little Navmap performance files. */
+    readonly unreadable: number;
+  }> {
+    const library = this.profileLibrary();
+    const profiles = await library.list();
+    const { unreadable } = await library.fromFolder();
+    return {
+      profiles: profiles.map((profile) => ({ ...profile, missing: missingPerformance(profile) })),
+      unreadable,
+    };
+  }
+
+  async saveAircraftProfile(input: SaveAircraftProfileInput): Promise<AircraftProfile> {
+    const library = this.profileLibrary();
+    const existing = input.id === undefined ? undefined : await library.get(input.id);
+    if (input.id !== undefined && existing === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${input.id}.`);
+    }
+    // A profile of the pilot's folder follows its file: a change is a copy kept here.
+    const keep = existing === undefined || existing.fromFolder === true ? undefined : input.id;
+    const profile: AircraftProfile = {
+      ...input.profile,
+      id: keep ?? this.newId(),
+      updatedAt: this.now().toISOString(),
+    };
+    await library.save(profile);
+    return profile;
+  }
+
+  /** Reads a Little Navmap performance file into a new profile. */
+  async importLnmPerf(input: ImportLnmPerfInput): Promise<AircraftProfile> {
+    let performance: AircraftPerformance;
+    try {
+      performance = parseLnmPerf(input.text, input.fileName);
+    } catch (error) {
+      if (error instanceof LnmPerfError)
+        throw new ApiError(ApiErrorCode.badPerformance, error.message);
+      throw error;
+    }
+    return this.saveAircraftProfile({ profile: performance });
+  }
+
+  /**
+   * A ferry flight: legs within the profile's range plus reserve, fewest
+   * stops first, with alternates, overnight stops and the briefing (Phase 9).
+   */
+  async planFerry(input: PlanFerryInput): Promise<PlanFerryResult> {
+    return (await this.ferry(input)).result;
+  }
+
+  /**
+   * Plans a ferry flight and saves it as a one-way ferry tour: its stops
+   * say why they are there, its legs keep the ferry's alternates, and its
+   * briefing is the Ferry Flight Briefing in each language there is.
+   */
+  async saveFerry(input: SaveFerryInput): Promise<TourResult> {
+    const library = this.library();
+    const { result, profile, aircraft } = await this.ferry(input);
+    const route = [result.departure.ident, ...result.legs.map((leg) => leg.to)];
+    const plannedAt = (input.at === undefined ? this.now() : new Date(input.at)).toISOString();
+    const skeleton = this.skeletonTour({
+      name: cleanText(
+        input.name ?? `${result.departure.ident} – ${result.destination.ident} (${profile.name})`,
+      ).slice(0, ApiLimit.maxTourNameLength),
+      aircraft,
+      rules: { ...defaultRules(aircraft.visualRules), customs: true },
+      plannedAt,
+      source: TourSource.generator,
+      tags: ['ferry'],
+      ...(input.description === undefined ? {} : { description: cleanText(input.description) }),
+      settings: {
+        avoidHubs: false,
+        legMinNm: Math.min(
+          aircraft.legNm.min,
+          ...result.legs.map((leg) => Math.floor(leg.distanceNm)),
+        ),
+        legMaxNm: Math.ceil(result.rangeNm),
+      },
+    });
+    const routed = this.reroute(skeleton, route, { added: route, plannedAt });
+    const purposes = new Map(result.stops.map((stop) => [stop.ident, stop.purposes.join('+')]));
+    const text = this.options.ferryText;
+    const unit = result.profile.fuelUnit;
+    const tour: Tour = {
+      ...routed,
+      type: TourType.ferry,
+      stops: routed.stops.map((stop) => ({
+        ...stop,
+        classification: purposes.get(stop.ident) ?? stop.classification,
+      })),
+      legs: routed.legs.map((leg, index) => ({
+        ...leg,
+        alternates: result.legs[index]?.alternates ?? leg.alternates,
+      })),
+      totals: { ...routed.totals, days: result.days },
+      // The generator looked for alternates in its own smaller radius; the ferry's are on the legs.
+      warnings: routed.warnings.filter(
+        (warning) =>
+          warning.code !== WarningCode.noAlternate ||
+          (warning.leg !== undefined && (result.legs[warning.leg]?.alternates.length ?? 0) === 0),
+      ),
+      ...(text === undefined
+        ? {}
+        : {
+            briefings: Object.fromEntries(
+              text.locales().map((locale) => {
+                const say = (key: string, values?: Readonly<Record<string, string | number>>) =>
+                  fillText(text.text(locale, key), values);
+                return [
+                  locale,
+                  {
+                    title: '',
+                    text: `# ${say(FerryBriefingKey.title)}
+
+${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
+                  },
+                ];
+              }),
+            ),
+          }),
+    };
+    await library.create(tour);
+    return { tour: (await library.get(tour.id)) ?? tour };
+  }
+
+  private async ferry(input: PlanFerryInput): Promise<{
+    readonly result: PlanFerryResult;
+    readonly profile: AircraftProfile;
+    readonly aircraft: AircraftClass;
+  }> {
+    const profile = await this.profileLibrary().get(input.profileId);
+    if (profile === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${input.profileId}.`);
+    }
+    const pool = this.options.airports.generatorPool();
+    const find = (ident: string): GeneratorAirport => {
+      const upper = ident.toUpperCase();
+      const airport = pool.find((each) => each.ident === upper);
+      if (airport === undefined) {
+        throw new ApiError(ApiErrorCode.notFound, `No land airport ${ident} in the database.`);
+      }
+      return airport;
+    };
+    const departure = find(input.departure);
+    const destination = find(input.destination);
+    const aircraft = AircraftClasses[input.aircraftClass];
+    let plan: FerryPlan;
+    try {
+      plan = planFerry(departure, destination, pool, profile, aircraft, {
+        ...(input.reserveMinutes === undefined ? {} : { reserveMinutes: input.reserveMinutes }),
+        ...(input.reservePercent === undefined ? {} : { reservePercent: input.reservePercent }),
+        ...(input.crewDayHours === undefined ? {} : { crewDayHours: input.crewDayHours }),
+        at: input.at === undefined ? this.now() : new Date(input.at),
+      });
+    } catch (error) {
+      if (!(error instanceof FerryError)) throw error;
+      throw new ApiError(
+        error.reason === 'missing-performance' || error.reason === 'no-range'
+          ? ApiErrorCode.badPerformance
+          : ApiErrorCode.notUsable,
+        error.message,
+      );
+    }
+    const end = (airport: GeneratorAirport): FerryEnd => ({
+      ident: airport.ident,
+      name: airport.name,
+      latitude: airport.latitude,
+      longitude: airport.longitude,
+      isoCountry: airport.isoCountry,
+    });
+    return {
+      profile,
+      aircraft,
+      result: {
+        ...plan,
+        departure: end(departure),
+        destination: end(destination),
+        profile: {
+          id: profile.id,
+          name: profile.name,
+          fuelUnit: profile.fuelUnit,
+          missing: missingPerformance(profile),
+        },
+        briefing: ferryBriefing(plan, profile),
+        provenance: this.calculated(),
+      },
+    };
+  }
+
+  async removeAircraftProfile(input: AircraftProfileIdInput): Promise<RemoveTourResult> {
+    if (!(await this.profileLibrary().remove(input.id))) {
+      throw new ApiError(ApiErrorCode.notFound, `No aircraft profile ${input.id}.`);
+    }
+    return { id: input.id, movedToTrash: false };
+  }
+
   private eventLibrary(): EventLibrary {
     if (this.options.ownEvents === undefined) {
       throw new ApiError(ApiErrorCode.noTourStore, 'Own events are not available here.');
@@ -1255,8 +2527,44 @@ export class TourApi {
     return this.options.ownEvents;
   }
 
-  async listGrandTours(): Promise<{ readonly grandTours: readonly GrandTourSummary[] }> {
-    return { grandTours: await this.grandLibrary().list() };
+  /** The grand tours, each with its stages' route, figures and picture. */
+  async listGrandTours(): Promise<{ readonly grandTours: readonly GrandTourListEntry[] }> {
+    const summaries = await this.grandLibrary().list();
+    const tours = new Map((await this.library().list()).tours.map((tour) => [tour.id, tour]));
+    const grandTours: GrandTourListEntry[] = [];
+    for (const summary of summaries) {
+      const grandTour = await this.grandLibrary().get(summary.id);
+      const stages = (grandTour?.stages ?? []).flatMap((stage) => {
+        const tour = tours.get(stage.tourId);
+        return tour === undefined ? [] : [tour];
+      });
+      const route = stages.flatMap((tour, index) =>
+        index === 0
+          ? tour.route
+          : tour.route.slice(tour.route[0] === stages[index - 1]?.route.at(-1) ? 1 : 0),
+      );
+      const pictured = stages.find((tour) => tour.cover !== undefined || tour.picture != null);
+      grandTours.push({
+        ...summary,
+        ...(pictured === undefined
+          ? {}
+          : {
+              pictureTour: {
+                id: pictured.id,
+                ...(pictured.cover === undefined ? {} : { cover: pictured.cover }),
+                ...(pictured.picture == null ? {} : { picture: pictured.picture }),
+              },
+            }),
+        route,
+        legs: stages.reduce((sum, tour) => sum + tour.legs, 0),
+        legsFlown: stages.reduce((sum, tour) => sum + (tour.legsFlown ?? 0), 0),
+        totalNm: stages.reduce((sum, tour) => sum + tour.totalNm, 0),
+        aircraftClass: grandTour?.request.aircraftClass,
+        stopCountries: [...new Set(stages.flatMap((tour) => tour.countries))],
+        stagesDone: stages.filter((tour) => tour.status === TourStatus.completed).length,
+      });
+    }
+    return { grandTours };
   }
 
   /** The grand tour with its progress: targets by status, regions, stages. */
@@ -1272,6 +2580,18 @@ export class TourApi {
    */
   async replanGrandTour(input: ReplanGrandTourInput): Promise<GrandTourView> {
     const grandTour = await this.grandTour(input.id);
+    if (grandTour.authored !== undefined) {
+      throw new ApiError(
+        ApiErrorCode.badGrandTour,
+        'This grand tour flies a route its author laid out; it is not planned again.',
+      );
+    }
+    if (grandTour.series !== undefined) {
+      throw new ApiError(
+        ApiErrorCode.badGrandTour,
+        'This grand tour is a series; add tours from its template instead.',
+      );
+    }
     const tours = await this.stageTours(grandTour);
     const kept = grandTour.stages.filter((stage) => {
       const tour = tours.get(stage.tourId);
@@ -1288,6 +2608,9 @@ export class TourApi {
       }
     }
     const from = input.from?.toUpperCase() ?? kept.at(-1)?.idents.at(-1) ?? grandTour.request.start;
+    if (grandTour.airline !== undefined) {
+      return this.replanAirline(grandTour, grandTour.airline, kept, dropped, from);
+    }
     const plan = this.planGrand(
       { ...grandTour.request, start: from, skipVisited: true },
       visited,
@@ -1317,10 +2640,72 @@ export class TourApi {
     return this.grandView(updated);
   }
 
+  /**
+   * An airline tour planned again: the routes the kept parts fly are done
+   * or under way; the others are chained again from `from`.
+   */
+  private async replanAirline(
+    grandTour: GrandTour,
+    airline: GrandTourAirline,
+    kept: readonly GrandStage[],
+    dropped: readonly GrandStage[],
+    from: string,
+  ): Promise<GrandTourView> {
+    const key = (a: string, b: string): string => (a < b ? `${a}-${b}` : `${b}-${a}`);
+    const covered = new Set(
+      kept.flatMap((stage) =>
+        stage.idents.slice(1).map((ident, index) => key(stage.idents[index] ?? '', ident)),
+      ),
+    );
+    const left = airline.routes.flatMap((route, index) =>
+      covered.has(key(route[0], route[1]))
+        ? []
+        : [{ route, aircraftClass: airline.fleetClasses?.[index] }],
+    );
+    const remaining = left.map((entry) => entry.route);
+    // Flown as the fleet: each route keeps its aircraft.
+    const fleet =
+      airline.fleetClasses === undefined
+        ? undefined
+        : left.map((entry) => entry.aircraftClass ?? AircraftClassId.jet);
+    const stages =
+      remaining.length === 0
+        ? []
+        : this.planAirline({
+            routes: remaining,
+            aircraftClass: fleet === undefined ? grandTour.request.aircraftClass : undefined,
+            fleet,
+            partLegs: grandTour.request.stageLegs,
+            // Out-and-backs always leave from the hub.
+            start: airline.hub ?? from,
+            style: airline.style ?? AirlineTourStyle.chain,
+          }).stages;
+    for (const stage of dropped) await this.library().remove(stage.tourId, this.now());
+    const at = this.now().toISOString();
+    const saved = await this.saveStages(
+      grandTour.name,
+      grandTour.request,
+      stages,
+      kept.length + 1,
+      at,
+    );
+    const updated: GrandTour = {
+      ...grandTour,
+      updatedAt: at,
+      stages: [...kept.map((stage, index) => ({ ...stage, number: index + 1 })), ...saved],
+      replans: grandTour.replans + 1,
+    };
+    await this.grandLibrary().save(updated);
+    return this.grandView(updated);
+  }
+
   /** Moves the grand tour to the trash; its stage tours stay in the library. */
   async removeGrandTour(input: GrandTourIdInput): Promise<RemoveTourResult> {
+    const series = (await this.grandLibrary().get(input.id))?.series;
     const moved = await this.grandLibrary().remove(input.id, this.now());
     if (!moved) throw this.noSuchGrandTour(input.id);
+    // A series' grand tour and its series go together; its tours stay.
+    if (series !== undefined) await this.seriesLibrary().remove(series.id, this.now());
     return { id: input.id, movedToTrash: true };
   }
 
@@ -1349,12 +2734,16 @@ export class TourApi {
     plans: readonly GrandStagePlan[],
     firstNumber: number,
     plannedAt: string,
+    timetable?: FlownTimetable,
   ): Promise<GrandStage[]> {
-    const aircraft = AircraftClasses[request.aircraftClass];
+    // A timetable's parts follow on: each leaves when the last one has landed.
+    let ready = new Date(plannedAt);
     const last = firstNumber + plans.length - 1;
     const tag = name.slice(0, TourLimit.maxTagLength);
     const stages: GrandStage[] = [];
     for (const [index, plan] of plans.entries()) {
+      // A part flown with its own aircraft (an airline's fleet) keeps it.
+      const aircraft = AircraftClasses[plan.aircraftClass ?? request.aircraftClass];
       const number = firstNumber + index;
       const idents = plan.stops.map((stop) => stop.ident);
       const skeleton = this.skeletonTour({
@@ -1375,11 +2764,75 @@ export class TourApi {
           countries: [...request.countries],
         },
       });
-      const tour = this.reroute(skeleton, idents, { added: idents });
-      await this.library().create(tour);
+      const routed = this.reroute(skeleton, idents, { added: idents });
+      // An airline tour marks the legs that only reach the next route.
+      const marked = plan.stops.some((stop) => stop.positioning === true)
+        ? {
+            ...routed,
+            legs: routed.legs.map((leg, legIndex) =>
+              plan.stops[legIndex + 1]?.positioning === true ? { ...leg, positioning: true } : leg,
+            ),
+          }
+        : routed;
+      const tour = timetable === undefined ? marked : this.flyTimetable(marked, timetable, ready);
+      ready = new Date(tour.legs.at(-1)?.arriveAt ?? tour.plannedAt);
+      // Jets and turboprops get their IFR routes, when the navdata is there.
+      await this.library().create(await this.ifrIfInstrument(tour));
       stages.push({ number, tourId: tour.id, idents });
     }
     return stages;
+  }
+
+  /**
+   * The legs a timetable line flies leave on the days and at the times
+   * printed; the others follow on after a turnaround (timetable-schedule.ts).
+   */
+  private flyTimetable(tour: Tour, timetable: FlownTimetable, ready: Date): Tour {
+    const byIdent = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const times = timetableSchedule(
+      tour.legs.map((leg) => ({ from: leg.from, to: leg.to, minutes: leg.minutes })),
+      timetable.lines,
+      timetable.basis,
+      ready,
+      (ident) => byIdent.get(ident)?.longitude,
+    );
+    const legs = tour.legs.map((leg, index) => {
+      const time = times[index];
+      if (time === undefined) return leg;
+      const line = time.line === undefined ? undefined : timetable.lines[time.line];
+      return {
+        ...leg,
+        departAt: time.departAt.toISOString(),
+        arriveAt: time.arriveAt.toISOString(),
+        minutes: time.minutes,
+        ...(line === undefined
+          ? {}
+          : {
+              timetable: {
+                flightNumber: line.flightNumber,
+                days: line.days,
+                departs: line.departs,
+                arrives: line.arrives,
+                fare: line.fare,
+                aircraft: line.aircraft,
+                currency: line.fare === null ? null : timetable.currency,
+              },
+            }),
+      };
+    });
+    const days = new Set(legs.map((leg) => leg.departAt.slice(0, IsoDateLength))).size;
+    return {
+      ...tour,
+      plannedAt: legs[0]?.departAt ?? tour.plannedAt,
+      legs,
+      totals: {
+        ...tour.totals,
+        flightMinutes: legs.reduce((sum, leg) => sum + leg.minutes, 0),
+        days: Math.max(days, 1),
+      },
+    };
   }
 
   private async grandView(grandTour: GrandTour): Promise<GrandTourView> {
@@ -1391,7 +2844,18 @@ export class TourApi {
       visited,
       tours,
     );
-    return { ...progress, regions: this.namedRegions(progress.regions) };
+    return {
+      ...progress,
+      regions: this.namedRegions(progress.regions),
+      ...(grandTour.airline === undefined
+        ? {}
+        : {
+            airline: airlineRouteProgress(grandTour.airline.routes, [
+              ...(await this.flownRoutes()),
+              ...stageRoutes([...tours.values()]),
+            ]),
+          }),
+    };
   }
 
   /** Regions with their names, where the region names are known. */
@@ -1420,6 +2884,12 @@ export class TourApi {
     const visited = new Set(this.options.visited === undefined ? [] : await this.options.visited());
     for (const tour of stageTours) for (const ident of stageVisits(tour)) visited.add(ident);
     return visited;
+  }
+
+  /** Airport pairs flown, from the logbook and the recorder. */
+  private async flownRoutes(): Promise<readonly (readonly [string, string])[]> {
+    if (this.options.flown !== undefined) return this.options.flown();
+    return (await this.options.pilotHistory?.())?.flown ?? [];
   }
 
   private async grandTour(id: string): Promise<GrandTour> {
@@ -1476,6 +2946,7 @@ export class TourApi {
       planned: input.count,
     };
     await library.save(series);
+    await this.syncSeriesGrandTour(series);
     return this.seriesView(series);
   }
 
@@ -1527,6 +2998,7 @@ export class TourApi {
       planned: to,
     };
     await this.seriesLibrary().save(updated);
+    await this.syncSeriesGrandTour(updated);
     return this.seriesView(updated);
   }
 
@@ -1598,6 +3070,8 @@ export class TourApi {
   async removeSeries(input: SeriesIdInput): Promise<RemoveTourResult> {
     const moved = await this.seriesLibrary().remove(input.id, this.now());
     if (!moved) throw this.noSuchSeries(input.id);
+    const grandTour = await this.seriesGrandTour(input.id);
+    if (grandTour !== undefined) await this.grandLibrary().remove(grandTour.id, this.now());
     return { id: input.id, movedToTrash: true };
   }
 
@@ -1855,6 +3329,9 @@ export class TourApi {
     );
     let resolved = true;
     for (const stop of uniqueStops(tour)) {
+      // The tour's own field, where its plan put it: X-Plane may give the
+      // ident to an airport elsewhere. Routing keeps it as it is.
+      if (stop.notInXPlane === true) continue;
       const airport = pool.get(stop.ident);
       if (airport === undefined) {
         resolved = false;
@@ -2029,18 +3506,35 @@ export class TourApi {
       readonly added?: readonly string[];
       readonly provenance?: TourProvenance;
       readonly keepVersion?: boolean;
+      /** Each leg's waypoints; absent: those of the tour's legs between the same airports. */
+      readonly paths?: readonly (readonly GeoPoint[] | undefined)[];
+      /** Fields X-Plane does not have, by the ident the route names them. */
+      readonly notInXPlane?: ReadonlyMap<string, GeneratorAirport>;
     },
   ): Tour {
     const pool = this.options.airports.generatorPool();
     const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
+    // The tour's own fields come first: X-Plane may give the same ident to
+    // an airport elsewhere.
+    const own = new Map(options.notInXPlane ?? []);
+    for (const stop of tour.stops) {
+      if (stop.notInXPlane === true && !own.has(stop.ident)) {
+        own.set(stop.ident, airportNotInXPlane(stop));
+      }
+    }
     const airports = route.map((ident): GeneratorAirport => {
-      const airport = byIdent.get(ident);
+      const airport = own.get(ident) ?? byIdent.get(ident);
       if (airport !== undefined) return airport;
       throw this.options.airports.airport(ident) === undefined
         ? new ApiError(ApiErrorCode.notFound, `No airport ${ident} in the database.`)
         : new ApiError(ApiErrorCode.notUsable, `${ident} is not a land airport.`);
     });
-    const aircraft = tour.aircraft.profile;
+    const performance = tour.aircraft.performance;
+    // The pilot's own cruise speed times the legs, when their file gives one.
+    const aircraft =
+      performance?.cruiseKts == null
+        ? tour.aircraft.profile
+        : { ...tour.aircraft.profile, cruiseKts: performance.cruiseKts };
     const settings = tour.settings;
     const rules = {
       aircraft,
@@ -2059,8 +3553,10 @@ export class TourApi {
       chosen: userChosen(tour, options.added),
       alternatePool: pool.filter((airport) => canBeAlternate(airport, rules)),
       customs: tour.rules.customs === true,
+      runwayNeed: performance,
     });
-    const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context), {
+    const paths = options.paths ?? keptPaths(tour.legs, route);
+    const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context, paths), {
       now: this.now(),
       provenance: options.provenance ?? this.tourProvenance(),
       ...(options.plannedAt === undefined ? {} : { plannedAt: options.plannedAt }),
@@ -2150,6 +3646,8 @@ export function compareVersions(a: string, b: string): number {
 
 /** "Grand tour UA" when the grand tour has no name of its own; its size is shown beside it. */
 const GrandTourWord = 'Grand tour';
+/** The name of the pilot's own route list when they give none. */
+const OwnRoutesWord = 'My routes';
 /** An event tour's first leg leaves at this time of day, UTC, before any shift. */
 const EventDepartureTime = '07:00:00Z';
 
@@ -2193,8 +3691,49 @@ export interface SeriesView {
   readonly tours: readonly SeriesTourView[];
 }
 
+/** An airline tour before it is saved (plan, section 22.1). */
+export interface AirlineTourPlan {
+  readonly stops: readonly AirlineChainStop[];
+  readonly stages: readonly GrandStagePlan[];
+  /** Airline routes flown. */
+  readonly routes: number;
+  /** Positioning legs, connecting stops included. */
+  readonly positioning: number;
+  /** Positioning legs no connecting stops bridged. */
+  readonly jumps: number;
+  /** Routes left out: an airport not in the database. */
+  readonly unknown: readonly (readonly [string, string])[];
+  /** Out-and-backs: routes left out because they do not touch the hub. */
+  readonly skipped: readonly (readonly [string, string])[];
+  readonly legs: number;
+  readonly distanceNm: number;
+  /** At the class's cruise speed, without taxi or climb. */
+  readonly flightMinutes: number;
+  /** Flown as the airline's fleet: the routes and parts of each aircraft. */
+  readonly fleet?: readonly AirlineFleetPart[];
+}
+
+export interface AirlineFleetPart {
+  readonly aircraftClass: AircraftClassId;
+  readonly routes: number;
+  readonly parts: number;
+}
+
+export interface AirlineTourPreview extends AirlineTourPlan, WithProvenance {
+  readonly airline: { readonly code: string; readonly name: string };
+}
+
 export interface GrandTourPreview extends GrandTourPlan, WithProvenance {
   readonly request: GrandTourRequest;
+}
+
+/** Legs of these tours flown to their destination (a diversion did not fly the route). */
+function stageRoutes(tours: readonly Tour[]): [string, string][] {
+  return tours.flatMap((tour) =>
+    tour.progress.legs
+      .filter((leg) => leg.outcome === LegOutcome.completed)
+      .map((leg): [string, string] => [leg.from, leg.to]),
+  );
 }
 
 /** The stored request: defaults filled in, codes in upper case. */
@@ -2217,4 +3756,59 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     allowClosed: input.allowClosed,
     allowMilitary: input.allowMilitary,
   };
+}
+
+/** What importing a timetable gives back. */
+export interface TimetableImport {
+  readonly timetable: Timetable;
+  readonly saved: boolean;
+  /** Lines to look at again with the pilot. */
+  readonly findings: readonly TimetableFinding[];
+  /** The airport pairs, for plan_airline_tour. */
+  readonly routes: readonly [string, string][];
+  /** The source line for plan_airline_tour. */
+  readonly source: string;
+}
+
+export interface TimetableSummary {
+  readonly id: string;
+  readonly title: string;
+  readonly validFrom: string | null;
+  readonly validTo: string | null;
+  readonly lines: number;
+  readonly routes: number;
+  readonly updatedAt: string;
+}
+
+/**
+ * The waypoints of the legs of a new route: those of the tour's leg between
+ * the same two airports, each old leg used once (a loop flown twice keeps
+ * both its ways).
+ */
+function keptPaths(
+  legs: readonly {
+    readonly from: string;
+    readonly to: string;
+    readonly waypoints: readonly GeoPoint[];
+  }[],
+  route: readonly string[],
+): (readonly GeoPoint[] | undefined)[] {
+  const byPair = new Map<string, (readonly GeoPoint[])[]>();
+  for (const leg of legs) {
+    const key = `${leg.from}>${leg.to}`;
+    byPair.set(key, [...(byPair.get(key) ?? []), leg.waypoints]);
+  }
+  return route.slice(1).map((to, index) => byPair.get(`${route[index] ?? ''}>${to}`)?.shift());
+}
+
+/**
+ * Where an airline comes when the list is browsed: those already opened,
+ * then airlines with both codes (the ones that fly), then the rest
+ * (reservation systems and the like, with an IATA code alone).
+ */
+function browseRank(airline: Airline, kept: ReadonlySet<string>): number {
+  if (kept.has(airline.code)) return AirlineBrowseRank.opened;
+  return airline.icao !== '' && airline.iata !== ''
+    ? AirlineBrowseRank.flying
+    : AirlineBrowseRank.other;
 }

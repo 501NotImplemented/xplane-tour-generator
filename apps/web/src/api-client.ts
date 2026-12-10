@@ -28,6 +28,16 @@ import {
   type CatalogView,
   type Sight,
   type SourceSettings,
+  type PathSettings,
+  type CompanionStatus,
+  type TafReports,
+  type PilotStatisticsResponse,
+  type AircraftPerformance,
+  type AircraftProfile,
+  type Timetable,
+  type TimetableFinding,
+  type RequiredPerformance,
+  type FerryPlanView,
   type ScoreWeights,
   type HybridPreview,
   type HybridSection,
@@ -50,6 +60,7 @@ import {
   type LegStartsResponse,
   type LoadLegResponse,
   type PilotHistory,
+  type LogbookEntry,
   type RecorderStatus,
   type Tour,
   type TourEdit,
@@ -72,6 +83,9 @@ import {
   type SeriesTemplate,
   type TourStatus,
   type CatalogEvent,
+  type Airline,
+  type AirlineRoute,
+  type AircraftClassId,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -79,6 +93,9 @@ const TokenStorageKey = 'xtour.sessionToken';
 /** The server's answer to a missing or wrong session token. */
 const HttpForbidden = 403;
 const HttpNotFound = 404;
+
+/** What a tour checks its runways against: Little Navmap's open aircraft, a profile, or nothing. */
+export type AircraftPerformanceChoice = 'littleNavmap' | { readonly profileId: string } | null;
 
 export function captureSessionToken(): void {
   const fragment = new URLSearchParams(window.location.hash.slice(1));
@@ -119,6 +136,41 @@ export async function expectOk(response: Response): Promise<Response> {
   return response;
 }
 
+/** Where airline routes come from (TourApi's AirlineSourceInfo). */
+export interface AirlineSource {
+  readonly name: string;
+  readonly site: string;
+  readonly license: string;
+  readonly caveat: string;
+  /** OpenFlights' historic routes (2014). */
+  readonly historic: boolean;
+}
+
+export interface AirlineSearch {
+  readonly fetchedAt: string | null;
+  readonly source: AirlineSource;
+  /** How many the search found; a page of them is listed. */
+  readonly total: number;
+  readonly airlines: ListedAirline[];
+}
+
+/** An airline in the list: base and routes once its routes were downloaded. */
+export interface ListedAirline extends Airline {
+  readonly base?: string;
+  readonly routes?: number;
+}
+
+export interface AirlineNetwork {
+  readonly airline: Airline;
+  readonly fetchedAt: string;
+  readonly source: AirlineSource;
+  readonly hubs: string[];
+  readonly hubsOnly: boolean;
+  readonly allRoutes: number;
+  readonly routes: AirlineRoute[];
+  readonly airports: { ident: string; name: string; latitude: number; longitude: number }[];
+}
+
 /** An own event as the server takes it (AddEventInput). */
 export interface OwnEventBody {
   readonly name: string;
@@ -126,6 +178,17 @@ export interface OwnEventBody {
   readonly startDate?: string;
   readonly endDate?: string;
   readonly url?: string;
+}
+
+/** What the ferry planner asks for (POST /api/ferry/plan). */
+export interface FerryRequest {
+  readonly departure: string;
+  readonly destination: string;
+  readonly profileId: string;
+  readonly aircraftClass: AircraftClassId;
+  readonly reserveMinutes?: number;
+  readonly reservePercent?: number;
+  readonly crewDayHours?: number;
 }
 
 export async function send<T>(method: string, path: string, body?: unknown): Promise<T> {
@@ -183,13 +246,98 @@ export interface SeriesView {
   }[];
 }
 
+/** An airline tour to plan (TourApi.createAirlineTour). */
+export interface AirlineTourBody {
+  /** Absent: the pilot's own route list. */
+  readonly code?: string;
+  readonly historic?: boolean;
+  readonly style?: 'chain' | 'out-and-back';
+  /** Absent: each route with the aircraft the airline would fly it with. */
+  readonly aircraftClass?: AircraftClassId;
+  readonly routes: readonly (readonly [string, string])[];
+  readonly start?: string;
+  readonly partLegs: number;
+  readonly name?: string;
+  /** Where the routes come from (a timetable). */
+  readonly source?: string;
+  /** A saved timetable: its legs leave on the days and at the times printed. */
+  readonly timetableId?: string;
+}
+
+/** A timetable as the pilot edits it: the record without its id and dates. */
+export type TimetableDraft = Omit<
+  Timetable,
+  'format' | 'formatVersion' | 'id' | 'createdAt' | 'updatedAt'
+> & { readonly id?: string };
+
+/** What checking (and saving) a timetable gives back (TourApi.importTimetable). */
+export interface TimetableCheck {
+  readonly timetable: Timetable;
+  readonly saved: boolean;
+  readonly findings: readonly TimetableFinding[];
+  readonly routes: readonly [string, string][];
+  readonly source: string;
+}
+
+export interface TimetableSummary {
+  readonly id: string;
+  readonly title: string;
+  readonly validFrom: string | null;
+  readonly validTo: string | null;
+  readonly lines: number;
+  readonly routes: number;
+  readonly updatedAt: string;
+}
+
+/** What an airline tour would be (TourApi.previewAirlineTour). */
+export interface AirlineTourPreview {
+  readonly airline: { readonly code: string; readonly name: string };
+  readonly stops: readonly { readonly ident: string; readonly positioning: boolean }[];
+  readonly stages: readonly unknown[];
+  readonly routes: number;
+  readonly positioning: number;
+  readonly jumps: number;
+  readonly unknown: readonly (readonly [string, string])[];
+  readonly skipped: readonly (readonly [string, string])[];
+  readonly legs: number;
+  readonly distanceNm: number;
+  readonly flightMinutes: number;
+  /** Flown as the airline's fleet: routes and parts of each aircraft. */
+  readonly fleet?: readonly {
+    readonly aircraftClass: AircraftClassId;
+    readonly routes: number;
+    readonly parts: number;
+  }[];
+}
+
 export interface GrandTourSummary {
   readonly id: string;
   readonly name: string;
   readonly countries: readonly string[];
+  /** An airline tour: the airline's name. */
+  readonly airline?: string;
   readonly targets: number;
   readonly stages: number;
   readonly updatedAt: string;
+  /** A route someone else laid out: where it comes from. */
+  readonly authored?: string;
+  /** Made from a series template: the series' id. */
+  readonly series?: string;
+  /** The first stage with a cover or a photo: the card's picture. */
+  readonly pictureTour?: {
+    readonly id: string;
+    readonly cover?: TourSummary['cover'];
+    readonly picture?: TourSummary['picture'];
+  };
+  /** The airports in flying order, every stage's. */
+  readonly route: readonly string[];
+  readonly legs: number;
+  readonly legsFlown: number;
+  readonly totalNm: number;
+  readonly aircraftClass?: AircraftClassId;
+  /** Countries of the stops, in flying order. */
+  readonly stopCountries: readonly string[];
+  readonly stagesDone: number;
 }
 
 export interface TourListing {
@@ -229,6 +377,10 @@ export interface TourChanges {
   readonly rules?: TourRules;
   /** A tour made by a series, looked over by its author. */
   readonly reviewed?: true;
+  /** The aircraft class the tour is flown in. */
+  readonly aircraftClass?: AircraftClassId;
+  /** 'littleNavmap': take the aircraft Little Navmap has open; null: stop checking runways. */
+  readonly aircraftPerformance?: AircraftPerformanceChoice;
   /** Rules and waypoints of single legs. */
   readonly legs?: readonly {
     readonly index: number;
@@ -371,6 +523,24 @@ export const api = {
       )
     ).json() as Promise<ScoreWeightSettings>,
 
+  /** Where the logbook and the aircraft profiles are read from. */
+  pathSettings: (): Promise<PathSettings> => send('GET', ApiPath.settingsPaths),
+
+  /** The Windows dialog, shown by the app; null: closed without a pick. */
+  pickPath: (request: {
+    kind: 'file' | 'folder';
+    title: string;
+    initial: string | null;
+    filter?: string;
+  }): Promise<{ path: string | null }> => send('POST', ApiPath.settingsPickPath, request),
+
+  setPaths: (paths: {
+    logbook: string | null;
+    aircraftProfiles: string | null;
+    /** Absent: unchanged. */
+    xplane?: string | null;
+  }): Promise<PathSettings> => send('PUT', ApiPath.settingsPaths, paths),
+
   /** Which outside sources are set up. */
   sourceSettings: async (): Promise<SourceSettings> =>
     (await expectOk(await fetch(ApiPath.settingsSources))).json() as Promise<SourceSettings>,
@@ -387,6 +557,43 @@ export const api = {
       )
     ).json() as Promise<SourceSettings>,
 
+  /** The airports' TAFs for the weather check (null: none near). */
+  tafs: async (idents: readonly string[]): Promise<TafReports> =>
+    (
+      await expectOk(
+        await fetch(`${ApiPath.taf}?${new URLSearchParams({ idents: idents.join(',') })}`),
+      )
+    ).json() as Promise<TafReports>,
+
+  /** The second-screen companion. */
+  companion: async (): Promise<CompanionStatus> =>
+    (await expectOk(await fetch(ApiPath.companion))).json() as Promise<CompanionStatus>,
+
+  setCompanionEnabled: async (enabled: boolean): Promise<CompanionStatus> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.companion, {
+          method: 'PUT',
+          headers: writeHeaders(),
+          body: JSON.stringify({ enabled }),
+        }),
+      )
+    ).json() as Promise<CompanionStatus>,
+
+  newCompanionCode: async (): Promise<CompanionStatus> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.companionCode, { method: 'POST', headers: writeHeaders() }),
+      )
+    ).json() as Promise<CompanionStatus>,
+
+  forgetCompanionDevices: async (): Promise<CompanionStatus> =>
+    (
+      await expectOk(
+        await fetch(ApiPath.companionForget, { method: 'POST', headers: writeHeaders() }),
+      )
+    ).json() as Promise<CompanionStatus>,
+
   countries: async (): Promise<CountrySummary[]> =>
     (await expectOk(await fetch(ApiPath.countries))).json() as Promise<CountrySummary[]>,
 
@@ -394,8 +601,9 @@ export const api = {
     query: string,
     filters: AirportSearchFilters,
     signal?: AbortSignal,
+    limit?: number,
   ): Promise<AirportSummary[]> => {
-    const url = airportSearchUrl(query, filters);
+    const url = airportSearchUrl(query, filters, limit);
     const init: RequestInit = signal === undefined ? {} : { signal };
     return (await expectOk(await fetch(url, init))).json() as Promise<AirportSummary[]>;
   },
@@ -581,6 +789,24 @@ export const api = {
     failed: { base: string; reason: string }[];
   }> => send('POST', ApiPath.flyIn, { bases, request }),
 
+  // Airline routes (plan, section 22.1).
+  airlines: async (query: string, historic = false): Promise<AirlineSearch> =>
+    send('GET', `${ApiPath.airlines}?query=${encodeURIComponent(query)}&historic=${historic}`),
+  refreshAirlines: async (historic = false): Promise<AirlineSearch> =>
+    send('POST', ApiPath.airlinesRefresh, { historic }),
+  airlineNetwork: async (request: {
+    code: string;
+    /** Absent: each route with the aircraft the airline would fly it with. */
+    aircraftClass?: AircraftClassId;
+    hubsOnly: boolean;
+    refresh?: boolean;
+    historic?: boolean;
+  }): Promise<AirlineNetwork> => send('POST', ApiPath.airlineNetwork, request),
+  airlineTourPreview: async (request: AirlineTourBody): Promise<AirlineTourPreview> =>
+    send('POST', ApiPath.airlineTourPreview, request),
+  createAirlineTour: async (request: AirlineTourBody): Promise<GrandTourView> =>
+    send('POST', ApiPath.airlineTour, request),
+
   // Tour series (plan, section 13).
   previewSeries: async (template: SeriesTemplateBody, count: number): Promise<SeriesPreview> =>
     send('POST', ApiPath.seriesPreview, { ...template, count }),
@@ -713,6 +939,44 @@ export const api = {
     (await expectOk(await fetch(flightPath(id)))).json() as Promise<FlightRecord>,
 
   /** Visited airports and the last landing (X-Plane's logbook and the recorder). */
+  pilotStatistics: async (): Promise<PilotStatisticsResponse> =>
+    (
+      await expectOk(await fetch(ApiPath.pilotStatistics))
+    ).json() as Promise<PilotStatisticsResponse>,
+
+  /** The pilot's aircraft performance profiles, each with what a ferry plan still needs. */
+  aircraftProfiles: (): Promise<{
+    profiles: (AircraftProfile & { missing: RequiredPerformance[] })[];
+    unreadable: number;
+  }> => send('GET', ApiPath.aircraftProfiles),
+  saveAircraftProfile: (request: {
+    id?: string;
+    profile: AircraftPerformance;
+  }): Promise<AircraftProfile> => send('POST', ApiPath.aircraftProfiles, request),
+  importLnmPerf: (request: { fileName: string; text: string }): Promise<AircraftProfile> =>
+    send('POST', ApiPath.aircraftProfileImport, request),
+  removeAircraftProfile: (id: string): Promise<unknown> =>
+    send('DELETE', ApiPath.aircraftProfile.replace(':id', encodeURIComponent(id))),
+
+  /** The pilot's timetables read from pictures, newest first. */
+  timetables: async (): Promise<readonly TimetableSummary[]> =>
+    (await send<{ timetables: TimetableSummary[] }>('GET', ApiPath.timetables)).timetables,
+  timetable: (id: string): Promise<Timetable> =>
+    send('GET', ApiPath.timetable.replace(':id', encodeURIComponent(id))),
+  /** Checks the lines against the airports; saves them with `save`. */
+  checkTimetable: (draft: TimetableDraft, save: boolean): Promise<TimetableCheck> =>
+    send('POST', ApiPath.timetables, { ...draft, save }),
+
+  /** A ferry flight plan with its briefing (nothing saved). */
+  planFerry: (request: FerryRequest): Promise<FerryPlanView> =>
+    send('POST', ApiPath.ferryPlan, request),
+  /** Plans the ferry again and saves it as a one-way tour. */
+  saveFerry: async (request: FerryRequest & { name?: string }): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', ApiPath.ferrySave, request)).tour,
+
+  /** X-Plane's logbook lines, newest first. */
+  pilotLogbook: (): Promise<{ entries: LogbookEntry[] }> => send('GET', ApiPath.pilotLogbook),
+
   pilotHistory: async (): Promise<PilotHistory> =>
     (await expectOk(await fetch(ApiPath.pilotHistory))).json() as Promise<PilotHistory>,
 

@@ -4,7 +4,7 @@
  * saves the rest, each an ordinary tour of the library. A saved series
  * keeps its template, so more tours can be made later.
  */
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { customsHint } from './generator-form';
 import {
@@ -135,7 +135,17 @@ export function SeriesCard({
   onOpenTour,
   onToursChanged,
   refreshedAt,
+  embedded,
 }: {
+  /**
+   * Inside a grand tour: no list of its own. With `openId`, the series'
+   * tools for that grand tour; without, the form for a new series.
+   * `onChanged` follows each save, with the series' id.
+   */
+  readonly embedded?: {
+    readonly openId?: string | undefined;
+    readonly onChanged: (seriesId: string) => void;
+  };
   readonly onShow: (route: DrawnRoute | undefined) => void;
   readonly onOpenTour: (id: string) => void;
   /** Saving makes tours; the tours list reloads. */
@@ -156,12 +166,25 @@ export function SeriesCard({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
 
+  const openId = embedded?.openId;
   const reload = useCallback(async () => {
+    if (embedded !== undefined) return;
     setList((await api.seriesList()).series);
-  }, []);
+  }, [embedded]);
   useEffect(() => {
     void reload().catch(() => undefined);
   }, [reload]);
+  useEffect(() => {
+    if (openId === undefined) return;
+    void api.series(openId).then(
+      (view) => {
+        setOpened(view);
+        setMore(undefined);
+      },
+      () => setOpened(undefined),
+    );
+  }, [openId]);
+  const changed = (seriesId: string) => embedded?.onChanged(seriesId);
 
   const update = (change: Partial<SeriesForm>) => {
     setForm((current) => ({ ...current, ...change }));
@@ -189,9 +212,13 @@ export function SeriesCard({
   const hub = form.topology === RouteTopology.hubAndSpoke;
 
   return (
-    <section className="card series">
-      <h2>{t(CommonKey.seriesTitle)}</h2>
-      <p className="muted">{t(CommonKey.seriesIntro)}</p>
+    <Wrapper embedded={embedded !== undefined}>
+      {embedded === undefined && (
+        <>
+          <h2>{t(CommonKey.seriesTitle)}</h2>
+          <p className="muted">{t(CommonKey.seriesIntro)}</p>
+        </>
+      )}
 
       {list.length > 0 && (
         <ul className="grand-list">
@@ -213,9 +240,9 @@ export function SeriesCard({
         </ul>
       )}
 
-      {opened !== undefined && (
-        <div className="grand-progress">
-          <h3>{opened.series.name}</h3>
+      {opened !== undefined && (embedded === undefined || openId !== undefined) && (
+        <div className={embedded === undefined ? 'grand-progress' : 'series-tools'}>
+          {embedded === undefined && <h3>{opened.series.name}</h3>}
           <ol className="series-tours">
             {opened.tours.map((tour) => (
               <li key={tour.tourId} value={tour.index + 1}>
@@ -282,26 +309,28 @@ export function SeriesCard({
             >
               {t(CommonKey.seriesMore)}
             </button>{' '}
-            <button
-              type="button"
-              className="danger"
-              disabled={busy}
-              onClick={() =>
-                void run(async () => {
-                  const ok = await confirm({
-                    message: t(CommonKey.seriesDeleteConfirm, { name: opened.series.name }),
-                    action: t(CommonKey.seriesDelete),
-                    danger: true,
-                  });
-                  if (!ok) return;
-                  await api.removeSeries(opened.series.id);
-                  open(undefined);
-                  await reload();
-                })
-              }
-            >
-              {t(CommonKey.seriesDelete)}
-            </button>
+            {embedded === undefined && (
+              <button
+                type="button"
+                className="danger"
+                disabled={busy}
+                onClick={() =>
+                  void run(async () => {
+                    const ok = await confirm({
+                      message: t(CommonKey.seriesDeleteConfirm, { name: opened.series.name }),
+                      action: t(CommonKey.seriesDelete),
+                      danger: true,
+                    });
+                    if (!ok) return;
+                    await api.removeSeries(opened.series.id);
+                    open(undefined);
+                    await reload();
+                  })
+                }
+              >
+                {t(CommonKey.seriesDelete)}
+              </button>
+            )}
           </p>
           <p className="series-rules">
             <label title={t(CommonKey.seriesRulesHint)}>
@@ -361,6 +390,7 @@ export function SeriesCard({
                   setRulesFrom('');
                   setLegFrom('');
                   onToursChanged();
+                  changed(opened.series.id);
                 })
               }
             >
@@ -398,6 +428,7 @@ export function SeriesCard({
                   );
                   open(view);
                   onToursChanged();
+                  changed(view.series.id);
                   await reload();
                 })
               }
@@ -406,225 +437,245 @@ export function SeriesCard({
         </div>
       )}
 
-      <details className="grand-new" open={list.length === 0}>
-        <summary>{t(CommonKey.seriesNew)}</summary>
-        <form
-          className="grand-form"
-          onSubmit={(event) => {
-            event.preventDefault();
-            const template = templateOf(form);
-            if (template === undefined) {
-              setError(t(CommonKey.seriesNeedArea));
-              return;
-            }
-            void run(async () => {
-              const next = await api.previewSeries(template, form.count);
-              setPreview(next);
-              onShow(
-                next.entries.find((entry) => entry.candidate !== null)?.candidate ?? undefined,
-              );
-            });
-          }}
-        >
-          <label className="wide">
-            {t(CommonKey.seriesPreset)}{' '}
-            <select
-              value=""
-              onChange={(event) => {
-                const preset = SeriesPresets.find((item) => item.id === event.target.value);
-                if (preset !== undefined)
-                  update(presetForm(preset, t(`series.presets.${preset.id}`)));
-              }}
-            >
-              <option value="">—</option>
-              {SeriesPresets.map((preset) => (
-                <option key={preset.id} value={preset.id}>
-                  {t(`series.presets.${preset.id}`)}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label className="wide">
-            {t(CommonKey.seriesName)}{' '}
-            <input
-              required
-              value={form.name}
-              maxLength={SeriesLimit.maxNameLength}
-              placeholder={t(CommonKey.seriesNamePlaceholder)}
-              onChange={(event) => update({ name: event.target.value })}
+      {openId === undefined && (
+        <details className="grand-new" open={list.length === 0 || embedded !== undefined}>
+          {embedded === undefined && <summary>{t(CommonKey.seriesNew)}</summary>}
+          <form
+            className="grand-form"
+            onSubmit={(event) => {
+              event.preventDefault();
+              const template = templateOf(form);
+              if (template === undefined) {
+                setError(t(CommonKey.seriesNeedArea));
+                return;
+              }
+              void run(async () => {
+                const next = await api.previewSeries(template, form.count);
+                setPreview(next);
+                onShow(
+                  next.entries.find((entry) => entry.candidate !== null)?.candidate ?? undefined,
+                );
+              });
+            }}
+          >
+            <label className="wide">
+              {t(CommonKey.seriesPreset)}{' '}
+              <select
+                value=""
+                onChange={(event) => {
+                  const preset = SeriesPresets.find((item) => item.id === event.target.value);
+                  if (preset !== undefined)
+                    update(presetForm(preset, t(`series.presets.${preset.id}`)));
+                }}
+              >
+                <option value="">—</option>
+                {SeriesPresets.map((preset) => (
+                  <option key={preset.id} value={preset.id}>
+                    {t(`series.presets.${preset.id}`)}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="wide">
+              {t(CommonKey.seriesName)}{' '}
+              <input
+                required
+                value={form.name}
+                maxLength={SeriesLimit.maxNameLength}
+                placeholder={t(CommonKey.seriesNamePlaceholder)}
+                onChange={(event) => update({ name: event.target.value })}
+              />
+            </label>
+            <label>
+              {t(CommonKey.seriesCountry)}{' '}
+              <select
+                value={form.country}
+                onChange={(event) => update({ country: event.target.value })}
+              >
+                <option value="">—</option>
+                {countries.map((country) => (
+                  <option key={country.code} value={country.code}>
+                    {country.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <AircraftClassSelect
+              value={form.aircraftClass}
+              onChange={(id) => update({ aircraftClass: id })}
             />
-          </label>
-          <label>
-            {t(CommonKey.seriesCountry)}{' '}
-            <select
-              value={form.country}
-              onChange={(event) => update({ country: event.target.value })}
-            >
-              <option value="">—</option>
-              {countries.map((country) => (
-                <option key={country.code} value={country.code}>
-                  {country.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <AircraftClassSelect
-            value={form.aircraftClass}
-            onChange={(id) => update({ aircraftClass: id })}
-          />
-          <label title={t(CommonKey.seriesBaseHint)}>
-            {t(CommonKey.seriesBase)}{' '}
-            <input
-              className="ident"
-              value={form.base}
-              placeholder="PAMR"
-              onChange={(event) => update({ base: event.target.value })}
-            />
-          </label>
-          <label title={t(CommonKey.seriesBaseHint)}>
-            {t(CommonKey.seriesRadius)}{' '}
-            <input
-              type="number"
-              min={1}
-              max={SeriesLimit.maxRadiusNm}
-              value={form.radiusNm}
-              onChange={(event) => update({ radiusNm: event.target.value })}
-            />
-          </label>
-          <label className="wide" title={t(CommonKey.seriesDeparturesHint)}>
-            {t(CommonKey.seriesDepartures)}{' '}
-            <input
-              value={form.departures}
-              placeholder="UKLL UKLI"
-              onChange={(event) => update({ departures: event.target.value })}
-            />
-          </label>
-          <label>
-            {t(CommonKey.generatorTopology)}{' '}
-            <select
-              value={form.topology}
-              onChange={(event) => update({ topology: event.target.value as RouteTopology })}
-            >
-              <option value={RouteTopology.radialLoop}>
-                {t(CommonKey.generatorTopologyRadialLoop)}
-              </option>
-              <option value={RouteTopology.pointToPoint}>
-                {t(CommonKey.generatorTopologyPointToPoint)}
-              </option>
-              <option value={RouteTopology.hubAndSpoke}>{t(CommonKey.generatorTopologyHub)}</option>
-            </select>
-          </label>
-          <label>
-            {t(hub ? CommonKey.generatorSpokes : CommonKey.generatorStops)}{' '}
-            <input
-              type="number"
-              min={hub ? 1 : 0}
-              max={hub ? GeneratorLimit.maxSpokes : GeneratorLimit.maxStops}
-              value={form.stops}
-              onChange={(event) => update({ stops: Number(event.target.value) })}
-            />
-          </label>
-          {hub && (
-            <label title={t(CommonKey.generatorSpokeStopsHint)}>
-              {t(CommonKey.generatorSpokeStops)}{' '}
+            <label title={t(CommonKey.seriesBaseHint)}>
+              {t(CommonKey.seriesBase)}{' '}
+              <input
+                className="ident"
+                value={form.base}
+                placeholder="PAMR"
+                onChange={(event) => update({ base: event.target.value })}
+              />
+            </label>
+            <label title={t(CommonKey.seriesBaseHint)}>
+              {t(CommonKey.seriesRadius)}{' '}
               <input
                 type="number"
                 min={1}
-                max={GeneratorLimit.maxSpokeStops}
-                value={form.spokeStops}
-                onChange={(event) => update({ spokeStops: Number(event.target.value) })}
+                max={SeriesLimit.maxRadiusNm}
+                value={form.radiusNm}
+                onChange={(event) => update({ radiusNm: event.target.value })}
               />
             </label>
-          )}
-          <label>
-            {t(CommonKey.seriesSurface)}{' '}
-            <select
-              value={form.surface}
-              onChange={(event) => update({ surface: event.target.value as StopSurface | '' })}
-            >
-              <option value="">{t(CommonKey.seriesSurfaceAny)}</option>
-              {Object.values(StopSurface).map((surface) => (
-                <option key={surface} value={surface}>
-                  {t(SurfaceKeys[surface])}
+            <label className="wide" title={t(CommonKey.seriesDeparturesHint)}>
+              {t(CommonKey.seriesDepartures)}{' '}
+              <input
+                value={form.departures}
+                placeholder="UKLL UKLI"
+                onChange={(event) => update({ departures: event.target.value })}
+              />
+            </label>
+            <label>
+              {t(CommonKey.generatorTopology)}{' '}
+              <select
+                value={form.topology}
+                onChange={(event) => update({ topology: event.target.value as RouteTopology })}
+              >
+                <option value={RouteTopology.radialLoop}>
+                  {t(CommonKey.generatorTopologyRadialLoop)}
                 </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            {t(CommonKey.seriesCount)}{' '}
-            <input
-              type="number"
-              min={SeriesLimit.minTours}
-              max={SeriesLimit.maxTours}
-              value={form.count}
-              onChange={(event) => update({ count: Number(event.target.value) })}
-            />
-          </label>
-          <label className="check">
-            <input
-              type="checkbox"
-              checked={form.distinctStops}
-              onChange={(event) => update({ distinctStops: event.target.checked })}
-            />{' '}
-            {t(CommonKey.seriesDistinct)}
-          </label>
-          <label className="check">
-            <input
-              type="checkbox"
-              checked={form.skipVisited}
-              onChange={(event) => update({ skipVisited: event.target.checked })}
-            />{' '}
-            {t(CommonKey.grandSkipVisited)}
-          </label>
-          <label className="check">
-            <input
-              type="checkbox"
-              checked={form.sceneryOnly}
-              onChange={(event) => update({ sceneryOnly: event.target.checked })}
-            />{' '}
-            {t(CommonKey.grandOnlyScenery)}
-          </label>
-          <label className="check" title={customsHint(t, i18n.language)}>
-            <input
-              type="checkbox"
-              checked={form.clearCustoms}
-              onChange={(event) => update({ clearCustoms: event.target.checked })}
-            />{' '}
-            {t(CommonKey.generatorClearCustoms)}
-          </label>
-          <p className="wide">
-            <button type="submit" disabled={busy}>
-              {t(CommonKey.seriesPreview)}
-            </button>
-          </p>
-        </form>
+                <option value={RouteTopology.pointToPoint}>
+                  {t(CommonKey.generatorTopologyPointToPoint)}
+                </option>
+                <option value={RouteTopology.hubAndSpoke}>
+                  {t(CommonKey.generatorTopologyHub)}
+                </option>
+              </select>
+            </label>
+            <label>
+              {t(hub ? CommonKey.generatorSpokes : CommonKey.generatorStops)}{' '}
+              <input
+                type="number"
+                min={hub ? 1 : 0}
+                max={hub ? GeneratorLimit.maxSpokes : GeneratorLimit.maxStops}
+                value={form.stops}
+                onChange={(event) => update({ stops: Number(event.target.value) })}
+              />
+            </label>
+            {hub && (
+              <label title={t(CommonKey.generatorSpokeStopsHint)}>
+                {t(CommonKey.generatorSpokeStops)}{' '}
+                <input
+                  type="number"
+                  min={1}
+                  max={GeneratorLimit.maxSpokeStops}
+                  value={form.spokeStops}
+                  onChange={(event) => update({ spokeStops: Number(event.target.value) })}
+                />
+              </label>
+            )}
+            <label>
+              {t(CommonKey.seriesSurface)}{' '}
+              <select
+                value={form.surface}
+                onChange={(event) => update({ surface: event.target.value as StopSurface | '' })}
+              >
+                <option value="">{t(CommonKey.seriesSurfaceAny)}</option>
+                {Object.values(StopSurface).map((surface) => (
+                  <option key={surface} value={surface}>
+                    {t(SurfaceKeys[surface])}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label>
+              {t(CommonKey.seriesCount)}{' '}
+              <input
+                type="number"
+                min={SeriesLimit.minTours}
+                max={SeriesLimit.maxTours}
+                value={form.count}
+                onChange={(event) => update({ count: Number(event.target.value) })}
+              />
+            </label>
+            <label className="check">
+              <input
+                type="checkbox"
+                checked={form.distinctStops}
+                onChange={(event) => update({ distinctStops: event.target.checked })}
+              />{' '}
+              {t(CommonKey.seriesDistinct)}
+            </label>
+            <label className="check">
+              <input
+                type="checkbox"
+                checked={form.skipVisited}
+                onChange={(event) => update({ skipVisited: event.target.checked })}
+              />{' '}
+              {t(CommonKey.grandSkipVisited)}
+            </label>
+            <label className="check">
+              <input
+                type="checkbox"
+                checked={form.sceneryOnly}
+                onChange={(event) => update({ sceneryOnly: event.target.checked })}
+              />{' '}
+              {t(CommonKey.grandOnlyScenery)}
+            </label>
+            <label className="check" title={customsHint(t, i18n.language)}>
+              <input
+                type="checkbox"
+                checked={form.clearCustoms}
+                onChange={(event) => update({ clearCustoms: event.target.checked })}
+              />{' '}
+              {t(CommonKey.generatorClearCustoms)}
+            </label>
+            <p className="wide">
+              <button type="submit" disabled={busy}>
+                {t(CommonKey.seriesPreview)}
+              </button>
+            </p>
+          </form>
 
-        {preview !== undefined && (
-          <SeriesEntries
-            key={preview.template.seed}
-            entries={preview.entries}
-            busy={busy}
-            onShow={onShow}
-            onSave={(indexes) =>
-              void run(async () => {
-                const view = await api.createSeries(
-                  preview.template,
-                  preview.entries.length,
-                  indexes,
-                );
-                setPreview(undefined);
-                setForm(EmptyForm);
-                open(view);
-                onToursChanged();
-                await reload();
-              })
-            }
-          />
-        )}
-      </details>
+          {preview !== undefined && (
+            <SeriesEntries
+              key={preview.template.seed}
+              entries={preview.entries}
+              busy={busy}
+              onShow={onShow}
+              onSave={(indexes) =>
+                void run(async () => {
+                  const view = await api.createSeries(
+                    preview.template,
+                    preview.entries.length,
+                    indexes,
+                  );
+                  setPreview(undefined);
+                  setForm(EmptyForm);
+                  open(view);
+                  onToursChanged();
+                  changed(view.series.id);
+                  await reload();
+                })
+              }
+            />
+          )}
+        </details>
+      )}
       {busy && <p className="muted">{t(CommonKey.seriesWorking)}</p>}
       {error !== undefined && <p className="error">{error}</p>}
-    </section>
+    </Wrapper>
+  );
+}
+
+/** Its own card in the Series section; a plain block inside a grand tour. */
+function Wrapper({
+  embedded,
+  children,
+}: {
+  readonly embedded: boolean;
+  readonly children: ReactNode;
+}) {
+  return embedded ? (
+    <div className="series-embedded">{children}</div>
+  ) : (
+    <section className="card series">{children}</section>
   );
 }
 

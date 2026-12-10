@@ -7,6 +7,7 @@
  */
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { WarningList } from './WarningList';
 import {
   AircraftClasses,
   CommonKey,
@@ -20,9 +21,12 @@ import {
   type PilotHistory,
   type Tour,
   type RouteCandidate,
+  type CandidateWeather,
   type TestPresetId,
 } from '@xtour/core';
-import { AircraftClassSelect } from './AircraftClassSelect';
+import { MyAircraftPicker } from './MyAircraftPicker';
+import { saveMyAircraft } from './my-aircraft';
+import { AirportPicker } from './AirportPicker';
 import { EventPicker } from './EventPicker';
 import { FlyInGroup } from './FlyInGroup';
 import { api } from './api-client';
@@ -45,7 +49,6 @@ import {
   toRequestBody,
   toSurpriseBody,
   withRequest,
-  warningText,
   withAircraftClass,
   withCatalogEvent,
   type GeneratorForm,
@@ -59,6 +62,7 @@ import { hybridCandidateCount, hybridRuns, runKey, withRun } from './hybrid-view
 import { LegTable } from './LegTable';
 import { formatUtc, tourDescription } from './route-description';
 import type { DrawnRoute } from './map/route-layers';
+import { WeatherCheckBar, WeatherLegs, WeatherSummary, useWeatherCheck } from './CandidateWeather';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
@@ -75,7 +79,10 @@ export function shownCandidate(
 export function GeneratorCard({
   onSelect,
   onSaved,
+  departure,
 }: {
+  /** An airport picked on the map to depart from; each new request fills the field. */
+  departure?: { readonly ident: string } | undefined;
   onSelect: (route: DrawnRoute | undefined) => void;
   onSaved: (tour: Tour) => void;
 }) {
@@ -89,7 +96,12 @@ export function GeneratorCard({
   const [chosen, setChosen] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
+  const weatherCheck = useWeatherCheck(result);
   const update = (change: Partial<GeneratorForm>): void => setForm({ ...form, ...change });
+
+  useEffect(() => {
+    if (departure !== undefined) setForm((current) => ({ ...current, departure: departure.ident }));
+  }, [departure]);
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
   const hub = form.topology === RouteTopology.hubAndSpoke;
 
@@ -196,9 +208,11 @@ export function GeneratorCard({
     setPreset(id);
     const chosen = TestPresets.find((item) => item.id === id);
     if (chosen === undefined) return;
-    const next = fromPreset(chosen);
-    setForm(next);
-    void generate(next);
+    // Fills the form only: the pilot looks it over and presses Generate.
+    const filled = fromPreset(chosen);
+    setForm(filled);
+    // The example's aircraft becomes the pilot's, so the field shows it.
+    saveMyAircraft({ profileId: null, aircraftClass: filled.aircraftClass });
   };
 
   const checkbox = (
@@ -212,13 +226,14 @@ export function GeneratorCard({
     label: CommonKey | { readonly text: string },
     hint?: CommonKey,
   ) => (
-    <label {...(hint === undefined ? {} : { title: t(hint) })}>
+    <label>
       <input
         type="checkbox"
         checked={form[key]}
         onChange={(event) => update({ [key]: event.target.checked })}
       />{' '}
       {typeof label === 'string' ? t(label) : label.text}
+      {hint !== undefined && <small className="field-hint">{t(hint)}</small>}
     </label>
   );
 
@@ -232,20 +247,6 @@ export function GeneratorCard({
           void generate();
         }}
       >
-        <label>
-          {t(CommonKey.generatorPreset)}{' '}
-          <select
-            value={preset}
-            onChange={(event) => choosePreset(event.target.value as TestPresetId | '')}
-          >
-            <option value="">{t(CommonKey.generatorPresetNone)}</option>
-            {TestPresets.map((item) => (
-              <option key={item.id} value={item.id}>
-                {t(PresetKeys[item.id])}
-              </option>
-            ))}
-          </select>
-        </label>
         <label>
           {t(CommonKey.generatorTopology)}{' '}
           <select
@@ -263,11 +264,10 @@ export function GeneratorCard({
         </label>
         <label>
           {t(CommonKey.generatorDeparture)}{' '}
-          <input
-            className="ident"
+          <AirportPicker
             value={form.departure}
             required
-            onChange={(event) => update({ departure: event.target.value })}
+            onChange={(departure) => update({ departure })}
           />
         </label>
         {lastLanding !== null && (
@@ -283,11 +283,10 @@ export function GeneratorCard({
         {pointToPoint && (
           <label>
             {t(CommonKey.generatorDestination)}{' '}
-            <input
-              className="ident"
+            <AirportPicker
               value={form.destination}
               required
-              onChange={(event) => update({ destination: event.target.value })}
+              onChange={(destination) => update({ destination })}
             />
           </label>
         )}
@@ -341,6 +340,14 @@ export function GeneratorCard({
                 onChange={(event) => update({ eventArrivalUrl: event.target.value })}
               />
             </label>
+            <label title={t(CommonKey.generatorEventAlternatesHint)}>
+              {t(CommonKey.generatorEventAlternates)}{' '}
+              <input
+                value={form.eventAlternates}
+                placeholder="KFLD KATW"
+                onChange={(event) => update({ eventAlternates: event.target.value })}
+              />
+            </label>
             <FlyInGroup form={form} />
           </details>
         )}
@@ -355,7 +362,7 @@ export function GeneratorCard({
           />
         </label>
         {hub && (
-          <label title={t(CommonKey.generatorSpokeStopsHint)}>
+          <label>
             {t(CommonKey.generatorSpokeStops)}{' '}
             <input
               type="number"
@@ -364,92 +371,117 @@ export function GeneratorCard({
               value={form.spokeStops}
               onChange={(event) => update({ spokeStops: Number(event.target.value) })}
             />
+            <small className="field-hint">{t(CommonKey.generatorSpokeStopsHint)}</small>
           </label>
         )}
-        <AircraftClassSelect
-          value={form.aircraftClass}
-          onChange={(id) => setForm(withAircraftClass(form, id))}
+        <MyAircraftPicker
+          onResolved={(resolved) =>
+            setForm((current) =>
+              current.aircraftClass === resolved.aircraftClass
+                ? current
+                : withAircraftClass(current, resolved.aircraftClass),
+            )
+          }
         />
-        <label title={t(CommonKey.generatorPlannedAtHint)}>
-          {t(CommonKey.generatorPlannedAt)}{' '}
-          <input
-            type="datetime-local"
-            value={form.plannedAt}
-            onChange={(event) => update({ plannedAt: event.target.value })}
-          />
-        </label>
-        <label>
-          {t(CommonKey.generatorMaxTotal)}{' '}
-          <input
-            className="distance"
-            type="number"
-            min={1}
-            value={form.maxTotalNm}
-            onChange={(event) => update({ maxTotalNm: event.target.value })}
-          />
-        </label>
-        {!pointToPoint && (
+        <details className="generator-more">
+          <summary>{t(CommonKey.generatorMore)}</summary>
           <label>
-            {t(CommonKey.generatorMaxRadius)}{' '}
+            {t(CommonKey.generatorPlannedAt)}{' '}
+            <input
+              type="datetime-local"
+              value={form.plannedAt}
+              onChange={(event) => update({ plannedAt: event.target.value })}
+            />
+            <small className="field-hint">{t(CommonKey.generatorPlannedAtHint)}</small>
+          </label>
+          <label>
+            {t(CommonKey.generatorPreset)}{' '}
+            <select
+              value={preset}
+              onChange={(event) => choosePreset(event.target.value as TestPresetId | '')}
+            >
+              <option value="">{t(CommonKey.generatorPresetNone)}</option>
+              {TestPresets.map((item) => (
+                <option key={item.id} value={item.id}>
+                  {t(PresetKeys[item.id])}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            {t(CommonKey.generatorMaxTotal)}{' '}
             <input
               className="distance"
               type="number"
               min={1}
-              value={form.maxRadiusNm}
-              onChange={(event) => update({ maxRadiusNm: event.target.value })}
+              value={form.maxTotalNm}
+              onChange={(event) => update({ maxTotalNm: event.target.value })}
             />
           </label>
-        )}
-        <label className="seed-field">
-          {t(CommonKey.generatorSeed)}{' '}
-          <input
-            value={form.seed}
-            aria-describedby="seed-hint"
-            onChange={(event) => update({ seed: event.target.value })}
-          />
-          <small id="seed-hint" className="field-hint">
-            {t(CommonKey.generatorSeedHint)}
-          </small>
-        </label>
-        {checkbox('avoidHubs', CommonKey.generatorAvoidHubs)}
-        {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
-        {checkbox('allowMilitary', CommonKey.generatorAllowMilitary)}
-        {checkbox('sameCountry', CommonKey.generatorSameCountry)}
-        <label title={customsHint(t, i18n.language)}>
-          <input
-            type="checkbox"
-            checked={form.clearCustoms}
-            onChange={(event) => update({ clearCustoms: event.target.checked })}
-          />{' '}
-          {t(CommonKey.generatorClearCustoms)}
-        </label>
-        {checkbox(
-          'avoidVisited',
-          CommonKey.generatorAvoidVisited,
-          CommonKey.generatorAvoidVisitedHint,
-        )}
-        {PersonalFeatures &&
-          checkbox('preferPersonal', { text: personalText('preferUa', i18n.language) })}
-        {PersonalFeatures && form.preferPersonal && uaSource !== undefined && (
-          <div className="ua-source">
-            <p className={uaSource.problem === null ? 'muted' : 'warning-text'}>
-              {ukrainianAirfieldsText(uaSource, i18n.language)}
-            </p>
-            {(uaSource.repository === null || uaSource.problem !== null) && (
-              <span className="ua-folder">
-                <input
-                  aria-label={personalText('uaFolder', i18n.language)}
-                  placeholder={personalText('uaFolder', i18n.language)}
-                  value={uaFolder}
-                  onChange={(event) => setUaFolder(event.target.value)}
-                />{' '}
-                <button type="button" onClick={() => void saveUaFolder()}>
-                  {personalText('uaSave', i18n.language)}
-                </button>
-              </span>
-            )}
-          </div>
-        )}
+          {!pointToPoint && (
+            <label>
+              {t(CommonKey.generatorMaxRadius)}{' '}
+              <input
+                className="distance"
+                type="number"
+                min={1}
+                value={form.maxRadiusNm}
+                onChange={(event) => update({ maxRadiusNm: event.target.value })}
+              />
+            </label>
+          )}
+          <label className="seed-field">
+            {t(CommonKey.generatorSeed)}{' '}
+            <input
+              value={form.seed}
+              aria-describedby="seed-hint"
+              onChange={(event) => update({ seed: event.target.value })}
+            />
+            <small id="seed-hint" className="field-hint">
+              {t(CommonKey.generatorSeedHint)}
+            </small>
+          </label>
+          {checkbox('avoidHubs', CommonKey.generatorAvoidHubs)}
+          {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
+          {checkbox('allowMilitary', CommonKey.generatorAllowMilitary)}
+          {checkbox('sameCountry', CommonKey.generatorSameCountry)}
+          <label>
+            <input
+              type="checkbox"
+              checked={form.clearCustoms}
+              onChange={(event) => update({ clearCustoms: event.target.checked })}
+            />{' '}
+            {t(CommonKey.generatorClearCustoms)}
+            <small className="field-hint">{customsHint(t, i18n.language)}</small>
+          </label>
+          {checkbox(
+            'avoidVisited',
+            CommonKey.generatorAvoidVisited,
+            CommonKey.generatorAvoidVisitedHint,
+          )}
+          {PersonalFeatures &&
+            checkbox('preferPersonal', { text: personalText('preferUa', i18n.language) })}
+          {PersonalFeatures && form.preferPersonal && uaSource !== undefined && (
+            <div className="ua-source">
+              <p className={uaSource.problem === null ? 'muted' : 'warning-text'}>
+                {ukrainianAirfieldsText(uaSource, i18n.language)}
+              </p>
+              {(uaSource.repository === null || uaSource.problem !== null) && (
+                <span className="ua-folder">
+                  <input
+                    aria-label={personalText('uaFolder', i18n.language)}
+                    placeholder={personalText('uaFolder', i18n.language)}
+                    value={uaFolder}
+                    onChange={(event) => setUaFolder(event.target.value)}
+                  />{' '}
+                  <button type="button" onClick={() => void saveUaFolder()}>
+                    {personalText('uaSave', i18n.language)}
+                  </button>
+                </span>
+              )}
+            </div>
+          )}
+        </details>
         <button type="submit" className="primary" disabled={busy}>
           {busy ? t(CommonKey.generatorGenerating) : t(CommonKey.generatorGenerate)}
         </button>{' '}
@@ -515,23 +547,30 @@ export function GeneratorCard({
           </button>
         </p>
       )}
+      {result && result.candidates.length > 0 && <WeatherCheckBar check={weatherCheck} />}
       {result && result.candidates.length > 0 && (
         <ol className="candidates">
-          {result.candidates.map((candidate, index) => (
-            <Candidate
-              // A new route is a new card: its name and save message start afresh.
-              key={candidateKey(result.request, candidate, index)}
-              candidate={candidate}
-              request={result.request}
-              rank={index + 1}
-              selected={index === chosen}
-              onSelect={() => {
-                setChosen(index);
-                onSelect(shownCandidate(candidate, result.request));
-              }}
-              onSaved={onSaved}
-            />
-          ))}
+          {weatherCheck.order.map((index) => {
+            const candidate = result.candidates[index];
+            if (candidate === undefined) return null;
+            const weather = weatherCheck.weather?.[index];
+            return (
+              <Candidate
+                // A new route is a new card: its name and save message start afresh.
+                key={candidateKey(result.request, candidate, index)}
+                candidate={candidate}
+                {...(weather === undefined ? {} : { weather })}
+                request={result.request}
+                rank={index + 1}
+                selected={index === chosen}
+                onSelect={() => {
+                  setChosen(index);
+                  onSelect(shownCandidate(candidate, result.request));
+                }}
+                onSaved={onSaved}
+              />
+            );
+          })}
         </ol>
       )}
       {result &&
@@ -551,6 +590,7 @@ export function GeneratorCard({
 
 function Candidate({
   candidate,
+  weather,
   request,
   rank,
   selected,
@@ -558,6 +598,8 @@ function Candidate({
   onSaved,
 }: {
   candidate: RouteCandidate;
+  /** The weather check's finding, once checked. */
+  weather?: CandidateWeather;
   request: GeneratorRequest;
   rank: number;
   selected: boolean;
@@ -610,15 +652,8 @@ function Candidate({
         {' · '}
         {t(CommonKey.generatorScore, { score: Math.round(score.total) })}
       </span>
-      {candidate.warnings.length > 0 && (
-        <ul className="warnings">
-          {candidate.warnings.map((warning, index) => (
-            <li key={index} className="error">
-              {warningText(warning, t)}
-            </li>
-          ))}
-        </ul>
-      )}
+      {weather !== undefined && <WeatherSummary weather={weather} />}
+      <WarningList warnings={candidate.warnings} />
       {selected && (
         <>
           <form
@@ -643,6 +678,7 @@ function Candidate({
               <span className={saveMessage.error ? 'error' : 'muted'}> {saveMessage.text}</span>
             )}
           </form>
+          {weather !== undefined && <WeatherLegs weather={weather} />}
           <p>{tourDescription(candidate, topology, t)}</p>
           <p className="muted">
             {t(CommonKey.generatorScoreParts, {

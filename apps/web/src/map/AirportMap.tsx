@@ -32,6 +32,9 @@ import {
   type AirportSearchFilters,
   type AreaOutline,
   type FlightRecord,
+  type GeoBox,
+  type ReplayPoint,
+  type TrackSegment,
 } from '@xtour/core';
 import { api } from '../api-client';
 import { i18next } from '../i18n';
@@ -50,7 +53,12 @@ import { useLengthUnit } from '../length-unit';
 import { AirportInfoDetail, airportInfoElement } from './airport-info';
 import { MapLegend } from './MapLegend';
 import { addRouteLayers, setRoute } from './route-layers';
-import { addFlightTrackLayers, setFlightTrack } from './flight-track-layers';
+import {
+  addFlightTrackLayers,
+  setFlightTrack,
+  setOffRoute,
+  setReplayPoint,
+} from './flight-track-layers';
 import { addLegMarkLayers, setLegMarks } from './leg-mark-layers';
 import { useLegMarks } from './leg-marks';
 import type { DrawnRoute } from './route-layers';
@@ -68,6 +76,8 @@ export interface AirportMapProps {
   readonly onSelect: (ident: string) => void;
   /** Clears the selection: after a map edit, so the airport can be picked again. */
   readonly onDeselect?: () => void;
+  /** Plan a tour from the airport picked: "Depart from here" in its popup. */
+  readonly onDepart?: (ident: string) => void;
   /** Reload the airports after each refresh of the database. */
   readonly refreshedAt: string | undefined;
   /** A route candidate to show, from the generator. */
@@ -76,8 +86,14 @@ export interface AirportMapProps {
   readonly aircraft?: AircraftPosition | undefined;
   /** A recorded flight to show, with the parts that broke a rule. */
   readonly flight?: FlightRecord | undefined;
+  /** Where the replayed flight is (Route Replay); undefined: none. */
+  readonly replayPoint?: ReplayPoint | undefined;
+  /** The flight's stretches far off its route (Route Fidelity Score). */
+  readonly offRoute?: readonly TrackSegment[] | undefined;
   /** An area drawn for a grand tour; while `active`, a click adds a corner. */
   readonly drawing?: AreaDrawing | undefined;
+  /** Told the part of the world in view, after each move. */
+  readonly onView?: (view: GeoBox) => void;
 }
 
 export interface AreaDrawing {
@@ -97,11 +113,15 @@ export default function AirportMap({
   selectedIdent,
   onSelect,
   onDeselect,
+  onDepart,
   refreshedAt,
   route,
   aircraft,
   flight,
+  replayPoint,
+  offRoute,
   drawing,
+  onView,
 }: AirportMapProps) {
   const { t, i18n } = useTranslation();
   const container = useRef<HTMLDivElement>(null);
@@ -111,6 +131,10 @@ export default function AirportMap({
   onSelectRef.current = onSelect;
   const onDeselectRef = useRef(onDeselect);
   onDeselectRef.current = onDeselect;
+  const onDepartRef = useRef(onDepart);
+  onDepartRef.current = onDepart;
+  const onViewRef = useRef(onView);
+  onViewRef.current = onView;
   // A route may be chosen before the map has loaded (the Fly section at start).
   const routeRef = useRef(route);
   routeRef.current = route;
@@ -139,6 +163,17 @@ export default function AirportMap({
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     // The language effect below writes the cluster counts for the current language.
+    const tellView = () => {
+      const bounds = map.getBounds();
+      onViewRef.current?.({
+        south: bounds.getSouth(),
+        west: bounds.getWest(),
+        north: bounds.getNorth(),
+        east: bounds.getEast(),
+      });
+    };
+    map.on('moveend', tellView);
+    map.once('idle', tellView);
     map.on('load', () => {
       addAirportLayers(map, i18next.language);
       addAreaLayers(map, LayerId.clusters);
@@ -176,7 +211,11 @@ export default function AirportMap({
       airportInfoElement(airport, tRef.current, AirportInfoDetail.brief, unitRef.current),
     );
     mapRef.current = map;
+    // The panel beside the map can be dragged wider or narrower.
+    const sized = new ResizeObserver(() => map.resize());
+    sized.observe(container.current);
     return () => {
+      sized.disconnect();
       stopHover();
       map.remove();
       mapRef.current = undefined;
@@ -199,6 +238,14 @@ export default function AirportMap({
   useEffect(() => {
     whenLoaded(mapRef.current, (map) => setFlightTrack(map, flight));
   }, [flight]);
+
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => setReplayPoint(map, replayPoint));
+  }, [replayPoint]);
+
+  useEffect(() => {
+    whenLoaded(mapRef.current, (map) => setOffRoute(map, flight, offRoute ?? []));
+  }, [flight, offRoute]);
 
   const corners = drawing?.corners;
   const drawingActive = drawing?.active === true;
@@ -304,6 +351,14 @@ export default function AirportMap({
               onDeselectRef.current?.();
               if (removable) edit.remove(airport.ident);
               else edit.add(airport);
+            }),
+          );
+        }
+        if (edit === undefined && onDepartRef.current !== undefined) {
+          content.append(
+            editButton(t(CommonKey.mapDepartFromHere), () => {
+              popup.remove();
+              onDepartRef.current?.(airport.ident);
             }),
           );
         }

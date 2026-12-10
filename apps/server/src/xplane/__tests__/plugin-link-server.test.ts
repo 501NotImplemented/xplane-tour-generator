@@ -77,6 +77,10 @@ async function start() {
       onSimEvent: () => undefined,
       onAircraft: (message) => aircraftSeen.push(message),
       onRefused: (reason) => refusals.push(reason),
+      onCompanionRequest: async () => ({
+        title: 'Tour',
+        lines: [{ text: 'Now · leg 1', style: 'heading' }],
+      }),
     },
     logger,
   );
@@ -137,6 +141,20 @@ describe('PluginLinkServer', () => {
     plugin.send(aircraft);
     await expect.poll(() => aircraftSeen.length).toBe(1);
     expect(aircraftSeen[0]?.icao).toBe('C172');
+    plugin.close();
+  });
+
+  it('answers the companion window with its text', async () => {
+    const { port } = await start();
+    const plugin = await connect(port);
+    plugin.send(hello());
+    await plugin.next();
+    plugin.send({ type: PluginMessageType.companionRequest });
+    expect(await plugin.next()).toEqual({
+      type: PluginMessageType.companion,
+      title: 'Tour',
+      lines: [{ text: 'Now · leg 1', style: 'heading' }],
+    });
     plugin.close();
   });
 

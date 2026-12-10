@@ -15,6 +15,7 @@ import { DefaultPluginLinkPort } from '@xtour/xplane';
 import { ScoreWeightsSchema } from '@xtour/api';
 import {
   AnyFreePort,
+  DefaultCompanionPort,
   DefaultServerPort,
   FileName,
   HighestPort,
@@ -51,6 +52,34 @@ export const SettingsSchema = z.object({
        * token it is stable, because the plugin outlives application restarts.
        */
       pluginLinkToken: z.string().nullable().default(null),
+    })
+    .prefault({}),
+  /**
+   * The second-screen companion (plan, section 22.1): a read-only page for a
+   * tablet or phone on the home network. Off by default; while on, it
+   * listens on every network interface on its own port.
+   */
+  companion: z
+    .object({
+      enabled: z.boolean().default(false),
+      port: z
+        .number()
+        .int()
+        .min(AnyFreePort + 1)
+        .max(HighestPort)
+        .default(DefaultCompanionPort),
+    })
+    .prefault({}),
+  /** Where the pilot keeps files the app reads; null: the usual place. */
+  paths: z
+    .object({
+      /**
+       * X-Plane's logbook: a file, or a folder of them. Null: the
+       * installation's Output/logbooks.
+       */
+      logbook: z.string().nullable().default(null),
+      /** A folder of Little Navmap `.lnmperf` files, read as aircraft profiles. */
+      aircraftProfiles: z.string().nullable().default(null),
     })
     .prefault({}),
   /** Keys of outside data sources the user signed up for. */

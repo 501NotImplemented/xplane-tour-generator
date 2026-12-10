@@ -24,7 +24,7 @@ async function geometries(url: string): Promise<MapGeometry[]> {
 }
 
 let baseMap: Promise<Record<keyof Layers, MapGeometry[]>> | undefined;
-function loadBaseMap(): Promise<Record<keyof Layers, MapGeometry[]>> {
+export function loadBaseMap(): Promise<Record<keyof Layers, MapGeometry[]>> {
   baseMap ??= Promise.all([
     geometries(BaseMapUrl.land),
     geometries(BaseMapUrl.lakes),
@@ -56,7 +56,8 @@ export function RouteMapSvg({
   legNumbers,
 }: {
   stops: readonly MapStop[];
-  legs: readonly { readonly from: string; readonly to: string }[];
+  /** `done`: an airline route flown (solid); false: not yet (dashed); absent: a leg. */
+  legs: readonly { readonly from: string; readonly to: string; readonly done?: boolean }[];
   /** Small dots without codes, for a map of many airports. */
   compact?: boolean;
   /** The number shown on each leg (null: none); absent: legs numbered 1, 2, 3… */
@@ -99,7 +100,7 @@ export function RouteMapSvg({
   const ends = legs.flatMap((leg, index) => {
     const from = at(leg.from);
     const to = at(leg.to);
-    return from === undefined || to === undefined ? [] : [{ from, to, index }];
+    return from === undefined || to === undefined ? [] : [{ from, to, index, done: leg.done }];
   });
 
   return (
@@ -112,10 +113,12 @@ export function RouteMapSvg({
           <path className="borders" d={layers.borders} />
         </>
       )}
-      {ends.map(({ from, to, index }) => (
+      {ends.map(({ from, to, index, done }) => (
         <line
           key={index}
-          className={compact ? 'leg thin' : 'leg'}
+          className={['leg', compact ? 'thin' : '', done === false ? 'todo' : '']
+            .filter(Boolean)
+            .join(' ')}
           x1={from[0]}
           y1={from[1]}
           x2={to[0]}

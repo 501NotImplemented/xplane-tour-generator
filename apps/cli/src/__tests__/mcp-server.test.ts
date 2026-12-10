@@ -1,11 +1,17 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { mkdtemp, rm } from 'node:fs/promises';
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
-import { TourApi, TourLibrary, type AirportSource } from '@xtour/api';
-import type { AirportDetail, AirportSummary, GeneratorAirport } from '@xtour/core';
+import { AircraftProfileLibrary, TourApi, TourLibrary, type AirportSource } from '@xtour/api';
+import type {
+  AirportDetail,
+  AirportSummary,
+  GeneratorAirport,
+  PilotStatistics,
+  TafReport,
+} from '@xtour/core';
 import { ToolName } from '../cli.constants';
 import { createMcpServer } from '../mcp-server';
 
@@ -40,6 +46,28 @@ const source: AirportSource = {
   ourAirportsSnapshot: () => null,
 };
 
+/** A TAF for 2027-06-15, one prevailing period. */
+function taf(station: string, visibilityKm: number, ceilingFeet: number | null): TafReport {
+  return {
+    station,
+    distanceNm: 0,
+    raw: `TAF ${station}`,
+    validFrom: '2027-06-15T00:00:00Z',
+    validTo: '2027-06-16T00:00:00Z',
+    periods: [
+      {
+        from: '2027-06-15T00:00:00Z',
+        to: '2027-06-16T00:00:00Z',
+        temporary: false,
+        probability: null,
+        visibilityKm,
+        ceilingFeet,
+        weather: null,
+      },
+    ],
+  };
+}
+
 let directory: string | undefined;
 afterEach(async () => {
   if (directory) await rm(directory, { recursive: true, force: true });
@@ -50,6 +78,16 @@ async function connect() {
   const api = new TourApi({
     airports: source,
     tours: new TourLibrary(directory, 'test'),
+    aircraftProfiles: new AircraftProfileLibrary(directory),
+    // Each key as its own text: enough to see the briefing is written in every language.
+    ferryText: { locales: () => ['en', 'uk'], text: (_locale, key) => key },
+    // G00 under low cloud all day, G11 clear; nothing else has a TAF.
+    tafs: async () => ({
+      G00: taf('G00', 4, 400),
+      G11: taf('G11', 10, null),
+    }),
+    pilotStatistics: async () =>
+      ({ flights: 3, hours: 4.5, countries: ['UA'] }) as unknown as PilotStatistics,
     now: () => new Date('2027-06-15T06:00:00.000Z'),
     pilotHistory: async () => ({ visited: ['G00', 'G11'], lastLanding: null, logbookFlights: 3 }),
   });
@@ -64,6 +102,147 @@ const text = (result: Awaited<ReturnType<Client['callTool']>>): string =>
   (result.content as { type: string; text: string }[])[0]?.text ?? '';
 
 describe('MCP server', () => {
+  it('imports a Little Navmap performance file and says what a ferry plan lacks', async () => {
+    const client = await connect();
+    const file = path.join(directory ?? '', 'collected.lnmperf');
+    await writeFile(
+      file,
+      '<LittleNavmap><AircraftPerf><Options><Name>An-28</Name><AircraftType>AN28</AircraftType>' +
+        '<FuelAsVolume>0</FuelAsVolume><JetFuel>1</JetFuel></Options><Perf>' +
+        '<UsableFuelLbsGal>0.000</UsableFuelLbsGal><Cruise><FuelFlowLbsGalPerHour>0.000' +
+        '</FuelFlowLbsGalPerHour><SpeedKtsTAS>0.000</SpeedKtsTAS></Cruise></Perf>' +
+        '</AircraftPerf></LittleNavmap>',
+    );
+    const imported = await client.callTool({
+      name: ToolName.importAircraftProfile,
+      arguments: { file },
+    });
+    expect(JSON.parse(text(imported))).toMatchObject({ name: 'An-28', jetFuel: true });
+    const listed = await client.callTool({ name: ToolName.listAircraftProfiles, arguments: {} });
+    expect(JSON.parse(text(listed)).profiles[0].missing).toEqual([
+      'usableFuel',
+      'cruiseSpeed',
+      'cruiseFuelFlow',
+    ]);
+  });
+
+  it('plans a ferry flight within range plus reserve, and refuses a missing value', async () => {
+    const client = await connect();
+    const unset = { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null };
+    const profile = {
+      name: 'Cub',
+      aircraftType: 'J3',
+      source: 'manual',
+      fileName: null,
+      fuelUnit: 'lbs',
+      jetFuel: false,
+      usableFuel: 150,
+      taxiFuel: 10,
+      cruise: { speedKts: 120, fuelFlowPerHour: 60 },
+      climb: unset,
+      descent: unset,
+      minRunwayFeet: null,
+    };
+    const saved = JSON.parse(
+      text(await client.callTool({ name: ToolName.saveAircraftProfile, arguments: { profile } })),
+    ) as { id: string };
+    const plan = JSON.parse(
+      text(
+        await client.callTool({
+          name: ToolName.planFerry,
+          arguments: {
+            departure: 'G00',
+            destination: 'G99',
+            profileId: saved.id,
+            aircraftClass: 'light-piston',
+          },
+        }),
+      ),
+    ) as {
+      rangeNm: number;
+      legs: { distanceNm: number; alternates: unknown[] }[];
+      stops: { stopClass: string; fuelVerified: boolean }[];
+    };
+    expect(plan.legs.length).toBeGreaterThan(1);
+    expect(plan.legs.every((leg) => leg.distanceNm <= plan.rangeNm)).toBe(true);
+    expect(plan.legs.every((leg) => leg.alternates.length > 0)).toBe(true);
+    expect(plan.stops.every((stop) => stop.stopClass === 'other' && !stop.fuelVerified)).toBe(true);
+
+    const saved2 = await client.callTool({
+      name: ToolName.saveFerry,
+      arguments: {
+        departure: 'G00',
+        destination: 'G99',
+        profileId: saved.id,
+        aircraftClass: 'light-piston',
+        name: 'Cub delivery',
+      },
+    });
+    const tourId = (JSON.parse(text(saved2)) as { id: string }).id;
+    const tour = JSON.parse(
+      text(await client.callTool({ name: ToolName.getTour, arguments: { id: tourId } })),
+    ) as {
+      type: string;
+      warnings: { code: string }[];
+      stops: { classification: string | null }[];
+      briefings?: Record<string, { text: string }>;
+    };
+    expect(tour.type).toBe('ferry');
+    expect(tour.warnings.some((warning) => warning.code === 'no-alternate')).toBe(false);
+    expect(tour.stops.slice(1, -1).every((stop) => stop.classification?.startsWith('fuel'))).toBe(
+      true,
+    );
+    expect(Object.keys(tour.briefings ?? {})).toEqual(['en', 'uk']);
+    expect(tour.briefings?.en?.text).toContain('ferryBriefing.assumption.stillAir');
+
+    const lacking = await client.callTool({
+      name: ToolName.saveAircraftProfile,
+      arguments: { profile: { ...profile, usableFuel: null } },
+    });
+    const refused = await client.callTool({
+      name: ToolName.planFerry,
+      arguments: {
+        departure: 'G00',
+        destination: 'G99',
+        profileId: (JSON.parse(text(lacking)) as { id: string }).id,
+        aircraftClass: 'light-piston',
+      },
+    });
+    expect(refused.isError).toBe(true);
+    expect(text(refused)).toContain('usableFuel');
+  });
+
+  it('checks the weather of legs against the TAFs and gives the statistics', async () => {
+    const client = await connect();
+    const weather = JSON.parse(
+      text(
+        await client.callTool({
+          name: ToolName.checkWeather,
+          arguments: {
+            legs: [
+              {
+                from: 'G11',
+                to: 'G00',
+                departAt: '2027-06-15T09:00:00Z',
+                arriveAt: '2027-06-15T10:00:00Z',
+              },
+            ],
+          },
+        }),
+      ),
+    ) as { below: number; legs: { departure: { status: string }; arrival: { status: string } }[] };
+    expect(weather.below).toBe(1);
+    expect(weather.legs[0]?.departure.status).toBe('ok');
+    expect(weather.legs[0]?.arrival.status).toBe('below');
+    const neither = await client.callTool({ name: ToolName.checkWeather, arguments: {} });
+    expect(neither.isError).toBe(true);
+    const statistics = JSON.parse(
+      text(await client.callTool({ name: ToolName.getPilotStatistics, arguments: {} })),
+    ) as { flights: number; provenance: { kind: string } };
+    expect(statistics.flights).toBe(3);
+    expect(statistics.provenance.kind).toBe('sourced');
+  });
+
   it('offers every tool of the plan with its input schema', async () => {
     const client = await connect();
     const { tools } = await client.listTools();

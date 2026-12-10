@@ -14,6 +14,10 @@ import {
   AddEventInput,
   EventIdInput,
   PlanFlyInInput,
+  SearchAirlinesInput,
+  AirlineNetworkInput,
+  AirlineTourInput,
+  RefreshAirlinesInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -39,9 +43,15 @@ import {
   TourIdInput,
   UpdateTourInput,
   type TourApi,
+  SaveAircraftProfileInput,
+  PlanFerryInput,
+  SaveFerryInput,
+  ImportLnmPerfInput,
+  AircraftProfileIdInput,
+  ImportTimetableInput,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { ApiPath, CoverFormat, CoverMediaType, PlanFileMaxBytes, TourLimit } from '@xtour/core';
+import { ApiPath, CoverFormat, CoverMediaType, PlanFileMaxBytes } from '@xtour/core';
 import type { Logger } from '../logging';
 import { HttpStatus } from '../server.constants';
 
@@ -66,14 +76,18 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.badGrandTour]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchGrandTour]: HttpStatus.notFound,
   [ApiErrorCode.badEvent]: HttpStatus.unprocessable,
+  [ApiErrorCode.noAirlineData]: HttpStatus.serviceUnavailable,
   [ApiErrorCode.badSeries]: HttpStatus.unprocessable,
   [ApiErrorCode.noSuchSeries]: HttpStatus.notFound,
   [ApiErrorCode.noNavdata]: HttpStatus.conflict,
   [ApiErrorCode.badHybrid]: HttpStatus.unprocessable,
+  [ApiErrorCode.badPerformance]: HttpStatus.unprocessable,
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
-const PlansBodyLimit = PlanFileMaxBytes * TourLimit.maxStops;
+/** Plan files one upload may carry; a long tour comes in several. */
+const PlansPerUpload = 60;
+const PlansBodyLimit = PlanFileMaxBytes * PlansPerUpload;
 
 /** Query strings carry text: "true" and "false" become booleans. */
 const EventsQuery = z.object({
@@ -295,7 +309,107 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       (input) => api.planFlyIn(input),
     ),
   );
+  app.get(
+    ApiPath.airlines,
+    handle(
+      SearchAirlinesInput,
+      (request) => request.query,
+      (input) => api.searchAirlines(input),
+    ),
+  );
+  app.post(
+    ApiPath.airlinesRefresh,
+    handle(
+      RefreshAirlinesInput,
+      (request) => request.body ?? {},
+      (input) => api.refreshAirlines(input),
+    ),
+  );
+  app.post(
+    ApiPath.airlineNetwork,
+    handle(
+      AirlineNetworkInput,
+      (request) => request.body,
+      (input) => api.airlineNetwork(input),
+    ),
+  );
+  app.post(
+    ApiPath.airlineTourPreview,
+    handle(
+      AirlineTourInput,
+      (request) => request.body,
+      (input) => api.previewAirlineTour(input),
+    ),
+  );
+  app.post(
+    ApiPath.airlineTour,
+    handle(
+      AirlineTourInput,
+      (request) => request.body,
+      (input) => api.createAirlineTour(input),
+    ),
+  );
   app.get(ApiPath.grandTours, async () => api.listGrandTours());
+  // Timetables read from pictures (plan, section 22.1).
+  app.get(ApiPath.timetables, async () => api.listTimetables());
+  app.post(
+    ApiPath.timetables,
+    handle(
+      ImportTimetableInput.extend({ save: z.boolean().default(false) }),
+      (request) => request.body,
+      (input) => api.importTimetable(input),
+    ),
+  );
+  app.get(
+    ApiPath.timetable,
+    handle(
+      z.object({ id: z.uuid() }),
+      (request) => request.params,
+      (input) => api.getTimetable(input),
+    ),
+  );
+  // Aircraft performance profiles for ferry flights (Phase 9).
+  app.get(ApiPath.aircraftProfiles, async () => api.listAircraftProfiles());
+  app.post(
+    ApiPath.aircraftProfiles,
+    handle(
+      SaveAircraftProfileInput,
+      (request) => request.body,
+      (input) => api.saveAircraftProfile(input),
+    ),
+  );
+  app.post(
+    ApiPath.aircraftProfileImport,
+    handle(
+      ImportLnmPerfInput,
+      (request) => request.body,
+      (input) => api.importLnmPerf(input),
+    ),
+  );
+  app.post(
+    ApiPath.ferrySave,
+    handle(
+      SaveFerryInput,
+      (request) => request.body,
+      (input) => api.saveFerry(input),
+    ),
+  );
+  app.post(
+    ApiPath.ferryPlan,
+    handle(
+      PlanFerryInput,
+      (request) => request.body,
+      (input) => api.planFerry(input),
+    ),
+  );
+  app.delete(
+    ApiPath.aircraftProfile,
+    handle(
+      AircraftProfileIdInput,
+      (request) => request.params,
+      (input) => api.removeAircraftProfile(input),
+    ),
+  );
   app.post(
     ApiPath.grandTourPreview,
     handle(

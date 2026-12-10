@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { AircraftClassId, AircraftClasses, SceneryValue } from '../generator.constants';
 import { WarningCode, type GeneratorAirport } from '../generator-types';
 import { buildRoute, routeContext, sceneryValue } from '../route-builder';
+import { LnmRunwayType } from '../../aircraft/runway-need';
 
 function field(
   ident: string,
@@ -41,6 +42,16 @@ const context = routeContext({
 const codes = (route: GeneratorAirport[]) => buildRoute(route, context).warnings;
 
 describe('route builder', () => {
+  it('makes a leg as long as the way through its waypoints', () => {
+    const loop = buildRoute([a, a], context, [[{ latitude: 49.5, longitude: 30 }]]);
+    expect(loop.legs[0]?.distanceNm).toBeCloseTo(60, 0);
+    expect(loop.totalNm).toBeCloseTo(60, 0);
+    expect(buildRoute([a, a], context).legs[0]?.distanceNm).toBe(0);
+    expect(loop.legs[0]?.minutes).toBeGreaterThan(
+      buildRoute([a, a], context).legs[0]?.minutes ?? 0,
+    );
+  });
+
   it('values custom scenery above Gateway 3D, and both above none', () => {
     expect(sceneryValue({ installedScenery: true, gateway3d: true })).toBe(SceneryValue.installed);
     expect(sceneryValue({ installedScenery: false, gateway3d: true })).toBe(SceneryValue.gateway3d);
@@ -59,13 +70,45 @@ describe('route builder', () => {
     expect(buildRoute([a, b], context).legs[0]?.alternates.map((alt) => alt.ident)).toEqual(['N']);
   });
 
-  it('warns of legs outside the class range and airports the class cannot use', () => {
+  it('warns of legs longer than the class flies; a piston hops fields without a shortest leg', () => {
     expect(codes([a, far])).toContainEqual({ code: WarningCode.legTooLong, leg: 0, limitNm: 150 });
-    expect(codes([a, b])).toContainEqual({ code: WarningCode.legTooShort, leg: 0, limitNm: 40 });
-    expect(codes([a, strip, far])).toContainEqual({
+    expect(codes([a, b]).map((warning) => warning.code)).not.toContain(WarningCode.legTooShort);
+    const turboprop = routeContext({
+      aircraft: AircraftClasses[AircraftClassId.turboprop],
+      plannedAt: new Date('2027-06-15T06:00:00Z'),
+      alternatePool: [],
+    });
+    expect(buildRoute([a, b], turboprop).warnings.map((warning) => warning.code)).toContain(
+      WarningCode.legTooShort,
+    );
+  });
+
+  it("checks runways only against the pilot's Little Navmap aircraft, and says why", () => {
+    expect(codes([a, strip, far]).map((warning) => warning.code)).not.toContain(
+      WarningCode.unsuitableAirport,
+    );
+    const archer = routeContext({
+      aircraft: AircraftClasses[AircraftClassId.lightPiston],
+      plannedAt: new Date('2027-06-15T06:00:00Z'),
+      alternatePool: [],
+      runwayNeed: { name: 'Archer', minRunwayMeters: 500, runwayType: LnmRunwayType.soft },
+    });
+    expect(buildRoute([a, strip, far], archer).warnings).toContainEqual({
       code: WarningCode.unsuitableAirport,
       ident: 'S',
+      longestMeters: 300,
+      needMeters: 500,
+      runwayType: LnmRunwayType.soft,
+      aircraftName: 'Archer',
     });
+  });
+
+  it('names a field X-Plane does not have, and nothing else about it', () => {
+    const missing = field('M', 49.3, 30, { notInXPlane: true, runways: [], closed: true });
+    const warnings = buildRoute([a, missing, b], context).warnings.filter(
+      (warning) => warning.ident === 'M',
+    );
+    expect(warnings).toEqual([{ code: WarningCode.notInXPlane, ident: 'M' }]);
   });
 
   it('marks a route through closed airspace as simulation-only, first and once', () => {

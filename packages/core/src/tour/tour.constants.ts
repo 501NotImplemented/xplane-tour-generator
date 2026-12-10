@@ -47,6 +47,10 @@ export type StopRole = (typeof StopRole)[keyof typeof StopRole];
 export const StopClassification = {
   /** An airport of entry for customs and border control (customs.ts). */
   customs: 'customs',
+  /** Ferry flights: a stop for fuel; several reasons are joined by "+". */
+  fuel: 'fuel',
+  /** Ferry flights: the crew's day ends here. */
+  overnight: 'overnight',
 } as const;
 export type StopClassification = (typeof StopClassification)[keyof typeof StopClassification];
 
@@ -108,8 +112,14 @@ export const TourLimit = {
   maxDescriptionLength: 4000,
   maxTags: 20,
   maxTagLength: 40,
-  /** Airports in a route, the return of a loop included. */
-  maxStops: 60,
+  /**
+   * Airports in a route, the return of a loop included: no limit a real
+   * tour reaches (a flight round the world in its hundreds of hops is one
+   * tour), only a guard against a broken file.
+   */
+  maxStops: 10_000,
+  /** Points on one leg's way: a long plan is thinned to this many. */
+  maxWaypoints: 60,
   minStops: 2,
   maxAuthorLength: 100,
   maxBookletLength: 20_000,

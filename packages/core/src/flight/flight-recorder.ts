@@ -350,6 +350,18 @@ export class FlightRecorder {
     });
   }
 
+  /**
+   * The flight so far as a record, for checking the rules while it is flown
+   * (the companion); nothing changes. Null when no flight is being recorded.
+   * Its end reason is only a placeholder: the flight has not ended.
+   */
+  snapshot(atMs: number): FlightRecord | null {
+    if (this.flight === undefined) return null;
+    const record = this.record('live', FlightEndReason.aborted, atMs, null, this.flight);
+    // Its own copy of the track: the recorder goes on adding to its array.
+    return { ...record, track: [...record.track] };
+  }
+
   /** `position`: the latest live sample, where a landed flight ended. */
   private finish(
     reason: FlightEndReason,
@@ -362,10 +374,22 @@ export class FlightRecorder {
       this.stateValue === RecorderState.landingRoll ||
       (reason === FlightEndReason.crashed && position?.onGroundAny === OnGround);
     const arrival = landed && position !== undefined ? position : null;
-    const record: FlightRecord = {
+    const record = this.record(this.options.newId(), reason, atMs, arrival, flight);
+    this.reset();
+    return record;
+  }
+
+  private record(
+    id: string,
+    reason: FlightEndReason,
+    atMs: number,
+    arrival: FlightSample | null,
+    flight: Building,
+  ): FlightRecord {
+    return {
       format: FlightFormat.name,
       formatVersion: FlightFormat.version,
-      id: this.options.newId(),
+      id,
       startedAt: new Date(flight.startMs).toISOString(),
       endedAt: new Date(atMs).toISOString(),
       endReason: reason,
@@ -396,8 +420,6 @@ export class FlightRecorder {
       validation: null,
       application: this.options.application,
     };
-    this.reset();
-    return record;
   }
 
   private reset(): void {

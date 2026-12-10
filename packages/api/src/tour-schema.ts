@@ -10,6 +10,7 @@
  */
 import { z } from 'zod';
 import {
+  LnmRunwayType,
   AircraftClassId,
   RunwayKindName,
   NavPointKind,
@@ -29,8 +30,10 @@ import {
   HybridLimit,
 } from '@xtour/core';
 import { ApiLimit } from './api.constants';
+import { TimetableLimit } from './timetable-library';
 import { CompleteGeneratorRequest, HybridSectionSchema, toGeneratorRequest } from './api-inputs';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
+import { OriginSchema } from './origin-schema';
 import { SceneryListSchema } from './scenery-schema';
 import {
   AltitudeFeet,
@@ -74,6 +77,7 @@ const Bound = {
 const Degrees = z.number().min(0).max(Bound.fullCircle);
 const Variation = z.number().min(-Bound.halfCircle).max(Bound.halfCircle);
 const Count = z.number().int().min(0);
+const TimetableText = z.string().trim().min(1).max(TimetableLimit.maxShortText);
 const Percent = z.number().min(0).max(Bound.percent);
 const Version = z.string().regex(/^\d+\.\d+\.\d+$/, 'semantic version such as 1.0.0');
 const Country = z.string().length(Bound.countryCode).nullable();
@@ -159,10 +163,22 @@ const Leg = z.object({
   arriveAt: Instant,
   minutes: Count,
   alternates: z.array(Alternate).max(ApiLimit.maxAlternates),
-  waypoints: z.array(WaypointSchema).max(TourLimit.maxStops),
+  waypoints: z.array(WaypointSchema).max(TourLimit.maxWaypoints),
   rules: LegRulesSchema.nullable(),
   booklet: LegBriefingSchema.nullable(),
   ifr: IfrRoute.exactOptional(),
+  positioning: z.boolean().exactOptional(),
+  timetable: z
+    .object({
+      flightNumber: TimetableText.nullable(),
+      days: TimetableText.nullable(),
+      departs: TimetableText.nullable(),
+      arrives: TimetableText.nullable(),
+      fare: TimetableText.nullable(),
+      aircraft: TimetableText.nullable().exactOptional(),
+      currency: TimetableText.nullable(),
+    })
+    .exactOptional(),
 });
 
 const Stop = z.object({
@@ -175,6 +191,7 @@ const Stop = z.object({
   role: z.enum(enumValues(StopRole)),
   origin: z.enum(enumValues(StopOrigin)),
   classification: Text(Bound.classification).nullable(),
+  notInXPlane: z.literal(true).exactOptional(),
 });
 
 const Warning = z.object({
@@ -235,7 +252,21 @@ export const TourSchema = z
     }),
     createdAt: Instant,
     updatedAt: Instant,
-    aircraft: z.object({ classId: z.enum(enumValues(AircraftClassId)), profile: AircraftProfile }),
+    aircraft: z.object({
+      classId: z.enum(enumValues(AircraftClassId)),
+      profile: AircraftProfile,
+      performance: z
+        .object({
+          name: Text(TourLimit.maxAuthorLength),
+          aircraftType: Text(TourLimit.maxAuthorLength).nullable(),
+          fileName: Text(TourLimit.maxAuthorLength).nullable(),
+          minRunwayMeters: z.number().positive().nullable(),
+          runwayType: z.enum(enumValues(LnmRunwayType)).nullable(),
+          cruiseKts: z.number().positive().nullable(),
+          readAt: Instant,
+        })
+        .optional(),
+    }),
     plannedAt: Instant,
     settings: z.object({
       avoidHubs: z.boolean(),
@@ -297,6 +328,7 @@ export const TourSchema = z
       })
       .nullable()
       .optional(),
+    origin: OriginSchema.optional(),
     briefings: BriefingsSchema.optional(),
     scenery: SceneryListSchema.optional(),
     testFly: z
