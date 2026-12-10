@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { GeneratorAirport, RouteCandidate } from '@xtour/core';
-import { routeBounds, routeFeatures } from '../route-layers';
+import { acrossDateLine, routeBounds, routeFeatures } from '../route-layers';
 
 const airport = (ident: string, longitude: number, latitude: number): GeneratorAirport => ({
   ident,
@@ -125,5 +125,30 @@ describe('route layers', () => {
       { done: true },
     ]);
     expect(features.stops.features[0]?.properties.label).toBe('EDFE');
+  });
+});
+
+describe('acrossDateLine', () => {
+  it('crosses the date line the short way, Petropavlovsk to Adak and on', () => {
+    expect(
+      acrossDateLine([
+        [158.45, 53.17],
+        [-176.65, 51.88],
+        [-170, 52],
+      ]),
+    ).toEqual([
+      [158.45, 53.17],
+      [183.35, 51.88],
+      [190, 52],
+    ]);
+    expect(
+      acrossDateLine([
+        [10, 50],
+        [20, 51],
+      ]),
+    ).toEqual([
+      [10, 50],
+      [20, 51],
+    ]);
   });
 });

@@ -174,6 +174,22 @@ describe('choosePlanSets', () => {
     ]);
   });
 
+  it('flies the parts of a series as one tour when each starts where the last ended', () => {
+    const sets = choosePlanSets([
+      file('Trip/02 - Lebanon/1.pln', 'ZZCC', 'ZZDD'),
+      file('Trip/02 - Lebanon/2.pln', 'ZZDD', 'ZZEE'),
+      file('Trip/01 - Israel/1.pln', 'ZZAA', 'ZZBB'),
+      file('Trip/01 - Israel/2.pln', 'ZZBB', 'ZZCC'),
+    ]);
+    expect(sets.map((set) => set.folder)).toEqual(['Trip']);
+    expect(route(sets[0]?.legs ?? [])).toEqual([
+      'ZZAA-ZZBB',
+      'ZZBB-ZZCC',
+      'ZZCC-ZZDD',
+      'ZZDD-ZZEE',
+    ]);
+  });
+
   it('keeps folders of one plan apart when they do not join up into a route', () => {
     const sets = choosePlanSets([
       file('A/one.pln', 'ZZAA', 'ZZBB', 'ZZCC', 'ZZDD'),
