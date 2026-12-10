@@ -2137,3 +2137,16 @@ dialog.fly-leg label:not(.choice) {
 .flight-replay-controls input[type='range'] {
   flex: 1 1 10rem;
 }
+
+/* The cover made from the route. */
+.poster-maker {
+  display: grid;
+  gap: 8px;
+}
+
+.tour-poster {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 25%);
+}
