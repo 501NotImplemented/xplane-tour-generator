@@ -16,6 +16,7 @@ import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
   tourAircraftPerformance,
+  airportNotInXPlane,
   type TourAircraftPerformance,
   AircraftClasses,
   candidateWeather,
@@ -1259,8 +1260,14 @@ export class TourApi {
     if (plans.length === 0) throw new ApiError(ApiErrorCode.badPlan, 'No plans to import.');
     const pool = this.options.airports.generatorPool();
     const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
+    const notInXPlane = new Map<string, GeneratorAirport>();
     const ident = (
-      point: { readonly ident: string; readonly latitude: number; readonly longitude: number },
+      point: {
+        readonly ident: string;
+        readonly name?: string | null;
+        readonly latitude: number;
+        readonly longitude: number;
+      },
       fileName: string,
     ): string => {
       const typed = point.ident.trim();
@@ -1272,21 +1279,38 @@ export class TourApi {
         if (known !== undefined && (!placed || greatCircleDistanceNm(point, known) <= SameIdentNm))
           return candidate;
       }
-      let nearest: { ident: string; distance: number } | undefined;
+      let nearest: { airport: GeneratorAirport; distance: number } | undefined;
       for (const airport of pool) {
-        const distance = greatCircleDistanceNm(point, airport);
-        if (distance <= AirportMatchRadiusNm && distance < (nearest?.distance ?? Infinity))
-          nearest = { ident: airport.ident, distance };
+        const distance = placed ? greatCircleDistanceNm(point, airport) : Infinity;
+        if (distance < (nearest?.distance ?? Infinity)) nearest = { airport, distance };
       }
-      if (nearest !== undefined) return nearest.ident;
-      if (typed !== '' && byIdent.has(typed.toUpperCase())) {
+      if (nearest !== undefined && nearest.distance <= AirportMatchRadiusNm) {
+        return nearest.airport.ident;
+      }
+      // A field X-Plane does not have (an MSFS bush strip, or one closed
+      // since): kept where the plan puts it, with a warning, to be added.
+      if (typed !== '' && placed) {
+        const own = typed.toUpperCase();
+        notInXPlane.set(
+          own,
+          airportNotInXPlane({
+            ident: own,
+            name: cleanText(point.name ?? '') || own,
+            latitude: point.latitude,
+            longitude: point.longitude,
+            isoCountry: nearest?.airport.isoCountry ?? null,
+          }),
+        );
+        return own;
+      }
+      // No position to keep it at (MSFS 2024 saves some airports by ident
+      // alone): the batch import leaves it out.
+      if (typed !== '') {
         throw new ApiError(
           ApiErrorCode.notFound,
-          `No airport ${typed.toUpperCase()} in the database where ${fileName} puts it.`,
+          `No airport ${typed.toUpperCase()} in the database.`,
         );
       }
-      // An ident the database does not know: the route check names it.
-      if (typed !== '') return typed.toUpperCase();
       throw new ApiError(
         ApiErrorCode.badPlan,
         `${fileName}: no airport within ${AirportMatchRadiusNm} NM of ` +
@@ -1326,6 +1350,7 @@ export class TourApi {
     const routed = this.reroute(skeleton, route, {
       added: route,
       paths: route.slice(1).map((_, index) => waypoints.get(index)),
+      notInXPlane,
     });
     const tour: Tour = {
       ...routed,
@@ -3067,12 +3092,22 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       readonly keepVersion?: boolean;
       /** Each leg's waypoints; absent: those of the tour's legs between the same airports. */
       readonly paths?: readonly (readonly GeoPoint[] | undefined)[];
+      /** Fields X-Plane does not have, by the ident the route names them. */
+      readonly notInXPlane?: ReadonlyMap<string, GeneratorAirport>;
     },
   ): Tour {
     const pool = this.options.airports.generatorPool();
     const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
+    // The tour's own fields come first: X-Plane may give the same ident to
+    // an airport elsewhere.
+    const own = new Map(options.notInXPlane ?? []);
+    for (const stop of tour.stops) {
+      if (stop.notInXPlane === true && !own.has(stop.ident)) {
+        own.set(stop.ident, airportNotInXPlane(stop));
+      }
+    }
     const airports = route.map((ident): GeneratorAirport => {
-      const airport = byIdent.get(ident);
+      const airport = own.get(ident) ?? byIdent.get(ident);
       if (airport !== undefined) return airport;
       throw this.options.airports.airport(ident) === undefined
         ? new ApiError(ApiErrorCode.notFound, `No airport ${ident} in the database.`)

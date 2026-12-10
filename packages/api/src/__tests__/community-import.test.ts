@@ -119,6 +119,43 @@ describe('choosePlanSets', () => {
     expect(route(set?.legs ?? [])).toEqual(['ZZCC-ZZDD', 'ZZDD-ZZEE']);
   });
 
+  it('flies folders of one stage each as one tour, the airfields on the way not stops', () => {
+    const stage = (n: number, ...idents: string[]) => {
+      const from = idents[0] ?? '';
+      const to = idents.at(-1) ?? '';
+      return [
+        file(`Tour/Etappe ${n} (${from}) zu (${to})/VFR (${from}) to (${to}).pln`, ...idents),
+        file(`Tour/Etappe ${n} (${from}) zu (${to})/VFR (${from}) to (${to}).lnmpln`, ...idents),
+      ];
+    };
+    const sets = choosePlanSets([
+      ...stage(10, 'ZZDD', 'ZZEE'),
+      ...stage(1, 'ZZAA', 'ZZXA', 'ZZXB', 'ZZBB'),
+      ...stage(2, 'ZZBB', 'ZZCC'),
+      ...stage(3, 'ZZCC', 'ZZXC', 'ZZDD'),
+    ]);
+    expect(sets).toHaveLength(1);
+    expect(sets[0]?.folder).toBe('Tour');
+    expect(sets[0]?.kind).toBe(PlanSetKind.tour);
+    expect(route(sets[0]?.legs ?? [])).toEqual([
+      'ZZAA-ZZBB',
+      'ZZBB-ZZCC',
+      'ZZCC-ZZDD',
+      'ZZDD-ZZEE',
+    ]);
+    expect(sets[0]?.legs[0]?.plan.waypoints.map((point) => point.ident)).toEqual(['ZZXA', 'ZZXB']);
+  });
+
+  it('keeps folders of one plan apart when they do not join up into a route', () => {
+    const sets = choosePlanSets([
+      file('A/one.pln', 'ZZAA', 'ZZBB', 'ZZCC', 'ZZDD'),
+      file('B/two.pln', 'ZZKK', 'ZZLL', 'ZZMM', 'ZZNN'),
+      file('C/three.pln', 'ZZPP', 'ZZQQ', 'ZZRR', 'ZZSS'),
+    ]);
+    expect(sets.map((set) => set.folder)).toEqual(['A', 'B', 'C']);
+    expect(route(sets[0]?.legs ?? [])).toEqual(['ZZAA-ZZBB', 'ZZBB-ZZCC', 'ZZCC-ZZDD']);
+  });
+
   it('counts folders that fly the same airports once (MSFS 2020 and 2024 versions)', () => {
     const sets = choosePlanSets([
       file('MSFS2020/a.pln', 'ZZAA', 'ZZBB', 'ZZCC', 'ZZDD'),

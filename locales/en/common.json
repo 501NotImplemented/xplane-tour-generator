@@ -246,6 +246,7 @@
     "simulationOnly": "Simulation only: the real airspace is closed to civil flights.",
     "warningDark": "Leg {{leg}} cannot be flown in civil daylight",
     "warningMilitary": "{{ident}} is a military airfield",
+    "warningNotInXPlane": "{{ident}} is not in X-Plane: add its scenery before you fly the leg",
     "warningRunway": "{{ident}}: {{aircraft}} (Little Navmap) needs {{need}}; {{have}}",
     "runwayNeedLength": "{{type}} of {{feet}} ft ({{meters}} m) or more",
     "runwayHave": "the longest here is {{feet}} ft ({{meters}} m)",

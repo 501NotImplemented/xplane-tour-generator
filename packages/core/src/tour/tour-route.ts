@@ -253,7 +253,33 @@ export function toStops(
     role: roleOf(index, route.length, loop),
     origin: originOf(airport.ident, index),
     classification: customs.has(index) ? StopClassification.customs : null,
+    ...(airport.notInXPlane === true ? { notInXPlane: true as const } : {}),
   }));
+}
+
+/** A field X-Plane does not have, as the route builder takes it: where it is, nothing more. */
+export function airportNotInXPlane(stop: {
+  readonly ident: string;
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+  readonly isoCountry: string | null;
+}): GeneratorAirport {
+  return {
+    ident: stop.ident,
+    name: stop.name,
+    latitude: stop.latitude,
+    longitude: stop.longitude,
+    kind: 'land',
+    closed: false,
+    isoCountry: stop.isoCountry,
+    airportType: null,
+    scheduledService: false,
+    installedScenery: false,
+    military: false,
+    runways: [],
+    notInXPlane: true,
+  };
 }
 
 function toLegs(candidate: RouteCandidate, previous?: readonly TourLeg[]): TourLeg[] {

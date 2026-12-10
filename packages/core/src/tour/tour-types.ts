@@ -44,6 +44,8 @@ export interface TourStop {
   readonly origin: StopOrigin;
   /** Ferry flights: fuel stop, night stop, customs… (reserved; null in M5). */
   readonly classification: string | null;
+  /** Not in X-Plane's airports: kept where the imported plan puts it, to be added. */
+  readonly notInXPlane?: true;
 }
 
 /** A point to pass on a leg, or an airport for a touch and go or a low pass. */

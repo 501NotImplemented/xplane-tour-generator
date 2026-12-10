@@ -377,6 +377,7 @@ export const CommonKey = {
   generatorSimulationOnly: 'generator.simulationOnly',
   generatorWarningDark: 'generator.warningDark',
   generatorWarningMilitary: 'generator.warningMilitary',
+  generatorWarningNotInXPlane: 'generator.warningNotInXPlane',
   generatorWarningUnsuitable: 'generator.warningUnsuitable',
   generatorWarningRunway: 'generator.warningRunway',
   generatorRunwayNeedLength: 'generator.runwayNeedLength',
