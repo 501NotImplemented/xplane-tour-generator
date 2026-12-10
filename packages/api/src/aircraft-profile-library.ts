@@ -9,6 +9,7 @@ import { mkdir, readdir, readFile, rename, stat, writeFile } from 'node:fs/promi
 import path from 'node:path';
 import { z } from 'zod';
 import {
+  AircraftClassId,
   FuelUnit,
   LnmRunwayType,
   parseLnmPerf,
@@ -52,6 +53,7 @@ export const AircraftPerformanceSchema = z.object({
   descent: verticalPhase,
   minRunwayFeet: value,
   runwayType: z.enum(LnmRunwayType).nullable().optional(),
+  aircraftClass: z.enum(AircraftClassId).nullable().optional(),
 });
 
 const StoredProfile = AircraftPerformanceSchema.extend({

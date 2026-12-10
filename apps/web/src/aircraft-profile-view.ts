@@ -2,7 +2,12 @@
  * The profile form's text fields and the profile they make. An empty or
  * unreadable number stays missing (null): nothing is guessed.
  */
-import { FuelUnit, PerformanceSource, type AircraftPerformance } from '@xtour/core';
+import {
+  FuelUnit,
+  PerformanceSource,
+  type AircraftClassId,
+  type AircraftPerformance,
+} from '@xtour/core';
 
 export interface ProfileDraft {
   readonly name: string;
@@ -13,6 +18,8 @@ export interface ProfileDraft {
   readonly taxiFuel: string;
   readonly cruiseSpeed: string;
   readonly cruiseFuelFlow: string;
+  /** The class the pilot set; '': guessed from the fuel and the speed. */
+  readonly aircraftClass: AircraftClassId | '';
   /** What the form does not show, kept as it was (an imported profile's climb, descent). */
   readonly rest: Pick<
     AircraftPerformance,
@@ -41,6 +48,7 @@ export function emptyProfileDraft(): ProfileDraft {
     taxiFuel: '',
     cruiseSpeed: '',
     cruiseFuelFlow: '',
+    aircraftClass: '',
     rest: {
       source: PerformanceSource.manual,
       fileName: null,
@@ -61,6 +69,7 @@ export function profileDraft(profile: AircraftPerformance): ProfileDraft {
     taxiFuel: shown(profile.taxiFuel),
     cruiseSpeed: shown(profile.cruise.speedKts),
     cruiseFuelFlow: shown(profile.cruise.fuelFlowPerHour),
+    aircraftClass: profile.aircraftClass ?? '',
     rest: {
       source: profile.source,
       fileName: profile.fileName,
@@ -85,5 +94,6 @@ export function profileFromDraft(draft: ProfileDraft): AircraftPerformance {
       speedKts: draftNumber(draft.cruiseSpeed),
       fuelFlowPerHour: draftNumber(draft.cruiseFuelFlow),
     },
+    aircraftClass: draft.aircraftClass === '' ? null : draft.aircraftClass,
   };
 }

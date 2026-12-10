@@ -1474,6 +1474,12 @@ export const CommonKey = {
   logbookFilterRecorded: 'logbook.filterRecorded',
   logbookFilterXplane: 'logbook.filterXplane',
   logbookEmpty: 'logbook.empty',
+  profilesClass: 'profiles.class',
+  profilesClassGuess: 'profiles.classGuess',
+  myAircraftLabel: 'myAircraft.label',
+  myAircraftProfiles: 'myAircraft.profiles',
+  myAircraftPickProfile: 'myAircraft.pickProfile',
+  myAircraftClassOf: 'myAircraft.classOf',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

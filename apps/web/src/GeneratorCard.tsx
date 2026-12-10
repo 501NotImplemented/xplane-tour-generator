@@ -24,7 +24,8 @@ import {
   type CandidateWeather,
   type TestPresetId,
 } from '@xtour/core';
-import { AircraftClassSelect } from './AircraftClassSelect';
+import { MyAircraftPicker } from './MyAircraftPicker';
+import { saveMyAircraft } from './my-aircraft';
 import { AirportPicker } from './AirportPicker';
 import { EventPicker } from './EventPicker';
 import { FlyInGroup } from './FlyInGroup';
@@ -208,7 +209,10 @@ export function GeneratorCard({
     const chosen = TestPresets.find((item) => item.id === id);
     if (chosen === undefined) return;
     // Fills the form only: the pilot looks it over and presses Generate.
-    setForm(fromPreset(chosen));
+    const filled = fromPreset(chosen);
+    setForm(filled);
+    // The example's aircraft becomes the pilot's, so the field shows it.
+    saveMyAircraft({ profileId: null, aircraftClass: filled.aircraftClass });
   };
 
   const checkbox = (
@@ -370,9 +374,14 @@ export function GeneratorCard({
             <small className="field-hint">{t(CommonKey.generatorSpokeStopsHint)}</small>
           </label>
         )}
-        <AircraftClassSelect
-          value={form.aircraftClass}
-          onChange={(id) => setForm(withAircraftClass(form, id))}
+        <MyAircraftPicker
+          onResolved={(resolved) =>
+            setForm((current) =>
+              current.aircraftClass === resolved.aircraftClass
+                ? current
+                : withAircraftClass(current, resolved.aircraftClass),
+            )
+          }
         />
         <details className="generator-more">
           <summary>{t(CommonKey.generatorMore)}</summary>

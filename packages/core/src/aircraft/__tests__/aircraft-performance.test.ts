@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { LnmPerfError, missingPerformance, parseLnmPerf } from '../aircraft-performance';
+import {
+  LnmPerfError,
+  missingPerformance,
+  parseLnmPerf,
+  profileClass,
+  type AircraftPerformance,
+} from '../aircraft-performance';
+import { AircraftClassId } from '../../generator/generator.constants';
+import { FuelUnit, PerformanceSource } from '../aircraft-performance';
 
 const file = (
   cruise: string,
@@ -75,5 +83,43 @@ describe('Little Navmap performance files', () => {
 
   it('refuses another file', () => {
     expect(() => parseLnmPerf('<flight-plan/>')).toThrow(LnmPerfError);
+  });
+});
+
+describe('profileClass', () => {
+  const unset = { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null };
+  const profile = (
+    jetFuel: boolean,
+    speedKts: number | null,
+    aircraftClass?: AircraftClassId,
+  ): AircraftPerformance => ({
+    name: 'Test',
+    aircraftType: null,
+    source: PerformanceSource.manual,
+    fileName: null,
+    fuelUnit: FuelUnit.pounds,
+    jetFuel,
+    usableFuel: null,
+    taxiFuel: null,
+    cruise: { speedKts, fuelFlowPerHour: null },
+    climb: unset,
+    descent: unset,
+    minRunwayFeet: null,
+    ...(aircraftClass === undefined ? {} : { aircraftClass }),
+  });
+
+  it('keeps the class the pilot set', () => {
+    expect(profileClass(profile(true, 450, AircraftClassId.seaplane))).toBe(
+      AircraftClassId.seaplane,
+    );
+  });
+
+  it('guesses from the fuel and the speed', () => {
+    expect(profileClass(profile(false, 110))).toBe(AircraftClassId.lightPiston);
+    expect(profileClass(profile(false, 60))).toBe(AircraftClassId.ultralight);
+    expect(profileClass(profile(true, 180))).toBe(AircraftClassId.turboprop);
+    expect(profileClass(profile(true, 270))).toBe(AircraftClassId.regionalTurboprop);
+    expect(profileClass(profile(true, 450))).toBe(AircraftClassId.jet);
+    expect(profileClass(profile(false, null))).toBe(AircraftClassId.lightPiston);
   });
 });

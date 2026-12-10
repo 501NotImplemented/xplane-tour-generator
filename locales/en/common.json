@@ -1381,7 +1381,7 @@
     "taxiFuel": "Taxi fuel",
     "cruiseSpeed": "Cruise speed, knots TAS",
     "cruiseFuelFlow": "Cruise fuel flow per hour",
-    "summary": "{{type}} · usable {{fuel}} · cruise {{speed}} kt at {{flow}}/h",
+    "summary": "{{aircraftClass}} · {{type}} · usable {{fuel}} · cruise {{speed}} kt at {{flow}}/h",
     "unknown": "?",
     "missing": "A ferry plan still needs: {{values}}",
     "fromFile": "from {{file}}",
@@ -1389,7 +1389,9 @@
     "unreadable": "{{count}} files of the profile folder could not be read.",
     "folderHint": "Set a folder of .lnmperf files in Settings to have all of them here at once.",
     "copy": "Edit a copy",
-    "removeConfirm": "Remove the profile «{{name}}»?"
+    "removeConfirm": "Remove the profile «{{name}}»?",
+    "class": "Aircraft class",
+    "classGuess": "Guess from the fuel and the cruise speed"
   },
   "ferryBriefing": {
     "title": "Ferry Flight Briefing",
@@ -1608,5 +1610,11 @@
   },
   "toast": {
     "close": "Close"
+  },
+  "myAircraft": {
+    "label": "My aircraft",
+    "profiles": "My aircraft profiles",
+    "pickProfile": "Pick a profile",
+    "classOf": "Class: {{name}}."
   }
 }

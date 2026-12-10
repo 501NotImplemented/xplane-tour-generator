@@ -9,6 +9,8 @@
  */
 
 import { parseRunwayType, type LnmRunwayType } from './runway-need';
+import { AircraftClassId } from '../generator/generator.constants';
+import { ClassGuessKts } from './aircraft.constants';
 
 export const FuelUnit = { pounds: 'lbs', gallons: 'gal' } as const;
 export type FuelUnit = (typeof FuelUnit)[keyof typeof FuelUnit];
@@ -40,6 +42,8 @@ export interface AircraftPerformance {
   readonly minRunwayFeet: number | null;
   /** Little Navmap's `RunwayType`; null when not given. */
   readonly runwayType?: LnmRunwayType | null | undefined;
+  /** What the generator plans for; missing: guessed from the fuel and the speed. */
+  readonly aircraftClass?: AircraftClassId | null | undefined;
 }
 
 /** A stored profile. */
@@ -129,4 +133,22 @@ export function parseLnmPerf(xml: string, fileName: string | null = null): Aircr
     minRunwayFeet: positive(element(perf, 'MinRunwayLengthFt')),
     runwayType: parseRunwayType(text(element(perf, 'RunwayType'))),
   };
+}
+
+/**
+ * The class a profile plans with: the one the pilot set, else a guess
+ * from the fuel and the cruise speed (no speed: the most common class).
+ */
+export function profileClass(profile: AircraftPerformance): AircraftClassId {
+  if (profile.aircraftClass !== undefined && profile.aircraftClass !== null)
+    return profile.aircraftClass;
+  const speed = profile.cruise.speedKts;
+  if (profile.jetFuel) {
+    if (speed !== null && speed >= ClassGuessKts.jet) return AircraftClassId.jet;
+    if (speed !== null && speed >= ClassGuessKts.regionalTurboprop)
+      return AircraftClassId.regionalTurboprop;
+    return AircraftClassId.turboprop;
+  }
+  if (speed !== null && speed < ClassGuessKts.ultralight) return AircraftClassId.ultralight;
+  return AircraftClassId.lightPiston;
 }
