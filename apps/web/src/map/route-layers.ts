@@ -15,9 +15,13 @@ export interface DrawnRoute {
     readonly latitude: number;
     readonly longitude: number;
   }[];
-  /** A leg with an IFR route is drawn along its points (section 22). */
+  /**
+   * A leg with an IFR route is drawn along its points (section 22); else
+   * through its waypoints, so a loop out of one airport shows where it goes.
+   */
   readonly legs: readonly (Pick<RouteLeg, 'alternates'> & {
     readonly ifr?: Pick<IfrRoute, 'points'>;
+    readonly waypoints?: readonly { readonly latitude: number; readonly longitude: number }[];
   })[];
   /**
    * The route can be changed from the map (an open tour): the popup of a
@@ -124,10 +128,9 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
   const coordinates = acrossDateLine(
     candidate.airports.flatMap((airport, index) => [
       [airport.longitude, airport.latitude],
-      ...(candidate.legs[index]?.ifr?.points ?? []).map((point) => [
-        point.longitude,
-        point.latitude,
-      ]),
+      ...(candidate.legs[index]?.ifr?.points ?? candidate.legs[index]?.waypoints ?? []).map(
+        (point) => [point.longitude, point.latitude],
+      ),
     ]),
   );
   const seen = new Set<string>();

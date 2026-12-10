@@ -101,6 +101,28 @@ describe('route layers', () => {
     ]);
   });
 
+  it('draws a loop out of one airport through its waypoints', () => {
+    const base = loop.airports[0] as (typeof loop.airports)[number];
+    const features = routeFeatures({
+      airports: [base, base],
+      legs: [
+        {
+          alternates: [],
+          waypoints: [
+            { latitude: 50.2, longitude: 9.1 },
+            { latitude: 50.4, longitude: 8.2 },
+          ],
+        },
+      ],
+    });
+    expect(features.line.features[0]?.geometry.coordinates).toEqual([
+      [base.longitude, base.latitude],
+      [9.1, 50.2],
+      [8.2, 50.4],
+      [base.longitude, base.latitude],
+    ]);
+  });
+
   it('shows each alternate once and leaves out airports on the route', () => {
     const features = routeFeatures(loop);
     expect(features.alternates.features.map((feature) => feature.properties.ident)).toEqual([
