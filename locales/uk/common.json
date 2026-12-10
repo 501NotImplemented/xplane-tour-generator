@@ -1780,6 +1780,22 @@
     "facts_one": "версія {{version}}, завершено {{day}}, {{count}} етап, {{nm}} NM",
     "facts_few": "версія {{version}}, завершено {{day}}, {{count}} етапи, {{nm}} NM",
     "facts_many": "версія {{version}}, завершено {{day}}, {{count}} етапів, {{nm}} NM",
-    "facts_other": "версія {{version}}, завершено {{day}}, {{count}} етапу, {{nm}} NM"
+    "facts_other": "версія {{version}}, завершено {{day}}, {{count}} етапу, {{nm}} NM",
+    "certificate": "Сертифікат"
+  },
+  "certificate": {
+    "title": "Сертифікат про пролетений тур",
+    "missing": "Цю нагороду не знайдено.",
+    "pilot": "Ім'я пілота",
+    "print": "Друкувати",
+    "printHint": "У вікні друку «Зберегти як PDF» створить PDF. Ім'я зберігається лише в цьому браузері.",
+    "flew": "пролетів(-ла) тур",
+    "finished": "завершено {{day}}",
+    "dates": "з {{from}} по {{to}}",
+    "footer": "Версія туру {{version}}. Особистий запис X-Plane Tour Generator на цьому комп'ютері; його не видає жодна організація.",
+    "route_one": "{{from}} – {{to}}, {{count}} етап, {{nm}} NM",
+    "route_few": "{{from}} – {{to}}, {{count}} етапи, {{nm}} NM",
+    "route_many": "{{from}} – {{to}}, {{count}} етапів, {{nm}} NM",
+    "route_other": "{{from}} – {{to}}, {{count}} етапу, {{nm}} NM"
   }
 }

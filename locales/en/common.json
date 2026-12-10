@@ -1702,6 +1702,20 @@
     "title_one": "Tour awards ({{count}})",
     "title_other": "Tour awards ({{count}})",
     "facts_one": "version {{version}}, finished {{day}}, {{count}} leg, {{nm}} NM",
-    "facts_other": "version {{version}}, finished {{day}}, {{count}} legs, {{nm}} NM"
+    "facts_other": "version {{version}}, finished {{day}}, {{count}} legs, {{nm}} NM",
+    "certificate": "Certificate"
+  },
+  "certificate": {
+    "title": "Certificate of a tour flown",
+    "missing": "This award was not found.",
+    "pilot": "Pilot's name",
+    "print": "Print",
+    "printHint": "In the print dialog, \"Save as PDF\" makes a PDF. The name is kept in this browser only.",
+    "flew": "flew the tour",
+    "finished": "finished on {{day}}",
+    "dates": "from {{from}} to {{to}}",
+    "footer": "Tour version {{version}}. A personal record kept by X-Plane Tour Generator on this computer; not issued by any organisation.",
+    "route_one": "{{from}} – {{to}}, {{count}} leg, {{nm}} NM",
+    "route_other": "{{from}} – {{to}}, {{count}} legs, {{nm}} NM"
   }
 }

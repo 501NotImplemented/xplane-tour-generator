@@ -1552,6 +1552,17 @@ export const CommonKey = {
   awardsEvidenceTrack: 'awards.evidenceTrack',
   awardsEvidenceLogbook: 'awards.evidenceLogbook',
   awardsEvidenceMixed: 'awards.evidenceMixed',
+  certificateTitle: 'certificate.title',
+  certificateRoute: 'certificate.route',
+  certificateMissing: 'certificate.missing',
+  certificatePilot: 'certificate.pilot',
+  certificatePrint: 'certificate.print',
+  certificatePrintHint: 'certificate.printHint',
+  certificateFlew: 'certificate.flew',
+  certificateFinished: 'certificate.finished',
+  certificateDates: 'certificate.dates',
+  certificateFooter: 'certificate.footer',
+  awardsCertificate: 'awards.certificate',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 
