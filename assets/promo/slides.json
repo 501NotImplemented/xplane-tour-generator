@@ -1,0 +1,67 @@
+{
+  "size": { "width": 1600, "height": 900 },
+  "slides": [
+    {
+      "id": "01-title",
+      "kicker": "Tours for X-Plane 12",
+      "title": ["Your next tour,", { "accent": "planned for you" }],
+      "lead": "Multi-leg tours that fit your aircraft, with a booklet to fly them and a logbook that checks them.",
+      "points": []
+    },
+    {
+      "id": "02-plan",
+      "kicker": "Plan",
+      "title": ["A tour in", { "accent": "one click" }],
+      "points": [
+        "A loop from your base, A to B, or hub and spoke",
+        "Legs and runways that fit your aircraft class",
+        "Installed scenery first, alternates on every leg"
+      ],
+      "app": "02-plan.jpg"
+    },
+    {
+      "id": "03-booklet",
+      "kicker": "Booklet",
+      "title": ["Know every leg", { "accent": "before you fly it" }],
+      "points": [
+        "Sights along the way, VFR points and airspaces",
+        "Runways, frequencies and charts of each airport",
+        "Print it or save it as a PDF for your tablet"
+      ],
+      "app": "03-booklet.jpg"
+    },
+    {
+      "id": "04-fly",
+      "kicker": "Fly",
+      "title": ["Fly it,", { "accent": "it checks itself" }],
+      "points": [
+        "Flights recorded from X-Plane as you fly",
+        "Each flight checked against the next leg",
+        "The next leg on a second screen or in VR"
+      ],
+      "app": "04-fly.jpg"
+    },
+    {
+      "id": "05-grand",
+      "kicker": "Grand tours",
+      "title": ["Every airport", { "accent": "of a country" }],
+      "points": [
+        "A country, its regions or an area you draw",
+        "Split into parts you fly as ordinary tours",
+        "Landings count even when flown outside the tour"
+      ],
+      "app": "05-grand.jpg"
+    },
+    {
+      "id": "06-logbook",
+      "kicker": "Logbook",
+      "title": ["Your flights,", { "accent": "your awards" }],
+      "points": [
+        "Statistics, a passport of countries landed in",
+        "A badge and a certificate for each finished tour",
+        "Kept on your computer, no account needed"
+      ],
+      "app": "06-logbook.jpg"
+    }
+  ]
+}
