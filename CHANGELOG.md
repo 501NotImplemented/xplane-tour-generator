@@ -41,6 +41,10 @@ section becomes the notes of the GitHub release.
   day and airport of the first landing, and the countries of each
   continent.
 
+0.3.0 was not published on its own: everything listed under 0.3.0 in
+[CHANGELOG.md](https://github.com/501NotImplemented/xplane-tour-generator/blob/main/CHANGELOG.md#030)
+is in this release too.
+
 ## 0.3.0
 
 ### Added
