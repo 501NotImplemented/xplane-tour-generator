@@ -174,7 +174,11 @@ export interface HttpServerServices {
     readonly set: (paths: {
       readonly logbook: string | null;
       readonly aircraftProfiles: string | null;
+      /** Absent: unchanged. */
+      readonly xplane?: string | null;
     }) => Promise<void>;
+    /** Whether the folder holds an X-Plane (its Resources/plugins). */
+    readonly isXPlaneFolder: (folder: string) => Promise<boolean>;
     /** Shows the Windows dialog; null: closed without a pick. */
     readonly pick: (request: {
       readonly kind: 'file' | 'folder';
@@ -231,7 +235,11 @@ const ScoreWeightsBody = z.object({
 /** Longest path Windows takes. */
 const MaxPathLength = 32_767;
 const PathValue = z.string().trim().max(MaxPathLength).nullable();
-const PathsBody = z.object({ logbook: PathValue, aircraftProfiles: PathValue });
+const PathsBody = z.object({
+  logbook: PathValue,
+  aircraftProfiles: PathValue,
+  xplane: PathValue.optional(),
+});
 const MaxDialogText = 200;
 const PickPathBody = z.object({
   kind: z.enum(['file', 'folder']),
@@ -488,9 +496,13 @@ export async function createHttpServer(services: HttpServerServices) {
     if (services.paths === undefined)
       return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
     const blank = (value: string | null) => (value === null || value === '' ? null : value);
+    const xplane = body.data.xplane === undefined ? undefined : blank(body.data.xplane);
+    if (typeof xplane === 'string' && !(await services.paths.isXPlaneFolder(xplane)))
+      return reply.code(HttpStatus.badRequest).send({ error: 'not-xplane-folder' });
     await services.paths.set({
       logbook: blank(body.data.logbook),
       aircraftProfiles: blank(body.data.aircraftProfiles),
+      ...(xplane === undefined ? {} : { xplane }),
     });
     return services.paths.settings();
   });

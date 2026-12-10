@@ -474,6 +474,41 @@ describe('HTTP server', () => {
     await server.close();
   });
 
+  it('keeps another X-Plane folder only when it holds an X-Plane', async () => {
+    const saved: unknown[] = [];
+    const { server } = await createServer({
+      paths: {
+        settings: async () => ({
+          logbook: null,
+          aircraftProfiles: null,
+          logbookRead: null,
+          logbookFiles: 0,
+          aircraftProfilesFound: false,
+          xplane: null,
+          xplaneInUse: null,
+        }),
+        set: async (paths) => {
+          saved.push(paths);
+        },
+        pick: async () => null,
+        isXPlaneFolder: async (folder) => folder === 'D:/X-Plane 12',
+      },
+    });
+    const put = (body: unknown) =>
+      server.inject({
+        method: 'PUT',
+        url: ApiPath.settingsPaths,
+        headers: { ...headers, [ApiHeader.sessionToken]: token },
+        payload: body as object,
+      });
+    const paths = { logbook: null, aircraftProfiles: null };
+    expect((await put({ ...paths, xplane: 'D:/Games' })).statusCode).toBe(400);
+    expect((await put({ ...paths, xplane: 'D:/X-Plane 12' })).statusCode).toBe(200);
+    expect((await put(paths)).statusCode).toBe(200);
+    expect(saved).toEqual([{ ...paths, xplane: 'D:/X-Plane 12' }, paths]);
+    await server.close();
+  });
+
   it('gives the TAFs of known airports only, many at once', async () => {
     const asked: string[][] = [];
     const { server } = await createServer({

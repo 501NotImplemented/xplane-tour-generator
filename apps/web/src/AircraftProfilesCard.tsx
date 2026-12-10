@@ -16,6 +16,7 @@ import {
   type RequiredPerformance,
 } from '@xtour/core';
 import { api } from './api-client';
+import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
 import {
   emptyProfileDraft,
@@ -35,6 +36,7 @@ const MissingKeys: Readonly<Record<RequiredPerformance, CommonKey>> = {
 /** `onChanged`: a profile was added, changed or removed. */
 export function AircraftProfilesCard({ onChanged }: { readonly onChanged?: () => void }) {
   const { t } = useTranslation();
+  const confirm = useConfirm();
   const [profiles, setProfiles] = useState<readonly ListedProfile[]>();
   const [unreadable, setUnreadable] = useState(0);
   const [editing, setEditing] = useState<{ id?: string; draft: ProfileDraft }>();
@@ -128,7 +130,16 @@ export function AircraftProfilesCard({ onChanged }: { readonly onChanged?: () =>
                 <button
                   type="button"
                   disabled={busy}
-                  onClick={() => void run(() => api.removeAircraftProfile(profile.id))}
+                  className="danger-quiet"
+                  onClick={() =>
+                    void confirm({
+                      message: t(CommonKey.profilesRemoveConfirm, { name: profile.name }),
+                      action: t(CommonKey.profilesRemove),
+                      danger: true,
+                    }).then((ok) => {
+                      if (ok) void run(() => api.removeAircraftProfile(profile.id));
+                    })
+                  }
                 >
                   {t(CommonKey.profilesRemove)}
                 </button>

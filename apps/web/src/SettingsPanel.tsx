@@ -66,29 +66,6 @@ export function SettingsPanel({
         </span>
       </div>
 
-      <h3>{t(CommonKey.shellTranslations)}</h3>
-      {locales && locales.issues.length === 0 && <p>{t(CommonKey.translationReportClean)}</p>}
-      {locales && locales.issues.length > 0 && (
-        <>
-          <p>{t(CommonKey.translationReportIssues, { count: locales.issues.length })}</p>
-          <ul className="issues">
-            {locales.issues.map((issue, index) => (
-              <li key={index}>
-                <code>
-                  {issue.locale}/{issue.namespace} {issue.key}
-                </code>{' '}
-                {issue.kind}: {issue.detail}
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
-      <p>
-        <button type="button" onClick={() => void api.reloadTranslations()}>
-          {t(CommonKey.settingsReloadTranslations)}
-        </button>
-      </p>
-
       <ScoringSettings />
 
       <PathsSettings />
@@ -96,6 +73,32 @@ export function SettingsPanel({
       <SourcesSettings />
 
       <CompanionSettings />
+
+      {/* For translators: the issues of the locale files, and reading them again. */}
+      <details className="settings-diagnostics">
+        <summary>{t(CommonKey.shellTranslations)}</summary>
+        {locales && locales.issues.length === 0 && <p>{t(CommonKey.translationReportClean)}</p>}
+        {locales && locales.issues.length > 0 && (
+          <>
+            <p>{t(CommonKey.translationReportIssues, { count: locales.issues.length })}</p>
+            <ul className="issues">
+              {locales.issues.map((issue, index) => (
+                <li key={index}>
+                  <code>
+                    {issue.locale}/{issue.namespace} {issue.key}
+                  </code>{' '}
+                  {issue.kind}: {issue.detail}
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+        <p>
+          <button type="button" onClick={() => void api.reloadTranslations()}>
+            {t(CommonKey.settingsReloadTranslations)}
+          </button>
+        </p>
+      </details>
 
       <h3>{t(CommonKey.shellAbout)}</h3>
       <p>{t(health ? CommonKey.statusServerRunning : CommonKey.appServerDown)}</p>
@@ -211,6 +214,7 @@ function PathsSettings() {
   const [paths, setPaths] = useState<PathSettings>();
   const [logbook, setLogbook] = useState('');
   const [profiles, setProfiles] = useState('');
+  const [xplane, setXPlane] = useState('');
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState<CommonKey>();
 
@@ -218,6 +222,7 @@ function PathsSettings() {
     setPaths(next);
     setLogbook(next.logbook ?? '');
     setProfiles(next.aircraftProfiles ?? '');
+    setXPlane(next.xplane ?? '');
   };
   useEffect(() => {
     api.pathSettings().then(show, () => undefined);
@@ -239,6 +244,46 @@ function PathsSettings() {
     } finally {
       setBusy(false);
     }
+  };
+
+  /** Keeps another X-Plane folder; it is used after a restart. */
+  const saveXPlane = async (folder: string) => {
+    setBusy(true);
+    setFailed(undefined);
+    try {
+      show(
+        await api.setPaths({
+          logbook: paths?.logbook ?? null,
+          aircraftProfiles: paths?.aircraftProfiles ?? null,
+          xplane: blank(folder),
+        }),
+      );
+    } catch {
+      setFailed(CommonKey.pathsNotXPlane);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const pickXPlane = async () => {
+    setBusy(true);
+    setFailed(undefined);
+    let picked: string | null;
+    try {
+      picked = (
+        await api.pickPath({
+          kind: 'folder',
+          title: t(CommonKey.pathsPickXPlane),
+          initial: blank(xplane) ?? paths?.xplaneInUse ?? null,
+        })
+      ).path;
+    } catch {
+      setFailed(CommonKey.pathsPickFailed);
+      setBusy(false);
+      return;
+    }
+    setBusy(false);
+    if (picked !== null) await saveXPlane(picked);
   };
 
   /** Shows the Windows dialog, then keeps what was picked. */
@@ -279,6 +324,38 @@ function PathsSettings() {
           void save({ logbook, profiles });
         }}
       >
+        <label htmlFor="settings-xplane">{t(CommonKey.pathsXPlane)}</label>
+        <div className="path-row">
+          <input
+            id="settings-xplane"
+            type="text"
+            spellCheck={false}
+            value={xplane}
+            onChange={(event) => setXPlane(event.target.value)}
+            onKeyDown={(event) => {
+              if (event.key !== 'Enter') return;
+              event.preventDefault();
+              void saveXPlane(xplane);
+            }}
+          />
+          <button type="button" disabled={busy} onClick={() => void pickXPlane()}>
+            {t(CommonKey.pathsPickFolder)}
+          </button>
+          {xplane.trim() !== (paths.xplane ?? '') && (
+            <button
+              type="button"
+              className="primary"
+              disabled={busy}
+              onClick={() => void saveXPlane(xplane)}
+            >
+              {t(CommonKey.pathsSave)}
+            </button>
+          )}
+        </div>
+        <p className="muted small">{t(CommonKey.pathsXPlaneHint)}</p>
+        {paths.xplane !== null && paths.xplane !== paths.xplaneInUse && (
+          <p className="warning-text">{t(CommonKey.pathsXPlaneRestart)}</p>
+        )}
         <label htmlFor="settings-logbook">{t(CommonKey.pathsLogbook)}</label>
         <div className="path-row">
           <input

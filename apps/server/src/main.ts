@@ -518,14 +518,23 @@ async function main(): Promise<void> {
         const folder = settings.paths.aircraftProfiles;
         return {
           ...settings.paths,
+          xplane: settings.xplane.installationPath,
+          xplaneInUse: installationPath,
           logbookRead,
           logbookFiles: logbookRead === null ? 0 : (await logbookFiles(logbookRead)).length,
           aircraftProfilesFound:
             folder !== null && (await stat(folder).catch(() => null))?.isDirectory() === true,
         };
       },
-      set: async (paths) => {
-        settings = { ...settings, paths };
+      set: async ({ xplane, ...paths }) => {
+        settings = {
+          ...settings,
+          paths,
+          // Read at start: the new folder is used after a restart.
+          ...(xplane === undefined
+            ? {}
+            : { xplane: { ...settings.xplane, installationPath: xplane } }),
+        };
         await settingsStore.save(settings);
         // The flights match the logbook again with the new file.
         await flightService.matchLogbook().catch((error: unknown) => {
@@ -533,6 +542,9 @@ async function main(): Promise<void> {
         });
       },
       pick: (request) => pickPath(request),
+      isXPlaneFolder: async (folder) =>
+        (await stat(path.join(folder, 'Resources', 'plugins')).catch(() => null))?.isDirectory() ===
+        true,
     },
     sources: {
       settings: () => ({ openAipKey: settings.sources.openAipApiKey !== null }),
