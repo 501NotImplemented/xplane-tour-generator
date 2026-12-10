@@ -1288,6 +1288,8 @@ dialog.fly-leg label:not(.choice) {
   font: inherit;
   font-weight: 700;
   text-align: left;
+  /* Buttons centre their content; a group's name starts at the left. */
+  justify-content: flex-start;
   cursor: pointer;
 }
 
