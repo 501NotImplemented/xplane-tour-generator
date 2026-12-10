@@ -10,6 +10,7 @@ import { initializeI18n } from './i18n';
 import { App } from './App';
 import { Booklet } from './booklet/Booklet';
 import { GrandBooklet } from './booklet/GrandBooklet';
+import { AwardCertificate } from './booklet/AwardCertificate';
 import { ConfirmProvider } from './ConfirmDialog';
 import { LengthUnitProvider } from './length-unit';
 import '@fontsource/b612-mono/400.css';
@@ -26,6 +27,7 @@ async function start(): Promise<void> {
   const query = new URLSearchParams(window.location.search);
   const booklet = query.get(BookletPage.tourParameter);
   const grandBooklet = query.get(BookletPage.grandTourParameter);
+  const certificate = query.get(BookletPage.certificateParameter);
   await initializeI18n(query.get(BookletPage.languageParameter) ?? health.uiLanguage);
 
   const container = document.getElementById('root');
@@ -38,6 +40,11 @@ async function start(): Promise<void> {
             <Booklet tourId={booklet} />
           ) : grandBooklet !== null ? (
             <GrandBooklet grandTourId={grandBooklet} />
+          ) : certificate !== null ? (
+            <AwardCertificate
+              tourId={certificate}
+              version={query.get(BookletPage.versionParameter) ?? ''}
+            />
           ) : (
             <App />
           )}

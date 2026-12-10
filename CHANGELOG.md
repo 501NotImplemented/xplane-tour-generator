@@ -22,6 +22,10 @@ section becomes the notes of the GitHub release.
   a logbook; one: some legs marked by hand), on the tour's page and in
   Statistics. One per version of a tour, kept in `awards.json` when the
   tour is changed or deleted. MCP tool `list_awards`.
+- A certificate for each tour award: a landscape page with the badge,
+  the tour, its dates and how the legs were shown flown, and the pilot's
+  name (typed on the page, kept in the browser only); print it, or save
+  it as a PDF from the print dialog.
 - Event catalog: arrival pages of the organisers (read 2026-12-10) for
   Classic Fighters Omaka, Abbotsford, Shuttleworth, Popham, Aviatická
   pouť, Triple Tree, Valdez, the AOPA Buckeye fly-in, SleapKosh and
