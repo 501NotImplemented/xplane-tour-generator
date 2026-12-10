@@ -29,11 +29,11 @@ import { NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { AirportsCard } from './AirportsCard';
 import { FlightsCard } from './FlightsCard';
 import { StatisticsCard } from './StatisticsCard';
-import { FerrySection } from './FerrySection';
+import { AircraftProfilesCard } from './AircraftProfilesCard';
+import { FerryPlannerCard } from './FerryPlannerCard';
 import { FlyingPanel } from './FlyingPanel';
 import { GeneratorCard } from './GeneratorCard';
 import { GrandTourCard } from './GrandTourCard';
-import { SeriesCard } from './SeriesCard';
 import { AirlineCard } from './AirlineCard';
 import { SettingsPanel } from './SettingsPanel';
 import { SimulatorCard } from './SimulatorCard';
@@ -72,6 +72,8 @@ export function App() {
   const sessionExpired = useSessionExpired();
   const [theme, setTheme] = useTheme();
   const [section, setSectionState] = useState<Section>(loadSection);
+  /** Changes when a profile was saved or removed: the ferry planner reads them again. */
+  const [profilesVersion, setProfilesVersion] = useState(0);
   // Each section draws its own route; the map shows the one of the section in view.
   const [routes, setRoutes] = useState<Partial<Record<Section, DrawnRoute>>>({});
   // The logbook's page: its flights, or the statistics (which draw a route of their own).
@@ -90,7 +92,6 @@ export function App() {
       plan: setter(Section.plan),
       tours: setter(Section.tours),
       grand: setter(Section.grand),
-      series: setter(Section.series),
       airlines: setter(Section.airlines),
       fly: setter(Section.fly),
       ferry: setter(Section.ferry),
@@ -273,23 +274,6 @@ export function App() {
             />,
           )}
           {panel(
-            Section.series,
-            <SeriesCard
-              onShow={showRoute.series}
-              onOpenTour={(id) => {
-                setToursRevision((revision) => revision + 1);
-                setOpenTour(id);
-                setSection(Section.tours);
-              }}
-              onToursChanged={() => {
-                // An open tour would redraw the map over the series.
-                setOpenTour(undefined);
-                setToursRevision((revision) => revision + 1);
-              }}
-              refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
-            />,
-          )}
-          {panel(
             Section.airlines,
             <AirlineCard
               onShow={showRoute.airlines}
@@ -351,7 +335,18 @@ export function App() {
               </div>
             </>,
           )}
-          {panel(Section.ferry, <FerrySection onShow={showRoute.ferry} />)}
+          {panel(
+            Section.ferry,
+            <FerryPlannerCard
+              onShow={showRoute.ferry}
+              profilesVersion={profilesVersion}
+              onOpenProfiles={() => setSection(Section.aircraft)}
+            />,
+          )}
+          {panel(
+            Section.aircraft,
+            <AircraftProfilesCard onChanged={() => setProfilesVersion((version) => version + 1)} />,
+          )}
           {panel(
             Section.airports,
             <AirportsCard

@@ -306,6 +306,8 @@ export interface GrandTourSummary {
   readonly updatedAt: string;
   /** A route someone else laid out: where it comes from. */
   readonly authored?: string;
+  /** Made from a series template: the series' id. */
+  readonly series?: string;
   /** The first stage with a cover or a photo: the card's picture. */
   readonly pictureTour?: {
     readonly id: string;

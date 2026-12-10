@@ -2332,3 +2332,44 @@ dialog.fly-leg label:not(.choice) {
   white-space: nowrap;
   border-bottom: 1px solid var(--rule);
 }
+
+/* Forms of the ferry planner and the aircraft profiles: each label above
+   its field, fields in columns as wide as the panel allows. */
+.stacked-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 12px 16px;
+  align-items: start;
+}
+
+.stacked-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.stacked-form label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  align-self: end;
+  padding-bottom: 6px;
+}
+
+.stacked-form input:not([type='checkbox']),
+.stacked-form select {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.stacked-form .ferry-wide,
+.stacked-form .aircraft-field,
+.stacked-form > p {
+  grid-column: 1 / -1;
+}
+
+.stacked-form > p {
+  margin: 0;
+}

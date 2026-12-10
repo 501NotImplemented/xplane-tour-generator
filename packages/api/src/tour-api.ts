@@ -1460,9 +1460,28 @@ export class TourApi {
     readonly source: string;
     readonly url?: string | undefined;
   }): Promise<GrandTourView> {
-    const library = this.grandLibrary();
+    const grandTour: GrandTour = {
+      ...(await this.grandTourOfTours(input.name, input.tourIds)),
+      authored: {
+        source: cleanText(input.source).slice(0, GrandTourLimit.maxSourceLength),
+        ...(input.url === undefined ? {} : { url: input.url }),
+      },
+    };
+    await this.grandLibrary().save(grandTour);
+    return this.grandView(grandTour);
+  }
+
+  /**
+   * A grand tour whose parts are the given tours, as they are: the
+   * airports of their stops are its targets.
+   */
+  private async grandTourOfTours(
+    name: string,
+    tourIds: readonly string[],
+    keep?: GrandTour,
+  ): Promise<GrandTour> {
     const tours: Tour[] = [];
-    for (const id of input.tourIds) {
+    for (const id of tourIds) {
       const tour = await this.library().get(id);
       if (tour === undefined) throw new ApiError(ApiErrorCode.noSuchTour, `No tour ${id}.`);
       tours.push(tour);
@@ -1488,12 +1507,12 @@ export class TourApi {
     const longest = Math.max(...tours.map((tour) => tour.legs.length));
     const start = first.stops[0]?.ident ?? lastStop.ident;
     const at = this.now().toISOString();
-    const grandTour: GrandTour = {
+    return {
       format: GrandTourFormat.name,
       formatVersion: GrandTourFormat.version,
-      id: this.newId(),
-      name: cleanText(input.name).slice(0, GrandTourLimit.maxNameLength),
-      createdAt: at,
+      id: keep?.id ?? this.newId(),
+      name: cleanText(name).slice(0, GrandTourLimit.maxNameLength),
+      createdAt: keep?.createdAt ?? at,
       updatedAt: at,
       request: {
         countries,
@@ -1519,13 +1538,39 @@ export class TourApi {
         idents: tour.stops.map((stop) => stop.ident),
       })),
       replans: 0,
-      authored: {
-        source: cleanText(input.source).slice(0, GrandTourLimit.maxSourceLength),
-        ...(input.url === undefined ? {} : { url: input.url }),
-      },
     };
-    await library.save(grandTour);
-    return this.grandView(grandTour);
+  }
+
+  /** The grand tour made of a series' tours, if it has one. */
+  private async seriesGrandTour(seriesId: string): Promise<GrandTour | undefined> {
+    if (this.options.grandTours === undefined) return undefined;
+    for (const summary of await this.grandLibrary().list()) {
+      if (summary.series !== seriesId) continue;
+      return this.grandLibrary().get(summary.id);
+    }
+    return undefined;
+  }
+
+  /**
+   * Keeps the series' grand tour in step with its tours: made with the
+   * first kept tour, its parts the series' tours still in the library.
+   */
+  private async syncSeriesGrandTour(series: Series): Promise<void> {
+    if (this.options.grandTours === undefined) return;
+    const kept: string[] = [];
+    for (const ref of series.tours) {
+      if ((await this.library().get(ref.tourId)) !== undefined) kept.push(ref.tourId);
+    }
+    const existing = await this.seriesGrandTour(series.id);
+    if (kept.length === 0) {
+      if (existing !== undefined) await this.grandLibrary().remove(existing.id, this.now());
+      return;
+    }
+    const grandTour: GrandTour = {
+      ...(await this.grandTourOfTours(series.name, kept, existing)),
+      series: { id: series.id },
+    };
+    await this.grandLibrary().save(grandTour);
   }
 
   /** The whole grand tour in one `.xtour`: each part's tour package inside. */
@@ -2354,6 +2399,12 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
         'This grand tour flies a route its author laid out; it is not planned again.',
       );
     }
+    if (grandTour.series !== undefined) {
+      throw new ApiError(
+        ApiErrorCode.badGrandTour,
+        'This grand tour is a series; add tours from its template instead.',
+      );
+    }
     const tours = await this.stageTours(grandTour);
     const kept = grandTour.stages.filter((stage) => {
       const tour = tours.get(stage.tourId);
@@ -2452,8 +2503,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
 
   /** Moves the grand tour to the trash; its stage tours stay in the library. */
   async removeGrandTour(input: GrandTourIdInput): Promise<RemoveTourResult> {
+    const series = (await this.grandLibrary().get(input.id))?.series;
     const moved = await this.grandLibrary().remove(input.id, this.now());
     if (!moved) throw this.noSuchGrandTour(input.id);
+    // A series' grand tour and its series go together; its tours stay.
+    if (series !== undefined) await this.seriesLibrary().remove(series.id, this.now());
     return { id: input.id, movedToTrash: true };
   }
 
@@ -2693,6 +2747,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       planned: input.count,
     };
     await library.save(series);
+    await this.syncSeriesGrandTour(series);
     return this.seriesView(series);
   }
 
@@ -2744,6 +2799,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       planned: to,
     };
     await this.seriesLibrary().save(updated);
+    await this.syncSeriesGrandTour(updated);
     return this.seriesView(updated);
   }
 
@@ -2815,6 +2871,8 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
   async removeSeries(input: SeriesIdInput): Promise<RemoveTourResult> {
     const moved = await this.seriesLibrary().remove(input.id, this.now());
     if (!moved) throw this.noSuchSeries(input.id);
+    const grandTour = await this.seriesGrandTour(input.id);
+    if (grandTour !== undefined) await this.grandLibrary().remove(grandTour.id, this.now());
     return { id: input.id, movedToTrash: true };
   }
 

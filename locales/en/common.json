@@ -623,7 +623,8 @@
     "series": "Series",
     "airlines": "Airlines",
     "statistics": "Statistics",
-    "ferry": "Ferry flight"
+    "ferry": "Ferry flight",
+    "aircraft": "Aircraft profiles"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -1168,7 +1169,11 @@
     "authored": "The route of {{source}}, flown as its author laid it out.",
     "authoredPage": "Its page",
     "listFlown": "{{flown}} of {{total}} legs flown",
-    "listAuthored": "Author's route"
+    "listAuthored": "Author's route",
+    "kindArea": "Every airport of an area",
+    "kindSeries": "Tours from a template",
+    "kindSeriesHint": "Many separate tours from one pattern (gravel strips near a base, loops across a country); the ones you keep become the parts of the grand tour, flown in any order. More can be added later.",
+    "listSeries": "From a template"
   },
   "series": {
     "title": "Tour series",
@@ -1422,7 +1427,9 @@
     "name": "Tour name",
     "save": "Save as a tour",
     "saved": "Saved as “{{name}}” in Tours.",
-    "classHint": "For runways only: the runway length and surfaces this type uses. Range, speed and fuel come from the profile; legs are flown at any hour."
+    "classHint": "For runways only: the runway length and surfaces this type uses. Range, speed and fuel come from the profile; legs are flown at any hour.",
+    "openProfiles": "Aircraft profiles…",
+    "profilesHint": "Profiles are kept under Aircraft profiles; the ferry and the tours both use them."
   },
   "timetable": {
     "title": "Timetable from a picture",

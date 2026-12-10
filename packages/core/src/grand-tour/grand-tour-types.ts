@@ -128,6 +128,11 @@ export interface GrandTour {
    * in stages): it is flown as it is and never planned again.
    */
   readonly authored?: GrandTourAuthored | undefined;
+  /**
+   * Tours made from a series template: each part is one tour of the
+   * series, flown in any order; more are added from the same template.
+   */
+  readonly series?: { readonly id: string } | undefined;
 }
 
 /** Where an authored grand tour's route comes from. */

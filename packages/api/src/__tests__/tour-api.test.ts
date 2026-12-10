@@ -1369,6 +1369,7 @@ describe('tour series', () => {
       airports: source,
       tours: library,
       series: new SeriesLibrary(path.join(directory, 'series')),
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
       visited: async () => visited,
       now: () => new Date(now.getTime() + (tick += 1) * 1000),
       newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 300).padStart(12, '0')}`,
@@ -1432,11 +1433,35 @@ describe('tour series', () => {
     expect(added.series.planned).toBe(6);
     expect(added.tours.map((tour) => tour.name)).toEqual(['Field loops 01', 'Field loops 06']);
 
+    // The series is a grand tour: its kept tours are the parts.
+    const grand = (await api.listGrandTours()).grandTours;
+    expect(grand).toEqual([
+      expect.objectContaining({ name: 'Field loops', series: view.series.id, stages: 2 }),
+    ]);
+    const grandView = await api.getGrandTour({ id: present(grand[0]).id });
+    expect(grandView.grandTour.stages.map((stage) => stage.tourId)).toEqual(
+      added.tours.map((tour) => tour.tourId),
+    );
+    await expect(api.replanGrandTour({ id: present(grand[0]).id })).rejects.toMatchObject({
+      code: ApiErrorCode.badGrandTour,
+    });
+
     await api.removeSeries({ id: view.series.id });
     expect((await api.listSeries()).series).toEqual([]);
+    expect((await api.listGrandTours()).grandTours).toEqual([]);
     await expect(api.getSeries({ id: view.series.id })).rejects.toMatchObject({
       code: ApiErrorCode.noSuchSeries,
     });
+  });
+
+  it('removes the series with its grand tour; the tours stay', async () => {
+    const { api, library } = await withSeries();
+    const preview = await api.previewSeries(input);
+    const view = await api.createSeries({ template: preview.template, count: 4, indexes: [0] });
+    const grand = present((await api.listGrandTours()).grandTours[0]);
+    await api.removeGrandTour({ id: grand.id });
+    expect((await api.listSeries()).series).toEqual([]);
+    expect(await library.get(present(view.tours[0]).tourId)).toBeDefined();
   });
 
   it('labels its tours not reviewed until the author marks them', async () => {
