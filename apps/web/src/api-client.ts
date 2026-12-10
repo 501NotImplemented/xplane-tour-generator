@@ -32,6 +32,7 @@ import {
   type CompanionStatus,
   type TafReports,
   type PilotStatisticsResponse,
+  type TourAward,
   type AircraftPerformance,
   type AircraftProfile,
   type Timetable,
@@ -1036,6 +1037,13 @@ export const api = {
   toursForAircraft: async (profileId: string): Promise<ToursForAircraft> =>
     send('GET', ApiPath.aircraftProfileTourFit.replace(':id', encodeURIComponent(profileId))),
 
+  /** The pilot's tour awards, newest first. */
+  awards: async (): Promise<TourAward[]> =>
+    (
+      (await (await expectOk(await fetch(ApiPath.awards))).json()) as {
+        awards: TourAward[];
+      }
+    ).awards,
   pilotStatistics: async (): Promise<PilotStatisticsResponse> =>
     (
       await expectOk(await fetch(ApiPath.pilotStatistics))

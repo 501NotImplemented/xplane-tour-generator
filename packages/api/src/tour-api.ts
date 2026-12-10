@@ -27,6 +27,8 @@ import {
   candidateWeather,
   type CandidateWeather,
   type PilotStatistics,
+  type TourAward,
+  withNewAwards,
   type MetarReports,
   type TafReports,
   WarningCode,
@@ -180,6 +182,7 @@ import {
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import type { AircraftProfileLibrary } from './aircraft-profile-library';
+import type { AwardLibrary } from './award-library';
 import {
   TimetableLimit,
   type ImportTimetableInput,
@@ -337,6 +340,8 @@ export interface TourApiOptions {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft performance profiles (ferry flights). */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  /** The pilot's tour awards; absent: not offered. */
+  readonly awards?: AwardLibrary;
   /** The pilot's timetables, read from pictures; absent: not offered. */
   readonly timetables?: TimetableLibrary;
   /** TAFs for airports (aviationweather.gov); absent: no weather check. */
@@ -703,6 +708,45 @@ export class TourApi {
   async routeWarnings(input: TourIdInput): Promise<RouteWarningsResult> {
     const tour = await this.tour(input.id);
     return { id: tour.id, name: tour.name, legs: tour.legs.length, warnings: tour.warnings };
+  }
+
+  /**
+   * The pilot's tour awards, the newest first: one for each version of a
+   * tour flown to the end, kept when the tour changes or is deleted.
+   */
+  async listAwards(): Promise<{ awards: TourAward[] } & WithProvenance> {
+    if (this.options.awards === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Awards are not available here.');
+    }
+    const finished = await this.library().list({ status: TourStatus.completed });
+    const tours: Tour[] = [];
+    for (const summary of finished.tours) {
+      const tour = await this.library().get(summary.id);
+      if (tour !== undefined) tours.push(tour);
+    }
+    return {
+      awards: await this.keepAwards(tours),
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ["the tours' progress (legs flown, recorded or from a logbook)"],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  private awardsWritten: Promise<unknown> = Promise.resolve();
+
+  /** The kept awards with those of these finished tours added (one write at a time). */
+  private keepAwards(tours: readonly Tour[]): Promise<TourAward[]> {
+    const store = this.options.awards;
+    if (store === undefined) return Promise.resolve([]);
+    const next = this.awardsWritten.then(async () => {
+      const { awards, added } = withNewAwards(await store.list(), tours);
+      if (added > 0) await store.save(awards);
+      return awards;
+    });
+    this.awardsWritten = next.catch(() => undefined);
+    return next;
   }
 
   /** Flights, hours, landings, distance, places and records (the Statistics section). */
@@ -1261,6 +1305,9 @@ export class TourApi {
   }
 
   async removeTour(input: TourIdInput): Promise<RemoveTourResult> {
+    // A finished tour's award is kept before the tour goes.
+    const going = await this.library().get(input.id);
+    if (going !== undefined) await this.keepAwards([going]);
     const moved = await this.library().remove(input.id, this.now());
     if (!moved) throw this.noSuchTour(input.id);
     return { id: input.id, movedToTrash: true };

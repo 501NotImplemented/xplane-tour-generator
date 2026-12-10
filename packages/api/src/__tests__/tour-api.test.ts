@@ -12,6 +12,7 @@ import {
   CheckCode,
   FlightRules,
   TourType,
+  TourStatus,
   parseLnmpln,
   RouteTopology,
   seedFromText,
@@ -36,6 +37,7 @@ import {
 import { ProvenanceKind } from '../provenance';
 import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
+import { AwardLibrary } from '../award-library';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
 import { ImportTimetableInput, TimetableLibrary } from '../timetable-library';
@@ -1714,6 +1716,30 @@ describe('IFR routes', () => {
     await expect(without.planIfrRoutes({ id: tour.id })).rejects.toMatchObject({
       code: ApiErrorCode.noNavdata,
     });
+  });
+
+  it('keeps the award of a finished tour, also after the tour is deleted', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const awards = new AwardLibrary(directory);
+    const finished = sampleTour();
+    await library.create({
+      ...finished,
+      progress: {
+        status: TourStatus.completed,
+        completedLegs: finished.legs.map((_, index) => index),
+        legs: [],
+        startedAt: '2027-06-14T08:00:00.000Z',
+        completedAt: '2027-06-15T10:00:00.000Z',
+      },
+    });
+    const api = new TourApi({ airports: source, tours: library, awards });
+    const listed = await api.listAwards();
+    expect(listed.awards.map((award) => award.tourId)).toEqual([finished.id]);
+    expect(listed.awards[0]?.evidence.selfReported).toBe(finished.legs.length);
+    await api.removeTour({ id: finished.id });
+    expect((await api.listAwards()).awards).toHaveLength(1);
+    expect(await awards.list()).toHaveLength(1);
   });
 
   it("plans IFR routes by the airports' METAR wind when asked", async () => {

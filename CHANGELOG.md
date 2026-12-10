@@ -17,6 +17,11 @@ section becomes the notes of the GitHub release.
   marked on the flight map) and the cruise level reached and held for
   two minutes. A leg's route rule equal to the planned route is checked
   the same way instead of "not verifiable".
+- Tour awards: a tour flown to the end gives an award with a badge the
+  app draws (three stars: every leg recorded; two: recorded or found in
+  a logbook; one: some legs marked by hand), on the tour's page and in
+  Statistics. One per version of a tour, kept in `awards.json` when the
+  tour is changed or deleted. MCP tool `list_awards`.
 
 ## 0.5.0
 

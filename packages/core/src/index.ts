@@ -95,3 +95,4 @@ export * from './timetable/timetable';
 export * from './timetable/timetable-csv';
 export * from './timetable/timetable-schedule';
 export * from './timetable/timetable-sources';
+export * from './award/tour-award';

@@ -22,6 +22,7 @@ import {
   SeriesLibrary,
   EventLibrary,
   AircraftProfileLibrary,
+  AwardLibrary,
   TimetableLibrary,
   AirlineData,
   httpFetchBytes,
@@ -187,6 +188,7 @@ async function main(): Promise<number> {
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
     aircraftProfiles: new AircraftProfileLibrary(directories.data),
+    awards: new AwardLibrary(directories.data),
     timetables: new TimetableLibrary(directories.data),
     airlineData: new AirlineData(
       path.join(directories.data, 'airlines'),

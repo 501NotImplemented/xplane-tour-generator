@@ -1545,6 +1545,13 @@ export const CommonKey = {
   ifrNoWind: 'ifr.noWind',
   flightsRuleIfrRoute: 'flights.ruleIfrRoute',
   flightsRuleIfrLevel: 'flights.ruleIfrLevel',
+  awardsEarned: 'awards.earned',
+  awardsTitle: 'awards.title',
+  awardsFacts: 'awards.facts',
+  awardsIntro: 'awards.intro',
+  awardsEvidenceTrack: 'awards.evidenceTrack',
+  awardsEvidenceLogbook: 'awards.evidenceLogbook',
+  awardsEvidenceMixed: 'awards.evidenceMixed',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 
