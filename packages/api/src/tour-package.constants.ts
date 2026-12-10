@@ -1,3 +1,5 @@
+import { TourLimit } from '@xtour/core';
+
 /** Names and limits of `.xtour` packages (plan, section 13). */
 
 export const PackageLimit = {
@@ -5,7 +7,12 @@ export const PackageLimit = {
   maxPackageBytes: 20 * 1024 * 1024,
   maxUnpackedBytes: 50 * 1024 * 1024,
   maxFileBytes: 10 * 1024 * 1024,
-  maxFiles: 200,
+  /**
+   * Two plan files per leg (Little Navmap and FMS), with room for the
+   * tour, manifest, licence and media: a long tour must still fit; the
+   * unpacked size above is what guards against a zip bomb.
+   */
+  maxFiles: TourLimit.maxStops * 2 + 200,
 } as const;
 
 export const PackageFile = {
