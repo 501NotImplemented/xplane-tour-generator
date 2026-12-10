@@ -2385,3 +2385,59 @@ dialog.fly-leg label:not(.choice) {
 .stacked-form > p {
   margin: 0;
 }
+
+/* Getting ready, at the top of Planning. */
+.readiness h3.ready-optional {
+  margin: 12px 0 4px;
+  font-size: 0.9em;
+  color: var(--ink-soft);
+}
+
+.ready-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.ready-steps > li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ready-steps > li > svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+.ready-steps > li > span {
+  flex: 1 1 12em;
+}
+
+.ready-done {
+  color: var(--green);
+}
+
+.ready-todo {
+  color: var(--ink-soft);
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation: none;
+  }
+}

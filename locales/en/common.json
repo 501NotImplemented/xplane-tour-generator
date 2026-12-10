@@ -1559,5 +1559,25 @@
     "recordedTitle": "Recorded by the app",
     "xplaneAircraft": "Aircraft types",
     "xplaneLatest": "Latest flight: {{date}}."
+  },
+  "ready": {
+    "title": "Getting ready",
+    "intro": "A few things the app needs before your first tour. This card goes away when they are done.",
+    "xplane": "X-Plane folder found",
+    "xplaneMissing": "X-Plane folder not found",
+    "xplaneAction": "Choose the folder",
+    "plugin": "Plugin installed in X-Plane",
+    "pluginMissing": "The plugin is not installed in X-Plane: without it flights are not recorded",
+    "airports": "Airport database read: {{count}} airports",
+    "airportsReading": "Reading the airport database: {{done}} of {{total}} scenery packs",
+    "airportsWaiting": "The airport database is read once the X-Plane folder is known",
+    "airportsFailed": "The airport database could not be read",
+    "airportsAction": "Open the database",
+    "optional": "Optional",
+    "openAip": "openAIP key: VFR reporting points and airspace in briefings",
+    "openAipAction": "Add a key",
+    "catalog": "Tour catalog: ready-made tours of other pilots",
+    "catalogAction": "Open the catalog",
+    "hide": "Hide"
   }
 }

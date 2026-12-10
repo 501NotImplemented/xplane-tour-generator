@@ -60,6 +60,7 @@ import {
   saveView,
 } from './shell.constants';
 import { ViewTabs } from './ViewTabs';
+import { ReadinessCard, ReadyPlace } from './ReadinessCard';
 import { GrandPart } from './GrandTourCard';
 import { XPlaneLogbookList } from './XPlaneLogbookList';
 import { useTheme } from './theme';
@@ -306,6 +307,24 @@ export function App() {
           {panel(
             Section.plan,
             <>
+              <ReadinessCard
+                xplane={xplane}
+                airports={airportDatabase}
+                onXPlane={setXPlane}
+                revision={section}
+                onGo={(place) => {
+                  if (place === ReadyPlace.catalog) {
+                    setToursView(ToursView.catalog);
+                    setSection(Section.tours);
+                  } else if (place === ReadyPlace.airports) setSection(Section.airports);
+                  else {
+                    setSettingsView(
+                      place === ReadyPlace.paths ? SettingsView.paths : SettingsView.general,
+                    );
+                    setSection(Section.settings);
+                  }
+                }}
+              />
               <ViewTabs
                 views={Object.values(PlanMode)}
                 labels={PlanModeLabels}
