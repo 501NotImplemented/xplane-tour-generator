@@ -163,7 +163,7 @@ const Leg = z.object({
   arriveAt: Instant,
   minutes: Count,
   alternates: z.array(Alternate).max(ApiLimit.maxAlternates),
-  waypoints: z.array(WaypointSchema).max(TourLimit.maxStops),
+  waypoints: z.array(WaypointSchema).max(TourLimit.maxWaypoints),
   rules: LegRulesSchema.nullable(),
   booklet: LegBriefingSchema.nullable(),
   ifr: IfrRoute.exactOptional(),

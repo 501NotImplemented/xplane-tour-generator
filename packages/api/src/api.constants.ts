@@ -24,7 +24,8 @@ export const ApiLimit = {
   /** Longer than any runway on Earth; a guard against nonsense, not a rule. */
   maxRunwayMeters: 20_000,
   maxLegNm: 5000,
-  maxTotalNm: 50_000,
+  /** A guard against nonsense: a tour round the world many times over is still a tour. */
+  maxTotalNm: 1_000_000,
   maxExcluded: 200,
   /** Visited airports a request may avoid. */
   maxAvoided: 5000,
