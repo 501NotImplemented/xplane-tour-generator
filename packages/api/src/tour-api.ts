@@ -15,6 +15,10 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
+  matchLogbook,
+  planFolderGroups,
+  type LogbookEntry,
+  type PlanFolderGroup,
   runwayFit,
   tourAircraftPerformance,
   airportNotInXPlane,
@@ -186,6 +190,13 @@ import type {
   AircraftProfileIdInput,
 } from './api-inputs';
 import type { MetarAirport } from './metar';
+import type { ImportPlanFolderInput, PreviewPlanFolderInput } from './api-inputs';
+import {
+  flownPlans,
+  planFolderTour,
+  readPlanFolder,
+  type PlanFolderPreview,
+} from './plan-folder-import';
 import {
   toGeneratorRequest,
   type CopyTourInput,
@@ -359,6 +370,8 @@ export interface TourApiOptions {
   readonly scoreWeights?: () => ScoreWeights | undefined;
   /** Visited airports and the last landing (X-Plane's logbook, the recorder); absent: none known. */
   readonly pilotHistory?: () => Promise<PilotHistory>;
+  /** The logbooks' lines (X-Plane's, Little Navmap's), oldest first: legs flown before a tour was imported. */
+  readonly logbookEntries?: () => Promise<readonly LogbookEntry[]>;
   /** The name of an ISO 3166-2 region (OurAirports), to label a grand tour's regions. */
   readonly regionName?: (code: string) => string | undefined;
 }
@@ -484,6 +497,20 @@ export interface RemoveTourResult {
   /** Deleted tours are moved to the library's trash folder. */
   readonly movedToTrash: boolean;
 }
+
+/** Plans already read, one leg each, in the order flown; see TourApi.importPlans. */
+export type ImportedPlans = Omit<ImportLnmplnInput, 'plans' | 'splitAtAirports'> & {
+  readonly plans: readonly {
+    readonly file: { readonly name: string };
+    readonly plan: LnmplnPlan;
+  }[];
+  /** Mark the legs added between plans that do not join up as positioning legs. */
+  readonly positioningGaps?: boolean | undefined;
+  readonly description?: string | undefined;
+  readonly sourceFolder?: string | undefined;
+  /** An aircraft profile's runway needs and speeds, for the times and runway checks. */
+  readonly performance?: TourAircraftPerformance | undefined;
+};
 
 export interface ImportPlansResult {
   readonly tour: Tour;
@@ -1309,17 +1336,164 @@ export class TourApi {
   }
 
   /**
+   * What the tours of a folder of flight plans would be (plan, "Tour from
+   * a folder of plans"): the folder is one tour, each folder in it another;
+   * the legs in the order flown, what does not join up, what the logbooks
+   * have flown already. Nothing is saved.
+   */
+  async previewPlanFolder(input: PreviewPlanFolderInput): Promise<PlanFolderPreview> {
+    return (await this.planFolderPreview(input)).preview;
+  }
+
+  /**
+   * The tours of a folder of flight plans, made or (the folder imported
+   * before) updated with their flown legs kept; see previewPlanFolder.
+   */
+  async importPlanFolder(input: ImportPlanFolderInput): Promise<{
+    readonly results: readonly (ImportPlansResult & {
+      readonly folder: string;
+      readonly updated: boolean;
+      readonly flownLegs: number;
+    })[];
+  }> {
+    const { preview, groups } = await this.planFolderPreview(input);
+    const wanted: NonNullable<ImportPlanFolderInput['tours']> =
+      input.tours ?? preview.tours.map((tour) => ({ folder: tour.folder }));
+    const entries = (await this.options.logbookEntries?.()) ?? [];
+    const results = [];
+    for (const choice of wanted) {
+      const group = groups.find((entry) => entry.folder === choice.folder);
+      const shown = preview.tours.find((entry) => entry.folder === choice.folder);
+      if (group === undefined || shown === undefined) {
+        throw new ApiError(ApiErrorCode.notFound, `No plans in the folder "${choice.folder}".`);
+      }
+      const byId = new Map(group.plans.map((plan) => [plan.id, plan]));
+      const plans =
+        choice.legs === undefined
+          ? group.plans
+          : choice.legs.flatMap((id) => {
+              const plan = byId.get(id);
+              return plan === undefined ? [] : [plan];
+            });
+      if (plans.length === 0) throw new ApiError(ApiErrorCode.badPlan, 'No legs to import.');
+      const profileId = choice.profileId ?? shown.profileId ?? undefined;
+      const profile =
+        profileId === undefined ? undefined : await this.options.aircraftProfiles?.get(profileId);
+      const previous =
+        (choice.update ?? true) && shown.existing?.sameFolder === true
+          ? await this.library().get(shown.existing.tourId)
+          : undefined;
+      const sourceFolder =
+        preview.folder === null ? undefined : path.join(preview.folder, group.folder);
+      const built = this.importedTour({
+        plans: plans.map((plan) => ({ file: { name: plan.file }, plan: plan.plan })),
+        aircraftClass:
+          choice.aircraftClass ??
+          profile?.aircraftClass ??
+          shown.aircraftClass ??
+          AircraftClassId.lightPiston,
+        name: choice.name ?? previous?.name ?? shown.suggestedName,
+        description: choice.description ?? previous?.description ?? shown.description,
+        positioningGaps: choice.positioning ?? true,
+        ...(sourceFolder === undefined ? {} : { sourceFolder }),
+        ...(profile === undefined ? {} : { performance: await this.profileAircraft(profile.id) }),
+      });
+      const now = this.now();
+      let tour: Tour =
+        previous === undefined
+          ? built.tour
+          : {
+              ...built.tour,
+              id: previous.id,
+              createdAt: previous.createdAt,
+              favorite: previous.favorite,
+              tags: previous.tags,
+              plannedAt: previous.plannedAt,
+              progress: keepProgress(previous.progress, built.tour.legs, now),
+            };
+      const flown =
+        choice.markFlown === false ? [] : flownPlans(plans, entries).map((entry) => entry.entry);
+      const firstDay = flown.map((entry) => entry.date).sort()[0];
+      if (firstDay !== undefined) {
+        // From the first flown day: earlier lines are not this tour's.
+        const started = `${firstDay}T00:00:00.000Z`;
+        const startedAt =
+          tour.progress.startedAt !== null && tour.progress.startedAt < started
+            ? tour.progress.startedAt
+            : started;
+        tour = matchLogbook({ ...tour, progress: { ...tour.progress, startedAt } }, flown, now);
+      }
+      if (previous === undefined) await this.library().create(tour);
+      else await this.library().update(tour);
+      results.push({
+        folder: group.folder,
+        tour: (await this.library().get(tour.id)) ?? tour,
+        warnings: built.warnings,
+        updated: previous !== undefined,
+        flownLegs:
+          tour.progress.completedLegs.length - (previous?.progress.completedLegs.length ?? 0),
+      });
+    }
+    return { results };
+  }
+
+  /** A folder's preview, with the groups of plans it was made of. */
+  private async planFolderPreview(
+    input: PreviewPlanFolderInput,
+  ): Promise<{ readonly preview: PlanFolderPreview; readonly groups: PlanFolderGroup[] }> {
+    const { folder, name, groups } = await this.planFolder(input);
+    const [listing, profiles, entries] = await Promise.all([
+      this.library().list(),
+      this.options.aircraftProfiles?.list() ?? Promise.resolve([]),
+      this.options.logbookEntries?.() ?? Promise.resolve([]),
+    ]);
+    return {
+      groups,
+      preview: {
+        folder,
+        name,
+        tours: groups.map((group) =>
+          planFolderTour(group, { folder, tours: listing.tours, profiles, entries }),
+        ),
+      },
+    };
+  }
+
+  /** The tours of a folder of plans, read from disk or from the files given. */
+  private async planFolder(input: PreviewPlanFolderInput): Promise<{
+    readonly folder: string | null;
+    readonly name: string;
+    readonly groups: PlanFolderGroup[];
+  }> {
+    const split = { splitAtAirports: input.splitAtAirports ?? true };
+    if (input.folder !== undefined) {
+      const folder = path.resolve(input.folder);
+      const files = await readPlanFolder(folder);
+      if (files.length === 0) {
+        throw new ApiError(ApiErrorCode.notFound, `No files in the folder ${folder}.`);
+      }
+      const name = path.basename(folder);
+      return { folder, name, groups: planFolderGroups(name, files, split) };
+    }
+    if (input.files === undefined) {
+      throw new ApiError(ApiErrorCode.badPlan, 'Give a folder or its files.');
+    }
+    const name = input.name ?? '';
+    return { folder: null, name, groups: planFolderGroups(name, input.files, split) };
+  }
+
+  /**
    * A tour from plans already read, one leg each, in the order flown (the
    * batch import picks and cuts them itself); see importLnmpln.
    */
-  async importPlans(
-    input: Omit<ImportLnmplnInput, 'plans' | 'splitAtAirports'> & {
-      readonly plans: readonly {
-        readonly file: { readonly name: string };
-        readonly plan: LnmplnPlan;
-      }[];
-    },
-  ): Promise<ImportPlansResult> {
+  async importPlans(input: ImportedPlans): Promise<ImportPlansResult> {
+    const { tour, warnings } = this.importedTour(input);
+    await this.library().create(tour);
+    return { tour: (await this.library().get(tour.id)) ?? tour, warnings };
+  }
+
+  /** The tour of plans, not saved; see importPlans. */
+  private importedTour(input: ImportedPlans): ImportPlansResult {
     const { plans } = input;
     if (plans.length === 0) throw new ApiError(ApiErrorCode.badPlan, 'No plans to import.');
     const pool = this.options.airports.generatorPool();
@@ -1390,11 +1564,15 @@ export class TourApi {
     const route: string[] = [];
     const waypoints = new Map<number, ReturnType<typeof planWaypoints>>();
     const warnings: ImportWarning[] = [];
+    // Legs added where plans do not join up.
+    const added = new Set<number>();
     for (const { file, plan } of plans) {
       const departure = ident(plan.departure, file.name);
       const last = route.at(-1);
       if (last === undefined) route.push(departure);
       else if (last !== departure) {
+        // The added leg starts at the last stop.
+        added.add(route.length - 1);
         route.push(departure);
         warnings.push({ code: ImportWarningCode.addedLeg, ident: departure });
       }
@@ -1417,7 +1595,11 @@ export class TourApi {
       plannedAt: input.plannedAt ?? at,
       source: TourSource.import,
     });
-    const routed = this.reroute(skeleton, route, {
+    const aircraftSkeleton: Tour =
+      input.performance === undefined
+        ? skeleton
+        : { ...skeleton, aircraft: { ...skeleton.aircraft, performance: input.performance } };
+    const routed = this.reroute(aircraftSkeleton, route, {
       added: route,
       paths: route.slice(1).map((_, index) => waypoints.get(index)),
       notInXPlane,
@@ -1425,7 +1607,15 @@ export class TourApi {
     const tour: Tour = {
       ...routed,
       version: TourFormat.firstVersion,
-      legs: routed.legs.map((leg, index) => ({ ...leg, waypoints: waypoints.get(index) ?? [] })),
+      legs: routed.legs.map((leg, index) => ({
+        ...leg,
+        waypoints: waypoints.get(index) ?? [],
+        ...(input.positioningGaps === true && added.has(index) ? { positioning: true } : {}),
+      })),
+      ...(input.description === undefined || input.description === ''
+        ? {}
+        : { description: input.description }),
+      ...(input.sourceFolder === undefined ? {} : { sourceFolder: input.sourceFolder }),
       ...(input.origin === undefined
         ? {}
         : {
@@ -1433,8 +1623,7 @@ export class TourApi {
             author: { name: input.origin.author, source: TourSource.import },
           }),
     };
-    await this.library().create(tour);
-    return { tour: (await this.library().get(tour.id)) ?? tour, warnings };
+    return { tour, warnings };
   }
 
   // --- grand tours (plan, section 3.10) ---------------------------------------

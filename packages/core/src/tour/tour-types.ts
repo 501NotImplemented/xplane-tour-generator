@@ -319,6 +319,11 @@ export interface Tour {
   readonly cover?: TourCover | null | undefined;
   /** The original this tour was imported from; absent: the tour's own. */
   readonly origin?: TourOrigin | undefined;
+  /**
+   * The folder of flight plans the tour was made of: only to know the tour
+   * again when the folder is imported once more. Not watched.
+   */
+  readonly sourceFolder?: string | undefined;
   /** Briefings by language code ("en", "uk"); absent in older tours. */
   readonly briefings?: Readonly<Record<string, TourBriefing>> | undefined;
   /** Scenery the author recommends or requires; absent in older tours. */
@@ -358,6 +363,8 @@ export interface TourSummary {
   readonly origin?: { readonly site: string; readonly author: string } | undefined;
   /** Legs flown so far (a diversion counted); absent in older summaries. */
   readonly legsFlown?: number | undefined;
+  /** The folder of plans the tour was made of (Tour.sourceFolder). */
+  readonly sourceFolder?: string | undefined;
   /** The box round its airports, degrees: the list can keep the tours in the map's view. */
   readonly area?: GeoBox | undefined;
   /** A tour in progress: the first leg not flown yet. */

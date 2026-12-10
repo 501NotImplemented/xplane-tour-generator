@@ -37,6 +37,7 @@ import {
   PreviewSeriesInput,
   SeriesIdInput,
   ImportLnmplnInput,
+  ImportPlanFolderInput,
   PlanIfrRoutesInput,
   ReverseTourInput,
   EditTourInput,
@@ -86,6 +87,10 @@ const ExportTourInput = TourIdInput.extend({
         "lnmpln: one Little Navmap plan per leg into Little Navmap's plan folder; " +
         'xtour: the tour as a .xtour package in the exports folder',
     ),
+});
+/** A folder on disk only: the tools read it themselves. */
+const PlanFolderToolInput = ImportPlanFolderInput.omit({ files: true, name: true }).extend({
+  folder: z.string().min(1).describe('The folder of flight plans, a whole path on disk'),
 });
 const ImportLnmplnFilesInput = ImportLnmplnInput.omit({ plans: true }).extend({
   files: z
@@ -441,6 +446,49 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
             : { splitAtAirports: input.splitAtAirports }),
         });
         return { tour: brief(result.tour), warnings: result.warnings };
+      }),
+  );
+
+  server.registerTool(
+    ToolName.previewPlanFolder,
+    {
+      title: 'Preview a tour from a folder of plans',
+      description:
+        'What the tours of a folder of flight plans the pilot put together would be, nothing ' +
+        'saved: the folder is one tour, each folder in it another. Legs are put in the order ' +
+        'flown by their airports (then by when the plans were saved, then by name); plans ' +
+        'that do not join up (gaps), legs planned twice, files skipped, the aircraft type the ' +
+        'plans name and its class, legs the logbooks have flown already, and the tour made ' +
+        'of the folder before. Ask the pilot for a name when the suggested one says little.',
+      inputSchema: PlanFolderToolInput.omit({ tours: true }),
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.previewPlanFolder(input)),
+  );
+
+  server.registerTool(
+    ToolName.importPlanFolder,
+    {
+      title: 'Import a tour from a folder of plans',
+      description:
+        'Makes the tours of a folder of flight plans (see preview_plan_folder), or updates ' +
+        'the tour made of the folder before, keeping its flown legs. Each tour may be given ' +
+        "a name, the legs' order (ids from the preview), the aircraft class or profile; " +
+        'legs added between plans that do not join are positioning legs, and legs the ' +
+        'logbooks have flown already are marked flown, unless switched off.',
+      inputSchema: PlanFolderToolInput,
+      annotations: writing,
+    },
+    (input) =>
+      answerLater(async () => {
+        const { results } = await api.importPlanFolder(input);
+        return results.map((result) => ({
+          folder: result.folder,
+          updated: result.updated,
+          flownLegs: result.flownLegs,
+          tour: brief(result.tour),
+          warnings: result.warnings,
+        }));
       }),
   );
 

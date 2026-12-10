@@ -91,6 +91,10 @@ and planning, the ferry planner and the tour list all use it.
   the flight plan loaded in the FMS/GPS.
 - **Works with your tools:** FMS plans for X-Plane, Little Navmap plans
   (export, open a leg, import), SimBrief links.
+- **Tour from a folder:** put a tour's flight plans in a folder, one per
+  leg, and pick it. The legs fall into the order flown by their airports,
+  legs already in your logbook are marked flown, and picking the folder
+  again updates the tour.
 - **Companion:** the current leg, the destination's runways, frequencies
   and weather, and the checklist on a tablet or phone, or in a window
   inside X-Plane (VR too).

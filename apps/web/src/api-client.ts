@@ -290,6 +290,79 @@ export interface TimetableSummary {
 }
 
 /** What an airline tour would be (TourApi.previewAirlineTour). */
+/** A file of a folder of plans, read by the page (a folder dropped or picked in the browser). */
+export interface FolderFileBody {
+  readonly path: string;
+  readonly text: string;
+  readonly modifiedMs: number;
+}
+
+/** Where a folder of plans comes from: a folder on disk, or its files. */
+export type PlanFolderSource =
+  | { readonly folder: string }
+  | { readonly name: string; readonly files: readonly FolderFileBody[] };
+
+export interface PlanFolderLeg {
+  readonly id: string;
+  readonly file: string;
+  readonly from: string;
+  readonly to: string;
+  readonly fromName: string;
+  readonly toName: string;
+}
+
+/** One tour of a folder, as it would be imported. */
+export interface PlanFolderTour {
+  readonly folder: string;
+  readonly suggestedName: string;
+  readonly description: string;
+  readonly legs: readonly PlanFolderLeg[];
+  readonly gaps: readonly number[];
+  readonly duplicates: readonly string[];
+  readonly skipped: readonly string[];
+  readonly failed: readonly { readonly file: string; readonly message: string }[];
+  readonly aircraftType: string | null;
+  readonly aircraftClass: AircraftClassId | null;
+  readonly profileId: string | null;
+  readonly profileName: string | null;
+  readonly flown: readonly { readonly leg: number; readonly date: string }[];
+  readonly existing: {
+    readonly tourId: string;
+    readonly name: string;
+    readonly sameFolder: boolean;
+    readonly legs: number;
+    readonly legsFlown: number;
+  } | null;
+}
+
+export interface PlanFolderPreview {
+  readonly folder: string | null;
+  readonly name: string;
+  readonly tours: readonly PlanFolderTour[];
+}
+
+export interface PlanFolderChoice {
+  readonly folder: string;
+  readonly name: string;
+  readonly description: string;
+  readonly legs: readonly string[];
+  readonly aircraftClass: AircraftClassId;
+  readonly profileId?: string;
+  readonly positioning: boolean;
+  readonly markFlown: boolean;
+  readonly update: boolean;
+}
+
+export interface PlanFolderImported {
+  readonly results: readonly {
+    readonly folder: string;
+    readonly tour: Tour;
+    readonly warnings: ImportWarning[];
+    readonly updated: boolean;
+    readonly flownLegs: number;
+  }[];
+}
+
 export interface ToursForAircraft {
   readonly profile: string;
   readonly minRunwayMeters: number | null;
@@ -762,6 +835,19 @@ export const api = {
     readonly name?: string;
   }): Promise<{ tour: Tour; warnings: ImportWarning[] }> =>
     send('POST', ApiPath.tourImportLnmpln, input),
+
+  /** What the tours of a folder of plans would be; nothing is saved. */
+  previewPlanFolder: async (
+    source: PlanFolderSource & { readonly splitAtAirports: boolean },
+  ): Promise<PlanFolderPreview> => send('POST', ApiPath.planFolderPreview, source),
+
+  /** Makes (or updates) the tours of a folder of plans. */
+  importPlanFolder: async (
+    source: PlanFolderSource & {
+      readonly splitAtAirports: boolean;
+      readonly tours: readonly PlanFolderChoice[];
+    },
+  ): Promise<PlanFolderImported> => send('POST', ApiPath.planFolderImport, source),
 
   // Grand tours (plan, section 3.10).
   grandTourPreview: async (request: GrandTourRequestBody): Promise<GrandTourPreview> =>

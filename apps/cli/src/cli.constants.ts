@@ -26,6 +26,8 @@ export const ToolName = {
   reverseTour: 'reverse_tour',
   exportTour: 'export_tour',
   importLnmpln: 'import_lnmpln',
+  previewPlanFolder: 'preview_plan_folder',
+  importPlanFolder: 'import_plan_folder',
   checkTour: 'check_tour',
   previewGrandTour: 'preview_grand_tour',
   createGrandTour: 'create_grand_tour',

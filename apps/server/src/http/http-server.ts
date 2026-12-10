@@ -292,6 +292,7 @@ export async function createHttpServer(services: HttpServerServices) {
       : {
           visited: async () => (await services.flights?.pilotHistory())?.visited ?? [],
           flown: async () => (await services.flights?.pilotHistory())?.flown ?? [],
+          logbookEntries: async () => (await services.flights?.logbook())?.entries ?? [],
         }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
     ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),

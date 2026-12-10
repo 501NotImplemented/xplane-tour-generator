@@ -47,6 +47,15 @@ export function loadMyAircraft(): MyAircraft {
   }
 }
 
+/** Whether the pilot has picked their aircraft at all (else NoMyAircraft stands in). */
+export function myAircraftChosen(): boolean {
+  try {
+    return localStorage.getItem(StorageKey) !== null;
+  } catch {
+    return false;
+  }
+}
+
 export function saveMyAircraft(next: MyAircraft): void {
   try {
     localStorage.setItem(StorageKey, JSON.stringify(next));
