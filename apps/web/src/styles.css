@@ -104,7 +104,8 @@ body {
   display: flex;
   gap: 4px;
   overflow-x: auto;
-  scrollbar-width: none;
+  /* Icons only and still too wide: the bar scrolls, and shows it can. */
+  scrollbar-width: thin;
 }
 
 .sections button {
@@ -297,31 +298,40 @@ body {
 }
 
 /*
- * Six sections with Ukrainian labels need about 1400 px beside the status:
- * below that the status keeps only its lamp, so no section scrolls out of
- * sight.
+ * Where the section names do not fit (measured by TopBar), the sections
+ * other than the open one show their icon only; the name is in the
+ * tooltip and to screen readers.
  */
-@media (width < 1400px) {
+.sections[data-compact='true'] button:not([aria-selected='true']) .section-label {
+  display: none;
+}
+
+/* The status shows a short word instead of the whole line by default… */
+.sim-status .sim-text {
+  display: none;
+}
+
+/* …and the whole line, with the brand, in a wide window. */
+@media (width < 1500px) {
   .top-bar {
     gap: 16px;
+  }
+
+  .brand {
+    display: none;
   }
 
   .sections button {
     padding: 0 9px;
   }
-
-  .sim-status .sim-text {
-    display: none;
-  }
 }
 
-/*
- * Seven sections do not fit beside the status in a narrower window: the
- * sections other than the open one show their icon only (the name is in
- * the tooltip and to screen readers).
- */
-@media (860px <= width < 1250px) {
-  .sections button:not([aria-selected='true']) .section-label {
+@media (width >= 1500px) {
+  .sim-status .sim-text {
+    display: inline;
+  }
+
+  .sim-status .sim-short {
     display: none;
   }
 }

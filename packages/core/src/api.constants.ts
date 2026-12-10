@@ -213,6 +213,10 @@ export interface PathSettings {
   readonly logbookFiles: number;
   /** Whether the profile folder is there. */
   readonly aircraftProfilesFound: boolean;
+  /** The X-Plane folder saved; null: found again at the next start. */
+  readonly xplane: string | null;
+  /** The X-Plane folder in use since the app started. */
+  readonly xplaneInUse: string | null;
 }
 
 /** Which outside sources the user has set up (`ApiPath.settingsSources`). */

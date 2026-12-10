@@ -522,6 +522,8 @@ export const api = {
   setPaths: (paths: {
     logbook: string | null;
     aircraftProfiles: string | null;
+    /** Absent: unchanged. */
+    xplane?: string | null;
   }): Promise<PathSettings> => send('PUT', ApiPath.settingsPaths, paths),
 
   /** Which outside sources are set up. */

@@ -27,6 +27,7 @@ import {
   type CatalogFilter,
   type ListedTour,
 } from './catalog-view';
+import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
 import { AircraftClassKeys } from './generator-form';
 import { countryNamer } from './tour-list-view';
@@ -37,6 +38,7 @@ type Message = { readonly text: string; readonly error?: boolean } | undefined;
 
 export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void }) {
   const { t, i18n } = useTranslation();
+  const confirm = useConfirm();
   const language = i18n.language;
   const [urls, setUrls] = useState<readonly string[] | undefined>();
   const [views, setViews] = useState<readonly CatalogView[] | 'loading'>('loading');
@@ -141,7 +143,15 @@ export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void
                   type="button"
                   className="link"
                   disabled={busy}
-                  onClick={() => void saveUrls(urls.filter((other) => other !== url))}
+                  onClick={() =>
+                    void confirm({
+                      message: t(CommonKey.catalogRemoveSourceConfirm, { url }),
+                      action: t(CommonKey.catalogRemoveSource),
+                      danger: true,
+                    }).then((ok) => {
+                      if (ok) void saveUrls(urls.filter((other) => other !== url));
+                    })
+                  }
                 >
                   {t(CommonKey.catalogRemoveSource)}
                 </button>

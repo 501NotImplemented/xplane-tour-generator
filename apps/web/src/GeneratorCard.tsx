@@ -199,9 +199,8 @@ export function GeneratorCard({
     setPreset(id);
     const chosen = TestPresets.find((item) => item.id === id);
     if (chosen === undefined) return;
-    const next = fromPreset(chosen);
-    setForm(next);
-    void generate(next);
+    // Fills the form only: the pilot looks it over and presses Generate.
+    setForm(fromPreset(chosen));
   };
 
   const checkbox = (

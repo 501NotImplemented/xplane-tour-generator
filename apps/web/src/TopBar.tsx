@@ -3,7 +3,7 @@
  * simulator and the recorder are doing (a click opens the Fly section), and
  * the language.
  */
-import { useRef, type KeyboardEvent } from 'react';
+import { useLayoutEffect, useRef, useState, type KeyboardEvent, type RefObject } from 'react';
 import {
   BookOpen,
   Fuel,
@@ -79,6 +79,7 @@ export function TopBar({
   const { t, i18n } = useTranslation();
   const tabs = useRef<HTMLDivElement>(null);
   const sections = Object.values(Section);
+  const compact = useCompactSections(tabs, i18n.language);
 
   // Arrow keys move along the sections, as in any tab list.
   const onKeyDown = (event: KeyboardEvent<HTMLDivElement>): void => {
@@ -110,6 +111,7 @@ export function TopBar({
         className="sections"
         role="tablist"
         aria-label={t(CommonKey.shellSections)}
+        data-compact={compact}
         ref={tabs}
         onKeyDown={onKeyDown}
       >
@@ -144,6 +146,9 @@ export function TopBar({
       >
         <span className="lamp" aria-hidden="true" />
         <span className="sim-text">{simText}</span>
+        <span className="sim-short" aria-hidden="true">
+          {t(connected ? CommonKey.shellSimShortOnline : CommonKey.shellSimShortOffline)}
+        </span>
         {recorderText !== undefined && (
           <span className="recorder-state sim-text">{recorderText}</span>
         )}
@@ -162,4 +167,38 @@ export function TopBar({
       </label>
     </header>
   );
+}
+
+/**
+ * Whether the sections show only their icons (the open one keeps its
+ * name): true while their names do not fit the bar. The width they need
+ * with names is remembered, so the names come back once the window is
+ * wide enough; a new language measures again.
+ */
+function useCompactSections(tabs: RefObject<HTMLDivElement | null>, language: string): boolean {
+  const [compact, setCompact] = useState(false);
+  const fullWidth = useRef(0);
+  useLayoutEffect(() => {
+    setCompact(false);
+    fullWidth.current = 0;
+  }, [language]);
+  useLayoutEffect(() => {
+    const element = tabs.current;
+    if (element === null) return undefined;
+    const measure = () => {
+      if (!compact) {
+        if (element.scrollWidth > element.clientWidth) {
+          fullWidth.current = element.scrollWidth;
+          setCompact(true);
+        }
+      } else if (fullWidth.current <= element.clientWidth) {
+        setCompact(false);
+      }
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [tabs, compact]);
+  return compact;
 }

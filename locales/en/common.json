@@ -40,7 +40,7 @@
     "update": "Update the plugin",
     "updateAvailable": "A newer plugin is available: {{installed}} → {{bundled}}.",
     "versionUnknown": "unknown version",
-    "noBundle": "This build carries no plugin; build it with npm run plugin:build.",
+    "noBundle": "This version can't install the plugin by itself; copy it into X-Plane's Resources/plugins folder by hand.",
     "refused": "The plugin in X-Plane was refused: {{reason}}",
     "aircraft": "Aircraft: {{aircraft}}"
   },
@@ -624,7 +624,9 @@
     "airlines": "Airlines",
     "statistics": "Statistics",
     "ferry": "Ferry flight",
-    "aircraft": "Aircraft profiles"
+    "aircraft": "Aircraft profiles",
+    "simShortOnline": "X-Plane",
+    "simShortOffline": "No X-Plane"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -1053,7 +1055,8 @@
     "previewHide": "Hide",
     "previewLoading": "Fetching the tour…",
     "previewLegs": "Legs",
-    "previewLeg": "{{distance}} NM"
+    "previewLeg": "{{distance}} NM",
+    "removeSourceConfirm": "Stop following {{url}}? The tours you took from it stay."
   },
   "publish": {
     "title": "Submit to a catalog",
@@ -1363,7 +1366,8 @@
     "fromFolder": "from the profile folder",
     "unreadable": "{{count}} files of the profile folder could not be read.",
     "folderHint": "Set a folder of .lnmperf files in Settings to have all of them here at once.",
-    "copy": "Edit a copy"
+    "copy": "Edit a copy",
+    "removeConfirm": "Remove the profile «{{name}}»?"
   },
   "ferryBriefing": {
     "title": "Ferry Flight Briefing",
@@ -1433,7 +1437,7 @@
   },
   "timetable": {
     "title": "Timetable from a picture",
-    "intro": "A printed timetable, line by line: open its picture beside the grid (it stays on this computer), type or paste the lines, or let Claude read them (import_timetable). Check marks the lines to look at again; the routes become a tour.",
+    "intro": "A printed timetable, line by line: open its picture beside the grid (it stays on this computer), then type or paste the lines, or have Claude read them for you. Check marks the lines to look at again; the routes become a tour.",
     "savedList": "Saved timetables",
     "counts": "{{lines}} lines, {{routes}} routes",
     "new": "New timetable",
@@ -1526,7 +1530,12 @@
     "pickProfiles": "Folder of aircraft profiles",
     "logbookFilter": "X-Plane logbook (*.txt)|*.txt|All files|*.*",
     "pickFailed": "The dialog could not be opened.",
-    "default": "Use X-Plane’s"
+    "default": "Use X-Plane’s",
+    "xplane": "X-Plane folder",
+    "pickXPlane": "The X-Plane 12 folder",
+    "xplaneHint": "Found by itself from X-Plane's installer; choose another when you have several copies of X-Plane.",
+    "xplaneRestart": "The app starts using this folder after a restart.",
+    "notXPlane": "This is not an X-Plane folder: it has no Resources/plugins."
   },
   "logbook": {
     "views": "Logbook pages",
