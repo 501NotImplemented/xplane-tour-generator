@@ -26,6 +26,8 @@ export const AllI18nNamespaces: readonly I18nNamespace[] = Object.values(I18nNam
 export const CommonKey = {
   appTagline: 'app.tagline',
   appSessionExpired: 'app.sessionExpired',
+  appPanelWidth: 'app.panelWidth',
+  appPanelWidthHint: 'app.panelWidthHint',
   appServerDown: 'app.serverDown',
   shellSections: 'shell.sections',
   shellPlan: 'shell.plan',

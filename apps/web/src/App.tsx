@@ -44,6 +44,7 @@ import type { DrawnCorner } from './map/draw-layers';
 import type { DrawnRoute } from './map/route-layers';
 import { Section, SectionLabels, loadSection, saveSection } from './shell.constants';
 import { useTheme } from './theme';
+import { PanelResizer, usePanelWidth } from './PanelResizer';
 
 /** MapLibre is most of the UI's size: load the map as its own chunk. */
 const AirportMap = lazy(() => import('./map/AirportMap'));
@@ -53,6 +54,7 @@ const HealthRefreshMs = 30_000;
 export function App() {
   const { t, i18n } = useTranslation();
   const [health, setHealth] = useState<HealthResponse>();
+  const [panelWidth, setPanelWidth] = usePanelWidth();
   const [locales, setLocales] = useState<LocalesResponse>();
   // The application's server did not answer the last health check.
   const [serverDown, setServerDown] = useState(false);
@@ -198,7 +200,7 @@ export function App() {
           {t(CommonKey.appSessionExpired)}
         </p>
       )}
-      <main className="workspace">
+      <main className="workspace" style={{ ['--panel-width' as string]: `${panelWidth}px` }}>
         <aside className="panel">
           {panel(
             Section.plan,
@@ -336,6 +338,7 @@ export function App() {
             <SettingsPanel health={health} locales={locales} theme={theme} onTheme={setTheme} />,
           )}
         </aside>
+        <PanelResizer width={panelWidth} onWidth={setPanelWidth} />
         <section className="map-pane" aria-label={t(CommonKey.mapTitle)}>
           <Suspense fallback={<div className="map map-loading" />}>
             <AirportMap
