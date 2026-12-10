@@ -78,6 +78,7 @@ import { LegTable } from './LegTable';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { LnmAircraft } from './LnmAircraft';
 import { TourPageTabs, tourPagePanelId } from './TourPageTabs';
+import { TourWeather } from './CandidateWeather';
 import { EditPart, SaveState, TourPage } from './tour-page';
 import { AutosaveDelayMs, EditPartLabels } from './tour-page.constants';
 import { ViewTabs } from './ViewTabs';
@@ -1070,6 +1071,8 @@ function TourEditor({
                 })
               }
             />
+
+            <TourWeather tour={tour} />
 
             <h4>{t(CommonKey.toursLegs)}</h4>
             <LegTable
