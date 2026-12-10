@@ -1183,6 +1183,29 @@ describe('tour API', () => {
     expect(again.tour.picture?.title).toBe('b.jpg');
   });
 
+  it('leaves the picture to a later look when Wikimedia does not answer', async () => {
+    const { library } = await withLibrary();
+    let calls = 0;
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      findPicture: async () => {
+        calls += 1;
+        if (calls === 1) throw new Error('429 from en.wikipedia.org');
+        return null;
+      },
+    });
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Busy', request: generated.request, rank: 1 }),
+    );
+    // A refused lookup is not "no photo": nothing is saved and the next look asks again.
+    expect((await api.findTourPicture({ id: tour.id })).tour.picture).toBeUndefined();
+    expect((await api.getTour({ id: tour.id })).tour.picture).toBeUndefined();
+    expect((await api.findTourPicture({ id: tour.id })).tour.picture).toBeNull();
+    expect(calls).toBe(2);
+  });
+
   it('keeps a cover image: set, read, copied, packed, imported, removed', async () => {
     const { api, library } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);
