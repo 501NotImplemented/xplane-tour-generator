@@ -7,6 +7,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CommonKey, CoverFormat, CoverMediaType, type Tour, type TourCover } from '@xtour/core';
 import { coverUrl } from './api-client';
+import { PosterMaker } from './poster/TourPoster';
 
 export function CoverView({ tourId, cover }: { tourId: string; cover: TourCover }) {
   const { t } = useTranslation();
@@ -36,9 +37,11 @@ export function CoverEditor({
   const { t } = useTranslation();
   const [credit, setCredit] = useState(tour.cover?.credit ?? '');
   const [error, setError] = useState<string>();
+  // The poster loads outlines and flags: only once the editor is opened.
+  const [opened, setOpened] = useState(false);
 
   return (
-    <details className="briefing-editor">
+    <details className="briefing-editor" onToggle={(event) => setOpened(event.currentTarget.open)}>
       <summary>{t(CommonKey.coverEdit)}</summary>
       <div className="rules-form">
         <label className="wide">
@@ -66,6 +69,7 @@ export function CoverEditor({
           <small className="muted">{t(CommonKey.coverHint)}</small>
         </label>
         {error !== undefined && <p className="wide error">{error}</p>}
+        {opened && <PosterMaker tour={tour} busy={busy} onChoose={onChoose} />}
         {tour.cover && (
           <>
             <label className="wide">

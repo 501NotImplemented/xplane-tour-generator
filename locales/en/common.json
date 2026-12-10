@@ -1437,5 +1437,18 @@
       "tooFast": "{{speed}} kt: faster than an airliner; a time or a city read wrong, or the times on different clocks?",
       "tooSlow": "{{speed}} kt: too slow; a time read wrong, or a stop on the way?"
     }
+  },
+  "poster": {
+    "heading": "Cover from the route",
+    "use": "Use as the cover",
+    "hint": "Made from the route, the country outline and the flag; you may share it.",
+    "vfrTour": "VFR tour",
+    "ifrTour": "IFR tour",
+    "legs": "Legs",
+    "airports": "Airports",
+    "flying": "Flying",
+    "start": "Start",
+    "startFinish": "Start / finish",
+    "footer": "{{count}} legs · flight plans, booklet and tracking in X-Plane Tour Generator"
   }
 }

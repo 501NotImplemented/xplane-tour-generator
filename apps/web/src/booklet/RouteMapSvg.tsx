@@ -24,7 +24,7 @@ async function geometries(url: string): Promise<MapGeometry[]> {
 }
 
 let baseMap: Promise<Record<keyof Layers, MapGeometry[]>> | undefined;
-function loadBaseMap(): Promise<Record<keyof Layers, MapGeometry[]>> {
+export function loadBaseMap(): Promise<Record<keyof Layers, MapGeometry[]>> {
   baseMap ??= Promise.all([
     geometries(BaseMapUrl.land),
     geometries(BaseMapUrl.lakes),
