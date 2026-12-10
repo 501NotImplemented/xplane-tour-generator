@@ -599,7 +599,6 @@ export const CommonKey = {
   toursDescending: 'tours.descending',
   toursCollapseAll: 'tours.collapseAll',
   toursExpandAll: 'tours.expandAll',
-  toursOtherCountries: 'tours.otherCountries',
   toursContinue: 'tours.continue',
   toursContinueLeg: 'tours.continueLeg',
   toursContinueFlown: 'tours.continueFlown',

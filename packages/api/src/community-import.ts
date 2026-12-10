@@ -15,7 +15,9 @@
  * 3. A file that flies the whole route the other files fly leg by leg is
  *    left out.
  * 3a. Folders of one plan each that join up into one route, each ending
- *    where the next starts. A stage whose file is named after its two ends
+ *    where the next starts, are one tour; so are folders of short flights
+ *    side by side (a pack: a country's sightseeing flights, an airline's
+ *    routes), whether they join up or not. A stage whose file is named after its two ends
  *    ("VFR North Coates (EG0E) to Seething (EGSJ)") is one flight: the
  *    airfields on its way are what the pilot flies over. ("Etappe 1…",
  *    "Etappe 2…") are the stages of one tour, flown as one set.
@@ -23,8 +25,10 @@
  *    MSFS 2020 and 2024) count once.
  * 5. A set whose legs do not join up (one ends where the next does not
  *    start) at least half the time is a collection of single flights, not a
- *    tour; a set of fewer than `minLegs` legs is a short flight. Neither is
- *    imported unless asked.
+ *    pack of flights: they are flown one after another, each from near
+ *    where the one before ended, with legs between them where they do not
+ *    join. A set of fewer than `minLegs` legs is a short flight (a
+ *    sightseeing flight), a tour of its own unless it is one of a pack.
  * 6. A tour longer than a tour may be is cut into parts.
  */
 import {
@@ -223,6 +227,45 @@ function namedFlight(file: CommunityPlanFile): boolean {
   );
 }
 
+/** Where a leg starts or ends, for the miles between flights; same ident: no miles. */
+function gapNm(from: LnmplnPlan['destination'], to: LnmplnPlan['departure']): number {
+  if (from.ident.toUpperCase() === to.ident.toUpperCase()) return 0;
+  const distance = greatCircleDistanceNm(from, to);
+  return Number.isFinite(distance) ? distance : Infinity;
+}
+
+/**
+ * Flights in the order that flies the fewest miles between them: the first
+ * one first, then each time the one starting nearest to where the last one
+ * ended. The legs a file is cut into stay together, in their order.
+ */
+function nearestFirst(legs: readonly CommunityLeg[]): CommunityLeg[] {
+  const flights: CommunityLeg[][] = [];
+  for (const leg of legs) {
+    const last = flights.at(-1);
+    if (last !== undefined && last[0]?.file === leg.file) last.push(leg);
+    else flights.push([leg]);
+  }
+  const ordered: CommunityLeg[][] = [];
+  const left = [...flights];
+  for (let next = left.shift(); next !== undefined;) {
+    ordered.push(next);
+    const end = next.at(-1)?.plan.destination;
+    let best = 0;
+    let bestNm = Infinity;
+    for (const [index, flight] of left.entries()) {
+      const start = flight[0]?.plan.departure;
+      const nm = end === undefined || start === undefined ? Infinity : gapNm(end, start);
+      if (nm < bestNm) {
+        best = index;
+        bestNm = nm;
+      }
+    }
+    next = left.splice(best, 1)[0];
+  }
+  return ordered.flat();
+}
+
 /** One folder's files: one format per plan, the whole-route file out, cut at airports. */
 function folderSet(
   folder: string,
@@ -292,6 +335,13 @@ function folderSet(
       skipped.push(leg.file);
     }
   }
+  // Single flights: flown one after another, each from near where the one
+  // before ended, the way between them as few miles as can be.
+  const tooManyBreaks = (list: readonly CommunityLeg[]) =>
+    countBreaks(list) >= (list.length - 1) * CommunityImport.collectionBreakShare;
+  if (legs.length >= CommunityImport.minLegs && tooManyBreaks(legs)) {
+    legs.splice(0, legs.length, ...nearestFirst(legs));
+  }
   const breaks = countBreaks(legs);
   const kind =
     legs.length < CommunityImport.minLegs
@@ -304,6 +354,9 @@ function folderSet(
 
 const parentOf = folderOf;
 
+/** Stage folders side by side: one alone is just a folder. */
+const MinStageFolders = 2;
+
 /** How many plans a folder holds, a plan saved in several formats counted once. */
 const planCount = (files: readonly CommunityPlanFile[]): number =>
   new Set(files.map((file) => stemOf(file.path).toLowerCase())).size;
@@ -315,21 +368,44 @@ const planCount = (files: readonly CommunityPlanFile[]): number =>
 function stageSets(
   byFolder: ReadonlyMap<string, readonly CommunityPlanFile[]>,
 ): { readonly set: PlanSet; readonly folders: readonly string[] }[] {
+  // How many folders each folder holds: a country with one sightseeing
+  // flight in it is not a pack of its own, the continent above it is.
+  const children = new Map<string, Set<string>>();
+  for (const folder of byFolder.keys()) {
+    for (let child = folder; child !== ''; child = parentOf(child)) {
+      const parent = parentOf(child);
+      children.set(parent, (children.get(parent) ?? new Set()).add(child));
+    }
+  }
+  const packOf = (folder: string): string => {
+    let parent = parentOf(folder);
+    while (parent !== '' && !byFolder.has(parent) && (children.get(parent)?.size ?? 0) === 1) {
+      parent = parentOf(parent);
+    }
+    return parent;
+  };
   const byParent = new Map<string, string[]>();
+  const short = new Set<string>();
   for (const [folder, files] of byFolder) {
-    if (folder === '' || planCount(files) !== 1) continue;
-    const parent = parentOf(folder);
+    if (folder === '') continue;
+    const own = folderSet(folder, files).kind === PlanSetKind.short;
+    if (!own && planCount(files) !== 1) continue;
+    if (own) short.add(folder);
+    // Stages that join up are siblings; flights of a pack may sit deeper.
+    const parent = own ? packOf(folder) : parentOf(folder);
     if (byFolder.has(parent)) continue;
     byParent.set(parent, [...(byParent.get(parent) ?? []), folder]);
   }
   const sets: { readonly set: PlanSet; readonly folders: readonly string[] }[] = [];
   for (const [parent, folders] of byParent) {
-    if (folders.length < CommunityImport.minLegs) continue;
+    if (folders.length < MinStageFolders) continue;
     const files = folders.flatMap((folder) => byFolder.get(folder) ?? []);
     const set = folderSet(parent, files, true);
-    // Every stage starting where the one before ended: tours side by side
-    // that happen to share an airport stay apart.
-    if (set.kind === PlanSetKind.tour && set.breaks === 0) sets.push({ set, folders });
+    // Stages that join up are one tour. Flights of a pack (a sightseeing
+    // flight, an airline's route each) are its legs even where they do not:
+    // whole tours side by side that happen to share an airport stay apart.
+    const flights = folders.every((folder) => short.has(folder));
+    if (set.breaks === 0 || flights) sets.push({ set, folders });
   }
   return sets;
 }

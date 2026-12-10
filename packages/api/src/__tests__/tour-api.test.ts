@@ -846,6 +846,21 @@ describe('tour API', () => {
       warnings.filter((warning) => warning.code === 'not-in-xplane').map((w) => w.ident);
     expect(missing(tour.warnings)).toEqual(['ZZZZ', 'G56']);
 
+    // A note where an airport should be (an airborne start): the nearest field.
+    const { tour: airborne } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [
+        {
+          name: 'c.lnmpln',
+          text: planText([point('Airborne S', 49.6, 30.05), point('G56', 49.5, 30.6)]),
+        },
+      ],
+    });
+    expect(airborne.stops.map((stop) => [stop.ident, stop.notInXPlane ?? false])).toEqual([
+      ['MIL1', false],
+      ['G56', false],
+    ]);
+
     // An edit routes the tour again: the fields stay where they were.
     const { tour: edited } = await api.editTour({
       id: tour.id,

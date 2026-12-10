@@ -71,7 +71,6 @@ const Labels: GroupLabels = {
   continent: (continent) => continent,
   country: english,
   noCountry: 'No country',
-  otherCountries: 'Other countries',
   type: (type) => type,
   aircraft: (classId) => classId,
 };
@@ -187,7 +186,7 @@ describe('tour list', () => {
   const names = (groups: ReturnType<typeof arrangeTours>) =>
     tourSequence(groups).map((t) => t.name);
 
-  it('groups by continent, then country; lone countries go together', () => {
+  it('groups by continent, then country; each country on its own, one tour or many', () => {
     const groups = arrangeTours(Tours, DefaultTourListView, Labels, 'en');
     // Europe: Germany 1, Ukraine 2 (Carpathians starts in UA); North America: US.
     expect(groups.map((group) => group.heading)).toEqual(['EU', 'NA', 'No country']);
@@ -203,11 +202,11 @@ describe('tour list', () => {
       Labels,
       'en',
     );
-    expect(lone[0]?.groups.map((group) => group.heading)).toEqual(['Ukraine', 'Other countries']);
-    expect(lone[0]?.groups[1]?.tours.map((t) => t.name)).toEqual([
-      'Around Frankfurt',
-      'Paris',
-      'Rome',
+    expect(lone[0]?.groups.map((group) => [group.heading, group.count])).toEqual([
+      ['France', 1],
+      ['Germany', 1],
+      ['Italy', 1],
+      ['Ukraine', 2],
     ]);
   });
 

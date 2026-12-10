@@ -477,7 +477,6 @@
     "descending": "За спаданням: натисніть, щоб навпаки",
     "collapseAll": "Згорнути все",
     "expandAll": "Розгорнути все",
-    "otherCountries": "Інші країни",
     "continue": "Продовжити",
     "continueLeg": "Етап {{number}} з {{count}}: {{from}} → {{to}}",
     "continueFlown": "Пройдено {{flown}} з {{count}} етапів"

@@ -83,22 +83,12 @@ async function tourFolder(root: string, name: string, files: Record<string, stri
 describe('parseImportToursArguments', () => {
   it('reads the folder and the options', () => {
     expect(
-      parseImportToursArguments([
-        'tours',
-        '--data',
-        'scratch',
-        '--only',
-        '1, 2',
-        '--limit',
-        '5',
-        '--collections',
-      ]),
+      parseImportToursArguments(['tours', '--data', 'scratch', '--only', '1, 2', '--limit', '5']),
     ).toEqual({
       folder: 'tours',
       data: 'scratch',
       only: ['1', '2'],
       limit: 5,
-      collections: true,
       msfsOnly: false,
     });
     expect(parseImportToursArguments([])).toBeUndefined();
@@ -133,17 +123,15 @@ describe('runImportTours', () => {
     });
     const lines: string[] = [];
 
-    const reports = await runImportTours(
-      api,
-      data,
-      { folder: root, collections: false, msfsOnly: false },
-      (text) => lines.push(text),
+    const reports = await runImportTours(api, data, { folder: root, msfsOnly: false }, (text) =>
+      lines.push(text),
     );
     expect(reports.map((report) => report.folder)).toEqual(['1', '2']);
     const [first, second] = reports;
     expect(first?.imported).toHaveLength(1);
-    expect(second?.imported).toEqual([]);
-    expect(second?.skipped).toEqual([{ set: '.', reason: 'short (1 leg)' }]);
+    // One hop is a tour too: a sightseeing flight.
+    expect(second?.imported).toHaveLength(1);
+    expect(second?.skipped).toEqual([]);
 
     const { tour } = await api.getTour({ id: first?.imported[0]?.id ?? '' });
     expect(tour.name).toBe('Field loop');
@@ -158,12 +146,12 @@ describe('runImportTours', () => {
     const again = await runImportTours(
       api,
       data,
-      { folder: root, collections: false, msfsOnly: false },
+      { folder: root, msfsOnly: false },
       () => undefined,
     );
-    expect(again.map((report) => report.folder)).toEqual(['2']);
+    expect(again).toEqual([]);
     const state = JSON.parse(await readFile(path.join(data, 'community-import.json'), 'utf8'));
-    expect(Object.keys(state.imported)).toEqual(['1']);
+    expect(Object.keys(state.imported)).toEqual(['1', '2']);
     expect(lines[0]).toBe('1: 1 tour(s)\n');
   });
 });

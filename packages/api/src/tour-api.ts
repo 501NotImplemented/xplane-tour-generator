@@ -557,6 +557,12 @@ const planName = (fileName: string): string =>
 /** An imported plan's airport this close to the database's one of that ident is it. */
 const SameIdentNm = 20;
 
+/** A plan's end named by a note, not a code, flies from the nearest field this close. */
+const NoteAirportNm = 30;
+
+/** What a field's ident looks like: ICAO, FAA and X-Plane's own codes. */
+const AirportCode = /^[A-Z0-9]{2,8}$/u;
+
 export class TourApi {
   private readonly now: () => Date;
 
@@ -1289,8 +1295,9 @@ export class TourApi {
       }
       // A field X-Plane does not have (an MSFS bush strip, or one closed
       // since): kept where the plan puts it, with a warning, to be added.
-      if (typed !== '' && placed) {
-        const own = typed.toUpperCase();
+      const own = typed.toUpperCase();
+      // An airport's code, not a note ("Airborne start", "Turn right").
+      if (AirportCode.test(own) && placed) {
         notInXPlane.set(
           own,
           airportNotInXPlane({
@@ -1302,6 +1309,11 @@ export class TourApi {
           }),
         );
         return own;
+      }
+      // A note where an airport should be ("Airborne start" over the sights):
+      // the flight starts or ends at the nearest field.
+      if (!AirportCode.test(own) && nearest !== undefined && nearest.distance <= NoteAirportNm) {
+        return nearest.airport.ident;
       }
       // No position to keep it at (MSFS 2024 saves some airports by ident
       // alone): the batch import leaves it out.

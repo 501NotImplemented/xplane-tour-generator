@@ -146,6 +146,34 @@ describe('choosePlanSets', () => {
     expect(sets[0]?.legs[0]?.plan.waypoints.map((point) => point.ident)).toEqual(['ZZXA', 'ZZXB']);
   });
 
+  it('flies a pack of single flights as one tour, each from near where the last ended', () => {
+    const placed = (ident: string, longitude: number) => ({ ...at(ident), longitude });
+    const flight = (path: string, from: string, fromLon: number, to: string, toLon: number) => ({
+      path,
+      plan: { ...plan(from, to), departure: placed(from, fromLon), destination: placed(to, toLon) },
+    });
+    const sets = choosePlanSets([
+      flight('Pack/Africa/a/a.pln', 'ZZAA', 0, 'ZZAB', 1),
+      flight('Pack/Africa/c/c.pln', 'ZZCA', 20, 'ZZCB', 21),
+      flight('Pack/Africa/b/b.pln', 'ZZBA', 2, 'ZZBB', 3),
+    ]);
+    expect(sets).toHaveLength(1);
+    expect(sets[0]?.folder).toBe('Pack/Africa');
+    expect(route(sets[0]?.legs ?? [])).toEqual(['ZZAA-ZZAB', 'ZZBA-ZZBB', 'ZZCA-ZZCB']);
+
+    // A country with one flight in it flies with the continent's other lone ones.
+    const lone = choosePlanSets([
+      flight('Pack/Africa/Egypt/giza/g.pln', 'ZZGA', 0, 'ZZGB', 1),
+      flight('Pack/Africa/Egypt/luxor/l.pln', 'ZZLA', 1, 'ZZLB', 2),
+      flight('Pack/Africa/Kenya/mara/m.pln', 'ZZMA', 5, 'ZZMB', 6),
+      flight('Pack/Africa/Chad/lake/c.pln', 'ZZCA', 7, 'ZZCB', 8),
+    ]);
+    expect(lone.map((set) => [set.folder, set.legs.length])).toEqual([
+      ['Pack/Africa', 2],
+      ['Pack/Africa/Egypt', 2],
+    ]);
+  });
+
   it('keeps folders of one plan apart when they do not join up into a route', () => {
     const sets = choosePlanSets([
       file('A/one.pln', 'ZZAA', 'ZZBB', 'ZZCC', 'ZZDD'),

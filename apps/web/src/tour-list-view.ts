@@ -419,8 +419,6 @@ export interface GroupLabels {
   readonly continent: (continent: Continent) => string;
   readonly country: (code: string) => string;
   readonly noCountry: string;
-  /** Countries of a continent with a single tour each, together. */
-  readonly otherCountries: string;
   readonly type: (type: TourType) => string;
   readonly aircraft: (classId: AircraftClassId) => string;
 }
@@ -491,9 +489,6 @@ function cut(
 }
 
 const NoCountryKey = '-';
-const OtherKey = '*';
-/** Countries with one tour are put together once a continent has this many. */
-const LoneCountries = 2;
 
 /** The list as shown: grouped and ordered as the view says. */
 export function arrangeTours(
@@ -571,22 +566,8 @@ function byContinent(
       compare,
       locale,
     );
-    const lone = countries.filter((country) => country.count === 1);
-    const kept =
-      lone.length < LoneCountries ? countries : countries.filter((country) => country.count > 1);
-    const others: TourGroup[] =
-      lone.length < LoneCountries
-        ? []
-        : [
-            {
-              id: `${continent.id}/${OtherKey}`,
-              heading: labels.otherCountries,
-              count: lone.length,
-              tours: lone.flatMap((country) => country.tours).sort(compare),
-              groups: [],
-            },
-          ];
-    return { ...continent, tours: [], groups: [...kept, ...others] };
+    // Every country under its own name, one tour or many.
+    return { ...continent, tours: [], groups: countries };
   });
 }
 
