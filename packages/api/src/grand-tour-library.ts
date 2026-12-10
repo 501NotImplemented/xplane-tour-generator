@@ -15,6 +15,8 @@ import {
   GrandTourFormat,
   GrandTourLimit,
   type GrandTour,
+  type TourCover,
+  type TourPicture,
 } from '@xtour/core';
 
 const JsonIndent = 2;
@@ -101,6 +103,27 @@ export interface GrandTourSummary {
   readonly targets: number;
   readonly stages: number;
   readonly updatedAt: string;
+}
+
+/** A grand tour in the list, with what its stage tours say: for its card. */
+export interface GrandTourListEntry extends GrandTourSummary {
+  /** The first stage with a cover or a photo: the card's picture. */
+  readonly pictureTour?:
+    | {
+        readonly id: string;
+        readonly cover?: TourCover | undefined;
+        readonly picture?: TourPicture | null | undefined;
+      }
+    | undefined;
+  /** The airports in flying order, every stage's. */
+  readonly route: readonly string[];
+  readonly legs: number;
+  readonly legsFlown: number;
+  readonly totalNm: number;
+  readonly aircraftClass?: AircraftClassId | undefined;
+  /** Countries of the stops, in flying order, each once. */
+  readonly stopCountries: readonly string[];
+  readonly stagesDone: number;
 }
 
 export class GrandTourLibrary {

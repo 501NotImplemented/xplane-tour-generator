@@ -4,7 +4,7 @@
  * The form shows what the grand tour would be before anything is saved;
  * an opened grand tour shows its progress, on the map too.
  */
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AircraftClassId,
@@ -20,6 +20,7 @@ import { AircraftClassSelect } from './AircraftClassSelect';
 import { useCountryOptions } from './AirportFilters';
 import {
   api,
+  coverUrl,
   type GrandTourPreview,
   type GrandTourRequestBody,
   type GrandTourSummary,
@@ -30,8 +31,12 @@ import type { DrawnCorner } from './map/draw-layers';
 import type { DrawnRoute } from './map/route-layers';
 import { byRegionLabel, regionLabel } from './region-label';
 import { drawnTour } from './tour-view';
+import { AircraftClassKeys } from './generator-form';
+import { countryNamer, shortRoute } from './tour-list-view';
 
 const MinutesPerHour = 60;
+/** Countries named on a grand tour's row; the rest are counted. */
+const MaxRowCountries = 6;
 
 interface GrandForm {
   readonly country: string;
@@ -159,6 +164,7 @@ export function GrandTourCard({
   const { t, i18n } = useTranslation();
   const confirm = useConfirm();
   const countries = useCountryOptions(i18n.language, refreshedAt);
+  const countryName = useMemo(() => countryNamer(i18n.language), [i18n.language]);
   const [list, setList] = useState<readonly GrandTourSummary[]>([]);
   const [opened, setOpened] = useState<GrandTourView>();
   const [form, setForm] = useState<GrandForm>(EmptyForm);
@@ -248,22 +254,15 @@ export function GrandTourCard({
       {imported !== undefined && <p className="muted">{imported}</p>}
 
       {list.length > 0 && (
-        <ul className="grand-list">
+        <ul className="tour-list grand-list">
           {list.map((entry) => (
-            <li key={entry.id}>
-              <button
-                type="button"
-                className="link"
-                aria-current={opened?.grandTour.id === entry.id}
-                onClick={() => void run(async () => open(await api.grandTour(entry.id)))}
-              >
-                {entry.name}
-              </button>{' '}
-              <span className="muted small">
-                {t(CommonKey.grandAirports, { count: entry.targets })},{' '}
-                {t(CommonKey.grandParts, { count: entry.stages })}
-              </span>
-            </li>
+            <GrandRow
+              key={entry.id}
+              entry={entry}
+              open={opened?.grandTour.id === entry.id}
+              countryName={countryName}
+              onOpen={() => void run(async () => open(await api.grandTour(entry.id)))}
+            />
           ))}
         </ul>
       )}
@@ -751,5 +750,70 @@ function GrandProgress({
         })}
       </ol>
     </div>
+  );
+}
+
+/** A grand tour in the list, as a tour is in Tours: picture, route, figures. */
+function GrandRow({
+  entry,
+  open,
+  countryName,
+  onOpen,
+}: {
+  readonly entry: GrandTourSummary;
+  readonly open: boolean;
+  readonly countryName: (code: string) => string;
+  readonly onOpen: () => void;
+}) {
+  const { t } = useTranslation();
+  const route = shortRoute(entry.route);
+  const pictured = entry.pictureTour;
+  return (
+    <li className={open ? 'selected tour-row' : 'tour-row'}>
+      {pictured?.cover !== undefined ? (
+        <img className="tour-thumb" src={coverUrl(pictured.id, pictured.cover.version)} alt="" />
+      ) : (
+        pictured?.picture != null && (
+          <img
+            className="tour-thumb"
+            src={pictured.picture.imageUrl}
+            alt=""
+            loading="lazy"
+            referrerPolicy="no-referrer"
+          />
+        )
+      )}
+      <button type="button" className="link" aria-current={open} onClick={onOpen}>
+        {entry.name}
+      </button>
+      {entry.route.length > 0 && (
+        <span className="tour-row-route">
+          <code className="tour-route-idents" title={entry.route.join(' ')}>
+            {route.idents.join(' ')}
+          </code>
+          {route.hidden > 0 && (
+            <span className="muted" title={entry.route.join(' ')}>
+              {' '}
+              {t(CommonKey.toursRouteHidden, { count: route.hidden })}
+            </span>
+          )}
+        </span>
+      )}
+      <span className="muted tour-row-facts">
+        {t(CommonKey.generatorSummary, { count: entry.legs, distance: Math.round(entry.totalNm) })}
+        {' · '}
+        {t(CommonKey.grandParts, { count: entry.stages })}
+        {entry.aircraftClass !== undefined && ` · ${t(AircraftClassKeys[entry.aircraftClass])}`}
+        {entry.stopCountries.length > 0 &&
+          ` · ${entry.stopCountries.slice(0, MaxRowCountries).map(countryName).join(', ')}` +
+            (entry.stopCountries.length > MaxRowCountries
+              ? ` +${entry.stopCountries.length - MaxRowCountries}`
+              : '')}
+        {' · '}
+        {t(CommonKey.grandListFlown, { flown: entry.legsFlown, total: entry.legs })}
+        {entry.airline !== undefined && ` · ${entry.airline}`}
+        {entry.authored !== undefined && ` · ${t(CommonKey.grandListAuthored)}`}
+      </span>
+    </li>
   );
 }

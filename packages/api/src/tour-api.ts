@@ -229,7 +229,7 @@ import { ApiLimit } from './api.constants';
 import { calculatedRoutes, ProvenanceKind, sourcedAirports, type Provenance } from './provenance';
 import { cleanText } from './tour-schema';
 import type { TourLibrary, TourListing } from './tour-library';
-import type { GrandTourLibrary, GrandTourSummary } from './grand-tour-library';
+import type { GrandTourLibrary, GrandTourListEntry } from './grand-tour-library';
 import type { SeriesLibrary, SeriesSummary } from './series-library';
 import {
   instrumentPool,
@@ -2295,8 +2295,44 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     return this.options.ownEvents;
   }
 
-  async listGrandTours(): Promise<{ readonly grandTours: readonly GrandTourSummary[] }> {
-    return { grandTours: await this.grandLibrary().list() };
+  /** The grand tours, each with its stages' route, figures and picture. */
+  async listGrandTours(): Promise<{ readonly grandTours: readonly GrandTourListEntry[] }> {
+    const summaries = await this.grandLibrary().list();
+    const tours = new Map((await this.library().list()).tours.map((tour) => [tour.id, tour]));
+    const grandTours: GrandTourListEntry[] = [];
+    for (const summary of summaries) {
+      const grandTour = await this.grandLibrary().get(summary.id);
+      const stages = (grandTour?.stages ?? []).flatMap((stage) => {
+        const tour = tours.get(stage.tourId);
+        return tour === undefined ? [] : [tour];
+      });
+      const route = stages.flatMap((tour, index) =>
+        index === 0
+          ? tour.route
+          : tour.route.slice(tour.route[0] === stages[index - 1]?.route.at(-1) ? 1 : 0),
+      );
+      const pictured = stages.find((tour) => tour.cover !== undefined || tour.picture != null);
+      grandTours.push({
+        ...summary,
+        ...(pictured === undefined
+          ? {}
+          : {
+              pictureTour: {
+                id: pictured.id,
+                ...(pictured.cover === undefined ? {} : { cover: pictured.cover }),
+                ...(pictured.picture == null ? {} : { picture: pictured.picture }),
+              },
+            }),
+        route,
+        legs: stages.reduce((sum, tour) => sum + tour.legs, 0),
+        legsFlown: stages.reduce((sum, tour) => sum + (tour.legsFlown ?? 0), 0),
+        totalNm: stages.reduce((sum, tour) => sum + tour.totalNm, 0),
+        aircraftClass: grandTour?.request.aircraftClass,
+        stopCountries: [...new Set(stages.flatMap((tour) => tour.countries))],
+        stagesDone: stages.filter((tour) => tour.status === TourStatus.completed).length,
+      });
+    }
+    return { grandTours };
   }
 
   /** The grand tour with its progress: targets by status, regions, stages. */
