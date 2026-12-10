@@ -1609,6 +1609,10 @@ export const CommonKey = {
   badgeTypeCollectorText: 'badges.type-collector.text',
   badgePassportName: 'badges.passport.name',
   badgePassportText: 'badges.passport.text',
+  badgeCapitalGainsName: 'badges.capital-gains.name',
+  badgeCapitalGainsText: 'badges.capital-gains.text',
+  badgeIslandHopperName: 'badges.island-hopper.name',
+  badgeIslandHopperText: 'badges.island-hopper.text',
   badgeSevenContinentsName: 'badges.seven-continents.name',
   badgeSevenContinentsText: 'badges.seven-continents.text',
   badgeHomelandName: 'badges.homeland.name',
@@ -1737,6 +1741,10 @@ export const CommonKey = {
   certificateFinished: 'certificate.finished',
   certificateDates: 'certificate.dates',
   certificateFooter: 'certificate.footer',
+  certificateBadgeTitle: 'certificate.badgeTitle',
+  certificateBadgeEarned: 'certificate.badgeEarned',
+  certificateBadgeMissing: 'certificate.badgeMissing',
+  certificateBadgeFooter: 'certificate.badgeFooter',
   awardsCertificate: 'awards.certificate',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];

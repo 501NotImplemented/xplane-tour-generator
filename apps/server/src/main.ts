@@ -467,6 +467,7 @@ async function main(): Promise<void> {
     ownEvents: new EventLibrary(directories.data),
     awards: new AwardLibrary(directories.data),
     badges: new BadgeStore(directories.data),
+    islands: () => areaOutlines.islands(),
     aircraftProfiles: new AircraftProfileLibrary(
       directories.data,
       () => settings.paths.aircraftProfiles,

@@ -45,6 +45,11 @@
   font-size: 13pt;
 }
 
+.certificate .badge-medal {
+  width: 34mm;
+  height: 34mm;
+}
+
 .certificate .award-badge {
   width: 34mm;
   height: 34mm;

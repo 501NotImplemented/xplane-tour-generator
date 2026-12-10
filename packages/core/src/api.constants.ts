@@ -182,7 +182,17 @@ export const BookletPage = {
   /** A tour award's certificate: `/?certificate=<tour id>&version=<version>`. */
   certificateParameter: 'certificate',
   versionParameter: 'version',
+  /** A badge's certificate: `/?badge-certificate=<badge id>`. */
+  badgeCertificateParameter: 'badge-certificate',
 } as const;
+
+/** Path of a badge's printable certificate, in the given UI language. */
+export function badgeCertificatePagePath(badgeId: string, language: string): string {
+  return `/?${new URLSearchParams({
+    [BookletPage.badgeCertificateParameter]: badgeId,
+    [BookletPage.languageParameter]: language,
+  })}`;
+}
 
 /** Path of a tour award's printable certificate, in the given UI language. */
 export function certificatePagePath(tourId: string, version: string, language: string): string {

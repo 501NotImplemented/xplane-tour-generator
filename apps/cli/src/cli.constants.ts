@@ -53,6 +53,7 @@ export const ToolName = {
   planAirlineTour: 'plan_airline_tour',
   listAircraftProfiles: 'list_aircraft_profiles',
   listAwards: 'list_awards',
+  listBadges: 'list_badges',
   importTimetable: 'import_timetable',
   listTimetables: 'list_timetables',
   importAircraftProfile: 'import_aircraft_profile',
