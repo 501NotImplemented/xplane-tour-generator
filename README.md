@@ -6,6 +6,7 @@ simulator with one click, and keeps a logbook of where you have been.
 
 [![Latest release](https://img.shields.io/github/v/release/501NotImplemented/xplane-tour-generator)](https://github.com/501NotImplemented/xplane-tour-generator/releases)
 ![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
+![Linux](https://img.shields.io/badge/Linux-x86--64-FCC624)
 ![X-Plane 12](https://img.shields.io/badge/X--Plane-12.4.4%2B-1F5FA6)
 ![English and Ukrainian](https://img.shields.io/badge/languages-EN%20%C2%B7%20UK-6C757D)
 
@@ -135,12 +136,20 @@ and library as the app. Nothing in the app needs an AI to work.
 
 ## Get it
 
-1. You need Windows 11 and X-Plane 12.4.4 or newer.
+1. You need X-Plane 12.4.4 or newer, and Windows 11 or 64-bit Linux
+   with Google Chrome or Chromium.
 2. Download the latest release from the
-   [Releases page](https://github.com/501NotImplemented/xplane-tour-generator/releases)
-   and unzip it.
-3. Run `XTourGenerator.exe`. The app lives in the tray, opens in its own
-   window and offers to install its small X-Plane plugin.
+   [Releases page](https://github.com/501NotImplemented/xplane-tour-generator/releases):
+   the `-windows.zip` or the `-linux.tar.gz`, and unpack it.
+3. On Windows, run `XTourGenerator.exe`. The app lives in the tray, opens
+   in its own window and offers to install its small X-Plane plugin.
+4. On Linux, run `./xtour-generator` from a terminal. There is no tray
+   icon: the app runs while the terminal does, and Ctrl+C quits it.
+
+The Linux build is new. The file and folder picker is Windows-only for
+now (type the path in), and printing a tour booklet to PDF, reading
+X-Plane's logbooks and finding Little Navmap's plan folder have not been
+tested on Linux yet.
 
 Your tours, flights and settings stay on your computer. The app goes
 online for map tiles, weather, photos and the catalog, and works without
