@@ -11,14 +11,13 @@
  *    more than one format (an MSFS `.pln` and its Little Navmap copy) counts
  *    once; the original MSFS plan is kept.
  * 2. Files are flown in the order of their names (`2` before `10`). A file
- *    that stops at airports on its way is cut there, one leg each, unless
- *    it is one of several and its name says where it starts and ends
- *    ("VFR North Coates (EG0E) to Seething (EGSJ)"): then the airports on
- *    its way are what the pilot flies over.
+ *    that stops at airports on its way is cut there, one leg each.
  * 3. A file that flies the whole route the other files fly leg by leg is
  *    left out.
  * 3a. Folders of one plan each that join up into one route, each ending
- *    where the next starts ("Etappe 1…",
+ *    where the next starts. A stage whose file is named after its two ends
+ *    ("VFR North Coates (EG0E) to Seething (EGSJ)") is one flight: the
+ *    airfields on its way are what the pilot flies over. ("Etappe 1…",
  *    "Etappe 2…") are the stages of one tour, flown as one set.
  * 4. Folders that fly the same airports in the same order (versions for
  *    MSFS 2020 and 2024) count once.
@@ -225,7 +224,12 @@ function namedFlight(file: CommunityPlanFile): boolean {
 }
 
 /** One folder's files: one format per plan, the whole-route file out, cut at airports. */
-function folderSet(folder: string, files: readonly CommunityPlanFile[]): PlanSet {
+function folderSet(
+  folder: string,
+  files: readonly CommunityPlanFile[],
+  /** Stages of their own folders: a file named after its ends is one flight. */
+  stages = false,
+): PlanSet {
   const skipped: string[] = [];
   const byStem = new Map<string, CommunityPlanFile>();
   for (const file of files) {
@@ -244,11 +248,10 @@ function folderSet(folder: string, files: readonly CommunityPlanFile[]): PlanSet
   // The whole route next to its legs ("WT Total", "Full route", "FULL Rhine
   // Tour"): longer than any other file, and its legs flown by the others.
   // The legs are kept; they carry the author's points for each flight.
-  const several = ordered.length > 1;
   const split = new Map(
     ordered.map((file) => [
       file,
-      (several && namedFlight(file) ? [file.plan] : splitAtAirports(file.plan)).map((plan) => ({
+      (stages && namedFlight(file) ? [file.plan] : splitAtAirports(file.plan)).map((plan) => ({
         file: file.path,
         plan,
       })),
@@ -323,7 +326,7 @@ function stageSets(
   for (const [parent, folders] of byParent) {
     if (folders.length < CommunityImport.minLegs) continue;
     const files = folders.flatMap((folder) => byFolder.get(folder) ?? []);
-    const set = folderSet(parent, files);
+    const set = folderSet(parent, files, true);
     // Every stage starting where the one before ended: tours side by side
     // that happen to share an airport stay apart.
     if (set.kind === PlanSetKind.tour && set.breaks === 0) sets.push({ set, folders });

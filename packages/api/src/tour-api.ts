@@ -1303,6 +1303,14 @@ export class TourApi {
         );
         return own;
       }
+      // No position to keep it at (MSFS 2024 saves some airports by ident
+      // alone): the batch import leaves it out.
+      if (typed !== '') {
+        throw new ApiError(
+          ApiErrorCode.notFound,
+          `No airport ${typed.toUpperCase()} in the database.`,
+        );
+      }
       throw new ApiError(
         ApiErrorCode.badPlan,
         `${fileName}: no airport within ${AirportMatchRadiusNm} NM of ` +
