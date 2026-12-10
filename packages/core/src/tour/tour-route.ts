@@ -487,6 +487,8 @@ export function tourMatches(tour: Tour, query: string): boolean {
     tour.name,
     tour.description,
     ...tour.tags,
+    tour.author.name ?? '',
+    ...(tour.origin === undefined ? [] : [tour.origin.author, tour.origin.site, tour.origin.title]),
     ...tour.stops.flatMap((stop) => [stop.ident, stop.name]),
     ...Object.values(tour.briefings ?? {}).flatMap((briefing) => [briefing.title, briefing.text]),
   ]
