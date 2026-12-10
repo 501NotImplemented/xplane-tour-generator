@@ -1,11 +1,56 @@
 /**
- * The pilot's aircraft from Little Navmap on a tour's page: what the
- * runways are checked against (its .lnmperf: runway length and type,
- * cruise speed), and the buttons to take it, update it or stop checking.
+ * The pilot's aircraft on a tour's page: what the runways are checked
+ * against (a .lnmperf: runway length and type, cruise speed), picked from
+ * the aircraft profiles or taken from Little Navmap, and the buttons to
+ * update it or stop checking.
  */
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey, type TourAircraftPerformance } from '@xtour/core';
+import { CommonKey, type AircraftProfile, type TourAircraftPerformance } from '@xtour/core';
+import { api, type AircraftPerformanceChoice } from './api-client';
 import { runwayNeedText } from './generator-form';
+
+/** The profiles to pick from: those of the profile folder and those kept here. */
+function ProfilePicker({
+  busy,
+  onPick,
+}: {
+  readonly busy: boolean;
+  readonly onPick: (profileId: string) => void;
+}) {
+  const { t } = useTranslation();
+  const [profiles, setProfiles] = useState<readonly AircraftProfile[]>([]);
+  useEffect(() => {
+    api.aircraftProfiles().then(
+      (answer) => setProfiles(answer.profiles),
+      () => undefined,
+    );
+  }, []);
+  if (profiles.length === 0) return null;
+  return (
+    <label className="profile-picker">
+      <span>{t(CommonKey.toursLnmAircraftProfile)}</span>{' '}
+      <select
+        value=""
+        disabled={busy}
+        onChange={(event) => {
+          if (event.target.value !== '') onPick(event.target.value);
+        }}
+      >
+        <option value="">{t(CommonKey.toursLnmAircraftPick)}</option>
+        {[...profiles]
+          .sort((a, b) => a.name.localeCompare(b.name))
+          .map((profile) => (
+            <option key={profile.id} value={profile.id}>
+              {profile.aircraftType === null
+                ? profile.name
+                : `${profile.name} (${profile.aircraftType})`}
+            </option>
+          ))}
+      </select>
+    </label>
+  );
+}
 
 export function LnmAircraft({
   performance,
@@ -15,7 +60,7 @@ export function LnmAircraft({
 }: {
   readonly performance: TourAircraftPerformance | undefined;
   readonly busy: boolean;
-  readonly onChange?: (change: 'littleNavmap' | null) => void;
+  readonly onChange?: (change: AircraftPerformanceChoice) => void;
   /** On the overview: what is checked, without the buttons. */
   readonly readOnly?: boolean;
 }) {
@@ -27,6 +72,7 @@ export function LnmAircraft({
     return (
       <p className="lnm-aircraft">
         <span className="muted">{t(CommonKey.toursLnmAircraftNone)}</span>{' '}
+        <ProfilePicker busy={busy} onPick={(profileId) => onChange?.({ profileId })} />{' '}
         <button type="button" disabled={busy} onClick={() => onChange?.('littleNavmap')}>
           {t(CommonKey.toursLnmAircraftTake)}
         </button>
@@ -48,6 +94,7 @@ export function LnmAircraft({
       {!readOnly && (
         <>
           {' '}
+          <ProfilePicker busy={busy} onPick={(profileId) => onChange?.({ profileId })} />{' '}
           <button type="button" disabled={busy} onClick={() => onChange?.('littleNavmap')}>
             {t(CommonKey.toursLnmAircraftRefresh)}
           </button>{' '}

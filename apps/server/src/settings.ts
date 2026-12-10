@@ -70,6 +70,18 @@ export const SettingsSchema = z.object({
         .default(DefaultCompanionPort),
     })
     .prefault({}),
+  /** Where the pilot keeps files the app reads; null: the usual place. */
+  paths: z
+    .object({
+      /**
+       * X-Plane's logbook: a file, or a folder of them. Null: the
+       * installation's Output/logbooks.
+       */
+      logbook: z.string().nullable().default(null),
+      /** A folder of Little Navmap `.lnmperf` files, read as aircraft profiles. */
+      aircraftProfiles: z.string().nullable().default(null),
+    })
+    .prefault({}),
   /** Keys of outside data sources the user signed up for. */
   sources: z
     .object({

@@ -28,6 +28,7 @@ import {
   type CatalogView,
   type Sight,
   type SourceSettings,
+  type PathSettings,
   type CompanionStatus,
   type TafReports,
   type PilotStatisticsResponse,
@@ -91,6 +92,9 @@ const TokenStorageKey = 'xtour.sessionToken';
 /** The server's answer to a missing or wrong session token. */
 const HttpForbidden = 403;
 const HttpNotFound = 404;
+
+/** What a tour checks its runways against: Little Navmap's open aircraft, a profile, or nothing. */
+export type AircraftPerformanceChoice = 'littleNavmap' | { readonly profileId: string } | null;
 
 export function captureSessionToken(): void {
   const fragment = new URLSearchParams(window.location.hash.slice(1));
@@ -341,7 +345,7 @@ export interface TourChanges {
   /** The aircraft class the tour is flown in. */
   readonly aircraftClass?: AircraftClassId;
   /** 'littleNavmap': take the aircraft Little Navmap has open; null: stop checking runways. */
-  readonly aircraftPerformance?: 'littleNavmap' | null;
+  readonly aircraftPerformance?: AircraftPerformanceChoice;
   /** Rules and waypoints of single legs. */
   readonly legs?: readonly {
     readonly index: number;
@@ -483,6 +487,14 @@ export const api = {
         }),
       )
     ).json() as Promise<ScoreWeightSettings>,
+
+  /** Where the logbook and the aircraft profiles are read from. */
+  pathSettings: (): Promise<PathSettings> => send('GET', ApiPath.settingsPaths),
+
+  setPaths: (paths: {
+    logbook: string | null;
+    aircraftProfiles: string | null;
+  }): Promise<PathSettings> => send('PUT', ApiPath.settingsPaths, paths),
 
   /** Which outside sources are set up. */
   sourceSettings: async (): Promise<SourceSettings> =>
@@ -888,6 +900,7 @@ export const api = {
   /** The pilot's aircraft performance profiles, each with what a ferry plan still needs. */
   aircraftProfiles: (): Promise<{
     profiles: (AircraftProfile & { missing: RequiredPerformance[] })[];
+    unreadable: number;
   }> => send('GET', ApiPath.aircraftProfiles),
   saveAircraftProfile: (request: {
     id?: string;

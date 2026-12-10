@@ -12,6 +12,7 @@ import {
   type ScorePart,
   type LocalesResponse,
   type SourceSettings,
+  type PathSettings,
 } from '@xtour/core';
 import { api } from './api-client';
 import {
@@ -89,6 +90,8 @@ export function SettingsPanel({
       </p>
 
       <ScoringSettings />
+
+      <PathsSettings />
 
       <SourcesSettings />
 
@@ -198,6 +201,94 @@ function ScoringSettings() {
               ? t(CommonKey.scoringBalanced)
               : null}
       </p>
+    </>
+  );
+}
+
+/** Where the logbook and the aircraft profiles are read from. */
+function PathsSettings() {
+  const { t } = useTranslation();
+  const [paths, setPaths] = useState<PathSettings>();
+  const [logbook, setLogbook] = useState('');
+  const [profiles, setProfiles] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+
+  const show = (next: PathSettings) => {
+    setPaths(next);
+    setLogbook(next.logbook ?? '');
+    setProfiles(next.aircraftProfiles ?? '');
+  };
+  useEffect(() => {
+    api.pathSettings().then(show, () => undefined);
+  }, []);
+
+  const save = async () => {
+    setBusy(true);
+    setFailed(false);
+    try {
+      show(
+        await api.setPaths({
+          logbook: logbook.trim() === '' ? null : logbook.trim(),
+          aircraftProfiles: profiles.trim() === '' ? null : profiles.trim(),
+        }),
+      );
+    } catch {
+      setFailed(true);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  if (paths === undefined) return null;
+  const changed =
+    logbook.trim() !== (paths.logbook ?? '') || profiles.trim() !== (paths.aircraftProfiles ?? '');
+  return (
+    <>
+      <h3>{t(CommonKey.pathsTitle)}</h3>
+      <form
+        className="settings-paths"
+        onSubmit={(event) => {
+          event.preventDefault();
+          void save();
+        }}
+      >
+        <label>
+          <span>{t(CommonKey.pathsLogbook)}</span>
+          <input
+            type="text"
+            spellCheck={false}
+            value={logbook}
+            onChange={(event) => setLogbook(event.target.value)}
+          />
+        </label>
+        <p className="muted small">{t(CommonKey.pathsLogbookHint)}</p>
+        <p className="muted">
+          {paths.logbookRead === null
+            ? t(CommonKey.pathsLogbookNone)
+            : t(CommonKey.pathsLogbookReading, {
+                path: paths.logbookRead,
+                count: paths.logbookFiles,
+              })}
+        </p>
+        <label>
+          <span>{t(CommonKey.pathsProfiles)}</span>
+          <input
+            type="text"
+            spellCheck={false}
+            value={profiles}
+            onChange={(event) => setProfiles(event.target.value)}
+          />
+        </label>
+        <p className="muted small">{t(CommonKey.pathsProfilesHint)}</p>
+        {paths.aircraftProfiles !== null && !paths.aircraftProfilesFound && (
+          <p className="warning-text">{t(CommonKey.pathsProfilesMissing)}</p>
+        )}
+        <button type="submit" className="primary" disabled={busy || !changed}>
+          {t(CommonKey.pathsSave)}
+        </button>
+        {failed && <p className="error">{t(CommonKey.pathsFailed)}</p>}
+      </form>
     </>
   );
 }

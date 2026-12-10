@@ -27,6 +27,7 @@ import {
   type TafReports,
   type Sight,
   type SourceSettings,
+  type PathSettings,
   type CatalogSettings,
   type ScoreWeights,
   type ScoreWeightSettings,
@@ -167,6 +168,14 @@ export interface HttpServerServices {
   };
   /** The second-screen companion; absent: not offered. */
   readonly companion?: CompanionControl;
+  /** Where the logbook and the aircraft profiles are read from; absent: not offered. */
+  readonly paths?: {
+    readonly settings: () => Promise<PathSettings>;
+    readonly set: (paths: {
+      readonly logbook: string | null;
+      readonly aircraftProfiles: string | null;
+    }) => Promise<void>;
+  };
   /** The user's keys of outside sources; absent: not offered. */
   readonly sources?: {
     readonly settings: () => SourceSettings;
@@ -212,6 +221,10 @@ const MaxKeyLength = 200;
 const ScoreWeightsBody = z.object({
   weights: z.union([z.object({}).strict(), ScoreWeightsSchema]),
 });
+/** Longest path Windows takes. */
+const MaxPathLength = 32_767;
+const PathValue = z.string().trim().max(MaxPathLength).nullable();
+const PathsBody = z.object({ logbook: PathValue, aircraftProfiles: PathValue });
 const OpenAipKeyBody = z.object({
   key: z
     .string()
@@ -447,6 +460,25 @@ export async function createHttpServer(services: HttpServerServices) {
     if (services.sources === undefined)
       return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
     return services.sources.settings();
+  });
+
+  app.get(ApiPath.settingsPaths, async (_request, reply) => {
+    if (services.paths === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    return services.paths.settings();
+  });
+
+  app.put(ApiPath.settingsPaths, async (request, reply) => {
+    const body = PathsBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not paths' });
+    if (services.paths === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    const blank = (value: string | null) => (value === null || value === '' ? null : value);
+    await services.paths.set({
+      logbook: blank(body.data.logbook),
+      aircraftProfiles: blank(body.data.aircraftProfiles),
+    });
+    return services.paths.settings();
   });
 
   app.put(ApiPath.settingsOpenAipKey, async (request, reply) => {
