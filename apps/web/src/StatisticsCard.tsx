@@ -8,7 +8,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CommonKey, type PilotStatisticsResponse, type StatisticsGroup } from '@xtour/core';
 import { api } from './api-client';
-import { countryNamer } from './tour-list-view';
+import { Passport } from './Passport';
 import type { DrawnRoute } from './map/route-layers';
 import { coverageRoute } from './coverage-view';
 
@@ -37,7 +37,6 @@ export function StatisticsCard({
   if (statistics === undefined) {
     return failed ? <p className="error">{t(CommonKey.statisticsFailed)}</p> : null;
   }
-  const country = countryNamer(i18n.language);
   const number = (value: number) => value.toLocaleString(i18n.language);
   return (
     <section className="card statistics">
@@ -90,18 +89,7 @@ export function StatisticsCard({
             </>
           )}
 
-          {statistics.countries.length > 0 && (
-            <>
-              <h3>{t(CommonKey.statisticsByCountry)}</h3>
-              <ul className="statistics-list">
-                {statistics.countries.map((entry) => (
-                  <li key={entry.code}>
-                    {country(entry.code)} <span className="muted">{entry.airports}</span>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
+          <Passport stamps={statistics.passport} />
           <Groups title={t(CommonKey.statisticsByAircraft)} groups={statistics.byAircraft} />
           <Groups title={t(CommonKey.statisticsByYear)} groups={statistics.byYear} />
         </>

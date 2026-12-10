@@ -2247,6 +2247,60 @@ dialog.fly-leg label:not(.choice) {
   width: 100%;
 }
 
+/* The passport: a continent tally, then a stamp per country. */
+.passport-continents {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12em, 1fr));
+  gap: 0.25em 1em;
+}
+
+.passport-stamps {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5em, 1fr));
+  gap: 0.75em;
+}
+
+.passport-stamp {
+  --stamp-color: hsl(var(--stamp-hue) 55% 42%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.15em;
+  padding: 0.5em 0.4em;
+  border: 2px dashed var(--stamp-color);
+  border-radius: 0.6em;
+  color: var(--stamp-color);
+}
+
+/* Stamps lean a little this way and that, as a passport's do. */
+.passport-stamp:nth-child(odd) {
+  transform: rotate(-2deg);
+}
+
+.passport-stamp:nth-child(even) {
+  transform: rotate(1.5deg);
+}
+
+.passport-code {
+  font-size: 1.5em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.passport-country {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.passport-first {
+  font-size: 0.85em;
+}
+
 /* A timetable from a picture: the picture beside the grid of its lines. */
 /* Side by side where there is room; the picture above the grid in a narrow panel. */
 .timetable-split {

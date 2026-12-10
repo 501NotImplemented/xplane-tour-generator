@@ -55,6 +55,21 @@ export interface PilotStatistics {
   readonly routes: readonly (readonly [string, string])[];
   /** Where the flights came from: logbook lines, and recorded flights the logbook lacks. */
   readonly sources: { readonly logbook: number; readonly recorded: number };
+  /** The pilot's passport: a stamp for every country landed in, the first first. */
+  readonly passport: readonly PassportStamp[];
+}
+
+/** A country in the passport: where and when the pilot first landed there. */
+export interface PassportStamp {
+  /** ISO 3166-1 alpha-2. */
+  readonly country: string;
+  /** The day of the first landing, "2026-03-07"; empty when the logbook has none. */
+  readonly day: string;
+  /** The airport of the first landing. */
+  readonly airport: string;
+  readonly landings: number;
+  /** Airports landed at in the country. */
+  readonly airports: number;
 }
 
 type RecordedFlight = Pick<
@@ -164,6 +179,7 @@ export function pilotStatistics(
       countries.set(known.isoCountry, (countries.get(known.isoCountry) ?? 0) + 1);
     if (known?.isoRegion) regions.add(known.isoRegion);
   }
+  const passport = passportStamps(flights, airport);
   const longest = flights.reduce<Flight | undefined>(
     (best, flight) =>
       flight.landed && flight.from !== flight.to && flight.distanceNm > (best?.distanceNm ?? 0)
@@ -199,5 +215,50 @@ export function pilotStatistics(
     places,
     routes: [...pairs.values()],
     sources: { logbook: logged.length, recorded: extra.length },
+    passport,
   };
+}
+
+/**
+ * A stamp for every country landed in (a landing's airport gives the
+ * country), in the order the pilot first landed there; a flight without a
+ * day comes last.
+ */
+function passportStamps(
+  flights: readonly Flight[],
+  airport: (code: string) => StatisticsAirport | undefined,
+): PassportStamp[] {
+  const ordered = flights
+    .map((flight, index) => ({ flight, index }))
+    .sort(
+      (a, b) =>
+        (a.flight.day === '' ? 1 : 0) - (b.flight.day === '' ? 1 : 0) ||
+        a.flight.day.localeCompare(b.flight.day) ||
+        a.index - b.index,
+    );
+  const stamps = new Map<
+    string,
+    { day: string; airport: string; landings: number; airports: Set<string> }
+  >();
+  for (const { flight } of ordered) {
+    if (!flight.landed || flight.to === '') continue;
+    const country = airport(flight.to)?.isoCountry;
+    if (!country) continue;
+    const stamp = stamps.get(country) ?? {
+      day: flight.day,
+      airport: flight.to,
+      landings: 0,
+      airports: new Set<string>(),
+    };
+    stamp.landings += flight.landings;
+    stamp.airports.add(flight.to);
+    stamps.set(country, stamp);
+  }
+  return [...stamps].map(([country, stamp]) => ({
+    country,
+    day: stamp.day,
+    airport: stamp.airport,
+    landings: stamp.landings,
+    airports: stamp.airports.size,
+  }));
 }
