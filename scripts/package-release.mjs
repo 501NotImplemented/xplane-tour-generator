@@ -1,21 +1,42 @@
-// The Windows release (plan, section 2, "Packaging"): the single executable
-// in a zip with a short guide and the third-party notices.
+// The release archive of the platform it runs on (plan, section 2,
+// "Packaging"): the single executable with a short guide and the
+// third-party notices.
 //
-//   dist/release/XTourGenerator-<version>-windows.zip
+//   Windows: dist/release/XTourGenerator-<version>-windows.zip
 //     XTourGenerator.exe
 //     README.txt
 //     THIRD-PARTY-NOTICES.txt
 //
+//   Linux:   dist/release/XTourGenerator-<version>-linux.tar.gz
+//     XTourGenerator-<version>/xtour-generator   (executable)
+//     XTourGenerator-<version>/README.txt
+//     XTourGenerator-<version>/THIRD-PARTY-NOTICES.txt
+//
 // Run after `npm run build:sea` (`npm run package` does both). The
 // executable must carry the X-Plane plugin, so build it first
 // (`npm run plugin:build`); the script refuses otherwise.
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import {
+  chmodSync,
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs';
 import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 
 const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
-const executable = path.join(dist, 'XTourGenerator.exe');
+const isWindows = process.platform === 'win32';
+if (!isWindows && process.platform !== 'linux') {
+  fail(`No release archive for ${process.platform}: Windows and Linux only.`);
+}
+// Keep in step with scripts/build-sea.mjs.
+const executableName = isWindows ? 'XTourGenerator.exe' : 'xtour-generator';
+const executable = path.join(dist, executableName);
 
 const version = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8')).version;
 const applicationConstants = readFileSync(
@@ -28,7 +49,7 @@ if (!applicationConstants.includes(`version: '${version}'`)) {
 if (process.env.XTOUR_PERSONAL === '1') {
   fail('XTOUR_PERSONAL is set: personal features must not go into a public release.');
 }
-if (!existsSync(executable)) fail('No dist/XTourGenerator.exe: run npm run build:sea first.');
+if (!existsSync(executable)) fail(`No dist/${executableName}: run npm run build:sea first.`);
 if (!existsSync(path.join(dist, 'plugin', 'plugin.json'))) {
   fail('The executable carries no X-Plane plugin: run npm run plugin:build, then build again.');
 }
@@ -78,7 +99,7 @@ function shippedPackages() {
 
 const DataAndRuntime = `Runtime, data and services
 --------------------------
-Node.js (MIT): the runtime inside XTourGenerator.exe.
+Node.js (MIT): the runtime inside ${executableName}.
 X-Plane SDK 4.3 (Laminar Research) and nlohmann/json (MIT): the X-Plane plugin.
 Natural Earth (public domain): the offline base map.
 OurAirports (public domain): airport types, countries and names.
@@ -106,7 +127,7 @@ ${lines.join('\n')}
 `;
 }
 
-const Guide = `X-Plane Tour Generator ${version}
+const WindowsGuide = `X-Plane Tour Generator ${version}
 
 IVAO-style tours for single-player X-Plane 12: generate a tour, start each
 leg in X-Plane, and have it validated automatically from your own flight.
@@ -134,22 +155,82 @@ Your files
   above, and Resources\\plugins\\XTourGenerator in X-Plane.
 `;
 
-const crlf = (text) => text.replace(/\r?\n/g, '\r\n');
+const LinuxGuide = `X-Plane Tour Generator ${version}
+
+IVAO-style tours for single-player X-Plane 12: generate a tour, start each
+leg in X-Plane, and have it validated automatically from your own flight.
+
+Start
+  In a terminal, in this folder:  ./xtour-generator
+  The window opens in Google Chrome or Chromium (or, without them, in your
+  default browser). There is no tray icon on Linux: the application runs
+  while the terminal does, and closing the window keeps it running for the
+  recorder. Run it again to reopen the window; press Ctrl+C in the
+  terminal to quit.
+
+First steps
+  1. Airports: the database is built from your X-Plane installation on the
+     first start (about half a minute).
+  2. Fly, Simulator: install the X-Plane plugin, with X-Plane closed.
+  3. Plan: choose a test tour, or plan your own, and save it as a tour.
+  4. Tours: open it, choose "Fly this tour", then "Fly this leg".
+
+Needs
+  64-bit Linux (x86-64, glibc 2.28 or newer), X-Plane 12.4 or newer,
+  Google Chrome or Chromium.
+
+Not yet on Linux
+  The file and folder picker is Windows-only for now: type the path in.
+  Not yet tested on Linux: printing a tour booklet to PDF, reading
+  X-Plane's logbooks, finding Little Navmap's plan folder.
+
+Your files
+  Settings:            ~/.config/xtour-generator/
+  Tours, flights, log: ~/.local/share/xtour-generator/
+  Removing the program: quit it, delete this folder, the two folders
+  above, and Resources/plugins/XTourGenerator in X-Plane.
+`;
+
 const release = path.join(dist, 'release');
 mkdirSync(release, { recursive: true });
-const zipFile = path.join(release, `XTourGenerator-${version}-windows.zip`);
-writeFileSync(
-  zipFile,
-  zipSync(
-    {
-      'XTourGenerator.exe': readFileSync(executable),
-      'README.txt': strToU8(crlf(Guide)),
-      'THIRD-PARTY-NOTICES.txt': strToU8(crlf(notices())),
-    },
-    { level: 9 },
-  ),
-);
-console.log(`Wrote ${path.relative(root, zipFile)}`);
+const archive = isWindows ? writeWindowsZip() : writeLinuxTarball();
+console.log(`Wrote ${path.relative(root, archive)}`);
+
+function writeWindowsZip() {
+  const crlf = (text) => text.replace(/\r?\n/g, '\r\n');
+  const zipFile = path.join(release, `XTourGenerator-${version}-windows.zip`);
+  writeFileSync(
+    zipFile,
+    zipSync(
+      {
+        [executableName]: readFileSync(executable),
+        'README.txt': strToU8(crlf(WindowsGuide)),
+        'THIRD-PARTY-NOTICES.txt': strToU8(crlf(notices())),
+      },
+      { level: 9 },
+    ),
+  );
+  return zipFile;
+}
+
+/** The system tar keeps the executable bit, which a zip would lose. */
+function writeLinuxTarball() {
+  const folderName = `XTourGenerator-${version}`;
+  const staging = path.join(release, 'linux');
+  const folder = path.join(staging, folderName);
+  rmSync(staging, { recursive: true, force: true });
+  mkdirSync(folder, { recursive: true });
+  copyFileSync(executable, path.join(folder, executableName));
+  chmodSync(path.join(folder, executableName), 0o755);
+  writeFileSync(path.join(folder, 'README.txt'), LinuxGuide);
+  writeFileSync(path.join(folder, 'THIRD-PARTY-NOTICES.txt'), notices());
+  const tarball = path.join(release, `${folderName}-linux.tar.gz`);
+  execFileSync('tar', ['-czf', tarball, '--owner=0', '--group=0', '-C', staging, folderName], {
+    stdio: 'inherit',
+  });
+  rmSync(staging, { recursive: true, force: true });
+  return tarball;
+}
 
 function fail(message) {
   console.error(message);

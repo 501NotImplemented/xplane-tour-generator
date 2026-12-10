@@ -6,6 +6,14 @@ section becomes the notes of the GitHub release.
 
 ## 0.4.1
 
+### Added
+
+- A Linux build: `XTourGenerator-0.4.1-linux.tar.gz` next to the Windows
+  zip, for 64-bit Linux with Chrome or Chromium. It has no tray icon: run
+  it from a terminal and press Ctrl+C to quit. The file and folder picker
+  is Windows-only for now; booklet printing, the logbook and Little
+  Navmap's folder are not yet tested on Linux.
+
 ## 0.4.0
 
 ### Changed

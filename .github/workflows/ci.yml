@@ -1,9 +1,9 @@
-# Core checks on Windows and Linux, the Windows release zip as a build
-# artifact, and a GitHub release when a release branch reaches main.
+# Core checks on Windows and Linux, the Windows zip and the Linux tarball as
+# build artifacts, and a GitHub release when a release branch reaches main.
 #
 # Branches (docs/releasing.md): fixes and features are merged into
 # release/<version>; the release branch is merged into main, and the push to
-# main publishes v<version> with the zip and the CHANGELOG.md section.
+# main publishes v<version> with both archives and the CHANGELOG.md section.
 name: CI
 
 on:
@@ -53,10 +53,54 @@ jobs:
           path: dist/release/*.zip
           if-no-files-found: error
 
+  package-linux:
+    name: Package (Linux binary)
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # The executable carries the plugin, so it is built first.
+      - run: node scripts/build-plugin.mjs
+      - run: npm run package
+      # The binary from the tarball must start and serve the page, with no
+      # X-Plane, browser or tray: --no-window, --no-tray, an empty home.
+      - name: Smoke test
+        run: |
+          set -euo pipefail
+          smoke="$RUNNER_TEMP/smoke"
+          mkdir -p "$smoke/home"
+          trap 'echo "--- server log"; cat "$smoke/server.log" || true' EXIT
+          tar -xzf dist/release/*-linux.tar.gz -C "$smoke"
+          binary=$(echo "$smoke"/XTourGenerator-*/xtour-generator)
+          test -x "$binary"
+          HOME="$smoke/home" "$binary" --no-window --no-tray --log-to-console > "$smoke/server.log" 2>&1 &
+          server=$!
+          for attempt in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:47615/api/health > "$smoke/health.json" 2>/dev/null; then break; fi
+            if ! kill -0 "$server" 2>/dev/null; then exit 1; fi
+            sleep 1
+          done
+          cat "$smoke/health.json"; echo
+          grep -q "\"version\":\"$(node -p "require('./package.json').version")\"" "$smoke/health.json"
+          page=$(curl -fsS http://127.0.0.1:47615/)
+          grep -qi '<html' <<< "$page"
+          kill "$server"
+          wait "$server" || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: XTourGenerator-linux
+          path: dist/release/*.tar.gz
+          if-no-files-found: error
+
   release:
     name: Release
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    needs: [package-windows, plugin]
+    needs: [package-windows, package-linux, plugin]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -82,8 +126,13 @@ jobs:
           name: XTourGenerator-windows
           path: release
       - if: steps.version.outputs.exists != 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: XTourGenerator-linux
+          path: release
+      - if: steps.version.outputs.exists != 'true'
         run: >
-          gh release create "${{ steps.version.outputs.tag }}" release/*.zip
+          gh release create "${{ steps.version.outputs.tag }}" release/*.zip release/*.tar.gz
           --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA"
           --title "X-Plane Tour Generator ${{ steps.version.outputs.version }}"
           --notes-file notes.md
