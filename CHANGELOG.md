@@ -4,6 +4,15 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.5.0
+
+### Added
+
+- "For my aircraft" in the tour list goes by the profile when My aircraft
+  is one: only tours whose every airport has a runway it can use, long
+  enough and of a surface it takes. A tour with such an airport is
+  marked, naming the airports.
+
 ## 0.4.1
 
 ### Added

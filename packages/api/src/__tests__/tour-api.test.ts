@@ -473,6 +473,31 @@ describe('tour API', () => {
       UpdateTourInput.parse({ id: tour.id, aircraftPerformance: { profileId: saved.id } }),
     );
     expect(checked.aircraft.performance).toMatchObject({ name: 'Skyhawk', cruiseKts: 115 });
+    // The loop's airports all take a Skyhawk; a jet that needs 9000 ft fits none.
+    expect(await api.toursForAircraft({ id: saved.id })).toMatchObject({
+      profile: 'Skyhawk',
+      unfit: [],
+    });
+    const heavy = await api.saveAircraftProfile({
+      profile: {
+        name: 'Heavy',
+        aircraftType: 'B744',
+        source: 'manual',
+        fileName: null,
+        fuelUnit: 'lbs',
+        jetFuel: true,
+        usableFuel: 300000,
+        taxiFuel: null,
+        cruise: { speedKts: 490, fuelFlowPerHour: 25000 },
+        climb: { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null },
+        descent: { speedKts: null, fuelFlowPerHour: null, verticalSpeedFpm: null },
+        minRunwayFeet: 30000,
+      },
+    });
+    const unfit = await api.toursForAircraft({ id: heavy.id });
+    expect(unfit.unfit).toEqual([
+      { tourId: tour.id, airports: [...new Set(tour.stops.map((stop) => stop.ident))] },
+    ]);
     await expect(
       api.updateTour(
         UpdateTourInput.parse({

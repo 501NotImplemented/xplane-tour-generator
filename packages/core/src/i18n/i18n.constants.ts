@@ -1506,6 +1506,9 @@ export const CommonKey = {
   statisticsPassportIntro: 'statistics.passportIntro',
   statisticsPassportContinent: 'statistics.passportContinent',
   statisticsPassportCounts: 'statistics.passportCounts',
+  toursForMyProfileHint: 'tours.forMyProfileHint',
+  toursRunwayUnfit: 'tours.runwayUnfit',
+  toursRunwayUnfitHint: 'tours.runwayUnfitHint',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

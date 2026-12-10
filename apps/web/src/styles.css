@@ -2176,7 +2176,8 @@ dialog.fly-leg label:not(.choice) {
 }
 
 /* A tour made by a series that its author has not looked over yet. */
-.chip.not-reviewed {
+.chip.not-reviewed,
+.chip.runway-unfit {
   display: inline-block;
   margin-left: 0.4rem;
   padding: 0 0.4rem;
