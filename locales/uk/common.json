@@ -483,7 +483,10 @@
     "lnmAircraftProfile": "Профіль літака",
     "lnmAircraftPick": "— виберіть профіль —",
     "importAny": "Імпорт…",
-    "importAnyHint": "Тур чи гранд-тур (.xtour) або плани польоту туру (.lnmpln, .fms, .pln, .gpx), по етапу в кожному."
+    "importAnyHint": "Тур чи гранд-тур (.xtour) або плани польоту туру (.lnmpln, .fms, .pln, .gpx), по етапу в кожному.",
+    "continueAt": "Продовжити: етап {{number}}",
+    "exportMenu": "Експорт",
+    "moreMenu": "Ще"
   },
   "recorder": {
     "idle": "Запис готовий: почнеться, щойно ПС рушить.",
