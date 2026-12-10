@@ -105,7 +105,7 @@ import {
   GrandTourError,
   GrandTourFormat,
   GrandTourLimit,
-  type AircraftClassId,
+  AircraftClassId,
   planSeries,
   seriesSubmissionText,
   SeriesError,
@@ -146,6 +146,7 @@ import {
   chainAirlineRoutes,
   type AirlineChainStop,
   airlineRoutes,
+  routeFleetClass,
   type Airline,
   type AirlineRoute,
   upcomingEvents,
@@ -1893,7 +1894,8 @@ export class TourApi {
     );
     const routes = airlineRoutes(pairs, {
       airport: (ident) => pool.get(ident),
-      aircraft: AircraftClasses[input.aircraftClass],
+      aircraft:
+        input.aircraftClass === undefined ? undefined : AircraftClasses[input.aircraftClass],
       hubs,
       hubsOnly: input.hubsOnly,
     });
@@ -1925,7 +1927,11 @@ export class TourApi {
   /** What an airline tour would be: the chain, its parts, distance and time; nothing is saved. */
   async previewAirlineTour(input: AirlineTourInput): Promise<AirlineTourPreview> {
     const airline = await this.airlineNamed(input.code, input.historic);
-    const plan = this.planAirline({ ...input, start: input.start });
+    const plan = this.planAirline({
+      ...input,
+      aircraftClass: input.aircraftClass,
+      start: input.start,
+    });
     return { airline, ...plan, provenance: this.calculated() };
   }
 
@@ -1937,11 +1943,16 @@ export class TourApi {
   async createAirlineTour(input: AirlineTourInput): Promise<GrandTourView> {
     const library = this.grandLibrary();
     const airline = await this.airlineNamed(input.code, input.historic);
-    const plan = this.planAirline({ ...input, start: input.start });
+    const plan = this.planAirline({
+      ...input,
+      aircraftClass: input.aircraftClass,
+      start: input.start,
+    });
     const request: GrandTourRequest = {
       countries: [],
       regions: [],
-      aircraftClass: input.aircraftClass,
+      // By the fleet: the class of most routes stands for the tour.
+      aircraftClass: input.aircraftClass ?? plan.fleet?.[0]?.aircraftClass ?? AircraftClassId.jet,
       start: plan.stops[0]?.ident ?? '',
       returnHome: false,
       stageLegs: input.partLegs,
@@ -2028,11 +2039,12 @@ export class TourApi {
   /** The routes chained and cut into parts; an error when none can be flown. */
   private planAirline(options: {
     readonly routes: readonly (readonly [string, string])[];
-    readonly aircraftClass: AircraftClassId;
+    readonly aircraftClass: AircraftClassId | undefined;
     readonly partLegs: number;
     readonly start: string | undefined;
     readonly style: AirlineTourStyle;
   }): AirlineTourPlan {
+    if (options.aircraftClass === undefined) return this.planAirlineFleet(options);
     const { routes, partLegs, start } = options;
     const pool = this.options.airports.generatorPool();
     const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
@@ -2063,6 +2075,82 @@ export class TourApi {
       legs: chain.stops.length - 1,
       distanceNm,
       flightMinutes: (distanceNm / aircraft.cruiseKts) * MinutesPerHour,
+    };
+  }
+
+  /**
+   * An airline tour flown as the airline's fleet: the routes grouped by the
+   * aircraft each would be flown with (routeFleetClass, a jet for the ones
+   * no class reaches), the busiest group first, each group its own chain
+   * in parts of that aircraft; a group starts where the last one ended
+   * when it can.
+   */
+  private planAirlineFleet(options: {
+    readonly routes: readonly (readonly [string, string])[];
+    readonly partLegs: number;
+    readonly start: string | undefined;
+    readonly style: AirlineTourStyle;
+  }): AirlineTourPlan {
+    const byIdent = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const groups = new Map<AircraftClassId, (readonly [string, string])[]>();
+    for (const route of options.routes) {
+      const [from, to] = route;
+      const aircraftClass =
+        routeFleetClass(byIdent.get(from.toUpperCase()), byIdent.get(to.toUpperCase())) ??
+        AircraftClassId.jet;
+      groups.set(aircraftClass, [...(groups.get(aircraftClass) ?? []), route]);
+    }
+    const ordered = [...groups.entries()].sort((a, b) => b[1].length - a[1].length);
+    const plans: { readonly aircraftClass: AircraftClassId; readonly plan: AirlineTourPlan }[] = [];
+    const unknown: (readonly [string, string])[] = [];
+    let start = options.start;
+    for (const [aircraftClass, routes] of ordered) {
+      const touches = (ident: string | undefined) =>
+        ident !== undefined &&
+        routes.some(([from, to]) => from.toUpperCase() === ident || to.toUpperCase() === ident);
+      try {
+        const plan = this.planAirline({
+          ...options,
+          routes,
+          aircraftClass,
+          start: touches(start) ? start : undefined,
+        });
+        plans.push({ aircraftClass, plan });
+        start = plan.stops.at(-1)?.ident ?? start;
+      } catch (error) {
+        // A group whose airports are all unknown: its routes are left out.
+        if (!(error instanceof ApiError)) throw error;
+        unknown.push(...routes);
+      }
+    }
+    if (plans.length === 0) {
+      throw new ApiError(
+        ApiErrorCode.badGrandTour,
+        'None of the routes has both airports in the database.',
+      );
+    }
+    const sum = (value: (plan: AirlineTourPlan) => number) =>
+      plans.reduce((total, entry) => total + value(entry.plan), 0);
+    return {
+      stops: plans.flatMap((entry) => entry.plan.stops),
+      stages: plans.flatMap((entry) =>
+        entry.plan.stages.map((stage) => ({ ...stage, aircraftClass: entry.aircraftClass })),
+      ),
+      routes: sum((plan) => plan.routes),
+      positioning: sum((plan) => plan.positioning),
+      jumps: sum((plan) => plan.jumps),
+      unknown: [...unknown, ...plans.flatMap((entry) => entry.plan.unknown)],
+      skipped: plans.flatMap((entry) => entry.plan.skipped),
+      legs: sum((plan) => plan.legs),
+      distanceNm: sum((plan) => plan.distanceNm),
+      flightMinutes: sum((plan) => plan.flightMinutes),
+      fleet: plans.map((entry) => ({
+        aircraftClass: entry.aircraftClass,
+        routes: entry.plan.routes,
+        parts: entry.plan.stages.length,
+      })),
     };
   }
 
@@ -2590,13 +2678,14 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     plannedAt: string,
     timetable?: FlownTimetable,
   ): Promise<GrandStage[]> {
-    const aircraft = AircraftClasses[request.aircraftClass];
     // A timetable's parts follow on: each leaves when the last one has landed.
     let ready = new Date(plannedAt);
     const last = firstNumber + plans.length - 1;
     const tag = name.slice(0, TourLimit.maxTagLength);
     const stages: GrandStage[] = [];
     for (const [index, plan] of plans.entries()) {
+      // A part flown with its own aircraft (an airline's fleet) keeps it.
+      const aircraft = AircraftClasses[plan.aircraftClass ?? request.aircraftClass];
       const number = firstNumber + index;
       const idents = plan.stops.map((stop) => stop.ident);
       const skeleton = this.skeletonTour({
@@ -3562,6 +3651,14 @@ export interface AirlineTourPlan {
   readonly distanceNm: number;
   /** At the class's cruise speed, without taxi or climb. */
   readonly flightMinutes: number;
+  /** Flown as the airline's fleet: the routes and parts of each aircraft. */
+  readonly fleet?: readonly AirlineFleetPart[];
+}
+
+export interface AirlineFleetPart {
+  readonly aircraftClass: AircraftClassId;
+  readonly routes: number;
+  readonly parts: number;
 }
 
 export interface AirlineTourPreview extends AirlineTourPlan, WithProvenance {

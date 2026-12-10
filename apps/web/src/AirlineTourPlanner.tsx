@@ -15,6 +15,7 @@ import {
 } from '@xtour/core';
 import { api, type AirlineTourBody, type AirlineTourPreview } from './api-client';
 import { startAirports } from './airline-view';
+import { AircraftClassKeys } from './generator-form';
 import { errorText } from './error-text';
 
 const MinutesPerHour = 60;
@@ -36,7 +37,8 @@ export function AirlineTourPlanner({
   /** Absent: the pilot's own list. */
   readonly code?: string | undefined;
   readonly historic: boolean;
-  readonly aircraftClass: AircraftClassId;
+  /** Undefined: each route with the aircraft the airline would fly it with. */
+  readonly aircraftClass: AircraftClassId | undefined;
   readonly onSaved: (grandTourId: string) => void;
   /** The tour's name and where its routes come from (a timetable). */
   readonly name?: string | undefined;
@@ -63,7 +65,7 @@ export function AirlineTourPlanner({
   const starts = startAirports(routes, hubs);
   const body = (): AirlineTourBody => ({
     ...(code === undefined ? {} : { code, historic }),
-    aircraftClass,
+    ...(aircraftClass === undefined ? {} : { aircraftClass }),
     routes,
     partLegs,
     style,
@@ -187,6 +189,19 @@ export function AirlineTourPlanner({
             })}{' '}
             {t(CommonKey.airlinesTourStarts, { ident: preview.stops[0]?.ident ?? '' })}
           </p>
+          {preview.fleet !== undefined && preview.fleet.length > 0 && (
+            <ul className="fleet-parts">
+              {preview.fleet.map((part) => (
+                <li key={part.aircraftClass}>
+                  {t(CommonKey.airlinesFleetPart, {
+                    aircraft: t(AircraftClassKeys[part.aircraftClass]),
+                    routes: part.routes,
+                    parts: part.parts,
+                  })}
+                </li>
+              ))}
+            </ul>
+          )}
           {preview.jumps > 0 && (
             <p className="error">{t(CommonKey.airlinesTourJumps, { count: preview.jumps })}</p>
           )}

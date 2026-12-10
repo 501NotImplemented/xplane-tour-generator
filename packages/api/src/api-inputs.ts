@@ -895,7 +895,9 @@ export const AirlineNetworkInput = z.object({
     .regex(/^[A-Za-z0-9]{2,4}$/u)
     .max(ApiLimit.maxAirlineCodeLength)
     .describe('The airline code search_airlines gives (ICAO, else IATA)'),
-  aircraftClass: AircraftClass,
+  aircraftClass: AircraftClass.optional().describe(
+    'Absent: each route with the aircraft the airline would fly it with, as its fleet (a jet for an airliner route, a regional turboprop for a short one)',
+  ),
   hubsOnly: z
     .boolean()
     .default(true)
@@ -932,7 +934,9 @@ export const AirlineTourInput = z.object({
         'the hub (start, default the airport with the most routes) to each destination and ' +
         'back, routes away from the hub left out',
     ),
-  aircraftClass: AircraftClass,
+  aircraftClass: AircraftClass.optional().describe(
+    'Absent: each route with the aircraft the airline would fly it with; the parts are split by aircraft, each part its own class',
+  ),
   routes: z
     .array(z.tuple([Ident, Ident]))
     .min(1)

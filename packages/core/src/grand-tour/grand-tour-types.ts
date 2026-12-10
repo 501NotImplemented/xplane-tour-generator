@@ -55,6 +55,8 @@ export interface GrandStagePlan {
   /** The stage's airports in order, its start included. */
   readonly stops: readonly GrandRouteStop[];
   readonly distanceNm: number;
+  /** The part's own aircraft (an airline tour by its fleet); absent: the request's. */
+  readonly aircraftClass?: AircraftClassId | undefined;
 }
 
 /** What planning gives: shown before anything is saved. */

@@ -1497,6 +1497,11 @@ export const CommonKey = {
   airlinesColFlights: 'airlines.colFlights',
   airlinesLoading: 'airlines.loading',
   airlinesOpen: 'airlines.open',
+  airlinesAircraft: 'airlines.aircraft',
+  airlinesAsFleet: 'airlines.asFleet',
+  airlinesAsFleetHint: 'airlines.asFleetHint',
+  airlinesColAircraft: 'airlines.colAircraft',
+  airlinesFleetPart: 'airlines.fleetPart',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

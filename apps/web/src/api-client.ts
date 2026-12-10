@@ -252,7 +252,8 @@ export interface AirlineTourBody {
   readonly code?: string;
   readonly historic?: boolean;
   readonly style?: 'chain' | 'out-and-back';
-  readonly aircraftClass: AircraftClassId;
+  /** Absent: each route with the aircraft the airline would fly it with. */
+  readonly aircraftClass?: AircraftClassId;
   readonly routes: readonly (readonly [string, string])[];
   readonly start?: string;
   readonly partLegs: number;
@@ -301,6 +302,12 @@ export interface AirlineTourPreview {
   readonly legs: number;
   readonly distanceNm: number;
   readonly flightMinutes: number;
+  /** Flown as the airline's fleet: routes and parts of each aircraft. */
+  readonly fleet?: readonly {
+    readonly aircraftClass: AircraftClassId;
+    readonly routes: number;
+    readonly parts: number;
+  }[];
 }
 
 export interface GrandTourSummary {
@@ -789,7 +796,8 @@ export const api = {
     send('POST', ApiPath.airlinesRefresh, { historic }),
   airlineNetwork: async (request: {
     code: string;
-    aircraftClass: AircraftClassId;
+    /** Absent: each route with the aircraft the airline would fly it with. */
+    aircraftClass?: AircraftClassId;
     hubsOnly: boolean;
     refresh?: boolean;
     historic?: boolean;
