@@ -71,7 +71,7 @@
     "removeFromTour": "Remove from the open tour"
   },
   "airports": {
-    "title": "Airports",
+    "title": "Airport database",
     "count_one": "{{count, number}} airport in the database",
     "count_other": "{{count, number}} airports in the database",
     "importing": "Reading X-Plane's airport data…",
@@ -601,7 +601,7 @@
     "tours": "Tours",
     "fly": "Fly",
     "flights": "Flights",
-    "airports": "Airports",
+    "airports": "Airport database",
     "settings": "Settings",
     "simOffline": "X-Plane not connected",
     "simOnline": "X-Plane {{version}}",
@@ -621,7 +621,7 @@
     "series": "Series",
     "airlines": "Airlines",
     "statistics": "Statistics",
-    "ferry": "Ferry"
+    "ferry": "Ferry flight"
   },
   "dialog": {
     "cancel": "Cancel"
