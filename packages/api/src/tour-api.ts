@@ -2928,6 +2928,9 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     );
     let resolved = true;
     for (const stop of uniqueStops(tour)) {
+      // The tour's own field, where its plan put it: X-Plane may give the
+      // ident to an airport elsewhere. Routing keeps it as it is.
+      if (stop.notInXPlane === true) continue;
       const airport = pool.get(stop.ident);
       if (airport === undefined) {
         resolved = false;
