@@ -4,7 +4,14 @@
  * would give, the groups (continent and country, type, aircraft) and the
  * order inside them. Pure, so it is tested without a page.
  */
-import { TourStatus, type TourSummary, type TourType, type AircraftClassId } from '@xtour/core';
+import {
+  TourStatus,
+  type AircraftClassId,
+  type GeoBox,
+  type TourSummary,
+  type TourType,
+} from '@xtour/core';
+import { FullTurnDegrees } from './tour-list.constants';
 import { Continent, continentOf } from './country-continents';
 
 /** Whose tours: the pilot's own, imported from a community site, or both. */
@@ -649,4 +656,18 @@ export function countryNamer(locale: string): (code: string) => string {
       return code;
     }
   };
+}
+
+/**
+ * True when the tour's airports reach into the map's view. The view may
+ * run past ±180° (the map wraps round); a tour without a box stays in.
+ */
+export function tourInView(tour: Pick<TourSummary, 'area'>, view: GeoBox): boolean {
+  const area = tour.area;
+  if (area === undefined) return true;
+  if (area.north < view.south || area.south > view.north) return false;
+  if (view.east - view.west >= FullTurnDegrees) return true;
+  return [-FullTurnDegrees, 0, FullTurnDegrees].some(
+    (shift) => area.west + shift <= view.east && area.east + shift >= view.west,
+  );
 }

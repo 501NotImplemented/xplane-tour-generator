@@ -296,7 +296,7 @@
   },
   "tours": {
     "title": "Tours",
-    "search": "Name, ICAO, airport, author",
+    "search": "Name, ICAO, airport, author, description",
     "favoritesOnly": "Favorites only",
     "empty": "No tours yet. Generate a route and save it as a tour.",
     "noMatch": "No tour matches.",
@@ -473,7 +473,10 @@
     "editPublish": "Publish",
     "editParts": "Parts of the tour to edit",
     "saving": "Saving…",
-    "autosaved": "Saved"
+    "autosaved": "Saved",
+    "forMyAircraft": "For my aircraft ({{name}})",
+    "forMyAircraftHint": "Tours planned for the class of the aircraft picked as My aircraft",
+    "inViewOnly": "Only on the map"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",

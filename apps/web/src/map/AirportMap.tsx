@@ -32,6 +32,7 @@ import {
   type AirportSearchFilters,
   type AreaOutline,
   type FlightRecord,
+  type GeoBox,
   type ReplayPoint,
   type TrackSegment,
 } from '@xtour/core';
@@ -91,6 +92,8 @@ export interface AirportMapProps {
   readonly offRoute?: readonly TrackSegment[] | undefined;
   /** An area drawn for a grand tour; while `active`, a click adds a corner. */
   readonly drawing?: AreaDrawing | undefined;
+  /** Told the part of the world in view, after each move. */
+  readonly onView?: (view: GeoBox) => void;
 }
 
 export interface AreaDrawing {
@@ -118,6 +121,7 @@ export default function AirportMap({
   replayPoint,
   offRoute,
   drawing,
+  onView,
 }: AirportMapProps) {
   const { t, i18n } = useTranslation();
   const container = useRef<HTMLDivElement>(null);
@@ -129,6 +133,8 @@ export default function AirportMap({
   onDeselectRef.current = onDeselect;
   const onDepartRef = useRef(onDepart);
   onDepartRef.current = onDepart;
+  const onViewRef = useRef(onView);
+  onViewRef.current = onView;
   // A route may be chosen before the map has loaded (the Fly section at start).
   const routeRef = useRef(route);
   routeRef.current = route;
@@ -157,6 +163,17 @@ export default function AirportMap({
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     // The language effect below writes the cluster counts for the current language.
+    const tellView = () => {
+      const bounds = map.getBounds();
+      onViewRef.current?.({
+        south: bounds.getSouth(),
+        west: bounds.getWest(),
+        north: bounds.getNorth(),
+        east: bounds.getEast(),
+      });
+    };
+    map.on('moveend', tellView);
+    map.once('idle', tellView);
     map.on('load', () => {
       addAirportLayers(map, i18next.language);
       addAreaLayers(map, LayerId.clusters);

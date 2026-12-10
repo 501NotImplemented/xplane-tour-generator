@@ -1480,6 +1480,9 @@ export const CommonKey = {
   myAircraftProfiles: 'myAircraft.profiles',
   myAircraftPickProfile: 'myAircraft.pickProfile',
   myAircraftClassOf: 'myAircraft.classOf',
+  toursForMyAircraft: 'tours.forMyAircraft',
+  toursForMyAircraftHint: 'tours.forMyAircraftHint',
+  toursInViewOnly: 'tours.inViewOnly',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

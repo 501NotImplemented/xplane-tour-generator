@@ -17,6 +17,7 @@ import type {
   ScoreBreakdown,
 } from '../generator/generator-types';
 import type { LegProgress } from '../flight/flight-types';
+import type { GeoBox } from '../sights/leg-sights';
 import type { IfrRoute } from '../navdata/navdata-types';
 import type {
   CoverMediaType,
@@ -357,6 +358,8 @@ export interface TourSummary {
   readonly origin?: { readonly site: string; readonly author: string } | undefined;
   /** Legs flown so far (a diversion counted); absent in older summaries. */
   readonly legsFlown?: number | undefined;
+  /** The box round its airports, degrees: the list can keep the tours in the map's view. */
+  readonly area?: GeoBox | undefined;
   /** A tour in progress: the first leg not flown yet. */
   readonly nextLeg?:
     { readonly index: number; readonly from: string; readonly to: string } | undefined;
