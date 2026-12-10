@@ -31,6 +31,7 @@ import {
   TourStatus,
   TourType,
 } from './tour.constants';
+import type { GeoBox } from '../sights/leg-sights';
 import type {
   LegRules,
   Tour,
@@ -487,7 +488,23 @@ export function summarizeTour(tour: Tour): TourSummary {
       ? {}
       : { origin: { site: tour.origin.site, author: tour.origin.author } }),
     legsFlown: tour.progress.completedLegs.length,
+    ...areaOf(tour),
     ...nextLegOf(tour),
+  };
+}
+
+/** The box round the stops; none for a tour without any. */
+function areaOf(tour: Tour): { area?: GeoBox } {
+  if (tour.stops.length === 0) return {};
+  const latitudes = tour.stops.map((stop) => stop.latitude);
+  const longitudes = tour.stops.map((stop) => stop.longitude);
+  return {
+    area: {
+      south: Math.min(...latitudes),
+      west: Math.min(...longitudes),
+      north: Math.max(...latitudes),
+      east: Math.max(...longitudes),
+    },
   };
 }
 

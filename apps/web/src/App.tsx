@@ -16,6 +16,7 @@ import {
   type HealthResponse,
   type LocalesResponse,
   type FlightRecord,
+  type GeoBox,
   type ReplayPoint,
   type TrackSegment,
   type RecorderStatus,
@@ -193,6 +194,8 @@ export function App() {
   const [toursRevision, setToursRevision] = useState(0);
   /** An airport picked on the map to plan a tour from. */
   const [departFrom, setDepartFrom] = useState<{ readonly ident: string }>();
+  // What the map shows: the tour list can keep the tours in view.
+  const [mapView, setMapView] = useState<GeoBox>();
   const [xplane, setXPlane] = useState<XPlaneLinkStatus>();
   const [recorder, setRecorder] = useState<RecorderStatus>();
   const lastFlightId = recorder?.lastFlight?.id;
@@ -399,6 +402,7 @@ export function App() {
                       onRecorder={setRecorder}
                       locales={locales?.locales.map((entry) => entry.locale) ?? []}
                       onGrandImported={showGrand}
+                      mapView={mapView}
                     />
                   </div>
                   <div hidden={toursView !== ToursView.grand}>
@@ -535,6 +539,7 @@ export function App() {
                   setSection(Section.plan);
                 }}
                 refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
+                onView={setMapView}
                 route={route}
                 aircraft={aircraft}
                 flight={showingFlights ? openFlight : undefined}

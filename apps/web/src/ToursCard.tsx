@@ -28,12 +28,14 @@ import {
   type TourOrigin,
   type TourPicture,
   type TourSummary,
+  type GeoBox,
 } from '@xtour/core';
 import { api, coverUrl, type ImportWarning, type TourListing } from './api-client';
 import { ImportAccept, PickedKind, pickedKind } from './package-kind';
 import { MenuButton } from './MenuButton';
 import { BusyLabel } from './BusyLabel';
 import { useToast } from './Toast';
+import { useMyAircraft } from './useMyAircraft';
 import type { Note } from './toast-note';
 import { AirportPicker } from './AirportPicker';
 import { CoverEditor, CoverView } from './CoverEditor';
@@ -47,6 +49,7 @@ import {
   countryNamer,
   DefaultTourListView,
   filterTours,
+  tourInView,
   foldedGroups,
   groupsOf,
   isFiltered,
@@ -120,7 +123,10 @@ export function ToursCard({
   onRecorder,
   locales = [],
   onGrandImported,
+  mapView,
 }: {
+  /** The part of the world the map shows: "only tours in view" keeps those. */
+  mapView?: GeoBox | undefined;
   /** A grand tour package was imported: it opens in Grand tours. */
   onGrandImported?: (id: string) => void;
   /** The tour to open (a saved candidate, for example). */
@@ -145,6 +151,8 @@ export function ToursCard({
   const { t, i18n } = useTranslation();
   const [query, setQuery] = useState('');
   const [favoritesOnly, setFavoritesOnly] = useState(false);
+  const [inViewOnly, setInViewOnly] = useState(false);
+  const [myAircraft] = useMyAircraft();
   const [filter, setFilterState] = useState<TourListFilter>(loadFilter);
   const [view, setViewState] = useState<TourListView>(loadView);
   const [toggled, setToggledState] = useState<ReadonlySet<string>>(loadToggled);
@@ -346,7 +354,14 @@ export function ToursCard({
       })),
     [listing, language],
   );
-  const filtered = useMemo(() => filterTours(all, filter), [all, filter]);
+  const filtered = useMemo(
+    () =>
+      filterTours(all, filter).filter(
+        (summary) => !inViewOnly || mapView === undefined || tourInView(summary, mapView),
+      ),
+    [all, filter, inViewOnly, mapView],
+  );
+  const forMyAircraft = filter.aircraftClass === myAircraft.aircraftClass;
   const groups = useMemo(
     () =>
       arrangeTours(
@@ -388,6 +403,29 @@ export function ToursCard({
               onChange={(event) => setFavoritesOnly(event.target.checked)}
             />{' '}
             {t(CommonKey.toursFavoritesOnly)}
+          </label>{' '}
+          <label title={t(CommonKey.toursForMyAircraftHint)}>
+            <input
+              type="checkbox"
+              checked={forMyAircraft}
+              onChange={(event) =>
+                setFilter({
+                  ...filter,
+                  aircraftClass: event.target.checked ? myAircraft.aircraftClass : '',
+                })
+              }
+            />{' '}
+            {t(CommonKey.toursForMyAircraft, {
+              name: t(AircraftClassKeys[myAircraft.aircraftClass]),
+            })}
+          </label>{' '}
+          <label>
+            <input
+              type="checkbox"
+              checked={inViewOnly}
+              onChange={(event) => setInViewOnly(event.target.checked)}
+            />{' '}
+            {t(CommonKey.toursInViewOnly)}
           </label>{' '}
           <label className="file-button" title={t(CommonKey.toursImportAnyHint)}>
             {t(CommonKey.toursImportAny)}
