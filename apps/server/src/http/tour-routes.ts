@@ -31,6 +31,8 @@ import {
   FindTourPictureInput,
   EditTourInput,
   ImportLnmplnInput,
+  ImportPlanFolderInput,
+  PreviewPlanFolderInput,
   LegInput,
   ListToursInput,
   GrandPackageLimit,
@@ -276,6 +278,25 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
     ),
   );
 
+  app.post(
+    ApiPath.planFolderPreview,
+    { bodyLimit: PlansBodyLimit },
+    handle(
+      PreviewPlanFolderInput,
+      (request) => request.body,
+      (input) => api.previewPlanFolder(input),
+    ),
+  );
+  app.post(
+    ApiPath.planFolderImport,
+    { bodyLimit: PlansBodyLimit },
+    handle(
+      ImportPlanFolderInput,
+      (request) => request.body,
+      (input) => api.importPlanFolder(input),
+    ),
+  );
+
   // Grand tours (plan, section 3.10).
   app.get(
     ApiPath.eventCatalog,
@@ -370,6 +391,14 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   );
   // Aircraft performance profiles for ferry flights (Phase 9).
   app.get(ApiPath.aircraftProfiles, async () => api.listAircraftProfiles());
+  app.get(
+    ApiPath.aircraftProfileTourFit,
+    handle(
+      AircraftProfileIdInput,
+      (request) => request.params,
+      (input) => api.toursForAircraft(input),
+    ),
+  );
   app.post(
     ApiPath.aircraftProfiles,
     handle(

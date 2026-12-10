@@ -30,7 +30,13 @@ import {
   type TourSummary,
   type GeoBox,
 } from '@xtour/core';
-import { api, coverUrl, type ImportWarning, type TourListing } from './api-client';
+import {
+  api,
+  coverUrl,
+  type ImportWarning,
+  type TourListing,
+  type ToursForAircraft,
+} from './api-client';
 import { ImportAccept, PickedKind, pickedKind } from './package-kind';
 import { MenuButton } from './MenuButton';
 import { BusyLabel } from './BusyLabel';
@@ -72,11 +78,13 @@ import { LegTable } from './LegTable';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { LnmAircraft } from './LnmAircraft';
 import { TourPageTabs, tourPagePanelId } from './TourPageTabs';
+import { TourWeather } from './CandidateWeather';
 import { EditPart, SaveState, TourPage } from './tour-page';
 import { AutosaveDelayMs, EditPartLabels } from './tour-page.constants';
 import { ViewTabs } from './ViewTabs';
 import { LegIfrRoute } from './LegIfrRoute';
 import { LittleNavmapImport } from './LittleNavmapImport';
+import { PlanFolderImport } from './PlanFolderImport';
 import { RuleList } from './RuleList';
 import { LegBriefingEditor, TourBriefingEditor } from './BriefingEditor';
 import { SceneryEditor, SceneryList } from './TourScenery';
@@ -153,6 +161,9 @@ export function ToursCard({
   const [favoritesOnly, setFavoritesOnly] = useState(false);
   const [inViewOnly, setInViewOnly] = useState(false);
   const [myAircraft] = useMyAircraft();
+  // A profile as My aircraft: the tours whose runways it can use, asked of the server.
+  const [fit, setFit] = useState<ToursForAircraft>();
+  const [fitOnly, setFitOnly] = useState(false);
   const [filter, setFilterState] = useState<TourListFilter>(loadFilter);
   const [view, setViewState] = useState<TourListView>(loadView);
   const [toggled, setToggledState] = useState<ReadonlySet<string>>(loadToggled);
@@ -343,6 +354,31 @@ export function ToursCard({
     })();
   }, [listing]);
 
+  useEffect(() => {
+    const profileId = myAircraft.profileId;
+    if (profileId === null) {
+      setFit(undefined);
+      return;
+    }
+    let current = true;
+    api.toursForAircraft(profileId).then(
+      (next) => {
+        if (current) setFit(next);
+      },
+      () => {
+        if (current) setFit(undefined);
+      },
+    );
+    return () => {
+      current = false;
+    };
+  }, [myAircraft.profileId, listing]);
+  const unfit = useMemo(
+    () => new Map((fit?.unfit ?? []).map((entry) => [entry.tourId, entry.airports])),
+    [fit],
+  );
+  const byProfile = fit !== undefined;
+
   const language = i18n.language;
   const countryName = useMemo(() => countryNamer(language), [language]);
   // Each tour by its name in the UI language, where the author gave one.
@@ -357,11 +393,13 @@ export function ToursCard({
   const filtered = useMemo(
     () =>
       filterTours(all, filter).filter(
-        (summary) => !inViewOnly || mapView === undefined || tourInView(summary, mapView),
+        (summary) =>
+          (!inViewOnly || mapView === undefined || tourInView(summary, mapView)) &&
+          (!byProfile || !fitOnly || !unfit.has(summary.id)),
       ),
-    [all, filter, inViewOnly, mapView],
+    [all, filter, inViewOnly, mapView, byProfile, fitOnly, unfit],
   );
-  const forMyAircraft = filter.aircraftClass === myAircraft.aircraftClass;
+  const forMyAircraft = byProfile ? fitOnly : filter.aircraftClass === myAircraft.aircraftClass;
   const groups = useMemo(
     () =>
       arrangeTours(
@@ -404,19 +442,27 @@ export function ToursCard({
             />{' '}
             {t(CommonKey.toursFavoritesOnly)}
           </label>{' '}
-          <label title={t(CommonKey.toursForMyAircraftHint)}>
+          <label
+            title={
+              byProfile
+                ? t(CommonKey.toursForMyProfileHint, { name: fit.profile })
+                : t(CommonKey.toursForMyAircraftHint)
+            }
+          >
             <input
               type="checkbox"
               checked={forMyAircraft}
               onChange={(event) =>
-                setFilter({
-                  ...filter,
-                  aircraftClass: event.target.checked ? myAircraft.aircraftClass : '',
-                })
+                byProfile
+                  ? setFitOnly(event.target.checked)
+                  : setFilter({
+                      ...filter,
+                      aircraftClass: event.target.checked ? myAircraft.aircraftClass : '',
+                    })
               }
             />{' '}
             {t(CommonKey.toursForMyAircraft, {
-              name: t(AircraftClassKeys[myAircraft.aircraftClass]),
+              name: byProfile ? fit.profile : t(AircraftClassKeys[myAircraft.aircraftClass]),
             })}
           </label>{' '}
           <label>
@@ -448,6 +494,17 @@ export function ToursCard({
                 details: warnings.map((warning) => importWarningText(warning, t)),
               });
               setChanges((count) => count + 1);
+              onOpen(imported.id);
+            }}
+            onError={(text) => setMessage({ text, error: true })}
+          />{' '}
+          <PlanFolderImport
+            onImported={(imported, warnings, count) => {
+              setMessage({
+                text: t(CommonKey.planFolderImported, { name: imported.name, count }),
+                details: warnings.map((warning) => importWarningText(warning, t)),
+              });
+              setChanges((changes) => changes + 1);
               onOpen(imported.id);
             }}
             onError={(text) => setMessage({ text, error: true })}
@@ -530,6 +587,8 @@ export function ToursCard({
                 key={summary.id}
                 summary={summary}
                 countryName={countryName}
+                unfitAirports={unfit.get(summary.id)}
+                profile={fit?.profile}
                 open={summary.id === lastOpened}
                 onOpen={() => openFromList(summary.id)}
               />
@@ -609,11 +668,16 @@ function loadToggled(): ReadonlySet<string> {
 function TourRow({
   summary,
   countryName,
+  unfitAirports,
+  profile,
   open,
   onOpen,
 }: {
   summary: TourSummary;
   countryName: (code: string) => string;
+  /** Airports whose runways My aircraft (a profile) cannot use. */
+  unfitAirports: readonly string[] | undefined;
+  profile: string | undefined;
   open: boolean;
   onOpen: () => void;
 }) {
@@ -641,6 +705,17 @@ function TourRow({
       {summary.reviewed === false && (
         <span className="chip not-reviewed" title={t(CommonKey.toursNotReviewedHint)}>
           {t(CommonKey.toursNotReviewed)}
+        </span>
+      )}
+      {unfitAirports !== undefined && profile !== undefined && (
+        <span
+          className="chip runway-unfit"
+          title={t(CommonKey.toursRunwayUnfitHint, {
+            name: profile,
+            airports: unfitAirports.join(', '),
+          })}
+        >
+          {t(CommonKey.toursRunwayUnfit, { count: unfitAirports.length })}
         </span>
       )}
       {/* Route and figures on their own lines: no separator starts a wrapped line. */}
@@ -1008,6 +1083,8 @@ function TourEditor({
                 })
               }
             />
+
+            <TourWeather tour={tour} />
 
             <h4>{t(CommonKey.toursLegs)}</h4>
             <LegTable

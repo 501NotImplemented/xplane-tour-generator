@@ -82,6 +82,8 @@ export const ApiPath = {
   tourLegLittleNavmap: '/api/tours/:id/legs/:leg/little-navmap',
   /** POST: a tour from Little Navmap plans. */
   tourImportLnmpln: '/api/tours/import-lnmpln',
+  planFolderPreview: '/api/tours/plan-folder/preview',
+  planFolderImport: '/api/tours/plan-folder/import',
   grandTours: '/api/grand-tours',
   grandTourPreview: '/api/grand-tours/preview',
   grandTour: '/api/grand-tours/:id',
@@ -130,6 +132,7 @@ export const ApiPath = {
   aircraftProfileImport: '/api/aircraft-profiles/import',
   /** DELETE: remove one. */
   aircraftProfile: '/api/aircraft-profiles/:id',
+  aircraftProfileTourFit: '/api/aircraft-profiles/:id/tour-fit',
   /** GET: the pilot's timetables; POST {save, …}: check a timetable read from a picture, and save it. */
   timetables: '/api/timetables',
   /** GET: one timetable. */

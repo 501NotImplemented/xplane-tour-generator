@@ -76,17 +76,20 @@ export function mergeLogbook(
       ...(entry === undefined ? {} : { entry }),
     };
   });
+  // Lines of two logbooks (X-Plane's, Little Navmap's) share numbers: their place in the list does not.
+  const place = new Map(entries.map((entry, index) => [entry, index]));
   for (const entry of entries)
     if (!used.has(entry))
       rows.push({
-        key: `xplane-${entry.line}`,
+        key: `logbook-${place.get(entry) ?? entry.line}`,
         source: LogbookSource.xplane,
         day: entry.date,
         entry,
       });
   const order = (row: LogbookRow): string =>
     // '!' sorts before the 'T' of a recorded time: X-Plane's lines come after.
-    row.flight?.startedAt ?? `${row.day}!${String(row.entry?.line ?? 0).padStart(LineDigits, '0')}`;
+    row.flight?.startedAt ??
+    `${row.day}!${String(row.entry === undefined ? 0 : (place.get(row.entry) ?? 0)).padStart(LineDigits, '0')}`;
   return rows.sort((a, b) =>
     a.day === b.day ? order(b).localeCompare(order(a)) : b.day.localeCompare(a.day),
   );

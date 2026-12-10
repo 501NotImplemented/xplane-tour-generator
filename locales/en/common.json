@@ -476,7 +476,11 @@
     "autosaved": "Saved",
     "forMyAircraft": "For my aircraft ({{name}})",
     "forMyAircraftHint": "Tours planned for the class of the aircraft picked as My aircraft",
-    "inViewOnly": "Only on the map"
+    "inViewOnly": "Only on the map",
+    "forMyProfileHint": "Only tours whose every airport has a runway {{name}} can use: long enough, of a surface it takes (its profile in Settings)",
+    "runwayUnfit_one": "Runway unfit at {{count}} airport",
+    "runwayUnfit_other": "Runway unfit at {{count}} airports",
+    "runwayUnfitHint": "{{name}} cannot use the runways at {{airports}}"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",
@@ -1357,7 +1361,8 @@
     "statusTemporaryBelow": "a spell below the minima (TEMPO or PROB)",
     "statusMarginal": "marginal VFR",
     "statusNoForecast": "no forecast yet",
-    "statusNoTaf": "no TAF within 50 NM"
+    "statusNoTaf": "no TAF within 50 NM",
+    "tourHint": "Each leg's departure and arrival at the planned times against the TAF: VFR minima (5 km, ceiling 1000 ft), or for IFR an approach minimum (800 m, 200 ft). TAFs reach about a day ahead: check the evening before you fly."
   },
   "statistics": {
     "title": "Statistics",
@@ -1602,12 +1607,13 @@
     "sourceRecorded": "Recorded",
     "sourceXplane": "X-Plane",
     "sourceBoth": "Recorded · X-Plane",
-    "sourceHint": "Recorded: written by this app with the track and the tour's rules. X-Plane: a line of X-Plane's own logbook.",
+    "sourceHint": "Recorded: written by this app with the track and the tour's rules. X-Plane: a line of X-Plane's own logbook. Little Navmap: an X-Plane flight from Little Navmap's logbook that X-Plane's lacks.",
     "filter": "Show",
     "filterAll": "All",
     "filterRecorded": "Recorded",
-    "filterXplane": "X-Plane logbook",
-    "empty": "No flights yet. Fly with the plugin connected and the recording starts by itself."
+    "filterXplane": "Logbooks",
+    "empty": "No flights yet. Fly with the plugin connected and the recording starts by itself.",
+    "sourceLnm": "Little Navmap"
   },
   "ready": {
     "title": "Getting ready",
@@ -1642,5 +1648,43 @@
     "profiles": "My aircraft profiles",
     "pickProfile": "Pick a profile",
     "classOf": "Class: {{name}}."
+  },
+  "planFolder": {
+    "button": "Tour from a folder…",
+    "hint": "Pick or drop a folder with a tour's flight plans (Little Navmap, X-Plane .fms, MSFS .pln, GPX), one plan per leg. The legs are put in the order flown by their airports. Each folder inside it becomes a tour of its own.",
+    "pick": "The folder with the tour's flight plans",
+    "dropOne": "Drop one folder: the tour's plans in it.",
+    "empty": "No flight plans in “{{name}}”.",
+    "split": "Cut plans at airports on their way",
+    "submit_one": "Import {{count}} tour",
+    "submit_other": "Import {{count}} tours",
+    "include": "Import the tour of {{folder}}",
+    "this": "This folder",
+    "legs_one": "{{count}} leg",
+    "legs_other": "{{count}} legs",
+    "update_one": "Update “{{name}}”, made of this folder before ({{count}} leg flown is kept)",
+    "update_other": "Update “{{name}}”, made of this folder before ({{count}} legs flown are kept)",
+    "already": "These legs are already the tour “{{name}}”: importing makes another.",
+    "description": "Description",
+    "order": "The legs in the order flown, by their airports; fix it with ↑ ↓, leave a leg out with ✕.",
+    "gap": "+ positioning leg {{from}} → {{to}}",
+    "gapLeg": "+ leg {{from}} → {{to}}",
+    "twice": "planned twice",
+    "flownOn": "flown {{date}}",
+    "remove": "Leave out {{file}}",
+    "removed_one": "{{count}} leg left out.",
+    "removed_other": "{{count}} legs left out.",
+    "restore": "Put them back",
+    "type": "The plans are for {{type}}: {{aircraft}}.",
+    "typeUnknown": "The plans are for {{type}}, a type not known here.",
+    "positioning_one": "Mark {{count}} leg added where plans do not join as a positioning leg",
+    "positioning_other": "Mark the {{count}} legs added where plans do not join as positioning legs",
+    "markFlown_one": "{{count}} leg is in your logbook already: mark it flown",
+    "markFlown_other": "{{count}} legs are in your logbook already: mark them flown",
+    "skipped_one": "{{count}} file skipped: not a flight plan.",
+    "skipped_other": "{{count}} files skipped: not flight plans.",
+    "imported_one": "Made {{count}} tour from the folder: “{{name}}”.",
+    "imported_other": "Made {{count}} tours from the folder, the first “{{name}}”.",
+    "updateNone": "Update “{{name}}”, made of this folder before"
   }
 }

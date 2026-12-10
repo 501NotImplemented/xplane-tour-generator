@@ -488,6 +488,7 @@ export function summarizeTour(tour: Tour): TourSummary {
       ? {}
       : { origin: { site: tour.origin.site, author: tour.origin.author } }),
     legsFlown: tour.progress.completedLegs.length,
+    ...(tour.sourceFolder === undefined ? {} : { sourceFolder: tour.sourceFolder }),
     ...areaOf(tour),
     ...nextLegOf(tour),
   };

@@ -138,7 +138,11 @@ export function FlightsCard({ lastFlightId, onOpen, onReplay, onOffRoute }: Flig
       <ul className="flight-list">
         {listed.slice(0, shown).map((row) => (
           <li key={row.key}>
-            <span className={`source-mark ${row.source}`}>{t(SourceKeys[row.source])}</span>
+            {row.entry?.source === 'littleNavmap' && row.flight === undefined ? (
+              <span className="source-mark little-navmap">{t(CommonKey.logbookSourceLnm)}</span>
+            ) : (
+              <span className={`source-mark ${row.source}`}>{t(SourceKeys[row.source])}</span>
+            )}
             {row.flight === undefined ? (
               row.entry !== undefined && <XPlaneLine entry={row.entry} />
             ) : (

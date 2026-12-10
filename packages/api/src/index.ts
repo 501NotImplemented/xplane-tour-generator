@@ -7,6 +7,7 @@ export * from './api-inputs';
 export * from './airport-source';
 export * from './provenance';
 export * from './tour-schema';
+export * from './plan-folder-import';
 export * from './tour-library';
 export * from './grand-tour-library';
 export * from './event-library';

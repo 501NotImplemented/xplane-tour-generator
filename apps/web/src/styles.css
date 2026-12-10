@@ -2012,6 +2012,31 @@ dialog.fly-leg label:not(.choice) {
   border-radius: 6px;
 }
 
+.plan-folder-tour {
+  margin: 0.5rem 0;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.plan-folder-tour[disabled] > :not(legend) {
+  opacity: 0.5;
+}
+
+.plan-folder-description textarea {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+}
+
+.plan-folder-gap {
+  font-style: italic;
+}
+
+.file-button.dragging,
+button.dragging {
+  outline: 2px dashed var(--blue);
+}
+
 .lnm-import ol {
   margin: 0.25rem 0 0.5rem;
   padding-left: 1.5rem;
@@ -2176,7 +2201,8 @@ dialog.fly-leg label:not(.choice) {
 }
 
 /* A tour made by a series that its author has not looked over yet. */
-.chip.not-reviewed {
+.chip.not-reviewed,
+.chip.runway-unfit {
   display: inline-block;
   margin-left: 0.4rem;
   padding: 0 0.4rem;
@@ -2748,6 +2774,11 @@ dialog.fly-leg label:not(.choice) {
   color: var(--ink-soft);
   font-size: 0.8em;
   white-space: nowrap;
+}
+
+.source-mark.little-navmap {
+  border-color: color-mix(in srgb, var(--ink-soft) 45%, var(--rule));
+  font-style: italic;
 }
 
 .source-mark.recorded,
