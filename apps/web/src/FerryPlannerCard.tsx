@@ -4,26 +4,22 @@
  * alternates and the Ferry Flight Briefing, drawn on the map, and can be
  * saved as a one-way tour.
  */
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AircraftClassId,
   CommonKey,
   FerryDefaults,
   FerryLimit,
-  type AircraftProfile,
   type FerryPlanView,
-  type RequiredPerformance,
 } from '@xtour/core';
 import { AirportPicker } from './AirportPicker';
 import { api } from './api-client';
-import { AircraftClassSelect } from './AircraftClassSelect';
+import { MyAircraftPicker } from './MyAircraftPicker';
 import { errorText } from './error-text';
 import { ferryMarkdown, ferryRoute } from './ferry-view';
 import { Markdown } from './MarkdownText';
 import type { DrawnRoute } from './map/route-layers';
-
-type ListedProfile = AircraftProfile & { readonly missing: readonly RequiredPerformance[] };
 
 /** `profilesVersion` changes when the profiles card changed a profile: they are read again. */
 export function FerryPlannerCard({
@@ -37,7 +33,15 @@ export function FerryPlannerCard({
   readonly onOpenProfiles: () => void;
 }) {
   const { t } = useTranslation();
-  const [profiles, setProfiles] = useState<readonly ListedProfile[]>([]);
+  // How many profiles a plan can use: none, and the form gives way to a pointer.
+  const [readyCount, setReadyCount] = useState<number>();
+  useEffect(() => {
+    api.aircraftProfiles().then(
+      (answer) =>
+        setReadyCount(answer.profiles.filter((profile) => profile.missing.length === 0).length),
+      () => setReadyCount(0),
+    );
+  }, [profilesVersion]);
   const [departure, setDeparture] = useState('');
   const [destination, setDestination] = useState('');
   const [profileId, setProfileId] = useState('');
@@ -51,22 +55,6 @@ export function FerryPlannerCard({
   const [error, setError] = useState<string>();
   const [saved, setSaved] = useState<string>();
 
-  // The profiles a plan can use: the others still lack a required value.
-  const ready = useMemo(
-    () => profiles.filter((profile) => profile.missing.length === 0),
-    [profiles],
-  );
-  const loadProfiles = () =>
-    api.aircraftProfiles().then(
-      (answer) => setProfiles(answer.profiles),
-      () => setProfiles([]),
-    );
-  useEffect(() => {
-    void loadProfiles();
-  }, [profilesVersion]);
-  useEffect(() => {
-    if (profileId === '' && ready[0] !== undefined) setProfileId(ready[0].id);
-  }, [ready, profileId]);
   useEffect(() => () => onShow(undefined), [onShow]);
 
   const request = {
@@ -133,7 +121,7 @@ export function FerryPlannerCard({
     <section className="card ferry-planner">
       <h2>{t(CommonKey.ferryPlannerTitle)}</h2>
       <p className="muted small">{t(CommonKey.ferryPlannerIntro)}</p>
-      {ready.length === 0 ? (
+      {readyCount === 0 ? (
         <p className="muted">
           {t(CommonKey.ferryNoProfile)}{' '}
           <button type="button" className="link" onClick={onOpenProfiles}>
@@ -156,30 +144,22 @@ export function FerryPlannerCard({
             <span>{t(CommonKey.ferryDestination)}</span>
             <AirportPicker value={destination} onChange={setDestination} />
           </label>
-          <label className="ferry-wide">
-            <span>{t(CommonKey.ferryProfile)}</span>
-            <select
-              value={profileId}
-              onFocus={() => void loadProfiles()}
-              onChange={(event) => setProfileId(event.target.value)}
-            >
-              {ready.map((profile) => (
-                <option key={profile.id} value={profile.id}>
-                  {profile.name}
-                </option>
-              ))}
-            </select>
-            <span className="field-hint">
-              {t(CommonKey.ferryProfilesHint)}{' '}
-              <button type="button" className="link" onClick={onOpenProfiles}>
-                {t(CommonKey.ferryOpenProfiles)}
-              </button>
-            </span>
-          </label>
-          <AircraftClassSelect
-            value={aircraftClass}
-            onChange={setAircraftClass}
-            hint={t(CommonKey.ferryClassHint)}
+          <MyAircraftPicker
+            className="ferry-wide"
+            profilesOnly
+            revision={profilesVersion}
+            onResolved={(resolved) => {
+              setProfileId(resolved.profile?.id ?? '');
+              setAircraftClass(resolved.aircraftClass);
+            }}
+            hint={
+              <>
+                {t(CommonKey.ferryProfilesHint)}{' '}
+                <button type="button" className="link" onClick={onOpenProfiles}>
+                  {t(CommonKey.ferryOpenProfiles)}
+                </button>
+              </>
+            }
           />
           {number(
             reserveMinutes,

@@ -14,8 +14,12 @@ import {
   type AircraftPerformance,
   type AircraftProfile,
   type RequiredPerformance,
+  profileClass,
+  type AircraftClassId,
 } from '@xtour/core';
 import { api } from './api-client';
+import { aircraftClassGroups } from './aircraft-class-view';
+import { AircraftClassKeys } from './generator-form';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
 import {
@@ -197,6 +201,7 @@ function summary(profile: AircraftProfile, t: TFunction): string {
   const unit = profile.fuelUnit === FuelUnit.gallons ? 'gal' : 'lbs';
   const fuel = profile.usableFuel === null ? unknown : `${profile.usableFuel} ${unit}`;
   return t(CommonKey.profilesSummary, {
+    aircraftClass: t(AircraftClassKeys[profileClass(profile)]),
     type: profile.aircraftType ?? unknown,
     fuel,
     speed: profile.cruise.speedKts ?? unknown,
@@ -258,6 +263,26 @@ function ProfileForm({
           onChange={(event) => onChange({ ...draft, jetFuel: event.target.checked })}
         />
         <span>{t(CommonKey.profilesJetFuel)}</span>
+      </label>
+      <label>
+        <span>{t(CommonKey.profilesClass)}</span>
+        <select
+          value={draft.aircraftClass}
+          onChange={(event) =>
+            onChange({ ...draft, aircraftClass: event.target.value as AircraftClassId | '' })
+          }
+        >
+          <option value="">{t(CommonKey.profilesClassGuess)}</option>
+          {aircraftClassGroups(t).map((group) => (
+            <optgroup key={group.label} label={group.label}>
+              {group.options.map((option) => (
+                <option key={option.id} value={option.id}>
+                  {option.text}
+                </option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
       </label>
       {field('usableFuel', CommonKey.profilesUsableFuel)}
       {field('taxiFuel', CommonKey.profilesTaxiFuel)}
