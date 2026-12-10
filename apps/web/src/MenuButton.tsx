@@ -3,15 +3,18 @@
  * "More ▾"). Picking one, a click outside or Escape closes it.
  */
 import { useEffect, useRef, type ReactNode } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, LoaderCircle } from 'lucide-react';
 
 export function MenuButton({
   label,
   disabled = false,
+  busy = false,
   children,
 }: {
   readonly label: string;
   readonly disabled?: boolean;
+  /** One of its actions runs: a turning ring in place of the arrow. */
+  readonly busy?: boolean;
   /** The actions: buttons and links. */
   readonly children: ReactNode;
 }) {
@@ -44,7 +47,12 @@ export function MenuButton({
           if (disabled) event.preventDefault();
         }}
       >
-        {label} <ChevronDown aria-hidden="true" className="menu-chevron" />
+        {label}{' '}
+        {busy ? (
+          <LoaderCircle aria-hidden="true" className="spin menu-chevron" />
+        ) : (
+          <ChevronDown aria-hidden="true" className="menu-chevron" />
+        )}
       </summary>
       <div
         className="menu-list"

@@ -32,6 +32,9 @@ import {
 import { api, coverUrl, type ImportWarning, type TourListing } from './api-client';
 import { ImportAccept, PickedKind, pickedKind } from './package-kind';
 import { MenuButton } from './MenuButton';
+import { BusyLabel } from './BusyLabel';
+import { useToast } from './Toast';
+import type { Note } from './toast-note';
 import { AirportPicker } from './AirportPicker';
 import { CoverEditor, CoverView } from './CoverEditor';
 import { useConfirm } from './ConfirmDialog';
@@ -97,11 +100,7 @@ import {
   bookletFileName,
 } from './tour-view';
 
-interface Message {
-  readonly text: string;
-  readonly error?: boolean;
-  readonly details?: readonly string[];
-}
+type Message = Note;
 
 /** A leg briefing's # heading: under the leg rows' h4. */
 const LegBriefingHeading = 5;
@@ -163,7 +162,7 @@ export function ToursCard({
   };
   const [listing, setListing] = useState<TourListing>();
   const [tour, setTour] = useState<Tour>();
-  const [message, setMessage] = useState<Message>();
+  const setMessage = useToast();
   const [changes, setChanges] = useState(0);
 
   useEffect(() => {
@@ -433,18 +432,6 @@ export function ToursCard({
           onOpen={(id) => onOpen(id)}
         />
       )}
-      {message && (
-        <div className={message.error ? 'error' : 'muted'} role="status">
-          {message.text}
-          {message.details && message.details.length > 0 && (
-            <ul>
-              {message.details.map((detail, index) => (
-                <li key={index}>{detail}</li>
-              ))}
-            </ul>
-          )}
-        </div>
-      )}
       {problems.length > 0 && (
         <p className="error">
           {t(CommonKey.toursProblems, {
@@ -678,7 +665,9 @@ function TourEditor({
   const confirm = useConfirm();
   const results = new Map(legResults(tour).map((entry) => [entry.index, entry]));
   const hasIfr = tour.legs.some((leg) => leg.ifr !== undefined);
-  const [busy, setBusy] = useState(false);
+  // The action under way: its button shows a turning ring.
+  const [pending, setPending] = useState<string>();
+  const busy = pending !== undefined;
   const [flyTarget, setFlyTarget] = useState<FlyLegTarget>();
   const [name, setName] = useState(tour.name);
   const [description, setDescription] = useState(tour.description);
@@ -695,15 +684,15 @@ function TourEditor({
   const loop = isLoopType(tour.type);
   const names = routeStops({ airports: tour.stops });
 
-  const run = async (work: () => Promise<void>): Promise<void> => {
-    setBusy(true);
+  const run = async (work: () => Promise<void>, action = 'edit'): Promise<void> => {
+    setPending(action);
     onMessage(undefined);
     try {
       await work();
     } catch (failure) {
       onMessage({ text: errorText(failure, t), error: true });
     } finally {
-      setBusy(false);
+      setPending(undefined);
     }
   };
 
@@ -783,16 +772,22 @@ function TourEditor({
               void run(async () => {
                 onRecorder?.(await api.setActiveTour(flying ? null : tour.id));
                 if (!flying) onChanged(await api.tour(tour.id));
-              })
+              }, 'fly')
             }
           >
-            {flying
-              ? t(testFlying ? CommonKey.testFlyStop : CommonKey.toursStopFlying)
-              : nextLeg === undefined
-                ? t(CommonKey.toursFly)
-                : t(CommonKey.toursContinueAt, { number: nextLeg + 1 })}
+            <BusyLabel busy={pending === 'fly'}>
+              {flying
+                ? t(testFlying ? CommonKey.testFlyStop : CommonKey.toursStopFlying)
+                : nextLeg === undefined
+                  ? t(CommonKey.toursFly)
+                  : t(CommonKey.toursContinueAt, { number: nextLeg + 1 })}
+            </BusyLabel>
           </button>
-          <MenuButton label={t(CommonKey.toursExportMenu)} disabled={busy}>
+          <MenuButton
+            label={t(CommonKey.toursExportMenu)}
+            disabled={busy}
+            busy={pending === 'export'}
+          >
             <button
               type="button"
               disabled={busy}
@@ -805,7 +800,7 @@ function TourEditor({
                       folder: result.folder,
                     }),
                   });
-                })
+                }, 'export')
               }
             >
               {t(CommonKey.toursExportFms)}
@@ -822,7 +817,7 @@ function TourEditor({
                       folder: result.folder,
                     }),
                   });
-                })
+                }, 'export')
               }
             >
               {t(CommonKey.lnmExport)}
@@ -843,13 +838,13 @@ function TourEditor({
                   const file = bookletFileName(tour.name);
                   saveBlob(pdf, file);
                   onMessage({ text: t(CommonKey.toursBookletSaved, { file }) });
-                })
+                }, 'export')
               }
             >
               {t(CommonKey.toursBookletPdf)}
             </button>
           </MenuButton>
-          <MenuButton label={t(CommonKey.toursMoreMenu)} disabled={busy}>
+          <MenuButton label={t(CommonKey.toursMoreMenu)} disabled={busy} busy={pending === 'more'}>
             {!flying && (
               <button
                 type="button"
@@ -859,7 +854,7 @@ function TourEditor({
                   void run(async () => {
                     onRecorder?.(await api.setActiveTour(tour.id, true));
                     onMessage({ text: t(CommonKey.testFlyStarted) });
-                  })
+                  }, 'more')
                 }
               >
                 {t(CommonKey.testFlyStart)}
@@ -874,7 +869,7 @@ function TourEditor({
                     void run(async () => {
                       const result = await api.findAirportsInXPlane(tourIdents(tour));
                       onMessage(xplaneCheckMessage(result, t));
-                    })
+                    }, 'more')
                   }
                 >
                   {t(CommonKey.toursCheckInXPlane)}
@@ -890,7 +885,7 @@ function TourEditor({
                   const copy = await api.copyTour(tour.id);
                   onChanged(copy);
                   onOpen(copy.id);
-                })
+                }, 'more')
               }
             >
               {t(CommonKey.toursCopy)}
@@ -907,7 +902,7 @@ function TourEditor({
                   );
                   onChanged(reversed);
                   onOpen(reversed.id);
-                })
+                }, 'more')
               }
             >
               {t(CommonKey.toursReverse)}

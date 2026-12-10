@@ -29,12 +29,11 @@ import {
 } from './catalog-view';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
+import { useToast } from './Toast';
 import { AircraftClassKeys } from './generator-form';
 import { countryNamer } from './tour-list-view';
 import { formatUtc } from './route-description';
 import { LengthSteps } from './catalog.constants';
-
-type Message = { readonly text: string; readonly error?: boolean } | undefined;
 
 export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void }) {
   const { t, i18n } = useTranslation();
@@ -45,7 +44,7 @@ export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void
   const [filter, setFilter] = useState<CatalogFilter>(NoCatalogFilter);
   const [newUrl, setNewUrl] = useState('');
   const [busy, setBusy] = useState(false);
-  const [message, setMessage] = useState<Message>();
+  const setMessage = useToast();
   const countryName = useMemo(() => countryNamer(language), [language]);
   const languageName = useMemo(() => {
     const names = new Intl.DisplayNames([language], { type: 'language' });
@@ -204,12 +203,6 @@ export function CatalogCard({ onInstalled }: { onInstalled: (id: string) => void
         </form>
         <p className="muted small">{t(CommonKey.catalogUrlHint)}</p>
       </details>
-
-      {message !== undefined && (
-        <p className={message.error === true ? 'error' : 'success'} role="status">
-          {message.text}
-        </p>
-      )}
 
       {urls !== undefined && urls.length > 0 && (
         <>

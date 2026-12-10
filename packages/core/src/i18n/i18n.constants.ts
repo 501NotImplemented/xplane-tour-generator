@@ -1464,6 +1464,7 @@ export const CommonKey = {
   generatorLegText: 'generator.legText',
   generatorAlternate: 'generator.alternate',
   unitDuration: 'units.duration',
+  toastClose: 'toast.close',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 
