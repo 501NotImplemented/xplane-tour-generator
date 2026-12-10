@@ -31,10 +31,14 @@ import type { DrawnCorner } from './map/draw-layers';
 import type { DrawnRoute } from './map/route-layers';
 import { byRegionLabel, regionLabel } from './region-label';
 import { drawnTour } from './tour-view';
+import { SeriesCard } from './SeriesCard';
 import { AircraftClassKeys } from './generator-form';
 import { countryNamer, shortRoute } from './tour-list-view';
 
 const MinutesPerHour = 60;
+/** How a new grand tour is made: an area's airports, or tours from a template. */
+const NewKind = { area: 'area', series: 'series' } as const;
+type NewKind = (typeof NewKind)[keyof typeof NewKind];
 /** Countries named on a grand tour's row; the rest are counted. */
 const MaxRowCountries = 6;
 
@@ -172,6 +176,7 @@ export function GrandTourCard({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
   const [imported, setImported] = useState<string>();
+  const [newKind, setNewKind] = useState<NewKind>(NewKind.area);
 
   const reload = useCallback(async () => {
     setList((await api.grandTours()).grandTours);
@@ -203,6 +208,14 @@ export function GrandTourCard({
   const open = (view: GrandTourView) => {
     setOpened(view);
     onShow(drawnGrandTour(view));
+  };
+
+  /** After a series was saved: its grand tour, fresh, opened in the list. */
+  const openSeries = async (seriesId: string) => {
+    const fresh = (await api.grandTours()).grandTours;
+    setList(fresh);
+    const entry = fresh.find((item) => item.series === seriesId);
+    if (entry !== undefined) open(await api.grandTour(entry.id));
   };
 
   useEffect(() => {
@@ -301,274 +314,327 @@ export function GrandTourCard({
           }
         />
       )}
+      {opened?.grandTour.series !== undefined && (
+        <SeriesCard
+          embedded={{
+            openId: opened.grandTour.series.id,
+            onChanged: (seriesId) => void run(() => openSeries(seriesId)),
+          }}
+          onShow={onShow}
+          onOpenTour={onOpenTour}
+          onToursChanged={onToursChanged}
+          refreshedAt={refreshedAt}
+        />
+      )}
 
       <details className="grand-new" open={list.length === 0}>
         <summary>{t(CommonKey.grandNew)}</summary>
-        <form
-          className="grand-form"
-          onSubmit={(event) => {
-            event.preventDefault();
-            void run(async () => setPreview(await api.grandTourPreview(requestOf(form, area))));
-          }}
-        >
-          <label>
-            {t(CommonKey.grandExample)}{' '}
-            <select
-              value=""
-              onChange={(event) => {
-                const example = GrandTourExamples.find((item) => item.id === event.target.value);
-                if (example === undefined) return;
-                const { request } = example;
-                update({
-                  country: request.countries[0],
-                  regions: [],
-                  aircraftClass: request.aircraftClass,
-                  start: request.start,
-                  returnHome: request.returnHome,
-                  stageLegs: request.stageLegs,
-                  stageBy: request.stageBy,
-                  stageHours:
-                    'stageHours' in request ? request.stageHours : GrandTourLimit.defaultStageHours,
-                  skipVisited: request.skipVisited,
-                  onlyInstalledScenery: request.onlyInstalledScenery,
-                  name: t(`grand.examples.${example.id}`),
-                });
-              }}
-            >
-              <option value="">—</option>
-              {GrandTourExamples.map((example) => (
-                <option key={example.id} value={example.id}>
-                  {t(`grand.examples.${example.id}`)}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            {t(CommonKey.grandCountry)}{' '}
-            <select
-              required={!hasArea(area)}
-              value={form.country}
-              onChange={(event) => update({ country: event.target.value, regions: [] })}
-            >
-              <option value="">—</option>
-              {countries.map((country) => (
-                <option key={country.code} value={country.code}>
-                  {country.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <fieldset className="grand-area">
-            <legend>{t(CommonKey.grandArea)}</legend>
-            <p className="muted small">
-              {drawing
-                ? t(CommonKey.grandAreaDrawingHint)
-                : hasArea(area)
-                  ? t(CommonKey.grandAreaCorners, { count: area.length })
-                  : t(CommonKey.grandAreaHint)}
-            </p>
-            <button type="button" aria-pressed={drawing} onClick={() => onDrawing(!drawing)}>
-              {t(drawing ? CommonKey.grandAreaDone : CommonKey.grandAreaDraw)}
-            </button>{' '}
-            <button
-              type="button"
-              disabled={area.length === 0}
-              onClick={() => onArea(area.slice(0, -1))}
-            >
-              {t(CommonKey.grandAreaUndo)}
-            </button>{' '}
-            <button
-              type="button"
-              disabled={area.length === 0}
-              onClick={() => {
-                onArea([]);
-                onDrawing(false);
-              }}
-            >
-              {t(CommonKey.grandAreaClear)}
-            </button>
-          </fieldset>
-          <AircraftClassSelect
-            value={form.aircraftClass}
-            onChange={(id) => update({ aircraftClass: id })}
-          />
-          <label title={t(CommonKey.grandStartHint)}>
-            {t(CommonKey.grandStart)}{' '}
-            <input
-              required
-              className="ident"
-              value={form.start}
-              placeholder="UKLL"
-              onChange={(event) => update({ start: event.target.value })}
-            />
-          </label>
-          <label>
-            {t(CommonKey.grandStageBy)}{' '}
-            <select
-              value={form.stageBy}
-              onChange={(event) => update({ stageBy: event.target.value as GrandStageBy })}
-            >
-              <option value={GrandStageBy.legs}>{t(CommonKey.grandStageByLegs)}</option>
-              <option value={GrandStageBy.hours}>{t(CommonKey.grandStageByHours)}</option>
-              <option value={GrandStageBy.region}>{t(CommonKey.grandStageByRegion)}</option>
-            </select>
-          </label>
-          {form.stageBy === GrandStageBy.hours && (
-            <label>
-              {t(CommonKey.grandStageHours)}{' '}
+        <p className="grand-kind" role="radiogroup">
+          {Object.values(NewKind).map((kind) => (
+            <label key={kind}>
               <input
-                type="number"
-                min={GrandTourLimit.minStageHours}
-                max={GrandTourLimit.maxStageHours}
-                step={0.5}
-                value={form.stageHours}
-                onChange={(event) => update({ stageHours: Number(event.target.value) })}
-              />
+                type="radio"
+                name="grand-kind"
+                checked={newKind === kind}
+                onChange={() => {
+                  setNewKind(kind);
+                  setPreview(undefined);
+                  onShow(undefined);
+                }}
+              />{' '}
+              {t(kind === NewKind.area ? CommonKey.grandKindArea : CommonKey.grandKindSeries)}
             </label>
-          )}
-          <label
-            title={form.stageBy === GrandStageBy.legs ? undefined : t(CommonKey.grandStageMaxHint)}
-          >
-            {t(
-              form.stageBy === GrandStageBy.legs
-                ? CommonKey.grandStageLegs
-                : CommonKey.grandStageMaxLegs,
-            )}{' '}
-            <input
-              type="number"
-              min={GrandTourLimit.minStageLegs}
-              max={GrandTourLimit.maxStageLegs}
-              value={form.stageLegs}
-              onChange={(event) => update({ stageLegs: Number(event.target.value) })}
+          ))}
+        </p>
+        {newKind === NewKind.series ? (
+          <>
+            <p className="muted small">{t(CommonKey.grandKindSeriesHint)}</p>
+            <SeriesCard
+              embedded={{ onChanged: (seriesId) => void run(() => openSeries(seriesId)) }}
+              onShow={onShow}
+              onOpenTour={onOpenTour}
+              onToursChanged={onToursChanged}
+              refreshedAt={refreshedAt}
             />
-          </label>
-          <label className="check">
-            <input
-              type="checkbox"
-              checked={form.returnHome}
-              onChange={(event) => update({ returnHome: event.target.checked })}
-            />{' '}
-            {t(CommonKey.grandReturnHome)}
-          </label>
-          <label className="check">
-            <input
-              type="checkbox"
-              checked={form.skipVisited}
-              onChange={(event) => update({ skipVisited: event.target.checked })}
-            />{' '}
-            {t(CommonKey.grandSkipVisited)}
-          </label>
-          <label className="check">
-            <input
-              type="checkbox"
-              checked={form.onlyInstalledScenery}
-              onChange={(event) => update({ onlyInstalledScenery: event.target.checked })}
-            />{' '}
-            {t(CommonKey.grandOnlyScenery)}
-          </label>
-          <p className="wide">
-            <button type="submit" disabled={busy}>
-              {t(CommonKey.grandPreview)}
-            </button>
-          </p>
-        </form>
-
-        {preview !== undefined && (
-          <div className="grand-preview">
-            <p>
-              <strong>{t(CommonKey.grandAirports, { count: preview.targets.length })}</strong>
-              {', '}
-              {t(CommonKey.grandParts, { count: preview.stages.length })}
-              {', '}
-              {t(CommonKey.grandLegs, { count: preview.legs })}
-              {', '}
-              {t(CommonKey.grandDistance, {
-                distance: number(Math.round(preview.distanceNm)),
-                hours: number(hours(preview.flightMinutes)),
-              })}
-            </p>
-            <p className="muted small">
-              {t(CommonKey.grandCruiseNote, {
-                speed: AircraftClasses[preview.request.aircraftClass].cruiseKts,
-              })}
-            </p>
-            {preview.skippedVisited > 0 && (
-              <p className="muted">
-                {t(CommonKey.grandSkipped, { count: preview.skippedVisited })}
-              </p>
-            )}
-            {preview.connectors > 0 && (
-              <p className="muted">{t(CommonKey.grandConnectors, { count: preview.connectors })}</p>
-            )}
-            {preview.unreachable.length > 0 && (
-              <p className="warning-text">
-                {t(CommonKey.grandUnreachable, {
-                  count: preview.unreachable.length,
-                  list: preview.unreachable.join(', '),
-                })}
-              </p>
-            )}
-            {preview.regions.length > 1 && (
-              <fieldset className="grand-regions">
-                <legend>{t(CommonKey.grandRegions)}</legend>
-                <p className="muted small">{t(CommonKey.grandRegionsHint)}</p>
-                {byRegionLabel(preview.regions, t, i18n.language).map((region) => (
-                  <label key={region.code} className="check" title={region.code}>
-                    <input
-                      type="checkbox"
-                      checked={form.regions.includes(region.code)}
-                      onChange={(event) =>
-                        update({
-                          regions: event.target.checked
-                            ? [...form.regions, region.code]
-                            : form.regions.filter((code) => code !== region.code),
-                        })
-                      }
-                    />{' '}
-                    {regionLabel(region, t)} ({region.count})
-                  </label>
-                ))}
-              </fieldset>
-            )}
-            {preview.stages.length > 0 && (
-              <form
-                className="grand-create"
-                onSubmit={(event) => {
-                  event.preventDefault();
-                  void run(async () => {
-                    const country =
-                      countries.find((entry) => entry.code === form.country)?.name ?? form.country;
-                    const name =
-                      form.name.trim() ||
-                      (form.country === ''
-                        ? t(CommonKey.grandDefaultAreaName)
-                        : t(CommonKey.grandDefaultName, { country }));
-                    const view = await api.createGrandTour({ ...requestOf(form, area), name });
-                    setPreview(undefined);
-                    setForm(EmptyForm);
+          </>
+        ) : (
+          <>
+            <form
+              className="grand-form"
+              onSubmit={(event) => {
+                event.preventDefault();
+                void run(async () => setPreview(await api.grandTourPreview(requestOf(form, area))));
+              }}
+            >
+              <label>
+                {t(CommonKey.grandExample)}{' '}
+                <select
+                  value=""
+                  onChange={(event) => {
+                    const example = GrandTourExamples.find(
+                      (item) => item.id === event.target.value,
+                    );
+                    if (example === undefined) return;
+                    const { request } = example;
+                    update({
+                      country: request.countries[0],
+                      regions: [],
+                      aircraftClass: request.aircraftClass,
+                      start: request.start,
+                      returnHome: request.returnHome,
+                      stageLegs: request.stageLegs,
+                      stageBy: request.stageBy,
+                      stageHours:
+                        'stageHours' in request
+                          ? request.stageHours
+                          : GrandTourLimit.defaultStageHours,
+                      skipVisited: request.skipVisited,
+                      onlyInstalledScenery: request.onlyInstalledScenery,
+                      name: t(`grand.examples.${example.id}`),
+                    });
+                  }}
+                >
+                  <option value="">—</option>
+                  {GrandTourExamples.map((example) => (
+                    <option key={example.id} value={example.id}>
+                      {t(`grand.examples.${example.id}`)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                {t(CommonKey.grandCountry)}{' '}
+                <select
+                  required={!hasArea(area)}
+                  value={form.country}
+                  onChange={(event) => update({ country: event.target.value, regions: [] })}
+                >
+                  <option value="">—</option>
+                  {countries.map((country) => (
+                    <option key={country.code} value={country.code}>
+                      {country.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <fieldset className="grand-area">
+                <legend>{t(CommonKey.grandArea)}</legend>
+                <p className="muted small">
+                  {drawing
+                    ? t(CommonKey.grandAreaDrawingHint)
+                    : hasArea(area)
+                      ? t(CommonKey.grandAreaCorners, { count: area.length })
+                      : t(CommonKey.grandAreaHint)}
+                </p>
+                <button type="button" aria-pressed={drawing} onClick={() => onDrawing(!drawing)}>
+                  {t(drawing ? CommonKey.grandAreaDone : CommonKey.grandAreaDraw)}
+                </button>{' '}
+                <button
+                  type="button"
+                  disabled={area.length === 0}
+                  onClick={() => onArea(area.slice(0, -1))}
+                >
+                  {t(CommonKey.grandAreaUndo)}
+                </button>{' '}
+                <button
+                  type="button"
+                  disabled={area.length === 0}
+                  onClick={() => {
                     onArea([]);
                     onDrawing(false);
-                    open(view);
-                    onToursChanged();
-                    await reload();
-                  });
-                }}
-              >
-                <label>
-                  {t(CommonKey.grandName)}{' '}
-                  <input
-                    value={form.name}
-                    maxLength={GrandTourLimit.maxNameLength}
-                    placeholder={t(CommonKey.grandNamePlaceholder)}
-                    onChange={(event) => setForm({ ...form, name: event.target.value })}
-                  />
-                </label>{' '}
-                <button type="submit" className="primary" disabled={busy}>
-                  {t(CommonKey.grandCreate, { count: preview.stages.length })}
+                  }}
+                >
+                  {t(CommonKey.grandAreaClear)}
                 </button>
-              </form>
+              </fieldset>
+              <AircraftClassSelect
+                value={form.aircraftClass}
+                onChange={(id) => update({ aircraftClass: id })}
+              />
+              <label title={t(CommonKey.grandStartHint)}>
+                {t(CommonKey.grandStart)}{' '}
+                <input
+                  required
+                  className="ident"
+                  value={form.start}
+                  placeholder="UKLL"
+                  onChange={(event) => update({ start: event.target.value })}
+                />
+              </label>
+              <label>
+                {t(CommonKey.grandStageBy)}{' '}
+                <select
+                  value={form.stageBy}
+                  onChange={(event) => update({ stageBy: event.target.value as GrandStageBy })}
+                >
+                  <option value={GrandStageBy.legs}>{t(CommonKey.grandStageByLegs)}</option>
+                  <option value={GrandStageBy.hours}>{t(CommonKey.grandStageByHours)}</option>
+                  <option value={GrandStageBy.region}>{t(CommonKey.grandStageByRegion)}</option>
+                </select>
+              </label>
+              {form.stageBy === GrandStageBy.hours && (
+                <label>
+                  {t(CommonKey.grandStageHours)}{' '}
+                  <input
+                    type="number"
+                    min={GrandTourLimit.minStageHours}
+                    max={GrandTourLimit.maxStageHours}
+                    step={0.5}
+                    value={form.stageHours}
+                    onChange={(event) => update({ stageHours: Number(event.target.value) })}
+                  />
+                </label>
+              )}
+              <label
+                title={
+                  form.stageBy === GrandStageBy.legs ? undefined : t(CommonKey.grandStageMaxHint)
+                }
+              >
+                {t(
+                  form.stageBy === GrandStageBy.legs
+                    ? CommonKey.grandStageLegs
+                    : CommonKey.grandStageMaxLegs,
+                )}{' '}
+                <input
+                  type="number"
+                  min={GrandTourLimit.minStageLegs}
+                  max={GrandTourLimit.maxStageLegs}
+                  value={form.stageLegs}
+                  onChange={(event) => update({ stageLegs: Number(event.target.value) })}
+                />
+              </label>
+              <label className="check">
+                <input
+                  type="checkbox"
+                  checked={form.returnHome}
+                  onChange={(event) => update({ returnHome: event.target.checked })}
+                />{' '}
+                {t(CommonKey.grandReturnHome)}
+              </label>
+              <label className="check">
+                <input
+                  type="checkbox"
+                  checked={form.skipVisited}
+                  onChange={(event) => update({ skipVisited: event.target.checked })}
+                />{' '}
+                {t(CommonKey.grandSkipVisited)}
+              </label>
+              <label className="check">
+                <input
+                  type="checkbox"
+                  checked={form.onlyInstalledScenery}
+                  onChange={(event) => update({ onlyInstalledScenery: event.target.checked })}
+                />{' '}
+                {t(CommonKey.grandOnlyScenery)}
+              </label>
+              <p className="wide">
+                <button type="submit" disabled={busy}>
+                  {t(CommonKey.grandPreview)}
+                </button>
+              </p>
+            </form>
+
+            {preview !== undefined && (
+              <div className="grand-preview">
+                <p>
+                  <strong>{t(CommonKey.grandAirports, { count: preview.targets.length })}</strong>
+                  {', '}
+                  {t(CommonKey.grandParts, { count: preview.stages.length })}
+                  {', '}
+                  {t(CommonKey.grandLegs, { count: preview.legs })}
+                  {', '}
+                  {t(CommonKey.grandDistance, {
+                    distance: number(Math.round(preview.distanceNm)),
+                    hours: number(hours(preview.flightMinutes)),
+                  })}
+                </p>
+                <p className="muted small">
+                  {t(CommonKey.grandCruiseNote, {
+                    speed: AircraftClasses[preview.request.aircraftClass].cruiseKts,
+                  })}
+                </p>
+                {preview.skippedVisited > 0 && (
+                  <p className="muted">
+                    {t(CommonKey.grandSkipped, { count: preview.skippedVisited })}
+                  </p>
+                )}
+                {preview.connectors > 0 && (
+                  <p className="muted">
+                    {t(CommonKey.grandConnectors, { count: preview.connectors })}
+                  </p>
+                )}
+                {preview.unreachable.length > 0 && (
+                  <p className="warning-text">
+                    {t(CommonKey.grandUnreachable, {
+                      count: preview.unreachable.length,
+                      list: preview.unreachable.join(', '),
+                    })}
+                  </p>
+                )}
+                {preview.regions.length > 1 && (
+                  <fieldset className="grand-regions">
+                    <legend>{t(CommonKey.grandRegions)}</legend>
+                    <p className="muted small">{t(CommonKey.grandRegionsHint)}</p>
+                    {byRegionLabel(preview.regions, t, i18n.language).map((region) => (
+                      <label key={region.code} className="check" title={region.code}>
+                        <input
+                          type="checkbox"
+                          checked={form.regions.includes(region.code)}
+                          onChange={(event) =>
+                            update({
+                              regions: event.target.checked
+                                ? [...form.regions, region.code]
+                                : form.regions.filter((code) => code !== region.code),
+                            })
+                          }
+                        />{' '}
+                        {regionLabel(region, t)} ({region.count})
+                      </label>
+                    ))}
+                  </fieldset>
+                )}
+                {preview.stages.length > 0 && (
+                  <form
+                    className="grand-create"
+                    onSubmit={(event) => {
+                      event.preventDefault();
+                      void run(async () => {
+                        const country =
+                          countries.find((entry) => entry.code === form.country)?.name ??
+                          form.country;
+                        const name =
+                          form.name.trim() ||
+                          (form.country === ''
+                            ? t(CommonKey.grandDefaultAreaName)
+                            : t(CommonKey.grandDefaultName, { country }));
+                        const view = await api.createGrandTour({ ...requestOf(form, area), name });
+                        setPreview(undefined);
+                        setForm(EmptyForm);
+                        onArea([]);
+                        onDrawing(false);
+                        open(view);
+                        onToursChanged();
+                        await reload();
+                      });
+                    }}
+                  >
+                    <label>
+                      {t(CommonKey.grandName)}{' '}
+                      <input
+                        value={form.name}
+                        maxLength={GrandTourLimit.maxNameLength}
+                        placeholder={t(CommonKey.grandNamePlaceholder)}
+                        onChange={(event) => setForm({ ...form, name: event.target.value })}
+                      />
+                    </label>{' '}
+                    <button type="submit" className="primary" disabled={busy}>
+                      {t(CommonKey.grandCreate, { count: preview.stages.length })}
+                    </button>
+                  </form>
+                )}
+              </div>
             )}
-          </div>
+          </>
         )}
       </details>
       {busy && <p className="muted">{t(CommonKey.grandWorking)}</p>}
@@ -677,7 +743,7 @@ function GrandProgress({
         <button type="button" onClick={() => onShow(drawnGrandTour(view))}>
           {t(CommonKey.grandShowAll)}
         </button>{' '}
-        {view.grandTour.authored === undefined && (
+        {view.grandTour.authored === undefined && view.grandTour.series === undefined && (
           <>
             <button
               type="button"
@@ -813,6 +879,7 @@ function GrandRow({
         {t(CommonKey.grandListFlown, { flown: entry.legsFlown, total: entry.legs })}
         {entry.airline !== undefined && ` · ${entry.airline}`}
         {entry.authored !== undefined && ` · ${t(CommonKey.grandListAuthored)}`}
+        {entry.series !== undefined && ` · ${t(CommonKey.grandListSeries)}`}
       </span>
     </li>
   );

@@ -90,6 +90,7 @@ export const GrandTourSchema = z.object({
       url: z.url().max(GrandTourLimit.maxSourceLength).exactOptional(),
     })
     .exactOptional(),
+  series: z.object({ id: z.string().min(1) }).exactOptional(),
 });
 
 export interface GrandTourSummary {
@@ -100,6 +101,8 @@ export interface GrandTourSummary {
   readonly airline?: string;
   /** A route someone else laid out: where it comes from. */
   readonly authored?: string;
+  /** Made from a series template: the series' id. */
+  readonly series?: string;
   readonly targets: number;
   readonly stages: number;
   readonly updatedAt: string;
@@ -157,6 +160,7 @@ export class GrandTourLibrary {
         countries: tour.request.countries,
         ...(tour.airline === undefined ? {} : { airline: tour.airline.name }),
         ...(tour.authored === undefined ? {} : { authored: tour.authored.source }),
+        ...(tour.series === undefined ? {} : { series: tour.series.id }),
         targets: tour.targets.length,
         stages: tour.stages.length,
         updatedAt: tour.updatedAt,

@@ -28,9 +28,12 @@ type ListedProfile = AircraftProfile & { readonly missing: readonly RequiredPerf
 export function FerryPlannerCard({
   onShow,
   profilesVersion = 0,
+  onOpenProfiles,
 }: {
   readonly onShow: (route: DrawnRoute | undefined) => void;
   readonly profilesVersion?: number;
+  /** Opens the Aircraft profiles section. */
+  readonly onOpenProfiles: () => void;
 }) {
   const { t } = useTranslation();
   const [profiles, setProfiles] = useState<readonly ListedProfile[]>([]);
@@ -130,10 +133,15 @@ export function FerryPlannerCard({
       <h2>{t(CommonKey.ferryPlannerTitle)}</h2>
       <p className="muted small">{t(CommonKey.ferryPlannerIntro)}</p>
       {ready.length === 0 ? (
-        <p className="muted">{t(CommonKey.ferryNoProfile)}</p>
+        <p className="muted">
+          {t(CommonKey.ferryNoProfile)}{' '}
+          <button type="button" className="link" onClick={onOpenProfiles}>
+            {t(CommonKey.ferryOpenProfiles)}
+          </button>
+        </p>
       ) : (
         <form
-          className="field-grid"
+          className="ferry-form stacked-form"
           onSubmit={(event) => {
             event.preventDefault();
             void planFerry();
@@ -147,7 +155,7 @@ export function FerryPlannerCard({
             <span>{t(CommonKey.ferryDestination)}</span>
             <input value={destination} onChange={(event) => setDestination(event.target.value)} />
           </label>
-          <label>
+          <label className="ferry-wide">
             <span>{t(CommonKey.ferryProfile)}</span>
             <select
               value={profileId}
@@ -160,6 +168,12 @@ export function FerryPlannerCard({
                 </option>
               ))}
             </select>
+            <span className="field-hint">
+              {t(CommonKey.ferryProfilesHint)}{' '}
+              <button type="button" className="link" onClick={onOpenProfiles}>
+                {t(CommonKey.ferryOpenProfiles)}
+              </button>
+            </span>
           </label>
           <AircraftClassSelect
             value={aircraftClass}

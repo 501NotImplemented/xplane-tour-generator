@@ -222,7 +222,7 @@ function ProfileForm({
   );
   return (
     <form
-      className="profile-form field-grid"
+      className="profile-form stacked-form"
       onSubmit={(event) => {
         event.preventDefault();
         onSave();
