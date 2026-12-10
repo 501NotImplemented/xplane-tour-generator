@@ -4,6 +4,43 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.4.0
+
+### Changed
+
+- Six sections instead of eleven: Plan, Tours, Fly, Logbook, Airport
+  database, Settings. Every import (a tour, a community pack, a
+  timetable) is in one place; a tour opens on its own page with an
+  overview and an editing tab.
+- A "Getting ready" card in Settings lists what is still to set up
+  (X-Plane folder, airport database, logbook) and leads to each.
+- One logbook: X-Plane's own lines and the flights the application
+  recorded in one list, with totals and a filter by source.
+- Pending actions show a spinner on their button, and messages appear
+  at the foot of the panel and go away by themselves.
+- Search puts airliner airports first among equal matches: "Kyiv" gives
+  Boryspil and Zhuliany before the city's helipads.
+- Transparent runways (Gateway airports drawn over photos) count as
+  paved: Katowice, Larnaca and others had been unusable.
+
+### Added
+
+- My aircraft: pick an aircraft profile or a class once; planning, the
+  ferry planner and the tour list use it. A profile gets a class, guessed
+  from its fuel and speed.
+- Tour list filters: tours for my aircraft, and only tours in the map
+  view, following the map as it moves; search finds authors, ICAO idents
+  and descriptions too.
+- Airlines page: a list of airlines with code, country, base and number
+  of routes; an airline opens with its routes in a table and on the map.
+- Airline tours flown as the airline's fleet: each route with the
+  aircraft the airline would use (a jet for an airliner route, a regional
+  turboprop for a short hop; for historic airlines the types they flew),
+  the tour split into parts by aircraft. Planning again keeps them.
+- Passport in Statistics: a stamp for every country landed in, with the
+  day and airport of the first landing, and the countries of each
+  continent.
+
 ## 0.3.0
 
 ### Added
