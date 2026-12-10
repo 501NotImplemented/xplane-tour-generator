@@ -37,6 +37,7 @@ section becomes the notes of the GitHub release.
 
 ### Fixed
 
+- The top bar no longer scrolls out of view when a tour's leg table is open in the side panel.
 - A tour photo is looked for again later when Wikimedia is busy or offline, instead of an error.
 
 ## 0.5.0
