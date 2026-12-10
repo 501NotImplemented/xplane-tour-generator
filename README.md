@@ -40,19 +40,19 @@ you fly it your way.
 
 ## The app at a glance
 
-| Section              | What it is for                                                                                                      |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| **Plan**             | Routes for tonight: loops, point to point, hub and spoke, Surprise Me, a hybrid of several suggestions.             |
-| **Tours**            | Your library, by continent and country. Each tour has an **Overview** to read and fly, and an **Edit** page.        |
-| **Grand tour**       | Every airport of a country or of an area you draw, in parts; long world tours from other pilots, whole.             |
-| **Series**           | Many tours from one template, such as "weekends around my home field".                                              |
-| **Airlines**         | A real airline's network, a printed timetable or your own route list, flown as a tour.                              |
-| **Catalog**          | Tours shared by other pilots: look inside, download, fly in reverse.                                                |
-| **Fly**              | The next leg, one click to start it in X-Plane, and the link to the simulator.                                      |
-| **Logbook**          | Your flights (with replay and route fidelity) and your statistics, from X-Plane's logbook and the app's recordings. |
-| **Ferry flight**     | Aircraft profiles and a ferry planner that keeps every leg within fuel and reserve.                                 |
-| **Airport database** | Search and filter every airport the app knows, on the map.                                                          |
-| **Settings**         | Language, theme, where your files are, data source keys, the tablet companion.                                      |
+Six sections; the bigger ones have tabs at the top.
+
+| Section              | What it is for                                                                                                                             |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Plan**             | **Tour**: loops, point to point, hub and spoke, Surprise Me, fly to an event. **Grand tour**, **Airline** and **Ferry** in their own tabs. |
+| **Tours**            | Your library with filters (my aircraft, only what is on the map), your grand tours, and the community **Catalog**. One **Import** for all. |
+| **Fly**              | The next leg, one click to start it in X-Plane, and the link to the simulator.                                                             |
+| **Logbook**          | Every flight in one list, from X-Plane's logbook and the app's recordings, with replay; **Statistics** with your passport of countries.    |
+| **Airport database** | Search and filter every airport the app knows, on the map.                                                                                 |
+| **Settings**         | What is still to set up, language, theme, where your files are, data source keys, **Aircraft profiles**, the tablet companion.             |
+
+**My aircraft.** Pick your aircraft once, a profile or just a class,
+and planning, the ferry planner and the tour list all use it.
 
 ## Plan
 
@@ -62,10 +62,13 @@ you fly it your way.
 - **Tour series:** a set of tours from one template.
 - **Grand tours:** every airport of a country, or of an area you draw on
   the map, split into parts and ticked off as you go.
-- **Airline tours:** a real airline's routes (VRS standing data, or
-  OpenFlights for airlines long gone), a timetable read from a scan,
-  or a list you paste, chained leg after leg or flown as out-and-backs
-  from the hub, with the printed days and times.
+- **Airline tours:** browse the airlines, open one to see its routes in
+  a table and on the map (VRS standing data, or OpenFlights for airlines
+  long gone), and fly them chained leg after leg or as out-and-backs from
+  the hub. By default each route gets the aircraft the airline would use:
+  a jet for an airliner route, a regional turboprop for a short hop, the
+  very types an old airline flew. A timetable read from a scan, or a
+  list you paste, works too, with the printed days and times.
 - **Fly to an event.** Choose an airshow or fly-in from the built-in
   calendar (AirVenture, AERO Friedrichshafen, RIAT, Duxford, Avalon and
   more than 30 others) or add your own. The trip lands the day before
@@ -108,6 +111,9 @@ flown. Recording can be switched off in one click.
 - **Statistics:** hours, landings, distance, airports, countries and
   regions, by aircraft and by year, with a map of everywhere you have
   been.
+- **Passport:** a stamp for every country you have landed in, with the
+  day and airport of the first landing, and how many countries of each
+  continent you have.
 
 Rules such as an altitude band or a touchdown rate exist only when a
 tour's author adds them. Your own trips have none unless you ask.
