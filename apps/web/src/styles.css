@@ -2540,3 +2540,16 @@ dialog.fly-leg label:not(.choice) {
   gap: 6px;
   margin-top: 8px;
 }
+
+/* The tabs of a tour's edit page, with the autosave mark beside them. */
+.edit-parts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+
+.save-mark {
+  color: var(--ink-soft);
+  font-size: 0.9em;
+}
