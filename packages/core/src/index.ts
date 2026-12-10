@@ -51,6 +51,7 @@ export * from './navdata/navdata-database';
 export * from './navdata/cifp';
 export * from './navdata/ifr-route';
 export * from './navdata/ifr-level';
+export * from './navdata/runway-wind';
 export * from './tour/tour-check';
 export * from './booklet/booklet-model';
 export * from './sights/sights.constants';

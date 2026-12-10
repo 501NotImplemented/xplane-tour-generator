@@ -27,6 +27,7 @@ import {
   httpFetchBytes,
   httpFetchJson,
   tafLookup,
+  metarLookup,
   WikimediaUserAgent,
   TourApi,
   TourLibrary,
@@ -199,6 +200,7 @@ async function main(): Promise<number> {
       logger: { info: () => undefined, warn: () => undefined },
     }),
     tafs: tafLookup(httpFetchJson()),
+    metars: metarLookup(httpFetchJson()),
     pilotStatistics: async () =>
       pilotStatistics((await logbook.read()).entries, await flights.list(HistoryFlights), (ident) =>
         airports.airport(ident),

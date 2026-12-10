@@ -426,6 +426,12 @@ export const PlanIfrRoutesInput = z.object({
     .max(TourLimit.maxStops)
     .optional()
     .describe('Leg numbers, 0-based; all legs when left out'),
+  byWind: z
+    .boolean()
+    .optional()
+    .describe(
+      "Pick runways by the wind of the airports' latest METARs (online): for a leg flown soon",
+    ),
 });
 export type PlanIfrRoutesInput = z.output<typeof PlanIfrRoutesInput>;
 

@@ -1539,6 +1539,10 @@ export const CommonKey = {
   planFolderSkipped: 'planFolder.skipped',
   planFolderImported: 'planFolder.imported',
   planFolderUpdateNone: 'planFolder.updateNone',
+  ifrPlanByWind: 'ifr.planByWind',
+  ifrPlanByWindHint: 'ifr.planByWindHint',
+  ifrByWind: 'ifr.byWind',
+  ifrNoWind: 'ifr.noWind',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

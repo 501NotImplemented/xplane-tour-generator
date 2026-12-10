@@ -809,8 +809,9 @@ export const api = {
     send('POST', tourPath(id, ApiPath.tourFms)),
 
   /** IFR routes from X-Plane's navdata for every leg (section 22). */
-  planIfrRoutes: async (id: string): Promise<Tour> =>
-    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourIfr), {})).tour,
+  planIfrRoutes: async (id: string, byWind = false): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourIfr), byWind ? { byWind } : {}))
+      .tour,
   /** The legs planned direct again. */
   clearIfrRoutes: async (id: string): Promise<Tour> =>
     (await send<{ tour: Tour }>('DELETE', tourPath(id, ApiPath.tourIfr))).tour,
