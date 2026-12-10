@@ -464,7 +464,14 @@
     "importAnyHint": "A tour or a grand tour (.xtour), or flight plans of a tour (.lnmpln, .fms, .pln, .gpx): one leg in each.",
     "continueAt": "Continue: leg {{number}}",
     "exportMenu": "Export",
-    "moreMenu": "More"
+    "moreMenu": "More",
+    "editRoute": "Route",
+    "editRules": "Rules",
+    "editLook": "Briefing and look",
+    "editPublish": "Publish",
+    "editParts": "Parts of the tour to edit",
+    "saving": "Saving…",
+    "autosaved": "Saved"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",

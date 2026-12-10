@@ -486,7 +486,14 @@
     "importAnyHint": "Тур чи гранд-тур (.xtour) або плани польоту туру (.lnmpln, .fms, .pln, .gpx), по етапу в кожному.",
     "continueAt": "Продовжити: етап {{number}}",
     "exportMenu": "Експорт",
-    "moreMenu": "Ще"
+    "moreMenu": "Ще",
+    "editRoute": "Маршрут",
+    "editRules": "Правила",
+    "editLook": "Брифінг і вигляд",
+    "editPublish": "Публікація",
+    "editParts": "Що редагувати",
+    "saving": "Зберігаю…",
+    "autosaved": "Збережено"
   },
   "recorder": {
     "idle": "Запис готовий: почнеться, щойно ПС рушить.",

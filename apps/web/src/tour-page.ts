@@ -28,3 +28,16 @@ export function tourPageAfterKey(page: TourPage, key: string): TourPage | undefi
       return undefined;
   }
 }
+
+/** The parts of the edit page, as tabs. */
+export const EditPart = {
+  route: 'route',
+  rules: 'rules',
+  look: 'look',
+  publish: 'publish',
+} as const;
+export type EditPart = (typeof EditPart)[keyof typeof EditPart];
+
+/** Whether the details typed are being saved or were saved. */
+export const SaveState = { saving: 'saving', saved: 'saved' } as const;
+export type SaveState = (typeof SaveState)[keyof typeof SaveState];
