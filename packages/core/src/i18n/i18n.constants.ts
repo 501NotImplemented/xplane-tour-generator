@@ -1465,6 +1465,15 @@ export const CommonKey = {
   generatorAlternate: 'generator.alternate',
   unitDuration: 'units.duration',
   toastClose: 'toast.close',
+  logbookSourceRecorded: 'logbook.sourceRecorded',
+  logbookSourceXplane: 'logbook.sourceXplane',
+  logbookSourceBoth: 'logbook.sourceBoth',
+  logbookSourceHint: 'logbook.sourceHint',
+  logbookFilter: 'logbook.filter',
+  logbookFilterAll: 'logbook.filterAll',
+  logbookFilterRecorded: 'logbook.filterRecorded',
+  logbookFilterXplane: 'logbook.filterXplane',
+  logbookEmpty: 'logbook.empty',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

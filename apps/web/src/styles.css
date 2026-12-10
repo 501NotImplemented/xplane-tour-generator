@@ -662,6 +662,7 @@ input[type='search'] {
 
 .segmented button[aria-checked='true'],
 .segmented button[aria-selected='true'],
+.segmented button[aria-pressed='true'],
 .unit-switch button[aria-pressed='true'] {
   border-color: var(--blue);
   background: var(--blue);
@@ -2681,4 +2682,26 @@ dialog.fly-leg label:not(.choice) {
 .toast-close svg {
   width: 16px;
   height: 16px;
+}
+
+/* Where a logbook row came from. */
+.source-mark {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 0 6px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  color: var(--ink-soft);
+  font-size: 0.8em;
+  white-space: nowrap;
+}
+
+.source-mark.recorded,
+.source-mark.both {
+  border-color: color-mix(in srgb, var(--blue) 45%, var(--rule));
+  color: var(--blue);
+}
+
+.flights .segmented {
+  margin: 8px 0 4px;
 }
