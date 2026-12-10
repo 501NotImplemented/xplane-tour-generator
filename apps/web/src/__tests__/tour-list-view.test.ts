@@ -10,6 +10,7 @@ import {
   readSavedFilter,
   shortRoute,
   arrangeTours,
+  foldedGroups,
   groupsOf,
   readSavedView,
   tourSequence,
@@ -262,6 +263,25 @@ describe('tour list', () => {
       tour('Idle', []),
     ];
     expect(toursInProgress(flying).map((t) => t.name)).toEqual(['New', 'Old']);
+  });
+
+  it('folds continents and leaves their countries open until the pilot changes them', () => {
+    const groups = arrangeTours(Tours, DefaultTourListView, Labels, 'en');
+    expect([...foldedGroups(groups, new Set())]).toEqual([
+      'continent:EU',
+      'continent:NA',
+      'continent:-',
+    ]);
+    const opened = foldedGroups(groups, new Set(['continent:EU', 'continent:EU/UA']));
+    expect(opened.has('continent:EU')).toBe(false);
+    expect(opened.has('continent:EU/UA')).toBe(true);
+    const flat = arrangeTours(
+      Tours,
+      { ...DefaultTourListView, grouping: TourGrouping.none },
+      Labels,
+      'en',
+    );
+    expect(foldedGroups(flat, new Set()).size).toBe(0);
   });
 
   it("finds an open tour's neighbours across the groups as shown", () => {
