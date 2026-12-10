@@ -20,6 +20,7 @@ import {
   type LastLanding,
   type GeneratorRequestInput,
   type RouteCandidate,
+  type LnmRunwayType,
   type RouteWarning,
   type TestPreset,
   EventCatalog,
@@ -340,7 +341,17 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
     case WarningCode.militaryAirport:
       return t(CommonKey.generatorWarningMilitary, { ident: warning.ident });
     case WarningCode.unsuitableAirport:
-      return t(CommonKey.generatorWarningUnsuitable, { ident: warning.ident });
+      return warning.aircraftName === undefined
+        ? t(CommonKey.generatorWarningUnsuitable, { ident: warning.ident })
+        : t(CommonKey.generatorWarningRunway, {
+            ident: warning.ident,
+            aircraft: warning.aircraftName,
+            need: runwayNeedText(warning.runwayType ?? null, warning.needMeters ?? null, t),
+            have:
+              (warning.longestMeters ?? 0) > 0
+                ? t(CommonKey.generatorRunwayHave, lengths(warning.longestMeters ?? 0))
+                : t(CommonKey.generatorRunwayHaveNone),
+          });
     case WarningCode.legTooLong:
       return t(CommonKey.generatorWarningLegTooLong, { leg, limit: warning.limitNm });
     case WarningCode.legTooShort:
@@ -353,6 +364,38 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
       return t(CommonKey.generatorWarningCustomsNotCovered, { leg, country: warning.ident });
   }
 }
+
+const FeetPerMeter = 3.28084;
+const lengths = (meters: number) => ({
+  meters: Math.round(meters),
+  feet: Math.round(meters * FeetPerMeter),
+});
+
+const RunwayTypeKeys: Readonly<Record<LnmRunwayType, CommonKey>> = {
+  hard: CommonKey.generatorRunwayTypeHard,
+  soft: CommonKey.generatorRunwayTypeSoft,
+  water: CommonKey.generatorRunwayTypeWater,
+  amphibian: CommonKey.generatorRunwayTypeAmphibian,
+};
+
+/** The runway an aircraft needs, as its Little Navmap file says: "a hard runway of 1640 ft…". */
+export function runwayNeedText(
+  type: LnmRunwayType | null,
+  meters: number | null,
+  t: TFunction,
+): string {
+  const typeText = t(type === null ? CommonKey.generatorRunwayTypeAny : RunwayTypeKeys[type]);
+  return meters === null
+    ? typeText
+    : t(CommonKey.generatorRunwayNeedLength, { type: typeText, ...lengths(meters) });
+}
+
+/**
+ * A runway warning from before runways were checked against the pilot's
+ * Little Navmap aircraft: it came from a guessed class, so it is not shown.
+ */
+const guessedRunway = (warning: RouteWarning): boolean =>
+  warning.code === WarningCode.unsuitableAirport && warning.aircraftName === undefined;
 
 /** Warnings that stop a leg being flown as planned; the rest are notes. */
 const ProblemCodes: ReadonlySet<WarningCode> = new Set<WarningCode>([
@@ -383,7 +426,7 @@ export interface WarningLine {
  */
 export function warningLines(warnings: readonly RouteWarning[], t: TFunction): WarningLine[] {
   const groups = new Map<string, RouteWarning[]>();
-  for (const warning of warnings) {
+  for (const warning of warnings.filter((each) => !guessedRunway(each))) {
     const grouped = GroupedLegKeys[warning.code] !== undefined && warning.leg !== undefined;
     const key = grouped
       ? `${warning.code}:${warning.limitNm ?? ''}:${warning.radiusNm ?? ''}`
@@ -422,6 +465,7 @@ export function legWarnings(
       { key, problem: ProblemCodes.has(warning.code), text: warningText(warning, t) },
     ]);
   warnings.forEach((warning, order) => {
+    if (guessedRunway(warning)) return;
     const key = `${warning.code}:${order}`;
     if (warning.leg !== undefined) add(warning.leg, warning, key);
     else if (warning.ident !== undefined) {

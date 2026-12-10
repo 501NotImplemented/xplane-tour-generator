@@ -20,6 +20,8 @@ export const LittleNavmapFiles = {
   settingsFolder: 'ABarthel',
   settingsFile: 'little_navmap.ini',
   plansFolderKey: 'LnmPlnFileDialogDir',
+  performanceSection: 'AircraftPerformance',
+  performanceKey: 'Filename',
   documents: 'Documents',
 } as const;
 
@@ -64,6 +66,26 @@ export function littleNavmapPlansFolder(
     LittleNavmapFiles.documents,
     ...LnmplnFormat.folder,
   );
+}
+
+/**
+ * The performance file Little Navmap has open (`Filename` under
+ * `[AircraftPerformance]` in its settings); undefined when none is named.
+ */
+export function littleNavmapPerformanceFile(settingsText: string | undefined): string | undefined {
+  let inSection = false;
+  for (const line of settingsText?.split(/\r?\n/) ?? []) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('[')) {
+      inSection = trimmed === `[${LittleNavmapFiles.performanceSection}]`;
+      continue;
+    }
+    if (inSection && trimmed.startsWith(`${LittleNavmapFiles.performanceKey}=`)) {
+      const file = trimmed.slice(LittleNavmapFiles.performanceKey.length + 1).trim();
+      return file === '' ? undefined : file;
+    }
+  }
+  return undefined;
 }
 
 /** How a file is opened with its default application. */

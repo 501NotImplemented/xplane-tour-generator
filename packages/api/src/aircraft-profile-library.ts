@@ -6,7 +6,7 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
-import { FuelUnit, PerformanceSource, type AircraftProfile } from '@xtour/core';
+import { FuelUnit, LnmRunwayType, PerformanceSource, type AircraftProfile } from '@xtour/core';
 import { ApiLimit } from './api.constants';
 
 const JsonIndent = 2;
@@ -42,6 +42,7 @@ export const AircraftPerformanceSchema = z.object({
   climb: verticalPhase,
   descent: verticalPhase,
   minRunwayFeet: value,
+  runwayType: z.enum(LnmRunwayType).nullable().optional(),
 });
 
 const StoredProfile = AircraftPerformanceSchema.extend({

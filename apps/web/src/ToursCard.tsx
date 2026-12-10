@@ -60,6 +60,7 @@ import { WarningList } from './WarningList';
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
 import { AircraftClassSelect } from './AircraftClassSelect';
+import { LnmAircraft } from './LnmAircraft';
 import { LegIfrRoute } from './LegIfrRoute';
 import { LittleNavmapImport } from './LittleNavmapImport';
 import { RuleList } from './RuleList';
@@ -728,6 +729,13 @@ function TourEditor({
         value={tour.aircraft.classId}
         onChange={(aircraftClass) =>
           void run(async () => onChanged(await api.updateTour(tour.id, { aircraftClass })))
+        }
+      />
+      <LnmAircraft
+        performance={tour.aircraft.performance}
+        busy={busy}
+        onChange={(aircraftPerformance) =>
+          void run(async () => onChanged(await api.updateTour(tour.id, { aircraftPerformance })))
         }
       />
       <WarningList warnings={tour.warnings} folded />

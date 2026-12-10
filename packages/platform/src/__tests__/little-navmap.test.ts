@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   PlatformKind,
   littleNavmapPlansFolder,
+  littleNavmapPerformanceFile,
   littleNavmapSettingsFile,
   openFileLaunch,
 } from '..';
@@ -49,5 +50,21 @@ describe('Little Navmap', () => {
       appMode: false,
     });
     expect(openFileLaunch(PlatformKind.linux, '/a.lnmpln').command).toBe('xdg-open');
+  });
+});
+
+describe('littleNavmapPerformanceFile', () => {
+  it('names the performance file Little Navmap has open', () => {
+    const settings = [
+      '[MainWindow]',
+      'Filename=C:/elsewhere.lnmpln',
+      '[AircraftPerformance]',
+      'FilenamesRecent=C:/a.lnmperf, C:/b.lnmperf',
+      'Filename=D:/Perf/Piper Archer.lnmperf',
+      '[Route]',
+    ].join('\r\n');
+    expect(littleNavmapPerformanceFile(settings)).toBe('D:/Perf/Piper Archer.lnmperf');
+    expect(littleNavmapPerformanceFile('[AircraftPerformance]\nFilename=')).toBeUndefined();
+    expect(littleNavmapPerformanceFile(undefined)).toBeUndefined();
   });
 });

@@ -4,6 +4,7 @@
  * and writes candidates: routes with their legs, alternates, warnings and a
  * score that shows its parts.
  */
+import type { LnmRunwayType } from '../aircraft/runway-need';
 import type { TourEvent } from '../event/event';
 import type {
   AircraftClassId,
@@ -132,7 +133,10 @@ export const WarningCode = {
   darkLeg: 'dark-leg',
   /** A military airfield the user chose as departure or destination. */
   militaryAirport: 'military-airport',
-  /** Runway too short or surface wrong for the aircraft class (an airport the user chose). */
+  /**
+   * No runway the pilot's aircraft takes, by its Little Navmap performance
+   * file (runway length and type); not checked without one.
+   */
   unsuitableAirport: 'unsuitable-airport',
   /** A leg outside the leg range (after an edit): longer than the class flies, or very short. */
   legTooLong: 'leg-too-long',
@@ -154,6 +158,14 @@ export interface RouteWarning {
   readonly radiusNm?: number;
   /** The leg range limit a leg breaks, nautical miles. */
   readonly limitNm?: number;
+  /** An unsuitable airport: its longest runway the aircraft takes, meters (0: none). */
+  readonly longestMeters?: number;
+  /** An unsuitable airport: the runway the aircraft needs, meters; null: any length. */
+  readonly needMeters?: number | null;
+  /** An unsuitable airport: the runway type the aircraft needs (Little Navmap's). */
+  readonly runwayType?: LnmRunwayType | null;
+  /** An unsuitable airport: the aircraft, as its performance file names it. */
+  readonly aircraftName?: string;
 }
 
 export interface Alternate {

@@ -513,8 +513,16 @@ export const UpdateTourInput = z.object({
     .optional()
     .describe('Marks a tour made by a series as looked over by its author'),
   aircraftClass: AircraftClass.optional().describe(
-    'The aircraft the tour is flown in; times and runway warnings are worked out again',
+    'The aircraft class the tour is flown in; times are worked out again',
   ),
+  aircraftPerformance: z
+    .enum(['littleNavmap'])
+    .nullable()
+    .optional()
+    .describe(
+      "'littleNavmap': take the aircraft Little Navmap has open (its .lnmperf: runway " +
+        'length and type, cruise speed) and check the runways against it; null: stop checking',
+    ),
   legs: z
     .array(
       z.object({

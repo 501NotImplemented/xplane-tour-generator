@@ -429,6 +429,17 @@ describe('tour API', () => {
     expect(jet.totals.flightMinutes).toBeLessThan(tour.totals.flightMinutes);
   });
 
+  it("checks a tour's runways against the aircraft Little Navmap has open", async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Loop', request: generated.request, rank: 1 }),
+    );
+    await expect(
+      api.updateTour(UpdateTourInput.parse({ id: tour.id, aircraftPerformance: 'littleNavmap' })),
+    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
+  });
+
   it('reverses a tour into a new one, carrying the leg rules that fit', async () => {
     const { api } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);

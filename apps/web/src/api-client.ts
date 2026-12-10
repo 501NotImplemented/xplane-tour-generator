@@ -338,8 +338,10 @@ export interface TourChanges {
   readonly rules?: TourRules;
   /** A tour made by a series, looked over by its author. */
   readonly reviewed?: true;
-  /** The aircraft the tour is flown in. */
+  /** The aircraft class the tour is flown in. */
   readonly aircraftClass?: AircraftClassId;
+  /** 'littleNavmap': take the aircraft Little Navmap has open; null: stop checking runways. */
+  readonly aircraftPerformance?: 'littleNavmap' | null;
   /** Rules and waypoints of single legs. */
   readonly legs?: readonly {
     readonly index: number;
