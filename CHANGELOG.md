@@ -141,6 +141,36 @@ section becomes the notes of the GitHub release.
   the day it was checked; AERO's partner airfields (Mengen, Leutkirch,
   Konstanz, Neuhausen ob Eck, Biberach) come first among the last leg's
   alternates.
+- Airports a tour's plan names that X-Plane does not have stay in the
+  tour, where the plan puts them, with a warning to add their scenery
+  before flying the leg, instead of being left out.
+- Settings → Where your files are: X-Plane's logbook can be a file or a
+  folder anywhere (a backup copy, another installation), read instead of
+  `Output/logbooks`; and a folder of Little Navmap `.lnmperf` files,
+  each one an aircraft profile read as its file changes, so they need
+  not be imported one by one. API `/api/settings/paths`.
+- A tour's aircraft picked from the aircraft profiles on the tour's Edit
+  page, as well as taken from Little Navmap. API `updateTour`
+  `aircraftPerformance: { profileId }`.
+- Long tours from someone else (more than 60 legs, a flight round the
+  world) appear in Grand tour too, whole as their author laid them out,
+  with their source and page; they are never planned again.
+
+### Changed
+
+- A tour's page has two tabs: Overview (what the tour is, the legs, the
+  fly button) and Edit (details, aircraft, stops, rules, design,
+  publishing). The favourite is a star by the name.
+- The tour list starts folded, every country under its continent; Expand
+  all opens it.
+- No limit of 60 stops: a tour may be as long as its route (a world tour
+  of 437 legs is one tour). A package holds two plan files for every leg.
+- The logbook and the statistics are one section, Logbook, with a
+  Flights and a Statistics tab.
+- Sections renamed: Airport database (was Airports), Ferry flight (was
+  Ferry).
+- Legs over the date line are drawn across the Pacific, not round the
+  world.
 
 ## 0.2.0
 

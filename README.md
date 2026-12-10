@@ -4,64 +4,94 @@
 trips across real airports for X-Plane 12, starts each leg in the
 simulator with one click, and keeps a logbook of where you have been.
 
+[![Latest release](https://img.shields.io/github/v/release/501NotImplemented/xplane-tour-generator)](https://github.com/501NotImplemented/xplane-tour-generator/releases)
+![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
+![X-Plane 12](https://img.shields.io/badge/X--Plane-12.4.4%2B-1F5FA6)
+![English and Ukrainian](https://img.shields.io/badge/languages-EN%20%C2%B7%20UK-6C757D)
+
 There are no missions, no scores to chase, no timers and no
-leaderboards. You decide where to fly, the app does the homework: legs
-that suit your aircraft, airports that actually exist in your scenery,
+leaderboards. You decide where to fly; the app does the homework: legs
+that suit your aircraft, airports that exist in your scenery,
 alternates, the weather now, and what is worth seeing on the way. Then
 you fly it your way.
+
+**Contents:** [Why](#why-simmers-use-it) ·
+[The app at a glance](#the-app-at-a-glance) · [Plan](#plan) ·
+[Fly](#fly) · [Logbook](#your-logbook-not-a-referee) ·
+[Share](#share) · [AI assistant](#plan-with-an-ai-assistant-optional) ·
+[Get it](#get-it)
 
 ## Why simmers use it
 
 - **"Where should I fly tonight?"** Pick a base and an aircraft and get
   a handful of routes to choose from, each with distances, times,
   runways, alternates and a short description. Or press **Surprise Me**.
-- **Routes that fit the aircraft.** Grass strips for a Cub, short
-  fields for a STOL, small regional airports for a light single,
-  airports with long runways for a jet, water runways for a floatplane,
-  helipads for a helicopter. Leg lengths, runways and cruise speeds
-  follow the class you pick.
+- **Routes that fit the aircraft.** Grass strips for a Cub, short fields
+  for a STOL, regional airports for a light single, long runways for a
+  jet, water for a floatplane, helipads for a helicopter. Or check every
+  runway against your own aircraft's Little Navmap performance file.
 - **Real data only.** Airports come from your own X-Plane installation
   and OurAirports. Photos, sights and facts come from named sources and
   are credited. When something is not known, the app says so instead of
   making it up.
 - **Your scenery counts.** The app sees which airports have custom
-  scenery installed and can prefer them, so you land at the airports
-  that look good.
+  scenery installed and can prefer them. An airport a tour needs that
+  X-Plane does not have is flagged, so you can add its scenery first.
+
+## The app at a glance
+
+| Section              | What it is for                                                                                                      |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **Plan**             | Routes for tonight: loops, point to point, hub and spoke, Surprise Me, a hybrid of several suggestions.             |
+| **Tours**            | Your library, by continent and country. Each tour has an **Overview** to read and fly, and an **Edit** page.        |
+| **Grand tour**       | Every airport of a country or of an area you draw, in parts; long world tours from other pilots, whole.             |
+| **Series**           | Many tours from one template, such as "weekends around my home field".                                              |
+| **Airlines**         | A real airline's network, a printed timetable or your own route list, flown as a tour.                              |
+| **Catalog**          | Tours shared by other pilots: look inside, download, fly in reverse.                                                |
+| **Fly**              | The next leg, one click to start it in X-Plane, and the link to the simulator.                                      |
+| **Logbook**          | Your flights (with replay and route fidelity) and your statistics, from X-Plane's logbook and the app's recordings. |
+| **Ferry flight**     | Aircraft profiles and a ferry planner that keeps every leg within fuel and reserve.                                 |
+| **Airport database** | Search and filter every airport the app knows, on the map.                                                          |
+| **Settings**         | Language, theme, where your files are, data source keys, the tablet companion.                                      |
 
 ## Plan
 
-- **Kinds of trips:**
-  - Loops from a home base.
-  - Point to point.
-  - Hub and spoke.
-  - Your own route built from the best pieces of several suggestions.
-- **Tour series:** a set of tours from one template, such as "weekends
-  around my home field".
+- **Kinds of trips:** loops from a home base, point to point, hub and
+  spoke, or your own route built from the best pieces of several
+  suggestions.
+- **Tour series:** a set of tours from one template.
 - **Grand tours:** every airport of a country, or of an area you draw on
-  the map, split into manageable parts and ticked off as you go.
+  the map, split into parts and ticked off as you go.
+- **Airline tours:** a real airline's routes (VRS standing data, or
+  OpenFlights for airlines long gone), a timetable read from a scan,
+  or a list you paste, chained leg after leg or flown as out-and-backs
+  from the hub, with the printed days and times.
 - **Fly to an event.** Choose an airshow or fly-in from the built-in
   calendar (AirVenture, AERO Friedrichshafen, RIAT, Duxford, Avalon and
-  more) or add your own. The trip is planned to land the day before it
-  opens. Friends flying in from different airports each get their own
-  tour to the same event.
+  more than 30 others) or add your own. The trip lands the day before
+  it opens; friends flying in from different airports each get a tour.
 - **Across borders.** Legs into another country go through an airport
   of entry, as they would in real life (Schengen aware).
 - **IFR when you want it.** For airliners and turboprops, each leg can
   get a real route from X-Plane's navdata: departure runway, SID,
   airways, STAR and approach.
+- **Weather check:** each leg's departure and arrival against the TAFs,
+  VFR or IFR minima, before you choose.
 - **On the map:** airspaces along the way, VFR reporting points and
-  sights for each leg. You can add or remove stops by clicking airports.
+  sights for each leg. Add or remove stops by clicking airports.
 
 ## Fly
 
-- **Fly this leg:** one click puts your aircraft at the departure, at
-  a parking spot that suits it, at the planned time, with real weather
-  and the flight plan loaded in the FMS/GPS.
+- **Fly this leg:** one click puts your aircraft at the departure, at a
+  parking spot that suits it, at the planned time, with real weather and
+  the flight plan loaded in the FMS/GPS.
 - **Works with your tools:** FMS plans for X-Plane, Little Navmap plans
   (export, open a leg, import), SimBrief links.
+- **Companion:** the current leg, the destination's runways, frequencies
+  and weather, and the checklist on a tablet or phone, or in a window
+  inside X-Plane (VR too).
 - **A booklet to print** or keep on a tablet: a cover photo, a route
-  map, the legs table, a card for each leg with what you need on the
-  approach, and a checklist.
+  map, the legs table, a card for each leg and a checklist.
 
 ## Your logbook, not a referee
 
@@ -71,9 +101,16 @@ acceleration and replays are fine. Landing at an alternate counts as a
 diversion. A leg you flew without recording can simply be marked as
 flown. Recording can be switched off in one click.
 
+- **X-Plane's own logbook** is read too, from the installation or from
+  any file or folder you point it at.
+- **Replay** a recorded flight on the map, and see how closely it
+  followed the planned leg.
+- **Statistics:** hours, landings, distance, airports, countries and
+  regions, by aircraft and by year, with a map of everywhere you have
+  been.
+
 Rules such as an altitude band or a touchdown rate exist only when a
-tour's author adds them, and they are there for those who like them.
-Your own trips have none unless you ask.
+tour's author adds them. Your own trips have none unless you ask.
 
 ## Share
 
@@ -92,15 +129,16 @@ and library as the app. Nothing in the app needs an AI to work.
 
 ## Get it
 
-- Windows 11 and X-Plane 12.4.4 or newer.
-- Download the latest release from the
-  [Releases page](https://github.com/501NotImplemented/xplane-tour-generator/releases),
-  unzip it and run `XTourGenerator.exe`. The app lives in the tray and
-  opens in your browser. It offers to install its small X-Plane plugin.
-- Your tours, flights and settings stay on your computer. The app goes
-  online for map tiles, weather, photos and the catalog, and works
-  without an account.
-- English and Ukrainian.
+1. You need Windows 11 and X-Plane 12.4.4 or newer.
+2. Download the latest release from the
+   [Releases page](https://github.com/501NotImplemented/xplane-tour-generator/releases)
+   and unzip it.
+3. Run `XTourGenerator.exe`. The app lives in the tray, opens in its own
+   window and offers to install its small X-Plane plugin.
+
+Your tours, flights and settings stay on your computer. The app goes
+online for map tiles, weather, photos and the catalog, and works without
+an account. In English and Ukrainian.
 
 What is new in each version: [CHANGELOG.md](CHANGELOG.md). Building from
 source: [docs/development.md](docs/development.md).
