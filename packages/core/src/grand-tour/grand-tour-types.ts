@@ -123,6 +123,19 @@ export interface GrandTour {
   readonly replans: number;
   /** An airline network tour; absent: a tour of an area's airports. */
   readonly airline?: GrandTourAirline | undefined;
+  /**
+   * A route someone else laid out (a community tour round the world, flown
+   * in stages): it is flown as it is and never planned again.
+   */
+  readonly authored?: GrandTourAuthored | undefined;
+}
+
+/** Where an authored grand tour's route comes from. */
+export interface GrandTourAuthored {
+  /** Its title and author as the source gives them. */
+  readonly source: string;
+  /** Its page, when it has one. */
+  readonly url?: string | undefined;
 }
 
 export interface GrandTarget {

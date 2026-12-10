@@ -1449,6 +1449,85 @@ export class TourApi {
     return this.grandView(grandTour);
   }
 
+  /**
+   * A grand tour of tours already in the library, flown in their order:
+   * a route someone else laid out (a community tour round the world) cut
+   * into stages. It keeps its route and is never planned again.
+   */
+  async createAuthoredGrandTour(input: {
+    readonly name: string;
+    readonly tourIds: readonly string[];
+    readonly source: string;
+    readonly url?: string | undefined;
+  }): Promise<GrandTourView> {
+    const library = this.grandLibrary();
+    const tours: Tour[] = [];
+    for (const id of input.tourIds) {
+      const tour = await this.library().get(id);
+      if (tour === undefined) throw new ApiError(ApiErrorCode.noSuchTour, `No tour ${id}.`);
+      tours.push(tour);
+    }
+    const first = tours[0];
+    const lastStop = tours.at(-1)?.stops.at(-1);
+    if (first === undefined || lastStop === undefined) {
+      throw new ApiError(ApiErrorCode.badGrandTour, 'A grand tour needs at least one stage.');
+    }
+    const idents = tours.flatMap((tour) => tour.stops.map((stop) => stop.ident));
+    const byCountry = new Map<string, number>();
+    for (const tour of tours) {
+      for (const stop of tour.stops) {
+        if (stop.isoCountry !== null) {
+          byCountry.set(stop.isoCountry, (byCountry.get(stop.isoCountry) ?? 0) + 1);
+        }
+      }
+    }
+    const countries = [...byCountry]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, GrandTourLimit.maxCountries)
+      .map(([code]) => code);
+    const longest = Math.max(...tours.map((tour) => tour.legs.length));
+    const start = first.stops[0]?.ident ?? lastStop.ident;
+    const at = this.now().toISOString();
+    const grandTour: GrandTour = {
+      format: GrandTourFormat.name,
+      formatVersion: GrandTourFormat.version,
+      id: this.newId(),
+      name: cleanText(input.name).slice(0, GrandTourLimit.maxNameLength),
+      createdAt: at,
+      updatedAt: at,
+      request: {
+        countries,
+        regions: [],
+        aircraftClass: first.aircraft.classId,
+        start,
+        returnHome: lastStop.ident === start,
+        stageLegs: Math.min(
+          Math.max(longest, GrandTourLimit.minStageLegs),
+          GrandTourLimit.maxStageLegs,
+        ),
+        skipVisited: false,
+        onlyInstalledScenery: false,
+        avoidHubs: false,
+        allowClosed: true,
+        allowMilitary: true,
+      },
+      targets: [...new Set(idents)],
+      unreachable: [],
+      stages: tours.map((tour, index) => ({
+        number: index + 1,
+        tourId: tour.id,
+        idents: tour.stops.map((stop) => stop.ident),
+      })),
+      replans: 0,
+      authored: {
+        source: cleanText(input.source).slice(0, GrandTourLimit.maxSourceLength),
+        ...(input.url === undefined ? {} : { url: input.url }),
+      },
+    };
+    await library.save(grandTour);
+    return this.grandView(grandTour);
+  }
+
   /** The whole grand tour in one `.xtour`: each part's tour package inside. */
   async exportGrandTourPackage(
     input: GrandTourIdInput,
@@ -2233,6 +2312,12 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
    */
   async replanGrandTour(input: ReplanGrandTourInput): Promise<GrandTourView> {
     const grandTour = await this.grandTour(input.id);
+    if (grandTour.authored !== undefined) {
+      throw new ApiError(
+        ApiErrorCode.badGrandTour,
+        'This grand tour flies a route its author laid out; it is not planned again.',
+      );
+    }
     const tours = await this.stageTours(grandTour);
     const kept = grandTour.stages.filter((stage) => {
       const tour = tours.get(stage.tourId);

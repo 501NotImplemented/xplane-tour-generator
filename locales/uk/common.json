@@ -1212,7 +1212,9 @@
     "defaultName": "Великий тур: {{country}}",
     "routesFlown": "Пролетіли {{flown}} з {{total}} маршрутів ({{percent}} %)",
     "routesFlownHint": "В будь-якому напрямку, у турі чи ні: з вашого бортжурналу й записаних польотів.",
-    "routesSource": "Маршрути з: {{source}}."
+    "routesSource": "Маршрути з: {{source}}.",
+    "authored": "Маршрут «{{source}}» — летимо так, як його проклав автор.",
+    "authoredPage": "Сторінка туру"
   },
   "series": {
     "title": "Серії турів",

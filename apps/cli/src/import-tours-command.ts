@@ -35,7 +35,7 @@ import {
   parsePlanFile,
   planFileText,
   type LnmplnPlan,
-  type AircraftClassId,
+  AircraftClassId,
   type Tour,
   type TourOrigin,
 } from '@xtour/core';
@@ -123,6 +123,8 @@ export interface ImportedTour {
   /** Airports of the plans the database does not know, left out. */
   readonly droppedAirports: readonly string[];
   readonly cover: boolean;
+  /** A stage of a long tour: the grand tour it belongs to. */
+  readonly grandTourId?: string;
 }
 
 /** The ident in the API's message for an airport it does not know. */
@@ -281,8 +283,53 @@ export async function importTourFolder(api: TourApi, folder: string): Promise<Fo
   const imported: ImportedTour[] = [];
   const cover = (await readdir(folder)).find((name) => CoverFile.test(name));
   const coverBytes = cover === undefined ? undefined : await readFile(path.join(folder, cover));
+  let aircraftClass: AircraftClassId = AircraftClassId.lightPiston;
+  /** One tour of the folder; undefined, with the reason kept, when none is made. */
+  const importOne = async (
+    legs: readonly CommunityLeg[],
+    name: string,
+    where: string,
+  ): Promise<ImportedTour | undefined> => {
+    try {
+      const made = await importWithout(api, legs, { aircraftClass, name, origin });
+      if (made === undefined) {
+        skipped.push({ set: where, reason: 'no leg left after unknown airports' });
+        return undefined;
+      }
+      const { id } = made.tour;
+      let coverSet = false;
+      if (coverBytes !== undefined) {
+        try {
+          await api.setCover({ id, bytes: new Uint8Array(coverBytes) });
+          coverSet = true;
+        } catch (error) {
+          // The tour stays, with its photo instead of the cover.
+          if (!(error instanceof ApiError)) throw error;
+        }
+      }
+      await api.updateTour({
+        id,
+        description: description(meta),
+        tags: [CommunityImport.tag],
+        ...(coverSet ? { coverCredit: `${origin.author}, ${origin.site}` } : {}),
+      });
+      return {
+        id,
+        name,
+        legs: made.tour.legs.length,
+        warnings: made.warnings,
+        droppedAirports: made.dropped,
+        cover: coverSet,
+      };
+    } catch (error) {
+      const message =
+        error instanceof ApiError || error instanceof Error ? error.message : String(error);
+      skipped.push({ set: where, reason: message });
+      return undefined;
+    }
+  };
   for (const set of wanted) {
-    const aircraftClass = aircraftClassFor({
+    aircraftClass = aircraftClassFor({
       aircraft: meta.aircraft,
       title: meta.title,
       description: meta.description,
@@ -292,41 +339,26 @@ export async function importTourFolder(api: TourApi, folder: string): Promise<Fo
     for (const [index, partLegs] of parts.entries()) {
       const name = tourName(meta.title, set, wanted.length, index + 1, parts.length);
       const where = `${set.folder || '.'}${parts.length > 1 ? ` part ${index + 1}` : ''}`;
+      if (partLegs.length <= CommunityImport.grandTourLegs) {
+        const one = await importOne(partLegs, name, where);
+        if (one !== undefined) imported.push(one);
+        continue;
+      }
+      // A long tour stays whole, as its author laid it out, and is a grand tour too.
+      const whole = await importOne(partLegs, name, where);
+      if (whole === undefined) continue;
       try {
-        const made = await importWithout(api, partLegs, { aircraftClass, name, origin });
-        if (made === undefined) {
-          skipped.push({ set: where, reason: 'no leg left after unknown airports' });
-          continue;
-        }
-        const { id } = made.tour;
-        let coverSet = false;
-        if (coverBytes !== undefined) {
-          try {
-            await api.setCover({ id, bytes: new Uint8Array(coverBytes) });
-            coverSet = true;
-          } catch (error) {
-            // The tour stays, with its photo instead of the cover.
-            if (!(error instanceof ApiError)) throw error;
-          }
-        }
-        await api.updateTour({
-          id,
-          description: description(meta),
-          tags: [CommunityImport.tag],
-          ...(coverSet ? { coverCredit: `${origin.author}, ${origin.site}` } : {}),
-        });
-        imported.push({
-          id,
+        const grand = await api.createAuthoredGrandTour({
           name,
-          legs: made.tour.legs.length,
-          warnings: made.warnings,
-          droppedAirports: made.dropped,
-          cover: coverSet,
+          tourIds: [whole.id],
+          source: `${origin.title} — ${origin.author}, ${origin.site}`,
+          url: origin.url,
         });
+        imported.push({ ...whole, grandTourId: grand.grandTour.id });
       } catch (error) {
-        const message =
-          error instanceof ApiError || error instanceof Error ? error.message : String(error);
-        skipped.push({ set: where, reason: message });
+        imported.push(whole);
+        const message = error instanceof Error ? error.message : String(error);
+        skipped.push({ set: `${where} grand tour`, reason: message });
       }
     }
   }
