@@ -42,7 +42,16 @@ import { TopBar } from './TopBar';
 import type { AircraftPosition } from './map/AirportMap';
 import type { DrawnCorner } from './map/draw-layers';
 import type { DrawnRoute } from './map/route-layers';
-import { Section, SectionLabels, loadSection, saveSection } from './shell.constants';
+import {
+  LogbookView,
+  Section,
+  SectionLabels,
+  loadLogbookView,
+  loadSection,
+  saveLogbookView,
+  saveSection,
+} from './shell.constants';
+import { LogbookPanelId, LogbookTabs } from './LogbookSection';
 import { useTheme } from './theme';
 import { PanelResizer, usePanelWidth } from './PanelResizer';
 
@@ -64,6 +73,13 @@ export function App() {
   const [section, setSectionState] = useState<Section>(loadSection);
   // Each section draws its own route; the map shows the one of the section in view.
   const [routes, setRoutes] = useState<Partial<Record<Section, DrawnRoute>>>({});
+  // The logbook's page: its flights, or the statistics (which draw a route of their own).
+  const [logbookView, setLogbookViewState] = useState<LogbookView>(loadLogbookView);
+  const setLogbookView = (next: LogbookView) => {
+    setLogbookViewState(next);
+    saveLogbookView(next);
+  };
+  const [statisticsRoute, setStatisticsRoute] = useState<DrawnRoute>();
   const showRoute = useMemo(() => {
     const setter =
       (of: Section) =>
@@ -76,11 +92,16 @@ export function App() {
       series: setter(Section.series),
       airlines: setter(Section.airlines),
       fly: setter(Section.fly),
-      statistics: setter(Section.statistics),
       ferry: setter(Section.ferry),
     };
   }, []);
-  const route = routes[section];
+  const showingFlights = section === Section.flights && logbookView === LogbookView.flights;
+  const route =
+    section === Section.flights
+      ? logbookView === LogbookView.statistics
+        ? statisticsRoute
+        : undefined
+      : routes[section];
   // The recorded flight opened in Flights, drawn on the map while that section is shown.
   const [openFlight, setOpenFlight] = useState<FlightRecord>();
   const [replayPoint, setReplayPoint] = useState<ReplayPoint>();
@@ -310,16 +331,21 @@ export function App() {
           )}
           {panel(
             Section.flights,
-            <FlightsCard
-              lastFlightId={lastFlightId}
-              onOpen={setOpenFlight}
-              onReplay={setReplayPoint}
-              onOffRoute={setOffRoute}
-            />,
-          )}
-          {panel(
-            Section.statistics,
-            <StatisticsCard lastFlightId={lastFlightId} onShow={showRoute.statistics} />,
+            <>
+              <LogbookTabs view={logbookView} onView={setLogbookView} />
+              <div id={LogbookPanelId} role="tabpanel">
+                {logbookView === LogbookView.flights ? (
+                  <FlightsCard
+                    lastFlightId={lastFlightId}
+                    onOpen={setOpenFlight}
+                    onReplay={setReplayPoint}
+                    onOffRoute={setOffRoute}
+                  />
+                ) : (
+                  <StatisticsCard lastFlightId={lastFlightId} onShow={setStatisticsRoute} />
+                )}
+              </div>
+            </>,
           )}
           {panel(Section.ferry, <FerrySection onShow={showRoute.ferry} />)}
           {panel(
@@ -351,9 +377,9 @@ export function App() {
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
               route={route}
               aircraft={aircraft}
-              flight={section === Section.flights ? openFlight : undefined}
-              replayPoint={section === Section.flights ? replayPoint : undefined}
-              offRoute={section === Section.flights ? offRoute : undefined}
+              flight={showingFlights ? openFlight : undefined}
+              replayPoint={showingFlights ? replayPoint : undefined}
+              offRoute={showingFlights ? offRoute : undefined}
               drawing={
                 section === Section.grand
                   ? {
