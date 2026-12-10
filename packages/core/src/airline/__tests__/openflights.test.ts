@@ -67,5 +67,6 @@ describe('OpenFlights historic airlines', () => {
       ['UKBB', 'ODS'],
     ]);
     expect(flights[0]?.callsign).toBe('AEW 1');
+    expect(flights.map((flight) => flight.equipment)).toEqual([['735'], ['735'], ['AN2']]);
   });
 });

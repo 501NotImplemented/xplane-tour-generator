@@ -102,6 +102,11 @@ export interface GrandTourAirline {
   /** Out-and-backs: the hub every leg leaves from or returns to. */
   readonly hub?: string | undefined;
   /**
+   * Flown as the airline's fleet: each route's aircraft, in the order of
+   * `routes`, so planning again keeps them; absent: one class for all.
+   */
+  readonly fleetClasses?: readonly AircraftClassId[] | undefined;
+  /**
    * Where the pilot's own routes come from, such as a timetable they read
    * from a scan: "Aerosvit timetable, summer 1998".
    */

@@ -1872,6 +1872,17 @@ describe('airline routes', () => {
       Array.from({ length: part.parts }, () => part.aircraftClass),
     );
     expect(classes).toEqual(expected);
+    expect(view.grandTour.airline?.fleetClasses).toHaveLength(5);
+
+    // Planned again, each route keeps its aircraft.
+    const again = await api.replanGrandTour({ id: view.grandTour.id });
+    const replanned = await Promise.all(
+      again.grandTour.stages.map(
+        async (stage) => present(await library.get(stage.tourId)).aircraft.classId,
+      ),
+    );
+    expect(new Set(replanned)).toEqual(new Set(classes));
+    expect(again.grandTour.airline?.fleetClasses).toEqual(view.grandTour.airline?.fleetClasses);
   });
 
   it('chains the routes into an airline tour with positioning legs, and plans the rest again', async () => {

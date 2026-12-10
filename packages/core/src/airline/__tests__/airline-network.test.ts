@@ -193,6 +193,23 @@ describe('routeFleetClass', () => {
     expect(routeFleetClass(at('EPWA'), strip)).toBe(AircraftClassId.lightPiston);
   });
 
+  it('flies what the airline flew on it, when the types are known', () => {
+    expect(routeFleetClass(at('EPWA'), at('EPKK'), ['320'])).toBe(AircraftClassId.jet);
+    // Over 200 NM a jet by length; the airline flew an ATR.
+    expect(routeFleetClass(at('EPGD'), at('EPKK'))).toBe(AircraftClassId.jet);
+    expect(routeFleetClass(at('EPGD'), at('EPKK'), ['AT7'])).toBe(
+      AircraftClassId.regionalTurboprop,
+    );
+    // A type that cannot use the runway: the class by leg length and runway.
+    const strip = airport('EPXX', 52.4, 21.3, 700);
+    expect(routeFleetClass(at('EPWA'), strip, ['320'])).toBe(AircraftClassId.lightPiston);
+  });
+
+  it('flies long-haul with a jet, past its usual longest leg', () => {
+    expect(routeFleetClass(at('EPWA'), at('KJFK'), ['788'])).toBe(AircraftClassId.jet);
+    expect(routeFleetClass(at('EPWA'), at('KJFK'))).toBe(AircraftClassId.jet);
+  });
+
   it('has none for an airport not in the database', () => {
     expect(routeFleetClass(at('EPWA'), undefined)).toBeNull();
   });

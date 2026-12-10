@@ -18,7 +18,10 @@ export type AircraftClassId = (typeof AircraftClassId)[keyof typeof AircraftClas
 
 /** Runway surfaces as apt.dat names them, grouped for the aircraft classes. */
 export const RunwaySurfaces = {
-  paved: ['asphalt', 'concrete'],
+  // A transparent runway lies over a photo of a real one (Gateway airports
+  // drawn on orthophotos): Katowice, Larnaca. Counted as paved, else such an
+  // airport would be unusable for every class.
+  paved: ['asphalt', 'concrete', 'transparent'],
   soft: ['grass', 'gravel'],
   rough: ['dirt', 'lakebed', 'snow', 'unknown'],
 } as const;
