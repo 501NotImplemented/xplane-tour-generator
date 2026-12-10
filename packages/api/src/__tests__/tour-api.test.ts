@@ -415,6 +415,20 @@ describe('tour API', () => {
     });
   });
 
+  it('flies a saved tour in another aircraft: its times and warnings follow', async () => {
+    const { api } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Loop', request: generated.request, rank: 1 }),
+    );
+    const { tour: jet } = await api.updateTour(
+      UpdateTourInput.parse({ id: tour.id, aircraftClass: 'jet' }),
+    );
+    expect(jet.aircraft.classId).toBe('jet');
+    expect(jet.stops.map((stop) => stop.ident)).toEqual(tour.stops.map((stop) => stop.ident));
+    expect(jet.totals.flightMinutes).toBeLessThan(tour.totals.flightMinutes);
+  });
+
   it('reverses a tour into a new one, carrying the leg rules that fit', async () => {
     const { api } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);
