@@ -1083,8 +1083,8 @@
     "warnAddedLeg": "The plans did not join up: a leg to {{ident}} was added."
   },
   "grand": {
-    "title": "Country grand tour",
-    "intro": "Fly to every airport of a country, or of some of its regions, that suits the aircraft. The route is split into parts; each part is an ordinary tour under Tours. A landing counts even when flown outside the tour.",
+    "title": "Grand tour",
+    "intro": "Fly to every airport of a country, of some of its regions or of an area drawn on the map, or fly an international route across countries and continents. The route is split into parts; each part is an ordinary tour under Tours. A landing counts even when flown outside the tour.",
     "new": "New grand tour",
     "country": "Country",
     "start": "Home airport",
