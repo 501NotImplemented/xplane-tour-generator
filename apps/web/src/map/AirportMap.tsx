@@ -75,6 +75,8 @@ export interface AirportMapProps {
   readonly onSelect: (ident: string) => void;
   /** Clears the selection: after a map edit, so the airport can be picked again. */
   readonly onDeselect?: () => void;
+  /** Plan a tour from the airport picked: "Depart from here" in its popup. */
+  readonly onDepart?: (ident: string) => void;
   /** Reload the airports after each refresh of the database. */
   readonly refreshedAt: string | undefined;
   /** A route candidate to show, from the generator. */
@@ -108,6 +110,7 @@ export default function AirportMap({
   selectedIdent,
   onSelect,
   onDeselect,
+  onDepart,
   refreshedAt,
   route,
   aircraft,
@@ -124,6 +127,8 @@ export default function AirportMap({
   onSelectRef.current = onSelect;
   const onDeselectRef = useRef(onDeselect);
   onDeselectRef.current = onDeselect;
+  const onDepartRef = useRef(onDepart);
+  onDepartRef.current = onDepart;
   // A route may be chosen before the map has loaded (the Fly section at start).
   const routeRef = useRef(route);
   routeRef.current = route;
@@ -329,6 +334,14 @@ export default function AirportMap({
               onDeselectRef.current?.();
               if (removable) edit.remove(airport.ident);
               else edit.add(airport);
+            }),
+          );
+        }
+        if (edit === undefined && onDepartRef.current !== undefined) {
+          content.append(
+            editButton(t(CommonKey.mapDepartFromHere), () => {
+              popup.remove();
+              onDepartRef.current?.(airport.ident);
             }),
           );
         }

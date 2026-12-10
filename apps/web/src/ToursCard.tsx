@@ -32,6 +32,7 @@ import {
 import { api, coverUrl, type ImportWarning, type TourListing } from './api-client';
 import { ImportAccept, PickedKind, pickedKind } from './package-kind';
 import { MenuButton } from './MenuButton';
+import { AirportPicker } from './AirportPicker';
 import { CoverEditor, CoverView } from './CoverEditor';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
@@ -1203,12 +1204,11 @@ function TourEditor({
                       void edit([{ kind: TourEditKind.add, index, ident: newIdent }]);
                     }}
                   >
-                    <input
-                      aria-label={t(CommonKey.toursIdent)}
+                    <AirportPicker
+                      ariaLabel={t(CommonKey.toursIdent)}
                       placeholder={t(CommonKey.toursIdent)}
                       value={ident}
-                      size={8}
-                      onChange={(event) => setIdent(event.target.value)}
+                      onChange={setIdent}
                     />{' '}
                     <select
                       value={addAt}

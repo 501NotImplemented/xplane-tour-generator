@@ -191,6 +191,8 @@ export function App() {
     setSection(Section.tours);
   };
   const [toursRevision, setToursRevision] = useState(0);
+  /** An airport picked on the map to plan a tour from. */
+  const [departFrom, setDepartFrom] = useState<{ readonly ident: string }>();
   const [xplane, setXPlane] = useState<XPlaneLinkStatus>();
   const [recorder, setRecorder] = useState<RecorderStatus>();
   const lastFlightId = recorder?.lastFlight?.id;
@@ -335,7 +337,11 @@ export function App() {
               />
               <div id={PlanPageId} role="tabpanel">
                 {planMode === PlanMode.tour && (
-                  <GeneratorCard onSelect={showRoute.plan} onSaved={(tour) => showTour(tour.id)} />
+                  <GeneratorCard
+                    onSelect={showRoute.plan}
+                    onSaved={(tour) => showTour(tour.id)}
+                    departure={departFrom}
+                  />
                 )}
                 {planMode === PlanMode.grand && (
                   <GrandTourCard
@@ -521,6 +527,12 @@ export function App() {
                 setSelectedIdent(ident);
               }}
               onDeselect={() => setSelectedIdent(undefined)}
+              onDepart={(ident) => {
+                setSelectedIdent(undefined);
+                setDepartFrom({ ident });
+                setPlanMode(PlanMode.tour);
+                setSection(Section.plan);
+              }}
               refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
               route={route}
               aircraft={aircraft}

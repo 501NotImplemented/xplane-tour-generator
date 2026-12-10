@@ -68,7 +68,8 @@
     "legendRestricted": "R, D, P area",
     "legendOtherAirspace": "Other airspace",
     "addToTour": "Add to the open tour",
-    "removeFromTour": "Remove from the open tour"
+    "removeFromTour": "Remove from the open tour",
+    "departFromHere": "Depart from here"
   },
   "airports": {
     "title": "Airport database",
@@ -290,7 +291,8 @@
     "clearCustomsNone": "none yet",
     "warningCustomsMissing": "Leg {{leg}} crosses a border, but {{ident}} is not an airport of entry",
     "warningCustomsNotCovered": "Leg {{leg}}: no list of airports of entry for {{country}}, so customs are not checked",
-    "eventArrivalChecked": "Arrival page and overflow airfields checked on {{date}}."
+    "eventArrivalChecked": "Arrival page and overflow airfields checked on {{date}}.",
+    "more": "More options"
   },
   "tours": {
     "title": "Tours",
@@ -1589,5 +1591,10 @@
     "catalog": "Tour catalog: ready-made tours of other pilots",
     "catalogAction": "Open the catalog",
     "hide": "Hide"
+  },
+  "airportPicker": {
+    "hint": "Type a name, city, ICAO or IATA code",
+    "none": "No airport found",
+    "results": "Airports found"
   }
 }

@@ -586,8 +586,9 @@ export const api = {
     query: string,
     filters: AirportSearchFilters,
     signal?: AbortSignal,
+    limit?: number,
   ): Promise<AirportSummary[]> => {
-    const url = airportSearchUrl(query, filters);
+    const url = airportSearchUrl(query, filters, limit);
     const init: RequestInit = signal === undefined ? {} : { signal };
     return (await expectOk(await fetch(url, init))).json() as Promise<AirportSummary[]>;
   },

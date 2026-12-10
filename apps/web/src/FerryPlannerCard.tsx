@@ -15,6 +15,7 @@ import {
   type FerryPlanView,
   type RequiredPerformance,
 } from '@xtour/core';
+import { AirportPicker } from './AirportPicker';
 import { api } from './api-client';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { errorText } from './error-text';
@@ -149,11 +150,11 @@ export function FerryPlannerCard({
         >
           <label>
             <span>{t(CommonKey.ferryDeparture)}</span>
-            <input value={departure} onChange={(event) => setDeparture(event.target.value)} />
+            <AirportPicker value={departure} onChange={setDeparture} />
           </label>
           <label>
             <span>{t(CommonKey.ferryDestination)}</span>
-            <input value={destination} onChange={(event) => setDestination(event.target.value)} />
+            <AirportPicker value={destination} onChange={setDestination} />
           </label>
           <label className="ferry-wide">
             <span>{t(CommonKey.ferryProfile)}</span>

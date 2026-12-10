@@ -70,7 +70,8 @@
     "legendRestricted": "Зона R, D, P",
     "legendOtherAirspace": "Інший повітряний простір",
     "addToTour": "Додати у відкритий тур",
-    "removeFromTour": "Прибрати з відкритого туру"
+    "removeFromTour": "Прибрати з відкритого туру",
+    "departFromHere": "Виліт звідси"
   },
   "airports": {
     "title": "База аеродромів",
@@ -306,7 +307,8 @@
     "clearCustomsNone": "поки жодного",
     "warningCustomsMissing": "Етап {{leg}} перетинає кордон, але {{ident}} — не пункт пропуску",
     "warningCustomsNotCovered": "Етап {{leg}}: для {{country}} немає списку пунктів пропуску, тож митниця не перевіряється",
-    "eventArrivalChecked": "Сторінку прибуття й додаткові аеродроми події перевірено {{date}}."
+    "eventArrivalChecked": "Сторінку прибуття й додаткові аеродроми події перевірено {{date}}.",
+    "more": "Більше параметрів"
   },
   "tours": {
     "title": "Тури",
@@ -1645,5 +1647,10 @@
     "catalog": "Каталог турів: готові тури інших пілотів",
     "catalogAction": "Відкрити каталог",
     "hide": "Сховати"
+  },
+  "airportPicker": {
+    "hint": "Назва, місто, код ICAO чи IATA",
+    "none": "Аеродром не знайдено",
+    "results": "Знайдені аеродроми"
   }
 }
