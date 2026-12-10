@@ -9,10 +9,16 @@ import {
   offeredCountries,
   readSavedFilter,
   shortRoute,
-  sortTours,
+  arrangeTours,
+  groupsOf,
+  readSavedView,
+  tourSequence,
+  toursInProgress,
+  DefaultTourListView,
+  TourGrouping,
+  TourOrder,
   tourFacetCounts,
   tourFacets,
-  TourSort,
   TourSource,
   tourNeighbours,
   withoutChip,
@@ -61,8 +67,10 @@ const Tours = [
 
 const english = countryNamer('en');
 const Labels: GroupLabels = {
+  continent: (continent) => continent,
   country: english,
   noCountry: 'No country',
+  otherCountries: 'Other countries',
   type: (type) => type,
   aircraft: (classId) => classId,
 };
@@ -174,41 +182,99 @@ describe('tour list', () => {
     });
   });
 
-  it('groups by the departure country, headings and tours by name', () => {
-    const groups = sortTours(Tours, TourSort.country, Labels, 'en');
-    expect(groups.map((group) => group.heading)).toEqual([
-      'Germany',
-      'No country',
-      'Ukraine',
-      'United States',
+  const byName = { grouping: TourGrouping.none, order: TourOrder.name, descending: false };
+  const names = (groups: ReturnType<typeof arrangeTours>) =>
+    tourSequence(groups).map((t) => t.name);
+
+  it('groups by continent, then country; lone countries go together', () => {
+    const groups = arrangeTours(Tours, DefaultTourListView, Labels, 'en');
+    // Europe: Germany 1, Ukraine 2 (Carpathians starts in UA); North America: US.
+    expect(groups.map((group) => group.heading)).toEqual(['EU', 'NA', 'No country']);
+    const europe = groups[0];
+    expect(europe?.count).toBe(3);
+    expect(europe?.groups.map((group) => [group.heading, group.count])).toEqual([
+      ['Germany', 1],
+      ['Ukraine', 2],
     ]);
-    expect(groups[2]?.tours.map((t) => t.name)).toEqual(['Carpathians', 'Kyiv loop']);
+    const lone = arrangeTours(
+      [...Tours, tour('Paris', ['FR']), tour('Rome', ['IT'])],
+      DefaultTourListView,
+      Labels,
+      'en',
+    );
+    expect(lone[0]?.groups.map((group) => group.heading)).toEqual(['Ukraine', 'Other countries']);
+    expect(lone[0]?.groups[1]?.tours.map((t) => t.name)).toEqual([
+      'Around Frankfurt',
+      'Paris',
+      'Rome',
+    ]);
   });
 
-  it('gives one list for recent, name and distance', () => {
-    const one = (sort: TourSort) => {
-      const groups = sortTours(Tours, sort, Labels, 'en');
-      expect(groups).toHaveLength(1);
-      expect(groups[0]?.heading).toBeNull();
-      return groups[0]?.tours.map((t) => t.name);
-    };
-    expect(one(TourSort.recent)?.[0]).toBe('Alaska in January');
-    expect(one(TourSort.name)?.[0]).toBe('Alaska in January');
-    expect(one(TourSort.distance)?.[0]).toBe('Around Frankfurt');
-    expect(sortTours([], TourSort.name, Labels, 'en')).toEqual([]);
+  it('orders by the figure chosen, either way, favourites first', () => {
+    expect(names(arrangeTours(Tours, byName, Labels, 'en'))[0]).toBe('Alaska in January');
+    const distance = { ...byName, order: TourOrder.distance };
+    expect(names(arrangeTours(Tours, distance, Labels, 'en'))[0]).toBe('Around Frankfurt');
+    expect(names(arrangeTours(Tours, { ...distance, descending: true }, Labels, 'en'))[0]).toBe(
+      'Alaska in January',
+    );
+    const legs = { ...byName, order: TourOrder.legs, descending: true };
+    expect(names(arrangeTours(Tours, legs, Labels, 'en'))[0]).toBe('Carpathians');
+    const favourite = [...Tours, tour('Zebra', ['UA'], { favorite: true })];
+    expect(names(arrangeTours(favourite, byName, Labels, 'en'))[0]).toBe('Zebra');
+    const progress = [
+      tour('Half', [], { legs: 4, legsFlown: 2 }),
+      tour('Most', [], { legs: 4, legsFlown: 3 }),
+    ];
+    expect(
+      names(
+        arrangeTours(
+          progress,
+          { ...byName, order: TourOrder.progress, descending: true },
+          Labels,
+          'en',
+        ),
+      ),
+    ).toEqual(['Most', 'Half']);
+    expect(arrangeTours([], byName, Labels, 'en')).toEqual([]);
+  });
+
+  it('reads a saved view, and the old single sort', () => {
+    expect(readSavedView('recent')).toEqual({
+      grouping: TourGrouping.none,
+      order: TourOrder.updated,
+      descending: true,
+    });
+    expect(readSavedView({ grouping: 'type', order: 'legs' })).toEqual({
+      grouping: TourGrouping.type,
+      order: TourOrder.legs,
+      descending: false,
+    });
+    expect(readSavedView(null)).toEqual(DefaultTourListView);
+  });
+
+  it('finds the groups that hold a tour, and the tours in progress', () => {
+    const groups = arrangeTours(Tours, DefaultTourListView, Labels, 'en');
+    expect(groupsOf(groups, 'Kyiv loop')).toEqual(['continent:EU', 'continent:EU/UA']);
+    expect(groupsOf(groups, 'gone')).toEqual([]);
+    const flying = [
+      tour('Old', [], { status: TourStatus.inProgress, updatedAt: '2026-12-01T00:00:00Z' }),
+      tour('New', [], { status: TourStatus.inProgress, updatedAt: '2026-12-09T00:00:00Z' }),
+      tour('Idle', []),
+    ];
+    expect(toursInProgress(flying).map((t) => t.name)).toEqual(['New', 'Old']);
   });
 
   it("finds an open tour's neighbours across the groups as shown", () => {
-    const groups = sortTours(Tours, TourSort.country, Labels, 'en');
-    // Germany: Around Frankfurt; No country: Hand-made; Ukraine: Carpathians, Kyiv loop; …
-    expect(tourNeighbours(groups, 'Hand-made')).toEqual({
+    const groups = arrangeTours(Tours, DefaultTourListView, Labels, 'en');
+    // EU: Germany: Around Frankfurt; Ukraine: Carpathians, Kyiv loop; NA: Alaska; No country: Hand-made
+    expect(tourNeighbours(groups, 'Carpathians')).toEqual({
       position: 2,
       count: 5,
       previous: 'Around Frankfurt',
-      next: 'Carpathians',
+      next: 'Kyiv loop',
     });
     expect(tourNeighbours(groups, 'Around Frankfurt').previous).toBeUndefined();
-    expect(tourNeighbours(groups, 'Alaska in January').next).toBeUndefined();
+    expect(tourNeighbours(groups, 'Hand-made').next).toBeUndefined();
     expect(tourNeighbours(groups, 'gone')).toEqual({
       position: 0,
       count: 5,

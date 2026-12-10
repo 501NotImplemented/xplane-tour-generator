@@ -36,20 +36,25 @@ import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import { legResultText } from './flight-view';
 import { AircraftClassKeys, legWarnings, routeStops } from './generator-form';
 import {
+  arrangeTours,
   countryNamer,
-  DefaultTourSort,
+  DefaultTourListView,
   filterTours,
+  groupsOf,
   isFiltered,
   NoTourFilter,
   readSavedFilter,
+  readSavedView,
   shortRoute,
-  sortTours,
   tourNeighbours,
-  TourSort,
+  toursInProgress,
+  type TourGroup,
+  type TourListView,
   type TourNeighbours,
   type TourListFilter,
 } from './tour-list-view';
-import { TourFilters } from './TourFilters';
+import { ContinentKeys, TourFilters } from './TourFilters';
+import { ContinueBlock, ListOrderBar, TourGroupView } from './TourListParts';
 import { WarningList } from './WarningList';
 import type { DrawnRoute } from './map/route-layers';
 import { LegTable } from './LegTable';
@@ -128,14 +133,19 @@ export function ToursCard({
   const [query, setQuery] = useState('');
   const [favoritesOnly, setFavoritesOnly] = useState(false);
   const [filter, setFilterState] = useState<TourListFilter>(loadFilter);
-  const [sort, setSortState] = useState<TourSort>(loadSort);
+  const [view, setViewState] = useState<TourListView>(loadView);
+  const [folded, setFoldedState] = useState<ReadonlySet<string>>(loadFolded);
   const setFilter = (next: TourListFilter) => {
     setFilterState(next);
     saveListChoice(FilterStorageKey, next);
   };
-  const setSort = (next: TourSort) => {
-    setSortState(next);
-    saveListChoice(SortStorageKey, next);
+  const setView = (next: TourListView) => {
+    setViewState(next);
+    saveListChoice(ViewStorageKey, next);
+  };
+  const setFolded = (next: ReadonlySet<string>) => {
+    setFoldedState(next);
+    saveListChoice(FoldedStorageKey, [...next]);
   };
   const [listing, setListing] = useState<TourListing>();
   const [tour, setTour] = useState<Tour>();
@@ -219,6 +229,11 @@ export function ToursCard({
     onOpen(id);
   };
   const close = (): void => {
+    // Back to the list: the groups of the tour just looked at are unfolded,
+    // so it is in view even when Next led into a folded group.
+    const around = openId === undefined ? [] : groupsOf(groups, openId);
+    if (around.some((id) => folded.has(id)))
+      setFolded(new Set([...folded].filter((id) => !around.includes(id))));
     onOpen(undefined);
     onShow(undefined);
   };
@@ -284,22 +299,26 @@ export function ToursCard({
       })),
     [listing, language],
   );
+  const filtered = useMemo(() => filterTours(all, filter), [all, filter]);
   const groups = useMemo(
     () =>
-      sortTours(
-        filterTours(all, filter),
-        sort,
+      arrangeTours(
+        filtered,
+        view,
         {
+          continent: (continent) => t(ContinentKeys[continent]),
           country: countryName,
           noCountry: t(CommonKey.toursNoCountry),
+          otherCountries: t(CommonKey.toursOtherCountries),
           type: (type) => t(TourTypeKeys[type]),
           aircraft: (classId) => t(AircraftClassKeys[classId]),
         },
         language,
       ),
-    [all, filter, sort, countryName, language, t],
+    [filtered, view, countryName, language, t],
   );
-  const shown = groups.reduce((count, group) => count + group.tours.length, 0);
+  const shown = filtered.length;
+  const groupIds = useMemo(() => allGroupIds(groups), [groups]);
   const problems = listing?.problems ?? [];
   // Hidden as soon as a tour is asked for, not once it has loaded: no flash of the list.
   const listShown = openId === undefined;
@@ -353,9 +372,6 @@ export function ToursCard({
           tours={all}
           filter={filter}
           onFilter={setFilter}
-          sort={sort}
-          onSort={setSort}
-          sortKeys={SortKeys}
           typeKeys={TourTypeKeys}
           countryName={countryName}
         />
@@ -414,22 +430,40 @@ export function ToursCard({
             : t(CommonKey.toursNoMatch)}
         </p>
       )}
+      {listShown && listing && shown > 0 && (
+        <>
+          <ListOrderBar
+            view={view}
+            onView={setView}
+            folded={groupIds.length === 0 ? undefined : groupIds.some((id) => folded.has(id))}
+            onFoldAll={(fold) => setFolded(new Set(fold ? groupIds : []))}
+          />
+          <ContinueBlock tours={toursInProgress(filtered)} onOpen={openFromList} />
+        </>
+      )}
       {listShown &&
         groups.map((group) => (
-          <div key={group.heading ?? ''} className="tour-group">
-            {group.heading !== null && <h3 className="tour-group-heading">{group.heading}</h3>}
-            <ul className="tour-list">
-              {group.tours.map((summary) => (
-                <TourRow
-                  key={summary.id}
-                  summary={summary}
-                  countryName={countryName}
-                  open={summary.id === lastOpened}
-                  onOpen={() => openFromList(summary.id)}
-                />
-              ))}
-            </ul>
-          </div>
+          <TourGroupView
+            key={group.id}
+            group={group}
+            depth={0}
+            folded={folded}
+            onFold={(id) => {
+              const next = new Set(folded);
+              if (next.has(id)) next.delete(id);
+              else next.add(id);
+              setFolded(next);
+            }}
+            row={(summary) => (
+              <TourRow
+                key={summary.id}
+                summary={summary}
+                countryName={countryName}
+                open={summary.id === lastOpened}
+                onOpen={() => openFromList(summary.id)}
+              />
+            )}
+          />
         ))}
     </section>
   );
@@ -444,17 +478,17 @@ const TourTypeKeys: Readonly<Record<TourType, CommonKey>> = {
   [TourType.free]: CommonKey.toursTypeFree,
 };
 
-const SortKeys: Readonly<Record<TourSort, CommonKey>> = {
-  [TourSort.country]: CommonKey.toursSortCountry,
-  [TourSort.type]: CommonKey.toursSortType,
-  [TourSort.aircraft]: CommonKey.toursSortAircraft,
-  [TourSort.recent]: CommonKey.toursSortRecent,
-  [TourSort.name]: CommonKey.toursSortName,
-  [TourSort.distance]: CommonKey.toursSortDistance,
-};
-
 const FilterStorageKey = 'xtour.tours.filter';
-const SortStorageKey = 'xtour.tours.sort';
+/** Before 0.3.0: one "sort" that also grouped. */
+const OldSortStorageKey = 'xtour.tours.sort';
+const ViewStorageKey = 'xtour.tours.view';
+const FoldedStorageKey = 'xtour.tours.folded';
+
+function allGroupIds(groups: readonly TourGroup[]): string[] {
+  return groups.flatMap((group) =>
+    group.heading === null ? allGroupIds(group.groups) : [group.id, ...allGroupIds(group.groups)],
+  );
+}
 
 function saveListChoice(key: string, value: unknown): void {
   try {
@@ -472,14 +506,21 @@ function loadFilter(): TourListFilter {
   }
 }
 
-function loadSort(): TourSort {
+function loadView(): TourListView {
   try {
-    const saved = JSON.parse(localStorage.getItem(SortStorageKey) ?? 'null') as unknown;
-    return Object.values(TourSort).includes(saved as TourSort)
-      ? (saved as TourSort)
-      : DefaultTourSort;
+    const saved = localStorage.getItem(ViewStorageKey) ?? localStorage.getItem(OldSortStorageKey);
+    return readSavedView(JSON.parse(saved ?? 'null'));
   } catch {
-    return DefaultTourSort;
+    return DefaultTourListView;
+  }
+}
+
+function loadFolded(): ReadonlySet<string> {
+  try {
+    const saved = JSON.parse(localStorage.getItem(FoldedStorageKey) ?? '[]') as unknown;
+    return new Set(Array.isArray(saved) ? saved.filter((id) => typeof id === 'string') : []);
+  } catch {
+    return new Set();
   }
 }
 
