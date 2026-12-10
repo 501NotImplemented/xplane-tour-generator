@@ -38,6 +38,7 @@ import { ProvenanceKind } from '../provenance';
 import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
 import { AwardLibrary } from '../award-library';
+import { BadgeStore } from '../badge-store';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
 import { ImportTimetableInput, TimetableLibrary } from '../timetable-library';
@@ -1763,6 +1764,60 @@ describe('IFR routes', () => {
     await api.removeTour({ id: finished.id });
     expect((await api.listAwards()).awards).toHaveLength(1);
     expect(await awards.list()).toHaveLength(1);
+  });
+
+  it('works out the badges, sums up the past once and tells each new level once', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const grass = {
+      kind: 'land',
+      elevationFeet: 500,
+      isoCountry: 'UA',
+      isoRegion: 'UA-46',
+      airportType: 'small_airport',
+      longestRunwayMeters: 700,
+      installedScenery: false,
+      runways: [{ kind: 'land', surface: 'grass', lengthMeters: 700 }],
+    };
+    const airports: AirportSource = {
+      ...source,
+      airport: (ident) =>
+        ({ ...grass, ident, latitude: 49, longitude: 24 }) as unknown as AirportDetail,
+    };
+    const entries = [
+      {
+        date: '2026-03-07',
+        from: 'AAAA',
+        to: 'BBBB',
+        landings: 1,
+        hours: 1,
+        tailNumber: '',
+        aircraftType: '',
+        line: 1,
+      },
+    ];
+    const history = { entries, flights: [], record: async () => undefined };
+    const store = new BadgeStore(directory);
+    const api = new TourApi({ airports, badges: store, flightHistory: async () => history });
+    const first = await api.listBadges();
+    expect(first.alreadyHad).toBeGreaterThan(0);
+    expect(first.fresh).toEqual([]);
+    expect(first.badges.find((badge) => badge.id === 'grass-roots')?.level).toBe(1);
+    expect(first.badges.some((badge) => badge.hidden)).toBe(false);
+    expect(first.hiddenLeft).toBeGreaterThan(0);
+    // Still the summary until the UI has shown it.
+    expect((await api.listBadges()).alreadyHad).toBe(first.alreadyHad);
+    await api.markBadgesSeen({
+      keys: first.badges.flatMap((badge) =>
+        badge.earned.map((level) => `${badge.id}:${level.level}`),
+      ),
+    });
+    // Back the same day: a $100 hamburger.
+    entries.push({ ...present(entries[0]), from: 'BBBB', to: 'AAAA', line: 2 });
+    const second = await api.listBadges();
+    expect(second.alreadyHad).toBeNull();
+    expect(second.fresh).toEqual([{ id: 'hamburger', level: 1 }]);
+    await api.markBadgesSeen({ keys: second.fresh.map((level) => `${level.id}:${level.level}`) });
+    expect((await api.listBadges()).fresh).toEqual([]);
   });
 
   it("plans IFR routes by the airports' METAR wind when asked", async () => {

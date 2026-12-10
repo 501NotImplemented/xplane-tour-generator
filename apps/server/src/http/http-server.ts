@@ -55,6 +55,7 @@ import {
   type FetchBytes,
   type AircraftProfileLibrary,
   type AwardLibrary,
+  type BadgeStore,
   type TimetableLibrary,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
@@ -127,6 +128,8 @@ export interface HttpServerServices {
   /** The pilot's aircraft profiles (ferry flights); absent: not offered. */
   readonly aircraftProfiles?: AircraftProfileLibrary;
   readonly awards?: AwardLibrary;
+  /** What the badges learned and told; absent: no badges. */
+  readonly badges?: BadgeStore;
   /** The pilot's timetables read from pictures; absent: not offered. */
   readonly timetables?: TimetableLibrary;
   /** The app's texts for a saved ferry tour's briefing. */
@@ -297,7 +300,12 @@ export async function createHttpServer(services: HttpServerServices) {
           visited: async () => (await services.flights?.pilotHistory())?.visited ?? [],
           flown: async () => (await services.flights?.pilotHistory())?.flown ?? [],
           logbookEntries: async () => (await services.flights?.logbook())?.entries ?? [],
+          flightHistory: async () =>
+            services.flights === undefined
+              ? { entries: [], flights: [], record: async () => undefined }
+              : services.flights.history(),
         }),
+    ...(services.badges === undefined ? {} : { badges: services.badges }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
     ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),
     ...(services.regionName === undefined ? {} : { regionName: services.regionName }),

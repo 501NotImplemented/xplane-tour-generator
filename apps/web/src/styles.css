@@ -2365,6 +2365,55 @@ button.dragging {
   flex: none;
 }
 
+/* The pilot's badges (Logbook → Badges). */
+.badge-family h3 {
+  margin: 1em 0 0.5em;
+}
+
+.badge-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17em, 1fr));
+  gap: 0.75em 1.25em;
+}
+
+.badge-tile {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75em;
+}
+
+.badge-tile.locked .badge-name {
+  color: var(--ink-soft);
+}
+
+.badge-medal {
+  flex: none;
+}
+
+.badge-medal.locked {
+  opacity: 0.55;
+}
+
+.badge-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15em;
+  min-width: 0;
+}
+
+.badge-name {
+  font-weight: 600;
+}
+
+.badge-text progress {
+  width: 100%;
+  max-width: 12em;
+  height: 0.5em;
+}
+
 .award-badge-ident {
   font:
     700 13px system-ui,

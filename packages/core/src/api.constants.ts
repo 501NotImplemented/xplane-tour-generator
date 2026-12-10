@@ -129,6 +129,8 @@ export const ApiPath = {
   /** GET: the aircraft profiles; POST {id?, profile}: save one. */
   aircraftProfiles: '/api/aircraft-profiles',
   awards: '/api/awards',
+  badges: '/api/badges',
+  badgesSeen: '/api/badges/seen',
   /** POST {fileName, text}: a Little Navmap performance file into a new profile. */
   aircraftProfileImport: '/api/aircraft-profiles/import',
   /** DELETE: remove one. */
