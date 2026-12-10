@@ -25,6 +25,7 @@
  * procedures from its own navdata.
  */
 import { Application } from '../application.constants';
+import { greatCircleDistanceNm } from '../geo/great-circle';
 import { FlightRules, TourLimit } from './tour.constants';
 import { approachRank } from '../navdata/cifp';
 import { ApproachTypes, NavPointKind, RunwayPrefix } from '../navdata/navdata.constants';
@@ -462,6 +463,25 @@ function waypointIdent(ident: string, number: number): string {
 }
 
 /** Every n-th of `items`, the first and last kept, at most `max` of them. */
+/** Within this of the departure or destination, a point is the airport itself. */
+const SameAsAirportNm = 0.5;
+
+/**
+ * The points without the departure and destination written again as the
+ * first and last of them (MSFS plans list the airports among their
+ * waypoints): they are the leg's ends, not points on its way.
+ */
+function withoutEnds(plan: LnmplnPlan, points: readonly LnmplnPoint[]): LnmplnPoint[] {
+  const at = (point: LnmplnPoint, end: LnmplnPoint): boolean =>
+    point.ident.toUpperCase() === end.ident.toUpperCase() ||
+    (Number.isFinite(end.latitude) && greatCircleDistanceNm(point, end) < SameAsAirportNm);
+  let first = 0;
+  let last = points.length;
+  while (first < last && at(points[first] as LnmplnPoint, plan.departure)) first += 1;
+  while (last > first && at(points[last - 1] as LnmplnPoint, plan.destination)) last -= 1;
+  return points.slice(first, last);
+}
+
 function thinned<T>(items: readonly T[], max: number): T[] {
   if (items.length <= max) return [...items];
   const step = (items.length - 1) / (max - 1);
@@ -476,8 +496,11 @@ function thinned<T>(items: readonly T[], max: number): T[] {
  */
 export const planWaypoints = (plan: LnmplnPlan): TourWaypoint[] =>
   thinned(
-    plan.waypoints.filter(
-      (entry) => Number.isFinite(entry.latitude) && Number.isFinite(entry.longitude),
+    withoutEnds(
+      plan,
+      plan.waypoints.filter(
+        (entry) => Number.isFinite(entry.latitude) && Number.isFinite(entry.longitude),
+      ),
     ),
     TourLimit.maxStops,
   ).map((entry, index) => {

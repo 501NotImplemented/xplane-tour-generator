@@ -100,17 +100,6 @@ export function planAirports(plan: LnmplnPlan): string[] {
   ].map((ident) => ident.toUpperCase());
 }
 
-/** The airports of legs flown one after the other, each join once. */
-function chainAirports(legs: readonly CommunityLeg[]): string[] {
-  const chain: string[] = [];
-  for (const leg of legs) {
-    for (const ident of planAirports(leg.plan)) {
-      if (chain.at(-1) !== ident) chain.push(ident);
-    }
-  }
-  return chain;
-}
-
 function countBreaks(legs: readonly CommunityLeg[]): number {
   let breaks = 0;
   for (let index = 1; index < legs.length; index += 1) {
@@ -118,6 +107,44 @@ function countBreaks(legs: readonly CommunityLeg[]): number {
     if (before !== legs[index]?.plan.departure.ident.toUpperCase()) breaks += 1;
   }
   return breaks;
+}
+
+/** Of a file's legs, this share flown already makes it a repeat. */
+const RepeatShare = 0.7;
+
+const legKey = (leg: CommunityLeg): string =>
+  `${leg.plan.departure.ident.toUpperCase()}>${leg.plan.destination.ident.toUpperCase()}`;
+
+/**
+ * Whether legs mostly fly what is already there, the same way: another
+ * version of the same route. A way back (the same airports the other way
+ * round) is not a repeat.
+ */
+function repeats(kept: readonly CommunityLeg[], legs: readonly CommunityLeg[]): boolean {
+  if (legs.length === 0) return false;
+  const flown = new Set(kept.map(legKey));
+  return legs.filter((leg) => flown.has(legKey(leg))).length >= legs.length * RepeatShare;
+}
+
+/** Whether other legs, one after the other, fly from this leg's start to its end. */
+function byway(legs: readonly CommunityLeg[], leg: CommunityLeg): boolean {
+  const others = legs.filter((other) => other !== leg);
+  const from = leg.plan.departure.ident.toUpperCase();
+  const to = leg.plan.destination.ident.toUpperCase();
+  for (let start = 0; start < others.length; start += 1) {
+    if (others[start]?.plan.departure.ident.toUpperCase() !== from) continue;
+    for (let end = start; end < others.length; end += 1) {
+      const current = others[end];
+      const next = others[end + 1];
+      if (current === undefined) break;
+      if (end > start && current.plan.destination.ident.toUpperCase() === to) return true;
+      const joins =
+        next !== undefined &&
+        current.plan.destination.ident.toUpperCase() === next.plan.departure.ident.toUpperCase();
+      if (!joins) break;
+    }
+  }
+  return false;
 }
 
 /** One folder's files: one format per plan, the whole-route file out, cut at airports. */
@@ -137,22 +164,49 @@ function folderSet(folder: string, files: readonly CommunityPlanFile[]): PlanSet
     } else skipped.push(file.path);
   }
   let ordered = [...byStem.values()].sort((a, b) => naturalOrder.compare(a.path, b.path));
-  if (ordered.length > 1) {
-    const whole = ordered.find((file) => {
-      const others = ordered.filter((other) => other !== file);
-      const legs = others.flatMap((other) =>
-        splitAtAirports(other.plan).map((plan) => ({ file: other.path, plan })),
-      );
-      return planAirports(file.plan).join(' ') === chainAirports(legs).join(' ');
-    });
-    if (whole !== undefined) {
-      skipped.push(whole.path);
-      ordered = ordered.filter((file) => file !== whole);
+  // The whole route next to its legs ("WT Total", "Full route", "FULL Rhine
+  // Tour"): longer than any other file, and its legs flown by the others.
+  // The legs are kept; they carry the author's points for each flight.
+  const split = new Map(
+    ordered.map((file) => [
+      file,
+      splitAtAirports(file.plan).map((plan) => ({ file: file.path, plan })),
+    ]),
+  );
+  const wholes = ordered.filter((file) => {
+    const own = split.get(file) ?? [];
+    const others = ordered.filter((other) => other !== file);
+    const longest = Math.max(0, ...others.map((other) => split.get(other)?.length ?? 0));
+    const rest = others.flatMap((other) => split.get(other) ?? []);
+    // Covered by several files together, not by one: one would be another
+    // version of the same route, not its legs.
+    const byOne = others.some((other) => repeats(split.get(other) ?? [], own));
+    return own.length > longest && longest > 0 && repeats(rest, own) && !byOne;
+  });
+  for (const whole of wholes) skipped.push(whole.path);
+  ordered = ordered.filter((file) => !wholes.includes(file));
+  // The same route again for another simulator ("-MSFS2020", "-P3D", a
+  // "FULL" file next to its parts): flown once. Joined after the first, it
+  // would fly the route twice, with a leg from its end back to its start.
+  const legs: CommunityLeg[] = [];
+  for (const file of ordered) {
+    const own = split.get(file) ?? [];
+    // Another version, or the whole route the legs so far are part of
+    // (a "week 2" folder with the whole tour's file in it).
+    const variant = legs.length > 0 && (repeats(legs, own) || repeats(own, legs));
+    if (variant) skipped.push(file.path);
+    else legs.push(...own);
+  }
+  // A leg straight from the start to the end of legs that fly that way in
+  // steps: the same route again, drawn as one line.
+  for (const leg of [...legs]) {
+    const shortcut =
+      legs.filter((other) => other.file === leg.file).length === 1 && byway(legs, leg);
+    if (shortcut) {
+      legs.splice(legs.indexOf(leg), 1);
+      skipped.push(leg.file);
     }
   }
-  const legs = ordered.flatMap((file) =>
-    splitAtAirports(file.plan).map((plan) => ({ file: file.path, plan })),
-  );
   const breaks = countBreaks(legs);
   const kind =
     legs.length < CommunityImport.minLegs
@@ -173,13 +227,11 @@ export function choosePlanSets(files: readonly CommunityPlanFile[]): PlanSet[] {
   const sets = [...byFolder.entries()]
     .sort(([a], [b]) => naturalOrder.compare(a, b))
     .map(([folder, inFolder]) => folderSet(folder, inFolder));
-  const seen = new Set<string>();
-  return sets.filter((set) => {
-    const signature = chainAirports(set.legs).join(' ');
-    if (seen.has(signature)) return false;
-    seen.add(signature);
-    return true;
-  });
+  // Folders with the same route (MSFS 2020 and 2024 versions, a plan in
+  // two formats): the first one is kept.
+  const kept: PlanSet[] = [];
+  for (const set of sets) if (!kept.some((other) => repeats(other.legs, set.legs))) kept.push(set);
+  return kept;
 }
 
 /**

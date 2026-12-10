@@ -69,6 +69,36 @@ describe('choosePlanSets', () => {
     expect(set?.skipped).toEqual(['legs/Full route.pln']);
   });
 
+  it('leaves out a "full route" that skips the first and last airports', () => {
+    const [set] = choosePlanSets([
+      file('01.pln', 'ZZAA', 'ZZBB'),
+      file('02.pln', 'ZZBB', 'ZZCC'),
+      file('03.pln', 'ZZCC', 'ZZDD'),
+      file('04.pln', 'ZZDD', 'ZZEE'),
+      file('Full route.pln', 'ZZBB', 'ZZCC', 'ZZDD'),
+    ]);
+    expect(set?.legs).toHaveLength(4);
+    expect(set?.skipped).toEqual(['Full route.pln']);
+  });
+
+  it('flies another version of the same route once, without a leg back to its start', () => {
+    const [set] = choosePlanSets([
+      file('MSFS20.pln', 'ZZAA', 'ZZBB', 'ZZCC', 'ZZDD', 'ZZEE'),
+      file('MSFS24.pln', 'ZZBB', 'ZZCC', 'ZZDD', 'ZZEE'),
+      file('XPlane.fms', 'ZZAA', 'ZZEE'),
+    ]);
+    expect(route(set?.legs ?? [])).toEqual(['ZZAA-ZZBB', 'ZZBB-ZZCC', 'ZZCC-ZZDD', 'ZZDD-ZZEE']);
+  });
+
+  it('keeps the legs of a week, not the whole tour filed next to them', () => {
+    const [set] = choosePlanSets([
+      file('10.pln', 'ZZCC', 'ZZDD'),
+      file('11.pln', 'ZZDD', 'ZZEE'),
+      file('TDF.pln', 'ZZAA', 'ZZBB', 'ZZCC', 'ZZDD', 'ZZEE', 'ZZFF', 'ZZGG'),
+    ]);
+    expect(route(set?.legs ?? [])).toEqual(['ZZCC-ZZDD', 'ZZDD-ZZEE']);
+  });
+
   it('counts folders that fly the same airports once (MSFS 2020 and 2024 versions)', () => {
     const sets = choosePlanSets([
       file('MSFS2020/a.pln', 'ZZAA', 'ZZBB', 'ZZCC', 'ZZDD'),

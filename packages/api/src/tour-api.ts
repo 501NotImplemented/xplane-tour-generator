@@ -39,6 +39,7 @@ import {
   alternatesNear,
   applyEdits,
   buildRoute,
+  type GeoPoint,
   canBeAlternate,
   catalogPackagePath,
   checkTour,
@@ -1076,7 +1077,11 @@ export class TourApi {
     const newTime = plannedAt !== undefined && plannedAt !== original.plannedAt;
     // The customs rule changes the route's warnings and which stops are customs stops.
     const customsChanged = (tour.rules.customs === true) !== (original.rules.customs === true);
-    if (newTime || customsChanged) {
+    // New waypoints make a leg longer or shorter: its time and the schedule follow.
+    const waypointsChanged = [...legChanges.values()].some(
+      (change) => change.waypoints !== undefined,
+    );
+    if (newTime || customsChanged || waypointsChanged) {
       tour = this.reroute(
         tour,
         tour.stops.map((stop) => stop.ident),
@@ -1264,7 +1269,10 @@ export class TourApi {
       plannedAt: input.plannedAt ?? at,
       source: TourSource.import,
     });
-    const routed = this.reroute(skeleton, route, { added: route });
+    const routed = this.reroute(skeleton, route, {
+      added: route,
+      paths: route.slice(1).map((_, index) => waypoints.get(index)),
+    });
     const tour: Tour = {
       ...routed,
       version: TourFormat.firstVersion,
@@ -3003,6 +3011,8 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       readonly added?: readonly string[];
       readonly provenance?: TourProvenance;
       readonly keepVersion?: boolean;
+      /** Each leg's waypoints; absent: those of the tour's legs between the same airports. */
+      readonly paths?: readonly (readonly GeoPoint[] | undefined)[];
     },
   ): Tour {
     const pool = this.options.airports.generatorPool();
@@ -3034,7 +3044,8 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       alternatePool: pool.filter((airport) => canBeAlternate(airport, rules)),
       customs: tour.rules.customs === true,
     });
-    const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context), {
+    const paths = options.paths ?? keptPaths(tour.legs, route);
+    const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context, paths), {
       now: this.now(),
       provenance: options.provenance ?? this.tourProvenance(),
       ...(options.plannedAt === undefined ? {} : { plannedAt: options.plannedAt }),
@@ -3248,4 +3259,25 @@ export interface TimetableSummary {
   readonly lines: number;
   readonly routes: number;
   readonly updatedAt: string;
+}
+
+/**
+ * The waypoints of the legs of a new route: those of the tour's leg between
+ * the same two airports, each old leg used once (a loop flown twice keeps
+ * both its ways).
+ */
+function keptPaths(
+  legs: readonly {
+    readonly from: string;
+    readonly to: string;
+    readonly waypoints: readonly GeoPoint[];
+  }[],
+  route: readonly string[],
+): (readonly GeoPoint[] | undefined)[] {
+  const byPair = new Map<string, (readonly GeoPoint[])[]>();
+  for (const leg of legs) {
+    const key = `${leg.from}>${leg.to}`;
+    byPair.set(key, [...(byPair.get(key) ?? []), leg.waypoints]);
+  }
+  return route.slice(1).map((to, index) => byPair.get(`${route[index] ?? ''}>${to}`)?.shift());
 }

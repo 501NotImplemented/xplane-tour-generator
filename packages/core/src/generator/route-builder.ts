@@ -11,7 +11,7 @@ import {
   isAirportOfEntry,
   needsCustoms,
 } from '../customs/customs';
-import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
+import { greatCircleDistanceNm, initialCourseTrue, type GeoPoint } from '../geo/great-circle';
 import { magneticVariation, toMagnetic } from '../geo/magnetic';
 import { fitsAircraft, isHub, usableRunwayMeters } from './airport-suitability';
 import { alternatesNear } from './alternates';
@@ -158,10 +158,16 @@ export function routeContext(options: RouteContextOptions): RouteContext {
 export function buildRoute(
   route: readonly GeneratorAirport[],
   context: RouteContext,
+  /**
+   * The points each leg passes between its airports (an imported plan's
+   * waypoints): the leg is as long as the way through them. A loop over
+   * the Everest from Lukla back to Lukla is not 0 NM.
+   */
+  paths: readonly (readonly GeoPoint[] | undefined)[] = [],
 ): RouteCandidate {
   const pairs = route.slice(1).map((to, index) => {
     const from = route[index] as GeneratorAirport;
-    return { from, to, distanceNm: greatCircleDistanceNm(from, to) };
+    return { from, to, distanceNm: pathDistanceNm(from, paths[index] ?? [], to) };
   });
   const schedule = scheduleLegs(pairs, context.aircraft, context.plannedAt);
   const legs: RouteLeg[] = [];
@@ -250,6 +256,17 @@ export function buildRoute(
     score: score(context, unique, legs, darkLegs),
     warnings,
   };
+}
+
+/** The length of the way from one point through others to the last. */
+export function pathDistanceNm(from: GeoPoint, through: readonly GeoPoint[], to: GeoPoint): number {
+  const points = [from, ...through, to];
+  return points
+    .slice(1)
+    .reduce(
+      (sum, point, index) => sum + greatCircleDistanceNm(points[index] as GeoPoint, point),
+      0,
+    );
 }
 
 function uniqueAirports(route: readonly GeneratorAirport[]): GeneratorAirport[] {
