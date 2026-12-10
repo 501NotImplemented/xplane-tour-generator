@@ -44,14 +44,23 @@ import type { DrawnCorner } from './map/draw-layers';
 import type { DrawnRoute } from './map/route-layers';
 import {
   LogbookView,
+  LogbookViewLabels,
+  PlanMode,
+  PlanModeLabels,
   Section,
   SectionLabels,
-  loadLogbookView,
+  SettingsView,
+  SettingsViewLabels,
+  ToursView,
+  ToursViewLabels,
+  ViewStorageKey,
   loadSection,
-  saveLogbookView,
+  loadView,
   saveSection,
+  saveView,
 } from './shell.constants';
-import { LogbookPanelId, LogbookTabs } from './LogbookSection';
+import { ViewTabs } from './ViewTabs';
+import { GrandPart } from './GrandTourCard';
 import { XPlaneLogbookList } from './XPlaneLogbookList';
 import { useTheme } from './theme';
 import { PanelResizer, usePanelWidth } from './PanelResizer';
@@ -60,6 +69,40 @@ import { PanelResizer, usePanelWidth } from './PanelResizer';
 const AirportMap = lazy(() => import('./map/AirportMap'));
 
 const HealthRefreshMs = 30_000;
+const PlanPageId = 'plan-page';
+const ToursPageId = 'tours-page';
+const LogbookPageId = 'logbook-page';
+const SettingsPageId = 'settings-page';
+
+/** The pages that draw a route of their own on the map. */
+const RouteSlot = {
+  plan: 'plan',
+  grandNew: 'grandNew',
+  airlines: 'airlines',
+  ferry: 'ferry',
+  tours: 'tours',
+  grand: 'grand',
+  fly: 'fly',
+} as const;
+type RouteSlot = (typeof RouteSlot)[keyof typeof RouteSlot];
+
+/** Whose route the map shows: the page in view. */
+function routeSlot(section: Section, plan: PlanMode, tours: ToursView): RouteSlot | undefined {
+  if (section === Section.plan)
+    return {
+      [PlanMode.tour]: RouteSlot.plan,
+      [PlanMode.grand]: RouteSlot.grandNew,
+      [PlanMode.airline]: RouteSlot.airlines,
+      [PlanMode.ferry]: RouteSlot.ferry,
+    }[plan];
+  if (section === Section.tours)
+    return tours === ToursView.tours
+      ? RouteSlot.tours
+      : tours === ToursView.grand
+        ? RouteSlot.grand
+        : undefined;
+  return section === Section.fly ? RouteSlot.fly : undefined;
+}
 
 export function App() {
   const { t, i18n } = useTranslation();
@@ -74,43 +117,78 @@ export function App() {
   const [section, setSectionState] = useState<Section>(loadSection);
   /** Changes when a profile was saved or removed: the ferry planner reads them again. */
   const [profilesVersion, setProfilesVersion] = useState(0);
-  // Each section draws its own route; the map shows the one of the section in view.
-  const [routes, setRoutes] = useState<Partial<Record<Section, DrawnRoute>>>({});
+  // The page open inside each section, kept between visits.
+  const [planMode, setPlanModeState] = useState<PlanMode>(() =>
+    loadView(ViewStorageKey.plan, PlanMode),
+  );
+  const [toursView, setToursViewState] = useState<ToursView>(() =>
+    loadView(ViewStorageKey.tours, ToursView),
+  );
+  const [settingsView, setSettingsViewState] = useState<SettingsView>(() =>
+    loadView(ViewStorageKey.settings, SettingsView),
+  );
   // The logbook's page: its flights, or the statistics (which draw a route of their own).
-  const [logbookView, setLogbookViewState] = useState<LogbookView>(loadLogbookView);
+  const [logbookView, setLogbookViewState] = useState<LogbookView>(() =>
+    loadView(ViewStorageKey.logbook, LogbookView),
+  );
+  const setPlanMode = (next: PlanMode) => {
+    setPlanModeState(next);
+    saveView(ViewStorageKey.plan, next);
+  };
+  const setToursView = (next: ToursView) => {
+    setToursViewState(next);
+    saveView(ViewStorageKey.tours, next);
+  };
+  const setSettingsView = (next: SettingsView) => {
+    setSettingsViewState(next);
+    saveView(ViewStorageKey.settings, next);
+  };
   const setLogbookView = (next: LogbookView) => {
     setLogbookViewState(next);
-    saveLogbookView(next);
+    saveView(ViewStorageKey.logbook, next);
   };
+  // Each page draws its own route; the map shows the one of the page in view.
+  const [routes, setRoutes] = useState<Partial<Record<RouteSlot, DrawnRoute>>>({});
   const [statisticsRoute, setStatisticsRoute] = useState<DrawnRoute>();
   const showRoute = useMemo(() => {
     const setter =
-      (of: Section) =>
+      (of: RouteSlot) =>
       (next: DrawnRoute | undefined): void =>
         setRoutes((current) => ({ ...current, [of]: next }));
-    return {
-      plan: setter(Section.plan),
-      tours: setter(Section.tours),
-      grand: setter(Section.grand),
-      airlines: setter(Section.airlines),
-      fly: setter(Section.fly),
-      ferry: setter(Section.ferry),
-    };
+    return Object.fromEntries(
+      Object.values(RouteSlot).map((slot) => [slot, setter(slot)]),
+    ) as Record<RouteSlot, (next: DrawnRoute | undefined) => void>;
   }, []);
   const showingFlights = section === Section.flights && logbookView === LogbookView.flights;
+  const slot = routeSlot(section, planMode, toursView);
   const route =
     section === Section.flights
       ? logbookView === LogbookView.statistics
         ? statisticsRoute
         : undefined
-      : routes[section];
+      : slot === undefined
+        ? undefined
+        : routes[slot];
   // The recorded flight opened in Flights, drawn on the map while that section is shown.
   const [openFlight, setOpenFlight] = useState<FlightRecord>();
   const [replayPoint, setReplayPoint] = useState<ReplayPoint>();
   const [offRoute, setOffRoute] = useState<readonly TrackSegment[]>([]);
   const [openTour, setOpenTour] = useState<string>();
-  /** A grand tour saved in another section (an airline tour), to open in Grand tours. */
-  const [openGrand, setOpenGrand] = useState<string>();
+  /** A grand tour made in Planning (or an airline tour), to open in Tours → Grand tours. */
+  const [openGrand, setOpenGrand] = useState<{ readonly id: string }>();
+  const showGrand = (id: string) => {
+    setOpenTour(undefined);
+    setToursRevision((revision) => revision + 1);
+    setOpenGrand({ id });
+    setToursView(ToursView.grand);
+    setSection(Section.tours);
+  };
+  const showTour = (id: string) => {
+    setToursRevision((revision) => revision + 1);
+    setOpenTour(id);
+    setToursView(ToursView.tours);
+    setSection(Section.tours);
+  };
   const [toursRevision, setToursRevision] = useState(0);
   const [xplane, setXPlane] = useState<XPlaneLinkStatus>();
   const [recorder, setRecorder] = useState<RecorderStatus>();
@@ -227,73 +305,101 @@ export function App() {
         <aside className="panel">
           {panel(
             Section.plan,
-            <GeneratorCard
-              onSelect={showRoute.plan}
-              onSaved={(tour) => {
-                setToursRevision((revision) => revision + 1);
-                setOpenTour(tour.id);
-                setSection(Section.tours);
-              }}
-            />,
+            <>
+              <ViewTabs
+                views={Object.values(PlanMode)}
+                labels={PlanModeLabels}
+                view={planMode}
+                onView={setPlanMode}
+                label={t(CommonKey.shellPlanModes)}
+                panelId={PlanPageId}
+              />
+              <div id={PlanPageId} role="tabpanel">
+                {planMode === PlanMode.tour && (
+                  <GeneratorCard onSelect={showRoute.plan} onSaved={(tour) => showTour(tour.id)} />
+                )}
+                {planMode === PlanMode.grand && (
+                  <GrandTourCard
+                    part={GrandPart.create}
+                    onCreated={showGrand}
+                    onShow={showRoute.grandNew}
+                    onOpenTour={showTour}
+                    onToursChanged={() => setToursRevision((revision) => revision + 1)}
+                    refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
+                    area={drawnArea}
+                    drawing={drawingArea}
+                    onDrawing={setDrawingArea}
+                    onArea={setDrawnArea}
+                  />
+                )}
+                {planMode === PlanMode.airline && (
+                  <AirlineCard onShow={showRoute.airlines} onSaved={showGrand} />
+                )}
+                {planMode === PlanMode.ferry && (
+                  <FerryPlannerCard
+                    onShow={showRoute.ferry}
+                    profilesVersion={profilesVersion}
+                    onOpenProfiles={() => {
+                      setSettingsView(SettingsView.aircraft);
+                      setSection(Section.settings);
+                    }}
+                  />
+                )}
+              </div>
+            </>,
           )}
           {panel(
             Section.tours,
-            <ToursCard
-              openId={openTour}
-              onOpen={setOpenTour}
-              onShow={showRoute.tours}
-              revision={toursRevision}
-              simulatorConnected={xplane?.connected === true}
-              canStartFlights={canStartFlights}
-              activeTourId={recorder?.activeTourId ?? null}
-              activeTestFly={recorder?.testFly ?? false}
-              onRecorder={setRecorder}
-              locales={locales?.locales.map((entry) => entry.locale) ?? []}
-            />,
-          )}
-          {panel(
-            Section.grand,
-            <GrandTourCard
-              onShow={showRoute.grand}
-              onOpenTour={(id) => {
-                setToursRevision((revision) => revision + 1);
-                setOpenTour(id);
-                setSection(Section.tours);
-              }}
-              onToursChanged={() => {
-                // An open tour would redraw the map over the grand tour.
-                setOpenTour(undefined);
-                setToursRevision((revision) => revision + 1);
-              }}
-              refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
-              area={drawnArea}
-              drawing={drawingArea}
-              onDrawing={setDrawingArea}
-              onArea={setDrawnArea}
-              openId={openGrand}
-            />,
-          )}
-          {panel(
-            Section.airlines,
-            <AirlineCard
-              onShow={showRoute.airlines}
-              onSaved={(id) => {
-                setOpenTour(undefined);
-                setToursRevision((revision) => revision + 1);
-                setOpenGrand(id);
-                setSection(Section.grand);
-              }}
-            />,
-          )}
-          {panel(
-            Section.catalog,
-            <CatalogCard
-              onInstalled={(id) => {
-                setToursRevision((revision) => revision + 1);
-                setOpenTour(id);
-                setSection(Section.tours);
-              }}
-            />,
+            <>
+              <ViewTabs
+                views={Object.values(ToursView)}
+                labels={ToursViewLabels}
+                view={toursView}
+                onView={setToursView}
+                label={t(CommonKey.shellToursViews)}
+                panelId={ToursPageId}
+              />
+              <div id={ToursPageId} role="tabpanel">
+                <div hidden={toursView !== ToursView.tours}>
+                  <ToursCard
+                    openId={openTour}
+                    onOpen={setOpenTour}
+                    onShow={showRoute.tours}
+                    revision={toursRevision}
+                    simulatorConnected={xplane?.connected === true}
+                    canStartFlights={canStartFlights}
+                    activeTourId={recorder?.activeTourId ?? null}
+                    activeTestFly={recorder?.testFly ?? false}
+                    onRecorder={setRecorder}
+                    locales={locales?.locales.map((entry) => entry.locale) ?? []}
+                  />
+                </div>
+                <div hidden={toursView !== ToursView.grand}>
+                  <GrandTourCard
+                    part={GrandPart.library}
+                    onNew={() => {
+                      setPlanMode(PlanMode.grand);
+                      setSection(Section.plan);
+                    }}
+                    onShow={showRoute.grand}
+                    onOpenTour={showTour}
+                    onToursChanged={() => {
+                      // An open tour would redraw the map over the grand tour.
+                      setOpenTour(undefined);
+                      setToursRevision((revision) => revision + 1);
+                    }}
+                    refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
+                    area={drawnArea}
+                    drawing={drawingArea}
+                    onDrawing={setDrawingArea}
+                    onArea={setDrawnArea}
+                    openRequest={openGrand}
+                    revision={toursRevision}
+                  />
+                </div>
+                {toursView === ToursView.catalog && <CatalogCard onInstalled={showTour} />}
+              </div>
+            </>,
           )}
           {panel(
             Section.fly,
@@ -303,7 +409,10 @@ export function App() {
                 revision={toursRevision}
                 visible={section === Section.fly}
                 onShow={showRoute.fly}
-                onOpenTours={() => setSection(Section.tours)}
+                onOpenTours={() => {
+                  setToursView(ToursView.tours);
+                  setSection(Section.tours);
+                }}
                 canStartFlights={canStartFlights}
               />
               <SimulatorCard
@@ -317,8 +426,15 @@ export function App() {
           {panel(
             Section.flights,
             <>
-              <LogbookTabs view={logbookView} onView={setLogbookView} />
-              <div id={LogbookPanelId} role="tabpanel">
+              <ViewTabs
+                views={Object.values(LogbookView)}
+                labels={LogbookViewLabels}
+                view={logbookView}
+                onView={setLogbookView}
+                label={t(CommonKey.logbookViews)}
+                panelId={LogbookPageId}
+              />
+              <div id={LogbookPageId} role="tabpanel">
                 {logbookView === LogbookView.flights ? (
                   <>
                     <FlightsCard
@@ -336,18 +452,6 @@ export function App() {
             </>,
           )}
           {panel(
-            Section.ferry,
-            <FerryPlannerCard
-              onShow={showRoute.ferry}
-              profilesVersion={profilesVersion}
-              onOpenProfiles={() => setSection(Section.aircraft)}
-            />,
-          )}
-          {panel(
-            Section.aircraft,
-            <AircraftProfilesCard onChanged={() => setProfilesVersion((version) => version + 1)} />,
-          )}
-          {panel(
             Section.airports,
             <AirportsCard
               status={airportDatabase}
@@ -360,7 +464,31 @@ export function App() {
           )}
           {panel(
             Section.settings,
-            <SettingsPanel health={health} locales={locales} theme={theme} onTheme={setTheme} />,
+            <>
+              <ViewTabs
+                views={Object.values(SettingsView)}
+                labels={SettingsViewLabels}
+                view={settingsView}
+                onView={setSettingsView}
+                label={t(CommonKey.shellSettingsViews)}
+                panelId={SettingsPageId}
+              />
+              <div id={SettingsPageId} role="tabpanel">
+                {settingsView === SettingsView.aircraft ? (
+                  <AircraftProfilesCard
+                    onChanged={() => setProfilesVersion((version) => version + 1)}
+                  />
+                ) : (
+                  <SettingsPanel
+                    view={settingsView}
+                    health={health}
+                    locales={locales}
+                    theme={theme}
+                    onTheme={setTheme}
+                  />
+                )}
+              </div>
+            </>,
           )}
         </aside>
         <PanelResizer width={panelWidth} onWidth={setPanelWidth} />
@@ -380,7 +508,7 @@ export function App() {
               replayPoint={showingFlights ? replayPoint : undefined}
               offRoute={showingFlights ? offRoute : undefined}
               drawing={
-                section === Section.grand
+                section === Section.plan && planMode === PlanMode.grand
                   ? {
                       corners: drawnArea,
                       active: drawingArea,

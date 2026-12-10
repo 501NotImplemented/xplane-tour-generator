@@ -602,7 +602,7 @@
     "plan": "Plan",
     "tours": "Tours",
     "fly": "Fly",
-    "flights": "Flights",
+    "flights": "Logbook",
     "airports": "Airport database",
     "settings": "Settings",
     "simOffline": "X-Plane not connected",
@@ -621,12 +621,19 @@
     "catalog": "Catalog",
     "grand": "Grand tour",
     "series": "Series",
-    "airlines": "Airlines",
+    "airlines": "Airline",
     "statistics": "Statistics",
-    "ferry": "Ferry flight",
+    "ferry": "Ferry",
     "aircraft": "Aircraft profiles",
     "simShortOnline": "X-Plane",
-    "simShortOffline": "No X-Plane"
+    "simShortOffline": "No X-Plane",
+    "planTour": "Tour",
+    "grandTours": "Grand tours",
+    "settingsGeneral": "General",
+    "planModes": "What to plan",
+    "toursViews": "Tours pages",
+    "settingsViews": "Settings pages",
+    "settingsPaths": "Files"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -1176,7 +1183,8 @@
     "kindArea": "Every airport of an area",
     "kindSeries": "Tours from a template",
     "kindSeriesHint": "Many separate tours from one pattern (gravel strips near a base, loops across a country); the ones you keep become the parts of the grand tour, flown in any order. More can be added later.",
-    "listSeries": "From a template"
+    "listSeries": "From a template",
+    "none": "No grand tours yet. Make one in Planning, or import one."
   },
   "series": {
     "title": "Tour series",
