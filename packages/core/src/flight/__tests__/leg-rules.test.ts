@@ -366,6 +366,94 @@ describe('extended leg rules', () => {
   });
 });
 
+describe('IFR route and level in flight', () => {
+  const route = (
+    points: { ident: string; latitude: number; longitude?: number }[],
+    cruiseFeet = 5000,
+  ) => ({
+    cycle: '2612',
+    cruiseFeet,
+    departureRunway: null,
+    sid: null,
+    points: points.map((point) => ({
+      ...point,
+      longitude: point.longitude ?? 8,
+      region: 'ED',
+      kind: 'fix',
+      airway: 'L1',
+    })),
+    star: null,
+    arrivalRunway: null,
+    approach: null,
+    routeString: 'MID1 L1 MID2',
+    distanceNm: 60,
+  });
+  const ifrTour = (ifr: ReturnType<typeof route>, legRules: LegRules | null = null): Tour => {
+    const base = tour(legRules, { flightRules: FlightRules.ifr });
+    return { ...base, legs: [{ ...base.legs[0], ifr } as TourLeg] };
+  };
+
+  it('passes the route points in order and holds the level', () => {
+    const checked = checkExtendedRules(
+      flight(),
+      ifrTour(
+        route([
+          { ident: 'MID1', latitude: 50.3 },
+          { ident: 'MID2', latitude: 50.7 },
+        ]),
+      ),
+      0,
+    );
+    expect(result(checked, ValidationRule.ifrRoute)?.outcome).toBe(RuleOutcome.pass);
+    expect(result(checked, ValidationRule.ifrLevel)).toMatchObject({
+      outcome: RuleOutcome.pass,
+      detail: '5000 ft',
+    });
+  });
+
+  it('names a point missed, where, and a level never held', () => {
+    const checked = checkExtendedRules(
+      flight(),
+      ifrTour(
+        route(
+          [
+            { ident: 'MID1', latitude: 50.3 },
+            { ident: 'FAR1', latitude: 50.5, longitude: 9.5 } as {
+              ident: string;
+              latitude: number;
+            },
+            { ident: 'MID2', latitude: 50.7 },
+          ],
+          9000,
+        ),
+        { routeString: 'MID1 L1 MID2' },
+      ),
+      0,
+    );
+    const missed = result(checked, ValidationRule.ifrRoute);
+    expect(missed?.outcome).toBe(RuleOutcome.fail);
+    expect(missed?.detail).toBe('FAR1');
+    expect(missed?.segment?.toSeconds).toBeGreaterThan(missed?.segment?.fromSeconds ?? 0);
+    // The rule's route is the planned one: checked by its points.
+    expect(result(checked, ValidationRule.routeString)?.outcome).toBe(RuleOutcome.fail);
+    expect(result(checked, ValidationRule.ifrLevel)).toMatchObject({
+      outcome: RuleOutcome.fail,
+      detail: '9000 ft / 5000 ft',
+    });
+  });
+
+  it('checks nothing of the kind on a tour that is not IFR', () => {
+    const base = tour(null);
+    const vfr = {
+      ...base,
+      legs: [{ ...base.legs[0], ifr: route([{ ident: 'MID1', latitude: 50.3 }]) } as TourLeg],
+    };
+    const checked = checkExtendedRules(flight(), vfr, 0);
+    expect(result(checked, ValidationRule.ifrRoute)).toBeUndefined();
+    expect(result(checked, ValidationRule.ifrLevel)).toBeUndefined();
+  });
+});
+
 describe('clear customs at the border', () => {
   const across = (from: string, fromCountry: string, to: string, toCountry: string): Tour => {
     const base = tour(null, { customs: true });

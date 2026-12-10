@@ -591,7 +591,9 @@
     "detailTeleports_other": "{{count}} стрибка позиції",
     "ruleTouchAndGo": "Торкання й зліт (touch-and-go)",
     "ruleLowPass": "Проліт над смугою (low pass)",
-    "ruleCustoms": "Митниця на кордоні"
+    "ruleCustoms": "Митниця на кордоні",
+    "ruleIfrRoute": "Точки IFR-маршруту",
+    "ruleIfrLevel": "Крейсерський ешелон IFR"
   },
   "airlines": {
     "title": "Маршрути авіакомпаній",
