@@ -1147,3 +1147,14 @@ export const SaveFerryInput = PlanFerryInput.extend({
 });
 export type SaveFerryInput = z.output<typeof SaveFerryInput>;
 export type EventIdInput = z.output<typeof EventIdInput>;
+
+/** Badge levels told in one call at most. */
+const MaxBadgeKeys = 500;
+/** Badge levels the pilot has been told about, "grass-roots:2". */
+export const MarkBadgesSeenInput = z.object({
+  keys: z
+    .array(z.string().regex(/^[a-z0-9-]{1,40}:\d{1,2}$/))
+    .max(MaxBadgeKeys)
+    .describe('Badge levels seen, "id:level"'),
+});
+export type MarkBadgesSeenInput = z.infer<typeof MarkBadgesSeenInput>;

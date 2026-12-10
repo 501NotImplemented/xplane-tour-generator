@@ -83,6 +83,15 @@ import {
   splitAtAirports,
   AirportMatchRadiusNm,
   greatCircleDistanceNm,
+  badgeLevelKey,
+  factsOfFlight,
+  factsOfLogbook,
+  pilotBadges,
+  type BadgeItem,
+  type BadgeState,
+  type FlightFacts,
+  type FlightRecord,
+  type FlightSummary,
   seedFromText,
   surpriseRoutes,
   type SurpriseRequest,
@@ -183,6 +192,7 @@ import {
 import type { AirportSource } from './airport-source';
 import type { AircraftProfileLibrary } from './aircraft-profile-library';
 import type { AwardLibrary } from './award-library';
+import type { BadgeStore } from './badge-store';
 import {
   TimetableLimit,
   type ImportTimetableInput,
@@ -192,6 +202,7 @@ import type {
   ImportLnmPerfInput,
   SaveAircraftProfileInput,
   AircraftProfileIdInput,
+  MarkBadgesSeenInput,
 } from './api-inputs';
 import type { MetarAirport } from './metar';
 import type { ImportPlanFolderInput, PreviewPlanFolderInput } from './api-inputs';
@@ -350,6 +361,12 @@ export interface TourApiOptions {
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
   /** The pilot's statistics from the logbook and the recorder; absent: not offered. */
   readonly pilotStatistics?: () => Promise<PilotStatistics>;
+  /** Where the badges keep what they learned; absent: no badges. */
+  readonly badges?: BadgeStore;
+  /** The pilot's history for the badges: logbook lines, recorded flights, and a flight's record. */
+  readonly flightHistory?: () => Promise<FlightHistory>;
+  /** The pilot's time zone for the badges' real-world days; absent: this computer's. */
+  readonly timeZone?: string;
   /**
    * The app's texts, for the briefing a saved ferry tour keeps in each
    * language; absent: the tour is saved without one.
@@ -609,6 +626,26 @@ const NoteAirportNm = 30;
 /** What a field's ident looks like: ICAO, FAA and X-Plane's own codes. */
 const AirportCode = /^[A-Z0-9]{2,8}$/u;
 
+/** The pilot's history, as the badges read it. */
+export interface FlightHistory {
+  readonly entries: readonly LogbookEntry[];
+  readonly flights: readonly FlightSummary[];
+  readonly record: (id: string) => Promise<FlightRecord | undefined>;
+}
+
+export interface BadgesResult {
+  /** Every badge but the hidden ones not earned yet. */
+  readonly badges: readonly BadgeState[];
+  /** Hidden badges still to find. */
+  readonly hiddenLeft: number;
+  /** Levels reached that the pilot has not been told about. */
+  readonly fresh: readonly { readonly id: string; readonly level: number }[];
+  /** The first look only: how many badges the history had already earned. */
+  readonly alreadyHad: number | null;
+}
+
+const IsoDayLength = 'YYYY-MM-DD'.length;
+
 export class TourApi {
   private readonly now: () => Date;
 
@@ -718,20 +755,140 @@ export class TourApi {
     if (this.options.awards === undefined) {
       throw new ApiError(ApiErrorCode.noTourStore, 'Awards are not available here.');
     }
-    const finished = await this.library().list({ status: TourStatus.completed });
-    const tours: Tour[] = [];
-    for (const summary of finished.tours) {
-      const tour = await this.library().get(summary.id);
-      if (tour !== undefined) tours.push(tour);
-    }
     return {
-      awards: await this.keepAwards(tours),
+      awards: await this.keepAwards(await this.finishedTours()),
       provenance: {
         kind: ProvenanceKind.sourced,
         sources: ["the tours' progress (legs flown, recorded or from a logbook)"],
         at: this.now().toISOString(),
       },
     };
+  }
+
+  private async finishedTours(): Promise<Tour[]> {
+    const finished = await this.library().list({ status: TourStatus.completed });
+    const tours: Tour[] = [];
+    for (const summary of finished.tours) {
+      const tour = await this.library().get(summary.id);
+      if (tour !== undefined) tours.push(tour);
+    }
+    return tours;
+  }
+
+  private badgesRead: Promise<unknown> = Promise.resolve();
+
+  /**
+   * The pilot's badges (awards slice 3): every badge earned and those still
+   * to earn (hidden ones only once earned), and the levels reached since
+   * the pilot last looked. The first look takes every badge already earned
+   * as told, and says how many there are.
+   */
+  listBadges(): Promise<BadgesResult & WithProvenance> {
+    const next = this.badgesRead.then(() => this.workOutBadges());
+    this.badgesRead = next.catch(() => undefined);
+    return next;
+  }
+
+  private async workOutBadges(): Promise<BadgesResult & WithProvenance> {
+    const store = this.options.badges;
+    const history = this.options.flightHistory;
+    if (store === undefined || history === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Badges are not available here.');
+    }
+    const [records, past] = await Promise.all([store.read(), history()]);
+    const known: Record<string, FlightFacts | null> = { ...records.flights };
+    let learned = false;
+    const recorded: FlightFacts[] = [];
+    for (const summary of past.flights) {
+      let facts = known[summary.id];
+      if (facts === undefined) {
+        const record = await past.record(summary.id);
+        if (record === undefined) continue;
+        facts = factsOfFlight(record, this.options.timeZone) ?? null;
+        known[summary.id] = facts;
+        learned = true;
+      }
+      if (facts !== null) recorded.push(facts);
+    }
+    // A logbook line of a recorded flight (same day and airports) is the same flight.
+    const flownDay = new Set(
+      recorded.map((facts) => `${facts.at.slice(0, IsoDayLength)} ${facts.from} ${facts.to ?? ''}`),
+    );
+    // Each airport is looked up once: every badge asks about the same few.
+    const looked = new Map<string, AirportDetail | undefined>();
+    const airport = (ident: string): AirportDetail | undefined => {
+      if (!looked.has(ident)) looked.set(ident, this.options.airports.airport(ident));
+      return looked.get(ident);
+    };
+    const logged = past.entries
+      .map((entry) => {
+        const from = airport(entry.from.trim().toUpperCase());
+        const to = airport(entry.to.trim().toUpperCase());
+        const distance =
+          from === undefined || to === undefined || from.ident === to.ident
+            ? 0
+            : greatCircleDistanceNm(from, to);
+        return factsOfLogbook(entry, distance);
+      })
+      .filter(
+        (facts) =>
+          !flownDay.has(`${facts.at.slice(0, IsoDayLength)} ${facts.from} ${facts.to ?? ''}`),
+      );
+    const awards =
+      this.options.awards === undefined ? [] : await this.keepAwards(await this.finishedTours());
+    const items: BadgeItem[] = [
+      ...recorded.map((facts) => ({ kind: 'flight' as const, facts })),
+      ...logged.map((facts) => ({ kind: 'flight' as const, facts })),
+      ...awards.map((award) => ({ kind: 'award' as const, at: award.completedAt })),
+    ];
+    const states = pilotBadges(items, { airport });
+    const reached = states.flatMap((state) =>
+      state.earned.map((level) => ({ id: state.id, level: level.level })),
+    );
+    const firstLook = records.seen === null;
+    const told = new Set(records.seen ?? []);
+    const fresh = firstLook
+      ? []
+      : reached.filter((level) => !told.has(badgeLevelKey(level.id, level.level)));
+    if (learned || firstLook) {
+      await store.write({
+        seen: firstLook
+          ? reached.map((level) => badgeLevelKey(level.id, level.level))
+          : (records.seen ?? []),
+        flights: known,
+      });
+    }
+    return {
+      badges: states.filter((state) => !state.hidden || state.level > 0),
+      hiddenLeft: states.filter((state) => state.hidden && state.level === 0).length,
+      fresh,
+      alreadyHad: firstLook ? states.filter((state) => state.level > 0).length : null,
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: [
+          'flights recorded by the application',
+          "X-Plane's and Little Navmap's logbooks",
+          'finished tours',
+        ],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /** The pilot has seen these badge levels ("grass-roots:2"): no toast for them again. */
+  async markBadgesSeen(input: MarkBadgesSeenInput): Promise<{ seen: number }> {
+    const store = this.options.badges;
+    if (store === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Badges are not available here.');
+    }
+    const next = this.badgesRead.then(async () => {
+      const records = await store.read();
+      const seen = [...new Set([...(records.seen ?? []), ...input.keys])];
+      await store.write({ seen, flights: records.flights });
+      return { seen: seen.length };
+    });
+    this.badgesRead = next.catch(() => undefined);
+    return next;
   }
 
   private awardsWritten: Promise<unknown> = Promise.resolve();

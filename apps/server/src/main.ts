@@ -42,6 +42,7 @@ import {
   EventLibrary,
   AircraftProfileLibrary,
   AwardLibrary,
+  BadgeStore,
   TimetableLibrary,
   AirlineData,
   TourLibrary,
@@ -458,6 +459,7 @@ async function main(): Promise<void> {
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
     awards: new AwardLibrary(directories.data),
+    badges: new BadgeStore(directories.data),
     aircraftProfiles: new AircraftProfileLibrary(
       directories.data,
       () => settings.paths.aircraftProfiles,

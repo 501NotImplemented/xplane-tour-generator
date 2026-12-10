@@ -50,6 +50,7 @@ import {
   SaveFerryInput,
   ImportLnmPerfInput,
   AircraftProfileIdInput,
+  MarkBadgesSeenInput,
   ImportTimetableInput,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
@@ -392,6 +393,15 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   // Aircraft performance profiles for ferry flights (Phase 9).
   app.get(ApiPath.aircraftProfiles, async () => api.listAircraftProfiles());
   app.get(ApiPath.awards, async () => api.listAwards());
+  app.get(ApiPath.badges, async () => api.listBadges());
+  app.post(
+    ApiPath.badgesSeen,
+    handle(
+      MarkBadgesSeenInput,
+      (request) => request.body,
+      (input) => api.markBadgesSeen(input),
+    ),
+  );
   app.get(
     ApiPath.aircraftProfileTourFit,
     handle(
