@@ -1509,5 +1509,9 @@
     "profilesMissing": "There is no such folder.",
     "save": "Save paths",
     "failed": "Could not save the paths."
+  },
+  "logbook": {
+    "views": "Logbook pages",
+    "flights": "Flights"
   }
 }
