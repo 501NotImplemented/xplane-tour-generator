@@ -35,6 +35,10 @@ section becomes the notes of the GitHub release.
   takes no fly-in aircraft. SleapKosh and Blakesburg get their 2027
   dates from the organisers' pages.
 
+### Fixed
+
+- A tour photo is looked for again later when Wikimedia is busy or offline, instead of an error.
+
 ## 0.5.0
 
 ### Added

@@ -3514,7 +3514,15 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     }));
     // Looking again means another photo than the one shown.
     const avoid = input.again === true && tour.picture ? [tour.picture.title] : [];
-    const picture = (await find(places, avoid)) ?? tour.picture ?? null;
+    let found: TourPicture | null;
+    try {
+      found = await find(places, avoid);
+    } catch {
+      // Wikimedia busy (429) or offline: not "no photo", so nothing is
+      // saved and the next look asks again.
+      return { tour };
+    }
+    const picture = found ?? tour.picture ?? null;
     const updated: Tour = { ...tour, picture };
     await this.library().update(updated);
     return { tour: updated };
