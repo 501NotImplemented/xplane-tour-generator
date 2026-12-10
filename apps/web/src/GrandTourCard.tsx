@@ -18,6 +18,7 @@ import {
 } from '@xtour/core';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { useCountryOptions } from './AirportFilters';
+import { AirportPicker } from './AirportPicker';
 import {
   api,
   coverUrl,
@@ -460,12 +461,11 @@ export function GrandTourCard({
                 />
                 <label title={t(CommonKey.grandStartHint)}>
                   {t(CommonKey.grandStart)}{' '}
-                  <input
+                  <AirportPicker
                     required
-                    className="ident"
                     value={form.start}
                     placeholder="UKLL"
-                    onChange={(event) => update({ start: event.target.value })}
+                    onChange={(start) => update({ start })}
                   />
                 </label>
                 <label>

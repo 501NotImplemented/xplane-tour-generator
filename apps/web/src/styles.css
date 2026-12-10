@@ -2553,3 +2553,71 @@ dialog.fly-leg label:not(.choice) {
   color: var(--ink-soft);
   font-size: 0.9em;
 }
+
+/* An airport field with the airports found under it. */
+.airport-picker {
+  position: relative;
+  display: inline-block;
+}
+
+.airport-picker-list {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 2px);
+  left: 0;
+  width: max-content;
+  min-width: 100%;
+  max-width: 26em;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 18%);
+}
+
+.airport-picker-list > li {
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.airport-picker-list > li > code {
+  margin-right: 6px;
+}
+
+.airport-picker-list > li:hover,
+.airport-picker-list > li[aria-selected='true'] {
+  background: var(--inset);
+}
+
+/* The planning form's less used fields, folded. */
+.generator-more {
+  grid-column: 1 / -1;
+}
+
+.generator-more[open] {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+  align-items: end;
+}
+
+.generator-more > summary {
+  grid-column: 1 / -1;
+  cursor: pointer;
+  color: var(--ink-soft);
+}
+
+.generator-form .airport-picker {
+  display: block;
+}
+
+.generator-form .airport-picker > input {
+  width: 100%;
+  box-sizing: border-box;
+}
