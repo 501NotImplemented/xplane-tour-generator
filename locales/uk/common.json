@@ -252,6 +252,7 @@
     "simulationOnly": "Лише для симулятора: реальний повітряний простір закрито для цивільних польотів.",
     "warningDark": "Етап {{leg}} виходить за межі світлого часу доби (цивільні сутінки)",
     "warningMilitary": "{{ident}} — військовий аеродром",
+    "warningNotInXPlane": "{{ident}} — аеродрому немає в X-Plane: додайте його сценарій, а тоді летіть етап",
     "warningRunway": "{{ident}}: {{aircraft}} (Little Navmap) потребує: {{need}}; {{have}}",
     "runwayNeedLength": "{{type}} від {{feet}} ft ({{meters}} м)",
     "runwayHave": "тут найдовша така — {{feet}} ft ({{meters}} м)",

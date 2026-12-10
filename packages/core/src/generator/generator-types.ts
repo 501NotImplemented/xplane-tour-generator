@@ -47,6 +47,11 @@ export interface GeneratorAirport {
   readonly elevationFeet?: number;
   /** Land and water runways and helipads. */
   readonly runways: readonly GeneratorRunway[];
+  /**
+   * Not in X-Plane's airports: a field a plan flies to that X-Plane does
+   * not have (yet), placed where the plan puts it. No runways are known.
+   */
+  readonly notInXPlane?: boolean;
 }
 
 export interface GeneratorRequest {
@@ -143,6 +148,8 @@ export const WarningCode = {
   legTooShort: 'leg-too-short',
   /** A stop in a country whose airspace is closed to civil flights: fly it in the simulator only. */
   simulationOnly: 'simulation-only',
+  /** A stop X-Plane does not have: its scenery has to be added before it is flown. */
+  notInXPlane: 'not-in-xplane',
   /** Clear customs: a border leg's airport (`ident`) is not an airport of entry. */
   customsMissing: 'customs-missing',
   /** Clear customs: a border leg's country (`ident`) has no list of airports of entry. */

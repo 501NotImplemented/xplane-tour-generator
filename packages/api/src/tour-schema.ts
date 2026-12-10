@@ -191,6 +191,7 @@ const Stop = z.object({
   role: z.enum(enumValues(StopRole)),
   origin: z.enum(enumValues(StopOrigin)),
   classification: Text(Bound.classification).nullable(),
+  notInXPlane: z.literal(true).exactOptional(),
 });
 
 const Warning = z.object({

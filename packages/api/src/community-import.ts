@@ -11,9 +11,15 @@
  *    more than one format (an MSFS `.pln` and its Little Navmap copy) counts
  *    once; the original MSFS plan is kept.
  * 2. Files are flown in the order of their names (`2` before `10`). A file
- *    that stops at airports on its way is cut there, one leg each.
+ *    that stops at airports on its way is cut there, one leg each, unless
+ *    it is one of several and its name says where it starts and ends
+ *    ("VFR North Coates (EG0E) to Seething (EGSJ)"): then the airports on
+ *    its way are what the pilot flies over.
  * 3. A file that flies the whole route the other files fly leg by leg is
  *    left out.
+ * 3a. Folders of one plan each that join up into one route, each ending
+ *    where the next starts ("Etappe 1…",
+ *    "Etappe 2…") are the stages of one tour, flown as one set.
  * 4. Folders that fly the same airports in the same order (versions for
  *    MSFS 2020 and 2024) count once.
  * 5. A set whose legs do not join up (one ends where the next does not
@@ -192,6 +198,32 @@ function inFlyingOrder(
   return left.size === 0 ? chain : [...files];
 }
 
+const AlphaNumeric = /[A-Z0-9]/;
+
+/** Whether a file's name has the ident as a word of its own ("…(EGSJ)", "EGSJ-EGSQ"). */
+function namesIdent(path: string, ident: string): boolean {
+  const name = path.slice(path.lastIndexOf('/') + 1).toUpperCase();
+  const wanted = ident.toUpperCase();
+  if (wanted === '') return false;
+  for (let at = name.indexOf(wanted); at >= 0; at = name.indexOf(wanted, at + 1)) {
+    const before = name[at - 1] ?? ' ';
+    const after = name[at + wanted.length] ?? ' ';
+    if (!AlphaNumeric.test(before) && !AlphaNumeric.test(after)) return true;
+  }
+  return false;
+}
+
+/** A file named after its two ends: one flight, whatever airports lie on its way. */
+function namedFlight(file: CommunityPlanFile): boolean {
+  const from = file.plan.departure.ident;
+  const to = file.plan.destination.ident;
+  return (
+    from.toUpperCase() !== to.toUpperCase() &&
+    namesIdent(file.path, from) &&
+    namesIdent(file.path, to)
+  );
+}
+
 /** One folder's files: one format per plan, the whole-route file out, cut at airports. */
 function folderSet(folder: string, files: readonly CommunityPlanFile[]): PlanSet {
   const skipped: string[] = [];
@@ -212,10 +244,14 @@ function folderSet(folder: string, files: readonly CommunityPlanFile[]): PlanSet
   // The whole route next to its legs ("WT Total", "Full route", "FULL Rhine
   // Tour"): longer than any other file, and its legs flown by the others.
   // The legs are kept; they carry the author's points for each flight.
+  const several = ordered.length > 1;
   const split = new Map(
     ordered.map((file) => [
       file,
-      splitAtAirports(file.plan).map((plan) => ({ file: file.path, plan })),
+      (several && namedFlight(file) ? [file.plan] : splitAtAirports(file.plan)).map((plan) => ({
+        file: file.path,
+        plan,
+      })),
     ]),
   );
   const wholes = ordered.filter((file) => {
@@ -263,6 +299,38 @@ function folderSet(folder: string, files: readonly CommunityPlanFile[]): PlanSet
   return { folder, kind, legs, skipped, breaks };
 }
 
+const parentOf = folderOf;
+
+/** How many plans a folder holds, a plan saved in several formats counted once. */
+const planCount = (files: readonly CommunityPlanFile[]): number =>
+  new Set(files.map((file) => stemOf(file.path).toLowerCase())).size;
+
+/**
+ * Folders of one plan each under the same folder, joined into one set when
+ * they make a tour together (rule 3a); the folders each set is made of.
+ */
+function stageSets(
+  byFolder: ReadonlyMap<string, readonly CommunityPlanFile[]>,
+): { readonly set: PlanSet; readonly folders: readonly string[] }[] {
+  const byParent = new Map<string, string[]>();
+  for (const [folder, files] of byFolder) {
+    if (folder === '' || planCount(files) !== 1) continue;
+    const parent = parentOf(folder);
+    if (byFolder.has(parent)) continue;
+    byParent.set(parent, [...(byParent.get(parent) ?? []), folder]);
+  }
+  const sets: { readonly set: PlanSet; readonly folders: readonly string[] }[] = [];
+  for (const [parent, folders] of byParent) {
+    if (folders.length < CommunityImport.minLegs) continue;
+    const files = folders.flatMap((folder) => byFolder.get(folder) ?? []);
+    const set = folderSet(parent, files);
+    // Every stage starting where the one before ended: tours side by side
+    // that happen to share an airport stay apart.
+    if (set.kind === PlanSetKind.tour && set.breaks === 0) sets.push({ set, folders });
+  }
+  return sets;
+}
+
 /** What in a downloaded tour's folder is a tour (the rules at the top). */
 export function choosePlanSets(files: readonly CommunityPlanFile[]): PlanSet[] {
   const byFolder = new Map<string, CommunityPlanFile[]>();
@@ -270,9 +338,15 @@ export function choosePlanSets(files: readonly CommunityPlanFile[]): PlanSet[] {
     const folder = folderOf(file.path);
     byFolder.set(folder, [...(byFolder.get(folder) ?? []), file]);
   }
-  const sets = [...byFolder.entries()]
-    .sort(([a], [b]) => naturalOrder.compare(a, b))
-    .map(([folder, inFolder]) => folderSet(folder, inFolder));
+  const stages = stageSets(byFolder);
+  const staged = new Set(stages.flatMap((stage) => stage.folders));
+  const sets = stages.map((stage) => stage.set);
+  sets.push(
+    ...[...byFolder.entries()]
+      .filter(([folder]) => !staged.has(folder))
+      .map(([folder, inFolder]) => folderSet(folder, inFolder)),
+  );
+  sets.sort((a, b) => naturalOrder.compare(a.folder, b.folder));
   // Folders with the same route (MSFS 2020 and 2024 versions, a plan in
   // two formats): the first one is kept.
   const kept: PlanSet[] = [];

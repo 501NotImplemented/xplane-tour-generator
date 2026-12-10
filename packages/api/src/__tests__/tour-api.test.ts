@@ -813,20 +813,47 @@ describe('tour API', () => {
         plans: [{ name: 'odd.lnmpln', text: '<gpx/>' }],
       }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badPlan, message: /^odd\.lnmpln: / });
-    await expect(
-      api.importLnmpln({
-        aircraftClass: AircraftClassId.lightPiston,
-        plans: [
-          {
-            name: 'x.lnmpln',
-            text: planText('VFR', [
-              point('G55', 'AIRPORT', 49.5, 30),
-              point('ZZZZ', 'AIRPORT', 1, 1),
-            ]),
-          },
-        ],
-      }),
-    ).rejects.toMatchObject({ code: ApiErrorCode.notFound });
+  });
+
+  it('keeps a field X-Plane does not have where the plan puts it, with a warning', async () => {
+    const { api } = await withLibrary();
+    const point = (ident: string, lat: number, lon: number) =>
+      `<Waypoint><Name>Strip ${ident}</Name><Ident>${ident}</Ident><Type>AIRPORT</Type>` +
+      `<Pos Lon="${lon}" Lat="${lat}" Alt="0"/></Waypoint>`;
+    const planText = (points: readonly string[]) =>
+      `<LittleNavmap><Flightplan><Header><FlightplanType>VFR</FlightplanType>` +
+      `<CruisingAlt>4500</CruisingAlt></Header><Waypoints>${points.join('')}</Waypoints>` +
+      `</Flightplan></LittleNavmap>`;
+    // ZZZZ is nowhere in X-Plane; X-Plane's G56 lies 40 NM from where the plan's G56 is.
+    const { tour } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [
+        { name: 'a.lnmpln', text: planText([point('G55', 49.5, 30), point('ZZZZ', 49.75, 30.3)]) },
+        {
+          name: 'b.lnmpln',
+          text: planText([point('ZZZZ', 49.75, 30.3), point('G56', 48.8, 30.6)]),
+        },
+      ],
+    });
+    expect(tour.stops.map((stop) => [stop.ident, stop.notInXPlane ?? false])).toEqual([
+      ['G55', false],
+      ['ZZZZ', true],
+      ['G56', true],
+    ]);
+    expect(tour.stops[1]).toMatchObject({ name: 'Strip ZZZZ', latitude: 49.75, longitude: 30.3 });
+    expect(tour.stops[2]).toMatchObject({ latitude: 48.8, longitude: 30.6 });
+    const missing = (warnings: readonly { code: string; ident?: string }[]) =>
+      warnings.filter((warning) => warning.code === 'not-in-xplane').map((w) => w.ident);
+    expect(missing(tour.warnings)).toEqual(['ZZZZ', 'G56']);
+
+    // An edit routes the tour again: the fields stay where they were.
+    const { tour: edited } = await api.editTour({
+      id: tour.id,
+      edits: [{ kind: 'add', index: 3, ident: 'G66' }],
+    });
+    expect(edited.stops.map((stop) => stop.ident)).toEqual(['G55', 'ZZZZ', 'G56', 'G66']);
+    expect(edited.stops[2]).toMatchObject({ latitude: 48.8, notInXPlane: true });
+    expect(missing(edited.warnings)).toEqual(['ZZZZ', 'G56']);
   });
 
   it('makes a tour from X-Plane FMS and GPX files, finding GPX ends by position', async () => {

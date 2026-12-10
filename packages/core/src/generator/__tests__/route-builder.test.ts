@@ -103,6 +103,14 @@ describe('route builder', () => {
     });
   });
 
+  it('names a field X-Plane does not have, and nothing else about it', () => {
+    const missing = field('M', 49.3, 30, { notInXPlane: true, runways: [], closed: true });
+    const warnings = buildRoute([a, missing, b], context).warnings.filter(
+      (warning) => warning.ident === 'M',
+    );
+    expect(warnings).toEqual([{ code: WarningCode.notInXPlane, ident: 'M' }]);
+  });
+
   it('marks a route through closed airspace as simulation-only, first and once', () => {
     expect(codes([a, b, a])[0]).toEqual({ code: WarningCode.simulationOnly, ident: 'UA' });
     expect(codes([a, b, a]).filter((w) => w.code === WarningCode.simulationOnly)).toHaveLength(1);

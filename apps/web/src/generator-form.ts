@@ -340,6 +340,8 @@ export function warningText(warning: RouteWarning, t: TFunction): string {
       return t(CommonKey.generatorWarningDark, { leg });
     case WarningCode.militaryAirport:
       return t(CommonKey.generatorWarningMilitary, { ident: warning.ident });
+    case WarningCode.notInXPlane:
+      return t(CommonKey.generatorWarningNotInXPlane, { ident: warning.ident });
     case WarningCode.unsuitableAirport:
       return warning.aircraftName === undefined
         ? t(CommonKey.generatorWarningUnsuitable, { ident: warning.ident })

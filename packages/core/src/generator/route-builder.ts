@@ -254,6 +254,11 @@ export function buildRoute(
       : [],
   );
   for (const airport of unique) {
+    if (airport.notInXPlane === true) {
+      // Nothing else is known of it: its runways come with its scenery.
+      warnings.push({ code: WarningCode.notInXPlane, ident: airport.ident });
+      continue;
+    }
     if (
       context.avoidHubs &&
       isHub(airport) &&
