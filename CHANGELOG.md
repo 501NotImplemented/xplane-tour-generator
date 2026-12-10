@@ -6,6 +6,13 @@ section becomes the notes of the GitHub release.
 
 ## 0.6.0
 
+### Added
+
+- IFR routes "By today's wind": each airport's latest METAR picks the
+  runways the wind blows down, and the SID, STAR and approach follow
+  them; the leg says which reports were used. Also `byWind` of the MCP
+  tool `plan_ifr_routes`.
+
 ## 0.5.0
 
 ### Added

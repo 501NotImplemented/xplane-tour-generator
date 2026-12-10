@@ -287,6 +287,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.ferryText === undefined ? {} : { ferryText: services.ferryText }),
     ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
+    ...(services.metars === undefined ? {} : { metars: services.metars }),
     ...(services.flights === undefined
       ? {}
       : {

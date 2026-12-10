@@ -150,6 +150,12 @@ const IfrRoute = z.object({
     .nullable(),
   routeString: Text(Bound.routeString),
   distanceNm: Distance,
+  wind: z
+    .object({
+      departure: Text(Bound.routeString).nullable(),
+      arrival: Text(Bound.routeString).nullable(),
+    })
+    .exactOptional(),
 });
 
 const Leg = z.object({

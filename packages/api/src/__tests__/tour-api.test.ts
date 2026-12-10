@@ -1716,6 +1716,32 @@ describe('IFR routes', () => {
     });
   });
 
+  it("plans IFR routes by the airports' METAR wind when asked", async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    await library.create(sampleTour());
+    let asked = 0;
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      navdata: testNavdata(),
+      metars: async () => {
+        asked += 1;
+        return {};
+      },
+    });
+    const { tour } = await api.planIfrRoutes({ id: sampleTour().id, byWind: true });
+    expect(asked).toBe(1);
+    // No report for these airports: the route says so, runways by the shortest way.
+    expect(tour.legs[0]?.ifr?.wind).toEqual({ departure: null, arrival: null });
+    const plain = await api.planIfrRoutes({ id: sampleTour().id });
+    expect(plain.tour.legs[0]?.ifr).not.toHaveProperty('wind');
+    const offline = new TourApi({ airports: source, tours: library, navdata: testNavdata() });
+    await expect(offline.planIfrRoutes({ id: tour.id, byWind: true })).rejects.toBeInstanceOf(
+      ApiError,
+    );
+  });
+
   it('keeps the route of a leg whose airports stay when the tour is worked out again', async () => {
     const { api, library } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);

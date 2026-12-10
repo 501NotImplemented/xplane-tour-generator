@@ -1356,6 +1356,25 @@ function TourEditor({
                       >
                         {t(hasIfr ? CommonKey.ifrReplan : CommonKey.ifrPlan)}
                       </button>{' '}
+                      <button
+                        type="button"
+                        disabled={busy}
+                        title={t(CommonKey.ifrPlanByWindHint)}
+                        onClick={() =>
+                          void run(async () => {
+                            const planned = await api.planIfrRoutes(tour.id, true);
+                            onChanged(planned);
+                            onMessage({
+                              text: t(CommonKey.ifrPlanned, {
+                                count: planned.legs.length,
+                                cycle: planned.legs[0]?.ifr?.cycle ?? '?',
+                              }),
+                            });
+                          })
+                        }
+                      >
+                        {t(CommonKey.ifrPlanByWind)}
+                      </button>{' '}
                       {hasIfr && (
                         <>
                           <button

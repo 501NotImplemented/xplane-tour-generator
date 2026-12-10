@@ -27,6 +27,7 @@ import {
   candidateWeather,
   type CandidateWeather,
   type PilotStatistics,
+  type MetarReports,
   type TafReports,
   WarningCode,
   FerryBriefingKey,
@@ -340,6 +341,8 @@ export interface TourApiOptions {
   readonly timetables?: TimetableLibrary;
   /** TAFs for airports (aviationweather.gov); absent: no weather check. */
   readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
+  /** The latest METARs (online, asked only on request): IFR runways by the wind. */
+  readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
   /** The pilot's statistics from the logbook and the recorder; absent: not offered. */
   readonly pilotStatistics?: () => Promise<PilotStatistics>;
   /**
@@ -948,10 +951,20 @@ export class TourApi {
     if (missing !== undefined) {
       throw new ApiError(ApiErrorCode.badEdit, `the tour has no leg ${missing + 1}`);
     }
+    let metars: MetarReports | undefined;
+    if (input.byWind === true) {
+      if (this.options.metars === undefined) {
+        throw new ApiError(ApiErrorCode.noTourStore, 'METARs are not available here.');
+      }
+      const airports = [...new Set(original.stops.map((stop) => stop.ident))]
+        .map((ident) => this.options.airports.airport(ident))
+        .filter((airport) => airport !== undefined);
+      metars = await this.options.metars(airports);
+    }
     const routed =
       this.options.navdata === undefined
         ? undefined
-        : await withIfrRoutes(original, this.options.navdata, input.legs);
+        : await withIfrRoutes(original, this.options.navdata, input.legs, metars);
     if (routed === undefined) {
       throw new ApiError(
         ApiErrorCode.noNavdata,

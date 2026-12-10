@@ -1302,7 +1302,11 @@
     "noApproach": "no approach procedure",
     "distance": "{{nm}} NM along the route",
     "cycle": "Data: AIRAC {{cycle}} from X-Plane",
-    "direct": "direct (DCT)"
+    "direct": "direct (DCT)",
+    "planByWind": "By today's wind",
+    "planByWindHint": "Plans the IFR routes with the runways the wind of each airport's latest METAR favours (online). For a leg flown soon: the wind changes.",
+    "byWind": "Runways by the wind of {{reports}}.",
+    "noWind": "No METAR with a wind near these airports: the runways are the shortest way’s."
   },
   "companion": {
     "title": "Tour companion",

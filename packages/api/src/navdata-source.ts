@@ -5,7 +5,11 @@
 import {
   AircraftClasses,
   ifrCruiseFeet,
+  metarWind,
   planIfrRoute,
+  runwaysIntoWind,
+  type MetarReports,
+  type MetarReport,
   type AirportProcedures,
   type GeneratorAirport,
   type NavDatabase,
@@ -34,6 +38,7 @@ export async function withIfrRoutes(
   tour: Tour,
   navdata: NavdataSource,
   legs?: readonly number[],
+  metars?: MetarReports,
 ): Promise<Tour | undefined> {
   const db = await navdata.database();
   if (db === undefined) return undefined;
@@ -50,14 +55,48 @@ export async function withIfrRoutes(
       from.elevationFeet,
       to.elevationFeet,
     ]);
+    const fromProcedures = await navdata.procedures(from.ident);
+    const toProcedures = await navdata.procedures(to.ident);
+    const departure = windRunways(fromProcedures, metars?.[from.ident]);
+    const arrival = windRunways(toProcedures, metars?.[to.ident]);
     const route = planIfrRoute(db, {
-      from: { ...from, procedures: await navdata.procedures(from.ident) },
-      to: { ...to, procedures: await navdata.procedures(to.ident) },
+      from: { ...from, procedures: fromProcedures },
+      to: { ...to, procedures: toProcedures },
       cruiseFeet,
+      ...(departure === undefined ? {} : { departureRunways: departure.runways }),
+      ...(arrival === undefined ? {} : { arrivalRunways: arrival.runways }),
     });
-    routed.push({ ...leg, ifr: route });
+    routed.push({
+      ...leg,
+      ifr:
+        metars === undefined
+          ? route
+          : {
+              ...route,
+              wind: { departure: departure?.report ?? null, arrival: arrival?.report ?? null },
+            },
+    });
   }
   return { ...tour, legs: routed };
+}
+
+/**
+ * The runways a METAR's wind favours at an airport, and the report's
+ * station, time and wind ("EPWA 101230Z 29008KT"); undefined without a
+ * report or a wind.
+ */
+function windRunways(
+  procedures: AirportProcedures | null,
+  report: MetarReport | null | undefined,
+): { runways: string[]; report: string } | undefined {
+  if (report === null || report === undefined || procedures === null) return undefined;
+  const wind = metarWind(report.raw);
+  if (wind === undefined) return undefined;
+  const time = /\b\d{6}Z\b/.exec(report.raw)?.[0];
+  return {
+    runways: runwaysIntoWind(procedures.runways, wind),
+    report: [report.station, time, wind.text].filter((part) => part !== undefined).join(' '),
+  };
 }
 
 /** The tour without IFR routes. */
