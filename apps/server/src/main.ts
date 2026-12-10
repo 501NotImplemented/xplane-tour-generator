@@ -616,10 +616,11 @@ async function main(): Promise<void> {
     if (stopping) return;
     stopping = true;
     logger.info({ reason }, 'stopping');
-    tray.stop();
     clearInterval(logbookTimer);
+    // The flight in progress is ended and saved first: ending it updates the tray.
     flightService.connectionLost();
     await flightService.settled();
+    tray.stop();
     await pluginLink.close();
     await companionServer.stop().catch(() => undefined);
     await server.close();
