@@ -12,6 +12,11 @@ section becomes the notes of the GitHub release.
   runways the wind blows down, and the SID, STAR and approach follow
   them; the leg says which reports were used. Also `byWind` of the MCP
   tool `plan_ifr_routes`.
+- Flights of an IFR tour are checked against the planned route: the
+  airway points passed in order (within 5 NM; a missed one is named and
+  marked on the flight map) and the cruise level reached and held for
+  two minutes. A leg's route rule equal to the planned route is checked
+  the same way instead of "not verifiable".
 
 ## 0.5.0
 

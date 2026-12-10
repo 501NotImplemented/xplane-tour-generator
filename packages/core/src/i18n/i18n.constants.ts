@@ -1543,6 +1543,8 @@ export const CommonKey = {
   ifrPlanByWindHint: 'ifr.planByWindHint',
   ifrByWind: 'ifr.byWind',
   ifrNoWind: 'ifr.noWind',
+  flightsRuleIfrRoute: 'flights.ruleIfrRoute',
+  flightsRuleIfrLevel: 'flights.ruleIfrLevel',
 } as const;
 export type CommonKey = (typeof CommonKey)[keyof typeof CommonKey];
 

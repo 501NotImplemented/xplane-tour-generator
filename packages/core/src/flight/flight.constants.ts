@@ -127,6 +127,10 @@ export const ValidationRule = {
   allowedAircraft: 'allowed-aircraft',
   /** Clear customs: a border leg leaves from and lands at an airport of entry. */
   customs: 'customs',
+  /** An IFR tour's leg with a planned route: its airway points passed in order. */
+  ifrRoute: 'ifr-route',
+  /** An IFR tour's leg with a planned route: its cruise level reached and held. */
+  ifrLevel: 'ifr-level',
 } as const;
 export type ValidationRule = (typeof ValidationRule)[keyof typeof ValidationRule];
 
@@ -136,6 +140,12 @@ export const RuleLimit = {
   cruiseExcludeNm: 10,
   /** Slack on an altitude band, feet. */
   altitudeToleranceFeet: 200,
+  /** An IFR route's point is passed within this distance (RNAV 5 and some), NM. */
+  ifrRoutePointNm: 5,
+  /** The planned IFR cruise level is held within this, feet (an altimetry error allowed). */
+  ifrLevelToleranceFeet: 300,
+  /** … for at least this long, seconds. */
+  ifrLevelHoldSeconds: 120,
   /** Slack on a speed limit, knots. */
   speedToleranceKnots: 5,
   /** A rule is broken when the track stays outside it this long, seconds. */

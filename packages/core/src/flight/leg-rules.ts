@@ -25,6 +25,8 @@
  */
 import { isAirportOfEntry, needsCustoms, ShippedCustoms } from '../customs/customs';
 import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
+import { levelText } from '../navdata/ifr-route';
+import type { IfrRoute } from '../navdata/navdata-types';
 import { FlightRules, WaypointAction } from '../tour/tour.constants';
 import type {
   DiversionRule,
@@ -282,6 +284,84 @@ function waypoints(required: readonly TourWaypoint[], points: readonly Point[]):
 }
 
 /**
+ * An IFR route's points between the SID and the STAR, passed in their
+ * order within `RuleLimit.ifrRoutePointNm`; undefined for a route flown
+ * direct (no points). A missed point names the part of the track between
+ * the points passed on either side of it.
+ */
+function ifrRoute(route: IfrRoute, points: readonly Point[]): RuleResult | undefined {
+  if (route.points.length === 0) return undefined;
+  const airborne = points.filter((p) => p.airborne);
+  if (airborne.length === 0) {
+    return { rule: ValidationRule.ifrRoute, outcome: RuleOutcome.notVerifiable, detail: null };
+  }
+  const missed: string[] = [];
+  let at = 0;
+  let segment: TrackSegment | undefined;
+  for (const fix of route.points) {
+    const index = airborne.findIndex(
+      (p, position) => position >= at && greatCircleDistanceNm(p, fix) <= RuleLimit.ifrRoutePointNm,
+    );
+    if (index < 0) {
+      missed.push(fix.ident);
+      continue;
+    }
+    if (missed.length > 0 && segment === undefined) {
+      segment = {
+        fromSeconds: (airborne[at] ?? airborne[0])?.seconds ?? 0,
+        toSeconds: airborne[index]?.seconds ?? 0,
+      };
+    }
+    at = index;
+  }
+  if (missed.length > 0 && segment === undefined) {
+    segment = {
+      fromSeconds: (airborne[at] ?? airborne[0])?.seconds ?? 0,
+      toSeconds: airborne.at(-1)?.seconds ?? 0,
+    };
+  }
+  return missed.length === 0
+    ? { rule: ValidationRule.ifrRoute, outcome: RuleOutcome.pass, detail: null }
+    : {
+        rule: ValidationRule.ifrRoute,
+        outcome: RuleOutcome.fail,
+        detail: missed.join(' '),
+        ...(segment === undefined ? {} : { segment }),
+      };
+}
+
+/**
+ * The planned IFR cruise level reached and held: within
+ * `RuleLimit.ifrLevelToleranceFeet` for `RuleLimit.ifrLevelHoldSeconds`
+ * at least. A failed check says the highest altitude flown.
+ */
+function ifrLevel(cruiseFeet: number, points: readonly Point[]): RuleResult {
+  const airborne = points.filter((p) => p.airborne);
+  if (airborne.length === 0) {
+    return { rule: ValidationRule.ifrLevel, outcome: RuleOutcome.notVerifiable, detail: null };
+  }
+  let start: Point | undefined;
+  for (const p of airborne) {
+    if (Math.abs(p.feet - cruiseFeet) <= RuleLimit.ifrLevelToleranceFeet) {
+      start ??= p;
+      if (p.seconds - start.seconds >= RuleLimit.ifrLevelHoldSeconds) {
+        return {
+          rule: ValidationRule.ifrLevel,
+          outcome: RuleOutcome.pass,
+          detail: levelText(cruiseFeet),
+        };
+      }
+    } else start = undefined;
+  }
+  const highest = Math.max(...airborne.map((p) => p.feet));
+  return {
+    rule: ValidationRule.ifrLevel,
+    outcome: RuleOutcome.fail,
+    detail: `${levelText(cruiseFeet)} / ${Math.round(highest)} ft`,
+  };
+}
+
+/**
  * Where the flight touched down, except the last touchdown (the landing
  * that ends the leg). Flights recorded before touchdowns kept their place
  * take it from the track point nearest in time.
@@ -471,12 +551,24 @@ export function checkExtendedRules(
   if (passed.length > 0) results.push(waypoints(passed, points));
   if (touched.length > 0) results.push(touchAndGo(touched, flight, points));
   if (low.length > 0) results.push(lowPass(low, points));
+  const ifr = tour.rules.flightRules === FlightRules.ifr ? leg.ifr : undefined;
+  const followed = leg.ifr === undefined ? undefined : ifrRoute(leg.ifr, points);
   if (rules.routeString !== undefined && rules.routeString.trim() !== '') {
-    results.push({
-      rule: ValidationRule.routeString,
-      outcome: RuleOutcome.notVerifiable,
-      detail: rules.routeString.trim(),
-    });
+    // The planned route is the one the rule asks for: its points tell.
+    const same = leg.ifr?.routeString === rules.routeString.trim() && followed !== undefined;
+    results.push(
+      same
+        ? { ...followed, rule: ValidationRule.routeString }
+        : {
+            rule: ValidationRule.routeString,
+            outcome: RuleOutcome.notVerifiable,
+            detail: rules.routeString.trim(),
+          },
+    );
+  }
+  if (ifr !== undefined) {
+    if (followed !== undefined) results.push(followed);
+    results.push(ifrLevel(ifr.cruiseFeet, points));
   }
   if (tour.rules.flightRules !== FlightRules.any) {
     results.push({

@@ -565,7 +565,9 @@
     "detailTeleports_other": "{{count}} position jumps",
     "ruleTouchAndGo": "Touch and go",
     "ruleLowPass": "Low pass",
-    "ruleCustoms": "Customs at the border"
+    "ruleCustoms": "Customs at the border",
+    "ruleIfrRoute": "IFR route points",
+    "ruleIfrLevel": "IFR cruise level"
   },
   "airlines": {
     "title": "Airline routes",

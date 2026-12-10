@@ -49,5 +49,7 @@ export const CompanionKeys = [
   'flights.ruleTouchAndGo',
   'flights.ruleLowPass',
   'flights.ruleCustoms',
+  'flights.ruleIfrRoute',
+  'flights.ruleIfrLevel',
 ] as const;
 export type CompanionKey = (typeof CompanionKeys)[number];
