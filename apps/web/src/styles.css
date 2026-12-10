@@ -234,8 +234,36 @@ body {
 .workspace {
   display: grid;
   flex: 1;
-  grid-template-columns: var(--panel-width) 1fr;
+  grid-template-columns: var(--panel-width) 0 1fr;
   min-height: 0;
+}
+
+/* The edge between the panel and the map: a wide grip over a thin line. */
+.panel-resizer {
+  position: relative;
+  z-index: 5;
+  width: 10px;
+  margin-left: -5px;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.panel-resizer::after {
+  content: '';
+  position: absolute;
+  inset: 0 4px;
+  background: transparent;
+  transition: background 0.15s;
+}
+
+.panel-resizer:hover::after,
+.panel-resizer:focus-visible::after,
+.panel-resizer.dragging::after {
+  background: var(--blue);
+}
+
+.panel-resizer:focus-visible {
+  outline: none;
 }
 
 .panel {
@@ -323,6 +351,10 @@ body {
 
   .workspace {
     grid-template-columns: 1fr;
+  }
+
+  .panel-resizer {
+    display: none;
   }
 
   .map-pane {

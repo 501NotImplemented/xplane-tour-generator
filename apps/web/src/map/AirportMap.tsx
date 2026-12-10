@@ -189,7 +189,11 @@ export default function AirportMap({
       airportInfoElement(airport, tRef.current, AirportInfoDetail.brief, unitRef.current),
     );
     mapRef.current = map;
+    // The panel beside the map can be dragged wider or narrower.
+    const sized = new ResizeObserver(() => map.resize());
+    sized.observe(container.current);
     return () => {
+      sized.disconnect();
       stopHover();
       map.remove();
       mapRef.current = undefined;

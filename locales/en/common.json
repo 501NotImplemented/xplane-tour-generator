@@ -1,6 +1,8 @@
 {
   "app": {
     "tagline": "IVAO-style tours for X-Plane 12: generate, fly, validate.",
+    "panelWidth": "Panel width",
+    "panelWidthHint": "Drag to make the panel wider or narrower; double-click for the usual width",
     "sessionExpired": "The application restarted after this page opened, so it no longer accepts changes from here. Open the window again from the tray icon.",
     "serverDown": "The application does not answer. If it was closed, start it again; this page checks every half minute."
   },
