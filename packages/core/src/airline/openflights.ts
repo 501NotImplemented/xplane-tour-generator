@@ -92,11 +92,13 @@ export function parseOpenFlightsRoutes(
 ): AirlineFlight[] {
   const ident = (code: string): string => idents.get(code.toUpperCase()) ?? code.toUpperCase();
   const flights: AirlineFlight[] = [];
-  for (const [, id = '', from = '', , to = '', , codeshare = ''] of lines(text)) {
+  for (const [, id = '', from = '', , to = '', , codeshare = '', , types = ''] of lines(text)) {
     if (id !== airline.id || codeshare.toUpperCase() === 'Y' || from === '' || to === '') continue;
+    const equipment = types.split(' ').filter((type) => type !== '' && type !== '\\N');
     flights.push({
       callsign: `${airline.code} ${flights.length + 1}`,
       airports: [ident(from), ident(to)],
+      ...(equipment.length === 0 ? {} : { equipment }),
     });
   }
   return flights;

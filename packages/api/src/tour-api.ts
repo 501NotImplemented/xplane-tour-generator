@@ -1930,6 +1930,7 @@ export class TourApi {
     const plan = this.planAirline({
       ...input,
       aircraftClass: input.aircraftClass,
+      fleet: await this.fleetClassesOf(input),
       start: input.start,
     });
     return { airline, ...plan, provenance: this.calculated() };
@@ -1943,9 +1944,11 @@ export class TourApi {
   async createAirlineTour(input: AirlineTourInput): Promise<GrandTourView> {
     const library = this.grandLibrary();
     const airline = await this.airlineNamed(input.code, input.historic);
+    const fleet = await this.fleetClassesOf(input);
     const plan = this.planAirline({
       ...input,
       aircraftClass: input.aircraftClass,
+      fleet,
       start: input.start,
     });
     const request: GrandTourRequest = {
@@ -1987,9 +1990,17 @@ export class TourApi {
     // Routes to an airport not in the database cannot be flown, and out-and-backs
     // leave out routes away from the hub: neither is part of the network.
     const unknown = new Set([...plan.unknown, ...plan.skipped].map(([a, b]) => `${a}-${b}`));
-    const routes = input.routes
-      .map(([from, to]) => [from.toUpperCase(), to.toUpperCase()] as const)
-      .filter(([from, to]) => !unknown.has(`${from}-${to}`));
+    const flown = input.routes
+      .map(([from, to], index) => ({
+        route: [from.toUpperCase(), to.toUpperCase()] as const,
+        aircraftClass: fleet?.[index],
+      }))
+      .filter(({ route: [from, to] }) => !unknown.has(`${from}-${to}`));
+    const routes = flown.map((entry) => entry.route);
+    const fleetClasses =
+      fleet === undefined
+        ? undefined
+        : flown.map((entry) => entry.aircraftClass ?? AircraftClassId.jet);
     const grandTour: GrandTour = {
       format: GrandTourFormat.name,
       formatVersion: GrandTourFormat.version,
@@ -2009,6 +2020,7 @@ export class TourApi {
         ...(input.style === AirlineTourStyle.outAndBack
           ? { style: input.style, hub: plan.stops[0]?.ident ?? '' }
           : {}),
+        ...(fleetClasses === undefined ? {} : { fleetClasses }),
         ...(input.source === undefined ? {} : { source: cleanText(input.source) }),
       },
     };
@@ -2040,6 +2052,8 @@ export class TourApi {
   private planAirline(options: {
     readonly routes: readonly (readonly [string, string])[];
     readonly aircraftClass: AircraftClassId | undefined;
+    /** Flown as the fleet: each route's aircraft, in the order of `routes`. */
+    readonly fleet?: readonly AircraftClassId[] | undefined;
     readonly partLegs: number;
     readonly start: string | undefined;
     readonly style: AirlineTourStyle;
@@ -2087,6 +2101,7 @@ export class TourApi {
    */
   private planAirlineFleet(options: {
     readonly routes: readonly (readonly [string, string])[];
+    readonly fleet?: readonly AircraftClassId[] | undefined;
     readonly partLegs: number;
     readonly start: string | undefined;
     readonly style: AirlineTourStyle;
@@ -2095,9 +2110,10 @@ export class TourApi {
       this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
     );
     const groups = new Map<AircraftClassId, (readonly [string, string])[]>();
-    for (const route of options.routes) {
+    for (const [index, route] of options.routes.entries()) {
       const [from, to] = route;
       const aircraftClass =
+        options.fleet?.[index] ??
         routeFleetClass(byIdent.get(from.toUpperCase()), byIdent.get(to.toUpperCase())) ??
         AircraftClassId.jet;
       groups.set(aircraftClass, [...(groups.get(aircraftClass) ?? []), route]);
@@ -2113,6 +2129,7 @@ export class TourApi {
       try {
         const plan = this.planAirline({
           ...options,
+          fleet: undefined,
           routes,
           aircraftClass,
           start: touches(start) ? start : undefined,
@@ -2152,6 +2169,36 @@ export class TourApi {
         parts: entry.plan.stages.length,
       })),
     };
+  }
+
+  /**
+   * Flown as the fleet (no class picked): each route's aircraft, in the
+   * order of the routes. A historic airline's routes name the types it flew
+   * (OpenFlights), so a route gets the class of those; otherwise the class
+   * comes from leg length and runways. Undefined: one class for all.
+   */
+  private async fleetClassesOf(input: AirlineTourInput): Promise<AircraftClassId[] | undefined> {
+    if (input.aircraftClass !== undefined) return undefined;
+    const pool = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const kept =
+      input.code !== undefined && input.historic
+        ? await this.airlines().historicRoutes(input.code)
+        : undefined;
+    const equipment = new Map(
+      airlinePairs(kept?.flights ?? []).map((pair) => [
+        `${pair.from}-${pair.to}`,
+        pair.equipment ?? [],
+      ]),
+    );
+    return input.routes.map(([a, b]) => {
+      const [from, to] = [a.toUpperCase(), b.toUpperCase()].sort() as [string, string];
+      return (
+        routeFleetClass(pool.get(from), pool.get(to), equipment.get(`${from}-${to}`)) ??
+        AircraftClassId.jet
+      );
+    });
   }
 
   /**
@@ -2610,13 +2657,24 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
         stage.idents.slice(1).map((ident, index) => key(stage.idents[index] ?? '', ident)),
       ),
     );
-    const remaining = airline.routes.filter(([a, b]) => !covered.has(key(a, b)));
+    const left = airline.routes.flatMap((route, index) =>
+      covered.has(key(route[0], route[1]))
+        ? []
+        : [{ route, aircraftClass: airline.fleetClasses?.[index] }],
+    );
+    const remaining = left.map((entry) => entry.route);
+    // Flown as the fleet: each route keeps its aircraft.
+    const fleet =
+      airline.fleetClasses === undefined
+        ? undefined
+        : left.map((entry) => entry.aircraftClass ?? AircraftClassId.jet);
     const stages =
       remaining.length === 0
         ? []
         : this.planAirline({
             routes: remaining,
-            aircraftClass: grandTour.request.aircraftClass,
+            aircraftClass: fleet === undefined ? grandTour.request.aircraftClass : undefined,
+            fleet,
             partLegs: grandTour.request.stageLegs,
             // Out-and-backs always leave from the hub.
             start: airline.hub ?? from,

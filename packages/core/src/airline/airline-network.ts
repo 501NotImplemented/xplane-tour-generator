@@ -15,6 +15,7 @@ import {
   type AircraftClass,
 } from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
+import { equipmentClasses } from './aircraft-types';
 import { csvFields } from './csv';
 
 export interface Airline {
@@ -39,6 +40,8 @@ export interface AirlineFacts {
 export interface AirlineFlight {
   readonly callsign: string;
   readonly airports: readonly string[];
+  /** IATA aircraft type codes flown on it (OpenFlights); absent: not known (VRS). */
+  readonly equipment?: readonly string[] | undefined;
 }
 
 export interface AirlinePair {
@@ -47,6 +50,8 @@ export interface AirlinePair {
   readonly to: string;
   /** Flight numbers that fly it (either way). */
   readonly flights: readonly string[];
+  /** IATA aircraft types flown on it, when the source names them. */
+  readonly equipment?: readonly string[] | undefined;
 }
 
 export const RouteGap = {
@@ -115,7 +120,10 @@ export function parseVrsRoutes(text: string): AirlineFlight[] {
 
 /** Every airport pair the flights fly, each once, with the flights that fly it. */
 export function airlinePairs(flights: readonly AirlineFlight[]): AirlinePair[] {
-  const pairs = new Map<string, { from: string; to: string; flights: Set<string> }>();
+  const pairs = new Map<
+    string,
+    { from: string; to: string; flights: Set<string>; equipment: Set<string> }
+  >();
   for (const flight of flights) {
     for (let index = 1; index < flight.airports.length; index += 1) {
       const a = flight.airports[index - 1] ?? '';
@@ -123,13 +131,24 @@ export function airlinePairs(flights: readonly AirlineFlight[]): AirlinePair[] {
       if (a === b) continue;
       const [from, to] = a < b ? [a, b] : [b, a];
       const key = `${from}-${to}`;
-      const pair = pairs.get(key) ?? { from, to, flights: new Set<string>() };
+      const pair = pairs.get(key) ?? {
+        from,
+        to,
+        flights: new Set<string>(),
+        equipment: new Set<string>(),
+      };
       pair.flights.add(flight.callsign);
+      for (const type of flight.equipment ?? []) pair.equipment.add(type);
       pairs.set(key, pair);
     }
   }
   return [...pairs.values()]
-    .map((pair) => ({ from: pair.from, to: pair.to, flights: [...pair.flights].sort() }))
+    .map((pair) => ({
+      from: pair.from,
+      to: pair.to,
+      flights: [...pair.flights].sort(),
+      ...(pair.equipment.size === 0 ? {} : { equipment: [...pair.equipment].sort() }),
+    }))
     .sort((a, b) => a.from.localeCompare(b.from) || a.to.localeCompare(b.to));
 }
 
@@ -184,7 +203,7 @@ export function airlineRoutes(
     if (options.hubsOnly && !viaHub) return [];
     const a = options.airport(pair.from);
     const b = options.airport(pair.to);
-    const fleetClass = routeFleetClass(a, b);
+    const fleetClass = routeFleetClass(a, b, pair.equipment);
     return [
       {
         ...pair,
@@ -212,22 +231,33 @@ const FleetClasses: readonly AircraftClassId[] = [
 ];
 
 /**
- * The aircraft an airline would fly a route with: the largest class that
- * flies it at a leg length it is made for (an airliner over 200 NM, a
- * regional turboprop over 100 NM, and so on down), else the largest that
- * flies it at all; null when none does. Different routes of one airline
- * get different aircraft, as its fleet has.
+ * The aircraft an airline would fly a route with. When the source names the
+ * types flown on it (OpenFlights), the largest of their classes that can
+ * fly it; otherwise, or when none can, the largest class that flies it at a
+ * leg length it is made for (an airliner over 200 NM, a regional turboprop
+ * over 100 NM, and so on down), else the largest that flies it at all;
+ * null when none does. Different routes of one airline get different
+ * aircraft, as its fleet has.
  */
 export function routeFleetClass(
   a: GeneratorAirport | undefined,
   b: GeneratorAirport | undefined,
+  equipment: readonly string[] = [],
 ): AircraftClassId | null {
   if (a === undefined || b === undefined) return null;
   const distance = greatCircleDistanceNm(a, b);
-  const flying = [...FleetClasses]
-    .reverse()
-    .filter((id) => gapOf(a, b, AircraftClasses[id]) === null);
-  return flying.find((id) => distance >= AircraftClasses[id].legNm.min) ?? flying[0] ?? null;
+  // An airliner flies long-haul too: a jet is not held to its usual longest leg.
+  const flying = [...FleetClasses].reverse().filter((id) => {
+    const gap = gapOf(a, b, AircraftClasses[id]);
+    return gap === null || (id === AircraftClassId.jet && gap === RouteGap.tooLong);
+  });
+  const typed = equipmentClasses(equipment);
+  return (
+    flying.find((id) => typed.includes(id)) ??
+    flying.find((id) => distance >= AircraftClasses[id].legNm.min) ??
+    flying[0] ??
+    null
+  );
 }
 
 /** Airlines with more routes than one file holds are split by the first digit. */
