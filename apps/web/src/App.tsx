@@ -313,24 +313,6 @@ export function App() {
             {panel(
               Section.plan,
               <>
-                <ReadinessCard
-                  xplane={xplane}
-                  airports={airportDatabase}
-                  onXPlane={setXPlane}
-                  revision={section}
-                  onGo={(place) => {
-                    if (place === ReadyPlace.catalog) {
-                      setToursView(ToursView.catalog);
-                      setSection(Section.tours);
-                    } else if (place === ReadyPlace.airports) setSection(Section.airports);
-                    else {
-                      setSettingsView(
-                        place === ReadyPlace.paths ? SettingsView.paths : SettingsView.general,
-                      );
-                      setSection(Section.settings);
-                    }
-                  }}
-                />
                 <ViewTabs
                   views={Object.values(PlanMode)}
                   labels={PlanModeLabels}
@@ -495,6 +477,24 @@ export function App() {
             {panel(
               Section.settings,
               <>
+                <ReadinessCard
+                  xplane={xplane}
+                  airports={airportDatabase}
+                  onXPlane={setXPlane}
+                  revision={section}
+                  onGo={(place) => {
+                    if (place === ReadyPlace.catalog) {
+                      setToursView(ToursView.catalog);
+                      setSection(Section.tours);
+                    } else if (place === ReadyPlace.airports) setSection(Section.airports);
+                    else {
+                      setSettingsView(
+                        place === ReadyPlace.paths ? SettingsView.paths : SettingsView.general,
+                      );
+                      setSection(Section.settings);
+                    }
+                  }}
+                />
                 <ViewTabs
                   views={Object.values(SettingsView)}
                   labels={SettingsViewLabels}
