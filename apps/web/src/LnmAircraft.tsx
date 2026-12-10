@@ -11,17 +11,23 @@ export function LnmAircraft({
   performance,
   busy,
   onChange,
+  readOnly = false,
 }: {
   readonly performance: TourAircraftPerformance | undefined;
   readonly busy: boolean;
-  readonly onChange: (change: 'littleNavmap' | null) => void;
+  readonly onChange?: (change: 'littleNavmap' | null) => void;
+  /** On the overview: what is checked, without the buttons. */
+  readonly readOnly?: boolean;
 }) {
   const { t } = useTranslation();
+  if (performance === undefined && readOnly) {
+    return <p className="lnm-aircraft muted">{t(CommonKey.toursLnmAircraftUnchecked)}</p>;
+  }
   if (performance === undefined) {
     return (
       <p className="lnm-aircraft">
         <span className="muted">{t(CommonKey.toursLnmAircraftNone)}</span>{' '}
-        <button type="button" disabled={busy} onClick={() => onChange('littleNavmap')}>
+        <button type="button" disabled={busy} onClick={() => onChange?.('littleNavmap')}>
           {t(CommonKey.toursLnmAircraftTake)}
         </button>
       </p>
@@ -38,13 +44,18 @@ export function LnmAircraft({
         file: performance.fileName ?? '.lnmperf',
         need: runwayNeedText(performance.runwayType, performance.minRunwayMeters, t),
       })}
-      {cruise}{' '}
-      <button type="button" disabled={busy} onClick={() => onChange('littleNavmap')}>
-        {t(CommonKey.toursLnmAircraftRefresh)}
-      </button>{' '}
-      <button type="button" disabled={busy} onClick={() => onChange(null)}>
-        {t(CommonKey.toursLnmAircraftDrop)}
-      </button>
+      {cruise}
+      {!readOnly && (
+        <>
+          {' '}
+          <button type="button" disabled={busy} onClick={() => onChange?.('littleNavmap')}>
+            {t(CommonKey.toursLnmAircraftRefresh)}
+          </button>{' '}
+          <button type="button" disabled={busy} onClick={() => onChange?.(null)}>
+            {t(CommonKey.toursLnmAircraftDrop)}
+          </button>
+        </>
+      )}
     </p>
   );
 }

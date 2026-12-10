@@ -631,6 +631,7 @@ input[type='search'] {
 }
 
 .segmented button[aria-checked='true'],
+.segmented button[aria-selected='true'],
 .unit-switch button[aria-pressed='true'] {
   border-color: var(--blue);
   background: var(--blue);
@@ -2110,7 +2111,7 @@ dialog.fly-leg label:not(.choice) {
 }
 
 .grand-parts li.done {
-  color: var(--muted, inherit);
+  color: var(--ink-soft);
 }
 
 /* Tour series: tours for review with a tick each, and the saved tours. */
@@ -2272,4 +2273,30 @@ dialog.fly-leg label:not(.choice) {
   height: auto;
   border-radius: 8px;
   box-shadow: 0 1px 4px rgb(0 0 0 / 25%);
+}
+
+.tour-pages {
+  margin: 4px 0 12px;
+}
+
+.tour-aircraft-line {
+  margin-bottom: 0;
+}
+
+.tour-actions-label {
+  color: var(--ink-soft);
+  margin-right: 4px;
+}
+
+.favorite-toggle {
+  border: none;
+  background: none;
+  padding: 0 2px;
+  font-size: 1.1em;
+  color: var(--blue);
+}
+
+.tour-rules > summary {
+  cursor: pointer;
+  margin: 12px 0 4px;
 }
