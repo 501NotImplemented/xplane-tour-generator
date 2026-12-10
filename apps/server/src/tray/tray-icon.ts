@@ -63,6 +63,8 @@ export class HelperProcessTrayIcon implements TrayIcon {
     this.helper = spawn(helperPath, [], { stdio: ['pipe', 'pipe', 'ignore'], windowsHide: true });
     this.helper.on('error', (error) => logger.error({ error }, 'tray helper failed to start'));
     this.helper.on('exit', (code) => logger.info({ code }, 'tray helper exited'));
+    // A helper that has gone closes the pipe: the write fails here, not as an uncaught error.
+    this.helper.stdin?.on('error', (error) => logger.warn({ error }, 'tray helper pipe closed'));
 
     if (this.helper.stdout === null) return;
     const lines = createInterface({ input: this.helper.stdout });
@@ -105,8 +107,12 @@ export class HelperProcessTrayIcon implements TrayIcon {
   }
 
   private send(...fields: string[]): void {
+    // After stop() (or the helper's exit) nothing more is sent: a write to an
+    // ended pipe throws and would stop the application mid-shutdown.
+    const input = this.helper.stdin;
+    if (input === null || input.writableEnded || input.destroyed) return;
     const clean = fields.map((field) => field.replaceAll(/[\t\r\n]/g, ' '));
-    this.helper.stdin?.write(`${clean.join(TrayProtocol.separator)}\n`, 'utf8');
+    input.write(`${clean.join(TrayProtocol.separator)}\n`, 'utf8');
   }
 }
 
