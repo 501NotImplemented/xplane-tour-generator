@@ -62,7 +62,6 @@ import {
 import { ViewTabs } from './ViewTabs';
 import { ReadinessCard, ReadyPlace } from './ReadinessCard';
 import { GrandPart } from './GrandTourCard';
-import { XPlaneLogbookList } from './XPlaneLogbookList';
 import { useTheme } from './theme';
 import { PanelResizer, usePanelWidth } from './PanelResizer';
 import { ToastHost, ToastProvider } from './Toast';
@@ -471,7 +470,6 @@ export function App() {
                         onReplay={setReplayPoint}
                         onOffRoute={setOffRoute}
                       />
-                      <XPlaneLogbookList revision={lastFlightId} />
                     </>
                   ) : (
                     <StatisticsCard lastFlightId={lastFlightId} onShow={setStatisticsRoute} />

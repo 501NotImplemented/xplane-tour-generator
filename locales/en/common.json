@@ -1570,7 +1570,16 @@
     "xplaneNone": "X-Plane's logbook has no flights, or none is read: see Settings.",
     "recordedTitle": "Recorded by the app",
     "xplaneAircraft": "Aircraft types",
-    "xplaneLatest": "Latest flight: {{date}}."
+    "xplaneLatest": "Latest flight: {{date}}.",
+    "sourceRecorded": "Recorded",
+    "sourceXplane": "X-Plane",
+    "sourceBoth": "Recorded · X-Plane",
+    "sourceHint": "Recorded: written by this app with the track and the tour's rules. X-Plane: a line of X-Plane's own logbook.",
+    "filter": "Show",
+    "filterAll": "All",
+    "filterRecorded": "Recorded",
+    "filterXplane": "X-Plane logbook",
+    "empty": "No flights yet. Fly with the plugin connected and the recording starts by itself."
   },
   "ready": {
     "title": "Getting ready",

@@ -1626,7 +1626,16 @@
     "xplaneNone": "Журнал польотів X-Plane порожній або не читається: див. Налаштування.",
     "recordedTitle": "Записані застосунком",
     "xplaneAircraft": "Типів ПС",
-    "xplaneLatest": "Останній політ: {{date}}."
+    "xplaneLatest": "Останній політ: {{date}}.",
+    "sourceRecorded": "Записано",
+    "sourceXplane": "X-Plane",
+    "sourceBoth": "Записано · X-Plane",
+    "sourceHint": "«Записано»: застосунок записав трек і перевірив правила туру. «X-Plane»: рядок із журналу польотів самого X-Plane.",
+    "filter": "Показати",
+    "filterAll": "Усі",
+    "filterRecorded": "Записані",
+    "filterXplane": "Журнал X-Plane",
+    "empty": "Польотів ще немає. Літайте з підключеним плагіном: запис почнеться сам."
   },
   "ready": {
     "title": "Підготовка",
