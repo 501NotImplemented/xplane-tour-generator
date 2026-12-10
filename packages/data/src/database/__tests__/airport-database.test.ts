@@ -485,6 +485,40 @@ describe('AirportDatabase', () => {
       // XFAR is too far from any OurAirports entry to get a country.
       expect(db.countries()).toEqual([{ code: 'UA', name: 'UA', airportCount: 1 }]);
     });
+    it('puts an airliner airport before a helipad named after the city', () => {
+      const db = openDatabase();
+      db.replaceOurAirports(
+        '2026-12-04',
+        [
+          {
+            id: 6000,
+            ident: 'UKKK',
+            type: 'medium_airport',
+            name: 'Kyiv International Airport (Zhuliany)',
+            latitude: 50.4019,
+            longitude: 30.4497,
+            isoCountry: 'UA',
+            isoRegion: null,
+            municipality: 'Kyiv',
+            scheduledService: true,
+            icaoCode: 'UKKK',
+            iataCode: 'IEV',
+            gpsCode: 'UKKK',
+            localCode: null,
+            keywords: null,
+            wikipediaLink: null,
+          },
+        ],
+        [],
+      );
+      importAll(db, [
+        airport('XUK5D', 'Kyiv Challenge Heliport', {
+          position: { latitude: 50.45, longitude: 30.52 },
+        }),
+        airport('UKKK', 'Zhuliany', { position: { latitude: 50.4019, longitude: 30.4497 } }),
+      ]);
+      expect(idents(db.search('kyiv'))).toEqual(['UKKK', 'XUK5D']);
+    });
   });
 
   it('keeps the first of two airports with the same ident', () => {
