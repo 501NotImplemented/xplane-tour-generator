@@ -396,7 +396,7 @@
     "version": "Версія {{version}}",
     "edited": "змінено після генерації",
     "statusPlanned": "заплановано",
-    "statusInProgress": "у процесі",
+    "statusInProgress": "триває",
     "statusCompleted": "завершено",
     "warnUnresolved": "{{ident}} немає в базі аеродромів",
     "warnMoved": "{{ident}} за {{distance}} NM від місця, вказаного в пакеті",
