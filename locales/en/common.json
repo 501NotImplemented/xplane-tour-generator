@@ -1166,7 +1166,9 @@
     "routesFlownHint": "Either way, in the tour or not: from your logbook and recorded flights.",
     "routesSource": "Routes from: {{source}}.",
     "authored": "The route of {{source}}, flown as its author laid it out.",
-    "authoredPage": "Its page"
+    "authoredPage": "Its page",
+    "listFlown": "{{flown}} of {{total}} legs flown",
+    "listAuthored": "Author's route"
   },
   "series": {
     "title": "Tour series",

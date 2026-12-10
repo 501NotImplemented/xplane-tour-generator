@@ -1189,6 +1189,14 @@ describe('grand tours', () => {
     expect((await api.listGrandTours()).grandTours[0]?.authored).toBe(
       'Round the world — Pilot, flightsim.to',
     );
+    // The list carries the stage tours' route and figures, for the card.
+    expect((await api.listGrandTours()).grandTours[0]).toMatchObject({
+      route: tour.stops.map((stop) => stop.ident),
+      legs: tour.legs.length,
+      legsFlown: 0,
+      stagesDone: 0,
+      aircraftClass: tour.aircraft.classId,
+    });
     await expect(api.replanGrandTour({ id: grandTour.id })).rejects.toMatchObject({
       code: ApiErrorCode.badGrandTour,
     });

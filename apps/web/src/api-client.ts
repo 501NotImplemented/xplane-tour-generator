@@ -303,6 +303,23 @@ export interface GrandTourSummary {
   readonly targets: number;
   readonly stages: number;
   readonly updatedAt: string;
+  /** A route someone else laid out: where it comes from. */
+  readonly authored?: string;
+  /** The first stage with a cover or a photo: the card's picture. */
+  readonly pictureTour?: {
+    readonly id: string;
+    readonly cover?: TourSummary['cover'];
+    readonly picture?: TourSummary['picture'];
+  };
+  /** The airports in flying order, every stage's. */
+  readonly route: readonly string[];
+  readonly legs: number;
+  readonly legsFlown: number;
+  readonly totalNm: number;
+  readonly aircraftClass?: AircraftClassId;
+  /** Countries of the stops, in flying order. */
+  readonly stopCountries: readonly string[];
+  readonly stagesDone: number;
 }
 
 export interface TourListing {
