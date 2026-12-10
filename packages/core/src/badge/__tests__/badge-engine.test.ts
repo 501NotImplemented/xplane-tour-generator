@@ -4,6 +4,8 @@ import { pilotBadges } from '../badge-engine';
 import type { FlightFacts } from '../flight-facts';
 
 const airport = (extra: Partial<BadgeAirport> = {}): BadgeAirport => ({
+  latitude: 49.8,
+  longitude: 24,
   kind: 'land',
   elevationFeet: 1000,
   isoCountry: 'UA',
@@ -178,5 +180,16 @@ describe('pilotBadges', () => {
     expect(state(items, 'gear-up-ego-down')?.level).toBe(1);
     expect(state(items, 'kangaroo')?.level).toBe(1);
     expect(state(items, 'crater-maker')?.level).toBe(1);
+  });
+
+  it('collects capitals and islands', () => {
+    const islandContext: BadgeContext = {
+      airport: (ident) =>
+        ident === 'UKBB' ? airport({ latitude: 50.345, longitude: 30.8947 }) : airports[ident],
+      island: (ident) => (ident === 'GRAS' ? 7 : undefined),
+    };
+    const states = pilotBadges([flight({ to: 'UKBB' }), flight(), flight()], islandContext);
+    expect(states.find((b) => b.id === 'capital-gains')?.value).toBe(1);
+    expect(states.find((b) => b.id === 'island-hopper')?.value).toBe(1);
   });
 });

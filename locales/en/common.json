@@ -1717,7 +1717,11 @@
     "dates": "from {{from}} to {{to}}",
     "footer": "Tour version {{version}}. A personal record kept by X-Plane Tour Generator on this computer; not issued by any organisation.",
     "route_one": "{{from}} – {{to}}, {{count}} leg, {{nm}} NM",
-    "route_other": "{{from}} – {{to}}, {{count}} legs, {{nm}} NM"
+    "route_other": "{{from}} – {{to}}, {{count}} legs, {{nm}} NM",
+    "badgeTitle": "Certificate of a badge earned",
+    "badgeEarned": "earned the badge",
+    "badgeMissing": "This badge is not earned yet.",
+    "badgeFooter": "Earned on {{day}}. A personal record kept by X-Plane Tour Generator on this computer; not issued by any organisation."
   },
   "badgesPage": {
     "intro": "Badges for what you fly: airports, aircraft, places and days. A badge has up to six levels, bronze to platinum; hidden ones appear once found.",
@@ -1838,6 +1842,14 @@
     "homeland": {
       "name": "Homeland",
       "text": "Land in every oblast of Ukraine and in Crimea."
+    },
+    "capital-gains": {
+      "name": "Capital Gains",
+      "text": "Land within 25 NM of a country's capital; each country counts once."
+    },
+    "island-hopper": {
+      "name": "Island Hopper",
+      "text": "Land on small islands, under 25,000 km²; each island counts once."
     },
     "shellback": {
       "name": "Shellback",

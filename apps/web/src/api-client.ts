@@ -49,6 +49,7 @@ import {
   bookletPagePath,
   grandBookletPagePath,
   certificatePagePath,
+  badgeCertificatePagePath,
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
@@ -935,6 +936,8 @@ export const api = {
   grandBookletUrl: (id: string, language: string): string => grandBookletPagePath(id, language),
   certificateUrl: (id: string, version: string, language: string): string =>
     certificatePagePath(id, version, language),
+  badgeCertificateUrl: (id: string, language: string): string =>
+    badgeCertificatePagePath(id, language),
 
   /** The tour's booklet printed to PDF by the server (takes a few seconds). */
   bookletPdf: async (id: string, language: string): Promise<Blob> =>

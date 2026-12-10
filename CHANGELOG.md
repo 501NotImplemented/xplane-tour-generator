@@ -36,6 +36,11 @@ section becomes the notes of the GitHub release.
   ones that need no track; a flight with a teleport or replay earns
   none. A note tells each new level once; the first time, how many your
   past flights already earned. Kept in `badges.json`.
+- Two more badges: Capital Gains (a landing within 25 NM of a country's
+  capital, from Wikidata) and Island Hopper (small islands under
+  25,000 km², from Natural Earth). Seven Continents, Homeland, Line
+  Crosser and To the Moon and Back give a printable certificate, like a
+  tour's. The MCP server has `list_badges`.
 - Badges for landings, time and weather, and emergencies (20 more, 74
   in all): Greaser (60 fpm or softer), Hat Trick, Crosswind Cowboy (15,
   20, 25 kt), Night Owl, In the Soup, Singing in the Rain, Brass Monkey,

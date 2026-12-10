@@ -4,7 +4,13 @@ import os from 'node:os';
 import path from 'node:path';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
-import { AircraftProfileLibrary, TourApi, TourLibrary, type AirportSource } from '@xtour/api';
+import {
+  AircraftProfileLibrary,
+  BadgeStore,
+  TourApi,
+  TourLibrary,
+  type AirportSource,
+} from '@xtour/api';
 import type {
   AirportDetail,
   AirportSummary,
@@ -79,6 +85,8 @@ async function connect() {
     airports: source,
     tours: new TourLibrary(directory, 'test'),
     aircraftProfiles: new AircraftProfileLibrary(directory),
+    badges: new BadgeStore(directory),
+    flightHistory: async () => ({ entries: [], flights: [], record: async () => undefined }),
     // Each key as its own text: enough to see the briefing is written in every language.
     ferryText: { locales: () => ['en', 'uk'], text: (_locale, key) => key },
     // G00 under low cloud all day, G11 clear; nothing else has a TAF.
@@ -420,5 +428,15 @@ describe('MCP server', () => {
     });
     expect(unknown.isError).toBe(true);
     expect(text(unknown)).toContain('not-found');
+  });
+
+  it('lists the badges, none earned yet, hidden ones counted', async () => {
+    const client = await connect();
+    const listed = JSON.parse(
+      text(await client.callTool({ name: ToolName.listBadges, arguments: {} })),
+    ) as { badges: { id: string; level: number }[]; hiddenLeft: number };
+    expect(listed.badges.some((badge) => badge.id === 'greaser')).toBe(true);
+    expect(listed.badges.every((badge) => badge.level === 0)).toBe(true);
+    expect(listed.hiddenLeft).toBeGreaterThan(0);
   });
 });

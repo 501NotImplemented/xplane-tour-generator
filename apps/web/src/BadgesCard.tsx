@@ -160,6 +160,16 @@ function BadgeTile({ badge }: { badge: BadgeState }) {
             {last.evidence === BadgeEvidence.logbook && ` · ${t(CommonKey.badgesFromLogbook)}`}
           </span>
         )}
+        {badge.certificate && badge.level > 0 && (
+          <a
+            href={api.badgeCertificateUrl(badge.id, i18n.language)}
+            target="_blank"
+            rel="noreferrer"
+            className="small"
+          >
+            {t(CommonKey.awardsCertificate)}
+          </a>
+        )}
       </div>
     </li>
   );

@@ -84,6 +84,8 @@ import {
   AirportMatchRadiusNm,
   greatCircleDistanceNm,
   badgeLevelKey,
+  islandAt,
+  type Island,
   factsOfFlight,
   factsOfLogbook,
   pilotBadges,
@@ -365,6 +367,8 @@ export interface TourApiOptions {
   readonly badges?: BadgeStore;
   /** The pilot's history for the badges: logbook lines, recorded flights, and a flight's record. */
   readonly flightHistory?: () => Promise<FlightHistory>;
+  /** Small islands for the badges; absent: no island badges. */
+  readonly islands?: () => Promise<readonly Island[]>;
   /** The pilot's time zone for the badges' real-world days; absent: this computer's. */
   readonly timeZone?: string;
   /**
@@ -832,7 +836,23 @@ export class TourApi {
       ...logged.map((facts) => ({ kind: 'flight' as const, facts })),
       ...awards.map((award) => ({ kind: 'award' as const, at: award.completedAt })),
     ];
-    const states = pilotBadges(items, { airport });
+    const islands =
+      this.options.islands === undefined
+        ? undefined
+        : await this.options.islands().catch(() => undefined);
+    const islandOf = new Map<string, number | undefined>();
+    const island = (ident: string): number | undefined => {
+      if (islands === undefined) return undefined;
+      if (!islandOf.has(ident)) {
+        const place = airport(ident);
+        islandOf.set(
+          ident,
+          place === undefined ? undefined : islandAt(islands, place.latitude, place.longitude),
+        );
+      }
+      return islandOf.get(ident);
+    };
+    const states = pilotBadges(items, { airport, island });
     const reached = states.flatMap((state) =>
       state.earned.map((level) => ({ id: state.id, level: level.level })),
     );

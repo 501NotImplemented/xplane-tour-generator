@@ -34,6 +34,7 @@ import {
   type XPlaneLinkStatus,
   airlineRouteProgress,
   type PilotStatisticsResponse,
+  type Island,
 } from '@xtour/core';
 import {
   GenerateCandidatesInput,
@@ -130,6 +131,8 @@ export interface HttpServerServices {
   readonly awards?: AwardLibrary;
   /** What the badges learned and told; absent: no badges. */
   readonly badges?: BadgeStore;
+  /** Small islands for the badges (data/areas); absent: no island badges. */
+  readonly islands?: () => Promise<readonly Island[]>;
   /** The pilot's timetables read from pictures; absent: not offered. */
   readonly timetables?: TimetableLibrary;
   /** The app's texts for a saved ferry tour's briefing. */
@@ -306,6 +309,7 @@ export async function createHttpServer(services: HttpServerServices) {
               : services.flights.history(),
         }),
     ...(services.badges === undefined ? {} : { badges: services.badges }),
+    ...(services.islands === undefined ? {} : { islands: services.islands }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
     ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),
     ...(services.regionName === undefined ? {} : { regionName: services.regionName }),

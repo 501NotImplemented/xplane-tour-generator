@@ -15,6 +15,7 @@
 import { icaoTypeClass } from '../aircraft/icao-aircraft-types';
 import { AircraftClassId } from '../generator/generator.constants';
 import { continentOf, ContinentCountries } from '../geo/country-continents';
+import { capitalCountriesNear } from '../geo/islands';
 import {
   BadgeEvidence,
   BadgeFamily,
@@ -34,6 +35,8 @@ import type { FlightFacts, LandingFacts } from './flight-facts';
 
 /** What a badge needs to know of an airport. */
 export interface BadgeAirport {
+  readonly latitude: number;
+  readonly longitude: number;
   /** land | seaplane-base | heliport */
   readonly kind: string;
   readonly elevationFeet: number;
@@ -47,6 +50,8 @@ export interface BadgeAirport {
 
 export interface BadgeContext {
   readonly airport: (ident: string) => BadgeAirport | undefined;
+  /** The island an airport is on (an id), if any; absent: islands are not known. */
+  readonly island?: (ident: string) => number | undefined;
 }
 
 /** What happened, in order: a flight, or a tour finished. */
@@ -435,6 +440,24 @@ export const BadgeCatalog: readonly BadgeDefinition[] = [
       return UkraineRegions.includes(counted) ? [counted] : [];
     }),
     { certificate: true },
+  ),
+  badge(
+    'capital-gains',
+    BadgeFamily.geography,
+    counts,
+    distinct((facts, context) => {
+      const airport = landedAirport(facts, context);
+      return airport === undefined ? [] : capitalCountriesNear(airport.latitude, airport.longitude);
+    }),
+  ),
+  badge(
+    'island-hopper',
+    BadgeFamily.geography,
+    counts,
+    distinct((facts, context) => {
+      const island = facts.to === null ? undefined : context.island?.(facts.to);
+      return island === undefined ? [] : [String(island)];
+    }),
   ),
   badge('shellback', BadgeFamily.geography, once, crossedLine(GlobeLine.equator), track),
   badge('prime-time', BadgeFamily.geography, once, crossedLine(GlobeLine.primeMeridian), track),

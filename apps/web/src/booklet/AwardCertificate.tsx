@@ -9,10 +9,8 @@ import { useTranslation } from 'react-i18next';
 import { awardEvidence, AwardEvidence, CommonKey, type TourAward } from '@xtour/core';
 import { api } from '../api-client';
 import { AwardBadge } from '../TourAwards';
+import { MaxPilotName, PilotNameKey } from './certificate.constants';
 import './certificate.css';
-
-const PilotNameKey = 'xtour.pilotName';
-const MaxPilotName = 80;
 
 const EvidenceKeys: Readonly<Record<AwardEvidence, CommonKey>> = {
   [AwardEvidence.track]: CommonKey.awardsEvidenceTrack,

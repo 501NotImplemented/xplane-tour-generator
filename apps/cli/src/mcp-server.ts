@@ -797,6 +797,26 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.listBadges,
+    {
+      title: 'List badges',
+      description:
+        "The pilot's badges, from recorded flights and X-Plane's logbook: each with its " +
+        'family, level reached of levels, tier (bronze to platinum), value so far, the next ' +
+        'threshold and when each level was earned; badges without a level are still to earn. ' +
+        'Hidden badges appear only once earned; hiddenLeft counts the rest. Badge ids are ' +
+        'stable English slugs (greaser, seven-continents); describe them in your own words.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () =>
+      answerLater(async () => {
+        const { badges, hiddenLeft } = await api.listBadges();
+        return { badges, hiddenLeft };
+      }),
+  );
+
+  server.registerTool(
     ToolName.importAircraftProfile,
     {
       title: 'Import a Little Navmap performance file',
