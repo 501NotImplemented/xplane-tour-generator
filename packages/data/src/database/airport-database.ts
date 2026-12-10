@@ -250,11 +250,13 @@ export class AirportDatabase {
   }
 
   airport(ident: string): AirportDetail | undefined {
+    // `+a.effective`: SQLite would otherwise pick the (effective, …) index
+    // and read every airport; the ident index finds the few rows at once.
     const row = this.database
       .prepare(
         `SELECT ${SummaryColumns}, a.id, a.elevation_ft, a.faa_code, a.local_code,
                 a.region_code, a.state, o.iso_region, o.wikipedia_link
-         FROM airports a ${SummaryJoins} WHERE a.ident = ? AND a.effective = 1`,
+         FROM airports a ${SummaryJoins} WHERE a.ident = ? AND +a.effective = 1`,
       )
       .get(ident) as (SummaryRow & DetailRow) | undefined;
     if (row === undefined) return undefined;
@@ -298,7 +300,7 @@ export class AirportDatabase {
   /** Where a flight can start at the airport X-Plane uses for the ident (M8). */
   airportStarts(ident: string): AirportStarts | undefined {
     const row = this.database
-      .prepare('SELECT id FROM airports WHERE ident = ? AND effective = 1')
+      .prepare('SELECT id FROM airports WHERE ident = ? AND +effective = 1')
       .get(ident) as { id: number } | undefined;
     if (row === undefined) return undefined;
     const ramps = this.database

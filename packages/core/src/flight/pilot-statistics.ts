@@ -99,8 +99,14 @@ function group(flights: readonly Flight[], key: (flight: Flight) => string): Sta
 export function pilotStatistics(
   entries: readonly LogbookEntry[],
   recorded: readonly RecordedFlight[],
-  airport: (ident: string) => StatisticsAirport | undefined,
+  lookup: (ident: string) => StatisticsAirport | undefined,
 ): PilotStatistics {
+  // Each airport is asked for up to three times; once is enough.
+  const asked = new Map<string, StatisticsAirport | undefined>();
+  const airport = (code: string): StatisticsAirport | undefined => {
+    if (!asked.has(code)) asked.set(code, lookup(code));
+    return asked.get(code);
+  };
   const between = (from: string, to: string): number => {
     const a = airport(from);
     const b = airport(to);

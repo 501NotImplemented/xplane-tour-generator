@@ -809,6 +809,8 @@ export const CommonKey = {
   logbookXplaneLandings: 'logbook.xplaneLandings',
   logbookXplaneMore: 'logbook.xplaneMore',
   logbookXplaneNone: 'logbook.xplaneNone',
+  logbookXplaneAircraft: 'logbook.xplaneAircraft',
+  logbookXplaneLatest: 'logbook.xplaneLatest',
   logbookRecordedTitle: 'logbook.recordedTitle',
   pathsTitle: 'paths.title',
   pathsLogbook: 'paths.logbook',
