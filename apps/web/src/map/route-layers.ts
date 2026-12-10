@@ -79,6 +79,29 @@ const empty = <G extends LineString | Point, P>(): FeatureCollection<G, P> => ({
   features: [],
 });
 
+const FullTurn = 360;
+const HalfTurn = 180;
+
+/**
+ * A line's points with each longitude within half a turn of the one before
+ * (beyond ±180 where it must be): a leg over the date line, Petropavlovsk
+ * to Adak, crosses the Pacific instead of every continent the other way.
+ */
+export function acrossDateLine(line: readonly (readonly number[])[]): number[][] {
+  const result: number[][] = [];
+  for (const point of line) {
+    const [longitude = 0, latitude = 0] = point;
+    const before = result.at(-1)?.[0];
+    let unwrapped = longitude;
+    if (before !== undefined) {
+      while (unwrapped - before > HalfTurn) unwrapped -= FullTurn;
+      while (before - unwrapped > HalfTurn) unwrapped += FullTurn;
+    }
+    result.push([unwrapped, latitude]);
+  }
+  return result;
+}
+
 /**
  * The candidate as GeoJSON. Stops are numbered from 0 (the departure); a
  * loop's return to its base is not a new stop, so the base keeps "0".
@@ -94,14 +117,19 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
   const lineOf = ([from, to]: readonly [string, string]) => {
     const a = where.get(from);
     const b = where.get(to);
-    return a === undefined || b === undefined ? [] : [[a, b]];
+    return a === undefined || b === undefined ? [] : [acrossDateLine([a, b])];
   };
   const network = candidate.segments?.flatMap(lineOf);
   const done = (candidate.doneSegments ?? []).flatMap(lineOf);
-  const coordinates = candidate.airports.flatMap((airport, index) => [
-    [airport.longitude, airport.latitude],
-    ...(candidate.legs[index]?.ifr?.points ?? []).map((point) => [point.longitude, point.latitude]),
-  ]);
+  const coordinates = acrossDateLine(
+    candidate.airports.flatMap((airport, index) => [
+      [airport.longitude, airport.latitude],
+      ...(candidate.legs[index]?.ifr?.points ?? []).map((point) => [
+        point.longitude,
+        point.latitude,
+      ]),
+    ]),
+  );
   const seen = new Set<string>();
   const stops: RouteFeatures['stops']['features'] = [];
   candidate.airports.forEach((airport, index) => {
