@@ -16,6 +16,7 @@ const route = (from: string, to: string, gap: AirlineRoute['gap'] = null): Airli
   to,
   flights: [],
   distanceNm: 100,
+  fleetClass: null,
   gap,
   viaHub: true,
 });

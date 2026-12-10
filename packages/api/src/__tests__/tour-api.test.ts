@@ -1836,6 +1836,44 @@ describe('airline routes', () => {
     expect(listed.airlines[0]).toMatchObject({ code: 'GRD', base: 'G55', routes: 7 });
   });
 
+  it('flies an airline tour as the fleet: parts split by aircraft, each its own', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-fleet-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      now: () => now,
+      newId: () => `00000000-0000-4000-8000-${String((ids += 1) + 300).padStart(12, '0')}`,
+    });
+    const input = AirlineTourInput.parse({
+      code: 'grd',
+      routes: [
+        ['G55', 'G56'],
+        ['G55', 'G65'],
+        ['G55', 'G45'],
+        ['G45', 'G44'],
+        ['G00', 'G01'],
+      ],
+      partLegs: 3,
+    });
+    const preview = await api.previewAirlineTour(input);
+    expect(preview.fleet?.reduce((sum, part) => sum + part.routes, 0)).toBe(preview.routes);
+    const view = await api.createAirlineTour(input);
+    expect(view.stages).toHaveLength(
+      (preview.fleet ?? []).reduce((sum, part) => sum + part.parts, 0),
+    );
+    const classes = await Promise.all(
+      view.grandTour.stages.map(
+        async (stage) => present(await library.get(stage.tourId)).aircraft.classId,
+      ),
+    );
+    const expected = (preview.fleet ?? []).flatMap((part) =>
+      Array.from({ length: part.parts }, () => part.aircraftClass),
+    );
+    expect(classes).toEqual(expected);
+  });
+
   it('chains the routes into an airline tour with positioning legs, and plans the rest again', async () => {
     directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-tour-'));
     const library = new TourLibrary(path.join(directory, 'tours'), 'test');

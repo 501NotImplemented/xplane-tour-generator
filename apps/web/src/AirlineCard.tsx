@@ -22,6 +22,9 @@ import { AirlineSearchDelayMs } from './airline.constants';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
 import { BusyLabel } from './BusyLabel';
 import { MyAircraftPicker } from './MyAircraftPicker';
+import { aircraftClassGroups, aircraftClassSummary } from './aircraft-class-view';
+import { AircraftClassKeys } from './generator-form';
+import { useLengthUnit } from './length-unit';
 import { TimetableCard } from './TimetableCard';
 import { errorText } from './error-text';
 import type { DrawnRoute } from './map/route-layers';
@@ -35,10 +38,13 @@ export function AirlineCard({
   onSaved: (grandTourId: string) => void;
 }) {
   const { t, i18n } = useTranslation();
+  const { unit } = useLengthUnit();
   const [search, setSearch] = useState<AirlineSearch>();
   const [query, setQuery] = useState('');
   const [airline, setAirline] = useState<ListedAirline>();
   const [aircraftClass, setAircraftClass] = useState<AircraftClassId>(AircraftClassId.jet);
+  // An opened airline: '' flies each route with the aircraft its fleet would use.
+  const [routeClass, setRouteClass] = useState<AircraftClassId | ''>('');
   const [hubsOnly, setHubsOnly] = useState(true);
   const [network, setNetwork] = useState<AirlineNetwork>();
   const [unticked, setUnticked] = useState<ReadonlySet<string>>(new Set());
@@ -77,7 +83,7 @@ export function AirlineCard({
     run(async () => {
       const next = await api.airlineNetwork({
         code: opened.code,
-        aircraftClass,
+        ...(routeClass === '' ? {} : { aircraftClass: routeClass }),
         hubsOnly,
         refresh,
         historic,
@@ -90,11 +96,12 @@ export function AirlineCard({
   useEffect(() => {
     if (airline !== undefined) void loadRoutes(airline);
     // loadRoutes is new on every render.
-  }, [airline, aircraftClass, hubsOnly]);
+  }, [airline, routeClass, hubsOnly]);
 
   const close = () => {
     setAirline(undefined);
     setNetwork(undefined);
+    setRouteClass('');
   };
 
   const toggle = (key: string): void =>
@@ -134,7 +141,29 @@ export function AirlineCard({
           <AirlineBadge airline={airline} /> {airline.name}
         </h2>
         {airline.country !== undefined && <p className="muted small">{airline.country}</p>}
-        {aircraft}
+        <label className="aircraft-field">
+          {t(CommonKey.airlinesAircraft)}{' '}
+          <select
+            value={routeClass}
+            onChange={(change) => setRouteClass(change.target.value as AircraftClassId | '')}
+          >
+            <option value="">{t(CommonKey.airlinesAsFleet)}</option>
+            {aircraftClassGroups(t).map((group) => (
+              <optgroup key={group.label} label={group.label}>
+                {group.options.map((option) => (
+                  <option key={option.id} value={option.id}>
+                    {option.text}
+                  </option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+          <span className="field-hint">
+            {routeClass === ''
+              ? t(CommonKey.airlinesAsFleetHint)
+              : aircraftClassSummary(routeClass, unit, t)}
+          </span>
+        </label>
         <label>
           <input
             type="checkbox"
@@ -212,6 +241,7 @@ export function AirlineCard({
                       <th>{t(CommonKey.airlinesColTo)}</th>
                       <th className="figure">NM</th>
                       <th className="figure">{t(CommonKey.airlinesColFlights)}</th>
+                      {routeClass === '' && <th>{t(CommonKey.airlinesColAircraft)}</th>}
                     </tr>
                   </thead>
                   <tbody>
@@ -237,6 +267,13 @@ export function AirlineCard({
                             {route.distanceNm === null ? '' : Math.round(route.distanceNm)}
                           </td>
                           <td className="figure">{route.flights.length}</td>
+                          {routeClass === '' && (
+                            <td className="muted">
+                              {route.fleetClass === null
+                                ? ''
+                                : t(AircraftClassKeys[route.fleetClass])}
+                            </td>
+                          )}
                         </tr>
                       );
                     })}
@@ -265,7 +302,7 @@ export function AirlineCard({
                   hubs={network.hubs}
                   code={network.airline.code}
                   historic={historic}
-                  aircraftClass={aircraftClass}
+                  aircraftClass={routeClass === '' ? undefined : routeClass}
                   onSaved={onSaved}
                 />
               )}

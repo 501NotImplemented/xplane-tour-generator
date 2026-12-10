@@ -9,7 +9,11 @@
  */
 import { greatCircleDistanceNm } from '../geo/great-circle';
 import { fitsAircraft } from '../generator/airport-suitability';
-import type { AircraftClass } from '../generator/generator.constants';
+import {
+  AircraftClasses,
+  AircraftClassId,
+  type AircraftClass,
+} from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
 import { csvFields } from './csv';
 
@@ -62,6 +66,8 @@ export interface AirlineRoute extends AirlinePair {
   readonly gap: RouteGap | null;
   /** Through one of the airline's hubs. */
   readonly viaHub: boolean;
+  /** The aircraft the airline would fly it with (routeFleetClass); null: none. */
+  readonly fleetClass: AircraftClassId | null;
 }
 
 export const AirlineLimit = {
@@ -166,7 +172,8 @@ export function airlineRoutes(
   pairs: readonly AirlinePair[],
   options: {
     readonly airport: (ident: string) => GeneratorAirport | undefined;
-    readonly aircraft: AircraftClass;
+    /** Undefined: each route with its own aircraft, as the airline's fleet. */
+    readonly aircraft: AircraftClass | undefined;
     readonly hubs: readonly string[];
     readonly hubsOnly: boolean;
   },
@@ -177,15 +184,50 @@ export function airlineRoutes(
     if (options.hubsOnly && !viaHub) return [];
     const a = options.airport(pair.from);
     const b = options.airport(pair.to);
+    const fleetClass = routeFleetClass(a, b);
     return [
       {
         ...pair,
         distanceNm: a === undefined || b === undefined ? null : greatCircleDistanceNm(a, b),
-        gap: gapOf(a, b, options.aircraft),
+        gap:
+          options.aircraft !== undefined
+            ? gapOf(a, b, options.aircraft)
+            : fleetClass === null
+              ? gapOf(a, b, AircraftClasses[AircraftClassId.jet])
+              : null,
         viaHub,
+        fleetClass,
       },
     ];
   });
+}
+
+/** The classes an airline's network is matched against: landplanes that fly schedules. */
+const FleetClasses: readonly AircraftClassId[] = [
+  AircraftClassId.stol,
+  AircraftClassId.lightPiston,
+  AircraftClassId.turboprop,
+  AircraftClassId.regionalTurboprop,
+  AircraftClassId.jet,
+];
+
+/**
+ * The aircraft an airline would fly a route with: the largest class that
+ * flies it at a leg length it is made for (an airliner over 200 NM, a
+ * regional turboprop over 100 NM, and so on down), else the largest that
+ * flies it at all; null when none does. Different routes of one airline
+ * get different aircraft, as its fleet has.
+ */
+export function routeFleetClass(
+  a: GeneratorAirport | undefined,
+  b: GeneratorAirport | undefined,
+): AircraftClassId | null {
+  if (a === undefined || b === undefined) return null;
+  const distance = greatCircleDistanceNm(a, b);
+  const flying = [...FleetClasses]
+    .reverse()
+    .filter((id) => gapOf(a, b, AircraftClasses[id]) === null);
+  return flying.find((id) => distance >= AircraftClasses[id].legNm.min) ?? flying[0] ?? null;
 }
 
 /** Airlines with more routes than one file holds are split by the first digit. */

@@ -7,6 +7,7 @@ import {
   airlineHubs,
   airlinePairs,
   airlineRoutes,
+  routeFleetClass,
   parseRouteList,
   parseVrsAirlines,
   parseVrsRoutes,
@@ -175,5 +176,24 @@ describe('parseVrsAirlines', () => {
       { code: 'EVY', name: '34 Squadron, RAAF', icao: 'EVY', iata: '' },
       { code: 'LOT', name: 'LOT Polish Airlines', icao: 'LOT', iata: 'LO' },
     ]);
+  });
+});
+
+describe('routeFleetClass', () => {
+  const at = (ident: string) => airports.get(ident);
+
+  it('gives an airliner route a jet, a short one a regional turboprop', () => {
+    const london = airport('EGLL', 51.47, -0.45, 3900);
+    expect(routeFleetClass(at('EPWA'), london)).toBe(AircraftClassId.jet);
+    expect(routeFleetClass(at('EPWA'), at('EPKK'))).toBe(AircraftClassId.regionalTurboprop);
+  });
+
+  it('takes a smaller aircraft where the runway is short', () => {
+    const strip = airport('EPXX', 52.4, 21.3, 700);
+    expect(routeFleetClass(at('EPWA'), strip)).toBe(AircraftClassId.lightPiston);
+  });
+
+  it('has none for an airport not in the database', () => {
+    expect(routeFleetClass(at('EPWA'), undefined)).toBeNull();
   });
 });
