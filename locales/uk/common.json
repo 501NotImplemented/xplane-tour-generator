@@ -73,7 +73,7 @@
     "removeFromTour": "Прибрати з відкритого туру"
   },
   "airports": {
-    "title": "Аеродроми",
+    "title": "База аеродромів",
     "count_one": "{{count, number}} аеродром у базі",
     "count_few": "{{count, number}} аеродроми в базі",
     "count_many": "{{count, number}} аеродромів у базі",
@@ -625,7 +625,7 @@
     "tours": "Тури",
     "fly": "Політ",
     "flights": "Льотна книжка",
-    "airports": "Аеродроми",
+    "airports": "База аеродромів",
     "settings": "Налаштування",
     "simOffline": "X-Plane не підключено",
     "simOnline": "X-Plane {{version}}",
@@ -645,7 +645,7 @@
     "series": "Серії",
     "airlines": "Авіакомпанії",
     "statistics": "Статистика",
-    "ferry": "Перегін"
+    "ferry": "Перегін літака"
   },
   "dialog": {
     "cancel": "Скасувати"
