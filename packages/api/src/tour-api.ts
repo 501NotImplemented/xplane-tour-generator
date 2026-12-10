@@ -15,6 +15,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
+  runwayFit,
   tourAircraftPerformance,
   airportNotInXPlane,
   type TourAircraftPerformance,
@@ -1143,6 +1144,38 @@ export class TourApi {
     }
     await this.library().update(tour);
     return { tour };
+  }
+
+  /**
+   * Which tours of the library the profile's aircraft can fly: the ones
+   * with an airport whose runways it cannot use (too short, or of a kind
+   * or surface it does not take), and those airports. An airport the
+   * database does not know is not counted against a tour.
+   */
+  async toursForAircraft(input: AircraftProfileIdInput): Promise<ToursForAircraft> {
+    const need = await this.profileAircraft(input.id);
+    const pool = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const fits = new Map<string, boolean>();
+    const fitsAt = (ident: string): boolean => {
+      let fit = fits.get(ident);
+      if (fit === undefined) {
+        const airport = pool.get(ident);
+        fit = airport === undefined || runwayFit(airport, need).fits;
+        fits.set(ident, fit);
+      }
+      return fit;
+    };
+    const { tours } = await this.library().list({});
+    return {
+      profile: need.name,
+      minRunwayMeters: need.minRunwayMeters,
+      unfit: tours.flatMap((tour) => {
+        const airports = [...new Set(tour.route)].filter((ident) => !fitsAt(ident));
+        return airports.length === 0 ? [] : [{ tourId: tour.id, airports }];
+      }),
+    };
   }
 
   /** The aircraft Little Navmap has open, as a tour keeps it. */
@@ -3711,6 +3744,14 @@ export interface AirlineTourPlan {
   readonly flightMinutes: number;
   /** Flown as the airline's fleet: the routes and parts of each aircraft. */
   readonly fleet?: readonly AirlineFleetPart[];
+}
+
+export interface ToursForAircraft {
+  readonly profile: string;
+  /** What the profile asks of a runway; null: any length. */
+  readonly minRunwayMeters: number | null;
+  /** The tours it cannot fly all of, with the airports it cannot use. */
+  readonly unfit: readonly { readonly tourId: string; readonly airports: readonly string[] }[];
 }
 
 export interface AirlineFleetPart {

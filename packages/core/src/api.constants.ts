@@ -130,6 +130,7 @@ export const ApiPath = {
   aircraftProfileImport: '/api/aircraft-profiles/import',
   /** DELETE: remove one. */
   aircraftProfile: '/api/aircraft-profiles/:id',
+  aircraftProfileTourFit: '/api/aircraft-profiles/:id/tour-fit',
   /** GET: the pilot's timetables; POST {save, …}: check a timetable read from a picture, and save it. */
   timetables: '/api/timetables',
   /** GET: one timetable. */

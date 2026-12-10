@@ -476,7 +476,11 @@
     "autosaved": "Saved",
     "forMyAircraft": "For my aircraft ({{name}})",
     "forMyAircraftHint": "Tours planned for the class of the aircraft picked as My aircraft",
-    "inViewOnly": "Only on the map"
+    "inViewOnly": "Only on the map",
+    "forMyProfileHint": "Only tours whose every airport has a runway {{name}} can use: long enough, of a surface it takes (its profile in Settings)",
+    "runwayUnfit_one": "Runway unfit at {{count}} airport",
+    "runwayUnfit_other": "Runway unfit at {{count}} airports",
+    "runwayUnfitHint": "{{name}} cannot use the runways at {{airports}}"
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",

@@ -290,6 +290,12 @@ export interface TimetableSummary {
 }
 
 /** What an airline tour would be (TourApi.previewAirlineTour). */
+export interface ToursForAircraft {
+  readonly profile: string;
+  readonly minRunwayMeters: number | null;
+  readonly unfit: readonly { readonly tourId: string; readonly airports: readonly string[] }[];
+}
+
 export interface AirlineTourPreview {
   readonly airline: { readonly code: string; readonly name: string };
   readonly stops: readonly { readonly ident: string; readonly positioning: boolean }[];
@@ -939,6 +945,10 @@ export const api = {
     (await expectOk(await fetch(flightPath(id)))).json() as Promise<FlightRecord>,
 
   /** Visited airports and the last landing (X-Plane's logbook and the recorder). */
+  /** The tours of the library the profile's aircraft cannot fly all of, with the airports. */
+  toursForAircraft: async (profileId: string): Promise<ToursForAircraft> =>
+    send('GET', ApiPath.aircraftProfileTourFit.replace(':id', encodeURIComponent(profileId))),
+
   pilotStatistics: async (): Promise<PilotStatisticsResponse> =>
     (
       await expectOk(await fetch(ApiPath.pilotStatistics))

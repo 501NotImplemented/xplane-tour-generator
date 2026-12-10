@@ -370,6 +370,14 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   );
   // Aircraft performance profiles for ferry flights (Phase 9).
   app.get(ApiPath.aircraftProfiles, async () => api.listAircraftProfiles());
+  app.get(
+    ApiPath.aircraftProfileTourFit,
+    handle(
+      AircraftProfileIdInput,
+      (request) => request.params,
+      (input) => api.toursForAircraft(input),
+    ),
+  );
   app.post(
     ApiPath.aircraftProfiles,
     handle(
