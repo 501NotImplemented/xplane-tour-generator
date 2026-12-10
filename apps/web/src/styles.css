@@ -2621,3 +2621,64 @@ dialog.fly-leg label:not(.choice) {
   width: 100%;
   box-sizing: border-box;
 }
+
+/* A pressed button's action runs. */
+.busy-ring {
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: -2px;
+}
+
+/* The note at the panel's foot: seen wherever the page is scrolled. */
+.toast-host {
+  position: sticky;
+  bottom: 12px;
+  z-index: 30;
+  padding: 0 16px;
+  pointer-events: none;
+}
+
+.toast {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 8px 10px 14px;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--green);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 18%);
+  pointer-events: auto;
+}
+
+.toast.error {
+  border-left-color: var(--red);
+}
+
+.toast-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.toast-text ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.toast-close {
+  flex: none;
+  display: inline-flex;
+  padding: 2px;
+  border: none;
+  background: none;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.toast-close svg {
+  width: 16px;
+  height: 16px;
+}

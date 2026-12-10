@@ -1596,5 +1596,8 @@
     "hint": "Type a name, city, ICAO or IATA code",
     "none": "No airport found",
     "results": "Airports found"
+  },
+  "toast": {
+    "close": "Close"
   }
 }
