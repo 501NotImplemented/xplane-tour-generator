@@ -87,3 +87,15 @@ export function pilotBadges(items: readonly BadgeItem[], context: BadgeContext):
 
 /** "grass-roots:3": a level of a badge, as the pilot is told about it once. */
 export const badgeLevelKey = (id: string, level: number): string => `${id}:${level}`;
+
+/** What the badges page gets: the badges, and what to tell the pilot. */
+export interface BadgesResponse {
+  /** Every badge but the hidden ones not earned yet. */
+  readonly badges: readonly BadgeState[];
+  /** Hidden badges still to find. */
+  readonly hiddenLeft: number;
+  /** Levels reached that the pilot has not been told about. */
+  readonly fresh: readonly { readonly id: string; readonly level: number }[];
+  /** The first look only: how many badges the history had already earned. */
+  readonly alreadyHad: number | null;
+}

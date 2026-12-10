@@ -26,6 +26,18 @@ section becomes the notes of the GitHub release.
   the tour, its dates and how the legs were shown flown, and the pilot's
   name (typed on the page, kept in the browser only); print it, or save
   it as a PDF from the print dialog.
+- Badges (Logbook → Badges): 54 badges for what you fly, after
+  Untappd's: airports (grass, water, heliports, high, short, large,
+  scenery installed), aircraft classes and types, countries, continents,
+  the oblasts of Ukraine, lines crossed (equator, prime meridian, date
+  line, polar circles), hours, miles, finished tours, days of the year,
+  and 16 hidden ones. Up to six levels each (1, 5, 10, 25, 50, 100;
+  bronze to platinum). Recorded flights earn them all; logbook lines the
+  ones that need no track; a flight with a teleport or replay earns
+  none. A note tells each new level once; the first time, how many your
+  past flights already earned. Kept in `badges.json`.
+- Helicopter ICAO types (R22, R44, Bell 407, S-76 and more) are
+  helicopters now, not light pistons.
 - Event catalog: arrival pages of the organisers (read 2026-12-10) for
   Classic Fighters Omaka, Abbotsford, Shuttleworth, Popham, Aviatická
   pouť, Triple Tree, Valdez, the AOPA Buckeye fly-in, SleapKosh and

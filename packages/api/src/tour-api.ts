@@ -88,7 +88,7 @@ import {
   factsOfLogbook,
   pilotBadges,
   type BadgeItem,
-  type BadgeState,
+  type BadgesResponse,
   type FlightFacts,
   type FlightRecord,
   type FlightSummary,
@@ -633,16 +633,7 @@ export interface FlightHistory {
   readonly record: (id: string) => Promise<FlightRecord | undefined>;
 }
 
-export interface BadgesResult {
-  /** Every badge but the hidden ones not earned yet. */
-  readonly badges: readonly BadgeState[];
-  /** Hidden badges still to find. */
-  readonly hiddenLeft: number;
-  /** Levels reached that the pilot has not been told about. */
-  readonly fresh: readonly { readonly id: string; readonly level: number }[];
-  /** The first look only: how many badges the history had already earned. */
-  readonly alreadyHad: number | null;
-}
+export type BadgesResult = BadgesResponse;
 
 const IsoDayLength = 'YYYY-MM-DD'.length;
 
@@ -780,8 +771,8 @@ export class TourApi {
   /**
    * The pilot's badges (awards slice 3): every badge earned and those still
    * to earn (hidden ones only once earned), and the levels reached since
-   * the pilot last looked. The first look takes every badge already earned
-   * as told, and says how many there are.
+   * the pilot last looked. Until the first levels are marked seen, it
+   * says instead how many badges the past flights had already earned.
    */
   listBadges(): Promise<BadgesResult & WithProvenance> {
     const next = this.badgesRead.then(() => this.workOutBadges());
@@ -850,14 +841,9 @@ export class TourApi {
     const fresh = firstLook
       ? []
       : reached.filter((level) => !told.has(badgeLevelKey(level.id, level.level)));
-    if (learned || firstLook) {
-      await store.write({
-        seen: firstLook
-          ? reached.map((level) => badgeLevelKey(level.id, level.level))
-          : (records.seen ?? []),
-        flights: known,
-      });
-    }
+    // Before the pilot has been told anything, every look says how many
+    // badges the past already earned, until the UI marks them seen.
+    if (learned) await store.write({ seen: records.seen, flights: known });
     return {
       badges: states.filter((state) => !state.hidden || state.level > 0),
       hiddenLeft: states.filter((state) => state.hidden && state.level === 0).length,

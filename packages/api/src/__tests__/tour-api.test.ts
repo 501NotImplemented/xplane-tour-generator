@@ -1766,7 +1766,7 @@ describe('IFR routes', () => {
     expect(await awards.list()).toHaveLength(1);
   });
 
-  it('works out the badges, tells each new level once and takes the first look as told', async () => {
+  it('works out the badges, sums up the past once and tells each new level once', async () => {
     directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
     const grass = {
       kind: 'land',
@@ -1804,6 +1804,13 @@ describe('IFR routes', () => {
     expect(first.badges.find((badge) => badge.id === 'grass-roots')?.level).toBe(1);
     expect(first.badges.some((badge) => badge.hidden)).toBe(false);
     expect(first.hiddenLeft).toBeGreaterThan(0);
+    // Still the summary until the UI has shown it.
+    expect((await api.listBadges()).alreadyHad).toBe(first.alreadyHad);
+    await api.markBadgesSeen({
+      keys: first.badges.flatMap((badge) =>
+        badge.earned.map((level) => `${badge.id}:${level.level}`),
+      ),
+    });
     // Back the same day: a $100 hamburger.
     entries.push({ ...present(entries[0]), from: 'BBBB', to: 'AAAA', line: 2 });
     const second = await api.listBadges();
