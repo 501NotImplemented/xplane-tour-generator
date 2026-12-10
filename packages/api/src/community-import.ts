@@ -270,6 +270,13 @@ function nearestFirst(legs: readonly CommunityLeg[]): CommunityLeg[] {
   return ordered.flat();
 }
 
+/** Whether a plan says where it starts and ends. */
+function placedEnds(plan: LnmplnPlan): boolean {
+  return [plan.departure, plan.destination].every(
+    (point) => Number.isFinite(point.latitude) && Number.isFinite(point.longitude),
+  );
+}
+
 /** One folder's files: one format per plan, the whole-route file out, cut at airports. */
 function folderSet(
   folder: string,
@@ -282,9 +289,12 @@ function folderSet(
   for (const file of files) {
     const stem = stemOf(file.path).toLowerCase();
     const kept = byStem.get(stem);
+    // The author's format first, unless it does not say where its ends
+    // are (MSFS 2024 saves some airports by ident) and another one does.
     const rank = (entry: CommunityPlanFile): number => {
       const at = FormatRank.indexOf(extensionOf(entry.path));
-      return at < 0 ? FormatRank.length : at;
+      const format = at < 0 ? FormatRank.length : at;
+      return placedEnds(entry.plan) ? format : format + FormatRank.length + 1;
     };
     if (kept === undefined || rank(file) < rank(kept)) {
       if (kept !== undefined) skipped.push(kept.path);
