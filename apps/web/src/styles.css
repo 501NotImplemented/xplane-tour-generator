@@ -2327,6 +2327,48 @@ button.dragging {
   font-size: 0.85em;
 }
 
+/* Tour awards: a drawn badge beside the tour's facts. */
+.award-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18em, 1fr));
+  gap: 0.75em 1.25em;
+}
+
+.award-list li,
+.award-line {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+}
+
+.award-line {
+  margin: 0.75em 0;
+}
+
+.award-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1em;
+}
+
+.award-name {
+  font-weight: 600;
+}
+
+.award-badge {
+  flex: none;
+}
+
+.award-badge-ident {
+  font:
+    700 13px system-ui,
+    sans-serif;
+  letter-spacing: 0.05em;
+  fill: #fff;
+}
+
 /* A timetable from a picture: the picture beside the grid of its lines. */
 /* Side by side where there is room; the picture above the grid in a narrow panel. */
 .timetable-split {

@@ -9,6 +9,7 @@ import { useTranslation } from 'react-i18next';
 import { CommonKey, type PilotStatisticsResponse, type StatisticsGroup } from '@xtour/core';
 import { api } from './api-client';
 import { Passport } from './Passport';
+import { AwardList } from './TourAwards';
 import type { DrawnRoute } from './map/route-layers';
 import { coverageRoute } from './coverage-view';
 
@@ -89,6 +90,7 @@ export function StatisticsCard({
             </>
           )}
 
+          <AwardList refresh={lastFlightId} />
           <Passport stamps={statistics.passport} />
           <Groups title={t(CommonKey.statisticsByAircraft)} groups={statistics.byAircraft} />
           <Groups title={t(CommonKey.statisticsByYear)} groups={statistics.byYear} />

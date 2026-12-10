@@ -391,6 +391,7 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   );
   // Aircraft performance profiles for ferry flights (Phase 9).
   app.get(ApiPath.aircraftProfiles, async () => api.listAircraftProfiles());
+  app.get(ApiPath.awards, async () => api.listAwards());
   app.get(
     ApiPath.aircraftProfileTourFit,
     handle(

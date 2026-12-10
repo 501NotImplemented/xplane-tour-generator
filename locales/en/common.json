@@ -1692,5 +1692,16 @@
     "imported_one": "Made {{count}} tour from the folder: “{{name}}”.",
     "imported_other": "Made {{count}} tours from the folder, the first “{{name}}”.",
     "updateNone": "Update “{{name}}”, made of this folder before"
+  },
+  "awards": {
+    "earned": "Tour award earned",
+    "intro": "One for each version of a tour flown to the end. The stars say how the legs were shown flown: three, every leg recorded by the app; two, recorded or found in a logbook; one, some legs marked flown by hand. An award stays when its tour is changed or deleted.",
+    "evidenceTrack": "Every leg verified by a recorded track",
+    "evidenceLogbook": "Legs recorded ({{verified}}) or found in a logbook ({{matched}})",
+    "evidenceMixed": "Some legs marked flown by hand ({{selfReported}})",
+    "title_one": "Tour awards ({{count}})",
+    "title_other": "Tour awards ({{count}})",
+    "facts_one": "version {{version}}, finished {{day}}, {{count}} leg, {{nm}} NM",
+    "facts_other": "version {{version}}, finished {{day}}, {{count}} legs, {{nm}} NM"
   }
 }

@@ -54,6 +54,7 @@ import {
   type CatalogCache,
   type FetchBytes,
   type AircraftProfileLibrary,
+  type AwardLibrary,
   type TimetableLibrary,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
@@ -125,6 +126,7 @@ export interface HttpServerServices {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft profiles (ferry flights); absent: not offered. */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  readonly awards?: AwardLibrary;
   /** The pilot's timetables read from pictures; absent: not offered. */
   readonly timetables?: TimetableLibrary;
   /** The app's texts for a saved ferry tour's briefing. */
@@ -280,6 +282,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),
     ...(services.ownEvents === undefined ? {} : { ownEvents: services.ownEvents }),
+    ...(services.awards === undefined ? {} : { awards: services.awards }),
     ...(services.aircraftProfiles === undefined
       ? {}
       : { aircraftProfiles: services.aircraftProfiles }),

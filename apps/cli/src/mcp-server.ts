@@ -782,6 +782,21 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.listAwards,
+    {
+      title: 'List tour awards',
+      description:
+        "The pilot's tour awards, newest first: one per version of a tour flown to the end, " +
+        'kept when the tour is changed or deleted. Each has the tour, dates, legs, distance and ' +
+        'how the legs were shown flown (evidence: verified by a recorded track, matched in a ' +
+        'logbook, or self-reported).',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(async () => api.listAwards()),
+  );
+
+  server.registerTool(
     ToolName.importAircraftProfile,
     {
       title: 'Import a Little Navmap performance file',
