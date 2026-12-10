@@ -156,6 +156,29 @@ describe('Little Navmap plans', () => {
     expect([long[0]?.ident, long.at(-1)?.ident]).toEqual(['P0', 'P120']);
   });
 
+  it('leaves out the airports a plan repeats among its waypoints', () => {
+    const plan = parseLnmpln(legLnmpln(from, to, leg, options));
+    const point = (ident: string, latitude: number, longitude: number) => ({
+      name: null,
+      ident,
+      type: LnmplnWaypointType.user,
+      latitude,
+      longitude,
+      altitudeFeet: null,
+    });
+    const kept = planWaypoints({
+      ...plan,
+      waypoints: [
+        point('EDFE', 49.96125, 8.643611),
+        point('dep', 49.9614, 8.6437),
+        point('LAKE', 49.7, 8.6),
+        point('app', 49.4726, 8.5142),
+        point('EDFM', 49.4725, 8.514167),
+      ],
+    });
+    expect(kept.map((waypoint) => waypoint.ident)).toEqual(['LAKE']);
+  });
+
   it('reads a plan saved by Little Navmap', () => {
     const plan = parseLnmpln(`<?xml version="1.0" encoding="UTF-8"?>
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">

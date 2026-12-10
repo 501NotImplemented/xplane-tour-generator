@@ -327,6 +327,9 @@ export function parseMsfsPln(xml: string): LnmplnPlan {
  * leg (community tours often come as one file). A plan without airports
  * between its ends is returned as it is.
  */
+const sameAirport = (a: LnmplnPoint, b: LnmplnPoint): boolean =>
+  a.ident.toUpperCase() === b.ident.toUpperCase();
+
 export function splitAtAirports(plan: LnmplnPlan): LnmplnPlan[] {
   const legs: LnmplnPlan[] = [];
   let from = plan.departure;
@@ -336,11 +339,16 @@ export function splitAtAirports(plan: LnmplnPlan): LnmplnPlan[] {
       between.push(entry);
       continue;
     }
+    // The same airport written twice in a row is no leg: nothing is flown.
+    if (sameAirport(entry, from) && between.length === 0) continue;
     legs.push({ ...plan, departure: from, destination: entry, waypoints: between });
     from = entry;
     between = [];
   }
-  legs.push({ ...plan, departure: from, destination: plan.destination, waypoints: between });
+  const repeated = sameAirport(plan.destination, from) && between.length === 0;
+  if (!(repeated && legs.length > 0)) {
+    legs.push({ ...plan, departure: from, destination: plan.destination, waypoints: between });
+  }
   return legs;
 }
 

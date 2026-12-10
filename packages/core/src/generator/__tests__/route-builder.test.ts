@@ -41,6 +41,16 @@ const context = routeContext({
 const codes = (route: GeneratorAirport[]) => buildRoute(route, context).warnings;
 
 describe('route builder', () => {
+  it('makes a leg as long as the way through its waypoints', () => {
+    const loop = buildRoute([a, a], context, [[{ latitude: 49.5, longitude: 30 }]]);
+    expect(loop.legs[0]?.distanceNm).toBeCloseTo(60, 0);
+    expect(loop.totalNm).toBeCloseTo(60, 0);
+    expect(buildRoute([a, a], context).legs[0]?.distanceNm).toBe(0);
+    expect(loop.legs[0]?.minutes).toBeGreaterThan(
+      buildRoute([a, a], context).legs[0]?.minutes ?? 0,
+    );
+  });
+
   it('values custom scenery above Gateway 3D, and both above none', () => {
     expect(sceneryValue({ installedScenery: true, gateway3d: true })).toBe(SceneryValue.installed);
     expect(sceneryValue({ installedScenery: false, gateway3d: true })).toBe(SceneryValue.gateway3d);

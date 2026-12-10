@@ -217,6 +217,24 @@ describe('splitAtAirports', () => {
     expect(legs[0]?.waypoints.map((point) => point.ident)).toEqual(['KILO']);
     expect(splitAtAirports(parseFms(fms1100))).toHaveLength(1);
   });
+
+  it('makes no leg of an airport written twice in a row', () => {
+    const plan = parseMsfsPln(
+      msfs(
+        waypoint('ZZAA', 'Airport', 'N48° 6\' 0",E25° 6\' 0"') +
+          waypoint('ZZCC', 'Airport', 'N48° 18\' 0",E25° 24\' 0"') +
+          waypoint('ZZCC', 'Airport', 'N48° 18\' 0",E25° 24\' 0"') +
+          waypoint('ZZBB', 'Airport', 'N48° 24\' 0",E25° 36\' 0"') +
+          waypoint('ZZBB', 'Airport', 'N48° 24\' 0",E25° 36\' 0"'),
+      ),
+    );
+    expect(
+      splitAtAirports(plan).map((leg) => [leg.departure.ident, leg.destination.ident]),
+    ).toEqual([
+      ['ZZAA', 'ZZCC'],
+      ['ZZCC', 'ZZBB'],
+    ]);
+  });
 });
 
 describe('planFileText', () => {

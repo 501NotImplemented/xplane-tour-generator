@@ -40,6 +40,7 @@ import {
   countryNamer,
   DefaultTourListView,
   filterTours,
+  foldedGroups,
   groupsOf,
   isFiltered,
   NoTourFilter,
@@ -134,7 +135,7 @@ export function ToursCard({
   const [favoritesOnly, setFavoritesOnly] = useState(false);
   const [filter, setFilterState] = useState<TourListFilter>(loadFilter);
   const [view, setViewState] = useState<TourListView>(loadView);
-  const [folded, setFoldedState] = useState<ReadonlySet<string>>(loadFolded);
+  const [toggled, setToggledState] = useState<ReadonlySet<string>>(loadToggled);
   const setFilter = (next: TourListFilter) => {
     setFilterState(next);
     saveListChoice(FilterStorageKey, next);
@@ -143,9 +144,9 @@ export function ToursCard({
     setViewState(next);
     saveListChoice(ViewStorageKey, next);
   };
-  const setFolded = (next: ReadonlySet<string>) => {
-    setFoldedState(next);
-    saveListChoice(FoldedStorageKey, [...next]);
+  const setToggled = (next: ReadonlySet<string>) => {
+    setToggledState(next);
+    saveListChoice(ToggledStorageKey, [...next]);
   };
   const [listing, setListing] = useState<TourListing>();
   const [tour, setTour] = useState<Tour>();
@@ -232,8 +233,8 @@ export function ToursCard({
     // Back to the list: the groups of the tour just looked at are unfolded,
     // so it is in view even when Next led into a folded group.
     const around = openId === undefined ? [] : groupsOf(groups, openId);
-    if (around.some((id) => folded.has(id)))
-      setFolded(new Set([...folded].filter((id) => !around.includes(id))));
+    const closed = around.filter((id) => folded.has(id));
+    if (closed.length > 0) setToggled(toggledOver(toggled, closed));
     onOpen(undefined);
     onShow(undefined);
   };
@@ -319,6 +320,7 @@ export function ToursCard({
   );
   const shown = filtered.length;
   const groupIds = useMemo(() => allGroupIds(groups), [groups]);
+  const folded = useMemo(() => foldedGroups(groups, toggled), [groups, toggled]);
   const problems = listing?.problems ?? [];
   // Hidden as soon as a tour is asked for, not once it has loaded: no flash of the list.
   const listShown = openId === undefined;
@@ -436,7 +438,7 @@ export function ToursCard({
             view={view}
             onView={setView}
             folded={groupIds.length === 0 ? undefined : groupIds.some((id) => folded.has(id))}
-            onFoldAll={(fold) => setFolded(new Set(fold ? groupIds : []))}
+            onFoldAll={(fold) => setToggled(new Set(fold ? [] : groups.map((group) => group.id)))}
           />
           <ContinueBlock tours={toursInProgress(filtered)} onOpen={openFromList} />
         </>
@@ -449,10 +451,7 @@ export function ToursCard({
             depth={0}
             folded={folded}
             onFold={(id) => {
-              const next = new Set(folded);
-              if (next.has(id)) next.delete(id);
-              else next.add(id);
-              setFolded(next);
+              setToggled(toggledOver(toggled, [id]));
             }}
             row={(summary) => (
               <TourRow
@@ -482,7 +481,17 @@ const FilterStorageKey = 'xtour.tours.filter';
 /** Before 0.3.0: one "sort" that also grouped. */
 const OldSortStorageKey = 'xtour.tours.sort';
 const ViewStorageKey = 'xtour.tours.view';
-const FoldedStorageKey = 'xtour.tours.folded';
+const ToggledStorageKey = 'xtour.tours.toggled';
+
+/** The groups changed by the pilot, with these flipped once more. */
+function toggledOver(toggled: ReadonlySet<string>, ids: readonly string[]): Set<string> {
+  const next = new Set(toggled);
+  for (const id of ids) {
+    if (next.has(id)) next.delete(id);
+    else next.add(id);
+  }
+  return next;
+}
 
 function allGroupIds(groups: readonly TourGroup[]): string[] {
   return groups.flatMap((group) =>
@@ -515,9 +524,9 @@ function loadView(): TourListView {
   }
 }
 
-function loadFolded(): ReadonlySet<string> {
+function loadToggled(): ReadonlySet<string> {
   try {
-    const saved = JSON.parse(localStorage.getItem(FoldedStorageKey) ?? '[]') as unknown;
+    const saved = JSON.parse(localStorage.getItem(ToggledStorageKey) ?? '[]') as unknown;
     return new Set(Array.isArray(saved) ? saved.filter((id) => typeof id === 'string') : []);
   } catch {
     return new Set();

@@ -605,6 +605,23 @@ export function groupsOf(groups: readonly TourGroup[], id: string): string[] {
   return [];
 }
 
+/**
+ * The groups shown folded: a continent (or type, or aircraft) starts
+ * folded, a country inside it open, so a long list is a short index and a
+ * click away from its tours. `toggled` holds the groups the pilot changed.
+ */
+export function foldedGroups(
+  groups: readonly TourGroup[],
+  toggled: ReadonlySet<string>,
+): Set<string> {
+  const folded = new Set<string>();
+  for (const group of groups) {
+    if (group.heading !== null && !toggled.has(group.id)) folded.add(group.id);
+    for (const inner of group.groups) if (toggled.has(inner.id)) folded.add(inner.id);
+  }
+  return folded;
+}
+
 /** Tours in progress, the most recently flown first: the list's "Continue". */
 export function toursInProgress(tours: readonly TourSummary[]): TourSummary[] {
   return tours
