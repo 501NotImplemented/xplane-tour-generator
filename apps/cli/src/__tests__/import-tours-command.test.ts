@@ -29,6 +29,8 @@ const source: AirportSource = {
   ourAirportsSnapshot: () => null,
 };
 
+/** Where the pool puts a G0n field: a plan names it there. */
+const longitudeOf = (ident: string): string => (30 + Number(ident.slice(1)) * 0.5).toFixed(6);
 const fms = (from: string, to: string): string =>
   [
     'I',
@@ -37,8 +39,8 @@ const fms = (from: string, to: string): string =>
     `ADEP ${from}`,
     `ADES ${to}`,
     'NUMENR 2',
-    `1 ${from} ADEP 300.000000 49.000000 30.000000`,
-    `1 ${to} ADES 300.000000 49.000000 30.500000`,
+    `1 ${from} ADEP 300.000000 49.000000 ${longitudeOf(from)}`,
+    `1 ${to} ADES 300.000000 49.000000 ${longitudeOf(to)}`,
   ].join('\n');
 const meta = (title: string, category = 'tour') => ({
   source: 'example.org',
