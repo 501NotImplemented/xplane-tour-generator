@@ -1361,7 +1361,8 @@
     "statusTemporaryBelow": "a spell below the minima (TEMPO or PROB)",
     "statusMarginal": "marginal VFR",
     "statusNoForecast": "no forecast yet",
-    "statusNoTaf": "no TAF within 50 NM"
+    "statusNoTaf": "no TAF within 50 NM",
+    "tourHint": "Each leg's departure and arrival at the planned times against the TAF: VFR minima (5 km, ceiling 1000 ft), or for IFR an approach minimum (800 m, 200 ft). TAFs reach about a day ahead: check the evening before you fly."
   },
   "statistics": {
     "title": "Statistics",

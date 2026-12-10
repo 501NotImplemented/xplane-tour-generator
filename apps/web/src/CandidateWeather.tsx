@@ -11,12 +11,14 @@ import type { TFunction } from 'i18next';
 import {
   AircraftClasses,
   CommonKey,
+  FlightRules,
   WeatherStatus,
   candidateWeather,
   weatherOrder,
   type AirportWeather,
   type CandidateWeather,
   type GeneratorResult,
+  type Tour,
 } from '@xtour/core';
 import { api } from './api-client';
 
@@ -170,4 +172,55 @@ function details(airport: AirportWeather, t: TFunction): string {
     );
   }
   return parts.length === 0 ? '' : ` (${parts.join('; ')})`;
+}
+
+/**
+ * A saved tour's weather: its legs at their planned times against the
+ * TAFs, VFR or IFR minima by the tour's rules (else its aircraft's).
+ * Asked for with a button; forgotten when the tour changes.
+ */
+export function TourWeather({ tour }: { tour: Tour }) {
+  const { t } = useTranslation();
+  const [weather, setWeather] = useState<CandidateWeather>();
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    setWeather(undefined);
+    setFailed(false);
+  }, [tour]);
+  if (tour.legs.length === 0) return null;
+  const visualRules =
+    tour.rules.flightRules === FlightRules.any
+      ? tour.aircraft.profile.visualRules
+      : tour.rules.flightRules === FlightRules.vfr;
+  const check = async (): Promise<void> => {
+    setBusy(true);
+    setFailed(false);
+    try {
+      const idents = [...new Set(tour.legs.flatMap((leg) => [leg.from, leg.to]))];
+      setWeather(candidateWeather(tour.legs, await api.tafs(idents), visualRules));
+    } catch {
+      setFailed(true);
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <div className="weather-check">
+      <p>
+        <button type="button" disabled={busy} onClick={() => void check()}>
+          {t(busy ? CommonKey.weatherChecking : CommonKey.weatherCheck)}
+        </button>
+        {failed && <span className="error"> {t(CommonKey.weatherFailed)}</span>}
+      </p>
+      {weather === undefined ? (
+        <p className="muted small">{t(CommonKey.weatherTourHint)}</p>
+      ) : (
+        <>
+          <WeatherSummary weather={weather} />
+          <WeatherLegs weather={weather} />
+        </>
+      )}
+    </div>
+  );
 }

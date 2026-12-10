@@ -12,6 +12,8 @@ section becomes the notes of the GitHub release.
   is one: only tours whose every airport has a runway it can use, long
   enough and of a surface it takes. A tour with such an airport is
   marked, naming the airports.
+- A saved tour's page checks the weather too: each leg's departure and
+  arrival at the planned times against the TAFs, by the tour's rules.
 
 ## 0.4.1
 
