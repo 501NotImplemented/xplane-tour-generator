@@ -73,6 +73,7 @@ import {
   resolveAppDirectories,
   XPlaneLogbookReader,
   logbookFiles,
+  pickPath,
 } from '@xtour/platform';
 import { bookletPrinter } from './booklet-printer';
 import { CompanionPairing } from './companion/companion-pairing';
@@ -531,6 +532,7 @@ async function main(): Promise<void> {
           logger.warn({ err: error }, 'logbook matching failed');
         });
       },
+      pick: (request) => pickPath(request),
     },
     sources: {
       settings: () => ({ openAipKey: settings.sources.openAipApiKey !== null }),

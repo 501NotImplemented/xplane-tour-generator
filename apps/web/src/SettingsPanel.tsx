@@ -212,7 +212,7 @@ function PathsSettings() {
   const [logbook, setLogbook] = useState('');
   const [profiles, setProfiles] = useState('');
   const [busy, setBusy] = useState(false);
-  const [failed, setFailed] = useState(false);
+  const [failed, setFailed] = useState<CommonKey>();
 
   const show = (next: PathSettings) => {
     setPaths(next);
@@ -223,21 +223,47 @@ function PathsSettings() {
     api.pathSettings().then(show, () => undefined);
   }, []);
 
-  const save = async () => {
+  const blank = (value: string) => (value.trim() === '' ? null : value.trim());
+  const save = async (next: { logbook: string; profiles: string }) => {
     setBusy(true);
-    setFailed(false);
+    setFailed(undefined);
     try {
       show(
         await api.setPaths({
-          logbook: logbook.trim() === '' ? null : logbook.trim(),
-          aircraftProfiles: profiles.trim() === '' ? null : profiles.trim(),
+          logbook: blank(next.logbook),
+          aircraftProfiles: blank(next.profiles),
         }),
       );
     } catch {
-      setFailed(true);
+      setFailed(CommonKey.pathsFailed);
     } finally {
       setBusy(false);
     }
+  };
+
+  /** Shows the Windows dialog, then keeps what was picked. */
+  const pick = async (field: 'logbook' | 'profiles', kind: 'file' | 'folder', title: CommonKey) => {
+    setBusy(true);
+    setFailed(undefined);
+    let picked: string | null;
+    try {
+      const current = field === 'logbook' ? logbook : profiles;
+      picked = (
+        await api.pickPath({
+          kind,
+          title: t(title),
+          initial: blank(current) ?? (field === 'logbook' ? (paths?.logbookRead ?? null) : null),
+          ...(kind === 'file' ? { filter: t(CommonKey.pathsLogbookFilter) } : {}),
+        })
+      ).path;
+    } catch {
+      setFailed(CommonKey.pathsPickFailed);
+      setBusy(false);
+      return;
+    }
+    setBusy(false);
+    if (picked === null) return;
+    await save(field === 'logbook' ? { logbook: picked, profiles } : { logbook, profiles: picked });
   };
 
   if (paths === undefined) return null;
@@ -250,18 +276,43 @@ function PathsSettings() {
         className="settings-paths"
         onSubmit={(event) => {
           event.preventDefault();
-          void save();
+          void save({ logbook, profiles });
         }}
       >
-        <label>
-          <span>{t(CommonKey.pathsLogbook)}</span>
+        <label htmlFor="settings-logbook">{t(CommonKey.pathsLogbook)}</label>
+        <div className="path-row">
           <input
+            id="settings-logbook"
             type="text"
             spellCheck={false}
+            placeholder={paths.logbook === null ? (paths.logbookRead ?? '') : ''}
             value={logbook}
             onChange={(event) => setLogbook(event.target.value)}
           />
-        </label>
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => void pick('logbook', 'file', CommonKey.pathsPickLogbook)}
+          >
+            {t(CommonKey.pathsPickFile)}
+          </button>
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => void pick('logbook', 'folder', CommonKey.pathsPickLogbook)}
+          >
+            {t(CommonKey.pathsPickFolder)}
+          </button>
+          {paths.logbook !== null && (
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() => void save({ logbook: '', profiles })}
+            >
+              {t(CommonKey.pathsDefault)}
+            </button>
+          )}
+        </div>
         <p className="muted small">{t(CommonKey.pathsLogbookHint)}</p>
         <p className="muted">
           {paths.logbookRead === null
@@ -271,23 +322,33 @@ function PathsSettings() {
                 count: paths.logbookFiles,
               })}
         </p>
-        <label>
-          <span>{t(CommonKey.pathsProfiles)}</span>
+        <label htmlFor="settings-profiles">{t(CommonKey.pathsProfiles)}</label>
+        <div className="path-row">
           <input
+            id="settings-profiles"
             type="text"
             spellCheck={false}
             value={profiles}
             onChange={(event) => setProfiles(event.target.value)}
           />
-        </label>
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => void pick('profiles', 'folder', CommonKey.pathsPickProfiles)}
+          >
+            {t(CommonKey.pathsPickFolder)}
+          </button>
+        </div>
         <p className="muted small">{t(CommonKey.pathsProfilesHint)}</p>
         {paths.aircraftProfiles !== null && !paths.aircraftProfilesFound && (
           <p className="warning-text">{t(CommonKey.pathsProfilesMissing)}</p>
         )}
-        <button type="submit" className="primary" disabled={busy || !changed}>
-          {t(CommonKey.pathsSave)}
-        </button>
-        {failed && <p className="error">{t(CommonKey.pathsFailed)}</p>}
+        {changed && (
+          <button type="submit" className="primary" disabled={busy}>
+            {t(CommonKey.pathsSave)}
+          </button>
+        )}
+        {failed !== undefined && <p className="error">{t(failed)}</p>}
       </form>
     </>
   );

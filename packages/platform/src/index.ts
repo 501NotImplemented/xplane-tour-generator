@@ -9,3 +9,4 @@ export * from './ui-window';
 export * from './print-to-pdf';
 export * from './little-navmap';
 export * from './xplane-logbook-reader';
+export * from './path-picker';
