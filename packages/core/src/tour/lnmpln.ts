@@ -502,7 +502,7 @@ export const planWaypoints = (plan: LnmplnPlan): TourWaypoint[] =>
         (entry) => Number.isFinite(entry.latitude) && Number.isFinite(entry.longitude),
       ),
     ),
-    TourLimit.maxStops,
+    TourLimit.maxWaypoints,
   ).map((entry, index) => {
     const ident = waypointIdent(entry.ident, index + 1);
     return {

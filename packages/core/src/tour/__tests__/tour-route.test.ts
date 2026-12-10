@@ -10,6 +10,7 @@ import {
   TourEditProblem,
   tourMatches,
 } from '../tour-route';
+import { TourLimit } from '../tour.constants';
 import type { TourLeg } from '../tour-types';
 import { fileSlug } from '../file-slug';
 import type { Tour } from '../tour-types';
@@ -49,7 +50,7 @@ describe('route edits', () => {
     );
     failsWith(TourEditProblem.tooManyStops, () =>
       applyEdits(
-        Array.from({ length: 60 }, (_, index) => `A${index}`),
+        Array.from({ length: TourLimit.maxStops }, (_, index) => `A${index}`),
         false,
         [{ kind: TourEditKind.add, index: 0, ident: 'B' }],
       ),

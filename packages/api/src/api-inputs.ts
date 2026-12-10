@@ -532,7 +532,7 @@ export const UpdateTourInput = z.object({
           .describe('The leg rules, whole; null: none of its own'),
         waypoints: z
           .array(WaypointSchema)
-          .max(TourLimit.maxStops)
+          .max(TourLimit.maxWaypoints)
           .optional()
           .describe(
             'Points the track must pass within their radius, and airports with an action ' +

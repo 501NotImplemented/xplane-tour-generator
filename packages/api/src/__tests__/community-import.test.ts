@@ -238,6 +238,28 @@ describe('tourParts', () => {
     expect(tourParts(legs, 10)).toHaveLength(1);
     expect(tourParts([], 2)).toEqual([]);
   });
+
+  it('starts a new part rather than fly a leg across an ocean between flights', () => {
+    // Sightseeing flights of ~20 NM: one near Lisbon, one near Porto, one in Australia.
+    const near = (ident: string, latitude: number, longitude: number) => ({
+      ...at(ident),
+      latitude,
+      longitude,
+    });
+    const flight = (from: ReturnType<typeof near>, to: ReturnType<typeof near>) => ({
+      file: from.ident,
+      plan: { ...plan(from.ident, to.ident), departure: from, destination: to },
+    });
+    const legs = [
+      flight(near('ZZLA', 38.7, -9.1), near('ZZLB', 38.9, -9.3)),
+      flight(near('ZZPA', 41.2, -8.6), near('ZZPB', 41.4, -8.7)),
+      flight(near('ZZSA', -33.9, 151.2), near('ZZSB', -33.7, 151.3)),
+    ];
+    expect(tourParts(legs).map((part) => route(part))).toEqual([
+      ['ZZLA-ZZLB', 'ZZPA-ZZPB'],
+      ['ZZSA-ZZSB'],
+    ]);
+  });
 });
 
 describe('withoutStop', () => {

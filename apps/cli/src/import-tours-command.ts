@@ -241,8 +241,9 @@ const truncate = (text: string, max: number): string =>
 
 function tourName(title: string, set: PlanSet, sets: number, part: number, parts: number): string {
   const folderName = set.folder.split('/').at(-1) ?? '';
-  const withFolder =
-    sets > 1 && folderName !== '' ? `${title}${NameSeparator}${folderName}` : title;
+  // A folder named as the tour itself says nothing more.
+  const named = folderName !== '' && !title.toLowerCase().includes(folderName.toLowerCase());
+  const withFolder = sets > 1 && named ? `${title}${NameSeparator}${folderName}` : title;
   const suffix = parts > 1 ? ` (${part}/${parts})` : '';
   return `${truncate(withFolder, TourLimit.maxNameLength - suffix.length)}${suffix}`;
 }

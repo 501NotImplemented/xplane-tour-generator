@@ -50,6 +50,10 @@ export const CommunityImport = {
   maxLegs: TourLimit.maxStops - 1,
   /** At least this share of joins missing: single flights. */
   collectionBreakShare: 0.5,
+  /** Flights of a pack further apart than this are not joined by a leg... */
+  maxGapNm: 300,
+  /** ...nor further than this many typical legs of the pack. */
+  gapPerLeg: 1.5,
   tag: 'community',
 } as const;
 
@@ -398,15 +402,23 @@ function stageSets(
   const sets: { readonly set: PlanSet; readonly folders: readonly string[] }[] = [];
   for (const [parent, folders] of byParent) {
     if (folders.length < MinStageFolders) continue;
-    const files = folders.flatMap((folder) => byFolder.get(folder) ?? []);
-    // A file named after its ends is one flight when each folder is a stage.
-    const stages = folders.every((folder) => planCount(byFolder.get(folder) ?? []) === 1);
-    const set = folderSet(parent, files, stages);
-    // Stages that join up are one tour. Flights of a pack (a sightseeing
-    // flight, an airline's route each) are its legs even where they do not:
-    // whole tours side by side that happen to share an airport stay apart.
-    const flights = folders.every((folder) => short.has(folder));
-    if (set.breaks === 0 || flights) sets.push({ set, folders });
+    const join = (list: readonly string[]): PlanSet => {
+      const files = list.flatMap((folder) => byFolder.get(folder) ?? []);
+      // A file named after its ends is one flight when each folder is a stage.
+      const stages = list.every((folder) => planCount(byFolder.get(folder) ?? []) === 1);
+      return folderSet(parent, files, stages);
+    };
+    // Stages that join up are one tour.
+    const whole = join(folders);
+    if (whole.breaks === 0) {
+      sets.push({ set: whole, folders });
+      continue;
+    }
+    // Flights of a pack (a sightseeing flight, an airline's route each) are
+    // its legs even where they do not join; whole tours side by side that
+    // happen to share an airport stay apart.
+    const flights = folders.filter((folder) => short.has(folder));
+    if (flights.length >= MinStageFolders) sets.push({ set: join(flights), folders: flights });
   }
   return sets;
 }
@@ -437,12 +449,20 @@ export function choosePlanSets(files: readonly CommunityPlanFile[]): PlanSet[] {
 /**
  * Legs cut into parts no longer than a tour may be. A leg that does not
  * start where the one before it ended gets a leg added in front of it on
- * import, so it counts twice.
+ * import, so it counts twice. Where the way to it is longer than such a
+ * tour flies (sightseeing flights round the world in one pack), a new part
+ * starts there instead: no leg is added across an ocean.
  */
 export function tourParts(
   legs: readonly CommunityLeg[],
   maxLegs: number = CommunityImport.maxLegs,
 ): CommunityLeg[][] {
+  const lengths = legs
+    .map((leg) => greatCircleDistanceNm(leg.plan.departure, leg.plan.destination))
+    .filter((nm) => Number.isFinite(nm))
+    .sort((a, b) => a - b);
+  const typical = lengths[Math.floor(lengths.length * Half)] ?? 0;
+  const longestGap = Math.max(CommunityImport.maxGapNm, typical * CommunityImport.gapPerLeg);
   const parts: CommunityLeg[][] = [];
   let part: CommunityLeg[] = [];
   let size = 0;
@@ -451,9 +471,13 @@ export function tourParts(
     const joins =
       before === undefined ||
       before.plan.destination.ident.toUpperCase() === leg.plan.departure.ident.toUpperCase();
+    const gap =
+      before === undefined ? 0 : greatCircleDistanceNm(before.plan.destination, leg.plan.departure);
+    // Unknown positions (MSFS 2024 saves some airports by ident): no way to tell.
+    const tooFar = !joins && Number.isFinite(gap) && gap > longestGap;
     // A gap: this leg and the one the import adds in front of it.
     const cost = joins ? 1 : 1 + 1;
-    if (part.length > 0 && size + cost > maxLegs) {
+    if (part.length > 0 && (tooFar || size + cost > maxLegs)) {
       parts.push(part);
       part = [];
       size = 0;
