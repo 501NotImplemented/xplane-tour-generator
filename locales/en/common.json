@@ -459,7 +459,9 @@
     "continueLeg": "Leg {{number}} of {{count}}: {{from}} → {{to}}",
     "continueFlown": "{{flown}} of {{count}} legs flown",
     "lnmAircraftProfile": "Aircraft profile",
-    "lnmAircraftPick": "— pick a profile —"
+    "lnmAircraftPick": "— pick a profile —",
+    "importAny": "Import…",
+    "importAnyHint": "A tour or a grand tour (.xtour), or flight plans of a tour (.lnmpln, .fms, .pln, .gpx): one leg in each."
   },
   "recorder": {
     "idle": "Recording: ready; it starts when the aircraft moves.",

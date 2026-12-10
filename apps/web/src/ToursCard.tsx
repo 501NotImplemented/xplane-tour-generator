@@ -29,6 +29,7 @@ import {
   type TourSummary,
 } from '@xtour/core';
 import { api, coverUrl, type ImportWarning, type TourListing } from './api-client';
+import { ImportAccept, PickedKind, pickedKind } from './package-kind';
 import { CoverEditor, CoverView } from './CoverEditor';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
@@ -114,7 +115,10 @@ export function ToursCard({
   activeTestFly = false,
   onRecorder,
   locales = [],
+  onGrandImported,
 }: {
+  /** A grand tour package was imported: it opens in Grand tours. */
+  onGrandImported?: (id: string) => void;
   /** The tour to open (a saved candidate, for example). */
   openId: string | undefined;
   onOpen: (id: string | undefined) => void;
@@ -255,6 +259,40 @@ export function ToursCard({
     }
   }, [openId]);
 
+  const [pickedPlans, setPickedPlans] = useState<{ readonly files: readonly File[] }>();
+
+  /**
+   * The one Import: grand tour packages go to Grand tours, tour packages
+   * are added, flight plans are put in order for one tour.
+   */
+  const importFiles = async (files: readonly File[]): Promise<void> => {
+    const plans: File[] = [];
+    for (const file of files) {
+      const kind = await pickedKind(file);
+      if (kind === PickedKind.plan) plans.push(file);
+      else if (kind === PickedKind.tour) await importFile(file);
+      else if (kind === PickedKind.grandTour) await importGrand(file);
+      else setMessage({ text: t(CommonKey.toursImportAnyHint), error: true });
+    }
+    if (plans.length > 0) setPickedPlans({ files: plans });
+  };
+
+  const importGrand = async (file: File): Promise<void> => {
+    try {
+      const result = await api.importGrandTour(file);
+      setMessage({
+        text: t(
+          result.action === 'copied' ? CommonKey.grandImportCopied : CommonKey.grandImported,
+          { name: result.view.grandTour.name, count: result.stages.length },
+        ),
+      });
+      setChanges((count) => count + 1);
+      onGrandImported?.(result.view.grandTour.id);
+    } catch (failure) {
+      setMessage({ text: errorText(failure, t), error: true });
+    }
+  };
+
   const importFile = async (file: File): Promise<void> => {
     try {
       const result = await api.importPackage(file);
@@ -347,19 +385,21 @@ export function ToursCard({
             />{' '}
             {t(CommonKey.toursFavoritesOnly)}
           </label>{' '}
-          <label className="file-button">
-            {t(CommonKey.toursImport)}
+          <label className="file-button" title={t(CommonKey.toursImportAnyHint)}>
+            {t(CommonKey.toursImportAny)}
             <input
               type="file"
-              accept=".xtour"
+              accept={ImportAccept}
+              multiple
               onChange={(event) => {
-                const file = event.target.files?.[0];
+                const files = [...(event.target.files ?? [])];
                 event.target.value = '';
-                if (file) void importFile(file);
+                if (files.length > 0) void importFiles(files);
               }}
             />
           </label>{' '}
           <LittleNavmapImport
+            picked={pickedPlans}
             onImported={(imported, warnings) => {
               setMessage({
                 text: t(CommonKey.lnmImported, { name: imported.name }),

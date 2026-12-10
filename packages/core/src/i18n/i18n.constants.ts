@@ -420,6 +420,8 @@ export const CommonKey = {
   toursNoMatch: 'tours.noMatch',
   toursProblems: 'tours.problems',
   toursImport: 'tours.import',
+  toursImportAny: 'tours.importAny',
+  toursImportAnyHint: 'tours.importAnyHint',
   toursImported: 'tours.imported',
   toursImportReplaced: 'tours.importReplaced',
   toursImportCopied: 'tours.importCopied',
