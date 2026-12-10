@@ -264,16 +264,18 @@ describe('tour list', () => {
     expect(toursInProgress(flying).map((t) => t.name)).toEqual(['New', 'Old']);
   });
 
-  it('folds continents and leaves their countries open until the pilot changes them', () => {
+  it('folds continents and their countries until the pilot opens them', () => {
     const groups = arrangeTours(Tours, DefaultTourListView, Labels, 'en');
-    expect([...foldedGroups(groups, new Set())]).toEqual([
-      'continent:EU',
-      'continent:NA',
-      'continent:-',
-    ]);
+    const folded = foldedGroups(groups, new Set());
+    expect(['continent:EU', 'continent:NA', 'continent:-'].every((id) => folded.has(id))).toBe(
+      true,
+    );
+    // Countries start folded too.
+    expect(folded.has('continent:EU/UA')).toBe(true);
     const opened = foldedGroups(groups, new Set(['continent:EU', 'continent:EU/UA']));
     expect(opened.has('continent:EU')).toBe(false);
-    expect(opened.has('continent:EU/UA')).toBe(true);
+    expect(opened.has('continent:EU/UA')).toBe(false);
+    expect(opened.has('continent:EU/DE')).toBe(true);
     const flat = arrangeTours(
       Tours,
       { ...DefaultTourListView, grouping: TourGrouping.none },
