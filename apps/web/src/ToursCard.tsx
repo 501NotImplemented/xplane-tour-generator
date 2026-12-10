@@ -314,7 +314,6 @@ export function ToursCard({
           continent: (continent) => t(ContinentKeys[continent]),
           country: countryName,
           noCountry: t(CommonKey.toursNoCountry),
-          otherCountries: t(CommonKey.toursOtherCountries),
           type: (type) => t(TourTypeKeys[type]),
           aircraft: (classId) => t(AircraftClassKeys[classId]),
         },

@@ -16,7 +16,6 @@ import path from 'node:path';
 import {
   ApiError,
   CommunityImport,
-  PlanSetKind,
   aircraftClassFor,
   medianLegNm,
   choosePlanSets,
@@ -56,13 +55,14 @@ export interface ImportToursOptions {
   readonly folder: string;
   /** Only these tour folders (their names). */
   readonly only?: readonly string[];
-  /** Also import single flights and short flights. */
-  readonly collections: boolean;
   /** Also import downloads made for MSFS only. */
   readonly msfsOnly: boolean;
   /** Stop after this many tour folders. */
   readonly limit?: number;
 }
+
+/** Options without a value. */
+const Flags = new Set(['--msfs-only']);
 
 /** Reads the options after the folder; undefined when they make no sense. */
 export function parseImportToursArguments(
@@ -74,13 +74,11 @@ export function parseImportToursArguments(
   let report: string | undefined;
   let only: string[] | undefined;
   let limit: number | undefined;
-  let collections = false;
   let msfsOnly = false;
   for (let index = 0; index < rest.length; index += 1) {
     const arg = rest[index];
     const value = rest[index + 1];
-    if (arg === '--collections') collections = true;
-    else if (arg === '--msfs-only') msfsOnly = true;
+    if (arg === '--msfs-only') msfsOnly = true;
     else if (value === undefined) return undefined;
     else if (arg === '--data') data = value;
     else if (arg === '--report') report = value;
@@ -88,11 +86,10 @@ export function parseImportToursArguments(
     else if (arg === '--limit' && Number.isInteger(Number(value)) && Number(value) > 0)
       limit = Number(value);
     else return undefined;
-    if (arg !== '--collections' && arg !== '--msfs-only') index += 1;
+    if (!Flags.has(arg ?? '')) index += 1;
   }
   return {
     folder,
-    collections,
     msfsOnly,
     ...(data === undefined ? {} : { data }),
     ...(report === undefined ? {} : { report }),
@@ -129,12 +126,12 @@ export interface ImportedTour {
 }
 
 /** The ident in the API's message for an airport it does not know. */
-const UnknownAirport = /^No airport (\S+) in the database/;
+const UnknownAirport = /^No airport (.+?) in the database/;
 
 /**
  * Imports the legs; an airport the database does not know is left out
- * (withoutStop) and the import tried again. Undefined when fewer than
- * two legs would be left.
+ * (withoutStop) and the import tried again. Undefined when no leg would
+ * be left.
  */
 async function importWithout(
   api: TourApi,
@@ -148,7 +145,7 @@ async function importWithout(
   const dropped: string[] = [];
   let current = [...legs];
   for (;;) {
-    if (current.length < CommunityImport.minLegs - 1) return undefined;
+    if (current.length === 0) return undefined;
     try {
       const result = await api.importPlans({
         ...options,
@@ -258,17 +255,8 @@ function description(meta: TourMeta): string {
   return truncate((meta.description ?? '').trim(), TourLimit.maxDescriptionLength);
 }
 
-const reasonFor = (set: PlanSet): string =>
-  set.kind === PlanSetKind.collection
-    ? `single flights (${set.breaks} of ${set.legs.length - 1} legs do not join up)`
-    : `short (${set.legs.length} leg${set.legs.length === 1 ? '' : 's'})`;
-
 /** Imports one tour folder; never throws for a bad tour, it reports it. */
-export async function importTourFolder(
-  api: TourApi,
-  folder: string,
-  options: Pick<ImportToursOptions, 'collections'>,
-): Promise<FolderReport> {
+export async function importTourFolder(api: TourApi, folder: string): Promise<FolderReport> {
   const meta = JSON.parse(
     await readFile(path.join(folder, CommunityImport.metaFile), 'utf8'),
   ) as TourMeta;
@@ -285,10 +273,10 @@ export async function importTourFolder(
   const { files, bad } = await planFiles(folder);
   if (meta.routes !== undefined) files.push(...(await routeSets(path.join(folder, meta.routes))));
   const sets = choosePlanSets(files);
-  const wanted = sets.filter((set) => options.collections || set.kind === PlanSetKind.tour);
-  const skipped = sets
-    .filter((set) => !wanted.includes(set))
-    .map((set) => ({ set: set.folder || '.', reason: reasonFor(set) }));
+  // Every set is a tour: a flight of one or two legs (a sightseeing
+  // flight) too, and a pack of single flights flown one after another.
+  const wanted = sets;
+  const skipped: { set: string; reason: string }[] = [];
   const imported: ImportedTour[] = [];
   const cover = (await readdir(folder)).find((name) => CoverFile.test(name));
   const coverBytes = cover === undefined ? undefined : await readFile(path.join(folder, cover));
@@ -306,7 +294,7 @@ export async function importTourFolder(
       try {
         const made = await importWithout(api, partLegs, { aircraftClass, name, origin });
         if (made === undefined) {
-          skipped.push({ set: where, reason: 'too few legs left after unknown airports' });
+          skipped.push({ set: where, reason: 'no leg left after unknown airports' });
           continue;
         }
         const { id } = made.tour;
@@ -386,16 +374,14 @@ export async function runImportTours(
       continue;
     }
     if (!options.msfsOnly && MsfsOnlyCategories.has(meta.category ?? '')) continue;
-    const report = await importTourFolder(api, folder, options).catch(
-      (error: unknown): FolderReport => ({
-        folder: name,
-        title: meta.title,
-        imported: [],
-        skipped: [],
-        unreadable: [],
-        error: error instanceof Error ? error.message : String(error),
-      }),
-    );
+    const report = await importTourFolder(api, folder).catch((error: unknown): FolderReport => ({
+      folder: name,
+      title: meta.title,
+      imported: [],
+      skipped: [],
+      unreadable: [],
+      error: error instanceof Error ? error.message : String(error),
+    }));
     reports.push(report);
     if (report.imported.length > 0) imported[name] = report.imported.map((tour) => tour.id);
     write(

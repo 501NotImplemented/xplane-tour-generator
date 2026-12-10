@@ -455,7 +455,6 @@
     "descending": "Descending: click for ascending",
     "collapseAll": "Collapse all",
     "expandAll": "Expand all",
-    "otherCountries": "Other countries",
     "continue": "Continue",
     "continueLeg": "Leg {{number}} of {{count}}: {{from}} → {{to}}",
     "continueFlown": "{{flown}} of {{count}} legs flown"
