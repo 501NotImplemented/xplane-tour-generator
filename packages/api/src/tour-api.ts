@@ -549,6 +549,9 @@ const planName = (fileName: string): string =>
     .trim()
     .slice(0, ApiLimit.maxTourNameLength);
 
+/** An imported plan's airport this close to the database's one of that ident is it. */
+const SameIdentNm = 20;
+
 export class TourApi {
   private readonly now: () => Date;
 
@@ -1221,8 +1224,13 @@ export class TourApi {
       fileName: string,
     ): string => {
       const typed = point.ident.trim();
+      const placed = Number.isFinite(point.latitude) && Number.isFinite(point.longitude);
       for (const candidate of [typed, typed.toUpperCase()]) {
-        if (byIdent.has(candidate)) return candidate;
+        const known = byIdent.get(candidate);
+        // The same ident far from where the plan puts it is another airport
+        // (an MSFS strip code that X-Plane gives to a field states away).
+        if (known !== undefined && (!placed || greatCircleDistanceNm(point, known) <= SameIdentNm))
+          return candidate;
       }
       let nearest: { ident: string; distance: number } | undefined;
       for (const airport of pool) {
@@ -1231,6 +1239,12 @@ export class TourApi {
           nearest = { ident: airport.ident, distance };
       }
       if (nearest !== undefined) return nearest.ident;
+      if (typed !== '' && byIdent.has(typed.toUpperCase())) {
+        throw new ApiError(
+          ApiErrorCode.notFound,
+          `No airport ${typed.toUpperCase()} in the database where ${fileName} puts it.`,
+        );
+      }
       // An ident the database does not know: the route check names it.
       if (typed !== '') return typed.toUpperCase();
       throw new ApiError(
