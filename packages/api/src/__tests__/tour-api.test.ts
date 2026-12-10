@@ -1170,6 +1170,33 @@ describe('grand tours', () => {
     });
     return { api, library };
   }
+  it("keeps an author's whole route as a grand tour, never planned again", async () => {
+    const { api } = await withGrandTours();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Round the world', request: generated.request, rank: 1 }),
+    );
+    const { grandTour } = await api.createAuthoredGrandTour({
+      name: 'Round the world',
+      tourIds: [tour.id],
+      source: 'Round the world — Pilot, flightsim.to',
+      url: 'https://flightsim.to/file/1/round-the-world',
+    });
+    expect(grandTour.stages).toEqual([
+      { number: 1, tourId: tour.id, idents: tour.stops.map((stop) => stop.ident) },
+    ]);
+    expect(grandTour.authored?.source).toBe('Round the world — Pilot, flightsim.to');
+    expect((await api.listGrandTours()).grandTours[0]?.authored).toBe(
+      'Round the world — Pilot, flightsim.to',
+    );
+    await expect(api.replanGrandTour({ id: grandTour.id })).rejects.toMatchObject({
+      code: ApiErrorCode.badGrandTour,
+    });
+    await expect(
+      api.createAuthoredGrandTour({ name: 'None', tourIds: [], source: 'x' }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.badGrandTour });
+  });
+
   const request = {
     countries: ['ua'],
     regions: [],

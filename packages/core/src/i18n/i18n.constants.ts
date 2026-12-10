@@ -797,6 +797,8 @@ export const CommonKey = {
   sourcesSaveKey: 'sources.saveKey',
   sourcesRemoveKey: 'sources.removeKey',
   sourcesFailed: 'sources.failed',
+  grandAuthored: 'grand.authored',
+  grandAuthoredPage: 'grand.authoredPage',
   logbookViews: 'logbook.views',
   logbookFlights: 'logbook.flights',
   pathsTitle: 'paths.title',

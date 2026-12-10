@@ -29,7 +29,9 @@
  *    where the one before ended, with legs between them where they do not
  *    join. A set of fewer than `minLegs` legs is a short flight (a
  *    sightseeing flight), a tour of its own unless it is one of a pack.
- * 6. A tour longer than a tour may be is cut into parts.
+ * 6. Flights of a pack too far apart to join by a leg start a new part.
+ * 7. A tour of more than `grandTourLegs` legs stays whole and is a grand
+ *    tour too, the whole tour its one stage.
  */
 import {
   AircraftClasses,
@@ -54,6 +56,8 @@ export const CommunityImport = {
   maxGapNm: 300,
   /** ...nor further than this many typical legs of the pack. */
   gapPerLeg: 1.5,
+  /** More legs than this: a grand tour too, the whole tour its one stage. */
+  grandTourLegs: 60,
   tag: 'community',
 } as const;
 

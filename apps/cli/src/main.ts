@@ -117,6 +117,7 @@ async function importTours(appData: string): Promise<number> {
         path.join(dataFolder, TourFormat.folder),
         `${Application.displayName} ${Application.version}`,
       ),
+      grandTours: new GrandTourLibrary(path.join(dataFolder, GrandTourFormat.folder)),
     });
     const reports = await runImportTours(api, dataFolder, parsed, (text) =>
       process.stderr.write(text),

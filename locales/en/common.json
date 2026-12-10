@@ -1164,7 +1164,9 @@
     "defaultName": "Grand tour of {{country}}",
     "routesFlown": "{{flown}} of {{total}} routes flown ({{percent}} %)",
     "routesFlownHint": "Either way, in the tour or not: from your logbook and recorded flights.",
-    "routesSource": "Routes from: {{source}}."
+    "routesSource": "Routes from: {{source}}.",
+    "authored": "The route of {{source}}, flown as its author laid it out.",
+    "authoredPage": "Its page"
   },
   "series": {
     "title": "Tour series",

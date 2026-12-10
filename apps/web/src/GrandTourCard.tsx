@@ -599,6 +599,19 @@ function GrandProgress({
   return (
     <div className="grand-progress">
       <h3>{view.grandTour.name}</h3>
+      {view.grandTour.authored !== undefined && (
+        <p className="muted">
+          {t(CommonKey.grandAuthored, { source: view.grandTour.authored.source })}
+          {view.grandTour.authored.url !== undefined && (
+            <>
+              {' '}
+              <a href={view.grandTour.authored.url} target="_blank" rel="noreferrer">
+                {t(CommonKey.grandAuthoredPage)}
+              </a>
+            </>
+          )}
+        </p>
+      )}
       {view.airline !== undefined && (
         <>
           <progress max={Math.max(1, view.airline.total)} value={view.airline.flown} />
@@ -665,14 +678,18 @@ function GrandProgress({
         <button type="button" onClick={() => onShow(drawnGrandTour(view))}>
           {t(CommonKey.grandShowAll)}
         </button>{' '}
-        <button
-          type="button"
-          disabled={busy}
-          title={t(CommonKey.grandReplanHint)}
-          onClick={onReplan}
-        >
-          {t(CommonKey.grandReplan)}
-        </button>{' '}
+        {view.grandTour.authored === undefined && (
+          <>
+            <button
+              type="button"
+              disabled={busy}
+              title={t(CommonKey.grandReplanHint)}
+              onClick={onReplan}
+            >
+              {t(CommonKey.grandReplan)}
+            </button>{' '}
+          </>
+        )}
         <a
           className="button"
           href={api.grandBookletUrl(view.grandTour.id, i18n.language)}
