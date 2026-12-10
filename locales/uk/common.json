@@ -1435,7 +1435,11 @@
     "byYear": "За роками",
     "group": "польотів: {{flights}}, год: {{hours}}",
     "airlines": "Мережі авіакомпаній",
-    "airlineProgress": "{{name}} ({{airline}}) — пройдено маршрутів: {{flown}} з {{total}}, {{percent}} %"
+    "airlineProgress": "{{name}} ({{airline}}) — пройдено маршрутів: {{flown}} з {{total}}, {{percent}} %",
+    "passport": "Паспорт",
+    "passportIntro": "Штамп за кожну країну, де ви сідали: де й коли була перша посадка.",
+    "passportContinent": "{{continent}}: {{stamped}} з {{total}}",
+    "passportCounts": "Посадок: {{landings}}, аеродромів: {{airports}}"
   },
   "profiles": {
     "title": "Профілі літаків",

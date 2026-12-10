@@ -1379,7 +1379,11 @@
     "byYear": "By year",
     "group": "{{flights}} flights, {{hours}} h",
     "airlines": "Airline networks",
-    "airlineProgress": "{{name}} ({{airline}}): {{flown}} of {{total}} routes flown, {{percent}} %"
+    "airlineProgress": "{{name}} ({{airline}}): {{flown}} of {{total}} routes flown, {{percent}} %",
+    "passport": "Passport",
+    "passportIntro": "A stamp for every country you have landed in: where and when you first landed there.",
+    "passportContinent": "{{continent}}: {{stamped}} of {{total}}",
+    "passportCounts": "Landings: {{landings}}, airports: {{airports}}"
   },
   "profiles": {
     "title": "Aircraft profiles",

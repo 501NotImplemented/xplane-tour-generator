@@ -79,6 +79,24 @@ describe('pilot statistics', () => {
     expect(statistics.distanceNm).toBeGreaterThan(statistics.longest?.distanceNm ?? 0);
   });
 
+  it('stamps the passport with each country first landed in', () => {
+    const { passport } = pilotStatistics(
+      [
+        entry('2026-03-08', 'UKLL', 'EPRZ', 1.0),
+        entry('2026-03-07', 'UKKK', 'UKLL', 2.5),
+        entry('2026-03-09', 'EPRZ', 'EPRZ', 0.5, 'Piper PA-28', 3),
+        // Took off and never landed: no stamp.
+        entry('2026-03-10', 'EPRZ', 'UKKK', 1.0, 'Piper PA-28', 0),
+      ],
+      [],
+      (ident) => airports[ident],
+    );
+    expect(passport).toEqual([
+      { country: 'UA', day: '2026-03-07', airport: 'UKLL', landings: 1, airports: 1 },
+      { country: 'PL', day: '2026-03-08', airport: 'EPRZ', landings: 4, airports: 1 },
+    ]);
+  });
+
   it('is empty without flights', () => {
     expect(pilotStatistics([], [], () => undefined)).toMatchObject({
       flights: 0,
