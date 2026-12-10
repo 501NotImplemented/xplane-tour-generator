@@ -90,6 +90,26 @@ describe('choosePlanSets', () => {
     expect(route(set?.legs ?? [])).toEqual(['ZZAA-ZZBB', 'ZZBB-ZZCC', 'ZZCC-ZZDD', 'ZZDD-ZZEE']);
   });
 
+  it('tells sightseeing loops from the same airport apart by their points', () => {
+    const [set] = choosePlanSets([
+      file('everest/ktm-lukla.pln', 'ZZKT', 'ZZLK'),
+      file('everest/lukla-loop.pln', 'ZZLK', 'NAMCHE', 'BASECAMP', 'ZZLK'),
+      file('everest/lukla-short.pln', 'ZZLK', 'TENGBOCHE', 'ZZLK'),
+    ]);
+    expect(set?.legs).toHaveLength(3);
+  });
+
+  it('puts files named by their airports in the order they are flown', () => {
+    const [set] = choosePlanSets([
+      file('ZZDD ZZEE.pln', 'ZZDD', 'ZZEE'),
+      file('ZZBB ZZCC.pln', 'ZZBB', 'ZZCC'),
+      file('ZZCC ZZDD.pln', 'ZZCC', 'ZZDD'),
+      file('ZZAA ZZBB.pln', 'ZZAA', 'ZZBB'),
+    ]);
+    expect(route(set?.legs ?? [])).toEqual(['ZZAA-ZZBB', 'ZZBB-ZZCC', 'ZZCC-ZZDD', 'ZZDD-ZZEE']);
+    expect(set?.kind).toBe(PlanSetKind.tour);
+  });
+
   it('keeps the legs of a week, not the whole tour filed next to them', () => {
     const [set] = choosePlanSets([
       file('10.pln', 'ZZCC', 'ZZDD'),

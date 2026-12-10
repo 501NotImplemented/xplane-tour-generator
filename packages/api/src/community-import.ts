@@ -112,8 +112,20 @@ function countBreaks(legs: readonly CommunityLeg[]): number {
 /** Of a file's legs, this share flown already makes it a repeat. */
 const RepeatShare = 0.7;
 
-const legKey = (leg: CommunityLeg): string =>
-  `${leg.plan.departure.ident.toUpperCase()}>${leg.plan.destination.ident.toUpperCase()}`;
+/** How many points tell one sightseeing loop from another. */
+const LoopPoints = 3;
+
+/**
+ * A leg by its airports; a loop (back where it started) also by its first
+ * points: Lukla over the Everest is not Lukla over Gokyo.
+ */
+function legKey(leg: CommunityLeg): string {
+  const from = leg.plan.departure.ident.toUpperCase();
+  const to = leg.plan.destination.ident.toUpperCase();
+  if (from !== to) return `${from}>${to}`;
+  const points = leg.plan.waypoints.slice(0, LoopPoints).map((point) => point.ident.toUpperCase());
+  return `${from}>${to}:${points.join(' ')}`;
+}
 
 /**
  * Whether legs mostly fly what is already there, the same way: another
@@ -131,6 +143,8 @@ function byway(legs: readonly CommunityLeg[], leg: CommunityLeg): boolean {
   const others = legs.filter((other) => other !== leg);
   const from = leg.plan.departure.ident.toUpperCase();
   const to = leg.plan.destination.ident.toUpperCase();
+  // A sightseeing loop goes nowhere: no steps can stand for it.
+  if (from === to) return false;
   for (let start = 0; start < others.length; start += 1) {
     if (others[start]?.plan.departure.ident.toUpperCase() !== from) continue;
     for (let end = start; end < others.length; end += 1) {
@@ -145,6 +159,37 @@ function byway(legs: readonly CommunityLeg[], leg: CommunityLeg): boolean {
     }
   }
   return false;
+}
+
+/**
+ * Files named in no useful order ("EHBK EHRD", "LFGW LFQV", "LFSG LFGW"…)
+ * put in the order they are flown, when they join up into one route; in
+ * the order of their names otherwise.
+ */
+function inFlyingOrder(
+  files: readonly CommunityPlanFile[],
+  split: ReadonlyMap<CommunityPlanFile, readonly CommunityLeg[]>,
+): CommunityPlanFile[] {
+  const ends = (file: CommunityPlanFile) => {
+    const legs = split.get(file) ?? [];
+    return {
+      from: legs[0]?.plan.departure.ident.toUpperCase(),
+      to: legs.at(-1)?.plan.destination.ident.toUpperCase(),
+    };
+  };
+  if (countBreaks(files.flatMap((file) => split.get(file) ?? [])) === 0) return [...files];
+  const arrivals = new Set(files.map((file) => ends(file).to));
+  const first = files.find((file) => !arrivals.has(ends(file).from)) ?? files[0];
+  const chain: CommunityPlanFile[] = [];
+  const left = new Set(files);
+  for (let file = first; file !== undefined;) {
+    chain.push(file);
+    left.delete(file);
+    const at: string | undefined = ends(file).to;
+    const next = [...left].filter((other) => ends(other).from === at);
+    file = next.length === 1 ? next[0] : undefined;
+  }
+  return left.size === 0 ? chain : [...files];
 }
 
 /** One folder's files: one format per plan, the whole-route file out, cut at airports. */
@@ -185,6 +230,7 @@ function folderSet(folder: string, files: readonly CommunityPlanFile[]): PlanSet
   });
   for (const whole of wholes) skipped.push(whole.path);
   ordered = ordered.filter((file) => !wholes.includes(file));
+  ordered = inFlyingOrder(ordered, split);
   // The same route again for another simulator ("-MSFS2020", "-P3D", a
   // "FULL" file next to its parts): flown once. Joined after the first, it
   // would fly the route twice, with a leg from its end back to its start.
