@@ -63,7 +63,7 @@ describe('tour view', () => {
     expect(importWarningText({ code: 'unresolved-airport', ident: 'GONE' }, uk)).toBe(
       'GONE немає в базі аеродромів',
     );
-    expect(statusText('in-progress', uk)).toBe('у процесі');
+    expect(statusText('in-progress', uk)).toBe('триває');
   });
 
   it('asks X-Plane about each airport once, and explains the answer', async () => {
