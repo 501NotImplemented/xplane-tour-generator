@@ -106,7 +106,8 @@ diversion. A leg you flew without recording can simply be marked as
 flown. Recording can be switched off in one click.
 
 - **X-Plane's own logbook** is read too, from the installation or from
-  any file or folder you point it at.
+  any file or folder you point it at, and so are the X-Plane flights in
+  Little Navmap's logbook.
 - **Replay** a recorded flight on the map, and see how closely it
   followed the planned leg.
 - **Statistics:** hours, landings, distance, airports, countries and

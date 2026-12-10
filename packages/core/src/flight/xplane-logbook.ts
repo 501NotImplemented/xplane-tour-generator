@@ -35,6 +35,8 @@ export interface LogbookEntry {
   readonly aircraftType: string;
   /** Line number in the file, 1-based: entries in file order are in flown order. */
   readonly line: number;
+  /** Where it was read: absent, X-Plane's logbook; or Little Navmap's. */
+  readonly source?: 'littleNavmap' | undefined;
 }
 
 const ident = (text: string): string => text.trim().toUpperCase();

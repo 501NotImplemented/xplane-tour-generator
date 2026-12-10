@@ -79,7 +79,7 @@ describe('mergeLogbook', () => {
       [flight('a', '2026-03-07T10:00:00Z', 'UKKK', null)],
       [entry(1, '2026-03-01', 'UKLL', 'UKLI'), entry(2, '2026-03-07', 'UKLL', 'UKLI')],
     );
-    expect(rows.map((row) => row.key)).toEqual(['flight-a', 'xplane-2', 'xplane-1']);
+    expect(rows.map((row) => row.key)).toEqual(['flight-a', 'logbook-1', 'logbook-0']);
   });
 });
 
@@ -99,7 +99,7 @@ describe('filterLogbook', () => {
     ]);
     expect(filterLogbook(rows, LogbookFilter.xplane).map((row) => row.key)).toEqual([
       'flight-a',
-      'xplane-4',
+      'logbook-1',
     ]);
     expect(filterLogbook(rows, LogbookFilter.all)).toHaveLength(3);
   });
