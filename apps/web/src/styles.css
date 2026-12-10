@@ -2320,3 +2320,15 @@ dialog.fly-leg label:not(.choice) {
   cursor: pointer;
   margin: 12px 0 4px;
 }
+
+/* X-Plane's logbook: one compact row per flight. */
+.logbook-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.logbook-table td {
+  padding: 3px 6px 3px 0;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--rule);
+}

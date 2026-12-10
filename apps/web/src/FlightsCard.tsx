@@ -46,7 +46,7 @@ export function FlightsCard({ lastFlightId, onOpen, onReplay, onOffRoute }: Flig
   if (flights === undefined) return error === undefined ? null : <p className="error">{error}</p>;
   return (
     <section className="card flights">
-      <h2>{t(CommonKey.flightsTitle)}</h2>
+      <h2>{t(CommonKey.logbookRecordedTitle)}</h2>
       {flights.length === 0 && <p className="muted">{t(CommonKey.flightsNone)}</p>}
       <ul className="flight-list">
         {flights.map((flight) => (

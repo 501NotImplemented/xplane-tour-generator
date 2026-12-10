@@ -1523,6 +1523,13 @@
   },
   "logbook": {
     "views": "Logbook pages",
-    "flights": "Flights"
+    "flights": "Flights",
+    "xplaneTitle": "X-Plane's logbook",
+    "xplaneCount": "{{count}} flights, newest first.",
+    "xplaneHours": "{{hours}} h",
+    "xplaneLandings": "landings: {{count}}",
+    "xplaneMore": "Show {{count}} more",
+    "xplaneNone": "X-Plane's logbook has no flights, or none is read: see Settings.",
+    "recordedTitle": "Recorded by the app"
   }
 }

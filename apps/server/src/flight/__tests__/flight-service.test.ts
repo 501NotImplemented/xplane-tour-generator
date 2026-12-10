@@ -262,6 +262,18 @@ describe('FlightService', () => {
     expect((await service().pilotHistory()).logbookFlights).toBe(0);
   });
 
+  it("lists X-Plane's logbook lines, the latest first", async () => {
+    const entries = parseXPlaneLogbook(
+      [
+        '2 270614  EDFE  EDFM   1   0.5   0.5   0.0   0.0   D-EABC  C172',
+        '2 270615  EDFM  EDFE   2   0.6   0.6   0.0   0.0   D-EABC  C172',
+      ].join('\n'),
+    );
+    const target = service([A, B, C], async () => ({ entries, changed: false }));
+    expect((await target.logbook()).entries.map((entry) => entry.to)).toEqual(['EDFE', 'EDFM']);
+    expect((await service().logbook()).entries).toEqual([]);
+  });
+
   it('gives the statistics of the logbook and the recorder, with the routes flown', async () => {
     const entries = parseXPlaneLogbook(
       '2 260307  EDFE  EDFM   1   1.5   1.5   0.0   0.0   D-EABC  C172',

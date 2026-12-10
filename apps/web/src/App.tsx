@@ -52,6 +52,7 @@ import {
   saveSection,
 } from './shell.constants';
 import { LogbookPanelId, LogbookTabs } from './LogbookSection';
+import { XPlaneLogbookList } from './XPlaneLogbookList';
 import { useTheme } from './theme';
 import { PanelResizer, usePanelWidth } from './PanelResizer';
 
@@ -335,12 +336,15 @@ export function App() {
               <LogbookTabs view={logbookView} onView={setLogbookView} />
               <div id={LogbookPanelId} role="tabpanel">
                 {logbookView === LogbookView.flights ? (
-                  <FlightsCard
-                    lastFlightId={lastFlightId}
-                    onOpen={setOpenFlight}
-                    onReplay={setReplayPoint}
-                    onOffRoute={setOffRoute}
-                  />
+                  <>
+                    <FlightsCard
+                      lastFlightId={lastFlightId}
+                      onOpen={setOpenFlight}
+                      onReplay={setReplayPoint}
+                      onOffRoute={setOffRoute}
+                    />
+                    <XPlaneLogbookList revision={lastFlightId} />
+                  </>
                 ) : (
                   <StatisticsCard lastFlightId={lastFlightId} onShow={setStatisticsRoute} />
                 )}

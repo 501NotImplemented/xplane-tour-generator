@@ -272,6 +272,12 @@ export class FlightService {
   }
 
   /** Visited airports and the last landing, from X-Plane's logbook and the recorder. */
+  /** X-Plane's logbook lines, newest first (the last line of the file is the latest). */
+  async logbook(): Promise<{ readonly entries: readonly LogbookEntry[] }> {
+    const entries = (await this.readLogbook()).entries;
+    return { entries: [...entries].reverse() };
+  }
+
   async pilotHistory(): Promise<PilotHistory> {
     const entries = (await this.readLogbook()).entries;
     const flights = await this.options.flights.list(HistoryFlights);

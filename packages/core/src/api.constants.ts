@@ -122,6 +122,8 @@ export const ApiPath = {
   flights: '/api/flights',
   flight: '/api/flights/:id',
   pilotHistory: '/api/pilot/history',
+  /** GET: X-Plane's logbook as read, newest flight first. */
+  pilotLogbook: '/api/pilot/logbook',
   /** GET: the aircraft profiles; POST {id?, profile}: save one. */
   aircraftProfiles: '/api/aircraft-profiles',
   /** POST {fileName, text}: a Little Navmap performance file into a new profile. */

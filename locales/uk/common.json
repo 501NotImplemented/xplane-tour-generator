@@ -1579,6 +1579,13 @@
   },
   "logbook": {
     "views": "Сторінки льотної книжки",
-    "flights": "Польоти"
+    "flights": "Польоти",
+    "xplaneTitle": "Логбук X-Plane",
+    "xplaneCount": "Польотів: {{count}}, найновіші вгорі.",
+    "xplaneHours": "{{hours}} год",
+    "xplaneLandings": "посадок: {{count}}",
+    "xplaneMore": "Показати ще {{count}}",
+    "xplaneNone": "У логбуку X-Plane польотів немає або він не читається: див. Налаштування.",
+    "recordedTitle": "Записані застосунком"
   }
 }
