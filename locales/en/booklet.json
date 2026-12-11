@@ -25,7 +25,8 @@
   },
   "map": {
     "title": "Route",
-    "caption": "Legs numbered in the order they are flown."
+    "caption": "Legs numbered in the order they are flown.",
+    "marks": "Green triangles: sights worth noting; blue dots: VFR reporting points (filled: compulsory)."
   },
   "table": {
     "title": "Legs",

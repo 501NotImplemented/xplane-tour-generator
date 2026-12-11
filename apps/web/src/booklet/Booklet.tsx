@@ -48,6 +48,7 @@ import { Markdown } from '../MarkdownText';
 import { briefingTextIn, briefingTitles, legBriefingIn, titleIn } from '../briefing-view';
 import { legCustoms, legRuleLines, tourRuleLines } from '../rule-text';
 import { AirspaceList, ReportingPointList, SightList } from '../LegSights';
+import type { MapMark } from './booklet-map';
 import { RouteMapSvg } from './RouteMapSvg';
 import './booklet.css';
 
@@ -159,6 +160,36 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
     terrain,
   };
 }
+
+/** Each leg's sights and reporting points, for the printed route map. */
+function mapMarksOf(loaded: Loaded): {
+  sights: (MapMark[] | undefined)[];
+  points: (MapMark[] | undefined)[];
+} {
+  return {
+    sights: loaded.sights.map((sights) =>
+      sights?.map((sight) => ({
+        kind: 'sight' as const,
+        name: sight.name,
+        latitude: sight.latitude,
+        longitude: sight.longitude,
+      })),
+    ),
+    points: loaded.reportingPoints.map((found) =>
+      found?.points.map((point) => ({
+        kind: 'point' as const,
+        name: point.name,
+        latitude: point.latitude,
+        longitude: point.longitude,
+        compulsory: point.compulsory,
+      })),
+    ),
+  };
+}
+
+const hasMarks = (loaded: Loaded): boolean =>
+  loaded.sights.some((sights) => sights != null && sights.length > 0) ||
+  loaded.reportingPoints.some((found) => found != null && found.points.length > 0);
 
 /** Where a briefing's # heading sits: under the h2 of a page, the h3 of a leg card. */
 const BriefingHeading = { overview: 3, leg: 4 } as const;
@@ -298,9 +329,15 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
 
       <section className="sheet">
         <h2>{t(BookletKey.mapTitle)}</h2>
-        <RouteMapSvg stops={stopsOnMap} legs={tour.legs} onReady={onMapReady} />
+        <RouteMapSvg
+          stops={stopsOnMap}
+          legs={tour.legs}
+          onReady={onMapReady}
+          marks={mapMarksOf(loaded)}
+        />
         <p className="caption">
-          {t(BookletKey.mapCaption)} {t(BookletKey.sourcesMap)}
+          {t(BookletKey.mapCaption)}
+          {hasMarks(loaded) && ` ${t(BookletKey.mapMarks)}`} {t(BookletKey.sourcesMap)}
         </p>
         <h2>{t(BookletKey.overviewTitle)}</h2>
         {tour.description !== '' && <p className="description">{tour.description}</p>}

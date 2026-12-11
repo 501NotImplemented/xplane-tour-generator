@@ -16,6 +16,8 @@ section becomes the notes of the GitHub release.
   few fields to pick from, each way within 100 NM. A button beside Surprise
   Me, "$100 hamburger from here" on the map, and the MCP tool
   `hundred_dollar_hamburger`.
+- The booklet's route map shows each leg's sights and VFR reporting
+  points.
 - Grand tours clear customs at the border too: an airport of entry is put
   in on each side of a border leg where a target is not one.
 - Clear customs at the border: airports of entry for the UK, Ireland,

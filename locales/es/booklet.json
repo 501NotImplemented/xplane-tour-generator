@@ -25,7 +25,8 @@
   },
   "map": {
     "title": "Ruta",
-    "caption": "Tramos numerados en el orden de vuelo."
+    "caption": "Tramos numerados en el orden de vuelo.",
+    "marks": "Triángulos verdes: lugares de interés; puntos azules: puntos de notificación VFR (rellenos: obligatorios)."
   },
   "table": {
     "title": "Tramos",

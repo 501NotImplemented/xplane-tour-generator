@@ -25,7 +25,8 @@
   },
   "map": {
     "title": "Itinéraire",
-    "caption": "Étapes numérotées dans l’ordre de vol."
+    "caption": "Étapes numérotées dans l’ordre de vol.",
+    "marks": "Triangles verts : sites à remarquer ; points bleus : points de compte rendu VFR (pleins : obligatoires)."
   },
   "table": {
     "title": "Étapes",

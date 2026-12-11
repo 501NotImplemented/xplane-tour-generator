@@ -25,7 +25,8 @@
   },
   "map": {
     "title": "Percorso",
-    "caption": "Tratte numerate nell'ordine di volo."
+    "caption": "Tratte numerate nell'ordine di volo.",
+    "marks": "Triangoli verdi: luoghi da notare; punti blu: punti di riporto VFR (pieni: obbligatori)."
   },
   "table": {
     "title": "Tratte",

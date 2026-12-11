@@ -25,7 +25,8 @@
   },
   "map": {
     "title": "Route",
-    "caption": "Etappen in der Reihenfolge nummeriert, in der sie geflogen werden."
+    "caption": "Etappen in der Reihenfolge nummeriert, in der sie geflogen werden.",
+    "marks": "Grüne Dreiecke: Sehenswertes; blaue Punkte: VFR-Meldepunkte (gefüllt: Pflichtmeldepunkte)."
   },
   "table": {
     "title": "Etappen",
