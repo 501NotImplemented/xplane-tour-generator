@@ -28,6 +28,7 @@ import {
   type CatalogView,
   type Sight,
   type RouteStrip,
+  type SightDensity,
   type SourceSettings,
   type PathSettings,
   type CompanionStatus,
@@ -575,6 +576,27 @@ export const api = {
     if (response.status === HttpNotFound) return null;
     return (await expectOk(response)).json() as Promise<Sight[]>;
   },
+
+  /** How many sights a leg shows. */
+  sightDensity: async (): Promise<SightDensity> =>
+    (
+      (await (await expectOk(await fetch(ApiPath.settingsSightDensity))).json()) as {
+        density: SightDensity;
+      }
+    ).density,
+
+  setSightDensity: async (density: SightDensity): Promise<SightDensity> =>
+    (
+      (await (
+        await expectOk(
+          await fetch(ApiPath.settingsSightDensity, {
+            method: 'PUT',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ density }),
+          }),
+        )
+      ).json()) as { density: SightDensity }
+    ).density,
 
   /** The ground under a leg (Open-Meteo); null: an airport is unknown or the leg too long. */
   legTerrain: async (from: string, to: string): Promise<RouteStrip | null> => {

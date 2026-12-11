@@ -11,6 +11,7 @@ import {
   CommonKey,
   ReportingPointLimit,
   ReportingPointSource,
+  SightDensity,
   SightLimit,
   type LegAirspaces,
   type LegReportingPoints,
@@ -20,6 +21,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { RouteStrip } from './RouteStrip';
+import { chooseSightDensity, useSightDensity } from './sight-density';
 import {
   airspaceAlong,
   airspaceKind,
@@ -193,6 +195,7 @@ export function LegSights({
   const [points, setPoints] = useState<Loading<LegReportingPoints | null>>('loading');
   const [airspaces, setAirspaces] = useState<Loading<LegAirspaces | null>>('loading');
   const [mapKey] = useState(() => Symbol(`${from}-${to}`));
+  const density = useSightDensity();
 
   useEffect(() => {
     let live = true;
@@ -215,7 +218,7 @@ export function LegSights({
     return () => {
       live = false;
     };
-  }, [from, to, distanceNm, i18n.language]);
+  }, [from, to, distanceNm, i18n.language, density]);
 
   useEffect(() => {
     setLegMarks(mapKey, {
@@ -238,7 +241,12 @@ export function LegSights({
       <SightList
         sights={sights}
         distanceNm={distanceNm}
-        heading={<h4>{t(CommonKey.sightsTitle)}</h4>}
+        heading={
+          <div className="sights-heading">
+            <h4>{t(CommonKey.sightsTitle)}</h4>
+            <SightDensityChoice density={density} />
+          </div>
+        }
       />
       <ReportingPointList found={points} heading={<h4>{t(CommonKey.vrpTitle)}</h4>} />
       <AirspaceList
@@ -247,6 +255,31 @@ export function LegSights({
         from={from}
         distanceNm={distanceNm}
       />
+    </div>
+  );
+}
+
+const DensityKeys: Readonly<Record<SightDensity, CommonKey>> = {
+  [SightDensity.fewer]: CommonKey.sightsFewer,
+  [SightDensity.normal]: CommonKey.sightsNormal,
+  [SightDensity.more]: CommonKey.sightsMore,
+};
+
+/** "Fewer · Normal · More": how many sights every leg shows. */
+function SightDensityChoice({ density }: { readonly density: SightDensity }) {
+  const { t } = useTranslation();
+  return (
+    <div className="segmented small" role="group" aria-label={t(CommonKey.sightsDensity)}>
+      {Object.values(SightDensity).map((choice) => (
+        <button
+          key={choice}
+          type="button"
+          aria-pressed={density === choice}
+          onClick={() => void chooseSightDensity(choice).catch(() => undefined)}
+        >
+          {t(DensityKeys[choice])}
+        </button>
+      ))}
     </div>
   );
 }

@@ -27,7 +27,11 @@ describe('SettingsStore', () => {
     await writeFile(path.join(temporary, 'settings.json'), '{"ui":{"language":"uk"}}');
     const result = await new SettingsStore(temporary).load();
     expect(result.kind).toBe('loaded');
-    expect(result.settings.ui).toEqual({ language: 'uk', openWindowOnStart: true });
+    expect(result.settings.ui).toEqual({
+      language: 'uk',
+      openWindowOnStart: true,
+      sightDensity: 'normal',
+    });
     expect(result.settings.catalogs.urls).toEqual([SharedCatalogUrl]);
   });
 

@@ -8,6 +8,7 @@
  */
 import {
   SightClasses,
+  SightDensity,
   SightLimit,
   corridorBoxes,
   legSights,
@@ -275,32 +276,38 @@ export interface LegSightsOptions {
  */
 export function legSightsLookup(
   options: LegSightsOptions,
-): (leg: SightsLeg, uiLanguage: string) => Promise<Sight[]> {
-  const cache = new Map<string, Promise<Sight[]>>();
+): (leg: SightsLeg, uiLanguage: string, density?: SightDensity) => Promise<Sight[]> {
+  // The candidates are kept; the choice is made for each call, at its density.
+  const cache = new Map<string, Promise<readonly SightCandidate[]>>();
   const now = options.now ?? (() => new Date());
-  const fresh = async (key: string, leg: SightsLeg, uiLanguage: string): Promise<Sight[]> => {
+  const fresh = async (
+    key: string,
+    leg: SightsLeg,
+    uiLanguage: string,
+  ): Promise<readonly SightCandidate[]> => {
     const kept = await options.store?.read(key);
     if (
       kept !== undefined &&
       now().getTime() - Date.parse(kept.fetchedAt) < SightLimit.cacheDays * MillisecondsPerDay
     )
-      return legSights(leg.from, leg.to, kept.candidates);
+      return kept.candidates;
     const found = await findSightCandidates(leg.from, leg.to, uiLanguage, options.fetchJson);
     if (found.complete)
       await options.store?.write(key, {
         fetchedAt: now().toISOString(),
         candidates: found.candidates,
       });
-    return legSights(leg.from, leg.to, found.candidates);
+    return found.candidates;
   };
-  return (leg, uiLanguage) => {
+  return async (leg, uiLanguage, density = SightDensity.normal) => {
     const key = `${leg.from.ident}|${leg.to.ident}|${uiLanguage}`;
-    const cached = cache.get(key);
-    if (cached !== undefined) return cached;
-    if (cache.size >= CacheLimit) cache.clear();
-    const lookup = fresh(key, leg, uiLanguage);
-    cache.set(key, lookup);
-    lookup.catch(() => cache.delete(key));
-    return lookup;
+    let lookup = cache.get(key);
+    if (lookup === undefined) {
+      if (cache.size >= CacheLimit) cache.clear();
+      lookup = fresh(key, leg, uiLanguage);
+      cache.set(key, lookup);
+      lookup.catch(() => cache.delete(key));
+    }
+    return legSights(leg.from, leg.to, await lookup, undefined, density);
   };
 }

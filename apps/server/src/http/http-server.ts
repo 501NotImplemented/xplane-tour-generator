@@ -26,6 +26,8 @@ import {
   type MetarReports,
   type TafReports,
   type Sight,
+  SightDensity,
+  type SightDensitySettings,
   type RouteStrip,
   type SourceSettings,
   type PathSettings,
@@ -94,6 +96,11 @@ export interface HttpServerServices {
   readonly startedAt: number;
   readonly uiLanguage: () => string;
   readonly setUiLanguage: (language: string) => Promise<void>;
+  /** How many sights a leg shows; absent: always normal. */
+  readonly sightDensity?: {
+    readonly get: () => SightDensity;
+    readonly set: (density: SightDensity) => Promise<void>;
+  };
   /** Routes of the author's own builds only (src/personal.ts); absent: none. */
   readonly personalRoutes?: (app: HttpApp) => void;
   readonly openWindow: () => void;
@@ -210,6 +217,7 @@ export interface HttpServerServices {
 
 /** Longest folder path the settings take (Windows allows 32767). */
 const UiLanguageBody = z.object({ language: z.string().min(1) });
+const SightDensityBody = z.object({ density: z.enum(SightDensity) });
 const MaxQueryLength = 100;
 const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
 const AboutQuery = z.object({ language: z.string().min(1).max(MaxQueryLength).optional() });
@@ -501,6 +509,21 @@ export async function createHttpServer(services: HttpServerServices) {
       );
       return reply.code(HttpStatus.badGateway).send({ error: 'openAIP lookup failed' });
     }
+  });
+
+  app.get(ApiPath.settingsSightDensity, async (_request, reply) => {
+    if (services.sightDensity === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    return { density: services.sightDensity.get() } satisfies SightDensitySettings;
+  });
+
+  app.put(ApiPath.settingsSightDensity, async (request, reply) => {
+    const body = SightDensityBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not a density' });
+    if (services.sightDensity === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    await services.sightDensity.set(body.data.density);
+    return { density: services.sightDensity.get() } satisfies SightDensitySettings;
   });
 
   app.get(ApiPath.settingsScoreWeights, async (_request, reply) => {
