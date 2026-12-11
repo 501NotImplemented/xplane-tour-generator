@@ -1,6 +1,6 @@
 {
   "name": "@xtour/core",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "type": "module",
   "description": "Domain model, constants and pure logic shared by every part of the application.",
