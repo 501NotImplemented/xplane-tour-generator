@@ -1806,6 +1806,7 @@ export const CommonKey = {
   cyclingRestDays: 'cycling.restDays',
   cyclingSkipped: 'cycling.skipped',
   cyclingHighPasses: 'cycling.highPasses',
+  cyclingByWeek: 'cycling.byWeek',
   cyclingHighPass: 'cycling.highPass',
   cyclingTransfer: 'cycling.transfer',
   cyclingName: 'cycling.name',

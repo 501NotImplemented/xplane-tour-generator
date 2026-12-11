@@ -89,6 +89,7 @@ export const ApiPath = {
   cyclingEditions: '/api/cycling/editions',
   cyclingPreview: '/api/cycling/preview',
   cyclingTours: '/api/cycling/tours',
+  cyclingWeeks: '/api/cycling/weeks',
   planFolderImport: '/api/tours/plan-folder/import',
   grandTours: '/api/grand-tours',
   grandTourPreview: '/api/grand-tours/preview',

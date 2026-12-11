@@ -6,6 +6,7 @@ import {
   CyclingRace,
   highPasses,
   planCyclingEdition,
+  raceWeeks,
   stageTitle,
   townAirport,
   type CyclingClimb,
@@ -143,6 +144,22 @@ describe('cycling race tours', () => {
     expect(highPasses(stelvio, AircraftClasses[AircraftClassId.ultralight])).toEqual([
       { stage: 2, name: 'Stelvio', elevationFeet: 9049, crossFeet: 10049, ceilingFeet: 10000 },
     ]);
+  });
+
+  it('cuts the legs into the race weeks at the rest days, a transfer with its stage', () => {
+    const plan = planCyclingEdition(edition, pool, light);
+    const weeks = raceWeeks(plan, edition).map((week) => week.map((leg) => leg.stage));
+    expect(weeks.flat().filter((stage) => stage !== null)).toEqual(
+      plan.legs.map((leg) => leg.stage).filter((stage) => stage !== null),
+    );
+    expect(weeks.map((week) => week.filter((stage) => stage !== null))).toEqual(
+      [[1, 2], [3]]
+        .map((week) => week.filter((stage) => plan.legs.some((leg) => leg.stage === stage)))
+        .filter((week) => week.length > 0),
+    );
+    // A transfer opens the week of the stage it leads to.
+    for (const week of weeks) expect(week.at(-1)).not.toBeNull();
+    expect(raceWeeks(plan, { ...edition, restDays: [] })).toHaveLength(1);
   });
 
   it('names a stage', () => {

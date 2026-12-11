@@ -502,6 +502,20 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.createCyclingWeeks,
+    {
+      title: 'Make a cycling race tour by week',
+      description:
+        'As create_cycling_tour, but one tour per race week (a rest day ends a week, a ' +
+        'transfer goes with the stage it leads to), each planned a week after the one ' +
+        'before, kept together as a grand tour of those tours. Returns the grand tour.',
+      inputSchema: CyclingTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => api.createCyclingWeeks(input)),
+  );
+
+  server.registerTool(
     ToolName.previewPlanFolder,
     {
       title: 'Preview a tour from a folder of plans',

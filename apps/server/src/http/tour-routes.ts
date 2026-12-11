@@ -298,6 +298,14 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
     ),
   );
   app.post(
+    ApiPath.cyclingWeeks,
+    handle(
+      CyclingTourInput,
+      (request) => request.body,
+      (input) => api.createCyclingWeeks(input),
+    ),
+  );
+  app.post(
     ApiPath.planFolderPreview,
     { bodyLimit: PlansBodyLimit },
     handle(

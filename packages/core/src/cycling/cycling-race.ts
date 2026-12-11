@@ -218,6 +218,33 @@ export function planCyclingEdition(
   return { legs, skipped, circuits, highPasses: high };
 }
 
+/**
+ * The planned legs cut into the race's weeks: a rest day ends a week. A
+ * transfer goes with the stage it leads to. Weeks with no leg are left out.
+ */
+export function raceWeeks(plan: CyclingPlan, edition: CyclingEdition): CyclingLeg[][] {
+  const dates = new Map(edition.stages.map((stage) => [stage.number, stage.date]));
+  const restDays = [...edition.restDays].sort();
+  const weekOf = (stage: number): number => {
+    const date = dates.get(stage) ?? '';
+    return restDays.filter((day) => day < date).length;
+  };
+  const weeks: CyclingLeg[][] = [];
+  let waiting: CyclingLeg[] = [];
+  for (const leg of plan.legs) {
+    if (leg.stage === null) {
+      waiting.push(leg);
+      continue;
+    }
+    const week = weekOf(leg.stage);
+    (weeks[week] ??= []).push(...waiting, leg);
+    waiting = [];
+  }
+  const kept = weeks.filter((week) => week.length > 0);
+  if (waiting.length > 0) kept.at(-1)?.push(...waiting);
+  return kept;
+}
+
 /** "Stage 5, 8 Jul: Lille – Arras": a leg's briefing line, in English. */
 export function stageTitle(stage: CyclingStage): string {
   const label = stage.number === 0 ? 'Prologue' : `Stage ${stage.number}`;

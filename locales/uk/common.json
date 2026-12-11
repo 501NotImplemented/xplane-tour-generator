@@ -2216,7 +2216,8 @@
     "summary_many": "{{count}} етапів гонки, сполучних етапів: {{transfers}}, {{nm}} NM.",
     "summary_other": "{{count}} етапу гонки, сполучних етапів: {{transfers}}, {{nm}} NM.",
     "highPasses": "Вище, ніж цей клас літаків летить без кисню ({{ceiling, number}} фт): облетіть ці підйоми або оберіть інший клас.",
-    "highPass": "Етап {{stage}}: {{name}}, {{elevation, number}} фт, перетин на {{cross, number}} фт або вище"
+    "highPass": "Етап {{stage}}: {{name}}, {{elevation, number}} фт, перетин на {{cross, number}} фт або вище",
+    "byWeek": "Окремий тур на кожен тиждень гонки (тиждень закінчується днем відпочинку), разом як гранд-тур"
   },
   "terrain": {
     "title": "Рельєф уздовж етапу",

@@ -352,7 +352,11 @@ export function App() {
                     <AirlineCard onShow={showRoute.airlines} onSaved={showGrand} />
                   )}
                   {planMode === PlanMode.cycling && (
-                    <CyclingRaceCard onShow={showRoute.cycling} onSaved={(id) => showTour(id)} />
+                    <CyclingRaceCard
+                      onShow={showRoute.cycling}
+                      onSaved={(id) => showTour(id)}
+                      onSavedWeeks={showGrand}
+                    />
                   )}
                   {planMode === PlanMode.ferry && (
                     <FerryPlannerCard

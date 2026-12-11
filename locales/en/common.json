@@ -2124,7 +2124,8 @@
     "summary_one": "{{count}} stage leg and {{transfers}} positioning legs, {{nm}} NM.",
     "summary_other": "{{count}} stage legs and {{transfers}} positioning legs, {{nm}} NM.",
     "highPasses": "Higher than this aircraft class goes without oxygen ({{ceiling, number}} ft): fly round these climbs or choose another class.",
-    "highPass": "Stage {{stage}}: {{name}}, {{elevation, number}} ft, crossed at {{cross, number}} ft or more"
+    "highPass": "Stage {{stage}}: {{name}}, {{elevation, number}} ft, crossed at {{cross, number}} ft or more",
+    "byWeek": "One tour per race week (rest days end a week), kept together as a grand tour"
   },
   "terrain": {
     "title": "Ground along the leg",

@@ -30,6 +30,8 @@ import {
   CyclingEditions,
   CyclingRaceNames,
   planCyclingEdition,
+  raceWeeks,
+  type CyclingLeg,
   type HighPass,
   stageTitle,
   type CyclingEdition,
@@ -286,6 +288,8 @@ import type { PicturePlace } from './wikimedia-picture';
 
 /** Decimals of a position in messages: about 10 m. */
 const PositionDecimals = 4;
+/** A race week's part starts a week after the one before. */
+const WeekMs = 604_800_000;
 
 export const ApiErrorCode = {
   notFound: 'not-found',
@@ -2016,16 +2020,69 @@ export class TourApi {
   /** A tour of a race edition's stages, saved to the library. */
   async createCyclingTour(input: CyclingTourInput): Promise<TourResult> {
     const { edition, plan } = this.cyclingPlan(input);
-    if (plan.legs.length === 0) {
-      throw new ApiError(
-        ApiErrorCode.badEdit,
-        'No stage has an airport for this aircraft near its start and finish.',
+    const tour = await this.saveCyclingLegs(
+      input,
+      edition,
+      plan,
+      plan.legs,
+      undefined,
+      input.plannedAt ?? this.now().toISOString(),
+    );
+    return { tour: (await this.library().get(tour.id)) ?? tour };
+  }
+
+  /**
+   * A race edition flown in parts, one tour per race week (a rest day ends
+   * a week), kept together as a grand tour of those tours.
+   */
+  async createCyclingWeeks(input: CyclingTourInput): Promise<GrandTourView> {
+    const { edition, plan } = this.cyclingPlan(input);
+    const weeks = raceWeeks(plan, edition);
+    if (weeks.length === 0) this.noCyclingLegs();
+    const raceName = cleanText(input.name ?? `${CyclingRaceNames[edition.race]} ${edition.year}`);
+    const start = Date.parse(input.plannedAt ?? this.now().toISOString());
+    const tourIds: string[] = [];
+    for (const [index, legs] of weeks.entries()) {
+      const tour = await this.saveCyclingLegs(
+        input,
+        edition,
+        plan,
+        legs,
+        `${raceName}, week ${index + 1}`,
+        new Date(start + index * WeekMs).toISOString(),
       );
+      tourIds.push(tour.id);
     }
+    const source = edition.sources[0];
+    return this.createAuthoredGrandTour({
+      name: raceName,
+      tourIds,
+      source: source?.name ?? raceName,
+      ...(source === undefined ? {} : { url: source.url }),
+    });
+  }
+
+  private noCyclingLegs(): never {
+    throw new ApiError(
+      ApiErrorCode.badEdit,
+      'No stage has an airport for this aircraft near its start and finish.',
+    );
+  }
+
+  /** Some legs of a planned edition as one tour of the library. */
+  private async saveCyclingLegs(
+    input: CyclingTourInput,
+    edition: CyclingEdition,
+    plan: CyclingPlan,
+    legs: readonly CyclingLeg[],
+    name: string | undefined,
+    plannedAt: string,
+  ): Promise<Tour> {
+    if (legs.length === 0) this.noCyclingLegs();
     const aircraft = AircraftClasses[input.aircraftClass];
     const raceName = `${CyclingRaceNames[edition.race]} ${edition.year}`;
     const stages = new Map(edition.stages.map((stage) => [stage.number, stage]));
-    const route = [plan.legs[0]?.from ?? '', ...plan.legs.map((leg) => leg.to)];
+    const route = [legs[0]?.from ?? '', ...legs.map((leg) => leg.to)];
     const source = edition.sources[0];
     const description = [
       `The stages of the ${raceName}, one leg from the airport nearest each stage's start to the one nearest its finish, with the stage's climbs as points to pass.`,
@@ -2037,23 +2094,23 @@ export class TourApi {
       .filter((line) => line !== '')
       .join('\n\n');
     const skeleton = this.skeletonTour({
-      name: cleanText(input.name ?? raceName),
+      name: cleanText(name ?? input.name ?? raceName),
       aircraft,
       rules: defaultRules(aircraft.visualRules),
-      plannedAt: input.plannedAt ?? this.now().toISOString(),
+      plannedAt,
       source: TourSource.generator,
       tags: ['cycling', edition.race],
       description,
     });
     const routed = this.reroute(skeleton, route, {
       added: route,
-      paths: plan.legs.map((leg) => leg.waypoints),
+      paths: legs.map((leg) => leg.waypoints),
     });
     const tour: Tour = {
       ...routed,
       version: TourFormat.firstVersion,
       legs: routed.legs.map((leg, index) => {
-        const planned = plan.legs[index];
+        const planned = legs[index];
         const stage =
           planned?.stage === null || planned === undefined ? undefined : stages.get(planned.stage);
         return {
@@ -2074,7 +2131,7 @@ export class TourApi {
       }),
     };
     await this.library().create(tour);
-    return { tour: (await this.library().get(tour.id)) ?? tour };
+    return tour;
   }
 
   private cyclingPlan(input: CyclingTourInput): { edition: CyclingEdition; plan: CyclingPlan } {

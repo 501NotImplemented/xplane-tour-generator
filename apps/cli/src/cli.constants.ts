@@ -57,6 +57,7 @@ export const ToolName = {
   listCyclingEditions: 'list_cycling_editions',
   previewCyclingTour: 'preview_cycling_tour',
   createCyclingTour: 'create_cycling_tour',
+  createCyclingWeeks: 'create_cycling_weeks',
   listBadges: 'list_badges',
   importTimetable: 'import_timetable',
   listTimetables: 'list_timetables',
