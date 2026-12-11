@@ -25,6 +25,7 @@ export const ToolName = {
   copyTour: 'copy_tour',
   reverseTour: 'reverse_tour',
   exportTour: 'export_tour',
+  ivaoFlightPlan: 'ivao_flight_plan',
   importLnmpln: 'import_lnmpln',
   previewPlanFolder: 'preview_plan_folder',
   importPlanFolder: 'import_plan_folder',

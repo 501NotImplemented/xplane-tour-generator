@@ -44,6 +44,7 @@ export * from './tour/tour-route';
 export * from './tour/file-slug';
 export * from './tour/fms';
 export * from './tour/lnmpln';
+export * from './tour/ivao';
 export * from './tour/plan-files';
 export * from './tour/briefing-facts';
 export * from './tour/vfr-altitude';

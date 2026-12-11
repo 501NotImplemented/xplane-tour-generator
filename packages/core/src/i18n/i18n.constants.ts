@@ -334,6 +334,8 @@ export const CommonKey = {
   legsDetails: 'legs.details',
   legsDetailsOf: 'legs.detailsOf',
   legsSimBrief: 'legs.simBrief',
+  legsIvao: 'legs.ivao',
+  legsIvaoHint: 'legs.ivaoHint',
   legsTimes: 'legs.times',
   legsCourseTrue: 'legs.courseTrue',
   legsElevation: 'legs.elevation',
