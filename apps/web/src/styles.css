@@ -2490,6 +2490,14 @@ button.dragging {
   white-space: nowrap;
 }
 
+.sights-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .sight-stars {
   color: #c99a2e;
   letter-spacing: -0.05em;

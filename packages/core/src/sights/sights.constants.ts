@@ -80,8 +80,6 @@ export const SightsAround = {
 export const SightLimit = {
   /** How far off the course line a sight may be: a short detour in VFR. */
   corridorNm: 5,
-  /** Sights shown per leg, the best known first chosen. */
-  perLeg: 6,
   /** Of one kind at most, so five hills do not crowd out the one castle. */
   perKind: 2,
   /** Sights this close together are one place: the best known stands for them. */
@@ -100,6 +98,25 @@ export const SightLimit = {
   cacheDays: 90,
   /** Boxes are widened as at this latitude at most, short of the pole. */
   maxBoxLatitude: 85,
+} as const;
+
+/**
+ * How many sights a leg shows (plan, section 22, ideas from AiROGUIDE,
+ * item 2): the pilot's "fewer / more", as a quota per 20 km of the leg.
+ */
+export const SightDensity = { fewer: 'fewer', normal: 'normal', more: 'more' } as const;
+export type SightDensity = (typeof SightDensity)[keyof typeof SightDensity];
+
+export const SightQuota = {
+  /** 20 km, NM: the stretch a quota is counted on, and each gets its best sight first. */
+  segmentNm: 10.8,
+  perSegment: { fewer: 0.5, normal: 1, more: 2 },
+  /** However short the leg. */
+  min: { fewer: 2, normal: 4, more: 6 },
+  /** However long the leg. */
+  max: { fewer: 6, normal: 12, more: 24 },
+  /** A quarter of the quota may be of one kind, two at least. */
+  kindShare: 4,
 } as const;
 
 /** Whether a sight is left or right of the course, seen in the direction of flight. */

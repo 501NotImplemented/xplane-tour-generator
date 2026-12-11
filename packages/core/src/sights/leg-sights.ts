@@ -11,7 +11,9 @@ import {
   CompassPoint,
   CourseSide,
   ReportingPointLimit,
+  SightDensity,
   SightLimit,
+  SightQuota,
   type ReportingPointSource,
   type SightKind,
 } from './sights.constants';
@@ -173,17 +175,28 @@ const sideOf = (crossNm: number): CourseSide =>
       ? CourseSide.right
       : CourseSide.left;
 
+/** How many sights a leg of this length shows at this density. */
+export function sightQuota(lengthNm: number, density: SightDensity): number {
+  const segments = Math.max(1, Math.ceil(lengthNm / SightQuota.segmentNm));
+  return Math.min(
+    SightQuota.max[density],
+    Math.max(SightQuota.min[density], Math.round(segments * SightQuota.perSegment[density])),
+  );
+}
+
 /**
  * The sights worth a look on the leg: inside the corridor, not at the end
- * airports, one per item, the best known chosen and then put in the order
- * they are passed.
+ * airports, one per item. Each 20 km of the leg gives its best known one
+ * first, so a quiet stretch shows something too; the best known anywhere
+ * fill the rest of the quota. Then put in the order they are passed.
+ * `quota` is a density, or an exact count.
  */
 export function legSights(
   from: GeoPoint,
   to: GeoPoint,
   candidates: readonly SightCandidate[],
   corridorNm: number = SightLimit.corridorNm,
-  perLeg: number = SightLimit.perLeg,
+  quota: number | SightDensity = SightDensity.normal,
 ): Sight[] {
   const lengthNm = greatCircleDistanceMeters(from, to) / MetersPerNauticalMile;
   const byId = new Map<string, Sight>();
@@ -206,22 +219,37 @@ export function legSights(
       side: sideOf(position.crossNm),
     });
   }
+  const perLeg = typeof quota === 'number' ? quota : sightQuota(lengthNm, quota);
+  const perKind = Math.max(SightLimit.perKind, Math.ceil(perLeg / SightQuota.kindShare));
+  const ranked = [...byId.values()].sort((a, b) => b.sitelinks - a.sitelinks || a.offNm - b.offNm);
   const ofKind = new Map<SightKind, number>();
   const chosen: Sight[] = [];
-  for (const sight of [...byId.values()].sort(
-    (a, b) => b.sitelinks - a.sitelinks || a.offNm - b.offNm,
-  )) {
-    if (chosen.length >= perLeg) break;
+  const take = (sight: Sight): boolean => {
+    if (chosen.length >= perLeg || chosen.includes(sight)) return false;
     const count = ofKind.get(sight.kind) ?? 0;
-    if (count >= SightLimit.perKind) continue;
+    if (count >= perKind) return false;
     const sameplace = chosen.some(
       (other) =>
         greatCircleDistanceMeters(other, sight) / MetersPerNauticalMile < SightLimit.clusterNm,
     );
-    if (sameplace) continue;
+    if (sameplace) return false;
     ofKind.set(sight.kind, count + 1);
     chosen.push(sight);
+    return true;
+  };
+  // Each stretch's best known first, the better known stretches first.
+  const segment = (sight: Sight) => Math.floor(sight.alongNm / SightQuota.segmentNm);
+  const bestOfSegment = new Map<number, Sight[]>();
+  for (const sight of ranked) {
+    const list = bestOfSegment.get(segment(sight)) ?? [];
+    list.push(sight);
+    bestOfSegment.set(segment(sight), list);
   }
+  const firsts = [...bestOfSegment.values()].sort(
+    (a, b) => (b[0]?.sitelinks ?? 0) - (a[0]?.sitelinks ?? 0),
+  );
+  for (const list of firsts) for (const sight of list) if (take(sight)) break;
+  for (const sight of ranked) take(sight);
   return chosen.sort((a, b) => a.alongNm - b.alongNm);
 }
 

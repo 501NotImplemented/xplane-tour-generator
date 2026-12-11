@@ -983,7 +983,11 @@
       "lengthM": "{{value}} m long",
       "lengthKm": "{{value}} km long",
       "area": "{{value}} km²"
-    }
+    },
+    "density": "How many sights each leg shows",
+    "fewer": "Fewer",
+    "normal": "Normal",
+    "more": "More"
   },
   "vrp": {
     "title": "VFR reporting points",

@@ -6,9 +6,10 @@ import {
   intermediatePoint,
   legReportingPoints,
   legSights,
+  sightQuota,
   type SightCandidate,
 } from '../leg-sights';
-import { CourseSide, SightKind } from '../sights.constants';
+import { CourseSide, SightDensity, SightKind } from '../sights.constants';
 
 // Along the equator, eastbound: a degree is 60 NM, north is left.
 const from = { ident: 'AAAA', latitude: 0, longitude: 0 };
@@ -81,7 +82,29 @@ describe('a leg and the points beside it', () => {
       kind: SightKind.mountain,
     }));
     const found = legSights(from, to, [...hills, sight('Q9', 0.01, 0.8, 5)]);
-    expect(found.map((entry) => entry.id)).toEqual(['Q1', 'Q2', 'Q9']);
+    // Q3 is the best of its 20 km, so it goes before the better known Q2.
+    expect(found.map((entry) => entry.id)).toEqual(['Q1', 'Q3', 'Q9']);
+  });
+
+  it('gives each 20 km its best known sight before the rest', () => {
+    // A famous cluster near the start and one modest sight further on.
+    const start = ['Q1', 'Q2', 'Q3', 'Q4'].map((id, index) =>
+      sight(id, 0.02 * (index % 2 === 0 ? 1 : -1), 0.05 + index * 0.03, 90 - index),
+    );
+    const quiet = { ...sight('Q9', 0.01, 0.7, 4), kind: SightKind.lake };
+    expect(legSights(from, to, [...start, quiet], 5, 3).map((entry) => entry.id)).toEqual([
+      'Q1',
+      'Q2',
+      'Q9',
+    ]);
+  });
+
+  it('shows more or fewer by the density, counted per 20 km', () => {
+    expect(sightQuota(5, SightDensity.normal)).toBe(4);
+    expect(sightQuota(60, SightDensity.normal)).toBe(6);
+    expect(sightQuota(60, SightDensity.fewer)).toBe(3);
+    expect(sightQuota(60, SightDensity.more)).toBe(12);
+    expect(sightQuota(400, SightDensity.more)).toBe(24);
   });
 
   it('lets the best known stand for sights at one place', () => {
