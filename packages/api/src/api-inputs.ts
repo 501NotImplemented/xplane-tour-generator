@@ -769,6 +769,14 @@ export const GrandTourRequestInput = z.object({
   avoidHubs: z.boolean().optional().describe("Leave out large hubs; default: the class's own"),
   allowClosed: z.boolean().default(false),
   allowMilitary: z.boolean().default(false),
+  clearCustoms: z
+    .boolean()
+    .optional()
+    .describe(
+      'Clear customs at the border: a leg into another country, unless both are in ' +
+        'Schengen, leaves from and lands at an airport of entry, put in as a stop where ' +
+        'a target is not one (list_customs_countries names the covered countries)',
+    ),
 });
 export type GrandTourRequestInput = z.output<typeof GrandTourRequestInput>;
 

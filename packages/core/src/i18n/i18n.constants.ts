@@ -1096,6 +1096,7 @@ export const CommonKey = {
   grandCruiseNote: 'grand.cruiseNote',
   grandSkipped: 'grand.skipped',
   grandConnectors: 'grand.connectors',
+  grandCustomsStops: 'grand.customsStops',
   grandUnreachable: 'grand.unreachable',
   grandRegions: 'grand.regions',
   grandRegionsHint: 'grand.regionsHint',
