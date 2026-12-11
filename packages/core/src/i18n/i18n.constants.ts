@@ -1386,6 +1386,7 @@ export const CommonKey = {
   companionRuleShown: 'companion.ruleShown',
   companionNewBadges: 'companion.newBadges',
   sightsStars: 'sights.stars',
+  logbookLandingStars: 'logbook.landingStars',
   companionSights: 'companion.sights',
   companionClock: 'companion.clock',
   companionBelow: 'companion.below',

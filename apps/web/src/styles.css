@@ -2393,6 +2393,11 @@ button.dragging {
   flex: none;
 }
 
+.landing-stars {
+  color: #c99a2e;
+  white-space: nowrap;
+}
+
 .sight-stars {
   color: #c99a2e;
   letter-spacing: -0.05em;

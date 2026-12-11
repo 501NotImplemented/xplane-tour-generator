@@ -157,6 +157,8 @@ export interface FlightRecord {
 /** The short form the flight list shows. */
 export interface FlightSummary {
   readonly id: string;
+  /** The last landing's stars, 1 to 5; absent or null: none to judge. */
+  readonly landingStars?: number | null;
   readonly startedAt: string;
   readonly endedAt: string;
   readonly endReason: FlightEndReason;
