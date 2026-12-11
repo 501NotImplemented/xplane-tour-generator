@@ -22,6 +22,8 @@ const DistanceDecimals = 10;
 
 /** Where the aircraft is and where it goes. */
 export interface AircraftPosition extends GeoPoint {
+  /** Above sea level, ft; absent: not known. */
+  readonly altitudeFeet?: number;
   readonly headingTrue: number;
   readonly groundSpeedKnots: number;
 }

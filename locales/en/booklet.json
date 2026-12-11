@@ -90,7 +90,8 @@
     "sights": "Worth noting when planning the route: Wikidata (CC0), within {{corridor}} NM of the course.",
     "reportingPoints": "VFR reporting points: openAIP (www.openaip.net), CC BY-NC 4.0; check the official AIP.",
     "airspaces": "Airspaces: openAIP (www.openaip.net), CC BY-NC 4.0; check limits and active times against the AIP and NOTAMs.",
-    "made": "Made by {{application}} {{version}} on {{date}}."
+    "made": "Made by {{application}} {{version}} on {{date}}.",
+    "terrain": "Ground along each leg: Open-Meteo elevation (open-meteo.com), Copernicus DEM GLO-90, CC BY 4.0; about 90 m between heights, so a mast or a narrow peak can be missed."
   },
   "grand": {
     "title": "Grand tour booklet",

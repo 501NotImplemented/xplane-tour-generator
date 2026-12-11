@@ -31,6 +31,7 @@ export const CompanionKeys = [
   'companion.sights',
   'companion.clock',
   'companion.below',
+  'companion.groundAhead',
   'flights.ruleDeparture',
   'flights.ruleDestination',
   'flights.ruleFullStop',
@@ -57,3 +58,10 @@ export const CompanionKeys = [
   'flights.ruleIfrLevel',
 ] as const;
 export type CompanionKey = (typeof CompanionKeys)[number];
+
+/**
+ * The ground ahead on the companion: a warning when the aircraft clears
+ * it by less than `clearanceFeet`, once it is `airborneFeet` over the
+ * ground under it (not while it waits on the ramp).
+ */
+export const GroundAhead = { clearanceFeet: 1000, airborneFeet: 500 } as const;

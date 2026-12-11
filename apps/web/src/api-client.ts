@@ -27,6 +27,7 @@ import {
   type CatalogSettings,
   type CatalogView,
   type Sight,
+  type RouteStrip,
   type SourceSettings,
   type PathSettings,
   type CompanionStatus,
@@ -573,6 +574,13 @@ export const api = {
     );
     if (response.status === HttpNotFound) return null;
     return (await expectOk(response)).json() as Promise<Sight[]>;
+  },
+
+  /** The ground under a leg (Open-Meteo); null: an airport is unknown or the leg too long. */
+  legTerrain: async (from: string, to: string): Promise<RouteStrip | null> => {
+    const response = await fetch(`${ApiPath.legTerrain}?${new URLSearchParams({ from, to })}`);
+    if (response.status === HttpNotFound) return null;
+    return (await expectOk(response)).json() as Promise<RouteStrip | null>;
   },
 
   /** VFR reporting points of a leg (openAIP, with the user's key); null: an airport is unknown. */

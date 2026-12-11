@@ -44,6 +44,7 @@ import {
   type Tour,
   type XPlaneAircraft,
   metersPerSecondToKnots,
+  metersToFeet,
   type AircraftPosition,
 } from '@xtour/core';
 import { summarizeFlight, type FlightHistory, type FlightLibrary } from '@xtour/api';
@@ -203,6 +204,7 @@ export class FlightService {
         longitude: sample.longitude,
         headingTrue: sample.trueHeadingDegrees,
         groundSpeedKnots: metersPerSecondToKnots(sample.groundSpeedMetersPerSecond),
+        altitudeFeet: metersToFeet(sample.elevationMeters),
       },
       atMs,
     };

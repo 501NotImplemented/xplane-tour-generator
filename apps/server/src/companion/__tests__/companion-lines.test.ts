@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { CompanionLeg, CompanionState, TourRules } from '@xtour/core';
 import { MaxCompanionLines } from '@xtour/xplane';
-import { companionLines } from '../companion-lines';
+import { companionLines, groundAheadLines } from '../companion-lines';
 
 const t = (key: string) => `<${key.replace('companion.', '')}>`;
 
@@ -147,5 +147,30 @@ describe('the companion window text', () => {
     expect(texts).toContain('<sights>');
     expect(texts).toContain('** Castle · 2h · 4.2 NM · 3 min');
     expect(texts).toContain('Lake · <below>');
+  });
+
+  it('tells the highest ground ahead, and warns when the aircraft clears it by little', () => {
+    const strip = {
+      distanceNm: 10,
+      samples: [
+        { alongNm: 0, elevationFeet: 500 },
+        { alongNm: 5, elevationFeet: 3000 },
+        { alongNm: 10, elevationFeet: 800 },
+      ],
+      highest: { alongNm: 5, elevationFeet: 3000 },
+      highestAhead: { alongNm: 5, elevationFeet: 3000 },
+    };
+    const say = (key: string) =>
+      key === 'companion.groundAhead' ? 'ground {{feet}} in {{distance}}' : key;
+    expect(
+      groundAheadLines(say, { ...strip, aircraft: { alongNm: 1, altitudeFeet: 3500 } }),
+    ).toEqual([{ text: 'ground 3000 in 4', style: 'warn' }]);
+    expect(
+      groundAheadLines(say, { ...strip, aircraft: { alongNm: 1, altitudeFeet: 6000 } })[0]?.style,
+    ).toBe('muted');
+    // On the ramp: no warning.
+    expect(
+      groundAheadLines(say, { ...strip, aircraft: { alongNm: 0, altitudeFeet: 600 } })[0]?.style,
+    ).toBe('muted');
   });
 });
