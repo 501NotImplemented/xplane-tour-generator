@@ -6,6 +6,12 @@ section becomes the notes of the GitHub release.
 
 ## 0.8.0
 
+### Added
+
+- Share the statistics and the passport as an image: hours set large,
+  six figures, the longest flight, the continents, the routes flown on a
+  map and the passport's stamps; save it as PNG or copy it.
+
 ## 0.7.0
 
 ### Added

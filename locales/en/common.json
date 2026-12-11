@@ -2137,6 +2137,11 @@
     "save": "Save the image",
     "copy": "Copy the image",
     "copied": "Copied: paste it into a chat or a post.",
-    "copyFailed": "Could not copy; save the image instead."
+    "copyFailed": "Could not copy; save the image instead.",
+    "pilotTitle": "Share the statistics and the passport as an image",
+    "pilot": "PILOT",
+    "pilotSince": "PILOT · FLYING SINCE {{date}}",
+    "hours": "hours in the air",
+    "longest": "Longest: {{from}} → {{to}}, {{distance}} NM"
   }
 }

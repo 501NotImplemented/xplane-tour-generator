@@ -9,6 +9,7 @@ import { useTranslation } from 'react-i18next';
 import { CommonKey, type PilotStatisticsResponse, type StatisticsGroup } from '@xtour/core';
 import { api } from './api-client';
 import { Passport } from './Passport';
+import { PilotShare } from './share/PilotCardImage';
 import { AwardList } from './TourAwards';
 import type { DrawnRoute } from './map/route-layers';
 import { coverageRoute } from './coverage-view';
@@ -75,6 +76,7 @@ export function StatisticsCard({
             </p>
           )}
           <p className="muted small">{t(CommonKey.statisticsSources, statistics.sources)}</p>
+          <PilotShare statistics={statistics} />
 
           {statistics.airlines.length > 0 && (
             <>

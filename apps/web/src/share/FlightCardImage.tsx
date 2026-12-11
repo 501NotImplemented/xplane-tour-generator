@@ -20,6 +20,7 @@ import { profileShape } from '../AltitudeProfile';
 import { trackPieces } from '../map/flight-track-layers';
 import { AltitudeRamp } from '../map/map.constants';
 import { airTime, flightImageName, rampColor } from './flight-card';
+import { ShareButtons } from './ShareButtons';
 import { svgImageFile } from './svg-image';
 
 const Size = { width: 1600, height: 900 } as const;
@@ -261,14 +262,12 @@ export function FlightShare(props: {
 }) {
   const { t } = useTranslation();
   const svg = useRef<SVGSVGElement>(null);
-  const [note, setNote] = useState<string>();
   const image = async () => {
     if (svg.current === null) throw new Error('No card');
-    const { flight } = props;
     return svgImageFile(
       svg.current,
       Size,
-      flightImageName(props.summary.departure, props.summary.arrival, flight.startedAt),
+      flightImageName(props.summary.departure, props.summary.arrival, props.flight.startedAt),
       'image/png',
     );
   };
@@ -276,37 +275,7 @@ export function FlightShare(props: {
     <details className="flight-share">
       <summary>{t(CommonKey.shareTitle)}</summary>
       <FlightCardImage {...props} svgRef={svg} />
-      <p>
-        <button
-          type="button"
-          onClick={async () => {
-            const file = await image();
-            const url = URL.createObjectURL(file);
-            const link = document.createElement('a');
-            link.href = url;
-            link.download = file.name;
-            link.click();
-            URL.revokeObjectURL(url);
-          }}
-        >
-          {t(CommonKey.shareSave)}
-        </button>{' '}
-        <button
-          type="button"
-          onClick={async () => {
-            try {
-              const file = await image();
-              await navigator.clipboard.write([new ClipboardItem({ [file.type]: file })]);
-              setNote(t(CommonKey.shareCopied));
-            } catch {
-              setNote(t(CommonKey.shareCopyFailed));
-            }
-          }}
-        >
-          {t(CommonKey.shareCopy)}
-        </button>{' '}
-        {note !== undefined && <small className="muted">{note}</small>}
-      </p>
+      <ShareButtons image={image} />
     </details>
   );
 }
