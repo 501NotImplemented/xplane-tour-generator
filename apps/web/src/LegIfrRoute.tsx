@@ -48,6 +48,17 @@ export function LegIfrRoute({ route }: { route: IfrRoute }) {
         <dt>{t(CommonKey.ifrApproach)}</dt>
         <dd>{approach.join(', ')}</dd>
       </dl>
+      {route.wind !== undefined && (
+        <p className="hint">
+          {[route.wind.departure, route.wind.arrival].some((report) => report !== null)
+            ? t(CommonKey.ifrByWind, {
+                reports: [route.wind.departure, route.wind.arrival]
+                  .filter((report) => report !== null)
+                  .join('; '),
+              })
+            : t(CommonKey.ifrNoWind)}
+        </p>
+      )}
       {route.cycle !== null && (
         <p className="hint">{t(CommonKey.ifrCycle, { cycle: route.cycle })}</p>
       )}

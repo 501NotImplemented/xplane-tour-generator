@@ -39,6 +39,7 @@ import {
   ImportLnmplnInput,
   ImportPlanFolderInput,
   PlanIfrRoutesInput,
+  CyclingTourInput,
   ReverseTourInput,
   EditTourInput,
   GenerateCandidatesInput,
@@ -450,6 +451,54 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.listCyclingEditions,
+    {
+      title: 'List cycling race editions',
+      description:
+        "Cycling grand tour editions (Tour de France, Giro d'Italia, Vuelta a España) whose " +
+        "stages the app has from the organiser's route page, with the source and the day it " +
+        'was read: stages with date, start and finish towns, kind, length and climbs, and the ' +
+        'rest days. Never add a stage that is not listed.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(async () => api.listCyclingEditions()),
+  );
+
+  server.registerTool(
+    ToolName.previewCyclingTour,
+    {
+      title: 'Preview a cycling race tour',
+      description:
+        'The legs of a race edition for an aircraft class, nothing saved: each stage from the ' +
+        'airport nearest the start town to the one nearest the finish (installed scenery ' +
+        'preferred), transfer legs between stages, the climbs to pass, and the stages left ' +
+        'out because no airport is near.',
+      inputSchema: CyclingTourInput,
+      annotations: reading,
+    },
+    (input) => answerLater(async () => api.previewCyclingTour(input)),
+  );
+
+  server.registerTool(
+    ToolName.createCyclingTour,
+    {
+      title: 'Make a cycling race tour',
+      description:
+        'Saves the tour of preview_cycling_tour to the library: one leg per stage, transfers ' +
+        "marked as positioning, each stage's climbs as points the recorder checks, the stage " +
+        'in the leg briefing.',
+      inputSchema: CyclingTourInput,
+      annotations: writing,
+    },
+    (input) =>
+      answerLater(async () => {
+        const { tour } = await api.createCyclingTour(input);
+        return brief(tour);
+      }),
+  );
+
+  server.registerTool(
     ToolName.previewPlanFolder,
     {
       title: 'Preview a tour from a folder of plans',
@@ -779,6 +828,41 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: reading,
     },
     () => answerLater(async () => api.listAircraftProfiles()),
+  );
+
+  server.registerTool(
+    ToolName.listAwards,
+    {
+      title: 'List tour awards',
+      description:
+        "The pilot's tour awards, newest first: one per version of a tour flown to the end, " +
+        'kept when the tour is changed or deleted. Each has the tour, dates, legs, distance and ' +
+        'how the legs were shown flown (evidence: verified by a recorded track, matched in a ' +
+        'logbook, or self-reported).',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () => answerLater(async () => api.listAwards()),
+  );
+
+  server.registerTool(
+    ToolName.listBadges,
+    {
+      title: 'List badges',
+      description:
+        "The pilot's badges, from recorded flights and X-Plane's logbook: each with its " +
+        'family, level reached of levels, tier (bronze to platinum), value so far, the next ' +
+        'threshold and when each level was earned; badges without a level are still to earn. ' +
+        'Hidden badges appear only once earned; hiddenLeft counts the rest. Badge ids are ' +
+        'stable English slugs (greaser, seven-continents); describe them in your own words.',
+      inputSchema: z.object({}),
+      annotations: reading,
+    },
+    () =>
+      answerLater(async () => {
+        const { badges, hiddenLeft } = await api.listBadges();
+        return { badges, hiddenLeft };
+      }),
   );
 
   server.registerTool(

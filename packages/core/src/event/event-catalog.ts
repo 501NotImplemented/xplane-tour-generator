@@ -44,6 +44,8 @@ const CheckedOn = '2026-12-07';
 const ArrivalsCheckedOn = '2026-12-08';
 /** Events added from a search of organisers' pages, read on this day. */
 const ResearchCheckedOn = '2026-12-08';
+/** Fly-in pages of smaller events, read on the organisers' pages on this day. */
+const FlyInsCheckedOn = '2026-12-10';
 
 export const EventCatalog: readonly CatalogEvent[] = [
   {
@@ -145,7 +147,10 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://classicfighters.co.nz',
       checkedOn: ResearchCheckedOn,
     },
-    note: 'An airshow: visitors usually come by road; check with the organiser before flying in.',
+    arrivalUrl: 'https://www.classicfighters.co.nz/getting-here',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    alternates: ['NZWB', 'NZPN'],
+    note: "A fly-in by private aircraft needs a parking pass and an admission ticket booked with the organiser; unbooked arrivals may be turned away. Read the year's AIP supplement and NOTAMs. Woodbourne and Picton, named by the organiser for those turned away, are the last leg's first alternates.",
   },
   {
     id: 'dubai-airshow-2027',
@@ -175,7 +180,9 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://abbotsfordairshow.com',
       checkedOn: ResearchCheckedOn,
     },
-    note: 'An airshow: visitors usually come by road; check with the organiser before flying in.',
+    arrivalUrl: 'https://abbotsfordairshow.com/fly-in',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    note: "Fly-in tickets cover parking, camping and the grounds; the organiser's page gives no procedure: contact the Abbotsford Flying Club and read the show's NOTAM before flying in.",
   },
   {
     id: 'raf-air-show-cosford-2027',
@@ -205,7 +212,9 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://www.shuttleworth.org/about/about-shuttleworth/news/2027-air-show-season-now-on-sale',
       checkedOn: ResearchCheckedOn,
     },
-    note: 'An airshow: visitors usually come by road; check with the organiser before flying in.',
+    arrivalUrl: 'https://www.shuttleworth.org/visit/before-you-visit/flying-in-ppr',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    note: 'Prior permission (PPR) is required, show days booked separately; expect a temporary restricted area around Old Warden on show days. Read the linked page and the NOTAMs.',
   },
   {
     id: 'popham-microlight-trade-fair-2027',
@@ -220,7 +229,9 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://www.popham-airfield.co.uk/2027-events',
       checkedOn: ResearchCheckedOn,
     },
-    note: "A fly-in: pilots arrive in their own aircraft; read the organiser's arrival page first.",
+    arrivalUrl: 'https://www.popham-airfield.co.uk/information-for-pilots',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    note: "A fly-in: no PPR for radio aircraft (non-radio aircraft must phone). The fair's own briefing notes are published on the airfield's event page before the fair; read them first.",
   },
   {
     id: 'aviaticka-pout-2027',
@@ -235,7 +246,9 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://www.aviatickapout.cz/',
       checkedOn: ResearchCheckedOn,
     },
-    note: 'An airshow: visitors usually come by road; check with the organiser before flying in.',
+    arrivalUrl: 'https://www.aviatickapout.cz/arrival-by-private-aircraft/',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    note: "Arrival by private aircraft is by request to the airport's handling team in advance, with limited capacity and no movements during the display. The linked page is the 2026 edition's: check it again for 2027.",
   },
   {
     id: 'sanicole-airshow-2027',
@@ -265,7 +278,9 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://www.tta.aero/',
       checkedOn: ResearchCheckedOn,
     },
-    note: "A fly-in: pilots arrive in their own aircraft; read the organiser's arrival page first.",
+    arrivalUrl: 'https://tta.aero/pilot-information',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    note: "A fly-in: pilots arrive in their own aircraft by the published VFR arrival in the organiser's advisory procedures (linked from the page); carry them aboard.",
   },
   {
     id: 'valdez-fly-in-2027',
@@ -280,7 +295,9 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://www.valdezflyin.com/',
       checkedOn: ResearchCheckedOn,
     },
-    note: "An airshow and fly-in: pilots may arrive in their own aircraft; read the organiser's arrival page first.",
+    arrivalUrl: 'https://www.valdezflyin.com/faqs',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    note: "An airshow and fly-in: the organiser's pilot information (2026 edition linked; 2027 not out yet) gives the reporting points and frequencies; hours by NOTAM, arrivals hold during the display. Floatplanes use Robe Lake (not in the airport database).",
   },
   {
     id: 'aopa-fly-in-buckeye-2027',
@@ -295,7 +312,9 @@ export const EventCatalog: readonly CatalogEvent[] = [
       url: 'https://www.aopa.org/buckeye',
       checkedOn: ResearchCheckedOn,
     },
-    note: "An airshow and fly-in: pilots may arrive in their own aircraft; read the organiser's arrival page first.",
+    arrivalUrl: 'https://www.aopa.org/buckeye',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    note: 'An airshow and fly-in: the pilot information packet and the event NOTAM come about four weeks before the event, on the linked page; the airport closes during the show.',
   },
   {
     id: 'wings-over-houston-2027',
@@ -412,7 +431,7 @@ export const EventCatalog: readonly CatalogEvent[] = [
     recurrence: 'Irregular, typically every few years, August',
     url: 'https://www.aerotelegraph.com/ticker/schweizer-flugshow-dittinger-flugtage-finden-im-august-2027-statt/nj4e5t4',
     source: null,
-    note: 'An airshow: visitors usually come by road; check with the organiser before flying in.',
+    note: 'No fly-in: the organiser says arriving by plane is not possible. Fly to a nearby airfield instead.',
   },
   {
     id: 'sola-airshow',
@@ -428,10 +447,18 @@ export const EventCatalog: readonly CatalogEvent[] = [
     id: 'sleapkosh',
     name: 'SleapKosh',
     ident: 'EGCV',
-    recurrence: 'Annually, mid-July (Fri-Sun)',
+    startDate: '2027-07-08',
+    endDate: '2027-07-11',
+    recurrence: 'Annually, mid-July (from 2027 Thursday to Sunday)',
     url: 'https://sleapkosh.co.uk/',
-    source: null,
-    note: "A fly-in: pilots arrive in their own aircraft; read the organiser's arrival page first.",
+    source: {
+      name: 'Shropshire Aero Club, SleapKosh 2027',
+      url: 'https://www.shropshireaeroclub.com/sleapkosh2027',
+      checkedOn: FlyInsCheckedOn,
+    },
+    arrivalUrl: 'https://www.shropshireaeroclub.com/sleapkosh2027',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    note: 'A fly-in for visiting pilots: PPR and wristbands are booked on the linked page once open (the 2027 process is announced there).',
   },
   {
     id: 'national-championship-air-races',
@@ -455,10 +482,19 @@ export const EventCatalog: readonly CatalogEvent[] = [
     id: 'blakesburg-homecoming-fly-in',
     name: 'Antique Airplane Association Homecoming Fly-In (Blakesburg)',
     ident: 'IA27',
-    recurrence: 'Annually, the days leading up to Labor Day (2026: 2-6 Sep)',
+    startDate: '2027-09-01',
+    endDate: '2027-09-05',
+    recurrence: 'Annually, the days leading up to Labor Day',
     url: 'https://antiqueairfield.com/',
-    source: null,
-    note: "A fly-in: pilots arrive in their own aircraft; read the organiser's arrival page first.",
+    source: {
+      name: 'Antique Airfield, Homecoming Fly-In page',
+      url: 'https://antiqueairfield.com/fly-in/',
+      checkedOn: FlyInsCheckedOn,
+    },
+    arrivalUrl: 'https://antiqueairfield.com/about/airfield-rules/',
+    arrivalCheckedOn: FlyInsCheckedOn,
+    alternates: ['KOTM', 'KOOA', '4C8', 'KTVK', '4K6'],
+    note: "A fly-in for members of the Antique Airplane Association and their guests: no radio, a flagman at the runway, carry fuel for several attempts. The airfield rules name Ottumwa, Oskaloosa, Albia, Centerville and Bloomfield as diversions: the last leg's first alternates.",
   },
   {
     id: 'iruma-air-show',

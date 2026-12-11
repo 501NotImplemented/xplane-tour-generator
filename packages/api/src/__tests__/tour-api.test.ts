@@ -12,12 +12,15 @@ import {
   CheckCode,
   FlightRules,
   TourType,
+  TourStatus,
   parseLnmpln,
   RouteTopology,
   seedFromText,
   type AirportDetail,
   type AirportSummary,
   type GeneratorAirport,
+  CyclingRace,
+  type CyclingEdition,
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
 import {
@@ -36,6 +39,8 @@ import {
 import { ProvenanceKind } from '../provenance';
 import { ApiError, ApiErrorCode, TourApi } from '../tour-api';
 import { TourLibrary } from '../tour-library';
+import { AwardLibrary } from '../award-library';
+import { BadgeStore } from '../badge-store';
 import { GrandTourLibrary } from '../grand-tour-library';
 import { SeriesLibrary } from '../series-library';
 import { ImportTimetableInput, TimetableLibrary } from '../timetable-library';
@@ -1181,6 +1186,29 @@ describe('tour API', () => {
     expect(again.tour.picture?.title).toBe('b.jpg');
   });
 
+  it('leaves the picture to a later look when Wikimedia does not answer', async () => {
+    const { library } = await withLibrary();
+    let calls = 0;
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      findPicture: async () => {
+        calls += 1;
+        if (calls === 1) throw new Error('429 from en.wikipedia.org');
+        return null;
+      },
+    });
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Busy', request: generated.request, rank: 1 }),
+    );
+    // A refused lookup is not "no photo": nothing is saved and the next look asks again.
+    expect((await api.findTourPicture({ id: tour.id })).tour.picture).toBeUndefined();
+    expect((await api.getTour({ id: tour.id })).tour.picture).toBeUndefined();
+    expect((await api.findTourPicture({ id: tour.id })).tour.picture).toBeNull();
+    expect(calls).toBe(2);
+  });
+
   it('keeps a cover image: set, read, copied, packed, imported, removed', async () => {
     const { api, library } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);
@@ -1716,6 +1744,110 @@ describe('IFR routes', () => {
     });
   });
 
+  it('keeps the award of a finished tour, also after the tour is deleted', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const awards = new AwardLibrary(directory);
+    const finished = sampleTour();
+    await library.create({
+      ...finished,
+      progress: {
+        status: TourStatus.completed,
+        completedLegs: finished.legs.map((_, index) => index),
+        legs: [],
+        startedAt: '2027-06-14T08:00:00.000Z',
+        completedAt: '2027-06-15T10:00:00.000Z',
+      },
+    });
+    const api = new TourApi({ airports: source, tours: library, awards });
+    const listed = await api.listAwards();
+    expect(listed.awards.map((award) => award.tourId)).toEqual([finished.id]);
+    expect(listed.awards[0]?.evidence.selfReported).toBe(finished.legs.length);
+    await api.removeTour({ id: finished.id });
+    expect((await api.listAwards()).awards).toHaveLength(1);
+    expect(await awards.list()).toHaveLength(1);
+  });
+
+  it('works out the badges, sums up the past once and tells each new level once', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const grass = {
+      kind: 'land',
+      elevationFeet: 500,
+      isoCountry: 'UA',
+      isoRegion: 'UA-46',
+      airportType: 'small_airport',
+      longestRunwayMeters: 700,
+      installedScenery: false,
+      runways: [{ kind: 'land', surface: 'grass', lengthMeters: 700 }],
+    };
+    const airports: AirportSource = {
+      ...source,
+      airport: (ident) =>
+        ({ ...grass, ident, latitude: 49, longitude: 24 }) as unknown as AirportDetail,
+    };
+    const entries = [
+      {
+        date: '2026-03-07',
+        from: 'AAAA',
+        to: 'BBBB',
+        landings: 1,
+        hours: 1,
+        tailNumber: '',
+        aircraftType: '',
+        line: 1,
+      },
+    ];
+    const history = { entries, flights: [], record: async () => undefined };
+    const store = new BadgeStore(directory);
+    const api = new TourApi({ airports, badges: store, flightHistory: async () => history });
+    const first = await api.listBadges();
+    expect(first.alreadyHad).toBeGreaterThan(0);
+    expect(first.fresh).toEqual([]);
+    expect(first.badges.find((badge) => badge.id === 'grass-roots')?.level).toBe(1);
+    expect(first.badges.some((badge) => badge.hidden)).toBe(false);
+    expect(first.hiddenLeft).toBeGreaterThan(0);
+    // Still the summary until the UI has shown it.
+    expect((await api.listBadges()).alreadyHad).toBe(first.alreadyHad);
+    await api.markBadgesSeen({
+      keys: first.badges.flatMap((badge) =>
+        badge.earned.map((level) => `${badge.id}:${level.level}`),
+      ),
+    });
+    // Back the same day: a $100 hamburger.
+    entries.push({ ...present(entries[0]), from: 'BBBB', to: 'AAAA', line: 2 });
+    const second = await api.listBadges();
+    expect(second.alreadyHad).toBeNull();
+    expect(second.fresh).toEqual([{ id: 'hamburger', level: 1 }]);
+    await api.markBadgesSeen({ keys: second.fresh.map((level) => `${level.id}:${level.level}`) });
+    expect((await api.listBadges()).fresh).toEqual([]);
+  });
+
+  it("plans IFR routes by the airports' METAR wind when asked", async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    await library.create(sampleTour());
+    let asked = 0;
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      navdata: testNavdata(),
+      metars: async () => {
+        asked += 1;
+        return {};
+      },
+    });
+    const { tour } = await api.planIfrRoutes({ id: sampleTour().id, byWind: true });
+    expect(asked).toBe(1);
+    // No report for these airports: the route says so, runways by the shortest way.
+    expect(tour.legs[0]?.ifr?.wind).toEqual({ departure: null, arrival: null });
+    const plain = await api.planIfrRoutes({ id: sampleTour().id });
+    expect(plain.tour.legs[0]?.ifr).not.toHaveProperty('wind');
+    const offline = new TourApi({ airports: source, tours: library, navdata: testNavdata() });
+    await expect(offline.planIfrRoutes({ id: tour.id, byWind: true })).rejects.toBeInstanceOf(
+      ApiError,
+    );
+  });
+
   it('keeps the route of a leg whose airports stay when the tour is worked out again', async () => {
     const { api, library } = await withLibrary();
     const generated = api.generateCandidates(loopRequest);
@@ -2232,5 +2364,69 @@ describe('airline routes', () => {
         AirlineNetworkInput.parse({ code: 'GRD', aircraftClass: AircraftClassId.lightPiston }),
       ),
     ).rejects.toMatchObject({ code: ApiErrorCode.noAirlineData });
+  });
+});
+
+describe('cycling race tours', () => {
+  it('makes a tour of a race edition, with transfers and climbs', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const pool = source.generatorPool();
+    const [first, second, third] = pool;
+    if (first === undefined || second === undefined || third === undefined) throw new Error('pool');
+    const at = (airport: GeneratorAirport, name: string) => ({
+      name,
+      qid: 'Q1',
+      latitude: airport.latitude,
+      longitude: airport.longitude,
+    });
+    const edition: CyclingEdition = {
+      id: 'test-race-2027',
+      race: CyclingRace.giro,
+      year: 2027,
+      sources: [{ name: 'Organiser', url: 'https://example.org/', checkedOn: '2026-12-10' }],
+      restDays: [],
+      stages: [
+        {
+          number: 1,
+          date: '2027-05-08',
+          start: at(first, 'Uno'),
+          finish: at(second, 'Due'),
+          kind: 'flat',
+          km: 150,
+          climbs: [
+            {
+              ...at(second, 'Passo'),
+              category: '1',
+              elevationMeters: 1500,
+            },
+          ],
+        },
+        {
+          number: 2,
+          date: '2027-05-09',
+          start: at(third, 'Tre'),
+          finish: at(first, 'Uno'),
+          kind: null,
+          km: null,
+          climbs: [],
+        },
+      ],
+    };
+    const api = new TourApi({ airports: source, tours: library, cyclingEditions: [edition] });
+    expect(api.listCyclingEditions().editions.map((entry) => entry.raceName)).toEqual([
+      "Giro d'Italia",
+    ]);
+    const input = { edition: edition.id, aircraftClass: AircraftClassId.lightPiston };
+    const preview = api.previewCyclingTour(input);
+    expect(preview.legs.map((leg) => leg.stage)).toEqual([1, null, 2]);
+    const { tour } = await api.createCyclingTour(input);
+    expect(tour.name).toBe("Giro d'Italia 2027");
+    expect(tour.legs[1]?.positioning).toBe(true);
+    expect(tour.legs[0]?.waypoints[0]?.name).toBe('Passo (1500 m)');
+    expect(tour.legs[0]?.booklet?.en).toContain('Stage 1');
+    await expect(api.createCyclingTour({ ...input, edition: 'none' })).rejects.toBeInstanceOf(
+      ApiError,
+    );
   });
 });

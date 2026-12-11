@@ -19,7 +19,10 @@ import os from 'node:os';
 import {
   AirportDatabaseState,
   companionState,
+  badgesOfFlight,
+  type CompanionBadge,
   type CompanionState,
+  type RecorderStatus,
   type MetarReport,
   Application,
   CommonKey,
@@ -41,6 +44,8 @@ import {
   SeriesLibrary,
   EventLibrary,
   AircraftProfileLibrary,
+  AwardLibrary,
+  BadgeStore,
   TimetableLibrary,
   AirlineData,
   TourLibrary,
@@ -63,6 +68,7 @@ import {
   metarLookup,
   tafLookup,
   type TestTourText,
+  type BadgesResult,
 } from '@xtour/api';
 import {
   PlatformKind,
@@ -131,6 +137,8 @@ import {
 
 /** How long the companion keeps the destination's METAR before asking again. */
 const CompanionMetarMinutes = 5;
+/** The companion shows a flight's new badges this long after it ended. */
+const CompanionBadgeMinutes = 60;
 const MillisecondsPerMinute = 60_000;
 
 /** Set once the log is open; until then errors can only go to stderr. */
@@ -230,8 +238,15 @@ async function main(): Promise<void> {
       onAircraft: (aircraft) => {
         logger.info({ icao: aircraft.icao, path: aircraft.relativePath }, 'aircraft');
         xplane.recordAircraft(aircraft);
-        const { icao, tailNumber, relativePath, maxWeightKg } = aircraft;
-        flightService.aircraft({ icao, tailNumber, relativePath, maxWeightKg });
+        const { icao, tailNumber, relativePath, maxWeightKg, engines, retractableGear } = aircraft;
+        flightService.aircraft({
+          icao,
+          tailNumber,
+          relativePath,
+          maxWeightKg,
+          ...(engines === undefined ? {} : { engines }),
+          ...(retractableGear === undefined ? {} : { retractableGear: retractableGear === 1 }),
+        });
         broadcastXPlane();
       },
       onCompanionRequest: async () => companionLines(await companionNow(), companionText),
@@ -386,8 +401,45 @@ async function main(): Promise<void> {
   // The tablet and the window inside X-Plane both ask every few seconds;
   // the destination's METAR is looked up again only after a while.
   let companionMetar: { ident: string; at: number; report: MetarReport | null } | undefined;
+  // The badges of the flight that just ended: worked out once per flight.
+  // Set once the HTTP server (and its API) is up.
+  let listBadges: (() => Promise<BadgesResult>) | undefined;
+  let companionBadges:
+    | {
+        flightId: string;
+        levels: Promise<readonly { id: string; level: number; levels: number }[]>;
+      }
+    | undefined;
+  const lastFlightBadges = async (
+    lastFlight: RecorderStatus['lastFlight'],
+  ): Promise<CompanionBadge[]> => {
+    if (
+      lastFlight === null ||
+      Date.now() - Date.parse(lastFlight.endedAt) > CompanionBadgeMinutes * MillisecondsPerMinute
+    )
+      return [];
+    if (companionBadges?.flightId !== lastFlight.id) {
+      if (listBadges === undefined) return [];
+      const levels = listBadges().then(
+        ({ badges }) =>
+          badgesOfFlight(badges, lastFlight.id).map(({ id, level, levels }) => ({
+            id,
+            level,
+            levels,
+          })),
+        () => [],
+      );
+      companionBadges = { flightId: lastFlight.id, levels };
+    }
+    return (await companionBadges.levels).map((badge) => ({
+      name: companionText(`badges.${badge.id}.name`),
+      level: badge.level,
+      levels: badge.levels,
+    }));
+  };
   const companionNow = async (): Promise<CompanionState> => {
     const status = flightService.status();
+    const newBadges = await lastFlightBadges(status.lastFlight);
     const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
     const airport = (ident: string) => airports.airport(ident);
     const view = companionState({
@@ -400,7 +452,7 @@ async function main(): Promise<void> {
     });
     const destination = view.current?.to.ident;
     const known = destination === undefined ? undefined : airports.airport(destination);
-    if (known === undefined || destination === undefined) return view;
+    if (known === undefined || destination === undefined) return { ...view, newBadges };
     const fresh =
       companionMetar?.ident === destination &&
       Date.now() - companionMetar.at < CompanionMetarMinutes * MillisecondsPerMinute;
@@ -412,7 +464,7 @@ async function main(): Promise<void> {
         report: reports?.[destination] ?? null,
       };
     }
-    return { ...view, metar: companionMetar?.report ?? null };
+    return { ...view, metar: companionMetar?.report ?? null, newBadges };
   };
   const companionText = (key: string): string =>
     locales.translate(settings.ui.language, I18nNamespace.common, key);
@@ -456,6 +508,9 @@ async function main(): Promise<void> {
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
+    awards: new AwardLibrary(directories.data),
+    badges: new BadgeStore(directories.data),
+    islands: () => areaOutlines.islands(),
     aircraftProfiles: new AircraftProfileLibrary(
       directories.data,
       () => settings.paths.aircraftProfiles,
@@ -576,6 +631,9 @@ async function main(): Promise<void> {
     },
     findPicture: (places, avoid) =>
       findWikimediaPicture(places, { fetchJson: wikimediaJson, now: () => new Date() }, avoid),
+    onApi: (api) => {
+      listBadges = () => api.listBadges();
+    },
   });
 
   port = await listen(server, settings.server.port, logger);
@@ -604,10 +662,11 @@ async function main(): Promise<void> {
     if (stopping) return;
     stopping = true;
     logger.info({ reason }, 'stopping');
-    tray.stop();
     clearInterval(logbookTimer);
+    // The flight in progress is ended and saved first: ending it updates the tray.
     flightService.connectionLost();
     await flightService.settled();
+    tray.stop();
     await pluginLink.close();
     await companionServer.stop().catch(() => undefined);
     await server.close();

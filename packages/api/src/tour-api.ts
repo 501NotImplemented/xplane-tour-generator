@@ -27,6 +27,17 @@ import {
   candidateWeather,
   type CandidateWeather,
   type PilotStatistics,
+  CyclingEditions,
+  CyclingRaceNames,
+  planCyclingEdition,
+  stageTitle,
+  type CyclingEdition,
+  type CyclingPlan,
+  type CyclingRace,
+  type CyclingStage,
+  type TourAward,
+  withNewAwards,
+  type MetarReports,
   type TafReports,
   WarningCode,
   FerryBriefingKey,
@@ -80,6 +91,17 @@ import {
   splitAtAirports,
   AirportMatchRadiusNm,
   greatCircleDistanceNm,
+  badgeLevelKey,
+  islandAt,
+  type Island,
+  factsOfFlight,
+  factsOfLogbook,
+  pilotBadges,
+  type BadgeItem,
+  type BadgesResponse,
+  type FlightFacts,
+  type FlightRecord,
+  type FlightSummary,
   seedFromText,
   surpriseRoutes,
   type SurpriseRequest,
@@ -179,6 +201,8 @@ import {
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import type { AircraftProfileLibrary } from './aircraft-profile-library';
+import type { AwardLibrary } from './award-library';
+import type { BadgeStore } from './badge-store';
 import {
   TimetableLimit,
   type ImportTimetableInput,
@@ -188,9 +212,10 @@ import type {
   ImportLnmPerfInput,
   SaveAircraftProfileInput,
   AircraftProfileIdInput,
+  MarkBadgesSeenInput,
 } from './api-inputs';
 import type { MetarAirport } from './metar';
-import type { ImportPlanFolderInput, PreviewPlanFolderInput } from './api-inputs';
+import type { CyclingTourInput, ImportPlanFolderInput, PreviewPlanFolderInput } from './api-inputs';
 import {
   flownPlans,
   planFolderTour,
@@ -336,12 +361,26 @@ export interface TourApiOptions {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft performance profiles (ferry flights). */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  /** Cycling race editions; absent: the ones the app ships. */
+  readonly cyclingEditions?: readonly CyclingEdition[];
+  /** The pilot's tour awards; absent: not offered. */
+  readonly awards?: AwardLibrary;
   /** The pilot's timetables, read from pictures; absent: not offered. */
   readonly timetables?: TimetableLibrary;
   /** TAFs for airports (aviationweather.gov); absent: no weather check. */
   readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
+  /** The latest METARs (online, asked only on request): IFR runways by the wind. */
+  readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
   /** The pilot's statistics from the logbook and the recorder; absent: not offered. */
   readonly pilotStatistics?: () => Promise<PilotStatistics>;
+  /** Where the badges keep what they learned; absent: no badges. */
+  readonly badges?: BadgeStore;
+  /** The pilot's history for the badges: logbook lines, recorded flights, and a flight's record. */
+  readonly flightHistory?: () => Promise<FlightHistory>;
+  /** Small islands for the badges; absent: no island badges. */
+  readonly islands?: () => Promise<readonly Island[]>;
+  /** The pilot's time zone for the badges' real-world days; absent: this computer's. */
+  readonly timeZone?: string;
   /**
    * The app's texts, for the briefing a saved ferry tour keeps in each
    * language; absent: the tour is saved without one.
@@ -517,6 +556,69 @@ export interface ImportPlansResult {
   readonly warnings: readonly ImportWarning[];
 }
 
+export interface CyclingEditionSummary {
+  readonly id: string;
+  readonly race: CyclingRace;
+  readonly raceName: string;
+  readonly year: number;
+  readonly stages: readonly {
+    readonly number: number;
+    readonly date: string;
+    readonly start: string;
+    readonly finish: string;
+    readonly kind: string | null;
+    readonly km: number | null;
+    readonly climbs: readonly string[];
+  }[];
+  readonly restDays: readonly string[];
+  readonly sources: CyclingEdition['sources'];
+}
+
+export interface CyclingPreviewAirport {
+  readonly ident: string;
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+}
+
+export interface CyclingTourPreview extends WithProvenance {
+  readonly edition: string;
+  readonly legs: readonly {
+    readonly from: CyclingPreviewAirport;
+    readonly to: CyclingPreviewAirport;
+    /** null: a transfer between stages. */
+    readonly stage: number | null;
+    readonly title: string | null;
+    readonly climbs: readonly {
+      readonly name: string;
+      readonly latitude: number;
+      readonly longitude: number;
+    }[];
+    readonly distanceNm: number;
+  }[];
+  readonly skipped: CyclingPlan['skipped'];
+  readonly circuits: readonly number[];
+}
+
+/** A stage's briefing: the stage, its kind and length, the climbs to pass. */
+function stageBriefing(stage: CyclingStage): string {
+  const facts = [stage.kind, stage.km === null ? null : `${stage.km} km`].filter(
+    (fact) => fact !== null,
+  );
+  const lines = [`**${stageTitle(stage)}**${facts.length === 0 ? '' : ` (${facts.join(', ')})`}`];
+  if (stage.climbs.length > 0) {
+    lines.push(
+      '',
+      'Climbs to fly over:',
+      ...stage.climbs.map(
+        (climb) =>
+          `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${climb.category === 'summit' ? ' (summit finish)' : climb.category === null ? '' : ` (category ${climb.category})`}`,
+      ),
+    );
+  }
+  return lines.join('\n');
+}
+
 export interface ExportFmsResult {
   readonly folder: string;
   readonly files: readonly string[];
@@ -600,6 +702,17 @@ const NoteAirportNm = 30;
 
 /** What a field's ident looks like: ICAO, FAA and X-Plane's own codes. */
 const AirportCode = /^[A-Z0-9]{2,8}$/u;
+
+/** The pilot's history, as the badges read it. */
+export interface FlightHistory {
+  readonly entries: readonly LogbookEntry[];
+  readonly flights: readonly FlightSummary[];
+  readonly record: (id: string) => Promise<FlightRecord | undefined>;
+}
+
+export type BadgesResult = BadgesResponse;
+
+const IsoDayLength = 'YYYY-MM-DD'.length;
 
 export class TourApi {
   private readonly now: () => Date;
@@ -700,6 +813,176 @@ export class TourApi {
   async routeWarnings(input: TourIdInput): Promise<RouteWarningsResult> {
     const tour = await this.tour(input.id);
     return { id: tour.id, name: tour.name, legs: tour.legs.length, warnings: tour.warnings };
+  }
+
+  /**
+   * The pilot's tour awards, the newest first: one for each version of a
+   * tour flown to the end, kept when the tour changes or is deleted.
+   */
+  async listAwards(): Promise<{ awards: TourAward[] } & WithProvenance> {
+    if (this.options.awards === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Awards are not available here.');
+    }
+    return {
+      awards: await this.keepAwards(await this.finishedTours()),
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ["the tours' progress (legs flown, recorded or from a logbook)"],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  private async finishedTours(): Promise<Tour[]> {
+    const finished = await this.library().list({ status: TourStatus.completed });
+    const tours: Tour[] = [];
+    for (const summary of finished.tours) {
+      const tour = await this.library().get(summary.id);
+      if (tour !== undefined) tours.push(tour);
+    }
+    return tours;
+  }
+
+  private badgesRead: Promise<unknown> = Promise.resolve();
+
+  /**
+   * The pilot's badges (awards slice 3): every badge earned and those still
+   * to earn (hidden ones only once earned), and the levels reached since
+   * the pilot last looked. Until the first levels are marked seen, it
+   * says instead how many badges the past flights had already earned.
+   */
+  listBadges(): Promise<BadgesResult & WithProvenance> {
+    const next = this.badgesRead.then(() => this.workOutBadges());
+    this.badgesRead = next.catch(() => undefined);
+    return next;
+  }
+
+  private async workOutBadges(): Promise<BadgesResult & WithProvenance> {
+    const store = this.options.badges;
+    const history = this.options.flightHistory;
+    if (store === undefined || history === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Badges are not available here.');
+    }
+    const [records, past] = await Promise.all([store.read(), history()]);
+    const known: Record<string, FlightFacts | null> = { ...records.flights };
+    let learned = false;
+    const recorded: FlightFacts[] = [];
+    for (const summary of past.flights) {
+      let facts = known[summary.id];
+      if (facts === undefined) {
+        const record = await past.record(summary.id);
+        if (record === undefined) continue;
+        facts = factsOfFlight(record, this.options.timeZone) ?? null;
+        known[summary.id] = facts;
+        learned = true;
+      }
+      if (facts !== null) recorded.push(facts);
+    }
+    // A logbook line of a recorded flight (same day and airports) is the same flight.
+    const flownDay = new Set(
+      recorded.map((facts) => `${facts.at.slice(0, IsoDayLength)} ${facts.from} ${facts.to ?? ''}`),
+    );
+    // Each airport is looked up once: every badge asks about the same few.
+    const looked = new Map<string, AirportDetail | undefined>();
+    const airport = (ident: string): AirportDetail | undefined => {
+      if (!looked.has(ident)) looked.set(ident, this.options.airports.airport(ident));
+      return looked.get(ident);
+    };
+    const logged = past.entries
+      .map((entry) => {
+        const from = airport(entry.from.trim().toUpperCase());
+        const to = airport(entry.to.trim().toUpperCase());
+        const distance =
+          from === undefined || to === undefined || from.ident === to.ident
+            ? 0
+            : greatCircleDistanceNm(from, to);
+        return factsOfLogbook(entry, distance);
+      })
+      .filter(
+        (facts) =>
+          !flownDay.has(`${facts.at.slice(0, IsoDayLength)} ${facts.from} ${facts.to ?? ''}`),
+      );
+    const awards =
+      this.options.awards === undefined ? [] : await this.keepAwards(await this.finishedTours());
+    const items: BadgeItem[] = [
+      ...recorded.map((facts) => ({ kind: 'flight' as const, facts })),
+      ...logged.map((facts) => ({ kind: 'flight' as const, facts })),
+      ...awards.map((award) => ({ kind: 'award' as const, at: award.completedAt })),
+    ];
+    const islands =
+      this.options.islands === undefined
+        ? undefined
+        : await this.options.islands().catch(() => undefined);
+    const islandOf = new Map<string, number | undefined>();
+    const island = (ident: string): number | undefined => {
+      if (islands === undefined) return undefined;
+      if (!islandOf.has(ident)) {
+        const place = airport(ident);
+        islandOf.set(
+          ident,
+          place === undefined ? undefined : islandAt(islands, place.latitude, place.longitude),
+        );
+      }
+      return islandOf.get(ident);
+    };
+    const states = pilotBadges(items, { airport, island });
+    const reached = states.flatMap((state) =>
+      state.earned.map((level) => ({ id: state.id, level: level.level })),
+    );
+    const firstLook = records.seen === null;
+    const told = new Set(records.seen ?? []);
+    const fresh = firstLook
+      ? []
+      : reached.filter((level) => !told.has(badgeLevelKey(level.id, level.level)));
+    // Before the pilot has been told anything, every look says how many
+    // badges the past already earned, until the UI marks them seen.
+    if (learned) await store.write({ seen: records.seen, flights: known });
+    return {
+      badges: states.filter((state) => !state.hidden || state.level > 0),
+      hiddenLeft: states.filter((state) => state.hidden && state.level === 0).length,
+      fresh,
+      alreadyHad: firstLook ? states.filter((state) => state.level > 0).length : null,
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: [
+          'flights recorded by the application',
+          "X-Plane's and Little Navmap's logbooks",
+          'finished tours',
+        ],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /** The pilot has seen these badge levels ("grass-roots:2"): no toast for them again. */
+  async markBadgesSeen(input: MarkBadgesSeenInput): Promise<{ seen: number }> {
+    const store = this.options.badges;
+    if (store === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Badges are not available here.');
+    }
+    const next = this.badgesRead.then(async () => {
+      const records = await store.read();
+      const seen = [...new Set([...(records.seen ?? []), ...input.keys])];
+      await store.write({ seen, flights: records.flights });
+      return { seen: seen.length };
+    });
+    this.badgesRead = next.catch(() => undefined);
+    return next;
+  }
+
+  private awardsWritten: Promise<unknown> = Promise.resolve();
+
+  /** The kept awards with those of these finished tours added (one write at a time). */
+  private keepAwards(tours: readonly Tour[]): Promise<TourAward[]> {
+    const store = this.options.awards;
+    if (store === undefined) return Promise.resolve([]);
+    const next = this.awardsWritten.then(async () => {
+      const { awards, added } = withNewAwards(await store.list(), tours);
+      if (added > 0) await store.save(awards);
+      return awards;
+    });
+    this.awardsWritten = next.catch(() => undefined);
+    return next;
   }
 
   /** Flights, hours, landings, distance, places and records (the Statistics section). */
@@ -948,10 +1231,20 @@ export class TourApi {
     if (missing !== undefined) {
       throw new ApiError(ApiErrorCode.badEdit, `the tour has no leg ${missing + 1}`);
     }
+    let metars: MetarReports | undefined;
+    if (input.byWind === true) {
+      if (this.options.metars === undefined) {
+        throw new ApiError(ApiErrorCode.noTourStore, 'METARs are not available here.');
+      }
+      const airports = [...new Set(original.stops.map((stop) => stop.ident))]
+        .map((ident) => this.options.airports.airport(ident))
+        .filter((airport) => airport !== undefined);
+      metars = await this.options.metars(airports);
+    }
     const routed =
       this.options.navdata === undefined
         ? undefined
-        : await withIfrRoutes(original, this.options.navdata, input.legs);
+        : await withIfrRoutes(original, this.options.navdata, input.legs, metars);
     if (routed === undefined) {
       throw new ApiError(
         ApiErrorCode.noNavdata,
@@ -1248,6 +1541,9 @@ export class TourApi {
   }
 
   async removeTour(input: TourIdInput): Promise<RemoveTourResult> {
+    // A finished tour's award is kept before the tour goes.
+    const going = await this.library().get(input.id);
+    if (going !== undefined) await this.keepAwards([going]);
     const moved = await this.library().remove(input.id, this.now());
     if (!moved) throw this.noSuchTour(input.id);
     return { id: input.id, movedToTrash: true };
@@ -1624,6 +1920,153 @@ export class TourApi {
           }),
     };
     return { tour, warnings };
+  }
+
+  // --- cycling grand tour routes (plan, section 22) ---------------------------
+
+  private editions(): readonly CyclingEdition[] {
+    return this.options.cyclingEditions ?? CyclingEditions;
+  }
+
+  /** The race editions known, each with its source; none is guessed. */
+  listCyclingEditions(): { editions: CyclingEditionSummary[] } & WithProvenance {
+    return {
+      editions: this.editions().map((edition) => ({
+        id: edition.id,
+        race: edition.race,
+        raceName: CyclingRaceNames[edition.race],
+        year: edition.year,
+        stages: edition.stages.map((stage) => ({
+          number: stage.number,
+          date: stage.date,
+          start: stage.start.name,
+          finish: stage.finish.name,
+          kind: stage.kind,
+          km: stage.km,
+          climbs: stage.climbs.map((climb) => climb.name),
+        })),
+        restDays: edition.restDays,
+        sources: edition.sources,
+      })),
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: [
+          ...new Set(this.editions().flatMap((edition) => edition.sources.map((s) => s.url))),
+          'Wikidata (places of towns and climbs, CC0)',
+        ],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /** The legs a race edition gives for an aircraft class; nothing is saved. */
+  previewCyclingTour(input: CyclingTourInput): CyclingTourPreview {
+    const { edition, plan } = this.cyclingPlan(input);
+    const pool = new Map(
+      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
+    );
+    const stages = new Map(edition.stages.map((stage) => [stage.number, stage]));
+    const place = (ident: string) => {
+      const airport = pool.get(ident);
+      return {
+        ident,
+        name: airport?.name ?? ident,
+        latitude: airport?.latitude ?? 0,
+        longitude: airport?.longitude ?? 0,
+      };
+    };
+    return {
+      edition: edition.id,
+      legs: plan.legs.map((leg) => {
+        const stage = leg.stage === null ? undefined : stages.get(leg.stage);
+        const from = place(leg.from);
+        const to = place(leg.to);
+        return {
+          from,
+          to,
+          stage: leg.stage,
+          title: stage === undefined ? null : stageTitle(stage),
+          climbs: leg.waypoints.map((waypoint) => ({
+            name: waypoint.name ?? '',
+            latitude: waypoint.latitude,
+            longitude: waypoint.longitude,
+          })),
+          distanceNm: Math.round(greatCircleDistanceNm(from, to)),
+        };
+      }),
+      skipped: plan.skipped,
+      circuits: plan.circuits,
+      provenance: this.calculated(),
+    };
+  }
+
+  /** A tour of a race edition's stages, saved to the library. */
+  async createCyclingTour(input: CyclingTourInput): Promise<TourResult> {
+    const { edition, plan } = this.cyclingPlan(input);
+    if (plan.legs.length === 0) {
+      throw new ApiError(
+        ApiErrorCode.badEdit,
+        'No stage has an airport for this aircraft near its start and finish.',
+      );
+    }
+    const aircraft = AircraftClasses[input.aircraftClass];
+    const raceName = `${CyclingRaceNames[edition.race]} ${edition.year}`;
+    const stages = new Map(edition.stages.map((stage) => [stage.number, stage]));
+    const route = [plan.legs[0]?.from ?? '', ...plan.legs.map((leg) => leg.to)];
+    const source = edition.sources[0];
+    const description = [
+      `The stages of the ${raceName}, one leg from the airport nearest each stage's start to the one nearest its finish, with the stage's climbs as points to pass.`,
+      source === undefined
+        ? ''
+        : `Stages: ${source.name} (${source.url}), read on ${source.checkedOn}. Towns and climbs placed from Wikidata.`,
+      edition.restDays.length === 0 ? '' : `Rest days: ${edition.restDays.join(', ')}.`,
+    ]
+      .filter((line) => line !== '')
+      .join('\n\n');
+    const skeleton = this.skeletonTour({
+      name: cleanText(input.name ?? raceName),
+      aircraft,
+      rules: defaultRules(aircraft.visualRules),
+      plannedAt: input.plannedAt ?? this.now().toISOString(),
+      source: TourSource.generator,
+      tags: ['cycling', edition.race],
+      description,
+    });
+    const routed = this.reroute(skeleton, route, {
+      added: route,
+      paths: plan.legs.map((leg) => leg.waypoints),
+    });
+    const tour: Tour = {
+      ...routed,
+      version: TourFormat.firstVersion,
+      legs: routed.legs.map((leg, index) => {
+        const planned = plan.legs[index];
+        const stage =
+          planned?.stage === null || planned === undefined ? undefined : stages.get(planned.stage);
+        return {
+          ...leg,
+          waypoints: planned?.waypoints ?? [],
+          ...(planned?.stage === null ? { positioning: true } : {}),
+          ...(stage === undefined ? {} : { booklet: { en: stageBriefing(stage) } }),
+        };
+      }),
+    };
+    await this.library().create(tour);
+    return { tour: (await this.library().get(tour.id)) ?? tour };
+  }
+
+  private cyclingPlan(input: CyclingTourInput): { edition: CyclingEdition; plan: CyclingPlan } {
+    const edition = this.editions().find((entry) => entry.id === input.edition);
+    if (edition === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, `No race edition ${input.edition}.`);
+    }
+    const plan = planCyclingEdition(
+      edition,
+      this.options.airports.generatorPool(),
+      AircraftClasses[input.aircraftClass],
+      input.stages,
+    );
+    return { edition, plan };
   }
 
   // --- grand tours (plan, section 3.10) ---------------------------------------
@@ -3454,7 +3897,15 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     }));
     // Looking again means another photo than the one shown.
     const avoid = input.again === true && tour.picture ? [tour.picture.title] : [];
-    const picture = (await find(places, avoid)) ?? tour.picture ?? null;
+    let found: TourPicture | null;
+    try {
+      found = await find(places, avoid);
+    } catch {
+      // Wikimedia busy (429) or offline: not "no photo", so nothing is
+      // saved and the next look asks again.
+      return { tour };
+    }
+    const picture = found ?? tour.picture ?? null;
     const updated: Tour = { ...tour, picture };
     await this.library().update(updated);
     return { tour: updated };

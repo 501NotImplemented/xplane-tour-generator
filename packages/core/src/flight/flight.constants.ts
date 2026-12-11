@@ -39,8 +39,68 @@ export const FlightEventKind = {
   replay: 'replay',
   /** The position jumped further than the aircraft could fly: slew, map move, reposition. */
   teleport: 'teleport',
+  /** One of X-Plane's own failures began (an add-on's own systems are not seen). */
+  failure: 'failure',
 } as const;
 export type FlightEventKind = (typeof FlightEventKind)[keyof typeof FlightEventKind];
+
+/** What failed, as the badges group X-Plane's failures. */
+export const FailureSystem = {
+  engine: 'engine',
+  engineFire: 'engine-fire',
+  hydraulics: 'hydraulics',
+  electrical: 'electrical',
+  instruments: 'instruments',
+  gear: 'gear',
+} as const;
+export type FailureSystem = (typeof FailureSystem)[keyof typeof FailureSystem];
+
+/** X-Plane's failure_enum value of a failed system. */
+export const FailedValue = 6;
+/**
+ * The telemetry fields of X-Plane's failures (the plugin's names), by
+ * system. The engine ones are numbered from 0, like X-Plane's.
+ */
+export const FailureFields = {
+  [FailureSystem.engine]: [
+    'failEngine0',
+    'failEngine1',
+    'failEngine2',
+    'failEngine3',
+    'failEngine4',
+    'failEngine5',
+    'failEngine6',
+    'failEngine7',
+  ],
+  [FailureSystem.engineFire]: [
+    'fireEngine0',
+    'fireEngine1',
+    'fireEngine2',
+    'fireEngine3',
+    'fireEngine4',
+    'fireEngine5',
+    'fireEngine6',
+    'fireEngine7',
+  ],
+  [FailureSystem.hydraulics]: ['failHydraulicPump', 'failHydraulicPump2', 'failHydraulicLeak'],
+  [FailureSystem.electrical]: ['failElectricalBus', 'failElectricalBus2'],
+  [FailureSystem.instruments]: [
+    'failVacuum',
+    'failVacuum2',
+    'failPitot',
+    'failStatic',
+    'failAttitude',
+    'failAirspeed',
+    'failAltimeter',
+    'failElectricGyro',
+  ],
+  [FailureSystem.gear]: [
+    'failGearActuator',
+    'failGearCollapse1',
+    'failGearCollapse2',
+    'failGearCollapse3',
+  ],
+} as const satisfies Record<FailureSystem, readonly string[]>;
 
 export const RecorderLimit = {
   /** How often the UI hears about a flight under way (distance, time), ms. */
@@ -68,6 +128,8 @@ export const RecorderLimit = {
   teleportMinimumKnots: 60,
   /** Gaps longer than this (X-Plane loading, link lost) are not judged, seconds. */
   teleportMaxGapSeconds: 30,
+  /** The highest G of a landing is looked for this long after the touchdown, seconds. */
+  touchdownGSeconds: 2,
 } as const;
 
 /** The flight file (`flights/<id>.json`). */
@@ -127,6 +189,10 @@ export const ValidationRule = {
   allowedAircraft: 'allowed-aircraft',
   /** Clear customs: a border leg leaves from and lands at an airport of entry. */
   customs: 'customs',
+  /** An IFR tour's leg with a planned route: its airway points passed in order. */
+  ifrRoute: 'ifr-route',
+  /** An IFR tour's leg with a planned route: its cruise level reached and held. */
+  ifrLevel: 'ifr-level',
 } as const;
 export type ValidationRule = (typeof ValidationRule)[keyof typeof ValidationRule];
 
@@ -136,6 +202,12 @@ export const RuleLimit = {
   cruiseExcludeNm: 10,
   /** Slack on an altitude band, feet. */
   altitudeToleranceFeet: 200,
+  /** An IFR route's point is passed within this distance (RNAV 5 and some), NM. */
+  ifrRoutePointNm: 5,
+  /** The planned IFR cruise level is held within this, feet (an altimetry error allowed). */
+  ifrLevelToleranceFeet: 300,
+  /** … for at least this long, seconds. */
+  ifrLevelHoldSeconds: 120,
   /** Slack on a speed limit, knots. */
   speedToleranceKnots: 5,
   /** A rule is broken when the track stays outside it this long, seconds. */

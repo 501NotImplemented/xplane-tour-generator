@@ -27,6 +27,7 @@ export const CompanionKeys = [
   'companion.ruleBroken',
   'companion.ruleAfterLanding',
   'companion.ruleShown',
+  'companion.newBadges',
   'flights.ruleDeparture',
   'flights.ruleDestination',
   'flights.ruleFullStop',
@@ -49,5 +50,7 @@ export const CompanionKeys = [
   'flights.ruleTouchAndGo',
   'flights.ruleLowPass',
   'flights.ruleCustoms',
+  'flights.ruleIfrRoute',
+  'flights.ruleIfrLevel',
 ] as const;
 export type CompanionKey = (typeof CompanionKeys)[number];

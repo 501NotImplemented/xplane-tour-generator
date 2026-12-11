@@ -32,6 +32,8 @@ import {
   type CompanionStatus,
   type TafReports,
   type PilotStatisticsResponse,
+  type BadgesResponse,
+  type TourAward,
   type AircraftPerformance,
   type AircraftProfile,
   type Timetable,
@@ -46,6 +48,8 @@ import {
   areaOutlinePath,
   bookletPagePath,
   grandBookletPagePath,
+  certificatePagePath,
+  badgeCertificatePagePath,
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
@@ -809,8 +813,9 @@ export const api = {
     send('POST', tourPath(id, ApiPath.tourFms)),
 
   /** IFR routes from X-Plane's navdata for every leg (section 22). */
-  planIfrRoutes: async (id: string): Promise<Tour> =>
-    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourIfr), {})).tour,
+  planIfrRoutes: async (id: string, byWind = false): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourIfr), byWind ? { byWind } : {}))
+      .tour,
   /** The legs planned direct again. */
   clearIfrRoutes: async (id: string): Promise<Tour> =>
     (await send<{ tour: Tour }>('DELETE', tourPath(id, ApiPath.tourIfr))).tour,
@@ -929,6 +934,10 @@ export const api = {
   /** Address of the tour's printable booklet page. */
   bookletUrl: (id: string, language: string): string => bookletPagePath(id, language),
   grandBookletUrl: (id: string, language: string): string => grandBookletPagePath(id, language),
+  certificateUrl: (id: string, version: string, language: string): string =>
+    certificatePagePath(id, version, language),
+  badgeCertificateUrl: (id: string, language: string): string =>
+    badgeCertificatePagePath(id, language),
 
   /** The tour's booklet printed to PDF by the server (takes a few seconds). */
   bookletPdf: async (id: string, language: string): Promise<Blob> =>
@@ -1035,6 +1044,28 @@ export const api = {
   toursForAircraft: async (profileId: string): Promise<ToursForAircraft> =>
     send('GET', ApiPath.aircraftProfileTourFit.replace(':id', encodeURIComponent(profileId))),
 
+  cyclingEditions: async (): Promise<CyclingEditionSummary[]> =>
+    (
+      (await (await expectOk(await fetch(ApiPath.cyclingEditions))).json()) as {
+        editions: CyclingEditionSummary[];
+      }
+    ).editions,
+  previewCyclingTour: async (request: CyclingTourRequest): Promise<CyclingTourPreview> =>
+    send<CyclingTourPreview>('POST', ApiPath.cyclingPreview, request),
+  createCyclingTour: async (request: CyclingTourRequest): Promise<Tour> =>
+    (await send<{ tour: Tour }>('POST', ApiPath.cyclingTours, request)).tour,
+  /** The pilot's tour awards, newest first. */
+  awards: async (): Promise<TourAward[]> =>
+    (
+      (await (await expectOk(await fetch(ApiPath.awards))).json()) as {
+        awards: TourAward[];
+      }
+    ).awards,
+  /** The pilot's badges and the levels not told yet. */
+  badges: (): Promise<BadgesResponse> => send('GET', ApiPath.badges),
+  /** These badge levels ("grass-roots:2") have been shown to the pilot. */
+  badgesSeen: (keys: readonly string[]): Promise<{ seen: number }> =>
+    send('POST', ApiPath.badgesSeen, { keys }),
   pilotStatistics: async (): Promise<PilotStatisticsResponse> =>
     (
       await expectOk(await fetch(ApiPath.pilotStatistics))
@@ -1093,3 +1124,58 @@ export interface CatalogPreview {
 /** The address of a tour's cover image; the version makes a new image a new address. */
 export const coverUrl = (id: string, version: string): string =>
   `${tourPath(id, ApiPath.tourCover)}?v=${encodeURIComponent(version)}`;
+
+/** A cycling race edition the server knows (section 22). */
+export interface CyclingEditionSummary {
+  readonly id: string;
+  readonly race: string;
+  readonly raceName: string;
+  readonly year: number;
+  readonly stages: readonly {
+    readonly number: number;
+    readonly date: string;
+    readonly start: string;
+    readonly finish: string;
+    readonly kind: string | null;
+    readonly km: number | null;
+    readonly climbs: readonly string[];
+  }[];
+  readonly restDays: readonly string[];
+  readonly sources: readonly {
+    readonly name: string;
+    readonly url: string;
+    readonly checkedOn: string;
+  }[];
+}
+
+export interface CyclingTourRequest {
+  readonly edition: string;
+  readonly aircraftClass: string;
+  readonly stages?: readonly number[];
+  readonly name?: string;
+}
+
+interface CyclingPlace {
+  readonly ident: string;
+  readonly name: string;
+  readonly latitude: number;
+  readonly longitude: number;
+}
+
+export interface CyclingTourPreview {
+  readonly edition: string;
+  readonly legs: readonly {
+    readonly from: CyclingPlace;
+    readonly to: CyclingPlace;
+    readonly stage: number | null;
+    readonly title: string | null;
+    readonly climbs: readonly {
+      readonly name: string;
+      readonly latitude: number;
+      readonly longitude: number;
+    }[];
+    readonly distanceNm: number;
+  }[];
+  readonly skipped: readonly { readonly stage: number; readonly town: string }[];
+  readonly circuits: readonly number[];
+}

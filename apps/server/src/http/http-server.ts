@@ -34,6 +34,7 @@ import {
   type XPlaneLinkStatus,
   airlineRouteProgress,
   type PilotStatisticsResponse,
+  type Island,
 } from '@xtour/core';
 import {
   GenerateCandidatesInput,
@@ -54,6 +55,8 @@ import {
   type CatalogCache,
   type FetchBytes,
   type AircraftProfileLibrary,
+  type AwardLibrary,
+  type BadgeStore,
   type TimetableLibrary,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
@@ -125,6 +128,13 @@ export interface HttpServerServices {
   readonly ownEvents?: EventLibrary;
   /** The pilot's aircraft profiles (ferry flights); absent: not offered. */
   readonly aircraftProfiles?: AircraftProfileLibrary;
+  readonly awards?: AwardLibrary;
+  /** What the badges learned and told; absent: no badges. */
+  readonly badges?: BadgeStore;
+  /** Given the API once made: the companion asks it which badges a flight earned. */
+  readonly onApi?: (api: TourApi) => void;
+  /** Small islands for the badges (data/areas); absent: no island badges. */
+  readonly islands?: () => Promise<readonly Island[]>;
   /** The pilot's timetables read from pictures; absent: not offered. */
   readonly timetables?: TimetableLibrary;
   /** The app's texts for a saved ferry tour's briefing. */
@@ -280,6 +290,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),
     ...(services.ownEvents === undefined ? {} : { ownEvents: services.ownEvents }),
+    ...(services.awards === undefined ? {} : { awards: services.awards }),
     ...(services.aircraftProfiles === undefined
       ? {}
       : { aircraftProfiles: services.aircraftProfiles }),
@@ -287,17 +298,25 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.ferryText === undefined ? {} : { ferryText: services.ferryText }),
     ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
+    ...(services.metars === undefined ? {} : { metars: services.metars }),
     ...(services.flights === undefined
       ? {}
       : {
           visited: async () => (await services.flights?.pilotHistory())?.visited ?? [],
           flown: async () => (await services.flights?.pilotHistory())?.flown ?? [],
           logbookEntries: async () => (await services.flights?.logbook())?.entries ?? [],
+          flightHistory: async () =>
+            services.flights === undefined
+              ? { entries: [], flights: [], record: async () => undefined }
+              : services.flights.history(),
         }),
+    ...(services.badges === undefined ? {} : { badges: services.badges }),
+    ...(services.islands === undefined ? {} : { islands: services.islands }),
     languages: () => services.locales.summaries().map((entry) => entry.locale),
     ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),
     ...(services.regionName === undefined ? {} : { regionName: services.regionName }),
   });
+  services.onApi?.(api);
   const app = Fastify({
     loggerInstance: services.logger,
     logController: new LogController({ disableRequestLogging: true }),

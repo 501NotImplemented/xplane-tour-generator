@@ -23,6 +23,7 @@ import {
   AddToSeriesInput,
   ApplySeriesRulesInput,
   PlanIfrRoutesInput,
+  CyclingTourInput,
   CreateSeriesInput,
   MoreSeriesInput,
   PreviewSeriesInput,
@@ -50,6 +51,7 @@ import {
   SaveFerryInput,
   ImportLnmPerfInput,
   AircraftProfileIdInput,
+  MarkBadgesSeenInput,
   ImportTimetableInput,
 } from '@xtour/api';
 import type { IncomingMessage, ServerResponse } from 'node:http';
@@ -278,6 +280,23 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
     ),
   );
 
+  app.get(ApiPath.cyclingEditions, async () => api.listCyclingEditions());
+  app.post(
+    ApiPath.cyclingPreview,
+    handle(
+      CyclingTourInput,
+      (request) => request.body,
+      async (input) => api.previewCyclingTour(input),
+    ),
+  );
+  app.post(
+    ApiPath.cyclingTours,
+    handle(
+      CyclingTourInput,
+      (request) => request.body,
+      (input) => api.createCyclingTour(input),
+    ),
+  );
   app.post(
     ApiPath.planFolderPreview,
     { bodyLimit: PlansBodyLimit },
@@ -391,6 +410,16 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
   );
   // Aircraft performance profiles for ferry flights (Phase 9).
   app.get(ApiPath.aircraftProfiles, async () => api.listAircraftProfiles());
+  app.get(ApiPath.awards, async () => api.listAwards());
+  app.get(ApiPath.badges, async () => api.listBadges());
+  app.post(
+    ApiPath.badgesSeen,
+    handle(
+      MarkBadgesSeenInput,
+      (request) => request.body,
+      (input) => api.markBadgesSeen(input),
+    ),
+  );
   app.get(
     ApiPath.aircraftProfileTourFit,
     handle(

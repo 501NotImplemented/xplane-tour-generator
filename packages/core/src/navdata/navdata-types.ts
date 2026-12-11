@@ -84,6 +84,14 @@ export interface IfrRoute {
   readonly routeString: string;
   /** Along the route, procedures included as far as their fixes are known. */
   readonly distanceNm: number;
+  /**
+   * The METARs whose wind picked the runways ("EPWA 101230Z 29008KT"),
+   * when the route was planned by the wind; absent: by the shortest way.
+   */
+  readonly wind?: {
+    readonly departure: string | null;
+    readonly arrival: string | null;
+  };
 }
 
 export interface IfrRoutePoint extends GeoPoint {

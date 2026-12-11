@@ -30,8 +30,11 @@ import { NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { AirportsCard } from './AirportsCard';
 import { FlightsCard } from './FlightsCard';
 import { StatisticsCard } from './StatisticsCard';
+import { BadgesCard } from './BadgesCard';
+import { BadgeNews } from './BadgeNews';
 import { AircraftProfilesCard } from './AircraftProfilesCard';
 import { FerryPlannerCard } from './FerryPlannerCard';
+import { CyclingRaceCard } from './CyclingRaceCard';
 import { FlyingPanel } from './FlyingPanel';
 import { GeneratorCard } from './GeneratorCard';
 import { GrandTourCard } from './GrandTourCard';
@@ -82,6 +85,7 @@ const RouteSlot = {
   grandNew: 'grandNew',
   airlines: 'airlines',
   ferry: 'ferry',
+  cycling: 'cycling',
   tours: 'tours',
   grand: 'grand',
   fly: 'fly',
@@ -96,6 +100,7 @@ function routeSlot(section: Section, plan: PlanMode, tours: ToursView): RouteSlo
       [PlanMode.grand]: RouteSlot.grandNew,
       [PlanMode.airline]: RouteSlot.airlines,
       [PlanMode.ferry]: RouteSlot.ferry,
+      [PlanMode.cycling]: RouteSlot.cycling,
     }[plan];
   if (section === Section.tours)
     return tours === ToursView.tours
@@ -346,6 +351,9 @@ export function App() {
                   {planMode === PlanMode.airline && (
                     <AirlineCard onShow={showRoute.airlines} onSaved={showGrand} />
                   )}
+                  {planMode === PlanMode.cycling && (
+                    <CyclingRaceCard onShow={showRoute.cycling} onSaved={(id) => showTour(id)} />
+                  )}
                   {planMode === PlanMode.ferry && (
                     <FerryPlannerCard
                       onShow={showRoute.ferry}
@@ -457,8 +465,10 @@ export function App() {
                         onOffRoute={setOffRoute}
                       />
                     </>
-                  ) : (
+                  ) : logbookView === LogbookView.statistics ? (
                     <StatisticsCard lastFlightId={lastFlightId} onShow={setStatisticsRoute} />
+                  ) : (
+                    <BadgesCard lastFlightId={lastFlightId} />
                   )}
                 </div>
               </>,
@@ -520,6 +530,7 @@ export function App() {
                 </div>
               </>,
             )}
+            <BadgeNews lastFlightId={lastFlightId} />
             <ToastHost />
           </aside>
           <PanelResizer width={panelWidth} onWidth={setPanelWidth} />

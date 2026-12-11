@@ -33,7 +33,7 @@ import {
   visitedAirports,
   type FlightPlace,
   type FlightRecord,
-  type FlightSample,
+  type FlightSampleWithFailures,
   type FlightSummary,
   type LogbookEntry,
   type PilotHistory,
@@ -44,7 +44,7 @@ import {
   type Tour,
   type XPlaneAircraft,
 } from '@xtour/core';
-import { summarizeFlight, type FlightLibrary } from '@xtour/api';
+import { summarizeFlight, type FlightHistory, type FlightLibrary } from '@xtour/api';
 import { SimEventKind } from '@xtour/xplane';
 import type { Logger } from '../logging';
 
@@ -181,7 +181,7 @@ export class FlightService {
     };
   }
 
-  telemetry(sample: FlightSample): void {
+  telemetry(sample: FlightSampleWithFailures): void {
     if (!this.enabled) return;
     const before = this.recorder.state;
     const atMs = this.options.now().getTime();
@@ -299,6 +299,13 @@ export class FlightService {
       statistics: pilotStatistics(entries, flights, airport),
       flown: flownRoutes(entries, flights),
     };
+  }
+
+  /** The pilot's history for the badges: logbook lines, recorded flights and their records. */
+  async history(): Promise<FlightHistory> {
+    const entries = (await this.readLogbook()).entries;
+    const flights = await this.options.flights.list(StatisticsFlights);
+    return { entries, flights, record: (id) => this.options.flights.get(id) };
   }
 
   /**

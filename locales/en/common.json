@@ -565,7 +565,9 @@
     "detailTeleports_other": "{{count}} position jumps",
     "ruleTouchAndGo": "Touch and go",
     "ruleLowPass": "Low pass",
-    "ruleCustoms": "Customs at the border"
+    "ruleCustoms": "Customs at the border",
+    "ruleIfrRoute": "IFR route points",
+    "ruleIfrLevel": "IFR cruise level"
   },
   "airlines": {
     "title": "Airline routes",
@@ -673,7 +675,8 @@
     "planModes": "What to plan",
     "toursViews": "Tours pages",
     "settingsViews": "Settings pages",
-    "settingsPaths": "Files"
+    "settingsPaths": "Files",
+    "cycling": "Cycling race"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -1302,7 +1305,11 @@
     "noApproach": "no approach procedure",
     "distance": "{{nm}} NM along the route",
     "cycle": "Data: AIRAC {{cycle}} from X-Plane",
-    "direct": "direct (DCT)"
+    "direct": "direct (DCT)",
+    "planByWind": "By today's wind",
+    "planByWindHint": "Plans the IFR routes with the runways the wind of each airport's latest METAR favours (online). For a leg flown soon: the wind changes.",
+    "byWind": "Runways by the wind of {{reports}}.",
+    "noWind": "No METAR with a wind near these airports: the runways are the shortest way’s."
   },
   "companion": {
     "title": "Tour companion",
@@ -1341,7 +1348,8 @@
     "rulePassing": "passing",
     "ruleBroken": "broken",
     "ruleAfterLanding": "checked after landing",
-    "ruleShown": "shown only"
+    "ruleShown": "shown only",
+    "newBadges": "New badges from the last flight"
   },
   "weather": {
     "check": "Check the weather",
@@ -1613,7 +1621,8 @@
     "filterRecorded": "Recorded",
     "filterXplane": "Logbooks",
     "empty": "No flights yet. Fly with the plugin connected and the recording starts by itself.",
-    "sourceLnm": "Little Navmap"
+    "sourceLnm": "Little Navmap",
+    "badges": "Badges"
   },
   "ready": {
     "title": "Getting ready",
@@ -1686,5 +1695,389 @@
     "imported_one": "Made {{count}} tour from the folder: “{{name}}”.",
     "imported_other": "Made {{count}} tours from the folder, the first “{{name}}”.",
     "updateNone": "Update “{{name}}”, made of this folder before"
+  },
+  "awards": {
+    "earned": "Tour award earned",
+    "intro": "One for each version of a tour flown to the end. The stars say how the legs were shown flown: three, every leg recorded by the app; two, recorded or found in a logbook; one, some legs marked flown by hand. An award stays when its tour is changed or deleted.",
+    "evidenceTrack": "Every leg verified by a recorded track",
+    "evidenceLogbook": "Legs recorded ({{verified}}) or found in a logbook ({{matched}})",
+    "evidenceMixed": "Some legs marked flown by hand ({{selfReported}})",
+    "title_one": "Tour awards ({{count}})",
+    "title_other": "Tour awards ({{count}})",
+    "facts_one": "version {{version}}, finished {{day}}, {{count}} leg, {{nm}} NM",
+    "facts_other": "version {{version}}, finished {{day}}, {{count}} legs, {{nm}} NM",
+    "certificate": "Certificate"
+  },
+  "certificate": {
+    "title": "Certificate of a tour flown",
+    "missing": "This award was not found.",
+    "pilot": "Pilot's name",
+    "print": "Print",
+    "printHint": "In the print dialog, \"Save as PDF\" makes a PDF. The name is kept in this browser only.",
+    "flew": "flew the tour",
+    "finished": "finished on {{day}}",
+    "dates": "from {{from}} to {{to}}",
+    "footer": "Tour version {{version}}. A personal record kept by X-Plane Tour Generator on this computer; not issued by any organisation.",
+    "route_one": "{{from}} – {{to}}, {{count}} leg, {{nm}} NM",
+    "route_other": "{{from}} – {{to}}, {{count}} legs, {{nm}} NM",
+    "badgeTitle": "Certificate of a badge earned",
+    "badgeEarned": "earned the badge",
+    "badgeMissing": "This badge is not earned yet.",
+    "badgeFooter": "Earned on {{day}}. A personal record kept by X-Plane Tour Generator on this computer; not issued by any organisation."
+  },
+  "badgesPage": {
+    "intro": "Badges for what you fly: airports, aircraft, places and days. A badge has up to six levels, bronze to platinum; hidden ones appear once found.",
+    "earned": "{{earned}} of {{total}} earned",
+    "hiddenLeft_one": "{{count}} hidden badge still to find.",
+    "hiddenLeft_other": "{{count}} hidden badges still to find.",
+    "level": "Level {{level}} of {{levels}}",
+    "progress": "{{value}} of {{next}}",
+    "earnedOn": "Earned {{day}}",
+    "fromLogbook": "from the logbook",
+    "locked": "Not earned yet",
+    "failed": "The badges could not be read.",
+    "none": "No badges yet: fly, and they will come.",
+    "newBadges_one": "{{count}} new badge!",
+    "newBadges_other": "{{count}} new badges!",
+    "levelLine": "{{name}}: level {{level}}",
+    "alreadyHad_one": "Your past flights have already earned {{count}} badge: see Logbook → Badges.",
+    "alreadyHad_other": "Your past flights have already earned {{count}} badges: see Logbook → Badges.",
+    "family": {
+      "airports": "Airports",
+      "landings": "Landings",
+      "aircraft": "Aircraft",
+      "geography": "Geography",
+      "conditions": "Time and weather",
+      "emergencies": "Emergencies",
+      "endurance": "Endurance",
+      "tours": "Tours",
+      "seasonal": "Days",
+      "hidden": "Hidden"
+    },
+    "note": "Emergencies count X-Plane's own failures that began in the air, then a stop without a crash; an add-on aircraft's own systems are not seen. Landings need the plugin of version 0.6.0 or later, and do not count when time was accelerated."
+  },
+  "badges": {
+    "grass-roots": {
+      "name": "Grass Roots",
+      "text": "Land on grass, dirt or gravel strips."
+    },
+    "splashdown": {
+      "name": "Splashdown",
+      "text": "Land on water."
+    },
+    "helipad": {
+      "name": "Pad Thai",
+      "text": "Land at heliports."
+    },
+    "thin-air": {
+      "name": "Thin Air",
+      "text": "Land at airports 5,000 ft or more above the sea."
+    },
+    "postage-stamp": {
+      "name": "Postage Stamp",
+      "text": "Land where the longest runway is shorter than 1,500 ft."
+    },
+    "big-iron": {
+      "name": "Big Iron",
+      "text": "Land at large airports."
+    },
+    "scenery-hound": {
+      "name": "Scenery Hound",
+      "text": "Land at airports with custom scenery installed."
+    },
+    "airport-collector": {
+      "name": "Airport Collector",
+      "text": "Land at different airports."
+    },
+    "pattern-rat": {
+      "name": "Pattern Rat",
+      "text": "Five touchdowns or more at the field you took off from, in one flight."
+    },
+    "hamburger": {
+      "name": "$100 Hamburger",
+      "text": "Out and back the same day, at most 100 NM each way."
+    },
+    "bug-smasher": {
+      "name": "Bug Smasher",
+      "text": "Flights in light piston aircraft."
+    },
+    "bush-pilot": {
+      "name": "Bush Pilot",
+      "text": "Flights in STOL aircraft."
+    },
+    "turbine-time": {
+      "name": "Turbine Time",
+      "text": "Flights in turboprops."
+    },
+    "heavy": {
+      "name": "Heavy",
+      "text": "Flights in jets."
+    },
+    "whirlybird": {
+      "name": "Whirlybird",
+      "text": "Flights in helicopters."
+    },
+    "float-on": {
+      "name": "Float On",
+      "text": "Flights in seaplanes."
+    },
+    "kite-flyer": {
+      "name": "Kite Flyer",
+      "text": "Flights in ultralights."
+    },
+    "jack-of-all-trades": {
+      "name": "Jack of All Trades",
+      "text": "Fly every class of aircraft."
+    },
+    "type-collector": {
+      "name": "Type Rating",
+      "text": "Fly different aircraft types (by ICAO type)."
+    },
+    "passport": {
+      "name": "Stamp Collector",
+      "text": "Land in different countries."
+    },
+    "seven-continents": {
+      "name": "Seven Continents",
+      "text": "Land on every continent, Antarctica too."
+    },
+    "homeland": {
+      "name": "Homeland",
+      "text": "Land in every oblast of Ukraine and in Crimea."
+    },
+    "capital-gains": {
+      "name": "Capital Gains",
+      "text": "Land within 25 NM of a country's capital; each country counts once."
+    },
+    "island-hopper": {
+      "name": "Island Hopper",
+      "text": "Land on small islands, under 25,000 km²; each island counts once."
+    },
+    "shellback": {
+      "name": "Shellback",
+      "text": "Cross the equator."
+    },
+    "prime-time": {
+      "name": "Prime Time",
+      "text": "Cross the prime meridian."
+    },
+    "golden-dragon": {
+      "name": "Golden Dragon",
+      "text": "Cross the date line."
+    },
+    "blue-nose": {
+      "name": "Blue Nose",
+      "text": "Cross a polar circle."
+    },
+    "line-crosser": {
+      "name": "Line Crosser",
+      "text": "Cross the equator, the prime meridian, the date line and a polar circle."
+    },
+    "logbook-filler": {
+      "name": "Logbook Filler",
+      "text": "Flights in the logbook."
+    },
+    "hour-builder": {
+      "name": "Hour Builder",
+      "text": "Hours in the air."
+    },
+    "mile-muncher": {
+      "name": "Mile Muncher",
+      "text": "Nautical miles in the air."
+    },
+    "iron-butt": {
+      "name": "Iron Butt",
+      "text": "One flight of six hours or more."
+    },
+    "moon-and-back": {
+      "name": "To the Moon and Back",
+      "text": "477,000 NM in all: the way to the Moon and back."
+    },
+    "tour-collector": {
+      "name": "Tour de Force",
+      "text": "Tours flown to the end."
+    },
+    "santa-sleigh": {
+      "name": "Christmas Run",
+      "text": "Fly on 24 or 25 December."
+    },
+    "first-flight": {
+      "name": "First Flight of the Year",
+      "text": "Fly on 1 January."
+    },
+    "leap-day": {
+      "name": "Leap of Faith",
+      "text": "Fly on 29 February."
+    },
+    "independence": {
+      "name": "Blue and Yellow",
+      "text": "Fly on Ukraine’s Independence Day, 24 August."
+    },
+    "friday-13th": {
+      "name": "Friday the 13th",
+      "text": "Fly on a Friday the 13th."
+    },
+    "area-51": {
+      "name": "Nothing to See Here",
+      "text": "Come close to Groom Lake."
+    },
+    "loch-ness": {
+      "name": "Nessie Spotter",
+      "text": "Fly low over Loch Ness."
+    },
+    "everest": {
+      "name": "Top of the World",
+      "text": "Over the summit of Everest, above 29,500 ft."
+    },
+    "chernobyl": {
+      "name": "Glow in the Dark",
+      "text": "Come close to the Chernobyl power plant."
+    },
+    "bermuda": {
+      "name": "Lost and Found",
+      "text": "Through the Bermuda Triangle, and out again."
+    },
+    "north-pole": {
+      "name": "Ninety North",
+      "text": "Reach the North Pole."
+    },
+    "south-pole": {
+      "name": "Ninety South",
+      "text": "Reach the South Pole."
+    },
+    "mriya": {
+      "name": "Dream On",
+      "text": "Land at Hostomel, home of the An-225 Mriya."
+    },
+    "lukla": {
+      "name": "Gateway to Everest",
+      "text": "Land at Lukla."
+    },
+    "st-barths": {
+      "name": "Beach Buzzer",
+      "text": "Land at St Barthélemy."
+    },
+    "gibraltar": {
+      "name": "Rock and Road",
+      "text": "Land at Gibraltar, across the road."
+    },
+    "courchevel": {
+      "name": "Uphill Battle",
+      "text": "Land on Courchevel’s sloping runway."
+    },
+    "santa-village": {
+      "name": "Santa’s Helper",
+      "text": "Land at Rovaniemi in December."
+    },
+    "below-sea-level": {
+      "name": "Submariner",
+      "text": "Land 500 ft or more below sea level."
+    },
+    "unscheduled-landing": {
+      "name": "Unscheduled Landing",
+      "text": "A flight that ended in a crash. It happens."
+    },
+    "lawn-dart": {
+      "name": "Lawn Dart",
+      "text": "A crash within a minute of taking off."
+    },
+    "greaser": {
+      "name": "Greaser",
+      "text": "A touchdown at 60 fpm or softer."
+    },
+    "hat-trick": {
+      "name": "Hat Trick",
+      "text": "Three greasers in a row."
+    },
+    "crosswind-cowboy": {
+      "name": "Crosswind Cowboy",
+      "text": "Land with a crosswind of 15, 20 and 25 kt."
+    },
+    "night-owl": {
+      "name": "Night Owl",
+      "text": "Landings after dark."
+    },
+    "in-the-soup": {
+      "name": "In the Soup",
+      "text": "Landings in visibility under 3 miles."
+    },
+    "singing-in-the-rain": {
+      "name": "Singing in the Rain",
+      "text": "Landings in the rain."
+    },
+    "brass-monkey": {
+      "name": "Brass Monkey",
+      "text": "Take off or land at −20 °C or colder."
+    },
+    "desert-heat": {
+      "name": "Desert Heat",
+      "text": "Take off or land at 40 °C or hotter."
+    },
+    "engine-out": {
+      "name": "Engine Out",
+      "text": "A safe landing after an engine failed in flight (multi-engine)."
+    },
+    "dead-stick": {
+      "name": "Dead Stick",
+      "text": "A safe landing with every engine failed."
+    },
+    "fire-in-the-hole": {
+      "name": "Fire in the Hole",
+      "text": "A safe landing after an engine fire."
+    },
+    "gear-up-ego-down": {
+      "name": "Gear Up, Ego Down",
+      "text": "A landing with the gear up, or after a gear failure."
+    },
+    "partial-panel": {
+      "name": "Partial Panel",
+      "text": "A safe landing after an instrument failure: vacuum, pitot, static, attitude."
+    },
+    "hydraulic-hero": {
+      "name": "Hydraulic Hero",
+      "text": "A safe landing after a hydraulic failure."
+    },
+    "lights-out": {
+      "name": "Lights Out",
+      "text": "A safe landing after an electrical failure."
+    },
+    "off-field-hero": {
+      "name": "Off-Field Hero",
+      "text": "An emergency landing away from any airport, and a stop."
+    },
+    "kangaroo": {
+      "name": "Kangaroo",
+      "text": "Two bounces or more in one landing."
+    },
+    "crater-maker": {
+      "name": "Crater Maker",
+      "text": "A touchdown harder than 600 fpm that still held together."
+    },
+    "miracle-on-the-hudson": {
+      "name": "Miracle on the Hudson",
+      "text": "Every engine of a multi-engine aircraft out, and a safe landing away from airports."
+    },
+    "murphys-law": {
+      "name": "Murphy’s Law",
+      "text": "Three different systems failed in one flight, and you still landed."
+    }
+  },
+  "cycling": {
+    "title": "Fly a cycling race",
+    "intro": "A cycling grand tour as a tour: each stage a leg from the airport nearest the start town to the one nearest the finish (installed scenery preferred), the stage's climbs as points to fly over. Transfers between stages are positioning legs. Only editions whose route the organiser has published.",
+    "none": "No race edition is known yet.",
+    "edition": "Race",
+    "source": "Stages as read on {{day}}:",
+    "places": "Towns and climbs placed from Wikidata; some climbs from OpenStreetMap (© OpenStreetMap contributors).",
+    "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
+    "restDays": "Rest days: {{days}}.",
+    "skipped": "Left out, no airport for this aircraft near: {{stages}}.",
+    "transfer": "Positioning leg {{from}} → {{to}}",
+    "name": "Tour name",
+    "save": "Save as a tour",
+    "stages_one": "Stages: {{count}} of {{total}}",
+    "stages_other": "Stages: {{count}} of {{total}}",
+    "summary_one": "{{count}} stage leg and {{transfers}} positioning legs, {{nm}} NM.",
+    "summary_other": "{{count}} stage legs and {{transfers}} positioning legs, {{nm}} NM."
   }
 }

@@ -18,7 +18,9 @@
  * 3 (M8): init-flight; commands run before the flight model, where X-Plane
  * allows a new flight to start.
  * Still 3 with the companion window's messages: they only add to it; a
- * plugin without the window never sends companion-request.
+ * plugin without the window never sends companion-request. Still 3 with
+ * the badges' telemetry (G, the sun, the weather, failures; the aircraft's
+ * engines and gear): fields an older plugin leaves out are optional.
  */
 export const PluginProtocolVersion = 3;
 

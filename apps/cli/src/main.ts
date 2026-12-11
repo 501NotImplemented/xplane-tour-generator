@@ -12,21 +12,25 @@
  */
 import { existsSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
+import { gunzipSync } from 'node:zlib';
 import os from 'node:os';
 import path from 'node:path';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import {
+  BadgeStore,
   DatabaseAirportSource,
   FlightLibrary,
   GrandTourLibrary,
   SeriesLibrary,
   EventLibrary,
   AircraftProfileLibrary,
+  AwardLibrary,
   TimetableLibrary,
   AirlineData,
   httpFetchBytes,
   httpFetchJson,
   tafLookup,
+  metarLookup,
   WikimediaUserAgent,
   TourApi,
   TourLibrary,
@@ -42,6 +46,7 @@ import {
   TourFormat,
   flownRoutes,
   visitedAirports,
+  type Island,
 } from '@xtour/core';
 import { AirportDatabase, NavdataService } from '@xtour/data';
 import {
@@ -67,6 +72,24 @@ const SettingsFileName = 'settings.json';
 const ApproachIndexFile = 'navdata-approaches.json';
 /** Recorded flights read for the pilot's history (as the application does). */
 const HistoryFlights = 500;
+/** Every recorded flight counts for the badges, as in the application. */
+const BadgeFlights = 100_000;
+const IslandsFile = 'islands.json.gz';
+
+/**
+ * The islands the application ships (data/areas): extracted by the
+ * installed application into its data folder, or in the repository.
+ */
+async function readIslands(dataFolder: string): Promise<readonly Island[]> {
+  const candidates = [
+    path.join(dataFolder, 'app', Application.version, 'areas', IslandsFile),
+    path.resolve(import.meta.dirname, '..', '..', '..', 'data', 'areas', IslandsFile),
+  ];
+  const file = candidates.find((candidate) => existsSync(candidate));
+  if (file === undefined) return [];
+  return (JSON.parse(gunzipSync(await readFile(file)).toString('utf8')) as { islands: Island[] })
+    .islands;
+}
 /** Overrides the folder from the settings. */
 const XPlaneFolderVariable = 'XTOUR_XPLANE';
 
@@ -186,6 +209,7 @@ async function main(): Promise<number> {
     series: new SeriesLibrary(path.join(directories.data, SeriesFormat.folder)),
     ownEvents: new EventLibrary(directories.data),
     aircraftProfiles: new AircraftProfileLibrary(directories.data),
+    awards: new AwardLibrary(directories.data),
     timetables: new TimetableLibrary(directories.data),
     airlineData: new AirlineData(
       path.join(directories.data, 'airlines'),
@@ -199,11 +223,19 @@ async function main(): Promise<number> {
       logger: { info: () => undefined, warn: () => undefined },
     }),
     tafs: tafLookup(httpFetchJson()),
+    metars: metarLookup(httpFetchJson()),
     pilotStatistics: async () =>
       pilotStatistics((await logbook.read()).entries, await flights.list(HistoryFlights), (ident) =>
         airports.airport(ident),
       ),
     logbookEntries: async () => (await logbook.read()).entries,
+    badges: new BadgeStore(directories.data),
+    flightHistory: async () => ({
+      entries: (await logbook.read()).entries,
+      flights: await flights.list(BadgeFlights),
+      record: (id) => flights.get(id),
+    }),
+    islands: () => readIslands(directories.data),
     pilotHistory: async () => {
       const entries = (await logbook.read()).entries;
       const recorded = await flights.list(HistoryFlights);

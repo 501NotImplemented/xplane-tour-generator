@@ -78,6 +78,7 @@ import { LegTable } from './LegTable';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { LnmAircraft } from './LnmAircraft';
 import { TourPageTabs, tourPagePanelId } from './TourPageTabs';
+import { TourAwardLine } from './TourAwards';
 import { TourWeather } from './CandidateWeather';
 import { EditPart, SaveState, TourPage } from './tour-page';
 import { AutosaveDelayMs, EditPartLabels } from './tour-page.constants';
@@ -1084,6 +1085,7 @@ function TourEditor({
               }
             />
 
+            <TourAwardLine tour={tour} />
             <TourWeather tour={tour} />
 
             <h4>{t(CommonKey.toursLegs)}</h4>
@@ -1355,6 +1357,25 @@ function TourEditor({
                         }
                       >
                         {t(hasIfr ? CommonKey.ifrReplan : CommonKey.ifrPlan)}
+                      </button>{' '}
+                      <button
+                        type="button"
+                        disabled={busy}
+                        title={t(CommonKey.ifrPlanByWindHint)}
+                        onClick={() =>
+                          void run(async () => {
+                            const planned = await api.planIfrRoutes(tour.id, true);
+                            onChanged(planned);
+                            onMessage({
+                              text: t(CommonKey.ifrPlanned, {
+                                count: planned.legs.length,
+                                cycle: planned.legs[0]?.ifr?.cycle ?? '?',
+                              }),
+                            });
+                          })
+                        }
+                      >
+                        {t(CommonKey.ifrPlanByWind)}
                       </button>{' '}
                       {hasIfr && (
                         <>

@@ -83,6 +83,9 @@ export const ApiPath = {
   /** POST: a tour from Little Navmap plans. */
   tourImportLnmpln: '/api/tours/import-lnmpln',
   planFolderPreview: '/api/tours/plan-folder/preview',
+  cyclingEditions: '/api/cycling/editions',
+  cyclingPreview: '/api/cycling/preview',
+  cyclingTours: '/api/cycling/tours',
   planFolderImport: '/api/tours/plan-folder/import',
   grandTours: '/api/grand-tours',
   grandTourPreview: '/api/grand-tours/preview',
@@ -128,6 +131,9 @@ export const ApiPath = {
   pilotLogbook: '/api/pilot/logbook',
   /** GET: the aircraft profiles; POST {id?, profile}: save one. */
   aircraftProfiles: '/api/aircraft-profiles',
+  awards: '/api/awards',
+  badges: '/api/badges',
+  badgesSeen: '/api/badges/seen',
   /** POST {fileName, text}: a Little Navmap performance file into a new profile. */
   aircraftProfileImport: '/api/aircraft-profiles/import',
   /** DELETE: remove one. */
@@ -176,7 +182,29 @@ export const BookletPage = {
   tourParameter: 'booklet',
   grandTourParameter: 'grand-booklet',
   languageParameter: 'lang',
+  /** A tour award's certificate: `/?certificate=<tour id>&version=<version>`. */
+  certificateParameter: 'certificate',
+  versionParameter: 'version',
+  /** A badge's certificate: `/?badge-certificate=<badge id>`. */
+  badgeCertificateParameter: 'badge-certificate',
 } as const;
+
+/** Path of a badge's printable certificate, in the given UI language. */
+export function badgeCertificatePagePath(badgeId: string, language: string): string {
+  return `/?${new URLSearchParams({
+    [BookletPage.badgeCertificateParameter]: badgeId,
+    [BookletPage.languageParameter]: language,
+  })}`;
+}
+
+/** Path of a tour award's printable certificate, in the given UI language. */
+export function certificatePagePath(tourId: string, version: string, language: string): string {
+  return `/?${new URLSearchParams({
+    [BookletPage.certificateParameter]: tourId,
+    [BookletPage.versionParameter]: version,
+    [BookletPage.languageParameter]: language,
+  })}`;
+}
 
 /** Path of a tour's printable booklet, in the given UI language. */
 export function bookletPagePath(tourId: string, language: string): string {
@@ -317,6 +345,10 @@ export interface XPlaneAircraft {
   /** The .acf file, relative to the X-Plane folder. */
   readonly relativePath: string;
   readonly maxWeightKg: number;
+  /** Engines, from the .acf; absent from an older plugin or record. */
+  readonly engines?: number;
+  /** The gear retracts; absent from an older plugin or record. */
+  readonly retractableGear?: boolean;
 }
 
 /** The companion plugin in X-Plane against the one the application ships (M6). */

@@ -31,6 +31,7 @@ export const PlanMode = {
   grand: 'grand',
   airline: 'airline',
   ferry: 'ferry',
+  cycling: 'cycling',
 } as const;
 export type PlanMode = (typeof PlanMode)[keyof typeof PlanMode];
 
@@ -39,6 +40,7 @@ export const PlanModeLabels: Readonly<Record<PlanMode, CommonKey>> = {
   [PlanMode.grand]: CommonKey.shellGrand,
   [PlanMode.airline]: CommonKey.shellAirlines,
   [PlanMode.ferry]: CommonKey.shellFerry,
+  [PlanMode.cycling]: CommonKey.shellCycling,
 };
 
 /** The pages of Tours: the tours, the grand tours, the catalogs to take from. */
@@ -69,16 +71,18 @@ export const SettingsViewLabels: Readonly<Record<SettingsView, CommonKey>> = {
   [SettingsView.aircraft]: CommonKey.shellAircraft,
 };
 
-/** The logbook's two pages: the flights, and their statistics. */
+/** The logbook's pages: the flights, their statistics, and the badges they earned. */
 export const LogbookView = {
   flights: 'flights',
   statistics: 'statistics',
+  badges: 'badges',
 } as const;
 export type LogbookView = (typeof LogbookView)[keyof typeof LogbookView];
 
 export const LogbookViewLabels: Readonly<Record<LogbookView, CommonKey>> = {
   [LogbookView.flights]: CommonKey.logbookFlights,
   [LogbookView.statistics]: CommonKey.shellStatistics,
+  [LogbookView.badges]: CommonKey.logbookBadges,
 };
 
 /** Where each page is kept between visits. */

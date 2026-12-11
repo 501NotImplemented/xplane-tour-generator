@@ -426,6 +426,12 @@ export const PlanIfrRoutesInput = z.object({
     .max(TourLimit.maxStops)
     .optional()
     .describe('Leg numbers, 0-based; all legs when left out'),
+  byWind: z
+    .boolean()
+    .optional()
+    .describe(
+      "Pick runways by the wind of the airports' latest METARs (online): for a leg flown soon",
+    ),
 });
 export type PlanIfrRoutesInput = z.output<typeof PlanIfrRoutesInput>;
 
@@ -1141,3 +1147,33 @@ export const SaveFerryInput = PlanFerryInput.extend({
 });
 export type SaveFerryInput = z.output<typeof SaveFerryInput>;
 export type EventIdInput = z.output<typeof EventIdInput>;
+
+export const CyclingTourInput = z.object({
+  edition: z
+    .string()
+    .max(ApiLimit.maxTourNameLength)
+    .describe('Edition id from list_cycling_editions'),
+  aircraftClass: AircraftClass,
+  stages: z
+    .array(z.number().int().min(0).max(TourLimit.maxStops))
+    .max(TourLimit.maxStops)
+    .optional()
+    .describe('Stage numbers to fly; all when left out'),
+  name: TourName.optional().describe('Default: the race and year'),
+  plannedAt: z.iso
+    .datetime({ offset: true })
+    .optional()
+    .describe('ISO 8601 time of the first departure; default: now'),
+});
+export type CyclingTourInput = z.output<typeof CyclingTourInput>;
+
+/** Badge levels told in one call at most. */
+const MaxBadgeKeys = 500;
+/** Badge levels the pilot has been told about, "grass-roots:2". */
+export const MarkBadgesSeenInput = z.object({
+  keys: z
+    .array(z.string().regex(/^[a-z0-9-]{1,40}:\d{1,2}$/))
+    .max(MaxBadgeKeys)
+    .describe('Badge levels seen, "id:level"'),
+});
+export type MarkBadgesSeenInput = z.infer<typeof MarkBadgesSeenInput>;

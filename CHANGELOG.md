@@ -4,6 +4,83 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.6.0
+
+### Added
+
+- IFR routes "By today's wind": each airport's latest METAR picks the
+  runways the wind blows down, and the SID, STAR and approach follow
+  them; the leg says which reports were used. Also `byWind` of the MCP
+  tool `plan_ifr_routes`.
+- Flights of an IFR tour are checked against the planned route: the
+  airway points passed in order (within 5 NM; a missed one is named and
+  marked on the flight map) and the cruise level reached and held for
+  two minutes. A leg's route rule equal to the planned route is checked
+  the same way instead of "not verifiable".
+- Tour awards: a tour flown to the end gives an award with a badge the
+  app draws (three stars: every leg recorded; two: recorded or found in
+  a logbook; one: some legs marked by hand), on the tour's page and in
+  Statistics. One per version of a tour, kept in `awards.json` when the
+  tour is changed or deleted. MCP tool `list_awards`.
+- A certificate for each tour award: a landscape page with the badge,
+  the tour, its dates and how the legs were shown flown, and the pilot's
+  name (typed on the page, kept in the browser only); print it, or save
+  it as a PDF from the print dialog.
+- Badges (Logbook → Badges): 54 badges for what you fly, after
+  Untappd's: airports (grass, water, heliports, high, short, large,
+  scenery installed), aircraft classes and types, countries, continents,
+  the oblasts of Ukraine, lines crossed (equator, prime meridian, date
+  line, polar circles), hours, miles, finished tours, days of the year,
+  and 16 hidden ones. Up to six levels each (1, 5, 10, 25, 50, 100;
+  bronze to platinum). Recorded flights earn them all; logbook lines the
+  ones that need no track; a flight with a teleport or replay earns
+  none. A note tells each new level once; the first time, how many your
+  past flights already earned. Kept in `badges.json`.
+- Fly a cycling race: a grand tour's stages as legs, from the airport
+  nearest each start town to the one nearest its finish (installed
+  scenery preferred), with the stage's climbs as points to pass and
+  positioning legs between stages. Tour de France 2027, Giro d'Italia
+  2026 and 2027 and Vuelta a España 2026, read on the organisers' route
+  pages; towns and climbs placed from Wikidata, and climbs Wikidata has
+  no place for from OpenStreetMap. Also as MCP tools.
+- A recorded flight in the logbook shows the badges it earned, and the
+  companion (the window in X-Plane and the tablet page) lists the new
+  badges for an hour after a flight ends.
+- Two more badges: Capital Gains (a landing within 25 NM of a country's
+  capital, from Wikidata) and Island Hopper (small islands under
+  25,000 km², from Natural Earth). Seven Continents, Homeland, Line
+  Crosser and To the Moon and Back give a printable certificate, like a
+  tour's. The MCP server has `list_badges`.
+- Badges for landings, time and weather, and emergencies (20 more, 74
+  in all): Greaser (60 fpm or softer), Hat Trick, Crosswind Cowboy (15,
+  20, 25 kt), Night Owl, In the Soup, Singing in the Rain, Brass Monkey,
+  Desert Heat; Engine Out, Dead Stick, Fire in the Hole, Gear Up Ego
+  Down, Partial Panel, Hydraulic Hero, Lights Out, Off-Field Hero; and
+  hidden Kangaroo, Crater Maker, Miracle on the Hudson, Murphy's Law.
+  The recorder now keeps each touchdown's sink rate (from the
+  variometer), G, crosswind, the sun, visibility, rain, temperature and
+  gear, and X-Plane's own failures that began in the flight. An
+  emergency counts when the failure began in the air and the flight
+  ended in a stop without a crash. These need the updated plugin; an
+  older plugin still works, without them.
+- Helicopter ICAO types (R22, R44, Bell 407, S-76 and more) are
+  helicopters now, not light pistons.
+- Event catalog: arrival pages of the organisers (read 2026-12-10) for
+  Classic Fighters Omaka, Abbotsford, Shuttleworth, Popham, Aviatická
+  pouť, Triple Tree, Valdez, the AOPA Buckeye fly-in, SleapKosh and
+  Blakesburg; the alternates the organisers name for Omaka (Woodbourne,
+  Picton) and Blakesburg (Ottumwa, Oskaloosa, Albia, Centerville,
+  Bloomfield) come first on the last leg. Dittinger Flugtage says it
+  takes no fly-in aircraft. SleapKosh and Blakesburg get their 2027
+  dates from the organisers' pages.
+
+### Fixed
+
+- Quitting from the tray no longer stops the application with an error
+  before it has saved the flight in progress and cleaned up.
+- The top bar no longer scrolls out of view when a tour's leg table is open in the side panel.
+- A tour photo is looked for again later when Wikimedia is busy or offline, instead of an error.
+
 ## 0.5.0
 
 ### Added

@@ -183,4 +183,71 @@ describe('FlightRecorder', () => {
     });
     expect(Date.parse(present(flight).startedAt)).toBe(T0 + 200);
   });
+
+  it('notes the landing: sink rate from the variometer, G, wind, sun, weather, gear', () => {
+    const target = recorder();
+    target.setAircraft({
+      icao: 'PA46',
+      tailNumber: 'N1',
+      relativePath: 'a.acf',
+      maxWeightKg: 1900,
+      engines: 1,
+      retractableGear: true,
+    });
+    const { samples } = stream(circuit(600));
+    const weather = {
+      verticalSpeedFeetPerMinute: -120,
+      verticalG: 1.3,
+      sunPitchDegrees: -10,
+      // From the right, at right angles to the heading (the stream heads 0°).
+      windDirectionDegrees: 90,
+      windSpeedMetersPerSecond: 10,
+      temperatureCelsius: -25,
+      visibilityStatuteMiles: 1.5,
+      precipitationRatio: 0.5,
+      gearHandleDown: 1,
+    };
+    const flights = feed(
+      target,
+      samples.map(({ sample, atMs }) => ({ sample: { ...sample, ...weather }, atMs })),
+    );
+    const touchdown = present(
+      present(flights[0]).events.find((event) => event.kind === FlightEventKind.touchdown),
+    );
+    expect(touchdown).toMatchObject({
+      sinkRateFpm: 120,
+      gForce: 1.3,
+      sunPitchDegrees: -10,
+      temperatureC: -25,
+      visibilitySm: 1.5,
+      precipitation: 0.5,
+      gearDown: true,
+    });
+    // 10 m/s ≈ 19.4 kt, all of it across.
+    expect(touchdown.crosswindKnots).toBeCloseTo(19.4, 0);
+    expect(touchdown.headwindKnots).toBeCloseTo(0, 0);
+    const takeoff = present(flights[0]).events.find((e) => e.kind === FlightEventKind.takeoff);
+    expect(takeoff).toMatchObject({ sunPitchDegrees: -10, temperatureC: -25 });
+  });
+
+  it('notes each failure once, and whether it began in the air', () => {
+    const target = recorder();
+    const { samples } = stream(circuit(600));
+    const middle = Math.floor(samples.length / 2);
+    const flights = feed(
+      target,
+      samples.map(({ sample, atMs }, index) => ({
+        sample: { ...sample, ...(index >= middle ? { failEngine0: 6, failVacuum: 6 } : {}) },
+        atMs,
+      })),
+    );
+    const failures = present(flights[0]).events.filter(
+      (event) => event.kind === FlightEventKind.failure,
+    );
+    expect(failures).toEqual([
+      expect.objectContaining({ system: 'engine', engine: 0, airborne: true }),
+      expect.objectContaining({ system: 'instruments', airborne: true }),
+    ]);
+    expect(failures[1]?.engine).toBeUndefined();
+  });
 });
