@@ -25,6 +25,9 @@ section becomes the notes of the GitHub release.
 - Cycling race tours flag a climb higher than the aircraft class goes
   without oxygen (the pass plus 1,000 ft above 12,500 ft, 10,000 ft for
   a microlight), in the preview and in the stage's booklet text.
+- Every badge has its own icon on its medal (the family still gives the
+  shape, the level the colour): in the Logbook, on certificates and on
+  each flight's badges.
 - Share the statistics and the passport as an image: hours set large,
   six figures, the longest flight, the continents, the routes flown on a
   map and the passport's stamps; save it as PNG or copy it.
