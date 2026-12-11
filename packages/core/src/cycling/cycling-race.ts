@@ -30,8 +30,10 @@ export const CyclingRaceNames: Readonly<Record<CyclingRace, string>> = {
 /** A town or a climb, placed by its Wikidata item. */
 export interface CyclingPlace extends GeoPoint {
   readonly name: string;
-  /** Wikidata item: "Q90". */
-  readonly qid: string;
+  /** Wikidata item: "Q90"; null for a climb placed from OpenStreetMap. */
+  readonly qid: string | null;
+  /** OpenStreetMap element a climb was placed from: "node/302577749". */
+  readonly osm?: string;
 }
 
 export interface CyclingClimb extends CyclingPlace {

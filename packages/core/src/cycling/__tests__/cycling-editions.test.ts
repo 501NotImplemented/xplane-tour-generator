@@ -27,8 +27,12 @@ describe('CyclingEditions', () => {
           expect(stage.date > previous.date).toBe(true);
         }
         expect(stage.date.startsWith(String(edition.year))).toBe(true);
+        for (const place of [stage.start, stage.finish]) expect(place.qid).toMatch(/^Q\d+$/);
+        // A climb: a Wikidata item, or an OpenStreetMap element.
+        for (const climb of stage.climbs) {
+          expect(climb.qid ?? climb.osm).toMatch(/^(Q\d+|(node|way|relation)\/\d+)$/);
+        }
         for (const place of [stage.start, stage.finish, ...stage.climbs]) {
-          expect(place.qid).toMatch(/^Q\d+$/);
           expect(Math.abs(place.latitude)).toBeLessThanOrEqual(MaxLatitude);
           expect(Math.abs(place.longitude)).toBeLessThanOrEqual(MaxLongitude);
         }

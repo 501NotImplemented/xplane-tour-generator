@@ -39,9 +39,10 @@ section becomes the notes of the GitHub release.
 - Fly a cycling race: a grand tour's stages as legs, from the airport
   nearest each start town to the one nearest its finish (installed
   scenery preferred), with the stage's climbs as points to pass and
-  positioning legs between stages. Giro d'Italia 2026 and 2027 and
-  Vuelta a España 2026, read on the organisers' route pages; towns and
-  climbs placed from Wikidata. Also as MCP tools.
+  positioning legs between stages. Tour de France 2027, Giro d'Italia
+  2026 and 2027 and Vuelta a España 2026, read on the organisers' route
+  pages; towns and climbs placed from Wikidata, and climbs Wikidata has
+  no place for from OpenStreetMap. Also as MCP tools.
 - A recorded flight in the logbook shows the badges it earned, and the
   companion (the window in X-Plane and the tablet page) lists the new
   badges for an hour after a flight ends.
