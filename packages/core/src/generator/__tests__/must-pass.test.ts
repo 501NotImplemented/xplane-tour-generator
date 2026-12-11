@@ -24,6 +24,11 @@ describe('planMustPass', () => {
     expect(plan?.detourNm).toBeLessThan(2);
   });
 
+  it('keeps the code of an airport given as a place', () => {
+    const plan = planMustPass([a, b], [{ ident: 'UKLL', latitude: 50.05, longitude: 24.4 }]);
+    expect(plan?.waypoints[0]?.[0]?.ident).toBe('UKLL');
+  });
+
   it('has nothing to plan without a leg', () => {
     expect(planMustPass([a], [{ latitude: 50, longitude: 25 }])).toBeUndefined();
   });

@@ -430,6 +430,7 @@ describe('places to fly over', () => {
     expect(toRequestBody(DefaultGeneratorForm, null).mustPass).toBeUndefined();
     const places = mustPassOf([
       { ident: null, name: 'Castle', latitude: 49.96, longitude: 24.89, radiusNm: 2 },
+      { ident: 'LOWS', name: 'Salzburg', latitude: 47.79, longitude: 13.0, radiusNm: 3 },
       {
         ident: 'EDLB',
         name: 'Borkenberge',
@@ -439,7 +440,11 @@ describe('places to fly over', () => {
         action: 'touch-and-go',
       },
     ]);
-    expect(places).toEqual([{ name: 'Castle', latitude: 49.96, longitude: 24.89, radiusNm: 2 }]);
+    expect(places).toEqual([
+      { ident: null, name: 'Castle', latitude: 49.96, longitude: 24.89, radiusNm: 2 },
+      // An airport keeps its code: the leg's rules show "LOWS 3" again.
+      { ident: 'LOWS', name: 'Salzburg', latitude: 47.79, longitude: 13.0, radiusNm: 3 },
+    ]);
     expect(toRequestBody(DefaultGeneratorForm, null, [], [], places).mustPass).toEqual(places);
     expect(mustPassLine({ latitude: 50, longitude: 30 })).toBe('50.0000 30.0000');
   });

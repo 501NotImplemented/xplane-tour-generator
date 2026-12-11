@@ -304,7 +304,8 @@
     "mustPass": "Fly over",
     "mustPassHint": "One place per line: an airport code, or latitude and longitude, and a radius in NM (2 without one). Each becomes a mandatory waypoint of the leg it bends least; the recorded flight must pass within the radius.",
     "pickOnMap": "Pick places on the map",
-    "pickDone": "Done picking"
+    "pickDone": "Done picking",
+    "hintMore": "More about this"
   },
   "tours": {
     "title": "Tours",
@@ -688,8 +689,7 @@
     "planModes": "What to plan",
     "toursViews": "Tours pages",
     "settingsViews": "Settings pages",
-    "settingsPaths": "Files",
-    "cycling": "Cycling race"
+    "settingsPaths": "Files"
   },
   "dialog": {
     "cancel": "Cancel"
@@ -2136,14 +2136,12 @@
     }
   },
   "cycling": {
-    "title": "Fly a cycling race",
+    "title": "Cycling races",
     "intro": "A cycling grand tour as a tour: each stage a leg from the airport nearest the start town to the one nearest the finish (installed scenery preferred), the stage's climbs as points to fly over. Transfers between stages are positioning legs. Only editions whose route the organiser has published.",
     "none": "No race edition is known yet.",
-    "edition": "Race",
     "source": "Stages as read on {{day}}:",
     "places": "Towns and climbs placed from Wikidata; some climbs from OpenStreetMap (© OpenStreetMap contributors).",
     "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
-    "restDays": "Rest days: {{days}}.",
     "skipped": "Left out, no airport for this aircraft near: {{stages}}.",
     "transfer": "Positioning leg {{from}} → {{to}}",
     "name": "Tour name",
@@ -2154,7 +2152,12 @@
     "summary_other": "{{count}} stage legs and {{transfers}} positioning legs, {{nm}} NM.",
     "highPasses": "Higher than this aircraft class goes without oxygen ({{ceiling, number}} ft): fly round these climbs or choose another class.",
     "highPass": "Stage {{stage}}: {{name}}, {{elevation, number}} ft, crossed at {{cross, number}} ft or more",
-    "byWeek": "One tour per race week (rest days end a week), kept together as a grand tour"
+    "byWeek": "One tour per race week (rest days end a week), kept together as a grand tour",
+    "restDay": "Rest day, {{day}}",
+    "raceLine_one": "{{count}} stage, {{from}} – {{to}}",
+    "raceLine_other": "{{count}} stages, {{from}} – {{to}}",
+    "open": "Plan this race",
+    "close": "Close"
   },
   "terrain": {
     "title": "Ground along the leg",

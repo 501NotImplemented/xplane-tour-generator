@@ -6,6 +6,24 @@ section becomes the notes of the GitHub release.
 
 ## 0.8.1
 
+### Changed
+
+- Cycling races are ready tours now: Tours → Catalog lists each race with
+  its dates; "Plan this race" opens its stages, each with its leg and the
+  positioning flown before it, rest days between them, and one checkbox to
+  take or leave every stage. The Cycling race page under Plan is gone.
+- The planner's longer explanations sit behind an "i" beside the label
+  (shown on hover or keyboard focus) instead of under each field, and the
+  checkboxes line up with their text.
+
+### Fixed
+
+- Fewer / Normal / More beside a leg's sights did nothing: the choice was
+  refused.
+- A place to fly over given by its airport code ("LOWS 3") lost the code in
+  the saved tour, so the leg's rules showed only its coordinates.
+- A mistake in "Fly over" no longer reads "The generator failed".
+
 ## 0.8.0
 
 ### Added

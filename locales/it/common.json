@@ -312,7 +312,8 @@
     "mustPass": "Sorvolare",
     "mustPassHint": "Un luogo per riga: un codice di aeroporto, oppure latitudine e longitudine, e un raggio in NM (2 se manca). Ognuno diventa un punto di passaggio obbligatorio della tratta che devia meno; il volo registrato deve passare entro il raggio.",
     "pickOnMap": "Scegli luoghi sulla mappa",
-    "pickDone": "Fatto"
+    "pickDone": "Fatto",
+    "hintMore": "Più informazioni"
   },
   "tours": {
     "title": "Tour",
@@ -701,8 +702,7 @@
     "planModes": "Cosa pianificare",
     "toursViews": "Pagine dei tour",
     "settingsViews": "Pagine delle impostazioni",
-    "settingsPaths": "File",
-    "cycling": "Corsa ciclistica"
+    "settingsPaths": "File"
   },
   "dialog": {
     "cancel": "Annulla"
@@ -2184,14 +2184,12 @@
     }
   },
   "cycling": {
-    "title": "Volare una corsa ciclistica",
+    "title": "Corse ciclistiche",
     "intro": "Un grande giro ciclistico come tour: ogni tappa è una tratta dall'aeroporto più vicino alla città di partenza a quello più vicino all'arrivo (preferibilmente con scenari installati), le salite della tappa come punti da sorvolare. I trasferimenti tra le tappe sono tratte di posizionamento. Solo le edizioni di cui l'organizzatore ha pubblicato il percorso.",
     "none": "Nessuna edizione della corsa è ancora nota.",
-    "edition": "Corsa",
     "source": "Tappe come lette il {{day}}:",
     "places": "Città e salite posizionate da Wikidata; alcune salite da OpenStreetMap (© contributori di OpenStreetMap).",
     "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
-    "restDays": "Giorni di riposo: {{days}}.",
     "skipped": "Escluse, nessun aeroporto per questo aeromobile nelle vicinanze: {{stages}}.",
     "transfer": "Tratta di posizionamento {{from}} → {{to}}",
     "name": "Nome del tour",
@@ -2204,7 +2202,13 @@
     "summary_other": "{{count}} tratte di tappa e {{transfers}} tratte di posizionamento, {{nm}} NM.",
     "highPasses": "Più in alto di quanto questa classe di aeromobile salga senza ossigeno ({{ceiling, number}} ft): aggirare queste salite o scegliere un'altra classe.",
     "highPass": "Tappa {{stage}}: {{name}}, {{elevation, number}} ft, da attraversare a {{cross, number}} ft o più",
-    "byWeek": "Un tour per settimana di corsa (i giorni di riposo chiudono una settimana), riuniti in un grand tour"
+    "byWeek": "Un tour per settimana di corsa (i giorni di riposo chiudono una settimana), riuniti in un grand tour",
+    "restDay": "Giorno di riposo, {{day}}",
+    "raceLine_one": "{{count}} tappa, {{from}} – {{to}}",
+    "raceLine_many": "{{count}} tappe, {{from}} – {{to}}",
+    "raceLine_other": "{{count}} tappe, {{from}} – {{to}}",
+    "open": "Pianifica questa corsa",
+    "close": "Chiudi"
   },
   "terrain": {
     "title": "Terreno lungo la tratta",
