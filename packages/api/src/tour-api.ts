@@ -31,6 +31,8 @@ import {
   CyclingRaceNames,
   planCyclingEdition,
   raceWeeks,
+  townFromAirport,
+  type CyclingPlace,
   type CyclingLeg,
   type HighPass,
   stageTitle,
@@ -127,6 +129,7 @@ import {
   type GeneratorAirport,
   type GeneratorResult,
   type Tour,
+  type TourStop,
   type TourWaypoint,
   type TourPicture,
   type TourProvenance,
@@ -608,7 +611,11 @@ export interface CyclingTourPreview extends WithProvenance {
 }
 
 /** A stage's briefing: the stage, its kind and length, the climbs to pass. */
-function stageBriefing(stage: CyclingStage, high: readonly HighPass[] = []): string {
+function stageBriefing(
+  stage: CyclingStage,
+  high: readonly HighPass[] = [],
+  airports?: { readonly from: TourStop; readonly to: TourStop },
+): string {
   const facts = [stage.kind, stage.km === null ? null : `${stage.km} km`].filter(
     (fact) => fact !== null,
   );
@@ -621,6 +628,20 @@ function stageBriefing(stage: CyclingStage, high: readonly HighPass[] = []): str
         (climb) =>
           `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${climb.category === 'summit' ? ' (summit finish)' : climb.category === null ? '' : ` (category ${climb.category})`}`,
       ),
+    );
+  }
+  if (airports !== undefined) {
+    const where = (role: string, town: CyclingPlace, airport: TourStop) => {
+      const seen = townFromAirport(town, airport);
+      return seen.distanceNm === 0
+        ? `- ${role} ${seen.town}: at ${airport.ident}`
+        : `- ${role} ${seen.town}: ${seen.distanceNm} NM ${seen.compass.toUpperCase()} of ${airport.ident}`;
+    };
+    lines.push(
+      '',
+      'Towns to look for:',
+      where('Start', stage.start, airports.from),
+      where('Finish', stage.finish, airports.to),
     );
   }
   if (high.length > 0) {
@@ -2124,6 +2145,10 @@ export class TourApi {
                   en: stageBriefing(
                     stage,
                     plan.highPasses.filter((pass) => pass.stage === stage.number),
+                    {
+                      from: routed.stops[index] as TourStop,
+                      to: routed.stops[index + 1] as TourStop,
+                    },
                   ),
                 },
               }),

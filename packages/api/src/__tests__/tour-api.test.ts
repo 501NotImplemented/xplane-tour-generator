@@ -2425,6 +2425,7 @@ describe('cycling race tours', () => {
     expect(tour.legs[1]?.positioning).toBe(true);
     expect(tour.legs[0]?.waypoints[0]?.name).toBe('Passo (1500 m)');
     expect(tour.legs[0]?.booklet?.en).toContain('Stage 1');
+    expect(tour.legs[0]?.booklet?.en).toMatch(/- Start Uno: at \w+/);
     await expect(api.createCyclingTour({ ...input, edition: 'none' })).rejects.toBeInstanceOf(
       ApiError,
     );

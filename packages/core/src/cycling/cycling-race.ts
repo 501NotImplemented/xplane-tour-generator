@@ -7,7 +7,9 @@
  * placed from Wikidata (CC0). Race names are plain references, never
  * branding.
  */
-import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
+import { greatCircleDistanceNm, initialCourseTrue, type GeoPoint } from '../geo/great-circle';
+import { compassPoint } from '../sights/leg-sights';
+import type { CompassPoint } from '../sights/sights.constants';
 import { fitsAircraft, isHub } from '../generator/airport-suitability';
 import { AircraftClassId, type AircraftClass } from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
@@ -243,6 +245,22 @@ export function raceWeeks(plan: CyclingPlan, edition: CyclingEdition): CyclingLe
   const kept = weeks.filter((week) => week.length > 0);
   if (waiting.length > 0) kept.at(-1)?.push(...waiting);
   return kept;
+}
+
+/** Where a stage's town lies from its airport, to look for it from the air. */
+export interface TownFromAirport {
+  readonly town: string;
+  /** Rounded, NM; 0: at the airport. */
+  readonly distanceNm: number;
+  readonly compass: CompassPoint;
+}
+
+export function townFromAirport(town: CyclingPlace, airport: GeoPoint): TownFromAirport {
+  return {
+    town: town.name,
+    distanceNm: Math.round(greatCircleDistanceNm(airport, town)),
+    compass: compassPoint(initialCourseTrue(airport, town)),
+  };
 }
 
 /** "Stage 5, 8 Jul: Lille – Arras": a leg's briefing line, in English. */

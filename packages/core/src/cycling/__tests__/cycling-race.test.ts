@@ -9,6 +9,7 @@ import {
   raceWeeks,
   stageTitle,
   townAirport,
+  townFromAirport,
   type CyclingClimb,
   type CyclingEdition,
 } from '../cycling-race';
@@ -160,6 +161,15 @@ describe('cycling race tours', () => {
     // A transfer opens the week of the stage it leads to.
     for (const week of weeks) expect(week.at(-1)).not.toBeNull();
     expect(raceWeeks(plan, { ...edition, restDays: [] })).toHaveLength(1);
+  });
+
+  it('says where a stage town lies from its airport', () => {
+    const town = { name: 'Uno', qid: 'Q1', latitude: 45.1, longitude: 6 };
+    expect(townFromAirport(town, { latitude: 45, longitude: 6 })).toEqual({
+      town: 'Uno',
+      distanceNm: 6,
+      compass: 'n',
+    });
   });
 
   it('names a stage', () => {
