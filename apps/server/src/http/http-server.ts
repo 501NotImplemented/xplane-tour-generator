@@ -43,6 +43,7 @@ import {
   GenerateCandidatesInput,
   ScoreWeightsSchema,
   SurpriseInput,
+  HamburgerInput,
   TourApi,
   type AboutAirport,
   type MetarAirport,
@@ -699,6 +700,11 @@ export async function createHttpServer(services: HttpServerServices) {
     const body = SurpriseInput.safeParse(request.body);
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
     return api.surprise(body.data);
+  });
+  app.post(ApiPath.generatorHamburger, async (request, reply): Promise<GeneratorResult> => {
+    const body = HamburgerInput.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    return api.hamburger(body.data);
   });
 
   // The outline of a country or region the map draws for an area limit.

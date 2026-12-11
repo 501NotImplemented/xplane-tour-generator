@@ -69,7 +69,8 @@
     "legendOtherAirspace": "Anderer Luftraum",
     "addToTour": "Zur geöffneten Tour hinzufügen",
     "removeFromTour": "Aus der geöffneten Tour entfernen",
-    "departFromHere": "Von hier starten"
+    "departFromHere": "Von hier starten",
+    "hamburgerFromHere": "100-Dollar-Hamburger von hier"
   },
   "airports": {
     "title": "Flugplatzdatenbank",
@@ -275,6 +276,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, Kurs {{course}}° M (rechtweisend {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "Rundflug ab {{name}}",
+    "nameHamburger": "100-Dollar-Hamburger in {{name}}",
     "namePointToPoint": "{{from}} nach {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Sternflug (Hub and Spoke)",
@@ -283,6 +285,9 @@
     "spokeStopsHint": "Wie viele Flugplätze jeder Strahl anfliegt, bevor er zur Basis zurückkehrt",
     "surprise": "Überraschen Sie mich",
     "surpriseHint": "Eine zufällige Tour: Form, Basis (sofern nicht angegeben), Zwischenstopps und Ziel. Luftfahrzeug, Datum und Grenzen stammen aus dem Formular.",
+    "hamburger": "100-Dollar-Hamburger",
+    "hamburgerHint": "Vom Abflugort zum Mittagessen auf einen nahen Flugplatz und am selben Tag zurück: einige Plätze zur Wahl, je Strecke bis 100 NM.",
+    "hamburgerNoDeparture": "Geben Sie zuerst den Abflugort an: Der Hamburger beginnt zu Hause.",
     "nameHub": "Strahlen ab {{name}}",
     "tourHub_one": "Sternflug ab {{ident}} {{name}}: {{count, number}} Strahl, zurück zur Basis; in beliebiger Reihenfolge fliegen.",
     "tourHub_other": "Sternflug ab {{ident}} {{name}}: {{count, number}} Strahlen, jeder zurück zur Basis; in beliebiger Reihenfolge fliegen.",

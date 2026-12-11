@@ -547,6 +547,9 @@ function routeCountries(candidate: RouteCandidate, language: string): string | u
  * A name a pilot would give the tour: "Germany: loop from Egelsbach",
  * "Ukraine: Kyiv/Zhuliany to Lviv". The idents go to the description.
  */
+/** Home, the field and home again: a one-stop loop, out and back. */
+const OutAndBackAirports = 3;
+
 export function defaultTourName(
   candidate: RouteCandidate,
   topology: RouteTopology,
@@ -556,12 +559,17 @@ export function defaultTourName(
   const first = candidate.airports[0];
   const last = candidate.airports[candidate.airports.length - 1];
   if (first === undefined || last === undefined) return '';
+  const turn = candidate.airports[1];
+  const outAndBack =
+    topology === RouteTopology.radialLoop && candidate.airports.length === OutAndBackAirports;
   const route =
-    topology === RouteTopology.radialLoop
-      ? t(CommonKey.generatorNameLoop, { name: first.name })
-      : topology === RouteTopology.hubAndSpoke
-        ? t(CommonKey.generatorNameHub, { name: first.name })
-        : t(CommonKey.generatorNamePointToPoint, { from: first.name, to: last.name });
+    outAndBack && turn !== undefined
+      ? t(CommonKey.generatorNameHamburger, { name: turn.name })
+      : topology === RouteTopology.radialLoop
+        ? t(CommonKey.generatorNameLoop, { name: first.name })
+        : topology === RouteTopology.hubAndSpoke
+          ? t(CommonKey.generatorNameHub, { name: first.name })
+          : t(CommonKey.generatorNamePointToPoint, { from: first.name, to: last.name });
   const countries = routeCountries(candidate, language);
   const name =
     countries === undefined ? route : t(CommonKey.generatorNameInCountry, { countries, route });

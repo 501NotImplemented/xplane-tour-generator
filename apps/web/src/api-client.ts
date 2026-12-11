@@ -748,6 +748,18 @@ export const api = {
     readonly plannedAt?: string;
   }): Promise<GeneratorResult> => send('POST', ApiPath.generatorSurprise, request),
 
+  /** The $100 hamburger: out to a nearby field and back, a field per candidate. */
+  hamburger: async (request: {
+    readonly departure: string;
+    readonly aircraftClass: string;
+    readonly allowClosed?: boolean;
+    readonly allowMilitary?: boolean;
+    readonly avoided?: readonly string[];
+    readonly preferred?: readonly string[];
+    readonly seed?: number | string;
+    readonly plannedAt?: string;
+  }): Promise<GeneratorResult> => send('POST', ApiPath.generatorHamburger, request),
+
   listTours: async (query: string, favorite: boolean): Promise<TourListing> => {
     const params = new URLSearchParams();
     if (query.trim() !== '') params.set('query', query.trim());

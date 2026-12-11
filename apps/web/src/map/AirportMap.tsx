@@ -76,8 +76,11 @@ export interface AirportMapProps {
   readonly onSelect: (ident: string) => void;
   /** Clears the selection: after a map edit, so the airport can be picked again. */
   readonly onDeselect?: () => void;
-  /** Plan a tour from the airport picked: "Depart from here" in its popup. */
-  readonly onDepart?: (ident: string) => void;
+  /**
+   * Plan a tour from the airport picked: "Depart from here" in its popup;
+   * with `hamburger`, "$100 hamburger from here" runs one at once.
+   */
+  readonly onDepart?: (ident: string, hamburger?: boolean) => void;
   /** Reload the airports after each refresh of the database. */
   readonly refreshedAt: string | undefined;
   /** A route candidate to show, from the generator. */
@@ -359,6 +362,10 @@ export default function AirportMap({
             editButton(t(CommonKey.mapDepartFromHere), () => {
               popup.remove();
               onDepartRef.current?.(airport.ident);
+            }),
+            editButton(t(CommonKey.mapHamburgerFromHere), () => {
+              popup.remove();
+              onDepartRef.current?.(airport.ident, true);
             }),
           );
         }

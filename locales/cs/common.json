@@ -71,7 +71,8 @@
     "legendOtherAirspace": "Jiný vzdušný prostor",
     "addToTour": "Přidat do otevřeného okruhu",
     "removeFromTour": "Odebrat z otevřeného okruhu",
-    "departFromHere": "Odletět odsud"
+    "departFromHere": "Odletět odsud",
+    "hamburgerFromHere": "Hamburger za 100 $ odsud"
   },
   "airports": {
     "title": "Databáze letišť",
@@ -289,6 +290,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, kurz {{course}}° M (zeměpisný {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "okruh z {{name}}",
+    "nameHamburger": "Hamburger za 100 $: {{name}}",
     "namePointToPoint": "{{from}} – {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Hvězdice ze základny",
@@ -297,6 +299,9 @@
     "spokeStopsHint": "Kolik letišť každý paprsek navštíví, než se vrátí na základnu",
     "surprise": "Překvapte mě",
     "surpriseHint": "Náhodný okruh: tvar, základna (pokud není zadána), zastávky a cíl. Letadlo, datum a limity se berou z formuláře.",
+    "hamburger": "Hamburger za 100 $",
+    "hamburgerHint": "Z letiště odletu na oběd na blízké letiště a zpět týž den: několik letišť na výběr, každým směrem nejvýš 100 NM.",
+    "hamburgerNoDeparture": "Nejprve zadejte letiště odletu: hamburger začíná doma.",
     "nameHub": "paprsky z {{name}}",
     "tourHub_one": "Hvězdice z {{ident}} {{name}}: {{count, number}} paprsek, zpět na základnu; lze letět v libovolném pořadí.",
     "tourHub_few": "Hvězdice z {{ident}} {{name}}: {{count, number}} paprsky, každý zpět na základnu; lze je letět v libovolném pořadí.",
