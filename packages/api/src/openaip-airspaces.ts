@@ -148,13 +148,14 @@ export interface AirspacesOptions {
   readonly fetchWithKey: FetchWithKey;
   readonly store: AirspaceStore;
   readonly now: () => Date;
+  /** The countries flown over between the airports (countriesOnTheWay); absent: none. */
+  readonly countriesOnTheWay?: (from: ReportingLegEnd, to: ReportingLegEnd) => Promise<string[]>;
 }
 
 /**
  * The airspaces a leg passes through. A country is fetched once a month,
- * and once at a time. Only the countries of the leg's airports are
- * searched: a leg that crosses a third country between them misses its
- * airspaces.
+ * and once at a time. The countries of the leg's airports are searched,
+ * and those it flies over between them when `countriesOnTheWay` is given.
  */
 export function airspacesLookup(
   options: AirspacesOptions,
@@ -187,7 +188,8 @@ export function airspacesLookup(
   return async (from, to) => {
     const apiKey = options.apiKey();
     if (apiKey === null) return { source: AirspaceSource.noKey, airspaces: [] };
-    const countries = [...new Set([from.country, to.country])].filter(
+    const between = (await options.countriesOnTheWay?.(from, to)) ?? [];
+    const countries = [...new Set([from.country, ...between, to.country])].filter(
       (country): country is string => country !== null && CountryCode.test(country),
     );
     const candidates: AirspaceCandidate[] = [];

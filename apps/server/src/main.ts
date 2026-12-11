@@ -42,6 +42,7 @@ import {
   TourFormat,
   mergeLogbooks,
   parseLnmPerf,
+  countriesOnTheWay,
 } from '@xtour/core';
 import {
   FlightLibrary,
@@ -640,6 +641,8 @@ async function main(): Promise<void> {
       fetchWithKey: httpFetchWithKey(WikimediaUserAgent),
       store: folderAirspaceStore(path.join(directories.data, FileName.airspaces)),
       now: () => new Date(),
+      countriesOnTheWay: async (from, to) =>
+        countriesOnTheWay(from, to, await areaOutlines.countries()),
     }),
     catalogs: {
       settings: () => ({ urls: settings.catalogs.urls }),
