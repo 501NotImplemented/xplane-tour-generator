@@ -265,6 +265,16 @@ export const ChoiceWeight = {
   preferred: 2,
 } as const;
 
+/**
+ * Steering the walk toward places to fly over (must-pass.ts): a stop whose
+ * leg passes a place not yet passed weighs up to `weight` times more; a
+ * place counts as passed when a leg bends at most `passedNm` for it.
+ */
+export const MustPassSteer = {
+  weight: 6,
+  passedNm: 5,
+} as const;
+
 /** What an airport's scenery adds to the scenery part of the score, 0 to 1. */
 export const SceneryValue = {
   installed: 1,
