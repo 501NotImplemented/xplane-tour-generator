@@ -27,6 +27,14 @@ ring }` (the outer ring, simplified to about 100 m, rounded to 0.001°). An
 airport within 1.5 km of an island's coast counts as on it (runways built out
 into the sea, like Madeira's).
 
+`sights.json.gz` is for the generator's "Past well-known sights": every
+Wikidata item (CC0) of the classes in `SightClasses` with coordinates and
+at least 10 Wikipedia articles, as `{ builtOn, minSitelinks, classes,
+sights: [[id, longitude, latitude, sitelinks, class]] }`. Made by
+`node scripts/build-sights.mjs`, which asks the Wikidata Query Service one
+class at a time (about two minutes); built on 2026-12-11: 15,939 sights,
+194 KB.
+
 ## Updating
 
 1. Download both files from

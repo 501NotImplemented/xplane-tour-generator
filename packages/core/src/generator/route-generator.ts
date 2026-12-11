@@ -43,6 +43,7 @@ import {
 } from './generator-types';
 import { buildRoute, routeContext, type RouteContext } from './route-builder';
 import { untangle } from './untangle';
+import type { SightIndex } from '../sights/sight-index';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 
 const Half = 0.5;
@@ -65,15 +66,23 @@ interface Plan {
   readonly alternatePool: readonly GeneratorAirport[];
   /** Airports that suit the aircraft and the rules: where a customs stop is taken from. */
   readonly customsPool: readonly GeneratorAirport[];
+  /** Sights the score counts, when the request prefers them. */
+  readonly sights?: SightIndex;
 }
 
 export function generateRoutes(
   request: GeneratorRequest,
   pool: readonly GeneratorAirport[],
+  /** The shipped sights (sight-index.ts); used when the request prefers sights. */
+  sights?: SightIndex,
 ): GeneratorResult {
   const planned = planOf(request, pool);
   if (!('basePlan' in planned)) return planned;
-  const { basePlan, passes } = planned;
+  const basePlan: BasePlan =
+    request.preferSights === true && sights !== undefined
+      ? { ...planned.basePlan, sights }
+      : planned.basePlan;
+  const { passes } = planned;
   for (const stopPool of passes) {
     const candidates = buildCandidates({ ...basePlan, stopPool });
     if (candidates.length > 0) return { request: basePlan.request, candidates };
@@ -250,6 +259,7 @@ function contextOf(plan: BasePlan): RouteContext {
     alternatePool: plan.alternatePool,
     scoreWeights: plan.request.scoreWeights,
     customs: plan.request.clearCustoms,
+    sights: plan.sights,
     ...(plan.destination !== undefined && plan.request.event?.alternates !== undefined
       ? {
           eventAlternates: {

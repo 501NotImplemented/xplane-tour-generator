@@ -65,6 +65,8 @@ export interface GeneratorForm {
   readonly preferPersonal: boolean;
   /** Clear customs at the border: on by default, it is more realistic. */
   readonly clearCustoms: boolean;
+  /** Prefer routes past well-known sights: on by default. */
+  readonly preferSights: boolean;
 }
 
 export const DefaultGeneratorForm: GeneratorForm = {
@@ -91,6 +93,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   avoidVisited: false,
   preferPersonal: false,
   clearCustoms: true,
+  preferSights: true,
 };
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the field's format). */
@@ -158,6 +161,7 @@ export function toRequestBody(
     allowClosed: form.allowClosed,
     allowMilitary: form.allowMilitary,
     clearCustoms: form.clearCustoms,
+    preferSights: form.preferSights,
     ...(maxTotalNm === undefined ? {} : { maxTotalNm }),
     ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
     ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
@@ -186,6 +190,7 @@ export function toSurpriseBody(
   allowClosed: boolean;
   allowMilitary: boolean;
   clearCustoms: boolean;
+  preferSights: boolean;
   avoided?: string[];
   preferred?: string[];
   plannedAt?: string;
@@ -199,6 +204,7 @@ export function toSurpriseBody(
     allowClosed: form.allowClosed,
     allowMilitary: form.allowMilitary,
     clearCustoms: form.clearCustoms,
+    preferSights: form.preferSights,
     ...(form.avoidVisited && visited.length > 0 ? { avoided: [...visited] } : {}),
     ...(form.preferPersonal && preferred.length > 0 ? { preferred: [...new Set(preferred)] } : {}),
     ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
@@ -289,6 +295,8 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     stops: request.stops,
     spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
     clearCustoms: request.clearCustoms ?? form.clearCustoms,
+    // A request made before the option existed was scored without sights.
+    preferSights: request.preferSights === true,
     seed: String(request.seed),
     plannedAt: request.plannedAt.slice(0, MinutePrecision),
   };

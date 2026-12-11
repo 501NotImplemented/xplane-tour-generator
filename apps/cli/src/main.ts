@@ -32,6 +32,7 @@ import {
   tafLookup,
   metarLookup,
   fieldFoodLookup,
+  shippedSights,
   folderFoodStore,
   OverpassTimeoutMs,
   WikimediaUserAgent,
@@ -243,6 +244,10 @@ async function main(): Promise<number> {
       record: (id) => flights.get(id),
     }),
     islands: () => readIslands(directories.data),
+    sights: shippedSights([
+      path.join(directories.data, 'app', Application.version, 'areas'),
+      path.resolve(import.meta.dirname, '..', '..', '..', 'data', 'areas'),
+    ]),
     pilotHistory: async () => {
       const entries = (await logbook.read()).entries;
       const recorded = await flights.list(HistoryFlights);

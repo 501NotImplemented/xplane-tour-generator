@@ -119,6 +119,7 @@ export const ScoreWeightsSchema = z
     alternates: ScoreWeightValue.describe('Legs with alternates'),
     spread: ScoreWeightValue.describe('Stops spread over the region'),
     daylight: ScoreWeightValue.describe('VFR legs in civil daylight'),
+    sights: ScoreWeightValue.describe('Places worth seeing along the legs, with preferSights'),
   })
   .refine((weights) => anyScorePartOn(weights), 'At least one weight must be above 0');
 
@@ -232,6 +233,14 @@ const generatorFields = {
         'airport of entry, put in as a stop where needed. Only countries with a list of ' +
         'airports of entry are covered; list_customs_countries names them',
     ),
+  preferSights: z
+    .boolean()
+    .optional()
+    .describe(
+      'Prefer routes past well-known sights (castles, lakes, mountains… known to 10+ ' +
+        'Wikipedias, a set shipped with the app): the score part "sights" counts the ' +
+        'places within 5 NM of each leg, 3 or more for full marks',
+    ),
   scoreWeights: ScoreWeightsSchema.optional().describe(
     'Weights 0-5 of the score parts that order the candidates; absent: balanced (all 1)',
   ),
@@ -292,6 +301,7 @@ export const SurpriseInput = z.object({
   allowClosed: z.boolean().optional(),
   allowMilitary: z.boolean().optional(),
   clearCustoms: generatorFields.clearCustoms,
+  preferSights: generatorFields.preferSights,
   avoided: generatorFields.avoided,
   preferred: generatorFields.preferred,
   candidates: generatorFields.candidates,
@@ -313,6 +323,7 @@ export const HamburgerInput = z.object({
   allowMilitary: z.boolean().optional(),
   avoided: generatorFields.avoided,
   preferred: generatorFields.preferred,
+  preferSights: generatorFields.preferSights,
   candidates: generatorFields.candidates,
   seed: z
     .union([z.number().int().nonnegative(), z.string().trim().min(1)])

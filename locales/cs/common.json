@@ -313,7 +313,10 @@
     "warningCustomsMissing": "Etapa {{leg}} překračuje hranici, ale {{ident}} není letiště s celním odbavením",
     "warningCustomsNotCovered": "Etapa {{leg}}: pro {{country}} chybí seznam letišť s celním odbavením, takže clo se nekontroluje",
     "eventArrivalChecked": "Stránka příletu a odlehčovací letiště ověřeny {{date}}.",
-    "more": "Další možnosti"
+    "more": "Další možnosti",
+    "preferSights": "Kolem známých míst",
+    "preferSightsHint": "Nejdřív trasy, jejichž etapy vedou kolem hradů, jezer, hor a podobných míst známých aspoň deseti Wikipediím (do 5 NM od kurzu). Seznam je součástí aplikace (Wikidata).",
+    "scoreSights": "místa {{sights, number}}"
   },
   "tours": {
     "title": "Okruhy",
@@ -1071,7 +1074,8 @@
     "saved": "Uloženo. Další trasy budou seřazeny podle těchto vah.",
     "balanced": "Vyvážené: všechny části mají stejnou váhu.",
     "allOff": "Ponechte alespoň jednu část nad 0.",
-    "failed": "Váhy se nepodařilo uložit."
+    "failed": "Váhy se nepodařilo uložit.",
+    "sights": "Místa podél etap (když je trasy vyhledávají)"
   },
   "check": {
     "title": "Kontrola před zveřejněním",

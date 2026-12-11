@@ -21,6 +21,8 @@ import {
   type GeneratorAirport,
   CyclingRace,
   type CyclingEdition,
+  SightIndex,
+  SightKind,
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
 import {
@@ -152,6 +154,38 @@ describe('tour API', () => {
     expect(result.candidates.length).toBeGreaterThan(0);
     expect(result.provenance.kind).toBe(ProvenanceKind.calculated);
     expect(result.provenance.method).toContain('WMM2025');
+  });
+
+  it('scores sights with the shipped set when asked, and saves the same route', async () => {
+    const sights = new SightIndex(
+      Array.from({ length: 40 }, (_, n) => ({
+        id: n + 1,
+        latitude: 48.5 + (n % 8) * 0.15,
+        longitude: 28.5 + Math.floor(n / 8) * 0.3,
+        sitelinks: 20,
+        kind: SightKind.lake,
+      })),
+    );
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      now: () => now,
+      sights: () => sights,
+    });
+    const request = GenerateCandidatesInput.parse({ ...loopRequest, preferSights: true });
+    const result = api.generateCandidates(request);
+    expect(result.request.preferSights).toBe(true);
+    const best = present(result.candidates[0]);
+    expect(best.score.sights).toBeDefined();
+    expect(api.generateCandidates(loopRequest).candidates[0]?.score.sights).toBeUndefined();
+    const saved = await api.saveTour(
+      SaveTourInput.parse({ name: 'Lakes', request: result.request, rank: 1 }),
+    );
+    expect(saved.tour.stops.map((stop) => stop.ident)).toEqual(
+      best.airports.map((airport) => airport.ident),
+    );
   });
 
   it('finds alternates by the generator’s rules: closest first, no military', () => {

@@ -313,7 +313,10 @@
     "warningCustomsMissing": "Etap {{leg}} przekracza granicę, ale {{ident}} nie jest lotniskiem granicznym",
     "warningCustomsNotCovered": "Etap {{leg}}: brak listy lotnisk granicznych dla {{country}}, więc odprawa celna nie jest sprawdzana",
     "eventArrivalChecked": "Strona przylotu i lotniska dla nadmiaru ruchu sprawdzone {{date}}.",
-    "more": "Więcej opcji"
+    "more": "Więcej opcji",
+    "preferSights": "Obok znanych miejsc",
+    "preferSightsHint": "Najpierw trasy, których etapy mijają zamki, jeziora, góry i podobne miejsca znane co najmniej dziesięciu Wikipediom (do 5 NM od kursu). Zestaw jest częścią aplikacji (Wikidata).",
+    "scoreSights": "miejsca {{sights, number}}"
   },
   "tours": {
     "title": "Trasy",
@@ -1071,7 +1074,8 @@
     "saved": "Zapisano. Kolejne trasy są porządkowane według tych wag.",
     "balanced": "Zrównoważone: każdy składnik liczy się tak samo.",
     "allOff": "Pozostaw co najmniej jeden składnik powyżej 0.",
-    "failed": "Nie udało się zapisać wag."
+    "failed": "Nie udało się zapisać wag.",
+    "sights": "Miejsca wzdłuż etapów (gdy trasy ich szukają)"
   },
   "check": {
     "title": "Sprawdzenie przed publikacją",

@@ -16,6 +16,9 @@ section becomes the notes of the GitHub release.
   few fields to pick from, each way within 100 NM. A button beside Surprise
   Me, "$100 hamburger from here" on the map, and the MCP tool
   `hundred_dollar_hamburger`.
+- The planner prefers routes past well-known sights ("Past well-known
+  sights", on by default): castles, lakes, mountains and the like known to
+  ten or more Wikipedias, from a set shipped with the app.
 - The booklet's route map shows each leg's sights and VFR reporting
   points.
 - A logbook landing at a leg's alternate counts as a diversion, when the

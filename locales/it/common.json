@@ -305,7 +305,10 @@
     "warningCustomsMissing": "La tratta {{leg}} attraversa una frontiera, ma {{ident}} non è un aeroporto doganale",
     "warningCustomsNotCovered": "Tratta {{leg}}: nessun elenco di aeroporti doganali per {{country}}, quindi la dogana non viene verificata",
     "eventArrivalChecked": "Pagina di arrivo e aerodromi di sfogo verificati il {{date}}.",
-    "more": "Altre opzioni"
+    "more": "Altre opzioni",
+    "preferSights": "Passando per luoghi noti",
+    "preferSightsHint": "Prima le rotte le cui tratte passano vicino a castelli, laghi, montagne e simili noti ad almeno dieci Wikipedia (entro 5 NM dalla rotta). L’elenco è incluso nell’app (Wikidata).",
+    "scoreSights": "luoghi {{sights, number}}"
   },
   "tours": {
     "title": "Tour",
@@ -1056,7 +1059,8 @@
     "saved": "Salvato. I prossimi percorsi sono ordinati con questi pesi.",
     "balanced": "Bilanciato: ogni parte conta allo stesso modo.",
     "allOff": "Lasciare almeno una parte sopra 0.",
-    "failed": "Impossibile salvare i pesi."
+    "failed": "Impossibile salvare i pesi.",
+    "sights": "Luoghi lungo le tratte (quando le rotte li preferiscono)"
   },
   "check": {
     "title": "Verifica prima della pubblicazione",

@@ -36,3 +36,4 @@ export * from './airline-data';
 export * from './timetable-library';
 export * from './community-import';
 export * from './origin-schema';
+export * from './world-sights';

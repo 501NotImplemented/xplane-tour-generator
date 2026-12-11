@@ -26,6 +26,7 @@ import {
   type GeneratorResult,
 } from './generator-types';
 import { generateRoutes } from './route-generator';
+import type { SightIndex } from '../sights/sight-index';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 import { SurpriseLimit, SurpriseShapes } from './surprise.constants';
 
@@ -43,6 +44,8 @@ export interface SurpriseRequest {
   readonly allowMilitary?: boolean;
   /** Clear customs at the border (customs.ts); absent: off. */
   readonly clearCustoms?: boolean;
+  /** Prefer routes past well-known sights (sight-index.ts); absent: off. */
+  readonly preferSights?: boolean;
   readonly avoided?: readonly string[];
   readonly preferred?: readonly string[];
   readonly candidates?: number;
@@ -95,6 +98,7 @@ export function surpriseDraw(
     ...(input.allowClosed === undefined ? {} : { allowClosed: input.allowClosed }),
     ...(input.allowMilitary === undefined ? {} : { allowMilitary: input.allowMilitary }),
     ...(input.clearCustoms === true ? { clearCustoms: true } : {}),
+    ...(input.preferSights === true ? { preferSights: true } : {}),
     ...(input.countries?.length ? { countries: [...input.countries] } : {}),
     ...(input.avoided?.length ? { avoided: [...input.avoided] } : {}),
     ...(input.preferred?.length ? { preferred: [...input.preferred] } : {}),
@@ -143,13 +147,14 @@ export function surpriseDraw(
 export function surpriseRoutes(
   input: SurpriseRequest,
   pool: readonly GeneratorAirport[],
+  sights?: SightIndex,
 ): GeneratorResult {
   const random = seededRandom(input.seed);
   let last: GeneratorResult | undefined;
   for (let draw = 0; draw < SurpriseLimit.draws; draw += 1) {
     const request = surpriseDraw(input, pool, random);
     if (request === undefined) break;
-    const result = generateRoutes(request, pool);
+    const result = generateRoutes(request, pool, sights);
     if (result.candidates.length > 0) return result;
     last = result;
     // A departure the user gave that fits nothing will not fit on the next draw either.

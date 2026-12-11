@@ -131,6 +131,7 @@ const ScorePartKeys: Readonly<Record<ScorePart, CommonKey>> = {
   alternates: CommonKey.scoringAlternates,
   spread: CommonKey.scoringSpread,
   daylight: CommonKey.scoringDaylight,
+  sights: CommonKey.scoringSights,
 };
 
 /** The weights of the route score's parts (section 4). */

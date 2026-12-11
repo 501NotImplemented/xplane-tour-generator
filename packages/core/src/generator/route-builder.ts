@@ -23,6 +23,7 @@ import {
   ScoreScale,
   SceneryValue,
   ScoreParts,
+  SightScore,
   SizeBuckets,
   scoreWeightsOf,
   type AircraftClass,
@@ -39,6 +40,7 @@ import {
   type ScoreBreakdown,
 } from './generator-types';
 import { scheduleLegs } from './schedule';
+import { legSightPlaces, type SightIndex } from '../sights/sight-index';
 
 const Half = 0.5;
 const SurfaceVarietyCap = 3;
@@ -71,6 +73,8 @@ export interface RouteContext {
    * performance file; absent: runways are not checked.
    */
   readonly runwayNeed?: RunwayNeed;
+  /** Sights to score legs by; absent: the sights part is not counted. */
+  readonly sights?: SightIndex;
 }
 
 /** What runway an aircraft needs (runway-need.ts). */
@@ -101,6 +105,7 @@ export interface RouteContextOptions {
   readonly scoreWeights?: ScoreWeights | undefined;
   readonly customs?: boolean | undefined;
   readonly runwayNeed?: RunwayNeed | undefined;
+  readonly sights?: SightIndex | undefined;
   /**
    * An event's overflow airports (plan, section 3.9): at the event airport
    * they come first among the alternates, in the event's order, when they
@@ -175,6 +180,7 @@ export function routeContext(options: RouteContextOptions): RouteContext {
     scoreWeights: scoreWeightsOf(options.scoreWeights),
     ...(options.customs === true ? { customs: true } : {}),
     ...(options.runwayNeed === undefined ? {} : { runwayNeed: options.runwayNeed }),
+    ...(options.sights === undefined ? {} : { sights: options.sights }),
   };
 }
 
@@ -313,9 +319,12 @@ function uniqueAirports(route: readonly GeneratorAirport[]): GeneratorAirport[] 
 
 /** P0 baseline score (section 4): each part 0–100, and their weighted mean. */
 export function score(
-  context: Pick<RouteContext, 'legMin' | 'legMax' | 'aircraft' | 'avoidHubs' | 'scoreWeights'>,
+  context: Pick<
+    RouteContext,
+    'legMin' | 'legMax' | 'aircraft' | 'avoidHubs' | 'scoreWeights' | 'sights'
+  >,
   airports: readonly GeneratorAirport[],
-  legs: readonly Pick<RouteLeg, 'distanceNm' | 'alternates'>[],
+  legs: readonly Pick<RouteLeg, 'distanceNm' | 'alternates' | 'from' | 'to'>[],
   darkLegs = 0,
 ): ScoreBreakdown {
   const middle = (context.legMin + context.legMax) * Half;
@@ -341,11 +350,23 @@ export function score(
   const spread = clamp01(meanPairwiseNm(airports) / context.legMax);
   const daylight = legs.length === 0 ? 1 : 1 - darkLegs / legs.length;
 
-  const parts = { legFit, variety, scenery, gaSuitability, alternates, spread, daylight };
+  const sights =
+    context.sights === undefined ? undefined : sightsPart(context.sights, airports, legs);
+  const parts = {
+    legFit,
+    variety,
+    scenery,
+    gaSuitability,
+    alternates,
+    spread,
+    daylight,
+    sights: sights ?? 0,
+  };
   const weightOf = context.scoreWeights ?? scoreWeightsOf();
   let weighted = 0;
   let weights = 0;
   for (const key of ScoreParts) {
+    if (key === 'sights' && sights === undefined) continue;
     weighted += parts[key] * weightOf[key];
     weights += weightOf[key];
   }
@@ -357,9 +378,31 @@ export function score(
     alternates: asScore(alternates),
     spread: asScore(spread),
     daylight: asScore(daylight),
+    ...(sights === undefined ? {} : { sights: asScore(sights) }),
     // Every part turned off: no part says anything, so the total is 0.
     total: asScore(weights === 0 ? 0 : weighted / weights),
   };
+}
+
+/**
+ * Places worth seeing per leg, up to `SightScore.placesPerLeg` for full
+ * marks, averaged over the legs short enough to look; undefined when none is.
+ */
+function sightsPart(
+  index: SightIndex,
+  airports: readonly GeneratorAirport[],
+  legs: readonly Pick<RouteLeg, 'from' | 'to'>[],
+): number | undefined {
+  const byIdent = new Map(airports.map((airport) => [airport.ident, airport]));
+  const shares: number[] = [];
+  for (const leg of legs) {
+    const from = byIdent.get(leg.from);
+    const to = byIdent.get(leg.to);
+    if (from === undefined || to === undefined) continue;
+    const places = legSightPlaces(from, to, index);
+    if (places !== undefined) shares.push(clamp01(places.length / SightScore.placesPerLeg));
+  }
+  return shares.length === 0 ? undefined : mean(shares);
 }
 
 function mainSurface(airport: GeneratorAirport): string {

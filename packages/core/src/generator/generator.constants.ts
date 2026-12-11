@@ -206,6 +206,13 @@ export const ScoreWeight = {
   alternates: 1,
   spread: 1,
   daylight: 1,
+  /** Counted only when the request prefers sights (sight-index.ts). */
+  sights: 1,
+} as const;
+
+/** The sights part: a leg past this many places worth seeing scores full marks. */
+export const SightScore = {
+  placesPerLeg: 3,
 } as const;
 
 /** A part of the score (section 4), as `ScoreBreakdown` names it. */
@@ -238,7 +245,8 @@ export function scoreWeightsOf(custom?: ScoreWeights): Readonly<Record<ScorePart
 /** Whether the weights leave at least one part on (all off gives no order). */
 export function anyScorePartOn(custom?: ScoreWeights): boolean {
   const weights = scoreWeightsOf(custom);
-  return ScoreParts.some((part) => weights[part] > 0);
+  // The sights part alone orders nothing when the request does not ask for sights.
+  return ScoreParts.some((part) => part !== 'sights' && weights[part] > 0);
 }
 
 export const ScoreScale = 100;

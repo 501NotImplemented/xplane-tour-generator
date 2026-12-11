@@ -62,6 +62,7 @@ export * from './tour/tour-check';
 export * from './booklet/booklet-model';
 export * from './sights/sights.constants';
 export * from './sights/leg-sights';
+export * from './sights/sight-index';
 export * from './sights/sights-around';
 export * from './sights/sight-look';
 export * from './terrain/terrain.constants';

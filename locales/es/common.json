@@ -305,7 +305,10 @@
     "warningCustomsMissing": "El tramo {{leg}} cruza una frontera, pero {{ident}} no es un aeropuerto de entrada",
     "warningCustomsNotCovered": "Tramo {{leg}}: no hay lista de aeropuertos de entrada para {{country}}, así que la aduana no se comprueba",
     "eventArrivalChecked": "Página de llegada y aeródromos de desahogo comprobados el {{date}}.",
-    "more": "Más opciones"
+    "more": "Más opciones",
+    "preferSights": "Por lugares conocidos",
+    "preferSightsHint": "Primero las rutas cuyos tramos pasan por castillos, lagos, montañas y similares conocidos por al menos diez Wikipedias (a 5 NM del rumbo). La lista viene con la aplicación (Wikidata).",
+    "scoreSights": "lugares {{sights, number}}"
   },
   "tours": {
     "title": "Tours",
@@ -1056,7 +1059,8 @@
     "saved": "Guardado. Las próximas rutas se ordenan con estos pesos.",
     "balanced": "Equilibrado: todas las partes cuentan lo mismo.",
     "allOff": "Deje al menos una parte por encima de 0.",
-    "failed": "No se pudieron guardar los pesos."
+    "failed": "No se pudieron guardar los pesos.",
+    "sights": "Lugares a lo largo de los tramos (cuando las rutas los prefieren)"
   },
   "check": {
     "title": "Comprobar antes de publicar",
