@@ -4,6 +4,8 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.7.0
+
 ## 0.6.0
 
 ### Added
