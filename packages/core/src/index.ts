@@ -31,6 +31,7 @@ export * from './generator/route-generator';
 export * from './generator/surprise';
 export * from './generator/surprise.constants';
 export * from './generator/hamburger';
+export * from './food/field-food';
 export * from './generator/military-airfield';
 export * from './generator/alternates';
 export * from './generator/schedule';

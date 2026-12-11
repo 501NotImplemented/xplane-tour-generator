@@ -2203,5 +2203,21 @@
     "pilotSince": "PILOTO · VOANDO DESDE {{date}}",
     "hours": "horas no ar",
     "longest": "Mais longo: {{from}} → {{to}}, {{distance}} NM"
+  },
+  "food": {
+    "look": "Procurar onde comer nos aeródromos",
+    "looking": "Procurando… (até meio minuto por aeródromo)",
+    "failed": "O OpenStreetMap não respondeu. Tente de novo em um minuto.",
+    "hint": "Restaurantes e cafés a até 2 km de cada aeródromo, do OpenStreetMap (© colaboradores do OpenStreetMap, ODbL). O horário não é verificado: ligue antes.",
+    "none": "O OpenStreetMap não conhece lugar para comer a até 2 km.",
+    "title": "Para comer:",
+    "meters": "{{meters}} m",
+    "kilometers": "{{kilometers}} km",
+    "kindRestaurant": "restaurante",
+    "kindCafe": "café",
+    "kindFastFood": "fast-food",
+    "kindPub": "pub",
+    "kindBiergarten": "cervejaria ao ar livre",
+    "kindFoodCourt": "praça de alimentação"
   }
 }

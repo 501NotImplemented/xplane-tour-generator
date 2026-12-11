@@ -2249,5 +2249,21 @@
     "pilotSince": "ПІЛОТ · ЛІТАЄ З {{date}}",
     "hours": "годин у повітрі",
     "longest": "Найдовший: {{from}} → {{to}}, {{distance}} NM"
+  },
+  "food": {
+    "look": "Пошукати їжу на аеродромах",
+    "looking": "Шукаю… (до пів хвилини на аеродром)",
+    "failed": "OpenStreetMap не відповів. Спробуйте за хвилину.",
+    "hint": "Ресторани й кафе до 2 км від кожного аеродрому, з OpenStreetMap (© учасники OpenStreetMap, ODbL). Години роботи не перевіряються: зателефонуйте заздалегідь.",
+    "none": "OpenStreetMap не знає, де поїсти в межах 2 км.",
+    "title": "Поїсти:",
+    "meters": "{{meters}} м",
+    "kilometers": "{{kilometers}} км",
+    "kindRestaurant": "ресторан",
+    "kindCafe": "кафе",
+    "kindFastFood": "фастфуд",
+    "kindPub": "паб",
+    "kindBiergarten": "пивний сад",
+    "kindFoodCourt": "фудкорт"
   }
 }

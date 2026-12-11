@@ -2157,5 +2157,21 @@
     "pilotSince": "PILOT · FLIEGT SEIT {{date}}",
     "hours": "Stunden in der Luft",
     "longest": "Längster: {{from}} → {{to}}, {{distance}} NM"
+  },
+  "food": {
+    "look": "Essen an den Plätzen suchen",
+    "looking": "Suche… (bis zu einer halben Minute je Platz)",
+    "failed": "OpenStreetMap hat nicht geantwortet. Versuchen Sie es in einer Minute erneut.",
+    "hint": "Restaurants und Cafés bis 2 km um jeden Platz, aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL). Öffnungszeiten werden nicht geprüft: vorher anrufen.",
+    "none": "OpenStreetMap kennt im Umkreis von 2 km nichts zu essen.",
+    "title": "Essen:",
+    "meters": "{{meters}} m",
+    "kilometers": "{{kilometers}} km",
+    "kindRestaurant": "Restaurant",
+    "kindCafe": "Café",
+    "kindFastFood": "Imbiss",
+    "kindPub": "Kneipe",
+    "kindBiergarten": "Biergarten",
+    "kindFoodCourt": "Food-Court"
   }
 }

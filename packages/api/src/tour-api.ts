@@ -64,6 +64,7 @@ import {
   applyEdits,
   buildRoute,
   type GeoPoint,
+  type FieldFood,
   canBeAlternate,
   catalogPackagePath,
   checkTour,
@@ -243,6 +244,7 @@ import {
   type SaveFerryInput,
   type SurpriseInput,
   type HamburgerInput,
+  type FieldFoodInput,
   type ImportLnmplnInput,
   type LegInput,
   type ListToursInput,
@@ -379,6 +381,11 @@ export interface TourApiOptions {
   readonly timetables?: TimetableLibrary;
   /** TAFs for airports (aviationweather.gov); absent: no weather check. */
   readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
+  /** Places to eat near a field (OpenStreetMap via Overpass, on request); absent: not offered. */
+  readonly fieldFood?: (
+    field: GeoPoint & { readonly ident: string },
+    language: string,
+  ) => Promise<FieldFood>;
   /** The latest METARs (online, asked only on request): IFR runways by the wind. */
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
   /** The pilot's statistics from the logbook and the recorder; absent: not offered. */
@@ -1060,6 +1067,33 @@ export class TourApi {
       provenance: {
         kind: ProvenanceKind.sourced,
         sources: ["X-Plane's logbooks (Output/logbooks)", 'flights recorded by the application'],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /**
+   * Places to eat near each field, from OpenStreetMap: named restaurants,
+   * cafés and the like within 2 km, nearest first. One field at a time,
+   * as Overpass asks of its users; a field unknown here is left out.
+   */
+  async fieldFood(
+    input: FieldFoodInput,
+  ): Promise<{ readonly fields: readonly FieldFood[] } & WithProvenance> {
+    if (this.options.fieldFood === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Looking for food is not available here.');
+    }
+    const fields: FieldFood[] = [];
+    for (const ident of [...new Set(input.idents.map((given) => given.toUpperCase()))]) {
+      const airport = this.options.airports.airport(ident);
+      if (airport === undefined) continue;
+      fields.push(await this.options.fieldFood(airport, input.language ?? 'en'));
+    }
+    return {
+      fields,
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ['© OpenStreetMap contributors (ODbL), via the Overpass API'],
         at: this.now().toISOString(),
       },
     };

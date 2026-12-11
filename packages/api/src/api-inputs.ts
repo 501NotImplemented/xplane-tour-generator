@@ -322,6 +322,22 @@ export const HamburgerInput = z.object({
 });
 export type HamburgerInput = z.output<typeof HamburgerInput>;
 
+// --- field_food ----------------------------------------------------------------
+
+export const FieldFoodInput = z.object({
+  idents: z
+    .array(Ident)
+    .min(1)
+    .max(ApiLimit.maxFoodFields)
+    .describe('The fields to look at, such as the turn fields of hundred_dollar_hamburger'),
+  language: z
+    .string()
+    .regex(/^[a-z]{2,3}(-[A-Za-z]+)?$/)
+    .optional()
+    .describe('Names in this language when OpenStreetMap has them; default English'),
+});
+export type FieldFoodInput = z.output<typeof FieldFoodInput>;
+
 // --- get_alternates ----------------------------------------------------------
 
 export const GetAlternatesInput = z.object({

@@ -65,6 +65,8 @@ export const ApiPath = {
   generatorSurprise: '/api/generator/surprise',
   /** POST: the $100 hamburger, out to a nearby field and back. */
   generatorHamburger: '/api/generator/hamburger',
+  /** POST: places to eat near fields, from OpenStreetMap (on request). */
+  fieldFood: '/api/food',
   /** POST: a route joined from pieces of a request's candidates (Hybrid Tour Builder). */
   generatorHybrid: '/api/generator/hybrid',
   /** POST: save a hybrid as a new tour. */

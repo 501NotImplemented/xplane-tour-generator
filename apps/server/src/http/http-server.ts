@@ -26,6 +26,8 @@ import {
   type MetarReports,
   type TafReports,
   type Sight,
+  type GeoPoint,
+  type FieldFood,
   SightDensity,
   type SightDensitySettings,
   type RouteStrip,
@@ -44,6 +46,7 @@ import {
   ScoreWeightsSchema,
   SurpriseInput,
   HamburgerInput,
+  FieldFoodInput,
   TourApi,
   type AboutAirport,
   type MetarAirport,
@@ -159,6 +162,11 @@ export interface HttpServerServices {
   readonly aboutAirport?: (airport: AboutAirport, language: string) => Promise<AirportAbout>;
   /** The tour booklet as a PDF; absent: the endpoint answers 503. */
   readonly printBooklet?: (tourId: string, language: string) => Promise<Buffer>;
+  /** Places to eat near a field (OpenStreetMap); absent: the endpoint answers 503. */
+  readonly fieldFood?: (
+    field: GeoPoint & { readonly ident: string },
+    language: string,
+  ) => Promise<FieldFood>;
   /** The latest METARs; absent: the endpoint answers 503. */
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
   /** TAFs for the weather check; absent: the endpoint answers 503. */
@@ -312,6 +320,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.metars === undefined ? {} : { metars: services.metars }),
+    ...(services.fieldFood === undefined ? {} : { fieldFood: services.fieldFood }),
     ...(services.flights === undefined
       ? {}
       : {
@@ -700,6 +709,21 @@ export async function createHttpServer(services: HttpServerServices) {
     const body = SurpriseInput.safeParse(request.body);
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
     return api.surprise(body.data);
+  });
+  app.post(ApiPath.fieldFood, async (request, reply) => {
+    const body = FieldFoodInput.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    if (services.fieldFood === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    try {
+      return await api.fieldFood({
+        ...body.data,
+        language: body.data.language ?? services.uiLanguage(),
+      });
+    } catch (error) {
+      services.logger.warn({ err: error }, 'Overpass lookup failed');
+      return reply.code(HttpStatus.badGateway).send({ error: 'OpenStreetMap lookup failed' });
+    }
   });
   app.post(ApiPath.generatorHamburger, async (request, reply): Promise<GeneratorResult> => {
     const body = HamburgerInput.safeParse(request.body);

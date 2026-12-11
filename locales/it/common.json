@@ -2203,5 +2203,21 @@
     "pilotSince": "PILOTA · IN VOLO DAL {{date}}",
     "hours": "ore in volo",
     "longest": "Il più lungo: {{from}} → {{to}}, {{distance}} NM"
+  },
+  "food": {
+    "look": "Cerca dove mangiare ai campi",
+    "looking": "Ricerca… (fino a mezzo minuto per campo)",
+    "failed": "OpenStreetMap non ha risposto. Riprova tra un minuto.",
+    "hint": "Ristoranti e bar entro 2 km da ogni campo, da OpenStreetMap (© contributori di OpenStreetMap, ODbL). Gli orari non sono verificati: telefona prima.",
+    "none": "OpenStreetMap non conosce posti dove mangiare entro 2 km.",
+    "title": "Mangiare:",
+    "meters": "{{meters}} m",
+    "kilometers": "{{kilometers}} km",
+    "kindRestaurant": "ristorante",
+    "kindCafe": "bar",
+    "kindFastFood": "fast food",
+    "kindPub": "pub",
+    "kindBiergarten": "birreria all'aperto",
+    "kindFoodCourt": "area ristoro"
   }
 }
