@@ -12,6 +12,11 @@ section becomes the notes of the GitHub release.
   kept for the booklet and the companion: a quota per 20 km of the leg
   (4 to 12 at Normal, 2 to 6 at Fewer, 6 to 24 at More), and each 20 km
   gets its best known sight first, so a quiet stretch shows something too.
+- IVAO flight plan for a tour leg: a link beside the leg's actions opens
+  IVAO's flight plan form filled in (rules, aircraft type, airports,
+  off-block time, speed, level, route, time en route, alternates,
+  remarks; a strip without an ICAO code as ZZZZ), which the pilot files
+  after signing in; MCP `ivao_flight_plan`. Not affiliated with IVAO.
 - Cycling race tours flag a climb higher than the aircraft class goes
   without oxygen (the pass plus 1,000 ft above 12,500 ft, 10,000 ft for
   a microlight), in the preview and in the stage's booklet text.

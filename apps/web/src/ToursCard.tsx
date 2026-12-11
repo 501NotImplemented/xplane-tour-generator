@@ -23,6 +23,8 @@ import {
   type RecorderStatus,
   EventTiming,
   eventTiming,
+  ivaoFlightPlan,
+  ivaoFlightPlanLink,
   type Tour,
   type TourEdit,
   type TourOrigin,
@@ -1177,6 +1179,7 @@ function TourEditor({
                     >
                       {t(CommonKey.lnmOpenLeg)}
                     </button>
+                    <IvaoLink tour={tour} index={index} />
                     {canStartFlights && (
                       <>
                         {' '}
@@ -1784,5 +1787,28 @@ function TourNavigation({
         </span>
       )}
     </nav>
+  );
+}
+
+/**
+ * IVAO's flight plan form, filled in with the leg: the pilot signs in
+ * there and files it (plan, section 22).
+ */
+function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number }) {
+  const { t } = useTranslation();
+  const plan = ivaoFlightPlan(tour, index);
+  if (plan === undefined) return null;
+  return (
+    <>
+      {' '}
+      <a
+        href={ivaoFlightPlanLink(plan)}
+        target="_blank"
+        rel="noreferrer"
+        title={t(CommonKey.legsIvaoHint)}
+      >
+        {t(CommonKey.legsIvao)}
+      </a>
+    </>
   );
 }

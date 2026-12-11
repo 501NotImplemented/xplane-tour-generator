@@ -798,7 +798,9 @@
       "transparent": "unmarked",
       "unknown": "unknown surface"
     },
-    "spoke": "Spoke {{number}}"
+    "spoke": "Spoke {{number}}",
+    "ivao": "IVAO flight plan",
+    "ivaoHint": "Opens IVAO's flight plan form filled in with this leg. Sign in there, add your equipment, endurance and persons on board, and file it yourself."
   },
   "rules": {
     "title": "Tour rules",
