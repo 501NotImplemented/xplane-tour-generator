@@ -59,8 +59,9 @@ import {
   setOffRoute,
   setReplayPoint,
 } from './flight-track-layers';
-import { addLegMarkLayers, setLegMarks } from './leg-mark-layers';
-import { useLegMarks } from './leg-marks';
+import { addLegMarkLayers, LegMarkLayerId, setLegMarks } from './leg-mark-layers';
+import { legSightOf, sightWaypointsOf, useLegMarks } from './leg-marks';
+import { sightPopupElement } from './sight-popup';
 import type { DrawnRoute } from './route-layers';
 import { measureFrameRate } from './frame-rate';
 import { addAreaLayers, setAreas } from './area-layers';
@@ -203,7 +204,24 @@ export default function AirportMap({
       const ident = event.features?.[0]?.properties[AirportProperty.ident];
       if (typeof ident === 'string') onSelectRef.current(ident);
     });
-    for (const layer of [LayerId.clusters, LayerId.airports]) {
+    // A sight of an opened leg: its name, and on a saved tour "+ mandatory waypoint".
+    map.on('click', LegMarkLayerId.sights, (event: MapLayerMouseEvent) => {
+      if (drawingRef.current?.active === true) return;
+      const feature = event.features?.[0];
+      const id = String(feature?.properties.id);
+      const sight = legSightOf(id);
+      if (sight === undefined || feature?.geometry.type !== 'Point') return;
+      popupRef.current?.remove();
+      const popup = new maplibregl.Popup({ offset: MapView.selectedRadius }).setLngLat([
+        sight.longitude,
+        sight.latitude,
+      ]);
+      popup.setDOMContent(
+        sightPopupElement(sight, sightWaypointsOf(id), tRef.current, () => popup.remove()),
+      );
+      popupRef.current = popup.addTo(map);
+    });
+    for (const layer of [LayerId.clusters, LayerId.airports, LegMarkLayerId.sights]) {
       const drawingCursor = () => (drawingRef.current?.active === true ? 'crosshair' : '');
       map.on('mouseenter', layer, () => {
         map.getCanvas().style.cursor = drawingCursor() || 'pointer';

@@ -31,17 +31,13 @@ import {
   sightKind,
 } from './sight-view';
 import { NoMarks, setLegMarks } from './map/leg-marks';
+import type { SightWaypointAction } from './sight-waypoint';
+
+export type { SightWaypointAction } from './sight-waypoint';
 
 const OpenAipSite = 'https://www.openaip.net';
 
 export type Loading<T> = T | 'loading' | 'failed';
-
-/** Making a sight a mandatory waypoint of its leg, where the leg can be changed. */
-export interface SightWaypointAction {
-  readonly isWaypoint: (sight: Sight) => boolean;
-  readonly toggle: (sight: Sight) => void;
-  readonly busy?: boolean;
-}
 
 export function SightList({
   sights,
@@ -253,10 +249,11 @@ export function LegSights({
   useEffect(() => {
     setLegMarks(mapKey, {
       sights: loaded(sights) ?? NoMarks.sights,
+      ...(waypoint === undefined ? {} : { waypoint: { leg: `${from}–${to}`, action: waypoint } }),
       points: loaded(points)?.points ?? NoMarks.points,
       airspaces: loaded(airspaces)?.airspaces ?? NoMarks.airspaces,
     });
-  }, [mapKey, sights, points, airspaces]);
+  }, [mapKey, sights, points, airspaces, waypoint, from, to]);
   useEffect(() => () => setLegMarks(mapKey, undefined), [mapKey]);
 
   return (
