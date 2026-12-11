@@ -565,7 +565,9 @@ export function defaultTourName(
   const countries = routeCountries(candidate, language);
   const name =
     countries === undefined ? route : t(CommonKey.generatorNameInCountry, { countries, route });
-  return name.slice(0, TourLimit.maxNameLength);
+  // "loop from Innsbruck" opens a name: "Loop from Innsbruck".
+  const opened = name.charAt(0).toLocaleUpperCase(language) + name.slice(1);
+  return opened.slice(0, TourLimit.maxNameLength);
 }
 
 /**

@@ -42,6 +42,7 @@ import {
   type RouteCandidate,
 } from './generator-types';
 import { buildRoute, routeContext, type RouteContext } from './route-builder';
+import { untangle } from './untangle';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 
 const Half = 0.5;
@@ -277,7 +278,12 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
     flown: 0,
     towardEnd: destination !== undefined,
   });
-  return segment === undefined ? undefined : [departure, ...segment.airports];
+  if (segment === undefined) return undefined;
+  // A walk may cross itself; the shorter order of the same stops does not.
+  return untangle(
+    [departure, ...segment.airports],
+    (leg) => leg >= plan.legMin && leg <= plan.legMax,
+  );
 }
 
 /**
