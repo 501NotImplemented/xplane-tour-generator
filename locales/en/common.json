@@ -567,7 +567,8 @@
     "ruleLowPass": "Low pass",
     "ruleCustoms": "Customs at the border",
     "ruleIfrRoute": "IFR route points",
-    "ruleIfrLevel": "IFR cruise level"
+    "ruleIfrLevel": "IFR cruise level",
+    "replayProfile": "Altitude over the flight, coloured as the track on the map; click or drag to move the replay"
   },
   "airlines": {
     "title": "Airline routes",
@@ -952,7 +953,37 @@
       "island": "island",
       "national-park": "national park"
     },
-    "lookingUp": "Asking Wikidata… The first lookup of a leg can take up to a minute; then it is kept."
+    "lookingUp": "Asking Wikidata… The first lookup of a leg can take up to a minute; then it is kept.",
+    "stars_one": "{{count}} star: {{sitelinks}} Wikipedias write about it",
+    "stars_other": "{{count}} stars: {{sitelinks}} Wikipedias write about it",
+    "look": {
+      "castle": "walls and towers, often on a hill or by water",
+      "palace": "a large building with a formal park or courtyard",
+      "fortress": "star-shaped or ringed walls and earthworks",
+      "ruins": "broken walls, often on a height among trees",
+      "cathedral": "the tallest roof and spire of the town",
+      "monastery": "a walled group of churches with domes or spires",
+      "monument": "a statue or column on an open square or a hill",
+      "tower": "a slender tower above everything around",
+      "lighthouse": "a tower on the shore or a headland, often striped",
+      "bridge": "a long span across a river or a bay",
+      "dam": "a straight wall across a valley, a lake behind it",
+      "power-plant": "cooling towers or tall chimneys, often with plumes",
+      "lake": "open water, shaped as on the map",
+      "reservoir": "a lake with a straight dam at one end",
+      "waterfall": "white water in a gorge or below a cliff",
+      "mountain": "the highest summit around",
+      "volcano": "a cone, often bare at the top",
+      "island": "land standing out of the water",
+      "national-park": "wide forest, hills or wetland without towns"
+    },
+    "measure": {
+      "elevation": "summit {{value}} m ({{feet}} ft)",
+      "height": "{{value}} m ({{feet}} ft) high",
+      "lengthM": "{{value}} m long",
+      "lengthKm": "{{value}} km long",
+      "area": "{{value}} km²"
+    }
   },
   "vrp": {
     "title": "VFR reporting points",
@@ -1342,14 +1373,20 @@
       "code": "Pairing code: {{code}} (until {{time}})",
       "newCode": "New code",
       "devices": "Paired devices: {{count}}",
-      "forget": "Forget all devices"
+      "forget": "Forget all devices",
+      "qr": "QR code to open {{url}} on a tablet",
+      "qrHint": "Point the tablet or phone camera at the code: it opens the page and pairs while the code above is valid."
     },
     "rules": "Rules so far",
     "rulePassing": "passing",
     "ruleBroken": "broken",
     "ruleAfterLanding": "checked after landing",
     "ruleShown": "shown only",
-    "newBadges": "New badges from the last flight"
+    "newBadges": "New badges from the last flight",
+    "sights": "Sights nearby",
+    "clock": "{{clock}} o'clock",
+    "below": "below you",
+    "groundAhead": "Highest ground ahead: {{feet}} ft in {{distance}} NM"
   },
   "weather": {
     "check": "Check the weather",
@@ -1622,7 +1659,8 @@
     "filterXplane": "Logbooks",
     "empty": "No flights yet. Fly with the plugin connected and the recording starts by itself.",
     "sourceLnm": "Little Navmap",
-    "badges": "Badges"
+    "badges": "Badges",
+    "landingStars": "Landing: {{stars}} of {{max}} stars (sink rate, G, bounces)"
   },
   "ready": {
     "title": "Getting ready",
@@ -2079,5 +2117,26 @@
     "stages_other": "Stages: {{count}} of {{total}}",
     "summary_one": "{{count}} stage leg and {{transfers}} positioning legs, {{nm}} NM.",
     "summary_other": "{{count}} stage legs and {{transfers}} positioning legs, {{nm}} NM."
+  },
+  "terrain": {
+    "title": "Ground along the leg",
+    "highest": "Highest ground {{feet}} ft, {{distance}} NM from {{from}}",
+    "planned": "planned {{feet}} ft",
+    "low": "The planned altitude is less than 1,000 ft above the highest ground on the way.",
+    "source": "Heights:",
+    "failed": "The ground along the leg could not be loaded."
+  },
+  "share": {
+    "title": "Share as an image",
+    "kicker": "FLIGHT · {{date}}",
+    "distance": "NM",
+    "airTime": "in the air",
+    "highest": "highest, ft",
+    "landing": "landing",
+    "profile": "Altitude {{low}}–{{high}} ft",
+    "save": "Save the image",
+    "copy": "Copy the image",
+    "copied": "Copied: paste it into a chat or a post.",
+    "copyFailed": "Could not copy; save the image instead."
   }
 }

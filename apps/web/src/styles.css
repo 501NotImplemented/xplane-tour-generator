@@ -2393,6 +2393,108 @@ button.dragging {
   flex: none;
 }
 
+.flight-share {
+  margin: 8px 0;
+}
+
+.flight-card-image {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  margin-top: 6px;
+  border-radius: 8px;
+}
+
+.route-strip svg {
+  display: block;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(#e8f1f8, #f6f9fb);
+  border-radius: 4px;
+}
+
+.route-strip-ground {
+  fill: #a98c64;
+}
+
+.route-strip-planned {
+  stroke: #c2187a;
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+}
+
+.route-strip-planned.low {
+  stroke: #d62828;
+}
+
+.route-strip-sight {
+  stroke: #c99a2e;
+  stroke-width: 3;
+}
+
+.route-strip-ends {
+  display: flex;
+  justify-content: space-between;
+  margin: 2px 0;
+}
+
+.altitude-profile {
+  margin: 6px 0;
+}
+
+.altitude-profile svg {
+  display: block;
+  width: 100%;
+  height: 72px;
+  cursor: ew-resize;
+  touch-action: none;
+  background: rgba(127, 127, 127, 0.08);
+  border-radius: 4px;
+}
+
+.altitude-profile-gap {
+  fill: rgba(127, 127, 127, 0.25);
+}
+
+.altitude-profile-now {
+  stroke: #1f2933;
+  stroke-width: 2;
+}
+
+.altitude-profile figcaption {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+
+.companion-qrs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.companion-qrs figure {
+  margin: 0;
+  text-align: center;
+}
+
+.companion-qrs > p {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.landing-stars {
+  color: #c99a2e;
+  white-space: nowrap;
+}
+
+.sight-stars {
+  color: #c99a2e;
+  letter-spacing: -0.05em;
+}
+
 .flight-badges {
   display: flex;
   flex-wrap: wrap;

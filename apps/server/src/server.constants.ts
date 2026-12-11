@@ -40,6 +40,7 @@ export const FileName = {
   ourAirportsDownload: 'ourairports',
   /** Sights found along legs (Wikidata), one file per leg and language. */
   sights: 'sights',
+  terrain: 'terrain',
   /** openAIP reporting points, one file per country. */
   reportingPoints: 'reporting-points',
   airspaces: 'airspaces',

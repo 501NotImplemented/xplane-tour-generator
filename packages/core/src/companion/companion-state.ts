@@ -6,6 +6,8 @@
  * server already knows, so the page and (later) the X-Plane window show
  * the same.
  */
+import type { SightAround } from '../sights/sights-around';
+import type { CompanionStrip } from '../terrain/route-strip';
 import type { AirportDetail } from '../airports/airport';
 import type { MetarReport } from '../airports/metar-report';
 import { checklist, type ChecklistLine } from '../booklet/booklet-model';
@@ -83,6 +85,10 @@ export interface CompanionState {
   /** The current leg's rules checked on the flight so far; empty when no flight. */
   readonly liveRules: readonly LiveRule[];
   readonly checklist: readonly ChecklistLine[];
+  /** The current leg's sights near the aircraft, the nearest first; absent or empty: none. */
+  readonly sights?: readonly SightAround[];
+  /** The ground under the current leg with the aircraft on it; absent: not known. */
+  readonly strip?: CompanionStrip;
   /** Badges the flight that just ended earned (for an hour after it); absent or empty: none. */
   readonly newBadges?: readonly CompanionBadge[];
   readonly at: string;

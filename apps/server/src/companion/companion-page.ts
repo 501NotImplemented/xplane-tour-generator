@@ -22,6 +22,12 @@ h1{font-size:20px;margin:0 0 8px}h2{font-size:17px;margin:18px 0 6px;color:#9fb3
 .card{background:#1a2128;border-radius:10px;padding:12px 14px;margin:10px 0}
 .big{font-size:28px;font-weight:700;letter-spacing:.5px}
 .muted{color:#8a97a5}.warn{color:#f2b84b}.ok{color:#5fd38d}
+.sight{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:4px 0}
+.sight .arrow{display:inline-block;width:1.2em;text-align:center;color:#7cc4ff}
+.sight .name{font-weight:600}
+.sight .look{flex-basis:100%;font-size:15px}
+.strip{display:block;width:100%;height:90px;background:#16202a;border-radius:6px}
+.ends{display:flex;justify-content:space-between}
 table{border-collapse:collapse;width:100%}td{padding:3px 6px;border-bottom:1px solid #26303a}
 code,.mono{font-family:ui-monospace,Consolas,monospace}
 input,button{font-size:20px;padding:8px 12px;border-radius:8px;border:1px solid #3a4652;background:#0c1014;color:#e8ecf0}
@@ -69,6 +75,13 @@ const CompanionScript = `'use strict';
     var d = new Date(iso);
     return ('0' + d.getUTCHours()).slice(-2) + ':' + ('0' + d.getUTCMinutes()).slice(-2) + 'Z';
   }
+  function pairWith(code) {
+    fetch('/pair', { method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ code: code }) })
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function (body) { localStorage.setItem(TokenKey, body.token); poll(); })
+      .catch(function () { pairForm(S['companion.wrongCode']); });
+  }
   function pairForm(message) {
     clear();
     add(app, el('h1', S['companion.title']));
@@ -82,11 +95,7 @@ const CompanionScript = `'use strict';
     if (message) add(app, el('p', message, 'warn'));
     form.addEventListener('submit', function (event) {
       event.preventDefault();
-      fetch('/pair', { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ code: input.value }) })
-        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
-        .then(function (body) { localStorage.setItem(TokenKey, body.token); poll(); })
-        .catch(function () { pairForm(S['companion.wrongCode']); });
+      pairWith(input.value);
     });
   }
   function airport(parent, a, title) {
@@ -122,6 +131,57 @@ const CompanionScript = `'use strict';
       }).join(' · ')));
     }
   }
+  var SvgNs = 'http://www.w3.org/2000/svg';
+  function svg(parent, name, attrs) {
+    var node = document.createElementNS(SvgNs, name);
+    Object.keys(attrs).forEach(function (key) { node.setAttribute(key, attrs[key]); });
+    parent.appendChild(node);
+    return node;
+  }
+  // The ground under the leg, the aircraft on it, the highest ground ahead.
+  function strip(state) {
+    var s = state.strip;
+    if (!s || s.distanceNm <= 0) return;
+    var card = add(app, el('div', null, 'card'));
+    var top = Math.max(2000, s.highest.elevationFeet, s.aircraft ? s.aircraft.altitudeFeet : 0) * 1.2;
+    var x = function (nm) { return (nm / s.distanceNm) * 1000; };
+    var y = function (ft) { return 100 - (ft / top) * 100; };
+    var d = 'M0 100' + s.samples.map(function (p) {
+      return 'L' + Math.round(x(p.alongNm)) + ' ' + Math.round(y(p.elevationFeet));
+    }).join('') + 'L1000 100Z';
+    var chart = svg(card, 'svg', { viewBox: '0 0 1000 100', preserveAspectRatio: 'none', 'class': 'strip' });
+    svg(chart, 'path', { d: d, fill: '#8a6f4d' });
+    if (s.aircraft) {
+      svg(chart, 'line', { x1: x(s.aircraft.alongNm), x2: x(s.aircraft.alongNm), y1: 0, y2: 100,
+        stroke: '#7cc4ff', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke' });
+      svg(chart, 'line', { x1: 0, x2: 1000, y1: y(s.aircraft.altitudeFeet), y2: y(s.aircraft.altitudeFeet),
+        stroke: '#7cc4ff', 'stroke-dasharray': '6 4', 'vector-effect': 'non-scaling-stroke' });
+    }
+    var ends = add(card, el('div', null, 'muted ends'));
+    add(ends, el('span', state.current.from.ident));
+    add(ends, el('span', state.current.to.ident));
+    if (s.aircraft && s.highestAhead) {
+      add(card, el('div', S['companion.groundAhead']
+        .replace('{{feet}}', String(s.highestAhead.elevationFeet))
+        .replace('{{distance}}', String(Math.round(s.highestAhead.alongNm - s.aircraft.alongNm))), 'muted'));
+    }
+  }
+  function sights(state) {
+    if (!state.sights || state.sights.length === 0) return;
+    add(app, el('h2', S['companion.sights']));
+    var card = add(app, el('div', null, 'card'));
+    state.sights.forEach(function (s) {
+      var row = add(card, el('div', null, s.over ? 'ok sight' : 'sight'));
+      // The arrow points where to look, from the nose.
+      var arrow = add(row, el('span', '▲', 'arrow'));
+      arrow.style.transform = 'rotate(' + s.relativeBearing + 'deg)';
+      add(row, el('span', (s.stars > 0 ? '★★★'.slice(0, s.stars) + ' ' : '') + s.name, 'name'));
+      add(row, el('span', s.over ? S['companion.below']
+        : S['companion.clock'].replace('{{clock}}', String(s.clock)) + ' · ' + s.distanceNm + ' NM'
+          + (s.minutes === null ? '' : ' · ' + s.minutes + ' min'), 'muted'));
+      if (s.look) add(row, el('span', s.look, 'muted look'));
+    });
+  }
   function badges(state) {
     if (!state.newBadges || state.newBadges.length === 0) return;
     add(app, el('h2', S['companion.newBadges']));
@@ -147,6 +207,8 @@ const CompanionScript = `'use strict';
     badges(state);
     if (state.current === null) add(app, el('p', S['companion.allDone'], 'ok'));
     else leg(S['companion.current'], state.current);
+    strip(state);
+    sights(state);
     if (state.liveRules.length > 0) {
       add(app, el('h2', S['companion.rules']));
       var rules = add(app, el('div', null, 'card'));
@@ -190,6 +252,12 @@ const CompanionScript = `'use strict';
         add(app, el('p', S['companion.offline'], 'warn'));
         timer = setTimeout(poll, PollMs);
       });
+  }
+  // The app's QR code carries the pairing code after #: pair with it, then drop it from the address.
+  var fromQr = /[#&]code=([0-9]+)/.exec(location.hash);
+  if (fromQr) {
+    history.replaceState(null, '', location.pathname);
+    if (!localStorage.getItem(TokenKey)) { pairWith(fromQr[1]); return; }
   }
   poll();
 })();

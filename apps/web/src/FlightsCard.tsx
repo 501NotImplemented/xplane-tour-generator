@@ -17,12 +17,14 @@ import {
   type ReplayPoint,
   type TrackSegment,
   badgesOfFlight,
+  LandingStarRange,
   type BadgeState,
 } from '@xtour/core';
 import { api } from './api-client';
 import { BadgeMedal } from './BadgesCard';
 import { FlightFidelity } from './FlightFidelity';
 import { FlightReplay } from './FlightReplay';
+import { FlightShare } from './share/FlightCardImage';
 import { flightLegText, flightText, ruleText } from './flight-view';
 import { logbookTotals } from './logbook-totals';
 import {
@@ -210,6 +212,9 @@ function RecordedFlight({
       >
         {flightText(flight, t)}
       </button>
+      {flight.landingStars !== undefined && flight.landingStars !== null && (
+        <LandingStarsMark stars={flight.landingStars} />
+      )}
       {row.entry?.tailNumber !== undefined && row.entry.tailNumber !== '' && (
         <span className="muted"> · {row.entry.tailNumber}</span>
       )}
@@ -235,6 +240,9 @@ function RecordedFlight({
       )}
       {open !== undefined && <FlightReplay flight={open} onPoint={onReplay} />}
       {open !== undefined && <FlightFidelity flight={open} onOffRoute={onOffRoute} />}
+      {open !== undefined && open.track.length > 1 && (
+        <FlightShare flight={open} summary={flight} badges={badges} />
+      )}
       {open?.validation !== undefined && open.validation !== null && (
         <ul className="rules">
           {open.validation.rules.map((rule) => (
@@ -273,5 +281,21 @@ function Total({ label, value }: { readonly label: string; readonly value: strin
       <dt className="muted">{label}</dt>
       <dd className="figure">{value}</dd>
     </div>
+  );
+}
+
+const FilledStar = '★';
+const EmptyStar = '☆';
+
+/** The last landing's stars, 1 to 5, from the sink rate, G and bounces. */
+function LandingStarsMark({ stars }: { readonly stars: number }) {
+  const { t } = useTranslation();
+  const label = t(CommonKey.logbookLandingStars, { stars, max: LandingStarRange.max });
+  return (
+    <span className="landing-stars" title={label} aria-label={label}>
+      {' '}
+      {FilledStar.repeat(stars)}
+      {EmptyStar.repeat(LandingStarRange.max - stars)}
+    </span>
   );
 }

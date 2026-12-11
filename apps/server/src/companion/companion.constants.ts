@@ -28,6 +28,34 @@ export const CompanionKeys = [
   'companion.ruleAfterLanding',
   'companion.ruleShown',
   'companion.newBadges',
+  'companion.sights',
+  'companion.clock',
+  'companion.below',
+  'companion.groundAhead',
+  'sights.look.castle',
+  'sights.look.palace',
+  'sights.look.fortress',
+  'sights.look.ruins',
+  'sights.look.cathedral',
+  'sights.look.monastery',
+  'sights.look.monument',
+  'sights.look.tower',
+  'sights.look.lighthouse',
+  'sights.look.bridge',
+  'sights.look.dam',
+  'sights.look.power-plant',
+  'sights.look.lake',
+  'sights.look.reservoir',
+  'sights.look.waterfall',
+  'sights.look.mountain',
+  'sights.look.volcano',
+  'sights.look.island',
+  'sights.look.national-park',
+  'sights.measure.elevation',
+  'sights.measure.height',
+  'sights.measure.lengthM',
+  'sights.measure.lengthKm',
+  'sights.measure.area',
   'flights.ruleDeparture',
   'flights.ruleDestination',
   'flights.ruleFullStop',
@@ -54,3 +82,10 @@ export const CompanionKeys = [
   'flights.ruleIfrLevel',
 ] as const;
 export type CompanionKey = (typeof CompanionKeys)[number];
+
+/**
+ * The ground ahead on the companion: a warning when the aircraft clears
+ * it by less than `clearanceFeet`, once it is `airborneFeet` over the
+ * ground under it (not while it waits on the ramp).
+ */
+export const GroundAhead = { clearanceFeet: 1000, airborneFeet: 500 } as const;

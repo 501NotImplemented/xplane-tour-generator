@@ -22,6 +22,12 @@ import {
   badgesOfFlight,
   type CompanionBadge,
   type CompanionState,
+  sightsAround,
+  companionStrip,
+  sightLookText,
+  coursePosition,
+  type RouteStrip,
+  type Sight,
   type RecorderStatus,
   type MetarReport,
   Application,
@@ -60,6 +66,8 @@ import {
   folderSightStore,
   httpFetchWithKey,
   legSightsLookup,
+  routeTerrainLookup,
+  folderTerrainStore,
   reportingPointsLookup,
   WikimediaUserAgent,
   findWikimediaPicture,
@@ -134,6 +142,7 @@ import {
   writePluginConnectionFile,
   type InstallationLookup,
 } from './xplane/xplane-integration';
+import { latestLookup } from './companion/latest-lookup';
 
 /** How long the companion keeps the destination's METAR before asking again. */
 const CompanionMetarMinutes = 5;
@@ -394,6 +403,49 @@ async function main(): Promise<void> {
       : undefined;
 
   const areaOutlines = new AreaOutlines(assets.areas);
+  const legSights = legSightsLookup({
+    fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),
+    store: folderSightStore(path.join(directories.data, FileName.sights)),
+  });
+  const legTerrain = routeTerrainLookup({
+    fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent)),
+    store: folderTerrainStore(path.join(directories.data, FileName.terrain)),
+  });
+  // The current leg's sights and ground for the companion: looked up once per leg, never waited for.
+  const companionSights = latestLookup<readonly Sight[]>([]);
+  const companionTerrain = latestLookup<RouteStrip | null>(null);
+  const companionLegExtras = (
+    leg: CompanionState['current'],
+  ): Pick<CompanionState, 'sights' | 'strip'> => {
+    const position = flightService.position();
+    if (leg === null || position === undefined) return {};
+    const from = airports.airport(leg.from.ident);
+    const to = airports.airport(leg.to.ident);
+    if (from === undefined || to === undefined) return {};
+    const language = settings.ui.language;
+    const ends = `${leg.from.ident}>${leg.to.ident}`;
+    const sights = companionSights(`${ends}:${language}`, () => legSights({ from, to }, language));
+    const strip = companionTerrain(ends, () =>
+      legTerrain({
+        from: { ident: from.ident, latitude: from.latitude, longitude: from.longitude },
+        to: { ident: to.ident, latitude: to.latitude, longitude: to.longitude },
+      }),
+    );
+    const aircraft =
+      position.altitudeFeet === undefined
+        ? null
+        : {
+            alongNm: coursePosition(from, to, position).alongNm,
+            altitudeFeet: position.altitudeFeet,
+          };
+    return {
+      sights: sightsAround(sights ?? [], position).map((sight) => ({
+        ...sight,
+        look: sightLookText(sight, companionText, language),
+      })),
+      ...(strip === undefined || strip === null ? {} : { strip: companionStrip(strip, aircraft) }),
+    };
+  };
   const metars = metarLookup(fetchJson);
 
   // The second-screen companion: its own listener on the home network,
@@ -440,6 +492,7 @@ async function main(): Promise<void> {
   const companionNow = async (): Promise<CompanionState> => {
     const status = flightService.status();
     const newBadges = await lastFlightBadges(status.lastFlight);
+    const extrasOf = (view: CompanionState) => companionLegExtras(view.current);
     const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
     const airport = (ident: string) => airports.airport(ident);
     const view = companionState({
@@ -452,7 +505,8 @@ async function main(): Promise<void> {
     });
     const destination = view.current?.to.ident;
     const known = destination === undefined ? undefined : airports.airport(destination);
-    if (known === undefined || destination === undefined) return { ...view, newBadges };
+    if (known === undefined || destination === undefined)
+      return { ...view, newBadges, ...extrasOf(view) };
     const fresh =
       companionMetar?.ident === destination &&
       Date.now() - companionMetar.at < CompanionMetarMinutes * MillisecondsPerMinute;
@@ -464,7 +518,7 @@ async function main(): Promise<void> {
         report: reports?.[destination] ?? null,
       };
     }
-    return { ...view, metar: companionMetar?.report ?? null, newBadges };
+    return { ...view, metar: companionMetar?.report ?? null, newBadges, ...extrasOf(view) };
   };
   const companionText = (key: string): string =>
     locales.translate(settings.ui.language, I18nNamespace.common, key);
@@ -556,10 +610,8 @@ async function main(): Promise<void> {
     metars,
     tafs: tafLookup(fetchJson),
     companion,
-    legSights: legSightsLookup({
-      fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),
-      store: folderSightStore(path.join(directories.data, FileName.sights)),
-    }),
+    legSights,
+    legTerrain,
     legReportingPoints: reportingPointsLookup({
       apiKey: () => settings.sources.openAipApiKey,
       fetchWithKey: httpFetchWithKey(WikimediaUserAgent),

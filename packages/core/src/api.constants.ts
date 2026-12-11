@@ -48,6 +48,7 @@ export const ApiPath = {
   /** GET ?idents=: the airports' TAFs (or the nearest station's), for the weather check. */
   taf: '/api/taf',
   legSights: '/api/legs/sights',
+  legTerrain: '/api/legs/terrain',
   legReportingPoints: '/api/legs/reporting-points',
   legAirspaces: '/api/legs/airspaces',
   airportDatabase: '/api/airport-database',

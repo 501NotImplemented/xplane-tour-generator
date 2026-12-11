@@ -7,6 +7,8 @@ import {
   LiveRuleState,
   type CompanionBadge,
   type CompanionLeg,
+  type SightAround,
+  type CompanionStrip,
   type CompanionState,
   type LiveRule,
 } from '@xtour/core';
@@ -16,7 +18,7 @@ import {
   MaxCompanionLines,
   type CompanionMessage,
 } from '@xtour/xplane';
-import type { CompanionKey } from './companion.constants';
+import { GroundAhead, type CompanionKey } from './companion.constants';
 
 type Line = CompanionMessage['lines'][number];
 const Degrees = '°';
@@ -96,6 +98,53 @@ function legLines(t: (key: CompanionKey) => string, title: string, leg: Companio
   return lines;
 }
 
+const StarText = '*';
+
+/** "** Wawel Castle · 2 o'clock · 4.2 NM · 3 min": a sight near the aircraft. */
+export function sightLine(t: (key: CompanionKey) => string, sight: SightAround): string {
+  const stars = sight.stars === 0 ? '' : `${StarText.repeat(sight.stars)} `;
+  if (sight.over) return `${stars}${sight.name} · ${t('companion.below')}`;
+  const clock = t('companion.clock').replace('{{clock}}', String(sight.clock));
+  const minutes = sight.minutes === null ? '' : ` · ${sight.minutes} min`;
+  return `${stars}${sight.name} · ${clock} · ${sight.distanceNm} NM${minutes}`;
+}
+
+function sightLines(t: (key: CompanionKey) => string, sights: readonly SightAround[]): Line[] {
+  if (sights.length === 0) return [];
+  // How to tell it: only for the first one ahead or below, the window is small.
+  const next = sights.find((sight) => sight.over || sight.minutes !== null);
+  return [
+    { text: t('companion.sights'), style: CompanionLineStyle.heading },
+    ...sights.flatMap((sight): Line[] => [
+      { text: sightLine(t, sight), style: sight.over ? 'ok' : 'text' },
+      ...(sight === next && sight.look !== undefined
+        ? [{ text: `  ${sight.look}`, style: CompanionLineStyle.muted }]
+        : []),
+    ]),
+  ];
+}
+
+/** "Highest ground ahead: 3,000 ft in 4 NM", a warning when the aircraft clears it by little. */
+export function groundAheadLines(
+  t: (key: CompanionKey) => string,
+  strip: CompanionStrip | undefined,
+): Line[] {
+  const aircraft = strip?.aircraft ?? null;
+  const ahead = strip?.highestAhead ?? null;
+  if (strip === undefined || aircraft === null || ahead === null) return [];
+  const under = strip.samples.reduce((near, sample) =>
+    Math.abs(sample.alongNm - aircraft.alongNm) < Math.abs(near.alongNm - aircraft.alongNm)
+      ? sample
+      : near,
+  );
+  const airborne = aircraft.altitudeFeet > under.elevationFeet + GroundAhead.airborneFeet;
+  const low = airborne && aircraft.altitudeFeet < ahead.elevationFeet + GroundAhead.clearanceFeet;
+  const text = t('companion.groundAhead')
+    .replace('{{feet}}', String(ahead.elevationFeet))
+    .replace('{{distance}}', String(Math.round(ahead.alongNm - aircraft.alongNm)));
+  return [{ text, style: low ? 'warn' : 'muted' }];
+}
+
 /** "Greaser", "Crosswind Cowboy 2/3": a badge the last flight earned. */
 export function badgeLine(badge: CompanionBadge): string {
   return badge.levels > 1 ? `${badge.name} ${badge.level}/${badge.levels}` : badge.name;
@@ -138,6 +187,8 @@ export function companionLines(
   lines.push(...badgeLines(t, state.newBadges ?? []));
   if (state.current === null) lines.push({ text: t('companion.allDone'), style: 'ok' });
   else lines.push(...legLines(t, t('companion.current'), state.current));
+  lines.push(...sightLines(t, state.sights ?? []));
+  lines.push(...groundAheadLines(t, state.strip));
   lines.push(...ruleLines(t, state.liveRules));
   lines.push({ text: t('companion.weather'), style: 'heading' });
   lines.push({

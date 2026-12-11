@@ -106,12 +106,28 @@ export const LegMarkStyle = {
 
 /** A recorded flight on the map (Phase 3). */
 export const TrackStyle = {
-  lineWidth: 2,
+  lineWidth: 3,
   brokenWidth: 7,
   offRouteWidth: 5,
   replayRadius: 7,
   replayStrokeWidth: 2,
+  /** The coloured track over a dark casing this much wider. */
+  casingWidth: 5,
+  /** The track in at most this many pieces, each coloured by its height. */
+  colourPieces: 400,
 } as const;
+
+/**
+ * The track's colour by height (plan, section 22, ideas from AiROGUIDE,
+ * item 7): 0 the flight's lowest, 1 its highest. The replay's altitude
+ * profile is filled with the same colours.
+ */
+export const AltitudeRamp = [
+  { level: 0, color: '#2a9d8f' },
+  { level: 0.35, color: '#8ab17d' },
+  { level: 0.7, color: '#e9c46a' },
+  { level: 1, color: '#e76f51' },
+] as const;
 
 /** A route candidate on the map (M3). */
 export const RouteStyle = {

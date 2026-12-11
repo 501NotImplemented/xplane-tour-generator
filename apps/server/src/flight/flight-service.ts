@@ -43,6 +43,9 @@ import {
   type RecorderStatus,
   type Tour,
   type XPlaneAircraft,
+  metersPerSecondToKnots,
+  metersToFeet,
+  type AircraftPosition,
 } from '@xtour/core';
 import { summarizeFlight, type FlightHistory, type FlightLibrary } from '@xtour/api';
 import { SimEventKind } from '@xtour/xplane';
@@ -56,6 +59,8 @@ const DistanceTenths = 10;
 const UserAircraftIndex = 0;
 /** Recorded flights that count for the visited airports. */
 const HistoryFlights = 500;
+/** A position older than this is not where the aircraft is, ms. */
+const PositionFreshMs = 10_000;
 /** Every recorded flight counts in the statistics (the library keeps them all). */
 const StatisticsFlights = 100_000;
 
@@ -136,6 +141,8 @@ export class FlightService {
   private queue: Promise<void> = Promise.resolve();
   /** When the UI last heard about the flight under way. */
   private lastProgressMs = 0;
+  /** The aircraft's last position from the simulator, and when. */
+  private lastPosition: { position: AircraftPosition; atMs: number } | undefined;
 
   constructor(private readonly options: FlightServiceOptions) {
     this.recorder = new FlightRecorder({
@@ -152,6 +159,14 @@ export class FlightService {
   }
 
   /** The flight so far, for the companion's live rule check; null when none. */
+  /** Where the aircraft is now; undefined when X-Plane has not said lately. */
+  position(): AircraftPosition | undefined {
+    const last = this.lastPosition;
+    if (last === undefined || this.options.now().getTime() - last.atMs > PositionFreshMs)
+      return undefined;
+    return last.position;
+  }
+
   snapshot(): FlightRecord | null {
     return this.recorder.snapshot(Date.now());
   }
@@ -182,9 +197,19 @@ export class FlightService {
   }
 
   telemetry(sample: FlightSampleWithFailures): void {
+    const atMs = this.options.now().getTime();
+    this.lastPosition = {
+      position: {
+        latitude: sample.latitude,
+        longitude: sample.longitude,
+        headingTrue: sample.trueHeadingDegrees,
+        groundSpeedKnots: metersPerSecondToKnots(sample.groundSpeedMetersPerSecond),
+        altitudeFeet: metersToFeet(sample.elevationMeters),
+      },
+      atMs,
+    };
     if (!this.enabled) return;
     const before = this.recorder.state;
-    const atMs = this.options.now().getTime();
     const finished = this.recorder.feed(sample, atMs);
     if (finished !== undefined) this.enqueue(finished);
     else if (

@@ -4,6 +4,43 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.7.0
+
+### Added
+
+- Sights nearby on the companion (the window in X-Plane and the tablet
+  page): in flight, the current leg's sights within 15 NM, the nearest
+  first, with how far, where on the clock ("2 o'clock"), minutes to
+  reach one ahead, "below you" when over it, and on the tablet an arrow
+  pointing where to look.
+- A recorded flight's landing gets 1 to 5 stars in the logbook: from the
+  sink rate at touchdown (60 fpm or softer for five; helicopters set
+  down softer), at most three after a hard G, a star off per bounce.
+- A QR code for the companion page in the settings: the tablet's camera
+  opens the page and pairs with the current code, no typing.
+- A recorded flight's track on the map is coloured by height, from teal
+  low to red high, and the replay has an altitude profile in the same
+  colours: the moment as a line, gaps shaded; click or drag it to move
+  the replay.
+- Route strip: the ground along an opened leg (and on each leg card of
+  the booklet) with the planned altitude, the leg's sights as ticks, the
+  highest ground named, and a warning when the planned altitude clears
+  it by less than 1,000 ft. On the companion the aircraft rides on the
+  strip, with "highest ground ahead". Heights from Open-Meteo
+  (Copernicus DEM), kept once looked up; legs up to 400 NM.
+- How to tell a sight from the air: a cue for its kind ("walls and
+  towers, often on a hill or by water") and the size that helps, from
+  Wikidata (a summit's elevation, a tower's height, a dam's length, a
+  lake's area), in the leg's sights, the booklet and on the companion.
+  Sights found earlier get their sizes when looked up again.
+- Share a recorded flight as an image: in the logbook, an opened flight
+  makes a 1600×900 card with the route, the day, the aircraft, distance,
+  air time, highest altitude, the landing's stars, the badges it earned,
+  the track in the colours of its height and the altitude profile; save
+  it as PNG or copy it to paste into a chat.
+- Sights have 1 to 3 stars for how well known they are (how many
+  Wikipedias write about them), in the leg's sights and the booklet.
+
 ## 0.6.0
 
 ### Added

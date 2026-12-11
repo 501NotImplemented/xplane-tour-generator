@@ -15,8 +15,11 @@ import {
   type LegAirspaces,
   type LegReportingPoints,
   type Sight,
+  sightLookText,
+  sightStars,
 } from '@xtour/core';
 import { api } from './api-client';
+import { RouteStrip } from './RouteStrip';
 import {
   airspaceAlong,
   airspaceKind,
@@ -41,7 +44,7 @@ export function SightList({
   distanceNm: number;
   heading: React.ReactNode;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   if (sights === null) return null;
   return (
     <section className="leg-sights">
@@ -58,10 +61,15 @@ export function SightList({
         <ul className="sights">
           {sights.map((sight) => (
             <li key={sight.id}>
+              <SightStarsMark sitelinks={sight.sitelinks} />
               <a href={sight.url} target="_blank" rel="noreferrer">
                 {sight.name}
               </a>
               <span className="muted"> ({sightKind(sight, t)})</span>
+              <br />
+              <span className="sight-look small muted">
+                {sightLookText(sight, (key) => t(key), i18n.language)}
+              </span>
             </li>
           ))}
         </ul>
@@ -172,10 +180,13 @@ export function LegSights({
   from,
   to,
   distanceNm,
+  plannedFeet,
 }: {
   from: string;
   to: string;
   distanceNm: number;
+  /** The leg's planned altitude for the route strip, ft; undefined: none. */
+  plannedFeet?: number | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const [sights, setSights] = useState<Loading<readonly Sight[] | null>>('loading');
@@ -217,6 +228,13 @@ export function LegSights({
 
   return (
     <div className="leg-on-the-way">
+      <RouteStrip
+        from={from}
+        to={to}
+        distanceNm={distanceNm}
+        plannedFeet={plannedFeet}
+        sights={loaded(sights) ?? []}
+      />
       <SightList
         sights={sights}
         distanceNm={distanceNm}
@@ -230,5 +248,20 @@ export function LegSights({
         distanceNm={distanceNm}
       />
     </div>
+  );
+}
+
+const StarGlyph = '★';
+
+/** How well known a sight is, by the Wikipedias that write about it: 0 to 3 stars. */
+export function SightStarsMark({ sitelinks }: { readonly sitelinks: number }) {
+  const { t } = useTranslation();
+  const count = sightStars(sitelinks);
+  if (count === 0) return null;
+  const label = t(CommonKey.sightsStars, { count, sitelinks });
+  return (
+    <span className="sight-stars" title={label} aria-label={label}>
+      {StarGlyph.repeat(count)}{' '}
+    </span>
   );
 }

@@ -77,6 +77,8 @@ export interface LandingFacts {
   readonly night: boolean | null;
   readonly visibilitySm: number | null;
   readonly precipitation: number | null;
+  /** The most G in the 2 s after touchdown; absent or null: not known. */
+  readonly gForce?: number | null | undefined;
   /** Touched again after leaving the ground for a moment. */
   readonly bounces: number;
   /** The gear handle was up (aircraft whose gear retracts). */
@@ -216,7 +218,7 @@ export function factsOfFlight(record: FlightRecord, timeZone?: string): FlightFa
 }
 
 /** The landings of a flight: touchdowns with the bounces that followed. */
-function landingsOf(events: readonly FlightEvent[]): LandingFacts[] {
+export function landingsOf(events: readonly FlightEvent[]): LandingFacts[] {
   const landings: LandingFacts[] = [];
   let open: { first: FlightEvent; bounces: number; last: number } | undefined;
   let leftAt: number | undefined;
@@ -225,6 +227,7 @@ function landingsOf(events: readonly FlightEvent[]): LandingFacts[] {
     const { first, bounces } = open;
     landings.push({
       sinkRateFpm: first.sinkRateFpm ?? null,
+      gForce: first.gForce ?? null,
       crosswindKnots: first.crosswindKnots ?? null,
       night:
         first.sunPitchDegrees === undefined

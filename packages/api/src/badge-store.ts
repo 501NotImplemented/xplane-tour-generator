@@ -46,6 +46,7 @@ const StoredFacts = z.object({
     .array(
       z.object({
         sinkRateFpm: z.number().nullable(),
+        gForce: z.number().nullable().optional(),
         crosswindKnots: z.number().nullable(),
         night: z.boolean().nullable(),
         visibilitySm: z.number().nullable(),

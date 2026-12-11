@@ -32,6 +32,7 @@ import {
   type LegAirspaces,
   type LegReportingPoints,
   type Sight,
+  type RouteStrip as RouteStripData,
   type Tour,
   type TourLeg,
 } from '@xtour/core';
@@ -40,6 +41,7 @@ import { bookletEvent, isAfterEvent } from './booklet-event';
 import { ChartLinks } from '../ChartLinks';
 import { AircraftClassKeys } from '../generator-form';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from '../route-description';
+import { RouteStripView } from '../RouteStrip';
 import { formatVariation, frequencyLabel, legAltitude, runwaySurfaceKey } from '../leg-view';
 import { RuleList } from '../RuleList';
 import { Markdown } from '../MarkdownText';
@@ -83,6 +85,7 @@ interface Loaded {
   readonly sights: readonly (readonly Sight[] | null | undefined)[];
   readonly reportingPoints: readonly (LegReportingPoints | null | undefined)[];
   readonly airspaces: readonly (LegAirspaces | null | undefined)[];
+  readonly terrain: readonly (RouteStripData | null | undefined)[];
 }
 
 /**
@@ -120,20 +123,24 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
       return undefined;
     }
   };
-  const [details, abouts, database, sights, reportingPoints, airspaces] = await Promise.all([
-    Promise.all(idents.map((ident) => settled(api.airport(ident)))),
-    Promise.all(describedIdents(tour).map((ident) => settled(api.airportAbout(ident, language)))),
-    settled(api.airportDatabase()),
-    Promise.all(
-      tour.legs.map((leg) =>
-        leg.distanceNm > SightLimit.maxLegNm
-          ? Promise.resolve([])
-          : settled(inTime(api.legSights(leg.from, leg.to, language))),
+  const [details, abouts, database, sights, reportingPoints, airspaces, terrain] =
+    await Promise.all([
+      Promise.all(idents.map((ident) => settled(api.airport(ident)))),
+      Promise.all(describedIdents(tour).map((ident) => settled(api.airportAbout(ident, language)))),
+      settled(api.airportDatabase()),
+      Promise.all(
+        tour.legs.map((leg) =>
+          leg.distanceNm > SightLimit.maxLegNm
+            ? Promise.resolve([])
+            : settled(inTime(api.legSights(leg.from, leg.to, language))),
+        ),
       ),
-    ),
-    Promise.all(tour.legs.map((leg) => settled(inTime(api.legReportingPoints(leg.from, leg.to))))),
-    Promise.all(tour.legs.map((leg) => settled(inTime(api.legAirspaces(leg.from, leg.to))))),
-  ]);
+      Promise.all(
+        tour.legs.map((leg) => settled(inTime(api.legReportingPoints(leg.from, leg.to)))),
+      ),
+      Promise.all(tour.legs.map((leg) => settled(inTime(api.legAirspaces(leg.from, leg.to))))),
+      Promise.all(tour.legs.map((leg) => settled(inTime(api.legTerrain(leg.from, leg.to))))),
+    ]);
   return {
     tour,
     airports: new Map(
@@ -149,6 +156,7 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
     sights,
     reportingPoints,
     airspaces,
+    terrain,
   };
 }
 
@@ -482,6 +490,7 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
           {loaded.airspaces.some((found) => found != null && found.airspaces.length > 0) && (
             <li>{t(BookletKey.sourcesAirspaces)}</li>
           )}
+          {loaded.terrain.some((strip) => strip != null) && <li>{t(BookletKey.sourcesTerrain)}</li>}
           <li>
             {t(BookletKey.sourcesMade, {
               application: Application.displayName,
@@ -577,6 +586,14 @@ function LegCard({
       <RuleList
         lines={legRuleLines(leg, language, legCustoms(loaded.tour, index))}
         heading={<p className="rule-heading">{tc(CommonKey.rulesLegTitle)}</p>}
+      />
+      <RouteStripView
+        strip={orFailed(loaded.terrain[index])}
+        from={leg.from}
+        to={leg.to}
+        plannedFeet={altitude}
+        sights={loaded.sights[index] ?? []}
+        heading={<p className="rule-heading">{tc(CommonKey.terrainTitle)}</p>}
       />
       <SightList
         sights={orFailed(loaded.sights[index])}

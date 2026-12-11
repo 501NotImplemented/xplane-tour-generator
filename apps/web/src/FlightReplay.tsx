@@ -6,6 +6,7 @@
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { AltitudeProfile } from './AltitudeProfile';
 import {
   CommonKey,
   replayAt,
@@ -130,6 +131,15 @@ export function FlightReplay({ flight, onPoint }: FlightReplayProps) {
           {clock(seconds - start)} / {clock(duration)}
         </span>
       </div>
+      <AltitudeProfile
+        track={flight.track}
+        gaps={gaps}
+        start={start}
+        duration={duration}
+        seconds={seconds}
+        label={t(CommonKey.flightsReplayProfile)}
+        onSeek={setSeconds}
+      />
       <p className="mono small">
         {t(CommonKey.flightsReplayState, {
           altitude: Math.round(point.altitudeFeet),
