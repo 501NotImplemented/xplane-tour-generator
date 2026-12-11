@@ -1135,7 +1135,22 @@
       "sporting": "área de esportes aéreos",
       "military-training": "área de treinamento militar",
       "other": "outro espaço aéreo"
-    }
+    },
+    "check": "Verificar os espaços aéreos",
+    "checking": "Verificando os espaços aéreos…",
+    "checkFailed": "A verificação dos espaços aéreos falhou.",
+    "checkNoKey": "É preciso a sua chave do openAIP (Configurações → Fontes).",
+    "checkClear": "Nenhuma área restrita, perigosa ou proibida nas rotas",
+    "checkLeg": "Etapa {{leg}}: {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} área restrita, perigosa ou proibida no caminho",
+    "checkRestricted_many": "{{count}} áreas restritas, perigosas ou proibidas no caminho",
+    "checkRestricted_other": "{{count}} áreas restritas, perigosas ou proibidas no caminho",
+    "checkControlled_one": "{{count}} espaço controlado",
+    "checkControlled_many": "{{count}} espaços controlados",
+    "checkControlled_other": "{{count}} espaços controlados",
+    "checkUnknown_one": "{{count}} etapa não verificada",
+    "checkUnknown_many": "{{count}} etapas não verificadas",
+    "checkUnknown_other": "{{count}} etapas não verificadas"
   },
   "catalog": {
     "title": "Catálogo de tours",

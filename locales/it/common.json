@@ -1135,7 +1135,22 @@
       "sporting": "area per sport aerei",
       "military-training": "area di addestramento militare",
       "other": "altro spazio aereo"
-    }
+    },
+    "check": "Controlla gli spazi aerei",
+    "checking": "Controllo degli spazi aerei…",
+    "checkFailed": "Il controllo degli spazi aerei non è riuscito.",
+    "checkNoKey": "Serve la tua chiave openAIP (Impostazioni → Fonti).",
+    "checkClear": "Nessuna zona regolamentata, pericolosa o vietata sulle rotte",
+    "checkLeg": "Tratta {{leg}}: {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} zona regolamentata, pericolosa o vietata lungo il percorso",
+    "checkRestricted_many": "{{count}} zone regolamentate, pericolose o vietate lungo il percorso",
+    "checkRestricted_other": "{{count}} zone regolamentate, pericolose o vietate lungo il percorso",
+    "checkControlled_one": "{{count}} spazio controllato",
+    "checkControlled_many": "{{count}} spazi controllati",
+    "checkControlled_other": "{{count}} spazi controllati",
+    "checkUnknown_one": "{{count}} tratta non controllata",
+    "checkUnknown_many": "{{count}} tratte non controllate",
+    "checkUnknown_other": "{{count}} tratte non controllate"
   },
   "catalog": {
     "title": "Catalogo dei tour",

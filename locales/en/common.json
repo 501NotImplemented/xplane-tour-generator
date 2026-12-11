@@ -1120,7 +1120,19 @@
       "sporting": "aerial sporting area",
       "military-training": "military training area",
       "other": "other airspace"
-    }
+    },
+    "check": "Check the airspaces",
+    "checking": "Checking the airspaces…",
+    "checkFailed": "The airspace check failed.",
+    "checkNoKey": "Needs your openAIP key (Settings → Sources).",
+    "checkClear": "No restricted, danger or prohibited areas on the course lines",
+    "checkLeg": "Leg {{leg}}: {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} restricted, danger or prohibited area on the way",
+    "checkRestricted_other": "{{count}} restricted, danger or prohibited areas on the way",
+    "checkControlled_one": "{{count}} controlled airspace",
+    "checkControlled_other": "{{count}} controlled airspaces",
+    "checkUnknown_one": "{{count}} leg not checked",
+    "checkUnknown_other": "{{count}} legs not checked"
   },
   "catalog": {
     "title": "Tour catalog",

@@ -1120,7 +1120,19 @@
       "sporting": "Luftsportgebiet",
       "military-training": "militärisches Übungsgebiet",
       "other": "sonstiger Luftraum"
-    }
+    },
+    "check": "Lufträume prüfen",
+    "checking": "Lufträume werden geprüft…",
+    "checkFailed": "Die Luftraumprüfung ist fehlgeschlagen.",
+    "checkNoKey": "Dafür braucht es Ihren openAIP-Schlüssel (Einstellungen → Quellen).",
+    "checkClear": "Keine Flugbeschränkungs-, Gefahren- oder Sperrgebiete auf den Kurslinien",
+    "checkLeg": "Etappe {{leg}}: {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} Flugbeschränkungs-, Gefahren- oder Sperrgebiet auf dem Weg",
+    "checkRestricted_other": "{{count}} Flugbeschränkungs-, Gefahren- oder Sperrgebiete auf dem Weg",
+    "checkControlled_one": "{{count}} kontrollierter Luftraum",
+    "checkControlled_other": "{{count}} kontrollierte Lufträume",
+    "checkUnknown_one": "{{count}} Etappe nicht geprüft",
+    "checkUnknown_other": "{{count}} Etappen nicht geprüft"
   },
   "catalog": {
     "title": "Tourkatalog",

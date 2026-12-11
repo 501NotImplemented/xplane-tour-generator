@@ -1150,7 +1150,25 @@
       "sporting": "strefa sportów lotniczych",
       "military-training": "strefa ćwiczeń wojskowych",
       "other": "inna przestrzeń powietrzna"
-    }
+    },
+    "check": "Sprawdź przestrzenie powietrzne",
+    "checking": "Sprawdzam przestrzenie powietrzne…",
+    "checkFailed": "Nie udało się sprawdzić przestrzeni powietrznych.",
+    "checkNoKey": "Potrzebny jest Twój klucz openAIP (Ustawienia → Źródła).",
+    "checkClear": "Brak stref ograniczeń, niebezpiecznych ani zakazanych na liniach kursu",
+    "checkLeg": "Odcinek {{leg}}: {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} strefa ograniczeń, niebezpieczna lub zakazana na trasie",
+    "checkRestricted_few": "{{count}} strefy ograniczeń, niebezpieczne lub zakazane na trasie",
+    "checkRestricted_many": "{{count}} stref ograniczeń, niebezpiecznych lub zakazanych na trasie",
+    "checkRestricted_other": "{{count}} strefy ograniczeń, niebezpieczne lub zakazane na trasie",
+    "checkControlled_one": "{{count}} przestrzeń kontrolowana",
+    "checkControlled_few": "{{count}} przestrzenie kontrolowane",
+    "checkControlled_many": "{{count}} przestrzeni kontrolowanych",
+    "checkControlled_other": "{{count}} przestrzeni kontrolowanej",
+    "checkUnknown_one": "{{count}} odcinek niesprawdzony",
+    "checkUnknown_few": "{{count}} odcinki niesprawdzone",
+    "checkUnknown_many": "{{count}} odcinków niesprawdzonych",
+    "checkUnknown_other": "{{count}} odcinka niesprawdzonego"
   },
   "catalog": {
     "title": "Katalog tras",
