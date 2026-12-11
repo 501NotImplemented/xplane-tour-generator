@@ -100,14 +100,13 @@ function routeSlot(section: Section, plan: PlanMode, tours: ToursView): RouteSlo
       [PlanMode.grand]: RouteSlot.grandNew,
       [PlanMode.airline]: RouteSlot.airlines,
       [PlanMode.ferry]: RouteSlot.ferry,
-      [PlanMode.cycling]: RouteSlot.cycling,
     }[plan];
   if (section === Section.tours)
     return tours === ToursView.tours
       ? RouteSlot.tours
       : tours === ToursView.grand
         ? RouteSlot.grand
-        : undefined;
+        : RouteSlot.cycling;
   return section === Section.fly ? RouteSlot.fly : undefined;
 }
 
@@ -360,13 +359,6 @@ export function App() {
                   {planMode === PlanMode.airline && (
                     <AirlineCard onShow={showRoute.airlines} onSaved={showGrand} />
                   )}
-                  {planMode === PlanMode.cycling && (
-                    <CyclingRaceCard
-                      onShow={showRoute.cycling}
-                      onSaved={(id) => showTour(id)}
-                      onSavedWeeks={showGrand}
-                    />
-                  )}
                   {planMode === PlanMode.ferry && (
                     <FerryPlannerCard
                       onShow={showRoute.ferry}
@@ -431,7 +423,16 @@ export function App() {
                       revision={toursRevision}
                     />
                   </div>
-                  {toursView === ToursView.catalog && <CatalogCard onInstalled={showTour} />}
+                  {toursView === ToursView.catalog && (
+                    <>
+                      <CyclingRaceCard
+                        onShow={showRoute.cycling}
+                        onSaved={(id) => showTour(id)}
+                        onSavedWeeks={showGrand}
+                      />
+                      <CatalogCard onInstalled={showTour} />
+                    </>
+                  )}
                 </div>
               </>,
             )}

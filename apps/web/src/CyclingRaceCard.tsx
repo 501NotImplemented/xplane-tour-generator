@@ -4,12 +4,13 @@
  * nearest its start and finish towns, with the stage's climbs to fly
  * over. Stages only as the organiser published them, with the source.
  */
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { AircraftClassId, CommonKey } from '@xtour/core';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { api, type CyclingEditionSummary, type CyclingTourPreview } from './api-client';
 import { errorText } from './error-text';
+import { HintTip, LabelText } from './HintTip';
 import type { DrawnRoute } from './map/route-layers';
 
 function previewRoute(preview: CyclingTourPreview): DrawnRoute {
@@ -44,10 +45,7 @@ export function CyclingRaceCard({
 
   useEffect(() => {
     api.cyclingEditions().then(
-      (answer) => {
-        setEditions(answer);
-        setEditionId((current) => current || (answer[0]?.id ?? ''));
-      },
+      (answer) => setEditions(answer),
       (failure: unknown) => setError(errorText(failure, t)),
     );
   }, [t]);
@@ -65,7 +63,11 @@ export function CyclingRaceCard({
 
   // A changed choice is previewed again.
   useEffect(() => {
-    if (editionId === '') return;
+    if (editionId === '') {
+      setPreview(undefined);
+      onShow(undefined);
+      return;
+    }
     let current = true;
     setBusy(true);
     setError(undefined);
@@ -130,141 +132,205 @@ export function CyclingRaceCard({
   }
   const stageLegs = preview?.legs.filter((leg) => leg.stage !== null).length ?? 0;
   const transfers = (preview?.legs.length ?? 0) - stageLegs;
+  const legsOf = stageLegsOf(preview);
+  const leftOut = new Map(preview?.skipped.map((entry) => [entry.stage, entry.town]));
+  const chosen = (edition?.stages.length ?? 0) - skippedStages.size;
+  const toggle = (number: number, on: boolean) => {
+    const next = new Set(skippedStages);
+    if (on) next.delete(number);
+    else next.add(number);
+    setSkippedStages(next);
+  };
   return (
     <section className="card cycling-race">
-      <h2>{t(CommonKey.cyclingTitle)}</h2>
-      <p className="muted small">{t(CommonKey.cyclingIntro)}</p>
+      <h2>
+        <LabelText text={t(CommonKey.cyclingTitle)} hint={t(CommonKey.cyclingIntro)} />
+      </h2>
+      <ul className="cycling-races">
+        {editions?.map((entry) => {
+          const open = entry.id === editionId;
+          const first = entry.stages[0]?.date;
+          const last = entry.stages.at(-1)?.date;
+          return (
+            <li key={entry.id} className={open ? 'cycling-race-item open' : 'cycling-race-item'}>
+              <div className="cycling-race-head">
+                <div>
+                  <strong>
+                    {entry.raceName} {entry.year}
+                  </strong>
+                  <div className="muted small">
+                    {t(CommonKey.cyclingRaceLine, {
+                      count: entry.stages.length,
+                      from: first === undefined ? '' : day(first),
+                      to: last === undefined ? '' : day(last),
+                    })}
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  className={open ? 'secondary' : 'primary'}
+                  aria-expanded={open}
+                  onClick={() => setEditionId(open ? '' : entry.id)}
+                >
+                  {t(open ? CommonKey.cyclingClose : CommonKey.cyclingOpen)}
+                </button>
+              </div>
+              {open && raceForm(entry)}
+            </li>
+          );
+        })}
+      </ul>
+      {editionId === '' && error !== undefined && (
+        <p className="error" role="alert">
+          {error}
+        </p>
+      )}
+    </section>
+  );
+
+  function raceForm(edition: CyclingEditionSummary) {
+    return (
       <form
-        className="stacked-form"
+        className="cycling-form"
         onSubmit={(event) => {
           event.preventDefault();
           void save();
         }}
       >
-        <label>
-          <span>{t(CommonKey.cyclingEdition)}</span>
-          <select value={editionId} onChange={(event) => setEditionId(event.target.value)}>
-            {editions?.map((entry) => (
-              <option key={entry.id} value={entry.id}>
-                {entry.raceName} {entry.year}
-              </option>
-            ))}
-          </select>
-        </label>
-        {edition !== undefined && (
-          <p className="muted small">
-            {edition.sources.map((source) => (
-              <span key={source.url}>
-                {t(CommonKey.cyclingSource, { day: source.checkedOn })}{' '}
-                <a href={source.url} target="_blank" rel="noreferrer">
-                  {source.name}
-                </a>
-                .{' '}
-              </span>
-            ))}
-            {t(CommonKey.cyclingPlaces)}
+        <small className="cycling-source">
+          {edition.sources.map((source) => (
+            <span key={source.url}>
+              {t(CommonKey.cyclingSource, { day: source.checkedOn })}{' '}
+              <a href={source.url} target="_blank" rel="noreferrer">
+                {source.name}
+              </a>{' '}
+            </span>
+          ))}
+          <HintTip>{t(CommonKey.cyclingPlaces)}</HintTip>
+        </small>
+        <AircraftClassSelect value={aircraftClass} onChange={setAircraftClass} />
+        {preview !== undefined && (
+          <p className="cycling-summary" aria-live="polite">
+            {t(CommonKey.cyclingSummary, {
+              count: stageLegs,
+              transfers,
+              nm: preview.legs.reduce((sum, leg) => sum + leg.distanceNm, 0),
+            })}
           </p>
         )}
-        <AircraftClassSelect value={aircraftClass} onChange={setAircraftClass} />
-        {edition !== undefined && (
-          <details>
-            <summary>
-              {t(CommonKey.cyclingStages, {
-                count: edition.stages.length - skippedStages.size,
-                total: edition.stages.length,
+        {preview !== undefined && preview.highPasses.length > 0 && (
+          <div className="warning small" role="note">
+            <p>
+              {t(CommonKey.cyclingHighPasses, {
+                ceiling: preview.highPasses[0]?.ceilingFeet ?? 0,
               })}
-            </summary>
-            <ul className="cycling-stages">
-              {edition.stages.map((stage) => (
-                <li key={stage.number}>
-                  <label>
-                    <input
-                      type="checkbox"
-                      checked={!skippedStages.has(stage.number)}
-                      onChange={(event) => {
-                        const next = new Set(skippedStages);
-                        if (event.target.checked) next.delete(stage.number);
-                        else next.add(stage.number);
-                        setSkippedStages(next);
-                      }}
-                    />{' '}
-                    {t(CommonKey.cyclingStageLine, {
-                      number: stage.number,
-                      day: day(stage.date),
-                      start: stage.start,
-                      finish: stage.finish,
-                    })}
-                    {stage.climbs.length > 0 && (
-                      <span className="muted small"> · {stage.climbs.join(', ')}</span>
-                    )}
-                  </label>
+            </p>
+            <ul>
+              {preview.highPasses.map((pass) => (
+                <li key={`${pass.stage}-${pass.name}`}>
+                  {t(CommonKey.cyclingHighPass, {
+                    stage: pass.stage,
+                    name: pass.name,
+                    elevation: pass.elevationFeet,
+                    cross: pass.crossFeet,
+                  })}
                 </li>
               ))}
             </ul>
-            {edition.restDays.length > 0 && (
-              <p className="muted small">
-                {t(CommonKey.cyclingRestDays, {
-                  days: edition.restDays.map(day).join(', '),
-                })}
-              </p>
-            )}
-          </details>
+          </div>
         )}
-        {preview !== undefined && (
-          <>
-            <p>
-              {t(CommonKey.cyclingSummary, {
-                count: stageLegs,
-                transfers,
-                nm: preview.legs.reduce((sum, leg) => sum + leg.distanceNm, 0),
-              })}
-            </p>
-            {preview.skipped.length > 0 && (
-              <p className="warning small" role="note">
-                {t(CommonKey.cyclingSkipped, {
-                  stages: preview.skipped
-                    .map((entry) => `${entry.stage} (${entry.town})`)
-                    .join(', '),
-                })}
-              </p>
-            )}
-            {preview.highPasses.length > 0 && (
-              <div className="warning small" role="note">
-                <p>
-                  {t(CommonKey.cyclingHighPasses, {
-                    ceiling: preview.highPasses[0]?.ceilingFeet ?? 0,
-                  })}
-                </p>
-                <ul>
-                  {preview.highPasses.map((pass) => (
-                    <li key={`${pass.stage}-${pass.name}`}>
-                      {t(CommonKey.cyclingHighPass, {
-                        stage: pass.stage,
-                        name: pass.name,
-                        elevation: pass.elevationFeet,
-                        cross: pass.crossFeet,
-                      })}
+        <fieldset className="cycling-stages" aria-busy={busy}>
+          <legend>
+            <label className="cycling-all">
+              <input
+                type="checkbox"
+                checked={skippedStages.size === 0}
+                ref={(box) => {
+                  if (box !== null) box.indeterminate = skippedStages.size > 0 && chosen > 0;
+                }}
+                onChange={(event) =>
+                  setSkippedStages(
+                    event.target.checked
+                      ? new Set()
+                      : new Set(edition.stages.map((stage) => stage.number)),
+                  )
+                }
+              />
+              {t(CommonKey.cyclingStages, { count: chosen, total: edition.stages.length })}
+            </label>
+          </legend>
+          <ol>
+            {edition.stages.map((stage, index) => {
+              const on = !skippedStages.has(stage.number);
+              const legs = legsOf.get(stage.number);
+              const rest = edition.restDays.filter(
+                (restDay) =>
+                  restDay < stage.date &&
+                  (index === 0 || restDay > (edition.stages[index - 1]?.date ?? '')),
+              );
+              return (
+                <Fragment key={stage.number}>
+                  {rest.map((restDay) => (
+                    <li key={restDay} className="cycling-rest">
+                      {t(CommonKey.cyclingRestDay, { day: day(restDay) })}
                     </li>
                   ))}
-                </ul>
-              </div>
-            )}
-            <ol className="cycling-legs small">
-              {preview.legs.map((leg, index) => (
-                <li key={index} className={leg.stage === null ? 'muted' : undefined}>
-                  {leg.stage === null
-                    ? t(CommonKey.cyclingTransfer, { from: leg.from.ident, to: leg.to.ident })
-                    : `${leg.title ?? ''}: ${leg.from.ident} → ${leg.to.ident}`}{' '}
-                  ({leg.distanceNm} NM)
-                </li>
-              ))}
-            </ol>
+                  {on &&
+                    legs?.transfers.map((leg, at) => (
+                      <li key={`t${at}`} className="cycling-transfer">
+                        {t(CommonKey.cyclingTransfer, { from: leg.from.ident, to: leg.to.ident })} ·{' '}
+                        {leg.distanceNm} NM
+                      </li>
+                    ))}
+                  <li className={on ? 'cycling-stage' : 'cycling-stage off'}>
+                    <label>
+                      <input
+                        type="checkbox"
+                        checked={on}
+                        onChange={(event) => toggle(stage.number, event.target.checked)}
+                      />
+                      <span className="cycling-stage-text">
+                        <span className="cycling-stage-title">
+                          {t(CommonKey.cyclingStageLine, {
+                            number: stage.number,
+                            day: day(stage.date),
+                            start: stage.start,
+                            finish: stage.finish,
+                          })}
+                        </span>
+                        {on && legs?.stage !== undefined && (
+                          <span className="cycling-stage-leg">
+                            {legs.stage.from.ident} → {legs.stage.to.ident} ·{' '}
+                            {legs.stage.distanceNm} NM
+                          </span>
+                        )}
+                        {on && leftOut.has(stage.number) && (
+                          <span className="cycling-stage-left">
+                            ⚠{' '}
+                            {t(CommonKey.cyclingSkipped, {
+                              stages: `${stage.number} (${leftOut.get(stage.number) ?? ''})`,
+                            })}
+                          </span>
+                        )}
+                        {stage.climbs.length > 0 && (
+                          <span className="cycling-stage-climbs">⛰ {stage.climbs.join(', ')}</span>
+                        )}
+                      </span>
+                    </label>
+                  </li>
+                </Fragment>
+              );
+            })}
+          </ol>
+        </fieldset>
+        {preview !== undefined && (
+          <div className="cycling-save">
             <label>
               <span>{t(CommonKey.cyclingName)}</span>
               <input value={name} onChange={(event) => setName(event.target.value)} required />
             </label>
             {hasWeeks && (
-              <label className="check">
+              <label className="cycling-week">
                 <input
                   type="checkbox"
                   checked={byWeek}
@@ -276,7 +342,7 @@ export function CyclingRaceCard({
             <button type="submit" disabled={busy || preview.legs.length === 0}>
               {t(CommonKey.cyclingSave)}
             </button>
-          </>
+          </div>
         )}
         {error !== undefined && (
           <p className="error" role="alert">
@@ -284,6 +350,28 @@ export function CyclingRaceCard({
           </p>
         )}
       </form>
-    </section>
-  );
+    );
+  }
+}
+
+type PreviewLeg = CyclingTourPreview['legs'][number];
+
+/** Each stage's leg and the positioning legs flown before it. */
+function stageLegsOf(
+  preview: CyclingTourPreview | undefined,
+): ReadonlyMap<number, { stage?: PreviewLeg; transfers: readonly PreviewLeg[] }> {
+  const byStage = new Map<number, { stage?: PreviewLeg; transfers: PreviewLeg[] }>();
+  let waiting: PreviewLeg[] = [];
+  for (const leg of preview?.legs ?? []) {
+    if (leg.stage === null) {
+      waiting.push(leg);
+      continue;
+    }
+    const entry = byStage.get(leg.stage) ?? { transfers: [] };
+    entry.stage ??= leg;
+    entry.transfers.push(...waiting);
+    waiting = [];
+    byStage.set(leg.stage, entry);
+  }
+  return byStage;
 }

@@ -320,7 +320,8 @@
     "mustPass": "Přeletět nad",
     "mustPassHint": "Jedno místo na řádek: kód letiště, nebo šířka a délka, a poloměr v NM (bez něj 2). Každé se stane povinným bodem úseku, který se nejméně odchýlí; zaznamenaný let musí projít v poloměru.",
     "pickOnMap": "Vybrat místa na mapě",
-    "pickDone": "Hotovo"
+    "pickDone": "Hotovo",
+    "hintMore": "Více informací"
   },
   "tours": {
     "title": "Okruhy",
@@ -714,8 +715,7 @@
     "planModes": "Co plánovat",
     "toursViews": "Stránky okruhů",
     "settingsViews": "Stránky nastavení",
-    "settingsPaths": "Soubory",
-    "cycling": "Cyklistický závod"
+    "settingsPaths": "Soubory"
   },
   "dialog": {
     "cancel": "Zrušit"
@@ -2232,14 +2232,12 @@
     }
   },
   "cycling": {
-    "title": "Odlétat cyklistický závod",
+    "title": "Cyklistické závody",
     "intro": "Cyklistická grand tour jako okruh: každá etapa závodu je etapou letu z letiště nejbližšího startovnímu městu na letiště nejbližší cíli (přednost mají nainstalované scenérie), stoupání etapy jsou body k přeletu. Přesuny mezi etapami jsou přistavovací etapy. Jen ročníky, jejichž trasu pořadatel zveřejnil.",
     "none": "Zatím není znám žádný ročník závodu.",
-    "edition": "Závod",
     "source": "Etapy podle stavu k {{day}}:",
     "places": "Města a stoupání umístěna podle Wikidata; některá stoupání z OpenStreetMap (© přispěvatelé OpenStreetMap).",
     "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
-    "restDays": "Dny volna: {{days}}.",
     "skipped": "Vynecháno, poblíž není letiště pro toto letadlo: {{stages}}.",
     "transfer": "Přistavovací etapa {{from}} → {{to}}",
     "name": "Název okruhu",
@@ -2254,7 +2252,14 @@
     "summary_other": "{{count}} etap závodu a přistavovací etapy: {{transfers}}, {{nm}} NM.",
     "highPasses": "Výše, než tato třída letadla létá bez kyslíku ({{ceiling, number}} ft): obleťte tato stoupání nebo zvolte jinou třídu.",
     "highPass": "Etapa {{stage}}: {{name}}, {{elevation, number}} ft, přelet ve {{cross, number}} ft nebo výše",
-    "byWeek": "Jeden okruh na každý týden závodu (dny volna týden ukončují), seskupené do velkého okruhu"
+    "byWeek": "Jeden okruh na každý týden závodu (dny volna týden ukončují), seskupené do velkého okruhu",
+    "restDay": "Den volna, {{day}}",
+    "raceLine_one": "{{count}} etapa, {{from}} – {{to}}",
+    "raceLine_few": "{{count}} etapy, {{from}} – {{to}}",
+    "raceLine_many": "{{count}} etapy, {{from}} – {{to}}",
+    "raceLine_other": "{{count}} etap, {{from}} – {{to}}",
+    "open": "Naplánovat tento závod",
+    "close": "Zavřít"
   },
   "terrain": {
     "title": "Terén podél etapy",

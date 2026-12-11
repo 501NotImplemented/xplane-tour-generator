@@ -40,6 +40,7 @@ import {
   type UkrainianAirfields,
 } from './personal';
 import { errorText } from './error-text';
+import { LabelText } from './HintTip';
 import { resolveWaypoints } from './resolve-waypoints';
 import { formErrorText } from './rule-form';
 import {
@@ -114,7 +115,8 @@ export function GeneratorCard({
   // Kept here, not taken from the map: the map also shows opened tours.
   const [chosen, setChosen] = useState(0);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string>();
+  // A string: the generator failed; a form mistake is shown as it is.
+  const [error, setError] = useState<string | { readonly form: string }>();
   const weatherCheck = useWeatherCheck(result);
   const airspaceCheck = useAirspaceCheck(result);
   const foodCheck = useFieldFood(result);
@@ -176,7 +178,7 @@ export function GeneratorCard({
           : [];
       const places = await resolveWaypoints(request.mustPass);
       if ('error' in places) {
-        setError(formErrorText(places.error, t));
+        setError({ form: formErrorText(places.error, t) });
         return;
       }
       const next = await api.generateRoutes(
@@ -246,7 +248,7 @@ export function GeneratorCard({
   async function hamburger(ident: string = form.departure): Promise<void> {
     const home = ident.trim().toUpperCase();
     if (home === '') {
-      setError(t(CommonKey.generatorHamburgerNoDeparture));
+      setError({ form: t(CommonKey.generatorHamburgerNoDeparture) });
       return;
     }
     setBusy(true);
@@ -315,9 +317,11 @@ export function GeneratorCard({
         type="checkbox"
         checked={form[key]}
         onChange={(event) => update({ [key]: event.target.checked })}
-      />{' '}
-      {typeof label === 'string' ? t(label) : label.text}
-      {hint !== undefined && <small className="field-hint">{t(hint)}</small>}
+      />
+      <LabelText
+        text={typeof label === 'string' ? t(label) : label.text}
+        hint={hint === undefined ? undefined : t(hint)}
+      />
     </label>
   );
 
@@ -447,7 +451,10 @@ export function GeneratorCard({
         </label>
         {hub && (
           <label>
-            {t(CommonKey.generatorSpokeStops)}{' '}
+            <LabelText
+              text={t(CommonKey.generatorSpokeStops)}
+              hint={t(CommonKey.generatorSpokeStopsHint)}
+            />
             <input
               type="number"
               min={1}
@@ -455,7 +462,6 @@ export function GeneratorCard({
               value={form.spokeStops}
               onChange={(event) => update({ spokeStops: Number(event.target.value) })}
             />
-            <small className="field-hint">{t(CommonKey.generatorSpokeStopsHint)}</small>
           </label>
         )}
         <MyAircraftPicker
@@ -470,13 +476,15 @@ export function GeneratorCard({
         <details className="generator-more">
           <summary>{t(CommonKey.generatorMore)}</summary>
           <label>
-            {t(CommonKey.generatorPlannedAt)}{' '}
+            <LabelText
+              text={t(CommonKey.generatorPlannedAt)}
+              hint={t(CommonKey.generatorPlannedAtHint)}
+            />
             <input
               type="datetime-local"
               value={form.plannedAt}
               onChange={(event) => update({ plannedAt: event.target.value })}
             />
-            <small className="field-hint">{t(CommonKey.generatorPlannedAtHint)}</small>
           </label>
           <label>
             {t(CommonKey.generatorPreset)}{' '}
@@ -515,15 +523,8 @@ export function GeneratorCard({
             </label>
           )}
           <label className="seed-field">
-            {t(CommonKey.generatorSeed)}{' '}
-            <input
-              value={form.seed}
-              aria-describedby="seed-hint"
-              onChange={(event) => update({ seed: event.target.value })}
-            />
-            <small id="seed-hint" className="field-hint">
-              {t(CommonKey.generatorSeedHint)}
-            </small>
+            <LabelText text={t(CommonKey.generatorSeed)} hint={t(CommonKey.generatorSeedHint)} />
+            <input value={form.seed} onChange={(event) => update({ seed: event.target.value })} />
           </label>
           {checkbox('avoidHubs', CommonKey.generatorAvoidHubs)}
           {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
@@ -534,9 +535,11 @@ export function GeneratorCard({
               type="checkbox"
               checked={form.clearCustoms}
               onChange={(event) => update({ clearCustoms: event.target.checked })}
-            />{' '}
-            {t(CommonKey.generatorClearCustoms)}
-            <small className="field-hint">{customsHint(t, i18n.language)}</small>
+            />
+            <LabelText
+              text={t(CommonKey.generatorClearCustoms)}
+              hint={customsHint(t, i18n.language)}
+            />
           </label>
           {checkbox(
             'preferSights',
@@ -544,13 +547,15 @@ export function GeneratorCard({
             CommonKey.generatorPreferSightsHint,
           )}
           <label>
-            {t(CommonKey.generatorMustPass)}
+            <LabelText
+              text={t(CommonKey.generatorMustPass)}
+              hint={t(CommonKey.generatorMustPassHint)}
+            />
             <textarea
               rows={2}
               value={form.mustPass}
               onChange={(event) => update({ mustPass: event.target.value })}
             />
-            <small className="field-hint">{t(CommonKey.generatorMustPassHint)}</small>
           </label>
           {onPicking !== undefined && (
             <p>
@@ -643,7 +648,11 @@ export function GeneratorCard({
           </select>
         </label>
       )}
-      {error && <p className="error">{t(CommonKey.generatorFailed, { error })}</p>}
+      {error !== undefined && (
+        <p className="error" role="alert">
+          {typeof error === 'string' ? t(CommonKey.generatorFailed, { error }) : error.form}
+        </p>
+      )}
       {result?.problem && <p className="error">{t(problemKey(result.problem))}</p>}
       {result && (
         <p className="muted">

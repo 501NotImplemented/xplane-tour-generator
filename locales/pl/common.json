@@ -320,7 +320,8 @@
     "mustPass": "Przelecieć nad",
     "mustPassHint": "Jedno miejsce w wierszu: kod lotniska albo szerokość i długość, i promień w NM (bez niego 2). Każde staje się obowiązkowym punktem odcinka, który najmniej odbiega; zapisany lot musi przejść w promieniu.",
     "pickOnMap": "Wybierz miejsca na mapie",
-    "pickDone": "Gotowe"
+    "pickDone": "Gotowe",
+    "hintMore": "Więcej informacji"
   },
   "tours": {
     "title": "Trasy",
@@ -714,8 +715,7 @@
     "planModes": "Co planować",
     "toursViews": "Strony tras",
     "settingsViews": "Strony ustawień",
-    "settingsPaths": "Pliki",
-    "cycling": "Wyścig kolarski"
+    "settingsPaths": "Pliki"
   },
   "dialog": {
     "cancel": "Anuluj"
@@ -2232,14 +2232,12 @@
     }
   },
   "cycling": {
-    "title": "Leć trasą wyścigu kolarskiego",
+    "title": "Wyścigi kolarskie",
     "intro": "Wielki tour kolarski jako trasa: każdy etap wyścigu to etap lotu z lotniska najbliższego miastu startu do lotniska najbliższego miastu mety (preferowana zainstalowana sceneria), a podjazdy etapu to punkty do przelotu. Przejazdy między etapami to etapy przebazowania. Tylko edycje, których trasę organizator opublikował.",
     "none": "Nie jest jeszcze znana żadna edycja wyścigu.",
-    "edition": "Wyścig",
     "source": "Etapy według stanu z {{day}}:",
     "places": "Miasta i podjazdy umieszczone według Wikidata; niektóre podjazdy z OpenStreetMap (© współtwórcy OpenStreetMap).",
     "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
-    "restDays": "Dni przerwy: {{days}}.",
     "skipped": "Pominięte, brak w pobliżu lotniska dla tego statku powietrznego: {{stages}}.",
     "transfer": "Etap przebazowania {{from}} → {{to}}",
     "name": "Nazwa trasy",
@@ -2254,7 +2252,14 @@
     "summary_other": "{{count}} etapu wyścigu i etapy przebazowania: {{transfers}}, {{nm}} NM.",
     "highPasses": "Wyżej, niż ta klasa statku powietrznego lata bez tlenu ({{ceiling, number}} ft): omiń te podjazdy lub wybierz inną klasę.",
     "highPass": "Etap {{stage}}: {{name}}, {{elevation, number}} ft, przelot na {{cross, number}} ft lub wyżej",
-    "byWeek": "Jedna trasa na tydzień wyścigu (dni przerwy kończą tydzień), połączone w wielką trasę"
+    "byWeek": "Jedna trasa na tydzień wyścigu (dni przerwy kończą tydzień), połączone w wielką trasę",
+    "restDay": "Dzień przerwy, {{day}}",
+    "raceLine_one": "{{count}} etap, {{from}} – {{to}}",
+    "raceLine_few": "{{count}} etapy, {{from}} – {{to}}",
+    "raceLine_many": "{{count}} etapów, {{from}} – {{to}}",
+    "raceLine_other": "{{count}} etapu, {{from}} – {{to}}",
+    "open": "Zaplanuj ten wyścig",
+    "close": "Zamknij"
   },
   "terrain": {
     "title": "Teren wzdłuż etapu",

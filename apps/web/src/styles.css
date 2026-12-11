@@ -436,6 +436,64 @@ code,
   max-width: 16em;
 }
 
+/* A label's text and the "i" of its explanation (HintTip.tsx). */
+.label-line {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.hint-tip {
+  display: inline-flex;
+}
+
+.hint-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 1.15em;
+  height: 1.15em;
+  min-height: 0;
+  padding: 0;
+  border: 1px solid var(--ink-soft);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-soft);
+  font:
+    italic 600 0.75em/1 Georgia,
+    'Times New Roman',
+    serif;
+  cursor: help;
+  align-self: center;
+}
+
+.hint-icon:hover,
+.hint-icon:focus-visible {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.hint-bubble {
+  position: fixed;
+  z-index: 1000;
+  max-width: min(320px, calc(100vw - 16px));
+  padding: 8px 10px;
+  border: 1px solid var(--ink-soft);
+  border-radius: 6px;
+  background: var(--surface);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 18%);
+  color: var(--ink);
+  font-size: var(--step--1);
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1.4;
+  white-space: normal;
+  pointer-events: none;
+}
+
+.hint-bubble[hidden] {
+  display: none;
+}
+
 .field-hint {
   display: block;
   color: var(--ink-soft);
@@ -1085,17 +1143,30 @@ dialog.fly-leg label:not(.choice) {
   font-size: var(--step-0);
 }
 
+/* A checkbox: the box beside its text's first line, a hint under the text. */
 .generator-form label:has(input[type='checkbox']) {
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
   grid-column: 1 / -1;
-  align-items: center;
-  gap: 8px;
+  align-items: start;
+  column-gap: 8px;
+  row-gap: 2px;
   color: var(--ink);
   font-size: var(--step-0);
+  line-height: 1.35;
+}
+
+.generator-form label > input[type='checkbox'] {
+  /* Centred on the first line of the text. */
+  margin: 0.2em 0 0;
+}
+
+.generator-form label:has(input[type='checkbox']) > .field-hint {
+  grid-column: 2;
 }
 
 .generator-form label:has(input[type='checkbox']) + label:has(input[type='checkbox']) {
-  margin-top: -6px;
+  margin-top: -4px;
 }
 
 .generator-form button[type='submit'] {
@@ -2921,6 +2992,11 @@ button.dragging {
   align-items: end;
 }
 
+/* Chrome wraps an open <details>' content in its own box: let it take part in the grid. */
+.generator-more[open]::details-content {
+  display: contents;
+}
+
 .generator-more > summary {
   grid-column: 1 / -1;
   cursor: pointer;
@@ -3079,4 +3155,190 @@ button.dragging {
 
 .airline-actions {
   margin: 10px 0;
+}
+
+/* The cycling race card (CyclingRaceCard.tsx): choices on top, the stages
+   as one list (each with its leg and the positioning flown before it),
+   saving at the bottom. */
+.cycling-form {
+  display: grid;
+  gap: 12px;
+}
+
+.cycling-form > label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.cycling-form > label select,
+.cycling-form .cycling-save input:not([type='checkbox']) {
+  width: 100%;
+}
+
+.cycling-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  line-height: 1.35;
+}
+
+.cycling-summary {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--inset);
+  font-weight: 600;
+}
+
+.cycling-stages {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.cycling-stages legend {
+  padding: 0 0 6px;
+}
+
+.cycling-stages[aria-busy='true'] ol {
+  opacity: 0.6;
+}
+
+.cycling-all,
+.cycling-week,
+.cycling-stage label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  column-gap: 8px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.cycling-all {
+  font-weight: 600;
+}
+
+.cycling-all input,
+.cycling-week input,
+.cycling-stage input {
+  margin: 0.2em 0 0;
+}
+
+.cycling-stages ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+}
+
+.cycling-stages li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.cycling-stage label {
+  padding: 6px 2px;
+}
+
+.cycling-stage:hover {
+  background: var(--inset);
+}
+
+.cycling-stage-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.cycling-stage-title {
+  font-weight: 600;
+}
+
+.cycling-stage-leg,
+.cycling-stage-climbs {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.cycling-stage-leg {
+  font-variant-numeric: tabular-nums;
+}
+
+.cycling-stage-left {
+  color: var(--warning-ink, #8a5a00);
+  font-size: var(--step--1);
+}
+
+.cycling-stage.off .cycling-stage-title,
+.cycling-stage.off .cycling-stage-climbs {
+  color: var(--ink-soft);
+  font-weight: normal;
+  text-decoration: line-through;
+}
+
+.cycling-transfer,
+.cycling-rest {
+  padding: 3px 2px 3px 28px;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.cycling-transfer::before {
+  content: '↳ ';
+}
+
+.cycling-rest {
+  background: var(--inset);
+  font-style: italic;
+}
+
+.cycling-save {
+  display: grid;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+.cycling-save > label:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+/* Each race edition a ready tour: its name and dates, opened to plan it. */
+.cycling-races {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cycling-race-item {
+  padding: 10px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+
+.cycling-race-item.open {
+  border-color: var(--blue);
+}
+
+.cycling-race-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cycling-race-item.open .cycling-form {
+  margin-top: 12px;
 }

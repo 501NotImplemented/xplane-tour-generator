@@ -253,6 +253,7 @@ const generatorFields = {
   mustPass: z
     .array(
       z.object({
+        ident: Ident.nullable().optional().describe('An airport given by its code'),
         name: Text(ApiLimit.maxTourNameLength).nullable().optional(),
         latitude: RuleLatitude,
         longitude: RuleLongitude,

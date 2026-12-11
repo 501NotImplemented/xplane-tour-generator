@@ -312,7 +312,8 @@
     "mustPass": "Survoler",
     "mustPassHint": "Un lieu par ligne : un code d’aérodrome, ou latitude et longitude, et un rayon en NM (2 sans rayon). Chacun devient un point de passage obligatoire de l’étape qui s’en écarte le moins ; le vol enregistré doit passer dans le rayon.",
     "pickOnMap": "Choisir des lieux sur la carte",
-    "pickDone": "Terminé"
+    "pickDone": "Terminé",
+    "hintMore": "En savoir plus"
   },
   "tours": {
     "title": "Circuits",
@@ -701,8 +702,7 @@
     "planModes": "Que planifier",
     "toursViews": "Pages des circuits",
     "settingsViews": "Pages des paramètres",
-    "settingsPaths": "Fichiers",
-    "cycling": "Course cycliste"
+    "settingsPaths": "Fichiers"
   },
   "dialog": {
     "cancel": "Annuler"
@@ -2184,14 +2184,12 @@
     }
   },
   "cycling": {
-    "title": "Voler une course cycliste",
+    "title": "Courses cyclistes",
     "intro": "Un grand tour cycliste sous forme de circuit : chaque étape de course devient une étape de vol, de l’aéroport le plus proche de la ville de départ à celui le plus proche de l’arrivée (scènes installées privilégiées), avec les ascensions de l’étape comme points à survoler. Les transferts entre étapes sont des étapes de mise en place. Seules les éditions dont l’organisateur a publié le parcours.",
     "none": "Aucune édition de course n’est encore connue.",
-    "edition": "Course",
     "source": "Étapes telles que lues le {{day}} :",
     "places": "Villes et ascensions placées d’après Wikidata ; certaines ascensions d’après OpenStreetMap (© contributeurs d’OpenStreetMap).",
     "stageLine": "{{number}}. {{day}} : {{start}} – {{finish}}",
-    "restDays": "Jours de repos : {{days}}.",
     "skipped": "Écartées, faute d’aéroport pour cet aéronef à proximité : {{stages}}.",
     "transfer": "Étape de mise en place {{from}} → {{to}}",
     "name": "Nom du circuit",
@@ -2204,7 +2202,13 @@
     "summary_other": "{{count}} étapes de course et {{transfers}} étapes de mise en place, {{nm}} NM.",
     "highPasses": "Plus haut que ce que cette classe d’aéronef atteint sans oxygène ({{ceiling, number}} ft) : contournez ces ascensions ou choisissez une autre classe.",
     "highPass": "Étape {{stage}} : {{name}}, {{elevation, number}} ft, franchi à {{cross, number}} ft ou plus",
-    "byWeek": "Un circuit par semaine de course (les jours de repos terminent une semaine), regroupés en un grand tour"
+    "byWeek": "Un circuit par semaine de course (les jours de repos terminent une semaine), regroupés en un grand tour",
+    "restDay": "Journée de repos, {{day}}",
+    "raceLine_one": "{{count}} étape, {{from}} – {{to}}",
+    "raceLine_many": "{{count}} étapes, {{from}} – {{to}}",
+    "raceLine_other": "{{count}} étapes, {{from}} – {{to}}",
+    "open": "Planifier cette course",
+    "close": "Fermer"
   },
   "terrain": {
     "title": "Relief le long de l’étape",

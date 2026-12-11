@@ -8,6 +8,8 @@ import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
 import type { TourWaypoint } from '../tour/tour-types';
 
 export interface MustPassPoint {
+  /** An airport given by its code: the waypoint keeps it. */
+  readonly ident?: string | null;
   readonly name?: string | null;
   readonly latitude: number;
   readonly longitude: number;
@@ -67,7 +69,7 @@ export const detourOf = (from: GeoPoint, point: GeoPoint, to: GeoPoint): number 
   greatCircleDistanceNm(from, to);
 
 const waypointOf = (point: MustPassPoint): TourWaypoint => ({
-  ident: null,
+  ident: point.ident ?? null,
   name: point.name ?? null,
   latitude: point.latitude,
   longitude: point.longitude,
