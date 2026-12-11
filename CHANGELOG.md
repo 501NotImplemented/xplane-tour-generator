@@ -28,6 +28,11 @@ section becomes the notes of the GitHub release.
   it by less than 1,000 ft. On the companion the aircraft rides on the
   strip, with "highest ground ahead". Heights from Open-Meteo
   (Copernicus DEM), kept once looked up; legs up to 400 NM.
+- How to tell a sight from the air: a cue for its kind ("walls and
+  towers, often on a hill or by water") and the size that helps, from
+  Wikidata (a summit's elevation, a tower's height, a dam's length, a
+  lake's area), in the leg's sights, the booklet and on the companion.
+  Sights found earlier get their sizes when looked up again.
 - Sights have 1 to 3 stars for how well known they are (how many
   Wikipedias write about them), in the leg's sights and the booklet.
 

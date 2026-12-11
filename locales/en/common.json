@@ -955,7 +955,35 @@
     },
     "lookingUp": "Asking Wikidata… The first lookup of a leg can take up to a minute; then it is kept.",
     "stars_one": "{{count}} star: {{sitelinks}} Wikipedias write about it",
-    "stars_other": "{{count}} stars: {{sitelinks}} Wikipedias write about it"
+    "stars_other": "{{count}} stars: {{sitelinks}} Wikipedias write about it",
+    "look": {
+      "castle": "walls and towers, often on a hill or by water",
+      "palace": "a large building with a formal park or courtyard",
+      "fortress": "star-shaped or ringed walls and earthworks",
+      "ruins": "broken walls, often on a height among trees",
+      "cathedral": "the tallest roof and spire of the town",
+      "monastery": "a walled group of churches with domes or spires",
+      "monument": "a statue or column on an open square or a hill",
+      "tower": "a slender tower above everything around",
+      "lighthouse": "a tower on the shore or a headland, often striped",
+      "bridge": "a long span across a river or a bay",
+      "dam": "a straight wall across a valley, a lake behind it",
+      "power-plant": "cooling towers or tall chimneys, often with plumes",
+      "lake": "open water, shaped as on the map",
+      "reservoir": "a lake with a straight dam at one end",
+      "waterfall": "white water in a gorge or below a cliff",
+      "mountain": "the highest summit around",
+      "volcano": "a cone, often bare at the top",
+      "island": "land standing out of the water",
+      "national-park": "wide forest, hills or wetland without towns"
+    },
+    "measure": {
+      "elevation": "summit {{value}} m ({{feet}} ft)",
+      "height": "{{value}} m ({{feet}} ft) high",
+      "lengthM": "{{value}} m long",
+      "lengthKm": "{{value}} km long",
+      "area": "{{value}} km²"
+    }
   },
   "vrp": {
     "title": "VFR reporting points",

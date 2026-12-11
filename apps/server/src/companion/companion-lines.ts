@@ -111,12 +111,16 @@ export function sightLine(t: (key: CompanionKey) => string, sight: SightAround):
 
 function sightLines(t: (key: CompanionKey) => string, sights: readonly SightAround[]): Line[] {
   if (sights.length === 0) return [];
+  // How to tell it: only for the first one ahead or below, the window is small.
+  const next = sights.find((sight) => sight.over || sight.minutes !== null);
   return [
     { text: t('companion.sights'), style: CompanionLineStyle.heading },
-    ...sights.map((sight): Line => ({
-      text: sightLine(t, sight),
-      style: sight.over ? 'ok' : 'text',
-    })),
+    ...sights.flatMap((sight): Line[] => [
+      { text: sightLine(t, sight), style: sight.over ? 'ok' : 'text' },
+      ...(sight === next && sight.look !== undefined
+        ? [{ text: `  ${sight.look}`, style: CompanionLineStyle.muted }]
+        : []),
+    ]),
   ];
 }
 

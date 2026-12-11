@@ -123,6 +123,8 @@ describe('the companion window text', () => {
       {
         id: 'Q1',
         name: 'Castle',
+        kind: 'castle' as const,
+        look: 'walls and towers',
         stars: 2 as const,
         distanceNm: 4.2,
         clock: 2,
@@ -133,6 +135,7 @@ describe('the companion window text', () => {
       {
         id: 'Q2',
         name: 'Lake',
+        kind: 'lake' as const,
         stars: 0 as const,
         distanceNm: 0.3,
         clock: 6,
@@ -147,6 +150,8 @@ describe('the companion window text', () => {
     expect(texts).toContain('<sights>');
     expect(texts).toContain('** Castle · 2h · 4.2 NM · 3 min');
     expect(texts).toContain('Lake · <below>');
+    // How to tell it: only under the first one ahead or below.
+    expect(texts.filter((text) => text.startsWith('  '))).toEqual(['  walls and towers']);
   });
 
   it('tells the highest ground ahead, and warns when the aircraft clears it by little', () => {

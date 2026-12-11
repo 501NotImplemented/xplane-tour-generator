@@ -34,6 +34,16 @@ export interface Sight {
   readonly url: string;
   /** Wikipedia articles about it: how well known it is. */
   readonly sitelinks: number;
+  /** Its size as Wikidata gives it, for telling it from the air; absent: none given. */
+  readonly size?: SightSize;
+}
+
+/** What Wikidata gives of a sight's size, in meters and square meters. */
+export interface SightSize {
+  readonly heightM?: number;
+  readonly lengthM?: number;
+  readonly areaM2?: number;
+  readonly elevationM?: number;
 }
 
 /** A VFR reporting point near a leg. */
@@ -152,6 +162,8 @@ export interface SightCandidate {
   readonly longitude: number;
   readonly url: string;
   readonly sitelinks: number;
+  /** Its size as Wikidata gives it, for telling it from the air; absent: none given. */
+  readonly size?: SightSize;
 }
 
 const sideOf = (crossNm: number): CourseSide =>

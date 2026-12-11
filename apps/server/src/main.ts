@@ -24,6 +24,7 @@ import {
   type CompanionState,
   sightsAround,
   companionStrip,
+  sightLookText,
   coursePosition,
   type RouteStrip,
   type Sight,
@@ -438,7 +439,10 @@ async function main(): Promise<void> {
             altitudeFeet: position.altitudeFeet,
           };
     return {
-      sights: sightsAround(sights ?? [], position),
+      sights: sightsAround(sights ?? [], position).map((sight) => ({
+        ...sight,
+        look: sightLookText(sight, companionText, language),
+      })),
       ...(strip === undefined || strip === null ? {} : { strip: companionStrip(strip, aircraft) }),
     };
   };
