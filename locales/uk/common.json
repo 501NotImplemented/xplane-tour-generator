@@ -2154,7 +2154,7 @@
     "none": "Поки немає жодного випуску гонки.",
     "edition": "Гонка",
     "source": "Етапи станом на {{day}}:",
-    "places": "Міста й перевали розміщено за Wikidata.",
+    "places": "Міста й перевали розміщено за Wikidata; частину перевалів — за OpenStreetMap (© OpenStreetMap contributors).",
     "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
     "restDays": "Дні відпочинку: {{days}}.",
     "skipped": "Пропущено, бо поблизу немає аеродрому для цього класу: {{stages}}.",

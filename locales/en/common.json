@@ -2068,7 +2068,7 @@
     "none": "No race edition is known yet.",
     "edition": "Race",
     "source": "Stages as read on {{day}}:",
-    "places": "Towns and climbs placed from Wikidata.",
+    "places": "Towns and climbs placed from Wikidata; some climbs from OpenStreetMap (© OpenStreetMap contributors).",
     "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
     "restDays": "Rest days: {{days}}.",
     "skipped": "Left out, no airport for this aircraft near: {{stages}}.",
