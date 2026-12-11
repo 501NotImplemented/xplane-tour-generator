@@ -35,6 +35,26 @@ export interface BadgeState {
   readonly earned: readonly BadgeLevel[];
 }
 
+/** A badge earned once is gold; a ladder's colour climbs with the level; null before level 1. */
+export function badgeTierAt(level: number, levels: number): BadgeTier | null {
+  if (level === 0) return null;
+  return levels === 1 ? BadgeTier.gold : (LevelTiers[level - 1] ?? null);
+}
+
+/** The badge levels one recorded flight reached, each as the badge stood then. */
+export function badgesOfFlight(badges: readonly BadgeState[], flightId: string): BadgeState[] {
+  return badges.flatMap((badge) =>
+    badge.earned
+      .filter((earned) => earned.flightId === flightId)
+      .map((earned) => ({
+        ...badge,
+        level: earned.level,
+        tier: badgeTierAt(earned.level, badge.levels),
+        earned: [earned],
+      })),
+  );
+}
+
 const timeOf = (item: BadgeItem): string => (item.kind === 'flight' ? item.facts.at : item.at);
 const ValueDecimals = 10;
 
@@ -71,13 +91,7 @@ export function pilotBadges(items: readonly BadgeItem[], context: BadgeContext):
       certificate: definition.certificate,
       levels: definition.ladder.length,
       level,
-      // A badge earned once is gold; a ladder's colour climbs with the level.
-      tier:
-        level === 0
-          ? null
-          : definition.ladder.length === 1
-            ? BadgeTier.gold
-            : (LevelTiers[level - 1] ?? null),
+      tier: badgeTierAt(level, definition.ladder.length),
       value: Math.round(value * ValueDecimals) / ValueDecimals,
       next: definition.ladder[level] ?? null,
       earned,

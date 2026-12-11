@@ -2393,6 +2393,26 @@ button.dragging {
   flex: none;
 }
 
+.flight-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 0.9em;
+  margin: 0.3em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flight-badges li {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.flight-badges .badge-medal {
+  width: 1.8em;
+  height: 1.8em;
+}
+
 .badge-medal.locked {
   opacity: 0.55;
 }

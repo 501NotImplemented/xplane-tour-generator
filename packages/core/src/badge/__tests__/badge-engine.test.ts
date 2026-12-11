@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { BadgeAirport, BadgeContext, BadgeItem } from '../badge-catalog';
-import { pilotBadges } from '../badge-engine';
+import { badgesOfFlight, pilotBadges } from '../badge-engine';
 import type { FlightFacts } from '../flight-facts';
 
 const airport = (extra: Partial<BadgeAirport> = {}): BadgeAirport => ({
@@ -191,5 +191,21 @@ describe('pilotBadges', () => {
     const states = pilotBadges([flight({ to: 'UKBB' }), flight(), flight()], islandContext);
     expect(states.find((b) => b.id === 'capital-gains')?.value).toBe(1);
     expect(states.find((b) => b.id === 'island-hopper')?.value).toBe(1);
+  });
+
+  it('lists the badge levels one flight reached', () => {
+    const items = [flight(), flight()];
+    const [first, second] = items.map((item) => (item.kind === 'flight' ? item.facts.id : ''));
+    const states = pilotBadges(items, context);
+    // The first flight reaches level 1 of many badges; the second, nothing new.
+    expect(badgesOfFlight(states, second ?? '')).toEqual([]);
+    const reached = badgesOfFlight(states, first ?? '');
+    expect(reached.length).toBeGreaterThan(0);
+    for (const badge of reached) {
+      expect(badge.earned).toHaveLength(1);
+      expect(badge.earned[0]?.flightId).toBe(first);
+      expect(badge.tier).not.toBeNull();
+    }
+    expect(badgesOfFlight(states, 'none')).toEqual([]);
   });
 });

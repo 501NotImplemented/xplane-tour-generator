@@ -52,6 +52,13 @@ export interface CompanionLeg {
   readonly timetable: string | null;
 }
 
+/** A badge level the last flight earned, its name in the UI language. */
+export interface CompanionBadge {
+  readonly name: string;
+  readonly level: number;
+  readonly levels: number;
+}
+
 export interface CompanionState {
   /** Null when no tour is active. */
   readonly tour: {
@@ -76,6 +83,8 @@ export interface CompanionState {
   /** The current leg's rules checked on the flight so far; empty when no flight. */
   readonly liveRules: readonly LiveRule[];
   readonly checklist: readonly ChecklistLine[];
+  /** Badges the flight that just ended earned (for an hour after it); absent or empty: none. */
+  readonly newBadges?: readonly CompanionBadge[];
   readonly at: string;
 }
 

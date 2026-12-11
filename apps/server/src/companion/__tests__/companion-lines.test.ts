@@ -104,4 +104,17 @@ describe('the companion window text', () => {
     }));
     expect(companionLines(state({ checklist }), t).lines).toHaveLength(MaxCompanionLines);
   });
+
+  it("shows the last flight's new badges, with or without a tour", () => {
+    const newBadges = [
+      { name: 'Greaser', level: 1, levels: 6 },
+      { name: 'Night Owl', level: 1, levels: 1 },
+    ];
+    const texts = companionLines(state({ newBadges }), t).lines.map((line) => line.text);
+    expect(texts).toContain('<newBadges>');
+    expect(texts).toContain('Greaser 1/6');
+    expect(texts).toContain('Night Owl');
+    const idle = companionLines(state({ tour: null, newBadges }), t).lines.map((l) => l.text);
+    expect(idle).toEqual(['<noTour>', '<newBadges>', 'Greaser 1/6', 'Night Owl']);
+  });
 });

@@ -27,6 +27,7 @@ export const CompanionKeys = [
   'companion.ruleBroken',
   'companion.ruleAfterLanding',
   'companion.ruleShown',
+  'companion.newBadges',
   'flights.ruleDeparture',
   'flights.ruleDestination',
   'flights.ruleFullStop',

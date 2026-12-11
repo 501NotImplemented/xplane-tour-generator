@@ -131,6 +131,8 @@ export interface HttpServerServices {
   readonly awards?: AwardLibrary;
   /** What the badges learned and told; absent: no badges. */
   readonly badges?: BadgeStore;
+  /** Given the API once made: the companion asks it which badges a flight earned. */
+  readonly onApi?: (api: TourApi) => void;
   /** Small islands for the badges (data/areas); absent: no island badges. */
   readonly islands?: () => Promise<readonly Island[]>;
   /** The pilot's timetables read from pictures; absent: not offered. */
@@ -314,6 +316,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.scoreWeights === undefined ? {} : { scoreWeights: services.scoreWeights.get }),
     ...(services.regionName === undefined ? {} : { regionName: services.regionName }),
   });
+  services.onApi?.(api);
   const app = Fastify({
     loggerInstance: services.logger,
     logController: new LogController({ disableRequestLogging: true }),

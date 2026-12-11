@@ -122,11 +122,20 @@ const CompanionScript = `'use strict';
       }).join(' · ')));
     }
   }
+  function badges(state) {
+    if (!state.newBadges || state.newBadges.length === 0) return;
+    add(app, el('h2', S['companion.newBadges']));
+    var card = add(app, el('div', null, 'card'));
+    state.newBadges.forEach(function (b) {
+      add(card, el('div', b.levels > 1 ? b.name + ' ' + b.level + '/' + b.levels : b.name, 'ok'));
+    });
+  }
   function render(state) {
     clear();
     if (state.tour === null) {
       add(app, el('h1', S['companion.title']));
       add(app, el('p', S['companion.noTour'], 'muted'));
+      badges(state);
       return;
     }
     add(app, el('h1', state.tour.name));
@@ -135,6 +144,7 @@ const CompanionScript = `'use strict';
       add(app, el('p', S['companion.flight'] + ': ' + state.flight.state + ' · ' + state.flight.airborneMinutes
         + ' min · ' + state.flight.distanceNm + ' NM', 'ok'));
     }
+    badges(state);
     if (state.current === null) add(app, el('p', S['companion.allDone'], 'ok'));
     else leg(S['companion.current'], state.current);
     if (state.liveRules.length > 0) {

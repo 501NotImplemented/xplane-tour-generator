@@ -36,6 +36,9 @@ section becomes the notes of the GitHub release.
   ones that need no track; a flight with a teleport or replay earns
   none. A note tells each new level once; the first time, how many your
   past flights already earned. Kept in `badges.json`.
+- A recorded flight in the logbook shows the badges it earned, and the
+  companion (the window in X-Plane and the tablet page) lists the new
+  badges for an hour after a flight ends.
 - Two more badges: Capital Gains (a landing within 25 NM of a country's
   capital, from Wikidata) and Island Hopper (small islands under
   25,000 km², from Natural Earth). Seven Continents, Homeland, Line
