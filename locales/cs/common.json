@@ -316,7 +316,11 @@
     "more": "Další možnosti",
     "preferSights": "Kolem známých míst",
     "preferSightsHint": "Nejdřív trasy, jejichž etapy vedou kolem hradů, jezer, hor a podobných míst známých aspoň deseti Wikipediím (do 5 NM od kurzu). Seznam je součástí aplikace (Wikidata).",
-    "scoreSights": "místa {{sights, number}}"
+    "scoreSights": "místa {{sights, number}}",
+    "mustPass": "Přeletět nad",
+    "mustPassHint": "Jedno místo na řádek: kód letiště, nebo šířka a délka, a poloměr v NM (bez něj 2). Každé se stane povinným bodem úseku, který se nejméně odchýlí; zaznamenaný let musí projít v poloměru.",
+    "pickOnMap": "Vybrat místa na mapě",
+    "pickDone": "Hotovo"
   },
   "tours": {
     "title": "Okruhy",
@@ -1027,7 +1031,9 @@
     "density": "Kolik pamětihodností každá etapa ukáže",
     "fewer": "Méně",
     "normal": "Normálně",
-    "more": "Více"
+    "more": "Více",
+    "waypointAdd": "+ povinný bod trati",
+    "waypointRemove": "✓ povinný bod trati (odebrat)"
   },
   "vrp": {
     "title": "Hlásné body VFR",

@@ -3,6 +3,7 @@
  * text fields the form shows, and back, with the checks a pilot can fix
  * before saving. Pure; the server checks again (rule-schema.ts).
  */
+import type { TFunction } from 'i18next';
 import {
   CommonKey,
   DiversionCredit,
@@ -87,6 +88,14 @@ const DayLength = 'YYYY-MM-DD'.length;
 
 const ok = <T>(value: T): FormResult<T> => ({ ok: true, value });
 const fail = <T>(error: FormError): FormResult<T> => ({ ok: false, error });
+
+/** What a form error says, in the pilot's language. */
+export function formErrorText(error: FormError, t: TFunction): string {
+  return t(error.key, {
+    field: error.field === undefined ? '' : t(error.field),
+    line: error.line ?? '',
+  });
+}
 
 const text = (value: number | null | undefined): string =>
   value === null || value === undefined ? '' : String(value);

@@ -300,7 +300,11 @@
     "more": "Weitere Optionen",
     "preferSights": "An bekannten Sehenswürdigkeiten vorbei",
     "preferSightsHint": "Routen, deren Etappen an Burgen, Seen, Bergen und Ähnlichem vorbeiführen, die mindestens zehn Wikipedias kennen (bis 5 NM vom Kurs), kommen zuerst. Die Sammlung ist in der App enthalten (Wikidata).",
-    "scoreSights": "Sehenswertes {{sights, number}}"
+    "scoreSights": "Sehenswertes {{sights, number}}",
+    "mustPass": "Überfliegen",
+    "mustPassHint": "Ein Ort pro Zeile: ein Flugplatzcode oder Breite und Länge, und ein Radius in NM (ohne Angabe 2). Jeder wird Pflichtwegpunkt der Etappe, die am wenigsten abweicht; der aufgezeichnete Flug muss innerhalb des Radius vorbeiführen.",
+    "pickOnMap": "Orte auf der Karte wählen",
+    "pickDone": "Fertig"
   },
   "tours": {
     "title": "Touren",
@@ -997,7 +1001,9 @@
     "density": "Wie viele Sehenswürdigkeiten jede Etappe zeigt",
     "fewer": "Weniger",
     "normal": "Normal",
-    "more": "Mehr"
+    "more": "Mehr",
+    "waypointAdd": "+ Pflichtwegpunkt",
+    "waypointRemove": "✓ Pflichtwegpunkt (entfernen)"
   },
   "vrp": {
     "title": "VFR-Meldepunkte",

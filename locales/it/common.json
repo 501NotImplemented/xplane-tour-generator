@@ -308,7 +308,11 @@
     "more": "Altre opzioni",
     "preferSights": "Passando per luoghi noti",
     "preferSightsHint": "Prima le rotte le cui tratte passano vicino a castelli, laghi, montagne e simili noti ad almeno dieci Wikipedia (entro 5 NM dalla rotta). L’elenco è incluso nell’app (Wikidata).",
-    "scoreSights": "luoghi {{sights, number}}"
+    "scoreSights": "luoghi {{sights, number}}",
+    "mustPass": "Sorvolare",
+    "mustPassHint": "Un luogo per riga: un codice di aeroporto, oppure latitudine e longitudine, e un raggio in NM (2 se manca). Ognuno diventa un punto di passaggio obbligatorio della tratta che devia meno; il volo registrato deve passare entro il raggio.",
+    "pickOnMap": "Scegli luoghi sulla mappa",
+    "pickDone": "Fatto"
   },
   "tours": {
     "title": "Tour",
@@ -1012,7 +1016,9 @@
     "density": "Quanti luoghi d'interesse mostra ogni tratta",
     "fewer": "Meno",
     "normal": "Normale",
-    "more": "Di più"
+    "more": "Di più",
+    "waypointAdd": "+ punto di passaggio obbligatorio",
+    "waypointRemove": "✓ punto di passaggio obbligatorio (togli)"
   },
   "vrp": {
     "title": "Punti di riporto VFR",

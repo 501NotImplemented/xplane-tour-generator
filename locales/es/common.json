@@ -308,7 +308,11 @@
     "more": "Más opciones",
     "preferSights": "Por lugares conocidos",
     "preferSightsHint": "Primero las rutas cuyos tramos pasan por castillos, lagos, montañas y similares conocidos por al menos diez Wikipedias (a 5 NM del rumbo). La lista viene con la aplicación (Wikidata).",
-    "scoreSights": "lugares {{sights, number}}"
+    "scoreSights": "lugares {{sights, number}}",
+    "mustPass": "Sobrevolar",
+    "mustPassHint": "Un lugar por línea: un código de aeródromo, o latitud y longitud, y un radio en NM (2 si no se indica). Cada uno se convierte en punto de paso obligatorio del tramo que menos se desvía; el vuelo grabado debe pasar dentro del radio.",
+    "pickOnMap": "Elegir lugares en el mapa",
+    "pickDone": "Listo"
   },
   "tours": {
     "title": "Tours",
@@ -1012,7 +1016,9 @@
     "density": "Cuántos lugares de interés muestra cada tramo",
     "fewer": "Menos",
     "normal": "Normal",
-    "more": "Más"
+    "more": "Más",
+    "waypointAdd": "+ punto de paso obligatorio",
+    "waypointRemove": "✓ punto de paso obligatorio (quitar)"
   },
   "vrp": {
     "title": "Puntos de notificación VFR",

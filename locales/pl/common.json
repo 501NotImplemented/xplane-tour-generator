@@ -316,7 +316,11 @@
     "more": "Więcej opcji",
     "preferSights": "Obok znanych miejsc",
     "preferSightsHint": "Najpierw trasy, których etapy mijają zamki, jeziora, góry i podobne miejsca znane co najmniej dziesięciu Wikipediom (do 5 NM od kursu). Zestaw jest częścią aplikacji (Wikidata).",
-    "scoreSights": "miejsca {{sights, number}}"
+    "scoreSights": "miejsca {{sights, number}}",
+    "mustPass": "Przelecieć nad",
+    "mustPassHint": "Jedno miejsce w wierszu: kod lotniska albo szerokość i długość, i promień w NM (bez niego 2). Każde staje się obowiązkowym punktem odcinka, który najmniej odbiega; zapisany lot musi przejść w promieniu.",
+    "pickOnMap": "Wybierz miejsca na mapie",
+    "pickDone": "Gotowe"
   },
   "tours": {
     "title": "Trasy",
@@ -1027,7 +1031,9 @@
     "density": "Ile atrakcji pokazuje każdy etap",
     "fewer": "Mniej",
     "normal": "Normalnie",
-    "more": "Więcej"
+    "more": "Więcej",
+    "waypointAdd": "+ obowiązkowy punkt trasy",
+    "waypointRemove": "✓ obowiązkowy punkt trasy (usuń)"
   },
   "vrp": {
     "title": "Punkty meldunkowe VFR",

@@ -9,7 +9,7 @@ import { Fragment, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CommonKey, timetableFlightSummary, type RouteLeg, type TourLeg } from '@xtour/core';
 import { LegBriefing } from './LegBriefing';
-import { LegSights } from './LegSights';
+import { LegSights, type SightWaypointAction } from './LegSights';
 import { compactDuration, legAltitude, simBriefUrl, type LegAirport } from './leg-view';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from './route-description';
 
@@ -23,6 +23,7 @@ export function LegTable<Leg extends RouteLeg>({
   details,
   spokes,
   notes,
+  sightWaypoint,
 }: {
   legs: readonly Leg[];
   airports: readonly LegAirport[];
@@ -36,6 +37,8 @@ export function LegTable<Leg extends RouteLeg>({
   spokes?: readonly number[];
   /** Warnings of each leg, marked by its number. */
   notes?: ReadonlyMap<number, readonly { readonly text: string; readonly problem: boolean }[]>;
+  /** Sights of a leg can be made its mandatory waypoints (a saved tour). */
+  sightWaypoint?: (index: number) => SightWaypointAction | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const [open, setOpen] = useState<ReadonlySet<number>>(new Set());
@@ -161,6 +164,7 @@ export function LegTable<Leg extends RouteLeg>({
                         to={leg.to}
                         distanceNm={leg.distanceNm}
                         plannedFeet={altitude}
+                        waypoint={sightWaypoint?.(index)}
                       />
                       <LegBriefing from={leg.from} to={leg.to} departureToo={index === 0} />
                     </td>
