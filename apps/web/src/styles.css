@@ -268,6 +268,10 @@ body {
 }
 
 .panel {
+  /* A positioned scroller: absolutely placed screen-reader text inside it
+     (.visually-hidden) scrolls with the panel instead of stretching the
+     page, which used to push the top bar out of view. */
+  position: relative;
   overflow-y: auto;
   border-right: 1px solid var(--rule);
   background: var(--surface);
@@ -2359,6 +2363,75 @@ button.dragging {
 
 .award-badge {
   flex: none;
+}
+
+/* The pilot's badges (Logbook → Badges). */
+.badge-family h3 {
+  margin: 1em 0 0.5em;
+}
+
+.badge-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17em, 1fr));
+  gap: 0.75em 1.25em;
+}
+
+.badge-tile {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75em;
+}
+
+.badge-tile.locked .badge-name {
+  color: var(--ink-soft);
+}
+
+.badge-medal {
+  flex: none;
+}
+
+.flight-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 0.9em;
+  margin: 0.3em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flight-badges li {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.flight-badges .badge-medal {
+  width: 1.8em;
+  height: 1.8em;
+}
+
+.badge-medal.locked {
+  opacity: 0.55;
+}
+
+.badge-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15em;
+  min-width: 0;
+}
+
+.badge-name {
+  font-weight: 600;
+}
+
+.badge-text progress {
+  width: 100%;
+  max-width: 12em;
+  height: 0.5em;
 }
 
 .award-badge-ident {

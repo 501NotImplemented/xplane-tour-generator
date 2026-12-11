@@ -24,6 +24,7 @@ export * from './metar';
 export * from './taf';
 export * from './aircraft-profile-library';
 export * from './award-library';
+export * from './badge-store';
 export * from './wikidata-sights';
 export * from './openaip-reporting-points';
 export * from './openaip-airspaces';

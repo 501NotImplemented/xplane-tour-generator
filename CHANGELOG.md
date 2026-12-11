@@ -26,6 +26,38 @@ section becomes the notes of the GitHub release.
   the tour, its dates and how the legs were shown flown, and the pilot's
   name (typed on the page, kept in the browser only); print it, or save
   it as a PDF from the print dialog.
+- Badges (Logbook → Badges): 54 badges for what you fly, after
+  Untappd's: airports (grass, water, heliports, high, short, large,
+  scenery installed), aircraft classes and types, countries, continents,
+  the oblasts of Ukraine, lines crossed (equator, prime meridian, date
+  line, polar circles), hours, miles, finished tours, days of the year,
+  and 16 hidden ones. Up to six levels each (1, 5, 10, 25, 50, 100;
+  bronze to platinum). Recorded flights earn them all; logbook lines the
+  ones that need no track; a flight with a teleport or replay earns
+  none. A note tells each new level once; the first time, how many your
+  past flights already earned. Kept in `badges.json`.
+- A recorded flight in the logbook shows the badges it earned, and the
+  companion (the window in X-Plane and the tablet page) lists the new
+  badges for an hour after a flight ends.
+- Two more badges: Capital Gains (a landing within 25 NM of a country's
+  capital, from Wikidata) and Island Hopper (small islands under
+  25,000 km², from Natural Earth). Seven Continents, Homeland, Line
+  Crosser and To the Moon and Back give a printable certificate, like a
+  tour's. The MCP server has `list_badges`.
+- Badges for landings, time and weather, and emergencies (20 more, 74
+  in all): Greaser (60 fpm or softer), Hat Trick, Crosswind Cowboy (15,
+  20, 25 kt), Night Owl, In the Soup, Singing in the Rain, Brass Monkey,
+  Desert Heat; Engine Out, Dead Stick, Fire in the Hole, Gear Up Ego
+  Down, Partial Panel, Hydraulic Hero, Lights Out, Off-Field Hero; and
+  hidden Kangaroo, Crater Maker, Miracle on the Hudson, Murphy's Law.
+  The recorder now keeps each touchdown's sink rate (from the
+  variometer), G, crosswind, the sun, visibility, rain, temperature and
+  gear, and X-Plane's own failures that began in the flight. An
+  emergency counts when the failure began in the air and the flight
+  ended in a stop without a crash. These need the updated plugin; an
+  older plugin still works, without them.
+- Helicopter ICAO types (R22, R44, Bell 407, S-76 and more) are
+  helicopters now, not light pistons.
 - Event catalog: arrival pages of the organisers (read 2026-12-10) for
   Classic Fighters Omaka, Abbotsford, Shuttleworth, Popham, Aviatická
   pouť, Triple Tree, Valdez, the AOPA Buckeye fly-in, SleapKosh and
@@ -34,6 +66,13 @@ section becomes the notes of the GitHub release.
   Bloomfield) come first on the last leg. Dittinger Flugtage says it
   takes no fly-in aircraft. SleapKosh and Blakesburg get their 2027
   dates from the organisers' pages.
+
+### Fixed
+
+- Quitting from the tray no longer stops the application with an error
+  before it has saved the flight in progress and cleaned up.
+- The top bar no longer scrolls out of view when a tour's leg table is open in the side panel.
+- A tour photo is looked for again later when Wikimedia is busy or offline, instead of an error.
 
 ## 0.5.0
 

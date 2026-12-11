@@ -13,6 +13,7 @@ import path from 'node:path';
 import { z } from 'zod';
 import {
   FlightEndReason,
+  FailureSystem,
   FlightEventKind,
   FlightFormat,
   LegOutcome,
@@ -73,7 +74,14 @@ export const FlightSchema = z.object({
   endReason: z.enum(values(FlightEndReason)),
   startedAirborne: z.boolean(),
   aircraft: z
-    .object({ icao: Text, tailNumber: Text, relativePath: Text, maxWeightKg: z.number() })
+    .object({
+      icao: Text,
+      tailNumber: Text,
+      relativePath: Text,
+      maxWeightKg: z.number(),
+      engines: z.number().int().min(0).exactOptional(),
+      retractableGear: z.boolean().exactOptional(),
+    })
     .nullable(),
   departure: Place,
   arrival: Place.nullable(),
@@ -91,6 +99,17 @@ export const FlightSchema = z.object({
         rate: z.number().exactOptional(),
         distanceNm: z.number().exactOptional(),
         sinkRateFpm: z.number().exactOptional(),
+        gForce: z.number().exactOptional(),
+        crosswindKnots: z.number().exactOptional(),
+        headwindKnots: z.number().exactOptional(),
+        sunPitchDegrees: z.number().exactOptional(),
+        temperatureC: z.number().exactOptional(),
+        visibilitySm: z.number().exactOptional(),
+        precipitation: z.number().exactOptional(),
+        gearDown: z.boolean().exactOptional(),
+        system: z.enum(values(FailureSystem)).exactOptional(),
+        engine: z.number().int().min(0).exactOptional(),
+        airborne: z.boolean().exactOptional(),
         latitude: z.number().exactOptional(),
         longitude: z.number().exactOptional(),
       }),

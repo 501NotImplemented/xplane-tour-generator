@@ -13,6 +13,7 @@ import { GrandBooklet } from './booklet/GrandBooklet';
 import { AwardCertificate } from './booklet/AwardCertificate';
 import { ConfirmProvider } from './ConfirmDialog';
 import { LengthUnitProvider } from './length-unit';
+import { BadgeCertificate } from './booklet/BadgeCertificate';
 import '@fontsource/b612-mono/400.css';
 import '@fontsource/b612-mono/700.css';
 import './styles.css';
@@ -28,6 +29,7 @@ async function start(): Promise<void> {
   const booklet = query.get(BookletPage.tourParameter);
   const grandBooklet = query.get(BookletPage.grandTourParameter);
   const certificate = query.get(BookletPage.certificateParameter);
+  const badgeCertificate = query.get(BookletPage.badgeCertificateParameter);
   await initializeI18n(query.get(BookletPage.languageParameter) ?? health.uiLanguage);
 
   const container = document.getElementById('root');
@@ -45,6 +47,8 @@ async function start(): Promise<void> {
               tourId={certificate}
               version={query.get(BookletPage.versionParameter) ?? ''}
             />
+          ) : badgeCertificate !== null ? (
+            <BadgeCertificate badgeId={badgeCertificate} />
           ) : (
             <App />
           )}

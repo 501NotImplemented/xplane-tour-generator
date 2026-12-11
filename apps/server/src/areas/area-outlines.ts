@@ -6,11 +6,13 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { gunzipSync } from 'node:zlib';
-import { AreaCodePattern, type AreaOutline } from '@xtour/core';
+import { AreaCodePattern, type AreaOutline, type Island } from '@xtour/core';
 
 export const AreaFile = {
   countries: 'countries.json.gz',
   regions: 'regions.json.gz',
+  /** Small islands with airports, for the badges (scripts/build-islands.mjs). */
+  islands: 'islands.json.gz',
 } as const;
 
 type AreaTable = Readonly<Record<string, Omit<AreaOutline, 'code'>>>;
@@ -39,5 +41,22 @@ export class AreaOutlines {
       this.tables.set(file, table);
     }
     return table;
+  }
+
+  private islandList: Promise<readonly Island[]> | undefined;
+
+  /** The islands the badges know; read once. */
+  islands(): Promise<readonly Island[]> {
+    if (this.islandList === undefined) {
+      const read = readFile(path.join(this.directory, AreaFile.islands)).then(
+        (bytes) =>
+          (JSON.parse(gunzipSync(bytes).toString('utf8')) as { islands: Island[] }).islands,
+      );
+      read.catch(() => {
+        this.islandList = undefined;
+      });
+      this.islandList = read;
+    }
+    return this.islandList;
   }
 }

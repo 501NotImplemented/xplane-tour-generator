@@ -32,6 +32,7 @@ import {
   type CompanionStatus,
   type TafReports,
   type PilotStatisticsResponse,
+  type BadgesResponse,
   type TourAward,
   type AircraftPerformance,
   type AircraftProfile,
@@ -48,6 +49,7 @@ import {
   bookletPagePath,
   grandBookletPagePath,
   certificatePagePath,
+  badgeCertificatePagePath,
   type AirportMapPoint,
   type AirportSearchFilters,
   type CountrySummary,
@@ -934,6 +936,8 @@ export const api = {
   grandBookletUrl: (id: string, language: string): string => grandBookletPagePath(id, language),
   certificateUrl: (id: string, version: string, language: string): string =>
     certificatePagePath(id, version, language),
+  badgeCertificateUrl: (id: string, language: string): string =>
+    badgeCertificatePagePath(id, language),
 
   /** The tour's booklet printed to PDF by the server (takes a few seconds). */
   bookletPdf: async (id: string, language: string): Promise<Blob> =>
@@ -1057,6 +1061,11 @@ export const api = {
         awards: TourAward[];
       }
     ).awards,
+  /** The pilot's badges and the levels not told yet. */
+  badges: (): Promise<BadgesResponse> => send('GET', ApiPath.badges),
+  /** These badge levels ("grass-roots:2") have been shown to the pilot. */
+  badgesSeen: (keys: readonly string[]): Promise<{ seen: number }> =>
+    send('POST', ApiPath.badgesSeen, { keys }),
   pilotStatistics: async (): Promise<PilotStatisticsResponse> =>
     (
       await expectOk(await fetch(ApiPath.pilotStatistics))

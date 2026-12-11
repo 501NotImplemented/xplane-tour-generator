@@ -160,5 +160,6 @@ Your tours, flights and settings stay on your computer. The app goes
 online for map tiles, weather, photos and the catalog, and works without
 an account. In English and Ukrainian.
 
+A first tour step by step, with pictures: [docs/help](docs/help/README.md).
 What is new in each version: [CHANGELOG.md](CHANGELOG.md). Building from
 source: [docs/development.md](docs/development.md).

@@ -30,6 +30,8 @@ import { NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { AirportsCard } from './AirportsCard';
 import { FlightsCard } from './FlightsCard';
 import { StatisticsCard } from './StatisticsCard';
+import { BadgesCard } from './BadgesCard';
+import { BadgeNews } from './BadgeNews';
 import { AircraftProfilesCard } from './AircraftProfilesCard';
 import { FerryPlannerCard } from './FerryPlannerCard';
 import { CyclingRaceCard } from './CyclingRaceCard';
@@ -463,8 +465,10 @@ export function App() {
                         onOffRoute={setOffRoute}
                       />
                     </>
-                  ) : (
+                  ) : logbookView === LogbookView.statistics ? (
                     <StatisticsCard lastFlightId={lastFlightId} onShow={setStatisticsRoute} />
+                  ) : (
+                    <BadgesCard lastFlightId={lastFlightId} />
                   )}
                 </div>
               </>,
@@ -526,6 +530,7 @@ export function App() {
                 </div>
               </>,
             )}
+            <BadgeNews lastFlightId={lastFlightId} />
             <ToastHost />
           </aside>
           <PanelResizer width={panelWidth} onWidth={setPanelWidth} />

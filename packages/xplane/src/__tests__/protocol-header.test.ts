@@ -2,6 +2,7 @@
 // that header and checks it against the TypeScript registry, so the plugin and
 // the server cannot drift apart (plan, section 26).
 import { describe, expect, it } from 'vitest';
+import { FailureFields } from '@xtour/core';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
@@ -56,5 +57,13 @@ describe('protocol.h', () => {
       ([field, definition]) => ({ field, dataref: definition.name, kind: definition.type }),
     );
     expect(rows).toEqual(expected);
+  });
+});
+
+describe('failure fields', () => {
+  it('are telemetry fields of the registry', () => {
+    for (const field of Object.values(FailureFields).flat()) {
+      expect(TelemetryDataRefs).toHaveProperty(field);
+    }
   });
 });

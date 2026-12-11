@@ -3,7 +3,13 @@
  * 2): the same state as the tablet page, as lines of text in the UI
  * language. The plugin only draws them; all wording is decided here.
  */
-import { LiveRuleState, type CompanionLeg, type CompanionState, type LiveRule } from '@xtour/core';
+import {
+  LiveRuleState,
+  type CompanionBadge,
+  type CompanionLeg,
+  type CompanionState,
+  type LiveRule,
+} from '@xtour/core';
 import {
   CompanionLineStyle,
   MaxCompanionLineLength,
@@ -90,6 +96,19 @@ function legLines(t: (key: CompanionKey) => string, title: string, leg: Companio
   return lines;
 }
 
+/** "Greaser", "Crosswind Cowboy 2/3": a badge the last flight earned. */
+export function badgeLine(badge: CompanionBadge): string {
+  return badge.levels > 1 ? `${badge.name} ${badge.level}/${badge.levels}` : badge.name;
+}
+
+function badgeLines(t: (key: CompanionKey) => string, badges: readonly CompanionBadge[]): Line[] {
+  if (badges.length === 0) return [];
+  return [
+    { text: t('companion.newBadges'), style: CompanionLineStyle.heading },
+    ...badges.map((badge): Line => ({ text: badgeLine(badge), style: 'ok' })),
+  ];
+}
+
 /** The window's title and lines, bounded to what the plugin takes. */
 export function companionLines(
   state: CompanionState,
@@ -98,7 +117,10 @@ export function companionLines(
   if (state.tour === null) {
     return {
       title: t('companion.title'),
-      lines: [{ text: t('companion.noTour'), style: 'muted' }],
+      lines: [
+        { text: t('companion.noTour'), style: CompanionLineStyle.muted },
+        ...badgeLines(t, state.newBadges ?? []),
+      ].slice(0, MaxCompanionLines),
     };
   }
   const lines: Line[] = [
@@ -113,6 +135,7 @@ export function companionLines(
       style: 'ok',
     });
   }
+  lines.push(...badgeLines(t, state.newBadges ?? []));
   if (state.current === null) lines.push({ text: t('companion.allDone'), style: 'ok' });
   else lines.push(...legLines(t, t('companion.current'), state.current));
   lines.push(...ruleLines(t, state.liveRules));

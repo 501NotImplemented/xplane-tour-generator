@@ -16,8 +16,11 @@ import {
   type LogbookEntry,
   type ReplayPoint,
   type TrackSegment,
+  badgesOfFlight,
+  type BadgeState,
 } from '@xtour/core';
 import { api } from './api-client';
+import { BadgeMedal } from './BadgesCard';
 import { FlightFidelity } from './FlightFidelity';
 import { FlightReplay } from './FlightReplay';
 import { flightLegText, flightText, ruleText } from './flight-view';
@@ -68,8 +71,14 @@ export function FlightsCard({ lastFlightId, onOpen, onReplay, onOffRoute }: Flig
     onOpen(flight);
   };
   const [error, setError] = useState<string>();
+  const [badges, setBadges] = useState<readonly BadgeState[]>([]);
 
   useEffect(() => {
+    // The badges each recorded flight earned; the logbook shows without them.
+    api.badges().then(
+      (answer) => setBadges(answer.badges),
+      () => setBadges([]),
+    );
     api.flights().then(setFlights, (failure: unknown) => setError(String(failure)));
     // X-Plane's logbook may be missing or unread: the recorded flights still show.
     api.pilotLogbook().then(
@@ -150,6 +159,7 @@ export function FlightsCard({ lastFlightId, onOpen, onReplay, onOffRoute }: Flig
                 row={row}
                 flight={row.flight}
                 open={open?.id === row.flight.id ? open : undefined}
+                badges={badgesOfFlight(badges, row.flight.id)}
                 onToggle={toggle}
                 onReplay={onReplay}
                 onOffRoute={onOffRoute}
@@ -176,6 +186,7 @@ function RecordedFlight({
   row,
   flight,
   open,
+  badges,
   onToggle,
   onReplay,
   onOffRoute,
@@ -183,6 +194,7 @@ function RecordedFlight({
   readonly row: LogbookRow;
   readonly flight: FlightSummary;
   readonly open: FlightRecord | undefined;
+  readonly badges: readonly BadgeState[];
   readonly onToggle: (flight: FlightSummary) => void;
   readonly onReplay: (point: ReplayPoint | undefined) => void;
   readonly onOffRoute: (segments: readonly TrackSegment[]) => void;
@@ -206,6 +218,21 @@ function RecordedFlight({
       >
         {flightLegText(flight, t)}
       </div>
+      {badges.length > 0 && (
+        <ul className="flight-badges" aria-label={t(CommonKey.logbookBadges)}>
+          {badges.map((badge) => {
+            const name = t(`badges.${badge.id}.name`);
+            const label =
+              badge.levels > 1 ? t(CommonKey.badgesLevelLine, { name, level: badge.level }) : name;
+            return (
+              <li key={`${badge.id}:${badge.level}`} title={t(`badges.${badge.id}.text`)}>
+                <BadgeMedal badge={badge} label={label} />
+                <span className="small">{label}</span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
       {open !== undefined && <FlightReplay flight={open} onPoint={onReplay} />}
       {open !== undefined && <FlightFidelity flight={open} onOffRoute={onOffRoute} />}
       {open?.validation !== undefined && open.validation !== null && (
