@@ -25,7 +25,8 @@
   },
   "map": {
     "title": "Trasa",
-    "caption": "Etapy ponumerowane w kolejności lotu."
+    "caption": "Etapy ponumerowane w kolejności lotu.",
+    "marks": "Zielone trójkąty: miejsca warte uwagi; niebieskie kropki: punkty meldowania VFR (wypełnione: obowiązkowe)."
   },
   "table": {
     "title": "Etapy",

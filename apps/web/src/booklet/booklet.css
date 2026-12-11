@@ -242,6 +242,30 @@ body:has(.booklet) {
   stroke-width: 4px;
 }
 
+.booklet .route-map .sight-mark {
+  fill: #2f8a3e;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+}
+
+.booklet .route-map .point-mark {
+  fill: #ffffff;
+  stroke: #1d3f8f;
+  stroke-width: 2;
+}
+
+.booklet .route-map .point-mark.compulsory {
+  fill: #1d3f8f;
+}
+
+.booklet .route-map .mark-label {
+  font-size: 11px;
+  fill: #24572c;
+  paint-order: stroke;
+  stroke: #ffffff;
+  stroke-width: 3px;
+}
+
 .booklet .route-map .leg-number {
   fill: var(--booklet-route);
 }

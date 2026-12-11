@@ -118,3 +118,39 @@ export function pathData(view: MapView, geometries: readonly MapGeometry[]): str
   }
   return parts.join('');
 }
+
+/** A sight or a VFR reporting point on the printed map. */
+export interface MapMark extends MapPoint {
+  readonly kind: 'sight' | 'point';
+  readonly name: string;
+  /** A reporting point pilots must report at. */
+  readonly compulsory?: boolean;
+}
+
+/** Above this many sights the map names none: the labels would cover each other. */
+export const MaxNamedSights = 24;
+/** About 100 m: the same mark from two legs' lookups. */
+const SameMarkDecimals = 3;
+
+/**
+ * The marks of every leg, each once (a point near an airport comes with
+ * both of its legs), only those inside the view: a reporting point 15 NM
+ * from an airport may lie beyond the map's edge.
+ */
+export function mapMarks(
+  view: MapView,
+  sights: readonly (readonly MapMark[] | null | undefined)[],
+  points: readonly (readonly MapMark[] | null | undefined)[],
+): MapMark[] {
+  const seen = new Set<string>();
+  const marks: MapMark[] = [];
+  for (const mark of [...sights, ...points].flatMap((leg) => leg ?? [])) {
+    const key = `${mark.kind}:${mark.name}:${mark.latitude.toFixed(SameMarkDecimals)}:${mark.longitude.toFixed(SameMarkDecimals)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const [x, y] = project(view, mark.longitude, mark.latitude);
+    if (x < 0 || y < 0 || x > view.width || y > view.height) continue;
+    marks.push(mark);
+  }
+  return marks;
+}

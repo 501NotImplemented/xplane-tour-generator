@@ -25,7 +25,8 @@
   },
   "map": {
     "title": "Trasa",
-    "caption": "Etapy číslované v pořadí letu."
+    "caption": "Etapy číslované v pořadí letu.",
+    "marks": "Zelené trojúhelníky: pozoruhodná místa; modré tečky: hlásné body VFR (plné: povinné)."
   },
   "table": {
     "title": "Etapy",

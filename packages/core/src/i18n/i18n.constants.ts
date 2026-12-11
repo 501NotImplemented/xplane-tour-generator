@@ -1895,6 +1895,7 @@ export const BookletKey = {
   overviewHow: 'overview.how',
   mapTitle: 'map.title',
   mapCaption: 'map.caption',
+  mapMarks: 'map.marks',
   tableTitle: 'table.title',
   tableRoute: 'table.route',
   tableDistance: 'table.distance',

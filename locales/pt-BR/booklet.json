@@ -25,7 +25,8 @@
   },
   "map": {
     "title": "Rota",
-    "caption": "Trechos numerados na ordem em que são voados."
+    "caption": "Trechos numerados na ordem em que são voados.",
+    "marks": "Triângulos verdes: pontos de interesse; pontos azuis: pontos de notificação VFR (cheios: compulsórios)."
   },
   "table": {
     "title": "Trechos",
