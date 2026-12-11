@@ -1084,6 +1084,9 @@ export const api = {
     send<CyclingTourPreview>('POST', ApiPath.cyclingPreview, request),
   createCyclingTour: async (request: CyclingTourRequest): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', ApiPath.cyclingTours, request)).tour,
+  /** One tour per race week, kept as a grand tour: its id. */
+  createCyclingWeeks: async (request: CyclingTourRequest): Promise<string> =>
+    (await send<{ grandTour: { id: string } }>('POST', ApiPath.cyclingWeeks, request)).grandTour.id,
   /** The pilot's tour awards, newest first. */
   awards: async (): Promise<TourAward[]> =>
     (

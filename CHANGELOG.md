@@ -17,6 +17,11 @@ section becomes the notes of the GitHub release.
   off-block time, speed, level, route, time en route, alternates,
   remarks; a strip without an ICAO code as ZZZZ), which the pilot files
   after signing in; MCP `ivao_flight_plan`. Not affiliated with IVAO.
+- A cycling race can be saved as one tour per race week (a rest day ends
+  a week), planned a week apart and kept together as a grand tour; MCP
+  `create_cycling_weeks`.
+- A cycling stage's briefing says where to look for its start and finish
+  towns: distance and direction from the leg's airports.
 - Cycling race tours flag a climb higher than the aircraft class goes
   without oxygen (the pass plus 1,000 ft above 12,500 ft, 10,000 ft for
   a microlight), in the preview and in the stage's booklet text.

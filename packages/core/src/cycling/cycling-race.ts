@@ -7,7 +7,9 @@
  * placed from Wikidata (CC0). Race names are plain references, never
  * branding.
  */
-import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
+import { greatCircleDistanceNm, initialCourseTrue, type GeoPoint } from '../geo/great-circle';
+import { compassPoint } from '../sights/leg-sights';
+import type { CompassPoint } from '../sights/sights.constants';
 import { fitsAircraft, isHub } from '../generator/airport-suitability';
 import { AircraftClassId, type AircraftClass } from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
@@ -216,6 +218,49 @@ export function planCyclingEdition(
     });
   }
   return { legs, skipped, circuits, highPasses: high };
+}
+
+/**
+ * The planned legs cut into the race's weeks: a rest day ends a week. A
+ * transfer goes with the stage it leads to. Weeks with no leg are left out.
+ */
+export function raceWeeks(plan: CyclingPlan, edition: CyclingEdition): CyclingLeg[][] {
+  const dates = new Map(edition.stages.map((stage) => [stage.number, stage.date]));
+  const restDays = [...edition.restDays].sort();
+  const weekOf = (stage: number): number => {
+    const date = dates.get(stage) ?? '';
+    return restDays.filter((day) => day < date).length;
+  };
+  const weeks: CyclingLeg[][] = [];
+  let waiting: CyclingLeg[] = [];
+  for (const leg of plan.legs) {
+    if (leg.stage === null) {
+      waiting.push(leg);
+      continue;
+    }
+    const week = weekOf(leg.stage);
+    (weeks[week] ??= []).push(...waiting, leg);
+    waiting = [];
+  }
+  const kept = weeks.filter((week) => week.length > 0);
+  if (waiting.length > 0) kept.at(-1)?.push(...waiting);
+  return kept;
+}
+
+/** Where a stage's town lies from its airport, to look for it from the air. */
+export interface TownFromAirport {
+  readonly town: string;
+  /** Rounded, NM; 0: at the airport. */
+  readonly distanceNm: number;
+  readonly compass: CompassPoint;
+}
+
+export function townFromAirport(town: CyclingPlace, airport: GeoPoint): TownFromAirport {
+  return {
+    town: town.name,
+    distanceNm: Math.round(greatCircleDistanceNm(airport, town)),
+    compass: compassPoint(initialCourseTrue(airport, town)),
+  };
 }
 
 /** "Stage 5, 8 Jul: Lille – Arras": a leg's briefing line, in English. */

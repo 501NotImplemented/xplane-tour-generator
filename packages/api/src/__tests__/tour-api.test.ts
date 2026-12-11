@@ -2425,8 +2425,35 @@ describe('cycling race tours', () => {
     expect(tour.legs[1]?.positioning).toBe(true);
     expect(tour.legs[0]?.waypoints[0]?.name).toBe('Passo (1500 m)');
     expect(tour.legs[0]?.booklet?.en).toContain('Stage 1');
+    expect(tour.legs[0]?.booklet?.en).toMatch(/- Start Uno: at \w+/);
     await expect(api.createCyclingTour({ ...input, edition: 'none' })).rejects.toBeInstanceOf(
       ApiError,
+    );
+
+    // By week: a rest day after stage 1, so the transfer opens week 2.
+    const weekly = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      cyclingEditions: [{ ...edition, restDays: ['2027-05-08'] }],
+    });
+    const view = await weekly.createCyclingWeeks({
+      ...input,
+      plannedAt: '2027-05-01T08:00:00.000Z',
+    });
+    expect(view.grandTour.name).toBe("Giro d'Italia 2027");
+    expect(view.grandTour.authored?.url).toBe('https://example.org/');
+    const parts = await Promise.all(
+      view.grandTour.stages.map(async (stage) => (await weekly.getTour({ id: stage.tourId })).tour),
+    );
+    expect(parts.map((part) => part.name)).toEqual([
+      "Giro d'Italia 2027, week 1",
+      "Giro d'Italia 2027, week 2",
+    ]);
+    expect(parts.map((part) => part.legs.length)).toEqual([1, 2]);
+    expect(parts[1]?.legs[0]?.positioning).toBe(true);
+    expect(Date.parse(parts[1]?.plannedAt ?? '') - Date.parse(parts[0]?.plannedAt ?? '')).toBe(
+      7 * 24 * 3600 * 1000,
     );
   });
 });
