@@ -18,6 +18,10 @@ section becomes the notes of the GitHub release.
   down softer), at most three after a hard G, a star off per bounce.
 - A QR code for the companion page in the settings: the tablet's camera
   opens the page and pairs with the current code, no typing.
+- A recorded flight's track on the map is coloured by height, from teal
+  low to red high, and the replay has an altitude profile in the same
+  colours: the moment as a line, gaps shaded; click or drag it to move
+  the replay.
 - Sights have 1 to 3 stars for how well known they are (how many
   Wikipedias write about them), in the leg's sights and the booklet.
 

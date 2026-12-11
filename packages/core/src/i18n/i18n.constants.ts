@@ -502,6 +502,7 @@ export const CommonKey = {
   flightsReplayOnGround: 'flights.replayOnGround',
   flightsReplayInGap: 'flights.replayInGap',
   flightsReplayGaps: 'flights.replayGaps',
+  flightsReplayProfile: 'flights.replayProfile',
   flightsNone: 'flights.none',
   flightsRow: 'flights.row',
   flightsUnknownPlace: 'flights.unknownPlace',
