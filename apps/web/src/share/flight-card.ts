@@ -49,3 +49,10 @@ export function flightImageName(from: string | null, to: string | null, startedA
     .filter((piece) => piece !== '')
     .join('-');
 }
+
+/** The passport stamps the pilot card has room for, and how many are left over. */
+export function cardStamps<T>(stamps: readonly T[], room: number): { shown: T[]; more: number } {
+  if (stamps.length <= room) return { shown: [...stamps], more: 0 };
+  // The last place tells how many more there are.
+  return { shown: stamps.slice(0, room - 1), more: stamps.length - (room - 1) };
+}
