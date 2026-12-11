@@ -16,6 +16,13 @@ section becomes the notes of the GitHub release.
   six figures, the longest flight, the continents, the routes flown on a
   map and the passport's stamps; save it as PNG or copy it.
 
+### Fixed
+
+- A generated loop no longer crosses itself: its stops are put in the
+  shorter order (2-opt) when every leg still fits the aircraft.
+- A tour's default name opens with a capital letter ("Loop from Innsbruck").
+- The grand tour's parts: "On the map" and "Open" stand apart.
+
 ## 0.7.0
 
 ### Added

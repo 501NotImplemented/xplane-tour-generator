@@ -214,10 +214,21 @@ describe('saving a candidate', () => {
   it('names a loop by its country and departure, not by idents', () => {
     const loop = route([egelsbach, airport('EDFM', 'Mannheim City', 'DE'), egelsbach]);
     const name = defaultTourName(loop, RouteTopology.radialLoop, t, 'en');
-    expect(name).toMatch(new RegExp(`^${CommonKey.generatorNameInCountry} `));
+    expect(name).toMatch(new RegExp(`^${CommonKey.generatorNameInCountry} `, 'i'));
     expect(name).toContain('"countries":"Germany"');
     expect(name).toContain(CommonKey.generatorNameLoop);
     expect(name).not.toContain('EDFM');
+  });
+
+  it('opens a name with a capital letter', () => {
+    const loop = route([airport('X1', 'Innsbruck', null), airport('X2', 'Two', null)]);
+    const words = ((key: string, values?: { name?: string }) =>
+      key === CommonKey.generatorNameLoop
+        ? `loop from ${values?.name}`
+        : key) as unknown as typeof t;
+    expect(defaultTourName(loop, RouteTopology.radialLoop, words, 'en')).toBe(
+      'Loop from Innsbruck',
+    );
   });
 
   it('names a route across countries, and one without countries by its ends', () => {
@@ -226,8 +237,9 @@ describe('saving a candidate', () => {
       '"countries":"Germany and France"',
     );
     const unknown = route([airport('X1', 'One', null), airport('X2', 'Two', null)]);
+    const key = CommonKey.generatorNamePointToPoint as string;
     expect(defaultTourName(unknown, RouteTopology.pointToPoint, t, 'en')).toBe(
-      `${CommonKey.generatorNamePointToPoint} {"from":"One","to":"Two"}`,
+      `${key.charAt(0).toUpperCase()}${key.slice(1)} {"from":"One","to":"Two"}`,
     );
   });
 

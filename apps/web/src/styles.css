@@ -2167,6 +2167,14 @@ button.dragging {
   padding-left: 1.5rem;
 }
 
+/* "On the map" and "Open" apart, not read as one link. */
+.grand-parts li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.75rem;
+}
+
 .grand-parts li.current {
   font-weight: 600;
 }
