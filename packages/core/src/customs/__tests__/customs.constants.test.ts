@@ -2,13 +2,21 @@ import { describe, expect, it } from 'vitest';
 import { CustomsCountries, SchengenAirBorders } from '../customs.constants';
 
 /** The ICAO prefix of each covered country's location indicators. */
-const Prefixes: Readonly<Record<string, string>> = {
-  UA: 'UK',
-  PL: 'EP',
-  SK: 'LZ',
-  HU: 'LH',
-  RO: 'LR',
-  MD: 'LU',
+const Prefixes: Readonly<Record<string, readonly string[]>> = {
+  UA: ['UK'],
+  PL: ['EP'],
+  SK: ['LZ'],
+  HU: ['LH'],
+  RO: ['LR'],
+  MD: ['LU'],
+  GB: ['EG'],
+  IE: ['EI'],
+  FR: ['LF'],
+  IT: ['LI'],
+  // The Canary Islands are GC.
+  ES: ['LE', 'GC'],
+  AT: ['LO'],
+  CZ: ['LK'],
 };
 
 describe('the shipped customs data', () => {
@@ -18,11 +26,14 @@ describe('the shipped customs data', () => {
     for (const country of CustomsCountries) {
       expect(country.sourceUrl).toMatch(/^https?:\/\//);
       expect(country.airports.length).toBeGreaterThan(0);
-      const prefix = Prefixes[country.country];
-      expect(prefix, country.country).toBeDefined();
+      const prefixes = Prefixes[country.country];
+      expect(prefixes, country.country).toBeDefined();
       for (const airport of country.airports) {
         expect(airport.ident).toMatch(/^[A-Z]{4}$/);
-        expect(airport.ident.startsWith(prefix ?? '')).toBe(true);
+        expect(
+          prefixes?.some((prefix) => airport.ident.startsWith(prefix)),
+          airport.ident,
+        ).toBe(true);
       }
     }
   });

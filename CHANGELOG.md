@@ -16,6 +16,9 @@ section becomes the notes of the GitHub release.
   few fields to pick from, each way within 100 NM. A button beside Surprise
   Me, "$100 hamburger from here" on the map, and the MCP tool
   `hundred_dollar_hamburger`.
+- Clear customs at the border: airports of entry for the UK, Ireland,
+  France, Italy, Spain, Austria and the Czech Republic, each from its AIP
+  (Italy from the customs decree), with the source and date.
 - Where to eat at the hamburger's fields: restaurants and cafés within
   2 km from OpenStreetMap, looked up only when asked ("Look for food at the
   fields"; MCP `field_food`).
