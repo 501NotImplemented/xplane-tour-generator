@@ -3,6 +3,7 @@
  * turn it on, see where the tablet opens it and the pairing code, make a
  * new code, forget the paired devices.
  */
+import { CompanionQr, companionQrText } from './CompanionQr';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CommonKey, type CompanionStatus } from '@xtour/core';
@@ -62,6 +63,20 @@ export function CompanionSettings() {
                 {t(CommonKey.companionAppCode, { code: status.code.code, time: until })}
               </strong>
             </p>
+          )}
+          {status.urls.length > 0 && (
+            <div className="companion-qrs">
+              {status.urls.map((url) => (
+                <figure key={url}>
+                  <CompanionQr
+                    text={companionQrText(url, status.code?.code ?? null)}
+                    label={t(CommonKey.companionAppQr, { url })}
+                  />
+                  <figcaption className="muted small">{url}</figcaption>
+                </figure>
+              ))}
+              <p className="muted small">{t(CommonKey.companionAppQrHint)}</p>
+            </div>
           )}
           <p>{t(CommonKey.companionAppDevices, { count: status.devices })}</p>
           <p>

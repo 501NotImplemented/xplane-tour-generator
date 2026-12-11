@@ -1408,6 +1408,8 @@ export const CommonKey = {
   companionAppCode: 'companion.app.code',
   companionAppNewCode: 'companion.app.newCode',
   companionAppDevices: 'companion.app.devices',
+  companionAppQr: 'companion.app.qr',
+  companionAppQrHint: 'companion.app.qrHint',
   companionAppForget: 'companion.app.forget',
   toursNotReviewed: 'tours.notReviewed',
   toursNotReviewedHint: 'tours.notReviewedHint',
