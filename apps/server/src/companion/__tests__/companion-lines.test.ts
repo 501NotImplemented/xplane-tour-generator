@@ -117,4 +117,35 @@ describe('the companion window text', () => {
     const idle = companionLines(state({ tour: null, newBadges }), t).lines.map((l) => l.text);
     expect(idle).toEqual(['<noTour>', '<newBadges>', 'Greaser 1/6', 'Night Owl']);
   });
+
+  it('lists the sights near the aircraft with stars, clock and time', () => {
+    const sights = [
+      {
+        id: 'Q1',
+        name: 'Castle',
+        stars: 2 as const,
+        distanceNm: 4.2,
+        clock: 2,
+        relativeBearing: 60,
+        minutes: 3,
+        over: false,
+      },
+      {
+        id: 'Q2',
+        name: 'Lake',
+        stars: 0 as const,
+        distanceNm: 0.3,
+        clock: 6,
+        relativeBearing: 180,
+        minutes: null,
+        over: true,
+      },
+    ];
+    const texts = companionLines(state({ sights }), (key) =>
+      key === 'companion.clock' ? '{{clock}}h' : t(key),
+    ).lines.map((line) => line.text);
+    expect(texts).toContain('<sights>');
+    expect(texts).toContain('** Castle · 2h · 4.2 NM · 3 min');
+    expect(texts).toContain('Lake · <below>');
+  });
 });

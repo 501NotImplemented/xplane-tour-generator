@@ -15,6 +15,7 @@ import {
   type LegAirspaces,
   type LegReportingPoints,
   type Sight,
+  sightStars,
 } from '@xtour/core';
 import { api } from './api-client';
 import {
@@ -58,6 +59,7 @@ export function SightList({
         <ul className="sights">
           {sights.map((sight) => (
             <li key={sight.id}>
+              <SightStarsMark sitelinks={sight.sitelinks} />
               <a href={sight.url} target="_blank" rel="noreferrer">
                 {sight.name}
               </a>
@@ -230,5 +232,20 @@ export function LegSights({
         distanceNm={distanceNm}
       />
     </div>
+  );
+}
+
+const StarGlyph = '★';
+
+/** How well known a sight is, by the Wikipedias that write about it: 0 to 3 stars. */
+export function SightStarsMark({ sitelinks }: { readonly sitelinks: number }) {
+  const { t } = useTranslation();
+  const count = sightStars(sitelinks);
+  if (count === 0) return null;
+  const label = t(CommonKey.sightsStars, { count, sitelinks });
+  return (
+    <span className="sight-stars" title={label} aria-label={label}>
+      {StarGlyph.repeat(count)}{' '}
+    </span>
   );
 }

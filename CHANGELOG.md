@@ -6,6 +6,16 @@ section becomes the notes of the GitHub release.
 
 ## 0.7.0
 
+### Added
+
+- Sights nearby on the companion (the window in X-Plane and the tablet
+  page): in flight, the current leg's sights within 15 NM, the nearest
+  first, with how far, where on the clock ("2 o'clock"), minutes to
+  reach one ahead, "below you" when over it, and on the tablet an arrow
+  pointing where to look.
+- Sights have 1 to 3 stars for how well known they are (how many
+  Wikipedias write about them), in the leg's sights and the booklet.
+
 ## 0.6.0
 
 ### Added

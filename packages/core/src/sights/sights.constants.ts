@@ -56,6 +56,27 @@ export const SightClasses: Readonly<Record<string, SightKind>> = {
   Q46169: SightKind.nationalPark,
 };
 
+/** Stars for how well known a sight is: Wikipedia articles about it (its sitelinks). */
+export const SightStars = [
+  { sitelinks: 40, stars: 3 },
+  { sitelinks: 15, stars: 2 },
+  { sitelinks: 6, stars: 1 },
+] as const;
+
+/** The sights around the aircraft, on the companion. */
+export const SightsAround = {
+  /** Sights this close are listed, NM. */
+  radiusNm: 15,
+  /** At most this many, the nearest first. */
+  count: 5,
+  /** Within this the aircraft is over it: about 1 km, NM. */
+  overNm: 0.54,
+  /** Below this ground speed no time to reach is given, knots. */
+  minGroundSpeedKnots: 30,
+  /** Clock positions 10 to 2 are ahead: a time to reach is given for them. */
+  aheadClockSpan: 2,
+} as const;
+
 export const SightLimit = {
   /** How far off the course line a sight may be: a short detour in VFR. */
   corridorNm: 5,
