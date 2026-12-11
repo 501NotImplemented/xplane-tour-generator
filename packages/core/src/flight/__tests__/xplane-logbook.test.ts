@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { TourStatus } from '../../tour/tour.constants';
+import { DiversionCredit, TourStatus } from '../../tour/tour.constants';
 import type { Tour, TourLeg } from '../../tour/tour-types';
 import { Evidence, LegOutcome } from '../flight.constants';
 import { recordLegResult, selfReportedLeg } from '../leg-validation';
@@ -165,5 +165,36 @@ describe('matchLogbook', () => {
     const once = matchLogbook(repeated, entries, Now);
     expect(once.progress.legs.map((entry) => entry.index)).toEqual([0]);
     expect(matchLogbook(once, entries, Now)).toBe(once);
+  });
+
+  describe('a landing at an alternate', () => {
+    // AAAA → ZZZZ, landed at BBBB, one of its alternates.
+    const diverted = (credit: string, allowed = true): Tour =>
+      ({
+        ...tour([
+          { from: 'AAAA', to: 'ZZZZ', alternates: [{ ident: 'QQQQ' }, { ident: 'BBBB' }] },
+        ] as unknown as TourLeg[]),
+        rules: { diversion: { allowed, credit } },
+      }) as unknown as Tour;
+
+    it('counts as a diversion when the tour gives credit', () => {
+      const matched = matchLogbook(diverted(DiversionCredit.completed), entries, Now);
+      expect(matched.progress.legs).toEqual([
+        expect.objectContaining({
+          index: 0,
+          outcome: LegOutcome.diversion,
+          diversionTo: 'BBBB',
+          evidence: Evidence.matched,
+        }),
+      ]);
+      expect(matchLogbook(matched, entries, Now)).toBe(matched);
+    });
+
+    it('leaves the leg open when it must be flown again or diversions are off', () => {
+      expect(matchLogbook(diverted(DiversionCredit.refly), entries, Now).progress.legs).toEqual([]);
+      expect(
+        matchLogbook(diverted(DiversionCredit.completed, false), entries, Now).progress.legs,
+      ).toEqual([]);
+    });
   });
 });
