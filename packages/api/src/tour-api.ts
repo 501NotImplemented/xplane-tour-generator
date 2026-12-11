@@ -30,6 +30,7 @@ import {
   CyclingEditions,
   CyclingRaceNames,
   planCyclingEdition,
+  type HighPass,
   stageTitle,
   type CyclingEdition,
   type CyclingPlan,
@@ -598,10 +599,12 @@ export interface CyclingTourPreview extends WithProvenance {
   }[];
   readonly skipped: CyclingPlan['skipped'];
   readonly circuits: readonly number[];
+  /** Climbs higher than the aircraft class goes, with the clearance. */
+  readonly highPasses: CyclingPlan['highPasses'];
 }
 
 /** A stage's briefing: the stage, its kind and length, the climbs to pass. */
-function stageBriefing(stage: CyclingStage): string {
+function stageBriefing(stage: CyclingStage, high: readonly HighPass[] = []): string {
   const facts = [stage.kind, stage.km === null ? null : `${stage.km} km`].filter(
     (fact) => fact !== null,
   );
@@ -613,6 +616,15 @@ function stageBriefing(stage: CyclingStage): string {
       ...stage.climbs.map(
         (climb) =>
           `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${climb.category === 'summit' ? ' (summit finish)' : climb.category === null ? '' : ` (category ${climb.category})`}`,
+      ),
+    );
+  }
+  if (high.length > 0) {
+    lines.push(
+      '',
+      ...high.map(
+        (pass) =>
+          `Warning: ${pass.name} is crossed at ${pass.crossFeet} ft or more, higher than ${pass.ceilingFeet} ft for this aircraft class without oxygen; fly round it or choose another class.`,
       ),
     );
   }
@@ -1996,6 +2008,7 @@ export class TourApi {
       }),
       skipped: plan.skipped,
       circuits: plan.circuits,
+      highPasses: plan.highPasses,
       provenance: this.calculated(),
     };
   }
@@ -2047,7 +2060,16 @@ export class TourApi {
           ...leg,
           waypoints: planned?.waypoints ?? [],
           ...(planned?.stage === null ? { positioning: true } : {}),
-          ...(stage === undefined ? {} : { booklet: { en: stageBriefing(stage) } }),
+          ...(stage === undefined
+            ? {}
+            : {
+                booklet: {
+                  en: stageBriefing(
+                    stage,
+                    plan.highPasses.filter((pass) => pass.stage === stage.number),
+                  ),
+                },
+              }),
         };
       }),
     };

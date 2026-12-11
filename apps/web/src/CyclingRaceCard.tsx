@@ -221,6 +221,27 @@ export function CyclingRaceCard({
                 })}
               </p>
             )}
+            {preview.highPasses.length > 0 && (
+              <div className="warning small" role="note">
+                <p>
+                  {t(CommonKey.cyclingHighPasses, {
+                    ceiling: preview.highPasses[0]?.ceilingFeet ?? 0,
+                  })}
+                </p>
+                <ul>
+                  {preview.highPasses.map((pass) => (
+                    <li key={`${pass.stage}-${pass.name}`}>
+                      {t(CommonKey.cyclingHighPass, {
+                        stage: pass.stage,
+                        name: pass.name,
+                        elevation: pass.elevationFeet,
+                        cross: pass.crossFeet,
+                      })}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
             <ol className="cycling-legs small">
               {preview.legs.map((leg, index) => (
                 <li key={index} className={leg.stage === null ? 'muted' : undefined}>

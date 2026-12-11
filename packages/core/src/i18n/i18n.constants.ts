@@ -1803,6 +1803,8 @@ export const CommonKey = {
   cyclingStageLine: 'cycling.stageLine',
   cyclingRestDays: 'cycling.restDays',
   cyclingSkipped: 'cycling.skipped',
+  cyclingHighPasses: 'cycling.highPasses',
+  cyclingHighPass: 'cycling.highPass',
   cyclingTransfer: 'cycling.transfer',
   cyclingName: 'cycling.name',
   cyclingSave: 'cycling.save',
