@@ -2249,5 +2249,21 @@
     "pilotSince": "PILOT · LÉTÁ OD {{date}}",
     "hours": "hodin ve vzduchu",
     "longest": "Nejdelší: {{from}} → {{to}}, {{distance}} NM"
+  },
+  "food": {
+    "look": "Hledat jídlo na letištích",
+    "looking": "Hledám… (až půl minuty na letiště)",
+    "failed": "OpenStreetMap neodpověděl. Zkuste to za minutu.",
+    "hint": "Restaurace a kavárny do 2 km od každého letiště, z OpenStreetMap (© přispěvatelé OpenStreetMap, ODbL). Otevírací doba se nekontroluje: zavolejte předem.",
+    "none": "OpenStreetMap nezná v okruhu 2 km žádné místo k jídlu.",
+    "title": "Jídlo:",
+    "meters": "{{meters}} m",
+    "kilometers": "{{kilometers}} km",
+    "kindRestaurant": "restaurace",
+    "kindCafe": "kavárna",
+    "kindFastFood": "rychlé občerstvení",
+    "kindPub": "hospoda",
+    "kindBiergarten": "pivní zahrádka",
+    "kindFoodCourt": "food court"
   }
 }

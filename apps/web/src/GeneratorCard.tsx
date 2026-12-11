@@ -22,6 +22,7 @@ import {
   type Tour,
   type RouteCandidate,
   type CandidateWeather,
+  type FieldFood,
   type TestPresetId,
 } from '@xtour/core';
 import { MyAircraftPicker } from './MyAircraftPicker';
@@ -63,6 +64,7 @@ import { LegTable } from './LegTable';
 import { formatUtc, tourDescription } from './route-description';
 import type { DrawnRoute } from './map/route-layers';
 import { WeatherCheckBar, WeatherLegs, WeatherSummary, useWeatherCheck } from './CandidateWeather';
+import { FieldFoodBar, FieldFoodLine, turnField, useFieldFood } from './FieldFood';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
@@ -100,6 +102,7 @@ export function GeneratorCard({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
   const weatherCheck = useWeatherCheck(result);
+  const foodCheck = useFieldFood(result);
   const update = (change: Partial<GeneratorForm>): void => setForm({ ...form, ...change });
 
   useEffect(() => {
@@ -607,18 +610,22 @@ export function GeneratorCard({
         </p>
       )}
       {result && result.candidates.length > 0 && <WeatherCheckBar check={weatherCheck} />}
+      <FieldFoodBar check={foodCheck} />
       {result && result.candidates.length > 0 && (
         <ol className="candidates">
           {weatherCheck.order.map((index) => {
             const candidate = result.candidates[index];
             if (candidate === undefined) return null;
             const weather = weatherCheck.weather?.[index];
+            const field = turnField(candidate, result.request.topology);
+            const food = field === undefined ? undefined : foodCheck.food?.get(field);
             return (
               <Candidate
                 // A new route is a new card: its name and save message start afresh.
                 key={candidateKey(result.request, candidate, index)}
                 candidate={candidate}
                 {...(weather === undefined ? {} : { weather })}
+                {...(food === undefined ? {} : { food })}
                 request={result.request}
                 rank={index + 1}
                 selected={index === chosen}
@@ -650,6 +657,7 @@ export function GeneratorCard({
 function Candidate({
   candidate,
   weather,
+  food,
   request,
   rank,
   selected,
@@ -659,6 +667,8 @@ function Candidate({
   candidate: RouteCandidate;
   /** The weather check's finding, once checked. */
   weather?: CandidateWeather;
+  /** Places to eat at the field of an out-and-back, once looked up. */
+  food?: FieldFood;
   request: GeneratorRequest;
   rank: number;
   selected: boolean;
@@ -712,6 +722,7 @@ function Candidate({
         {t(CommonKey.generatorScore, { score: Math.round(score.total) })}
       </span>
       {weather !== undefined && <WeatherSummary weather={weather} />}
+      {food !== undefined && <FieldFoodLine food={food} />}
       <WarningList warnings={candidate.warnings} />
       {selected && (
         <>

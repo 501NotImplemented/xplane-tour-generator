@@ -92,6 +92,7 @@ import {
   type Airline,
   type AirlineRoute,
   type AircraftClassId,
+  type FieldFood,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -747,6 +748,13 @@ export const api = {
     readonly seed?: number | string;
     readonly plannedAt?: string;
   }): Promise<GeneratorResult> => send('POST', ApiPath.generatorSurprise, request),
+
+  /** Places to eat near fields, from OpenStreetMap; asked only when the pilot presses the button. */
+  fieldFood: async (
+    idents: readonly string[],
+    language: string,
+  ): Promise<{ readonly fields: readonly FieldFood[] }> =>
+    send('POST', ApiPath.fieldFood, { idents, language }),
 
   /** The $100 hamburger: out to a nearby field and back, a field per candidate. */
   hamburger: async (request: {

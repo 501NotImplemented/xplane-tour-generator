@@ -31,6 +31,9 @@ import {
   httpFetchJson,
   tafLookup,
   metarLookup,
+  fieldFoodLookup,
+  folderFoodStore,
+  OverpassTimeoutMs,
   WikimediaUserAgent,
   TourApi,
   TourLibrary,
@@ -224,6 +227,10 @@ async function main(): Promise<number> {
     }),
     tafs: tafLookup(httpFetchJson()),
     metars: metarLookup(httpFetchJson()),
+    fieldFood: fieldFoodLookup({
+      fetchJson: httpFetchJson(WikimediaUserAgent, OverpassTimeoutMs),
+      store: folderFoodStore(path.join(directories.data, 'food')),
+    }),
     pilotStatistics: async () =>
       pilotStatistics((await logbook.read()).entries, await flights.list(HistoryFlights), (ident) =>
         airports.airport(ident),

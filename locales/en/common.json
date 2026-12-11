@@ -2157,5 +2157,21 @@
     "pilotSince": "PILOT · FLYING SINCE {{date}}",
     "hours": "hours in the air",
     "longest": "Longest: {{from}} → {{to}}, {{distance}} NM"
+  },
+  "food": {
+    "look": "Look for food at the fields",
+    "looking": "Looking… (up to half a minute a field)",
+    "failed": "OpenStreetMap did not answer. Try again in a minute.",
+    "hint": "Restaurants and cafés within 2 km of each field, from OpenStreetMap (© OpenStreetMap contributors, ODbL). Opening hours are not checked: call ahead.",
+    "none": "No place to eat within 2 km known to OpenStreetMap.",
+    "title": "To eat:",
+    "meters": "{{meters}} m",
+    "kilometers": "{{kilometers}} km",
+    "kindRestaurant": "restaurant",
+    "kindCafe": "café",
+    "kindFastFood": "fast food",
+    "kindPub": "pub",
+    "kindBiergarten": "beer garden",
+    "kindFoodCourt": "food court"
   }
 }

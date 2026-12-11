@@ -17,6 +17,7 @@ export const ToolName = {
   generateCandidates: 'generate_candidates',
   surpriseMe: 'surprise_me',
   hundredDollarHamburger: 'hundred_dollar_hamburger',
+  fieldFood: 'field_food',
   getAlternates: 'get_alternates',
   saveTour: 'save_tour',
   listTours: 'list_tours',

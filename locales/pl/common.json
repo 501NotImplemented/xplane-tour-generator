@@ -2249,5 +2249,21 @@
     "pilotSince": "PILOT · LATA OD {{date}}",
     "hours": "godzin w powietrzu",
     "longest": "Najdłuższy: {{from}} → {{to}}, {{distance}} NM"
+  },
+  "food": {
+    "look": "Szukaj jedzenia przy lotniskach",
+    "looking": "Szukam… (do pół minuty na lotnisko)",
+    "failed": "OpenStreetMap nie odpowiedział. Spróbuj za minutę.",
+    "hint": "Restauracje i kawiarnie do 2 km od każdego lotniska, z OpenStreetMap (© współtwórcy OpenStreetMap, ODbL). Godziny otwarcia nie są sprawdzane: zadzwoń wcześniej.",
+    "none": "OpenStreetMap nie zna miejsca do jedzenia w promieniu 2 km.",
+    "title": "Jedzenie:",
+    "meters": "{{meters}} m",
+    "kilometers": "{{kilometers}} km",
+    "kindRestaurant": "restauracja",
+    "kindCafe": "kawiarnia",
+    "kindFastFood": "fast food",
+    "kindPub": "pub",
+    "kindBiergarten": "ogródek piwny",
+    "kindFoodCourt": "strefa gastronomiczna"
   }
 }

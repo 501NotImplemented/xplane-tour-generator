@@ -21,6 +21,8 @@ export const ApiLimit = {
   maxSearchResults: 50,
   defaultSearchResults: 20,
   maxListItems: 50,
+  /** Fields asked about at once for places to eat (one Overpass request each). */
+  maxFoodFields: 10,
   /** Longer than any runway on Earth; a guard against nonsense, not a rule. */
   maxRunwayMeters: 20_000,
   maxLegNm: 5000,

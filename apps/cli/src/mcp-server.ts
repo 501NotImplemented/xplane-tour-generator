@@ -51,6 +51,7 @@ import {
   SearchAirportsInput,
   SurpriseInput,
   HamburgerInput,
+  FieldFoodInput,
   TourIdInput,
   UpdateTourInput,
   type GenerateCandidatesResult,
@@ -189,6 +190,22 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: reading,
     },
     (input) => answer(() => slim(api.hamburger(input))),
+  );
+
+  server.registerTool(
+    ToolName.fieldFood,
+    {
+      title: 'Places to eat at a field',
+      description:
+        'Named restaurants, cafés, fast food, pubs and beer gardens within 2 km of each field, ' +
+        'nearest first, from OpenStreetMap (ODbL) through the Overpass API; onField means within ' +
+        '600 m. Only what OpenStreetMap knows: no opening hours are checked, say so. Asked ' +
+        'one field at a time (Overpass can take 30 s a field). Use it on the turn fields of ' +
+        'hundred_dollar_hamburger. Example: {"idents":["EDFE","EDFZ"],"language":"de"}.',
+      inputSchema: FieldFoodInput,
+      annotations: { ...reading, openWorldHint: true },
+    },
+    (input) => answerLater(() => api.fieldFood(input)),
   );
 
   server.registerTool(
