@@ -36,6 +36,12 @@ section becomes the notes of the GitHub release.
   ones that need no track; a flight with a teleport or replay earns
   none. A note tells each new level once; the first time, how many your
   past flights already earned. Kept in `badges.json`.
+- Fly a cycling race: a grand tour's stages as legs, from the airport
+  nearest each start town to the one nearest its finish (installed
+  scenery preferred), with the stage's climbs as points to pass and
+  positioning legs between stages. Giro d'Italia 2026 and 2027 and
+  Vuelta a España 2026, read on the organisers' route pages; towns and
+  climbs placed from Wikidata. Also as MCP tools.
 - A recorded flight in the logbook shows the badges it earned, and the
   companion (the window in X-Plane and the tablet page) lists the new
   badges for an hour after a flight ends.
