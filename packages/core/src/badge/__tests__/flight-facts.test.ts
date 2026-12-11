@@ -139,6 +139,7 @@ describe('factsOfFlight, with the badge telemetry', () => {
     expect(facts?.landingDetails).toEqual([
       {
         sinkRateFpm: 50,
+        gForce: null,
         crosswindKnots: 12,
         night: true,
         visibilitySm: 2,
@@ -148,6 +149,7 @@ describe('factsOfFlight, with the badge telemetry', () => {
       },
       {
         sinkRateFpm: 400,
+        gForce: null,
         crosswindKnots: 12,
         night: true,
         visibilitySm: 2,

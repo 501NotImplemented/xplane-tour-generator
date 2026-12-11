@@ -21,6 +21,7 @@ import {
   ValidationRule,
   type FlightRecord,
   type FlightSummary,
+  flightLandingStars,
 } from '@xtour/core';
 
 const JsonIndent = 2;
@@ -156,6 +157,7 @@ export function summarizeFlight(flight: FlightRecord): FlightSummary {
     arrival: flight.arrival?.ident ?? null,
     distanceNm: flight.distanceNm,
     airborneSeconds: flight.airborneSeconds,
+    landingStars: flightLandingStars(flight),
     validation:
       validation === null
         ? null

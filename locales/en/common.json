@@ -1627,7 +1627,8 @@
     "filterXplane": "Logbooks",
     "empty": "No flights yet. Fly with the plugin connected and the recording starts by itself.",
     "sourceLnm": "Little Navmap",
-    "badges": "Badges"
+    "badges": "Badges",
+    "landingStars": "Landing: {{stars}} of {{max}} stars (sink rate, G, bounces)"
   },
   "ready": {
     "title": "Getting ready",

@@ -57,6 +57,34 @@ export type FailureSystem = (typeof FailureSystem)[keyof typeof FailureSystem];
 
 /** X-Plane's failure_enum value of a failed system. */
 export const FailedValue = 6;
+
+/**
+ * A landing's stars (plan, section 22, ideas from AiROGUIDE, item 5):
+ * the most stars a sink rate gives, fpm or softer, the best first.
+ * Helicopters set down slower.
+ */
+export const LandingStarSteps = {
+  fixedWing: [
+    { fpm: 60, stars: 5 },
+    { fpm: 120, stars: 4 },
+    { fpm: 240, stars: 3 },
+    { fpm: 400, stars: 2 },
+  ],
+  helicopter: [
+    { fpm: 30, stars: 5 },
+    { fpm: 60, stars: 4 },
+    { fpm: 120, stars: 3 },
+    { fpm: 240, stars: 2 },
+  ],
+} as const;
+
+/** G at touchdown caps the stars: harder than this, no more than so many. */
+export const LandingGCaps = [
+  { g: 2.5, stars: 2 },
+  { g: 1.8, stars: 3 },
+] as const;
+
+export const LandingStarRange = { min: 1, max: 5 } as const;
 /**
  * The telemetry fields of X-Plane's failures (the plugin's names), by
  * system. The engine ones are numbered from 0, like X-Plane's.

@@ -13,6 +13,9 @@ section becomes the notes of the GitHub release.
   first, with how far, where on the clock ("2 o'clock"), minutes to
   reach one ahead, "below you" when over it, and on the tablet an arrow
   pointing where to look.
+- A recorded flight's landing gets 1 to 5 stars in the logbook: from the
+  sink rate at touchdown (60 fpm or softer for five; helicopters set
+  down softer), at most three after a hard G, a star off per bounce.
 - Sights have 1 to 3 stars for how well known they are (how many
   Wikipedias write about them), in the leg's sights and the booklet.
 
