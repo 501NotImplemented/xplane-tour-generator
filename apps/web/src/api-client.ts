@@ -1208,4 +1208,11 @@ export interface CyclingTourPreview {
   }[];
   readonly skipped: readonly { readonly stage: number; readonly town: string }[];
   readonly circuits: readonly number[];
+  readonly highPasses: readonly {
+    readonly stage: number;
+    readonly name: string;
+    readonly elevationFeet: number;
+    readonly crossFeet: number;
+    readonly ceilingFeet: number;
+  }[];
 }

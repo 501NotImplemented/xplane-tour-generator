@@ -4,9 +4,11 @@ import type { GeneratorAirport } from '../../generator/generator-types';
 import {
   climbWaypoints,
   CyclingRace,
+  highPasses,
   planCyclingEdition,
   stageTitle,
   townAirport,
+  type CyclingClimb,
   type CyclingEdition,
 } from '../cycling-race';
 
@@ -127,6 +129,19 @@ describe('cycling race tours', () => {
       ['A', 'BS', 1],
       ['BS', 'D', null],
       ['D', 'C', 2],
+    ]);
+  });
+
+  it('flags a pass higher than the class goes, the clearance added', () => {
+    const stage = edition.stages[1] as CyclingEdition['stages'][number];
+    expect(planCyclingEdition(edition, pool, light).highPasses).toEqual([]);
+    const stelvio = {
+      ...stage,
+      climbs: [{ ...(stage.climbs[0] as CyclingClimb), name: 'Stelvio', elevationMeters: 2758 }],
+    };
+    expect(highPasses(stelvio, light)).toEqual([]);
+    expect(highPasses(stelvio, AircraftClasses[AircraftClassId.ultralight])).toEqual([
+      { stage: 2, name: 'Stelvio', elevationFeet: 9049, crossFeet: 10049, ceilingFeet: 10000 },
     ]);
   });
 
