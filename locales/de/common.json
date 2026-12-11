@@ -297,7 +297,10 @@
     "warningCustomsMissing": "Etappe {{leg}} überquert eine Grenze, aber {{ident}} ist kein Zollflugplatz",
     "warningCustomsNotCovered": "Etappe {{leg}}: keine Liste der Zollflugplätze für {{country}}, daher wird der Zoll nicht geprüft",
     "eventArrivalChecked": "Anflugseite und Ausweichflugplätze bei Überlastung am {{date}} geprüft.",
-    "more": "Weitere Optionen"
+    "more": "Weitere Optionen",
+    "preferSights": "An bekannten Sehenswürdigkeiten vorbei",
+    "preferSightsHint": "Routen, deren Etappen an Burgen, Seen, Bergen und Ähnlichem vorbeiführen, die mindestens zehn Wikipedias kennen (bis 5 NM vom Kurs), kommen zuerst. Die Sammlung ist in der App enthalten (Wikidata).",
+    "scoreSights": "Sehenswertes {{sights, number}}"
   },
   "tours": {
     "title": "Touren",
@@ -1041,7 +1044,8 @@
     "saved": "Gespeichert. Die nächsten Routen werden nach diesen Gewichten geordnet.",
     "balanced": "Ausgewogen: Jeder Teil zählt gleich.",
     "allOff": "Lassen Sie mindestens einen Teil über 0.",
-    "failed": "Die Gewichte konnten nicht gespeichert werden."
+    "failed": "Die Gewichte konnten nicht gespeichert werden.",
+    "sights": "Sehenswertes entlang der Etappen (wenn Routen es bevorzugen)"
   },
   "check": {
     "title": "Vor dem Veröffentlichen prüfen",

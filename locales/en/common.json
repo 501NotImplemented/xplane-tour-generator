@@ -297,7 +297,10 @@
     "warningCustomsMissing": "Leg {{leg}} crosses a border, but {{ident}} is not an airport of entry",
     "warningCustomsNotCovered": "Leg {{leg}}: no list of airports of entry for {{country}}, so customs are not checked",
     "eventArrivalChecked": "Arrival page and overflow airfields checked on {{date}}.",
-    "more": "More options"
+    "more": "More options",
+    "preferSights": "Past well-known sights",
+    "preferSightsHint": "Routes whose legs pass castles, lakes, mountains and the like known to ten or more Wikipedias (within 5 NM of the course) come first. The set ships with the app (Wikidata).",
+    "scoreSights": "sights {{sights, number}}"
   },
   "tours": {
     "title": "Tours",
@@ -1041,7 +1044,8 @@
     "saved": "Saved. The next routes are ordered by these weights.",
     "balanced": "Balanced: every part counts the same.",
     "allOff": "Leave at least one part above 0.",
-    "failed": "Could not save the weights."
+    "failed": "Could not save the weights.",
+    "sights": "Sights along the legs (when routes prefer them)"
   },
   "check": {
     "title": "Check before publishing",

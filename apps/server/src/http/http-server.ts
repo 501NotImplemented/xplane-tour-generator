@@ -162,6 +162,8 @@ export interface HttpServerServices {
   readonly aboutAirport?: (airport: AboutAirport, language: string) => Promise<AirportAbout>;
   /** The tour booklet as a PDF; absent: the endpoint answers 503. */
   readonly printBooklet?: (tourId: string, language: string) => Promise<Buffer>;
+  /** The shipped well-known sights, for routes that prefer them. */
+  readonly sights?: TourApiOptions['sights'];
   /** Places to eat near a field (OpenStreetMap); absent: the endpoint answers 503. */
   readonly fieldFood?: (
     field: GeoPoint & { readonly ident: string },
@@ -321,6 +323,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.metars === undefined ? {} : { metars: services.metars }),
     ...(services.fieldFood === undefined ? {} : { fieldFood: services.fieldFood }),
+    ...(services.sights === undefined ? {} : { sights: services.sights }),
     ...(services.flights === undefined
       ? {}
       : {

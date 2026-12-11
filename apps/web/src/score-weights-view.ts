@@ -32,5 +32,6 @@ export function isBalanced(draft: WeightDraft): boolean {
 }
 
 export function anyPartOn(draft: WeightDraft): boolean {
-  return ScoreParts.some((part) => draft[part] > 0);
+  // As anyScorePartOn: sights alone order nothing when a request does not ask for them.
+  return ScoreParts.some((part) => part !== 'sights' && draft[part] > 0);
 }

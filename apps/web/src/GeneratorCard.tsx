@@ -276,7 +276,8 @@ export function GeneratorCard({
       | 'allowMilitary'
       | 'sameCountry'
       | 'avoidVisited'
-      | 'preferPersonal',
+      | 'preferPersonal'
+      | 'preferSights',
     label: CommonKey | { readonly text: string },
     hint?: CommonKey,
   ) => (
@@ -508,6 +509,11 @@ export function GeneratorCard({
             {t(CommonKey.generatorClearCustoms)}
             <small className="field-hint">{customsHint(t, i18n.language)}</small>
           </label>
+          {checkbox(
+            'preferSights',
+            CommonKey.generatorPreferSights,
+            CommonKey.generatorPreferSightsHint,
+          )}
           {checkbox(
             'avoidVisited',
             CommonKey.generatorAvoidVisited,
@@ -760,6 +766,8 @@ function Candidate({
               spread: Math.round(score.spread),
               daylight: Math.round(score.daylight),
             })}
+            {score.sights !== undefined &&
+              ` · ${t(CommonKey.generatorScoreSights, { sights: Math.round(score.sights) })}`}
           </p>
           <LegTable
             legs={candidate.legs}

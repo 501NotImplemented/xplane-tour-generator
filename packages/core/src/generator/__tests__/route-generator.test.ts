@@ -8,6 +8,8 @@ import {
   type GeneratorRequest,
 } from '../generator-types';
 import { generateRoutes } from '../route-generator';
+import { legSightPlaces, SightIndex } from '../../sights/sight-index';
+import { SightKind } from '../../sights/sights.constants';
 
 /** An airfield; by default a 900 m grass strip, open, no scenery. */
 function field(
@@ -475,5 +477,46 @@ describe('clear customs at the border', () => {
       leg: 0,
       ident: 'PL-0001',
     });
+  });
+});
+
+describe('routes past sights', () => {
+  const pool = grid();
+  // Sights only west of the base: a dense field of them between the columns.
+  const sights = new SightIndex(
+    Array.from({ length: 60 }, (_, n) => ({
+      id: n + 1,
+      latitude: 48.6 + (n % 10) * 0.12,
+      longitude: 27.3 + Math.floor(n / 10) * 0.25,
+      sitelinks: 20,
+      kind: SightKind.castle,
+    })),
+  );
+  const passed = (result: ReturnType<typeof generateRoutes>): number => {
+    const best = present(result.candidates[0]);
+    return best.legs.reduce((sum, leg) => {
+      const a = present(best.airports.find((airport) => airport.ident === leg.from));
+      const b = present(best.airports.find((airport) => airport.ident === leg.to));
+      return sum + (legSightPlaces(a, b, sights)?.length ?? 0);
+    }, 0);
+  };
+
+  it('scores sights only when the request prefers them', () => {
+    expect(generateRoutes(loop, pool, sights).candidates[0]?.score.sights).toBeUndefined();
+    const preferred = generateRoutes({ ...loop, preferSights: true }, pool, sights);
+    expect(preferred.candidates[0]?.score.sights).toBeGreaterThan(0);
+    expect(generateRoutes({ ...loop, preferSights: true }, pool).candidates[0]?.score.sights).toBe(
+      undefined,
+    );
+  });
+
+  it('puts routes past more sights first', () => {
+    const plain = generateRoutes(loop, pool, sights);
+    const preferred = generateRoutes(
+      { ...loop, preferSights: true, scoreWeights: { sights: 5 } },
+      pool,
+      sights,
+    );
+    expect(passed(preferred)).toBeGreaterThan(passed(plain));
   });
 });

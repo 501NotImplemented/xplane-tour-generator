@@ -206,6 +206,7 @@ import {
   type Timetable,
   type TimetableFinding,
   type TimetableLine,
+  type SightIndex,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import type { AircraftProfileLibrary } from './aircraft-profile-library';
@@ -347,6 +348,11 @@ export class ApiError extends Error {
 
 export interface TourApiOptions {
   readonly airports: AirportSource;
+  /**
+   * The shipped well-known sights (data/areas/sights.json.gz), for requests
+   * that prefer routes past sights; absent: such requests score without them.
+   */
+  readonly sights?: () => SightIndex | undefined;
   /** Absent: the tour operations are not offered (for example in read-only use). */
   readonly tours?: TourLibrary;
   /** X-Plane's `Output/FMS plans` folder, when X-Plane is known. */
@@ -816,6 +822,7 @@ export class TourApi {
         plannedAt: new Date(plannedAt ?? this.now()).toISOString(),
       },
       this.routePool(given.aircraftClass, [given.departure]),
+      this.options.sights?.(),
     );
     return { ...result, provenance: this.calculated() };
   }
@@ -842,6 +849,7 @@ export class TourApi {
     const result = generateRoutes(
       request,
       this.routePool(request.aircraftClass, [request.departure]),
+      this.options.sights?.(),
     );
     return { ...result, provenance: this.calculated() };
   }
@@ -855,14 +863,14 @@ export class TourApi {
     }
     let request = toGeneratorRequest(this.withScoreWeights(input), this.options.drawSeed, this.now);
     const pool = this.routePool(request.aircraftClass, [request.departure]);
-    let result = generateRoutes(request, pool);
+    let result = generateRoutes(request, pool, this.options.sights?.());
     const { event } = request;
     if (event !== undefined && input.plannedAt === undefined) {
       // Plan to land the day before the event opens: start that morning,
       // then move the whole tour back by the days its legs take.
       const dayBefore = shiftDays(`${event.startDate}T${EventDepartureTime}`, -1);
       request = { ...request, plannedAt: dayBefore };
-      result = generateRoutes(request, pool);
+      result = generateRoutes(request, pool, this.options.sights?.());
       const late = Math.max(
         0,
         ...result.candidates.map((candidate) =>
@@ -871,7 +879,7 @@ export class TourApi {
       );
       if (late > 0) {
         request = { ...request, plannedAt: shiftDays(dayBefore, -late) };
-        result = generateRoutes(request, pool);
+        result = generateRoutes(request, pool, this.options.sights?.());
       }
     }
     return { ...result, provenance: this.calculated() };
@@ -1177,12 +1185,15 @@ export class TourApi {
     const poolOf = (each: GeneratorRequest) =>
       this.routePool(each.aircraftClass, [each.departure, each.destination]);
     const pool = poolOf(request);
-    const result = generateRoutes(request, pool);
+    const result = generateRoutes(request, pool, this.options.sights?.());
     const context = generatorContext(result.request, pool);
     if (context === undefined || result.candidates.length === 0) {
       throw new ApiError(ApiErrorCode.noSuchCandidate, 'The request gives no candidates.');
     }
-    const runs = [result, ...others.map((other) => generateRoutes(other, poolOf(other)))];
+    const runs = [
+      result,
+      ...others.map((other) => generateRoutes(other, poolOf(other), this.options.sights?.())),
+    ];
     let route;
     try {
       route = hybridAirports(
@@ -1300,6 +1311,7 @@ export class TourApi {
     const result = generateRoutes(
       request,
       this.routePool(request.aircraftClass, [request.departure]),
+      this.options.sights?.(),
     );
     const candidate = result.candidates[input.rank - 1];
     if (candidate === undefined) {

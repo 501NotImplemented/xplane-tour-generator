@@ -305,7 +305,10 @@
     "warningCustomsMissing": "L'étape {{leg}} franchit une frontière, mais {{ident}} n'est pas un aéroport d'entrée",
     "warningCustomsNotCovered": "Étape {{leg}} : aucune liste d'aéroports d'entrée pour {{country}}, la douane n'est donc pas vérifiée",
     "eventArrivalChecked": "Page d'arrivée et aérodromes de délestage vérifiés le {{date}}.",
-    "more": "Plus d'options"
+    "more": "Plus d'options",
+    "preferSights": "Par des sites connus",
+    "preferSightsHint": "Les itinéraires dont les étapes passent près de châteaux, lacs, montagnes et autres sites connus d’au moins dix Wikipédias (à 5 NM de la route) viennent en premier. La liste est fournie avec l’application (Wikidata).",
+    "scoreSights": "sites {{sights, number}}"
   },
   "tours": {
     "title": "Circuits",
@@ -1056,7 +1059,8 @@
     "saved": "Enregistré. Les prochains itinéraires sont classés selon ces poids.",
     "balanced": "Équilibré : chaque critère compte autant.",
     "allOff": "Laissez au moins un critère au-dessus de 0.",
-    "failed": "Impossible d'enregistrer les poids."
+    "failed": "Impossible d'enregistrer les poids.",
+    "sights": "Sites le long des étapes (quand les itinéraires les privilégient)"
   },
   "check": {
     "title": "Vérifier avant publication",

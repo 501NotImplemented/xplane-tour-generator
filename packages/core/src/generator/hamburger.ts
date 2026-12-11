@@ -33,6 +33,8 @@ export interface HamburgerRequest {
   /** Fields not to go to (visited ones, say). */
   readonly avoided?: readonly string[];
   readonly preferred?: readonly string[];
+  /** Prefer a field the way to which passes sights. */
+  readonly preferSights?: boolean;
 }
 
 /** The longest leg each way, in nautical miles, for an aircraft class. */
@@ -57,6 +59,7 @@ export function hamburgerRequest(input: HamburgerRequest): GeneratorRequest {
     ...(input.allowMilitary === undefined ? {} : { allowMilitary: input.allowMilitary }),
     ...(input.avoided?.length ? { avoided: [...input.avoided] } : {}),
     ...(input.preferred?.length ? { preferred: [...input.preferred] } : {}),
+    ...(input.preferSights === true ? { preferSights: true } : {}),
     seed: input.seed,
     plannedAt: input.plannedAt,
   };

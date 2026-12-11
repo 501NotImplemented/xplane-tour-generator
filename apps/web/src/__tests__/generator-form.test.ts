@@ -83,11 +83,14 @@ describe('generator form', () => {
       allowClosed: false,
       allowMilitary: false,
       clearCustoms: true,
+      preferSights: true,
     });
   });
 
   it('clears customs by default and keeps the choice of a request that has none', () => {
     expect(DefaultGeneratorForm.clearCustoms).toBe(true);
+    expect(DefaultGeneratorForm.preferSights).toBe(true);
+    expect(toRequestBody(DefaultGeneratorForm, null).preferSights).toBe(true);
     const off = { ...DefaultGeneratorForm, clearCustoms: false };
     expect(toRequestBody(off, null).clearCustoms).toBe(false);
     const body: Record<string, unknown> = { ...toRequestBody(off, null) };
@@ -97,6 +100,15 @@ describe('generator form', () => {
     expect(withRequest(DefaultGeneratorForm, request).clearCustoms).toBe(true);
     expect(withRequest(off, request).clearCustoms).toBe(false);
     expect(withRequest(off, { ...request, clearCustoms: true }).clearCustoms).toBe(true);
+    // A request from before the option was scored without sights.
+    const older: Record<string, unknown> = { ...request };
+    delete older.preferSights;
+    expect(
+      withRequest(DefaultGeneratorForm, older as unknown as GeneratorRequest).preferSights,
+    ).toBe(false);
+    expect(withRequest(DefaultGeneratorForm, { ...request, preferSights: true }).preferSights).toBe(
+      true,
+    );
   });
 
   it('sends the destination, the departure country and the seed when asked', () => {

@@ -68,6 +68,7 @@ import {
   httpFetchWithKey,
   legSightsLookup,
   fieldFoodLookup,
+  shippedSights,
   folderFoodStore,
   OverpassTimeoutMs,
   routeTerrainLookup,
@@ -579,6 +580,7 @@ async function main(): Promise<void> {
     awards: new AwardLibrary(directories.data),
     badges: new BadgeStore(directories.data),
     islands: () => areaOutlines.islands(),
+    sights: shippedSights([assets.areas]),
     aircraftProfiles: new AircraftProfileLibrary(
       directories.data,
       () => settings.paths.aircraftProfiles,

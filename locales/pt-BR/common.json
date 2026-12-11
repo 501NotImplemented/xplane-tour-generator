@@ -305,7 +305,10 @@
     "warningCustomsMissing": "O trecho {{leg}} cruza uma fronteira, mas {{ident}} não é um aeroporto de entrada",
     "warningCustomsNotCovered": "Trecho {{leg}}: não há lista de aeroportos de entrada para {{country}}, então a alfândega não é verificada",
     "eventArrivalChecked": "Página de chegada e aeródromos de transbordo verificados em {{date}}.",
-    "more": "Mais opções"
+    "more": "Mais opções",
+    "preferSights": "Passando por pontos conhecidos",
+    "preferSightsHint": "Primeiro as rotas cujos trechos passam por castelos, lagos, montanhas e afins conhecidos por pelo menos dez Wikipédias (até 5 NM do curso). A lista vem com o aplicativo (Wikidata).",
+    "scoreSights": "pontos {{sights, number}}"
   },
   "tours": {
     "title": "Tours",
@@ -1056,7 +1059,8 @@
     "saved": "Salvo. As próximas rotas são ordenadas por esses pesos.",
     "balanced": "Equilibrado: todas as partes contam igualmente.",
     "allOff": "Deixe pelo menos uma parte acima de 0.",
-    "failed": "Não foi possível salvar os pesos."
+    "failed": "Não foi possível salvar os pesos.",
+    "sights": "Pontos de interesse ao longo dos trechos (quando as rotas os preferem)"
   },
   "check": {
     "title": "Verificar antes de publicar",
