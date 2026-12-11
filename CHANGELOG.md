@@ -21,6 +21,11 @@ section becomes the notes of the GitHub release.
   ten or more Wikipedias, from a set shipped with the app.
 - The booklet's route map shows each leg's sights and VFR reporting
   points.
+- Mandatory waypoints from sights: "+ mandatory waypoint" beside a sight
+  of a saved tour's leg; the recorded flight must pass within 2 NM.
+- "Fly over" in the planner: places (airport codes, coordinates, or picked
+  on the map) that each become a mandatory waypoint of the leg passing
+  nearest, the leg as long as the way through them.
 - A logbook landing at a leg's alternate counts as a diversion, when the
   tour gives diversions credit.
 - A leg's airspaces include those of a country it flies over between its

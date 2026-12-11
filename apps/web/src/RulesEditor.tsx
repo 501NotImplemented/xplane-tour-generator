@@ -14,14 +14,14 @@ import {
   type TourRules,
   type TourWaypoint,
 } from '@xtour/core';
-import { api } from './api-client';
+import { resolveWaypoints } from './resolve-waypoints';
 import {
   DiversionChoice,
+  formErrorText,
   legRulesForm,
   legRulesFromForm,
   tourRulesForm,
   tourRulesFromForm,
-  waypointLines,
   type FormError,
   type LegRulesForm,
   type TourRulesForm,
@@ -47,11 +47,7 @@ const FlightRulesKeys: Record<FlightRules, string | CommonKey> = {
 
 function useErrorText(): (error: FormError) => string {
   const { t } = useTranslation();
-  return (error) =>
-    t(error.key, {
-      field: error.field === undefined ? '' : t(error.field),
-      line: error.line ?? '',
-    });
+  return (error) => formErrorText(error, t);
 }
 
 function Field({ label, children }: { label: CommonKey; children: ReactNode }) {
@@ -209,60 +205,6 @@ export function TourRulesEditor({
       </form>
     </details>
   );
-}
-
-/** Waypoint lines as points: idents looked up (kept ones keep their place). */
-async function resolveWaypoints(
-  text: string,
-  kept: readonly TourWaypoint[],
-): Promise<{ waypoints: TourWaypoint[] } | { error: FormError }> {
-  const parsed = waypointLines(text);
-  if (!parsed.ok) return { error: parsed.error };
-  const waypoints: TourWaypoint[] = [];
-  for (const line of parsed.value) {
-    if (!('ident' in line)) {
-      waypoints.push({
-        ident: null,
-        name: null,
-        latitude: line.latitude,
-        longitude: line.longitude,
-        radiusNm: line.radiusNm,
-      });
-      continue;
-    }
-    const known = kept.find((waypoint) => waypoint.ident?.toUpperCase() === line.ident);
-    if (known !== undefined && line.action === undefined) {
-      waypoints.push({
-        ident: known.ident,
-        name: known.name,
-        latitude: known.latitude,
-        longitude: known.longitude,
-        radiusNm: line.radiusNm,
-      });
-      continue;
-    }
-    const airport = await api.airport(line.ident);
-    if (airport === undefined) {
-      return {
-        error: {
-          key:
-            line.action !== undefined
-              ? CommonKey.rulesFormActionAirport
-              : CommonKey.rulesFormUnknownWaypoint,
-          line: line.line,
-        },
-      };
-    }
-    waypoints.push({
-      ident: airport.ident,
-      name: airport.name,
-      latitude: airport.latitude,
-      longitude: airport.longitude,
-      radiusNm: line.radiusNm,
-      ...(line.action === undefined ? {} : { action: line.action }),
-    });
-  }
-  return { waypoints };
 }
 
 export function LegRulesEditor({

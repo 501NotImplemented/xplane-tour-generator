@@ -28,6 +28,7 @@ export * from './generator/airport-suitability';
 export * from './generator/seeded-random';
 export * from './generator/route-builder';
 export * from './generator/route-generator';
+export * from './generator/must-pass';
 export * from './generator/surprise';
 export * from './generator/surprise.constants';
 export * from './generator/hamburger';

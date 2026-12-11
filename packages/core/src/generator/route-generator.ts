@@ -21,6 +21,7 @@
  * legs wait for civil daylight, and legs that cannot have it are marked.
  * Courses and bearings carry the magnetic variation of the planned date.
  */
+import { planMustPass } from './must-pass';
 import { withCustomsStops } from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { fitsAircraft, isHub } from './airport-suitability';
@@ -240,10 +241,31 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
     if (route !== undefined) routes.set(route.map((airport) => airport.ident).join(' '), route);
   }
   const context = contextOf(plan);
-  return [...routes.values()]
-    .map((route) => buildRoute(route, context))
+  return withMustPass([...routes.values()], plan, context)
     .sort((a, b) => b.score.total - a.score.total || identsOf(a).localeCompare(identsOf(b)))
     .slice(0, wanted);
+}
+
+/**
+ * The candidates built, through the places the request asks to fly over:
+ * those whose bent legs all stay within the longest leg, when any does.
+ */
+function withMustPass(
+  routes: readonly GeneratorAirport[][],
+  plan: Plan,
+  context: RouteContext,
+): RouteCandidate[] {
+  const points = plan.request.mustPass ?? [];
+  if (points.length === 0) return routes.map((route) => buildRoute(route, context));
+  const built = routes.map((route) => {
+    const bends = planMustPass(route, points);
+    const candidate = buildRoute(route, context, bends?.paths ?? []);
+    return bends === undefined ? candidate : { ...candidate, waypoints: bends.waypoints };
+  });
+  const fitting = built.filter((candidate) =>
+    candidate.legs.every((leg) => leg.distanceNm <= plan.legMax),
+  );
+  return fitting.length > 0 ? fitting : built;
 }
 
 function contextOf(plan: BasePlan): RouteContext {

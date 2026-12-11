@@ -188,6 +188,31 @@ describe('tour API', () => {
     );
   });
 
+  it('saves the places to fly over as waypoints of the legs that pass them', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const api = new TourApi({
+      airports: source,
+      tours: new TourLibrary(path.join(directory, 'tours'), 'test'),
+      now: () => now,
+    });
+    // Between G55 (49.5, 30) and its neighbours, off every airport.
+    const place = { name: 'Tower', latitude: 49.7, longitude: 30.3 };
+    const request = GenerateCandidatesInput.parse({ ...loopRequest, mustPass: [place] });
+    const best = present(api.generateCandidates(request).candidates[0]);
+    const saved = await api.saveTour(
+      SaveTourInput.parse({
+        name: 'Tower',
+        request: api.generateCandidates(request).request,
+        rank: 1,
+      }),
+    );
+    const waypoints = saved.tour.legs.flatMap((leg) => leg.waypoints);
+    expect(waypoints).toEqual([{ ident: null, radiusNm: null, ...place }]);
+    expect(saved.tour.legs.map((leg) => leg.distanceNm)).toEqual(
+      best.legs.map((leg) => leg.distanceNm),
+    );
+  });
+
   it('finds alternates by the generator’s rules: closest first, no military', () => {
     const api = new TourApi({ airports: source, now: () => now });
     const result = api.getAlternates({

@@ -35,6 +35,9 @@ import {
   warningText,
   withAircraftClass,
   withRequest,
+  mustPassLine,
+  mustPassOf,
+  withPickedPoint,
 } from '../generator-form';
 
 const t = ((key: string, values?: Record<string, unknown>) =>
@@ -409,5 +412,35 @@ describe('leg warnings', () => {
     );
     expect([...notes.keys()]).toEqual([1]);
     expect(notes.get(1)?.map((note) => note.problem)).toEqual([false, true]);
+  });
+});
+
+describe('places to fly over', () => {
+  const place = { name: 'Castle', latitude: 49.96123, longitude: 24.8912, radiusNm: null };
+
+  it('adds a place picked on the map as a line', () => {
+    const once = withPickedPoint(DefaultGeneratorForm, place);
+    expect(once.mustPass).toBe('49.9612 24.8912');
+    expect(withPickedPoint(once, { ...place, radiusNm: 1 }).mustPass).toBe(
+      '49.9612 24.8912\n49.9612 24.8912 1',
+    );
+  });
+
+  it('sends the places looked up, and nothing without any', () => {
+    expect(toRequestBody(DefaultGeneratorForm, null).mustPass).toBeUndefined();
+    const places = mustPassOf([
+      { ident: null, name: 'Castle', latitude: 49.96, longitude: 24.89, radiusNm: 2 },
+      {
+        ident: 'EDLB',
+        name: 'Borkenberge',
+        latitude: 51.78,
+        longitude: 7.29,
+        radiusNm: null,
+        action: 'touch-and-go',
+      },
+    ]);
+    expect(places).toEqual([{ name: 'Castle', latitude: 49.96, longitude: 24.89, radiusNm: 2 }]);
+    expect(toRequestBody(DefaultGeneratorForm, null, [], [], places).mustPass).toEqual(places);
+    expect(mustPassLine({ latitude: 50, longitude: 30 })).toBe('50.0000 30.0000');
   });
 });

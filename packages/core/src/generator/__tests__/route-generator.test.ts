@@ -8,6 +8,7 @@ import {
   type GeneratorRequest,
 } from '../generator-types';
 import { generateRoutes } from '../route-generator';
+import { pathDistanceNm } from '../route-builder';
 import { legSightPlaces, SightIndex } from '../../sights/sight-index';
 import { SightKind } from '../../sights/sights.constants';
 
@@ -518,5 +519,37 @@ describe('routes past sights', () => {
       sights,
     );
     expect(passed(preferred)).toBeGreaterThan(passed(plain));
+  });
+});
+
+describe('places to fly over', () => {
+  const pool = grid();
+  // Between two columns north-east of the base, off any airport.
+  const castle = { name: 'Castle', latitude: 50.25, longitude: 30.9 };
+
+  it('makes each place a waypoint of a leg, and the leg as long as the way through it', () => {
+    const result = generateRoutes({ ...loop, mustPass: [castle] }, pool);
+    const best = present(result.candidates[0]);
+    const all = (best.waypoints ?? []).flat();
+    expect(all).toEqual([
+      { ident: null, name: 'Castle', latitude: 50.25, longitude: 30.9, radiusNm: null },
+    ]);
+    const leg = (best.waypoints ?? []).findIndex((list) => list.length > 0);
+    const { from, to, distanceNm } = present(best.legs[leg]);
+    const a = present(pool.find((airport) => airport.ident === from));
+    const b = present(pool.find((airport) => airport.ident === to));
+    expect(distanceNm).toBeCloseTo(pathDistanceNm(a, [castle], b), 1);
+  });
+
+  it('keeps routes whose bent legs fit the longest leg', () => {
+    const result = generateRoutes({ ...loop, mustPass: [castle] }, pool);
+    expect(result.candidates.length).toBeGreaterThan(0);
+    for (const candidate of result.candidates) {
+      expect(candidate.warnings.map((warning) => warning.code)).not.toContain(
+        WarningCode.legTooLong,
+      );
+      expect((candidate.waypoints ?? []).flat()).toHaveLength(1);
+    }
+    expect(generateRoutes(loop, pool).candidates[0]?.waypoints).toBeUndefined();
   });
 });

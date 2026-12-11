@@ -214,6 +214,9 @@ export function App() {
   // An area drawn on the map for a grand tour.
   const [drawnArea, setDrawnArea] = useState<readonly DrawnCorner[]>([]);
   const [drawingArea, setDrawingArea] = useState(false);
+  // Places to fly over picked on the map for the generator.
+  const [pickingPlace, setPickingPlace] = useState(false);
+  const [pickedPlace, setPickedPlace] = useState<{ latitude: number; longitude: number }>();
 
   const setSection = useCallback((next: Section) => {
     setSectionState(next);
@@ -335,6 +338,9 @@ export function App() {
                       onSelect={showRoute.plan}
                       onSaved={(tour) => showTour(tour.id)}
                       departure={departFrom}
+                      picking={pickingPlace}
+                      onPicking={setPickingPlace}
+                      picked={pickedPlace}
                     />
                   )}
                   {planMode === PlanMode.grand && (
@@ -570,7 +576,13 @@ export function App() {
                         active: drawingArea,
                         onAdd: (corner) => setDrawnArea((corners) => [...corners, corner]),
                       }
-                    : undefined
+                    : section === Section.plan && planMode === PlanMode.tour && pickingPlace
+                      ? {
+                          corners: [],
+                          active: true,
+                          onAdd: ([longitude, latitude]) => setPickedPlace({ latitude, longitude }),
+                        }
+                      : undefined
                 }
               />
             </Suspense>

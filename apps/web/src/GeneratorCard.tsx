@@ -40,8 +40,12 @@ import {
   type UkrainianAirfields,
 } from './personal';
 import { errorText } from './error-text';
+import { resolveWaypoints } from './resolve-waypoints';
+import { formErrorText } from './rule-form';
 import {
   DefaultGeneratorForm,
+  mustPassOf,
+  withPickedPoint,
   PresetKeys,
   fromPreset,
   lastLandingText,
@@ -82,6 +86,9 @@ export function GeneratorCard({
   onSelect,
   onSaved,
   departure,
+  picking,
+  onPicking,
+  picked,
 }: {
   /**
    * An airport picked on the map to depart from; each new request fills the
@@ -90,6 +97,11 @@ export function GeneratorCard({
   departure?: { readonly ident: string; readonly hamburger?: boolean } | undefined;
   onSelect: (route: DrawnRoute | undefined) => void;
   onSaved: (tour: Tour) => void;
+  /** A click on the map picks a place to fly over while this is on. */
+  picking?: boolean;
+  onPicking?: (on: boolean) => void;
+  /** The place last picked on the map: each new one is added to the field. */
+  picked?: { readonly latitude: number; readonly longitude: number } | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const [form, setForm] = useState<GeneratorForm>(DefaultGeneratorForm);
@@ -111,6 +123,9 @@ export function GeneratorCard({
     if (departure.hamburger === true) void hamburger(departure.ident);
     // Only a new pick runs it; the form's other fields are read as they are.
   }, [departure]);
+  useEffect(() => {
+    if (picked !== undefined) setForm((current) => withPickedPoint(current, picked));
+  }, [picked]);
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
   const hub = form.topology === RouteTopology.hubAndSpoke;
 
@@ -156,8 +171,19 @@ export function GeneratorCard({
         PersonalFeatures && request.preferPersonal
           ? (await ukrainianAirfields()).airfields.map((airfield) => airfield.ident)
           : [];
+      const places = await resolveWaypoints(request.mustPass);
+      if ('error' in places) {
+        setError(formErrorText(places.error, t));
+        return;
+      }
       const next = await api.generateRoutes(
-        toRequestBody(request, departure?.isoCountry, visited, preferred),
+        toRequestBody(
+          request,
+          departure?.isoCountry,
+          visited,
+          preferred,
+          mustPassOf(places.waypoints),
+        ),
       );
       setResult(next);
       setRuns((current) => withRun(current, next));
@@ -513,6 +539,27 @@ export function GeneratorCard({
             'preferSights',
             CommonKey.generatorPreferSights,
             CommonKey.generatorPreferSightsHint,
+          )}
+          <label>
+            {t(CommonKey.generatorMustPass)}
+            <textarea
+              rows={2}
+              value={form.mustPass}
+              onChange={(event) => update({ mustPass: event.target.value })}
+            />
+            <small className="field-hint">{t(CommonKey.generatorMustPassHint)}</small>
+          </label>
+          {onPicking !== undefined && (
+            <p>
+              <button
+                type="button"
+                className="secondary"
+                aria-pressed={picking === true}
+                onClick={() => onPicking(picking !== true)}
+              >
+                {t(picking === true ? CommonKey.generatorPickDone : CommonKey.generatorPickOnMap)}
+              </button>
+            </p>
           )}
           {checkbox(
             'avoidVisited',

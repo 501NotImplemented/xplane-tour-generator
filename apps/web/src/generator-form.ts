@@ -25,6 +25,8 @@ import {
   type TestPreset,
   EventCatalog,
   type CatalogEvent,
+  type MustPassPoint,
+  type TourWaypoint,
 } from '@xtour/core';
 import { PersonalFeatures } from './personal';
 import { countryName } from './rule-text';
@@ -67,6 +69,8 @@ export interface GeneratorForm {
   readonly clearCustoms: boolean;
   /** Prefer routes past well-known sights: on by default. */
   readonly preferSights: boolean;
+  /** Places to fly over, one per line as leg waypoints are written (rule-form.ts). */
+  readonly mustPass: string;
 }
 
 export const DefaultGeneratorForm: GeneratorForm = {
@@ -94,6 +98,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   preferPersonal: false,
   clearCustoms: true,
   preferSights: true,
+  mustPass: '',
 };
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the field's format). */
@@ -142,6 +147,8 @@ export function toRequestBody(
   departureCountry: string | null | undefined,
   visited: readonly string[] = [],
   preferred: readonly string[] = [],
+  /** The "fly over" lines, looked up (resolve-waypoints.ts). */
+  mustPass: readonly MustPassPoint[] = [],
 ): GeneratorRequestInput {
   const seed = form.seed.trim();
   const destination = form.destination.trim().toUpperCase();
@@ -162,6 +169,7 @@ export function toRequestBody(
     allowMilitary: form.allowMilitary,
     clearCustoms: form.clearCustoms,
     preferSights: form.preferSights,
+    ...(mustPass.length === 0 ? {} : { mustPass: [...mustPass] }),
     ...(maxTotalNm === undefined ? {} : { maxTotalNm }),
     ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
     ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
@@ -297,9 +305,35 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     clearCustoms: request.clearCustoms ?? form.clearCustoms,
     // A request made before the option existed was scored without sights.
     preferSights: request.preferSights === true,
+    mustPass: (request.mustPass ?? []).map(mustPassLine).join('\n'),
     seed: String(request.seed),
     plannedAt: request.plannedAt.slice(0, MinutePrecision),
   };
+}
+
+/** Decimals of a place picked on the map: about 10 m. */
+const PickedDecimals = 4;
+
+/** A place to fly over as a line of the field: "50.4501 30.5234 2". */
+export function mustPassLine(point: MustPassPoint): string {
+  const where = `${point.latitude.toFixed(PickedDecimals)} ${point.longitude.toFixed(PickedDecimals)}`;
+  return point.radiusNm == null ? where : `${where} ${point.radiusNm}`;
+}
+
+/** The field with a place picked on the map added as a new line. */
+export function withPickedPoint(form: GeneratorForm, point: MustPassPoint): GeneratorForm {
+  const text = form.mustPass.trimEnd();
+  return {
+    ...form,
+    mustPass: text === '' ? mustPassLine(point) : `${text}\n${mustPassLine(point)}`,
+  };
+}
+
+/** Waypoints looked up from the field, as places to fly over; actions are not places. */
+export function mustPassOf(waypoints: readonly TourWaypoint[]): MustPassPoint[] {
+  return waypoints
+    .filter((waypoint) => waypoint.action === undefined)
+    .map(({ name, latitude, longitude, radiusNm }) => ({ name, latitude, longitude, radiusNm }));
 }
 
 const DayLength = 'YYYY-MM-DD'.length;

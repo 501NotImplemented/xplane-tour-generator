@@ -308,7 +308,11 @@
     "more": "Mais opções",
     "preferSights": "Passando por pontos conhecidos",
     "preferSightsHint": "Primeiro as rotas cujos trechos passam por castelos, lagos, montanhas e afins conhecidos por pelo menos dez Wikipédias (até 5 NM do curso). A lista vem com o aplicativo (Wikidata).",
-    "scoreSights": "pontos {{sights, number}}"
+    "scoreSights": "pontos {{sights, number}}",
+    "mustPass": "Sobrevoar",
+    "mustPassHint": "Um lugar por linha: um código de aeródromo, ou latitude e longitude, e um raio em NM (2 se omitido). Cada um vira ponto de passagem obrigatório da etapa que menos se desvia; o voo gravado deve passar dentro do raio.",
+    "pickOnMap": "Escolher lugares no mapa",
+    "pickDone": "Pronto"
   },
   "tours": {
     "title": "Tours",
@@ -1012,7 +1016,9 @@
     "density": "Quantos pontos de interesse cada trecho mostra",
     "fewer": "Menos",
     "normal": "Normal",
-    "more": "Mais"
+    "more": "Mais",
+    "waypointAdd": "+ ponto de passagem obrigatório",
+    "waypointRemove": "✓ ponto de passagem obrigatório (remover)"
   },
   "vrp": {
     "title": "Pontos de notificação VFR",

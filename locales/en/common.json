@@ -300,7 +300,11 @@
     "more": "More options",
     "preferSights": "Past well-known sights",
     "preferSightsHint": "Routes whose legs pass castles, lakes, mountains and the like known to ten or more Wikipedias (within 5 NM of the course) come first. The set ships with the app (Wikidata).",
-    "scoreSights": "sights {{sights, number}}"
+    "scoreSights": "sights {{sights, number}}",
+    "mustPass": "Fly over",
+    "mustPassHint": "One place per line: an airport code, or latitude and longitude, and a radius in NM (2 without one). Each becomes a mandatory waypoint of the leg it bends least; the recorded flight must pass within the radius.",
+    "pickOnMap": "Pick places on the map",
+    "pickDone": "Done picking"
   },
   "tours": {
     "title": "Tours",
@@ -997,7 +1001,9 @@
     "density": "How many sights each leg shows",
     "fewer": "Fewer",
     "normal": "Normal",
-    "more": "More"
+    "more": "More",
+    "waypointAdd": "+ mandatory waypoint",
+    "waypointRemove": "✓ mandatory waypoint (remove)"
   },
   "vrp": {
     "title": "VFR reporting points",

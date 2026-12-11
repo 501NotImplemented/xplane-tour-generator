@@ -11,6 +11,7 @@ import {
   AircraftClassId,
   FerryDefaults,
   FerryLimit,
+  MustPassLimit,
   CoverFormat,
   GeneratorLimit,
   GrandStageBy,
@@ -37,7 +38,15 @@ import { ApiLimit } from './api.constants';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
 import { OriginSchema } from './origin-schema';
 import { SceneryListSchema } from './scenery-schema';
-import { LegRulesSchema, TourRulesSchema, WaypointSchema } from './rule-schema';
+import {
+  Distance,
+  LegRulesSchema,
+  Latitude as RuleLatitude,
+  Longitude as RuleLongitude,
+  Text,
+  TourRulesSchema,
+  WaypointSchema,
+} from './rule-schema';
 
 /** ISO 3166-1 alpha-2. */
 const CountryCodeLength = 2;
@@ -240,6 +249,23 @@ const generatorFields = {
       'Prefer routes past well-known sights (castles, lakes, mountains… known to 10+ ' +
         'Wikipedias, a set shipped with the app): the score part "sights" counts the ' +
         'places within 5 NM of each leg, 3 or more for full marks',
+    ),
+  mustPass: z
+    .array(
+      z.object({
+        name: Text(ApiLimit.maxTourNameLength).nullable().optional(),
+        latitude: RuleLatitude,
+        longitude: RuleLongitude,
+        radiusNm: Distance.nullable().optional().describe('Pass within, NM; absent: 2'),
+      }),
+    )
+    .max(MustPassLimit.maxPoints)
+    .optional()
+    .describe(
+      'Places to fly over (a sight, a landmark): each becomes a mandatory waypoint of the ' +
+        'leg it bends least, and that leg is as long as the way through it; routes whose ' +
+        'bent legs stay within the longest leg come first. The flight check asks the track ' +
+        'to pass within the radius',
     ),
   scoreWeights: ScoreWeightsSchema.optional().describe(
     'Weights 0-5 of the score parts that order the candidates; absent: balanced (all 1)',

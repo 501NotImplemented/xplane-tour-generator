@@ -308,7 +308,11 @@
     "more": "Plus d'options",
     "preferSights": "Par des sites connus",
     "preferSightsHint": "Les itinéraires dont les étapes passent près de châteaux, lacs, montagnes et autres sites connus d’au moins dix Wikipédias (à 5 NM de la route) viennent en premier. La liste est fournie avec l’application (Wikidata).",
-    "scoreSights": "sites {{sights, number}}"
+    "scoreSights": "sites {{sights, number}}",
+    "mustPass": "Survoler",
+    "mustPassHint": "Un lieu par ligne : un code d’aérodrome, ou latitude et longitude, et un rayon en NM (2 sans rayon). Chacun devient un point de passage obligatoire de l’étape qui s’en écarte le moins ; le vol enregistré doit passer dans le rayon.",
+    "pickOnMap": "Choisir des lieux sur la carte",
+    "pickDone": "Terminé"
   },
   "tours": {
     "title": "Circuits",
@@ -1012,7 +1016,9 @@
     "density": "Nombre de sites affichés par étape",
     "fewer": "Moins",
     "normal": "Normal",
-    "more": "Plus"
+    "more": "Plus",
+    "waypointAdd": "+ point de passage obligatoire",
+    "waypointRemove": "✓ point de passage obligatoire (retirer)"
   },
   "vrp": {
     "title": "Points de report VFR",

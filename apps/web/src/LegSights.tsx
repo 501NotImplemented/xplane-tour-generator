@@ -36,15 +36,24 @@ const OpenAipSite = 'https://www.openaip.net';
 
 export type Loading<T> = T | 'loading' | 'failed';
 
+/** Making a sight a mandatory waypoint of its leg, where the leg can be changed. */
+export interface SightWaypointAction {
+  readonly isWaypoint: (sight: Sight) => boolean;
+  readonly toggle: (sight: Sight) => void;
+  readonly busy?: boolean;
+}
+
 export function SightList({
   sights,
   distanceNm,
   heading,
+  waypoint,
 }: {
   /** null: an airport of the leg is unknown, so there is nothing to tell. */
   sights: Loading<readonly Sight[] | null>;
   distanceNm: number;
   heading: React.ReactNode;
+  waypoint?: SightWaypointAction | undefined;
 }) {
   const { t, i18n } = useTranslation();
   if (sights === null) return null;
@@ -68,6 +77,24 @@ export function SightList({
                 {sight.name}
               </a>
               <span className="muted"> ({sightKind(sight, t)})</span>
+              {waypoint !== undefined && (
+                <>
+                  {' '}
+                  <button
+                    type="button"
+                    className="link small"
+                    disabled={waypoint.busy === true}
+                    aria-pressed={waypoint.isWaypoint(sight)}
+                    onClick={() => waypoint.toggle(sight)}
+                  >
+                    {t(
+                      waypoint.isWaypoint(sight)
+                        ? CommonKey.sightsWaypointRemove
+                        : CommonKey.sightsWaypointAdd,
+                    )}
+                  </button>
+                </>
+              )}
               <br />
               <span className="sight-look small muted">
                 {sightLookText(sight, (key) => t(key), i18n.language)}
@@ -183,12 +210,15 @@ export function LegSights({
   to,
   distanceNm,
   plannedFeet,
+  waypoint,
 }: {
   from: string;
   to: string;
   distanceNm: number;
   /** The leg's planned altitude for the route strip, ft; undefined: none. */
   plannedFeet?: number | undefined;
+  /** Sights can be made mandatory waypoints of the leg. */
+  waypoint?: SightWaypointAction | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const [sights, setSights] = useState<Loading<readonly Sight[] | null>>('loading');
@@ -241,6 +271,7 @@ export function LegSights({
       <SightList
         sights={sights}
         distanceNm={distanceNm}
+        waypoint={waypoint}
         heading={
           <div className="sights-heading">
             <h4>{t(CommonKey.sightsTitle)}</h4>
