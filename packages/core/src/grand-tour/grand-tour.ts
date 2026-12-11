@@ -11,6 +11,7 @@
  * reported as unreachable. The plan is deterministic: the same airports
  * and the same request give the same route.
  */
+import { withCustomsStops } from '../customs/customs';
 import { greatCircleDistanceNm } from '../geo/great-circle';
 import { fitsAircraft, isHub } from '../generator/airport-suitability';
 import { insidePolygon } from '../sights/leg-airspaces';
@@ -196,13 +197,15 @@ export function connectingStops(
  * The grand tour's route and stages, from the request's start over its
  * targets. `visited` targets are left out when the request says so. With
  * `returnHome`, the route ends at `home` (default: the start; a re-plan
- * starts elsewhere but still goes home).
+ * starts elsewhere but still goes home). With `clearCustoms`, Schengen
+ * membership is that of `at`, the first stage's departure.
  */
 export function planGrandTour(
   pool: readonly GeneratorAirport[],
   request: GrandTourRequest,
   visited: ReadonlySet<string> = new Set(),
   home?: string,
+  at: Date = new Date(),
 ): GrandTourPlan {
   const aircraft = AircraftClasses[request.aircraftClass];
   const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
@@ -230,6 +233,7 @@ export function planGrandTour(
       stages: [],
       legs: 0,
       connectors: 0,
+      customsStops: 0,
       distanceNm: 0,
       flightMinutes: 0,
       regions,
@@ -243,23 +247,25 @@ export function planGrandTour(
   const connectors = pool.filter((airport) => usable(airport, aircraft, request));
   const legMax = aircraft.legNm.max;
 
-  const route: GrandRouteStop[] = [{ ident: start.ident, connector: false }];
+  const walked: GrandRouteStop[] = [{ ident: start.ident, connector: false }];
   const unreachable: string[] = [];
-  let at = start;
+  let here = start;
   const goTo = (target: GeneratorAirport): boolean => {
-    if (greatCircleDistanceNm(at, target) > legMax) {
-      const chain = connectingStops(at, target, connectors, legMax);
+    if (greatCircleDistanceNm(here, target) > legMax) {
+      const chain = connectingStops(here, target, connectors, legMax);
       if (chain === undefined) return false;
-      for (const stop of chain) route.push({ ident: stop.ident, connector: true });
+      for (const stop of chain) walked.push({ ident: stop.ident, connector: true });
     }
-    route.push({ ident: target.ident, connector: false });
-    at = target;
+    walked.push({ ident: target.ident, connector: false });
+    here = target;
     return true;
   };
   for (const target of ordered.slice(1)) {
     if (!goTo(target)) unreachable.push(target.ident);
   }
-  if (request.returnHome && at.ident !== homeAirport.ident) goTo(homeAirport);
+  if (request.returnHome && here.ident !== homeAirport.ident) goTo(homeAirport);
+  const route =
+    request.clearCustoms === true ? withCustomsRoute(walked, byIdent, connectors, at) : walked;
 
   const stages = cutStages(route, request, byIdent, aircraft.cruiseKts);
   const distanceNm = stages.reduce((sum, stage) => sum + stage.distanceNm, 0);
@@ -271,10 +277,42 @@ export function planGrandTour(
     stages,
     legs: route.length - 1,
     connectors: route.filter((stop) => stop.connector).length,
+    customsStops: route.filter((stop) => stop.customs === true).length,
     distanceNm,
     flightMinutes: (distanceNm / aircraft.cruiseKts) * MinutesPerHour,
     regions,
   };
+}
+
+/**
+ * The route with an airport of entry put in at each border leg that
+ * leaves from or lands at an airport that is not one, as the generator
+ * does (withCustomsStops); the stops put in are connectors.
+ */
+function withCustomsRoute(
+  route: readonly GrandRouteStop[],
+  byIdent: ReadonlyMap<string, GeneratorAirport>,
+  connectors: readonly GeneratorAirport[],
+  at: Date,
+): GrandRouteStop[] {
+  const airports = route
+    .map((stop) => byIdent.get(stop.ident))
+    .filter((airport) => airport !== undefined);
+  if (airports.length !== route.length) return [...route];
+  const cleared = withCustomsStops(airports, connectors, at).airports;
+  // The planned stops come back in order; whatever lies between is put in.
+  const result: GrandRouteStop[] = [];
+  let next = 0;
+  for (const airport of cleared) {
+    const planned = route[next];
+    if (planned !== undefined && planned.ident === airport.ident) {
+      result.push(planned);
+      next += 1;
+    } else {
+      result.push({ ident: airport.ident, connector: true, customs: true });
+    }
+  }
+  return result;
 }
 
 /**

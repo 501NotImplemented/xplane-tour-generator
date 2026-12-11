@@ -198,7 +198,10 @@ export function App() {
   };
   const [toursRevision, setToursRevision] = useState(0);
   /** An airport picked on the map to plan a tour from. */
-  const [departFrom, setDepartFrom] = useState<{ readonly ident: string }>();
+  const [departFrom, setDepartFrom] = useState<{
+    readonly ident: string;
+    readonly hamburger?: boolean;
+  }>();
   // What the map shows: the tour list can keep the tours in view.
   const [mapView, setMapView] = useState<GeoBox>();
   const [xplane, setXPlane] = useState<XPlaneLinkStatus>();
@@ -211,6 +214,9 @@ export function App() {
   // An area drawn on the map for a grand tour.
   const [drawnArea, setDrawnArea] = useState<readonly DrawnCorner[]>([]);
   const [drawingArea, setDrawingArea] = useState(false);
+  // Places to fly over picked on the map for the generator.
+  const [pickingPlace, setPickingPlace] = useState(false);
+  const [pickedPlace, setPickedPlace] = useState<{ latitude: number; longitude: number }>();
 
   const setSection = useCallback((next: Section) => {
     setSectionState(next);
@@ -332,6 +338,9 @@ export function App() {
                       onSelect={showRoute.plan}
                       onSaved={(tour) => showTour(tour.id)}
                       departure={departFrom}
+                      picking={pickingPlace}
+                      onPicking={setPickingPlace}
+                      picked={pickedPlace}
                     />
                   )}
                   {planMode === PlanMode.grand && (
@@ -352,7 +361,11 @@ export function App() {
                     <AirlineCard onShow={showRoute.airlines} onSaved={showGrand} />
                   )}
                   {planMode === PlanMode.cycling && (
-                    <CyclingRaceCard onShow={showRoute.cycling} onSaved={(id) => showTour(id)} />
+                    <CyclingRaceCard
+                      onShow={showRoute.cycling}
+                      onSaved={(id) => showTour(id)}
+                      onSavedWeeks={showGrand}
+                    />
                   )}
                   {planMode === PlanMode.ferry && (
                     <FerryPlannerCard
@@ -543,9 +556,9 @@ export function App() {
                   setSelectedIdent(ident);
                 }}
                 onDeselect={() => setSelectedIdent(undefined)}
-                onDepart={(ident) => {
+                onDepart={(ident, hamburger) => {
                   setSelectedIdent(undefined);
-                  setDepartFrom({ ident });
+                  setDepartFrom(hamburger === true ? { ident, hamburger } : { ident });
                   setPlanMode(PlanMode.tour);
                   setSection(Section.plan);
                 }}
@@ -563,7 +576,13 @@ export function App() {
                         active: drawingArea,
                         onAdd: (corner) => setDrawnArea((corners) => [...corners, corner]),
                       }
-                    : undefined
+                    : section === Section.plan && planMode === PlanMode.tour && pickingPlace
+                      ? {
+                          corners: [],
+                          active: true,
+                          onAdd: ([longitude, latitude]) => setPickedPlace({ latitude, longitude }),
+                        }
+                      : undefined
                 }
               />
             </Suspense>

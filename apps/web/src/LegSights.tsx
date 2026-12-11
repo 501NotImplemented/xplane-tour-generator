@@ -11,6 +11,7 @@ import {
   CommonKey,
   ReportingPointLimit,
   ReportingPointSource,
+  SightDensity,
   SightLimit,
   type LegAirspaces,
   type LegReportingPoints,
@@ -20,6 +21,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { RouteStrip } from './RouteStrip';
+import { chooseSightDensity, useSightDensity } from './sight-density';
 import {
   airspaceAlong,
   airspaceKind,
@@ -29,6 +31,9 @@ import {
   sightKind,
 } from './sight-view';
 import { NoMarks, setLegMarks } from './map/leg-marks';
+import type { SightWaypointAction } from './sight-waypoint';
+
+export type { SightWaypointAction } from './sight-waypoint';
 
 const OpenAipSite = 'https://www.openaip.net';
 
@@ -38,11 +43,13 @@ export function SightList({
   sights,
   distanceNm,
   heading,
+  waypoint,
 }: {
   /** null: an airport of the leg is unknown, so there is nothing to tell. */
   sights: Loading<readonly Sight[] | null>;
   distanceNm: number;
   heading: React.ReactNode;
+  waypoint?: SightWaypointAction | undefined;
 }) {
   const { t, i18n } = useTranslation();
   if (sights === null) return null;
@@ -66,6 +73,24 @@ export function SightList({
                 {sight.name}
               </a>
               <span className="muted"> ({sightKind(sight, t)})</span>
+              {waypoint !== undefined && (
+                <>
+                  {' '}
+                  <button
+                    type="button"
+                    className="link small"
+                    disabled={waypoint.busy === true}
+                    aria-pressed={waypoint.isWaypoint(sight)}
+                    onClick={() => waypoint.toggle(sight)}
+                  >
+                    {t(
+                      waypoint.isWaypoint(sight)
+                        ? CommonKey.sightsWaypointRemove
+                        : CommonKey.sightsWaypointAdd,
+                    )}
+                  </button>
+                </>
+              )}
               <br />
               <span className="sight-look small muted">
                 {sightLookText(sight, (key) => t(key), i18n.language)}
@@ -181,18 +206,22 @@ export function LegSights({
   to,
   distanceNm,
   plannedFeet,
+  waypoint,
 }: {
   from: string;
   to: string;
   distanceNm: number;
   /** The leg's planned altitude for the route strip, ft; undefined: none. */
   plannedFeet?: number | undefined;
+  /** Sights can be made mandatory waypoints of the leg. */
+  waypoint?: SightWaypointAction | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const [sights, setSights] = useState<Loading<readonly Sight[] | null>>('loading');
   const [points, setPoints] = useState<Loading<LegReportingPoints | null>>('loading');
   const [airspaces, setAirspaces] = useState<Loading<LegAirspaces | null>>('loading');
   const [mapKey] = useState(() => Symbol(`${from}-${to}`));
+  const density = useSightDensity();
 
   useEffect(() => {
     let live = true;
@@ -215,15 +244,16 @@ export function LegSights({
     return () => {
       live = false;
     };
-  }, [from, to, distanceNm, i18n.language]);
+  }, [from, to, distanceNm, i18n.language, density]);
 
   useEffect(() => {
     setLegMarks(mapKey, {
       sights: loaded(sights) ?? NoMarks.sights,
+      ...(waypoint === undefined ? {} : { waypoint: { leg: `${from}–${to}`, action: waypoint } }),
       points: loaded(points)?.points ?? NoMarks.points,
       airspaces: loaded(airspaces)?.airspaces ?? NoMarks.airspaces,
     });
-  }, [mapKey, sights, points, airspaces]);
+  }, [mapKey, sights, points, airspaces, waypoint, from, to]);
   useEffect(() => () => setLegMarks(mapKey, undefined), [mapKey]);
 
   return (
@@ -238,7 +268,13 @@ export function LegSights({
       <SightList
         sights={sights}
         distanceNm={distanceNm}
-        heading={<h4>{t(CommonKey.sightsTitle)}</h4>}
+        waypoint={waypoint}
+        heading={
+          <div className="sights-heading">
+            <h4>{t(CommonKey.sightsTitle)}</h4>
+            <SightDensityChoice density={density} />
+          </div>
+        }
       />
       <ReportingPointList found={points} heading={<h4>{t(CommonKey.vrpTitle)}</h4>} />
       <AirspaceList
@@ -247,6 +283,31 @@ export function LegSights({
         from={from}
         distanceNm={distanceNm}
       />
+    </div>
+  );
+}
+
+const DensityKeys: Readonly<Record<SightDensity, CommonKey>> = {
+  [SightDensity.fewer]: CommonKey.sightsFewer,
+  [SightDensity.normal]: CommonKey.sightsNormal,
+  [SightDensity.more]: CommonKey.sightsMore,
+};
+
+/** "Fewer · Normal · More": how many sights every leg shows. */
+function SightDensityChoice({ density }: { readonly density: SightDensity }) {
+  const { t } = useTranslation();
+  return (
+    <div className="segmented small" role="group" aria-label={t(CommonKey.sightsDensity)}>
+      {Object.values(SightDensity).map((choice) => (
+        <button
+          key={choice}
+          type="button"
+          aria-pressed={density === choice}
+          onClick={() => void chooseSightDensity(choice).catch(() => undefined)}
+        >
+          {t(DensityKeys[choice])}
+        </button>
+      ))}
     </div>
   );
 }

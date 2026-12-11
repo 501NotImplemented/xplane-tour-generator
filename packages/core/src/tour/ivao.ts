@@ -1,0 +1,194 @@
+/**
+ * A tour leg as an IVAO flight plan (plan, section 22, "IVAO flight plan
+ * for a tour leg"). IVAO documents a link that opens its flight plan form
+ * filled in (https://wiki.ivao.aero/en/home/devops/api/flightplan, read
+ * 2026-12-11): GET https://fpl.ivao.aero/flight-plans/create with the
+ * plan as base64 JSON in `flightPlan`. The pilot signs in there and files
+ * it; the app never files or signs in on the pilot's behalf. IVAO is named
+ * only as a plain reference.
+ *
+ * Only what the tour knows is filled: rules, type of flight (general
+ * aviation), aircraft type from the pilot's Little Navmap profile, wake
+ * category for the classes that are surely light, airports, off-block
+ * time, speed, level, route, time en route, two alternates, remarks. The
+ * equipment, endurance and persons on board are the pilot's to give.
+ */
+import { AircraftClassId } from '../generator/generator.constants';
+import { legCruiseFeet } from './lnmpln';
+import { FlightRules } from './tour.constants';
+import type { Tour, TourStop } from './tour-types';
+
+export const IvaoFlightPlanUrl = 'https://fpl.ivao.aero/flight-plans/create';
+
+/** The fields of IVAO's flight plan link that the app fills. */
+export interface IvaoFlightPlan {
+  readonly flightRules: 'I' | 'V';
+  readonly flightType: 'G';
+  readonly aircraftNumber: 1;
+  readonly aircraftId?: string;
+  readonly aircraftWakeTurbulence?: 'L' | 'M';
+  readonly departureId: string;
+  /** Seconds after 0000 UTC. */
+  readonly departureTime: number;
+  readonly cruisingSpeedType: 'N';
+  readonly cruisingSpeed: number;
+  /** A: hundreds of feet; F: flight level. */
+  readonly altitudeType: 'A' | 'F';
+  readonly altitude: number;
+  readonly route: string;
+  readonly arrivalId: string;
+  /** Seconds. */
+  readonly eet: number;
+  readonly alternativeId?: string;
+  readonly alternative2Id?: string;
+  readonly remarks: string;
+}
+
+const IcaoAirport = /^[A-Z]{4}$/;
+/** An ICAO aircraft type designator: A320, C172, B38M. */
+const IcaoType = /^[A-Z][A-Z0-9]{1,3}$/;
+/** ICAO's "no designator": the airport is named in the remarks instead. */
+const NoIdent = 'ZZZZ';
+/** Levels from here up are filed as flight levels; below, as altitudes. */
+const FlightLevelFromFeet = 18_000;
+const HundredFeet = 100;
+const SecondsPerMinute = 60;
+const MinutesPerHour = 60;
+const MaxRemarks = 200;
+const DateDigits = 2;
+const YearDigits = 2;
+
+/** Classes that are light whatever the aircraft (under 7,000 kg). */
+const LightClasses: ReadonlySet<AircraftClassId> = new Set([
+  AircraftClassId.ultralight,
+  AircraftClassId.stol,
+  AircraftClassId.lightPiston,
+  AircraftClassId.turboprop,
+  AircraftClassId.seaplane,
+  AircraftClassId.helicopter,
+]);
+
+/**
+ * Cyrillic letters in Latin, by Ukraine's national transliteration (2010)
+ * with the Russian letters it lacks: a plan wants Latin text.
+ */
+const CyrillicLatin: Readonly<Record<string, string>> = {
+  а: 'a',
+  б: 'b',
+  в: 'v',
+  г: 'h',
+  ґ: 'g',
+  д: 'd',
+  е: 'e',
+  є: 'ie',
+  ж: 'zh',
+  з: 'z',
+  и: 'y',
+  і: 'i',
+  ї: 'i',
+  й: 'i',
+  к: 'k',
+  л: 'l',
+  м: 'm',
+  н: 'n',
+  о: 'o',
+  п: 'p',
+  р: 'r',
+  с: 's',
+  т: 't',
+  у: 'u',
+  ф: 'f',
+  х: 'kh',
+  ц: 'ts',
+  ч: 'ch',
+  ш: 'sh',
+  щ: 'shch',
+  ь: '',
+  ю: 'iu',
+  я: 'ia',
+  ё: 'e',
+  ы: 'y',
+  э: 'e',
+  ъ: '',
+  '’': '',
+  "'": '',
+};
+
+/** Plain ASCII in capitals, as a flight plan wants it: "Київ – Львів" → "KYIV - LVIV". */
+function planText(text: string): string {
+  return [...text.toLocaleLowerCase('uk')]
+    .map((letter) => CyrillicLatin[letter] ?? letter)
+    .join('')
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[‐-―]/g, '-')
+    .replace(/[^\x20-\x7e]/g, '')
+    .replace(/[()=]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toUpperCase();
+}
+
+const pad = (value: number, digits: number) => String(value).padStart(digits, '0');
+
+/** The leg's plan for IVAO's form; undefined when the tour has no such leg. */
+export function ivaoFlightPlan(tour: Tour, legIndex: number): IvaoFlightPlan | undefined {
+  const leg = tour.legs[legIndex];
+  const from = tour.stops[legIndex] as TourStop | undefined;
+  const to = tour.stops[legIndex + 1] as TourStop | undefined;
+  if (leg === undefined || from === undefined || to === undefined) return undefined;
+  const ifr = tour.rules.flightRules === FlightRules.ifr || leg.ifr !== undefined;
+  const feet =
+    leg.ifr?.cruiseFeet ?? legCruiseFeet(from, to, leg, ifr ? FlightRules.ifr : FlightRules.vfr);
+  const departs = new Date(leg.departAt);
+  const type = tour.aircraft.performance?.aircraftType?.trim().toUpperCase() ?? '';
+  const remarks: string[] = [];
+  const airport = (stop: TourStop, label: 'DEP' | 'DEST') => {
+    if (IcaoAirport.test(stop.ident)) return stop.ident;
+    remarks.push(`${label}/${planText(`${stop.ident} ${stop.name}`)}`);
+    return NoIdent;
+  };
+  const departureId = airport(from, 'DEP');
+  const arrivalId = airport(to, 'DEST');
+  const dof = `${String(departs.getUTCFullYear()).slice(-YearDigits)}${pad(
+    departs.getUTCMonth() + 1,
+    DateDigits,
+  )}${pad(departs.getUTCDate(), DateDigits)}`;
+  remarks.push(`DOF/${dof}`);
+  remarks.push(
+    `RMK/${planText(`${tour.name} leg ${legIndex + 1} of ${tour.legs.length}`)} X-PLANE TOUR GENERATOR`,
+  );
+  const alternates = leg.alternates
+    .map((alternate) => alternate.ident)
+    .filter((ident) => IcaoAirport.test(ident));
+  const flightLevel = feet >= FlightLevelFromFeet;
+  return {
+    flightRules: ifr ? 'I' : 'V',
+    flightType: 'G',
+    aircraftNumber: 1,
+    ...(IcaoType.test(type) ? { aircraftId: type } : {}),
+    ...(LightClasses.has(tour.aircraft.classId) ? { aircraftWakeTurbulence: 'L' as const } : {}),
+    departureId,
+    departureTime:
+      (departs.getUTCHours() * MinutesPerHour + departs.getUTCMinutes()) * SecondsPerMinute,
+    cruisingSpeedType: 'N',
+    cruisingSpeed: Math.round(
+      tour.aircraft.performance?.cruiseKts ?? tour.aircraft.profile.cruiseKts,
+    ),
+    altitudeType: flightLevel ? 'F' : 'A',
+    altitude: Math.round(feet / HundredFeet),
+    route: leg.ifr?.routeString.trim() || 'DCT',
+    arrivalId,
+    eet: Math.round(leg.minutes) * SecondsPerMinute,
+    ...(alternates[0] === undefined ? {} : { alternativeId: alternates[0] }),
+    ...(alternates[1] === undefined ? {} : { alternative2Id: alternates[1] }),
+    remarks: remarks.join(' ').slice(0, MaxRemarks),
+  };
+}
+
+/** The link that opens IVAO's flight plan form with the plan filled in. */
+export function ivaoFlightPlanLink(plan: IvaoFlightPlan): string {
+  // The plan is plain ASCII, so btoa takes it as it is.
+  const encoded = btoa(JSON.stringify(plan));
+  return `${IvaoFlightPlanUrl}?${new URLSearchParams({ flightPlan: encoded })}`;
+}

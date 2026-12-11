@@ -25,17 +25,17 @@ describe('LocaleStore', () => {
       path.join(userLocales, 'uk', 'common.json'),
       JSON.stringify({ tray: { quit: 'Закрити' } }),
     );
-    await mkdir(path.join(userLocales, 'de'), { recursive: true });
-    await writeFile(path.join(userLocales, 'de', 'common.json'), '{ not json');
+    await mkdir(path.join(userLocales, 'nl'), { recursive: true });
+    await writeFile(path.join(userLocales, 'nl', 'common.json'), '{ not json');
 
     const store = new LocaleStore({ builtIn: builtInLocales, user: userLocales }, logger);
     await store.reload();
 
     expect(store.translate('uk', 'common', 'tray.quit')).toBe('Закрити');
     expect(store.translate('uk', 'common', 'tray.open')).toBe('Відкрити');
-    expect(store.translate('de', 'common', 'tray.open')).toBe('Open');
+    expect(store.translate('nl', 'common', 'tray.open')).toBe('Open');
     expect(store.report()).toContainEqual(
-      expect.objectContaining({ locale: 'de', kind: LocaleIssueKind.invalidJson }),
+      expect.objectContaining({ locale: 'nl', kind: LocaleIssueKind.invalidJson }),
     );
     const summaries = store.summaries();
     expect(summaries.find((summary) => summary.locale === 'uk')).toMatchObject({
@@ -43,7 +43,7 @@ describe('LocaleStore', () => {
       userOverrides: true,
       coverage: 1,
     });
-    expect(summaries.find((summary) => summary.locale === 'de')?.coverage).toBe(0);
+    expect(summaries.find((summary) => summary.locale === 'nl')?.coverage).toBe(0);
   });
 
   it('serves nested resources for i18next', async () => {

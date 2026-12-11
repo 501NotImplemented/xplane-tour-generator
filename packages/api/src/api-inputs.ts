@@ -11,6 +11,7 @@ import {
   AircraftClassId,
   FerryDefaults,
   FerryLimit,
+  MustPassLimit,
   CoverFormat,
   GeneratorLimit,
   GrandStageBy,
@@ -37,7 +38,15 @@ import { ApiLimit } from './api.constants';
 import { BriefingsSchema, LegBriefingSchema } from './briefing-schema';
 import { OriginSchema } from './origin-schema';
 import { SceneryListSchema } from './scenery-schema';
-import { LegRulesSchema, TourRulesSchema, WaypointSchema } from './rule-schema';
+import {
+  Distance,
+  LegRulesSchema,
+  Latitude as RuleLatitude,
+  Longitude as RuleLongitude,
+  Text,
+  TourRulesSchema,
+  WaypointSchema,
+} from './rule-schema';
 
 /** ISO 3166-1 alpha-2. */
 const CountryCodeLength = 2;
@@ -119,6 +128,7 @@ export const ScoreWeightsSchema = z
     alternates: ScoreWeightValue.describe('Legs with alternates'),
     spread: ScoreWeightValue.describe('Stops spread over the region'),
     daylight: ScoreWeightValue.describe('VFR legs in civil daylight'),
+    sights: ScoreWeightValue.describe('Places worth seeing along the legs, with preferSights'),
   })
   .refine((weights) => anyScorePartOn(weights), 'At least one weight must be above 0');
 
@@ -232,6 +242,31 @@ const generatorFields = {
         'airport of entry, put in as a stop where needed. Only countries with a list of ' +
         'airports of entry are covered; list_customs_countries names them',
     ),
+  preferSights: z
+    .boolean()
+    .optional()
+    .describe(
+      'Prefer routes past well-known sights (castles, lakes, mountains… known to 10+ ' +
+        'Wikipedias, a set shipped with the app): the score part "sights" counts the ' +
+        'places within 5 NM of each leg, 3 or more for full marks',
+    ),
+  mustPass: z
+    .array(
+      z.object({
+        name: Text(ApiLimit.maxTourNameLength).nullable().optional(),
+        latitude: RuleLatitude,
+        longitude: RuleLongitude,
+        radiusNm: Distance.nullable().optional().describe('Pass within, NM; absent: 2'),
+      }),
+    )
+    .max(MustPassLimit.maxPoints)
+    .optional()
+    .describe(
+      'Places to fly over (a sight, a landmark): each becomes a mandatory waypoint of the ' +
+        'leg it bends least, and that leg is as long as the way through it; routes whose ' +
+        'bent legs stay within the longest leg come first. The flight check asks the track ' +
+        'to pass within the radius',
+    ),
   scoreWeights: ScoreWeightsSchema.optional().describe(
     'Weights 0-5 of the score parts that order the candidates; absent: balanced (all 1)',
   ),
@@ -292,6 +327,7 @@ export const SurpriseInput = z.object({
   allowClosed: z.boolean().optional(),
   allowMilitary: z.boolean().optional(),
   clearCustoms: generatorFields.clearCustoms,
+  preferSights: generatorFields.preferSights,
   avoided: generatorFields.avoided,
   preferred: generatorFields.preferred,
   candidates: generatorFields.candidates,
@@ -303,6 +339,41 @@ export const SurpriseInput = z.object({
   plannedAt: Instant.optional().describe('Departure of the first leg, ISO 8601; default now'),
 });
 export type SurpriseInput = z.output<typeof SurpriseInput>;
+
+// --- hundred_dollar_hamburger -------------------------------------------------
+
+export const HamburgerInput = z.object({
+  departure: Ident.describe('The home airport: out from here to a nearby field and back'),
+  aircraftClass: AircraftClass,
+  allowClosed: z.boolean().optional(),
+  allowMilitary: z.boolean().optional(),
+  avoided: generatorFields.avoided,
+  preferred: generatorFields.preferred,
+  preferSights: generatorFields.preferSights,
+  candidates: generatorFields.candidates,
+  seed: z
+    .union([z.number().int().nonnegative(), z.string().trim().min(1)])
+    .optional()
+    .describe('Same seed, same fields; absent: a new one'),
+  plannedAt: Instant.optional().describe('Departure of the first leg, ISO 8601; default now'),
+});
+export type HamburgerInput = z.output<typeof HamburgerInput>;
+
+// --- field_food ----------------------------------------------------------------
+
+export const FieldFoodInput = z.object({
+  idents: z
+    .array(Ident)
+    .min(1)
+    .max(ApiLimit.maxFoodFields)
+    .describe('The fields to look at, such as the turn fields of hundred_dollar_hamburger'),
+  language: z
+    .string()
+    .regex(/^[a-z]{2,3}(-[A-Za-z]+)?$/)
+    .optional()
+    .describe('Names in this language when OpenStreetMap has them; default English'),
+});
+export type FieldFoodInput = z.output<typeof FieldFoodInput>;
 
 // --- get_alternates ----------------------------------------------------------
 
@@ -735,6 +806,14 @@ export const GrandTourRequestInput = z.object({
   avoidHubs: z.boolean().optional().describe("Leave out large hubs; default: the class's own"),
   allowClosed: z.boolean().default(false),
   allowMilitary: z.boolean().default(false),
+  clearCustoms: z
+    .boolean()
+    .optional()
+    .describe(
+      'Clear customs at the border: a leg into another country, unless both are in ' +
+        'Schengen, leaves from and lands at an airport of entry, put in as a stop where ' +
+        'a target is not one (list_customs_countries names the covered countries)',
+    ),
 });
 export type GrandTourRequestInput = z.output<typeof GrandTourRequestInput>;
 

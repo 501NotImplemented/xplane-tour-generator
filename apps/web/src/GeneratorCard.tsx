@@ -22,6 +22,7 @@ import {
   type Tour,
   type RouteCandidate,
   type CandidateWeather,
+  type FieldFood,
   type TestPresetId,
 } from '@xtour/core';
 import { MyAircraftPicker } from './MyAircraftPicker';
@@ -39,8 +40,12 @@ import {
   type UkrainianAirfields,
 } from './personal';
 import { errorText } from './error-text';
+import { resolveWaypoints } from './resolve-waypoints';
+import { formErrorText } from './rule-form';
 import {
   DefaultGeneratorForm,
+  mustPassOf,
+  withPickedPoint,
   PresetKeys,
   fromPreset,
   lastLandingText,
@@ -63,6 +68,9 @@ import { LegTable } from './LegTable';
 import { formatUtc, tourDescription } from './route-description';
 import type { DrawnRoute } from './map/route-layers';
 import { WeatherCheckBar, WeatherLegs, WeatherSummary, useWeatherCheck } from './CandidateWeather';
+import { AirspaceCheckBar, AirspaceSummary, useAirspaceCheck } from './CandidateAirspaces';
+import type { CandidateAirspaces } from './airspace-check';
+import { FieldFoodBar, FieldFoodLine, turnField, useFieldFood } from './FieldFood';
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the datetime-local format). */
 const MinutePrecision = 'YYYY-MM-DDTHH:mm'.length;
@@ -80,11 +88,22 @@ export function GeneratorCard({
   onSelect,
   onSaved,
   departure,
+  picking,
+  onPicking,
+  picked,
 }: {
-  /** An airport picked on the map to depart from; each new request fills the field. */
-  departure?: { readonly ident: string } | undefined;
+  /**
+   * An airport picked on the map to depart from; each new request fills the
+   * field, and with `hamburger` runs a $100 hamburger from it at once.
+   */
+  departure?: { readonly ident: string; readonly hamburger?: boolean } | undefined;
   onSelect: (route: DrawnRoute | undefined) => void;
   onSaved: (tour: Tour) => void;
+  /** A click on the map picks a place to fly over while this is on. */
+  picking?: boolean;
+  onPicking?: (on: boolean) => void;
+  /** The place last picked on the map: each new one is added to the field. */
+  picked?: { readonly latitude: number; readonly longitude: number } | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const [form, setForm] = useState<GeneratorForm>(DefaultGeneratorForm);
@@ -97,11 +116,19 @@ export function GeneratorCard({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
   const weatherCheck = useWeatherCheck(result);
+  const airspaceCheck = useAirspaceCheck(result);
+  const foodCheck = useFieldFood(result);
   const update = (change: Partial<GeneratorForm>): void => setForm({ ...form, ...change });
 
   useEffect(() => {
-    if (departure !== undefined) setForm((current) => ({ ...current, departure: departure.ident }));
+    if (departure === undefined) return;
+    setForm((current) => ({ ...current, departure: departure.ident }));
+    if (departure.hamburger === true) void hamburger(departure.ident);
+    // Only a new pick runs it; the form's other fields are read as they are.
   }, [departure]);
+  useEffect(() => {
+    if (picked !== undefined) setForm((current) => withPickedPoint(current, picked));
+  }, [picked]);
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
   const hub = form.topology === RouteTopology.hubAndSpoke;
 
@@ -147,8 +174,19 @@ export function GeneratorCard({
         PersonalFeatures && request.preferPersonal
           ? (await ukrainianAirfields()).airfields.map((airfield) => airfield.ident)
           : [];
+      const places = await resolveWaypoints(request.mustPass);
+      if ('error' in places) {
+        setError(formErrorText(places.error, t));
+        return;
+      }
       const next = await api.generateRoutes(
-        toRequestBody(request, departure?.isoCountry, visited, preferred),
+        toRequestBody(
+          request,
+          departure?.isoCountry,
+          visited,
+          preferred,
+          mustPassOf(places.waypoints),
+        ),
       );
       setResult(next);
       setRuns((current) => withRun(current, next));
@@ -204,6 +242,51 @@ export function GeneratorCard({
     }
   };
 
+  /** The $100 hamburger: from the departure out to a nearby field and back. */
+  async function hamburger(ident: string = form.departure): Promise<void> {
+    const home = ident.trim().toUpperCase();
+    if (home === '') {
+      setError(t(CommonKey.generatorHamburgerNoDeparture));
+      return;
+    }
+    setBusy(true);
+    setError(undefined);
+    try {
+      const visited = form.avoidVisited ? (await api.pilotHistory()).visited : [];
+      const preferred =
+        PersonalFeatures && form.preferPersonal
+          ? (await ukrainianAirfields()).airfields.map((airfield) => airfield.ident)
+          : [];
+      const { aircraftClass, allowClosed, allowMilitary, avoided, plannedAt, ...rest } =
+        toSurpriseBody({ ...form, departure: home }, undefined, visited, preferred);
+      const next = await api.hamburger({
+        departure: home,
+        aircraftClass,
+        allowClosed,
+        allowMilitary,
+        ...(avoided === undefined ? {} : { avoided }),
+        ...(rest.preferred === undefined ? {} : { preferred: rest.preferred }),
+        ...(plannedAt === undefined ? {} : { plannedAt }),
+      });
+      setForm((current) => withRequest(current, next.request));
+      setPreset('');
+      setResult(next);
+      setRuns((current) => withRun(current, next));
+      setChosen(0);
+      onSelect(shownCandidate(next.candidates[0], next.request));
+      requestAnimationFrame(() =>
+        results.current?.scrollIntoView({
+          behavior: window.matchMedia(ReducedMotion).matches ? 'auto' : 'smooth',
+          block: 'start',
+        }),
+      );
+    } catch (failure) {
+      setError(errorText(failure, t));
+    } finally {
+      setBusy(false);
+    }
+  }
+
   const choosePreset = (id: TestPresetId | ''): void => {
     setPreset(id);
     const chosen = TestPresets.find((item) => item.id === id);
@@ -222,7 +305,8 @@ export function GeneratorCard({
       | 'allowMilitary'
       | 'sameCountry'
       | 'avoidVisited'
-      | 'preferPersonal',
+      | 'preferPersonal'
+      | 'preferSights',
     label: CommonKey | { readonly text: string },
     hint?: CommonKey,
   ) => (
@@ -455,6 +539,32 @@ export function GeneratorCard({
             <small className="field-hint">{customsHint(t, i18n.language)}</small>
           </label>
           {checkbox(
+            'preferSights',
+            CommonKey.generatorPreferSights,
+            CommonKey.generatorPreferSightsHint,
+          )}
+          <label>
+            {t(CommonKey.generatorMustPass)}
+            <textarea
+              rows={2}
+              value={form.mustPass}
+              onChange={(event) => update({ mustPass: event.target.value })}
+            />
+            <small className="field-hint">{t(CommonKey.generatorMustPassHint)}</small>
+          </label>
+          {onPicking !== undefined && (
+            <p>
+              <button
+                type="button"
+                className="secondary"
+                aria-pressed={picking === true}
+                onClick={() => onPicking(picking !== true)}
+              >
+                {t(picking === true ? CommonKey.generatorPickDone : CommonKey.generatorPickOnMap)}
+              </button>
+            </p>
+          )}
+          {checkbox(
             'avoidVisited',
             CommonKey.generatorAvoidVisited,
             CommonKey.generatorAvoidVisitedHint,
@@ -492,6 +602,14 @@ export function GeneratorCard({
           onClick={() => void surprise()}
         >
           {t(CommonKey.generatorSurprise)}
+        </button>{' '}
+        <button
+          type="button"
+          disabled={busy}
+          title={t(CommonKey.generatorHamburgerHint)}
+          onClick={() => void hamburger()}
+        >
+          {t(CommonKey.generatorHamburger)}
         </button>
       </form>
 
@@ -548,18 +666,25 @@ export function GeneratorCard({
         </p>
       )}
       {result && result.candidates.length > 0 && <WeatherCheckBar check={weatherCheck} />}
+      {result && result.candidates.length > 0 && <AirspaceCheckBar check={airspaceCheck} />}
+      <FieldFoodBar check={foodCheck} />
       {result && result.candidates.length > 0 && (
         <ol className="candidates">
           {weatherCheck.order.map((index) => {
             const candidate = result.candidates[index];
             if (candidate === undefined) return null;
             const weather = weatherCheck.weather?.[index];
+            const airspaces = airspaceCheck.airspaces?.[index];
+            const field = turnField(candidate, result.request.topology);
+            const food = field === undefined ? undefined : foodCheck.food?.get(field);
             return (
               <Candidate
                 // A new route is a new card: its name and save message start afresh.
                 key={candidateKey(result.request, candidate, index)}
                 candidate={candidate}
                 {...(weather === undefined ? {} : { weather })}
+                {...(airspaces === undefined ? {} : { airspaces })}
+                {...(food === undefined ? {} : { food })}
                 request={result.request}
                 rank={index + 1}
                 selected={index === chosen}
@@ -591,6 +716,8 @@ export function GeneratorCard({
 function Candidate({
   candidate,
   weather,
+  airspaces,
+  food,
   request,
   rank,
   selected,
@@ -600,6 +727,10 @@ function Candidate({
   candidate: RouteCandidate;
   /** The weather check's finding, once checked. */
   weather?: CandidateWeather;
+  /** The airspace check's finding, once checked. */
+  airspaces?: CandidateAirspaces;
+  /** Places to eat at the field of an out-and-back, once looked up. */
+  food?: FieldFood;
   request: GeneratorRequest;
   rank: number;
   selected: boolean;
@@ -653,6 +784,8 @@ function Candidate({
         {t(CommonKey.generatorScore, { score: Math.round(score.total) })}
       </span>
       {weather !== undefined && <WeatherSummary weather={weather} />}
+      {airspaces !== undefined && <AirspaceSummary found={airspaces} />}
+      {food !== undefined && <FieldFoodLine food={food} />}
       <WarningList warnings={candidate.warnings} />
       {selected && (
         <>
@@ -690,6 +823,8 @@ function Candidate({
               spread: Math.round(score.spread),
               daylight: Math.round(score.daylight),
             })}
+            {score.sights !== undefined &&
+              ` · ${t(CommonKey.generatorScoreSights, { sights: Math.round(score.sights) })}`}
           </p>
           <LegTable
             legs={candidate.legs}

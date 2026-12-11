@@ -33,7 +33,7 @@ import type { DrawnRoute } from './map/route-layers';
 import { byRegionLabel, regionLabel } from './region-label';
 import { drawnTour } from './tour-view';
 import { SeriesCard } from './SeriesCard';
-import { AircraftClassKeys } from './generator-form';
+import { AircraftClassKeys, customsHint } from './generator-form';
 import { countryNamer, shortRoute } from './tour-list-view';
 
 const MinutesPerHour = 60;
@@ -57,6 +57,7 @@ interface GrandForm {
   readonly stageHours: number;
   readonly skipVisited: boolean;
   readonly onlyInstalledScenery: boolean;
+  readonly clearCustoms: boolean;
   readonly name: string;
 }
 
@@ -71,6 +72,8 @@ const EmptyForm: GrandForm = {
   stageHours: GrandTourLimit.defaultStageHours,
   skipVisited: true,
   onlyInstalledScenery: false,
+  // As in the generator: on by default.
+  clearCustoms: true,
   name: '',
 };
 
@@ -98,6 +101,7 @@ const requestOf = (form: GrandForm, area: readonly DrawnCorner[] = []): GrandTou
   onlyInstalledScenery: form.onlyInstalledScenery,
   allowClosed: false,
   allowMilitary: false,
+  clearCustoms: form.clearCustoms,
 });
 
 /** The whole grand tour on the map: targets by status, the current part as the route. */
@@ -398,6 +402,7 @@ export function GrandTourCard({
                             : GrandTourLimit.defaultStageHours,
                         skipVisited: request.skipVisited,
                         onlyInstalledScenery: request.onlyInstalledScenery,
+                        clearCustoms: form.clearCustoms,
                         name: t(`grand.examples.${example.id}`),
                       });
                     }}
@@ -534,6 +539,15 @@ export function GrandTourCard({
                   />{' '}
                   {t(CommonKey.grandOnlyScenery)}
                 </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    checked={form.clearCustoms}
+                    onChange={(event) => update({ clearCustoms: event.target.checked })}
+                  />{' '}
+                  {t(CommonKey.generatorClearCustoms)}
+                  <small className="field-hint">{customsHint(t, i18n.language)}</small>
+                </label>
                 <p className="wide">
                   <button type="submit" disabled={busy}>
                     {t(CommonKey.grandPreview)}
@@ -565,9 +579,16 @@ export function GrandTourCard({
                       {t(CommonKey.grandSkipped, { count: preview.skippedVisited })}
                     </p>
                   )}
-                  {preview.connectors > 0 && (
+                  {preview.connectors > preview.customsStops && (
                     <p className="muted">
-                      {t(CommonKey.grandConnectors, { count: preview.connectors })}
+                      {t(CommonKey.grandConnectors, {
+                        count: preview.connectors - preview.customsStops,
+                      })}
+                    </p>
+                  )}
+                  {preview.customsStops > 0 && (
+                    <p className="muted">
+                      {t(CommonKey.grandCustomsStops, { count: preview.customsStops })}
                     </p>
                   )}
                   {preview.unreachable.length > 0 && (

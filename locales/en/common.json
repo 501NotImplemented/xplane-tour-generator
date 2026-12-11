@@ -69,7 +69,8 @@
     "legendOtherAirspace": "Other airspace",
     "addToTour": "Add to the open tour",
     "removeFromTour": "Remove from the open tour",
-    "departFromHere": "Depart from here"
+    "departFromHere": "Depart from here",
+    "hamburgerFromHere": "$100 hamburger from here"
   },
   "airports": {
     "title": "Airport database",
@@ -275,6 +276,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, course {{course}}° M (true {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "loop from {{name}}",
+    "nameHamburger": "$100 hamburger at {{name}}",
     "namePointToPoint": "{{from}} to {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Hub and spoke",
@@ -283,6 +285,9 @@
     "spokeStopsHint": "How many airfields each spoke visits before it returns to the base",
     "surprise": "Surprise me",
     "surpriseHint": "A random tour: shape, base (unless given), stops and destination. Aircraft, date and limits come from the form.",
+    "hamburger": "$100 Hamburger",
+    "hamburgerHint": "Out to a nearby field for lunch and back the same day, from the departure: a few fields to pick from, each way within 100 NM.",
+    "hamburgerNoDeparture": "Enter the departure first: the hamburger starts from home.",
     "nameHub": "spokes from {{name}}",
     "tourHub_one": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spoke, back to the base; fly it in any order.",
     "tourHub_other": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spokes, each back to the base; fly them in any order.",
@@ -292,7 +297,14 @@
     "warningCustomsMissing": "Leg {{leg}} crosses a border, but {{ident}} is not an airport of entry",
     "warningCustomsNotCovered": "Leg {{leg}}: no list of airports of entry for {{country}}, so customs are not checked",
     "eventArrivalChecked": "Arrival page and overflow airfields checked on {{date}}.",
-    "more": "More options"
+    "more": "More options",
+    "preferSights": "Past well-known sights",
+    "preferSightsHint": "Routes whose legs pass castles, lakes, mountains and the like known to ten or more Wikipedias (within 5 NM of the course) come first. The set ships with the app (Wikidata).",
+    "scoreSights": "sights {{sights, number}}",
+    "mustPass": "Fly over",
+    "mustPassHint": "One place per line: an airport code, or latitude and longitude, and a radius in NM (2 without one). Each becomes a mandatory waypoint of the leg it bends least; the recorded flight must pass within the radius.",
+    "pickOnMap": "Pick places on the map",
+    "pickDone": "Done picking"
   },
   "tours": {
     "title": "Tours",
@@ -798,7 +810,9 @@
       "transparent": "unmarked",
       "unknown": "unknown surface"
     },
-    "spoke": "Spoke {{number}}"
+    "spoke": "Spoke {{number}}",
+    "ivao": "IVAO flight plan",
+    "ivaoHint": "Opens IVAO's flight plan form filled in with this leg. Sign in there, add your equipment, endurance and persons on board, and file it yourself."
   },
   "rules": {
     "title": "Tour rules",
@@ -983,7 +997,13 @@
       "lengthM": "{{value}} m long",
       "lengthKm": "{{value}} km long",
       "area": "{{value}} km²"
-    }
+    },
+    "density": "How many sights each leg shows",
+    "fewer": "Fewer",
+    "normal": "Normal",
+    "more": "More",
+    "waypointAdd": "+ mandatory waypoint",
+    "waypointRemove": "✓ mandatory waypoint (remove)"
   },
   "vrp": {
     "title": "VFR reporting points",
@@ -1030,7 +1050,8 @@
     "saved": "Saved. The next routes are ordered by these weights.",
     "balanced": "Balanced: every part counts the same.",
     "allOff": "Leave at least one part above 0.",
-    "failed": "Could not save the weights."
+    "failed": "Could not save the weights.",
+    "sights": "Sights along the legs (when routes prefer them)"
   },
   "check": {
     "title": "Check before publishing",
@@ -1099,7 +1120,19 @@
       "sporting": "aerial sporting area",
       "military-training": "military training area",
       "other": "other airspace"
-    }
+    },
+    "check": "Check the airspaces",
+    "checking": "Checking the airspaces…",
+    "checkFailed": "The airspace check failed.",
+    "checkNoKey": "Needs your openAIP key (Settings → Sources).",
+    "checkClear": "No restricted, danger or prohibited areas on the course lines",
+    "checkLeg": "Leg {{leg}}: {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} restricted, danger or prohibited area on the way",
+    "checkRestricted_other": "{{count}} restricted, danger or prohibited areas on the way",
+    "checkControlled_one": "{{count}} controlled airspace",
+    "checkControlled_other": "{{count}} controlled airspaces",
+    "checkUnknown_one": "{{count}} leg not checked",
+    "checkUnknown_other": "{{count}} legs not checked"
   },
   "catalog": {
     "title": "Tour catalog",
@@ -1219,6 +1252,8 @@
     "skipped_other": "{{count}} airports are visited already and left out.",
     "connectors_one": "{{count}} connecting stop where airports are farther apart than the longest leg.",
     "connectors_other": "{{count}} connecting stops where airports are farther apart than the longest leg.",
+    "customsStops_one": "{{count}} airport of entry put in for border control.",
+    "customsStops_other": "{{count}} airports of entry put in for border control.",
     "unreachable_one": "Out of reach for this class ({{count}}): {{list}}.",
     "unreachable_other": "Out of reach for this class ({{count}}): {{list}}.",
     "regions": "Regions",
@@ -2116,7 +2151,10 @@
     "stages_one": "Stages: {{count}} of {{total}}",
     "stages_other": "Stages: {{count}} of {{total}}",
     "summary_one": "{{count}} stage leg and {{transfers}} positioning legs, {{nm}} NM.",
-    "summary_other": "{{count}} stage legs and {{transfers}} positioning legs, {{nm}} NM."
+    "summary_other": "{{count}} stage legs and {{transfers}} positioning legs, {{nm}} NM.",
+    "highPasses": "Higher than this aircraft class goes without oxygen ({{ceiling, number}} ft): fly round these climbs or choose another class.",
+    "highPass": "Stage {{stage}}: {{name}}, {{elevation, number}} ft, crossed at {{cross, number}} ft or more",
+    "byWeek": "One tour per race week (rest days end a week), kept together as a grand tour"
   },
   "terrain": {
     "title": "Ground along the leg",
@@ -2137,6 +2175,27 @@
     "save": "Save the image",
     "copy": "Copy the image",
     "copied": "Copied: paste it into a chat or a post.",
-    "copyFailed": "Could not copy; save the image instead."
+    "copyFailed": "Could not copy; save the image instead.",
+    "pilotTitle": "Share the statistics and the passport as an image",
+    "pilot": "PILOT",
+    "pilotSince": "PILOT · FLYING SINCE {{date}}",
+    "hours": "hours in the air",
+    "longest": "Longest: {{from}} → {{to}}, {{distance}} NM"
+  },
+  "food": {
+    "look": "Look for food at the fields",
+    "looking": "Looking… (up to half a minute a field)",
+    "failed": "OpenStreetMap did not answer. Try again in a minute.",
+    "hint": "Restaurants and cafés within 2 km of each field, from OpenStreetMap (© OpenStreetMap contributors, ODbL). Opening hours are not checked: call ahead.",
+    "none": "No place to eat within 2 km known to OpenStreetMap.",
+    "title": "To eat:",
+    "meters": "{{meters}} m",
+    "kilometers": "{{kilometers}} km",
+    "kindRestaurant": "restaurant",
+    "kindCafe": "café",
+    "kindFastFood": "fast food",
+    "kindPub": "pub",
+    "kindBiergarten": "beer garden",
+    "kindFoodCourt": "food court"
   }
 }

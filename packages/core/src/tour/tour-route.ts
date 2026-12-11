@@ -284,12 +284,12 @@ export function airportNotInXPlane(stop: {
 }
 
 function toLegs(candidate: RouteCandidate, previous?: readonly TourLeg[]): TourLeg[] {
-  return candidate.legs.map((leg) => {
+  return candidate.legs.map((leg, index) => {
     // Keep what the author attached to a leg that is still the same leg.
     const same = previous?.find((old) => old.from === leg.from && old.to === leg.to);
     return {
       ...leg,
-      waypoints: same?.waypoints ?? [],
+      waypoints: same?.waypoints ?? candidate.waypoints?.[index] ?? [],
       rules: same?.rules ?? null,
       booklet: same?.booklet ?? null,
       // The same two airports: the IFR route still fits (section 22).

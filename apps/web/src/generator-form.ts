@@ -25,6 +25,8 @@ import {
   type TestPreset,
   EventCatalog,
   type CatalogEvent,
+  type MustPassPoint,
+  type TourWaypoint,
 } from '@xtour/core';
 import { PersonalFeatures } from './personal';
 import { countryName } from './rule-text';
@@ -65,6 +67,10 @@ export interface GeneratorForm {
   readonly preferPersonal: boolean;
   /** Clear customs at the border: on by default, it is more realistic. */
   readonly clearCustoms: boolean;
+  /** Prefer routes past well-known sights: on by default. */
+  readonly preferSights: boolean;
+  /** Places to fly over, one per line as leg waypoints are written (rule-form.ts). */
+  readonly mustPass: string;
 }
 
 export const DefaultGeneratorForm: GeneratorForm = {
@@ -91,6 +97,8 @@ export const DefaultGeneratorForm: GeneratorForm = {
   avoidVisited: false,
   preferPersonal: false,
   clearCustoms: true,
+  preferSights: true,
+  mustPass: '',
 };
 
 /** "2027-01-15T18:30:00.000Z" → "2027-01-15T18:30" (the field's format). */
@@ -139,6 +147,8 @@ export function toRequestBody(
   departureCountry: string | null | undefined,
   visited: readonly string[] = [],
   preferred: readonly string[] = [],
+  /** The "fly over" lines, looked up (resolve-waypoints.ts). */
+  mustPass: readonly MustPassPoint[] = [],
 ): GeneratorRequestInput {
   const seed = form.seed.trim();
   const destination = form.destination.trim().toUpperCase();
@@ -158,6 +168,8 @@ export function toRequestBody(
     allowClosed: form.allowClosed,
     allowMilitary: form.allowMilitary,
     clearCustoms: form.clearCustoms,
+    preferSights: form.preferSights,
+    ...(mustPass.length === 0 ? {} : { mustPass: [...mustPass] }),
     ...(maxTotalNm === undefined ? {} : { maxTotalNm }),
     ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
     ...(form.sameCountry && departureCountry ? { countries: [departureCountry] } : {}),
@@ -186,6 +198,7 @@ export function toSurpriseBody(
   allowClosed: boolean;
   allowMilitary: boolean;
   clearCustoms: boolean;
+  preferSights: boolean;
   avoided?: string[];
   preferred?: string[];
   plannedAt?: string;
@@ -199,6 +212,7 @@ export function toSurpriseBody(
     allowClosed: form.allowClosed,
     allowMilitary: form.allowMilitary,
     clearCustoms: form.clearCustoms,
+    preferSights: form.preferSights,
     ...(form.avoidVisited && visited.length > 0 ? { avoided: [...visited] } : {}),
     ...(form.preferPersonal && preferred.length > 0 ? { preferred: [...new Set(preferred)] } : {}),
     ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
@@ -289,9 +303,37 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     stops: request.stops,
     spokeStops: request.spokeStops ?? GeneratorLimit.defaultSpokeStops,
     clearCustoms: request.clearCustoms ?? form.clearCustoms,
+    // A request made before the option existed was scored without sights.
+    preferSights: request.preferSights === true,
+    mustPass: (request.mustPass ?? []).map(mustPassLine).join('\n'),
     seed: String(request.seed),
     plannedAt: request.plannedAt.slice(0, MinutePrecision),
   };
+}
+
+/** Decimals of a place picked on the map: about 10 m. */
+const PickedDecimals = 4;
+
+/** A place to fly over as a line of the field: "50.4501 30.5234 2". */
+export function mustPassLine(point: MustPassPoint): string {
+  const where = `${point.latitude.toFixed(PickedDecimals)} ${point.longitude.toFixed(PickedDecimals)}`;
+  return point.radiusNm == null ? where : `${where} ${point.radiusNm}`;
+}
+
+/** The field with a place picked on the map added as a new line. */
+export function withPickedPoint(form: GeneratorForm, point: MustPassPoint): GeneratorForm {
+  const text = form.mustPass.trimEnd();
+  return {
+    ...form,
+    mustPass: text === '' ? mustPassLine(point) : `${text}\n${mustPassLine(point)}`,
+  };
+}
+
+/** Waypoints looked up from the field, as places to fly over; actions are not places. */
+export function mustPassOf(waypoints: readonly TourWaypoint[]): MustPassPoint[] {
+  return waypoints
+    .filter((waypoint) => waypoint.action === undefined)
+    .map(({ name, latitude, longitude, radiusNm }) => ({ name, latitude, longitude, radiusNm }));
 }
 
 const DayLength = 'YYYY-MM-DD'.length;
@@ -547,6 +589,9 @@ function routeCountries(candidate: RouteCandidate, language: string): string | u
  * A name a pilot would give the tour: "Germany: loop from Egelsbach",
  * "Ukraine: Kyiv/Zhuliany to Lviv". The idents go to the description.
  */
+/** Home, the field and home again: a one-stop loop, out and back. */
+const OutAndBackAirports = 3;
+
 export function defaultTourName(
   candidate: RouteCandidate,
   topology: RouteTopology,
@@ -556,16 +601,23 @@ export function defaultTourName(
   const first = candidate.airports[0];
   const last = candidate.airports[candidate.airports.length - 1];
   if (first === undefined || last === undefined) return '';
+  const turn = candidate.airports[1];
+  const outAndBack =
+    topology === RouteTopology.radialLoop && candidate.airports.length === OutAndBackAirports;
   const route =
-    topology === RouteTopology.radialLoop
-      ? t(CommonKey.generatorNameLoop, { name: first.name })
-      : topology === RouteTopology.hubAndSpoke
-        ? t(CommonKey.generatorNameHub, { name: first.name })
-        : t(CommonKey.generatorNamePointToPoint, { from: first.name, to: last.name });
+    outAndBack && turn !== undefined
+      ? t(CommonKey.generatorNameHamburger, { name: turn.name })
+      : topology === RouteTopology.radialLoop
+        ? t(CommonKey.generatorNameLoop, { name: first.name })
+        : topology === RouteTopology.hubAndSpoke
+          ? t(CommonKey.generatorNameHub, { name: first.name })
+          : t(CommonKey.generatorNamePointToPoint, { from: first.name, to: last.name });
   const countries = routeCountries(candidate, language);
   const name =
     countries === undefined ? route : t(CommonKey.generatorNameInCountry, { countries, route });
-  return name.slice(0, TourLimit.maxNameLength);
+  // "loop from Innsbruck" opens a name: "Loop from Innsbruck".
+  const opened = name.charAt(0).toLocaleUpperCase(language) + name.slice(1);
+  return opened.slice(0, TourLimit.maxNameLength);
 }
 
 /**

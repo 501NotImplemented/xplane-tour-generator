@@ -1,0 +1,121 @@
+{
+  "title": "Cuaderno de ruta del tour",
+  "print": "Imprimir o guardar como PDF",
+  "loading": "Preparando el cuaderno de ruta…",
+  "notFound": "Este tour no está en la biblioteca.",
+  "cover": {
+    "subtitle": "{{aircraft}} · primer tramo {{date}} UTC",
+    "version": "Versión {{version}}",
+    "event": "Rumbo a",
+    "eventArrival": "aterrizaje {{date}} UTC",
+    "eventProcedure": "procedimiento de llegada",
+    "eventPast": "el tour aterriza después del evento: sus datos no están vigentes",
+    "legs": "Tramos",
+    "distance": "Distancia, NM",
+    "time": "En el aire",
+    "days": "Días",
+    "airports": "Aeropuertos",
+    "photo": "Foto: {{author}}, {{license}}, Wikimedia Commons",
+    "unknownAuthor": "autor desconocido"
+  },
+  "overview": {
+    "title": "El tour",
+    "howTitle": "Cómo usar este cuaderno de ruta",
+    "how": "Vuele los tramos en orden. La ficha de cada tramo da las cifras para planificar, cómo es el destino y qué hace más difícil el tramo. Marque la lista de comprobación sobre la marcha: si se vuelve a imprimir después de volar, muestra los tramos que la aplicación ha registrado."
+  },
+  "map": {
+    "title": "Ruta",
+    "caption": "Tramos numerados en el orden de vuelo.",
+    "marks": "Triángulos verdes: lugares de interés; puntos azules: puntos de notificación VFR (rellenos: obligatorios)."
+  },
+  "table": {
+    "title": "Tramos",
+    "route": "Ruta",
+    "distance": "NM",
+    "courseTrue": "RV",
+    "courseMagnetic": "RM",
+    "variation": "Var",
+    "time": "Tiempo",
+    "altitude": "Alt, ft",
+    "difficulty": "Dif.",
+    "total": "Total"
+  },
+  "leg": {
+    "title": "Tramo {{number}}: {{from}} → {{to}}",
+    "figures": "{{distance, number}} NM · rumbo {{course}}° M, verdadero {{courseTrue}}°, variación {{variation}} · {{duration}}",
+    "times": "{{depart}} – {{arrive}} UTC",
+    "altitude": "Altitud VFR sugerida {{feet, number}} ft",
+    "departure": "Salida",
+    "destination": "Destino",
+    "difficulty": "Dificultad {{value}} de 5",
+    "easy": "Nada en este tramo aumenta la dificultad."
+  },
+  "factor": {
+    "longLeg": "Tramo largo para esta clase de aeronave: compruebe el combustible y la reserva.",
+    "noSuitableRunway": "Ninguna pista del destino es adecuada para esta clase de aeronave.",
+    "shortRunway": "Pista corta para la clase: haga una aproximación estabilizada y esté listo para frustrar.",
+    "unpavedRunway": "Pista sin pavimentar: use la técnica de pista blanda.",
+    "highField": "Aeródromo elevado: la altitud de densidad alarga el despegue y el aterrizaje.",
+    "noAlternate": "Sin aeródromo alternativo cercano: decida pronto si continuar."
+  },
+  "aircraft": {
+    "title": "Aeronaves",
+    "intro": "Cómo le iría a cada clase de aeronave en este tour. Los tiempos son a la velocidad de crucero de la clase.",
+    "class": "Clase",
+    "time": "En el aire",
+    "fit": "Idoneidad",
+    "planned": "planificado para esta clase",
+    "suits": "adecuada para el tour",
+    "legTooLong": "tramos demasiado largos: {{list}}",
+    "legTooShort": "tramos demasiado cortos para ella: {{list}}",
+    "noRunway": "sin pista utilizable en {{list}}"
+  },
+  "checklist": {
+    "title": "Control de finalización",
+    "completed": "volado",
+    "diversion": "volado, con desvío",
+    "failed": "no completado",
+    "notes": "Notas"
+  },
+  "sources": {
+    "title": "Limitaciones y fuentes",
+    "disclaimer": "Solo para simulación de vuelo. No apto para la navegación real: use cartas, NOTAM y meteorología vigentes.",
+    "airports": "Aeropuertos, pistas y frecuencias: apt.dat de X-Plane y OurAirports ({{date}}).",
+    "magnetic": "Rumbos magnéticos: World Magnetic Model, en la salida de cada tramo y en su fecha.",
+    "times": "Tiempos: tiempo calzo a calzo a la velocidad de crucero de la clase ({{speed}} kt), con rodaje, ascenso y circuito.",
+    "altitude": "Altitudes: regla semicircular por encima de ambos aeropuertos; no se comprueba el terreno entre ellos.",
+    "difficulty": "Dificultad: un punto por factor — longitud del tramo, longitud y superficie de la pista, elevación del aeródromo, aeródromos alternativos.",
+    "map": "Mapa base: Natural Earth.",
+    "photo": "Foto de portada: {{title}}, {{author}}, {{license}}, Wikimedia Commons, consultada el {{date}}.",
+    "wikipedia": "Textos de aeropuertos y lugares: Wikipedia, CC BY-SA 4.0.",
+    "sights": "Lugares de interés para planificar la ruta: Wikidata (CC0), a menos de {{corridor}} NM del rumbo.",
+    "reportingPoints": "Puntos de notificación VFR: openAIP (www.openaip.net), CC BY-NC 4.0; consulte el AIP oficial.",
+    "airspaces": "Espacios aéreos: openAIP (www.openaip.net), CC BY-NC 4.0; compruebe los límites y horarios de actividad con el AIP y los NOTAM.",
+    "made": "Creado con {{application}} {{version}} el {{date}}.",
+    "terrain": "Terreno a lo largo de cada tramo: elevación de Open-Meteo (open-meteo.com), Copernicus DEM GLO-90, CC BY 4.0; unos 90 m entre alturas, por lo que puede escaparse un mástil o un pico estrecho."
+  },
+  "grand": {
+    "title": "Cuaderno de ruta del gran tour",
+    "notFound": "Este gran tour no está en la biblioteca.",
+    "subtitle": "{{aircraft}} · desde {{start}}",
+    "airports": "Aeropuertos",
+    "visited": "Visitados",
+    "parts": "Partes",
+    "mapCaption": "Cada parte a lo largo de la ruta, numerada en su centro; se omiten las escalas de enlace.",
+    "legendVisited": "visitado",
+    "legendPlanned": "en la parte en curso",
+    "legendRemaining": "por visitar",
+    "legendHome": "base",
+    "checklistTitle": "Partes",
+    "checklistIntro": "Marque una parte cuando esté volada. Cada parte es un tour con su propio cuaderno de ruta.",
+    "part": "Parte {{number}}",
+    "partLegs": "{{done}} de {{count}} tramos volados",
+    "partGone": "su tour ya no está en la biblioteca",
+    "partBooklet": "su cuaderno de ruta",
+    "regionsTitle": "Regiones",
+    "region": "Región",
+    "sourcesVisits": "Visitas: el libro de vuelo, los vuelos registrados y los tramos completados de las partes, en el momento de imprimir.",
+    "routesFlown": "Rutas voladas",
+    "legendRoutes": "líneas continuas: rutas voladas; discontinuas: aún no"
+  }
+}

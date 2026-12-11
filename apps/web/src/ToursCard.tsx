@@ -23,6 +23,8 @@ import {
   type RecorderStatus,
   EventTiming,
   eventTiming,
+  ivaoFlightPlan,
+  ivaoFlightPlanLink,
   type Tour,
   type TourEdit,
   type TourOrigin,
@@ -74,7 +76,9 @@ import { ContinentKeys, TourFilters } from './TourFilters';
 import { ContinueBlock, ListOrderBar, TourGroupView } from './TourListParts';
 import { WarningList } from './WarningList';
 import type { DrawnRoute } from './map/route-layers';
+import type { SightWaypointAction } from './LegSights';
 import { LegTable } from './LegTable';
+import { isSightWaypoint, toggledWaypoints } from './sight-waypoint';
 import { AircraftClassSelect } from './AircraftClassSelect';
 import { LnmAircraft } from './LnmAircraft';
 import { TourPageTabs, tourPagePanelId } from './TourPageTabs';
@@ -813,6 +817,22 @@ function TourEditor({
   const edit = (edits: TourEdit[]): Promise<void> =>
     run(async () => onChanged(await api.editTour(tour.id, edits)));
 
+  // A sight of an opened leg made one of its mandatory waypoints, or taken off again.
+  const sightWaypointFor = (index: number): SightWaypointAction | undefined => {
+    const leg = tour.legs[index];
+    const departure = tour.stops.find((stop) => stop.ident === leg?.from);
+    if (leg === undefined || departure === undefined) return undefined;
+    return {
+      busy,
+      isWaypoint: (sight) => isSightWaypoint(leg.waypoints, sight),
+      toggle: (sight) =>
+        void run(async () => {
+          const waypoints = toggledWaypoints(leg.waypoints, sight, departure);
+          onChanged(await api.updateTour(tour.id, { legs: [{ index, waypoints }] }));
+        }),
+    };
+  };
+
   const saveDetails = (): Promise<void> =>
     run(async () => {
       const time = fromDateTimeLocal(plannedAt);
@@ -1097,6 +1117,7 @@ function TourEditor({
                 ? { spokes: legSpokes(tour.stops.map((stop) => stop.ident)) }
                 : {})}
               notes={legWarnings(tour.warnings, tour.legs, t)}
+              sightWaypoint={sightWaypointFor}
               rowClass={(index) => {
                 const outcome = results.get(index)?.outcome;
                 return outcome === undefined ? undefined : `leg-${outcome}`;
@@ -1177,6 +1198,7 @@ function TourEditor({
                     >
                       {t(CommonKey.lnmOpenLeg)}
                     </button>
+                    <IvaoLink tour={tour} index={index} />
                     {canStartFlights && (
                       <>
                         {' '}
@@ -1405,6 +1427,7 @@ function TourEditor({
                       ? { spokes: legSpokes(tour.stops.map((stop) => stop.ident)) }
                       : {})}
                     notes={legWarnings(tour.warnings, tour.legs, t)}
+                    sightWaypoint={sightWaypointFor}
                     rowClass={(index) => {
                       const outcome = results.get(index)?.outcome;
                       return outcome === undefined ? undefined : `leg-${outcome}`;
@@ -1784,5 +1807,28 @@ function TourNavigation({
         </span>
       )}
     </nav>
+  );
+}
+
+/**
+ * IVAO's flight plan form, filled in with the leg: the pilot signs in
+ * there and files it (plan, section 22).
+ */
+function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number }) {
+  const { t } = useTranslation();
+  const plan = ivaoFlightPlan(tour, index);
+  if (plan === undefined) return null;
+  return (
+    <>
+      {' '}
+      <a
+        href={ivaoFlightPlanLink(plan)}
+        target="_blank"
+        rel="noreferrer"
+        title={t(CommonKey.legsIvaoHint)}
+      >
+        {t(CommonKey.legsIvao)}
+      </a>
+    </>
   );
 }

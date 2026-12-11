@@ -4,9 +4,13 @@ import type { GeneratorAirport } from '../../generator/generator-types';
 import {
   climbWaypoints,
   CyclingRace,
+  highPasses,
   planCyclingEdition,
+  raceWeeks,
   stageTitle,
   townAirport,
+  townFromAirport,
+  type CyclingClimb,
   type CyclingEdition,
 } from '../cycling-race';
 
@@ -128,6 +132,44 @@ describe('cycling race tours', () => {
       ['BS', 'D', null],
       ['D', 'C', 2],
     ]);
+  });
+
+  it('flags a pass higher than the class goes, the clearance added', () => {
+    const stage = edition.stages[1] as CyclingEdition['stages'][number];
+    expect(planCyclingEdition(edition, pool, light).highPasses).toEqual([]);
+    const stelvio = {
+      ...stage,
+      climbs: [{ ...(stage.climbs[0] as CyclingClimb), name: 'Stelvio', elevationMeters: 2758 }],
+    };
+    expect(highPasses(stelvio, light)).toEqual([]);
+    expect(highPasses(stelvio, AircraftClasses[AircraftClassId.ultralight])).toEqual([
+      { stage: 2, name: 'Stelvio', elevationFeet: 9049, crossFeet: 10049, ceilingFeet: 10000 },
+    ]);
+  });
+
+  it('cuts the legs into the race weeks at the rest days, a transfer with its stage', () => {
+    const plan = planCyclingEdition(edition, pool, light);
+    const weeks = raceWeeks(plan, edition).map((week) => week.map((leg) => leg.stage));
+    expect(weeks.flat().filter((stage) => stage !== null)).toEqual(
+      plan.legs.map((leg) => leg.stage).filter((stage) => stage !== null),
+    );
+    expect(weeks.map((week) => week.filter((stage) => stage !== null))).toEqual(
+      [[1, 2], [3]]
+        .map((week) => week.filter((stage) => plan.legs.some((leg) => leg.stage === stage)))
+        .filter((week) => week.length > 0),
+    );
+    // A transfer opens the week of the stage it leads to.
+    for (const week of weeks) expect(week.at(-1)).not.toBeNull();
+    expect(raceWeeks(plan, { ...edition, restDays: [] })).toHaveLength(1);
+  });
+
+  it('says where a stage town lies from its airport', () => {
+    const town = { name: 'Uno', qid: 'Q1', latitude: 45.1, longitude: 6 };
+    expect(townFromAirport(town, { latitude: 45, longitude: 6 })).toEqual({
+      town: 'Uno',
+      distanceNm: 6,
+      compass: 'n',
+    });
   });
 
   it('names a stage', () => {

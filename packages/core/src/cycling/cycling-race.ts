@@ -7,9 +7,11 @@
  * placed from Wikidata (CC0). Race names are plain references, never
  * branding.
  */
-import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
+import { greatCircleDistanceNm, initialCourseTrue, type GeoPoint } from '../geo/great-circle';
+import { compassPoint } from '../sights/leg-sights';
+import type { CompassPoint } from '../sights/sights.constants';
 import { fitsAircraft, isHub } from '../generator/airport-suitability';
-import type { AircraftClass } from '../generator/generator.constants';
+import { AircraftClassId, type AircraftClass } from '../generator/generator.constants';
 import type { GeneratorAirport } from '../generator/generator-types';
 import type { TourWaypoint } from '../tour/tour-types';
 
@@ -79,6 +81,49 @@ export const CyclingLimit = {
 
 const FeetPerMeter = 3.280_84;
 
+/**
+ * How high each class goes over a pass, feet, with no oxygen and no
+ * pressurised cabin: 12,500 ft is where the pilot needs oxygen in an
+ * unpressurised aircraft (FAA 14 CFR 91.211, after 30 minutes), lower for
+ * a microlight's ceiling. Rules of thumb, not an aircraft's data.
+ */
+export const PassCeilingFeet: Readonly<Record<AircraftClassId, number>> = {
+  [AircraftClassId.ultralight]: 10_000,
+  [AircraftClassId.stol]: 12_500,
+  [AircraftClassId.lightPiston]: 12_500,
+  [AircraftClassId.turboprop]: 12_500,
+  [AircraftClassId.regionalTurboprop]: 25_000,
+  [AircraftClassId.jet]: 41_000,
+  [AircraftClassId.seaplane]: 12_500,
+  [AircraftClassId.helicopter]: 12_500,
+};
+
+/** A pass is crossed at least this high above it, feet. */
+export const PassClearanceFeet = 1_000;
+
+/** A climb the aircraft class cannot comfortably cross. */
+export interface HighPass {
+  readonly stage: number;
+  readonly name: string;
+  readonly elevationFeet: number;
+  /** The pass plus the clearance. */
+  readonly crossFeet: number;
+  readonly ceilingFeet: number;
+}
+
+/** The climbs of a stage higher than the class goes, with the clearance. */
+export function highPasses(stage: CyclingStage, aircraft: AircraftClass): HighPass[] {
+  const ceilingFeet = PassCeilingFeet[aircraft.id];
+  return stage.climbs.flatMap((climb) => {
+    if (climb.elevationMeters === null) return [];
+    const elevationFeet = Math.round(climb.elevationMeters * FeetPerMeter);
+    const crossFeet = elevationFeet + PassClearanceFeet;
+    return crossFeet > ceilingFeet
+      ? [{ stage: stage.number, name: climb.name, elevationFeet, crossFeet, ceilingFeet }]
+      : [];
+  });
+}
+
 /** The airport for a town: the nearest one the aircraft can use, installed scenery preferred. */
 export function townAirport(
   town: GeoPoint,
@@ -127,6 +172,8 @@ export interface CyclingPlan {
   readonly skipped: readonly { readonly stage: number; readonly town: string }[];
   /** Stages whose start and finish share an airport (a time trial loop): flown as a circuit. */
   readonly circuits: readonly number[];
+  /** Climbs of the planned stages higher than the class goes. */
+  readonly highPasses: readonly HighPass[];
 }
 
 /**
@@ -144,6 +191,7 @@ export function planCyclingEdition(
   const legs: CyclingLeg[] = [];
   const skipped: { stage: number; town: string }[] = [];
   const circuits: number[] = [];
+  const high: HighPass[] = [];
   const wanted = stages === undefined ? undefined : new Set(stages);
   for (const stage of edition.stages) {
     if (wanted !== undefined && !wanted.has(stage.number)) continue;
@@ -161,6 +209,7 @@ export function planCyclingEdition(
       legs.push({ from: last, to: start.airport.ident, stage: null, waypoints: [] });
     }
     if (start.airport.ident === finish.airport.ident) circuits.push(stage.number);
+    high.push(...highPasses(stage, aircraft));
     legs.push({
       from: start.airport.ident,
       to: finish.airport.ident,
@@ -168,7 +217,50 @@ export function planCyclingEdition(
       waypoints: climbWaypoints(stage),
     });
   }
-  return { legs, skipped, circuits };
+  return { legs, skipped, circuits, highPasses: high };
+}
+
+/**
+ * The planned legs cut into the race's weeks: a rest day ends a week. A
+ * transfer goes with the stage it leads to. Weeks with no leg are left out.
+ */
+export function raceWeeks(plan: CyclingPlan, edition: CyclingEdition): CyclingLeg[][] {
+  const dates = new Map(edition.stages.map((stage) => [stage.number, stage.date]));
+  const restDays = [...edition.restDays].sort();
+  const weekOf = (stage: number): number => {
+    const date = dates.get(stage) ?? '';
+    return restDays.filter((day) => day < date).length;
+  };
+  const weeks: CyclingLeg[][] = [];
+  let waiting: CyclingLeg[] = [];
+  for (const leg of plan.legs) {
+    if (leg.stage === null) {
+      waiting.push(leg);
+      continue;
+    }
+    const week = weekOf(leg.stage);
+    (weeks[week] ??= []).push(...waiting, leg);
+    waiting = [];
+  }
+  const kept = weeks.filter((week) => week.length > 0);
+  if (waiting.length > 0) kept.at(-1)?.push(...waiting);
+  return kept;
+}
+
+/** Where a stage's town lies from its airport, to look for it from the air. */
+export interface TownFromAirport {
+  readonly town: string;
+  /** Rounded, NM; 0: at the airport. */
+  readonly distanceNm: number;
+  readonly compass: CompassPoint;
+}
+
+export function townFromAirport(town: CyclingPlace, airport: GeoPoint): TownFromAirport {
+  return {
+    town: town.name,
+    distanceNm: Math.round(greatCircleDistanceNm(airport, town)),
+    compass: compassPoint(initialCourseTrue(airport, town)),
+  };
 }
 
 /** "Stage 5, 8 Jul: Lille – Arras": a leg's briefing line, in English. */

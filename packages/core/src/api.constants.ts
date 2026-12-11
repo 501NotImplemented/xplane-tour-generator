@@ -3,6 +3,7 @@
  * the CLI, the MCP server and the X-Plane plugin): paths, header names and
  * event names, declared once so both sides cannot drift apart.
  */
+import type { SightDensity } from './sights/sights.constants';
 import type { LocaleIssue } from './i18n/locale-validation';
 import type { PilotStatistics } from './flight/pilot-statistics';
 import type { ScoreWeights } from './generator/generator.constants';
@@ -18,6 +19,7 @@ export const ApiPath = {
   events: '/api/events',
   instanceOpenWindow: '/api/instance/open-window',
   settingsUiLanguage: '/api/settings/ui-language',
+  settingsSightDensity: '/api/settings/sight-density',
   /** Which outside sources are set up; never their keys. */
   settingsSources: '/api/settings/sources',
   settingsCatalogs: '/api/settings/catalogs',
@@ -61,6 +63,10 @@ export const ApiPath = {
   generatorCandidates: '/api/generator/candidates',
   /** POST: Surprise Me, route candidates of a drawn request. */
   generatorSurprise: '/api/generator/surprise',
+  /** POST: the $100 hamburger, out to a nearby field and back. */
+  generatorHamburger: '/api/generator/hamburger',
+  /** POST: places to eat near fields, from OpenStreetMap (on request). */
+  fieldFood: '/api/food',
   /** POST: a route joined from pieces of a request's candidates (Hybrid Tour Builder). */
   generatorHybrid: '/api/generator/hybrid',
   /** POST: save a hybrid as a new tour. */
@@ -87,6 +93,7 @@ export const ApiPath = {
   cyclingEditions: '/api/cycling/editions',
   cyclingPreview: '/api/cycling/preview',
   cyclingTours: '/api/cycling/tours',
+  cyclingWeeks: '/api/cycling/weeks',
   planFolderImport: '/api/tours/plan-folder/import',
   grandTours: '/api/grand-tours',
   grandTourPreview: '/api/grand-tours/preview',
@@ -280,6 +287,11 @@ export interface CompanionStatus {
   readonly devices: number;
   /** Why the listener did not start (the port taken…). */
   readonly error: string | null;
+}
+
+/** How many sights a leg shows (`ApiPath.settingsSightDensity`). */
+export interface SightDensitySettings {
+  readonly density: SightDensity;
 }
 
 /** The user's score weights (`ApiPath.settingsScoreWeights`); {} is balanced. */

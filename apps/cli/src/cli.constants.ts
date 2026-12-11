@@ -16,6 +16,8 @@ export const ToolName = {
   getAirport: 'get_airport',
   generateCandidates: 'generate_candidates',
   surpriseMe: 'surprise_me',
+  hundredDollarHamburger: 'hundred_dollar_hamburger',
+  fieldFood: 'field_food',
   getAlternates: 'get_alternates',
   saveTour: 'save_tour',
   listTours: 'list_tours',
@@ -25,6 +27,7 @@ export const ToolName = {
   copyTour: 'copy_tour',
   reverseTour: 'reverse_tour',
   exportTour: 'export_tour',
+  ivaoFlightPlan: 'ivao_flight_plan',
   importLnmpln: 'import_lnmpln',
   previewPlanFolder: 'preview_plan_folder',
   importPlanFolder: 'import_plan_folder',
@@ -56,6 +59,7 @@ export const ToolName = {
   listCyclingEditions: 'list_cycling_editions',
   previewCyclingTour: 'preview_cycling_tour',
   createCyclingTour: 'create_cycling_tour',
+  createCyclingWeeks: 'create_cycling_weeks',
   listBadges: 'list_badges',
   importTimetable: 'import_timetable',
   listTimetables: 'list_timetables',
@@ -84,7 +88,7 @@ export const ToolName = {
  */
 export const AuthoringGuide = `Making a tour ready to share in a catalog:
 
-1. Route. Start from generate_candidates, surprise_me or a series; join pieces of several
+1. Route. Start from generate_candidates, surprise_me, hundred_dollar_hamburger or a series; join pieces of several
    candidates with compose_hybrid and save_hybrid_tour; change stops with edit_tour.
    get_route_warnings and check_tour list what to look at.
 2. Name, description, tags and author (update_tour: name, description, tags, authorName).

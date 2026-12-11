@@ -10,7 +10,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
-import { SharedCatalogUrl, SourceLocale } from '@xtour/core';
+import { SharedCatalogUrl, SightDensity, SourceLocale } from '@xtour/core';
 import { DefaultPluginLinkPort } from '@xtour/xplane';
 import { ScoreWeightsSchema } from '@xtour/api';
 import {
@@ -33,6 +33,8 @@ export const SettingsSchema = z.object({
     .object({
       language: z.string().min(1).default(SourceLocale),
       openWindowOnStart: z.boolean().default(true),
+      /** How many sights a leg shows: "fewer", "normal" or "more". */
+      sightDensity: z.enum(SightDensity).default(SightDensity.normal),
     })
     .prefault({}),
   xplane: z

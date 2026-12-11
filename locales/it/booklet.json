@@ -1,0 +1,121 @@
+{
+  "title": "Libretto del tour",
+  "print": "Stampa o salva come PDF",
+  "loading": "Preparazione del libretto…",
+  "notFound": "Questo tour non è nella libreria.",
+  "cover": {
+    "subtitle": "{{aircraft}} · prima tratta {{date}} UTC",
+    "version": "Versione {{version}}",
+    "event": "In volo verso",
+    "eventArrival": "atterraggio {{date}} UTC",
+    "eventProcedure": "procedura di arrivo",
+    "eventPast": "il tour atterra dopo l'evento: i suoi dettagli non sono attuali",
+    "legs": "Tratte",
+    "distance": "Distanza, NM",
+    "time": "In volo",
+    "days": "Giorni",
+    "airports": "Aeroporti",
+    "photo": "Foto: {{author}}, {{license}}, Wikimedia Commons",
+    "unknownAuthor": "autore sconosciuto"
+  },
+  "overview": {
+    "title": "Il tour",
+    "howTitle": "Come usare questo libretto",
+    "how": "Volare le tratte in ordine. La scheda di ogni tratta riporta i dati per la pianificazione, com'è la destinazione e cosa rende la tratta più difficile. Spuntare la checklist man mano: ristampata dopo il volo, mostra le tratte registrate dall'applicazione."
+  },
+  "map": {
+    "title": "Percorso",
+    "caption": "Tratte numerate nell'ordine di volo.",
+    "marks": "Triangoli verdi: luoghi da notare; punti blu: punti di riporto VFR (pieni: obbligatori)."
+  },
+  "table": {
+    "title": "Tratte",
+    "route": "Percorso",
+    "distance": "NM",
+    "courseTrue": "RV",
+    "courseMagnetic": "RM",
+    "variation": "Var",
+    "time": "Tempo",
+    "altitude": "Quota, ft",
+    "difficulty": "Diff.",
+    "total": "Totale"
+  },
+  "leg": {
+    "title": "Tratta {{number}}: {{from}} → {{to}}",
+    "figures": "{{distance, number}} NM · rotta {{course}}° M, vera {{courseTrue}}°, declinazione {{variation}} · {{duration}}",
+    "times": "{{depart}} – {{arrive}} UTC",
+    "altitude": "Quota VFR consigliata {{feet, number}} ft",
+    "departure": "Partenza",
+    "destination": "Destinazione",
+    "difficulty": "Difficoltà {{value}} su 5",
+    "easy": "Nulla in questa tratta aumenta la difficoltà."
+  },
+  "factor": {
+    "longLeg": "Tratta lunga per questa classe di aeromobile: controllare carburante e riserva.",
+    "noSuitableRunway": "Nessuna pista alla destinazione è adatta a questa classe di aeromobile.",
+    "shortRunway": "Pista corta per la classe: eseguire un avvicinamento stabilizzato ed essere pronti alla riattaccata.",
+    "unpavedRunway": "Pista non pavimentata: usare la tecnica per piste soffici.",
+    "highField": "Aeroporto in quota: l'altitudine di densità allunga decollo e atterraggio.",
+    "noAlternate": "Nessun aeroporto alternato nelle vicinanze: decidere per tempo se proseguire."
+  },
+  "aircraft": {
+    "title": "Aeromobili",
+    "intro": "Come se la caverebbe ogni classe di aeromobile in questo tour. I tempi sono alla velocità di crociera della classe.",
+    "class": "Classe",
+    "time": "In volo",
+    "fit": "Idoneità",
+    "planned": "pianificato per questa classe",
+    "suits": "adatta al tour",
+    "legTooLong": "tratte troppo lunghe: {{list}}",
+    "legTooShort": "tratte troppo corte per essa: {{list}}",
+    "noRunway": "nessuna pista utilizzabile a {{list}}"
+  },
+  "checklist": {
+    "title": "Checklist di completamento",
+    "completed": "volata",
+    "diversion": "volata, con dirottamento",
+    "failed": "non completata",
+    "notes": "Note"
+  },
+  "sources": {
+    "title": "Limitazioni e fonti",
+    "disclaimer": "Solo per la simulazione di volo. Non per la navigazione reale: usare carte, NOTAM e meteo aggiornati.",
+    "airports": "Aeroporti, piste e frequenze: X-Plane apt.dat e OurAirports ({{date}}).",
+    "magnetic": "Rotte magnetiche: World Magnetic Model, alla partenza di ogni tratta nella sua data.",
+    "times": "Tempi: tempo di blocco alla velocità di crociera della classe ({{speed}} kt) con rullaggio, salita e circuito.",
+    "altitude": "Quote: regola semicircolare sopra entrambi gli aeroporti; il terreno tra di essi non è verificato.",
+    "difficulty": "Difficoltà: un punto per fattore — lunghezza della tratta, lunghezza e superficie della pista, elevazione dell'aeroporto, aeroporti alternati.",
+    "map": "Mappa di base: Natural Earth.",
+    "photo": "Foto di copertina: {{title}}, {{author}}, {{license}}, Wikimedia Commons, scaricata il {{date}}.",
+    "wikipedia": "Testi su aeroporti e luoghi: Wikipedia, CC BY-SA 4.0.",
+    "sights": "Da tenere presente nella pianificazione del percorso: Wikidata (CC0), entro {{corridor}} NM dalla rotta.",
+    "reportingPoints": "Punti di riporto VFR: openAIP (www.openaip.net), CC BY-NC 4.0; verificare l'AIP ufficiale.",
+    "airspaces": "Spazi aerei: openAIP (www.openaip.net), CC BY-NC 4.0; verificare limiti e orari di attività con l'AIP e i NOTAM.",
+    "made": "Creato da {{application}} {{version}} il {{date}}.",
+    "terrain": "Terreno lungo ogni tratta: elevazione Open-Meteo (open-meteo.com), Copernicus DEM GLO-90, CC BY 4.0; circa 90 m tra un'altezza e l'altra, quindi un'antenna o una vetta stretta possono sfuggire."
+  },
+  "grand": {
+    "title": "Libretto del grand tour",
+    "notFound": "Questo grand tour non è nella libreria.",
+    "subtitle": "{{aircraft}} · da {{start}}",
+    "airports": "Aeroporti",
+    "visited": "Visitati",
+    "parts": "Parti",
+    "mapCaption": "Ogni parte lungo il percorso, numerata al centro; gli scali di collegamento sono omessi.",
+    "legendVisited": "visitato",
+    "legendPlanned": "nella parte in corso",
+    "legendRemaining": "ancora da visitare",
+    "legendHome": "base",
+    "checklistTitle": "Parti",
+    "checklistIntro": "Spuntare una parte quando è stata volata. Ogni parte è un tour con il proprio libretto.",
+    "part": "Parte {{number}}",
+    "partLegs": "{{done}} di {{count}} tratte volate",
+    "partGone": "il suo tour non è più nella libreria",
+    "partBooklet": "il suo libretto",
+    "regionsTitle": "Regioni",
+    "region": "Regione",
+    "sourcesVisits": "Visite: il logbook, i voli registrati e le tratte completate delle parti, al momento della stampa.",
+    "routesFlown": "Percorsi volati",
+    "legendRoutes": "linee continue: percorsi volati, tratteggiate: non ancora"
+  }
+}

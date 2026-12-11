@@ -21,6 +21,8 @@ import {
   type GeneratorAirport,
   CyclingRace,
   type CyclingEdition,
+  SightIndex,
+  SightKind,
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
 import {
@@ -152,6 +154,63 @@ describe('tour API', () => {
     expect(result.candidates.length).toBeGreaterThan(0);
     expect(result.provenance.kind).toBe(ProvenanceKind.calculated);
     expect(result.provenance.method).toContain('WMM2025');
+  });
+
+  it('scores sights with the shipped set when asked, and saves the same route', async () => {
+    const sights = new SightIndex(
+      Array.from({ length: 40 }, (_, n) => ({
+        id: n + 1,
+        latitude: 48.5 + (n % 8) * 0.15,
+        longitude: 28.5 + Math.floor(n / 8) * 0.3,
+        sitelinks: 20,
+        kind: SightKind.lake,
+      })),
+    );
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      now: () => now,
+      sights: () => sights,
+    });
+    const request = GenerateCandidatesInput.parse({ ...loopRequest, preferSights: true });
+    const result = api.generateCandidates(request);
+    expect(result.request.preferSights).toBe(true);
+    const best = present(result.candidates[0]);
+    expect(best.score.sights).toBeDefined();
+    expect(api.generateCandidates(loopRequest).candidates[0]?.score.sights).toBeUndefined();
+    const saved = await api.saveTour(
+      SaveTourInput.parse({ name: 'Lakes', request: result.request, rank: 1 }),
+    );
+    expect(saved.tour.stops.map((stop) => stop.ident)).toEqual(
+      best.airports.map((airport) => airport.ident),
+    );
+  });
+
+  it('saves the places to fly over as waypoints of the legs that pass them', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const api = new TourApi({
+      airports: source,
+      tours: new TourLibrary(path.join(directory, 'tours'), 'test'),
+      now: () => now,
+    });
+    // Between G55 (49.5, 30) and its neighbours, off every airport.
+    const place = { name: 'Tower', latitude: 49.7, longitude: 30.3 };
+    const request = GenerateCandidatesInput.parse({ ...loopRequest, mustPass: [place] });
+    const best = present(api.generateCandidates(request).candidates[0]);
+    const saved = await api.saveTour(
+      SaveTourInput.parse({
+        name: 'Tower',
+        request: api.generateCandidates(request).request,
+        rank: 1,
+      }),
+    );
+    const waypoints = saved.tour.legs.flatMap((leg) => leg.waypoints);
+    expect(waypoints).toEqual([{ ident: null, radiusNm: null, ...place }]);
+    expect(saved.tour.legs.map((leg) => leg.distanceNm)).toEqual(
+      best.legs.map((leg) => leg.distanceNm),
+    );
   });
 
   it('finds alternates by the generator’s rules: closest first, no military', () => {
@@ -806,6 +865,27 @@ describe('tour API', () => {
     ).toBe('unknown-departure');
   });
 
+  it('offers a $100 hamburger that saves as a two-leg tour', async () => {
+    const { api } = await withLibrary();
+    const result = api.hamburger({
+      departure: 'G55',
+      aircraftClass: AircraftClassId.lightPiston,
+      seed: 'lunch',
+      plannedAt: '2027-06-15T06:00:00Z',
+    });
+    expect(result.candidates.length).toBeGreaterThan(0);
+    expect(result.provenance.kind).toBe(ProvenanceKind.calculated);
+    expect(result.candidates.every((candidate) => candidate.legs.length === 2)).toBe(true);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Lunch', request: result.request, rank: 1 }),
+    );
+    expect(tour.stops.map((stop) => stop.ident)).toEqual([
+      'G55',
+      result.candidates[0]?.legs[0]?.to,
+      'G55',
+    ]);
+  });
+
   it('writes Little Navmap plans and opens one leg there', async () => {
     const { api, library } = await withLibrary();
     const base = path.join(present(directory), 'Little Navmap Files', 'Flight Plans');
@@ -1389,6 +1469,18 @@ describe('grand tours', () => {
       expect.objectContaining({ name: 'Every field', targets: 99, stages: 10 }),
     ]);
     expect((await api.getGrandTour({ id: view.grandTour.id })).counts.planned).toBeGreaterThan(0);
+  });
+
+  it('keeps "clear customs" in the request and in every part\'s rules', async () => {
+    const { api, library } = await withGrandTours();
+    const preview = await api.previewGrandTour({ ...request, clearCustoms: true });
+    expect(preview.request.clearCustoms).toBe(true);
+    // One country: no border, nothing put in.
+    expect(preview.customsStops).toBe(0);
+    const view = await api.createGrandTour({ ...request, clearCustoms: true });
+    expect(view.grandTour.request.clearCustoms).toBe(true);
+    const first = present(await library.get(present(view.grandTour.stages[0]).tourId));
+    expect(first.rules.customs).toBe(true);
   });
 
   it('re-plans the parts not started and keeps the ones being flown', async () => {
@@ -2425,8 +2517,35 @@ describe('cycling race tours', () => {
     expect(tour.legs[1]?.positioning).toBe(true);
     expect(tour.legs[0]?.waypoints[0]?.name).toBe('Passo (1500 m)');
     expect(tour.legs[0]?.booklet?.en).toContain('Stage 1');
+    expect(tour.legs[0]?.booklet?.en).toMatch(/- Start Uno: at \w+/);
     await expect(api.createCyclingTour({ ...input, edition: 'none' })).rejects.toBeInstanceOf(
       ApiError,
+    );
+
+    // By week: a rest day after stage 1, so the transfer opens week 2.
+    const weekly = new TourApi({
+      airports: source,
+      tours: library,
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      cyclingEditions: [{ ...edition, restDays: ['2027-05-08'] }],
+    });
+    const view = await weekly.createCyclingWeeks({
+      ...input,
+      plannedAt: '2027-05-01T08:00:00.000Z',
+    });
+    expect(view.grandTour.name).toBe("Giro d'Italia 2027");
+    expect(view.grandTour.authored?.url).toBe('https://example.org/');
+    const parts = await Promise.all(
+      view.grandTour.stages.map(async (stage) => (await weekly.getTour({ id: stage.tourId })).tour),
+    );
+    expect(parts.map((part) => part.name)).toEqual([
+      "Giro d'Italia 2027, week 1",
+      "Giro d'Italia 2027, week 2",
+    ]);
+    expect(parts.map((part) => part.legs.length)).toEqual([1, 2]);
+    expect(parts[1]?.legs[0]?.positioning).toBe(true);
+    expect(Date.parse(parts[1]?.plannedAt ?? '') - Date.parse(parts[0]?.plannedAt ?? '')).toBe(
+      7 * 24 * 3600 * 1000,
     );
   });
 });

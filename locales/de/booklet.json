@@ -1,0 +1,121 @@
+{
+  "title": "Tourheft",
+  "print": "Drucken oder als PDF speichern",
+  "loading": "Tourheft wird vorbereitet…",
+  "notFound": "Diese Tour ist nicht in der Bibliothek.",
+  "cover": {
+    "subtitle": "{{aircraft}} · erste Etappe {{date}} UTC",
+    "version": "Version {{version}}",
+    "event": "Flug zu",
+    "eventArrival": "Landung {{date}} UTC",
+    "eventProcedure": "Anflugverfahren",
+    "eventPast": "die Tour landet nach dem Ereignis: seine Angaben sind nicht aktuell",
+    "legs": "Etappen",
+    "distance": "Strecke, NM",
+    "time": "In der Luft",
+    "days": "Tage",
+    "airports": "Flugplätze",
+    "photo": "Foto: {{author}}, {{license}}, Wikimedia Commons",
+    "unknownAuthor": "Urheber unbekannt"
+  },
+  "overview": {
+    "title": "Die Tour",
+    "howTitle": "So verwenden Sie dieses Tourheft",
+    "how": "Fliegen Sie die Etappen der Reihe nach. Jede Etappenkarte enthält die Zahlen für die Planung, beschreibt den Zielort und nennt, was die Etappe erschwert. Haken Sie die Checkliste unterwegs ab: Nach dem Fliegen erneut gedruckt, zeigt sie die Etappen, die die Anwendung aufgezeichnet hat."
+  },
+  "map": {
+    "title": "Route",
+    "caption": "Etappen in der Reihenfolge nummeriert, in der sie geflogen werden.",
+    "marks": "Grüne Dreiecke: Sehenswertes; blaue Punkte: VFR-Meldepunkte (gefüllt: Pflichtmeldepunkte)."
+  },
+  "table": {
+    "title": "Etappen",
+    "route": "Route",
+    "distance": "NM",
+    "courseTrue": "rwK",
+    "courseMagnetic": "mwK",
+    "variation": "Var",
+    "time": "Zeit",
+    "altitude": "Höhe, ft",
+    "difficulty": "Schw.",
+    "total": "Gesamt"
+  },
+  "leg": {
+    "title": "Etappe {{number}}: {{from}} → {{to}}",
+    "figures": "{{distance, number}} NM · Kurs {{course}}° mw, rw {{courseTrue}}°, Missweisung {{variation}} · {{duration}}",
+    "times": "{{depart}} – {{arrive}} UTC",
+    "altitude": "Empfohlene VFR-Höhe {{feet, number}} ft",
+    "departure": "Abflug",
+    "destination": "Ziel",
+    "difficulty": "Schwierigkeit {{value}} von 5",
+    "easy": "Nichts auf dieser Etappe erhöht die Schwierigkeit."
+  },
+  "factor": {
+    "longLeg": "Lange Etappe für diese Luftfahrzeugklasse: Kraftstoff und Reserve prüfen.",
+    "noSuitableRunway": "Keine Piste am Ziel passt zu dieser Luftfahrzeugklasse.",
+    "shortRunway": "Kurze Piste für die Klasse: stabilisiert anfliegen und zum Durchstarten bereit sein.",
+    "unpavedRunway": "Unbefestigte Piste: Technik für weichen Untergrund anwenden.",
+    "highField": "Hochgelegener Flugplatz: Die Dichtehöhe verlängert Start und Landung.",
+    "noAlternate": "Kein Ausweichflugplatz in der Nähe: früh entscheiden, ob Sie weiterfliegen."
+  },
+  "aircraft": {
+    "title": "Luftfahrzeuge",
+    "intro": "Wie sich jede Luftfahrzeugklasse auf dieser Tour schlagen würde. Zeiten bei der Reisegeschwindigkeit der Klasse.",
+    "class": "Klasse",
+    "time": "In der Luft",
+    "fit": "Eignung",
+    "planned": "für diese Klasse geplant",
+    "suits": "passt zur Tour",
+    "legTooLong": "Etappen zu lang: {{list}}",
+    "legTooShort": "Etappen zu kurz dafür: {{list}}",
+    "noRunway": "keine nutzbare Piste in {{list}}"
+  },
+  "checklist": {
+    "title": "Checkliste zum Abschluss",
+    "completed": "geflogen",
+    "diversion": "geflogen, Ausweichlandung",
+    "failed": "nicht abgeschlossen",
+    "notes": "Notizen"
+  },
+  "sources": {
+    "title": "Einschränkungen und Quellen",
+    "disclaimer": "Nur für die Flugsimulation. Nicht für die reale Navigation: aktuelle Karten, NOTAMs und Wetter verwenden.",
+    "airports": "Flugplätze, Pisten und Frequenzen: X-Plane apt.dat und OurAirports ({{date}}).",
+    "magnetic": "Missweisende Kurse: World Magnetic Model, am Abflugort jeder Etappe zu ihrem Datum.",
+    "times": "Zeiten: Blockzeit bei der Reisegeschwindigkeit der Klasse ({{speed}} kt) mit Rollen, Steigflug und Platzrunde.",
+    "altitude": "Höhen: Halbkreisflugregel über beiden Flugplätzen; das Gelände dazwischen wird nicht geprüft.",
+    "difficulty": "Schwierigkeit: ein Punkt pro Faktor — Etappenlänge, Pistenlänge und -belag, Platzhöhe, Ausweichflugplätze.",
+    "map": "Grundkarte: Natural Earth.",
+    "photo": "Titelfoto: {{title}}, {{author}}, {{license}}, Wikimedia Commons, abgerufen am {{date}}.",
+    "wikipedia": "Texte zu Flugplätzen und Orten: Wikipedia, CC BY-SA 4.0.",
+    "sights": "Bei der Routenplanung beachtenswert: Wikidata (CC0), innerhalb von {{corridor}} NM vom Kurs.",
+    "reportingPoints": "VFR-Meldepunkte: openAIP (www.openaip.net), CC BY-NC 4.0; das offizielle AIP prüfen.",
+    "airspaces": "Lufträume: openAIP (www.openaip.net), CC BY-NC 4.0; Grenzen und Aktivierungszeiten mit AIP und NOTAMs abgleichen.",
+    "made": "Erstellt mit {{application}} {{version}} am {{date}}.",
+    "terrain": "Gelände entlang jeder Etappe: Open-Meteo-Höhendaten (open-meteo.com), Copernicus DEM GLO-90, CC BY 4.0; etwa 90 m zwischen den Höhenwerten, daher kann ein Mast oder ein schmaler Gipfel fehlen."
+  },
+  "grand": {
+    "title": "Tourheft der Grand Tour",
+    "notFound": "Diese Grand Tour ist nicht in der Bibliothek.",
+    "subtitle": "{{aircraft}} · ab {{start}}",
+    "airports": "Flugplätze",
+    "visited": "Besucht",
+    "parts": "Teile",
+    "mapCaption": "Jeder Teil entlang der Route, in der Mitte nummeriert; Zwischenstopps sind weggelassen.",
+    "legendVisited": "besucht",
+    "legendPlanned": "im gerade geflogenen Teil",
+    "legendRemaining": "noch zu besuchen",
+    "legendHome": "Heimatflugplatz",
+    "checklistTitle": "Teile",
+    "checklistIntro": "Haken Sie einen Teil ab, wenn er geflogen ist. Jeder Teil ist eine Tour mit eigenem Tourheft.",
+    "part": "Teil {{number}}",
+    "partLegs": "{{done}} von {{count}} Etappen geflogen",
+    "partGone": "seine Tour ist nicht mehr in der Bibliothek",
+    "partBooklet": "sein Tourheft",
+    "regionsTitle": "Regionen",
+    "region": "Region",
+    "sourcesVisits": "Besuche: das Logbuch, aufgezeichnete Flüge und die abgeschlossenen Etappen der Teile, Stand beim Drucken.",
+    "routesFlown": "Geflogene Routen",
+    "legendRoutes": "durchgezogene Linien: geflogene Routen, gestrichelt: noch nicht"
+  }
+}

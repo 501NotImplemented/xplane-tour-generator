@@ -28,6 +28,7 @@ import {
   type CatalogView,
   type Sight,
   type RouteStrip,
+  type SightDensity,
   type SourceSettings,
   type PathSettings,
   type CompanionStatus,
@@ -91,6 +92,7 @@ import {
   type Airline,
   type AirlineRoute,
   type AircraftClassId,
+  type FieldFood,
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
@@ -576,6 +578,27 @@ export const api = {
     return (await expectOk(response)).json() as Promise<Sight[]>;
   },
 
+  /** How many sights a leg shows. */
+  sightDensity: async (): Promise<SightDensity> =>
+    (
+      (await (await expectOk(await fetch(ApiPath.settingsSightDensity))).json()) as {
+        density: SightDensity;
+      }
+    ).density,
+
+  setSightDensity: async (density: SightDensity): Promise<SightDensity> =>
+    (
+      (await (
+        await expectOk(
+          await fetch(ApiPath.settingsSightDensity, {
+            method: 'PUT',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ density }),
+          }),
+        )
+      ).json()) as { density: SightDensity }
+    ).density,
+
   /** The ground under a leg (Open-Meteo); null: an airport is unknown or the leg too long. */
   legTerrain: async (from: string, to: string): Promise<RouteStrip | null> => {
     const response = await fetch(`${ApiPath.legTerrain}?${new URLSearchParams({ from, to })}`);
@@ -725,6 +748,25 @@ export const api = {
     readonly seed?: number | string;
     readonly plannedAt?: string;
   }): Promise<GeneratorResult> => send('POST', ApiPath.generatorSurprise, request),
+
+  /** Places to eat near fields, from OpenStreetMap; asked only when the pilot presses the button. */
+  fieldFood: async (
+    idents: readonly string[],
+    language: string,
+  ): Promise<{ readonly fields: readonly FieldFood[] }> =>
+    send('POST', ApiPath.fieldFood, { idents, language }),
+
+  /** The $100 hamburger: out to a nearby field and back, a field per candidate. */
+  hamburger: async (request: {
+    readonly departure: string;
+    readonly aircraftClass: string;
+    readonly allowClosed?: boolean;
+    readonly allowMilitary?: boolean;
+    readonly avoided?: readonly string[];
+    readonly preferred?: readonly string[];
+    readonly seed?: number | string;
+    readonly plannedAt?: string;
+  }): Promise<GeneratorResult> => send('POST', ApiPath.generatorHamburger, request),
 
   listTours: async (query: string, favorite: boolean): Promise<TourListing> => {
     const params = new URLSearchParams();
@@ -1062,6 +1104,9 @@ export const api = {
     send<CyclingTourPreview>('POST', ApiPath.cyclingPreview, request),
   createCyclingTour: async (request: CyclingTourRequest): Promise<Tour> =>
     (await send<{ tour: Tour }>('POST', ApiPath.cyclingTours, request)).tour,
+  /** One tour per race week, kept as a grand tour: its id. */
+  createCyclingWeeks: async (request: CyclingTourRequest): Promise<string> =>
+    (await send<{ grandTour: { id: string } }>('POST', ApiPath.cyclingWeeks, request)).grandTour.id,
   /** The pilot's tour awards, newest first. */
   awards: async (): Promise<TourAward[]> =>
     (
@@ -1186,4 +1231,11 @@ export interface CyclingTourPreview {
   }[];
   readonly skipped: readonly { readonly stage: number; readonly town: string }[];
   readonly circuits: readonly number[];
+  readonly highPasses: readonly {
+    readonly stage: number;
+    readonly name: string;
+    readonly elevationFeet: number;
+    readonly crossFeet: number;
+    readonly ceilingFeet: number;
+  }[];
 }

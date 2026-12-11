@@ -5,6 +5,7 @@ import {
   customsStopIndexes,
   CustomsStatus,
   inSchengen,
+  isAirportOfEntry,
   needsCustoms,
   withCustomsStops,
 } from '../customs';
@@ -109,5 +110,16 @@ describe('customsStopIndexes', () => {
   it('marks the stops that are there for customs', () => {
     expect(customsStopIndexes([krosno, rzeszow, lviv, smallField], at, data)).toEqual([1, 2]);
     expect(customsStopIndexes([rzeszow, lviv, smallField], at, data)).toEqual([1]);
+  });
+});
+
+describe('the shipped lists', () => {
+  it('cover a Channel crossing: the UK is outside Schengen, France inside', () => {
+    const at = new Date('2027-06-15T10:00:00Z');
+    expect(needsCustoms('GB', 'FR', at)).toBe(true);
+    expect(isAirportOfEntry('EGKA')).toBe(true);
+    expect(isAirportOfEntry('LFAT')).toBe(true);
+    // Isle of Man is a Crown Dependency, not the UK: left out of the UK's list.
+    expect(isAirportOfEntry('EGNS')).toBe(false);
   });
 });

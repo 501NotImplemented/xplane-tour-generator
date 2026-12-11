@@ -4,6 +4,75 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.8.0
+
+### Added
+
+- German interface (Deutsch): every text of the app, the booklet and the
+  companion, with German badge names; pick it in the language menu.
+- French, Spanish, Italian, Portuguese (Brazil), Polish and Czech
+  interfaces, complete like the German one.
+- $100 Hamburger: out to a nearby field for lunch and back the same day, a
+  few fields to pick from, each way within 100 NM. A button beside Surprise
+  Me, "$100 hamburger from here" on the map, and the MCP tool
+  `hundred_dollar_hamburger`.
+- The planner prefers routes past well-known sights ("Past well-known
+  sights", on by default): castles, lakes, mountains and the like known to
+  ten or more Wikipedias, from a set shipped with the app.
+- The booklet's route map shows each leg's sights and VFR reporting
+  points.
+- Mandatory waypoints from sights: "+ mandatory waypoint" beside a sight
+  of a saved tour's leg, or in the popup of its mark on the map; the
+  recorded flight must pass within 2 NM.
+- "Check the airspaces" under the planner's routes: restricted, danger
+  and prohibited areas each route's legs cross, by leg (needs the openAIP
+  key).
+- "Fly over" in the planner: places (airport codes, coordinates, or picked
+  on the map) that each become a mandatory waypoint of the leg passing
+  nearest, the leg as long as the way through them.
+- A logbook landing at a leg's alternate counts as a diversion, when the
+  tour gives diversions credit.
+- A leg's airspaces include those of a country it flies over between its
+  airports (Kraków → Budapest: Slovakia).
+- Grand tours clear customs at the border too: an airport of entry is put
+  in on each side of a border leg where a target is not one.
+- Clear customs at the border: airports of entry for the UK, Ireland,
+  France, Italy, Spain, Austria and the Czech Republic, each from its AIP
+  (Italy from the customs decree), with the source and date.
+- Where to eat at the hamburger's fields: restaurants and cafés within
+  2 km from OpenStreetMap, looked up only when asked ("Look for food at the
+  fields"; MCP `field_food`).
+- Fewer, Normal or More sights per leg, chosen beside a leg's sights and
+  kept for the booklet and the companion: a quota per 20 km of the leg
+  (4 to 12 at Normal, 2 to 6 at Fewer, 6 to 24 at More), and each 20 km
+  gets its best known sight first, so a quiet stretch shows something too.
+- IVAO flight plan for a tour leg: a link beside the leg's actions opens
+  IVAO's flight plan form filled in (rules, aircraft type, airports,
+  off-block time, speed, level, route, time en route, alternates,
+  remarks; a strip without an ICAO code as ZZZZ), which the pilot files
+  after signing in; MCP `ivao_flight_plan`. Not affiliated with IVAO.
+- A cycling race can be saved as one tour per race week (a rest day ends
+  a week), planned a week apart and kept together as a grand tour; MCP
+  `create_cycling_weeks`.
+- A cycling stage's briefing says where to look for its start and finish
+  towns: distance and direction from the leg's airports.
+- Cycling race tours flag a climb higher than the aircraft class goes
+  without oxygen (the pass plus 1,000 ft above 12,500 ft, 10,000 ft for
+  a microlight), in the preview and in the stage's booklet text.
+- Every badge has its own icon on its medal (the family still gives the
+  shape, the level the colour): in the Logbook, on certificates and on
+  each flight's badges.
+- Share the statistics and the passport as an image: hours set large,
+  six figures, the longest flight, the continents, the routes flown on a
+  map and the passport's stamps; save it as PNG or copy it.
+
+### Fixed
+
+- A generated loop no longer crosses itself: its stops are put in the
+  shorter order (2-opt) when every leg still fits the aircraft.
+- A tour's default name opens with a capital letter ("Loop from Innsbruck").
+- The grand tour's parts: "On the map" and "Open" stand apart.
+
 ## 0.7.0
 
 ### Added

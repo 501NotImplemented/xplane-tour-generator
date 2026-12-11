@@ -1,0 +1,121 @@
+{
+  "title": "Przewodnik po trasie",
+  "print": "Drukuj lub zapisz jako PDF",
+  "loading": "Przygotowywanie przewodnika…",
+  "notFound": "Tej trasy nie ma w bibliotece.",
+  "cover": {
+    "subtitle": "{{aircraft}} · pierwszy etap {{date}} UTC",
+    "version": "Wersja {{version}}",
+    "event": "Cel lotu",
+    "eventArrival": "lądowanie {{date}} UTC",
+    "eventProcedure": "procedura przylotu",
+    "eventPast": "trasa kończy się po wydarzeniu: jego szczegóły są nieaktualne",
+    "legs": "Etapy",
+    "distance": "Dystans, NM",
+    "time": "W powietrzu",
+    "days": "Dni",
+    "airports": "Lotniska",
+    "photo": "Zdjęcie: {{author}}, {{license}}, Wikimedia Commons",
+    "unknownAuthor": "autor nieznany"
+  },
+  "overview": {
+    "title": "Trasa",
+    "howTitle": "Jak korzystać z przewodnika",
+    "how": "Leć etapami po kolei. Karta każdego etapu podaje dane do planowania, opis lotniska docelowego i to, co utrudnia etap. Zaznaczaj listę kontrolną na bieżąco: wydrukowana ponownie po locie pokazuje etapy zarejestrowane przez aplikację."
+  },
+  "map": {
+    "title": "Trasa",
+    "caption": "Etapy ponumerowane w kolejności lotu.",
+    "marks": "Zielone trójkąty: miejsca warte uwagi; niebieskie kropki: punkty meldowania VFR (wypełnione: obowiązkowe)."
+  },
+  "table": {
+    "title": "Etapy",
+    "route": "Trasa",
+    "distance": "NM",
+    "courseTrue": "KR",
+    "courseMagnetic": "KM",
+    "variation": "Dekl.",
+    "time": "Czas",
+    "altitude": "Wys., ft",
+    "difficulty": "Trudn.",
+    "total": "Razem"
+  },
+  "leg": {
+    "title": "Etap {{number}}: {{from}} → {{to}}",
+    "figures": "{{distance, number}} NM · kurs {{course}}° M, rzeczywisty {{courseTrue}}°, deklinacja {{variation}} · {{duration}}",
+    "times": "{{depart}} – {{arrive}} UTC",
+    "altitude": "Sugerowana wysokość VFR {{feet, number}} ft",
+    "departure": "Odlot",
+    "destination": "Cel",
+    "difficulty": "Trudność {{value}} z 5",
+    "easy": "Nic na tym etapie nie zwiększa trudności."
+  },
+  "factor": {
+    "longLeg": "Długi etap dla tej klasy statku powietrznego: sprawdź paliwo i rezerwę.",
+    "noSuitableRunway": "Żaden pas startowy na lotnisku docelowym nie pasuje do tej klasy statku powietrznego.",
+    "shortRunway": "Krótki pas dla tej klasy: wykonaj ustabilizowane podejście i bądź gotów do odejścia na drugi krąg.",
+    "unpavedRunway": "Pas nieutwardzony: stosuj technikę dla miękkiej nawierzchni.",
+    "highField": "Lotnisko wysoko położone: wysokość gęstościowa wydłuża start i lądowanie.",
+    "noAlternate": "Brak lotniska zapasowego w pobliżu: zdecyduj wcześnie, czy kontynuować."
+  },
+  "aircraft": {
+    "title": "Statki powietrzne",
+    "intro": "Jak każda klasa statku powietrznego poradziłaby sobie na tej trasie. Czasy przy prędkości przelotowej klasy.",
+    "class": "Klasa",
+    "time": "W powietrzu",
+    "fit": "Dopasowanie",
+    "planned": "zaplanowano dla tej klasy",
+    "suits": "pasuje do trasy",
+    "legTooLong": "za długie etapy: {{list}}",
+    "legTooShort": "za krótkie dla niej etapy: {{list}}",
+    "noRunway": "brak użytecznego pasa startowego w {{list}}"
+  },
+  "checklist": {
+    "title": "Lista ukończenia",
+    "completed": "ukończony",
+    "diversion": "ukończony, lądowanie na zapasowym",
+    "failed": "nieukończony",
+    "notes": "Uwagi"
+  },
+  "sources": {
+    "title": "Ograniczenia i źródła",
+    "disclaimer": "Wyłącznie do symulacji lotu. Nie do rzeczywistej nawigacji: korzystaj z aktualnych map, NOTAM i informacji pogodowych.",
+    "airports": "Lotniska, pasy startowe i częstotliwości: X-Plane apt.dat i OurAirports ({{date}}).",
+    "magnetic": "Kursy magnetyczne: World Magnetic Model, w punkcie odlotu każdego etapu w dniu lotu.",
+    "times": "Czasy: czas blokowy przy prędkości przelotowej klasy ({{speed}} kt) z kołowaniem, wznoszeniem i kręgiem.",
+    "altitude": "Wysokości: reguła półkolowa powyżej obu lotnisk; teren między nimi nie jest sprawdzany.",
+    "difficulty": "Trudność: jeden punkt za każdy czynnik — długość etapu, długość i nawierzchnia pasa, wysokość lotniska, lotniska zapasowe.",
+    "map": "Mapa podkładowa: Natural Earth.",
+    "photo": "Zdjęcie na okładce: {{title}}, {{author}}, {{license}}, Wikimedia Commons, pobrano {{date}}.",
+    "wikipedia": "Opisy lotnisk i miejsc: Wikipedia, CC BY-SA 4.0.",
+    "sights": "Warte uwagi przy planowaniu trasy: Wikidata (CC0), w odległości do {{corridor}} NM od kursu.",
+    "reportingPoints": "Punkty meldowania VFR: openAIP (www.openaip.net), CC BY-NC 4.0; sprawdź w oficjalnym AIP.",
+    "airspaces": "Przestrzenie powietrzne: openAIP (www.openaip.net), CC BY-NC 4.0; sprawdź granice i czas aktywności w AIP i NOTAM.",
+    "made": "Utworzono przez {{application}} {{version}} dnia {{date}}.",
+    "terrain": "Teren wzdłuż każdego etapu: wysokości Open-Meteo (open-meteo.com), Copernicus DEM GLO-90, CC BY 4.0; około 90 m między punktami pomiaru, więc maszt lub wąski szczyt może zostać pominięty."
+  },
+  "grand": {
+    "title": "Przewodnik po wielkiej trasie",
+    "notFound": "Tej wielkiej trasy nie ma w bibliotece.",
+    "subtitle": "{{aircraft}} · od {{start}}",
+    "airports": "Lotniska",
+    "visited": "Odwiedzone",
+    "parts": "Części",
+    "mapCaption": "Każda część wzdłuż trasy, numer pośrodku; przystanki łączące pominięto.",
+    "legendVisited": "odwiedzone",
+    "legendPlanned": "w części, która jest w trakcie lotu",
+    "legendRemaining": "jeszcze do odwiedzenia",
+    "legendHome": "baza macierzysta",
+    "checklistTitle": "Części",
+    "checklistIntro": "Zaznacz część, gdy zostanie ukończona. Każda część jest trasą z własnym przewodnikiem.",
+    "part": "Część {{number}}",
+    "partLegs": "Ukończono {{done}} z {{count}} etapów",
+    "partGone": "jej trasy nie ma już w bibliotece",
+    "partBooklet": "jej przewodnik",
+    "regionsTitle": "Regiony",
+    "region": "Region",
+    "sourcesVisits": "Wizyty: dziennik lotów, zarejestrowane loty i ukończone etapy części, według stanu na dzień druku.",
+    "routesFlown": "Przelecane trasy",
+    "legendRoutes": "linie ciągłe: przelecane trasy, przerywane: jeszcze nie"
+  }
+}

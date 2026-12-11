@@ -42,6 +42,7 @@ import {
   TourFormat,
   mergeLogbooks,
   parseLnmPerf,
+  countriesOnTheWay,
 } from '@xtour/core';
 import {
   FlightLibrary,
@@ -66,6 +67,10 @@ import {
   folderSightStore,
   httpFetchWithKey,
   legSightsLookup,
+  fieldFoodLookup,
+  shippedSights,
+  folderFoodStore,
+  OverpassTimeoutMs,
   routeTerrainLookup,
   folderTerrainStore,
   reportingPointsLookup,
@@ -424,7 +429,10 @@ async function main(): Promise<void> {
     if (from === undefined || to === undefined) return {};
     const language = settings.ui.language;
     const ends = `${leg.from.ident}>${leg.to.ident}`;
-    const sights = companionSights(`${ends}:${language}`, () => legSights({ from, to }, language));
+    const density = settings.ui.sightDensity;
+    const sights = companionSights(`${ends}:${language}:${density}`, () =>
+      legSights({ from, to }, language, density),
+    );
     const strip = companionTerrain(ends, () =>
       legTerrain({
         from: { ident: from.ident, latitude: from.latitude, longitude: from.longitude },
@@ -552,6 +560,13 @@ async function main(): Promise<void> {
       await settingsStore.save(settings);
       tray.setLabels(trayLabels(locales, language));
     },
+    sightDensity: {
+      get: () => settings.ui.sightDensity,
+      set: async (sightDensity) => {
+        settings = { ...settings, ui: { ...settings.ui, sightDensity } };
+        await settingsStore.save(settings);
+      },
+    },
     openWindow: () => windows.openOrFocus(),
     xplaneStatus: () => xplane.status(),
     xplane: xplaneService,
@@ -565,6 +580,7 @@ async function main(): Promise<void> {
     awards: new AwardLibrary(directories.data),
     badges: new BadgeStore(directories.data),
     islands: () => areaOutlines.islands(),
+    sights: shippedSights([assets.areas]),
     aircraftProfiles: new AircraftProfileLibrary(
       directories.data,
       () => settings.paths.aircraftProfiles,
@@ -608,9 +624,13 @@ async function main(): Promise<void> {
       logger,
     }),
     metars,
+    fieldFood: fieldFoodLookup({
+      fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, OverpassTimeoutMs)),
+      store: folderFoodStore(path.join(directories.data, FileName.food)),
+    }),
     tafs: tafLookup(fetchJson),
     companion,
-    legSights,
+    legSights: (leg, language) => legSights(leg, language, settings.ui.sightDensity),
     legTerrain,
     legReportingPoints: reportingPointsLookup({
       apiKey: () => settings.sources.openAipApiKey,
@@ -623,6 +643,8 @@ async function main(): Promise<void> {
       fetchWithKey: httpFetchWithKey(WikimediaUserAgent),
       store: folderAirspaceStore(path.join(directories.data, FileName.airspaces)),
       now: () => new Date(),
+      countriesOnTheWay: async (from, to) =>
+        countriesOnTheWay(from, to, await areaOutlines.countries()),
     }),
     catalogs: {
       settings: () => ({ urls: settings.catalogs.urls }),

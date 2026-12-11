@@ -35,6 +35,9 @@ import {
   warningText,
   withAircraftClass,
   withRequest,
+  mustPassLine,
+  mustPassOf,
+  withPickedPoint,
 } from '../generator-form';
 
 const t = ((key: string, values?: Record<string, unknown>) =>
@@ -83,11 +86,14 @@ describe('generator form', () => {
       allowClosed: false,
       allowMilitary: false,
       clearCustoms: true,
+      preferSights: true,
     });
   });
 
   it('clears customs by default and keeps the choice of a request that has none', () => {
     expect(DefaultGeneratorForm.clearCustoms).toBe(true);
+    expect(DefaultGeneratorForm.preferSights).toBe(true);
+    expect(toRequestBody(DefaultGeneratorForm, null).preferSights).toBe(true);
     const off = { ...DefaultGeneratorForm, clearCustoms: false };
     expect(toRequestBody(off, null).clearCustoms).toBe(false);
     const body: Record<string, unknown> = { ...toRequestBody(off, null) };
@@ -97,6 +103,15 @@ describe('generator form', () => {
     expect(withRequest(DefaultGeneratorForm, request).clearCustoms).toBe(true);
     expect(withRequest(off, request).clearCustoms).toBe(false);
     expect(withRequest(off, { ...request, clearCustoms: true }).clearCustoms).toBe(true);
+    // A request from before the option was scored without sights.
+    const older: Record<string, unknown> = { ...request };
+    delete older.preferSights;
+    expect(
+      withRequest(DefaultGeneratorForm, older as unknown as GeneratorRequest).preferSights,
+    ).toBe(false);
+    expect(withRequest(DefaultGeneratorForm, { ...request, preferSights: true }).preferSights).toBe(
+      true,
+    );
   });
 
   it('sends the destination, the departure country and the seed when asked', () => {
@@ -212,12 +227,40 @@ describe('saving a candidate', () => {
     ({ airports, legs: [], totalNm: 0, flightMinutes: 0, days: 1 }) as unknown as RouteCandidate;
 
   it('names a loop by its country and departure, not by idents', () => {
-    const loop = route([egelsbach, airport('EDFM', 'Mannheim City', 'DE'), egelsbach]);
+    const loop = route([
+      egelsbach,
+      airport('EDFM', 'Mannheim City', 'DE'),
+      airport('EDFZ', 'Mainz-Finthen', 'DE'),
+      egelsbach,
+    ]);
     const name = defaultTourName(loop, RouteTopology.radialLoop, t, 'en');
-    expect(name).toMatch(new RegExp(`^${CommonKey.generatorNameInCountry} `));
+    expect(name).toMatch(new RegExp(`^${CommonKey.generatorNameInCountry} `, 'i'));
     expect(name).toContain('"countries":"Germany"');
     expect(name).toContain(CommonKey.generatorNameLoop);
     expect(name).not.toContain('EDFM');
+  });
+
+  it('names an out-and-back by the field it goes to: a $100 hamburger', () => {
+    const home = airport('X1', 'Home', null);
+    const lunch = route([home, airport('X2', 'Mannheim City', null), home]);
+    const words = ((key: string, values?: { name?: string }) =>
+      key === CommonKey.generatorNameHamburger
+        ? `$100 hamburger at ${values?.name}`
+        : key) as unknown as typeof t;
+    expect(defaultTourName(lunch, RouteTopology.radialLoop, words, 'en')).toBe(
+      '$100 hamburger at Mannheim City',
+    );
+  });
+
+  it('opens a name with a capital letter', () => {
+    const loop = route([airport('X1', 'Innsbruck', null), airport('X2', 'Two', null)]);
+    const words = ((key: string, values?: { name?: string }) =>
+      key === CommonKey.generatorNameLoop
+        ? `loop from ${values?.name}`
+        : key) as unknown as typeof t;
+    expect(defaultTourName(loop, RouteTopology.radialLoop, words, 'en')).toBe(
+      'Loop from Innsbruck',
+    );
   });
 
   it('names a route across countries, and one without countries by its ends', () => {
@@ -226,8 +269,9 @@ describe('saving a candidate', () => {
       '"countries":"Germany and France"',
     );
     const unknown = route([airport('X1', 'One', null), airport('X2', 'Two', null)]);
+    const key = CommonKey.generatorNamePointToPoint as string;
     expect(defaultTourName(unknown, RouteTopology.pointToPoint, t, 'en')).toBe(
-      `${CommonKey.generatorNamePointToPoint} {"from":"One","to":"Two"}`,
+      `${key.charAt(0).toUpperCase()}${key.slice(1)} {"from":"One","to":"Two"}`,
     );
   });
 
@@ -368,5 +412,35 @@ describe('leg warnings', () => {
     );
     expect([...notes.keys()]).toEqual([1]);
     expect(notes.get(1)?.map((note) => note.problem)).toEqual([false, true]);
+  });
+});
+
+describe('places to fly over', () => {
+  const place = { name: 'Castle', latitude: 49.96123, longitude: 24.8912, radiusNm: null };
+
+  it('adds a place picked on the map as a line', () => {
+    const once = withPickedPoint(DefaultGeneratorForm, place);
+    expect(once.mustPass).toBe('49.9612 24.8912');
+    expect(withPickedPoint(once, { ...place, radiusNm: 1 }).mustPass).toBe(
+      '49.9612 24.8912\n49.9612 24.8912 1',
+    );
+  });
+
+  it('sends the places looked up, and nothing without any', () => {
+    expect(toRequestBody(DefaultGeneratorForm, null).mustPass).toBeUndefined();
+    const places = mustPassOf([
+      { ident: null, name: 'Castle', latitude: 49.96, longitude: 24.89, radiusNm: 2 },
+      {
+        ident: 'EDLB',
+        name: 'Borkenberge',
+        latitude: 51.78,
+        longitude: 7.29,
+        radiusNm: null,
+        action: 'touch-and-go',
+      },
+    ]);
+    expect(places).toEqual([{ name: 'Castle', latitude: 49.96, longitude: 24.89, radiusNm: 2 }]);
+    expect(toRequestBody(DefaultGeneratorForm, null, [], [], places).mustPass).toEqual(places);
+    expect(mustPassLine({ latitude: 50, longitude: 30 })).toBe('50.0000 30.0000');
   });
 });

@@ -24,9 +24,12 @@ function previewRoute(preview: CyclingTourPreview): DrawnRoute {
 export function CyclingRaceCard({
   onShow,
   onSaved,
+  onSavedWeeks,
 }: {
   readonly onShow: (route: DrawnRoute | undefined) => void;
   readonly onSaved: (tourId: string) => void;
+  /** Saved one tour per race week: the grand tour that keeps them. */
+  readonly onSavedWeeks: (grandTourId: string) => void;
 }) {
   const { t, i18n } = useTranslation();
   const [editions, setEditions] = useState<readonly CyclingEditionSummary[]>();
@@ -35,6 +38,7 @@ export function CyclingRaceCard({
   const [skippedStages, setSkippedStages] = useState<ReadonlySet<number>>(new Set());
   const [preview, setPreview] = useState<CyclingTourPreview>();
   const [name, setName] = useState('');
+  const [byWeek, setByWeek] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
 
@@ -94,6 +98,8 @@ export function CyclingRaceCard({
     setSkippedStages(new Set());
   }, [edition]);
 
+  // Rest days cut the race into weeks; without them there is one part.
+  const hasWeeks = (edition?.restDays.length ?? 0) > 0;
   const day = (value: string) =>
     new Date(`${value}T12:00:00Z`).toLocaleDateString(i18n.language, {
       day: 'numeric',
@@ -104,8 +110,9 @@ export function CyclingRaceCard({
     setBusy(true);
     setError(undefined);
     try {
-      const tour = await api.createCyclingTour({ ...request, name: name.trim() });
-      onSaved(tour.id);
+      const chosen = { ...request, name: name.trim() };
+      if (byWeek && hasWeeks) onSavedWeeks(await api.createCyclingWeeks(chosen));
+      else onSaved((await api.createCyclingTour(chosen)).id);
     } catch (failure) {
       setError(errorText(failure, t));
     } finally {
@@ -221,6 +228,27 @@ export function CyclingRaceCard({
                 })}
               </p>
             )}
+            {preview.highPasses.length > 0 && (
+              <div className="warning small" role="note">
+                <p>
+                  {t(CommonKey.cyclingHighPasses, {
+                    ceiling: preview.highPasses[0]?.ceilingFeet ?? 0,
+                  })}
+                </p>
+                <ul>
+                  {preview.highPasses.map((pass) => (
+                    <li key={`${pass.stage}-${pass.name}`}>
+                      {t(CommonKey.cyclingHighPass, {
+                        stage: pass.stage,
+                        name: pass.name,
+                        elevation: pass.elevationFeet,
+                        cross: pass.crossFeet,
+                      })}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
             <ol className="cycling-legs small">
               {preview.legs.map((leg, index) => (
                 <li key={index} className={leg.stage === null ? 'muted' : undefined}>
@@ -235,6 +263,16 @@ export function CyclingRaceCard({
               <span>{t(CommonKey.cyclingName)}</span>
               <input value={name} onChange={(event) => setName(event.target.value)} required />
             </label>
+            {hasWeeks && (
+              <label className="check">
+                <input
+                  type="checkbox"
+                  checked={byWeek}
+                  onChange={(event) => setByWeek(event.target.checked)}
+                />
+                <span>{t(CommonKey.cyclingByWeek)}</span>
+              </label>
+            )}
             <button type="submit" disabled={busy || preview.legs.length === 0}>
               {t(CommonKey.cyclingSave)}
             </button>

@@ -1,10 +1,21 @@
 /**
  * The route drawn over the Natural Earth layers, for the booklet's printed
- * pages: numbered legs, the airports and their codes.
+ * pages: numbered legs, the airports and their codes; with `marks`, each
+ * leg's sights (green triangles) and VFR reporting points (blue dots,
+ * filled when compulsory).
  */
 import { useEffect, useMemo, useState } from 'react';
 import { BaseMapUrl } from '../map/map.constants';
-import { pathData, project, viewAround, type MapGeometry, type MapPoint } from './booklet-map';
+import {
+  mapMarks,
+  MaxNamedSights,
+  pathData,
+  project,
+  viewAround,
+  type MapGeometry,
+  type MapMark,
+  type MapPoint,
+} from './booklet-map';
 
 interface Layers {
   readonly land: string;
@@ -47,6 +58,11 @@ const CompactStopRadius = 3.5;
 const NumberRadius = 12;
 const LabelOffset = 11;
 const Half = 2;
+const SightSize = 6;
+const PointRadius = 4;
+const MarkLabelOffset = 8;
+/** Long Wikidata names are cut on the map; the leg card has them whole. */
+const MaxMarkLabel = 24;
 
 export function RouteMapSvg({
   stops,
@@ -54,6 +70,7 @@ export function RouteMapSvg({
   onReady,
   compact = false,
   legNumbers,
+  marks,
 }: {
   stops: readonly MapStop[];
   /** `done`: an airline route flown (solid); false: not yet (dashed); absent: a leg. */
@@ -64,6 +81,11 @@ export function RouteMapSvg({
   legNumbers?: readonly (number | null)[];
   /** Called once the base map is drawn (or could not be loaded). */
   onReady?: () => void;
+  /** Per leg, in order: its sights and reporting points (null or undefined: none). */
+  marks?: {
+    readonly sights: readonly (readonly MapMark[] | null | undefined)[];
+    readonly points: readonly (readonly MapMark[] | null | undefined)[];
+  };
 }) {
   const [layers, setLayers] = useState<Layers>();
   const view = useMemo(() => viewAround(stops, Width, Height), [stops]);
@@ -97,6 +119,8 @@ export function RouteMapSvg({
   const unique = stops.filter(
     (stop, index) => stops.findIndex((other) => other.ident === stop.ident) === index,
   );
+  const shown = marks === undefined ? [] : mapMarks(view, marks.sights, marks.points);
+  const nameSights = shown.filter((mark) => mark.kind === 'sight').length <= MaxNamedSights;
   const ends = legs.flatMap((leg, index) => {
     const from = at(leg.from);
     const to = at(leg.to);
@@ -125,6 +149,36 @@ export function RouteMapSvg({
           y2={to[1]}
         />
       ))}
+      {shown.map((mark, index) => {
+        const [x, y] = project(view, mark.longitude, mark.latitude);
+        return mark.kind === 'sight' ? (
+          <g key={`s${index}`}>
+            <polygon
+              className="sight-mark"
+              points={`${x},${y - SightSize} ${x + SightSize},${y + SightSize} ${x - SightSize},${y + SightSize}`}
+            >
+              <title>{mark.name}</title>
+            </polygon>
+            {nameSights && (
+              <text className="mark-label" x={x + MarkLabelOffset} y={y + SightSize / Half}>
+                {mark.name.length > MaxMarkLabel
+                  ? `${mark.name.slice(0, MaxMarkLabel - 1)}…`
+                  : mark.name}
+              </text>
+            )}
+          </g>
+        ) : (
+          <circle
+            key={`p${index}`}
+            className={mark.compulsory === true ? 'point-mark compulsory' : 'point-mark'}
+            cx={x}
+            cy={y}
+            r={PointRadius}
+          >
+            <title>{mark.name}</title>
+          </circle>
+        );
+      })}
       {unique.map((stop) => {
         const [x, y] = project(view, stop.longitude, stop.latitude);
         return (

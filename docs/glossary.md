@@ -8,7 +8,7 @@ aviation terms (2009).
 | ------------------- | --------------------------------- | ------------------------------------------------- |
 | Tour                | Тур                               | The whole multi-leg journey                       |
 | Leg                 | Етап                              | One unit of a tour, from one airport to the next  |
-| Flight plan         | План польоту                      | The plan of one leg, loaded into the FMS/GPS      |
+| Flight plan         | Політний план                     | The plan of one leg, loaded into the FMS/GPS      |
 | Fly this leg        | Летіти цей етап                   | Starts the leg in X-Plane                         |
 | Airport (generic)   | Аеродром                          | Any place to land; "аеропорт" only for large ones |
 | Alternate           | Запасний аеродром                 | Diversion airport of a leg                        |

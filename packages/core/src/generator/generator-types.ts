@@ -4,6 +4,8 @@
  * and writes candidates: routes with their legs, alternates, warnings and a
  * score that shows its parts.
  */
+import type { MustPassPoint } from './must-pass';
+import type { TourWaypoint } from '../tour/tour-types';
 import type { LnmRunwayType } from '../aircraft/runway-need';
 import type { TourEvent } from '../event/event';
 import type {
@@ -115,6 +117,17 @@ export interface GeneratorRequest {
   readonly clearCustoms?: boolean;
   /** The user's weights of the score's parts; absent: balanced. */
   readonly scoreWeights?: ScoreWeights;
+  /**
+   * Prefer routes past well-known sights: the score's sights part counts
+   * (the shipped set, sight-index.ts).
+   */
+  readonly preferSights?: boolean;
+  /**
+   * Places to fly over: each becomes a waypoint of the leg it bends least
+   * (must-pass.ts). Routes whose bent legs stay within the longest leg
+   * are kept when there are any.
+   */
+  readonly mustPass?: readonly MustPassPoint[];
   readonly candidates?: number;
   readonly seed: number;
   /** Planned departure of the first leg, ISO 8601 UTC: daylight and magnetic variation. */
@@ -213,6 +226,11 @@ export interface ScoreBreakdown {
   readonly spread: number;
   /** Share of legs in civil daylight (always full for IFR classes). */
   readonly daylight: number;
+  /**
+   * Places worth seeing along the legs (preferSights); absent when not
+   * scored: not asked for, or no leg short enough to look.
+   */
+  readonly sights?: number;
   /** Weighted mean of the parts, 0–100. */
   readonly total: number;
 }
@@ -228,6 +246,8 @@ export interface RouteCandidate {
   readonly days: number;
   readonly score: ScoreBreakdown;
   readonly warnings: readonly RouteWarning[];
+  /** Per leg: the places the request asks to fly over (must-pass.ts). */
+  readonly waypoints?: readonly (readonly TourWaypoint[])[];
 }
 
 export interface GeneratorResult {

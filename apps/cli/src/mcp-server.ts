@@ -37,6 +37,7 @@ import {
   PreviewSeriesInput,
   SeriesIdInput,
   ImportLnmplnInput,
+  LegInput,
   ImportPlanFolderInput,
   PlanIfrRoutesInput,
   CyclingTourInput,
@@ -49,6 +50,8 @@ import {
   SaveTourInput,
   SearchAirportsInput,
   SurpriseInput,
+  HamburgerInput,
+  FieldFoodInput,
   TourIdInput,
   UpdateTourInput,
   type GenerateCandidatesResult,
@@ -65,6 +68,8 @@ import {
 import {
   Application,
   customsCoverage,
+  ivaoFlightPlan,
+  ivaoFlightPlanLink,
   PlanFileMaxBytes,
   planFileText,
   TourLimit,
@@ -169,6 +174,38 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: reading,
     },
     (input) => answer(() => slim(api.surprise(input))),
+  );
+
+  server.registerTool(
+    ToolName.hundredDollarHamburger,
+    {
+      title: '$100 hamburger',
+      description:
+        'Out to a nearby field for lunch and back the same day: from the home airport, ' +
+        'candidates of two legs, each to another field, each way within the reach of the ' +
+        '"$100 Hamburger" badge (100 NM, less for a class with shorter legs). Returns the ' +
+        'candidates as generate_candidates does; the returned request is what save_tour takes.' +
+        ' Example: {"departure":"UKLL","aircraftClass":"light-piston"}.',
+      inputSchema: HamburgerInput,
+      annotations: reading,
+    },
+    (input) => answer(() => slim(api.hamburger(input))),
+  );
+
+  server.registerTool(
+    ToolName.fieldFood,
+    {
+      title: 'Places to eat at a field',
+      description:
+        'Named restaurants, cafés, fast food, pubs and beer gardens within 2 km of each field, ' +
+        'nearest first, from OpenStreetMap (ODbL) through the Overpass API; onField means within ' +
+        '600 m. Only what OpenStreetMap knows: no opening hours are checked, say so. Asked ' +
+        'one field at a time (Overpass can take 30 s a field). Use it on the turn fields of ' +
+        'hundred_dollar_hamburger. Example: {"idents":["EDFE","EDFZ"],"language":"de"}.',
+      inputSchema: FieldFoodInput,
+      annotations: { ...reading, openWorldHint: true },
+    },
+    (input) => answerLater(() => api.fieldFood(input)),
   );
 
   server.registerTool(
@@ -496,6 +533,20 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         const { tour } = await api.createCyclingTour(input);
         return brief(tour);
       }),
+  );
+
+  server.registerTool(
+    ToolName.createCyclingWeeks,
+    {
+      title: 'Make a cycling race tour by week',
+      description:
+        'As create_cycling_tour, but one tour per race week (a rest day ends a week, a ' +
+        'transfer goes with the stage it leads to), each planned a week after the one ' +
+        'before, kept together as a grand tour of those tours. Returns the grand tour.',
+      inputSchema: CyclingTourInput,
+      annotations: writing,
+    },
+    (input) => answerLater(async () => api.createCyclingWeeks(input)),
   );
 
   server.registerTool(
@@ -1121,6 +1172,28 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: { ...writing, idempotentHint: true },
     },
     (input) => answerLater(async () => brief((await api.clearIfrRoutes(input)).tour)),
+  );
+
+  server.registerTool(
+    ToolName.ivaoFlightPlan,
+    {
+      title: 'IVAO flight plan of a leg',
+      description:
+        'A tour leg (0-based) as a flight plan for the IVAO network: the fields the tour knows ' +
+        '(rules, aircraft type from the Little Navmap profile, airports, off-block time, ' +
+        'speed, level, route, time en route, alternates, remarks) and a link that opens ' +
+        "IVAO's flight plan form filled in. The pilot signs in there, adds equipment, " +
+        'endurance and persons on board, and files it; nothing is filed here.',
+      inputSchema: LegInput,
+      annotations: reading,
+    },
+    (input) =>
+      answerLater(async () => {
+        const { tour } = await api.getTour({ id: input.id });
+        const plan = ivaoFlightPlan(tour, input.leg);
+        if (plan === undefined) throw new Error(`The tour has no leg ${input.leg + 1}.`);
+        return { plan, link: ivaoFlightPlanLink(plan) };
+      }),
   );
 
   server.registerTool(

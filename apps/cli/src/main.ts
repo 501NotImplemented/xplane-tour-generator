@@ -31,6 +31,10 @@ import {
   httpFetchJson,
   tafLookup,
   metarLookup,
+  fieldFoodLookup,
+  shippedSights,
+  folderFoodStore,
+  OverpassTimeoutMs,
   WikimediaUserAgent,
   TourApi,
   TourLibrary,
@@ -224,6 +228,10 @@ async function main(): Promise<number> {
     }),
     tafs: tafLookup(httpFetchJson()),
     metars: metarLookup(httpFetchJson()),
+    fieldFood: fieldFoodLookup({
+      fetchJson: httpFetchJson(WikimediaUserAgent, OverpassTimeoutMs),
+      store: folderFoodStore(path.join(directories.data, 'food')),
+    }),
     pilotStatistics: async () =>
       pilotStatistics((await logbook.read()).entries, await flights.list(HistoryFlights), (ident) =>
         airports.airport(ident),
@@ -236,6 +244,10 @@ async function main(): Promise<number> {
       record: (id) => flights.get(id),
     }),
     islands: () => readIslands(directories.data),
+    sights: shippedSights([
+      path.join(directories.data, 'app', Application.version, 'areas'),
+      path.resolve(import.meta.dirname, '..', '..', '..', 'data', 'areas'),
+    ]),
     pilotHistory: async () => {
       const entries = (await logbook.read()).entries;
       const recorded = await flights.list(HistoryFlights);

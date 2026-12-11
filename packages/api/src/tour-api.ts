@@ -30,6 +30,11 @@ import {
   CyclingEditions,
   CyclingRaceNames,
   planCyclingEdition,
+  raceWeeks,
+  townFromAirport,
+  type CyclingPlace,
+  type CyclingLeg,
+  type HighPass,
   stageTitle,
   type CyclingEdition,
   type CyclingPlan,
@@ -59,6 +64,7 @@ import {
   applyEdits,
   buildRoute,
   type GeoPoint,
+  type FieldFood,
   canBeAlternate,
   catalogPackagePath,
   checkTour,
@@ -104,6 +110,7 @@ import {
   type FlightSummary,
   seedFromText,
   surpriseRoutes,
+  hamburgerRequest,
   type SurpriseRequest,
   type ScoreWeights,
   planWaypoints,
@@ -124,6 +131,7 @@ import {
   type GeneratorAirport,
   type GeneratorResult,
   type Tour,
+  type TourStop,
   type TourWaypoint,
   type TourPicture,
   type TourProvenance,
@@ -198,6 +206,7 @@ import {
   type Timetable,
   type TimetableFinding,
   type TimetableLine,
+  type SightIndex,
 } from '@xtour/core';
 import type { AirportSource } from './airport-source';
 import type { AircraftProfileLibrary } from './aircraft-profile-library';
@@ -235,6 +244,8 @@ import {
   type CheckWeatherInput,
   type SaveFerryInput,
   type SurpriseInput,
+  type HamburgerInput,
+  type FieldFoodInput,
   type ImportLnmplnInput,
   type LegInput,
   type ListToursInput,
@@ -285,6 +296,8 @@ import type { PicturePlace } from './wikimedia-picture';
 
 /** Decimals of a position in messages: about 10 m. */
 const PositionDecimals = 4;
+/** A race week's part starts a week after the one before. */
+const WeekMs = 604_800_000;
 
 export const ApiErrorCode = {
   notFound: 'not-found',
@@ -335,6 +348,11 @@ export class ApiError extends Error {
 
 export interface TourApiOptions {
   readonly airports: AirportSource;
+  /**
+   * The shipped well-known sights (data/areas/sights.json.gz), for requests
+   * that prefer routes past sights; absent: such requests score without them.
+   */
+  readonly sights?: () => SightIndex | undefined;
   /** Absent: the tour operations are not offered (for example in read-only use). */
   readonly tours?: TourLibrary;
   /** X-Plane's `Output/FMS plans` folder, when X-Plane is known. */
@@ -369,6 +387,11 @@ export interface TourApiOptions {
   readonly timetables?: TimetableLibrary;
   /** TAFs for airports (aviationweather.gov); absent: no weather check. */
   readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
+  /** Places to eat near a field (OpenStreetMap via Overpass, on request); absent: not offered. */
+  readonly fieldFood?: (
+    field: GeoPoint & { readonly ident: string },
+    language: string,
+  ) => Promise<FieldFood>;
   /** The latest METARs (online, asked only on request): IFR runways by the wind. */
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
   /** The pilot's statistics from the logbook and the recorder; absent: not offered. */
@@ -598,10 +621,16 @@ export interface CyclingTourPreview extends WithProvenance {
   }[];
   readonly skipped: CyclingPlan['skipped'];
   readonly circuits: readonly number[];
+  /** Climbs higher than the aircraft class goes, with the clearance. */
+  readonly highPasses: CyclingPlan['highPasses'];
 }
 
 /** A stage's briefing: the stage, its kind and length, the climbs to pass. */
-function stageBriefing(stage: CyclingStage): string {
+function stageBriefing(
+  stage: CyclingStage,
+  high: readonly HighPass[] = [],
+  airports?: { readonly from: TourStop; readonly to: TourStop },
+): string {
   const facts = [stage.kind, stage.km === null ? null : `${stage.km} km`].filter(
     (fact) => fact !== null,
   );
@@ -613,6 +642,29 @@ function stageBriefing(stage: CyclingStage): string {
       ...stage.climbs.map(
         (climb) =>
           `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${climb.category === 'summit' ? ' (summit finish)' : climb.category === null ? '' : ` (category ${climb.category})`}`,
+      ),
+    );
+  }
+  if (airports !== undefined) {
+    const where = (role: string, town: CyclingPlace, airport: TourStop) => {
+      const seen = townFromAirport(town, airport);
+      return seen.distanceNm === 0
+        ? `- ${role} ${seen.town}: at ${airport.ident}`
+        : `- ${role} ${seen.town}: ${seen.distanceNm} NM ${seen.compass.toUpperCase()} of ${airport.ident}`;
+    };
+    lines.push(
+      '',
+      'Towns to look for:',
+      where('Start', stage.start, airports.from),
+      where('Finish', stage.finish, airports.to),
+    );
+  }
+  if (high.length > 0) {
+    lines.push(
+      '',
+      ...high.map(
+        (pass) =>
+          `Warning: ${pass.name} is crossed at ${pass.crossFeet} ft or more, higher than ${pass.ceilingFeet} ft for this aircraft class without oxygen; fly round it or choose another class.`,
       ),
     );
   }
@@ -770,6 +822,34 @@ export class TourApi {
         plannedAt: new Date(plannedAt ?? this.now()).toISOString(),
       },
       this.routePool(given.aircraftClass, [given.departure]),
+      this.options.sights?.(),
+    );
+    return { ...result, provenance: this.calculated() };
+  }
+
+  /**
+   * The $100 hamburger: from the home airport out to a nearby field and
+   * back, each way within the badge's reach; every candidate is another field.
+   */
+  hamburger(input: HamburgerInput): GenerateCandidatesResult {
+    const { seed, plannedAt, ...given } = input;
+    const drawn =
+      seed === undefined
+        ? (this.options.drawSeed ?? (() => Math.floor(Math.random() * ApiLimit.seedRange)))()
+        : typeof seed === 'string'
+          ? seedFromText(seed)
+          : seed;
+    const request = hamburgerRequest({
+      ...Object.fromEntries(Object.entries(given).filter(([, value]) => value !== undefined)),
+      departure: given.departure,
+      aircraftClass: given.aircraftClass,
+      seed: drawn,
+      plannedAt: new Date(plannedAt ?? this.now()).toISOString(),
+    });
+    const result = generateRoutes(
+      request,
+      this.routePool(request.aircraftClass, [request.departure]),
+      this.options.sights?.(),
     );
     return { ...result, provenance: this.calculated() };
   }
@@ -783,14 +863,14 @@ export class TourApi {
     }
     let request = toGeneratorRequest(this.withScoreWeights(input), this.options.drawSeed, this.now);
     const pool = this.routePool(request.aircraftClass, [request.departure]);
-    let result = generateRoutes(request, pool);
+    let result = generateRoutes(request, pool, this.options.sights?.());
     const { event } = request;
     if (event !== undefined && input.plannedAt === undefined) {
       // Plan to land the day before the event opens: start that morning,
       // then move the whole tour back by the days its legs take.
       const dayBefore = shiftDays(`${event.startDate}T${EventDepartureTime}`, -1);
       request = { ...request, plannedAt: dayBefore };
-      result = generateRoutes(request, pool);
+      result = generateRoutes(request, pool, this.options.sights?.());
       const late = Math.max(
         0,
         ...result.candidates.map((candidate) =>
@@ -799,7 +879,7 @@ export class TourApi {
       );
       if (late > 0) {
         request = { ...request, plannedAt: shiftDays(dayBefore, -late) };
-        result = generateRoutes(request, pool);
+        result = generateRoutes(request, pool, this.options.sights?.());
       }
     }
     return { ...result, provenance: this.calculated() };
@@ -1001,6 +1081,33 @@ export class TourApi {
   }
 
   /**
+   * Places to eat near each field, from OpenStreetMap: named restaurants,
+   * cafés and the like within 2 km, nearest first. One field at a time,
+   * as Overpass asks of its users; a field unknown here is left out.
+   */
+  async fieldFood(
+    input: FieldFoodInput,
+  ): Promise<{ readonly fields: readonly FieldFood[] } & WithProvenance> {
+    if (this.options.fieldFood === undefined) {
+      throw new ApiError(ApiErrorCode.noTourStore, 'Looking for food is not available here.');
+    }
+    const fields: FieldFood[] = [];
+    for (const ident of [...new Set(input.idents.map((given) => given.toUpperCase()))]) {
+      const airport = this.options.airports.airport(ident);
+      if (airport === undefined) continue;
+      fields.push(await this.options.fieldFood(airport, input.language ?? 'en'));
+    }
+    return {
+      fields,
+      provenance: {
+        kind: ProvenanceKind.sourced,
+        sources: ['© OpenStreetMap contributors (ODbL), via the Overpass API'],
+        at: this.now().toISOString(),
+      },
+    };
+  }
+
+  /**
    * Each leg's departure and arrival against the TAFs at the planned times,
    * VFR or IFR minima (the weather check of route candidates).
    */
@@ -1078,12 +1185,15 @@ export class TourApi {
     const poolOf = (each: GeneratorRequest) =>
       this.routePool(each.aircraftClass, [each.departure, each.destination]);
     const pool = poolOf(request);
-    const result = generateRoutes(request, pool);
+    const result = generateRoutes(request, pool, this.options.sights?.());
     const context = generatorContext(result.request, pool);
     if (context === undefined || result.candidates.length === 0) {
       throw new ApiError(ApiErrorCode.noSuchCandidate, 'The request gives no candidates.');
     }
-    const runs = [result, ...others.map((other) => generateRoutes(other, poolOf(other)))];
+    const runs = [
+      result,
+      ...others.map((other) => generateRoutes(other, poolOf(other), this.options.sights?.())),
+    ];
     let route;
     try {
       route = hybridAirports(
@@ -1201,6 +1311,7 @@ export class TourApi {
     const result = generateRoutes(
       request,
       this.routePool(request.aircraftClass, [request.departure]),
+      this.options.sights?.(),
     );
     const candidate = result.candidates[input.rank - 1];
     if (candidate === undefined) {
@@ -1996,6 +2107,7 @@ export class TourApi {
       }),
       skipped: plan.skipped,
       circuits: plan.circuits,
+      highPasses: plan.highPasses,
       provenance: this.calculated(),
     };
   }
@@ -2003,16 +2115,69 @@ export class TourApi {
   /** A tour of a race edition's stages, saved to the library. */
   async createCyclingTour(input: CyclingTourInput): Promise<TourResult> {
     const { edition, plan } = this.cyclingPlan(input);
-    if (plan.legs.length === 0) {
-      throw new ApiError(
-        ApiErrorCode.badEdit,
-        'No stage has an airport for this aircraft near its start and finish.',
+    const tour = await this.saveCyclingLegs(
+      input,
+      edition,
+      plan,
+      plan.legs,
+      undefined,
+      input.plannedAt ?? this.now().toISOString(),
+    );
+    return { tour: (await this.library().get(tour.id)) ?? tour };
+  }
+
+  /**
+   * A race edition flown in parts, one tour per race week (a rest day ends
+   * a week), kept together as a grand tour of those tours.
+   */
+  async createCyclingWeeks(input: CyclingTourInput): Promise<GrandTourView> {
+    const { edition, plan } = this.cyclingPlan(input);
+    const weeks = raceWeeks(plan, edition);
+    if (weeks.length === 0) this.noCyclingLegs();
+    const raceName = cleanText(input.name ?? `${CyclingRaceNames[edition.race]} ${edition.year}`);
+    const start = Date.parse(input.plannedAt ?? this.now().toISOString());
+    const tourIds: string[] = [];
+    for (const [index, legs] of weeks.entries()) {
+      const tour = await this.saveCyclingLegs(
+        input,
+        edition,
+        plan,
+        legs,
+        `${raceName}, week ${index + 1}`,
+        new Date(start + index * WeekMs).toISOString(),
       );
+      tourIds.push(tour.id);
     }
+    const source = edition.sources[0];
+    return this.createAuthoredGrandTour({
+      name: raceName,
+      tourIds,
+      source: source?.name ?? raceName,
+      ...(source === undefined ? {} : { url: source.url }),
+    });
+  }
+
+  private noCyclingLegs(): never {
+    throw new ApiError(
+      ApiErrorCode.badEdit,
+      'No stage has an airport for this aircraft near its start and finish.',
+    );
+  }
+
+  /** Some legs of a planned edition as one tour of the library. */
+  private async saveCyclingLegs(
+    input: CyclingTourInput,
+    edition: CyclingEdition,
+    plan: CyclingPlan,
+    legs: readonly CyclingLeg[],
+    name: string | undefined,
+    plannedAt: string,
+  ): Promise<Tour> {
+    if (legs.length === 0) this.noCyclingLegs();
     const aircraft = AircraftClasses[input.aircraftClass];
     const raceName = `${CyclingRaceNames[edition.race]} ${edition.year}`;
     const stages = new Map(edition.stages.map((stage) => [stage.number, stage]));
-    const route = [plan.legs[0]?.from ?? '', ...plan.legs.map((leg) => leg.to)];
+    const route = [legs[0]?.from ?? '', ...legs.map((leg) => leg.to)];
     const source = edition.sources[0];
     const description = [
       `The stages of the ${raceName}, one leg from the airport nearest each stage's start to the one nearest its finish, with the stage's climbs as points to pass.`,
@@ -2024,35 +2189,48 @@ export class TourApi {
       .filter((line) => line !== '')
       .join('\n\n');
     const skeleton = this.skeletonTour({
-      name: cleanText(input.name ?? raceName),
+      name: cleanText(name ?? input.name ?? raceName),
       aircraft,
       rules: defaultRules(aircraft.visualRules),
-      plannedAt: input.plannedAt ?? this.now().toISOString(),
+      plannedAt,
       source: TourSource.generator,
       tags: ['cycling', edition.race],
       description,
     });
     const routed = this.reroute(skeleton, route, {
       added: route,
-      paths: plan.legs.map((leg) => leg.waypoints),
+      paths: legs.map((leg) => leg.waypoints),
     });
     const tour: Tour = {
       ...routed,
       version: TourFormat.firstVersion,
       legs: routed.legs.map((leg, index) => {
-        const planned = plan.legs[index];
+        const planned = legs[index];
         const stage =
           planned?.stage === null || planned === undefined ? undefined : stages.get(planned.stage);
         return {
           ...leg,
           waypoints: planned?.waypoints ?? [],
           ...(planned?.stage === null ? { positioning: true } : {}),
-          ...(stage === undefined ? {} : { booklet: { en: stageBriefing(stage) } }),
+          ...(stage === undefined
+            ? {}
+            : {
+                booklet: {
+                  en: stageBriefing(
+                    stage,
+                    plan.highPasses.filter((pass) => pass.stage === stage.number),
+                    {
+                      from: routed.stops[index] as TourStop,
+                      to: routed.stops[index + 1] as TourStop,
+                    },
+                  ),
+                },
+              }),
         };
       }),
     };
     await this.library().create(tour);
-    return { tour: (await this.library().get(tour.id)) ?? tour };
+    return tour;
   }
 
   private cyclingPlan(input: CyclingTourInput): { edition: CyclingEdition; plan: CyclingPlan } {
@@ -2089,7 +2267,12 @@ export class TourApi {
     const library = this.grandLibrary();
     const request = grandTourRequest(input);
     needsArea(request);
-    const plan = this.planGrand(request, await this.visitedAirports([]));
+    const plan = this.planGrand(
+      request,
+      await this.visitedAirports([]),
+      undefined,
+      input.plannedAt === undefined ? undefined : new Date(input.plannedAt),
+    );
     if (plan.stages.length === 0) {
       throw new ApiError(
         ApiErrorCode.badGrandTour,
@@ -3378,9 +3561,10 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     request: GrandTourRequest,
     visited: ReadonlySet<string>,
     home?: string,
+    at: Date = this.now(),
   ): GrandTourPlan {
     try {
-      return planGrandTour(this.options.airports.generatorPool(), request, visited, home);
+      return planGrandTour(this.options.airports.generatorPool(), request, visited, home, at);
     } catch (error) {
       if (error instanceof GrandTourError) {
         throw new ApiError(
@@ -3418,7 +3602,10 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
           TourLimit.maxNameLength,
         ),
         aircraft,
-        rules: defaultRules(aircraft.visualRules),
+        rules: {
+          ...defaultRules(aircraft.visualRules),
+          ...(request.clearCustoms === true ? { customs: true } : {}),
+        },
         plannedAt,
         source: TourSource.generator,
         tags: [tag],
@@ -4436,6 +4623,7 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     avoidHubs: input.avoidHubs ?? AircraftClasses[input.aircraftClass].avoidHubs,
     allowClosed: input.allowClosed,
     allowMilitary: input.allowMilitary,
+    ...(input.clearCustoms === true ? { clearCustoms: true } : {}),
   };
 }
 

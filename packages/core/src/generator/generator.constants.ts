@@ -206,6 +206,13 @@ export const ScoreWeight = {
   alternates: 1,
   spread: 1,
   daylight: 1,
+  /** Counted only when the request prefers sights (sight-index.ts). */
+  sights: 1,
+} as const;
+
+/** The sights part: a leg past this many places worth seeing scores full marks. */
+export const SightScore = {
+  placesPerLeg: 3,
 } as const;
 
 /** A part of the score (section 4), as `ScoreBreakdown` names it. */
@@ -238,7 +245,8 @@ export function scoreWeightsOf(custom?: ScoreWeights): Readonly<Record<ScorePart
 /** Whether the weights leave at least one part on (all off gives no order). */
 export function anyScorePartOn(custom?: ScoreWeights): boolean {
   const weights = scoreWeightsOf(custom);
-  return ScoreParts.some((part) => weights[part] > 0);
+  // The sights part alone orders nothing when the request does not ask for sights.
+  return ScoreParts.some((part) => part !== 'sights' && weights[part] > 0);
 }
 
 export const ScoreScale = 100;
@@ -255,6 +263,16 @@ export const ChoiceWeight = {
   gateway3d: 1.3,
   /** Bonus factor for an airport of the request's preferred list. */
   preferred: 2,
+} as const;
+
+/**
+ * Steering the walk toward places to fly over (must-pass.ts): a stop whose
+ * leg passes a place not yet passed weighs up to `weight` times more; a
+ * place counts as passed when a leg bends at most `passedNm` for it.
+ */
+export const MustPassSteer = {
+  weight: 6,
+  passedNm: 5,
 } as const;
 
 /** What an airport's scenery adds to the scenery part of the score, 0 to 1. */

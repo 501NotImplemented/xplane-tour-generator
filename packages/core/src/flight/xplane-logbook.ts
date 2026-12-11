@@ -11,9 +11,11 @@
  * The logbook knows no times of day and no track, so a leg it shows is
  * Matched, never Verified (plan, section 11, "Evidence levels").
  */
+import { DiversionCredit } from '../tour/tour.constants';
 import type { Tour } from '../tour/tour-types';
 import type { FlightSummary, LegProgress } from './flight-types';
 import { Evidence, LegOutcome } from './flight.constants';
+import { effectiveDiversion } from './leg-rules';
 import { legResults, recordLegResult } from './leg-validation';
 
 const FlightRecordType = '2';
@@ -154,6 +156,11 @@ const entryKey = (from: string, to: string): string => `${from}>${to}`;
  * with no result at all are filled (a recorder's result, even a failure,
  * stays), and each line is used once: a leg already matched uses up the
  * earliest line of its airports.
+ *
+ * A leg with no line of its own airports is matched to a landing at one of
+ * its alternates, as a diversion, when the tour allows diversions and
+ * gives them credit; one the author wants flown again stays open. Lines to
+ * the destination are taken first, for every leg, then diversions.
  */
 export function matchLogbook(tour: Tour, entries: readonly LogbookEntry[], now: Date): Tour {
   const startedDay = (tour.progress.startedAt ?? tour.createdAt).slice(0, IsoDateLength);
@@ -166,25 +173,42 @@ export function matchLogbook(tour: Tour, entries: readonly LogbookEntry[], now: 
   const results = legResults(tour);
   for (const result of results) {
     if (result.evidence !== Evidence.matched) continue;
-    available.get(entryKey(ident(result.from), ident(result.to)))?.shift();
+    const landedAt = result.diversionTo ?? ident(result.to);
+    available.get(entryKey(ident(result.from), landedAt))?.shift();
   }
   const withResult = new Set(results.map((result) => result.index));
   let updated = tour;
-  tour.legs.forEach((leg, index) => {
-    if (withResult.has(index)) return;
-    const entry = available.get(entryKey(ident(leg.from), ident(leg.to)))?.shift();
-    if (entry === undefined) return;
+  const record = (index: number, entry: LogbookEntry, diversionTo: string | null): void => {
+    const leg = tour.legs[index];
+    if (leg === undefined) return;
+    withResult.add(index);
     const progress: LegProgress = {
       index,
       from: leg.from,
       to: leg.to,
-      outcome: LegOutcome.completed,
+      outcome: diversionTo === null ? LegOutcome.completed : LegOutcome.diversion,
       evidence: Evidence.matched,
-      diversionTo: null,
+      diversionTo,
       flightId: null,
       at: `${entry.date}T00:00:00.000Z`,
     };
     updated = recordLegResult(updated, progress, now);
+  };
+  tour.legs.forEach((leg, index) => {
+    if (withResult.has(index)) return;
+    const entry = available.get(entryKey(ident(leg.from), ident(leg.to)))?.shift();
+    if (entry !== undefined) record(index, entry, null);
+  });
+  tour.legs.forEach((leg, index) => {
+    if (withResult.has(index) || leg.alternates.length === 0) return;
+    const rule = effectiveDiversion(tour, index);
+    if (!rule.allowed || rule.credit === DiversionCredit.refly) return;
+    for (const alternate of leg.alternates) {
+      const entry = available.get(entryKey(ident(leg.from), alternate.ident))?.shift();
+      if (entry === undefined) continue;
+      record(index, entry, alternate.ident);
+      return;
+    }
   });
   return updated;
 }

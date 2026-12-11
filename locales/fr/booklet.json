@@ -1,0 +1,121 @@
+{
+  "title": "Carnet de route du circuit",
+  "print": "Imprimer ou enregistrer en PDF",
+  "loading": "Préparation du carnet de route…",
+  "notFound": "Ce circuit n’est pas dans la bibliothèque.",
+  "cover": {
+    "subtitle": "{{aircraft}} · première étape le {{date}} UTC",
+    "version": "Version {{version}}",
+    "event": "Cap sur",
+    "eventArrival": "atterrissage le {{date}} UTC",
+    "eventProcedure": "procédure d’arrivée",
+    "eventPast": "le circuit se termine après l’événement : ses informations ne sont plus d’actualité",
+    "legs": "Étapes",
+    "distance": "Distance, NM",
+    "time": "En vol",
+    "days": "Jours",
+    "airports": "Aéroports",
+    "photo": "Photo : {{author}}, {{license}}, Wikimedia Commons",
+    "unknownAuthor": "auteur inconnu"
+  },
+  "overview": {
+    "title": "Le circuit",
+    "howTitle": "Comment utiliser ce carnet de route",
+    "how": "Volez les étapes dans l’ordre. Chaque fiche d’étape donne les chiffres pour la préparation, décrit la destination et ce qui rend l’étape plus difficile. Cochez la liste de contrôle au fur et à mesure : réimprimée après le vol, elle indique les étapes enregistrées par l’application."
+  },
+  "map": {
+    "title": "Itinéraire",
+    "caption": "Étapes numérotées dans l’ordre de vol.",
+    "marks": "Triangles verts : sites à remarquer ; points bleus : points de compte rendu VFR (pleins : obligatoires)."
+  },
+  "table": {
+    "title": "Étapes",
+    "route": "Trajet",
+    "distance": "NM",
+    "courseTrue": "Rv",
+    "courseMagnetic": "Rm",
+    "variation": "Dm",
+    "time": "Temps",
+    "altitude": "Alt., ft",
+    "difficulty": "Diff.",
+    "total": "Total"
+  },
+  "leg": {
+    "title": "Étape {{number}} : {{from}} → {{to}}",
+    "figures": "{{distance, number}} NM · route {{course}}° M, vraie {{courseTrue}}°, déclinaison {{variation}} · {{duration}}",
+    "times": "{{depart}} – {{arrive}} UTC",
+    "altitude": "Altitude VFR suggérée {{feet, number}} ft",
+    "departure": "Départ",
+    "destination": "Destination",
+    "difficulty": "Difficulté {{value}} sur 5",
+    "easy": "Rien sur cette étape n’augmente la difficulté."
+  },
+  "factor": {
+    "longLeg": "Étape longue pour cette classe d’aéronef : vérifiez le carburant et la réserve.",
+    "noSuitableRunway": "Aucune piste à destination ne convient à cette classe d’aéronef.",
+    "shortRunway": "Piste courte pour la classe : faites une approche stabilisée et soyez prêt à remettre les gaz.",
+    "unpavedRunway": "Piste non revêtue : appliquez la technique terrain meuble.",
+    "highField": "Terrain en altitude : l’altitude-densité allonge le décollage et l’atterrissage.",
+    "noAlternate": "Aucun aérodrome de dégagement à proximité : décidez tôt de poursuivre ou non."
+  },
+  "aircraft": {
+    "title": "Aéronefs",
+    "intro": "Comment chaque classe d’aéronef se comporterait sur ce circuit. Les temps sont calculés à la vitesse de croisière de la classe.",
+    "class": "Classe",
+    "time": "En vol",
+    "fit": "Adéquation",
+    "planned": "prévu pour cette classe",
+    "suits": "convient au circuit",
+    "legTooLong": "étapes trop longues : {{list}}",
+    "legTooShort": "étapes trop courtes pour elle : {{list}}",
+    "noRunway": "aucune piste utilisable à {{list}}"
+  },
+  "checklist": {
+    "title": "Liste de contrôle de réalisation",
+    "completed": "volée",
+    "diversion": "volée, avec déroutement",
+    "failed": "non réalisée",
+    "notes": "Notes"
+  },
+  "sources": {
+    "title": "Limites et sources",
+    "disclaimer": "Pour la simulation de vol uniquement. Ne pas utiliser pour la navigation réelle : utilisez des cartes, des NOTAM et une météo à jour.",
+    "airports": "Aéroports, pistes et fréquences : X-Plane apt.dat et OurAirports ({{date}}).",
+    "magnetic": "Routes magnétiques : World Magnetic Model, au départ de chaque étape à sa date.",
+    "times": "Temps : temps bloc à la vitesse de croisière de la classe ({{speed}} kt), roulage, montée et tour de piste compris.",
+    "altitude": "Altitudes : règle semi-circulaire au-dessus des deux aéroports ; le relief entre eux n’est pas vérifié.",
+    "difficulty": "Difficulté : un point par facteur — longueur de l’étape, longueur et revêtement de la piste, altitude du terrain, aérodromes de dégagement.",
+    "map": "Fond de carte : Natural Earth.",
+    "photo": "Photo de couverture : {{title}}, {{author}}, {{license}}, Wikimedia Commons, consultée le {{date}}.",
+    "wikipedia": "Textes sur les aéroports et les lieux : Wikipédia, CC BY-SA 4.0.",
+    "sights": "Sites remarquables à prendre en compte pour préparer l’itinéraire : Wikidata (CC0), à moins de {{corridor}} NM de la route.",
+    "reportingPoints": "Points de report VFR : openAIP (www.openaip.net), CC BY-NC 4.0 ; vérifiez dans l’AIP officielle.",
+    "airspaces": "Espaces aériens : openAIP (www.openaip.net), CC BY-NC 4.0 ; vérifiez les limites et les horaires d’activité dans l’AIP et les NOTAM.",
+    "made": "Créé par {{application}} {{version}} le {{date}}.",
+    "terrain": "Relief le long de chaque étape : altitudes Open-Meteo (open-meteo.com), Copernicus DEM GLO-90, CC BY 4.0 ; environ 90 m entre deux points, un pylône ou un pic étroit peut donc échapper."
+  },
+  "grand": {
+    "title": "Carnet de route du grand tour",
+    "notFound": "Ce grand tour n’est pas dans la bibliothèque.",
+    "subtitle": "{{aircraft}} · au départ de {{start}}",
+    "airports": "Aéroports",
+    "visited": "Visités",
+    "parts": "Parties",
+    "mapCaption": "Chaque partie le long de l’itinéraire, numérotée en son milieu ; les escales de liaison sont omises.",
+    "legendVisited": "visité",
+    "legendPlanned": "dans la partie en cours",
+    "legendRemaining": "reste à visiter",
+    "legendHome": "base d’attache",
+    "checklistTitle": "Parties",
+    "checklistIntro": "Cochez une partie une fois volée. Chaque partie est un circuit doté de son propre carnet de route.",
+    "part": "Partie {{number}}",
+    "partLegs": "{{done}} étapes volées sur {{count}}",
+    "partGone": "son circuit n’est plus dans la bibliothèque",
+    "partBooklet": "son carnet de route",
+    "regionsTitle": "Régions",
+    "region": "Région",
+    "sourcesVisits": "Visites : le carnet de vol, les vols enregistrés et les étapes réalisées des parties, à la date d’impression.",
+    "routesFlown": "Trajets volés",
+    "legendRoutes": "traits pleins : trajets volés ; pointillés : pas encore"
+  }
+}

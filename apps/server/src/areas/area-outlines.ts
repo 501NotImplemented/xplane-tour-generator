@@ -30,6 +30,16 @@ export class AreaOutlines {
     return area === undefined ? undefined : { code, name: area.name, polygons: area.polygons };
   }
 
+  /** Every country's outline, for the countries a leg flies over. */
+  async countries(): Promise<AreaOutline[]> {
+    const table = await this.table(AreaFile.countries);
+    return Object.entries(table).map(([code, area]) => ({
+      code,
+      name: area.name,
+      polygons: area.polygons,
+    }));
+  }
+
   private table(file: string): Promise<AreaTable> {
     let table = this.tables.get(file);
     if (table === undefined) {

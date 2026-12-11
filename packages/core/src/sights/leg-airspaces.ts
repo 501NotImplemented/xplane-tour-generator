@@ -12,6 +12,7 @@ import {
   type AirspaceKind,
   type AirspaceSource,
 } from './airspace.constants';
+import type { AreaOutline } from '../geo/area-outline';
 import { intermediatePoint, type LegEnd } from './leg-sights';
 
 /** A floor or a ceiling. */
@@ -149,4 +150,40 @@ export function limitText(limit: AltitudeLimit): string {
   const unit = limit.unit === AltitudeUnit.meters ? 'm' : 'ft';
   const datum = limit.datum === AltitudeDatum.ground ? ' AGL' : ' MSL';
   return `${limit.value} ${unit}${datum}`;
+}
+
+/**
+ * The countries the course line flies over between its airports, in the
+ * order they are met, without the airports' own: their airspaces are
+ * fetched too (a leg from Poland to Hungary crosses Slovakia). Tested every
+ * `countrySampleNm` against the outer rings of the outlines; at most
+ * `maxCountriesOnTheWay`.
+ */
+export function countriesOnTheWay(
+  from: LegEnd & { readonly country: string | null },
+  to: LegEnd & { readonly country: string | null },
+  outlines: readonly AreaOutline[],
+): string[] {
+  const rings = outlines.flatMap((outline) =>
+    outline.polygons.flatMap((polygon) => {
+      const ring = polygon[0];
+      return ring === undefined || ring.length < MinCorners
+        ? []
+        : [{ code: outline.code, ring, box: polygonBox(ring) }];
+    }),
+  );
+  const lengthNm = greatCircleDistanceMeters(from, to) / MetersPerNauticalMile;
+  const steps = Math.max(1, Math.ceil(lengthNm / AirspaceLimit.countrySampleNm));
+  const ends = new Set([from.country, to.country]);
+  const found: string[] = [];
+  for (let step = 1; step < steps; step += 1) {
+    const point = intermediatePoint(from, to, step / steps);
+    for (const { code, ring, box } of rings) {
+      if (ends.has(code) || found.includes(code)) continue;
+      if (!inBox(point, box) || !insidePolygon(point, ring)) continue;
+      found.push(code);
+      if (found.length >= AirspaceLimit.maxCountriesOnTheWay) return found;
+    }
+  }
+  return found;
 }

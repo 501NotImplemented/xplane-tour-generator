@@ -21,12 +21,14 @@
  * legs wait for civil daylight, and legs that cannot have it are marked.
  * Courses and bearings carry the magnetic variation of the planned date.
  */
+import { mustPassPull, pendingPlaces, planMustPass } from './must-pass';
 import { withCustomsStops } from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { fitsAircraft, isHub } from './airport-suitability';
 import {
   AircraftClasses,
   ChoiceWeight,
+  MustPassSteer,
   GeneratorLimit,
   MinimumProgressShare,
   RouteTopology,
@@ -42,6 +44,8 @@ import {
   type RouteCandidate,
 } from './generator-types';
 import { buildRoute, routeContext, type RouteContext } from './route-builder';
+import { untangle } from './untangle';
+import type { SightIndex } from '../sights/sight-index';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 
 const Half = 0.5;
@@ -64,15 +68,23 @@ interface Plan {
   readonly alternatePool: readonly GeneratorAirport[];
   /** Airports that suit the aircraft and the rules: where a customs stop is taken from. */
   readonly customsPool: readonly GeneratorAirport[];
+  /** Sights the score counts, when the request prefers them. */
+  readonly sights?: SightIndex;
 }
 
 export function generateRoutes(
   request: GeneratorRequest,
   pool: readonly GeneratorAirport[],
+  /** The shipped sights (sight-index.ts); used when the request prefers sights. */
+  sights?: SightIndex,
 ): GeneratorResult {
   const planned = planOf(request, pool);
   if (!('basePlan' in planned)) return planned;
-  const { basePlan, passes } = planned;
+  const basePlan: BasePlan =
+    request.preferSights === true && sights !== undefined
+      ? { ...planned.basePlan, sights }
+      : planned.basePlan;
+  const { passes } = planned;
   for (const stopPool of passes) {
     const candidates = buildCandidates({ ...basePlan, stopPool });
     if (candidates.length > 0) return { request: basePlan.request, candidates };
@@ -230,10 +242,31 @@ function buildCandidates(plan: Plan): RouteCandidate[] {
     if (route !== undefined) routes.set(route.map((airport) => airport.ident).join(' '), route);
   }
   const context = contextOf(plan);
-  return [...routes.values()]
-    .map((route) => buildRoute(route, context))
+  return withMustPass([...routes.values()], plan, context)
     .sort((a, b) => b.score.total - a.score.total || identsOf(a).localeCompare(identsOf(b)))
     .slice(0, wanted);
+}
+
+/**
+ * The candidates built, through the places the request asks to fly over:
+ * those whose bent legs all stay within the longest leg, when any does.
+ */
+function withMustPass(
+  routes: readonly GeneratorAirport[][],
+  plan: Plan,
+  context: RouteContext,
+): RouteCandidate[] {
+  const points = plan.request.mustPass ?? [];
+  if (points.length === 0) return routes.map((route) => buildRoute(route, context));
+  const built = routes.map((route) => {
+    const bends = planMustPass(route, points);
+    const candidate = buildRoute(route, context, bends?.paths ?? []);
+    return bends === undefined ? candidate : { ...candidate, waypoints: bends.waypoints };
+  });
+  const fitting = built.filter((candidate) =>
+    candidate.legs.every((leg) => leg.distanceNm <= plan.legMax),
+  );
+  return fitting.length > 0 ? fitting : built;
 }
 
 function contextOf(plan: BasePlan): RouteContext {
@@ -249,6 +282,7 @@ function contextOf(plan: BasePlan): RouteContext {
     alternatePool: plan.alternatePool,
     scoreWeights: plan.request.scoreWeights,
     customs: plan.request.clearCustoms,
+    sights: plan.sights,
     ...(plan.destination !== undefined && plan.request.event?.alternates !== undefined
       ? {
           eventAlternates: {
@@ -277,7 +311,12 @@ function walk(plan: Plan, random: Random): GeneratorAirport[] | undefined {
     flown: 0,
     towardEnd: destination !== undefined,
   });
-  return segment === undefined ? undefined : [departure, ...segment.airports];
+  if (segment === undefined) return undefined;
+  // A walk may cross itself; the shorter order of the same stops does not.
+  return untangle(
+    [departure, ...segment.airports],
+    (leg) => leg >= plan.legMin && leg <= plan.legMax,
+  );
 }
 
 /**
@@ -356,9 +395,11 @@ function walkSegment(
   const middle = (legMin + legMax) * Half;
   const halfRange = Math.max((legMax - legMin) * Half, 1);
   const preferred = new Set((plan.request.preferred ?? []).map((ident) => ident.toUpperCase()));
+  const places = plan.request.mustPass ?? [];
 
   for (let stop = 0; stop < stops; stop += 1) {
     const current = route[route.length - 1] as GeneratorAirport;
+    const pending = places.length === 0 ? [] : pendingPlaces(route, places, MustPassSteer.passedNm);
     const legsAfter = stops - stop;
     const toEndNow = greatCircleDistanceNm(current, end);
     const choices: { airport: GeneratorAirport; leg: number }[] = [];
@@ -384,6 +425,9 @@ function walkSegment(
             ? ChoiceWeight.gateway3d
             : 1) *
         (preferred.has(airport.ident) ? ChoiceWeight.preferred : 1) *
+        (pending.length === 0
+          ? 1
+          : 1 + MustPassSteer.weight * mustPassPull(current, airport, pending, legMax)) *
         (firstWeight === undefined ? 1 : firstWeight(airport)),
       random,
     );

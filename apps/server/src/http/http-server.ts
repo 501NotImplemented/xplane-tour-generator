@@ -26,6 +26,10 @@ import {
   type MetarReports,
   type TafReports,
   type Sight,
+  type GeoPoint,
+  type FieldFood,
+  SightDensity,
+  type SightDensitySettings,
   type RouteStrip,
   type SourceSettings,
   type PathSettings,
@@ -41,6 +45,8 @@ import {
   GenerateCandidatesInput,
   ScoreWeightsSchema,
   SurpriseInput,
+  HamburgerInput,
+  FieldFoodInput,
   TourApi,
   type AboutAirport,
   type MetarAirport,
@@ -94,6 +100,11 @@ export interface HttpServerServices {
   readonly startedAt: number;
   readonly uiLanguage: () => string;
   readonly setUiLanguage: (language: string) => Promise<void>;
+  /** How many sights a leg shows; absent: always normal. */
+  readonly sightDensity?: {
+    readonly get: () => SightDensity;
+    readonly set: (density: SightDensity) => Promise<void>;
+  };
   /** Routes of the author's own builds only (src/personal.ts); absent: none. */
   readonly personalRoutes?: (app: HttpApp) => void;
   readonly openWindow: () => void;
@@ -151,6 +162,13 @@ export interface HttpServerServices {
   readonly aboutAirport?: (airport: AboutAirport, language: string) => Promise<AirportAbout>;
   /** The tour booklet as a PDF; absent: the endpoint answers 503. */
   readonly printBooklet?: (tourId: string, language: string) => Promise<Buffer>;
+  /** The shipped well-known sights, for routes that prefer them. */
+  readonly sights?: TourApiOptions['sights'];
+  /** Places to eat near a field (OpenStreetMap); absent: the endpoint answers 503. */
+  readonly fieldFood?: (
+    field: GeoPoint & { readonly ident: string },
+    language: string,
+  ) => Promise<FieldFood>;
   /** The latest METARs; absent: the endpoint answers 503. */
   readonly metars?: (airports: readonly MetarAirport[]) => Promise<MetarReports>;
   /** TAFs for the weather check; absent: the endpoint answers 503. */
@@ -210,6 +228,7 @@ export interface HttpServerServices {
 
 /** Longest folder path the settings take (Windows allows 32767). */
 const UiLanguageBody = z.object({ language: z.string().min(1) });
+const SightDensityBody = z.object({ density: z.enum(SightDensity) });
 const MaxQueryLength = 100;
 const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
 const AboutQuery = z.object({ language: z.string().min(1).max(MaxQueryLength).optional() });
@@ -303,6 +322,8 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.metars === undefined ? {} : { metars: services.metars }),
+    ...(services.fieldFood === undefined ? {} : { fieldFood: services.fieldFood }),
+    ...(services.sights === undefined ? {} : { sights: services.sights }),
     ...(services.flights === undefined
       ? {}
       : {
@@ -503,6 +524,21 @@ export async function createHttpServer(services: HttpServerServices) {
     }
   });
 
+  app.get(ApiPath.settingsSightDensity, async (_request, reply) => {
+    if (services.sightDensity === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    return { density: services.sightDensity.get() } satisfies SightDensitySettings;
+  });
+
+  app.put(ApiPath.settingsSightDensity, async (request, reply) => {
+    const body = SightDensityBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: 'not a density' });
+    if (services.sightDensity === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    await services.sightDensity.set(body.data.density);
+    return { density: services.sightDensity.get() } satisfies SightDensitySettings;
+  });
+
   app.get(ApiPath.settingsScoreWeights, async (_request, reply) => {
     if (services.scoreWeights === undefined)
       return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
@@ -676,6 +712,26 @@ export async function createHttpServer(services: HttpServerServices) {
     const body = SurpriseInput.safeParse(request.body);
     if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
     return api.surprise(body.data);
+  });
+  app.post(ApiPath.fieldFood, async (request, reply) => {
+    const body = FieldFoodInput.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    if (services.fieldFood === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    try {
+      return await api.fieldFood({
+        ...body.data,
+        language: body.data.language ?? services.uiLanguage(),
+      });
+    } catch (error) {
+      services.logger.warn({ err: error }, 'Overpass lookup failed');
+      return reply.code(HttpStatus.badGateway).send({ error: 'OpenStreetMap lookup failed' });
+    }
+  });
+  app.post(ApiPath.generatorHamburger, async (request, reply): Promise<GeneratorResult> => {
+    const body = HamburgerInput.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    return api.hamburger(body.data);
   });
 
   // The outline of a country or region the map draws for an area limit.

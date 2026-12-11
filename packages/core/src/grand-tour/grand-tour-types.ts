@@ -40,6 +40,11 @@ export interface GrandTourRequest {
   readonly avoidHubs: boolean;
   readonly allowClosed: boolean;
   readonly allowMilitary: boolean;
+  /**
+   * Border legs leave from and land at airports of entry (customs.ts):
+   * one is put in as a stop where a target is not.
+   */
+  readonly clearCustoms?: boolean | undefined;
 }
 
 /** One stop of the planned route. */
@@ -47,6 +52,8 @@ export interface GrandRouteStop {
   readonly ident: string;
   /** A stop on the way between two targets that are too far apart. */
   readonly connector: boolean;
+  /** An airport of entry put in for border control (also a connector). */
+  readonly customs?: boolean | undefined;
   /** An airline tour: the leg that lands here is a positioning leg, not a route. */
   readonly positioning?: boolean | undefined;
 }
@@ -72,6 +79,8 @@ export interface GrandTourPlan {
   readonly stages: readonly GrandStagePlan[];
   readonly legs: number;
   readonly connectors: number;
+  /** Of the connectors, the airports of entry put in for border control. */
+  readonly customsStops: number;
   readonly distanceNm: number;
   /** At the class's cruise speed, without taxi or climb. */
   readonly flightMinutes: number;
