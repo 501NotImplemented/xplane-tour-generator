@@ -1344,7 +1344,9 @@
       "code": "Pairing code: {{code}} (until {{time}})",
       "newCode": "New code",
       "devices": "Paired devices: {{count}}",
-      "forget": "Forget all devices"
+      "forget": "Forget all devices",
+      "qr": "QR code to open {{url}} on a tablet",
+      "qrHint": "Point the tablet or phone camera at the code: it opens the page and pairs while the code above is valid."
     },
     "rules": "Rules so far",
     "rulePassing": "passing",

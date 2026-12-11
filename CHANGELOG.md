@@ -16,6 +16,8 @@ section becomes the notes of the GitHub release.
 - A recorded flight's landing gets 1 to 5 stars in the logbook: from the
   sink rate at touchdown (60 fpm or softer for five; helicopters set
   down softer), at most three after a hard G, a star off per bounce.
+- A QR code for the companion page in the settings: the tablet's camera
+  opens the page and pairs with the current code, no typing.
 - Sights have 1 to 3 stars for how well known they are (how many
   Wikipedias write about them), in the leg's sights and the booklet.
 

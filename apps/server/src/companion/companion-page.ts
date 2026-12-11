@@ -72,6 +72,13 @@ const CompanionScript = `'use strict';
     var d = new Date(iso);
     return ('0' + d.getUTCHours()).slice(-2) + ':' + ('0' + d.getUTCMinutes()).slice(-2) + 'Z';
   }
+  function pairWith(code) {
+    fetch('/pair', { method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ code: code }) })
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function (body) { localStorage.setItem(TokenKey, body.token); poll(); })
+      .catch(function () { pairForm(S['companion.wrongCode']); });
+  }
   function pairForm(message) {
     clear();
     add(app, el('h1', S['companion.title']));
@@ -85,11 +92,7 @@ const CompanionScript = `'use strict';
     if (message) add(app, el('p', message, 'warn'));
     form.addEventListener('submit', function (event) {
       event.preventDefault();
-      fetch('/pair', { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ code: input.value }) })
-        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
-        .then(function (body) { localStorage.setItem(TokenKey, body.token); poll(); })
-        .catch(function () { pairForm(S['companion.wrongCode']); });
+      pairWith(input.value);
     });
   }
   function airport(parent, a, title) {
@@ -209,6 +212,12 @@ const CompanionScript = `'use strict';
         add(app, el('p', S['companion.offline'], 'warn'));
         timer = setTimeout(poll, PollMs);
       });
+  }
+  // The app's QR code carries the pairing code after #: pair with it, then drop it from the address.
+  var fromQr = /[#&]code=([0-9]+)/.exec(location.hash);
+  if (fromQr) {
+    history.replaceState(null, '', location.pathname);
+    if (!localStorage.getItem(TokenKey)) { pairWith(fromQr[1]); return; }
   }
   poll();
 })();

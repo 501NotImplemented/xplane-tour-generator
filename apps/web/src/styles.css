@@ -2393,6 +2393,23 @@ button.dragging {
   flex: none;
 }
 
+.companion-qrs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.companion-qrs figure {
+  margin: 0;
+  text-align: center;
+}
+
+.companion-qrs > p {
+  flex-basis: 100%;
+  margin: 0;
+}
+
 .landing-stars {
   color: #c99a2e;
   white-space: nowrap;
