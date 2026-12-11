@@ -10,6 +10,8 @@ section becomes the notes of the GitHub release.
 
 - German interface (Deutsch): every text of the app, the booklet and the
   companion, with German badge names; pick it in the language menu.
+- French, Spanish, Italian, Portuguese (Brazil), Polish and Czech
+  interfaces, complete like the German one.
 - Fewer, Normal or More sights per leg, chosen beside a leg's sights and
   kept for the booklet and the companion: a quota per 20 km of the leg
   (4 to 12 at Normal, 2 to 6 at Fewer, 6 to 24 at More), and each 20 km

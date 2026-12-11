@@ -12,7 +12,7 @@
 export const SourceLocale = 'en';
 
 /** Locales that ship inside the application. User folders may add more. */
-export const BuiltInLocales = ['en', 'uk', 'de'] as const;
+export const BuiltInLocales = ['en', 'uk', 'de', 'fr', 'es', 'it', 'pt-BR', 'pl', 'cs'] as const;
 
 export const I18nNamespace = {
   common: 'common',

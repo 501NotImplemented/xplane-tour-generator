@@ -1,0 +1,120 @@
+{
+  "title": "Průvodce okruhem",
+  "print": "Vytisknout nebo uložit jako PDF",
+  "loading": "Připravuje se průvodce…",
+  "notFound": "Tento okruh není v knihovně.",
+  "cover": {
+    "subtitle": "{{aircraft}} · první etapa {{date}} UTC",
+    "version": "Verze {{version}}",
+    "event": "Let na",
+    "eventArrival": "přistání {{date}} UTC",
+    "eventProcedure": "příletový postup",
+    "eventPast": "okruh přistává po události: její údaje nejsou aktuální",
+    "legs": "Etapy",
+    "distance": "Vzdálenost, NM",
+    "time": "Ve vzduchu",
+    "days": "Dny",
+    "airports": "Letiště",
+    "photo": "Foto: {{author}}, {{license}}, Wikimedia Commons",
+    "unknownAuthor": "autor neznámý"
+  },
+  "overview": {
+    "title": "Okruh",
+    "howTitle": "Jak používat tohoto průvodce",
+    "how": "Létejte etapy popořadě. Karta každé etapy uvádí údaje pro plánování, jaké je cílové letiště a co etapu ztěžuje. Kontrolní seznam odškrtávejte průběžně: když jej po odlétání vytisknete znovu, ukáže etapy, které aplikace zaznamenala."
+  },
+  "map": {
+    "title": "Trasa",
+    "caption": "Etapy číslované v pořadí letu."
+  },
+  "table": {
+    "title": "Etapy",
+    "route": "Trasa",
+    "distance": "NM",
+    "courseTrue": "TK",
+    "courseMagnetic": "MK",
+    "variation": "Dekl.",
+    "time": "Čas",
+    "altitude": "Výška, ft",
+    "difficulty": "Obt.",
+    "total": "Celkem"
+  },
+  "leg": {
+    "title": "Etapa {{number}}: {{from}} → {{to}}",
+    "figures": "{{distance, number}} NM · kurz {{course}}° M, zeměpisný {{courseTrue}}°, deklinace {{variation}} · {{duration}}",
+    "times": "{{depart}} – {{arrive}} UTC",
+    "altitude": "Doporučená výška VFR {{feet, number}} ft",
+    "departure": "Odlet",
+    "destination": "Cíl",
+    "difficulty": "Obtížnost {{value}} z 5",
+    "easy": "Nic na této etapě nezvyšuje obtížnost."
+  },
+  "factor": {
+    "longLeg": "Dlouhá etapa pro tuto třídu letadla: zkontrolujte palivo a rezervu.",
+    "noSuitableRunway": "Žádná dráha v cíli nevyhovuje této třídě letadla.",
+    "shortRunway": "Krátká dráha pro tuto třídu: leťte stabilizované přiblížení a buďte připraveni na průlet.",
+    "unpavedRunway": "Nezpevněná dráha: použijte techniku pro měkký povrch.",
+    "highField": "Vysoko položené letiště: hustotní výška prodlužuje vzlet i přistání.",
+    "noAlternate": "Poblíž není náhradní letiště: rozhodněte včas, zda pokračovat."
+  },
+  "aircraft": {
+    "title": "Letadla",
+    "intro": "Jak by si každá třída letadla vedla na tomto okruhu. Časy jsou při cestovní rychlosti třídy.",
+    "class": "Třída",
+    "time": "Ve vzduchu",
+    "fit": "Vhodnost",
+    "planned": "plánováno pro tuto třídu",
+    "suits": "okruhu vyhovuje",
+    "legTooLong": "příliš dlouhé etapy: {{list}}",
+    "legTooShort": "příliš krátké etapy: {{list}}",
+    "noRunway": "žádná použitelná dráha na {{list}}"
+  },
+  "checklist": {
+    "title": "Kontrolní seznam dokončení",
+    "completed": "odlétáno",
+    "diversion": "odlétáno, přistání na náhradním",
+    "failed": "nedokončeno",
+    "notes": "Poznámky"
+  },
+  "sources": {
+    "title": "Omezení a zdroje",
+    "disclaimer": "Pouze pro letovou simulaci. Nepoužívat pro skutečnou navigaci: používejte aktuální mapy, NOTAM a meteorologické informace.",
+    "airports": "Letiště, dráhy a frekvence: X-Plane apt.dat a OurAirports ({{date}}).",
+    "magnetic": "Magnetické kurzy: World Magnetic Model, v místě odletu každé etapy k jejímu datu.",
+    "times": "Časy: blokový čas při cestovní rychlosti třídy ({{speed}} kt) včetně pojíždění, stoupání a okruhu.",
+    "altitude": "Výšky: pravidlo polokruhů nad oběma letišti; terén mezi nimi se nekontroluje.",
+    "difficulty": "Obtížnost: jeden bod za každý faktor — délka etapy, délka a povrch dráhy, nadmořská výška letiště, náhradní letiště.",
+    "map": "Podkladová mapa: Natural Earth.",
+    "photo": "Fotografie na obálce: {{title}}, {{author}}, {{license}}, Wikimedia Commons, staženo {{date}}.",
+    "wikipedia": "Texty o letištích a místech: Wikipedie, CC BY-SA 4.0.",
+    "sights": "Co stojí za pozornost při plánování trasy: Wikidata (CC0), do {{corridor}} NM od kurzu.",
+    "reportingPoints": "Hlásné body VFR: openAIP (www.openaip.net), CC BY-NC 4.0; ověřte v oficiálním AIP.",
+    "airspaces": "Vzdušné prostory: openAIP (www.openaip.net), CC BY-NC 4.0; hranice a doby aktivace ověřte v AIP a NOTAM.",
+    "made": "Vytvořeno aplikací {{application}} {{version}} dne {{date}}.",
+    "terrain": "Terén podél každé etapy: výšky Open-Meteo (open-meteo.com), Copernicus DEM GLO-90, CC BY 4.0; asi 90 m mezi body, takže stožár nebo úzký vrchol může uniknout."
+  },
+  "grand": {
+    "title": "Průvodce velkým okruhem",
+    "notFound": "Tento velký okruh není v knihovně.",
+    "subtitle": "{{aircraft}} · od {{start}}",
+    "airports": "Letiště",
+    "visited": "Navštíveno",
+    "parts": "Části",
+    "mapCaption": "Všechny části podél trasy, očíslované uprostřed; spojovací zastávky jsou vynechány.",
+    "legendVisited": "navštíveno",
+    "legendPlanned": "v právě létané části",
+    "legendRemaining": "zbývá navštívit",
+    "legendHome": "domovská základna",
+    "checklistTitle": "Části",
+    "checklistIntro": "Odškrtněte část, když je odlétaná. Každá část je okruh s vlastním průvodcem.",
+    "part": "Část {{number}}",
+    "partLegs": "Odlétáno {{done}} z {{count}} etap",
+    "partGone": "její okruh už není v knihovně",
+    "partBooklet": "její průvodce",
+    "regionsTitle": "Regiony",
+    "region": "Region",
+    "sourcesVisits": "Návštěvy: zápisník letů, zaznamenané lety a dokončené etapy částí, ke dni tisku.",
+    "routesFlown": "Odlétané trasy",
+    "legendRoutes": "plné čáry: odlétané trasy, čárkované: zatím ne"
+  }
+}
