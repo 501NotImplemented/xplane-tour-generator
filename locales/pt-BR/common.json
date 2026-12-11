@@ -312,7 +312,8 @@
     "mustPass": "Sobrevoar",
     "mustPassHint": "Um lugar por linha: um código de aeródromo, ou latitude e longitude, e um raio em NM (2 se omitido). Cada um vira ponto de passagem obrigatório da etapa que menos se desvia; o voo gravado deve passar dentro do raio.",
     "pickOnMap": "Escolher lugares no mapa",
-    "pickDone": "Pronto"
+    "pickDone": "Pronto",
+    "hintMore": "Mais informações"
   },
   "tours": {
     "title": "Tours",
@@ -701,8 +702,7 @@
     "planModes": "O que planejar",
     "toursViews": "Páginas de tours",
     "settingsViews": "Páginas de configurações",
-    "settingsPaths": "Arquivos",
-    "cycling": "Corrida de ciclismo"
+    "settingsPaths": "Arquivos"
   },
   "dialog": {
     "cancel": "Cancelar"
@@ -2184,14 +2184,12 @@
     }
   },
   "cycling": {
-    "title": "Voar uma corrida de ciclismo",
+    "title": "Corridas de ciclismo",
     "intro": "Uma grande volta de ciclismo como um tour: cada etapa é um trecho do aeroporto mais próximo da cidade de largada até o mais próximo da chegada (de preferência com cenário instalado), e as subidas da etapa como pontos a sobrevoar. As transferências entre etapas são trechos de posicionamento. Somente edições cujo percurso o organizador publicou.",
     "none": "Nenhuma edição de corrida é conhecida ainda.",
-    "edition": "Corrida",
     "source": "Etapas conforme lidas em {{day}}:",
     "places": "Cidades e subidas localizadas pelo Wikidata; algumas subidas pelo OpenStreetMap (© colaboradores do OpenStreetMap).",
     "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
-    "restDays": "Dias de descanso: {{days}}.",
     "skipped": "Deixadas de fora, sem aeroporto próximo para esta aeronave: {{stages}}.",
     "transfer": "Trecho de posicionamento {{from}} → {{to}}",
     "name": "Nome do tour",
@@ -2204,7 +2202,13 @@
     "summary_other": "{{count}} trechos de etapa e {{transfers}} trechos de posicionamento, {{nm}} NM.",
     "highPasses": "Mais alto do que esta classe de aeronave voa sem oxigênio ({{ceiling, number}} ft): contorne estas subidas ou escolha outra classe.",
     "highPass": "Etapa {{stage}}: {{name}}, {{elevation, number}} ft, cruzada a {{cross, number}} ft ou mais",
-    "byWeek": "Um tour por semana de corrida (os dias de descanso encerram uma semana), mantidos juntos como um grande tour"
+    "byWeek": "Um tour por semana de corrida (os dias de descanso encerram uma semana), mantidos juntos como um grande tour",
+    "restDay": "Dia de descanso, {{day}}",
+    "raceLine_one": "{{count}} etapa, {{from}} – {{to}}",
+    "raceLine_many": "{{count}} etapas, {{from}} – {{to}}",
+    "raceLine_other": "{{count}} etapas, {{from}} – {{to}}",
+    "open": "Planejar esta corrida",
+    "close": "Fechar"
   },
   "terrain": {
     "title": "Terreno ao longo do trecho",

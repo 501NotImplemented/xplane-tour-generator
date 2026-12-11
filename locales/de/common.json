@@ -304,7 +304,8 @@
     "mustPass": "Überfliegen",
     "mustPassHint": "Ein Ort pro Zeile: ein Flugplatzcode oder Breite und Länge, und ein Radius in NM (ohne Angabe 2). Jeder wird Pflichtwegpunkt der Etappe, die am wenigsten abweicht; der aufgezeichnete Flug muss innerhalb des Radius vorbeiführen.",
     "pickOnMap": "Orte auf der Karte wählen",
-    "pickDone": "Fertig"
+    "pickDone": "Fertig",
+    "hintMore": "Mehr dazu"
   },
   "tours": {
     "title": "Touren",
@@ -688,8 +689,7 @@
     "planModes": "Was planen",
     "toursViews": "Tour-Seiten",
     "settingsViews": "Einstellungsseiten",
-    "settingsPaths": "Dateien",
-    "cycling": "Radrennen"
+    "settingsPaths": "Dateien"
   },
   "dialog": {
     "cancel": "Abbrechen"
@@ -2136,14 +2136,12 @@
     }
   },
   "cycling": {
-    "title": "Ein Radrennen fliegen",
+    "title": "Radrennen",
     "intro": "Eine große Radrundfahrt als Tour: jede Etappe des Rennens eine Flugetappe vom Flughafen, der dem Startort am nächsten liegt, zu dem, der dem Zielort am nächsten liegt (installierte Szenerie bevorzugt), die Anstiege der Etappe als Überflugpunkte. Transfers zwischen den Etappen sind Positionierungsetappen. Nur Ausgaben, deren Strecke der Veranstalter veröffentlicht hat.",
     "none": "Noch keine Ausgabe eines Rennens bekannt.",
-    "edition": "Rennen",
     "source": "Etappen, gelesen am {{day}}:",
     "places": "Orte und Anstiege aus Wikidata platziert; einige Anstiege aus OpenStreetMap (© OpenStreetMap-Mitwirkende).",
     "stageLine": "{{number}}. {{day}}: {{start}} – {{finish}}",
-    "restDays": "Ruhetage: {{days}}.",
     "skipped": "Ausgelassen, kein Flugplatz für dieses Flugzeug in der Nähe: {{stages}}.",
     "transfer": "Positionierungsetappe {{from}} → {{to}}",
     "name": "Tourname",
@@ -2154,7 +2152,12 @@
     "summary_other": "{{count}} Rennetappen und {{transfers}} Positionierungsetappen, {{nm}} NM.",
     "highPasses": "Höher, als diese Luftfahrzeugklasse ohne Sauerstoff fliegt ({{ceiling, number}} ft): umfliegen Sie diese Anstiege oder wählen Sie eine andere Klasse.",
     "highPass": "Etappe {{stage}}: {{name}}, {{elevation, number}} ft, überflogen in {{cross, number}} ft oder höher",
-    "byWeek": "Eine Tour pro Rennwoche (Ruhetage beenden eine Woche), zusammengefasst als Grand Tour"
+    "byWeek": "Eine Tour pro Rennwoche (Ruhetage beenden eine Woche), zusammengefasst als Grand Tour",
+    "restDay": "Ruhetag, {{day}}",
+    "raceLine_one": "{{count}} Etappe, {{from}} – {{to}}",
+    "raceLine_other": "{{count}} Etappen, {{from}} – {{to}}",
+    "open": "Dieses Rennen planen",
+    "close": "Schließen"
   },
   "terrain": {
     "title": "Gelände entlang der Etappe",

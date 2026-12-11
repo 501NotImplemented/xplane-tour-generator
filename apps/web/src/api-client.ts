@@ -592,7 +592,7 @@ export const api = {
         await expectOk(
           await fetch(ApiPath.settingsSightDensity, {
             method: 'PUT',
-            headers: { 'content-type': 'application/json' },
+            headers: writeHeaders(),
             body: JSON.stringify({ density }),
           }),
         )

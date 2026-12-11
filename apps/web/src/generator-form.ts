@@ -333,7 +333,13 @@ export function withPickedPoint(form: GeneratorForm, point: MustPassPoint): Gene
 export function mustPassOf(waypoints: readonly TourWaypoint[]): MustPassPoint[] {
   return waypoints
     .filter((waypoint) => waypoint.action === undefined)
-    .map(({ name, latitude, longitude, radiusNm }) => ({ name, latitude, longitude, radiusNm }));
+    .map(({ ident, name, latitude, longitude, radiusNm }) => ({
+      ident,
+      name,
+      latitude,
+      longitude,
+      radiusNm,
+    }));
 }
 
 const DayLength = 'YYYY-MM-DD'.length;

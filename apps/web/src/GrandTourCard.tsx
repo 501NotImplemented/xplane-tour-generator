@@ -4,6 +4,7 @@
  * The form shows what the grand tour would be before anything is saved;
  * an opened grand tour shows its progress, on the map too.
  */
+import { LabelText } from './HintTip';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
@@ -544,9 +545,11 @@ export function GrandTourCard({
                     type="checkbox"
                     checked={form.clearCustoms}
                     onChange={(event) => update({ clearCustoms: event.target.checked })}
-                  />{' '}
-                  {t(CommonKey.generatorClearCustoms)}
-                  <small className="field-hint">{customsHint(t, i18n.language)}</small>
+                  />
+                  <LabelText
+                    text={t(CommonKey.generatorClearCustoms)}
+                    hint={customsHint(t, i18n.language)}
+                  />
                 </label>
                 <p className="wide">
                   <button type="submit" disabled={busy}>
