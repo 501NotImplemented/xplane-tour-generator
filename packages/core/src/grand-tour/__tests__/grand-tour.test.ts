@@ -272,3 +272,48 @@ describe('a drawn area', () => {
     ).toEqual([]);
   });
 });
+
+describe('a grand tour that clears customs', () => {
+  // Over the Polish border from a Ukrainian strip: Lviv (UKLL) and
+  // Rzeszów (EPRZ) are airports of entry in the shipped lists.
+  const border: GeneratorAirport[] = [
+    field('UAX1', 49.9, 24.3),
+    field('UKLL', 49.81, 23.96),
+    field('EPRZ', 50.11, 22.02, { isoCountry: 'PL', isoRegion: 'PL-18' }),
+    field('EPX1', 50.3, 21.9, { isoCountry: 'PL', isoRegion: 'PL-18' }),
+  ];
+  const across: GrandTourRequest = {
+    ...request,
+    countries: [],
+    start: 'UAX1',
+    polygon: [
+      [21.8, 50.2],
+      [22.0, 50.2],
+      [22.0, 50.4],
+      [21.8, 50.4],
+    ],
+  };
+  const at = new Date('2027-06-15T10:00:00Z');
+
+  it('puts in an airport of entry on each side of the border', () => {
+    const plan = planGrandTour(border, { ...across, clearCustoms: true }, new Set(), undefined, at);
+    const stops = plan.stages.flatMap((stage) => stage.stops);
+    expect(stops.map((stop) => stop.ident)).toEqual(['UAX1', 'UKLL', 'EPRZ', 'EPX1']);
+    expect(stops.filter((stop) => stop.customs === true).map((stop) => stop.ident)).toEqual([
+      'UKLL',
+      'EPRZ',
+    ]);
+    expect(plan.customsStops).toBe(2);
+    expect(plan.connectors).toBe(2);
+    expect(plan.targets).toEqual(['EPX1']);
+  });
+
+  it('flies straight across without the rule', () => {
+    const plan = planGrandTour(border, across, new Set(), undefined, at);
+    expect(plan.stages.flatMap((stage) => stage.stops.map((stop) => stop.ident))).toEqual([
+      'UAX1',
+      'EPX1',
+    ]);
+    expect(plan.customsStops).toBe(0);
+  });
+});

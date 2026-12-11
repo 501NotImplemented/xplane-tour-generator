@@ -1412,6 +1412,18 @@ describe('grand tours', () => {
     expect((await api.getGrandTour({ id: view.grandTour.id })).counts.planned).toBeGreaterThan(0);
   });
 
+  it('keeps "clear customs" in the request and in every part\'s rules', async () => {
+    const { api, library } = await withGrandTours();
+    const preview = await api.previewGrandTour({ ...request, clearCustoms: true });
+    expect(preview.request.clearCustoms).toBe(true);
+    // One country: no border, nothing put in.
+    expect(preview.customsStops).toBe(0);
+    const view = await api.createGrandTour({ ...request, clearCustoms: true });
+    expect(view.grandTour.request.clearCustoms).toBe(true);
+    const first = present(await library.get(present(view.grandTour.stages[0]).tourId));
+    expect(first.rules.customs).toBe(true);
+  });
+
   it('re-plans the parts not started and keeps the ones being flown', async () => {
     const { api, library } = await withGrandTours();
     const view = await api.createGrandTour(request);

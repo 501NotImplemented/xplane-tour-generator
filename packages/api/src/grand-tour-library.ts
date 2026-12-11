@@ -64,6 +64,7 @@ export const GrandTourSchema = z.object({
     avoidHubs: z.boolean(),
     allowClosed: z.boolean(),
     allowMilitary: z.boolean(),
+    clearCustoms: z.boolean().exactOptional(),
   }),
   targets: Idents,
   unreachable: Idents,

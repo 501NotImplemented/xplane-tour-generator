@@ -1230,6 +1230,8 @@
     "skipped_other": "{{count}} airports are visited already and left out.",
     "connectors_one": "{{count}} connecting stop where airports are farther apart than the longest leg.",
     "connectors_other": "{{count}} connecting stops where airports are farther apart than the longest leg.",
+    "customsStops_one": "{{count}} airport of entry put in for border control.",
+    "customsStops_other": "{{count}} airports of entry put in for border control.",
     "unreachable_one": "Out of reach for this class ({{count}}): {{list}}.",
     "unreachable_other": "Out of reach for this class ({{count}}): {{list}}.",
     "regions": "Regions",

@@ -2255,7 +2255,12 @@ export class TourApi {
     const library = this.grandLibrary();
     const request = grandTourRequest(input);
     needsArea(request);
-    const plan = this.planGrand(request, await this.visitedAirports([]));
+    const plan = this.planGrand(
+      request,
+      await this.visitedAirports([]),
+      undefined,
+      input.plannedAt === undefined ? undefined : new Date(input.plannedAt),
+    );
     if (plan.stages.length === 0) {
       throw new ApiError(
         ApiErrorCode.badGrandTour,
@@ -3544,9 +3549,10 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     request: GrandTourRequest,
     visited: ReadonlySet<string>,
     home?: string,
+    at: Date = this.now(),
   ): GrandTourPlan {
     try {
-      return planGrandTour(this.options.airports.generatorPool(), request, visited, home);
+      return planGrandTour(this.options.airports.generatorPool(), request, visited, home, at);
     } catch (error) {
       if (error instanceof GrandTourError) {
         throw new ApiError(
@@ -3584,7 +3590,10 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
           TourLimit.maxNameLength,
         ),
         aircraft,
-        rules: defaultRules(aircraft.visualRules),
+        rules: {
+          ...defaultRules(aircraft.visualRules),
+          ...(request.clearCustoms === true ? { customs: true } : {}),
+        },
         plannedAt,
         source: TourSource.generator,
         tags: [tag],
@@ -4602,6 +4611,7 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     avoidHubs: input.avoidHubs ?? AircraftClasses[input.aircraftClass].avoidHubs,
     allowClosed: input.allowClosed,
     allowMilitary: input.allowMilitary,
+    ...(input.clearCustoms === true ? { clearCustoms: true } : {}),
   };
 }
 

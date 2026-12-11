@@ -1230,6 +1230,8 @@
     "skipped_other": "{{count}} Flughäfen sind bereits besucht und werden ausgelassen.",
     "connectors_one": "{{count}} Zwischenstopp, wo Flughäfen weiter auseinanderliegen als die längste Etappe.",
     "connectors_other": "{{count}} Zwischenstopps, wo Flughäfen weiter auseinanderliegen als die längste Etappe.",
+    "customsStops_one": "{{count}} Zollflughafen für die Grenzkontrolle eingefügt.",
+    "customsStops_other": "{{count}} Zollflughäfen für die Grenzkontrolle eingefügt.",
     "unreachable_one": "Für diese Klasse nicht erreichbar ({{count}}): {{list}}.",
     "unreachable_other": "Für diese Klasse nicht erreichbar ({{count}}): {{list}}.",
     "regions": "Regionen",
