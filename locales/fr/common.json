@@ -1135,7 +1135,22 @@
       "sporting": "zone de sports aériens",
       "military-training": "zone d'entraînement militaire",
       "other": "autre espace aérien"
-    }
+    },
+    "check": "Vérifier les espaces aériens",
+    "checking": "Vérification des espaces aériens…",
+    "checkFailed": "La vérification des espaces aériens a échoué.",
+    "checkNoKey": "Il faut votre clé openAIP (Paramètres → Sources).",
+    "checkClear": "Aucune zone réglementée, dangereuse ou interdite sur les routes",
+    "checkLeg": "Étape {{leg}} : {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} zone réglementée, dangereuse ou interdite sur le trajet",
+    "checkRestricted_many": "{{count}} zones réglementées, dangereuses ou interdites sur le trajet",
+    "checkRestricted_other": "{{count}} zones réglementées, dangereuses ou interdites sur le trajet",
+    "checkControlled_one": "{{count}} espace contrôlé",
+    "checkControlled_many": "{{count}} espaces contrôlés",
+    "checkControlled_other": "{{count}} espaces contrôlés",
+    "checkUnknown_one": "{{count}} étape non vérifiée",
+    "checkUnknown_many": "{{count}} étapes non vérifiées",
+    "checkUnknown_other": "{{count}} étapes non vérifiées"
   },
   "catalog": {
     "title": "Catalogue de circuits",

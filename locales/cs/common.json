@@ -1150,7 +1150,25 @@
       "sporting": "prostor pro letecké sporty",
       "military-training": "vojenský výcvikový prostor",
       "other": "jiný vzdušný prostor"
-    }
+    },
+    "check": "Zkontrolovat vzdušné prostory",
+    "checking": "Kontroluji vzdušné prostory…",
+    "checkFailed": "Kontrola vzdušných prostorů selhala.",
+    "checkNoKey": "Je potřeba váš klíč openAIP (Nastavení → Zdroje).",
+    "checkClear": "Na tratích nejsou omezené, nebezpečné ani zakázané prostory",
+    "checkLeg": "Úsek {{leg}}: {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} omezený, nebezpečný nebo zakázaný prostor na cestě",
+    "checkRestricted_few": "{{count}} omezené, nebezpečné nebo zakázané prostory na cestě",
+    "checkRestricted_many": "{{count}} omezeného, nebezpečného nebo zakázaného prostoru na cestě",
+    "checkRestricted_other": "{{count}} omezených, nebezpečných nebo zakázaných prostorů na cestě",
+    "checkControlled_one": "{{count}} řízený prostor",
+    "checkControlled_few": "{{count}} řízené prostory",
+    "checkControlled_many": "{{count}} řízeného prostoru",
+    "checkControlled_other": "{{count}} řízených prostorů",
+    "checkUnknown_one": "{{count}} úsek nezkontrolován",
+    "checkUnknown_few": "{{count}} úseky nezkontrolovány",
+    "checkUnknown_many": "{{count}} úseku nezkontrolováno",
+    "checkUnknown_other": "{{count}} úseků nezkontrolováno"
   },
   "catalog": {
     "title": "Katalog okruhů",

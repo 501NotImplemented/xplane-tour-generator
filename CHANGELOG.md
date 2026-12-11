@@ -24,6 +24,9 @@ section becomes the notes of the GitHub release.
 - Mandatory waypoints from sights: "+ mandatory waypoint" beside a sight
   of a saved tour's leg, or in the popup of its mark on the map; the
   recorded flight must pass within 2 NM.
+- "Check the airspaces" under the planner's routes: restricted, danger
+  and prohibited areas each route's legs cross, by leg (needs the openAIP
+  key).
 - "Fly over" in the planner: places (airport codes, coordinates, or picked
   on the map) that each become a mandatory waypoint of the leg passing
   nearest, the leg as long as the way through them.

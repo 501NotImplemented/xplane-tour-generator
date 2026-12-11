@@ -1150,7 +1150,25 @@
       "sporting": "зона авіаспорту",
       "military-training": "зона військових тренувань",
       "other": "інший простір"
-    }
+    },
+    "check": "Перевірити повітряні простори",
+    "checking": "Перевіряю повітряні простори…",
+    "checkFailed": "Не вдалося перевірити повітряні простори.",
+    "checkNoKey": "Потрібен ваш ключ openAIP (Налаштування → Джерела).",
+    "checkClear": "На лініях курсу немає зон обмежень, небезпечних чи заборонених зон",
+    "checkLeg": "Етап {{leg}}: {{name}} ({{limits}})",
+    "checkRestricted_one": "{{count}} зона обмежень, небезпечна чи заборонена зона на шляху",
+    "checkRestricted_few": "{{count}} зони обмежень, небезпечні чи заборонені зони на шляху",
+    "checkRestricted_many": "{{count}} зон обмежень, небезпечних чи заборонених зон на шляху",
+    "checkRestricted_other": "{{count}} зони обмежень, небезпечні чи заборонені зони на шляху",
+    "checkControlled_one": "{{count}} контрольований простір",
+    "checkControlled_few": "{{count}} контрольовані простори",
+    "checkControlled_many": "{{count}} контрольованих просторів",
+    "checkControlled_other": "{{count}} контрольованого простору",
+    "checkUnknown_one": "{{count}} етап не перевірено",
+    "checkUnknown_few": "{{count}} етапи не перевірено",
+    "checkUnknown_many": "{{count}} етапів не перевірено",
+    "checkUnknown_other": "{{count}} етапу не перевірено"
   },
   "catalog": {
     "title": "Каталог турів",
