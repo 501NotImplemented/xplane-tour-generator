@@ -2393,6 +2393,35 @@ button.dragging {
   flex: none;
 }
 
+.altitude-profile {
+  margin: 6px 0;
+}
+
+.altitude-profile svg {
+  display: block;
+  width: 100%;
+  height: 72px;
+  cursor: ew-resize;
+  touch-action: none;
+  background: rgba(127, 127, 127, 0.08);
+  border-radius: 4px;
+}
+
+.altitude-profile-gap {
+  fill: rgba(127, 127, 127, 0.25);
+}
+
+.altitude-profile-now {
+  stroke: #1f2933;
+  stroke-width: 2;
+}
+
+.altitude-profile figcaption {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+
 .companion-qrs {
   display: flex;
   flex-wrap: wrap;

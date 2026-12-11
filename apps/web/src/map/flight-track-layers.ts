@@ -13,7 +13,7 @@ import {
   type TrackPoint,
   type TrackSegment,
 } from '@xtour/core';
-import { MapColor, RouteStyle, TrackStyle } from './map.constants';
+import { AltitudeRamp, MapColor, RouteStyle, TrackStyle } from './map.constants';
 
 export const TrackSourceId = {
   track: 'flight-track',
@@ -26,13 +26,15 @@ const LinePoints = 2;
 
 export const TrackLayerId = {
   track: 'flight-track',
+  casing: 'flight-track-casing',
   broken: 'flight-track-broken',
   offRoute: 'flight-track-off-route',
   replay: 'flight-replay',
 } as const;
 
 export interface TrackFeatures {
-  readonly track: FeatureCollection<LineString>;
+  /** The track in pieces; `level` is the piece's height, 0 the flight's lowest, 1 its highest. */
+  readonly track: FeatureCollection<LineString, { level: number }>;
   /** One line per broken rule, with the rule's name. */
   readonly broken: FeatureCollection<LineString, { rule: string }>;
 }
@@ -80,18 +82,35 @@ export function trackFeatures(flight: FlightRecord | undefined): TrackFeatures {
     });
   }
   return {
-    track: {
-      type: 'FeatureCollection',
-      features: [
-        {
-          type: 'Feature',
-          geometry: { type: 'LineString', coordinates: flight.track.map(coordinate) },
-          properties: {},
-        },
-      ],
-    },
+    track: { type: 'FeatureCollection', features: trackPieces(flight.track) },
     broken: { type: 'FeatureCollection', features: broken },
   };
+}
+
+/** The track cut in pieces that share their ends, each with its mean height in the flight. */
+export function trackPieces(
+  track: readonly TrackPoint[],
+): FeatureCollection<LineString, { level: number }>['features'] {
+  const altitude = (point: TrackPoint) => point[TrackPointField.altitudeFeet];
+  let lowest = Infinity;
+  let highest = -Infinity;
+  for (const point of track) {
+    lowest = Math.min(lowest, altitude(point));
+    highest = Math.max(highest, altitude(point));
+  }
+  const span = highest - lowest;
+  const step = Math.max(1, Math.ceil((track.length - 1) / TrackStyle.colourPieces));
+  const pieces: FeatureCollection<LineString, { level: number }>['features'] = [];
+  for (let first = 0; first < track.length - 1; first += step) {
+    const points = track.slice(first, Math.min(track.length, first + step + 1));
+    const mean = points.reduce((sum, point) => sum + altitude(point), 0) / points.length;
+    pieces.push({
+      type: 'Feature',
+      geometry: { type: 'LineString', coordinates: points.map(coordinate) },
+      properties: { level: span > 0 ? (mean - lowest) / span : 0 },
+    });
+  }
+  return pieces;
 }
 
 /** West, south, east and north of the track. */
@@ -127,11 +146,26 @@ export function addFlightTrackLayers(map: MapLibreMap): void {
     paint: { 'line-color': MapColor.brokenRule, 'line-width': TrackStyle.brokenWidth },
   });
   map.addLayer({
+    id: TrackLayerId.casing,
+    type: 'line',
+    source: TrackSourceId.track,
+    layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': MapColor.track, 'line-width': TrackStyle.casingWidth },
+  });
+  map.addLayer({
     id: TrackLayerId.track,
     type: 'line',
     source: TrackSourceId.track,
     layout: { 'line-join': 'round', 'line-cap': 'round' },
-    paint: { 'line-color': MapColor.track, 'line-width': TrackStyle.lineWidth },
+    paint: {
+      'line-color': [
+        'interpolate',
+        ['linear'],
+        ['get', 'level'],
+        ...AltitudeRamp.flatMap((stop) => [stop.level, stop.color]),
+      ],
+      'line-width': TrackStyle.lineWidth,
+    },
   });
   map.addLayer({
     id: TrackLayerId.replay,

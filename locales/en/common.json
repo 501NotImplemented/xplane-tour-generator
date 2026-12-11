@@ -567,7 +567,8 @@
     "ruleLowPass": "Low pass",
     "ruleCustoms": "Customs at the border",
     "ruleIfrRoute": "IFR route points",
-    "ruleIfrLevel": "IFR cruise level"
+    "ruleIfrLevel": "IFR cruise level",
+    "replayProfile": "Altitude over the flight, coloured as the track on the map; click or drag to move the replay"
   },
   "airlines": {
     "title": "Airline routes",
