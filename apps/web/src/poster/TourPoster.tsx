@@ -10,6 +10,7 @@ import { CommonKey, FlightRules, type AreaOutline, type Tour } from '@xtour/core
 import { api } from '../api-client';
 import { pathData, project, viewAround, type MapGeometry } from '../booklet/booklet-map';
 import { loadBaseMap } from '../booklet/RouteMapSvg';
+import { svgImageFile } from '../share/svg-image';
 import { framedPoints, labelledStops, posterLine, posterTitle, roughDuration } from './tour-poster';
 
 const Width = 1600;
@@ -321,22 +322,8 @@ export function TourPoster({ tour, svgRef }: { tour: Tour; svgRef?: React.Ref<SV
 const Jpeg = 0.9;
 
 /** The poster as a JPEG file, ready to be saved as the cover. */
-export async function posterFile(svg: SVGSVGElement, name: string): Promise<File> {
-  const text = new XMLSerializer().serializeToString(svg);
-  const image = new Image(Width, Height);
-  image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(text)}`;
-  await image.decode();
-  const canvas = document.createElement('canvas');
-  canvas.width = Width;
-  canvas.height = Height;
-  const context = canvas.getContext('2d');
-  if (context === null) throw new Error('No canvas');
-  context.drawImage(image, 0, 0, Width, Height);
-  const blob = await new Promise<Blob | null>((resolve) =>
-    canvas.toBlob(resolve, 'image/jpeg', Jpeg),
-  );
-  if (blob === null) throw new Error('No image');
-  return new File([blob], `${name}.jpg`, { type: 'image/jpeg' });
+export function posterFile(svg: SVGSVGElement, name: string): Promise<File> {
+  return svgImageFile(svg, { width: Width, height: Height }, name, 'image/jpeg', Jpeg);
 }
 
 /** The poster with a button that saves it as the cover. */

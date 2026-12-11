@@ -33,6 +33,11 @@ section becomes the notes of the GitHub release.
   Wikidata (a summit's elevation, a tower's height, a dam's length, a
   lake's area), in the leg's sights, the booklet and on the companion.
   Sights found earlier get their sizes when looked up again.
+- Share a recorded flight as an image: in the logbook, an opened flight
+  makes a 1600×900 card with the route, the day, the aircraft, distance,
+  air time, highest altitude, the landing's stars, the badges it earned,
+  the track in the colours of its height and the altitude profile; save
+  it as PNG or copy it to paste into a chat.
 - Sights have 1 to 3 stars for how well known they are (how many
   Wikipedias write about them), in the leg's sights and the booklet.
 

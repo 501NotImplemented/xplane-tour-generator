@@ -2393,6 +2393,19 @@ button.dragging {
   flex: none;
 }
 
+.flight-share {
+  margin: 8px 0;
+}
+
+.flight-card-image {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  margin-top: 6px;
+  border-radius: 8px;
+}
+
 .route-strip svg {
   display: block;
   width: 100%;
