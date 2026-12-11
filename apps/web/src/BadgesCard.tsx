@@ -27,6 +27,7 @@ import {
   type BadgesResponse,
 } from '@xtour/core';
 import { api } from './api-client';
+import { BadgeIcons } from './badge-icons';
 import {
   DotColours,
   FamilyCorners,
@@ -83,7 +84,7 @@ function Shape({
 export function BadgeMedal({ badge, label }: { badge: BadgeState; label: string }) {
   const colours = badge.tier === null ? LockedColours : TierColours[badge.tier];
   const corners = FamilyCorners[badge.family];
-  const Icon = FamilyIcons[badge.family];
+  const Icon = BadgeIcons[badge.id] ?? FamilyIcons[badge.family];
   const dots = badge.levels > 1 ? badge.levels : 0;
   const firstDot = Medal.centre - (dots - 1) * Medal.dotSpacing * Medal.half;
   const iconAt = Medal.centre - Medal.iconSize * Medal.half;
