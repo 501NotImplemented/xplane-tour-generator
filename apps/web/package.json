@@ -1,6 +1,6 @@
 {
   "name": "@xtour/web",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "private": true,
   "type": "module",
   "description": "The user interface: a React page served by the local server and shown in an app-mode browser window.",
