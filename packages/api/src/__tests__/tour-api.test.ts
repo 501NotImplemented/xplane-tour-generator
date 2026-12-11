@@ -806,6 +806,27 @@ describe('tour API', () => {
     ).toBe('unknown-departure');
   });
 
+  it('offers a $100 hamburger that saves as a two-leg tour', async () => {
+    const { api } = await withLibrary();
+    const result = api.hamburger({
+      departure: 'G55',
+      aircraftClass: AircraftClassId.lightPiston,
+      seed: 'lunch',
+      plannedAt: '2027-06-15T06:00:00Z',
+    });
+    expect(result.candidates.length).toBeGreaterThan(0);
+    expect(result.provenance.kind).toBe(ProvenanceKind.calculated);
+    expect(result.candidates.every((candidate) => candidate.legs.length === 2)).toBe(true);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Lunch', request: result.request, rank: 1 }),
+    );
+    expect(tour.stops.map((stop) => stop.ident)).toEqual([
+      'G55',
+      result.candidates[0]?.legs[0]?.to,
+      'G55',
+    ]);
+  });
+
   it('writes Little Navmap plans and opens one leg there', async () => {
     const { api, library } = await withLibrary();
     const base = path.join(present(directory), 'Little Navmap Files', 'Flight Plans');

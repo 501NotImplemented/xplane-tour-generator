@@ -70,7 +70,8 @@
     "legendOtherAirspace": "Otro espacio aéreo",
     "addToTour": "Añadir al tour abierto",
     "removeFromTour": "Quitar del tour abierto",
-    "departFromHere": "Salir desde aquí"
+    "departFromHere": "Salir desde aquí",
+    "hamburgerFromHere": "Hamburguesa de 100 $ desde aquí"
   },
   "airports": {
     "title": "Base de datos de aeropuertos",
@@ -282,6 +283,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, rumbo {{course}}° M (verdadero {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "circuito desde {{name}}",
+    "nameHamburger": "Hamburguesa de 100 $ en {{name}}",
     "namePointToPoint": "{{from}} a {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Radial desde un centro",
@@ -290,6 +292,9 @@
     "spokeStopsHint": "Cuántos aeródromos visita cada radio antes de volver a la base",
     "surprise": "Sorpréndame",
     "surpriseHint": "Un tour aleatorio: forma, base (si no se indica), escalas y destino. La aeronave, la fecha y los límites salen del formulario.",
+    "hamburger": "Hamburguesa de 100 $",
+    "hamburgerHint": "Desde la salida, ir a comer a un aeródromo cercano y volver el mismo día: varios aeródromos a elegir, hasta 100 NM en cada sentido.",
+    "hamburgerNoDeparture": "Indique primero la salida: la hamburguesa empieza en casa.",
     "nameHub": "radios desde {{name}}",
     "tourHub_one": "Radial desde {{ident}} {{name}}: {{count, number}} radio, de vuelta a la base; vuélelo en cualquier orden.",
     "tourHub_many": "Radial desde {{ident}} {{name}}: {{count, number}} de radios, cada uno de vuelta a la base; vuélelos en cualquier orden.",

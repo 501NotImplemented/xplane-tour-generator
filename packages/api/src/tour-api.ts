@@ -109,6 +109,7 @@ import {
   type FlightSummary,
   seedFromText,
   surpriseRoutes,
+  hamburgerRequest,
   type SurpriseRequest,
   type ScoreWeights,
   planWaypoints,
@@ -241,6 +242,7 @@ import {
   type CheckWeatherInput,
   type SaveFerryInput,
   type SurpriseInput,
+  type HamburgerInput,
   type ImportLnmplnInput,
   type LegInput,
   type ListToursInput,
@@ -807,6 +809,32 @@ export class TourApi {
         plannedAt: new Date(plannedAt ?? this.now()).toISOString(),
       },
       this.routePool(given.aircraftClass, [given.departure]),
+    );
+    return { ...result, provenance: this.calculated() };
+  }
+
+  /**
+   * The $100 hamburger: from the home airport out to a nearby field and
+   * back, each way within the badge's reach; every candidate is another field.
+   */
+  hamburger(input: HamburgerInput): GenerateCandidatesResult {
+    const { seed, plannedAt, ...given } = input;
+    const drawn =
+      seed === undefined
+        ? (this.options.drawSeed ?? (() => Math.floor(Math.random() * ApiLimit.seedRange)))()
+        : typeof seed === 'string'
+          ? seedFromText(seed)
+          : seed;
+    const request = hamburgerRequest({
+      ...Object.fromEntries(Object.entries(given).filter(([, value]) => value !== undefined)),
+      departure: given.departure,
+      aircraftClass: given.aircraftClass,
+      seed: drawn,
+      plannedAt: new Date(plannedAt ?? this.now()).toISOString(),
+    });
+    const result = generateRoutes(
+      request,
+      this.routePool(request.aircraftClass, [request.departure]),
     );
     return { ...result, provenance: this.calculated() };
   }

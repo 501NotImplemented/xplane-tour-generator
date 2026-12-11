@@ -70,7 +70,8 @@
     "legendOtherAirspace": "Outro espaço aéreo",
     "addToTour": "Adicionar ao tour aberto",
     "removeFromTour": "Remover do tour aberto",
-    "departFromHere": "Partir daqui"
+    "departFromHere": "Partir daqui",
+    "hamburgerFromHere": "Hambúrguer de US$ 100 daqui"
   },
   "airports": {
     "title": "Banco de dados de aeroportos",
@@ -282,6 +283,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, curso {{course}}° M (verdadeiro {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "circuito a partir de {{name}}",
+    "nameHamburger": "Hambúrguer de US$ 100 em {{name}}",
     "namePointToPoint": "{{from}} a {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Hub and spoke",
@@ -290,6 +292,9 @@
     "spokeStopsHint": "Quantos aeródromos cada raio visita antes de voltar à base",
     "surprise": "Surpreenda-me",
     "surpriseHint": "Um tour aleatório: formato, base (se não informada), paradas e destino. Aeronave, data e limites vêm do formulário.",
+    "hamburger": "Hambúrguer de US$ 100",
+    "hamburgerHint": "Da partida até um aeródromo próximo para almoçar e de volta no mesmo dia: alguns aeródromos para escolher, até 100 NM em cada sentido.",
+    "hamburgerNoDeparture": "Informe primeiro a partida: o hambúrguer começa em casa.",
     "nameHub": "raios a partir de {{name}}",
     "tourHub_one": "Hub and spoke a partir de {{ident}} {{name}}: {{count, number}} raio, de volta à base; voe em qualquer ordem.",
     "tourHub_many": "Hub and spoke a partir de {{ident}} {{name}}: {{count, number}} de raios, cada um de volta à base; voe-os em qualquer ordem.",

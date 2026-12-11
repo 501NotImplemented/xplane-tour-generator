@@ -70,7 +70,8 @@
     "legendOtherAirspace": "Autre espace aérien",
     "addToTour": "Ajouter au circuit ouvert",
     "removeFromTour": "Retirer du circuit ouvert",
-    "departFromHere": "Partir d'ici"
+    "departFromHere": "Partir d'ici",
+    "hamburgerFromHere": "Hamburger à 100 $ d’ici"
   },
   "airports": {
     "title": "Base de données des aéroports",
@@ -282,6 +283,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}} : {{distance, number}} NM, route {{course}}° M (vraie {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "boucle depuis {{name}}",
+    "nameHamburger": "Hamburger à 100 $ à {{name}}",
     "namePointToPoint": "{{from}} à {{to}}",
     "nameInCountry": "{{countries}} : {{route}}",
     "topologyHub": "En étoile",
@@ -290,6 +292,9 @@
     "spokeStopsHint": "Nombre d'aérodromes visités par chaque branche avant le retour à la base",
     "surprise": "Surprenez-moi",
     "surpriseHint": "Un circuit au hasard : forme, base (sauf si indiquée), escales et destination. L'aéronef, la date et les limites viennent du formulaire.",
+    "hamburger": "Hamburger à 100 $",
+    "hamburgerHint": "Depuis le départ, aller déjeuner sur un terrain voisin et revenir le jour même : quelques terrains au choix, 100 NM au plus dans chaque sens.",
+    "hamburgerNoDeparture": "Indiquez d’abord le départ : le hamburger part de chez vous.",
     "nameHub": "branches depuis {{name}}",
     "tourHub_one": "En étoile depuis {{ident}} {{name}} : {{count, number}} branche, avec retour à la base ; à effectuer dans n'importe quel ordre.",
     "tourHub_many": "En étoile depuis {{ident}} {{name}} : {{count, number}} de branches, chacune avec retour à la base ; à effectuer dans n'importe quel ordre.",

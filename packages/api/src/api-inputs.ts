@@ -304,6 +304,24 @@ export const SurpriseInput = z.object({
 });
 export type SurpriseInput = z.output<typeof SurpriseInput>;
 
+// --- hundred_dollar_hamburger -------------------------------------------------
+
+export const HamburgerInput = z.object({
+  departure: Ident.describe('The home airport: out from here to a nearby field and back'),
+  aircraftClass: AircraftClass,
+  allowClosed: z.boolean().optional(),
+  allowMilitary: z.boolean().optional(),
+  avoided: generatorFields.avoided,
+  preferred: generatorFields.preferred,
+  candidates: generatorFields.candidates,
+  seed: z
+    .union([z.number().int().nonnegative(), z.string().trim().min(1)])
+    .optional()
+    .describe('Same seed, same fields; absent: a new one'),
+  plannedAt: Instant.optional().describe('Departure of the first leg, ISO 8601; default now'),
+});
+export type HamburgerInput = z.output<typeof HamburgerInput>;
+
 // --- get_alternates ----------------------------------------------------------
 
 export const GetAlternatesInput = z.object({

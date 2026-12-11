@@ -71,7 +71,8 @@
     "legendOtherAirspace": "Інший повітряний простір",
     "addToTour": "Додати у відкритий тур",
     "removeFromTour": "Прибрати з відкритого туру",
-    "departFromHere": "Виліт звідси"
+    "departFromHere": "Виліт звідси",
+    "hamburgerFromHere": "Гамбургер за $100 звідси"
   },
   "airports": {
     "title": "База аеродромів",
@@ -289,6 +290,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, курс {{course}}° М (істинний {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° М",
     "nameLoop": "коло від {{name}}",
+    "nameHamburger": "Гамбургер за $100 у {{name}}",
     "namePointToPoint": "від {{from}} до {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Промені від бази",
@@ -297,6 +299,9 @@
     "spokeStopsHint": "Скільки аеродромів відвідати на кожному промені, перш ніж повернутися на базу",
     "surprise": "Випадковий тур",
     "surpriseHint": "Випадковий тур: схема, база (якщо не вказано), зупинки й пункт призначення. Клас ПС, дата й обмеження беруться з форми.",
+    "hamburger": "Гамбургер за $100",
+    "hamburgerHint": "Від аеропорту вильоту до сусіднього аеродрому на обід і назад того ж дня: кілька аеродромів на вибір, кожен бік до 100 NM.",
+    "hamburgerNoDeparture": "Спершу вкажіть аеропорт вильоту: гамбургер починається вдома.",
     "nameHub": "промені від {{name}}",
     "tourHub_one": "Промені від {{ident}} {{name}}: {{count, number}} промінь, кожен повертається на базу; етапи можна виконувати в будь-якому порядку.",
     "tourHub_few": "Промені від {{ident}} {{name}}: {{count, number}} промені, кожен повертається на базу; етапи можна виконувати в будь-якому порядку.",

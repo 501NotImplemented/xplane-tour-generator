@@ -198,7 +198,10 @@ export function App() {
   };
   const [toursRevision, setToursRevision] = useState(0);
   /** An airport picked on the map to plan a tour from. */
-  const [departFrom, setDepartFrom] = useState<{ readonly ident: string }>();
+  const [departFrom, setDepartFrom] = useState<{
+    readonly ident: string;
+    readonly hamburger?: boolean;
+  }>();
   // What the map shows: the tour list can keep the tours in view.
   const [mapView, setMapView] = useState<GeoBox>();
   const [xplane, setXPlane] = useState<XPlaneLinkStatus>();
@@ -547,9 +550,9 @@ export function App() {
                   setSelectedIdent(ident);
                 }}
                 onDeselect={() => setSelectedIdent(undefined)}
-                onDepart={(ident) => {
+                onDepart={(ident, hamburger) => {
                   setSelectedIdent(undefined);
-                  setDepartFrom({ ident });
+                  setDepartFrom(hamburger === true ? { ident, hamburger } : { ident });
                   setPlanMode(PlanMode.tour);
                   setSection(Section.plan);
                 }}

@@ -37,7 +37,8 @@ user wants an example.
 ## 2. Generate and compare
 
 - **Generate.** Call `generate_candidates` (or `surprise_me` when the user wants
-  to be surprised). Keep the returned `request`: the same request with its seed
+  to be surprised, or `hundred_dollar_hamburger` for a lunch trip out to a
+  nearby field and back). Keep the returned `request`: the same request with its seed
   and `plannedAt` gives the same routes, and saving needs it unchanged.
 - **Compare the candidates in a short table:** route idents, legs, total NM,
   flying time, days, score, and the warnings that matter. The score has parts

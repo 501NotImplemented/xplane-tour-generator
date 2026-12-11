@@ -81,8 +81,11 @@ export function GeneratorCard({
   onSaved,
   departure,
 }: {
-  /** An airport picked on the map to depart from; each new request fills the field. */
-  departure?: { readonly ident: string } | undefined;
+  /**
+   * An airport picked on the map to depart from; each new request fills the
+   * field, and with `hamburger` runs a $100 hamburger from it at once.
+   */
+  departure?: { readonly ident: string; readonly hamburger?: boolean } | undefined;
   onSelect: (route: DrawnRoute | undefined) => void;
   onSaved: (tour: Tour) => void;
 }) {
@@ -100,7 +103,10 @@ export function GeneratorCard({
   const update = (change: Partial<GeneratorForm>): void => setForm({ ...form, ...change });
 
   useEffect(() => {
-    if (departure !== undefined) setForm((current) => ({ ...current, departure: departure.ident }));
+    if (departure === undefined) return;
+    setForm((current) => ({ ...current, departure: departure.ident }));
+    if (departure.hamburger === true) void hamburger(departure.ident);
+    // Only a new pick runs it; the form's other fields are read as they are.
   }, [departure]);
   const pointToPoint = form.topology === RouteTopology.pointToPoint;
   const hub = form.topology === RouteTopology.hubAndSpoke;
@@ -203,6 +209,51 @@ export function GeneratorCard({
       setBusy(false);
     }
   };
+
+  /** The $100 hamburger: from the departure out to a nearby field and back. */
+  async function hamburger(ident: string = form.departure): Promise<void> {
+    const home = ident.trim().toUpperCase();
+    if (home === '') {
+      setError(t(CommonKey.generatorHamburgerNoDeparture));
+      return;
+    }
+    setBusy(true);
+    setError(undefined);
+    try {
+      const visited = form.avoidVisited ? (await api.pilotHistory()).visited : [];
+      const preferred =
+        PersonalFeatures && form.preferPersonal
+          ? (await ukrainianAirfields()).airfields.map((airfield) => airfield.ident)
+          : [];
+      const { aircraftClass, allowClosed, allowMilitary, avoided, plannedAt, ...rest } =
+        toSurpriseBody({ ...form, departure: home }, undefined, visited, preferred);
+      const next = await api.hamburger({
+        departure: home,
+        aircraftClass,
+        allowClosed,
+        allowMilitary,
+        ...(avoided === undefined ? {} : { avoided }),
+        ...(rest.preferred === undefined ? {} : { preferred: rest.preferred }),
+        ...(plannedAt === undefined ? {} : { plannedAt }),
+      });
+      setForm((current) => withRequest(current, next.request));
+      setPreset('');
+      setResult(next);
+      setRuns((current) => withRun(current, next));
+      setChosen(0);
+      onSelect(shownCandidate(next.candidates[0], next.request));
+      requestAnimationFrame(() =>
+        results.current?.scrollIntoView({
+          behavior: window.matchMedia(ReducedMotion).matches ? 'auto' : 'smooth',
+          block: 'start',
+        }),
+      );
+    } catch (failure) {
+      setError(errorText(failure, t));
+    } finally {
+      setBusy(false);
+    }
+  }
 
   const choosePreset = (id: TestPresetId | ''): void => {
     setPreset(id);
@@ -492,6 +543,14 @@ export function GeneratorCard({
           onClick={() => void surprise()}
         >
           {t(CommonKey.generatorSurprise)}
+        </button>{' '}
+        <button
+          type="button"
+          disabled={busy}
+          title={t(CommonKey.generatorHamburgerHint)}
+          onClick={() => void hamburger()}
+        >
+          {t(CommonKey.generatorHamburger)}
         </button>
       </form>
 

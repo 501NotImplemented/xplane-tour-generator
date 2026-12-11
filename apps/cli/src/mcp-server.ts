@@ -50,6 +50,7 @@ import {
   SaveTourInput,
   SearchAirportsInput,
   SurpriseInput,
+  HamburgerInput,
   TourIdInput,
   UpdateTourInput,
   type GenerateCandidatesResult,
@@ -172,6 +173,22 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: reading,
     },
     (input) => answer(() => slim(api.surprise(input))),
+  );
+
+  server.registerTool(
+    ToolName.hundredDollarHamburger,
+    {
+      title: '$100 hamburger',
+      description:
+        'Out to a nearby field for lunch and back the same day: from the home airport, ' +
+        'candidates of two legs, each to another field, each way within the reach of the ' +
+        '"$100 Hamburger" badge (100 NM, less for a class with shorter legs). Returns the ' +
+        'candidates as generate_candidates does; the returned request is what save_tour takes.' +
+        ' Example: {"departure":"UKLL","aircraftClass":"light-piston"}.',
+      inputSchema: HamburgerInput,
+      annotations: reading,
+    },
+    (input) => answer(() => slim(api.hamburger(input))),
   );
 
   server.registerTool(

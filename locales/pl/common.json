@@ -71,7 +71,8 @@
     "legendOtherAirspace": "Inna przestrzeń powietrzna",
     "addToTour": "Dodaj do otwartej trasy",
     "removeFromTour": "Usuń z otwartej trasy",
-    "departFromHere": "Wystartuj stąd"
+    "departFromHere": "Wystartuj stąd",
+    "hamburgerFromHere": "Hamburger za 100 $ stąd"
   },
   "airports": {
     "title": "Baza danych lotnisk",
@@ -289,6 +290,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, kurs {{course}}° M (rzeczywisty {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "pętla z {{name}}",
+    "nameHamburger": "Hamburger za 100 $: {{name}}",
     "namePointToPoint": "{{from}} – {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Hub i promienie",
@@ -297,6 +299,9 @@
     "spokeStopsHint": "Ile lotnisk odwiedza każdy promień, zanim wróci do bazy",
     "surprise": "Zaskocz mnie",
     "surpriseHint": "Losowa trasa: kształt, baza (jeśli nie podano), międzylądowania i cel. Statek powietrzny, data i limity pochodzą z formularza.",
+    "hamburger": "Hamburger za 100 $",
+    "hamburgerHint": "Z lotniska startu na obiad na pobliskie lądowisko i z powrotem tego samego dnia: kilka lądowisk do wyboru, do 100 NM w każdą stronę.",
+    "hamburgerNoDeparture": "Najpierw podaj lotnisko startu: hamburger zaczyna się w domu.",
     "nameHub": "promienie z {{name}}",
     "tourHub_one": "Hub i promienie z {{ident}} {{name}}: {{count, number}} promień, z powrotem do bazy; wykonuj w dowolnej kolejności.",
     "tourHub_few": "Hub i promienie z {{ident}} {{name}}: {{count, number}} promienie, każdy z powrotem do bazy; wykonuj je w dowolnej kolejności.",

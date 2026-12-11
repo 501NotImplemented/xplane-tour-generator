@@ -70,7 +70,8 @@
     "legendOtherAirspace": "Altro spazio aereo",
     "addToTour": "Aggiungi al tour aperto",
     "removeFromTour": "Rimuovi dal tour aperto",
-    "departFromHere": "Parti da qui"
+    "departFromHere": "Parti da qui",
+    "hamburgerFromHere": "Hamburger da 100 $ da qui"
   },
   "airports": {
     "title": "Database aeroporti",
@@ -282,6 +283,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, rotta {{course}}° M (vera {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "anello da {{name}}",
+    "nameHamburger": "Hamburger da 100 $ a {{name}}",
     "namePointToPoint": "da {{from}} a {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Hub e raggi",
@@ -290,6 +292,9 @@
     "spokeStopsHint": "Quanti aerodromi visita ogni raggio prima di tornare alla base",
     "surprise": "Sorprendimi",
     "surpriseHint": "Un tour casuale: forma, base (se non indicata), scali e destinazione. Aeromobile, data e limiti vengono dal modulo.",
+    "hamburger": "Hamburger da 100 $",
+    "hamburgerHint": "Dalla partenza a pranzo su un campo vicino e ritorno in giornata: alcuni campi tra cui scegliere, fino a 100 NM per tratta.",
+    "hamburgerNoDeparture": "Indica prima la partenza: l'hamburger parte da casa.",
     "nameHub": "raggi da {{name}}",
     "tourHub_one": "Hub e raggi da {{ident}} {{name}}: {{count, number}} raggio, con ritorno alla base; volabile in qualsiasi ordine.",
     "tourHub_many": "Hub e raggi da {{ident}} {{name}}: {{count, number}} di raggi, ciascuno con ritorno alla base; volabili in qualsiasi ordine.",

@@ -212,12 +212,29 @@ describe('saving a candidate', () => {
     ({ airports, legs: [], totalNm: 0, flightMinutes: 0, days: 1 }) as unknown as RouteCandidate;
 
   it('names a loop by its country and departure, not by idents', () => {
-    const loop = route([egelsbach, airport('EDFM', 'Mannheim City', 'DE'), egelsbach]);
+    const loop = route([
+      egelsbach,
+      airport('EDFM', 'Mannheim City', 'DE'),
+      airport('EDFZ', 'Mainz-Finthen', 'DE'),
+      egelsbach,
+    ]);
     const name = defaultTourName(loop, RouteTopology.radialLoop, t, 'en');
     expect(name).toMatch(new RegExp(`^${CommonKey.generatorNameInCountry} `, 'i'));
     expect(name).toContain('"countries":"Germany"');
     expect(name).toContain(CommonKey.generatorNameLoop);
     expect(name).not.toContain('EDFM');
+  });
+
+  it('names an out-and-back by the field it goes to: a $100 hamburger', () => {
+    const home = airport('X1', 'Home', null);
+    const lunch = route([home, airport('X2', 'Mannheim City', null), home]);
+    const words = ((key: string, values?: { name?: string }) =>
+      key === CommonKey.generatorNameHamburger
+        ? `$100 hamburger at ${values?.name}`
+        : key) as unknown as typeof t;
+    expect(defaultTourName(lunch, RouteTopology.radialLoop, words, 'en')).toBe(
+      '$100 hamburger at Mannheim City',
+    );
   });
 
   it('opens a name with a capital letter', () => {

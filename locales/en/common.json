@@ -69,7 +69,8 @@
     "legendOtherAirspace": "Other airspace",
     "addToTour": "Add to the open tour",
     "removeFromTour": "Remove from the open tour",
-    "departFromHere": "Depart from here"
+    "departFromHere": "Depart from here",
+    "hamburgerFromHere": "$100 hamburger from here"
   },
   "airports": {
     "title": "Airport database",
@@ -275,6 +276,7 @@
     "legText": "{{from}} {{fromName}} → {{to}} {{toName}}: {{distance, number}} NM, course {{course}}° M (true {{courseTrue}}°), {{duration}}, {{depart}} – {{arrive}} UTC",
     "alternate": "{{ident}} {{distance, number}} NM {{bearing}}° M",
     "nameLoop": "loop from {{name}}",
+    "nameHamburger": "$100 hamburger at {{name}}",
     "namePointToPoint": "{{from}} to {{to}}",
     "nameInCountry": "{{countries}}: {{route}}",
     "topologyHub": "Hub and spoke",
@@ -283,6 +285,9 @@
     "spokeStopsHint": "How many airfields each spoke visits before it returns to the base",
     "surprise": "Surprise me",
     "surpriseHint": "A random tour: shape, base (unless given), stops and destination. Aircraft, date and limits come from the form.",
+    "hamburger": "$100 Hamburger",
+    "hamburgerHint": "Out to a nearby field for lunch and back the same day, from the departure: a few fields to pick from, each way within 100 NM.",
+    "hamburgerNoDeparture": "Enter the departure first: the hamburger starts from home.",
     "nameHub": "spokes from {{name}}",
     "tourHub_one": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spoke, back to the base; fly it in any order.",
     "tourHub_other": "Hub and spoke from {{ident}} {{name}}: {{count, number}} spokes, each back to the base; fly them in any order.",
