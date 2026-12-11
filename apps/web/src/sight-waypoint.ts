@@ -3,10 +3,17 @@
  * the usual radius (RuleLimit.waypointRadiusNm, 2 NM), checked in flight
  * like any other waypoint.
  */
-import { greatCircleDistanceNm, type TourWaypoint } from '@xtour/core';
+import { greatCircleDistanceNm, type Sight, type TourWaypoint } from '@xtour/core';
 
 /** A waypoint this close to the sight is that sight's. */
 const SamePlaceNm = 0.05;
+
+/** Making a sight a mandatory waypoint of its leg, where the leg can be changed. */
+export interface SightWaypointAction {
+  readonly isWaypoint: (sight: Sight) => boolean;
+  readonly toggle: (sight: Sight) => void;
+  readonly busy?: boolean;
+}
 
 export interface SightPlace {
   readonly name: string;

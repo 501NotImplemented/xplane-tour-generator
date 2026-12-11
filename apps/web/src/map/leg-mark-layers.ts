@@ -70,7 +70,7 @@ export const AirspaceGroupColor: Readonly<Record<AirspaceGroup, string>> = {
 
 export interface LegMarkFeatures {
   readonly airspaces: FeatureCollection<Polygon, { name: string; group: AirspaceGroup }>;
-  readonly sights: FeatureCollection<Point, { name: string }>;
+  readonly sights: FeatureCollection<Point, { id: string; name: string }>;
   readonly points: FeatureCollection<Point, { name: string; compulsory: boolean }>;
 }
 
@@ -109,7 +109,7 @@ export function legMarkFeatures(marks: LegMarks): LegMarkFeatures {
       features: once(marks.sights, (sight) => sight.id).map((sight) => ({
         type: 'Feature',
         geometry: point(sight.longitude, sight.latitude),
-        properties: { name: sight.name },
+        properties: { id: sight.id, name: sight.name },
       })),
     },
     points: {
