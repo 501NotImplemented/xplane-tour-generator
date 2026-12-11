@@ -60,6 +60,7 @@ export * from './booklet/booklet-model';
 export * from './sights/sights.constants';
 export * from './sights/leg-sights';
 export * from './sights/sights-around';
+export * from './sights/sight-look';
 export * from './terrain/terrain.constants';
 export * from './terrain/route-strip';
 export * from './sights/airspace.constants';

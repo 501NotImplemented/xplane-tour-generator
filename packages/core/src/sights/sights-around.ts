@@ -29,7 +29,9 @@ export interface AircraftPosition extends GeoPoint {
 }
 
 /** A sight as seen from the aircraft. */
-export interface SightAround {
+export interface SightAround extends Pick<Sight, 'kind' | 'size'> {
+  /** How to tell it from the air, in the UI's words; absent: not worded yet. */
+  readonly look?: string;
   readonly id: string;
   readonly name: string;
   readonly stars: SightStarCount;
@@ -66,6 +68,8 @@ export function sightsAround(sights: readonly Sight[], position: AircraftPositio
       return {
         id: sight.id,
         name: sight.name,
+        kind: sight.kind,
+        ...(sight.size === undefined ? {} : { size: sight.size }),
         stars: sightStars(sight.sitelinks),
         distanceNm: Math.round(distanceNm * DistanceDecimals) / DistanceDecimals,
         clock,

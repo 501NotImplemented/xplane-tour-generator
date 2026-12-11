@@ -15,6 +15,7 @@ import {
   type GeoPoint,
   type Sight,
   type SightCandidate,
+  type SightSize,
 } from '@xtour/core';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -52,7 +53,7 @@ export function sightsQuery(box: GeoBox, languages: readonly string[]): string {
   const article = (variable: string, language: string) =>
     `OPTIONAL { ?${variable} schema:about ?item ; schema:isPartOf <https://${language}.wikipedia.org/> . }`;
   return [
-    'SELECT ?item ?itemLabel ?kind ?coord ?links ?article ?articleFallback WHERE {',
+    'SELECT ?item ?itemLabel ?kind ?coord ?links ?article ?articleFallback ?height ?length ?area ?elevation WHERE {',
     // In the written order: the box first, then the classes. Left to its
     // optimizer, Wikidata joins every mountain and castle on Earth first (15 s).
     '  hint:Query hint:optimizer "None" .',
@@ -63,6 +64,11 @@ export function sightsQuery(box: GeoBox, languages: readonly string[]): string {
       .join(', ')}))`,
     '  ?item wikibase:sitelinks ?links .',
     `  FILTER(?links >= ${SightLimit.minSitelinks})`,
+    // Sizes in SI units (normalized), for telling the sight from the air.
+    ...Object.entries(SizeProperties).map(
+      ([variable, property]) =>
+        `  OPTIONAL { ?item p:${property}/psn:${property}/wikibase:quantityAmount ?${variable} . }`,
+    ),
     `  ${article('article', first)}`,
     `  ${article('articleFallback', second)}`,
     `  SERVICE wikibase:label { bd:serviceParam wikibase:language "${[...new Set(safe)].join(',')}". }`,
@@ -78,6 +84,31 @@ const value = (binding: unknown, name: string): string | undefined => {
   const text = (cell as Record<string, unknown>).value;
   return typeof text === 'string' && text.trim() !== '' ? text : undefined;
 };
+
+/** Wikidata's size properties: height, length, area, elevation above sea level. */
+const SizeProperties = {
+  height: 'P2048',
+  length: 'P2043',
+  area: 'P2046',
+  elevation: 'P2044',
+} as const;
+
+function sizeOf(binding: unknown): { size?: SightSize } {
+  const size: { -readonly [K in keyof SightSize]: number } = {};
+  const read = (name: keyof typeof SizeProperties) => {
+    const number = Number(value(binding, name));
+    return Number.isFinite(number) && number > 0 ? number : undefined;
+  };
+  const height = read('height');
+  const length = read('length');
+  const area = read('area');
+  const elevation = read('elevation');
+  if (height !== undefined) size.heightM = height;
+  if (length !== undefined) size.lengthM = length;
+  if (area !== undefined) size.areaM2 = area;
+  if (elevation !== undefined) size.elevationM = elevation;
+  return Object.keys(size).length === 0 ? {} : { size };
+}
 
 /** The sights of a query answer; rows without a name, place or known class are dropped. */
 export function sightsFromAnswer(answer: unknown): SightCandidate[] {
@@ -105,6 +136,7 @@ export function sightsFromAnswer(answer: unknown): SightCandidate[] {
       latitude: Number(coordinates[2]),
       url: value(binding, 'article') ?? value(binding, 'articleFallback') ?? `${WikidataPage}${id}`,
       sitelinks: Number(value(binding, 'links') ?? 0),
+      ...sizeOf(binding),
     });
   }
   return found;

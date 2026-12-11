@@ -15,6 +15,7 @@ import {
   type LegAirspaces,
   type LegReportingPoints,
   type Sight,
+  sightLookText,
   sightStars,
 } from '@xtour/core';
 import { api } from './api-client';
@@ -43,7 +44,7 @@ export function SightList({
   distanceNm: number;
   heading: React.ReactNode;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   if (sights === null) return null;
   return (
     <section className="leg-sights">
@@ -65,6 +66,10 @@ export function SightList({
                 {sight.name}
               </a>
               <span className="muted"> ({sightKind(sight, t)})</span>
+              <br />
+              <span className="sight-look small muted">
+                {sightLookText(sight, (key) => t(key), i18n.language)}
+              </span>
             </li>
           ))}
         </ul>

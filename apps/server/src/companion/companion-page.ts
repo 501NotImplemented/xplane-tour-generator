@@ -25,6 +25,7 @@ h1{font-size:20px;margin:0 0 8px}h2{font-size:17px;margin:18px 0 6px;color:#9fb3
 .sight{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:4px 0}
 .sight .arrow{display:inline-block;width:1.2em;text-align:center;color:#7cc4ff}
 .sight .name{font-weight:600}
+.sight .look{flex-basis:100%;font-size:15px}
 .strip{display:block;width:100%;height:90px;background:#16202a;border-radius:6px}
 .ends{display:flex;justify-content:space-between}
 table{border-collapse:collapse;width:100%}td{padding:3px 6px;border-bottom:1px solid #26303a}
@@ -178,6 +179,7 @@ const CompanionScript = `'use strict';
       add(row, el('span', s.over ? S['companion.below']
         : S['companion.clock'].replace('{{clock}}', String(s.clock)) + ' · ' + s.distanceNm + ' NM'
           + (s.minutes === null ? '' : ' · ' + s.minutes + ' min'), 'muted'));
+      if (s.look) add(row, el('span', s.look, 'muted look'));
     });
   }
   function badges(state) {
