@@ -7,6 +7,7 @@ import {
   LiveRuleState,
   type CompanionBadge,
   type CompanionLeg,
+  type SightAround,
   type CompanionState,
   type LiveRule,
 } from '@xtour/core';
@@ -96,6 +97,28 @@ function legLines(t: (key: CompanionKey) => string, title: string, leg: Companio
   return lines;
 }
 
+const StarText = '*';
+
+/** "** Wawel Castle · 2 o'clock · 4.2 NM · 3 min": a sight near the aircraft. */
+export function sightLine(t: (key: CompanionKey) => string, sight: SightAround): string {
+  const stars = sight.stars === 0 ? '' : `${StarText.repeat(sight.stars)} `;
+  if (sight.over) return `${stars}${sight.name} · ${t('companion.below')}`;
+  const clock = t('companion.clock').replace('{{clock}}', String(sight.clock));
+  const minutes = sight.minutes === null ? '' : ` · ${sight.minutes} min`;
+  return `${stars}${sight.name} · ${clock} · ${sight.distanceNm} NM${minutes}`;
+}
+
+function sightLines(t: (key: CompanionKey) => string, sights: readonly SightAround[]): Line[] {
+  if (sights.length === 0) return [];
+  return [
+    { text: t('companion.sights'), style: CompanionLineStyle.heading },
+    ...sights.map((sight): Line => ({
+      text: sightLine(t, sight),
+      style: sight.over ? 'ok' : 'text',
+    })),
+  ];
+}
+
 /** "Greaser", "Crosswind Cowboy 2/3": a badge the last flight earned. */
 export function badgeLine(badge: CompanionBadge): string {
   return badge.levels > 1 ? `${badge.name} ${badge.level}/${badge.levels}` : badge.name;
@@ -138,6 +161,7 @@ export function companionLines(
   lines.push(...badgeLines(t, state.newBadges ?? []));
   if (state.current === null) lines.push({ text: t('companion.allDone'), style: 'ok' });
   else lines.push(...legLines(t, t('companion.current'), state.current));
+  lines.push(...sightLines(t, state.sights ?? []));
   lines.push(...ruleLines(t, state.liveRules));
   lines.push({ text: t('companion.weather'), style: 'heading' });
   lines.push({

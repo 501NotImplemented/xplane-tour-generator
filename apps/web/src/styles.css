@@ -2393,6 +2393,11 @@ button.dragging {
   flex: none;
 }
 
+.sight-stars {
+  color: #c99a2e;
+  letter-spacing: -0.05em;
+}
+
 .flight-badges {
   display: flex;
   flex-wrap: wrap;

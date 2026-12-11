@@ -22,6 +22,9 @@ h1{font-size:20px;margin:0 0 8px}h2{font-size:17px;margin:18px 0 6px;color:#9fb3
 .card{background:#1a2128;border-radius:10px;padding:12px 14px;margin:10px 0}
 .big{font-size:28px;font-weight:700;letter-spacing:.5px}
 .muted{color:#8a97a5}.warn{color:#f2b84b}.ok{color:#5fd38d}
+.sight{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:4px 0}
+.sight .arrow{display:inline-block;width:1.2em;text-align:center;color:#7cc4ff}
+.sight .name{font-weight:600}
 table{border-collapse:collapse;width:100%}td{padding:3px 6px;border-bottom:1px solid #26303a}
 code,.mono{font-family:ui-monospace,Consolas,monospace}
 input,button{font-size:20px;padding:8px 12px;border-radius:8px;border:1px solid #3a4652;background:#0c1014;color:#e8ecf0}
@@ -122,6 +125,21 @@ const CompanionScript = `'use strict';
       }).join(' · ')));
     }
   }
+  function sights(state) {
+    if (!state.sights || state.sights.length === 0) return;
+    add(app, el('h2', S['companion.sights']));
+    var card = add(app, el('div', null, 'card'));
+    state.sights.forEach(function (s) {
+      var row = add(card, el('div', null, s.over ? 'ok sight' : 'sight'));
+      // The arrow points where to look, from the nose.
+      var arrow = add(row, el('span', '▲', 'arrow'));
+      arrow.style.transform = 'rotate(' + s.relativeBearing + 'deg)';
+      add(row, el('span', (s.stars > 0 ? '★★★'.slice(0, s.stars) + ' ' : '') + s.name, 'name'));
+      add(row, el('span', s.over ? S['companion.below']
+        : S['companion.clock'].replace('{{clock}}', String(s.clock)) + ' · ' + s.distanceNm + ' NM'
+          + (s.minutes === null ? '' : ' · ' + s.minutes + ' min'), 'muted'));
+    });
+  }
   function badges(state) {
     if (!state.newBadges || state.newBadges.length === 0) return;
     add(app, el('h2', S['companion.newBadges']));
@@ -147,6 +165,7 @@ const CompanionScript = `'use strict';
     badges(state);
     if (state.current === null) add(app, el('p', S['companion.allDone'], 'ok'));
     else leg(S['companion.current'], state.current);
+    sights(state);
     if (state.liveRules.length > 0) {
       add(app, el('h2', S['companion.rules']));
       var rules = add(app, el('div', null, 'card'));

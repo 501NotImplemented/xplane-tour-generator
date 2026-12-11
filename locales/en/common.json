@@ -952,7 +952,9 @@
       "island": "island",
       "national-park": "national park"
     },
-    "lookingUp": "Asking Wikidata… The first lookup of a leg can take up to a minute; then it is kept."
+    "lookingUp": "Asking Wikidata… The first lookup of a leg can take up to a minute; then it is kept.",
+    "stars_one": "{{count}} star: {{sitelinks}} Wikipedias write about it",
+    "stars_other": "{{count}} stars: {{sitelinks}} Wikipedias write about it"
   },
   "vrp": {
     "title": "VFR reporting points",
@@ -1349,7 +1351,10 @@
     "ruleBroken": "broken",
     "ruleAfterLanding": "checked after landing",
     "ruleShown": "shown only",
-    "newBadges": "New badges from the last flight"
+    "newBadges": "New badges from the last flight",
+    "sights": "Sights nearby",
+    "clock": "{{clock}} o'clock",
+    "below": "below you"
   },
   "weather": {
     "check": "Check the weather",

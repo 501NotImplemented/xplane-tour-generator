@@ -22,6 +22,9 @@ import {
   badgesOfFlight,
   type CompanionBadge,
   type CompanionState,
+  sightsAround,
+  type Sight,
+  type SightAround,
   type RecorderStatus,
   type MetarReport,
   Application,
@@ -394,6 +397,37 @@ async function main(): Promise<void> {
       : undefined;
 
   const areaOutlines = new AreaOutlines(assets.areas);
+  const legSights = legSightsLookup({
+    fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),
+    store: folderSightStore(path.join(directories.data, FileName.sights)),
+  });
+  // The current leg's sights for the companion: looked up once per leg, never waited for.
+  let companionLegSights: { key: string; sights: readonly Sight[] | undefined } | undefined;
+  const sightsNearAircraft = (leg: CompanionState['current']): SightAround[] => {
+    const position = flightService.position();
+    if (leg === null || position === undefined) return [];
+    const from = airports.airport(leg.from.ident);
+    const to = airports.airport(leg.to.ident);
+    if (from === undefined || to === undefined) return [];
+    const language = settings.ui.language;
+    const key = `${leg.from.ident}>${leg.to.ident}:${language}`;
+    if (companionLegSights?.key !== key) {
+      const entry: { key: string; sights: readonly Sight[] | undefined } = {
+        key,
+        sights: undefined,
+      };
+      companionLegSights = entry;
+      legSights({ from, to }, language).then(
+        (found) => {
+          entry.sights = found;
+        },
+        () => {
+          entry.sights = [];
+        },
+      );
+    }
+    return sightsAround(companionLegSights.sights ?? [], position);
+  };
   const metars = metarLookup(fetchJson);
 
   // The second-screen companion: its own listener on the home network,
@@ -440,6 +474,7 @@ async function main(): Promise<void> {
   const companionNow = async (): Promise<CompanionState> => {
     const status = flightService.status();
     const newBadges = await lastFlightBadges(status.lastFlight);
+    const sightsOf = (view: CompanionState) => sightsNearAircraft(view.current);
     const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
     const airport = (ident: string) => airports.airport(ident);
     const view = companionState({
@@ -452,7 +487,8 @@ async function main(): Promise<void> {
     });
     const destination = view.current?.to.ident;
     const known = destination === undefined ? undefined : airports.airport(destination);
-    if (known === undefined || destination === undefined) return { ...view, newBadges };
+    if (known === undefined || destination === undefined)
+      return { ...view, newBadges, sights: sightsOf(view) };
     const fresh =
       companionMetar?.ident === destination &&
       Date.now() - companionMetar.at < CompanionMetarMinutes * MillisecondsPerMinute;
@@ -464,7 +500,7 @@ async function main(): Promise<void> {
         report: reports?.[destination] ?? null,
       };
     }
-    return { ...view, metar: companionMetar?.report ?? null, newBadges };
+    return { ...view, metar: companionMetar?.report ?? null, newBadges, sights: sightsOf(view) };
   };
   const companionText = (key: string): string =>
     locales.translate(settings.ui.language, I18nNamespace.common, key);
@@ -556,10 +592,7 @@ async function main(): Promise<void> {
     metars,
     tafs: tafLookup(fetchJson),
     companion,
-    legSights: legSightsLookup({
-      fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),
-      store: folderSightStore(path.join(directories.data, FileName.sights)),
-    }),
+    legSights,
     legReportingPoints: reportingPointsLookup({
       apiKey: () => settings.sources.openAipApiKey,
       fetchWithKey: httpFetchWithKey(WikimediaUserAgent),
