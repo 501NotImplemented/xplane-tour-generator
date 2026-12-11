@@ -21,13 +21,14 @@
  * legs wait for civil daylight, and legs that cannot have it are marked.
  * Courses and bearings carry the magnetic variation of the planned date.
  */
-import { planMustPass } from './must-pass';
+import { mustPassPull, pendingPlaces, planMustPass } from './must-pass';
 import { withCustomsStops } from '../customs/customs';
 import { greatCircleDistanceNm, initialCourseTrue } from '../geo/great-circle';
 import { fitsAircraft, isHub } from './airport-suitability';
 import {
   AircraftClasses,
   ChoiceWeight,
+  MustPassSteer,
   GeneratorLimit,
   MinimumProgressShare,
   RouteTopology,
@@ -394,9 +395,11 @@ function walkSegment(
   const middle = (legMin + legMax) * Half;
   const halfRange = Math.max((legMax - legMin) * Half, 1);
   const preferred = new Set((plan.request.preferred ?? []).map((ident) => ident.toUpperCase()));
+  const places = plan.request.mustPass ?? [];
 
   for (let stop = 0; stop < stops; stop += 1) {
     const current = route[route.length - 1] as GeneratorAirport;
+    const pending = places.length === 0 ? [] : pendingPlaces(route, places, MustPassSteer.passedNm);
     const legsAfter = stops - stop;
     const toEndNow = greatCircleDistanceNm(current, end);
     const choices: { airport: GeneratorAirport; leg: number }[] = [];
@@ -422,6 +425,9 @@ function walkSegment(
             ? ChoiceWeight.gateway3d
             : 1) *
         (preferred.has(airport.ident) ? ChoiceWeight.preferred : 1) *
+        (pending.length === 0
+          ? 1
+          : 1 + MustPassSteer.weight * mustPassPull(current, airport, pending, legMax)) *
         (firstWeight === undefined ? 1 : firstWeight(airport)),
       random,
     );

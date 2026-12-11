@@ -20,6 +20,38 @@ export const MustPassLimit = {
   maxPoints: 20,
 } as const;
 
+/**
+ * How much a next stop helps the route past the places not yet passed:
+ * 0 when none is left or the leg to it bends a whole longest leg away
+ * from each, 1 when it passes one straight. The walk weighs stops by it.
+ */
+export function mustPassPull(
+  from: GeoPoint,
+  to: GeoPoint,
+  pending: readonly GeoPoint[],
+  legMax: number,
+): number {
+  let best = 0;
+  for (const point of pending) {
+    best = Math.max(best, 1 - detourOf(from, point, to) / Math.max(legMax, 1));
+  }
+  return best;
+}
+
+/** The places no leg of the route so far passes within `passedNm` of its course. */
+export function pendingPlaces(
+  route: readonly GeoPoint[],
+  points: readonly GeoPoint[],
+  passedNm: number,
+): GeoPoint[] {
+  return points.filter(
+    (point) =>
+      !route
+        .slice(1)
+        .some((to, index) => detourOf(route[index] as GeoPoint, point, to) <= passedNm),
+  );
+}
+
 export interface MustPassPlan {
   /** Per leg: the points flown through, in the order flown. */
   readonly paths: readonly (readonly GeoPoint[])[];
@@ -28,7 +60,8 @@ export interface MustPassPlan {
   readonly detourNm: number;
 }
 
-const detourOf = (from: GeoPoint, point: GeoPoint, to: GeoPoint): number =>
+/** How much longer a leg gets by bending through the point, NM. */
+export const detourOf = (from: GeoPoint, point: GeoPoint, to: GeoPoint): number =>
   greatCircleDistanceNm(from, point) +
   greatCircleDistanceNm(point, to) -
   greatCircleDistanceNm(from, to);

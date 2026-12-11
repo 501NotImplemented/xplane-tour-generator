@@ -9,6 +9,7 @@ import {
 } from '../generator-types';
 import { generateRoutes } from '../route-generator';
 import { pathDistanceNm } from '../route-builder';
+import { planMustPass } from '../must-pass';
 import { legSightPlaces, SightIndex } from '../../sights/sight-index';
 import { SightKind } from '../../sights/sights.constants';
 
@@ -551,5 +552,14 @@ describe('places to fly over', () => {
       expect((candidate.waypoints ?? []).flat()).toHaveLength(1);
     }
     expect(generateRoutes(loop, pool).candidates[0]?.waypoints).toBeUndefined();
+  });
+
+  it('picks stops that bring the route past the place', () => {
+    const far = { latitude: 51.7, longitude: 32.5 };
+    const detours = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((seed) => {
+      const best = present(generateRoutes({ ...loop, seed, mustPass: [far] }, pool).candidates[0]);
+      return present(planMustPass(best.airports, [far])).detourNm;
+    });
+    expect(detours.reduce((sum, nm) => sum + nm, 0) / detours.length).toBeLessThan(6);
   });
 });

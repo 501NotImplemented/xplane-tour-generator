@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { planMustPass } from '../must-pass';
+import { mustPassPull, pendingPlaces, planMustPass } from '../must-pass';
 
 const a = { latitude: 50, longitude: 24 };
 const b = { latitude: 50, longitude: 26 };
@@ -26,5 +26,21 @@ describe('planMustPass', () => {
 
   it('has nothing to plan without a leg', () => {
     expect(planMustPass([a], [{ latitude: 50, longitude: 25 }])).toBeUndefined();
+  });
+});
+
+describe('steering toward places', () => {
+  const place = { latitude: 50.02, longitude: 25 };
+
+  it('pulls toward a stop whose leg passes a place, less the more it bends', () => {
+    expect(mustPassPull(a, b, [place], 100)).toBeGreaterThan(0.95);
+    expect(mustPassPull(a, c, [place], 100)).toBeLessThan(mustPassPull(a, b, [place], 100));
+    expect(mustPassPull(a, b, [], 100)).toBe(0);
+  });
+
+  it('forgets a place once a leg passes it', () => {
+    expect(pendingPlaces([a], [place], 5)).toEqual([place]);
+    expect(pendingPlaces([a, b], [place], 5)).toEqual([]);
+    expect(pendingPlaces([a, c], [place], 5)).toEqual([place]);
   });
 });
