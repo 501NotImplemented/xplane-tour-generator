@@ -1357,7 +1357,8 @@
     "newBadges": "New badges from the last flight",
     "sights": "Sights nearby",
     "clock": "{{clock}} o'clock",
-    "below": "below you"
+    "below": "below you",
+    "groundAhead": "Highest ground ahead: {{feet}} ft in {{distance}} NM"
   },
   "weather": {
     "check": "Check the weather",
@@ -2088,5 +2089,13 @@
     "stages_other": "Stages: {{count}} of {{total}}",
     "summary_one": "{{count}} stage leg and {{transfers}} positioning legs, {{nm}} NM.",
     "summary_other": "{{count}} stage legs and {{transfers}} positioning legs, {{nm}} NM."
+  },
+  "terrain": {
+    "title": "Ground along the leg",
+    "highest": "Highest ground {{feet}} ft, {{distance}} NM from {{from}}",
+    "planned": "planned {{feet}} ft",
+    "low": "The planned altitude is less than 1,000 ft above the highest ground on the way.",
+    "source": "Heights:",
+    "failed": "The ground along the leg could not be loaded."
   }
 }

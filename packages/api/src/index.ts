@@ -26,6 +26,7 @@ export * from './aircraft-profile-library';
 export * from './award-library';
 export * from './badge-store';
 export * from './wikidata-sights';
+export * from './route-terrain';
 export * from './openaip-reporting-points';
 export * from './openaip-airspaces';
 export * from './catalog';

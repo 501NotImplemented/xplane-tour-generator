@@ -22,6 +22,12 @@ section becomes the notes of the GitHub release.
   low to red high, and the replay has an altitude profile in the same
   colours: the moment as a line, gaps shaded; click or drag it to move
   the replay.
+- Route strip: the ground along an opened leg (and on each leg card of
+  the booklet) with the planned altitude, the leg's sights as ticks, the
+  highest ground named, and a warning when the planned altitude clears
+  it by less than 1,000 ft. On the companion the aircraft rides on the
+  strip, with "highest ground ahead". Heights from Open-Meteo
+  (Copernicus DEM), kept once looked up; legs up to 400 NM.
 - Sights have 1 to 3 stars for how well known they are (how many
   Wikipedias write about them), in the leg's sights and the booklet.
 

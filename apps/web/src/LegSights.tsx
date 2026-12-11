@@ -18,6 +18,7 @@ import {
   sightStars,
 } from '@xtour/core';
 import { api } from './api-client';
+import { RouteStrip } from './RouteStrip';
 import {
   airspaceAlong,
   airspaceKind,
@@ -174,10 +175,13 @@ export function LegSights({
   from,
   to,
   distanceNm,
+  plannedFeet,
 }: {
   from: string;
   to: string;
   distanceNm: number;
+  /** The leg's planned altitude for the route strip, ft; undefined: none. */
+  plannedFeet?: number | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const [sights, setSights] = useState<Loading<readonly Sight[] | null>>('loading');
@@ -219,6 +223,13 @@ export function LegSights({
 
   return (
     <div className="leg-on-the-way">
+      <RouteStrip
+        from={from}
+        to={to}
+        distanceNm={distanceNm}
+        plannedFeet={plannedFeet}
+        sights={loaded(sights) ?? []}
+      />
       <SightList
         sights={sights}
         distanceNm={distanceNm}

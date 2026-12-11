@@ -90,7 +90,8 @@
     "sights": "Варто звернути увагу під час планування маршруту: Wikidata (CC0), не далі {{corridor}} NM від лінії шляху.",
     "reportingPoints": "Контрольні пункти VFR: openAIP (www.openaip.net), CC BY-NC 4.0; звірте з офіційним AIP.",
     "airspaces": "Повітряні простори: openAIP (www.openaip.net), CC BY-NC 4.0; межі й час дії звірте з AIP і NOTAM.",
-    "made": "Створено в {{application}} {{version}}, {{date}}."
+    "made": "Створено в {{application}} {{version}}, {{date}}.",
+    "terrain": "Рельєф уздовж етапів: Open-Meteo elevation (open-meteo.com), Copernicus DEM GLO-90, CC BY 4.0; висоти через приблизно 90 м, тож щогла чи вузька вершина можуть випасти."
   },
   "grand": {
     "title": "Буклет гранд-туру",

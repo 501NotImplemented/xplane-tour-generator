@@ -26,6 +26,7 @@ import {
   type MetarReports,
   type TafReports,
   type Sight,
+  type RouteStrip,
   type SourceSettings,
   type PathSettings,
   type CatalogSettings,
@@ -58,6 +59,7 @@ import {
   type AwardLibrary,
   type BadgeStore,
   type TimetableLibrary,
+  type TerrainLeg,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
 import type { Logger } from '../logging';
@@ -155,6 +157,8 @@ export interface HttpServerServices {
   readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
   /** Sights along a leg (Wikidata); absent: the endpoint answers 503. */
   readonly legSights?: (leg: SightsLeg, language: string) => Promise<Sight[]>;
+  /** The ground under a leg (Open-Meteo); null: a leg too long for a strip. */
+  readonly legTerrain?: (leg: TerrainLeg) => Promise<RouteStrip | null>;
   /** VFR reporting points of a leg (openAIP); absent: the endpoint answers 503. */
   readonly legReportingPoints?: (
     from: ReportingLegEnd,
@@ -448,6 +452,22 @@ export async function createHttpServer(services: HttpServerServices) {
         'Wikidata lookup failed',
       );
       return reply.code(HttpStatus.badGateway).send({ error: 'Wikidata lookup failed' });
+    }
+  });
+
+  app.get(ApiPath.legTerrain, async (request, reply) => {
+    const leg = legEnds(request.query);
+    if ('error' in leg) return reply.code(leg.error).send({ error: 'two known airports needed' });
+    if (services.legTerrain === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'offline' });
+    try {
+      return await services.legTerrain(leg);
+    } catch (error) {
+      services.logger.warn(
+        { err: error, from: leg.from.ident, to: leg.to.ident },
+        'Elevation lookup failed',
+      );
+      return reply.code(HttpStatus.badGateway).send({ error: 'Elevation lookup failed' });
     }
   });
 
