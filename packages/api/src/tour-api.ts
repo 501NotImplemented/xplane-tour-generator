@@ -591,7 +591,7 @@ function stageBriefing(stage: CyclingStage): string {
       'Climbs to fly over:',
       ...stage.climbs.map(
         (climb) =>
-          `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${climb.category === 'summit' ? ' (summit finish)' : ` (category ${climb.category})`}`,
+          `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${climb.category === 'summit' ? ' (summit finish)' : climb.category === null ? '' : ` (category ${climb.category})`}`,
       ),
     );
   }

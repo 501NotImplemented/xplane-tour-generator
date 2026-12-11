@@ -35,8 +35,8 @@ export interface CyclingPlace extends GeoPoint {
 }
 
 export interface CyclingClimb extends CyclingPlace {
-  /** As the organiser grades it: "HC", "1", "2"…; "summit" for a summit finish. */
-  readonly category: string;
+  /** As the organiser grades it: "HC", "1", "2"…; "summit" for a summit finish; null: not graded. */
+  readonly category: string | null;
   readonly elevationMeters: number | null;
 }
 
