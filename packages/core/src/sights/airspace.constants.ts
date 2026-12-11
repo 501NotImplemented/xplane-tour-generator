@@ -87,6 +87,10 @@ export const AirspaceLimit = {
   maxSpanDegrees: 4,
   /** The course line is tested at points this far apart. */
   sampleNm: 0.5,
+  /** The course line is tested this often for the countries it flies over. */
+  countrySampleNm: 2,
+  /** Countries flown over between the airports whose airspaces are fetched, at most. */
+  maxCountriesOnTheWay: 4,
   /** Airspaces shown per leg at most, in the order they are met. */
   perLeg: 30,
   /** A country's airspaces are fetched again after this many days. */

@@ -18,6 +18,8 @@ section becomes the notes of the GitHub release.
   `hundred_dollar_hamburger`.
 - The booklet's route map shows each leg's sights and VFR reporting
   points.
+- A leg's airspaces include those of a country it flies over between its
+  airports (Kraków → Budapest: Slovakia).
 - Grand tours clear customs at the border too: an airport of entry is put
   in on each side of a border leg where a target is not one.
 - Clear customs at the border: airports of entry for the UK, Ireland,

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { AirspaceKind, AltitudeDatum, AltitudeUnit } from '../airspace.constants';
 import {
+  countriesOnTheWay,
   insidePolygon,
   legAirspaces,
   limitFeet,
@@ -87,6 +88,38 @@ describe('airspaces on a leg', () => {
     expect(limitText(level(65))).toBe('FL 065');
     expect(limitText({ value: 1000, unit: AltitudeUnit.feet, datum: AltitudeDatum.ground })).toBe(
       '1000 ft AGL',
+    );
+  });
+});
+
+describe('the countries a leg flies over', () => {
+  const square = (code: string, west: number, south: number, size: number) => ({
+    code,
+    name: code,
+    polygons: [
+      [
+        [
+          [west, south],
+          [west + size, south],
+          [west + size, south + size],
+          [west, south + size],
+          [west, south],
+        ] as [number, number][],
+      ],
+    ],
+  });
+  // West to east along 50°N: Poland, Slovakia, Hungary, side by side.
+  const outlines = [square('PL', 20, 49, 2), square('SK', 22, 49, 2), square('HU', 24, 49, 2)];
+  const from = { ident: 'AAAA', latitude: 50, longitude: 20.5, country: 'PL' };
+  const to = { ident: 'BBBB', latitude: 50, longitude: 25.5, country: 'HU' };
+
+  it('names the third country between the airports', () => {
+    expect(countriesOnTheWay(from, to, outlines)).toEqual(['SK']);
+  });
+
+  it('names none when the leg stays at home', () => {
+    expect(countriesOnTheWay(from, { ...to, longitude: 21.5, country: 'PL' }, outlines)).toEqual(
+      [],
     );
   });
 });

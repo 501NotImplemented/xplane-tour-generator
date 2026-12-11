@@ -92,6 +92,22 @@ describe('airspaces from openAIP', () => {
     expect(store.kept.get('DE')?.airspaces).toHaveLength(1);
   });
 
+  it('also fetches the countries the leg flies over', async () => {
+    const asked: string[] = [];
+    const lookup = airspacesLookup({
+      apiKey: () => 'key',
+      fetchWithKey: async (url) => {
+        asked.push(url);
+        return { totalPages: 1, items: [] };
+      },
+      store: memoryStore(),
+      now: () => new Date('2026-12-05T00:00:00Z'),
+      countriesOnTheWay: async () => ['SK'],
+    });
+    await lookup({ ...from, country: 'PL' }, { ...to, country: 'HU' });
+    expect(asked.map((url) => /country=([A-Z]{2})/.exec(url)?.[1])).toEqual(['PL', 'SK', 'HU']);
+  });
+
   it('asks for a key when there is none', async () => {
     const lookup = airspacesLookup({
       apiKey: () => null,
