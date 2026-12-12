@@ -11,7 +11,7 @@ export const Application = {
   idLowerCase: 'xtour-generator',
   /** Product name. Shown untranslated, like any brand name. */
   displayName: 'X-Plane Tour Generator',
-  version: '0.9.5',
+  version: '0.9.6',
 } as const;
 
 /** Minimum X-Plane version the simulator integration supports (plan, section 11). */
