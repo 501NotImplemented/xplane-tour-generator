@@ -90,6 +90,8 @@ export * from './grand-tour/grand-tour';
 export * from './grand-tour/grand-tour.constants';
 export * from './grand-tour/grand-tour-types';
 export * from './grand-tour/grand-tour-progress';
+export * from './grand-tour/built-in-grand-tour';
+export * from './grand-tour/great-loop-of-poland';
 export * from './event/event';
 export * from './event/event-catalog';
 export * from './airline/airline-network';
