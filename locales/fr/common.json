@@ -336,6 +336,7 @@
     "sourceAll": "Tous",
     "sourceMine": "Les miens",
     "sourceCommunity": "Communauté",
+    "sourceExamples": "Exemples",
     "sourceLabel": "Circuits de qui",
     "filterContinent": "Continent",
     "filterCountries": "Pays",
@@ -652,7 +653,11 @@
     "colCountry": "Pays",
     "colBase": "Base",
     "colRoutes": "Routes",
-    "notOpened": "La base et les routes s'affichent une fois la compagnie ouverte.",
+    "filterCountry": "Pays",
+    "filterCountryAny": "Tous les pays",
+    "filterBase": "Base",
+    "filterBasePlaceholder": "Code d’aéroport, p. ex. LFPG",
+    "factsOf2014": "La base et les routes marquées 2014 viennent d’OpenFlights, état de juin 2014 ; ouvrez une compagnie pour voir les actuelles.",
     "shownOf": "{{shown}} affichées sur {{total}} : saisissez un nom ou un code pour trouver les autres.",
     "planTour": "Planifier un circuit",
     "colFrom": "De",
@@ -681,6 +686,9 @@
     "recAirborne": "En vol",
     "recLandingRoll": "Roulage à l'atterrissage",
     "recOff": "Enregistrement désactivé",
+    "recNoPlugin": "Pas de plugin dans X-Plane",
+    "recWaiting": "L’enregistrement attend X-Plane",
+    "attention": "demande votre attention",
     "theme": "Thème",
     "themeSystem": "Comme Windows",
     "themeDay": "Jour",
@@ -775,7 +783,8 @@
     "checksum": "Un fichier du paquet a été modifié ou endommagé.",
     "bad-tour": "Le circuit du paquet est illisible.",
     "bad-series": "Impossible de créer la série : il faut un pays, une base avec un rayon, ou des aéroports de départ.",
-    "no-navdata": "Les données de navigation d'X-Plane (earth_awy.dat, CIFP) sont introuvables : indiquez le dossier d'X-Plane dans Paramètres."
+    "no-navdata": "Les données de navigation d'X-Plane (earth_awy.dat, CIFP) sont introuvables : indiquez le dossier d'X-Plane dans Paramètres.",
+    "no-airline-routes": "Les données ouvertes n’ont aucune route pour cette compagnie : aucun de ses vols n’a encore été enregistré. Choisissez une autre compagnie, ou indiquez vous-même ses routes dans « Vos propres routes » sous la liste."
   },
   "testTours": {
     "alaska": "Une boucle d'étapes courtes depuis Merrill Field, Anchorage, en monomoteur à pistons à la mi-janvier. Les aérodromes sont très éloignés, beaucoup ont des pistes en gravier, et certaines étapes n'ont aucun aérodrome de dégagement à portée : vérifiez le carburant avant chaque étape. Le jour ne dure qu'environ six heures, alors partez tôt à chaque étape.",
@@ -796,6 +805,12 @@
     "simBrief": "Planifier {{from}} → {{to}} dans SimBrief",
     "times": "{{depart}} – {{arrive}} UTC",
     "courseTrue": "route vraie {{course}}°",
+    "departureAirport": "Aérodrome de départ",
+    "destinationAirport": "Aérodrome de destination",
+    "onTheWay": "En route",
+    "weather": "Météo",
+    "elevationLabel": "Altitude",
+    "feetValue": "{{feet, number}} ft",
     "elevation": "Altitude {{feet, number}} ft",
     "runways": "Pistes",
     "runway": "{{name}} : {{length, number}} × {{width, number}} m, {{surface}}",
@@ -805,6 +820,7 @@
     "charts": "Cartes",
     "chartsAccount": "compte VATSIM gratuit",
     "chartsSubscription": "abonnement",
+    "chartsRegistration": "compte gratuit requis",
     "wikipediaFailed": "Impossible de joindre Wikipédia.",
     "metar": "Obtenir le METAR",
     "metarAgain": "Actualiser le METAR",
@@ -1250,6 +1266,7 @@
       "pl-public-airports": "Tous les aéroports publics de Pologne"
     },
     "stageBy": "Parties",
+    "stageByHint": "Un grand tour est trop long pour un seul circuit : il est donc découpé en parties, chacune étant un circuit ordinaire dans Circuits, volées l’une après l’autre. Toutes les N étapes : chaque partie compte le nombre d’étapes indiqué à côté. Par heures de vol : une partie s’arrête quand son temps de vol atteint les heures indiquées. Une par région : une partie pour chaque région du pays.",
     "stageByLegs": "Toutes les N étapes",
     "stageByHours": "Par heures de vol",
     "stageByRegion": "Une par région",
@@ -1260,7 +1277,6 @@
     "returnHome": "Revenir au point de départ à la fin",
     "skipVisited": "Ignorer les aéroports déjà visités",
     "onlyScenery": "Seulement les aéroports avec une scène installée",
-    "preview": "Calculer",
     "airports_one": "{{count}} aéroport",
     "airports_many": "{{count}} d'aéroports",
     "airports_other": "{{count}} aéroports",
@@ -1502,7 +1518,8 @@
     "passport": "Passeport",
     "passportIntro": "Un tampon pour chaque pays où vous avez atterri : où et quand vous y avez atterri pour la première fois.",
     "passportContinent": "{{continent}} : {{stamped}} sur {{total}}",
-    "passportCounts": "Atterrissages : {{landings}}, aéroports : {{airports}}"
+    "passportCounts": "Atterrissages : {{landings}}, aéroports : {{airports}}",
+    "passportArrival": "ARRIVÉE"
   },
   "profiles": {
     "title": "Profils d'aéronef",
@@ -1587,7 +1604,7 @@
   },
   "ferry": {
     "plannerTitle": "Planifier un convoyage",
-    "plannerIntro": "Des étapes qui tiennent chacune dans le carburant, réserve comprise, en commençant par le moins d'escales. Un plan, pas une préparation des vols : vérifiez vous-même carburant, autorisations et météo.",
+    "plannerIntro": "Un convoyage (ferry flight) amène un avion de A à B pour le livrer : à un nouveau propriétaire, en maintenance ou vers une autre base, sans passagers ni fret. Le trajet est souvent plus long que ce que l’avion vole avec un plein, il se pose donc pour refaire le plein. Le planificateur découpe la route en étapes qui tiennent chacune dans le carburant de votre profil d’avion, réserve comprise, avec le moins d’escales possible. Un plan, pas une préparation des vols : vérifiez vous-même carburant, autorisations et météo.",
     "departure": "De",
     "destination": "À",
     "profile": "Profil d'aéronef",
@@ -1703,7 +1720,8 @@
     "xplane": "Dossier X-Plane",
     "pickXPlane": "Le dossier X-Plane 12",
     "xplaneHint": "Trouvé automatiquement grâce au programme d’installation de X-Plane ; choisissez-en un autre si vous avez plusieurs copies de X-Plane.",
-    "xplaneRestart": "L’application utilisera ce dossier après un redémarrage.",
+    "xplaneChosenHint": "Le dossier que vous avez choisi. Videz le champ et enregistrez pour utiliser celui que connaît le programme d’installation de X-Plane.",
+    "xplaneMissingHint": "X-Plane 12 n’a pas été trouvé automatiquement : choisissez le dossier où il est installé.",
     "notXPlane": "Ce n’est pas un dossier X-Plane : il ne contient pas Resources/plugins."
   },
   "logbook": {
@@ -1744,6 +1762,9 @@
     "airportsWaiting": "La base de données des aéroports sera lue une fois le dossier X-Plane connu",
     "airportsFailed": "Impossible de lire la base de données des aéroports",
     "airportsAction": "Ouvrir la base de données",
+    "planFolder": "X-Plane 12 est introuvable : il n’y a donc pas encore d’aéroports pour planifier.",
+    "planReading": "La planification commence une fois la base de données des aéroports lue : {{done}} paquets de scènes sur {{total}}.",
+    "planFailed": "La base de données des aéroports n’a pas pu être lue : il n’y a donc pas d’aéroports pour planifier.",
     "optional": "Facultatif",
     "openAip": "Clé openAIP : points de report VFR et espaces aériens dans les briefings",
     "openAipAction": "Ajouter une clé",
@@ -2212,8 +2233,8 @@
   },
   "terrain": {
     "title": "Relief le long de l’étape",
-    "highest": "Point le plus haut {{feet}} ft, à {{distance}} NM de {{from}}",
-    "planned": "prévu {{feet}} ft",
+    "highest": "Point le plus haut : {{feet, number}} ft, à {{distance}} NM de {{from}}.",
+    "planned": "Altitude prévue : {{feet, number}} ft.",
     "low": "L’altitude prévue est inférieure à 1 000 ft au-dessus du point le plus haut du trajet.",
     "source": "Altitudes :",
     "failed": "Impossible de charger le relief le long de l’étape."

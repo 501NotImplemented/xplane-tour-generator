@@ -1035,6 +1035,19 @@ export const SearchAirlinesInput = z.object({
     .describe(
       'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
     ),
+  country: z
+    .string()
+    .trim()
+    .max(ApiLimit.maxQueryLength)
+    .default('')
+    .describe('Only airlines of this country (English name, as listed); empty: any'),
+  base: z
+    .string()
+    .trim()
+    .toUpperCase()
+    .max(ApiLimit.maxQueryLength)
+    .default('')
+    .describe('Only airlines whose base is this airport (ICAO ident); empty: any'),
 });
 export type SearchAirlinesInput = z.output<typeof SearchAirlinesInput>;
 

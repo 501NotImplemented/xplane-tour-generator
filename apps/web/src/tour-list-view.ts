@@ -5,6 +5,7 @@
  * order inside them. Pure, so it is tested without a page.
  */
 import {
+  TestTourTag,
   TourStatus,
   type AircraftClassId,
   type GeoBox,
@@ -14,8 +15,16 @@ import {
 import { FullTurnDegrees } from './tour-list.constants';
 import { Continent, continentOf } from './country-continents';
 
-/** Whose tours: the pilot's own, imported from a community site, or both. */
-export const TourSource = { all: '', mine: 'mine', community: 'community' } as const;
+/**
+ * Whose tours: the pilot's own, imported from a community site, the
+ * examples the app adds itself (the test tours), or all.
+ */
+export const TourSource = {
+  all: '',
+  mine: 'mine',
+  community: 'community',
+  examples: 'examples',
+} as const;
 export type TourSource = (typeof TourSource)[keyof typeof TourSource];
 
 /** A range of a figure, from `min` up to below `below`; below null: no upper end. */
@@ -164,7 +173,8 @@ export function tourBand(key: TourBandKey, id: string): TourBand | undefined {
 }
 
 export function sourceOf(tour: TourSummary): Exclude<TourSource, ''> {
-  return tour.origin === undefined ? TourSource.mine : TourSource.community;
+  if (tour.origin !== undefined) return TourSource.community;
+  return tour.tags.includes(TestTourTag) ? TourSource.examples : TourSource.mine;
 }
 
 type FilterKey = keyof TourListFilter;

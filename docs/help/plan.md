@@ -10,6 +10,11 @@ hamburger from here**.
 [Logbook](logbook.md) · [Airport database](airport-database.md) ·
 [Settings](settings.md)
 
+While there are no airports to plan with yet, a line at the top says
+why: X-Plane was not found (with **Choose the folder**), the airports are
+still being read, or reading them failed. Until then the planner's
+buttons stay off.
+
 ## Tour
 
 ![Plan → Tour: a loop of five legs from Innsbruck](images/tabs/plan-tour.jpg)
@@ -63,7 +68,7 @@ area you draw on the map, split into parts you fly one after another.
 - **Return home at the end**, **Skip airports already visited**, **Only
   airports with installed scenery**, **Clear customs at the border**.
 
-**Work it out** counts the airports, parts, legs, distance and hours.
+**Generate** counts the airports, parts, legs, distance and hours.
 Tick regions to fly only those. Name it and **Create**: each part becomes
 an ordinary tour, and the grand tour is listed under
 [Tours → Grand tours](tours.md#grand-tours).
@@ -92,7 +97,11 @@ Flies a real airline's routes.
 
 ![Plan → Ferry: a King Air from Innsbruck to Reykjavík with a stop in Aberdeen](images/tabs/plan-ferry.jpg)
 
-Plans getting one aircraft from A to B with as few stops as it needs.
+A ferry flight takes one aircraft from A to B to deliver it: to a new
+owner, to maintenance or to another base, with no passengers or cargo.
+The trip is often longer than the aircraft flies on one tank, so it stops
+to refuel. The planner cuts the route into legs that each fit the fuel
+with the reserve on top, with as few stops as it can.
 
 - **From** and **To**.
 - **My aircraft** is one of your [aircraft profiles](settings.md#aircraft-profiles):

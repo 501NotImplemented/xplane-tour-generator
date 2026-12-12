@@ -22,6 +22,59 @@ section becomes the notes of the GitHub release.
   series by title, `--dry-run` only lists them; tours already in a grand
   tour are left out, so a second run adds only what is new.
 
+### Changed
+
+- A newly chosen X-Plane folder is used at once: the plugin's connection
+  file is written there and its airports are read, with no restart.
+- Planning says when there are no airports to plan with yet (X-Plane not
+  found, airports still being read, or reading failed) and offers the step
+  that helps; until then Generate, Surprise me and $100 hamburger are off.
+  A dot marks the Settings tab while a needed step is left.
+- **Choose the folder** in Getting ready opens the folder dialog at once.
+- The top bar no longer says "Recording ready" before X-Plane can record:
+  it says the plugin is missing, or that recording waits for X-Plane.
+- The Files tab says whether the X-Plane folder was found by itself, chosen
+  by you or not found, and shows the folder in use.
+- The test tours the app adds are listed as **Examples**, apart from your
+  own tours.
+- **Clear customs at the border** is greyed out while **Stay in the
+  departure’s country** is on: such a tour crosses no border.
+- New grand tour: the main button is **Generate** (it was **Work it out**)
+  and stands out; **Parts** has a hint that says what the parts are and
+  how each way of splitting works.
+- Airlines: every airline in the list has its country, base and number of
+  routes; until you open it they come from OpenFlights (June 2014) and are
+  marked 2014. The list can be filtered by country and by base.
+- The Ferry tab says what a ferry flight is and what the planner does.
+- Statistics: the longest flight names its airports beside their codes.
+- Passport stamps look like border-control ones: a double frame, ARRIVAL
+  with an aircraft, the date in red, an entry arrow with the airport and
+  the country, in uneven ink; boxes and ovals, each leaning its own way.
+- A leg's details are split into parts, each under its own heading:
+  departure airport, on the way, destination airport and weather. An
+  airport's elevation, runways, frequencies and charts stand in a table.
+- The terrain line under the leg profile reads as a sentence, with units
+  in the reader's language.
+- Charts: EUROCONTROL EAD Basic (free account) is offered for airports in
+  ECAC states.
+- An airfield with no Wikipedia article of its own is described by the
+  place it is named after, found within 10 km of it.
+
+### Fixed
+
+- Opening an airline whose routes the open data does not have says so in
+  your language; a failed download is no longer reported as "no routes".
+- Wikipedia text no longer shows pronunciation (IPA, "listen") or stress
+  marks.
+- The grand tour booklet's map legend stays under its map instead of
+  floating over the pages below it.
+- Descriptions copied from flightsim.to no longer end with the page's own
+  parts (other downloads, required add-ons, download and comment charts).
+- Radio buttons sit level with their text, and the grand tour's two kinds
+  have room between them.
+- The grand tour's **Clear customs at the border** box has the same gap to
+  its text as the boxes beside it.
+
 ## 0.8.3
 
 ### Fixed

@@ -159,14 +159,15 @@ export function LegTable<Leg extends RouteLeg>({
                         )}
                       </p>
                       {details?.(leg, index)}
-                      <LegSights
-                        from={leg.from}
-                        to={leg.to}
-                        distanceNm={leg.distanceNm}
-                        plannedFeet={altitude}
-                        waypoint={sightWaypoint?.(index)}
-                      />
-                      <LegBriefing from={leg.from} to={leg.to} departureToo={index === 0} />
+                      <LegBriefing from={leg.from} to={leg.to} departureToo={index === 0}>
+                        <LegSights
+                          from={leg.from}
+                          to={leg.to}
+                          distanceNm={leg.distanceNm}
+                          plannedFeet={altitude}
+                          waypoint={sightWaypoint?.(index)}
+                        />
+                      </LegBriefing>
                     </td>
                   </tr>
                 )}

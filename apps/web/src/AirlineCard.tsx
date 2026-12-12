@@ -41,6 +41,8 @@ export function AirlineCard({
   const { unit } = useLengthUnit();
   const [search, setSearch] = useState<AirlineSearch>();
   const [query, setQuery] = useState('');
+  const [countryFilter, setCountryFilter] = useState('');
+  const [baseFilter, setBaseFilter] = useState('');
   const [airline, setAirline] = useState<ListedAirline>();
   const [aircraftClass, setAircraftClass] = useState<AircraftClassId>(AircraftClassId.jet);
   // An opened airline: '' flies each route with the aircraft its fleet would use.
@@ -69,11 +71,11 @@ export function AirlineCard({
   useEffect(() => {
     const timer = setTimeout(() => {
       api
-        .airlines(query, historic)
+        .airlines(query, historic, { country: countryFilter, base: baseFilter })
         .then(setSearch, (failure: unknown) => setError(errorText(failure, t)));
     }, AirlineSearchDelayMs);
     return () => clearTimeout(timer);
-  }, [query, historic, t, network]);
+  }, [query, historic, countryFilter, baseFilter, t, network]);
 
   useEffect(() => {
     onShow(network === undefined ? undefined : drawnNetwork(network, unticked));
@@ -363,16 +365,47 @@ export function AirlineCard({
             placeholder={t(CommonKey.airlinesSearchPlaceholder)}
             onChange={(change) => setQuery(change.target.value)}
           />
+          <div className="airline-filters">
+            <label>
+              {t(CommonKey.airlinesFilterCountry)}{' '}
+              <select
+                value={countryFilter}
+                onChange={(change) => setCountryFilter(change.target.value)}
+              >
+                <option value="">{t(CommonKey.airlinesFilterCountryAny)}</option>
+                {/* The chosen country stays offered even when the words find none of it. */}
+                {countryFilter !== '' &&
+                  !(search.countries ?? []).some((entry) => entry.country === countryFilter) && (
+                    <option value={countryFilter}>{countryFilter}</option>
+                  )}
+                {(search.countries ?? []).map((entry) => (
+                  <option key={entry.country} value={entry.country}>
+                    {entry.country} ({number(entry.count)})
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label>
+              {t(CommonKey.airlinesFilterBase)}{' '}
+              <input
+                type="search"
+                className="airline-base-filter"
+                value={baseFilter}
+                maxLength={4}
+                spellCheck={false}
+                placeholder={t(CommonKey.airlinesFilterBasePlaceholder)}
+                onChange={(change) => setBaseFilter(change.target.value.trim())}
+              />
+            </label>
+          </div>
           <table className="airline-table">
             <thead>
               <tr>
                 <th>{t(CommonKey.airlinesColCode)}</th>
                 <th>{t(CommonKey.airlinesColName)}</th>
                 <th>{t(CommonKey.airlinesColCountry)}</th>
-                <th title={t(CommonKey.airlinesNotOpened)}>{t(CommonKey.airlinesColBase)}</th>
-                <th className="figure" title={t(CommonKey.airlinesNotOpened)}>
-                  {t(CommonKey.airlinesColRoutes)}
-                </th>
+                <th>{t(CommonKey.airlinesColBase)}</th>
+                <th className="figure">{t(CommonKey.airlinesColRoutes)}</th>
               </tr>
             </thead>
             <tbody>
@@ -392,14 +425,25 @@ export function AirlineCard({
                     </button>
                   </td>
                   <td className="muted">{entry.country ?? ''}</td>
-                  <td>{entry.base === undefined ? '' : <code>{entry.base}</code>}</td>
+                  <td>
+                    {entry.base === undefined ? '' : <code>{entry.base}</code>}
+                    {entry.factsOf2014 === true && entry.base !== undefined && (
+                      <sup className="facts-2014">2014</sup>
+                    )}
+                  </td>
                   <td className="figure">
                     {entry.routes === undefined ? '' : number(entry.routes)}
+                    {entry.factsOf2014 === true && entry.routes !== undefined && (
+                      <sup className="facts-2014">2014</sup>
+                    )}
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
+          {search.airlines.some((entry) => entry.factsOf2014 === true) && (
+            <p className="muted small">{t(CommonKey.airlinesFactsOf2014)}</p>
+          )}
           {search.total > search.airlines.length && (
             <p className="muted small">
               {t(CommonKey.airlinesShownOf, {

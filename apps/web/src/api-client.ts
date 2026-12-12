@@ -159,12 +159,18 @@ export interface AirlineSearch {
   /** How many the search found; a page of them is listed. */
   readonly total: number;
   readonly airlines: ListedAirline[];
+  /** The countries of the airlines the words find, with how many each. */
+  readonly countries?: readonly { readonly country: string; readonly count: number }[];
 }
 
-/** An airline in the list: base and routes once its routes were downloaded. */
+/**
+ * An airline in the list: base and routes from its own routes once
+ * downloaded, else OpenFlights' of 2014 (`factsOf2014`).
+ */
 export interface ListedAirline extends Airline {
   readonly base?: string;
   readonly routes?: number;
+  readonly factsOf2014?: boolean;
 }
 
 export interface AirlineNetwork {
@@ -937,8 +943,20 @@ export const api = {
   }> => send('POST', ApiPath.flyIn, { bases, request }),
 
   // Airline routes (plan, section 22.1).
-  airlines: async (query: string, historic = false): Promise<AirlineSearch> =>
-    send('GET', `${ApiPath.airlines}?query=${encodeURIComponent(query)}&historic=${historic}`),
+  airlines: async (
+    query: string,
+    historic = false,
+    filter: { readonly country?: string; readonly base?: string } = {},
+  ): Promise<AirlineSearch> =>
+    send(
+      'GET',
+      `${ApiPath.airlines}?${new URLSearchParams({
+        query,
+        historic: String(historic),
+        country: filter.country ?? '',
+        base: filter.base ?? '',
+      }).toString()}`,
+    ),
   refreshAirlines: async (historic = false): Promise<AirlineSearch> =>
     send('POST', ApiPath.airlinesRefresh, { historic }),
   airlineNetwork: async (request: {

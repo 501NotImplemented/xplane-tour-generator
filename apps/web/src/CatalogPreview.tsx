@@ -8,7 +8,7 @@
  */
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey } from '@xtour/core';
+import { CommonKey, shownDescription } from '@xtour/core';
 import { api, type CatalogPreview as Preview } from './api-client';
 import { briefingTextIn } from './briefing-view';
 import { errorText } from './error-text';
@@ -49,7 +49,9 @@ export function CatalogPreview({ url, id }: { url: string; id: string }) {
       {briefing !== undefined ? (
         <Markdown text={briefing} />
       ) : (
-        tour.description !== '' && <p className="tour-description">{tour.description}</p>
+        tour.description !== '' && (
+          <p className="tour-description">{shownDescription(tour.description)}</p>
+        )
       )}
       <h4>{t(CommonKey.catalogPreviewLegs)}</h4>
       <ol className="catalog-preview-legs">

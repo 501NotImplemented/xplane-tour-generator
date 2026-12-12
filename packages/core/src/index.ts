@@ -44,6 +44,7 @@ export * from './series/series';
 export * from './tour/tour.constants';
 export * from './tour/tour-types';
 export * from './tour/tour-route';
+export * from './tour/description-text';
 export * from './tour/file-slug';
 export * from './tour/fms';
 export * from './tour/lnmpln';

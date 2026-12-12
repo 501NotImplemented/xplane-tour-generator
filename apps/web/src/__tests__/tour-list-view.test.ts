@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { AircraftClassId, TourStatus, TourType, type TourSummary } from '@xtour/core';
+import { AircraftClassId, TestTourTag, TourStatus, TourType, type TourSummary } from '@xtour/core';
 import {
   countryNamer,
   filterChips,
@@ -20,6 +20,7 @@ import {
   TourOrder,
   tourFacetCounts,
   tourFacets,
+  sourceOf,
   TourSource,
   tourNeighbours,
   withoutChip,
@@ -82,6 +83,15 @@ describe('tour list', () => {
     expect(facets.continents).toEqual([Continent.europe, Continent.northAmerica]);
     expect(facets.types).toEqual([TourType.radialLoop, TourType.pointToPoint]);
     expect(facets.statuses).toEqual([TourStatus.planned, TourStatus.completed]);
+  });
+
+  it("keeps the test tours the app adds apart from the pilot's own, as examples", () => {
+    const example = tour('Alaska', ['US'], { tags: [TestTourTag] });
+    const tours = [tour('Kyiv loop', ['UA']), example];
+    expect(sourceOf(example)).toBe(TourSource.examples);
+    const counts = tourFacetCounts(tours, NoTourFilter);
+    expect(counts.sources.get(TourSource.mine)).toBe(1);
+    expect(counts.sources.get(TourSource.examples)).toBe(1);
   });
 
   it('filters by source, continent, any of the countries, type, aircraft, status and length', () => {

@@ -207,7 +207,9 @@ async function main(): Promise<void> {
     { platform, homeDirectory: os.homedir(), env: process.env },
     logger,
   );
-  const { installationPath, pluginLinkPort } = settings.xplane;
+  const { pluginLinkPort } = settings.xplane;
+  // Changes when another folder is chosen in Settings (useXPlaneFolder).
+  let installationPath = settings.xplane.installationPath;
   const pluginLinkToken = settings.xplane.pluginLinkToken ?? '';
   const writeConnectionFile = async (): Promise<boolean> =>
     installationPath !== null &&
@@ -280,7 +282,7 @@ async function main(): Promise<void> {
     tracker: xplane,
     installer: new PluginInstaller({
       bundleFolder: assets.plugin,
-      xplaneRoot: installationPath,
+      xplaneRoot: () => installationPath,
       platform,
       logger,
     }),
@@ -347,7 +349,7 @@ async function main(): Promise<void> {
   logbookTimer.unref();
   const airports = new AirportDatabaseService({
     databaseFile: path.join(directories.data, FileName.airportDatabase),
-    xplaneRoot: installationPath,
+    xplaneRoot: () => installationPath,
     ourAirportsDirectory: assets.ourAirports,
     ourAirportsDownloadDirectory: path.join(directories.data, FileName.ourAirportsDownload),
     logger,
@@ -407,6 +409,27 @@ async function main(): Promise<void> {
         logger.error({ err: error }, 'built-in grand tours could not be added');
       }
     });
+  };
+  /**
+   * Starts using the X-Plane folder chosen in Settings at once: the plugin's
+   * connection file is written there and its airports are read. None chosen
+   * (null): the folder X-Plane's installer knows, as at start.
+   */
+  const useXPlaneFolder = async (chosen: string | null): Promise<void> => {
+    const folder =
+      chosen ??
+      (await discoverXPlaneInstallation({
+        platform,
+        homeDirectory: os.homedir(),
+        env: process.env,
+      })) ??
+      null;
+    if (folder === installationPath) return;
+    logger.info({ installationPath: folder }, 'X-Plane folder changed');
+    installationPath = folder;
+    await xplaneService.useInstallation(folder);
+    void navdata.indexApproaches();
+    void airports.folderChanged();
   };
   const windows = new UiWindowController({
     platform,
@@ -701,12 +724,12 @@ async function main(): Promise<void> {
         settings = {
           ...settings,
           paths,
-          // Read at start: the new folder is used after a restart.
           ...(xplane === undefined
             ? {}
             : { xplane: { ...settings.xplane, installationPath: xplane } }),
         };
         await settingsStore.save(settings);
+        if (xplane !== undefined) await useXPlaneFolder(xplane);
         // The flights match the logbook again with the new file.
         await flightService.matchLogbook().catch((error: unknown) => {
           logger.warn({ err: error }, 'logbook matching failed');

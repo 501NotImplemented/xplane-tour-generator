@@ -5,7 +5,8 @@
  * serves, and on request the real-world METARs of both ends. Nothing here is
  * made up: what no source has is left out.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
+import { chartLinks } from '@xtour/core';
 import { useTranslation } from 'react-i18next';
 import {
   CommonKey,
@@ -23,18 +24,25 @@ const MetarRadiusNm = 50;
 /** Radio frequencies are read to kilohertz: 118.105. */
 const FrequencyDecimals = 3;
 
+/**
+ * The leg's details in the order of the flight, each part under its own
+ * heading: the departure airport (first leg only), what is on the way, the
+ * destination and the weather at both ends.
+ */
 export function LegBriefing({
   from,
   to,
   departureToo,
+  children,
 }: {
   from: string;
   to: string;
   departureToo: boolean;
+  /** What lies on the way: terrain, sights, reporting points, airspaces. */
+  children?: ReactNode;
 }) {
   const { t } = useTranslation();
   const [metars, setMetars] = useState<MetarReports | 'loading' | 'failed'>();
-  const idents = departureToo ? [from, to] : [to];
 
   const askMetars = () => {
     setMetars('loading');
@@ -43,10 +51,16 @@ export function LegBriefing({
 
   return (
     <div className="leg-briefing">
-      {idents.map((ident) => (
-        <AirportFacts key={ident} ident={ident} />
-      ))}
-      <section className="leg-metar">
+      {departureToo && <AirportFacts ident={from} title={t(CommonKey.legsDepartureAirport)} />}
+      {children !== undefined && (
+        <section className="leg-section">
+          <h3 className="leg-section-title">{t(CommonKey.legsOnTheWay)}</h3>
+          {children}
+        </section>
+      )}
+      <AirportFacts ident={to} title={t(CommonKey.legsDestinationAirport)} />
+      <section className="leg-section leg-metar">
+        <h3 className="leg-section-title">{t(CommonKey.legsWeather)}</h3>
         <p>
           <button type="button" disabled={metars === 'loading'} onClick={askMetars}>
             {t(metars === undefined ? CommonKey.legsMetar : CommonKey.legsMetarAgain)}
@@ -103,7 +117,7 @@ function MetarLine({ ident, report }: { ident: string; report: MetarReport | nul
   );
 }
 
-function AirportFacts({ ident }: { ident: string }) {
+function AirportFacts({ ident, title }: { ident: string; title: string }) {
   const { t, i18n } = useTranslation();
   const [airport, setAirport] = useState<AirportDetail>();
   const [about, setAbout] = useState<AirportAbout | 'loading' | 'failed'>('loading');
@@ -126,42 +140,55 @@ function AirportFacts({ ident }: { ident: string }) {
 
   const runways = airport?.runways.filter((runway) => runway.kind !== 'helipad') ?? [];
   return (
-    <section className="airport-facts">
+    <section className="leg-section airport-facts">
+      <h3 className="leg-section-title">{title}</h3>
       <h4>
         <code>{ident}</code> {airport?.name}
       </h4>
       {airport !== undefined && (
-        <ul className="facts">
-          <li>{t(CommonKey.legsElevation, { feet: Math.round(airport.elevationFeet) })}</li>
+        <dl className="facts">
+          <dt>{t(CommonKey.legsElevationLabel)}</dt>
+          <dd>{t(CommonKey.legsFeetValue, { feet: Math.round(airport.elevationFeet) })}</dd>
           {runways.length > 0 && (
-            <li>
-              {t(CommonKey.legsRunways)}:{' '}
-              {runways
-                .map((runway) =>
-                  t(CommonKey.legsRunway, {
-                    name: runway.name,
-                    length: Math.round(runway.lengthMeters),
-                    width: Math.round(runway.widthMeters),
-                    surface: t(runwaySurfaceKey(runway.surface)),
-                  }),
-                )
-                .join('; ')}
-            </li>
+            <>
+              <dt>{t(CommonKey.legsRunways)}</dt>
+              <dd>
+                {runways.map((runway) => (
+                  <div key={runway.name}>
+                    {t(CommonKey.legsRunway, {
+                      name: runway.name,
+                      length: Math.round(runway.lengthMeters),
+                      width: Math.round(runway.widthMeters),
+                      surface: t(runwaySurfaceKey(runway.surface)),
+                    })}
+                  </div>
+                ))}
+              </dd>
+            </>
           )}
           {airport.frequencies.length > 0 && (
-            <li>
-              {t(CommonKey.legsFrequencies)}:{' '}
-              {airport.frequencies
-                .map(
-                  (frequency) =>
-                    `${frequencyLabel(frequency)} ${frequency.megahertz.toFixed(FrequencyDecimals)}`,
-                )
-                .join(', ')}
-            </li>
+            <>
+              <dt>{t(CommonKey.legsFrequencies)}</dt>
+              <dd>
+                {airport.frequencies
+                  .map(
+                    (frequency) =>
+                      `${frequencyLabel(frequency)} ${frequency.megahertz.toFixed(FrequencyDecimals)}`,
+                  )
+                  .join(', ')}
+              </dd>
+            </>
           )}
-        </ul>
+          {chartLinks(airport).length > 0 && (
+            <>
+              <dt>{t(CommonKey.legsCharts)}</dt>
+              <dd>
+                <ChartLinks airport={airport} bare />
+              </dd>
+            </>
+          )}
+        </dl>
       )}
-      {airport !== undefined && <ChartLinks airport={airport} />}
       {about === 'loading' && <p className="muted">{t(CommonKey.legsLookingUp)}</p>}
       {about === 'failed' && <p className="muted">{t(CommonKey.legsWikipediaFailed)}</p>}
       {typeof about === 'object' && (

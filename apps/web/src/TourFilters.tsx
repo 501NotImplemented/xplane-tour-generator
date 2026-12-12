@@ -31,6 +31,7 @@ const SourceKeys: Readonly<Record<TourSource, CommonKey>> = {
   [TourSource.all]: CommonKey.toursSourceAll,
   [TourSource.mine]: CommonKey.toursSourceMine,
   [TourSource.community]: CommonKey.toursSourceCommunity,
+  [TourSource.examples]: CommonKey.toursSourceExamples,
 };
 
 export const ContinentKeys: Readonly<Record<Continent, CommonKey>> = {

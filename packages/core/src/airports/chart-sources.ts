@@ -9,6 +9,8 @@
  *   address below was opened and checked on 2026-12-05; whether the AIP
  *   has charts for a small airfield is not known in advance, so the link
  *   is offered as a place to look.
+ * - EUROCONTROL's EAD Basic: the AIPs of the ECAC states in one place;
+ *   viewing needs a free EAD account. Checked 2026-12-12.
  */
 import type { AirportSummary } from './airport';
 
@@ -16,12 +18,14 @@ export const ChartAccess = {
   free: 'free',
   /** A free account is needed (ChartFox: VATSIM). */
   account: 'account',
+  /** A free account with the publisher itself (EUROCONTROL EAD). */
+  registration: 'registration',
   /** Paid subscription (e.g. the AIP of Ukraine). */
   subscription: 'subscription',
 } as const;
 export type ChartAccess = (typeof ChartAccess)[keyof typeof ChartAccess];
 
-export const ChartSourceKind = { chartfox: 'chartfox', aip: 'aip' } as const;
+export const ChartSourceKind = { chartfox: 'chartfox', aip: 'aip', ead: 'ead' } as const;
 export type ChartSourceKind = (typeof ChartSourceKind)[keyof typeof ChartSourceKind];
 
 export interface ChartLink {
@@ -70,9 +74,63 @@ export const AipSources: Readonly<Record<string, readonly AipSource[]>> = {
   ],
 };
 
+/** EUROCONTROL's European AIS Database, open to anyone with a free account. */
+export const EadBasic = {
+  provider: 'EUROCONTROL EAD',
+  url: 'https://www.ead.eurocontrol.int/cms-eadbasic/opencms/en/login/ead-basic/',
+} as const;
+
+/** ECAC states (ISO 3166-1 alpha-2), whose AIPs EAD Basic holds. */
+export const EadCountries: ReadonlySet<string> = new Set([
+  'AL',
+  'AM',
+  'AT',
+  'AZ',
+  'BA',
+  'BE',
+  'BG',
+  'CH',
+  'CY',
+  'CZ',
+  'DE',
+  'DK',
+  'EE',
+  'ES',
+  'FI',
+  'FR',
+  'GB',
+  'GE',
+  'GR',
+  'HR',
+  'HU',
+  'IE',
+  'IS',
+  'IT',
+  'LT',
+  'LU',
+  'LV',
+  'MC',
+  'MD',
+  'ME',
+  'MK',
+  'MT',
+  'NL',
+  'NO',
+  'PL',
+  'PT',
+  'RO',
+  'RS',
+  'SE',
+  'SI',
+  'SK',
+  'SM',
+  'TR',
+  'UA',
+]);
+
 const IcaoCode = /^[A-Z]{4}$/;
 
-/** The places to look for the airport's charts, ChartFox first. */
+/** The places to look for the airport's charts: ChartFox, the country's AIP, then EAD. */
 export function chartLinks(
   airport: Pick<AirportSummary, 'ident' | 'icaoCode' | 'isoCountry'>,
 ): ChartLink[] {
@@ -89,6 +147,9 @@ export function chartLinks(
   const country = airport.isoCountry?.toUpperCase();
   for (const source of country === undefined ? [] : (AipSources[country] ?? [])) {
     links.push({ kind: ChartSourceKind.aip, ...source });
+  }
+  if (country !== undefined && EadCountries.has(country)) {
+    links.push({ kind: ChartSourceKind.ead, ...EadBasic, access: ChartAccess.registration });
   }
   return links;
 }

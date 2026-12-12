@@ -88,6 +88,18 @@ export class XPlaneService {
     this.options.onChanged();
   }
 
+  /**
+   * Another X-Plane folder is in use (`writeConnectionFile` already writes
+   * into it): the plugin's connection file and state are read there.
+   */
+  async useInstallation(installationPath: string | null): Promise<void> {
+    const { tracker, installer } = this.options;
+    const present = await this.options.writeConnectionFile();
+    tracker.recordInstallation(installationPath, present);
+    tracker.recordPlugin(present, await installer.state(present));
+    this.options.onChanged();
+  }
+
   /** Installs or updates the plugin; the user has confirmed. */
   async installPlugin(): Promise<{ status: XPlaneLinkStatus; installed: PluginManifest }> {
     const { tracker, installer, link } = this.options;
