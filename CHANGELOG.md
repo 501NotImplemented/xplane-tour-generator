@@ -4,6 +4,17 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.1
+
+### Changed
+
+- Plan → Airline: **Only with routes** (ticked at first) hides the airlines
+  the data has no routes for, most of the list; untick it to see them all.
+  The country counts follow it.
+- An airline whose routes give no base (or that has none) shows its hub
+  from Wikidata (CC0), marked WD; the base filter finds it by any of its
+  hubs. Lists downloaded before need **Download again** once to get them.
+
 ## 0.9.0
 
 ### Added

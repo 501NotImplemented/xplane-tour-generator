@@ -8,7 +8,13 @@
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AircraftClassId, CommonKey, parseRouteList, type Airline } from '@xtour/core';
+import {
+  AircraftClassId,
+  CommonKey,
+  WikidataHubSource,
+  parseRouteList,
+  type Airline,
+} from '@xtour/core';
 import {
   api,
   type AirlineNetwork,
@@ -49,6 +55,8 @@ export function AirlineCard({
   const [query, setQuery] = useState('');
   const [countryFilter, setCountryFilter] = useState('');
   const [baseFilter, setBaseFilter] = useState('');
+  // Most airlines of the lists have no routes: those are left out unless asked for.
+  const [withRoutes, setWithRoutes] = useState(true);
   const [airline, setAirline] = useState<ListedAirline>();
   const [aircraftClass, setAircraftClass] = useState<AircraftClassId>(AircraftClassId.jet);
   // An opened airline: '' flies each route with the aircraft its fleet would use.
@@ -78,11 +86,11 @@ export function AirlineCard({
   useEffect(() => {
     const timer = setTimeout(() => {
       api
-        .airlines(query, mode, { country: countryFilter, base: baseFilter })
+        .airlines(query, mode, { country: countryFilter, base: baseFilter, withRoutes })
         .then(setSearch, (failure: unknown) => setError(errorText(failure, t)));
     }, AirlineSearchDelayMs);
     return () => clearTimeout(timer);
-  }, [query, mode, countryFilter, baseFilter, t, network]);
+  }, [query, mode, countryFilter, baseFilter, withRoutes, t, network]);
 
   useEffect(() => {
     onShow(network === undefined ? undefined : drawnNetwork(network, unticked));
@@ -448,6 +456,16 @@ export function AirlineCard({
                 onChange={(change) => setBaseFilter(change.target.value.trim())}
               />
             </label>
+            {mode !== 'schedules' && (
+              <label>
+                <input
+                  type="checkbox"
+                  checked={withRoutes}
+                  onChange={(change) => setWithRoutes(change.target.checked)}
+                />
+                {t(CommonKey.airlinesWithRoutes)}
+              </label>
+            )}
           </div>
           <table className="airline-table">
             <thead>
@@ -477,9 +495,18 @@ export function AirlineCard({
                   </td>
                   <td className="muted">{entry.country ?? ''}</td>
                   <td>
-                    {entry.base === undefined ? '' : <code>{entry.base}</code>}
-                    {entry.factsOf2014 === true && entry.base !== undefined && (
-                      <sup className="facts-2014">2014</sup>
+                    {entry.base === undefined ? (
+                      ''
+                    ) : (
+                      <code title={entry.hubs?.join(', ')}>{entry.base}</code>
+                    )}
+                    {entry.baseOfWikidata === true ? (
+                      <sup className="facts-2014" title={WikidataHubSource.name}>
+                        WD
+                      </sup>
+                    ) : (
+                      entry.factsOf2014 === true &&
+                      entry.base !== undefined && <sup className="facts-2014">2014</sup>
                     )}
                   </td>
                   <td className="figure">
@@ -494,6 +521,9 @@ export function AirlineCard({
           </table>
           {search.airlines.some((entry) => entry.factsOf2014 === true) && (
             <p className="muted small">{t(CommonKey.airlinesFactsOf2014)}</p>
+          )}
+          {search.airlines.some((entry) => entry.baseOfWikidata === true) && (
+            <p className="muted small">{t(CommonKey.airlinesBaseOfWikidata)}</p>
           )}
           {search.total > search.airlines.length && (
             <p className="muted small">
