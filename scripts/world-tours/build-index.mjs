@@ -197,27 +197,39 @@ const shipped = JSON.parse(await gz('data/areas/sights.json.gz'));
 const labelsFile = path.join(work, 'sight-labels.json');
 const labels = existsSync(labelsFile) ? JSON.parse(await readFile(labelsFile, 'utf8')) : {};
 const missing = shipped.sights.map(([id]) => `Q${id}`).filter((q) => !(q in labels));
-const Batch = 50;
+// The Wikidata Query Service, 400 items a request: far fewer requests than the API.
+const Batch = 400;
+const Pause = 2000;
 for (let i = 0; i < missing.length; i += Batch) {
-  const ids = missing.slice(i, i + Batch).join('|');
-  const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en|uk&ids=${ids}`;
+  const values = missing.slice(i, i + Batch).map((q) => `wd:${q}`).join(' ');
+  const query = `SELECT ?item ?en ?uk WHERE { VALUES ?item { ${values} }
+    OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en) = "en") }
+    OPTIONAL { ?item rdfs:label ?uk FILTER(LANG(?uk) = "uk") } }`;
   let response;
   for (let attempt = 0; ; attempt++) {
-    response = await fetch(url, { headers: { 'User-Agent': 'xtour-world-tours-index/1.0' } });
+    response = await fetch('https://query.wikidata.org/sparql', {
+      method: 'POST',
+      headers: {
+        'User-Agent': 'xtour-world-tours-index/1.0',
+        Accept: 'application/sparql-results+json',
+        'Content-Type': 'application/x-www-form-urlencoded',
+      },
+      body: new URLSearchParams({ query }),
+    });
     if (response.ok) break;
-    if (response.status !== 429 || attempt > 8) throw new Error(`Wikidata ${response.status}`);
-    const wait = Number(response.headers.get('retry-after')) || 10 * (attempt + 1);
+    if (attempt > 6) throw new Error(`Wikidata Query Service ${response.status}`);
+    const wait = Number(response.headers.get('retry-after')) || 15 * (attempt + 1);
     await new Promise((resolve) => setTimeout(resolve, wait * 1000));
   }
-  await new Promise((resolve) => setTimeout(resolve, 1500));
-  const { entities } = await response.json();
-  for (const [q, entity] of Object.entries(entities)) {
-    labels[q] = { en: entity.labels?.en?.value ?? null, uk: entity.labels?.uk?.value ?? null };
+  const { results } = await response.json();
+  for (const q of missing.slice(i, i + Batch)) labels[q] ??= { en: null, uk: null };
+  for (const row of results.bindings) {
+    const q = row.item.value.split('/').at(-1);
+    labels[q] = { en: row.en?.value ?? labels[q].en, uk: row.uk?.value ?? labels[q].uk };
   }
-  if ((i / Batch) % 20 === 0) {
-    await writeFile(labelsFile, JSON.stringify(labels));
-    console.log(`labels ${i + Batch}/${missing.length}`);
-  }
+  await writeFile(labelsFile, JSON.stringify(labels));
+  console.log(`labels ${Math.min(i + Batch, missing.length)}/${missing.length}`);
+  await new Promise((resolve) => setTimeout(resolve, Pause));
 }
 await writeFile(labelsFile, JSON.stringify(labels));
 const sights = shipped.sights.map(([id, lon, lat, sitelinks, cls]) => ({
