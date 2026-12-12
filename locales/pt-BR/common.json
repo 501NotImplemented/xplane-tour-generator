@@ -687,7 +687,7 @@
     "filterBasePlaceholder": "Código do aeroporto, ex.: SBGR",
     "factsOf2014": "A base e as rotas marcadas com 2014 são do OpenFlights, de junho de 2014; abra uma companhia para ver as atuais.",
     "shownOf": "{{shown}} de {{total}} exibidas: digite um nome ou um código para encontrar as outras.",
-    "planTour": "Planejar um tour",
+    "planTour": "Planejar o tour",
     "colFrom": "De",
     "colTo": "Para",
     "colFlights": "Voos",
@@ -696,6 +696,13 @@
     "aircraft": "Aeronave",
     "asFleet": "Como a frota da companhia: cada rota com sua aeronave",
     "asFleetHint": "Um jato para uma rota de avião comercial, um turboélice regional para um salto curto, uma aeronave menor onde a pista é curta; uma companhia histórica voa os tipos que voava na rota. O tour é dividido em partes por aeronave, cada parte com a sua.",
+    "asFleetHintCurrent": "Um jato para uma rota de linha aérea, um turboélice regional para um salto curto, uma aeronave menor onde a pista é curta. O tour é dividido em partes por aeronave, cada parte com a sua.",
+    "reloading": "Atualizando as rotas…",
+    "gapsFleet": "Rotas que não podem ser voadas",
+    "nothingFound": "Nada encontrado.",
+    "resetFilters": "Limpar os filtros",
+    "showMore": "Mostrar mais {{count}}",
+    "ownAircraft": "Aeronave para suas rotas e horários",
     "colAircraft": "Aeronave",
     "fleetPart": "{{aircraft}}: rotas {{routes}}, partes {{parts}}"
   },
@@ -1651,7 +1658,7 @@
     "profilesHint": "Os perfis ficam em Perfis de aeronave; o traslado e os tours os usam."
   },
   "timetable": {
-    "title": "Horário a partir de uma imagem",
+    "title": "Horário próprio (imagem ou CSV)",
     "intro": "Um horário impresso, linha por linha: abra a imagem ao lado da grade (ela fica neste computador), depois digite ou cole as linhas, ou peça ao Claude que as leia para você. A verificação marca as linhas para conferir de novo; as rotas se tornam um tour.",
     "savedList": "Horários salvos",
     "counts": "{{lines}} linhas, {{routes}} rotas",
@@ -1686,6 +1693,12 @@
     "unsure": "incerta",
     "unread": "ilegível",
     "removeLine": "Remover a linha",
+    "discardConfirm": "O horário tem alterações não salvas. Descartá-las?",
+    "discard": "Descartar as alterações",
+    "restoreLine": "Restaurar a linha",
+    "row": "linha {{n}}",
+    "fromIdent": "ICAO de partida",
+    "toIdent": "ICAO de chegada",
     "addLine": "Adicionar uma linha",
     "sources": "Onde encontrar horários",
     "sourcesIntro": "Abra um horário em um destes sites, salve uma página como imagem (ou copie a tabela) e leia-a aqui. O aplicativo apenas cria links para eles: não baixa nem guarda suas páginas, e nenhum dos sites permite a reutilização de seus dados.",
@@ -1720,7 +1733,7 @@
     "builtInCount": "horários: {{count}}",
     "airline": "Companhia aérea",
     "daily": "Diário",
-    "planTour": "Planejar um tour",
+    "planTour": "Planejar o tour",
     "utc": "UTC"
   },
   "poster": {

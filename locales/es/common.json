@@ -687,7 +687,7 @@
     "filterBasePlaceholder": "Código de aeropuerto, p. ej. LEMD",
     "factsOf2014": "La base y las rutas marcadas con 2014 son de OpenFlights, a junio de 2014; abra una aerolínea para ver las actuales.",
     "shownOf": "Se muestran {{shown}} de {{total}}: escriba un nombre o un código para encontrar las demás.",
-    "planTour": "Planificar un tour",
+    "planTour": "Planificar el tour",
     "colFrom": "Desde",
     "colTo": "Hasta",
     "colFlights": "Vuelos",
@@ -696,6 +696,13 @@
     "aircraft": "Aeronave",
     "asFleet": "Como la flota de la aerolínea: cada ruta con su propia aeronave",
     "asFleetHint": "Un reactor para una ruta de línea, un turbohélice regional para un salto corto, una aeronave más pequeña donde la pista es corta; una aerolínea histórica vuela los tipos que volaba en la ruta. El tour se divide en partes por aeronave, cada parte con la suya.",
+    "asFleetHintCurrent": "Un reactor para una ruta de línea, un turbohélice regional para un salto corto, un avión más pequeño donde la pista es corta. El tour se divide en partes por avión, cada parte con el suyo.",
+    "reloading": "Actualizando las rutas…",
+    "gapsFleet": "Rutas que no se pueden volar",
+    "nothingFound": "No se encontró nada.",
+    "resetFilters": "Quitar los filtros",
+    "showMore": "Mostrar {{count}} más",
+    "ownAircraft": "Avión para tus rutas y horarios propios",
     "colAircraft": "Aeronave",
     "fleetPart": "{{aircraft}}: rutas {{routes}}, partes {{parts}}"
   },
@@ -1651,7 +1658,7 @@
     "profilesHint": "Los perfiles se guardan en Perfiles de aeronave; los usan tanto el traslado como los tours."
   },
   "timetable": {
-    "title": "Horario a partir de una imagen",
+    "title": "Horario propio (imagen o CSV)",
     "intro": "Un horario impreso, línea a línea: abra su imagen junto a la tabla (se queda en este equipo) y luego escriba o pegue las líneas, o deje que Claude las lea por usted. Comprobar marca las líneas que hay que revisar; las rutas se convierten en un tour.",
     "savedList": "Horarios guardados",
     "counts": "{{lines}} líneas, {{routes}} rutas",
@@ -1686,6 +1693,12 @@
     "unsure": "dudosa",
     "unread": "ilegible",
     "removeLine": "Quitar la línea",
+    "discardConfirm": "El horario tiene cambios sin guardar. ¿Descartarlos?",
+    "discard": "Descartar los cambios",
+    "restoreLine": "Recuperar la línea",
+    "row": "línea {{n}}",
+    "fromIdent": "OACI de salida",
+    "toIdent": "OACI de llegada",
     "addLine": "Añadir una línea",
     "sources": "Dónde encontrar horarios",
     "sourcesIntro": "Abra un horario en uno de estos sitios, guarde una página como imagen (o copie su tabla) y léala aquí. La aplicación solo enlaza a ellos: no descarga ni guarda sus páginas, y ninguno de los dos sitios permite reutilizar sus datos.",
@@ -1720,7 +1733,7 @@
     "builtInCount": "horarios: {{count}}",
     "airline": "Aerolínea",
     "daily": "Diario",
-    "planTour": "Planificar un tour",
+    "planTour": "Planificar el tour",
     "utc": "UTC"
   },
   "poster": {

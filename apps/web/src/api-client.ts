@@ -974,6 +974,8 @@ export const api = {
       readonly descending?: boolean;
       /** The alphabet that sorts, and the language that names countries. */
       readonly language?: string;
+      /** How many airlines at most. */
+      readonly limit?: number;
     } = {},
   ): Promise<AirlineSearch> =>
     send(
@@ -988,6 +990,7 @@ export const api = {
         sort: filter.sort ?? '',
         descending: String(filter.descending ?? false),
         language: filter.language ?? 'en',
+        ...(filter.limit === undefined ? {} : { limit: String(filter.limit) }),
       }).toString()}`,
     ),
   refreshAirlines: async (historic = false): Promise<AirlineSearch> =>

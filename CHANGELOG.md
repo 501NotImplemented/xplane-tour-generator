@@ -45,6 +45,17 @@ section becomes the notes of the GitHub release.
   My schedules too, where it always applied; the 2014 and WD marks
   explain themselves on hover; an airline with no ICAO or IATA code shows
   a dash instead of an inner code (Z001).
+- Plan → Airlines: a search that finds nothing says so and offers to
+  clear the filters; "Show 30 more" grows the list up to 600 airlines;
+  another aircraft or "Only routes through the hubs" dims the routes while
+  they update and keeps their ticks; texts fit the source (schedules read,
+  the fleet's routes that cannot be flown); "Plan a tour" is one name for
+  one action; the aircraft for your own routes and timetables stands above
+  both folds; the Ukrainian airports' timetables have their own fold.
+- Own timetable: replacing a draft with changes (new, a saved one, CSV)
+  asks first, and a removed line can be put back. Errors are announced to
+  screen readers, grid cells are labelled, and the focus follows an
+  airline opened and closed.
 - Ukrainian: the Airlines tab reads «Авіакомпанії», the list of today's
   airlines «Діючі авіакомпанії».
 - Reading OpenSky flight lists no longer runs out of memory on many

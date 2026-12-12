@@ -687,7 +687,7 @@
     "filterBasePlaceholder": "Code d’aéroport, p. ex. LFPG",
     "factsOf2014": "La base et les routes marquées 2014 viennent d’OpenFlights, état de juin 2014 ; ouvrez une compagnie pour voir les actuelles.",
     "shownOf": "{{shown}} affichées sur {{total}} : saisissez un nom ou un code pour trouver les autres.",
-    "planTour": "Planifier un circuit",
+    "planTour": "Planifier le circuit",
     "colFrom": "De",
     "colTo": "À",
     "colFlights": "Vols",
@@ -696,6 +696,13 @@
     "aircraft": "Aéronef",
     "asFleet": "Comme la flotte de la compagnie : chaque route avec son aéronef",
     "asFleetHint": "Un jet pour une route d'avion de ligne, un turbopropulseur régional pour un court saut, un aéronef plus petit là où la piste est courte ; une compagnie historique vole avec les types qu'elle exploitait sur la route. Le circuit est divisé en parties par aéronef, chacune avec le sien.",
+    "asFleetHintCurrent": "Un jet pour une ligne d'avion de ligne, un turbopropulseur régional pour un saut court, un plus petit avion là où la piste est courte. Le tour est divisé en parties par avion, chacune avec le sien.",
+    "reloading": "Mise à jour des lignes…",
+    "gapsFleet": "Lignes qu'on ne peut pas voler",
+    "nothingFound": "Rien trouvé.",
+    "resetFilters": "Effacer les filtres",
+    "showMore": "Afficher {{count}} de plus",
+    "ownAircraft": "Avion pour vos propres lignes et horaires",
     "colAircraft": "Aéronef",
     "fleetPart": "{{aircraft}} : routes {{routes}}, parties {{parts}}"
   },
@@ -1651,7 +1658,7 @@
     "profilesHint": "Les profils sont conservés sous Profils d'aéronef ; le convoyage et les circuits les utilisent tous deux."
   },
   "timetable": {
-    "title": "Horaire d'après une image",
+    "title": "Horaire personnel (image ou CSV)",
     "intro": "Un horaire imprimé, ligne par ligne : ouvrez son image à côté de la grille (elle reste sur cet ordinateur), puis saisissez ou collez les lignes, ou laissez Claude les lire pour vous. La vérification signale les lignes à revoir ; les routes deviennent un circuit.",
     "savedList": "Horaires enregistrés",
     "counts": "{{lines}} lignes, {{routes}} routes",
@@ -1686,6 +1693,12 @@
     "unsure": "incertaine",
     "unread": "illisible",
     "removeLine": "Supprimer la ligne",
+    "discardConfirm": "L'horaire a des modifications non enregistrées. Les abandonner ?",
+    "discard": "Abandonner les modifications",
+    "restoreLine": "Remettre la ligne",
+    "row": "ligne {{n}}",
+    "fromIdent": "OACI de départ",
+    "toIdent": "OACI d'arrivée",
     "addLine": "Ajouter une ligne",
     "sources": "Où trouver des horaires",
     "sourcesIntro": "Ouvrez un horaire sur l'un de ces sites, enregistrez une page en image (ou copiez son tableau) et lisez-le ici. L'application ne fait que pointer vers eux : elle ne télécharge ni ne conserve leurs pages, et aucun des deux sites n'autorise la réutilisation de ses données.",
@@ -1720,7 +1733,7 @@
     "builtInCount": "horaires : {{count}}",
     "airline": "Compagnie",
     "daily": "Quotidien",
-    "planTour": "Planifier un tour",
+    "planTour": "Planifier le circuit",
     "utc": "UTC"
   },
   "poster": {

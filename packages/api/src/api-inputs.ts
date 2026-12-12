@@ -1076,6 +1076,13 @@ export const SearchAirlinesInput = z.object({
     .union([z.boolean(), z.enum(['true', 'false']).transform((value) => value === 'true')])
     .default(false)
     .describe('With sort: from Z to A, most routes first'),
+  limit: z.coerce
+    .number()
+    .int()
+    .min(1)
+    .max(ApiLimit.maxAirlineResultsShown)
+    .default(ApiLimit.maxAirlineResults)
+    .describe('How many airlines to answer with at most'),
   language: z
     .string()
     .trim()
