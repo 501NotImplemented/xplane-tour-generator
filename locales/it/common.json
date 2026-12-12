@@ -637,6 +637,7 @@
     "historicNote": "Rotte a giugno 2014 da OpenFlights (openflights.org, ODbL 1.0): solo di valore storico, per compagnie scomparse o cambiate, come Malév, Air Berlin o Transaero.",
     "downloadHistoric": "Scarica le compagnie storiche (qualche MB)",
     "withRoutes": "Solo con rotte",
+    "addedFrom": "Alcune rotte aggiunte da",
     "baseOfWikidata": "WD: i dati non hanno rotte da cui ricavare la base; è l'hub della compagnia secondo Wikidata (CC0).",
     "schedules": "I miei orari",
     "schedulesNote": "Orari dai tuoi file, letti su questo computer: l'archivio del programma gratuito Random Flight Database (Random Flight Database.zip o il suo Database.db), oppure gli elenchi mensili dei voli di OpenSky Network che hai scaricato. I voli mantengono numero, giorni e orario di partenza; l'arrivo viene calcolato. Nulla viene caricato o condiviso.",

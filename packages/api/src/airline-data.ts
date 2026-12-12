@@ -8,6 +8,7 @@ import path from 'node:path';
 import { strFromU8 } from 'fflate';
 import {
   OpenFlightsSource,
+  addedAirlineFlights,
   VrsSource,
   openFlightsAirportIdents,
   parseOpenFlightsAirlines,
@@ -274,7 +275,10 @@ export class AirlineData {
     const airports = await readText(this.historicFile(OpenFlightsSource.airports));
     const idents = openFlightsAirportIdents(airports ?? '');
     return new Map(
-      airlines.map((airline) => [airline.code, parseOpenFlightsRoutes(routes, airline, idents)]),
+      airlines.map((airline) => [
+        airline.code,
+        [...parseOpenFlightsRoutes(routes, airline, idents), ...addedAirlineFlights(airline.icao)],
+      ]),
     );
   }
 
@@ -296,10 +300,15 @@ export class AirlineData {
             airlines,
             openFlightsAirportIdents(airports ?? ''),
           );
+    // With the routes added from other sources (airline-route-additions).
     const byCode = new Map(
-      [...networks].flatMap(([code, flights]) =>
-        flights.length === 0 ? [] : [[code, airlineFacts(flights)] as const],
-      ),
+      airlines.flatMap((airline) => {
+        const flights = [
+          ...(networks.get(airline.code) ?? []),
+          ...addedAirlineFlights(airline.icao),
+        ];
+        return flights.length === 0 ? [] : [[airline.code, airlineFacts(flights)] as const];
+      }),
     );
     this.facts = { fetchedAt, byCode };
     return byCode;
@@ -316,7 +325,10 @@ export class AirlineData {
     if (fetchedAt === null || airline === undefined || routes === undefined) return undefined;
     return {
       fetchedAt,
-      flights: parseOpenFlightsRoutes(routes, airline, openFlightsAirportIdents(airports ?? '')),
+      flights: [
+        ...parseOpenFlightsRoutes(routes, airline, openFlightsAirportIdents(airports ?? '')),
+        ...addedAirlineFlights(airline.icao),
+      ],
     };
   }
 

@@ -67,4 +67,28 @@ describe('airline data', () => {
     expect(failure).toBeInstanceOf(Error);
     expect(failure).not.toBeInstanceOf(NoAirlineRoutesError);
   });
+
+  it('gives Lviv Airlines its added routes beside the OpenFlights ones', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airlines-'));
+    const openFlights: Record<string, string> = {
+      'airlines.dat': '3,"Lviv Airlines",\\N,"5V","UKW","UKRAINE WEST","Ukraine","N"\n',
+      'routes.dat': '5V,3,LWO,1,KBP,2,,0,YK4\n',
+      'airports.dat':
+        '1,"Lviv","Lviv","Ukraine","LWO","UKLL",49.8,23.9,0,2,"E","x","airport","x"\n' +
+        '2,"Boryspil","Kyiv","Ukraine","KBP","UKBB",50.3,30.9,0,2,"E","x","airport","x"\n',
+    };
+    const data = new AirlineData(directory, async (url) => {
+      const file = Object.entries(openFlights).find(([name]) => url.endsWith(name))?.[1];
+      if (file === undefined) throw new Error('404 from github.com');
+      return strToU8(file);
+    });
+    await data.refreshHistoric();
+    const facts = (await data.historicFacts()).get('UKW');
+    expect(facts?.base).toBe('UKLL');
+    expect(facts?.routes).toBeGreaterThan(20);
+    const routes = await data.historicRoutes('UKW');
+    // OpenFlights' own route stays, the added ones follow.
+    expect(routes?.flights[0]?.airports).toEqual(['UKLL', 'UKBB']);
+    expect(routes?.flights.some((flight) => flight.airports.includes('LIRN'))).toBe(true);
+  });
 });
