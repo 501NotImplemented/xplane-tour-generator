@@ -3337,6 +3337,17 @@ button.dragging {
   width: 9em;
 }
 
+.airline-country-filter {
+  width: 14em;
+}
+
+/* A column header that sorts the list: reads as the header, not as a link. */
+.airline-table .sort-header {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+
 /* Base and routes from OpenFlights of 2014, not the airline's current ones. */
 .facts-2014 {
   margin-left: 3px;

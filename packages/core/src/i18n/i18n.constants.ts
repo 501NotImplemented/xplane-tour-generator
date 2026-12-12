@@ -1196,6 +1196,8 @@ export const CommonKey = {
   airlinesSchedulesPick: 'airlines.schedulesPick',
   airlinesSchedulesFrom: 'airlines.schedulesFrom',
   airlinesSchedulesAgain: 'airlines.schedulesAgain',
+  airlinesSchedulesReplace: 'airlines.schedulesReplace',
+  airlinesSchedulesReplaceConfirm: 'airlines.schedulesReplaceConfirm',
   airlinesOpenSkyImport: 'airlines.openSkyImport',
   airlinesImportUnpacking: 'airlines.importUnpacking',
   airlinesImportReading: 'airlines.importReading',

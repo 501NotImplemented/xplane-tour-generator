@@ -660,6 +660,8 @@
     "schedulesPick": "Random Flight Database: archiwum lub baza",
     "schedulesFrom": "Rozkłady wczytane {{date}}",
     "schedulesAgain": "Wczytanie innych plików zastąpi te rozkłady:",
+    "schedulesReplace": "Zastąp",
+    "schedulesReplaceConfirm": "Zastąpić rozkłady wczytane {{date}} z {{source}} nowymi plikami? Poprzednie nie zostaną zachowane.",
     "openSkyImport": "Wczytaj listy lotów OpenSky",
     "importUnpacking": "Rozpakowuję {{file}}…",
     "importReading": "Czytam plik {{index}} z {{total}}: {{file}}",

@@ -647,6 +647,8 @@
     "schedulesPick": "Random Flight Database: archivo o base de datos",
     "schedulesFrom": "Horarios leídos el {{date}}",
     "schedulesAgain": "Leer otros archivos reemplaza estos horarios:",
+    "schedulesReplace": "Reemplazar",
+    "schedulesReplaceConfirm": "¿Reemplazar los horarios leídos el {{date}} de {{source}} por los archivos nuevos? Los anteriores no se conservan.",
     "openSkyImport": "Leer listas de vuelos de OpenSky",
     "importUnpacking": "Descomprimiendo {{file}}…",
     "importReading": "Leyendo el archivo {{index}} de {{total}}: {{file}}",

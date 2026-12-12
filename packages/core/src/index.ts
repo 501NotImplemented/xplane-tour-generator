@@ -97,6 +97,7 @@ export * from './grand-tour/great-loop-of-poland';
 export * from './event/event';
 export * from './event/event-catalog';
 export * from './airline/airline-network';
+export * from './airline/airline-sort';
 export * from './airline/airline-tour';
 export * from './airline/openflights';
 export * from './airline/aircraft-types';

@@ -4,6 +4,7 @@ import type { TFunction } from 'i18next';
 import type { AirlineNetwork } from '../api-client';
 import {
   badgeHue,
+  countryChoice,
   countryOptions,
   importProgressText,
   GapKeys,
@@ -114,5 +115,22 @@ describe('importProgressText', () => {
 
   it('says nothing once done', () => {
     expect(importProgressText({ stage: ScheduleImportStage.done }, t)).toBe('');
+  });
+});
+
+describe('countryChoice', () => {
+  const options = [
+    { country: 'Ukraine', name: 'Україна' },
+    { country: 'Austria', name: 'Австрія' },
+  ];
+
+  it('finds the country the words name, case aside, with or without its count', () => {
+    expect(countryChoice(options, 'україна')).toBe('Ukraine');
+    expect(countryChoice(options, 'Австрія (12)')).toBe('Austria');
+    expect(countryChoice(options, 'Ukraine')).toBe('Ukraine');
+  });
+
+  it('chooses none while the words are only the start of a name', () => {
+    expect(countryChoice(options, 'Укр')).toBeUndefined();
   });
 });

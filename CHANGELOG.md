@@ -37,6 +37,14 @@ section becomes the notes of the GitHub release.
   which airline of how many is saved.
 - Plan → Airlines: hints (i) explain the Code column (ICAO and IATA
   codes), Country, Base, Routes and "Only routes through the hubs".
+- Plan → Airlines, list: a click on a column header sorts the whole list
+  by it (countries by their name in the UI language), a second click the
+  other way; the country filter is a box that completes as you type; the
+  VRS introduction shows only with today's airlines; reading schedules
+  asks before it replaces those read before; "Only with routes" shows on
+  My schedules too, where it always applied; the 2014 and WD marks
+  explain themselves on hover; an airline with no ICAO or IATA code shows
+  a dash instead of an inner code (Z001).
 - Ukrainian: the Airlines tab reads «Авіакомпанії», the list of today's
   airlines «Діючі авіакомпанії».
 - Reading OpenSky flight lists no longer runs out of memory on many

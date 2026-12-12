@@ -115,3 +115,19 @@ export function importProgressText(progress: ScheduleImportProgress, t: TFunctio
       return '';
   }
 }
+
+/**
+ * The country the words in the country box name: one of the choices whose
+ * name in the UI language they spell, case and accents aside, with or
+ * without the count after it; undefined while they name none.
+ */
+export function countryChoice(
+  options: readonly { readonly country: string; readonly name: string }[],
+  text: string,
+): string | undefined {
+  const plain = (value: string) =>
+    value.normalize('NFD').replace(/\p{M}/gu, '').trim().toLocaleLowerCase();
+  const typed = plain(text.replace(/\s*\([\d\s\u00a0,.]+\)\s*$/u, ''));
+  return options.find((option) => plain(option.name) === typed || plain(option.country) === typed)
+    ?.country;
+}
