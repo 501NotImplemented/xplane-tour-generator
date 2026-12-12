@@ -4,6 +4,19 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## Unreleased
+
+### Added
+
+- The Great Loop of Poland VFR comes with the app: two grand tours ready in
+  Tours → Grand tours from the first start. The main loop flies the guide's
+  27 legs round Poland from Pruszcz Gdański (about 1265 NM) in eight stages;
+  the second holds its five local Grand Tours (Masuria, Bieszczady, Tatras,
+  Beskids and the Coast). The coastal points, towns, lakes and peaks that are
+  not airports are waypoints, and every leg is briefed from the guide's leg
+  cards: courses, distance, time at 100 kt, VFR altitudes and landmarks. A
+  built-in grand tour the pilot deleted does not come back.
+
 ## 0.8.3
 
 ### Fixed

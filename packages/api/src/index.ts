@@ -18,6 +18,7 @@ export * from './tour-api';
 export * from './navdata-source';
 export * from './flight-library';
 export * from './test-tours';
+export * from './built-in-grand-tours';
 export * from './wikimedia-picture';
 export * from './airport-about';
 export * from './metar';

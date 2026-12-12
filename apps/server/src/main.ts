@@ -57,6 +57,7 @@ import {
   AirlineData,
   TourLibrary,
   addTestTours,
+  addBuiltInGrandTours,
   localizeTestTours,
   airportAboutLookup,
   folderReportingPointStore,
@@ -359,8 +360,12 @@ async function main(): Promise<void> {
   // Wikipedia and Commons, one request at a time; the weather service apart.
   const fetchJson = httpFetchJson();
   const wikimediaJson = oneAtATime(fetchJson);
-  // The three test tours, in the library once the airports are ready.
-  const testTourApi = new TourApi({ airports, tours });
+  // The three test tours and the built-in grand tours, in the library once the airports are ready.
+  const testTourApi = new TourApi({
+    airports,
+    tours,
+    grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
+  });
   let testTours: Promise<void> = Promise.resolve();
   const addTheTestTours = (): void => {
     testTours = testTours.then(async () => {
@@ -379,11 +384,27 @@ async function main(): Promise<void> {
           path.join(directories.data, FileName.testTours),
           texts,
         );
-        if (added.length === 0 && localized.length === 0) return;
-        logger.info({ added }, 'test tours added');
-        events.broadcast(ServerEvent.toursChanged, { added });
+        if (added.length > 0 || localized.length > 0) {
+          logger.info({ added }, 'test tours added');
+          events.broadcast(ServerEvent.toursChanged, { added });
+        }
       } catch (error) {
         logger.error({ err: error }, 'test tours could not be added');
+      }
+      // The grand tours that come with the app (Great Loop of Poland).
+      try {
+        const builtIn = await addBuiltInGrandTours(
+          testTourApi,
+          path.join(directories.data, FileName.builtInGrandTours),
+        );
+        if (builtIn.failed.length > 0) {
+          logger.warn({ failed: builtIn.failed }, 'built-in grand tours not added yet');
+        }
+        if (builtIn.added.length === 0) return;
+        logger.info({ added: builtIn.added }, 'built-in grand tours added');
+        events.broadcast(ServerEvent.toursChanged, { added: builtIn.added });
+      } catch (error) {
+        logger.error({ err: error }, 'built-in grand tours could not be added');
       }
     });
   };
