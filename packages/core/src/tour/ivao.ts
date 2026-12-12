@@ -149,14 +149,18 @@ export function icaoRoutePoint(latitude: number, longitude: number): string {
   );
 }
 
-/** A leg flown by sight: direct, through its waypoints (an airport by its code). */
+/**
+ * A leg flown by sight: direct from the departure through its waypoints,
+ * each as coordinates (ICAO Doc 4444, appendix 2, item 15: a route names
+ * points, not aerodromes; no DCT between two points given as coordinates;
+ * the route ends at its last point, the destination being a field of its
+ * own). Without waypoints: DCT.
+ */
 function waypointRoute(leg: Tour['legs'][number]): string {
   const points = (leg.waypoints ?? []).map((waypoint) =>
-    waypoint.ident !== null && IcaoAirport.test(waypoint.ident)
-      ? waypoint.ident
-      : icaoRoutePoint(waypoint.latitude, waypoint.longitude),
+    icaoRoutePoint(waypoint.latitude, waypoint.longitude),
   );
-  return ['DCT', ...points.flatMap((point) => [point, 'DCT'])].join(' ');
+  return ['DCT', ...points].join(' ');
 }
 
 /** The leg's plan for IVAO's form; undefined when the tour has no such leg. */

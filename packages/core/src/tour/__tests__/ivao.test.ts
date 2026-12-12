@@ -61,7 +61,7 @@ describe('IVAO flight plan', () => {
     expect(ivaoFlightPlan(tour(AircraftClassId.lightPiston), 1)).toBeUndefined();
   });
 
-  it('routes a VFR leg through its waypoints, an airport by its code', () => {
+  it('routes a VFR leg through its waypoints, each as coordinates', () => {
     const base = tour(AircraftClassId.lightPiston);
     const [leg] = base.legs;
     if (leg === undefined) throw new Error('expected a leg');
@@ -78,7 +78,7 @@ describe('IVAO flight plan', () => {
         },
       ],
     } as Tour;
-    expect(ivaoFlightPlan(bent, 0)?.route).toBe('DCT 4726N01143E DCT LOWS DCT 3357S00030W DCT');
+    expect(ivaoFlightPlan(bent, 0)?.route).toBe('DCT 4726N01143E 4747N01300E 3357S00030W');
   });
 
   it('writes a point as degrees and minutes', () => {
