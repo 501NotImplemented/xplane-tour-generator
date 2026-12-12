@@ -45,6 +45,10 @@ section becomes the notes of the GitHub release.
   My schedules too, where it always applied; the 2014 and WD marks
   explain themselves on hover; an airline with no ICAO or IATA code shows
   a dash instead of an inner code (Z001).
+- Map: a grand tour is drawn whole: the part to fly now in a colour of its
+  own, the other parts in the route colour, the parts flown in green, and
+  the legend says which is which. Before, only the current part was a line
+  (Great Loop of Poland showed 3 of its 22 legs).
 - Plan → Airlines: the Ukrainian airports' boards are shown only in the
   airline list, no longer in a fold of their own; a board is named in the
   UI language ("Chernivtsi (UKLN) departures, winter 2021", in Ukrainian

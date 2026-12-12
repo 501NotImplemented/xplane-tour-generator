@@ -83,6 +83,8 @@ export const MapColor = {
   reportingPoint: '#1a365d',
   /** A grand tour's targets: visited, and still to visit (planned ones take the route colour). */
   targetVisited: '#2f9e44',
+  /** A grand tour's part to fly now, apart from its other parts (in the route colour). */
+  currentPart: '#f59f00',
   targetRemaining: '#8a96a3',
   /** The country or region a route is limited to (area-layers.ts). */
   areaLimit: '#7c2d12',
@@ -152,6 +154,7 @@ export const RouteStyle = {
   alternateStrokeWidth: 2,
   /** A grand tour's target airport. */
   targetRadius: 5,
+
   labelSize: 13,
   labelHaloWidth: 2,
   labelOffset: [0.9, 0] as [number, number],

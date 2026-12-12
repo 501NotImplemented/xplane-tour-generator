@@ -143,7 +143,7 @@ describe('route layers', () => {
       doneSegments: [['EDFE', 'EDDS']],
     });
     expect(features.line.features.map((feature) => feature.properties)).toEqual([
-      { done: false },
+      { done: false, current: false },
       { done: true },
     ]);
     expect(features.stops.features[0]?.properties.label).toBe('EDFE');
@@ -172,5 +172,50 @@ describe('acrossDateLine', () => {
       [10, 50],
       [20, 51],
     ]);
+  });
+});
+
+describe('a grand tour drawn whole', () => {
+  const part = {
+    airports: [
+      { ident: 'EPPR', name: 'EPPR', latitude: 54.2, longitude: 18.7 },
+      { ident: 'EPEL', name: 'EPEL', latitude: 54.1, longitude: 19.4 },
+    ],
+    legs: [],
+    context: [
+      {
+        points: [
+          [19.4, 54.1],
+          [21.1, 52.2],
+          [16.9, 51.1],
+        ] as const,
+        done: false,
+      },
+      {
+        points: [
+          [18.0, 50.0],
+          [18.7, 54.2],
+        ] as const,
+        done: true,
+      },
+    ],
+  };
+
+  // Reported: Great Loop of Poland showed 3 of its 22 legs, only the part to fly now.
+  it('draws the other parts as lines too, the one to fly now apart', () => {
+    const features = routeFeatures(part);
+    expect(features.context.features.map((line) => line.properties.done)).toEqual([false, true]);
+    expect(features.context.features[0]?.geometry.coordinates).toHaveLength(3);
+    expect(features.line.features[0]?.properties).toEqual({ done: false, current: true });
+  });
+
+  it('fits the view to the whole tour, not only the current part', () => {
+    expect(routeBounds(routeFeatures(part))).toEqual([16.9, 50.0, 21.1, 54.2]);
+  });
+
+  it('keeps an ordinary tour in the route colour, with no other parts', () => {
+    const features = routeFeatures({ ...part, context: undefined });
+    expect(features.context.features).toEqual([]);
+    expect(features.line.features[0]?.properties).toEqual({ done: false, current: false });
   });
 });

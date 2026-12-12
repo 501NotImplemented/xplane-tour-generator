@@ -105,7 +105,10 @@ const requestOf = (form: GrandForm, area: readonly DrawnCorner[] = []): GrandTou
   clearCustoms: form.clearCustoms,
 });
 
-/** The whole grand tour on the map: targets by status, the current part as the route. */
+/**
+ * The whole grand tour on the map: targets by status, the current part as
+ * the route, the other parts as thin lines (flown ones in the visited colour).
+ */
 export function drawnGrandTour(view: GrandTourView, part?: number): DrawnRoute {
   const byIdent = new Map(view.targets.map((target) => [target.ident, target]));
   if (view.start !== null) byIdent.set(view.start.ident, view.start);
@@ -140,10 +143,21 @@ export function drawnGrandTour(view: GrandTourView, part?: number): DrawnRoute {
       key: `grand-${view.grandTour.id}`,
     };
   }
+  // The other parts as thin lines: the whole grand tour shows, the part drawn stands out.
+  const context = view.stages
+    .filter((stage) => stage !== shown)
+    .map((stage) => ({
+      points: stage.idents.flatMap((ident) => {
+        const airport = byIdent.get(ident);
+        return airport === undefined ? [] : [[airport.longitude, airport.latitude] as const];
+      }),
+      done: stage.legs > 0 && stage.completedLegs >= stage.legs,
+    }));
   return {
     airports,
     legs: [],
     targets: part === undefined ? view.targets : [],
+    ...(part === undefined ? { context } : {}),
     // The regions when the grand tour keeps to some, else its countries.
     areas: regions.length > 0 ? regions : countries,
   };

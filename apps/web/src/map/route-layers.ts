@@ -46,6 +46,15 @@ export interface DrawnRoute {
     readonly longitude: number;
     readonly status: GrandTargetStatus;
   }[];
+  /**
+   * The rest of a grand tour around the part drawn: each other part as a
+   * line through its airports, [longitude, latitude], flown ones done. With
+   * it, the part drawn is in the current-part colour.
+   */
+  readonly context?: readonly {
+    readonly points: readonly (readonly [number, number])[];
+    readonly done: boolean;
+  }[];
 }
 import { MapColor, MapLabel, RouteStyle } from './map.constants';
 
@@ -61,9 +70,11 @@ export const RouteSourceId = {
   stops: 'route-stops',
   alternates: 'route-alternates',
   targets: 'route-targets',
+  context: 'route-context',
 } as const;
 
 export const RouteLayerId = {
+  context: 'route-context',
   targets: 'route-targets',
   line: 'route-line',
   alternates: 'route-alternates',
@@ -76,6 +87,7 @@ export interface RouteFeatures {
   readonly stops: FeatureCollection<Point, { label: string; ident: string }>;
   readonly alternates: FeatureCollection<Point, { ident: string }>;
   readonly targets: FeatureCollection<Point, { ident: string; status: GrandTargetStatus }>;
+  readonly context: FeatureCollection<LineString, { done: boolean }>;
 }
 
 const empty = <G extends LineString | Point, P>(): FeatureCollection<G, P> => ({
@@ -113,7 +125,13 @@ export function acrossDateLine(line: readonly (readonly number[])[]): number[][]
  */
 export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures {
   if (candidate === undefined) {
-    return { line: empty(), stops: empty(), alternates: empty(), targets: empty() };
+    return {
+      line: empty(),
+      stops: empty(),
+      alternates: empty(),
+      targets: empty(),
+      context: empty(),
+    };
   }
   const where = new Map(
     candidate.airports.map((airport) => [airport.ident, [airport.longitude, airport.latitude]]),
@@ -166,7 +184,7 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
         ...(network ?? [coordinates]).map((line) => ({
           type: 'Feature' as const,
           geometry: { type: 'LineString' as const, coordinates: line },
-          properties: { done: false },
+          properties: { done: false, current: candidate.context !== undefined },
         })),
         ...done.map((line) => ({
           type: 'Feature' as const,
@@ -185,6 +203,16 @@ export function routeFeatures(candidate: DrawnRoute | undefined): RouteFeatures 
         properties: { ident: target.ident, status: target.status },
       })),
     },
+    context: {
+      type: 'FeatureCollection',
+      features: (candidate.context ?? [])
+        .filter((part) => part.points.length > 1)
+        .map((part) => ({
+          type: 'Feature',
+          geometry: { type: 'LineString', coordinates: acrossDateLine(part.points) },
+          properties: { done: part.done },
+        })),
+    },
   };
 }
 
@@ -195,6 +223,8 @@ export function routeBounds(features: RouteFeatures): LngLatBoundsLike | undefin
     ...features.alternates.features,
     ...features.targets.features,
   ].map((feature) => feature.geometry.coordinates);
+  // The whole grand tour is in view, not only the part drawn.
+  for (const line of features.context.features) points.push(...line.geometry.coordinates);
   if (points.length === 0) return undefined;
   const longitudes = points.map(([longitude]) => longitude as number);
   const latitudes = points.map(([, latitude]) => latitude as number);
@@ -210,6 +240,16 @@ export function addRouteLayers(map: MapLibreMap): void {
   for (const id of Object.values(RouteSourceId)) {
     map.addSource(id, { type: 'geojson', data: empty() });
   }
+  map.addLayer({
+    id: RouteLayerId.context,
+    type: 'line',
+    source: RouteSourceId.context,
+    layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: {
+      'line-color': ['case', ['get', 'done'], MapColor.targetVisited, MapColor.route],
+      'line-width': RouteStyle.lineWidth,
+    },
+  });
   map.addLayer({
     id: RouteLayerId.targets,
     type: 'circle',
@@ -235,7 +275,14 @@ export function addRouteLayers(map: MapLibreMap): void {
     source: RouteSourceId.line,
     layout: { 'line-join': 'round', 'line-cap': 'round' },
     paint: {
-      'line-color': ['case', ['get', 'done'], MapColor.targetVisited, MapColor.route],
+      'line-color': [
+        'case',
+        ['get', 'done'],
+        MapColor.targetVisited,
+        ['==', ['get', 'current'], true],
+        MapColor.currentPart,
+        MapColor.route,
+      ],
       'line-width': RouteStyle.lineWidth,
     },
   });
@@ -293,6 +340,7 @@ export function setRoute(
   map.getSource<GeoJSONSource>(RouteSourceId.stops)?.setData(features.stops);
   map.getSource<GeoJSONSource>(RouteSourceId.alternates)?.setData(features.alternates);
   map.getSource<GeoJSONSource>(RouteSourceId.targets)?.setData(features.targets);
+  map.getSource<GeoJSONSource>(RouteSourceId.context)?.setData(features.context);
   const bounds = routeBounds(features);
   if (fit && bounds !== undefined)
     map.fitBounds(bounds, { padding: RouteStyle.fitPadding, animate });
