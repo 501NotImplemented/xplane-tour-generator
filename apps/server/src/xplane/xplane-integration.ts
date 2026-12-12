@@ -84,7 +84,7 @@ export class XPlaneStatusTracker {
   private plugin: PluginInstallState = NoPluginState;
 
   constructor(
-    private readonly installationPath: string | null,
+    private installationPath: string | null,
     private pluginInstalled: boolean,
     private readonly connectedPlugin: () =>
       { pluginVersion: string; xplaneVersion: number } | undefined,
@@ -101,6 +101,12 @@ export class XPlaneStatusTracker {
 
   recordRefusal(reason: string): void {
     this.refusal = reason;
+  }
+
+  /** Another X-Plane folder is in use; whether the plugin is in it. */
+  recordInstallation(installationPath: string | null, pluginInstalled: boolean): void {
+    this.installationPath = installationPath;
+    this.pluginInstalled = pluginInstalled;
   }
 
   recordPlugin(installed: boolean, state: PluginInstallState): void {

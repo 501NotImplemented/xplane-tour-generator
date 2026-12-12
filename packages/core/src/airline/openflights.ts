@@ -90,16 +90,56 @@ export function parseOpenFlightsRoutes(
   airline: Pick<HistoricAirline, 'id' | 'code'>,
   idents: ReadonlyMap<string, string>,
 ): AirlineFlight[] {
+  return (
+    openFlightsRoutesBy(text, idents, airline.id).get(airline.id)?.map(numbered(airline.code)) ?? []
+  );
+}
+
+/**
+ * Every airline's rows of routes.dat at once, by OpenFlights' airline id:
+ * one pass over the file, for the facts of the whole list.
+ */
+export function parseOpenFlightsRoutesByAirline(
+  text: string,
+  airlines: readonly Pick<HistoricAirline, 'id' | 'code'>[],
+  idents: ReadonlyMap<string, string>,
+): Map<string, AirlineFlight[]> {
+  const byId = openFlightsRoutesBy(text, idents);
+  return new Map(
+    airlines.map((airline) => [
+      airline.code,
+      (byId.get(airline.id) ?? []).map(numbered(airline.code)),
+    ]),
+  );
+}
+
+/** Flights get the airline's code and a running number, as a callsign. */
+const numbered =
+  (code: string) =>
+  (flight: AirlineFlight, index: number): AirlineFlight => ({
+    ...flight,
+    callsign: `${code} ${index + 1}`,
+  });
+
+/** The rows by airline id; with `only`, that airline's rows alone. */
+function openFlightsRoutesBy(
+  text: string,
+  idents: ReadonlyMap<string, string>,
+  only?: string,
+): Map<string, AirlineFlight[]> {
   const ident = (code: string): string => idents.get(code.toUpperCase()) ?? code.toUpperCase();
-  const flights: AirlineFlight[] = [];
+  const byId = new Map<string, AirlineFlight[]>();
   for (const [, id = '', from = '', , to = '', , codeshare = '', , types = ''] of lines(text)) {
-    if (id !== airline.id || codeshare.toUpperCase() === 'Y' || from === '' || to === '') continue;
+    if (only !== undefined && id !== only) continue;
+    if (codeshare.toUpperCase() === 'Y' || from === '' || to === '') continue;
     const equipment = types.split(' ').filter((type) => type !== '' && type !== '\\N');
+    const flights = byId.get(id) ?? [];
     flights.push({
-      callsign: `${airline.code} ${flights.length + 1}`,
+      callsign: '',
       airports: [ident(from), ident(to)],
       ...(equipment.length === 0 ? {} : { equipment }),
     });
+    byId.set(id, flights);
   }
-  return flights;
+  return byId;
 }

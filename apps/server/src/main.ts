@@ -55,8 +55,10 @@ import {
   BadgeStore,
   TimetableLibrary,
   AirlineData,
+  ScheduleData,
   TourLibrary,
   addTestTours,
+  addBuiltInGrandTours,
   localizeTestTours,
   airportAboutLookup,
   folderReportingPointStore,
@@ -206,7 +208,9 @@ async function main(): Promise<void> {
     { platform, homeDirectory: os.homedir(), env: process.env },
     logger,
   );
-  const { installationPath, pluginLinkPort } = settings.xplane;
+  const { pluginLinkPort } = settings.xplane;
+  // Changes when another folder is chosen in Settings (useXPlaneFolder).
+  let installationPath = settings.xplane.installationPath;
   const pluginLinkToken = settings.xplane.pluginLinkToken ?? '';
   const writeConnectionFile = async (): Promise<boolean> =>
     installationPath !== null &&
@@ -279,7 +283,7 @@ async function main(): Promise<void> {
     tracker: xplane,
     installer: new PluginInstaller({
       bundleFolder: assets.plugin,
-      xplaneRoot: installationPath,
+      xplaneRoot: () => installationPath,
       platform,
       logger,
     }),
@@ -346,7 +350,7 @@ async function main(): Promise<void> {
   logbookTimer.unref();
   const airports = new AirportDatabaseService({
     databaseFile: path.join(directories.data, FileName.airportDatabase),
-    xplaneRoot: installationPath,
+    xplaneRoot: () => installationPath,
     ourAirportsDirectory: assets.ourAirports,
     ourAirportsDownloadDirectory: path.join(directories.data, FileName.ourAirportsDownload),
     logger,
@@ -359,8 +363,12 @@ async function main(): Promise<void> {
   // Wikipedia and Commons, one request at a time; the weather service apart.
   const fetchJson = httpFetchJson();
   const wikimediaJson = oneAtATime(fetchJson);
-  // The three test tours, in the library once the airports are ready.
-  const testTourApi = new TourApi({ airports, tours });
+  // The three test tours and the built-in grand tours, in the library once the airports are ready.
+  const testTourApi = new TourApi({
+    airports,
+    tours,
+    grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
+  });
   let testTours: Promise<void> = Promise.resolve();
   const addTheTestTours = (): void => {
     testTours = testTours.then(async () => {
@@ -379,13 +387,50 @@ async function main(): Promise<void> {
           path.join(directories.data, FileName.testTours),
           texts,
         );
-        if (added.length === 0 && localized.length === 0) return;
-        logger.info({ added }, 'test tours added');
-        events.broadcast(ServerEvent.toursChanged, { added });
+        if (added.length > 0 || localized.length > 0) {
+          logger.info({ added }, 'test tours added');
+          events.broadcast(ServerEvent.toursChanged, { added });
+        }
       } catch (error) {
         logger.error({ err: error }, 'test tours could not be added');
       }
+      // The grand tours that come with the app (Great Loop of Poland).
+      try {
+        const builtIn = await addBuiltInGrandTours(
+          testTourApi,
+          path.join(directories.data, FileName.builtInGrandTours),
+        );
+        if (builtIn.failed.length > 0) {
+          logger.warn({ failed: builtIn.failed }, 'built-in grand tours not added yet');
+        }
+        if (builtIn.added.length === 0) return;
+        logger.info({ added: builtIn.added }, 'built-in grand tours added');
+        events.broadcast(ServerEvent.toursChanged, { added: builtIn.added });
+      } catch (error) {
+        logger.error({ err: error }, 'built-in grand tours could not be added');
+      }
     });
+  };
+  /**
+   * Starts using the X-Plane folder chosen in Settings at once: the plugin's
+   * connection file is written there and its airports are read. None chosen
+   * (null): the folder X-Plane's installer knows, as at start.
+   */
+  const useXPlaneFolder = async (chosen: string | null): Promise<void> => {
+    const folder =
+      chosen ??
+      (await discoverXPlaneInstallation({
+        platform,
+        homeDirectory: os.homedir(),
+        env: process.env,
+      })) ??
+      null;
+    if (folder === installationPath) return;
+    logger.info({ installationPath: folder }, 'X-Plane folder changed');
+    installationPath = folder;
+    await xplaneService.useInstallation(folder);
+    void navdata.indexApproaches();
+    void airports.folderChanged();
   };
   const windows = new UiWindowController({
     platform,
@@ -594,6 +639,7 @@ async function main(): Promise<void> {
       path.join(directories.data, 'airlines'),
       httpFetchBytes(WikimediaUserAgent),
     ),
+    scheduleData: new ScheduleData(path.join(directories.data, 'airlines', 'schedules')),
     navdata,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),
@@ -680,12 +726,12 @@ async function main(): Promise<void> {
         settings = {
           ...settings,
           paths,
-          // Read at start: the new folder is used after a restart.
           ...(xplane === undefined
             ? {}
             : { xplane: { ...settings.xplane, installationPath: xplane } }),
         };
         await settingsStore.save(settings);
+        if (xplane !== undefined) await useXPlaneFolder(xplane);
         // The flights match the logbook again with the new file.
         await flightService.matchLogbook().catch((error: unknown) => {
           logger.warn({ err: error }, 'logbook matching failed');

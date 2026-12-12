@@ -13,7 +13,7 @@
  */
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { TestPresets, type TestPresetId, type TourBriefing } from '@xtour/core';
+import { TestPresets, TestTourTag, type TestPresetId, type TourBriefing } from '@xtour/core';
 import { CompleteGeneratorRequest, GenerateCandidatesInput } from './api-inputs';
 import type { TourApi } from './tour-api';
 
@@ -33,8 +33,7 @@ const briefingsOf = (texts: TestTourTexts): Record<string, TourBriefing> =>
     ]),
   );
 
-/** The tag of the test tours, to find them in the library. */
-export const TestTourTag = 'test';
+export { TestTourTag } from '@xtour/core';
 
 const MarkerIndentation = 2;
 

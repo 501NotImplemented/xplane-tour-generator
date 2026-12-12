@@ -36,6 +36,8 @@ export const FileName = {
   airportDatabase: 'airports.sqlite',
   /** Which test tours were added to the library already. */
   testTours: 'test-tours.json',
+  /** Which built-in grand tours were added to the library already. */
+  builtInGrandTours: 'built-in-grand-tours.json',
   /** Folder for a snapshot fetched by Update from OurAirports. */
   ourAirportsDownload: 'ourairports',
   /** Sights found along legs (Wikidata), one file per leg and language. */

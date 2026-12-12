@@ -14,4 +14,8 @@ describe('noteLifetime', () => {
   it('keeps a note with a list to read', () => {
     expect(noteLifetime({ text: 'Checked', details: ['UKBB missing'] })).toBeUndefined();
   });
+
+  it('keeps a note that says where files were written', () => {
+    expect(noteLifetime({ text: 'Written to D:\\Plans', keep: true })).toBeUndefined();
+  });
 });

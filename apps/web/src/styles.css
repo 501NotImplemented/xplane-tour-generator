@@ -623,7 +623,9 @@ textarea {
   background: var(--inset);
 }
 
-input[type='checkbox'] {
+/* Boxes and dots keep their own size: the field height above is for text fields. */
+input[type='checkbox'],
+input[type='radio'] {
   min-height: 0;
   accent-color: var(--blue);
 }
@@ -1950,14 +1952,46 @@ dialog.fly-leg label:not(.choice) {
   max-width: 78ch;
 }
 
+/* Each part of a leg's details (departure, on the way, destination, weather) set apart. */
+.leg-section {
+  margin-top: 12px;
+  padding: 8px 12px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.leg-section-title {
+  margin: 0 0 6px;
+  color: var(--ink-soft);
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 .leg-briefing h4 {
   margin: 10px 0 2px;
   font-size: 1em;
 }
 
+.leg-section-title + h4 {
+  margin-top: 0;
+}
+
 .leg-briefing .facts {
-  margin: 2px 0 4px;
-  padding-left: 18px;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 3px 14px;
+  margin: 6px 0 8px;
+}
+
+.leg-briefing .facts dt {
+  color: var(--ink-soft);
+}
+
+.leg-briefing .facts dd {
+  margin: 0;
 }
 
 .leg-briefing .wiki-extract a {
@@ -2381,45 +2415,102 @@ button.dragging {
   list-style: none;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(9.5em, 1fr));
-  gap: 0.75em;
+  grid-template-columns: repeat(auto-fill, minmax(11em, 1fr));
+  gap: 1em 0.9em;
 }
 
 .passport-stamp {
-  --stamp-color: hsl(var(--stamp-hue) 55% 42%);
+  --stamp-color: hsl(var(--stamp-hue) 60% 38%);
+  --stamp-date: hsl(356 70% 46%);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 0.15em;
-  padding: 0.5em 0.4em;
-  border: 2px dashed var(--stamp-color);
-  border-radius: 0.6em;
+  gap: 0.2em;
+  padding: 0.45em 0.6em 0.5em;
+  border: 4px double var(--stamp-color);
+  border-radius: 0.7em;
   color: var(--stamp-color);
+  font-family: 'Arial Narrow', 'Roboto Condensed', Arial, sans-serif;
+  text-transform: uppercase;
+  /* Stamps lean a little this way and that, as a passport's do. */
+  transform: rotate(var(--stamp-lean, 0deg));
+  /* Ink that took unevenly: speckles let the page show through. */
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='4'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='discrete' tableValues='0.55 0.9 1 1 1'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' fill='black'/%3E%3C/svg%3E");
+  mask-size: 160px 160px;
 }
 
-/* Stamps lean a little this way and that, as a passport's do. */
-.passport-stamp:nth-child(odd) {
-  transform: rotate(-2deg);
+:root[data-theme='night'] .passport-stamp {
+  --stamp-color: hsl(var(--stamp-hue) 65% 66%);
+  --stamp-date: hsl(356 80% 68%);
 }
 
-.passport-stamp:nth-child(even) {
-  transform: rotate(1.5deg);
+.passport-stamp.oval {
+  border-radius: 50% / 42%;
+  padding: 0.7em 0.8em 0.75em;
+}
+
+.passport-top,
+.passport-bottom {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
 }
 
 .passport-code {
-  font-size: 1.5em;
+  display: inline-grid;
+  place-items: center;
+  width: 2.1em;
+  height: 2.1em;
+  flex: none;
+  border: 2px solid var(--stamp-color);
+  border-radius: 50%;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.02em;
+}
+
+.passport-arrival {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 700;
+  font-size: 0.9em;
+  letter-spacing: 0.06em;
+}
+
+.passport-icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  padding: 1px 3px;
+  border: 2px solid var(--stamp-color);
+  border-radius: 3px;
+}
+
+.passport-date {
+  color: var(--stamp-date);
+  font-family: 'Courier New', monospace;
+  font-size: 1.05em;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+
+.passport-place {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.15;
 }
 
 .passport-country {
-  font-weight: 600;
-  color: var(--ink);
+  font-weight: 700;
+  overflow-wrap: anywhere;
 }
 
-.passport-first {
-  font-size: 0.85em;
+.passport-airport {
+  font-size: 0.8em;
+  letter-spacing: 0.05em;
 }
 
 /* Tour awards: a drawn badge beside the tour's facts. */
@@ -2804,7 +2895,40 @@ button.dragging {
   margin: 0;
 }
 
-/* Getting ready, at the top of Planning. */
+/* No airports to plan with yet: one line at the top of Planning. */
+.plan-readiness {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-left: 4px solid var(--amber);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.plan-readiness > p {
+  flex: 1 1 16em;
+  margin: 0;
+}
+
+.plan-readiness > p.error {
+  flex-basis: 100%;
+}
+
+/* A section with a step still to do (Settings while the app is not ready). */
+.attention-dot {
+  position: absolute;
+  top: 9px;
+  right: 6px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f2b552;
+}
+
+/* Getting ready, at the top of Settings. */
 .card.readiness {
   margin-bottom: 16px;
 }
@@ -3139,6 +3263,31 @@ button.dragging {
   margin: 8px 0;
 }
 
+.airline-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.airline-filters label {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.airline-base-filter {
+  width: 9em;
+}
+
+/* Base and routes from OpenFlights of 2014, not the airline's current ones. */
+.facts-2014 {
+  margin-left: 3px;
+  color: var(--ink-soft);
+  font-size: 0.7em;
+}
+
 .airline-table {
   width: 100%;
   border-collapse: collapse;
@@ -3374,4 +3523,23 @@ button.dragging {
 
 .cycling-race-item.open .cycling-form {
   margin-top: 12px;
+}
+
+/* An option that does not apply now (customs while staying in one country). */
+label.disabled {
+  color: var(--ink-soft);
+  cursor: not-allowed;
+}
+
+/* Grand tour: what kind to make, the choices side by side with room between. */
+.grand-kind {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.grand-kind > label {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
 }

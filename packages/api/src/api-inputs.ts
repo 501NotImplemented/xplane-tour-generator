@@ -1035,6 +1035,25 @@ export const SearchAirlinesInput = z.object({
     .describe(
       'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
     ),
+  schedules: z
+    .union([z.boolean(), z.enum(['true', 'false']).transform((value) => value === 'true')])
+    .default(false)
+    .describe(
+      "The pilot's own airline schedules (Random Flight Database file, read with import_schedules) instead of downloaded routes",
+    ),
+  country: z
+    .string()
+    .trim()
+    .max(ApiLimit.maxQueryLength)
+    .default('')
+    .describe('Only airlines of this country (English name, as listed); empty: any'),
+  base: z
+    .string()
+    .trim()
+    .toUpperCase()
+    .max(ApiLimit.maxQueryLength)
+    .default('')
+    .describe('Only airlines whose base is this airport (ICAO ident); empty: any'),
 });
 export type SearchAirlinesInput = z.output<typeof SearchAirlinesInput>;
 
@@ -1072,6 +1091,12 @@ export const AirlineNetworkInput = z.object({
     .describe(
       'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
     ),
+  schedules: z
+    .boolean()
+    .default(false)
+    .describe(
+      "The pilot's own airline schedules (Random Flight Database file, read with import_schedules) instead of downloaded routes",
+    ),
 });
 export type AirlineNetworkInput = z.output<typeof AirlineNetworkInput>;
 
@@ -1084,6 +1109,12 @@ export const AirlineTourInput = z.object({
     .default(false)
     .describe(
       'Historic airlines (OpenFlights, routes as of June 2014, ODbL) instead of current ones',
+    ),
+  schedules: z
+    .boolean()
+    .default(false)
+    .describe(
+      "The pilot's own airline schedules: the legs leave on the airline's days and at its times, from plannedAt on",
     ),
 
   style: z
@@ -1137,6 +1168,18 @@ export const AirlineTourInput = z.object({
     ),
 });
 export type AirlineTourInput = z.output<typeof AirlineTourInput>;
+
+export const ImportSchedulesInput = z.object({
+  file: z
+    .string()
+    .trim()
+    .min(1)
+    .max(ApiLimit.maxPathLength)
+    .describe(
+      "The Random Flight Database program's archive (Random Flight Database.zip) or one of its databases (Database.db), on this computer",
+    ),
+});
+export type ImportSchedulesInput = z.output<typeof ImportSchedulesInput>;
 
 export const EventIdInput = z.object({ id: TourId.describe("The pilot's own event") });
 

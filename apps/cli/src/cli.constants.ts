@@ -4,6 +4,7 @@ export const CliCommand = {
   mcp: 'mcp',
   catalog: 'catalog',
   importTours: 'import-tours',
+  groupSeries: 'group-series',
   help: 'help',
 } as const;
 
@@ -52,6 +53,7 @@ export const ToolName = {
   planFlyIn: 'plan_fly_in',
   searchAirlines: 'search_airlines',
   refreshAirlines: 'refresh_airlines',
+  importSchedules: 'import_schedules',
   airlineNetwork: 'airline_network',
   planAirlineTour: 'plan_airline_tour',
   listAircraftProfiles: 'list_aircraft_profiles',
@@ -131,6 +133,13 @@ Commands:
          author's cover. --data puts the tours in another data folder's
          library (try it there first); --msfs-only also downloads made
          for MSFS only. A second run imports only what is new.
+  group-series [--data <dir>] [--skip <text>]... [--dry-run]
+         Join the library's tours that are parts of one series ("Title
+         (2/6)", "Title Part 2", "Title Stage 6-10") into grand tours, one
+         stage per part, flown in the order their ends join. --skip leaves
+         out series whose title holds the text; --dry-run only lists them.
+         Tours already in a grand tour are left out. Without --data, close
+         the application first.
   help   Show this text.`;
 
 export const Instructions =

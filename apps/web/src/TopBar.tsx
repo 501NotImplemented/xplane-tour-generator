@@ -58,6 +58,7 @@ export function TopBar({
   recorder,
   locales,
   onLanguage,
+  attention = [],
 }: {
   section: Section;
   onSection: (section: Section) => void;
@@ -65,6 +66,8 @@ export function TopBar({
   recorder: RecorderStatus | undefined;
   locales: LocalesResponse | undefined;
   onLanguage: (language: string) => void;
+  /** Sections with a step still to do: a dot marks them. */
+  attention?: readonly Section[];
 }) {
   const { t, i18n } = useTranslation();
   const tabs = useRef<HTMLDivElement>(null);
@@ -91,9 +94,13 @@ export function TopBar({
   const recorderText =
     recorder === undefined
       ? undefined
-      : recording
-        ? t(RecorderKeys[recorder.state])
-        : t(CommonKey.shellRecOff);
+      : !recording
+        ? t(CommonKey.shellRecOff)
+        : xplane !== undefined && !xplane.pluginInstalled && !connected
+          ? t(CommonKey.shellRecNoPlugin)
+          : !connected && recorder.state === RecorderState.idle
+            ? t(CommonKey.shellRecWaiting)
+            : t(RecorderKeys[recorder.state]);
   return (
     <header className="top-bar">
       <span className="brand">{Application.displayName}</span>
@@ -107,6 +114,10 @@ export function TopBar({
       >
         {sections.map((id) => {
           const Icon = SectionIcons[id];
+          const marked = attention.includes(id);
+          const label = marked
+            ? `${t(SectionLabels[id])} — ${t(CommonKey.shellAttention)}`
+            : t(SectionLabels[id]);
           return (
             <button
               key={id}
@@ -118,11 +129,12 @@ export function TopBar({
               aria-controls={`panel-${id}`}
               tabIndex={id === section ? 0 : -1}
               onClick={() => onSection(id)}
-              aria-label={t(SectionLabels[id])}
-              title={t(SectionLabels[id])}
+              aria-label={label}
+              title={label}
             >
               <Icon size={IconSize} strokeWidth={1.75} aria-hidden="true" />
               <span className="section-label">{t(SectionLabels[id])}</span>
+              {marked && <span className="attention-dot" aria-hidden="true" />}
             </button>
           );
         })}

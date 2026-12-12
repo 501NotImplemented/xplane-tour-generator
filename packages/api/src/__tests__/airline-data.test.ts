@@ -4,7 +4,7 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { VrsSource } from '@xtour/core';
-import { AirlineData } from '../airline-data';
+import { AirlineData, NoAirlineRoutesError } from '../airline-data';
 
 let directory: string | undefined;
 afterEach(async () => {
@@ -55,6 +55,16 @@ describe('airline data', () => {
     expect(asked).toHaveLength(before);
     const split = await data.refreshRoutes('AAL');
     expect(split.flights.map((flight) => flight.callsign)).toEqual(['AAL1', 'AAL2']);
-    await expect(data.refreshRoutes('ZZZ')).rejects.toThrow(/no routes for ZZZ/);
+    await expect(data.refreshRoutes('ZZZ')).rejects.toThrow(NoAirlineRoutesError);
+  });
+
+  it('tells a failed download from an airline with no routes', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airlines-'));
+    const offline = new AirlineData(directory, async () => {
+      throw new Error('fetch failed');
+    });
+    const failure = await offline.refreshRoutes('LOT').catch((error: unknown) => error);
+    expect(failure).toBeInstanceOf(Error);
+    expect(failure).not.toBeInstanceOf(NoAirlineRoutesError);
   });
 });

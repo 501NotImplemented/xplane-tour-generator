@@ -15,7 +15,9 @@ tours** and **Catalog**.
 - **Search** by name, ICAO code, airport, author or description.
   **Favorites only**, **For my aircraft** and **Only on the map** narrow
   the list down.
-- **All**, **Mine** and **Community** say whose tours to show.
+- **All**, **Mine**, **Community** and **Examples** say whose tours to
+  show. Examples are the test tours the app adds by itself once the
+  airports are read.
 - Filters by continent, country, route type, aircraft type, status,
   legs, days and total distance. Each filter shows how many tours it
   keeps.

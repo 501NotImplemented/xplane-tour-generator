@@ -35,6 +35,7 @@ import {
   type RouteStrip as RouteStripData,
   type Tour,
   type TourLeg,
+  shownDescription,
 } from '@xtour/core';
 import { api, coverUrl } from '../api-client';
 import { bookletEvent, isAfterEvent } from './booklet-event';
@@ -340,7 +341,9 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
           {hasMarks(loaded) && ` ${t(BookletKey.mapMarks)}`} {t(BookletKey.sourcesMap)}
         </p>
         <h2>{t(BookletKey.overviewTitle)}</h2>
-        {tour.description !== '' && <p className="description">{tour.description}</p>}
+        {tour.description !== '' && (
+          <p className="description">{shownDescription(tour.description)}</p>
+        )}
         {briefingTextIn(tour.briefings, language) !== undefined && (
           <Markdown
             text={briefingTextIn(tour.briefings, language) ?? ''}

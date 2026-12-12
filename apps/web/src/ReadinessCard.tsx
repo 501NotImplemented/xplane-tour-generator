@@ -1,5 +1,5 @@
 /**
- * What the app needs before the first tour, at the top of Planning: X-Plane
+ * What the app needs before the first tour, at the top of Settings: X-Plane
  * found, the plugin installed, the airport database read; then the
  * optional openAIP key and tour catalog. The card is gone when the needed
  * steps are done and the optional ones are done or hidden.
@@ -16,12 +16,12 @@ import {
 import { api } from './api-client';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
+import { useXPlaneFolder } from './useXPlaneFolder';
 
 const HiddenKey = 'xtour.ready.optionalHidden';
 
 /** Where a step's action takes the pilot. */
 export const ReadyPlace = {
-  paths: 'paths',
   general: 'general',
   catalog: 'catalog',
   airports: 'airports',
@@ -59,6 +59,7 @@ export function ReadinessCard({
   const [hidden, setHidden] = useState(() => globalThis.localStorage?.getItem(HiddenKey) === '1');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
+  const folderPicker = useXPlaneFolder();
 
   useEffect(() => {
     void api
@@ -120,7 +121,12 @@ export function ReadinessCard({
           <StepIcon state={folder ? StepState.done : StepState.todo} />
           <span>{t(folder ? CommonKey.readyXPlane : CommonKey.readyXPlaneMissing)}</span>
           {!folder && (
-            <button type="button" className="primary" onClick={() => onGo(ReadyPlace.paths)}>
+            <button
+              type="button"
+              className="primary"
+              disabled={folderPicker.busy}
+              onClick={() => void folderPicker.pick()}
+            >
               {t(CommonKey.readyXPlaneAction)}
             </button>
           )}
@@ -157,7 +163,9 @@ export function ReadinessCard({
           )}
         </li>
       </ol>
-      {error !== undefined && <p className="error">{error}</p>}
+      {(error ?? folderPicker.error) !== undefined && (
+        <p className="error">{error ?? folderPicker.error}</p>
+      )}
       {!optionalDone && (
         <>
           <h3 className="ready-optional">{t(CommonKey.readyOptional)}</h3>

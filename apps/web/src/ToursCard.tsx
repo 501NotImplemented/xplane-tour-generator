@@ -31,6 +31,7 @@ import {
   type TourPicture,
   type TourSummary,
   type GeoBox,
+  shownDescription,
 } from '@xtour/core';
 import {
   api,
@@ -933,6 +934,7 @@ function TourEditor({
                       count: result.files.length,
                       folder: result.folder,
                     }),
+                    keep: true,
                   });
                 }, 'export')
               }
@@ -950,6 +952,7 @@ function TourEditor({
                       count: result.files.length,
                       folder: result.folder,
                     }),
+                    keep: true,
                   });
                 }, 'export')
               }
@@ -971,7 +974,7 @@ function TourEditor({
                   const pdf = await api.bookletPdf(tour.id, i18n.language);
                   const file = bookletFileName(tour.name);
                   saveBlob(pdf, file);
-                  onMessage({ text: t(CommonKey.toursBookletSaved, { file }) });
+                  onMessage({ text: t(CommonKey.toursBookletSaved, { file }), keep: true });
                 }, 'export')
               }
             >
@@ -1081,7 +1084,7 @@ function TourEditor({
               </p>
             )}
             {tour.description.trim() !== '' && (
-              <p className="tour-description">{tour.description}</p>
+              <p className="tour-description">{shownDescription(tour.description)}</p>
             )}
             {tour.origin && <TourOriginView origin={tour.origin} />}
             {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}

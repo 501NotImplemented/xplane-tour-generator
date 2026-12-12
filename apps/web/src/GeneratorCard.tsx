@@ -92,6 +92,7 @@ export function GeneratorCard({
   picking,
   onPicking,
   picked,
+  blocked = false,
 }: {
   /**
    * An airport picked on the map to depart from; each new request fills the
@@ -105,6 +106,8 @@ export function GeneratorCard({
   onPicking?: (on: boolean) => void;
   /** The place last picked on the map: each new one is added to the field. */
   picked?: { readonly latitude: number; readonly longitude: number } | undefined;
+  /** No airports to plan with yet (the line above Planning says why): nothing can run. */
+  blocked?: boolean;
 }) {
   const { t, i18n } = useTranslation();
   const [form, setForm] = useState<GeneratorForm>(DefaultGeneratorForm);
@@ -530,10 +533,14 @@ export function GeneratorCard({
           {checkbox('allowClosed', CommonKey.generatorAllowClosed)}
           {checkbox('allowMilitary', CommonKey.generatorAllowMilitary)}
           {checkbox('sameCountry', CommonKey.generatorSameCountry)}
-          <label>
+          {/* Staying in one country crosses no border: customs do not apply, so the
+              box is off and cannot be changed; the pilot's choice comes back with
+              the country. */}
+          <label className={form.sameCountry ? 'disabled' : undefined}>
             <input
               type="checkbox"
-              checked={form.clearCustoms}
+              checked={form.clearCustoms && !form.sameCountry}
+              disabled={form.sameCountry}
               onChange={(event) => update({ clearCustoms: event.target.checked })}
             />
             <LabelText
@@ -597,12 +604,12 @@ export function GeneratorCard({
             </div>
           )}
         </details>
-        <button type="submit" className="primary" disabled={busy}>
+        <button type="submit" className="primary" disabled={busy || blocked}>
           {busy ? t(CommonKey.generatorGenerating) : t(CommonKey.generatorGenerate)}
         </button>{' '}
         <button
           type="button"
-          disabled={busy}
+          disabled={busy || blocked}
           title={t(CommonKey.generatorSurpriseHint)}
           onClick={() => void surprise()}
         >
@@ -610,7 +617,7 @@ export function GeneratorCard({
         </button>{' '}
         <button
           type="button"
-          disabled={busy}
+          disabled={busy || blocked}
           title={t(CommonKey.generatorHamburgerHint)}
           onClick={() => void hamburger()}
         >

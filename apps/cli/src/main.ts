@@ -18,6 +18,7 @@ import path from 'node:path';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import {
   BadgeStore,
+  type AirportSource,
   DatabaseAirportSource,
   FlightLibrary,
   GrandTourLibrary,
@@ -27,6 +28,7 @@ import {
   AwardLibrary,
   TimetableLibrary,
   AirlineData,
+  ScheduleData,
   httpFetchBytes,
   httpFetchJson,
   tafLookup,
@@ -64,6 +66,7 @@ import { CliCommand, ExportFolder, Usage } from './cli.constants';
 import { createMcpServer } from './mcp-server';
 import { parseCatalogArguments, runCatalogCommand } from './catalog-command';
 import { parseImportToursArguments, runImportTours } from './import-tours-command';
+import { parseGroupSeriesArguments, runGroupSeries } from './group-series-command';
 
 /** process.argv holds the node binary and the script before the command. */
 const FirstArgument = 2;
@@ -158,6 +161,35 @@ async function importTours(appData: string): Promise<number> {
   }
 }
 
+/**
+ * `group-series`: the library's part series made into grand tours. It
+ * reads and writes only the tour files; no airport database is opened.
+ */
+async function groupSeries(appData: string): Promise<number> {
+  const parsed = parseGroupSeriesArguments(process.argv.slice(FirstArgument + 1));
+  if (parsed === undefined) {
+    process.stderr.write(`${Usage}\n`);
+    return 1;
+  }
+  const dataFolder = parsed.data ?? appData;
+  const tours = new TourLibrary(
+    path.join(dataFolder, TourFormat.folder),
+    `${Application.displayName} ${Application.version}`,
+  );
+  const grandTours = new GrandTourLibrary(path.join(dataFolder, GrandTourFormat.folder));
+  const noAirports: AirportSource = {
+    search: () => [],
+    airport: () => undefined,
+    generatorPool: () => [],
+    ourAirportsSnapshot: () => null,
+  };
+  const api = new TourApi({ airports: noAirports, tours, grandTours });
+  const result = await runGroupSeries({ api, tours, grandTours }, parsed, (text) =>
+    process.stderr.write(text),
+  );
+  return result.failed.length === 0 ? 0 : 1;
+}
+
 async function main(): Promise<number> {
   const command = process.argv[FirstArgument] ?? CliCommand.help;
   if (command === CliCommand.catalog) {
@@ -180,6 +212,14 @@ async function main(): Promise<number> {
       env: process.env,
     });
     return importTours(directories.data);
+  }
+  if (command === CliCommand.groupSeries) {
+    const directories = resolveAppDirectories({
+      platform: detectPlatform(),
+      homeDirectory: os.homedir(),
+      env: process.env,
+    });
+    return groupSeries(directories.data);
   }
   if (command !== CliCommand.mcp) {
     process.stderr.write(`${Usage}\n`);
@@ -219,6 +259,7 @@ async function main(): Promise<number> {
       path.join(directories.data, 'airlines'),
       httpFetchBytes(WikimediaUserAgent),
     ),
+    scheduleData: new ScheduleData(path.join(directories.data, 'airlines', 'schedules')),
     fmsFolder: () => (xplane ? path.join(xplane, ...FmsFormat.folder) : undefined),
     // The index the application keeps is read, or made once per AIRAC cycle.
     navdata: new NavdataService({

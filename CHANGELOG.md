@@ -4,6 +4,87 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.0
+
+### Added
+
+- Plan → Airline → **My schedules**: read your own Random Flight Database
+  file (the program's `Random Flight Database.zip` or its `Database.db`)
+  and fly real airline schedules. Each airline comes with its flights,
+  weekdays and departure times; an airline tour from them leaves every leg
+  on the airline's next day and at its time. The file stays on this
+  computer. MCP: `import_schedules`, and `schedules` on `search_airlines`,
+  `airline_network` and `plan_airline_tour`.
+- The Great Loop of Poland VFR comes with the app: two grand tours ready in
+  Tours → Grand tours from the first start. The main loop flies the guide's
+  27 legs round Poland from Pruszcz Gdański (about 1265 NM) in eight stages;
+  the second holds its five local Grand Tours (Masuria, Bieszczady, Tatras,
+  Beskids and the Coast). The coastal points, towns, lakes and peaks that are
+  not airports are waypoints, and every leg is briefed from the guide's leg
+  cards: courses, distance, time at 100 kt, VFR altitudes and landmarks. A
+  built-in grand tour the pilot deleted does not come back.
+- `xtg group-series` joins the library's tours that are parts of one series
+  ("Title (2/6)", "Title Part 2", "Title Stage 6-10") into grand tours, one
+  stage per part, flown in the order their ends join. `--skip` leaves out
+  series by title, `--dry-run` only lists them; tours already in a grand
+  tour are left out, so a second run adds only what is new.
+
+### Changed
+
+- A newly chosen X-Plane folder is used at once: the plugin's connection
+  file is written there and its airports are read, with no restart.
+- Planning says when there are no airports to plan with yet (X-Plane not
+  found, airports still being read, or reading failed) and offers the step
+  that helps; until then Generate, Surprise me and $100 hamburger are off.
+  A dot marks the Settings tab while a needed step is left.
+- **Choose the folder** in Getting ready opens the folder dialog at once.
+- The top bar no longer says "Recording ready" before X-Plane can record:
+  it says the plugin is missing, or that recording waits for X-Plane.
+- The Files tab says whether the X-Plane folder was found by itself, chosen
+  by you or not found, and shows the folder in use.
+- The test tours the app adds are listed as **Examples**, apart from your
+  own tours.
+- **Clear customs at the border** is greyed out while **Stay in the
+  departure’s country** is on: such a tour crosses no border.
+- New grand tour: the main button is **Generate** (it was **Work it out**)
+  and stands out; **Parts** has a hint that says what the parts are and
+  how each way of splitting works.
+- Airlines: every airline in the list has its country, base and number of
+  routes; until you open it they come from OpenFlights (June 2014) and are
+  marked 2014. The list can be filtered by country and by base.
+- The Ferry tab says what a ferry flight is and what the planner does.
+- Statistics: the longest flight names its airports beside their codes.
+- Passport stamps look like border-control ones: a double frame, ARRIVAL
+  with an aircraft, the date in red, an entry arrow with the airport and
+  the country, in uneven ink; boxes and ovals, each leaning its own way.
+- A leg's details are split into parts, each under its own heading:
+  departure airport, on the way, destination airport and weather. An
+  airport's elevation, runways, frequencies and charts stand in a table.
+- The terrain line under the leg profile reads as a sentence, with units
+  in the reader's language.
+- Charts: EUROCONTROL EAD Basic (free account) is offered for airports in
+  ECAC states.
+- An airfield with no Wikipedia article of its own is described by the
+  place it is named after, found within 10 km of it.
+
+### Fixed
+
+- After exporting plans for X-Plane or Little Navmap, or saving a booklet
+  as PDF, the note that says where the files went stays until you close it
+  (it went away after six seconds and was easy to miss).
+- Opening an airline whose routes the open data does not have says so in
+  your language; a failed download is no longer reported as "no routes".
+- Wikipedia text no longer shows pronunciation (IPA, "listen") or stress
+  marks.
+- The grand tour booklet's map legend stays under its map instead of
+  floating over the pages below it.
+- Descriptions copied from flightsim.to no longer end with the page's own
+  parts (other downloads, required add-ons, download and comment charts).
+- Radio buttons sit level with their text, and the grand tour's two kinds
+  have room between them.
+- The grand tour's **Clear customs at the border** box has the same gap to
+  its text as the boxes beside it.
+
 ## 0.8.3
 
 ### Fixed

@@ -475,7 +475,10 @@ export function GrandTourCard({
                   />
                 </label>
                 <label>
-                  {t(CommonKey.grandStageBy)}{' '}
+                  <LabelText
+                    text={t(CommonKey.grandStageBy)}
+                    hint={t(CommonKey.grandStageByHint)}
+                  />{' '}
                   <select
                     value={form.stageBy}
                     onChange={(event) => update({ stageBy: event.target.value as GrandStageBy })}
@@ -540,7 +543,7 @@ export function GrandTourCard({
                   />{' '}
                   {t(CommonKey.grandOnlyScenery)}
                 </label>
-                <label>
+                <label className="check">
                   <input
                     type="checkbox"
                     checked={form.clearCustoms}
@@ -552,8 +555,8 @@ export function GrandTourCard({
                   />
                 </label>
                 <p className="wide">
-                  <button type="submit" disabled={busy}>
-                    {t(CommonKey.grandPreview)}
+                  <button type="submit" className="primary" disabled={busy}>
+                    {t(CommonKey.generatorGenerate)}
                   </button>
                 </p>
               </form>
