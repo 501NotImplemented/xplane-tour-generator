@@ -1668,7 +1668,15 @@
       "badTime": "A time not understood.",
       "tooFast": "{{speed}} kt: faster than an airliner; a time or a city read wrong, or the times on different clocks?",
       "tooSlow": "{{speed}} kt: too slow; a time read wrong, or a stop on the way?"
-    }
+    },
+    "builtIn": "Timetables of Ukrainian airports",
+    "builtInIntro": "Departures from archived airline schedules, 1975–2021, a timetable a season, from VEKTARO. Each year has only some flights of a few airlines, not the whole schedule. Times are UTC.",
+    "builtInAirport": "Airport",
+    "builtInCount": "timetables: {{count}}",
+    "airline": "Airline",
+    "daily": "Daily",
+    "planTour": "Plan a tour",
+    "utc": "UTC"
   },
   "poster": {
     "heading": "Cover from the route",

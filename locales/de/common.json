@@ -1668,7 +1668,15 @@
       "badTime": "Eine Zeit nicht verstanden.",
       "tooFast": "{{speed}} kt: schneller als ein Verkehrsflugzeug; eine Zeit oder Stadt falsch gelesen oder die Zeiten nach verschiedenen Uhren?",
       "tooSlow": "{{speed}} kt: zu langsam; eine Zeit falsch gelesen oder ein Zwischenstopp unterwegs?"
-    }
+    },
+    "builtIn": "Flugpläne ukrainischer Flughäfen",
+    "builtInIntro": "Abflüge aus archivierten Flugplänen der Airlines 1975–2021, ein Flugplan je Saison, von VEKTARO. Jedes Jahr enthält nur einige Flüge weniger Airlines, nicht den ganzen Flugplan. Zeiten in UTC.",
+    "builtInAirport": "Flughafen",
+    "builtInCount": "Flugpläne: {{count}}",
+    "airline": "Airline",
+    "daily": "Täglich",
+    "planTour": "Tour planen",
+    "utc": "UTC"
   },
   "poster": {
     "heading": "Titelbild aus der Route",

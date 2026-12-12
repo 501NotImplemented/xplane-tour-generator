@@ -1702,7 +1702,15 @@
       "badTime": "Una hora no reconocida.",
       "tooFast": "{{speed}} kt: más rápido que un avión de línea; ¿una hora o una ciudad mal leída, o las horas en relojes distintos?",
       "tooSlow": "{{speed}} kt: demasiado lento; ¿una hora mal leída, o una escala en el camino?"
-    }
+    },
+    "builtIn": "Horarios de aeropuertos de Ucrania",
+    "builtInIntro": "Salidas de horarios archivados de aerolíneas, 1975–2021, un horario por temporada, de VEKTARO. Cada año tiene solo algunos vuelos de pocas aerolíneas, no el horario completo. Horas en UTC.",
+    "builtInAirport": "Aeropuerto",
+    "builtInCount": "horarios: {{count}}",
+    "airline": "Aerolínea",
+    "daily": "Diario",
+    "planTour": "Planificar un tour",
+    "utc": "UTC"
   },
   "poster": {
     "heading": "Portada a partir de la ruta",

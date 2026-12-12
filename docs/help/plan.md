@@ -119,6 +119,13 @@ Flies a real airline's routes.
   or out and back from the hub.
 - **Your own routes** takes a list you paste, and **Timetable from a
   picture** reads a scanned timetable with its days and times.
+- **Timetables of Ukrainian airports** (in Timetable from a picture)
+  come with the app: the departures of 20 Ukrainian airports, a season
+  each, 1975–2021, from the archived airline schedules on
+  [VEKTARO](https://vektaro.in.ua/). Choose the airport, open a season to
+  see its board, and **Plan a tour** to fly its routes on their days and
+  at their times (UTC). Each season has only some flights of a few
+  airlines. Changes you make to one are saved as your own timetable.
 
 ## Ferry
 

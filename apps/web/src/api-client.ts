@@ -313,6 +313,10 @@ export interface TimetableSummary {
   readonly lines: number;
   readonly routes: number;
   readonly updatedAt: string;
+  /** One that comes with the app, not the pilot's. */
+  readonly builtIn: boolean;
+  /** The airport every line leaves from; null when several. */
+  readonly origin: string | null;
 }
 
 /** What an airline tour would be (TourApi.previewAirlineTour). */
@@ -1180,7 +1184,7 @@ export const api = {
   removeAircraftProfile: (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.aircraftProfile.replace(':id', encodeURIComponent(id))),
 
-  /** The pilot's timetables read from pictures, newest first. */
+  /** The pilot's timetables, newest first, then those that come with the app. */
   timetables: async (): Promise<readonly TimetableSummary[]> =>
     (await send<{ timetables: TimetableSummary[] }>('GET', ApiPath.timetables)).timetables,
   timetable: (id: string): Promise<Timetable> =>

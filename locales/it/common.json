@@ -1702,7 +1702,15 @@
       "badTime": "Un orario non compreso.",
       "tooFast": "{{speed}} kt: più veloce di un aereo di linea; un orario o una città letti male, o orari su fusi diversi?",
       "tooSlow": "{{speed}} kt: troppo lento; un orario letto male, o uno scalo intermedio?"
-    }
+    },
+    "builtIn": "Orari degli aeroporti ucraini",
+    "builtInIntro": "Partenze da orari archiviati delle compagnie, 1975–2021, un orario per stagione, da VEKTARO. Ogni anno ha solo alcuni voli di poche compagnie, non l’orario completo. Orari in UTC.",
+    "builtInAirport": "Aeroporto",
+    "builtInCount": "orari: {{count}}",
+    "airline": "Compagnia",
+    "daily": "Giornaliero",
+    "planTour": "Pianifica un tour",
+    "utc": "UTC"
   },
   "poster": {
     "heading": "Copertina dal percorso",

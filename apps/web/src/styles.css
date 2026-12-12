@@ -2786,6 +2786,62 @@ button.dragging {
   background: color-mix(in srgb, var(--error, #c33) 12%, transparent);
 }
 
+/* A timetable as a departures board: a rounded panel, quiet column heads,
+   rows parted by hairlines, codes in the figures face. */
+.board-season {
+  margin-bottom: 0.5rem;
+}
+.board-season > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.3rem 0;
+}
+.board-season > summary .muted {
+  font-weight: 400;
+}
+.timetable-board {
+  overflow-x: auto;
+  margin: 0.4rem 0 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.timetable-board table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--step--1);
+}
+.timetable-board th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink-soft);
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--rule);
+  white-space: nowrap;
+}
+.timetable-board td {
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+}
+.timetable-board tr:last-child td {
+  border-bottom: 0;
+}
+.timetable-board tbody tr:hover td {
+  background: var(--inset);
+}
+.timetable-board td.figures,
+.timetable-board .figures {
+  font-family: var(--figures);
+  white-space: nowrap;
+}
+.timetable-board .board-type + .board-type {
+  margin-left: 0.4em;
+}
+.timetable-board [title] {
+  cursor: help;
+}
+
 /* Route Replay (Phase 10). */
 .flight-replay {
   margin: 0.4rem 0;
