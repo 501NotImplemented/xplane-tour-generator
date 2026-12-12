@@ -1,0 +1,86 @@
+# Tours
+
+Your library: every tour you saved or imported, your grand tours, and
+tours ready to fly from the catalog. Three tabs: **Tours**, **Grand
+tours** and **Catalog**.
+
+[Help home](README.md) · [Plan](plan.md) · **Tours** · [Fly](fly.md) ·
+[Logbook](logbook.md) · [Airport database](airport-database.md) ·
+[Settings](settings.md)
+
+## Tours
+
+![Tours: the list with its filters](images/tabs/tours-tours.jpg)
+
+- **Search** by name, ICAO code, airport, author or description.
+  **Favorites only**, **For my aircraft** and **Only on the map** narrow
+  the list down.
+- **All**, **Mine** and **Community** say whose tours to show.
+- Filters by continent, country, route type, aircraft type, status,
+  legs, days and total distance. Each filter shows how many tours it
+  keeps.
+- **Group by** continent and country, route scheme or aircraft type;
+  **Sort by** name, distance, legs, days, last change or progress.
+- **Import…** reads an `.xtour` package. **Tour from a folder…** makes a
+  tour from a folder of flight plans, one per leg: the legs fall into the
+  order they are flown, and legs already in your logbook are marked
+  flown.
+- **Continue** at the top brings back the tour you are flying.
+
+### A tour's page
+
+![A tour's page: overview, the route on the map](images/tabs/tours-tour-page.jpg)
+
+Click a tour to open it. **‹ Previous** and **Next ›** walk through the
+list.
+
+- The top line says whether the tour is being flown. **Fly this tour**
+  (or **Stop flying it**) makes it the tour the logbook checks flights
+  against.
+- **Export** gives FMS plans for X-Plane, plans for Little Navmap, the
+  `.xtour` package to share, and the **booklet** to open or save as PDF.
+  **More** holds **Copy** and **Fly it in reverse**.
+- **Overview** has the route, the aircraft class, the legs with distance,
+  course, time and altitude, warnings (an airport X-Plane does not have,
+  a runway too short for your aircraft), and **Check the weather**.
+- **Edit** changes stops, legs, the aircraft and the tour's rules, and
+  adds a briefing, a cover photo and recommended scenery for others.
+- Each leg has an **IVAO flight plan** link: it opens IVAO's flight plan
+  form filled in with the leg (departure, destination, route through the
+  leg's waypoints, altitude, alternates). Sign in there, add your
+  equipment, endurance and persons on board, and file it yourself. The
+  app is not affiliated with IVAO or VATSIM.
+
+A first tour from start to finish, booklet included: [the walkthrough](README.md).
+
+## Grand tours
+
+![Tours → Grand tours: every airport in Ukraine, with its parts](images/tabs/tours-grand-tours.jpg)
+
+Your grand tours, with **New grand tour** to plan one (it opens
+[Plan → Grand tour](plan.md#grand-tour)). A grand tour's page shows:
+
+- how many of its airports you have visited, in the current part and
+  left, also **By region**;
+- **Show on the map**, **Re-plan the rest** (from where you are now),
+  **Booklet**, **Download package** and **Delete grand tour**;
+- the parts, each with its legs flown, **On the map** and **Open**.
+
+A landing counts even when you flew it outside the grand tour.
+
+## Catalog
+
+![Tours → Catalog: cycling races and the tour catalog](images/tabs/tours-catalog.jpg)
+
+Tours made by others, ready to fly.
+
+- **Cycling races**: the grand tours of cycling (Tour de France, Giro
+  d'Italia, Vuelta a España) as flying tours. Each stage is a leg from
+  the airport nearest the start town to the one nearest the finish, with
+  the stage's climbs as points to fly over. **Plan this race** opens it:
+  pick the stages, the aircraft class, and save it as one tour or as a
+  grand tour of weekly parts split at the rest days.
+- **Tour catalog**: tours that other pilots share. Search, look inside a
+  tour before downloading it, and fly it reversed if you like. A catalog
+  is the address of an index file; add more under **Catalogs**, and
+  **Refresh the lists** to fetch them again.

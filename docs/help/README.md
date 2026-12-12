@@ -1,4 +1,19 @@
-# Help: a first tour, step by step
+# Help
+
+**Every tab, with pictures:** [Plan](plan.md) · [Tours](tours.md) ·
+[Fly](fly.md) · [Logbook](logbook.md) ·
+[Airport database](airport-database.md) · [Settings](settings.md)
+
+| Section                                 | Tabs                                |
+| --------------------------------------- | ----------------------------------- |
+| [Plan](plan.md)                         | Tour · Grand tour · Airline · Ferry |
+| [Tours](tours.md)                       | Tours · Grand tours · Catalog       |
+| [Fly](fly.md)                           | the next leg and the simulator      |
+| [Logbook](logbook.md)                   | Flights · Statistics · Badges       |
+| [Airport database](airport-database.md) | search and filter every airport     |
+| [Settings](settings.md)                 | General · Files · Aircraft profiles |
+
+The rest of this page is a first tour, step by step.
 
 How to plan a tour, read it, take the booklet along and fly it. The
 pictures were taken in English on a fresh install; the Ukrainian
@@ -66,4 +81,6 @@ landings even when they were flown outside it.
 
 ![A grand tour of every airport in Ukraine, split into parts](images/grand-tour.jpg)
 
-More on each feature: [docs/features](../features/).
+More on each tab: [Plan](plan.md), [Tours](tours.md), [Fly](fly.md),
+[Logbook](logbook.md), [Airport database](airport-database.md) and
+[Settings](settings.md).
