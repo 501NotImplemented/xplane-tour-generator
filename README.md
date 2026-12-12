@@ -8,7 +8,9 @@ simulator with one click, and keeps a logbook of where you have been.
 ![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
 ![Linux](https://img.shields.io/badge/Linux-x86--64-FCC624)
 ![X-Plane 12](https://img.shields.io/badge/X--Plane-12.4.4%2B-1F5FA6)
-![English and Ukrainian](https://img.shields.io/badge/languages-EN%20%C2%B7%20UK-6C757D)
+![Nine languages](https://img.shields.io/badge/languages-9-6C757D)
+
+![Plan: a loop of five legs from Innsbruck on the map](docs/help/images/tabs/plan-tour.jpg)
 
 There are no missions, no scores to chase, no timers and no
 leaderboards. You decide where to fly; the app does the homework: legs
@@ -20,7 +22,7 @@ you fly it your way.
 [The app at a glance](#the-app-at-a-glance) · [Plan](#plan) ·
 [Fly](#fly) · [Logbook](#your-logbook-not-a-referee) ·
 [Share](#share) · [AI assistant](#plan-with-an-ai-assistant-optional) ·
-[Get it](#get-it)
+[Get it](#get-it) · [Help, tab by tab](docs/help/README.md)
 
 ## Why simmers use it
 
@@ -43,14 +45,16 @@ you fly it your way.
 
 Six sections; the bigger ones have tabs at the top.
 
-| Section              | What it is for                                                                                                                             |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Plan**             | **Tour**: loops, point to point, hub and spoke, Surprise Me, fly to an event. **Grand tour**, **Airline** and **Ferry** in their own tabs. |
-| **Tours**            | Your library with filters (my aircraft, only what is on the map), your grand tours, and the community **Catalog**. One **Import** for all. |
-| **Fly**              | The next leg, one click to start it in X-Plane, and the link to the simulator.                                                             |
-| **Logbook**          | Every flight in one list, from X-Plane's logbook and the app's recordings, with replay; **Statistics** with your passport of countries.    |
-| **Airport database** | Search and filter every airport the app knows, on the map.                                                                                 |
-| **Settings**         | What is still to set up, language, theme, where your files are, data source keys, **Aircraft profiles**, the tablet companion.             |
+| Section                                               | What it is for                                                                                                                                                             |
+| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [**Plan**](docs/help/plan.md)                         | **Tour**: loops, point to point, hub and spoke, Surprise Me, the $100 hamburger, fly to an event. **Grand tour**, **Airline** and **Ferry** in their own tabs.             |
+| [**Tours**](docs/help/tours.md)                       | Your library with filters (my aircraft, only what is on the map), your **Grand tours**, and the **Catalog**: cycling races and tours shared by others. One import for all. |
+| [**Fly**](docs/help/fly.md)                           | The next leg, one click to start it in X-Plane, and the link to the simulator.                                                                                             |
+| [**Logbook**](docs/help/logbook.md)                   | Every flight in one list with replay; **Statistics** with your passport of countries; **Badges** for what you fly.                                                         |
+| [**Airport database**](docs/help/airport-database.md) | Search and filter every airport the app knows, on the map.                                                                                                                 |
+| [**Settings**](docs/help/settings.md)                 | What is still to set up, theme, route score, where your files are, the openAIP key, the companion, **Aircraft profiles**.                                                  |
+
+Each section's guide, with pictures, is linked from its name.
 
 **My aircraft.** Pick your aircraft once, a profile or just a class,
 and planning, the ferry planner and the tour list all use it.
@@ -79,6 +83,12 @@ and planning, the ferry planner and the tour list all use it.
 - **IFR when you want it.** For airliners and turboprops, each leg can
   get a real route from X-Plane's navdata: departure runway, SID,
   airways, STAR and approach.
+- **Ferry flights:** one aircraft from A to B in as few legs as its fuel
+  allows, with reserves, stops for fuel and customs, and alternates.
+- **Cycling races:** the Tour de France, the Giro and the Vuelta as
+  flying tours, a leg for each stage, the climbs as points to fly over.
+- **$100 hamburger:** short out-and-backs to fields with somewhere to
+  eat.
 - **Weather check:** each leg's departure and arrival against the TAFs,
   VFR or IFR minima, before you choose.
 - **On the map:** airspaces along the way, VFR reporting points and
@@ -100,6 +110,8 @@ and planning, the ferry planner and the tour list all use it.
   inside X-Plane (VR too).
 - **A booklet to print** or keep on a tablet: a cover photo, a route
   map, the legs table, a card for each leg and a checklist.
+- **Online:** each leg's flight plan opens IVAO's form already filled
+  in; you sign in and file it yourself.
 
 ## Your logbook, not a referee
 
@@ -120,6 +132,9 @@ flown. Recording can be switched off in one click.
 - **Passport:** a stamp for every country you have landed in, with the
   day and airport of the first landing, and how many countries of each
   continent you have.
+- **Badges:** 76 of them, for airports, landings, aircraft and places,
+  each with up to six levels. Share your figures, route map and stamps as
+  one picture.
 
 Rules such as an altitude band or a touchdown rate exist only when a
 tour's author adds them. Your own trips have none unless you ask.
@@ -158,8 +173,10 @@ tested on Linux yet.
 
 Your tours, flights and settings stay on your computer. The app goes
 online for map tiles, weather, photos and the catalog, and works without
-an account. In English and Ukrainian.
+an account. In English, German, French, Spanish, Italian, Brazilian
+Portuguese, Polish, Czech and Ukrainian.
 
-A first tour step by step, with pictures: [docs/help](docs/help/README.md).
+A first tour step by step, and a guide to every tab, with pictures:
+[docs/help](docs/help/README.md).
 What is new in each version: [CHANGELOG.md](CHANGELOG.md). Building from
 source: [docs/development.md](docs/development.md).
