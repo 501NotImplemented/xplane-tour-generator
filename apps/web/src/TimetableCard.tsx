@@ -255,7 +255,7 @@ export function TimetableCard({
           </button>
         </p>
       )}
-      <div className="field-grid">
+      <div className="field-grid timetable-fields">
         <label>
           <span>{t(CommonKey.timetableName)}</span>
           <input value={draft.title} onChange={(event) => change({ title: event.target.value })} />
