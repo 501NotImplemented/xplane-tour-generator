@@ -1,0 +1,204 @@
+{
+  "id": "world-vfr-jp",
+  "countries": ["JP"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Japan: The New Year Mail of Hokkaido",
+    "uk": "Японія: Новорічна пошта Хоккайдо"
+  },
+  "summary": {
+    "en": "In the last week of December a young pilot takes over the New Year mail run around Hokkaido: sacks of greeting cards for islands, fishing ports and mountain towns that must arrive by the first morning of the year. Thirteen legs from Hakodate to the northern capes, the Okhotsk coast and Shiretoko, and back to Sapporo before midnight strikes.",
+    "uk": "В останній тиждень грудня молода пілотеса береться за новорічний поштовий рейс довкола Хоккайдо: мішки вітальних листівок для островів, рибальських портів і гірських містечок, які мають дійти до першого ранку року. Тринадцять етапів від Хакодате до північних мисів, Охотського узбережжя й Сіретоко — і назад до Саппоро, перш ніж проб'є північ."
+  },
+  "story": {
+    "en": "In Japan the New Year begins with the post. Through December people write *nengajō*, New Year greeting cards, and the post office holds them all back so that they can be delivered together on the morning of the first of January. In a country of crowded cities that is a feat of sorting; on Hokkaido, the wide northern island of volcanoes, dairy farms and snow, it is also a feat of travel.\n\nThis winter a small Hakodate air-charter company has won a modest contract: the last sacks of cards for the places the roads and ferries struggle to reach in time. The company's senior pilot has broken his wrist on an icy step, so the job falls to Aoi Sato, twenty-six, who flew her first solo over Lake Shikotsu and has never flown north of Asahikawa. Her aircraft is an old high-wing four-seater with skis in the hangar and a heater that works when it wants to. Her co-pilot is the sorting clerk, Mr. Kudo, who has worked the New Year rush for thirty years and claims he can tell a town by the handwriting on its cards.\n\nTheir route is a great loop: west to the island of Okushiri, north past Yōtei to the whisky town of Yoichi, up the Sea of Japan coast to Rebun and Wakkanai at the top of the country, down the Okhotsk shore where the drift ice will soon arrive, east to Shiretoko, then back through the mountain heart of the island to Sapporo. Every stop gets its sack; every runway is short, cold, and surrounded by snow.\n\nEach leg is a day of the round. Fly them in order, watch the winter weather, and deliver the last card before the temple bells ring out the old year.",
+    "uk": "У Японії Новий рік починається з пошти. Увесь грудень люди пишуть *нендзьо* — новорічні вітальні листівки, а пошта притримує їх усі, щоб доставити разом уранці першого січня. У країні переповнених міст це подвиг сортування; на Хоккайдо — широкому північному острові вулканів, молочних ферм і снігу — ще й подвиг дороги.\n\nЦієї зими невелика авіачартерна компанія з Хакодате виграла скромний контракт: останні мішки листівок для місць, куди дороги й пороми ледве встигають. Старший пілот компанії зламав зап'ястя на обмерзлій сходинці, тож робота дістається Аоі Сато, двадцятишестирічній пілотесі, яка перший самостійний виліт зробила над озером Сікоцу й ніколи не літала на північ від Асахікави. Її літак — старенький чотиримісний високоплан із лижами в ангарі й пічкою, що гріє, коли їй заманеться. Другий пілот — сортувальник пан Кудо, який тридцять років працює в новорічну гарячку й запевняє, що впізнає місто за почерком на листівках.\n\nЇхній маршрут — велике коло: на захід до острова Окусірі, на північ повз Йотей до віскі-містечка Йоїті, угору узбережжям Японського моря до Ребуна й Вакканая на самій верхівці країни, униз Охотським берегом, куди невдовзі прийде дрейфова крига, на схід до Сіретоко, а тоді назад через гірське серце острова до Саппоро. На кожній зупинці — свій мішок; кожна смуга коротка, холодна й оточена снігом.\n\nКожен етап — день поштового обходу. Пролетіть їх по черзі, стежте за зимовою погодою й доставте останню листівку, перш ніж храмові дзвони проведуть старий рік."
+  },
+  "legs": [
+    {
+      "from": "RJCH",
+      "to": "RJEO",
+      "via": [
+        {
+          "name": { "en": "Kamome Island, Esashi", "uk": "Острів Камоме, Есасі" },
+          "lat": 41.8678,
+          "lon": 140.1143,
+          "q": "Q954059"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1 — The island in the west.** Aoi loads the first six sacks at Hakodate, the port that was one of the first in Japan opened to foreign ships in 1859; below Mount Hakodate the star-shaped walls of the Goryōkaku fort are white with snow. Mr. Kudo takes the right seat with a thermos of green tea and a list. Their first delivery is the island of Okushiri, out in the Sea of Japan. On the way they pass Esashi, an old herring-trading town, and the little Kamome Island that shelters its harbour. In 1868 the shogunate warship *Kaiyō Maru* was wrecked off this shore, and a replica of her now rides in the port.\n\n*Navigation:* depart Hakodate to the west, cross the low hills to the Sea of Japan coast and follow it north-west to Esashi and Kamome Island. From there it is about 25 NM of open water to Okushiri. Cruise 3,000 ft; carry life jackets and check the winter wind. Okushiri's runway lies at the southern end of the island.",
+        "uk": "**День 1 — Острів на заході.** Перші шість мішків Аоі завантажує в Хакодате — порту, який 1859 року одним із перших у Японії відкрили для іноземних кораблів; під горою Хакодате білі від снігу зіркоподібні мури форту Ґорьокаку. Пан Кудо сідає праворуч із термосом зеленого чаю і списком. Перша доставка — острів Окусірі в Японському морі. Дорогою вони минають Есасі, старе містечко торговців оселедцем, і маленький острів Камоме, що прикриває його гавань. 1868 року біля цього берега розбився сьоґунатський військовий корабель «Кайьо-мару», і тепер у порту погойдується його копія.\n\n*Навігація:* вилітайте з Хакодате на захід, перетніть низькі пагорби до узбережжя Японського моря й ідіть берегом на північний захід до Есасі й острова Камоме. Звідти близько 25 миль над відкритою водою до Окусірі. Крейсерська висота 3000 футів; візьміть рятувальні жилети й зважайте на зимовий вітер. Смуга Окусірі — на південному краю острова."
+      }
+    },
+    {
+      "from": "RJEO",
+      "to": "RJ04",
+      "via": [
+        {
+          "name": { "en": "Mount Hokkaido-Komagatake", "uk": "Гора Хоккайдо-Комаґатаке" },
+          "lat": 42.0633,
+          "lon": 140.6772,
+          "q": "Q715491"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 2 — The quiet harbour.** Okushiri's postmaster meets them at the runway with a hand cart. In July 1993 an earthquake and tsunami struck this island hard; today the harbour is rebuilt behind tall sea walls, and the cards Aoi hands over are addressed in careful, old-fashioned writing. Mr. Kudo nods: \"Fishermen's grandmothers. They always write first.\" Then back east across the strait, over the neck of the Oshima peninsula, to the steaming volcano Komagatake and the little seaside village of Shikabe at its foot, known for a geyser that spouts hot water every few minutes.\n\n*Navigation:* depart Okushiri to the east, cross the sea to the coast near Setana, then fly over the low hills towards Uchiura Bay. Pass Komagatake on its north-west side, keeping well clear of the summit, and descend to Shikabe on the shore of the Pacific side. Cruise 4,000 ft over the hills. Shikabe has a paved runway of about 1,000 m on the slope above the village.",
+        "uk": "**День 2 — Тиха гавань.** Начальник пошти Окусірі зустрічає їх біля смуги з ручним візком. У липні 1993 року землетрус і цунамі тяжко вдарили по цьому острову; тепер гавань відбудована за високими морськими стінами, а листівки, які передає Аоі, підписані старанним, старомодним почерком. Пан Кудо киває: «Рибальські бабусі. Вони завжди пишуть перші». Далі назад на схід через протоку, над перешийком півострова Осіма, до парующого вулкана Комаґатаке й маленького приморського села Сікабе біля його підніжжя, відомого гейзером, що викидає гарячу воду кожні кілька хвилин.\n\n*Навігація:* вилітайте з Окусірі на схід, перетніть море до берега біля Сетани й летіть над низькими пагорбами до затоки Уціура. Комаґатаке обходьте з північно-західного боку, подалі від вершини, і знижуйтеся до Сікабе на тихоокеанському березі. Крейсерська висота над пагорбами 4000 футів. У Сікабе бетонна смуга близько 1000 м на схилі над селом."
+      }
+    },
+    {
+      "from": "RJ04",
+      "to": "XRJ000M",
+      "via": [
+        {
+          "name": { "en": "Mount Yōtei", "uk": "Гора Йотей" },
+          "lat": 42.8272,
+          "lon": 140.8064,
+          "q": "Q713619"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 3 — Ezo Fuji.** North across Uchiura Bay rises the perfect cone of Mount Yōtei, called Ezo Fuji for its likeness to the great mountain far to the south. Around its foot lie the ski towns of Niseko and Kutchan, already deep in powder snow. Mr. Kudo has a sack for the Kutchan post office, which will go on by road from Yoichi, their next stop on the Sea of Japan. Yoichi is a whisky town: in 1934 Masataka Taketsuru, who had studied distilling in Scotland, chose it for his first own distillery because its cold, damp sea air reminded him of the Highlands.\n\n*Navigation:* depart Shikabe to the north, cross Uchiura Bay and follow the valley past Kutchan. Pass Yōtei on its western side, well clear of the mountain (1,898 m), then continue north over the hills to Yoichi on the coast. Cruise 4,500 ft; watch for snow showers off the sea. Yoichi's paved strip is about 800 m long, near the river mouth.",
+        "uk": "**День 3 — Едзо-Фудзі.** На північ за затокою Уціура здіймається досконалий конус гори Йотей — її звуть Едзо-Фудзі за схожість із великою горою далеко на півдні. Довкола підніжжя лежать гірськолижні містечка Нісеко й Кутчан, уже глибоко в пухкому снігу. У пана Кудо є мішок для пошти Кутчана — його повезуть дорогою з Йоїті, наступної зупинки на березі Японського моря. Йоїті — місто віскі: 1934 року Масатака Такецуру, який вивчав винокуріння в Шотландії, обрав його для своєї першої власної винокурні, бо холодне вологе морське повітря нагадувало йому Гайленд. Пан Кудо обіцяє собі пляшечку — після першого січня, звісно.\n\n*Навігація:* вилітайте з Сікабе на північ, перетніть затоку Уціура й ідіть долиною повз Кутчан. Йотей (1898 м) обходьте із західного боку, на безпечній відстані, далі на північ над пагорбами до Йоїті на узбережжі. Крейсерська висота 4500 футів; стережіться снігових зарядів із моря. Бетонна смуга Йоїті завдовжки близько 800 м, біля гирла річки."
+      }
+    },
+    {
+      "from": "XRJ000M",
+      "to": "XRJ000F",
+      "via": [{ "airport": "RJCO", "action": "low-pass", "lat": 43.1175, "lon": 141.3814 }],
+      "briefing": {
+        "en": "**Day 4 — The capital's mailbags.** East along the coast past the old canal port of Otaru lies Sapporo, the capital of Hokkaido, laid out in a grid in the nineteenth century when the island was settled. The central sorting office has filled the air company's second batch of sacks overnight. Aoi flies a low pass over Okadama, the city airfield, so Mr. Kudo can wave to his colleagues on the apron — they wave back with brooms, sweeping snow — and then follows the broad Ishikari plain north-east to Takikawa. The Skypark there is a gliding centre in summer; in winter its grass runway is rolled snow, and the club has kept the stove burning for them.\n\n*Navigation:* depart Yoichi to the east along the coast past Otaru, then cross the edge of Sapporo — at least 1,500 ft over the city, and coordinate with Okadama for the low pass. Follow the Ishikari river north-east across the plain to Takikawa. Cruise 2,500 ft. Takikawa's 1,200 m runway is unpaved; expect snow cover and brake gently.",
+        "uk": "**День 4 — Столичні мішки.** На схід уздовж берега, за старим портом-каналом Отару, лежить Саппоро — столиця Хоккайдо, розпланована квадратами в дев'ятнадцятому столітті, коли острів заселяли. Центральний сортувальний вузол за ніч наповнив другу партію мішків. Аоі робить низький проліт над Окадамою, міським аеродромом, щоб пан Кудо помахав колегам на пероні, — ті махають у відповідь мітлами, згрібаючи сніг, — а тоді йде широкою рівниною Ісікарі на північний схід до Такікави. Тамтешній Скайпарк улітку — планерний центр; узимку його ґрунтова смуга — укочений сніг, і клуб натопив для них пічку.\n\n*Навігація:* вилітайте з Йоїті на схід уздовж берега повз Отару, далі через край Саппоро — над містом не нижче 1500 футів, низький проліт узгодьте з Окадамою. Ідіть річкою Ісікарі на північний схід через рівнину до Такікави. Крейсерська висота 2500 футів. Смуга Такікави (1200 м) ґрунтова; чекайте снігового покриву й гальмуйте м'яко."
+      }
+    },
+    {
+      "from": "XRJ000F",
+      "to": "RJCR",
+      "via": [{ "airport": "RJER", "action": "low-pass", "lat": 45.2419, "lon": 141.1875 }],
+      "briefing": {
+        "en": "**Day 5 — Two islands in the north.** The longest leg of the round: north up the Sea of Japan coast, past fishing towns where the snow lies to the eaves, to the twin islands at the top of the map. Rishiri is a single volcano rising straight out of the sea, 1,721 m of white cone they call Rishiri Fuji. Aoi flies a low pass along the runway at its foot to drop the island's bag-and-tag message, then hops across the strait to Rebun, the long low island that blooms with alpine flowers in summer and is now all wind and snow. The Rebun strip is short; Mr. Kudo grips his list and says nothing until they stop.\n\n*Navigation:* depart Takikawa to the north-west, reach the coast near Rumoi and follow it north past Haboro and Teshio. Cross about 10 NM of sea to Rishiri, pass the mountain on its western side, fly the low pass over Rishiri airport on the north shore, then cross to Rebun. Cruise 3,500 ft. Rebun's paved strip is under 800 m, often with strong crosswind — be ready to go around.",
+        "uk": "**День 5 — Два острови на півночі.** Найдовший етап обходу: на північ узбережжям Японського моря, повз рибальські містечка, де сніг лежить до стріх, до островів-близнюків на верхівці мапи. Рісірі — це один вулкан, що здіймається просто з моря, 1721 метр білого конуса, який звуть Рісірі-Фудзі. Аоі робить низький проліт уздовж смуги біля його підніжжя, а тоді перескакує через протоку до Ребуна — довгого низького острова, що влітку квітне альпійськими квітами, а нині весь — вітер і сніг. Смуга на Ребуні коротка; пан Кудо стискає свій список і мовчить, аж поки літак не зупиниться.\n\n*Навігація:* вилітайте з Такікави на північний захід, вийдіть до берега біля Румоя й ідіть ним на північ повз Хаборо й Тесіо. Перетніть близько 10 миль моря до Рісірі, гору обходьте із західного боку, низький проліт над аеропортом Рісірі на північному березі, далі через протоку до Ребуна. Крейсерська висота 3500 футів. Бетонна смуга Ребуна коротша за 800 м, часто з сильним боковим вітром — будьте готові піти на друге коло."
+      }
+    },
+    {
+      "from": "RJCR",
+      "to": "RJCW",
+      "via": [
+        { "name": { "en": "Cape Noshappu", "uk": "Мис Носаппу" }, "lat": 45.447, "lon": 141.646 }
+      ],
+      "briefing": {
+        "en": "**Day 6 — The top of Japan.** Rebun's sack is the smallest of the trip: forty cards, half of them from grandchildren in Tokyo. The postmistress gives Aoi a jar of sea-urchin paste in return. A short hop east takes them back across the strait to Wakkanai, the northernmost city of Japan, past Cape Noshappu with its red-and-white lighthouse. On a clear day from here the hills of Sakhalin show on the northern horizon. Wakkanai's post office is the last big sorting point of the north, and tonight the crew sleep in a ryokan with a hot bath while the wind howls off the Sea of Okhotsk.\n\n*Navigation:* depart Rebun to the east and cross about 25 NM of open water to Cape Noshappu at the north-western tip of the Wakkanai peninsula; the lighthouse is a good landmark. Then turn south-east past the town to Wakkanai airport on the shore of Soya Bay. Cruise 2,500 ft; life jackets aboard.",
+        "uk": "**День 6 — Верхівка Японії.** Мішок для Ребуна — найменший за всю подорож: сорок листівок, половина від онуків із Токіо. Начальниця пошти дарує Аоі навзаєм баночку пасти з морських їжаків. Короткий переліт на схід повертає їх через протоку до Вакканая, найпівнічнішого міста Японії, повз мис Носаппу з червоно-білим маяком. Звідси в ясну днину на північному обрії видно пагорби Сахаліну. Пошта Вакканая — останній великий сортувальний вузол півночі, і цієї ночі екіпаж спить у рьокані з гарячою купіллю, поки з Охотського моря виє вітер.\n\n*Навігація:* вилітайте з Ребуна на схід і перетніть близько 25 миль відкритої води до мису Носаппу на північно-західному краю півострова Вакканай; маяк — добрий орієнтир. Далі поверніть на південний схід повз місто до аеропорту Вакканай на березі затоки Соя. Крейсерська висота 2500 футів; рятувальні жилети на борту."
+      }
+    },
+    {
+      "from": "RJCW",
+      "to": "RJEB",
+      "via": [
+        { "name": { "en": "Cape Sōya", "uk": "Мис Соя" }, "lat": 45.52, "lon": 141.94 },
+        {
+          "name": { "en": "Lake Kutcharo", "uk": "Озеро Кутчаро" },
+          "lat": 45.1333,
+          "lon": 142.3333,
+          "q": "Q4597635"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 7 — The Okhotsk shore.** First a detour Mr. Kudo has dreamed of for thirty years: Cape Sōya, the northernmost point of the main islands of Japan, marked by a triangular monument on the shore. Aoi circles it twice. Then south-east along the empty Okhotsk coast, where the land is flat, the farms are far apart and the sea is grey. Lake Kutcharo, a lagoon just behind the beach, is a resting place for migrating whooper swans; a late flock still floats on the unfrozen corner of the lake. In a few weeks drift ice from the north will close this whole coast, and the people of Monbetsu will see a white plain to the horizon.\n\n*Navigation:* depart Wakkanai to the east along Soya Bay to Cape Sōya, then follow the Okhotsk coast south-east past Hamatonbetsu and Lake Kutcharo, and on along the shore to Monbetsu. Cruise 2,500 ft. Monbetsu airport lies just inland, south-east of the town.",
+        "uk": "**День 7 — Охотський берег.** Спершу гак, про який пан Кудо мріяв тридцять років: мис Соя, найпівнічніша точка головних островів Японії, позначена трикутним пам'ятником на березі. Аоі робить над ним два кола. Далі на південний схід пустельним Охотським узбережжям, де земля пласка, ферми далеко одна від одної, а море сіре. Озеро Кутчаро, лагуна просто за пляжем, — місце відпочинку перелітних лебедів-кликунів; запізніла зграя ще плаває на незамерзлому краю озера. За кілька тижнів дрейфова крига з півночі закриє все це узбережжя, і люди в Момбецу бачитимуть білу рівнину до обрію.\n\n*Навігація:* вилітайте з Вакканая на схід уздовж затоки Соя до мису Соя, далі Охотським берегом на південний схід повз Хаматомбецу й озеро Кутчаро і вздовж узбережжя до Момбецу. Крейсерська висота 2500 футів. Аеропорт Момбецу — трохи вглиб суходолу, на південний схід від міста."
+      }
+    },
+    {
+      "from": "RJEB",
+      "to": "RJCM",
+      "via": [
+        {
+          "name": { "en": "Lake Notoro", "uk": "Озеро Ноторо" },
+          "lat": 44.0667,
+          "lon": 144.15,
+          "q": "Q5371411"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 8 — Lagoons.** The coast south of Monbetsu is a string of lagoons separated from the sea by thin sand bars: first the long Lake Saroma, then Lake Notoro, whose cape points out into the Okhotsk like a finger. Aoi follows the sand bars as if they were a road. Mr. Kudo sorts the next sacks on his knees — Abashiri, Bihoro, Ozora — and complains that someone in Abashiri has sent forty-seven cards to the same address. \"A new grandmother,\" Aoi guesses. Memanbetsu airport lies inland on a plateau, surrounded by fields that grow wheat and sugar beet in summer and lie under clean snow now.\n\n*Navigation:* depart Monbetsu to the south-east along the coast, pass the sand bar of Lake Saroma and Lake Notoro, then turn south over Abashiri — at least 1,500 ft over the town — and follow Lake Abashiri to Memanbetsu. Cruise 2,500 ft. Memanbetsu has a long paved runway on the plateau south of Lake Abashiri.",
+        "uk": "**День 8 — Лагуни.** Берег на південь від Момбецу — низка лагун, відокремлених від моря тонкими піщаними косами: спершу довге озеро Сарома, потім озеро Ноторо, чий мис вказує в Охотське море, мов палець. Аоі йде за косами, наче за дорогою. Пан Кудо сортує на колінах наступні мішки — Абасірі, Біхоро, Одзора — і скаржиться, що хтось в Абасірі надіслав сорок сім листівок на одну адресу. «Новоспечена бабуся», — здогадується Аоі. Аеропорт Меманбецу лежить углиб суходолу на плато, серед полів, де влітку ростуть пшениця й цукровий буряк, а тепер лежить чистий сніг.\n\n*Навігація:* вилітайте з Момбецу на південний схід уздовж берега, минайте косу озера Сарома й озеро Ноторо, далі поверніть на південь над Абасірі — над містом не нижче 1500 футів — і йдіть уздовж озера Абасірі до Меманбецу. Крейсерська висота 2500 футів. У Меманбецу довга бетонна смуга на плато на південь від озера Абасірі."
+      }
+    },
+    {
+      "from": "RJCM",
+      "to": "XRJ000J",
+      "via": [
+        {
+          "name": { "en": "Mount Shari", "uk": "Гора Сярі" },
+          "lat": 43.7656,
+          "lon": 144.7181,
+          "q": "Q714564"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 9 — The end of the land.** East of Memanbetsu the Shiretoko peninsula runs out into the sea, a spine of volcanoes inscribed as a UNESCO World Heritage Site in 2005 for its wild coast where bears fish for salmon. Aoi does not go out along it — there is no runway, and the weather there turns in minutes — but she passes Mount Shari at its base, a broad white volcano above the town of Shari, and crosses the pass to the Nemuro side. Below, the farms of Bekkai are the dairy heartland of eastern Hokkaido, with red-roofed barns spaced miles apart. The Bekkai flight park is a short grass strip; the farmers have ploughed it out with a tractor.\n\n*Navigation:* depart Memanbetsu to the east towards Shari, pass Mount Shari on its northern and eastern side (1,547 m) — do not overfly it — and cross the low pass south-east to the Nemuro plain. Continue south-east to Bekkai. Cruise 4,500 ft over the pass, then descend. The Bekkai strip is only about 560 m and unpaved, with snow banks along the sides — land precisely.",
+        "uk": "**День 9 — Край землі.** На схід від Меманбецу в море виходить півострів Сіретоко — хребет вулканів, який 2005 року внесли до Світової спадщини ЮНЕСКО за дикий берег, де ведмеді ловлять лосося. Аоі не летить уздовж нього — смуги там немає, а погода змінюється за лічені хвилини, — але минає біля його основи гору Сярі, широкий білий вулкан над однойменним містечком, і перетинає перевал на бік Немуро. Внизу ферми Беккая — молочне серце східного Хоккайдо, червонодахі корівники за милі один від одного. Майданчик у Беккаї — коротка ґрунтова смуга; фермери розчистили її трактором.\n\n*Навігація:* вилітайте з Меманбецу на схід до Сярі, гору Сярі (1547 м) обходьте з північного й східного боку — не над вершиною — і перетніть низький перевал на південний схід до рівнини Немуро. Далі на південний схід до Беккая. Над перевалом крейсерська висота 4500 футів, потім знижуйтеся. Смуга Беккая лише близько 560 м і ґрунтова, з насипами снігу по боках — сідайте точно."
+      }
+    },
+    {
+      "from": "XRJ000J",
+      "to": "XRJ000H",
+      "via": [
+        {
+          "name": { "en": "Atosa Nupuri (Mount Iō)", "uk": "Атоса-Нупурі (гора Іо)" },
+          "lat": 43.6103,
+          "lon": 144.4386,
+          "q": "Q6921465"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 10 — The sulphur mountain.** Heading back west, the route crosses the Akan-Mashū highlands, a land of calderas and hot springs. Atosa Nupuri, the \"naked mountain\" in the Ainu language, is a low volcano whose yellow vents steam day and night beside the hot-spring village of Kawayu; in the winter air the plumes stand up like white columns. Just beyond lies Lake Kussharo, so warmed by springs along its shore that swans winter there. Aoi delivers the Kawayu sack by dropping into Kitami, a town that before the war was famous for its peppermint fields. The Skyport there is a club strip; the club chairman has made zenzai, sweet bean soup, for the crew.\n\n*Navigation:* depart Bekkai to the north-west over the forests, pass Atosa Nupuri on its eastern side beside Kawayu, then fly west past the north shore of Lake Kussharo and over the Bihoro pass area to Kitami. Cruise 4,000 ft. The Kitami strip is paved, about 800 m, west of the town.",
+        "uk": "**День 10 — Сірчана гора.** Повертаючи на захід, маршрут перетинає нагір'я Акан-Масю — край кальдер і гарячих джерел. Атоса-Нупурі, «гола гора» мовою айнів, — невисокий вулкан, чиї жовті фумароли парують день і ніч біля курортного села Кавайю; у зимовому повітрі струмені пари стоять, мов білі колони. Одразу за ним — озеро Куссяро, так зігріте джерелами вздовж берега, що там зимують лебеді. Мішок для Кавайю Аоі доставляє через Кітамі — місто, яке до війни славилося полями м'яти. Тамтешній Скайпорт — клубна смуга; голова клубу зварив для екіпажу дзендзай, солодкий суп з бобів.\n\n*Навігація:* вилітайте з Беккая на північний захід над лісами, обійдіть Атоса-Нупурі зі східного боку біля Кавайю, далі на захід повз північний берег озера Куссяро й через район перевалу Біхоро до Кітамі. Крейсерська висота 4000 футів. Смуга Кітамі бетонна, близько 800 м, на захід від міста."
+      }
+    },
+    {
+      "from": "XRJ000H",
+      "to": "XRJ000L",
+      "via": [
+        {
+          "name": {
+            "en": "Kamikawa, gateway to Daisetsuzan",
+            "uk": "Камікава — ворота Дайсецудзану"
+          },
+          "lat": 43.84,
+          "lon": 142.77
+        }
+      ],
+      "briefing": {
+        "en": "**Day 11 — Through the roof of Hokkaido.** Between Kitami and Asahikawa stands Daisetsuzan, the \"great snowy mountains\", the heart of Japan's largest national park. The road and railway thread through it by the Sekihoku pass, and Aoi follows them, with the white peaks close on her left and the Sōunkyō gorge, its frozen waterfalls hanging from the cliffs, opening below. At Kamikawa the valley widens into the Asahikawa basin. Mr. Kudo is quiet today; the sacks are nearly gone, and he admits this is the first New Year rush he has seen from above. The Tohma glider field, on the edge of the basin, has a neat paved strip and a hangar full of gliders sleeping for the winter.\n\n*Navigation:* depart Kitami to the west, follow the Muka river and the road up to the Sekihoku pass (about 1,000 m) — Daisetsuzan's summits rise above 2,000 m just south, so stay on the north side of the valley. Descend past Sōunkyō and Kamikawa into the Asahikawa basin and on to Tohma. Cruise 5,500 ft; do not attempt the pass in low cloud.",
+        "uk": "**День 11 — Крізь дах Хоккайдо.** Між Кітамі й Асахікавою стоїть Дайсецудзан — «великі снігові гори», серце найбільшого національного парку Японії. Дорога й залізниця протягуються крізь нього перевалом Сєкіхоку, і Аоі йде за ними: білі вершини близько ліворуч, а внизу відкривається ущелина Соункьо з замерзлими водоспадами на скелях. У Камікаві долина розширюється в Асахікавську улоговину. Пан Кудо сьогодні мовчазний: мішків майже не лишилося, і він зізнається, що вперше бачить новорічну гарячку згори. Планерне поле Тома на краю улоговини має охайну бетонну смугу й ангар, повний планерів, що сплять до весни.\n\n*Навігація:* вилітайте з Кітамі на захід, ідіть уздовж річки Мука й дороги до перевалу Сєкіхоку (близько 1000 м) — вершини Дайсецудзану понад 2000 м здіймаються одразу на південь, тож тримайтеся північного боку долини. Знижуйтеся повз Соункьо й Камікаву в Асахікавську улоговину і далі до Томи. Крейсерська висота 5500 футів; не пробуйте перевал за низької хмарності."
+      }
+    },
+    {
+      "from": "XRJ000L",
+      "to": "RJCT",
+      "via": [{ "name": { "en": "Furano", "uk": "Фурано" }, "lat": 43.342, "lon": 142.383 }],
+      "briefing": {
+        "en": "**Day 12 — The lavender valley in winter.** South of Asahikawa the long Furano valley runs between the Daisetsuzan range and the Yūbari hills. In July its slopes are striped purple with lavender and the valley fills with visitors; in December it belongs to skiers and to the plume of Mount Tokachi, an active volcano on the eastern skyline. Aoi flies down the valley with the volcano on her left, then crosses the hills to the great Tokachi plain, Hokkaido's bread basket, a chessboard of snow-covered fields cut by windbreaks of larch. Two sacks left. Mr. Kudo writes the last delivery times on his list in neat red ink.\n\n*Navigation:* depart Tohma to the south past Asahikawa (1,500 ft over the city at least), follow the Furano valley south to Furano, keeping Mount Tokachi well to the east. From the south end of the valley cross the hills by the Karikachi pass area (about 650 m) to the Tokachi plain and fly south-east to Tokachi airfield. Cruise 4,500 ft.",
+        "uk": "**День 12 — Лавандова долина взимку.** На південь від Асахікави тягнеться довга долина Фурано між хребтом Дайсецудзан і пагорбами Юбарі. У липні її схили смугасті від лаванди, і долина повна гостей; у грудні вона належить лижникам і пасму диму над Токаті — діючим вулканом на східному обрії. Аоі летить долиною, лишаючи вулкан ліворуч, а потім перетинає пагорби до великої рівнини Токаті, житниці Хоккайдо, шахівниці засніжених полів, порізаних модриновими лісосмугами. Лишилося два мішки. Пан Кудо охайним червоним чорнилом вписує у список останні часи доставки.\n\n*Навігація:* вилітайте з Томи на південь повз Асахікаву (над містом не нижче 1500 футів), ідіть долиною Фурано на південь до Фурано, лишаючи гору Токаті далеко на сході. З південного краю долини перетніть пагорби в районі перевалу Карікаті (близько 650 м) до рівнини Токаті й летіть на південний схід до аеродрому Токаті. Крейсерська висота 4500 футів."
+      }
+    },
+    {
+      "from": "RJCT",
+      "to": "RJCO",
+      "via": [
+        {
+          "name": { "en": "Lake Shikotsu", "uk": "Озеро Сікоцу" },
+          "lat": 42.75,
+          "lon": 141.3333,
+          "q": "Q1196295"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 13 — Before the bells.** The last morning of the year. The final sack is for Sapporo itself, the cards that came in too late for the trucks. Aoi climbs out over the Tokachi plain and crosses the Hidaka mountains at the Nisshō pass, then descends over the forests towards Lake Shikotsu, the deep caldera lake that never freezes, its blue water steaming in the cold beside Mount Tarumae. This is where she flew her first solo. From here Sapporo is minutes away. At Okadama the sorting office van waits beside the hangar; Mr. Kudo hands over the sack, shakes her hand formally, then hugs her. That night the temple bells ring a hundred and eight times, and in the morning the whole island opens its mailboxes.\n\n*Navigation:* depart Tokachi to the west and cross the Hidaka range by the Nisshō pass (about 1,000 m, summits around it above 1,500 m) — fly it only in good visibility. Descend west to Lake Shikotsu, pass along its northern shore clear of Mount Tarumae and Mount Eniwa, then fly north to Okadama on the north-eastern side of Sapporo. Cruise 6,500 ft over the mountains.",
+        "uk": "**День 13 — Перед дзвонами.** Останній ранок року. Останній мішок — для самого Саппоро: листівки, що надійшли запізно для вантажівок. Аоі набирає висоту над рівниною Токаті й перетинає гори Хідака перевалом Ніссьо, а тоді знижується над лісами до озера Сікоцу — глибокого кальдерного озера, що ніколи не замерзає; його синя вода парує на морозі біля гори Тарумае. Саме тут вона колись зробила свій перший самостійний виліт. Звідси до Саппоро — лічені хвилини. В Окадамі біля ангара чекає фургон сортувальника; пан Кудо передає мішок, урочисто тисне їй руку — і обіймає. Того вечора храмові дзвони вдарять сто вісім разів, а вранці весь острів відчинить поштові скриньки.\n\n*Навігація:* вилітайте з Токаті на захід і перетніть хребет Хідака перевалом Ніссьо (близько 1000 м, вершини довкола понад 1500 м) — лише за доброї видимості. Знижуйтеся на захід до озера Сікоцу, пройдіть уздовж його північного берега подалі від гір Тарумае й Еніва, далі на північ до Окадами на північно-східному боці Саппоро. Крейсерська висота над горами 6500 футів."
+      }
+    }
+  ]
+}

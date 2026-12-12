@@ -1,0 +1,190 @@
+{
+  "id": "world-vfr-tm",
+  "countries": ["TM", "IR", "UZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Turkmenistan: The Carpet of Five Medallions",
+    "uk": "Туркменістан: Килим п'яти медальйонів"
+  },
+  "summary": {
+    "en": "A carpet restorer is given an old rug woven with five tribal medallions and flies across Turkmenistan to learn where each pattern was born. Eleven legs from the Caspian shore around the Kopet Dag, through ancient Merv and along the Amu Darya to the ruins of Kunya-Urgench.",
+    "uk": "Реставраторка килимів отримує старий килим, витканий п'ятьма родовими медальйонами, і летить через Туркменістан, щоб дізнатися, де народився кожен візерунок. Одинадцять етапів від каспійського берега довкола Копетдагу, через давній Мерв і вздовж Амудар'ї до руїн Куня-Ургенча."
+  },
+  "story": {
+    "en": "In a workshop in Ashgabat, Ayna Orazova restores carpets for museums. One morning an elderly collector brings her a rug unlike any she has seen: not one tribal pattern but five, woven side by side in deep red wool, the medallions that Turkmen weavers call göls. Each tribe had its own, and five of them, in a column, appear on the national flag of Turkmenistan. Whoever wove this rug, the collector says, must have travelled the whole country to learn them all. He wants it repaired with wool and dyes from the places where each pattern was born.\n\nAyna's cousin Serdar flies a light aircraft, and he offers to take her. Carpet dealers have their own map of the country: the Yomut weavers in the west by the Caspian and in the far north, the Teke in the oases at the foot of the Kopet Dag and around Merv, the Saryk along the Murghab, the Ersari on the banks of the Amu Darya, the Chowdur in the old lands of Khorezm. Between them lies the Karakum, one of the great deserts of the world, and the shortest way around its edge sometimes leads through the neighbours.\n\nSo they plan a long loop: from the Caspian port of Turkmenbashi south along the shore and briefly into the Turkmen lands of northern Iran, back over the Kopet Dag to Ashgabat, east along the Karakum Canal to Merv, down to the Amu Darya and along the great river to the north, to the ruined capital of Kunya-Urgench and across the border to Nukus.\n\nEach leg is one thread for the old rug. Fly them in order, gather the colours, and bring the five medallions back to life.",
+    "uk": "В ашгабатській майстерні Айна Оразова реставрує килими для музеїв. Одного ранку літній колекціонер приносить їй килим, якого вона ще не бачила: не один родовий візерунок, а п'ять, витканих поруч на темно-червоній вовні, — медальйони, які туркменські ткалі називають гелями. Кожне плем'я мало свій, і п'ять таких медальйонів, один над одним, є на державному прапорі Туркменістану. Хто б не виткав цей килим, каже колекціонер, мусив об'їхати всю країну, щоб навчитися всіх. Він хоче, щоб килим полатали вовною й барвниками з тих місць, де народився кожен візерунок.\n\nАйнин двоюрідний брат Сердар літає на легкому літаку і пропонує її підвезти. Торговці килимами мають власну мапу країни: йомудські ткалі — на заході біля Каспію й на далекій півночі, теке — в оазах біля підніжжя Копетдагу й довкола Мерва, сарики — вздовж Мургабу, ерсари — на берегах Амудар'ї, човдури — на старих землях Хорезму. Між ними лежить Каракум, одна з великих пустель світу, і найкоротший шлях довкола її краю часом веде через сусідів.\n\nТож вони планують довге коло: від каспійського порту Туркменбаші на південь уздовж берега й ненадовго в туркменські землі Північного Ірану, назад через Копетдаг до Ашгабата, на схід уздовж Каракумського каналу до Мерва, вниз до Амудар'ї й уздовж великої річки на північ, до зруйнованої столиці Куня-Ургенча й через кордон до Нукуса.\n\nКожен етап — одна нитка для старого килима. Пролетіть їх по черзі, зберіть кольори й поверніть п'ятьом медальйонам життя."
+  },
+  "legs": [
+    {
+      "from": "UTAK",
+      "to": "UT1J",
+      "via": [{ "airport": "UT1F", "action": "low-pass", "lat": 40.0382, "lon": 53.329 }],
+      "briefing": {
+        "en": "**Thread 1 — the Caspian blue.** The journey starts on the shore of the Caspian, the largest lake on Earth, at the port of Turkmenbashi, which older maps call Krasnovodsk. Ayna wants the first thread in the colour of this water: a deep, cold blue that Yomut weavers of the west used sparingly among their reds. Serdar flies a short warm-up along the bay, past the white hotels of the Avaza resort, and south to the Cheleken peninsula, where Ayna meets a weaver whose grandmother still knew the old Yomut patterns.\n\n*Navigation:* depart Turkmenbashi eastbound along the bay, make a low pass at Yangadzha, then turn south-west across the desert to the Cheleken peninsula. Cruise 2,000 ft. The desert is flat and featureless; keep the coastline in sight. Cheleken East has a 1,600 m paved runway near the shore; expect strong winds from the sea.",
+        "uk": "**Нитка 1 — каспійська синь.** Подорож починається на березі Каспію, найбільшого озера Землі, в порту Туркменбаші, який старі карти називають Красноводськом. Айна хоче, щоб перша нитка була кольору цієї води: глибокої, холодної сині, яку західні йомудські ткалі ощадливо вплітали між своїх червоних. Сердар робить короткий розминковий переліт уздовж затоки, повз білі готелі курорту Аваза, і на південь до півострова Челекен, де Айна зустрічає ткалю, чия бабуся ще знала старі йомудські візерунки.\n\n*Навігація:* вилітайте з Туркменбаші на схід уздовж затоки, пройдіть на малій висоті над Янгаджою, потім поверніть на південний захід над пустелею до півострова Челекен. Крейсерська висота 2000 футів. Пустеля пласка й одноманітна — не випускайте берег з поля зору. На Челекені-Східному смуга 1600 м із твердим покриттям біля берега; очікуйте сильного вітру з моря."
+      }
+    },
+    {
+      "from": "UT1J",
+      "to": "OI1C",
+      "via": [
+        {
+          "name": { "en": "Ogurja Ada", "uk": "Огурджали" },
+          "lat": 38.9694,
+          "lon": 53.0481,
+          "q": "Q2580053"
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 2 — the island of sand.** South of Cheleken lies Ogurja Ada, the largest Turkmen island in the Caspian, a long, narrow strip of dunes and beaches that is part of a nature reserve; Caspian seals and flocks of waterbirds winter around it. Serdar follows it south and then the coast past the mouth of the Atrek, where the border runs into the sea, to the plain of Gorgan in Iran. The Turkmen Sahra, the steppe north of Gorgan, has been home to Turkmen families for centuries, and their carpets travelled the same coast as Ayna's.\n\n*Navigation:* a long leg of about 165 NM: plan fuel carefully. Fly south along Ogurja Ada at 1,500 ft or more to avoid disturbing the wildlife, then follow the coast south and east into Iran. Cross the border as cleared, with all permissions arranged in advance. Cruise 2,500 ft. Mehtar Kalateh is a small airfield on the Gorgan plain with a short runway of about 1,000 m.",
+        "uk": "**Нитка 2 — піщаний острів.** На південь від Челекену лежить Огурджали — найбільший туркменський острів на Каспії, довга вузька смуга дюн і пляжів, що входить до заповідника; довкола нього зимують каспійські тюлені та зграї водоплавних птахів. Сердар іде вздовж нього на південь, а потім берегом повз гирло Атреку, де кордон виходить до моря, на рівнину Горгана в Ірані. Туркменська степова рівнина на північ від Горгана — Туркмен-Сахра — століттями була домівкою туркменських родин, і їхні килими мандрували тим самим узбережжям, що й Айнині.\n\n*Навігація:* довгий етап, близько 165 NM: ретельно плануйте пальне. Летіть на південь уздовж Огурджали на висоті щонайменше 1500 футів, щоб не турбувати тварин, потім тримайтеся узбережжя на південь і схід до Ірану. Перетинайте кордон лише з дозволу, оформивши всі погодження заздалегідь. Крейсерська висота 2500 футів. Мехтар-Калате — невеликий аеродром на рівнині Горгана з короткою смугою, близько 1000 м."
+      }
+    },
+    {
+      "from": "OI1C",
+      "to": "OI24",
+      "via": [
+        {
+          "name": { "en": "Great Wall of Gorgan", "uk": "Горганська стіна" },
+          "lat": 37.0704,
+          "lon": 54.0766,
+          "q": "Q739507"
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 3 — the red snake.** Across the Gorgan plain runs one of the longest defensive walls ever built: the Great Wall of Gorgan, nearly 200 km of fired red brick raised by the Sasanian kings around the fifth and sixth centuries to guard their lands against the nomads of the steppe. Locals call it the Red Snake. From the air its line still shows as a long ridge with the traces of forts along it.\n\nAyna buys madder root here, the plant that gives Turkmen carpets their famous red, and Serdar flies on to the town of Gonbad-e Kavus.\n\n*Navigation:* fly north from Mehtar Kalateh to the line of the wall, then follow it east over farmland towards Gonbad-e Kavus. Cruise 2,500 ft. The Alborz mountains rise steeply to the south: stay over the plain. Gonbad Ghabus has a short paved strip of about 1,000 m on the edge of the town.",
+        "uk": "**Нитка 3 — червоний змій.** Рівниною Горгана тягнеться одна з найдовших оборонних стін, які будь-коли зводили люди: Горганська стіна, майже 200 км випаленої червоної цегли, яку Сасанідські царі спорудили приблизно в V–VI століттях, щоб захистити свої землі від кочовиків степу. Місцеві звуть її Червоним змієм. Згори її лінію досі видно як довгий вал зі слідами фортець уздовж нього.\n\nТут Айна купує корінь марени — рослини, що дає туркменським килимам їхній знаменитий червоний колір, а Сердар летить далі, до міста Гонбаде-Кавус.\n\n*Навігація:* летіть на північ від Мехтар-Калате до лінії стіни, потім тримайтеся її на схід над полями в бік Гонбаде-Кавуса. Крейсерська висота 2500 футів. На півдні круто здіймаються гори Ельбурс — тримайтеся над рівниною. У Гонбад-Габусі коротка смуга з твердим покриттям, близько 1000 м, на околиці міста."
+      }
+    },
+    {
+      "from": "OI24",
+      "to": "OIMN",
+      "via": [
+        {
+          "name": { "en": "Gonbad-e Qabus tower", "uk": "Вежа Гонбаде-Кабус" },
+          "lat": 37.2581,
+          "lon": 55.169,
+          "q": "Q606763"
+        },
+        { "airport": "OINE", "action": "low-pass", "lat": 37.375, "lon": 55.4519 }
+      ],
+      "briefing": {
+        "en": "**Thread 4 — the tower of a thousand years.** The town takes its name from its tower: Gonbad-e Qabus, a tall brick tomb built in 1006 for a local ruler who was also a poet. Its fluted walls rise to a conical roof, and it is often called the tallest pure brick tower in the world. Ayna sees a carpet medallion in its shape: a star seen from above.\n\nThen the route climbs east past Kalaleh into greener, higher country, between forested ridges, to Bojnord.\n\n*Navigation:* depart Gonbad Ghabus and pass the tower on the eastern edge of the town at 1,500 ft above the town, then fly east-north-east along the valley, making a low pass at Kalaleh. Continue east over rising ground to Bojnord. Cruise 6,500 ft; the ridges on both sides reach above 6,000 ft and clouds can hide them in winter. Bojnord's airport lies at about 3,500 ft elevation with a long paved runway.",
+        "uk": "**Нитка 4 — вежа тисячоліття.** Місто взяло ім'я від своєї вежі: Гонбаде-Кабус — висока цегляна гробниця, зведена 1006 року для місцевого правителя, який був також поетом. Її ребристі стіни здіймаються до конусоподібного даху, і її часто називають найвищою суто цегляною вежею у світі. Айна бачить у її формі килимовий медальйон: зірку, на яку дивишся згори.\n\nДалі маршрут піднімається на схід повз Калале в зеленіший, вищий край, між лісистими хребтами, до Боджнурда.\n\n*Навігація:* вилітайте з Гонбад-Габуса й пройдіть повз вежу на східній околиці на висоті 1500 футів над містом, потім летіть на схід-північний схід долиною з проходом на малій висоті над Калале. Продовжуйте на схід над підвищенням до Боджнурда. Крейсерська висота 6500 футів; хребти обабіч сягають понад 6000 футів, а взимку їх можуть ховати хмари. Аеропорт Боджнурда лежить на висоті близько 3500 футів і має довгу смугу з твердим покриттям."
+      }
+    },
+    {
+      "from": "OIMN",
+      "to": "UTAA",
+      "via": [
+        {
+          "name": { "en": "Parthian fortress of Nisa", "uk": "Парфянська фортеця Ніса" },
+          "lat": 37.95,
+          "lon": 58.2
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 5 — the Teke and their horses.** From Bojnord the route crosses the Kopet Dag, the mountain wall between Iran and Turkmenistan, and descends to the Ahal oasis. This is the land of the Teke, whose carpets with their rows of rounded göls are the best known of all Turkmen weaving, and of the Akhal-Teke horse, the slender golden horse that appears on the state emblem. At the foot of the mountains lie the mounds of Nisa, one of the first capitals of the Parthians, now a World Heritage Site.\n\nAyna's workshop is in Ashgabat, and she spends the evening sorting the threads collected so far.\n\n*Navigation:* fly north-east from Bojnord over the Kopet Dag; cruise 9,500 ft, as ridges near the route rise above 8,000 ft. Cross the border as cleared and descend over Nisa at the foot of the range, then turn east to Ashgabat. Ashgabat International is a busy airport: contact ATC early.",
+        "uk": "**Нитка 5 — теке та їхні коні.** Від Боджнурда маршрут перетинає Копетдаг — гірську стіну між Іраном і Туркменістаном — і спускається до Ахалської оази. Це земля теке, чиї килими з рядами заокруглених гелів — найвідоміші з усього туркменського ткацтва, і ахалтекінського коня — стрункого золотистого скакуна, що красується на державному гербі. Біля підніжжя гір лежать пагорби Ніси, однієї з перших столиць парфян, нині об'єкта Світової спадщини.\n\nАйнина майстерня — в Ашгабаті, і вечір вона проводить, розбираючи зібрані досі нитки.\n\n*Навігація:* летіть на північний схід від Боджнурда через Копетдаг; крейсерська висота 9500 футів, бо хребти поблизу маршруту здіймаються понад 8000 футів. Перетинайте кордон за дозволом і знижуйтеся над Нісою біля підніжжя хребта, потім поверніть на схід до Ашгабата. Міжнародний аеропорт Ашгабата завантажений: заздалегідь виходьте на зв'язок з УПР."
+      }
+    },
+    {
+      "from": "UTAA",
+      "to": "UTAM",
+      "via": [
+        {
+          "name": {
+            "en": "Independence Monument, Ashgabat",
+            "uk": "Монумент Незалежності, Ашгабат"
+          },
+          "lat": 37.8812,
+          "lon": 58.3824,
+          "q": "Q3323339"
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 6 — the canal through the desert.** Ashgabat is a city of white marble, and from the air its parks and monuments look like a model. Serdar takes off past the Independence Monument in the south of the city, then follows a thin line of green east into the desert: the Karakum Canal, which carries water from the Amu Darya hundreds of kilometres across the sands. Without it, the cotton fields and melon patches below would be dunes.\n\nAyna wants a thread of pale sand colour for the background of the Teke göl, and she will dye it in Mary with pomegranate peel.\n\n*Navigation:* a long leg of about 175 NM: plan fuel with a good margin. Pass the Independence Monument at 1,500 ft above the city as cleared, then fly east along the Kopet Dag foothills and the Karakum Canal past Tejen to Mary. Cruise 3,500 ft. Mary airport lies on the north side of the city with a long paved runway; dust storms are possible in spring.",
+        "uk": "**Нитка 6 — канал крізь пустелю.** Ашгабат — місто білого мармуру, і згори його парки й монументи схожі на макет. Сердар злітає повз Монумент Незалежності на півдні міста, а потім іде за тонкою зеленою лінією на схід, у пустелю: це Каракумський канал, що несе воду з Амудар'ї за сотні кілометрів крізь піски. Без нього бавовняні поля й баштани внизу були б дюнами.\n\nАйні потрібна нитка блідо-піщаного кольору для тла гелю теке, і в Мари вона пофарбує її лушпинням граната.\n\n*Навігація:* довгий етап, близько 175 NM: пальне плануйте зі щедрим запасом. Пройдіть повз Монумент Незалежності на висоті 1500 футів над містом за дозволом, потім летіть на схід уздовж передгір'їв Копетдагу й Каракумського каналу повз Теджен до Мари. Крейсерська висота 3500 футів. Аеропорт Мари — на північному боці міста з довгою смугою з твердим покриттям; навесні можливі пилові бурі."
+      }
+    },
+    {
+      "from": "UTAM",
+      "to": "XUT0005",
+      "via": [
+        {
+          "name": { "en": "Ancient Merv", "uk": "Давній Мерв" },
+          "lat": 37.66,
+          "lon": 62.19
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 7 — the city of cities.** Just east of Mary, on the Murghab delta, lie the ruins of Merv, for centuries one of the greatest cities of the Silk Road. Several walled cities of different ages stand side by side, and in the middle rises the mausoleum of Sultan Sanjar, a ruler of the twelfth century, whose dome can be seen from far across the plain. The Saryk weavers of the Murghab valley made some of the finest carpets of the region.\n\nThen the long crossing of the Karakum begins, south-east over the sand to the Amu Darya at Kerki.\n\n*Navigation:* fly east from Mary and pass over Merv's walls at 1,500 ft, then continue east across the Karakum, about 150 NM with very few landmarks. Plan fuel with a good margin, carry water and file a flight plan. Cruise 4,000 ft. Approaching Kerki you meet the wide valley of the Amu Darya; the Afghan border lies close to the south, so stay strictly on the route and in contact with ATC.",
+        "uk": "**Нитка 7 — місто міст.** Одразу на схід від Мари, в дельті Мургабу, лежать руїни Мерва — протягом століть одного з найбільших міст Шовкового шляху. Кілька обнесених мурами міст різних епох стоять поруч, а посередині здіймається мавзолей султана Санджара, правителя XII століття, чию баню видно здалеку через усю рівнину. Сарикські ткалі долини Мургабу ткали одні з найкращих килимів краю.\n\nДалі починається довгий переліт через Каракум — на південний схід над пісками до Амудар'ї біля Керкі.\n\n*Навігація:* летіть на схід від Мари й пройдіть над мурами Мерва на висоті 1500 футів, потім продовжуйте на схід через Каракум — близько 150 NM майже без орієнтирів. Пальне плануйте зі щедрим запасом, візьміть воду й подайте план польоту. Крейсерська висота 4000 футів. На підході до Керкі ви зустрінете широку долину Амудар'ї; на півдні близько афганський кордон, тож суворо тримайтеся маршруту й зв'язку з УПР."
+      }
+    },
+    {
+      "from": "XUT0005",
+      "to": "XUT0003",
+      "via": [
+        {
+          "name": { "en": "Kerki and the Amu Darya", "uk": "Керкі та Амудар'я" },
+          "lat": 37.84,
+          "lon": 65.2
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 8 — the river weavers.** The Amu Darya, the Oxus of the ancient Greeks, is the great river of Central Asia, wide, brown and braided into channels between sandbanks. Along its banks lived the Ersari, whose carpets are bolder and brighter than those of the oases, with large göls and warm yellows. In Kerki, an old river town with a fortress above the water, Ayna buys a skein of wool dyed golden with a local plant.\n\nThe leg follows the river north-west to Turkmenabat, famous for its melons; the country even celebrates a national Melon Day every August.\n\n*Navigation:* depart Kerki and pass the town and the river crossing at 1,500 ft, then follow the Amu Darya downstream to the north-west, keeping the river on your right. Cruise 3,000 ft. The Uzbek border runs close to the river in places: stay on the Turkmen side. Turkmenabat has a long paved runway south of the city.",
+        "uk": "**Нитка 8 — ткалі ріки.** Амудар'я, античний Окс, — велика річка Центральної Азії: широка, бура, розплетена на рукави між піщаними мілинами. На її берегах жили ерсари, чиї килими сміливіші й яскравіші за килими оаз — із великими гелями й теплими жовтими барвами. У Керкі, старому річковому місті з фортецею над водою, Айна купує моток вовни, пофарбованої в золото місцевою рослиною.\n\nЕтап іде вздовж річки на північний захід до Туркменабата, знаменитого своїми динями; країна навіть щороку в серпні відзначає державне Свято дині.\n\n*Навігація:* вилітайте з Керкі й пройдіть над містом і річковою переправою на висоті 1500 футів, потім ідіть униз за течією Амудар'ї на північний захід, тримаючи річку праворуч. Крейсерська висота 3000 футів. Подекуди узбецький кордон проходить близько до річки — тримайтеся туркменського боку. У Туркменабаті довга смуга з твердим покриттям на південь від міста."
+      }
+    },
+    {
+      "from": "XUT0003",
+      "to": "UT1E",
+      "via": [
+        {
+          "name": { "en": "Darganata on the Amu Darya", "uk": "Дарганата на Амудар'ї" },
+          "lat": 40.48,
+          "lon": 62.17
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 9 — the green ribbon.** North of Turkmenabat the Amu Darya cuts through the desert between the Karakum on the left and the Kyzylkum on the right, a green ribbon of fields and tugai forest in a sea of sand. For hundreds of kilometres there is almost nothing else, and Serdar remarks that a river has never looked so much like a lifeline.\n\nAyna works on the rug on her knees, matching threads against the old wool. The leg ends near Gazojak at the small airfield of Sheykharyk, where the river turns towards the old lands of Khorezm.\n\n*Navigation:* a long leg of about 165 NM: plan fuel with a good margin. Follow the Amu Darya downstream north-west past Darganata, keeping the river in sight; it is the only reliable landmark. Cruise 3,000 ft. The Uzbek border follows the river in places, so stay on the Turkmen side. Sheykharyk has a 1,700 m paved runway near the river.",
+        "uk": "**Нитка 9 — зелена стрічка.** На північ від Туркменабата Амудар'я прорізає пустелю між Каракумом ліворуч і Кизилкумом праворуч — зелена стрічка полів і тугайного лісу в морі піску. На сотні кілометрів довкола майже нічого більше немає, і Сердар зауважує, що жодна річка ще не була настільки схожа на рятівну нитку.\n\nАйна працює над килимом на колінах, добираючи нитки до старої вовни. Етап закінчується біля Газоджака, на невеликому аеродромі Шейхарик, де річка повертає до старих земель Хорезму.\n\n*Навігація:* довгий етап, близько 165 NM: пальне плануйте зі щедрим запасом. Ідіть униз за течією Амудар'ї на північний захід повз Дарганату, не випускаючи річку з поля зору, — це єдиний надійний орієнтир. Крейсерська висота 3000 футів. Подекуди узбецький кордон іде річкою, тож тримайтеся туркменського боку. У Шейхарику смуга 1700 м із твердим покриттям біля річки."
+      }
+    },
+    {
+      "from": "UT1E",
+      "to": "UTAT",
+      "via": [
+        {
+          "name": { "en": "Khiva, Itchan Kala", "uk": "Хіва, Ічан-Кала" },
+          "lat": 41.3821,
+          "lon": 60.3562,
+          "q": "Q20536333"
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 10 — the walled city.** Khorezm is a land of oases in the lower Amu Darya, divided today between Turkmenistan and Uzbekistan. Serdar flies past Khiva, just across the border, whose inner town, Itchan Kala, is a perfectly preserved walled city of minarets, madrasas and palaces, on the World Heritage list since 1990. The Chowdur weavers once traded their carpets in these bazaars.\n\nThen back over the border to Dashoguz, the main city of northern Turkmenistan, where Ayna finds the last dye she needs, a deep indigo, in the market.\n\n*Navigation:* fly north-west from Sheykharyk over irrigated fields and canals, pass south of Khiva without crossing into Uzbek airspace unless cleared, keeping the city's walls and minarets in sight, then continue north-west to Dashoguz. Cruise 3,000 ft. Dashoguz has a long paved runway south of the city; the land around is flat and full of canals.",
+        "uk": "**Нитка 10 — місто за мурами.** Хорезм — край оаз у пониззі Амудар'ї, нині поділений між Туркменістаном та Узбекистаном. Сердар пролітає повз Хіву, одразу за кордоном, чиє внутрішнє місто Ічан-Кала — бездоганно збережене місто в мурах із мінаретами, медресе й палацами, у списку Світової спадщини з 1990 року. Колись човдурські ткалі продавали свої килими на цих базарах.\n\nПотім — назад через кордон до Дашогуза, головного міста Північного Туркменістану, де Айна знаходить на ринку останній потрібний барвник — глибоке індиго.\n\n*Навігація:* летіть на північний захід від Шейхарика над зрошуваними полями й каналами, пройдіть на південь від Хіви, не заходячи в узбецький простір без дозволу, тримаючи міські мури й мінарети в полі зору, потім продовжуйте на північний захід до Дашогуза. Крейсерська висота 3000 футів. У Дашогузі довга смуга з твердим покриттям на південь від міста; довкола — рівнина, порізана каналами."
+      }
+    },
+    {
+      "from": "UTAT",
+      "to": "UTNN",
+      "via": [
+        {
+          "name": { "en": "Kunya-Urgench", "uk": "Куня-Ургенч" },
+          "lat": 42.32,
+          "lon": 59.15
+        }
+      ],
+      "briefing": {
+        "en": "**Thread 11 — the old capital.** The last thread is not a colour but a pattern. In the ruins of Kunya-Urgench, the old capital of Khorezm, stand the mausoleum of Turabek Khanum, whose dome is lined inside with a mosaic of hundreds of stars, and the Kutlug-Timur minaret, one of the tallest in Central Asia. Ayna sketches the star mosaic for the border of the rug. The ruins are a World Heritage Site and a place of pilgrimage.\n\nSerdar then crosses into Uzbekistan and lands at Nukus. The rug is complete: five göls, eleven threads, one country seen from above.\n\n*Navigation:* fly north-west from Dashoguz to Kunya-Urgench and pass the minaret and the mausoleums at 1,500 ft, then turn north-east across the border to Nukus, as cleared by ATC with all formalities arranged. Cruise 2,500 ft. Nukus has a 3,000 m paved runway east of the city; the dried-out Aral Sea region to the north is often dusty and hazy.",
+        "uk": "**Нитка 11 — стара столиця.** Остання нитка — не колір, а візерунок. Серед руїн Куня-Ургенча, старої столиці Хорезму, стоять мавзолей Тюрабек-ханим, баня якого зсередини викладена мозаїкою із сотень зірок, і мінарет Кутлуг-Тимура — один із найвищих у Центральній Азії. Айна замальовує зіркову мозаїку для облямівки килима. Руїни — об'єкт Світової спадщини й місце паломництва.\n\nПотім Сердар перетинає кордон Узбекистану й сідає в Нукусі. Килим завершено: п'ять гелів, одинадцять ниток, одна країна, побачена згори.\n\n*Навігація:* летіть на північний захід від Дашогуза до Куня-Ургенча й пройдіть над мінаретом і мавзолеями на висоті 1500 футів, потім поверніть на північний схід через кордон до Нукуса за дозволом УПР, оформивши всі формальності. Крейсерська висота 2500 футів. У Нукусі смуга 3000 м із твердим покриттям на схід від міста; регіон пересохлого Аральського моря на півночі часто запилений і в серпанку."
+      }
+    }
+  ],
+  "sources": []
+}

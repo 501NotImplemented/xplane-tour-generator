@@ -1,0 +1,205 @@
+{
+  "id": "world-vfr-af",
+  "countries": ["AF"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Afghanistan: Plates for the Bactrian Atlas",
+    "uk": "Афганістан: Таблиці для «Бактрійського атласу»"
+  },
+  "summary": {
+    "en": "An archaeologist and her pilot fly the length of Afghanistan to photograph its ancient sites from the air for a new atlas of the Silk Road. Thirteen legs from the Helmand desert to the lapis mountains of Badakhshan, past citadels, lost Greek cities, blue lakes and the passes of the Hindu Kush.",
+    "uk": "Археологиня та її пілот пролітають Афганістан з кінця в кінець, щоб сфотографувати з повітря його давні пам'ятки для нового атласу Шовкового шляху. Тринадцять етапів від гельмендської пустелі до лазуритових гір Бадахшану — повз цитаделі, загублені грецькі міста, блакитні озера й перевали Гіндукушу."
+  },
+  "story": {
+    "en": "Dr. Mariam Sadat has spent twenty years walking Afghanistan's ancient sites with a trowel and a notebook. Now a university press has asked her for something new: the *Bactrian Atlas*, a book in which every great site of the old Silk Road is shown as a bird sees it. Ground photographs cannot do that. Ruins that look like heaps of earth from a jeep become streets, walls and gates from a thousand feet up.\n\nSo Mariam hires Daoud, a quiet pilot who learned to fly in the high valleys and knows how thin the air gets over the passes, and his small high-wing four-seater. The back seats come out; a camera mount goes in. The plan is simple and ambitious: start in the south at Kandahar, follow the old caravan roads west to Herat, swing north to the plains of Bactria, cross the Hindu Kush twice and finish in Badakhshan, where the lapis lazuli that coloured the art of the ancient world was dug.\n\nEach leg gives one or two *plates* of the atlas — the arch of Bost over the Helmand, the citadel of Herat, the graves of Tillya Tepe where the Bactrian gold was found, the mother of cities at Balkh, the blue lakes of Band-e Amir, the niches of Bamyan, the Greek city of Ai-Khanoum on the Oxus. Between them lie deserts, pistachio hills, snow peaks and rivers that have carried travellers for three thousand years.\n\nThe country is high and the mountains are serious. Watch density altitude on every take-off, cross the passes with height to spare, and turn back if cloud sits on the ridges. Fly the plates in order, and the atlas will be complete.",
+    "uk": "Доктор Марʼям Садат двадцять років ходить давніми пам'ятками Афганістану з кельмою та записником. Тепер університетське видавництво замовило їй щось нове — «Бактрійський атлас», книжку, у якій кожна велика пам'ятка старого Шовкового шляху постане такою, якою її бачить птах. Наземні знімки цього не вміють. Руїни, що з джипа здаються купами землі, з висоти трьохсот метрів перетворюються на вулиці, мури й брами.\n\nТож Марʼям наймає Дауда — мовчазного пілота, який навчився літати у високих долинах і добре знає, яким рідким стає повітря над перевалами, — разом із його невеликим чотиримісним високопланом. Задні сидіння виймають, натомість ставлять кріплення для камери. План простий і зухвалий: почати на півдні, у Кандагарі, пройти старими караванними шляхами на захід до Герата, повернути на північ до бактрійських рівнин, двічі перетнути Гіндукуш і закінчити в Бадахшані, де добували лазурит, що барвив мистецтво стародавнього світу.\n\nКожен етап дає одну-дві *таблиці* атласу: арку Боста над Гельмендом, цитадель Герата, поховання Тілля-Тепе, де знайшли бактрійське золото, «матір міст» Балх, блакитні озера Банд-е-Амір, ніші Баміану, грецьке місто Ай-Ханум на Оксі. Між ними — пустелі, фісташкові пагорби, сніжні вершини й ріки, якими мандрівники ходять уже три тисячі років.\n\nКраїна висока, а гори тут не жартують. Пам'ятайте про висоту за щільністю на кожному зльоті, перетинайте перевали з запасом висоти й повертайте назад, якщо хмари лягли на хребти. Пролетіть таблиці по черзі — і атлас буде завершено."
+  },
+  "legs": [
+    {
+      "from": "OAKN",
+      "to": "XOA0006",
+      "via": [
+        {
+          "name": { "en": "Qala-e Bost arch, Lashkar Gah", "uk": "Арка Кала-е-Бост, Лашкаргах" },
+          "lat": 31.49,
+          "lon": 64.36
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 1 — The arch over the Helmand.** Mariam opens the atlas in the south. Kandahar's airport was built at the turn of the 1960s as a refuelling stop for long-distance airliners, a stop the jet age soon made unnecessary; its long runway is a good place to load a heavy camera. The first subject lies west, where the Helmand, Afghanistan's longest river, meets the Arghandab. There the great arch of Qala-e Bost, some nine centuries old, still stands over the ruins of a palace city of the Ghaznavid age. From the air the green ribbon of the river cuts through the desert like a line drawn with a ruler.\n\n*Navigation:* depart Kandahar westbound along the main road across stony desert, cross the Arghandab and follow it to its confluence with the Helmand at Lashkar Gah. Circle the arch south of the town at 2,500 ft AGL, then continue north-west along the river to the airfield on the desert plateau. Expect heat haze and strong thermals; the runway is long and paved.",
+        "uk": "**Таблиця 1 — Арка над Гельмендом.** Марʼям відкриває атлас на півдні. Аеропорт Кандагара збудували на зламі 1950-х і 1960-х як заправну зупинку для далеких авіалайнерів — зупинку, яку епоха реактивних літаків швидко зробила непотрібною; його довга смуга якраз годиться, щоб злетіти з важкою камерою. Перший сюжет лежить на заході, там, де Гельменд, найдовша ріка Афганістану, зустрічається з Аргандабом. Там досі стоїть велика арка Кала-е-Бост, якій близько дев'яти століть, — над руїнами палацового міста доби Газневідів. З повітря зелена стрічка ріки розтинає пустелю, наче лінія, проведена під лінійку.\n\n*Навігація:* вилітайте з Кандагара на захід уздовж головної дороги над кам'янистою пустелею, перетніть Аргандаб і йдіть ним до злиття з Гельмендом біля Лашкаргаха. Зробіть коло над аркою на південь від міста на висоті 2500 футів над землею, далі на північний захід уздовж ріки до аеродрому на пустельному плато. Чекайте серпанку від спеки й сильних терміків; смуга довга, з твердим покриттям."
+      }
+    },
+    {
+      "from": "XOA0006",
+      "to": "OASD",
+      "via": [
+        {
+          "name": { "en": "Delaram on the Khash Rud", "uk": "Деларам на річці Хашруд" },
+          "lat": 32.17,
+          "lon": 63.43
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 2 — The caravan road.** No ruin is the subject of this plate, but the road itself. For thousands of years caravans crossed this stony plain between India and Persia, from one well to the next, and the line of the modern highway still follows their route. Mariam wants one wide photograph that shows the desert as the merchants knew it: the flat gravel, the dry riverbeds that flood for a few days in spring, and on the horizon the first hills of the west. Daoud keeps the aircraft steady while she leans out with the long lens over the oasis town of Delaram.\n\n*Navigation:* a long desert leg. Head north-west over open gravel plain to Delaram, where the highway crosses the Khash Rud, then follow the road north-west into rising hills towards the wide valley of Shindand. Cruise 6,500 ft to stay above the worst turbulence. Few landmarks — keep track of time and heading. Shindand's runway is long and paved at about 3,800 ft elevation.",
+        "uk": "**Таблиця 2 — Караванний шлях.** Сюжет цієї таблиці — не руїна, а сама дорога. Тисячі років каравани перетинали цю кам'янисту рівнину між Індією та Персією, від криниці до криниці, і сучасне шосе досі тримається їхнього шляху. Марʼям хоче один широкий знімок, що покаже пустелю такою, якою її знали купці: пласкі рінисті рівнини, сухі русла, що на кілька днів наповнюються навесні, а на обрії — перші пагорби заходу. Дауд тримає літак рівно, поки вона з довгим об'єктивом вихиляється над оазою Деларам.\n\n*Навігація:* довгий пустельний етап. Курс на північний захід над відкритою рінистою рівниною до Деларама, де шосе перетинає Хашруд, далі вздовж дороги на північний захід між пагорбами, що дедалі вищають, до широкої долини Шинданда. Крейсерська висота 6500 футів — над найгіршою турбулентністю. Орієнтирів мало: стежте за часом і курсом. Смуга Шинданда довга, з твердим покриттям, перевищення близько 3800 футів."
+      }
+    },
+    {
+      "from": "OASD",
+      "to": "OAHR",
+      "via": [
+        {
+          "name": { "en": "Herat Citadel", "uk": "Гератська цитадель" },
+          "lat": 34.3458,
+          "lon": 62.1886,
+          "q": "Q10859317"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 3 — The citadel of Herat.** Herat has been a city for at least two and a half thousand years, and its citadel is said to stand on the foundations of a fortress built by Alexander the Great around 330 BC. In the fifteenth century the Timurid court made Herat a capital of art: Queen Gawhar Shad built her mosque and college here, and a few of their tall minarets still rise at the northern edge of the old town. Mariam asks Daoud for two passes over the citadel, one with the low morning sun throwing the towers' shadows long across the city.\n\n*Navigation:* a short leg north up the Hari Rud plain. Follow the highway north past the airport of Herat, keep the citadel in the old town ahead, take your photographs at 2,000 ft AGL or higher over the city, then return south to land. Herat is a busy airport — call early, expect to be held clear of the approach, and land on its long paved runway.",
+        "uk": "**Таблиця 3 — Цитадель Герата.** Герат — місто щонайменше дві з половиною тисячі років, і кажуть, що його цитадель стоїть на підмурках фортеці, яку близько 330 року до н. е. звів Олександр Македонський. У XV столітті двір Тимуридів зробив Герат столицею мистецтва: цариця Гаухаршад звела тут свою мечеть і медресе, і кілька їхніх високих мінаретів досі здіймаються на північному краю старого міста. Марʼям просить Дауда про два заходи над цитаделлю — один у низькому ранковому сонці, коли тіні веж довго лягають на місто.\n\n*Навігація:* короткий етап на північ рівниною Герируду. Йдіть уздовж шосе на північ повз аеропорт Герата, тримайте цитадель у старому місті перед собою, знімайте не нижче 2000 футів над містом, потім поверніть на південь на посадку. Герат — жвавий аеропорт: виходьте на зв'язок заздалегідь, будьте готові чекати осторонь заходу на посадку; смуга довга, з твердим покриттям."
+      }
+    },
+    {
+      "from": "OAHR",
+      "to": "OAMN",
+      "via": [{ "name": { "en": "Qala-i-Naw", "uk": "Калаі-Нау" }, "lat": 34.98, "lon": 63.13 }],
+      "briefing": {
+        "en": "**Plate 4 — The pistachio hills.** North of Herat the land climbs into the Paropamisus hills, and Badghis province is famous for its open woodlands of wild pistachio trees, scattered over the slopes like dots on a map. Mariam has no ruin to shoot today; the atlas needs a page on the landscape the caravans saw on the way to Bactria, and in spring these hills turn green for a few short weeks. Daoud follows the valleys rather than the ridges, past the small town of Qala-i-Naw, and then lets the land fall away towards the loess plains of Faryab, where Maimana sits among orchards.\n\n*Navigation:* climb north-east out of Herat over the hills (ridges up to about 8,000 ft — cruise 9,500 ft), pass Qala-i-Naw in its basin and continue north-east over dissected loess country to Maimana. This is the longest leg of the tour; carry plenty of fuel. Maimana's paved runway lies on the edge of town at about 2,800 ft.",
+        "uk": "**Таблиця 4 — Фісташкові пагорби.** На північ від Герата земля здіймається в пагорби Паропамізу, а провінція Бадгіс славиться рідколіссям дикої фісташки, розсипаним по схилах, мов цятки на мапі. Сьогодні Марʼям не має руїни для зйомки: атласові потрібна сторінка про краєвид, який бачили каравани дорогою до Бактрії, а навесні ці пагорби зеленіють лише на кілька коротких тижнів. Дауд іде долинами, а не хребтами, повз містечко Калаі-Нау, а потім дає землі опуститися до лесових рівнин Фар'яба, де серед садів лежить Маймана.\n\n*Навігація:* набирайте висоту на північний схід від Герата над пагорбами (хребти до 8000 футів — крейсерська 9500 футів), пройдіть Калаі-Нау в його улоговині й далі на північний схід над порізаною лесовою країною до Маймани. Це найдовший етап туру — візьміть пального з запасом. Смуга Маймани з твердим покриттям, на околиці міста, перевищення близько 2800 футів."
+      }
+    },
+    {
+      "from": "OAMN",
+      "to": "OASG",
+      "via": [
+        { "name": { "en": "Tillya Tepe", "uk": "Тілля-Тепе" }, "lat": 36.6944, "lon": 65.7894 }
+      ],
+      "briefing": {
+        "en": "**Plate 5 — The hill of gold.** This is the plate Mariam has waited for. In 1978 a Soviet-Afghan team led by the archaeologist Viktor Sarianidi opened six graves in a low mound near Sheberghan called Tillya Tepe, the Golden Hill, and found some twenty thousand gold ornaments from about two thousand years ago — the Bactrian gold. For years the treasure was thought lost; in 2003 it was found safe in a vault in Kabul, where museum staff had hidden it. From the air the mound is only a soft swelling in the fields, and that is exactly the point of the atlas.\n\n*Navigation:* descend north-east out of the hills onto the flat plain of Jowzjan. Cruise 3,500 ft. The mound lies about 6 NM west of Sheberghan airport; circle it at 1,500 ft AGL, then continue east to land. Sheberghan has a shorter paved runway (about 1,400 m) — plan a normal approach and watch the crosswind on this open plain.",
+        "uk": "**Таблиця 5 — Золотий пагорб.** На цю таблицю Марʼям чекала найдовше. 1978 року радянсько-афганська експедиція на чолі з археологом Віктором Саріаніді розкрила шість поховань у низькому кургані біля Шибаргана, що зветься Тілля-Тепе — Золотий пагорб, — і знайшла близько двадцяти тисяч золотих прикрас віком близько двох тисяч років: бактрійське золото. Роками скарб вважали втраченим; 2003 року його знайшли цілим у сховищі в Кабулі, де його сховали працівники музею. З повітря курган — лише м'яке здуття серед полів, і саме в цьому сенс атласу.\n\n*Навігація:* знижуйтеся на північний схід із пагорбів на пласку рівнину Джаузджану. Крейсерська висота 3500 футів. Курган лежить приблизно за 6 миль на захід від аеропорту Шибаргана; зробіть над ним коло на 1500 футах над землею, далі на схід на посадку. Смуга Шибаргана коротша (близько 1400 м), з твердим покриттям — звичайний захід, але пильнуйте бічний вітер на цій відкритій рівнині."
+      }
+    },
+    {
+      "from": "OASG",
+      "to": "OAMS",
+      "via": [
+        {
+          "name": {
+            "en": "Haji Piyada Mosque (Noh Gonbad), Balkh",
+            "uk": "Мечеть Хаджі Піяда (Ноу-Гонбад), Балх"
+          },
+          "lat": 36.7298,
+          "lon": 66.8852,
+          "q": "Q3125809"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 6 — The mother of cities.** Old travellers called Balkh the mother of cities. It was the capital of ancient Bactria, and its circuit of earthen walls is still so large that from the ground you cannot see across it. Mariam photographs the walls first and then a small ruin to the south: the mosque of Haji Piyada, also called Noh Gonbad, the Nine Domes. It dates from the ninth century and is counted among the oldest Islamic buildings in Afghanistan; its carved stucco columns are still crisp. A few minutes later the turquoise domes of the shrine at Mazar-i-Sharif shine on the horizon.\n\n*Navigation:* fly east over the irrigated plain along the main road. Cruise 2,500 ft. Find the great ring of Balkh's walls, circle at 1,500 ft AGL, find the Nine Domes just south of the old city, then continue east past Mazar-i-Sharif to the airport east of the city. Mazar is a busy airport with a long paved runway — call early.",
+        "uk": "**Таблиця 6 — Матір міст.** Давні мандрівники називали Балх матір'ю міст. Він був столицею стародавньої Бактрії, а кільце його земляних мурів і досі таке величезне, що з землі через нього не видно протилежного краю. Марʼям спершу знімає мури, а потім невелику руїну на півдні — мечеть Хаджі Піяда, яку ще звуть Ноу-Гонбад, «Дев'ять бань». Вона походить з IX століття й належить до найдавніших ісламських споруд Афганістану; різьблений гіпс її колон досі чіткий. За кілька хвилин на обрії блищать бірюзові бані святині в Мазарі-Шарифі.\n\n*Навігація:* летіть на схід над зрошуваною рівниною вздовж головної дороги. Крейсерська висота 2500 футів. Знайдіть велике кільце мурів Балха, зробіть коло на 1500 футах над землею, знайдіть «Дев'ять бань» одразу на південь від старого міста й далі на схід повз Мазарі-Шариф до аеропорту на схід від міста. Мазар — жвавий аеропорт із довгою смугою; виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "OAMS",
+      "to": "XOA0007",
+      "via": [
+        {
+          "name": { "en": "Band-e Amir National Park", "uk": "Національний парк Банд-е-Амір" },
+          "lat": 34.8397,
+          "lon": 67.2308,
+          "q": "Q613251"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 7 — The blue lakes.** The atlas needs one plate without a single man-made stone. Band-e Amir is a chain of six lakes high in the mountains west of Bamyan, held back by natural dams of travertine that the mineral-rich water has built over thousands of years. Their colours run from milky turquoise to deep ultramarine, and in 2009 they became Afghanistan's first national park. Mariam stops talking for the whole circle; Daoud has to remind her to take the pictures.\n\n*Navigation:* a serious mountain crossing. Climb over the Mazar plain before heading south: the ranges between Balkh and Band-e Amir rise above 13,000 ft. Cruise 14,500 ft with oxygen, follow the valleys south, and turn back if cloud sits on the ridges. Circle the lakes at no less than 1,500 ft above the plateau, then follow the valley east to Bamyan. Bamyan's paved runway lies at about 8,400 ft elevation: long take-off and landing distances, lean the mixture.",
+        "uk": "**Таблиця 7 — Блакитні озера.** Атласові потрібна одна таблиця без жодного рукотворного каменя. Банд-е-Амір — це ланцюжок із шести озер високо в горах на захід від Баміану, які стримують природні греблі з травертину: їх тисячі років будувала багата на мінерали вода. Барви озер ідуть від молочної бірюзи до глибокого ультрамарину, а 2009 року вони стали першим національним парком Афганістану. Марʼям мовчить усе коло; Даудові доводиться нагадати їй про знімки.\n\n*Навігація:* серйозний гірський перетин. Наберіть висоту над Мазарською рівниною, перш ніж повертати на південь: хребти між Балхом і Банд-е-Аміром здіймаються вище 13 000 футів. Крейсерська 14 500 футів із киснем, ідіть долинами на південь і повертайте назад, якщо на хребтах лежать хмари. Зробіть коло над озерами не нижче 1500 футів над плато, далі долиною на схід до Баміану. Смуга Баміану з твердим покриттям лежить на висоті близько 8400 футів: довгі розбіг і пробіг, збіднюйте суміш."
+      }
+    },
+    {
+      "from": "XOA0007",
+      "to": "OAKB",
+      "via": [
+        {
+          "name": { "en": "Darul Aman Palace", "uk": "Палац Даруламан" },
+          "lat": 34.4648,
+          "lon": 69.1089,
+          "q": "Q902222"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 8 — The valley of the niches.** Before take-off Mariam photographs the cliff above Bamyan airfield. For some fifteen centuries two giant standing Buddhas, 55 and 38 metres tall, filled the great niches cut into it; they were destroyed in 2001, and the valley has been a UNESCO World Heritage Site since 2003. Across the valley stand the ruins of Shahr-e Gholghola, the City of Screams, taken by Genghis Khan's army in 1221. Then the atlas turns east, over the Shibar pass to Kabul, where the long façade of Darul Aman Palace, built in the 1920s for King Amanullah, closes the plate.\n\n*Navigation:* take off from Bamyan's high runway, circle the cliff at 1,500 ft AGL, then follow the valley east over the Shibar pass (about 9,800 ft — cruise 12,500 ft) and down the Ghorband valley towards Kabul. Contact Kabul early; the palace lies on the south-west side of the city. Kabul's runway is at about 5,900 ft elevation.",
+        "uk": "**Таблиця 8 — Долина ніш.** Перед зльотом Марʼям знімає скелю над аеродромом Баміану. Близько п'ятнадцяти століть великі ніші в ній заповнювали дві велетенські постаті Будди заввишки 55 і 38 метрів; їх знищили 2001 року, а долина з 2003-го — пам'ятка Світової спадщини ЮНЕСКО. По той бік долини стоять руїни Шахр-е-Гольгола, «Міста криків», яке 1221 року взяло військо Чингісхана. Далі атлас повертає на схід, через перевал Шибар до Кабула, де таблицю замикає довгий фасад палацу Даруламан, зведеного в 1920-х для короля Аманулли.\n\n*Навігація:* злітайте з високогірної смуги Баміану, зробіть коло над скелею на 1500 футах над землею, далі долиною на схід через перевал Шибар (близько 9800 футів — крейсерська 12 500) і вниз долиною Горбанду до Кабула. Виходьте на зв'язок із Кабулом заздалегідь; палац лежить на південно-західному боці міста. Смуга Кабула на висоті близько 5900 футів."
+      }
+    },
+    {
+      "from": "OAKB",
+      "to": "OAKS",
+      "via": [{ "name": { "en": "Gardez", "uk": "Гардез" }, "lat": 33.6, "lon": 69.22 }],
+      "briefing": {
+        "en": "**Plate 9 — Above the airline's first city.** Kabul is where Afghan civil aviation grew up: Ariana Afghan Airlines was founded here in 1955 and for decades linked the capital with the provinces and the world. Mariam's plate today is a geological one. South of Kabul the road climbs to the high plain of Gardez, an old fortress town on the route to the Indus lowlands, and then plunges through the mountains to the warm, green bowl of Khost. In a single hour the land drops from almost 8,000 feet to less than 4,000, and the colours change from dust to forest.\n\n*Navigation:* depart Kabul southbound following the Logar valley and the highway. The ridges east of the road reach about 11,000 ft — cruise 11,500 ft. Pass Gardez on its plain, then follow the valleys south-east down to Khost. Khost's long paved runway lies at about 3,700 ft in a basin ringed by hills; plan the descent early.",
+        "uk": "**Таблиця 9 — Над першим містом авіакомпанії.** У Кабулі виросла афганська цивільна авіація: 1955 року тут заснували авіакомпанію «Аріана», яка десятиліттями поєднувала столицю з провінціями та світом. Сьогоднішня таблиця Марʼям — геологічна. На південь від Кабула дорога здіймається на високе плато Гардеза, старого фортечного міста на шляху до низин Інду, а потім пірнає крізь гори в теплу зелену улоговину Хоста. За одну годину земля опускається з майже 8000 футів до менш ніж 4000, а барви міняються від пилу до лісу.\n\n*Навігація:* вилітайте з Кабула на південь долиною Логару вздовж шосе. Хребти на схід від дороги сягають близько 11 000 футів — крейсерська 11 500. Пройдіть Гардез на його плато, далі долинами на південний схід униз до Хоста. Довга смуга Хоста з твердим покриттям лежить на висоті близько 3700 футів в оточеній пагорбами улоговині; плануйте зниження заздалегідь."
+      }
+    },
+    {
+      "from": "OAKS",
+      "to": "OAJL",
+      "via": [
+        {
+          "name": { "en": "Mount Sikaram (Spin Ghar)", "uk": "Гора Сікарам (Спінгар)" },
+          "lat": 34.0383,
+          "lon": 69.9025,
+          "q": "Q3631196"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 10 — The White Mountain.** Spin Ghar means the White Mountain, and its highest summit, Sikaram, rises to about 4,755 metres with snow on it for much of the year. Mariam wants it as the backdrop for the next plate: beyond it, in the valley of the Kabul River, lies Jalalabad, the old winter retreat of the kings, a city of orange groves and palms. Near it is Hadda, one of the great centres of Gandharan Buddhist art, where sculptors once blended Greek and Indian styles. Daoud keeps the white wall of the mountain off the left wing and lets the land fall away to the river.\n\n*Navigation:* from Khost head north. Do not cross the main ridge of Spin Ghar: keep well west of the summit with at least 2,000 ft clearance from the slopes, cruising 12,500 ft, and turn early if the ridges are in cloud. Descend over the foothills into the Kabul River valley. Jalalabad lies low, at about 1,800 ft; the paved runway is long and the air is warm.",
+        "uk": "**Таблиця 10 — Біла гора.** Спінгар означає «Біла гора», а її найвища вершина, Сікарам, сягає близько 4755 метрів і більшу частину року вкрита снігом. Марʼям хоче її тлом для наступної таблиці: за горою, в долині ріки Кабул, лежить Джелалабад — давня зимова резиденція королів, місто апельсинових гаїв і пальм. Поруч Хадда, один із великих осередків гандхарського буддійського мистецтва, де скульптори колись поєднали грецький та індійський стилі. Дауд тримає білу стіну гори під лівим крилом і дає землі опуститися до ріки.\n\n*Навігація:* з Хоста беріть на північ. Не перетинайте головного хребта Спінгару: тримайтеся далеко на захід від вершини, щонайменше 2000 футів від схилів, крейсерська 12 500 футів, і повертайте завчасно, якщо хребти в хмарах. Знижуйтеся над передгір'ями в долину ріки Кабул. Джелалабад лежить низько, близько 1800 футів; смуга довга, з твердим покриттям, повітря тепле."
+      }
+    },
+    {
+      "from": "OAJL",
+      "to": "OAIX",
+      "via": [
+        {
+          "name": { "en": "Kabul River at Sarobi", "uk": "Ріка Кабул біля Сарубі" },
+          "lat": 34.59,
+          "lon": 69.76
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 11 — The ivories of Kapisa.** The Kabul River leaves the mountains through narrow gorges, and Daoud follows it upstream. At the end of the leg lies the plain of Bagram, the site of ancient Kapisa, a summer capital of the Kushan kings. In 1937–1939 French archaeologists dug two sealed rooms there and found the Begram hoard: Indian ivories, Chinese lacquer, Roman glass and bronzes, all in one place — the Silk Road in a single storeroom. Mariam's photograph shows the plain between the snow mountains, the crossroads where those goods once met.\n\n*Navigation:* follow the Kabul River west from Jalalabad, past the reservoirs near Sarobi, then turn north-west onto the Koh-i-Daman plain. Terrain rises on both sides — cruise 8,500 ft. Bagram's very long paved runway lies at about 4,900 ft; contact the airfield early and keep clear of Kabul's airspace to the south.",
+        "uk": "**Таблиця 11 — Слонова кістка Капіси.** Ріка Кабул виходить із гір вузькими ущелинами, і Дауд іде нею вгору за течією. Наприкінці етапу лежить рівнина Баграма — місце давньої Капіси, літньої столиці кушанських царів. У 1937–1939 роках французькі археологи розкопали там дві замуровані кімнати й знайшли Беграмський скарб: індійську слонову кістку, китайський лак, римське скло й бронзу — все в одному місці, Шовковий шлях в одній коморі. Знімок Марʼям показує рівнину між сніжними горами — перехрестя, де колись зустрічалися ці товари.\n\n*Навігація:* ідіть уздовж ріки Кабул на захід від Джелалабада, повз водосховища біля Сарубі, потім поверніть на північний захід на рівнину Кохідаман. Місцевість здіймається з обох боків — крейсерська 8500 футів. Дуже довга смуга Баграма з твердим покриттям лежить на висоті близько 4900 футів; виходьте на зв'язок заздалегідь і тримайтеся осторонь повітряного простору Кабула на півдні."
+      }
+    },
+    {
+      "from": "OAIX",
+      "to": "OAUZ",
+      "via": [
+        { "name": { "en": "Salang Pass", "uk": "Перевал Саланг" }, "lat": 35.32, "lon": 69.03 }
+      ],
+      "briefing": {
+        "en": "**Plate 12 — Over the Hindu Kush.** The second crossing of the great range is the highest moment of the journey. The road from Kabul to the north goes through the Salang tunnel, opened in 1964 at about 3,400 metres and for years one of the highest road tunnels in the world; the pass above it is higher still. Mariam's photograph is taken looking back: the road climbing in hairpins into the snow, and the whole Hindu Kush like a frozen sea. On the other side the land drops in long valleys to the warm plain of Kunduz.\n\n*Navigation:* climb over the Bagram plain to 14,500 ft before entering the Salang valley; the pass is at about 12,700 ft and the ridges on both sides are higher. Use oxygen, cross only in clear weather, and keep a turn-back option until the pass is behind you. Then follow the road north down the Doshi and Kunduz valleys. Kunduz's paved runway lies at about 1,400 ft.",
+        "uk": "**Таблиця 12 — Над Гіндукушем.** Другий перетин великого хребта — найвища мить подорожі. Дорога з Кабула на північ іде крізь тунель Саланг, відкритий 1964 року на висоті близько 3400 метрів, — роками один із найвищих автомобільних тунелів світу; перевал над ним ще вищий. Марʼям знімає, озирнувшись назад: дорога серпантином здіймається в сніги, а весь Гіндукуш — наче застигле море. По той бік земля довгими долинами опускається до теплої рівнини Кундуза.\n\n*Навігація:* наберіть 14 500 футів над Баграмською рівниною, перш ніж увійти в долину Саланга; перевал — близько 12 700 футів, хребти обабіч вищі. Використовуйте кисень, перетинайте лише в ясну погоду й залишайте собі можливість повернути, доки перевал не позаду. Далі вздовж дороги на північ долинами Доші й Кундуза. Смуга Кундуза з твердим покриттям лежить на висоті близько 1400 футів."
+      }
+    },
+    {
+      "from": "OAUZ",
+      "to": "XOA0008",
+      "via": [{ "name": { "en": "Ai-Khanoum", "uk": "Ай-Ханум" }, "lat": 37.1667, "lon": 69.4083 }],
+      "briefing": {
+        "en": "**Plate 13 — The Greek city on the Oxus.** The last plate is the most astonishing. Where the Kokcha river meets the Amu Darya, the Oxus of the ancients, lie the ruins of Ai-Khanoum, a Greek city founded around 300 BC by the successors of Alexander, with a theatre, a gymnasium and Greek inscriptions thousands of kilometres from Greece. French archaeologists excavated it from 1964 to 1978. Then the atlas ends where the colours of ancient art began: up the Kokcha valley to Feyzabad in Badakhshan, whose mountains have yielded lapis lazuli for some six thousand years. Mariam closes the camera case. The atlas is complete.\n\n*Navigation:* head north-east from Kunduz over the plain to the Amu Darya. The river is the border — stay on the southern side. Find the triangular plateau at the Kokcha confluence and circle at 1,500 ft AGL, then follow the Kokcha valley east into rising mountains to Feyzabad. Cruise 6,500 ft in the valley. Feyzabad's paved runway lies in a narrow valley at about 3,800 ft; land into the valley wind.",
+        "uk": "**Таблиця 13 — Грецьке місто на Оксі.** Остання таблиця — найдивовижніша. Там, де річка Кокча впадає в Амудар'ю, античний Окс, лежать руїни Ай-Ханума — грецького міста, заснованого близько 300 року до н. е. наступниками Олександра, з театром, гімнасієм і грецькими написами за тисячі кілометрів від Греції. Французькі археологи розкопували його з 1964 до 1978 року. А далі атлас закінчується там, звідки почалися барви давнього мистецтва: вгору долиною Кокчі до Файзабада в Бадахшані, чиї гори дають лазурит уже близько шести тисяч років. Марʼям закриває кофр із камерою. Атлас завершено.\n\n*Навігація:* з Кундуза беріть на північний схід над рівниною до Амудар'ї. Ріка — кордон: тримайтеся південного берега. Знайдіть трикутне плато біля злиття з Кокчею й зробіть коло на 1500 футах над землею, далі долиною Кокчі на схід між горами, що дедалі вищають, до Файзабада. Крейсерська 6500 футів у долині. Смуга Файзабада з твердим покриттям лежить у вузькій долині на висоті близько 3800 футів; сідайте проти долинного вітру."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tillya_Tepe",
+    "https://en.wikipedia.org/wiki/Ai-Khanoum",
+    "https://en.wikipedia.org/wiki/Band-e_Amir_National_Park",
+    "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan",
+    "https://en.wikipedia.org/wiki/Begram_Ivories"
+  ]
+}

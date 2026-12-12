@@ -1,0 +1,177 @@
+{
+  "id": "world-vfr-kh",
+  "countries": ["KH", "LA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Cambodia: Water and Stone, a Film from the Air",
+    "uk": "Камбоджа: «Вода і камінь», фільм із повітря"
+  },
+  "summary": {
+    "en": "A small documentary crew hires a pilot to film the Khmer story of water and stone from above. Seven legs from the temple of Vat Phou on the Mekong to the crater lakes of Ratanakiri, the forgotten capital of Koh Ker, Angkor, the Tonle Sap and the islands of the Gulf of Thailand.",
+    "uk": "Невелика знімальна група наймає пілота, щоб зняти згори кхмерську історію води й каменю. Сім етапів від храму Ват Пху на Меконгу до кратерних озер Ратанакірі, забутої столиці Кох Кер, Ангкора, озера Тонлесап і островів Сіамської затоки."
+  },
+  "story": {
+    "en": "Sophea Chan has made films about rice, about fishermen and about the old dancers of the royal ballet, but never one from the air. Her new project is called *Water and Stone*: the story of how the Khmer kings built an empire by mastering the monsoon, with reservoirs, canals and temple-mountains, and how the same rivers still rule life in Cambodia today. A camera on the ground can show a wall; only an aircraft can show the whole design.\n\nSo the crew is three people and one high-wing aircraft with a door that can be taken off: Sophea directs, her sound man Dara holds the camera on a harness, and the pilot, a quiet former crop-sprayer named Vuthy, flies the slow, steady lines a long lens needs. The shooting script has seven scenes.\n\nThey begin upstream, in southern Laos, at Vat Phou, a Khmer sanctuary older than Angkor, set on a mountain above the Mekong. Then the red earth and crater lakes of Ratanakiri, the meeting of rivers at Stung Treng, and the jungle-covered capital of Koh Ker, which ruled the empire for a few decades in the 10th century. The great scene is Angkor itself, with its moats and the vast West Baray, followed by the Tonle Sap, the lake that changes size with every season. The film ends by the sea, over the old French hill station of Bokor, the crab market town of Kep and the white beaches of Koh Rong.\n\nEach briefing is a page of the shooting script. Fly early in the morning, when the light is soft and the air is calm; by noon the heat haze and the build-ups of the wet season will spoil both the pictures and the ride.",
+    "uk": "Сопхеа Чан знімала фільми про рис, про рибалок і про старих танцівниць королівського балету, але жодного — з повітря. Її новий проєкт зветься «Вода і камінь»: це історія про те, як кхмерські королі збудували імперію, приборкавши мусон водосховищами, каналами й храмами-горами, і про те, як ті самі річки й досі правлять життям Камбоджі. Камера на землі покаже стіну; лише літак покаже весь задум.\n\nТож група — це троє людей і один високоплан із дверцятами, які можна зняти: Сопхеа режисерує, її звукорежисер Дара тримає камеру на страховці, а пілот, мовчазний колишній агропілот Вутхі, веде ті повільні й рівні лінії, яких потребує довгофокусний об'єктив. У режисерському сценарії сім сцен.\n\nПочинають вони вгорі за течією, на півдні Лаосу, у Ват Пху — кхмерському святилищі, старшому за Ангкор, що стоїть на горі над Меконгом. Далі червона земля й кратерні озера Ратанакірі, злиття річок біля Стунгтраенга і вкрита джунглями столиця Кох Кер, що кілька десятиліть X століття правила імперією. Головна сцена — сам Ангкор із ровами й величезним Західним Бараєм, а за ним Тонлесап, озеро, яке щосезону змінює свої розміри. Фільм закінчується біля моря: над старою французькою гірською станцією Бокор, крабовим містечком Кеп і білими пляжами Кох Ронга.\n\nКожен брифінг — сторінка сценарію. Літайте рано-вранці, поки світло м'яке, а повітря спокійне: до полудня спекотне марево й купчасті хмари сезону дощів зіпсують і кадр, і політ."
+  },
+  "legs": [
+    {
+      "from": "VLPS",
+      "to": "XVD0004",
+      "via": [
+        {
+          "name": {
+            "en": "Vat Phou",
+            "uk": "Ват Пху"
+          },
+          "lat": 14.8489,
+          "lon": 105.8157,
+          "q": "Q579860"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The source.** Sophea wants the film to begin where the Khmer world began to look at its rivers. Vat Phou, south of Pakse, is a sanctuary built on the slope of a mountain whose summit has a natural stone that the ancients saw as a linga; a spring from the cliff once ran down through the temple to the Mekong. The site, with its long processional way and old reservoirs, is a UNESCO World Heritage Site, and its oldest parts were built before Angkor.\n\nVuthy flies two slow passes along the axis from the river to the mountain, and Dara films the whole line in one shot. Then south-east, away from the Mekong, over endless forest to Cambodia's far north-east and the red-earth town of Banlung.\n\n*Navigation:* depart Pakse to the south, follow the Mekong past Champasak and pass Vat Phou on the western slope at 2,500 ft without overflying the sanctuary. Then head south-east over the forest and the Sekong river into Cambodia, cruising 3,500 ft. Ratanakiri has an unpaved runway west of Banlung; check the surface after rain.",
+        "uk": "**Сцена 1 — Джерело.** Сопхеа хоче, щоб фільм починався там, де кхмерський світ уперше вдивився у свої річки. Ват Пху на південь від Паксе — святилище на схилі гори, на вершині якої є природний камінь, що його давні люди вважали лінгамом; джерело зі скелі колись стікало крізь храм до Меконгу. Комплекс із довгою процесійною дорогою та старими водоймами внесено до Світової спадщини ЮНЕСКО, а найдавніші його частини збудовано ще до Ангкора.\n\nВутхі робить два повільні проходи вздовж осі від річки до гори, і Дара знімає всю лінію одним кадром. Потім на південний схід, геть від Меконгу, над безкраїм лісом до далекого північного сходу Камбоджі й міста червоної землі Банлунг.\n\n*Навігація:* з Паксе вилітайте на південь, ідіть уздовж Меконгу повз Тямпасак і проходьте Ват Пху на західному схилі на 2500 футах, не пролітаючи над самим святилищем. Далі на південний схід над лісом і річкою Секонг у Камбоджу, крейсерська висота 3500 футів. У Ратанакірі ґрунтова смуга на захід від Банлунга; після дощу перевірте її стан."
+      }
+    },
+    {
+      "from": "XVD0004",
+      "to": "VDST",
+      "via": [
+        {
+          "name": {
+            "en": "Yeak Laom crater lake",
+            "uk": "Кратерне озеро Єак Лаом"
+          },
+          "lat": 13.73,
+          "lon": 107.015,
+          "q": "Q3055319"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The round lake.** At dawn the crew films Yeak Laom, an almost perfectly round lake in an old volcanic crater just east of Banlung, ringed by forest and sacred to the local highland peoples. From a thousand feet the water is a dark eye in the green, and Sophea gets her opening image of water held by the land.\n\nThen west to Stung Treng, where the Sekong, carrying the waters of the Sesan and the Srepok, flows into the Mekong. Here the great river spreads into channels, islands and flooded forest, and somewhere in the deep pools upstream live a few of the last Irrawaddy dolphins of the Mekong.\n\n*Navigation:* take off and circle the crater lake east of the town at 2,500 ft, then fly west over plantations and forest along the Sesan valley, cruising 3,000 ft. Look for the bridge over the Sekong and the confluence with the Mekong at Stung Treng. The airfield lies just south-east of the town; expect a short paved runway and no services.",
+        "uk": "**Сцена 2 — Кругле озеро.** На світанку група знімає Єак Лаом — майже ідеально кругле озеро в давньому вулканічному кратері трохи на схід від Банлунга, оточене лісом і священне для місцевих гірських народів. З тисячі футів вода — темне око серед зелені, і Сопхеа отримує свій перший кадр: вода, яку тримає земля.\n\nДалі на захід, до Стунгтраенга, де Секонг, що несе води Сесану та Срепоку, впадає в Меконг. Тут велика річка розтікається протоками, островами й затопленим лісом, а десь у глибоких вирах вище за течією живуть кілька з останніх іраваддійських дельфінів Меконгу.\n\n*Навігація:* після зльоту опишіть коло над кратерним озером на схід від міста на 2500 футах, тоді летіть на захід над плантаціями й лісом уздовж долини Сесану, крейсерська висота 3000 футів. Шукайте міст через Секонг і злиття з Меконгом біля Стунгтраенга. Аеродром — одразу на південний схід від міста; коротка бетонна смуга без жодного обслуговування."
+      }
+    },
+    {
+      "from": "VDST",
+      "to": "XVD0005",
+      "via": [
+        {
+          "name": {
+            "en": "Koh Ker",
+            "uk": "Кох Кер"
+          },
+          "lat": 13.7499,
+          "lon": 104.5473
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The lost capital and the holy mountain.** A long leg over the empty north. Koh Ker was the capital of the Khmer Empire for a short time in the first half of the 10th century, under King Jayavarman IV; its seven-tiered pyramid, Prasat Thom, still rises above the forest like a hill that someone has cut into steps. Sophea wants it small and lonely in the frame, the jungle all around.\n\nThen Phnom Kulen, the long sandstone plateau north-east of Angkor. According to an inscription, in 802 King Jayavarman II was proclaimed universal monarch on this mountain, the date usually given for the founding of the Khmer Empire. The rivers that rise on Kulen fed Angkor's reservoirs, and in their beds the Khmer carved hundreds of lingas so that the water would be sanctified before it reached the city.\n\n*Navigation:* fly west from Stung Treng over the northern plains and forest at 3,500 ft, find the step pyramid of Koh Ker, then continue south-west with the long Kulen plateau on your right. Siem Reap–Angkor International lies east of the town: call approach well before Kulen and follow their routing.",
+        "uk": "**Сцена 3 — Загублена столиця і свята гора.** Довгий етап над порожньою північчю. Кох Кер недовго був столицею Кхмерської імперії в першій половині X століття, за короля Джаявармана IV; його семиярусна піраміда Прасат Тхом і досі височіє над лісом, як пагорб, у якому хтось вирізав сходинки. Сопхеа хоче бачити її в кадрі маленькою й самотньою, з джунглями довкола.\n\nДалі Пном Кулен — довге пісковикове плато на північний схід від Ангкора. Згідно з написом, 802 року на цій горі короля Джаявармана II проголосили вселенським володарем — цю дату зазвичай вважають початком Кхмерської імперії. Річки, що беруть початок на Кулені, живили водосховища Ангкора, а в їхніх руслах кхмери вирізьбили сотні лінгамів, щоб вода освячувалася, перш ніж дійти до міста.\n\n*Навігація:* з Стунгтраенга летіть на захід над північними рівнинами й лісом на 3500 футах, знайдіть ступінчасту піраміду Кох Кера, тоді на південний захід, тримаючи довге плато Кулен праворуч. Міжнародний аеропорт Сієм Ріп — Ангкор лежить на схід від міста: виходьте на зв'язок із підходом ще до Кулена й дотримуйтеся їхніх вказівок."
+      }
+    },
+    {
+      "from": "XVD0005",
+      "to": "VDBG",
+      "via": [
+        {
+          "name": {
+            "en": "Angkor",
+            "uk": "Ангкор"
+          },
+          "lat": 13.4333,
+          "lon": 103.8333,
+          "q": "Q163607"
+        },
+        {
+          "name": {
+            "en": "West Baray",
+            "uk": "Західний Барай"
+          },
+          "lat": 13.4342,
+          "lon": 103.8006,
+          "q": "Q1074982"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The city of water.** The heart of the film. From the air Angkor Wat, built in the first half of the 12th century under King Suryavarman II, is not only a temple but a square of water: a moat almost two hundred metres wide frames the towers like the ocean around the mountain of the gods. North of it lies the walled city of Angkor Thom with the Bayon at its centre, and west of both the West Baray, a rectangular reservoir about eight kilometres long, dug in the 11th century and still holding water today.\n\nVuthy flies the long side of the baray while Dara films the reflection of the clouds, and Sophea finally says the word she has been saving: *\"Cut.\"* Then west over rice fields to Battambang on the Sangkae river.\n\n*Navigation:* the airspace over the Angkor temples is restricted to low flying; pass them to the south at no less than 2,500 ft as cleared by Siem Reap approach, then follow the southern bank of the West Baray westward. Continue west over the plains at 2,500 ft to Battambang; the airport lies just south-east of the city.",
+        "uk": "**Сцена 4 — Місто води.** Серце фільму. З повітря Ангкор-Ват, збудований у першій половині XII століття за короля Сурьявармана II, — не лише храм, а й квадрат води: рів завширшки майже двісті метрів обрамлює вежі, як океан — гору богів. На північ від нього лежить обнесене мурами місто Ангкор-Тхом із Байоном у центрі, а на захід від обох — Західний Барай, прямокутне водосховище завдовжки близько восьми кілометрів, викопане в XI столітті, у якому й досі стоїть вода.\n\nВутхі проходить уздовж довгого боку бараю, Дара знімає відображення хмар, і Сопхеа нарешті вимовляє слово, яке весь час тримала про запас: «Знято». Далі на захід над рисовими полями до Баттамбанга на річці Сангке.\n\n*Навігація:* низькі польоти над храмами Ангкора обмежено; обходьте їх із півдня не нижче 2500 футів за дозволом підходу Сієм Ріпа, тоді йдіть на захід уздовж південного берега Західного Бараю. Далі на захід над рівниною на 2500 футах до Баттамбанга; аеропорт — одразу на південний схід від міста."
+      }
+    },
+    {
+      "from": "VDBG",
+      "to": "VDPP",
+      "via": [
+        {
+          "name": {
+            "en": "Tonle Sap",
+            "uk": "Тонлесап"
+          },
+          "lat": 12.8833,
+          "lon": 104.0667,
+          "q": "Q199938"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The lake that breathes.** The Tonle Sap is the largest freshwater lake in Southeast Asia, and it changes with the seasons like nothing else. When the monsoon swells the Mekong, the Tonle Sap river reverses its flow and pushes water back into the lake, which grows to several times its dry-season size and floods the forest around it. In the dry season the river turns again and drains it towards Phnom Penh. The fish of that flood feed the country.\n\nSophea wants the floating villages: houses on rafts and stilts, schools and temples on the water, boats instead of bicycles. Then the crew follows the Tonle Sap river down to where it meets the Mekong in front of the royal palace of Phnom Penh.\n\n*Navigation:* fly south-east from Battambang across the flooded plain to the open lake at 2,000 ft, keep the lake on your left, then follow the Tonle Sap river south-east past Kampong Chhnang to Phnom Penh, cruising 2,500 ft. Phnom Penh International is a busy airport west of the city: contact approach early and expect to be held clear of the airliners.",
+        "uk": "**Сцена 5 — Озеро, що дихає.** Тонлесап — найбільше прісне озеро Південно-Східної Азії, і воно змінюється з порами року, як ніщо інше. Коли мусон наповнює Меконг, річка Тонлесап повертає течію назад і жене воду в озеро, яке розростається в кілька разів проти сухого сезону й затоплює ліс довкола. У сухий сезон річка знову розвертається й спускає озеро до Пномпеня. Риба цієї повені годує всю країну.\n\nСопхеа хоче зняти плавучі села: хати на плотах і палях, школи й храми на воді, човни замість велосипедів. Потім група йде вниз річкою Тонлесап туди, де вона зустрічається з Меконгом навпроти королівського палацу в Пномпені.\n\n*Навігація:* з Баттамбанга летіть на південний схід над заплавною рівниною до відкритого озера на 2000 футах, озеро тримайте ліворуч, тоді вздовж річки Тонлесап на південний схід повз Кампонгчнанг до Пномпеня, крейсерська висота 2500 футів. Міжнародний аеропорт Пномпеня — жвавий, на захід від міста: виходьте на зв'язок із підходом заздалегідь і будьте готові чекати осторонь лайнерів."
+      }
+    },
+    {
+      "from": "VDPP",
+      "to": "VDSV",
+      "via": [
+        {
+          "name": {
+            "en": "Kep National Park",
+            "uk": "Національний парк Кеп"
+          },
+          "lat": 10.5061,
+          "lon": 104.308,
+          "q": "Q4930309"
+        },
+        {
+          "name": {
+            "en": "Bokor (Preah Monivong National Park)",
+            "uk": "Бокор (національний парк Преах Монівонг)"
+          },
+          "lat": 10.862,
+          "lon": 104.0322,
+          "q": "Q4930319"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The hill above the sea.** South from the capital over the flat palm-dotted rice land to the coast. Kep, on its small green headland, was laid out as a seaside resort in the early 20th century, and is still known for the crab market where the catch is cooked on the beach with green Kampot pepper. Sophea films the fishing boats coming in, then asks Vuthy for the scene she has been dreaming of since the beginning.\n\nThe Bokor plateau rises a thousand metres straight out of the sea west of Kampot. In the 1920s the French built a hill station on its summit, with a hotel, a church and villas, to escape the heat of the plains; for decades the buildings stood empty in the clouds. From the air the plateau's edge is a wall of forest above the water.\n\n*Navigation:* fly south from Phnom Penh at 2,500 ft to the coast at Kep, then west along the shore past Kampot. Keep clear of the Bokor plateau, which rises to over 3,500 ft and is often in cloud: pass it on the seaward side at 2,500 ft or climb well above. Continue west along the coast to Sihanoukville; the airport lies east of the town near the shore.",
+        "uk": "**Сцена 6 — Гора над морем.** З столиці на південь, над рівною рисовою землею з поодинокими пальмами, до узбережжя. Кеп на невеликому зеленому мисі заклали як морський курорт на початку XX століття, і він досі славиться крабовим ринком, де улов варять просто на березі із зеленим кампотським перцем. Сопхеа знімає рибальські човни, що повертаються з моря, а тоді просить Вутхі про сцену, про яку мріяла від самого початку.\n\nПлато Бокор здіймається на тисячу метрів просто з моря на захід від Кампота. У 1920-х французи збудували на його вершині гірську станцію з готелем, церквою й віллами, щоб тікати від спеки рівнин; десятиліттями ці будівлі стояли порожні в хмарах. З повітря край плато — стіна лісу над водою.\n\n*Навігація:* з Пномпеня летіть на південь на 2500 футах до узбережжя біля Кепа, тоді на захід уздовж берега повз Кампот. Тримайтеся осторонь плато Бокор, яке здіймається понад 3500 футів і часто сховане в хмарах: обходьте його з боку моря на 2500 футах або наберіть висоту із запасом. Далі на захід уздовж узбережжя до Сіануквіля; аеропорт — на схід від міста, біля берега."
+      }
+    },
+    {
+      "from": "VDSV",
+      "to": "XVD0006",
+      "via": [
+        {
+          "name": {
+            "en": "Koh Rong",
+            "uk": "Кох Ронг"
+          },
+          "lat": 10.7,
+          "lon": 103.2333,
+          "q": "Q1639699"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The last light.** The final scene is shot at sunset. Off Sihanoukville lie Koh Rong and its smaller sister Koh Rong Samloem, forested islands with long white beaches and water that glows at night with plankton. Sophea wants the opposite of the opening: not water held by the land, but land held by the water.\n\nVuthy flies a long, slow curve around the island while the sun sinks into the Gulf of Thailand, then turns north to land at Dara Sakor, on the edge of the Botum Sakor forest. That evening, on the tailgate of the van, the crew watches the first rough cut on a laptop: a mountain on the Mekong, a round lake, a buried capital, the moats of Angkor, a lake that breathes and a ring of islands. *Water and Stone* is in the can.\n\n*Navigation:* depart Sihanoukville to the west, cross the strait to Koh Rong at 1,500 ft and follow its western beaches north, staying offshore. Then head north-north-east over the water to the coast and Dara Sakor. The runway is long and paved, but the airport is quiet: check for wildlife on the runway at dusk.",
+        "uk": "**Сцена 7 — Останнє світло.** Фінальну сцену знімають на заході сонця. Біля Сіануквіля лежать Кох Ронг і його менший брат Кох Ронг Самлоем — лісисті острови з довгими білими пляжами й водою, що вночі світиться від планктону. Сопхеа хоче протилежного до початку: не воду, яку тримає земля, а землю, яку тримає вода.\n\nВутхі веде довгу й повільну дугу довкола острова, поки сонце сідає в Сіамську затоку, а тоді повертає на північ, на посадку в Дара Сакор на краю лісу Ботум Сакор. Того вечора на задньому борту фургона група дивиться на ноутбуці перший чорновий монтаж: гора над Меконгом, кругле озеро, похована столиця, рови Ангкора, озеро, що дихає, і перстень островів. «Вода і камінь» відзнято.\n\n*Навігація:* з Сіануквіля вилітайте на захід, перетніть протоку до Кох Ронга на 1500 футах і йдіть на північ уздовж його західних пляжів, тримаючись над морем. Далі на північ-північний схід над водою до узбережжя й Дара Сакора. Смуга довга й бетонна, але аеропорт тихий: у сутінках перевірте, чи немає на смузі тварин."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Koh_Ker",
+    "https://en.wikipedia.org/wiki/Phnom_Kulen",
+    "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+    "https://en.wikipedia.org/wiki/Bokor_Hill_Station"
+  ]
+}

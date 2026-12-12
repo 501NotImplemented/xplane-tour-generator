@@ -1,0 +1,176 @@
+{
+  "id": "world-vfr-mm",
+  "countries": ["MM"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Myanmar: A Painter's Sketchbook of the Golden Land",
+    "uk": "Мʼянма: Альбом художниці із Золотої землі"
+  },
+  "summary": {
+    "en": "A watercolour painter who has always painted Myanmar from the ground decides to see it from the air, filling one sketchbook page per flight. Ten legs from the karst of Hpa-An and the Golden Rock up the Ayeyarwady to Bagan and Mandalay, and over the Shan hills to Inle Lake.",
+    "uk": "Художниця-акварелістка, яка завжди малювала Мʼянму із землі, вирішує побачити її з повітря й заповнювати по сторінці альбому за кожен політ. Десять етапів від карсту Хпа-Ана й Золотої скелі вгору Іраваді до Багана й Мандалая і через Шанські пагорби до озера Інле."
+  },
+  "story": {
+    "en": "Thiri has painted the same country all her life. As a girl she sat on the steps of pagodas with a box of cheap watercolours; as a grown woman she sells her paintings of temples, rivers and markets to visitors from all over the world. Every one of them is painted from the ground, at eye level, and lately she feels she has said everything she can say from there.\n\nHer cousin runs a small flying school and has a proposal: a high-wing two-seater, a fortnight of good dry-season weather, and Thiri in the right seat with her sketchbook on her knees. He will fly; she will paint the Golden Land from above. The rules are simple: one flight, one page, and nothing may be added later at home.\n\nThey plan the route along the backbone of the country, the Ayeyarwady, which the British once called the Irrawaddy and which has carried boats, rice and pilgrims for two thousand years. They start in the south-east among the limestone towers of Hpa-An, salute the balancing Golden Rock and the great gold stupa of Yangon, cross the delta to the parasol makers of Pathein, and follow the river north past the old Pyu city near Pyay, the oil wells of the dry zone and the temple plain of Bagan to Mandalay, the last royal capital. From there they climb into the cool Shan hills, to the lake where fishermen row with their legs.\n\nThe sketchbook has ten pages. Fly the legs in order and watch them fill: with gold, with brown river water, with the green of the hills, and with all the colours Thiri never knew her country had.",
+    "uk": "Тірі все життя малює ту саму країну. Дівчинкою вона сиділа на сходах пагод із коробкою дешевих акварелей; дорослою продає свої картини з храмами, ріками й базарами гостям з усього світу. Кожна з них намальована з землі, на рівні очей, і останнім часом Тірі відчуває, що звідти вже сказала все, що могла.\n\nЇї двоюрідний брат тримає невелику льотну школу й має пропозицію: двомісний високоплан, два тижні гарної погоди сухого сезону й Тірі на правому сидінні з альбомом на колінах. Він летітиме, вона малюватиме Золоту землю згори. Правила прості: один політ — одна сторінка, і нічого не можна домальовувати вдома.\n\nВони прокладають маршрут уздовж хребта країни — Іраваді, яка дві тисячі років носить човни, рис і прочан. Стартують на південному сході серед вапнякових веж Хпа-Ана, вітають Золоту скелю, що тримає рівновагу на краю урвища, і велику золоту ступу Янгона, перетинають дельту до майстрів парасольок у Патейні й ідуть рікою на північ — повз давнє місто пʼю біля П'ї, нафтові свердловини сухої зони й храмову рівнину Багана — до Мандалая, останньої королівської столиці. Звідти вони підіймаються в прохолодні Шанські пагорби, до озера, де рибалки веслують ногами.\n\nВ альбомі десять сторінок. Пролетіть етапи по черзі й дивіться, як вони заповнюються: золотом, бурою річковою водою, зеленню пагорбів — і всіма кольорами, про які Тірі навіть не здогадувалася."
+  },
+  "legs": [
+    {
+      "from": "VYPA",
+      "to": "VYYY",
+      "via": [
+        {
+          "name": { "en": "Mount Zwegabin", "uk": "Гора Звеґабін" },
+          "lat": 16.8243,
+          "lon": 97.6684,
+          "q": "Q27701173"
+        },
+        {
+          "name": { "en": "Golden Rock (Kyaiktiyo)", "uk": "Золота скеля (Чайтіо)" },
+          "lat": 17.4817,
+          "lon": 97.0983
+        }
+      ],
+      "briefing": {
+        "en": "**Page 1 — Gold on the edge.** Thiri's first page begins with grey and green: the limestone peak of Zwegabin rising straight out of the rice fields beside Hpa-An, with a small white monastery on its summit. Her cousin circles it once while she finds her first colours.\n\nThen north-west into the hills to the most famous balancing act in Asia: Kyaiktiyo, the Golden Rock, a gilded boulder that seems to hang over the edge of a cliff, crowned by a small pagoda. Pilgrims climb to it all night to see it at sunrise. Thiri paints it from above for the first time in her life and laughs at how small it looks.\n\n*Navigation:* circle Zwegabin just south of Hpa-An at 2,500 ft, then fly north-west across the Salween and Sittaung plains to the hills of Kyaiktiyo — pass beside the ridge at 4,500 ft, as it rises above 3,500 ft. Descend west over the delta to Yangon, talking to approach early; Yangon International is a busy airport north of the city.",
+        "uk": "**Сторінка 1 — Золото на краю.** Перша сторінка Тірі починається із сірого й зеленого: вапнякова вершина Звеґабін здіймається просто з рисових полів біля Хпа-Ана, а на її маківці біліє невеликий монастир. Брат робить над нею одне коло, поки Тірі шукає перші фарби.\n\nДалі на північний захід, у пагорби, до найвідомішого еквілібру Азії: Чайтіо, Золотої скелі — визолоченого валуна, що ніби зависає над краєм урвища й увінчаний маленькою пагодою. Прочани йдуть до нього цілу ніч, щоб побачити на світанку. Тірі вперше в житті малює його згори й сміється, який він маленький.\n\n*Навігація:* опишіть коло над Звеґабіном на південь від Хпа-Ана на 2500 футах, далі на північний захід через рівнини Салуїна й Ситтаунгу до пагорбів Чайтіо — пройдіть поруч із хребтом на 4500 футах, бо він вищий за 3500 футів. Знижуйтеся на захід над дельтою до Янгона, вийшовши на звʼязок із підходом завчасно; міжнародний аеропорт Янгона — жвавий, на північ від міста."
+      }
+    },
+    {
+      "from": "VYYY",
+      "to": "VYPN",
+      "via": [
+        {
+          "name": { "en": "Shwedagon Pagoda", "uk": "Пагода Шведагон" },
+          "lat": 16.7983,
+          "lon": 96.1497
+        }
+      ],
+      "briefing": {
+        "en": "**Page 2 — The golden bell.** No painter in Myanmar can avoid Shwedagon, and Thiri does not try. The great stupa, covered in gold and nearly a hundred metres tall, crowns a hill in the middle of Yangon and has been the country's most sacred pagoda for centuries. At the end of his voyage of 1889 Rudyard Kipling saw it from the river and called it a golden mystery. Thiri paints it as a single bright bell on a green hill.\n\nThen west across the delta, a flat world of rice fields, creeks and villages on stilts, to Pathein, a river port famous for its hand-made, hand-painted parasols.\n\n*Navigation:* depart Yangon to the south with approach control, pass beside the Shwedagon at 1,500 ft above the city, then turn west across the Yangon river and the delta. Cruise 2,000 ft; the land is flat and the rivers all look alike, so keep a careful heading. Pathein airfield lies on the eastern side of the town, near the Pathein river.",
+        "uk": "**Сторінка 2 — Золотий дзвін.** Жоден художник у Мʼянмі не може оминути Шведагон, і Тірі навіть не намагається. Велика ступа, вкрита золотом і заввишки майже сто метрів, вінчає пагорб посеред Янгона й століттями є найсвятішою пагодою країни. Наприкінці своєї подорожі 1889 року Редьярд Кіплінг побачив її з ріки й назвав золотою таємницею. Тірі малює її як один яскравий дзвін на зеленому пагорбі.\n\nДалі на захід через дельту — плаский світ рисових полів, проток і сіл на палях — до Патейна, річкового порту, славетного парасольками ручної роботи й ручного розпису.\n\n*Навігація:* вилітайте з Янгона на південь під керуванням підходу, пройдіть поруч зі Шведагоном на 1500 футах над містом, потім поверніть на захід через ріку Янгон і дельту. Крейсерська висота 2000 футів; земля пласка, а ріки однакові, тож тримайте курс уважно. Аеродром Патейна — на східному боці міста, біля ріки Патейн."
+      }
+    },
+    {
+      "from": "VYPN",
+      "to": "VYPY",
+      "via": [
+        {
+          "name": { "en": "Myanaung on the Ayeyarwady", "uk": "Мьянаунг на Іраваді" },
+          "lat": 18.28,
+          "lon": 95.32
+        },
+        { "name": { "en": "Sri Ksetra", "uk": "Шрі-Кшетра" }, "lat": 18.8, "lon": 95.3 }
+      ],
+      "briefing": {
+        "en": "**Page 3 — The river and the Pyu.** North of the delta the Ayeyarwady becomes one river again, wide and brown, with sandbanks and long wooden boats. Thiri paints it as a single ribbon from the bottom of the page to the top, and it is the only time on the trip that her cousin asks for the page to keep.\n\nNear Pyay lie the ruins of Sri Ksetra, one of the cities of the Pyu, who built walled towns along the river long before Bagan. In 2014 Sri Ksetra and two other Pyu cities became Myanmar's first UNESCO World Heritage Site. From the air its great brick stupas stand among fields inside the faint line of the old walls.\n\n*Navigation:* fly north-north-east from Pathein across the delta to the Ayeyarwady and follow the river upstream past Myanaung. Cruise 2,500 ft, with the low Bago Yoma hills to the east. South-east of Pyay, look for the old city walls and stupas of Sri Ksetra, then land at Pyay airfield east of the town.",
+        "uk": "**Сторінка 3 — Ріка і пʼю.** На північ від дельти Іраваді знову стає однією рікою — широкою, бурою, з піщаними мілинами й довгими деревʼяними човнами. Тірі малює її єдиною стрічкою від низу сторінки до верху, і це єдиний раз за подорож, коли брат просить залишити сторінку собі.\n\nБіля П'ї лежать руїни Шрі-Кшетри — одного з міст народу пʼю, який будував обнесені мурами міста вздовж ріки задовго до Багана. 2014 року Шрі-Кшетра й ще два міста пʼю стали першою памʼяткою Світової спадщини ЮНЕСКО в Мʼянмі. Згори її великі цегляні ступи стоять серед полів у ледь помітному контурі давніх мурів.\n\n*Навігація:* на північ-північний схід від Патейна через дельту до Іраваді, далі вгору рікою повз Мьянаунг. Крейсерська висота 2500 футів, низькі пагорби Пегу-Йома на сході. На південний схід від П'ї шукайте давні мури й ступи Шрі-Кшетри, потім сідайте на аеродромі П'ї на схід від міста."
+      }
+    },
+    {
+      "from": "VYPY",
+      "to": "VY02",
+      "via": [
+        {
+          "name": { "en": "Thayet on the Ayeyarwady", "uk": "Таєт на Іраваді" },
+          "lat": 19.32,
+          "lon": 95.18
+        }
+      ],
+      "briefing": {
+        "en": "**Page 4 — Into the dry zone.** North of Pyay the green fades. The hills of the Rakhine Yoma to the west catch the monsoon rain, and the middle of the country becomes the dry zone: palm trees, sesame and peanut fields, red earth and dust. Thiri runs out of green paint for the first time and starts mixing ochres.\n\nThe river keeps them company all the way, past Thayet on its west bank, to Magway, where a gilded pagoda stands on a hill above the water and the town looks across the river to Minbu.\n\n*Navigation:* follow the Ayeyarwady north from Pyay, staying over or beside the river, past Thayet. Cruise 3,000 ft; afternoon thermals over the dry zone can make the ride bumpy, so fly early. New Magway airport lies east of the river and the town; watch for dust haze reducing visibility in the dry season.",
+        "uk": "**Сторінка 4 — У суху зону.** На північ від П'ї зелень блідне. Пагорби Ракхайн-Йоми на заході перехоплюють мусонні дощі, і середина країни стає сухою зоною: пальми, кунжут і арахіс, червона земля й пил. Тірі вперше закінчується зелена фарба, і вона починає змішувати вохру.\n\nРіка супроводжує їх усю дорогу — повз Таєт на західному березі — аж до Магуе, де над водою на пагорбі стоїть визолочена пагода, а місто дивиться через ріку на Мінбу.\n\n*Навігація:* ідіть Іраваді на північ від П'ї, тримаючись над рікою або поряд, повз Таєт. Крейсерська висота 3000 футів; пообідні термики над сухою зоною можуть трясти, тож летіть зранку. Аеропорт Нью-Магуе — на схід від ріки й міста; у сухий сезон пилова імла може погіршувати видимість."
+      }
+    },
+    {
+      "from": "VY02",
+      "to": "VYBG",
+      "via": [{ "airport": "VYLY", "action": "low-pass", "lat": 20.9833, "lon": 94.8167 }],
+      "briefing": {
+        "en": "**Page 5 — Oil and temples.** Upriver from Magway lies one of the oldest oil fields in Asia. Around Yenangyaung, whose name means \"stream of smelly water\", local families dug oil wells by hand for generations before modern drilling came in the late nineteenth century. Thiri paints the old wooden derricks and nodding pumps as tiny black crosses on the red earth.\n\nAfter a low pass at Lanywa, beside the river oil fields, the plain of Bagan opens ahead: more than two thousand temples and stupas built between the eleventh and thirteenth centuries, when Bagan was the capital of the first kingdom to unite the land. In 2019 it became a World Heritage Site. Thiri needs a second page and is not allowed one.\n\n*Navigation:* follow the Ayeyarwady north from Magway past Yenangyaung, make a low pass at Lanywa, then continue up the river. Cruise 3,000 ft and stay at least 1,500 ft above the temples. Bagan Nyaung U airport lies east of Old Bagan; hot-air balloons may be flying in the early morning.",
+        "uk": "**Сторінка 5 — Нафта й храми.** Вище за течією від Магуе лежить одне з найстаріших нафтових родовищ Азії. Довкола Єнанджауна, чия назва означає «потік смердючої води», місцеві родини поколіннями копали нафтові колодязі вручну, поки наприкінці XIX століття не прийшло сучасне буріння. Тірі малює старі деревʼяні вишки й хитні насоси крихітними чорними хрестиками на червоній землі.\n\nПісля прольоту над Ланьва, біля річкових нафтопромислів, попереду відкривається рівнина Багана: понад дві тисячі храмів і ступ, зведених між XI і XIII століттями, коли Баган був столицею першого царства, що обʼєднало край. 2019 року він став памʼяткою Світової спадщини. Тірі потрібна друга сторінка — але її не дозволено.\n\n*Навігація:* ідіть Іраваді на північ від Магуе повз Єнанджаун, пройдіть на малій висоті над Ланьва й далі вгору рікою. Крейсерська висота 3000 футів, над храмами не нижче 1500 футів. Аеропорт Баган-Ньяунг-У — на схід від Старого Багана; рано-вранці в повітрі можуть бути повітряні кулі."
+      }
+    },
+    {
+      "from": "VYBG",
+      "to": "VYST",
+      "via": [
+        {
+          "name": { "en": "Mount Popa", "uk": "Гора Попа" },
+          "lat": 20.9203,
+          "lon": 95.2539,
+          "q": "Q1150764"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 6 — The home of the spirits.** South-east of Bagan an extinct volcano rises alone from the plain: Mount Popa. On a steep volcanic plug beside it perches the monastery of Taung Kalat, reached by hundreds of steps and guarded by monkeys. For centuries Popa has been the home of the nats, the spirits honoured alongside Buddhism, and pilgrims bring them gifts every festival season.\n\nThiri paints the plug as a white crown on a dark green hill. Beyond it, over the dry plain, lies Meiktila with its long lake, and the airfield of Shante south of the town.\n\n*Navigation:* climb out of Bagan to the south-east and fly towards Mount Popa, the only high ground for miles. Pass beside it at 5,500 ft and keep clear of the summit, which rises to about 5,000 ft. Continue east over the dry plain to Meiktila lake and land at Shante, a long military runway south of the town.",
+        "uk": "**Сторінка 6 — Дім духів.** На південний схід від Багана з рівнини самотньо здіймається згаслий вулкан — гора Попа. На крутому вулканічному останці поруч гніздиться монастир Таунг-Калат, до якого ведуть сотні сходинок і який стережуть мавпи. Століттями Попа є домом натів — духів, яких шанують поряд із буддизмом, і прочани щосезону свят несуть їм дари.\n\nТірі малює останець білою короною на темно-зеленому пагорбі. За ним, над сухою рівниною, лежить Мейктіла з довгим озером, а на південь від міста — аеродром Шанте.\n\n*Навігація:* після зльоту з Багана беріть на південний схід, на гору Попа — єдине високе місце на милі довкола. Пройдіть поруч на 5500 футах і тримайтеся осторонь вершини, що сягає близько 5000 футів. Далі на схід над сухою рівниною до озера Мейктіла й сідайте в Шанте — на довгій військовій смузі на південь від міста."
+      }
+    },
+    {
+      "from": "VYST",
+      "to": "VYMD",
+      "via": [{ "name": { "en": "Kyaukse", "uk": "Чаукше" }, "lat": 21.6, "lon": 96.13 }],
+      "briefing": {
+        "en": "**Page 7 — The old rice bowl.** North of Meiktila the plain turns green again, and Thiri reaches for her greens with relief. Kyaukse, at the foot of the Shan hills, was one of the irrigated rice granaries that fed the kings of Bagan; its canals and weirs are among the oldest in the country. Today the town is best known for its elephant dance festival, when teams dance inside huge paper elephants to the sound of drums.\n\nThiri paints a grid of glittering canals and one small paper elephant in the corner, against the rules, from memory.\n\n*Navigation:* fly north from Shante over farmland, with the Shan hills rising on your right. Pass Kyaukse at 2,500 ft, then continue north-west to Mandalay International. It is a large airport with airline traffic south of the city — contact approach early and expect a very long runway.",
+        "uk": "**Сторінка 7 — Давня рисова чаша.** На північ від Мейктіли рівнина знову зеленіє, і Тірі з полегшенням тягнеться по зелені фарби. Чаукше біля підніжжя Шанських пагорбів була однією зі зрошуваних рисових житниць, що годували царів Багана; її канали й греблі — серед найдавніших у країні. Сьогодні місто найбільше відоме святом танцю слонів, коли команди танцюють усередині величезних паперових слонів під гуркіт барабанів.\n\nТірі малює сітку блискучих каналів і, всупереч правилам, з памʼяті — маленького паперового слона в кутку.\n\n*Навігація:* на північ від Шанте над полями, Шанські пагорби здіймаються праворуч. Пройдіть Чаукше на 2500 футах, далі на північний захід до міжнародного аеропорту Мандалая. Це великий аеропорт з авіарейсами на південь від міста — виходьте на звʼязок із підходом завчасно й чекайте дуже довгої смуги."
+      }
+    },
+    {
+      "from": "VYMD",
+      "to": "VYAS",
+      "via": [
+        {
+          "name": { "en": "Ava Bridge", "uk": "Міст Ава" },
+          "lat": 21.8711,
+          "lon": 95.9925,
+          "q": "Q4827383"
+        },
+        {
+          "name": { "en": "Mandalay Palace", "uk": "Мандалайський палац" },
+          "lat": 21.9929,
+          "lon": 96.0959,
+          "q": "Q2655670"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 8 — The royal square.** Mandalay was founded in 1857 by King Mindon as the last royal capital of Myanmar, laid out around a perfect square palace enclosure with a moat and walls about two kilometres long on each side. From the air the square is unmistakable, a geometry lesson in the middle of the city. Thiri paints it with a ruler.\n\nOn the way they cross the Ayeyarwady at the Ava Bridge, built in the 1930s as the first bridge over the great river, and see the white pagodas of the Sagaing hills on the far bank. Then they climb east to Pyin Oo Lwin, a cool hill town of gardens and old brick houses.\n\n*Navigation:* fly north-west from Mandalay International to the Ava Bridge, then north-east over the city to the palace square, at 1,500 ft above the city at least. Climb east up the escarpment to Pyin Oo Lwin; the plateau lies about 3,500 ft high. Anisakan airfield is south of the town.",
+        "uk": "**Сторінка 8 — Королівський квадрат.** Мандалай заснував 1857 року цар Міндон як останню королівську столицю Мʼянми — довкола ідеально квадратної палацової огорожі з ровом і мурами завдовжки близько двох кілометрів кожен бік. Згори цей квадрат неможливо сплутати ні з чим — урок геометрії посеред міста. Тірі малює його під лінійку.\n\nДорогою вони перетинають Іраваді біля мосту Ава, збудованого в 1930-х як перший міст через велику ріку, і бачать білі пагоди пагорбів Сагайна на протилежному березі. Тоді підіймаються на схід до Пьїн-У-Львіна — прохолодного гірського містечка садів і старих цегляних будинків.\n\n*Навігація:* на північний захід від міжнародного аеропорту Мандалая до мосту Ава, далі на північний схід над містом до палацового квадрата, щонайменше на 1500 футах над містом. Набирайте висоту на схід над уступом до Пьїн-У-Львіна; плато лежить на висоті близько 3500 футів. Аеродром Анісакан — на південь від міста."
+      }
+    },
+    {
+      "from": "VYAS",
+      "to": "VYHH",
+      "via": [
+        {
+          "name": { "en": "Yeywa Dam", "uk": "Гребля Єйва" },
+          "lat": 21.674,
+          "lon": 96.4736,
+          "q": "Q3473470"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 9 — The Shan hills.** South of Pyin Oo Lwin the plateau is cut by deep river gorges. The Myitnge river has been dammed at Yeywa, and its long reservoir winds between the hills like a green snake. Beyond lie the rolling Shan hills: tea gardens, pine woods, red-earth fields and villages on ridges, a country of soft colours that Thiri has never painted before.\n\nShe uses the whole page for one valley in the morning mist and declares it the best page of the book. Her cousin, busy with the terrain, takes her word for it.\n\n*Navigation:* fly south from Anisakan along the edge of the plateau to the Yeywa reservoir, then continue south-south-east over the Shan hills to Heho. Cruise 6,500 ft — ridges rise above 5,000 ft. Heho lies on a high valley floor at about 3,900 ft; expect reduced aircraft performance and morning mist in the valleys.",
+        "uk": "**Сторінка 9 — Шанські пагорби.** На південь від Пьїн-У-Львіна плато розтинають глибокі річкові ущелини. Ріку Мьїтнге перегородили біля Єйви, і її довге водосховище звивається між пагорбами, наче зелена змія. Далі лежать хвилясті Шанські пагорби: чайні плантації, соснові ліси, поля червоної землі й села на гребенях — край мʼяких барв, яких Тірі ще ніколи не малювала.\n\nВона віддає всю сторінку одній долині в ранковому тумані й оголошує її найкращою в альбомі. Брат, зайнятий рельєфом, вірить на слово.\n\n*Навігація:* на південь від Анісакана вздовж краю плато до водосховища Єйва, далі на південь-південний схід над Шанськими пагорбами до Хехо. Крейсерська висота 6500 футів — хребти вищі за 5000 футів. Хехо лежить на дні високої долини, близько 3900 футів; зважайте на гірші характеристики літака й ранкові тумани в долинах."
+      }
+    },
+    {
+      "from": "VYHH",
+      "to": "VYTO",
+      "via": [{ "name": { "en": "Inle Lake", "uk": "Озеро Інле" }, "lat": 20.55, "lon": 96.92 }],
+      "briefing": {
+        "en": "**Page 10 — The lake of leg-rowers.** The last page belongs to Inle Lake, a long shallow lake in a high valley of the Shan hills. The Intha people live on it in villages of houses on stilts, grow tomatoes on floating gardens anchored with bamboo poles, and fish standing on the stern of their narrow boats, rowing with one leg wrapped around the oar so that both hands are free for the nets. Thiri has painted them a hundred times from the shore. From above they are tiny commas on silver water.\n\nThen down from the hills, south over the Sittaung valley to Taungoo, the town that gave its name to the dynasty which reunited the country in the sixteenth century. Thiri closes the sketchbook: ten pages, ten flights, nothing added at home.\n\n*Navigation:* fly south from Heho to the northern end of Inle Lake and follow it south at 5,500 ft, staying high over the villages. Beyond the lake head south-south-west over the hills, then descend into the Sittaung valley to Taungoo, a long runway north of the town.",
+        "uk": "**Сторінка 10 — Озеро тих, хто веслує ногами.** Остання сторінка належить озеру Інле — довгому мілкому озеру у високій долині Шанських пагорбів. Народ інта живе на ньому в селах із будинків на палях, вирощує помідори на плавучих городах, закріплених бамбуковими жердинами, і рибалить, стоячи на кормі вузьких човнів та веслуючи однією ногою, обвитою довкола весла, щоб обидві руки були вільні для сіток. Тірі сто разів малювала їх із берега. Згори вони — крихітні коми на срібній воді.\n\nДалі вниз із пагорбів, на південь над долиною Ситтаунгу до Таунгу — міста, що дало імʼя династії, яка в XVI столітті знову обʼєднала країну. Тірі закриває альбом: десять сторінок, десять польотів, нічого не домальовано вдома.\n\n*Навігація:* на південь від Хехо до північного краю озера Інле й уздовж нього на південь на 5500 футах, високо над селами. За озером беріть на південь-південний захід над пагорбами, потім знижуйтеся в долину Ситтаунгу до Таунгу — довгої смуги на північ від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pyu_city-states",
+    "https://en.wikipedia.org/wiki/Bagan",
+    "https://en.wikipedia.org/wiki/Mandalay_Palace",
+    "https://en.wikipedia.org/wiki/Yenangyaung",
+    "https://en.wikipedia.org/wiki/Toungoo_dynasty"
+  ]
+}

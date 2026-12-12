@@ -1,0 +1,178 @@
+{
+  "id": "world-vfr-cn",
+  "countries": ["CN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "China: In the Footsteps of the Plant Hunters of Yunnan",
+    "uk": "Китай: Слідами мисливців за рослинами Юньнані"
+  },
+  "summary": {
+    "en": "A botanist from Kunming flies the routes of the great plant hunters who explored Yunnan a century ago, to see how the mountain flora has changed since. Ten legs from the volcanoes of Tengchong past Dali, Lijiang and Shangri-La, over Lugu Lake and the Jinsha gorges to the karst of Guizhou and back to Kunming.",
+    "uk": "Ботанікиня з Куньміна пролітає маршрутами великих мисливців за рослинами, які століття тому досліджували Юньнань, щоб побачити, як відтоді змінилася гірська флора. Десять етапів від вулканів Тенчуна повз Далі, Ліцзян і Шангрі-Ла, над озером Лугу та ущелинами Цзіньші до карсту Гуйчжоу й назад до Куньміна."
+  },
+  "story": {
+    "en": "In the early twentieth century the mountains of north-western Yunnan were a promised land for botanists. Plant hunters from Europe and America walked for months along mule tracks to collect seeds of rhododendrons, primulas, camellias and magnolias that now grow in gardens all over the world. The Scotsman George Forrest spent almost three decades here from 1904 and died near Tengchong in 1932; the Austrian-American Joseph Rock lived for years in a Naxi village below the Jade Dragon Snow Mountain, writing and photographing for *National Geographic*.\n\nDr Wen Qing of the botanical institute in Kunming has spent her career with their pressed specimens: brittle sheets of paper with dried flowers, a place name and a date in faded ink. Her question is simple to ask and hard to answer: a century later, do these plants still grow where the plant hunters found them, or have they climbed higher up the mountains as the climate warms?\n\nTo answer it she needs to see whole mountainsides, not single flowers. Wen Qing is also a private pilot, and the institute agrees to an experiment: a high-wing four-seater with a camera, a box of copies of the old herbarium sheets, and a route that links the plant hunters' valleys from the air.\n\nThe flight begins by Forrest's grave in the volcanic country of Tengchong, follows the old Burma Road to Dali, climbs past Lijiang to the snow peaks and the Tibetan plateau at Shangri-La, crosses the deep gorges of the Jinsha, the upper Yangtze, and turns east into the karst hills of Guizhou before ending at home in Kunming, the city of eternal spring.\n\nEach leg is a sheet in her folder. Fly them in order, and look down at the mountains the plant hunters crossed on foot.",
+    "uk": "На початку XX століття гори північно-західної Юньнані були для ботаніків землею обітованою. Мисливці за рослинами з Європи й Америки місяцями йшли мулячими стежками, щоб зібрати насіння рододендронів, первоцвітів, камелій і магнолій, які тепер ростуть у садах по всьому світу. Шотландець Джордж Форрест провів тут майже три десятиліття, починаючи з 1904 року, і помер біля Тенчуна 1932 року; австрійсько-американський дослідник Джозеф Рок роками жив у селі народу насі під горою Нефритового дракона, пишучи й фотографуючи для *National Geographic*.\n\nДоктор Вень Цін із ботанічного інституту в Куньміні присвятила кареру їхнім гербарним зразкам: крихким аркушам паперу із засушеними квітами, назвою місця й датою вицвілим чорнилом. Її запитання просто поставити й важко розвʼязати: чи ростуть ці рослини через століття там, де їх знайшли мисливці, чи піднялися вище в гори, бо клімат теплішає?\n\nЩоб відповісти, їй треба бачити цілі гірські схили, а не окремі квіти. Вень Цін — ще й приватна пілотеса, і інститут погоджується на експеримент: чотиримісний високоплан із камерою, скринька копій старих гербарних аркушів і маршрут, що зʼєднує долини мисливців за рослинами з повітря.\n\nПереліт починається біля могили Форреста у вулканічному краї Тенчуна, іде старою Бірманською дорогою до Далі, підіймається повз Ліцзян до снігових вершин і Тибетського плато біля Шангрі-Ла, перетинає глибокі ущелини Цзіньші — верхньої Янцзи — і повертає на схід у карстові пагорби Гуйчжоу, а закінчується вдома, у Куньміні, місті вічної весни.\n\nКожен етап — аркуш у її теці. Пролетіть їх по черзі й подивіться згори на гори, які мисливці за рослинами перетинали пішки."
+  },
+  "legs": [
+    {
+      "from": "ZPMS",
+      "to": "ZPBS",
+      "via": [{ "airport": "XZ0038", "action": "low-pass", "lat": 24.9377, "lon": 98.4857 }],
+      "briefing": {
+        "en": "**Sheet 1 — The grave in Tengchong.** Wen Qing's first sheet is a rhododendron collected by George Forrest in the hills above Tengchong, a land of extinct volcanoes and hot springs near the Burmese border. Forrest worked here on and off for nearly thirty years, sending home thousands of plant specimens, and died near the town in January 1932. She makes a low pass over Tengchong airfield and photographs the forested slopes where his rhododendrons still flower in spring.\n\nThen east along the line of the old Burma Road, built in 1937–38 through these mountains, to Baoshan in its wide green valley. During the Second World War this road and the air route over the Hump were China's lifelines to the outside world.\n\n*Navigation:* depart Mangshi north towards Tengchong over forested ridges, cruise 9,500 ft. Low pass at Tengchong (field elevation about 6,200 ft), then turn east, cross the deep Salween (Nu) valley and the Gaoligong foothills to Baoshan, at about 5,500 ft.",
+        "uk": "**Аркуш 1 — Могила в Тенчуні.** Перший аркуш Вень Цін — рододендрон, який Джордж Форрест зібрав у пагорбах над Тенчуном, краєм згаслих вулканів і гарячих джерел біля бірманського кордону. Форрест із перервами працював тут майже тридцять років, відсилаючи додому тисячі зразків рослин, і помер біля міста в січні 1932 року. Вона проходить на малій висоті над аеродромом Тенчуна й фотографує лісисті схили, де його рододендрони досі цвітуть навесні.\n\nДалі на схід уздовж старої Бірманської дороги, прокладеної цими горами в 1937–1938 роках, до Баошаня в його широкій зеленій долині. Під час Другої світової ця дорога й повітряний маршрут через «Горб» були для Китаю ниткою, що звʼязувала його зі світом.\n\n*Навігація:* вилітайте з Манші на північ до Тенчуна над лісистими хребтами, крейсерська висота 9500 футів. Проліт над Тенчуном (висота аеродрому близько 6200 футів), потім поверніть на схід, перетніть глибоку долину Салуїну (Нуцзян) і передгір'я Гаоліґуну до Баошаня, на висоті близько 5500 футів."
+      }
+    },
+    {
+      "from": "ZPBS",
+      "to": "ZPDL",
+      "via": [
+        {
+          "name": { "en": "Three Pagodas of Dali", "uk": "Три пагоди Далі" },
+          "lat": 25.7064,
+          "lon": 100.1478
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 2 — The marble mountains.** East of Baoshan the route crosses the Mekong, here called the Lancang, deep in its gorge, and reaches the Cangshan range, whose quarries gave marble its Chinese name, dalishi, \"Dali stone\". Forrest's very first expedition, in 1904, explored these mountains, and some of his finest primulas came from their high meadows.\n\nAt the foot of the range stand the Three Pagodas of Chongsheng Temple; the tallest was built in the ninth century, when Dali was the capital of the Nanzhao kingdom. Wen Qing photographs them with the snowy Cangshan behind, then crosses to the airfield above the southern end of Erhai Lake.\n\n*Navigation:* climb east out of Baoshan and cross the Lancang gorge at 11,500 ft — ridges reach about 10,000 ft. Approach the Cangshan from the west, cross it north of Xiaguan, pass the Three Pagodas on the lake shore, and continue south-east to Dali airport, which lies on a ridge at about 7,000 ft.",
+        "uk": "**Аркуш 2 — Мармурові гори.** На схід від Баошаня маршрут перетинає Меконг, що тут зветься Ланьцан, глибоко в його ущелині, і виходить до хребта Цаншань, чиї каменоломні дали мармуру його китайську назву — даліші, «камінь із Далі». Найперша експедиція Форреста 1904 року досліджувала саме ці гори, і деякі з його найкращих первоцвітів походять із їхніх високих лук.\n\nБіля підніжжя хребта стоять Три пагоди храму Чуншен; найвищу звели в IX столітті, коли Далі був столицею царства Наньчжао. Вень Цін фотографує їх на тлі засніженого Цаншаню, а тоді перелітає до аеродрому над південним краєм озера Ерхай.\n\n*Навігація:* набирайте висоту на схід від Баошаня й перетніть ущелину Ланьцану на 11 500 футах — хребти сягають близько 10 000 футів. Підходьте до Цаншаню із заходу, перетніть його на північ від Сяґуаня, пройдіть Три пагоди на березі озера й далі на південний схід до аеропорту Далі, що лежить на хребті на висоті близько 7000 футів."
+      }
+    },
+    {
+      "from": "ZPDL",
+      "to": "ZPLJ",
+      "via": [
+        {
+          "name": { "en": "Erhai Lake", "uk": "Озеро Ерхай" },
+          "lat": 25.7633,
+          "lon": 100.1875,
+          "q": "Q83628"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 3 — The ear-shaped lake.** Erhai, the \"ear sea\", is named for its shape: a long lake squeezed between the Cangshan range and the hills to the east, with fishing villages of the Bai people along its shores. Wen Qing's sheet from here is not a flower but a water plant, collected from the lake in the 1920s. She photographs the shallows to compare.\n\nNorth of the lake the valleys rise towards Lijiang, the old town of the Naxi people, a maze of canals, stone bridges and tiled roofs that became a UNESCO World Heritage Site in 1997. On the horizon, the white wall of the Jade Dragon Snow Mountain appears.\n\n*Navigation:* fly north-west from Dali airport to the middle of Erhai Lake at 9,000 ft, then follow the lake north and continue up the valleys to Lijiang. Ridges on either side rise above 10,000 ft; stay in the valleys and watch for afternoon cumulus. Lijiang Sanyi lies south of the city at about 7,400 ft.",
+        "uk": "**Аркуш 3 — Озеро-вухо.** Ерхай, «вухо-море», названо за формою: довге озеро, затиснуте між хребтом Цаншань і пагорбами на сході, з рибальськими селами народу бай уздовж берегів. Аркуш Вень Цін звідси — не квітка, а водяна рослина, зібрана в озері в 1920-х. Вона фотографує мілини, щоб порівняти.\n\nНа північ від озера долини підіймаються до Ліцзяна — старого міста народу насі, лабіринту каналів, камʼяних містків і черепичних дахів, що 1997 року став памʼяткою Світової спадщини ЮНЕСКО. На обрії зʼявляється біла стіна гори Нефритового дракона.\n\n*Навігація:* на північний захід від аеропорту Далі до середини озера Ерхай на 9000 футах, далі вздовж озера на північ і вгору долинами до Ліцзяна. Хребти з обох боків вищі за 10 000 футів; тримайтеся долин і стежте за пообідніми купчастими хмарами. Ліцзян-Саньї лежить на південь від міста на висоті близько 7400 футів."
+      }
+    },
+    {
+      "from": "ZPLJ",
+      "to": "ZPDQ",
+      "via": [
+        {
+          "name": { "en": "Jade Dragon Snow Mountain", "uk": "Гора Нефритового дракона" },
+          "lat": 27.0983,
+          "lon": 100.175,
+          "q": "Q1465660"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 4 — Rock's mountain.** Joseph Rock lived for years in the village of Yuhu at the foot of the Jade Dragon Snow Mountain, studying the plants of its slopes and the culture of the Naxi, and sending photographs of this country to the readers of *National Geographic*. The mountain rises to about 5,600 metres; Wen Qing's folder holds Rock's photographs of its glaciers, and her own pictures show how far they have shrunk.\n\nBeyond the mountain the Jinsha river cuts the deep Tiger Leaping Gorge, and the road climbs onto the edge of the Tibetan plateau to Shangri-La, renamed in 2001 after the paradise of James Hilton's novel *Lost Horizon*.\n\n*Navigation:* fly north from Lijiang and pass west of the Jade Dragon Snow Mountain, well clear of the summit, at 14,500 ft — oxygen is recommended. Cross the Jinsha valley and continue north-west to Shangri-La. Diqing airport lies at about 10,800 ft: very long take-off and landing distances, plan carefully.",
+        "uk": "**Аркуш 4 — Гора Рока.** Джозеф Рок роками жив у селі Юйху біля підніжжя гори Нефритового дракона, вивчаючи рослини її схилів і культуру насі та надсилаючи фотографії цього краю читачам *National Geographic*. Гора здіймається приблизно на 5600 метрів; у теці Вень Цін є фотографії її льодовиків, зроблені Роком, а її власні знімки показують, наскільки вони зменшилися.\n\nЗа горою ріка Цзіньша прорізає глибоку ущелину Стрибка тигра, а дорога підіймається на край Тибетського плато до Шангрі-Ла — міста, перейменованого 2001 року на честь раю з роману Джеймса Гілтона «Втрачений обрій».\n\n*Навігація:* на північ від Ліцзяна, обходячи гору Нефритового дракона із заходу, далеко від вершини, на 14 500 футах — рекомендовано кисень. Перетніть долину Цзіньші й продовжуйте на північний захід до Шангрі-Ла. Аеропорт Дицін лежить на висоті близько 10 800 футів: дуже довгі дистанції злету й посадки, плануйте ретельно."
+      }
+    },
+    {
+      "from": "ZPDQ",
+      "to": "ZPNL",
+      "via": [
+        {
+          "name": { "en": "Songzanlin Monastery", "uk": "Монастир Сунцзаньлінь" },
+          "lat": 27.876,
+          "lon": 99.706
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 5 — The high meadows.** On the plateau around Shangri-La the forests open into meadows where yaks graze among flowers in summer: blue poppies, primulas and the low rhododendrons of the alpine zone. The plant hunters walked here with mule caravans; Wen Qing compares their notes on the upper limit of the forest with her own photographs and marks every place where the trees now grow higher.\n\nShe circles Songzanlin, the largest Tibetan Buddhist monastery in Yunnan, built in the late seventeenth century on a hill north of the town, its golden roofs bright above the grassland. Then east, back across the Jinsha, to the high airfield of Ninglang.\n\n*Navigation:* circle the monastery north of Shangri-La at 12,000 ft, then fly east-south-east across the Jinsha gorge and the ridges beyond — 15,500 ft clears the high ground along the route. Ninglang Luguhu airport lies on a mountain top at about 10,800 ft; expect strong winds and very long take-off runs.",
+        "uk": "**Аркуш 5 — Високі луки.** На плато довкола Шангрі-Ла ліси розступаються лугами, де влітку серед квітів пасуться яки: блакитні маки, первоцвіти й низькі рододендрони альпійського поясу. Мисливці за рослинами ходили тут із караванами мулів; Вень Цін порівнює їхні нотатки про верхню межу лісу зі своїми фотографіями й позначає кожне місце, де дерева тепер ростуть вище.\n\nВона описує коло над Сунцзаньлінем — найбільшим тибетським буддійським монастирем Юньнані, збудованим наприкінці XVII століття на пагорбі на північ від міста; його золоті дахи сяють над степом. Далі на схід, знову через Цзіньшу, до високогірного аеродрому Нінлан.\n\n*Навігація:* коло над монастирем на північ від Шангрі-Ла на 12 000 футах, потім на схід-південний схід через ущелину Цзіньші й хребти за нею — 15 500 футів забезпечують запас над високогір'ям на маршруті. Аеропорт Нінлан-Лугухай лежить на вершині гори на висоті близько 10 800 футів; чекайте сильного вітру й дуже довгого розбігу."
+      }
+    },
+    {
+      "from": "ZPNL",
+      "to": "ZUXC",
+      "via": [
+        {
+          "name": { "en": "Lugu Lake", "uk": "Озеро Лугу" },
+          "lat": 27.7014,
+          "lon": 100.7975,
+          "q": "Q1351120"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 6 — The lake of the Mosuo.** Lugu Lake lies high in the mountains on the border of Yunnan and Sichuan, clear and deep blue, with forested islands and wooden villages on its shores. The Mosuo people who live here are known for their matrilineal families, in which property and family names pass through the mother's line. Joseph Rock travelled through these mountains on his way to the small kingdom of Muli to the north, and described the lake in his writings.\n\nWen Qing photographs the forests on the slopes around the lake, then turns east over the mountains of Liangshan to Xichang, a city of mild climate beside Qionghai Lake, known in China as the \"moon city\".\n\n*Navigation:* fly north-east from Ninglang to the lake at 12,500 ft and circle it once, then head east over the ridges — 14,500 ft gives safe clearance — and descend into the Anning valley to Xichang. Xichang Qingshan airport lies south of the city at about 5,100 ft.",
+        "uk": "**Аркуш 6 — Озеро мосо.** Озеро Лугу лежить високо в горах на межі Юньнані й Сичуаню — прозоре, темно-синє, з лісистими островами й деревʼяними селами на берегах. Народ мосо, що тут живе, відомий матрилінійними родинами, в яких майно й родове імʼя передаються по материнській лінії. Джозеф Рок проходив цими горами дорогою до маленького царства Мулі на півночі й описав озеро у своїх працях.\n\nВень Цін фотографує ліси на схилах довкола озера, а тоді повертає на схід над горами Ляншань до Сичана — міста мʼякого клімату біля озера Цюнхай, яке в Китаї звуть «місячним містом».\n\n*Навігація:* на північний схід від Нінлана до озера на 12 500 футах, одне коло, далі на схід над хребтами — 14 500 футів дають безпечний запас — і знижуйтеся в долину Аньнін до Сичана. Аеропорт Сичан-Ціншань лежить на південь від міста на висоті близько 5100 футів."
+      }
+    },
+    {
+      "from": "ZUXC",
+      "to": "ZPZT",
+      "via": [
+        { "name": { "en": "Qionghai Lake", "uk": "Озеро Цюнхай" }, "lat": 27.82, "lon": 102.31 },
+        {
+          "name": { "en": "Baihetan Dam", "uk": "ГЕС Байхетань" },
+          "lat": 27.2231,
+          "lon": 102.9031,
+          "q": "Q803757"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 7 — The canyon of the Golden Sands.** The Jinsha, the \"river of golden sands\", is the name of the upper Yangtze, and between Sichuan and Yunnan it runs through canyons more than a kilometre deep. Its power has been harnessed by a chain of giant dams; the one at Baihetan, completed in the early 2020s, is among the largest hydroelectric plants in the world. Wen Qing's sheet is a dry-valley shrub collected on the canyon floor, where the climate is hot and almost desert-like while snow lies on the peaks above.\n\nShe leaves Xichang over Qionghai Lake and flies south-east across the canyon to Zhaotong on its high plateau.\n\n*Navigation:* depart Xichang east over Qionghai Lake, climb to 12,500 ft over the ridges, and fly south-east to the Baihetan dam in the Jinsha canyon. Do not descend into the canyon. Continue east over the Wumeng mountains to Zhaotong, which lies on a plateau at about 6,300 ft.",
+        "uk": "**Аркуш 7 — Каньйон Золотих пісків.** Цзіньша, «ріка золотих пісків», — так зветься верхня Янцзи, і між Сичуанем та Юньнанню вона тече каньйонами глибиною понад кілометр. Її силу приборкав ланцюг велетенських гребель; гребля Байхетань, завершена на початку 2020-х, — серед найбільших гідроелектростанцій світу. Аркуш Вень Цін — чагарник сухих долин, зібраний на дні каньйону, де клімат спекотний, майже пустельний, а на вершинах угорі лежить сніг.\n\nВона вилітає із Сичана над озером Цюнхай і летить на південний схід через каньйон до Чжаотуна на його високому плато.\n\n*Навігація:* виліт із Сичана на схід над озером Цюнхай, наберіть 12 500 футів над хребтами й летіть на південний схід до греблі Байхетань у каньйоні Цзіньші. Не знижуйтеся в каньйон. Далі на схід над горами Умен до Чжаотуна, що лежить на плато на висоті близько 6300 футів."
+      }
+    },
+    {
+      "from": "ZPZT",
+      "to": "ZUPS",
+      "via": [
+        {
+          "name": { "en": "Caohai Lake", "uk": "Озеро Цаохай" },
+          "lat": 26.8458,
+          "lon": 104.2469,
+          "q": "Q1930897"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 8 — The cranes' winter home.** Across the border in Guizhou lies Caohai, the \"grass sea\", a shallow plateau lake surrounded by marshes. Every winter black-necked cranes, the only crane of the high plateaus, fly down from Tibet and Qinghai to feed here, together with ducks, geese and other waterbirds. The reserve is one of the most important wetlands of south-west China.\n\nWen Qing has no sheet for Caohai, because the plant hunters never came this far east. She photographs it anyway: a botanist, she says, should never fly past a wetland without looking. Then south-east to Liupanshui, a city of coal mines and mountains.\n\n*Navigation:* fly south-east from Zhaotong across the plateau at 9,500 ft to Caohai on the western edge of Weining town. Circle the lake once, high enough not to disturb the birds, then continue south-east over the ridges to Liupanshui Yuezhao, which lies on a mountain top at about 6,500 ft.",
+        "uk": "**Аркуш 8 — Зимовий дім журавлів.** За межею Гуйчжоу лежить Цаохай, «трав'яне море», — мілке плато-озеро, оточене болотами. Щозими чорношиї журавлі, єдині журавлі високогірних плато, злітають сюди з Тибету й Цинхаю годуватися разом із качками, гусьми та іншими водоплавними птахами. Заповідник — одне з найважливіших водно-болотних угідь південно-західного Китаю.\n\nАркуша для Цаохаю у Вень Цін немає: мисливці за рослинами так далеко на схід не заходили. Вона все одно фотографує: ботанік, каже вона, ніколи не повинен пролітати повз болото, не подивившись. Далі на південний схід до Люпаньшуя — міста вугільних шахт і гір.\n\n*Навігація:* на південний схід від Чжаотуна над плато на 9500 футах до Цаохаю на західному краю містечка Вейнін. Одне коло над озером, досить високо, щоб не турбувати птахів, далі на південний схід над хребтами до Люпаньшуй-Юечжао, що лежить на вершині гори на висоті близько 6500 футів."
+      }
+    },
+    {
+      "from": "ZUPS",
+      "to": "ZUYI",
+      "via": [
+        {
+          "name": { "en": "Huangguoshu Waterfall", "uk": "Водоспад Хуангошу" },
+          "lat": 25.992,
+          "lon": 105.666,
+          "q": "Q38432"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 9 — Water in the karst.** Southern Guizhou is limestone country, where rivers disappear underground and reappear as springs and waterfalls. The most famous is Huangguoshu, a broad curtain of water about seventy metres high, with a cave behind it where visitors walk through the spray. Wen Qing's sheet here is a fern from a botanical survey of the 1930s, collected on a wet cliff of exactly this kind.\n\nSouth of the waterfall the land turns into a sea of steep green cones: the karst peaks of Wanfenglin, the \"forest of ten thousand peaks\", around Xingyi, with rice fields lying flat between them like water between islands.\n\n*Navigation:* fly east from Liupanshui over the hills at 8,500 ft to the gorge of Huangguoshu and circle the waterfall, then turn south-west over the karst country to Xingyi. Peaks rise abruptly from the valleys — stay at least 1,500 ft above them. Xingyi Wanfenglin lies at about 4,100 ft, with the karst forest just south-east of the airport.",
+        "uk": "**Аркуш 9 — Вода в карсті.** Південний Гуйчжоу — вапняковий край, де ріки зникають під землею й знову виходять джерелами й водоспадами. Найвідоміший — Хуангошу: широка завіса води заввишки близько сімдесяти метрів, за якою є печера, де відвідувачі йдуть крізь бризки. Аркуш Вень Цін тут — папороть із ботанічного обстеження 1930-х, зібрана на мокрій скелі саме такого типу.\n\nНа південь від водоспаду земля перетворюється на море крутих зелених конусів: карстові вершини Ваньфенліня, «лісу десяти тисяч вершин», довкола Сінї, а між ними рівно лежать рисові поля, наче вода між островами.\n\n*Навігація:* на схід від Люпаньшуя над пагорбами на 8500 футах до ущелини Хуангошу, коло над водоспадом, потім поверніть на південний захід над карстом до Сінї. Вершини круто здіймаються з долин — тримайтеся щонайменше на 1500 футів вище за них. Сінї-Ваньфенлінь лежить на висоті близько 4100 футів, карстовий ліс — одразу на південний схід від аеропорту."
+      }
+    },
+    {
+      "from": "ZUYI",
+      "to": "ZPPP",
+      "via": [
+        {
+          "name": { "en": "Stone Forest (Shilin)", "uk": "Камʼяний ліс (Шилінь)" },
+          "lat": 24.82,
+          "lon": 103.33
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 10 — Home to the city of spring.** The last leg crosses back into Yunnan. On the way lies the Stone Forest of Shilin, a field of grey limestone pillars, some taller than a house, carved by rain into a maze. Together with other karst landscapes of southern China it was listed by UNESCO in 2007.\n\nThen Kunming, the \"city of eternal spring\", where Wen Qing's institute keeps its herbarium and seed bank. It was also the end of the Hump, the wartime air route over the Himalayan foothills from India, and the base of the American Volunteer Group, the Flying Tigers, in 1941–42. She lands with a folder full of new photographs. The plants, she already knows, have moved — some of them by hundreds of metres up the mountains.\n\n*Navigation:* fly west from Xingyi over the plateau at 8,500 ft to the Stone Forest and circle it at 1,500 ft above the ground. Continue north-west to Kunming Changshui — one of China's busiest airports: contact approach well in advance and expect vectors. Field elevation about 6,900 ft.",
+        "uk": "**Аркуш 10 — Додому, до міста весни.** Останній етап повертає в Юньнань. Дорогою лежить Камʼяний ліс Шилінь — поле сірих вапнякових стовпів, деякі вищі за будинок, що їх дощ вирізьбив у лабіринт. Разом з іншими карстовими краєвидами південного Китаю 2007 року його внесено до списку ЮНЕСКО.\n\nДалі Куньмін, «місто вічної весни», де інститут Вень Цін зберігає свій гербарій і банк насіння. Тут же закінчувався «Горб» — воєнний повітряний маршрут через передгір'я Гімалаїв з Індії, а в 1941–1942 роках базувалася Американська добровольча група, «Літаючі тигри». Вона сідає з текою, повною нових фотографій. Рослини, вона вже знає, змістилися — деякі на сотні метрів угору в гори.\n\n*Навігація:* на захід від Сінї над плато на 8500 футах до Камʼяного лісу, коло на 1500 футах над землею. Далі на північний захід до Куньмін-Чаншуй — одного з найзавантаженіших аеропортів Китаю: виходьте на звʼязок із підходом завчасно й чекайте векторів. Висота аеродрому близько 6900 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/George_Forrest_(botanist)",
+    "https://en.wikipedia.org/wiki/Joseph_Rock",
+    "https://en.wikipedia.org/wiki/Burma_Road",
+    "https://en.wikipedia.org/wiki/South_China_Karst"
+  ]
+}

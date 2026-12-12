@@ -1,0 +1,183 @@
+{
+  "id": "world-vfr-la",
+  "countries": ["LA", "TH"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Laos: Ten Cups to the Bolaven Plateau",
+    "uk": "Лаос: Десять чашок до плато Болавен"
+  },
+  "summary": {
+    "en": "A young coffee roaster flies the length of Laos to find the plantation where her grandfather grew his first beans, tasting her way from village to village. Ten legs from the Golden Triangle down the Mekong, past Luang Prabang, the Plain of Jars and Vat Phou to the cool red hills of the Bolaven Plateau.",
+    "uk": "Молода обсмажувальниця кави пролітає Лаос з кінця в кінець, щоб знайти плантацію, де її дід виростив свої перші зерна, — і куштує дорогою все, чим частують у кожному селі. Десять етапів від Золотого трикутника вниз Меконгом — повз Луангпхабанг, Долину глеків і Ват Пху — до прохолодних червоних пагорбів плато Болавен."
+  },
+  "story": {
+    "en": "Souk Phommachanh runs a tiny coffee roastery in a back street of Vientiane. Her customers love one bean above all — a dark, sweet arabica from the Bolaven Plateau in the far south — and Souk has never been there. Her grandfather was. As a young man he worked on a plantation near Paksong, and he left her a single photograph: a wooden drying house, a row of coffee bushes and, on the back, a name written in pencil.\n\nSouk has a pilot's licence and a friend's old high-wing aircraft. She decides to fly to the plateau and find the farm, but not by the shortest way. She will start in the far north, where the tea and coffee of the hills cross from Thailand, and fly south through the whole country, stopping wherever someone offers her a cup. A notebook goes in the side pocket; each chapter is one cup and one landing.\n\nThe route follows the shape of Laos itself. It begins at the Golden Triangle, where the Mekong touches three countries, crosses the green mountains of the north to the old royal town of Luang Prabang, climbs to the Plain of Jars and the high valleys of Houaphan, comes down the karst of Vang Vieng to Vientiane and then follows the Mekong south past golden stupas on both banks to the Khmer temple of Vat Phou and, at last, the Bolaven Plateau.\n\nThe north is mountainous, with short valley runways and frequent cloud on the ridges; the south is flat river country. Fly early in the day, before the build-ups, and keep the rivers close — in Laos they are the roads.",
+    "uk": "Сук Пхоммачан тримає крихітну кав'ярню-обсмажувальню в провулку В'єнтьяна. Її відвідувачі найбільше люблять одне зерно — темну солодку арабіку з плато Болавен на далекому півдні, — а Сук там жодного разу не була. Її дід був. Замолоду він працював на плантації біля Паксонга й залишив онуці одну-єдину фотографію: дерев'яна сушарня, ряд кавових кущів, а на звороті — ім'я, написане олівцем.\n\nСук має пілотське посвідчення й старий високоплан подруги. Вона вирішує полетіти на плато й знайти ту ферму, але не найкоротшим шляхом. Вона почне на крайній півночі, де чай і кава з гірських схилів переходять кордон із Таїландом, і полетить на південь через усю країну, зупиняючись усюди, де їй запропонують чашку. У бічну кишеню лягає записник; кожен розділ — одна чашка й одна посадка.\n\nМаршрут повторює обриси самого Лаосу. Він починається в Золотому трикутнику, де Меконг торкається трьох країн, перетинає зелені гори півночі до старого королівського міста Луангпхабанг, здіймається на Долину глеків і у високі долини Хуапхану, спускається карстом Вангв'єнга до В'єнтьяна, а тоді йде Меконгом на південь повз золоті ступи на обох берегах до кхмерського храму Ват Пху і, нарешті, до плато Болавен.\n\nПівніч гориста, з короткими смугами в долинах і частими хмарами на хребтах; південь — рівнинний край річок. Літайте зранку, до купчастих хмар, і тримайтеся рік: у Лаосі вони і є дорогами."
+  },
+  "legs": [
+    {
+      "from": "VTCT",
+      "to": "VLHS",
+      "via": [
+        {
+          "name": { "en": "Golden Triangle (Sop Ruak)", "uk": "Золотий трикутник (Соп-Руак)" },
+          "lat": 20.3536,
+          "lon": 100.0828
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 1 — Three countries in one view.** Souk collects the aircraft in Chiang Rai, in northern Thailand, where her friend keeps it, and drinks her first cup at a hill-farm stall by the airport: Thai arabica, bright and light. Then she flies north to the Golden Triangle, where the Ruak river flows into the Mekong and Thailand, Laos and Myanmar look at one another across the water. From there it is a few minutes downstream to Huay Xai, the Lao town on the east bank and the first stop in Laos.\n\n*Navigation:* depart Chiang Rai northbound across the rice plain towards the hills. Cruise 3,000 ft. Find the confluence of the Ruak and the Mekong at Sop Ruak; stay on the Thai and Lao side of the river and do not enter Myanmar's airspace. Turn south-east down the Mekong to Huay Xai. The paved runway lies on a ridge above the town with hills close by — fly a careful circuit.",
+        "uk": "**Чашка 1 — Три країни в одному погляді.** Сук забирає літак у Чіанграї, на півночі Таїланду, де його тримає подруга, і п'є першу чашку в кіоску гірської ферми біля аеропорту — тайську арабіку, яскраву й легку. Потім вона летить на північ до Золотого трикутника, де річка Руак упадає в Меконг, а Таїланд, Лаос і М'янма дивляться одне на одного через воду. Звідти кілька хвилин униз за течією — і Хуайсай, лаоське містечко на східному березі, перша зупинка в Лаосі.\n\n*Навігація:* вилітайте з Чіанграя на північ над рисовою рівниною до пагорбів. Крейсерська 3000 футів. Знайдіть злиття Руаку й Меконгу біля Соп-Руака; тримайтеся тайського й лаоського боку ріки й не заходьте в повітряний простір М'янми. Поверніть на південний схід униз Меконгом до Хуайсая. Смуга з твердим покриттям лежить на хребті над містом, поруч пагорби — літайте коло обережно."
+      }
+    },
+    {
+      "from": "VLHS",
+      "to": "VLLN",
+      "via": [{ "name": { "en": "Muang Sing", "uk": "Муангсінг" }, "lat": 21.18, "lon": 101.15 }],
+      "briefing": {
+        "en": "**Cup 2 — Tea in the valley.** North-east of the Mekong the mountains begin in earnest, wave after wave of green ridges. Souk flies to Muang Sing, an old market town in a wide valley close to the Chinese border, where hill villages bring tea, rice and embroidery to the morning market. Here her cup is not coffee at all: an old woman pours her green tea from leaves picked on the slopes above the town. Souk writes in her notebook that the north drinks tea and the south drinks coffee, and that Laos lies between the two.\n\n*Navigation:* climb out of Huay Xai to the north-east over forested ridges — up to about 5,000 ft, cruise 6,500 ft. Follow the valleys to the broad plain of Muang Sing, then turn south-east down the Nam Tha valley to Luang Namtha. Stay on the Lao side of the border. Luang Namtha's paved runway lies in a flat valley floor; cloud often hangs on the surrounding hills in the morning.",
+        "uk": "**Чашка 2 — Чай у долині.** На північний схід від Меконгу по-справжньому починаються гори — хвиля за хвилею зелених хребтів. Сук летить до Муангсінга, старого торгового містечка в широкій долині біля китайського кордону, куди гірські села везуть на ранковий базар чай, рис і вишивку. Тут її чашка — зовсім не кава: стара жінка наливає їй зелений чай із листя, зібраного на схилах над містом. Сук записує в нотатник, що північ п'є чай, а південь — каву, і що Лаос лежить між ними.\n\n*Навігація:* набирайте висоту від Хуайсая на північний схід над залісненими хребтами — до 5000 футів, крейсерська 6500. Ідіть долинами до широкої рівнини Муангсінга, тоді поверніть на південний схід униз долиною Намтха до Луангнамтхи. Тримайтеся лаоського боку кордону. Смуга Луангнамтхи з твердим покриттям лежить на рівному дні долини; зранку на навколишніх пагорбах часто висять хмари."
+      }
+    },
+    {
+      "from": "VLLN",
+      "to": "VLLB",
+      "via": [
+        { "airport": "VLOS", "action": "low-pass", "lat": 20.6667, "lon": 102.0 },
+        { "name": { "en": "Pak Ou Caves", "uk": "Печери Пак-У" }, "lat": 20.0478, "lon": 102.2183 }
+      ],
+      "briefing": {
+        "en": "**Cup 3 — The thousand Buddhas.** Souk follows the road through the mountains to Oudomxay, the crossroads town of the north, and salutes it with a low pass. Then the valleys open to the Mekong at Pak Ou, where the Nam Ou joins the great river. In two caves in the limestone cliff above the water stand thousands of Buddha images, left there by pilgrims over centuries. A little further downstream lies Luang Prabang, the old royal capital, a UNESCO World Heritage town since 1995, with its gilded temples on a peninsula between the Mekong and the Nam Khan. Here Souk drinks the first proper Lao coffee of the trip — strong, with sweet condensed milk at the bottom of the glass.\n\n*Navigation:* fly south-east along the valleys to Oudomxay and make a low pass along its runway, then continue south-east to the Mekong at the Pak Ou caves. Follow the river downstream to Luang Prabang. Cruise 6,000 ft over the ridges, descending in the river valley. Luang Prabang's runway lies in a valley ringed by hills; contact the tower early.",
+        "uk": "**Чашка 3 — Тисяча будд.** Сук іде вздовж дороги крізь гори до Удомсая, міста-перехрестя півночі, й вітає його проходом на малій висоті. Потім долини виходять до Меконгу біля Пак-У, де в велику ріку впадає Нам-У. У двох печерах вапнякової кручі над водою стоять тисячі зображень Будди, залишених паломниками протягом століть. Трохи нижче за течією лежить Луангпхабанг, стара королівська столиця, з 1995 року пам'ятка Світової спадщини ЮНЕСКО, з позолоченими храмами на півострові між Меконгом і Намкханом. Тут Сук п'є першу справжню лаоську каву подорожі — міцну, зі згущеним молоком на дні склянки.\n\n*Навігація:* летіть на південний схід долинами до Удомсая й пройдіть уздовж його смуги на малій висоті, далі на південний схід до Меконгу біля печер Пак-У. Ідіть рікою вниз за течією до Луангпхабанга. Крейсерська 6000 футів над хребтами, знижуйтеся в долині ріки. Смуга Луангпхабанга лежить у долині в кільці пагорбів; виходьте на зв'язок із вежею заздалегідь."
+      }
+    },
+    {
+      "from": "VLLB",
+      "to": "VLSN",
+      "via": [
+        {
+          "name": { "en": "Nong Khiaw on the Nam Ou", "uk": "Нонгкхяу на річці Нам-У" },
+          "lat": 20.567,
+          "lon": 102.616
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 4 — Into the high north-east.** From Luang Prabang Souk follows the Nam Ou upstream to Nong Khiaw, a village where the river cuts through a gorge of sheer limestone towers. Then she turns east into the wildest mountains of the trip, towards Houaphan province and its small capital Sam Neua. Houaphan is famous for its weavers: silk textiles with patterns of birds and serpents, woven on looms under the stilt houses. Souk's cup there is coffee from a tin, served by the airport guard with a shy smile and a gift of a woven scarf for the flight.\n\n*Navigation:* follow the Nam Ou north-east to Nong Khiaw — limestone walls rise close to the river, so stay well above them. Then head east over high forested ridges (up to about 6,500 ft — cruise 8,000 ft) to Sam Neua. Sam Neua's runway is short (about 1,100 m) and lies in a narrow valley; fly the approach along the valley and expect turbulence.",
+        "uk": "**Чашка 4 — У високий північний схід.** З Луангпхабанга Сук іде вгору річкою Нам-У до Нонгкхяу — села, де ріка прорізає ущелину між прямовисними вапняковими вежами. Потім вона повертає на схід, у найдикіші гори подорожі, до провінції Хуапхан і її маленької столиці Самнуа. Хуапхан славиться ткалями: шовкові тканини з візерунками птахів і змій тчуть на верстатах під будинками на палях. Чашка Сук тут — кава з бляшанки, яку з сором'язливою усмішкою подає охоронець аеродрому, а на дорогу дарує тканий шарф.\n\n*Навігація:* ідіть уздовж Нам-У на північний схід до Нонгкхяу — вапнякові стіни здіймаються поруч із рікою, тож тримайтеся високо над ними. Далі на схід над високими залісненими хребтами (до 6500 футів — крейсерська 8000) до Самнуа. Смуга Самнуа коротка (близько 1100 м) і лежить у вузькій долині; заходьте вздовж долини й чекайте турбулентності."
+      }
+    },
+    {
+      "from": "VLSN",
+      "to": "VL83",
+      "via": [{ "airport": "XVL0002", "action": "low-pass", "lat": 20.6214, "lon": 104.0739 }],
+      "briefing": {
+        "en": "**Cup 5 — The Plain of Jars.** Souk says goodbye to the guard, salutes the second runway of the valley at Nongkhang with a low pass and turns south-west to the high grassy plateau of Xieng Khouang. Scattered over its hills lie the Plain of Jars: thousands of huge stone jars, some taller than a person, carved in the Iron Age by people we know little about. Archaeologists link them with burial rites; local legend says they held rice wine for a giant's victory feast. Since 2019 they have been a World Heritage Site. Souk's cup at Phonsavan is coffee with a plate of sticky rice.\n\n*Navigation:* depart north up the valley to Nongkhang and make a low pass, then turn south-west over the mountains — cruise 8,000 ft. Descend onto the rolling plateau of Xieng Khouang; the jar sites lie on low hills around Phonsavan. The airport is at about 3,600 ft elevation with a long paved runway — remember the effect of altitude on take-off performance.",
+        "uk": "**Чашка 5 — Долина глеків.** Сук прощається з охоронцем, вітає другу смугу долини, у Нонгкхангу, проходом на малій висоті й повертає на південний захід до високого трав'янистого плато Сіангкхуанг. По його пагорбах розкидано Долину глеків: тисячі величезних кам'яних глеків, деякі вищі за людину, витесані в залізну добу людьми, про яких ми знаємо мало. Археологи пов'язують їх із похоронними обрядами; місцева легенда каже, що в них тримали рисове вино для бенкету велетня на честь перемоги. З 2019 року вони в списку Світової спадщини. Чашка Сук у Пхонсавані — кава з тарілкою клейкого рису.\n\n*Навігація:* вилітайте на північ долиною до Нонгкханга й пройдіть над смугою на малій висоті, потім поверніть на південний захід над горами — крейсерська 8000 футів. Знижуйтеся на хвилясте плато Сіангкхуанг; глеки лежать на низьких пагорбах довкола Пхонсавана. Аеропорт на висоті близько 3600 футів, смуга довга, з твердим покриттям — пам'ятайте, як висота впливає на зліт."
+      }
+    },
+    {
+      "from": "VL83",
+      "to": "VLVT",
+      "via": [
+        {
+          "name": { "en": "Vang Vieng karst", "uk": "Карст Вангв'єнга" },
+          "lat": 18.92,
+          "lon": 102.45
+        },
+        {
+          "name": { "en": "Nam Ngum Dam", "uk": "Гребля Намнгум" },
+          "lat": 18.5308,
+          "lon": 102.5475,
+          "q": "Q6132621"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 6 — Down the karst.** Leaving the plateau, Souk passes the massif of Phou Bia far off her left wing — at about 2,800 metres the highest mountain in Laos — and comes down to Vang Vieng, where the Nam Song flows past a wall of jagged limestone peaks. South of it lies the wide reservoir of the Nam Ngum Dam, which has made electricity for Vientiane since the early 1970s and is dotted with forested islands. Then the plain opens, and Souk is home: a cup in her own roastery, and a night in her own bed.\n\n*Navigation:* fly west-south-west off the plateau, keeping Phou Bia well to the south and east — do not fly over the massif. Cruise 8,000 ft until clear of the high ground, then descend to the Nam Song valley at Vang Vieng, stay above the karst peaks, and follow the valley south to the Nam Ngum reservoir. Continue south over the plain to Vientiane Wattay; contact approach early. Long paved runway close to the city and the Mekong.",
+        "uk": "**Чашка 6 — Униз карстом.** Покидаючи плато, Сук минає масив Пху Бія далеко під лівим крилом — близько 2800 метрів, найвищу гору Лаосу — і спускається до Вангв'єнга, де річка Намсонг тече повз стіну зубчастих вапнякових вершин. На південь від нього лежить широке водосховище греблі Намнгум, яка дає струм В'єнтьяну з початку 1970-х; плесо всіяне залісненими островами. Далі рівнина розкривається, і Сук удома: чашка у власній кав'ярні й ніч у власному ліжку.\n\n*Навігація:* летіть на захід-південний захід із плато, тримаючи Пху Бія далеко на півдні й сході, — не летіть над масивом. Крейсерська 8000 футів, доки не минете високогір'я, далі знижуйтеся до долини Намсонгу біля Вангв'єнга, тримайтеся вище за карстові вершини й ідіть долиною на південь до водосховища Намнгум. Далі на південь над рівниною до В'єнтьяна-Ваттай; виходьте на зв'язок із підходом заздалегідь. Довга смуга біля міста й Меконгу."
+      }
+    },
+    {
+      "from": "VLVT",
+      "to": "VTUW",
+      "via": [
+        {
+          "name": { "en": "Pha That Luang", "uk": "Пха Тхат Луанг" },
+          "lat": 17.9764,
+          "lon": 102.6339
+        },
+        {
+          "name": { "en": "Buddha Park (Xieng Khuan)", "uk": "Парк Будди (Сіанг Кхуан)" },
+          "lat": 17.912,
+          "lon": 102.765
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 7 — The golden stupa and the river.** Souk flies east over the gilded spire of Pha That Luang, the great stupa that is the national symbol of Laos, and then down the Mekong past Buddha Park, a garden of concrete statues begun in 1958 by the sculptor-monk Bunleua Sulilat. Below Vientiane the river becomes the border, and Souk follows it all the way, Laos on her left, Thailand on her right. Since there is no airfield on the Lao bank before Savannakhet, she stops for the night across the river at Nakhon Phanom, where a café on the riverfront serves iced coffee in plastic bags with a straw.\n\n*Navigation:* depart Vientiane eastbound, pass That Luang at 1,500 ft AGL or higher, then follow the Mekong south-east past Buddha Park. Stay over the river; cruise 2,500 ft. Long leg over flat land with the river as the constant guide. Cross into Thailand at Nakhon Phanom by flight plan; the airport lies west of the town on flat ground with a long paved runway.",
+        "uk": "**Чашка 7 — Золота ступа й ріка.** Сук летить на схід над позолоченим шпилем Пха Тхат Луанг, великої ступи, що є національним символом Лаосу, а потім униз Меконгом повз Парк Будди — сад бетонних статуй, який 1958 року почав скульптор і монах Бунлеуа Сулілат. Нижче В'єнтьяна ріка стає кордоном, і Сук іде нею всю дорогу: Лаос ліворуч, Таїланд праворуч. Аеродрому на лаоському березі до самого Саваннакхета немає, тож на ніч вона зупиняється за рікою, у Накхонпханомі, де кав'ярня на набережній подає крижану каву в пакетику з соломинкою.\n\n*Навігація:* вилітайте з В'єнтьяна на схід, пройдіть Тхат Луанг не нижче 1500 футів над землею, далі вздовж Меконгу на південний схід повз Парк Будди. Тримайтеся над рікою; крейсерська 2500 футів. Довгий етап над рівниною, ріка — незмінний орієнтир. Перетинайте кордон із Таїландом у Накхонпханомі за планом польоту; аеропорт лежить на захід від міста, довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "VTUW",
+      "to": "VLSK",
+      "via": [
+        {
+          "name": { "en": "Wat Phra That Phanom", "uk": "Ват Пхра Тхат Пханом" },
+          "lat": 16.9436,
+          "lon": 104.7239
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 8 — Stupas on both banks.** A short hop down the river. On the Thai bank stands Phra That Phanom, a white and gold stupa that is one of the most revered in north-east Thailand, and pilgrims come to it from both sides of the Mekong. Souk circles it once and crosses back into Laos at Savannakhet, the country's second city, whose old colonial streets are full of faded shutters and coffee shops. Her cup there is from a vendor who roasts the beans in a wok over charcoal — and who has heard of a plantation near Paksong with a wooden drying house.\n\n*Navigation:* follow the Mekong south from Nakhon Phanom. Cruise 2,000 ft. Phra That Phanom stands on the Thai bank in the town of That Phanom; circle at 1,500 ft AGL. Continue south along the river to Savannakhet and cross back into Laos by flight plan. The paved runway lies on the eastern edge of the town; flat land, no obstacles.",
+        "uk": "**Чашка 8 — Ступи на обох берегах.** Короткий перескок униз рікою. На тайському березі стоїть Пхра Тхат Пханом — біло-золота ступа, одна з найшанованіших на північному сході Таїланду, і паломники приходять до неї з обох берегів Меконгу. Сук робить над нею одне коло й повертається в Лаос у Саваннакхеті, другому місті країни, чиї старі колоніальні вулиці повні вицвілих віконниць і кав'ярень. Її чашка тут — від продавця, який смажить зерно у воку на вугіллі й чув про плантацію біля Паксонга з дерев'яною сушарнею.\n\n*Навігація:* ідіть уздовж Меконгу на південь від Накхонпханома. Крейсерська 2000 футів. Пхра Тхат Пханом стоїть на тайському березі в містечку Тхат Пханом; зробіть коло на 1500 футах над землею. Далі на південь уздовж ріки до Саваннакхета й поверніться в Лаос за планом польоту. Смуга з твердим покриттям лежить на східній околиці міста; рівнина, перешкод немає."
+      }
+    },
+    {
+      "from": "VLSK",
+      "to": "VLPS",
+      "via": [
+        {
+          "name": {
+            "en": "Khong Chiam, Mun–Mekong confluence",
+            "uk": "Кхонгчіам, злиття Муну й Меконгу"
+          },
+          "lat": 15.318,
+          "lon": 105.497
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 9 — The two-coloured river.** South of Savannakhet the Mekong swings away through forest and rice fields, and Souk follows it past sandbanks and fishing villages. At Khong Chiam, on the Thai bank, the Mun river joins it, and on many days the two waters run side by side in different colours before they mix — locals call it the two-coloured river. A little further on lies Pakse, the gateway to the south, at the meeting of the Mekong and the Xe Don. Souk drinks her cup at the market, from beans grown on the plateau she can already see on the eastern horizon.\n\n*Navigation:* follow the Mekong south from Savannakhet over flat forest and farmland. Cruise 2,500 ft. Find the confluence with the Mun at Khong Chiam, then follow the river north-east to Pakse — stay on the Lao side where the river is the border. Pakse's paved runway lies north-west of the town near the river.",
+        "uk": "**Чашка 9 — Двобарвна ріка.** На південь від Саваннакхета Меконг відходить убік крізь ліси й рисові поля, і Сук іде ним повз піщані коси й рибальські села. У Кхонгчіамі, на тайському березі, до нього впадає Мун, і часто дві води ще довго течуть поруч різними барвами, перш ніж змішатися, — місцеві звуть це двобарвною рікою. Трохи далі лежить Паксе, брама півдня, при злитті Меконгу й Седону. Сук п'є свою чашку на базарі — із зерна, вирощеного на плато, яке вже видно на східному обрії.\n\n*Навігація:* ідіть уздовж Меконгу на південь від Саваннакхета над рівними лісами й полями. Крейсерська 2500 футів. Знайдіть злиття з Муном біля Кхонгчіама, далі ідіть рікою на північний схід до Паксе — там, де ріка є кордоном, тримайтеся лаоського боку. Смуга Паксе з твердим покриттям лежить на північний захід від міста біля ріки."
+      }
+    },
+    {
+      "from": "VLPS",
+      "to": "VLAP",
+      "via": [
+        {
+          "name": { "en": "Vat Phou", "uk": "Ват Пху" },
+          "lat": 14.8489,
+          "lon": 105.8157,
+          "q": "Q579860"
+        },
+        {
+          "name": { "en": "Bolaven Plateau", "uk": "Плато Болавен" },
+          "lat": 15.11,
+          "lon": 106.44,
+          "q": "Q891266"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 10 — The plateau.** Before the plateau, one last temple. Vat Phou, at the foot of a mountain above the Mekong, is a Khmer sanctuary whose oldest parts are earlier than Angkor; its terraces climb the slope to a spring held sacred for some fifteen centuries, and it has been a World Heritage Site since 2001. Then Souk climbs onto the Bolaven Plateau. French planters brought coffee here in the early twentieth century, and the cool red soil suited it perfectly. Over Paksong she sees waterfalls dropping off the plateau edge into the jungle, and among the coffee rows a wooden drying house exactly like the one in the photograph. She lands at Attapeu and takes a ride back up the hill. The name on the back of the photograph is still painted on the gate. The tenth cup is the best of all.\n\n*Navigation:* fly south from Pakse along the Mekong to Vat Phou at the foot of its mountain; circle at 1,500 ft AGL. Turn north-east onto the plateau — about 4,000 ft high, cruise 6,000 ft — pass Paksong and the waterfalls, then descend south-east into the Xe Kong valley to Attapeu. Paved runway in a flat valley; hills nearby.",
+        "uk": "**Чашка 10 — Плато.** Перед плато — останній храм. Ват Пху біля підніжжя гори над Меконгом — кхмерська святиня, найдавніші частини якої старші за Ангкор; її тераси здіймаються схилом до джерела, яке шанують уже близько півтори тисячі років, а з 2001 року вона в списку Світової спадщини. Далі Сук підіймається на плато Болавен. Французькі плантатори привезли сюди каву на початку XX століття, і прохолодний червоний ґрунт підійшов їй якнайкраще. Над Паксонгом вона бачить водоспади, що падають із краю плато в джунглі, а серед кавових рядів — дерев'яну сушарню, точнісінько як на фотографії. Вона сідає в Аттапи й їде попутною машиною назад на пагорб. Ім'я зі звороту фотографії досі намальоване на воротах. Десята чашка — найкраща з усіх.\n\n*Навігація:* летіть на південь від Паксе вздовж Меконгу до Ват Пху біля підніжжя його гори; зробіть коло на 1500 футах над землею. Поверніть на північний схід на плато — близько 4000 футів заввишки, крейсерська 6000, — минайте Паксонг і водоспади, потім знижуйтеся на південний схід у долину Секонгу до Аттапи. Смуга з твердим покриттям на рівному дні долини; поруч пагорби."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Plain_of_Jars",
+    "https://en.wikipedia.org/wiki/Vat_Phou",
+    "https://en.wikipedia.org/wiki/Buddha_Park",
+    "https://en.wikipedia.org/wiki/Luang_Prabang"
+  ]
+}

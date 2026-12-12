@@ -1,0 +1,123 @@
+{
+  "id": "world-vfr-mv",
+  "countries": ["MV", "IO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Maldives and Chagos: Following Kandu the Turtle",
+    "uk": "Мальдіви й Чагос: Слідом за черепахою Канду"
+  },
+  "summary": {
+    "en": "A marine biologist follows the satellite pings of a tagged green turtle from the northern atolls of the Maldives south across the Equator to Addu, then out over four hundred miles of open ocean to the Chagos. Eight legs of lagoons, reefs and channels, ending with one of the longest sea crossings in the library.",
+    "uk": "Морська біологиня йде за сигналами супутникової мітки зеленої черепахи — від північних атолів Мальдів на південь через екватор до Адду, а тоді понад чотирма сотнями миль відкритого океану до архіпелагу Чагос. Вісім етапів лагун, рифів і проток, а наприкінці — один із найдовших морських перельотів у бібліотеці."
+  },
+  "story": {
+    "en": "In March, on a beach in the far north of the Maldives, Dr. Mariyam Shifa fixed a small satellite tag to the shell of a young green turtle and named her Kandu, the Dhivehi word for the deep channels between the atolls. Most tagged turtles stay close to home. Kandu did not. Ping after ping, the dot on Mariyam's screen moved south, atoll by atoll, along the double chain of reefs, crossed the Equator and kept going, out into the empty Indian Ocean towards the Chagos archipelago, where turtles have nested on quiet beaches for as long as anyone knows.\n\nMariyam wants to see the route with her own eyes: the reefs where Kandu stopped to feed, the channels she crossed, the lagoons where she rested. So she joins Hassan, a seaplane pilot turned turboprop captain, on a ferry flight south, and asks him to follow the pings.\n\nThe Maldives are a nation of water: about 1,200 small coral islands gathered into 26 atolls, strung across more than 800 km of ocean. The word atoll itself comes from the Dhivehi language. From the air the country is a set of turquoise rings on deep blue, each island a white sliver with a green heart. The route passes the manta-ray bay of Baa, the crowded capital island of Malé, the whale-shark reefs of South Ari, and the great southern atolls beyond the One and a Half Degree Channel. It crosses the Equator to Fuvahmulah and Addu, where the Royal Air Force once had a station on Gan.\n\nThe last leg follows Kandu across four hundred miles of open sea to Diego Garcia. Each leg is one ping of her tag. Fly them in order, and watch the water: somewhere below, a turtle is going home.",
+    "uk": "У березні на пляжі на далекій півночі Мальдів доктор Марйям Шифа прикріпила маленьку супутникову мітку до панцира молодої зеленої черепахи й назвала її Канду — мовою дівехі так кажуть про глибокі протоки між атолами. Більшість черепах із мітками тримається біля дому. Канду — ні. Сигнал за сигналом цятка на екрані Марйям сунула на південь, атол за атолом, уздовж подвійного ланцюга рифів, перетнула екватор і пливла далі — у порожній Індійський океан, до архіпелагу Чагос, де черепахи відкладають яйця на тихих пляжах відтоді, як світ пам'ятає.\n\nМарйям хоче побачити цей шлях на власні очі: рифи, де Канду зупинялася попоїсти, протоки, які вона перепливала, лагуни, де відпочивала. Тож вона приєднується до Хасана — колишнього пілота гідролітаків, а тепер командира турбогвинтового літака — на перегінному рейсі на південь і просить його летіти за сигналами.\n\nМальдіви — країна води: близько 1200 невеликих коралових островів, зібраних у 26 атолів і розкиданих океаном на понад 800 кілометрів. Саме слово «атол» походить із мови дівехі. З повітря країна — набір бірюзових кілець на темно-синьому, кожен острів — біла смужка із зеленим серцем. Маршрут минає затоку мант в атолі Баа, тісний острів-столицю Мале, рифи китових акул Південного Арі й великі південні атоли за протокою Півтора Градуса. Перетинає екватор до Фувахмули й Адду, де на острові Ган колись стояла станція Королівських ВПС.\n\nОстанній етап іде за Канду через чотириста миль відкритого моря до Дієго-Гарсії. Кожен етап — один сигнал її мітки. Пролетіть їх по черзі й дивіться на воду: десь унизу черепаха повертається додому."
+  },
+  "legs": [
+    {
+      "from": "VRMH",
+      "to": "XVR0002",
+      "via": [{ "airport": "XVR0003", "action": "low-pass", "lat": 6.6308, "lon": 73.0678 }],
+      "briefing": {
+        "en": "**Ping 1 — The beach where it began.** Hanimaadhoo, in the northern atoll of Haa Dhaalu, is where Mariyam tagged Kandu, and the first ping came from the reef just south of it. Hassan takes off over the long white beach and flies a low pass over Kulhudhuffushi, the largest town of the north, so Mariyam can photograph the turtle beach from the air. Then south across the open channel to Shaviyani atoll. Below, the water changes colour every few seconds: deep navy over the channels, electric turquoise over the reef flats, pale green in the lagoons.\n\n*Navigation:* depart Hanimaadhoo to the south and fly a low pass along the runway at Kulhudhuffushi, then continue south-south-east over the reefs, cruising 2,500 ft. There are no landmarks but islands and reefs; use the atoll rims to keep track. Funadhoo lies on a small island in Shaviyani atoll; runway about 1,200 m with water at both ends.",
+        "uk": "**Сигнал 1 — Пляж, де все почалося.** Ханімаадху в північному атолі Хаа-Даалу — саме тут Марйям поставила мітку на Канду, і перший сигнал прийшов із рифу одразу на південь від острова. Хасан злітає над довгим білим пляжем і проходить на малій висоті над Кулгудгуффуші, найбільшим містом півночі, щоб Марйям сфотографувала черепаховий пляж із повітря. Далі на південь через відкриту протоку до атолу Шавіяні. Унизу вода щосекунди змінює колір: темно-синя над протоками, яскраво-бірюзова над рифовими мілинами, блідо-зелена в лагунах.\n\n*Навігація:* злітайте з Ханімаадху на південь і пройдіть на малій висоті вздовж смуги Кулгудгуффуші, тоді далі на південь-південний схід над рифами, крейсерська 2500 футів. Орієнтирів, крім островів і рифів, немає; тримайте шлях за краями атолів. Фунадху — на невеликому острові атолу Шавіяні; смуга близько 1200 м, з обох кінців вода."
+      }
+    },
+    {
+      "from": "XVR0002",
+      "to": "VRMD",
+      "via": [
+        { "airport": "VRDA", "action": "low-pass", "lat": 5.8222, "lon": 73.4747 },
+        { "airport": "VREI", "action": "low-pass", "lat": 5.7083, "lon": 73.025 }
+      ],
+      "briefing": {
+        "en": "**Ping 2 — The bay of the mantas.** Kandu zigzagged here, and so does the route: south-east over Noonu atoll, a low pass at Maafaru, then west across the lagoon to Raa and a low pass at Ifuru, then south to Baa. Baa atoll is a UNESCO biosphere reserve, and on its eastern side lies Hanifaru Bay, a small reef pocket where, in the south-west monsoon, plankton gathers and the manta rays come to feed in dozens, sometimes hundreds, wheeling in the shallow water. Mariyam is sure Kandu passed close by. From 1,500 ft, with the sun behind you, the dark diamond shapes of the mantas can sometimes be seen from the air.\n\n*Navigation:* fly south-east to Maafaru and make a low pass along its runway, then turn west-south-west to Ifuru for a second low pass. Continue south across the channel to Baa atoll, cruising 1,500–2,500 ft. Dharavandhoo lies on the eastern rim of Baa, close to Hanifaru; short island runway.",
+        "uk": "**Сигнал 2 — Затока мант.** Канду тут петляла, тож і маршрут петляє: на південний схід над атолом Нуну, проліт на малій висоті над Маафару, тоді на захід через лагуну до Раа й проліт над Іфуру, а далі на південь до Баа. Атол Баа — біосферний заповідник ЮНЕСКО, а на його східному боці лежить Ханіфару — невелика кишеня рифу, де під час південно-західного мусону збирається планктон і на годівлю припливають десятки, а часом і сотні мант, що кружляють на мілині. Марйям певна, що Канду пропливала поруч. З 1500 футів, коли сонце за спиною, темні ромби мант часом видно навіть із повітря.\n\n*Навігація:* на південний схід до Маафару, проліт на малій висоті вздовж смуги, тоді на захід-південний захід до Іфуру для другого прольоту. Далі на південь через протоку до атолу Баа, 1500–2500 футів. Дгаравандху — на східному краю Баа, поруч із Ханіфару; коротка острівна смуга."
+      }
+    },
+    {
+      "from": "VRMD",
+      "to": "VRMM",
+      "via": [
+        {
+          "name": { "en": "Villingili, Malé", "uk": "Віллінгілі, Мале" },
+          "lat": 4.1734,
+          "lon": 73.485,
+          "q": "Q176749"
+        }
+      ],
+      "briefing": {
+        "en": "**Ping 3 — The island city.** The third ping came from the outer reef of North Malé atoll, and the route turns towards the capital. After the empty lagoons of the north, Malé is a shock: a small island built over from shore to shore, its towers and domes packed so tight that the city seems to float on the sea. Just west lies Villingili, a quieter island suburb reached by ferry, and on the reef to the east, Hulhulé, the airport island, with its runway laid along the reef and the new island of Hulhumalé beyond. Hassan refuels here; Mariyam spends the stop on the phone with her lab.\n\n*Navigation:* fly south-east from Baa across the Kaashidhoo channel, cruising 2,500 ft, and enter North Malé atoll. Pass Villingili at 1,500 ft, keeping clear of the city and following ATC instructions, then position for Velana International on Hulhulé. Busy airport with seaplane traffic on the water alongside the runway.",
+        "uk": "**Сигнал 3 — Острів-місто.** Третій сигнал прийшов із зовнішнього рифу атолу Північний Мале, і маршрут повертає до столиці. Після порожніх лагун півночі Мале приголомшує: маленький острів, забудований від берега до берега, вежі й куполи так тісно, що місто ніби пливе по морю. Одразу на захід — Віллінгілі, тихіше острівне передмістя, куди ходить пором, а на рифі на схід — Хулхуле, острів-аеропорт зі смугою, прокладеною вздовж рифу, і новим островом Хулхумале за ним. Хасан тут дозаправляється; Марйям усю зупинку говорить телефоном зі своєю лабораторією.\n\n*Навігація:* з Баа на південний схід через протоку Кашідху, крейсерська 2500 футів, і входьте в атол Північний Мале. Пройдіть Віллінгілі на 1500 футах, тримаючись осторонь міста й виконуючи вказівки диспетчера, тоді заходьте на Велану на Хулхуле. Жвавий аеропорт, поруч зі смугою на воді рух гідролітаків."
+      }
+    },
+    {
+      "from": "VRMM",
+      "to": "VRMV",
+      "via": [
+        {
+          "name": { "en": "South Malé Atoll", "uk": "Атол Південний Мале" },
+          "lat": 3.95,
+          "lon": 73.45
+        }
+      ],
+      "briefing": {
+        "en": "**Ping 4 — Whale sharks of Ari.** From Malé Kandu swam south-west, across South Malé atoll and the deep Ari channel, to the southern reefs of Ari atoll. This is whale-shark country: the largest fish in the sea, gentle plankton feeders, cruise along the outer reef of South Ari all year round, and Mariyam has dived with them many times. Hassan crosses South Malé first, a necklace of small islands and resort jetties, then the wide blue channel. Maamigili, on the southern rim of Ari, is a long island with a runway stretched along its length.\n\n*Navigation:* depart Velana to the south-west and cross South Malé atoll at 2,500 ft, then the open Ari channel to the south-west. Keep an eye out for seaplanes at low level around the resorts. Villa Maamigili has a long runway on the southern edge of Ari atoll; approach over the lagoon.",
+        "uk": "**Сигнал 4 — Китові акули Арі.** Від Мале Канду попливла на південний захід — через атол Південний Мале й глибоку протоку Арі до південних рифів атолу Арі. Це край китових акул: найбільші риби в морі, лагідні пожирачі планктону, цілий рік ходять уздовж зовнішнього рифу Південного Арі, і Марйям не раз пірнала поруч із ними. Хасан спершу перетинає Південний Мале — намисто з маленьких островів і курортних причалів, — тоді широку синю протоку. Маамігілі на південному краю Арі — довгий острів зі смугою на всю його довжину.\n\n*Навігація:* злітайте з Велани на південний захід і перетніть атол Південний Мале на 2500 футах, тоді відкриту протоку Арі на південний захід. Стежте за гідролітаками на малій висоті довкола курортів. Вілла-Маамігілі — довга смуга на південному краю атолу Арі; заходьте над лагуною."
+      }
+    },
+    {
+      "from": "VRMV",
+      "to": "VRNT",
+      "via": [{ "airport": "VRMU", "action": "low-pass", "lat": 2.6662, "lon": 72.886 }],
+      "briefing": {
+        "en": "**Ping 5 — Down the double chain.** Here the atolls form two parallel strings with a lane of deep water between them, and Kandu took the western one. Hassan follows: over the small, round atolls of Faafu and Dhaalu, a low pass at the Dhaalu airfield, then south to Thaa atoll. These atolls are quieter, with more fishing villages than resorts, and the traditional wooden dhonis are drawn up on the beaches. Mariyam counts turtles in the shallow lagoons below — three, four, a fifth, the dark ovals clear against the sand.\n\n*Navigation:* fly south from Maamigili over Faafu atoll, cruising 2,500 ft, then fly a low pass along the runway at Dhaalu. Continue south-south-east across the channel to Thaa atoll. Thimarafushi lies on the eastern side of Thaa; short runway, crosswinds possible in the monsoon.",
+        "uk": "**Сигнал 5 — Униз подвійним ланцюгом.** Тут атоли утворюють дві паралельні низки з доріжкою глибокої води між ними, і Канду обрала західну. Хасан летить слідом: над маленькими круглими атолами Фаафу й Даалу, проліт на малій висоті над аеродромом Даалу, тоді на південь до атолу Таа. Ці атоли тихіші — тут більше рибальських сіл, ніж курортів, і на пляжах лежать витягнуті дерев'яні доні. Марйям рахує черепах у мілких лагунах унизу — три, чотири, п'ята, темні овали чітко видно на піску.\n\n*Навігація:* з Маамігілі на південь над атолом Фаафу, крейсерська 2500 футів, тоді проліт на малій висоті вздовж смуги Даалу. Далі на південь-південний схід через протоку до атолу Таа. Тімарафуші — на східному боці Таа; коротка смуга, у мусон можливий бічний вітер."
+      }
+    },
+    {
+      "from": "VRNT",
+      "to": "VRMO",
+      "via": [{ "airport": "VRMK", "action": "touch-and-go", "lat": 1.8583, "lon": 73.5197 }],
+      "briefing": {
+        "en": "**Ping 6 — The channel of a degree and a half.** Kandu crossed to the eastern chain at Laamu, and then took on the widest gap in the Maldives: the One and a Half Degree Channel, named for its latitude, a wide band of deep ocean between Laamu and the huge southern atoll of Huvadhu. Hassan makes a touch-and-go at Kadhdhoo on the rim of Laamu, then heads out over the channel. For twenty minutes there is nothing but blue. Then the rim of Huvadhu appears, one of the largest atolls in the world, its lagoon so wide that the far side is lost in the haze.\n\n*Navigation:* fly south-east from Thimarafushi to Laamu atoll at 2,500 ft and make a touch-and-go at Kadhdhoo. Then cross the One and a Half Degree Channel to the south-south-west, cruising 3,500 ft, to the northern rim of Huvadhu. Kooddoo lies on a small island on the north-eastern rim; runway with water close on both sides.",
+        "uk": "**Сигнал 6 — Протока Півтора Градуса.** Біля Лааму Канду перейшла на східний ланцюг, а тоді взялася за найширшу прогалину на Мальдівах — протоку Півтора Градуса, названу за широтою: широку смугу глибокого океану між Лааму й величезним південним атолом Хувадху. Хасан виконує торкання й зліт у Кадхдху на краю Лааму й виходить над протоку. Двадцять хвилин — нічого, крім синяви. А тоді з'являється край Хувадху, одного з найбільших атолів світу, з лагуною такою широкою, що протилежний берег губиться в імлі.\n\n*Навігація:* з Тімарафуші на південний схід до атолу Лааму на 2500 футах, торкання й зліт у Кадхдху. Тоді через протоку Півтора Градуса на південь-південний захід, крейсерська 3500 футів, до північного краю Хувадху. Кудду — на невеликому острові на північно-східному краю; з обох боків смуги близько вода."
+      }
+    },
+    {
+      "from": "VRMO",
+      "to": "VRMG",
+      "via": [
+        { "airport": "VRMT", "action": "low-pass", "lat": 0.4883, "lon": 72.9961 },
+        { "airport": "VRMR", "action": "low-pass", "lat": -0.3096, "lon": 73.4329 }
+      ],
+      "briefing": {
+        "en": "**Ping 7 — Crossing the line.** Kandu crossed Huvadhu's lagoon and swam out over the Equator. Hassan follows across the lagoon to Kaadedhdhoo for a low pass, then out over the Equatorial Channel; Mariyam marks the moment the GPS shows 0°00'. Fuvahmulah comes next, an unusual single-island atoll with no lagoon around it, famous among divers for its tiger sharks. Then Addu, the southernmost atoll. During the Second World War the British fleet used its lagoon as a secret anchorage, and from 1957 to 1976 the Royal Air Force ran a staging station on Gan, whose long runway is now the airport. The causeways that link Addu's islands are the longest roads in the Maldives.\n\n*Navigation:* fly south-west across Huvadhu's lagoon and make a low pass at Kaadedhdhoo, then turn south-east over the Equatorial Channel to Fuvahmulah for a second low pass, cruising 2,500 ft. Continue south-west to Addu atoll. Gan has a long runway on the southern rim of the atoll; prepare for the ocean crossing here.",
+        "uk": "**Сигнал 7 — Через лінію.** Канду перепливла лагуну Хувадху й вийшла за екватор. Хасан летить через лагуну до Каадедгду для прольоту на малій висоті, тоді над Екваторіальною протокою; Марйям позначає мить, коли GPS показує 0°00'. Далі Фувахмула — незвичний атол з одного острова без лагуни довкола, відомий серед дайверів своїми тигровими акулами. А тоді Адду, найпівденніший атол. У Другу світову британський флот використовував його лагуну як таємну стоянку, а з 1957 по 1976 рік Королівські ВПС тримали на острові Ган проміжну станцію, чия довга смуга тепер стала аеропортом. Дамби, що з'єднують острови Адду, — найдовші дороги Мальдів.\n\n*Навігація:* на південний захід через лагуну Хувадху, проліт на малій висоті над Каадедгду, тоді на південний схід над Екваторіальною протокою до Фувахмули для другого прольоту, крейсерська 2500 футів. Далі на південний захід до атолу Адду. Ган — довга смуга на південному краю атолу; тут готуйтеся до океанського перельоту."
+      }
+    },
+    {
+      "from": "VRMG",
+      "to": "FJDG",
+      "via": [
+        {
+          "name": { "en": "Peros Banhos atoll", "uk": "Атол Перус-Баньюш" },
+          "lat": -5.27,
+          "lon": 71.85
+        }
+      ],
+      "briefing": {
+        "en": "**Ping 8 — Four hundred miles of blue.** The last ping is the one Mariyam has been waiting for. After three weeks at sea Kandu reached the Chagos archipelago, a scatter of low atolls and submerged banks in the middle of the Indian Ocean, rich in seabirds and among the cleanest reefs on Earth, and came ashore on a quiet beach on Diego Garcia, its largest island. Hassan flies the long crossing at cruise altitude, with nothing below for over an hour but deep water and the shadows of clouds. Peros Banhos, a wide ring of tiny islands around an empty lagoon, is the first land. Then the long, narrow horseshoe of Diego Garcia appears, its lagoon green inside a rim of coconut palms.\n\n*Navigation:* this is an open-ocean leg of about 400 NM: plan fuel with generous reserves, check the weather for tropical showers, and cruise at FL100–FL140. Track south-south-west to Peros Banhos, then south-east to Diego Garcia. In reality the island is a restricted military facility, open to civil aircraft only in emergencies; long runway along the western arm of the atoll.",
+        "uk": "**Сигнал 8 — Чотириста миль синяви.** Останнього сигналу Марйям чекала найбільше. Після трьох тижнів у морі Канду дісталася архіпелагу Чагос — розсипу низьких атолів і підводних банок посеред Індійського океану, багатого на морських птахів, з одними з найчистіших рифів на Землі, — і вийшла на тихий пляж Дієго-Гарсії, найбільшого його острова. Хасан пролітає довгий перегін на крейсерській висоті: понад годину внизу нічого, крім глибокої води й тіней хмар. Перус-Баньюш — широке кільце крихітних острівців довкола порожньої лагуни — перша земля. А тоді з'являється довга вузька підкова Дієго-Гарсії з зеленою лагуною в обідку кокосових пальм.\n\n*Навігація:* це етап над відкритим океаном, близько 400 морських миль: плануйте пальне з великим запасом, перевірте прогноз на тропічні зливи, крейсерський ешелон FL100–FL140. Курс на південь-південний захід до Перус-Баньюш, тоді на південний схід до Дієго-Гарсії. Насправді острів — закритий військовий об'єкт, доступний цивільним літакам лише в аварійних випадках; довга смуга вздовж західного рукава атолу."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/RAF_Gan",
+    "https://en.wikipedia.org/wiki/Hanifaru",
+    "https://en.wikipedia.org/wiki/Atoll"
+  ]
+}

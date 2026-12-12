@@ -1,0 +1,241 @@
+{
+  "id": "world-vfr-th",
+  "countries": ["TH"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Thailand: Grandmother's Eightieth",
+    "uk": "Таїланд: Вісімдесятиліття бабусі"
+  },
+  "summary": {
+    "en": "A young pilot flies her grandmother from the royal beach town of Hua Hin to her home village on the Mekong for her eightieth birthday, and at every stop the old lady tells a story. Eleven legs past hilltop palaces, the River Kwai, the old capitals of Ayutthaya and Sukhothai, Lanna temples and the misty mountains of Mae Hong Son, to the Golden Triangle.",
+    "uk": "Молода пілотеса везе бабусю з королівського курортного Хуахіна до її рідного села на Меконгу на вісімдесятий день народження, і на кожній зупинці бабуся розповідає історію. Одинадцять етапів повз палаци на горах, річку Квай, старі столиці Аюттхаю й Сукхотхай, храми Ланни й туманні гори Мехонгсона — аж до Золотого трикутника."
+  },
+  "story": {
+    "en": "Grandmother Kham was born in Chiang Khong, a river town on the Mekong in the far north, and left it at seventeen to work in Bangkok. She married, raised four children, retired to the sea at Hua Hin and never went back. When the family began to plan her eightieth birthday, she said only one thing: \"I would like to see the river once more.\"\n\nHer granddaughter Ploy has just finished her commercial licence. The family's plan was a coach trip; Ploy's plan is a rented four-seater, a cushion for the right-hand seat and two weeks off work. Grandmother Kham has never flown in anything smaller than an airliner. She agrees at once.\n\nThe route is Ploy's, but the stories belong to her grandmother. Every stop is a memory, or a story her own grandmother told her, or something she read in the newspaper fifty years ago and never forgot. The palace on the hill at Phetchaburi where she went on a school trip. The bridge on the River Kwai and the uncle who would not talk about the war. The ruins of Ayutthaya, the old capital burned in 1767. Sukhothai, where every Thai child learns the nation began. Lampang with its horse carriages, Doi Inthanon, the roof of Thailand, and the mountain valleys of Mae Hong Son, where her husband once worked on the roads. And at the end the Golden Triangle and the Mekong, wide and brown, exactly as she remembers it.\n\nEach briefing is one of Grandmother Kham's stories. The south is flat and hot; the north is mountainous, often hazy in the dry season and cloudy in the rains. Fly early, and keep the grandmother comfortable.",
+    "uk": "Бабуся Кхам народилася в Чіангкхонгу, річковому містечку на Меконгу на крайній півночі, і поїхала звідти в сімнадцять, щоб працювати в Бангкоку. Вона вийшла заміж, виростила четверо дітей, на пенсії оселилася біля моря в Хуахіні — і так ніколи й не повернулася. Коли родина почала планувати її вісімдесятиліття, вона сказала тільки одне: «Я хотіла б ще раз побачити річку».\n\nЇї онука Плой щойно здобула комерційне свідоцтво пілота. Родина планувала автобусну поїздку; Плой — орендований чотиримісний літак, подушку на праве крісло й два тижні відпустки. Бабуся Кхам ніколи не літала нічим меншим за лайнер. Вона одразу погоджується.\n\nМаршрут — Плой, але історії належать бабусі. Кожна зупинка — спогад, або переказ її власної бабусі, або те, що вона п'ятдесят років тому прочитала в газеті й так і не забула. Палац на горі у Пхетчабурі, куди вона їздила зі школою. Міст на річці Квай і дядько, який не хотів говорити про війну. Руїни Аюттхаї, старої столиці, спаленої 1767 року. Сукхотхай, де, як вчать кожну тайську дитину, почався народ. Лампанг із кінними екіпажами, Дой Інтханон — дах Таїланду, і гірські долини Мехонгсона, де колись будував дороги її чоловік. А наприкінці — Золотий трикутник і Меконг, широкий і бурий, точнісінько такий, яким вона його пам'ятає.\n\nКожен брифінг — одна з бабусиних історій. Південь рівний і спекотний; північ гориста, у сухий сезон часто в серпанку, а в сезон дощів — у хмарах. Літайте зранку й дбайте, щоб бабусі було зручно."
+  },
+  "legs": [
+    {
+      "from": "VTPH",
+      "to": "VTPR",
+      "via": [
+        {
+          "name": {
+            "en": "Phra Nakhon Khiri, Phetchaburi",
+            "uk": "Пхра Накхон Кхірі, Пхетчабурі"
+          },
+          "lat": 13.1087,
+          "lon": 99.9379
+        }
+      ],
+      "briefing": {
+        "en": "**Story 1 — The palace on the hill.** \"When I was ten, the school took us by train to Phetchaburi,\" says Grandmother Kham as the beach of Hua Hin slides away under the wing. \"We climbed the hill in the heat, and the monkeys stole my rice.\" Phra Nakhon Khiri, the palace on the hill, was built for King Mongkut, Rama IV, in the middle of the 19th century: palace halls, a temple and a white chedi spread over three summits above the town. The king, a keen astronomer, used its observatory to watch the stars.\n\nHua Hin itself became a royal seaside town in the 1920s, when the king's summer palace was built by the beach. Ploy flies north along the coast, with the salt pans of Phetchaburi shining on the right, before turning inland to Ratchaburi.\n\n*Navigation:* depart Hua Hin to the north and follow the coast of the Gulf at 2,000 ft, then turn slightly inland to Phetchaburi and pass the hill palace west of the town at 1,500 ft above the ground. Continue north over rice fields and the Mae Klong river to Potaram; paved runway in flat country, watch for birds.",
+        "uk": "**Історія 1 — Палац на горі.** «Коли мені було десять, школа повезла нас поїздом до Пхетчабурі, — каже бабуся Кхам, поки пляж Хуахіна відпливає під крилом. — Ми дерлися на гору в спеку, а мавпи вкрали мій рис». Пхра Накхон Кхірі, палац на горі, збудували для короля Монгкута, Рами IV, у середині XIX століття: палацові зали, храм і біла чеді розкинулися на трьох вершинах над містом. Король, завзятий астроном, спостерігав із його обсерваторії зорі.\n\nСам Хуахін став королівським курортом у 1920-х, коли біля пляжу збудували літній палац короля. Плой летить на північ уздовж узбережжя, праворуч блищать солеварні Пхетчабурі, а тоді повертає вглиб суходолу до Ратчабурі.\n\n*Навігація:* з Хуахіна вилітайте на північ і йдіть уздовж узбережжя затоки на 2000 футах, тоді трохи вглиб суходолу до Пхетчабурі; палац на горі на захід від міста проходьте на 1500 футах над землею. Далі на північ над рисовими полями й річкою Меклонг до Потарама; бетонна смуга серед рівнини, стережіться птахів."
+      }
+    },
+    {
+      "from": "VTPR",
+      "to": "VTW7",
+      "via": [
+        {
+          "name": {
+            "en": "Bridge on the River Kwai",
+            "uk": "Міст через річку Квай"
+          },
+          "lat": 14.0407,
+          "lon": 99.5036
+        }
+      ],
+      "briefing": {
+        "en": "**Story 2 — The uncle who did not talk.** A short hop, and the grandmother's voice changes. Her uncle was one of the Asian labourers on the Burma Railway, the line the Japanese army forced prisoners of war and hundreds of thousands of workers from across Asia to build through the jungle in 1942 and 1943. Tens of thousands died. He came home, she says, but he never spoke of it, and he could not bear to see rice wasted.\n\nThe railway bridge at Kanchanaburi, made famous by a novel and a film, still carries trains over the Khwae Yai river, and the war cemeteries nearby hold the graves of thousands of prisoners. Ploy circles once, high and quiet, then lands at the River Kwai airstrip west of the town.\n\n*Navigation:* fly north-west from Potaram over sugar-cane fields at 2,000 ft to Kanchanaburi, find the river and the iron bridge north of the town, and pass it once at 1,500 ft above the ground. The River Kwai airstrip lies a few miles to the west; it is unpaved, with wooded hills beyond.",
+        "uk": "**Історія 2 — Дядько, який мовчав.** Короткий переліт, і голос бабусі змінюється. Її дядько був одним з азійських робітників на Бірманській залізниці — лінії, яку японська армія в 1942–1943 роках змусила будувати крізь джунглі військовополонених і сотні тисяч робітників з усієї Азії. Загинули десятки тисяч. Він повернувся, каже бабуся, але ніколи про це не говорив і не міг дивитися, як марнують рис.\n\nЗалізничний міст у Канчанабурі, прославлений романом і фільмом, досі перевозить поїзди через річку Кхвейяй, а на військових кладовищах неподалік поховано тисячі полонених. Плой робить одне коло, високо й тихо, і сідає на смугу River Kwai на захід від міста.\n\n*Навігація:* з Потарама летіть на північний захід над полями цукрової тростини на 2000 футах до Канчанабурі, знайдіть річку й залізний міст на північ від міста і пройдіть над ним один раз на 1500 футах над землею. Смуга River Kwai — за кілька миль на захід; ґрунтова, за нею лісисті пагорби."
+      }
+    },
+    {
+      "from": "VTW7",
+      "to": "VTX0",
+      "via": [
+        {
+          "name": {
+            "en": "Wat Phra Si Sanphet, Ayutthaya",
+            "uk": "Ват Пхра Сі Санпхет, Аюттхая"
+          },
+          "lat": 14.3558,
+          "lon": 100.5583,
+          "q": "Q781931"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 3 — The city on the island.** East across the central plain, a sea of rice paddies and canals, to Ayutthaya. \"My grandmother told me it was the most beautiful city in the world,\" says Kham, \"and that the Burmese burned it.\" Ayutthaya was the capital of Siam from 1351 until it was destroyed in 1767; European visitors in the 17th century compared it with London and Paris. The old city stands on an island where three rivers meet, and its ruins are a UNESCO World Heritage Site.\n\nThe three tall bell-shaped chedis of Wat Phra Si Sanphet, the royal temple inside the old palace grounds, are the city's emblem. Ploy lands at the flying club just south of town, where the members have heard about the birthday and have a cake waiting.\n\n*Navigation:* fly east from the River Kwai over the plain at 2,500 ft, crossing the Tha Chin river and countless canals. Find the river island of Ayutthaya and pass the three chedis at 1,500 ft above the ground. The flying club's short paved runway lies just south of the old city; watch for microlight traffic.",
+        "uk": "**Історія 3 — Місто на острові.** На схід через центральну рівнину, море рисових чеків і каналів, до Аюттхаї. «Моя бабуся казала, що це було найгарніше місто у світі, — розповідає Кхам, — і що бірманці його спалили». Аюттхая була столицею Сіаму з 1351 року, аж поки її не зруйнували 1767-го; європейські мандрівники XVII століття порівнювали її з Лондоном і Парижем. Старе місто стоїть на острові, де сходяться три річки, і його руїни внесено до Світової спадщини ЮНЕСКО.\n\nТри високі дзвоноподібні чеді Ват Пхра Сі Санпхет, королівського храму на території старого палацу, — емблема міста. Плой сідає в аероклубі трохи на південь від міста, де члени клубу вже почули про день народження й чекають із тортом.\n\n*Навігація:* від River Kwai летіть на схід над рівниною на 2500 футах, перетинаючи річку Тхачін і незліченні канали. Знайдіть річковий острів Аюттхаї і пройдіть повз три чеді на 1500 футах над землею. Коротка бетонна смуга аероклубу — одразу на південь від старого міста; зважайте на мікролайти."
+      }
+    },
+    {
+      "from": "VTX0",
+      "to": "VTPN",
+      "via": [
+        {
+          "name": {
+            "en": "Phra Prang Sam Yot, Lopburi",
+            "uk": "Пхра Пранг Сам Йот, Лопбурі"
+          },
+          "lat": 14.8026,
+          "lon": 100.6142
+        },
+        {
+          "name": {
+            "en": "Bueng Boraphet",
+            "uk": "Озеро Буенг Борапхет"
+          },
+          "lat": 15.6833,
+          "lon": 100.25,
+          "q": "Q476618"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 4 — Monkeys and lotus.** North to Lopburi, a town older than Ayutthaya, where King Narai kept his second capital in the 17th century. Its best-known temple is Phra Prang Sam Yot, three Khmer-style towers of laterite joined together, and its best-known residents are the hundreds of macaques that live among the ruins and are fed with a great banquet once a year. Grandmother Kham laughs: these are the monkeys' cousins from the first story.\n\nFurther north lies Bueng Boraphet, the largest freshwater swamp in Thailand, covered with lotus and full of water birds. Just beyond it, at Nakhon Sawan, the Ping and the Nan rivers join to become the Chao Phraya, the river of Bangkok. \"From here on,\" says Kham, \"we are going upstream.\"\n\n*Navigation:* fly north from Ayutthaya at 2,500 ft, keeping clear of the military airfields around Lopburi (contact them for crossing), pass the old town and its temple, then continue north-north-west over the plain to the lake. Nakhon Sawan lies on the river just west of it; paved runway close to the town.",
+        "uk": "**Історія 4 — Мавпи й лотоси.** На північ до Лопбурі, міста, старшого за Аюттхаю, де в XVII столітті король Нараї мав свою другу столицю. Найвідоміший його храм — Пхра Пранг Сам Йот, три з'єднані вежі з латериту в кхмерському стилі, а найвідоміші мешканці — сотні макак, що живуть серед руїн і раз на рік отримують великий бенкет. Бабуся Кхам сміється: це ж родичі мавп із першої історії.\n\nДалі на північ лежить Буенг Борапхет — найбільше прісноводне болото Таїланду, вкрите лотосами й повне водяних птахів. Трохи далі, у Накхонсавані, річки Пінг і Нан зливаються в Чаупхраю — річку Бангкока. «Відтепер, — каже Кхам, — ми летимо проти течії».\n\n*Навігація:* з Аюттхаї летіть на північ на 2500 футах, тримаючись осторонь військових аеродромів довкола Лопбурі (для перетину виходьте з ними на зв'язок), пройдіть повз старе місто й храм, тоді на північ-північний захід над рівниною до озера. Накхонсаван — на річці одразу на захід від нього; бетонна смуга біля міста."
+      }
+    },
+    {
+      "from": "VTPN",
+      "to": "VTPO",
+      "via": [
+        {
+          "name": {
+            "en": "Sukhothai Historical Park",
+            "uk": "Історичний парк Сукхотхай"
+          },
+          "lat": 17.0211,
+          "lon": 99.7036
+        }
+      ],
+      "briefing": {
+        "en": "**Story 5 — The dawn of happiness.** Sukhothai means \"dawn of happiness\", and it was the capital of the first great Thai kingdom in the 13th and 14th centuries. Every schoolchild learns about King Ramkhamhaeng and the stone inscription that describes a land where \"there is fish in the water and rice in the fields\". The old city's lotus-bud chedis, seated Buddhas and moats are a UNESCO World Heritage Site, together with Si Satchanalai and Kamphaeng Phet.\n\nGrandmother Kham has a different memory: Loy Krathong. Tradition says the festival of floating lotus-shaped baskets on the water in the full moon of November began here, and she saw it once as a young woman, thousands of candles on the ponds of the old city.\n\n*Navigation:* fly north-north-west from Nakhon Sawan along the Ping and then over the plain at 3,000 ft. The historical park lies west of the new town; pass its moats and ponds at 1,500 ft above the ground, then turn north to Sukhothai airport, a quiet paved runway set among rice fields.",
+        "uk": "**Історія 5 — Світанок щастя.** Сукхотхай означає «світанок щастя», і в XIII–XIV століттях це була столиця першого великого тайського королівства. Кожен школяр знає про короля Рамкхамхаенга й кам'яний напис, що описує край, де «у воді є риба, а в полях — рис». Чеді у формі бутонів лотоса, сидячі Будди й рови старого міста разом із Сісатчаналаєм і Кампхенгпхетом внесено до Світової спадщини ЮНЕСКО.\n\nУ бабусі Кхам інший спогад: Лой Кратхонг. За переказом, свято, коли в повню листопада пускають на воду кошички у формі лотосів, почалося саме тут, і вона бачила його раз, ще молодою, — тисячі свічок на ставках старого міста.\n\n*Навігація:* з Накхонсавана летіть на північ-північний захід уздовж Пінгу, а тоді над рівниною на 3000 футах. Історичний парк — на захід від нового міста; рови й ставки проходьте на 1500 футах над землею, тоді поверніть на північ до аеропорту Сукхотхай — тихої бетонної смуги серед рисових полів."
+      }
+    },
+    {
+      "from": "VTPO",
+      "to": "VTCL",
+      "via": [
+        {
+          "name": {
+            "en": "Si Satchanalai Historical Park",
+            "uk": "Історичний парк Сісатчаналай"
+          },
+          "lat": 17.426,
+          "lon": 99.7888
+        }
+      ],
+      "briefing": {
+        "en": "**Story 6 — The potters' city.** Just north of the airport, on a bend of the Yom river, lies Si Satchanalai, Sukhothai's twin city. Its kilns produced the glazed stoneware called Sangkhalok, which was traded across Asia; pieces have been found in shipwrecks as far away as the Philippines and Indonesia. Kham's mother kept one celadon bowl, chipped and precious, and said it came from here.\n\nThen the plains end. The hills of the north begin, covered with teak forest, and Ploy climbs over the first ridges towards Lampang, the old Lanna city on the Wang river, still known for its horse-drawn carriages.\n\n*Navigation:* depart Sukhothai to the north and pass the ruins on the Yom river at 2,000 ft, then climb to 5,500 ft and head north-north-west over forested hills; the ridges rise to about 4,000 ft. Descend into the Wang valley to Lampang. The airport lies on the southern edge of the city; paved runway, terrain on all sides.",
+        "uk": "**Історія 6 — Місто гончарів.** Одразу на північ від аеропорту, на вигині річки Йом, лежить Сісатчаналай — місто-близнюк Сукхотхаю. Його печі давали глазуровану кераміку, яку звали санкхалок і продавали по всій Азії; її уламки знаходили в затонулих кораблях аж біля Філіппін та Індонезії. Мати Кхам берегла одну селадонову мисочку, щерблену й дорогоцінну, і казала, що вона звідси.\n\nДалі рівнини закінчуються. Починаються пагорби півночі, вкриті тиковим лісом, і Плой набирає висоту над першими хребтами до Лампанга — старого міста Ланни на річці Ванг, що досі славиться кінними екіпажами.\n\n*Навігація:* з Сукхотхаю вилітайте на північ, руїни на річці Йом проходьте на 2000 футах, тоді наберіть 5500 футів і летіть на північ-північний захід над лісистими пагорбами; хребти сягають близько 4000 футів. Знижуйтеся в долину Вангу до Лампанга. Аеропорт — на південній околиці міста; бетонна смуга, з усіх боків рельєф."
+      }
+    },
+    {
+      "from": "VTCL",
+      "to": "VTCO",
+      "via": [
+        {
+          "name": {
+            "en": "Wat Phra That Lampang Luang",
+            "uk": "Ват Пхра Тхат Лампанг Луанг"
+          },
+          "lat": 18.2172,
+          "lon": 99.3889
+        }
+      ],
+      "briefing": {
+        "en": "**Story 7 — The wooden temple.** Lanna, the \"kingdom of a million rice fields\", ruled the north from Chiang Mai for centuries, with its own script, its own style and its own temples of carved teak. One of the finest is Wat Phra That Lampang Luang, a walled temple on a low mound south-west of Lampang, with an open wooden prayer hall and a golden chedi. Grandmother Kham went there with her husband the year they married.\n\nPloy then crosses the hills to Lamphun, even older than Chiang Mai: it was the capital of the Mon kingdom of Hariphunchai, and its great golden chedi stands in the centre of the town.\n\n*Navigation:* a short leg: fly south-west from Lampang to the temple at 3,500 ft, then climb to 5,000 ft over the Khun Tan range westwards and descend into the Ping valley to Lamphun. The airfield lies west of the town; its runway is unpaved, and the Chiang Mai control zone is close to the north: stay clear or ask for clearance.",
+        "uk": "**Історія 7 — Дерев'яний храм.** Ланна, «королівство мільйона рисових полів», століттями правила північчю з Чіангмая — зі своєю абеткою, своїм стилем і своїми храмами з різьбленого тику. Один із найкращих — Ват Пхра Тхат Лампанг Луанг, обнесений мурами храм на невисокому пагорбі на південний захід від Лампанга, з відкритою дерев'яною молитовною залою й золотою чеді. Бабуся Кхам їздила туди з чоловіком у рік їхнього весілля.\n\nДалі Плой перетинає пагорби до Лампхуна, ще старшого за Чіангмай: він був столицею монського королівства Харіпхунчай, і його велика золота чеді стоїть у центрі міста.\n\n*Навігація:* короткий етап: летіть на південний захід від Лампанга до храму на 3500 футах, тоді наберіть 5000 футів над хребтом Кхунтан на захід і знижуйтеся в долину Пінгу до Лампхуна. Аеродром — на захід від міста; смуга ґрунтова, а зона контролю Чіангмая зовсім поруч на півночі: тримайтеся осторонь або запитуйте дозвіл."
+      }
+    },
+    {
+      "from": "VTCO",
+      "to": "VTCS",
+      "via": [
+        {
+          "name": {
+            "en": "Doi Inthanon",
+            "uk": "Дой Інтханон"
+          },
+          "lat": 18.5922,
+          "lon": 98.4867,
+          "q": "Q1140075"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 8 — The roof of Thailand.** Doi Inthanon, at 2,565 m, is the highest mountain in Thailand. Its summit is covered with cloud forest, moss and rhododendrons, and on cold mornings in January there can be frost; tourists from Bangkok drive up in winter coats to see it. Near the top stand two chedis built for the king and queen. The mountain is named after King Inthawichayanon, one of the last kings of Chiang Mai, who loved these forests and asked for his ashes to be kept on the summit.\n\nGrandmother Kham has never seen frost. Ploy promises her a cool morning at least, and flies past the mountain's southern shoulder to Mae Sariang, a small town on the Yuam river close to the border.\n\n*Navigation:* fly west from Lamphun and climb to 7,500 ft; pass Doi Inthanon on its southern side, keeping well clear of the summit and its cloud, then follow the valleys west and descend to Mae Sariang. The runway is short and unpaved, at about 1,200 ft in a narrow valley; plan a careful approach.",
+        "uk": "**Історія 8 — Дах Таїланду.** Дой Інтханон заввишки 2565 м — найвища гора Таїланду. Її вершину вкриває хмарний ліс, мох і рододендрони, а холодного січневого ранку там буває іній; туристи з Бангкока приїздять подивитися на нього в зимових куртках. Біля вершини стоять дві чеді, збудовані на честь короля й королеви. Гору названо на честь короля Інтхавічаянона, одного з останніх королів Чіангмая, який любив ці ліси й заповів зберігати свій прах на вершині.\n\nБабуся Кхам ніколи не бачила інею. Плой обіцяє їй бодай прохолодний ранок і летить повз південне плече гори до Мехсаріанга — невеликого містечка на річці Юам біля кордону.\n\n*Навігація:* летіть на захід від Лампхуна, набираючи 7500 футів; Дой Інтханон обходьте з південного боку, тримаючись далеко від вершини та її хмар, тоді долинами на захід і знижуйтеся до Мехсаріанга. Смуга коротка й ґрунтова, на висоті близько 1200 футів у вузькій долині; заходьте на посадку обережно."
+      }
+    },
+    {
+      "from": "VTCS",
+      "to": "VTCH",
+      "via": [
+        {
+          "airport": "VTCK",
+          "action": "low-pass",
+          "lat": 18.8258,
+          "lon": 97.9312
+        }
+      ],
+      "briefing": {
+        "en": "**Story 9 — The road builder.** North up the valley of the Yuam, along the road that links the mountain towns of the far north-west. Kham's husband worked on this road as a young surveyor in the years when Mae Hong Son could be reached only by mule track or by air; she remembers his letters, full of landslides and leeches. Ploy makes a low pass over the little strip at Khun Yuam, where the valley opens among fields of wild sunflowers that bloom gold in November.\n\nMae Hong Son lies in a bowl of mountains near the border, often wrapped in morning fog: people call it the city of three mists. Above the town, on a hill, stand the white chedis of Wat Phra That Doi Kong Mu, built in the Shan style of the people who settled these valleys.\n\n*Navigation:* fly north up the Yuam valley at 5,500 ft with ridges of 5,000–6,000 ft on both sides, make a low pass at Khun Yuam, then continue north over the watershed into the Pai river valley and descend to Mae Hong Son. Morning fog is common; the runway is paved, with high terrain close to the west.",
+        "uk": "**Історія 9 — Будівник доріг.** На північ угору долиною Юаму, уздовж дороги, що з'єднує гірські містечка далекого північного заходу. Чоловік Кхам працював на цій дорозі молодим геодезистом у роки, коли до Мехонгсона можна було дістатися хіба що мулячою стежкою або літаком; вона пам'ятає його листи — суцільні зсуви й п'явки. Плой проходить на малій висоті над маленькою смугою в Кхунюамі, де долина розширюється серед полів диких соняшників, що в листопаді цвітуть золотом.\n\nМехонгсон лежить у чаші гір біля кордону, часто огорнутий ранковим туманом: його звуть містом трьох туманів. Над містом, на горі, стоять білі чеді Ват Пхра Тхат Дой Конг Му, збудовані в стилі шанів — народу, що заселив ці долини.\n\n*Навігація:* летіть на північ угору долиною Юаму на 5500 футах, обабіч — хребти 5000–6000 футів, пройдіть низько над Кхунюамом, тоді далі на північ через вододіл у долину річки Пай і знижуйтеся до Мехонгсона. Ранкові тумани — звична річ; смуга бетонна, високий рельєф зовсім близько на заході."
+      }
+    },
+    {
+      "from": "VTCH",
+      "to": "VTCR",
+      "via": [
+        {
+          "airport": "VTCI",
+          "action": "low-pass",
+          "lat": 19.372,
+          "lon": 98.4359
+        },
+        {
+          "name": {
+            "en": "Wat Rong Khun (White Temple)",
+            "uk": "Ват Ронг Кхун (Білий храм)"
+          },
+          "lat": 19.8242,
+          "lon": 99.7633
+        }
+      ],
+      "briefing": {
+        "en": "**Story 10 — Over the mountains.** The longest mountain leg. The road from Mae Hong Son to Pai and Chiang Mai is famous among motorcyclists for its hundreds of curves; from the air it is a thin thread draped over the ridges. Ploy makes a low pass over Pai, a small valley town of rice fields and guesthouses, then heads east past the great limestone massif of Doi Chiang Dao towards Chiang Rai.\n\nThe last landmark of the day is new: Wat Rong Khun, the White Temple south of Chiang Rai, built from 1997 by a local artist in dazzling white plaster and mirror glass. Grandmother Kham shakes her head. \"That wasn't here when I left,\" she says, and then, after a while: \"It is beautiful, though.\"\n\n*Navigation:* climb out of Mae Hong Son to the east to 7,500 ft, follow the road over the ridges to Pai and fly a low pass along its runway, then continue east, leaving Doi Chiang Dao well to your right, and descend into the Chiang Rai basin. Pass the White Temple at 1,500 ft above the ground and land at Rob Wiang, the old town airfield just west of the city.",
+        "uk": "**Історія 10 — Через гори.** Найдовший гірський етап. Дорога з Мехонгсона до Паю й Чіангмая славиться серед мотоциклістів сотнями поворотів; з повітря це тонка нитка, перекинута через хребти. Плой проходить на малій висоті над Паєм — невеликим долинним містечком серед рисових полів і гостьових будиночків, — тоді бере на схід, повз величезний вапняковий масив Дой Чіанг Дао, до Чіанграя.\n\nОстанній орієнтир дня — новий: Ват Ронг Кхун, Білий храм на південь від Чіанграя, який місцевий художник будує з 1997 року зі сліпучо-білого тиньку й дзеркального скла. Бабуся Кхам хитає головою. «Коли я їхала, цього тут не було», — каже вона, а тоді, помовчавши: «Але ж гарно».\n\n*Навігація:* з Мехонгсона наберіть висоту на схід до 7500 футів, ідіть уздовж дороги через хребти до Паю й пройдіть низько вздовж його смуги, тоді далі на схід, залишивши Дой Чіанг Дао далеко праворуч, і знижуйтеся в улоговину Чіанграя. Білий храм проходьте на 1500 футах над землею і сідайте в Роб Віанг — старому міському аеродромі одразу на захід від міста."
+      }
+    },
+    {
+      "from": "VTCR",
+      "to": "VTCA",
+      "via": [
+        {
+          "name": {
+            "en": "Chiang Saen on the Mekong",
+            "uk": "Чіангсаен на Меконгу"
+          },
+          "lat": 20.274,
+          "lon": 100.086
+        }
+      ],
+      "briefing": {
+        "en": "**Story 11 — The river.** The last leg is the one Kham has waited sixty years for. North across the rice fields of Chiang Rai to the Mekong at Sop Ruak, where the Ruak river flows into it and three countries meet: Thailand, Laos and Myanmar. This is the Golden Triangle, now a place of viewpoints and a giant golden Buddha on the bank. Ploy turns onto the river just below it, over the old walled town of Chiang Saen, and follows it down, wide and brown and fast, between the forested hills of Thailand and Laos.\n\nChiang Khong waits on the right bank. Kham points before Ploy can see anything: the temple roof, the market, the place where the fishermen used to catch the giant Mekong catfish, a fish as long as a boat. On the grass beside the runway the whole family is standing, with a banner and far too much food. Happy eightieth birthday, Grandmother.\n\n*Navigation:* fly north from Rob Wiang at 3,000 ft over the plain to the Mekong at Chiang Saen, with the Golden Triangle in sight a few miles upstream; stay on the Thai side of the river and do not cross the border. Then follow the river east and south-east to Chiang Khong. The airstrip is short and unpaved: check the wind, plan a precise approach and land with care.",
+        "uk": "**Історія 11 — Річка.** Останній етап — той, на який Кхам чекала шістдесят років. На північ через рисові поля Чіанграя до Меконгу біля Соп Руака, де в нього впадає річка Руак і сходяться три країни: Таїланд, Лаос і М'янма. Це Золотий трикутник — тепер місце оглядових майданчиків і велетенського золотого Будди на березі. Плой виходить на річку трохи нижче, над старим обнесеним валами містом Чіангсаен, і йде вниз за течією — широкою, бурою й бистрою — між лісистими пагорбами Таїланду й Лаосу.\n\nЧіангкхонг чекає на правому березі. Кхам показує рукою, ще коли Плой нічого не бачить: дах храму, ринок, місце, де рибалки колись ловили гігантського меконгського сома — рибу завдовжки з човен. На траві біля смуги стоїть уся родина з транспарантом і геть забагато їжі. З вісімдесятиліттям, бабусю.\n\n*Навігація:* з Роб Віанга летіть на північ на 3000 футах над рівниною до Меконгу біля Чіангсаена, маючи Золотий трикутник у полі зору за кілька миль вище за течією; тримайтеся тайського берега й не перетинайте кордону. Далі вздовж річки на схід і південний схід до Чіангкхонга. Смуга коротка й ґрунтова: перевірте вітер, сплануйте точний захід і сідайте обережно."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Phra_Nakhon_Khiri_Historical_Park",
+    "https://en.wikipedia.org/wiki/Burma_Railway",
+    "https://en.wikipedia.org/wiki/Ayutthaya_Historical_Park",
+    "https://en.wikipedia.org/wiki/Sukhothai_Historical_Park",
+    "https://en.wikipedia.org/wiki/Doi_Inthanon"
+  ]
+}

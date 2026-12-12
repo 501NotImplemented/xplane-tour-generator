@@ -1,0 +1,123 @@
+{
+  "id": "world-vfr-christmas-cocos",
+  "countries": ["ID", "CX", "CC"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Java to the Cocos: Postcards from the Edge of the Map",
+    "uk": "Від Яви до Кокосових: листівки з краю мапи"
+  },
+  "summary": {
+    "en": "A ferry pilot delivers a turboprop from Central Java to the Cocos (Keeling) Islands and sends her daughter a postcard from every stop. Five legs past the temples of Borobudur and Prambanan and the volcanoes of Java, then out over the Indian Ocean to Christmas Island and the coral atoll where the cruiser Emden met its end.",
+    "uk": "Пілотеса-перегонниця доставляє турбогвинтовий літак із Центральної Яви на Кокосові (Кілінг) острови й з кожної зупинки надсилає доньці листівку. П'ять етапів повз храми Боробудур і Прамбанан та вулкани Яви, а тоді над Індійським океаном до острова Різдва й коралового атолу, де знайшов свій кінець крейсер «Емден»."
+  },
+  "story": {
+    "en": "Rina Wulandari makes her living flying other people's aircraft to places they cannot fly them themselves. This job is the longest overwater ferry of her career: a small twin turboprop, bought by an island charter company, to be delivered from Semarang to the Cocos (Keeling) Islands, two tiny Australian territories in the Indian Ocean far south-west of Java. From the south coast of Java to Christmas Island is more than two hundred nautical miles of open sea, and from there to the Cocos it is more than five hundred.\n\nHer daughter Dewi is nine and collects postcards. Before every trip Rina promises one from every stop, and before this trip Dewi made her promise something harder: to write on each card one true thing that Dewi can tell her class.\n\nThe true things are easy to find. The first cards come from Java, an island of volcanoes and temples: Borobudur, the largest Buddhist monument in the world, built in the 9th century; Prambanan, the great Hindu temple of the same age; the steaming Dieng plateau with some of the oldest temples on the island. Then the south coast at Pangandaran, the last land for a long time.\n\nChristmas Island is a mountain of rainforest rising out of deep ocean, named by an English captain who sighted it on Christmas Day in 1643; every year millions of red crabs march from its forest to the sea. The Cocos are the opposite: a ring of low coral islands around a turquoise lagoon, with palm trees and almost no height at all. At North Keeling, in November 1914, the Australian cruiser *Sydney* forced the German raider *Emden* aground in the Royal Australian Navy's first ship-to-ship battle.\n\nEach briefing is one of Rina's postcards. Plan fuel with generous reserves for the ocean legs, check the weather at the destination before you leave, and remember that there is nowhere else to go.",
+    "uk": "Ріна Вуландарі заробляє на життя тим, що переганяє чужі літаки туди, куди власники не можуть долетіти самі. Це замовлення — найдовший океанський переліт у її кар'єрі: невеликий двомоторний турбогвинтовий літак, куплений острівною чартерною компанією, треба доставити із Семаранга на Кокосові (Кілінг) острови — дві крихітні австралійські території в Індійському океані далеко на південний захід від Яви. Від південного узбережжя Яви до острова Різдва — понад двісті морських миль відкритого моря, а звідти до Кокосових — понад п'ятсот.\n\nЇї доньці Деві дев'ять років, і вона збирає листівки. Перед кожною подорожжю Ріна обіцяє листівку з кожної зупинки, а перед цією Деві змусила її пообіцяти щось складніше: написати на кожній картці одну правдиву річ, яку Деві зможе розповісти в класі.\n\nПравдиві речі знайти легко. Перші листівки — з Яви, острова вулканів і храмів: Боробудур, найбільша буддійська пам'ятка світу, збудована в IX столітті; Прамбанан, великий індуїстський храм тієї ж доби; паруюче плато Дієнг з одними з найдавніших храмів острова. Далі південне узбережжя біля Пангандарана — остання земля на довгий час.\n\nОстрів Різдва — гора тропічного лісу, що здіймається з глибокого океану; її назвав англійський капітан, який побачив острів на Різдво 1643 року, і щороку мільйони червоних крабів рушають із його лісу до моря. Кокосові — протилежність: перстень низьких коралових острівців довкола бірюзової лагуни, з пальмами й майже без жодної висоти. Біля Північного Кілінгу в листопаді 1914 року австралійський крейсер «Сідней» змусив німецький рейдер «Емден» викинутися на берег — у першому корабельному бою Королівського австралійського флоту.\n\nКожен брифінг — одна з Ріниних листівок. Плануйте пальне на океанських етапах із щедрим запасом, перевіряйте погоду в пункті призначення перед вильотом і пам'ятайте, що більше летіти нікуди."
+  },
+  "legs": [
+    {
+      "from": "WAHS",
+      "to": "WARJ",
+      "via": [
+        {
+          "name": {
+            "en": "Borobudur",
+            "uk": "Боробудур"
+          },
+          "lat": -7.6079,
+          "lon": 110.2038
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 1 — The mountain of stone.** *True thing for Dewi's class: Borobudur is the largest Buddhist monument in the world.* Rina collects the aircraft at Semarang on the north coast, runs the engines, signs the papers and flies south over the green saddle between the volcanoes Merbabu and Sumbing towards the Kedu plain. There, among palm groves and rice fields, Borobudur rises like a stepped hill of grey stone. It was built in the 9th century, abandoned, buried under volcanic ash and jungle, and restored in the 20th century; its terraces carry more than two thousand relief panels and hundreds of Buddha statues. Pilgrims walk around it clockwise, level by level, towards the top.\n\nThen a short hop east to Yogyakarta, the old royal city of Java.\n\n*Navigation:* depart Semarang to the south, climb to 7,500 ft through the pass between the volcanoes, keeping clear of Merbabu (10,300 ft) to your left, and descend over the Kedu plain to pass Borobudur at 3,500 ft. Continue east to Yogyakarta Adisutjipto, a busy airport shared with the Air Force Academy; follow the controller's instructions.",
+        "uk": "**Листівка 1 — Гора з каменю.** *Правдива річ для Девиного класу: Боробудур — найбільша буддійська пам'ятка у світі.* Ріна забирає літак у Семаранзі на північному узбережжі, ганяє двигуни, підписує папери й летить на південь над зеленою сідловиною між вулканами Мербабу й Сумбінг до рівнини Кеду. Там, серед пальмових гаїв і рисових полів, Боробудур здіймається, наче ступінчастий пагорб із сірого каменю. Його збудували в IX столітті, покинули, поховали під вулканічним попелом і джунглями, а відновили в XX столітті; на його терасах понад дві тисячі рельєфів і сотні статуй Будди. Прочани обходять його за годинниковою стрілкою, рівень за рівнем, до вершини.\n\nДалі короткий переліт на схід, до Джок'якарти — старого королівського міста Яви.\n\n*Навігація:* із Семаранга вилітайте на південь, наберіть 7500 футів через перевал між вулканами, тримаючись осторонь Мербабу (10 300 футів) ліворуч, і знижуйтеся над рівниною Кеду, щоб пройти Боробудур на 3500 футах. Далі на схід до Адісутджипто в Джок'якарті — жвавого аеропорту, спільного з Академією ВПС; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "WARJ",
+      "to": "WICP",
+      "via": [
+        {
+          "name": {
+            "en": "Prambanan",
+            "uk": "Прамбанан"
+          },
+          "lat": -7.752,
+          "lon": 110.4915
+        },
+        {
+          "name": {
+            "en": "Dieng Plateau temples",
+            "uk": "Храми плато Дієнг"
+          },
+          "lat": -7.2049,
+          "lon": 109.9067
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 2 — Temples in the clouds.** *True thing: Java has more than a hundred volcanoes, and some of them have temples on top.* Rina takes off from Yogyakarta, where the Air Force museum keeps the aircraft of Indonesia's first aviators, and turns east for one look at Prambanan: a compound of tall, pointed Hindu temples from the 9th century, dedicated to Shiva, Vishnu and Brahma, with the stories of the Ramayana carved around their walls.\n\nThen north-west, past the smoking cone of Merapi, one of the most active volcanoes in the world, and up to the Dieng plateau, a caldera at about 2,000 m with sulphur springs, coloured lakes and some of the oldest Hindu temples in Java, small stone shrines standing in the mist. The day ends at Purbalingga, in the foothills of Mount Slamet.\n\n*Navigation:* depart Yogyakarta to the east, pass Prambanan at 3,000 ft, then climb north-west to 9,500 ft, keeping well clear of Merapi and its ash, and pass the Dieng plateau between the volcanoes Sindoro and Prau. Descend west to Purbalingga; the runway lies in a valley at about 800 ft with high terrain to the north.",
+        "uk": "**Листівка 2 — Храми в хмарах.** *Правдива річ: на Яві понад сотня вулканів, і на деяких із них стоять храми.* Ріна злітає з Джок'якарти, де музей ВПС береже літаки перших авіаторів Індонезії, і повертає на схід, щоб глянути на Прамбанан: комплекс високих гостроверхих індуїстських храмів IX століття, присвячених Шиві, Вішну й Брахмі, зі сценами «Рамаяни», вирізьбленими довкола стін.\n\nДалі на північний захід, повз курний конус Мерапі, одного з найактивніших вулканів світу, і вгору до плато Дієнг — кальдери на висоті близько 2000 м із сірчаними джерелами, різнобарвними озерами та одними з найдавніших індуїстських храмів Яви: невеликими кам'яними святилищами, що стоять у тумані. День закінчується в Пурбалінзі, біля підніжжя гори Сламет.\n\n*Навігація:* з Джок'якарти вилітайте на схід, Прамбанан проходьте на 3000 футах, тоді набирайте висоту на північний захід до 9500 футів, тримаючись далеко від Мерапі та її попелу, і пройдіть плато Дієнг між вулканами Сіндоро й Прау. Знижуйтеся на захід до Пурбалінґґи; смуга лежить у долині на висоті близько 800 футів, на півночі високий рельєф."
+      }
+    },
+    {
+      "from": "WICP",
+      "to": "WI1A",
+      "via": [
+        {
+          "airport": "WIHL",
+          "action": "touch-and-go",
+          "lat": -7.6449,
+          "lon": 109.034
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 3 — The last coast.** *True thing: from the south coast of Java, the next land due south is Antarctica.* Well, almost: Christmas Island lies in between, and that is where Rina is going. Today is a short positioning flight to the south coast, with a touch-and-go at Cilacap, the port town on the estuary behind the long island of Nusakambangan, to practise the landing technique she will need on the islands.\n\nShe ends the day at Nusawiru, the airstrip of Pangandaran, a fishing town and beach resort on a narrow neck of land between two bays. The peninsula beyond it is a forested nature reserve with monkeys, hornbills and sea caves. Tonight Rina checks the weather charts for the ocean, fills the ferry tanks to the brim and goes to bed early.\n\n*Navigation:* depart Purbalingga to the south at 3,500 ft over the rice plains to Cilacap; fly a touch-and-go there, then follow the coast west across the Segara Anakan lagoon to Pangandaran at 2,000 ft. Nusawiru lies a few miles west of the town, close to the beach; the runway is paved, with the sea breeze across it in the afternoon.",
+        "uk": "**Листівка 3 — Останній берег.** *Правдива річ: якщо від південного узбережжя Яви летіти прямо на південь, наступною землею буде Антарктида.* Ну, майже: посередині лежить острів Різдва, і саме туди летить Ріна. Сьогодні — короткий перегін до південного узбережжя з торканням смуги в Чилачапі, портовому місті в гирлі за довгим островом Нусакамбанган, щоб потренувати посадку, яка знадобиться на островах.\n\nДень закінчується в Нусавіру — аеродромі Пангандарана, рибальського містечка й пляжного курорту на вузькому перешийку між двома затоками. Півострів за ним — лісистий заповідник із мавпами, птахами-носорогами й морськими печерами. Увечері Ріна перевіряє погодні карти над океаном, заливає перегінні баки по вінця й рано лягає спати.\n\n*Навігація:* з Пурбалінґґи вилітайте на південь на 3500 футах над рисовими рівнинами до Чилачапа; виконайте там торкання й відхід, тоді вздовж узбережжя на захід через лагуну Сеґара-Анакан до Пангандарана на 2000 футах. Нусавіру — за кілька миль на захід від містечка, біля самого пляжу; смуга бетонна, по обіді впоперек дме морський бриз."
+      }
+    },
+    {
+      "from": "WI1A",
+      "to": "YPXM",
+      "via": [
+        {
+          "name": {
+            "en": "Flying Fish Cove, Christmas Island",
+            "uk": "Бухта Летючої Риби, острів Різдва"
+          },
+          "lat": -10.4217,
+          "lon": 105.6781
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 4 — The island of crabs.** *True thing: every year, at the start of the wet season, tens of millions of red crabs walk from the forest of Christmas Island to the sea to lay their eggs, and the roads are closed for them.* Rina departs at first light, the green Pangandaran peninsula falls behind, and then there is only the ocean: more than two hundred miles of deep blue water over the Java Trench, one of the deepest places in the Indian Ocean.\n\nChristmas Island appears as a dark line on the horizon long before the coast: a forested plateau rising in cliffs and terraces straight out of the sea. An English captain named it when he passed on Christmas Day in 1643. Rina flies along the north coast over Flying Fish Cove, the only settlement's harbour, where the first party of settlers landed in 1888, and lands on the plateau.\n\n*Navigation:* depart Nusawiru with the peninsula off your left wing and turn south-west onto the ocean track, climbing to your cruise level (FL100–FL150). Make position reports and keep a close watch on fuel and weather; tropical showers are common. Descend over the sea to arrive at the north coast, pass Flying Fish Cove at 1,500 ft, and land at the airport on the plateau above the cliffs (about 900 ft); expect turbulence and gusts near the cliff edge.",
+        "uk": "**Листівка 4 — Острів крабів.** *Правдива річ: щороку на початку сезону дощів десятки мільйонів червоних крабів вирушають із лісу острова Різдва до моря, щоб відкласти яйця, і заради них перекривають дороги.* Ріна вилітає на світанку, зелений півострів Пангандаран лишається позаду, а далі — тільки океан: понад двісті миль глибокої синьої води над Зондським жолобом, одним із найглибших місць Індійського океану.\n\nОстрів Різдва з'являється темною смугою на обрії задовго до берега: лісисте плато, що здіймається стрімчаками й терасами просто з моря. Англійський капітан назвав його, пропливаючи повз на Різдво 1643 року. Ріна летить уздовж північного берега над бухтою Летючої Риби, гаванню єдиного поселення, де 1888 року висадилися перші поселенці, і сідає на плато.\n\n*Навігація:* з Нусавіру вилітайте, маючи півострів ліворуч, і повертайте на південний захід на океанську лінію шляху, набираючи крейсерський ешелон (FL100–FL150). Передавайте доповіді про місцеперебування й пильно стежте за пальним і погодою: тропічні зливи тут звична річ. Знижуйтеся над морем до північного берега, бухту Летючої Риби проходьте на 1500 футах і сідайте в аеропорту на плато над стрімчаками (близько 900 футів); біля краю стрімчака чекайте турбулентності й поривів."
+      }
+    },
+    {
+      "from": "YPXM",
+      "to": "YPCC",
+      "via": [
+        {
+          "name": {
+            "en": "North Keeling Island (Pulu Keeling National Park)",
+            "uk": "Острів Північний Кілінг (національний парк Пулу-Кілінг)"
+          },
+          "lat": -11.8333,
+          "lon": 96.8167
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 5 — The ring in the ocean.** *True thing: in 1914 a German warship was beaten in a battle here and ran aground on a tiny island, and pieces of it still lie on the reef.* The longest leg: more than five hundred miles of open ocean, with nothing in between. The first sign of the Cocos is North Keeling, a lonely horseshoe of coral and forest north of the main atoll, now a national park full of seabirds. On 9 November 1914 the German light cruiser *Emden* sent a landing party to destroy the cable and radio station on Direction Island; the Australian cruiser *Sydney* arrived, and after a running battle the burning *Emden* was driven onto the reef of North Keeling.\n\nThen the main atoll: a ring of low islands around a lagoon of every shade of blue. The Clunies-Ross family ran the islands as a coconut plantation from the 1820s until 1978. Rina lands on West Island and writes the last card under a palm tree.\n\n*Navigation:* depart Christmas Island to the west at your cruise level and fly the long ocean leg with regular position reports; check the Cocos weather before passing the point of no return. Descend to 2,000 ft near North Keeling and pass it without circling low over the bird colonies, then continue south 20 NM to the main atoll. West Island's runway runs along the narrow island; the low islands are hard to see until close, and the trade winds blow across the runway.",
+        "uk": "**Листівка 5 — Перстень в океані.** *Правдива річ: 1914 року тут розбили в бою німецький військовий корабель, він викинувся на крихітний острів, і його уламки досі лежать на рифі.* Найдовший етап: понад п'ятсот миль відкритого океану, і нічого посередині. Перша ознака Кокосових — Північний Кілінг, самотня підкова з коралів і лісу на північ від головного атолу, тепер національний парк, повний морських птахів. 9 листопада 1914 року німецький легкий крейсер «Емден» висадив десант, щоб знищити кабельну й радіостанцію на острові Дірекшн; підійшов австралійський крейсер «Сідней», і після погоні з перестрілкою палаючий «Емден» викинувся на риф Північного Кілінгу.\n\nДалі головний атол: перстень низьких острівців довкола лагуни всіх відтінків синього. Родина Клуніс-Росс керувала островами як кокосовою плантацією з 1820-х аж до 1978 року. Ріна сідає на Вест-Айленді, передає ключі й пише останню листівку під пальмою.\n\n*Навігація:* з острова Різдва вилітайте на захід на крейсерському ешелоні й виконуйте довгий океанський етап із регулярними доповідями про місцеперебування; перевірте погоду на Кокосових, перш ніж минути точку неповернення. Біля Північного Кілінгу знизьтеся до 2000 футів і пройдіть повз нього, не кружляючи низько над пташиними колоніями, тоді ще 20 миль на південь до головного атолу. Смуга Вест-Айленда тягнеться вздовж вузького острова; низькі острівці важко побачити здалеку, а пасати дмуть упоперек смуги."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Cocos",
+    "https://en.wikipedia.org/wiki/Christmas_Island",
+    "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands",
+    "https://en.wikipedia.org/wiki/Borobudur"
+  ]
+}

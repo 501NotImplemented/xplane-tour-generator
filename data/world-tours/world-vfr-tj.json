@@ -1,0 +1,98 @@
+{
+  "id": "world-vfr-tj",
+  "countries": ["TJ", "UZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Tajikistan: Water from the Roof of the World",
+    "uk": "Таджикистан: Вода з Даху світу"
+  },
+  "summary": {
+    "en": "A documentary crew follows the water of the Pamirs from the high valley of Khorog down the Panj, across the Vakhsh and over the Fann mountains to the Syr Darya and the Fergana valley. Five demanding mountain legs from one of the hardest airfields in Central Asia to the orchards of the Silk Road.",
+    "uk": "Знімальна група йде за водою Паміру — від високої долини Хорога вниз Пянджем, через Вахш і понад Фанськими горами до Сирдар'ї та Ферганської долини. П'ять непростих гірських етапів від одного з найскладніших аеродромів Центральної Азії до садів Шовкового шляху."
+  },
+  "story": {
+    "en": "Laylo Rahimova makes documentaries about water. Her last film followed a single raindrop through a city; her new one is far more ambitious. More than half of Tajikistan is above 3,000 metres, and its glaciers feed the great rivers of Central Asia. Laylo wants to film that water from the air, from the ice of the Pamirs to the orchards of the plains, in one continuous journey.\n\nHer crew is small: a camera operator, a sound engineer who has never flown in anything smaller than an airliner, and Farhod, a mountain pilot from Khorog who learned to fly in the narrow valleys of the Pamirs, where the approach to his home airfield runs between rock walls with the river below.\n\nThe film has five scenes, and the route follows them. It begins at Khorog, where the Gunt river meets the Panj at almost 7,000 ft. It follows the Panj downstream through its deep gorge to Kalai-Khumb and out to the hills of Kulyab, then crosses to the Vakhsh, the river of the great Nurek dam, and the warm cotton valleys around Bokhtar. It passes the old gate of Hisor near the capital, climbs over the Fann mountains by the turquoise lake of Iskanderkul, and descends to Khujand on the Syr Darya, the city Alexander the Great founded at the edge of his empire. The last scene crosses into Uzbekistan, to the Fergana valley, where the rivers spread into canals, silk and gardens.\n\nThese are serious mountain legs. Fly them in clear morning weather, keep the high ground beside you and the valley under you, and let the water show you the way.",
+    "uk": "Лайло Рахімова знімає документальні фільми про воду. Її останній фільм простежив шлях однієї дощової краплі через місто; новий — куди амбітніший. Понад половина Таджикистану лежить вище трьох тисяч метрів, і його льодовики живлять великі ріки Центральної Азії. Лайло хоче зняти цю воду з повітря — від криги Паміру до садів рівнин — однією безперервною подорожжю.\n\nГрупа в неї маленька: оператор, звукорежисер, який ніколи не літав нічим меншим за лайнер, і Фарход — гірський пілот із Хорога, що вчився літати у вузьких памірських долинах, де захід на його рідний аеродром пролягає між скельними стінами над річкою.\n\nУ фільмі п'ять сцен, і маршрут іде за ними. Він починається в Хорозі, де Гунт упадає в Пяндж на висоті майже 2100 метрів. Іде Пянджем униз за течією, глибокою ущелиною до Калаї-Хумба й далі до пагорбів Куляба, тоді переходить на Вахш — ріку великої Нурекської греблі — і в теплі бавовняні долини довкола Бохтара. Минає давню браму Гісара біля столиці, підіймається над Фанськими горами повз бірюзове озеро Іскандеркуль і спускається до Худжанда на Сирдар'ї — міста, яке Олександр Македонський заснував на краю своєї імперії. Остання сцена переносить в Узбекистан, у Ферганську долину, де ріки розтікаються каналами, шовком і садами.\n\nЦе серйозні гірські етапи. Літайте ясного ранку, тримайте високі гори обабіч, а долину під собою, і дозвольте воді показати вам дорогу."
+  },
+  "legs": [
+    {
+      "from": "UTOD",
+      "to": "UTDK",
+      "via": [
+        {
+          "name": { "en": "Panj valley at Kalai-Khumb", "uk": "Долина Пянджу біля Калаї-Хумба" },
+          "lat": 38.44,
+          "lon": 70.77
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The river gorge.** The film opens at dawn on the apron at Khorog, the capital of the Pamirs, with the Gunt river roaring into the Panj beside the runway. Farhod has flown out of this valley a thousand times and still treats it with respect: the walls rise thousands of feet on both sides and there is only one way out. They follow the Panj north, a grey-green torrent in a gorge so deep the sun reaches the water only at midday. Across the river, a stone's throw away, lie the villages of Afghan Badakhshan, their fields terraced on the opposite slope. At Kalai-Khumb the gorge opens, and the road climbs west over the pass towards Kulyab.\n\n*Navigation:* depart Khorog down the valley and follow the Panj north, staying on the Tajik side of the river at 10,500 ft or above, high enough to turn back in the gorge. At Kalai-Khumb turn west over the hills by the Shuroobod road, then descend over the hills to Kulyab. Khorog lies at about 6,800 ft: fly this leg only in clear morning weather and calm winds.",
+        "uk": "**Сцена 1 — Річкова ущелина.** Фільм починається на світанку на пероні Хорога, столиці Паміру, де поруч зі смугою Гунт з гуркотом впадає в Пяндж. Фарход вилітав із цієї долини тисячу разів і досі ставиться до неї з повагою: стіни здіймаються на тисячі футів з обох боків, і вихід звідси лише один. Вони йдуть за Пянджем на північ — сіро-зеленим потоком в ущелині, такій глибокій, що сонце сягає води лише опівдні. На тому березі, за кілька кроків, — кишлаки афганського Бадахшану з терасованими полями на протилежному схилі. Біля Калаї-Хумба ущелина розкривається, і дорога підіймається на захід через перевал до Куляба.\n\n*Навігація:* злітайте з Хорога вниз долиною й ідіть уздовж Пянджу на північ, тримаючись таджицького берега, на 10 500 футах або вище — так, щоб в ущелині можна було розвернутися. Біля Калаї-Хумба повертайте на захід над горами вздовж дороги через Шурообод, тоді знижуйтеся над пагорбами до Куляба. Хорог лежить на висоті близько 6800 футів: літайте цей етап лише ясного ранку при слабкому вітрі."
+      }
+    },
+    {
+      "from": "UTDK",
+      "to": "UTDT",
+      "via": [{ "airport": "UT1B", "action": "low-pass", "lat": 37.6406, "lon": 69.6462 }],
+      "briefing": {
+        "en": "**Scene 2 — Where the river slows.** After the gorge, the second scene is about release. South of Kulyab the mountains fall back and the Panj slows and spreads out into a wide braided bed of gravel bars and channels, the border river with Afghanistan on the far bank. The sound engineer, white-knuckled for the whole first leg, finally relaxes and records the wind. Farhod flies a low pass over the small Moskovskiy airfield in the river plain, and the camera catches the water spreading in the sun to the south. Then they turn north-west over dry hills to the valley of the Vakhsh and the market town of Bokhtar.\n\n*Navigation:* fly south from Kulyab over low hills, cruise 3,500 ft, and fly a low pass along the runway at Moskovskiy; stay well north of the river. Then turn north-west across the hills to the Vakhsh valley. Bokhtar airport lies on the flat valley floor; hot afternoons and dust haze are common in summer.",
+        "uk": "**Сцена 2 — Де ріка сповільнюється.** Після ущелини друга сцена — про звільнення. На південь від Куляба гори відступають, і Пяндж сповільнюється й розливається широким переплетеним руслом галькових кіс і проток — прикордонна ріка з Афганістаном на тому березі. Звукорежисер, який увесь перший етап стискав підлокітник, нарешті розслабляється й записує вітер. Фарход проходить на малій висоті над маленьким аеродромом Московський на приріковій рівнині, і камера ловить воду, що розтікається на сонці південніше. Тоді вони повертають на північний захід над сухими пагорбами до долини Вахшу й торгового міста Бохтар.\n\n*Навігація:* з Куляба на південь над невисокими пагорбами, крейсерська 3500 футів; пройдіть на малій висоті вздовж смуги Московського, тримаючись далеко на північ від ріки. Далі на північний захід через пагорби до долини Вахшу. Аеропорт Бохтара — на рівному дні долини; улітку спекотні пообіддя й пилове марево."
+      }
+    },
+    {
+      "from": "UTDT",
+      "to": "UTDD",
+      "via": [
+        {
+          "name": { "en": "Hisor Fortress", "uk": "Гісарська фортеця" },
+          "lat": 38.51,
+          "lon": 68.55
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The gate of Hisor.** The Vakhsh feeds the cotton fields around Bokhtar, and upstream, out of sight in the mountains, it is held back by the Nurek dam, one of the tallest dams in the world at about 300 metres. Laylo films the canals spreading the river across the valley like veins in a leaf. Then Farhod climbs north over the hills into the wide Hisor valley. West of the capital stands the gate of Hisor Fortress, two round towers of brick and an arch between them, guarding the old road through the valley; nearby are the remains of a madrasa and a caravanserai. Dushanbe itself was once just a village with a Monday market — its name means Monday in Tajik.\n\n*Navigation:* fly north from Bokhtar over the hills at 5,500 ft, descend into the Hisor valley and pass the fortress at 1,500 ft AGL or above. Then turn east along the valley to Dushanbe. Dushanbe International is a busy airport on the city's south-east side, with high mountains to the north.",
+        "uk": "**Сцена 3 — Брама Гісара.** Вахш напуває бавовняні поля довкола Бохтара, а вище за течією, поза полем зору в горах, його стримує Нурекська гребля — одна з найвищих у світі, близько трьохсот метрів. Лайло знімає канали, що розносять ріку долиною, як прожилки листка. Тоді Фарход набирає висоту на північ над пагорбами в широку Гісарську долину. На захід від столиці стоїть брама Гісарської фортеці — дві круглі цегляні вежі й арка між ними, що стереже давню дорогу долиною; поруч — рештки медресе й караван-сараю. Сам Душанбе колись був лише селом із базаром по понеділках — таджицькою його назва й означає «понеділок».\n\n*Навігація:* з Бохтара на північ над пагорбами на 5500 футах, знижуйтеся в Гісарську долину й проходьте фортецю не нижче 1500 футів над землею. Далі на схід долиною до Душанбе. Міжнародний аеропорт Душанбе — жвавий, на південному сході міста, на півночі високі гори."
+      }
+    },
+    {
+      "from": "UTDD",
+      "to": "UTDL",
+      "via": [
+        {
+          "name": { "en": "Iskanderkul", "uk": "Озеро Іскандеркуль" },
+          "lat": 39.08,
+          "lon": 68.39,
+          "q": "Q2478596"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — Alexander's lake.** The crew's favourite scene, and the hardest flight. North of Dushanbe the Hisor range rises like a wall, and beyond it the Zeravshan valley and the jagged Fann mountains. In their midst lies Iskanderkul, a turquoise lake named after Alexander the Great, whom local legend connects with it; its water spills out in a waterfall towards the Zeravshan. Laylo asks Farhod to circle twice. Then the long descent north across the Turkestan range to Khujand on the Syr Darya — the city that began as Alexandria Eschate, \"Alexandria the Farthest\", founded by Alexander in 329 BC at the northern edge of his empire.\n\n*Navigation:* climb out of Dushanbe to the north-west and reach 13,500 ft before crossing the Hisor range near the Anzob pass road; oxygen is recommended. Descend into the Zeravshan valley, pass Iskanderkul beside the lake, then climb again over the Turkestan range and descend to the Syr Darya plain. Khujand airport lies south-east of the city.",
+        "uk": "**Сцена 4 — Озеро Олександра.** Улюблена сцена групи — і найважчий переліт. На північ від Душанбе стіною здіймається Гісарський хребет, а за ним — долина Зеравшану й зубчасті Фанські гори. Посеред них лежить Іскандеркуль — бірюзове озеро, назване на честь Олександра Македонського, з яким його пов'язує місцева легенда; вода з нього спадає водоспадом до Зеравшану. Лайло просить Фархода зробити два кола. А тоді довге зниження на північ через Туркестанський хребет до Худжанда на Сирдар'ї — міста, що почалося як Олександрія Есхата, «Олександрія Крайня», заснована Олександром 329 року до н. е. на північному краю його імперії.\n\n*Навігація:* злітайте з Душанбе на північний захід і наберіть 13 500 футів до перетину Гісарського хребта біля дороги на Анзобський перевал; рекомендовано кисень. Знижуйтеся в долину Зеравшану, пройдіть повз Іскандеркуль збоку від озера, тоді знову набирайте висоту над Туркестанським хребтом і знижуйтеся на рівнину Сирдар'ї. Аеропорт Худжанда — на південний схід від міста."
+      }
+    },
+    {
+      "from": "UTDL",
+      "to": "UT1S",
+      "via": [
+        {
+          "name": { "en": "Palace of Khudayar Khan, Kokand", "uk": "Палац Худояр-хана, Коканд" },
+          "lat": 40.5383,
+          "lon": 70.9375,
+          "q": "Q7126242"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The garden valley.** The final scene is the gift the mountains make. East of Khujand the Syr Darya flows out of the Fergana valley, the most fertile land in Central Asia, enclosed by mountains on three sides and watered by the snow of the Tien Shan and the Pamir-Alay. Farhod crosses into Uzbekistan and follows the green belt of fields, mulberry trees and canals to Kokand, the old capital of a khanate, where the tiled palace of Khudayar Khan, built in the 19th century, shines in the afternoon sun. Laylo ends the film on the orchards of Fergana: the same water that roared through the Panj gorge, now quietly filling an irrigation ditch.\n\n*Navigation:* depart Khujand to the east and follow the Syr Darya valley at 3,500 ft, crossing into Uzbekistan; file your flight plan for the border crossing. Pass Kokand at 1,500 ft AGL or above, then continue east-south-east across farmland to Fergana. Long paved runway on the edge of the city.",
+        "uk": "**Сцена 5 — Долина садів.** Остання сцена — подарунок гір. На схід від Худжанда Сирдар'я витікає з Ферганської долини — найродючішої землі Центральної Азії, з трьох боків оточеної горами й напоєної снігами Тянь-Шаню та Паміро-Алаю. Фарход перетинає кордон з Узбекистаном і йде зеленим поясом полів, шовковиць і каналів до Коканда — давньої столиці ханства, де в пообідньому сонці сяє кахлями палац Худояр-хана, збудований у XIX столітті. Лайло завершує фільм садами Фергани: та сама вода, що ревіла в ущелині Пянджу, тепер тихо наповнює зрошувальний арик.\n\n*Навігація:* злітайте з Худжанда на схід і йдіть долиною Сирдар'ї на 3500 футах, перетинаючи кордон з Узбекистаном; подайте план польоту з перетином кордону. Коканд проходьте не нижче 1500 футів над землею, далі на схід-південний схід над полями до Фергани. Довга бетонна смуга на околиці міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nurek_Dam",
+    "https://en.wikipedia.org/wiki/Khujand",
+    "https://en.wikipedia.org/wiki/Iskanderkul",
+    "https://en.wikipedia.org/wiki/Hisor_Fortress"
+  ]
+}

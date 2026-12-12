@@ -1,0 +1,184 @@
+{
+  "id": "world-vfr-il",
+  "countries": ["IL"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Israel: The Spring Count — Following the Birds up the Rift",
+    "uk": "Ізраїль: Весняний облік — за птахами вздовж Розлому"
+  },
+  "summary": {
+    "en": "Every spring hundreds of millions of birds cross Israel on their way from Africa to Europe and Asia. An ornithologist and a bush pilot follow them for eight legs, from the Red Sea at Eilat up the Arava and the Dead Sea, across the Negev and the coastal plain to the Hula valley and the bay of Haifa.",
+    "uk": "Щовесни сотні мільйонів птахів перетинають Ізраїль дорогою з Африки до Європи й Азії. Орнітологиня й пілот летять за ними вісім етапів — від Червоного моря в Ейлаті вгору Аравою і вздовж Мертвого моря, через Негев і прибережну рівнину до долини Хула та Хайфської затоки."
+  },
+  "story": {
+    "en": "Dr. Ruth Avidan has counted birds for twenty years, mostly lying on her back on a hill above Eilat with a clicker in each hand. The land bridge between Africa and Eurasia is one of the great bottlenecks of bird migration: storks, pelicans, eagles, buzzards and countless small songbirds funnel along the Great Rift Valley, because they will not cross the open sea or the heart of the desert if they can avoid it. Ground counters see what passes over their own hill; nobody sees the whole river of birds at once.\n\nThis spring Ruth has a plan and a pilot. Eitan Shor flies a high-wing four-seater for a flying club and knows every dry wadi of the Negev. Together they will follow the migration north, one stage a day, keeping well below the thermals where the big soaring birds circle and well away from the flocks themselves: no chasing, no buzzing, just a moving observation post that logs where the streams of birds go and where they rest.\n\nThe route is the birds' own. Up the Arava to the salt shores of the Dead Sea, the lowest land on Earth. West over the craters and canyons of the Negev, where the Nabataeans once ran their incense caravans. North across the green coastal plain, past Crusader harbours and Biblical mounds, into the Jezreel valley and around the Sea of Galilee. The count ends in the Hula valley, the great resting place of the north, and the last leg crosses the hills of Upper Galilee to the sea at Haifa.\n\nEight legs, one notebook, and a sky that is never empty. Fly gently: in spring you share the air with millions of travellers who were here first.",
+    "uk": "Доктор Рут Авідан рахує птахів уже двадцять років — здебільшого лежачи на спині на пагорбі над Ейлатом із лічильником у кожній руці. Суходільний міст між Африкою та Євразією — одне з найвужчих місць пташиних перельотів: лелеки, пелікани, орли, канюки й незліченні дрібні співочі птахи тягнуться вздовж Великого рифтового розлому, бо, якщо можна, не перелітають ні відкритого моря, ні самого серця пустелі. Спостерігачі на землі бачать лише те, що пролітає над їхнім пагорбом; цілої ріки птахів не бачить ніхто.\n\nЦієї весни в Рут є план і пілот. Ейтан Шор літає на чотиримісному високоплані аероклубу й знає кожне сухе ваді Негева. Разом вони рушать на північ слідом за перельотом, по етапу на день, тримаючись далеко під терміками, де кружляють великі ширяючі птахи, і далеко від самих зграй: жодних погонь, жодних прольотів упритул — лише рухомий спостережний пост, що записує, куди течуть пташині потоки і де вони відпочивають.\n\nМаршрут проклали самі птахи. Вгору Аравою до соляних берегів Мертвого моря, найнижчої суші на Землі. На захід над кратерами й каньйонами Негева, де колись ходили караванами пахощів набатеї. На північ через зелену прибережну рівнину, повз хрестоносні гавані й біблійні пагорби-телі, в Ізреельську долину й довкола Галілейського моря. Облік закінчується в долині Хула, великому пташиному прихистку півночі, а останній етап перетинає гори Верхньої Галілеї до моря біля Хайфи.\n\nВісім етапів, один записник і небо, що ніколи не буває порожнім. Летіть лагідно: навесні ви ділите повітря з мільйонами мандрівників, які були тут раніше за вас."
+  },
+  "legs": [
+    {
+      "from": "LLER",
+      "to": "LLEY",
+      "via": [{ "airport": "LLOV", "action": "low-pass", "lat": 29.935, "lon": 34.9408 }],
+      "briefing": {
+        "en": "**Day 1 — The gate of the birds.** Eilat sits at the very tip of the Red Sea, the first land the migrants reach after crossing the Sinai and the Gulf of Aqaba. Ruth's ground team has been counting here for weeks; this morning the first big stream of steppe buzzards lifts off the mountains west of the town as soon as the sun warms the rock. Eitan climbs out of Ramon airport and follows them north. On the way he salutes Ovda, out in the desert to the west, which for decades was the airfield where holiday charters landed for Eilat.\n\nThe birds follow the Arava, the long dry valley of the Rift, and so do they — over date palms, salt flats and the green squares of desert farms.\n\n*Navigation:* depart Ramon (Eilat) to the north, swing north-west to Ovda for a low pass, then rejoin the Arava valley and follow it north with the border road on your right. Cruise 3,000 ft; the valley floor rises gently. Ein Yahav is a desert strip beside the farms on the valley floor; watch for midday thermals and dust.",
+        "uk": "**День 1 — Брама птахів.** Ейлат стоїть на самому кінчику Червоного моря — це перша суша, до якої дістаються мандрівники після Синаю та затоки Акаба. Наземна команда Рут рахує тут уже кілька тижнів; цього ранку перший великий потік степових канюків злітає з гір на захід від міста, щойно сонце прогріває скелі. Ейтан набирає висоту з аеропорту Рамон і рушає за ними на північ. Дорогою він вітає Увду в пустелі на заході — десятиліттями саме там сідали чартери з відпочивальниками, що летіли до Ейлата.\n\nПтахи тримаються Арави, довгої сухої долини Розлому, — і вони теж: над фініковими гаями, солончаками й зеленими квадратами пустельних ферм.\n\n*Навігація:* злітайте з Рамона (Ейлат) на північ, відверніть на північний захід до Увди для низького прольоту, тоді поверніться в долину Арава й ідіть нею на північ, тримаючи прикордонну дорогу праворуч. Крейсерська висота 3000 футів; дно долини поволі підіймається. Ейн-Ягав — пустельна смуга біля ферм на дні долини; опівдні стережіться терміків і пилу."
+      }
+    },
+    {
+      "from": "LLEY",
+      "to": "LLMZ",
+      "via": [
+        {
+          "name": { "en": "Mount Sodom", "uk": "Гора Содом" },
+          "lat": 31.0922,
+          "lon": 35.3828,
+          "q": "Q2670801"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 2 — Below the sea.** North of Ein Yahav the valley drops away, and Eitan watches the altimeter do something it never does anywhere else: it goes below zero. The shore of the Dead Sea lies more than 400 metres below sea level, the lowest dry land on Earth. The water is so salty that no fish lives in it, but its springs and oases are a lifeline for the migrants, and Ruth logs a flock of white storks resting on the edge of the evaporation ponds.\n\nMount Sodom stands beside them, a ridge made almost entirely of rock salt, carved by rare rains into pillars and caves.\n\n*Navigation:* follow the Arava north until it opens onto the southern basin of the Dead Sea with its evaporation ponds. Pass Mount Sodom on your left at about 1,000 ft above the water, then follow the western shore north to Bar Yehuda. Set the altimeter carefully: the field lies about 1,200 ft below sea level. Hot, dense air and a cliff to the west.",
+        "uk": "**День 2 — Нижче за море.** На північ від Ейн-Ягава долина обривається вниз, і Ейтан бачить, як висотомір робить те, чого не робить більше ніде: опускається нижче нуля. Береги Мертвого моря лежать понад 400 метрів нижче рівня океану — це найнижча суша на Землі. Вода тут така солона, що в ній не живе жодна риба, але джерела й оази довкола — рятівна зупинка для мандрівників, і Рут записує зграю білих лелек, що відпочиває на краю випарних басейнів.\n\nПоруч здіймається гора Содом — хребет майже суцільно з кам'яної солі, який рідкісні дощі вирізьбили в стовпи й печери.\n\n*Навігація:* ідіть Аравою на північ, доки вона не вийде до південної частини Мертвого моря з випарними басейнами. Залиште гору Содом ліворуч на висоті близько 1000 футів над водою, далі вздовж західного берега на північ до Бар-Єгуди. Уважно виставте висотомір: аеродром лежить приблизно на 1200 футів нижче рівня моря. Гаряче щільне повітря і скеля на заході."
+      }
+    },
+    {
+      "from": "LLMZ",
+      "to": "XLL0003",
+      "via": [
+        {
+          "name": { "en": "Masada", "uk": "Масада" },
+          "lat": 31.3156,
+          "lon": 35.3536
+        },
+        {
+          "name": { "en": "Mamshit", "uk": "Мамшит" },
+          "lat": 31.0261,
+          "lon": 35.0639,
+          "q": "Q2391522"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 3 — Up to the craters.** The airstrip lies at the foot of Masada, the flat-topped rock where King Herod built a fortress-palace in the first century BC. Eitan circles it once, at a respectful height, before turning his back to the sea and climbing. The birds do the same: in the morning the eagles wait for the cliffs to warm, then spiral up and glide west.\n\nOn the plateau they pass Mamshit, a Nabataean town on the old Incense Route, its stone streets still standing in the desert. Beyond it the land breaks open into the craters of the Negev; Mitzpe Ramon perches on the rim of the greatest of them, Makhtesh Ramon.\n\n*Navigation:* take off from Bar Yehuda, circle Masada staying above 1,500 ft AGL, then climb steadily west — the ground rises more than 3,000 ft in 25 NM. Pass Mamshit near the town of Dimona (keep clear of the restricted area south of it) and continue south-west. Cruise 5,500 ft. Mitzpe Ramon is a dirt strip high on the plateau, above 2,500 ft: high, hot and bumpy.",
+        "uk": "**День 3 — Угору, до кратерів.** Смуга лежить біля підніжжя Масади — пласковерхої скелі, на якій цар Ірод у I столітті до н. е. звів палац-фортецю. Ейтан робить над нею одне коло на шанобливій висоті, потім повертається до моря спиною й набирає висоту. Птахи роблять те саме: зранку орли чекають, доки прогріються скелі, а тоді спіраллю злітають угору й планують на захід.\n\nНа плато вони минають Мамшит — набатейське місто на давньому Шляху пахощів, кам'яні вулиці якого досі стоять у пустелі. За ним земля розколюється кратерами Негева; Міцпе-Рамон сидить на краю найбільшого з них, Махтеш-Рамону.\n\n*Навігація:* злетівши з Бар-Єгуди, обійдіть Масаду колом не нижче 1500 футів над землею, тоді рівно набирайте висоту на захід — за 25 миль рельєф підіймається більш як на 3000 футів. Мамшит минайте біля міста Димона (тримайтеся осторонь забороненої зони на південь від нього) і продовжуйте на південний захід. Крейсерська висота 5500 футів. Міцпе-Рамон — ґрунтова смуга високо на плато, понад 2500 футів: високо, спекотно й трясе."
+      }
+    },
+    {
+      "from": "XLL0003",
+      "to": "LLBS",
+      "via": [
+        {
+          "name": { "en": "Ein Avdat", "uk": "Ейн-Авдат" },
+          "lat": 30.8264,
+          "lon": 34.7664,
+          "q": "Q1339871"
+        },
+        {
+          "name": { "en": "Tel Be'er Sheva", "uk": "Тель-Беер-Шева" },
+          "lat": 31.2448,
+          "lon": 34.8401,
+          "q": "Q534596"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 4 — Water in the desert.** At dawn Ruth walks to the rim of the crater. Makhtesh Ramon is about forty kilometres long, a valley of coloured sand and black hills that erosion carved out of the plateau. Then they fly north over the canyon of Ein Avdat, where a spring falls into pools between white cliffs and ibex come down to drink. The migrants know every such drop of water.\n\nThe desert softens into fields near Be'er Sheva. Just outside the modern city lies Tel Be'er Sheva, the mound of an Iron Age town with a clever system of water cisterns, one of the Biblical tels listed by UNESCO together with Megiddo and Hazor.\n\n*Navigation:* climb out of Mitzpe Ramon to the north, follow the road down the Zin valley to the canyon of Ein Avdat, then continue north across the plateau. Pass the tel on the east side of Be'er Sheva and turn west to the airfield. Cruise 4,500 ft, descending to 2,500 ft near the city. Teyman airfield lies on the northern edge of Be'er Sheva; busy with flying schools.",
+        "uk": "**День 4 — Вода в пустелі.** На світанку Рут іде до краю кратера. Махтеш-Рамон завдовжки близько сорока кілометрів — долина кольорового піску й чорних пагорбів, яку ерозія вигризла в плато. Потім вони летять на північ над каньйоном Ейн-Авдат, де джерело спадає в озерця між білими скелями і на водопій сходять гірські козли. Мандрівні птахи знають кожну таку краплину води.\n\nБіля Беер-Шеви пустеля м'якшає й переходить у поля. Просто за сучасним містом лежить Тель-Беер-Шева — пагорб міста залізної доби з хитромудрою системою цистерн для води, один із біблійних телів, які ЮНЕСКО внесло до спадщини разом із Мегідо й Хацором.\n\n*Навігація:* злітайте з Міцпе-Рамону на північ, ідіть дорогою вниз долиною Цін до каньйону Ейн-Авдат, далі на північ через плато. Тель минайте на східному краю Беер-Шеви й поверніть на захід до аеродрому. Крейсерська висота 4500 футів зі зниженням до 2500 біля міста. Аеродром Тейман — на північній околиці Беер-Шеви; тут багато льотних шкіл."
+      }
+    },
+    {
+      "from": "LLBS",
+      "to": "LLHZ",
+      "via": [
+        {
+          "name": { "en": "Beit Guvrin National Park", "uk": "Національний парк Бейт-Гуврін" },
+          "lat": 31.6131,
+          "lon": 34.8983,
+          "q": "Q2407530"
+        },
+        {
+          "name": { "en": "Gezer", "uk": "Ґезер" },
+          "lat": 31.8592,
+          "lon": 34.9192,
+          "q": "Q1466687"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 5 — The hills of caves.** North of the desert the migration spreads out over the low hills of the Shephelah, and Ruth's notebook fills with small groups of honey buzzards and black kites drifting north. Beneath them lies Beit Guvrin, where people dug hundreds of bell-shaped caves into the soft chalk over the centuries — quarries, dovecotes and olive presses, now a World Heritage site.\n\nFurther north stands Gezer, an ancient city mound on the last ridge before the plain, which once guarded the road between Egypt and Mesopotamia. Then the hills drop to the coast and the edge of the great city of Tel Aviv.\n\n*Navigation:* fly north over farmland to the Beit Guvrin hills, then follow the line of the low ridges to Gezer. From there you approach the busiest airspace of the country: stay below the Ben Gurion control zone, follow the published VFR routes and ask Tel Aviv for clearance north along the coast. Cruise 2,000 ft. Herzliya is a short strip between the city and the sea.",
+        "uk": "**День 5 — Пагорби печер.** На північ від пустелі переліт розтікається над низькими пагорбами Шфели, і записник Рут повниться невеликими групами осоїдів і чорних шулік, що дрейфують на північ. Під ними лежить Бейт-Гуврін, де люди століттями видовбували в м'якій крейді сотні печер у формі дзвона — каменоломні, голубники, олійні преси; нині це об'єкт Світової спадщини.\n\nДалі на північ стоїть Ґезер — пагорб давнього міста на останньому кряжі перед рівниною, що колись стеріг дорогу між Єгиптом і Месопотамією. Потім пагорби спадають до узбережжя й околиць великого Тель-Авіва.\n\n*Навігація:* летіть на північ над полями до пагорбів Бейт-Гувріна, далі вздовж низьких кряжів до Ґезера. Звідти ви наближаєтеся до найнапруженішого повітряного простору країни: тримайтеся нижче контрольної зони Бен-Гуріона, ідіть опублікованими VFR-маршрутами й попросіть у Тель-Авіва дозвіл на північ уздовж узбережжя. Крейсерська висота 2000 футів. Герцлія — коротка смуга між містом і морем."
+      }
+    },
+    {
+      "from": "LLHZ",
+      "to": "LLMG",
+      "via": [
+        {
+          "name": {
+            "en": "Alexander Stream National Park",
+            "uk": "Національний парк струмка Александр"
+          },
+          "lat": 32.3958,
+          "lon": 34.8653,
+          "q": "Q1962200"
+        },
+        {
+          "name": { "en": "Caesarea Maritima", "uk": "Кесарія Приморська" },
+          "lat": 32.5,
+          "lon": 34.8917
+        }
+      ],
+      "briefing": {
+        "en": "**Day 6 — Along the shore.** The coastal plain is a ribbon of towns, orchards and fish ponds, and the fish ponds are a magnet for herons, cormorants and pelicans resting on their way north. At the mouth of the Alexander stream Ruth spots soft-shelled turtles basking on the bank — the stream is one of the last homes of the Nile soft-shelled turtle in the country.\n\nA few miles on, the ruined harbour of Caesarea pushes into the sea: King Herod built it as a Roman port city, and its theatre, aqueduct and Crusader walls still line the beach. There Eitan turns inland, through the gap in the hills, to Megiddo.\n\n*Navigation:* leave Herzliya to the north and follow the coastline at 1,500 ft, keeping the beach on your left. Pass the mouth of the Alexander stream and the harbour of Caesarea, then turn north-east over the low hills (Wadi Ara) into the Jezreel valley. Megiddo airfield lies at the foot of the ancient mound; gliders and light aircraft share the circuit.",
+        "uk": "**День 6 — Уздовж берега.** Прибережна рівнина — це стрічка містечок, садів і рибних ставків, а ставки притягують чапель, бакланів і пеліканів, що відпочивають дорогою на північ. У гирлі струмка Александр Рут помічає м'якотілих черепах, що гріються на березі: струмок — одне з останніх місць у країні, де живе нільська м'якотіла черепаха.\n\nЗа кілька миль у море вдається зруйнована гавань Кесарії: цар Ірод збудував її як римське портове місто, і його театр, акведук та мури хрестоносців досі тягнуться вздовж пляжу. Там Ейтан повертає вглиб суходолу, крізь прохід між пагорбами, до Мегідо.\n\n*Навігація:* злітайте з Герцлії на північ і йдіть уздовж берега на 1500 футах, тримаючи пляж ліворуч. Минайте гирло струмка Александр і гавань Кесарії, тоді поверніть на північний схід над низькими пагорбами (Ваді-Ара) в Ізреельську долину. Аеродром Мегідо лежить біля підніжжя давнього пагорба; в колі разом із вами — планери й легкі літаки."
+      }
+    },
+    {
+      "from": "LLMG",
+      "to": "LLKS",
+      "via": [
+        {
+          "name": { "en": "Mount Tabor", "uk": "Гора Фавор" },
+          "lat": 32.6863,
+          "lon": 35.3929,
+          "q": "Q193785"
+        },
+        {
+          "name": { "en": "Mount Arbel", "uk": "Гора Арбель" },
+          "lat": 32.8242,
+          "lon": 35.4986,
+          "q": "Q819281"
+        },
+        {
+          "name": { "en": "Hula Valley", "uk": "Долина Хула" },
+          "lat": 33.1033,
+          "lon": 35.6092,
+          "q": "Q3215195"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 7 — The lake and the swamp.** Megiddo is the mound of a city rebuilt layer upon layer for thousands of years, and the Jezreel valley below it is one long field. Eitan heads north-east past the dome of Mount Tabor, rising alone from the plain, and the sheer cliffs of Mount Arbel above the Sea of Galilee.\n\nThen the Hula valley opens up — the place Ruth has been waiting for. The old lake and swamps were drained in the 1950s; decades later part of the valley was flooded again, and the birds came back in their thousands. Tens of thousands of common cranes spend the winter here, and in spring the fields teem with migrants resting before the mountains.\n\n*Navigation:* fly north-east across the Jezreel valley, pass Mount Tabor on your right side, cross the hills to the cliffs of Arbel and fly along the western shore of the lake at 2,000 ft. Follow the Jordan north into the Hula valley; stay high over the reserve. Kiryat Shmona is at the northern end of the valley, with mountains close on both sides.",
+        "uk": "**День 7 — Озеро й болото.** Мегідо — пагорб міста, яке тисячоліттями відбудовували шар за шаром, а Ізреельська долина під ним — одне суцільне поле. Ейтан бере на північний схід повз баню гори Фавор, що самотньо здіймається над рівниною, і прямовисні скелі гори Арбель над Галілейським морем.\n\nА тоді відкривається долина Хула — місце, на яке Рут чекала весь шлях. Давнє озеро й болота осушили в 1950-х; через десятиліття частину долини знову затопили, і птахи повернулися тисячами. Десятки тисяч сірих журавлів зимують тут, а навесні поля кишать мандрівниками, що відпочивають перед горами.\n\n*Навігація:* перетніть Ізреельську долину на північний схід, залиште гору Фавор праворуч, перелетіть пагорби до скель Арбеля і летіть уздовж західного берега озера на 2000 футах. Далі Йорданом на північ у долину Хула; над заповідником тримайтеся високо. Кір'ят-Шмона — у північному кінці долини, гори близько з обох боків."
+      }
+    },
+    {
+      "from": "LLKS",
+      "to": "LLHA",
+      "via": [
+        {
+          "name": { "en": "Bar'am National Park", "uk": "Національний парк Барам" },
+          "lat": 33.0439,
+          "lon": 35.4158,
+          "q": "Q2753067"
+        },
+        {
+          "name": { "en": "Montfort Castle", "uk": "Замок Монфор" },
+          "lat": 33.0447,
+          "lon": 35.2261,
+          "q": "Q14201945"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 8 — Over the hills to the sea.** The count is done. Ruth's notebook holds eight days of storks, eagles, pelicans and cranes, and from here most of the birds will scatter north over the mountains towards Turkey and Europe. Eitan and Ruth take the scenic way home to the sea.\n\nThey fly west over the green hills of Upper Galilee, past the ancient synagogue of Bar'am with its carved stone facade, and the ruins of Montfort, a Crusader castle of the Teutonic Knights on a narrow ridge above a wooded gorge. Then the hills fall away, the bay of Haifa shines ahead, and Mount Carmel closes the horizon. Ruth closes her notebook: next spring, the birds will be back.\n\n*Navigation:* climb out of Kiryat Shmona to the west over the hills (terrain to 3,000 ft — cruise 4,000 ft), pass Bar'am, then follow the Keziv gorge to Montfort Castle. Descend towards the coast near Nahariya and follow the shore south around the bay to Haifa, in contact with Haifa tower. The field lies by the port, with the Carmel ridge to the south.",
+        "uk": "**День 8 — Через гори до моря.** Облік завершено. У записнику Рут — вісім днів лелек, орлів, пеліканів і журавлів, а звідси більшість птахів розлетиться на північ через гори, до Туреччини та Європи. Ейтан і Рут повертаються до моря мальовничим шляхом.\n\nВони летять на захід над зеленими пагорбами Верхньої Галілеї, повз давню синагогу Барам із різьбленим кам'яним фасадом і руїни Монфора — замку тевтонських лицарів-хрестоносців на вузькому кряжі над лісистою ущелиною. Потім гори спадають, попереду сяє Хайфська затока, а обрій замикає гора Кармель. Рут закриває записник: наступної весни птахи повернуться.\n\n*Навігація:* злітайте з Кір'ят-Шмони на захід над горами (рельєф до 3000 футів — крейсерська 4000), минайте Барам, далі ущелиною Кзів до замку Монфор. Знижуйтеся до узбережжя біля Нагарії і йдіть берегом на південь довкола затоки до Хайфи, на зв'язку з вежею Хайфи. Аеродром — біля порту, хребет Кармель на півдні."
+      }
+    }
+  ],
+  "sources": []
+}

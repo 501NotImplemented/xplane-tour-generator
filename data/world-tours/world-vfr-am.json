@@ -1,0 +1,168 @@
+{
+  "id": "world-vfr-am",
+  "countries": ["AM", "GE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Armenia and Georgia: Grandfather's Map of Stone",
+    "uk": "Вірменія і Грузія: Дідова кам'яна карта"
+  },
+  "summary": {
+    "en": "A young pilot flies her eighty-year-old grandfather over the places of his life: the Ararat valley, the monasteries cut into rock, the earthquake town he helped rebuild, Lake Sevan and the old road north to the vineyards of Kakheti. Seven high-altitude legs through Armenia into eastern Georgia.",
+    "uk": "Молода пілотеса везе свого вісімдесятирічного діда над місцями його життя: Араратською долиною, монастирями, вирубаними в скелі, містом після землетрусу, яке він допомагав відбудовувати, Севаном і старою дорогою на північ — до виноградників Кахетії. Сім високогірних етапів через Вірменію у Східну Грузію."
+  },
+  "story": {
+    "en": "Levon Petrosyan drew maps all his working life — survey maps of roads, villages, water pipes and power lines across Armenia. When he retired he kept one map for himself, a hand-drawn sheet of the whole country with tiny pictures of churches and mountains in the margins and a dotted line running from Yerevan to the north. \"The road of my life,\" he calls it.\n\nHis granddaughter Ani learned to fly in Lyon, far from the mountains, and has always wanted to see Armenia from the air. This autumn she rents a four-seater at Erebuni, straps her grandfather into the right seat with his map on his knees, and asks him to navigate.\n\nLevon's dotted line is not the shortest way. It begins in the Ararat valley, where the snow cone of Ararat rises across the border and Christianity became the faith of a kingdom more than seventeen centuries ago. It loops past the pagan temple of Garni and the rock monastery of Geghard, visits the mother cathedral of Etchmiadzin, and climbs to Gyumri on the high Shirak plateau. It passes Spitak, where in December 1988 an earthquake destroyed whole towns and Levon spent a year drawing the plans for new ones. It skirts the slopes of Aragats, crosses to Lake Sevan, the great blue eye of Armenia at almost 2,000 metres, and follows the green Debed canyon with its monasteries into Georgia.\n\nThe last pages of the map lead to Kakheti, to an old friend's vineyard below the walls of Sighnaghi.\n\nEach leg is a day of their journey. Fly them in order, let Levon tell his stories, and remember that every airfield on the way is high: watch your density altitude.",
+    "uk": "Левон Петросян усе своє робоче життя креслив карти — топографічні плани доріг, сіл, водогонів і ліній електропередач по всій Вірменії. Вийшовши на пенсію, одну карту він залишив собі: намальований від руки аркуш усієї країни з крихітними малюнками церков і гір на полях і пунктирною лінією від Єревана на північ. «Дорога мого життя», — каже він.\n\nЙого онука Ані вчилася літати в Ліоні, далеко від гір, і завжди мріяла побачити Вірменію з повітря. Цієї осені вона орендує чотиримісник в Еребуні, пристібає діда в праве крісло з картою на колінах і просить його бути штурманом.\n\nПунктир Левона — не найкоротший шлях. Він починається в Араратській долині, де за кордоном здіймається сніговий конус Арарату і де понад сімнадцять століть тому християнство стало вірою цілого царства. Робить петлю повз язичницький храм Гарні й скельний монастир Гегард, навідується до материнського собору Ечміадзина й підіймається до Гюмрі на високому Ширакському плато. Минає Спітак, де в грудні 1988 року землетрус зруйнував цілі міста, а Левон рік креслив плани нових. Огинає схили Арагацу, переходить до Севану — великого блакитного ока Вірменії на висоті майже двох тисяч метрів — і зеленим каньйоном Дебеду з його монастирями йде в Грузію.\n\nОстанні сторінки карти ведуть у Кахетію, на виноградник старого друга під мурами Сігнахі.\n\nКожен етап — день їхньої подорожі. Пролетіть їх по черзі, дозвольте Левонові розповідати, і пам'ятайте: кожен аеродром дорогою високо в горах, тож стежте за висотою за щільністю."
+  },
+  "legs": [
+    {
+      "from": "UDYZ",
+      "to": "UDYE",
+      "via": [
+        {
+          "name": { "en": "Khor Virap", "uk": "Хор Вірап" },
+          "lat": 39.8783,
+          "lon": 44.5761,
+          "q": "Q1144626"
+        },
+        {
+          "name": { "en": "Garni Temple", "uk": "Храм Гарні" },
+          "lat": 40.112,
+          "lon": 44.729,
+          "q": "Q684072"
+        },
+        {
+          "name": { "en": "Geghard Monastery", "uk": "Монастир Гегард" },
+          "lat": 40.1405,
+          "lon": 44.8186,
+          "q": "Q499285"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1 — Under Ararat.** Ani collects the aircraft at Zvartnots and flies the first loop before even reaching her home base. Levon's map starts at Khor Virap, a small monastery on a hill above the vineyards, where by tradition Gregory the Illuminator was held in a pit for years before he converted King Tiridates, and Armenia became the first country to adopt Christianity as its state religion. Behind it, across the border, Ararat fills the sky. Then north-east to Garni, a columned temple of the 1st century, the only Greco-Roman temple standing in the former Soviet lands, rebuilt from its own fallen stones; and Geghard, a monastery partly carved out of the living rock of the Azat gorge.\n\n*Navigation:* depart Zvartnots to the south and fly to Khor Virap at 3,500 ft, staying well north of the border, which runs just beyond the monastery along the Araks river. Turn north-east to Garni on the rim of the Azat gorge and follow the gorge up to Geghard, 1,500 ft AGL or above. Then return west to Erebuni on the south side of Yerevan.",
+        "uk": "**День 1 — Під Араратом.** Ані забирає літак у Звартноці й пролітає першу петлю ще до того, як дістатися своєї бази. Карта Левона починається з Хор Вірапу — маленького монастиря на пагорбі над виноградниками, де, за переказом, Григорія Просвітителя роками тримали в ямі, перш ніж він навернув царя Трдата і Вірменія першою у світі прийняла християнство як державну релігію. За ним, по той бік кордону, на все небо — Арарат. Далі на північний схід до Гарні, колонного храму I століття, єдиного вцілілого греко-римського храму на теренах колишнього СРСР, відбудованого з його ж власного поваленого каміння; і до Гегарда — монастиря, частково вирубаного в живій скелі ущелини Азат.\n\n*Навігація:* злітайте зі Звартноца на південь і йдіть до Хор Вірапу на 3500 футах, тримаючись далеко на північ від кордону, що проходить одразу за монастирем уздовж Араксу. Поверніть на північний схід до Гарні на краю ущелини Азат і йдіть ущелиною вгору до Гегарда, не нижче 1500 футів над землею. Тоді на захід до Еребуні на південній околиці Єревана."
+      }
+    },
+    {
+      "from": "UDYE",
+      "to": "UDSG",
+      "via": [
+        {
+          "name": { "en": "Zvartnots Cathedral ruins", "uk": "Руїни храму Звартноц" },
+          "lat": 40.1597,
+          "lon": 44.3366,
+          "q": "Q17054090"
+        },
+        {
+          "name": { "en": "Etchmiadzin Cathedral", "uk": "Ечміадзинський собор" },
+          "lat": 40.1619,
+          "lon": 44.291,
+          "q": "Q1294648"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 2 — The cathedral and the plateau.** Erebuni airfield takes its name from the fortress on the hill nearby, founded in 782 BC by the Urartian king Argishti I — Yerevan counts its age from it. Levon points his pencil west. The ruins of Zvartnots, a round three-tiered cathedral of the 7th century, lie right beside the international airport; a few miles further stands Etchmiadzin, the mother cathedral of the Armenian Church, first built at the beginning of the 4th century. Then the land climbs north-west, out of the Ararat valley onto the high Shirak plateau, to Gyumri, Armenia's second city, with its black and orange tufa houses.\n\n*Navigation:* depart Erebuni to the west, passing south of Zvartnots airport (coordinate with ATC), and fly over the cathedral ruins and Etchmiadzin at 1,500 ft AGL or above. Then climb north-west to 8,500 ft, keeping Aragats well to your right, and descend to Gyumri. Elevation about 5,000 ft: long take-off roll on warm days.",
+        "uk": "**День 2 — Собор і плато.** Аеродром Еребуні названо на честь фортеці на сусідньому пагорбі, заснованої 782 року до н. е. урартським царем Аргішті I, — від неї Єреван лічить свій вік. Левон указує олівцем на захід. Руїни Звартноца, круглого триярусного храму VII століття, лежать просто поруч із міжнародним аеропортом; за кілька миль далі — Ечміадзин, материнський собор Вірменської церкви, вперше зведений на початку IV століття. Далі земля підіймається на північний захід, з Араратської долини на високе Ширакське плато, до Гюмрі — другого міста Вірменії з будинками з чорного й помаранчевого туфу.\n\n*Навігація:* злітайте з Еребуні на захід, проходячи на південь від аеропорту Звартноц (узгодьте з диспетчером), і пройдіть над руїнами храму та Ечміадзином не нижче 1500 футів над землею. Тоді наберіть на північний захід 8500 футів, лишаючи Арагац далеко праворуч, і знижуйтеся до Гюмрі. Перевищення близько 5000 футів: у теплі дні розбіг довгий."
+      }
+    },
+    {
+      "from": "UDSG",
+      "to": "UDLS",
+      "via": [{ "name": { "en": "Spitak", "uk": "Спітак" }, "lat": 40.83, "lon": 44.27 }],
+      "briefing": {
+        "en": "**Day 3 — The year of drawing.** Levon is quiet on this leg. On 7 December 1988 an earthquake struck the north of Armenia; Spitak was almost completely destroyed, Gyumri and Vanadzor badly damaged, and tens of thousands of people died. Rescue teams and aid came from all over the world. Levon was sent to Spitak as a young surveyor and spent a year drawing the streets of the new town. From the air the grid is plain: new blocks on the old valley floor, a memorial on the hill. He touches the window and says only, \"That street is mine.\" Then north over the Pambak ridge into the forested valley of Stepanavan.\n\n*Navigation:* fly east from Gyumri across the plateau at 7,500 ft, pass Spitak at 1,500 ft AGL or above, then turn north over the Pambak range, climbing as needed, and descend into the Dzoraget valley. Stepanavan airfield lies on a high plateau above the town; mountains all around.",
+        "uk": "**День 3 — Рік креслення.** На цьому етапі Левон мовчить. 7 грудня 1988 року північ Вірменії сколихнув землетрус; Спітак був майже повністю зруйнований, Гюмрі й Ванадзор зазнали тяжких руйнувань, загинули десятки тисяч людей. Рятувальники й допомога прибули з усього світу. Левона, молодого топографа, відрядили до Спітака, і він рік креслив вулиці нового міста. З повітря сітку видно чітко: нові квартали на дні старої долини, меморіал на пагорбі. Він торкається скла й каже тільки: «Ця вулиця — моя». Тоді на північ через Памбацький хребет у залісену долину Степанавана.\n\n*Навігація:* з Гюмрі на схід через плато на 7500 футах, пройдіть Спітак не нижче 1500 футів над землею, тоді на північ через Памбацький хребет із набором за потреби й знижуйтеся в долину Дзорагету. Аеродром Степанавана — на високому плато над містом; довкола гори."
+      }
+    },
+    {
+      "from": "UDLS",
+      "to": "UD21",
+      "via": [
+        {
+          "name": { "en": "Mount Aragats", "uk": "Гора Арагац" },
+          "lat": 40.5231,
+          "lon": 44.1953,
+          "q": "Q203568"
+        },
+        {
+          "name": { "en": "Amberd Fortress", "uk": "Фортеця Амберд" },
+          "lat": 40.3887,
+          "lon": 44.2265,
+          "q": "Q457057"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 4 — The four peaks.** Aragats, at 4,090 m the highest mountain of Armenia, is an old volcano whose crater has broken into four summits around a snowy bowl. Levon surveyed roads on its slopes and knows its moods: clear in the morning, wrapped in cloud by noon. Ani flies down its eastern side early. High on the southern slope, at the meeting of two gorges, stands Amberd, a medieval fortress and church that once guarded the roads of the Ararat plain. From there it is a long glide south-east down the mountain's flank to the small airfield at Yegvard, north of Yerevan.\n\n*Navigation:* depart Stepanavan to the south, climbing to 10,500 ft, and pass Aragats beside its eastern flank at a safe distance — do not fly over the crater, and turn back if the summits are in cloud. Continue south to Amberd and view it at 1,500 ft AGL or above, then descend south-east to Yegvard. Short paved runway at high elevation.",
+        "uk": "**День 4 — Чотири вершини.** Арагац, 4090 метрів, найвища гора Вірменії, — давній вулкан, чий кратер розпався на чотири вершини довкола засніженої чаші. Левон прокладав дороги на його схилах і знає його вдачу: зранку ясно, опівдні — в хмарах. Ані летить уздовж його східного боку рано. Високо на південному схилі, де сходяться дві ущелини, стоїть Амберд — середньовічна фортеця з церквою, що колись стерегла шляхи Араратської рівнини. Звідти — довге зниження на південний схід уздовж схилу гори до маленького аеродрому Єгвард на північ від Єревана.\n\n*Навігація:* злітайте зі Степанавана на південь із набором до 10 500 футів і пройдіть Арагац уздовж східного схилу на безпечній відстані — над кратером не пролітайте й повертайте, якщо вершини в хмарах. Далі на південь до Амберда, огляд не нижче 1500 футів над землею, тоді знижуйтеся на південний схід до Єгварда. Коротка бетонна смуга високо над морем."
+      }
+    },
+    {
+      "from": "UD21",
+      "to": "UG22",
+      "via": [
+        {
+          "name": { "en": "Sevanavank on Lake Sevan", "uk": "Севанаванк на озері Севан" },
+          "lat": 40.5639,
+          "lon": 45.0108,
+          "q": "Q766455"
+        },
+        {
+          "name": { "en": "Haghartsin Monastery", "uk": "Монастир Агарцин" },
+          "lat": 40.8018,
+          "lon": 44.8907,
+          "q": "Q2606479"
+        },
+        {
+          "name": { "en": "Haghpat Monastery", "uk": "Монастир Ахпат" },
+          "lat": 41.0937,
+          "lon": 44.7121,
+          "q": "Q2423898"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 5 — The blue eye and the green canyon.** The longest day. Lake Sevan lies at almost 2,000 m, one of the largest high-altitude lakes in the world, and on a peninsula at its north-western corner stand the two dark stone churches of Sevanavank, founded in 874. Levon swam there as a boy; the peninsula was an island until the level of the lake was lowered in the 20th century. Then the road goes north through the forests of Dilijan, where the monastery of Haghartsin hides in a wooded valley, and down into the deep canyon of the Debed, where Haghpat and its neighbour Sanahin, World Heritage monasteries of the 10th–13th centuries, sit on shelves above the gorge. At the end of the canyon lies the border with Georgia.\n\n*Navigation:* climb east from Yegvard to 8,500 ft over the Hrazdan valley to Sevan, pass Sevanavank, then turn north over the Dilijan pass to Haghartsin. Follow the Debed canyon north past Haghpat at 1,500 ft AGL or above, cross into Georgia (file your flight plan for the border) and descend to Marneuli on the plain.",
+        "uk": "**День 5 — Блакитне око й зелений каньйон.** Найдовший день. Севан лежить на висоті майже двох тисяч метрів — одне з найбільших високогірних озер світу, — а на півострові в його північно-західному куті стоять дві темні кам'яні церкви Севанаванку, заснованого 874 року. Левон плавав тут хлопчиком; півострів був островом, доки у XX столітті рівень озера не знизили. Далі дорога йде на північ лісами Діліжана, де в лісистій долині ховається монастир Агарцин, і вниз у глибокий каньйон Дебеду, де на полицях над ущелиною стоять Ахпат і сусідній Санаїн — монастирі X–XIII століть під охороною Світової спадщини. Наприкінці каньйону — кордон із Грузією.\n\n*Навігація:* з Єгварда на схід із набором до 8500 футів над долиною Раздану до Севану, пройдіть Севанаванк, тоді на північ через Діліжанський перевал до Агарцина. Каньйоном Дебеду на північ повз Ахпат не нижче 1500 футів над землею, перетніть кордон із Грузією (подайте план польоту) і знижуйтеся до Марнеулі на рівнині."
+      }
+    },
+    {
+      "from": "UG22",
+      "to": "UG25",
+      "via": [
+        {
+          "name": { "en": "Jvari Monastery above Mtskheta", "uk": "Монастир Джварі над Мцхетою" },
+          "lat": 41.8384,
+          "lon": 44.7333,
+          "q": "Q1262226"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 6 — Where two rivers meet.** Levon's dotted line bends north to a place he visited once as a young man with a Georgian colleague, Giorgi, and never forgot. Above the old capital of Mtskheta, on a bare hilltop, stands Jvari, a small domed church of the 6th century, looking down on the meeting of the Mtkvari and the Aragvi. The view, he says, has not changed in fourteen hundred years. Then east over the Gombori ridge and down into the Alazani valley, the heart of Kakheti, Georgia's wine country, where the town of Telavi sits on its hill above the vineyards.\n\n*Navigation:* fly north from Marneuli, passing west of Tbilisi and its airspace at 3,500 ft, to Jvari on the hill opposite Mtskheta. Then turn east and climb to 6,500 ft over the Gombori range, descending into the Alazani valley. Telavi airfield lies on the valley floor below the town; the Greater Caucasus rises steeply to the north.",
+        "uk": "**День 6 — Де сходяться дві ріки.** Пунктир Левона повертає на північ, до місця, де він побував замолоду з грузинським колегою Гіоргі й так і не забув. Над давньою столицею Мцхетою, на голій вершині пагорба, стоїть Джварі — невелика купольна церква VI століття, що дивиться на злиття Мтквари й Арагві. Краєвид, каже він, не змінився за чотирнадцять століть. Тоді на схід через Гомборський хребет і вниз у долину Алазані — серце Кахетії, винного краю Грузії, де на пагорбі над виноградниками стоїть Телаві.\n\n*Навігація:* з Марнеулі на північ, обходячи Тбілісі та його повітряний простір із заходу на 3500 футах, до Джварі на пагорбі навпроти Мцхети. Тоді на схід із набором до 6500 футів над Гомборським хребтом і зниженням у долину Алазані. Аеродром Телаві — на дні долини під містом; на півночі круто здіймається Великий Кавказ."
+      }
+    },
+    {
+      "from": "UG25",
+      "to": "UGGN",
+      "via": [
+        {
+          "name": { "en": "Bodbe Monastery, Sighnaghi", "uk": "Монастир Бодбе, Сігнахі" },
+          "lat": 41.6068,
+          "lon": 45.9331,
+          "q": "Q642366"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 7 — The vineyard below the walls.** The last page. Down the Alazani valley, on a ridge above the plain, the town of Sighnaghi is ringed by the towers of a long wall built in the 18th century under King Erekle II. Just below it lies Bodbe, the convent where Saint Nino, who brought Christianity to Georgia, is buried. In this valley wine is still made in the ancient way, in great clay jars called qvevri buried in the earth — a tradition on UNESCO's list of intangible heritage. Giorgi's family vineyard lies near Tsnori, on the plain below. Levon folds his map for the first time on the trip and lets Ani find the strip on her own.\n\n*Navigation:* fly south-east down the Alazani valley at 3,000 ft, with the Caucasus on your left. Pass Sighnaghi and Bodbe on their ridge at 1,500 ft AGL or above, then descend to the plain. Tsnori is a very short paved strip of about 600 m: fly a careful, stabilised approach and touch down at the start.",
+        "uk": "**День 7 — Виноградник під мурами.** Остання сторінка. Нижче по долині Алазані, на хребті над рівниною, містечко Сігнахі оперізують вежі довгого муру, зведеного у XVIII столітті за царя Іраклія II. Трохи нижче — Бодбе, монастир, де похована свята Ніно, що принесла християнство в Грузію. У цій долині вино й досі роблять давнім способом — у великих глиняних глеках-квеврі, закопаних у землю; ця традиція внесена до списку нематеріальної спадщини ЮНЕСКО. Родинний виноградник Гіоргі — біля Цнорі, на рівнині внизу. Левон уперше за подорож згортає карту й дозволяє Ані самій знайти смугу.\n\n*Навігація:* униз долиною Алазані на південний схід на 3000 футах, Кавказ ліворуч. Пройдіть Сігнахі й Бодбе на їхньому хребті не нижче 1500 футів над землею, тоді знижуйтеся на рівнину. Цнорі — дуже коротка бетонна смуга, близько 600 м: обережний стабілізований захід, торкання на самому початку смуги."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1988_Armenian_earthquake",
+    "https://en.wikipedia.org/wiki/Erebuni_Fortress",
+    "https://en.wikipedia.org/wiki/Sevanavank",
+    "https://en.wikipedia.org/wiki/Temple_of_Garni"
+  ]
+}

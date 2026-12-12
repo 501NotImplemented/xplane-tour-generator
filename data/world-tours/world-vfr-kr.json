@@ -1,0 +1,205 @@
+{
+  "id": "world-vfr-kr",
+  "countries": ["KR"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "South Korea: Painted from Above — Ten Reels of Mountains and Sea",
+    "uk": "Південна Корея: Намальоване згори — десять бобін гір і моря"
+  },
+  "summary": {
+    "en": "A documentary crew sets out to film Korea the way the old masters of true-view landscape painting saw it — but from the air. Ten legs from the spaceport coast of Goheung along the southern islands, up the east coast to the granite peaks of Seorak, across the heart of the peninsula to the tidal flats of the west and finally over the sea to Jeju.",
+    "uk": "Знімальна група вирушає зняти Корею такою, якою її бачили старі майстри «справжнього пейзажу», — тільки з повітря. Десять етапів: від космодромного узбережжя Кохина повз південні острови, вгору східним берегом до гранітних вершин Сораксану, через серце півострова до припливних мілин заходу й нарешті над морем до Чеджу."
+  },
+  "story": {
+    "en": "In the eighteenth century the painter Jeong Seon (1676–1759) did something new in Korean art. Instead of copying the misty, imagined mountains of Chinese models, he walked to real places — the peaks of the Diamond Mountains, the rocks of Inwangsan after rain, the pavilions of the east coast — and painted what he actually saw. His style became known as *jingyeong sansu*, true-view landscape, and generations of painters followed him around the country with brushes and paper.\n\nHa-eun Seo, a young documentary director, has an old idea of her own: to film those same kinds of views from the sky and lay them side by side with the paintings. Her crew is small — herself, a camera operator called Dong-hyun, and pilot Ji-woo Kang, who flies a four-seat high-wing and knows how quickly mountain weather closes in. Their working title is *Painted from Above*, and they plan ten reels, one per leg.\n\nThey start where Korea reaches for space, at Goheung on the southern coast, and work their way along the island-studded sea to the shipyards of Geoje and the old Silla capital of Gyeongju. Then north along the east coast, where Joseon painters made the *Eight Views of Gwandong* famous, to the granite of Seoraksan. From there they cross the mountain spine of the peninsula, past the city where the oldest surviving book printed with metal type was made, to the pine islands and mud flats of the west coast. The last reel is the boldest: across the open sea to the volcanic island of Jeju, where Hallasan rises out of the clouds.\n\nTen reels, a thousand shots, and one rule from Ji-woo: the mountains decide, not the schedule.",
+    "uk": "У XVIII столітті художник Чон Сон (1676–1759) зробив у корейському мистецтві дещо нове. Замість того щоб копіювати туманні, вигадані гори китайських зразків, він ходив у справжні місця — до вершин Алмазних гір, до скель Інвансану після дощу, до павільйонів східного узбережжя — і малював те, що бачив насправді. Його манеру назвали *чінгьон сансу* — «справжній пейзаж», і покоління художників ішли за ним країною з пензлями й папером.\n\nУ молодої режисерки-документалістки Со Ха Ин є давня мрія: зняти такі самі краєвиди з неба й поставити їх поруч із картинами. Група в неї невелика — вона сама, оператор Дон Хьон і пілотеса Кан Чі У, яка літає на чотиримісному високоплані й знає, як швидко в горах псується погода. Робоча назва фільму — «Намальоване згори», і вони планують десять бобін, по одній на етап.\n\nПочинають там, де Корея тягнеться до космосу, — у Кохині на південному узбережжі, і рухаються вздовж моря, всипаного островами, до верфей Коджедо та давньої столиці Сілли Кьонджу. Далі на північ східним берегом, де художники доби Чосон прославили «Вісім краєвидів Квандону», до гранітів Сораксану. Звідти — через гірський хребет півострова, повз місто, де надрукували найдавнішу збережену книжку металевим шрифтом, до соснових островів і мулистих мілин західного узбережжя. Остання бобіна — найсміливіша: через відкрите море до вулканічного острова Чеджу, де з хмар здіймається Халласан.\n\nДесять бобін, тисяча кадрів і одне правило від Чі У: вирішують гори, а не графік."
+  },
+  "legs": [
+    {
+      "from": "XRK0005",
+      "to": "RKPS",
+      "via": [
+        { "airport": "RKJY", "action": "low-pass", "lat": 34.8422, "lon": 127.6172 },
+        {
+          "name": { "en": "Namhaedo", "uk": "Острів Намхедо" },
+          "lat": 34.7833,
+          "lon": 127.9167,
+          "q": "Q491554"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 1 — The launch coast.** Goheung is a peninsula of rice fields and fishing harbours at the southern tip of the mainland, and also Korea's gateway to space: the country's rocket launch site stands on an island off its coast. Ha-eun opens the film with a wide shot of the quiet runway of the aviation test centre and the sea beyond — a place for first flights.\n\nThen east across the bays. They make a low pass at Yeosu, the harbour city that hosted the 2012 World Expo, and cross to Namhaedo, where farmers built rice terraces in narrow steps right down to the sea. Dong-hyun leans out with the camera; Ji-woo holds the aircraft steady.\n\n*Navigation:* depart Goheung to the north-east and cross the bay to Yeosu for a low pass (talk to Yeosu tower), then continue east over the bridges to Namhaedo and fly along its southern coast. Turn north-east to Sacheon across the strait. Cruise 2,500 ft. Sacheon is a military field shared with airline traffic and an aircraft factory: follow controller instructions closely.",
+        "uk": "**Бобіна 1 — Стартовий берег.** Кохин — півострів рисових полів і рибальських гаваней на самому півдні материка, а заразом корейська брама в космос: ракетний космодром країни стоїть на острові біля його берегів. Ха Ин відкриває фільм широким кадром тихої смуги авіаційного випробувального центру й моря за нею — місця для перших польотів.\n\nПотім на схід через затоки. Над Йосу, портовим містом, що 2012 року приймало Всесвітню виставку, вони проходять на малій висоті й перелітають до Намхедо, де селяни вибудували рисові тераси вузькими сходинками аж до самого моря. Дон Хьон висувається з камерою; Чі У тримає літак рівно.\n\n*Навігація:* злітайте з Кохина на північний схід і перетніть затоку до Йосу для низького прольоту (зв'язок із вежею Йосу), далі на схід через мости до Намхедо і вздовж його південного берега. Потім на північний схід через протоку до Сачхону. Крейсерська висота 2500 футів. Сачхон — військовий аеродром, який ділять із рейсами авіакомпаній і авіазаводом: уважно виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "RKPS",
+      "to": "RKPU",
+      "via": [
+        {
+          "name": { "en": "Geojedo", "uk": "Острів Коджедо" },
+          "lat": 34.8581,
+          "lon": 128.6183,
+          "q": "Q485222"
+        },
+        {
+          "name": { "en": "Geumjeongsan", "uk": "Гора Кимджонсан" },
+          "lat": 35.2831,
+          "lon": 129.0556,
+          "q": "Q482647"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 2 — Ships and fortress walls.** Sacheon is where Korea builds its own aircraft, and the crew watches a trainer jet climb away before they leave. Their own route runs out over the island maze of the Hallyeo waterway to Geojedo, one of the largest islands of the country, where the giant shipyards line the bays and the hulls of ships under construction look like city blocks.\n\nThen across the water to Busan. On the ridge of Geumjeongsan above the city runs the wall of a mountain fortress, its gates and watchtowers climbing over the granite. Ha-eun wants the wall and the high-rise city in one frame — the old Korea and the new.\n\n*Navigation:* leave Sacheon to the south-east and fly along the islands to the southern shore of Geojedo at 2,000 ft. Cross to the Busan coast and request a VFR transit from Gimhae approach — expect to be kept low and clear of the final approach path. Pass Geumjeongsan on its western side and continue north-east to Ulsan. Ulsan's runway lies by the river in the north of the city.",
+        "uk": "**Бобіна 2 — Кораблі й фортечні мури.** У Сачхоні Корея будує власні літаки, і перед вильотом група дивиться, як у небо йде навчальний реактивний літак. Їхній маршрут веде над острівним лабіринтом водного шляху Хальйо до Коджедо, одного з найбільших островів країни, де затоки обрамлюють велетенські верфі, а корпуси недобудованих суден схожі на міські квартали.\n\nПотім через воду до Пусана. Хребтом гори Кимджонсан над містом тягнеться мур гірської фортеці — брами й сторожові вежі здираються гранітом угору. Ха Ин хоче вмістити в один кадр і мур, і хмарочоси — стару Корею й нову.\n\n*Навігація:* злітайте з Сачхону на південний схід і летіть уздовж островів до південного берега Коджедо на 2000 футах. Перетніть воду до узбережжя Пусана й запитайте VFR-транзит у підходу Кімхе — вас, найпевніше, триматимуть низько й осторонь посадкового курсу. Кимджонсан обійдіть із заходу й продовжуйте на північний схід до Ульсана. Смуга Ульсана — біля річки на півночі міста."
+      }
+    },
+    {
+      "from": "RKPU",
+      "to": "RKTL",
+      "via": [
+        {
+          "name": { "en": "Gyeongju National Park", "uk": "Національний парк Кьонджу" },
+          "lat": 35.8675,
+          "lon": 129.2225,
+          "q": "Q491567"
+        },
+        {
+          "name": { "en": "Juwangsan National Park", "uk": "Національний парк Чуван-сан" },
+          "lat": 36.3883,
+          "lon": 129.1667,
+          "q": "Q494689"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 3 — The thousand-year capital.** For almost a thousand years Gyeongju was the capital of the kingdom of Silla, and the hills around it are scattered with royal tombs, pagodas and temples. On the slopes of Tohamsan stand Bulguksa temple and the Seokguram grotto with its great stone Buddha, both World Heritage sites since 1995. From the air the royal tumuli in the city look like soft green hills dropped into the streets.\n\nNorth of Gyeongju the mountains close in. In Juwangsan the cliffs rise like stone screens above narrow valleys — exactly the kind of view the old landscape painters loved, with a tiny pavilion lost among the rocks.\n\n*Navigation:* climb out of Ulsan to the north, pass Gyeongju on its western side at 3,000 ft (keep clear of Pohang airspace to the east), then follow the valleys north into the mountains. Pass Juwangsan beside its peaks at 5,000 ft and descend north-east to the coast. Uljin lies right on the shore; it is a busy flight-training airfield, so expect students in the circuit.",
+        "uk": "**Бобіна 3 — Тисячолітня столиця.** Майже тисячу років Кьонджу був столицею королівства Сілла, і пагорби довкола всіяні царськими гробницями, пагодами й храмами. На схилах гори Тхохамсан стоять храм Пульгукса й грот Соккурам із великим кам'яним Буддою — обидва об'єкти Світової спадщини з 1995 року. З повітря царські кургани в місті схожі на м'які зелені пагорби, що впали просто між вулиці.\n\nНа північ від Кьонджу гори стискаються. У Чуван-сані скелі здіймаються кам'яними ширмами над вузькими долинами — саме такі краєвиди любили старі пейзажисти, з крихітним павільйоном, загубленим серед скель.\n\n*Навігація:* злітайте з Ульсана на північ, Кьонджу минайте із заходу на 3000 футах (тримайтеся осторонь простору Пхохана на сході), далі долинами на північ у гори. Чуван-сан обійдіть обіч вершин на 5000 футах і знижуйтеся на північний схід до узбережжя. Ульджін стоїть просто на березі; це жвавий навчальний аеродром, тож у колі чекайте курсантів."
+      }
+    },
+    {
+      "from": "RKTL",
+      "to": "RKNY",
+      "via": [
+        {
+          "name": { "en": "Taebaeksan", "uk": "Гора Тхебексан" },
+          "lat": 37.0957,
+          "lon": 128.9152,
+          "q": "Q625254"
+        },
+        {
+          "name": { "en": "Odaesan", "uk": "Гора Одесан" },
+          "lat": 37.7981,
+          "lon": 128.5431,
+          "q": "Q491028"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 4 — The spine of the peninsula.** The coast north of Uljin is the land of the *Eight Views of Gwandong* — pavilions on cliffs above the sea, beaches of white sand and pine groves, painted again and again by Joseon artists. Ha-eun films them in the soft morning light and then asks Ji-woo for something harder: the Baekdudaegan, the mountain spine that runs the whole length of the peninsula.\n\nThey turn inland to Taebaeksan, whose name means \"great white mountain\", near which two of the great rivers of Korea, the Han and the Nakdong, have their sources. Then north along the ridges to Odaesan, the mountain of five plateaus, with the old temple of Woljeongsa hidden in its fir forests. At the end of the day they slip down to the sea at Yangyang.\n\n*Navigation:* follow the coast north from Uljin at 2,000 ft, then turn inland and climb to 7,500 ft before the ridges — the terrain reaches 5,000 ft. Pass Taebaeksan and Odaesan beside their summits and watch for cloud on the peaks; the coastal plain is your escape route to the east. Yangyang is a large, quiet international airport on the coast.",
+        "uk": "**Бобіна 4 — Хребет півострова.** Узбережжя на північ від Ульджіна — край «Восьми краєвидів Квандону»: павільйони на скелях над морем, пляжі білого піску й соснові гаї, які знову й знову малювали художники доби Чосон. Ха Ин знімає їх у м'якому ранковому світлі, а тоді просить Чі У про складніше — Пектудеган, гірський хребет, що тягнеться через увесь півострів.\n\nВони повертають углиб суходолу до Тхебексану, «великої білої гори», біля якої беруть початок дві великі ріки Кореї — Ханган і Нактонган. Далі хребтами на північ до Одесану, гори п'яти плато, де в ялицевих лісах ховається давній храм Вольджонса. Наприкінці дня вони спускаються до моря в Яняні.\n\n*Навігація:* ідіть уздовж берега на північ від Ульджіна на 2000 футах, тоді поверніть углиб і наберіть 7500 футів ще до хребтів — рельєф сягає 5000 футів. Тхебексан та Одесан минайте обіч вершин і стежте за хмарами на піках; прибережна рівнина на сході — ваш запасний вихід. Янян — великий, тихий міжнародний аеропорт на узбережжі."
+      }
+    },
+    {
+      "from": "RKNY",
+      "to": "RKNW",
+      "via": [
+        {
+          "name": { "en": "Seoraksan", "uk": "Гора Сораксан" },
+          "lat": 38.1194,
+          "lon": 128.4656,
+          "q": "Q482644"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 5 — Granite and clouds.** Seoraksan is the reason the crew came north. Its peaks are bare granite — needles, domes and long knife-edge ridges — with waterfalls in the gorges and temples at their feet, and the whole massif is a national park and a UNESCO biosphere reserve. Ha-eun times the flight for the hour when the first sun hits the rock and the valleys are still full of mist: exactly the brushstrokes of an ink painting.\n\nJi-woo flies a slow arc around the eastern side of the massif, never over it, then turns south-west across the forested mountains of Gangwon to the river city of Wonju.\n\n*Navigation:* depart Yangyang to the north-west and climb to 7,500 ft; pass Seoraksan on its eastern and southern side, keeping well clear of the summit (5,600 ft) and of the restricted areas to the north. Then fly south-west over the mountains and descend into the Wonju basin. Wonju is a military airfield with a small civil terminal; join as instructed.",
+        "uk": "**Бобіна 5 — Граніт і хмари.** Заради Сораксану група й летіла на північ. Його вершини — голий граніт: голки, бані й довгі гострі, мов ніж, гребені, у проваллях — водоспади, біля підніжжя — храми; увесь масив — національний парк і біосферний резерват ЮНЕСКО. Ха Ин підгадує політ на годину, коли перше сонце торкається скель, а долини ще повні туману, — точнісінько мазки туші на картині.\n\nЧі У проводить повільну дугу довкола східного боку масиву, ніколи не над ним, а тоді повертає на південний захід через лісисті гори Канвону до річкового міста Вонджу.\n\n*Навігація:* злітайте з Яняна на північний захід і наберіть 7500 футів; Сораксан обійдіть зі сходу й півдня, тримаючись далеко від вершини (5600 футів) і від заборонених зон на півночі. Далі на південний захід над горами зі зниженням у Вонджуську улоговину. Вонджу — військовий аеродром із невеликим цивільним терміналом; заходьте за вказівками."
+      }
+    },
+    {
+      "from": "RKNW",
+      "to": "RKTU",
+      "via": [
+        {
+          "name": { "en": "Chiaksan National Park", "uk": "Національний парк Чхіаксан" },
+          "lat": 37.33,
+          "lon": 128.047,
+          "q": "Q3375188"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 6 — The printed word.** A short morning hop past the steep ridge of Chiaksan brings the crew south-west into the heart of the peninsula, a land of rice paddies, rivers and low wooded hills. Ha-eun wants a quieter reel: villages, terraced fields, a river bending under the wing.\n\nTheir destination, Cheongju, has its own place in world history. In 1377 Buddhist monks at the Heungdeoksa temple here printed *Jikji*, a collection of Zen teachings, using movable metal type — the oldest surviving book printed that way, almost eighty years before Gutenberg's Bible. Dong-hyun films the city from the air while Ha-eun reads the line from her script: *some of the greatest journeys are made on paper.*\n\n*Navigation:* climb out of Wonju to the south-east and pass the Chiaksan ridge on its western side at 4,500 ft (summit about 4,200 ft), then turn south-west and follow the valleys over rolling country. Descend to 2,500 ft for Cheongju, a large airport shared with an air base, north of the city.",
+        "uk": "**Бобіна 6 — Друковане слово.** Коротким ранковим перельотом повз крутий хребет Чхіаксану група спускається на південний захід, у серце півострова, — край рисових чеків, річок і низьких лісистих пагорбів. Ха Ин хоче тихішої бобіни: села, терасовані поля, ріка, що вигинається під крилом.\n\nМісто призначення, Чхонджу, має власне місце у світовій історії. 1377 року буддійські ченці тутешнього храму Хиндокса надрукували «Чікчі», збірку дзенських повчань, рухомим металевим шрифтом — це найдавніша збережена книжка, надрукована в такий спосіб, майже на вісімдесят років раніше за Біблію Гутенберга. Дон Хьон знімає місто з повітря, а Ха Ин читає рядок зі сценарію: *деякі найбільші подорожі здійснюються на папері.*\n\n*Навігація:* злітайте з Вонджу на південний схід, хребет Чхіаксану минайте із заходу на 4500 футах (вершина близько 4200), тоді поверніть на південний захід і йдіть долинами над горбистою місцевістю. Знижуйтеся до 2500 футів для Чхонджу — великого аеропорту, спільного з авіабазою, на північ від міста."
+      }
+    },
+    {
+      "from": "RKTU",
+      "to": "RKTA",
+      "via": [
+        {
+          "name": { "en": "Daecheong Dam", "uk": "Дамба Течхон" },
+          "lat": 36.4772,
+          "lon": 127.4811,
+          "q": "Q5208149"
+        },
+        {
+          "name": { "en": "Gyeryongsan", "uk": "Гора Керьонсан" },
+          "lat": 36.3433,
+          "lon": 127.2061,
+          "q": "Q496427"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 7 — Water and dragons.** South of Cheongju the Geum river is held back by the Daecheong dam, and the reservoir behind it spreads into a hundred fingers between the hills — from above it looks like spilled ink on rice paper, Ha-eun says, and that is the shot. Then west to Gyeryongsan, \"the rooster-dragon mountain\", whose rocky crest has drawn monks and pilgrims for centuries and shelters old temples in its valleys.\n\nBeyond the mountain the land flattens towards the Yellow Sea. The afternoon light turns gold as they cross the farmland of Chungcheong to the Taean peninsula, a ragged coast of bays, dunes and pine woods.\n\n*Navigation:* fly south from Cheongju to the dam and the reservoir at 3,000 ft, then west to Gyeryongsan — pass it on its northern side, not over the summit, and keep clear of the restricted area around the military headquarters south of it. Continue west-north-west over flat farmland to Taean. Cruise 3,500 ft. Taean is a small training airfield near the coast; watch for students.",
+        "uk": "**Бобіна 7 — Вода й дракони.** На південь від Чхонджу ріку Кимган стримує дамба Течхон, а водосховище за нею розтікається сотнею пальців між пагорбами — згори це схоже на туш, розлиту по рисовому папері, каже Ха Ин, і це саме той кадр. Далі на захід до Керьонсану, «гори півня-дракона», чий скелястий гребінь століттями вабив ченців і прочан і ховає в долинах давні храми.\n\nЗа горою земля вирівнюється до Жовтого моря. Пообіднє світло стає золотим, коли вони перетинають поля Чхунчхону до півострова Тхеан — пошарпаного узбережжя заток, дюн і соснових лісів.\n\n*Навігація:* летіть на південь від Чхонджу до дамби й водосховища на 3000 футах, тоді на захід до Керьонсану — обійдіть його з півночі, не над вершиною, і тримайтеся осторонь забороненої зони довкола військового штабу на південь від гори. Далі на захід-північний захід над рівнинними полями до Тхеана. Крейсерська висота 3500 футів. Тхеан — невеликий навчальний аеродром біля узбережжя; стежте за курсантами."
+      }
+    },
+    {
+      "from": "RKTA",
+      "to": "RKJK",
+      "via": [
+        {
+          "name": { "en": "Anmyeondo", "uk": "Острів Анмьондо" },
+          "lat": 36.5,
+          "lon": 126.3667,
+          "q": "Q496473"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 8 — The breathing sea.** The west coast of Korea has some of the greatest tides in the world. Twice a day the Yellow Sea pulls back for kilometres and leaves vast, shining mud flats full of crabs, shellfish and feeding shorebirds; several of these tidal flats are now a World Heritage site. Ha-eun wants to film the sea breathing, so Ji-woo times the leg for low water.\n\nThey fly south along Anmyeondo, an island of old red pines and long beaches, then follow the coast past fish farms, salt pans and the patterns the tide draws in the mud, to the mouth of the Geum river at Gunsan.\n\n*Navigation:* depart Taean to the south and follow the western shore of Anmyeondo at 1,500 ft, then continue south along the coast and across the bays. The coastline changes shape with the tide — use towns and headlands, not the water's edge, to navigate. Gunsan is a military airfield with airline traffic on the shore south of the river mouth; contact approach early.",
+        "uk": "**Бобіна 8 — Море, що дихає.** Західне узбережжя Кореї має одні з найбільших припливів у світі. Двічі на день Жовте море відступає на кілометри й лишає безмежні блискучі мулисті мілини, повні крабів, молюсків і куликів, що на них годуються; кілька таких мілин нині — об'єкт Світової спадщини. Ха Ин хоче зняти, як дихає море, тож Чі У підгадує етап під відплив.\n\nВони летять на південь уздовж Анмьондо — острова старих червоних сосен і довгих пляжів, а тоді берегом повз рибні ферми, соляні поля й візерунки, які приплив малює на мулі, до гирла Кимгану в Кунсані.\n\n*Навігація:* злітайте з Тхеана на південь і йдіть уздовж західного берега Анмьондо на 1500 футах, далі на південь берегом і через затоки. Обриси узбережжя змінюються з припливом — орієнтуйтеся за містечками й мисами, а не за краєм води. Кунсан — військовий аеродром із рейсами авіакомпаній на березі на південь від гирла; виходьте на зв'язок із підходом заздалегідь."
+      }
+    },
+    {
+      "from": "RKJK",
+      "to": "XRK0004",
+      "via": [
+        {
+          "name": { "en": "Naejangsan", "uk": "Гора Неджансан" },
+          "lat": 35.4833,
+          "lon": 126.8833,
+          "q": "Q626648"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 9 — The colours of autumn.** Inland from Gunsan stretches the Honam plain, the rice bowl of Korea, flat and endless and cut into squares by canals. Ha-eun asks for one detour: Naejangsan, a ring of rocky peaks around a forested valley, famous across the country for its maples. In autumn the whole valley burns red and orange around the temple of Baegyangsa, and the crowds come by the busload to see it.\n\nFrom the mountain they glide south over the plain to Yeongam, where the rocky crest of Wolchulsan rises suddenly out of the rice fields — a mountain that looks as though it was painted rather than made.\n\n*Navigation:* climb out of Gunsan to the south-east over the plain at 3,000 ft, then climb to 4,500 ft and pass Naejangsan beside its western ridge. Turn south over the farmland of South Jeolla towards the Yeongsan river. Yeongam is a small airfield near the river with the Wolchulsan massif to the east of it; watch the terrain on that side.",
+        "uk": "**Бобіна 9 — Барви осені.** Углиб суходолу від Кунсана тягнеться рівнина Хонам, рисова миска Кореї, — пласка, безкрая, порізана каналами на квадрати. Ха Ин просить лише про один гак: Неджансан, кільце скелястих вершин довкола лісистої долини, відоме на всю країну своїми кленами. Восени вся долина палає червоним і помаранчевим довкола храму Пегянса, і люди з'їжджаються автобусами, щоб це побачити.\n\nВід гори вони планують на південь над рівниною до Йонама, де з рисових полів раптово виринає скелястий гребінь Вольчхульсану — гора, що виглядає радше намальованою, ніж створеною.\n\n*Навігація:* злітайте з Кунсана на південний схід над рівниною на 3000 футах, тоді наберіть 4500 і минайте Неджансан обіч його західного гребеня. Поверніть на південь над полями Південної Чолли до річки Йонсан. Йонам — невеликий аеродром біля ріки з масивом Вольчхульсану на схід від нього; пильнуйте рельєф із того боку."
+      }
+    },
+    {
+      "from": "XRK0004",
+      "to": "RKPD",
+      "via": [
+        {
+          "name": { "en": "Jindo", "uk": "Острів Чіндо" },
+          "lat": 34.4575,
+          "lon": 126.2533,
+          "q": "Q485651"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 10 — The island of the volcano.** The last reel begins over Jindo, an island of hills and harbours known for its own breed of loyal dogs and for a rare spectacle: at certain low tides in spring a road of sand and shells rises from the sea and joins the island to a smaller one for an hour, and people walk across. Then Ji-woo turns south over open water, the most serious leg of the tour.\n\nAfter sixty miles of sea the horizon thickens into Jeju. The island was built by volcanoes; Hallasan, the highest mountain of South Korea at 1,950 metres, stands in its centre, and hundreds of small cones dot its slopes. On its shores the *haenyeo*, women divers, still gather shellfish from the sea without breathing gear. Ha-eun's last shot is the mountain rising above the clouds: *painted from above.*\n\n*Navigation:* fly south-west to Jindo at 2,500 ft, then climb to 5,500 ft for the crossing of about 60 NM of open sea to Jeju (life jackets, flight plan, check the weather). Pass west of the Jeju international airport control zone as instructed and fly down the west side of the island, keeping Hallasan on your left and clear of its summit. Jeongseok lies inland on the eastern slopes of the island, well above sea level — check the field elevation before you descend.",
+        "uk": "**Бобіна 10 — Острів вулкана.** Остання бобіна починається над Чіндо — островом пагорбів і гаваней, відомим власною породою вірних собак і рідкісним видовищем: під час деяких навесняних відпливів із моря на годину підіймається дорога з піску й мушель, що з'єднує острів із меншим сусідом, і люди переходять нею пішки. Потім Чі У повертає на південь над відкритою водою — це найсерйозніший етап туру.\n\nПісля шістдесяти миль моря обрій густішає й стає Чеджу. Острів збудували вулкани; Халласан, найвища гора Південної Кореї заввишки 1950 метрів, стоїть у його центрі, а схили всіяні сотнями маленьких конусів. На його берегах *хенйо*, жінки-пірнальниці, досі збирають молюсків у морі без дихального спорядження. Останній кадр Ха Ин — гора над хмарами: *намальоване згори.*\n\n*Навігація:* летіть на південний захід до Чіндо на 2500 футах, тоді наберіть 5500 для переходу близько 60 миль відкритого моря до Чеджу (рятувальні жилети, план польоту, перевірте погоду). Обійдіть контрольну зону міжнародного аеропорту Чеджу із заходу за вказівками й летіть уздовж західного боку острова, тримаючи Халласан ліворуч і далеко від вершини. Чонсок лежить углибині острова на східних схилах, помітно вище рівня моря, — перевірте висоту аеродрому перед зниженням."
+      }
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,170 @@
+{
+  "id": "world-vfr-kp",
+  "countries": ["KP"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "North Korea: The Sketchbook of Mountains and Rivers",
+    "uk": "Північна Корея: Альбом гір і рік"
+  },
+  "summary": {
+    "en": "A landscape painter flies the northern half of the Korean peninsula to finish a sketchbook begun by her teacher: old capitals, the Diamond Mountains, the wild east coast and the crater lake of Paektu. Eleven legs of mountains, rivers and a thousand years of history, from Haeju round the country and back.",
+    "uk": "Пейзажистка облітає північну половину Корейського півострова, щоб завершити альбом, який почав її вчитель: давні столиці, Діамантові гори, дике східне узбережжя й кратерне озеро Пектусану. Одинадцять етапів гір, рік і тисячі років історії — з Хеджу довкола країни й назад."
+  },
+  "story": {
+    "en": "Seo-yun is a painter of mountains, as her teacher was, and his teacher before him. In the old tradition of Korean landscape painting a picture was not invented in a studio but walked: in the 18th century Jeong Seon climbed into the Diamond Mountains again and again and painted what he had actually seen, and his views of Kumgang became some of the most famous paintings in Korean art.\n\nSeo-yun's teacher left her an unfinished sketchbook. Eleven sheets carry a title and a few pencil lines; the rest is blank. Each title names a place: an old royal city, a mountain, a stretch of coast, a lake in a crater. \"Walk them,\" he wrote on the first page, \"and finish what I saw.\" Seo-yun cannot walk a whole country, so her younger brother Jun, a pilot, offers to fly her. Their small high-wing aircraft will not hurry; it will circle as long as she needs.\n\nThe route is a loop. It begins in the south-west, in the rice country around Haeju, and reaches Kaesong, capital of the Goryeo kingdom for almost five centuries. It crosses the peninsula to the Diamond Mountains, follows the long, empty east coast north past the cliffs of Chilbo, climbs to the high plateau beneath Paektu, the sacred mountain of all Koreans, then turns back through the lakes and forests of the interior to the temple valley of Myohyang and the Goguryeo ramparts above the Taedong.\n\nThe tour stays with nature and the deep past: mountains, rivers, temples and the stones of old kingdoms. Each leg is a sheet of the sketchbook. Fly them in order, give the painter time over each view, and bring the finished book home.",
+    "uk": "Со Юн малює гори — як її вчитель і як його вчитель до нього. За давньою традицією корейського пейзажу картину не вигадували в майстерні, а виходжували: у XVIII столітті Чон Сон знову й знову підіймався в Діамантові гори й малював те, що бачив насправді, і його краєвиди Кимгану стали одними з найвідоміших творів корейського мистецтва.\n\nВчитель лишив Со Юн незавершений альбом. На одинадцяти аркушах — назва й кілька ліній олівцем, решта порожня. Кожна назва — місце: давнє королівське місто, гора, смуга узбережжя, озеро в кратері. «Обійди їх, — написав він на першій сторінці, — і закінчи те, що бачив я». Цілу країну пішки не обійдеш, тож її молодший брат Чун, пілот, пропонує полетіти. Їхній маленький високоплан не поспішатиме: кружлятиме стільки, скільки їй треба.\n\nМаршрут — коло. Він починається на південному заході, серед рисових полів довкола Хеджу, і сягає Кесона — столиці королівства Корьо протягом майже п'яти століть. Перетинає півострів до Діамантових гір, іде довгим безлюдним східним узбережжям на північ повз скелі Чхільбо, підіймається на високе плато під Пектусаном — священною горою всіх корейців, — а тоді повертає назад через озера й ліси глибинки до храмової долини Мьохян і когурьоських валів над Тедонгом.\n\nЦя подорож — про природу й глибоку давнину: гори, ріки, храми й каміння старих королівств. Кожен етап — аркуш альбому. Пролетіть їх по черзі, дайте художниці час над кожним краєвидом і привезіть завершений альбом додому."
+  },
+  "legs": [
+    {
+      "from": "XZK0005",
+      "to": "XZK19",
+      "via": [
+        {
+          "name": { "en": "Kaesong, old capital of Goryeo", "uk": "Кесон, давня столиця Корьо" },
+          "lat": 37.99,
+          "lon": 126.55
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 1 — The capital of Goryeo.** The teacher's first sheet shows only a mountain behind a city wall. The mountain is Songak, and the city is Kaesong, capital of the Goryeo kingdom from 918 to 1392 — the dynasty that gave Korea its name in Western languages. Goryeo printed books with movable metal type and made celadon pottery of a famous jade-green glaze. The palace terraces of Manwoldae, the royal tombs and the old academy are World Heritage sites today. Seo-yun draws the mountain first, then the curve of the town at its foot; Jun keeps a gentle circle well outside the city.\n\n*Navigation:* depart Haeju from its unpaved runway and fly east over the coastal rice plain, cruise 2,500 ft. Kaesong lies at the foot of Songak mountain; view it from the north-west at 2,000 ft AGL or above. Then turn north up the valleys to Koksan. Long paved runway in a hilly valley; the terrain rises to the east.",
+        "uk": "**Аркуш 1 — Столиця Корьо.** На першому аркуші вчителя — лише гора за міським муром. Гора — Сонгак, а місто — Кесон, столиця королівства Корьо з 918 по 1392 рік, тієї династії, що дала Кореї її назву в західних мовах. Корьо друкувало книжки рухомими металевими літерами й робило селадоновий посуд славетної нефритово-зеленої поливи. Палацові тераси Манвольде, королівські гробниці й давня академія нині під охороною Світової спадщини. Со Юн малює спершу гору, тоді вигин міста біля її підніжжя; Чун тримає пологе коло далеко за межами міста.\n\n*Навігація:* злітайте з ґрунтової смуги Хеджу на схід над прибережною рисовою рівниною, крейсерська 2500 футів. Кесон — біля підніжжя гори Сонгак; оглядайте його з північного заходу не нижче 2000 футів над землею. Далі на північ долинами до Коксана. Довга бетонна смуга в горбистій долині; на сході рельєф підіймається."
+      }
+    },
+    {
+      "from": "XZK19",
+      "to": "XZK06",
+      "via": [
+        {
+          "name": {
+            "en": "Mount Kumgang (Diamond Mountains)",
+            "uk": "Кимгансан (Діамантові гори)"
+          },
+          "lat": 38.6568,
+          "lon": 128.1049,
+          "q": "Q495501"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 2 — Twelve thousand peaks.** This is the sheet the whole sketchbook is built around. Kumgang, the Diamond Mountains, is said to hold twelve thousand peaks of pale granite, needles and ridges rising above pine forest and clear pools, and it has drawn pilgrims, poets and painters for more than a thousand years. Jeong Seon's great view of the range, painted in 1734, shows the whole massif as one bristling crown of stone. Seo-yun only manages a few lines before she gives up and just looks. \"He did not exaggerate,\" she says quietly.\n\n*Navigation:* fly east across the spine of the peninsula, climbing to 6,500 ft over the ridges. Approach the Kumgang massif from the west and view it from beside, staying well above the peaks and clear of the coast to the south-east. Then turn north-west to Kumm-Ni. Mountain winds can be strong in the afternoon; the airfield lies in a valley with high ground nearby.",
+        "uk": "**Аркуш 2 — Дванадцять тисяч вершин.** Довкола цього аркуша побудовано весь альбом. Кажуть, у Кимгансані, Діамантових горах, — дванадцять тисяч вершин блідого граніту: голки й гребені над сосновим лісом і прозорими плесами. Понад тисячу років сюди приходять прочани, поети й художники. На великому краєвиді Чон Сона, написаному 1734 року, весь масив постає однією наїжаченою кам'яною короною. Со Юн встигає провести кілька ліній, а тоді здається й просто дивиться. «Він не перебільшував», — тихо каже вона.\n\n*Навігація:* на схід через хребет півострова з набором до 6500 футів над гребенями. Підходьте до масиву Кимган із заходу й оглядайте його збоку, тримаючись значно вище вершин і подалі від узбережжя на південному сході. Далі на північний захід до Кимні. Пополудні гірський вітер може бути сильним; аеродром лежить у долині, поруч висока місцевість."
+      }
+    },
+    {
+      "from": "XZK06",
+      "to": "ZKSD",
+      "via": [{ "airport": "ZKWS", "action": "low-pass", "lat": 39.1642, "lon": 127.4861 }],
+      "briefing": {
+        "en": "**Sheet 3 — The blue bay.** The teacher drew this sheet as a single long horizontal line with a few dots: the shore of the East Sea, and islands. Jun flies them out to the coast at Wonsan, where a sheltered bay opens behind a sandy spit and small pine-covered islands lie scattered offshore. A low pass along the long runway on the Kalma peninsula gives Seo-yun the view she wants: the sea on one side, the mountains on the other, both very blue in the morning light. Then north along the shore to the plain of Hamhung, the largest lowland on the east coast.\n\n*Navigation:* fly north-east from Kumm-Ni down the valleys to the coast, cruise 3,500 ft. Fly a low pass along the runway of Wonsan Kalma on the peninsula south of the bay, then follow the coastline north to Hamhung. Sondok airfield lies on the coastal plain south-west of the city; flat approach, mountains inland.",
+        "uk": "**Аркуш 3 — Синя затока.** Цей аркуш учитель намалював однією довгою горизонтальною лінією з кількома цятками: берег Східного моря й острови. Чун виводить їх до узбережжя біля Вонсана, де за піщаною косою відкривається захищена затока, а в морі розсипані маленькі острівці, порослі соснами. Проліт на малій висоті вздовж довгої смуги на півострові Кальма дає Со Юн саме той вигляд, якого вона хотіла: з одного боку море, з другого гори, і все синє в ранковому світлі. Далі на північ берегом до рівнини Хамхина — найбільшої низовини східного узбережжя.\n\n*Навігація:* з Кимні на північний схід долинами до узбережжя, крейсерська 3500 футів. Пройдіть на малій висоті вздовж смуги Вонсан-Кальма на півострові на південь від затоки, тоді берегом на північ до Хамхина. Аеродром Сондок — на прибережній рівнині на південний захід від міста; пологий захід, гори в глибині суходолу."
+      }
+    },
+    {
+      "from": "ZKSD",
+      "to": "XZK18",
+      "via": [{ "airport": "XZK24", "action": "low-pass", "lat": 39.7925, "lon": 127.5353 }],
+      "briefing": {
+        "en": "**Sheet 4 — The empty shore.** No title on this sheet, only an arrow pointing north and the word *quiet*. Seo-yun understands it once they are airborne. North-east of Hamhung the coast runs for a long way almost untouched: fishing villages in small coves, river mouths spreading sand into the sea, lagoons cut off by dunes, and behind them a wall of forested ridges rising towards the high interior. Jun flies a low pass over the short coastal strip at Yonpo to start the chapter, then simply follows the shore, and Seo-yun fills the page with a long panorama in one continuous line.\n\n*Navigation:* depart Sondok and fly a low pass along the short runway at Yonpo near the shore, then follow the coastline north-east at 2,500 ft, keeping the sea on your right. Watch for sea fog in spring and early summer. Riwon airfield lies close to the coast; long runway, hills rising just inland.",
+        "uk": "**Аркуш 4 — Безлюдний берег.** На цьому аркуші немає назви — тільки стрілка на північ і слово *тихо*. Со Юн розуміє його, щойно вони злітають. На північний схід від Хамхина узбережжя тягнеться довго й майже незаймано: рибальські селища в маленьких бухтах, гирла річок, що розносять пісок у море, лагуни, відрізані дюнами, а за ними — стіна залісених хребтів, що здіймаються до високої глибинки. Чун починає розділ проходом на малій висоті над короткою прибережною смугою в Йонпхо, а далі просто йде берегом, і Со Юн заповнює сторінку довгою панорамою однією безперервною лінією.\n\n*Навігація:* після зльоту з Сондока пройдіть на малій висоті вздовж короткої смуги Йонпхо біля берега, тоді берегом на північний схід на 2500 футах, море праворуч. Навесні й на початку літа зважайте на морський туман. Аеродром Ріон — біля самого берега; довга смуга, одразу за нею пагорби."
+      }
+    },
+    {
+      "from": "XZK18",
+      "to": "ZKHM",
+      "via": [
+        {
+          "name": { "en": "Mount Chilbo", "uk": "Гора Чхільбо" },
+          "lat": 41.05,
+          "lon": 129.6,
+          "q": "Q708609"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 5 — The seven treasures.** Chilbo means \"seven treasures\", and the mountain earns the name: a maze of volcanic rock towers, columns and strange weathered shapes, divided by tradition into an inner, an outer and a sea Chilbo, where the cliffs drop straight into the water. The teacher's sketch shows three towers and a pine. Seo-yun finds them, or thinks she does — there are hundreds to choose from — and draws the sea cliffs underneath. Beyond, the coast bends north towards Chongjin, the largest port of the north-east.\n\n*Navigation:* continue north-east along the coast, cruise 3,500 ft. The Chilbo massif rises between the shore and the interior south of Kimchaek; view the rock towers and the sea cliffs from beside, keeping clear of the ridges in cloud. Then follow the coast north to Chongjin. Orang airport lies on the coastal plain south of the city.",
+        "uk": "**Аркуш 5 — Сім скарбів.** Чхільбо означає «сім скарбів», і гора заслуговує на цю назву: лабіринт вулканічних скельних веж, стовпів і дивних вивітрених фігур, який за традицією ділять на внутрішнє, зовнішнє й морське Чхільбо, де скелі обриваються просто у воду. На ескізі вчителя — три вежі й сосна. Со Юн знаходить їх — чи їй так здається, бо вибирати є з сотень, — і малює під ними морські кручі. Далі узбережжя завертає на північ, до Чхонджина, найбільшого порту північного сходу.\n\n*Навігація:* далі на північний схід уздовж узбережжя, крейсерська 3500 футів. Масив Чхільбо здіймається між берегом і глибинкою на південь від Кімчхека; оглядайте скельні вежі й морські кручі збоку, тримаючись подалі від хребтів у хмарах. Тоді берегом на північ до Чхонджина. Аеропорт Оран — на прибережній рівнині на південь від міста."
+      }
+    },
+    {
+      "from": "ZKHM",
+      "to": "ZKSE",
+      "via": [{ "airport": "XZK12", "action": "low-pass", "lat": 41.6743, "lon": 129.6765 }],
+      "briefing": {
+        "en": "**Sheet 6 — Into the forest.** Here the sketchbook turns inland, and the teacher's lines change: no more sea, only trees. Jun first flies a low pass over the small Sungam strip north of Chongjin, then climbs west over the Hamgyong range, the rooftop of the peninsula. Below lies one of the great forests of north-east Asia, larch and birch and pine running unbroken towards the Tumen river and the high Kaema plateau. Seo-yun draws a single larch, then gives up on detail; the forest is too big for a sketch.\n\n*Navigation:* depart Orang to the north and fly a low pass over Sungam; then turn west and climb early — the ridges ahead rise above 6,000 ft. Cruise 8,500 ft over the range in good weather only. Samjiyon lies on a high plateau, well above 4,000 ft: expect long take-off and landing rolls, thin air and quickly changing mountain weather.",
+        "uk": "**Аркуш 6 — У ліс.** Тут альбом повертає вглиб суходолу, і лінії вчителя змінюються: більше ніякого моря, тільки дерева. Чун спершу проходить на малій висоті над маленькою смугою Сунам на північ від Чхонджина, а тоді набирає висоту на захід над хребтом Хамгьон — дахом півострова. Унизу — один із великих лісів Північно-Східної Азії: модрина, береза й сосна суцільно тягнуться до річки Туманної та високого плато Кема. Со Юн малює одну модрину, а тоді облишає подробиці — ліс завеликий для ескізу.\n\n*Навігація:* після зльоту з Орана на північ пройдіть на малій висоті над Сунамом, тоді на захід і набирайте висоту завчасно — хребти попереду вищі за 6000 футів. Над хребтом — 8500 футів, лише в гарну погоду. Самджійон лежить на високому плато, значно вище 4000 футів: розбіг і пробіг довші, повітря розріджене, гірська погода мінлива."
+      }
+    },
+    {
+      "from": "ZKSE",
+      "to": "XZK17",
+      "via": [
+        {
+          "name": { "en": "Mount Paektu and Heaven Lake", "uk": "Пектусан і Небесне озеро" },
+          "lat": 42.006,
+          "lon": 128.056
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 7 — The white-headed mountain.** The sheet the teacher never managed to fill. Paektu, \"white-headed mountain\", at 2,744 m the highest peak of the peninsula, is sacred in Korean legend as the place where the nation began. Its summit holds a vast crater lake, Heaven Lake, deep blue inside a ring of pale pumice cliffs. Around the year 946 the volcano produced one of the largest eruptions of the last two thousand years, and its ash fell as far as Japan. Seo-yun works fast while Jun holds the aircraft steady beside the rim; the clouds will not wait.\n\n*Navigation:* climb from Samjiyon to 10,500 ft and approach Paektu from the south-east in clear weather only, viewing the crater lake from beside the rim; the border runs across the summit, so do not cross over the lake. Then turn south across the Kaema plateau, descending to 7,500 ft, to Hwangsuwon. Long runway in a high, remote valley.",
+        "uk": "**Аркуш 7 — Білоголова гора.** Аркуш, який учителю так і не вдалося заповнити. Пектусан, «білоголова гора», 2744 метри — найвища вершина півострова, священна в корейських легендах як місце, де почався народ. На вершині — величезне кратерне озеро, Небесне, темно-синє в кільці блідих пемзових круч. Близько 946 року вулкан вибухнув одним із наймогутніших вивержень за останні дві тисячі років, і його попіл падав аж у Японії. Со Юн працює швидко, поки Чун тримає літак рівно біля краю кратера: хмари не чекатимуть.\n\n*Навігація:* наберіть від Самджійона 10 500 футів і підходьте до Пектусану з південного сходу лише в ясну погоду, оглядаючи озеро збоку від краю кратера; через вершину проходить кордон, тож над озером не перелітайте. Тоді на південь через плато Кема зі зниженням до 7500 футів до Хвансувона. Довга смуга у високій віддаленій долині."
+      }
+    },
+    {
+      "from": "XZK17",
+      "to": "XZK01",
+      "via": [
+        { "name": { "en": "Changjin Lake", "uk": "Озеро Чанджин" }, "lat": 40.47, "lon": 127.25 }
+      ],
+      "briefing": {
+        "en": "**Sheet 8 — Water among the hills.** A short, gentle sheet after the mountain: the teacher wrote only \"still water\". The rivers of the Kaema plateau were dammed long ago into a chain of long, winding lakes that fill the high valleys like spilled ink, and Changjin is the largest of them. In the calm morning air the surface mirrors the hills perfectly, and Seo-yun paints for the first time on the trip, a quick wash of grey and green straight onto the sheet, while Jun circles slowly over the water.\n\n*Navigation:* fly south-west from Hwangsuwon over the high plateau at 7,500 ft, find the long lake of Changjin and follow its shore south; the surrounding hills rise well above the water, so keep your altitude. Changjin airfield lies at the southern end of the valley at high elevation; expect reduced climb performance on departure.",
+        "uk": "**Аркуш 8 — Вода між пагорбами.** Короткий, лагідний аркуш після гори: учитель написав тільки «тиха вода». Річки плато Кема давно перегородили греблями, і вони стали ланцюгом довгих звивистих озер, що заповнюють високі долини, мов розлите чорнило; Чанджин — найбільше з них. У спокійному ранковому повітрі поверхня бездоганно віддзеркалює пагорби, і Со Юн уперше за подорож береться за фарби — швидка розмивка сірого й зеленого просто на аркуші, — поки Чун повільно кружляє над водою.\n\n*Навігація:* з Хвансувона на південний захід над високим плато на 7500 футах; знайдіть довге озеро Чанджин і йдіть його берегом на південь — пагорби довкола набагато вищі за воду, тож висоту не втрачайте. Аеродром Чанджин — у південному кінці долини, високо над морем; після зльоту набір буде млявим."
+      }
+    },
+    {
+      "from": "XZK01",
+      "to": "XZK33",
+      "via": [
+        {
+          "name": { "en": "Mount Myohyang and Pohyon Temple", "uk": "Гора Мьохян і храм Похьонса" },
+          "lat": 40.0,
+          "lon": 126.27
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 9 — The mysterious fragrance.** Myohyang means \"mysterious fragrance\", and this mountain of deep valleys and waterfalls has sheltered Buddhist monasteries for nearly a thousand years. Pohyon Temple, founded under the Goryeo kingdom, stands at the mouth of the main valley with its wooden halls and a many-storeyed stone pagoda. The teacher's sketch shows a roof corner and a pine branch, nothing else. Seo-yun understands: it is the sound of the place he wanted, not the shape.\n\n*Navigation:* descend west from the plateau across the ranges, cruising 6,500 ft, then 4,500 ft as the valleys widen. Myohyang rises north of the Chongchon river; view the mountain and the temple valley from the south at a respectful distance. Then follow the Chongchon valley south-west to Pukchang on the plain. Long paved runway.",
+        "uk": "**Аркуш 9 — Таємничі пахощі.** Мьохян означає «таємничі пахощі», і ця гора глибоких долин і водоспадів майже тисячу років дає притулок буддійським монастирям. Храм Похьонса, заснований за королівства Корьо, стоїть біля входу в головну долину — дерев'яні зали й багатоярусна кам'яна пагода. На ескізі вчителя — ріг даху й гілка сосни, більше нічого. Со Юн розуміє: він хотів передати звук цього місця, а не його обрис.\n\n*Навігація:* знижуйтеся на захід із плато через хребти, крейсерська 6500 футів, а де долини розширюються — 4500. Мьохян здіймається на північ від річки Чхончхон; оглядайте гору й храмову долину з півдня на шанобливій відстані. Тоді долиною Чхончхону на південний захід до Пукчхана на рівнині. Довга бетонна смуга."
+      }
+    },
+    {
+      "from": "XZK33",
+      "to": "XZK09",
+      "via": [
+        {
+          "name": { "en": "Mount Taesong, Goguryeo fortress", "uk": "Гора Тесон, фортеця Когурьо" },
+          "lat": 39.0818,
+          "lon": 125.8427,
+          "q": "Q3616346"
+        }
+      ],
+      "briefing": {
+        "en": "**Sheet 10 — The ramparts of Goguryeo.** The oldest layer of the sketchbook. Goguryeo was one of the Three Kingdoms of ancient Korea, a kingdom of horsemen and builders of stone tombs whose painted walls still show hunters, dancers and the four guardian animals. In 427 it moved its capital to the banks of the Taedong river, and Mount Taesong, east of the river, was ringed with fortress walls to guard it, with the remains of the Anhak palace at its foot. Seo-yun draws the line of the ramparts along the ridge, then the broad river winding west towards the Yellow Sea.\n\n*Navigation:* fly south from Pukchang over farmland and low hills, cruise 3,500 ft. Mount Taesong rises east of the Taedong; view it from the east and north, staying well clear of the city and its restricted airspace. Then follow the Taedong west and south-west towards its estuary. Onchon airfield lies near the west coast on flat ground.",
+        "uk": "**Аркуш 10 — Вали Когурьо.** Найдавніший шар альбому. Когурьо було одним із Трьох королівств давньої Кореї — королівством вершників і будівничих кам'яних гробниць, на розписаних стінах яких досі видно мисливців, танцюристів і чотирьох звірів-охоронців. 427 року воно перенесло столицю на береги Тедонгу, і гору Тесон на схід від річки оперізали фортечні мури, що мали її боронити; біля підніжжя — рештки палацу Анхак. Со Юн малює лінію валів уздовж гребеня, а тоді широку ріку, що в'ється на захід до Жовтого моря.\n\n*Навігація:* з Пукчхана на південь над полями й невисокими пагорбами, крейсерська 3500 футів. Гора Тесон — на схід від Тедонгу; оглядайте її зі сходу й півночі, тримаючись далеко від міста та його закритого повітряного простору. Далі вздовж Тедонгу на захід і південний захід до гирла. Аеродром Ончхон — поблизу західного узбережжя, на рівній місцевості."
+      }
+    },
+    {
+      "from": "XZK09",
+      "to": "XZK0005",
+      "via": [{ "airport": "XZK20", "action": "low-pass", "lat": 38.4256, "lon": 125.0192 }],
+      "briefing": {
+        "en": "**Sheet 11 — The tides of the Yellow Sea.** The last sheet is the only one the teacher filled himself: a coastline drawn twice, once at high tide and once at low. On the west coast the Yellow Sea has some of the largest tides in the world, and twice a day it pulls back for miles, leaving shining mudflats, channels and sandbanks where the cranes and waders feed. Jun flies south along this changing edge, a low pass over the coastal strip at Kwail, and then east into the rice country of Haeju, where the loop began. Seo-yun closes the sketchbook. Every sheet is full.\n\n*Navigation:* fly south-west to the coast and follow it south over the bays and tidal flats, cruise 2,000 ft. Fly a low pass along the runway at Kwail, then turn south-east across the hills of the Ongjin peninsula to Haeju. Unpaved runway at Haeju; check the surface and land on the first part of the strip.",
+        "uk": "**Аркуш 11 — Припливи Жовтого моря.** Останній аркуш — єдиний, який учитель заповнив сам: берегова лінія, намальована двічі, раз під час припливу і раз під час відпливу. На західному узбережжі Жовте море має одні з найбільших припливів у світі, і двічі на день воно відступає на кілометри, оголюючи блискучі мулисті мілини, протоки й піщані коси, де годуються журавлі й кулики. Чун іде на південь уздовж цього мінливого краю, проходить на малій висоті над прибережною смугою Кваїля, а тоді повертає на схід, до рисового краю Хеджу, де почалося коло. Со Юн закриває альбом. Кожен аркуш заповнено.\n\n*Навігація:* на південний захід до узбережжя й далі берегом на південь над затоками й мілинами, крейсерська 2000 футів. Пройдіть на малій висоті вздовж смуги Кваїля, тоді на південний схід через пагорби до Хеджу. У Хеджу ґрунтова смуга: перевірте покриття й сідайте на початок смуги."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Historic_Monuments_and_Sites_in_Kaesong",
+    "https://en.wikipedia.org/wiki/Jeong_Seon",
+    "https://en.wikipedia.org/wiki/Paektu_Mountain",
+    "https://en.wikipedia.org/wiki/Goguryeo"
+  ]
+}

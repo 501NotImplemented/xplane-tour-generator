@@ -1,0 +1,182 @@
+{
+  "id": "world-vfr-az",
+  "countries": ["AZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Azerbaijan: Nine Frames of the Land of Fire",
+    "uk": "Азербайджан: Дев'ять кадрів Країни вогню"
+  },
+  "summary": {
+    "en": "A pilot and a photographer have eight legs to shoot a calendar called *Nine Climates* — one picture for every face of Azerbaijan. From the windy Absheron coast to the Caucasus foothills, the earthquake lake of Göygöl, the gazelle steppe and the subtropical forests of Lankaran, and back past the rock carvings of Gobustan.",
+    "uk": "Пілотеса й фотограф мають вісім етапів, щоб відзняти календар «Дев'ять кліматів» — по світлині на кожне обличчя Азербайджану. Від вітряного Абшерону до передгір'їв Кавказу, озера Гейгель, народженого землетрусом, джейранового степу й субтропічних лісів Ленкорані — і назад, повз наскельні малюнки Гобустану."
+  },
+  "story": {
+    "en": "People in Baku like to say that their country holds nine of the world's eleven climate zones. Nobody at the little publishing house on Nizami Street has ever checked the number, but it sold an idea: a wall calendar called *Nine Climates*, one aerial photograph for each, shot in a single week of autumn light.\n\nThe job goes to Leyla, who flies a high-wing four-seater for a survey company and knows every field from Nakhchivan to the Samur, and to Farid, a photographer who has never been higher than a Ferris wheel. He brings two cameras, a bag of lenses and a notebook in which he has already drawn the nine frames he wants: the stone city of Baku, the snowy wall of the Caucasus, a khan's palace among the walnut trees, the great reservoir on the Kura, a mountain lake, a salt steppe with gazelles, a subtropical forest, a field of mud volcanoes, and the oldest pictures of all — the men and boats carved into the rocks of Gobustan.\n\nLeyla has her own list: where the wind will be, where the haze hangs over the Kura plain by noon, which mountain valleys fill with cloud in the afternoon. The calendar needs sharp pictures; she needs to bring Farid home in one piece and slightly less airsick each day.\n\nThe route is a great loop. North along the Caspian coast to the foothills of the Greater Caucasus, west through the old silk towns of Sheki and Zagatala, down to Ganja and the forests of the Lesser Caucasus, across the dry heart of the country to the Talysh mountains on the Iranian border, and back up the coast to the Old City of Baku where the Maiden Tower has watched the sea for centuries.\n\nEach leg is one frame. Fly them in order, help Farid find his picture, and keep an eye on the wind: Baku did not get its nickname for nothing.",
+    "uk": "У Баку люблять казати, що їхня країна вміщає дев'ять з одинадцяти кліматичних поясів світу. У маленькому видавництві на вулиці Нізамі ніхто цієї цифри не перевіряв, але ідею вона продала: настінний календар «Дев'ять кліматів» — по одній аерофотографії на кожен, знятих за один тиждень осіннього світла.\n\nЗамовлення дістається Лейлі, яка літає на чотиримісному високоплані для геодезичної фірми й знає кожне поле від Нахічевані до Самуру, та Фаридові — фотографові, що ніколи не піднімався вище за колесо огляду. Він бере дві камери, торбу об'єктивів і блокнот, де вже намалював усі дев'ять кадрів: кам'яне місто Баку, засніжену стіну Кавказу, ханський палац серед горіхових садів, велике водосховище на Курі, гірське озеро, солончаковий степ із джейранами, субтропічний ліс, поле грязьових вулканів і найдавніші картини з усіх — людей і човни, вирізьблені на скелях Гобустану.\n\nУ Лейли свій список: де дутиме вітер, коли над Куринською низовиною до полудня зависне серпанок, які гірські долини після обіду затягне хмарами. Календареві потрібні різкі знімки; їй — повернути Фарида додому цілим і щодня трохи менш зеленим.\n\nМаршрут — велике коло. На північ уздовж Каспію до передгір'їв Великого Кавказу, на захід через давні шовкові міста Шекі й Загатали, униз до Гянджі та лісів Малого Кавказу, через посушливе серце країни до Талиських гір біля іранського кордону і знову вгору узбережжям — до Старого міста Баку, де Дівоча вежа вже багато століть дивиться на море.\n\nКожен етап — один кадр. Пролетіть їх по черзі, допоможіть Фаридові знайти його світлину й стежте за вітром: недарма Баку називають містом вітрів."
+  },
+  "legs": [
+    {
+      "from": "UB18",
+      "to": "UB12",
+      "via": [
+        {
+          "name": { "en": "Round Tower of Mardakan", "uk": "Кругла фортеця Мардакяна" },
+          "lat": 40.4957,
+          "lon": 50.1472,
+          "q": "Q4242006"
+        },
+        {
+          "name": { "en": "Ramana Tower", "uk": "Раманинська фортеця" },
+          "lat": 40.4561,
+          "lon": 49.9801,
+          "q": "Q1014729"
+        },
+        {
+          "name": { "en": "Lake Masazır", "uk": "Озеро Масазир" },
+          "lat": 40.5083,
+          "lon": 49.7708,
+          "q": "Q1571129"
+        }
+      ],
+      "briefing": {
+        "en": "**Frame 1 — Towers of the wind.** Farid wants to start with the Old City, but Leyla says no: the best light on Baku's walls comes in the evening, and they will be back at the end. This morning belongs to the Absheron peninsula, the flat, wind-scoured finger of land that points into the Caspian. Its villages are guarded by medieval stone keeps, built when raiders came from the sea: the round tower of Mardakan and the square keep of Ramana, standing above the oil fields like chess pieces left on a board. Beyond them lies Lake Masazır, a salt lake that turns pink in the summer heat. Farid shoots his first test frames and discovers that a camera held out of an open window in a 20-knot wind needs both hands.\n\n*Navigation:* depart Kala to the north-west, find the round tower of Mardakan among the villages, then fly west to Ramana with its square keep and on to the pale salt lake of Masazır. Stay at 2,000 ft or higher over the suburbs and keep clear of Baku's airport zone to the south. Nasosnaya lies on the plain north-west of the lake; expect a strong crosswind.",
+        "uk": "**Кадр 1 — Вежі вітру.** Фарид хоче почати зі Старого міста, але Лейла не погоджується: найкраще світло на бакинських мурах буває ввечері, а сюди вони повернуться наприкінці. Цей ранок належить Абшерону — пласкому, обдутому вітрами пальцю суходолу, що вказує в Каспій. Його села стережуть середньовічні кам'яні вежі, зведені тоді, коли грабіжники приходили з моря: кругла фортеця Мардакяна й квадратний донжон Рамани стоять над нафтовими полями, мов шахові фігури, забуті на дошці. Далі — озеро Масазир, солоне, що влітку від спеки рожевіє. Фарид робить перші пробні кадри й з'ясовує, що камеру, виставлену у відчинене вікно при вітрі у двадцять вузлів, доводиться тримати обома руками.\n\n*Навігація:* злітайте з Кали на північний захід, знайдіть серед селищ круглу вежу Мардакяна, далі на захід до Рамани з її квадратним донжоном і до блідого солоного озера Масазир. Над передмістями тримайтеся не нижче 2000 футів і обходьте зону бакинського аеропорту на півдні. Насосна лежить на рівнині на північний захід від озера; чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "UB12",
+      "to": "XUB0003",
+      "via": [
+        {
+          "name": { "en": "Besh Barmag Mountain", "uk": "Гора Бешбармаг" },
+          "lat": 40.9575,
+          "lon": 49.2325,
+          "q": "Q2503596"
+        },
+        {
+          "name": { "en": "Altyaghach National Park", "uk": "Алтиагаджський національний парк" },
+          "lat": 40.8867,
+          "lon": 48.8936,
+          "q": "Q2468888"
+        },
+        {
+          "name": { "en": "Shahdag National Park", "uk": "Шахдазький національний парк" },
+          "lat": 40.9239,
+          "lon": 48.2528,
+          "q": "Q2468697"
+        }
+      ],
+      "briefing": {
+        "en": "**Frame 2 — The white wall.** North of Absheron the coast becomes a narrow strip between the sea and the hills, and at its narrowest stands Besh Barmag, the \"five fingers\": a lone rock ridge that has been a landmark for travellers on the Caspian road for as long as there has been a road. Leyla turns inland here, into the juniper and oak hills of Altyaghach, and suddenly the frame Farid has been waiting for fills the windscreen. The Greater Caucasus rises to the north like a white wall: Shahdag, more than 4,000 m high, and beside it the peaks along the border. Farid shoots until his memory card is full. Gabala, ahead at the foot of the range, was once the capital of Caucasian Albania, an ancient kingdom of the eastern Caucasus.\n\n*Navigation:* fly north-west along the coastal plain to the rock of Besh Barmag, then turn west over the hills of Altyaghach and follow the foothills of the Caucasus past Shahdag National Park. Keep the high peaks well to your right and stay south of the ridges. Cruise 5,500 ft. Gabala's long runway lies south of the town in a broad valley.",
+        "uk": "**Кадр 2 — Біла стіна.** На північ від Абшерону берег стискається у вузьку смугу між морем і пагорбами, і в найвужчому місці стоїть Бешбармаг — «п'ять пальців»: самотній скелястий гребінь, що правив за орієнтир мандрівникам на каспійській дорозі відтоді, як ця дорога існує. Тут Лейла повертає вглиб суходолу, над ялівцеві й дубові пагорби Алтиагаджа, — і раптом кадр, якого чекав Фарид, заповнює все лобове скло. На півночі білою стіною встає Великий Кавказ: Шахдаг заввишки понад 4000 метрів, а поруч — вершини вздовж кордону. Фарид знімає, поки не заповнюється карта пам'яті. Габала попереду, біля підніжжя хребта, колись була столицею Кавказької Албанії — давнього царства на сході Кавказу.\n\n*Навігація:* летіть на північний захід прибережною рівниною до скелі Бешбармаг, потім поверніть на захід над пагорбами Алтиагаджа й ідіть уздовж передгір'їв Кавказу повз Шахдазький національний парк. Високі вершини тримайте далеко праворуч і не заходьте за гребені. Крейсерська висота 5500 футів. Довга смуга Габали — на південь від міста, у широкій долині."
+      }
+    },
+    {
+      "from": "XUB0003",
+      "to": "UB16",
+      "via": [
+        {
+          "name": { "en": "Palace of the Shaki Khans", "uk": "Палац шекінських ханів" },
+          "lat": 41.205,
+          "lon": 47.197
+        },
+        { "airport": "XUB0004", "action": "low-pass", "lat": 41.5618, "lon": 46.6644 }
+      ],
+      "briefing": {
+        "en": "**Frame 3 — Coloured glass.** Farid's third frame is the smallest on his list: a palace with a façade covered in tiny pieces of coloured glass set into a carved wooden lattice, the craft called *shebeke*. The Palace of the Shaki Khans was built in the 18th century in the mountain town of Sheki, a stop on the old caravan routes famous for its silk; the historic centre with the palace was added to the UNESCO World Heritage List in 2019. From the air the palace is a speck among plane trees, so Leyla flies a slow orbit while Farid works with his longest lens. Beyond Sheki the valley of the Alazani opens to the north-west, lined with walnut and hazelnut orchards, and the forests of the Zagatala reserve climb towards the snow.\n\n*Navigation:* follow the foothills north-west from Gabala to Sheki, which climbs up a side valley; the palace is in the upper part of the old town. Continue along the valley over orchards to Zagatala and fly a low pass over its runway, then on to Belokany. Cruise 4,500 ft and stay clear of the mountain slopes, where cloud builds in the afternoon. Belokany has a shorter runway close to the town.",
+        "uk": "**Кадр 3 — Кольорове скло.** Третій кадр — найменший у Фаридовому списку: палац, фасад якого вкритий крихітними шматочками кольорового скла, вставленими в різьблену дерев'яну решітку, — ремесло, що зветься *шебеке*. Палац шекінських ханів збудували у XVIII столітті в гірському місті Шекі, зупинці на давніх караванних шляхах, славетній своїм шовком; 2019 року історичний центр разом із палацом внесли до Списку світової спадщини ЮНЕСКО. З повітря палац — цятка серед платанів, тож Лейла повільно кружляє, а Фарид працює найдовшим об'єктивом. За Шекі на північний захід відкривається долина Алазані, обсаджена горіховими й фундуковими садами, а ліси Загатальського заповідника здіймаються до снігів.\n\n*Навігація:* ідіть передгір'ями на північний захід від Габали до Шекі, що підіймається бічною долиною; палац — у верхній частині старого міста. Далі долиною над садами до Загатали — пройдіть над її смугою на малій висоті — і до Белокан. Крейсерська висота 4500 футів; тримайтеся подалі від гірських схилів, де після обіду наростають хмари. У Белоканах смуга коротша, біля самого міста."
+      }
+    },
+    {
+      "from": "UB16",
+      "to": "XUB0006",
+      "via": [
+        {
+          "name": { "en": "Mingachevir Reservoir", "uk": "Мінгячевірське водосховище" },
+          "lat": 40.9185,
+          "lon": 46.8037,
+          "q": "Q1859076"
+        }
+      ],
+      "briefing": {
+        "en": "**Frame 4 — The inland sea.** From the green valley Leyla turns south, and within twenty minutes the land changes completely: the orchards give way to dry brown hills, and then the Mingachevir Reservoir spreads out ahead, the largest body of fresh water in Azerbaijan. It was created in the 1950s, when a dam was built across the Kura, the great river that rises in Türkiye, crosses Georgia and runs the whole length of the country to the Caspian. Farid wants the frame from directly above, the blue water against the bare hills, and Leyla climbs to give him the whole shoreline at once. Below the dam lies the city of Mingachevir; beyond it the Kura flows out onto the plain towards Yevlakh, an old railway junction in the middle of the country.\n\n*Navigation:* fly south-east from Belokany across the Alazani and the hills to the north shore of the reservoir, then follow the water south-east to the dam at Mingachevir and the Kura below it. Cruise 4,500 ft over the hills, descending over the plain. Yevlakh's runway lies close to the city on flat ground; watch for haze over the Kura valley by midday.",
+        "uk": "**Кадр 4 — Внутрішнє море.** Із зеленої долини Лейла повертає на південь, і за двадцять хвилин земля змінюється до невпізнання: сади поступаються сухим бурим пагорбам, а попереду розкидається Мінгячевірське водосховище — найбільше прісне плесо Азербайджану. Його створили в 1950-х, перегородивши греблею Куру — велику ріку, що бере початок у Туреччині, перетинає Грузію й тече через усю країну до Каспію. Фарид хоче кадр просто згори — синя вода на тлі голих пагорбів, — і Лейла набирає висоту, щоб уся берегова лінія вмістилася в об'єктив. Нижче греблі — місто Мінгячевір; далі Кура виходить на рівнину до Євлаха, давнього залізничного вузла в самому центрі країни.\n\n*Навігація:* летіть на південний схід від Белокан через Алазань і пагорби до північного берега водосховища, потім уздовж води на південний схід до греблі в Мінгячевірі й Кури за нею. Над пагорбами 4500 футів, над рівниною знижуйтеся. Смуга Євлаха — біля міста, на рівному місці; ближче до полудня над долиною Кури чекайте серпанку."
+      }
+    },
+    {
+      "from": "XUB0006",
+      "to": "UG11",
+      "via": [{ "airport": "UBBG", "action": "low-pass", "lat": 40.7389, "lon": 46.32 }],
+      "briefing": {
+        "en": "**Frame 5 — The poet's city.** Ganja is the country's second city and the home of Nizami Ganjavi, the 12th-century poet whose long romantic poems, *Khosrow and Shirin* and *Layla and Majnun* among them, are still read across the Persian-speaking and Turkic world. His mausoleum stands just outside the city. Leyla jokes that she was named after his heroine; Farid says every second Leyla in Azerbaijan says that. He does not get his frame here, though: the morning haze over the plain is too thick, and he decides to save the shot of Ganja for the drive home. Leyla flies a low pass over Ganja's runway instead, so that he can at least photograph the city's name on the terminal, and then turns for the airfield at Dollyar, at the foot of the Lesser Caucasus.\n\n*Navigation:* fly west along the Kura plain and the main road from Yevlakh to Ganja, fly a low pass over the airport on the city's north-western side (coordinate with the tower, this is a scheduled airport), then continue a short way west to Dollyar. Cruise 3,000 ft. Dollyar has a long paved runway; the mountains rise steeply to the south.",
+        "uk": "**Кадр 5 — Місто поета.** Гянджа — друге місто країни й батьківщина Нізамі Гянджеві, поета XII століття, чиї великі романтичні поеми, серед них «Хосров і Ширін» та «Лейлі й Меджнун», досі читають по всьому перському й тюркському світу. Його мавзолей стоїть одразу за містом. Лейла жартує, що її назвали на честь його героїні; Фарид відповідає, що так каже кожна друга Лейла в Азербайджані. Але свого кадру він тут не отримує: ранковий серпанок над рівниною надто густий, і знімок Гянджі доведеться відкласти до дороги додому. Натомість Лейла проходить на малій висоті над злітною смугою Гянджі, щоб Фарид бодай сфотографував назву міста на терміналі, і бере курс на аеродром у Доллярі, біля підніжжя Малого Кавказу.\n\n*Навігація:* летіть на захід Куринською рівниною вздовж головної траси з Євлаха до Гянджі, пройдіть на малій висоті над аеропортом на північно-західному боці міста (узгодьте з диспетчером — тут регулярні рейси), далі ще трохи на захід до Долляра. Крейсерська висота 3000 футів. У Доллярі довга смуга з твердим покриттям; на південь круто здіймаються гори."
+      }
+    },
+    {
+      "from": "UG11",
+      "to": "UB14",
+      "via": [
+        {
+          "name": { "en": "Lake Göygöl", "uk": "Озеро Гейгель" },
+          "lat": 40.4097,
+          "lon": 46.3267,
+          "q": "Q2471263"
+        }
+      ],
+      "briefing": {
+        "en": "**Frame 6 — The lake the mountain made.** In 1139 a great earthquake shook Ganja and brought down part of Mount Kapaz. The rockfall dammed the Aghsu river in its valley, and behind the barrier a lake filled up: Göygöl, the \"blue lake\", now the heart of a national park, with smaller lakes such as Maralgöl above it. At more than 1,500 m it is often in cloud by noon, so Leyla planned this frame for the early morning and they took off with the sun. The water is the deep blue of the name, framed by dark forest and the grey scar of Kapaz. Farid says nothing for a whole minute, which Leyla counts as the highest praise. Then she turns east, out of the mountains and onto the dry Kura-Araz plain, for the long leg to Kyurdamir.\n\n*Navigation:* climb out of Dollyar to the south into the valley of the Aghsu and find the lake among the forests; pass Mount Kapaz on its side, not over it. Cruise 7,500 ft in the mountains, then descend over the plain and fly east past Mingachevir's southern hills towards Kyurdamir. Kyurdamir's long runway lies in open country; expect afternoon thermals over the plain.",
+        "uk": "**Кадр 6 — Озеро, створене горою.** 1139 року потужний землетрус струснув Гянджу й обвалив частину гори Капаз. Каміння перегородило долину річки Агсу, і за цією загатою набралося озеро — Гейгель, «синє озеро», нині серце національного парку, а вище за нього лежать менші озера, як-от Маралгель. Воно на висоті понад 1500 метрів і до полудня часто ховається в хмарах, тож Лейла запланувала цей кадр на світанок, і вони злетіли разом із сонцем. Вода справді глибоко-синя, як каже назва, в рамі темного лісу й сірого шраму Капазу. Цілу хвилину Фарид мовчить, і Лейла вважає це найвищою похвалою. Потім вона повертає на схід, геть із гір, на суху Кура-Араксинську низовину — у довгий переліт до Кюрдаміра.\n\n*Навігація:* після зльоту з Долляра беріть на південь, у долину Агсу, і знайдіть озеро серед лісів; гору Капаз обходьте збоку, не над нею. У горах 7500 футів, далі знижуйтеся над рівниною й летіть на схід повз південні пагорби Мінгячевіра до Кюрдаміра. Довга смуга Кюрдаміра — серед відкритого степу; по обіді над рівниною чекайте термічних потоків."
+      }
+    },
+    {
+      "from": "UB14",
+      "to": "UB10",
+      "via": [
+        {
+          "name": { "en": "Lake Sarysu", "uk": "Озеро Сарису" },
+          "lat": 40.0333,
+          "lon": 48.1765,
+          "q": "Q2752255"
+        },
+        {
+          "name": { "en": "Shirvan National Park", "uk": "Ширванський національний парк" },
+          "lat": 39.5475,
+          "lon": 49.0156,
+          "q": "Q4524236"
+        }
+      ],
+      "briefing": {
+        "en": "**Frame 7 — The gazelle steppe.** South of Kyurdamir the land is as flat as a table and almost as bare: the semi-desert of the Kura lowland, laced with irrigation canals and old river beds. Lake Sarysu, the largest natural lake in the country, lies here among reed beds where herons and pelicans gather. Further south-east, near the Caspian, the Shirvan National Park protects the goitered gazelle, the *jeyran*, which once roamed these plains in great herds. Farid is determined to photograph one from the air, and for twenty minutes Leyla flies slow, wide circles over the salt pans while he scans the ground. At last a small herd breaks into a run, pale backs against the grey earth. The frame is blurred, but Farid is happy.\n\n*Navigation:* head south from Kyurdamir to Lake Sarysu, then south-east across the Kura near its delta to Shirvan National Park on the coastal plain. Stay at 2,500 ft or higher over the park so as not to disturb the animals. Then follow the coast south towards the green hills of Lankaran. Lankaran's runway lies close to the shore; the Talysh mountains rise just to the west.",
+        "uk": "**Кадр 7 — Джейрановий степ.** На південь від Кюрдаміра земля пласка, як стіл, і майже така ж гола: напівпустеля Куринської низовини, порізана зрошувальними каналами й старими руслами. Тут серед очеретів лежить Сарису — найбільше природне озеро країни, де збираються чаплі й пелікани. Далі на південний схід, біля Каспію, Ширванський національний парк охороняє джейрана — газель, що колись великими табунами кочувала цими рівнинами. Фарид поклявся зняти джейрана з повітря, і хвилин двадцять Лейла повільно кружляє широкими колами над солончаками, поки він вдивляється в землю. Нарешті невеликий табунець зривається з місця — бліді спини на тлі сірої землі. Кадр розмитий, але Фарид щасливий.\n\n*Навігація:* летіть на південь від Кюрдаміра до озера Сарису, потім на південний схід через Куру біля її дельти до Ширванського національного парку на прибережній рівнині. Над парком тримайтеся не нижче 2500 футів, щоб не лякати тварин. Далі вздовж узбережжя на південь до зелених пагорбів Ленкорані. Смуга Ленкорані — біля самого берега; одразу на захід здіймаються Талиські гори."
+      }
+    },
+    {
+      "from": "UB10",
+      "to": "UB18",
+      "via": [
+        {
+          "name": { "en": "Gobustan rock art", "uk": "Наскельні малюнки Гобустану" },
+          "lat": 40.11,
+          "lon": 49.38
+        },
+        {
+          "name": { "en": "Maiden Tower", "uk": "Дівоча вежа" },
+          "lat": 40.3662,
+          "lon": 49.8372,
+          "q": "Q842822"
+        }
+      ],
+      "briefing": {
+        "en": "**The last frames — The oldest pictures.** Lankaran gave Farid his subtropical frame at dawn: tea terraces and citrus groves on the slopes, and above them the dark Hyrcanian forest of the Talysh hills, a relic of woods that covered the region long before the ice ages ended. Now the last leg runs north along the whole Caspian coast. Past the Kura delta the land turns grey and lumpy: mud volcanoes, hundreds of them, bubbling cones of cold mud pushed up by gas from deep below. Among them stands Gobustan, where people carved thousands of figures into the rocks over many thousands of years: hunters, dancers, wild bulls and long reed boats; it has been a UNESCO World Heritage site since 2007. And then, in the evening light Leyla promised, the Old City of Baku: the walls, the Palace of the Shirvanshahs and the Maiden Tower above the bay. Nine frames. Farid finally puts the cameras away.\n\n*Navigation:* fly north along the coast from Lankaran past the Kura delta, then over the grey mud-volcano country to Gobustan, south of the Baku hills. Turn north-east over the bay of Baku, keeping clear of the international airport's controlled airspace, and pass the Old City by the shore before turning east to Kala. Cruise 3,500 ft, at least 2,000 ft over the city.",
+        "uk": "**Останні кадри — Найдавніші картини.** Ленкорань подарувала Фаридові субтропічний кадр на світанку: чайні тераси й цитрусові сади на схилах, а над ними — темний гірканський ліс Талиських пагорбів, залишок лісів, що вкривали край задовго до кінця льодовикових епох. Тепер останній етап веде на північ уздовж усього каспійського узбережжя. За дельтою Кури земля сіріє й стає горбкуватою: грязьові вулкани, сотні їх, — конуси холодної грязі, що булькає, вичавлена газом із глибин. Серед них лежить Гобустан, де люди впродовж багатьох тисячоліть вирізьбили на скелях тисячі фігур: мисливців, танцюристів, диких биків і довгі очеретяні човни; з 2007 року це об'єкт світової спадщини ЮНЕСКО. А потім, в обіцяному Лейлою вечірньому світлі, — Старе місто Баку: мури, палац Ширваншахів і Дівоча вежа над бухтою. Дев'ять кадрів. Фарид нарешті ховає камери.\n\n*Навігація:* летіть на північ уздовж узбережжя від Ленкорані повз дельту Кури, потім над сірим краєм грязьових вулканів до Гобустану на південь від бакинських пагорбів. Поверніть на північний схід над Бакинською бухтою, оминаючи контрольований простір міжнародного аеропорту, пройдіть повз Старе місто над берегом і поверніть на схід до Кали. Крейсерська висота 3500 футів, над містом не нижче 2000 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/958",
+    "https://whc.unesco.org/en/list/1076",
+    "https://whc.unesco.org/en/list/1549"
+  ]
+}
