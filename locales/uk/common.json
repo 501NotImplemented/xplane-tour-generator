@@ -660,6 +660,8 @@
     "schedulesPick": "Random Flight Database: архів або база",
     "schedulesFrom": "Розклади прочитано {{date}}",
     "schedulesAgain": "Читання інших файлів замінить ці розклади:",
+    "schedulesReplace": "Замінити",
+    "schedulesReplaceConfirm": "Замінити розклади, прочитані {{date}} з {{source}}, новими файлами? Попередні розклади не зберігаються.",
     "openSkyImport": "Прочитати списки польотів OpenSky",
     "importUnpacking": "Розпаковую {{file}}…",
     "importReading": "Читаю файл {{index}} з {{total}}: {{file}}",

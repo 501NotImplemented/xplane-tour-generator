@@ -660,6 +660,8 @@
     "schedulesPick": "Random Flight Database: archiv nebo databáze",
     "schedulesFrom": "Letové řády načteny {{date}}",
     "schedulesAgain": "Načtení jiných souborů nahradí tyto letové řády:",
+    "schedulesReplace": "Nahradit",
+    "schedulesReplaceConfirm": "Nahradit jízdní řády načtené {{date}} z {{source}} novými soubory? Dříve načtené se neuchovají.",
     "openSkyImport": "Načíst seznamy letů OpenSky",
     "importUnpacking": "Rozbaluji {{file}}…",
     "importReading": "Čtu soubor {{index}} z {{total}}: {{file}}",

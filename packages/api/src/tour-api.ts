@@ -174,6 +174,8 @@ import {
   ScheduleSource,
   OpenSkySource,
   wikidataHubsOf,
+  AirlineSort,
+  sortAirlines,
   ScheduleImportStage,
   type ScheduleImportProgress,
   englishCountryName,
@@ -551,6 +553,18 @@ export interface AirlineSearchResult {
  * An airline in the list: its base and routes from its own routes once
  * downloaded, else from OpenFlights (as of 2014, `factsOf2014`).
  */
+/** How the airline list is sorted: a column, its direction, and the alphabet. */
+interface AirlineOrder {
+  readonly sort: AirlineSort;
+  readonly descending: boolean;
+  readonly language: string;
+}
+const UnsortedAirlines: AirlineOrder = {
+  sort: AirlineSort.none,
+  descending: false,
+  language: 'en',
+};
+
 export interface ListedAirline extends Airline {
   readonly base?: string;
   readonly routes?: number;
@@ -2770,15 +2784,25 @@ export class TourApi {
    */
   async searchAirlines(
     input: Pick<SearchAirlinesInput, 'query' | 'historic'> &
-      Partial<Pick<SearchAirlinesInput, 'country' | 'base' | 'schedules' | 'withRoutes'>>,
+      Partial<
+        Pick<
+          SearchAirlinesInput,
+          'country' | 'base' | 'schedules' | 'withRoutes' | 'sort' | 'descending' | 'language'
+        >
+      >,
   ): Promise<AirlineSearchResult> {
+    const order: AirlineOrder = {
+      sort: input.sort ?? AirlineSort.none,
+      descending: input.descending ?? false,
+      language: input.language ?? 'en',
+    };
     const country = input.country ?? '';
     const base = input.base?.toUpperCase() ?? '';
     // The current list knows an airline's routes only once it is opened: there no airline is
     // left out for having none known. The historic list and the schedules know them all.
     const withRoutes = (input.withRoutes ?? false) && (input.historic || input.schedules === true);
     if (input.schedules === true) {
-      return this.searchSchedules(input.query, country, base, withRoutes);
+      return this.searchSchedules(input.query, country, base, withRoutes, order);
     }
     const data = this.airlines();
     const historicList = await data.historicAirlines();
@@ -2848,6 +2872,7 @@ export class TourApi {
       country,
       base,
       withRoutes,
+      order,
     );
   }
 
@@ -2857,6 +2882,7 @@ export class TourApi {
     country: string,
     base: string,
     withRoutes = false,
+    order: AirlineOrder = UnsortedAirlines,
   ): Promise<AirlineSearchResult> {
     const list = await this.scheduleData().list();
     const airlines = list?.airlines ?? [];
@@ -2888,6 +2914,7 @@ export class TourApi {
       country,
       base,
       withRoutes,
+      order,
     );
   }
 
@@ -2936,6 +2963,7 @@ export class TourApi {
     country: string,
     base: string,
     withRoutes: boolean,
+    order: AirlineOrder = UnsortedAirlines,
   ): Promise<AirlineSearchResult> {
     const countryOf = await this.airlineCountries();
     const every = listed.map((airline) => {
@@ -2959,7 +2987,10 @@ export class TourApi {
       fetchedAt,
       source,
       total: found.length,
-      airlines: found.slice(0, ApiLimit.maxAirlineResults),
+      airlines: sortAirlines(found, order.sort, order.descending, order.language).slice(
+        0,
+        ApiLimit.maxAirlineResults,
+      ),
       countries: [...countryCounts]
         .map(([country, count]) => ({ country, count }))
         .sort((a, b) => a.country.localeCompare(b.country)),

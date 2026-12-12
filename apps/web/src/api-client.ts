@@ -8,6 +8,7 @@
  * it back in a header (plan, section 15).
  */
 import {
+  type AirlineSort,
   ApiHeader,
   ApiPath,
   SessionTokenFragmentParameter,
@@ -968,6 +969,11 @@ export const api = {
       readonly base?: string;
       /** Only airlines with routes in the data. */
       readonly withRoutes?: boolean;
+      /** Sort the whole list by this column. */
+      readonly sort?: AirlineSort;
+      readonly descending?: boolean;
+      /** The alphabet that sorts, and the language that names countries. */
+      readonly language?: string;
     } = {},
   ): Promise<AirlineSearch> =>
     send(
@@ -979,6 +985,9 @@ export const api = {
         country: filter.country ?? '',
         base: filter.base ?? '',
         withRoutes: String(filter.withRoutes ?? false),
+        sort: filter.sort ?? '',
+        descending: String(filter.descending ?? false),
+        language: filter.language ?? 'en',
       }).toString()}`,
     ),
   refreshAirlines: async (historic = false): Promise<AirlineSearch> =>

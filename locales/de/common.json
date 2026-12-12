@@ -634,6 +634,8 @@
     "schedulesPick": "Random Flight Database: Archiv oder Datenbank",
     "schedulesFrom": "Flugpläne gelesen am {{date}}",
     "schedulesAgain": "Andere Dateien zu lesen ersetzt diese Flugpläne:",
+    "schedulesReplace": "Ersetzen",
+    "schedulesReplaceConfirm": "Die am {{date}} aus {{source}} gelesenen Flugpläne durch die neuen Dateien ersetzen? Die bisherigen werden nicht behalten.",
     "openSkyImport": "OpenSky-Fluglisten lesen",
     "importUnpacking": "Entpacke {{file}}…",
     "importReading": "Lese Datei {{index}} von {{total}}: {{file}}",

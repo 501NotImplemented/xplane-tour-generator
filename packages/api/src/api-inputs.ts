@@ -8,6 +8,7 @@
 import { AircraftPerformanceSchema } from './aircraft-profile-library';
 import { z } from 'zod';
 import {
+  AirlineSort,
   AircraftClassId,
   FerryDefaults,
   FerryLimit,
@@ -1060,6 +1061,27 @@ export const SearchAirlinesInput = z.object({
     .max(ApiLimit.maxQueryLength)
     .default('')
     .describe('Only airlines whose base is this airport (ICAO ident); empty: any'),
+  sort: z
+    .enum([
+      AirlineSort.none,
+      AirlineSort.code,
+      AirlineSort.name,
+      AirlineSort.country,
+      AirlineSort.base,
+      AirlineSort.routes,
+    ])
+    .default(AirlineSort.none)
+    .describe("Sort by this column; empty: the list's own order"),
+  descending: z
+    .union([z.boolean(), z.enum(['true', 'false']).transform((value) => value === 'true')])
+    .default(false)
+    .describe('With sort: from Z to A, most routes first'),
+  language: z
+    .string()
+    .trim()
+    .max(ApiLimit.maxQueryLength)
+    .default('en')
+    .describe('The language whose alphabet sorts names, and that names the countries'),
 });
 export type SearchAirlinesInput = z.output<typeof SearchAirlinesInput>;
 
