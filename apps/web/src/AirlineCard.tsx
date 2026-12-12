@@ -105,8 +105,12 @@ export function AirlineCard({
     return () => events.removeEventListener(ServerEvent.scheduleImport, listener);
   }, [events]);
   const [error, setError] = useState<string>();
-  const [mode, setMode] = useState<AirlineSourceMode>('current');
-  const historic = mode === 'historic';
+  // One list of all sources; this keeps those one source has.
+  const [sourceFilter, setSourceFilter] = useState<AirlineSourceMode | ''>('');
+  const [with2014, setWith2014] = useState(false);
+  // A source downloaded or read: the list is asked for again.
+  const [loaded, setLoaded] = useState(0);
+  const reloadList = () => setLoaded((now) => now + 1);
   const [ownText, setOwnText] = useState('');
   const planner = useRef<HTMLDivElement>(null);
   // Opening an airline moves the focus to its heading; closing it, back to its row.
@@ -128,7 +132,9 @@ export function AirlineCard({
   useEffect(() => {
     const timer = setTimeout(() => {
       api
-        .airlines(query, mode, {
+        .airlines(query, 'current', {
+          merged: true,
+          source: sourceFilter,
           country: countryFilter,
           base: baseFilter,
           withRoutes,
@@ -140,25 +146,37 @@ export function AirlineCard({
         .then(setSearch, (failure: unknown) => setError(errorText(failure, t)));
     }, AirlineSearchDelayMs);
     return () => clearTimeout(timer);
-  }, [query, mode, countryFilter, baseFilter, withRoutes, order, limit, i18n.language, t, network]);
+  }, [
+    query,
+    sourceFilter,
+    countryFilter,
+    baseFilter,
+    withRoutes,
+    order,
+    limit,
+    i18n.language,
+    t,
+    network,
+    loaded,
+  ]);
 
   useEffect(() => {
     setLimit(AirlinePage);
-  }, [query, mode, countryFilter, baseFilter, withRoutes, order]);
+  }, [query, sourceFilter, countryFilter, baseFilter, withRoutes, order]);
 
   useEffect(() => {
     onShow(network === undefined ? undefined : drawnNetwork(network, unticked));
   }, [network, unticked, onShow]);
 
-  const loadRoutes = (opened: Airline, refresh = false): Promise<void> =>
+  const loadRoutes = (opened: ListedAirline, refresh = false): Promise<void> =>
     run(async () => {
       const next = await api.airlineNetwork({
         code: opened.code,
         ...(routeClass === '' ? {} : { aircraftClass: routeClass }),
         hubsOnly,
         refresh,
-        historic,
-        schedules: mode === 'schedules',
+        ...(opened.sources === undefined ? {} : { sources: opened.sources }),
+        with2014,
       });
       // Ticks stay on the routes still listed: another class or "hubs only" keeps them.
       setNetwork(next);
@@ -168,13 +186,14 @@ export function AirlineCard({
   useEffect(() => {
     if (airline !== undefined) void loadRoutes(airline);
     // loadRoutes is new on every render.
-  }, [airline, routeClass, hubsOnly]);
+  }, [airline, routeClass, hubsOnly, with2014]);
 
   const close = () => {
     setAirline(undefined);
     setNetwork(undefined);
     setUnticked(new Set());
     setRouteClass('');
+    setWith2014(false);
   };
   useEffect(() => {
     if (airline !== undefined) heading.current?.focus();
@@ -189,6 +208,7 @@ export function AirlineCard({
     setCountryText('');
     setCountryFilter('');
     setBaseFilter('');
+    setSourceFilter('');
   };
 
   const toggle = (key: string): void =>
@@ -208,8 +228,12 @@ export function AirlineCard({
     [network, unticked],
   );
   const own = useMemo(() => parseRouteList(ownText), [ownText]);
-  const refreshList = (): Promise<void> =>
-    run(async () => setSearch(await api.refreshAirlines(historic)));
+  const refreshList = (historic: boolean): Promise<void> =>
+    run(async () => {
+      await api.refreshAirlines(historic);
+      reloadList();
+    });
+  const dates = search?.sourceDates;
   const readSchedules = async (
     kind: 'rfdb' | 'opensky',
     work: () => Promise<void>,
@@ -224,12 +248,11 @@ export function AirlineCard({
   };
   // Schedules read before are replaced: asked first, only when there are some.
   const replaceSchedules = async (): Promise<boolean> =>
-    search?.source.schedules !== true ||
-    search.fetchedAt === null ||
+    dates?.schedules == null ||
     confirm({
       message: t(CommonKey.airlinesSchedulesReplaceConfirm, {
-        date: date(search.fetchedAt),
-        source: search.source.name,
+        date: date(dates.schedules),
+        source: dates.scheduleKind === 'opensky' ? 'OpenSky Network' : 'Random Flight Database',
       }),
       action: t(CommonKey.airlinesSchedulesReplace),
     });
@@ -242,7 +265,10 @@ export function AirlineCard({
         initial: null,
         filter: ScheduleFileFilter,
       });
-      if (path !== null && (await replaceSchedules())) setSearch(await api.importSchedules(path));
+      if (path !== null && (await replaceSchedules())) {
+        await api.importSchedules(path);
+        reloadList();
+      }
     });
   // A folder of OpenSky's flight lists the pilot downloaded.
   const importOpenSky = (): Promise<void> =>
@@ -252,7 +278,10 @@ export function AirlineCard({
         title: t(CommonKey.airlinesOpenSkyPick),
         initial: null,
       });
-      if (path !== null && (await replaceSchedules())) setSearch(await api.importSchedules(path));
+      if (path !== null && (await replaceSchedules())) {
+        await api.importSchedules(path);
+        reloadList();
+      }
     });
   const scheduleButtons = (
     <>
@@ -329,7 +358,11 @@ export function AirlineCard({
           <span className="field-hint">
             {routeClass !== ''
               ? aircraftClassSummary(routeClass, unit, t)
-              : t(historic ? CommonKey.airlinesAsFleetHint : CommonKey.airlinesAsFleetHintCurrent)}
+              : t(
+                  network?.parts?.some((part) => part.source === 'historic') === true
+                    ? CommonKey.airlinesAsFleetHint
+                    : CommonKey.airlinesAsFleetHintCurrent,
+                )}
           </span>
         </label>
         <label>
@@ -341,6 +374,20 @@ export function AirlineCard({
           {t(CommonKey.airlinesHubsOnly)}
         </label>{' '}
         <HintTip>{t(CommonKey.airlinesHubsOnlyHint)}</HintTip>
+        {network?.has2014 === true && (
+          <>
+            <br />
+            <label>
+              <input
+                type="checkbox"
+                checked={with2014}
+                onChange={(change) => setWith2014(change.target.checked)}
+              />{' '}
+              {t(CommonKey.airlinesWith2014)}
+            </label>{' '}
+            <HintTip>{t(CommonKey.airlinesWith2014Hint)}</HintTip>
+          </>
+        )}
         {error !== undefined && (
           <p className="error small" role="alert">
             {error}
@@ -359,13 +406,23 @@ export function AirlineCard({
               </p>
             )}
             <p className="muted small">
-              {mode === 'schedules'
-                ? `${t(CommonKey.airlinesSchedulesFrom, { date: date(network.fetchedAt) })} · ${network.source.name}`
-                : t(CommonKey.airlinesDataFrom, {
-                    date: date(network.fetchedAt),
-                    source: network.source.name,
-                    license: network.source.license,
-                  })}{' '}
+              {(
+                network.parts ?? [
+                  { source: 'current', info: network.source, fetchedAt: network.fetchedAt },
+                ]
+              ).map((part) => (
+                <span key={part.source}>
+                  <SourceTag source={part.source} />{' '}
+                  {part.info.schedules === true
+                    ? `${t(CommonKey.airlinesSchedulesFrom, { date: date(part.fetchedAt) })} · ${part.info.name}`
+                    : t(CommonKey.airlinesDataFrom, {
+                        date: date(part.fetchedAt),
+                        source: part.info.name,
+                        license: part.info.license,
+                      })}
+                  <br />
+                </span>
+              ))}
               <button
                 type="button"
                 className="link"
@@ -432,6 +489,9 @@ export function AirlineCard({
                       <th className="figure">NM</th>
                       <th className="figure">{t(CommonKey.airlinesColFlights)}</th>
                       {routeClass === '' && <th>{t(CommonKey.airlinesColAircraft)}</th>}
+                      {(network.parts?.length ?? 0) > 1 && (
+                        <th>{t(CommonKey.airlinesColSource)}</th>
+                      )}
                     </tr>
                   </thead>
                   <tbody>
@@ -464,6 +524,13 @@ export function AirlineCard({
                                 : t(AircraftClassKeys[route.fleetClass])}
                             </td>
                           )}
+                          {(network.parts?.length ?? 0) > 1 && (
+                            <td>
+                              {route.sources?.map((source) => (
+                                <SourceTag key={source} source={source} />
+                              ))}
+                            </td>
+                          )}
                         </tr>
                       );
                     })}
@@ -492,7 +559,8 @@ export function AirlineCard({
                   routes={routes}
                   hubs={network.hubs}
                   code={network.airline.code}
-                  mode={mode}
+                  mode="current"
+                  sources={airline.sources}
                   aircraftClass={routeClass === '' ? undefined : routeClass}
                   onSaved={onSaved}
                 />
@@ -506,91 +574,83 @@ export function AirlineCard({
   return (
     <section className="card airlines">
       <h2>{t(CommonKey.airlinesTitle)}</h2>
-      {mode === 'current' && <p className="muted small">{t(CommonKey.airlinesIntro)}</p>}
-      <div className="segmented" role="group" aria-label={t(CommonKey.airlinesTitle)}>
-        <button type="button" aria-pressed={mode === 'current'} onClick={() => setMode('current')}>
-          {t(CommonKey.airlinesCurrent)}
-        </button>
-        <button
-          type="button"
-          aria-pressed={mode === 'historic'}
-          onClick={() => setMode('historic')}
-        >
-          {t(CommonKey.airlinesHistoric)}
-        </button>
-        <button
-          type="button"
-          aria-pressed={mode === 'schedules'}
-          onClick={() => setMode('schedules')}
-        >
-          {t(CommonKey.airlinesSchedules)}
-        </button>
-      </div>
-      {historic && <p className="muted small">{t(CommonKey.airlinesHistoricNote)}</p>}
-      {mode === 'schedules' && (
-        <>
-          <p className="muted small">{t(CommonKey.airlinesSchedulesNote)}</p>
-          <details className="muted small">
-            <summary>{t(CommonKey.airlinesOpenSkyHowTitle)}</summary>
-            <ol>
-              <li>
-                {t(CommonKey.airlinesOpenSkyHowDownload)}{' '}
-                <a href={OpenSkyFlightListsUrl} target="_blank" rel="noreferrer">
-                  {OpenSkyFlightListsUrl}
-                </a>
-              </li>
-              <li>
-                {t(CommonKey.airlinesOpenSkyHowTerms)}{' '}
-                <a href={OpenSkyTermsUrl} target="_blank" rel="noreferrer">
-                  {OpenSkyTermsUrl}
-                </a>
-              </li>
-              <li>{t(CommonKey.airlinesOpenSkyHowFolder)}</li>
-              <li>{t(CommonKey.airlinesOpenSkyHowRead)}</li>
-            </ol>
-          </details>
-        </>
-      )}
-      {mode === 'schedules' && search?.source.schedules === true ? (
-        search.fetchedAt === null ? (
-          <p>{scheduleButtons}</p>
-        ) : (
-          <>
-            <p className="muted small">
-              {t(CommonKey.airlinesSchedulesFrom, { date: date(search.fetchedAt) })} ·{' '}
-              {search.source.name}
-              {search.source.scheduleKind === 'opensky' && ` · ${t(CommonKey.airlinesOpenSkyUtc)}`}
-            </p>
-            <p className="muted small">{t(CommonKey.airlinesSchedulesAgain)}</p>
-            <p>{scheduleButtons}</p>
-          </>
-        )
-      ) : mode === 'schedules' ? null : search !== undefined && search.fetchedAt === null ? (
-        <p>
-          <button type="button" disabled={busy} onClick={() => void refreshList()}>
-            <BusyLabel busy={busy}>
-              {t(historic ? CommonKey.airlinesDownloadHistoric : CommonKey.airlinesDownload)}
-            </BusyLabel>
-          </button>
-        </p>
-      ) : (
-        search !== undefined && (
-          <p className="muted small">
-            {t(CommonKey.airlinesDataFrom, {
-              date: date(search.fetchedAt ?? ''),
-              source: search.source.name,
-              license: search.source.license,
-            })}{' '}
-            <button
-              type="button"
-              className="link"
-              disabled={busy}
-              onClick={() => void refreshList()}
-            >
-              {t(CommonKey.airlinesRefresh)}
-            </button>
-          </p>
-        )
+      <p className="muted small">{t(CommonKey.airlinesIntro)}</p>
+      <details className="airline-sources" open={search !== undefined && search.fetchedAt === null}>
+        <summary>{t(CommonKey.airlinesDataSources)}</summary>
+        <p className="muted small">{t(CommonKey.airlinesDataSourcesIntro)}</p>
+        <table className="airline-table small">
+          <tbody>
+            <tr>
+              <td>
+                <SourceTag source="current" /> {t(CommonKey.airlinesCurrent)}
+              </td>
+              <td className="muted">
+                {dates?.current == null ? t(CommonKey.airlinesNotYet) : date(dates.current)}
+              </td>
+              <td>
+                <button type="button" disabled={busy} onClick={() => void refreshList(false)}>
+                  {t(
+                    dates?.current == null ? CommonKey.airlinesDownload : CommonKey.airlinesRefresh,
+                  )}
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <SourceTag source="historic" /> {t(CommonKey.airlinesHistoric)}
+                <br />
+                <span className="muted">{t(CommonKey.airlinesHistoricNote)}</span>
+              </td>
+              <td className="muted">
+                {dates?.historic == null ? t(CommonKey.airlinesNotYet) : date(dates.historic)}
+              </td>
+              <td>
+                <button type="button" disabled={busy} onClick={() => void refreshList(true)}>
+                  {t(
+                    dates?.historic == null
+                      ? CommonKey.airlinesDownloadHistoric
+                      : CommonKey.airlinesRefresh,
+                  )}
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <SourceTag source="schedules" /> {t(CommonKey.airlinesSchedules)}
+                <br />
+                <span className="muted">{t(CommonKey.airlinesSchedulesNote)}</span>
+              </td>
+              <td className="muted">
+                {dates?.schedules == null
+                  ? t(CommonKey.airlinesNotYet)
+                  : `${date(dates.schedules)} · ${dates.scheduleKind === 'opensky' ? `OpenSky Network · ${t(CommonKey.airlinesOpenSkyUtc)}` : 'Random Flight Database'}`}
+              </td>
+              <td>{scheduleButtons}</td>
+            </tr>
+          </tbody>
+        </table>
+        <details className="muted small">
+          <summary>{t(CommonKey.airlinesOpenSkyHowTitle)}</summary>
+          <ol>
+            <li>
+              {t(CommonKey.airlinesOpenSkyHowDownload)}{' '}
+              <a href={OpenSkyFlightListsUrl} target="_blank" rel="noreferrer">
+                {OpenSkyFlightListsUrl}
+              </a>
+            </li>
+            <li>
+              {t(CommonKey.airlinesOpenSkyHowTerms)}{' '}
+              <a href={OpenSkyTermsUrl} target="_blank" rel="noreferrer">
+                {OpenSkyTermsUrl}
+              </a>
+            </li>
+            <li>{t(CommonKey.airlinesOpenSkyHowFolder)}</li>
+            <li>{t(CommonKey.airlinesOpenSkyHowRead)}</li>
+          </ol>
+        </details>
+      </details>
+      {search !== undefined && search.fetchedAt === null && (
+        <p className="muted">{t(CommonKey.airlinesNothingLoaded)}</p>
       )}
       {error !== undefined && (
         <p className="error small" role="alert">
@@ -646,16 +706,28 @@ export function AirlineCard({
                 onChange={(change) => setBaseFilter(change.target.value.trim())}
               />
             </label>
-            {mode !== 'current' && (
-              <label>
-                <input
-                  type="checkbox"
-                  checked={withRoutes}
-                  onChange={(change) => setWithRoutes(change.target.checked)}
-                />
-                {t(CommonKey.airlinesWithRoutes)}
-              </label>
-            )}
+            <label>
+              {t(CommonKey.airlinesFilterSource)}{' '}
+              <select
+                value={sourceFilter}
+                onChange={(change) =>
+                  setSourceFilter(change.target.value as AirlineSourceMode | '')
+                }
+              >
+                <option value="">{t(CommonKey.airlinesSourceAny)}</option>
+                <option value="current">{t(CommonKey.airlinesCurrent)}</option>
+                <option value="historic">{t(CommonKey.airlinesHistoric)}</option>
+                <option value="schedules">{t(CommonKey.airlinesSchedules)}</option>
+              </select>
+            </label>
+            <label>
+              <input
+                type="checkbox"
+                checked={withRoutes}
+                onChange={(change) => setWithRoutes(change.target.checked)}
+              />
+              {t(CommonKey.airlinesWithRoutes)}
+            </label>
           </div>
           {search.airlines.length === 0 ? (
             <p className="muted" role="status">
@@ -675,6 +747,7 @@ export function AirlineCard({
                   <th aria-sort={ariaSort(AirlineSort.name)}>
                     {sortButton(AirlineSort.name, t(CommonKey.airlinesColName))}
                   </th>
+                  <th>{t(CommonKey.airlinesColSources)}</th>
                   <th aria-sort={ariaSort(AirlineSort.country)}>
                     {sortButton(AirlineSort.country, t(CommonKey.airlinesColCountry))}{' '}
                     <HintTip>{t(CommonKey.airlinesColCountryHint)}</HintTip>
@@ -691,7 +764,7 @@ export function AirlineCard({
               </thead>
               <tbody>
                 {search.airlines.map((entry) => (
-                  <tr key={entry.code}>
+                  <tr key={entry.id ?? entry.code}>
                     <td>
                       <AirlineBadge airline={entry} />
                     </td>
@@ -700,14 +773,22 @@ export function AirlineCard({
                         type="button"
                         className="link"
                         aria-label={t(CommonKey.airlinesOpen, { name: entry.name })}
-                        data-airline={entry.code}
+                        data-airline={entry.id ?? entry.code}
                         onClick={() => {
-                          lastOpened.current = entry.code;
+                          lastOpened.current = entry.id ?? entry.code;
                           setAirline(entry);
                         }}
                       >
                         {entry.name}
                       </button>
+                    </td>
+                    <td>
+                      {(['current', 'historic', 'schedules'] as const).map(
+                        (source) =>
+                          entry.sources?.[source] !== undefined && (
+                            <SourceTag key={source} source={source} />
+                          ),
+                      )}
                     </td>
                     <td className="muted">
                       {entry.country === undefined ? '' : countryName(entry.country)}
@@ -801,6 +882,23 @@ export function AirlineCard({
       </details>
       <TimetableCard aircraftClass={aircraftClass} onSaved={onSaved} />
     </section>
+  );
+}
+
+const SourceTagKeys: Readonly<Record<AirlineSourceMode, readonly [CommonKey, CommonKey]>> = {
+  current: [CommonKey.airlinesTagCurrent, CommonKey.airlinesCurrent],
+  historic: [CommonKey.airlinesTagHistoric, CommonKey.airlinesHistoric],
+  schedules: [CommonKey.airlinesTagSchedules, CommonKey.airlinesSchedules],
+};
+
+/** Where an airline or a route comes from, as a small mark. */
+function SourceTag({ source }: { readonly source: AirlineSourceMode }) {
+  const { t } = useTranslation();
+  const [label, title] = SourceTagKeys[source];
+  return (
+    <span className={`source-tag source-${source}`} title={t(title)}>
+      {t(label)}
+    </span>
   );
 }
 
