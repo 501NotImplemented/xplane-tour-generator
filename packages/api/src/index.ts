@@ -10,6 +10,7 @@ export * from './tour-schema';
 export * from './plan-folder-import';
 export * from './tour-library';
 export * from './grand-tour-library';
+export * from './part-series';
 export * from './event-library';
 export * from './series-library';
 export * from './tour-package';

@@ -4,6 +4,16 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## Unreleased
+
+### Added
+
+- `xtg group-series` joins the library's tours that are parts of one series
+  ("Title (2/6)", "Title Part 2", "Title Stage 6-10") into grand tours, one
+  stage per part, flown in the order their ends join. `--skip` leaves out
+  series by title, `--dry-run` only lists them; tours already in a grand
+  tour are left out, so a second run adds only what is new.
+
 ## 0.8.3
 
 ### Fixed
