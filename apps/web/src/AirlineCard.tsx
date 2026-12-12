@@ -57,6 +57,7 @@ import { AircraftClassKeys } from './generator-form';
 import { useLengthUnit } from './length-unit';
 import { TimetableCard } from './TimetableCard';
 import { CountryCombobox } from './CountryCombobox';
+import { ScheduleButtons } from './ScheduleButtons';
 import { boardDays } from './TimetableBoard';
 import { errorText } from './error-text';
 import type { DrawnRoute } from './map/route-layers';
@@ -300,19 +301,15 @@ export function AirlineCard({
       }
     });
   const scheduleButtons = (
-    <>
-      <button type="button" disabled={busy} onClick={() => void importSchedules()}>
-        <BusyLabel busy={reading === 'rfdb'}>{t(CommonKey.airlinesSchedulesImport)}</BusyLabel>
-      </button>{' '}
-      <button type="button" disabled={busy} onClick={() => void importOpenSky()}>
-        <BusyLabel busy={reading === 'opensky'}>{t(CommonKey.airlinesOpenSkyImport)}</BusyLabel>
-      </button>
-      {reading !== undefined && progress !== undefined && (
-        <p className="muted small" role="status">
-          {importProgressText(progress, t)}
-        </p>
-      )}
-    </>
+    <ScheduleButtons
+      busy={busy}
+      reading={reading}
+      rfdbLabel={t(CommonKey.airlinesSchedulesImport)}
+      openSkyLabel={t(CommonKey.airlinesOpenSkyImport)}
+      progress={progress === undefined ? undefined : importProgressText(progress, t)}
+      onRfdb={() => void importSchedules()}
+      onOpenSky={() => void importOpenSky()}
+    />
   );
   const number = (value: number) => value.toLocaleString(i18n.language);
   const countryName = (name: string) => localCountryName(name, i18n.language);
