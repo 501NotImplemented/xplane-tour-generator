@@ -4,6 +4,7 @@ import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { gzipSync, strToU8, zipSync } from 'fflate';
 import { afterEach, describe, expect, it } from 'vitest';
+import { ScheduleImportStage, type ScheduleImportProgress } from '@xtour/core';
 import { NoSchedulesError, ScheduleData } from '../schedule-data';
 
 let directory: string;
@@ -106,6 +107,33 @@ describe('ScheduleData', () => {
       },
     ]);
     expect(await data.list()).toEqual(list);
+  });
+
+  // Reported: a long import gave no sign of the stage it was at.
+  it('tells how far the reading got: unpacking, each file read, saving', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-schedules-test-'));
+    const build = path.join(directory, 'build');
+    await mkdir(build);
+    scheduleDatabase(path.join(build, 'Database.db'), 'Database', main);
+    const archive = path.join(directory, 'Random Flight Database.zip');
+    await writeFile(
+      archive,
+      zipSync({
+        'Random Flight Database/Database.db': new Uint8Array(
+          await readFile(path.join(build, 'Database.db')),
+        ),
+      }),
+    );
+    const stages: ScheduleImportProgress[] = [];
+    await new ScheduleData(path.join(directory, 'data')).import(archive, new Map(), (progress) =>
+      stages.push(progress),
+    );
+    const names = stages.map((progress) => progress.stage);
+    expect(names[0]).toBe(ScheduleImportStage.unpacking);
+    expect(names).toContain(ScheduleImportStage.reading);
+    expect(names.at(-1)).toBe(ScheduleImportStage.saving);
+    // Two airlines saved: Grid Air and Lviv Hops.
+    expect(stages.at(-1)).toMatchObject({ total: 2 });
   });
 
   it('reads one database alone, and says when a file has no schedules', async () => {

@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { BuiltInTimetables, isBuiltInTimetable } from '../built-in-timetables';
+import {
+  BuiltInTimetables,
+  boardCity,
+  builtInBoard,
+  isBuiltInTimetable,
+} from '../built-in-timetables';
 import { parseDays, parseTime, TimeBasis, TimetableLayout, timetableRoutes } from '../timetable';
 
 const UuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
@@ -47,5 +52,24 @@ describe('timetables that come with the app', () => {
         if (line.arrives !== null) expect(parseTime(line.arrives)).not.toBeNull();
       }
     }
+  });
+});
+
+// Reported: the boards' airports showed in English in the Ukrainian interface.
+describe('board names in the UI language', () => {
+  it('gives every board its airport and season, and every airport a Ukrainian city', () => {
+    for (const timetable of BuiltInTimetables) {
+      const board = builtInBoard(timetable.id);
+      expect(board, timetable.id).toBeDefined();
+      if (board === undefined) continue;
+      const city = boardCity(board.origin, 'uk');
+      expect(city, board.origin).toMatch(/[А-ЩЬЮЯҐЄІЇа-щьюяґєії]/u);
+      expect(boardCity(board.origin, 'en'), board.origin).not.toMatch(/[А-Яа-яІіЇїЄєҐґ]/u);
+    }
+  });
+
+  it('knows no board for a timetable of the pilot', () => {
+    expect(builtInBoard('00000000-0000-4000-8000-000000000000')).toBeUndefined();
+    expect(boardCity('ZZZZ', 'uk')).toBe('ZZZZ');
   });
 });
