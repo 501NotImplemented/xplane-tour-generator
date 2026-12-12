@@ -781,9 +781,11 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Read airline schedules from a file',
       description:
         "Reads the pilot's own Random Flight Database file (the program's archive, Random " +
-        'Flight Database.zip, or its Database.db) as airline schedules, in place of those ' +
-        'read before: each airline with its flights, weekdays and departure times. The file ' +
-        'stays on this computer. Then search_airlines and airline_network with schedules, and ' +
+        'Flight Database.zip, or its Database.db), or OpenSky Network flight lists the pilot ' +
+        'downloaded from zenodo.org/records/7923702 (a flightlist_….csv.gz file or their ' +
+        'folder; times in UTC), as airline schedules, in place of those read before: each ' +
+        'airline with its flights, weekdays and departure times. The files stay on this ' +
+        'computer; the pilot downloads OpenSky files themselves under its terms. Then search_airlines and airline_network with schedules, and ' +
         'plan_airline_tour with schedules flies the legs at those times.',
       inputSchema: ImportSchedulesInput,
       annotations: { ...writing, idempotentHint: true },

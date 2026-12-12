@@ -24,7 +24,13 @@ export const TimetableLayout = {
 export type TimetableLayout = (typeof TimetableLayout)[keyof typeof TimetableLayout];
 
 /** What the printed times are: each airport's local time, Moscow time, or not known. */
-export const TimeBasis = { local: 'local', moscow: 'moscow', unknown: 'unknown' } as const;
+/** Times as printed: each airport's local time, Moscow time, UTC, or not said. */
+export const TimeBasis = {
+  local: 'local',
+  moscow: 'moscow',
+  utc: 'utc',
+  unknown: 'unknown',
+} as const;
 export type TimeBasis = (typeof TimeBasis)[keyof typeof TimeBasis];
 
 /** How sure the reading of a line is. */

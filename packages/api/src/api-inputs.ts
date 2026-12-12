@@ -1182,7 +1182,7 @@ export const ImportSchedulesInput = z.object({
     .min(1)
     .max(ApiLimit.maxPathLength)
     .describe(
-      "The Random Flight Database program's archive (Random Flight Database.zip) or one of its databases (Database.db), on this computer",
+      "On this computer: the Random Flight Database program's archive (Random Flight Database.zip) or one of its databases (Database.db); or OpenSky Network's monthly flight lists the pilot downloaded (flightlist_….csv.gz), one file or their folder",
     ),
 });
 export type ImportSchedulesInput = z.output<typeof ImportSchedulesInput>;
