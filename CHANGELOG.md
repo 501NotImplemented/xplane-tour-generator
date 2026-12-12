@@ -6,8 +6,11 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.6
 
-### Added
-
+- IVAO flight plan: two alternates always when the database has them (an
+  imported tour's legs, which keep none, get the nearest suitable ones for
+  the tour's class), and a VFR leg's waypoints named by the nearest town
+  or village from Wikidata ("DCT NOVYI-OLEKSYNETS DCT BRODY") instead of
+  coordinates; coordinates stay where no settlement is within 10 km.
 - **World VFR tours** come with the app: at least one VFR tour for every
   country X-Plane 12 has an airfield in (Russia and Belarus excepted), 193
   tours covering 240 countries and territories. Each tour is a story told

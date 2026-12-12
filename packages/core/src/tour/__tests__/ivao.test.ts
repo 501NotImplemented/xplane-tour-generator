@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { AircraftClasses, AircraftClassId } from '../../generator/generator.constants';
-import { icaoRoutePoint, ivaoFlightPlan, ivaoFlightPlanLink, IvaoFlightPlanUrl } from '../ivao';
+import {
+  icaoRoutePoint,
+  ivaoFlightPlan,
+  ivaoFlightPlanLink,
+  IvaoFlightPlanUrl,
+  routePlaceName,
+} from '../ivao';
 import { FlightRules } from '../tour.constants';
 import type { Tour } from '../tour-types';
 
@@ -116,5 +122,55 @@ describe('IVAO flight plan', () => {
     const url = new URL(ivaoFlightPlanLink(plan));
     expect(`${url.origin}${url.pathname}`).toBe(IvaoFlightPlanUrl);
     expect(JSON.parse(atob(url.searchParams.get('flightPlan') ?? ''))).toEqual(plan);
+  });
+});
+
+describe('IVAO flight plan, filled further by the caller', () => {
+  const withWaypoints = () => {
+    const base = tour(AircraftClassId.lightPiston);
+    const [leg] = base.legs;
+    if (leg === undefined) throw new Error('expected a leg');
+    return {
+      ...base,
+      legs: [
+        {
+          ...leg,
+          alternates: [],
+          waypoints: [
+            { ident: null, name: null, latitude: 49.83, longitude: 25.5, radiusNm: 2 },
+            { ident: null, name: null, latitude: 49.95, longitude: 24.6, radiusNm: 2 },
+            { ident: null, name: null, latitude: 50.08, longitude: 25.15, radiusNm: 2 },
+          ],
+        },
+      ],
+    } as Tour;
+  };
+
+  // Asked: alternates in the plan too (an imported tour keeps none of its own).
+  it('takes the alternates found near the destination when the leg has none', () => {
+    const plan = ivaoFlightPlan(withWaypoints(), 0, {
+      alternates: ['UKKK', 'UA-7', 'UKBB', 'UKKM'],
+    });
+    // Not the departure (UKKK), not a strip without an ICAO code; the first two left.
+    expect(plan).toMatchObject({ alternativeId: 'UKBB', alternative2Id: 'UKKM' });
+  });
+
+  it("keeps the leg's own alternates first", () => {
+    const plan = ivaoFlightPlan(tour(AircraftClassId.lightPiston), 0, { alternates: ['UKLL'] });
+    expect(plan).toMatchObject({ alternativeId: 'UKBB', alternative2Id: 'UKKM' });
+  });
+
+  // Asked: a VFR route by the nearest settlements' names instead of coordinates.
+  it('names the waypoints by their settlements, coordinates where none was found', () => {
+    const plan = ivaoFlightPlan(withWaypoints(), 0, {
+      places: ['Novyi Oleksynets', undefined, 'Броди'],
+    });
+    expect(plan?.route).toBe('DCT NOVYI-OLEKSYNETS DCT 4957N02436E DCT BRODY');
+  });
+
+  it('writes a place as one word of plain capitals', () => {
+    expect(routePlaceName('Ivano-Frankivsk')).toBe('IVANO-FRANKIVSK');
+    expect(routePlaceName('Біла Церква')).toBe('BILA-TSERKVA');
+    expect(routePlaceName('Saint-Étienne (Loire)')).toBe('SAINT-ETIENNE-LOIRE');
   });
 });
