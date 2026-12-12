@@ -1,0 +1,182 @@
+{
+  "id": "world-vfr-md",
+  "countries": ["MD", "RO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Moldova and Moldavia: Wedding Invitations by Air",
+    "uk": "Молдова й Молдавія: Весільні запрошення повітрям"
+  },
+  "summary": {
+    "en": "Ana is getting married in Brăila, and her grandmother insists that every relative must receive the invitation by hand. Her brother Ion, an agricultural pilot, loads the envelopes into his small aircraft. Nine legs along the Prut and the Dniester, through the hills of Codri and the painted monasteries of Bukovina, and back to the Danube in time for the wedding.",
+    "uk": "Ана виходить заміж у Бреїлі, а бабуся наполягає: кожен родич має отримати запрошення в руки. Її брат Іон, пілот сільськогосподарської авіації, завантажує конверти в свій маленький літак. Дев'ять етапів уздовж Пруту й Дністра, через пагорби Кодр і розписані монастирі Буковини — і назад до Дунаю якраз на весілля."
+  },
+  "story": {
+    "en": "The family of Ion Ciobanu is like the land it comes from: spread across both banks of the Prut. Grandmother Elena lives in a village near Cahul, one aunt teaches in Iași, an uncle keeps vineyards in the hills of Codri, cousins work in Chișinău and on the Dniester, and a great-aunt still lives beside a painted monastery in Bukovina. Now Ion's sister Ana is marrying a boy from Brăila on the Danube, and grandmother has spoken: no messages, no phone calls. Every relative gets a proper invitation, delivered by hand, with a word from the bride.\n\nThere are thirty envelopes, two weeks to go and one way to do it. Ion spends his summers spraying vineyards from the air, and in the quiet weeks before harvest he can borrow the club's four-seater. He stacks the envelopes on the back seat, ties a white ribbon to the control column for luck, and sets off.\n\nThe route draws a loop over historic Moldavia, the land between the Carpathians and the Dniester. It follows the Prut from its meeting with the Danube up through the hills, crosses to Iași with its palace and churches, turns east to Chișinău and the cliffs of Orheiul Vechi above the river Răut, reaches the Dniester at the monastery of Saharna and the round fortress of Soroca, and then flies west into Bukovina, to Suceava, Putna and the painted walls of Humor. It comes home past Neamț monastery and the lake under Ceahlău mountain.\n\nAt every stop there is coffee, a story about the bride as a little girl and something wrapped in a cloth for the road. Fly the legs in order and bring Ion back to Brăila before the music starts.",
+    "uk": "Родина Іона Чобану схожа на землю, з якої походить: розкидана по обидва береги Пруту. Бабуся Олена живе в селі біля Кагула, одна тітка вчителює в Яссах, дядько тримає виноградники в пагорбах Кодр, двоюрідні брати працюють у Кишиневі й на Дністрі, а прабабусина сестра досі живе біля розписаного монастиря на Буковині. Тепер Іонова сестра Ана виходить заміж за хлопця з Бреїли на Дунаї, і бабуся сказала своє слово: жодних повідомлень, жодних дзвінків. Кожен родич отримає справжнє запрошення, вручене в руки, з вітанням від нареченої.\n\nКонвертів тридцять, до весілля два тижні, і зробити це можна лише в один спосіб. Літо Іон проводить, обприскуючи з повітря виноградники, а в тихі тижні перед збором урожаю може взяти клубний чотиримісник. Він складає конверти на задньому сидінні, прив'язує на щастя білу стрічку до штурвала й вирушає.\n\nМаршрут описує петлю над історичною Молдавією — краєм між Карпатами й Дністром. Він іде за Прутом від його зустрічі з Дунаєм угору через пагорби, перетинає річку до Ясс із їхнім палацом і храмами, повертає на схід до Кишинева й скель Старого Орхея над Реутом, виходить до Дністра біля монастиря Сахарна й круглої фортеці Сороки, а тоді летить на захід, на Буковину, — до Сучави, Путни й розписаних стін Гумора. Додому він повертається повз Нямецький монастир і озеро під горою Чахлеу.\n\nНа кожній зупинці — кава, історія про наречену маленькою дівчинкою і щось загорнуте в рушник на дорогу. Пролетіть етапи по черзі й поверніть Іона до Бреїли, перш ніж заграє музика."
+  },
+  "legs": [
+    {
+      "from": "XLRVDNI",
+      "to": "LUCH",
+      "via": [
+        {
+          "name": {
+            "en": "Giurgiulești, Prut–Danube confluence",
+            "uk": "Джурджулешти, злиття Пруту й Дунаю"
+          },
+          "lat": 45.4844,
+          "lon": 28.1997
+        }
+      ],
+      "briefing": {
+        "en": "**Invitation 1 — Grandmother first.** The invitations were printed in Brăila, and the first one goes to the person who ordered the whole adventure: grandmother Elena near Cahul. Ion takes off from the grass strip at Vădeni and follows the Danube east, past the cranes of Galați, to the place where the Prut flows in from the north.\n\nAt Giurgiulești, Moldova touches the Danube for less than a kilometre of bank, its only way to the river and the sea. From here Ion turns north up the Prut, its wide valley full of reeds, lakes and old river arms, to Cahul.\n\n*Navigation:* from Vădeni fly east along the Danube, keeping clear of Galați; at the Prut confluence near Giurgiulești turn north and follow the Prut valley upstream, staying on the Moldovan side once past the border river. Cruise 2,000 ft over flat land; much of the floodplain is wet with few landing options. Cahul's paved runway lies near the town; arrange the border formalities before departure.",
+        "uk": "**Запрошення 1 — Спершу бабусі.** Запрошення надрукували в Бреїлі, і перше дістанеться тій, хто замовила всю пригоду: бабусі Олені біля Кагула. Іон злітає з трав'яної смуги у Вадені й летить уздовж Дунаю на схід, повз крани Галаца, туди, де з півночі впадає Прут.\n\nУ Джурджулештах Молдова торкається Дунаю менш ніж кілометром берега — це її єдиний вихід до річки й моря. Звідси Іон повертає на північ угору Прутом, широка долина якого повна очерету, озер і старих рукавів, до Кагула.\n\n*Навігація:* з Вадені на схід уздовж Дунаю, оминаючи Галац; біля злиття з Прутом поблизу Джурджулешт поверніть на північ і йдіть долиною Пруту вгору за течією, а після прикордонної річки тримайтеся молдовського боку. Крейсерська висота 2000 футів над рівниною; заплава здебільшого мокра, майданчиків для посадки мало. Бетонна смуга Кагула — біля міста; прикордонні формальності владнайте до вильоту."
+      }
+    },
+    {
+      "from": "LUCH",
+      "to": "LRIS",
+      "via": [
+        {
+          "name": { "en": "Hâncu monastery", "uk": "Монастир Хинку" },
+          "lat": 47.0791,
+          "lon": 28.3218,
+          "q": "Q1465488"
+        },
+        {
+          "name": { "en": "Bălănești Hill", "uk": "Пагорб Баланешти" },
+          "lat": 47.2177,
+          "lon": 28.0917,
+          "q": "Q47940"
+        }
+      ],
+      "briefing": {
+        "en": "**Invitation 2 — The hills of Codri.** Grandmother sends Ion off with walnut pastries and a list of corrections to the guest list. He flies north along the Prut, then into Codri, the forested heart of Moldova, where oak and beech cover the hills and monasteries hide in the valleys. Uncle Petru keeps his vines near the Hâncu monastery, and Ion drops low enough to see him waving his hat.\n\nNearby rises Bălănești Hill, at about 430 metres the highest point of Moldova, crowned by a television tower. Then Ion crosses the Prut to Iași, where aunt Maria is waiting.\n\n*Navigation:* from Cahul fly north over the rolling farmland along the Prut, then north-east into the Codri hills to Hâncu. Pass Bălănești Hill and its tall mast well to the side, cross the Prut near Ungheni (border formalities arranged in advance) and continue north-west to Iași. Cruise 2,500 ft. Land at the small grass field of Iași-Alexandru Matei, close to the main airport: coordinate with Iași approach.",
+        "uk": "**Запрошення 2 — Пагорби Кодр.** Бабуся проводжає Іона горіховими пиріжками й списком виправлень до переліку гостей. Він летить на північ уздовж Пруту, а тоді в Кодри — лісисте серце Молдови, де дуби й буки вкривають пагорби, а в долинах ховаються монастирі. Дядько Петру тримає виноградник біля монастиря Хинку, і Іон знижується настільки, щоб побачити, як той махає капелюхом.\n\nПоруч здіймається пагорб Баланешти — найвища точка Молдови, близько 430 метрів, увінчана телевежею. Далі Іон перетинає Прут до Ясс, де чекає тітка Марія.\n\n*Навігація:* з Кагула на північ над хвилястими полями вздовж Пруту, далі на північний схід у пагорби Кодр до Хинку. Пагорб Баланешти з високою щоглою обходьте збоку, перетніть Прут біля Унген (прикордонні формальності владнайте заздалегідь) і летіть на північний захід до Ясс. Крейсерська висота 2500 футів. Сідайте на маленькому трав'яному полі Ясси-Александру Матей, поруч із головним аеропортом: узгоджуйте з диспетчером підходу Ясс."
+      }
+    },
+    {
+      "from": "LRIS",
+      "to": "LUKK",
+      "via": [
+        {
+          "name": { "en": "Căpriana monastery", "uk": "Монастир Кепріана" },
+          "lat": 47.1166,
+          "lon": 28.5106,
+          "q": "Q1692322"
+        }
+      ],
+      "briefing": {
+        "en": "**Invitation 3 — Two capitals.** Aunt Maria takes Ion through Iași before he leaves: the Palace of Culture with its tall clock tower, and the church of the Three Hierarchs, built in the 1630s, its outer walls carved from top to bottom like stone lace. Iași was the capital of the principality of Moldavia for almost three centuries.\n\nThen Ion flies east again, over the Prut and back into the Codri forest, to Căpriana, one of the oldest monasteries in Moldova, first mentioned in the 15th century. His cousins in Chișinău will collect their envelopes at the airport, and in exchange they promise to take care of the music for the wedding.\n\n*Navigation:* from Iași fly east-south-east, crossing the Prut (border formalities arranged in advance), then over the Codri hills to Căpriana in its forested valley. Continue south-east past the city of Chișinău, staying outside its control zone until cleared. Cruise 2,500 ft. Chișinău International is the country's main airport; expect airline traffic and follow the controller's instructions.",
+        "uk": "**Запрошення 3 — Дві столиці.** Перед відльотом тітка Марія проводить Іона Яссами: Палац культури з високою годинниковою вежею й церква Трьох Святителів, збудована в 1630-х роках, зовнішні стіни якої від низу до верху вкриті різьбою, наче кам'яне мереживо. Ясси майже три століття були столицею Молдавського князівства.\n\nПотім Іон знову летить на схід, через Прут і назад у ліси Кодр, до Кепріани — одного з найстаріших монастирів Молдови, вперше згаданого в XV столітті. Двоюрідні брати в Кишиневі заберуть конверти в аеропорту, а натомість обіцяють подбати про музику на весіллі.\n\n*Навігація:* з Ясс на схід-південний схід через Прут (прикордонні формальності владнайте заздалегідь), далі над пагорбами Кодр до Кепріани в лісистій долині. Продовжуйте на південний схід повз Кишинів, тримаючись поза його контрольованою зоною до дозволу. Крейсерська висота 2500 футів. Кишинів — головний аеропорт країни; чекайте рейсового руху й виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "LUKK",
+      "to": "LUBM",
+      "via": [
+        {
+          "name": { "en": "Orheiul Vechi", "uk": "Старий Орхей" },
+          "lat": 47.3,
+          "lon": 28.9667,
+          "q": "Q15838244"
+        },
+        {
+          "name": { "en": "Saharna monastery", "uk": "Сахарнянський монастир" },
+          "lat": 47.695,
+          "lon": 28.9656,
+          "q": "Q675184"
+        }
+      ],
+      "briefing": {
+        "en": "**Invitation 4 — Cliffs and waterfalls.** North of Chișinău the little river Răut winds through a deep loop of limestone cliffs at Orheiul Vechi. Monks carved cells and a church into the rock face high above the water, and a small white church with a bell tower stands on the ridge above them. Cousin Victor works as a guide there and has asked Ion to fly the loop twice so the tourists can see.\n\nFurther north lies the Dniester, Moldova's other great river, and on its bank the monastery of Saharna, set in a wooded gorge with a stream that falls in a chain of small waterfalls. Ion lands at Mărculești, a former military airfield on the plateau.\n\n*Navigation:* from Chișinău fly north to the Răut and Orheiul Vechi; circle the river loop at 1,500 ft AGL or above. Continue north-north-east to the Dniester valley and the Saharna gorge, keeping to the right bank of the river. Then turn north-west across the plateau to Mărculești. Cruise 2,500 ft. Mărculești has a long paved runway with very little traffic; arrange your arrival in advance.",
+        "uk": "**Запрошення 4 — Скелі й водоспади.** На північ від Кишинева річечка Реут петляє глибокою петлею вапнякових скель у Старому Орхеї. Ченці висікли келії й церкву у скелі високо над водою, а на гребені над ними стоїть біла церковця з дзвіницею. Двоюрідний брат Віктор працює там гідом і попросив Іона пролетіти петлею двічі, щоб туристи побачили.\n\nДалі на півночі — Дністер, друга велика річка Молдови, а на його березі — монастир Сахарна в лісистій ущелині, де потік спадає ланцюжком невеликих водоспадів. Іон сідає в Маркулештах, на колишньому військовому аеродромі на плато.\n\n*Навігація:* з Кишинева на північ до Реуту й Старого Орхея; петлю річки облітайте не нижче 1500 футів над землею. Далі на північ-північний схід до долини Дністра й ущелини Сахарни, тримаючись правого берега річки. Потім поверніть на північний захід через плато до Маркулешт. Крейсерська висота 2500 футів. У Маркулештах довга бетонна смуга з дуже малим рухом; погодьте прибуття заздалегідь."
+      }
+    },
+    {
+      "from": "LUBM",
+      "to": "LRSV",
+      "via": [
+        {
+          "name": { "en": "Soroca Fortress", "uk": "Сороцька фортеця" },
+          "lat": 48.1594,
+          "lon": 28.3003
+        }
+      ],
+      "briefing": {
+        "en": "**Invitation 5 — The round fortress.** Aunt Doina lives in Soroca, right on the Dniester, and from her balcony she can see the fortress: a perfect stone circle with five towers on the riverbank. A wooden fort stood here in the time of Stephen the Great; the stone walls were raised in the 16th century to guard the river crossing. Ion circles it once so she can take a photo for the wedding album.\n\nThen comes the longest leg of the journey, west across the whole north of Moldova and over the Prut into Romanian Bukovina, to Suceava, the old capital of Stephen the Great.\n\n*Navigation:* from Mărculești fly north-north-east to the Dniester and pass Soroca and its fortress at 1,500 ft AGL or above, staying on the right bank. Turn west over the northern plateau, cross the Prut at the Stânca-Costești reservoir area (border formalities arranged in advance) and continue west to Suceava. Cruise 3,000 ft. Suceava airport lies east of the city in the Siret valley.",
+        "uk": "**Запрошення 5 — Кругла фортеця.** Тітка Дойна живе в Сороці, просто на Дністрі, і з її балкона видно фортецю: досконале кам'яне коло з п'ятьма вежами на березі. За часів Штефана Великого тут стояв дерев'яний форт, а кам'яні мури звели в XVI столітті, щоб стерегти переправу. Іон робить над нею коло, щоб тітка сфотографувала для весільного альбому.\n\nДалі найдовший етап подорожі — на захід через усю північ Молдови й через Прут на румунську Буковину, до Сучави, давньої столиці Штефана Великого.\n\n*Навігація:* з Маркулешт на північ-північний схід до Дністра; Сороку з фортецею проходьте не нижче 1500 футів над землею, тримаючись правого берега. Поверніть на захід над північним плато, перетніть Прут у районі водосховища Стинка-Костешти (прикордонні формальності владнайте заздалегідь) і летіть на захід до Сучави. Крейсерська висота 3000 футів. Аеропорт Сучави — на схід від міста в долині Сірету."
+      }
+    },
+    {
+      "from": "LRSV",
+      "to": "LRFL",
+      "via": [
+        {
+          "name": { "en": "Humor Monastery", "uk": "Монастир Гумор" },
+          "lat": 47.5931,
+          "lon": 25.8569,
+          "q": "Q1048112"
+        }
+      ],
+      "briefing": {
+        "en": "**Invitation 6 — Painted walls.** Great-aunt Veronica has lived for eighty years beside the monastery of Humor, one of the painted churches of Bukovina. In the 16th century their outer walls were covered in frescoes, saints, angels and scenes of judgement in deep reds and blues, so that people who could not read could learn the stories from the walls. They are now on the UNESCO World Heritage list.\n\nVeronica cannot travel to the wedding, so Ion brings her a photograph of the bride and stays for lunch. Then he follows the valleys up into the mountains to Floreni, near the spa town of Vatra Dornei.\n\n*Navigation:* from Suceava fly west up the Moldova river valley to Gura Humorului and the monastery; pass at 1,500 ft AGL or above without circling low. Continue west through the valleys and over the forested ridges to the Bistrița valley at Vatra Dornei. Cruise 5,500 ft; the ridges rise above 4,000 ft. Floreni is a short paved strip in a mountain valley at about 2,600 ft.",
+        "uk": "**Запрошення 6 — Розписані стіни.** Прабабусина сестра Вероніка вісімдесят років живе біля монастиря Гумор — однієї з розписаних церков Буковини. У XVI столітті їхні зовнішні стіни вкрили фресками — святі, ангели, сцени Страшного суду в глибоких червоних і синіх барвах, — щоб люди, які не вміли читати, могли вивчати історії зі стін. Нині вони в списку Світової спадщини ЮНЕСКО.\n\nВероніка не може приїхати на весілля, тож Іон привозить їй фото нареченої й лишається на обід. Потім він іде долинами вгору, в гори, до Флорені біля курортного містечка Ватра-Дорней.\n\n*Навігація:* із Сучави на захід долиною річки Молдова до Гура-Гуморулуй і монастиря; проходьте не нижче 1500 футів над землею, не кружляючи низько. Далі на захід долинами й над лісистими хребтами до долини Бистриці біля Ватра-Дорней. Крейсерська висота 5500 футів; хребти здіймаються понад 4000 футів. Флорені — коротка бетонна смуга в гірській долині на висоті близько 2600 футів."
+      }
+    },
+    {
+      "from": "LRFL",
+      "to": "XLRFRAT",
+      "via": [
+        {
+          "name": { "en": "Putna Monastery", "uk": "Путнянський монастир" },
+          "lat": 47.866,
+          "lon": 25.5965,
+          "q": "Q1088525"
+        }
+      ],
+      "briefing": {
+        "en": "**Invitation 7 — The prince's resting place.** The mountain cousins of Vatra Dornei will come to the wedding with a car full of cheese, and Ion leaves them their envelopes with relief. Then he crosses the forested Obcinele ridges north-east to Putna, the monastery founded by Stephen the Great in 1466. The prince who ruled Moldavia for almost half a century is buried there, and the monastery is a place of pilgrimage for people from both banks of the Prut.\n\nIon's last Bukovina stop is the grass field at Frătăuți near Rădăuți, where an old school friend of his father keeps a tractor and a spare hangar.\n\n*Navigation:* from Floreni climb north-east over the ridges at 5,500 ft, then follow the valleys to Putna, a monastery in a quiet valley close to the Ukrainian border; stay on the Romanian side. Turn east down the Suceava valley to Frătăuți. Frătăuți is an unpaved field in flat farmland; inspect it from overhead before landing.",
+        "uk": "**Запрошення 7 — Місце спочинку князя.** Гірські родичі з Ватра-Дорней приїдуть на весілля з повною машиною сиру, і Іон із полегшенням лишає їм конверти. Далі він перетинає лісисті хребти Обчіне на північний схід до Путни — монастиря, заснованого Штефаном Великим 1466 року. Там похований князь, що правив Молдавією майже півстоліття, і монастир став місцем паломництва для людей з обох берегів Пруту.\n\nОстання буковинська зупинка Іона — трав'яне поле у Фретеуцях біля Редеуць, де давній шкільний товариш його батька тримає трактор і вільний ангар.\n\n*Навігація:* із Флорені набирайте висоту на північний схід над хребтами на 5500 футах, далі долинами до Путни — монастиря в тихій долині поблизу українського кордону; тримайтеся румунського боку. Поверніть на схід долиною Сучави до Фретеуць. Фретеуці — ґрунтове поле серед рівних ланів; перед посадкою огляньте його згори."
+      }
+    },
+    {
+      "from": "XLRFRAT",
+      "to": "XLRDUMB",
+      "via": [
+        {
+          "name": { "en": "Neamț Monastery", "uk": "Нямецький монастир" },
+          "lat": 47.2696,
+          "lon": 26.2014,
+          "q": "Q598550"
+        },
+        {
+          "name": { "en": "Lake Izvorul Muntelui (Bicaz)", "uk": "Озеро Ізворул-Мунтелуй (Біказ)" },
+          "lat": 47.0196,
+          "lon": 26.0541,
+          "q": "Q854060"
+        }
+      ],
+      "briefing": {
+        "en": "**Invitation 8 — Under the holy mountain.** Only two envelopes left. Ion flies south along the edge of the Carpathians to Neamț monastery, one of the oldest in Romania, whose library and school made it a centre of learning in medieval Moldavia. Then he reaches the long blue lake of Izvorul Muntelui, created around 1960 by the dam at Bicaz, and above it the rocky crown of Ceahlău, the mountain that Moldavians have long called sacred.\n\nHis godmother lives in Piatra Neamț, at the point where the Bistrița leaves the mountains, and she has promised to bake the wedding bread.\n\n*Navigation:* from Frătăuți fly south past Suceava, keeping clear of its airport, along the foot of the mountains to Neamț monastery near Târgu Neamț. Continue south over the hills to the Bicaz lake; keep Ceahlău well to the west and do not enter the narrow valleys. Turn east down the Bistrița to Piatra Neamț. Cruise 4,500 ft. Dumbrava Roșie is a short grass field south of Piatra Neamț.",
+        "uk": "**Запрошення 8 — Під святою горою.** Лишилося два конверти. Іон летить на південь уздовж краю Карпат до Нямецького монастиря — одного з найстаріших у Румунії, бібліотека й школа якого зробили його осередком вченості середньовічної Молдавії. Потім він виходить до довгого синього озера Ізворул-Мунтелуй, створеного близько 1960 року греблею в Біказі, а над ним — скеляста корона Чахлеу, гори, яку молдавани здавна звуть священною.\n\nЙого хрещена живе в П'ятра-Нямці, там, де Бистриця виходить із гір, і обіцяла спекти весільний коровай.\n\n*Навігація:* з Фретеуць на південь повз Сучаву, оминаючи її аеропорт, уздовж підніжжя гір до Нямецького монастиря біля Тиргу-Нямца. Далі на південь над пагорбами до озера Біказ; Чахлеу тримайте далеко на заході й не заходьте у вузькі долини. Поверніть на схід униз Бистрицею до П'ятра-Нямца. Крейсерська висота 4500 футів. Думбрава-Роші — коротке трав'яне поле на південь від П'ятра-Нямца."
+      }
+    },
+    {
+      "from": "XLRDUMB",
+      "to": "XLRVDNI",
+      "via": [{ "airport": "LRBC", "action": "low-pass", "lat": 46.5219, "lon": 26.9103 }],
+      "briefing": {
+        "en": "**Invitation 9 — The last envelope.** The back seat is empty now, except for a round loaf wrapped in a cloth, a jar of honey and a cheese that smells stronger every hour. One envelope remains in Ion's pocket: his own. Grandmother insisted.\n\nHe flies south down the Bistrița and the Siret, past Bacău, home of the Aerostar aircraft works, where he greets the tower with a low pass, then over the wide plain of southern Moldavia, through vineyards and sunflower fields, to the Danube. In Brăila the tables are already set, and somewhere a band from Chișinău is tuning up.\n\n*Navigation:* from Dumbrava Roșie fly south-east along the Bistrița to Bacău; ask Bacău tower for a low pass or a transit. Follow the Siret valley south over flat farmland past Adjud and Focșani, then continue south-east to Brăila on the Danube. Cruise 2,500 ft. Vădeni is a short grass strip west of Brăila; check the wind and the surface before landing.",
+        "uk": "**Запрошення 9 — Останній конверт.** Заднє сидіння тепер порожнє, якщо не рахувати круглого короваю в рушнику, слоїка меду й сиру, що з кожною годиною пахне дужче. В Іоновій кишені лишився один конверт — його власний. Бабуся наполягла.\n\nВін летить на південь униз Бистрицею й Сіретом, повз Бакеу, де працює авіазавод «Аеростар», і вітає вежу низьким проходом, а тоді над широкою рівниною південної Молдавії, через виноградники й соняшникові поля, до Дунаю. У Бреїлі вже накривають столи, а десь музиканти з Кишинева настроюють інструменти.\n\n*Навігація:* з Думбрава-Роші на південний схід уздовж Бистриці до Бакеу; запитайте у вежі Бакеу низький проліт або транзит. Далі долиною Сірету на південь над рівними полями повз Аджуд і Фокшани, потім на південний схід до Бреїли на Дунаї. Крейсерська висота 2500 футів. Вадені — коротка трав'яна смуга на захід від Бреїли; перед посадкою перевірте вітер і покриття."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Putna_Monastery",
+    "https://en.wikipedia.org/wiki/Soroca_Fort",
+    "https://en.wikipedia.org/wiki/Painted_churches_of_northern_Moldavia"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "world-vfr-im",
+  "countries": ["IM", "GB", "IE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Irish Sea: The Seabird Survey — A Circle Round the Isle of Man",
+    "uk": "Ірландське море: Перепис морських птахів — коло довкола острова Мен"
+  },
+  "summary": {
+    "en": "A Manx marine biologist flies a full circle of the Irish Sea to count the seabirds on its cliffs and islands. Ten legs from the Isle of Man to Northern Ireland, the Clyde, Cumbria, Wales and the coast of Ireland, and home across open water.",
+    "uk": "Біологиня моря з острова Мен облітає все Ірландське море, щоб порахувати птахів на його скелях і островах. Десять етапів з острова Мен до Північної Ірландії, затоки Клайд, Камбрії, Уельсу й узбережжя Ірландії — і додому через відкриту воду."
+  },
+  "story": {
+    "en": "Dr Ellen Quayle has spent most of her working life on boats, counting seabirds on the cliffs around the Isle of Man and watching for the basking sharks that cruise its coasts in summer. This year her institute has a new idea: count the whole Irish Sea in one season, from the air, with the same observer and the same method on every colony. Ellen learned to fly at Andreas years ago. Now she straps a camera to the wing strut, a notebook to her knee, and sets off.\n\nThe sea in the middle of her map is small enough to cross in under an hour, yet four nations share its shores. Its cliffs and islands hold gannets and puffins, guillemots and razorbills, and the Manx shearwater, which took its name from Ellen's own island. Its estuaries feed geese that fly in each winter from the Arctic.\n\nHer route runs clockwise: across the North Channel to the basalt of the Antrim coast and Rathlin Island, up to the gannet rock of Ailsa Craig in the Firth of Clyde, down over the Solway marshes and the cliffs of St Bees, along the Lancashire coast to Anglesey, and across to Ireland on the path where the actor-aviator Robert Loraine tried to fly in 1910. The last leg brings her home past the Mourne Mountains and the Calf of Man.\n\nEach leg is a day of the survey. Fly it low and steady where the birds allow, keep your distance from the colonies, and bring the count home to Ronaldsway.",
+    "uk": "Доктор Еллен Квейл більшу частину життя провела в човнах — рахувала птахів на скелях довкола острова Мен і виглядала гігантських акул, що влітку пропливають уздовж його берегів. Цього року її інститут має нову ідею: перелічити все Ірландське море за один сезон, з повітря, тим самим спостерігачем і тим самим методом на кожній колонії. Еллен навчилася літати в Андреасі багато років тому. Тепер вона кріпить камеру до підкоса крила, блокнот — до коліна й вирушає.\n\nМоре посеред її мапи таке невелике, що його можна перелетіти менш ніж за годину, а проте його береги ділять чотири народи. На його скелях і островах живуть олуші й тупики, кайри й гагарки, а ще буревісник, що дістав назву від рідного острова Еллен. Його лимани годують гусей, які щозими прилітають з Арктики.\n\nЇї маршрут іде за годинниковою стрілкою: через Північну протоку до базальтів Антрима й острова Ратлін, угору до олушиної скелі Ейлса-Крейг у затоці Ферт-оф-Клайд, униз над солончаками Солвею й скелями Сент-Біз, уздовж узбережжя Ланкаширу до Англсі — і через море до Ірландії шляхом, яким 1910 року намагався пролетіти актор і авіатор Роберт Лорейн. Останній етап приводить її додому повз гори Морн і острівець Каф-оф-Мен.\n\nКожен етап — день перепису. Летіть низько й рівно там, де дозволяють птахи, тримайтеся на відстані від колоній і привезіть підрахунок додому, до Роналдсвею."
+  },
+  "legs": [
+    {
+      "from": "XEG001B",
+      "to": "EGAD",
+      "via": [
+        {
+          "name": { "en": "Mull of Galloway", "uk": "Мис Малл-оф-Галловей" },
+          "lat": 54.6352,
+          "lon": -4.8577
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 1 — The southern tip of Scotland.** Ellen begins where she learned to fly, at Andreas in the flat north of the island. Below the Point of Ayre the sea is already busy: gannets diving, a raft of auks on the water, and, on a calm day, the black fin of a basking shark. She crosses the strait to the Mull of Galloway, the southernmost point of Scotland, where a white lighthouse stands above cliffs crowded with guillemots and razorbills.\n\nThe first page of her notebook fills quickly. Then she turns west across the North Channel to Strangford Lough, a great tidal inlet where thousands of geese spend the winter.\n\n*Navigation:* from Andreas head north-west over the Point of Ayre and cross about 20 NM of open sea to the Mull of Galloway; carry life jackets and stay within gliding range of land where you can. Pass the cliffs no lower than 1,000 ft to avoid disturbing the colonies. Then cross the North Channel west to the Ards Peninsula and Newtownards at the head of Strangford Lough. Cruise 2,500 ft. Newtownards has a short paved runway close to the town.",
+        "uk": "**День перепису 1 — Південний край Шотландії.** Еллен починає там, де вчилася літати, — в Андреасі на пласкій півночі острова. Під мисом Пойнт-оф-Ейр море вже живе: олуші пірнають, на воді гойдається зграя гагарок, а в тиху днину видно чорний плавець гігантської акули. Вона перетинає протоку до мису Малл-оф-Галловей, найпівденнішої точки Шотландії, де білий маяк стоїть над скелями, обсілими кайрами й гагарками.\n\nПерша сторінка блокнота заповнюється швидко. Тоді вона повертає на захід через Північну протоку до Стренгфорд-Лох — великої припливної затоки, де зимують тисячі гусей.\n\n*Навігація:* з Андреаса беріть на північний захід над Пойнт-оф-Ейр і перетніть близько 20 морських миль відкритого моря до Малл-оф-Галловей; майте рятувальні жилети й, де можете, тримайтеся в межах планування до суходолу. Скелі проходьте не нижче 1000 футів, щоб не турбувати колонії. Далі через Північну протоку на захід до півострова Ардс і Ньютаунардса на краю Стренгфорд-Лох. Крейсерська висота 2500 футів. У Ньютаунардсі коротка бетонна смуга біля самого міста."
+      }
+    },
+    {
+      "from": "EGAD",
+      "to": "EG05",
+      "via": [
+        {
+          "name": { "en": "Carrickfergus Castle", "uk": "Замок Каррікфергус" },
+          "lat": 54.7134,
+          "lon": -5.8063
+        },
+        {
+          "name": { "en": "Giant's Causeway", "uk": "Дорога гігантів" },
+          "lat": 55.2408,
+          "lon": -6.5116
+        },
+        {
+          "name": { "en": "Dunluce Castle", "uk": "Замок Данлюс" },
+          "lat": 55.2114,
+          "lon": -6.5792,
+          "q": "Q1266167"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 2 — The basalt coast.** Today Ellen follows the Antrim coast, one of the finest coastal routes in these islands. Carrickfergus Castle, a Norman fortress begun in the late 12th century, guards the northern shore of Belfast Lough. Further on, the Glens of Antrim open one after another to the sea, and at the northern tip lies the Giant's Causeway: about forty thousand basalt columns left by ancient lava flows, which legend says a giant laid as a road to Scotland.\n\nA little to the west, Dunluce Castle clings to the very edge of a cliff. The fulmars nesting below it go into the notebook, and then Ellen lands at Bellarena under the steep wall of Binevenagh.\n\n*Navigation:* stay clear of Belfast City's controlled airspace, pass Carrickfergus on the northern shore of the lough and follow the coast north past Larne and the Glens of Antrim to Fair Head and the Causeway. Cruise 2,000 ft along the shore, 1,000 ft minimum over the cliffs. Bellarena is a short grass strip on the shore of Lough Foyle; the cliffs of Binevenagh rise just inland, so expect turbulence in a westerly.",
+        "uk": "**День перепису 2 — Базальтовий берег.** Сьогодні Еллен іде узбережжям Антрима — одним із найкращих прибережних маршрутів на цих островах. Замок Каррікфергус, нормандська фортеця, закладена наприкінці XII століття, стереже північний берег затоки Белфаст-Лох. Далі одна за одною відкриваються до моря Антримські долини, а на північному краю лежить Дорога гігантів — близько сорока тисяч базальтових стовпів, що лишилися від давніх лавових потоків; легенда каже, що їх поклав велетень як дорогу до Шотландії.\n\nТрохи західніше замок Данлюс чіпляється за самий край скелі. Глупиші, що гніздяться під ним, потрапляють до блокнота, а тоді Еллен сідає в Белларені під крутою стіною Біневени.\n\n*Навігація:* оминайте контрольований простір аеропорту Белфаст-Сіті, пройдіть Каррікфергус на північному березі затоки й ідіть берегом на північ повз Ларн і Антримські долини до мису Фейр-Гед і Дороги гігантів. Уздовж берега крейсерська висота 2000 футів, над скелями — щонайменше 1000. Белларена — коротка трав'яна смуга на березі Лох-Фойл; одразу вглиб суходолу здіймаються скелі Біневени, тож за західного вітру чекайте турбулентності."
+      }
+    },
+    {
+      "from": "EG05",
+      "to": "EGEC",
+      "via": [
+        {
+          "name": { "en": "Rathlin Island", "uk": "Острів Ратлін" },
+          "lat": 55.29,
+          "lon": -6.2
+        },
+        {
+          "name": { "en": "Mull of Kintyre", "uk": "Мис Малл-оф-Кінтайр" },
+          "lat": 55.3106,
+          "lon": -5.8036
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 3 — The island of puffins.** Rathlin is the island Ellen has been waiting for. This L-shaped piece of rock off the Antrim coast holds the largest seabird colony in Northern Ireland: in early summer its western cliffs are white with guillemots, razorbills, kittiwakes and puffins, packed onto stacks below the lighthouse. She circles wide and high, photographing ledge after ledge, and the notebook runs out of lines for the first time.\n\nFrom Rathlin, Scotland is only about twelve miles away across the North Channel. Ellen crosses to the Mull of Kintyre, whose lighthouse stands on the slopes above the strait, and runs up the peninsula to Campbeltown, a fishing and whisky town at the head of its sheltered loch.\n\n*Navigation:* fly east along the coast to Ballycastle and around Rathlin Island at 1,500 ft or more — keep well clear of the colonies on the west cliffs. Cross the North Channel (about 12 NM of open water) to the Mull of Kintyre; the high ground of the Mull rises to over 1,400 ft, so pass it on the seaward side. Then follow the coast north-east to Campbeltown. Cruise 2,500 ft. Campbeltown has a long former military runway.",
+        "uk": "**День перепису 3 — Острів тупиків.** Ратлін — острів, на який Еллен чекала. Цей шматок скелі у формі літери L біля берегів Антрима має найбільшу колонію морських птахів у Північній Ірландії: на початку літа його західні скелі білі від кайр, гагарок, моївок і тупиків, натоплених на кекурах під маяком. Вона кружляє широко й високо, фотографуючи уступ за уступом, і в блокноті вперше закінчуються рядки.\n\nВід Ратліна до Шотландії лише близько дванадцяти миль через Північну протоку. Еллен перетинає її до мису Малл-оф-Кінтайр, чий маяк стоїть на схилах над протокою, і йде півостровом угору до Кемпбелтауна — міста рибалок і віскі на краю захищеної затоки.\n\n*Навігація:* летіть на схід берегом до Баллікасла й довкола острова Ратлін не нижче 1500 футів — тримайтеся далеко від колоній на західних скелях. Перетніть Північну протоку (близько 12 морських миль відкритої води) до Малл-оф-Кінтайр; високі пагорби мису сягають понад 1400 футів, тож обходьте їх з боку моря. Далі берегом на північний схід до Кемпбелтауна. Крейсерська висота 2500 футів. У Кемпбелтауні довга колишня військова смуга."
+      }
+    },
+    {
+      "from": "EGEC",
+      "to": "XEG6ST",
+      "via": [
+        {
+          "name": { "en": "Ailsa Craig", "uk": "Ейлса-Крейг" },
+          "lat": 55.252,
+          "lon": -5.116
+        },
+        {
+          "name": { "en": "Culzean Castle", "uk": "Замок Калзін" },
+          "lat": 55.3544,
+          "lon": -4.7897
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 4 — The gannet rock.** In the middle of the Firth of Clyde stands a dome of granite that sailors call Paddy's Milestone, halfway between Belfast and Glasgow. Ailsa Craig is famous for two things: most of the world's curling stones are made of its fine granite, and its cliffs hold one of the largest gannet colonies in Britain. From a distance the top of the rock looks dusted with snow; close up the snow is birds.\n\nEllen counts from a respectful height, then crosses to the Ayrshire coast, where Culzean Castle, built by the architect Robert Adam in the late 18th century, stands on the cliff above the sea. From there she heads inland over the farmland to the little field at Strathaven.\n\n*Navigation:* from Campbeltown cross Kilbrannan Sound and the southern Firth of Clyde, with the mountains of Arran to the north, to Ailsa Craig (about 25 NM over water). Stay above 1,500 ft around the rock. Then fly north-east to the Ayrshire coast at Culzean, keeping clear of Prestwick's controlled airspace, and continue inland to Strathaven. Cruise 2,500 ft. Strathaven is a short grass strip at about 850 ft.",
+        "uk": "**День перепису 4 — Скеля олуш.** Посеред затоки Ферт-оф-Клайд стоїть гранітний купол, який моряки звуть Педдіним верстовим каменем, — на півдорозі між Белфастом і Глазго. Ейлса-Крейг славиться двома речами: з її тонкого граніту зроблено більшість керлінгових каменів у світі, а на її скелях живе одна з найбільших колоній олуш у Британії. Здалеку вершина скелі здається присипаною снігом; зблизька цей сніг — птахи.\n\nЕллен рахує з шанобливої висоти, а тоді перетинає море до узбережжя Ейрширу, де на кручі над морем стоїть замок Калзін, збудований архітектором Робертом Адамом наприкінці XVIII століття. Звідти вона бере вглиб суходолу над полями до маленького аеродрому в Стратейвені.\n\n*Навігація:* з Кемпбелтауна перетніть протоку Кілбреннан і південну частину Ферт-оф-Клайд — гори Аррану лишаються на півночі — до Ейлса-Крейг (близько 25 морських миль над водою). Довкола скелі тримайтеся вище 1500 футів. Тоді на північний схід до ейрширського узбережжя біля Калзіна, оминаючи контрольований простір Прествіка, і далі вглиб суходолу до Стратейвена. Крейсерська висота 2500 футів. Стратейвен — коротка трав'яна смуга на висоті близько 850 футів."
+      }
+    },
+    {
+      "from": "XEG6ST",
+      "to": "EG60",
+      "via": [
+        {
+          "name": { "en": "Drumlanrig Castle", "uk": "Замок Драмланріг" },
+          "lat": 55.2737,
+          "lon": -3.8087,
+          "q": "Q2184812"
+        },
+        {
+          "name": { "en": "Caerlaverock Castle", "uk": "Замок Керлаверок" },
+          "lat": 54.9756,
+          "lon": -3.524,
+          "q": "Q1025398"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 5 — The geese of the Solway.** Today the survey turns from cliffs to mud. Ellen crosses the Southern Uplands down the valley of the Nith, past Drumlanrig Castle, a pink sandstone palace of the late 17th century among its woods, and comes out over the wide sands of the Solway Firth.\n\nOn the shore stands Caerlaverock Castle, a rare triangular fortress with a moat, and around it lie the salt marshes where barnacle geese from Svalbard spend the winter. In the cold months tens of thousands of them graze here, and the sky above the marsh fills with their barking calls. Ellen notes the reserve's boundary and keeps high: geese take fright easily. Across the firth lies England and the old airfield of Kirkbride.\n\n*Navigation:* fly south over the Lowther Hills — the high ground reaches about 2,400 ft, so cruise at 4,000 ft — then follow the Nith valley past Drumlanrig and Dumfries to Caerlaverock. Stay above 2,000 ft over the nature reserve. Cross the Solway Firth south-east to Kirkbride, a former wartime airfield on the English shore with a long paved runway.",
+        "uk": "**День перепису 5 — Гуси Солвею.** Сьогодні перепис повертає від скель до мулу. Еллен перетинає Південне нагір'я долиною Ніту, повз замок Драмланріг — палац із рожевого пісковику кінця XVII століття серед лісів, — і виходить над широкими пісками затоки Солвей-Ферт.\n\nНа березі стоїть замок Керлаверок — рідкісна трикутна фортеця з ровом, а довкола лежать солончаки, де зимують білощокі казарки зі Шпіцбергену. У холодні місяці тут пасуться десятки тисяч птахів, і небо над маршем повниться їхнім гавкітливим гелготінням. Еллен позначає межу заповідника й тримається високо: гуси лякаються легко. За затокою — Англія й старий аеродром Кіркбрайд.\n\n*Навігація:* летіть на південь над пагорбами Лаутер — висоти сягають близько 2400 футів, тож крейсерська висота 4000 футів, — далі долиною Ніту повз Драмланріг і Дамфріс до Керлаверока. Над заповідником тримайтеся вище 2000 футів. Перетніть Солвей-Ферт на південний схід до Кіркбрайда — колишнього воєнного аеродрому на англійському березі з довгою бетонною смугою."
+      }
+    },
+    {
+      "from": "EG60",
+      "to": "EGNL",
+      "via": [
+        {
+          "name": { "en": "St Bees Head", "uk": "Мис Сент-Біз-Гед" },
+          "lat": 54.5137,
+          "lon": -3.6366
+        },
+        {
+          "name": { "en": "Wast Water", "uk": "Озеро Васт-Вотер" },
+          "lat": 54.4417,
+          "lon": -3.2917,
+          "q": "Q514635"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 6 — Cliffs and lakes.** St Bees Head is the only stretch of sea cliff on the north-west coast of England, red sandstone falling straight into the Irish Sea, and its ledges hold guillemots, razorbills, kittiwakes and fulmars. Ellen counts them on a slow pass along the cliff, then allows herself a detour inland for the view.\n\nWast Water, under the screes of the Lake District's highest fells, is the deepest lake in England. Scafell Pike, the highest mountain in England, rises just beyond its head. From the lake she follows the coast south to Walney, a long island off Barrow-in-Furness, where the airfield sits among dunes and the wind turbines of the offshore farms stand on the horizon.\n\n*Navigation:* fly south-west along the Cumbrian coast past Workington and Whitehaven to St Bees Head (1,000 ft minimum over the cliffs). Turn east up the valley to Wast Water, staying in the valley and well below the cloud — the fells around rise to over 3,000 ft; do not continue east over the high ground. Return to the coast and follow it south to Walney Island. Cruise 2,500 ft on the coast.",
+        "uk": "**День перепису 6 — Скелі й озера.** Сент-Біз-Гед — єдина ділянка морських скель на північно-західному узбережжі Англії: червоний пісковик падає просто в Ірландське море, а на його уступах живуть кайри, гагарки, моївки й глупиші. Еллен рахує їх на повільному проході вздовж кручі, а тоді дозволяє собі гак углиб суходолу заради краєвиду.\n\nВаст-Вотер під осипами найвищих вершин Озерного краю — найглибше озеро Англії. Одразу за ним здіймається Скофел-Пайк, найвища гора Англії. Від озера вона йде узбережжям на південь до Волні — довгого острова біля Барроу-ін-Фернесса, де аеродром лежить серед дюн, а на обрії стоять вітряки морських електростанцій.\n\n*Навігація:* летіть на південний захід уздовж камбрійського узбережжя повз Воркінгтон і Вайтгейвен до Сент-Біз-Гед (над скелями щонайменше 1000 футів). Поверніть на схід долиною до Васт-Вотер, тримаючись долини й значно нижче хмар — гори довкола сягають понад 3000 футів; не продовжуйте на схід над високогір'ям. Поверніться до узбережжя й ідіть ним на південь до острова Волні. Над узбережжям крейсерська висота 2500 футів."
+      }
+    },
+    {
+      "from": "EGNL",
+      "to": "EGCK",
+      "via": [
+        {
+          "name": { "en": "Blackpool Tower", "uk": "Блекпулська вежа" },
+          "lat": 53.8159,
+          "lon": -3.0553
+        },
+        {
+          "name": { "en": "Puffin Island", "uk": "Острів Паффін" },
+          "lat": 53.3186,
+          "lon": -4.0278
+        },
+        {
+          "name": { "en": "Beaumaris Castle", "uk": "Замок Бомаріс" },
+          "lat": 53.2649,
+          "lon": -4.0896,
+          "q": "Q756815"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 7 — Across Liverpool Bay.** The longest water crossing of the survey so far. Ellen flies south over Morecambe Bay to Blackpool, whose iron tower, opened in 1894 in imitation of the Eiffel Tower, still marks the Lancashire coast. Then she points the nose out to sea, across Liverpool Bay, towards the mountains of Wales.\n\nThe first land ahead is Puffin Island, Ynys Seiriol, a small island off the eastern tip of Anglesey that once held a monastery and still holds cormorants and gulls. Behind it, at the entrance to the Menai Strait, stands Beaumaris Castle, begun by Edward I in 1295 and never finished, perhaps the most perfectly symmetrical castle in Britain. Ellen flies down the strait to Caernarfon.\n\n*Navigation:* fly south across Morecambe Bay to Blackpool, keeping clear of Blackpool and Warton's airspace. From the tower, cross Liverpool Bay south-west to Puffin Island — about 40 NM over water, so carry life jackets and climb to 4,000 ft for gliding range. Then follow the Menai Strait south-west past Beaumaris and the bridges to Caernarfon, a paved airfield on the shore at the south end of the strait.",
+        "uk": "**День перепису 7 — Через Ліверпульську затоку.** Найдовший морський перехід перепису досі. Еллен летить на південь над затокою Моркем до Блекпула, чия залізна вежа, відкрита 1894 року на взірець Ейфелевої, досі позначає узбережжя Ланкаширу. Тоді вона спрямовує ніс у море, через Ліверпульську затоку, до гір Уельсу.\n\nПерша земля попереду — острів Паффін, Иніс-Сейріол, невеликий острів біля східного краю Англсі, де колись був монастир, а тепер живуть баклани й чайки. За ним, біля входу в протоку Менай, стоїть замок Бомаріс, закладений Едуардом I 1295 року й так і не добудований, — мабуть, найдосконаліше симетричний замок Британії. Еллен летить протокою до Карнарвона.\n\n*Навігація:* летіть на південь через затоку Моркем до Блекпула, оминаючи простори Блекпула й Ворттона. Від вежі перетніть Ліверпульську затоку на південний захід до острова Паффін — близько 40 морських миль над водою, тож майте рятувальні жилети й наберіть 4000 футів заради запасу планування. Далі протокою Менай на південний захід повз Бомаріс і мости до Карнарвона — аеродрому з твердою смугою на березі в південному кінці протоки."
+      }
+    },
+    {
+      "from": "EGCK",
+      "to": "EINC",
+      "via": [
+        {
+          "name": { "en": "South Stack Lighthouse", "uk": "Маяк Саут-Стек" },
+          "lat": 53.3069,
+          "lon": -4.6981
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 8 — Loraine's crossing.** On 11 September 1910 the actor and aviator Robert Loraine took off from Holyhead for Dublin. His engine failed again and again over the sea, and the last time it stopped he was only a few hundred metres short of the Irish coast at Howth; he came down in the water and swam ashore. Historians still argue whether that counts as the first flight across the Irish Sea; most give the honour to Denys Corbett Wilson, who flew from Wales to Ireland in April 1912.\n\nEllen starts at South Stack, the lighthouse on its islet off Holy Island, where guillemots, razorbills and a few puffins nest in the cliffs, and sets out across the same water, with a better engine and a life jacket.\n\n*Navigation:* fly north-west along the Anglesey coast, keeping clear of RAF Valley's airspace (call them for a transit), to South Stack. Then head west-south-west across the Irish Sea, about 50 NM over open water: climb to 5,000 ft, file a flight plan and carry life jackets. Landfall is the Wicklow coast; Newcastle is a grass strip just behind the shore, with the Wicklow Mountains rising to the west.",
+        "uk": "**День перепису 8 — Переліт Лорейна.** 11 вересня 1910 року актор і авіатор Роберт Лорейн злетів із Голігеда, прямуючи до Дубліна. Над морем його двигун глух знову й знову, і коли він зупинився востаннє, до ірландського берега біля Гоута лишалося лише кілька сотень метрів; літак упав у воду, а пілот доплив до суходолу. Історики досі сперечаються, чи вважати це першим перельотом через Ірландське море; більшість віддає цю честь Денісу Корбетту Вілсону, який у квітні 1912 року перелетів з Уельсу до Ірландії.\n\nЕллен починає від Саут-Стек — маяка на острівці біля Голі-Айленду, де на скелях гніздяться кайри, гагарки й кілька тупиків, — і вирушає над тією самою водою, з надійнішим двигуном і рятувальним жилетом.\n\n*Навігація:* летіть на північний захід уздовж узбережжя Англсі, оминаючи простір авіабази Веллі (попросіть транзит), до Саут-Стек. Тоді на захід-південний захід через Ірландське море — близько 50 морських миль над відкритою водою: наберіть 5000 футів, подайте план польоту й майте рятувальні жилети. Берег — узбережжя Віклоу; Ньюкасл — трав'яна смуга одразу за берегом, на захід від неї здіймаються гори Віклоу."
+      }
+    },
+    {
+      "from": "EINC",
+      "to": "XEI001A",
+      "via": [
+        {
+          "name": { "en": "Howth Head", "uk": "Мис Гоут-Гед" },
+          "lat": 53.3617,
+          "lon": -6.0525
+        },
+        {
+          "name": { "en": "Malahide Castle", "uk": "Замок Малагайд" },
+          "lat": 53.4447,
+          "lon": -6.165,
+          "q": "Q2661381"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 9 — Older than the pyramids.** Ellen flies up the coast to Howth Head, the rocky peninsula at the north of Dublin Bay where Loraine's aircraft came down, and finds the cliffs busy with kittiwakes. Off its tip lies Ireland's Eye, a small island with a gannet colony of its own. Then she passes Malahide Castle among its parkland and turns inland to the valley of the Boyne.\n\nHere, on a bend of the river, stands Newgrange, a great passage tomb built around 3200 BC — older than Stonehenge and the pyramids of Giza. At dawn on the winter solstice the rising sun shines down its passage to light the inner chamber. Ellen lands at Dowth, beside another of the great mounds of Brú na Bóinne.\n\n*Navigation:* fly north along the Wicklow coast past Bray Head; Dublin's controlled airspace is complex, so ask for a coastal transit, pass Howth Head at the height you are given, and continue north past Malahide. Then turn north-west inland to the Boyne valley. Cruise 1,500–2,000 ft. Dowth is a grass strip near the mounds: do not overfly the monuments low.",
+        "uk": "**День перепису 9 — Старше за піраміди.** Еллен летить узбережжям угору до Гоут-Гед — скелястого півострова на півночі Дублінської затоки, де впав літак Лорейна, — і бачить скелі, обсілі моївками. Біля його краю лежить Айрлендс-Ай, острівець із власною колонією олуш. Далі вона минає замок Малагайд серед парку й повертає вглиб суходолу, до долини Бойна.\n\nТут, на закруті річки, стоїть Ньюгрейндж — великий коридорний курган, збудований близько 3200 року до н. е., старший за Стоунгендж і піраміди Гізи. На світанку зимового сонцестояння промені сонця, що сходить, пробиваються його коридором і освітлюють внутрішню камеру. Еллен сідає в Дауті, біля іншого з великих курганів Бру-на-Бойне.\n\n*Навігація:* летіть на північ узбережжям Віклоу повз Брей-Гед; контрольований простір Дубліна складний, тож запросіть прибережний транзит, пройдіть Гоут-Гед на заданій висоті й продовжуйте на північ повз Малагайд. Тоді на північний захід углиб суходолу до долини Бойна. Крейсерська висота 1500–2000 футів. Даут — трав'яна смуга біля курганів: не пролітайте над пам'ятками низько."
+      }
+    },
+    {
+      "from": "XEI001A",
+      "to": "EGNS",
+      "via": [
+        {
+          "name": { "en": "Carlingford Lough", "uk": "Затока Карлінгфорд-Лох" },
+          "lat": 54.05,
+          "lon": -6.15
+        },
+        { "airport": "XEG000U", "action": "low-pass", "lat": 54.0523, "lon": -6.0294 },
+        {
+          "name": { "en": "Calf of Man", "uk": "Острів Каф-оф-Мен" },
+          "lat": 54.05,
+          "lon": -4.8
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 10 — Home across the water.** The last day. Ellen flies north to Carlingford Lough, the long sea inlet between the Cooley Mountains and the Mournes, and salutes the little strip at Derryogue under the Mourne Mountains with a low pass. Then, with the notebook nearly full, she sets out east across the open sea towards home.\n\nThe first Manx land she sees is the Calf of Man, the small island off the southern tip, with its bird observatory and its Manx shearwaters returning to burrows they once lost to rats. One last count, one last photograph, and she turns for Ronaldsway with the results of the whole Irish Sea on her knee.\n\n*Navigation:* fly north over Dundalk Bay to Carlingford Lough; the mountains on both sides rise to around 2,000 ft. Make a low pass at Derryogue, then climb to 4,500 ft and head east across about 45 NM of open water to the Calf of Man — file a flight plan and carry life jackets. Round the Calf and join for Ronaldsway, the island's main airport, with a long paved runway on the south-east coast.",
+        "uk": "**День перепису 10 — Додому через воду.** Останній день. Еллен летить на північ до Карлінгфорд-Лох — довгої морської затоки між горами Кулі й Морн — і вітає маленьку смугу Деррієг під горами Морн проходом на малій висоті. А тоді, з майже повним блокнотом, вирушає на схід через відкрите море — додому.\n\nПерша манська земля, яку вона бачить, — Каф-оф-Мен, острівець біля південного краю, з орнітологічною станцією та буревісниками, що повертаються до нір, які колись утратили через щурів. Останній підрахунок, остання світлина — і вона повертає на Роналдсвей з результатами всього Ірландського моря на коліні.\n\n*Навігація:* летіть на північ над затокою Дандок до Карлінгфорд-Лох; гори з обох боків сягають близько 2000 футів. Пройдіть на малій висоті над Деррієгом, тоді наберіть 4500 футів і беріть на схід через близько 45 морських миль відкритої води до Каф-оф-Мен — подайте план польоту й майте рятувальні жилети. Обійдіть острівець і заходьте на Роналдсвей — головний аеропорт острова з довгою бетонною смугою на південно-східному узбережжі."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.gracesguide.co.uk/Robert_Bilcliffe_Loraine",
+    "https://en.wikipedia.org/wiki/Denys_Corbett_Wilson",
+    "https://www.dailypost.co.uk/news/local-news/north-wales-pilot-made-first-2744953",
+    "https://en.wikipedia.org/wiki/Newgrange",
+    "https://en.wikipedia.org/wiki/Ailsa_Craig"
+  ]
+}

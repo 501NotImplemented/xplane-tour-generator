@@ -1,0 +1,253 @@
+{
+  "id": "world-vfr-western-balkans",
+  "countries": ["ME", "XK", "MK", "AL"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Western Balkans: A Guidebook from the Air",
+    "uk": "Західні Балкани: Путівник із висоти"
+  },
+  "summary": {
+    "en": "A travel writer who is also a private pilot has three weeks to revise her guidebook to the lakes and mountains of the western Balkans, and her teenage son comes along as navigator. Ten legs through Montenegro, Kosovo, North Macedonia and Albania: fjord-like bays, canyons, monasteries, three great lakes and the Adriatic coast.",
+    "uk": "Авторка путівників, яка до того ж приватна пілотеса, має три тижні, щоб оновити свій путівник озерами й горами Західних Балкан, а її син-підліток летить штурманом. Десять етапів Чорногорією, Косовом, Північною Македонією та Албанією: затоки, схожі на фіорди, каньйони, монастирі, три великі озера й адріатичне узбережжя."
+  },
+  "story": {
+    "en": "Iryna Bondar wrote her first guidebook to the western Balkans fifteen years ago, travelling by bus, by ferry and on foot, with a rucksack and a paper map. The book did well. Now her publisher wants a new edition, and Iryna, who learned to fly in the meantime, has decided to do the research in a way she could only dream of back then: from the air, in a rented four-seater, with her fifteen-year-old son Danylo in the right-hand seat.\n\nDanylo did not ask to come. He has a phone full of games and opinions about everything, and on the first morning in Tivat he announces that he will be \"bored by lunch\". Iryna hands him the chart, a pencil and the camera, and tells him that from now on he is the navigator, the photographer and the fact-checker. He has to find every place on the ground before she will describe it in the book.\n\nTheir route is the shape of the guide itself. It starts at the Bay of Kotor and climbs into the canyons and forests of Montenegro, crosses the old bazaar towns of Kosovo, follows the valleys of North Macedonia to the deep blue of Lake Ohrid and Lake Prespa, then drops through the hills of Albania to the Adriatic coast, past Roman ruins and lagoons full of pelicans, and back over the Accursed Mountains to Lake Skadar.\n\nOn the way the countries change their languages, alphabets and coffee, but the mountains run straight across them, and so does the story of the region: Illyrians and Greeks, Romans and Byzantines, Ottoman bridges and Orthodox monasteries, all layered on the same rocks.\n\nEach leg is a chapter of the new edition. Fly them in order, help Danylo find the landmarks, and see whether he is still bored by the end.",
+    "uk": "Ірина Бондар написала свій перший путівник Західними Балканами п'ятнадцять років тому, мандруючи автобусами, поромами й пішки, з наплічником і паперовою мапою. Книжка мала успіх. Тепер видавець хоче нове видання, й Ірина, яка тим часом навчилася літати, вирішила зібрати матеріал так, як колись могла тільки мріяти: з повітря, на орендованому чотиримісному літаку, з п'ятнадцятирічним сином Данилом у правому кріслі.\n\nДанило не просився. У нього повний телефон ігор і власна думка про все на світі, і першого ранку в Тіваті він оголошує, що «засумує до обіду». Ірина вручає йому карту, олівець і фотоапарат і каже, що відтепер він штурман, фотограф і перевіряльник фактів. Він мусить знайти кожне місце на землі, перш ніж вона опише його в книжці.\n\nЇхній маршрут має форму самого путівника. Він починається в Которській затоці й підіймається в каньйони та ліси Чорногорії, перетинає старі базарні міста Косова, іде долинами Північної Македонії до глибокої сині Охридського й Преспанського озер, тоді спускається пагорбами Албанії до адріатичного узбережжя, повз римські руїни й лагуни, повні пеліканів, і повертається над Проклятими горами до Скадарського озера.\n\nДорогою країни змінюють мови, абетки й каву, але гори тягнуться крізь них усіх, а з ними й історія краю: іллірійці й греки, римляни й візантійці, османські мости й православні монастирі — шар за шаром на тих самих скелях.\n\nКожен етап — розділ нового видання. Пролетіть їх по черзі, допоможіть Данилові знайти орієнтири й подивіться, чи нудьгуватиме він і наприкінці."
+  },
+  "legs": [
+    {
+      "from": "LYTV",
+      "to": "LYNK",
+      "via": [
+        {
+          "name": { "en": "Our Lady of the Rocks", "uk": "Острів Богородиці на Скелі" },
+          "lat": 42.4867,
+          "lon": 18.6889,
+          "q": "Q1538617"
+        },
+        {
+          "name": { "en": "Ostrog Monastery", "uk": "Монастир Острог" },
+          "lat": 42.675,
+          "lon": 19.0292,
+          "q": "Q1257434"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 1 — The bay and the cliff.** The Bay of Kotor winds deep into the mountains like a fjord, and the old walled town of Kotor at its innermost corner has been a World Heritage Site since 1979. Off the village of Perast lie two tiny islands, one natural and one man-made: according to local tradition, seamen built Our Lady of the Rocks by sinking old ships and dropping stones on a reef, and they still row out to throw stones every summer. Danylo finds both islands on the first try and is quietly pleased.\n\nThen up and over the mountains to Ostrog, a white monastery built into a vertical cliff high above the Zeta valley, one of the most visited places of pilgrimage in the Balkans. From the air it looks as if someone had painted a building onto the rock.\n\n*Navigation:* depart Tivat and fly north-west up the bay to Perast and the two islands, then turn north-east and climb steeply over the mountains towards the Zeta valley (cruise 6,500 ft; the ridges exceed 1,500 m). Find Ostrog on the cliff on the eastern side of the valley, pass it at a respectful distance, and fly north-west to Nikšić. Nikšić lies at about 2,100 ft with a paved runway.",
+        "uk": "**Розділ 1 — Затока і скеля.** Которська затока врізається глибоко в гори, мов фіорд, а старе мурами оточене місто Котор у її найвіддаленішому куті з 1979 року є об'єктом Світової спадщини. Біля села Пераст лежать два крихітні острівці — один природний, другий рукотворний: за місцевим переказом, моряки звели острів Богородиці на Скелі, топлячи старі кораблі й скидаючи каміння на риф, і досі щоліта випливають човнами кидати камені. Данило знаходить обидва острівці з першої спроби й тихо радіє.\n\nДалі вгору й через гори до Острога — білого монастиря, вбудованого в прямовисну скелю високо над долиною Зети, одного з найвідвідуваніших місць прощі на Балканах. Згори здається, ніби хтось намалював будівлю просто на камені.\n\n*Навігація:* після вильоту з Тівата летіть на північний захід затокою до Пераста й двох острівців, тоді поверніть на північний схід і круто набирайте висоту над горами до долини Зети (крейсерська висота 6500 футів; хребти перевищують 1500 м). Знайдіть Острог на скелі на східному боці долини, пройдіть повз нього на шанобливій відстані й летіть на північний захід до Нікшича. Нікшич лежить приблизно на 2100 футах; смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LYNK",
+      "to": "LY90",
+      "via": [
+        {
+          "name": { "en": "Black Lake, Durmitor", "uk": "Чорне озеро, Дурмітор" },
+          "lat": 43.1433,
+          "lon": 19.0875,
+          "q": "Q1140650"
+        },
+        {
+          "name": {
+            "en": "Biogradska Gora National Park",
+            "uk": "Національний парк Біоградська Гора"
+          },
+          "lat": 42.8981,
+          "lon": 19.6019,
+          "q": "Q1258880"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 2 — Forest and stone.** The longest leg of the tour is also the wildest. North of Nikšić rises Durmitor, a limestone massif of jagged peaks and glacial lakes, a national park and World Heritage Site cut on one side by the canyon of the Tara, among the deepest gorges in Europe. Black Lake lies in a forest of pines at the foot of the mountains near the town of Žabljak, its water dark even on a bright day.\n\nFrom there east to Biogradska Gora, one of the last primeval forests in Europe, where beech, fir and maple trees several centuries old stand around a lake that has never been logged. Beyond it the Prokletije, the Accursed Mountains, rise on the right, and the route descends into the plain of Kosovo to Gjakova, a town known for its long old bazaar of wooden shops.\n\n*Navigation:* fly north from Nikšić to Žabljak and Black Lake, keeping the Durmitor peaks (up to 2,523 m) well to one side. Turn east-south-east over the Tara valley to Biogradska Gora, then cross the mountains east to the Kosovo plain and Gjakova. Cruise 9,500 ft over the mountains; cloud builds quickly here on summer afternoons, so fly in the morning. Gjakova (Đakovica) has a long paved runway.",
+        "uk": "**Розділ 2 — Ліс і камінь.** Найдовший етап туру водночас і найдикіший. На північ від Нікшича здіймається Дурмітор — вапняковий масив зубчастих вершин і льодовикових озер, національний парк і об'єкт Світової спадщини, з одного боку розтятий каньйоном Тари, однією з найглибших ущелин Європи. Чорне озеро лежить у сосновому лісі біля підніжжя гір поблизу містечка Жабляк, і вода в ньому темна навіть ясного дня.\n\nЗвідти на схід до Біоградської Гори — одного з останніх первісних лісів Європи, де бук, ялиця й кількасотлітні клени стоять довкола озера, якого ніколи не торкалася сокира. За ним праворуч здіймаються Проклетіє, Прокляті гори, а маршрут спускається на рівнину Косова до Г'яковиці — міста, знаного своїм довгим старим базаром із дерев'яними крамничками.\n\n*Навігація:* летіть на північ від Нікшича до Жабляка й Чорного озера, тримаючи вершини Дурмітора (до 2523 м) далеко збоку. Поверніть на схід-південний схід над долиною Тари до Біоградської Гори, потім перетніть гори на схід до косовської рівнини й Г'яковиці. Над горами 9500 футів; літніми пообіддями хмари тут наростають швидко, тож летіть зранку. У Г'яковиці (Джаковиці) довга бетонна смуга."
+      }
+    },
+    {
+      "from": "LY90",
+      "to": "LW75",
+      "via": [
+        { "name": { "en": "Prizren", "uk": "Призрен" }, "lat": 42.2139, "lon": 20.7397 },
+        {
+          "name": { "en": "Sharr Mountains National Park", "uk": "Національний парк Шар-Планина" },
+          "lat": 42.2025,
+          "lon": 20.9246,
+          "q": "Q1412844"
+        },
+        {
+          "name": { "en": "Skopje Fortress", "uk": "Фортеця Скоп'є" },
+          "lat": 42.0,
+          "lon": 21.4344,
+          "q": "Q1262367"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 3 — Bridges and domes.** Prizren is the town Iryna remembers best from her first book: an old stone bridge over the Bistrica, mosques, churches and Ottoman houses climbing the hillside, and a fortress at the top from which the whole town can be seen. She asks Danylo to photograph it from the air exactly as she drew it fifteen years ago, and he gets it in one pass.\n\nThen east across the Sharr Mountains, a high green range of summer pastures and sheepfolds, into North Macedonia and down to Skopje. The capital lies on the Vardar beneath the walls of its old fortress, the Kale, with the Stone Bridge below it joining the Ottoman bazaar to the modern centre. Mother Teresa was born in this city in 1910, and a memorial house stands in the centre. Danylo notes, as fact-checker, that the airport of Tirana is named after her too — they will land there in a week.\n\n*Navigation:* fly south-east from Gjakova to Prizren and circle the old town, then east over the northern Sharr Mountains, keeping north of the highest summits, and descend into the Skopje basin. Pass the fortress and land at Stenkovec on the north-western edge of the city. Cruise 9,500 ft over the mountains. Stay outside Skopje airport's controlled airspace to the east. Stenkovec has a grass runway.",
+        "uk": "**Розділ 3 — Мости й бані.** Призрен — місто, яке Ірина найкраще пам'ятає зі своєї першої книжки: старий кам'яний міст через Бистрицю, мечеті, церкви й османські будинки, що видряпуються на схил, і фортеця нагорі, звідки видно все місто. Вона просить Данила сфотографувати його з повітря точнісінько так, як вона намалювала його п'ятнадцять років тому, і йому це вдається з першого заходу.\n\nДалі на схід через Шар-Планину — високий зелений хребет літніх пасовищ і кошар — до Північної Македонії й униз до Скоп'є. Столиця лежить на Вардарі під мурами старої фортеці Кале, а нижче Кам'яний міст з'єднує османський базар із сучасним центром. 1910 року в цьому місті народилася Мати Тереза, і в центрі стоїть її меморіальний будинок. Данило як перевіряльник фактів занотовує, що аеропорт Тирани теж названо на її честь, — вони сядуть там за тиждень.\n\n*Навігація:* летіть на південний схід від Г'яковиці до Призрена й обкружляйте старе місто, далі на схід над північною частиною Шар-Планини, тримаючись на північ від найвищих вершин, і знижуйтеся в Скопську улоговину. Пройдіть повз фортецю й сідайте в Стенковці на північно-західній околиці міста. Над горами 9500 футів. Тримайтеся поза контрольованим простором аеропорту Скоп'є на сході. У Стенковці ґрунтова смуга."
+      }
+    },
+    {
+      "from": "LW75",
+      "to": "LW74",
+      "via": [
+        { "name": { "en": "Matka Canyon", "uk": "Каньйон Матка" }, "lat": 41.9536, "lon": 21.2981 },
+        {
+          "name": { "en": "Jakupica", "uk": "Гори Якупиця" },
+          "lat": 41.7042,
+          "lon": 21.4053,
+          "q": "Q1826026"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 4 — The canyon and the old city.** Fifteen kilometres from the centre of Skopje the river Treska cuts through the mountains in Matka Canyon, a narrow gorge with a lake held behind a dam, medieval monasteries on its banks and caves in its walls. People come to kayak, climb and eat trout at the little restaurant by the dam. From the air the canyon is a green ribbon between grey cliffs, and Danylo, who has started to enjoy finding things, spots the monastery of St Andrew at the water's edge.\n\nSouth of the canyon rises the bare massif of Jakupica, and beyond it the long plain of Pelagonia leads to Bitola, a town of consulates and elegant nineteenth-century houses along its main street, the Širok Sokak. On its southern edge lie the ruins of Heraclea Lynkestis, a city founded in the time of Philip II of Macedon, with mosaic floors still in place.\n\n*Navigation:* fly south-west from Stenkovec to Matka Canyon, then south, passing beside the Jakupica massif (over 2,500 m) to the east. Descend over the Pelagonia plain past Prilep to Bitola. Cruise 9,500 ft past Jakupica, lower over the plain. Logovardi, south-east of Bitola, has a grass runway at about 1,900 ft.",
+        "uk": "**Розділ 4 — Каньйон і старе місто.** За п'ятнадцять кілометрів від центру Скоп'є ріка Треска прорізає гори каньйоном Матка — вузькою ущелиною з озером за греблею, середньовічними монастирями на берегах і печерами в стінах. Сюди приїздять кататися на каяках, лазити по скелях і їсти форель у маленькому ресторанчику біля греблі. Згори каньйон — зелена стрічка між сірими кручами, і Данило, якому вже подобається шукати, помічає монастир святого Андрія біля самої води.\n\nНа південь від каньйону здіймається голий масив Якупиця, а за ним довга рівнина Пелагонії веде до Бітоли — міста консульств і вишуканих будинків XIX століття вздовж головної вулиці, Широк Сокак. На його південній околиці лежать руїни Гераклеї Лінкестиди — міста, заснованого за часів Філіппа II Македонського, з мозаїчними підлогами, що досі на місці.\n\n*Навігація:* летіть на південний захід від Стенковця до каньйону Матка, далі на південь, проходячи збоку від масиву Якупиця (понад 2500 м) зі сходу. Знижуйтеся над Пелагонійською рівниною повз Прилеп до Бітоли. Повз Якупицю 9500 футів, над рівниною нижче. Логоварді, на південний схід від Бітоли, має ґрунтову смугу приблизно на 1900 футах."
+      }
+    },
+    {
+      "from": "LW74",
+      "to": "LWOH",
+      "via": [
+        {
+          "name": { "en": "Pelister National Park", "uk": "Національний парк Пелістер" },
+          "lat": 40.981,
+          "lon": 21.191,
+          "q": "Q3364519"
+        },
+        {
+          "name": { "en": "Lake Prespa", "uk": "Преспанське озеро" },
+          "lat": 40.9,
+          "lon": 21.05,
+          "q": "Q204392"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 5 — Two lakes, one water.** Behind Bitola rises Pelister, a granite mountain whose forests of Macedonian pine, the molika, form one of the oldest national parks in the country. On the other side lies Lake Prespa, shared by three countries, high in the mountains at about 850 m. Its water has a secret: it drains away underground through the limestone of the Galičica ridge and comes out again in springs on the shore of Lake Ohrid, more than a hundred and fifty metres lower.\n\nIryna explains this over the intercom, and Danylo, unusually, asks a follow-up question. They cross Galičica and see Lake Ohrid open below them, deep blue, with the old town of Ohrid on its hill: churches, a Byzantine fortress and the little church of St John at Kaneo standing on a rock above the water. Ohrid was a great centre of Slavic learning in the Middle Ages, where the disciples of Cyril and Methodius taught in the ninth century.\n\n*Navigation:* fly west from Bitola, passing beside the Pelister massif (2,601 m) to the north, and cross to Lake Prespa. Follow the lake's north shore west, then climb over the Galičica ridge to Lake Ohrid and descend north to Ohrid airport at the northern end of the lake. Cruise 9,000 ft over the mountains. Ohrid airport lies at about 2,300 ft.",
+        "uk": "**Розділ 5 — Два озера, одна вода.** За Бітолою здіймається Пелістер — гранітна гора, чиї ліси македонської сосни, моліки, утворюють один із найстаріших національних парків країни. По той бік лежить Преспанське озеро, спільне для трьох країн, високо в горах, на висоті близько 850 м. Його вода має таємницю: вона стікає під землею крізь вапняки хребта Галичиця й знову виходить джерелами на березі Охридського озера, більш ніж на сто п'ятдесят метрів нижче.\n\nІрина розповідає про це по інтеркому, і Данило, всупереч звичці, ставить уточнювальне запитання. Вони перетинають Галичицю й бачать, як унизу розкривається Охридське озеро — глибоко-синє, зі старим Охридом на пагорбі: церкви, візантійська фортеця й маленька церква святого Іоанна в Канео на скелі над водою. Охрид був великим осередком слов'янської вченості в Середньовіччі: тут у IX столітті навчали учні Кирила й Мефодія.\n\n*Навігація:* летіть на захід від Бітоли, проходячи збоку від масиву Пелістер (2601 м) з півночі, і перетніть до Преспанського озера. Ідіть північним берегом озера на захід, потім наберіть висоту над хребтом Галичиця до Охридського озера й знижуйтеся на північ до аеропорту Охрида на північному краю озера. Над горами 9000 футів. Аеропорт Охрида лежить приблизно на 2300 футах."
+      }
+    },
+    {
+      "from": "LWOH",
+      "to": "LAKO",
+      "via": [
+        {
+          "name": { "en": "Monastery of Saint Naum", "uk": "Монастир святого Наума" },
+          "lat": 40.9139,
+          "lon": 20.7405,
+          "q": "Q164216"
+        },
+        {
+          "name": { "en": "Maligrad Island", "uk": "Острів Малі Град" },
+          "lat": 40.7919,
+          "lon": 20.9331,
+          "q": "Q73743"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 6 — The springs and the cave church.** At the southern end of Lake Ohrid, almost on the border, stands the monastery of St Naum, founded by the saint himself around the year 900, with peacocks in its courtyard and the springs that feed the lake bubbling up in a clear pool below its walls. Boats take visitors across the springs to watch the water rise out of the sand.\n\nFrom there they cross into Albania over the southern shore of Prespa, where the little rocky island of Maligrad hides a medieval church painted inside a cave on its cliff. Then south over the hills to Korçë, a town of red roofs, a large cathedral and broad boulevards on a high plain. In 1887 the first school teaching in the Albanian language opened here; today it is a museum. Danylo marks it on the chart and writes \"school\" next to it with a frown.\n\n*Navigation:* fly south along Lake Ohrid's eastern shore to St Naum, then south-east over the Galičica hills to the south-western shore of Lake Prespa and the island of Maligrad. Turn south-west over the hills to Korçë. Cruise 7,000 ft. The airfield north-west of Korçë has a grass runway at about 2,800 ft.",
+        "uk": "**Розділ 6 — Джерела й печерна церква.** На південному краю Охридського озера, майже на кордоні, стоїть монастир святого Наума, заснований самим святим близько 900 року, з павичами на подвір'ї й джерелами, що живлять озеро й вибулькують прозорим плесом під його мурами. Човни возять відвідувачів над джерелами — подивитися, як вода підіймається з піску.\n\nЗвідти вони перелітають до Албанії над південним берегом Преспи, де маленький скелястий острів Малі Град ховає середньовічну церкву, розписану всередині печери в його урвищі. Далі на південь над пагорбами до Корчі — міста червоних дахів, великого собору й широких бульварів на високій рівнині. 1887 року тут відкрилася перша школа з навчанням албанською мовою; нині в ній музей. Данило позначає її на карті й, насупившись, підписує поруч «школа».\n\n*Навігація:* летіть на південь уздовж східного берега Охридського озера до святого Наума, далі на південний схід над пагорбами Галичиці до південно-західного берега Преспанського озера й острова Малі Град. Поверніть на південний захід над пагорбами до Корчі. Крейсерська висота 7000 футів. Аеродром на північний захід від Корчі має ґрунтову смугу приблизно на 2800 футах."
+      }
+    },
+    {
+      "from": "LAKO",
+      "to": "XLA0003",
+      "via": [
+        {
+          "name": { "en": "Mount Tomorr", "uk": "Гора Томор" },
+          "lat": 40.7091,
+          "lon": 20.1418,
+          "q": "Q2305090"
+        },
+        { "name": { "en": "Berat", "uk": "Берат" }, "lat": 40.7058, "lon": 19.9522 },
+        {
+          "name": { "en": "Apollonia", "uk": "Аполлонія" },
+          "lat": 40.7167,
+          "lon": 19.4667,
+          "q": "Q505703"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 7 — The city of a thousand windows.** West of Korçë the land folds into ridge after ridge until Mount Tomorr stands up alone, a long grey wall of limestone over 2,400 m high, a sacred mountain to which pilgrims climb every August. Below its western slopes, in the valley of the Osum, lies Berat, the \"city of a thousand windows\": white Ottoman houses stacked one above another on the hillside, their windows all looking out over the river, and a citadel at the top where people still live. With Gjirokastër it is a World Heritage Site.\n\nThe last mountains fall away to the coastal plain and the ruins of Apollonia, a Greek colony founded in the sixth century BC that grew into a famous city of learning; the young Octavian, the future emperor Augustus, was studying there when he heard of Julius Caesar's death. Then the sea, and Vlorë on its wide bay.\n\n*Navigation:* fly west from Korçë over the hills, passing beside Mount Tomorr, and descend into the Osum valley to Berat. Continue west over the plain to Apollonia on its low hill, then south to the new airport north of Vlorë. Cruise 9,000 ft past Tomorr, then descend. Vlorë has a long paved runway near the coast.",
+        "uk": "**Розділ 7 — Місто тисячі вікон.** На захід від Корчі земля складається хребет за хребтом, аж поки самотньо не здіймається гора Томор — довга сіра вапнякова стіна понад 2400 м заввишки, священна гора, на яку щосерпня підіймаються прочани. Під її західними схилами, в долині Осуму, лежить Берат — «місто тисячі вікон»: білі османські будинки громадяться один над одним на схилі, всі їхні вікна дивляться на ріку, а нагорі цитадель, у якій досі живуть люди. Разом із Гірокастрою це об'єкт Світової спадщини.\n\nОстанні гори відступають до прибережної рівнини й руїн Аполлонії — грецької колонії, заснованої в VI столітті до н. е., що виросла в славетне місто науки; юний Октавіан, майбутній імператор Август, навчався там, коли почув про загибель Юлія Цезаря. А далі море і Вльора над широкою затокою.\n\n*Навігація:* летіть на захід від Корчі над пагорбами, проходячи збоку від гори Томор, і знижуйтеся в долину Осуму до Берата. Далі на захід над рівниною до Аполлонії на невисокому пагорбі, потім на південь до нового аеропорту на північ від Вльори. Повз Томор 9000 футів, далі знижуйтеся. У Вльорі довга бетонна смуга поблизу узбережжя."
+      }
+    },
+    {
+      "from": "XLA0003",
+      "to": "LATI",
+      "via": [
+        {
+          "name": { "en": "Karavasta Lagoon", "uk": "Лагуна Караваста" },
+          "lat": 40.9242,
+          "lon": 19.4931,
+          "q": "Q1231952"
+        },
+        {
+          "name": { "en": "Durrës Amphitheatre", "uk": "Амфітеатр у Дурресі" },
+          "lat": 41.3125,
+          "lon": 19.4458
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 8 — Pelicans and gladiators.** The Albanian coast north of Vlorë is low and wild: sand spits, pine woods and the great lagoon of Karavasta, protected as a national park, where Dalmatian pelicans, the largest of all pelicans, nest on the islands. Iryna keeps well above them, and Danylo, with the long lens, counts eleven before the lagoon slides away behind the wing.\n\nFurther north lies Durrës, the old Epidamnos and Roman Dyrrachium, the start of the Via Egnatia that led across the Balkans to Constantinople. In the middle of the modern town, half hidden among houses, lies a Roman amphitheatre, among the largest in the Balkans, rediscovered only in the 1960s. Then inland to Tirana, the capital, and its airport named after Mother Teresa — Danylo's fact from Skopje, checked.\n\n*Navigation:* fly north from Vlorë along the coast to the Karavasta lagoon, staying at least 1,500 ft above the bird colonies, then follow the coast north to Durrës and find the amphitheatre near the harbour. Turn north-east inland to Tirana International. Cruise 2,500 ft along the coast. Tirana is a busy controlled airport: contact approach early and expect to hold at a reporting point.",
+        "uk": "**Розділ 8 — Пелікани й гладіатори.** Албанське узбережжя на північ від Вльори низьке й дике: піщані коси, соснові ліси й велика лагуна Караваста, що охороняється як національний парк і де на острівцях гніздяться кучеряві пелікани — найбільші з усіх пеліканів. Ірина тримається високо над ними, а Данило з довгофокусним об'єктивом нараховує одинадцять, перш ніж лагуна зникає за крилом.\n\nДалі на північ лежить Дуррес — давній Епідамн і римський Діррахій, початок Егнатієвої дороги, що вела через Балкани до Константинополя. Посеред сучасного міста, наполовину схований між будинками, лежить римський амфітеатр — один із найбільших на Балканах, наново відкритий лише в 1960-х. Тоді вглиб суходолу до Тирани, столиці, та її аеропорту імені Матері Терези — Данилів факт зі Скоп'є перевірено.\n\n*Навігація:* летіть на північ від Вльори вздовж узбережжя до лагуни Караваста, тримаючись щонайменше 1500 футів над пташиними колоніями, далі берегом на північ до Дурреса й знайдіть амфітеатр біля гавані. Поверніть на північний схід углиб суходолу до міжнародного аеропорту Тирани. Уздовж узбережжя 2500 футів. Тирана — жвавий контрольований аеропорт: виходьте на зв'язок із підходом заздалегідь і будьте готові до очікування над пунктом обов'язкового донесення."
+      }
+    },
+    {
+      "from": "LATI",
+      "to": "LAKU",
+      "via": [
+        {
+          "name": { "en": "Mount Dajti", "uk": "Гора Дайті" },
+          "lat": 41.3658,
+          "lon": 19.9256,
+          "q": "Q1968784"
+        },
+        {
+          "name": { "en": "Lurë National Park", "uk": "Національний парк Люра" },
+          "lat": 41.7833,
+          "lon": 20.1833,
+          "q": "Q1521938"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 9 — The lakes in the forest.** Mount Dajti stands right above Tirana, and on clear days the people of the capital ride a long cable car up to its forested shoulder to look back over the city and the plain to the sea. For Iryna it is the gate to the mountains of the north, the least known part of her book.\n\nBeyond Dajti the land rises into a tangle of ridges and deep valleys with few roads. In the middle of it lies Lurë, a national park of beech and pine forest with a chain of small glacial lakes high on the mountain, the \"Lake of Flowers\" among them, so remote that Iryna reached it on foot fifteen years ago after a two-day walk. Today it takes twenty minutes, and she is not sure whether to be happy about that. Then north-east to Kukës, a town on a peninsula in the reservoir of the Drin, with the mountains of three countries around it.\n\n*Navigation:* depart Tirana to the east, pass beside Mount Dajti, then fly north-east over the mountains to Lurë and its lakes. Continue north-east down to the Drin valley and Kukës. Cruise 8,500 ft; this is remote, high country with few places to land, so carry fuel reserves. Kukës has a long paved runway in a valley surrounded by mountains.",
+        "uk": "**Розділ 9 — Озера в лісі.** Гора Дайті стоїть просто над Тираною, і ясними днями мешканці столиці підіймаються довгою канатною дорогою на її лісисте плече, щоб озирнутися на місто, рівнину й море. Для Ірини це брама до гір півночі — найменш відомої частини її книжки.\n\nЗа Дайті земля здіймається плутаниною хребтів і глибоких долин майже без доріг. Посеред неї лежить Люра — національний парк букових і соснових лісів із низкою невеликих льодовикових озер високо на горі, серед них «Озеро квітів». Воно таке віддалене, що п'ятнадцять років тому Ірина дісталася до нього пішки після дводенного переходу. Сьогодні на це йде двадцять хвилин, і вона не певна, чи цьому радіти. Далі на північний схід до Кукеса — міста на півострові у водосховищі Дрину, з горами трьох країн довкола.\n\n*Навігація:* після вильоту з Тирани на схід пройдіть збоку від гори Дайті, далі летіть на північний схід над горами до Люри та її озер. Продовжуйте на північний схід униз до долини Дрину й Кукеса. Крейсерська висота 8500 футів; це віддалений високогірний край із малою кількістю місць для посадки, тож майте запас пального. У Кукесі довга бетонна смуга в долині, оточеній горами."
+      }
+    },
+    {
+      "from": "LAKU",
+      "to": "XLY000T",
+      "via": [
+        {
+          "name": { "en": "Mes Bridge", "uk": "Міст Месі" },
+          "lat": 42.1145,
+          "lon": 19.575,
+          "q": "Q856285"
+        },
+        {
+          "name": { "en": "Rozafa Fortress", "uk": "Фортеця Розафа" },
+          "lat": 42.0463,
+          "lon": 19.493,
+          "q": "Q60491"
+        },
+        {
+          "name": { "en": "Lake Skadar", "uk": "Скадарське озеро" },
+          "lat": 42.1814,
+          "lon": 19.309,
+          "q": "Q203811"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 10 — The walled-in bride.** The last leg follows the Drin west through the mountains towards Shkodër. Near the city the long Ottoman bridge of Mes, built of stone in the eighteenth century, arches across the Kir river on thirteen spans. On a rocky hill above the meeting of three rivers stands the fortress of Rozafa, and its legend is one Danylo writes down in full: three brothers building the walls found that everything they built by day fell down by night, until the youngest brother's wife agreed to be walled into the stones, asking only that they leave an opening so she could feed her baby son.\n\nThen Lake Skadar, the largest lake in the Balkans, shared by Albania and Montenegro, with reed beds, water lilies, fishing villages and island monasteries. They cross it to land near Podgorica, and on the ground Iryna asks her son whether he was bored. \"Only on the first morning,\" says Danylo, and hands her the notebook: forty pages of landmarks, all found.\n\n*Navigation:* from Kukës fly west along the Drin valley and its reservoirs, over the mountains towards Shkodër. Find the Mes Bridge north-east of the city and the Rozafa fortress on its hill to the south-west, then cross Lake Skadar north-west into Montenegro and fly to Ćemovsko Polje, south-east of Podgorica. Cruise 6,500 ft over the mountains, 2,000 ft over the lake. Stay outside Podgorica airport's controlled airspace. Ćemovsko Polje has a grass runway.",
+        "uk": "**Розділ 10 — Замурована наречена.** Останній етап іде Дрином на захід крізь гори до Шкодера. Біля міста довгий османський міст Месі, збудований із каменю у XVIII столітті, перекидається через річку Кір тринадцятьма прогонами. На скелястому пагорбі над злиттям трьох річок стоїть фортеця Розафа, і її легенду Данило записує повністю: троє братів будували мури, але все, що вони зводили вдень, уночі розвалювалося, — аж поки дружина наймолодшого брата не погодилася, щоб її замурували в камінь, попросивши тільки залишити отвір, аби вона могла годувати свого малого сина.\n\nДалі Скадарське озеро — найбільше на Балканах, спільне для Албанії та Чорногорії, з очеретами, лататтям, рибальськими селами й острівними монастирями. Вони перетинають його й сідають біля Подгориці, і на землі Ірина питає сина, чи йому було нудно. «Тільки першого ранку», — каже Данило й простягає їй записник: сорок сторінок орієнтирів, і всі знайдені.\n\n*Навігація:* з Кукеса летіть на захід долиною Дрину та його водосховищами, над горами до Шкодера. Знайдіть міст Месі на північний схід від міста й фортецю Розафа на пагорбі на південному заході, тоді перетніть Скадарське озеро на північний захід до Чорногорії й летіть до Чемовського Поля, на південний схід від Подгориці. Над горами 6500 футів, над озером 2000 футів. Тримайтеся поза контрольованим простором аеропорту Подгориці. У Чемовському Полі ґрунтова смуга."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Our_Lady_of_the_Rocks",
+    "https://en.wikipedia.org/wiki/Biogradska_Gora_National_Park",
+    "https://en.wikipedia.org/wiki/Lake_Prespa",
+    "https://en.wikipedia.org/wiki/Berat",
+    "https://en.wikipedia.org/wiki/Apollonia_(Illyria)",
+    "https://en.wikipedia.org/wiki/Durr%C3%ABs_Amphitheatre",
+    "https://en.wikipedia.org/wiki/Mesi_Bridge"
+  ]
+}

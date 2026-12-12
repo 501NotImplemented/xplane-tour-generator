@@ -1,0 +1,208 @@
+{
+  "id": "world-vfr-channel-islands",
+  "countries": ["FR", "GG", "JE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Channel Islands, Normandy and Brittany: The Seabird Count",
+    "uk": "Нормандські острови, Нормандія й Бретань: Перепис морських птахів"
+  },
+  "summary": {
+    "en": "An ornithologist from Caen and her student fly the spring seabird survey along the Channel coast: gannet rocks off Alderney, the car-free islands of Sark and Bréhat, the bird sanctuary of the Sept-Îles and the wild headlands of Finistère. Ten legs from Normandy over the Channel Islands to the far west of Brittany and back to Mont-Saint-Michel.",
+    "uk": "Орнітологиня з Кана та її студент облітають узбережжя Ла-Маншу з весняним переписом морських птахів: скелі з олушами біля Олдерні, острови без автомобілів Сарк і Бреа, пташиний заповідник Сет-Іль і дикі миси Фіністеру. Десять етапів від Нормандії над Нормандськими островами до крайнього заходу Бретані й назад до Мон-Сен-Мішель."
+  },
+  "story": {
+    "en": "Every spring, when the gannets are back on their rocks and the puffins come in from the open Atlantic, someone has to count them. On this stretch of coast that someone is Dr Anne Le Gall, a seabird ecologist at a research station in Caen, and her count is done from the air. Photographs from a light aircraft, taken at the right height and the right angle, let her team count tens of thousands of birds on a rock without setting foot on it and without disturbing a single nest.\n\nThis year Anne has a new assistant: Tom Renouf, a master's student who grew up on Jersey and has never seen his own island from above. He sits in the right seat with a camera on a strap, a notebook on his knee and a strict order never to say \"look, a seagull\".\n\nThe survey follows the old route Anne has flown for years. From the airfield at Falaise it runs past the castles of William the Conqueror's Normandy to the tip of the Cotentin, then out over the tide races to the Channel Islands — Alderney with its gannet stacks, Guernsey, tiny Sark and Jersey. From Jersey it crosses to Brittany: the pink granite coast and the Sept-Îles, the island of Ouessant at the edge of the Atlantic, the Pointe du Raz, the standing stones of Carnac, and back north by the medieval towns of the interior to the bay of Mont-Saint-Michel.\n\nThe rules of the survey are simple: fly high enough not to scare the birds, keep the photographs sharp, and be home before the sea fog. Each leg is one count in Anne's spring report. Fly them in order and help her finish it.",
+    "uk": "Щовесни, коли олуші повертаються на свої скелі, а тупики прилітають з відкритої Атлантики, хтось мусить їх порахувати. На цьому відтинку узбережжя цей хтось — докторка Анна Ле Галль, дослідниця морських птахів зі станції в Кані, і рахує вона з повітря. Фотографії з легкого літака, зроблені з правильної висоти й під правильним кутом, дають її команді порахувати десятки тисяч птахів на скелі, не ступивши на неї й не потурбувавши жодного гнізда.\n\nЦього року в Анни новий помічник — Том Ренуф, магістрант, що виріс на Джерсі й ніколи не бачив свого острова згори. Він сидить у правому кріслі з фотоапаратом на ремені, записником на коліні й суворим наказом ніколи не казати «дивіться, чайка».\n\nПерепис іде старим маршрутом, яким Анна літає вже багато років. Від аеродрому у Фалезі він веде повз замки Нормандії Вільгельма Завойовника до краю Котантену, тоді над припливними течіями до Нормандських островів — Олдерні з його скелями олуш, Гернсі, крихітного Сарку й Джерсі. Із Джерсі — через протоку до Бретані: узбережжя рожевого граніту й Сет-Іль, острів Уессан на краю Атлантики, мис Пуент-дю-Ра, менгіри Карнака — і назад на північ повз середньовічні містечка глибинки до затоки Мон-Сен-Мішель.\n\nПравила перепису прості: летіти досить високо, щоб не налякати птахів, тримати знімки різкими й повернутися додому до морського туману. Кожен етап — один підрахунок у весняному звіті Анни. Пролетіть їх по черзі й допоможіть їй його завершити."
+  },
+  "legs": [
+    {
+      "from": "LFAS",
+      "to": "LFOM",
+      "via": [
+        {
+          "name": { "en": "Caen Castle", "uk": "Канський замок" },
+          "lat": 49.1864,
+          "lon": -0.3628,
+          "q": "Q2968752"
+        },
+        {
+          "name": { "en": "Bayeux Cathedral", "uk": "Собор у Байє" },
+          "lat": 49.2747,
+          "lon": -0.7003
+        }
+      ],
+      "briefing": {
+        "en": "**Count 1 — The Conqueror's country.** The survey begins inland, with no birds at all. Falaise is where William the Conqueror was born, around 1028, in the castle on the rock above the town. Anne always starts here, because it is where she keeps the aircraft, and she always flies the same way out: north to Caen, where William built the great castle in the middle of the city, then west to Bayeux, whose cathedral once housed the famous tapestry of his conquest of England. Tom tests the camera on the cathedral towers. \"Sharp,\" Anne says. \"Now do that with a bird moving at fifty kilometres an hour.\"\n\n*Navigation:* north from Falaise over the farmland to Caen; stay clear of the Caen-Carpiquet control zone or ask for a crossing, and circle the castle at 2,000 ft. Then west to Bayeux and on across the Cotentin marshes to Lessay. Cruise 2,000 ft over the countryside, 2,500 ft over the towns. Lessay has a long grass runway on the moors near the west coast.",
+        "uk": "**Підрахунок 1 — Край Завойовника.** Перепис починається вглибині суходолу, і птахів тут немає зовсім. У Фалезі, у замку на скелі над містом, близько 1028 року народився Вільгельм Завойовник. Анна завжди починає звідси, бо тут стоїть її літак, і завжди вилітає однаково: на північ до Кана, де Вільгельм звів великий замок посеред міста, далі на захід до Байє, у чиєму соборі колись зберігався славетний гобелен про його завоювання Англії. Том пробує фотоапарат на вежах собору. «Різко, — каже Анна. — А тепер так само з птахом, що летить п'ятдесят кілометрів на годину».\n\n*Навігація:* із Фалеза на північ над полями до Кана; оминайте контрольовану зону Кан-Карпіке або запросіть перетин і зробіть коло над замком на 2000 футах. Далі на захід до Байє й через болота Котантену до Лессе. Над селами — 2000 футів, над містами — 2500. У Лессе довга трав'яна смуга серед пустищ біля західного узбережжя."
+      }
+    },
+    {
+      "from": "LFOM",
+      "to": "EGJA",
+      "via": [
+        {
+          "name": { "en": "Cap de la Hague", "uk": "Мис Ла-Аг" },
+          "lat": 49.7253,
+          "lon": -1.94
+        }
+      ],
+      "briefing": {
+        "en": "**Count 2 — The gannet stacks.** The real work starts. North along the west coast of the Cotentin to the Cap de la Hague, where the cliffs of the Nez de Jobourg are among the highest in Normandy and the lighthouse of Goury stands in the tide race. Across the Alderney Race, one of the strongest tidal currents in Europe, lies Alderney. Off its western end rise two white rocks, Les Étacs and Ortac, home to thousands of pairs of northern gannets; seen from above they look snow-covered. Anne flies two careful lines along them, high and steady, while Tom shoots frame after frame.\n\n*Navigation:* north along the coast from Lessay to the Cap de la Hague, then west across the Alderney Race — about 8 NM of open water, so cruise at least 3,000 ft and carry life jackets. Photograph the gannet rocks from no lower than 2,000 ft to avoid disturbing the birds. Alderney's paved runway is short, about 880 m, on the plateau of the island; expect crosswind and sudden sea fog.",
+        "uk": "**Підрахунок 2 — Скелі олуш.** Починається справжня робота. На північ уздовж західного узбережжя Котантену до мису Ла-Аг, де кручі Не-де-Жобур — одні з найвищих у Нормандії, а маяк Гурі стоїть просто серед припливної течії. За протокою Олдерні-Рейс, однією з найсильніших припливних течій Європи, лежить Олдерні. Біля його західного краю з моря здіймаються дві білі скелі, Ле-Ета й Ортак, де гніздяться тисячі пар північних олуш; згори скелі здаються вкритими снігом. Анна обережно проходить уздовж них двома лініями, високо й рівно, а Том знімає кадр за кадром.\n\n*Навігація:* з Лессе на північ уздовж узбережжя до мису Ла-Аг, далі на захід через протоку — близько 8 миль відкритої води, тож летіть щонайменше на 3000 футах і майте рятувальні жилети. Знімайте скелі олуш не нижче 2000 футів, щоб не турбувати птахів. Бетонна смуга Олдерні коротка, близько 880 м, на плато острова; чекайте бокового вітру й раптового морського туману."
+      }
+    },
+    {
+      "from": "EGJA",
+      "to": "EGJJ",
+      "via": [
+        {
+          "name": {
+            "en": "Castle Cornet, St Peter Port (Guernsey)",
+            "uk": "Замок Корнет, Сент-Пітер-Порт (Гернсі)"
+          },
+          "lat": 49.4523,
+          "lon": -2.5281
+        },
+        {
+          "name": { "en": "Sark", "uk": "Острів Сарк" },
+          "lat": 49.43,
+          "lon": -2.36
+        }
+      ],
+      "briefing": {
+        "en": "**Count 3 — Islands of writers and stars.** South along the chain of islands. Guernsey's harbour town, St Peter Port, climbs the hill above Castle Cornet; Victor Hugo lived here for fifteen years in exile, at Hauteville House, and finished *Les Misérables* in the town. Tom points out the house, which he visited on a school trip. Then Sark, a tiny plateau island with cliffs all round, where cars are not allowed and tractors and horse carts do the work; in 2011 it became the world's first dark-sky island. Anne counts the shags on the rocks below the cliffs, and then Jersey appears to the south-east — Tom's island.\n\n*Navigation:* south from Alderney over open water to Guernsey — about 20 NM, cruise 3,000 ft — passing east of the island over St Peter Port and Castle Cornet, then east to Sark. Stay in contact with Channel Islands control throughout; the islands share busy airspace. South-east to Jersey and its airport on the plateau in the west of the island. Long paved runway; watch for sea fog rolling up from the south coast.",
+        "uk": "**Підрахунок 3 — Острови письменників і зірок.** На південь уздовж ланцюжка островів. Портове місто Гернсі, Сент-Пітер-Порт, здіймається схилом над замком Корнет; тут, у Готвіль-гаузі, п'ятнадцять років жив у вигнанні Віктор Гюго — і тут дописав «Знедолених». Том показує будинок, де був зі шкільною екскурсією. Далі Сарк — крихітний острів-плато, оточений кручами, де заборонені автомобілі, а всю роботу роблять трактори й кінні вози; 2011 року він першим у світі отримав статус острова темного неба. Анна рахує бакланів на скелях під кручами, а тоді на південному сході з'являється Джерсі — Томів острів.\n\n*Навігація:* з Олдерні на південь над відкритою водою до Гернсі — близько 20 миль, крейсерська висота 3000 футів, — пройдіть східніше острова над Сент-Пітер-Портом і замком Корнет, далі на схід до Сарку. Увесь час тримайте зв'язок із диспетчерами Нормандських островів — повітряний простір спільний і жвавий. На південний схід до Джерсі й аеропорту на плато в західній частині острова. Довга бетонна смуга; стежте за морським туманом, що наповзає з південного берега."
+      }
+    },
+    {
+      "from": "EGJJ",
+      "to": "LFRO",
+      "via": [
+        {
+          "name": { "en": "Île de Bréhat", "uk": "Острів Бреа" },
+          "lat": 48.846,
+          "lon": -3.003
+        },
+        {
+          "name": { "en": "Sept-Îles bird reserve", "uk": "Пташиний заповідник Сет-Іль" },
+          "lat": 48.88,
+          "lon": -3.47
+        }
+      ],
+      "briefing": {
+        "en": "**Count 4 — The seven islands.** The longest sea crossing of the survey, from Jersey south-west to the coast of Brittany. Bréhat, a flowery little island without cars, marks the landfall. Then along the Côte de Granit Rose, where the rocks of Ploumanac'h glow pink in the evening, to the Sept-Îles. This archipelago has been a bird sanctuary since 1912, created to protect its puffins, and on the island of Rouzic lives the only gannet colony in France. For Anne this is the most important count of the year; she flies it twice, from two sides, while Tom changes memory cards with shaking hands.\n\n*Navigation:* south-west from Jersey over open water — about 35 NM before the Breton coast — so climb to at least 4,500 ft and carry life jackets. Make landfall over Bréhat, then follow the coast west past Perros-Guirec to the Sept-Îles; overfly the reserve high, at 3,000 ft or more, so the birds are not disturbed. Then south to Lannion; long paved runway close to the town.",
+        "uk": "**Підрахунок 4 — Сім островів.** Найдовший морський перетин перепису — із Джерсі на південний захід до узбережжя Бретані. Бреа, квітучий острівець без автомобілів, позначає вихід до берега. Далі вздовж Узбережжя рожевого граніту, де скелі Плуманака ввечері світяться рожевим, до Сет-Іль. Цей архіпелаг став пташиним заповідником ще 1912 року, щоб уберегти його тупиків, а на острові Рузік живе єдина у Франції колонія олуш. Для Анни це найважливіший підрахунок року: вона проходить його двічі, з двох боків, а Том тремтячими руками міняє картки пам'яті.\n\n*Навігація:* із Джерсі на південний захід над відкритою водою — близько 35 миль до бретонського берега, — тож наберіть щонайменше 4500 футів і майте рятувальні жилети. Виходьте до берега над Бреа, далі на захід уздовж узбережжя повз Перрос-Гірек до Сет-Іль; над заповідником летіть високо, на 3000 футах і вище, щоб не турбувати птахів. Потім на південь до Ланьйона; довга бетонна смуга поруч із містом."
+      }
+    },
+    {
+      "from": "LFRO",
+      "to": "LFEC",
+      "via": [
+        {
+          "name": { "en": "Saint-Pol-de-Léon Cathedral", "uk": "Собор Сен-Поль-де-Леона" },
+          "lat": 48.685,
+          "lon": -3.9864,
+          "q": "Q739028"
+        },
+        {
+          "name": { "en": "Île Vierge lighthouse", "uk": "Маяк Іль-В'єрж" },
+          "lat": 48.639,
+          "lon": -4.567
+        }
+      ],
+      "briefing": {
+        "en": "**Count 5 — The edge of the Atlantic.** West along the north coast of Finistère, the \"end of the earth\". Past the twin spires of Saint-Pol-de-Léon, among fields of artichokes and cauliflowers, to the Île Vierge lighthouse, the tallest stone lighthouse in Europe at more than 80 m. Beyond it the coast breaks into reefs and the sea turns dark blue: this is the Atlantic. Ouessant lies at the very western tip of France, where ships turn into the Channel, and its lighthouses guard one of the busiest sea lanes in the world. Anne counts storm petrels and choughs on the cliffs here, and spends the night in a guesthouse that smells of the sea.\n\n*Navigation:* west from Lannion along the coast past Morlaix bay and Saint-Pol-de-Léon, staying clear of the naval air stations of Landivisiau and Brest. From the Île Vierge follow the coast south-west to the Pointe de Corsen, then cross about 10 NM of open water to Ouessant at 3,000 ft. Ouessant's runway is short, about 830 m, on a windswept island: expect strong crosswinds.",
+        "uk": "**Підрахунок 5 — Край Атлантики.** На захід уздовж північного узбережжя Фіністеру, «краю землі». Повз дві вежі собору Сен-Поль-де-Леона серед полів артишоків і цвітної капусти до маяка Іль-В'єрж — найвищого кам'яного маяка Європи, понад 80 м заввишки. За ним берег розсипається рифами, а море темніє до синього: це вже Атлантика. Уессан лежить на самому західному краю Франції, де кораблі завертають у Ла-Манш, і його маяки стережуть один із найжвавіших морських шляхів світу. Тут Анна рахує буревісників і червонодзьобих галок на кручах, а ночує в гостьовому домі, що пахне морем.\n\n*Навігація:* з Ланьйона на захід уздовж узбережжя повз затоку Морле й Сен-Поль-де-Леон, оминаючи морські авіабази Ландівізіо й Бреста. Від Іль-В'єрж ідіть уздовж берега на південний захід до мису Корсен, далі близько 10 миль відкритої води до Уессана на 3000 футах. Смуга Уессана коротка, близько 830 м, на продутому вітрами острові: чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "LFEC",
+      "to": "LFRQ",
+      "via": [
+        {
+          "name": { "en": "Pointe du Raz", "uk": "Мис Пуент-дю-Ра" },
+          "lat": 48.0397,
+          "lon": -4.7397
+        }
+      ],
+      "briefing": {
+        "en": "**Count 6 — The race of Sein.** South over the Iroise Sea, past the long arm of the Crozon peninsula, to the Pointe du Raz, the rocky headland where Brittany ends in a ridge of granite pointing at the low island of Sein. Between them runs the Raz de Sein, a tide race feared by sailors for centuries. Gannets from the Sept-Îles fish here, and Anne wants to know how many. Tom counts dots on the screen until his eyes water; Anne turns inland over the Bay of Audierne to Quimper, the old capital of Cornouaille, with its cathedral and its painted faience.\n\n*Navigation:* south-east from Ouessant over about 25 NM of open sea, past the Pointe Saint-Mathieu and across the mouth of the Brest roads (naval restricted areas — keep well clear) and the Crozon peninsula, to the Pointe du Raz. Cruise 3,500 ft over water. Then east along the Bay of Audierne to Quimper. Quimper–Pluguffan has a long paved runway south-west of the city.",
+        "uk": "**Підрахунок 6 — Течія Сена.** На південь над морем Іруаз, повз довгу руку півострова Крозон, до Пуент-дю-Ра — скелястого мису, де Бретань закінчується гранітним гребенем, націленим на низенький острів Сен. Між ними тече Ра-де-Сен, припливна течія, якої моряки боялися століттями. Тут рибалять олуші із Сет-Іль, і Анна хоче знати, скільки їх. Том рахує цятки на екрані, поки не сльозяться очі; Анна повертає вглиб суходолу над затокою Одьєрн до Кемпера — старої столиці Корнуая з її собором і розписаною фаянсовою керамікою.\n\n*Навігація:* з Уессана на південний схід над приблизно 25 милями відкритого моря, повз мис Сен-Матьє й через гирло Брестського рейду (зони обмежень флоту — тримайтеся якомога далі) та півострів Крозон до Пуент-дю-Ра. Над водою — 3500 футів. Далі на схід уздовж затоки Одьєрн до Кемпера. Кемпер-Плюгюффан має довгу бетонну смугу на південний захід від міста."
+      }
+    },
+    {
+      "from": "LFRQ",
+      "to": "LFER",
+      "via": [
+        {
+          "name": { "en": "Carnac stones", "uk": "Менгіри Карнака" },
+          "lat": 47.595,
+          "lon": -3.08
+        },
+        {
+          "name": {
+            "en": "Gulf of Morbihan, Île aux Moines",
+            "uk": "Затока Морбіан, острів Іль-о-Муан"
+          },
+          "lat": 47.597,
+          "lon": -2.846
+        }
+      ],
+      "briefing": {
+        "en": "**Count 7 — Stones and a little sea.** A day off from the cliffs: Anne's report also covers the waders and terns of the south coast. On the way Tom gets the view he has wanted since childhood — the alignments of Carnac, more than three thousand standing stones set out in long rows on the heath in the Neolithic, thousands of years ago, their purpose still a mystery. Then the Gulf of Morbihan, the \"little sea\" in Breton, a sheltered bay scattered with dozens of islands where thousands of ducks and geese spend the winter. Anne counts the terns on the islets, and they turn inland along the Vilaine to Redon.\n\n*Navigation:* south-east from Quimper past Lorient (naval air station Lann-Bihoué — ask for a crossing or pass to the north) to the coast at Carnac. Follow the coast east to the Gulf of Morbihan, staying clear of Vannes, then east-north-east over farmland to Redon. Cruise 2,500 ft. Redon has a short paved runway of about 840 m.",
+        "uk": "**Підрахунок 7 — Камені й мале море.** День без круч: Аннин звіт охоплює й куликів та крячків південного узбережжя. Дорогою Том нарешті бачить те, про що мріяв із дитинства, — алеї Карнака, понад три тисячі менгірів, вишикуваних довгими рядами на пустищі ще за доби неоліту, тисячі років тому, чиє призначення досі загадка. Далі затока Морбіан — «мале море» бретонською, захищена бухта, розсипана десятками островів, де зимують тисячі качок і гусей. Анна рахує крячків на острівцях, і вони повертають углиб суходолу вздовж Вілена до Редона.\n\n*Навігація:* із Кемпера на південний схід повз Лор'ян (морська авіабаза Ланн-Б'юе — запросіть перетин або обійдіть із півночі) до узбережжя біля Карнака. Уздовж берега на схід до затоки Морбіан, оминаючи Ванн, далі на схід-північний схід над полями до Редона. Крейсерська висота 2500 футів. У Редоні коротка бетонна смуга близько 840 м."
+      }
+    },
+    {
+      "from": "LFER",
+      "to": "LFEB",
+      "via": [
+        {
+          "name": { "en": "Josselin Castle", "uk": "Замок Жослен" },
+          "lat": 47.9524,
+          "lon": -2.5475,
+          "q": "Q1451798"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 8 — The inland way.** The weather on the north coast turns, and Anne takes the inland route home. North-west along the Nantes–Brest canal to Josselin, where the castle of the Rohan family rises straight out of the river Oust, its pointed towers reflected in the water. Then north over the forests of central Brittany to Dinan, a medieval walled town high above the Rance. Tom does the paperwork on his knee: files named, counts entered, the Sept-Îles numbers checked twice. \"Not bad for a beginner,\" Anne says, and Tom pretends not to be pleased.\n\n*Navigation:* north-west from Redon along the Oust valley and the canal to Josselin; circle the castle at 2,000 ft. Then north-north-east over the woods and farmland, keeping clear of the military area of Coëtquidan to the east and of Rennes' control zone, to Dinan. Cruise 2,500 ft. Dinan–Trélivan lies west of the town; paved runway of about 830 m.",
+        "uk": "**Підрахунок 8 — Дорога вглибині.** На північному узбережжі псується погода, і Анна повертається додому внутрішнім маршрутом. На північний захід уздовж каналу Нант — Брест до Жослена, де замок роду Роганів здіймається просто з річки Уст, а гострі вежі відбиваються у воді. Далі на північ над лісами центральної Бретані до Дінана — середньовічного міста в мурах високо над Рансом. Том на коліні впорядковує папери: файли підписані, цифри внесені, дані із Сет-Іль перевірені двічі. «Як на новачка, непогано», — каже Анна, і Том удає, що йому байдуже.\n\n*Навігація:* з Редона на північний захід долиною Уст і вздовж каналу до Жослена; зробіть коло над замком на 2000 футах. Далі на північ-північний схід над лісами й полями, оминаючи військовий полігон Коеткідан на сході й контрольовану зону Ренна, до Дінана. Крейсерська висота 2500 футів. Дінан-Треліван — на захід від міста; бетонна смуга близько 830 м."
+      }
+    },
+    {
+      "from": "LFEB",
+      "to": "LFRW",
+      "via": [
+        {
+          "name": { "en": "Saint-Malo walled city", "uk": "Сен-Мало, місто в мурах" },
+          "lat": 48.649,
+          "lon": -2.026
+        },
+        {
+          "name": { "en": "Mont-Saint-Michel Abbey", "uk": "Абатство Мон-Сен-Мішель" },
+          "lat": 48.6361,
+          "lon": -1.5114,
+          "q": "Q651388"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 9 — The bay of tides.** Down the Rance estuary to Saint-Malo, the granite city of corsairs inside its ramparts, and then east across the bay of Mont-Saint-Michel. The tides here are among the strongest in Europe: at low water the sea retreats for kilometres and the bay becomes a plain of sand and channels, and when it comes back it comes fast. In the middle stands the abbey on its rock island, one of the most visited places in France. The salt meadows around it are full of wintering and passing birds, and Anne's last count is the shelducks and oystercatchers on the sands. She lands at Avranches, on the hill overlooking the bay.\n\n*Navigation:* north from Dinan down the Rance to Saint-Malo, passing the Dinard airport zone, then east along the coast past Cancale and across the bay to Mont-Saint-Michel. Do not fly low over the abbey; keep 2,000 ft and stay over the bay. Then east to Avranches, a grass runway of about 880 m on the plateau south of the town.",
+        "uk": "**Підрахунок 9 — Затока припливів.** Униз естуарієм Рансу до Сен-Мало, гранітного міста корсарів за кріпосними мурами, а тоді на схід через затоку Мон-Сен-Мішель. Припливи тут одні з найсильніших у Європі: під час відпливу море відступає на кілометри, і затока перетворюється на рівнину піску й проток, а повертається вода швидко. Посередині на скелястому острові стоїть абатство — одне з найвідвідуваніших місць Франції. Солончакові луки довкола повні зимуючих і перелітних птахів, і останній Аннин підрахунок — галагази й кулики-сороки на пісках. Вона сідає в Авранші, на пагорбі над затокою.\n\n*Навігація:* з Дінана на північ униз Рансом до Сен-Мало, повз зону аеропорту Дінара, далі на схід уздовж узбережжя повз Канкаль і через затоку до Мон-Сен-Мішель. Не знижуйтеся над абатством: тримайте 2000 футів і летіть над затокою. Далі на схід до Авранша — трав'яна смуга близько 880 м на плато на південь від міста."
+      }
+    },
+    {
+      "from": "LFRW",
+      "to": "LFAS",
+      "via": [{ "airport": "LFOG", "action": "low-pass", "lat": 48.7497, "lon": -0.5947 }],
+      "briefing": {
+        "en": "**Count 10 — Home with the numbers.** The last leg has no birds to count, only the green hedgerow country of the Normandy bocage and the gorges of the Suisse Normande, where the river Orne cuts through the hills and climbers hang on the rocks. Anne makes a low pass at Flers, where she learned to fly, and then turns for Falaise, the castle on its rock catching the evening sun. Tom asks if he can come again next year. \"If you learn to tell a shag from a cormorant,\" Anne says, which from her is an invitation.\n\n*Navigation:* east from Avranches over the bocage, past Mortain, to Flers and a low pass along its runway. Then north-east over the hills of the Suisse Normande to Falaise. Cruise 2,500 ft; the hills are low but the valleys can hold mist in the morning. Falaise–Mont d'Eraines is a grass runway of about 850 m on the plateau north-east of the town.",
+        "uk": "**Підрахунок 10 — Додому з цифрами.** На останньому етапі рахувати птахів не треба — лише зелений край живоплотів нормандського бокажу й ущелини Нормандської Швейцарії, де Орн прорізає пагорби, а скелелази висять на скелях. Анна проходить на малій висоті над Флером, де вчилася літати, а тоді бере курс на Фалез, де замок на скелі ловить вечірнє сонце. Том питає, чи можна полетіти й наступного року. «Якщо навчишся відрізняти довгохвостого баклана від великого», — каже Анна, що в її вустах означає запрошення.\n\n*Навігація:* з Авранша на схід над бокажем, повз Мортен, до Флера й прольоту над його смугою. Далі на північний схід над пагорбами Нормандської Швейцарії до Фалеза. Крейсерська висота 2500 футів; пагорби невисокі, але вранці в долинах може стояти туман. Фалез-Мон-д'Ерен — трав'яна смуга близько 850 м на плато на північний схід від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://espace-sciences.org/sciences-ouest/302/actualite/elle-protege-les-oiseaux-depuis-un-siecle",
+    "https://inpn.mnhn.fr/docs/cahab/fiches/Fou-de-bassan.pdf"
+  ]
+}

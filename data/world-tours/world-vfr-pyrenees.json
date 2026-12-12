@@ -1,0 +1,228 @@
+{
+  "id": "world-vfr-pyrenees",
+  "countries": ["ES", "FR"],
+  "coversWithoutStop": ["AD"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Pyrenees: Following the Bone-Breaker",
+    "uk": "Піренеї: Слідом за ягнятником"
+  },
+  "summary": {
+    "en": "A young bearded vulture fitted with a satellite tag leaves the Basque hills and wanders the whole length of the Pyrenees, and a wildlife film crew follows it by air. Eleven legs zigzagging between Spain and France, over Andorra, from the Bay of Biscay to the Mediterranean.",
+    "uk": "Молодий ягнятник із супутниковим передавачем залишає баскські пагорби й мандрує вздовж усіх Піренеїв, а знімальна група фільму про дику природу летить за ним. Одинадцять етапів зиґзаґом між Іспанією та Францією, над Андоррою, від Біскайської затоки до Середземного моря."
+  },
+  "story": {
+    "en": "The bearded vulture is the bird that eats bones. It carries them high into the air and drops them onto the rocks to break them, then swallows the pieces whole; the Spanish call it *quebrantahuesos*, the bone-breaker. With wings nearly three metres across, a rust-orange breast and a black \"beard\" under its beak, it is the most striking bird of the European mountains, and the Pyrenees are its last great stronghold in Europe.\n\nÉlodie Marty has been trying to film one properly for six years. A documentary director from Toulouse, she has hours of footage of distant dots against the sky and not one sequence she is proud of. This spring her luck changes. Biologists in Navarre have fitted a satellite tag to a young bearded vulture they call Txuri, and young bearded vultures are wanderers: before they settle, they roam hundreds of kilometres across the mountains. Txuri's track appears every evening on a laptop screen, and every morning it is somewhere new.\n\nÉlodie hires Iñaki, a pilot from San Sebastián who grew up with the mountains in his windscreen, and his old high-wing aircraft with a camera port in the door. Their plan is simple and slightly mad: follow the bird wherever it goes, from the Atlantic to the Mediterranean, and film the Pyrenees as Txuri sees them.\n\nThe bird does not care about borders, so neither can they. The track zigzags from the Basque coast to Navarre, over the passes into Béarn, back to the canyons of Aragon, past the great cirques and the highest summits, over the little country of Andorra, through the Cathar hills and down to the sea at Cap de Creus.\n\nEach leg is a scene of the film. Fly them in order, keep the camera door shut in the passes, and find Txuri at the end of the mountains.",
+    "uk": "Ягнятник — птах, що їсть кістки. Він підносить їх високо в повітря й кидає на скелі, щоб розбити, а тоді ковтає уламки цілими; іспанці називають його *quebrantahuesos* — «кістколам». Із крилами майже три метри завширшки, іржаво-помаранчевими грудьми й чорною «борідкою» під дзьобом, це найефектніший птах європейських гір, а Піренеї — його остання велика твердиня в Європі.\n\nЕлоді Марті шість років намагається зняти його як слід. Режисерка документального кіно з Тулузи, вона має години кадрів із далекими цятками на тлі неба — і жодного епізоду, яким би пишалася. Цієї весни їй усміхається удача. Біологи в Наваррі вдягли супутниковий передавач на молодого ягнятника, якого звуть Чурі, а молоді ягнятники — мандрівники: перш ніж осісти, вони блукають сотні кілометрів горами. Трек Чурі щовечора з'являється на екрані ноутбука, і щоранку птах уже деінде.\n\nЕлоді наймає Іньякі — пілота із Сан-Себастьяна, що виріс із горами в лобовому склі, — і його старий високоплан з оглядовим вікном для камери в дверях. Їхній план простий і трохи божевільний: летіти за птахом, куди б він не подався, від Атлантики до Середземномор'я, і зняти Піренеї такими, якими їх бачить Чурі.\n\nПтахові байдуже до кордонів, тож і їм теж. Трек петляє від баскського узбережжя до Наварри, через перевали до Беарну, назад до каньйонів Арагону, повз великі цирки й найвищі вершини, над маленькою Андоррою, крізь катарські пагорби й униз до моря біля мису Креус.\n\nКожен етап — сцена фільму. Пролетіть їх по черзі, тримайте двері з камерою зачиненими на перевалах і знайдіть Чурі там, де закінчуються гори."
+  },
+  "legs": [
+    {
+      "from": "LESO",
+      "to": "XLE001X",
+      "via": [
+        {
+          "name": { "en": "Pamplona Cathedral", "uk": "Кафедральний собор Памплони" },
+          "lat": 42.8197,
+          "lon": -1.6411,
+          "q": "Q389210"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The first dot on the map.** The film opens with the sea: Iñaki takes off from San Sebastián over the shell-shaped bay of La Concha and the green hill of Urgull, and Élodie shoots the Atlantic surf breaking white on the Basque coast. Then they turn their backs on the ocean. Last night Txuri's tag showed him on a cliff above the gorges of Navarre, near the little town of Lumbier.\n\nThe way south crosses the green Basque hills to Pamplona, the old capital of the Kingdom of Navarre, famous for the July festival of San Fermín. Its Gothic cathedral stands on the edge of the old town above the river Arga. Beyond the city the land turns dry and golden, and the long limestone ridges begin.\n\n*Navigation:* depart San Sebastián, keep clear of the coast's controlled airspace and fly south over the Basque hills (up to about 1,400 m; cruise 5,500 ft) to Pamplona. Pass the cathedral, staying clear of Pamplona airport's zone to the south, then head east-south-east to Lumbier. The Lumbier field has a short paved runway of about 550 m: plan a precise approach.",
+        "uk": "**Сцена 1 — Перша цятка на мапі.** Фільм відкривається морем: Іньякі злітає із Сан-Себастьяна над затокою Ла-Конча, схожою на мушлю, і зеленим пагорбом Урґуль, а Елоді знімає атлантичний прибій, що біліє на баскському узбережжі. Тоді вони повертаються до океану спиною. Минулого вечора передавач показав Чурі на скелі над ущелинами Наварри, біля містечка Лумб'єр.\n\nДорога на південь перетинає зелені баскські пагорби до Памплони — старої столиці Наваррського королівства, знаної липневим святом Сан-Фермін. Її готичний собор стоїть на краю старого міста над річкою Арга. За містом земля стає сухою й золотавою, і починаються довгі вапнякові хребти.\n\n*Навігація:* після вильоту із Сан-Себастьяна тримайтеся поза контрольованим простором узбережжя й летіть на південь над баскськими пагорбами (до 1400 м; крейсерська висота 5500 футів) до Памплони. Пройдіть повз собор, оминаючи зону аеропорту Памплони на півдні, далі на схід-південний схід до Лумб'єра. В аеродромі Лумб'єр коротка смуга з твердим покриттям близько 550 м: заходьте точно."
+      }
+    },
+    {
+      "from": "XLE001X",
+      "to": "LFCO",
+      "via": [
+        { "name": { "en": "Roncesvalles", "uk": "Ронсесвальєс" }, "lat": 43.0094, "lon": -1.3194 },
+        {
+          "name": { "en": "Pic d'Orhy", "uk": "Пік Орі" },
+          "lat": 42.9896,
+          "lon": -1.005,
+          "q": "Q2030404"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — Roland's pass.** By the time they land at Lumbier, Txuri has gone. The evening fix shows him across the border in Béarn. Iñaki laughs: \"Welcome to the film business.\"\n\nThe route north climbs to Roncesvalles, a monastery and hospice at the foot of the pass where, in 778, the rearguard of Charlemagne's army was ambushed in the mountains — the battle that became the *Song of Roland*. For a thousand years pilgrims to Santiago de Compostela have come down this pass from Saint-Jean-Pied-de-Port, and Élodie films a line of them, tiny figures with rucksacks on the green road. East of the pass rises the Pic d'Orhy, the first peak of the chain to reach above 2,000 m, and beyond it the beech forests of Iraty.\n\n*Navigation:* fly north from Lumbier to Roncesvalles, then east along the ridge, passing beside the Pic d'Orhy, and descend north-east over the valleys of Soule and Béarn to Oloron-Sainte-Marie. Cruise 7,500 ft over the ridges; watch for cloud on the French side, where Atlantic air often piles up. Oloron-Herrère has a grass runway.",
+        "uk": "**Сцена 2 — Перевал Роланда.** Поки вони сідають у Лумб'єрі, Чурі вже немає. Вечірня позначка показує його за кордоном, у Беарні. Іньякі сміється: «Ласкаво просимо в кінобізнес».\n\nМаршрут на північ підіймається до Ронсесвальєса — монастиря й притулку біля підніжжя перевалу, де 778 року в горах потрапив у засідку ар'єргард війська Карла Великого; ця битва стала «Піснею про Роланда». Тисячу років прочани до Сантьяго-де-Компостела спускаються цим перевалом із Сен-Жан-П'є-де-Пора, і Елоді знімає вервечку їх — крихітні постаті з наплічниками на зеленій дорозі. На схід від перевалу здіймається пік Орі — перша вершина хребта, що сягає понад 2000 м, а за нею букові ліси Ірати.\n\n*Навігація:* летіть на північ від Лумб'єра до Ронсесвальєса, далі на схід уздовж хребта, проходячи збоку від піку Орі, і знижуйтеся на північний схід над долинами Суль і Беарну до Олорон-Сент-Марі. Над хребтами 7500 футів; зважайте на хмари з французького боку, де часто накопичується атлантичне повітря. В Олорон-Еррер ґрунтова смуга."
+      }
+    },
+    {
+      "from": "LFCO",
+      "to": "LECI",
+      "via": [
+        {
+          "name": { "en": "Somport Pass", "uk": "Перевал Сомпорт" },
+          "lat": 42.7944,
+          "lon": -0.5272
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The Roman road.** Txuri has turned south again, straight up the valley of the Aspe, and Iñaki follows him through one of the oldest roads across the mountains. The Romans used the Somport pass, and medieval pilgrims took it on the Aragonese branch of the Way of St James. The valley is narrow and deep, with villages clinging to its sides, and at the head of it the road climbs to the pass at about 1,630 m.\n\nThis is where Élodie gets her first real shot: a great bird gliding along the cliffs below the aircraft, wings perfectly still, then a flash of orange as it banks away. It is a griffon vulture, not Txuri, and she does not care. The shot is beautiful.\n\n*Navigation:* fly south from Oloron up the Aspe valley to the Somport pass, staying over the valley and below the cloud. Cross the pass and descend into the Aragón valley towards Jaca and Santa Cilia. Cruise 8,000 ft at the pass; do not enter the valley if the pass is in cloud. Santa Cilia lies at about 2,100 ft, with a paved runway used by gliders.",
+        "uk": "**Сцена 3 — Римська дорога.** Чурі знову повернув на південь, просто вгору долиною Аспе, і Іньякі летить за ним однією з найдавніших доріг через гори. Перевалом Сомпорт користувалися римляни, а середньовічні прочани йшли ним арагонською гілкою Шляху святого Якова. Долина вузька й глибока, села чіпляються за її схили, а в її верхів'ї дорога підіймається до перевалу на висоті близько 1630 м.\n\nСаме тут Елоді знімає свій перший справжній кадр: великий птах ковзає вздовж скель під літаком, крила зовсім нерухомі, тоді спалах помаранчевого — і він відвертає вбік. Це білоголовий сип, а не Чурі, але їй байдуже. Кадр прекрасний.\n\n*Навігація:* летіть на південь від Олорона вгору долиною Аспе до перевалу Сомпорт, тримаючись над долиною й нижче хмар. Перетніть перевал і знижуйтеся в долину Арагону до Хаки й Санта-Сілії. На перевалі 8000 футів; не заходьте в долину, якщо перевал у хмарах. Санта-Сілія лежить приблизно на 2100 футах; смуга з твердим покриттям, нею користуються планеристи."
+      }
+    },
+    {
+      "from": "LECI",
+      "to": "XLE001Y",
+      "via": [
+        {
+          "name": {
+            "en": "Ordesa y Monte Perdido National Park",
+            "uk": "Національний парк Ордеса-і-Монте-Пердідо"
+          },
+          "lat": 42.6717,
+          "lon": 0.0556,
+          "q": "Q741610"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The lost mountain.** Ordesa is one of the oldest national parks in Spain, created in 1918: a deep canyon walled by red and grey limestone cliffs hundreds of metres high, with waterfalls in the forest at the bottom and the snowy mass of Monte Perdido, the \"lost mountain\", 3,355 m, above its head. Together with the French cirques on the other side of the ridge it is a World Heritage Site.\n\nTxuri spends the whole day here, and so do they. The bearded vulture nests on cliffs like these and searches the scree slopes for bones; Élodie films him at last, a long, slow pass along the canyon wall, the beard and the orange breast clear in the long lens. Iñaki holds the aircraft steady and says nothing for ten minutes, which is a record.\n\n*Navigation:* fly east from Santa Cilia past Jaca, then up into the Ordesa canyon from the south-west, keeping Monte Perdido well to one side. Turn south down the Ara valley to Aínsa. Cruise 9,500 ft near the high peaks; stay at least 2,000 ft above the park and beware of downdrafts on the lee side of ridges. The Aínsa field has a short grass runway of about 650 m.",
+        "uk": "**Сцена 4 — Загублена гора.** Ордеса — один із найстаріших національних парків Іспанії, створений 1918 року: глибокий каньйон між червоними й сірими вапняковими стінами заввишки в сотні метрів, з водоспадами в лісі на дні й засніженою громадою Монте-Пердідо, «загубленої гори», 3355 м, над ним. Разом із французькими цирками по той бік хребта це об'єкт Світової спадщини.\n\nЧурі проводить тут цілий день, і вони теж. Ягнятник гніздиться на таких скелях і шукає кістки на осипах; Елоді нарешті знімає його — довгий повільний проліт уздовж стіни каньйону, борідку й помаранчеві груди чітко видно в довгофокусному об'єктиві. Іньякі тримає літак рівно й мовчить десять хвилин — це рекорд.\n\n*Навігація:* летіть на схід від Санта-Сілії повз Хаку, тоді заходьте в каньйон Ордеси з південного заходу, тримаючи Монте-Пердідо далеко збоку. Поверніть на південь долиною Ари до Аїнси. Біля високих вершин 9500 футів; тримайтеся щонайменше 2000 футів над парком і остерігайтеся низхідних потоків із підвітряного боку хребтів. В аеродромі Аїнса коротка ґрунтова смуга близько 650 м."
+      }
+    },
+    {
+      "from": "XLE001Y",
+      "to": "LFDT",
+      "via": [
+        {
+          "name": { "en": "Cirque and Falls of Gavarnie", "uk": "Цирк і водоспад Гаварні" },
+          "lat": 42.6933,
+          "lon": -0.0044,
+          "q": "Q1496402"
+        },
+        {
+          "name": { "en": "Sanctuary of Lourdes", "uk": "Санктуарій Лурда" },
+          "lat": 43.0975,
+          "lon": -0.0583
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The amphitheatre.** Overnight Txuri has crossed the main ridge into France, and the morning finds him above the Cirque de Gavarnie, a vast amphitheatre of cliffs on the other side of Monte Perdido. Its waterfall drops more than four hundred metres from the rim, one of the highest in Europe; Victor Hugo called the cirque \"the Colosseum of nature\". From the aircraft the climbers on the cliffs are coloured specks, and the waterfall is a thread of white smoke.\n\nNorth of the mountains the valley opens towards Lourdes, where pilgrims have come to the grotto since 1858, and the great basilicas stand by the river. Beyond lies the plain of Tarbes. Txuri turns back towards the peaks; the crew lands to refuel.\n\n*Navigation:* from Aínsa fly north up the Cinca and climb to cross the main ridge east of Monte Perdido, then descend into the Cirque de Gavarnie and follow the valley north past Luz-Saint-Sauveur and Argelès to Lourdes. Continue north-east to Tarbes-Laloubère. Cruise 10,500 ft over the ridge — only in good weather. Stay outside Tarbes-Lourdes airport's controlled zone to the west. Laloubère has a grass runway.",
+        "uk": "**Сцена 5 — Амфітеатр.** За ніч Чурі перетнув головний хребет до Франції, і ранок застає його над цирком Гаварні — величезним амфітеатром скель по той бік Монте-Пердідо. Його водоспад падає з краю понад чотириста метрів — один із найвищих у Європі; Віктор Гюго назвав цирк «Колізеєм природи». З літака скелелази на стінах — кольорові цятки, а водоспад — нитка білого диму.\n\nНа північ від гір долина розкривається до Лурда, куди від 1858 року приходять до гроту прочани і де біля річки стоять великі базиліки. Далі — рівнина Тарба. Чурі повертає назад до вершин; група сідає дозаправитися.\n\n*Навігація:* з Аїнси летіть на північ угору долиною Сінки й набирайте висоту, щоб перетнути головний хребет на схід від Монте-Пердідо, тоді знижуйтеся в цирк Гаварні й ідіть долиною на північ повз Люз-Сен-Совер і Аржелес до Лурда. Далі на північний схід до Тарб-Лалубер. Над хребтом 10 500 футів — лише за доброї погоди. Тримайтеся поза контрольованою зоною аеропорту Тарб-Лурд на заході. У Лалубері ґрунтова смуга."
+      }
+    },
+    {
+      "from": "LFDT",
+      "to": "LFCB",
+      "via": [
+        {
+          "name": { "en": "Pic du Midi de Bigorre", "uk": "Пік Міді-де-Бігор" },
+          "lat": 42.9372,
+          "lon": 0.1411,
+          "q": "Q1139060"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The observatory.** On the summit of the Pic du Midi de Bigorre, at 2,877 m, stands an astronomical observatory, its white domes perched on the very top of the rock. Because the peak stands out in front of the main chain, it seems much higher than it is, and from the plain of Tarbes it is the mountain everyone recognises. Élodie wants a shot of the domes against the line of peaks behind, and Iñaki gives her three passes, at a respectful distance.\n\nTxuri, meanwhile, drifts east along the ridges towards the Luchon valley, where the old spa town of Bagnères-de-Luchon lies at the bottom of a green trough surrounded by summits of over 3,000 m.\n\n*Navigation:* fly south-east from Tarbes over Bagnères-de-Bigorre and pass beside the Pic du Midi, keeping well clear of the summit. Continue east over the Col d'Aspin area and the Louron valley, then descend into the Luchon valley. Cruise 9,500 ft. Bagnères-de-Luchon has a grass runway at about 2,000 ft in a narrow valley: fly the circuit inside the valley and beware of rising ground on all sides.",
+        "uk": "**Сцена 6 — Обсерваторія.** На вершині піку Міді-де-Бігор, на висоті 2877 м, стоїть астрономічна обсерваторія, її білі куполи примостилися на самому вершечку скелі. Оскільки пік виступає перед головним хребтом, він здається значно вищим, ніж є насправді, і з рівнини Тарба це гора, яку впізнає кожен. Елоді хоче кадр із куполами на тлі низки вершин позаду, й Іньякі дає їй три заходи на шанобливій відстані.\n\nЧурі тим часом дрейфує на схід уздовж хребтів до долини Люшона, де старе курортне містечко Баньєр-де-Люшон лежить на дні зеленого корита, оточеного вершинами понад 3000 м.\n\n*Навігація:* летіть на південний схід від Тарба над Баньєр-де-Бігором і пройдіть збоку від піку Міді, тримаючись далеко від вершини. Далі на схід над районом перевалу Аспен і долиною Лурон, потім знижуйтеся в долину Люшона. Крейсерська висота 9500 футів. У Баньєр-де-Люшоні ґрунтова смуга приблизно на 2000 футах у вузькій долині: виконуйте коло всередині долини й пам'ятайте, що довкола з усіх боків рельєф підіймається."
+      }
+    },
+    {
+      "from": "LFCB",
+      "to": "LESU",
+      "via": [
+        {
+          "name": { "en": "Aneto", "uk": "Гора Ането" },
+          "lat": 42.631,
+          "lon": 0.6567,
+          "q": "Q208081"
+        },
+        {
+          "name": {
+            "en": "Aigüestortes i Estany de Sant Maurici National Park",
+            "uk": "Національний парк Айгуестортес-і-Естань-де-Сант-Маурісі"
+          },
+          "lat": 42.5772,
+          "lon": 0.9478,
+          "q": "Q1470066"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The roof of the range.** Aneto, at 3,404 m, is the highest mountain of the Pyrenees, a dome of rock and the largest glacier of the chain, though the ice is shrinking fast. Txuri sails past it as if it were nothing, and the crew follows at a respectful distance on the south side, back in Spain, where the land breaks into a hundred lakes.\n\nThose lakes belong to Aigüestortes i Estany de Sant Maurici, the only national park of Catalonia: granite peaks, pine forests and more than two hundred glacial lakes, \"twisted waters\" meandering through the meadows. Élodie films the shadow of the aircraft crossing a lake below the twin peaks of Els Encantats.\n\nBeyond, the valley of the Segre leads to La Seu d'Urgell, a cathedral town just south of Andorra.\n\n*Navigation:* from Luchon fly south-east, climbing to cross the ridge, and pass beside the Maladeta-Aneto massif, keeping it well to one side. Continue east over the lakes of Aigüestortes, then descend south-east to the Segre valley and La Seu d'Urgell. Cruise 11,000 ft — the highest leg of the tour; check the weather on both sides of the chain. La Seu d'Urgell airport has a paved runway at about 2,600 ft.",
+        "uk": "**Сцена 7 — Дах хребта.** Ането, 3404 м, — найвища гора Піренеїв, кам'яна баня з найбільшим льодовиком хребта, хоча лід швидко тане. Чурі пропливає повз неї, наче її й немає, а група летить слідом на шанобливій відстані з південного боку — знову в Іспанії, де земля розсипається на сотню озер.\n\nЦі озера належать Айгуестортес-і-Естань-де-Сант-Маурісі — єдиному національному паркові Каталонії: гранітні вершини, соснові ліси й понад двісті льодовикових озер, «покручені води», що петляють луками. Елоді знімає тінь літака, що перетинає озеро під двома вершинами Елс-Енкантатс.\n\nДалі долина Сегре веде до Ла-Сеу-д'Урхель — соборного міста одразу на південь від Андорри.\n\n*Навігація:* з Люшона летіть на південний схід, набираючи висоту, щоб перетнути хребет, і пройдіть збоку від масиву Маладета — Ането, тримаючи його далеко осторонь. Далі на схід над озерами Айгуестортес, потім знижуйтеся на південний схід до долини Сегре й Ла-Сеу-д'Урхель. Крейсерська висота 11 000 футів — найвищий етап туру; перевірте погоду з обох боків хребта. В аеропорту Ла-Сеу-д'Урхель смуга з твердим покриттям приблизно на 2600 футах."
+      }
+    },
+    {
+      "from": "LESU",
+      "to": "LFDJ",
+      "via": [
+        {
+          "name": { "en": "Andorra la Vella", "uk": "Андорра-ла-Велья" },
+          "lat": 42.5063,
+          "lon": 1.5218
+        },
+        {
+          "name": { "en": "Château de Foix", "uk": "Замок Фуа" },
+          "lat": 42.9656,
+          "lon": 1.605,
+          "q": "Q1011806"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — The little country.** Andorra has no airport: it is a country of narrow valleys and steep mountains, its highest summit Coma Pedrosa at 2,942 m, its capital Andorra la Vella lying at about 1,000 m in the valley of the Valira, among the highest capitals in Europe. So the crew sees it the only way they can, from above, following the river north from La Seu d'Urgell through the gorge and up the valley to the capital and its villages of stone.\n\nTxuri has gone this way too, over the high pass of Envalira and down into the Ariège in France. Élodie films the old valley churches with their Romanesque bell towers, then the castle of Foix, three towers on a rock above the town, the seat of the medieval counts of Foix.\n\n*Navigation:* from La Seu d'Urgell fly north up the Valira valley into Andorra and over Andorra la Vella, then north-east up the valley towards the Envalira pass (2,408 m) and down the Ariège valley into France. Follow the river north past Ax-les-Thermes to Foix, then on to Pamiers. Cruise 10,500 ft over Andorra; turn back if the pass is in cloud. Pamiers has a paved runway on the plain.",
+        "uk": "**Сцена 8 — Маленька країна.** В Андорри немає аеропорту: це країна вузьких долин і крутих гір, її найвища вершина Кома-Педроса сягає 2942 м, а столиця Андорра-ла-Велья лежить приблизно на 1000 м у долині Валіри — одна з найвищих столиць Європи. Тож група бачить її єдиним можливим способом — згори: річкою на північ від Ла-Сеу-д'Урхель через ущелину й угору долиною до столиці та її кам'яних сіл.\n\nЧурі теж подався цим шляхом — через високий перевал Енваліра й униз до Ар'єжу у Франції. Елоді знімає старі долинні церкви з романськими дзвіницями, а тоді замок Фуа — три вежі на скелі над містом, осідок середньовічних графів Фуа.\n\n*Навігація:* з Ла-Сеу-д'Урхель летіть на північ угору долиною Валіри до Андорри й над Андорра-ла-Вельєю, далі на північний схід долиною до перевалу Енваліра (2408 м) і вниз долиною Ар'єжу до Франції. Ідіть річкою на північ повз Акс-ле-Терм до Фуа, далі до Пам'є. Над Андоррою 10 500 футів; повертайте назад, якщо перевал у хмарах. У Пам'є смуга з твердим покриттям на рівнині."
+      }
+    },
+    {
+      "from": "LFDJ",
+      "to": "LFNQ",
+      "via": [
+        {
+          "name": { "en": "Château de Montségur", "uk": "Замок Монсеґюр" },
+          "lat": 42.8756,
+          "lon": 1.8325,
+          "q": "Q1013191"
+        },
+        {
+          "name": { "en": "Château de Puivert", "uk": "Замок Пюївер" },
+          "lat": 42.9211,
+          "lon": 2.055,
+          "q": "Q628375"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The Cathar hills.** East of Foix the land is full of ruined castles on impossible rocks. This is the Cathar country, where in the thirteenth century a religious movement was crushed in a long crusade, and the last strongholds held out on the summits. Montségur stands on a sheer-sided peak; in 1244, after a siege of many months, its defenders surrendered and about two hundred people who would not renounce their faith were burned at the foot of the hill. Today the ruin is silent, and walkers climb the steep path to the top.\n\nPuivert, a few miles further east, is gentler: a castle of the troubadours, with a great keep above a valley. Then the crew climbs south to the high plateau of the Cerdagne, where Txuri's track ends for the night at the fortress town of Mont-Louis.\n\n*Navigation:* fly south-east from Pamiers to the rock of Montségur and pass beside it, then east to Puivert. Turn south over the forests and the upper Aude valley, climbing to the plateau of Capcir and Mont-Louis. Cruise 8,500 ft. Mont-Louis La Quillane lies at about 5,600 ft: expect a long take-off run and a fast approach in the thin air; the runway is grass.",
+        "uk": "**Сцена 9 — Катарські пагорби.** На схід від Фуа земля повна зруйнованих замків на неймовірних скелях. Це катарський край, де в XIII столітті довгий хрестовий похід придушив релігійний рух, а останні твердині трималися на вершинах. Монсеґюр стоїть на прямовисному піку; 1244 року, після багатомісячної облоги, його захисники здалися, і близько двохсот людей, що не зреклися своєї віри, спалили біля підніжжя гори. Нині руїна мовчить, і туристи підіймаються до вершини крутою стежкою.\n\nПюївер, за кілька миль на схід, лагідніший: замок трубадурів із великим донжоном над долиною. Далі група набирає висоту на південь до високого плато Сердань, де трек Чурі на ніч закінчується біля міста-фортеці Мон-Луї.\n\n*Навігація:* летіть на південний схід від Пам'є до скелі Монсеґюр і пройдіть збоку від неї, далі на схід до Пюївера. Поверніть на південь над лісами й верхів'ям долини Оду, набираючи висоту до плато Капсір і Мон-Луї. Крейсерська висота 8500 футів. Мон-Луї-Ла-Кійан лежить приблизно на 5600 футах: розраховуйте на довгий розбіг і швидкий захід у розрідженому повітрі; смуга ґрунтова."
+      }
+    },
+    {
+      "from": "LFNQ",
+      "to": "6628",
+      "via": [
+        {
+          "name": { "en": "Saint-Michel-de-Cuxa Abbey", "uk": "Абатство Сен-Мішель-де-Кукса" },
+          "lat": 42.595,
+          "lon": 2.4167,
+          "q": "Q306121"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The sacred mountain.** Mont-Louis is a fortress town built by Vauban in the seventeenth century to guard the new frontier, now part of a World Heritage Site; nearby, at Odeillo, the mirrors of a great solar furnace shine on the hillside. In the morning Txuri leaves the plateau and glides east down the valley of the Têt, and the crew follows him towards the sea.\n\nOn the right rises the Canigou, the sacred mountain of the Catalans, on whose summit a fire is lit every year on the eve of St John. At its foot stands the abbey of Saint-Michel-de-Cuxa, founded more than a thousand years ago, where the cellist Pablo Casals, who lived in nearby Prades, gave concerts that grew into a summer festival. Then the valley widens, the orchards begin, and ahead lies the blue line of the Mediterranean.\n\n*Navigation:* from Mont-Louis descend east down the Têt valley past Villefranche-de-Conflent to Prades and Saint-Michel-de-Cuxa, keeping the Canigou massif well to the right. Continue east over the plain of Roussillon, north of Perpignan's controlled airspace, to La Salanque near the coast. Cruise 7,500 ft at first, descending over the plain. La Salanque has a paved runway.",
+        "uk": "**Сцена 10 — Священна гора.** Мон-Луї — місто-фортеця, збудоване Вобаном у XVII столітті, щоб стерегти новий кордон; нині воно частина об'єкта Світової спадщини. Неподалік, в Одейо, на схилі виблискують дзеркала великої сонячної печі. Уранці Чурі залишає плато й ковзає на схід долиною Тет, і група летить за ним до моря.\n\nПраворуч здіймається Канігу — священна гора каталонців, на вершині якої щороку напередодні дня святого Іоанна запалюють вогонь. Біля її підніжжя стоїть абатство Сен-Мішель-де-Кукса, засноване понад тисячу років тому, де віолончеліст Пабло Казальс, який жив неподалік, у містечку Прад, давав концерти, що виросли в літній фестиваль. Тоді долина ширшає, починаються сади, а попереду синіє смуга Середземного моря.\n\n*Навігація:* з Мон-Луї знижуйтеся на схід долиною Тет повз Вільфранш-де-Конфлан до Прада й Сен-Мішель-де-Кукса, тримаючи масив Канігу далеко праворуч. Далі на схід над рівниною Руссільйону, на північ від контрольованого простору Перпіньяна, до Ла-Саланк біля узбережжя. Спершу 7500 футів, над рівниною знижуйтеся. У Ла-Саланк смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "6628",
+      "to": "LEAP",
+      "via": [
+        { "name": { "en": "Collioure", "uk": "Кольюр" }, "lat": 42.5255, "lon": 3.0835 },
+        { "name": { "en": "Cap de Creus", "uk": "Мис Креус" }, "lat": 42.3195, "lon": 3.3162 }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — Where the mountains end.** The Pyrenees do not stop at the coast; they dive into it. South of the plain the last ridges, the Albères, fall into the sea in cliffs and coves, and in one of them lies Collioure, the little harbour with a church tower standing in the water, where Henri Matisse and André Derain painted in the summer of 1905 and gave birth to Fauvism. Then the border, and Spain again, and the wild rocky headland of Cap de Creus, the easternmost point of the Spanish mainland, where the chain finally ends.\n\nAnd there, on the last cliffs above the sea, is Txuri — a lone dark shape riding the wind off the headland, a long way from his Navarre gorges. Élodie films him for four minutes. Then he turns west, back towards the mountains, and is gone. The film has its ending.\n\n*Navigation:* fly south from La Salanque along the coast past Argelès to Collioure, then follow the cliffs of the Côte Vermeille across the border to Cap de Creus. Round the headland and turn south-west across the Gulf of Roses to Empuriabrava. Cruise 2,500 ft along the coast; stay clear of the cliffs in strong tramontane wind. Empuriabrava is a busy parachuting centre: expect jumpers overhead and keep a sharp lookout.",
+        "uk": "**Сцена 11 — Де закінчуються гори.** Піренеї не зупиняються на узбережжі — вони пірнають у нього. На південь від рівнини останні хребти, Альбер, обриваються в море скелями й бухтами, і в одній із них лежить Кольюр — маленька гавань із церковною вежею просто у воді, де влітку 1905 року малювали Анрі Матісс і Андре Дерен і де народився фовізм. Далі кордон, знову Іспанія і дикий скелястий мис Креус — найсхідніша точка материкової Іспанії, де хребет нарешті закінчується.\n\nІ там, на останніх скелях над морем, — Чурі: самотня темна постать, що ширяє на вітрі з мису, далеко від своїх наваррських ущелин. Елоді знімає його чотири хвилини. Тоді він повертає на захід, назад до гір, і зникає. У фільму є фінал.\n\n*Навігація:* летіть на південь від Ла-Саланк уздовж узбережжя повз Аржелес до Кольюра, далі вздовж скель Кот-Вермей через кордон до мису Креус. Обігніть мис і поверніть на південний захід через затоку Росес до Емпуріабрави. Уздовж узбережжя 2500 футів; за сильної трамонтани тримайтеся далі від скель. Емпуріабрава — жвавий парашутний центр: зважайте на парашутистів над головою й пильно стежте за небом."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bearded_vulture",
+    "https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass",
+    "https://en.wikipedia.org/wiki/Ordesa_y_Monte_Perdido_National_Park",
+    "https://en.wikipedia.org/wiki/Cirque_de_Gavarnie",
+    "https://en.wikipedia.org/wiki/Mont%C3%A9gur",
+    "https://en.wikipedia.org/wiki/Prades_Festival"
+  ]
+}

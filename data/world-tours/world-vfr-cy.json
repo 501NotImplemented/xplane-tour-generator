@@ -1,0 +1,158 @@
+{
+  "id": "world-vfr-cy",
+  "countries": ["CY"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Cyprus: The Aphrodite Air Rally",
+    "uk": "Кіпр: Авіаралі «Афродіта»"
+  },
+  "summary": {
+    "en": "A brother and sister enter a friendly navigation rally that criss-crosses Cyprus between Larnaca and Paphos. Five stages over mountain monasteries, painted churches, crusader castles and the rock where Aphrodite rose from the sea, with a photo question to answer at every checkpoint.",
+    "uk": "Брат і сестра беруть участь у дружньому навігаційному ралі, що перетинає Кіпр то в один, то в інший бік між Ларнакою та Пафосом. П'ять етапів над гірськими монастирями, розписаними церквами, замками хрестоносців і скелею, де Афродіта вийшла з моря, — з фотозапитанням на кожному контрольному пункті."
+  },
+  "story": {
+    "en": "Every spring the flying club at Larnaca runs a navigation rally for its members, and every spring Daphne and her younger brother Nikos promise each other that this year they will not finish last. Daphne flies; Nikos navigates, holds the camera and reads the sealed envelopes. The rules are old-fashioned on purpose: a paper chart, a stopwatch, and at each turning point a photo question. *How many domes does the monastery have? Which way does the castle door face? What colour is the boat in the cove?* Points for accuracy, points for timing, and a penalty for every minute late.\n\nThe island is small, so the rally makes it big. Five stages run back and forth between the two coasts, each one by a different road through the sky. The first crosses the Troodos mountains past monasteries on their peaks and the painted churches hidden in the valleys. The second follows the south coast from Paphos to Larnaca, past the rock of Aphrodite, the Hospitallers' castle at Kolossi and the old harbour castle of Limassol. The third climbs from a Neolithic village to the slopes of Mount Olympus; the fourth crosses to the wild north-west coast at Polis; the last returns along the shore past the flamingo lakes and the cliff-top theatre of Kourion.\n\nThe cups are made of copper, the island's oldest treasure: Cyprus gave copper its name. Nikos wants one badly. Daphne just wants to fly the mountains in the clear morning air before the afternoon haze.\n\nFly the five stages in order and answer Nikos's questions as you go. Expect a sea breeze on every approach, strong thermals over the mountains in summer, and a lot of traffic at both airports: you are sharing them with the airliners.",
+    "uk": "Щовесни аероклуб у Ларнаці проводить для своїх членів навігаційне ралі, і щовесни Дафні та її молодший брат Нікос обіцяють одне одному, що цього року не прийдуть останніми. Дафні пілотує; Нікос штурманить, тримає фотоапарат і читає запечатані конверти. Правила навмисно старомодні: паперова карта, секундомір і на кожному поворотному пункті — фотозапитання. *Скільки бань має монастир? Куди дивляться двері замку? Якого кольору човен у бухті?* Бали за точність, бали за час і штраф за кожну хвилину запізнення.\n\nОстрів невеликий, тож ралі робить його великим. П'ять етапів тягнуться туди й назад між двома узбережжями, щоразу іншою небесною дорогою. Перший перетинає гори Троодос повз монастирі на вершинах і розписані церкви, сховані в долинах. Другий іде південним узбережжям від Пафоса до Ларнаки — повз скелю Афродіти, замок госпітальєрів у Колоссі й старий портовий замок Лімасола. Третій підіймається від неолітичного поселення до схилів гори Олімп; четвертий переходить до дикого північно-західного узбережжя біля Поліса; останній повертається вздовж берега повз озера з фламінго й театр Куріону на скелі.\n\nКубки зроблені з міді, найдавнішого скарбу острова: саме Кіпр дав міді її назву. Нікос дуже хоче один такий. Дафні ж просто хоче пролетіти над горами в чистому ранковому повітрі, поки не прийшов пообідній серпанок.\n\nЛетіть п'ять етапів по черзі й відповідайте на Нікосові запитання дорогою. Чекайте морського бризу на кожному заході на посадку, сильних висхідних потоків над горами влітку й жвавого руху в обох аеропортах: ви ділите їх із лайнерами."
+  },
+  "legs": [
+    {
+      "from": "LCLK",
+      "to": "LCPH",
+      "via": [
+        {
+          "name": { "en": "Stavrovouni Monastery", "uk": "Монастир Ставровуні" },
+          "lat": 34.8859,
+          "lon": 33.4355,
+          "q": "Q2426066"
+        },
+        {
+          "name": { "en": "Panagia tou Araka", "uk": "Панагія ту Арака" },
+          "lat": 34.9655,
+          "lon": 33.0062,
+          "q": "Q12881190"
+        },
+        {
+          "name": { "en": "Kykkos Monastery", "uk": "Монастир Кікос" },
+          "lat": 34.9839,
+          "lon": 32.7411,
+          "q": "Q225373"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 1 — Monasteries on the peaks.** *Envelope one: count the bell towers.* The rally opens with the hardest stage, straight over the mountains while the air is still calm. West of Larnaca, Stavrovouni Monastery sits on the very top of a steep, lonely peak; tradition says it was founded by St Helena, mother of Constantine. Then the Troodos rise ahead, dark with pine. In a fold of the valley near Lagoudera stands the small church of Panagia tou Araka, its frescoes painted in 1192, one of the ten painted churches of the Troodos on UNESCO's World Heritage list. Further west, on a forested ridge, is Kykkos, the richest monastery of the island, founded around 1100. Then the ground falls away to the west coast and Paphos.\n\n*Navigation:* depart Larnaca westbound and climb past Stavrovouni, keeping it on your left. Cross the Troodos foothills to Lagoudera and continue west along the northern flank of the range to Kykkos, then descend south-west to Paphos. Cruise 6,500 ft, at least 1,500 ft above the ridges. Paphos International is a busy airport on the coast south-east of the town; expect a sea breeze and a sequence behind airliners.",
+        "uk": "**Етап 1 — Монастирі на вершинах.** *Конверт перший: порахуйте дзвіниці.* Ралі відкривається найважчим етапом — навпростець над горами, поки повітря ще спокійне. На захід від Ларнаки монастир Ставровуні сидить на самій вершині крутої самотньої гори; за переказом, його заснувала свята Олена, мати Костянтина. Далі попереду здіймається Троодос, темний від сосон. У складці долини біля Лагудери стоїть невелика церква Панагія ту Арака з фресками 1192 року — одна з десяти розписаних церков Троодосу, внесених до Світової спадщини ЮНЕСКО. Далі на захід, на лісистому хребті, — Кікос, найбагатший монастир острова, заснований близько 1100 року. А тоді земля спадає до західного узбережжя й Пафоса.\n\n*Навігація:* вилітайте з Ларнаки на захід і набирайте висоту повз Ставровуні, тримаючи його ліворуч. Перетніть передгір'я Троодосу до Лагудери й летіть на захід уздовж північного схилу хребта до Кікоса, тоді знижуйтеся на південний захід до Пафоса. Крейсерська висота 6500 футів, щонайменше 1500 футів над хребтами. Міжнародний аеропорт Пафоса — жвавий, на узбережжі на південний схід від міста; чекайте морського бризу й черги за лайнерами."
+      }
+    },
+    {
+      "from": "LCPH",
+      "to": "LCLK",
+      "via": [
+        {
+          "name": {
+            "en": "Petra tou Romiou, Aphrodite's Rock",
+            "uk": "Петра ту Ромью, скеля Афродіти"
+          },
+          "lat": 34.6635,
+          "lon": 32.627,
+          "q": "Q2061165"
+        },
+        {
+          "name": { "en": "Kolossi Castle", "uk": "Замок Колоссі" },
+          "lat": 34.665,
+          "lon": 32.9342,
+          "q": "Q1584818"
+        },
+        {
+          "name": { "en": "Limassol Castle", "uk": "Лімасольський замок" },
+          "lat": 34.6723,
+          "lon": 33.0416,
+          "q": "Q2247315"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 2 — Aphrodite's coast.** *Envelope two: what colour is the water around the rock?* An easy stage along the south coast, but the timing is tight. A few miles east of Paphos, the white sea stacks of Petra tou Romiou stand in the surf: the legendary birthplace of Aphrodite, who rose here from the foam. Further east, among vineyards, the square keep of Kolossi Castle was a commandery of the Knights Hospitaller; the sweet Commandaria wine is named after it. Then Limassol and its small harbour castle, where, by tradition, Richard the Lionheart married Berengaria of Navarre in 1191. Nikos photographs all three and nearly forgets to start the stopwatch.\n\n*Navigation:* depart Paphos eastbound along the coast to Petra tou Romiou. Continue east, keeping north of the Akrotiri peninsula and clear of the restricted airspace of the Sovereign Base Area, past Kolossi to Limassol. Follow the coast east past the salt lake to Larnaca. Cruise 2,000 ft along the shore, 1,500 ft above Limassol. Larnaca has a long runway by its salt lake; expect a busy circuit.",
+        "uk": "**Етап 2 — Узбережжя Афродіти.** *Конверт другий: якого кольору вода довкола скелі?* Легкий етап південним узбережжям, але час обмежений. За кілька миль на схід від Пафоса в прибої стоять білі скелі Петра ту Ромью — легендарне місце народження Афродіти, яка вийшла тут із морської піни. Далі на схід, серед виноградників, квадратна вежа замку Колоссі була командорством лицарів-госпітальєрів; на його честь названо солодке вино коммандарія. А тоді Лімасол і його невеликий портовий замок, де, за переказом, 1191 року Річард Левове Серце взяв шлюб із Беренгарією Наваррською. Нікос фотографує всі три місця й ледь не забуває запустити секундомір.\n\n*Навігація:* вилітайте з Пафоса на схід уздовж узбережжя до Петра ту Ромью. Далі на схід, північніше від півострова Акротирі й поза забороненим простором суверенної бази, повз Колоссі до Лімасола. Ідіть берегом на схід повз солоне озеро до Ларнаки. Крейсерська висота 2000 футів над берегом, 1500 футів над Лімасолом. Ларнака має довгу смугу біля солоного озера; чекайте жвавого руху в колі."
+      }
+    },
+    {
+      "from": "LCLK",
+      "to": "LCPH",
+      "via": [
+        {
+          "name": {
+            "en": "Choirokoitia Neolithic settlement",
+            "uk": "Неолітичне поселення Хірокітія"
+          },
+          "lat": 34.7967,
+          "lon": 33.3436
+        },
+        {
+          "name": {
+            "en": "Trooditissa Monastery, below Mount Olympus",
+            "uk": "Монастир Тродітісса під горою Олімп"
+          },
+          "lat": 34.9129,
+          "lon": 32.8383,
+          "q": "Q1330216"
+        },
+        {
+          "name": { "en": "Paphos Castle", "uk": "Пафоський замок" },
+          "lat": 34.7537,
+          "lon": 32.407,
+          "q": "Q2505824"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 3 — Nine thousand years in one hour.** *Envelope three: how many round houses can you count?* This stage is a history lesson. On a hillside south-west of Larnaca lie the round stone houses of Choirokoitia, a village of the Neolithic age, lived in some nine thousand years ago and now a UNESCO World Heritage site. Then the climb: up the valleys to the pine forests on the southern slopes of Mount Olympus, at 1,952 m the highest point of Cyprus, where the Trooditissa monastery clings to the mountainside. The last checkpoint is down by the sea, the small square castle guarding Paphos harbour, beside the Roman villas whose floor mosaics are among the finest in the Mediterranean.\n\n*Navigation:* depart Larnaca south-west and follow the motorway towards Limassol as far as Choirokoitia. Turn north-west and climb up the valleys to the southern flank of Olympus; pass beside the summit, never over it, and watch for the radar domes on the top. Descend west over the vineyards to the coast and Paphos harbour, then land at Paphos. Cruise 7,500 ft over the mountains. Expect turbulence on the lee side of Troodos on windy days.",
+        "uk": "**Етап 3 — Дев'ять тисяч років за одну годину.** *Конверт третій: скільки круглих будинків ви налічите?* Цей етап — урок історії. На схилі пагорба на південний захід від Ларнаки лежать круглі кам'яні оселі Хірокітії — неолітичного поселення, де люди жили близько дев'яти тисяч років тому; нині це об'єкт Світової спадщини ЮНЕСКО. А тоді — набір висоти: угору долинами до соснових лісів на південних схилах гори Олімп, заввишки 1952 м, найвищої точки Кіпру, де до схилу притулився монастир Тродітісса. Останній контрольний пункт — унизу біля моря: невеликий квадратний замок, що стереже гавань Пафоса, поруч із римськими віллами, чиї мозаїчні підлоги належать до найкращих у Середземномор'ї.\n\n*Навігація:* вилітайте з Ларнаки на південний захід і йдіть уздовж автостради на Лімасол до Хірокітії. Поверніть на північний захід і набирайте висоту долинами до південного схилу Олімпу; проходьте поруч із вершиною, ніколи над нею, і зважайте на радарні куполи на верхівці. Знижуйтеся на захід над виноградниками до узбережжя й гавані Пафоса, тоді сідайте в Пафосі. Крейсерська висота 7500 футів над горами. У вітряні дні чекайте бовтанки з підвітряного боку Троодосу."
+      }
+    },
+    {
+      "from": "LCPH",
+      "to": "LCLK",
+      "via": [
+        {
+          "name": { "en": "Polis and Chrysochou Bay", "uk": "Поліс і затока Хрисоху" },
+          "lat": 35.036,
+          "lon": 32.426
+        },
+        {
+          "name": {
+            "en": "Ayios Ioannis Lampadistis Monastery",
+            "uk": "Монастир Святого Іоанна Лампадиста"
+          },
+          "lat": 34.9923,
+          "lon": 32.8302,
+          "q": "Q16677650"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 4 — The wild north-west.** *Envelope four: how many boats are moored in the harbour of Latchi?* The rally organisers saved the prettiest stage for the fourth day. North of Paphos the land is green and empty, with banana plantations and steep river valleys. At Polis the coast of Chrysochou Bay opens out, with the Akamas peninsula to the west, a wild headland of cliffs and coves where loggerhead and green turtles come ashore to lay their eggs. Then the route turns back east into the mountains, to the Marathasa valley and the monastery of Ayios Ioannis Lampadistis, whose church, painted over several centuries, is another of the Troodos churches on UNESCO's list. Nikos answers every question right and starts practising his victory speech.\n\n*Navigation:* depart Paphos to the north, crossing the hills to Polis on the north coast. Turn south-east and climb into the Marathasa valley to the monastery at Kalopanagiotis, then cross the Troodos east-south-east and descend to Larnaca. Cruise 6,500 ft over the mountains, 2,500 ft over the north-west hills. Watch for afternoon cloud over the summits.",
+        "uk": "**Етап 4 — Дикий північний захід.** *Конверт четвертий: скільки човнів пришвартовано в гавані Лачі?* Найгарніший етап організатори приберегли на четвертий день. На північ від Пафоса земля зелена й безлюдна — бананові плантації й круті річкові долини. Біля Поліса розкривається узбережжя затоки Хрисоху, а на захід — півострів Акамас, дикий мис зі скелями й бухтами, де морські черепахи — логерхеди й зелені — виходять на берег відкладати яйця. Тоді маршрут повертає на схід у гори, до долини Марафаса й монастиря Святого Іоанна Лампадиста, чию церкву розписували кілька століть, — ще однієї з церков Троодосу у списку ЮНЕСКО. Нікос правильно відповідає на кожне запитання й починає репетирувати промову переможця.\n\n*Навігація:* вилітайте з Пафоса на північ, через пагорби до Поліса на північному березі. Поверніть на південний схід і набирайте висоту в долині Марафаса до монастиря в Калопанайотісі, тоді перетніть Троодос на схід-південний схід і знижуйтеся до Ларнаки. Крейсерська висота 6500 футів над горами, 2500 футів над північно-західними пагорбами. Зважайте на пообідні хмари над вершинами."
+      }
+    },
+    {
+      "from": "LCLK",
+      "to": "LCPH",
+      "via": [
+        {
+          "name": {
+            "en": "Limassol Salt Lake, Akrotiri",
+            "uk": "Лімасольське солоне озеро, Акротирі"
+          },
+          "lat": 34.6167,
+          "lon": 32.9667,
+          "q": "Q60507"
+        },
+        { "name": { "en": "Kourion", "uk": "Куріон" }, "lat": 34.6644, "lon": 32.8878 }
+      ],
+      "briefing": {
+        "en": "**Stage 5 — Flamingos and the final whistle.** *Last envelope: how many flamingos? An estimate will do.* The final stage runs along the south coast once more, but lower and slower, with the sun behind. Larnaca's own salt lake is pink with flamingos in winter, and so is the great salt lake of the Akrotiri peninsula, where thousands of them feed on the shallow brine. West of it, on a cliff above the sea, stand the ruins of Kourion and its Greco-Roman theatre, still used for summer performances. Then the white rocks of Aphrodite again, and Paphos. At the prize-giving, the copper cup for first place goes to someone else, but the cup for the best photographs goes to Nikos. Daphne says that counts.\n\n*Navigation:* depart Larnaca south-west along the coast past Limassol. The Akrotiri peninsula belongs to a Sovereign Base Area with a military airfield: ask for permission to transit along the published route, or keep the salt lake on your left at a distance. Continue west past Kourion on its cliff and follow the coast to Paphos. Cruise 2,000 ft over the shore, at least 1,000 ft over the flamingos.",
+        "uk": "**Етап 5 — Фламінго й фінальний свисток.** *Останній конверт: скільки фламінго? Можна приблизно.* Фінальний етап знову йде південним узбережжям, але нижче й повільніше, із сонцем за спиною. Солоне озеро самої Ларнаки взимку рожевіє від фламінго, як і велике солоне озеро півострова Акротирі, де тисячі птахів годуються на мілкій ропі. На захід від нього, на скелі над морем, стоять руїни Куріону з греко-римським театром, де влітку й досі грають вистави. А тоді знову білі скелі Афродіти й Пафос. На нагородженні мідний кубок за перше місце дістається комусь іншому, зате кубок за найкращі фотографії отримує Нікос. Дафні каже, що це теж рахується.\n\n*Навігація:* вилітайте з Ларнаки на південний захід уздовж узбережжя повз Лімасол. Півострів Акротирі належить до суверенної бази з військовим аеродромом: запитайте дозвіл на транзит опублікованим маршрутом або тримайте солоне озеро ліворуч на відстані. Далі на захід повз Куріон на скелі й уздовж берега до Пафоса. Крейсерська висота 2000 футів над берегом, щонайменше 1000 футів над фламінго."
+      }
+    }
+  ],
+  "sources": []
+}

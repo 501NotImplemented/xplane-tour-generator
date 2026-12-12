@@ -1,0 +1,222 @@
+{
+  "id": "world-vfr-de",
+  "countries": ["DE"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Germany: The Cradles of Flight",
+    "uk": "Німеччина: Колиски польоту"
+  },
+  "summary": {
+    "en": "A gliding instructor promised her best student one summer journey before he leaves for university: from the North Sea to Lake Constance, to every place where German flight was born. Twelve legs past islands, lakes, castles and abbeys, to Lilienthal's hill, Junkers' Dessau, the Wasserkuppe and the lake where the first Zeppelin rose.",
+    "uk": "Інструкторка з планеризму пообіцяла найкращому учневі одну літню подорож, перш ніж він поїде вчитися: від Північного моря до Боденського озера, до всіх місць, де народжувалося німецьке літання. Дванадцять етапів повз острови, озера, замки й абатства — до пагорба Лілієнталя, юнкерсівського Дессау, Вассеркуппе та озера, над яким піднявся перший цепелін."
+  },
+  "story": {
+    "en": "Hanna Brandt has taught gliding at a small club on the North Sea coast for twenty years. Every spring the wind off the marshes brings her new students, and every autumn most of them drift away. Jonas did not. He came at fourteen, washed the gliders for a year before anyone let him fly, went solo on his sixteenth birthday and now, at eighteen, holds his licence and a place to study aerospace engineering in the south.\n\nBefore he goes, Hanna keeps an old promise. They will take the club's two-seat touring aircraft and fly the length of the country, not by the quickest line but by the places where flight in Germany began. She calls it a pilgrimage; Jonas calls it a field trip, and packs a notebook.\n\nThe list is written on the back of a hangar duty roster. The hill at Stölln, where Otto Lilienthal made the glides that taught the world how a wing behaves, and where he fell in 1896. Dessau, where Hugo Junkers built aircraft out of metal when everyone else used wood and fabric. The Wasserkuppe, the bald summit in the Rhön where young people with home-built gliders started modern soaring in 1920. And at the very end, Lake Constance, where Count Zeppelin's first airship rose from a floating hangar in the summer of 1900.\n\nBetween them lies the whole of Germany seen from 2,500 feet: the chalk cliffs of Rügen, the thousand lakes of Mecklenburg, Frederick the Great's palace at Potsdam, the Wartburg, the Rhine valley, the monasteries of the south and the hill castles of the Swabian Jura.\n\nEach leg is a station of the pilgrimage. Fly them in order, read Jonas's notes, and deliver him to the lake where the giants of the air were born.",
+    "uk": "Ганна Брандт двадцять років навчає планеризму в невеликому клубі на узбережжі Північного моря. Щовесни вітер із маршів приносить їй нових учнів, і щоосені більшість із них кудись зникає. Йонас не зник. Він прийшов чотирнадцятирічним, цілий рік мив планери, перш ніж йому дозволили злетіти, вилетів сам у свій шістнадцятий день народження, а тепер, у вісімнадцять, має посвідчення пілота й місце на факультеті аерокосмічної інженерії на півдні країни.\n\nПерш ніж він поїде, Ганна виконує давню обіцянку. Вони візьмуть клубний двомісний туристичний літак і пролетять країною з краю в край — не найкоротшим шляхом, а через місця, де в Німеччині народжувалося літання. Вона називає це прощею; Йонас — навчальною екскурсією, і бере з собою записник.\n\nСписок написано на звороті графіка чергувань в ангарі. Пагорб у Штьольні, де Отто Лілієнталь робив ті ковзні польоти, з яких світ дізнався, як поводиться крило, і де він розбився 1896 року. Дессау, де Гуго Юнкерс будував літаки з металу, коли всі інші ще користувалися деревом і полотном. Вассеркуппе — лиса вершина в Рені, де 1920 року молодь на саморобних планерах започаткувала сучасне ширяння. І на самому кінці — Боденське озеро, де влітку 1900 року з плавучого ангара піднявся перший дирижабль графа Цеппеліна.\n\nМіж ними — уся Німеччина з висоти 2500 футів: крейдяні скелі Рюгена, тисяча мекленбурзьких озер, палац Фрідріха Великого в Потсдамі, Вартбург, долина Рейну, монастирі півдня й замки на пагорбах Швабського Альбу.\n\nКожен етап — зупинка цієї прощі. Пролетіть їх по черзі, читайте Йонасові нотатки й доправте його до озера, де народилися велетні неба."
+  },
+  "legs": [
+    {
+      "from": "EDXJ",
+      "to": "EDHB",
+      "via": [
+        {
+          "name": { "en": "Großer Plöner See", "uk": "Озеро Гросер-Пльонер-Зее" },
+          "lat": 54.1303,
+          "lon": 10.4142,
+          "q": "Q527798"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 1 — Leaving the marsh.** The club sees them off at Husum with coffee and a cardboard sign that says *Bodensee or bust*. Jonas writes the first line in his notebook before engine start: \"Wind 270, fifteen knots. Lilienthal would have loved it.\" Hanna reminds him that Lilienthal needed a hill, and Schleswig-Holstein has hardly any.\n\nThey cross the narrow neck of the peninsula, from the North Sea to the Baltic, over a quilt of fields and hedgerows. Halfway across lies Holstein Switzerland, a gentle land of wooded moraines and lakes, the largest of them the Großer Plöner See with the town of Plön and its white palace on the shore.\n\n*Navigation:* from Husum head east-south-east past Schleswig and the Schlei inlet, then south-east to the Großer Plöner See. From the lake turn north-east towards the Baltic coast and the small field at Grube, just inland from the shore. Cruise 2,500 ft. Grube has a short grass runway of about 600 m: plan a careful, stabilised approach.",
+        "uk": "**Зупинка 1 — Прощання з маршами.** Клуб проводжає їх у Гузумі кавою й картонною табличкою «Боденське озеро або нічого». Ще до запуску двигуна Йонас записує перший рядок: «Вітер 270, п'ятнадцять вузлів. Лілієнталю б сподобалося». Ганна нагадує, що Лілієнталю потрібен був пагорб, а в Шлезвіг-Гольштейні їх майже немає.\n\nВони перетинають вузьку шийку півострова — від Північного моря до Балтійського — над ковдрою полів і живоплотів. На півдорозі лежить Гольштинська Швейцарія, лагідний край лісистих морен і озер. Найбільше з них — Гросер-Пльонер-Зее, з містечком Пльон і білим палацом на березі.\n\n*Навігація:* з Гузума беріть на схід-південний схід повз Шлезвіг і затоку Шляй, далі на південний схід до озера Гросер-Пльонер-Зее. Від озера поверніть на північний схід, до балтійського берега й маленького аеродрому Грубе трохи вглиб суходолу. Крейсерська висота 2500 футів. У Грубе коротка ґрунтова смуга близько 600 м — заходьте уважно й стабілізовано."
+      }
+    },
+    {
+      "from": "EDHB",
+      "to": "EDBH",
+      "via": [{ "airport": "EDCR", "action": "low-pass", "lat": 54.0822, "lon": 11.655 }],
+      "briefing": {
+        "en": "**Station 2 — The Baltic road.** For the next three legs the sea is on the left and the pilgrimage has not really begun; Hanna calls it \"the approach\". Jonas uses it to practise what she drilled into him on the ground: keep the coastline in the same place on the windscreen, check the fuel every half hour, and look outside more than inside.\n\nThe coast here is a string of beaches, cliffs and lagoons. Past the Bay of Wismar the little grass field at Rerik sits right behind the dunes, and further east the long sandy spit of Fischland-Darß closes off the shallow lagoons of the Bodden. Barth lies on the inner shore, a quiet harbour town facing the spit.\n\n*Navigation:* follow the Baltic coast east across the Bay of Wismar to Rerik and make a low pass over its grass runway. Continue past Warnemünde (keep clear of Rostock-Laage's airspace to the south) along the Fischland-Darß spit, then cross the Bodden to Barth. Cruise 2,000 ft over the coast. Barth has a good paved runway on the edge of the lagoon.",
+        "uk": "**Зупинка 2 — Балтійська дорога.** Наступні три етапи море лишається ліворуч, а сама проща ще не почалася — Ганна називає це «заходом на курс». Йонас використовує цей час, щоб відпрацювати те, що вона вбивала йому в голову ще на землі: тримати берегову лінію в одному й тому ж місці на лобовому склі, перевіряти пальне кожні пів години й дивитися назовні більше, ніж усередину.\n\nУзбережжя тут — низка пляжів, кручі й лагун. За Вісмарською затокою, одразу за дюнами, лежить маленький ґрунтовий аеродром Рерік, а далі на схід довга піщана коса Фішланд-Дарс відгороджує мілкі лагуни Боддена. Барт стоїть на внутрішньому березі — тихе портове містечко навпроти коси.\n\n*Навігація:* ідіть уздовж балтійського берега на схід через Вісмарську затоку до Реріка й пройдіть на малій висоті над його ґрунтовою смугою. Далі повз Варнемюнде (тримайтеся осторонь простору Росток-Лаге на півдні) вздовж коси Фішланд-Дарс, потім через Бодден до Барта. Над узбережжям 2000 футів. У Барті добра бетонна смуга на краю лагуни."
+      }
+    },
+    {
+      "from": "EDBH",
+      "to": "EDAH",
+      "via": [
+        {
+          "name": { "en": "Rügen", "uk": "Острів Рюген" },
+          "lat": 54.45,
+          "lon": 13.4,
+          "q": "Q3237"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 3 — White cliffs.** Rügen is Germany's largest island, and from the air it looks like something spilled onto the sea: bays, peninsulas and lagoons in every direction. On its north-east corner the chalk cliffs of Jasmund drop straight into the Baltic, the scene Caspar David Friedrich painted around 1818. Jonas photographs them twice, once for his mother and once for himself.\n\nThen south-east across the Greifswalder Bodden to Usedom, the island of the old imperial resorts, where white villas and long piers line the beach from Ahlbeck to Bansin. Heringsdorf airport lies inland, almost on the Polish border.\n\n*Navigation:* fly east from Barth across the Strelasund to Rügen; a detour round the island's centre shows you its lagoons, and the Jasmund cliffs stand out to the north-east in clear weather. Turn south-east over the Greifswalder Bodden to Usedom and the seaside resorts. Cruise 2,000 ft over water and stay within gliding reach of land where you can. Heringsdorf is a regional airport with a long runway; the Polish border runs just east of it.",
+        "uk": "**Зупинка 3 — Білі скелі.** Рюген — найбільший острів Німеччини, і згори він схожий на щось розлите по морю: затоки, півострови й лагуни на всі боки. На його північно-східному куті крейдяні скелі Ясмунду обриваються просто в Балтику — той самий краєвид, що Каспар Давид Фрідріх намалював близько 1818 року. Йонас фотографує їх двічі: раз для мами, раз для себе.\n\nДалі на південний схід через Грайфсвальдський Бодден до Узедома — острова старих імперських курортів, де білі вілли й довгі причали тягнуться пляжем від Альбека до Бансіна. Аеропорт Герінгсдорф лежить углибині, майже на польському кордоні.\n\n*Навігація:* з Барта летіть на схід через протоку Штрелазунд до Рюгена; гак над серединою острова покаже вам його лагуни, а скелі Ясмунду за ясної погоди видно на північному сході. Поверніть на південний схід над Грайфсвальдським Бодденом до Узедома й курортів. Над водою 2000 футів; де можливо, тримайтеся в межах планування до суходолу. Герінгсдорф — регіональний аеропорт із довгою смугою; польський кордон проходить одразу на схід від нього."
+      }
+    },
+    {
+      "from": "EDAH",
+      "to": "EDAX",
+      "via": [
+        { "airport": "EDCA", "action": "low-pass", "lat": 53.8318, "lon": 13.6732 },
+        {
+          "name": { "en": "Lake Kummerow", "uk": "Озеро Куммеровер-Зее" },
+          "lat": 53.8,
+          "lon": 12.8667,
+          "q": "Q688154"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 4 — Anklam, the first name on the list.** Hanna asks Jonas to make a low pass at Anklam without telling him why. Only on the ground at Müritz does she explain: Otto Lilienthal was born in Anklam in 1848. The boy who later watched storks over the Pomeranian meadows and wrote a book about bird flight as the basis of aviation grew up a few kilometres from the airfield they had just saluted. The pilgrimage has officially begun.\n\nSouth-west of Anklam the land turns into the Mecklenburg Lake District, a country of water and forest. Lake Kummerow is the first big lake; the Müritz, the largest lake lying entirely in Germany, waits at the end of the leg.\n\n*Navigation:* from Heringsdorf fly west over the Peene river to Anklam and make a low pass over the airfield. Continue west-south-west to Lake Kummerow, then south over Malchin and the lakes to the Müritz Airpark near Rechlin, on the south-western shore of the Müritz. Cruise 2,500 ft. The airpark has a very long runway, a former military field.",
+        "uk": "**Зупинка 4 — Анклам, перше ім'я в списку.** Ганна просить Йонаса пройти на малій висоті над Анкламом, не пояснюючи навіщо. Лише на землі в Мюріці вона розповідає: 1848 року в Анкламі народився Отто Лілієнталь. Хлопець, який згодом спостерігав за лелеками над поморськими луками й написав книжку про політ птахів як основу авіації, виріс за кілька кілометрів від аеродрому, який вони щойно привітали. Проща офіційно почалася.\n\nНа південний захід від Анклама починається Мекленбурзьке поозер'я — край води й лісу. Куммеровер-Зее — перше велике озеро; Мюріц, найбільше озеро, що повністю лежить у Німеччині, чекає в кінці етапу.\n\n*Навігація:* з Герінгсдорфа летіть на захід над річкою Пене до Анклама й пройдіть на малій висоті над аеродромом. Далі на захід-південний захід до озера Куммеровер-Зее, потім на південь повз Мальхін і озера до аеропарку Мюріц біля Рехліна, на південно-західному березі Мюріцу. Крейсерська висота 2500 футів. В аеропарку дуже довга смуга — колишній військовий аеродром."
+      }
+    },
+    {
+      "from": "EDAX",
+      "to": "EDOR",
+      "via": [{ "airport": "EDBK", "action": "low-pass", "lat": 52.9188, "lon": 12.4253 }],
+      "briefing": {
+        "en": "**Station 5 — The hill at Stölln.** This is the leg Jonas has waited for. Between 1894 and 1896 Otto Lilienthal brought his gliders to the Gollenberg, a modest hill near Stölln in the flat Havelland, and made glide after glide down its slopes, learning to steer by shifting his body. On 9 August 1896 a gust stalled his glider and he fell from about fifteen metres; he died in Berlin the next day. The airfield at the foot of the hill is still a place for gliders and light aircraft.\n\nJonas lands, walks up the Gollenberg, and stands for a long time beside the memorial. In his notebook he copies only one sentence: *Opfer müssen gebracht werden* — \"sacrifices must be made\", the words Lilienthal is said to have spoken.\n\n*Navigation:* fly south from Müritz over the forests and lakes of the Prignitz, make a low pass at Kyritz, then continue south to the valley of the Rhin. The Gollenberg rises just east of the Stölln/Rhinow field. Cruise 2,000 ft. Grass runway; expect gliders and winch launches.",
+        "uk": "**Зупинка 5 — Пагорб у Штьольні.** На цей етап Йонас чекав найбільше. Між 1894 і 1896 роками Отто Лілієнталь привозив свої планери на Голленберг — скромний пагорб біля Штьольна посеред пласкої Гафельландії — і раз у раз злітав із його схилів, навчаючись керувати переміщенням власного тіла. 9 серпня 1896 року порив вітру звалив його планер, і він упав із висоти близько п'ятнадцяти метрів; наступного дня він помер у Берліні. Аеродром біля підніжжя пагорба й досі належить планерам і легким літакам.\n\nЙонас сідає, підіймається на Голленберг і довго стоїть біля пам'ятника. У записник він переписує лише одне речення: *Opfer müssen gebracht werden* — «жертви мусять бути принесені», слова, які, кажуть, промовив Лілієнталь.\n\n*Навігація:* летіть на південь від Мюріца над лісами й озерами Пригніцу, пройдіть на малій висоті над Кіріцом і далі на південь до долини Ріну. Голленберг здіймається одразу на схід від аеродрому Штьольн/Ринов. Крейсерська висота 2000 футів. Ґрунтова смуга; зважайте на планери й лебідкові запуски."
+      }
+    },
+    {
+      "from": "EDOR",
+      "to": "EDAZ",
+      "via": [
+        {
+          "name": { "en": "Sanssouci Palace", "uk": "Палац Сансусі" },
+          "lat": 52.4033,
+          "lon": 13.0386,
+          "q": "Q151330"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 6 — Without a care.** Sanssouci means \"without worries\", and Frederick the Great built the little yellow palace on its terraced vineyard in the 1740s as a place to escape from them. Hanna says that every pilot needs such a place, and that hers is an empty airfield on a calm evening.\n\nThe leg skirts the western edge of Berlin. Jonas is nervous about the airspace, and Hanna lets him plan it alone: the route over Potsdam, the frequencies, the altitude that keeps them below the controlled zone. When they slip past the lakes of the Havel and the palace gardens without a word from the radio, he grins for ten minutes.\n\n*Navigation:* fly south-east from Stölln across the Havelland, keeping well west of Berlin's controlled airspace. Find the Havel lakes at Potsdam and the terraces of Sanssouci on the western side of the city, then continue south to Schönhagen. Cruise 2,000 ft and check the airspace ceilings around Berlin before you go. Schönhagen is a busy general aviation field with a paved runway.",
+        "uk": "**Зупинка 6 — Без турбот.** Сансусі означає «без турбот», і Фрідріх Великий збудував цей невеликий жовтий палац на терасах виноградника в 1740-х саме для того, щоб від них ховатися. Ганна каже, що кожному пілотові потрібне таке місце, і що її місце — порожній аеродром тихого вечора.\n\nЕтап огинає західний край Берліна. Йонас хвилюється через повітряний простір, і Ганна дозволяє йому спланувати все самому: маршрут над Потсдамом, частоти, висоту, що тримає їх нижче контрольованої зони. Коли вони прослизають повз озера Гафелю й палацові сади, не почувши жодного слова по радіо, він десять хвилин не може перестати усміхатися.\n\n*Навігація:* летіть на південний схід від Штьольна через Гафельландію, тримаючись далеко на захід від контрольованого простору Берліна. Знайдіть озера Гафелю біля Потсдама й тераси Сансусі на західному боці міста, далі на південь до Шенгагена. Крейсерська висота 2000 футів; перед вильотом перевірте висотні межі просторів довкола Берліна. Шенгаген — жвавий аеродром авіації загального призначення з бетонною смугою."
+      }
+    },
+    {
+      "from": "EDAZ",
+      "to": "EDAD",
+      "via": [
+        {
+          "name": { "en": "Lutherstadt Wittenberg", "uk": "Лютерштадт-Віттенберг" },
+          "lat": 51.8664,
+          "lon": 12.6447
+        }
+      ],
+      "briefing": {
+        "en": "**Station 7 — Metal wings.** Hugo Junkers was a professor and an engineer of gas boilers before he was an aircraft builder, and perhaps that is why he did not trust wood. In 1915 his J 1 flew as the first all-metal aircraft, and in 1919 his works in Dessau flew the F 13, an all-metal airliner with a closed cabin that went on to serve airlines around the world. Jonas, the future engineer, has a model of the F 13 on his desk at home.\n\nOn the way they cross the Elbe at Wittenberg, the town where Martin Luther taught and where the Reformation began in 1517. The towers of the Castle Church stand above the river.\n\n*Navigation:* from Schönhagen fly south-west over the Fläming heath to the Elbe at Wittenberg. Follow the river west, past the Wörlitz parks, to Dessau. Cruise 2,500 ft. Dessau airfield lies on the western edge of the city, close to the site of the old Junkers works; there is a Junkers technology museum next to it.",
+        "uk": "**Зупинка 7 — Металеві крила.** Гуго Юнкерс був професором та інженером газових колонок, перш ніж став будувати літаки, — і, можливо, саме тому не довіряв дереву. 1915 року його J 1 злетів як перший суцільнометалевий літак, а 1919-го його заводи в Дессау підняли F 13 — суцільнометалевий пасажирський літак із закритою кабіною, що згодом служив авіакомпаніям по всьому світу. У майбутнього інженера Йонаса вдома на столі стоїть модель F 13.\n\nДорогою вони перетинають Ельбу біля Віттенберга — міста, де викладав Мартін Лютер і де 1517 року почалася Реформація. Над рікою височіють вежі Замкової церкви.\n\n*Навігація:* з Шенгагена летіть на південний захід над вересовою височиною Флемінг до Ельби біля Віттенберга. Ідіть річкою на захід, повз Верліцькі парки, до Дессау. Крейсерська висота 2500 футів. Аеродром Дессау — на західній околиці міста, поряд із місцем старих заводів Юнкерса; біля нього є технічний музей Юнкерса."
+      }
+    },
+    {
+      "from": "EDAD",
+      "to": "EDEQ",
+      "via": [
+        {
+          "name": { "en": "Quedlinburg Abbey", "uk": "Кведлінбурзьке абатство" },
+          "lat": 51.7859,
+          "lon": 11.1368,
+          "q": "Q829708"
+        },
+        {
+          "name": { "en": "Brocken", "uk": "Гора Брокен" },
+          "lat": 51.7991,
+          "lon": 10.6156,
+          "q": "Q155721"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 8 — The witches' mountain.** Between the stations of flight Hanna has put in a lesson of a different kind: mountains. The Harz rises abruptly from the plain, and the Brocken, at 1,141 m its highest summit, is the mountain of German legend where witches gather on Walpurgis Night. It is also a place of fog, strong winds and sudden cloud, and Hanna wants Jonas to see what a mountain does to the air before they reach the higher ground of the south.\n\nOn the way, the castle hill and the half-timbered old town of Quedlinburg, a World Heritage Site, where the abbey church stands above a thousand years of roofs.\n\n*Navigation:* fly west from Dessau over the Magdeburg Börde to Quedlinburg on the northern edge of the Harz. Continue west along the foothills and pass beside the Brocken — keep it to one side and stay well clear of its summit in wind, as the air on the lee side can sink sharply. Then turn south over the Harz forests and the Thuringian basin to Mühlhausen. Cruise 3,500 ft near the Harz. Mühlhausen has a grass runway.",
+        "uk": "**Зупинка 8 — Гора відьом.** Між зупинками польоту Ганна вставила урок іншого штибу — гори. Гарц круто здіймається з рівнини, а Брокен, його найвища вершина заввишки 1141 м, — гора німецьких легенд, де у Вальпургієву ніч збираються відьми. А ще це місце туманів, сильних вітрів і раптових хмар, і Ганна хоче, щоб Йонас побачив, що гора робить із повітрям, перш ніж вони дістануться високих земель півдня.\n\nДорогою — замкова гора й фахверкове старе місто Кведлінбурга, об'єкт Світової спадщини, де церква абатства стоїть над тисячолітніми дахами.\n\n*Навігація:* летіть на захід від Дессау над Магдебурзькою Берде до Кведлінбурга на північному краю Гарцу. Далі на захід уздовж передгір'їв і пройдіть збоку від Брокена — тримайте його осторонь і за вітру не наближайтеся до вершини: із підвітряного боку повітря може різко опускатися. Потім поверніть на південь над лісами Гарцу й Тюрингською улоговиною до Мюльгаузена. Біля Гарцу 3500 футів. У Мюльгаузені ґрунтова смуга."
+      }
+    },
+    {
+      "from": "EDEQ",
+      "to": "EDER",
+      "via": [
+        {
+          "name": { "en": "Wartburg", "uk": "Замок Вартбург" },
+          "lat": 50.9661,
+          "lon": 10.3064,
+          "q": "Q151545"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 9 — The mountain of the fliers.** In 1920, when powered flying was restricted in Germany, a group of students and enthusiasts brought gliders to the bare summit of the Wasserkuppe in the Rhön and held the first gliding competition there. Year after year they came back, and on these slopes the art of soaring — using rising air to stay up for hours — was learned. The Wasserkuppe is still a mountain of gliders, with a gliding museum near the top.\n\nFor Jonas this is home ground in spirit. He lands on the summit field, buys a postcard for the club, and watches gliders hang above the western slope for an hour.\n\n*Navigation:* fly south-west from Mühlhausen to Eisenach and circle the Wartburg on its wooded ridge — the castle where Luther translated the New Testament in 1521–22. Continue south over the Werra valley and climb towards the Rhön. Cruise 4,000 ft. The Wasserkuppe field lies at about 2,950 ft on the summit plateau: expect gliders, winch cables and turbulence on the slopes, and a short paved runway.",
+        "uk": "**Зупинка 9 — Гора льотчиків.** 1920 року, коли моторні польоти в Німеччині були обмежені, гурт студентів і ентузіастів привіз планери на лису вершину Вассеркуппе в Рені й провів там перші змагання з планеризму. Рік за роком вони поверталися, і саме на цих схилах навчилися мистецтва ширяння — використовувати висхідне повітря, щоб годинами триматися в небі. Вассеркуппе й досі гора планерів, а неподалік вершини діє музей планеризму.\n\nДля Йонаса це рідна земля — принаймні подумки. Він сідає на аеродромі на вершині, купує листівку для клубу й цілу годину дивиться, як планери висять над західним схилом.\n\n*Навігація:* летіть на південний захід від Мюльгаузена до Айзенаха й обкружляйте Вартбург на лісистому хребті — замок, де Лютер у 1521–1522 роках переклав Новий Заповіт. Далі на південь над долиною Верри й набирайте висоту до Рену. Крейсерська висота 4000 футів. Аеродром Вассеркуппе лежить приблизно на 2950 футах на вершинному плато: зважайте на планери, троси лебідок і турбулентність над схилами; смуга коротка, з твердим покриттям."
+      }
+    },
+    {
+      "from": "EDER",
+      "to": "EDRY",
+      "via": [
+        {
+          "name": { "en": "Lorsch Abbey", "uk": "Лоршське абатство" },
+          "lat": 49.6537,
+          "lon": 8.5686,
+          "q": "Q157550"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 10 — Giants on the roof.** Jonas was promised \"a museum where airliners stand on the roof\", and Speyer delivers: the Technik Museum beside the airfield displays a Boeing 747 raised high on a frame, as well as a Soviet Buran test vehicle used for atmospheric trials. He spends the evening there, and Hanna finds him at closing time sketching the Buran's wing roots.\n\nThe flight down from the Rhön crosses the Spessart forests and the Main, then the Rhine plain. Near the end lies Lorsch, whose Carolingian gatehouse, more than eleven centuries old, is one of the oldest buildings in Germany.\n\n*Navigation:* from the Wasserkuppe descend south-west over the forests of the Spessart, cross the Main and stay well south of Frankfurt's controlled airspace. Find Lorsch on the Rhine plain east of Worms, then follow the Rhine south to Speyer. Cruise 3,000 ft, lower over the plain as the airspace requires. The Speyer airfield lies on the Rhine just south of the town; the museum's aircraft are visible from the circuit.",
+        "uk": "**Зупинка 10 — Велетні на даху.** Йонасові обіцяли «музей, де лайнери стоять на даху», і Шпаєр слова дотримує: технічний музей біля аеродрому показує «Боїнг-747», піднятий високо на опорах, а також радянський «Буран», яким проводили випробування в атмосфері. Він проводить там цілий вечір, і Ганна знаходить його вже під час закриття — він замальовує, як крило «Бурана» сходиться з фюзеляжем.\n\nПереліт із Рену перетинає ліси Шпессарту й Майн, а потім рейнську рівнину. Ближче до кінця лежить Лорш, чия каролінзька брама, старша за одинадцять століть, — одна з найдавніших будівель Німеччини.\n\n*Навігація:* з Вассеркуппе знижуйтеся на південний захід над лісами Шпессарту, перетніть Майн і тримайтеся далеко на південь від контрольованого простору Франкфурта. Знайдіть Лорш на рейнській рівнині на схід від Вормса, далі йдіть Рейном на південь до Шпаєра. Крейсерська висота 3000 футів, над рівниною — нижче, як вимагає простір. Аеродром Шпаєр лежить на Рейні одразу на південь від міста; музейні літаки видно з кола."
+      }
+    },
+    {
+      "from": "EDRY",
+      "to": "EDSZ",
+      "via": [
+        {
+          "name": { "en": "Maulbronn Monastery", "uk": "Маульброннський монастир" },
+          "lat": 49.0011,
+          "lon": 8.8129,
+          "q": "Q157886"
+        },
+        {
+          "name": { "en": "Hohenzollern Castle", "uk": "Замок Гогенцоллерн" },
+          "lat": 48.3236,
+          "lon": 8.9674,
+          "q": "Q156457"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 11 — Monks and counts.** The south greets them with stone. Maulbronn is the most complete medieval Cistercian monastery north of the Alps, its church, cloister and walls still standing in a quiet valley; it has been a World Heritage Site since 1993. Further south, Hohenzollern Castle crowns a lone cone at the edge of the Swabian Jura, every turret visible from twenty miles away.\n\nJonas notices that the closer they get to the end, the less he writes. Hanna notices it too, and says nothing.\n\n*Navigation:* fly south-east from Speyer across the Kraichgau hills to Maulbronn, then south past the eastern edge of the Black Forest and the Neckar valley to Hohenzollern Castle on its hill — fly beside it, not over it. Then turn west-south-west over the plateau to Rottweil. Cruise 3,500 ft; the ground rises towards the south. Rottweil-Zepfenhahn lies on a plateau at about 2,500 ft, with a short paved runway.",
+        "uk": "**Зупинка 11 — Ченці й графи.** Південь зустрічає їх каменем. Маульбронн — найповніше збережений середньовічний цистерціанський монастир на північ від Альп: його церква, клуатр і мури досі стоять у тихій долині, а з 1993 року він є об'єктом Світової спадщини. Далі на південь замок Гогенцоллерн увінчує самотній конус на краю Швабського Альбу — кожну його вежу видно за тридцять кілометрів.\n\nЙонас помічає, що що ближче кінець, то менше він пише. Ганна теж це помічає — і мовчить.\n\n*Навігація:* летіть на південний схід від Шпаєра через пагорби Крайхгау до Маульбронна, потім на південь повз східний край Шварцвальду й долину Неккару до замку Гогенцоллерн на пагорбі — пролітайте збоку, а не над ним. Далі поверніть на захід-південний захід над плато до Ротвайля. Крейсерська висота 3500 футів; рельєф на південь підвищується. Ротвайль-Цепфенган лежить на плато приблизно на 2500 футах; смуга коротка, з твердим покриттям."
+      }
+    },
+    {
+      "from": "EDSZ",
+      "to": "EDNY",
+      "via": [
+        {
+          "name": { "en": "Hohentwiel", "uk": "Гора Гоентвіль" },
+          "lat": 47.7647,
+          "lon": 8.8189,
+          "q": "Q700092"
+        },
+        {
+          "name": { "en": "Reichenau Island", "uk": "Острів Райхенау" },
+          "lat": 47.6931,
+          "lon": 9.0631,
+          "q": "Q156439"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 12 — The floating hangar.** On 2 July 1900 the first airship of Count Ferdinand von Zeppelin, the LZ 1, was brought out of a floating hangar on Lake Constance near Manzell and rose over the water for about eighteen minutes. From that short flight grew the great airships of the following decades, and Friedrichshafen still builds Zeppelins and keeps their story in its museum by the harbour.\n\nThe last leg drops from the Swabian plateau to the lake past Hohentwiel, a volcanic plug crowned by castle ruins, and over Reichenau, the monastery island whose churches have stood since the early Middle Ages. Beyond the water rise the Alps of Switzerland and Austria. Jonas closes his notebook and, for once, simply looks.\n\nHanna lands, shuts down, and hands him the logbook to sign as pilot in command for the flight home.\n\n*Navigation:* from Rottweil fly south over the Hegau to the castle rock of Hohentwiel and pass beside it, then east to the Untersee and Reichenau Island. Follow the north shore of Lake Constance past Meersburg to Friedrichshafen. Cruise 3,000 ft; the Swiss border runs through the lake. Friedrichshafen is a controlled airport: call in good time.",
+        "uk": "**Зупинка 12 — Плавучий ангар.** 2 липня 1900 року перший дирижабль графа Фердинанда фон Цеппеліна, LZ 1, вивели з плавучого ангара на Боденському озері біля Манцелля, і він близько вісімнадцяти хвилин тримався над водою. З того короткого польоту виросли великі дирижаблі наступних десятиліть, а Фрідріхсгафен і досі будує цепеліни й зберігає їхню історію в музеї біля гавані.\n\nОстанній етап спускається зі Швабського плато до озера повз Гоентвіль — вулканічний останець, увінчаний руїнами замку, — і над Райхенау, монастирським островом, чиї церкви стоять тут із раннього Середньовіччя. За водою здіймаються Альпи Швейцарії та Австрії. Йонас закриває записник і вперше просто дивиться.\n\nГанна сідає, вимикає двигун і простягає йому бортовий журнал: на зворотний переліт командиром повітряного судна підписуватиметься він.\n\n*Навігація:* з Ротвайля летіть на південь над Геґау до замкової скелі Гоентвіль і пройдіть збоку від неї, далі на схід до Унтерзее й острова Райхенау. Ідіть уздовж північного берега Боденського озера повз Меерсбург до Фрідріхсгафена. Крейсерська висота 3000 футів; швейцарський кордон проходить озером. Фрідріхсгафен — контрольований аеропорт: виходьте на зв'язок завчасно."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Otto_Lilienthal",
+    "https://en.wikipedia.org/wiki/Junkers_F_13",
+    "https://en.wikipedia.org/wiki/Wasserkuppe",
+    "https://en.wikipedia.org/wiki/Zeppelin_LZ_1",
+    "https://en.wikipedia.org/wiki/Maulbronn_Monastery"
+  ]
+}

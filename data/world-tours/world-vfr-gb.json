@@ -1,0 +1,273 @@
+{
+  "id": "world-vfr-gb",
+  "countries": ["GB"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Great Britain: End to End by Air",
+    "uk": "Велика Британія: від краю до краю повітрям"
+  },
+  "summary": {
+    "en": "A flying instructor and her father, a retired aircraft engineer, fly Britain's classic End to End — from Land's End to John o' Groats — collecting a stamp from every airfield on a charity card. Thirteen legs over moors, cathedrals, castles and lochs, ending across the water in Orkney.",
+    "uk": "Льотна інструкторка та її батько, авіаінженер на пенсії, пролітають класичний британський маршрут «від краю до краю» — від Лендс-Енду до Джон-о'Ґроутс, — збираючи на благодійну картку штамп кожного аеродрому. Тринадцять етапів над вересовими пустищами, соборами, замками й озерами, а фініш — за протокою, на Оркнеях."
+  },
+  "story": {
+    "en": "Every year hundreds of people walk, cycle or run the End to End, the length of Great Britain from Land's End in Cornwall to John o' Groats in Caithness — well over eight hundred miles by road. Reg Marsh did it on a bicycle in 1979 and still keeps the battered stamp card in a frame above his workbench. Forty years in aircraft hangars have left him with bad knees and no wish to pedal again.\n\nHis daughter Ellie, a flying instructor at a small Cornish airfield, has a better idea. They will do the End to End again, together, in her club's high-wing four-seater, and collect a stamp at every airfield for the coastguard and lifeboat charity Reg has supported all his life. Rules of the game: no big airports where a grass strip will do, a landmark on every leg, and one story from Reg's old hangar days at every stop.\n\nThe route climbs the whole island. Across Bodmin Moor and Dartmoor to the Somerset Levels, past Stonehenge to the oldest hangars in England at Old Sarum, then to the vintage aeroplanes of Old Warden and the Spitfire field at Duxford. North over the Fens and the bomber county of Lincolnshire, past York Minster and Durham Cathedral, along the Northumberland coast to the Scottish border. Then the Highlands: Scone, the Cairngorms, Loch Ness, Eilean Donan, the wild lochs of Wester Ross, and the long coast of Sutherland to the very top of the map.\n\nAnd because a pilot never stops at a finish line if there is an island in sight, the last stamp will come from Kirkwall, across Scapa Flow. Fly the stages in order, and help Reg fill his second card.",
+    "uk": "Щороку сотні людей проходять, проїжджають велосипедом чи пробігають «Енд-ту-Енд» — усю Велику Британію від Лендс-Енду в Корнволлі до Джон-о'Ґроутс у Кейтнессі, понад вісімсот миль дорогами. Редж Марш подолав його на велосипеді 1979 року і досі тримає пошарпану картку зі штампами в рамці над верстатом. Сорок років в авіаційних ангарах залишили йому хворі коліна й жодного бажання знову крутити педалі.\n\nЙого донька Еллі, льотна інструкторка на маленькому корнвольському аеродромі, має кращу ідею. Вони пройдуть «Енд-ту-Енд» знову, разом, на клубному чотиримісному високоплані — і зберуть штамп на кожному аеродромі для благодійного фонду берегової охорони й рятувальних човнів, який Редж підтримує все життя. Правила гри: жодних великих аеропортів, де вистачить трав'яної смуги, орієнтир на кожному етапі й одна історія з ангарного минулого Реджа на кожній зупинці.\n\nМаршрут підіймається вздовж усього острова. Через пустища Бодмін і Дартмур до низин Сомерсету, повз Стоунгендж до найстаріших ангарів Англії в Олд-Сарумі, далі до старовинних літаків Олд-Вордена і до спітфайрівського аеродрому в Даксфорді. На північ — над Фенами й «бомбардувальним» Лінкольнширом, повз Йоркський собор і Дарем, уздовж узбережжя Нортумберленду до шотландського кордону. А тоді Гайленд: Скон, Кернгорми, Лох-Несс, Ейлен-Донан, дикі озера Вестер-Росса і довгий берег Сазерленду до самої верхівки мапи.\n\nІ оскільки пілот ніколи не зупиняється на фініші, коли на обрії видно острів, останній штамп буде з Кірквола, по той бік Скапа-Флоу. Пролетіть етапи по черзі й допоможіть Реджу заповнити другу картку."
+  },
+  "legs": [
+    {
+      "from": "EGHC",
+      "to": "EGLA",
+      "via": [
+        {
+          "name": { "en": "St Michael's Mount", "uk": "Гора Святого Михаїла" },
+          "lat": 50.1167,
+          "lon": -5.4778
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 1 — The first stamp.** The signpost at Land's End points north-east to John o' Groats, and Reg insists on a photograph beside it before he climbs in. The first stamp goes on the card in the little terminal, the cliffs drop into the Atlantic behind the runway, and the long way north begins with a short hop.\n\nFirst comes St Michael's Mount, the tidal island in Mount's Bay crowned by a castle and chapel, joined to Marazion by a causeway that appears only at low tide. Then across the spine of Cornwall to the granite uplands of Bodmin Moor.\n\n*Navigation:* depart Land's End and fly east along the south coast to Mount's Bay; circle wide of the Mount at 1,500 ft. Turn north-east across the peninsula, keeping clear of the RNAS Culdrose zone to the south, and follow the A30 towards Bodmin. Cruise 2,000 ft. Bodmin is a grass strip at about 650 ft on the edge of the moor; low cloud often sits on the hills.",
+        "uk": "**Етап 1 — Перший штамп.** Дороговказ у Лендс-Енді показує на північний схід, на Джон-о'Ґроутс, і Редж наполягає на фото біля нього, перш ніж сісти в кабіну. Перший штамп ставлять у крихітному терміналі, за смугою скелі обриваються в Атлантику, а довгий шлях на північ починається з короткого стрибка.\n\nСпершу — гора Святого Михаїла, припливний острів у затоці Маунтс-Бей із замком і каплицею на вершині; з Маразіоном його з'єднує дамба, що з'являється лише під час відпливу. Далі — через хребет Корнволлу до гранітних височин Бодмін-Мур.\n\n*Навігація:* після вильоту з Лендс-Енду йдіть на схід уздовж південного берега до Маунтс-Бей і обійдіть гору широким колом на 1500 футах. Потім поверніть на північний схід через півострів, тримаючись осторонь зони RNAS Калдроуз на півдні, і йдіть уздовж траси A30 до Бодміна. Крейсерська висота 2000 футів. Бодмін — трав'яна смуга на висоті близько 650 футів на краю пустища; на пагорбах часто лежить низька хмарність."
+      }
+    },
+    {
+      "from": "EGLA",
+      "to": "EGTU",
+      "via": [
+        {
+          "name": { "en": "Launceston Castle", "uk": "Замок Лонсестон" },
+          "lat": 50.6376,
+          "lon": -4.3614,
+          "q": "Q402848"
+        },
+        {
+          "name": { "en": "Powderham Castle", "uk": "Замок Паудергем" },
+          "lat": 50.643,
+          "lon": -3.46,
+          "q": "Q2106892"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 2 — Across the moors.** The round keep of Launceston Castle stands on its mound above the old gateway town of Cornwall, and beyond the Tamar lies Devon. Reg tells his first hangar story here: how as an apprentice he was sent to fetch \"a tin of propeller wash\" and searched the stores for an hour.\n\nAhead the high ground of Dartmoor fills the windscreen, brown and empty. Ellie keeps it on the right and follows its northern edge down to the estuary of the Exe, where Powderham Castle sits in its deer park by the water. Dunkeswell, in the Blackdown Hills, was a US Navy base in the Second World War; patrol Liberators flew from here over the Bay of Biscay.\n\n*Navigation:* from Bodmin head north-east to Launceston, then east along the A30 north of Dartmoor; do not cross the moor in poor visibility, as it rises above 2,000 ft. Descend to the Exe estuary at Powderham, then turn north-east past Exeter (keep out of its zone) to Dunkeswell. Cruise 2,500 ft. Dunkeswell sits on a ridge at about 850 ft.",
+        "uk": "**Етап 2 — Через пустища.** Кругла вежа замку Лонсестон стоїть на насипу над давнім «брамним» містом Корнволлу, а за річкою Тамар починається Девон. Тут Редж розповідає першу ангарну історію: як його, учня, послали по «банку пропелерного мила» і він годину нишпорив складом.\n\nПопереду лобове скло заповнюють бурі й порожні височини Дартмуру. Еллі лишає їх праворуч і йде вздовж північного краю до гирла Ексу, де біля води у своєму оленячому парку стоїть замок Паудергем. Данксвелл у пагорбах Блекдаун був у Другу світову базою ВМС США: звідси патрульні «Ліберейтори» літали над Біскайською затокою.\n\n*Навігація:* з Бодміна — на північний схід до Лонсестона, далі на схід уздовж A30 північніше Дартмуру; не перетинайте пустище за поганої видимості — воно здіймається понад 2000 футів. Знизьтеся до гирла Ексу біля Паудергема, потім поверніть на північний схід повз Ексетер (не заходьте в його зону) до Данксвелла. Крейсерська висота 2500 футів. Данксвелл лежить на хребті на висоті близько 850 футів."
+      }
+    },
+    {
+      "from": "EGTU",
+      "to": "EGLS",
+      "via": [
+        {
+          "name": { "en": "Glastonbury Abbey", "uk": "Гластонберійське абатство" },
+          "lat": 51.1461,
+          "lon": -2.7153,
+          "q": "Q544113"
+        },
+        {
+          "name": { "en": "Stonehenge", "uk": "Стоунгендж" },
+          "lat": 51.1789,
+          "lon": -1.8261,
+          "q": "Q39671"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 3 — Stones and hangars.** Over the flat Somerset Levels the Tor at Glastonbury rises like an island, with the ruined abbey at its foot; legend made it the Isle of Avalon. Then Salisbury Plain opens up, and in the middle of it the ring of Stonehenge, raised in stages from around 3000 BC and a World Heritage Site since 1986.\n\nOld Sarum, just north of Salisbury, opened as a military airfield in 1917 and is one of the oldest still flying; its First World War hangars are still in use. Reg walks along them with his hand on the timber doors, and for once has no joke ready.\n\n*Navigation:* north-east from Dunkeswell over the Levels to Glastonbury Tor, then east across Salisbury Plain. The plain holds large military danger areas — check their status, and pass Stonehenge to the north or south at 2,000 ft rather than circling low. Old Sarum lies beside the Iron Age hill fort of the same name; grass runway, and Boscombe Down's zone is just to the north.",
+        "uk": "**Етап 3 — Камені й ангари.** Над пласкими низинами Сомерсету пагорб Гластонбері-Тор здіймається, мов острів, а біля його підніжжя — руїни абатства; легенда називала це місце островом Авалон. Далі відкривається Солсберійська рівнина, а посеред неї — коло Стоунгенджу, яке зводили етапами приблизно з 3000 року до н. е.; з 1986 року це пам'ятка Світової спадщини.\n\nОлд-Сарум, одразу на північ від Солсбері, відкрили як військовий аеродром 1917 року, і це один із найстаріших досі діючих: його ангари часів Першої світової й досі в ужитку. Редж іде вздовж них, тримаючи руку на дерев'яних воротах, і вперше не має напоготові жарту.\n\n*Навігація:* з Данксвелла на північний схід над низинами до Гластонбері-Тор, потім на схід через Солсберійську рівнину. На рівнині великі військові небезпечні зони — перевірте їхній статус і проходьте Стоунгендж збоку на 2000 футах, не кружляючи низько. Олд-Сарум лежить поруч із городищем залізної доби з такою ж назвою; трав'яна смуга, на півночі — зона Боскомб-Дауна."
+      }
+    },
+    {
+      "from": "EGLS",
+      "to": "EGSU",
+      "via": [
+        {
+          "name": { "en": "Oxford Castle", "uk": "Оксфордський замок" },
+          "lat": 51.7518,
+          "lon": -1.2625,
+          "q": "Q2600886"
+        },
+        { "airport": "EGTH", "action": "low-pass", "lat": 52.0867, "lon": -0.3186 }
+      ],
+      "briefing": {
+        "en": "**Stage 4 — Old aeroplanes.** North over the chalk downs to Oxford, its dreaming spires and the old castle mound beside the river. Then a pilgrimage for any engineer: Old Warden, home of the Shuttleworth Collection, founded in memory of Richard Shuttleworth, a pilot killed in 1940. Its aeroplanes are not museum pieces but flying machines, kept airworthy by people like Reg.\n\nA gentle low pass over the grass, a wave to anyone watching from the hangars, and on to Duxford. Here, in 1938, No. 19 Squadron became the first RAF squadron to receive the Spitfire. Today the airfield is a branch of the Imperial War Museum, and the stamp comes with a cup of tea under a Lancaster's wing.\n\n*Navigation:* fly north-north-east from Old Sarum, staying west of the busy airspace around Brize Norton and Benson (talk to them), to Oxford. Then east-north-east past Bedford to Old Warden: a careful low pass, watching for display traffic, then east to Duxford. Cruise 2,500 ft; London airspace lies to the south, keep below it.",
+        "uk": "**Етап 4 — Старі літаки.** На північ над крейдяними пагорбами до Оксфорда з його «сонними шпилями» й давнім замковим насипом біля річки. Далі — паломництво для будь-якого інженера: Олд-Ворден, дім колекції Шаттлворта, заснованої на пам'ять про Річарда Шаттлворта, пілота, що загинув 1940 року. Тутешні літаки — не музейні експонати, а літальні машини, які тримають у робочому стані такі люди, як Редж.\n\nНеспішний прохід на малій висоті над травою, помах рукою тим, хто дивиться з ангарів, — і далі на Даксфорд. Тут 1938 року 19-та ескадрилья першою в RAF отримала «Спітфайри». Нині аеродром — філія Імперського воєнного музею, і штамп ставлять разом із чашкою чаю під крилом «Ланкастера».\n\n*Навігація:* з Олд-Сарума — на північ-північний схід, тримаючись заходу від жвавого простору довкола Брайз-Нортона й Бенсона (виходьте з ними на зв'язок), до Оксфорда. Потім на схід-північний схід повз Бедфорд до Олд-Вордена: обережний прохід над смугою з увагою до показового трафіку, далі на схід до Даксфорда. Крейсерська висота 2500 футів; на півдні — повітряний простір Лондона, тримайтеся під ним."
+      }
+    },
+    {
+      "from": "EGSU",
+      "to": "EGNW",
+      "via": [
+        {
+          "name": { "en": "Ely Cathedral", "uk": "Ілійський собор" },
+          "lat": 52.3986,
+          "lon": 0.2636
+        },
+        {
+          "name": { "en": "Lincoln Castle", "uk": "Лінкольнський замок" },
+          "lat": 53.2349,
+          "lon": -0.5409,
+          "q": "Q727760"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 5 — Bomber county.** The Fens are so flat that Ely Cathedral, the \"Ship of the Fens\", is visible from twenty miles away, its octagonal lantern floating above the drained fields. North of the Wash the land rises gently into Lincolnshire, where during the Second World War bomber airfields lay only a few miles apart.\n\nOn the ridge at Lincoln the cathedral and the castle face each other. Just to the north was RAF Scampton, from where No. 617 Squadron flew the Dams Raid in May 1943. Wickenby, a quiet former bomber station, gives Ellie the fifth stamp, and Reg a story about the night-shift fitters who kept those aircraft flying.\n\n*Navigation:* north from Duxford over Cambridge (keep clear of its zone) to Ely, then north-north-west across the Fens, passing west of the Wash. Follow the A15 to Lincoln, pass the cathedral ridge to the west at 2,000 ft, then a short run north-east to Wickenby. Watch for the military zones at Coningsby, Waddington and Cranwell. Paved runway at Wickenby.",
+        "uk": "**Етап 5 — Край бомбардувальників.** Фени такі пласкі, що Ілійський собор, «корабель Фенів», видно за двадцять миль: його восьмикутний ліхтар пливе над осушеними полями. На північ від затоки Вош земля плавно підіймається в Лінкольншир, де в Другу світову бомбардувальні аеродроми лежали за кілька миль один від одного.\n\nНа хребті в Лінкольні одне навпроти одного стоять собор і замок. Трохи північніше була база RAF Скемптон, звідки в травні 1943 року 617-та ескадрилья вилетіла на рейд на греблі. Тихий колишній бомбардувальний аеродром Вікенбі дає Еллі п'ятий штамп, а Реджу — привід розповісти про техніків нічної зміни, що тримали ті літаки в повітрі.\n\n*Навігація:* з Даксфорда на північ над Кембриджем (оминаючи його зону) до Ілі, далі на північ-північний захід над Фенами, західніше затоки Вош. Уздовж траси A15 до Лінкольна, хребет із собором проходьте із заходу на 2000 футах, потім коротко на північний схід до Вікенбі. Зважайте на військові зони Конінгсбі, Веддінгтона й Кранвелла. У Вікенбі бетонна смуга."
+      }
+    },
+    {
+      "from": "EGNW",
+      "to": "EGNG",
+      "via": [
+        {
+          "name": { "en": "York Minster", "uk": "Йоркський собор" },
+          "lat": 53.9619,
+          "lon": -1.0819,
+          "q": "Q252575"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 6 — The Minster.** Across the wide Humber and the flat Vale of York, the white towers of York Minster appear long before the city walls around them. It is one of the largest Gothic cathedrals in northern Europe, and its Great East Window is the size of a tennis court.\n\nReg has been quiet since Lincoln. He finally explains: his own father was a flight engineer in a Halifax squadron somewhere out here, and never talked about it. Ellie flies a slow, wide turn around the Minster so he can look as long as he wants.\n\nBagby is a friendly grass strip under the edge of the North York Moors, near the escarpment of Sutton Bank.\n\n*Navigation:* north-north-west from Wickenby, crossing the Humber west of Hull and the M62. Pass east of the Linton-on-Ouse and Church Fenton area and over York at 2,000 ft or above, then north up the Vale of York along the A19. Bagby lies just west of the A19 with the moors rising to the east; grass runway with a noticeable slope.",
+        "uk": "**Етап 6 — Мінстер.** Над широким Гамбером і рівною долиною Йорка білі вежі Йоркського собору з'являються задовго до міських мурів довкола них. Це один із найбільших готичних соборів Північної Європи, а його Велике східне вікно завбільшки з тенісний корт.\n\nВід Лінкольна Редж мовчить. Нарешті він пояснює: його батько був бортінженером ескадрильї «Галіфаксів» десь у цих краях і ніколи про це не розповідав. Еллі робить повільне широке коло над собором, щоб Редж міг дивитися, скільки захоче.\n\nБеґбі — привітна трав'яна смуга під краєм пустищ Норт-Йорк-Мурс, неподалік уступу Саттон-Бенк.\n\n*Навігація:* з Вікенбі на північ-північний захід, перетинаючи Гамбер на захід від Галла і трасу M62. Обійдіть зі сходу район Лінтон-он-Уз і проходьте над Йорком не нижче 2000 футів, далі на північ долиною Йорка вздовж траси A19. Беґбі — одразу на захід від A19, на сході здіймаються пустища; трав'яна смуга з помітним ухилом."
+      }
+    },
+    {
+      "from": "EGNG",
+      "to": "EG34",
+      "via": [
+        {
+          "name": { "en": "Durham Castle", "uk": "Даремський замок" },
+          "lat": 54.7749,
+          "lon": -1.5756,
+          "q": "Q752266"
+        },
+        {
+          "name": { "en": "Alnwick Castle", "uk": "Замок Алнік" },
+          "lat": 55.4158,
+          "lon": -1.7061,
+          "q": "Q1320427"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 7 — Castles of the north.** At Durham the River Wear loops almost all the way round a rocky peninsula, and on it stand the cathedral and the castle side by side, together a World Heritage Site. From the air it looks exactly like what it was built to be: a fortress of the prince-bishops guarding the north.\n\nBeyond the Tyne the land empties into Northumberland. Alnwick Castle, seat of the Percy family for seven centuries, became famous again as a film location for the Harry Potter films; Reg admits he has watched them all, twice, with his granddaughter.\n\nEshott is a grass airfield a few miles from the sea, the last English stamp.\n\n*Navigation:* north from Bagby past Teesside (call them for a zone transit or pass west of it) to Durham; pass the peninsula at 2,000 ft. Continue north, west of Newcastle's controlled airspace, then north-north-east to Alnwick and a short leg south-east to Eshott. Cruise 2,500 ft. Eshott: grass runway, coastal haar can roll in from the North Sea.",
+        "uk": "**Етап 7 — Замки Півночі.** У Даремі річка Вір майже повністю огинає скелястий півострів, і на ньому пліч-о-пліч стоять собор і замок — разом це пам'ятка Світової спадщини. З повітря видно, для чого їх будували: фортеця князів-єпископів, що стерегла північ.\n\nЗа Тайном земля порожніє — це Нортумберленд. Замок Алнік, родове гніздо Персі вже сім століть, знову прославився як місце зйомок фільмів про Гаррі Поттера; Редж зізнається, що бачив їх усі, двічі, разом з онукою.\n\nЕшотт — трав'яний аеродром за кілька миль від моря, останній англійський штамп.\n\n*Навігація:* з Беґбі на північ повз Тіссайд (запросіть транзит через зону або обійдіть її із заходу) до Дарема; півострів проходьте на 2000 футах. Далі на північ, західніше контрольованого простору Ньюкасла, потім на північ-північний схід до Алніка і коротко на південний схід до Ешотта. Крейсерська висота 2500 футів. В Ешотті трав'яна смуга; з Північного моря може насунути прибережний туман."
+      }
+    },
+    {
+      "from": "EG34",
+      "to": "EGPJ",
+      "via": [
+        {
+          "name": { "en": "Berwick Castle", "uk": "Замок Бервік" },
+          "lat": 55.7742,
+          "lon": -2.0119,
+          "q": "Q678714"
+        },
+        {
+          "name": { "en": "Bass Rock", "uk": "Скеля Басс-Рок" },
+          "lat": 56.0772,
+          "lon": -2.6411
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 8 — Over the border.** Berwick-upon-Tweed changed hands between England and Scotland many times in the Middle Ages; today the border runs just north of the town, and the arches of the Royal Border Bridge carry the railway high over the Tweed. Ellie waggles the wings as they cross into Scotland, and Reg pretends to show his passport.\n\nOff the East Lothian coast, the Bass Rock looks white from a distance — not with paint, but with the largest colony of northern gannets in the world. Then across the Firth of Forth to the Kingdom of Fife.\n\n*Navigation:* north up the Northumberland coast to Berwick, then follow the coast north-west past St Abb's Head. Keep the Bass Rock on your right at a respectful distance and height (seabird colony: no low flying). Cross the Firth of Forth east of Edinburgh's controlled airspace — ask for a zone transit if needed. Cruise 2,000 ft over the water. Fife (Glenrothes) is a small paved runway; hills rise to the west.",
+        "uk": "**Етап 8 — Через кордон.** Бервік-апон-Твід у Середньовіччі багато разів переходив від Англії до Шотландії й назад; нині кордон пролягає одразу на північ від міста, а арки Королівського прикордонного мосту несуть залізницю високо над Твідом. Перетинаючи кордон Шотландії, Еллі хитає крилами, а Редж удає, що показує паспорт.\n\nБіля узбережжя Східного Лотіану скеля Басс-Рок здалеку здається білою — не від фарби, а від найбільшої у світі колонії північних олуш. Далі — через затоку Ферт-оф-Форт до «королівства» Файф.\n\n*Навігація:* на північ уздовж берега Нортумберленду до Бервіка, далі берегом на північний захід повз мис Сент-Еббс-Гед. Басс-Рок лишіть праворуч на шанобливій відстані й висоті (пташина колонія — без низьких проходів). Затоку Форт перетинайте на схід від контрольованого простору Единбурга, за потреби запросіть транзит. Крейсерська висота над водою 2000 футів. Файф (Гленротс) — коротка бетонна смуга, на заході пагорби."
+      }
+    },
+    {
+      "from": "EGPJ",
+      "to": "EG38",
+      "via": [
+        {
+          "name": { "en": "Scone Palace", "uk": "Палац Скон" },
+          "lat": 56.4226,
+          "lon": -3.4381,
+          "q": "Q1269394"
+        },
+        {
+          "name": { "en": "Blair Castle", "uk": "Замок Блер" },
+          "lat": 56.7734,
+          "lon": -3.8575,
+          "q": "Q532627"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 9 — Into the Highlands.** Scone, just north of Perth, was where Scottish kings were crowned on the Stone of Destiny. From there the A9 and the railway climb the valley of the Tay and then the Garry, past the white walls of Blair Castle, into the mountains.\n\nThe road crosses the Pass of Drumochter, and Ellie stays below the cloud with the high tops on both sides. Reg, who usually talks without pause, falls silent at the scale of it. Feshiebridge is the home of a gliding club on the edge of the Cairngorms National Park, the largest national park in Britain.\n\n*Navigation:* north from Glenrothes past Perth to Scone, then follow the A9 up Strathtay and Glen Garry past Blair Atholl. The Drumochter pass tops out near 1,500 ft with hills over 3,000 ft on both sides — go only with a good cloud base, and turn back if it closes. Descend into Strathspey towards Kingussie and Feshiebridge. Grass runway at about 1,000 ft; watch for gliders and winch cables.",
+        "uk": "**Етап 9 — У Гайленд.** У Сконі, трохи на північ від Перта, на Камені долі коронували шотландських королів. Звідти траса A9 і залізниця підіймаються долиною Тею, а потім Гаррі, повз білі мури замку Блер, у гори.\n\nДорога перетинає перевал Драмохтер, і Еллі тримається під хмарами, а з обох боків — високі вершини. Редж, який зазвичай говорить без упину, замовкає від цього розмаху. Фешібридж — дім планерного клубу на краю національного парку Кернгорми, найбільшого національного парку Британії.\n\n*Навігація:* з Гленротса на північ повз Перт до Скона, далі вздовж A9 долинами Тею та Глен-Гаррі повз Блер-Атолл. Перевал Драмохтер сягає близько 1500 футів, а пагорби обабіч — понад 3000 — летіть лише за доброї нижньої межі хмар і повертайте назад, якщо вона закривається. Знизьтеся в долину Спею до Кінгассі й Фешібриджа. Трав'яна смуга на висоті близько 1000 футів; зважайте на планери й троси лебідки."
+      }
+    },
+    {
+      "from": "EG38",
+      "to": "XPLO",
+      "via": [
+        {
+          "name": { "en": "Urquhart Castle", "uk": "Замок Еркарт" },
+          "lat": 57.324,
+          "lon": -4.442,
+          "q": "Q913981"
+        },
+        {
+          "name": { "en": "Eilean Donan Castle", "uk": "Замок Ейлен-Донан" },
+          "lat": 57.2739,
+          "lon": -5.5161,
+          "q": "Q20816698"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 10 — The monster and the island castle.** Loch Ness is long, narrow and very deep, and from the air it looks like a dark crack in the Great Glen. On its western shore the ruins of Urquhart Castle stand on a point, the place where most monster photographs seem to be taken. Reg watches the water hopefully; nothing.\n\nWest through the glens to Eilean Donan, the little castle on a tidal island where three sea lochs meet, linked to the shore by a stone bridge. It was rebuilt in the early twentieth century from ruins and is now one of the most photographed places in Scotland. Plockton, a village of palm trees and whitewashed houses on Loch Carron, has a tiny airstrip on the hill.\n\n*Navigation:* north-west from Feshiebridge over the hills to Loch Ness, meeting it at Urquhart. Then west along Glen Moriston and Glen Shiel (high ground on both sides, cloud base matters) to Loch Duich and Eilean Donan. Continue north-west to Plockton. Cruise 3,500 ft over the hills. Plockton: short paved strip, 590 m, with turbulence off the hills in a westerly.",
+        "uk": "**Етап 10 — Чудовисько й острівний замок.** Лох-Несс довгий, вузький і дуже глибокий; з повітря він схожий на темну тріщину у Великій долині. На західному березі на мисі стоять руїни замку Еркарт — саме тут, здається, зроблено більшість фото чудовиська. Редж із надією вдивляється у воду — нічого.\n\nНа захід через долини до Ейлен-Донана, маленького замку на припливному острові, де сходяться три морські затоки; з берегом його з'єднує кам'яний міст. Його відбудували з руїн на початку XX століття, і тепер це одне з найчастіше фотографованих місць Шотландії. Плоктон — село з пальмами й побіленими будиночками на березі Лох-Каррон, із крихітною смугою на пагорбі.\n\n*Навігація:* з Фешібриджа на північний захід над пагорбами до Лох-Несса, виходячи на нього біля Еркарта. Далі на захід долинами Глен-Морістон і Глен-Шіл (обабіч високий рельєф, нижня межа хмар важлива) до Лох-Дуйх і Ейлен-Донана. Потім на північний захід до Плоктона. Крейсерська висота над горами 3500 футів. Плоктон — коротка бетонна смуга, 590 м; за західного вітру з пагорбів турбулентність."
+      }
+    },
+    {
+      "from": "XPLO",
+      "to": "X6KF",
+      "via": [
+        {
+          "name": { "en": "Loch Maree", "uk": "Лох-Марі" },
+          "lat": 57.6897,
+          "lon": -5.4575,
+          "q": "Q1310646"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 11 — The wild west.** This is the emptiest country of the whole journey. North of Plockton the mountains of Torridon stand straight out of the sea, and Loch Maree lies below Slioch and the long grey ridge of Beinn Eighe. In 1951 Beinn Eighe became Britain's first National Nature Reserve, to protect the old Caledonian pine forest on the loch shore.\n\nReg counts the roads he can see: one. Then the land softens towards the east coast, and the fields of the Black Isle appear. Knockbain Farm is a private grass strip near the Beauly Firth, and the farmer is waiting at the gate with the stamp pad.\n\n*Navigation:* north from Plockton over the hills to Loch Torridon, then north-east to Loch Maree; follow the loch south-east to Kinlochewe. Turn east along the A832 through Glen Docherty and Achnasheen down to Strathpeffer and the Beauly Firth, staying north of Inverness airspace. Cruise 3,500 ft over the mountains, descending towards the coast. Knockbain: short grass farm strip — fly an inspection pass before landing.",
+        "uk": "**Етап 11 — Дикий захід.** Це найпустельніший край усієї подорожі. На північ від Плоктона гори Торрідону встають просто з моря, а Лох-Марі лежить під Слоком і довгим сірим хребтом Бен-Ей. 1951 року Бен-Ей став першим національним природним заповідником Британії — щоб уберегти старий каледонський сосновий ліс на березі озера.\n\nРедж рахує дороги, які бачить внизу: одна. Тоді рельєф пом'якшується на схід, і з'являються поля Блек-Айлу. Нокбейн-Фарм — приватна трав'яна смуга біля затоки Боулі, і фермер уже чекає біля воріт із печаткою.\n\n*Навігація:* з Плоктона на північ над горами до Лох-Торрідон, далі на північний схід до Лох-Марі; уздовж озера на південний схід до Кінлохʼю. Поверніть на схід уздовж траси A832 через Глен-Догерті й Ахнашін до Стратпеффера і затоки Боулі, тримаючись на північ від простору Інвернесса. Крейсерська висота над горами 3500 футів зі зниженням до узбережжя. Нокбейн — коротка трав'яна фермерська смуга; перед посадкою пройдіть над нею для огляду."
+      }
+    },
+    {
+      "from": "X6KF",
+      "to": "EGPC",
+      "via": [
+        {
+          "name": { "en": "Dunrobin Castle", "uk": "Замок Данробін" },
+          "lat": 57.9817,
+          "lon": -3.9455,
+          "q": "Q946702"
+        },
+        {
+          "name": { "en": "John o' Groats", "uk": "Джон-о'Ґроутс" },
+          "lat": 58.6373,
+          "lon": -3.0689
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 12 — The finish line.** Up the coast of Sutherland, past the fairy-tale turrets of Dunrobin Castle, seat of the earls and dukes of Sutherland, and on along a shore of empty beaches and the Caithness flagstone cliffs.\n\nAt John o' Groats there is another signpost, the twin of the one at Land's End. Ellie flies a slow circle around it, and Reg, with the old 1979 card on his knee, ticks the last box of the first one. Then a few more miles south to Wick, where the twelfth stamp goes on the new card. Officially, the End to End is done.\n\n*Navigation:* from Knockbain head north-east across the Cromarty and Dornoch Firths (keep clear of the Tain bombing range when active) to Dunrobin. Follow the coast north-east past Helmsdale and on across the flat Caithness moorland to Duncansby Head and John o' Groats. Turn south down the coast to Wick. Cruise 2,000 ft. Wick has a long paved runway; strong crosswinds are common.",
+        "uk": "**Етап 12 — Фінішна лінія.** Угору берегом Сазерленду, повз казкові башточки замку Данробін, резиденції графів і герцогів Сазерлендських, і далі вздовж порожніх пляжів та плитняку кейтнесських скель.\n\nУ Джон-о'Ґроутс стоїть ще один дороговказ — близнюк того, що в Лендс-Енді. Еллі робить над ним повільне коло, а Редж зі старою карткою 1979 року на коліні ставить галочку в останній клітинці першої. Тоді ще кілька миль на південь до Віка, де на нову картку лягає дванадцятий штамп. Офіційно «Енд-ту-Енд» пройдено.\n\n*Навігація:* з Нокбейна на північний схід через затоки Кромарті й Дорнох (оминайте полігон Тейн, коли він активний) до Данробіна. Далі берегом на північний схід повз Гелмсдейл і над рівними пустищами Кейтнессу до мису Дансбі-Гед і Джон-о'Ґроутс. Поверніть на південь уздовж берега до Віка. Крейсерська висота 2000 футів. У Віку довга бетонна смуга; часто сильний боковий вітер."
+      }
+    },
+    {
+      "from": "EGPC",
+      "to": "EGPA",
+      "via": [
+        {
+          "name": { "en": "Scapa Flow", "uk": "Скапа-Флоу" },
+          "lat": 58.9,
+          "lon": -3.05
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 13 — One more island.** \"A pilot never stops at a finish line,\" says Ellie, \"if there's an island in sight.\" Across the Pentland Firth, where the tide races between the Atlantic and the North Sea, lie the Orkney Islands.\n\nScapa Flow, the great natural harbour inside the islands, was the base of the British Grand Fleet in the First World War. On 21 June 1919 the interned German High Seas Fleet was scuttled here by its own crews; some of the wrecks still lie on the bottom and are visited by divers. In Kirkwall, the red sandstone St Magnus Cathedral, founded in 1137, rises over the roofs. The last stamp of the journey goes on the card, and Reg frames it beside the first.\n\n*Navigation:* north from Wick across the Pentland Firth, passing Stroma, to South Ronaldsay. Fly up the eastern side of Scapa Flow at 2,000 ft, with Hoy's high cliffs to the west, then over the Churchill Barriers to Kirkwall. Strong winds and fast-changing weather over the firth; carry life jackets. Kirkwall has a paved runway close to the town.",
+        "uk": "**Етап 13 — Ще один острів.** «Пілот ніколи не зупиняється на фініші, — каже Еллі, — якщо на обрії видно острів». За протокою Пентленд-Ферт, де приплив мчить між Атлантикою і Північним морем, лежать Оркнейські острови.\n\nСкапа-Флоу, велика природна гавань усередині архіпелагу, у Першу світову була базою британського Гранд-флоту. 21 червня 1919 року інтернований німецький Флот відкритого моря затопили тут власні екіпажі; частина уламків досі лежить на дні, і до них спускаються дайвери. У Кірквол над дахами здіймається собор Святого Магнуса з червоного пісковику, закладений 1137 року. Останній штамп подорожі лягає на картку, і Редж вставляє її в рамку поруч із першою.\n\n*Навігація:* з Віка на північ через Пентленд-Ферт повз острів Строма до Саут-Роналдсея. Летіть уздовж східного боку Скапа-Флоу на 2000 футах — на заході високі скелі Гоя, — потім над дамбами Черчилля до Кірквола. Над протокою сильний вітер і швидкі зміни погоди; майте рятувальні жилети. У Кірквола бетонна смуга поруч із містом."
+      }
+    }
+  ],
+  "sources": []
+}

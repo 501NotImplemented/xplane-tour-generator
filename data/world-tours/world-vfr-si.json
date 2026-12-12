@@ -1,0 +1,191 @@
+{
+  "id": "world-vfr-si",
+  "countries": ["SI"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Slovenia: The Honey Map",
+    "uk": "Словенія: Медова мапа"
+  },
+  "summary": {
+    "en": "A young bee scientist from Ljubljana flies across Slovenia to collect honey samples from beekeepers in every region for a national honey map. Eight legs from the Adriatic and the Karst caves through the Julian Alps and the capital to the vineyards of Styria and the plain of Prekmurje.",
+    "uk": "Молода дослідниця бджіл із Любляни облітає Словенію, щоб зібрати зразки меду в пасічників кожного регіону для національної медової мапи. Вісім етапів від Адріатики й карстових печер через Юлійські Альпи та столицю до виноградників Штирії й рівнини Прекмур'я."
+  },
+  "story": {
+    "en": "Few nations love bees the way Slovenia does. One in every couple of hundred Slovenes keeps bees; the native Carniolan honey bee is the only one allowed in the country; old hives were decorated with painted front panels showing saints, hunters and village jokes. Anton Janša, born in 1734 in the village of Breznica under the Karavanke mountains, became the first teacher of beekeeping at the imperial court in Vienna, and his birthday, 20 May, is now celebrated as World Bee Day.\n\nMaja Novak, a fictional researcher at an institute in Ljubljana, has been given a project that sounds simple: a honey map of Slovenia. Each region has its own flowers, and therefore its own honey — sage and heather on the Karst, lime and chestnut in the hills, fir honeydew in the high forests, buckwheat and acacia on the plains. She needs a sample from every corner of the country, and she needs them fresh.\n\nThe roads would take two weeks. Maja has a pilot's licence and a friend at the Portorož flying club with a small high-wing aircraft and a cargo net that holds exactly forty jars. So the honey survey becomes a flying journey: from the salt pans of Piran over the caves of the Karst, up the emerald Soča into the Julian Alps, past Triglav to Bled and Janša's village, down to the cave of Postojna and the capital, through the green hills of Dolenjska, the castles of the Counts of Celje, the forests of Pohorje and the old vine of Maribor, to the flat fields of Prekmurje.\n\nEach leg brings one more jar. Fly them in order, mind the turbulence over the Alps, and do not let the honey spill.",
+    "uk": "Мало який народ любить бджіл так, як словенці. Бджіл тримає приблизно кожен двохсотий словенець; місцева карніольська бджола — єдина, яку дозволено розводити в країні; старі вулики прикрашали мальованими передніми дошками зі святими, мисливцями й сільськими жартами. Антон Янша, народжений 1734 року в селі Брезниця під горами Караванке, став першим учителем бджільництва при імператорському дворі у Відні, а його день народження, 20 травня, нині відзначають як Всесвітній день бджіл.\n\nМая Новак, вигадана дослідниця одного з люблянських інститутів, отримала проєкт, що звучить просто: медова мапа Словенії. Кожен край має свої квіти, а отже, і свій мед — шавлія й верес на Карсті, липа й каштан на пагорбах, ялицева падь у високих лісах, гречка й акація на рівнинах. Їй потрібен зразок із кожного куточка країни, і то свіжий.\n\nДорогами це забрало б два тижні. У Маї є пілотське посвідчення й друг в аероклубі Порторожа з маленьким високопланом і вантажною сіткою, в яку вміщається рівно сорок банок. Тож медове дослідження стає льотною подорожжю: від соляних полів Пірана над печерами Карсту, вгору смарагдовою Сочею в Юлійські Альпи, повз Триглав до Бледа і села Янші, вниз до Постойнської печери й столиці, крізь зелені пагорби Доленьської, повз замки графів Цельських, ліси Похор'я і стару лозу Марибора — до пласких полів Прекмур'я.\n\nКожен етап — ще одна банка. Пролетіть їх по черзі, зважайте на турбулентність над Альпами й не розлийте мед."
+  },
+  "legs": [
+    {
+      "from": "LJPZ",
+      "to": "LJAJ",
+      "via": [
+        {
+          "name": { "en": "Piran", "uk": "Піран" },
+          "lat": 45.5283,
+          "lon": 13.5683
+        },
+        {
+          "name": { "en": "Škocjan Caves", "uk": "Шкоцянські печери" },
+          "lat": 45.6633,
+          "lon": 13.9895
+        }
+      ],
+      "briefing": {
+        "en": "**Jar 1 — Sage of the Karst.** The journey starts at the sea, on Slovenia's short stretch of the Adriatic. Piran sits on the tip of its peninsula like a little Venice, its bell tower over Tartini Square, and beside the airfield lie the old Sečovlje salt pans, still worked by hand.\n\nInland the land climbs steeply onto the Karst, the limestone plateau that gave its name to every karst landscape in the world. Here the Reka river disappears underground into the Škocjan Caves, one of the largest known underground canyons, a World Heritage Site since 1986. Nearby is Lipica, where the white Lipizzaner horses have been bred since 1580. The first jar is Karst honey, protected by its own designation of origin, from a beekeeper who keeps his hives between the dry-stone walls.\n\n*Navigation:* from Portorož fly north-west along the coast to Piran (pass at 1,500 ft, the Italian and Croatian borders are close), then turn east over Koper and climb onto the Karst plateau to the Škocjan Caves near Divača. Turn north across the Vipava valley to Ajdovščina. Cruise 3,000 ft. In a bora wind expect violent turbulence in the Vipava valley; Ajdovščina is a grass airfield under the steep wall of Nanos.",
+        "uk": "**Банка 1 — Шавлія Карсту.** Подорож починається біля моря, на короткій словенській ділянці Адріатики. Піран сидить на кінчику свого півострова, мов маленька Венеція, з дзвіницею над площею Тартіні, а поруч з аеродромом лежать старі соляні поля Сечовлє, де сіль і досі добувають вручну.\n\nУглиб країни земля круто підіймається на Карст — вапнякове плато, що дало назву всім карстовим ландшафтам світу. Тут річка Река зникає під землею в Шкоцянських печерах, одному з найбільших відомих підземних каньйонів, з 1986 року пам'ятці Світової спадщини. Поруч Ліпиця, де з 1580 року розводять білих ліпіцанських коней. Перша банка — карстовий мед із захищеним найменуванням походження, від пасічника, що тримає вулики між сухими кам'яними мурами.\n\n*Навігація:* з Порторожа на північний захід уздовж берега до Пірана (на 1500 футах; італійський і хорватський кордони поруч), потім на схід над Копером і вгору на Карстове плато до Шкоцянських печер біля Дивачі. Поверніть на північ через долину Віпави до Айдовщини. Крейсерська висота 3000 футів. За вітру бора у Віпавській долині чекайте на дуже сильну турбулентність; Айдовщина — трав'яний аеродром під крутою стіною Наноса."
+      }
+    },
+    {
+      "from": "LJAJ",
+      "to": "LJBO",
+      "via": [
+        {
+          "name": {
+            "en": "Kostanjevica Monastery, Nova Gorica",
+            "uk": "Монастир Костаньєвиця, Нова Гориця"
+          },
+          "lat": 45.9499,
+          "lon": 13.6366,
+          "q": "Q914189"
+        }
+      ],
+      "briefing": {
+        "en": "**Jar 2 — Up the emerald river.** West down the Vipava valley to Nova Gorica, where the Franciscan monastery of Kostanjevica on its hill keeps the tombs of the last Bourbon kings of France and a famous collection of old Bourbon roses. Just across the border lies Gorizia, where on 25 November 1909 Edvard Rusjan made the first powered flight by a Slovene, in an aircraft he had built with his brother. Maja's pilot friend tips his wings in salute.\n\nThen north up the Soča, a river of unreal emerald green between white gravel banks. During the First World War this valley was the Isonzo front, and near Kobarid the battle of Caporetto was fought in 1917. Today rafters and kayakers float through it. The second jar is chestnut honey, dark and bitter, from a farm above Kobarid.\n\n*Navigation:* from Ajdovščina fly west along the Vipava valley to Nova Gorica, staying on the Slovenian side of the border. Turn north and follow the Soča valley past Kanal, Tolmin and Kobarid, with Krn rising to the east, to Bovec. Cruise 3,500 ft — the valley is narrow and the mountains rise to over 6,500 ft. Bovec: grass runway in a basin surrounded by high peaks; expect gliders and paragliders.",
+        "uk": "**Банка 2 — Угору смарагдовою рікою.** На захід Віпавською долиною до Нової Гориці, де на пагорбі францисканський монастир Костаньєвиця береже гробниці останніх Бурбонів — королів Франції — і знамениту колекцію старовинних бурбонських троянд. Одразу за кордоном — Гориція, де 25 листопада 1909 року Едвард Русян виконав перший моторний політ словенця на літаку, який збудував разом із братом. Друг Маї хитає крилами на знак шани.\n\nДалі на північ угору Сочею — рікою неймовірного смарагдового кольору між білими галечниками. У Першу світову цією долиною проходив Ізонцький фронт, а біля Кобарида 1917 року точилася битва під Капоретто. Нині тут сплавляються рафтери й каякери. Друга банка — каштановий мед, темний і гіркуватий, з хутора над Кобаридом.\n\n*Навігація:* з Айдовщини на захід Віпавською долиною до Нової Гориці, тримаючись словенського боку кордону. Поверніть на північ і йдіть долиною Сочі повз Канал, Толмин і Кобарид — на сході здіймається Крн — до Бовця. Крейсерська висота 3500 футів: долина вузька, гори вищі за 6500 футів. Бовець — трав'яна смуга в улоговині серед високих вершин; зважайте на планери й парапланеристів."
+      }
+    },
+    {
+      "from": "LJBO",
+      "to": "LJBL",
+      "via": [
+        {
+          "name": { "en": "Mangart", "uk": "Мангарт" },
+          "lat": 46.44,
+          "lon": 13.6539,
+          "q": "Q1890215"
+        },
+        {
+          "name": { "en": "Peričnik Falls", "uk": "Водоспад Перичник" },
+          "lat": 46.4392,
+          "lon": 13.9006,
+          "q": "Q2090895"
+        }
+      ],
+      "briefing": {
+        "en": "**Jar 3 — Under Triglav.** The most beautiful leg and the most demanding. North out of the Bovec basin, past the great limestone face of Mangart on the Italian border, and over the high valley of the Sava Dolinka. To the south rises Triglav, at 2,864 metres the highest mountain of Slovenia; its three-headed silhouette is on the national flag and coat of arms. Below its vast north face the Peričnik waterfall drops into the Vrata valley.\n\nThen down past Lake Bled, its island church and its castle on a cliff, to Lesce. A few kilometres away, in Breznica, Anton Janša was born in 1734, and in nearby Radovljica a museum of beekeeping keeps hundreds of painted hive panels. The third jar is from a hive standing in Janša's own village: Alpine flower honey, pale and fragrant.\n\n*Navigation:* from Bovec climb to at least 7,500 ft before leaving the basin, then fly north-east over the Predel or Vršič area, passing south of Mangart, to the upper Sava valley near Kranjska Gora. Turn east down the valley, passing north of Triglav and over the mouth of the Vrata valley, then descend past Bled to Lesce. Only in good weather — clouds on the peaks mean go round. Lesce-Bled: paved runway, gliding traffic.",
+        "uk": "**Банка 3 — Під Триглавом.** Найкрасивіший етап і найвибагливіший. На північ з улоговини Бовця, повз величезну вапнякову стіну Мангарта на італійському кордоні, і над високою долиною Сави Долинки. На півдні здіймається Триглав — 2864 метри, найвища гора Словенії; його триголовий силует є на державному прапорі й гербі. Під його велетенською північною стіною водоспад Перичник падає в долину Врата.\n\nДалі вниз повз Бледське озеро з острівною церквою й замком на скелі — до Лесце. За кілька кілометрів, у Брезниці, 1734 року народився Антон Янша, а в сусідній Радовлиці музей бджільництва зберігає сотні мальованих вуликових дошок. Третя банка — з вулика в рідному селі Янші: альпійський квітковий мед, світлий і запашний.\n\n*Навігація:* з Бовця наберіть щонайменше 7500 футів, перш ніж покинути улоговину, потім на північний схід через район Предела або Вршича, південніше Мангарта, до верхньої долини Сави біля Кранської Гори. Поверніть на схід униз долиною, північніше Триглава, над гирлом долини Врата, і знижуйтеся повз Блед до Лесце. Лише в добру погоду: хмари на вершинах — обходьте. Лесце-Блед — бетонна смуга, рух планерів."
+      }
+    },
+    {
+      "from": "LJBL",
+      "to": "LJPO",
+      "via": [
+        {
+          "name": { "en": "Wild Lake", "uk": "Дике озеро" },
+          "lat": 45.9822,
+          "lon": 14.0281,
+          "q": "Q3110294"
+        },
+        {
+          "name": { "en": "Postojna Cave", "uk": "Постойнська печера" },
+          "lat": 45.7826,
+          "lon": 14.2036
+        }
+      ],
+      "briefing": {
+        "en": "**Jar 4 — The dragon's cave.** South over the wooded hills of the Škofja Loka highlands to Idrija, the old mercury-mining town, and the Wild Lake beside it: a small, deep green pool at the foot of a cliff, the mouth of an underground river that sometimes surges up like a fountain after heavy rain.\n\nThen across the forests to Postojna. Beneath the town lies Postojna Cave, more than twenty kilometres of passages, where visitors ride an underground railway. It is home to the olm, a blind, pale salamander that lives its whole long life in darkness; people once believed these were baby dragons washed out of the caves. The fourth jar is fir honeydew from the high forests nearby — almost black, with a taste of resin.\n\n*Navigation:* from Lesce fly south past Kranj (keep west of Ljubljana's control zone) over the hills to Idrija, where Wild Lake lies at the foot of a cliff just south of the town; pass at 3,000 ft. Continue south-east over the forested plateau to Postojna. Cruise 3,500 ft over the hills. Postojna airfield is a grass strip north of the town, at about 1,800 ft elevation; the motorway runs close by.",
+        "uk": "**Банка 4 — Печера дракона.** На південь над лісистими пагорбами Шкофьєлоцького нагір'я до Ідриї — старого міста ртутних копалень — і до Дикого озера поруч: маленького глибокого зеленого плеса під скелею, гирла підземної ріки, що після сильних дощів часом б'є вгору, мов фонтан.\n\nДалі над лісами до Постойни. Під містом — Постойнська печера, понад двадцять кілометрів ходів, якими відвідувачі їдуть підземною залізницею. Тут живе протей — сліпа бліда саламандра, що все своє довге життя проводить у темряві; колись люди вірили, що це дитинчата драконів, вимиті з печер. Четверта банка — ялицева падь із високих лісів поблизу: майже чорна, зі смаком живиці.\n\n*Навігація:* з Лесце на південь повз Крань (тримаючись заходу від контрольованої зони Любляни) над пагорбами до Ідриї, де Дике озеро лежить під скелею одразу на південь від міста; проходьте на 3000 футах. Далі на південний схід над лісистим плато до Постойни. Над пагорбами — 3500 футів. Аеродром Постойна — трав'яна смуга на північ від міста, на висоті близько 1800 футів; поруч проходить автомагістраль."
+      }
+    },
+    {
+      "from": "LJPO",
+      "to": "XLJ000A",
+      "via": [
+        {
+          "name": { "en": "Ljubljana Castle", "uk": "Люблянський замок" },
+          "lat": 46.0487,
+          "lon": 14.5086,
+          "q": "Q2075156"
+        }
+      ],
+      "briefing": {
+        "en": "**Jar 5 — The capital's rooftops.** North-east over the Ljubljana Marshes, where the remains of prehistoric pile dwellings were found and where one of the oldest wooden wheels in the world was discovered. Then Ljubljana itself: a small, green capital on the Ljubljanica river, with the castle on its hill above the old town, the bridges and riverside colonnades designed by the architect Jože Plečnik, and the dragon that guards the city's coat of arms. In 2016 it was the European Green Capital.\n\nThe fifth jar comes from the city's rooftops: lime-blossom honey from hives on top of an office building in the centre. Maja's institute is a few streets away, and she drops off the first four jars on the way — well, almost: the airfield at Šentvid pri Stični is just east of the city, among the hills of Dolenjska.\n\n*Navigation:* from Postojna fly north-east along the motorway over the Ljubljana Marshes to Ljubljana; request a crossing of the control zone and pass the castle hill at 2,500 ft, as instructed. Continue east along the motorway towards Grosuplje and Ivančna Gorica to Šentvid pri Stični. Cruise 2,500 ft. Grass strip in rolling country; the Cistercian abbey of Stična is nearby.",
+        "uk": "**Банка 5 — Дахи столиці.** На північний схід над Люблянськими болотами, де знайшли рештки доісторичних палевих поселень і одне з найдавніших дерев'яних коліс у світі. А тоді сама Любляна: маленька зелена столиця на річці Любляниці, із замком на пагорбі над старим містом, мостами й набережними колонадами архітектора Йоже Плечника та драконом, що стереже міський герб. 2016 року вона була Зеленою столицею Європи.\n\nП'ята банка — з міських дахів: липовий мед із вуликів на даху офісної будівлі в центрі. Маїн інститут за кілька вулиць звідти, і дорогою вона завозить перші чотири банки — ну, майже: аеродром Шентвід-при-Стичні лежить одразу на схід від міста, серед пагорбів Доленьської.\n\n*Навігація:* з Постойни на північний схід уздовж автомагістралі над Люблянськими болотами до Любляни; запросіть проліт через контрольовану зону й пройдіть замковий пагорб на 2500 футах за вказівками. Далі на схід уздовж автомагістралі через Гросуплє й Іванчну Горицю до Шентвіда-при-Стичні. Крейсерська висота 2500 футів. Трав'яна смуга серед пагорбів; неподалік цистерціанське абатство Стична."
+      }
+    },
+    {
+      "from": "XLJ000A",
+      "to": "XLJ0005",
+      "via": [
+        {
+          "name": { "en": "Novo Mesto Cathedral", "uk": "Собор Ново-Место" },
+          "lat": 45.8034,
+          "lon": 15.1668,
+          "q": "Q5429578"
+        },
+        {
+          "name": { "en": "Sveta Gera (Gorjanci)", "uk": "Света Гера (Горьянці)" },
+          "lat": 45.7598,
+          "lon": 15.3182,
+          "q": "Q3047978"
+        }
+      ],
+      "briefing": {
+        "en": "**Jar 6 — Across the Gorjanci.** South-east over the soft green hills of Dolenjska, dotted with vineyards and little white churches on every hilltop, to Novo Mesto on a loop of the Krka. The town is known for the bronze situlae, decorated Iron Age vessels found in its ancient graves, and its cathedral stands on the hill above the river.\n\nBeyond rises the long wooded ridge of the Gorjanci, with Sveta Gera at its highest point, and on the far side lies Bela Krajina, the \"White Carniola\", a land of birch groves, vineyards and folk songs. The sixth jar is acacia honey, clear as glass, from a beekeeper in Metlika whose hives stand among the vines.\n\n*Navigation:* from Šentvid pri Stični fly south-east along the Krka valley to Novo Mesto, passing the cathedral at 2,000 ft above the town. Continue south-east and cross the Gorjanci ridge west of Sveta Gera (summit near 3,800 ft, on the border with Croatia — do not cross the border), then descend into Bela Krajina to Metlika. Metlika-Prilozje is a short grass strip close to the Kolpa river and the border.",
+        "uk": "**Банка 6 — Через Горьянці.** На південний схід над м'якими зеленими пагорбами Доленьської, всіяними виноградниками й маленькими білими церквами на кожній вершині, до Ново-Места на петлі Крки. Місто відоме бронзовими ситулами — оздобленими посудинами залізної доби, знайденими в давніх похованнях, — а його собор стоїть на пагорбі над рікою.\n\nДалі здіймається довгий лісистий хребет Горьянці з найвищою точкою Света Гера, а по той бік лежить Бела Країна, «Біла Країна» — край березових гаїв, виноградників і народних пісень. Шоста банка — акацієвий мед, прозорий, як скло, від пасічника з Метлики, чиї вулики стоять серед лоз.\n\n*Навігація:* з Шентвіда-при-Стичні на південний схід долиною Крки до Ново-Места; собор проходьте на 2000 футах над містом. Далі на південний схід і перетніть хребет Горьянці західніше Свети Гери (вершина близько 3800 футів, на кордоні з Хорватією — кордон не перетинайте), потім знижуйтеся в Белу Країну до Метлики. Метлика-Приложє — коротка трав'яна смуга поблизу річки Колпи й кордону."
+      }
+    },
+    {
+      "from": "XLJ0005",
+      "to": "LJCL",
+      "via": [
+        {
+          "name": { "en": "Brežice Castle", "uk": "Брежицький замок" },
+          "lat": 45.9016,
+          "lon": 15.5923,
+          "q": "Q3402579"
+        },
+        {
+          "name": { "en": "Celje Castle", "uk": "Целеський замок" },
+          "lat": 46.2197,
+          "lon": 15.2717,
+          "q": "Q3355366"
+        }
+      ],
+      "briefing": {
+        "en": "**Jar 7 — The castles of the counts.** North-east back over the Gorjanci to the wide valley of the Sava, where the Krka joins it. At Brežice stands a Renaissance castle whose great Knights' Hall is painted from floor to ceiling with frescoes; the town lies near the confluence of the two rivers.\n\nThen north through the hills of Kozjansko to Celje, Slovenia's third city. On a crag above the Savinja stand the ruins of the Old Castle of Celje, seat of the Counts of Celje, a family that in the fourteenth and fifteenth centuries rose to be among the most powerful in Central Europe; their three golden stars are part of Slovenia's coat of arms today. The seventh jar is buckwheat honey, dark and strong, from the Savinja valley, famous also for its hop gardens.\n\n*Navigation:* from Metlika fly north-east, crossing the Gorjanci east of Sveta Gera, to Brežice on the Sava — the military airfield of Cerklje ob Krki lies just to the west: talk to them. Then turn north-west over the hills of Kozjansko to Celje; pass the Old Castle on its crag south-east of the city at 2,500 ft. Celje airfield is a grass strip on the western side of the city.",
+        "uk": "**Банка 7 — Замки графів.** На північний схід знову через Горьянці до широкої долини Сави, куди впадає Крка. У Брежицях стоїть ренесансний замок, чия велика Лицарська зала від підлоги до стелі розписана фресками; місто лежить біля злиття двох рік.\n\nДалі на північ через пагорби Козьянсько до Целє, третього міста Словенії. На скелі над Савинєю стоять руїни Старого замку Целє — резиденції графів Цельських, роду, що в XIV–XV століттях став одним із наймогутніших у Центральній Європі; їхні три золоті зірки нині є на гербі Словенії. Сьома банка — гречаний мед, темний і міцний, із долини Савині, знаної ще й своїми хмільниками.\n\n*Навігація:* з Метлики на північний схід, перетинаючи Горьянці східніше Свети Гери, до Брежиць на Саві — одразу на захід військовий аеродром Церклє-об-Крки: виходьте з ним на зв'язок. Потім на північний захід над пагорбами Козьянсько до Целє; Старий замок на скелі на південний схід від міста проходьте на 2500 футах. Аеродром Целє — трав'яна смуга на західному боці міста."
+      }
+    },
+    {
+      "from": "LJCL",
+      "to": "LJMS",
+      "via": [
+        {
+          "name": { "en": "Rogla", "uk": "Рогла" },
+          "lat": 46.4525,
+          "lon": 15.3336,
+          "q": "Q128857"
+        },
+        {
+          "name": { "en": "Maribor Castle", "uk": "Мариборський замок" },
+          "lat": 46.5608,
+          "lon": 15.6486,
+          "q": "Q9386678"
+        },
+        {
+          "name": { "en": "Ptuj Castle", "uk": "Птуйський замок" },
+          "lat": 46.4214,
+          "lon": 15.8677,
+          "q": "Q7257119"
+        }
+      ],
+      "briefing": {
+        "en": "**Jar 8 — The old vine and the plain.** North over the dark forests of Pohorje, past Rogla, where the plateau tops out at about 1,500 metres among spruce woods and peat bogs, and down to Maribor on the Drava. In the old riverside quarter of Lent grows the Old Vine, more than four hundred years old and recognised as the oldest vine in the world still bearing grapes.\n\nDown the Drava to Ptuj, the oldest town in Slovenia, built on the Roman town of Poetovio, with its castle on the hill above the river. Then out onto the flat plain of Prekmurje, the land beyond the Mura, of storks, pumpkin fields and dark pumpkin-seed oil. The last jar, from a village near Murska Sobota, is sunflower honey, bright as the fields. Forty jars, says Maja, counting: the honey map is complete.\n\n*Navigation:* from Celje climb north over Pohorje (high ground near 5,000 ft) passing Rogla to the east, then descend to Maribor; pass the castle north of the river at 2,000 ft, keeping clear of Maribor airport's zone to the south-east. Follow the Drava south-east to Ptuj and Lake Ptuj, then fly north-east across the Slovenske gorice hills and the Mura to Murska Sobota. Grass runway on the flat plain.",
+        "uk": "**Банка 8 — Стара лоза і рівнина.** На північ над темними лісами Похор'я, повз Роглу, де плато сягає близько 1500 метрів серед смерекових лісів і торфовищ, і вниз до Марибора на Драві. У старому прибережному кварталі Лент росте Стара лоза: їй понад чотириста років, і її визнано найстарішою у світі лозою, що досі родить виноград.\n\nВниз Дравою до Птуя — найстарішого міста Словенії, що постало на місці римського Петовіона, із замком на пагорбі над рікою. Далі — на пласку рівнину Прекмур'я, «краю за Мурою», з лелеками, гарбузовими полями й темною гарбузовою олією. Остання банка, із села біля Мурської Соботи, — соняшниковий мед, яскравий, як поля. Сорок банок, рахує Мая: медову мапу завершено.\n\n*Навігація:* із Целє наберіть висоту на північ над Похор'ям (рельєф близько 5000 футів), лишаючи Роглу на сході, і знижуйтеся до Марибора; замок на північ від ріки проходьте на 2000 футах, оминаючи зону аеропорту Марибор на південному сході. Уздовж Драви на південний схід до Птуя й Птуйського озера, потім на північний схід над пагорбами Словенське Горице й Мурою до Мурської Соботи. Трав'яна смуга на рівнині."
+      }
+    }
+  ],
+  "sources": []
+}

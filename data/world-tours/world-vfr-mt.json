@@ -1,0 +1,153 @@
+{
+  "id": "world-vfr-mt",
+  "countries": ["MT", "IT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Malta and Sicily: Postcards for Nonna",
+    "uk": "Мальта й Сицилія: Листівки для бабусі"
+  },
+  "summary": {
+    "en": "A young pilot flies his Maltese grandmother from Palermo, round the temples of Sicily, back to the island where she was born, and on along the old sea road of St Paul to the Strait of Messina. Five legs, two islands, and a postcard written at every stop.",
+    "uk": "Молодий пілот везе свою бабусю-мальтійку з Палермо повз храми Сицилії на острів, де вона народилася, а далі давнім морським шляхом апостола Павла до Мессінської протоки. П'ять етапів, два острови й листівка, написана на кожній зупинці."
+  },
+  "story": {
+    "en": "Nonna Rosaria was born on Gozo, married a Sicilian fisherman and has lived in Palermo for sixty years. She speaks Maltese to the cat, Sicilian to the neighbours and Italian to the television. For sixty years she has also sent a postcard from every place she visited to her sister on Gozo, and the sister has kept them all in a biscuit tin.\n\nThis spring her grandson Luca, newly licensed, rents a four-seater at Boccadifalco and makes her an offer: one week, all of Sicily she has never seen from above, and Gozo at the end of it. She agrees on one condition. They will finish the trip the way St Paul left Malta in the Acts of the Apostles, by sea road to Syracuse and on to Rhegium, today's Reggio Calabria, where the other half of the family lives.\n\nThe route goes west first, past the golden mosaics of Monreale, the lonely temple of Segesta and the hill town of Erice above the salt pans of Trapani. Then it follows the south coast past the Greek ruins of Selinunte and the Valley of the Temples at Agrigento, and leaves Sicily at Comiso for the open sea. Gozo comes first, then the cliffs and domes of Malta, Mdina on its hill and Valletta's harbour. The last two legs cross back north to Syracuse and Catania, pass the smoking flank of Etna and the theatre of Taormina, and end across the Strait of Messina.\n\nAt every stop Nonna writes a postcard. Each briefing is one of them, with Luca's notes on the flying underneath. Carry life jackets for the sea crossings, keep the volcano at a respectful distance, and expect the wind to change with every cape.",
+    "uk": "Бабуся Розарія народилася на Гоцо, вийшла заміж за сицилійського рибалку і вже шістдесят років живе в Палермо. Із котом вона говорить мальтійською, із сусідами — сицилійською, а з телевізором — італійською. І всі ці шістдесят років із кожного місця, де побувала, вона надсилає листівку сестрі на Гоцо, а сестра зберігає їх усі в бляшанці з-під печива.\n\nЦієї весни її онук Лука, щойно отримавши свідоцтво, бере в оренду чотиримісний літак на Боккадіфалько й пропонує їй: один тиждень, уся Сицилія, якої вона ніколи не бачила згори, і Гоцо наприкінці. Вона погоджується з однією умовою: завершити подорож так, як у Діяннях апостолів Павло покинув Мальту, — морським шляхом до Сиракуз і далі до Регія, нинішнього Реджо-Калабрії, де живе друга половина родини.\n\nСпершу маршрут іде на захід — повз золоті мозаїки Монреале, самотній храм Сегести й гірське містечко Еріче над солеварнями Трапані. Далі він тягнеться південним узбережжям повз грецькі руїни Селінунта й Долину храмів в Агридженто і покидає Сицилію в Комізо, щоб вийти у відкрите море. Спершу Гоцо, потім скелі й бані Мальти, Мдіна на пагорбі й гавань Валетти. Останні два етапи повертають на північ до Сиракуз і Катанії, минають димний схил Етни й театр Таорміни і закінчуються за Мессінською протокою.\n\nНа кожній зупинці бабуся пише листівку. Кожен брифінг — одна з них, а під нею Лукині нотатки про політ. Візьміть рятувальні жилети для морських переходів, тримайтеся шанобливо далеко від вулкана й чекайте, що вітер змінюватиметься за кожним мисом."
+  },
+  "legs": [
+    {
+      "from": "LICP",
+      "to": "LICT",
+      "via": [
+        {
+          "name": { "en": "Monreale Cathedral", "uk": "Собор Монреале" },
+          "lat": 38.0819,
+          "lon": 13.2921,
+          "q": "Q1303856"
+        },
+        {
+          "name": { "en": "Temple of Segesta", "uk": "Храм у Сегесті" },
+          "lat": 37.9411,
+          "lon": 12.8317
+        },
+        {
+          "name": { "en": "Erice on Monte Erice", "uk": "Еріче на горі Еріче" },
+          "lat": 38.0353,
+          "lon": 12.5921,
+          "q": "Q3861524"
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 1 — Gold, stone and salt.** *Dear Maria, we are flying! Luca says I must not touch anything, so I hold the map.* Just after take-off from Boccadifalco the cathedral of Monreale appears on the slope above Palermo; inside, the Norman kings of the 12th century covered its walls with golden mosaics. Then come green hills and, alone on a ridge, the great Doric temple of Segesta, built by the Elymians in the 5th century BC and never finished. Last is Erice on its mountain above the sea, and below it the salt pans of Trapani with their windmills, shining like a broken mirror. *Your sister, Rosaria.*\n\n*Navigation:* depart Boccadifalco to the south-west, staying clear of Palermo Punta Raisi's controlled airspace. Pass Monreale, then follow the valleys west to Segesta. Keep Monte Erice (751 m) on your right and descend over the salt pans to Trapani. Cruise 3,500 ft. Trapani Birgi is a military and civil airport south of the town; call early, and expect a strong sea breeze.",
+        "uk": "**Листівка 1 — Золото, камінь і сіль.** *Люба Маріє, ми летимо! Лука каже нічого не чіпати, тож я тримаю мапу.* Одразу після зльоту з Боккадіфалько на схилі над Палермо з'являється собор Монреале; усередині нормандські королі XII століття вкрили його стіни золотими мозаїками. Далі — зелені пагорби й самотній на хребті великий доричний храм Сегести, який елімці почали будувати в V столітті до н. е. і так і не завершили. Наостанок — Еріче на горі над морем, а під ним солеварні Трапані з вітряками, що виблискують, мов розбите дзеркало. *Твоя сестра Розарія.*\n\n*Навігація:* вилітайте з Боккадіфалько на південний захід, тримаючись поза контрольованим простором аеропорту Палермо-Пунта-Раїзі. Пройдіть Монреале, далі долинами на захід до Сегести. Гору Еріче (751 м) тримайте праворуч і знижуйтеся над солеварнями до Трапані. Крейсерська висота 3500 футів. Трапані-Бірджі — військово-цивільний аеропорт на південь від міста; виходьте на зв'язок завчасно й чекайте сильного морського бризу."
+      }
+    },
+    {
+      "from": "LICT",
+      "to": "LICB",
+      "via": [
+        {
+          "name": { "en": "Selinunte, Temple E", "uk": "Селінунт, храм E" },
+          "lat": 37.5867,
+          "lon": 12.8348,
+          "q": "Q3983181"
+        },
+        {
+          "name": { "en": "Temple of Concordia, Agrigento", "uk": "Храм Згоди, Агридженто" },
+          "lat": 37.2897,
+          "lon": 13.5922,
+          "q": "Q3983202"
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 2 — The coast of the Greeks.** *Maria, today I saw more temples than in my whole life.* The south coast of Sicily was Greek long before it was anything else. At Selinunte the columns of the temples stand on a low hill by the sea; the city was destroyed by Carthage in 409 BC and never rose again. Further east, on the ridge above Agrigento, the Valley of the Temples runs along the skyline, and the Temple of Concordia, one of the best-preserved Doric temples anywhere, glows honey-coloured in the afternoon sun. Luca flies the coast slowly so that Nonna can count the columns. *We sleep in Comiso. Tomorrow, home. R.*\n\n*Navigation:* fly south-east from Trapani over Marsala's vineyards to the coast at Selinunte, then follow the shoreline east past Sciacca to Agrigento. From there cut inland east-south-east over the hills and Gela's plain to Comiso. Cruise 2,500 ft along the coast, 1,500 ft above the towns. Comiso Magliocco is a former air base with a long paved runway west of Ragusa.",
+        "uk": "**Листівка 2 — Узбережжя греків.** *Маріє, сьогодні я бачила більше храмів, ніж за все життя.* Південне узбережжя Сицилії було грецьким задовго до всього іншого. У Селінунті колони храмів стоять на низькому пагорбі біля моря; Карфаген зруйнував місто 409 року до н. е., і воно вже ніколи не піднялося. Далі на схід, на хребті над Агридженто, вздовж обрію тягнеться Долина храмів, і Храм Згоди — один із найкраще збережених доричних храмів у світі — медово сяє в пообідньому сонці. Лука летить уздовж берега повільно, щоб бабуся встигла порахувати колони. *Ночуємо в Комізо. Завтра — додому. Р.*\n\n*Навігація:* із Трапані летіть на південний схід над виноградниками Марсали до берега біля Селінунта, тоді вздовж берегової лінії на схід повз Шакку до Агридженто. Звідти навпростець углиб суходолу на схід-південний схід над пагорбами й рівниною Джели до Комізо. Крейсерська висота 2500 футів над берегом, 1500 футів над містами. Комізо-Мальйокко — колишня авіабаза з довгою твердою смугою на захід від Рагузи."
+      }
+    },
+    {
+      "from": "LICB",
+      "to": "LMML",
+      "via": [
+        {
+          "name": { "en": "The Citadel, Gozo", "uk": "Цитадель, Гоцо" },
+          "lat": 36.0462,
+          "lon": 14.2396,
+          "q": "Q1736126"
+        },
+        {
+          "name": { "en": "St Paul's Islands", "uk": "Острови Святого Павла" },
+          "lat": 35.9669,
+          "lon": 14.4022,
+          "q": "Q755984"
+        },
+        {
+          "name": { "en": "Mdina", "uk": "Мдіна" },
+          "lat": 35.8864,
+          "lon": 14.4039,
+          "q": "Q1630170"
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 3 — Gozo.** *Maria, look up at two o'clock. That small plane is us.* Sixty miles of open sea, and then a brown and green island with a walled hilltop in the middle: the Citadel of Gozo above the town of Victoria. Nonna's village is somewhere below; on this island too stand the Ġgantija temples, raised more than five thousand years ago, older than the pyramids. Luca circles twice while two old women wave at each other, one on a rooftop, one through a window. Then across the Comino channel to Malta, past the little St Paul's Islands, where tradition places the apostle's shipwreck, and over Mdina, the silent walled city that was once Malta's capital.\n\n*Navigation:* from Comiso fly south over the coast at Pozzallo and out over the Malta Channel. Carry life jackets and cruise at 4,500 ft or higher to stay within reach of land longer; contact Malta early. Make landfall at Gozo, cross to Malta past St Paul's Bay, pass Mdina, and join for Malta International. The airport is busy; expect a VFR reporting point and a sequence behind airliners.",
+        "uk": "**Листівка 3 — Гоцо.** *Маріє, глянь угору на другу годину. Той маленький літак — це ми.* Шістдесят миль відкритого моря, а тоді — коричнево-зелений острів зі стіною на пагорбі посередині: Цитадель Гоцо над містом Вікторія. Бабусине село десь унизу; на цьому ж острові стоять храми Джгантія, споруджені понад п'ять тисяч років тому, давніші за піраміди. Лука робить два кола, поки дві старенькі махають одна одній — одна з даху, друга у віконце. Далі через протоку Коміно до Мальти, повз маленькі острови Святого Павла, де, за переказом, зазнав корабельної аварії апостол, і над Мдіною — тихим містом у мурах, що колись було столицею Мальти.\n\n*Навігація:* із Комізо летіть на південь через берег біля Поццалло й далі над Мальтійською протокою. Візьміть рятувальні жилети й тримайте 4500 футів або вище, щоб довше залишатися в межах досяжності суходолу; зв'яжіться з Мальтою завчасно. Вийдіть на Гоцо, перетніть протоку до Мальти повз затоку Святого Павла, пройдіть над Мдіною й заходьте на Міжнародний аеропорт Мальти. Аеропорт жвавий: очікуйте ПВП-пункту обов'язкового доповіді й черги за лайнерами."
+      }
+    },
+    {
+      "from": "LMML",
+      "to": "LICC",
+      "via": [
+        {
+          "name": {
+            "en": "St John's Co-Cathedral, Valletta",
+            "uk": "Співкафедральний собор Святого Іоанна, Валетта"
+          },
+          "lat": 35.8978,
+          "lon": 14.5128,
+          "q": "Q613619"
+        },
+        {
+          "name": { "en": "Ortygia, Syracuse", "uk": "Ортіджа, Сиракузи" },
+          "lat": 37.061,
+          "lon": 15.2945,
+          "q": "Q1233234"
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 4 — St Paul's sea road.** *Maria, I promised myself this one.* In the Acts of the Apostles, Paul stays three months on Malta after his shipwreck, then sails north on a ship from Alexandria to Syracuse and stays there three days. Luca follows the same road. First, a farewell over Valletta, the city of the Knights founded in 1566 after the Great Siege, where St John's Co-Cathedral keeps Caravaggio's *Beheading of St John the Baptist*. Then the long crossing north, until the island of Ortygia appears, the old heart of Syracuse, the city of Archimedes, with its cathedral built around the columns of a Greek temple. Beyond it, the whole horizon is Etna. *Catania tonight. R.*\n\n*Navigation:* depart Malta to the north-east, pass Valletta and Grand Harbour as cleared by Malta, and cross the sea on a northerly heading to Syracuse. Life jackets again; cruise 4,500 ft and stay in contact with Malta and then Catania. Make landfall at Ortygia and follow the coast north to Catania. Catania Fontanarossa is a busy airport south of the city: request the VFR route and watch for ash advisories from Etna.",
+        "uk": "**Листівка 4 — Морський шлях Павла.** *Маріє, цю я пообіцяла сама собі.* У Діяннях апостолів Павло після корабельної аварії три місяці живе на Мальті, а тоді відпливає на північ олександрійським кораблем до Сиракуз і зупиняється там на три дні. Лука летить тим самим шляхом. Спершу — прощальне коло над Валеттою, містом лицарів, заснованим 1566 року після Великої облоги, де в Співкафедральному соборі Святого Іоанна зберігається «Усікновення голови Івана Хрестителя» Караваджо. Далі — довгий перехід на північ, аж поки не з'явиться острів Ортіджа, старе серце Сиракуз, міста Архімеда, із собором, збудованим довкола колон грецького храму. За ним увесь обрій займає Етна. *Сьогодні ночуємо в Катанії. Р.*\n\n*Навігація:* вилітайте з Мальти на північний схід, пройдіть над Валеттою й Великою гаванню, як дозволить Мальта, і перетинайте море північним курсом до Сиракуз. Знову рятувальні жилети; крейсерська висота 4500 футів, тримайте зв'язок із Мальтою, а потім із Катанією. Вийдіть на берег біля Ортіджі й ідіть уздовж узбережжя на північ до Катанії. Катанія-Фонтанаросса — жвавий аеропорт на південь від міста: запитайте ПВП-маршрут і стежте за попередженнями про попіл Етни."
+      }
+    },
+    {
+      "from": "LICC",
+      "to": "LICR",
+      "via": [
+        {
+          "name": {
+            "en": "Zafferana Etnea, on the flank of Etna",
+            "uk": "Дзафферана-Етнеа на схилі Етни"
+          },
+          "lat": 37.6936,
+          "lon": 15.105
+        },
+        {
+          "name": { "en": "Greek Theatre, Taormina", "uk": "Грецький театр, Таорміна" },
+          "lat": 37.8524,
+          "lon": 15.2925
+        },
+        {
+          "name": { "en": "Messina Cathedral", "uk": "Собор у Мессіні" },
+          "lat": 38.1922,
+          "lon": 15.5554,
+          "q": "Q733217"
+        }
+      ],
+      "briefing": {
+        "en": "**Postcard 5 — Across the strait.** *Maria, this is the last one, and then I come to visit you by boat, like a normal person.* Etna, the highest active volcano in Europe, fills the left window: black lava fields, green vineyards on the lower slopes and a thin plume from the summit. Luca stays well down the eastern flank, over the town of Zafferana. Then the coast climbs to Taormina, where the Greek theatre looks out over the sea with Etna behind the stage. North of it the Strait of Messina narrows to a couple of miles, the waters of Scylla and Charybdis in the old myths. Paul sailed from Syracuse to Rhegium; Nonna lands there too, and the family is waiting at the fence with flowers. *Your sister, always. R.*\n\n*Navigation:* from Catania fly north up the coast, passing the eastern flank of Etna no higher than the vineyards: keep well clear of the summit craters and any published volcanic restriction. Follow the coast past Taormina to Messina, then cross the strait to Reggio Calabria. Cruise 2,500 ft; watch for the strong, gusty winds in the strait. Reggio Calabria airport lies by the sea south of the city, with hills to the east.",
+        "uk": "**Листівка 5 — Через протоку.** *Маріє, це остання, а тоді я приїду до тебе човном, як нормальна людина.* Етна, найвищий діючий вулкан Європи, заповнює ліве віконце: чорні лавові поля, зелені виноградники на нижніх схилах і тонкий дим над вершиною. Лука тримається низько на східному схилі, над містечком Дзафферана. Далі берег підіймається до Таорміни, де грецький театр дивиться на море, а за сценою височіє Етна. На північ звідти Мессінська протока звужується до кількох кілометрів — води Сцилли й Харибди зі старих міфів. Павло плив із Сиракуз до Регія; бабуся теж сідає там, і родина вже чекає біля огорожі з квітами. *Твоя сестра, завжди. Р.*\n\n*Навігація:* із Катанії летіть на північ уздовж берега, проходячи східним схилом Етни не вище за виноградники: тримайтеся далеко від кратерів на вершині й від будь-яких оголошених вулканічних обмежень. Ідіть уздовж берега повз Таорміну до Мессіни, тоді перетніть протоку до Реджо-Калабрії. Крейсерська висота 2500 футів; у протоці зважайте на сильний поривчастий вітер. Аеропорт Реджо-Калабрії лежить біля моря на південь від міста, на сході — пагорби."
+      }
+    }
+  ],
+  "sources": []
+}
