@@ -1821,14 +1821,28 @@ function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number
   const { t } = useTranslation();
   const plan = ivaoFlightPlan(tour, index);
   if (plan === undefined) return null;
+  // The tour's own plan is the link; a click asks the server for the full one
+  // (alternates near the destination, VFR waypoints by settlement name).
+  const fallback = ivaoFlightPlanLink(plan);
   return (
     <>
       {' '}
       <a
-        href={ivaoFlightPlanLink(plan)}
+        href={fallback}
         target="_blank"
         rel="noreferrer"
         title={t(CommonKey.legsIvaoHint)}
+        onClick={(event) => {
+          event.preventDefault();
+          // Opened now, in the click, so no popup blocker stops it; filled when the plan comes.
+          const opened = window.open('', '_blank');
+          if (opened === null) return;
+          opened.opener = null;
+          void api.ivaoFlightPlan(tour.id, index).then(
+            ({ link }) => opened.location.replace(link),
+            () => opened.location.replace(fallback),
+          );
+        }}
       >
         {t(CommonKey.legsIvao)}
       </a>

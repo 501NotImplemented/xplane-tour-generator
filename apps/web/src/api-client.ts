@@ -945,6 +945,13 @@ export const api = {
   exportLnmpln: async (id: string): Promise<{ folder: string; files: string[] }> =>
     send('POST', tourPath(id, ApiPath.tourLnmpln)),
 
+  /** A leg's (0-based) IVAO flight plan link: alternates and place names filled by the server. */
+  ivaoFlightPlan: async (id: string, leg: number): Promise<{ link: string }> =>
+    send(
+      'GET',
+      ApiPath.tourLegIvao.replace(':id', encodeURIComponent(id)).replace(':leg', String(leg)),
+    ),
+
   /** Writes one leg's (0-based) Little Navmap plan and opens it there. */
   openLegInLittleNavmap: async (id: string, leg: number): Promise<{ file: string }> =>
     send(

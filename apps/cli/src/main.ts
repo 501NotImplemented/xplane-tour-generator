@@ -34,6 +34,7 @@ import {
   tafLookup,
   metarLookup,
   fieldFoodLookup,
+  nearestSettlementLookup,
   shippedSights,
   folderFoodStore,
   OverpassTimeoutMs,
@@ -269,6 +270,7 @@ async function main(): Promise<number> {
     }),
     tafs: tafLookup(httpFetchJson()),
     metars: metarLookup(httpFetchJson()),
+    nearestSettlement: nearestSettlementLookup(httpFetchJson(WikimediaUserAgent)),
     fieldFood: fieldFoodLookup({
       fetchJson: httpFetchJson(WikimediaUserAgent, OverpassTimeoutMs),
       store: folderFoodStore(path.join(directories.data, 'food')),

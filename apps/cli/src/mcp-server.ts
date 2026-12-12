@@ -69,8 +69,6 @@ import {
 import {
   Application,
   customsCoverage,
-  ivaoFlightPlan,
-  ivaoFlightPlanLink,
   PlanFileMaxBytes,
   planFileText,
   TourLimit,
@@ -1202,19 +1200,15 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       description:
         'A tour leg (0-based) as a flight plan for the IVAO network: the fields the tour knows ' +
         '(rules, aircraft type from the Little Navmap profile, airports, off-block time, ' +
-        'speed, level, route, time en route, alternates, remarks) and a link that opens ' +
+        'speed, level, route, time en route, two alternates (the nearest suitable ones when the ' +
+        "leg has none of its own), remarks; a VFR leg's waypoints named by their nearest " +
+        'settlements) and a link that opens ' +
         "IVAO's flight plan form filled in. The pilot signs in there, adds equipment, " +
         'endurance and persons on board, and files it; nothing is filed here.',
       inputSchema: LegInput,
       annotations: reading,
     },
-    (input) =>
-      answerLater(async () => {
-        const { tour } = await api.getTour({ id: input.id });
-        const plan = ivaoFlightPlan(tour, input.leg);
-        if (plan === undefined) throw new Error(`The tour has no leg ${input.leg + 1}.`);
-        return { plan, link: ivaoFlightPlanLink(plan) };
-      }),
+    (input) => answerLater(async () => api.ivaoFlightPlan(input)),
   );
 
   server.registerTool(

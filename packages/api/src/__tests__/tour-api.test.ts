@@ -2871,3 +2871,45 @@ describe('airline list problems found by the pilot', () => {
     expect(progress.at(-1)).toEqual({ stage: ScheduleImportStage.done });
   });
 });
+
+describe('IVAO flight plan of a saved leg', () => {
+  // Reported: imported tours have no alternates, and a VFR route was only coordinates.
+  it('adds the nearest alternates and names the waypoints by their settlements', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-ivao-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const fields = [
+      { ...field('EDFM', 49.47, 8.51) },
+      { ...field('EDFZ', 49.6, 8.4) },
+      { ...field('EDFY', 49.3, 8.7) },
+      { ...field('G777', 49.48, 8.52) },
+    ];
+    const api = new TourApi({
+      airports: { ...source, generatorPool: () => fields },
+      tours: library,
+      now: () => now,
+      nearestSettlement: async () => 'Lampertheim',
+    });
+    const tour = sampleTour();
+    const [leg] = tour.legs;
+    if (leg === undefined) throw new Error('expected a leg');
+    await library.create({
+      ...tour,
+      legs: [
+        {
+          ...leg,
+          waypoints: [{ ident: null, name: null, latitude: 49.6, longitude: 8.47, radiusNm: 2 }],
+        },
+      ],
+    });
+    const { plan, link } = await api.ivaoFlightPlan({ id: tour.id, leg: 0 });
+    expect(plan).toMatchObject({
+      alternativeId: 'EDFZ',
+      alternative2Id: 'EDFY',
+      route: 'DCT LAMPERTHEIM',
+    });
+    expect(link).toContain('https://fpl.ivao.aero/flight-plans/create?flightPlan=');
+    await expect(api.ivaoFlightPlan({ id: tour.id, leg: 1 })).rejects.toMatchObject({
+      code: ApiErrorCode.noSuchLeg,
+    });
+  });
+});
