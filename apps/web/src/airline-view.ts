@@ -28,9 +28,11 @@ export const GapKeys: Readonly<Record<RouteGap, CommonKey>> = {
 };
 
 /** The routes the class can fly, and those it cannot, each list as the API ordered it. */
-export function splitRoutes(routes: readonly AirlineRoute[]): {
-  readonly flyable: AirlineRoute[];
-  readonly gaps: AirlineRoute[];
+export function splitRoutes<Route extends AirlineRoute>(
+  routes: readonly Route[],
+): {
+  readonly flyable: Route[];
+  readonly gaps: Route[];
 } {
   return {
     flyable: routes.filter((route) => route.gap === null),

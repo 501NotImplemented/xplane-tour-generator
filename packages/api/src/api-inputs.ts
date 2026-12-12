@@ -1061,6 +1061,16 @@ export const SearchAirlinesInput = z.object({
     .max(ApiLimit.maxQueryLength)
     .default('')
     .describe('Only airlines whose base is this airport (ICAO ident); empty: any'),
+  merged: z
+    .union([z.boolean(), z.enum(['true', 'false']).transform((value) => value === 'true')])
+    .default(false)
+    .describe(
+      'One list of all sources (today, 2014, own schedules), each airline once with its code in each',
+    ),
+  source: z
+    .enum(['', 'current', 'historic', 'schedules'])
+    .default('')
+    .describe('With merged: only airlines this source has; empty: any'),
   sort: z
     .enum([
       AirlineSort.none,
@@ -1102,13 +1112,14 @@ export const RefreshAirlinesInput = z.object({
 });
 export type RefreshAirlinesInput = z.output<typeof RefreshAirlinesInput>;
 
+const AirlineCode = z
+  .string()
+  .trim()
+  .regex(/^[A-Za-z0-9]{2,4}$/u)
+  .max(ApiLimit.maxAirlineCodeLength);
+
 export const AirlineNetworkInput = z.object({
-  code: z
-    .string()
-    .trim()
-    .regex(/^[A-Za-z0-9]{2,4}$/u)
-    .max(ApiLimit.maxAirlineCodeLength)
-    .describe('The airline code search_airlines gives (ICAO, else IATA)'),
+  code: AirlineCode.describe('The airline code search_airlines gives (ICAO, else IATA)'),
   aircraftClass: AircraftClass.optional().describe(
     'Absent: each route with the aircraft the airline would fly it with, as its fleet (a jet for an airliner route, a regional turboprop for a short one)',
   ),
@@ -1132,6 +1143,22 @@ export const AirlineNetworkInput = z.object({
     .describe(
       "The pilot's own airline schedules (Random Flight Database file, read with import_schedules) instead of downloaded routes",
     ),
+  sources: z
+    .object({
+      current: AirlineCode.optional(),
+      historic: AirlineCode.optional(),
+      schedules: AirlineCode.optional(),
+    })
+    .optional()
+    .describe(
+      "The airline's code in each source (search_airlines with merged): its routes from all of them together",
+    ),
+  with2014: z
+    .boolean()
+    .default(false)
+    .describe(
+      "With sources: add OpenFlights' routes of 2014 even when today's list or the schedules have the airline",
+    ),
 });
 export type AirlineNetworkInput = z.output<typeof AirlineNetworkInput>;
 
@@ -1151,6 +1178,9 @@ export const AirlineTourInput = z.object({
     .describe(
       "The pilot's own airline schedules: the legs leave on the airline's days and at its times, from plannedAt on",
     ),
+  sources: AirlineNetworkInput.shape.sources.describe(
+    "The airline's code in each source (search_airlines with merged): named as today's list names it, legs the schedules have leave at their times, 2014's aircraft types pick the fleet",
+  ),
 
   style: z
     .enum(Object.values(AirlineTourStyle) as [AirlineTourStyle, ...AirlineTourStyle[]])

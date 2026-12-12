@@ -2714,4 +2714,31 @@ describe('airline schedules', () => {
       timetable: { flightNumber: 'GRD105', days: '3', departs: '09:00' },
     });
   });
+
+  it('merges the schedules into the one list and times the legs they have', async () => {
+    const { api, library, file } = await withSchedules();
+    await api.importSchedules({ file });
+    const list = await api.searchAirlines({ query: 'grid', historic: false, merged: true });
+    expect(list.airlines).toEqual([
+      expect.objectContaining({ name: 'Grid Air', sources: { schedules: 'GRD' }, routes: 1 }),
+    ]);
+    expect(list.sourceDates).toMatchObject({ schedules: now.toISOString(), current: null });
+    const network = await api.airlineNetwork(
+      AirlineNetworkInput.parse({ code: 'GRD', sources: { schedules: 'GRD' }, hubsOnly: false }),
+    );
+    expect(network.routes.map((route) => route.sources)).toEqual([['schedules']]);
+    expect(network.parts?.map((part) => part.source)).toEqual(['schedules']);
+    const view = await api.createAirlineTour(
+      AirlineTourInput.parse({
+        code: 'GRD',
+        sources: { schedules: 'GRD' },
+        aircraftClass: AircraftClassId.lightPiston,
+        routes: [['G56', 'G55']],
+        start: 'G56',
+        plannedAt: now.toISOString(),
+      }),
+    );
+    const tour = present(await library.get(present(view.grandTour.stages[0]).tourId));
+    expect(tour.legs[0]?.departAt).toBe('2027-06-16T07:00:00.000Z');
+  });
 });

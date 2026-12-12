@@ -45,6 +45,14 @@ section becomes the notes of the GitHub release.
   My schedules too, where it always applied; the 2014 and WD marks
   explain themselves on hover; an airline with no ICAO or IATA code shows
   a dash instead of an inner code (Z001).
+- Plan → Airlines: one list instead of three tabs. Today's airlines (VRS),
+  OpenFlights' of 2014 and your own schedules (Random Flight Database,
+  OpenSky) are merged by ICAO code (IATA without one, the exact name
+  without either); each airline shows its sources and a "Source" filter
+  narrows the list. An opened airline's routes come from all its sources,
+  each route marked with them; 2014's are added only on "Add the routes of
+  2014", unless the airline is gone since. Legs your schedules have leave
+  at their days and times. The downloads sit together in "Data sources".
 - Plan → Airlines: a search that finds nothing says so and offers to
   clear the filters; "Show 30 more" grows the list up to 600 airlines;
   another aircraft or "Only routes through the hubs" dims the routes while

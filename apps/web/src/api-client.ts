@@ -160,6 +160,9 @@ export interface AirlineSource {
 /** Which airlines the Airline tab shows. */
 export type AirlineSourceMode = 'current' | 'historic' | 'schedules';
 
+/** The airline's code in each source that has it (the merged list). */
+export type AirlineSources = { readonly [source in AirlineSourceMode]?: string };
+
 export interface AirlineSearch {
   readonly fetchedAt: string | null;
   readonly source: AirlineSource;
@@ -168,6 +171,13 @@ export interface AirlineSearch {
   readonly airlines: ListedAirline[];
   /** The countries of the airlines the words find, with how many each. */
   readonly countries?: readonly { readonly country: string; readonly count: number }[];
+  /** The merged list: when each source was downloaded or read; null: not yet. */
+  readonly sourceDates?: {
+    readonly current: string | null;
+    readonly historic: string | null;
+    readonly schedules: string | null;
+    readonly scheduleKind?: 'rfdb' | 'opensky';
+  };
 }
 
 /**
@@ -175,6 +185,9 @@ export interface AirlineSearch {
  * downloaded, else OpenFlights' of 2014 (`factsOf2014`).
  */
 export interface ListedAirline extends Airline {
+  /** The merged list: unique, and the airline's code in each source that has it. */
+  readonly id?: string;
+  readonly sources?: AirlineSources;
   readonly base?: string;
   readonly routes?: number;
   readonly factsOf2014?: boolean;
@@ -193,7 +206,15 @@ export interface AirlineNetwork {
   readonly hubs: string[];
   readonly hubsOnly: boolean;
   readonly allRoutes: number;
-  readonly routes: AirlineRoute[];
+  readonly routes: (AirlineRoute & { readonly sources?: readonly AirlineSourceMode[] })[];
+  /** The merged network: each source's routes and when they were fetched. */
+  readonly parts?: readonly {
+    readonly source: AirlineSourceMode;
+    readonly info: AirlineSource;
+    readonly fetchedAt: string;
+  }[];
+  /** 2014's routes are there to add (with2014). */
+  readonly has2014?: boolean;
   readonly airports: { ident: string; name: string; latitude: number; longitude: number }[];
 }
 
@@ -278,6 +299,8 @@ export interface AirlineTourBody {
   readonly code?: string;
   readonly historic?: boolean;
   readonly schedules?: boolean;
+  /** The merged list: the airline's code in each source. */
+  readonly sources?: AirlineSources;
   readonly style?: 'chain' | 'out-and-back';
   /** Absent: each route with the aircraft the airline would fly it with. */
   readonly aircraftClass?: AircraftClassId;
@@ -976,6 +999,9 @@ export const api = {
       readonly language?: string;
       /** How many airlines at most. */
       readonly limit?: number;
+      /** One list of all sources; `source` keeps those one source has. */
+      readonly merged?: boolean;
+      readonly source?: AirlineSourceMode | '';
     } = {},
   ): Promise<AirlineSearch> =>
     send(
@@ -991,6 +1017,8 @@ export const api = {
         descending: String(filter.descending ?? false),
         language: filter.language ?? 'en',
         ...(filter.limit === undefined ? {} : { limit: String(filter.limit) }),
+        merged: String(filter.merged ?? false),
+        source: filter.source ?? '',
       }).toString()}`,
     ),
   refreshAirlines: async (historic = false): Promise<AirlineSearch> =>
@@ -1006,6 +1034,8 @@ export const api = {
     refresh?: boolean;
     historic?: boolean;
     schedules?: boolean;
+    sources?: AirlineSources;
+    with2014?: boolean;
   }): Promise<AirlineNetwork> => send('POST', ApiPath.airlineNetwork, request),
   airlineTourPreview: async (request: AirlineTourBody): Promise<AirlineTourPreview> =>
     send('POST', ApiPath.airlineTourPreview, request),
