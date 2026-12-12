@@ -53,6 +53,7 @@ export const ToolName = {
   planFlyIn: 'plan_fly_in',
   searchAirlines: 'search_airlines',
   refreshAirlines: 'refresh_airlines',
+  importSchedules: 'import_schedules',
   airlineNetwork: 'airline_network',
   planAirlineTour: 'plan_airline_tour',
   listAircraftProfiles: 'list_aircraft_profiles',

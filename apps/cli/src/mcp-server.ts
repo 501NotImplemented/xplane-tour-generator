@@ -28,6 +28,7 @@ import {
   AirlineTourInput,
   ImportTimetableInput,
   RefreshAirlinesInput,
+  ImportSchedulesInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -772,6 +773,22 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       annotations: { ...writing, idempotentHint: true, openWorldHint: true },
     },
     (input) => answerLater(async () => api.refreshAirlines(input)),
+  );
+
+  server.registerTool(
+    ToolName.importSchedules,
+    {
+      title: 'Read airline schedules from a file',
+      description:
+        "Reads the pilot's own Random Flight Database file (the program's archive, Random " +
+        'Flight Database.zip, or its Database.db) as airline schedules, in place of those ' +
+        'read before: each airline with its flights, weekdays and departure times. The file ' +
+        'stays on this computer. Then search_airlines and airline_network with schedules, and ' +
+        'plan_airline_tour with schedules flies the legs at those times.',
+      inputSchema: ImportSchedulesInput,
+      annotations: { ...writing, idempotentHint: true },
+    },
+    (input) => answerLater(async () => api.importSchedules(input)),
   );
 
   server.registerTool(

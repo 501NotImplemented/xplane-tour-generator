@@ -9,7 +9,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { AircraftClassId, CommonKey, parseRouteList, type Airline } from '@xtour/core';
-import { api, type AirlineNetwork, type AirlineSearch, type ListedAirline } from './api-client';
+import {
+  api,
+  type AirlineNetwork,
+  type AirlineSearch,
+  type AirlineSourceMode,
+  type ListedAirline,
+} from './api-client';
 import {
   GapKeys,
   badgeHue,
@@ -18,7 +24,7 @@ import {
   splitRoutes,
   tickedRoutes,
 } from './airline-view';
-import { AirlineSearchDelayMs } from './airline.constants';
+import { AirlineSearchDelayMs, ScheduleFileFilter } from './airline.constants';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
 import { BusyLabel } from './BusyLabel';
 import { MyAircraftPicker } from './MyAircraftPicker';
@@ -52,7 +58,8 @@ export function AirlineCard({
   const [unticked, setUnticked] = useState<ReadonlySet<string>>(new Set());
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
-  const [historic, setHistoric] = useState(false);
+  const [mode, setMode] = useState<AirlineSourceMode>('current');
+  const historic = mode === 'historic';
   const [ownText, setOwnText] = useState('');
   const planner = useRef<HTMLDivElement>(null);
 
@@ -71,11 +78,11 @@ export function AirlineCard({
   useEffect(() => {
     const timer = setTimeout(() => {
       api
-        .airlines(query, historic, { country: countryFilter, base: baseFilter })
+        .airlines(query, mode, { country: countryFilter, base: baseFilter })
         .then(setSearch, (failure: unknown) => setError(errorText(failure, t)));
     }, AirlineSearchDelayMs);
     return () => clearTimeout(timer);
-  }, [query, historic, countryFilter, baseFilter, t, network]);
+  }, [query, mode, countryFilter, baseFilter, t, network]);
 
   useEffect(() => {
     onShow(network === undefined ? undefined : drawnNetwork(network, unticked));
@@ -89,6 +96,7 @@ export function AirlineCard({
         hubsOnly,
         refresh,
         historic,
+        schedules: mode === 'schedules',
       });
       setNetwork(next);
       setUnticked(new Set());
@@ -125,6 +133,17 @@ export function AirlineCard({
   const own = useMemo(() => parseRouteList(ownText), [ownText]);
   const refreshList = (): Promise<void> =>
     run(async () => setSearch(await api.refreshAirlines(historic)));
+  // The pilot's own Random Flight Database file, picked in the Windows dialog.
+  const importSchedules = (): Promise<void> =>
+    run(async () => {
+      const { path } = await api.pickPath({
+        kind: 'file',
+        title: t(CommonKey.airlinesSchedulesPick),
+        initial: null,
+        filter: ScheduleFileFilter,
+      });
+      if (path !== null) setSearch(await api.importSchedules(path));
+    });
   const number = (value: number) => value.toLocaleString(i18n.language);
 
   const aircraft = (
@@ -303,7 +322,7 @@ export function AirlineCard({
                   routes={routes}
                   hubs={network.hubs}
                   code={network.airline.code}
-                  historic={historic}
+                  mode={mode}
                   aircraftClass={routeClass === '' ? undefined : routeClass}
                   onSaved={onSaved}
                 />
@@ -319,15 +338,47 @@ export function AirlineCard({
       <h2>{t(CommonKey.airlinesTitle)}</h2>
       <p className="muted small">{t(CommonKey.airlinesIntro)}</p>
       <div className="segmented" role="group" aria-label={t(CommonKey.airlinesTitle)}>
-        <button type="button" aria-pressed={!historic} onClick={() => setHistoric(false)}>
+        <button type="button" aria-pressed={mode === 'current'} onClick={() => setMode('current')}>
           {t(CommonKey.airlinesCurrent)}
         </button>
-        <button type="button" aria-pressed={historic} onClick={() => setHistoric(true)}>
+        <button
+          type="button"
+          aria-pressed={mode === 'historic'}
+          onClick={() => setMode('historic')}
+        >
           {t(CommonKey.airlinesHistoric)}
+        </button>
+        <button
+          type="button"
+          aria-pressed={mode === 'schedules'}
+          onClick={() => setMode('schedules')}
+        >
+          {t(CommonKey.airlinesSchedules)}
         </button>
       </div>
       {historic && <p className="muted small">{t(CommonKey.airlinesHistoricNote)}</p>}
-      {search !== undefined && search.fetchedAt === null ? (
+      {mode === 'schedules' && <p className="muted small">{t(CommonKey.airlinesSchedulesNote)}</p>}
+      {mode === 'schedules' && search?.source.schedules === true ? (
+        search.fetchedAt === null ? (
+          <p>
+            <button type="button" disabled={busy} onClick={() => void importSchedules()}>
+              <BusyLabel busy={busy}>{t(CommonKey.airlinesSchedulesImport)}</BusyLabel>
+            </button>
+          </p>
+        ) : (
+          <p className="muted small">
+            {t(CommonKey.airlinesSchedulesFrom, { date: date(search.fetchedAt) })}{' '}
+            <button
+              type="button"
+              className="link"
+              disabled={busy}
+              onClick={() => void importSchedules()}
+            >
+              {t(CommonKey.airlinesSchedulesAgain)}
+            </button>
+          </p>
+        )
+      ) : mode === 'schedules' ? null : search !== undefined && search.fetchedAt === null ? (
         <p>
           <button type="button" disabled={busy} onClick={() => void refreshList()}>
             <BusyLabel busy={busy}>
@@ -473,7 +524,7 @@ export function AirlineCard({
           <AirlineTourPlanner
             routes={own.routes}
             hubs={[]}
-            historic={false}
+            mode="current"
             aircraftClass={aircraftClass}
             onSaved={onSaved}
           />

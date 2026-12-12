@@ -81,6 +81,13 @@ Flies a real airline's routes.
 
 - The list shows **Current airlines** (VRS standing data) and **Historic
   airlines** (OpenFlights, 2014). Search by name, ICAO or IATA code.
+- **My schedules** reads your own copy of the free Random Flight Database
+  program: choose its archive (`Random Flight Database.zip`) or its
+  `Database.db` once. Its airlines then come with their flights: number,
+  weekdays and departure time (local time at the departure airport). A
+  tour from them leaves each leg on the airline's next day and at its
+  time; the arrival is worked out from the flight time. The file stays on
+  your computer.
 - Open an airline to see its routes in a table and on the map, with the
   hubs and the number of flights on each route.
 - **Aircraft**: _As the airline's fleet_ gives each route its own

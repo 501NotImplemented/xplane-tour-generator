@@ -623,6 +623,12 @@
     "historic": "Historische Airlines (2014)",
     "historicNote": "Strecken mit Stand Juni 2014 von OpenFlights (openflights.org, ODbL 1.0): nur von historischem Wert, für Airlines, die es nicht mehr gibt oder die sich verändert haben, etwa Malév, Air Berlin oder Transaero.",
     "downloadHistoric": "Historische Airlines herunterladen (einige MB)",
+    "schedules": "Meine Flugpläne",
+    "schedulesNote": "Flugpläne aus Ihrer eigenen Random-Flight-Database-Datei (das Archiv des kostenlosen Programms, Random Flight Database.zip, oder dessen Database.db). Flüge behalten Flugnummer, Wochentage und Abflugzeit in Ortszeit des Abflughafens; die Ankunftszeit wird berechnet. Die Datei bleibt auf diesem Computer; wie aktuell sie ist, hängt von der Datei ab.",
+    "schedulesImport": "Random-Flight-Database-Datei lesen",
+    "schedulesPick": "Random Flight Database: Archiv oder Datenbank",
+    "schedulesFrom": "Flugpläne gelesen am {{date}}",
+    "schedulesAgain": "Andere Datei lesen",
     "tourIntroOutAndBack": "Vom Drehkreuz zu jedem Ziel und zurück, wie die Airline sie fliegt, im Uhrzeigersinn ab Norden. Strecken, die das Drehkreuz nicht berühren, werden ausgelassen.",
     "tourStyle": "Fliegen als",
     "tourStyleChain": "Eine Kette",
@@ -770,7 +776,8 @@
     "bad-tour": "Die Tour im Paket kann nicht gelesen werden.",
     "bad-series": "Die Serie kann nicht erstellt werden: Sie benötigt ein Land, eine Basis mit Radius oder Abflugflughäfen.",
     "no-navdata": "Die Navigationsdaten von X-Plane (earth_awy.dat, CIFP) wurden nicht gefunden: Legen Sie den X-Plane-Ordner in den Einstellungen fest.",
-    "no-airline-routes": "Die offenen Daten enthalten keine Strecken dieser Fluggesellschaft: Noch keiner ihrer Flüge wurde erfasst. Wählen Sie eine andere Fluggesellschaft oder geben Sie ihre Strecken selbst unter „Eigene Strecken“ unter der Liste ein."
+    "no-airline-routes": "Die offenen Daten enthalten keine Strecken dieser Fluggesellschaft: Noch keiner ihrer Flüge wurde erfasst. Wählen Sie eine andere Fluggesellschaft oder geben Sie ihre Strecken selbst unter „Eigene Strecken“ unter der Liste ein.",
+    "no-schedules": "Diese Datei enthält keine Random-Flight-Database-Flugpläne: Wählen Sie das Archiv des Programms (Random Flight Database.zip) oder dessen Database.db."
   },
   "testTours": {
     "alaska": "Ein Rundkurs aus kurzen Etappen ab Merrill Field, Anchorage, in einem Leichtflugzeug (Kolben) Mitte Januar. Die Flugplätze liegen weit auseinander, viele haben Schotterpisten, und manche Etappen haben keinen erreichbaren Ausweichflugplatz: Prüfen Sie vor jeder Etappe den Kraftstoff. Das Tageslicht dauert nur etwa sechs Stunden, starten Sie also jede Etappe früh.",

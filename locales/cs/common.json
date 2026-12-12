@@ -649,6 +649,12 @@
     "historic": "Historické aerolinky (2014)",
     "historicNote": "Trasy ke červnu 2014 z OpenFlights (openflights.org, ODbL 1.0): jen historická hodnota, pro aerolinky, které zanikly nebo se změnily, jako Malév, Air Berlin nebo Transaero.",
     "downloadHistoric": "Stáhnout historické aerolinky (několik MB)",
+    "schedules": "Moje letové řády",
+    "schedulesNote": "Letové řády z vašeho souboru Random Flight Database (archiv bezplatného programu, Random Flight Database.zip, nebo jeho Database.db). Lety si ponechají číslo, dny v týdnu a čas odletu v místním čase letiště odletu; čas příletu se dopočítá. Soubor zůstává v tomto počítači; jak je aktuální, záleží na souboru.",
+    "schedulesImport": "Načíst soubor Random Flight Database",
+    "schedulesPick": "Random Flight Database: archiv nebo databáze",
+    "schedulesFrom": "Letové řády načteny {{date}}",
+    "schedulesAgain": "Načíst jiný soubor",
     "tourIntroOutAndBack": "Z uzlového letiště do každé destinace a zpět, jak je aerolinka létá, seřazeno po směru hodinových ručiček od severu. Trasy, které se uzlového letiště nedotýkají, se vynechají.",
     "tourStyle": "Létat jako",
     "tourStyleChain": "Jeden řetěz",
@@ -798,7 +804,8 @@
     "bad-tour": "Okruh v balíčku nelze přečíst.",
     "bad-series": "Sérii nelze vytvořit: potřebuje zemi, základnu s poloměrem, nebo letiště odletu.",
     "no-navdata": "Navigační data X-Plane (earth_awy.dat, CIFP) nebyla nalezena: nastavte složku X-Plane v Nastavení.",
-    "no-airline-routes": "Otevřená data nemají žádné trasy této aerolinky: žádný její let zatím nebyl zaznamenán. Vyberte jinou aerolinku, nebo zadejte její trasy sami ve „Vlastních trasách“ pod seznamem."
+    "no-airline-routes": "Otevřená data nemají žádné trasy této aerolinky: žádný její let zatím nebyl zaznamenán. Vyberte jinou aerolinku, nebo zadejte její trasy sami ve „Vlastních trasách“ pod seznamem.",
+    "no-schedules": "Tento soubor neobsahuje letové řády Random Flight Database: vyberte archiv programu (Random Flight Database.zip) nebo jeho Database.db."
   },
   "testTours": {
     "alaska": "Okruh krátkých etap z Merrill Field v Anchorage v lehkém pístovém letadle v polovině ledna. Letiště jsou daleko od sebe, mnohá mají štěrkové dráhy a některé etapy nemají v dosahu žádné náhradní letiště: před každou etapou zkontrolujte palivo. Denní světlo trvá jen asi šest hodin, proto každou etapu začněte brzy.",

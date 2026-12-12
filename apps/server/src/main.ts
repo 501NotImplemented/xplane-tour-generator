@@ -55,6 +55,7 @@ import {
   BadgeStore,
   TimetableLibrary,
   AirlineData,
+  ScheduleData,
   TourLibrary,
   addTestTours,
   addBuiltInGrandTours,
@@ -638,6 +639,7 @@ async function main(): Promise<void> {
       path.join(directories.data, 'airlines'),
       httpFetchBytes(WikimediaUserAgent),
     ),
+    scheduleData: new ScheduleData(path.join(directories.data, 'airlines', 'schedules')),
     navdata,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),

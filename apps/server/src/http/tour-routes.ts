@@ -18,6 +18,7 @@ import {
   AirlineNetworkInput,
   AirlineTourInput,
   RefreshAirlinesInput,
+  ImportSchedulesInput,
   GrandTourRequestInput,
   ReplanGrandTourInput,
   AddToSeriesInput,
@@ -87,6 +88,7 @@ const ApiErrorStatus: Readonly<Record<ApiErrorCode, number>> = {
   [ApiErrorCode.noNavdata]: HttpStatus.conflict,
   [ApiErrorCode.badHybrid]: HttpStatus.unprocessable,
   [ApiErrorCode.badPerformance]: HttpStatus.unprocessable,
+  [ApiErrorCode.noSchedules]: HttpStatus.unprocessable,
 };
 
 /** Little Navmap plans arrive as JSON text, up to a full tour of them. */
@@ -372,6 +374,14 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       RefreshAirlinesInput,
       (request) => request.body ?? {},
       (input) => api.refreshAirlines(input),
+    ),
+  );
+  app.post(
+    ApiPath.airlineSchedules,
+    handle(
+      ImportSchedulesInput,
+      (request) => request.body,
+      (input) => api.importSchedules(input),
     ),
   );
   app.post(

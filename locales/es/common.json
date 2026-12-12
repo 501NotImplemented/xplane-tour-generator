@@ -636,6 +636,12 @@
     "historic": "Aerolíneas históricas (2014)",
     "historicNote": "Rutas de junio de 2014 de OpenFlights (openflights.org, ODbL 1.0): solo de valor histórico, para aerolíneas que ya no existen o han cambiado, como Malév, Air Berlin o Transaero.",
     "downloadHistoric": "Descargar las aerolíneas históricas (unos pocos MB)",
+    "schedules": "Mis horarios",
+    "schedulesNote": "Horarios de su propio archivo de Random Flight Database (el archivo del programa gratuito, Random Flight Database.zip, o su Database.db). Los vuelos conservan número, días y hora de salida, en hora local del aeropuerto de salida; la hora de llegada se calcula. El archivo se queda en este ordenador; su actualidad depende del archivo.",
+    "schedulesImport": "Leer el archivo de Random Flight Database",
+    "schedulesPick": "Random Flight Database: archivo o base de datos",
+    "schedulesFrom": "Horarios leídos el {{date}}",
+    "schedulesAgain": "Leer otro archivo",
     "tourIntroOutAndBack": "Del centro de operaciones a cada destino y vuelta, como los vuela la aerolínea, en el sentido de las agujas del reloj desde el norte. Se omiten las rutas que no tocan el centro de operaciones.",
     "tourStyle": "Volarlas como",
     "tourStyleChain": "Una cadena",
@@ -784,7 +790,8 @@
     "bad-tour": "No se puede leer el tour del paquete.",
     "bad-series": "No se puede crear la serie: necesita un país, una base con un radio o aeropuertos de salida.",
     "no-navdata": "No se encontraron los datos de navegación de X-Plane (earth_awy.dat, CIFP): indique la carpeta de X-Plane en Ajustes.",
-    "no-airline-routes": "Los datos abiertos no tienen rutas de esta aerolínea: aún no se ha registrado ninguno de sus vuelos. Elija otra aerolínea o indique usted mismo sus rutas en «Sus propias rutas», debajo de la lista."
+    "no-airline-routes": "Los datos abiertos no tienen rutas de esta aerolínea: aún no se ha registrado ninguno de sus vuelos. Elija otra aerolínea o indique usted mismo sus rutas en «Sus propias rutas», debajo de la lista.",
+    "no-schedules": "Este archivo no tiene horarios de Random Flight Database: elija el archivo del programa (Random Flight Database.zip) o su Database.db."
   },
   "testTours": {
     "alaska": "Un circuito de tramos cortos desde Merrill Field, Anchorage, en avioneta de pistón a mediados de enero. Los aeródromos están muy separados, muchos tienen pistas de grava y algunos tramos no tienen aeródromo alternativo a su alcance: compruebe el combustible antes de cada tramo. La luz diurna dura solo unas seis horas, así que empiece cada tramo temprano.",

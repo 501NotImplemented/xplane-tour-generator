@@ -636,6 +636,12 @@
     "historic": "Compagnie storiche (2014)",
     "historicNote": "Rotte a giugno 2014 da OpenFlights (openflights.org, ODbL 1.0): solo di valore storico, per compagnie scomparse o cambiate, come Malév, Air Berlin o Transaero.",
     "downloadHistoric": "Scarica le compagnie storiche (qualche MB)",
+    "schedules": "I miei orari",
+    "schedulesNote": "Orari dal tuo file di Random Flight Database (l'archivio del programma gratuito, Random Flight Database.zip, o il suo Database.db). I voli mantengono numero, giorni e orario di partenza, in ora locale dell'aeroporto di partenza; l'orario di arrivo viene calcolato. Il file resta su questo computer; quanto sia aggiornato dipende dal file.",
+    "schedulesImport": "Leggi il file di Random Flight Database",
+    "schedulesPick": "Random Flight Database: archivio o database",
+    "schedulesFrom": "Orari letti il {{date}}",
+    "schedulesAgain": "Leggi un altro file",
     "tourIntroOutAndBack": "Dall'hub a ogni destinazione e ritorno, come le vola la compagnia, in senso orario a partire da nord. Le rotte che non toccano l'hub sono escluse.",
     "tourStyle": "Volarle come",
     "tourStyleChain": "Un'unica catena",
@@ -784,7 +790,8 @@
     "bad-tour": "Il tour nel pacchetto non è leggibile.",
     "bad-series": "Impossibile creare la serie: servono un paese, una base con un raggio o degli aeroporti di partenza.",
     "no-navdata": "I dati di navigazione di X-Plane (earth_awy.dat, CIFP) non sono stati trovati: impostare la cartella di X-Plane nelle Impostazioni.",
-    "no-airline-routes": "I dati aperti non hanno rotte per questa compagnia: nessuno dei suoi voli è stato ancora registrato. Scegliere un'altra compagnia, oppure indicarne le rotte in «Rotte personali» sotto l'elenco."
+    "no-airline-routes": "I dati aperti non hanno rotte per questa compagnia: nessuno dei suoi voli è stato ancora registrato. Scegliere un'altra compagnia, oppure indicarne le rotte in «Rotte personali» sotto l'elenco.",
+    "no-schedules": "Questo file non contiene orari di Random Flight Database: scegli l'archivio del programma (Random Flight Database.zip) o il suo Database.db."
   },
   "testTours": {
     "alaska": "Un anello di tratte brevi da Merrill Field, Anchorage, con un monomotore a pistoni a metà gennaio. Gli aerodromi sono molto distanti tra loro, molti hanno piste in ghiaia e alcune tratte non hanno un aeroporto alternato raggiungibile: controllare il carburante prima di ogni tratta. La luce del giorno dura solo circa sei ore, quindi partire presto per ogni tratta.",

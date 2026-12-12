@@ -623,6 +623,12 @@
     "historic": "Historic airlines (2014)",
     "historicNote": "Routes as of June 2014 from OpenFlights (openflights.org, ODbL 1.0): of historical value only, for airlines that are gone or have changed, such as Malév, Air Berlin or Transaero.",
     "downloadHistoric": "Download the historic airlines (a few MB)",
+    "schedules": "My schedules",
+    "schedulesNote": "Schedules from your own Random Flight Database file (the free program's archive, Random Flight Database.zip, or its Database.db). Flights keep their numbers, weekdays and departure times, taken as local time at the departure airport; arrival times are worked out. The file stays on this computer; how current it is depends on the file.",
+    "schedulesImport": "Read the Random Flight Database file",
+    "schedulesPick": "Random Flight Database: archive or database",
+    "schedulesFrom": "Schedules read {{date}}",
+    "schedulesAgain": "Read another file",
     "tourIntroOutAndBack": "From the hub to each destination and back, as the airline flies them, swept clockwise from north. Routes that do not touch the hub are left out.",
     "tourStyle": "Fly them as",
     "tourStyleChain": "One chain",
@@ -770,7 +776,8 @@
     "bad-tour": "The tour in the package cannot be read.",
     "bad-series": "The series cannot be made: it needs a country, a base with a radius, or departure airports.",
     "no-navdata": "X-Plane's navdata (earth_awy.dat, CIFP) was not found: set the X-Plane folder in Settings.",
-    "no-airline-routes": "The open data has no routes for this airline: none of its flights has been recorded yet. Choose another airline, or give its routes yourself under “Your own routes” below the list."
+    "no-airline-routes": "The open data has no routes for this airline: none of its flights has been recorded yet. Choose another airline, or give its routes yourself under “Your own routes” below the list.",
+    "no-schedules": "This file holds no Random Flight Database schedules: choose the program's archive (Random Flight Database.zip) or its Database.db."
   },
   "testTours": {
     "alaska": "A loop of short legs from Merrill Field, Anchorage, in a light piston aircraft in mid-January. The airfields are far apart, many have gravel runways, and some legs have no alternate within reach: check the fuel before every leg. Daylight lasts only about six hours, so start each leg early.",

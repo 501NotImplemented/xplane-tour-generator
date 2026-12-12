@@ -8,6 +8,13 @@ section becomes the notes of the GitHub release.
 
 ### Added
 
+- Plan → Airline → **My schedules**: read your own Random Flight Database
+  file (the program's `Random Flight Database.zip` or its `Database.db`)
+  and fly real airline schedules. Each airline comes with its flights,
+  weekdays and departure times; an airline tour from them leaves every leg
+  on the airline's next day and at its time. The file stays on this
+  computer. MCP: `import_schedules`, and `schedules` on `search_airlines`,
+  `airline_network` and `plan_airline_tour`.
 - The Great Loop of Poland VFR comes with the app: two grand tours ready in
   Tours → Grand tours from the first start. The main loop flies the guide's
   27 legs round Poland from Pruszcz Gdański (about 1265 NM) in eight stages;

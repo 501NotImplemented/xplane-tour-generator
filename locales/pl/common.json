@@ -649,6 +649,12 @@
     "historic": "Historyczne linie lotnicze (2014)",
     "historicNote": "Połączenia według stanu z czerwca 2014 z OpenFlights (openflights.org, ODbL 1.0): wyłącznie o wartości historycznej, dla linii, które zniknęły lub się zmieniły, takich jak Malév, Air Berlin czy Transaero.",
     "downloadHistoric": "Pobierz historyczne linie lotnicze (kilka MB)",
+    "schedules": "Moje rozkłady",
+    "schedulesNote": "Rozkłady z Twojego pliku Random Flight Database (archiwum darmowego programu, Random Flight Database.zip, lub jego Database.db). Loty zachowują numery, dni tygodnia i godzinę odlotu czasu lokalnego lotniska odlotu; godzina przylotu jest wyliczana. Plik zostaje na tym komputerze; jego aktualność zależy od pliku.",
+    "schedulesImport": "Wczytaj plik Random Flight Database",
+    "schedulesPick": "Random Flight Database: archiwum lub baza",
+    "schedulesFrom": "Rozkłady wczytane {{date}}",
+    "schedulesAgain": "Wczytaj inny plik",
     "tourIntroOutAndBack": "Z hubu do każdego celu i z powrotem, tak jak lata linia, po kolei zgodnie z ruchem wskazówek zegara od północy. Połączenia nieprzechodzące przez hub są pomijane.",
     "tourStyle": "Wykonaj jako",
     "tourStyleChain": "Jeden łańcuch",
@@ -798,7 +804,8 @@
     "bad-tour": "Nie można odczytać trasy w pakiecie.",
     "bad-series": "Nie można utworzyć serii: potrzebny jest kraj, baza z promieniem lub lotniska odlotu.",
     "no-navdata": "Nie znaleziono danych nawigacyjnych X-Plane (earth_awy.dat, CIFP): ustaw folder X-Plane w Ustawieniach.",
-    "no-airline-routes": "Otwarte dane nie mają połączeń tej linii: żaden jej lot nie został jeszcze zapisany. Wybierz inną linię albo podaj jej połączenia sam w „Własnych połączeniach” pod listą."
+    "no-airline-routes": "Otwarte dane nie mają połączeń tej linii: żaden jej lot nie został jeszcze zapisany. Wybierz inną linię albo podaj jej połączenia sam w „Własnych połączeniach” pod listą.",
+    "no-schedules": "Ten plik nie zawiera rozkładów Random Flight Database: wybierz archiwum programu (Random Flight Database.zip) lub jego Database.db."
   },
   "testTours": {
     "alaska": "Pętla krótkich etapów z Merrill Field w Anchorage, lekkim samolotem tłokowym w połowie stycznia. Lotniska są daleko od siebie, wiele ma pasy żwirowe, a niektóre etapy nie mają lotniska zapasowego w zasięgu: sprawdzaj paliwo przed każdym etapem. Światło dzienne trwa tylko około sześciu godzin, więc zaczynaj każdy etap wcześnie.",

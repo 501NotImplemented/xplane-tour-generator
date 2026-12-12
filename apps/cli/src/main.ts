@@ -28,6 +28,7 @@ import {
   AwardLibrary,
   TimetableLibrary,
   AirlineData,
+  ScheduleData,
   httpFetchBytes,
   httpFetchJson,
   tafLookup,
@@ -258,6 +259,7 @@ async function main(): Promise<number> {
       path.join(directories.data, 'airlines'),
       httpFetchBytes(WikimediaUserAgent),
     ),
+    scheduleData: new ScheduleData(path.join(directories.data, 'airlines', 'schedules')),
     fmsFolder: () => (xplane ? path.join(xplane, ...FmsFormat.folder) : undefined),
     // The index the application keeps is read, or made once per AIRAC cycle.
     navdata: new NavdataService({
