@@ -1068,7 +1068,7 @@ export const SearchAirlinesInput = z.object({
       'One list of all sources (today, 2014, own schedules), each airline once with its code in each',
     ),
   source: z
-    .enum(['', 'current', 'historic', 'schedules'])
+    .enum(['', 'current', 'historic', 'schedules', 'board'])
     .default('')
     .describe('With merged: only airlines this source has; empty: any'),
   sort: z
@@ -1148,6 +1148,7 @@ export const AirlineNetworkInput = z.object({
       current: AirlineCode.optional(),
       historic: AirlineCode.optional(),
       schedules: AirlineCode.optional(),
+      board: AirlineCode.optional(),
     })
     .optional()
     .describe(

@@ -2727,6 +2727,10 @@ describe('airline schedules', () => {
       AirlineNetworkInput.parse({ code: 'GRD', sources: { schedules: 'GRD' }, hubsOnly: false }),
     );
     expect(network.routes.map((route) => route.sources)).toEqual([['schedules']]);
+    expect(network.routes[0]?.departures).toEqual([
+      { from: 'G55', to: 'G56', flightNumber: 'GRD106', days: [3], departs: '13:00' },
+      { from: 'G56', to: 'G55', flightNumber: 'GRD105', days: [3], departs: '09:00' },
+    ]);
     expect(network.parts?.map((part) => part.source)).toEqual(['schedules']);
     const view = await api.createAirlineTour(
       AirlineTourInput.parse({

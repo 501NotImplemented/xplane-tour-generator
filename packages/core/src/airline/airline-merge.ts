@@ -11,6 +11,8 @@ export const AirlineListSource = {
   current: 'current',
   historic: 'historic',
   schedules: 'schedules',
+  /** Airport boards and the pilot's own timetables, by the code in the flight number. */
+  board: 'board',
 } as const;
 export type AirlineListSource = (typeof AirlineListSource)[keyof typeof AirlineListSource];
 
@@ -72,7 +74,28 @@ export function sameAirlineName(a: string, b: string): boolean {
   return false;
 }
 
+const IcaoLength = 3;
+const IataLength = 2;
+
 const plainName = (name: string): string => name.trim().toLowerCase();
+
+/**
+ * The airline code a flight number begins with: ICAO (three letters) or
+ * IATA (two characters), as in "AUI101", "PS 101" or "S7 2501"; undefined
+ * for a number without one.
+ */
+export function flightAirlineCode(flightNumber: string): string | undefined {
+  const match = /^([A-Z]{3}|[A-Z0-9]{2})\s*\d{1,4}[A-Z]?$/u.exec(flightNumber.trim().toUpperCase());
+  const code = match?.[1];
+  // Two digits are a number, not an airline.
+  return code === undefined || /^\d+$/u.test(code) ? undefined : code;
+}
+
+/** An airline code met on the boards, with how many routes they give it. */
+export interface BoardAirline {
+  readonly code: string;
+  readonly routes: number;
+}
 
 /**
  * The three lists as one: an airline joins a row by its ICAO code, else
@@ -86,6 +109,8 @@ export function mergeAirlineLists(lists: {
   readonly current?: readonly SourceAirline[];
   readonly schedules?: readonly SourceAirline[];
   readonly historic?: readonly SourceAirline[];
+  /** Join airlines already listed only: a code alone names no airline. */
+  readonly boards?: readonly BoardAirline[];
 }): MergedAirline[] {
   interface Row {
     readonly id: string;
@@ -126,6 +151,19 @@ export function mergeAirlineLists(lists: {
   for (const airline of lists.current ?? []) add(AirlineListSource.current, airline);
   for (const airline of lists.schedules ?? []) add(AirlineListSource.schedules, airline);
   for (const airline of lists.historic ?? []) add(AirlineListSource.historic, airline);
+  const boardOf = new Map<Row, string>();
+  for (const board of lists.boards ?? []) {
+    const row = board.code.length === IcaoLength ? byIcao.get(board.code) : byIata.get(board.code);
+    // By IATA the row may have been keyed by its ICAO: look through the codes.
+    const found =
+      row ??
+      (board.code.length === IataLength
+        ? rows.find((entry) =>
+            Object.values(entry.sources).some((source) => source?.iata === board.code),
+          )
+        : undefined);
+    if (found !== undefined && !boardOf.has(found)) boardOf.set(found, board.code);
+  }
 
   return rows.map((row) => {
     const { current, schedules, historic } = row.sources;
@@ -145,6 +183,8 @@ export function mergeAirlineLists(lists: {
     if (current !== undefined) sources.current = current.code;
     if (schedules !== undefined) sources.schedules = schedules.code;
     if (historic !== undefined) sources.historic = historic.code;
+    const board = boardOf.get(row);
+    if (board !== undefined) sources.board = board;
     const country = all.find((entry) => entry.country !== undefined)?.country;
     return {
       id: row.id,

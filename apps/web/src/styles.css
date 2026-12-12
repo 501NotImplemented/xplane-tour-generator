@@ -3354,13 +3354,38 @@ button.dragging {
   border: 1px solid currentColor;
 }
 .source-tag.source-current {
-  color: #1f7a4d;
+  color: var(--green);
 }
 .source-tag.source-historic {
-  color: #8a6d1f;
+  color: var(--amber);
 }
 .source-tag.source-schedules {
-  color: #2459a8;
+  color: var(--blue);
+}
+
+.source-tag.source-board {
+  color: var(--magenta);
+}
+
+/* Base and routes OpenFlights gave in 2014: shown, but not as today's. */
+.airline-table .facts-old {
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.route-table .departure {
+  display: block;
+  white-space: nowrap;
+}
+
+.airline-own-section {
+  margin-top: 24px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+}
+
+.airline-sources > summary .source-tag {
+  margin-left: 2px;
 }
 
 .airline-sources table td {

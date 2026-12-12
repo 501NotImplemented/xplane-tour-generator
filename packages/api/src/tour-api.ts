@@ -175,6 +175,8 @@ import {
   OpenSkySource,
   wikidataHubsOf,
   mergeAirlineLists,
+  flightAirlineCode,
+  parseDays,
   AirlineListSource,
   type AirlineSources,
   type MergedAirline,
@@ -607,6 +609,32 @@ function tourSources(
   return input.historic ? { historic: code } : { current: code };
 }
 
+/** A flight on a route as a schedule or a board gives it. */
+export interface RouteDeparture {
+  readonly from: string;
+  readonly to: string;
+  readonly flightNumber: string;
+  /** 1 Monday … 7 Sunday; empty: not known. */
+  readonly days: readonly number[];
+  /** "HH:MM" as the source gives it. */
+  readonly departs: string;
+}
+
+/** Boards named in the data line of a network at most. */
+const MaxBoardTitles = 3;
+
+/** The same flight from several seasons' boards, once. */
+function uniqueDepartures(flights: readonly RouteDeparture[]): RouteDeparture[] {
+  const seen = new Map<string, RouteDeparture>();
+  for (const flight of flights) {
+    const key = `${flight.flightNumber}|${flight.from}|${flight.departs}|${flight.days.join('')}`;
+    if (!seen.has(key)) seen.set(key, flight);
+  }
+  return [...seen.values()].sort(
+    (a, b) => a.from.localeCompare(b.from) || a.departs.localeCompare(b.departs),
+  );
+}
+
 export interface AirlineNetworkResult {
   readonly airline: Airline;
   /** Routes added to the data from another source (airline-route-additions). */
@@ -620,6 +648,8 @@ export interface AirlineNetworkResult {
   readonly routes: readonly (AirlineRoute & {
     /** The merged network: the sources that have the route. */
     readonly sources?: readonly AirlineListSource[];
+    /** The flights the schedules and boards give it, each way, with days and time. */
+    readonly departures?: readonly RouteDeparture[];
   })[];
   /** The merged network: each source's routes and when they were fetched. */
   readonly parts?: readonly {
@@ -2976,7 +3006,12 @@ export class TourApi {
       data === undefined ? undefined : await data.historicAirlines().catch(() => undefined);
     const schedules = await this.options.scheduleData?.list().catch(() => undefined);
     const kept = data === undefined ? new Set<string>() : await data.keptRouteCodes();
+    const boards = [...(await this.boardFlights()).entries()].map(([code, lines]) => ({
+      code,
+      routes: new Set(lines.map((line) => [line.from, line.to].sort().join('-'))).size,
+    }));
     const merged = mergeAirlineLists({
+      boards,
       current:
         current === undefined || current.airlines.length === 0
           ? []
@@ -3324,6 +3359,57 @@ export class TourApi {
         });
       }
     }
+    const departures: RouteDeparture[] = [];
+    if (sources.schedules !== undefined) {
+      for (const flight of (await this.scheduleData().flights(sources.schedules)) ?? []) {
+        departures.push({
+          from: flight.from,
+          to: flight.to,
+          flightNumber: flight.flightNumber,
+          days: flight.days,
+          departs: flight.departs,
+        });
+      }
+    }
+    if (sources.board !== undefined) {
+      const board = (await this.boardFlights()).get(sources.board) ?? [];
+      if (board.length > 0) {
+        const titles = [...new Set(board.map((line) => line.title))];
+        parts.push({
+          source: AirlineListSource.board,
+          info: {
+            name:
+              titles.slice(0, MaxBoardTitles).join('; ') +
+              (titles.length > MaxBoardTitles ? '; …' : ''),
+            site: '',
+            license: "The boards that come with the app and the pilot's own timetables",
+            caveat:
+              'Flights read from airport boards and timetables, by the airline code in the flight number.',
+            historic: false,
+          },
+          fetchedAt:
+            board
+              .map((line) => line.updatedAt)
+              .sort()
+              .at(-1) ?? '',
+          flights: board.map((line) => ({
+            callsign: line.flightNumber,
+            airports: [line.from, line.to],
+          })),
+        });
+        for (const line of board) {
+          if (line.departs !== null) {
+            departures.push({
+              from: line.from,
+              to: line.to,
+              flightNumber: line.flightNumber,
+              days: line.days,
+              departs: line.departs,
+            });
+          }
+        }
+      }
+    }
     if (parts.length === 0) {
       throw new ApiError(
         ApiErrorCode.noAirlineRoutes,
@@ -3353,16 +3439,76 @@ export class TourApi {
     );
     return {
       ...result,
-      routes: result.routes.map((route) => ({
-        ...route,
-        sources: keys
-          .filter(([, pairs]) => pairs.has(`${route.from}-${route.to}`))
-          .map(([source]) => source),
-      })),
+      routes: result.routes.map((route) => {
+        const flights = departures.filter(
+          (flight) =>
+            (flight.from === route.from && flight.to === route.to) ||
+            (flight.from === route.to && flight.to === route.from),
+        );
+        return {
+          ...route,
+          sources: keys
+            .filter(([, pairs]) => pairs.has(`${route.from}-${route.to}`))
+            .map(([source]) => source),
+          ...(flights.length === 0 ? {} : { departures: uniqueDepartures(flights) }),
+        };
+      }),
       parts: parts.map(({ source, info, fetchedAt }) => ({ source, info, fetchedAt })),
       has2014: sources.historic !== undefined && !only2014,
       ...(addedFrom === undefined ? {} : { addedFrom }),
     };
+  }
+
+  /**
+   * The flights of the airport boards and the pilot's own timetables by the
+   * airline code in their numbers: only lines with both airports known.
+   */
+  private async boardFlights(): Promise<
+    Map<
+      string,
+      {
+        readonly from: string;
+        readonly to: string;
+        readonly flightNumber: string;
+        readonly days: readonly number[];
+        readonly departs: string | null;
+        readonly title: string;
+        readonly updatedAt: string;
+      }[]
+    >
+  > {
+    const byCode = new Map<
+      string,
+      {
+        from: string;
+        to: string;
+        flightNumber: string;
+        days: readonly number[];
+        departs: string | null;
+        title: string;
+        updatedAt: string;
+      }[]
+    >();
+    const timetables = (await this.options.timetables?.list().catch(() => [])) ?? [];
+    for (const timetable of timetables) {
+      for (const line of timetable.lines) {
+        const code = flightAirlineCode(line.flightNumber ?? '');
+        if (code === undefined || line.fromIdent === null || line.toIdent === null) continue;
+        if (line.fromIdent === line.toIdent) continue;
+        const list = byCode.get(code) ?? [];
+        list.push({
+          from: line.fromIdent,
+          to: line.toIdent,
+          flightNumber: (line.flightNumber ?? '').replace(/\s+/gu, ''),
+          days: parseDays(line.days ?? '') ?? [],
+          departs: line.departs,
+          title: timetable.title,
+          updatedAt: timetable.updatedAt,
+        });
+        byCode.set(code, list);
+      }
+    }
+    return byCode;
   }
 
   /** An airline's routes for the aircraft class asked, with its hubs and airports. */
