@@ -35,3 +35,13 @@ describe('styles', () => {
     }
   });
 });
+
+describe('grand tour form', () => {
+  // Reported: the checkboxes stood off the fields' left edge, one with no gap to its text.
+  it('puts each checkbox on a row of its own, on the left edge, one gap to its text', () => {
+    const check = rule('.grand-form > label.check');
+    expect(check).toContain('flex-basis: 100%');
+    expect(check).toContain('gap: 8px');
+    expect(rule(".grand-form > label.check > input[type='checkbox']")).toContain('margin: 0');
+  });
+});
