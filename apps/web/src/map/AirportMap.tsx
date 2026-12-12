@@ -401,6 +401,7 @@ export default function AirportMap({
       <MapLegend
         legMarks={legMarks}
         area={areaShown}
+        grandTour={route?.context !== undefined}
         onCheckFrameRate={async () => {
           const map = mapRef.current;
           if (map === undefined) throw new Error('no map');

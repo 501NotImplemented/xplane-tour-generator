@@ -22,3 +22,17 @@ describe('map legend', () => {
     expect(new Set(labels).size).toBe(labels.length);
   });
 });
+
+describe('grand tour legend', () => {
+  // Asked: the current part in a colour of its own, and a legend saying what each colour means.
+  it('explains the current part, the other parts and those flown, each its own colour', async () => {
+    const { GrandTourLegendEntries } = await import('../MapLegend');
+    expect(GrandTourLegendEntries.map((entry) => entry.fill)).toEqual([
+      MapColor.currentPart,
+      MapColor.route,
+      MapColor.targetVisited,
+    ]);
+    expect(new Set(GrandTourLegendEntries.map((entry) => entry.fill)).size).toBe(3);
+    expect(GrandTourLegendEntries.every((entry) => entry.line === true)).toBe(true);
+  });
+});
