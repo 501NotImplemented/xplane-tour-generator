@@ -1,0 +1,207 @@
+{
+  "id": "world-vfr-nl",
+  "countries": ["NL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Netherlands: Ten Canvases — Flying the Light of the Dutch Masters",
+    "uk": "Нідерланди: Десять полотен — політ за світлом голландських майстрів"
+  },
+  "summary": {
+    "en": "A young painter and her grandfather, a retired flying instructor, set out to paint ten small canvases of the landscapes the Dutch masters loved. Ten legs from Mondrian's beach at Domburg past Vermeer's Delft, the Wadden islands and Van Gogh's peat bogs to the village where he painted The Potato Eaters.",
+    "uk": "Молода художниця та її дідусь, пілот-інструктор на пенсії, вирушають написати десять маленьких полотен із краєвидами, які любили голландські майстри. Десять етапів від Мондріанового пляжу в Домбурзі повз Вермерів Делфт, Ваддензейські острови й торфовища Ван Гога до села, де він написав «Їдців картоплі»."
+  },
+  "story": {
+    "en": "Sanne Visser paints skies. Her teachers at the art academy told her that no landscape in the world has been painted as often as the Dutch one, and that the reason is the light: low, wet, silver, changing every ten minutes over flat land and water. For her graduation show she wants ten small canvases, each painted on the spot where a master once set up his easel, but seen from above, the way none of them ever saw it.\n\nHer grandfather Joop taught people to fly for forty years and still keeps a share in a club high-winger. He agrees to fly her on one condition: she navigates. So Sanne learns to read a chart of a country that is mostly water, dykes and church towers, and Joop learns to wait patiently while she mixes grey.\n\nThe journey begins on the beach at Domburg, where Piet Mondrian painted dunes and a church tower long before his famous grids, and runs past the dams of the Delta Works to Vermeer's Delft. It follows Frans Hals and Jacob van Ruisdael to Haarlem, the painters' villages of the old Zuiderzee, and the Wadden islands, then crosses the north from Escher's Leeuwarden to Mesdag's Groningen. In Drenthe it finds the peat bogs Vincent van Gogh painted in 1883, skates in spirit with Avercamp at Kampen, and passes Ruisdael's windmill river at Wijk bij Duurstede, the mills of Kinderdijk and the town of Hieronymus Bosch, before ending in Nuenen, where Van Gogh painted The Potato Eaters.\n\nEach leg is one canvas. Fly them in order, read Sanne's notes in the briefings, and watch how the light changes from the sea to the sand of Brabant.",
+    "uk": "Санне Віссер малює небо. Викладачі в художній академії казали їй, що жоден краєвид у світі не малювали так часто, як голландський, і причина — світло: низьке, вологе, срібне, що міняється щодесять хвилин над рівною землею та водою. Для дипломної виставки вона хоче десять маленьких полотен, кожне — з того місця, де колись ставив мольберт котрийсь із майстрів, але побачене згори, як жоден із них його не бачив.\n\nЇї дід Йоп сорок років учив людей літати й досі має пай у клубному високоплані. Він погоджується возити онуку з однією умовою: штурманом буде вона. Тож Санне вчиться читати мапу країни, яка складається переважно з води, дамб і церковних веж, а Йоп вчиться терпляче чекати, поки вона змішує сірий.\n\nПодорож починається на пляжі в Домбурзі, де Піт Мондріан малював дюни й церковну вежу задовго до своїх знаменитих сіток, і веде повз дамби Дельта-проєкту до Вермерового Делфта. Далі — слідами Франса Галса та Якоба ван Рейсдала до Гарлема, до мальовничих сіл колишнього Зейдерзе і Ваддензейських островів, а тоді через північ від Есхерового Леувардена до Месдагового Гронінгена. У Дренте вона знаходить торфовища, які 1883 року малював Вінсент ван Гог, подумки ковзає на ковзанах з Аверкампом у Кампені, минає Рейсдалову річку з млином у Вейк-бей-Дюрстеде, вітряки Кіндердейка й місто Ієроніма Босха — і закінчує в Нюенені, де Ван Гог написав «Їдців картоплі».\n\nКожен етап — одне полотно. Пролетіть їх по черзі, читайте нотатки Санне в брифінгах і стежте, як змінюється світло від моря до брабантських пісків."
+  },
+  "legs": [
+    {
+      "from": "EHMZ",
+      "to": "EHLV",
+      "via": [
+        { "name": { "en": "Domburg", "uk": "Домбург" }, "lat": 51.5636, "lon": 3.4967 },
+        {
+          "name": { "en": "Haringvlietdam", "uk": "Дамба Гарінгвліт" },
+          "lat": 51.8328,
+          "lon": 4.0497,
+          "q": "Q1585379"
+        },
+        { "name": { "en": "Delft", "uk": "Делфт" }, "lat": 52.0123, "lon": 4.3609 }
+      ],
+      "briefing": {
+        "en": "**Canvas 1 — Dunes and a view of Delft.** Sanne starts where Piet Mondrian spent summers in the years before the First World War: Domburg, a seaside village on Walcheren whose dunes, church tower and lighthouse he painted in blazing colour before he turned to his famous grids. Then north over the dams and storm-surge barriers of the Delta Works, built after the great flood of 1953, to Delft. Around 1660 Johannes Vermeer painted his *View of Delft* from across the harbour, and Sanne tries to catch the same sunlight breaking on the roofs, with the tall tower of the Nieuwe Kerk in the middle.\n\n*Navigation:* depart Midden-Zeeland westbound to the coast at Domburg, then follow the coastline north over the Oosterschelde barrier, Goeree and the Haringvliet dam at 1,500 ft. Delft lies under the Rotterdam control zone: contact Rotterdam before crossing it. Continue north along the dunes past The Hague to Langeveld near Noordwijk, a grass strip behind the dunes; watch for gliders and keep clear of the Schiphol zone to the north-east.",
+        "uk": "**Полотно 1 — Дюни й вид на Делфт.** Санне починає там, де Піт Мондріан проводив літа перед Першою світовою війною: у Домбурзі, приморському селі на Вальхерені, чиї дюни, церковну вежу й маяк він малював палахкими барвами, ще до своїх знаменитих сіток. Далі на північ над дамбами й штормовими загородами Дельта-проєкту, зведеними після великої повені 1953 року, до Делфта. Близько 1660 року Ян Вермер написав свій «Вид на Делфт» з іншого боку гавані, і Санне намагається впіймати те саме сонячне світло на дахах, з високою вежею Нової церкви посередині.\n\n*Навігація:* з Мідден-Зеланда на захід до узбережжя біля Домбурга, далі на північ уздовж берега над загородою Остерсхелде, Гуре й дамбою Гарінгвліт на 1500 футів. Делфт лежить під контрольованою зоною Роттердама: перед перетином вийдіть на зв'язок із Роттердамом. Далі на північ уздовж дюн повз Гаагу до Ланґевелда біля Нордвейка — трав'яної смуги за дюнами; остерігайтеся планерів і не заходьте в зону Схіпгола на північному сході."
+      }
+    },
+    {
+      "from": "EHLV",
+      "to": "EHLE",
+      "via": [
+        {
+          "name": {
+            "en": "Cathedral of Saint Bavo, Haarlem",
+            "uk": "Собор святого Бавона, Гарлем"
+          },
+          "lat": 52.3764,
+          "lon": 4.6222,
+          "q": "Q962195"
+        },
+        {
+          "name": { "en": "Marken", "uk": "Маркен" },
+          "lat": 52.4581,
+          "lon": 5.1067,
+          "q": "Q301415"
+        }
+      ],
+      "briefing": {
+        "en": "**Canvas 2 — The painters' villages.** Haarlem was the town of Frans Hals, and Jacob van Ruisdael painted it again and again from the dunes: a low skyline with the great church of St Bavo, linen bleaching in the fields, and an enormous sky taking up most of the canvas. Sanne paints exactly that proportion. Somewhere to the south-east, beyond the airport, lies Amsterdam with Rembrandt's *Night Watch*. Then east over the old Zuiderzee, now the IJsselmeer, to Marken, the wooden fishing village that drew painters from all over Europe around 1900, and on to Lelystad, a city on land that was sea bed within living memory.\n\n*Navigation:* fly north-east from Langeveld to Haarlem staying below and outside the Schiphol airspace (use the published VFR routes and check the current charts). Cross north of Amsterdam to the Markermeer at 1,500 ft and fly over Marken, then along the dyke to Lelystad. Lelystad has a long paved runway and busy training traffic; the Aviodrome aviation museum is beside the field.",
+        "uk": "**Полотно 2 — Села художників.** Гарлем був містом Франса Галса, а Якоб ван Рейсдал раз у раз малював його з дюн: низький обрис міста з великою церквою святого Бавона, полотна, що біліють на лугах, і величезне небо, яке займає більшу частину картини. Санне малює саме з такою пропорцією. Десь на південному сході, за аеропортом, лежить Амстердам із Рембрандтовою «Нічною вартою». Далі на схід над колишнім Зейдерзе, тепер Ейсселмером, до Маркена — дерев'яного рибальського села, яке близько 1900 року приваблювало художників з усієї Європи, — і до Лелістада, міста на землі, яка ще на пам'яті живих була морським дном.\n\n*Навігація:* з Ланґевелда на північний схід до Гарлема, нижче й поза повітряним простором Схіпгола (користуйтеся опублікованими ПВП-маршрутами й перевірте чинні карти). Перетніть простір на північ від Амстердама до Маркермера на 1500 футів, пройдіть над Маркеном і далі вздовж дамби до Лелістада. Лелістад має довгу бетонну смугу й жвавий навчальний рух; поруч з аеродромом — авіамузей «Авіодром»."
+      }
+    },
+    {
+      "from": "EHLE",
+      "to": "EHTX",
+      "via": [{ "name": { "en": "Enkhuizen", "uk": "Енкгейзен" }, "lat": 52.7033, "lon": 5.2928 }],
+      "briefing": {
+        "en": "**Canvas 3 — The inland sea.** For centuries the Zuiderzee was a salt bay full of fishing boats, and Dutch marine painters loved its brown sails. Today it is a freshwater lake behind dykes, and the old harbour towns like Enkhuizen face water that no longer has tides. Sanne paints the Drommedaris tower at the harbour mouth with the long line of the dyke running away to the horizon, a picture that is half water, half sky and a thin pencil line of land. Then Joop takes them north to Texel, the largest of the Wadden islands.\n\n*Navigation:* from Lelystad fly north along the dyke between the Markermeer and the IJsselmeer (the Houtribdijk) to Enkhuizen at 1,500 ft. Continue north-west across the farmland of West Friesland and the Den Helder area (avoid the De Kooy military zone, contact them if required) and cross the Marsdiep to Texel. Texel airfield has a grass runway close to the dunes; expect a sea breeze and many sightseeing flights.",
+        "uk": "**Полотно 3 — Внутрішнє море.** Століттями Зейдерзе був солоною затокою, повною рибальських човнів, і голландські мариністи обожнювали його бурі вітрила. Сьогодні це прісне озеро за дамбами, і старі портові містечка на кшталт Енкгейзена дивляться на воду, де вже немає припливів. Санне малює вежу Дромедаріс біля входу в гавань і довгу лінію дамби, що тікає до обрію, — картину, яка наполовину вода, наполовину небо, з тонкою олівцевою смужкою землі. Далі Йоп веде літак на північ до Тесселу, найбільшого з Ваддензейських островів.\n\n*Навігація:* з Лелістада на північ уздовж дамби між Маркермером та Ейсселмером (Гаутрібдейк) до Енкгейзена на 1500 футів. Далі на північний захід над полями Західної Фрисландії й районом Ден-Гелдера (обходьте військову зону Де-Кой або вийдіть з нею на зв'язок) і через протоку Марсдіп до Тесселу. Аеродром Тессел має трав'яну смугу поблизу дюн; чекайте морського бризу й багатьох оглядових польотів."
+      }
+    },
+    {
+      "from": "EHTX",
+      "to": "EHAL",
+      "via": [
+        {
+          "name": { "en": "Afsluitdijk", "uk": "Дамба Афслейтдейк" },
+          "lat": 53.0,
+          "lon": 5.1667,
+          "q": "Q240960"
+        }
+      ],
+      "briefing": {
+        "en": "**Canvas 4 — The dyke and the mudflats.** The Afsluitdijk, closed in 1932, turned the Zuiderzee into a lake: thirty-two kilometres of dyke with a motorway on top and the open Wadden Sea on one side. From the air it is a single ruler-straight line, and Sanne paints it as one stroke of grey across a sheet of silver. North of it the Wadden Sea, a UNESCO World Heritage site, dries out twice a day into a maze of mudflats and channels, with seals on the sandbanks. The leg ends on Ameland, an island of dunes, lighthouse and four small villages.\n\n*Navigation:* fly east from Texel across the Wadden Sea to the western end of the Afsluitdijk and follow it at 1,500 ft. Over the Wadden Sea keep 1,500 ft or more: much of it is a nature reserve with minimum altitudes to protect seals and birds. Pass south of Vlieland and Terschelling and continue along the island chain to Ameland. Ameland airfield has a short grass runway in the dunes; check that it is open and watch for crosswind.",
+        "uk": "**Полотно 4 — Дамба й мулисті мілини.** Дамба Афслейтдейк, замкнена 1932 року, перетворила Зейдерзе на озеро: тридцять два кілометри валу з автострадою нагорі й відкритим Ваддензе з одного боку. З повітря це одна-єдина пряма, як по лінійці, лінія, і Санне малює її одним сірим мазком через срібний аркуш. На північ від неї Ваддензе, об'єкт Світової спадщини ЮНЕСКО, двічі на добу осушується в лабіринт мулистих мілин і проток, а на піщаних косах лежать тюлені. Етап закінчується на Амеланді — острові дюн, маяка й чотирьох маленьких сіл.\n\n*Навігація:* з Тесселу на схід через Ваддензе до західного кінця Афслейтдейка й уздовж нього на 1500 футів. Над Ваддензе тримайте 1500 футів або вище: більша частина моря — заповідник із мінімальними висотами для захисту тюленів і птахів. Пройдіть на південь від Вліланда й Терсхеллінга і далі вздовж ланцюжка островів до Амеланда. Аеродром Амеланд — коротка трав'яна смуга серед дюн; переконайтеся, що він відкритий, і зважайте на боковий вітер."
+      }
+    },
+    {
+      "from": "EHAL",
+      "to": "EHOW",
+      "via": [
+        {
+          "name": { "en": "Oldehove, Leeuwarden", "uk": "Вежа Олдегове, Леуварден" },
+          "lat": 53.2036,
+          "lon": 5.7922
+        },
+        {
+          "name": { "en": "Martinitoren, Groningen", "uk": "Вежа Мартіні, Гронінген" },
+          "lat": 53.2194,
+          "lon": 6.5682
+        }
+      ],
+      "briefing": {
+        "en": "**Canvas 5 — Impossible towers.** M. C. Escher, the master of impossible staircases and endless waterfalls, was born in Leeuwarden in 1898. The town's own landmark looks like one of his jokes: the Oldehove, a church tower that began to lean while it was being built and was never finished. Sanne draws it crooked, exactly as it is. Then east over the green terps and farms of Friesland to Groningen, the birthplace of Hendrik Willem Mesdag, painter of the sea, and the home of the expressionist painters of De Ploeg, founded in 1918. Their bright fields of colour still match the flat land under a big northern sky.\n\n*Navigation:* cross the Wadden Sea south from Ameland and fly to Leeuwarden at 1,500 ft (the Leeuwarden military zone is close: contact them before crossing). Then east over Friesland to Groningen; circle the Martinitoren outside the Eelde zone or with clearance. Continue east to Oostwold near the Dollard bay, a paved strip among farmland; keep the Eelde control zone to the south.",
+        "uk": "**Полотно 5 — Неможливі вежі.** М. К. Есхер, майстер неможливих сходів і нескінченних водоспадів, народився в Леувардені 1898 року. А головна пам'ятка міста й сама схожа на його жарт: Олдегове, церковна вежа, яка почала хилитися ще під час будівництва, так і лишилася недобудованою. Санне малює її кривою, якою вона є. Далі на схід над зеленими терпами й фермами Фрисландії до Гронінгена — батьківщини Гендріка Віллема Месдага, художника моря, і дому експресіоністів групи «Де Плуг», заснованої 1918 року. Їхні яскраві площини кольору досі пасують до рівної землі під великим північним небом.\n\n*Навігація:* перетніть Ваддензе на південь від Амеланда й летіть до Леувардена на 1500 футів (поруч військова зона Леуварден — вийдіть з нею на зв'язок перед перетином). Далі на схід над Фрисландією до Гронінгена; кружляйте над вежею Мартіні поза зоною Еелде або з дозволу. Далі на схід до Оствольда біля затоки Доллард — бетонної смуги серед полів; зону Еелде лишайте на півдні."
+      }
+    },
+    {
+      "from": "EHOW",
+      "to": "EHHO",
+      "via": [
+        {
+          "name": { "en": "Bourtange star fort", "uk": "Фортеця-зірка Буртанге" },
+          "lat": 53.0067,
+          "lon": 7.1906
+        }
+      ],
+      "briefing": {
+        "en": "**Canvas 6 — Vincent's bog.** Just inside the German border lies Bourtange, a star-shaped fortress restored with its moats and bastions, which from the air looks like a drawing in a geometry book. Then the land changes: the peat country of Drenthe. In the autumn of 1883 Vincent van Gogh lived here for three months, around Hoogeveen and Nieuw-Amsterdam, painting peat cutters, dark cottages and the endless heath under heavy skies. Sanne mixes the darkest palette of the trip and paints a single cottage roof against a flat horizon, the way Vincent did.\n\n*Navigation:* fly south-east from Oostwold to Bourtange, staying on the Dutch side of the border, and circle the fort at 1,500 ft. Then south-west over the canals and peat colonies of south-east Drenthe to Hoogeveen. Cruise 2,000 ft. Hoogeveen has a grass runway north-east of the town; check the surface after rain.",
+        "uk": "**Полотно 6 — Вінсентове торфовище.** Біля самого німецького кордону лежить Буртанге — фортеця у формі зірки, відновлена з ровами й бастіонами, яка з повітря схожа на креслення з підручника геометрії. Далі земля змінюється: це торф'яний край Дренте. Восени 1883 року Вінсент ван Гог прожив тут три місяці, біля Гогевена й Ньїв-Амстердама, малюючи торфорізів, темні хати й безкраю пустку під важким небом. Санне замішує найтемнішу палітру всієї подорожі й малює один-єдиний дах хати на тлі рівного обрію — так, як це робив Вінсент.\n\n*Навігація:* з Оствольда на південний схід до Буртанге, тримаючись нідерландського боку кордону, і зробіть коло над фортецею на 1500 футів. Далі на південний захід над каналами й торф'яними колоніями південно-східного Дренте до Гогевена. Крейсерська висота 2000 футів. Гогевен має трав'яну смугу на північному сході від міста; після дощу перевірте покриття."
+      }
+    },
+    {
+      "from": "EHHO",
+      "to": "EHTE",
+      "via": [{ "name": { "en": "Kampen", "uk": "Кампен" }, "lat": 52.555, "lon": 5.912 }],
+      "briefing": {
+        "en": "**Canvas 7 — Skaters.** Hendrick Avercamp lived and worked in Kampen on the IJssel in the early 17th century and filled his paintings with winter: frozen rivers crowded with skaters, sledges, children and dogs under a pale sky. Sanne has never seen the IJssel frozen, but she paints it the way Avercamp did, with tiny dark figures scattered across a white ribbon. Kampen's skyline of towers and gates along the river is unchanged enough to recognise. Then south along the IJssel valley, past Zwolle and Deventer, to Teuge.\n\n*Navigation:* fly west from Hoogeveen over the farmland of Drenthe and Overijssel to Kampen on the IJssel delta at 1,500 ft. Then follow the IJssel river south past Zwolle and Deventer. Cruise 2,000 ft. Teuge lies between Apeldoorn and Deventer; it is a busy general aviation airport with skydiving, so listen carefully and watch for parachutists.",
+        "uk": "**Полотно 7 — Ковзанярі.** Гендрік Аверкамп жив і працював у Кампені на Ейсселі на початку XVII століття й наповнював свої картини зимою: замерзлі річки, повні ковзанярів, санчат, дітей і собак під блідим небом. Санне ніколи не бачила Ейссела замерзлим, але малює його так, як Аверкамп, — з крихітними темними постатями, розсипаними по білій стрічці. Силует Кампена з вежами й брамами вздовж річки змінився не настільки, щоб його не впізнати. Далі на південь долиною Ейссела, повз Зволле й Девентер, до Теуге.\n\n*Навігація:* з Гогевена на захід над полями Дренте й Оверейсела до Кампена в дельті Ейссела на 1500 футів. Далі вздовж Ейссела на південь повз Зволле й Девентер. Крейсерська висота 2000 футів. Теуге лежить між Апелдорном і Девентером; це жвавий аеродром авіації загального призначення зі стрибками з парашутом, тож уважно слухайте ефір і стежте за парашутистами."
+      }
+    },
+    {
+      "from": "EHTE",
+      "to": "EHHV",
+      "via": [
+        {
+          "name": {
+            "en": "Kröller-Müller Museum, Hoge Veluwe",
+            "uk": "Музей Креллер-Мюллер, Гоге-Велюве"
+          },
+          "lat": 52.0953,
+          "lon": 5.8169
+        },
+        {
+          "name": { "en": "Wijk bij Duurstede", "uk": "Вейк-бей-Дюрстеде" },
+          "lat": 51.9744,
+          "lon": 5.3428
+        }
+      ],
+      "briefing": {
+        "en": "**Canvas 8 — The windmill by the river.** In the middle of the Hoge Veluwe national park, among heath and sand drifts, stands the Kröller-Müller Museum, which holds the second-largest collection of Van Gogh's paintings in the world. Joop circles the woods while Sanne sketches the purple heath. Then south-west to the Rhine at Wijk bij Duurstede. Around 1670 Jacob van Ruisdael painted *The Windmill at Wijk bij Duurstede*, one of the most famous Dutch landscapes: a dark mill against a stormy sky above the river. The river bend and the little town are still there, and Sanne paints her version with the clouds piled just as high.\n\n*Navigation:* fly south-west from Teuge over the Veluwe forests to the Hoge Veluwe park at 2,000 ft (the Deelen military zone lies to the south-east; stay clear). Continue south-west to the Nederrijn and follow the river to Wijk bij Duurstede. Then north-west over the Utrechtse Heuvelrug to Hilversum, a short grass runway in the heath; watch for gliders and the nearby Schiphol and Soesterberg areas.",
+        "uk": "**Полотно 8 — Вітряк над річкою.** Посеред національного парку Гоге-Велюве, серед верещовищ і піщаних дюн, стоїть музей Креллер-Мюллер, де зберігається друга за величиною у світі колекція картин Ван Гога. Йоп кружляє над лісом, а Санне робить ескіз фіолетового вересу. Далі на південний захід до Рейну біля Вейк-бей-Дюрстеде. Близько 1670 року Якоб ван Рейсдал написав «Вітряк у Вейк-бей-Дюрстеде», один із найзнаменитіших голландських пейзажів: темний млин на тлі грозового неба над річкою. Вигин річки й містечко нікуди не ділися, і Санне пише свою версію з хмарами, нагромадженими так само високо.\n\n*Навігація:* з Теуге на південний захід над лісами Велюве до парку Гоге-Велюве на 2000 футів (військова зона Делен — на південному сході, обходьте її). Далі на південний захід до Недеррейну й уздовж річки до Вейк-бей-Дюрстеде. Потім на північний захід над пагорбами Утрехтсе-Гейвелрюг до Гілверсюма — короткої трав'яної смуги серед вересовищ; зважайте на планери й близькі райони Схіпгола та Сустерберга."
+      }
+    },
+    {
+      "from": "EHHV",
+      "to": "EHSE",
+      "via": [
+        {
+          "name": {
+            "en": "Dom Tower and St Martin's Cathedral, Utrecht",
+            "uk": "Домська вежа й собор святого Мартина, Утрехт"
+          },
+          "lat": 52.0909,
+          "lon": 5.1222,
+          "q": "Q936545"
+        },
+        {
+          "name": { "en": "Kinderdijk windmills", "uk": "Вітряки Кіндердейка" },
+          "lat": 51.8853,
+          "lon": 4.6386
+        },
+        { "name": { "en": "Zundert", "uk": "Зюндерт" }, "lat": 51.4703, "lon": 4.6564 }
+      ],
+      "briefing": {
+        "en": "**Canvas 9 — Mills and a birthplace.** The Dom Tower of Utrecht, at about 112 metres the tallest church tower in the Netherlands, is the first mark of the day. Then west to Kinderdijk, where nineteen windmills stand in rows along the polder canals, built to pump water out of land that lies below the rivers; they are a UNESCO World Heritage site. Sanne finally paints the picture every visitor expects, and is surprised how good it feels. The leg ends in Brabant, at Zundert, where Vincent van Gogh was born on 30 March 1853 in the parsonage on the village square.\n\n*Navigation:* fly south-west from Hilversum to Utrecht at 2,000 ft and pass beside the Dom Tower. Continue south-west along the Lek river to Kinderdijk, staying below the Rotterdam airspace, and circle the mills at 1,500 ft. Then south across the rivers and the Biesbosch to Zundert, just south-west of Breda. Breda International (Seppe) is a paved general aviation field north-west of the town.",
+        "uk": "**Полотно 9 — Млини й місце народження.** Домська вежа Утрехта, близько 112 метрів, найвища церковна вежа Нідерландів, — перший орієнтир дня. Далі на захід до Кіндердейка, де дев'ятнадцять вітряків стоять рядами вздовж польдерних каналів: їх збудували, щоб відкачувати воду із землі, яка лежить нижче за річки, і нині вони — об'єкт Світової спадщини ЮНЕСКО. Санне нарешті малює картину, якої чекає кожен турист, і дивується, як це приємно. Етап закінчується в Брабанті, у Зюндерті, де 30 березня 1853 року в пасторському будинку на сільській площі народився Вінсент ван Гог.\n\n*Навігація:* з Гілверсюма на південний захід до Утрехта на 2000 футів, пройдіть поруч із Домською вежею. Далі на південний захід уздовж річки Лек до Кіндердейка, нижче повітряного простору Роттердама, і зробіть коло над млинами на 1500 футів. Потім на південь через річки й Бісбос до Зюндерта, трохи на південний захід від Бреди. Аеродром Бреда (Сеппе) — бетонна смуга загальної авіації на північний захід від міста."
+      }
+    },
+    {
+      "from": "EHSE",
+      "to": "EHBD",
+      "via": [
+        {
+          "name": {
+            "en": "St. John's Cathedral, 's-Hertogenbosch",
+            "uk": "Собор святого Йоана, Гертогенбос"
+          },
+          "lat": 51.6881,
+          "lon": 5.3083,
+          "q": "Q2050553"
+        },
+        { "name": { "en": "Nuenen", "uk": "Нюенен" }, "lat": 51.4706, "lon": 5.5528 }
+      ],
+      "briefing": {
+        "en": "**Canvas 10 — The potato eaters.** Hieronymus Bosch lived all his life in 's-Hertogenbosch and took his name from the town; he died there in 1516, leaving the strangest paintings of the Middle Ages. Sanne circles the great Gothic cathedral of St John and then flies south to Nuenen, the village where Van Gogh lived with his parents from 1883 to 1885. Here he painted weavers, the old church tower in the fields and, in 1885, *The Potato Eaters*. Sanne's last canvas is the village in the brown evening light of Brabant. At Budel Joop hands her the logbook: she has navigated every leg.\n\n*Navigation:* fly east from Seppe over the Brabant woods to 's-Hertogenbosch at 2,000 ft (keep clear of the Gilze-Rijen and Volkel military zones; contact them when required). Then south past Eindhoven to Nuenen, staying outside the Eindhoven control zone. Continue south over the Kempen heath to Budel (Kempen Airport), a paved runway near the Belgian border.",
+        "uk": "**Полотно 10 — Їдці картоплі.** Ієронім Босх усе життя прожив у Гертогенбосі й узяв собі ім'я від назви міста; там він і помер 1516 року, лишивши найдивніші картини Середньовіччя. Санне кружляє над великим готичним собором святого Йоана, а тоді летить на південь до Нюенена — села, де Ван Гог жив із батьками з 1883 до 1885 року. Тут він малював ткачів, стару церковну вежу посеред поля і 1885 року — «Їдців картоплі». Останнє полотно Санне — це село в бурому вечірньому світлі Брабанту. У Будели Йоп простягає їй бортовий журнал: вона була штурманом на кожному етапі.\n\n*Навігація:* із Сеппе на схід над брабантськими лісами до Гертогенбоса на 2000 футів (обходьте військові зони Гілзе-Рейен і Фолкел або виходьте з ними на зв'язок). Далі на південь повз Ейндговен до Нюенена, поза контрольованою зоною Ейндговена. Потім на південь над вересовищами Кемпена до Будела (аеропорт Кемпен) — бетонної смуги біля бельгійського кордону."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Windmill_at_Wijk_bij_Duurstede",
+    "https://en.wikipedia.org/wiki/View_of_Delft",
+    "https://en.wikipedia.org/wiki/Afsluitdijk",
+    "https://en.wikipedia.org/wiki/Van_Gogh_in_Drenthe"
+  ]
+}

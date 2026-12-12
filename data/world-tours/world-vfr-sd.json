@@ -1,0 +1,133 @@
+{
+  "id": "world-vfr-sd",
+  "countries": ["SD", "EG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Sudan: The Pharaohs of the South",
+    "uk": "Судан: Фараони Півдня"
+  },
+  "summary": {
+    "en": "A young archaeologist needs aerial photographs for her first book, about the kingdoms of ancient Nubia. With a pilot who grew up on the Nile she flies upriver from Aswan past Abu Simbel to Kerma, Jebel Barkal and the pyramids of Meroë, ending where the Blue and White Nile meet — seven flights, seven plates for the book.",
+    "uk": "Молода археологиня збирає аерофотознімки для своєї першої книжки — про царства давньої Нубії. Разом із пілотом, що виріс на Нілі, вона летить угору рікою від Асуана повз Абу-Сімбел до Керми, Джебель-Баркалу й пірамід Мерое — аж туди, де зливаються Блакитний і Білий Ніл: сім перельотів, сім ілюстрацій для книжки."
+  },
+  "story": {
+    "en": "Every schoolchild knows the pyramids of Giza. Far fewer know that Sudan has more pyramids than Egypt, or that for almost a century, in the eighth and seventh centuries BC, kings from the south — from Kush, on the Middle Nile — ruled Egypt as pharaohs of its Twenty-fifth Dynasty.\n\nAmira Hassan has spent six years studying those kings. Her book is nearly written; what it lacks are pictures. Not the familiar ground-level photographs of temple walls, but the view that shows how the monuments sit in the land: the bend of the river, the edge of the desert, the line where green fields stop and sand begins. For that she needs an aircraft, and a pilot patient enough to circle the same ruin six times while she changes lenses.\n\nThe pilot is Yousif, who grew up in a village between the cataracts and learned to fly crop-spraying the cotton fields of the Gezira. He has flown over these sites a hundred times without stopping. Amira promises him that after this trip he will never see them the same way again.\n\nThey begin in the north, at Aswan, and fly against the current of the Nile — south, the way the history of Nubia reads backwards. Past Abu Simbel, rescued from the rising lake in the 1960s, to the drowned land around Wadi Halfa; to Kerma, the oldest kingdom of the south; to the Christian capital of Old Dongola; to the holy mountain of Jebel Barkal and the royal pyramids of Nuri; across the desert to the pyramid fields of Meroë; and finally to the meeting of the two Niles.\n\nEach leg is one plate of the book, with Amira's caption in the briefing. The distances between airfields here are long and the sun is hard. Carry water, carry fuel, and keep the camera ready.",
+    "uk": "Кожен школяр знає піраміди Гізи. Значно менше людей знають, що в Судані пірамід більше, ніж у Єгипті, або що майже ціле століття, у VIII–VII століттях до н. е., царі з півдня — з Куша на Середньому Нілі — правили Єгиптом як фараони його Двадцять п'ятої династії.\n\nАміра Хасан шість років вивчає цих царів. Книжка майже написана; бракує лише ілюстрацій. Не звичних знімків храмових стін із землі, а погляду, який показує, як пам'ятки сидять у ландшафті: вигин ріки, край пустелі, межу, де зелені поля закінчуються й починається пісок. Для цього потрібен літак — і пілот, достатньо терплячий, щоб шість разів кружляти над тими самими руїнами, поки вона міняє об'єктиви.\n\nПілот — Юсіф, який виріс у селі між порогами й навчився літати, обприскуючи бавовняні поля Гезіри. Він сто разів пролітав над цими місцями, ніде не зупиняючись. Аміра обіцяє, що після цієї подорожі він уже ніколи не бачитиме їх так, як раніше.\n\nВони починають на півночі, в Асуані, і летять проти течії Нілу — на південь, так, як історія Нубії читається від кінця до початку. Повз Абу-Сімбел, урятований від озера, що піднімалося в 1960-х, до затопленого краю довкола Ваді-Хальфи; до Керми, найдавнішого царства півдня; до християнської столиці Старої Донголи; до священної гори Джебель-Баркал і царських пірамід Нурі; через пустелю до пірамідних полів Мерое — і нарешті до місця, де зустрічаються два Ніли.\n\nКожен етап — одна ілюстрація книжки з Аміриним підписом у брифінгу. Відстані між аеродромами тут великі, а сонце безжальне. Беріть воду, беріть пальне й тримайте камеру напоготові."
+  },
+  "legs": [
+    {
+      "from": "HESN",
+      "to": "HEBL",
+      "via": [
+        {
+          "name": { "en": "Qasr Ibrim", "uk": "Каср-Ібрім" },
+          "lat": 22.65,
+          "lon": 31.99
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 1 — The lake that swallowed a land.** Amira's book opens with water. South of Aswan the Nile no longer flows; it lies still behind the High Dam, finished in 1970, in a lake more than 400 km long that covers most of ancient Lower Nubia. Dozens of temples were taken apart and moved to save them. One place stayed where it was: Qasr Ibrim, once a fortress on a high cliff above the river, now a lonely island of ruins in the middle of the lake. Yousif circles it twice at Amira's request and she takes the first photograph of the book. Then on south to Abu Simbel.\n\n*Navigation:* depart Aswan to the south, overfly the High Dam only at a safe height and distance as instructed, then follow the lake south-south-west to Qasr Ibrim on the eastern shore and on to Abu Simbel on the western shore. Cruise 4,500 ft. A long leg over desert and water with no alternate airfields; carry ample fuel and water. Abu Simbel has a long paved runway near the temples.",
+        "uk": "**Ілюстрація 1 — Озеро, що поглинуло край.** Книжка Аміри починається з води. На південь від Асуана Ніл уже не тече — він стоїть за Високою греблею, завершеною 1970 року, в озері понад 400 км завдовжки, що вкрило більшу частину давньої Нижньої Нубії. Десятки храмів розібрали й перенесли, щоб урятувати. Одне місце лишилося там, де було: Каср-Ібрім, колись фортеця на високій скелі над рікою, а нині самотній острів руїн посеред озера. На Амірине прохання Юсіф двічі кружляє над ним, і вона робить перше фото для книжки. Далі на південь до Абу-Сімбела.\n\n*Навігація:* від Асуана беріть на південь, над Високою греблею пролітайте лише на безпечній висоті й відстані за вказівками диспетчера, далі вздовж озера на південь-південний захід до Каср-Ібріму на східному березі й до Абу-Сімбела на західному. Крейсерська висота 4500 футів. Довгий етап над пустелею й водою без запасних аеродромів: візьміть пального й води із запасом. Абу-Сімбел має довгу бетонну смугу біля храмів."
+      }
+    },
+    {
+      "from": "HEBL",
+      "to": "HSSW",
+      "via": [
+        {
+          "name": { "en": "Lake Nubia", "uk": "Нубійське озеро" },
+          "lat": 22.0,
+          "lon": 31.4
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 2 — The temple that moved.** Ramesses II carved his great temple into the sandstone cliff at Abu Simbel in the thirteenth century BC, with four colossal seated statues of himself at the entrance. When the lake began to rise, an international campaign led by UNESCO cut the temples into blocks between 1964 and 1968 and rebuilt them on higher ground, inside an artificial hill. From the air, Amira says, you can see the whole trick: the new cliff, the lake where the old one was. The short flight south crosses into Sudan over the lake that the Sudanese call Lake Nubia, to Wadi Halfa — a new town, built after the old one disappeared under the water.\n\n*Navigation:* depart Abu Simbel and fly south over Lake Nubia, keeping the water to your left, to Wadi Halfa on its eastern shore. Cruise 3,500 ft. This is an international flight: file your flight plan and border formalities before departure. Wadi Halfa has an unpaved runway of about 2,000 m; expect heat, glare and blowing sand.",
+        "uk": "**Ілюстрація 2 — Храм, що переїхав.** Рамзес II висік свій великий храм у пісковиковій скелі Абу-Сімбела в XIII столітті до н. е., поставивши біля входу чотири велетенські сидячі статуї самого себе. Коли озеро почало підніматися, міжнародна кампанія під проводом ЮНЕСКО між 1964 і 1968 роками порізала храми на блоки й відбудувала їх вище, всередині штучного пагорба. З повітря, каже Аміра, видно весь фокус: нову скелю й озеро там, де була стара. Короткий переліт на південь перетинає кордон Судану над озером, яке судановці звуть Нубійським, до Ваді-Хальфи — нового міста, збудованого після того, як старе зникло під водою.\n\n*Навігація:* від Абу-Сімбела летіть на південь над Нубійським озером, лишаючи воду ліворуч, до Ваді-Хальфи на його східному березі. Крейсерська висота 3500 футів. Це міжнародний переліт: подайте план польоту й пройдіть прикордонні формальності до вильоту. Ваді-Хальфа має ґрунтову смугу близько 2000 м; зважайте на спеку, відблиски й піщану поземку."
+      }
+    },
+    {
+      "from": "HSSW",
+      "to": "HSDN",
+      "via": [
+        {
+          "name": { "en": "Kerma (Western Deffufa)", "uk": "Керма (Західна Деффуфа)" },
+          "lat": 19.6,
+          "lon": 30.41
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 3 — The first kingdom.** South of Wadi Halfa the Nile breaks over the rocks of the Second and Third Cataracts, and the land on either side is the hardest desert of the journey. This is the longest flight, and Yousif plans it carefully. At the end of it lies Kerma, the capital of the first great kingdom of the south, which flourished for about a thousand years until around 1500 BC — long before the pharaohs of Kush. Its Western Deffufa, a massive mud-brick temple, still rises above the plain like a small mountain. Amira photographs it in the low evening light that makes the old bricks glow.\n\n*Navigation:* fly south-south-west from Wadi Halfa across the desert east of the Nile; the river with its green strip and rocky cataracts stays to your right. Find Kerma on the eastern bank and the Deffufa at its edge, then follow the river south to Dongola. Cruise 4,500 ft. This leg is longer than usual — check fuel and carry water. Dongola has a long paved runway near the river.",
+        "uk": "**Ілюстрація 3 — Перше царство.** На південь від Ваді-Хальфи Ніл розбивається об скелі Другого й Третього порогів, а земля обабіч — найсуворіша пустеля подорожі. Це найдовший переліт, і Юсіф ретельно його планує. Наприкінці лежить Керма — столиця першого великого царства півдня, що процвітало близько тисячі років, аж до приблизно 1500 року до н. е., задовго до фараонів Куша. Її Західна Деффуфа, масивний храм із сирцевої цегли, досі здіймається над рівниною, як невелика гора. Аміра фотографує її в низькому вечірньому світлі, від якого стара цегла світиться.\n\n*Навігація:* від Ваді-Хальфи летіть на південь-південний захід над пустелею на схід від Нілу; ріка з її зеленою смугою та скелястими порогами лишається праворуч. Знайдіть Керму на східному березі й Деффуфу на її краю, тоді вздовж ріки на південь до Донголи. Крейсерська висота 4500 футів. Цей етап довший за звичайні — перевірте пальне й візьміть воду. Донгола має довгу бетонну смугу біля ріки."
+      }
+    },
+    {
+      "from": "HSDN",
+      "to": "XHS0003",
+      "via": [
+        {
+          "name": { "en": "Old Dongola", "uk": "Стара Донгола" },
+          "lat": 18.217,
+          "lon": 30.75
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 4 — The Christian kings.** Nubia has more than one past. In the Middle Ages Old Dongola, on the eastern bank, was the capital of Makuria, a Christian kingdom that kept its independence for centuries. Its churches and monasteries were decorated with wall paintings, and its royal throne hall, later turned into a mosque, still stands on the ridge above the river. Amira finds it at once — a solid block on the skyline — and Yousif flies a slow arc around it while she works. Downstream the Nile bends, and the little town of Ed Debba lies on the inside of the great curve.\n\n*Navigation:* follow the Nile upstream from Dongola, south-south-east, to Old Dongola on the eastern bank — the throne hall stands on a low ridge above the ruins. Continue along the river to Ed Debba. Cruise 3,500 ft. Ed Debba has an unpaved runway of about 1,400 m; check the surface for sand drifts on a low pass before landing.",
+        "uk": "**Ілюстрація 4 — Християнські царі.** Нубія має не одне минуле. У Середньовіччі Стара Донгола на східному березі була столицею Макурії — християнського царства, що століттями зберігало незалежність. Його церкви й монастирі прикрашали настінні розписи, а царська тронна зала, згодом перетворена на мечеть, досі стоїть на гребені над рікою. Аміра знаходить її одразу — суцільна брила на тлі неба, — і Юсіф описує довкола неї повільну дугу, поки вона працює. Нижче за течією Ніл вигинається, і містечко Ед-Деба лежить на внутрішньому боці великої дуги.\n\n*Навігація:* летіть угору за течією Нілу від Донголи на південь-південний схід до Старої Донголи на східному березі — тронна зала стоїть на невисокому гребені над руїнами. Далі вздовж ріки до Ед-Деби. Крейсерська висота 3500 футів. Ед-Деба має ґрунтову смугу близько 1400 м: перед посадкою перевірте прольотом, чи немає на ній піщаних наметів."
+      }
+    },
+    {
+      "from": "XHS0003",
+      "to": "HSMN",
+      "via": [
+        {
+          "name": { "en": "Jebel Barkal", "uk": "Джебель-Баркал" },
+          "lat": 18.5368,
+          "lon": 31.8276,
+          "q": "Q499019"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 5 — The pure mountain.** This is the photograph Amira has dreamed of. Jebel Barkal is a flat-topped sandstone hill beside the Nile at Karima, and its tall rock pinnacle looked to the ancient Egyptians and Kushites like a rearing cobra — the royal uraeus. They believed the god Amun lived inside the mountain, and at its foot they built a great temple to him. From here the Kushite kings set out to rule Egypt. Today Jebel Barkal and the sites of the Napatan region are a World Heritage Site. Amira takes thirty photographs and keeps one.\n\n*Navigation:* fly east-north-east from Ed Debba along the Nile to Karima; Jebel Barkal is unmistakable, a lone flat-topped hill on the northern bank with small pyramids at its western foot. Pass beside it — not over — and land at Merowe on the opposite bank. Cruise 3,500 ft. Merowe has a very long paved runway; the town and the dam lie upstream.",
+        "uk": "**Ілюстрація 5 — Чиста гора.** Це те фото, про яке мріяла Аміра. Джебель-Баркал — пласковерха пісковикова гора біля Нілу в Каримі, і її високий кам'яний шпиль здавався давнім єгиптянам і кушитам кобрею, що здійнялася, — царським уреєм. Вони вірили, що в горі живе бог Амон, і біля її підніжжя збудували йому великий храм. Звідси кушитські царі вирушили правити Єгиптом. Нині Джебель-Баркал і пам'ятки Напатського краю — об'єкт світової спадщини. Аміра робить тридцять знімків і залишає один.\n\n*Навігація:* від Ед-Деби летіть на схід-північний схід уздовж Нілу до Карими; Джебель-Баркал ні з чим не сплутати — самотня пласковерха гора на північному березі з невеликими пірамідами біля західного підніжжя. Пройдіть збоку, не над нею, і сідайте в Мерове на протилежному березі. Крейсерська висота 3500 футів. Мерове має дуже довгу бетонну смугу; місто й гребля — вище за течією."
+      }
+    },
+    {
+      "from": "HSMN",
+      "to": "XHS0009",
+      "via": [
+        {
+          "name": { "en": "Pyramids of Nuri", "uk": "Піраміди Нурі" },
+          "lat": 18.55,
+          "lon": 31.917
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 6 — The tomb of Taharqa.** Just upstream from Jebel Barkal stand the pyramids of Nuri, the royal cemetery of the Kushite kings. The largest belongs to Taharqa, the best-known pharaoh of the Twenty-fifth Dynasty, who ruled both Kush and Egypt in the seventh century BC. Nubian pyramids are steeper and smaller than the Egyptian ones, and at Nuri they stand close together like a crowd. Then comes the boldest crossing of the trip: east across the Bayuda Desert, cutting off the great bend of the Nile, to Atbara, where the Atbara River joins the Nile and the railway workshops once made the town famous.\n\n*Navigation:* depart Merowe, pass the pyramids of Nuri on the north-eastern bank, then head east across the Bayuda Desert to Atbara. Cruise 4,500 ft. A long leg over empty desert with no landmarks or airfields: navigate by GPS, carry ample fuel and water, and avoid flying in dust storms. Atbara lies at the confluence of the two rivers, with a paved runway.",
+        "uk": "**Ілюстрація 6 — Гробниця Тахарки.** Трохи вище за течією від Джебель-Баркалу стоять піраміди Нурі — царський цвинтар кушитських царів. Найбільша належить Тахарці, найвідомішому фараонові Двадцять п'ятої династії, який у VII столітті до н. е. правив і Кушем, і Єгиптом. Нубійські піраміди крутіші й менші за єгипетські, а в Нурі вони стоять тісно, як натовп. Далі найсміливіший переліт подорожі: на схід через пустелю Баюда, навпростець через велику дугу Нілу, до Атбари, де річка Атбара впадає в Ніл і де колись славилися залізничні майстерні.\n\n*Навігація:* від Мерове пройдіть повз піраміди Нурі на північно-східному березі, далі курс на схід через пустелю Баюда до Атбари. Крейсерська висота 4500 футів. Довгий етап над порожньою пустелею без орієнтирів і аеродромів: навігація за GPS, пальне й вода із запасом, у пилові бурі не летіть. Атбара лежить при злитті двох рік, смуга бетонна."
+      }
+    },
+    {
+      "from": "XHS0009",
+      "to": "HSSS",
+      "via": [
+        {
+          "name": { "en": "Pyramids of Meroë", "uk": "Піраміди Мерое" },
+          "lat": 16.938,
+          "lon": 33.749
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 7 — Where the rivers meet.** The final plate of the book is a double page. South of Atbara, on a ridge east of the Nile, stand the pyramids of Meroë — rows of steep, slender tombs, many with their tops broken off, where the kings and ruling queens of the later kingdom of Kush were buried. The Island of Meroë has been a World Heritage Site since 2011. Then the long flight up the river to the place where it all begins: at Khartoum the Blue Nile from the Ethiopian highlands meets the White Nile from the great lakes, and the two waters run side by side, dark and pale, before they mix. Amira takes her last photograph and closes the camera.\n\n*Navigation:* fly south from Atbara along the eastern bank of the Nile to the pyramid fields of Meroë on the desert ridge, then follow the river south-south-west to Khartoum. Cruise 4,500 ft. A long leg: check fuel. Khartoum is a large airport inside the city, close to the confluence; follow controllers' instructions and keep 1,500 ft above the city.",
+        "uk": "**Ілюстрація 7 — Там, де зустрічаються ріки.** Остання ілюстрація книжки — на розворот. На південь від Атбари, на гребені на схід від Нілу, стоять піраміди Мерое — ряди крутих струнких гробниць, у багатьох збиті верхівки, де ховали царів і правлячих цариць пізнього царства Куш. Острів Мерое — об'єкт світової спадщини з 2011 року. Далі довгий політ угору рікою до місця, де все починається: у Хартумі Блакитний Ніл з ефіопського нагір'я зустрічається з Білим Нілом із великих озер, і дві води біжать поруч, темна й світла, перш ніж змішатися. Аміра робить останній знімок і закриває камеру.\n\n*Навігація:* від Атбари летіть на південь уздовж східного берега Нілу до пірамідних полів Мерое на пустельному гребені, далі вздовж ріки на південь-південний захід до Хартума. Крейсерська висота 4500 футів. Довгий етап — перевірте пальне. Хартум — великий аеропорт у межах міста, поруч зі злиттям рік; виконуйте вказівки диспетчерів і тримайтеся 1500 футів над містом."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Abu_Simbel",
+    "https://en.wikipedia.org/wiki/Gebel_Barkal",
+    "https://en.wikipedia.org/wiki/Meroë",
+    "https://en.wikipedia.org/wiki/Kerma_culture",
+    "https://en.wikipedia.org/wiki/Taharqa"
+  ]
+}

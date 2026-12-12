@@ -1,0 +1,113 @@
+{
+  "id": "world-vfr-marianas",
+  "countries": ["GU", "MP"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Mariana Islands: The Latte Stone Trail",
+    "uk": "Маріанські острови: Стежкою каменів лате"
+  },
+  "summary": {
+    "en": "An archaeology student and her pilot uncle photograph the ancient latte stone sites of the Marianas from the air. Six legs between Guam, Rota, Tinian and Saipan, over reefs, cliffs, a goat island and the highest mountain on Earth — if you start counting at the bottom of the trench.",
+    "uk": "Студентка-археологиня та її дядько-пілот фотографують з повітря давні місця каменів лате на Маріанських островах. Шість етапів між Гуамом, Ротою, Тініаном і Сайпаном — над рифами, кручами, козячим островом і найвищою горою Землі, якщо рахувати від дна западини."
+  },
+  "story": {
+    "en": "Isa Camacho is writing her thesis on latte stones, and she has a problem: she has walked to every site she could reach, but she has never seen them the way the ancient Chamorro builders saw their islands, as a whole. A latte is a stone pillar, the *haligi*, crowned with a rounded capstone, the *tasa*. For centuries before Europeans arrived, rows of them carried the houses of the Marianas, and their remains still stand in jungle clearings, on beaches and in town parks from Guam to Saipan.\n\nHer uncle Ben flies a four-seat high-wing out of Guam and has promised her one long weekend of flying. The plan is a loop through the southern Marianas: north along the cliffs of Guam to Rota, where an old quarry still holds pillars that never left the rock; on past uninhabited Aguijan to Tinian and the House of Taga, the largest latte ever raised; back around the south of Guam beside Mount Lamlam; then the long hop to Saipan and home by way of Rota.\n\nIsa brings a camera, a notebook and her grandmother's habit of greeting everyone with *Håfa adai*. Ben brings the charts, the weather and a firm opinion that the best islands are seen from 2,500 feet.\n\nOn the way the islands show their other stories: the bay in the south of Guam where Magellan's ships arrived in March 1521, the Spanish plaza of Hagåtña, and on Tinian the overgrown runways of North Field, which in 1945 was the busiest airfield in the world.\n\nFly the six legs in order, read Isa's notes in the briefings, and help her finish the photographs her thesis needs.",
+    "uk": "Іса Камачо пише дипломну роботу про камені лате, і в неї є клопіт: вона обійшла пішки кожне місце, до якого змогла дістатися, але ще ніколи не бачила їх так, як бачили свої острови давні будівничі-чаморро — цілком. Лате — це кам'яний стовп, *халіґі*, увінчаний заокругленою капітеллю, *таса*. Століттями, ще до приходу європейців, ряди таких стовпів тримали будинки Маріанських островів, і їхні рештки досі стоять на лісових галявинах, на пляжах і в міських парках від Гуаму до Сайпана.\n\nЇї дядько Бен літає з Гуаму на чотиримісному високоплані й пообіцяв їй один довгий вікенд польотів. План — коло південними Маріанськими островами: на північ уздовж круч Гуаму до Роти, де давня каменоломня досі тримає стовпи, що так і не відірвалися від скелі; далі повз безлюдний Агіхан до Тініана й Дому Таґи — найбільших лате, які будь-коли зводили; назад в обхід півдня Гуаму поруч із горою Ламлам; потім довгий перескок на Сайпан і додому через Роту.\n\nІса бере фотоапарат, нотатник і бабусину звичку вітати кожного словами *Hafa adai*. Бен бере карти, прогноз погоди й тверде переконання, що острови найкраще видно з 2500 футів.\n\nДорогою острови показують і інші свої історії: затоку на півдні Гуаму, куди в березні 1521 року прибули кораблі Магеллана, іспанську площу Аганьї, а на Тініані — зарослі смуги Норт-Філду, який 1945 року був найзавантаженішим аеродромом світу.\n\nПролетіть шість етапів по черзі, читайте нотатки Іси в брифінгах і допоможіть їй зробити знімки, яких потребує її диплом."
+  },
+  "legs": [
+    {
+      "from": "PGUM",
+      "to": "PGRO",
+      "via": [
+        {
+          "name": { "en": "Two Lovers Point", "uk": "Мис Двох Закоханих" },
+          "lat": 13.5239,
+          "lon": 144.8031
+        },
+        { "name": { "en": "Ritidian Point", "uk": "Мис Рітідіан" }, "lat": 13.652, "lon": 144.857 }
+      ],
+      "briefing": {
+        "en": "**Stone 1 — The cliffs of the north.** Isa's first photograph is taken before the wheels have properly left Guam: the limestone cliff of Puntan Dos Amantes, Two Lovers Point, rising above Tumon Bay. The legend tells of two young lovers who tied their hair together and leapt from it rather than be parted. Below the cliff the reef glows turquoise, and Isa marks on her map the latte sites hidden in the forest of the northern plateau.\n\nAt Ritidian Point, the northern tip of the island, the cliffs fall to a white beach inside a wildlife refuge. From there it is open water to Rota.\n\n*Navigation:* depart Guam to the north and turn along the west coast past Tumon Bay to Two Lovers Point, then follow the cliffs north to Ritidian Point. Stay clear of the restricted airspace of Andersen Air Force Base on the north-east plateau. From Ritidian set course north-east across the sea to Rota, about 40 NM. Cruise 2,500 ft. Rota's airport is on the north-east of the island; long paved runway.",
+        "uk": "**Камінь 1 — Кручі півночі.** Перший знімок Іса робить, ледве колеса відірвалися від Гуаму: вапнякова круча Пунтан-Дос-Амантес, мис Двох Закоханих, над затокою Тумон. Легенда розповідає про двох юних закоханих, які зв'язали своє волосся й кинулися з кручі, аби їх не розлучили. Під кручею бірюзою світиться риф, а Іса позначає на мапі місця лате, сховані в лісі північного плато.\n\nНа мисі Рітідіан, північному краю острова, кручі спадають до білого пляжу в заповіднику. Звідти до Роти — відкрита вода.\n\n*Навігація:* злітайте з Гуаму на північ і поверніть уздовж західного берега повз затоку Тумон до мису Двох Закоханих, далі вздовж круч на північ до мису Рітідіан. Обходьте заборонений простір авіабази Андерсен на північно-східному плато. Від Рітідіану курс на північний схід через море до Роти, близько 40 миль. Крейсерська висота 2500 футів. Аеропорт Роти — на північному сході острова, довга бетонна смуга."
+      }
+    },
+    {
+      "from": "PGRO",
+      "to": "PGWT",
+      "via": [
+        { "name": { "en": "Rota", "uk": "Рота" }, "lat": 14.15, "lon": 145.2, "q": "Q949090" },
+        {
+          "name": { "en": "Aguijan (Goat Island)", "uk": "Агіхан (Козячий острів)" },
+          "lat": 14.853,
+          "lon": 145.555
+        }
+      ],
+      "briefing": {
+        "en": "**Stone 2 — The pillars that stayed home.** On Rota Isa spends the morning at the old latte quarry, where unfinished pillars and capstones still lie in the bedrock where their makers left them. Nobody knows for certain why they were never moved; the quarry is a workshop frozen in the middle of a day. Before leaving, Ben circles the island so she can photograph Taipingot, the flat-topped peninsula above Song Song village that everyone calls Wedding Cake Mountain.\n\nHalfway to Tinian lies Aguijan, a small, steep, uninhabited island known in English as Goat Island. No one lives there now; only seabirds and the goats that gave it its name share its forested top.\n\n*Navigation:* take off from Rota and fly a circuit round the south-west of the island past Song Song and Taipingot, then set course north-east across the open sea. Pass beside Aguijan's cliffs and continue to the south coast of Tinian. Cruise 2,500 ft. Tinian International has a long paved runway in the south-west of the island, close to San Jose village.",
+        "uk": "**Камінь 2 — Стовпи, що лишилися вдома.** На Роті Іса проводить ранок у давній каменоломні лате, де недороблені стовпи й капітелі досі лежать у скелі там, де їх лишили майстри. Ніхто напевно не знає, чому їх так і не перевезли; каменоломня — це майстерня, що завмерла посеред робочого дня. Перед вильотом Бен облітає острів, щоб Іса сфотографувала Тайпінґот — пласковерхий півострів над селом Сонг-Сонг, який усі звуть Весільним тортом.\n\nНа пів дороги до Тініана лежить Агіхан — маленький стрімкий безлюдний острів, який англійською звуть Козячим. Тепер там ніхто не живе — його лісисту верхівку ділять лише морські птахи та кози, що дали острову назву.\n\n*Навігація:* злітайте з Роти, обійдіть південно-західну частину острова повз Сонг-Сонг і Тайпінґот, далі курс на північний схід через відкрите море. Пройдіть поруч із кручами Агіхану й продовжуйте до південного берега Тініана. Крейсерська висота 2500 футів. Міжнародний аеропорт Тініана — довга бетонна смуга на південному заході острова, біля села Сан-Хосе."
+      }
+    },
+    {
+      "from": "PGWT",
+      "to": "PGUM",
+      "via": [
+        {
+          "name": { "en": "Mount Lamlam", "uk": "Гора Ламлам" },
+          "lat": 13.3386,
+          "lon": 144.6628,
+          "q": "Q4380977"
+        }
+      ],
+      "briefing": {
+        "en": "**Stone 3 — The house of Taga.** Tinian holds the giant of Isa's thesis. In the House of Taga at San Jose the latte stones stand about five metres tall, the largest ever raised in the Marianas, and the legend gives them to Taga, a chief of great strength. Of the twelve great pillars only one still stands with its capstone; the rest lie where they fell. Isa photographs it from the ground and Ben circles over the site so she can see the whole row. In the north of the island lie the four overgrown runways of North Field, in 1945 the busiest airfield in the world and now a quiet historic landmark.\n\nThen the long leg home to Guam, around the south of the island past Mount Lamlam.\n\n*Navigation:* depart Tinian to the south-west and cross the open sea, passing Rota on your right, to the south-west coast of Guam. Fly down the west coast, then pass beside Mount Lamlam (406 m, the highest point of Guam) and the southern hills, and turn north for Guam International. Cruise 3,000 ft. Guam is busy international airspace; call early and expect vectors to the long paved runways.",
+        "uk": "**Камінь 3 — Дім Таґи.** Тініан береже велетня Ісиної роботи. У Домі Таґи в Сан-Хосе камені лате сягають приблизно п'яти метрів заввишки — це найбільші лате, зведені на Маріанських островах, і легенда приписує їх Таґі, вождеві великої сили. З дванадцяти великих стовпів лише один досі стоїть зі своєю капітеллю; решта лежать там, де впали. Іса фотографує його з землі, а Бен кружляє над місцем, щоб вона побачила весь ряд. На півночі острова лежать чотири зарослі смуги Норт-Філду — 1945 року найзавантаженішого аеродрому світу, а нині тихої історичної пам'ятки.\n\nДалі — довгий етап додому, на Гуам, в обхід півдня острова повз гору Ламлам.\n\n*Навігація:* з Тініана на південний захід над відкритим морем, Рота праворуч, до південно-західного берега Гуаму. Летіть уздовж західного берега, пройдіть поруч із горою Ламлам (406 м, найвища точка Гуаму) і південними пагорбами й поверніть на північ до аеропорту Гуам. Крейсерська висота 3000 футів. Гуам — жвавий міжнародний простір: виходьте на зв'язок заздалегідь і чекайте векторів до довгих бетонних смуг."
+      }
+    },
+    {
+      "from": "PGUM",
+      "to": "PGSN",
+      "via": [
+        { "name": { "en": "Tinian", "uk": "Тініан" }, "lat": 15.0, "lon": 145.6333, "q": "Q325652" }
+      ],
+      "briefing": {
+        "en": "**Stone 4 — The trench beneath.** Yesterday Isa flew past Mount Lamlam, and over breakfast Ben repeats the thing every Guam pilot likes to say: measured from the floor of the Mariana Trench just offshore, it is the tallest mountain on Earth. Today the trench is under their wings for the whole of the longest leg of the weekend, north past Rota and Tinian to Saipan, the largest island of the Northern Marianas.\n\nIsa uses the hour of open sea to sort her photographs: the quarry, the House of Taga, the latte in the forests of Guam. On Saipan more stones wait for her in a park in Garapan and in the hills.\n\n*Navigation:* depart Guam to the north-east and set course for Saipan across the open sea, about 110 NM. Rota passes on your left, then Aguijan; fly beside the west coast of Tinian and cross the narrow Saipan Channel. Cruise 3,500 ft; check fuel and weather before leaving, as there are few alternates. Saipan International is in the south of the island; long paved runway.",
+        "uk": "**Камінь 4 — Западина внизу.** Учора Іса пролетіла повз гору Ламлам, і за сніданком Бен повторює те, що любить казати кожен гуамський пілот: якщо міряти від дна Маріанської западини, що зовсім поруч від берега, це найвища гора Землі. Сьогодні западина лежатиме під крилами весь найдовший етап вікенду — на північ повз Роту й Тініан до Сайпана, найбільшого острова Північних Маріанських островів.\n\nГодину над відкритим морем Іса витрачає на сортування знімків: каменоломня, Дім Таґи, лате в лісах Гуаму. На Сайпані на неї чекають нові камені — у парку в Гарапані й на пагорбах.\n\n*Навігація:* з Гуаму на північний схід і курс на Сайпан через відкрите море, близько 110 миль. Рота пропливе ліворуч, далі Агіхан; пройдіть уздовж західного берега Тініана й перетніть вузьку протоку Сайпан. Крейсерська висота 3500 футів; перед вильотом перевірте пальне й погоду, бо запасних аеродромів мало. Міжнародний аеропорт Сайпана — на півдні острова, довга бетонна смуга."
+      }
+    },
+    {
+      "from": "PGSN",
+      "to": "PGRO",
+      "via": [
+        {
+          "name": { "en": "Mount Tapochau", "uk": "Гора Тапочау" },
+          "lat": 15.1889,
+          "lon": 145.7431,
+          "q": "Q3274817"
+        },
+        { "airport": "PGWT", "action": "low-pass", "lat": 14.9992, "lon": 145.6193 }
+      ],
+      "briefing": {
+        "en": "**Stone 5 — The view from the top.** On Saipan Isa finds the latte she came for and something she did not expect: from the summit of Mount Tapochau, the highest point of the island, she can see the whole of Saipan, the lagoon with little Managaha Island, and Tinian across the channel. It is the view she wanted for her thesis, a whole island at once, and the ancient builders must have known it too.\n\nBen insists on a last look at Tinian on the way south, a low pass along the runway beside San Jose with the House of Taga just off to the side, before the crossing to Rota.\n\n*Navigation:* climb out of Saipan to the north and fly beside Mount Tapochau, keeping at least 1,500 ft above the ridge and the town of Garapan, then turn south over the lagoon and the Saipan Channel. Make a low pass over Tinian International, then set course south-west across the open sea to Rota. Cruise 2,500 ft. Rota's runway lies on the north-east plateau; expect a crosswind from the trade wind.",
+        "uk": "**Камінь 5 — Вид згори.** На Сайпані Іса знаходить лате, по які приїхала, і те, чого не чекала: з вершини гори Тапочау, найвищої точки острова, видно весь Сайпан, лагуну з маленьким островом Манагаха і Тініан за протокою. Це той самий вид, якого вона хотіла для роботи, — увесь острів одразу, і давні будівничі, певно, теж його знали.\n\nБен наполягає на останньому погляді на Тініан дорогою на південь — низькому проході вздовж смуги біля Сан-Хосе, з Домом Таґи трохи збоку, — перш ніж іти на Роту.\n\n*Навігація:* з Сайпана на північ, пройдіть поруч із горою Тапочау щонайменше на 1500 футів над хребтом і містом Гарапан, далі поверніть на південь над лагуною та протокою Сайпан. Низький прохід над аеропортом Тініана, потім курс на південний захід через відкрите море до Роти. Крейсерська висота 2500 футів. Смуга Роти лежить на північно-східному плато; пасат дає бічний вітер."
+      }
+    },
+    {
+      "from": "PGRO",
+      "to": "PGUM",
+      "via": [
+        {
+          "name": { "en": "Hagåtña Cathedral-Basilica", "uk": "Собор-базиліка в Аганьї" },
+          "lat": 13.4764,
+          "lon": 144.7522
+        }
+      ],
+      "briefing": {
+        "en": "**Stone 6 — Home to Hagåtña.** The last leg brings the notebook home. In Hagåtña, the capital of Guam, the Plaza de España keeps the ruins of the Spanish governor's palace beside the white Dulce Nombre de María Cathedral-Basilica, and a short walk away the Latte Stone Park displays a row of pillars and capstones moved there from the south of the island. Isa wants her last photograph to show them together: the Chamorro stones and the Spanish plaza, two chapters of one island's history.\n\nThat evening she counts her pictures: four islands, one quarry, one giant, a park full of stones. Ben counts the landings and decides that the thesis will need a second edition.\n\n*Navigation:* depart Rota to the south-west and cross the sea to the north-west coast of Guam, then follow the coast south past Tumon Bay to Hagåtña and the cathedral by the bay. Stay at least 1,500 ft above the town and clear of Andersen's airspace. Cruise 2,500 ft. Guam International lies just east of Hagåtña; call early, as the airport is busy with airline traffic.",
+        "uk": "**Камінь 6 — Додому, в Аганью.** Останній етап приносить нотатник додому. В Аганьї, столиці Гуаму, на площі Іспанії збереглися руїни палацу іспанського губернатора поруч із білим собором-базилікою Дульсе-Номбре-де-Марія, а за кілька кроків у Парку каменів лате стоїть ряд стовпів і капітелей, перенесених сюди з півдня острова. Іса хоче, щоб її останній знімок показав їх разом: камені чаморро й іспанську площу — два розділи історії одного острова.\n\nУвечері вона лічить знімки: чотири острови, одна каменоломня, один велетень, парк, повний каменів. Бен лічить посадки й вирішує, що дипломові знадобиться друге видання.\n\n*Навігація:* з Роти на південний захід через море до північно-західного берега Гуаму, далі вздовж узбережжя на південь повз затоку Тумон до Аганьї та собору біля затоки. Тримайтеся щонайменше на 1500 футів над містом і поза простором Андерсена. Крейсерська висота 2500 футів. Міжнародний аеропорт Гуаму — одразу на схід від Аганьї; виходьте на зв'язок заздалегідь, бо там жвавий рух авіаліній."
+      }
+    }
+  ],
+  "sources": []
+}

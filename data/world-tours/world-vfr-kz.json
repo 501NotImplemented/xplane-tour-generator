@@ -1,0 +1,182 @@
+{
+  "id": "world-vfr-kz",
+  "countries": ["KZ", "KG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Kazakhstan: Countdown to Baikonur",
+    "uk": "Казахстан: Зворотний відлік до Байконура"
+  },
+  "summary": {
+    "en": "A pilot promises her space-mad nephew that they will watch a rocket launch at Baikonur, and that they will fly there themselves. Ten legs from Lake Alakol along the Tian Shan and the Silk Road towns of the south to the steppe where the space age began.",
+    "uk": "Пілотеса обіцяє своєму небайдужому до космосу племінникові, що вони побачать запуск ракети на Байконурі — і що долетять туди самі. Десять етапів від озера Алаколь уздовж Тянь-Шаню й шовковошляхових міст півдня до степу, де почалася космічна ера."
+  },
+  "story": {
+    "en": "Timur is fourteen and knows the date of every space launch of the last sixty years. His bedroom wall in Usharal is covered with photographs of rockets, and his school essay, \"Why the first man in space flew from Kazakhstan\", won a regional prize. His aunt Aigerim, who flies a light aircraft for a farming company, made him a promise long ago: when he turned fourteen, she would take him to see a launch at Baikonur. Not by train, not by airliner, but in her own small plane, the long way round.\n\nShe keeps her promise. The launch is ten days away, and Aigerim plans one leg for each day of the countdown. From the windy shores of Lake Alakol they will fly south-west through the land of Seven Rivers to Almaty and its mountains, along the northern wall of the Tian Shan into Kyrgyzstan and back, then west through the old Silk Road towns of Taraz, Shymkent, Otrar and Turkestan, and down the Syr Darya to the steppe of Baikonur, where on 12 April 1961 Yuri Gagarin lifted off to become the first human in space.\n\nTimur brings a notebook to log every leg the way a flight controller logs a mission: time, altitude, weather, and one fact about the place below. Aigerim brings a crate of Almaty apples, because, she says, a family that comes from the land where the apple was born does not visit anyone empty-handed.\n\nEach leg is one day of the countdown. Fly them in order, read Timur's notes in the briefings, and arrive at Baikonur in time to watch the rocket rise.",
+    "uk": "Тимурові чотирнадцять, і він знає дату кожного космічного запуску за останні шістдесят років. Стіна його кімнати в Ушаралі обклеєна фотографіями ракет, а шкільний твір «Чому перша людина полетіла в космос із Казахстану» виграв обласний конкурс. Його тітка Айгерім, яка літає на легкому літаку для агрофірми, колись давно пообіцяла: коли йому виповниться чотирнадцять, вона візьме його подивитися на запуск на Байконурі. Не потягом і не лайнером, а своїм маленьким літаком — і довгою дорогою.\n\nВона дотримує слова. До запуску десять днів, і Айгерім планує по етапу на кожен день відліку. Від вітряних берегів озера Алаколь вони полетять на південний захід через Семиріччя до Алмати та її гір, уздовж північної стіни Тянь-Шаню до Киргизстану й назад, потім на захід через старі міста Шовкового шляху — Тараз, Шимкент, Отрар і Туркестан — і вниз Сирдар'єю до степу Байконура, звідки 12 квітня 1961 року Юрій Гагарін піднявся в небо, щоб стати першою людиною в космосі.\n\nТимур бере блокнот і записує кожен етап так, як керівник польотів записує місію: час, висота, погода й один факт про місце внизу. Айгерім бере ящик алматинських яблук, бо, як вона каже, родина з краю, де народилася яблуня, ні до кого не їде з порожніми руками.\n\nКожен етап — один день відліку. Пролетіть їх по черзі, читайте Тимурові нотатки в брифінгах і встигніть на Байконур, щоб побачити, як підіймається ракета."
+  },
+  "legs": [
+    {
+      "from": "UASU",
+      "to": "UAAL",
+      "via": [
+        {
+          "name": { "en": "Lake Sasykkol", "uk": "Озеро Сасикколь" },
+          "lat": 46.5756,
+          "lon": 80.9747,
+          "q": "Q2039551"
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 10 — the windy lakes.** The countdown begins with a short warm-up hop. Aigerim collects the aircraft at Urdzhar, at the foot of the Tarbagatai range, and flies Timur home to Usharal past the chain of lakes in the Alakol basin. Sasykkol is a reedy freshwater lake full of birds; beyond it lies Alakol itself, large and salty, famous for its healing water and its wind. To the south-east opens the Dzungarian Gate, a narrow pass on the Chinese border through which a fierce wind blows for days on end.\n\nTimur's first note: *wind 25 knots, gusting. Aunt says this is a calm day here.*\n\n*Navigation:* fly south from Urdzhar over the steppe to Lake Sasykkol, keeping 1,500 ft or more above the reed beds, then continue south-west along the western shore of Alakol to Usharal. Cruise 2,500 ft. Expect strong, gusty winds near the Dzungarian Gate. Usharal has a 2,500 m paved runway near the town.",
+        "uk": "**T-мінус 10 — вітряні озера.** Відлік починається з короткого розминкового перельоту. Айгерім забирає літак в Урджарі, біля підніжжя хребта Тарбагатай, і везе Тимура додому в Ушарал повз ланцюжок озер Алакольської улоговини. Сасикколь — прісне озеро, поросле очеретом і повне птахів; за ним лежить сам Алаколь, великий і солоний, знаний своєю цілющою водою та вітром. На південному сході відкриваються Джунгарські ворота — вузький прохід на китайському кордоні, крізь який днями дме лютий вітер.\n\nПерша Тимурова нотатка: *вітер 25 вузлів, пориви. Тітка каже, що для цих місць це штиль.*\n\n*Навігація:* летіть на південь від Урджара над степом до озера Сасикколь, тримаючись щонайменше 1500 футів над очеретами, потім продовжуйте на південний захід уздовж західного берега Алаколю до Ушарала. Крейсерська висота 2500 футів. Біля Джунгарських воріт очікуйте сильного поривчастого вітру. В Ушаралі смуга 2500 м із твердим покриттям біля міста."
+      }
+    },
+    {
+      "from": "UAAL",
+      "to": "UAAT",
+      "via": [
+        {
+          "name": { "en": "Sarkand", "uk": "Сарканд" },
+          "lat": 45.41,
+          "lon": 79.91
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 9 — the land of Seven Rivers.** South-west of Alakol begins Zhetysu, the land of Seven Rivers, where streams from the snowy Dzungarian Alatau water a long green belt of farms and orchards at the edge of the steppe. Aigerim follows the foothills past the little town of Sarkand, with the white wall of the mountains on the left and the dry plain stretching to Lake Balkhash on the right.\n\nTimur's note: *the rivers flow out of the mountains and disappear into the desert before they reach the lake. Why don't they arrive?* Aigerim explains evaporation for half an hour.\n\n*Navigation:* fly south-west from Usharal along the northern foothills of the Dzungarian Alatau, passing Sarkand, then continue to Taldykorgan. Cruise 3,500 ft; the mountains to the south rise above 13,000 ft, so stay over the plain and watch for mountain wave in strong southerly winds. Taldykorgan has a 3,000 m paved runway on the northern edge of the city.",
+        "uk": "**T-мінус 9 — Семиріччя.** На південний захід від Алаколю починається Жетису, Семиріччя, де потоки зі сніжного Джунгарського Алатау зрошують довгу зелену смугу ланів і садів на краю степу. Айгерім іде вздовж передгір'їв повз містечко Сарканд: ліворуч — біла стіна гір, праворуч — суха рівнина, що тягнеться аж до Балхашу.\n\nНотатка Тимура: *річки витікають із гір і зникають у пустелі, не дійшовши до озера. Чому вони не доходять?* Айгерім пів години пояснює випаровування.\n\n*Навігація:* летіть на південний захід від Ушарала вздовж північних передгір'їв Джунгарського Алатау повз Сарканд, далі до Талдикоргана. Крейсерська висота 3500 футів; гори на півдні здіймаються вище 13 000 футів, тож тримайтеся над рівниною й за сильного південного вітру стережіться гірських хвиль. У Талдикоргані смуга 3000 м із твердим покриттям на північній околиці міста."
+      }
+    },
+    {
+      "from": "UAAT",
+      "to": "UAAR",
+      "via": [
+        {
+          "name": { "en": "Kapchagay Reservoir", "uk": "Капчагайське водосховище" },
+          "lat": 43.8167,
+          "lon": 77.4833,
+          "q": "Q1112158"
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 8 — the apple city.** The route crosses the steppe south-west to the Ili River and the long blue lake of the Kapchagay Reservoir. Somewhere to the east, in the Altyn-Emel National Park, stands the Singing Dune, a lone sand mountain that hums in dry weather when the wind moves its sand. Ahead rises the northern wall of the Tian Shan, the Ile Alatau, with Almaty at its foot.\n\nTimur's note: *the wild apple forests in these mountains are the ancestors of the apples we eat everywhere in the world.* The old name of the city, Alma-Ata, is usually explained as \"father of apples\". Aigerim buys the crate at the bazaar that evening.\n\n*Navigation:* fly south-west from Taldykorgan across the steppe to the Kapchagay Reservoir and follow its northern shore, then turn south across the dam towards Almaty. Cruise 4,000 ft. Stay north of the city and clear of Almaty International's airspace as instructed by ATC. Boralday is a small airfield on the north-western edge of the city, with a 1,450 m paved runway.",
+        "uk": "**T-мінус 8 — місто яблук.** Маршрут перетинає степ на південний захід до річки Ілі й довгого синього озера Капчагайського водосховища. Десь на сході, в національному парку Алтин-Емель, стоїть Співучий бархан — самотня піщана гора, що в суху погоду гуде, коли вітер пересипає її пісок. Попереду здіймається північна стіна Тянь-Шаню — Заілійський Алатау, а біля його підніжжя — Алмати.\n\nНотатка Тимура: *дикі яблуневі ліси в цих горах — предки яблук, які їдять по всьому світу.* Стару назву міста, Алма-Ата, зазвичай пояснюють як «батько яблук». Того ж вечора Айгерім купує на базарі ящик яблук.\n\n*Навігація:* летіть на південний захід від Талдикоргана над степом до Капчагайського водосховища й тримайтеся його північного берега, потім поверніть на південь через греблю в бік Алмати. Крейсерська висота 4000 футів. Тримайтеся на північ від міста й поза простором міжнародного аеропорту Алмати за вказівками УПР. Боралдай — невеликий аеродром на північно-західній околиці міста зі смугою 1450 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "UAAR",
+      "to": "UCFM",
+      "via": [
+        {
+          "name": { "en": "Kok Tobe", "uk": "Кок-Тобе" },
+          "lat": 43.2331,
+          "lon": 76.9761,
+          "q": "Q1795699"
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 7 — along the mountain wall.** In the morning Aigerim gives Timur a view of the city from above: Kok Tobe, the green hill with its television tower on the southern edge of Almaty, and behind it the glaciers of the Ile Alatau shining in the sun. Then she turns west along the foot of the range, past villages and orchards, and crosses the border into Kyrgyzstan and the wide valley of the Chuy River to Bishkek.\n\nTimur's note: *the Tian Shan means the Heavenly Mountains. From the air you can see why.*\n\n*Navigation:* depart Boralday and fly south-east to pass Kok Tobe at 1,500 ft above the city as cleared by Almaty ATC, then turn west along the northern foothills. Cruise 5,000 ft; do not enter the mountain valleys, where the terrain rises quickly above 10,000 ft. Follow the Chuy valley west to Manas International, north-west of Bishkek. Remember the border formalities and stay in contact with ATC.",
+        "uk": "**T-мінус 7 — уздовж гірської стіни.** Уранці Айгерім показує Тимурові місто згори: Кок-Тобе — зелений пагорб із телевежею на південній околиці Алмати, а за ним — льодовики Заілійського Алатау, що сяють на сонці. Потім вона повертає на захід уздовж підніжжя хребта, повз села й сади, і перетинає кордон Киргизстану, широку долину річки Чу, до Бішкека.\n\nНотатка Тимура: *Тянь-Шань означає Небесні гори. Згори видно чому.*\n\n*Навігація:* вилітайте з Боралдая на південний схід, щоб пройти повз Кок-Тобе на висоті 1500 футів над містом за дозволом алматинського диспетчера, потім поверніть на захід уздовж північних передгір'їв. Крейсерська висота 5000 футів; у гірські долини не заходьте — рельєф там швидко здіймається понад 10 000 футів. Тримайтеся долини Чу на захід до міжнародного аеропорту Манас на північний захід від Бішкека. Пам'ятайте про прикордонні формальності й тримайте зв'язок з УПР."
+      }
+    },
+    {
+      "from": "UCFM",
+      "to": "UA36",
+      "via": [
+        {
+          "name": { "en": "Kara-Balta", "uk": "Кара-Балта" },
+          "lat": 42.81,
+          "lon": 73.85
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 6 — the Chuy valley.** The valley of the Chuy is one of the oldest roads of Central Asia: caravans of the Silk Road travelled through it between China and the west, and the ruins of their towns still lie in the fields. Aigerim follows the valley west under the Kyrgyz range, past the town of Kara-Balta, and crosses back into Kazakhstan near the river.\n\nTimur's note: *on the right the steppe, on the left mountains with snow in summer. Aunt says the caravans saw the same thing a thousand years ago, only slower.*\n\n*Navigation:* fly west from Manas along the Chuy valley, keeping the Kyrgyz range on your left, pass Kara-Balta at the mouth of its valley, then continue west-north-west across the border to Lugovoy. Cruise 4,500 ft. Complete border formalities before departure. Lugovoy is a former military airfield with a long paved runway in open steppe; there are few services, so plan fuel ahead.",
+        "uk": "**T-мінус 6 — Чуйська долина.** Долина Чу — один із найдавніших шляхів Центральної Азії: нею між Китаєм і заходом ходили каравани Шовкового шляху, і руїни їхніх міст досі лежать серед полів. Айгерім іде долиною на захід під Киргизьким хребтом, повз місто Кара-Балта, і повертається до Казахстану біля річки.\n\nНотатка Тимура: *праворуч степ, ліворуч гори, на яких і влітку сніг. Тітка каже, що каравани бачили те саме тисячу років тому, тільки повільніше.*\n\n*Навігація:* летіть на захід від Манаса вздовж Чуйської долини, тримаючи Киргизький хребет ліворуч, пройдіть повз Кара-Балту біля виходу її долини, потім продовжуйте на захід-північний захід через кордон до Луговоя. Крейсерська висота 4500 футів. Пройдіть прикордонні формальності перед вильотом. Луговой — колишній військовий аеродром із довгою бетонною смугою посеред відкритого степу; обслуговування мінімальне, тож плануйте пальне заздалегідь."
+      }
+    },
+    {
+      "from": "UA36",
+      "to": "UADD",
+      "via": [
+        {
+          "name": { "en": "Kyrgyz Alatau", "uk": "Киргизький Алатау" },
+          "lat": 42.9173,
+          "lon": 71.4992,
+          "q": "Q1116019"
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 5 — the city of two thousand years.** Taraz is one of the oldest cities of Kazakhstan, a trading town on the Silk Road mentioned by travellers more than a thousand years ago, at the point where the Talas River leaves the mountains. Near the city stands the mausoleum of Aisha Bibi, its walls covered in carved terracotta, the subject of a love legend that every Kazakh child knows.\n\nTimur's note: *Aunt bought samsa at the airport. The best yet. Rocket fact: the first stage of a Soyuz has four boosters that fall away like petals.*\n\n*Navigation:* fly west from Lugovoy along the northern foothills of the Kyrgyz Alatau, keeping the range on your left at a safe distance, then follow the road and railway to Taraz. Cruise 4,000 ft. Taraz's airport, Aulie-Ata, has a long paved runway north of the city; expect gusty winds from the mountains in the afternoon.",
+        "uk": "**T-мінус 5 — місто двох тисячоліть.** Тараз — одне з найстаріших міст Казахстану, торгове місто на Шовковому шляху, яке згадували мандрівники понад тисячу років тому, там, де річка Талас виходить із гір. Біля міста стоїть мавзолей Айша-Бібі, стіни якого вкриті різьбленою теракотою, — героїні легенди про кохання, яку знає кожна казахська дитина.\n\nНотатка Тимура: *тітка купила самсу в аеропорту. Найкраща за всю подорож. Ракетний факт: перший ступінь «Союза» має чотири бокові блоки, які відпадають, мов пелюстки.*\n\n*Навігація:* летіть на захід від Луговоя вздовж північних передгір'їв Киргизького Алатау, тримаючи хребет ліворуч на безпечній відстані, потім ідіть за дорогою й залізницею до Тараза. Крейсерська висота 4000 футів. Аеропорт Тараза, Аулие-Ата, має довгу смугу з твердим покриттям на північ від міста; по обіді очікуйте поривчастого вітру з гір."
+      }
+    },
+    {
+      "from": "UADD",
+      "to": "UAII",
+      "via": [
+        {
+          "name": { "en": "Lake Bilikol", "uk": "Озеро Біліколь" },
+          "lat": 43.0457,
+          "lon": 70.7092,
+          "q": "Q16445833"
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 4 — the tulip mountains.** West of Taraz the route passes Lake Bilikol, a reedy lake in the steppe where flocks of waterbirds gather. To the south rise the Talas Alatau and the Aksu-Zhabagly reserve, founded in 1926, the oldest nature reserve in Central Asia. In spring its slopes turn red with wild tulips; the Greig's tulip that grows here is one of the wild ancestors of the garden tulips of the Netherlands.\n\nTimur's note: *first apples and now tulips. Is everything from here?* Aigerim says only the best things.\n\n*Navigation:* fly north-west from Taraz to Lake Bilikol, then west-south-west along the foothills to Shymkent. Cruise 4,500 ft; keep clear of the mountains to the south, which rise above 13,000 ft. Shymkent is a large city with a busy international airport north of the centre: contact ATC early.",
+        "uk": "**T-мінус 4 — гори тюльпанів.** На захід від Тараза маршрут минає озеро Біліколь — порослу очеретом степову водойму, де збираються зграї водоплавних птахів. На півдні здіймаються Таласький Алатау й заповідник Аксу-Жабагли, заснований 1926 року, — найстаріший заповідник Центральної Азії. Навесні його схили червоніють від диких тюльпанів; тюльпан Грейга, що росте тут, — один із диких предків садових тюльпанів Нідерландів.\n\nНотатка Тимура: *спершу яблука, тепер тюльпани. Тут що, все звідси?* Айгерім каже, що лише найкраще.\n\n*Навігація:* летіть на північний захід від Тараза до озера Біліколь, потім на захід-південний захід уздовж передгір'їв до Шимкента. Крейсерська висота 4500 футів; тримайтеся подалі від гір на півдні, що здіймаються вище 13 000 футів. Шимкент — велике місто з завантаженим міжнародним аеропортом на північ від центру: заздалегідь виходьте на зв'язок з УПР."
+      }
+    },
+    {
+      "from": "UAII",
+      "to": "XUA0006",
+      "via": [
+        {
+          "name": { "en": "Otrar ruins", "uk": "Руїни Отрара" },
+          "lat": 42.85,
+          "lon": 68.3
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 3 — the ruined city.** On the plain near the Syr Darya lie the earthen mounds of Otrar, once one of the great cities of the Silk Road. Its fall began in 1218, when the governor of Otrar had a caravan of Genghis Khan's merchants killed, and the Mongol army returned to destroy the city. Nearly two centuries later the conqueror Timur died at Otrar in 1405 while marching on China. The great scholar al-Farabi is believed to have come from this region.\n\nTimur's note: *my namesake died here. Not a great omen. Aunt says the rocket does not care.*\n\n*Navigation:* fly west-north-west from Shymkent over farmland to the Arys River and the Syr Darya valley; the mounds of Otrar lie on the plain near the river. Pass them at 1,500 ft, then turn north-east to Turkestan's airport. Cruise 3,500 ft. Hazrat Sultan International has a long paved runway east of the city.",
+        "uk": "**T-мінус 3 — зруйноване місто.** На рівнині біля Сирдар'ї лежать глиняні пагорби Отрара — колись одного з великих міст Шовкового шляху. Його загибель почалася 1218 року, коли намісник Отрара наказав стратити караван купців Чингісхана, і монгольське військо повернулося, щоб зруйнувати місто. Майже через два століття, 1405 року, в Отрарі помер завойовник Тимур, вирушивши в похід на Китай. Вважають, що з цього краю походив великий учений аль-Фарабі.\n\nНотатка Тимура: *тут помер мій тезко. Не найкраща прикмета. Тітка каже, що ракеті байдуже.*\n\n*Навігація:* летіть на захід-північний захід від Шимкента над полями до річки Арись і долини Сирдар'ї; пагорби Отрара лежать на рівнині біля річки. Пройдіть над ними на висоті 1500 футів, потім поверніть на північний схід до аеропорту Туркестана. Крейсерська висота 3500 футів. Міжнародний аеропорт «Хазрет Султан» має довгу смугу з твердим покриттям на схід від міста."
+      }
+    },
+    {
+      "from": "XUA0006",
+      "to": "UAOO",
+      "via": [
+        {
+          "name": { "en": "Mausoleum of Khoja Ahmed Yasawi", "uk": "Мавзолей Ходжі Ахмеда Ясаві" },
+          "lat": 43.2925,
+          "lon": 68.2733
+        },
+        {
+          "name": { "en": "Shieli on the Syr Darya", "uk": "Шиелі на Сирдар'ї" },
+          "lat": 44.17,
+          "lon": 66.75
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 2 — the turquoise dome.** Turkestan is the spiritual heart of Kazakhstan. Its great mausoleum of Khoja Ahmed Yasawi, a Sufi poet and teacher of the twelfth century, was built on Timur's orders at the end of the fourteenth century and never quite finished; its huge turquoise dome and unfinished brick portal are a World Heritage Site. Aigerim circles it once at a respectful height before turning north-west down the Syr Darya.\n\nTimur's note: *the river makes a green ribbon through the yellow desert all the way to the horizon. Two days left.*\n\n*Navigation:* depart Turkestan westbound and pass the mausoleum at 1,500 ft above the town, then follow the Syr Darya, the railway and the highway north-west past Shieli to Kyzylorda. This is a long leg of about 155 NM over desert and irrigated fields: plan fuel with a good margin. Cruise 3,500 ft. Kyzylorda has a long paved runway north of the city.",
+        "uk": "**T-мінус 2 — бірюзова баня.** Туркестан — духовне серце Казахстану. Його великий мавзолей Ходжі Ахмеда Ясаві, суфійського поета й учителя XII століття, звели за наказом Тимура наприкінці XIV століття й так до кінця й не завершили; його величезна бірюзова баня й недобудований цегляний портал — об'єкт Світової спадщини. Айгерім робить над ним одне коло на шанобливій висоті, а тоді повертає на північний захід, униз Сирдар'єю.\n\nНотатка Тимура: *річка тягне зелену стрічку крізь жовту пустелю аж до обрію. Лишилося два дні.*\n\n*Навігація:* вилітайте з Туркестана на захід і пройдіть повз мавзолей на висоті 1500 футів над містом, потім тримайтеся Сирдар'ї, залізниці й траси на північний захід повз Шиелі до Кизилорди. Це довгий етап, близько 155 NM над пустелею й зрошуваними полями: пальне плануйте зі щедрим запасом. Крейсерська висота 3500 футів. У Кизилорді довга смуга з твердим покриттям на північ від міста."
+      }
+    },
+    {
+      "from": "UAOO",
+      "to": "UAOL",
+      "via": [
+        {
+          "name": { "en": "Zhosaly on the Syr Darya", "uk": "Жосали на Сирдар'ї" },
+          "lat": 45.49,
+          "lon": 64.08
+        }
+      ],
+      "briefing": {
+        "en": "**T-minus 1 — the steppe of the first flight.** The last leg follows the Syr Darya and the railway north-west across the flat steppe. Somewhere ahead, beyond the town of Baikonur, lies the launch site from which Sputnik, the first artificial satellite, was launched in October 1957, and from which Yuri Gagarin flew into orbit on 12 April 1961 in Vostok 1. Further north is the Yubileyniy airfield, where in November 1988 the Soviet space shuttle Buran landed after an uncrewed orbital flight, entirely by automatic control.\n\nTimur's last note before landing: *T-minus one day. Weather good. Apples delivered.*\n\n*Navigation:* fly north-west from Kyzylorda along the Syr Darya and the railway past Zhosaly, then follow the river west to Krayniy, the airport of the town of Baikonur. Cruise 3,000 ft. The cosmodrome to the north is a prohibited area: do not overfly it and follow ATC instructions strictly. Krayniy has a long paved runway on the edge of the town.",
+        "uk": "**T-мінус 1 — степ першого польоту.** Останній етап пролягає вздовж Сирдар'ї та залізниці на північний захід над пласким степом. Десь попереду, за містом Байконур, лежить стартовий майданчик, звідки в жовтні 1957 року запустили «Супутник» — перший штучний супутник Землі, і звідки 12 квітня 1961 року Юрій Гагарін полетів на орбіту на «Востоці-1». Далі на північ — аеродром «Ювілейний», де в листопаді 1988 року після безпілотного орбітального польоту сів радянський космічний човник «Буран», повністю в автоматичному режимі.\n\nОстання Тимурова нотатка перед посадкою: *T-мінус один день. Погода добра. Яблука доставлено.*\n\n*Навігація:* летіть на північний захід від Кизилорди вздовж Сирдар'ї та залізниці повз Жосали, потім за річкою на захід до Крайнього — аеропорту міста Байконур. Крейсерська висота 3000 футів. Космодром на півночі — заборонена зона: не пролітайте над ним і суворо дотримуйтеся вказівок УПР. У Крайньому довга смуга з твердим покриттям на околиці міста."
+      }
+    }
+  ],
+  "sources": []
+}

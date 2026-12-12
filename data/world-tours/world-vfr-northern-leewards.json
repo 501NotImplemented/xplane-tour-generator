@@ -1,0 +1,227 @@
+{
+  "id": "world-vfr-northern-leewards",
+  "countries": ["VI", "VG", "AI", "BL", "MF", "SX", "BQ", "KN", "MS", "AG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Northern Leewards: The Island Recipe Book",
+    "uk": "Північні Підвітряні острови: Острівна книга рецептів"
+  },
+  "summary": {
+    "en": "A young chef and her brother fly a small plane from St Croix to Barbuda to finish their grandmother's cookbook: one recipe from every island. Eleven short legs over the Virgin Islands, Anguilla, St Martin, St Barth, Saba and Statia, St Kitts and Nevis, Montserrat and Antigua.",
+    "uk": "Молода кухарка і її брат летять маленьким літаком від Сент-Круа до Барбуди, щоб закінчити бабусину кулінарну книгу: по одному рецепту з кожного острова. Одинадцять коротких етапів над Віргінськими островами, Ангільєю, Сен-Мартеном, Сен-Бартелемі, Сабою і Сінт-Естатіусом, Сент-Кіттсом і Невісом, Монтсерратом і Антигуа."
+  },
+  "story": {
+    "en": "Grandma Ruth cooked in a hotel kitchen on St Croix for forty years, and every guest who worked there seemed to come from a different island. She collected their recipes on cards in a biscuit tin: a fish stew from Tortola, a lobster dish from Anegada, a spiced rum from Saba, a goat soup from Montserrat. When she retired she wanted to turn the tin into a book, one recipe for every island from the Virgins to Barbuda, each tasted again where it was born. She never found the time.\n\nNow the tin belongs to her granddaughter Nadia, who runs a small restaurant in Christiansted, and to Nadia's brother Marcus, who flies a four-seat single-engine plane on charter runs across the islands. Between the hurricane season and the tourist season they have three free weeks. They decide to finish the book.\n\nThe rules are Ruth's, written inside the lid: \"Taste it on the island. Ask the cook. Write down the story, not only the spices.\" So the plan is a chain of short hops over turquoise water, island by island: the Danish towns of the Virgin Islands, the flat coral of Anegada, the shared island of St Martin, the steep runway of St Barth, the rock of Saba, the volcano of Montserrat and the old dockyard of Antigua.\n\nThe legs are short but never dull: trade winds, squalls that come and go in ten minutes, and some of the most famous runways in the Caribbean. Each leg is a page of the book, with a recipe, a story and a landing. Fly them in order and bring the finished book to Barbuda, where Ruth was born.",
+    "uk": "Бабуся Рут сорок років куховарила в готельній кухні на Сент-Круа, і кожен, хто там працював, здавалося, був родом з іншого острова. Вона збирала їхні рецепти на картках у жерстяній коробці з-під печива: рибне рагу з Тортоли, страву з лобстера з Анегади, пряний ром із Саби, козячу юшку з Монтсеррату. Вийшовши на пенсію, вона хотіла зробити з коробки книгу — по рецепту з кожного острова від Віргінських до Барбуди, і кожен скуштувати наново там, де він народився. Часу на це так і не знайшлося.\n\nТепер коробка належить її онуці Наді, яка тримає невеликий ресторан у Крістіанстеді, і Надиному братові Маркусу, що літає на чотиримісному одномоторному літаку чартерними рейсами між островами. Між сезоном ураганів і туристичним сезоном у них три вільні тижні. Вони вирішують закінчити книгу.\n\nПравила — Рутині, написані з внутрішнього боку кришки: «Куштуй на острові. Питай кухаря. Записуй історію, а не тільки спеції». Тож план — ланцюжок коротких перельотів над бірюзовою водою, від острова до острова: данські містечка Віргінських островів, пласкі корали Анегади, спільний острів Сен-Мартен, крута смуга Сен-Бартелемі, скеля Саби, вулкан Монтсеррату і стара корабельня Антигуа.\n\nЕтапи короткі, але нудними не бувають: пасати, шквали, що приходять і минають за десять хвилин, і кілька найвідоміших злітних смуг Карибського моря. Кожен етап — сторінка книги з рецептом, історією і посадкою. Пролетіть їх по черзі й довезіть готову книгу на Барбуду, де народилася Рут."
+  },
+  "legs": [
+    {
+      "from": "TISX",
+      "to": "TIST",
+      "via": [
+        {
+          "name": {
+            "en": "Hassel Island, St Thomas harbour",
+            "uk": "Острів Гассел, гавань Сент-Томаса"
+          },
+          "lat": 18.3289,
+          "lon": -64.9333,
+          "q": "Q3128196"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 1 — Kallaloo for a new beginning.** The first card in the tin is Ruth's own: kallaloo, a thick green soup of local greens, okra and seafood that Virgin Islanders traditionally cook for big occasions. Nadia makes it in her restaurant every week, but the book must begin properly, so she copies the card by hand on the first page.\n\nSt Croix and St Thomas were Danish colonies until 1917, when Denmark sold them to the United States together with St John, and the yellow forts and red roofs of Christiansted and Charlotte Amalie still look Danish. Marcus flies north across the open water to St Thomas, where the harbour is full of ships and Hassel Island lies at its mouth.\n\n*Navigation:* depart Henry E. Rohlsen to the north, cross about 35 NM of open water to St Thomas; the island appears early as a high green ridge. Cruise 3,500 ft and carry life jackets. Pass Hassel Island at the harbour mouth at 1,500 ft, keep clear of the seaplane lanes in the harbour, then join for Cyril E. King on the west side of Charlotte Amalie. Expect airliner traffic and gusts off the hills.",
+        "uk": "**Рецепт 1 — Калалу на добрий початок.** Перша картка в коробці — Рутина власна: калалу, густий зелений суп із місцевої зелені, бамії та морепродуктів, який на Віргінських островах традиційно варять на великі свята. Надя готує його в ресторані щотижня, але книга має початися як слід, тож вона переписує картку від руки на першу сторінку.\n\nСент-Круа і Сент-Томас були данськими колоніями до 1917 року, коли Данія продала їх Сполученим Штатам разом із Сент-Джоном, і жовті форти та червоні дахи Крістіанстеда й Шарлотти-Амалії досі виглядають по-данськи. Маркус летить на північ над відкритою водою до Сент-Томаса, де гавань повна кораблів, а при вході до неї лежить острів Гассел.\n\n*Навігація:* виліт із Генрі-Е.-Ролсена на північ, близько 35 NM відкритої води до Сент-Томаса; острів видно рано як високий зелений хребет. Крейсерська висота 3500 футів, рятувальні жилети на борту. Острів Гассел при вході в гавань проходьте на висоті 1500 футів, тримайтеся осторонь смуг гідролітаків у гавані, далі заходьте на Сиріл-Е.-Кінг на західному боці Шарлотти-Амалії. Чекайте лайнерів і поривів вітру з пагорбів."
+      }
+    },
+    {
+      "from": "TIST",
+      "to": "TUPA",
+      "via": [
+        {
+          "name": { "en": "Saint John", "uk": "Сент-Джон" },
+          "lat": 18.3397,
+          "lon": -64.7496,
+          "q": "Q849441"
+        },
+        {
+          "name": { "en": "Tortola", "uk": "Тортола" },
+          "lat": 18.4167,
+          "lon": -64.5833,
+          "q": "Q827604"
+        },
+        {
+          "name": { "en": "Virgin Gorda", "uk": "Вірджин-Горда" },
+          "lat": 18.47,
+          "lon": -64.4,
+          "q": "Q1139293"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 2 — Fish and fungi, and the lobster of Anegada.** A leg along the whole chain of the Virgins. St John is mostly national park, created in 1956 on land given by the Rockefeller family; from the air it is green hills and white bays. Across a narrow channel lies Tortola, the largest of the British Virgin Islands, and here Ruth's card asks for fish and fungi, a cornmeal dish cooked with okra and served with fish, the national dish of the BVI. Then past Virgin Gorda, where giant granite boulders make the pools of The Baths.\n\nAnegada is different from all its neighbours: flat coral and limestone, barely above the sea, surrounded by a great reef that has wrecked hundreds of ships. Its spiny lobster, grilled on the beach, is famous across the islands. Nadia tastes it and writes three pages.\n\n*Navigation:* depart St Thomas to the east and fly along the south side of St John, then along Sir Francis Drake Channel past Tortola and Virgin Gorda. From Virgin Gorda head north about 15 NM over open water to Anegada. Cruise 2,500 ft. Anegada is very low and hard to see until close: use the GPS and look for the white line of the reef. The strip is short and paved, with no hills but strong crosswinds.",
+        "uk": "**Рецепт 2 — Риба з фунджі та лобстер з Анегади.** Переліт уздовж усієї низки Віргінських островів. Сент-Джон майже весь — національний парк, створений 1956 року на землі, подарованій родиною Рокфеллерів; з повітря це зелені пагорби й білі затоки. За вузькою протокою — Тортола, найбільший із Британських Віргінських островів, і тут Рутина картка вимагає риби з фунджі — страви з кукурудзяного борошна з бамією, яку подають із рибою; це національна страва БВО. Далі повз Вірджин-Горду, де величезні гранітні брили утворюють купальні Батс.\n\nАнегада не схожа на жодного сусіда: пласкі корали й вапняк ледь над морем, а довкола великий риф, що розбив сотні кораблів. Її колючий лобстер, засмажений на пляжі, славиться по всіх островах. Надя куштує і списує три сторінки.\n\n*Навігація:* виліт із Сент-Томаса на схід, уздовж південного боку Сент-Джона, далі протокою Сер-Френсіс-Дрейк повз Тортолу й Вірджин-Горду. Від Вірджин-Горди близько 15 NM на північ над відкритою водою до Анегади. Крейсерська висота 2500 футів. Анегада дуже низька, і її важко помітити зблизька: користуйтеся GPS і шукайте білу лінію рифу. Смуга коротка, з твердим покриттям, пагорбів немає, зате сильний бічний вітер."
+      }
+    },
+    {
+      "from": "TUPA",
+      "to": "TQPF",
+      "via": [
+        {
+          "name": { "en": "Sombrero island and lighthouse", "uk": "Острів Сомбреро і маяк" },
+          "lat": 18.5967,
+          "lon": -63.4264
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 3 — Peas and rice on the long crossing.** The longest leg of the tour: open sea from Anegada to Anguilla across the Anegada Passage, one of the deep channels between the Atlantic and the Caribbean. Halfway across stands Sombrero, a bare rock with a lighthouse, mined for guano and phosphate in the 19th century and today part of Anguilla. Marcus circles it; Nadia counts the seabirds.\n\nAnguilla is long, flat and ringed with some of the finest beaches in the Caribbean. The card here is simple: pigeon peas and rice, cooked slowly with coconut and served with fish just off the boat. The cook who gives it to them adds that the secret is patience, \"like flying to Anguilla.\"\n\n*Navigation:* depart Anegada to the east over open sea, about 50 NM to Sombrero, then turn south-east about 30 NM to the west end of Anguilla. Cruise 4,500 ft, life jackets on board, and file a flight plan: there is nothing but water around Sombrero. Clayton J. Lloyd lies in the middle of Anguilla near The Valley, with St Martin's controlled airspace just to the south: call early.",
+        "uk": "**Рецепт 3 — Горох із рисом на довгій переправі.** Найдовший етап туру: відкрите море від Анегади до Ангільї через протоку Анегада — один із глибоких проходів між Атлантикою і Карибським морем. На півдорозі стоїть Сомбреро — гола скеля з маяком, де в XIX столітті добували гуано й фосфати; нині вона належить Ангільї. Маркус робить над нею коло, Надя рахує морських птахів.\n\nАнгілья довга, пласка й облямована одними з найкращих пляжів Карибського моря. Картка тут проста: голубиний горох із рисом, повільно тушкований із кокосом, а до нього риба просто з човна. Кухарка, що дає їм рецепт, додає: секрет — терпіння, «як у польоті на Ангілью».\n\n*Навігація:* виліт з Анегади на схід над відкритим морем, близько 50 NM до Сомбреро, потім на південний схід близько 30 NM до західного краю Ангільї. Крейсерська висота 4500 футів, рятувальні жилети на борту, обов'язково подайте план польоту: довкола Сомбреро лише вода. Аеропорт Клейтон-Дж.-Ллойд — посередині Ангільї біля Веллі, на південь одразу контрольований простір Сен-Мартена: виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "TQPF",
+      "to": "TFFJ",
+      "via": [
+        {
+          "name": { "en": "Sandy Island", "uk": "Острів Сенді" },
+          "lat": 18.2126,
+          "lon": -63.1183,
+          "q": "Q1955783"
+        },
+        {
+          "name": { "en": "Saint Martin", "uk": "Сен-Мартен" },
+          "lat": 18.06,
+          "lon": -63.05,
+          "q": "Q25596"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 4 — A French table on a Swedish island.** A short hop with a famous ending. Marcus first swings out over Sandy Island, a speck of sand and palms off Anguilla, then crosses St Martin and heads for St Barthélemy. St Barth was a Swedish colony from 1784 to 1878, and its capital Gustavia is named after King Gustav III; today it is French, and its kitchens are French too. Nadia's card is a fish court-bouillon in the Creole style, and she promises Ruth to write down every herb.\n\nThe airport is the challenge. The approach comes over a steep hill and a road, then drops sharply onto a short runway that ends at a beach. Many pilots need special training before they may land here, and Marcus has done it. Nadia closes her eyes anyway.\n\n*Navigation:* depart Anguilla to the west, pass Sandy Island at 1,500 ft, then turn south-east across St Martin, staying in contact with Juliana approach. Continue south-east about 12 NM over the sea to St Barth. Cruise 2,500 ft. The runway is only about 650 m, with a steep descent over the hill at one end and the beach at the other: fly a stable, steep approach, and go around early if it is not right.",
+        "uk": "**Рецепт 4 — Французький стіл на шведському острові.** Короткий переліт зі знаменитим фіналом. Спершу Маркус робить гак над островом Сенді — цяткою піску й пальм біля Ангільї, — потім перетинає Сен-Мартен і бере курс на Сен-Бартелемі. Сен-Барт був шведською колонією з 1784 до 1878 року, і його столицю Густавію названо на честь короля Густава III; нині він французький, і кухня в нього теж французька. На Надиній картці — креольський рибний кур-буйон, і вона обіцяє Рут записати кожну травичку.\n\nСкладність — аеропорт. Захід проходить над крутим пагорбом і дорогою, а тоді різко падає на коротку смугу, що закінчується пляжем. Багатьом пілотам потрібна спеціальна підготовка, перш ніж їм дозволять тут сідати, і Маркус її пройшов. Надя все одно заплющує очі.\n\n*Навігація:* виліт з Ангільї на захід, острів Сенді проходьте на висоті 1500 футів, потім поверніть на південний схід через Сен-Мартен, тримаючи зв'язок із підходом Джуліани. Далі на південний схід близько 12 NM над морем до Сен-Барта. Крейсерська висота 2500 футів. Смуга лише близько 650 м, з крутим зниженням над пагорбом з одного боку і пляжем з іншого: виконуйте стабільний крутий захід і йдіть на друге коло рано, якщо щось не так."
+      }
+    },
+    {
+      "from": "TFFJ",
+      "to": "TFFG",
+      "via": [
+        {
+          "name": { "en": "Pic Paradis", "uk": "Пік Параді" },
+          "lat": 18.0753,
+          "lon": -63.06,
+          "q": "Q5919800"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 5 — Grand Case, the French side.** St Martin has been shared between France and the Netherlands since 1648, one of the smallest islands in the world divided between two countries. Nadia wants a recipe from each side. On the French side the village of Grand Case is known for its seafront restaurants and the grills along the street called *lolos*, where ribs, chicken and lobster cook over charcoal. The card she brings back says only \"Johnny cakes, saltfish, lime, and do not hurry.\"\n\nMarcus flies back over the sea and around the slopes of Pic Paradis, the highest hill of the island, then drops into the small French airport right behind the village.\n\n*Navigation:* depart St Barth to the north-west, about 12 NM over the sea to St Martin. Pass Pic Paradis on its east side, well clear of the summit and its antennas, then descend north to Grand Case. Cruise 2,000 ft, and stay in contact with Juliana approach. Grand Case Espérance has a short runway between a salt pond and the hills: expect gusty trade winds and turbulence off the high ground.",
+        "uk": "**Рецепт 5 — Гран-Кас, французький бік.** Сен-Мартен поділений між Францією і Нідерландами з 1648 року — це один із найменших у світі островів, поділених між двома державами. Надя хоче рецепт з кожного боку. На французькому боці селище Гран-Кас славиться ресторанами на набережній і гриль-кіосками вздовж вулиці, які звуть *ло-ло*: там на вугіллі печуться реберця, курка й лобстер. На картці, яку вона привозить, написано лише: «Джонні-кейки, солона риба, лайм — і не поспішай».\n\nМаркус летить назад над морем і довкола схилів Пік Параді, найвищого пагорба острова, а тоді знижується до маленького французького аеропорту просто за селищем.\n\n*Навігація:* виліт із Сен-Барта на північний захід, близько 12 NM над морем до Сен-Мартена. Пік Параді обходьте зі сходу, далеко від вершини та антен, потім знижуйтеся на північ до Гран-Каса. Крейсерська висота 2000 футів, тримайте зв'язок із підходом Джуліани. Гран-Кас-Есперанс має коротку смугу між солоним ставком і пагорбами: чекайте поривчастого пасату й турбулентності від високого рельєфу."
+      }
+    },
+    {
+      "from": "TFFG",
+      "to": "TNCM",
+      "via": [
+        {
+          "name": { "en": "Sandy Island", "uk": "Острів Сенді" },
+          "lat": 18.2126,
+          "lon": -63.1183,
+          "q": "Q1955783"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 6 — Guavaberry, the Dutch side.** The Dutch side gives the card Ruth had marked with a star: guavaberry liqueur, the traditional drink of Sint Maarten, made from small wild berries that grow on the island's hills, steeped in rum with spices. Families make it for Christmas and sing guavaberry songs from house to house.\n\nThe airport is the most photographed in the Caribbean. At Princess Juliana the runway starts right behind Maho Beach, and airliners pass so low over the sand that the photos go around the world. Marcus flies a short loop out over the channel towards Anguilla's Sandy Island to join the queue properly, and Nadia films the beach from the other side.\n\n*Navigation:* depart Grand Case to the north-west over the Anguilla Channel to Sandy Island, then turn south and follow Juliana approach's instructions to join for the runway at the south-west of the Dutch side. Cruise 1,500 ft. Princess Juliana is a busy international airport: expect wide-body jets, wake turbulence and a crowd on Maho Beach under the approach.",
+        "uk": "**Рецепт 6 — Ґуавабері, нідерландський бік.** Нідерландський бік дає картку, яку Рут позначила зірочкою: лікер ґуавабері, традиційний напій Сінт-Мартена, з дрібних диких ягід, що ростуть на пагорбах острова, настояних на ромі зі спеціями. Родини готують його на Різдво і ходять від хати до хати зі співаними ґуавабері-піснями.\n\nАеропорт тут — найфотографованіший у Карибському морі. У Принцеси Юліани смуга починається одразу за пляжем Махо, і лайнери проходять над піском так низько, що світлини облітають увесь світ. Маркус робить коротку петлю над протокою до ангільського острова Сенді, щоб як слід стати в чергу, а Надя знімає пляж з іншого боку.\n\n*Навігація:* виліт із Гран-Каса на північний захід через протоку Ангілья до острова Сенді, потім поверніть на південь і за вказівками підходу Джуліани заходьте на смугу на південному заході нідерландського боку. Висота 1500 футів. Принцеса Юліана — жвавий міжнародний аеропорт: широкофюзеляжні лайнери, супутній слід і натовп на пляжі Махо під глісадою."
+      }
+    },
+    {
+      "from": "TNCM",
+      "to": "TNCE",
+      "via": [
+        {
+          "name": { "en": "Saba and Mount Scenery", "uk": "Саба і гора Сінері" },
+          "lat": 17.635,
+          "lon": -63.237
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 7 — Saba Spice and the First Salute.** Saba rises straight out of the sea, a volcano with almost no flat ground. Its summit, Mount Scenery, is the highest point of the whole Kingdom of the Netherlands, and its airport has one of the shortest commercial runways in the world, about 400 m between two cliffs: too short for this tour, so Marcus flies past at a respectful distance. Nadia's card is Saba Spice, a rum with fennel, cloves, cinnamon and brown sugar, made in island kitchens.\n\nThen Sint Eustatius, Statia. On 16 November 1776 the guns of Fort Oranje here returned the salute of the American ship *Andrew Doria*, one of the first salutes ever given to the flag of the new United States. The quiet island once was one of the busiest ports of the Caribbean.\n\n*Navigation:* depart Juliana to the south, about 25 NM over open sea to Saba. Pass the island on its west side, well clear of the cliffs and Mount Scenery (about 2,900 ft), and do not try the Saba runway. Then fly south-east about 15 NM to Statia, with the volcano The Quill at its south end. Cruise 3,500 ft. F. D. Roosevelt airport lies in the flat middle of the island: gusts off the Quill.",
+        "uk": "**Рецепт 7 — Саба-спайс і Перший салют.** Саба виростає просто з моря — вулкан, на якому майже немає рівної землі. Його вершина, гора Сінері, — найвища точка всього Королівства Нідерландів, а в аеропорту одна з найкоротших у світі комерційних смуг, близько 400 м між двома урвищами: закоротка для цього туру, тож Маркус пролітає повз на шанобливій відстані. Надина картка — Саба-спайс, ром із фенхелем, гвоздикою, корицею і коричневим цукром, який роблять на острівних кухнях.\n\nДалі Сінт-Естатіус, Стейша. 16 листопада 1776 року гармати тутешнього форту Оранє відповіли на салют американського корабля «Ендрю Дорія» — це був один із перших салютів прапорові нових Сполучених Штатів. Тихий острів колись був одним із найжвавіших портів Карибського моря.\n\n*Навігація:* виліт із Джуліани на південь, близько 25 NM відкритого моря до Саби. Острів обходьте із заходу, далеко від урвищ і гори Сінері (близько 2900 футів), і не пробуйте сісти на смугу Саби. Далі на південний схід близько 15 NM до Стейші, на південному кінці якої вулкан Квілл. Крейсерська висота 3500 футів. Аеропорт Ф.-Д.-Рузвельт лежить у рівній середній частині острова: пориви вітру з боку Квілла."
+      }
+    },
+    {
+      "from": "TNCE",
+      "to": "TKPN",
+      "via": [
+        {
+          "name": { "en": "Brimstone Hill Fortress", "uk": "Фортеця Брімстон-Гілл" },
+          "lat": 17.347,
+          "lon": -62.836,
+          "q": "Q200521"
+        },
+        { "airport": "TKPK", "action": "low-pass", "lat": 17.3112, "lon": -62.7187 },
+        { "name": { "en": "Nevis", "uk": "Невіс" }, "lat": 17.15, "lon": -62.5833, "q": "Q207794" }
+      ],
+      "briefing": {
+        "en": "**Recipe 8 — Saltfish, dumplings and breadfruit.** St Kitts begins with a fortress. Brimstone Hill, built by British military engineers on a steep volcanic hill above the sea in the 17th and 18th centuries, is a UNESCO World Heritage site since 1999 and is called the Gibraltar of the West Indies. Marcus flies past it at the fortress's own height, then low over the main airport at Basseterre to wave to the friends who run the charter office there.\n\nThe card from the Federation of St Kitts and Nevis is its national dish: stewed saltfish with spicy plantains, coconut dumplings and seasoned breadfruit. Nadia tastes it in Charlestown on Nevis, the small town where Alexander Hamilton was born. The island is almost a perfect cone, its peak usually wrapped in cloud.\n\n*Navigation:* depart Statia to the south-east, about 12 NM over the sea to St Kitts, and pass Brimstone Hill on the west coast at 1,500 ft. Follow the coast south-east to Basseterre and make a low pass over Bradshaw International with ATC approval. Cross the Narrows to Nevis and fly around its south coast, keeping clear of the cloud on Nevis Peak. Cruise 2,000 ft. Vance W. Amory airport is on the north-east coast; trade winds across the runway.",
+        "uk": "**Рецепт 8 — Солона риба, галушки і хлібне дерево.** Сент-Кіттс починається з фортеці. Брімстон-Гілл, збудована британськими військовими інженерами на крутому вулканічному пагорбі над морем у XVII–XVIII століттях, з 1999 року в списку Світової спадщини ЮНЕСКО, її називають Гібралтаром Вест-Індії. Маркус пролітає повз на висоті самої фортеці, а тоді низько над головним аеропортом у Бастеррі, щоб помахати друзям, які тримають там чартерну контору.\n\nКартка Федерації Сент-Кіттс і Невіс — її національна страва: тушкована солона риба з гострими плантанами, кокосовими галушками і приправленим хлібним деревом. Надя куштує її в Чарлстауні на Невісі — містечку, де народився Александер Гамільтон. Острів — майже ідеальний конус, вершина якого зазвичай оповита хмарою.\n\n*Навігація:* виліт зі Стейші на південний схід, близько 12 NM над морем до Сент-Кіттса; Брімстон-Гілл на західному узбережжі проходьте на висоті 1500 футів. Уздовж берега на південний схід до Бастерра, низький прохід над Бредшо з дозволу диспетчера. Перетніть протоку Нерроуз до Невісу й обійдіть його південний берег, тримаючись осторонь хмари на піку Невіс. Крейсерська висота 2000 футів. Аеропорт Венс-В.-Еморі — на північно-східному узбережжі; пасат упоперек смуги."
+      }
+    },
+    {
+      "from": "TKPN",
+      "to": "TRPG",
+      "via": [
+        {
+          "name": { "en": "Montserrat", "uk": "Монтсеррат" },
+          "lat": 16.75,
+          "lon": -62.2,
+          "q": "Q13353"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 9 — Goat water under the volcano.** Montserrat is called the Emerald Isle of the Caribbean for its green hills and its Irish heritage, and St Patrick's Day is a public holiday here. In 1995 the Soufrière Hills volcano woke up; in the following years its eruptions buried the capital Plymouth and the old airport, and the south of the island is still an exclusion zone. The people rebuilt in the north, and a new airport opened there in 2005.\n\nNadia's card is the national dish, goat water: a rich goat stew, thick and spicy, eaten with crusty bread. The cook, Ruth's old colleague, still remembers the day the ash fell on the kitchen window.\n\n*Navigation:* depart Nevis to the south-east, about 30 NM over open sea to Montserrat. Approach the island from the north-west and look south at the grey slopes of the volcano from a distance; do not enter the aerial exclusion zone around Soufrière Hills. Cruise 3,000 ft. John A. Osborne has a very short runway, about 600 m, on a hilltop above the sea at Gerald's: approach with care, expect strong gusts and turbulence, and do not land if the wind is beyond your limits.",
+        "uk": "**Рецепт 9 — Козяча юшка під вулканом.** Монтсеррат звуть Смарагдовим островом Карибського моря — за зелені пагорби та ірландську спадщину, а День святого Патрика тут державне свято. 1995 року прокинувся вулкан Суфрієр-Гіллз; у наступні роки його виверження поховали столицю Плімут і старий аеропорт, і південь острова досі — зона відчуження. Люди відбудувалися на півночі, і 2005 року там відкрився новий аеропорт.\n\nНадина картка — національна страва, «козяча вода»: наваристе козяче рагу, густе й гостре, яке їдять із хрусткою скибкою хліба. Кухарка, давня Рутина колега, досі пам'ятає день, коли попіл ліг на кухонне вікно.\n\n*Навігація:* виліт із Невісу на південний схід, близько 30 NM відкритого моря до Монтсеррату. Підходьте до острова з північного заходу і дивіться на сірі схили вулкана на південь здалеку; не заходьте в повітряну зону відчуження довкола Суфрієр-Гіллз. Крейсерська висота 3000 футів. Джон-А.-Осборн має дуже коротку смугу, близько 600 м, на вершині пагорба над морем у Джералдсі: заходьте обережно, чекайте сильних поривів і турбулентності і не сідайте, якщо вітер поза вашими обмеженнями."
+      }
+    },
+    {
+      "from": "TRPG",
+      "to": "TAPA",
+      "via": [
+        {
+          "name": { "en": "Mount Obama", "uk": "Гора Обама" },
+          "lat": 17.05,
+          "lon": -61.85,
+          "q": "Q1718336"
+        },
+        {
+          "name": {
+            "en": "Nelson's Dockyard, English Harbour",
+            "uk": "Корабельня Нельсона, Інгліш-Гарбор"
+          },
+          "lat": 17.0069,
+          "lon": -61.7625
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 10 — Fungee and pepperpot.** Antigua's highest hill was long called Boggy Peak; in 2009 it was renamed Mount Obama. It stands in the green south-west of the island, and Marcus passes beside it on the way to English Harbour. There, in the 18th century, the Royal Navy built its Caribbean dockyard, and the young Horatio Nelson served here in the 1780s. The restored Georgian stone buildings of Nelson's Dockyard became a UNESCO World Heritage site in 2016.\n\nThe card is Antigua and Barbuda's national dish: fungee, a cornmeal and okra dish like the fungi of the Virgin Islands, served with pepperpot, a thick vegetable and meat stew. Nadia laughs: the book started with okra on St Croix and it ends with okra here.\n\n*Navigation:* depart Montserrat to the north-east, about 25 NM over open sea to Antigua. Pass Mount Obama off the left wing, follow the south coast east to English Harbour and Falmouth Harbour at 1,500 ft, then turn north across the island to V. C. Bird International on the north-east coast. Cruise 2,500 ft. V. C. Bird is a busy international airport: expect jets and call approach early.",
+        "uk": "**Рецепт 10 — Фунджі й пепперпот.** Найвищий пагорб Антигуа довго звався Боггі-Пік; 2009 року його перейменували на гору Обама. Він стоїть на зеленому південному заході острова, і Маркус пролітає поруч дорогою до Інгліш-Гарбор. Там у XVIII столітті Королівський флот збудував свою карибську корабельню, а молодий Гораціо Нельсон служив тут у 1780-х. Відреставровані георгіанські кам'яниці Корабельні Нельсона 2016 року внесено до списку Світової спадщини ЮНЕСКО.\n\nКартка — національна страва Антигуа і Барбуди: фунджі, страва з кукурудзяного борошна й бамії, схожа на фунджі Віргінських островів, а до неї пепперпот — густе рагу з овочів і м'яса. Надя сміється: книга почалася з бамії на Сент-Круа і бамією ж закінчується.\n\n*Навігація:* виліт із Монтсеррату на північний схід, близько 25 NM відкритого моря до Антигуа. Гору Обама тримайте ліворуч, уздовж південного берега на схід до Інгліш-Гарбор і Фалмут-Гарбор на висоті 1500 футів, потім поверніть на північ через острів до аеропорту В.-К.-Берд на північно-східному узбережжі. Крейсерська висота 2500 футів. В.-К.-Берд — жвавий міжнародний аеропорт: лайнери, виходьте на підхід заздалегідь."
+      }
+    },
+    {
+      "from": "TAPA",
+      "to": "XTA0004",
+      "via": [
+        {
+          "name": { "en": "Guiana Island", "uk": "Острів Гвіана" },
+          "lat": 17.1214,
+          "lon": -61.7322,
+          "q": "Q5615342"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 11 — Home to Barbuda.** The last page belongs to Ruth's own island. Barbuda is low and quiet, with pink-sand beaches and the wide Codrington Lagoon, where one of the largest colonies of magnificent frigatebirds in the Caribbean nests in the mangroves. In 2017 Hurricane Irma struck the island with enormous force, and the people of Barbuda have been rebuilding their homes since.\n\nNadia and Marcus land with the book finished: eleven islands, eleven recipes, eleven stories. The last card is Barbuda lobster, cooked by a cousin they have never met, who knew Ruth as a girl. She reads the cards one by one and says that Ruth always told her the best dish is the one you share. The book's last line is hers.\n\n*Navigation:* depart V. C. Bird to the east past Guiana Island and the small islands off Antigua's north-east coast, then head north about 30 NM over open sea to Barbuda. Cruise 2,500 ft. Barbuda is very flat and hard to see until close; use the GPS. Look for the frigatebirds over Codrington Lagoon from at least 1,500 ft so as not to disturb them, then join for the new airport.",
+        "uk": "**Рецепт 11 — Додому, на Барбуду.** Остання сторінка належить острову самої Рут. Барбуда низька й тиха, з рожевими пляжами і широкою лагуною Кодрінгтон, де в манграх гніздиться одна з найбільших у Карибському морі колоній великих фрегатів. 2017 року на острів з величезною силою вдарив ураган «Ірма», і відтоді люди Барбуди відбудовують свої домівки.\n\nНадя й Маркус сідають із готовою книгою: одинадцять островів, одинадцять рецептів, одинадцять історій. Остання картка — барбудський лобстер, якого готує кузина, якої вони ніколи не бачили і яка знала Рут ще дівчинкою. Вона читає картки одну за одною і каже, що Рут завжди повторювала: найкраща страва — та, якою ділишся. Останній рядок книги — її.\n\n*Навігація:* виліт із В.-К.-Берда на схід повз острів Гвіана і острівці біля північно-східного берега Антигуа, далі близько 30 NM на північ над відкритим морем до Барбуди. Крейсерська висота 2500 футів. Барбуда дуже пласка, і її важко помітити зблизька — користуйтеся GPS. Фрегатів над лагуною Кодрінгтон розглядайте не нижче 1500 футів, щоб не тривожити птахів, а тоді входьте в коло нового аеропорту."
+      }
+    }
+  ],
+  "sources": []
+}

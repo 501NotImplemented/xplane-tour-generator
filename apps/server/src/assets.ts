@@ -25,6 +25,8 @@ export const AssetLayout = {
   ourAirports: 'ourairports',
   /** Country and region outlines (data/areas). */
   areas: 'areas',
+  /** The World VFR tours (data/world-tours). */
+  worldTours: 'world-tours',
   /** The X-Plane plugin as its build lays it out: plugin.json and <platform>/XTourGenerator.xpl. */
   plugin: 'plugin',
   /** SEA asset listing every other asset key. */
@@ -39,6 +41,7 @@ export interface AssetPaths {
   readonly trayHelper: string;
   readonly ourAirports: string;
   readonly areas: string;
+  readonly worldTours: string;
   readonly plugin: string;
 }
 
@@ -61,6 +64,7 @@ export async function resolveAssetPaths(dataDirectory: string): Promise<AssetPat
     trayHelper: path.join(repositoryRoot, 'apps', 'server', 'build', AssetLayout.trayHelper),
     ourAirports: path.join(repositoryRoot, 'data', 'ourairports'),
     areas: path.join(repositoryRoot, 'data', 'areas'),
+    worldTours: path.join(repositoryRoot, 'data', 'world-tours'),
     plugin: path.join(repositoryRoot, 'apps', 'xplane-plugin', 'build', 'XTourGenerator'),
   };
 }
@@ -72,6 +76,7 @@ function pathsUnder(root: string): AssetPaths {
     trayHelper: path.join(root, AssetLayout.trayHelper),
     ourAirports: path.join(root, AssetLayout.ourAirports),
     areas: path.join(root, AssetLayout.areas),
+    worldTours: path.join(root, AssetLayout.worldTours),
     plugin: path.join(root, AssetLayout.plugin),
   };
 }

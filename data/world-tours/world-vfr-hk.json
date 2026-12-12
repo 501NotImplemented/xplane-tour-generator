@@ -1,0 +1,151 @@
+{
+  "id": "world-vfr-hk",
+  "countries": ["HK", "MO", "CN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Pearl River Delta: The Sealed-Envelope Air Rally",
+    "uk": "Дельта Перлинної ріки: Авіаралі запечатаних конвертів"
+  },
+  "summary": {
+    "en": "A two-woman crew enters an air rally around the Pearl River Delta in which every next checkpoint is hidden in a sealed envelope. Eight legs from Hong Kong to Macau, along the Guangdong coast and up the West River, through Foshan and Guangzhou and back to Hong Kong past the old Kai Tak.",
+    "uk": "Жіночий екіпаж із двох учасниць бере участь в авіаралі довкола дельти Перлинної ріки, де кожен наступний контрольний пункт захований у запечатаному конверті. Вісім етапів від Гонконгу до Макао, уздовж узбережжя Гуандуну й угору Західною рікою, через Фошань і Гуанчжоу та назад до Гонконгу повз старий Кайтак."
+  },
+  "story": {
+    "en": "The rules of the Delta Envelope Rally fit on one card. Each crew receives a stack of sealed envelopes, numbered one to eight. Envelope one may be opened on the ground; every other envelope only after landing at the checkpoint named in the one before. Inside each is the next destination, a landmark that must be photographed on the way, and a question about the history of the place. Points for punctuality, points for photographs, points for answers. No GPS moving map allowed in the cockpit, only paper charts.\n\nKa-yan Lau, a navigator who grew up in a high-rise in Kowloon watching airliners scrape over the rooftops into Kai Tak, has wanted to enter for years. What she lacked was a pilot. She found one in Inês Rocha, a Macanese flying instructor with a calm voice and a habit of humming in the cockpit, and together they rented a sturdy high-wing four-seater for the weekend.\n\nThe Pearl River Delta is one of the most crowded corners of the planet: three great airports, two former colonies, a dozen cities of millions and a maze of rivers and islands. It is also full of history, and the rally organisers have used all of it. The envelopes will take the crew from Hong Kong to Macau, down the coast to the island where Saint Francis Xavier died, up the West River into the hills, back through the old cities of Foshan and Guangzhou, where the first Chinese aviator flew and fell, and home to Hong Kong, where the first powered flight took off from the beach at Sha Tin in 1911.\n\nEight envelopes, eight legs. Open them one at a time, fly the delta with paper charts, and see if Ka-yan and Inês can bring home the trophy.",
+    "uk": "Правила авіаралі «Конверти дельти» вміщаються на одній картці. Кожен екіпаж отримує стос запечатаних конвертів із номерами від одного до восьми. Перший конверт можна відкрити на землі; кожен наступний — лише після посадки на контрольному пункті, названому в попередньому. У кожному — наступний пункт призначення, орієнтир, який треба сфотографувати дорогою, і запитання з історії місця. Бали за пунктуальність, бали за фотографії, бали за відповіді. Жодної рухомої GPS-мапи в кабіні — лише паперові карти.\n\nКа-ян Лау, штурманка, яка виросла у висотці в Коулуні й дивилася, як лайнери мало не чіпають дахи, сідаючи в Кайтаку, роками мріяла взяти участь. Бракувало тільки пілота. Його вона знайшла в Інеш Роші — макаоській льотній інструкторці зі спокійним голосом і звичкою наспівувати в кабіні, — і разом вони орендували на вихідні міцний чотиримісний високоплан.\n\nДельта Перлинної ріки — один із найлюдніших куточків планети: три великі аеропорти, дві колишні колонії, десяток мільйонних міст і лабіринт рік та островів. А ще вона сповнена історії, і організатори використали її всю. Конверти поведуть екіпаж із Гонконгу до Макао, униз узбережжям до острова, де помер святий Франциск Ксаверій, угору Західною рікою в пагорби, назад через старі міста Фошань і Гуанчжоу, де літав і загинув перший китайський авіатор, і додому, до Гонконгу, де 1911 року з пляжу в Шатіні піднявся в повітря перший літак.\n\nВісім конвертів, вісім етапів. Відкривайте їх по одному, літайте над дельтою з паперовими картами — і дізнайтеся, чи привезуть Ка-ян та Інеш додому кубок."
+  },
+  "legs": [
+    {
+      "from": "VHSK",
+      "to": "VMMC",
+      "via": [
+        {
+          "name": { "en": "Lantau Island", "uk": "Острів Лантау" },
+          "lat": 22.2706,
+          "lon": 113.9528,
+          "q": "Q502379"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 1 — The Buddha on the hill.** The first envelope sends the crew to Macau, with a photograph of the bronze Big Buddha on Lantau, completed in 1993 on a ridge above the Ngong Ping plateau. The question: which airport did Chek Lap Kok replace in 1998? Ka-yan answers before Inês has started the engine.\n\nThe new airport fills an island of reclaimed land off Lantau's north shore; the crew passes it at a respectful distance and crosses the wide mouth of the Pearl River, where the long Hong Kong–Zhuhai–Macau bridge runs across the water to the west.\n\n*Navigation:* depart Shek Kong south-west under Hong Kong control, crossing the hills of the New Territories and Tuen Mun. Fly south over Lantau east of Hong Kong International, keeping to the route control gives you, photograph the Buddha, then turn west across the estuary to Macau. Cruise 2,000 ft. Macau's runway lies on reclaimed land along the east coast of Taipa.",
+        "uk": "**Конверт 1 — Будда на пагорбі.** Перший конверт посилає екіпаж до Макао з фотографією бронзового Великого Будди на Лантау, завершеного 1993 року на хребті над плато Нгонг-Пінг. Запитання: який аеропорт замінив Чеклапкок 1998 року? Ка-ян відповідає ще до того, як Інеш запустила двигун.\n\nНовий аеропорт займає острів намивної землі біля північного берега Лантау; екіпаж минає його на шанобливій відстані й перетинає широке гирло Перлинної ріки, де на заході через воду біжить довгий міст Гонконг — Чжухай — Макао.\n\n*Навігація:* зліт із Шек-Конга на південний захід під керуванням гонконзьких диспетчерів, через пагорби Нових територій і Тхюньмунь. Летіть на південь над Лантау на схід від міжнародного аеропорту Гонконгу, тримаючись маршруту, який дасть диспетчер, сфотографуйте Будду, потім поверніть на захід через естуарій до Макао. Крейсерська висота 2000 футів. Смуга Макао лежить на намивній землі вздовж східного берега Тайпи."
+      }
+    },
+    {
+      "from": "VMMC",
+      "to": "XZ003I",
+      "via": [
+        { "airport": "ZGSD", "action": "low-pass", "lat": 22.0083, "lon": 113.3783 },
+        {
+          "name": { "en": "Shangchuan Island", "uk": "Острів Шанчуань" },
+          "lat": 21.6653,
+          "lon": 112.7956,
+          "q": "Q1397551"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 2 — The saint's island.** Envelope two is opened in the shadow of the Ruins of St. Paul's, the stone façade of a seventeenth-century church that is now the symbol of Macau, whose historic centre became a UNESCO World Heritage Site in 2005. The task: a low pass at Zhuhai Jinwan, home of the great China airshow since 1996, then a photograph of Shangchuan Island. The question: who died on Shangchuan in 1552? Inês, raised a Macanese Catholic, knows it is Francis Xavier, the Jesuit missionary, who fell ill there while waiting for a ship to take him into China.\n\nTheir destination is Yangjiang, a coastal city famous for its knives and scissors, and for the museum on nearby Hailing Island that holds a Song dynasty merchant ship raised whole from the seabed.\n\n*Navigation:* depart Macau west over Hengqin to Zhuhai Jinwan for a low pass, then follow the coast south-west, island to island, to Shangchuan. Cruise 2,000 ft. Continue west along the coast to Yangjiang Heshan — a short 600 m strip: plan a careful short-field landing.",
+        "uk": "**Конверт 2 — Острів святого.** Другий конверт відкривають у тіні Руїн собору Святого Павла — камʼяного фасаду церкви XVII століття, що тепер є символом Макао; його історичний центр 2005 року став памʼяткою Світової спадщини ЮНЕСКО. Завдання: проліт на малій висоті над Чжухай-Цзіньвань, де з 1996 року проходить великий китайський авіасалон, далі фотографія острова Шанчуань. Запитання: хто помер на Шанчуані 1552 року? Інеш, вихована в макаоській католицькій родині, знає: Франциск Ксаверій, місіонер-єзуїт, який захворів там, чекаючи на корабель до Китаю.\n\nПункт призначення — Янцзян, приморське місто, славетне ножами й ножицями, а ще музеєм на сусідньому острові Хайлін, де зберігається торговий корабель династії Сун, піднятий з морського дна цілим.\n\n*Навігація:* вилітайте з Макао на захід над Хенцінем до Чжухай-Цзіньвань на проліт, потім уздовж узбережжя на південний захід, від острова до острова, до Шанчуаня. Крейсерська висота 2000 футів. Далі на захід узбережжям до Янцзян-Хешань — короткої смуги 600 м: плануйте ретельну посадку на короткий майданчик."
+      }
+    },
+    {
+      "from": "XZ003I",
+      "to": "XZ0027",
+      "via": [{ "airport": "XZ0030", "action": "low-pass", "lat": 22.7105, "lon": 111.6021 }],
+      "briefing": {
+        "en": "**Envelope 3 — Into the hills.** The third envelope is the longest and the least kind: it turns the crew away from the sea and north into the green hills of western Guangdong, with a low pass at Luoding and a landing at Wuzhou, across the border of Guangxi. The question asks where the West River, the Xi Jiang, is born as a single great stream. The answer is at Wuzhou itself, where rivers from the north and west meet and flow east together towards Guangzhou and the sea.\n\nInês enjoys the quiet: no airliners, no controllers talking over each other, only terraced valleys, fish ponds and bamboo.\n\n*Navigation:* fly north-north-west from Yangjiang over the coastal plain and into the hills, following the valleys where possible. Cruise 3,500 ft — ridges reach 2,000–3,000 ft. Make a low pass at Luoding, then continue north-west to the Xi Jiang and Wuzhou Xijiang airport. Watch for low cloud on the hills in the wet season.",
+        "uk": "**Конверт 3 — У пагорби.** Третій конверт найдовший і найменш ласкавий: він відвертає екіпаж від моря на північ, у зелені пагорби західного Гуандуну, з прольотом над Лодіном і посадкою в Учжоу, за межею Гуансі. Запитання: де Західна ріка, Сіцзян, народжується як один великий потік? Відповідь — у самому Учжоу, де ріки з півночі та заходу зливаються й разом течуть на схід до Гуанчжоу й моря.\n\nІнеш насолоджується тишею: жодних лайнерів, жодних диспетчерів, що перебивають одне одного, лише терасовані долини, рибні ставки й бамбук.\n\n*Навігація:* на північ-північний захід від Янцзяна над прибережною рівниною й у пагорби, тримаючись долин, де можливо. Крейсерська висота 3500 футів — хребти сягають 2000–3000 футів. Проліт над Лодіном, далі на північний захід до Сіцзяну й аеропорту Учжоу-Сіцзян. У дощовий сезон стежте за низькою хмарністю на пагорбах."
+      }
+    },
+    {
+      "from": "XZ0027",
+      "to": "ZGFS",
+      "via": [
+        {
+          "name": { "en": "Mount Xiqiao", "uk": "Гора Сіцяо" },
+          "lat": 22.9272,
+          "lon": 112.9728,
+          "q": "Q838905"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 4 — Down the West River.** Envelope four is simple to read and long to fly: follow the West River downstream to Foshan. The river leads them through gorges between wooded hills, past Zhaoqing and its limestone crags, and out into the flat, crowded delta, where water and towns blend into one another.\n\nThe photograph required is Mount Xiqiao, an extinct volcano rising out of the delta plain, covered with waterfalls and temples. The question is about Foshan: which martial arts master, born there in 1893, later taught Wing Chun in Hong Kong? Ka-yan writes \"Ip Man\" and adds a little drawing of a wooden training dummy.\n\n*Navigation:* fly east from Wuzhou following the Xi Jiang through the hills, at 3,000 ft. Beyond Zhaoqing the valley opens into the delta; pass beside Mount Xiqiao to the south of the river, then turn north-east to Foshan Shadi. You are now close to Guangzhou's busy airspace — follow the controller's instructions closely.",
+        "uk": "**Конверт 4 — Униз Західною рікою.** Четвертий конверт легко прочитати й довго летіти: униз за течією Західної ріки до Фошаня. Ріка веде їх ущелинами між лісистими пагорбами, повз Чжаоцін з його вапняковими скелями, і виводить у пласку, густо заселену дельту, де вода й міста перетікають одне в одне.\n\nПотрібне фото — гора Сіцяо, згаслий вулкан, що здіймається з рівнини дельти, вкритий водоспадами й храмами. Запитання — про Фошань: який майстер бойових мистецтв, народжений тут 1893 року, згодом навчав він-чуню в Гонконгу? Ка-ян пише «Іп Ман» і домальовує маленький деревʼяний тренувальний манекен.\n\n*Навігація:* на схід від Учжоу вздовж Сіцзяну крізь пагорби, на 3000 футах. За Чжаоціном долина розкривається в дельту; пройдіть поруч із горою Сіцяо на південь від ріки, далі поверніть на північний схід до Фошань-Шаді. Ви поруч із жвавим простором Гуанчжоу — точно виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "ZGFS",
+      "to": "XZ0035",
+      "via": [
+        {
+          "name": { "en": "Shamian Island", "uk": "Острів Шамянь" },
+          "lat": 23.1094,
+          "lon": 113.2394,
+          "q": "Q529977"
+        },
+        {
+          "name": { "en": "Canton Tower", "uk": "Кантонська телевежа" },
+          "lat": 23.1066,
+          "lon": 113.3245
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 5 — The first Chinese aviator.** The fifth envelope crosses Guangzhou, the great old trading city of Canton. The photographs: Shamian, a sandbank island on the Pearl River lined with colonial-era buildings and banyan trees, and the Canton Tower, the slender 600-metre tower opened in 2010. The question is the hardest yet: who was Feng Ru? Ka-yan knows: an engineer from Guangdong who built his own aircraft in America, flew it there in 1909, came home and died in a crash during a demonstration flight at Guangzhou in August 1912. He is remembered as the father of Chinese aviation.\n\nThe crew lands at Zengcheng, a small grass field east of the city.\n\n*Navigation:* this leg crosses the controlled airspace of Guangzhou: request a route along the Pearl River and expect to be held low. Fly east from Foshan over Shamian, follow the river past the Canton Tower at 1,500 ft above the city at least, then continue east-north-east to Zengcheng Sanjiang — a short, unpaved 695 m strip.",
+        "uk": "**Конверт 5 — Перший китайський авіатор.** Пʼятий конверт перетинає Гуанчжоу — велике давнє торгове місто Кантон. Фото: Шамянь, острів-мілина на Перлинній ріці з будівлями колоніальної доби й баньянами, і Кантонська телевежа — струнка 600-метрова вежа, відкрита 2010 року. Запитання найважче досі: хто такий Фен Жу? Ка-ян знає: інженер із Гуандуну, який збудував власний літак в Америці, полетів на ньому там 1909 року, повернувся додому й загинув в аварії під час показового польоту в Гуанчжоу в серпні 1912 року. Його памʼятають як батька китайської авіації.\n\nЕкіпаж сідає в Цзенчені, на невеликому ґрунтовому аеродромі на схід від міста.\n\n*Навігація:* етап перетинає контрольований простір Гуанчжоу: запитайте маршрут уздовж Перлинної ріки й будьте готові летіти низько. На схід від Фошаня над Шамянем, далі рікою повз Кантонську телевежу щонайменше на 1500 футів над містом, потім на схід-північний схід до Цзенчен-Саньцзян — короткої ґрунтової смуги 695 м."
+      }
+    },
+    {
+      "from": "XZ0035",
+      "to": "XZ0036",
+      "via": [
+        {
+          "name": { "en": "Humen Pearl River Bridge", "uk": "Хуменьський міст" },
+          "lat": 22.79,
+          "lon": 113.61
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 6 — The tiger's gate.** Envelope six sends the crew south down the Pearl River to Zhongshan, across the narrows at Humen, the \"Tiger Gate\", where old forts once guarded the approach to Canton and where a long suspension bridge now crosses the river. They must photograph the bridge from the side, with both towers in the frame.\n\nThe question concerns their destination: whose name does the city of Zhongshan bear? It was renamed after Sun Yat-sen, whose courtesy name was Zhongshan, born in a village nearby in 1866. Ka-yan answers, and Inês points out a pagoda on a hill above the river that was not in the instructions at all.\n\n*Navigation:* fly south-south-west from Zengcheng over the eastern delta to the Pearl River at Humen. Photograph the bridge at 1,500 ft from the north-east, then cross the river and continue south-west to Zhongshan Sanjiao, a short 800 m paved strip among fish ponds. Stay clear of Guangzhou and Shenzhen controlled airspace unless cleared.",
+        "uk": "**Конверт 6 — Тигрова брама.** Шостий конверт посилає екіпаж на південь униз Перлинною рікою до Чжуншаня — через звуження в Хумені, «Тигровій брамі», де колись старі форти стерегли підступи до Кантона, а тепер ріку перетинає довгий висячий міст. Його треба сфотографувати збоку, з обома пілонами в кадрі.\n\nЗапитання — про пункт призначення: чиє імʼя носить місто Чжуншань? Його перейменували на честь Сунь Ятсена, чиє друге імʼя було Чжуншань і який 1866 року народився в селі неподалік. Ка-ян відповідає, а Інеш показує на пагоду на пагорбі над рікою, якої в інструкціях узагалі не було.\n\n*Навігація:* на південь-південний захід від Цзенченя над східною дельтою до Перлинної ріки біля Хуменя. Сфотографуйте міст на 1500 футах із північного сходу, потім перетніть ріку й ідіть на південний захід до Чжуншань-Саньцзяо — короткої бетонної смуги 800 м серед рибних ставків. Тримайтеся осторонь контрольованого простору Гуанчжоу й Шеньчженя, якщо немає дозволу."
+      }
+    },
+    {
+      "from": "XZ0036",
+      "to": "ZGHZ",
+      "via": [{ "airport": "ZGSZ", "action": "low-pass", "lat": 22.6383, "lon": 113.8117 }],
+      "briefing": {
+        "en": "**Envelope 7 — From fishing village to megacity.** The seventh envelope is a lesson in change. The crew crosses the estuary to Shenzhen, which in 1980 was still a small border town among fields and fishing villages and is now a city of many millions, and makes a low pass along the runway of Shenzhen Bao'an. Then east, over the hills and reservoirs, to Huizhou.\n\nThe question looks back nine centuries: which poet, exiled to Huizhou in the 1090s, loved its West Lake and wrote about the lychees of the south? Inês knows this one from school: Su Shi, also called Su Dongpo, one of the greatest poets of the Song dynasty.\n\n*Navigation:* fly east across the Lingdingyang estuary from Zhongshan, coordinating with Shenzhen approach for the low pass. Continue east-north-east over the hills north of Shenzhen at 3,000 ft, keeping clear of the high ground, to Huizhou Pingtan airport south-east of the city.",
+        "uk": "**Конверт 7 — Від рибальського села до мегаполіса.** Сьомий конверт — урок змін. Екіпаж перетинає естуарій до Шеньчженя, який 1980 року ще був невеликим прикордонним містечком серед полів і рибальських сіл, а тепер є містом із багатомільйонним населенням, і проходить на малій висоті вздовж смуги Шеньчжень-Баоань. Далі на схід, над пагорбами й водосховищами, до Хуейчжоу.\n\nЗапитання сягає на девʼять століть назад: який поет, засланий до Хуейчжоу в 1090-х, полюбив його Західне озеро й писав про південні лічі? Інеш знає це ще зі школи: Су Ши, він же Су Дунпо, один із найбільших поетів династії Сун.\n\n*Навігація:* на схід через естуарій Лінтін'ян від Чжуншаня, погоджуючи проліт із підходом Шеньчженя. Далі на схід-північний схід над пагорбами на північ від Шеньчженя на 3000 футах, оминаючи високі місця, до аеропорту Хуейчжоу-Пінтань на південний схід від міста."
+      }
+    },
+    {
+      "from": "ZGHZ",
+      "to": "VHSK",
+      "via": [
+        {
+          "name": { "en": "Former Kai Tak Airport", "uk": "Колишній аеропорт Кайтак" },
+          "lat": 22.3167,
+          "lon": 114.2033
+        },
+        {
+          "name": { "en": "Victoria Peak", "uk": "Пік Вікторія" },
+          "lat": 22.2755,
+          "lon": 114.1438,
+          "q": "Q17541"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 8 — Home over Kai Tak.** The last envelope is a gift for Ka-yan. It asks for a photograph of the former Kai Tak airport, whose runway pushed out into Kowloon Bay, and of Victoria Peak above the harbour. For decades airliners turned onto final over the rooftops of Kowloon here, aiming at a red-and-white checkerboard painted on a hillside, until the airport closed in 1998. The final question: where and when did the first powered flight in Hong Kong take place? On the beach at Sha Tin, 18 March 1911, by the Belgian aviator Charles Van den Born in a Farman biplane.\n\nInês flies the old checkerboard turn in her honour, and they land at Shek Kong with eight envelopes opened and every answer right.\n\n*Navigation:* fly south-west from Huizhou along the coast and over Mirs Bay, entering Hong Kong airspace with clearance. Pass over Kai Tak and Victoria Harbour at the height control assigns (at least 1,500 ft over the city), round Victoria Peak, then turn north over the hills to Shek Kong in the New Territories.",
+        "uk": "**Конверт 8 — Додому над Кайтаком.** Останній конверт — подарунок для Ка-ян. Він вимагає фото колишнього аеропорту Кайтак, чия смуга виступала в Коулунську затоку, і піку Вікторія над гаванню. Десятиліттями лайнери тут розверталися на посадкову пряму над дахами Коулуна, цілячись у червоно-білу шахівницю, намальовану на схилі пагорба, — аж поки 1998 року аеропорт не закрили. Останнє запитання: де й коли в Гонконзі відбувся перший політ на літаку? На пляжі в Шатіні, 18 березня 1911 року, — бельгійський авіатор Шарль Ван ден Борн на біплані «Фарман».\n\nІнеш на її честь виконує той самий старий розворот над шахівницею, і вони сідають у Шек-Конгу з вісьмома відкритими конвертами й усіма правильними відповідями.\n\n*Навігація:* на південний захід від Хуейчжоу вздовж узбережжя й над затокою Мірс, входьте в простір Гонконгу з дозволом. Пройдіть над Кайтаком і гаванню Вікторія на висоті, яку призначить диспетчер (над містом не нижче 1500 футів), обійдіть пік Вікторія, потім поверніть на північ над пагорбами до Шек-Конга в Нових територіях."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.cad.gov.hk/english/100aviationdevelopment.html",
+    "https://industrialhistoryhk.org/charles-van-den-born-powered-flight-hong-kong-1911/",
+    "https://en.wikipedia.org/wiki/Feng_Ru",
+    "https://aviation-safety.net/wikibase/218460"
+  ]
+}

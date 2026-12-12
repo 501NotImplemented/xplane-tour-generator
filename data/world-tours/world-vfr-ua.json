@@ -1,0 +1,264 @@
+{
+  "id": "world-vfr-ua",
+  "countries": ["UA"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Ukraine: The Logbook of the Blue Wing",
+    "uk": "Україна: Бортжурнал «Блакитного крила»"
+  },
+  "summary": {
+    "en": "A pilot from Kyiv finds her great-grandfather's logbook from the 1920s and sets out to fly the country he once flew over. Fourteen legs from the Dnipro to the Carpathians and back, past castles, fortresses and the airfields where Ukrainian aviation history was written.",
+    "uk": "Пілотеса з Києва знаходить бортжурнал свого прадіда з 1920-х і вирушає пролетіти країною, над якою колись літав він. Чотирнадцять етапів від Дніпра до Карпат і назад — повз замки, фортеці та аеродроми, де писалася історія української авіації."
+  },
+  "story": {
+    "en": "Oksana Koval has flown light aircraft out of Chaika for six years, but she had never opened the tin box her grandmother kept on the wardrobe. Inside lies a cloth-bound logbook signed *M. Koval, mechanic*. Her great-grandfather Mykola joined Ukrvozdukhput, the airline founded in Kharkiv in 1923, and in the late 1920s he travelled the country with the company's Dornier Komets, scouting landing grounds and fixing engines in fields far from any hangar.\n\nThe pages are a map in pencil: sketches of castles used as landmarks, notes on rivers that never lie, a dried flower pressed beside the word *Synevyr*. On the last page Mykola wrote a route he hoped to fly himself one day as a pilot — a great loop from Kyiv to the mountains and back along the Dnipro. He never did.\n\nOksana decides to fly it for him. Her high-wing four-seater is a long way from a Komet, but the landmarks have not moved: the walls of Ostroh and Kamianets, the bend of the Dniester at Khotyn, Taras Hill above Kaniv, the wide water of the Kremenchuk reservoir. Along the way she follows the threads of Ukrainian flight — Sikorsky's first aircraft built in Kyiv, Korolev's childhood in Zhytomyr, the giant Mriya at Hostomel, the American bombers that landed at Poltava and Myrhorod in 1944.\n\nEach leg is a page of the logbook. Fly them in order, read Mykola's notes in the briefings, and bring the book home to Kyiv a century after it was written.",
+    "uk": "Оксана Коваль уже шість років літає на легкомоторних літаках із Чайки, але жодного разу не відкривала бляшанку, яку бабуся тримала на шафі. Усередині — бортжурнал у полотняній палітурці з підписом *М. Коваль, механік*. Її прадід Микола працював в «Укрповітрошляху» — авіакомпанії, заснованій у Харкові 1923 року. Наприкінці 1920-х він їздив країною з «Дорньє Кометами» компанії: шукав посадкові майданчики й лагодив двигуни в полях, далеко від будь-якого ангара.\n\nСторінки — це карта олівцем: ескізи замків, що правили за орієнтири, нотатки про річки, які ніколи не брешуть, засушена квітка біля слова *Синевир*. На останній сторінці Микола записав маршрут, який мріяв колись пролетіти сам, уже пілотом, — велике коло з Києва до гір і назад уздовж Дніпра. Він так і не пролетів його.\n\nОксана вирішує пролетіти його за нього. Її високоплан-чотиримісник далекий від «Комети», але орієнтири нікуди не зникли: мури Острога й Кам'янця, вигин Дністра біля Хотина, Чернеча гора над Каневом, широка вода Кременчуцького водосховища. Дорогою вона йде слідами української авіації: перший літак Сікорського, збудований у Києві, дитинство Корольова в Житомирі, велетенська «Мрія» в Гостомелі, американські бомбардувальники, що 1944 року сідали в Полтаві й Миргороді.\n\nКожен етап — сторінка бортжурналу. Пролетіть їх по черзі, читайте Миколині нотатки в брифінгах і поверніть книгу додому, до Києва, через століття після того, як її написали."
+  },
+  "legs": [
+    {
+      "from": "XUK0012",
+      "to": "XUK000G",
+      "via": [{ "airport": "UKKM", "action": "low-pass", "lat": 50.60028, "lon": 30.19361 }],
+      "briefing": {
+        "en": "**Page 1 — The giant's runway.** Mykola's first entry is about Kyiv itself: in 1910 a young Igor Sikorsky flew his S-2 here, one of the first aircraft built in the city. Oksana starts the journey with a salute to another Kyiv giant. Hostomel was the home of the Antonov An-225 *Mriya*, the largest aircraft ever flown, until it was destroyed in 2022. A low pass along its 3.5 km runway is the only proper way to begin.\n\nThen west to Zhytomyr, where Serhiy Korolev, the chief designer of the first satellite and of Gagarin's rocket, was born in 1907.\n\n*Navigation:* climb out of Chaika to the north-west, find Hostomel's long runway and fly a low pass along it, then turn west along the Zhytomyr highway (M06) through the forests. Cruise 2,500 ft. Zhytomyr's runway lies on the eastern edge of the city.",
+        "uk": "**Сторінка 1 — Злітна смуга велетня.** Перший запис Миколи — про сам Київ: 1910 року молодий Ігор Сікорський піднявся тут у повітря на своєму С-2, одному з перших літаків, збудованих у місті. Оксана починає подорож із привітання іншому київському велетню. У Гостомелі базувався Ан-225 «Мрія», найбільший літак, що будь-коли літав, — аж поки його не знищили 2022 року. Проліт уздовж його 3,5-кілометрової смуги — єдиний гідний початок.\n\nДалі на захід, до Житомира, де 1907 року народився Сергій Корольов — головний конструктор першого супутника й ракети Гагаріна.\n\n*Навігація:* після зльоту з Чайки беріть на північний захід, знайдіть довгу смугу Гостомеля й пройдіть над нею на малій висоті, тоді поверніть на захід уздовж траси М06 через ліси. Крейсерська висота 2500 футів. Смуга Житомира — на східній околиці міста."
+      }
+    },
+    {
+      "from": "XUK000G",
+      "to": "UKLR",
+      "via": [
+        {
+          "name": { "en": "Ostroh Castle", "uk": "Острозький замок" },
+          "lat": 50.3333,
+          "lon": 26.5167,
+          "q": "Q140998"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 2 — The scholars' town.** Mykola drew Ostroh Castle in three quick lines: a hill, a tower, a river. Here Prince Kostiantyn Ostrozkyi founded the Ostroh Academy in 1576, and the Ostroh Bible printed in the town in 1581 was the first complete Bible in Church Slavonic. \"Follow the Horyn and you cannot get lost,\" says the note in the margin.\n\nOksana crosses the Sluch and the forests of Volhynia, finds the castle on its hill above the river, and then turns north to Rivne.\n\n*Navigation:* head west across flat farmland and woods, crossing the Sluch river near Novohrad-Volynskyi (Zviahel). Ostroh stands on a hill above the Viliia and Horyn valleys; circle the castle, then follow the Horyn north towards Rivne. Cruise 2,500 ft. Rivne International lies south-east of the city; expect a long paved runway.",
+        "uk": "**Сторінка 2 — Місто книжників.** Острозький замок Микола намалював трьома швидкими лініями: пагорб, вежа, річка. Тут князь Костянтин Острозький заснував 1576 року Острозьку академію, а надрукована в місті 1581 року Острозька Біблія стала першим повним виданням Біблії церковнослов'янською. «Іди за Горинню — не заблукаєш», — каже нотатка на полях.\n\nОксана перетинає Случ і ліси Волині, знаходить замок на пагорбі над річкою і повертає на північ, до Рівного.\n\n*Навігація:* курс на захід над рівнинними полями й лісами, Случ перетинаєте біля Новограда-Волинського (Звягеля). Острог стоїть на пагорбі над долинами Вілії та Горині; зробіть коло над замком і йдіть уздовж Горині на північ до Рівного. Крейсерська висота 2500 футів. Аеропорт Рівне — на південному сході від міста, довга бетонна смуга."
+      }
+    },
+    {
+      "from": "UKLR",
+      "to": "XUK000T",
+      "via": [
+        {
+          "name": { "en": "Olyka Castle", "uk": "Олицький замок" },
+          "lat": 50.7233,
+          "lon": 25.8086,
+          "q": "Q2577195"
+        },
+        {
+          "name": { "en": "Lubart's Castle, Lutsk", "uk": "Луцький замок Любарта" },
+          "lat": 50.7389,
+          "lon": 25.3233,
+          "q": "Q1866166"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 3 — Two castles of Volhynia.** A short hop, and Mykola clearly enjoyed it: \"Olyka — the Radziwiłł palace-castle, four corners like a star. Lutsk — Lubart's walls on the bend of the Styr. Better than any map.\"\n\nThe Upper Castle of Lutsk was raised in the 14th century under Prince Liubartas (Lubart) and is one of the best preserved castles in Ukraine; its walls and three towers still stand on a loop of the Styr. Oksana passes over Olyka first, then follows the road west to the old town of Lutsk.\n\n*Navigation:* from Rivne fly west-north-west; Olyka is a village with a large square fortified palace on its northern edge. Continue west along the road to Lutsk and pass the castle on the river bend at 1,500 ft AGL or above, keeping clear of the city. The Lutsk airfield lies on the north-west side of the city; long runway, quiet traffic.",
+        "uk": "**Сторінка 3 — Два замки Волині.** Короткий переліт, і Миколі він явно сподобався: «Олика — палац-замок Радзивіллів, чотири кути, як зірка. Луцьк — мури Любарта на вигині Стиру. Краще за будь-яку карту».\n\nВерхній замок у Луцьку постав у XIV столітті за князя Любарта і належить до найкраще збережених замків України; його мури й три вежі досі стоять у петлі Стиру. Оксана спершу проходить над Оликою, а тоді йде дорогою на захід до старого Луцька.\n\n*Навігація:* з Рівного беріть на захід-північний захід; Олика — село з великим квадратним укріпленим палацом на північній околиці. Далі вздовж дороги на захід до Луцька; замок на вигині річки проходьте не нижче 1500 футів над землею, тримаючись осторонь міста. Луцький аеродром — на північному заході від міста, довга смуга, рух спокійний."
+      }
+    },
+    {
+      "from": "XUK000T",
+      "to": "UKLL",
+      "via": [
+        {
+          "name": { "en": "Pochaiv Lavra", "uk": "Почаївська лавра" },
+          "lat": 50.0055,
+          "lon": 25.5077,
+          "q": "Q1595364"
+        },
+        {
+          "name": { "en": "Olesko Castle", "uk": "Олеський замок" },
+          "lat": 49.9683,
+          "lon": 24.9006,
+          "q": "Q785544"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 4 — Gold domes and the road to Lviv.** \"Pochaiv shines from forty versts,\" Mykola wrote, and on a clear day it really does: the golden domes of the Lavra sit on a hill above the plain, visible long before the town. South-west of it, on a lonely hill of its own, stands Olesko Castle, where the Polish king Jan III Sobieski was born in 1629.\n\nOksana flies south from Lutsk across the Volhynian plateau, turns at the Lavra and follows the ridge of the Voroniaky hills to Olesko, then the old Brody road into Lviv.\n\n*Navigation:* track south over farmland to Pochaiv; pass the Lavra to the side at 1,500 ft AGL. Turn west-south-west, keep the wooded Voroniaky escarpment on your left and find Olesko on its round hill. Then west to Lviv. Lviv International is a busy airport with a long runway on the south-west side of the city; follow the controller's instructions.",
+        "uk": "**Сторінка 4 — Золоті бані й дорога до Львова.** «Почаїв сяє за сорок верст», — записав Микола, і в ясний день це правда: золоті бані лаври стоять на горі над рівниною і видні задовго до міста. На південний захід, на окремому самотньому пагорбі, — Олеський замок, де 1629 року народився польський король Ян III Собеський.\n\nОксана летить із Луцька на південь через Волинську височину, розвертається над лаврою, іде гребенем Вороняків до Олеська, а далі старою бродівською дорогою до Львова.\n\n*Навігація:* курс на південь над полями до Почаєва; лавру проходьте збоку на 1500 футах над землею. Поверніть на захід-південний захід, залиште лісистий уступ Вороняків ліворуч і знайдіть Олесько на круглому пагорбі. Далі на захід до Львова. Міжнародний аеропорт Львова — жвавий, з довгою смугою на південному заході від міста; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "UKLL",
+      "to": "UKLU",
+      "via": [
+        {
+          "name": { "en": "Skole Beskids", "uk": "Сколівські Бескиди" },
+          "lat": 49.0658,
+          "lon": 23.3954,
+          "q": "Q12501413"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 5 — Over the Beskids.** The logbook changes tone here. \"Mountains. Weather from nowhere. Engine must be perfect.\" In the 1920s the Carpathians were a serious barrier for a fragile airliner, and Mykola marked the gaps in the ridges with careful arrows.\n\nOksana crosses the Skole Beskids, a national park of beech and fir forests and wide ridges, and descends into the warm valley of the Uzh, where Uzhhorod and its castle sit right on the Slovak border.\n\n*Navigation:* from Lviv fly south-south-west past Stryi to the Skole valley, then follow the main road and railway over the Veretskyi pass area towards the Transcarpathian lowland. Ridges reach about 1,200 m: cruise at 6,500 ft and do not enter cloud over the hills. Uzhhorod's runway runs along the state border; stay on the Ukrainian side and fly a tight pattern.",
+        "uk": "**Сторінка 5 — Над Бескидами.** Тут тон бортжурналу змінюється: «Гори. Погода нізвідки. Мотор має бути бездоганним». У 1920-х Карпати були серйозною перепоною для крихкого пасажирського літака, і Микола старанно позначав стрілками розриви в хребтах.\n\nОксана перетинає Сколівські Бескиди — національний парк букових і ялицевих лісів та широких хребтів — і спускається в теплу долину Ужа, де Ужгород зі своїм замком стоїть просто на словацькому кордоні.\n\n*Навігація:* зі Львова курс на південь-південний захід повз Стрий до долини Сколе, далі вздовж головної дороги й залізниці через район Верецького перевалу до Закарпатської низовини. Хребти сягають близько 1200 м: крейсерська висота 6500 футів, у хмари над горами не входьте. Смуга Ужгорода тягнеться вздовж державного кордону; тримайтеся української сторони і виконуйте тісне коло."
+      }
+    },
+    {
+      "from": "UKLU",
+      "to": "XUK0003",
+      "via": [
+        {
+          "name": { "en": "Palanok Castle, Mukachevo", "uk": "Замок Паланок, Мукачево" },
+          "lat": 48.4315,
+          "lon": 22.6878,
+          "q": "Q1013472"
+        },
+        {
+          "name": { "en": "Lake Synevyr", "uk": "Озеро Синевир" },
+          "lat": 48.6167,
+          "lon": 23.6839,
+          "q": "Q1188040"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 6 — The flower from Synevyr.** This is the page with the dried flower. Mykola never flew to Synevyr — no aircraft of his day could land in those mountains — but he walked there, and wrote: \"The sea's eye. Someday I will see it from above.\" Lake Synevyr, the largest mountain lake of the Ukrainian Carpathians, lies at about 990 m among dark spruce.\n\nOksana starts with Palanok, the castle on a volcanic hill above Mukachevo, then climbs into the mountains, circles the lake for her great-grandfather and crosses the main ridge to Kolomyia, the town of the Hutsul easter-egg museum.\n\n*Navigation:* south-east along the lowland to Mukachevo and the castle hill, then north-east up the Rika and Tereblia valleys to the lake. Terrain rises to 1,700 m around the route: cruise at 7,500 ft, cross the ridge only in clear weather, and pass the higher Chornohora peaks well to the south. Descend over the Prut valley to Kolomyia; grass runway.",
+        "uk": "**Сторінка 6 — Квітка із Синевиру.** Це та сама сторінка із засушеною квіткою. До Синевиру Микола так і не долетів — жоден літак того часу не міг сісти в цих горах, — але дійшов туди пішки й записав: «Морське око. Колись побачу його згори». Синевир, найбільше гірське озеро Українських Карпат, лежить на висоті близько 990 м серед темних смерек.\n\nОксана починає з Паланку — замку на вулканічному пагорбі над Мукачевом, — тоді набирає висоту в гори, робить над озером коло за прадіда й перетинає головний хребет до Коломиї, міста музею писанки.\n\n*Навігація:* на південний схід уздовж низовини до Мукачева і замкової гори, потім на північний схід долинами Ріки й Тереблі до озера. Рельєф уздовж маршруту сягає 1700 м: крейсерська висота 7500 футів, хребет перетинайте лише в ясну погоду, вищі вершини Чорногори залиште далеко на півдні. Знижуйтеся над долиною Пруту до Коломиї; ґрунтова смуга."
+      }
+    },
+    {
+      "from": "XUK0003",
+      "to": "XUK001Q",
+      "via": [
+        {
+          "name": { "en": "Khotyn Fortress", "uk": "Хотинська фортеця" },
+          "lat": 48.5219,
+          "lon": 26.4983,
+          "q": "Q141012"
+        },
+        {
+          "name": { "en": "Kamianets-Podilskyi Castle", "uk": "Кам'янець-Подільська фортеця" },
+          "lat": 48.6733,
+          "lon": 26.5625,
+          "q": "Q2375603"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 7 — Stone on the Dniester.** \"Two fortresses, one river,\" says the note. Khotyn Fortress stands on a rock right at the water's edge of the Dniester; in 1621 the Polish–Lithuanian army and the Zaporozhian Cossacks of Hetman Petro Sahaidachnyi held it against the Ottoman army. A few minutes north, Kamianets-Podilskyi's old town sits on an island of rock almost wrapped by the canyon of the Smotrych, joined to the fortress by a single bridge.\n\nOksana follows the Prut past Chernivtsi, crosses to the Dniester at Khotyn and flies up the river to Kamianets.\n\n*Navigation:* east along the Prut valley, keeping Chernivtsi to the south, then north-east to the Dniester. Pass Khotyn Fortress on the right bank, cross the river and follow the Smotrych canyon to the old town. Cruise 2,500 ft, 1,500 ft AGL over the towns. The Kamianets airfield is short and unpaved: plan a careful approach.",
+        "uk": "**Сторінка 7 — Камінь над Дністром.** «Дві фортеці, одна ріка», — сказано в нотатці. Хотинська фортеця стоїть на скелі просто над водою Дністра; 1621 року військо Речі Посполитої разом із запорожцями гетьмана Петра Сагайдачного обороняло її від османської армії. За кілька хвилин на північ — старе місто Кам'янця-Подільського на скелястому острові, майже оповитому каньйоном Смотрича, з'єднаному з фортецею єдиним мостом.\n\nОксана йде долиною Пруту повз Чернівці, перетинає вододіл до Дністра біля Хотина і летить угору річкою до Кам'янця.\n\n*Навігація:* на схід долиною Пруту, лишаючи Чернівці на півдні, далі на північний схід до Дністра. Хотинську фортецю проходьте на правому березі, перетніть річку і йдіть каньйоном Смотрича до старого міста. Крейсерська висота 2500 футів, над містами не нижче 1500 футів над землею. Аеродром Кам'янця короткий і ґрунтовий — плануйте заходження уважно."
+      }
+    },
+    {
+      "from": "XUK001Q",
+      "to": "UKWW",
+      "via": [
+        {
+          "name": { "en": "Medzhybizh Fortress", "uk": "Меджибізький замок" },
+          "lat": 49.4365,
+          "lon": 27.4121,
+          "q": "Q2387627"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 8 — Where two rivers meet.** Mykola's sketch here is just a triangle between two wavy lines: Medzhybizh, whose fortress stands at the confluence of the Southern Bug and the Buzhok. The stone castle we see today goes back to the 16th century, and the little town is also known as the home of Baal Shem Tov, the founder of Hasidism, who lived there in the 18th century.\n\nOksana leaves the canyons of Podillia behind, flies north over the wide fields to the fortress, and then follows the Southern Bug downstream to Vinnytsia.\n\n*Navigation:* north-east across open farmland to Medzhybizh; the fortress is easy to spot on the point between the rivers. Then pick up the Southern Bug and follow it east to Vinnytsia. Cruise 2,500 ft. Vinnytsia's airport lies north-west of the city with a long paved runway.",
+        "uk": "**Сторінка 8 — Там, де сходяться ріки.** Ескіз Миколи тут — просто трикутник між двома хвилястими лініями: Меджибіж, чия фортеця стоїть при злитті Південного Бугу та Бужка. Нинішній кам'яний замок походить із XVI століття, а саме містечко відоме ще й тим, що у XVIII столітті тут жив Баал Шем Тов, засновник хасидизму.\n\nОксана лишає позаду каньйони Поділля, летить на північ над широкими полями до фортеці, а далі вниз Південним Бугом до Вінниці.\n\n*Навігація:* на північний схід над відкритими полями до Меджибожа; фортецю легко помітити на мисі між річками. Далі знайдіть Південний Буг і йдіть уздовж нього на схід до Вінниці. Крейсерська висота 2500 футів. Аеропорт Вінниці — на північному заході від міста, довга бетонна смуга."
+      }
+    },
+    {
+      "from": "UKWW",
+      "to": "XUK0011",
+      "via": [
+        {
+          "name": { "en": "Sofiyivka Park, Uman", "uk": "Парк «Софіївка», Умань" },
+          "lat": 48.7627,
+          "lon": 30.2234
+        }
+      ],
+      "briefing": {
+        "en": "**Page 9 — A garden for Sofia.** The shortest note in the book: \"Uman. Sofiyivka. Worth the detour.\" The landscape park was laid out from 1796 by Count Stanisław Szczęsny Potocki as a gift to his wife Sofia, with grottoes, waterfalls, ponds and an underground river — from the air a green island of lakes and paths on the edge of the town.\n\nOksana flies south-east over the Podillia upland, past the villages strung along the valleys, and lands on the long runway west of Uman.\n\n*Navigation:* south-east over rolling farmland; keep the Vinnytsia–Uman road (M12/M05 corridor) in sight. Pass Sofiyivka on the northern edge of Uman at 1,500 ft AGL, then join the circuit for the airfield west of the town. Cruise 2,500 ft.",
+        "uk": "**Сторінка 9 — Сад для Софії.** Найкоротший запис у книзі: «Умань. Софіївка. Варто гаку». Ландшафтний парк заклав із 1796 року граф Станіслав Щенсний Потоцький у дарунок дружині Софії: гроти, водоспади, ставки й підземна річка. З повітря це зелений острів озер і стежок на околиці міста.\n\nОксана летить на південний схід над Подільською височиною, повз села, нанизані вздовж долин, і сідає на довгу смугу на захід від Умані.\n\n*Навігація:* на південний схід над хвилястими полями; тримайте в полі зору дорогу Вінниця — Умань. «Софіївку» на північній околиці Умані проходьте на 1500 футах над землею, тоді входьте в коло аеродрому на захід від міста. Крейсерська висота 2500 футів."
+      }
+    },
+    {
+      "from": "XUK0011",
+      "to": "UKKE",
+      "via": [
+        {
+          "name": { "en": "Taras Hill, Kaniv", "uk": "Чернеча (Тарасова) гора, Канів" },
+          "lat": 49.7331,
+          "lon": 31.5147,
+          "q": "Q13365510"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 10 — The poet's hill.** Mykola underlined this entry twice: \"Kaniv. Taras Hill. Took off my cap.\" Taras Shevchenko, Ukraine's national poet, was reburied here on Chernecha Hill above the Dnipro in 1861, as he had asked in his *Testament*: to lie on a high grave from which the wide fields and the Dnipro's steep banks can be seen.\n\nOksana flies north-east across the Cherkasy fields to the great river, salutes the hill with a slow turn over the water, and follows the Dnipro downstream to Cherkasy.\n\n*Navigation:* north-east over farmland and the Ros river valley to Kaniv. The hill with its memorial stands on the right bank just south of the town; pass it over the river at 1,500 ft AGL. Then follow the right bank of the Kaniv–Kremenchuk waters south-east to Cherkasy. Cruise 2,500 ft.",
+        "uk": "**Сторінка 10 — Гора поета.** Цей запис Микола підкреслив двічі: «Канів. Тарасова гора. Зняв кашкета». Тараса Шевченка перепоховали тут, на Чернечій горі над Дніпром, 1861 року — як він і просив у «Заповіті»: на могилі, з якої видно лани широкополі й кручі Дніпра.\n\nОксана летить на північний схід через черкаські поля до великої ріки, вітає гору повільним віражем над водою і йде вниз Дніпром до Черкас.\n\n*Навігація:* на північний схід над полями й долиною Росі до Канева. Гора з меморіалом — на правому березі трохи південніше міста; проходьте її над річкою на 1500 футах над землею. Далі вздовж правого берега на південний схід до Черкас. Крейсерська висота 2500 футів."
+      }
+    },
+    {
+      "from": "UKKE",
+      "to": "UKHP",
+      "via": [
+        {
+          "name": { "en": "Kremenchuk Reservoir", "uk": "Кременчуцьке водосховище" },
+          "lat": 49.2667,
+          "lon": 32.6333,
+          "q": "Q1431500"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 11 — The sea that was not there.** When Mykola crossed this stretch in the 1920s, the Dnipro was a river of islands and sandbanks. The Kremenchuk dam, completed around 1960, turned it into the largest reservoir on the river — locals simply call it the Kremenchuk Sea. Oksana pencils a note in the margin of the old logbook: \"Water, all the way to the horizon.\"\n\nShe crosses the reservoir east of Cherkasy and flies on over the Poltava plain to the city where, in 1709, the armies of Peter I and Charles XII met in the Battle of Poltava.\n\n*Navigation:* east-south-east from Cherkasy across the open water — keep enough height to glide to either shore, at least 3,000 ft. Beyond the eastern bank continue over flat farmland and the Vorskla valley to Poltava. The airport lies west of the city.",
+        "uk": "**Сторінка 11 — Море, якого не було.** Коли Микола долав цю ділянку в 1920-х, Дніпро був рікою островів і пісків. Кременчуцька гребля, добудована близько 1960 року, перетворила його на найбільше водосховище на річці — місцеві кажуть просто «Кременчуцьке море». Оксана дописує на полях старого бортжурналу: «Вода — до самого обрію».\n\nВона перетинає водосховище на схід від Черкас і летить далі Полтавською рівниною до міста, біля якого 1709 року зійшлися армії Петра I і Карла XII у Полтавській битві.\n\n*Навігація:* зі сходу-південного сходу від Черкас над відкритою водою — тримайте висоту, з якої можна спланувати до будь-якого берега, щонайменше 3000 футів. За східним берегом далі над рівнинними полями й долиною Ворскли до Полтави. Аеропорт — на захід від міста."
+      }
+    },
+    {
+      "from": "UKHP",
+      "to": "XUK000E",
+      "via": [{ "airport": "XUK000N", "action": "low-pass", "lat": 49.62694, "lon": 34.48639 }],
+      "briefing": {
+        "en": "**Page 12 — Operation Frantic.** Mykola's book stops in the 1920s, but this page holds a newspaper clipping he added much later. In June 1944, in Operation Frantic, American B-17 bombers flying from Italy landed on Soviet airfields at Poltava, Myrhorod and Pyriatyn — the first \"shuttle bombing\" missions across Europe. On the night of 21–22 June a German raid on Poltava destroyed dozens of the parked bombers.\n\nOksana flies a low pass over the old Poltava air base where the B-17s once stood, then heads north-west to Myrhorod, the second Frantic field — and the town Mykola Gogol made famous with his stories.\n\n*Navigation:* from Poltava airport the air base is only a few miles to the east; fly a low pass along its runway, then turn north-west over the Psel valley to Myrhorod. Cruise 2,000 ft. Myrhorod's long runway lies east of the town.",
+        "uk": "**Сторінка 12 — Операція «Френтік».** Бортжурнал Миколи закінчується 1920-ми, але на цій сторінці — газетна вирізка, яку він вклеїв значно пізніше. У червні 1944 року в межах операції «Френтік» американські бомбардувальники B-17, вилетівши з Італії, сіли на радянських аеродромах у Полтаві, Миргороді й Пирятині — це були перші «човникові» бомбардування через усю Європу. У ніч на 22 червня німецький наліт на Полтаву знищив десятки бомбардувальників на стоянках.\n\nОксана проходить на малій висоті над старою полтавською авіабазою, де колись стояли B-17, а тоді бере на північний захід до Миргорода — другого аеродрому «Френтіка» і міста, яке прославив своїми повістями Микола Гоголь.\n\n*Навігація:* від аеропорту Полтави до авіабази лише кілька миль на схід; пройдіть уздовж її смуги на малій висоті, потім поверніть на північний захід над долиною Псла до Миргорода. Крейсерська висота 2000 футів. Довга смуга Миргорода — на схід від міста."
+      }
+    },
+    {
+      "from": "XUK000E",
+      "to": "XUK000V",
+      "via": [
+        {
+          "name": { "en": "Pereiaslav on the Dnipro", "uk": "Переяслав над Дніпром" },
+          "lat": 50.07,
+          "lon": 31.46
+        }
+      ],
+      "briefing": {
+        "en": "**Page 13 — Villages in a museum.** The second-to-last page of the route is full of small drawings of thatched houses and windmills. Today they would fit perfectly in Pereiaslav, one of the oldest towns of Kyivan Rus', which keeps a huge open-air museum of folk architecture — old churches, cottages and windmills gathered from villages all over the Dnipro region.\n\nOksana flies west across the Poltava fields, reaches the Dnipro again at Pereiaslav and crosses the river to the small airfield at Hoholiv, east of Kyiv. The book is almost home.\n\n*Navigation:* west-north-west over farmland and the Sula and Supii valleys to Pereiaslav, on the left bank near the Kaniv reservoir. Then north-west to Hoholiv, keeping clear of Boryspil airport's controlled airspace to the north — stay low and talk to the controller if needed. Cruise 2,000 ft. Hoholiv has a short paved runway.",
+        "uk": "**Сторінка 13 — Села в музеї.** Передостання сторінка маршруту рясніє маленькими малюнками солом'яних хат і вітряків. Сьогодні вони ідеально пасували б до Переяслава — одного з найдавніших міст Київської Русі, де діє величезний музей народної архітектури просто неба: старі церкви, хати й вітряки, зібрані із сіл усієї Наддніпрянщини.\n\nОксана летить на захід над полтавськими полями, знову виходить до Дніпра біля Переяслава і прямує до невеликого аеродрому Гоголів на схід від Києва. Книга майже вдома.\n\n*Навігація:* на захід-північний захід над полями й долинами Сули та Супою до Переяслава на лівому березі біля Канівського водосховища. Далі на північний захід до Гоголева, тримаючись осторонь контрольованого простору Борисполя на півночі — летіть низько й за потреби виходьте на зв'язок із диспетчером. Крейсерська висота 2000 футів. У Гоголеві коротка смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "XUK000V",
+      "to": "XUK0012",
+      "via": [
+        {
+          "name": { "en": "Vydubychi Monastery", "uk": "Видубицький монастир" },
+          "lat": 50.4167,
+          "lon": 30.5681,
+          "q": "Q680752"
+        },
+        {
+          "name": { "en": "Golden Gate, Kyiv", "uk": "Золоті ворота, Київ" },
+          "lat": 50.4483,
+          "lon": 30.5131,
+          "q": "Q1427503"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 14 — Home.** The last line of Mykola's route reads simply: \"And back over the Golden Gate.\" The Golden Gate was the main entrance to Kyiv in the time of Yaroslav the Wise, built in the 11th century; the Vydubychi Monastery has stood on the steep right bank of the Dnipro since the same century.\n\nOksana crosses the river at the monastery, flies over the old city to the Gate and lands at Chaika, where the journey began. She closes the logbook and writes one more line under her great-grandfather's: *Flown, 2026. O. Koval, pilot.*\n\n*Navigation:* this short leg crosses the city of Kyiv inside controlled airspace — ask for a VFR transit and expect to be held to a height and route. Fly west to the Dnipro, cross it near the monastery south of the bridges, pass the Golden Gate in the old town and continue west to Chaika. 1,500 ft AGL minimum over the city.",
+        "uk": "**Сторінка 14 — Додому.** Останній рядок Миколиного маршруту звучить просто: «І назад над Золотими воротами». Золоті ворота були головним в'їздом до Києва за Ярослава Мудрого, їх звели в XI столітті; Видубицький монастир стоїть на крутому правому березі Дніпра з того ж століття.\n\nОксана перетинає ріку біля монастиря, пролітає над старим містом до Воріт і сідає на Чайці, звідки все почалося. Вона закриває бортжурнал і дописує під прадідовим ще один рядок: *Пролетіла, 2026. О. Коваль, пілот.*\n\n*Навігація:* цей короткий етап перетинає Київ у контрольованому просторі — запитайте VFR-транзит і будьте готові до заданої висоти й маршруту. Курс на захід до Дніпра, перетніть його біля монастиря на південь від мостів, пройдіть Золоті ворота в старому місті й далі на захід до Чайки. Над містом не нижче 1500 футів над землею."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ukrvozdukhput",
+    "https://en.wikipedia.org/wiki/Operation_Frantic",
+    "https://en.wikipedia.org/wiki/Ostroh_Academy",
+    "https://en.wikipedia.org/wiki/Battle_of_Khotyn_(1621)",
+    "https://en.wikipedia.org/wiki/Sofiyivka_Park"
+  ]
+}

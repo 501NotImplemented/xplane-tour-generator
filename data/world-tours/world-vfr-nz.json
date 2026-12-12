@@ -1,0 +1,391 @@
+{
+  "id": "world-vfr-nz",
+  "countries": ["NZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "New Zealand: The Location Scout",
+    "uk": "Нова Зеландія: Шукачка локацій"
+  },
+  "summary": {
+    "en": "A film location scout gets one month and one small aircraft to find twelve impossible landscapes for a new film. Sixteen legs from the Bay of Islands to Otago: kauri forests, volcanoes, geysers, glaciers, fiords and a castle on a peninsula.",
+    "uk": "Шукачка локацій для кіно отримує місяць часу й маленький літак, щоб знайти дванадцять неможливих краєвидів для нового фільму. Шістнадцять етапів від Затоки Островів до Отаго: каурієві ліси, вулкани, гейзери, льодовики, фіорди й замок на півострові."
+  },
+  "story": {
+    "en": "Mere Tawhiri has found landscapes for directors from three continents, but the brief that arrives at her Kerikeri office this spring is the strangest yet. The film, a quiet story about a girl who walks the length of an imaginary country, needs twelve places: \"a forest older than memory, an island of messengers, a valley that steams, three mountains that argue, a strait between two worlds, ice that reaches the rainforest, a sea inside the mountains, and a castle at the end of the road.\" The producers want photographs from the air of every one of them within a month.\n\nRoads would take too long, so Mere rents a high-wing four-seater from the aero club and talks her old flying instructor, Tom Bracewell, into coming along as safety pilot and camera operator. Tom has flown in New Zealand for forty years and has opinions about everything, especially the weather. \"Nothing in this country is far,\" he says, \"but everything is in the way.\"\n\nTheir route runs the length of the country: from the Bay of Islands down through Northland's kauri forest and out to Great Barrier Island, across the Coromandel to the geothermal heart of the North Island, past the volcanoes of Tongariro and down the Whanganui to the Kapiti Coast. They cross Cook Strait to Marlborough, follow the Kaikoura coast to Canterbury, climb into the Mackenzie Basin under Aoraki, weave through the Southern Alps to Milford Sound, and finish in Otago, where a Victorian castle stands above Dunedin's harbour.\n\nEach leg is one location on the list. Read Mere's notes in the briefings, watch the weather as Tom does, and take the pictures the film needs. In New Zealand the mountains make their own clouds: be ready to wait a day, or to turn back.",
+    "uk": "Мере Тавгірі шукала краєвиди для режисерів із трьох континентів, але завдання, яке цієї весни надходить до її офісу в Керікері, найдивніше з усіх. Фільм — тиха історія про дівчинку, що пішки проходить уявну країну з краю в край, — потребує дванадцяти місць: «ліс, старший за пам'ять, острів вісників, долина, що парує, три гори, які сперечаються, протока між двома світами, лід, що сягає дощового лісу, море всередині гір і замок у кінці дороги». Продюсери хочуть аерознімки кожного з них за місяць.\n\nДорогами це забрало б забагато часу, тож Мере орендує в аероклубі чотиримісний високоплан і вмовляє свого колишнього льотного інструктора Тома Брейсвелла полетіти з нею як пілот-страхувальник і оператор. Том літає в Новій Зеландії сорок років і має власну думку про все, а надто про погоду. «Ніщо в цій країні не далеко, — каже він, — але все стоїть на дорозі».\n\nЇхній маршрут пролягає вздовж усієї країни: від Затоки Островів через каурієві ліси Нортленду до острова Грейт-Барр'єр, через Коромандел до геотермального серця Північного острова, повз вулкани Тонгаріро й униз Вангануї до узбережжя Капіті. Далі через протоку Кука до Марлборо, уздовж узбережжя Кайкоури до Кентербері, угору в улоговину Маккензі під Аоракі, крізь Південні Альпи до Мілфорд-Саунду — і фінал в Отаго, де над гаванню Данідіна стоїть вікторіанський замок.\n\nКожен етап — одна локація зі списку. Читайте нотатки Мере в брифінгах, стежте за погодою, як Том, і зробіть знімки, яких потребує фільм. У Новій Зеландії гори самі творять собі хмари: будьте готові перечекати день або повернути назад."
+  },
+  "legs": [
+    {
+      "from": "NZKK",
+      "to": "NZDA",
+      "via": [
+        {
+          "name": {
+            "en": "Tāne Mahuta, Waipoua Forest",
+            "uk": "Тане Магута, ліс Вайпоуа"
+          },
+          "lat": -35.6012,
+          "lon": 173.5277
+        }
+      ],
+      "briefing": {
+        "en": "**Location 1 — A forest older than memory.** Mere's list begins at home. Kerikeri is where the Stone Store, built in the 1830s, still stands as the oldest stone building in New Zealand, and Tom insists on a photograph of it before they leave. But the first real location lies south-west, in the Waipoua Forest. There stands Tāne Mahuta, \"lord of the forest\", the largest living kauri tree, named after the Māori god of forests and birds. From the air it is only one dark crown among many, but the canopy around it is the kind of green that no studio can paint. Mere marks it: *opening shot, dawn*.\n\n*Navigation:* depart Kerikeri to the south-west over the Kaikohe hills, then follow State Highway 12 through the Waipoua Forest; Tāne Mahuta stands close beside the road. Continue south along the coast and the Northern Wairoa River to Dargaville. Cruise 2,500 ft, at least 1,500 ft above the forest. Dargaville has a grass runway beside the river; check for wet ground after rain.",
+        "uk": "**Локація 1 — Ліс, старший за пам'ять.** Список Мере починається вдома. У Керікері досі стоїть Кам'яна крамниця, збудована в 1830-х, — найстаріша кам'яна будівля Нової Зеландії, і Том наполягає сфотографувати її перед вильотом. Але перша справжня локація лежить на південному заході, у лісі Вайпоуа. Там росте Тане Магута, «володар лісу», найбільше живе дерево каурі, назване на честь маорійського бога лісів і птахів. Згори це лише одна темна крона серед багатьох, але зелень довкола неї такого відтінку, якого не намалює жодна студія. Мере позначає: *перший кадр, світанок*.\n\n*Навігація:* вилітайте з Керікері на південний захід над пагорбами Кайкоге, далі тримайтеся шосе 12 через ліс Вайпоуа — Тане Магута стоїть біля самої дороги. Потім на південь уздовж узбережжя й річки Північна Вайроа до Даргавілла. Крейсерська висота 2500 футів, щонайменше 1500 футів над лісом. У Даргавіллі трав'яна смуга біля річки; після дощу зважайте на мокрий ґрунт."
+      }
+    },
+    {
+      "from": "NZDA",
+      "to": "NZGB",
+      "via": [
+        {
+          "airport": "NZSL",
+          "action": "low-pass",
+          "lat": -36.325,
+          "lon": 174.5556
+        },
+        {
+          "name": {
+            "en": "Great Barrier Island",
+            "uk": "Острів Грейт-Барр'єр"
+          },
+          "lat": -36.1796,
+          "lon": 175.4197,
+          "q": "Q1363130"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 2 — The island of messengers.** The script has a scene in which letters arrive by bird. Mere knows exactly where that belongs. In the late 1890s, before any telephone cable reached it, Great Barrier Island sent its news to Auckland by homing pigeon, and the \"pigeon-gram\" service even printed its own stamps. Tom grumbles that a pigeon would beat them in this headwind, but the island rises out of the Hauraki Gulf like a ridge of dark green, all bays and cliffs, and the camera never stops.\n\n*Navigation:* fly south-east across the Kaipara Harbour to Springhill for a low pass, then cross the coast north of Auckland and head out over the Hauraki Gulf, about 40 NM of open water to Great Barrier Island. Cruise 3,500 ft for gliding distance to land; carry life jackets. Keep clear of the Auckland control zone to the south. Claris airfield lies on the island's east side, inland from the beach; expect crosswinds off the hills.",
+        "uk": "**Локація 2 — Острів вісників.** У сценарії є сцена, де листи приносять птахи. Мере точно знає, де її знімати. Наприкінці 1890-х, ще до того, як туди дотягли телефонний кабель, острів Грейт-Барр'єр пересилав новини до Окленда поштовими голубами, а служба «голубограм» навіть друкувала власні марки. Том бурчить, що за такого зустрічного вітру голуб їх обжене, але острів підіймається з затоки Гаураки темно-зеленим хребтом, увесь у бухтах і скелях, і камера не зупиняється.\n\n*Навігація:* летіть на південний схід через гавань Кайпара до Спрінгхілла й пройдіть над ним на малій висоті, тоді перетніть узбережжя на північ від Окленда й беріть над затокою Гаураки — близько 40 морських миль відкритої води до Грейт-Барр'єра. Крейсерська висота 3500 футів, щоб мати запас планування до суходолу; візьміть рятувальні жилети. Тримайтеся осторонь контрольованої зони Окленда на півдні. Аеродром Кларіс — на східному боці острова, трохи вглиб від пляжу; чекайте бокового вітру з пагорбів."
+      }
+    },
+    {
+      "from": "NZGB",
+      "to": "NZWT",
+      "via": [
+        {
+          "airport": "NZCX",
+          "action": "low-pass",
+          "lat": -36.7917,
+          "lon": 175.5086
+        }
+      ],
+      "briefing": {
+        "en": "**Location 3 — The bay of the planet.** The girl in the film learns to read the sky, and Mere wants a bay where that could happen. Mercury Bay is the obvious choice: in November 1769 James Cook anchored here and observed the transit of the planet Mercury across the Sun, and the bay still carries the name. On the way they pass Coromandel town, where the first gold in New Zealand was found in 1852. Tom tells the story of the gold rush; Mere photographs the forested spine of the peninsula falling into turquoise coves.\n\n*Navigation:* cross the Colville Channel southward from Great Barrier to the tip of the Coromandel Peninsula, follow the west coast down to Coromandel for a low pass over its grass strip, then cross the ranges eastward to Mercury Bay. Cruise 3,000 ft; the Coromandel Range reaches about 2,900 ft, so cross it with margin and watch for cloud on the ridges. Whitianga's grass runway lies just west of the town.",
+        "uk": "**Локація 3 — Затока планети.** Дівчинка у фільмі вчиться читати небо, і Мере потрібна затока, де це могло б статися. Очевидний вибір — затока Меркурія: у листопаді 1769 року Джеймс Кук став тут на якір і спостерігав проходження планети Меркурій по диску Сонця, і затока досі носить цю назву. Дорогою вони минають містечко Коромандел, де 1852 року знайшли перше золото Нової Зеландії. Том розповідає про золоту лихоманку, а Мере знімає вкритий лісом хребет півострова, що спадає в бірюзові бухти.\n\n*Навігація:* перетніть протоку Колвілл на південь від Грейт-Барр'єра до краю півострова Коромандел, уздовж західного узбережжя дійдіть до Коромандела й пройдіть низько над його трав'яною смугою, потім перетніть хребет на схід до затоки Меркурія. Крейсерська висота 3000 футів; хребет Коромандел сягає близько 2900 футів, тож перетинайте його із запасом і зважайте на хмари на гребенях. Трав'яна смуга Вітіанги — одразу на захід від міста."
+      }
+    },
+    {
+      "from": "NZWT",
+      "to": "NZRO",
+      "via": [
+        {
+          "airport": "NZTG",
+          "action": "low-pass",
+          "lat": -37.6719,
+          "lon": 176.1961
+        },
+        {
+          "name": {
+            "en": "Mokoia Island",
+            "uk": "Острів Мокоя"
+          },
+          "lat": -38.08,
+          "lon": 176.287,
+          "q": "Q1074225"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 4 — The lake with an island at its heart.** Mere's notes for this scene read only \"a love story told across water\". She finds it at Rotorua. Mokoia Island in the middle of the lake is the setting of one of the best-known Māori love stories: Hinemoa, a young woman of high rank, swam across the lake at night to reach Tūtānekai, who played his flute on the island. Tom, who pretends not to be sentimental, flies the circuit around the island twice so that she gets the light right.\n\n*Navigation:* follow the coast south-east past Waihi Beach to Tauranga and fly a low pass along the runway with ATC clearance (Tauranga is controlled), then climb south over the Kaimai foothills to Lake Rotorua. Mokoia Island sits in the middle of the lake. Cruise 3,500 ft. Rotorua airport lies on the lake's eastern shore; expect the smell of sulphur and some thermal turbulence on warm days.",
+        "uk": "**Локація 4 — Озеро з островом у серці.** У нотатках Мере до цієї сцени лише одне: «історія кохання через воду». Вона знаходить її в Роторуа. Острів Мокоя посеред озера — місце однієї з найвідоміших маорійських легенд про кохання: Гінемоа, дівчина знатного роду, вночі перепливла озеро до Тутанекаї, який грав на флейті на острові. Том, що вдає з себе людину без сентиментів, двічі облітає острів, аби Мере впіймала правильне світло.\n\n*Навігація:* ідіть уздовж узбережжя на південний схід повз Вайгі-Біч до Тауранги й пройдіть низько над смугою з дозволу диспетчера (Тауранга — контрольований аеродром), тоді набирайте висоту на південь над передгір'ями Каймаї до озера Роторуа. Острів Мокоя — посередині озера. Крейсерська висота 3500 футів. Аеропорт Роторуа — на східному березі озера; чекайте запаху сірки й термічної бовтанки в теплі дні."
+      }
+    },
+    {
+      "from": "NZRO",
+      "to": "NZAP",
+      "via": [
+        {
+          "name": {
+            "en": "Mount Tarawera",
+            "uk": "Гора Таравера"
+          },
+          "lat": -38.2269,
+          "lon": 176.5067,
+          "q": "Q1192560"
+        },
+        {
+          "name": {
+            "en": "Champagne Pool, Wai-O-Tapu",
+            "uk": "Шампанський басейн, Ваї-о-Тапу"
+          },
+          "lat": -38.3591,
+          "lon": 176.3691,
+          "q": "Q1061092"
+        },
+        {
+          "name": {
+            "en": "Huka Falls",
+            "uk": "Водоспад Гука"
+          },
+          "lat": -38.6509,
+          "lon": 176.09,
+          "q": "Q38477"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 5 — The valley that steams.** On 10 June 1886 Mount Tarawera split open along its length in a night-time eruption that buried villages and destroyed the Pink and White Terraces, the silica staircases that visitors had come from Europe to see. The scar along the mountain is still visible today. Mere wants the film's most dramatic landscape here, and the land obliges: south of Tarawera the ground steams, and the Champagne Pool at Wai-O-Tapu glows orange and green. The leg ends where the Waikato River leaves Lake Taupō through the narrow rapids of the Huka Falls.\n\n*Navigation:* fly south-east from Rotorua and pass Mount Tarawera on your left, keeping the summit and its rift at a respectful distance, then turn south-west to Wai-O-Tapu and follow State Highway 5 to Taupō, crossing the Huka Falls just north of the town. Cruise 4,000 ft. Taupō airport lies south of the town near the lake shore.",
+        "uk": "**Локація 5 — Долина, що парує.** 10 червня 1886 року гора Таравера тріснула вздовж усієї довжини в нічному виверженні, що поховало села й знищило Рожеві й Білі тераси — кременисті сходи, подивитися на які приїжджали з Європи. Шрам уздовж гори видно й сьогодні. Мере хоче зняти тут найдраматичніший краєвид фільму, і земля не підводить: на південь від Таравери ґрунт парує, а Шампанський басейн у Ваї-о-Тапу світиться помаранчевим і зеленим. Етап закінчується там, де річка Вайкато витікає з озера Таупо вузькими порогами водоспаду Гука.\n\n*Навігація:* летіть із Роторуа на південний схід і залиште гору Таравера ліворуч, тримаючись шанобливої відстані від вершини та її розлому, потім поверніть на південний захід до Ваї-о-Тапу й тримайтеся шосе 5 до Таупо, перетнувши водоспад Гука на північ від міста. Крейсерська висота 4000 футів. Аеропорт Таупо — на південь від міста біля берега озера."
+      }
+    },
+    {
+      "from": "NZAP",
+      "to": "NZWU",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Rotoaira",
+            "uk": "Озеро Ротоаїра"
+          },
+          "lat": -39.0545,
+          "lon": 175.7143,
+          "q": "Q3890192"
+        },
+        {
+          "name": {
+            "en": "Whanganui National Park",
+            "uk": "Національний парк Вангануї"
+          },
+          "lat": -39.5833,
+          "lon": 175.0833,
+          "q": "Q141735"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 6 — Three mountains that argue.** In Māori tradition the mountains of the central plateau were warriors who quarrelled over the beautiful Pīhanga, and the loser, Taranaki, fled west. Mere wants all three remaining volcanoes in one frame: Tongariro, the perfect cone of Ngāuruhoe and snow-capped Ruapehu. In 1887 the paramount chief of Ngāti Tūwharetoa, Te Heuheu Tūkino IV, gave the sacred peaks to the nation so that they would be protected for ever, and Tongariro became New Zealand's first national park. Beyond the volcanoes the film needs a river, and the Whanganui winds through deep green gorges all the way to the sea.\n\n*Navigation:* fly south-west along Lake Taupō to Lake Rotoaira and keep the volcanoes on your left; do not overfly the summits, which reach 9,177 ft at Ruapehu and make their own turbulence. Then turn south-west over the Whanganui National Park and follow the river down to the coast. Cruise 5,500 ft over the plateau, descending along the river. Whanganui airport lies by the river mouth.",
+        "uk": "**Локація 6 — Три гори, які сперечаються.** За маорійським переказом гори центрального плато були воїнами, що змагалися за прекрасну Пігангу, а переможений Таранакі втік на захід. Мере хоче всі три вулкани, що лишилися, в одному кадрі: Тонгаріро, ідеальний конус Нгаурухое та засніжений Руапеху. 1887 року верховний вождь Нґаті Тувгаретоа Те Геугеу Тукіно IV подарував священні вершини народові, щоб їх берегли повік, і Тонгаріро став першим національним парком Нової Зеландії. За вулканами фільм потребує ріки, і Вангануї в'ється глибокими зеленими ущелинами аж до моря.\n\n*Навігація:* летіть на південний захід уздовж озера Таупо до озера Ротоаїра, тримаючи вулкани ліворуч; не пролітайте над вершинами — Руапеху сягає 9177 футів і сам творить турбулентність. Потім поверніть на південний захід над національним парком Вангануї й ідіть за річкою до узбережжя. Крейсерська висота 5500 футів над плато, зі зниженням уздовж ріки. Аеропорт Вангануї — біля гирла річки."
+      }
+    },
+    {
+      "from": "NZWU",
+      "to": "NZPP",
+      "via": [
+        {
+          "airport": "NZFP",
+          "action": "low-pass",
+          "lat": -40.4567,
+          "lon": 175.2703
+        },
+        {
+          "name": {
+            "en": "Kapiti Island",
+            "uk": "Острів Капіті"
+          },
+          "lat": -40.85,
+          "lon": 174.92
+        }
+      ],
+      "briefing": {
+        "en": "**Location 7 — The island where the birds came back.** The girl's journey needs a refuge, and Kapiti Island fits: a long, steep island off the coast, cleared of introduced predators and now one of the country's oldest bird sanctuaries, where kākā and takahē live as they did before people came. Tom has seen it a hundred times from the coast road and never from the air. On the way south they wave to the little Pine Park strip in the Manawatū, a quiet farm airfield among the paddocks.\n\n*Navigation:* fly south-east along the coast and across the Manawatū plains to Pine Park for a low pass over its grass strip (announce on the local frequency), then follow the Kapiti Coast south between the Tararua Range and the sea. Kapiti Island lies about 3 NM offshore. Cruise 2,500 ft below the Wellington and Ohakea controlled airspace; check your chart for the steps. Paraparaumu has a paved runway near the beach; sea breezes are common.",
+        "uk": "**Локація 7 — Острів, куди повернулися птахи.** Мандрівці у фільмі потрібен прихисток, і острів Капіті пасує: довгий крутий острів біля узбережжя, очищений від завезених хижаків, тепер один із найстаріших пташиних заповідників країни, де кака й такаге живуть так, як жили до приходу людей. Том сто разів бачив його з прибережної дороги й жодного разу — з повітря. Дорогою на південь вони махають крилами маленькій трав'яній смузі Пайн-Парк у Манавату, тихому фермерському аеродрому серед пасовищ.\n\n*Навігація:* летіть на південний схід уздовж узбережжя й через рівнини Манавату до Пайн-Парку й пройдіть низько над його трав'яною смугою (доповідайте на місцевій частоті), потім ідіть уздовж узбережжя Капіті на південь між хребтом Тараруа й морем. Острів Капіті лежить приблизно за 3 милі від берега. Крейсерська висота 2500 футів, під контрольованим простором Веллінгтона й Огакеа; звірте сходинки за картою. У Параперауму асфальтована смуга біля пляжу; часті морські бризи."
+      }
+    },
+    {
+      "from": "NZPP",
+      "to": "NZOM",
+      "via": [
+        {
+          "name": {
+            "en": "Arapaoa Island",
+            "uk": "Острів Арапаоа"
+          },
+          "lat": -41.1833,
+          "lon": 174.3167,
+          "q": "Q626154"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 8 — The strait between two worlds.** Cook Strait separates the North and South Islands, and in the film it is the border the girl must cross. Mere wants it rough, and Tom wants it calm; the strait usually decides for both of them. On the far side the Marlborough Sounds unfold, drowned valleys full of green arms of sea. Arapaoa Island guards the entrance to Queen Charlotte Sound, and Mere photographs the ferries threading their way between the headlands. The leg ends at Omaka, home of an aviation heritage centre with a remarkable collection of First World War aircraft, some of which still fly at the airfield's air shows.\n\n*Navigation:* climb to at least 4,500 ft before leaving the coast near Paraparaumu, cross Cook Strait, about 25 NM of open water, to Arapaoa Island, then follow Queen Charlotte Sound and the Wairau valley south to Blenheim. Expect strong winds and turbulence in the strait; turn back if the wind is above your limits. Omaka has a grass runway beside the larger Woodbourne airport; avoid Woodbourne's control zone.",
+        "uk": "**Локація 8 — Протока між двома світами.** Протока Кука розділяє Північний і Південний острови, і у фільмі це кордон, який дівчинка мусить перетнути. Мере хоче, щоб протока була бурхлива, Том — щоб спокійна; зазвичай вона вирішує за обох. На тому боці розгортаються Марлборо-Саундс — затоплені долини, повні зелених морських рукавів. Острів Арапаоа стереже вхід до затоки Квін-Шарлотт, і Мере знімає пороми, що петляють між мисами. Етап закінчується в Омаці, де є центр авіаційної спадщини з чудовою колекцією літаків Першої світової, деякі з яких і досі літають на тутешніх авіашоу.\n\n*Навігація:* наберіть щонайменше 4500 футів, перш ніж покинути берег біля Параперауму, перетніть протоку Кука — близько 25 миль відкритої води — до острова Арапаоа, потім ідіть затокою Квін-Шарлотт і долиною Вайрау на південь до Бленема. У протоці чекайте сильного вітру й турбулентності; повертайте назад, якщо вітер перевищує ваші межі. В Омаці трав'яна смуга поруч із більшим аеропортом Вудборн; оминайте його контрольовану зону."
+      }
+    },
+    {
+      "from": "NZOM",
+      "to": "NZKI",
+      "via": [
+        {
+          "name": {
+            "en": "Cape Campbell Lighthouse",
+            "uk": "Маяк мису Кемпбелл"
+          },
+          "lat": -41.7262,
+          "lon": 174.2753
+        }
+      ],
+      "briefing": {
+        "en": "**Location 9 — Where the mountains meet the whales.** At Kaikoura the Seaward Kaikoura Range rises to more than 2,600 metres within a few kilometres of the sea, and just offshore the seabed drops into a deep canyon where sperm whales feed all year round. For the film it is the place where the girl sees the ocean for the first time, and Mere hopes for a whale's spout in the frame. Tom, scanning the water from the left seat, spots one first and is insufferable about it for the rest of the day.\n\n*Navigation:* fly south-east past Lake Grassmere's salt ponds to the lighthouse at Cape Campbell, then follow the coast south-west along the foot of the Kaikoura Ranges, keeping the mountains on your right. Cruise 2,000–2,500 ft over the shore; the peaks inland generate strong turbulence in north-westerly winds. Kaikoura's short paved runway lies just south of the town by the coast; stay above 1,000 ft over the whale-watching areas.",
+        "uk": "**Локація 9 — Де гори зустрічаються з китами.** У Кайкоурі Приморський хребет Кайкоура здіймається понад 2600 метрів за кілька кілометрів від моря, а неподалік від берега дно обривається в глибокий каньйон, де кашалоти годуються цілий рік. У фільмі тут дівчинка вперше бачить океан, і Мере сподівається впіймати в кадр китовий фонтан. Том, що вдивляється у воду з лівого крісла, помічає його першим і до кінця дня не дає їй про це забути.\n\n*Навігація:* летіть на південний схід повз солеварні озера Грасмір до маяка на мисі Кемпбелл, потім уздовж узбережжя на південний захід попід хребтами Кайкоура, тримаючи гори праворуч. Крейсерська висота 2000–2500 футів над берегом; за північно-західного вітру вершини дають сильну турбулентність. Коротка асфальтована смуга Кайкоури — одразу на південь від міста біля моря; над районами спостереження за китами тримайтеся вище 1000 футів."
+      }
+    },
+    {
+      "from": "NZKI",
+      "to": "NZRT",
+      "via": [
+        {
+          "airport": "XNZCV",
+          "action": "low-pass",
+          "lat": -42.7663,
+          "lon": 172.8933
+        }
+      ],
+      "briefing": {
+        "en": "**Location 10 — The plains of the long walk.** The middle of the film is a long walk across open country, and Canterbury provides it. Leaving the coast, Mere and Tom cross the hills into the Waiau valley and come out over the plains: a patchwork of paddocks, shelter belts of dark pine and wide, braided rivers spreading their grey channels over beds of shingle. Braided rivers are rare in the world, and New Zealand's Canterbury has some of the finest. Mere asks Tom to fly the length of one so she can film it unwinding below like a rope.\n\n*Navigation:* climb over the coastal hills south-west of Kaikoura, then follow the Waiau valley to Culverden for a low pass over its farm strip, and continue south across the plains, crossing the braided Waipara and Ashley rivers, to Rangiora. Cruise 3,500 ft over the hills, 2,500 ft on the plains. Rangiora has grass runways north-west of Christchurch; stay outside the Christchurch control zone.",
+        "uk": "**Локація 10 — Рівнини довгої дороги.** Середина фільму — довга дорога відкритим краєм, і Кентербері дає її. Покинувши узбережжя, Мере й Том перетинають пагорби до долини Вайау й виходять над рівниною: клапті пасовищ, темні лісосмуги сосен і широкі розгалужені ріки, що розкидають сірі рукави по галькових руслах. Такі ріки — рідкість у світі, а в Кентербері — одні з найкращих. Мере просить Тома пролетіти вздовж однієї, щоб зняти, як вона розмотується внизу, мов мотузка.\n\n*Навігація:* наберіть висоту над прибережними пагорбами на південний захід від Кайкоури, далі долиною Вайау до Калвердена й пройдіть низько над його фермерською смугою, потім на південь через рівнину, перетинаючи розгалужені ріки Вайпара й Ешлі, до Ранґіори. Крейсерська висота 3500 футів над пагорбами, 2500 футів над рівниною. У Ранґіорі трав'яні смуги на північний захід від Крайстчерча; тримайтеся поза контрольованою зоною Крайстчерча."
+      }
+    },
+    {
+      "from": "NZRT",
+      "to": "NZTL",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Coleridge",
+            "uk": "Озеро Колридж"
+          },
+          "lat": -43.291,
+          "lon": 171.499,
+          "q": "Q4634"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 11 — A church with a window on the mountains.** Mere has always wanted to film the little Church of the Good Shepherd on the shore of Lake Tekapo, built of local stone in 1935, whose altar window frames the lake and the mountains instead of stained glass. The Mackenzie Basin around it is also one of the darkest places on Earth for stargazing, part of an international dark-sky reserve. The way there leads into the foothills to Lake Coleridge, one of the first hydroelectric schemes in New Zealand, and then over tussock country to the milky-blue glacial lakes.\n\n*Navigation:* fly west across the Canterbury Plains to the foothills and the Rakaia Gorge, then up to Lake Coleridge. Turn south-west over the Rangitata and the Two Thumb Range to Lake Tekapo, crossing the ridges at 7,000–7,500 ft with care and following the valleys if cloud is low. Tekapo's airfield lies at about 2,500 ft elevation west of the village: account for density altitude on warm days.",
+        "uk": "**Локація 11 — Церква з вікном на гори.** Мере давно мріяла зняти маленьку церкву Доброго Пастиря на березі озера Текапо, збудовану з місцевого каменю 1935 року: її вівтарне вікно замість вітража обрамлює озеро й гори. Улоговина Маккензі довкола — ще й одне з найтемніших місць на Землі для спостереження зір, частина міжнародного заповідника темного неба. Дорога туди веде в передгір'я до озера Колридж, де стоїть одна з перших гідроелектростанцій Нової Зеландії, а далі — над степом тусоку до молочно-блакитних льодовикових озер.\n\n*Навігація:* летіть на захід через Кентерберійську рівнину до передгір'їв і ущелини Ракая, далі вгору до озера Колридж. Поверніть на південний захід над Ранґітатою й хребтом Ту-Тамб до озера Текапо; гребені перетинайте на 7000–7500 футах обережно, а за низької хмарності тримайтеся долин. Аеродром Текапо лежить на висоті близько 2500 футів на захід від селища: у спеку враховуйте висоту за густиною."
+      }
+    },
+    {
+      "from": "NZTL",
+      "to": "NZWF",
+      "via": [
+        {
+          "airport": "NZMC",
+          "action": "low-pass",
+          "lat": -43.765,
+          "lon": 170.1333
+        },
+        {
+          "name": {
+            "en": "Lake Hāwea",
+            "uk": "Озеро Гавеа"
+          },
+          "lat": -44.5,
+          "lon": 169.2833,
+          "q": "Q1440634"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 12 — Ice that reaches the sky.** Aoraki / Mount Cook, 3,724 metres, is the highest mountain in New Zealand, and its glaciers were the training ground of Sir Edmund Hillary before Everest. Aviation came here too: in 1955 the pilot Harry Wigley landed a ski-equipped aircraft on the Tasman Glacier, and ski-planes have carried visitors onto the ice ever since. Mere wants the girl's \"roof of the world\" scene here. Tom flies low along the Mount Cook airfield in the Tasman valley, the mountain filling the windscreen, and then they cross the Lindis country to the lakes of Hāwea and Wānaka.\n\n*Navigation:* fly west along Lake Pukaki and up the Tasman valley to the Mount Cook airfield for a low pass, staying in the valley and well below the peaks. Return down the valley, cross the Lindis Pass area at 6,500 ft and descend to Lake Hāwea, then follow its shore south to Wānaka. Mountain flying: watch the wind over the ridges. Wānaka airport lies east of the town at about 1,140 ft.",
+        "uk": "**Локація 12 — Лід, що сягає неба.** Аоракі / гора Кука, 3724 метри, — найвища гора Нової Зеландії, а на її льодовиках тренувався сер Едмунд Гілларі перед Еверестом. Прийшла сюди й авіація: 1955 року пілот Гаррі Віглі посадив літак на лижах на льодовик Тасмана, і відтоді лижні літаки возять відвідувачів просто на лід. Мере хоче зняти тут сцену «дах світу». Том низько проходить уздовж аеродрому Маунт-Кук у долині Тасмана — гора займає все лобове скло, — а потім вони перетинають край Ліндіс до озер Гавеа й Ванака.\n\n*Навігація:* летіть на захід уздовж озера Пукакі й угору долиною Тасмана до аеродрому Маунт-Кук, пройдіть над ним на малій висоті, тримаючись долини й значно нижче вершин. Поверніться долиною, перетніть район перевалу Ліндіс на 6500 футах і знижуйтеся до озера Гавеа, далі вздовж берега на південь до Ванаки. Гірські польоти: стежте за вітром над гребенями. Аеропорт Ванаки — на схід від міста, на висоті близько 1140 футів."
+      }
+    },
+    {
+      "from": "NZWF",
+      "to": "NZMF",
+      "via": [
+        {
+          "name": {
+            "en": "Mount Aspiring National Park",
+            "uk": "Національний парк Маунт-Аспайрінг"
+          },
+          "lat": -44.3828,
+          "lon": 168.7328,
+          "q": "Q1070905"
+        },
+        {
+          "name": {
+            "en": "Humboldt Falls",
+            "uk": "Водоспад Гумбольдта"
+          },
+          "lat": -44.6973,
+          "lon": 168.135,
+          "q": "Q37256"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 13 — A sea inside the mountains.** This is the location Mere has been saving. Milford Sound is a fiord carved by glaciers, its walls rising straight out of the water, with Mitre Peak standing over 1,600 metres above the sea. It rains here on most days of the year, and when it does, hundreds of temporary waterfalls pour down the cliffs. Tom has flown the route over the mountains many times and still treats it with respect: there is only one way in and one way out, and the weather can close both. They pass the glaciers of Mount Aspiring and the long cascade of the Humboldt Falls in the Hollyford valley.\n\n*Navigation:* fly north-west up the Matukituki valley into Mount Aspiring National Park, passing Mount Aspiring (Tititea) on your right, then cross west into the Hollyford valley past the Humboldt Falls and turn over the pass to Milford Sound. Cruise 7,500 ft; fly only in good weather and with an alternate. Milford's runway is short and lies at the head of the fiord; land toward the sea or the mountains as the wind allows.",
+        "uk": "**Локація 13 — Море всередині гір.** Цю локацію Мере берегла наостанок. Мілфорд-Саунд — фіорд, вирізаний льодовиками; його стіни здіймаються просто з води, а пік Мітра стоїть понад 1600 метрів над морем. Тут дощить більшість днів у році, і коли дощить, зі скель спадають сотні тимчасових водоспадів. Том багато разів літав цим маршрутом через гори й досі ставиться до нього з повагою: вхід тут один і вихід один, і погода може закрити обидва. Дорогою вони минають льодовики гори Аспайрінг і довгий каскад водоспаду Гумбольдта в долині Голліфорд.\n\n*Навігація:* летіть на північний захід угору долиною Матукітукі в національний парк Маунт-Аспайрінг, залишаючи гору Аспайрінг (Тітітеа) праворуч, далі на захід у долину Голліфорд повз водоспад Гумбольдта й через перевал до Мілфорд-Саунду. Крейсерська висота 7500 футів; летіть лише за доброї погоди й із запасним аеродромом. Смуга Мілфорда коротка й лежить на вершині фіорду; сідайте в бік моря чи гір, як дозволяє вітер."
+      }
+    },
+    {
+      "from": "NZMF",
+      "to": "NZMO",
+      "via": [
+        {
+          "name": {
+            "en": "Sutherland Falls",
+            "uk": "Водоспад Сатерленд"
+          },
+          "lat": -44.8003,
+          "lon": 167.7303,
+          "q": "Q38408"
+        },
+        {
+          "name": {
+            "en": "Lake Te Anau",
+            "uk": "Озеро Те-Анау"
+          },
+          "lat": -45.2,
+          "lon": 167.8,
+          "q": "Q1140471"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 14 — The waterfall that falls for ever.** Sutherland Falls drops about 580 metres in three steps from Lake Quill and is one of the tallest waterfalls in New Zealand. Walkers on the Milford Track spend days reaching it; Mere and Tom reach it in ten minutes and circle it twice in silence. Then the valleys open southward onto Lake Te Anau, the largest lake in the South Island, its western arms reaching deep into Fiordland. For the film this is the moment of rest after the mountains, and Mere photographs the long, calm water with the ranges reflected in it.\n\n*Navigation:* climb out of Milford Sound to 6,500 ft, turn south over the Arthur valley to the Sutherland Falls, then follow the Clinton valley down to the head of Lake Te Anau and fly south along the lake to Te Anau town and on to Manapouri. Stay in the valleys if cloud covers the peaks. Manapouri airport lies between the two lakes, with a long paved runway.",
+        "uk": "**Локація 14 — Водоспад, що падає вічно.** Водоспад Сатерленд спадає з озера Квілл приблизно на 580 метрів трьома уступами й належить до найвищих у Новій Зеландії. Пішоходи на Мілфордській стежці йдуть до нього кілька днів; Мере й Том долітають за десять хвилин і двічі мовчки облітають його. Потім долини відкриваються на південь, до озера Те-Анау — найбільшого на Південному острові, чиї західні рукави глибоко врізаються у Фіордленд. У фільмі це мить відпочинку після гір, і Мере знімає довгу спокійну воду, в якій віддзеркалюються хребти.\n\n*Навігація:* наберіть над Мілфорд-Саундом 6500 футів, поверніть на південь над долиною Артур до водоспаду Сатерленд, потім долиною Клінтон спустіться до верхів'я озера Те-Анау й летіть уздовж озера на південь до містечка Те-Анау й далі до Манапурі. Якщо хмари закривають вершини, тримайтеся долин. Аеропорт Манапурі — між двома озерами, з довгою асфальтованою смугою."
+      }
+    },
+    {
+      "from": "NZMO",
+      "to": "NZQN",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Wakatipu",
+            "uk": "Озеро Вакатіпу"
+          },
+          "lat": -45.085,
+          "lon": 168.561,
+          "q": "Q127469"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 15 — The lake that breathes.** Lake Wakatipu is shaped like a lightning bolt, and its surface rises and falls by several centimetres every few minutes, a slow seiche that Māori legend explains as the heartbeat of a giant sleeping beneath the water. Queenstown on its shore grew out of the gold rush of 1862 on the Shotover River. Mere wants the lake at sunset, with the jagged line of the Remarkables behind it. Tom wants a proper coffee in Queenstown. Both get what they want.\n\n*Navigation:* fly north-east from Manapouri over the Mararoa valley and the Mavora country to the southern arm of Lake Wakatipu, then follow the lake north-east past Cecil and Walter Peaks to Queenstown. Cruise 5,500 ft. Queenstown is a busy controlled airport surrounded by high terrain, with airline traffic: contact ATC early and follow the published VFR arrival. The runway lies at Frankton, east of the town.",
+        "uk": "**Локація 15 — Озеро, що дихає.** Озеро Вакатіпу має форму блискавки, а його поверхня кожні кілька хвилин підіймається й опускається на кілька сантиметрів — це повільна сейша, яку маорійська легенда пояснює серцебиттям велетня, що спить під водою. Квінстаун на березі виріс із золотої лихоманки 1862 року на річці Шотовер. Мере хоче зняти озеро на заході сонця, із зубчастою лінією хребта Ремаркаблс позаду. Том хоче справжньої кави у Квінстауні. Обоє отримують своє.\n\n*Навігація:* летіть із Манапурі на північний схід над долиною Марароа й краєм Мейвора до південного рукава озера Вакатіпу, далі вздовж озера на північний схід повз піки Сесіл і Волтер до Квінстауна. Крейсерська висота 5500 футів. Квінстаун — жвавий контрольований аеропорт серед високих гір, з рейсовими літаками: виходьте на зв'язок із диспетчером заздалегідь і дотримуйтеся опублікованої схеми прибуття за ПВП. Смуга — у Франктоні, на схід від міста."
+      }
+    },
+    {
+      "from": "NZQN",
+      "to": "NZTI",
+      "via": [
+        {
+          "airport": "NZLX",
+          "action": "low-pass",
+          "lat": -45.2117,
+          "lon": 169.3733
+        },
+        {
+          "name": {
+            "en": "Larnach Castle",
+            "uk": "Замок Ларнак"
+          },
+          "lat": -45.8617,
+          "lon": 170.6272,
+          "q": "Q1759455"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 16 — The castle at the end of the road.** The last line of the brief: \"a castle at the end of the road.\" Mere found it years ago and kept it for this moment. Larnach Castle stands on the ridge of the Otago Peninsula above Dunedin's harbour; the banker and politician William Larnach began building it in 1871, and it is often called the only castle in New Zealand. The way there follows the gold country of Central Otago through the Kawarau Gorge and past Alexandra. At Taieri, Dunedin's old aerodrome, Tom shuts down the engine and says it is the best location list he has ever flown. Mere says the film is not made yet.\n\n*Navigation:* leave Queenstown along the Kawarau Gorge to Cromwell and Alexandra for a low pass, then cross the Rock and Pillar country south-east to the coast, fly out over Dunedin and the harbour to Larnach Castle on the peninsula, and turn back west to Taieri. Cruise 5,500 ft inland, 2,500 ft over the coast. Taieri has grass runways on the plain west of Dunedin; avoid Dunedin airport's zone to the south.",
+        "uk": "**Локація 16 — Замок у кінці дороги.** Останній рядок завдання: «замок у кінці дороги». Мере знайшла його багато років тому й берегла саме для цієї миті. Замок Ларнак стоїть на гребені півострова Отаго над гаванню Данідіна; банкір і політик Вільям Ларнак почав будувати його 1871 року, і його часто називають єдиним замком Нової Зеландії. Дорога туди пролягає золотоносним краєм Центрального Отаго — ущелиною Каварау й повз Александру. У Таієрі, старому аеродромі Данідіна, Том глушить двигун і каже, що це найкращий список локацій, який він будь-коли облітав. Мере відповідає, що фільм ще не знято.\n\n*Навігація:* вилітайте з Квінстауна ущелиною Каварау до Кромвелла й Александри, пройдіть низько над її аеродромом, далі на південний схід через край Рок-енд-Пілар до узбережжя, над Данідіном і гаванню до замку Ларнак на півострові, і поверніть на захід до Таієрі. Крейсерська висота 5500 футів над суходолом, 2500 футів над узбережжям. У Таієрі трав'яні смуги на рівнині на захід від Данідіна; оминайте зону аеропорту Данідіна на півдні."
+      }
+    }
+  ],
+  "sources": []
+}

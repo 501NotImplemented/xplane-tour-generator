@@ -1,0 +1,125 @@
+{
+  "id": "world-vfr-pr",
+  "countries": ["PR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Puerto Rico: Borinquen from Above — A Film Crew's Week",
+    "uk": "Пуерто-Рико: Борінкен згори — тиждень знімальної групи"
+  },
+  "summary": {
+    "en": "A small documentary crew has one week and one aircraft to film Puerto Rico from the air. Seven legs around the island and out to its eastern islands: Spanish forts, a fallen radio telescope, surf beaches, salt flats, the rainforest of El Yunque and the bays that glow at night.",
+    "uk": "Невелика документальна група має тиждень і один літак, щоб зняти Пуерто-Рико з повітря. Сім етапів навколо острова й до його східних островів: іспанські форти, зруйнований радіотелескоп, пляжі серферів, соляні поля, тропічний ліс Ель-Юнке і затоки, що світяться вночі."
+  },
+  "story": {
+    "en": "Lucía Ortiz has made films about Puerto Rico for fifteen years, always from the ground: fishermen in Boquerón, coffee growers in the mountains, the street drummers of Loíza. Now a television channel has asked her for something different — an hour-long film of the whole island seen from the sky, to be called *Borinquen from Above*, after the old Taíno name of the island.\n\nThe budget allows for one week and one high-wing four-seater with the right-hand door taken off. In the back sits Andrés, the camera operator, strapped in with a harness and a stabilised camera on his lap. In the left seat is Rafa Colón, a flight instructor from Isla Grande who knows every beach and every ridge of the island and claims he can hold an aircraft still enough for a slow pan in any wind below twenty knots.\n\nLucía's shooting script has seven scenes, one for each day. The island is barely a hundred miles long, but it changes character with every valley: the walls of Old San Juan, the karst hills of the north where the great dish of Arecibo once listened to the stars, the surf breaks of the west, the dry forest and salt pans of the south-west, the lowlands around Ponce, the Cordillera Central with its cloud-capped peaks, and finally the green wall of El Yunque and the small islands of Culebra and Vieques floating to the east.\n\nEach briefing is a page of Lucía's shooting script: what the scene should show, what light she wants, and how Rafa intends to get the aircraft there. Fly them in order, keep the wings level for the camera, and bring the footage home to San Juan.",
+    "uk": "Лусія Ортіс п'ятнадцять років знімає фільми про Пуерто-Рико — завжди з землі: рибалки в Бокероні, кавові плантатори в горах, вуличні барабанщики Лоїси. Тепер телеканал попросив у неї дещо інше: годинний фільм про весь острів, побачений із неба, під назвою *Борінкен згори* — за давньою таїнською назвою острова.\n\nБюджет дозволяє один тиждень і один високоплан-чотиримісник зі знятими правими дверцятами. Позаду сидить оператор Андрес, пристебнутий страховкою, зі стабілізованою камерою на колінах. У лівому кріслі — Рафа Колон, інструктор з Ісла-Гранде, який знає кожен пляж і кожен хребет острова й запевняє, що втримає літак досить рівно для повільної панорами за будь-якого вітру слабшого за двадцять вузлів.\n\nУ режисерському сценарії Лусії сім сцен — по одній на день. Острів ледве сто миль завдовжки, але змінює вдачу з кожною долиною: мури Старого Сан-Хуана, карстові пагорби півночі, де велетенська чаша Аресібо колись слухала зорі, хвилі серферів на заході, сухий ліс і соляні поля південного заходу, низини довкола Понсе, Кордильєра-Сентраль із вершинами в хмарах і, нарешті, зелена стіна Ель-Юнке та маленькі острови Кулебра й В'єкес, що пливуть на сході.\n\nКожен брифінг — сторінка сценарію Лусії: що має показати сцена, якого світла вона хоче і як Рафа збирається туди довести літак. Пролетіть їх по черзі, тримайте крила рівно для камери й привезіть відзняте додому, до Сан-Хуана."
+  },
+  "legs": [
+    {
+      "from": "TJIG",
+      "to": "TJAB",
+      "via": [
+        {
+          "name": { "en": "Castillo San Felipe del Morro", "uk": "Фортеця Сан-Феліпе-дель-Морро" },
+          "lat": 18.4709,
+          "lon": -66.1238
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The walls of San Juan.** The film must open on the oldest image of the island: the fortress of San Felipe del Morro on its headland at the mouth of San Juan Bay. The Spanish began it in the sixteenth century, and its stepped stone walls, together with the city walls of Old San Juan, are a World Heritage Site today. Lucía wants it in the low morning light, with the blue and pastel houses of the old town behind it. Rafa flies two slow passes offshore so Andrés can film the whole headland, then turns west along the coast past the beaches of Dorado and the mouths of the rivers that come down from the karst hills.\n\n*Navigation:* depart Isla Grande, stay below the San Juan class B airspace and coordinate with the tower, and fly out over the bay to El Morro, keeping well offshore of the fort. Then follow the north coast westbound to Arecibo. Cruise 1,500 ft along the shore. Arecibo's airport lies on the coastal plain east of the town; the runway is paved and ample.",
+        "uk": "**Сцена 1 — Мури Сан-Хуана.** Фільм має відкриватися найдавнішим образом острова: фортецею Сан-Феліпе-дель-Морро на мисі при вході до затоки Сан-Хуан. Іспанці почали її будувати в XVI столітті, і сьогодні її уступчасті кам'яні мури разом із міськими мурами Старого Сан-Хуана — об'єкт Світової спадщини. Лусія хоче зняти її в низькому ранковому світлі, з блакитними й пастельними будинками старого міста позаду. Рафа робить два повільні проходи над морем, щоб Андрес зняв увесь мис, а тоді повертає на захід уздовж узбережжя повз пляжі Дорадо та гирла річок, що збігають із карстових пагорбів.\n\n*Навігація:* вилітайте з Ісла-Гранде, тримайтеся нижче повітряного простору класу B Сан-Хуана, узгодьте маршрут із вежею й вийдіть над затокою до Ель-Морро, тримаючись далеко в морі від фортеці. Далі вздовж північного узбережжя на захід до Аресібо. Крейсерська висота 1500 футів над берегом. Аеропорт Аресібо — на прибережній рівнині на схід від міста; бетонна смуга з запасом."
+      }
+    },
+    {
+      "from": "TJAB",
+      "to": "TJBQ",
+      "via": [
+        {
+          "name": { "en": "Arecibo Observatory", "uk": "Обсерваторія Аресібо" },
+          "lat": 18.3442,
+          "lon": -66.7528
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The ear of the island.** The hardest scene to write. In a sinkhole among the green cones of the karst hills lay the Arecibo radio telescope, a dish 305 m across completed in 1963, for decades the largest single-dish telescope in the world. In 1974 a message was beamed from it towards a distant star cluster. In December 2020, after its support cables failed, the platform fell into the dish. Lucía wants the empty bowl in the hills, filmed in silence, then the sea again. Rafa follows the coast west past the cliffs of Guajataca to Aguadilla, where the long runway of the former Ramey Air Force Base, closed in 1973, runs to the edge of the cliffs.\n\n*Navigation:* from Arecibo fly south-west into the karst hills to the observatory site, circle it at a respectful height, then head west-north-west back to the coast and follow it past Quebradillas and Guajataca to Aguadilla. Cruise 2,000 ft; the karst is rough and the valleys are narrow. Aguadilla's runway is very long and ends at a cliff above the sea; expect jet traffic.",
+        "uk": "**Сцена 2 — Вухо острова.** Найважча для сценарію сцена. У карстовій лійці серед зелених конусів пагорбів лежав радіотелескоп Аресібо — чаша 305 метрів у діаметрі, завершена 1963 року, десятиліттями найбільший одноапертурний телескоп світу. 1974 року з нього відправили послання до далекого зоряного скупчення. У грудні 2020-го, після того як не витримали несучі троси, платформа впала в чашу. Лусія хоче зняти порожню чашу серед пагорбів — у тиші, а тоді знову море. Рафа йде на захід уздовж узбережжя повз скелі Гуахатаки до Агуадільї, де довга смуга колишньої авіабази Рамі, закритої 1973 року, тягнеться до самого краю скель.\n\n*Навігація:* з Аресібо летіть на південний захід у карстові пагорби до обсерваторії, зробіть коло на шанобливій висоті, тоді на захід-північний захід назад до узбережжя і вздовж нього повз Кебрадільяс і Гуахатаку до Агуадільї. Крейсерська висота 2000 футів; карст нерівний, долини вузькі. Смуга Агуадільї дуже довга й закінчується скелею над морем; можливий рух реактивних літаків."
+      }
+    },
+    {
+      "from": "TJBQ",
+      "to": "PR10",
+      "via": [
+        {
+          "name": { "en": "Punta Higüero Lighthouse, Rincón", "uk": "Маяк Пунта-Ігуеро, Рінкон" },
+          "lat": 18.3615,
+          "lon": -67.2706
+        },
+        { "airport": "TJMZ", "action": "low-pass", "lat": 18.2557, "lon": -67.1485 }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — Riders on the west.** The afternoon scene: long lines of swell rolling in from the Atlantic to the westernmost point of the island. At Rincón, below the white lighthouse of Punta Higüero, the surf breaks have drawn surfers since the 1960s, and Andrés films them from far enough away not to disturb anyone. Then south along the Mona Passage, with Desecheo Island a dark speck offshore, past the port of Mayagüez, where Rafa flies a low pass along the airport for a shot of the town between the hills and the bay. The scene ends at sunset over the quiet fishing bay of Boquerón.\n\n*Navigation:* depart Aguadilla south-west around the point to Rincón and its lighthouse, then follow the west coast south to Mayagüez and make a low pass over Eugenio María de Hostos airport with the tower's approval. Continue south along the coast to Boquerón. Cruise 1,500 ft offshore. Boquerón's strip lies inland of the bay among farmland; it is narrow, uncontrolled and has no services.",
+        "uk": "**Сцена 3 — Вершники заходу.** Пообідня сцена: довгі вали атлантичної хвилі, що котяться до найзахіднішої точки острова. У Рінконі, під білим маяком Пунта-Ігуеро, хвилі приваблюють серферів ще з 1960-х, і Андрес знімає їх здалеку, щоб нікому не заважати. Далі на південь уздовж протоки Мона, де острів Десечео темніє цяткою в морі, повз порт Маягуес, над аеропортом якого Рафа робить низький прохід — для кадру міста між пагорбами й затокою. Сцена закінчується заходом сонця над тихою рибальською затокою Бокерон.\n\n*Навігація:* з Агуадільї на південний захід, обігніть мис до Рінкона та його маяка, далі вздовж західного узбережжя на південь до Маягуеса — низький прохід над аеропортом імені Еухеніо Марії де Остоса з дозволу вежі. Потім уздовж берега на південь до Бокерона. Крейсерська висота 1500 футів над морем. Смуга Бокерона лежить углиб від затоки серед полів; вона вузька, неконтрольована й без обслуговування."
+      }
+    },
+    {
+      "from": "PR10",
+      "to": "TJPS",
+      "via": [
+        {
+          "name": {
+            "en": "Los Morrillos Lighthouse, Cabo Rojo",
+            "uk": "Маяк Лос-Моррільос, Кабо-Рохо"
+          },
+          "lat": 17.9339,
+          "lon": -67.1919
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — Salt and dry forest.** Lucía calls this the scene of colours. At the south-western corner of the island the Los Morrillos lighthouse stands on pale limestone cliffs above the Caribbean, and beside it the salt pans of Cabo Rojo glow pink and white in the sun. Then east along a coast that hardly looks Caribbean at all: the dry forest of Guánica, low and grey-green with cactus, protected as a biosphere reserve, and the bays of La Parguera with their mangrove cays. The scene closes over Ponce, the second city, with its cathedral and the striped red-and-black firehouse on the main square.\n\n*Navigation:* depart Boquerón south to the Cabo Rojo lighthouse and the salt flats, round the point and fly east along the south coast past La Parguera and Guánica to Ponce. Cruise 1,500 ft along the shore. Ponce Mercedita is a controlled airport east of the city with a long runway; afternoon sea breeze from the south is common.",
+        "uk": "**Сцена 4 — Сіль і сухий ліс.** Лусія називає її сценою кольорів. На південно-західному розі острова маяк Лос-Моррільос стоїть на блідих вапнякових скелях над Карибським морем, а поруч соляні басейни Кабо-Рохо сяють на сонці рожевим і білим. Далі на схід уздовж берега, що зовсім не схожий на карибський: сухий ліс Гуаніки, низький, сіро-зелений, із кактусами, охоронюваний як біосферний заповідник, і затоки Ла-Паргери з мангровими острівцями. Сцена закінчується над Понсе, другим містом острова, з його собором і смугастою червоно-чорною пожежною станцією на головній площі.\n\n*Навігація:* з Бокерона на південь до маяка Кабо-Рохо й соляних полів, обігніть мис і летіть на схід уздовж південного узбережжя повз Ла-Паргеру й Гуаніку до Понсе. Крейсерська висота 1500 футів над берегом. Понсе-Мерседіта — контрольований аеропорт на схід від міста з довгою смугою; удень часто дме морський бриз із півдня."
+      }
+    },
+    {
+      "from": "TJPS",
+      "to": "X63",
+      "via": [
+        {
+          "name": { "en": "Cerro de Punta", "uk": "Серро-де-Пунта" },
+          "lat": 18.1725,
+          "lon": -66.5919,
+          "q": "Q2714342"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The spine of the island.** An early start, before the clouds build. North of Ponce the Cordillera Central rises steeply, and its highest summit, Cerro de Punta, reaches 1,338 m, often with a cap of cloud and a forest of antennas on top. Lucía wants the ridges in layers, one behind the other, with coffee farms on the slopes and the Caribbean shining behind. Rafa climbs along the valleys, passes the peak on its southern side and follows the mountains east, where the cordillera gives way to the Sierra de Cayey and the valley of Caguas. Then down to the east coast and the sugar-cane plain of Humacao.\n\n*Navigation:* depart Ponce north and climb towards the Cordillera Central, keeping Cerro de Punta on your left, then turn east along the southern flank of the mountains past Cayey and descend to the coast at Humacao. Cruise 5,500 ft near the peaks, at least 1,500 ft above the ridges; turn back if the cloud base drops onto the hills. Humacao's strip is short and lies near the shore south of the town.",
+        "uk": "**Сцена 5 — Хребет острова.** Ранній виліт, поки не зібралися хмари. На північ від Понсе круто здіймається Кордильєра-Сентраль, і її найвища вершина, Серро-де-Пунта, сягає 1338 метрів — часто з хмарною шапкою і лісом антен нагорі. Лусія хоче зняти хребти шарами, один за одним, з кавовими плантаціями на схилах і сяйвом Карибського моря позаду. Рафа набирає висоту вздовж долин, обходить вершину з півдня й іде горами на схід, де кордильєра переходить у Сьєрра-де-Кайей і долину Кагуаса. А тоді вниз, до східного узбережжя й тростинової рівнини Умакао.\n\n*Навігація:* з Понсе на північ із набором висоти до Кордильєри-Сентраль, лишаючи Серро-де-Пунта ліворуч, тоді на схід уздовж південного схилу гір повз Кайей і зниження до узбережжя біля Умакао. Крейсерська висота 5500 футів біля вершин, щонайменше 1500 футів над хребтами; якщо нижня межа хмар лягає на пагорби — повертайте. Смуга Умакао коротка, лежить біля берега на південь від міста."
+      }
+    },
+    {
+      "from": "X63",
+      "to": "TJCP",
+      "via": [
+        {
+          "name": { "en": "El Yunque Peak", "uk": "Вершина Ель-Юнке" },
+          "lat": 18.3078,
+          "lon": -65.7911
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The rainforest and the little island.** El Yunque is the only tropical rainforest in the United States National Forest system, a dark green wall of mountains catching every cloud that comes in from the Atlantic. At dusk its forests ring with the call of the tiny coquí frog, the island's unofficial emblem, but the film must make do with pictures: mist pouring over the ridges, waterfalls in the gorges. Rafa circles to the east of the peak, then heads out to sea, past Fajardo and the chain of small cays, to Culebra. Andrés films the famous white crescent of Flamenco Beach before Rafa concentrates on one of the most demanding landings in the Caribbean.\n\n*Navigation:* depart Humacao north to El Yunque, staying east of the summit and clear of cloud on the peaks, then descend north-east past Fajardo and fly about 20 NM over open water to Culebra. Cruise 3,500 ft near the forest, 2,000 ft over the sea. Culebra's runway is short and approached over a hill with a steep descent; expect turbulence and a go-around if you are high.",
+        "uk": "**Сцена 6 — Тропічний ліс і маленький острів.** Ель-Юнке — єдиний тропічний ліс у системі національних лісів США, темно-зелена стіна гір, що ловить кожну хмару з Атлантики. У сутінках ці ліси дзвенять голосами крихітної жаби кокі — неофіційного символу острова, але фільмові доведеться обійтися картинкою: туман, що переливається через хребти, водоспади в ущелинах. Рафа кружляє на схід від вершини, тоді виходить у море повз Фахардо та ланцюжок острівців до Кулебри. Андрес знімає славетний білий півмісяць пляжу Фламенко, перш ніж Рафа зосереджується на одній із найвибагливіших посадок у Карибах.\n\n*Навігація:* з Умакао на північ до Ель-Юнке, тримаючись на схід від вершини й осторонь хмар на піках, тоді зниження на північний схід повз Фахардо й близько 20 миль над відкритим морем до Кулебри. Крейсерська висота 3500 футів біля лісу, 2000 футів над морем. Смуга Кулебри коротка, захід на неї — над пагорбом із крутим зниженням; чекайте турбулентності й будьте готові піти на друге коло, якщо ви зависоко."
+      }
+    },
+    {
+      "from": "TJCP",
+      "to": "TJIG",
+      "via": [{ "airport": "TJVQ", "action": "low-pass", "lat": 18.1348, "lon": -65.4936 }],
+      "briefing": {
+        "en": "**Scene 7 — Light in the water.** The last scene. South across the strait to Vieques, a long quiet island of beaches and wild horses. On its south shore lies Mosquito Bay, counted among the brightest bioluminescent bays in the world: at night every movement of the water lights up blue-green with tiny plankton. The crew filmed it from a kayak the evening before; now Lucía wants the island from above in the late golden light. Rafa makes a low pass over the Vieques airport, then sets course north-west across the passage, past the old Roosevelt Roads naval base at Ceiba and along the coast to San Juan. The film ends as it began, with El Morro on its headland, this time in the evening.\n\n*Navigation:* depart Culebra south over the water to Vieques and make a low pass over Antonio Rivera Rodríguez airport, then fly north-west across Vieques Sound to the main island near Ceiba and follow the north-east coast past Fajardo and Loíza to San Juan. Cruise 2,000 ft. Contact San Juan approach early; Isla Grande lies on the bay inside the class B airspace, close to the cruise-ship piers.",
+        "uk": "**Сцена 7 — Світло у воді.** Остання сцена. На південь через протоку до В'єкеса — довгого тихого острова пляжів і диких коней. На його південному березі лежить затока Москіто, одна з найяскравіших біолюмінесцентних заток світу: вночі кожен рух води спалахує синьо-зеленим світлом крихітного планктону. Група зняла її з каяка напередодні ввечері; тепер Лусія хоче острів згори в пізньому золотому світлі. Рафа робить низький прохід над аеропортом В'єкеса, а тоді бере курс на північний захід через протоку, повз колишню військово-морську базу Рузвельт-Роудс у Сейбі й уздовж узбережжя до Сан-Хуана. Фільм закінчується так само, як почався, — Ель-Морро на своєму мисі, цього разу ввечері.\n\n*Навігація:* з Кулебри на південь над водою до В'єкеса, низький прохід над аеропортом імені Антоніо Рівери Родрігеса, тоді на північний захід через протоку В'єкес до головного острова біля Сейби й уздовж північно-східного узбережжя повз Фахардо та Лоїсу до Сан-Хуана. Крейсерська висота 2000 футів. Виходьте на зв'язок із підходом Сан-Хуана заздалегідь; Ісла-Гранде лежить на затоці всередині повітряного простору класу B, поруч із причалами круїзних лайнерів."
+      }
+    }
+  ],
+  "sources": []
+}

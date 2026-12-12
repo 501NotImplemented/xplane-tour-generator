@@ -1,0 +1,287 @@
+{
+  "id": "world-vfr-cz",
+  "countries": ["CZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Czechia: The Castle Rally — A Navigator and His Granddaughter",
+    "uk": "Чехія: Замкове ралі — штурман і його онука"
+  },
+  "summary": {
+    "en": "A retired rally navigator and his granddaughter, a newly licensed pilot, enter a week-long navigation rally across Bohemia and Moravia. Paper map, stopwatch, no GPS: every leg is a task with castles, mountains and rivers as control points. Thirteen legs from Říp hill to Prague by way of the Ore Mountains, Krkonoše, Jeseníky, the vineyards of the south and Český Krumlov.",
+    "uk": "Штурман-ралійник на пенсії та його онука, яка щойно отримала пілотське свідоцтво, вирушають на тижневе навігаційне ралі Чехією та Моравією. Паперова карта, секундомір і жодного GPS: кожен етап — завдання, де контрольними точками є замки, гори й річки. Тринадцять етапів від гори Ржіп до Праги через Рудні гори, Крконоше, Єсеники, виноградники півдня й Чеський Крумлов."
+  },
+  "story": {
+    "en": "Jiří Novotný spent thirty years in the right-hand seat of competition aircraft as a rally navigator. Rally flying is a strange and beautiful sport: the crew gets a route only shortly before take-off, has to fly it over unknown country with a paper map and a stopwatch, find photographed landmarks on the way, pass every turning point within seconds of the planned time and finish with a precision landing on a painted line. Czech crews have long been among the best in the world at it, and Jiří has a shelf of medals to prove it.\n\nHis granddaughter Klára got her pilot's licence this spring. At the family table she asked him, half joking, whether he would navigate for her just once. Jiří went to the cellar, came back with his old knee board, a red pencil and a stopwatch, and put them on the table without a word.\n\nThe event they enter is a week-long touring rally around the country, organised by a club of old rally pilots: thirteen tasks, one per leg, each built around a few control points. The tasks are a lesson in Czech landscape and history. They start below Říp, the hill of the legend of the forefather Čech, pass Prague Castle and Karlštejn, cross the spa country of the west and the hop fields of Žatec, the sandstone towers of Bohemian Switzerland and Bohemian Paradise, climb past Sněžka and Praděd, drop into Moravia to Olomouc, Kroměříž and the aircraft factories of Kunovice, follow the wine country of the south, and finish over the Vltava castles on the way home to Prague.\n\nEach briefing is a task card. Fly the legs in order, find Jiří's control points, keep your timing, and see whether a newly minted pilot and an old navigator can still surprise the field.",
+    "uk": "Їржі Новотний тридцять років просидів у правому кріслі спортивних літаків як штурман ралі. Ралійні польоти — дивний і прекрасний спорт: екіпаж отримує маршрут лише незадовго до зльоту, мусить пролетіти його над незнайомою місцевістю з паперовою картою й секундоміром, знайти дорогою сфотографовані орієнтири, пройти кожен поворотний пункт із точністю до секунд і завершити точною посадкою на намальовану лінію. Чеські екіпажі здавна серед найкращих у світі в цьому спорті, і в Їржі ціла полиця медалей на доказ.\n\nЙого онука Клара цієї весни отримала пілотське свідоцтво. За родинним столом вона напівжартома спитала, чи не поштурманив би він для неї хоч раз. Їржі спустився в льох, повернувся зі старим наколінним планшетом, червоним олівцем і секундоміром і мовчки поклав їх на стіл.\n\nЗмагання, на яке вони записуються, — тижневе туристичне ралі країною, яке влаштовує клуб старих ралійних пілотів: тринадцять завдань, по одному на етап, кожне збудоване довкола кількох контрольних точок. Завдання — це урок чеського краєвиду й історії. Вони починаються під Ржіпом, горою з легенди про праотця Чеха, минають Празький град і Карлштейн, перетинають курортний захід і хмільники Жатця, пісковикові вежі Чеської Швейцарії та Чеського раю, піднімаються повз Снєжку й Прадід, спускаються в Моравію до Оломоуца, Кромержижа й авіазаводів Куновиць, ідуть винним краєм півдня й завершуються над замками Влтави на шляху додому, до Праги.\n\nКожен брифінг — картка завдання. Пролетіть етапи по черзі, знайдіть контрольні точки Їржі, витримайте час — і подивіться, чи здатні новоспечена пілотеса й старий штурман іще здивувати суперників."
+  },
+  "legs": [
+    {
+      "from": "LKRO",
+      "to": "LKPM",
+      "via": [
+        {
+          "name": { "en": "Říp hill", "uk": "Гора Ржіп" },
+          "lat": 50.3865,
+          "lon": 14.2896,
+          "q": "Q102079702"
+        },
+        {
+          "name": { "en": "Prague Castle", "uk": "Празький град" },
+          "lat": 50.09,
+          "lon": 14.4,
+          "q": "Q193369"
+        },
+        {
+          "name": { "en": "Karlštejn Castle", "uk": "Замок Карлштейн" },
+          "lat": 49.9395,
+          "lon": 14.1879,
+          "q": "Q266698"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 1 — Where the story begins.** The rally starts at Roudnice, at the foot of Říp, a lone rounded hill rising from the flat Elbe plain with a small Romanesque rotunda on top. According to the old legend, the forefather Čech climbed it, looked around and decided his people would settle here. Jiří's first control photo shows the rotunda; Klára finds it before take-off.\n\nThen south past Vodochody, where the L-39 Albatros jet trainers were built, over Prague Castle, one of the largest castle complexes in the world, and on to Karlštejn, founded by Emperor Charles IV in 1348 to guard the crown jewels and holy relics.\n\n*Navigation:* from Roudnice pass Říp, then fly south past the Vodochody factory airfield. Prague is busy airspace: request a transit, pass the castle as cleared at 1,500 ft AGL or above, then follow the Berounka valley south-west to Karlštejn. Continue south to Příbram. Cruise 2,000 ft or as cleared. Příbram has a paved runway north of the town.",
+        "uk": "**Завдання 1 — Де починається історія.** Ралі стартує в Роуднице, біля підніжжя Ржіпу — самотньої округлої гори, що здіймається над рівниною Лаби, з маленькою романською ротондою на вершині. За давньою легендою, праотець Чех зійшов на неї, роззирнувся й вирішив, що його народ осяде тут. На першому контрольному фото Їржі — ротонда; Клара знаходить її ще до зльоту.\n\nДалі на південь повз Водоходи, де будували реактивні навчальні L-39 «Альбатрос», над Празьким градом, одним із найбільших замкових комплексів світу, і до Карлштейна, заснованого імператором Карлом IV 1348 року, щоб берегти коронні клейноди й святі реліквії.\n\n*Навігація:* з Роуднице пройдіть повз Ржіп, далі на південь повз заводський аеродром Водоходів. Повітряний простір Праги жвавий: запитайте транзит, пройдіть над градом як дозволять, не нижче 1500 футів над землею, потім долиною Бероунки на південний захід до Карлштейна. Далі на південь до Пршибрама. Крейсерська висота 2000 футів або як дозволять. У Пршибрамі бетонна смуга на північ від міста."
+      }
+    },
+    {
+      "from": "LKPM",
+      "to": "LKCB",
+      "via": [
+        {
+          "name": { "en": "Křivoklát Castle", "uk": "Замок Крживоклат" },
+          "lat": 50.0378,
+          "lon": 13.8725,
+          "q": "Q1012808"
+        },
+        {
+          "name": { "en": "Loket Castle", "uk": "Замок Локет" },
+          "lat": 50.187,
+          "lon": 12.7544,
+          "q": "Q1013039"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 2 — Forests and springs.** The second task card is all about timing. Jiří sets the stopwatch at the start line and calls out the minutes as the forests of Křivoklátsko roll past: deep woods where Czech kings once hunted, with the royal castle of Křivoklát on a spur above the Rakovník stream.\n\nFurther west the land opens into the spa country. Klára spots the next control point exactly on time: Loket, a castle on a rock almost completely encircled by a loop of the Ohře river. Karlovy Vary, the famous spa town with its hot springs, lies just beyond. The leg ends at Cheb, close to the German border.\n\n*Navigation:* from Příbram fly north-west to Křivoklát over the forest, then west across the Rakovník upland and down the Ohře valley towards Karlovy Vary. Keep clear of Karlovy Vary's control zone or call for transit, pass Loket at 1,500 ft AGL or above, and continue west to Cheb. Cruise 3,000 ft. Cheb is a grass field west of the town; the border is close, so do not stray west.",
+        "uk": "**Завдання 2 — Ліси й джерела.** Друга картка завдання — суцільний хронометраж. Їржі запускає секундомір на лінії старту й називає хвилини, поки внизу пливуть ліси Крживоклатська: густі хащі, де колись полювали чеські королі, з королівським замком Крживоклат на відрозі над Раковницьким потоком.\n\nДалі на захід краєвид розгортається в курортний край. Клара помічає наступну контрольну точку секунда в секунду: Локет — замок на скелі, майже повністю оточеній петлею річки Огрже. Відразу за ним — Карлові Вари, славетний курорт із гарячими джерелами. Етап закінчується в Хебі, поблизу німецького кордону.\n\n*Навігація:* із Пршибрама на північний захід до Крживоклата над лісом, далі на захід через Раковницьку височину й униз долиною Огрже до Карлових Вар. Оминайте контрольовану зону Карлових Вар або запитайте транзит, Локет проходьте не нижче 1500 футів над землею й летіть на захід до Хеба. Крейсерська висота 3000 футів. Хеб — трав'яне поле на захід від міста; кордон близько, тож не відхиляйтеся на захід."
+      }
+    },
+    {
+      "from": "LKCB",
+      "to": "LKZD",
+      "via": [
+        {
+          "name": { "en": "Klínovec", "uk": "Кліновець" },
+          "lat": 50.3961,
+          "lon": 12.9678,
+          "q": "Q1569913"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 3 — The mountain and the hops.** Today's card has a single turning point and a trap. The turning point is Klínovec, at 1,244 metres the highest summit of the Ore Mountains, with its old lookout tower on top. The trap is the weather: the ridge often hides in cloud while the valley below is sunny, and Jiří, who has seen crews lose a whole rally here, insists on a careful look before they climb.\n\nBeyond the mountains lies Žatec, a town that has grown hops for centuries. Saaz hops are prized by brewers around the world, and in 2023 the town and its hop landscape were added to the UNESCO World Heritage list. The tall wire frames of the hop gardens are the last control point.\n\n*Navigation:* from Cheb fly north-east over Sokolov and climb along the Ore Mountains; pass Klínovec on its southern side at 5,000 ft or above, well clear of the summit and its masts. Descend south-east into the Ohře valley over Kadaň to Žatec. The Macerka airfield lies on the edge of the town; grass runway.",
+        "uk": "**Завдання 3 — Гора й хміль.** Сьогоднішня картка має лише один поворотний пункт і одну пастку. Пункт — Кліновець, найвища вершина Рудних гір (1244 метри) зі старою оглядовою вежею. Пастка — погода: хребет часто ховається в хмарах, коли долина внизу сонячна, і Їржі, який бачив, як екіпажі програвали тут усе ралі, наполягає на уважному погляді перед набором висоти.\n\nЗа горами лежить Жатець — місто, що століттями вирощує хміль. Жатецький хміль цінують броварі в усьому світі, а 2023 року місто разом із хмелярським краєвидом внесли до Світової спадщини ЮНЕСКО. Високі дротяні рами хмільників — остання контрольна точка.\n\n*Навігація:* з Хеба на північний схід над Соколовом і набір висоти вздовж Рудних гір; Кліновець проходьте з південного боку на 5000 футах або вище, подалі від вершини та щогл. Знижуйтеся на південний схід у долину Огрже через Кадань до Жатця. Аеродром Мацерка — на околиці міста; трав'яна смуга."
+      }
+    },
+    {
+      "from": "LKZD",
+      "to": "LKCE",
+      "via": [
+        {
+          "name": { "en": "Střekov Castle", "uk": "Замок Стршеков" },
+          "lat": 50.6391,
+          "lon": 14.0508,
+          "q": "Q1014187"
+        },
+        {
+          "name": {
+            "en": "Bohemian Switzerland National Park",
+            "uk": "Національний парк Чеська Швейцарія"
+          },
+          "lat": 50.8835,
+          "lon": 14.3893,
+          "q": "Q3491338"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 4 — Sandstone.** A task of rivers and rocks. The crew follows the Elbe where it cuts north through the hills towards Germany, and the first control point is Střekov, a castle perched on a sheer rock above the river at Ústí nad Labem.\n\nThen comes Bohemian Switzerland, a maze of sandstone towers, gorges and forests. Its best-known sight is the Pravčická brána, the largest natural sandstone arch in Europe. From the air the rocks rise out of the trees like the ruins of a giant city. Klára circles once; Jiří does not complain about the lost seconds.\n\n*Navigation:* from Žatec fly north-east across the České středohoří hills to the Elbe at Ústí nad Labem and pass Střekov at 1,500 ft AGL or above. Follow the Elbe valley north towards Děčín, then turn east over the national park, respecting its minimum overflight height and staying on the Czech side of the border. Turn south-east to Česká Lípa. Cruise 2,500 ft. Česká Lípa is a grass field south of the town.",
+        "uk": "**Завдання 4 — Пісковик.** Завдання з річок і скель. Екіпаж іде за Лабою там, де вона прорізає пагорби на північ, до Німеччини, і перша контрольна точка — Стршеков, замок на прямовисній скелі над річкою в Усті-над-Лабем.\n\nДалі — Чеська Швейцарія, лабіринт пісковикових веж, ущелин і лісів. Її найвідоміша пам'ятка — Правчицька брама, найбільша природна пісковикова арка Європи. З повітря скелі виринають із дерев, наче руїни міста велетнів. Клара робить одне коло; Їржі не скаржиться на втрачені секунди.\n\n*Навігація:* із Жатця на північний схід через Чеське Середгір'я до Лаби в Усті-над-Лабем; Стршеков проходьте не нижче 1500 футів над землею. Далі долиною Лаби на північ до Дечина, потім поверніть на схід над національним парком, дотримуючись мінімальної висоти прольоту й не перетинаючи кордону. Поверніть на південний схід до Чеської Липи. Крейсерська висота 2500 футів. Чеська Липа — трав'яне поле на південь від міста."
+      }
+    },
+    {
+      "from": "LKCE",
+      "to": "LKJC",
+      "via": [
+        {
+          "name": { "en": "Bezděz Castle", "uk": "Замок Бездєз" },
+          "lat": 50.539,
+          "lon": 14.7197,
+          "q": "Q1186381"
+        },
+        {
+          "name": { "en": "Trosky Castle", "uk": "Замок Троскі" },
+          "lat": 50.5162,
+          "lon": 15.2308,
+          "q": "Q508519"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 5 — Two towers.** A short task with two castles that every Czech child knows. Bezděz rises on a steep wooded hill, a Gothic royal castle built in the 13th century under King Přemysl Otakar II, visible for tens of kilometres around.\n\nThe second is Trosky in Bohemian Paradise: two towers built on two basalt volcanic plugs, the taller called Baba, the old woman, and the slimmer Panna, the maiden. They are the symbol of the whole region. Jiří tells Klára that in a rally the photos are always taken from a strange angle; this time she recognises the towers anyway.\n\n*Navigation:* from Česká Lípa fly south-east to Bezděz and pass the hill at 1,500 ft AGL or above. Continue east past Mnichovo Hradiště, staying clear of its circuit, to Trosky with its twin towers, then south-east to Jičín. Cruise 2,500 ft. Jičín is a grass field north of the town, at the edge of Bohemian Paradise.",
+        "uk": "**Завдання 5 — Дві вежі.** Коротке завдання з двома замками, які знає кожна чеська дитина. Бездєз стоїть на крутому лісистому пагорбі — готичний королівський замок, збудований у XIII столітті за короля Пршемисла Отакара II, видний на десятки кілометрів довкола.\n\nДругий — Троскі в Чеському раю: дві вежі, зведені на двох базальтових вулканічних пробках; вища зветься Баба, а стрункіша — Панна. Вони символ цілого краю. Їржі каже Кларі, що на ралі фото завжди роблять із дивного ракурсу; та цього разу вона впізнає вежі попри все.\n\n*Навігація:* з Чеської Липи на південний схід до Бездєза; пагорб проходьте не нижче 1500 футів над землею. Далі на схід повз Мніхово-Градіште, оминаючи його коло, до Троскі з двома вежами, потім на південний схід до Їчина. Крейсерська висота 2500 футів. Їчин — трав'яне поле на північ від міста, на краю Чеського раю."
+      }
+    },
+    {
+      "from": "LKJC",
+      "to": "LKBR",
+      "via": [
+        {
+          "name": { "en": "Sněžka", "uk": "Снєжка" },
+          "lat": 50.7361,
+          "lon": 15.7403,
+          "q": "Q617511"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 6 — The roof of the country.** The highest control point of the rally: Sněžka, at 1,603 metres the highest mountain in Czechia, on the main ridge of the Krkonoše, the Giant Mountains. Its bare summit carries a chapel and a weather observatory, and the border with Poland runs right across it.\n\nJiří reminds Klára of the rule he learned the hard way: mountains are passed beside, never over, and never with the wind pushing you onto the ridge. Then down to Broumov, a quiet town in a valley ringed by sandstone walls, with a great baroque Benedictine monastery.\n\n*Navigation:* from Jičín fly north-east past Dvůr Králové and Vrchlabí towards the Krkonoše. Pass Sněžka on its southern side at 6,000 ft or above, keeping well clear of the summit and staying in Czech airspace; watch for strong winds and turbulence on the lee side. Descend east over Trutnov to Broumov. Broumov is a grass field in a valley at about 1,300 ft.",
+        "uk": "**Завдання 6 — Дах країни.** Найвища контрольна точка ралі: Снєжка, найвища гора Чехії (1603 метри), на головному хребті Крконош. На її голій вершині — каплиця й метеообсерваторія, а просто через неї проходить кордон із Польщею.\n\nЇржі нагадує Кларі правило, яке засвоїв на власних помилках: гори обходять збоку, ніколи над ними, і ніколи так, щоб вітер тиснув тебе на хребет. Потім униз, до Броумова — тихого містечка в долині, оточеній пісковиковими стінами, з великим бароковим бенедиктинським монастирем.\n\n*Навігація:* з Їчина на північний схід повз Двур-Кралове й Врхлабі до Крконош. Снєжку проходьте з південного боку на 6000 футах або вище, подалі від вершини й у чеському повітряному просторі; на підвітряному боці можливі сильний вітер і турбулентність. Знижуйтеся на схід над Трутновом до Броумова. Броумов — трав'яне поле в долині на висоті близько 1300 футів."
+      }
+    },
+    {
+      "from": "LKBR",
+      "to": "LKMI",
+      "via": [
+        {
+          "name": { "en": "Velká Deštná", "uk": "Велика Дештна" },
+          "lat": 50.3017,
+          "lon": 16.3978,
+          "q": "Q1985685"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 7 — Along the border hills.** Halfway through the rally the results board shows Klára and Jiří in the top ten, and the old navigator pretends not to care. Today's task follows the chain of mountains along the north-eastern border: first the Orlické hory, whose highest summit Velká Deštná rises to 1,115 metres, then across the Kłodzko basin and on towards the Jeseníky.\n\nThe finish is Mikulovice, a grass field below the mountains in the far north of Silesia, a corner of the country few visitors ever see.\n\n*Navigation:* from Broumov fly south along the Polish border to the Orlické hory; pass Velká Deštná on its western side at 5,000 ft or above. Turn east across the valleys towards Králíky and the Králický Sněžník massif, keep south of the border and stay well above the ridges, then descend north-east to Mikulovice. Cruise 5,000 ft. Mikulovice is a grass field near Jeseník; mountain weather changes quickly.",
+        "uk": "**Завдання 7 — Уздовж прикордонних гір.** На половині ралі табло показує Клару та Їржі в першій десятці, і старий штурман удає, що йому байдуже. Сьогоднішнє завдання йде ланцюгом гір уздовж північно-східного кордону: спершу Орліцькі гори, найвища вершина яких, Велика Дештна, сягає 1115 метрів, далі через Клодзьку котловину до Єсеників.\n\nФініш — Мікуловіце, трав'яне поле під горами на далекій півночі Сілезії, у куточку країни, який мало хто з гостей бачить.\n\n*Навігація:* з Броумова на південь уздовж польського кордону до Орліцьких гір; Велику Дештну проходьте із західного боку на 5000 футах або вище. Поверніть на схід через долини до Кралік і масиву Кралицький Снєжник, тримайтеся південніше кордону й значно вище хребтів, потім знижуйтеся на північний схід до Мікуловіце. Крейсерська висота 5000 футів. Мікуловіце — трав'яне поле біля Єсеника; гірська погода змінюється швидко."
+      }
+    },
+    {
+      "from": "LKMI",
+      "to": "LKOL",
+      "via": [
+        {
+          "name": { "en": "Praděd", "uk": "Прадід" },
+          "lat": 50.0832,
+          "lon": 17.2309,
+          "q": "Q674016"
+        },
+        {
+          "name": { "en": "Bouzov Castle", "uk": "Замок Боузов" },
+          "lat": 49.7044,
+          "lon": 16.8897,
+          "q": "Q940492"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 8 — The grandfather mountain.** Praděd means grandfather, and Klára has been waiting all week to say it: the grandfather of the Jeseníky for her grandfather in the right seat. At 1,491 metres it is the highest summit of Moravia and Silesia, easy to find thanks to the tall television tower on top.\n\nThe second control point is Bouzov, a fairy-tale castle of towers and battlements on a hill. It belonged to the Teutonic Order, which rebuilt it in romantic style at the turn of the 20th century. Then the crew descends into the fertile Haná plain to Olomouc, whose Holy Trinity Column is a UNESCO World Heritage Site.\n\n*Navigation:* from Mikulovice climb south and pass Praděd on its eastern side at 6,000 ft or above, clear of the summit and its tower. Descend south-west over the hills to Bouzov, then south-east to Olomouc. Cruise 4,500 ft, then 2,000 ft over the plain. Olomouc's airfield is a grass field west of the city.",
+        "uk": "**Завдання 8 — Гора-дід.** Прадід — означає дідусь, і Клара цілий тиждень чекала, щоб це сказати: дідусь Єсеників для її дідуся в правому кріслі. Ця вершина (1491 метр) — найвища в Моравії та Сілезії, і знайти її легко завдяки високій телевежі на вершині.\n\nДруга контрольна точка — Боузов, казковий замок із вежами й зубцями на пагорбі. Він належав Тевтонському ордену, який на межі XIX і XX століть перебудував його в романтичному стилі. Далі екіпаж спускається на родючу рівнину Гана до Оломоуца, чия колона Святої Трійці внесена до Світової спадщини ЮНЕСКО.\n\n*Навігація:* з Мікуловіце набирайте висоту на південь і пройдіть Прадід зі східного боку на 6000 футах або вище, подалі від вершини й вежі. Знижуйтеся на південний захід над пагорбами до Боузова, далі на південний схід до Оломоуца. Крейсерська висота 4500 футів, над рівниною — 2000 футів. Аеродром Оломоуца — трав'яне поле на захід від міста."
+      }
+    },
+    {
+      "from": "LKOL",
+      "to": "LKKU",
+      "via": [
+        {
+          "name": {
+            "en": "Kroměříž Archbishop's Palace",
+            "uk": "Архієпископський палац у Кромержижі"
+          },
+          "lat": 49.3003,
+          "lon": 17.3931,
+          "q": "Q200693"
+        },
+        { "airport": "LKZL", "action": "low-pass", "lat": 49.1983, "lon": 17.5178 }
+      ],
+      "briefing": {
+        "en": "**Task 9 — Gardens and factories.** A Moravian task in two moods. The first control point is Kroměříž, the summer seat of the archbishops of Olomouc, whose palace and formal gardens are a UNESCO World Heritage Site. From above, the geometric flower garden looks like a drawing on green paper.\n\nThe second mood is aviation. Near Zlín, the town the Baťa shoe company built in the 1920s and 1930s, the famous Zlín aerobatic and training aircraft have been made for decades, and Klára greets the local airfield with a low pass. The finish is Kunovice, where the Let factory builds the L-410 Turbolet commuter aircraft, flown all over the world.\n\n*Navigation:* from Olomouc fly south over the Haná plain past Přerov, keeping clear of its military zone, to Kroměříž on the Morava. Continue south-east to the Zlín airfield for a low pass, then follow the Morava valley south to Kunovice. Cruise 2,000 ft. Kunovice has a long paved runway beside the factory; follow the tower's instructions.",
+        "uk": "**Завдання 9 — Сади й заводи.** Моравське завдання у двох настроях. Перша контрольна точка — Кромержиж, літня резиденція оломоуцьких архієпископів, чий палац і регулярні сади внесені до Світової спадщини ЮНЕСКО. Згори геометричний квітковий сад схожий на малюнок на зеленому папері.\n\nДругий настрій — авіація. Біля Зліна, міста, яке взуттєва компанія «Батя» збудувала в 1920–1930-х роках, десятиліттями роблять славетні пілотажні й навчальні літаки «Злін», і Клара вітає місцевий аеродром низьким проходом. Фініш — Куновиці, де завод Let будує турбогвинтові L-410 Turbolet для місцевих ліній, що літають по всьому світу.\n\n*Навігація:* з Оломоуца на південь над рівниною Гана повз Пршеров, оминаючи його військову зону, до Кромержижа на Мораві. Далі на південний схід до аеродрому Зліна для низького проходу, потім долиною Морави на південь до Куновиць. Крейсерська висота 2000 футів. У Куновицях довга бетонна смуга біля заводу; виконуйте вказівки вежі."
+      }
+    },
+    {
+      "from": "LKKU",
+      "to": "LKBA",
+      "via": [
+        {
+          "name": { "en": "Lednice Castle", "uk": "Замок Ледніце" },
+          "lat": 48.8019,
+          "lon": 16.8053
+        }
+      ],
+      "briefing": {
+        "en": "**Task 10 — The garden of Europe.** The organisers call this the rest day task: short, gentle, over wine country. South of Kunovice the hills of Slovácko are striped with vineyards, and then the crew reaches the Lednice–Valtice area, a vast landscaped park laid out over centuries by the princes of Liechtenstein, with chateaux, ponds, follies and even a minaret. It is a UNESCO World Heritage Site.\n\nThe control point is the neo-Gothic chateau of Lednice, white towers above formal gardens and a lake. Jiří admits he has never landed at Břeclav in thirty years of rallies. Klára makes it look easy.\n\n*Navigation:* from Kunovice fly south-west over the vineyards and the Morava floodplain, keeping well clear of the Slovak and Austrian borders to the south and east. Pass the Lednice chateau and its park at 1,500 ft AGL or above, then turn east to Břeclav. Cruise 2,000 ft. Břeclav is a grass field close to the town; the borders lie only a few kilometres away.",
+        "uk": "**Завдання 10 — Сад Європи.** Організатори називають це завданням вихідного дня: коротко, лагідно, над винним краєм. На південь від Куновиць пагорби Словацька посмуговані виноградниками, а далі екіпаж виходить до Ледніце-Валтіце — величезного ландшафтного парку, який століттями облаштовували князі Ліхтенштейну, з замками, ставками, павільйонами й навіть мінаретом. Він внесений до Світової спадщини ЮНЕСКО.\n\nКонтрольна точка — неоготичний замок Ледніце: білі вежі над регулярними садами й озером. Їржі зізнається, що за тридцять років ралі жодного разу не сідав у Бржецлаві. У Клари це виходить легко.\n\n*Навігація:* з Куновиць на південний захід над виноградниками й заплавою Морави, тримаючись подалі від словацького й австрійського кордонів на півдні та сході. Замок Ледніце з парком проходьте не нижче 1500 футів над землею, потім поверніть на схід до Бржецлава. Крейсерська висота 2000 футів. Бржецлав — трав'яне поле поблизу міста; кордони лише за кілька кілометрів."
+      }
+    },
+    {
+      "from": "LKBA",
+      "to": "LKZN",
+      "via": [
+        {
+          "name": { "en": "Mikulov Castle", "uk": "Замок Мікулов" },
+          "lat": 48.8056,
+          "lon": 16.6372
+        }
+      ],
+      "briefing": {
+        "en": "**Task 11 — Limestone and wine.** West of Břeclav the flat land suddenly rises into the Pálava hills, white limestone ridges that stand above the vineyards like the backs of sleeping animals. At their foot lies Mikulov, a small town crowned by a large chateau on a rock, one of the centres of Moravian wine.\n\nThe task is a precise timing run along the border, and Jiří counts the seconds aloud. They finish at Znojmo, another wine town, standing on a high bank above the deep valley of the Dyje river.\n\n*Navigation:* from Břeclav fly west past the Nové Mlýny reservoirs to the Pálava hills and Mikulov; pass the chateau at 1,500 ft AGL or above. Continue west over the vineyards to Znojmo, staying north of the Austrian border, which runs very close along this route. Cruise 2,000 ft. Znojmo airfield is a grass field near the town.",
+        "uk": "**Завдання 11 — Вапняк і вино.** На захід від Бржецлава рівнина раптом здіймається пагорбами Палави — білими вапняковими хребтами, що стоять над виноградниками, наче спини сплячих звірів. У їхнього підніжжя лежить Мікулов — містечко, увінчане великим замком на скелі, один із центрів моравського виноробства.\n\nЗавдання — точний заїзд на час уздовж кордону, і Їржі вголос рахує секунди. Фініш — у Знаймі, ще одному винному місті, що стоїть на високому березі над глибокою долиною річки Дие.\n\n*Навігація:* з Бржецлава на захід повз водосховища Нове Мліни до пагорбів Палави й Мікулова; замок проходьте не нижче 1500 футів над землею. Далі на захід над виноградниками до Знайма, тримаючись північніше австрійського кордону, що на цьому маршруті проходить дуже близько. Крейсерська висота 2000 футів. Аеродром Знайма — трав'яне поле біля міста."
+      }
+    },
+    {
+      "from": "LKZN",
+      "to": "LKSR",
+      "via": [
+        {
+          "name": { "en": "Podyjí National Park", "uk": "Національний парк Подиї" },
+          "lat": 48.8478,
+          "lon": 15.8972,
+          "q": "Q2006345"
+        },
+        {
+          "name": { "en": "Český Krumlov Castle", "uk": "Замок Чеський Крумлов" },
+          "lat": 48.8125,
+          "lon": 14.3153,
+          "q": "Q2164919"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 12 — The long leg.** The longest task of the rally crosses from Moravia back into Bohemia. It starts over Podyjí, where the Dyje winds through a deep forested canyon that forms the border with Austria; the park on the Austrian bank is called Thayatal, and together they protect one of the best preserved river valleys in Central Europe.\n\nThen west across the quiet ponds and forests of the Bohemian–Moravian borderland to the most beautiful control point of the week: Český Krumlov, its castle and red roofs packed into a tight S-bend of the Vltava, a UNESCO World Heritage Site. Klára slows down for the photo; Jiří stops the stopwatch and takes one too.\n\n*Navigation:* from Znojmo fly west along the Dyje canyon on the Czech side, respecting the national park's minimum height. Continue west over the Jindřichův Hradec pond country to Český Krumlov; pass the town at 1,500 ft AGL or above, keeping clear of České Budějovice's control zone. Turn north-west to Strunkovice. Cruise 3,000 ft. Strunkovice is a grass strip in rolling farmland.",
+        "uk": "**Завдання 12 — Довгий етап.** Найдовше завдання ралі веде з Моравії назад до Чехії. Воно починається над Подиї, де Дие звивається глибоким лісистим каньйоном, що є кордоном з Австрією; парк на австрійському березі зветься Таяталь, і разом вони охороняють одну з найкраще збережених річкових долин Центральної Європи.\n\nДалі на захід над тихими ставками й лісами чесько-моравського пограниччя до найкрасивішої контрольної точки тижня: Чеського Крумлова, чий замок і червоні дахи втиснуті в тугий S-подібний вигин Влтави, — пам'ятки Світової спадщини ЮНЕСКО. Клара сповільнюється для фото; Їржі зупиняє секундомір і теж знімає.\n\n*Навігація:* зі Знайма на захід уздовж каньйону Дие з чеського боку, дотримуючись мінімальної висоти над національним парком. Далі на захід над ставковим краєм Їндржихова Градця до Чеського Крумлова; місто проходьте не нижче 1500 футів над землею, оминаючи контрольовану зону Чеських Будейовиць. Поверніть на північний захід до Струнковіце. Крейсерська висота 3000 футів. Струнковіце — трав'яна смуга серед хвилястих полів."
+      }
+    },
+    {
+      "from": "LKSR",
+      "to": "LKTC",
+      "via": [
+        {
+          "name": { "en": "Zvíkov Castle", "uk": "Замок Звіков" },
+          "lat": 49.4389,
+          "lon": 14.1924,
+          "q": "Q769690"
+        },
+        {
+          "name": { "en": "Orlík Castle", "uk": "Замок Орлик" },
+          "lat": 49.513,
+          "lon": 14.1705,
+          "q": "Q1013458"
+        }
+      ],
+      "briefing": {
+        "en": "**Task 13 — Home along the Vltava.** The final task follows the Vltava north, the river of Smetana's music, back to Prague. Its control points are two castles above the long Orlík reservoir: Zvíkov, a royal castle on the rocky spur where the Otava meets the Vltava, and Orlík, a white chateau that once stood high on a rock and now rises straight out of the water since the dam filled the valley in the 1960s.\n\nAt Točná, on the southern edge of Prague, the finish line is painted across the grass. Klára puts the wheels down a metre past it. Jiří writes the time on his knee board, smiles, and says nothing until the results are read out.\n\n*Navigation:* from Strunkovice fly north over Písek to the Vltava and the Orlík reservoir; pass Zvíkov and Orlík at 1,500 ft AGL or above. Follow the reservoir and the river north, staying below the Prague terminal area and outside the control zone, to Točná. Cruise 2,500 ft. Točná is a grass field on a plateau south of the city; expect club and glider traffic.",
+        "uk": "**Завдання 13 — Додому вздовж Влтави.** Останнє завдання йде за Влтавою на північ — річкою Сметанової музики — назад до Праги. Його контрольні точки — два замки над довгим Орлицьким водосховищем: Звіков, королівський замок на скелястому мисі, де Отава зливається з Влтавою, і Орлик — білий замок, що колись стояв високо на скелі, а відколи гребля в 1960-х затопила долину, здіймається просто з води.\n\nУ Точній, на південній околиці Праги, через траву намальовано фінішну лінію. Клара торкається землі за метр від неї. Їржі записує час на планшеті, усміхається й мовчить, доки не оголосять результати.\n\n*Навігація:* зі Струнковіце на північ над Пісеком до Влтави й Орлицького водосховища; Звіков і Орлик проходьте не нижче 1500 футів над землею. Далі вздовж водосховища й річки на північ, нижче термінального району Праги й поза контрольованою зоною, до Точної. Крейсерська висота 2500 футів. Точна — трав'яне поле на плато на південь від міста; чекайте клубного й планерного руху."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/%C5%BDatec",
+    "https://en.wikipedia.org/wiki/Karl%C5%A1tejn",
+    "https://en.wikipedia.org/wiki/Bouzov_Castle"
+  ]
+}

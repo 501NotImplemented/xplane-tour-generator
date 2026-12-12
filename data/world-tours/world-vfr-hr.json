@@ -1,0 +1,241 @@
+{
+  "id": "world-vfr-hr",
+  "countries": ["HR"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Croatia: The Summer Recitals",
+    "uk": "Хорватія: Літні концерти"
+  },
+  "summary": {
+    "en": "A young pianist has been booked for thirteen summer recitals across Croatia, from the plains of Slavonia to the walls of Dubrovnik, and her brother offers to fly her there. Thirteen legs past baroque towns, mountain lakes, Roman stones and islands, with a concert at the end of every one.",
+    "uk": "Молоду піаністку запросили на тринадцять літніх концертів по всій Хорватії — від рівнин Славонії до мурів Дубровника, — і брат пропонує доправляти її туди літаком. Тринадцять етапів повз барокові міста, гірські озера, римське каміння й острови, і в кінці кожного — концерт."
+  },
+  "story": {
+    "en": "Lucija Horvat grew up in Osijek, practising scales above her parents' bakery while her older brother Marko built model aircraft on the kitchen table. Twenty years later she is a concert pianist, and Marko flies a four-seat aircraft for a flying school near the city. This summer a festival agent has put together the tour of her dreams and her nightmares: thirteen recitals in thirteen towns in less than three weeks, from Slavonia in the east to Dubrovnik in the far south.\n\nBy road it would mean endless hours in a car and arriving at every concert exhausted. Marko has a better idea. With the back seats taken out, the aircraft carries two people, two suitcases, a crate of sheet music and a folding practice keyboard. He plans the route on the kitchen table where he once built his models; she plans the programmes beside him.\n\nThe programmes change with the country below. Bach and Haydn for the baroque halls of Varaždin, Chopin for a spa park in the hills, Liszt for a Roman amphitheatre in Pula, Debussy's *La cathédrale engloutie* for an island church, and at the very end, in Dubrovnik, a recital for the city's great summer festival, held among its walls and palaces every year since 1950.\n\nBetween the concerts lies Croatia from 3,000 feet: the golden valleys of Slavonia, the hills of the Zagorje, the forests of Gorski Kotar, the stone towns of Istria, the bora-swept ridge of Velebit, the lakes of Plitvice and an archipelago of a thousand islands.\n\nEach leg is a recital. Fly them in order, keep Lucija on time, and get the piano tuned before she arrives.",
+    "uk": "Луція Горват виросла в Осієку: гами над батьківською пекарнею, поки старший брат Марко клеїв моделі літаків на кухонному столі. Двадцять років по тому вона концертна піаністка, а Марко літає на чотиримісному літаку в льотній школі під містом. Цього літа фестивальний агент склав для неї тур її мрій і її кошмарів: тринадцять концертів у тринадцяти містах менш ніж за три тижні — від Славонії на сході до Дубровника на крайньому півдні.\n\nДорогою це означало б нескінченні години в машині й приїзд на кожен концерт виснаженою. Марко має кращу ідею. Без задніх сидінь літак бере двох людей, дві валізи, ящик нот і складану клавіатуру для вправ. Він прокладає маршрут на тому самому кухонному столі, де колись клеїв моделі; вона поруч складає програми.\n\nПрограми змінюються разом із країною внизу. Бах і Гайдн для барокових залів Вараждина, Шопен для курортного парку в пагорбах, Ліст для римського амфітеатру в Пулі, «Затонулий собор» Дебюссі для острівної церкви, а на самому кінці, в Дубровнику, — концерт на великому літньому фестивалі міста, що щороку з 1950-го відбувається серед його мурів і палаців.\n\nМіж концертами — Хорватія з висоти 3000 футів: золоті долини Славонії, пагорби Загір'я, ліси Горського Котару, кам'яні містечка Істрії, обвіяний борою хребет Велебіт, озера Плітвіце й архіпелаг із тисячі островів.\n\nКожен етап — концерт. Пролетіть їх по черзі, доставте Луцію вчасно й устигніть налаштувати рояль до її приїзду."
+  },
+  "legs": [
+    {
+      "from": "LDOC",
+      "to": "XLD0006",
+      "via": [
+        {
+          "name": { "en": "Đakovo Cathedral", "uk": "Собор у Джакові" },
+          "lat": 45.3088,
+          "lon": 18.4106
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 1 — The fortress on the Sava.** The tour begins gently, with a matinee in Slavonski Brod, an hour's drive from home and a short hop by air. Their mother comes along by car with a cake for the organisers and arrives before them. Marko points out that this is the last time anyone will beat them to a concert.\n\nOn the way they pass Đakovo, whose cathedral with its two tall red-brick towers rises out of the flat Slavonian fields and can be seen from far away. Slavonski Brod lies on the Sava, the river that forms the border with Bosnia and Herzegovina, and its great star-shaped fortress was built in the eighteenth century to guard the frontier. Today the recital is held inside its walls.\n\n*Navigation:* from Čepin fly south-west over the flat farmland of Slavonia to Đakovo and its twin-towered cathedral, then continue south-west to the Sava at Slavonski Brod. Cruise 2,500 ft. The border runs along the Sava: stay on the northern bank. Slavonski Brod has a grass runway.",
+        "uk": "**Концерт 1 — Фортеця на Саві.** Тур починається лагідно — з денного концерту в Славонському Броді, за годину машиною від дому й за кілька хвилин літаком. Мама їде слідом автівкою з тортом для організаторів і прибуває раніше за них. Марко зауважує, що це востаннє хтось випередить їх на концерт.\n\nДорогою вони минають Джаково, чий собор із двома високими вежами з червоної цегли підноситься над пласкими славонськими полями й видний здалеку. Славонський Брод стоїть на Саві — річці, що є кордоном із Боснією і Герцеговиною, — а його велику зірчасту фортецю збудували у XVIII столітті, щоб стерегти рубіж. Сьогодні концерт — усередині її мурів.\n\n*Навігація:* з Чепина летіть на південний захід над пласкими полями Славонії до Джакова та його двовежового собору, далі на південний захід до Сави біля Славонського Брода. Крейсерська висота 2500 футів. Кордон проходить Савою: тримайтеся північного берега. У Славонському Броді ґрунтова смуга."
+      }
+    },
+    {
+      "from": "XLD0006",
+      "to": "XLD000E",
+      "via": [
+        {
+          "name": { "en": "Požega Cathedral", "uk": "Собор у Пожезі" },
+          "lat": 45.3331,
+          "lon": 17.6783,
+          "q": "Q386528"
+        },
+        {
+          "name": { "en": "Papuk", "uk": "Гори Папук" },
+          "lat": 45.5333,
+          "lon": 17.65,
+          "q": "Q1778649"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 2 — The golden valley.** The Romans called the Požega basin *Vallis Aurea*, the golden valley, and in late summer, with the wheat ripe and the vineyards heavy on the slopes, it still deserves the name. The old town of Požega sits in the middle of it, its cathedral of St Teresa above the baroque square.\n\nNorth of the valley rise the forested hills of Papuk, a nature park and geopark of beech woods, old volcanic rock and streams. On the far side lies Daruvar, a spa town where people have bathed in warm springs since Roman times. Lucija plays Chopin in the spa park under the plane trees, with the windows of the old bath-house open to the evening.\n\n*Navigation:* fly north-west from Slavonski Brod over the low hills into the Požega valley and find the town and its cathedral. Then cross the Papuk hills to the north — they reach about 950 m, so cruise 4,500 ft — and descend north-west to Daruvar. The Daruvar airfield has a short grass runway of about 600 m: land carefully.",
+        "uk": "**Концерт 2 — Золота долина.** Римляни називали Пожезьку улоговину *Vallis Aurea* — золотою долиною, і наприкінці літа, коли достигає пшениця, а виноградники на схилах важчають від грон, вона й досі заслуговує на цю назву. Посередині лежить старе місто Пожега з собором святої Терези над бароковою площею.\n\nНа північ від долини здіймаються лісисті пагорби Папука — природний парк і геопарк букових лісів, давніх вулканічних порід і струмків. По той бік лежить Дарувар — курортне містечко, де люди купаються в теплих джерелах іще з римських часів. Луція грає Шопена в курортному парку під платанами, і вікна старої купальні відчинені у вечір.\n\n*Навігація:* летіть на північний захід від Славонського Брода над низькими пагорбами в Пожезьку долину й знайдіть місто та собор. Потім перетніть пагорби Папука на півночі — вони сягають близько 950 м, тож крейсерська висота 4500 футів — і знижуйтеся на північний захід до Дарувара. В аеродромі Дарувар коротка ґрунтова смуга близько 600 м: сідайте обережно."
+      }
+    },
+    {
+      "from": "XLD000E",
+      "to": "LDVA",
+      "via": [
+        {
+          "name": { "en": "Kalnik", "uk": "Гора Кальник" },
+          "lat": 46.1395,
+          "lon": 16.4585,
+          "q": "Q2608471"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 3 — The baroque capital.** For a few years in the eighteenth century Varaždin was the capital of Croatia, until a great fire in 1776 destroyed much of the town and the government moved to Zagreb. What was rebuilt is one of the finest baroque towns in central Europe: palaces, churches, a white castle in a ring of earthworks, and every autumn a festival of baroque music. Lucija plays Bach and Haydn in a palace hall where candles once lit the keyboard.\n\nOn the way the ridge of Kalnik rises out of the hills, with the ruins of an old fortress on its rocks. Marko flies past it and down into the Drava plain, where Varaždin's towers appear in the haze.\n\n*Navigation:* from Daruvar fly north-west over the hills of Bilogora and the plain around Bjelovar to the Kalnik ridge, pass beside it, then descend north to the Drava plain and Varaždin. Cruise 3,000 ft. Varaždin airport lies just east of the town, with a paved runway.",
+        "uk": "**Концерт 3 — Барокова столиця.** Кілька років у XVIII столітті Вараждин був столицею Хорватії — аж поки 1776 року велика пожежа не знищила значну частину міста, а уряд не переїхав до Загреба. Те, що відбудували, — одне з найкращих барокових міст Центральної Європи: палаци, церкви, білий замок у кільці земляних валів, а щоосені — фестиваль барокової музики. Луція грає Баха й Гайдна в палацовій залі, де колись клавіатуру освітлювали свічки.\n\nДорогою з пагорбів виростає хребет Кальник із руїнами старої фортеці на скелях. Марко пролітає повз нього й знижується до Дравської рівнини, де в серпанку з'являються вежі Вараждина.\n\n*Навігація:* з Дарувара летіть на північний захід над пагорбами Білогори й рівниною довкола Бєловара до хребта Кальник, пройдіть збоку від нього, далі знижуйтеся на північ до Дравської рівнини й Вараждина. Крейсерська висота 3000 футів. Аеропорт Вараждин лежить одразу на схід від міста; смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LDVA",
+      "to": "XLD0009",
+      "via": [
+        {
+          "name": { "en": "Medvedgrad", "uk": "Фортеця Медведград" },
+          "lat": 45.8695,
+          "lon": 15.9408,
+          "q": "Q1013127"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 4 — Under the bear mountain.** Zagreb is the one city on the tour where Lucija is not the main attraction: she plays a lunchtime concert in a small hall of the music academy, where she studied, for students who are on holiday and came anyway. Afterwards her old professor tells her that her left hand is still lazy in the Haydn. She laughs all the way back to the airfield.\n\nThe flight from Varaždin crosses the green hills of the Zagorje and then the forested ridge of Medvednica, the \"bear mountain\" that rises above the capital. On its southern slope stands Medvedgrad, a fortress built in the thirteenth century after the Mongol invasion, its restored walls looking down on the whole city.\n\n*Navigation:* fly south-west from Varaždin over the Zagorje hills to Medvednica, pass beside Medvedgrad on the southern slope, then descend south-west to Lučko on the western edge of Zagreb. Cruise 3,500 ft over the ridge. Stay outside Zagreb airport's controlled airspace to the south-east. Lučko has a grass runway.",
+        "uk": "**Концерт 4 — Під ведмежою горою.** Загреб — єдине місто туру, де Луція не головна подія: вона грає обідній концерт у невеликій залі музичної академії, де навчалася, для студентів, які на канікулах, але все одно прийшли. Потім її колишній професор каже, що її ліва рука досі лінується в Гайдні. Вона сміється всю дорогу назад до аеродрому.\n\nПереліт із Вараждина перетинає зелені пагорби Загір'я, а тоді лісистий хребет Медведниця — «ведмежу гору», що здіймається над столицею. На її південному схилі стоїть Медведград — фортеця, зведена в XIII столітті після монгольської навали; її відновлені мури дивляться згори на все місто.\n\n*Навігація:* летіть на південний захід від Вараждина над пагорбами Загір'я до Медведниці, пройдіть збоку від Медведграда на південному схилі, далі знижуйтеся на південний захід до Лучка на західній околиці Загреба. Над хребтом 3500 футів. Тримайтеся поза контрольованим простором аеропорту Загреба на південному сході. У Лучку ґрунтова смуга."
+      }
+    },
+    {
+      "from": "XLD0009",
+      "to": "LDRG",
+      "via": [
+        {
+          "name": { "en": "Dubovac Castle, Karlovac", "uk": "Замок Дубовац, Карловац" },
+          "lat": 45.495,
+          "lon": 15.528,
+          "q": "Q5311089"
+        },
+        {
+          "name": { "en": "Risnjak National Park", "uk": "Національний парк Рісняк" },
+          "lat": 45.431,
+          "lon": 14.651,
+          "q": "Q631183"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 5 — Over the lynx forest.** Between the plains and the sea stands a wall of forest. Marko has been warning Lucija about it for a week: Gorski Kotar, the mountain district, is beautiful, cool and often full of cloud, and it is the first real mountain crossing of the tour.\n\nThey leave Zagreb past Karlovac, a star-shaped fortress town founded in 1579 where four rivers meet, with the castle of Dubovac on its hill above. Then the forests begin: beech and fir, deep valleys, small lakes and, in the middle, Risnjak National Park, named after the lynx, *ris*, that still lives in its woods. Beyond the last ridge the land drops away and suddenly there is the sea, the Kvarner Gulf and the islands, shining below.\n\nTonight's recital is in Rijeka, the port city below the airfield.\n\n*Navigation:* fly south-west from Lučko to Karlovac and Dubovac Castle, then west over the forests of Gorski Kotar, passing beside the Risnjak massif (over 1,500 m). Descend west to the Grobnik plateau. Cruise 6,000 ft over the mountains; check for cloud on the ridges. Grobnik airfield lies beside a motor racing circuit north of Rijeka.",
+        "uk": "**Концерт 5 — Над рисячим лісом.** Між рівнинами й морем стоїть стіна лісу. Марко тиждень попереджав про неї Луцію: Горський Котар, гірський край, — гарний, прохолодний і часто повний хмар; це перший справжній гірський переліт туру.\n\nВони залишають Загреб повз Карловац — зірчасте місто-фортецю, засноване 1579 року там, де сходяться чотири річки, із замком Дубовац на пагорбі над ним. Далі починаються ліси: бук і ялиця, глибокі долини, невеликі озера, а посередині — Національний парк Рісняк, названий на честь рисі, *ris*, що досі живе в його лісах. За останнім хребтом земля обривається, і раптом унизу виблискує море — затока Кварнер і острови.\n\nСьогоднішній концерт — у Рієці, портовому місті під аеродромом.\n\n*Навігація:* летіть на південний захід від Лучка до Карловаца й замку Дубовац, далі на захід над лісами Горського Котару, проходячи збоку від масиву Рісняк (понад 1500 м). Знижуйтеся на захід до плато Гробник. Над горами 6000 футів; перевіряйте хмари на хребтах. Аеродром Гробник лежить поруч з автомотодромом на північ від Рієки."
+      }
+    },
+    {
+      "from": "LDRG",
+      "to": "LDPV",
+      "via": [{ "name": { "en": "Motovun", "uk": "Мотовун" }, "lat": 45.3367, "lon": 13.8286 }],
+      "briefing": {
+        "en": "**Recital 6 — The hill town.** Istria is a peninsula of red earth, vineyards, olive groves and stone towns perched on hilltops, and Motovun is the most perfect of them: a ring of medieval walls around the summit of a hill above the forests of the Mirna valley, famous for its truffles and for a summer film festival. Lucija's recital is in the town square, with the audience on the steps of the church and swallows overhead.\n\nThey fly in from Rijeka over the Učka ridge and the high plateau of inner Istria, circle the town once — Marko cannot resist — and land on the coast at Vrsar, a fishing village turned resort, from where a car takes them back up the hill.\n\n*Navigation:* from Grobnik fly west past Rijeka, cross the Učka mountain (about 1,400 m; cruise 5,500 ft) and continue west over inner Istria to Motovun on its hill above the Mirna valley. Then descend south-west to the coast at Vrsar. Vrsar has a short paved runway of about 700 m inland from the village.",
+        "uk": "**Концерт 6 — Місто на пагорбі.** Істрія — півострів червоної землі, виноградників, оливкових гаїв і кам'яних містечок на вершинах пагорбів, і Мотовун — найдосконаліше з них: кільце середньовічних мурів довкола вершини над лісами долини Мирни, знане своїми трюфелями й літнім кінофестивалем. Луція грає на міській площі; публіка сидить на сходах церкви, а над головами снують ластівки.\n\nВони прилітають із Рієки над хребтом Учка й високим плато внутрішньої Істрії, раз обкружляють містечко — Марко не може втриматися — і сідають на узбережжі у Врсарі, рибальському селі, що стало курортом. Звідти машина везе їх назад нагору.\n\n*Навігація:* з Гробника летіть на захід повз Рієку, перетніть гору Учка (близько 1400 м; крейсерська висота 5500 футів) і далі на захід над внутрішньою Істрією до Мотовуна на пагорбі над долиною Мирни. Потім знижуйтеся на південний захід до узбережжя біля Врсара. У Врсарі коротка смуга з твердим покриттям близько 700 м углибині від села."
+      }
+    },
+    {
+      "from": "LDPV",
+      "to": "LDLO",
+      "via": [
+        { "name": { "en": "Pula Arena", "uk": "Амфітеатр у Пулі" }, "lat": 44.8731, "lon": 13.85 }
+      ],
+      "briefing": {
+        "en": "**Recital 7 — Liszt for the Romans.** The Pula Arena is one of the largest surviving Roman amphitheatres in the world, built in the first century, its three tiers of white limestone arches still standing on the edge of the harbour. Gladiators once fought here; today it hosts concerts and a film festival. Lucija plays Liszt there on a warm night, and the stone carries every note to the top row. It is the only concert of the tour she will not talk about afterwards, because she cannot find the words.\n\nThe next morning they fly the island hop to Lošinj, where an ancient Greek bronze statue of an athlete was raised from the seabed in 1999. The Apoxyomenos, carefully restored, is now displayed in Mali Lošinj.\n\n*Navigation:* fly south from Vrsar along the west coast of Istria to Pula and circle the arena by the harbour, keeping clear of Pula airport's controlled airspace to the east. Then cross the Kvarner channel south-east to the island of Lošinj. Cruise 2,500 ft, higher over the open water. Lošinj airport lies in the middle of the island, with a short paved runway.",
+        "uk": "**Концерт 7 — Ліст для римлян.** Амфітеатр у Пулі — один із найбільших збережених римських амфітеатрів світу, зведений у І столітті; три яруси його арок із білого вапняку досі стоять на краю гавані. Колись тут билися гладіатори; сьогодні тут концерти й кінофестиваль. Луція грає там Ліста теплої ночі, і камінь доносить кожну ноту до верхнього ряду. Це єдиний концерт туру, про який вона потім не розповідатиме, — бо не знайде слів.\n\nНаступного ранку вони перелітають на острів Лошинь, де 1999 року з морського дна підняли давньогрецьку бронзову статую атлета. Ретельно відреставрований Апоксіомен тепер виставлений у Малому Лошині.\n\n*Навігація:* летіть на південь від Врсара вздовж західного берега Істрії до Пули й обкружляйте амфітеатр біля гавані, тримаючись осторонь контрольованого простору аеропорту Пули на сході. Далі перетніть Кварнерську протоку на південний схід до острова Лошинь. Крейсерська висота 2500 футів, над відкритою водою вище. Аеропорт Лошинь посередині острова, смуга коротка, з твердим покриттям."
+      }
+    },
+    {
+      "from": "LDLO",
+      "to": "LDRO",
+      "via": [
+        {
+          "name": { "en": "Rab", "uk": "Острів Раб" },
+          "lat": 44.7694,
+          "lon": 14.7742,
+          "q": "Q13277"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 8 — Across the bora wall.** The town of Rab, on the island of the same name, is known for the four bell towers that rise above its old roofs along a narrow peninsula, and from the air they look like the masts of a ship. Lucija plays in one of its churches before lunch: Debussy, *La cathédrale engloutie*, the sunken cathedral rising out of the sea.\n\nThen comes the leg Marko has worried about since the planning began. Between the islands and the interior stands the Velebit, a bare limestone ridge that runs along the coast for well over a hundred kilometres. When the bora blows down from it, the cold wind can lash the sea white and throw a small aircraft about like a leaf. Today the air is still, and they cross into the high green valley of the Gacka river at Otočac, a different world from the sea an hour before.\n\n*Navigation:* from Lošinj fly north-east over Cres to Rab and circle the town's bell towers, then cross the channel to the mainland and climb over the Velebit north of Senj. Do not attempt this crossing when the bora blows. Cruise 6,000 ft. Otočac lies at about 1,500 ft in the Gacka valley, with a grass runway.",
+        "uk": "**Концерт 8 — Через стіну бори.** Місто Раб на однойменному острові знане чотирма дзвіницями, що здіймаються над старими дахами вздовж вузького півострова; згори вони схожі на щогли корабля. Луція грає в одній із його церков перед обідом: Дебюссі, «Затонулий собор», що виринає з моря.\n\nА далі — етап, через який Марко хвилювався від самого початку планування. Між островами й материком стоїть Велебіт — голий вапняковий хребет, що тягнеться вздовж узбережжя на добрих сотню з гаком кілометрів. Коли з нього дме бора, холодний вітер шмагає море до білого й кидає легкий літак, наче листок. Сьогодні повітря спокійне, і вони перелітають у високу зелену долину річки Гацка біля Оточаца — зовсім інший світ, ніж море годину тому.\n\n*Навігація:* з Лошиня летіть на північний схід над Цресом до Раба й обкружляйте дзвіниці міста, тоді перетніть протоку до материка й наберіть висоту над Велебітом на північ від Сеня. Не пробуйте цей переліт, коли дме бора. Крейсерська висота 6000 футів. Оточац лежить приблизно на 1500 футах у долині Гацки; смуга ґрунтова."
+      }
+    },
+    {
+      "from": "LDRO",
+      "to": "LDZU",
+      "via": [
+        { "name": { "en": "Plitvice Lakes", "uk": "Плітвицькі озера" }, "lat": 44.88, "lon": 15.6 }
+      ],
+      "briefing": {
+        "en": "**Recital 9 — Water music.** The day off. There is no concert in Udbina, only a night's rest in the quiet uplands of Lika, and Marko has planned the leg so that his sister can see the most famous landscape in the country from above. The Plitvice Lakes are sixteen terraced lakes joined by waterfalls, set in a deep forested valley, the water blue, green and turquoise as it runs over barriers of travertine; the park was among the first places in the world to be added to the UNESCO World Heritage list, in 1979.\n\nLucija spends the flight with her face against the window and says that if she could play what she sees, she would never need another programme.\n\n*Navigation:* fly east from Otočac over the forested hills to the Plitvice Lakes and follow the valley of the lakes south at a respectful height — it is a national park, so stay at least 2,000 ft above the ground. Then continue south over the Krbava field to Udbina. Cruise 4,500 ft. Udbina lies at about 2,400 ft on a high plain, with a long paved runway.",
+        "uk": "**Концерт 9 — Музика води.** Вихідний. В Удбіні концерту немає — лише ночівля в тихих нагір'ях Ліки, і Марко спланував етап так, щоб сестра побачила згори найвідоміший краєвид країни. Плітвицькі озера — шістнадцять терасових озер, з'єднаних водоспадами, у глибокій лісистій долині; вода блакитна, зелена й бірюзова, переливається через загати з травертину. Парк був серед перших місць у світі, внесених до Списку світової спадщини ЮНЕСКО, — 1979 року.\n\nЛуція весь переліт сидить, притулившись обличчям до вікна, і каже, що якби могла зіграти те, що бачить, їй більше ніколи не знадобилася б інша програма.\n\n*Навігація:* летіть на схід від Оточаца над лісистими пагорбами до Плітвицьких озер і йдіть долиною озер на південь на шанобливій висоті — це національний парк, тож тримайтеся щонайменше 2000 футів над землею. Далі на південь над Крбавським полем до Удбіни. Крейсерська висота 4500 футів. Удбіна лежить приблизно на 2400 футах на високій рівнині; смуга довга, бетонна."
+      }
+    },
+    {
+      "from": "LDZU",
+      "to": "LDZD",
+      "via": [
+        {
+          "name": { "en": "Paklenica National Park", "uk": "Національний парк Пакленіца" },
+          "lat": 44.4436,
+          "lon": 15.2902,
+          "q": "Q732723"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 10 — The organ of the sea.** In Zadar the sea plays its own music. On the waterfront of the old town, in 2005, an architect built a set of marble steps down to the water with pipes beneath them, and the waves push air through the pipes to sound long, soft chords that never repeat. Next to it a great circle of solar panels, the *Greeting to the Sun*, lights up at dusk. Lucija sits on the steps for an hour before her concert, listening, and opens her recital with a slow improvisation on what she heard.\n\nTo get there they cross the Velebit again, this time from the land side, past the canyons of Paklenica, two deep gorges cut into the mountain's seaward face and loved by climbers.\n\n*Navigation:* from Udbina fly south-west, climbing to cross the southern Velebit (its highest peaks reach about 1,750 m), and descend past the gorges of Paklenica towards the coast. Then follow the coast south-east to Zadar. Cruise 7,500 ft over the ridge; beware of the bora and of turbulence on the lee side. Zadar is a controlled international airport east of the city.",
+        "uk": "**Концерт 10 — Орган моря.** У Задарі море грає власну музику. 2005 року на набережній старого міста архітектор збудував мармурові сходи до води з трубами під ними, і хвилі проганяють крізь труби повітря, видобуваючи довгі тихі акорди, що ніколи не повторюються. Поруч велике коло сонячних панелей — «Привітання Сонцю» — засвічується в сутінках. Луція годину сидить на сходах перед концертом, слухаючи, і відкриває виступ повільною імпровізацією на почуте.\n\nЩоб дістатися туди, вони знову перетинають Велебіт — цього разу з боку суходолу — повз каньйони Пакленіци, дві глибокі ущелини, врізані в морський схил гори й улюблені скелелазами.\n\n*Навігація:* з Удбіни летіть на південний захід, набираючи висоту, щоб перетнути південний Велебіт (його найвищі вершини сягають близько 1750 м), і знижуйтеся повз ущелини Пакленіци до узбережжя. Далі вздовж берега на південний схід до Задара. Над хребтом 7500 футів; остерігайтеся бори й турбулентності з підвітряного боку. Задар — контрольований міжнародний аеропорт на схід від міста."
+      }
+    },
+    {
+      "from": "LDZD",
+      "to": "XLD000A",
+      "via": [
+        {
+          "name": { "en": "Šibenik Cathedral", "uk": "Собор Святого Якова в Шибенику" },
+          "lat": 43.7356,
+          "lon": 15.8892,
+          "q": "Q391973"
+        },
+        {
+          "name": { "en": "Krka National Park", "uk": "Національний парк Крка" },
+          "lat": 43.8019,
+          "lon": 15.9728,
+          "q": "Q828155"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 11 — Stone and water.** The Cathedral of St James in Šibenik is built entirely of stone, even its vaults and dome, and around its outside runs a frieze of seventy-one carved stone heads — portraits, people say, of the townsfolk of the fifteenth century. It is a World Heritage Site, and Lucija's programme for Sinj tonight includes a piece she first played there as a student.\n\nInland from Šibenik the river Krka cuts a canyon through the karst and tumbles over a series of travertine falls, the largest of them Skradinski buk, a staircase of cascades. Beyond it lie the hills of the Dalmatian hinterland and the town of Sinj, famous for the Alka, a knights' tournament held every August since the eighteenth century in memory of a victory over the Ottoman army in 1715.\n\n*Navigation:* fly south-east from Zadar along the coast past the islands to Šibenik, then turn inland up the Krka canyon to the waterfalls. Continue east-south-east over the karst plateau to Sinj. Cruise 3,500 ft. Sinj lies at about 1,000 ft in a wide field surrounded by mountains, with a grass runway.",
+        "uk": "**Концерт 11 — Камінь і вода.** Собор Святого Якова в Шибенику збудовано цілком із каменю — навіть склепіння й баню, а довкола його зовнішніх стін тягнеться фриз із сімдесяти однієї кам'яної голови: портрети, кажуть, городян XV століття. Це об'єкт Світової спадщини, і в сьогоднішній програмі Луції в Сині є твір, який вона вперше зіграла там іще студенткою.\n\nУглиб суходолу від Шибеника ріка Крка прорізає каньйон у карсті й спадає низкою травертинових водоспадів, найбільший із яких — Скрадинський бук, сходи з каскадів. За ним лежать пагорби далматинського запілля й місто Синь, знане Алкою — лицарським турніром, що його щосерпня з XVIII століття проводять на пам'ять про перемогу над османським військом 1715 року.\n\n*Навігація:* летіть на південний схід від Задара вздовж берега повз острови до Шибеника, далі поверніть углиб суходолу вгору каньйоном Крки до водоспадів. Потім на схід-південний схід над карстовим плато до Синя. Крейсерська висота 3500 футів. Синь лежить приблизно на 1000 футах у широкому полі, оточеному горами; смуга ґрунтова."
+      }
+    },
+    {
+      "from": "XLD000A",
+      "to": "LDSH",
+      "via": [
+        {
+          "name": { "en": "Diocletian's Palace, Split", "uk": "Палац Діоклетіана, Спліт" },
+          "lat": 43.5083,
+          "lon": 16.44
+        },
+        {
+          "name": { "en": "Vidova gora", "uk": "Гора Відова" },
+          "lat": 43.2797,
+          "lon": 16.6198,
+          "q": "Q1748837"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 12 — The oldest stage.** The Roman emperor Diocletian built his retirement palace on the shore at Split around the year 300, and the city later grew up inside its walls: from the air you can still see the rectangle of the palace, with streets, houses and a cathedral packed inside it. Then across the channel to Brač, whose white stone, people say, was used far beyond the island, and past Vidova gora, the highest summit of all the Adriatic islands.\n\nOn Hvar, Lucija plays in the theatre of Hvar town, opened in 1612 and one of the oldest public theatres in Europe. The hall is small, the seats are wooden and the heat is fierce, and it is, she says afterwards, the best audience of the tour.\n\n*Navigation:* from Sinj fly south over the coastal mountains to Split — stay clear of Split airport's controlled airspace to the west — and circle the old town with Diocletian's Palace. Cross the channel to Brač, pass beside Vidova gora (778 m) and descend over the channel to Hvar. Cruise 3,500 ft. The Hvar airfield is a short grass strip of about 750 m in the island's interior.",
+        "uk": "**Концерт 12 — Найстаріша сцена.** Римський імператор Діоклетіан збудував собі палац для спокійної старості на березі у Спліті близько 300 року, а згодом місто виросло всередині його мурів: згори досі видно прямокутник палацу з вулицями, будинками й собором, щільно вписаними в нього. Далі через протоку на Брач, чий білий камінь, кажуть, вивозили далеко за межі острова, і повз Відову гору — найвищу вершину всіх адріатичних островів.\n\nНа Хварі Луція грає в театрі міста Хвар, відкритому 1612 року, — одному з найстаріших громадських театрів Європи. Зала маленька, крісла дерев'яні, спека нестерпна, і це, каже вона потім, найкраща публіка туру.\n\n*Навігація:* із Синя летіть на південь над прибережними горами до Спліта — тримайтеся осторонь контрольованого простору аеропорту Спліта на заході — й обкружляйте старе місто з палацом Діоклетіана. Перетніть протоку до Брача, пройдіть збоку від Відової гори (778 м) і знижуйтеся над протокою до Хвара. Крейсерська висота 3500 футів. Аеродром Хвар — коротка ґрунтова смуга близько 750 м усередині острова."
+      }
+    },
+    {
+      "from": "LDSH",
+      "to": "LDDU",
+      "via": [
+        { "name": { "en": "Korčula Town", "uk": "Місто Корчула" }, "lat": 42.9617, "lon": 17.1356 },
+        {
+          "name": { "en": "Mljet National Park", "uk": "Національний парк Млєт" },
+          "lat": 42.7817,
+          "lon": 17.3852,
+          "q": "Q1574010"
+        }
+      ],
+      "briefing": {
+        "en": "**Recital 13 — Within the walls.** The last leg follows the islands south: Korčula, whose old town fills a small peninsula with streets laid out like the bones of a fish to break the wind, and Mljet, long and green, its western end a national park around two saltwater lakes with a monastery on an islet in the larger one. Then the coast, the bridge, and the city itself, Dubrovnik, enclosed by walls nearly two kilometres around, the domes and red roofs packed inside them.\n\nThe Dubrovnik Summer Festival has been held every year since 1950, in courtyards, squares and churches all over the old city. Lucija plays in the atrium of the Rector's Palace on the last night of the tour. Their mother has flown down by airliner for it, and this time, Marko notes with satisfaction, she arrives after them.\n\n*Navigation:* from Hvar fly south-east to the island of Korčula and its old town, then along the north side of Mljet over the national park. Continue south-east along the coast to Dubrovnik and the airport at Čilipi, south-east of the city. Cruise 3,000 ft. Dubrovnik is a busy controlled international airport: call early and expect sequencing.",
+        "uk": "**Концерт 13 — У мурах.** Останній етап іде островами на південь: Корчула, чиє старе місто заповнює невеликий півострів вулицями, прокладеними, мов кістки риби, щоб ламати вітер, і Млєт — довгий і зелений, із національним парком на західному кінці довкола двох солоних озер і монастирем на острівці посеред більшого з них. Далі узбережжя, міст і саме місто — Дубровник, оперезаний мурами завдовжки майже два кілометри, з банями й червоними дахами, щільно втиснутими всередину.\n\nДубровницький літній фестиваль щороку з 1950-го відбувається в дворах, на площах і в церквах усього старого міста. Луція грає в атріумі Палацу ректорів в останній вечір туру. Мама прилетіла на нього лайнером — і цього разу, із задоволенням зауважує Марко, прибуває після них.\n\n*Навігація:* з Хвара летіть на південний схід до острова Корчула та його старого міста, далі вздовж північного боку Млєта над національним парком. Потім на південний схід уздовж узбережжя до Дубровника й аеропорту в Чиліпах, на південний схід від міста. Крейсерська висота 3000 футів. Дубровник — жвавий контрольований міжнародний аеропорт: виходьте на зв'язок заздалегідь і будьте готові до черговості."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vara%C5%BEdin",
+    "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+    "https://en.wikipedia.org/wiki/Sea_organ",
+    "https://en.wikipedia.org/wiki/Sinjska_alka",
+    "https://en.wikipedia.org/wiki/Dubrovnik_Summer_Festival",
+    "https://en.wikipedia.org/wiki/Croatian_Apoxyomenos"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "world-vfr-ng",
+  "countries": ["NG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Nigeria: The Last Tour of the Starlight Rhythm Aces",
+    "uk": "Нігерія: Останні гастролі «Зоряних тузів ритму»"
+  },
+  "summary": {
+    "en": "In the 1960s a highlife band crossed Nigeria in a battered bus, playing a different town every night. Sixty years later the band's old trumpeter flies the same tour with his granddaughter at the controls: ten legs from Lagos past sacred groves, ancient city walls, the Niger and the Benue, up to the cool Jos Plateau and the rocks of Abuja.",
+    "uk": "У 1960-х гурт хайлайфу перетинав Нігерію в пошарпаному автобусі й щовечора грав в іншому місті. Через шістдесят років старий трубач гурту пролітає ті самі гастролі — за штурвалом його онука: десять етапів від Лагоса повз священні гаї, давні міські мури, Нігер і Бенуе, аж до прохолодного плато Джос і скель Абуджі."
+  },
+  "story": {
+    "en": "Adaeze grew up with her grandfather's stories the way other children grow up with fairy tales. Before she was born, before her mother was born, Papa Chike played trumpet in a highlife band called the Starlight Rhythm Aces. Highlife was the sound of West Africa in those years — horns, guitars and dance rhythms in hotel ballrooms and open-air clubs — and the Aces travelled the country in a bus with their instruments roped to the roof.\n\nHe still has the tour poster, folded into sixteen and soft as cloth. It lists the towns of one long season: Lagos, Abeokuta, Ibadan, Osogbo, Ilorin, Akure, Benin City, Onitsha, Enugu, Makurdi, Jos, and a last show at a place that was then only open savanna beside a great rock and is now the capital, Abuja.\n\nAdaeze has just earned her commercial licence. For Papa Chike's birthday she hires a four-seat aircraft and puts the poster on the kitchen table. \"We are going on tour,\" she says. The roads that took the band a whole season now take two weeks of short flights. He brings his trumpet anyway.\n\nThe route crosses almost every landscape of southern and central Nigeria: the lagoons of Lagos, the forest and cocoa country of the south-west, the sacred grove of Osun, the moats of old Benin, the wide brown Niger and the Benue, the green hills of the east, and finally the cool grassland of the Jos Plateau. At every stop Papa Chike tells a story — of a stage, a dance hall, a song — and Adaeze writes them down. Fly the tour in order, one show a day, and let an old trumpeter hear his music in the places where it was first played.",
+    "uk": "Адаезе росла з дідусевими історіями так, як інші діти ростуть із казками. Ще до її народження, ще до народження її мами, тато Чіке грав на трубі в гурті хайлайфу «Зоряні тузи ритму». Хайлайф тоді був звуком Західної Африки — духові, гітари й танцювальні ритми в готельних залах і клубах просто неба, — і «Тузи» їздили країною в автобусі з інструментами, прив'язаними до даху.\n\nВін досі зберігає гастрольну афішу, складену вшістнадцятеро й м'яку, мов тканина. На ній — міста одного довгого сезону: Лагос, Абеокута, Ібадан, Осогбо, Ілорин, Акуре, Бенін-Сіті, Оніча, Енугу, Макурді, Джос і останній концерт у місці, що тоді було лише відкритою саваною біля великої скелі, а тепер стало столицею — Абуджею.\n\nАдаезе щойно отримала комерційну ліцензію. На дідусів день народження вона орендує чотиримісний літак і кладе афішу на кухонний стіл. «Ми їдемо на гастролі», — каже вона. Дороги, на які гурт витратив цілий сезон, тепер займуть два тижні коротких перельотів. Трубу він однаково бере із собою.\n\nМаршрут перетинає майже всі краєвиди південної й центральної Нігерії: лагуни Лагоса, ліси й какаові плантації південного заходу, священний гай Осун, рови старого Беніну, широкий бурий Нігер і Бенуе, зелені пагорби сходу й, нарешті, прохолодні луки плато Джос. На кожній зупинці тато Чіке розповідає історію — про сцену, танцювальну залу, пісню, — а Адаезе записує. Пролетіть гастролі по черзі, один концерт на день, і дайте старому трубачеві почути свою музику там, де її вперше заграли."
+  },
+  "legs": [
+    {
+      "from": "DNMM",
+      "to": "DNIB",
+      "via": [
+        {
+          "name": { "en": "Olumo Rock, Abeokuta", "uk": "Скеля Олумо, Абеокута" },
+          "lat": 7.1673,
+          "lon": 3.3426
+        }
+      ],
+      "briefing": {
+        "en": "**Show 1 — From the lagoon to the rock.** The tour begins where the Aces began, in Lagos, a city of lagoons, bridges and endless traffic, where highlife bands played the night away in the clubs of the 1960s. Adaeze climbs out over the lagoon and heads north over the forest to Abeokuta. Its landmark is Olumo Rock, a granite outcrop that gave the Egba people refuge in the wars of the nineteenth century; the town grew up around it. \"We played in a hall just below the rock,\" says Papa Chike, \"and the drummer climbed it the next morning for a bet.\" Then on to Ibadan, the sprawling city of rust-brown roofs, home of the University of Ibadan, founded in 1948.\n\n*Navigation:* depart Lagos to the north under ATC instructions, then fly north over farmland and forest to Abeokuta, cruising 2,500 ft. Orbit Olumo Rock at 1,500 ft above the town, then head north-east to Ibadan. Ibadan's paved runway lies east of the city at about 700 ft.",
+        "uk": "**Концерт 1 — Від лагуни до скелі.** Гастролі починаються там, де почалися «Тузи», — у Лагосі, місті лагун, мостів і нескінченних заторів, де гурти хайлайфу в клубах 1960-х грали до ранку. Адаезе набирає висоту над лагуною й бере на північ над лісом до Абеокути. Її прикмета — скеля Олумо, гранітний виступ, що в XIX столітті, у часи воєн, дав прихисток народу егба; місто виросло довкола неї. «Ми грали в залі просто під скелею, — каже тато Чіке, — а наш барабанщик наступного ранку видерся на неї на спір». Далі — до Ібадана, розлогого міста іржаво-брунатних дахів, де розташований Ібаданський університет, заснований 1948 року.\n\n*Навігація:* вилітайте з Лагоса на північ за вказівками диспетчера, далі на північ над полями й лісом до Абеокути, крейсерська висота 2500 футів. Облетіть скелю Олумо на 1500 футах над містом, тоді курс на північний схід до Ібадана. Смуга Ібадана з твердим покриттям — на схід від міста, на висоті близько 700 футів."
+      }
+    },
+    {
+      "from": "DNIB",
+      "to": "DNIL",
+      "via": [
+        {
+          "name": { "en": "Osun-Osogbo Sacred Grove", "uk": "Священний гай Осун-Осогбо" },
+          "lat": 7.7549,
+          "lon": 4.5506,
+          "q": "Q621498"
+        }
+      ],
+      "briefing": {
+        "en": "**Show 2 — The sacred grove.** Beside the town of Osogbo, along the Osun River, lies one of the last stretches of primary forest in southern Nigeria: the Osun-Osogbo Sacred Grove, dedicated to the river goddess Osun and dotted with shrines and sculptures. Much of the modern artwork in it was created by a circle of artists around the Austrian-born Susanne Wenger, who lived in Osogbo for decades. The grove became a UNESCO World Heritage Site in 2005, and every August a great festival procession comes down to the river. Papa Chike remembers Osogbo as a town of painters and musicians. Then the forest thins into savanna towards Ilorin.\n\n*Navigation:* fly north-east from Ibadan over forest and farmland to Osogbo, cruising 3,000 ft. The grove is a dark green patch along the river south of the town; overfly it no lower than 2,000 ft above the ground. Then turn north to Ilorin. Ilorin's long paved runway lies south of the city at about 1,100 ft.",
+        "uk": "**Концерт 2 — Священний гай.** Біля міста Осогбо, уздовж річки Осун, лежить одна з останніх ділянок первісного лісу на півдні Нігерії — священний гай Осун-Осогбо, присвячений богині ріки Осун і всіяний святилищами та скульптурами. Чималу частину сучасних творів у ньому створило коло митців довкола уродженки Австрії Сюзанни Венгер, яка десятиліттями жила в Осогбо. 2005 року гай став пам'яткою світової спадщини ЮНЕСКО, і щосерпня до ріки спускається велика святкова процесія. Тато Чіке пам'ятає Осогбо як місто художників і музикантів. А далі ліс рідшає й переходить у саваню на шляху до Ілорина.\n\n*Навігація:* летіть на північний схід від Ібадана над лісом і полями до Осогбо, крейсерська висота 3000 футів. Гай — темно-зелена смуга вздовж ріки на південь від міста; пролітайте над ним не нижче 2000 футів над землею. Далі поворот на північ до Ілорина. Довга смуга Ілорина з твердим покриттям — на південь від міста, на висоті близько 1100 футів."
+      }
+    },
+    {
+      "from": "DNIL",
+      "to": "DNAK",
+      "via": [
+        {
+          "name": { "en": "Erin-Ijesha Waterfalls", "uk": "Водоспад Ерін-Іджеша" },
+          "lat": 7.5653,
+          "lon": 4.9022,
+          "q": "Q19580042"
+        }
+      ],
+      "briefing": {
+        "en": "**Show 3 — Seven steps of water.** From Ilorin the route turns back south-east into the hills of Osun and Ekiti. In a forested valley near the town of Erin-Ijesha a stream tumbles down a cliff in a series of steps, and local tradition counts seven levels to the falls. Papa Chike laughs: the band's bus broke down on this very road, and they spent a whole afternoon swimming in the pool below the falls while the driver looked for a mechanic. Beyond the hills lies Akure, a busy town in a landscape of granite domes and cocoa farms.\n\n*Navigation:* head south-east from Ilorin over savanna that turns to wooded hills. Cruise 3,500 ft; isolated granite hills rise to over 2,500 ft. Look for the falls in a deep green valley south-east of Ilesa and orbit at 1,500 ft above the ground, then continue east-south-east to Akure. Akure's paved runway lies north-east of the town at about 1,100 ft.",
+        "uk": "**Концерт 3 — Сім сходинок води.** Від Ілорина маршрут знову повертає на південний схід, у пагорби Осуну й Екіті. У лісистій долині біля містечка Ерін-Іджеша струмок падає з кручі каскадом сходинок, і місцевий переказ налічує в цьому водоспаді сім рівнів. Тато Чіке сміється: на цій самій дорозі в гурту зламався автобус, і вони цілий день купалися в озерці під водоспадом, поки водій шукав механіка. За пагорбами лежить Акуре — жваве місто серед гранітних куполів і какаових плантацій.\n\n*Навігація:* курс на південний схід від Ілорина над саваною, що переходить у лісисті пагорби. Крейсерська висота 3500 футів; окремі гранітні пагорби здіймаються понад 2500 футів. Шукайте водоспад у глибокій зеленій долині на південний схід від Ілеси й облетіть його на 1500 футах над землею, далі на схід-південний схід до Акуре. Смуга Акуре з твердим покриттям — на північний схід від міста, на висоті близько 1100 футів."
+      }
+    },
+    {
+      "from": "DNAK",
+      "to": "DNBE",
+      "via": [
+        {
+          "name": { "en": "Idanre Hills", "uk": "Пагорби Іданре" },
+          "lat": 7.1128,
+          "lon": 5.1158
+        }
+      ],
+      "briefing": {
+        "en": "**Show 4 — The town on the hill.** Just south-west of Akure rise the Idanre Hills, a cluster of bare granite domes towering above the forest. Old Idanre, the original town, sits high among them and is reached by a stairway of hundreds of steps; its people moved down to the plain in the twentieth century, leaving the old houses and the palace up on the hill. Papa Chike never climbed the steps, but he remembers the view of the hills from the road, \"like sleeping elephants\". Then the forest grows denser towards the south, and the long journey to Benin City, once the capital of the kingdom of Benin, ends at an old city famous for its bronze casters.\n\n*Navigation:* fly south-west from Akure to the Idanre Hills, about 12 NM out; pass beside the domes, not over them, at 3,500 ft. Then turn south-east over forest to Benin City, cruising 2,500 ft. Benin's paved runway lies close to the city centre at about 260 ft; expect afternoon thunderstorms in the wet season.",
+        "uk": "**Концерт 4 — Місто на пагорбі.** Трохи на південний захід від Акуре здіймаються пагорби Іданре — група голих гранітних куполів над лісом. Старе Іданре, первісне місто, сидить високо серед них, і дістатися його можна лише сходами в кількасот приступок; у XX столітті мешканці перебралися вниз на рівнину, залишивши старі будинки й палац нагорі. Тато Чіке сходами так і не піднявся, але пам'ятає вигляд пагорбів із дороги — «наче сплячі слони». Далі ліс густішає на південь, і довга дорога закінчується в Бенін-Сіті, колись столиці королівства Бенін, — старому місті, що славиться своїми ливарниками бронзи.\n\n*Навігація:* летіть на південний захід від Акуре до пагорбів Іданре, приблизно за 12 миль; минайте куполи збоку, а не над ними, на 3500 футах. Далі поворот на південний схід над лісом до Бенін-Сіті, крейсерська висота 2500 футів. Смуга Беніна з твердим покриттям — поблизу центру міста, на висоті близько 260 футів; у сезон дощів чекайте пообідніх гроз."
+      }
+    },
+    {
+      "from": "DNBE",
+      "to": "DNAS",
+      "via": [
+        {
+          "name": { "en": "Benin Moat", "uk": "Рови Беніна" },
+          "lat": 6.3286,
+          "lon": 5.6189,
+          "q": "Q122224092"
+        }
+      ],
+      "briefing": {
+        "en": "**Show 5 — The walls of Benin and the great river.** Before the concert in Benin City, the band always visited Igun Street, where the guild of bronze casters has worked for centuries. Around the old city ran the Benin moats, a vast system of ditches and earth walls dug over generations; their remains still circle parts of the city, and from the air they show as curved lines of trees. Adaeze traces them with one wing low, then flies east towards the Niger. At Asaba the river is wide and brown, and across it lies Onitsha, whose market is one of the largest in West Africa. The road bridge between the two towns was opened in 1965 — the Aces crossed it in its first year.\n\n*Navigation:* overfly the old city at 1,500 ft above it, then head east over forest and farmland, cruising 2,500 ft. The Niger is unmistakable ahead; Asaba International lies on the west bank south-west of the town. Watch for heavy showers and reduced visibility in the wet season.",
+        "uk": "**Концерт 5 — Мури Беніна й велика ріка.** Перед концертом у Бенін-Сіті гурт завжди заходив на вулицю Ігун, де століттями працює гільдія ливарників бронзи. Довкола старого міста тягнулися рови Беніна — величезна система канав і земляних валів, яку копали поколіннями; їхні рештки досі оперізують частини міста, і з повітря видно вигнуті смуги дерев. Адаезе простежує їх, низько опустивши крило, а тоді летить на схід до Нігеру. Біля Асаби ріка широка й бура, а за нею лежить Оніча, чий ринок — один із найбільших у Західній Африці. Автомобільний міст між двома містами відкрили 1965 року — «Тузи» перетнули його в перший же рік.\n\n*Навігація:* пройдіть над старим містом на 1500 футах над ним, далі на схід над лісом і полями, крейсерська висота 2500 футів. Попереду Нігер ні з чим не сплутаєш; аеропорт Асаби — на західному березі, на південний захід від міста. У сезон дощів чекайте сильних злив і поганої видимості."
+      }
+    },
+    {
+      "from": "DNAS",
+      "to": "DNEN",
+      "via": [
+        {
+          "name": { "en": "Ogbunike Caves", "uk": "Печери Огбуніке" },
+          "lat": 6.1859,
+          "lon": 6.9061
+        }
+      ],
+      "briefing": {
+        "en": "**Show 6 — Caves and coal.** East of the Niger the land rises into green, densely settled hills. In a forested valley near Ogbunike a network of caves runs through the rock, with streams and chambers; it is a place of pilgrimage, and visitors still walk down the long stairway barefoot as a sign of respect. Further east the hills form an escarpment, and on it stands Enugu, the coal city: coal was found here early in the twentieth century, and the mines made the town grow. Papa Chike remembers the Enugu crowd as the best dancers of the whole tour.\n\n*Navigation:* climb east from Asaba across the river and over Onitsha, cruising 3,000 ft. The caves lie in a wooded valley just east of Onitsha; then follow the main road east over hills to Enugu. The escarpment rises west of the city. Enugu's paved runway lies east of the city at about 470 ft.",
+        "uk": "**Концерт 6 — Печери й вугілля.** На схід від Нігеру земля здіймається в зелені густо заселені пагорби. У лісистій долині біля Огбуніке крізь скелю тягнеться мережа печер зі струмками й залами; це місце паломництва, і відвідувачі досі спускаються довгими сходами босоніж на знак шани. Далі на схід пагорби утворюють уступ, і на ньому стоїть Енугу, вугільне місто: вугілля тут знайшли на початку XX століття, і шахти дали місту вирости. Тато Чіке пам'ятає публіку в Енугу як найкращих танцюристів за всі гастролі.\n\n*Навігація:* набирайте висоту на схід від Асаби через ріку й над Онічею, крейсерська висота 3000 футів. Печери лежать у лісистій долині трохи на схід від Онічі; далі тримайтеся головної дороги на схід над пагорбами до Енугу. На захід від міста здіймається уступ. Смуга Енугу з твердим покриттям — на схід від міста, на висоті близько 470 футів."
+      }
+    },
+    {
+      "from": "DNEN",
+      "to": "DNMK",
+      "via": [
+        {
+          "name": { "en": "Awhum Waterfall", "uk": "Водоспад Авгум" },
+          "lat": 6.5294,
+          "lon": 7.4112,
+          "q": "Q28232350"
+        }
+      ],
+      "briefing": {
+        "en": "**Show 7 — Down to the Benue.** North of Enugu the escarpment hides the Awhum Waterfall, a stream falling from a rock face into a cool grotto, with a monastery nearby; it is a favourite place for an excursion from the city. Then the hills fall away and the land opens into flat, fertile savanna, the farmland of Benue State, which calls itself the food basket of the nation: yams, rice and sesame grow here. Makurdi lies on the Benue River, the great eastern tributary of the Niger, and the band played there on a riverside terrace. \"The river was so wide,\" Papa Chike says, \"that the far bank was only a line.\"\n\n*Navigation:* head north from Enugu along the escarpment to the waterfall, about 6 NM out, at 2,500 ft, then turn north-east over open savanna. Cruise 3,000 ft. Follow the Benue in the last miles to Makurdi; the paved runway lies near the river at about 370 ft. Expect haze in the dry season.",
+        "uk": "**Концерт 7 — Униз до Бенуе.** На північ від Енугу уступ ховає водоспад Авгум — струмок, що падає зі скельної стіни в прохолодний грот, поруч із монастирем; це улюблене місце для вилазок із міста. Далі пагорби відступають, і земля розкривається пласкою родючою саваною — полями штату Бенуе, який називає себе житницею країни: тут ростуть ямс, рис і кунжут. Макурді лежить на річці Бенуе, великій східній притоці Нігеру, і гурт грав там на терасі над рікою. «Ріка була така широка, — каже тато Чіке, — що далекий берег був лише лінією».\n\n*Навігація:* летіть на північ від Енугу вздовж уступу до водоспаду, приблизно за 6 миль, на 2500 футах, тоді поверніть на північний схід над відкритою саваною. Крейсерська висота 3000 футів. Останні милі тримайтеся Бенуе до Макурді; смуга з твердим покриттям — біля ріки, на висоті близько 370 футів. У сухий сезон чекайте імли."
+      }
+    },
+    {
+      "from": "DNMK",
+      "to": "DNJO",
+      "via": [
+        {
+          "name": { "en": "Assop Falls", "uk": "Водоспад Ассоп" },
+          "lat": 9.5178,
+          "lon": 8.6222
+        }
+      ],
+      "briefing": {
+        "en": "**Show 8 — Up to the plateau.** This is the longest leg, and the most beautiful. North of the Benue the savanna stretches for miles, then a wall appears on the horizon: the edge of the Jos Plateau, rising more than a thousand metres above the plain. Adaeze climbs along the escarpment to Assop Falls, where a river drops off the plateau's edge. Up on top the air is cool, the grass is green and granite boulders lie scattered everywhere. Tin was mined here for decades, and in the 1940s tin miners near the village of Nok found the first of the famous Nok terracotta heads, made more than two thousand years ago. Papa Chike puts on a jacket for the first time on the tour.\n\n*Navigation:* fly north from Makurdi over savanna, cruising 3,000 ft, then climb to 6,500 ft well before the escarpment. Find the falls at the plateau's south-western edge and pass them at 1,500 ft above the ground, then head north-east to Jos. The airport lies south of the city at about 4,200 ft.",
+        "uk": "**Концерт 8 — Угору на плато.** Це найдовший етап — і найгарніший. На північ від Бенуе савана тягнеться милями, а тоді на обрії з'являється стіна: край плато Джос, що здіймається понад тисячу метрів над рівниною. Адаезе набирає висоту вздовж уступу до водоспаду Ассоп, де ріка падає з краю плато. Нагорі прохолодно, трава зелена, а гранітні брили розкидані повсюди. Тут десятиліттями видобували олово, і в 1940-х оловокопи біля села Нок знайшли першу зі славетних теракотових голів культури Нок, виготовлених понад дві тисячі років тому. Тато Чіке вперше за гастролі вдягає піджак.\n\n*Навігація:* летіть на північ від Макурді над саваною, крейсерська висота 3000 футів, а задовго до уступу наберіть 6500 футів. Знайдіть водоспад на південно-західному краю плато й пройдіть над ним на 1500 футах над землею, далі на північний схід до Джоса. Аеропорт — на південь від міста, на висоті близько 4200 футів."
+      }
+    },
+    {
+      "from": "DNJO",
+      "to": "DNAA",
+      "via": [
+        {
+          "name": { "en": "Farin Ruwa Falls", "uk": "Водоспад Фарін-Рува" },
+          "lat": 9.1481,
+          "lon": 8.7575,
+          "q": "Q5435315"
+        }
+      ],
+      "briefing": {
+        "en": "**Show 9 — The white water.** Leaving the plateau, Adaeze flies south to Farin Ruwa, \"white water\" in Hausa, where a river plunges off the plateau's edge in one of the highest waterfalls in Nigeria. The spray stands out against the dark rock like a thread of white wool. Then she turns west and descends into the hilly country towards Abuja. When the Aces played their last show of the season here, Papa Chike says, there was almost nothing: a village, a road and the great rock in the distance. Abuja was later planned and built as a new capital and officially became Nigeria's capital in 1991.\n\n*Navigation:* fly south from Jos across the plateau to the falls on its southern edge, about 35 NM out; pass them at 1,500 ft above the ground and stay clear of the cliffs. Then descend west over hills, cruising 4,500 ft. Abuja is a busy international airport; contact approach early and expect to be vectored. Elevation about 1,120 ft.",
+        "uk": "**Концерт 9 — Біла вода.** Залишаючи плато, Адаезе летить на південь до Фарін-Рува — «біла вода» мовою хауса, — де ріка падає з краю плато одним із найвищих водоспадів Нігерії. Бризки вирізняються на темній скелі, мов нитка білої вовни. Тоді вона повертає на захід і знижується над горбистим краєм до Абуджі. Коли «Тузи» грали тут останній концерт сезону, каже тато Чіке, тут майже нічого не було: село, дорога й велика скеля вдалині. Абуджу згодом спланували й збудували як нову столицю, і 1991 року вона офіційно стала столицею Нігерії.\n\n*Навігація:* летіть на південь від Джоса через плато до водоспаду на його південному краю, приблизно за 35 миль; пройдіть над ним на 1500 футах над землею й подалі від круч. Далі зниження на захід над пагорбами, крейсерська висота 4500 футів. Абуджа — жвавий міжнародний аеропорт; виходьте на зв'язок із підходом заздалегідь і чекайте векторування. Висота близько 1120 футів."
+      }
+    },
+    {
+      "from": "DNAA",
+      "to": "DNMN",
+      "via": [
+        {
+          "name": { "en": "Zuma Rock", "uk": "Скеля Зума" },
+          "lat": 9.1304,
+          "lon": 7.2339,
+          "q": "Q229624"
+        },
+        {
+          "name": { "en": "Gurara Falls", "uk": "Водоспад Гурара" },
+          "lat": 9.3143,
+          "lon": 7.0211,
+          "q": "Q22673984"
+        }
+      ],
+      "briefing": {
+        "en": "**Show 10 — The encore.** Every good concert has an encore. Just north-west of Abuja rises Zuma Rock, a huge monolith of granite some 700 m high that towers over the highway, and Papa Chike remembers it as the backdrop of the band's last show: the rock glowing orange in the sunset while the horns played. Adaeze flies past it on the left, so he can look at it for as long as he likes. Then the Gurara Falls, a wide curtain of water at its best in the rainy season, and on to Minna, where the tour ends. On the apron Papa Chike takes out his trumpet and plays the first bars of the band's old signature tune, and a mechanic in overalls starts to dance.\n\n*Navigation:* depart Abuja to the north-west under ATC instructions and pass Zuma Rock beside it, not over it, at 3,500 ft. Continue north-west to the Gurara Falls, then west over savanna to Minna, cruising 3,500 ft. Minna's long paved runway lies north-west of the city at about 830 ft.",
+        "uk": "**Концерт 10 — На біс.** У кожного доброго концерту є біс. Трохи на північний захід від Абуджі здіймається скеля Зума — величезний гранітний моноліт заввишки близько 700 м, що височіє над шосе, — і тато Чіке пам'ятає її як тло останнього концерту гурту: скеля палала помаранчевим у призахідному сонці, поки грали духові. Адаезе пролітає повз неї з лівого боку, щоб дідусь міг дивитися скільки завгодно. Потім водоспад Гурара — широка завіса води, найкраща в сезон дощів, — і далі до Мінни, де гастролі закінчуються. На пероні тато Чіке дістає трубу й грає перші такти старої візитівки гурту, а механік у робі починає танцювати.\n\n*Навігація:* вилітайте з Абуджі на північний захід за вказівками диспетчера й минайте скелю Зума збоку, а не над нею, на 3500 футах. Далі на північний захід до водоспаду Гурара, а тоді на захід над саваною до Мінни, крейсерська висота 3500 футів. Довга смуга Мінни з твердим покриттям — на північний захід від міста, на висоті близько 830 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q18357041",
+    "https://www.wikidata.org/wiki/Q8352506",
+    "https://www.wikidata.org/wiki/Q140316657",
+    "https://www.wikidata.org/wiki/Q33447582"
+  ]
+}

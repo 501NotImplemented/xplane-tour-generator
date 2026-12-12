@@ -1,0 +1,103 @@
+{
+  "id": "world-vfr-pw",
+  "countries": ["PW", "FM"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Palau and Yap: The Stone Money Road",
+    "uk": "Палау і Яп: Дорога кам'яних грошей"
+  },
+  "summary": {
+    "en": "For centuries the people of Yap paddled to Palau to carve great stone discs and bring them home across the open sea. A Yapese museum curator and a Palauan bush pilot retrace that road by air: the Rock Islands, Babeldaob, the long crossing to Yap, the atoll of Ulithi and back. Five legs over lagoons, coral and some of the bluest water in the Pacific.",
+    "uk": "Століттями люди з Япу веслували до Палау, щоб вирізати там великі кам'яні диски й привезти їх додому через відкрите море. Кураторка музею з Япу та палауський пілот повторюють цю дорогу повітрям: Скелясті острови, Бабелдаоб, довгий переліт на Яп, атол Уліті й назад. П'ять етапів над лагунами, коралами й однією з найсиніших вод Тихого океану."
+  },
+  "story": {
+    "en": "On Yap, in front of houses and along the stone paths between villages, stand great discs of stone with a hole in the middle. Some are small enough to carry, some are taller than a man. They are *rai*, Yap's famous stone money, and they are still used today for the most important exchanges: a marriage, a land agreement, an apology between families. A rai is rarely moved. Everybody knows who owns it, and its value lies as much in its story as in its size.\n\nAnd every one of them came from far away. Yap has no suitable stone, so Yapese voyagers sailed hundreds of kilometres south-west to Palau, quarried the limestone there with the permission of Palauan chiefs, carved the discs and brought them home on canoes and rafts across the open ocean. Many never came back. A stone that cost lives on its voyage was valued all the more. In the 1870s the Irish-American captain David O'Keefe began carrying large stones to Yap in his ship in exchange for copra; the Yapese accepted them, but valued them less than the ones brought home the hard way.\n\nLeah Fanow is a curator at a small museum on Yap, preparing an exhibition about the stone money voyages. She wants to see the road the carvers travelled with her own eyes. Her pilot, Ben Ngiraked, flies charters out of Peleliu in a twin turboprop and has crossed the sea to Yap more times than he can count.\n\nThe tour starts on Peleliu, visits the Rock Islands and Koror, crosses the open sea to Yap as the voyagers did, continues to the great atoll of Ulithi, and returns to Palau past the lonely atoll of Ngulu. Plan the long crossings with full reserves: between Palau and Yap there is nothing but the Pacific.",
+    "uk": "На Япі перед будинками й уздовж кам'яних стежок між селами стоять великі кам'яні диски з отвором посередині. Деякі можна підняти, деякі вищі за людину. Це *раї*, славетні кам'яні гроші Япу, і ними досі розраховуються за найважливіших оказій: шлюб, угода про землю, примирення між родинами. Раї рідко переносять. Усі знають, чий він, і його вартість — так само в історії, як і в розмірі.\n\nІ кожен із них прибув здалеку. На Япі немає придатного каменю, тож япські мореплавці ходили за сотні кілометрів на південний захід, до Палау, з дозволу палауських вождів ламали там вапняк, вирізали диски й везли їх додому на каное й плотах через відкритий океан. Багато хто не повертався. Камінь, що коштував людських життів у дорозі, цінували ще більше. У 1870-х ірландсько-американський капітан Девід О'Кіф почав возити великі камені на Яп своїм кораблем в обмін на копру; япці їх приймали, але цінували менше, ніж ті, що привезли важким шляхом.\n\nЛія Фанов — кураторка невеликого музею на Япі, яка готує виставку про подорожі по кам'яні гроші. Вона хоче на власні очі побачити шлях, яким ходили різьбярі. Її пілот Бен Нґіракед літає чартерами з Пелеліу на двомоторному турбогвинтовому літаку й перетинав море до Япу стільки разів, що збився з ліку.\n\nТур починається на Пелеліу, оминає Скелясті острови й Корор, перетинає відкрите море до Япу, як колись мореплавці, продовжується до великого атолу Уліті й повертається до Палау повз самотній атол Нґулу. Плануйте довгі перельоти з повним резервом: між Палау та Япом немає нічого, крім Тихого океану."
+  },
+  "legs": [
+    {
+      "from": "C23",
+      "to": "PTRO",
+      "via": [
+        {
+          "name": { "en": "Jellyfish Lake, Eil Malk", "uk": "Медузове озеро, острів Ейл-Малк" },
+          "lat": 7.1614,
+          "lon": 134.3758
+        },
+        {
+          "name": { "en": "Koror", "uk": "Корор" },
+          "lat": 7.341,
+          "lon": 134.479
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 1 — Where the stone was cut.** Leah begins where the carvers worked. Palau's Rock Islands are hundreds of small limestone islands, green domes undercut by the sea so that they look like mushrooms floating on turquoise water; since 2012 the Rock Islands Southern Lagoon has been a UNESCO World Heritage Site. This limestone is the same kind of stone the Yapese once came for. On Eil Malk lies Jellyfish Lake, a marine lake whose golden jellyfish have lived cut off from the sea for thousands of years. Ben starts at Peleliu, his home island, where the Battle of Peleliu was fought in the autumn of 1944; the jungle has grown back over the old airfield.\n\n*Navigation:* depart Peleliu to the north-east and fly over the Rock Islands to Eil Malk and Jellyfish Lake, then continue north over the islands to Koror and across the channel to Babeldaob. Cruise 1,500–2,000 ft over the islands. Roman Tmetuchl International lies on Babeldaob, just north of Koror; contact the tower early.",
+        "uk": "**Етап 1 — Де різали камінь.** Лія починає там, де працювали різьбярі. Скелясті острови Палау — це сотні маленьких вапнякових островів, зелених куполів, підмитих морем так, що вони схожі на гриби, які пливуть бірюзовою водою; з 2012 року Південна лагуна Скелястих островів — об'єкт Світової спадщини ЮНЕСКО. Саме по такий вапняк колись приходили япці. На острові Ейл-Малк лежить Медузове озеро — морське озеро, чиї золотисті медузи тисячі років живуть відрізані від моря. Бен вилітає з Пелеліу, свого рідного острова, де восени 1944 року точилася битва за Пелеліу; джунглі давно заросли над старим аеродромом.\n\n*Навігація:* вилітайте з Пелеліу на північний схід над Скелястими островами до Ейл-Малку й Медузового озера, потім продовжуйте на північ над островами до Корора й через протоку на Бабелдаоб. Крейсерська висота 1500–2000 футів над островами. Міжнародний аеропорт імені Романа Тметухла — на Бабелдаобі, трохи на північ від Корора; виходьте на зв'язок із вежею заздалегідь."
+      }
+    },
+    {
+      "from": "PTRO",
+      "to": "PTYA",
+      "via": [
+        {
+          "name": { "en": "Mount Ngerchelchuus, Babeldaob", "uk": "Гора Нґерчелчуус, Бабелдаоб" },
+          "lat": 7.5653,
+          "lon": 134.5694,
+          "q": "Q1191219"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 2 — The crossing.** This is the leg the voyagers feared most: about 250 NM of open ocean between Palau and Yap. They sailed with the stars, the swells and the birds, and a heavy stone lashed to a raft behind the canoe. Ben climbs out over Babeldaob, the largest island of Palau, past Mount Ngerchelchuus, the highest point of the country, and turns north-east into the empty blue. Leah sits with her notebook open and watches the sea for an hour without writing a word. When Yap finally rises ahead, low and green inside its reef, she understands why a stone brought home this way was worth more than any other.\n\n*Navigation:* depart to the north over Babeldaob and pass Mount Ngerchelchuus, a low forested summit, then set course north-east for Yap, about 240 NM over water. Cruise 8,500–10,500 ft for radio range; file a flight plan, check the forecast for showers along the route, and carry survival equipment. Yap International lies in the south of the main island, with a long paved runway.",
+        "uk": "**Етап 2 — Переправа.** Цього етапу мореплавці боялися найбільше: близько 250 миль відкритого океану між Палау та Япом. Вони йшли за зорями, хвилями й птахами, а позаду каное тягнувся пліт із прив'язаним важким каменем. Бен набирає висоту над Бабелдаобом, найбільшим островом Палау, минає гору Нґерчелчуус, найвищу точку країни, і повертає на північний схід, у порожню синяву. Лія сидить із розгорнутим блокнотом і годину дивиться на море, не записавши ані слова. Коли попереду нарешті постає Яп, низький і зелений усередині свого рифу, вона розуміє, чому камінь, привезений у такий спосіб, цінувався понад усі інші.\n\n*Навігація:* вилітайте на північ над Бабелдаобом і минайте гору Нґерчелчуус, невисоку вершину, вкриту лісом, тоді беріть курс на північний схід до Япу — близько 240 миль над водою. Крейсерська висота 8500–10 500 футів для радіозв'язку; подайте план польоту, перевірте прогноз злив на маршруті й майте рятувальне спорядження. Міжнародний аеропорт Яп — на півдні головного острова, з довгою асфальтованою смугою."
+      }
+    },
+    {
+      "from": "PTYA",
+      "to": "TT02",
+      "via": [
+        {
+          "name": { "en": "Ulithi Lagoon", "uk": "Лагуна Уліті" },
+          "lat": 9.93,
+          "lon": 139.67
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 3 — The navigators' atoll.** On Yap Leah shows Ben the stone money banks of her own village, rows of rai leaning against each other along a path under the palms, some carved before anyone now living was born. Then they fly north-east to Ulithi, one of the largest atolls in the world, where the knowledge of traditional navigation survived long after it was lost elsewhere. The outer islands of Yap were part of the old network of exchange that tied the atolls to Yap's main island. In 1944–45 Ulithi's huge lagoon briefly sheltered one of the largest fleet anchorages in the world; today it is quiet again, a ring of small islands around a vast sheet of blue.\n\n*Navigation:* depart Yap to the north-east, about 100 NM over open water, to Ulithi. Cruise 6,500 ft. Fly over the western part of the lagoon to see its size, then cross to Falalop on the eastern side. The paved runway runs across the small island of Falalop; the sea is close at both ends, so plan a stable approach.",
+        "uk": "**Етап 3 — Атол навігаторів.** На Япі Лія показує Бенові «банки» кам'яних грошей свого села — ряди раї, що спираються один на одного вздовж стежки під пальмами, деякі вирізані ще до народження будь-кого з нині живих. Потім вони летять на північний схід до Уліті — одного з найбільших атолів світу, де знання традиційної навігації вціліли тоді, коли деінде їх уже втратили. Зовнішні острови Япу були частиною старої мережі обміну, що пов'язувала атоли з головним островом Япу. У 1944–1945 роках величезна лагуна Уліті ненадовго стала однією з найбільших у світі якірних стоянок флоту; нині тут знову тихо — кільце маленьких островів довкола безмежного синього плеса.\n\n*Навігація:* вилітайте з Япу на північний схід — близько 100 миль над відкритою водою — до Уліті. Крейсерська висота 6500 футів. Пролетіть над західною частиною лагуни, щоб відчути її розмір, потім перетніть її до Фалалопа на східному боці. Асфальтована смуга перетинає маленький острів Фалалоп; море близько з обох кінців, тож плануйте стабільний захід на посадку."
+      }
+    },
+    {
+      "from": "TT02",
+      "to": "PTRO",
+      "via": [
+        {
+          "name": { "en": "Ngulu Atoll", "uk": "Атол Нґулу" },
+          "lat": 8.3,
+          "lon": 137.48
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 4 — The long way back.** On Ulithi an old navigator draws the star compass for Leah in the sand with a stick: the points where the stars rise and set, and the islands that lie under them. She copies it into her notebook for the exhibition. The way back to Palau is the longest leg of the tour, and Ben routes it past Ngulu, a lonely atoll of Yap State halfway between the islands, a ring of reef with a handful of tiny islets. For the voyagers, Leah says, such a reef was a resting place and a sign that the course was right. For Ben it is a welcome check of his navigation after two hours of open sea.\n\n*Navigation:* depart Ulithi to the south-west for Ngulu Atoll, about 170 NM, then continue west-south-west about 185 NM to Palau. Cruise 9,500–11,500 ft; file a flight plan, take full reserves and an alternate, and watch for tropical showers. Approaching Palau, descend over the northern reef of Babeldaob and contact the tower at Roman Tmetuchl International.",
+        "uk": "**Етап 4 — Довга дорога назад.** На Уліті старий навігатор паличкою малює для Лії на піску зоряний компас: точки, де сходять і заходять зорі, і острови, що лежать під ними. Вона перемальовує його в блокнот для виставки. Дорога назад до Палау — найдовший етап туру, і Бен прокладає її повз Нґулу — самотній атол штату Яп на півдорозі між островами, кільце рифу з жменькою крихітних острівців. Для мореплавців, каже Лія, такий риф був місцем перепочинку й знаком, що курс правильний. Для Бена це бажана перевірка навігації після двох годин відкритого моря.\n\n*Навігація:* вилітайте з Уліті на південний захід до атолу Нґулу — близько 170 миль, потім продовжуйте на захід-південний захід ще близько 185 миль до Палау. Крейсерська висота 9500–11 500 футів; подайте план польоту, візьміть повний резерв і запасний аеродром, стежте за тропічними зливами. Наближаючись до Палау, знижуйтеся над північним рифом Бабелдаоба й виходьте на зв'язок із вежею міжнародного аеропорту імені Романа Тметухла."
+      }
+    },
+    {
+      "from": "PTRO",
+      "to": "C23",
+      "via": [
+        {
+          "name": { "en": "Angaur Island", "uk": "Острів Анґаур" },
+          "lat": 6.9,
+          "lon": 134.133
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 5 — Home to Peleliu.** The last leg takes Ben home. He flies down the western lagoon of Palau, past the outer reef where the open Pacific breaks white, to Angaur, the southernmost of the main islands, once mined for phosphate and today a quiet place of beaches and forest. Then he turns back north-east to Peleliu. Leah has the drawings, the photographs and the star compass, but what she will put at the centre of the exhibition, she decides, is a small piece of Palauan limestone that Ben picked up on the beach for her: the beginning of every stone that ever crossed this sea.\n\n*Navigation:* depart Roman Tmetuchl to the south-west, fly along the western side of the lagoon and the Rock Islands at 2,000 ft, continue south over the channel to Angaur, circle the island and turn north-east across the narrow strait to Peleliu. Peleliu's long runway is unpaved coral and gravel, a remnant of the 1944 airfield; check its surface and watch for birds.",
+        "uk": "**Етап 5 — Додому на Пелеліу.** Останній етап веде Бена додому. Він летить уздовж західної лагуни Палау, повз зовнішній риф, де відкритий Тихий океан розбивається білою піною, до Анґауру — найпівденнішого з головних островів, де колись добували фосфати, а нині тихо: пляжі й ліс. Тоді повертає на північний схід до Пелеліу. Лія везе малюнки, фотографії й зоряний компас, але в центрі виставки, вирішує вона, лежатиме невеликий шматок палауського вапняку, який Бен підняв для неї на пляжі: початок кожного каменя, що будь-коли перетинав це море.\n\n*Навігація:* вилітайте з аеропорту імені Романа Тметухла на південний захід, ідіть уздовж західного боку лагуни й Скелястих островів на 2000 футах, далі на південь через протоку до Анґауру, обійдіть острів колом і поверніть на північний схід через вузьку протоку до Пелеліу. Довга смуга Пелеліу — ґрунтова, з коралу й гравію, залишок аеродрому 1944 року; перевірте її стан і зважайте на птахів."
+      }
+    }
+  ],
+  "sources": []
+}

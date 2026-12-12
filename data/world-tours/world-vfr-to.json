@@ -1,0 +1,121 @@
+{
+  "id": "world-vfr-to",
+  "countries": ["TO", "NU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Tonga and Niue: The Tin Can Mail — Letters for Niuafo'ou",
+    "uk": "Тонга й Ніуе: Пошта в бляшанці — листи для Ніуафооу"
+  },
+  "summary": {
+    "en": "The schoolchildren of 'Eua, many of them descended from families who left Niuafo'ou after an eruption, write letters to the island their grandparents came from. A young pilot carries the mailbag the whole length of the kingdom — past volcanoes, whale waters and the island famous for its tin can mail — and then across the date line to Niue. Seven legs over the South Pacific.",
+    "uk": "Школярі з Еуа — чимало з них нащадки родин, що покинули Ніуафооу після виверження, — пишуть листи на острів, звідки походять їхні діди. Молода пілотеса везе поштовий мішок через усе королівство — повз вулкани, китові води й острів, прославлений поштою в бляшанках, — а тоді через лінію зміни дат до Ніуе. Сім етапів над південною частиною Тихого океану."
+  },
+  "story": {
+    "en": "Niuafo'ou is a volcano island at the far northern end of Tonga, a ring of land around a crater lake. It has no harbour, and for a long time ships could not stop there. So the islanders invented their own post office: letters were sealed in biscuit or kerosene tins, thrown overboard from passing ships and fetched by strong swimmers through the surf, while outgoing mail was swum out to the ships the same way. Collectors around the world prized the envelopes stamped *Tin Can Mail*, and the island became known as Tin Can Island. The service ended only after the airstrip opened in the 1980s.\n\nIn the 1940s an eruption buried part of the island, and its people were moved south to 'Eua. When resettlement was allowed in 1958, about half returned; the rest stayed and made 'Eua their home.\n\nMele Fifita grew up on 'Eua and flies a twin turboprop for a small charter company. Her grandmother was born on Niuafo'ou. This year the teacher at Mele's old school had an idea: every child writes a letter to the island of their ancestors, and Mele flies the mailbag north. And because the children of Niue sent a parcel of letters to 'Eua last year, the answer goes there too.\n\nThe route follows the whole kingdom: from 'Eua past Tongatapu and the new-born volcano of Hunga Tonga–Hunga Ha'apai to the low islands of Ha'apai, where Captain Cook named Tonga the Friendly Islands; north to Vava'u and its whales; to the twin Niuas at the edge of the kingdom; and then east across the date line to the great coral rock of Niue. Each leg is one envelope. Deliver them in order and bring the replies home.",
+    "uk": "Ніуафооу — острів-вулкан на далекій північній околиці Тонги, кільце суходолу довкола кратерного озера. Гавані там немає, і довгий час кораблі не могли біля нього зупинитися. Тож остров'яни вигадали власну пошту: листи запечатували в бляшанки з-під печива чи гасу, скидали з кораблів, що пропливали повз, і сильні плавці виловлювали їх крізь прибій, а вихідну пошту так само відпливали до кораблів. Колекціонери по всьому світу полювали на конверти зі штемпелем *Tin Can Mail*, і острів прозвали Бляшаним. Ця служба припинилася лише після того, як у 1980-х відкрили злітну смугу.\n\nУ 1940-х виверження засипало частину острова, і його мешканців переселили на південь, на Еуа. Коли 1958 року дозволили повертатися, повернулася приблизно половина; решта лишилася й зробила Еуа своїм домом.\n\nМеле Фіфіта виросла на Еуа і літає на двомоторному турбогвинтовому літаку невеликої чартерної компанії. Її бабуся народилася на Ніуафооу. Цього року вчителька Мелиної колишньої школи придумала: кожна дитина напише листа на острів своїх предків, а Меле відвезе мішок із поштою на північ. А що торік діти з Ніуе надіслали на Еуа пакунок листів, то відповідь полетить і туди.\n\nМаршрут проходить усе королівство: від Еуа повз Тонгатапу й новонароджений вулкан Хунга-Тонга-Хунга-Хаапай до низьких островів Хаапаю, де капітан Кук назвав Тонгу Дружніми островами; на північ до Вава'у та його китів; до двох Ніуа на краю королівства; а тоді на схід через лінію зміни дат до великої коралової скелі Ніуе. Кожен етап — один конверт. Доставте їх по черзі й привезіть відповіді додому."
+  },
+  "legs": [
+    {
+      "from": "NFTE",
+      "to": "NFTL",
+      "via": [
+        {
+          "name": { "en": "Tongatapu", "uk": "Тонгатапу" },
+          "lat": -21.2114,
+          "lon": -175.1531,
+          "q": "Q620452"
+        },
+        {
+          "name": { "en": "Hunga Tonga–Hunga Ha'apai", "uk": "Хунга-Тонга-Хунга-Хаапай" },
+          "lat": -20.545,
+          "lon": -175.3925
+        },
+        { "name": { "en": "Nomuka", "uk": "Номука" }, "lat": -20.2456, "lon": -174.8008 }
+      ],
+      "briefing": {
+        "en": "**Envelope 1 — The mailbag leaves 'Eua.** The whole school comes to the airstrip to see the mailbag off. 'Eua is the oldest island of Tonga, with high forested cliffs on its eastern side; several of its villages were founded by the families who came from Niuafo'ou. Mele lifts off and crosses the strait to Tongatapu, the flat main island with the capital Nuku'alofa on its northern shore.\n\nThen north-west over open sea to Hunga Tonga–Hunga Ha'apai. On 15 January 2022 this submarine volcano produced one of the most powerful eruptions ever recorded by modern instruments, sending a tsunami across the Pacific. Only fragments of its islands remain. Further north lies Nomuka, where HMS *Bounty* took on water in April 1789, a few days before the famous mutiny.\n\n*Navigation:* depart 'Eua north-west across the strait to Tongatapu at 3,000 ft, then set course north-west over open water. Pass Hunga Tonga–Hunga Ha'apai well to one side, never over it, then turn north-east past Nomuka to the Ha'apai group. Ha'apai airport lies on Lifuka island, north of Pangai; paved runway on low ground near the sea.",
+        "uk": "**Конверт 1 — Мішок вирушає з Еуа.** Уся школа приходить на летовище проводжати поштовий мішок. Еуа — найдавніший острів Тонги, зі стрімкими лісистими кручами на східному боці; кілька його сіл заснували родини, що прибули з Ніуафооу. Меле злітає й перетинає протоку до Тонгатапу — плаского головного острова зі столицею Нукуалофою на північному березі.\n\nДалі на північний захід над відкритим морем до Хунга-Тонга-Хунга-Хаапай. 15 січня 2022 року цей підводний вулкан вибухнув з такою силою, якої сучасні прилади майже не реєстрували, і цунамі пройшло через увесь Тихий океан. Від його островів лишилися тільки уламки. Далі на північ лежить Номука, де у квітні 1789 року корабель «Баунті» набирав воду — за кілька днів до славетного бунту.\n\n*Навігація:* виліт з Еуа на північний захід через протоку до Тонгатапу на 3000 футах, далі курсом на північний захід над відкритою водою. Хунга-Тонга-Хунга-Хаапай проходьте далеко збоку, ніколи не над ним, а тоді повертайте на північний схід повз Номуку до островів Хаапай. Аеропорт Хаапаю — на острові Ліфука, на північ від Пангаї; бетонна смуга на низькому березі біля моря."
+      }
+    },
+    {
+      "from": "NFTL",
+      "to": "NFTV",
+      "via": [
+        { "name": { "en": "Late Island", "uk": "Острів Лате" }, "lat": -18.8, "lon": -174.65 }
+      ],
+      "briefing": {
+        "en": "**Envelope 2 — The Friendly Islands.** When Captain James Cook visited Lifuka in 1777, he was received with such feasts and dances that he called the archipelago the Friendly Islands. Ha'apai is still a scatter of low coral islands, white beaches and quiet villages. Mele leaves one letter here for a teacher at the school in Pangai and takes on a basket of mangoes for her cousins in Vava'u.\n\nNorth of Ha'apai the sea opens up. To the west rise the volcanoes of the Tofua arc; Mele passes Late, a steep green cone of an island with no permanent inhabitants. Then the high, broken outline of Vava'u appears ahead, a maze of islands and deep channels.\n\n*Navigation:* fly north-west from Lifuka over open water to Late Island and pass beside it, not over the summit. Then turn north-east to Vava'u. Cruise 4,500 ft. Vava'u International Airport lies on the north of the main island, inland from the coast; the terrain around it is hilly, with the deep harbour of Neiafu to the south.",
+        "uk": "**Конверт 2 — Дружні острови.** Коли 1777 року капітан Джеймс Кук завітав на Ліфуку, його приймали такими бенкетами й танцями, що він назвав архіпелаг Дружніми островами. Хаапай і досі — розсип низьких коралових островів, білих пляжів і тихих сіл. Меле лишає тут один лист для вчительки школи в Пангаї й бере кошик манго для кузенів на Вава'у.\n\nНа північ від Хаапаю море розступається. На заході здіймаються вулкани дуги Тофуа; Меле минає Лате — стрімкий зелений конус острова без постійних мешканців. А тоді попереду з'являються високі, порізані обриси Вава'у — лабіринт островів і глибоких проток.\n\n*Навігація:* на північний захід від Ліфуки над відкритою водою до острова Лате; проходьте збоку, не над вершиною. Далі повертайте на північний схід до Вава'у. Крейсерська висота 4500 футів. Міжнародний аеропорт Вава'у — на півночі головного острова, трохи вглиб від берега; довкола горбиста місцевість, а на півдні — глибока гавань Неяфу."
+      }
+    },
+    {
+      "from": "NFTV",
+      "to": "NFTP",
+      "via": [{ "name": { "en": "Fonualei", "uk": "Фонуалеї" }, "lat": -18.024, "lon": -174.325 }],
+      "briefing": {
+        "en": "**Envelope 3 — Whale waters.** Between July and October humpback whales come from the Antarctic to the sheltered waters of Vava'u to give birth and raise their calves. From the air Mele sees a spout, then the dark back of a mother with a calf beside her. She circles once, high enough not to disturb them, before turning north.\n\nThe next stretch is long and empty. Fonualei, a bare volcanic island, is the last landmark before the open ocean; then nothing until Niuatoputapu and its neighbour Tafahi appear on the horizon, the first of the two Niuas at the northern edge of the kingdom.\n\n*Navigation:* depart Vava'u to the north-west and pass beside Fonualei, keeping clear of the volcano. Then set course north-north-east over about 125 NM of open ocean to Niuatoputapu. Cruise 7,000 ft or higher. Niuatoputapu's airstrip lies on the low northern plain of the island, close to the lagoon; paved runway, few services.",
+        "uk": "**Конверт 3 — Китові води.** Із липня до жовтня горбаті кити припливають з Антарктики в затишні води Вава'у, щоб народити й вигодувати дитинчат. Згори Меле бачить фонтан, а тоді темну спину матері з китенятком поруч. Вона робить одне коло — досить високо, щоб їх не потурбувати, — і повертає на північ.\n\nНаступний відрізок довгий і порожній. Фонуалеї, голий вулканічний острів, — останній орієнтир перед відкритим океаном; далі нічого, поки на обрії не з'являться Ніуатопутапу та його сусід Тафахі — перший із двох Ніуа на північному краю королівства.\n\n*Навігація:* виліт із Вава'у на північний захід, Фонуалеї проходьте збоку, тримаючись осторонь вулкана. Далі курсом на північ-північний схід, близько 125 миль відкритого океану до Ніуатопутапу. Крейсерська висота 7000 футів або вище. Смуга Ніуатопутапу — на низькій північній рівнині острова, біля лагуни; бетонна, обслуговування мінімальне."
+      }
+    },
+    {
+      "from": "NFTP",
+      "to": "NFTO",
+      "via": [{ "name": { "en": "Tafahi", "uk": "Тафахі" }, "lat": -15.8528, "lon": -173.7458 }],
+      "briefing": {
+        "en": "**Envelope 4 — Tin Can Island.** Mele flies a lap around Tafahi, a perfect volcanic cone rising straight from the sea just north of Niuatoputapu, and then heads west over open ocean. After an hour Niuafo'ou appears: a dark ring of land with a large lake filling its crater. There is still no harbour, and the surf breaks white on black rock all around the island.\n\nThis is where the swimmers once fought the waves with the mail tins. Mele lands on the strip that ended the swimming, carries the mailbag to the village and watches the children open the letters from 'Eua. Her grandmother's cousin, who still remembers the tins, reads one aloud.\n\n*Navigation:* fly north from Niuatoputapu around Tafahi at 3,000 ft, then turn west over about 110 NM of open ocean to Niuafo'ou. Cruise 6,000 ft. The airstrip lies on the northern side of the island, between the coast and the crater lake; the runway is unpaved, and the rim can cause turbulence in strong easterly trade winds.",
+        "uk": "**Конверт 4 — Бляшаний острів.** Меле облітає Тафахі — ідеальний вулканічний конус, що здіймається просто з моря на північ від Ніуатопутапу, — і бере курс на захід над відкритим океаном. За годину з'являється Ніуафооу: темне кільце суходолу з великим озером у кратері. Гавані тут досі немає, і прибій довкола всього острова б'ється білою піною об чорне каміння.\n\nСаме тут колись плавці боролися з хвилями, тримаючи бляшанки з поштою. Меле сідає на смугу, через яку ті запливи скінчилися, несе мішок із поштою в село й дивиться, як діти розпечатують листи з Еуа. Бабусина кузина, яка ще пам'ятає бляшанки, читає один уголос.\n\n*Навігація:* на північ від Ніуатопутапу, облетіть Тафахі на 3000 футах, далі на захід, близько 110 миль відкритого океану до Ніуафооу. Крейсерська висота 6000 футів. Смуга — на північному боці острова, між берегом і кратерним озером; вона ґрунтова, а вал за сильного східного пасату дає турбулентність."
+      }
+    },
+    {
+      "from": "NFTO",
+      "to": "NFTV",
+      "via": [
+        {
+          "name": { "en": "Niuafo'ou crater lake", "uk": "Кратерне озеро Ніуафооу" },
+          "lat": -15.604,
+          "lon": -175.6393
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 5 — The replies.** The mailbag is heavier on the way back: the children of Niuafo'ou have written answers, and someone has added a small carved canoe for the school on 'Eua. Before leaving, Mele flies one slow circle over the crater lake, Vai Lahi, with its small islands and the steep inner walls of the volcano. For her grandmother she takes a photograph of the village where she was born.\n\nThen comes the longest leg inside the kingdom, straight back south-east over the ocean to Vava'u. The sea here is more than a thousand metres deep, and for an hour and a half there is nothing but water and cloud shadows.\n\n*Navigation:* climb over the crater lake to 6,000 ft, staying inside the rim and clear of the steep walls, then set course south-east over about 200 NM of open ocean to Vava'u. Cruise 8,000 ft and plan fuel with a generous reserve. Land at Vava'u International; watch for rising terrain south of the runway.",
+        "uk": "**Конверт 5 — Відповіді.** Назад мішок важчий: діти з Ніуафооу написали відповіді, а хтось доклав маленьке різьблене каное для школи на Еуа. Перед вильотом Меле повільно облітає кратерне озеро Ваї-Лахі з його острівцями й крутими внутрішніми стінами вулкана. Для бабусі вона фотографує село, де та народилася.\n\nДалі найдовший етап у межах королівства — просто на південний схід над океаном до Вава'у. Глибина моря тут понад тисячу метрів, і півтори години внизу немає нічого, крім води й тіней від хмар.\n\n*Навігація:* наберіть над кратерним озером 6000 футів, тримаючись усередині валу й осторонь стрімких стін, далі курсом на південний схід, близько 200 миль відкритого океану до Вава'у. Крейсерська висота 8000 футів, розрахуйте пальне з щедрим запасом. Посадка в міжнародному аеропорту Вава'у; на південь від смуги місцевість піднімається."
+      }
+    },
+    {
+      "from": "NFTV",
+      "to": "NIUE",
+      "via": [
+        { "name": { "en": "Hikutavake", "uk": "Хікутаваке" }, "lat": -18.965, "lon": -169.8815 },
+        { "name": { "en": "Alofi", "uk": "Алофі" }, "lat": -19.056, "lon": -169.921 }
+      ],
+      "briefing": {
+        "en": "**Envelope 6 — Yesterday's island.** From Vava'u Mele flies east, out of the kingdom, to Niue. Tonga keeps its clocks thirteen hours ahead of Greenwich and Niue eleven hours behind, so the two show the same time of day but a different date: Mele takes off on Tuesday and lands on Monday. The children on 'Eua made her promise to tell them what yesterday looks like.\n\nNiue is one of the largest raised coral islands in the world, a single limestone rock with cliffs all around and no rivers. On its north-western coast near Hikutavake the sea has cut chasms and arches into the rock, such as the Matapa Chasm and the Talava Arches. The parcel of replies goes to the school in Alofi, the island's small capital.\n\n*Navigation:* set course east from Vava'u over about 230 NM of open ocean. Cruise 9,000 ft or higher and plan for strong trade winds. Make landfall at the north-western coast near Hikutavake, follow the coast south past Tuapa to Alofi at 1,500 ft, then turn inland to Niue International Airport, just south-east of Alofi; long paved runway on the plateau.",
+        "uk": "**Конверт 6 — Острів учорашнього дня.** З Вава'у Меле летить на схід, за межі королівства, до Ніуе. Тонга тримає годинники на тринадцять годин попереду Гринвіча, а Ніуе — на одинадцять позаду, тож на обох островах та сама година, але різні дати: Меле злітає у вівторок, а сідає в понеділок. Діти з Еуа взяли з неї слово розповісти, який на вигляд учорашній день.\n\nНіуе — один із найбільших піднятих коралових островів у світі: суцільна вапнякова скеля з кручами довкола й без жодної річки. На північно-західному березі біля Хікутаваке море прорізало в скелі розколини й арки — як-от ущелину Матапа й арки Талава. Пакунок відповідей вирушає до школи в Алофі, маленькій столиці острова.\n\n*Навігація:* курс на схід від Вава'у, близько 230 миль відкритого океану. Крейсерська висота 9000 футів або вище, розраховуйте на сильний пасат. Вийдіть до північно-західного берега біля Хікутаваке, далі вздовж берега на південь повз Туапу до Алофі на 1500 футах, а тоді вглиб острова до міжнародного аеропорту Ніуе, трохи на південний схід від Алофі; довга бетонна смуга на плато."
+      }
+    },
+    {
+      "from": "NIUE",
+      "to": "NFTF",
+      "via": [
+        { "name": { "en": "Avatele", "uk": "Авателе" }, "lat": -19.1247, "lon": -169.9123 },
+        {
+          "name": { "en": "'Eua", "uk": "Еуа" },
+          "lat": -21.3703,
+          "lon": -174.9378,
+          "q": "Q423528"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 7 — Back to tomorrow.** The children of Niue have filled the mailbag again, with drawings of whales, coconut crabs and the reef. Mele leaves past the sheltered bay of Avatele on the south-west coast and turns west into the long open ocean, back across the date line, and lands a day later than she took off.\n\nThe final landmark is 'Eua itself, the island where the trip began. Mele flies along its eastern cliffs and dips a wing over the school, where the children are already waiting on the playground, then crosses to Tongatapu to clear the mail at the main airport. Tomorrow a boat will carry the bag across the strait, and the replies from both ends of the ocean will be read aloud in the classroom.\n\n*Navigation:* depart Niue to the south-west past Avatele, climb to 10,000 ft and set course west-south-west over about 320 NM of open ocean. Make landfall at the eastern cliffs of 'Eua, pass the island at 2,000 ft, then cross the strait north-west to Fua'amotu International on Tongatapu. Expect airline traffic and a controlled airfield.",
+        "uk": "**Конверт 7 — Назад у завтра.** Діти з Ніуе знову наповнили мішок — малюнками китів, пальмових крабів і рифу. Меле вилітає повз затишну бухту Авателе на південно-західному березі й повертає на захід, у довгий відкритий океан, назад через лінію зміни дат, — і сідає на день пізніше, ніж злетіла.\n\nОстанній орієнтир — сам Еуа, острів, з якого почалася мандрівка. Меле пролітає вздовж його східних круч і хитає крилом над школою, де на подвір'ї вже чекають діти, а тоді перетинає протоку до Тонгатапу, щоб оформити пошту в головному аеропорту. Завтра човен перевезе мішок через протоку, і відповіді з обох кінців океану прочитають уголос у класі.\n\n*Навігація:* виліт із Ніуе на південний захід повз Авателе, наберіть 10 000 футів і беріть курс на захід-південний захід, близько 320 миль відкритого океану. Вийдіть до східних круч Еуа, пройдіть над островом на 2000 футах, далі через протоку на північний захід до міжнародного аеропорту Фуаамоту на Тонгатапу. Чекайте рейсового руху й контрольованого аеродрому."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Tonga",
+    "https://wikipedia.com/wiki/Niuafoou",
+    "https://collectables.auspost.com.au/community-and-events/articles/shark-nearly-finished-mail-delivery-by-tony-shields"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "world-vfr-id",
+  "countries": ["ID"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Indonesia: The Ash Line — A Volcano Survey from Java to Komodo",
+    "uk": "Індонезія: Лінія попелу — облік вулканів від Яви до Комодо"
+  },
+  "summary": {
+    "en": "A volcanologist and her pilot fly the fire chain of the Sunda islands to draw a new ash-hazard map for small aircraft. Twelve legs from the plains of Jakarta past Galunggung, Merapi, Bromo, Agung, Rinjani and Tambora to the dragons of Komodo.",
+    "uk": "Вулканологиня та її пілот пролітають вогняним ланцюгом Зондських островів, щоб накреслити нову карту небезпеки попелу для малої авіації. Дванадцять етапів — від рівнин Джакарти повз Галунггунг, Мерапі, Бромо, Агунг, Ринджані й Тамбору до драконів Комодо."
+  },
+  "story": {
+    "en": "Dr. Ratna Wulandari has spent twenty years on the slopes of Indonesian volcanoes with gas sensors, seismometers and a battered notebook. What she has never had is a view from above along the whole chain at once. Every season small aircraft are caught out by a plume that was not on anyone's chart, and the ash map pilots use is a patchwork of old reports.\n\nSo Ratna borrows a high-wing four-seater from the flying school at Curug and hires Bayu, a young instructor who grew up under Merapi, to fly her east. The plan is simple and stubborn: one survey station per leg, from Jakarta to Komodo, photographing every crater they pass, noting the colour and height of every plume, and marking the safe valleys between them.\n\nThe chain has a long memory. On 24 June 1982 a British Airways Boeing 747 flew into the ash of Galunggung at night and lost all four engines; the crew glided, restarted and landed at Jakarta, and the world's airlines began to take volcanic ash seriously. In 1963 Agung darkened the skies of Bali. And in April 1815 Tambora on Sumbawa produced the largest eruption in recorded history, so large that 1816 became the year without a summer in Europe and North America.\n\nBetween the volcanoes lie the other wonders of the islands: Borobudur and Prambanan in the rice fields of central Java, the sand sea of the Tengger caldera, the temples and lakes of Bali, the crater lake of Rinjani and the dry hills of Komodo.\n\nEach leg is a station of Ratna's survey. Fly them in order, keep the mountains beside you, never over you, and deliver the new ash line to the island of the dragons.",
+    "uk": "Доктор Ратна Вуландарі двадцять років провела на схилах індонезійських вулканів — із газоаналізаторами, сейсмометрами й пошарпаним нотатником. Чого вона ніколи не мала, то це погляду згори на весь ланцюг одразу. Щосезону малі літаки натрапляють на шлейф, якого не було на жодній карті, а карта попелу, якою користуються пілоти, — клаптикова ковдра старих звітів.\n\nТож Ратна позичає високоплан-чотиримісник у льотній школі в Чурузі й наймає Баю — молодого інструктора, що виріс під Мерапі, — аби той віз її на схід. План простий і впертий: одна станція обліку на кожен етап, від Джакарти до Комодо; сфотографувати кожен кратер дорогою, записати колір і висоту кожного шлейфу, позначити безпечні долини між ними.\n\nУ цього ланцюга довга пам'ять. 24 червня 1982 року «Боїнг 747» British Airways уночі ввійшов у попіл Галунггунгу й утратив усі чотири двигуни; екіпаж планував, перезапустив їх і сів у Джакарті — і авіакомпанії світу нарешті сприйняли вулканічний попіл всерйоз. 1963 року Агунг затьмарив небо над Балі. А у квітні 1815-го Тамбора на Сумбаві вибухнула найпотужнішим виверженням за всю писану історію — настільки, що 1816-й став у Європі й Північній Америці «роком без літа».\n\nМіж вулканами — інші дива островів: Боробудур і Прамбанан серед рисових полів Центральної Яви, піщане море кальдери Тенгер, храми й озера Балі, кратерне озеро Ринджані та сухі пагорби Комодо.\n\nКожен етап — станція Ратниного обліку. Пролетіть їх по черзі, тримайте гори поруч, а не під собою, і доставте нову лінію попелу на острів драконів."
+  },
+  "legs": [
+    {
+      "from": "WICB",
+      "to": "WICC",
+      "via": [
+        {
+          "name": { "en": "Bogor Palace", "uk": "Палац Богор" },
+          "lat": -6.598,
+          "lon": 106.7973,
+          "q": "Q911762"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 1 — Leaving the plain.** Curug, west of Jakarta, has trained Indonesian pilots for decades, and Bayu knows every taxiway of it. Ratna knows only that the survey starts the moment they leave the flat, hazy plain of the capital. The first landmark is Bogor, the rainy city at the foot of the mountains, where the white presidential palace stands inside the Botanic Gardens laid out in 1817. Beyond it rise Gede and Pangrango, two volcanoes sharing one forest, and Ratna writes her first entry: a thin steam plume from Gede, nothing more.\n\n*Navigation:* depart Budiarto to the south-east and follow the toll road towards Bogor; pass the palace and the gardens at 2,000 ft AGL or above. Then turn east through the Puncak gap, keeping Gede and Pangrango well to your right, and descend into the Bandung basin. Cruise 5,500 ft over the ridges. Husein Sastranegara lies in the city at about 2,400 ft elevation with mountains all round; plan a careful circuit.",
+        "uk": "**Станція 1 — Прощання з рівниною.** Чуруг на захід від Джакарти десятиліттями готує індонезійських пілотів, і Баю знає тут кожну руліжну доріжку. Ратна знає одне: облік починається тієї миті, коли вони покинуть пласку, затягнуту маревом рівнину столиці. Перший орієнтир — Богор, дощове місто біля підніжжя гір, де білий президентський палац стоїть посеред Ботанічного саду, закладеного 1817 року. За ним здіймаються Геде й Пангранго — два вулкани, що ділять один ліс, і Ратна робить перший запис: тонкий шлейф пари над Геде, нічого більше.\n\n*Навігація:* після зльоту з Будіарто беріть на південний схід уздовж платної траси до Богора; палац і сад проходьте не нижче 2000 футів над землею. Далі на схід через перевал Пунчак, тримаючи Геде й Пангранго далеко праворуч, і знижуйтеся в улоговину Бандунга. Над хребтами — 5500 футів. Аеропорт Хусейн Састранегара в самому місті, перевищення близько 2400 футів, довкола гори — заходьте на коло уважно."
+      }
+    },
+    {
+      "from": "WICC",
+      "to": "WICM",
+      "via": [
+        {
+          "name": { "en": "Mount Galunggung", "uk": "Вулкан Галунггунг" },
+          "lat": -7.2567,
+          "lon": 108.0771,
+          "q": "Q911748"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 2 — The mountain that stopped four engines.** This is the station Ratna has waited for. On the night of 24 June 1982 a British Airways Boeing 747 crossed Java at cruise altitude and flew into the ash cloud of Galunggung. One by one all four engines stopped. The crew glided for long minutes towards the sea, the engines came back to life in cleaner air, and the aircraft landed safely at Jakarta. Today the crater is quiet and green, a horseshoe of forest with a lake inside, but Ratna photographs it from three sides. \"Every ash map in the world begins here,\" she tells Bayu.\n\n*Navigation:* climb out of the Bandung basin to the south-east, past the tea estates around Garut, and cruise 6,500 ft. Galunggung lies north-west of Tasikmalaya; keep it beside you on the left at a safe distance and do not descend into the crater. Wiriadinata is just south-east of Tasikmalaya; moderate elevation, mountains to the west.",
+        "uk": "**Станція 2 — Гора, що зупинила чотири двигуни.** На цю станцію Ратна чекала найдовше. Уночі 24 червня 1982 року «Боїнг 747» British Airways перетинав Яву на крейсерській висоті й увійшов у хмару попелу Галунггунгу. Один за одним зупинилися всі чотири двигуни. Екіпаж довгі хвилини планував у бік моря, у чистішому повітрі двигуни ожили, і літак благополучно сів у Джакарті. Нині кратер тихий і зелений — підкова лісу з озером усередині, — але Ратна фотографує його з трьох боків. «Кожна карта попелу у світі починається звідси», — каже вона Баю.\n\n*Навігація:* набирайте висоту з улоговини Бандунга на південний схід, повз чайні плантації біля Гарута, крейсерська висота 6500 футів. Галунггунг — на північний захід від Тасікмалаї; тримайте його ліворуч на безпечній відстані й не знижуйтеся над кратером. Аеродром Віріадіната — одразу на південний схід від Тасікмалаї; помірне перевищення, гори на заході."
+      }
+    },
+    {
+      "from": "WICM",
+      "to": "WICP",
+      "via": [{ "airport": "WIHL", "action": "low-pass", "lat": -7.6449, "lon": 109.034 }],
+      "briefing": {
+        "en": "**Station 3 — Between two seas of green.** A calmer chapter. The volcanoes step back from the south coast here, and the land opens into rice terraces and the wide estuary around Cilacap, where the Segara Anakan lagoon hides behind the island of Nusakambangan. Bayu flies a low pass over the little Tunggul Wulung airfield so that Ratna can see the lagoon, then swings north-east towards Purwokerto. Ahead, filling the windscreen, rises Slamet, the second highest mountain of Java, and Ratna notes a faint yellow tint in its summit plume: sulphur, and a reason to give the mountain a wide berth.\n\n*Navigation:* head south-east from Tasikmalaya across low hills to the coast near Cilacap; fly a low pass along the runway of Tunggul Wulung, then turn north-east up the Serayu valley. Cruise 3,500 ft, higher over the hills. Slamet stands north-west of Purwokerto; stay well south of it. Jenderal Besar Soedirman airport lies east of Purwokerto on the valley floor.",
+        "uk": "**Станція 3 — Між двома морями зелені.** Спокійніший розділ. Тут вулкани відступають від південного узбережжя, і земля розкривається рисовими терасами та широким гирлом біля Чілачапа, де за островом Нусакамбанган ховається лагуна Сегара-Анакан. Баю проходить на малій висоті над маленьким аеродромом Тунггул Вулунг, щоб Ратна побачила лагуну, а тоді повертає на північний схід, до Пурвокерто. Попереду, на все лобове скло, — Сламет, друга за висотою гора Яви, і Ратна помічає ледь жовтуватий відтінок у шлейфі над вершиною: сірка, а отже, гору слід обходити широко.\n\n*Навігація:* з Тасікмалаї на південний схід через невисокі пагорби до узбережжя біля Чілачапа; пройдіть на малій висоті вздовж смуги Тунггул Вулунг і поверніть на північний схід, долиною Сераю. Крейсерська 3500 футів, вище над пагорбами. Сламет — на північний захід від Пурвокерто; тримайтеся далеко на південь від нього. Аеропорт Генерал Судірман — на схід від Пурвокерто, на дні долини."
+      }
+    },
+    {
+      "from": "WICP",
+      "to": "WARJ",
+      "via": [
+        { "name": { "en": "Borobudur", "uk": "Боробудур" }, "lat": -7.6079, "lon": 110.2038 }
+      ],
+      "briefing": {
+        "en": "**Station 4 — The temple and the fire mountain.** Bayu has been quiet all morning; this is his home country. The valley of the Serayu climbs between the twin cones of Sindoro and Sumbing, then falls to the Kedu plain, and there, in the middle of the rice fields, stands Borobudur — the great Buddhist monument of the 9th century, a stone mountain of terraces and stupas. To the east smokes Merapi, the most active volcano in Indonesia. Ratna spends a long time on that plume. Bayu points out the grey scars of old lava flows on its southern flank, where his grandparents' village once stood.\n\n*Navigation:* follow the Serayu valley east past Wonosobo, keeping Sindoro and Sumbing beside you, and cruise 6,500 ft through the pass. Descend over the Kedu plain to Borobudur and pass it at 1,500 ft AGL or above. Keep well west and south of Merapi, then head south-east to Yogyakarta. Adisutjipto is a busy civil and air force field; expect traffic.",
+        "uk": "**Станція 4 — Храм і вогняна гора.** Баю мовчить увесь ранок: це його рідний край. Долина Сераю підіймається між конусами-близнюками Сіндоро та Сумбінг, а тоді спадає до рівнини Кеду, і там, посеред рисових полів, стоїть Боробудур — величний буддійський храм IX століття, кам'яна гора терас і ступ. На сході димить Мерапі — найактивніший вулкан Індонезії. Над цим шлейфом Ратна сидить довго. Баю показує сірі шрами давніх лавових потоків на південному схилі — там колись стояло село його дідів.\n\n*Навігація:* долиною Сераю на схід повз Вонособо, тримаючи Сіндоро й Сумбінг обабіч; через перевал — 6500 футів. Знижуйтеся над рівниною Кеду до Боробудура й проходьте не нижче 1500 футів над землею. Мерапі тримайте далеко на північному сході, тоді беріть на південний схід до Джок'якарти. Адісучипто — жвавий цивільний і військовий аеродром, будьте готові до трафіку."
+      }
+    },
+    {
+      "from": "WARJ",
+      "to": "WARI",
+      "via": [{ "name": { "en": "Prambanan", "uk": "Прамбанан" }, "lat": -7.752, "lon": 110.4914 }],
+      "briefing": {
+        "en": "**Station 5 — Shiva's spires.** Only minutes after take-off the spires of Prambanan appear: the 9th-century Hindu temple compound dedicated to the Trimurti, its tallest tower rising for Shiva. Ratna points out that the temples have survived the earthquakes and ash falls of a thousand years; the volcano and the stone have lived side by side for a long time. Then the land turns east, past the old royal city of Surakarta (Solo) and the low, eroded shape of Lawu, towards the plains of Madiun, where the long runway of the Iswahyudi air base waits.\n\n*Navigation:* climb out of Yogyakarta to the east; Prambanan lies just beside the highway to Solo — pass it at 1,500 ft AGL or above. Continue east, keeping Lawu to the north of your track, cruise 5,500 ft. Iswahyudi is a long military runway south of Madiun; check that it is available for civil traffic in your simulation and fly a standard circuit.",
+        "uk": "**Станція 5 — Шпилі Шиви.** За кілька хвилин після зльоту з'являються шпилі Прамбанану — індуїстського храмового комплексу IX століття, присвяченого Трімурті, найвища вежа якого здіймається на честь Шиви. Ратна зауважує, що храми пережили тисячу років землетрусів і попелопадів: вулкан і камінь давно навчилися жити поруч. Далі земля повертає на схід, повз давнє королівське місто Суракарту (Соло) і низький, розмитий обрис Лаву, — до рівнин Мадіуна, де чекає довга смуга авіабази Ісвах'юді.\n\n*Навігація:* набирайте висоту з Джок'якарти на схід; Прамбанан — поруч із трасою на Соло, проходьте не нижче 1500 футів над землею. Далі на схід, тримаючи Лаву на північ від маршруту, крейсерська 5500 футів. Ісвах'юді — довга військова смуга на південь від Мадіуна; переконайтеся, що вона доступна для цивільних у вашій симуляції, і виконайте стандартне коло."
+      }
+    },
+    {
+      "from": "WARI",
+      "to": "WARA",
+      "via": [
+        { "name": { "en": "Mount Wilis", "uk": "Гора Віліс" }, "lat": -7.808, "lon": 111.758 }
+      ],
+      "briefing": {
+        "en": "**Station 6 — The ring of East Java.** East of Madiun the volcanoes crowd together again. Wilis is old and tired, its craters worn into forested valleys, and Ratna marks it with a single green dot. Beyond it lies Kelud, a small mountain with a violent temper, and then the Arjuno–Welirang massif with its sulphur fumaroles. The plateau of Malang sits in the middle of the ring at about 1,700 ft, cool and fertile, ringed by peaks on every side. Bayu jokes that it is the only airfield on the trip where you can see four volcanoes from the threshold.\n\n*Navigation:* fly east-south-east, passing Wilis on its southern side at a safe distance, then cross the Brantas valley near Kediri and climb to 6,500 ft over the saddle between Kelud and Arjuno. Descend onto the Malang plateau. Abdul Rachman Saleh lies east of Malang at about 1,700 ft elevation; mountains on all sides, watch for afternoon cloud on the peaks.",
+        "uk": "**Станція 6 — Кільце Східної Яви.** На схід від Мадіуна вулкани знову тісняться. Віліс — старий і втомлений, його кратери стерлися в залісені долини, і Ратна позначає його однією зеленою цяткою. За ним — Келуд, невелика гора з лютою вдачею, а далі масив Арджуно–Велиранг із сірчаними фумаролами. Плато Маланга лежить посеред цього кільця на висоті близько 1700 футів — прохолодне, родюче, з вершинами на всі боки. Баю жартує, що це єдиний аеродром подорожі, з порога смуги якого видно чотири вулкани.\n\n*Навігація:* курс на схід-південний схід; Віліс обходьте з півдня на безпечній відстані, далі перетніть долину Брантасу біля Кедірі й наберіть 6500 футів над сідловиною між Келудом і Арджуно. Знижуйтеся на плато Маланга. Аеропорт Абдул Рахман Салех — на схід від Маланга, перевищення близько 1700 футів; гори з усіх боків, зважайте на пообідню хмарність над вершинами."
+      }
+    },
+    {
+      "from": "WARA",
+      "to": "WADY",
+      "via": [
+        {
+          "name": {
+            "en": "Mount Bromo and the Tengger sand sea",
+            "uk": "Бромо і піщане море Тенгер"
+          },
+          "lat": -7.9431,
+          "lon": 112.9539,
+          "q": "Q679590"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 7 — The sand sea.** The most beautiful page of Ratna's notebook. East of Malang lies the Tengger caldera, a vast ancient crater floored with grey volcanic sand, and inside it the smoking cone of Bromo with the sharp, perfect pyramid of Semeru, the highest mountain of Java, rising behind. Bromo's plume is white and steady today; Semeru puffs a small grey cloud every few minutes, as it usually does. Then the long run east: the forests of the Ijen plateau, where sulphur miners carry loads down from a turquoise crater lake, and the dry savanna of Baluran on the corner of the island.\n\n*Navigation:* climb to 8,500 ft before reaching the caldera and pass Bromo beside its northern rim, keeping well clear of Semeru to the south. Continue east along the north coast past Probolinggo and Situbondo, cruise 4,500 ft, and turn south over the Bali Strait coast to Banyuwangi. The airport lies south of the town near the shore.",
+        "uk": "**Станція 7 — Піщане море.** Найкрасивіша сторінка Ратниного нотатника. На схід від Маланга — кальдера Тенгер, величезний давній кратер, дно якого вкрите сірим вулканічним піском, а в ньому — димний конус Бромо, і за ним гостра, досконала піраміда Семеру, найвищої гори Яви. Шлейф Бромо сьогодні білий і рівний; Семеру, як зазвичай, щокілька хвилин випускає сіру хмаринку. Далі довгий перегін на схід: ліси плато Ієн, де сіркошукачі виносять вантаж від бірюзового кратерного озера, і суха савана Балурану на краю острова.\n\n*Навігація:* наберіть 8500 футів ще до кальдери й проходьте Бромо вздовж її північного краю, тримаючись далеко від Семеру на півдні. Далі на схід уздовж північного узбережжя повз Проболінго й Сітубондо, крейсерська 4500 футів, і на південь над берегом Балійської протоки до Баньюванги. Аеропорт — на південь від міста, біля берега."
+      }
+    },
+    {
+      "from": "WADY",
+      "to": "WADD",
+      "via": [{ "airport": "WADE", "action": "touch-and-go", "lat": -8.1403, "lon": 114.6217 }],
+      "briefing": {
+        "en": "**Station 8 — Across the strait to Bali.** The Bali Strait is barely two and a half kilometres wide at its narrowest, yet the change is complete: the mosques of Java give way to the split gates and shrines of Bali. Ratna asks for a stop at the little Letkol Wisnu field on the north-west coast — a touch-and-go, a wave to the ground crew — and then Bayu follows the forested spine of West Bali National Park south-east to the island's busy south. Over Kuta and the narrow isthmus of Jimbaran the sky fills with airliners, and Ratna puts her notebook away for once to help her pilot spot traffic.\n\n*Navigation:* cross the strait north-east to the north-west coast of Bali and fly a touch-and-go at Letkol Wisnu; short 1,000 m runway. Then turn south-east over the hills of West Bali, cruise 3,500 ft, and descend along the south-west coast. Ngurah Rai is a busy international airport on the isthmus south of Denpasar; follow ATC instructions closely.",
+        "uk": "**Станція 8 — Через протоку на Балі.** У найвужчому місці Балійська протока ледве два з половиною кілометри завширшки, але зміна разюча: мечеті Яви поступаються розколотим брамам і святилищам Балі. Ратна просить зупинку на маленькому аеродромі Летколь Вісну на північно-західному узбережжі — торкання й зліт, помах наземній команді, — а тоді Баю веде літак уздовж залісеного хребта Західнобалійського нацпарку на південний схід, до жвавого півдня острова. Над Кутою й вузьким перешийком Джимбарану небо повниться лайнерами, і Ратна вперше відкладає нотатник, щоб допомогти пілотові стежити за трафіком.\n\n*Навігація:* перетніть протоку на північний схід до північно-західного берега Балі й виконайте торкання й зліт у Летколь Вісну — коротка смуга, 1000 м. Тоді на південний схід над пагорбами Західного Балі, крейсерська 3500 футів, і знижуйтеся вздовж південно-західного узбережжя. Нгурах-Рай — жвавий міжнародний аеропорт на перешийку на південь від Денпасара; чітко виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "WADD",
+      "to": "WADA",
+      "via": [
+        {
+          "name": { "en": "Ubud Palace", "uk": "Палац Убуд" },
+          "lat": -8.5068,
+          "lon": 115.2626,
+          "q": "Q19646466"
+        },
+        {
+          "name": { "en": "Klungkung Palace", "uk": "Палац Клунгкунг" },
+          "lat": -8.5356,
+          "lon": 115.403,
+          "q": "Q1164385"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 9 — Under the mother mountain.** The Balinese call Agung the navel of the world, and the mother temple of Besakih stands high on its flank. In 1963 the mountain erupted after more than a century of sleep, and its ash cloud cooled the whole planet for a year or two. Ratna has studied that eruption all her life; now she watches the summit from a respectful distance. Bayu takes the inland way: over the rice terraces and the royal palace of Ubud, then Klungkung, the old seat of the kings of Bali, with its floating pavilion. Then the Lombok Strait opens below — deep water, the line where the animals of Asia give way to those of Australia.\n\n*Navigation:* depart north-east over Denpasar to Ubud and Klungkung, cruising 2,500 ft and keeping Agung well to the north. Cross the Lombok Strait, keeping the island of Nusa Penida to your right, then fly to Mataram on the west coast of Lombok. Selaparang lies on the northern edge of the city.",
+        "uk": "**Станція 9 — Під горою-матір'ю.** Балійці називають Агунг пупом світу, а материнський храм Бесакіх стоїть високо на його схилі. 1963 року гора прокинулася після понад століття сну, і хмара її попелу на рік-два охолодила всю планету. Ратна вивчала те виверження все життя; тепер вона спостерігає вершину з шанобливої відстані. Баю обирає шлях углиб острова: над рисовими терасами й королівським палацом Убуда, далі Клунгкунг, давня столиця балійських раджів, із павільйоном серед води. А тоді внизу розкривається Ломбокська протока — глибока вода, межа, де тварини Азії поступаються тваринам Австралії.\n\n*Навігація:* на північний схід над Денпасаром до Убуда й Клунгкунга, крейсерська 2500 футів, Агунг тримайте далеко на півночі. Перетніть Ломбокську протоку, лишаючи острів Нуса-Пеніда праворуч, і йдіть до Матарама на західному березі Ломбока. Аеродром Селапаранг — на північній околиці міста."
+      }
+    },
+    {
+      "from": "WADA",
+      "to": "WRRS",
+      "via": [
+        {
+          "name": { "en": "Lake Segara Anak, Rinjani", "uk": "Озеро Сегара-Анак, Ринджані" },
+          "lat": -8.4042,
+          "lon": 116.4004,
+          "q": "Q2173175"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 10 — The crater lake.** Rinjani, 3,726 m, dominates Lombok, and inside its caldera lies Segara Anak, \"child of the sea\", a crescent lake around a young cone that has grown in the middle. Ratna wants the inside of the caldera on camera, which means climbing high and flying along the rim rather than across it. From the north-east shoulder of the mountain the Alas Strait leads over to Sumbawa: a quieter, drier island of bays, horse pastures and long empty beaches.\n\n*Navigation:* climb steadily east from Mataram to 10,500 ft and view the caldera from beside its southern or eastern rim; if clouds cap the summit, skip the climb and pass well south of the mountain at 4,500 ft. Descend east across the Alas Strait to the north coast of Sumbawa. Sultan Muhammad Kaharuddin III airport lies right at Sumbawa Besar on the coast.",
+        "uk": "**Станція 10 — Кратерне озеро.** Ринджані, 3726 метрів, панує над Ломбоком, а в його кальдері лежить Сегара-Анак, «дитя моря», — озеро-півмісяць довкола молодого конуса, що виріс посередині. Ратна хоче зняти нутро кальдери, тож треба піднятися високо й летіти вздовж краю, а не навпростець. З північно-східного плеча гори протока Алас веде до Сумбави — тихішого, сухішого острова заток, кінських пасовищ і довгих порожніх пляжів.\n\n*Навігація:* рівномірно набирайте висоту на схід від Матарама до 10 500 футів і оглядайте кальдеру збоку, з південного чи східного краю; якщо вершину накрила хмара, не лізьте вгору й обійдіть гору далеко на півдні на 4500 футах. Знижуйтеся на схід через протоку Алас до північного берега Сумбави. Аеропорт Султан Мухаммад Кахаруддін III — просто в Сумбава-Бесарі, на березі."
+      }
+    },
+    {
+      "from": "WRRS",
+      "to": "WADB",
+      "via": [
+        {
+          "name": { "en": "Moyo Island", "uk": "Острів Мойо" },
+          "lat": -8.2296,
+          "lon": 117.5651,
+          "q": "Q1951280"
+        },
+        {
+          "name": { "en": "Mount Tambora", "uk": "Вулкан Тамбора" },
+          "lat": -8.2453,
+          "lon": 117.9928,
+          "q": "Q168714"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 11 — The year without a summer.** The heart of the survey. In April 1815 Tambora exploded in the largest eruption in recorded history. The mountain lost well over a kilometre of its height, the kingdoms on its slopes vanished, and the ash and gas carried round the world made 1816 the year without a summer in Europe and North America. What remains is a huge caldera, six kilometres across, and Ratna is silent as it comes into view. Moyo Island, a quiet green reserve in Saleh Bay, is the last calm stop for the eyes before the giant.\n\n*Navigation:* fly north-east over Moyo Island and across Saleh Bay, cruising 4,500 ft. Pass Tambora along its southern side and view the caldera from beside it at 9,500 ft if the weather is clear; never fly over the crater. Then head east across the dry hills to Bima Bay. Muhammad Salahuddin airport lies on the bay south-east of the town.",
+        "uk": "**Станція 11 — Рік без літа.** Серце обліку. У квітні 1815 року Тамбора вибухнула найпотужнішим виверженням у писаній історії. Гора втратила понад кілометр висоти, царства на її схилах зникли, а попіл і гази, рознесені світом, зробили 1816-й «роком без літа» в Європі й Північній Америці. Що лишилося — це величезна кальдера завширшки шість кілометрів, і Ратна замовкає, коли вона виринає з-за обрію. Острів Мойо, тихий зелений заповідник у затоці Салех, — останній спокійний перепочинок для очей перед велетнем.\n\n*Навігація:* на північний схід над островом Мойо й через затоку Салех, крейсерська 4500 футів. Тамбору обходьте з півдня й оглядайте кальдеру збоку на 9500 футах, якщо ясно; над кратером не пролітайте. Далі на схід над сухими пагорбами до затоки Біма. Аеропорт Мухаммад Салахуддін — на березі затоки на південний схід від міста."
+      }
+    },
+    {
+      "from": "WADB",
+      "to": "WATO",
+      "via": [
+        {
+          "name": { "en": "Sangeang Api", "uk": "Вулкан Сангеанг-Апі" },
+          "lat": -8.18,
+          "lon": 119.05,
+          "q": "Q2573663"
+        },
+        {
+          "name": { "en": "Komodo Island", "uk": "Острів Комодо" },
+          "lat": -8.5769,
+          "lon": 119.4511,
+          "q": "Q107640"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 12 — The island of dragons.** The last station is an island volcano: Sangeang Api, a lonely cone rising straight out of the sea off Sumbawa's north-east corner, often with a plume drifting from its summit. Ratna takes her final readings. Then comes the reward. Komodo National Park, founded in 1980 and a World Heritage Site since 1991, protects the Komodo dragon, the largest lizard on Earth, on a scatter of brown hills and pink beaches. From the air you will not see the dragons, but you will see why they survived here: islands nobody needed, ringed by fierce tidal currents. At Labuan Bajo Ratna hands Bayu the finished map. \"Now,\" she says, \"nobody flies into a cloud they could have known about.\"\n\n*Navigation:* fly north-east to pass Sangeang Api beside its southern shore, cruise 3,500 ft, then turn south-east over the Sape Strait to Komodo Island. Follow its hills to the east and cross to Flores. Komodo airport lies on the hill above Labuan Bajo; approach over the water.",
+        "uk": "**Станція 12 — Острів драконів.** Остання станція — острівний вулкан Сангеанг-Апі, самотній конус, що виростає просто з моря біля північно-східного краю Сумбави, часто з шлейфом над вершиною. Ратна робить останні виміри. А тоді — нагорода. Національний парк Комодо, заснований 1980 року і з 1991-го внесений до Світової спадщини, охороняє комодського варана, найбільшу ящірку на Землі, на розсипі бурих пагорбів і рожевих пляжів. Драконів із повітря не видно, зате видно, чому вони тут уціліли: острови, нікому не потрібні, оточені шаленими припливними течіями. У Лабуан-Баджо Ратна вручає Баю готову карту. «Тепер, — каже вона, — ніхто не влетить у хмару, про яку міг би знати».\n\n*Навігація:* на північний схід, щоб пройти Сангеанг-Апі вздовж його південного берега, крейсерська 3500 футів, тоді на південний схід через протоку Сапе до острова Комодо. Над його пагорбами на схід і далі до Флореса. Аеропорт Комодо — на пагорбі над Лабуан-Баджо; заходьте з боку моря."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/British_Airways_Flight_9",
+    "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+    "https://en.wikipedia.org/wiki/Komodo_National_Park"
+  ]
+}

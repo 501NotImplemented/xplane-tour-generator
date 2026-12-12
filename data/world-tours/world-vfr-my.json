@@ -1,0 +1,214 @@
+{
+  "id": "world-vfr-my",
+  "countries": ["MY"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "oceanic": false,
+  "title": {
+    "en": "Malaysian Borneo: The Cold Chain — A Vaccine Run from Kuching to Semporna",
+    "uk": "Малайзійський Борнео: Холодний ланцюг — вакцини від Кучинга до Семпорни"
+  },
+  "summary": {
+    "en": "A rural nurse and a bush pilot carry a cold box of vaccines across Sarawak and Sabah, from the river towns of the Rajang to the highland strips of the Kelabit country and the reefs of Semporna. Thirteen legs over rainforest, caves, Mount Kinabalu and the tip of Borneo.",
+    "uk": "Сільська медсестра й пілот глибинки везуть термоконтейнер із вакцинами через Саравак і Сабах — від річкових міст Раджангу до гірських смуг краю келабітів і рифів Семпорни. Тринадцять етапів над дощовим лісом, печерами, горою Кінабалу та північним краєм Борнео."
+  },
+  "story": {
+    "en": "Every vaccine has one enemy: warmth. Between the factory and the child's arm it must stay cold, all the way, and in Borneo the way is long. Roads end at the rivers, rivers end at the rapids, and beyond the rapids the only link with the coast is a short strip of grass or tarmac cut into the forest, served for decades by small Twin Otters.\n\nSiti Rahmah has been a rural nurse in Sarawak for fifteen years. This season the regular flights are stretched thin, and her district has a gap: a ring of clinics, longhouses and highland villages waiting for the next round of childhood vaccines. So she does something unusual. She packs the cold boxes herself, checks the little temperature loggers, and talks Daniel Ling, a bush pilot with a rugged short-field aircraft, into flying her along the whole chain, from Kuching to the far south-east corner of Sabah.\n\nThe rules of the trip are hers. No leg longer than the ice packs can bear. Every stop, a fresh check of the logger. And every stop, someone waiting on the ground.\n\nBetween the clinics lies some of the oldest rainforest on Earth. The route follows the brown Rajang to its delta, passes the caves of Niah, where people lived forty thousand years ago, and the vast caverns of Mulu. It climbs to the rice fields of the Kelabit Highlands at Bario, crosses into Sabah over the Crocker Range, and passes beside Mount Kinabalu, the highest mountain of Borneo. It rounds the northern tip of the island and ends among the stilt villages and coral reefs of Semporna.\n\nEach leg is one delivery. Fly them in order, keep the box cold, and land with the logger still green.",
+    "uk": "У кожної вакцини один ворог — тепло. Від заводу до дитячого плеча вона мусить лишатися холодною — усю дорогу, а на Борнео дорога довга. Шосе закінчуються біля річок, річки — біля порогів, а за порогами єдиний зв'язок з узбережжям — коротка смуга трави чи асфальту, прорубана в лісі, куди десятиліттями літають маленькі «Твін Оттери».\n\nСіті Рахма вже п'ятнадцять років працює сільською медсестрою в Сараваку. Цього сезону регулярних рейсів бракує, і в її окрузі утворилася прогалина: ціле коло медпунктів, довгих будинків і гірських сіл чекає наступного туру дитячих щеплень. Тож вона робить незвичну річ. Сама пакує термоконтейнери, перевіряє маленькі логери температури й умовляє Деніела Лінга, пілота глибинки з міцним літаком короткого зльоту й посадки, пролетіти з нею весь ланцюг — від Кучинга до далекого південно-східного кута Сабаху.\n\nПравила подорожі — її. Жоден етап не довший, ніж витримають акумулятори холоду. На кожній зупинці — свіжа перевірка логера. І на кожній зупинці хтось чекає на землі.\n\nМіж медпунктами — один із найдавніших дощових лісів Землі. Маршрут іде за бурим Раджангом до його дельти, повз печери Ніа, де люди жили сорок тисяч років тому, і величезні підземні зали Мулу. Підіймається до рисових полів Келабітського нагір'я в Баріо, переходить у Сабах через хребет Крокер і минає гору Кінабалу, найвищу на Борнео. Огинає північний край острова й закінчується серед селищ на палях і коралових рифів Семпорни.\n\nКожен етап — одна доставка. Пролетіть їх по черзі, бережіть холод і сідайте з логером, що досі світиться зеленим."
+  },
+  "legs": [
+    {
+      "from": "WBGG",
+      "to": "WBTM",
+      "via": [
+        { "name": { "en": "Mount Santubong", "uk": "Гора Сантубонг" }, "lat": 1.72, "lon": 110.32 }
+      ],
+      "briefing": {
+        "en": "**Delivery 1 — Out of Kuching.** Siti loads the first cold boxes before sunrise, while the Sarawak river is still steaming in the dawn. The logger reads four degrees. Daniel climbs out over the old town and the river and turns north towards the sea, where Mount Santubong rises alone from the coast like a sleeping giant, its forested slopes dropping straight to the beaches. Then the coast runs north-east, a long line of mangroves and river mouths, and the first delivery waits at Tanjung Manis, a small new town and port on the mouth of the Rajang delta.\n\n*Navigation:* depart Kuching to the north, follow the Sarawak river to the sea and pass Mount Santubong on its landward side at 2,000 ft. Then follow the coast north-east over the mangroves and estuaries, cruise 2,500 ft. Tanjung Manis lies on the flat delta at the mouth of the Rajang; frequent showers in the afternoon.",
+        "uk": "**Доставка 1 — Із Кучинга.** Перші термоконтейнери Сіті завантажує ще до сходу сонця, коли над річкою Саравак у світанку курить туман. Логер показує чотири градуси. Деніел набирає висоту над старим містом і річкою й повертає на північ, до моря, де самотньо, мов сплячий велетень, здіймається над узбережжям гора Сантубонг, і її залісені схили спадають просто до пляжів. Далі узбережжя тягнеться на північний схід довгою смугою мангрів і гирл, а перша доставка чекає в Танджунг-Маніс — невеликому новому місті й порту в гирлі дельти Раджангу.\n\n*Навігація:* злітайте з Кучинга на північ, ідіть уздовж річки Саравак до моря й обійдіть гору Сантубонг із боку суходолу на 2000 футах. Далі узбережжям на північний схід над манграми й лиманами, крейсерська 2500 футів. Танджунг-Маніс — на пласкій дельті в гирлі Раджангу; пополудні часті зливи."
+      }
+    },
+    {
+      "from": "WBTM",
+      "to": "WBGS",
+      "via": [
+        {
+          "name": { "en": "Sarikei on the Rajang", "uk": "Сарікей на Раджангу" },
+          "lat": 2.125,
+          "lon": 111.517
+        }
+      ],
+      "briefing": {
+        "en": "**Delivery 2 — Up the brown river.** The Rajang is the longest river in Malaysia, a broad brown highway that carries ferries, timber barges and fast passenger boats deep into the interior. Siti remembers her first posting upriver: eight hours on an express boat, the cold box on her knees. Today Daniel simply follows the water. The river towns pass below one by one — Sarikei with its waterfront market, then the big bend where the Rajang and its tributaries braid together — until Sibu appears, the river capital, with its tall Chinese temple pagoda beside the wharves.\n\n*Navigation:* follow the Rajang upstream to the south-east, cruising 2,000 ft; pass Sarikei and keep the river in sight all the way. Sibu airport lies east of the town; long runway, flat surroundings, watch for heavy showers.",
+        "uk": "**Доставка 2 — Угору бурою рікою.** Раджанг — найдовша річка Малайзії, широка бура магістраль, якою пороми, баржі з деревиною й швидкі пасажирські катери ходять глибоко в глибинку. Сіті пам'ятає своє перше призначення вгору по річці: вісім годин на експрес-катері, термоконтейнер на колінах. Сьогодні Деніел просто летить за водою. Унизу одне за одним пропливають річкові містечка — Сарікей із ринком на набережній, далі великий вигин, де Раджанг сплітається з притоками, — аж поки не з'являється Сібу, річкова столиця, з високою пагодою китайського храму біля пристаней.\n\n*Навігація:* ідіть уздовж Раджангу вгору за течією на південний схід, крейсерська 2000 футів; Сарікей проходьте над водою й не губіть річку з поля зору. Аеропорт Сібу — на схід від міста; довга смуга, рівна місцевість, зважайте на сильні зливи."
+      }
+    },
+    {
+      "from": "WBGS",
+      "to": "WBGB",
+      "via": [{ "airport": "WBGK", "action": "touch-and-go", "lat": 2.9069, "lon": 112.075 }],
+      "briefing": {
+        "en": "**Delivery 3 — Sago country.** North of Sibu lies the land of the Melanau people, coastal fishermen and sago growers whose tall wooden houses once stood on stilts along the rivers. At Mukah a nurse is waiting on the apron; Siti hands over a box through the window, checks the logger, and Daniel is rolling again within minutes. Beyond Mukah the coast is a straight line of sand and casuarinas running north-east to Bintulu, where the gas flares and tanker jetties of a big industrial port mark the end of the leg.\n\n*Navigation:* fly north from Sibu across the peat swamp forest to the coast at Mukah, cruise 2,000 ft. Make a touch-and-go at Mukah, then follow the shoreline north-east to Bintulu, keeping clear of the industrial area and its flare stacks. Bintulu airport lies inland south of the town.",
+        "uk": "**Доставка 3 — Край саго.** На північ від Сібу — земля меланау, прибережних рибалок і вирощувачів саго, чиї високі дерев'яні будинки колись стояли на палях уздовж річок. У Мукаху на пероні вже чекає медсестра; Сіті передає контейнер через віконце, перевіряє логер, і за кілька хвилин Деніел знову на розбігу. За Мукахом узбережжя — пряма лінія піску й казуарин, що тягнеться на північний схід до Бінтулу, де газові факели й нафтові причали великого промислового порту позначають кінець етапу.\n\n*Навігація:* на північ від Сібу над торф'яним болотним лісом до узбережжя біля Мукаха, крейсерська 2000 футів. Торкання й зліт у Мукаху, далі берегом на північний схід до Бінтулу, тримаючись подалі від промзони та її факелів. Аеропорт Бінтулу — углибині суходолу, на південь від міста."
+      }
+    },
+    {
+      "from": "WBGB",
+      "to": "WBGR",
+      "via": [
+        { "name": { "en": "Niah Caves", "uk": "Печери Ніа" }, "lat": 3.817, "lon": 113.767 },
+        {
+          "name": { "en": "Lambir Hills National Park", "uk": "Національний парк Ламбір-Гіллз" },
+          "lat": 4.213,
+          "lon": 114.03,
+          "q": "Q6481482"
+        }
+      ],
+      "briefing": {
+        "en": "**Delivery 4 — Forty thousand years.** Halfway to Miri a limestone massif rises out of the forest: Niah. In its Great Cave, in 1958, archaeologists led by Tom Harrisson found a human skull about forty thousand years old, among the oldest evidence of modern humans in South-East Asia. Collectors still climb bamboo poles inside to harvest swiftlet nests from the cave roof. Siti looks down at the grey cliffs and thinks of all the mothers who have carried children through this forest since. Beyond, the steep sandstone ridges of Lambir Hills guard the approach to Miri, the oil town where Malaysia's first oil well was drilled in 1910.\n\n*Navigation:* fly north-east parallel to the coast, cruise 2,500 ft. Niah's limestone hills stand inland of the coastal road; pass beside them, then over the forested ridges of Lambir Hills. Miri airport lies south of the city near the coast; busy with helicopter and oil traffic.",
+        "uk": "**Доставка 4 — Сорок тисяч років.** На півдорозі до Мірі з лісу здіймається вапняковий масив — Ніа. 1958 року у її Великій печері археологи на чолі з Томом Гаррісоном знайшли людський череп віком близько сорока тисяч років — одне з найдавніших свідчень про сучасних людей у Південно-Східній Азії. Збирачі й досі лазять бамбуковими жердинами під склепіння, щоб знімати гнізда салангани. Сіті дивиться на сірі кручі й думає про всіх матерів, що відтоді носили дітей цим лісом. Далі круті пісковикові хребти Ламбір-Гіллз стережуть підхід до Мірі — нафтового міста, де 1910 року пробурили першу нафтову свердловину Малайзії.\n\n*Навігація:* на північний схід паралельно узбережжю, крейсерська 2500 футів. Вапнякові пагорби Ніа стоять углибині від прибережної траси; пройдіть поруч із ними, а тоді над залісеними хребтами Ламбір-Гіллз. Аеропорт Мірі — на південь від міста, біля узбережжя; жвавий гелікоптерний і нафтовий трафік."
+      }
+    },
+    {
+      "from": "WBGR",
+      "to": "WBMU",
+      "via": [{ "airport": "WBGM", "action": "touch-and-go", "lat": 4.1775, "lon": 114.3219 }],
+      "briefing": {
+        "en": "**Delivery 5 — The road ends here.** From Miri inland there is no road worth the name. The Baram river winds south-east through oil palm and forest to Marudi, an old river station with a fort built in the days of the White Rajahs, where Daniel puts the wheels down briefly on the strip for a handover. Then the forest closes in. Ahead rises the Mulu massif, a block of limestone and sandstone mountains pierced by some of the largest caves in the world: the Sarawak Chamber, the biggest known cave chamber on Earth, and Deer Cave, from which millions of bats spiral out every evening. Gunung Mulu National Park is a World Heritage Site.\n\n*Navigation:* follow the Baram river south-east from Miri at 2,000 ft and make a touch-and-go at Marudi. Then continue south-east over the forest to Mulu, keeping the limestone cliffs and Mount Api to your right. Mulu's runway lies in a narrow valley beside the Melinau river; low cloud is common in the mornings.",
+        "uk": "**Доставка 5 — Тут закінчується дорога.** Від Мірі вглиб суходолу доріг, гідних цієї назви, немає. Ріка Барам в'ється на південний схід крізь олійні пальми й ліс до Маруді — давньої річкової станції з фортом часів Білих раджів, де Деніел на хвильку торкається смуги колесами, щоб передати вантаж. А тоді ліс змикається. Попереду — масив Мулу, брила вапнякових і пісковикових гір, пронизана одними з найбільших печер світу: Саравацький зал — найбільший відомий підземний зал на Землі, і Оленяча печера, з якої щовечора спіраллю вилітають мільйони кажанів. Національний парк Гунунг-Мулу — об'єкт Світової спадщини.\n\n*Навігація:* ідіть уздовж Бараму на південний схід від Мірі на 2000 футах і виконайте торкання й зліт у Маруді. Далі на південний схід над лісом до Мулу, лишаючи вапнякові кручі й гору Апі праворуч. Смуга Мулу лежить у вузькій долині біля річки Мелінау; уранці часто низька хмарність."
+      }
+    },
+    {
+      "from": "WBMU",
+      "to": "XWB0004",
+      "via": [
+        {
+          "name": { "en": "Mount Mulu", "uk": "Гора Мулу" },
+          "lat": 4.0455,
+          "lon": 114.9299,
+          "q": "Q1555064"
+        },
+        {
+          "name": { "en": "Mount Murud", "uk": "Гора Мурут" },
+          "lat": 3.9167,
+          "lon": 115.3333,
+          "q": "Q633612"
+        }
+      ],
+      "briefing": {
+        "en": "**Delivery 6 — Into the clouds.** This is the leg Daniel has been quietly worried about. Bario sits on a plateau more than 3,000 ft up, behind ridges that collect cloud like wool on a fence. They pass Mount Mulu itself, the sandstone summit of the park, and then Murud, the highest mountain of Sarawak, a sacred place for the Lun Bawang and Kelabit people. Beyond lies a surprise: a wide green valley of rice fields, cool air and scattered villages — the Kelabit Highlands, famous for their fragrant Bario rice. Children come running across the grass to the airstrip, and Siti's box is opened right there on the apron.\n\n*Navigation:* climb out of Mulu to the east and climb early to 8,500 ft, passing Mount Mulu and Mount Murud beside you to the south — do not attempt this leg with the ridges in cloud. Descend into the Bario valley at about 3,300 ft elevation; short paved runway, thin air on warm days.",
+        "uk": "**Доставка 6 — У хмари.** Цього етапу Деніел потай побоювався. Баріо лежить на плато вище тисячі метрів, за хребтами, що збирають хмари, як вовну на паркані. Вони минають саму гору Мулу, пісковикову вершину парку, а тоді Мурут — найвищу гору Саравака, священне місце для народів лун-бавангів і келабітів. А далі — несподіванка: широка зелена долина рисових полів, прохолодне повітря й розкидані села — Келабітське нагір'я, славетне своїм запашним рисом баріо. Через траву до смуги збігаються діти, і контейнер Сіті відкривають просто на пероні.\n\n*Навігація:* злітайте з Мулу на схід і завчасно наберіть 8500 футів, лишаючи гори Мулу й Мурут обабіч, на півдні; не беріться за цей етап, якщо хребти в хмарах. Знижуйтеся в долину Баріо, перевищення близько 3300 футів; коротка бетонна смуга, у теплі дні розріджене повітря."
+      }
+    },
+    {
+      "from": "XWB0004",
+      "to": "WBKN",
+      "via": [{ "airport": "WBGD", "action": "low-pass", "lat": 4.2164, "lon": 115.5828 }],
+      "briefing": {
+        "en": "**Delivery 7 — Over the border of two states.** From Bario the highlands run north along the mountain border with Kalimantan, a land of footpaths, buffalo and salt springs. Daniel follows the valleys past Ba'kelalan and Long Semado, where a short grass strip is the only link with the world; a low pass tells the village that their box will come with the next flight. Then they cross from Sarawak into Sabah, and the strip at Long Pasia appears in a clearing among the hills, as remote as any airfield in Malaysia.\n\n*Navigation:* fly north-north-east along the highland valleys at 6,500 ft, keeping the border ridge well to your right. Fly a low pass over the grass strip at Long Semado, then continue north to Long Pasia. Both are short, soft highland strips: fly a careful circuit, land at minimum speed and check the surface before committing.",
+        "uk": "**Доставка 7 — Через межу двох штатів.** Від Баріо нагір'я тягнеться на північ уздовж гірського кордону з Калімантаном — край стежок, буйволів і соляних джерел. Деніел іде долинами повз Ба'келалан і Лонг-Семадо, де коротка трав'яна смуга — єдиний зв'язок зі світом; проліт на малій висоті повідомляє селу, що їхній контейнер прийде наступним рейсом. Тоді вони перетинають межу Саравака й Сабаху, і на галявині серед пагорбів з'являється смуга Лонг-Пасії — віддалена, як мало який аеродром у Малайзії.\n\n*Навігація:* на північ-північний схід гірськими долинами на 6500 футах, кордонний хребет тримайте далеко праворуч. Пройдіть на малій висоті над трав'яною смугою Лонг-Семадо й далі на північ до Лонг-Пасії. Обидві — короткі ґрунтові гірські смуги: обережне коло, посадка на мінімальній швидкості, перевірте покриття, перш ніж сідати."
+      }
+    },
+    {
+      "from": "WBKN",
+      "to": "WBKG",
+      "via": [
+        {
+          "name": { "en": "Tenom and the Padas valley", "uk": "Теном і долина Падасу" },
+          "lat": 5.12,
+          "lon": 115.95
+        }
+      ],
+      "briefing": {
+        "en": "**Delivery 8 — The railway in the gorge.** North of Long Pasia the hills fall away into the valley of the Padas river. At Tenom the old North Borneo Railway, built in the colonial era to bring tobacco and rubber to the coast, comes up through a gorge so narrow that the line clings to the cliff above the rapids. The valley around is a land of coffee gardens and Murut villages. Then the land opens into the broad plain of Keningau, the main town of Sabah's interior, ringed by the Crocker Range on one side and the Trus Madi range on the other.\n\n*Navigation:* descend from the highlands to the north-north-east, following the valleys to Tenom at 4,500 ft; look for the railway line along the river. Continue north up the flat valley to Keningau. Unpaved runway at the edge of the town; check the surface after rain.",
+        "uk": "**Доставка 8 — Залізниця в ущелині.** На північ від Лонг-Пасії пагорби спадають у долину річки Падас. У Теномі стара Північноборнеоська залізниця, збудована за колоніальних часів, аби возити тютюн і каучук до узбережжя, підіймається ущелиною, такою вузькою, що колія чіпляється за скелю над порогами. Довкола — край кавових садів і сіл мурутів. А тоді земля розкривається широкою рівниною Кенінгау, головного міста глибинного Сабаху, оточеною з одного боку хребтом Крокер, а з другого — хребтом Трус-Маді.\n\n*Навігація:* знижуйтеся з нагір'я на північ-північний схід долинами до Тенома на 4500 футах; шукайте колію вздовж річки. Далі на північ рівною долиною до Кенінгау. Ґрунтова смуга на околиці міста; після дощу перевірте покриття."
+      }
+    },
+    {
+      "from": "WBKG",
+      "to": "WBKK",
+      "via": [
+        {
+          "name": { "en": "Crocker Range National Park", "uk": "Національний парк хребта Крокер" },
+          "lat": 5.5833,
+          "lon": 116.0833,
+          "q": "Q1974550"
+        }
+      ],
+      "briefing": {
+        "en": "**Delivery 9 — Over the wall.** The Crocker Range is the wall between Sabah's interior and its west coast, a long ridge of montane forest where giant Rafflesia flowers bloom in the shade. Siti has no delivery on this leg; this is a restocking flight to Kota Kinabalu, where fresh ice packs and the last cases of vaccine wait at the state medical store. Daniel crosses the ridge where the road from Keningau climbs over the top, and suddenly the South China Sea fills the windscreen, with the islands of Tunku Abdul Rahman Park scattered off the city.\n\n*Navigation:* climb out of Keningau to the north-west and cross the Crocker Range at 6,500 ft or above, following the line of the road over the pass. Descend towards the coast. Kota Kinabalu International is a busy airport on the shore south-west of the city; follow ATC instructions.",
+        "uk": "**Доставка 9 — Через стіну.** Хребет Крокер — стіна між глибинним Сабахом і його західним узбережжям, довгий гребінь гірського лісу, де в затінку цвітуть велетенські раффлезії. На цьому етапі доставки немає — це рейс по поповнення до Кота-Кінабалу, де на складі штату чекають свіжі акумулятори холоду й останні ящики вакцин. Деніел перетинає хребет там, де дорога з Кенінгау здіймається на перевал, і раптом у лобовому склі — Південнокитайське море з острівцями парку Тунку-Абдул-Рахман, розкиданими перед містом.\n\n*Навігація:* злітайте з Кенінгау на північний захід і перетніть хребет Крокер на 6500 футах або вище, тримаючись лінії дороги через перевал. Знижуйтеся до узбережжя. Міжнародний аеропорт Кота-Кінабалу — жвавий, на березі на південний захід від міста; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "WBKK",
+      "to": "WBKT",
+      "via": [
+        {
+          "name": { "en": "Mount Kinabalu", "uk": "Гора Кінабалу" },
+          "lat": 6.075,
+          "lon": 116.5586,
+          "q": "Q60967"
+        },
+        { "airport": "WBKB", "action": "touch-and-go", "lat": 6.3664, "lon": 116.4633 }
+      ],
+      "briefing": {
+        "en": "**Delivery 10 — The mountain of the spirits.** At 4,095 m Kinabalu is the highest mountain of Borneo, a granite massif whose bare summit plateau of jagged peaks rises far above the forest. The Kadazan-Dusun people hold it to be the resting place of the spirits of the dead, and Kinabalu Park around it, rich in orchids and pitcher plants, was one of Malaysia's first World Heritage Sites. Early in the morning, before the clouds build, the whole mountain stands clear. Daniel keeps it off the left wing, then descends to the rice plain of Kota Belud, home of the Bajau horsemen, for a quick handover, and follows the coast north to Kudat.\n\n*Navigation:* depart early to the north-east and climb to 7,500 ft, passing Kinabalu beside its western flank at a safe distance — never over the summit, and turn away if cloud builds. Descend north-west to Kota Belud for a touch-and-go on the unpaved strip, then follow the coast north to Kudat. Short runway at Kudat.",
+        "uk": "**Доставка 10 — Гора духів.** Кінабалу, 4095 метрів, — найвища гора Борнео, гранітний масив, чиє голе вершинне плато з зубчастими піками здіймається високо над лісом. Народ кадазан-дусун вважає її місцем спочинку духів померлих, а парк Кінабалу довкола неї, багатий на орхідеї й непентеси, став одним із перших об'єктів Світової спадщини в Малайзії. Рано-вранці, поки не зібралися хмари, гору видно всю. Деніел тримає її за лівим крилом, а тоді знижується до рисової рівнини Кота-Белуд, краю вершників-баджау, для швидкої передачі контейнера й іде берегом на північ до Кудата.\n\n*Навігація:* вилітайте рано на північний схід і наберіть 7500 футів, проходячи Кінабалу вздовж західного схилу на безпечній відстані — ніколи над вершиною; якщо збираються хмари, відвертайте. Знижуйтеся на північний захід до Кота-Белуд для торкання й зльоту на ґрунтовій смузі, тоді берегом на північ до Кудата. У Кудаті коротка смуга."
+      }
+    },
+    {
+      "from": "WBKT",
+      "to": "WBKS",
+      "via": [
+        {
+          "name": { "en": "Tip of Borneo", "uk": "Північний край Борнео" },
+          "lat": 7.03,
+          "lon": 116.74
+        }
+      ],
+      "briefing": {
+        "en": "**Delivery 11 — The tip of the island.** A few minutes north of Kudat the land ends at a rocky cape where the South China Sea meets the Sulu Sea: the northern tip of Borneo. Daniel circles once over the headland so Siti can see both seas at once. Then the longest leg of the trip begins, south-east across the Marudu Bay and over the hills and forests of the north-east, towards Sandakan. The logger has been creeping up in the afternoon heat; Siti swaps in fresh ice packs from the spare box and writes the reading in her notebook.\n\n*Navigation:* fly north from Kudat to the cape and circle it at 1,500 ft, then turn south-east across Marudu Bay and the low hills of the Kudat peninsula, cruising 3,500 ft. Continue south-east over plantations and forest to the coast at Sandakan Bay. Sandakan airport lies on the hills north-west of the town.",
+        "uk": "**Доставка 11 — Край острова.** За кілька хвилин на північ від Кудата суходіл закінчується скелястим мисом, де Південнокитайське море зустрічається з морем Сулу, — північним краєм Борнео. Деніел робить коло над мисом, щоб Сіті побачила обидва моря одночасно. А тоді починається найдовший етап подорожі — на південний схід через затоку Маруду, над пагорбами й лісами північного сходу, до Сандакана. У пообідній спеці логер повзе вгору; Сіті міняє акумулятори холоду на свіжі з запасного контейнера й записує показник у нотатник.\n\n*Навігація:* з Кудата на північ до мису й коло над ним на 1500 футах, тоді на південний схід через затоку Маруду й низькі пагорби Кудатського півострова, крейсерська 3500 футів. Далі на південний схід над плантаціями й лісом до узбережжя затоки Сандакан. Аеропорт Сандакана — на пагорбах на північний захід від міста."
+      }
+    },
+    {
+      "from": "WBKS",
+      "to": "WBKD",
+      "via": [
+        {
+          "name": {
+            "en": "Sepilok Orangutan Rehabilitation Centre",
+            "uk": "Центр реабілітації орангутанів Сепілок"
+          },
+          "lat": 5.864,
+          "lon": 117.95
+        },
+        {
+          "name": { "en": "Gomantong Caves", "uk": "Печери Гомантонг" },
+          "lat": 5.53,
+          "lon": 118.07
+        }
+      ],
+      "briefing": {
+        "en": "**Delivery 12 — The people of the forest.** Just west of Sandakan lies the forest of Sepilok, where orphaned orangutans — \"people of the forest\" in Malay — have been raised and taught to live in the wild again since the 1960s. Beyond it the Kinabatangan, Sabah's longest river, loops through flooded forest full of proboscis monkeys and hornbills. On a limestone hill above it stand the Gomantong Caves, another great swiftlet-nest cave. Siti tells Daniel this is her favourite stretch of Borneo: the place where you are reminded that the forest is not empty. At Lahad Datu the last boxes but one are handed over.\n\n*Navigation:* depart Sandakan to the south-west and pass over the Sepilok forest at 2,000 ft AGL or above; do not circle low over the reserve. Continue south across the Kinabatangan floodplain to Gomantong's limestone hill, then south over plantations to the coast at Darvel Bay. Lahad Datu airport lies just north of the town.",
+        "uk": "**Доставка 12 — Люди лісу.** Одразу на захід від Сандакана — ліс Сепілок, де з 1960-х років осиротілих орангутанів — малайською «людей лісу» — вирощують і вчать знову жити на волі. За ним Кінабатанган, найдовша річка Сабаху, петляє заплавним лісом, повним носачів і птахів-носорогів. На вапняковому пагорбі над ним — печери Гомантонг, ще одне велике царство салангани. Сіті каже Деніелу, що це її улюблений куточок Борнео: місце, яке нагадує, що ліс не порожній. У Лахад-Дату віддають передостанні контейнери.\n\n*Навігація:* злітайте з Сандакана на південний захід і проходьте над лісом Сепілок не нижче 2000 футів над землею; над заповідником низько не кружляйте. Далі на південь через заплаву Кінабатангану до вапнякового пагорба Гомантонгу, тоді на південь над плантаціями до берега затоки Дарвел. Аеропорт Лахад-Дату — одразу на північ від міста."
+      }
+    },
+    {
+      "from": "WBKD",
+      "to": "WBKA",
+      "via": [{ "name": { "en": "Darvel Bay", "uk": "Затока Дарвел" }, "lat": 4.8, "lon": 118.5 }],
+      "briefing": {
+        "en": "**Delivery 13 — The sea people.** The last delivery goes to the sea. Semporna lies on the far south-east corner of Sabah, a town of stilt houses and colourful boats, home of the Bajau Laut, the \"sea nomads\" who have lived on and around the water for generations. Offshore lie the coral islands and reefs that draw divers from all over the world. Daniel flies across Darvel Bay, its islands floating on turquoise shallows, and lands on the short strip at Semporna. Siti opens the last cold box on the apron. The logger is still green, all the way from Kuching. She photographs it, then hands the box to the waiting nurse and finally lets herself smile.\n\n*Navigation:* depart Lahad Datu to the south-east across Darvel Bay, cruise 1,500–2,500 ft over the islands. Follow the coast to Semporna. Short unpaved runway close to the town: plan a stabilised approach, touch down early and expect gusty sea breezes.",
+        "uk": "**Доставка 13 — Люди моря.** Остання доставка — до моря. Семпорна лежить на далекому південно-східному куті Сабаху: містечко будинків на палях і барвистих човнів, дім баджау-лаут, «морських кочівників», що поколіннями живуть на воді й біля неї. У морі — коралові острови й рифи, які приваблюють дайверів з усього світу. Деніел летить через затоку Дарвел, де острівці пливуть по бірюзових мілинах, і сідає на коротку смугу Семпорни. Сіті відкриває останній термоконтейнер на пероні. Логер досі зелений — від самого Кучинга. Вона фотографує його, передає контейнер медсестрі, що чекала, і нарешті дозволяє собі всміхнутися.\n\n*Навігація:* з Лахад-Дату на південний схід через затоку Дарвел, 1500–2500 футів над островами. Далі берегом до Семпорни. Коротка ґрунтова смуга поруч із містом: стабілізований захід, раннє торкання, будьте готові до поривчастого морського бризу."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Niah_National_Park",
+    "https://en.wikipedia.org/wiki/Gunung_Mulu_National_Park",
+    "https://en.wikipedia.org/wiki/Kinabalu_Park",
+    "https://en.wikipedia.org/wiki/Sepilok_Orang_Utan_Rehabilitation_Centre"
+  ]
+}

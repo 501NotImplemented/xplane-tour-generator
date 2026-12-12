@@ -1,0 +1,228 @@
+{
+  "id": "world-vfr-iq",
+  "countries": ["IQ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Iraq: The Last Bag of the Desert Air Mail",
+    "uk": "Ірак: Останній мішок пустельної авіапошти"
+  },
+  "summary": {
+    "en": "A century after the first air mail flew to Baghdad, a pilot carries a sack of commemorative letters from the Kurdish mountains to Basra, collecting a postmark at every stop. Fourteen legs down the Tigris and the Euphrates, past Nineveh, Hatra, Babylon, Ur and the marshes where the two rivers meet.",
+    "uk": "Через століття після того, як до Багдада полетіла перша авіапошта, пілотеса везе мішок пам'ятних листів від курдських гір до Басри, збираючи поштовий штемпель на кожній зупинці. Чотирнадцять етапів униз Тигром і Євфратом — повз Ніневію, Хатру, Вавилон, Ур і болота, де зустрічаються дві ріки."
+  },
+  "story": {
+    "en": "In June 1921 the Royal Air Force began a weekly air mail service between Cairo and Baghdad. The pilots flew Vickers Vernon biplanes across the Syrian Desert, and to keep them from getting lost a furrow was ploughed into the ground for hundreds of miles; the crews called it flying FTF — *follow the furrow*. Early in 1927 Imperial Airways took the route over and soon carried the mail on to Basra, the first link of the air road to India.\n\nSalim, a retired postmaster from Erbil and a lifelong collector, has a dream for the centenary of those flights: a bag of letters carried by air the whole length of Mesopotamia, each one stamped at every airfield it touches. He has the envelopes printed, the stamps glued on and the addresses written in his careful hand. What he does not have is a pilot.\n\nNour Haddad, a young flying instructor, agrees to take the bag. Her route is not the old desert furrow but the two rivers that made this land: down the Tigris from the Kurdish mountains to Mosul and Samarra, across to the Euphrates at Ramadi, and on to the south past Babylon, Uruk and Ur to the marshes and Basra. Every leg passes a page of the oldest history in the world — the first cities, the first writing, the first empires — and every landing adds a postmark to Salim's envelopes.\n\nThe flying is mostly easy: flat land, big rivers, long runways. The hazards are heat, dust and haze, and the airspace around the cities. Plan your legs early in the day, keep the rivers in sight, and deliver the last bag to Basra.",
+    "uk": "У червні 1921 року Королівські повітряні сили Британії запустили щотижневу авіапошту між Каїром і Багдадом. Пілоти вели біплани «Вікерс Вернон» над Сирійською пустелею, а щоб вони не збилися з дороги, на сотні миль у землі проорали борозну; екіпажі називали це польотом FTF — *follow the furrow*, «тримайся борозни». На початку 1927 року маршрут перейняла Imperial Airways і невдовзі понесла пошту далі, до Басри, — першої ланки повітряного шляху до Індії.\n\nСалім, поштмейстер на пенсії з Ербіля й колекціонер усе життя, має мрію до сторіччя тих польотів: мішок листів, що пролетить повітрям усю Месопотамію, і кожен лист отримає штемпель на кожному аеродромі, де побуває. Конверти надруковано, марки наклеєно, адреси виписано його старанним почерком. Бракує тільки пілота.\n\nНур Хаддад, молода льотна інструкторка, погоджується взяти мішок. Її маршрут — не стара пустельна борозна, а дві ріки, що створили цю землю: вниз Тигром від курдських гір до Мосула й Самарри, навскоси до Євфрату біля Рамаді, а далі на південь повз Вавилон, Урук і Ур до боліт і Басри. Кожен етап проходить над сторінкою найдавнішої історії світу — перші міста, перше письмо, перші імперії, — і кожна посадка додає штемпель на Салімових конвертах.\n\nЛітати тут здебільшого легко: пласка земля, великі ріки, довгі смуги. Небезпеки — спека, пил і серпанок та повітряний простір довкола міст. Плануйте етапи на ранок, тримайте ріки в полі зору й доставте останній мішок до Басри."
+  },
+  "legs": [
+    {
+      "from": "ORSU",
+      "to": "ORBR",
+      "via": [
+        {
+          "name": { "en": "Lake Dukan", "uk": "Озеро Дукан" },
+          "lat": 36.1333,
+          "lon": 44.9167,
+          "q": "Q4115003"
+        },
+        {
+          "name": { "en": "Geli Ali Beg Waterfall", "uk": "Водоспад Гелі-Алі-Бег" },
+          "lat": 36.6314,
+          "lon": 44.4461,
+          "q": "Q4115462"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 1 — The mountain road.** Salim hands the bag over at Sulaymaniyah with a speech and a thermos of tea. Nour starts in the green mountains of the north, where the Lesser Zab fills the long blue reservoir of Lake Dukan. Further on, the Hamilton Road, built between 1928 and 1932 by the New Zealand engineer Archibald Hamilton, winds through the gorges towards the Iranian border, and beside it the Geli Ali Beg waterfall drops into its canyon. It is the only waterfall Nour will see on the whole trip.\n\n*Navigation:* depart north-west over the hills to Lake Dukan and follow its shore north-west. Then head north into the mountains to the Geli Ali Beg gorge — ridges around 6,000 ft, cruise 7,500 ft — and turn west down the valley to Bashur. Bashur's paved runway lies in a broad valley at about 2,000 ft; watch for mountain turbulence on the approach.",
+        "uk": "**Штемпель 1 — Гірська дорога.** Салім передає мішок у Сулейманії з промовою й термосом чаю. Нур починає в зелених горах півночі, де Малий Заб наповнює довге блакитне водосховище Дукан. Далі дорога Гамільтона, яку в 1928–1932 роках проклав новозеландський інженер Арчибальд Гамільтон, в'ється ущелинами до іранського кордону, а поруч із нею в каньйон падає водоспад Гелі-Алі-Бег. Це єдиний водоспад, який Нур побачить за всю подорож.\n\n*Навігація:* вилітайте на північний захід над пагорбами до озера Дукан і йдіть уздовж його берега на північний захід. Далі на північ у гори до ущелини Гелі-Алі-Бег — хребти близько 6000 футів, крейсерська 7500 — і поверніть на захід долиною до Башура. Смуга Башура з твердим покриттям лежить у широкій долині на висоті близько 2000 футів; на заході на посадку можлива гірська турбулентність."
+      }
+    },
+    {
+      "from": "ORBR",
+      "to": "ORTF",
+      "via": [
+        {
+          "name": { "en": "Mosul Dam", "uk": "Мосульська гребля" },
+          "lat": 36.6308,
+          "lon": 42.8242,
+          "q": "Q606561"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 2 — Where the Tigris is held.** The Tigris enters Iraq from the north-west, and above Mosul it is held back by the country's largest dam, built in the 1980s. The reservoir behind it is a long sheet of water among bare hills, and Nour flies along it to see the river at its widest before it turns south towards the ancient capitals. At Tal Afar the second postmark goes on the envelopes; the clerk asks why anyone would still send letters by air, and Nour tells him about the furrow.\n\n*Navigation:* head west out of the Bashur valley over the foothills, cross the Tigris plain north of Mosul and find the dam and its reservoir. Pass along the southern side of the lake at 3,500 ft, then turn south-west over open plain to Tal Afar. The paved runway is long; the country around it is flat and dusty — expect haze in the afternoon.",
+        "uk": "**Штемпель 2 — Там, де стримують Тигр.** Тигр входить в Ірак із північного заходу, а вище Мосула його стримує найбільша гребля країни, збудована в 1980-х. Водосховище за нею — довгий плес серед голих пагорбів, і Нур летить уздовж нього, щоб побачити ріку в найширшому місці, перш ніж та поверне на південь до давніх столиць. У Тель-Афарі на конверти лягає другий штемпель; службовець питає, навіщо досі слати листи повітрям, і Нур розповідає йому про борозну.\n\n*Навігація:* беріть на захід із долини Башура над передгір'ями, перетніть рівнину Тигру на північ від Мосула й знайдіть греблю та водосховище. Пройдіть уздовж південного берега озера на 3500 футах, далі на південний захід над відкритою рівниною до Тель-Афара. Смуга довга, з твердим покриттям; довкола рівна запилена місцевість — по обіді чекайте серпанку."
+      }
+    },
+    {
+      "from": "ORTF",
+      "to": "ORER",
+      "via": [
+        { "name": { "en": "Nineveh", "uk": "Ніневія" }, "lat": 36.3594, "lon": 43.1528 },
+        { "name": { "en": "Nimrud", "uk": "Німруд" }, "lat": 36.0981, "lon": 43.3289 }
+      ],
+      "briefing": {
+        "en": "**Postmark 3 — Two Assyrian capitals.** On the east bank of the Tigris, opposite old Mosul, lie the long earthen walls of Nineveh, the capital of the Assyrian kings. In the library of King Ashurbanipal archaeologists found tens of thousands of clay tablets, among them a version of the Epic of Gilgamesh. A little downriver lies Nimrud, the city of Ashurnasirpal II in the ninth century BC. Nour thinks of the scribes who wrote letters on clay: the oldest mail in the world was written within sight of her wingtip.\n\n*Navigation:* fly east to Mosul and cross the Tigris; the walls of Nineveh enclose the eastern part of the city — stay at least 1,500 ft above the town. Follow the river south-east to Nimrud on its terrace above the floodplain, then head east across the Great Zab valley to Erbil. Erbil is an international airport: call early and expect vectors to its very long runway.",
+        "uk": "**Штемпель 3 — Дві ассирійські столиці.** На східному березі Тигру, навпроти старого Мосула, тягнуться земляні мури Ніневії — столиці ассирійських царів. У бібліотеці царя Ашшурбаніпала археологи знайшли десятки тисяч глиняних табличок, серед них і версію «Епосу про Гільгамеша». Трохи нижче за течією лежить Німруд — місто Ашшурнацирапала II з IX століття до н. е. Нур думає про писарів, які писали листи на глині: найдавніша пошта світу була написана просто під її крилом.\n\n*Навігація:* летіть на схід до Мосула й перетніть Тигр; мури Ніневії оточують східну частину міста — тримайтеся щонайменше 1500 футів над містом. Ідіть уздовж ріки на південний схід до Німруда на терасі над заплавою, далі на схід через долину Великого Забу до Ербіля. Ербіль — міжнародний аеропорт: виходьте на зв'язок заздалегідь і чекайте векторів до його дуже довгої смуги."
+      }
+    },
+    {
+      "from": "ORER",
+      "to": "ORKK",
+      "via": [
+        {
+          "name": { "en": "Kirkuk Citadel", "uk": "Цитадель Кіркука" },
+          "lat": 35.4697,
+          "lon": 44.3958,
+          "q": "Q1144137"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 4 — The eternal fires.** Erbil is Salim's home town, and before take-off he insists on driving Nour around the citadel: a mound rising high above the modern city, inhabited for thousands of years and a UNESCO World Heritage Site since 2014. Then south to Kirkuk, another city built around a citadel mound. Just outside it the flames of Baba Gurgur have burned from natural gas seeping out of the ground since ancient times, and in 1927 the first great oil well of Iraq came in nearby.\n\n*Navigation:* depart Erbil southbound across rolling farmland, cross the Lesser Zab and continue south to Kirkuk. Cruise 3,000 ft. The citadel stands beside the river in the centre of the city; pass it at 1,500 ft AGL or higher, then join for the airport on the south-western side. The runway is long and paved.",
+        "uk": "**Штемпель 4 — Вічні вогні.** Ербіль — рідне місто Саліма, і перед вильотом він наполягає, щоб покатати Нур довкола цитаделі: пагорба, що високо здіймається над сучасним містом, заселеного тисячі років і з 2014 року внесеного до Світової спадщини ЮНЕСКО. Далі на південь до Кіркука — ще одного міста, що виросло довкола пагорба-цитаделі. Неподалік горять вогні Баба-Гургур — природний газ просочується з-під землі й палає з давніх-давен, а 1927 року поруч забила перша велика нафтова свердловина Іраку.\n\n*Навігація:* вилітайте з Ербіля на південь над хвилястими полями, перетніть Малий Заб і далі на південь до Кіркука. Крейсерська 3000 футів. Цитадель стоїть біля річки в центрі міста; пройдіть повз неї не нижче 1500 футів над землею, потім заходьте до аеропорту на південно-західному боці. Смуга довга, з твердим покриттям."
+      }
+    },
+    {
+      "from": "ORKK",
+      "to": "ORQW",
+      "via": [{ "name": { "en": "Ashur", "uk": "Ашшур" }, "lat": 35.4567, "lon": 43.2622 }],
+      "briefing": {
+        "en": "**Postmark 5 — The god's city.** Before Nineveh and Nimrud there was Ashur, the first capital of Assyria and the city of its chief god, built on a rocky bluff above the Tigris. It has been on UNESCO's World Heritage list since 2003. Nour crosses the low Hamrin hills and sees the river again: the ruined ziggurat and walls on the cliff edge, the water curving below. One envelope in the bag is addressed to a schoolgirl in Basra; Salim has written on its back the cuneiform sign for *city*.\n\n*Navigation:* head west from Kirkuk over farmland and the low ridge of the Jebel Hamrin to the Tigris. Cruise 3,000 ft. Find Ashur on the west bank where the river bends below a bluff, circle at 1,500 ft AGL, then follow the Tigris north to Qayyarah. The airfield lies west of the river on the open steppe; long paved runway.",
+        "uk": "**Штемпель 5 — Місто бога.** Раніше за Ніневію й Німруд був Ашшур — перша столиця Ассирії й місто її верховного бога, збудоване на скелястому урвищі над Тигром. Від 2003 року він у списку Світової спадщини ЮНЕСКО. Нур перетинає низькі пагорби Хамрін і знову бачить ріку: зруйнований зикурат і мури на краю кручі, вода, що вигинається внизу. Один конверт у мішку адресований школярці з Басри; на звороті Салім вивів клинописний знак «місто».\n\n*Навігація:* беріть на захід від Кіркука над полями й низьким пасмом Джебель-Хамрін до Тигру. Крейсерська 3000 футів. Знайдіть Ашшур на західному березі, де ріка вигинається під урвищем, зробіть коло на 1500 футах над землею, далі вздовж Тигру на північ до Кайяри. Аеродром лежить на захід від ріки серед відкритого степу; довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "ORQW",
+      "to": "ORSH",
+      "via": [{ "name": { "en": "Hatra", "uk": "Хатра" }, "lat": 35.5881, "lon": 42.7183 }],
+      "briefing": {
+        "en": "**Postmark 6 — The city in the steppe.** Hatra stands alone in the steppe west of the Tigris: a round fortified city of the Parthian age with great temples at its centre. It was a caravan city, and its walls held out against the Roman emperors Trajan in 117 and Septimius Severus at the end of the second century. It has been a World Heritage Site since 1985. Nour circles it once, then turns south-east, back to the Tigris and the airfield near Tikrit.\n\n*Navigation:* fly south-west over open steppe — few landmarks, so hold your heading. Hatra's circular walls are easy to spot from 2,500 ft. Then turn south-east, cross the desert to the Tigris and follow it down to the airfield west of Tikrit. Cruise 3,000 ft. Long paved runway; dust can reduce visibility quickly when the wind rises.",
+        "uk": "**Штемпель 6 — Місто в степу.** Хатра стоїть самотою в степу на захід від Тигру: кругле укріплене місто парфянської доби з великими храмами в центрі. Це було караванне місто, і його мури встояли проти римських імператорів — Траяна 117 року й Септимія Севера наприкінці II століття. З 1985 року воно в списку Світової спадщини. Нур робить над ним одне коло, а тоді повертає на південний схід, назад до Тигру й аеродрому біля Тікріта.\n\n*Навігація:* летіть на південний захід над відкритим степом — орієнтирів мало, тож тримайте курс. Круглі мури Хатри легко помітити з 2500 футів. Потім поверніть на південний схід, перетніть пустелю до Тигру й ідіть ним униз до аеродрому на захід від Тікріта. Крейсерська 3000 футів. Смуга довга, з твердим покриттям; коли зривається вітер, пил швидко погіршує видимість."
+      }
+    },
+    {
+      "from": "ORSH",
+      "to": "ORBD",
+      "via": [
+        {
+          "name": {
+            "en": "Great Mosque of Samarra (Malwiya)",
+            "uk": "Велика мечеть Самарри (Мальвія)"
+          },
+          "lat": 34.2058,
+          "lon": 43.8797
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 7 — The spiral.** In the ninth century the Abbasid caliphs built a new capital at Samarra on the Tigris, and for a few decades it was one of the largest cities in the world. Its Great Mosque was then the largest mosque anywhere, and its minaret, the Malwiya, still winds upwards in a spiral ramp like a tower drawn by a child. Nour remembers it from the cover of her school history book and finally sees it from above, a corkscrew on the plain.\n\n*Navigation:* follow the Tigris south-east from Tikrit. Cruise 2,500 ft. Samarra lies on the east bank; the spiral minaret stands at the northern side of the town — pass it at 1,500 ft AGL or higher. Continue down the river to Balad, whose airfield lies east of the Tigris among palm groves. Very long paved runway.",
+        "uk": "**Штемпель 7 — Спіраль.** У IX столітті халіфи Аббасиди звели нову столицю в Самаррі на Тигрі, і кілька десятиліть вона була одним із найбільших міст світу. Її Велика мечеть була тоді найбільшою мечеттю на землі, а мінарет Мальвія досі здіймається спіральним пандусом, мов вежа з дитячого малюнка. Нур пам'ятає його з обкладинки шкільного підручника історії й нарешті бачить згори — штопор на рівнині.\n\n*Навігація:* ідіть уздовж Тигру на південний схід від Тікріта. Крейсерська 2500 футів. Самарра лежить на східному березі; спіральний мінарет стоїть на північному боці міста — проходьте не нижче 1500 футів над землею. Далі вниз рікою до Балада, чий аеродром лежить на схід від Тигру серед пальмових гаїв. Дуже довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "ORBD",
+      "to": "ORAA",
+      "via": [
+        {
+          "name": { "en": "Lake Tharthar", "uk": "Озеро Тартар" },
+          "lat": 33.9667,
+          "lon": 43.1833,
+          "q": "Q1640519"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 8 — Between the rivers.** Now Nour leaves the Tigris for the Euphrates, crossing the desert that lies between them — the land the Greeks named Mesopotamia, between the rivers. In the middle lies Lake Tharthar, a huge salty depression filled through a canal from the Tigris to take its floodwater; from the air it looks like a sea dropped into the desert. On the far side the Euphrates appears, green and winding, and the airfield at Al Asad sits on the plateau above it.\n\n*Navigation:* head west from Balad over irrigated land and then open desert to the eastern shore of Lake Tharthar. Cruise 3,500 ft. Cross the lake's southern part — a long stretch over water and empty land, so carry fuel and keep track of your heading — then continue west to the Euphrates valley and Al Asad. Very long paved runway on a desert plateau.",
+        "uk": "**Штемпель 8 — Між ріками.** Тепер Нур полишає Тигр заради Євфрату й перетинає пустелю між ними — землю, яку греки назвали Месопотамією, «Межиріччям». Посередині лежить озеро Тартар — величезна солона западина, яку наповнили каналом із Тигру, щоб скидати його повені; з повітря воно здається морем, упущеним у пустелю. На протилежному боці з'являється Євфрат, зелений і звивистий, а над ним на плато лежить аеродром Ель-Асад.\n\n*Навігація:* беріть на захід від Балада над зрошуваними землями, далі над відкритою пустелею до східного берега Тартару. Крейсерська 3500 футів. Перетніть південну частину озера — довгий відтинок над водою й порожньою землею, тож майте пальне з запасом і стежте за курсом, — далі на захід до долини Євфрату й Ель-Асада. Дуже довга смуга з твердим покриттям на пустельному плато."
+      }
+    },
+    {
+      "from": "ORAA",
+      "to": "ORAT",
+      "via": [
+        {
+          "name": { "en": "Ramadi Barrage", "uk": "Гребля Рамаді" },
+          "lat": 33.4344,
+          "lon": 43.2653,
+          "q": "Q1091976"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 9 — The end of the furrow.** This is the leg Salim cares about most. The desert air mail of the 1920s came in from the west over the Syrian Desert, its pilots following the ploughed furrow until the Euphrates appeared ahead and they could turn down the river towards Baghdad. Nour flies the river the way they did, past the palm groves and the barrage at Ramadi. In the bag there is an envelope addressed to the Royal Air Force Museum in London; Salim wants it to say *Euphrates* in the postmark.\n\n*Navigation:* follow the Euphrates south-east from Al Asad past Hit and its bitumen springs. Cruise 2,500 ft. The barrage crosses the river at the western side of Ramadi; pass it and continue along the river towards Lake Habbaniyah. The airfield at Taqaddum lies on the plateau between the Euphrates and the lake. Very long paved runway.",
+        "uk": "**Штемпель 9 — Кінець борозни.** Цей етап для Саліма найважливіший. Пустельна авіапошта 1920-х приходила із заходу над Сирійською пустелею: пілоти трималися проораної борозни, доки попереду не з'являвся Євфрат і можна було повернути вниз рікою до Багдада. Нур летить рікою так, як летіли вони, — повз пальмові гаї й греблю біля Рамаді. У мішку є конверт, адресований Музеєві Королівських ВПС у Лондоні; Салім хоче, щоб у штемпелі на ньому значився *Євфрат*.\n\n*Навігація:* ідіть уздовж Євфрату на південний схід від Ель-Асада повз Хіт і його бітумні джерела. Крейсерська 2500 футів. Гребля перетинає ріку на західному боці Рамаді; минайте її й далі вздовж ріки до озера Хаббанія. Аеродром Такаддум лежить на плато між Євфратом і озером. Дуже довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "ORAT",
+      "to": "XOR0002",
+      "via": [
+        {
+          "name": { "en": "Taq Kasra, Ctesiphon", "uk": "Так-і Кісра, Ктесифон" },
+          "lat": 33.0936,
+          "lon": 44.5808
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 10 — The great arch.** South of Baghdad, on the bank of the Tigris, stands the last great hall of the Sasanian kings at Ctesiphon: the Taq Kasra, a vault of bare brick with a span of about 25 metres, built some fifteen centuries ago and still one of the largest brick arches ever made. Nour crosses from the Euphrates to the Tigris south of the city to see it, then turns south to the airfield at As Suwayrah.\n\n*Navigation:* head east from Taqaddum across the farmland between the rivers, staying well south of Baghdad International's airspace (call Baghdad for a transit and follow its instructions). Cruise 2,500 ft. Find the arch on the east bank of the Tigris at Salman Pak, then follow the river south to As Suwayrah. Long paved runway on flat ground.",
+        "uk": "**Штемпель 10 — Велика арка.** На південь від Багдада, на березі Тигру, у Ктесифоні стоїть остання велика зала сасанідських царів — Так-і Кісра: склепіння з голої цегли прольотом близько 25 метрів, зведене приблизно півтори тисячі років тому, досі одна з найбільших цегляних арок, будь-коли збудованих. Нур перелітає від Євфрату до Тигру на південь від міста, щоб побачити арку, а потім повертає на південь до аеродрому Ес-Сувейра.\n\n*Навігація:* беріть на схід від Такаддума над полями між ріками, тримаючись далеко на південь від простору Багдадського міжнародного аеропорту (запитайте в Багдада транзит і виконуйте його вказівки). Крейсерська 2500 футів. Знайдіть арку на східному березі Тигру біля Сальман-Пака, далі вздовж ріки на південь до Ес-Сувейри. Довга смуга з твердим покриттям на рівнині."
+      }
+    },
+    {
+      "from": "XOR0002",
+      "to": "ORNI",
+      "via": [{ "name": { "en": "Babylon", "uk": "Вавилон" }, "lat": 32.5422, "lon": 44.4211 }],
+      "briefing": {
+        "en": "**Postmark 11 — Babylon.** No name in the bag is older than this one. Babylon was the city of Hammurabi and his law code, and later of Nebuchadnezzar II, whose Ishtar Gate of blue glazed bricks now stands rebuilt in a museum in Berlin. On the ground today there are reconstructed walls, ruined mounds and the Euphrates curving past; since 2019 Babylon has been a World Heritage Site. Nour circles twice, and Salim, listening on the phone, makes her describe every wall.\n\n*Navigation:* fly south-west from As Suwayrah to the Euphrates at Hillah. Cruise 2,500 ft. Babylon lies on the river just north of Hillah; circle at 1,500 ft AGL, then continue south past the Hindiya barrage and the edge of the desert to Najaf. Najaf is an international airport — call early. Long paved runway on the desert edge.",
+        "uk": "**Штемпель 11 — Вавилон.** Жодна назва в мішку не старша за цю. Вавилон був містом Хаммурапі та його законів, а згодом Навуходоносора II, чия брама Іштар із синьої поливної цегли нині стоїть, відтворена, у музеї в Берліні. На землі сьогодні — відбудовані мури, зруйновані пагорби й Євфрат, що вигинається повз них; з 2019 року Вавилон — пам'ятка Світової спадщини. Нур робить два кола, а Салім, слухаючи телефоном, змушує її описати кожен мур.\n\n*Навігація:* летіть на південний захід від Ес-Сувейри до Євфрату біля Хілли. Крейсерська 2500 футів. Вавилон лежить на ріці трохи на північ від Хілли; зробіть коло на 1500 футах над землею, далі на південь повз греблю Хіндія й край пустелі до Наджафа. Наджаф — міжнародний аеропорт, виходьте на зв'язок заздалегідь. Довга смуга з твердим покриттям на краю пустелі."
+      }
+    },
+    {
+      "from": "ORNI",
+      "to": "ORTL",
+      "via": [{ "name": { "en": "Uruk", "uk": "Урук" }, "lat": 31.3244, "lon": 45.6372 }],
+      "briefing": {
+        "en": "**Postmark 12 — Where writing began.** Uruk was one of the first true cities in the world, and it was here, more than five thousand years ago, that the earliest known writing appeared on clay tablets — the first records, and in a sense the first letters. Gilgamesh, the hero of the oldest epic, was remembered as its king. Today the site is a field of low mounds and ruined walls in the desert east of the Euphrates. For Nour this is the true heart of the journey: mail began where writing began.\n\n*Navigation:* head south-east from Najaf over the desert and the irrigated lands along the Euphrates. Cruise 3,000 ft. Uruk lies in open desert east of the river near Samawah; circle at 1,500 ft AGL, then continue south-east along the river to the airfield at Tallil, south-west of Nasiriyah. Long paved runway; watch for dust.",
+        "uk": "**Штемпель 12 — Там, де почалося письмо.** Урук був одним із перших справжніх міст світу, і саме тут понад п'ять тисяч років тому на глиняних табличках з'явилося найдавніше відоме письмо — перші записи, а певною мірою й перші листи. Гільгамеша, героя найдавнішого епосу, пам'ятали як його царя. Сьогодні це поле низьких пагорбів і зруйнованих мурів у пустелі на схід від Євфрату. Для Нур це справжнє серце подорожі: пошта почалася там, де почалося письмо.\n\n*Навігація:* беріть на південний схід від Наджафа над пустелею й зрошуваними землями вздовж Євфрату. Крейсерська 3000 футів. Урук лежить у відкритій пустелі на схід від ріки біля Самави; зробіть коло на 1500 футах над землею, далі на південний схід уздовж ріки до аеродрому Талліль на південний захід від Насірії. Довга смуга з твердим покриттям; пильнуйте пил."
+      }
+    },
+    {
+      "from": "ORTL",
+      "to": "XOR0005",
+      "via": [
+        { "name": { "en": "Ziggurat of Ur", "uk": "Зикурат Ура" }, "lat": 30.9625, "lon": 46.1031 },
+        {
+          "name": { "en": "Lake Hammar", "uk": "Озеро Хаммар" },
+          "lat": 30.7724,
+          "lon": 47.0016,
+          "q": "Q2668029"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 13 — The ziggurat and the reeds.** Right beside the runway at Tallil rises the Ziggurat of Ur, built about four thousand years ago under King Ur-Nammu and partly restored; between 1922 and 1934 Leonard Woolley excavated the city and its royal tombs. Nour flies one low circle around it and then heads east into another world: the Mesopotamian Marshes, a maze of water, reed beds and floating villages, recognised by UNESCO in 2016. Water buffalo stand in the shallows, and the reed guesthouses of the Marsh Arabs look just as they do in drawings centuries old.\n\n*Navigation:* the ziggurat is just south of the airfield; circle it at 1,500 ft AGL, keeping clear of the circuit. Then head east to Lake Hammar and follow the marshes north-east to the airstrip at Halfaya near Amarah. Cruise 1,500–2,000 ft AGL — no lower, to avoid disturbing birds and villages. Paved runway; flat land, no obstacles.",
+        "uk": "**Штемпель 13 — Зикурат і очерет.** Просто біля смуги Талліля здіймається зикурат Ура, зведений близько чотирьох тисяч років тому за царя Ур-Намму й частково відновлений; у 1922–1934 роках Леонард Вуллі розкопував місто та його царські гробниці. Нур робить над ним одне низьке коло, а тоді бере на схід — в інший світ: Месопотамські болота, лабіринт води, очеретів і плавучих сіл, визнаний ЮНЕСКО 2016 року. На мілині стоять буйволи, а очеретяні гостьові доми болотяних арабів виглядають так само, як на малюнках багатовікової давнини.\n\n*Навігація:* зикурат — одразу на південь від аеродрому; зробіть коло на 1500 футах над землею, не заходячи в коло польотів. Далі на схід до озера Хаммар і вздовж боліт на північний схід до злітної смуги Хальфая біля Амари. Крейсерська 1500–2000 футів над землею — не нижче, щоб не тривожити птахів і села. Смуга з твердим покриттям; рівна місцевість, перешкод немає."
+      }
+    },
+    {
+      "from": "XOR0005",
+      "to": "ORMM",
+      "via": [
+        {
+          "name": {
+            "en": "Al-Qurna, confluence of the Tigris and Euphrates",
+            "uk": "Ель-Курна, злиття Тигру та Євфрату"
+          },
+          "lat": 31.01,
+          "lon": 47.43
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 14 — The last bag.** At Al-Qurna the Tigris and the Euphrates finally meet and become one river, the Shatt al-Arab, flowing to the Gulf. Local tradition places the Garden of Eden here, and an old tree on the bank is shown as Adam's Tree. Nour follows the broad river past palm groves to Basra, the city where, in 1927, Imperial Airways' mail from Cairo reached the end of the line before the air road was pushed on towards India. At the post office Salim's envelopes get their fourteenth postmark. The last bag of the desert air mail has arrived.\n\n*Navigation:* fly south from Halfaya along the Tigris and the edge of the marshes to Al-Qurna. Cruise 2,000 ft. At the confluence turn south-east along the Shatt al-Arab; contact Basra early — it is an international airport west of the river with a very long runway. Expect heat, humidity and haze.",
+        "uk": "**Штемпель 14 — Останній мішок.** В Ель-Курні Тигр і Євфрат нарешті зустрічаються й стають однією рікою — Шатт-ель-Арабом, що тече до Перської затоки. Місцевий переказ поміщає тут Едемський сад, а старе дерево на березі показують як Адамове дерево. Нур іде широкою рікою повз пальмові гаї до Басри — міста, де 1927 року пошта Imperial Airways із Каїра досягала кінця лінії, перш ніж повітряний шлях проклали далі, до Індії. На пошті Салімові конверти отримують чотирнадцятий штемпель. Останній мішок пустельної авіапошти прибув.\n\n*Навігація:* летіть на південь від Хальфаї вздовж Тигру й краю боліт до Ель-Курни. Крейсерська 2000 футів. Біля злиття поверніть на південний схід уздовж Шатт-ель-Арабу; виходьте на зв'язок із Басрою заздалегідь — це міжнародний аеропорт на захід від ріки з дуже довгою смугою. Чекайте спеки, вологості й серпанку."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cairo%E2%80%93Baghdad_air_route",
+    "https://www.smithsonianmag.com/air-space-magazine/air-mail-to-baghdad-180968982/",
+    "https://archive.aramcoworld.com/issue/200102/flying.the.furrow.htm"
+  ]
+}

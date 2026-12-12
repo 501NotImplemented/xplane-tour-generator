@@ -1,0 +1,153 @@
+{
+  "id": "world-vfr-om",
+  "countries": ["OM", "AE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Oman: Gifts for the Wedding at Duqm",
+    "uk": "Оман: Подарунки на весілля в Дукмі"
+  },
+  "summary": {
+    "en": "A young pilot flies her grandfather from the fjords of Musandam to a family wedding on the Arabian Sea, collecting a gift at every stop. Eight legs past forts, date gardens, the Green Mountain and the turtle beaches of Masirah.",
+    "uk": "Молода пілотеса везе свого діда з фйордів Мусандаму на родинне весілля над Аравійським морем і на кожній зупинці збирає подарунок. Вісім етапів повз форти, фінікові сади, Зелену гору й черепашачі пляжі Масіри."
+  },
+  "story": {
+    "en": "Maryam al-Hinai learned to fly in Muscat, but her grandfather Salim still measures distance the old way: in days under sail. As a young man he crewed dhows out of Khasab, carrying dates and goats across the Strait of Hormuz, and he has never once looked down on his country from above.\n\nNow his youngest grandson is getting married in Duqm, on the far shore of the Arabian Sea, and Salim has announced that he will not arrive empty-handed. An Omani elder brings gifts, and each must come from a different corner of the land: the sea of Musandam, the mountains above it, the gardens of the Batinah, the capital, the roses of the Green Mountain, the silver of Nizwa, the desert of the interior and the turtle shores of Masirah.\n\nSo Maryam rents a four-seater, folds a chart over her knee and lets her grandfather plan the route. He knows every fort by its towers and every wadi by the shape of its mouth; she knows the frequencies and the fuel. Between them they will hop from the fjords of the north, through a short stretch of the Emirates where the mountains cross the border, down the green Batinah coast, over Muscat and up onto the Saiq Plateau, then across the gravel plains to the sea.\n\nEach leg is one gift and one of Salim's stories. Some are about pearls and storms, some about the forts built by the Ya'ruba imams, some about the oil that changed the desert in his lifetime. Fly them in order and deliver an old sailor, his gifts and his stories to the wedding on time.",
+    "uk": "Мар'ям аль-Хінаї навчилася літати в Маскаті, але її дід Салім досі міряє відстані по-старому — днями під вітрилом. Замолоду він ходив матросом на доу з Хасаба, возив фініки й кіз через Ормузьку протоку і жодного разу не бачив своєї країни згори.\n\nТепер його наймолодший онук одружується в Дукмі, на далекому березі Аравійського моря, і Салім заявив, що з порожніми руками не приїде. Оманський старійшина везе подарунки, і кожен має бути з іншого куточка землі: море Мусандаму, гори над ним, сади Батіни, столиця, троянди Зеленої гори, срібло Нізви, пустеля внутрішніх земель і черепашачі береги Масіри.\n\nТож Мар'ям орендує чотиримісник, розгортає карту на коліні й дозволяє дідові прокласти маршрут. Він знає кожен форт за обрисами веж і кожне ваді за формою гирла; вона знає частоти й пальне. Удвох вони перескочать із північних фйордів через коротку смугу Еміратів, де гори перетинають кордон, униз уздовж зеленого узбережжя Батіни, над Маскатом і вгору на плато Сайк, а потім через щебенисті рівнини — до моря.\n\nКожен етап — це один подарунок і одна Салімова історія. Одні — про перли й шторми, інші — про форти, які звели імами з династії Яруба, ще інші — про нафту, що на його віку змінила пустелю. Пролетіть їх по черзі й доставте старого моряка, його подарунки та його історії на весілля вчасно."
+  },
+  "legs": [
+    {
+      "from": "OOKB",
+      "to": "OMRK",
+      "via": [
+        {
+          "name": { "en": "Jebel Jais", "uk": "Джебель-Джаїс" },
+          "lat": 25.9531,
+          "lon": 56.1844,
+          "q": "Q3492099"
+        }
+      ],
+      "briefing": {
+        "en": "**First gift — salt from the fjords.** Salim insists on starting at Khasab, among the steep inlets the old British sailors called the Norway of Arabia. In the 1860s a telegraph cable station stood on a tiny island in one of these khors, and the men posted there are said to have gone half mad with heat and isolation. Salim fills a small jar with sea salt from the harbour where he once loaded dhows, and the journey begins.\n\nThe first leg crosses the mountains of Musandam into the Emirates. Jebel Jais, the highest peak of the UAE, rises off the left wing; Salim points out the goat paths he once climbed.\n\n*Navigation:* depart Khasab southbound along the coast, then climb early: the Musandam ridges reach well above 6,000 ft. Keep Jebel Jais on your left and pass it with a wide margin, then descend over the coastal plain to Ras Al Khaimah. Cruise 7,500 ft over the mountains. The runway at Ras Al Khaimah is long and paved; watch for haze over the sea.",
+        "uk": "**Перший подарунок — сіль із фйордів.** Салім наполягає, щоб почати в Хасабі, серед крутих заток, які старі британські моряки називали аравійською Норвегією. У 1860-х на крихітному острові в одному з цих хорів стояла телеграфна станція, і кажуть, що люди, яких туди відряджали, мало не божеволіли від спеки й самотності. Салім насипає баночку морської солі в гавані, де колись вантажив доу, — і подорож починається.\n\nПерший етап перетинає гори Мусандаму в бік Еміратів. Ліворуч здіймається Джебель-Джаїс, найвища вершина ОАЕ; Салім показує козячі стежки, якими колись дерся.\n\n*Навігація:* вилітайте з Хасаба на південь уздовж узбережжя й рано набирайте висоту: хребти Мусандаму сягають понад 6000 футів. Тримайте Джебель-Джаїс ліворуч і обходьте його з великим запасом, потім знижуйтеся над прибережною рівниною до Рас-ель-Хайми. Крейсерська висота над горами 7500 футів. Смуга в Рас-ель-Хаймі довга, з твердим покриттям; над морем стережіться серпанку."
+      }
+    },
+    {
+      "from": "OMRK",
+      "to": "OMFJ",
+      "via": [
+        {
+          "name": { "en": "Jabal Yibir", "uk": "Джабаль-Ібір" },
+          "lat": 25.6486,
+          "lon": 56.1286,
+          "q": "Q1261909"
+        }
+      ],
+      "briefing": {
+        "en": "**Second gift — honey from the Hajar.** The Hajar Mountains pay no attention to borders, and neither did the families who kept bees in their wadis. Salim remembers buying dark mountain honey from a beekeeper who walked the jars down to the coast, and in Ras Al Khaimah a cousin presses one into his hands, wrapped in a cloth.\n\nThe leg cuts across the range from the Gulf to the Gulf of Oman. Jabal Yibir stands just off the route, a dark wall of rock; beyond it the land drops steeply to the eastern shore and the port of Fujairah, where tankers wait at anchor in long rows.\n\n*Navigation:* climb south-east out of Ras Al Khaimah and cross the Hajar along the valley north of Jabal Yibir, keeping the summit to your right. Cruise 6,500 ft; expect turbulence in the afternoon over the ridges. Descend along the east coast to Fujairah, whose runway lies close to the shore with high ground to the west.",
+        "uk": "**Другий подарунок — мед із Хаджару.** Гори Хаджар не зважають на кордони, і так само не зважали родини, що тримали бджіл у їхніх ваді. Салім пам'ятає, як купував темний гірський мед у пасічника, який сам зносив глеки до узбережжя, а в Рас-ель-Хаймі двоюрідний брат вкладає йому в руки такий самий глечик, обгорнутий тканиною.\n\nЕтап перетинає хребет від Перської затоки до Оманської. Джабаль-Ібір стоїть трохи збоку від маршруту — темна кам'яна стіна; за ним земля круто обривається до східного берега й порту Фуджейра, де на рейді довгими рядами стоять танкери.\n\n*Навігація:* набирайте висоту на південний схід від Рас-ель-Хайми й перетинайте Хаджар долиною на північ від Джабаль-Ібіра, тримаючи вершину праворуч. Крейсерська висота 6500 футів; по обіді над хребтами очікуйте бовтанки. Знижуйтеся вздовж східного узбережжя до Фуджейри — смуга лежить біля самого берега, на заході — високий рельєф."
+      }
+    },
+    {
+      "from": "OMFJ",
+      "to": "XOO0003",
+      "via": [
+        {
+          "name": { "en": "Shinas on the Batinah coast", "uk": "Шинас на узбережжі Батіни" },
+          "lat": 24.74,
+          "lon": 56.47
+        }
+      ],
+      "briefing": {
+        "en": "**Third gift — dates from the Batinah.** Back in Oman, the Batinah coast unrolls south: a narrow green belt of date palms between the mountains and the sea, dotted with forts and fishing villages. Salim's mother came from a village here, and he still speaks of the harvest season, when the whole coast smells of ripe dates drying on palm mats.\n\nAt Sohar, the old port that Omanis like to call the home of Sinbad the Sailor, an aunt waits with a basket of khalas dates, the kind served to the most honoured guests. Salim tastes one and declares the wedding saved already.\n\n*Navigation:* fly south along the coast from Fujairah, across the border into Oman, and follow the beach past Shinas. The palm belt and the coast road are unmistakable. Cruise 2,000 ft, at least 1,500 ft over the towns. Sohar's airport lies inland of the city and the port; the runway is long and paved.",
+        "uk": "**Третій подарунок — фініки з Батіни.** Знову в Омані: узбережжя Батіни стелиться на південь — вузький зелений пояс фінікових пальм між горами й морем, усіяний фортами й рибальськими селищами. Салімова мати походила з тутешнього села, і він досі згадує пору збору врожаю, коли все узбережжя пахне стиглими фініками, що сохнуть на пальмових матах.\n\nУ Сохарі — старому порту, який оманці охоче називають батьківщиною Синдбада-мореплавця, — на них чекає тітка з кошиком фініків хлас, якими пригощають найшановніших гостей. Салім куштує один і оголошує, що весілля вже врятоване.\n\n*Навігація:* летіть на південь уздовж узбережжя від Фуджейри, через кордон до Оману, і тримайтеся пляжу повз Шинас. Пальмовий пояс і прибережну трасу ні з чим не сплутаєте. Крейсерська висота 2000 футів, над містами щонайменше 1500 футів над землею. Аеропорт Сохара — углиб суходолу від міста й порту, смуга довга, з твердим покриттям."
+      }
+    },
+    {
+      "from": "XOO0003",
+      "to": "OOMS",
+      "via": [
+        {
+          "name": { "en": "Sultan Qaboos Grand Mosque", "uk": "Велика мечеть султана Кабуса" },
+          "lat": 23.5838,
+          "lon": 58.3889
+        }
+      ],
+      "briefing": {
+        "en": "**Fourth gift — frankincense from the souq.** The capital is the one place where Salim allows a purchase instead of a family gift. In the Muttrah souq he knows a shop that has sold frankincense for three generations, and the best resin, he says, comes from the trees of Dhofar in the far south, where frankincense has been traded since antiquity.\n\nThe long leg follows the whole southern half of the Batinah. Near the end Maryam swings out to fly past the Sultan Qaboos Grand Mosque, its white minarets bright against the brown hills, before turning back to land.\n\n*Navigation:* follow the coast south-east from Sohar for about 90 NM, past Barka and Seeb. Cruise 2,500 ft. Approaching Muscat, contact approach early: this is a busy international airport. Pass the Grand Mosque east of the field at 1,500 ft above the city, then join as instructed. The Hajar rises steeply south of the airport.",
+        "uk": "**Четвертий подарунок — ладан із сука.** Столиця — єдине місце, де Салім дозволяє купити подарунок, а не взяти його з рук родичів. У суку Матраха він знає крамничку, що торгує ладаном уже третє покоління, і найкраща смола, каже він, — з дерев Дофару на далекому півдні, де ладаном торгують від давнини.\n\nДовгий етап пролягає над усією південною половиною Батіни. Наприкінці Мар'ям відхиляється, щоб пролетіти повз Велику мечеть султана Кабуса — її білі мінарети яскравіють на тлі брунатних пагорбів, — і лише тоді повертає на посадку.\n\n*Навігація:* тримайтеся узбережжя на південний схід від Сохара близько 90 NM, повз Барку й Сіб. Крейсерська висота 2500 футів. На підході до Маската заздалегідь зв'яжіться з підходом — це завантажений міжнародний аеропорт. Пройдіть повз Велику мечеть на схід від летовища на висоті 1500 футів над містом, потім заходьте за вказівками диспетчера. На південь від аеропорту круто здіймається Хаджар."
+      }
+    },
+    {
+      "from": "OOMS",
+      "to": "OOSQ",
+      "via": [
+        {
+          "name": { "en": "Nakhal Fort", "uk": "Форт Нахаль" },
+          "lat": 23.3947,
+          "lon": 57.8285,
+          "q": "Q7917433"
+        }
+      ],
+      "briefing": {
+        "en": "**Fifth gift — rosewater from the Green Mountain.** Salim's sister married into a family on Jebel Akhdar, the Green Mountain, where terraced villages cling to the edge of the Saiq Plateau. In spring the terraces turn pink with Damask roses, and the villagers distil them into rosewater in clay pots over wood fires. A bottle of it, Salim says, is the finest thing a bride's family can receive.\n\nOn the way Maryam passes Nakhal Fort, built on a rocky outcrop above a sea of palms, before climbing into the mountains.\n\n*Navigation:* depart Muscat westbound along the foothills, find Nakhal Fort on its rock at the mouth of the wadi, then turn south and climb steadily for the plateau. Saiq is a high-elevation strip surrounded by ridges: check the field elevation, expect reduced climb and long take-off runs, and plan to arrive above 8,500 ft. Fly only in good weather and avoid the afternoon turbulence.",
+        "uk": "**П'ятий подарунок — рожева вода із Зеленої гори.** Салімова сестра вийшла заміж у родину на Джебель-Ахдар, Зеленій горі, де терасовані села чіпляються за край плато Сайк. Навесні тераси рожевіють від дамаських троянд, і селяни переганяють їх на рожеву воду в глиняних казанах над вогнищем. Пляшка такої води, каже Салім, — найкращий дарунок, який може отримати родина нареченої.\n\nДорогою Мар'ям минає форт Нахаль, що стоїть на скелі над морем пальм, і лише тоді набирає висоту в горах.\n\n*Навігація:* вилітайте з Маската на захід уздовж передгір'їв, знайдіть форт Нахаль на скелі біля входу у ваді, потім поверніть на південь і рівно набирайте висоту до плато. Сайк — високогірний аеродром серед хребтів: перевірте висоту летовища, розраховуйте на слабкий набір і довгий розбіг, прибувайте на висоті понад 8500 футів. Летіть лише в добру погоду й уникайте післяобідньої бовтанки."
+      }
+    },
+    {
+      "from": "OOSQ",
+      "to": "XOO0004",
+      "via": [
+        {
+          "name": { "en": "Nizwa Fort", "uk": "Форт Нізва" },
+          "lat": 22.9333,
+          "lon": 57.5303,
+          "q": "Q7042280"
+        },
+        {
+          "name": { "en": "Jabrin Castle", "uk": "Замок Джабрін" },
+          "lat": 22.9167,
+          "lon": 57.25,
+          "q": "Q1101690"
+        }
+      ],
+      "briefing": {
+        "en": "**Sixth gift — silver from Nizwa.** Nizwa was once the capital of the interior, and its great round tower, built in the seventeenth century, still watches over the souq. Silversmiths there make the khanjar, the curved dagger worn at the waist on festive days, and Salim has ordered a silver one for the groom. Jabrin, a little further west, is the most elegant of the Ya'ruba castles, with painted ceilings hidden behind its plain walls.\n\nThen the mountains fall away and the gravel plain begins, flat and pale to the horizon.\n\n*Navigation:* descend carefully off the plateau to the south-west and find Nizwa's round tower at the edge of the palm groves. Continue west to Jabrin, standing alone among the palms, then turn south-west across the plain to Fahud. Jebel Shams, the highest mountain of Oman, rises to the north-west: keep well clear. Cruise 4,500 ft. Fahud is an oil-field strip in open desert; expect heat and gusty winds.",
+        "uk": "**Шостий подарунок — срібло з Нізви.** Колись Нізва була столицею внутрішніх земель, і її велика кругла вежа, зведена в XVII столітті, досі пильнує сук. Тамтешні срібларі кують ханджар — вигнутий кинджал, який у святкові дні носять за поясом, — і Салім замовив срібний для нареченого. Джабрін, трохи західніше, — найвишуканіший із замків династії Яруба: за простими мурами там ховаються розписані стелі.\n\nДалі гори відступають, і починається щебениста рівнина — пласка й бліда аж до обрію.\n\n*Навігація:* обережно знижуйтеся з плато на південний захід і знайдіть круглу вежу Нізви на краю пальмових гаїв. Продовжуйте на захід до Джабріна, що самотньо стоїть серед пальм, потім поверніть на південний захід над рівниною до Фахуда. На північному заході здіймається Джебель-Шамс, найвища гора Оману, — тримайтеся від неї подалі. Крейсерська висота 4500 футів. Фахуд — аеродром нафтового родовища посеред відкритої пустелі; очікуйте спеки й поривчастого вітру."
+      }
+    },
+    {
+      "from": "XOO0004",
+      "to": "OOMA",
+      "via": [
+        {
+          "name": { "en": "Abeam the Wahiba Sands", "uk": "Траверз пісків Вахіба" },
+          "lat": 21.6,
+          "lon": 57.7
+        }
+      ],
+      "briefing": {
+        "en": "**Seventh gift — a story from the desert.** At Fahud there is nothing to buy, and Salim does not mind. The gift from here is a story: he tells Maryam how the first geologists came to these plains in his youth, how the oil was found in the interior and how the first tanker of Omani crude sailed in 1967. Within a few years there were roads, schools and hospitals where his father had known only camel tracks. The groom, he says, should know where his country's good fortune came from.\n\nThe longest leg of the tour crosses the empty plain to the coast and Masirah Island.\n\n*Navigation:* a long desert crossing of about 170 NM with few landmarks: plan fuel generously and carry water. Fly south-east, passing south-west of the Wahiba Sands, whose ochre dunes run north to south. Cruise 4,500 ft. Cross the narrow channel to Masirah and land on the long paved runway at the north of the island; crosswinds from the sea are common.",
+        "uk": "**Сьомий подарунок — історія з пустелі.** У Фахуді нічого не купиш, і Салім не заперечує. Подарунок звідси — розповідь: він переказує Мар'ям, як за його молодості на ці рівнини прийшли перші геологи, як у внутрішніх землях знайшли нафту і як 1967 року відплив перший танкер з оманською нафтою. За кілька років там, де його батько знав лише верблюжі стежки, з'явилися дороги, школи й лікарні. Наречений, каже він, має знати, звідки прийшов добробут його країни.\n\nНайдовший етап туру перетинає порожню рівнину до узбережжя й острова Масіра.\n\n*Навігація:* довгий переліт над пустелею, близько 170 NM, орієнтирів мало — беріть пального із запасом і воду. Летіть на південний схід, повз південно-західний край пісків Вахіба, чиї охристі дюни тягнуться з півночі на південь. Крейсерська висота 4500 футів. Перетніть вузьку протоку до Масіри й сідайте на довгу бетонну смугу на півночі острова; бічний вітер з моря — звичне явище."
+      }
+    },
+    {
+      "from": "OOMA",
+      "to": "OODQ",
+      "via": [
+        {
+          "name": { "en": "Masirah Island", "uk": "Острів Масіра" },
+          "lat": 20.4711,
+          "lon": 58.8153,
+          "q": "Q1793853"
+        }
+      ],
+      "briefing": {
+        "en": "**Eighth gift — a shell from the turtle beach.** Masirah is one of the most important nesting places of the loggerhead turtle in the world, and on its eastern beaches the females come ashore at night to lay their eggs. Salim will not take anything living, so he picks up a single white shell from the sand and wraps it with the other gifts: salt, honey, dates, frankincense, rosewater, silver and a story.\n\nThe last leg runs down the length of the island and across the bay to Duqm, a fishing village grown into a new port town on the Arabian Sea. The whole family is waiting on the apron.\n\n*Navigation:* fly south along Masirah's west coast to the southern tip, then cross the bay south-west to the mainland. Cruise 2,500 ft; stay 1,000 ft or more above the beaches to leave the wildlife in peace. Duqm has a long paved runway near the coast; fog and low cloud can drift in from the sea in the summer monsoon.",
+        "uk": "**Восьмий подарунок — мушля з черепашачого пляжу.** Масіра — одне з найважливіших у світі місць гніздування черепахи логерхед: ночами самиці виходять на її східні пляжі, щоб відкласти яйця. Салім не візьме нічого живого, тож підбирає на піску одну білу мушлю й загортає її разом з іншими дарунками: сіллю, медом, фініками, ладаном, рожевою водою, сріблом та історією.\n\nОстанній етап пролягає вздовж усього острова й через затоку до Дукма — рибальського селища, що виросло в нове портове місто над Аравійським морем. Уся родина вже чекає на пероні.\n\n*Навігація:* летіть на південь уздовж західного берега Масіри до її південного краю, потім перетніть затоку на південний захід до материка. Крейсерська висота 2500 футів; тримайтеся щонайменше 1000 футів над пляжами, щоб не турбувати тварин. У Дукмі довга бетонна смуга біля узбережжя; влітку, під час мусону, з моря може натягнути туман і низьку хмарність."
+      }
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,119 @@
+{
+  "id": "world-vfr-fk",
+  "countries": ["FK"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "oceanic": false,
+  "title": {
+    "en": "Falkland Islands: The Albatross Census",
+    "uk": "Фолклендські острови: Перепис альбатросів"
+  },
+  "summary": {
+    "en": "A Ukrainian ornithologist, fresh from a winter in Antarctica, joins an island pilot for a week of seabird counting across the Falklands. Seven short hops between grass strips and sheep stations, over penguin beaches, albatross cliffs and the wind-scoured hills of East and West Falkland.",
+    "uk": "Український орнітолог, щойно після зимівлі в Антарктиді, вирушає з місцевою пілоткою на тиждень обліку морських птахів над Фолклендами. Сім коротких перельотів між трав'яними смугами й вівчарськими фермами — над пінгвінячими пляжами, скелями альбатросів і обдутими вітром пагорбами Східного й Західного Фолкленду."
+  },
+  "story": {
+    "en": "Taras Hnatiuk spent last winter at Vernadsky, Ukraine's research station on the Antarctic Peninsula, counting penguins in the dark. On the ship home he stops at Stanley with one more job in his notebook: a census of the black-browed albatrosses and penguin colonies of the Falkland Islands, done from the air the way it is done best here — low, slow and in short hops.\n\nHis pilot is Ellen Marsh, who flies a high-wing twin of the Islander type for the islands' air service. The service has been the lifeline of the \"camp\", as everything outside Stanley is called, since 1948, when two little Austers arrived to fly doctors and patients between the settlements. Ellen still carries mail, spare parts and the occasional sheepdog. For a week she will also carry Taras, his binoculars, two cameras and a tally counter.\n\nThe Falklands have no roads to most places and very few trees. What they have is wind, light and birds: king penguins on white sand, gentoos and rockhoppers on the cliffs, and some of the largest albatross colonies in the world. Charles Darwin walked these hills from HMS *Beagle* in 1833 and 1834 and found them bleak; Taras finds them crowded.\n\nThe census follows Ellen's mail run: south along the coast of East Falkland, across Falkland Sound to the settlements of West Falkland, out to Saunders and Weddell Islands, down to Speedwell and back through the middle of East Falkland to Stanley. Each leg is a page of Taras's tally. Fly them in order, mind the wind and the soft strips, and keep a safe height over the colonies — the birds were here first.",
+    "uk": "Минулу зиму Тарас Гнатюк провів на «Академіку Вернадському», українській станції на Антарктичному півострові, рахуючи пінгвінів у темряві. Дорогою додому корабель заходить до Стенлі, а в Тарасовому записнику лишається ще одне завдання: облік чорнобрових альбатросів і пінгвінячих колоній Фолклендських островів — з повітря, як тут і годиться: низько, повільно й короткими перельотами.\n\nЙого пілотка — Еллен Марш, яка літає на двомоторному високоплані типу «Айлендер» в урядовій авіаслужбі островів. Ця служба — рятівна нитка для «кемпу», як тут називають усе поза Стенлі, — ще з 1948 року, коли прибули два маленькі «Остери», щоб возити лікарів і хворих між поселеннями. Еллен і досі возить пошту, запчастини, а часом і вівчарського пса. Цього тижня вона возитиме ще й Тараса з біноклем, двома фотоапаратами й лічильником.\n\nДо більшості місць на Фолклендах немає доріг, а дерев майже немає зовсім. Зате є вітер, світло й птахи: королівські пінгвіни на білому піску, папуанські й скельні пінгвіни на кручах і одні з найбільших колоній альбатросів у світі. Чарлз Дарвін ходив цими пагорбами з корабля «Бігль» 1833 і 1834 року і знайшов їх похмурими; Тарас знаходить їх людними — щоправда, пташиним людом.\n\nОблік іде маршрутом Еллениного поштового рейсу: на південь уздовж узбережжя Східного Фолкленду, через протоку Фолкленд до поселень Західного Фолкленду, до островів Сондерс і Ведделл, на південь до Спідвелла й назад серединою Східного Фолкленду до Стенлі. Кожен етап — сторінка Тарасового обліку. Пролетіть їх по черзі, зважайте на вітер і м'які смуги та тримайте безпечну висоту над колоніями: птахи були тут першими."
+  },
+  "legs": [
+    {
+      "from": "SFAL",
+      "to": "SFWK",
+      "via": [
+        {
+          "name": { "en": "Lively Island", "uk": "Острів Лайвлі" },
+          "lat": -52.0294,
+          "lon": -58.4669,
+          "q": "Q1866469"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally 1 — First light.** Taras's first morning on the islands begins at the harbour of Stanley, where the arch of whale jawbones stands beside Christ Church Cathedral and the masts of old sailing ships still rest in the shallows. Ellen loads two mailbags and a box of vegetables for Walker Creek, then waits for Taras to stop photographing the cathedral.\n\nThe first count is easy: gentoo penguins and cormorants along the coast and on the low islands south of the main island. Lively Island, a farm island off the southern shore, gets the first ticks in the notebook.\n\n*Navigation:* depart Stanley to the south-west and stay well clear of the Mount Pleasant military zone — call the controllers there before entering their airspace. Follow the southern coast of East Falkland to Lively Island, then turn north-west across Choiseul Sound to Walker Creek. Cruise 2,000 ft; keep at least 1,000 ft over bird colonies. Walker Creek is a short grass strip: expect strong crosswinds.",
+        "uk": "**Облік 1 — Перше світло.** Перший ранок Тараса на островах починається в гавані Стенлі, де біля собору Христа стоїть арка з китових щелеп, а на мілинах досі спочивають щогли старих вітрильників. Еллен вантажить два поштові мішки й ящик овочів для Вокер-Крік і чекає, поки Тарас перестане фотографувати собор.\n\nПерший облік простий: папуанські пінгвіни й баклани вздовж узбережжя та на низьких острівцях на південь від головного острова. Острів Лайвлі, фермерський острів біля південного берега, отримує перші позначки в записнику.\n\n*Навігація:* вилітайте зі Стенлі на південний захід і тримайтеся подалі від військової зони Маунт-Плезант — перед входом у її простір викличте тамтешніх диспетчерів. Уздовж південного берега Східного Фолкленду до острова Лайвлі, потім поверніть на північний захід через протоку Шуазель до Вокер-Крік. Крейсерська висота 2000 футів; над пташиними колоніями не нижче 1000 футів. Вокер-Крік — коротка трав'яна смуга, чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "SFWK",
+      "to": "SFPH",
+      "via": [{ "airport": "SFDW", "action": "low-pass", "lat": -51.8218, "lon": -58.9835 }],
+      "briefing": {
+        "en": "**Tally 2 — The narrow waist.** East Falkland is almost cut in two: at Darwin only a thin neck of land separates the sea of Choiseul Sound from the inlet of Brenton Loch. The southern half, Lafonia, is flat and boggy, named after the merchant Samuel Lafone, who ran cattle and sheep here in the 19th century. Ellen drops the mail at Darwin with a low pass and a wave, then turns west.\n\nAcross Falkland Sound lies West Falkland, wilder and hillier. Taras counts dolphins in the Sound — not in his census, but he writes them down anyway.\n\n*Navigation:* fly north-west from Walker Creek over the flat peat country of Lafonia to Darwin and make a low pass along its grass strip. Then head west-north-west across Falkland Sound, about 15 miles of open water, to Port Howard on the far shore. Cruise 2,000 ft. Port Howard's strip is short, soft and backed by hills — approach into wind and watch for rotor turbulence.",
+        "uk": "**Облік 2 — Вузька талія.** Східний Фолкленд майже розрізаний навпіл: біля Дарвіна лише тонкий перешийок відділяє море протоки Шуазель від затоки Брентон-Лох. Південна половина, Лафонія, рівна й болотиста; вона названа на честь купця Семюела Лафона, який у XIX столітті тримав тут худобу й овець. Еллен «скидає» пошту над Дарвіном низьким проходом і помахом крила, а тоді повертає на захід.\n\nЗа протокою Фолкленд лежить Західний Фолкленд — дикіший і горбистіший. Тарас рахує дельфінів у протоці — їх немає в обліку, але він однаково записує.\n\n*Навігація:* на північний захід від Вокер-Крік над рівною торф'яною Лафонією до Дарвіна, пройдіть низько над його трав'яною смугою. Далі на захід-північний захід через протоку Фолкленд — близько 15 миль відкритої води — до Порт-Говарда на тому березі. Крейсерська висота 2000 футів. Смуга Порт-Говарда коротка, м'яка, за нею пагорби — заходьте проти вітру й зважайте на роторну турбулентність."
+      }
+    },
+    {
+      "from": "SFPH",
+      "to": "SFBH",
+      "via": [
+        {
+          "name": { "en": "Saunders Island", "uk": "Острів Сондерс" },
+          "lat": -51.3428,
+          "lon": -60.1806,
+          "q": "Q523533"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally 3 — The Neck.** This is the day Taras has been waiting for. On Saunders Island, off the north coast of West Falkland, a narrow sandy isthmus called the Neck joins two hilly halves of the island. Four kinds of penguin — gentoo, rockhopper, magellanic and a few kings — share it with a colony of black-browed albatrosses on the cliffs above. Further west, the Jason Islands hold some of the largest albatross colonies anywhere on Earth.\n\nEllen circles wide while Taras fills page after page. \"You're counting the same bird twice,\" she says. \"I'm counting it from both sides,\" he answers.\n\n*Navigation:* fly north-west from Port Howard over the hills of West Falkland, passing beside Mount Adam, the island's highest summit at about 2,300 ft — not over it. Reach the north coast and fly out over the water to Saunders Island, then turn south-west to Byron Heights. Cruise 3,000 ft; keep at least 1,000 ft over the colonies. Byron Heights is a short grass strip on high ground.",
+        "uk": "**Облік 3 — Перешийок.** Це день, на який Тарас чекав. На острові Сондерс біля північного берега Західного Фолкленду вузький піщаний перешийок, який називають Нек, з'єднує дві горбисті половини острова. Чотири види пінгвінів — папуанські, скельні, магелланові й кілька королівських — ділять його з колонією чорнобрових альбатросів на кручах угорі. Далі на захід острови Джейсон тримають одні з найбільших колоній альбатросів на Землі.\n\nЕллен широко кружляє, а Тарас заповнює сторінку за сторінкою. «Ти рахуєш того самого птаха двічі», — каже вона. «Я рахую його з обох боків», — відповідає він.\n\n*Навігація:* на північний захід від Порт-Говарда над пагорбами Західного Фолкленду, повз гору Адам — найвищу вершину острова, близько 2300 футів, — обходячи її збоку, а не над нею. Вийдіть до північного берега, летіть над водою до острова Сондерс, потім поверніть на південний захід до Байрон-Гайтс. Крейсерська висота 3000 футів; над колоніями не нижче 1000 футів. Байрон-Гайтс — коротка трав'яна смуга на височині."
+      }
+    },
+    {
+      "from": "SFBH",
+      "to": "SFPS",
+      "via": [
+        {
+          "name": { "en": "Weddell Island", "uk": "Острів Ведделл" },
+          "lat": -51.8786,
+          "lon": -61.0067,
+          "q": "Q1543033"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally 4 — The far west.** After the two main islands, Weddell is the largest in the archipelago, a long hilly island on the western edge of the Falklands named after the sealer and explorer James Weddell. Beyond it there is nothing but the open South Atlantic all the way to the coast of South America. Its sheltered bays and kelp beds are a feeding ground for sea lions, and Taras is hoping for a glimpse of a striated caracara, the bold falcon the islanders call the \"Johnny Rook\".\n\nEllen has a parcel for Port Stephens, a remote farm at the south-western tip of West Falkland, where the cliffs face the full force of the westerlies.\n\n*Navigation:* fly south-west from Byron Heights along the indented west coast of West Falkland, cross the narrow channel to Weddell Island and follow its east coast south. Then turn south-east to Port Stephens. Cruise 2,500 ft. Expect strong westerly winds and turbulence in the lee of the hills; Port Stephens' grass strip is short.",
+        "uk": "**Облік 4 — Далекий захід.** Після двох головних островів Ведделл — найбільший в архіпелазі: довгий горбистий острів на західному краю Фолклендів, названий на честь мисливця на тюленів і дослідника Джеймса Ведделла. За ним — тільки відкрита Південна Атлантика аж до узбережжя Південної Америки. Його захищені затоки й зарості ламінарій — пасовище морських левів, а Тарас сподівається побачити смугастого каракару — зухвалого сокола, якого острів'яни звуть «Джонні Рук».\n\nУ Еллен посилка для Порт-Стівенса — віддаленої ферми на південно-західному краю Західного Фолкленду, де кручі зустрічають повну силу західних вітрів.\n\n*Навігація:* на південний захід від Байрон-Гайтс уздовж порізаного західного берега Західного Фолкленду, перетніть вузьку протоку до острова Ведделл і летіть уздовж його східного берега на південь. Потім поверніть на південний схід до Порт-Стівенса. Крейсерська висота 2500 футів. Чекайте сильного західного вітру й турбулентності за пагорбами; трав'яна смуга Порт-Стівенса коротка."
+      }
+    },
+    {
+      "from": "SFPS",
+      "to": "SFWL",
+      "via": [{ "airport": "SFFB", "action": "low-pass", "lat": -51.9337, "lon": -60.0617 }],
+      "briefing": {
+        "en": "**Tally 5 — Mail for the south.** A working day. Fox Bay, on the south-east coast of West Falkland, is a farm settlement on a sheltered bay, and Ellen's mailbag for it is heavy. She makes a low pass to show the farm that the plane has arrived, then lands the parcels on the next round; today the wind is too strong to stop.\n\nOut in Falkland Sound lies Speedwell Island, long, low and windswept, with a farm and a strip close to the shore. Taras counts gentoo penguins and the dark heads of sea lions along the beaches — and admits that his tally counter has stopped working from the cold.\n\n*Navigation:* fly east-north-east from Port Stephens along the south coast of West Falkland to Fox Bay, low pass along its grass strip, then turn south-east across the southern end of Falkland Sound to Speedwell Island. Cruise 2,000 ft. Speedwell's strip lies near the shore: low and exposed, with no shelter from crosswinds.",
+        "uk": "**Облік 5 — Пошта для півдня.** Робочий день. Фокс-Бей на південно-східному березі Західного Фолкленду — фермерське поселення над захищеною затокою, і поштовий мішок для нього в Еллен важкий. Вона проходить низько, щоб ферма знала, що літак прибув, а посилки привезе наступним рейсом: сьогодні вітер надто сильний, щоб сідати.\n\nУ протоці Фолкленд лежить острів Спідвелл — довгий, низький, обдутий вітрами, з фермою й смугою біля берега. Тарас рахує папуанських пінгвінів і темні голови морських левів уздовж пляжів — і визнає, що його лічильник замерз і перестав працювати.\n\n*Навігація:* на схід-північний схід від Порт-Стівенса вздовж південного берега Західного Фолкленду до Фокс-Бей, низький проліт над його трав'яною смугою, потім на південний схід через південний край протоки Фолкленд до острова Спідвелл. Крейсерська висота 2000 футів. Смуга Спідвелла лежить біля берега: низько, відкрито, без жодного захисту від бокового вітру."
+      }
+    },
+    {
+      "from": "SFWL",
+      "to": "SFPC",
+      "via": [
+        { "airport": "SFNA", "action": "low-pass", "lat": -52.125, "lon": -59.371 },
+        { "airport": "SFSC", "action": "low-pass", "lat": -51.5757, "lon": -59.0419 }
+      ],
+      "briefing": {
+        "en": "**Tally 6 — Up the middle.** The census turns north, back across East Falkland. North Arm, in the south of Lafonia, is a sheep station on wide open pasture; in the austral spring its pastures fill with upland geese, and Taras gives up counting them after the first thousand. Ellen does a low pass over the strip to drop a newspaper for the farm manager.\n\nThen the low peat land gives way to hills and the long fjord-like inlet of San Carlos Water, quiet and sheltered from the wind. A second low pass at San Carlos, and Ellen lands at Port San Carlos at the head of the inlet for the night.\n\n*Navigation:* fly east from Speedwell to North Arm, low pass, then turn north over the flat, lake-dotted plain of Lafonia, cross the isthmus near Darwin and follow the west coast of East Falkland to San Carlos Water. Low pass at San Carlos, then a short hop north to Port San Carlos. Cruise 2,000 ft. Both strips are short grass with soft patches after rain.",
+        "uk": "**Облік 6 — Серединою.** Облік повертає на північ, назад через Східний Фолкленд. Норт-Арм на півдні Лафонії — вівчарська ферма серед широких пасовищ; навесні Південної півкулі її пасовища вкриваються магеллановими гусками, і Тарас здається, порахувавши першу тисячу. Еллен проходить низько над смугою, щоб скинути газету для управителя ферми.\n\nДалі низький торфовий край змінюють пагорби і довга, схожа на фіорд затока Сан-Карлос — тиха й захищена від вітру. Ще один низький проліт над Сан-Карлосом, і Еллен сідає на ніч у Порт-Сан-Карлосі на вершині затоки.\n\n*Навігація:* на схід від Спідвелла до Норт-Арма, низький проліт, потім на північ над рівною, всіяною озерцями рівниною Лафонії; перетніть перешийок біля Дарвіна і вздовж західного берега Східного Фолкленду до затоки Сан-Карлос. Низький проліт над Сан-Карлосом і короткий перескок на північ до Порт-Сан-Карлоса. Крейсерська висота 2000 футів. Обидві смуги — короткі трав'яні, після дощу з м'якими ділянками."
+      }
+    },
+    {
+      "from": "SFPC",
+      "to": "SFAL",
+      "via": [
+        {
+          "name": { "en": "Mount Usborne", "uk": "Гора Асборн" },
+          "lat": -51.6972,
+          "lon": -58.8344,
+          "q": "Q1064229"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally 7 — Home over the hills.** The last morning brings clear, cold air from the south. Ellen routes the flight home past Mount Usborne, at 705 metres the highest point of the Falklands, and over the Wickham Heights, where the famous \"stone runs\" — rivers of grey boulders left by ancient frosts — stripe the slopes. Darwin described them in 1834 and could not explain them.\n\nOver Stanley harbour Taras closes the notebook: thousands of penguins, hundreds of albatross nests, one sheepdog and a counter that never recovered. Ellen asks if he will come back. \"Next season,\" he says, \"for the Jasons.\"\n\n*Navigation:* fly south from Port San Carlos into the hills, keeping Mount Usborne on your left — pass beside it, never over, and watch for cloud on the tops. Then follow the Wickham Heights and the valleys east to Stanley, keeping north of the Mount Pleasant zone. Cruise 3,500 ft over the hills, descending over Port William and Stanley harbour. Stanley airport lies east of the town on a peninsula; expect gusty winds.",
+        "uk": "**Облік 7 — Додому над пагорбами.** Останній ранок приносить ясне холодне повітря з півдня. Еллен прокладає маршрут додому повз гору Асборн — 705 метрів, найвищу точку Фолклендів, — і над хребтом Вікгем-Гайтс, де схили посмуговані славетними «кам'яними ріками»: потоками сірих брил, лишеними давніми морозами. Дарвін описав їх 1834 року і не зміг пояснити.\n\nНад гаванню Стенлі Тарас закриває записник: тисячі пінгвінів, сотні гнізд альбатросів, один вівчарський пес і лічильник, який так і не ожив. Еллен питає, чи він повернеться. «Наступного сезону, — каже він, — заради островів Джейсон».\n\n*Навігація:* на південь від Порт-Сан-Карлоса в пагорби, тримаючи гору Асборн ліворуч — обходьте її збоку, ніколи не над нею, і стежте за хмарами на вершинах. Далі вздовж Вікгем-Гайтс і долинами на схід до Стенлі, тримаючись на північ від зони Маунт-Плезант. Крейсерська висота 3500 футів над пагорбами, зниження над затокою Порт-Вільям і гаванню Стенлі. Аеропорт Стенлі — на схід від міста, на півострові; чекайте поривчастого вітру."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Falkland_Islands_Government_Aviation_Service",
+    "https://falklands.gov.fk/aviationservice/about-us/history"
+  ]
+}

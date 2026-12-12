@@ -1,0 +1,225 @@
+{
+  "id": "world-vfr-eg",
+  "countries": ["EG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Egypt: Up the Nile, Plate by Plate",
+    "uk": "Єгипет: Угору Нілом, знімок за знімком"
+  },
+  "summary": {
+    "en": "A young archaeologist and a veteran desert pilot photograph Egypt from the air for a new atlas of its monuments. Ten legs upstream, from the Mediterranean coast past the pyramids, the city of Akhenaten and the oasis of Kharga to the temples of Abu Simbel.",
+    "uk": "Молода археологиня й досвідчений пустельний пілот фотографують Єгипет з повітря для нового атласу його пам'яток. Десять етапів угору течією — від середземноморського берега повз піраміди, місто Ехнатона й оазу Харга до храмів Абу-Сімбела."
+  },
+  "story": {
+    "en": "Nour Hassan has spent three summers on her knees in the sand with a brush and a trowel. Now her university wants the opposite view: a set of low-angle aerial photographs of the great sites along the Nile, for an atlas that will show each monument in its landscape — the river, the fields, the edge of the desert that has protected it for thousands of years.\n\nThe pilot is Karim, a retired instructor who has flown crop-sprayers over the Delta and survey crews over the Western Desert, and who knows the river the way a taxi driver knows his city. His high-wing aircraft has a camera hatch in the floor, a cooler of water bottles and a hand-drawn list of every runway between the sea and Lake Nasser.\n\nThey will travel the way travellers on the Nile always have — upstream, against the current, from the north to the south, which the ancient Egyptians called Lower and Upper Egypt. The list of plates is long: the site of the Pharos of Alexandria, the monasteries of Wadi el-Natrun, the pyramids of Giza, Saqqara and Meidum, Akhenaten's lost capital at Amarna, the temple of Seti I at Abydos, a Persian-era temple in the oasis of Kharga, the Valley of the Kings, the temples of Edfu and Kom Ombo, the island of Philae and finally Abu Simbel, moved block by block above the rising waters of the lake in the 1960s.\n\nEach leg is a plate in Nour's portfolio. The air is calm in the early morning and rough by noon, the haze can swallow the horizon, and the desert on both sides is unforgiving. Fly them in order, keep the river in sight, and bring the last plate home from Nubia.",
+    "uk": "Нур Хасан провела три літа навколішки в піску зі щіточкою й кельмою. Тепер її університет хоче протилежного погляду: серію низьких аерофотознімків великих пам'яток уздовж Нілу для атласу, де кожну з них буде видно в її краєвиді — ріка, поля, край пустелі, що беріг її тисячоліттями.\n\nПілот — Карім, інструктор на пенсії, який обробляв поля в Дельті й возив знімальні експедиції над Західною пустелею. Ріку він знає так, як таксист знає своє місто. Його високоплан має фотолюк у підлозі, сумку-холодильник із пляшками води й нарисований від руки перелік усіх злітних смуг від моря до озера Насер.\n\nВони мандруватимуть так, як завжди мандрували Нілом, — угору, проти течії, з півночі на південь, від того, що давні єгиптяни звали Нижнім Єгиптом, до Верхнього. Перелік знімків довгий: місце Фароського маяка в Александрії, монастирі Ваді-ель-Натрун, піраміди Гізи, Саккари й Медума, втрачена столиця Ехнатона в Амарні, храм Сеті I в Абідосі, храм перських часів в оазі Харга, Долина царів, храми Едфу й Ком-Омбо, острів Філе і, нарешті, Абу-Сімбел, який у 1960-х розібрали й переставили блок за блоком вище від води, що прибувала в озері.\n\nКожен етап — окремий знімок у теці Нур. Зранку повітря спокійне, опівдні бовтанка, серпанок може проковтнути обрій, а пустеля обабіч не прощає помилок. Пролетіть етапи по черзі, не губіть ріку з очей і привезіть останній знімок із Нубії."
+  },
+  "legs": [
+    {
+      "from": "HEAL",
+      "to": "HEAX",
+      "via": [
+        {
+          "name": {
+            "en": "Site of the Lighthouse of Alexandria",
+            "uk": "Місце Александрійського маяка"
+          },
+          "lat": 31.2142,
+          "lon": 29.885,
+          "q": "Q43244"
+        },
+        {
+          "name": { "en": "Montaza Palace", "uk": "Палац Монтаза" },
+          "lat": 31.2886,
+          "lon": 30.0159,
+          "q": "Q1350295"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 1 — The vanished wonder.** The atlas begins with a monument that is no longer there. The Pharos of Alexandria, one of the Seven Wonders of the ancient world, guided ships into the harbour for many centuries before earthquakes brought it down. In the late fifteenth century the Mamluk sultan Qaitbay built a fortress on its foundations at the tip of the peninsula, and that is what Nour photographs: the square citadel between the two harbours, with the long sweep of the Corniche behind it. A few minutes further east, the royal palace of Montaza stands among its gardens by the sea.\n\n*Navigation:* fly east from El Alamein along the coast, past the lagoons and holiday towns, keeping the sea on your left. Over Alexandria stay at least 1,500 ft above the city, overfly the Qaitbay citadel, follow the Corniche east to Montaza, then turn south to El Nouzha. Cruise 2,000 ft. El Nouzha is close to the city centre with obstacles all around; follow ATC.",
+        "uk": "**Знімок 1 — Зникле диво.** Атлас починається з пам'ятки, якої вже немає. Фароський маяк в Александрії, одне із семи чудес стародавнього світу, багато століть вказував кораблям шлях до гавані, аж поки його не повалили землетруси. Наприкінці XV століття мамлюкський султан Кайтбей звів на його фундаментах фортецю на краю півострова, — її й фотографує Нур: квадратна цитадель між двома гаванями, а за нею довга дуга набережної Корніш. За кілька хвилин на схід, біля моря, серед садів стоїть королівський палац Монтаза.\n\n*Навігація:* з Ель-Аламейна — на схід уздовж узбережжя, повз лагуни й курортні містечка, море ліворуч. Над Александрією тримайтеся щонайменше 1500 футів над містом, пройдіть над цитаделлю Кайтбея, далі вздовж Корнішу на схід до Монтази, тоді поверніть на південь до Ен-Нузхи. Крейсерська висота 2000 футів. Ен-Нузха поблизу центру міста, довкола перешкоди; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "HEAX",
+      "to": "HEOC",
+      "via": [
+        {
+          "name": {
+            "en": "Monastery of Saint Pishoy, Wadi el-Natrun",
+            "uk": "Монастир святого Пішоя, Ваді-ель-Натрун"
+          },
+          "lat": 30.3103,
+          "lon": 30.3553,
+          "q": "Q3320206"
+        },
+        {
+          "name": { "en": "Pyramids of Giza", "uk": "Піраміди Гізи" },
+          "lat": 29.9792,
+          "lon": 31.1342
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 2 — Salt and stone.** South of Alexandria the green Delta gives way to desert, and in a long depression lie the salt lakes of Wadi el-Natrun. Natron from here was used by the ancient embalmers; later the valley drew the desert fathers, and monasteries have stood in it since the fourth century. Nour photographs the walled compound of Saint Pishoy, pale against the sand. Then the plate everyone expects: the pyramids of Giza on their plateau above the edge of Cairo, Khufu's Great Pyramid the tallest building made by people for close to four thousand years. Karim keeps well clear, as the rules require, and Nour uses the long lens.\n\n*Navigation:* follow the desert highway south from Alexandria to the Wadi el-Natrun monasteries, then continue south-east to the Giza plateau; do not overfly the pyramids and the city — photograph them from the west at 2,500 ft. Turn south-west to October airfield in the desert west of Giza. Cruise 2,500 ft.",
+        "uk": "**Знімок 2 — Сіль і камінь.** На південь від Александрії зелена Дельта поступається пустелі, а в довгій западині лежать солоні озера Ваді-ель-Натрун. Натрон звідси використовували давні бальзамувальники; згодом долина притягла пустельників, і монастирі стоять тут від IV століття. Нур фотографує обнесений мурами монастир святого Пішоя, блідий на тлі піску. А тоді — знімок, на який чекають усі: піраміди Гізи на плато над околицями Каїра; Велика піраміда Хеопса майже чотири тисячі років лишалася найвищою спорудою, зведеною людьми. Карім, як і належить, тримається на відстані, а Нур знімає довгим об'єктивом.\n\n*Навігація:* з Александрії — на південь уздовж пустельної траси до монастирів Ваді-ель-Натрун, потім на південний схід до плато Гіза; над пірамідами й містом не пролітайте — знімайте їх із заходу на 2500 футах. Далі на південний захід до аеродрому «Жовтень» у пустелі на захід від Гізи. Крейсерська висота 2500 футів."
+      }
+    },
+    {
+      "from": "HEOC",
+      "to": "HE25",
+      "via": [
+        {
+          "name": {
+            "en": "Step Pyramid of Djoser, Saqqara",
+            "uk": "Ступінчаста піраміда Джосера, Саккара"
+          },
+          "lat": 29.8713,
+          "lon": 31.2165
+        },
+        {
+          "name": { "en": "Pyramid of Meidum", "uk": "Піраміда в Медумі" },
+          "lat": 29.3884,
+          "lon": 31.157
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 3 — The first steps.** Before the smooth pyramids of Giza came the experiments. At Saqqara the architect Imhotep stacked six ever-smaller platforms of stone for King Djoser, and the Step Pyramid is counted among the oldest large stone buildings in the world. Further south, at Meidum, a pyramid whose outer casing has collapsed stands like a tower on a mound of its own rubble — from the air it looks almost unfinished. Between them lie the palm groves of the valley and, on the edge of the desert, the pyramids of Dahshur. Then a long stretch up the river to Minya, the plate of the green valley itself.\n\n*Navigation:* fly east from October to the Saqqara plateau at the desert edge, then follow the line between the fields and the sand south past Dahshur to Meidum. Continue south along the west bank of the Nile to El Minya. Cruise 2,500 ft. Minya's runway lies in the desert west of the river; expect wind and blowing sand in the afternoon.",
+        "uk": "**Знімок 3 — Перші сходинки.** Перш ніж з'явилися гладенькі піраміди Гізи, були спроби. У Саккарі архітектор Імхотеп поставив для фараона Джосера шість дедалі менших кам'яних платформ одна на одну, і Ступінчаста піраміда вважається однією з найдавніших великих кам'яних споруд у світі. Далі на південь, у Медумі, піраміда, з якої обвалилося зовнішнє облицювання, стоїть, наче вежа, на пагорбі власних уламків — згори вона здається майже недобудованою. Між ними — пальмові гаї долини, а на краю пустелі — піраміди Дахшура. Далі довгий відтинок угору рікою до Мінії: знімок самої зеленої долини.\n\n*Навігація:* з «Жовтня» — на схід до плато Саккари на краю пустелі, потім уздовж межі полів і піску на південь, повз Дахшур, до Медума. Далі на південь західним берегом Нілу до Ель-Мінії. Крейсерська висота 2500 футів. Смуга в Мінії лежить у пустелі на захід від ріки; пополудні чекайте вітру й піщаної завірюхи."
+      }
+    },
+    {
+      "from": "HE25",
+      "to": "HEAT",
+      "via": [
+        {
+          "name": { "en": "Tell el-Amarna", "uk": "Телль-ель-Амарна" },
+          "lat": 27.6453,
+          "lon": 30.8958
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 4 — The city of the sun disc.** Around 1350 BC the pharaoh Akhenaten turned away from the old gods of Thebes and built a new capital for the sun disc, the Aten, on an empty plain on the east bank of the river. He called it Akhetaten, the Horizon of the Aten. A few years after his death it was abandoned, and the desert kept its street plan almost intact. Today it is called Amarna, and from the air you can still trace the lines of its palaces and temples in the sand, inside a great bay of cliffs. Nour has wanted this plate since her first year at university.\n\n*Navigation:* follow the Nile south from Minya; the cliffs of the eastern desert come close to the river. Amarna lies in the wide bay on the east bank; circle at 2,000 ft, then continue south along the valley to Assiut. Cruise 2,500 ft. Assiut airport is in the desert north-west of the city.",
+        "uk": "**Знімок 4 — Місто сонячного диска.** Близько 1350 року до н. е. фараон Ехнатон відвернувся від старих богів Фів і збудував нову столицю для сонячного диска, Атона, — на порожній рівнині на східному березі ріки. Він назвав її Ахетатон, Обрій Атона. За кілька років після його смерті місто покинули, і пустеля майже цілком зберегла план його вулиць. Сьогодні це місце зветься Амарна, і з повітря в піску досі можна простежити обриси палаців і храмів усередині великої затоки скель. Про цей знімок Нур мріє від першого курсу.\n\n*Навігація:* з Мінії — на південь уздовж Нілу; скелі Східної пустелі підступають до самої ріки. Амарна лежить у широкій затоці на східному березі; опишіть коло на 2000 футах, тоді далі на південь долиною до Асьюта. Крейсерська висота 2500 футів. Аеропорт Асьюта — у пустелі на північний захід від міста."
+      }
+    },
+    {
+      "from": "HEAT",
+      "to": "HESG",
+      "via": [
+        {
+          "name": { "en": "White Monastery", "uk": "Білий монастир" },
+          "lat": 26.5346,
+          "lon": 31.6457,
+          "q": "Q202661"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 5 — The white walls.** South of Assiut the river winds between the two deserts, and the strip of green is sometimes only a few kilometres wide. Karim points out how sharp the line is: on one side sugar cane and date palms, on the other bare rock. On the edge of the western desert near Sohag stands the White Monastery, founded in the fifth century by the abbot Shenoute, whose massive limestone church looks from above more like a fortress or an ancient temple than a church. Nour photographs it with the long shadows of the morning.\n\n*Navigation:* follow the Nile south-east from Assiut, staying over the valley. Before Sohag, look for the monastery on the western desert edge, south-west of the city; overfly it at 2,000 ft, then turn east to Sohag airport on the desert plateau. Cruise 2,500 ft. Sohag has a long paved runway; watch for haze over the valley.",
+        "uk": "**Знімок 5 — Білі мури.** На південь від Асьюта ріка в'ється між двома пустелями, і зелена смуга подекуди завширшки лише кілька кілометрів. Карім показує, яка різка тут межа: з одного боку цукрова тростина й фінікові пальми, з другого — голий камінь. На краю Західної пустелі біля Сохага стоїть Білий монастир, заснований у V столітті абатом Шенуте; його масивна вапнякова церква згори більше схожа на фортецю чи давній храм, ніж на церкву. Нур фотографує її в довгих ранкових тінях.\n\n*Навігація:* з Асьюта — на південний схід уздовж Нілу, тримаючись над долиною. Перед Сохагом шукайте монастир на краю Західної пустелі на південний захід від міста; пройдіть над ним на 2000 футах, тоді поверніть на схід до аеропорту Сохага на пустельному плато. Крейсерська висота 2500 футів. У Сохагу довга бетонна смуга; над долиною зважайте на серпанок."
+      }
+    },
+    {
+      "from": "HESG",
+      "to": "HEKG",
+      "via": [
+        {
+          "name": { "en": "Temple of Seti I, Abydos", "uk": "Храм Сеті I, Абідос" },
+          "lat": 26.1847,
+          "lon": 31.9192
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 6 — The list of kings.** Abydos was the holiest burial ground of ancient Egypt, the place of Osiris. In the temple of Seti I a long wall carries the names of the kings who ruled before him, the Abydos King List, one of the keys to the order of Egyptian history. Nour photographs the temple from the south, its pillared courts stepping up towards the desert. Then Karim turns away from the river for the first time: west, over the limestone plateau, to the oasis of Kharga, a long depression where water rises from deep underground.\n\n*Navigation:* fly south-east from Sohag to Abydos on the western desert edge, circle at 2,000 ft, then head south-west across the empty plateau to Kharga. There are no landmarks and no roads in the middle of the crossing: hold your heading, check fuel and keep 4,500 ft. Descend over the escarpment into the depression; Kharga's runway lies just north of the town.",
+        "uk": "**Знімок 6 — Перелік царів.** Абідос був найсвятішим некрополем Стародавнього Єгипту, місцем Осіріса. У храмі Сеті I на довгій стіні вирізано імена царів, які правили до нього, — Абідоський список, один із ключів до порядку єгипетської історії. Нур фотографує храм із півдня: його колонні двори сходинками піднімаються до пустелі. Тоді Карім уперше відвертає від ріки — на захід, над вапняковим плато, до оази Харга, довгої западини, де вода піднімається з великих глибин.\n\n*Навігація:* із Сохага — на південний схід до Абідоса на краю Західної пустелі, коло на 2000 футах, далі на південний захід над порожнім плато до Харги. Посередині перельоту немає ні орієнтирів, ні доріг: тримайте курс, перевірте пальне й ідіть на 4500 футах. Знижуйтеся над уступом у западину; смуга Харги — трохи північніше від міста."
+      }
+    },
+    {
+      "from": "HEKG",
+      "to": "HELX",
+      "via": [
+        {
+          "name": { "en": "Temple of Hibis", "uk": "Храм Хібіс" },
+          "lat": 25.4768,
+          "lon": 30.556,
+          "q": "Q4115642"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 7 — The Persian temple.** Kharga lay on the old caravan road from Sudan to the Nile, the Darb el-Arbain. Its best-preserved monument, the Temple of Hibis among the palms, was built under the Persian king Darius I, when Egypt was part of his empire; north of it lies Bagawat, one of the oldest Christian cemeteries in the world, with hundreds of small mud-brick chapels. After the plate, Karim climbs back out of the depression and sets course east across the plateau. The reward at the end is Luxor, ancient Thebes, with the temples of Karnak on the east bank.\n\n*Navigation:* overfly the Hibis temple right after take-off, then head east, climbing to 4,500 ft over the escarpment and the empty plateau. The Nile valley appears suddenly as a green band; descend over the west bank and contact Luxor early — it is a busy international airport east of the city.",
+        "uk": "**Знімок 7 — Перський храм.** Харга лежала на давньому караванному шляху із Судану до Нілу — Дарб-ель-Арбаїн. Її найкраще збережена пам'ятка, храм Хібіс серед пальм, збудована за перського царя Дарія I, коли Єгипет входив до його імперії; на північ від нього лежить Багават, одне з найдавніших християнських кладовищ у світі, з сотнями маленьких глинобитних каплиць. Після знімка Карім знову вибирається із западини й бере курс на схід над плато. Нагорода наприкінці — Луксор, давні Фіви, з храмами Карнака на східному березі.\n\n*Навігація:* відразу після зльоту пройдіть над храмом Хібіс, тоді на схід, набираючи 4500 футів над уступом і порожнім плато. Долина Нілу з'являється раптово зеленою смугою; знижуйтеся над західним берегом і заздалегідь виходьте на зв'язок із Луксором — це завантажений міжнародний аеропорт на схід від міста."
+      }
+    },
+    {
+      "from": "HELX",
+      "to": "HE23",
+      "via": [
+        {
+          "name": { "en": "Valley of the Kings", "uk": "Долина царів" },
+          "lat": 25.7402,
+          "lon": 32.6014
+        },
+        {
+          "name": { "en": "Temple of Edfu", "uk": "Храм Едфу" },
+          "lat": 24.9778,
+          "lon": 32.8733,
+          "q": "Q613037"
+        },
+        {
+          "name": { "en": "Temple of Kom Ombo", "uk": "Храм Ком-Омбо" },
+          "lat": 24.4519,
+          "lon": 32.9281,
+          "q": "Q1243401"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 8 — Gods of the river.** First the hidden valley behind the cliffs of the west bank, where the pharaohs of the New Kingdom were buried and where Howard Carter found the tomb of Tutankhamun in November 1922; from the air it is only a dry gorge with a few paths. Then south along the river to Edfu, whose temple of the falcon god Horus is among the best preserved in Egypt, its great pylon still standing at full height. Last comes Kom Ombo on a bend of the Nile, a double temple shared by the crocodile god Sobek and Horus the Elder. Nour takes three plates in one hour.\n\n*Navigation:* climb out of Luxor to the west, pass beside the Valley of the Kings at 2,500 ft without circling over the ridge, then follow the Nile south to Edfu and Kom Ombo, both on the river bank. Daraw airstrip lies just south of Kom Ombo, east of the river. Cruise 2,500 ft; heat and thermals by midday.",
+        "uk": "**Знімок 8 — Боги ріки.** Спершу прихована долина за скелями західного берега, де ховали фараонів Нового царства і де в листопаді 1922 року Говард Картер знайшов гробницю Тутанхамона; згори це лише суха ущелина з кількома стежками. Далі на південь уздовж ріки до Едфу, чий храм бога-сокола Гора — один із найкраще збережених у Єгипті: його великий пілон досі стоїть на повну висоту. Останнім — Ком-Омбо на вигині Нілу, подвійний храм, який ділять бог-крокодил Себек і Гор Старший. За одну годину Нур робить три знімки.\n\n*Навігація:* після зльоту з Луксора — на захід, пройдіть поряд із Долиною царів на 2500 футах, не кружляючи над хребтом, тоді на південь уздовж Нілу до Едфу й Ком-Омбо — обидва на березі ріки. Смуга Дарау — трохи південніше від Ком-Омбо, на схід від ріки. Крейсерська висота 2500 футів; опівдні спека й термічні потоки."
+      }
+    },
+    {
+      "from": "HE23",
+      "to": "HESN",
+      "via": [
+        {
+          "name": { "en": "Qubbet el-Hawa", "uk": "Куббет-ель-Хава" },
+          "lat": 24.1025,
+          "lon": 32.8889,
+          "q": "Q1518125"
+        },
+        {
+          "name": { "en": "Philae", "uk": "Філе" },
+          "lat": 24.0215,
+          "lon": 32.8842,
+          "q": "Q245062"
+        },
+        {
+          "name": { "en": "Aswan High Dam", "uk": "Асуанська висотна гребля" },
+          "lat": 23.9706,
+          "lon": 32.8778
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 9 — The first cataract.** Daraw is known for its camel market, where caravans from Sudan used to end their long journey. A short hop south brings the crew to Aswan, where the Nile breaks through granite at the first cataract. On the west bank, the tombs of the nobles are cut into the hill of Qubbet el-Hawa, below a small domed shrine. Past the old dam lies Philae: the temple of Isis was moved from its flooded island to the neighbouring island of Agilkia in the 1970s, stone by stone, during the great UNESCO rescue campaign. Then the High Dam, finished in 1970, holding back Lake Nasser.\n\n*Navigation:* follow the river south from Daraw into Aswan, pass beside Qubbet el-Hawa on the west bank at 2,000 ft, continue over the granite islands to Philae, then over the High Dam and turn west to Aswan airport. Short leg; mind the restricted area around the dam and follow ATC.",
+        "uk": "**Знімок 9 — Перший поріг.** Дарау славиться верблюжим базаром, де колись закінчували довгий шлях каравани із Судану. Короткий перескок на південь — і група в Асуані, де Ніл прориває граніт на першому порозі. На західному березі в пагорбі Куббет-ель-Хава вирубано гробниці вельмож, а над ними стоїть невелика купольна святиня. За старою греблею — Філе: храм Ісіди в 1970-х камінь за каменем перенесли із затопленого острова на сусідній острів Агілкія під час великої рятувальної кампанії ЮНЕСКО. А далі — висотна гребля, завершена 1970 року, що стримує озеро Насер.\n\n*Навігація:* з Дарау — на південь уздовж ріки до Асуана, пройдіть поряд із Куббет-ель-Хава на західному березі на 2000 футах, далі над гранітними острівцями до Філе, потім над висотною греблею й поверніть на захід до аеропорту Асуана. Етап короткий; зважайте на заборонену зону довкола греблі й виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "HESN",
+      "to": "HEBL",
+      "via": [
+        {
+          "name": { "en": "New Kalabsha", "uk": "Новий Калабше" },
+          "lat": 23.6374,
+          "lon": 32.8868,
+          "q": "Q1721920"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 10 — The moved mountain.** South of the High Dam, the lake stretches for hundreds of kilometres into Nubia. Its water covered villages, fields and temples, and in the 1960s engineers from many countries cut the threatened monuments into blocks and rebuilt them on higher ground. The temple of Kalabsha now stands on a peninsula near the dam. The greatest work of all waits at the end: the two temples of Ramesses II at Abu Simbel, moved between 1964 and 1968 into an artificial hill above the lake. Twice a year the rising sun still reaches the statues deep inside. Nour takes the last plate.\n\n*Navigation:* fly south past New Kalabsha, then follow the western shore of Lake Nasser south-west across the desert; there is little else to navigate by. Cruise 3,500 ft. Abu Simbel airport lies just north of the temples; do not overfly the temples at low level.",
+        "uk": "**Знімок 10 — Переставлена гора.** На південь від висотної греблі озеро тягнеться на сотні кілометрів углиб Нубії. Його вода затопила села, поля й храми, і в 1960-х інженери з багатьох країн розрізали загрожені пам'ятки на блоки й склали їх наново на вищих місцях. Храм Калабше тепер стоїть на півострові біля греблі. Найбільше диво чекає наприкінці: два храми Рамсеса II в Абу-Сімбелі, які між 1964 і 1968 роками переставили в штучний пагорб над озером. Двічі на рік промені сонця, що сходить, і досі досягають статуй у глибині святилища. Нур робить останній знімок.\n\n*Навігація:* на південь повз Новий Калабше, тоді вздовж західного берега озера Насер на південний захід над пустелею — інших орієнтирів майже немає. Крейсерська висота 3500 футів. Аеропорт Абу-Сімбела — трохи північніше від храмів; над самими храмами низько не пролітайте."
+      }
+    }
+  ],
+  "sources": []
+}

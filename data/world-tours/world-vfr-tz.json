@@ -1,0 +1,220 @@
+{
+  "id": "world-vfr-tz",
+  "countries": ["TZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Tanzania: The Zebra-Striped Survey",
+    "uk": "Танзанія: Зебровий облік"
+  },
+  "summary": {
+    "en": "A young wildlife biologist and a bush pilot paint their survey aircraft with zebra stripes, in honour of the famous Serengeti census of 1958, and set out on a count of their own. Twelve legs from Lake Victoria across the Serengeti, past Ngorongoro, Meru and Kilimanjaro, then down to the Swahili coast, Zanzibar and the ruins of Kilwa.",
+    "uk": "Молода біологиня й бушпілот розмальовують свій літак-обліковець під зебру — на честь славетного обліку тварин у Серенгеті 1958 року — і вирушають на власний підрахунок. Дванадцять етапів від озера Вікторія через Серенгеті, повз Нгоронгоро, Меру й Кіліманджаро, а тоді вниз до суахілійського узбережжя, Занзібару й руїн Кілви."
+  },
+  "story": {
+    "en": "In the late 1950s a German zoo director, Bernhard Grzimek, and his son Michael flew to Tanganyika in a small high-wing aircraft painted with black and white stripes, so that, they hoped, the animals would take it for one of their own. Through 1958 they flew back and forth across the Serengeti, counting wildebeest, zebra and gazelle from the air and following the great herds on their migration. It was one of the first aerial wildlife counts in Africa. In January 1959 Michael was killed when a vulture struck the aircraft; he was buried on the rim of Ngorongoro Crater. Their film, *Serengeti Shall Not Die*, won an Academy Award, and their work helped shape the boundaries of the national park.\n\nNeema is a wildlife biologist from Arusha, and she has read their book a dozen times. Now she has a survey of her own to fly: a season of counts along the migration route, then a trip to the coast to study the forests and reefs of Pemba, Zanzibar and Mafia. Her pilot is Joseph, a quiet bush pilot who knows every grass strip from Lake Victoria to the sea. When she suggests painting their old four-seater with zebra stripes, he only asks whether the stripes should be vertical or diagonal.\n\nThe route runs east, with the seasons. From Mwanza on Lake Victoria over the Serengeti plains, past the gorge where some of humanity's oldest ancestors were found, to the crater rim where the Grzimeks rest; then around Mount Meru to Kilimanjaro, and down to the Indian Ocean coast, where Swahili towns of coral stone have traded with Arabia and India for a thousand years.\n\nEvery leg is a transect in Neema's notebook. Fly them in order, count what you see, and carry the stripes from the lake to the sea.",
+    "uk": "Наприкінці 1950-х директор німецького зоопарку Бернгард Ґржимек і його син Міхаель прилетіли до Танганьїки на невеликому високоплані, розмальованому чорно-білими смугами, — щоб, як вони сподівалися, тварини вважали його своїм. Упродовж 1958 року вони літали туди й назад над Серенгеті, рахуючи з повітря антилоп гну, зебр і газелей і стежачи за великими стадами під час міграції. Це був один із перших авіаобліків диких тварин в Африці. У січні 1959 року Міхаель загинув, коли в літак ударився гриф; його поховали на краю кратера Нгоронгоро. Їхній фільм «Серенгеті не повинно померти» отримав «Оскар», а їхня праця допомогла окреслити межі національного парку.\n\nНеема — біологиня з Аруші, і їхню книжку вона перечитала разів десять. Тепер у неї власний облік: сезон підрахунків уздовж шляху міграції, а потім поїздка на узбережжя, щоб вивчати ліси й рифи Пемби, Занзібару й Мафії. Її пілот — Джозеф, мовчазний бушпілот, що знає кожну трав'яну смугу від озера Вікторія до моря. Коли вона пропонує розмалювати їхній старий чотиримісник під зебру, він лише питає, якими мають бути смуги — вертикальними чи косими.\n\nМаршрут іде на схід, слідом за сезонами. Від Мванзи на озері Вікторія над рівнинами Серенгеті, повз ущелину, де знайшли одних із найдавніших предків людства, до краю кратера, де спочивають Ґржимеки; далі довкола гори Меру до Кіліманджаро й униз до узбережжя Індійського океану, де суахілійські міста з коралового каменю тисячу років торгують з Аравією та Індією.\n\nКожен етап — трансекта в Неєминому записнику. Пролетіть їх по черзі, рахуйте все, що бачите, і пронесіть смуги від озера до моря."
+  },
+  "legs": [
+    {
+      "from": "HTMW",
+      "to": "HTMU",
+      "via": [
+        {
+          "name": { "en": "Ukerewe Island", "uk": "Острів Укереве" },
+          "lat": -2.0325,
+          "lon": 33.0075,
+          "q": "Q373323"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 1 — The great lake.** The survey begins on the shore of Lake Victoria, the largest lake in Africa, from Mwanza, a city of granite boulders piled along the water. Neema's first count is not of animals but of fishing boats: hundreds of wooden canoes with white sails crossing to Ukerewe, the largest island in the lake, where farmers and fishermen live on terraced hills. Joseph flies along the eastern shore and points out the papyrus swamps at the mouths of rivers, full of birds. They land at Musoma, a quiet lakeside town at the gateway to the western Serengeti.\n\n*Navigation:* depart Mwanza to the north and cross the Speke Gulf to Ukerewe, staying high enough to glide to land: cruise 5,500 ft (the lake lies at about 3,700 ft). Then follow the eastern shore north-east to Musoma. Musoma's runway is unpaved, about 1,600 m, on a peninsula beside the lake; watch for afternoon storms building over the water.",
+        "uk": "**Трансекта 1 — Велике озеро.** Облік починається на березі озера Вікторія, найбільшого в Африці, у Мванзі — місті гранітних брил, нагромаджених уздовж води. Перший підрахунок Нееми — не тварини, а рибальські човни: сотні дерев'яних каное з білими вітрилами, що перетинають протоку до Укереве, найбільшого острова озера, де на терасованих пагорбах живуть хлібороби й рибалки. Джозеф летить уздовж східного берега й показує папірусові болота в гирлах рік, повні птахів. Посадка в Мусомі — тихому містечку на березі, біля воріт західного Серенгеті.\n\n*Навігація:* вилітайте з Мванзи на північ і перетніть затоку Спіка до Укереве, тримаючи висоту, з якої можна спланувати до суходолу: крейсерська 5500 футів (озеро лежить на висоті близько 3700 футів). Далі вздовж східного берега на північний схід до Мусоми. Смуга Мусоми ґрунтова, близько 1600 м, на півострові біля озера; стежте за пообідніми грозами, що збираються над водою."
+      }
+    },
+    {
+      "from": "HTMU",
+      "to": "HTGR",
+      "via": [
+        {
+          "name": { "en": "Mara River mouth", "uk": "Гирло річки Мара" },
+          "lat": -1.5139,
+          "lon": 33.9322
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 2 — The river of crossings.** East of Musoma the Mara River winds out of the hills into a wide swamp before it reaches Lake Victoria. Further upstream, on the border with Kenya, the migrating herds cross the Mara in the dry season, one of the most famous wildlife spectacles on Earth. Here, near the lake, the river is calm and green, and Neema counts hippos in its pools and herons on its banks. Then Joseph turns south across the Grumeti corridor, the western arm of the Serengeti, where the herds pass in early summer on their way north.\n\n*Navigation:* fly east from Musoma over the Mara swamp, cruising 5,500 ft, then turn south-east over open savanna and wooded hills to Grumeti. Keep at least 1,500 ft above the ground over wildlife. Grumeti's strip is short (about 1,000 m) and unpaved; overfly it first to check for animals on the runway.",
+        "uk": "**Трансекта 2 — Ріка переправ.** На схід від Мусоми річка Мара виходить із пагорбів у широке болото, перш ніж влитися у Вікторію. Вище за течією, на кордоні з Кенією, у сухий сезон мігруючі стада переправляються через Мару — одне з найславетніших видовищ дикої природи на Землі. А тут, біля озера, ріка спокійна й зелена, і Неема рахує гіпопотамів у її плесах і чапель на берегах. Тоді Джозеф повертає на південь через коридор Ґруметі, західне крило Серенгеті, де на початку літа стада проходять на північ.\n\n*Навігація:* летіть на схід від Мусоми над болотом Мари, крейсерська висота 5500 футів, тоді поверніть на південний схід над відкритою саваною й лісистими пагорбами до Ґруметі. Над дикими тваринами тримайтеся щонайменше на 1500 футів над землею. Смуга Ґруметі коротка (близько 1000 м) і ґрунтова; спершу пройдіть над нею, щоб перевірити, чи немає на ній тварин."
+      }
+    },
+    {
+      "from": "HTGR",
+      "to": "HTSN",
+      "via": [
+        {
+          "name": { "en": "Serengeti National Park", "uk": "Національний парк Серенгеті" },
+          "lat": -2.4,
+          "lon": 34.6,
+          "q": "Q11812902"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 3 — The endless plain.** This is the leg the Grzimeks flew more than any other. East of Grumeti the woodland opens into the Serengeti plains, a sea of grass dotted with rocky outcrops called kopjes, where lions rest in the shade. In the wet season more than a million wildebeest graze here with zebras and gazelles, and the herds stretch to the horizon. Neema counts in blocks, calling out numbers while Joseph flies dead straight lines at a steady height, exactly as survey pilots have done since 1958. Seronera, in the heart of the park, is the survey's base for the next days.\n\n*Navigation:* fly east from Grumeti along the Grumeti River valley, then over open plain to Seronera. Cruise 6,500 ft (terrain about 5,000 ft), and do not descend below 1,500 ft above the ground over herds. Seronera's strip is unpaved, at about 5,100 ft elevation; expect animals near the runway and density altitude effects in the afternoon.",
+        "uk": "**Трансекта 3 — Безмежна рівнина.** Цей етап Ґржимеки пролітали частіше за будь-який інший. На схід від Ґруметі ліс відкривається в рівнини Серенгеті — море трави, поцятковане скелястими виступами-копє, у затінку яких відпочивають леви. У сезон дощів тут разом із зебрами й газелями пасеться понад мільйон антилоп гну, і стада тягнуться до обрію. Неема рахує квадратами, вигукуючи числа, а Джозеф летить ідеально рівними лініями на сталій висоті — так, як пілоти-обліковці роблять від 1958 року. Сероннера в серці парку — база обліку на наступні дні.\n\n*Навігація:* летіть на схід від Ґруметі вздовж долини річки Ґруметі, далі над відкритою рівниною до Сероннери. Крейсерська висота 6500 футів (рельєф близько 5000 футів); над стадами не знижуйтеся нижче 1500 футів над землею. Смуга Сероннери ґрунтова, на висоті близько 5100 футів; біля смуги чекайте тварин, а пообіді — впливу висоти за щільністю."
+      }
+    },
+    {
+      "from": "HTSN",
+      "to": "HTLM",
+      "via": [
+        {
+          "name": { "en": "Olduvai Gorge", "uk": "Ущелина Олдувай" },
+          "lat": -2.9833,
+          "lon": 35.35
+        },
+        {
+          "name": { "en": "Ngorongoro Crater", "uk": "Кратер Нгоронгоро" },
+          "lat": -3.1776,
+          "lon": 35.5709
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 4 — The gorge and the crater.** South-east of Seronera the plain is cut by Olduvai Gorge, where Louis and Mary Leakey and their team found fossils and stone tools of early humans, some nearly two million years old. Beyond it rise the Ngorongoro Highlands, and in their centre lies Ngorongoro Crater, a collapsed volcano about 20 km across, its floor a world of its own with lakes, grassland and thousands of animals. On the rim, beside the road, stands the stone over the graves of Michael Grzimek and, since 1987, of his father. Neema asks Joseph to fly past in silence. Then they descend the Rift Valley escarpment to Lake Manyara.\n\n*Navigation:* fly south-east from Seronera over the plains to Olduvai (about 45 NM), cruising 7,500 ft, then climb to 10,000 ft for the highlands: the crater rim is about 7,500 ft and higher peaks rise nearby. Pass along the crater without descending inside it. Then descend east over the escarpment to the Lake Manyara strip on top of the cliff, at about 4,100 ft; expect turbulence at the escarpment edge.",
+        "uk": "**Трансекта 4 — Ущелина й кратер.** На південний схід від Сероннери рівнину розтинає ущелина Олдувай, де Луїс і Мері Лікі зі своєю командою знайшли скам'янілості й кам'яні знаряддя ранніх людей, деяким із яких майже два мільйони років. За нею здіймаються нагір'я Нгоронгоро, а в їхньому центрі лежить кратер Нгоронгоро — обвалений вулкан близько 20 км у поперечнику, чиє дно — окремий світ з озерами, луками й тисячами тварин. На краю, біля дороги, стоїть камінь над могилами Міхаеля Ґржимека й, від 1987 року, його батька. Неема просить Джозефа пролетіти мовчки. Далі вони спускаються уступом Рифтової долини до озера Маньяра.\n\n*Навігація:* летіть на південний схід від Сероннери над рівнинами до Олдуваю (близько 45 миль), крейсерська висота 7500 футів, а тоді наберіть 10 000 футів для нагір'я: край кратера — близько 7500 футів, а поруч здіймаються вищі вершини. Проходьте вздовж кратера, не знижуючись усередину. Далі зниження на схід через уступ до смуги Лейк-Маньяра на верху кручі, на висоті близько 4100 футів; на краю уступу чекайте турбулентності."
+      }
+    },
+    {
+      "from": "HTLM",
+      "to": "HTAR",
+      "via": [
+        {
+          "name": { "en": "Lake Manyara National Park", "uk": "Національний парк Озеро Маньяра" },
+          "lat": -3.5,
+          "lon": 35.8333,
+          "q": "Q607533"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 5 — Flamingos under the wall.** Below the Manyara strip the Rift Valley wall drops hundreds of metres to a long, shallow soda lake. Lake Manyara National Park is a narrow strip of groundwater forest, swamps and grassland between the cliff and the water, famous for its elephants and for lions that rest in the trees. In some seasons the lake shore turns pink with flamingos. Neema counts them in thousands, roughly, and laughs at the absurdity. Then Joseph heads east across the dry Maasai steppe towards Arusha, Neema's home town, with Mount Meru growing on the horizon.\n\n*Navigation:* drop off the escarpment edge to the south and fly along the lake shore at 5,500 ft, at least 1,500 ft above the ground and well clear of the flamingo flocks. Then turn east-north-east over the steppe to Arusha, cruising 6,500 ft. Arusha's paved runway lies west of the city at about 4,600 ft, with Mount Meru to the north-east.",
+        "uk": "**Трансекта 5 — Фламінго під стіною.** Нижче смуги Маньяра стіна Рифтової долини обривається на сотні метрів до довгого мілкого содового озера. Національний парк Озеро Маньяра — вузька смуга лісу на ґрунтових водах, боліт і луків між кручею й водою, славетна своїми слонами й левами, що відпочивають на деревах. У деякі сезони берег озера рожевіє від фламінго. Неема рахує їх тисячами, приблизно, і сміється з безглуздості цього. Тоді Джозеф бере на схід через суху масайську степ до Аруші, Неєминого рідного міста, а на обрії росте гора Меру.\n\n*Навігація:* спустіться з краю уступу на південь і летіть уздовж берега озера на 5500 футах, щонайменше на 1500 футів над землею й подалі від зграй фламінго. Далі поворот на схід-північний схід над степом до Аруші, крейсерська висота 6500 футів. Смуга Аруші з твердим покриттям — на захід від міста, на висоті близько 4600 футів, гора Меру — на північному сході."
+      }
+    },
+    {
+      "from": "HTAR",
+      "to": "HTMS",
+      "via": [
+        {
+          "name": { "en": "Arusha National Park", "uk": "Національний парк Аруша" },
+          "lat": -3.25,
+          "lon": 36.8333,
+          "q": "Q716801"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 6 — Two mountains.** A short leg with the biggest views of the journey. Mount Meru, about 4,560 m, rises steeply north of Arusha, and on its eastern slopes Arusha National Park shelters the Momella lakes, forest full of colobus monkeys and the small Ngurdoto Crater. Ahead, filling the eastern sky on a clear morning, stands Kilimanjaro, the highest mountain in Africa at about 5,895 m, its summit glaciers shining above the clouds. Neema has seen it every day of her life and still asks Joseph to slow down. They land at Moshi, the town at its foot, surrounded by coffee farms on the lower slopes.\n\n*Navigation:* fly east from Arusha past the eastern foot of Meru, over the Momella lakes, at 7,500 ft — do not attempt to fly near the summit of either mountain. Kilimanjaro remains well to the north. Descend to Moshi's paved runway, about 1,300 m long, at about 2,800 ft, just south of the town. Clouds often cover the mountains from late morning.",
+        "uk": "**Трансекта 6 — Дві гори.** Короткий етап із найбільшими краєвидами подорожі. Гора Меру, близько 4560 м, круто здіймається на північ від Аруші, а на її східних схилах національний парк Аруша ховає озера Момелла, ліс, повний мавп-колобусів, і маленький кратер Нгурдото. Попереду в ясний ранок заповнює все східне небо Кіліманджаро — найвища гора Африки, близько 5895 м, із льодовиками на вершині, що сяють над хмарами. Неема бачила її кожен день свого життя — і все одно просить Джозефа летіти повільніше. Посадка в Моші, місті біля її підніжжя, серед кавових плантацій на нижніх схилах.\n\n*Навігація:* летіть на схід від Аруші повз східне підніжжя Меру, над озерами Момелла, на 7500 футах — не намагайтеся наближатися до вершин жодної з гір. Кіліманджаро лишається далеко на півночі. Знижуйтеся до смуги Моші з твердим покриттям, близько 1300 м, на висоті близько 2800 футів, одразу на південь від міста. З пізнього ранку гори часто затягує хмарами."
+      }
+    },
+    {
+      "from": "HTMS",
+      "to": "HTTG",
+      "via": [
+        {
+          "name": { "en": "Mkomazi National Park", "uk": "Національний парк Мкомазі" },
+          "lat": -4.2994,
+          "lon": 38.3894,
+          "q": "Q2671889"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 7 — Down to the sea.** The survey season on the plains is over, and the second half of Neema's project begins at the coast. The long leg south-east follows the Pare and Usambara mountains, an old range of forested blocks rich in plants found nowhere else, with the dry plains of Mkomazi National Park spread at their feet; rhinos and African wild dogs have been reintroduced here. Gradually the air grows heavy and warm, sisal plantations appear in neat rows, and the Indian Ocean opens ahead. Tanga is an old port town with wide colonial streets and a harbour sheltered by islands.\n\n*Navigation:* fly south-east from Moshi with the Pare Mountains on your left, then over Mkomazi, cruising 6,500 ft — the mountains rise above 6,500 ft beside the track, so keep them clear. Past the Usambaras descend over the coastal plain to Tanga. This is a long leg; check fuel. Tanga's runway is unpaved, about 1,400 m, near sea level.",
+        "uk": "**Трансекта 7 — Униз до моря.** Сезон обліку на рівнинах закінчився, і друга половина Неєминого проєкту починається на узбережжі. Довгий етап на південний схід тягнеться вздовж гір Паре й Усамбара — давнього пасма лісистих брил, багатого на рослини, що ніде більше не ростуть, — а біля їхнього підніжжя розстеляються сухі рівнини національного парку Мкомазі; сюди повернули носорогів і гієнових собак. Поступово повітря стає важким і теплим, рівними рядами з'являються плантації сизалю, а попереду відкривається Індійський океан. Танга — старе портове місто з широкими колоніальними вулицями й гаванню, прикритою островами.\n\n*Навігація:* летіть на південний схід від Моші, тримаючи гори Паре ліворуч, далі над Мкомазі, крейсерська висота 6500 футів — гори поруч із маршрутом здіймаються понад 6500 футів, тож тримайтеся від них подалі. За Усамбарою знижуйтеся над прибережною рівниною до Танги. Етап довгий — перевірте пальне. Смуга Танги ґрунтова, близько 1400 м, майже на рівні моря."
+      }
+    },
+    {
+      "from": "HTTG",
+      "to": "HTPE",
+      "via": [
+        {
+          "name": { "en": "Pemba Island", "uk": "Острів Пемба" },
+          "lat": -5.2167,
+          "lon": 39.7333,
+          "q": "Q208664"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 8 — The green island.** Across the Pemba Channel lies Pemba, the northern of the two main Zanzibar islands, hilly and green, covered with clove trees, coconut palms and mangroves. For a long time the Zanzibar islands were among the world's leading producers of cloves, and the sweet scent can be smelled on harvest days. Neema's task here is the coral reefs off the west coast, which she will survey by boat. From the air the water changes from deep blue to turquoise as the reefs rise beneath it. Joseph flies the length of the island before turning to land.\n\n*Navigation:* cross the Pemba Channel east from Tanga, about 30 NM of open water — cruise 4,500 ft so that you can glide a good distance, and carry life jackets. Reach the island's west coast and fly south along it at 2,000 ft. Pemba's paved runway lies near Chake Chake in the centre of the island; expect sea breezes and showers.",
+        "uk": "**Трансекта 8 — Зелений острів.** За протокою Пемба лежить Пемба — північний із двох головних островів Занзібару, горбистий і зелений, укритий гвоздиковими деревами, кокосовими пальмами й манграми. Довгий час острови Занзібару були серед провідних світових виробників гвоздики, і в дні збору врожаю відчувається солодкий запах. Завдання Нееми тут — коралові рифи біля західного берега, які вона обстежуватиме з човна. З повітря вода змінюється з темно-синьої на бірюзову там, де під нею здіймаються рифи. Джозеф пролітає весь острів уздовж, перш ніж повернути на посадку.\n\n*Навігація:* перетніть протоку Пемба на схід від Танги — близько 30 миль відкритої води; крейсерська висота 4500 футів, щоб мати змогу спланувати якомога далі, і візьміть рятувальні жилети. Вийдіть до західного берега острова й летіть уздовж нього на південь на 2000 футах. Смуга Пемби з твердим покриттям — біля Чаке-Чаке в центрі острова; чекайте морського бризу й злив."
+      }
+    },
+    {
+      "from": "HTPE",
+      "to": "XHT0006",
+      "via": [
+        {
+          "name": { "en": "Unguja (Zanzibar Island)", "uk": "Унгуджа (острів Занзібар)" },
+          "lat": -5.85,
+          "lon": 39.3
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 9 — The spice island.** South-west of Pemba lies Unguja, the main island of Zanzibar. Its northern tip at Nungwi is a place of white beaches, dhow builders and a lighthouse, where boats are still built by hand from timber on the sand, as they have been for centuries. Neema has an evening off: she and Joseph watch the dhows sail home with their triangular lateen sails against the sunset. Tomorrow the survey continues with the forests in the south of the island.\n\n*Navigation:* fly south-west from Pemba across the Pemba Channel, about 25 NM of open water, at 4,500 ft. Make landfall at the northern tip of Unguja and descend along the coast. The Nungwi airstrip lies near the northern tip; watch for birds and for gusty sea breezes in the afternoon.",
+        "uk": "**Трансекта 9 — Острів прянощів.** На південний захід від Пемби лежить Унгуджа — головний острів Занзібару. Його північний край біля Нунгві — місце білих пляжів, будівничих доу й маяка, де човни досі будують вручну з колод просто на піску, як і століття тому. У Нееми вільний вечір: вони з Джозефом дивляться, як доу повертаються додому під трикутними латинськими вітрилами на тлі заходу сонця. Завтра облік продовжиться в лісах на півдні острова.\n\n*Навігація:* летіть на південний захід від Пемби через протоку — близько 25 миль відкритої води — на 4500 футах. Вийдіть до північного краю Унгуджі й знижуйтеся вздовж берега. Смуга Нунгві — біля північного краю острова; стежте за птахами й поривчастим пообіднім бризом."
+      }
+    },
+    {
+      "from": "XHT0006",
+      "to": "HTDA",
+      "via": [
+        {
+          "name": { "en": "Stone Town, Zanzibar", "uk": "Кам'яне місто, Занзібар" },
+          "lat": -6.1626,
+          "lon": 39.191
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 10 — Coral stone.** Joseph flies down the west coast of Unguja to Stone Town, the old heart of Zanzibar City, whose houses of coral stone, carved wooden doors and narrow lanes have been a UNESCO World Heritage Site since 2000. For centuries this was one of the great trading ports of the Indian Ocean, where the monsoon winds brought ships from Arabia, Persia and India. From above, the old town is a tight maze of rooftops beside the harbour. Then they cross the Zanzibar Channel to the mainland and land at Dar es Salaam, Tanzania's largest city, to collect equipment for the last part of the survey.\n\n*Navigation:* follow the west coast of Unguja south at 2,000 ft, staying clear of Zanzibar International's airspace unless cleared. Pass Stone Town on the seaward side, then cross the channel south-west, about 25 NM of open water, at 4,500 ft. Dar es Salaam is a busy international airport; contact approach early.",
+        "uk": "**Трансекта 10 — Кораловий камінь.** Джозеф летить уздовж західного берега Унгуджі до Кам'яного міста — старого серця міста Занзібар, чиї будинки з коралового каменю, різьблені дерев'яні двері й вузькі провулки від 2000 року внесені до Списку світової спадщини ЮНЕСКО. Століттями це був один із великих торговельних портів Індійського океану, куди мусонні вітри приносили кораблі з Аравії, Персії та Індії. Згори старе місто — тісний лабіринт дахів біля гавані. Далі вони перетинають Занзібарську протоку до материка й сідають у Дар-ес-Саламі, найбільшому місті Танзанії, щоб забрати спорядження для останньої частини обліку.\n\n*Навігація:* тримайтеся західного берега Унгуджі на південь на 2000 футах, поза повітряним простором аеропорту Занзібару, якщо немає дозволу. Минайте Кам'яне місто з боку моря, тоді перетніть протоку на південний захід — близько 25 миль відкритої води — на 4500 футах. Дар-ес-Салам — жвавий міжнародний аеропорт; виходьте на зв'язок із підходом заздалегідь."
+      }
+    },
+    {
+      "from": "HTDA",
+      "to": "HTMA",
+      "via": [
+        {
+          "name": { "en": "Rufiji Delta", "uk": "Дельта Руфіджі" },
+          "lat": -7.85,
+          "lon": 39.3
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 11 — The delta and the island of whale sharks.** South of Dar es Salaam the Rufiji, Tanzania's largest river, spreads into a vast delta of channels and mangrove forest, among the largest mangrove areas in East Africa. Neema counts the river mouths and photographs the patterns of sand and water. Then Joseph turns out to sea to Mafia Island, whose waters form a marine park with coral reefs, sea turtles and, between autumn and early spring, whale sharks that come to feed near the shore. Neema's dive gear is packed in the back; she hopes to see one.\n\n*Navigation:* depart Dar es Salaam to the south along the coast at 2,500 ft, over the low coastal plain and the mangroves of the Rufiji delta. From the southern edge of the delta cross about 15 NM of open water east to Mafia at 3,500 ft. Mafia's paved runway lies near Kilindoni on the west coast of the island.",
+        "uk": "**Трансекта 11 — Дельта й острів китових акул.** На південь від Дар-ес-Салама Руфіджі, найбільша ріка Танзанії, розтікається величезною дельтою проток і мангрового лісу — одним із найбільших мангрових масивів Східної Африки. Неема рахує гирла й фотографує візерунки піску та води. Тоді Джозеф повертає в море до острова Мафія, чиї води утворюють морський парк із кораловими рифами, морськими черепахами, а з осені до ранньої весни — китовими акулами, що припливають годуватися біля берега. Спорядження для занурень Нееми спаковане позаду; вона сподівається побачити хоч одну.\n\n*Навігація:* вилітайте з Дар-ес-Салама на південь уздовж берега на 2500 футах, над низькою прибережною рівниною й манграми дельти Руфіджі. Від південного краю дельти перетніть на схід близько 15 миль відкритої води до Мафії на 3500 футах. Смуга Мафії з твердим покриттям — біля Кіліндоні на західному березі острова."
+      }
+    },
+    {
+      "from": "HTMA",
+      "to": "HTKI",
+      "via": [
+        {
+          "name": { "en": "Kilwa Kisiwani", "uk": "Кілва-Кісівані" },
+          "lat": -8.9817,
+          "lon": 39.5172
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 12 — The ruins of Kilwa.** The last leg leads to a city that was once among the richest on the coast of East Africa. From the medieval period Kilwa Kisiwani, on a small island, controlled much of the gold trade coming from the south, and the Moroccan traveller Ibn Battuta visited it in the fourteenth century and praised it as one of the most beautiful cities he had seen. Its Great Mosque and the palace of Husuni Kubwa still stand in ruins of coral stone among baobabs, a UNESCO World Heritage Site. Neema closes her notebook on the last page: from the lake to the sea, every number counted. Joseph lands at Kilwa Masoko, across the water.\n\n*Navigation:* fly south-south-west from Mafia across about 20 NM of water to the mainland coast, then follow it south at 2,000 ft. Orbit the ruins on the island at 1,500 ft, then land at Kilwa Masoko on the mainland just north-west of it. The runway is unpaved, about 1,800 m.",
+        "uk": "**Трансекта 12 — Руїни Кілви.** Останній етап веде до міста, що колись було серед найбагатших на узбережжі Східної Африки. Від середньовіччя Кілва-Кісівані на маленькому острові контролювала значну частину торгівлі золотом, яке надходило з півдня, а марокканський мандрівник Ібн Баттута відвідав її в XIV столітті й похвалив як одне з найгарніших міст, які він бачив. Її Велика мечеть і палац Хусуні-Кубва досі стоять руїнами з коралового каменю серед баобабів — це пам'ятка світової спадщини ЮНЕСКО. Неема закриває записник на останній сторінці: від озера до моря — кожне число пораховане. Джозеф сідає в Кілва-Масоко на тому боці протоки.\n\n*Навігація:* летіть на південь-південний захід від Мафії через близько 20 миль води до узбережжя материка, далі вздовж нього на південь на 2000 футах. Облетіть руїни на острові на 1500 футах, тоді сідайте в Кілва-Масоко на материку, трохи на північний захід від них. Смуга ґрунтова, близько 1800 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Michael_Grzimek",
+    "https://en.wikipedia.org/wiki/Serengeti_Shall_Not_Die",
+    "https://www.wikidata.org/wiki/Q3002224",
+    "https://www.wikidata.org/wiki/Q217043",
+    "https://www.wikidata.org/wiki/Q1741475",
+    "https://www.wikidata.org/wiki/Q844417"
+  ]
+}

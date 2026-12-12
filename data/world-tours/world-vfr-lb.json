@@ -1,0 +1,133 @@
+{
+  "id": "world-vfr-lb",
+  "countries": ["LB"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Lebanon: The Cedar Seed Run",
+    "uk": "Ліван: Кедровий рейс"
+  },
+  "summary": {
+    "en": "A volunteer pilot spends a weekend flying cedar seedlings from a coastal nursery to replanting sites in the mountains of Lebanon. Five short, steep legs from Beirut to the Akkar plain, over the Qadisha valley to Baalbek, down the Bekaa to the Chouf cedars and back along the Phoenician coast.",
+    "uk": "Пілот-волонтер проводить вихідні, перевозячи саджанці кедра з прибережного розсадника до місць лісовідновлення в горах Лівану. П'ять коротких і крутих етапів — від Бейрута до рівнини Аккар, над долиною Кадіша до Баальбека, долиною Бекаа до шуфських кедрів і назад уздовж фінікійського узбережжя."
+  },
+  "story": {
+    "en": "The cedar on Lebanon's flag is not just a symbol. *Cedrus libani* once covered much of Mount Lebanon; the Phoenicians built their ships from it, and the kings of Egypt and Mesopotamia sent for its timber. Over thousands of years the forests shrank to scattered groves on the high ridges, and today villages, schools and nature reserves all over the mountains plant young cedars to bring them back.\n\nKarim teaches mathematics in Beirut and flies on weekends. A friend who runs a small tree nursery near the coast has asked him a favour: hundreds of seedlings in paper pots are ready for the autumn planting, but the mountain roads are slow and the planting crews are waiting on four different slopes. A high-wing four-seater with the back seats out can carry a lot of little trees.\n\nSo Karim plans a loop, the way he would plan a lesson: short steps, each one building on the last. North along the coast to the Akkar plain, where a school group waits. Over the Qadisha valley, the holy valley of the hermits, past the Cedars of God and the highest summit in the country, down into the Bekaa to the great temples of Baalbek. South along the valley past the Umayyad city of Anjar and the Qaraoun reservoir to the Chouf, home of the largest cedar forests left. North again over snowy Sannine to the gorge of Baatara and the Tannourine cedars, and home along the coast past Byblos, one of the oldest towns on Earth.\n\nLebanon is small, but it stands on its edge: the mountains rise more than 3,000 m within forty kilometres of the sea. Every leg is short and every leg climbs. Fly carefully, watch the cloud on the ridges, and deliver every tree.",
+    "uk": "Кедр на прапорі Лівану — не лише символ. Колись *Cedrus libani* вкривав більшу частину гори Ліван; фінікійці будували з нього кораблі, а царі Єгипту й Месопотамії посилали сюди по деревину. За тисячоліття ліси зменшилися до розкиданих гаїв на високих гребенях, і нині села, школи й заповідники по всіх горах саджають молоді кедри, щоб повернути їх.\n\nКарім викладає математику в Бейруті й літає на вихідних. Друг, що тримає невеликий розсадник біля узбережжя, попросив його про послугу: сотні саджанців у паперових горщиках готові до осінньої посадки, але гірські дороги повільні, а бригади садівників чекають на чотирьох різних схилах. Чотиримісний високоплан зі знятими задніми сидіннями вміщає чимало маленьких дерев.\n\nТож Карім планує коло так, як планував би урок: короткими кроками, де кожен спирається на попередній. На північ уздовж узбережжя до рівнини Аккар, де чекає шкільна група. Над долиною Кадіша — святою долиною відлюдників — повз Кедри Господні й найвищу вершину країни, униз у Бекаа, до величних храмів Баальбека. На південь долиною повз омеядське місто Анджар і водосховище Караун до Шуфу, де ростуть найбільші з уцілілих кедрових лісів. Знову на північ через засніжений Саннін до ущелини Баатара й таннурінських кедрів — і додому вздовж узбережжя повз Бібл, одне з найдавніших міст на Землі.\n\nЛіван маленький, але стоїть сторч: гори здіймаються понад 3000 метрів за сорок кілометрів від моря. Кожен етап короткий, і на кожному доводиться набирати висоту. Летіть обережно, стежте за хмарами на гребенях і доставте кожне деревце."
+  },
+  "legs": [
+    {
+      "from": "OLBA",
+      "to": "OLKA",
+      "via": [
+        {
+          "name": { "en": "Balamand Monastery", "uk": "Баламандський монастир" },
+          "lat": 34.3683,
+          "lon": 35.7794,
+          "q": "Q1774990"
+        },
+        {
+          "name": { "en": "Citadel of Tripoli", "uk": "Цитадель Триполі" },
+          "lat": 34.4336,
+          "lon": 35.8441
+        }
+      ],
+      "briefing": {
+        "en": "**Crate 1 — The schoolchildren of Akkar.** Karim loads the first crates at dawn, while the airliners are still lining up for the morning departures from Beirut, and squeezes out between them to the north. The first delivery goes to a school group in the Akkar plain, in the far north of the country, who will plant their cedars on a hillside above their village. The coast below is a chain of towns, harbours and terraced hills. Beyond Batroun the old monastery of Balamand stands on a ridge above the sea; it was founded by Western monks in the 12th century, in the time of the Crusades, and is now an Orthodox monastery and university. Then comes Tripoli, Lebanon's second city, with its great citadel on the hill above the old souks, begun by the Crusader count Raymond of Saint-Gilles in the early 12th century.\n\n*Navigation:* depart Beirut to the north as instructed and follow the coast past Jounieh and Batroun at 2,500 ft. Find Balamand on its ridge, then the citadel above Tripoli, and continue north-east over the plain to Qlayaat. Stay well south and west of the Syrian border. The runway is long and the plain flat, but watch for gusty winds from the mountains.",
+        "uk": "**Ящик 1 — Школярі Аккару.** Перші ящики Карім вантажить на світанку, поки лайнери ще шикуються до ранкових вильотів із Бейрута, і прослизає між ними на північ. Перша доставка — шкільній групі на рівнині Аккар, на крайній півночі країни: діти посадять свої кедри на схилі над селом. Унизу узбережжя — ланцюжок містечок, гаваней і терасованих пагорбів. За Батруном на гребені над морем стоїть давній монастир Баламанд; його заснували західні ченці в XII столітті, за часів хрестових походів, а тепер це православний монастир і університет. Далі Триполі, друге місто Лівану, з могутньою цитаделлю на пагорбі над старими базарами — її почав будувати граф-хрестоносець Раймунд Сен-Жільський на початку XII століття.\n\n*Навігація:* вилітайте з Бейрута на північ за вказівками диспетчера й ідіть уздовж узбережжя повз Джуніє та Батрун на 2500 футах. Знайдіть Баламанд на гребені, потім цитадель над Триполі й летіть далі на північний схід над рівниною до Клеяата. Тримайтеся далеко на південь і захід від сирійського кордону. Смуга довга, рівнина пласка, але стережіться поривчастого вітру з гір."
+      }
+    },
+    {
+      "from": "OLKA",
+      "to": "OLRA",
+      "via": [
+        {
+          "name": {
+            "en": "Qozhaya Monastery, Qadisha Valley",
+            "uk": "Монастир Кожайя, долина Кадіша"
+          },
+          "lat": 34.2831,
+          "lon": 35.9472,
+          "q": "Q542263"
+        },
+        {
+          "name": { "en": "Temple of Bacchus, Baalbek", "uk": "Храм Вакха, Баальбек" },
+          "lat": 34.0061,
+          "lon": 36.2039,
+          "q": "Q1991217"
+        }
+      ],
+      "briefing": {
+        "en": "**Crate 2 — The holy valley.** This crate does not leave the plane: it is the delivery for the Bekaa, and the way there leads over the roof of Lebanon. South of the Akkar plain the Qadisha valley cuts deep into Mount Lebanon, a gorge of cliffs, caves and hermitages where monks have lived since the early Middle Ages. Halfway down its wall clings the monastery of Qozhaya, where one of the first printing presses in the Middle East worked in the early 17th century. At the head of the valley grows the Forest of the Cedars of God, a grove of ancient trees that shares a place on the UNESCO World Heritage List with the valley itself. Above it rises Qurnat as Sawda', at more than 3,000 m the highest summit in Lebanon. On the far side the Bekaa opens wide and golden, and in the middle of it stand the columns of Baalbek, where the Romans built some of the largest temples of their empire.\n\n*Navigation:* climb in circles over the plain to 10,500 ft before heading for the mountains. Fly south to the Qadisha valley and Qozhaya, then cross the ridge south of the summit and descend into the Bekaa to Baalbek. Rayak lies about 13 NM south-west of Baalbek on the valley floor, at about 3,000 ft.",
+        "uk": "**Ящик 2 — Свята долина.** Цей ящик із літака не вивантажують: він для Бекаа, а дорога туди веде через дах Лівану. На південь від рівнини Аккар глибоко в гору Ліван врізається долина Кадіша — ущелина скель, печер і скитів, де ченці живуть із раннього Середньовіччя. Посеред її стіни чіпляється монастир Кожайя, де на початку XVII століття працювала одна з перших друкарень на Близькому Сході. У верхів'ї долини росте ліс Кедрів Господніх — гай прадавніх дерев, що разом із самою долиною внесений до Списку світової спадщини ЮНЕСКО. Над ним здіймається Курнат-ас-Сауда — понад 3000 метрів, найвища вершина Лівану. По той бік широко й золотаво розкривається Бекаа, а посеред неї стоять колони Баальбека, де римляни звели одні з найбільших храмів своєї імперії.\n\n*Навігація:* наберіть над рівниною 10 500 футів колами, перш ніж брати курс на гори. Летіть на південь до долини Кадіша й Кожайї, потім перетніть гребінь на південь від вершини й знижуйтеся в Бекаа до Баальбека. Раяк — приблизно за 13 миль на південний захід від Баальбека, на дні долини, на висоті близько 3000 футів."
+      }
+    },
+    {
+      "from": "OLRA",
+      "to": "XOL0003",
+      "via": [
+        { "name": { "en": "Anjar", "uk": "Анджар" }, "lat": 33.7275, "lon": 35.93 },
+        {
+          "name": { "en": "Lake Qaraoun", "uk": "Озеро Караун" },
+          "lat": 33.545,
+          "lon": 35.7,
+          "q": "Q2306372"
+        }
+      ],
+      "briefing": {
+        "en": "**Crate 3 — The forest of the Chouf.** The farmers of the Bekaa unload the second crate at Rayak and hand Karim a bag of apples for the road. Then south along the valley, the breadbasket of Lebanon, its fields striped green and brown between two mountain walls. At the foot of the eastern range lie the ruins of Anjar, a planned city built in the early 8th century by the Umayyad caliphs, with straight streets and arcades still standing; it is on the UNESCO World Heritage List. Further south the Litani river is dammed into the long blue reservoir of Qaraoun. Then Karim turns west and climbs over the ridge into the Chouf, where the largest cedar forests left in Lebanon grow on the slopes of the Barouk, protected in a biosphere reserve. The planting crew is already waiting at the little airstrip of Baadaran.\n\n*Navigation:* fly south along the Bekaa to Anjar at the foot of the eastern mountains, then south-west to the Qaraoun reservoir. From the lake climb to 7,500 ft and cross the Barouk ridge westwards. Baadaran is a short runway (about 720 m) on a mountain slope at about 3,400 ft; fly a careful approach, expect turbulence over the ridge, and do not attempt it with cloud on the hills.",
+        "uk": "**Ящик 3 — Ліс Шуфу.** Фермери Бекаа розвантажують другий ящик у Раяку й дають Карімові в дорогу торбу яблук. Далі на південь долиною — житницею Лівану, чиї поля смугами зеленіють і буріють між двома гірськими стінами. Біля підніжжя східного хребта лежать руїни Анджара — міста, збудованого за планом на початку VIII століття халіфами з династії Омеядів: прямі вулиці й аркади стоять досі; Анджар внесений до Списку світової спадщини ЮНЕСКО. Південніше річку Літані перегороджено довгим синім водосховищем Караун. Тоді Карім повертає на захід і перелітає хребет у Шуф, де на схилах Баруку ростуть найбільші з уцілілих кедрових лісів Лівану, захищені біосферним заповідником. На маленькому аеродромі Баадаран уже чекає бригада садівників.\n\n*Навігація:* летіть на південь долиною Бекаа до Анджара біля підніжжя східних гір, потім на південний захід до водосховища Караун. Від озера наберіть 7500 футів і перетніть хребет Барук на захід. Баадаран — коротка смуга (близько 720 м) на гірському схилі, на висоті близько 3400 футів; заходьте обережно, над хребтом чекайте турбулентності й не пробуйте сідати, коли на пагорбах лежать хмари."
+      }
+    },
+    {
+      "from": "XOL0003",
+      "to": "XOL0002",
+      "via": [
+        {
+          "name": { "en": "Mount Sannine", "uk": "Гора Саннін" },
+          "lat": 33.95,
+          "lon": 35.8667,
+          "q": "Q6923461"
+        },
+        {
+          "name": { "en": "Baatara Gorge Waterfall", "uk": "Водоспад ущелини Баатара" },
+          "lat": 34.1734,
+          "lon": 35.8704,
+          "q": "Q38593"
+        }
+      ],
+      "briefing": {
+        "en": "**Crate 4 — Three bridges.** The last crate goes north, to a village crew planting on the slopes near the cedar reserve of Tannourine. Karim takes the high road along the mountains. Sannine, a broad limestone massif, is often white with snow well into spring, and on a clear day you can see from its shoulder both the sea and the Bekaa. North of it the land is a jumble of karst: sinkholes, dry valleys and caves. The most famous of them is the Baatara gorge, where a mountain stream drops into a deep sinkhole through three natural rock bridges, one below the other. From the air it is a dark hole in a green slope; you have to know where to look. Karim circles once, then finds the planting crew waving a white sheet on the hillside above. The day's last stop is down by the coast, on the long runway near Batroun.\n\n*Navigation:* climb out of Baadaran to the north and cross the Beirut–Damascus road east of the city at 8,500 ft. Pass west of Sannine's summit and continue north over the high plateau to the Baatara gorge, south of Tannourine. Then descend west down the valleys to the coast. Hamat lies on a coastal headland near Batroun; watch for sea breezes on the approach.",
+        "uk": "**Ящик 4 — Три мости.** Останній ящик їде на північ — сільській бригаді, що садить на схилах біля кедрового заповідника Таннурін. Карім обирає високу дорогу вздовж гір. Саннін — широкий вапняковий масив, часто білий від снігу аж до весни; ясного дня з його плеча видно і море, і Бекаа. На північ від нього земля — суцільний карст: карстові вирви, сухі долини й печери. Найвідоміша з них — ущелина Баатара, де гірський потік падає в глибоку вирву крізь три природні кам'яні мости, один під одним. З повітря це темна діра в зеленому схилі; треба знати, куди дивитися. Карім робить коло й помічає бригаду, що махає білим простирадлом на схилі вище. Остання за день зупинка — внизу, біля моря, на довгій смузі неподалік Батруна.\n\n*Навігація:* злітайте з Баадарана на північ і перетинайте дорогу Бейрут — Дамаск на схід від міста на висоті 8500 футів. Обійдіть вершину Санніна із заходу й летіть далі на північ над високим плато до ущелини Баатара, на південь від Таннуріна. Потім знижуйтеся на захід долинами до узбережжя. Хамат — на прибережному мисі біля Батруна; на заході чекайте морського бризу."
+      }
+    },
+    {
+      "from": "XOL0002",
+      "to": "OLBA",
+      "via": [
+        {
+          "name": { "en": "Byblos Castle", "uk": "Замок Бібла" },
+          "lat": 34.12,
+          "lon": 35.6464,
+          "q": "Q1619788"
+        },
+        {
+          "name": { "en": "Bkerke above Jounieh Bay", "uk": "Бкерке над затокою Джуніє" },
+          "lat": 33.9678,
+          "lon": 35.6339,
+          "q": "Q879905"
+        }
+      ],
+      "briefing": {
+        "en": "**The empty plane — Home along the oldest coast.** The back of the plane is empty at last, and it smells of pine needles and damp soil. Karim flies home slowly along the coast, the evening sun on the water. Byblos passes below: a small harbour, a Crusader castle of the 12th century, and around it the excavated layers of a town that has been lived in for some seven thousand years. Its name gave the Greeks their word for book, because Egyptian papyrus was traded through its port, and it is on the UNESCO World Heritage List. Then Jounieh Bay opens up, a perfect curve of shore under steep hills, with the seat of the Maronite patriarch at Bkerke on the slope above. Karim does a little sum in his head: four crates, eight hundred seedlings. If one in two grows into a tree, in a hundred years there will be a small forest.\n\n*Navigation:* fly south along the coast at 2,000 ft past Byblos and its castle by the harbour, then over Jounieh Bay with Bkerke on the hill above. Call Beirut early: this is the country's busy international airport, and light aircraft are usually routed along the coast and asked to report the coastal points.",
+        "uk": "**Порожній літак — Додому найдавнішим узбережжям.** Задня частина літака нарешті порожня й пахне хвоєю та вологою землею. Карім повільно летить додому вздовж узбережжя, вечірнє сонце лежить на воді. Унизу пропливає Бібл: маленька гавань, замок хрестоносців XII століття, а довкола — розкопані шари міста, в якому живуть уже близько семи тисяч років. Його назва дала грекам слово «книга», бо через його порт торгували єгипетським папірусом, і він внесений до Списку світової спадщини ЮНЕСКО. Потім відкривається затока Джуніє — бездоганна дуга берега під крутими пагорбами, а на схилі над нею Бкерке, осідок маронітського патріарха. Карім подумки рахує: чотири ящики, вісімсот саджанців. Якщо з кожних двох виросте бодай одне дерево, за сто років тут буде маленький ліс.\n\n*Навігація:* летіть на південь уздовж узбережжя на 2000 футах повз Бібл і його замок біля гавані, потім над затокою Джуніє з Бкерке на пагорбі. Виходьте на зв'язок із Бейрутом заздалегідь: це жвавий міжнародний аеропорт країни, і легкі літаки зазвичай ведуть уздовж узбережжя з доповідями над прибережними точками."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/850",
+    "https://whc.unesco.org/en/list/295",
+    "https://whc.unesco.org/en/list/293"
+  ]
+}

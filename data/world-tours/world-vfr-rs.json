@@ -1,0 +1,224 @@
+{
+  "id": "world-vfr-rs",
+  "countries": ["RS"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Serbia: The Long Way Home to Vršac",
+    "uk": "Сербія: Довга дорога додому, до Вршаца"
+  },
+  "summary": {
+    "en": "For her grandfather's eightieth birthday, a young pilot flies him home the long way: down the Danube through the Iron Gate, south to the monasteries of the Ibar valley and back north across the plains of Vojvodina. Ten legs, and an old crop-duster's story on every one of them.",
+    "uk": "На вісімдесятиріччя дідуся молода пілотеса везе його додому найдовшою дорогою: униз Дунаєм через Залізні ворота, на південь до монастирів долини Ібару й назад на північ рівнинами Воєводини. Десять етапів — і на кожному історія старого пілота сільськогосподарської авіації."
+  },
+  "story": {
+    "en": "Stevan Jovanović spent thirty summers flying low over the fields of Serbia, spraying wheat and sunflowers at dawn, landing on grass strips that existed only for a season, and learning the country the way only a crop-duster learns it: field by field, river by river, church tower by church tower. He has not flown in fifteen years. His eyes are no longer good enough, he says, but his memory is.\n\nHis granddaughter Mila earned her licence last spring at Lisičji Jarak, the grass field across the Danube from Belgrade. For his eightieth birthday she has hired a four-seater and made him a promise: she will fly him home to Vršac, the wine town where he was born, but not by the short route. They will go the long way, through every corner of the country he talks about at the dinner table, and he will tell her the stories as they fly.\n\nThe route follows his stories. Down the Danube past Smederevo and Golubac into the gorge of the Iron Gate, where the river cuts through the Carpathians. South past the fortified monastery of Manasija to Niš, the birthplace of Constantine the Great. West into the green valleys of the Ibar, to Žiča and Studenica, the monasteries of the Nemanjić kings. Across the mountain of Tara and down to the Roman ruins of Sirmium, then north over Fruška Gora to Subotica and across the Banat to Vršac, where the whole family will be waiting at the airfield.\n\nEach leg is one of Stevan's stories. Fly it, listen to him, and bring him home in time for the party.",
+    "uk": "Стеван Йованович тридцять літ літав низько над полями Сербії: на світанку обприскував пшеницю й соняшники, сідав на трав'яні смуги, що існували лише один сезон, і вивчав країну так, як її вивчає тільки пілот сільгоспавіації, — поле за полем, річка за річкою, дзвіниця за дзвіницею. Він не літав уже п'ятнадцять років. Очі вже не ті, каже він, а пам'ять — та сама.\n\nЙого онука Міла торік навесні отримала свідоцтво в Лисичому Яру — трав'яному аеродромі за Дунаєм навпроти Белграда. На його вісімдесятиріччя вона найняла чотиримісний літак і дала йому обіцянку: відвезе його додому до Вршаца, винного міста, де він народився, — але не коротким шляхом. Вони полетять найдовшою дорогою, через кожен куточок країни, про який він розповідає за обіднім столом, а він дорогою переказуватиме їй свої історії.\n\nМаршрут іде за його історіями. Униз Дунаєм повз Смедерево й Голубац в ущелину Залізних воріт, де річка прорізає Карпати. На південь повз укріплений монастир Манасія до Ніша, батьківщини Костянтина Великого. На захід у зелені долини Ібару, до Жичі й Студениці — монастирів королів Неманичів. Через гору Тару й униз до римських руїн Сірміума, тоді на північ над Фрушкою Горою до Суботиці й через Банат до Вршаца, де на аеродромі чекатиме вся родина.\n\nКожен етап — одна зі Стеванових історій. Пролетіть його, послухайте старого й доправте його додому вчасно до свята."
+  },
+  "legs": [
+    {
+      "from": "XLY000B",
+      "to": "XLY0002",
+      "via": [
+        {
+          "name": {
+            "en": "Pobednik monument, Belgrade Fortress",
+            "uk": "Пам'ятник Переможцю, Белградська фортеця"
+          },
+          "lat": 44.823,
+          "lon": 20.4477,
+          "q": "Q1287997"
+        },
+        {
+          "name": { "en": "Smederevo Fortress", "uk": "Смедеревська фортеця" },
+          "lat": 44.6686,
+          "lon": 20.9292,
+          "q": "Q2588696"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 1 — Where two rivers meet.** \"Every pilot who learned in Belgrade,\" Stevan says as they climb out, \"has turned over that point.\" Below them the Sava flows into the Danube under the walls of Belgrade Fortress, and on the edge of the ramparts stands the Pobednik, the bronze Victor raised in 1928, looking out over the confluence towards the plains of the north.\n\nThen they follow the Danube east. Smederevo Fortress, one of the largest lowland fortresses in Europe, was built on the riverbank in the late 1420s by Despot Đurađ Branković as the new capital of Serbia; its twenty-five towers still stand in a great triangle by the water. Stevan sprayed the orchards around it every spring for ten years.\n\n*Navigation:* Lisičji Jarak lies under Belgrade's controlled airspace: call for a VFR transit, pass the fortress at the confluence at the height you are given (at least 1,500 ft over the city), then follow the Danube south-east past Pančevo to Smederevo. Cruise 2,000 ft. Kostolac is a grass strip near the river and the power station; watch for the chimneys.",
+        "uk": "**Історія 1 — Там, де сходяться дві річки.** «Кожен пілот, що вчився в Белграді, — каже Стеван, поки вони набирають висоту, — розвертався над цим місцем». Під ними Сава впадає в Дунай під мурами Белградської фортеці, а на краю валів стоїть Переможець — бронзова постать, піднята 1928 року, що дивиться над злиттям рік на рівнини півночі.\n\nДалі вони йдуть Дунаєм на схід. Смедеревську фортецю, одну з найбільших рівнинних фортець Європи, наприкінці 1420-х збудував на березі деспот Георгій Бранкович як нову столицю Сербії; її двадцять п'ять веж досі стоять великим трикутником над водою. Стеван десять років поспіль щовесни обприскував сади довкола неї.\n\n*Навігація:* Лисичий Яр лежить під контрольованим простором Белграда: запросіть транзит ПВП, пройдіть повз фортецю на злитті рік на заданій висоті (над містом щонайменше 1500 футів), далі Дунаєм на південний схід повз Панчево до Смедерева. Крейсерська висота 2000 футів. Костолац — трав'яна смуга біля річки й електростанції; пильнуйте труби."
+      }
+    },
+    {
+      "from": "XLY0002",
+      "to": "LYBO",
+      "via": [
+        {
+          "name": { "en": "Golubac Fortress", "uk": "Фортеця Голубац" },
+          "lat": 44.6612,
+          "lon": 21.6785,
+          "q": "Q2625461"
+        },
+        {
+          "name": { "en": "Lepenski Vir", "uk": "Лепенський Вир" },
+          "lat": 44.5571,
+          "lon": 22.0236
+        }
+      ],
+      "briefing": {
+        "en": "**Story 2 — The gate of the river.** Stevan has been waiting for this one. At Golubac the Danube narrows suddenly, and a medieval fortress climbs the cliff in a staircase of towers, guarding the entrance to the Iron Gate gorge. Beyond it the river squeezes through the Carpathians between walls of rock, with Romania on the far bank.\n\nA few miles downstream lies Lepenski Vir, one of the oldest permanent settlements in Europe: fishermen lived here in trapezoid houses thousands of years before the first farmers arrived. When the Iron Gate dam was built in the 1960s and 70s and the water rose, the whole site was moved, stone by stone, to higher ground. From the gorge, Mila turns south over the hills to Bor, the copper town.\n\n*Navigation:* follow the Danube east past Veliko Gradište to Golubac and into the gorge, staying on the Serbian side of the river, which is the border. Cruise 2,500 ft above the water; the cliffs on either side rise to 1,500–2,500 ft. After Lepenski Vir turn south over the hills (4,000 ft) to Bor; the vast open-pit copper mine lies beside the town and the airfield.",
+        "uk": "**Історія 2 — Брама річки.** На цю історію Стеван чекав. Біля Голубаца Дунай раптом звужується, а середньовічна фортеця дереться на скелю сходами веж, стережучи вхід в ущелину Залізних воріт. За нею річка протискається крізь Карпати між кам'яними стінами, а на протилежному березі — Румунія.\n\nЗа кілька миль униз за течією лежить Лепенський Вир, одне з найдавніших постійних поселень Європи: рибалки жили тут у трапецієподібних хатах за тисячі років до появи перших хліборобів. Коли в 1960–70-х будували греблю Залізних воріт і вода піднялася, усю пам'ятку перенесли, камінь за каменем, вище на схил. З ущелини Міла повертає на південь над пагорбами до Бора, міста міді.\n\n*Навігація:* ідіть Дунаєм на схід повз Велико-Градіште до Голубаца й в ущелину, тримаючись сербського боку річки — це кордон. Крейсерська висота 2500 футів над водою; скелі обабіч сягають 1500–2500 футів. Після Лепенського Виру поверніть на південь над пагорбами (4000 футів) до Бора; величезний мідний кар'єр лежить поряд із містом і аеродромом."
+      }
+    },
+    {
+      "from": "LYBO",
+      "to": "XLY000K",
+      "via": [
+        {
+          "name": { "en": "Manasija Monastery", "uk": "Монастир Манасія" },
+          "lat": 44.1009,
+          "lon": 21.4696,
+          "q": "Q1264703"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 3 — The monastery with walls.** \"Most monasteries have a fence,\" says Stevan. \"Manasija has a fortress.\" Despot Stefan Lazarević built it in the early 15th century, when the Ottoman frontier was close, and surrounded the church with high walls and eleven towers. Behind them, the monks of the Resava school copied and corrected books with such care that their manuscripts became famous across the Balkans.\n\nMila flies west over the forested hills of the Kučaj mountains and finds the monastery in its valley, the towers bright against the green. Then she follows the Resava river down to the Morava plain and the little field at Ćuprija.\n\n*Navigation:* fly west from Bor over the Kučaj hills, which rise to about 4,000 ft — cruise 5,000 ft until clear of the high ground. Descend into the Resava valley to Manasija near Despotovac, then follow the river south-west to the Great Morava and Ćuprija. Ćuprija is a short grass strip close to the motorway and the river; check the wind.",
+        "uk": "**Історія 3 — Монастир із мурами.** «Більшість монастирів мають огорожу, — каже Стеван. — Манасія має фортецю». Деспот Стефан Лазаревич збудував її на початку XV століття, коли османський кордон був зовсім близько, й оточив церкву високими мурами з одинадцятьма вежами. За ними ченці Ресавської школи переписували й виправляли книжки так ретельно, що їхні рукописи прославилися на всіх Балканах.\n\nМіла летить на захід над лісистими пагорбами гір Кучай і знаходить монастир у його долині — вежі яскраво біліють серед зелені. Тоді вона йде річкою Ресавою вниз до моравської рівнини й маленького аеродрому в Чуприї.\n\n*Навігація:* летіть на захід від Бора над пагорбами Кучаю, що сягають близько 4000 футів, — крейсерська висота 5000 футів, доки не мине високогір'я. Знижуйтеся в долину Ресави до Манасії біля Деспотоваца, далі річкою на південний захід до Великої Морави й Чуприї. Чуприя — коротка трав'яна смуга біля автостради й річки; перевірте вітер."
+      }
+    },
+    {
+      "from": "XLY000K",
+      "to": "XLY000F",
+      "via": [
+        {
+          "name": { "en": "Niš Fortress", "uk": "Нішська фортеця" },
+          "lat": 43.3256,
+          "lon": 21.8955
+        }
+      ],
+      "briefing": {
+        "en": "**Story 4 — The emperor's city.** Down the Morava valley lies Niš, the Roman Naissus, where Constantine the Great was born around the year 272. \"An emperor from our valley,\" Stevan says, as proud as if he had known him personally. On the bank of the Nišava stands the fortress, its stone walls and gates built in the 18th century on much older foundations.\n\nBeyond Niš the valley opens towards Leskovac, a town known across the country for one thing above all: grilled meat. Every summer it holds a barbecue festival, and Stevan admits that half his memories of this region are about lunch.\n\n*Navigation:* follow the Great Morava and then the South Morava valley south-east, with the motorway as a guide. Niš has a busy airport: ask for a transit, pass the fortress on the Nišava at the height you are given (at least 1,500 ft over the city) and continue south along the valley to Leskovac. Cruise 3,000 ft; hills rise on both sides. Leskovac is a grass field on the plain north of the town.",
+        "uk": "**Історія 4 — Місто імператора.** Униз долиною Морави лежить Ніш — римський Наїсс, де близько 272 року народився Костянтин Великий. «Імператор із нашої долини», — каже Стеван так гордо, ніби знав його особисто. На березі Нішави стоїть фортеця: її кам'яні мури й брами збудовано у XVIII столітті на значно давніших підвалинах.\n\nЗа Нішем долина відкривається до Лесковаца — міста, відомого на всю країну передусім одним: м'ясом на грилі. Щоліта тут відбувається фестиваль гриля, і Стеван зізнається, що половина його спогадів про цей край — про обід.\n\n*Навігація:* ідіть долиною Великої, а тоді Південної Морави на південний схід, орієнтуючись на автостраду. У Ніші жвавий аеропорт: запросіть транзит, пройдіть повз фортецю на Нішаві на заданій висоті (над містом щонайменше 1500 футів) і продовжуйте долиною на південь до Лесковаца. Крейсерська висота 3000 футів; обабіч здіймаються пагорби. Лесковац — трав'яне поле на рівнині на північ від міста."
+      }
+    },
+    {
+      "from": "XLY000F",
+      "to": "XLY0005",
+      "via": [
+        {
+          "name": { "en": "Kruševac Fortress", "uk": "Крушевацька фортеця" },
+          "lat": 43.5844,
+          "lon": 21.3219,
+          "q": "Q2989057"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 5 — The prince's town.** Kruševac was the capital of Prince Lazar in the late 14th century. Of his fortress little more than the walls and a tower remain, but beside it stands Lazarica, the court church he built, with red brick and white stone laid in stripes and carved rosettes around the windows. Stevan's first job, at nineteen, was loading sacks at the airfield on the edge of this town.\n\nFrom Kruševac, Mila follows the West Morava upstream to Trstenik, through a valley of vineyards and orchards with the mountains of Kopaonik rising blue to the south-west.\n\n*Navigation:* fly north-west from Leskovac over the hills of Jastrebac, which rise to over 4,500 ft — pass to the east of the main ridge and cruise at 5,500 ft until clear. Descend to Kruševac and pass the fortress and Lazarica in the town centre at 1,500 ft or above. Then follow the West Morava west to Trstenik. Trstenik is a long grass strip in the valley.",
+        "uk": "**Історія 5 — Княже місто.** Крушевац був столицею князя Лазаря наприкінці XIV століття. Від його фортеці лишилися хіба мури та вежа, але поряд стоїть Лазариця — придворна церква, яку він збудував: червона цегла й білий камінь лягають смугами, а вікна оздоблені різьбленими розетками. Першою Стевановою роботою, у дев'ятнадцять, було вантажити мішки на аеродромі на околиці цього міста.\n\nВід Крушеваца Міла йде Західною Моравою вгору за течією до Трстеника — долиною виноградників і садів, а на південному заході синіють гори Копаоніка.\n\n*Навігація:* летіть на північний захід від Лесковаца над пагорбами Ястребаца, що сягають понад 4500 футів, — обійдіть головний хребет зі сходу й тримайте 5500 футів, доки не мине. Знижуйтеся до Крушеваца й пройдіть повз фортецю та Лазарицю в центрі міста не нижче 1500 футів. Далі Західною Моравою на захід до Трстеника. Трстеник — довга трав'яна смуга в долині."
+      }
+    },
+    {
+      "from": "XLY0005",
+      "to": "LYUZ",
+      "via": [
+        {
+          "name": { "en": "Žiča Monastery", "uk": "Монастир Жича" },
+          "lat": 43.6963,
+          "lon": 20.6457,
+          "q": "Q1283823"
+        },
+        {
+          "name": { "en": "Studenica Monastery", "uk": "Монастир Студениця" },
+          "lat": 43.4867,
+          "lon": 20.5316,
+          "q": "Q143042"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 6 — The red church and the white one.** This is the leg Stevan asked for most. Žiča, near Kraljevo, is painted a deep red; it was founded in the early 13th century by Stefan the First-Crowned and became the seat of the first archbishop of the Serbian Church, Saint Sava. Up the Ibar and into a side valley lies Studenica, built of white marble from 1190 by Stefan Nemanja, the founder of the dynasty, and now on the UNESCO World Heritage list. Its frescoes are among the finest of the Middle Ages.\n\nStevan is quiet over Studenica. Then Mila climbs west over the mountains to the plateau of Užice.\n\n*Navigation:* fly west up the West Morava to Kraljevo and pass Žiča just south of the town, staying clear of Kraljevo airport. Follow the Ibar south through its gorge, then turn west up the Studenica valley to the monastery; the mountains around rise to 5,000–6,000 ft, so stay in the valley in good weather only. From Studenica climb to 7,000 ft and head north-west to Užice-Ponikve, a long runway on a plateau at about 3,000 ft.",
+        "uk": "**Історія 6 — Червона церква й біла.** Цей етап Стеван просив найбільше. Жича біля Кралєва пофарбована в густий червоний колір; її заснував на початку XIII століття Стефан Первовінчаний, і вона стала осідком першого архієпископа Сербської церкви — святого Сави. Угору Ібаром, у бічній долині, лежить Студениця, яку від 1190 року будував із білого мармуру Стефан Неманя, засновник династії; нині вона в списку Світової спадщини ЮНЕСКО. Її фрески — серед найкращих у середньовіччі.\n\nНад Студеницею Стеван мовчить. Тоді Міла набирає висоту на захід над горами до плато Ужиця.\n\n*Навігація:* летіть на захід Західною Моравою до Кралєва й пройдіть Жичу одразу на південь від міста, оминаючи аеропорт Кралєва. Ідіть Ібаром на південь його ущелиною, тоді поверніть на захід долиною Студениці до монастиря; гори довкола сягають 5000–6000 футів, тож лізьте в долину лише за доброї погоди. Від Студениці наберіть 7000 футів і беріть на північний захід до Ужиця-Поніквє — довгої смуги на плато на висоті близько 3000 футів."
+      }
+    },
+    {
+      "from": "LYUZ",
+      "to": "XLY0009",
+      "via": [
+        {
+          "name": { "en": "Tara", "uk": "Тара" },
+          "lat": 43.8483,
+          "lon": 19.4594,
+          "q": "Q12759913"
+        },
+        {
+          "name": { "en": "Cer", "uk": "Цер" },
+          "lat": 44.6031,
+          "lon": 19.4942,
+          "q": "Q859564"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 7 — The mountain and the river.** Tara is the green heart of western Serbia, a national park of spruce and fir forest on a high plateau above the canyon of the Drina. Stevan once spent a whole summer here dusting forests against pests, sleeping in a hut and landing on a meadow. \"The bears saw more of me than your grandmother did,\" he says.\n\nNorth of the mountains the land falls to the plains. On the low ridge of Cer, in August 1914, the Serbian army won the first Allied victory of the First World War. Beyond it lies the Sava and Sremska Mitrovica, the Roman Sirmium, which in the late 3rd century was one of the capitals of the Roman Empire.\n\n*Navigation:* fly west from Užice to the Tara plateau and pass beside its peaks (up to about 5,000 ft) at 7,000 ft; the Drina below is the border, so stay east of the river. Then turn north along the Drina valley, descend over the hills to Cer and continue north-east across the Mačva plain to the Sava. Sremska Mitrovica is a grass field north of the river.",
+        "uk": "**Історія 7 — Гора й річка.** Тара — зелене серце західної Сербії, національний парк ялинових і ялицевих лісів на високому плато над каньйоном Дрини. Колись Стеван провів тут ціле літо, обробляючи ліси від шкідників: спав у хатині й сідав на луці. «Ведмеді бачили мене частіше, ніж твоя бабуся», — каже він.\n\nНа північ від гір земля спадає до рівнин. На невисокому хребті Цер у серпні 1914 року сербська армія здобула першу перемогу Антанти в Першій світовій війні. За ним лежить Сава й Сремська Митровиця — римський Сірміум, що наприкінці III століття був однією зі столиць Римської імперії.\n\n*Навігація:* летіть на захід від Ужиця до плато Тари й пройдіть збоку її вершин (до 5000 футів) на висоті 7000 футів; Дрина внизу — кордон, тож тримайтеся на схід від річки. Далі поверніть на північ долиною Дрини, знижуйтеся над пагорбами до Цера й продовжуйте на північний схід рівниною Мачви до Сави. Сремська Митровиця — трав'яне поле на північ від річки."
+      }
+    },
+    {
+      "from": "XLY0009",
+      "to": "XLY000A",
+      "via": [
+        {
+          "name": { "en": "Petrovaradin Fortress", "uk": "Петроварадинська фортеця" },
+          "lat": 45.2522,
+          "lon": 19.8622
+        },
+        {
+          "name": { "en": "Subotica Cathedral", "uk": "Собор Суботиці" },
+          "lat": 46.0984,
+          "lon": 19.6588,
+          "q": "Q3271657"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 8 — The clock that tells the wrong time.** North of Sremska Mitrovica rises Fruška Gora, a long wooded ridge in the middle of the plain, with more than a dozen Orthodox monasteries hidden in its valleys. On its far side, above the Danube at Novi Sad, stands the Petrovaradin Fortress, built by the Habsburgs in the 18th century. Its clock tower has reversed hands: the long one shows the hours, so that boatmen on the river could read it from afar. \"I set my watch by it from the air,\" Stevan claims. Mila does not believe him.\n\nThen comes the flattest land in Serbia, the Bačka, and at its northern edge Subotica, a city of Art Nouveau palaces built at the start of the 20th century.\n\n*Navigation:* fly north-east over Fruška Gora (about 1,800 ft) to the Danube and Petrovaradin; Novi Sad lies just across the river — keep at least 1,500 ft over the city. Then head north across the Bačka plain, following the railway and the motorway to Subotica. Cruise 2,500 ft. Subotica is a grass field near the town; the lake of Palić lies just to the east.",
+        "uk": "**Історія 8 — Годинник, що показує не той час.** На північ від Сремської Митровиці здіймається Фрушка Гора — довгий лісистий хребет посеред рівнини, у долинах якого сховалося понад десяток православних монастирів. На його протилежному боці, над Дунаєм біля Нового Сада, стоїть Петроварадинська фортеця, збудована Габсбургами у XVIII столітті. Стрілки годинника на її вежі переставлені: довга показує години, щоб човнярі на річці могли прочитати час здалеку. «Я звіряв за ним годинник із повітря», — запевняє Стеван. Міла йому не вірить.\n\nДалі — найпласкіша земля Сербії, Бачка, а на її північному краю — Суботиця, місто палаців у стилі модерн, збудованих на початку XX століття.\n\n*Навігація:* летіть на північний схід над Фрушкою Горою (близько 1800 футів) до Дунаю й Петроварадина; Новий Сад — одразу за річкою, тож над містом тримайтеся щонайменше 1500 футів. Тоді на північ над рівниною Бачки, орієнтуючись на залізницю й автостраду, до Суботиці. Крейсерська висота 2500 футів. Суботиця — трав'яне поле біля міста; на схід лежить озеро Паліч."
+      }
+    },
+    {
+      "from": "XLY000A",
+      "to": "LYZR",
+      "via": [
+        {
+          "name": { "en": "Palić Lake", "uk": "Озеро Паліч" },
+          "lat": 46.07,
+          "lon": 19.7475,
+          "q": "Q7127675"
+        },
+        {
+          "name": { "en": "Carska Bara", "uk": "Царска Бара" },
+          "lat": 45.263,
+          "lon": 20.399,
+          "q": "Q2940431"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 9 — The sea of wheat.** This is Stevan's country at last: the plains of the Bačka and the Banat, where he flew most of his thirty seasons. From the air the fields are a chessboard of gold and green, crossed by canals and lines of poplars, and the villages are long single streets with a church tower in the middle. Over Palić, the resort lake beside Subotica with its villas and water tower, he starts naming the villages below one by one, and he is never wrong.\n\nThe route crosses the Tisa and runs south to Carska Bara, a nature reserve of marshes, reedbeds and oxbow lakes where herons and cormorants nest by the hundred. Just beyond lies Zrenjanin, the largest town of the Banat.\n\n*Navigation:* pass over Palić lake east of Subotica, then fly south-east across the plain to the Tisa and follow it south towards Zrenjanin. Stay above 1,500 ft over Carska Bara to avoid disturbing the birds. Cruise 2,000 ft. Zrenjanin-Ečka is a grass field just south of the reserve; agricultural aircraft may be working nearby.",
+        "uk": "**Історія 9 — Пшеничне море.** Нарешті це Стеванова земля: рівнини Бачки й Банату, де він пролітав більшість своїх тридцяти сезонів. З повітря поля — шахівниця золота й зелені, розкреслена каналами й рядами тополь, а села — довгі вулиці з дзвіницею посередині. Над Палічем, курортним озером біля Суботиці з віллами й водонапірною вежею, він починає називати села внизу одне за одним — і жодного разу не помиляється.\n\nМаршрут перетинає Тису й іде на південь до Царської Бари — заповідника боліт, очеретів і стариць, де сотнями гніздяться чаплі й баклани. Одразу за ним — Зренянин, найбільше місто Банату.\n\n*Навігація:* пройдіть над озером Паліч на схід від Суботиці, тоді на південний схід над рівниною до Тиси й нею на південь до Зренянина. Над Царською Барою тримайтеся вище 1500 футів, щоб не турбувати птахів. Крейсерська висота 2000 футів. Зренянин-Ечка — трав'яне поле одразу на південь від заповідника; поблизу можуть працювати літаки сільгоспавіації."
+      }
+    },
+    {
+      "from": "LYZR",
+      "to": "LYVR",
+      "via": [
+        {
+          "name": { "en": "Vršac Castle", "uk": "Вршацька фортеця" },
+          "lat": 45.1229,
+          "lon": 21.3254,
+          "q": "Q3396183"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 10 — Home.** The last leg crosses the Banat towards the only hills on the horizon. Somewhere to the south lies the village of Idvor, where Mihajlo Pupin, the physicist and inventor, was born in 1858 before he left for America; the bridge over the Danube in Belgrade carries his name. Ahead, the Vršac hills rise out of the plain, and on the nearest summit stands the old tower of Vršac Castle above the town and its vineyards.\n\nVršac is a wine town, and also a flying one: its airfield is home to a flight academy, where young pilots learn to fly over the same fields Stevan sprayed. Mila circles the tower once, for him, and lands. The whole family is at the fence, and someone has already opened a bottle.\n\n*Navigation:* fly east-south-east across the Banat plain, with the Vršac hills as your target. Pass the castle tower on its hill at 2,000 ft or above — the hills reach about 2,100 ft. Cruise 2,500 ft. Vršac has a paved runway on the northern edge of the town; expect training traffic in the circuit.",
+        "uk": "**Історія 10 — Дім.** Останній етап перетинає Банат до єдиних пагорбів на обрії. Десь на півдні лежить село Ідвор, де 1858 року народився фізик і винахідник Михайло Пупін, перш ніж поїхати до Америки; його ім'я носить міст через Дунай у Белграді. Попереду з рівнини підносяться Вршацькі гори, а на найближчій вершині над містом і виноградниками стоїть стара вежа Вршацької фортеці.\n\nВршац — місто вина, а ще місто льотчиків: на його аеродромі працює льотна академія, де молоді пілоти вчаться літати над тими самими полями, що їх обприскував Стеван. Міла робить одне коло довкола вежі — для нього — і сідає. Уся родина стоїть біля огорожі, а хтось уже відкоркував пляшку.\n\n*Навігація:* летіть на схід-південний схід над рівниною Банату, тримаючи курс на Вршацькі гори. Пройдіть повз вежу на пагорбі не нижче 2000 футів — пагорби сягають близько 2100 футів. Крейсерська висота 2500 футів. У Вршаці бетонна смуга на північній околиці міста; чекайте навчальних літаків на колі."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Smederevo_Fortress",
+    "https://en.wikipedia.org/wiki/Lepenski_Vir",
+    "https://en.wikipedia.org/wiki/Manasija",
+    "https://en.wikipedia.org/wiki/Studenica_Monastery",
+    "https://en.wikipedia.org/wiki/Battle_of_Cer",
+    "https://en.wikipedia.org/wiki/Petrovaradin_Fortress"
+  ]
+}

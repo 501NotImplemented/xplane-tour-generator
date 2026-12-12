@@ -1,0 +1,202 @@
+{
+  "id": "world-vfr-bg",
+  "countries": ["BG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Bulgaria: The Perfumer's Flight — Scents from the Danube to the Black Sea",
+    "uk": "Болгарія: Політ парфумерки — аромати від Дунаю до Чорного моря"
+  },
+  "summary": {
+    "en": "A perfumer from Grasse wants to bottle the whole of Bulgaria in one scent, and her old friend, a pilot from Sofia, offers to fly her round the country to find its notes. Nine legs past the rocks of Belogradchik, the Danube, Veliko Tarnovo, the Black Sea coast, the Valley of Roses and the Rila Monastery.",
+    "uk": "Парфумерка з Ґраса хоче вмістити всю Болгарію в одному ароматі, і її давня подруга, пілотеса із Софії, пропонує облетіти з нею країну, щоб знайти його ноти. Дев'ять етапів повз скелі Білоградчика, Дунай, Велико-Тирново, чорноморське узбережжя, Долину троянд і Рильський монастир."
+  },
+  "story": {
+    "en": "Claire Morel makes perfume in Grasse, the old perfume town above the French Riviera, and for twenty years the most precious bottle on her shelf has been Bulgarian rose oil. This year a client has asked her for something new: a scent that tells the story of one country. Claire chooses Bulgaria, and calls Teodora Petrova, a friend from her student days who now flies a little four-seater out of Lesnovo, east of Sofia.\n\n\"You cannot smell a country from a laboratory,\" says Teodora. \"Come and fly it.\"\n\nThey plan a loop of nine legs, and Claire turns it into a formula. Every perfume is built in layers: top notes that strike first and fade, heart notes that carry the character, base notes that stay on the skin for hours. So the route begins with the bright, cold notes of the north — mountain stone, river water, the wheat and lavender of Dobruja — runs down the Black Sea coast for salt and pine, and reaches its heart in the Valley of Roses near Kazanlak, where the damask rose has been grown for oil for centuries. The base comes last: incense and beeswax in the monasteries of Bachkovo and Rila, and the resin of the Rila forests.\n\nAlong the way Teodora tells her the history the landscape hides: the medieval capital on the hill of Tsarevets, the horseman carved into the cliff at Madara, the Thracian tomb at Kazanlak, the town of Plovdiv, which has been lived in for thousands of years.\n\nEach leg is a note of the perfume. Fly it, breathe it in, and help Claire finish her formula back at Lesnovo.",
+    "uk": "Клер Морель творить парфуми в Ґрасі — старому місті парфумерів над Лазуровим берегом, — і вже двадцять років найдорожчий флакон на її полиці — болгарська трояндова олія. Цього року клієнт попросив у неї щось нове: аромат, що розповідає історію однієї країни. Клер обирає Болгарію й телефонує Теодорі Петровій, подрузі студентських років, яка тепер літає на маленькому чотиримісному літаку з Лесново, на схід від Софії.\n\n«Країну не можна понюхати з лабораторії, — каже Теодора. — Приїжджай і пролети її».\n\nВони складають коло з дев'яти етапів, і Клер перетворює його на формулу. Кожен парфум будується шарами: верхні ноти вражають першими й згасають, ноти серця несуть характер, базові ноти тримаються на шкірі годинами. Тож маршрут починається яскравими холодними нотами півночі — гірський камінь, річкова вода, пшениця й лаванда Добруджі, — спускається чорноморським узбережжям по сіль і сосну й досягає серця в Долині троянд біля Казанлика, де дамаську троянду століттями вирощують на олію. База — наостанок: ладан і віск у монастирях Бачкова й Рили та живиця рильських лісів.\n\nДорогою Теодора розповідає їй історію, яку ховає краєвид: середньовічну столицю на пагорбі Царевець, вершника, висіченого в скелі в Мадарі, фракійську гробницю в Казанлику, Пловдив, де люди живуть уже тисячі років.\n\nКожен етап — нота парфуму. Пролетіть його, вдихніть — і допоможіть Клер завершити формулу в Лесново."
+  },
+  "legs": [
+    {
+      "from": "XLB0004",
+      "to": "LB40",
+      "via": [
+        {
+          "name": { "en": "Belogradchik Rocks", "uk": "Білоградчицькі скелі" },
+          "lat": 43.6208,
+          "lon": 22.685,
+          "q": "Q3042478"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 1 — Cold stone.** Claire wants the perfume to open with something sharp and mineral, the smell of rain on rock. Teodora knows the place. North-west of Sofia, beyond the main ridge of the Balkan Mountains, the hills around Belogradchik break into a forest of red sandstone towers, some of them taller than a church, worn by wind and water into shapes the locals have named after monks, horsemen and a bride. The walls of Belogradchik Fortress are built right into the rocks.\n\nBeyond them the land falls to the Danube and Vidin, where the medieval castle of Baba Vida still stands on the riverbank, the best preserved medieval fortress in Bulgaria.\n\n*Navigation:* from Lesnovo fly north-west around Sofia's controlled airspace and cross the Balkan Mountains through the Iskar gorge or above it — the ridges rise to over 7,000 ft, so cruise at 8,500 ft or follow the gorge in good weather only. Descend over the north-western hills to Belogradchik and pass beside the rocks, then continue north to Vidin. The airfield lies south of the town; expect a long paved runway with few facilities.",
+        "uk": "**Нота 1 — Холодний камінь.** Клер хоче, щоб парфум відкривався чимось гострим і мінеральним — запахом дощу на скелі. Теодора знає таке місце. На північний захід від Софії, за головним хребтом Балканських гір, пагорби довкола Білоградчика розпадаються на ліс червоних пісковикових веж — деякі вищі за церкву, — обточених вітром і водою у форми, яким місцеві дали імена ченців, вершників і нареченої. Мури Білоградчицької фортеці вбудовано просто в скелі.\n\nЗа ними земля спадає до Дунаю й Відина, де на березі досі стоїть середньовічний замок Баба Віда — найкраще збережена середньовічна фортеця Болгарії.\n\n*Навігація:* з Лесново летіть на північний захід в обхід контрольованого простору Софії й перетніть Балканські гори ущелиною Іскира або над нею — хребти сягають понад 7000 футів, тож тримайте 8500 футів або йдіть ущелиною лише за доброї погоди. Знижуйтеся над північно-західними пагорбами до Білоградчика й пройдіть збоку скель, далі на північ до Відина. Аеродром лежить на південь від міста; чекайте довгої бетонної смуги з мінімумом обслуговування."
+      }
+    },
+    {
+      "from": "LB40",
+      "to": "LB27",
+      "via": [
+        {
+          "name": { "en": "Danube at Lom", "uk": "Дунай біля Лома" },
+          "lat": 43.82,
+          "lon": 23.24
+        }
+      ],
+      "briefing": {
+        "en": "**Note 2 — River water.** The second note is water, and there is no better water in Bulgaria than the Danube, which forms most of the country's northern border. Teodora follows it east, a wide brown ribbon with the flat Romanian plain on the far bank, islands of willow and poplar in the stream, and old river ports on the Bulgarian side. Lom, once the Roman fort of Almus, still sends barges down the river.\n\nClaire writes in her notebook: *green, wet, willow bark, a little mud.* Teodora laughs and says no one will buy a perfume that smells of mud. Then they turn inland over the rolling farmland towards Pleven and the grass field of Podem.\n\n*Navigation:* fly east along the Danube, keeping to the Bulgarian side of the river, which is the border, past Lom. Cruise 2,000 ft over the river and the low bluffs on its southern bank. Beyond Lom turn south-east over the Danubian Plain, keeping clear of the area around the Kozloduy nuclear power plant further east. Podem is a long grass strip on the plain west of Pleven; check the wind and the surface after rain.",
+        "uk": "**Нота 2 — Річкова вода.** Друга нота — вода, і кращої води, ніж Дунай, що утворює більшу частину північного кордону країни, у Болгарії немає. Теодора йде за ним на схід: широка бура стрічка, на протилежному березі — пласка румунська рівнина, у річці — острови верб і тополь, а на болгарському боці — старі річкові порти. Лом, колись римська фортеця Алмус, досі відправляє баржі вниз за течією.\n\nКлер пише в блокноті: *зелене, вологе, вербова кора, трохи мулу.* Теодора сміється й каже, що ніхто не купить парфум, який пахне мулом. Тоді вони повертають углиб суходолу над хвилястими полями до Плевена й трав'яного аеродрому Подем.\n\n*Навігація:* летіть на схід уздовж Дунаю, тримаючись болгарського боку річки — це кордон, — повз Лом. Крейсерська висота 2000 футів над річкою й невисокими кручами на її південному березі. За Ломом поверніть на південний схід над Придунайською рівниною, оминаючи район Козлодуйської АЕС далі на сході. Подем — довга трав'яна смуга на рівнині на захід від Плевена; перевірте вітер і стан покриття після дощу."
+      }
+    },
+    {
+      "from": "LB27",
+      "to": "LBGO",
+      "via": [
+        {
+          "name": { "en": "Pleven", "uk": "Плевен" },
+          "lat": 43.4167,
+          "lon": 24.6167
+        },
+        {
+          "name": { "en": "Tsarevets Fortress", "uk": "Фортеця Царевець" },
+          "lat": 43.0839,
+          "lon": 25.6522
+        }
+      ],
+      "briefing": {
+        "en": "**Note 3 — Sunlit hay.** Over the farmland east of Pleven, Claire finds her third note: cut hay and warm earth, the smell of a field in June. The plain rolls gently towards the foothills of the Balkans, and the river Yantra begins to wind through deep loops between limestone cliffs.\n\nIn one of those loops stands Veliko Tarnovo, the capital of the Second Bulgarian Empire from 1185 until 1393. Its royal fortress of Tsarevets covers a whole hill almost encircled by the river, with the patriarch's church on the summit, and the old town climbs the opposite slopes in terraces of houses with tiled roofs. Teodora circles it slowly so that Claire can see everything, then lands across the valley at Gorna Oryahovitsa.\n\n*Navigation:* fly east past Pleven, keeping at least 1,500 ft over the town, and continue east-south-east over the plain to the Yantra valley. Pass Tsarevets on its hill above the river loop at 1,500 ft or more above the town, then turn north-east for Gorna Oryahovitsa, a few miles away. Cruise 2,500 ft. Gorna Oryahovitsa has a long paved runway in the valley.",
+        "uk": "**Нота 3 — Сіно на сонці.** Над полями на схід від Плевена Клер знаходить свою третю ноту: скошене сіно й тепла земля — запах поля в червні. Рівнина лагідно хвилюється до передгір'їв Балкан, а річка Янтра починає петляти глибокими меандрами між вапняковими скелями.\n\nВ одному з цих меандрів стоїть Велико-Тирново — столиця Другого Болгарського царства з 1185 до 1393 року. Його царська фортеця Царевець займає цілий пагорб, майже оточений річкою, з патріаршою церквою на вершині, а старе місто дереться протилежними схилами терасами будинків під черепицею. Теодора повільно кружляє над ним, щоб Клер побачила все, а тоді сідає через долину в Горній Оряховиці.\n\n*Навігація:* летіть на схід повз Плевен, тримаючись щонайменше 1500 футів над містом, і далі на схід-південний схід над рівниною до долини Янтри. Пройдіть повз Царевець на пагорбі над меандром не нижче 1500 футів над містом, тоді поверніть на північний схід до Горної Оряховиці за кілька миль. Крейсерська висота 2500 футів. У Горній Оряховиці довга бетонна смуга в долині."
+      }
+    },
+    {
+      "from": "LBGO",
+      "to": "LB43",
+      "via": [
+        {
+          "name": { "en": "Shumen Fortress", "uk": "Шуменська фортеця" },
+          "lat": 43.2626,
+          "lon": 26.8946,
+          "q": "Q1408968"
+        },
+        {
+          "name": { "en": "Madara Rider", "uk": "Мадарський вершник" },
+          "lat": 43.2775,
+          "lon": 27.1186
+        }
+      ],
+      "briefing": {
+        "en": "**Note 4 — Lavender.** East of Veliko Tarnovo the hills open towards the plateau of Shumen, where the walls of an old fortress crown the heights above the town. A few miles beyond, on a sheer cliff about a hundred metres high, is the Madara Rider: a horseman carved into the rock in the early 8th century, with a dog running behind him and a lion beneath his horse's hooves. It is the only rock relief of its kind in Europe and is on the UNESCO World Heritage list.\n\nThen the land flattens into Dobruja, the granary of Bulgaria, and in early summer some of its fields turn purple. Bulgaria is one of the world's largest producers of lavender oil, and Claire, nose pressed to the window, swears she can smell it from 2,500 feet.\n\n*Navigation:* fly east along the valleys past Targovishte to Shumen and pass the fortress on the plateau above the town. Continue east to the cliffs of Madara and pass the relief at a respectful distance, then turn north-east across the Dobruja plateau to Dobrich. Cruise 3,000 ft over the Shumen plateau, 2,500 ft beyond. Dobrich has a long paved runway on the plain west of the town.",
+        "uk": "**Нота 4 — Лаванда.** На схід від Велико-Тирново пагорби відкриваються до Шуменського плато, де мури старої фортеці вінчають висоти над містом. За кілька миль далі, на прямовисній скелі заввишки близько ста метрів, — Мадарський вершник: верхівець, висічений у камені на початку VIII століття, за ним біжить собака, а під копитами коня — лев. Це єдиний такий скельний рельєф у Європі, і він у списку Світової спадщини ЮНЕСКО.\n\nДалі земля вирівнюється в Добруджу, житницю Болгарії, і на початку літа частина її полів стає фіолетовою. Болгарія — один із найбільших у світі виробників лавандової олії, і Клер, притиснувшись носом до скла, божиться, що чує її запах із 2500 футів.\n\n*Навігація:* летіть на схід долинами повз Тирговіште до Шумена й пройдіть повз фортецю на плато над містом. Далі на схід до скель Мадари — тримайтеся від рельєфу на шанобливій відстані, — тоді поверніть на північний схід через Добруджанське плато до Добрича. Над Шуменським плато крейсерська висота 3000 футів, далі — 2500. У Добричі довга бетонна смуга на рівнині на захід від міста."
+      }
+    },
+    {
+      "from": "LB43",
+      "to": "XLB0002",
+      "via": [
+        {
+          "name": { "en": "Balchik Palace", "uk": "Балчицький палац" },
+          "lat": 43.4044,
+          "lon": 28.1469,
+          "q": "Q3334309"
+        },
+        {
+          "name": { "en": "Aladzha Monastery", "uk": "Монастир Аладжа" },
+          "lat": 43.2775,
+          "lon": 28.0164,
+          "q": "Q1767605"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 5 — Salt and pine.** At last the sea. The Dobruja plateau ends in white cliffs above the Black Sea, and at their foot lies Balchik, where a palace and botanical garden were built in the 1920s and 30s for Queen Marie of Romania, at a time when this coast belonged to Romania. Its terraces of roses, cacti and cypresses tumble down to the water.\n\nFurther south, Aladzha Monastery was carved by medieval monks into a limestone cliff hidden in the forest above the coast. Then the resorts of Golden Sands, the bay of Varna and the long wooded coast of the Eastern Balkans lead south to Burgas. Claire adds two notes to her formula at once: sea salt and the warm resin of the coastal pines.\n\n*Navigation:* fly south-east to the coast at Balchik and follow the shoreline south-west past Aladzha and Golden Sands. Varna's controlled airspace covers the bay: ask for a coastal transit at the height you are given. Continue south along the coast over Cape Emine to Burgas, keeping clear of Burgas airport. Cruise 2,500 ft. The Burgas airfield is a short grass strip; watch for birds over the lakes nearby.",
+        "uk": "**Нота 5 — Сіль і сосна.** Нарешті море. Добруджанське плато обривається білими кручами над Чорним морем, а біля їхнього підніжжя лежить Балчик, де в 1920–30-х роках для румунської королеви Марії збудували палац і ботанічний сад — у часи, коли це узбережжя належало Румунії. Його тераси троянд, кактусів і кипарисів спадають до самої води.\n\nПівденніше середньовічні ченці висікли монастир Аладжа у вапняковій скелі, схованій у лісі над узбережжям. Далі курорти Золотих Пісків, затока Варни й довгий лісистий берег Східних Балкан ведуть на південь до Бургаса. Клер додає до формули одразу дві ноти: морську сіль і теплу живицю прибережних сосон.\n\n*Навігація:* летіть на південний схід до узбережжя в Балчику й ідіть берегом на південний захід повз Аладжу й Золоті Піски. Контрольований простір Варни накриває затоку: запросіть прибережний транзит на заданій висоті. Далі на південь узбережжям над мисом Емине до Бургаса, оминаючи бургаський аеропорт. Крейсерська висота 2500 футів. Аеродром Бургаса — коротка трав'яна смуга; пильнуйте птахів над озерами поблизу."
+      }
+    },
+    {
+      "from": "XLB0002",
+      "to": "LB17",
+      "via": [
+        {
+          "name": { "en": "Nesebar", "uk": "Несебир" },
+          "lat": 42.6589,
+          "lon": 27.7356
+        },
+        {
+          "name": { "en": "Lake Burgas (Vaya)", "uk": "Бургаське озеро (Вая)" },
+          "lat": 42.5,
+          "lon": 27.4,
+          "q": "Q1014783"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 6 — Old wood and wind.** Before they leave the coast, Teodora takes Claire to Nesebar, a little town on a rocky peninsula joined to the land by a narrow causeway. Greek colonists founded Messembria here more than two and a half thousand years ago, and the town is crowded with the ruins of medieval churches of brick and stone; it is on the UNESCO World Heritage list. Claire notes the smell of old timber houses warming in the sun.\n\nBack past Burgas, the lakes around the city are one of the great stopovers of the Via Pontica, the bird migration route along the Black Sea, where pelicans and storks gather in their thousands in autumn. Lake Vaya is the largest natural lake in Bulgaria. Then west, inland, to Sliven under its Blue Rocks.\n\n*Navigation:* fly north-east along the bay to Nesebar and circle the peninsula at 1,500 ft or above, staying clear of Burgas airport's approach. Return south-west past the city and pass over Lake Vaya, keeping high over the bird reserves. Then fly west along the valley, with the Balkan Mountains to the north, to Sliven. Cruise 2,500 ft. Sliven's runway lies south of the town below the high cliffs of the Blue Rocks.",
+        "uk": "**Нота 6 — Старе дерево й вітер.** Перш ніж покинути узбережжя, Теодора везе Клер до Несебира — містечка на скелястому півострові, з'єднаному із суходолом вузькою дамбою. Грецькі колоністи заснували тут Месембрію понад дві з половиною тисячі років тому, і місто тісно заставлене руїнами середньовічних церков із цегли й каменю; воно в списку Світової спадщини ЮНЕСКО. Клер записує запах старих дерев'яних будинків, що гріються на сонці.\n\nНазад повз Бургас: озера довкола міста — одна з великих зупинок Віа Понтіка, пташиного міграційного шляху вздовж Чорного моря, де восени тисячами збираються пелікани й лелеки. Озеро Вая — найбільше природне озеро Болгарії. А тоді на захід, углиб суходолу, до Слівена під його Синіми скелями.\n\n*Навігація:* летіть на північний схід уздовж затоки до Несебира й обійдіть півострів не нижче 1500 футів, оминаючи заходження на бургаський аеропорт. Поверніться на південний захід повз місто й пройдіть над озером Вая, тримаючись високо над пташиними заповідниками. Далі на захід долиною — Балканські гори на півночі — до Слівена. Крейсерська висота 2500 футів. Смуга Слівена лежить на південь від міста, під високими кручами Синіх скель."
+      }
+    },
+    {
+      "from": "LB17",
+      "to": "LBPD",
+      "via": [
+        {
+          "name": { "en": "Shipka Memorial", "uk": "Меморіал на Шипці" },
+          "lat": 42.7483,
+          "lon": 25.3219,
+          "q": "Q9131875"
+        },
+        {
+          "name": { "en": "Thracian Tomb of Kazanlak", "uk": "Казанлицька фракійська гробниця" },
+          "lat": 42.6253,
+          "lon": 25.3992
+        }
+      ],
+      "briefing": {
+        "en": "**Note 7 — The heart: rose.** This is the leg the whole perfume was built around. West of Sliven, between the Balkan Mountains and the Sredna Gora, lies the Valley of Roses. In May and June the damask roses are picked by hand at dawn, before the sun burns off their scent, and distilled the same day; it takes several tonnes of petals to make a single kilogram of rose oil. Claire has worked with that oil all her life. Today she sees the fields for the first time, and she does not say a word for ten minutes.\n\nAt the head of the valley, the Shipka Pass carries a stone memorial to the battles of 1877. Below it, in Kazanlak, lies a Thracian tomb of the 4th century BC, its tiny domed chamber painted with chariots and a funeral feast — another UNESCO site.\n\n*Navigation:* fly west along the valley past the Koprinka reservoir towards Shipka; the memorial stands on a peak at about 4,300 ft, so pass beside it at 6,000 ft and do not enter the pass in cloud. Descend south to Kazanlak, then cross the Sredna Gora (about 5,000 ft) south-west to the Thracian plain and Plovdiv. Plovdiv has a busy airport: join as instructed.",
+        "uk": "**Нота 7 — Серце: троянда.** Заради цього етапу будувався весь парфум. На захід від Слівена, між Балканськими горами й Середньою Горою, лежить Долина троянд. У травні й червні дамаські троянди збирають руками на світанку, поки сонце не випалило їхній аромат, і того ж дня переганяють; щоб отримати один кілограм трояндової олії, потрібно кілька тонн пелюсток. Клер усе життя працювала з цією олією. Сьогодні вона вперше бачить поля — і десять хвилин не каже ані слова.\n\nНа початку долини Шипченський перевал несе кам'яний меморіал битвам 1877 року. Під ним, у Казанлику, лежить фракійська гробниця IV століття до н. е., чия крихітна купольна камера розписана колісницями й поминальним бенкетом, — ще одна пам'ятка ЮНЕСКО.\n\n*Навігація:* летіть на захід долиною повз водосховище Копринка до Шипки; меморіал стоїть на вершині на висоті близько 4300 футів, тож обходьте його збоку на 6000 футах і не заходьте в перевал у хмарах. Знижуйтеся на південь до Казанлика, тоді перетніть Середню Гору (близько 5000 футів) на південний захід до Фракійської рівнини й Пловдива. У Пловдиві жвавий аеропорт: заходьте за вказівками."
+      }
+    },
+    {
+      "from": "LBPD",
+      "to": "LB13",
+      "via": [
+        {
+          "name": { "en": "Bachkovo Monastery", "uk": "Бачковський монастир" },
+          "lat": 41.9423,
+          "lon": 24.8499,
+          "q": "Q47020"
+        },
+        {
+          "name": { "en": "Rila Monastery", "uk": "Рильський монастир" },
+          "lat": 42.1344,
+          "lon": 23.3396,
+          "q": "Q207945"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 8 — The base: incense and resin.** Plovdiv, spread over its seven hills by the Maritsa, is one of the oldest continuously inhabited cities in Europe, and its Roman theatre is still used for concerts. But Claire is looking for her base notes now, the ones that last, and Teodora takes her to the monasteries.\n\nBachkovo, in the gorge of the Chepelarska south of Plovdiv, was founded in 1083 and is the second-largest monastery in the country. Rila, hidden in a high valley of the Rila Mountains, was founded in the 10th century by the hermit Saint Ivan of Rila; its striped arcades and painted church, rebuilt in the 19th century, are on the UNESCO list. Incense, beeswax candles and the resin of the fir forests around the walls: Claire has her base.\n\n*Navigation:* fly south from Plovdiv to Bachkovo in its gorge, then west along the northern foothills of the Rhodopes and up into the Rila. Musala, the highest peak in the Balkans (about 9,600 ft), rises north of the route: pass it to the south at 10,500 ft in good weather only, or detour north through the valleys around Samokov. Descend to the Rila Monastery, then fly north-west out of the mountains to Sofia West.",
+        "uk": "**Нота 8 — База: ладан і живиця.** Пловдив, розкинутий на семи пагорбах над Марицею, — одне з найдавніших безперервно заселених міст Європи, а його римський театр досі приймає концерти. Але Клер тепер шукає базові ноти — ті, що лишаються, — і Теодора везе її до монастирів.\n\nБачково в ущелині Чепеларської ріки на південь від Пловдива засноване 1083 року й є другим за величиною монастирем країни. Рилу, сховану у високій долині Рильських гір, у X столітті заснував пустельник святий Іван Рильський; її смугасті аркади й розписана церква, відбудовані в XIX столітті, — у списку ЮНЕСКО. Ладан, воскові свічки й живиця ялицевих лісів довкола мурів — Клер має свою базу.\n\n*Навігація:* летіть на південь від Пловдива до Бачкова в ущелині, тоді на захід північними передгір'ями Родоп і вгору в Рилу. Мусала, найвища вершина Балкан (близько 9600 футів), здіймається на північ від маршруту: обходьте її з півдня на 10 500 футах лише за доброї погоди або в обхід на північ долинами довкола Самокова. Знижуйтеся до Рильського монастиря, тоді на північний захід геть із гір до Софії-Захід."
+      }
+    },
+    {
+      "from": "LB13",
+      "to": "XLB0004",
+      "via": [
+        {
+          "name": { "en": "Alexander Nevsky Cathedral", "uk": "Собор Олександра Невського" },
+          "lat": 42.6958,
+          "lon": 23.333,
+          "q": "Q43282"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 9 — The finished bottle.** The last leg is short, and Claire spends it with her notebook open on her knee, crossing out and rewriting. Below them Sofia spreads across its plain under the dark bulk of Vitosha, and in the middle of the city the gilded domes of the Alexander Nevsky Cathedral, finished in 1912, catch the evening sun.\n\nShe reads the formula aloud over the intercom: cold stone and river water on top, hay and lavender, salt and pine; rose at the heart; incense and fir resin at the base. Teodora asks what she will call it. Claire looks down at the city, then at the mountains behind them, and writes one word at the top of the page. They land at Lesnovo, where the journey began, and she still will not tell.\n\n*Navigation:* Sofia lies inside controlled airspace: call for a VFR transit, keep to the route and height you are given (at least 1,500 ft over the city) and pass the cathedral in the centre. Vitosha rises to over 7,500 ft just south of the city — stay well north of it. Continue east past the airport, as instructed, to Lesnovo. Cruise 3,500 ft; the Sofia plain lies at about 1,800 ft.",
+        "uk": "**Нота 9 — Готовий флакон.** Останній етап короткий, і Клер проводить його з розгорнутим на коліні блокнотом — закреслює й переписує. Під ними Софія розкинулася своєю рівниною під темною громадою Вітоші, а посеред міста позолочені бані собору Олександра Невського, завершеного 1912 року, ловлять вечірнє сонце.\n\nВона читає формулу вголос в інтеркомі: холодний камінь і річкова вода вгорі, сіно й лаванда, сіль і сосна; троянда в серці; ладан і ялицева живиця в основі. Теодора питає, як вона його назве. Клер дивиться вниз на місто, тоді на гори позаду й пише одне слово вгорі сторінки. Вони сідають у Лесново, звідки почалася подорож, а вона так і не каже.\n\n*Навігація:* Софія — у контрольованому просторі: запросіть транзит ПВП, тримайтеся заданого маршруту й висоти (над містом щонайменше 1500 футів) і пройдіть повз собор у центрі. Вітоша здіймається понад 7500 футів одразу на південь від міста — тримайтеся далеко на північ від неї. Далі на схід повз аеропорт, за вказівками, до Лесново. Крейсерська висота 3500 футів; Софійська рівнина лежить на висоті близько 1800 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Madara_Rider",
+    "https://en.wikipedia.org/wiki/Thracian_Tomb_of_Kazanlak",
+    "https://en.wikipedia.org/wiki/Bachkovo_Monastery",
+    "https://en.wikipedia.org/wiki/Rila_Monastery",
+    "https://en.wikipedia.org/wiki/Balchik_Palace",
+    "https://en.wikipedia.org/wiki/Second_Bulgarian_Empire"
+  ]
+}

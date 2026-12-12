@@ -1,0 +1,244 @@
+{
+  "id": "world-vfr-cr",
+  "countries": ["CR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Costa Rica: Twelve Shots from Coast to Coast",
+    "uk": "Коста-Рика: дванадцять кадрів від узбережжя до узбережжя"
+  },
+  "summary": {
+    "en": "A small documentary crew has one dry-season month and one high-wing aircraft to film Costa Rica from the air. Twelve legs from the Central Valley to the Caribbean turtle beaches, past Arenal and the Guanacaste volcanoes, down the Pacific to Corcovado and back over the roof of the Talamanca.",
+    "uk": "Невелика знімальна група має один місяць сухого сезону й один високоплан, щоб зняти Коста-Рику з повітря. Дванадцять етапів — від Центральної долини до карибських пляжів, де гніздяться черепахи, повз Ареналь і вулкани Гуанакасте, уздовж Тихого океану до Корковадо й назад через дах Таламанки."
+  },
+  "story": {
+    "en": "Lucía Brenes has made films about Costa Rica for twenty years, but always from the ground: from a canoe in the canals of Tortuguero, from a hide above a macaw nest, from a muddy road on the slopes of a volcano. For her new documentary the broadcaster has asked for something she has never done — the whole country from above, in twelve shots, one for each chapter of the film.\n\nThe budget buys one month in the dry season, a camera mount bolted to the door of a high-wing four-seater, and a pilot: Diego Arias, who grew up next to the runway at Pavas and learned to fly in the same hills he is now asked to show. Their third crew member is Lucía's shot list, a notebook full of arrows and question marks. *Turtles at dawn. Arenal with a clean summit. Forest meets the sea at Corcovado. Clouds on Cerro de la Muerte — or no clouds, please.*\n\nCosta Rica is small, a country you can cross in an hour, but it is stacked high: two oceans, a spine of volcanoes, cloud forests, lowland rainforest, dry tropical forest in the north-west. A quarter of the land is protected in parks and reserves, and almost every leg of the shoot touches one of them. The weather is the director nobody hired: mornings are clear, afternoons build cloud over the mountains, and the Caribbean side can rain at any hour.\n\nFollow the crew from the Central Valley across to the Caribbean, north along the turtle coast, west past Arenal and the Guanacaste volcanoes, down the Pacific to the Osa Peninsula and finally back over the Talamanca to where they started. Each briefing is one shot of the film. Fly them in order, and when the last one is in the can, the documentary is finished.",
+    "uk": "Лусія Бренес уже двадцять років знімає фільми про Коста-Рику, але завжди з землі: з каное в каналах Тортугеро, зі схованки над гніздом ара, з розмитої дороги на схилі вулкана. Для нового документального фільму телеканал попросив те, чого вона ще ніколи не робила, — усю країну згори, у дванадцяти кадрах, по одному на кожен розділ фільму.\n\nБюджету вистачає на один місяць сухого сезону, кріплення для камери, пригвинчене до дверей чотиримісного високоплана, і пілота: Дієго Аріаса, який виріс біля злітної смуги в Павасі й навчився літати над тими самими пагорбами, які тепер має показати. Третій член екіпажу — Лусіїн список кадрів, блокнот, повний стрілок і знаків питання. *Черепахи на світанку. Ареналь із чистою вершиною. Ліс сходить до моря в Корковадо. Хмари на Серро-де-ла-Муерте — або, будь ласка, без хмар.*\n\nКоста-Рика маленька, її можна перетнути за годину, але складена вона вгору: два океани, хребет вулканів, хмарні ліси, низинні тропічні ліси, сухий тропічний ліс на північному заході. Чверть території охороняється в парках і заповідниках, і майже кожен етап зйомок торкається когось із них. Погода — режисер, якого ніхто не наймав: ранки ясні, по обіді над горами наростають хмари, а на карибському боці дощ може піти будь-коли.\n\nЛетіть за групою з Центральної долини до Карибського моря, на північ уздовж черепашачого узбережжя, на захід повз Ареналь і вулкани Гуанакасте, уздовж Тихого океану до півострова Оса і нарешті назад через Таламанку туди, звідки все почалося. Кожен брифінг — один кадр фільму. Пролетіть їх по черзі, і коли останній буде відзнято, фільм буде готовий."
+  },
+  "legs": [
+    {
+      "from": "MRPV",
+      "to": "MRPD",
+      "via": [
+        {
+          "name": { "en": "Irazú Volcano", "uk": "Вулкан Ірасу" },
+          "lat": 9.9792,
+          "lon": -83.8525,
+          "q": "Q1672472"
+        },
+        {
+          "name": { "en": "Turrialba Volcano", "uk": "Вулкан Турріальба" },
+          "lat": 10.0333,
+          "lon": -83.7667,
+          "q": "Q546876"
+        },
+        {
+          "name": { "en": "Cahuita National Park", "uk": "Національний парк Кауїта" },
+          "lat": 9.7292,
+          "lon": -82.825,
+          "q": "Q2546988"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 1 — Two volcanoes and a reef.** Lucía wants the film to open the way the country opens to anyone who lands in San José: with volcanoes on the horizon. Irazú, the highest active volcano in Costa Rica, covered the Central Valley in ash during its eruptions of 1963–65; Turrialba, its neighbour, woke again in 2010 and still puffs steam. Diego keeps both off the left wing and lets the valley of the Reventazón carry them down to the Caribbean, where the coral reef of Cahuita lies just off a beach lined with palms.\n\n*Navigation:* climb out of Tobías Bolaños east over Cartago, keeping Irazú and then Turrialba well to the north; do not try to cross the ridge between them. Follow the Reventazón valley past the town of Turrialba down to the lowlands, then south-east along the coast past Limón to Cahuita. Cruise 7,500 ft in the mountains, 2,000 ft along the coast. Pandora is a quiet strip among banana plantations in the Valle de la Estrella.",
+        "uk": "**Кадр 1 — Два вулкани і риф.** Лусія хоче, щоб фільм починався так, як країна починається для кожного, хто сідає в Сан-Хосе: з вулканів на обрії. Ірасу, найвищий діючий вулкан Коста-Рики, під час вивержень 1963–1965 років засипав попелом Центральну долину; його сусід Турріальба прокинувся знову 2010 року й досі курить парою. Дієго тримає обидва вулкани ліворуч і дає долині Ревентасону знести їх до Карибського моря, де за пляжем із пальмами лежить кораловий риф Кауїти.\n\n*Навігація:* після зльоту з Тобіас-Боланьос курс на схід над Картаго; Ірасу, а потім Турріальбу тримайте далеко на півночі й не намагайтеся перетнути хребет між ними. Долиною Ревентасону повз місто Турріальба спускайтеся до низовини, далі на південний схід уздовж узбережжя повз Лимон до Кауїти. Крейсерська висота в горах 7500 футів, над узбережжям 2000 футів. Пандора — тиха смуга серед бананових плантацій у долині Естрелья."
+      }
+    },
+    {
+      "from": "MRPD",
+      "to": "MRBT",
+      "via": [
+        { "airport": "MRLM", "action": "low-pass", "lat": 9.9579, "lon": -83.022 },
+        {
+          "name": { "en": "Tortuguero National Park", "uk": "Національний парк Тортугеро" },
+          "lat": 10.4232,
+          "lon": -83.4967,
+          "q": "Q602120"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 2 — The turtle coast.** This is the shot Lucía has waited years for: the long black-sand beach of Tortuguero, where green turtles come ashore to nest. In the 1950s the American biologist Archie Carr began studying the turtles here, and his work helped turn a beach where they were hunted into a national park. From the air the park is a ribbon: sea on one side, a straight beach, then canals and lagoons winding through flooded forest, with no road anywhere.\n\nDiego flies a low pass over Limón first — Columbus anchored off this coast on his last voyage in 1502 — and then follows the surf north.\n\n*Navigation:* from Pandora head north to Limón for a low pass, then simply follow the coastline north-west for about 40 NM. The canals run parallel to the beach on your left. Cruise 1,500 ft over the beach, higher over the park if the rangers ask. Barra de Tortuguero lies on the sand spit between the canal and the sea; the runway is short and close to the water.",
+        "uk": "**Кадр 2 — Черепашаче узбережжя.** Цього кадру Лусія чекала роками: довгий чорний пляж Тортугеро, куди виходять гніздитися зелені черепахи. У 1950-х тут почав вивчати черепах американський біолог Арчі Карр, і його праця допомогла перетворити пляж, де на них полювали, на національний парк. Згори парк — це стрічка: з одного боку море, потім рівний пляж, а далі канали й лагуни, що в'ються затопленим лісом, і ніде жодної дороги.\n\nСпершу Дієго проходить на малій висоті над Лимоном — біля цього берега 1502 року, у своїй останній подорожі, стояв на якорі Колумб, — а тоді йде за прибоєм на північ.\n\n*Навігація:* з Пандори на північ до Лимона, прохід над смугою, далі просто тримайтеся берегової лінії на північний захід близько 40 миль. Канали тягнуться паралельно пляжу ліворуч. Крейсерська висота над пляжем 1500 футів, над парком вище, якщо попросять рейнджери. Барра-де-Тортугеро лежить на піщаній косі між каналом і морем; смуга коротка й близько до води."
+      }
+    },
+    {
+      "from": "MRBT",
+      "to": "MRLC",
+      "via": [{ "airport": "MRBC", "action": "low-pass", "lat": 10.7687, "lon": -83.5856 }],
+      "briefing": {
+        "en": "**Shot 3 — The river road.** Before roads, the Caribbean lowlands were travelled by water, and Lucía wants one long shot that shows it: a single river line from the sea to the interior. They start at Barra del Colorado, a fishing village at the mouth of the Colorado, then turn inland along the wide brown river that marks the northern edge of the country. Below there is little but water, pasture and the green of swamp forest, with herons rising as the shadow of the wing passes.\n\nAt the end of the river road lies Los Chiles, a frontier town where the Río Frío meets the plain, gateway to the wetlands of Caño Negro.\n\n*Navigation:* fly north along the beach to Barra del Colorado for a low pass, then west, keeping the big river on your right and staying south of it. The land is flat and the landmarks are the river bends and lagoons; keep an eye on the compass. Cruise 2,000 ft. Los Chiles has a paved runway on the edge of town; the border is a few miles north, so do not overfly it.",
+        "uk": "**Кадр 3 — Річкова дорога.** До появи доріг карибською низовиною подорожували водою, і Лусія хоче одного довгого кадру, який це покаже: одна лінія річки від моря вглиб країни. Вони починають у Барра-дель-Колорадо, рибальському селищі в гирлі Колорадо, а тоді повертають углиб уздовж широкої бурої річки, що позначає північний край країни. Унизу майже нічого, крім води, пасовищ і зелені болотяного лісу, а з-під тіні крила злітають чаплі.\n\nНаприкінці річкової дороги лежить Лос-Чилес, прикордонне містечко там, де Ріо-Фріо виходить на рівнину, — ворота до боліт Каньйо-Негро.\n\n*Навігація:* на північ уздовж пляжу до Барра-дель-Колорадо, прохід над смугою, далі на захід: велика річка праворуч, тримайтеся південніше від неї. Місцевість рівна, орієнтири — вигини річки й лагуни, тож стежте за компасом. Крейсерська висота 2000 футів. Лос-Чилес має бетонну смугу на краю містечка; кордон за кілька миль на північ, не перелітайте його."
+      }
+    },
+    {
+      "from": "MRLC",
+      "to": "MRAN",
+      "via": [
+        {
+          "name": {
+            "en": "Arenal Volcano National Park",
+            "uk": "Національний парк «Вулкан Ареналь»"
+          },
+          "lat": 10.4631,
+          "lon": -84.7031,
+          "q": "Q1189526"
+        },
+        {
+          "name": { "en": "La Fortuna Waterfall", "uk": "Водоспад Ла-Фортуна" },
+          "lat": 10.4409,
+          "lon": -84.6764,
+          "q": "Q37446"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 4 — The perfect cone.** Arenal is the volcano on every postcard, and Lucía wants it with a clean summit — which means flying early, before the cloud cap forms. For centuries Arenal was taken for an ordinary forested mountain, until it erupted without warning in July 1968 and buried the villages on its western flank. For more than forty years afterwards it glowed at night with lava; since about 2010 it has been quiet, and the forest is creeping back up its black slopes.\n\nOn the way to the airfield they film La Fortuna waterfall, a single white thread falling into a jungle pool below the volcano.\n\n*Navigation:* fly south from Los Chiles over flat farmland towards the cone, which you will see from far away on a clear morning. Pass Arenal on its east side, no closer than 2 NM and never over the summit, then circle the waterfall just south of La Fortuna town. Cruise 3,500 ft. Arenal airfield lies in the valley east of the volcano; afternoon showers are common.",
+        "uk": "**Кадр 4 — Досконалий конус.** Ареналь — вулкан із кожної листівки, і Лусія хоче зняти його з чистою вершиною, а це означає летіти рано, поки не з'явилася хмарна шапка. Століттями Ареналь вважали звичайною лісистою горою, аж поки в липні 1968 року він не вибухнув без попередження й не поховав села на західному схилі. Понад сорок років по тому вночі він світився лавою; приблизно з 2010 року вулкан спокійний, і ліс повертається на його чорні схили.\n\nДорогою на аеродром вони знімають водоспад Ла-Фортуна — одну білу нитку, що падає в джунглях у плесо під вулканом.\n\n*Навігація:* з Лос-Чилеса на південь над рівнинними полями до конуса, який ясного ранку видно здалеку. Обходьте Ареналь зі сходу, не ближче ніж за 2 милі й ніколи не над вершиною, потім зробіть коло над водоспадом трохи південніше від містечка Ла-Фортуна. Крейсерська висота 3500 футів. Аеродром Ареналь — у долині на схід від вулкана; по обіді тут часто зливи."
+      }
+    },
+    {
+      "from": "MRAN",
+      "to": "MRUP",
+      "via": [
+        {
+          "name": { "en": "Lake Arenal", "uk": "Озеро Ареналь" },
+          "lat": 10.5333,
+          "lon": -84.9333,
+          "q": "Q31938"
+        },
+        {
+          "name": { "en": "Tenorio Volcano", "uk": "Вулкан Теноріо" },
+          "lat": 10.6728,
+          "lon": -85.015,
+          "q": "Q2091698"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 5 — Blue water.** Two kinds of blue for this chapter. Lake Arenal, the largest lake in the country, was enlarged by a dam in the late 1970s and now feeds hydroelectric plants; steady trade winds blow along it, and wind turbines line the hills at its western end. Further north, in the forest of Tenorio Volcano National Park, runs the Río Celeste, a river coloured an unreal sky-blue by minerals where two streams meet. From the air it is only a glimpse between the trees, but Lucía says a glimpse is enough.\n\nThen down the northern slope to Upala, in the lowlands near the Nicaraguan border.\n\n*Navigation:* fly west along the length of Lake Arenal, then turn north-west to pass east of Tenorio volcano, keeping clear of its summit. Cruise 4,500 ft; the trade wind can make it bumpy over the ridges. Upala is a paved strip in flat farmland; watch for low cloud on the Caribbean slope.",
+        "uk": "**Кадр 5 — Блакитна вода.** Для цього розділу два відтінки блакиті. Озеро Ареналь, найбільше в країні, наприкінці 1970-х збільшили греблею, і тепер воно живить гідроелектростанції; уздовж нього постійно дмуть пасати, а на пагорбах біля західного краю стоять вітряки. Далі на північ, у лісі національного парку «Вулкан Теноріо», тече Ріо-Селесте — річка, яку мінерали в місці злиття двох потоків забарвлюють у неймовірний небесно-блакитний колір. Згори її видно лише крізь дерева, але Лусія каже, що цього досить.\n\nДалі вниз північним схилом до Упали, у низовині біля кордону з Нікарагуа.\n\n*Навігація:* на захід уздовж усього озера Ареналь, потім на північний захід, обходячи вулкан Теноріо зі сходу, осторонь від вершини. Крейсерська висота 4500 футів; над хребтами пасат може трусити. Упала — бетонна смуга серед рівнинних полів; на карибському схилі стежте за низькою хмарністю."
+      }
+    },
+    {
+      "from": "MRUP",
+      "to": "MRTM",
+      "via": [
+        {
+          "name": { "en": "Miravalles Volcano", "uk": "Вулкан Міравальєс" },
+          "lat": 10.7473,
+          "lon": -85.1509,
+          "q": "Q1733093"
+        },
+        {
+          "name": { "en": "Rincón de la Vieja Volcano", "uk": "Вулкан Рінкон-де-ла-В'єха" },
+          "lat": 10.83,
+          "lon": -85.3239,
+          "q": "Q1122340"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 6 — Fire under the plains.** Guanacaste is another country: dry, open, golden in the dry season, ranches and savanna instead of rainforest. The heat comes from below as well as above. On the slopes of Miravalles the national electricity company draws steam from the ground for geothermal power, and further west Rincón de la Vieja bubbles with fumaroles and mud pots inside a national park. The volcanoes of this range and the dry forest at their feet are part of the Área de Conservación Guanacaste, a World Heritage Site since 1999.\n\nLucía films the steam plumes in the low morning light, then Diego turns south-west to the Pacific and the surf town of Tamarindo.\n\n*Navigation:* climb south-west from Upala and pass between Miravalles and Rincón de la Vieja, keeping both summits off your wings, then descend over the plains towards the coast. Cruise 6,500 ft over the range, 2,500 ft over the plains. Tamarindo is a short paved strip just inland of the beach; Las Baulas, a leatherback turtle park, lies along the shore.",
+        "uk": "**Кадр 6 — Вогонь під рівниною.** Гуанакасте — зовсім інша країна: суха, відкрита, золота в сухий сезон, ранчо й савана замість тропічного лісу. Тепло тут іде не тільки згори, а й знизу. На схилах Міравальєса національна енергетична компанія бере з-під землі пару для геотермальної електростанції, а далі на захід, у національному парку, вирують фумароли й грязьові котли Рінкон-де-ла-В'єхи. Вулкани цього хребта й сухий ліс біля їхнього підніжжя належать до Зони охорони природи Гуанакасте, об'єкта Світової спадщини з 1999 року.\n\nЛусія знімає стовпи пари в низькому ранковому світлі, а тоді Дієго повертає на південний захід, до Тихого океану й серферського містечка Тамаріндо.\n\n*Навігація:* набирайте висоту на південний захід від Упали й проходьте між Міравальєсом і Рінкон-де-ла-В'єхою, тримаючи обидві вершини збоку, потім знижуйтеся над рівниною до узбережжя. Крейсерська висота над хребтом 6500 футів, над рівниною 2500 футів. Тамаріндо — коротка бетонна смуга трохи вглибині від пляжу; уздовж берега — Лас-Баулас, парк шкірястих черепах."
+      }
+    },
+    {
+      "from": "MRTM",
+      "to": "MRTR",
+      "via": [
+        { "airport": "MRNS", "action": "low-pass", "lat": 9.9764, "lon": -85.6528 },
+        { "airport": "XMR0001", "action": "low-pass", "lat": 9.8564, "lon": -85.3709 }
+      ],
+      "briefing": {
+        "en": "**Shot 7 — The arribada beaches.** The Nicoya Peninsula is a coastline of coves and headlands, and Lucía wants it filmed as one long tracking shot from the door. Just north of Nosara lies Ostional, one of the few beaches in the world where olive ridley turtles come ashore in their thousands at once — the *arribada*, the arrival. Even when there is no arribada the beach is protected, and the crew films it from a respectful height.\n\nThey fly low passes along the strips of Nosara and Punta Islita, two small airfields cut out of the coastal hills, and finish on the Gulf of Nicoya at Tambor.\n\n*Navigation:* from Tamarindo follow the coast south-east: Nosara, then Punta Islita, flying a low pass at each. Round the tip of the peninsula near Cabo Blanco or cut across the hills to the gulf side and Tambor. Cruise 1,500 ft along the coast, higher over the hills. Tambor has a short runway near the beach; expect gusty sea breezes in the afternoon.",
+        "uk": "**Кадр 7 — Пляжі арибади.** Півострів Нікоя — це узбережжя бухт і мисів, і Лусія хоче зняти його одним довгим кадром із відчинених дверей. Трохи північніше від Носари лежить Осьйональ, один із небагатьох пляжів у світі, куди оливкові черепахи виходять тисячами одночасно, — *арибада*, тобто «прибуття». Навіть коли арибади немає, пляж охороняється, і група знімає його з шанобливої висоти.\n\nВони проходять на малій висоті над смугами Носари й Пунта-Ісліти — двох маленьких аеродромів, вирізаних у прибережних пагорбах, — і завершують етап на березі затоки Нікоя, у Тамборі.\n\n*Навігація:* з Тамаріндо уздовж узбережжя на південний схід: Носара, потім Пунта-Ісліта, над кожною прохід на малій висоті. Обігніть край півострова біля Кабо-Бланко або перетніть пагорби на бік затоки до Тамбора. Крейсерська висота над узбережжям 1500 футів, над пагорбами вище. Тамбор має коротку смугу біля пляжу; по обіді очікуйте поривчастого морського бризу."
+      }
+    },
+    {
+      "from": "MRTR",
+      "to": "MRQP",
+      "via": [
+        {
+          "name": { "en": "Carara National Park", "uk": "Національний парк Карара" },
+          "lat": 9.7472,
+          "lon": -84.6278,
+          "q": "Q1968766"
+        },
+        {
+          "name": { "en": "Isla Damas", "uk": "Острів Дамас" },
+          "lat": 9.4539,
+          "lon": -84.2033,
+          "q": "Q3845188"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 8 — Red wings, green coast.** Across the Gulf of Nicoya the forest changes again. Carara, where the dry north meets the humid south, is famous for its scarlet macaws, and on the Tárcoles river beside it large crocodiles bask under the highway bridge. Lucía has filmed both from the ground; today she wants the macaws' world from their own height — the canopy, the river mouth, the mangroves.\n\nSouth along the coast the mangroves of Isla Damas wind through an estuary, and beyond them lies Quepos, the town next to Manuel Antonio National Park with its white beaches and monkeys.\n\n*Navigation:* cross the Gulf of Nicoya east from Tambor (about 20 NM of water — stay within gliding distance of the islands or climb), make landfall at the mouth of the Tárcoles river and Carara, then follow the coast south-east past Jacó to the estuary of Isla Damas. Cruise 2,500 ft. La Managua (Quepos) is a short runway between the hills and the sea; approaches can be turbulent.",
+        "uk": "**Кадр 8 — Червоні крила, зелений берег.** За затокою Нікоя ліс знову змінюється. Карара, де суха північ зустрічається з вологим півднем, славиться червоними ара, а на річці Тарколес поруч під мостом шосе гріються великі крокодили. Лусія знімала і тих, і тих із землі; сьогодні вона хоче побачити світ ара з їхньої власної висоти — крони, гирло річки, мангри.\n\nДалі на південь уздовж узбережжя мангри острова Дамас в'ються естуарієм, а за ними лежить Кепос — містечко біля національного парку Мануель-Антоніо з його білими пляжами й мавпами.\n\n*Навігація:* перетніть затоку Нікоя на схід від Тамбора (близько 20 миль над водою — тримайтеся в межах планування до островів або наберіть висоту), вийдіть на берег біля гирла Тарколеса й Карари, далі уздовж узбережжя на південний схід повз Хако до естуарію острова Дамас. Крейсерська висота 2500 футів. Ла-Манагуа (Кепос) — коротка смуга між пагорбами й морем; на заході може трусити."
+      }
+    },
+    {
+      "from": "MRQP",
+      "to": "MRPJ",
+      "via": [
+        { "airport": "MRPM", "action": "low-pass", "lat": 8.9509, "lon": -83.4687 },
+        { "airport": "MRDK", "action": "low-pass", "lat": 8.719, "lon": -83.64 },
+        {
+          "name": { "en": "Corcovado National Park", "uk": "Національний парк Корковадо" },
+          "lat": 8.55,
+          "lon": -83.5833,
+          "q": "Q869074"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 9 — Stones and rainforest.** The longest chapter of the film. Near Palmar Sur, in the delta of the Térraba, farmers clearing land for bananas in the 20th century found perfectly round stone spheres, some taller than a man, made by the people of the Diquís long before the Spanish came. In 2014 the settlements with the stone spheres were inscribed as a World Heritage Site. From the air Lucía can show only the flat delta where they lie, but she wants it in the film.\n\nThen the Osa Peninsula: Drake Bay, named after the English navigator who by tradition anchored here in 1579, and Corcovado, a national park since 1975, where lowland rainforest runs unbroken down to empty beaches.\n\n*Navigation:* follow the coast south-east from Quepos past Dominical to the Térraba delta and a low pass at Palmar Sur, then south across the bay to Drake Bay for a second low pass. Continue along the Corcovado coast, then cross the peninsula to Puerto Jiménez. Cruise 2,500 ft; stay above 1,500 ft over the park. Puerto Jiménez lies on the Golfo Dulce side; the runway is close to town.",
+        "uk": "**Кадр 9 — Каміння і тропічний ліс.** Найдовший розділ фільму. Біля Палмар-Сур, у дельті Терраби, фермери, що в XX столітті розчищали землю під банани, знаходили ідеально круглі кам'яні кулі, деякі вищі за людину, — їх виготовили люди Дікіс задовго до приходу іспанців. 2014 року поселення з кам'яними кулями внесли до списку Світової спадщини. Згори Лусія може показати лише рівну дельту, де вони лежать, але хоче, щоб вона була у фільмі.\n\nДалі півострів Оса: затока Дрейка, названа на честь англійського мореплавця, який, за переказом, став тут на якір 1579 року, і Корковадо, національний парк із 1975 року, де низинний тропічний ліс суцільно спускається до безлюдних пляжів.\n\n*Навігація:* від Кепоса уздовж узбережжя на південний схід повз Домінікаль до дельти Терраби, прохід над смугою Палмар-Сур, потім на південь через затоку до Дрейк-Бей, другий прохід. Далі вздовж узбережжя Корковадо, а тоді через півострів до Пуерто-Хіменеса. Крейсерська висота 2500 футів; над парком не нижче 1500 футів. Пуерто-Хіменес — на боці затоки Гольфо-Дульсе, смуга біля самого містечка."
+      }
+    },
+    {
+      "from": "MRPJ",
+      "to": "MRSV",
+      "via": [
+        { "airport": "MRGF", "action": "low-pass", "lat": 8.6539, "lon": -83.182 },
+        { "airport": "MRCC", "action": "low-pass", "lat": 8.6015, "lon": -82.9687 }
+      ],
+      "briefing": {
+        "en": "**Shot 10 — The banana port and the Italian hills.** Golfito sits at the foot of steep forested hills on a sheltered inlet of the Golfo Dulce. For decades it was a company town of the United Fruit Company, shipping bananas from the plantations of the southern lowlands; the long wooden houses of that time still stand along the shore. The plantations stretched east across the plain of Coto, where small airstrips like Coto 47 served the farms.\n\nThen the climb to San Vito, a town in the hills near the Panamanian border founded by Italian settlers in the 1950s. Nearby, the Wilson Botanical Garden at Las Cruces keeps one of the great collections of tropical plants.\n\n*Navigation:* cross the Golfo Dulce north-east to Golfito for a low pass, then east over the Coto plain to a low pass at Coto 47. Turn north and climb into the hills to San Vito. Cruise 2,000 ft over the plain, 5,500 ft into the hills. San Vito lies at about 3,200 ft on a ridge; the runway is short, and cloud often sits on the hills in the afternoon.",
+        "uk": "**Кадр 10 — Банановий порт і італійські пагорби.** Гольфіто лежить біля підніжжя крутих лісистих пагорбів у затишній бухті Гольфо-Дульсе. Десятиліттями це було містечко компанії United Fruit, звідки вивозили банани з плантацій південної низовини; довгі дерев'яні будинки тих часів досі стоять уздовж берега. Плантації тягнулися на схід рівниною Кото, де фермам служили маленькі злітні смуги на кшталт Кото-47.\n\nДалі підйом до Сан-Віто — містечка в пагорбах біля кордону з Панамою, яке в 1950-х заснували італійські переселенці. Неподалік, у Лас-Крусес, Ботанічний сад Вілсона зберігає одну з найбільших колекцій тропічних рослин.\n\n*Навігація:* перетніть Гольфо-Дульсе на північний схід до Гольфіто, прохід над смугою, потім на схід над рівниною Кото, прохід над Кото-47. Поверніть на північ і набирайте висоту в пагорбах до Сан-Віто. Крейсерська висота над рівниною 2000 футів, у пагорбах 5500 футів. Сан-Віто лежить на висоті близько 3200 футів на хребті; смуга коротка, а по обіді на пагорбах часто сидять хмари."
+      }
+    },
+    {
+      "from": "MRSV",
+      "to": "MRSI",
+      "via": [
+        {
+          "name": { "en": "Cerro Chirripó", "uk": "Серро-Чиріпо" },
+          "lat": 9.4841,
+          "lon": -83.4887,
+          "q": "Q252362"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 11 — The highest point.** Lucía's list says simply: *Chirripó, from below, with the valley in front.* At 3,820 m, Cerro Chirripó is the highest mountain in Costa Rica; on a clear morning hikers on its summit can see both the Caribbean and the Pacific. Its upper slopes are páramo, a cold grassland with glacial lakes left from the ice ages, far above the coffee and sugar cane of the Valle del General.\n\nDiego follows the valley north-west along the Pan-American Highway, keeping the wall of the Talamanca on the right, and Lucía films the mountain rising out of the morning haze before the clouds come.\n\n*Navigation:* from San Vito descend north-west into the Valle del General and follow the Pan-American Highway and the Río General past Buenos Aires. Chirripó stands to the north-east of the valley: look at it, do not fly to it — the massif rises far above a light aircraft's comfortable altitude. Cruise 4,500 ft. Pérez Zeledón airfield lies just south of San Isidro de El General, at about 2,300 ft.",
+        "uk": "**Кадр 11 — Найвища точка.** У списку Лусії написано просто: *Чиріпо, знизу, з долиною на передньому плані.* Серро-Чиріпо заввишки 3820 м — найвища гора Коста-Рики; ясного ранку туристи на вершині бачать і Карибське море, і Тихий океан. Верхні схили — це парамо, холодний луг із льодовиковими озерами, що лишилися з льодовикових епох, високо над кавою й цукровою тростиною долини Хенераль.\n\nДієго йде долиною на північний захід уздовж Панамериканського шосе, тримаючи стіну Таламанки праворуч, а Лусія знімає гору, що виринає з ранкового серпанку, поки не набігли хмари.\n\n*Навігація:* із Сан-Віто знижуйтеся на північний захід у долину Хенераль і тримайтеся Панамериканського шосе та річки Хенераль повз Буенос-Айрес. Чиріпо стоїть на північному сході від долини: дивіться на нього, але не летіть до нього — масив здіймається далеко вище за зручну висоту легкого літака. Крейсерська висота 4500 футів. Аеродром Перес-Селедон — трохи південніше від Сан-Ісідро-де-Ель-Хенераль, на висоті близько 2300 футів."
+      }
+    },
+    {
+      "from": "MRSI",
+      "to": "MRPV",
+      "via": [
+        {
+          "name": { "en": "Cerro de la Muerte", "uk": "Серро-де-ла-Муерте" },
+          "lat": 9.5667,
+          "lon": -83.75,
+          "q": "Q4391501"
+        }
+      ],
+      "briefing": {
+        "en": "**Shot 12 — Over the Mountain of Death.** The last shot is the one Lucía has saved for the end credits: the road over Cerro de la Muerte, where the Pan-American Highway crosses the Talamanca at about 3,300 m, its highest point in the country. The name comes from the days when travellers crossed on foot or by mule and some died of cold in the fog. Today there are radio masts on the ridge, oak forest on the slopes, and on a good morning a view down to the Central Valley where the trip began.\n\nDiego climbs early, before the clouds, and Lucía rolls the camera one last time as San José spreads out ahead.\n\n*Navigation:* climb in the Valle del General before heading north; you need at least 12,500 ft to cross the ridge safely beside Cerro de la Muerte, with the highway below as your guide. Cross only in clear weather in the morning; if the pass is in cloud, go back down and fly around via the Pacific coast and Quepos instead. Descend over Cartago into the Central Valley. Tobías Bolaños lies in Pavas, west of San José, under the San José terminal airspace.",
+        "uk": "**Кадр 12 — Над Горою Смерті.** Останній кадр Лусія приберегла для фінальних титрів: дорогу через Серро-де-ла-Муерте, де Панамериканське шосе перетинає Таламанку на висоті близько 3300 м — у найвищій своїй точці в країні. Назва походить із тих часів, коли мандрівники переходили перевал пішки чи на мулах і дехто замерзав у тумані. Нині на хребті стоять радіощогли, на схилах росте дубовий ліс, а гарного ранку видно вниз до Центральної долини, де подорож почалася.\n\nДієго набирає висоту рано, поки немає хмар, і Лусія востаннє вмикає камеру, коли попереду розгортається Сан-Хосе.\n\n*Навігація:* набирайте висоту в долині Хенераль, перш ніж іти на північ; щоб безпечно перетнути хребет біля Серро-де-ла-Муерте, потрібно щонайменше 12 500 футів, а шосе внизу буде вам за орієнтир. Перетинайте лише в ясну погоду зранку; якщо перевал у хмарах, спустіться назад і облетіть через тихоокеанське узбережжя та Кепос. Знижуйтеся над Картаго в Центральну долину. Тобіас-Боланьос — у Павасі, на захід від Сан-Хосе, під термінальним районом Сан-Хосе."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arenal_Volcano",
+    "https://en.wikipedia.org/wiki/Precolumbian_chiefdom_settlements_with_stone_spheres_of_the_Diqu%C3%ADs"
+  ]
+}

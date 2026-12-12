@@ -1,0 +1,309 @@
+{
+  "id": "world-vfr-ro",
+  "countries": ["RO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Romania: The Vlaicu Cup — An Air Rally Around the Carpathians",
+    "uk": "Румунія: Кубок Влайку — авіаралі довкола Карпат"
+  },
+  "summary": {
+    "en": "Two young pilots enter a friendly air rally that circles Romania in honour of its aviation pioneers. Fifteen stages from Traian Vuia's Banat over Transylvanian castles, the painted monasteries of Bukovina, the Carpathian passes, the Danube and the Black Sea, to the field where Aurel Vlaicu fell in 1913.",
+    "uk": "Двоє молодих пілотів вирушають на дружнє авіаралі довкола Румунії на честь її піонерів авіації. П'ятнадцять етапів від Банату Траяна Вуї над трансільванськими замками, розписними монастирями Буковини, карпатськими перевалами, Дунаєм і Чорним морем — до поля, де 1913 року загинув Аурел Влайку."
+  },
+  "story": {
+    "en": "Romania gave the early history of flight more than its share of pioneers. Traian Vuia, born in the Banat, lifted his own monoplane off the ground near Paris in 1906. Aurel Vlaicu, a peasant's son from a village near Orăștie, built his aircraft in Bucharest and flew it in 1910, and Henri Coandă exhibited his strange jet-like machine in Paris the same year. Vlaicu dreamed of being the first to fly across the Carpathians. On 13 September 1913 he set out to try and crashed near Câmpina, at Bănești, where a monument stands today.\n\nThe Vlaicu Cup is an invented rally, but a lovely one: every September a handful of light aircraft fly around the whole country in fifteen stages and finish at Bănești on the anniversary. Each stage has a turning point to photograph from the air and a time window to land in. Nobody wins money, only a small bronze propeller and the right to tell the story for a year.\n\nThis year Ioana Mureșan, a glider pilot from Cluj who has just earned her powered licence, enters for the first time. Her navigator is Matei Stan, from a rival club in Brașov, who argued with her for a whole winter about route planning and then agreed to share a cockpit. They have a borrowed low-wing two-seater, a stack of paper charts and a promise to each other not to fight over the radio.\n\nThe rally runs clockwise: from the Banat past Corvin Castle and Alba Iulia, through Maramureș and the painted monasteries of Bukovina, down the gorges of the Eastern Carpathians to Brașov and Bran, across the Făgăraș mountains to Sibiu and the Olt valley, and then over the Danube to the Black Sea and the Delta before the final turn to the hills of Prahova. Fly the stages in order and help Ioana and Matei bring their aircraft to Bănești in time.",
+    "uk": "Румунія дала ранній історії польотів більше піонерів, ніж можна було б чекати. Траян Вуя, уродженець Банату, 1906 року відірвав від землі власний моноплан під Парижем. Аурел Влайку, селянський син із села біля Орештіє, збудував свій літак у Бухаресті й полетів на ньому 1910 року, а Анрі Коанде того ж року показав у Парижі свою дивну, схожу на реактивну, машину. Влайку мріяв першим перелетіти Карпати. 13 вересня 1913 року він вирушив у цю спробу й розбився біля Кимпіни, у Бенешті, де нині стоїть пам'ятник.\n\nКубок Влайку — ралі вигадане, але чудове: щовересня кілька легких літаків облітають усю країну за п'ятнадцять етапів і фінішують у Бенешті в річницю. На кожному етапі є поворотна точка, яку треба сфотографувати з повітря, і часове вікно для посадки. Грошей ніхто не виграє — лише маленький бронзовий пропелер і право цілий рік розповідати цю історію.\n\nЦього року вперше стартує Іоана Мурешан, планеристка з Клужа, яка щойно отримала свідоцтво пілота моторного літака. Її штурман — Матей Стан із суперницького клубу в Брашові, який цілу зиму сперечався з нею про прокладання маршрутів, а тоді погодився ділити кабіну. У них позичений двомісний низькоплан, стос паперових карт і обіцянка одне одному не сваритися в ефірі.\n\nРалі йде за годинниковою стрілкою: з Банату повз замок Корвінів і Алба-Юлію, через Марамуреш і розписні монастирі Буковини, ущелинами Східних Карпат до Брашова й Брана, через гори Фегераш до Сібіу й долини Олту, а тоді через Дунай до Чорного моря й Дельти — і останній поворот до пагорбів Прахови. Пролетіть етапи по черзі й допоможіть Іоані та Матею вчасно привести літак до Бенешті."
+  },
+  "legs": [
+    {
+      "from": "XLRBUZI",
+      "to": "LRDV",
+      "via": [
+        {
+          "name": { "en": "Corvin Castle, Hunedoara", "uk": "Замок Корвінів, Гунедоара" },
+          "lat": 45.7491,
+          "lon": 22.8883,
+          "q": "Q126576"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 1 — Vuia's country.** The rally starts on the plain of the Banat, near Timișoara, whose airport carries the name of Traian Vuia. Born in a Banat village in 1872, he flew a self-propelled monoplane of his own design near Paris in March 1906, one of the first such hops anywhere. Ioana takes off with shaking hands; Matei reads out the first turning point: Corvin Castle at Hunedoara, the great Gothic castle of the Hunyadi family, with its towers, drawbridge and steep coloured roofs above a river gorge. Then the short hop to Deva, where a ruined fortress crowns a volcanic hill above the town.\n\n*Navigation:* depart Buziaș eastbound across the Banat plain, then follow the Mureș valley east between the Poiana Ruscă mountains to the south and the Zarand hills to the north. Turn south-east to Hunedoara and photograph Corvin Castle from 1,500 ft above the town, then fly north-east to Săulești, west of Deva. Cruise 3,000 ft. Săulești is a grass strip in the Mureș valley; check the surface after rain.",
+        "uk": "**Етап 1 — Край Вуї.** Ралі стартує на рівнині Банату, біля Тімішоари, чий аеропорт носить ім'я Траяна Вуї. Народжений 1872 року в банатському селі, він у березні 1906 року під Парижем пролетів на моноплані власної конструкції, що злітав сам, — одна з перших таких спроб у світі. Іоана злітає з тремтячими руками; Матей читає першу поворотну точку: замок Корвінів у Гунедоарі, великий готичний замок роду Гуняді з вежами, підйомним мостом і крутими кольоровими дахами над річковою ущелиною. Далі короткий переліт до Деви, де руїни фортеці вінчають вулканічний пагорб над містом.\n\n*Навігація:* з Бузіаша на схід над рівниною Банату, далі долиною Муреша на схід між горами Пояна-Рускей на півдні й пагорбами Заранд на півночі. Поверніть на південний схід до Гунедоари й сфотографуйте замок Корвінів з 1500 футів над містом, тоді на північний схід до Сеулешті, на захід від Деви. Крейсерська 3000 футів. Сеулешті — трав'яна смуга в долині Муреша; після дощу перевірте покриття."
+      }
+    },
+    {
+      "from": "LRDV",
+      "to": "XLRSALI",
+      "via": [
+        {
+          "name": {
+            "en": "Coronation Cathedral and citadel, Alba Iulia",
+            "uk": "Собор Коронації й цитадель, Алба-Юлія"
+          },
+          "lat": 46.0684,
+          "lon": 23.5695,
+          "q": "Q1257623"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 2 — The peasant who flew.** East of Deva the rally passes Orăștie, and just beyond it the village where Aurel Vlaicu was born in 1882; today the village bears his name. Matei, who knows the story by heart, tells Ioana how Vlaicu studied engineering in Budapest and Munich and then built his first aircraft in Bucharest. The turning point is Alba Iulia, where the star-shaped citadel of Alba Carolina, built in the 18th century, encloses the Coronation Cathedral. Then north over the hills of Transylvania to Cluj, Ioana's home field.\n\n*Navigation:* fly east from Săulești along the Mureș valley past Orăștie at 2,500 ft, then north-east to Alba Iulia and photograph the citadel from 1,500 ft. Continue north over the Trascău hills and the Turda area to Sălicea, south-west of Cluj-Napoca, keeping clear of the Cluj control zone. Cruise 3,500 ft. Sălicea lies on a hilltop with a short paved runway; expect gusty wind and a sloping approach.",
+        "uk": "**Етап 2 — Селянин, що полетів.** На схід від Деви ралі минає Орештіє, а за ним — село, де 1882 року народився Аурел Влайку; тепер село носить його ім'я. Матей, який знає цю історію напам'ять, розповідає Іоані, як Влайку вчився на інженера в Будапешті й Мюнхені, а тоді збудував свій перший літак у Бухаресті. Поворотна точка — Алба-Юлія, де зіркоподібна цитадель Алба-Кароліна, зведена у XVIII столітті, обіймає собор Коронації. Далі на північ над пагорбами Трансільванії до Клужа, рідного аеродрому Іоани.\n\n*Навігація:* із Сеулешті на схід долиною Муреша повз Орештіє на 2500 футів, далі на північний схід до Алба-Юлії, сфотографуйте цитадель з 1500 футів. Далі на північ над пагорбами Трескеу й районом Турди до Селічі, на південний захід від Клуж-Напоки, не заходячи в зону Клужа. Крейсерська 3500 футів. Селіча лежить на пагорбі, смуга коротка, бетонна; чекайте поривчастого вітру й похилого заходу."
+      }
+    },
+    {
+      "from": "XLRSALI",
+      "to": "LRBM",
+      "via": [
+        {
+          "name": { "en": "Bánffy Castle, Bonțida", "uk": "Замок Банфі, Бонціда" },
+          "lat": 46.91,
+          "lon": 23.81,
+          "q": "Q843132"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 3 — The Versailles of Transylvania.** North of Cluj lies Bonțida, where the Bánffy family built a grand Baroque castle once called the Versailles of Transylvania; ruined in the Second World War, it is slowly coming back to life as a heritage centre and festival ground. Matei photographs it in one pass and grins: they are ahead of the time window. Then the rally climbs over the forested Someș hills to Baia Mare, an old gold and silver mining town at the foot of the volcanic Gutâi mountains, the gateway to Maramureș.\n\n*Navigation:* fly north-east from Sălicea around the Cluj control zone to Bonțida in the Someș valley at 2,000 ft. Continue north over the Someș hills and along the Someș river past Dej, then north-west to Baia Mare. Cruise 3,500 ft. Baia Mare airport lies west of the city in the valley, with mountains rising steeply to the north and east.",
+        "uk": "**Етап 3 — Трансільванський Версаль.** На північ від Клужа лежить Бонціда, де рід Банфі звів величний бароковий замок, який колись називали Трансільванським Версалем; зруйнований у Другу світову війну, він поволі оживає як центр спадщини й місце фестивалів. Матей фотографує його з одного заходу й усміхається: вони випереджають часове вікно. Далі ралі піднімається над лісистими пагорбами Сомешу до Бая-Маре — старого міста видобутку золота й срібла біля підніжжя вулканічних гір Гутій, воріт до Марамурешу.\n\n*Навігація:* із Селічі на північний схід в обхід зони Клужа до Бонціди в долині Сомешу на 2000 футів. Далі на північ над пагорбами Сомешу й уздовж річки повз Деж, тоді на північний захід до Бая-Маре. Крейсерська 3500 футів. Аеропорт Бая-Маре лежить на захід від міста в долині, гори круто здіймаються на півночі й сході."
+      }
+    },
+    {
+      "from": "LRBM",
+      "to": "LRFL",
+      "via": [
+        {
+          "name": { "en": "Merry Cemetery, Săpânța", "uk": "Веселий цвинтар, Сепинца" },
+          "lat": 47.9711,
+          "lon": 23.6947
+        },
+        {
+          "name": { "en": "Rodna Mountains National Park", "uk": "Національний парк «Родна»" },
+          "lat": 47.54,
+          "lon": 24.735,
+          "q": "Q663484"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 4 — Blue crosses and wooden spires.** Maramureș is the land of wood: carved gates, haystacks and tall wooden churches whose shingled spires are listed by UNESCO. The turning point here is the Merry Cemetery at Săpânța, near the Tisza, where from the 1930s the local carver Stan Ioan Pătraș began to make bright blue crosses painted with scenes from the lives of the dead and funny verses about them. Then east along the Iza valley under the Rodna mountains, whose highest peak, Pietrosul Rodnei, rises above 2,300 metres, to Floreni near Vatra Dornei.\n\n*Navigation:* climb out of Baia Mare north over the Gutâi pass (about 3,200 ft; cruise 5,000 ft) to Săpânța in the Tisza valley; stay south of the river, which is the border. Turn south-east up the Iza valley past the wooden churches of Ieud and Bogdan Vodă, then cross the Prislop pass, keeping the Rodna peaks to your right. Descend along the Bistrița valley to Floreni, a short paved strip in a mountain basin at about 2,900 ft; mind density altitude on warm days.",
+        "uk": "**Етап 4 — Сині хрести й дерев'яні шпилі.** Марамуреш — край дерева: різьблені брами, копиці сіна й високі дерев'яні церкви з ґонтовими шпилями, внесені до списку ЮНЕСКО. Поворотна точка тут — Веселий цвинтар у Сепинці біля Тиси, де з 1930-х місцевий різьбяр Стан Іоан Петраш почав робити яскраво-сині хрести, розписані сценами з життя померлих і жартівливими віршами про них. Далі на схід долиною Ізи під горами Родна, чия найвища вершина, П'єтросул-Родней, здіймається понад 2300 метрів, до Флорень біля Ватра-Дорней.\n\n*Навігація:* з Бая-Маре наберіть висоту на північ над перевалом Гутій (близько 3200 футів; крейсерська 5000) до Сепинци в долині Тиси; тримайтеся південніше річки — вона є кордоном. Поверніть на південний схід угору долиною Ізи повз дерев'яні церкви Єуда й Богдан-Воде, тоді перетніть перевал Прислоп, лишаючи вершини Родни праворуч. Знижуйтеся долиною Бистриці до Флорень — короткої бетонної смуги в гірській улоговині на висоті близько 2900 футів; у спеку зважайте на висоту за густиною."
+      }
+    },
+    {
+      "from": "LRFL",
+      "to": "XLRFRAT",
+      "via": [
+        {
+          "name": { "en": "Voroneț Monastery", "uk": "Монастир Воронець" },
+          "lat": 47.5172,
+          "lon": 25.8642
+        },
+        {
+          "name": { "en": "Humor Monastery", "uk": "Монастир Гумор" },
+          "lat": 47.5931,
+          "lon": 25.8569,
+          "q": "Q1048112"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 5 — The painted walls.** Bukovina's painted churches are listed by UNESCO, and their outer walls are covered with frescoes that have survived five centuries of rain and snow. Voroneț, founded by Prince Stephen the Great in 1488, is famous for its Last Judgment on the western wall and for a deep blue colour so particular that it is called Voroneț blue. Humor, a few miles north, is painted mostly in warm reds. Ioana circles slowly so Matei can photograph both; they lose two minutes and do not care. The stage ends at Frătăuți, near Rădăuți, with Putna Monastery, where Stephen the Great is buried, hidden in the hills to the west.\n\n*Navigation:* fly east from Floreni along the Bistrița and Moldova valleys towards Câmpulung Moldovenesc (cruise 4,500 ft over the ridges), then descend to Gura Humorului. Photograph Voroneț south of the town and Humor to the north from 1,500 ft. Continue north over the Bukovina hills to Frătăuți, a grass strip in farmland west of Rădăuți; keep the Suceava zone to the east.",
+        "uk": "**Етап 5 — Розписані стіни.** Розписні церкви Буковини внесено до списку ЮНЕСКО, а їхні зовнішні стіни вкриті фресками, які пережили п'ять століть дощу й снігу. Воронець, заснований господарем Штефаном Великим 1488 року, славиться Страшним судом на західній стіні й таким особливим глибоким синім, що його називають «синім Воронця». Гумор, за кілька миль на північ, розписаний переважно теплими червоними барвами. Іоана повільно кружляє, щоб Матей сфотографував обидва; вони втрачають дві хвилини, і їм байдуже. Етап закінчується у Фретеуць біля Редеуць, а в пагорбах на заході ховається монастир Путна, де похований Штефан Великий.\n\n*Навігація:* з Флорень на схід долинами Бистриці й Молдови в бік Кимпулунг-Молдовенеська (над хребтами крейсерська 4500 футів), тоді знижуйтеся до Гура-Гуморулуй. Сфотографуйте Воронець на південь від міста й Гумор на північ з 1500 футів. Далі на північ над буковинськими пагорбами до Фретеуць — трав'яної смуги серед полів на захід від Редеуць; зону Сучави лишайте на сході."
+      }
+    },
+    {
+      "from": "XLRFRAT",
+      "to": "XLRDUMB",
+      "via": [
+        {
+          "name": { "en": "Neamț Monastery", "uk": "Нямецький монастир" },
+          "lat": 47.2696,
+          "lon": 26.2014,
+          "q": "Q598550"
+        },
+        {
+          "name": { "en": "Lake Izvorul Muntelui (Bicaz)", "uk": "Озеро Ізворул-Мунтелуй (Біказ)" },
+          "lat": 47.0196,
+          "lon": 26.0541,
+          "q": "Q854060"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 6 — The holy mountain.** South of Bukovina lies the old heart of Moldavia, with its monasteries scattered in the forests. Neamț Monastery, one of the oldest and largest in Romania, sits in a wooded valley like a walled town. Beyond it rises Ceahlău, a mountain of rock towers that local people long called sacred, mirrored in the long blue lake of Izvorul Muntelui behind the Bicaz dam. Matei misreads the time window and they have to orbit the lake twice; Ioana says nothing, which Matei finds worse than shouting.\n\n*Navigation:* fly south-east from Frătăuți over the Suceava plateau, staying clear of the Suceava control zone, to Târgu Neamț and Neamț Monastery at 2,500 ft. Then south along the edge of the mountains to the Bistrița valley and the Bicaz lake, keeping Ceahlău (1,907 m) to your right. Follow the Bistrița downstream to Piatra Neamț. Cruise 4,000 ft. Dumbrava Roșie is a grass strip on the valley floor east of the town.",
+        "uk": "**Етап 6 — Свята гора.** На південь від Буковини лежить давнє серце Молдови з монастирями, розкиданими по лісах. Нямецький монастир, один із найстаріших і найбільших у Румунії, стоїть у лісистій долині, мов обнесене мурами місто. За ним здіймається Чахлеу — гора зі скельними вежами, яку місцеві здавна вважали священною; вона віддзеркалюється в довгому синьому озері Ізворул-Мунтелуй за греблею Біказ. Матей неправильно прочитує часове вікно, і доводиться двічі кружляти над озером; Іоана мовчить, і для Матея це гірше за крик.\n\n*Навігація:* з Фретеуць на південний схід над Сучавським плато, оминаючи зону Сучави, до Тиргу-Нямц і Нямецького монастиря на 2500 футів. Далі на південь краєм гір до долини Бистриці й озера Біказ, лишаючи Чахлеу (1907 м) праворуч. Вниз за течією Бистриці до П'ятра-Нямц. Крейсерська 4000 футів. Думбрава-Рошіє — трав'яна смуга на дні долини на схід від міста."
+      }
+    },
+    {
+      "from": "XLRDUMB",
+      "to": "XLR0004",
+      "via": [
+        {
+          "name": { "en": "Red Lake and the Bicaz Gorges", "uk": "Червоне озеро й ущелина Біказ" },
+          "lat": 46.7893,
+          "lon": 25.7869,
+          "q": "Q1029508"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 7 — The drowned forest.** The road from Moldavia into Transylvania squeezes through the Bicaz Gorges, limestone walls hundreds of metres high with the river and the road at the bottom. At the western end lies the Red Lake, formed in the 19th century when a landslide dammed a stream; the stumps of the drowned spruce forest still stand in the water. Ioana, the glider pilot, explains to Matei how the wind spills over the ridge here and what the clouds tell her about it. For the first time Matei writes something she says into his notebook.\n\n*Navigation:* fly west from Dumbrava Roșie up the Bicaz valley; do not fly into the narrow gorge itself — stay above the ridges at 5,500 ft or more and follow the road from above. Pass the Red Lake, then cross the Hășmaș mountains and descend into the Gheorgheni basin to Remetea. Remetea has a paved runway in the wide basin at about 2,500 ft; the mountains around it make the air turbulent in westerly winds.",
+        "uk": "**Етап 7 — Затоплений ліс.** Дорога з Молдови до Трансільванії протискається ущелиною Біказ — вапняковими стінами заввишки в сотні метрів із річкою й дорогою на дні. На західному кінці лежить Червоне озеро, що утворилося в XIX столітті, коли зсув загатив потік; пні затопленого ялинового лісу досі стирчать із води. Іоана-планеристка пояснює Матею, як вітер переливається тут через хребет і що про це кажуть їй хмари. Уперше Матей записує щось із її слів до свого записника.\n\n*Навігація:* з Думбрава-Рошіє на захід угору долиною Біказу; не залітайте в саму вузьку ущелину — тримайтеся над хребтами на 5500 футів або вище й стежте за дорогою згори. Пройдіть Червоне озеро, далі перетніть гори Хешмаш і знижуйтеся в улоговину Георгені до Ремети. Ремета має бетонну смугу в широкій улоговині на висоті близько 2500 футів; гори довкола роблять повітря турбулентним при західному вітрі."
+      }
+    },
+    {
+      "from": "XLR0004",
+      "to": "LRSP",
+      "via": [
+        {
+          "name": { "en": "Ciomadul and Lake Saint Anne", "uk": "Чомадул і озеро Святої Анни" },
+          "lat": 46.13,
+          "lon": 25.88,
+          "q": "Q874092"
+        },
+        {
+          "name": { "en": "Prejmer fortified church", "uk": "Укріплена церква в Преймері" },
+          "lat": 45.7208,
+          "lon": 25.7744
+        },
+        {
+          "name": { "en": "Black Church, Brașov", "uk": "Чорна церква, Брашов" },
+          "lat": 45.641,
+          "lon": 25.588,
+          "q": "Q910124"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 8 — Crater, fortress, black church.** South of Remetea the Olt valley runs between volcanic hills, and in the crater of Ciomadul, the youngest volcano in the Carpathians, lies Lake Saint Anne, a perfectly round lake in the forest. Then the land of the Transylvanian Saxons: villages built around fortified churches, where the whole community could retreat behind thick walls in times of raids. Prejmer, with rows of storage rooms built into its ring wall, is listed by UNESCO. The last turning point is the Black Church of Brașov, the largest Gothic church in the region, which got its name after a great fire in 1689 blackened its walls. Matei's club is in Brașov; he waves at the hangar.\n\n*Navigation:* fly south from Remetea along the Olt valley past Miercurea Ciuc at 3,500 ft and circle Ciomadul and the crater lake beside the valley. Continue south into the Brașov basin to Prejmer, then west to Brașov and photograph the Black Church from 2,000 ft over the old town, keeping clear of the Brașov-Ghimbav zone. Sânpetru is a grass field north of the city at the foot of the Sânpetru hill, used by gliders.",
+        "uk": "**Етап 8 — Кратер, фортеця, чорна церква.** На південь від Ремети долина Олту тягнеться між вулканічними пагорбами, а в кратері Чомадула, наймолодшого вулкана Карпат, лежить озеро Святої Анни — ідеально кругле озеро серед лісу. Далі край трансільванських саксів: села, збудовані довкола укріплених церков, за товстими мурами яких під час набігів могла сховатися вся громада. Преймер із рядами комор, вбудованих у кільцевий мур, внесено до списку ЮНЕСКО. Остання поворотна точка — Чорна церква Брашова, найбільший готичний храм регіону, що отримав свою назву після великої пожежі 1689 року, яка зачорнила його стіни. Клуб Матея — у Брашові; він махає ангару.\n\n*Навігація:* з Ремети на південь долиною Олту повз Меркуря-Чук на 3500 футів, зробіть коло над Чомадулом і кратерним озером поруч із долиною. Далі на південь у Брашовську улоговину до Преймера, тоді на захід до Брашова, сфотографуйте Чорну церкву з 2000 футів над старим містом, оминаючи зону Брашов-Гимбав. Синпетру — трав'яне поле на північ від міста біля підніжжя однойменного пагорба, яким користуються планеристи."
+      }
+    },
+    {
+      "from": "LRSP",
+      "to": "LRCD",
+      "via": [
+        {
+          "name": { "en": "Bran Castle", "uk": "Замок Бран" },
+          "lat": 45.515,
+          "lon": 25.3671,
+          "q": "Q390275"
+        },
+        {
+          "name": {
+            "en": "Moldoveanu Peak, Făgăraș Mountains",
+            "uk": "Вершина Молдовяну, гори Фегераш"
+          },
+          "lat": 45.5994,
+          "lon": 24.7362,
+          "q": "Q746524"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 9 — The wall of the Carpathians.** Bran Castle stands on a rock above the pass between Transylvania and Wallachia, a medieval customs fortress that the world knows as Dracula's castle, although the novel never names it. Then the rally runs west along the north face of the Făgăraș mountains, the highest range in Romania, crowned by Moldoveanu at 2,544 metres. The Transfăgărășan road climbs over them in loops to the glacial lake of Bâlea. This is the wall Vlaicu wanted to cross. Ioana flies the whole range in smooth air, and Sibiu waits at the end, the old Saxon city of Hermannstadt, European Capital of Culture in 2007.\n\n*Navigation:* fly south-west from Sânpetru to Bran at 4,000 ft, staying north of the high Bucegi and Piatra Craiului ridges. Then west along the northern foothills of the Făgăraș range, passing beside Moldoveanu and not over it, at 6,500 ft or higher; expect strong turbulence and downdrafts in southerly wind. Descend west to Sibiu and stay clear of its control zone. Măgura is a short grass strip south of the city near Cisnădie.",
+        "uk": "**Етап 9 — Стіна Карпат.** Замок Бран стоїть на скелі над перевалом між Трансільванією та Валахією — середньовічна митна фортеця, яку світ знає як замок Дракули, хоч роман ніде його не називає. Далі ралі йде на захід уздовж північного схилу гір Фегераш, найвищого хребта Румунії, увінчаного вершиною Молдовяну заввишки 2544 метри. Трансфегерашське шосе петлями піднімається через них до льодовикового озера Беля. Ось стіна, яку хотів перелетіти Влайку. Іоана проходить увесь хребет у спокійному повітрі, а на фініші чекає Сібіу — старе саксонське місто Германштадт, Культурна столиця Європи 2007 року.\n\n*Навігація:* із Синпетру на південний захід до Брана на 4000 футів, на північ від високих хребтів Бучеджі та П'ятра-Краюлуй. Далі на захід уздовж північних передгір'їв Фегерашу, проходячи поруч із Молдовяну, а не над ним, на 6500 футів або вище; при південному вітрі чекайте сильної турбулентності й низхідних потоків. Знижуйтеся на захід до Сібіу, обходячи його контрольовану зону. Мегура — коротка трав'яна смуга на південь від міста біля Чіснедіє."
+      }
+    },
+    {
+      "from": "LRCD",
+      "to": "LRPT",
+      "via": [
+        {
+          "name": { "en": "Cozia Monastery, Olt valley", "uk": "Монастир Козія, долина Олту" },
+          "lat": 45.2716,
+          "lon": 24.3155,
+          "q": "Q3320280"
+        },
+        {
+          "name": { "en": "Poenari Castle", "uk": "Фортеця Поєнарі" },
+          "lat": 45.3539,
+          "lon": 24.6352,
+          "q": "Q1013551"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 10 — Through the gap.** The Olt is the only river that cuts right through the Southern Carpathians, and its gorge at the Turnu Roșu pass is the gate from Transylvania to Wallachia. In the gorge stands Cozia Monastery, founded by Prince Mircea the Elder in 1388 and his burial place. East of it, on a cliff above the Argeș valley, cling the ruins of Poenari, the mountain fortress of Vlad III, the prince remembered as Vlad the Impaler. Just above it the Vidraru dam holds back a long mountain lake. Matei photographs the fortress, then the dam, and Ioana steers down the valley to Pitești.\n\n*Navigation:* fly south from Măgura to the Olt valley and follow the river through the Turnu Roșu gorge, staying above the valley walls at 4,500 ft (the Cozia massif rises to 1,668 m to the east). Pass Cozia Monastery, then turn east over the foothills to the Argeș valley, Poenari and the Vidraru lake. Follow the Argeș south to Pitești. Geamăna is a grass strip south-west of the city.",
+        "uk": "**Етап 10 — Крізь пролом.** Олт — єдина річка, що прорізає Південні Карпати наскрізь, і її ущелина біля перевалу Турну-Рошу — це брама з Трансільванії до Валахії. В ущелині стоїть монастир Козія, заснований господарем Мірчею Старим 1388 року, — місце його поховання. На схід від нього, на скелі над долиною Арджешу, чіпляються руїни Поєнарі, гірської фортеці Влада III, якого пам'ятають як Влада Цепеша. Трохи вище гребля Відрару стримує довге гірське озеро. Матей фотографує фортецю, потім греблю, і Іоана веде літак долиною до Пітешті.\n\n*Навігація:* з Мегури на південь до долини Олту і вздовж річки крізь ущелину Турну-Рошу, тримаючись вище за стіни долини на 4500 футів (масив Козія на сході здіймається до 1668 м). Пройдіть монастир Козія, тоді поверніть на схід над передгір'ями до долини Арджешу, Поєнарі й озера Відрару. Вниз Арджешем на південь до Пітешті. Джямене — трав'яна смуга на південний захід від міста."
+      }
+    },
+    {
+      "from": "LRPT",
+      "to": "XLRCN",
+      "via": [
+        {
+          "name": { "en": "Chindia Tower, Târgoviște", "uk": "Вежа Кіндія, Тирговіште" },
+          "lat": 44.9303,
+          "lon": 25.4569
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 11 — The capital of pioneers.** Târgoviște, the old princely capital of Wallachia, keeps the Chindia Tower rising above the ruins of the princely court. Then the rally descends to Bucharest, the city of Romania's pioneers. Here, in June 1910, Aurel Vlaicu first flew his Vlaicu I at Cotroceni. Henri Coandă, born in Bucharest in 1886, gave his name to the Coandă effect and to the country's main airport at Otopeni. Ioana and Matei land at Clinceni, a small field south-west of the city, and spend the evening arguing happily over a map of the Danube.\n\n*Navigation:* fly east from Pitești across the Wallachian plain to Târgoviște at 2,500 ft and circle the Chindia Tower. Then south-east to Clinceni, staying well outside the Bucharest Otopeni and Băneasa control zones and below the TMA; check the current airspace before departure. Clinceni has a paved runway among fields and lakes south-west of the city; expect busy club traffic.",
+        "uk": "**Етап 11 — Столиця піонерів.** Тирговіште, стара господарська столиця Валахії, зберегло вежу Кіндія, що здіймається над руїнами господарського двору. Далі ралі спускається до Бухареста, міста румунських піонерів. Тут у червні 1910 року Аурел Влайку вперше піднявся на своєму «Влайку I» в Котрочені. Анрі Коанде, народжений у Бухаресті 1886 року, дав своє ім'я ефекту Коанде й головному аеропорту країни в Отопені. Іоана й Матей сідають у Клінчені, на невеликому полі на південний захід від міста, і весь вечір радісно сперечаються над картою Дунаю.\n\n*Навігація:* з Пітешті на схід над Валаською рівниною до Тирговіште на 2500 футів, зробіть коло над вежею Кіндія. Далі на південний схід до Клінчені, тримаючись далеко поза контрольованими зонами Бухарест-Отопені й Беняса та нижче ТМА; перед вильотом перевірте чинний повітряний простір. Клінчені має бетонну смугу серед полів і озер на південний захід від міста; чекайте жвавого клубного руху."
+      }
+    },
+    {
+      "from": "XLRCN",
+      "to": "LRTZ",
+      "via": [
+        {
+          "name": { "en": "Danube at Cernavodă", "uk": "Дунай біля Чорнаводи" },
+          "lat": 44.34,
+          "lon": 28.01
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 12 — The great river.** The longest stage of the rally crosses the Bărăgan, a flat steppe of wheat and sunflowers stretching to the horizon, until the Danube appears: a wide brown river with marshy islands and side arms. At Cernavodă the engineer Anghel Saligny built a railway bridge over the Danube that opened in 1895, a record-breaking structure in its day that still stands beside the newer crossing. Beyond the river lies Dobruja, dry hills and vineyards, and then the Black Sea. Ioana sees the sea from the air for the first time in her life and goes quiet for a full minute.\n\n*Navigation:* fly east from Clinceni across the Bărăgan plain at 2,500 ft, staying south of the Bucharest TMA. Cross the Danube at Cernavodă, keeping clear of the nuclear power plant east of the town (overflight is prohibited; check the restricted area), then fly south-east over Dobruja to the coast south of Constanța. Tuzla has a paved runway near the shore; expect a sea breeze in the afternoon.",
+        "uk": "**Етап 12 — Велика ріка.** Найдовший етап ралі перетинає Бераган — рівний степ пшениці й соняшників аж до обрію, — поки не з'являється Дунай: широка бура ріка з болотистими островами й протоками. У Чорнаводі інженер Анґел Салігни збудував залізничний міст через Дунай, відкритий 1895 року, — рекордну на той час споруду, яка досі стоїть поруч із новішою переправою. За рікою лежить Добруджа, сухі пагорби й виноградники, а далі Чорне море. Іоана вперше в житті бачить море з повітря й на цілу хвилину замовкає.\n\n*Навігація:* з Клінчені на схід над рівниною Бераган на 2500 футів, південніше ТМА Бухареста. Перетніть Дунай біля Чорнаводи, тримаючись далеко від атомної електростанції на схід від міста (проліт над нею заборонено, перевірте зону обмежень), далі на південний схід над Добруджею до узбережжя на південь від Констанци. Тузла має бетонну смугу біля берега; по обіді чекайте морського бризу."
+      }
+    },
+    {
+      "from": "LRTZ",
+      "to": "LRTC",
+      "via": [
+        {
+          "name": { "en": "Constanța Casino", "uk": "Казино в Констанці" },
+          "lat": 44.1735,
+          "lon": 28.6625
+        },
+        { "name": { "en": "Histria", "uk": "Істрія" }, "lat": 44.5475, "lon": 28.7747 }
+      ],
+      "briefing": {
+        "en": "**Stage 13 — Greeks and pelicans.** The rally follows the coast north past Constanța, the ancient Tomis, where the Art Nouveau casino stands on the seafront above the old harbour. Further north, on the shore of Lake Sinoe, lie the ruins of Histria, founded by Greek colonists in the 7th century BC and the oldest town on Romanian soil. Here the Danube Delta Biosphere Reserve begins, listed by UNESCO: reed beds, lakes and channels without end, home to great white pelicans. Matei spots a flock below them, wheeling in a thermal like gliders, and Ioana laughs: she has been telling him about thermals for a week.\n\n*Navigation:* fly north along the coast from Tuzla at 1,500 ft past Constanța, staying east of the Mihail Kogălniceanu control zone (contact them as required). Continue north to Histria on the lagoon shore. Over the reserve keep at least 1,500 ft to avoid disturbing the birds. Then north-west to Tulcea on the Danube. Tulcea airport lies south of the city with a long paved runway.",
+        "uk": "**Етап 13 — Греки й пелікани.** Ралі йде узбережжям на північ повз Констанцу, античний Томіс, де на набережній над старою гаванню стоїть казино в стилі модерн. Далі на північ, на березі озера Сіное, лежать руїни Істрії — заснованої грецькими колоністами в VII столітті до н. е., найдавнішого міста на румунській землі. Тут починається біосферний заповідник «Дельта Дунаю», внесений до списку ЮНЕСКО: нескінченні очерети, озера й протоки, дім рожевих пеліканів. Матей помічає внизу зграю, що кружляє в термічному потоці, мов планери, і Іоана сміється: вона тиждень розповідала йому про терміки.\n\n*Навігація:* з Тузли на північ уздовж узбережжя на 1500 футів повз Констанцу, на схід від зони Міхаїл-Когелнічану (виходьте з нею на зв'язок за потреби). Далі на північ до Істрії на березі лагуни. Над заповідником тримайте щонайменше 1500 футів, щоб не тривожити птахів. Потім на північний захід до Тулчі на Дунаї. Аеропорт Тулча лежить на південь від міста, смуга довга, бетонна."
+      }
+    },
+    {
+      "from": "LRTC",
+      "to": "XLRVDNI",
+      "via": [
+        {
+          "name": { "en": "Galați on the Danube", "uk": "Галац на Дунаї" },
+          "lat": 45.435,
+          "lon": 28.05
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 14 — Up the Danube.** At Tulcea the Danube divides into the three arms that carry it through the Delta to the sea. The rally now turns west and follows the river upstream past the old Danube ports of Galați and Brăila, where sea-going ships once loaded the grain of the plains. To the south the low, worn hills of the Măcin mountains, among the oldest in Romania, rise from the steppe. It is a short, quiet stage, and Ioana lets Matei take the controls for the first time. He flies straight and level, very carefully, and pretends not to be proud of it.\n\n*Navigation:* fly west from Tulcea along the Danube at 2,000 ft with the Măcin hills to your left. Pass Galați, staying south of the river: the borders with Moldova and Ukraine lie just to the north and east. Then follow the Danube south-west towards Brăila. Vădeni is a short grass strip on the plain west of Brăila; check the surface and look out for agricultural aircraft.",
+        "uk": "**Етап 14 — Угору Дунаєм.** У Тулчі Дунай ділиться на три рукави, які несуть його крізь Дельту до моря. Тепер ралі повертає на захід і йде проти течії повз старі дунайські порти Галац і Бреїлу, де колись морські кораблі вантажили зерно з рівнин. На півдні зі степу здіймаються низькі, стерті часом пагорби гір Мечин, одних із найдавніших у Румунії. Це короткий тихий етап, і Іоана вперше дає Матеєві штурвал. Він веде літак рівно, дуже обережно, і вдає, що зовсім не пишається собою.\n\n*Навігація:* з Тулчі на захід уздовж Дунаю на 2000 футів, пагорби Мечин ліворуч. Пройдіть Галац, тримаючись південніше річки: кордони з Молдовою та Україною зовсім поруч на півночі й сході. Далі вздовж Дунаю на південний захід до Бреїли. Вадень — коротка трав'яна смуга на рівнині на захід від Бреїли; перевірте покриття й остерігайтеся сільськогосподарських літаків."
+      }
+    },
+    {
+      "from": "XLRVDNI",
+      "to": "XLRBANE",
+      "via": [
+        {
+          "name": { "en": "Mud volcanoes of Buzău", "uk": "Грязьові вулкани Бузеу" },
+          "lat": 45.3394,
+          "lon": 26.7108
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 15 — The crossing he never finished.** The last stage turns towards the mountains. In the hills above Buzău, the mud volcanoes of Pâclele bubble grey mud out of small cones in a bare, lunar landscape. Then the Prahova hills and Câmpina. On 13 September 1913 Aurel Vlaicu took off to attempt the first flight across the Carpathians in his new Vlaicu II and crashed near here, at Bănești; he was thirty years old. A monument marks the place. Ioana and Matei land inside the time window, the last crew home, and lay their turning-point photographs at the foot of the monument. They do not win the bronze propeller. They agree to enter again next year, in the same cockpit.\n\n*Navigation:* fly west from Vădeni across the plain to Buzău at 2,500 ft, then north-west into the sub-Carpathian hills to the mud volcanoes (about 1,000 ft above the plain; cruise 3,500 ft). Continue west along the foothills to the Prahova valley near Câmpina. Bănești is a grass strip on a hillside terrace; the mountains rise to the north, so plan the approach carefully and watch for turbulence.",
+        "uk": "**Етап 15 — Переліт, який він не завершив.** Останній етап повертає до гір. На пагорбах над Бузеу грязьові вулкани Пеклеле вибулькують сіру грязь із маленьких конусів у голому місячному краєвиді. Далі пагорби Прахови й Кимпіна. 13 вересня 1913 року Аурел Влайку злетів на своєму новому «Влайку II», щоб уперше перелетіти Карпати, і розбився неподалік, біля Бенешті; йому було тридцять років. Місце позначає пам'ятник. Іоана й Матей сідають у межах часового вікна, останнім екіпажем, і кладуть фотографії поворотних точок до підніжжя пам'ятника. Бронзового пропелера вони не виграють. Зате домовляються стартувати знову наступного року — у тій самій кабіні.\n\n*Навігація:* з Вадень на захід над рівниною до Бузеу на 2500 футів, далі на північний захід у прикарпатські пагорби до грязьових вулканів (близько 1000 футів над рівниною; крейсерська 3500). Далі на захід передгір'ями до долини Прахови біля Кимпіни. Бенешті — трав'яна смуга на терасі схилу; на півночі здіймаються гори, тож ретельно плануйте захід і зважайте на турбулентність."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aurel_Vlaicu",
+    "https://en.wikipedia.org/wiki/Traian_Vuia",
+    "https://en.wikipedia.org/wiki/Henri_Coand%C4%83",
+    "https://en.wikipedia.org/wiki/Vorone%C8%9B_Monastery",
+    "https://en.wikipedia.org/wiki/Anghel_Saligny_Bridge"
+  ]
+}

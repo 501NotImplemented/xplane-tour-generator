@@ -1,0 +1,183 @@
+{
+  "id": "world-vfr-gulf",
+  "countries": ["KW", "SA", "BH", "QA", "AE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Gulf Coast: The Captain's Pearl Necklace",
+    "uk": "Узбережжя Перської затоки: Перлове намисто капітана"
+  },
+  "summary": {
+    "en": "A Kuwaiti pilot inherits a necklace of eleven pearls, each from a different pearling bank, and flies down the Gulf coast to find where they came from. Eleven legs through Kuwait, Saudi Arabia, Bahrain, Qatar and the Emirates, from the towers of Kuwait City to the first airport of the Gulf at Sharjah.",
+    "uk": "Кувейтська пілотеса отримує в спадок намисто з одинадцяти перлин, кожна з іншої перлової банки, і летить уздовж узбережжя Перської затоки, щоб дізнатися, звідки вони. Одинадцять етапів через Кувейт, Саудівську Аравію, Бахрейн, Катар та Емірати — від веж Ель-Кувейту до першого аеропорту Затоки в Шарджі."
+  },
+  "story": {
+    "en": "Dana Al Sabbagh flies cargo out of Kuwait, but the small velvet box her grandmother left her has nothing to do with aircraft. Inside lies a necklace of eleven pearls, slightly uneven, each one a different shade of cream and silver, and a folded note in her great-grandfather's hand. He was a nakhoda, a pearling captain, who took his boat down the Gulf every summer in the 1920s for the long diving season, and he chose one pearl from every bank and harbour where his crew worked.\n\nThe note lists them in order, from Kuwait to the islands off Abu Dhabi, with a word or two for each: the reef, the port, the friend who sold him water. The pearling world he knew collapsed within a few years. Cultured pearls from Japan and the Great Depression emptied the markets in the 1930s, and soon after, oil changed every town on his list beyond recognition.\n\nDana decides to fly the list. It takes her through five countries in a week: past the towers of Kuwait City and down the Saudi coast, over the causeway to Bahrain and its pearling path, across to the old pearl town of Zubarah in Qatar and the inland sea of Khor Al Adaid, then out over the water to the islands where the richest banks lay. The journey ends at Sharjah, where in 1932 British airliners began to land on their way to India, at the first airport the Gulf ever had.\n\nEach leg is one pearl and one line of the old captain's note. Fly them in order and string the story back together.",
+    "uk": "Дана аль-Саббаг літає на вантажних рейсах із Кувейту, але оксамитова скринька, яку їй залишила бабуся, не має до літаків жодного стосунку. Усередині — намисто з одинадцяти перлин, трохи нерівних, кожна свого відтінку — від кремового до сріблястого, і складена записка, написана рукою прадіда. Він був накхудою, капітаном перлового судна: у 1920-х щоліта водив свій човен униз Затокою на довгий сезон пірнання і з кожної банки та гавані, де працювала його команда, вибирав по одній перлині.\n\nЗаписка перелічує їх по черзі, від Кувейту до островів біля Абу-Дабі, по слову-два про кожну: риф, порт, друг, що продав йому воду. Світ перлового промислу, який він знав, обвалився за кілька років. Культивовані японські перли й Велика депресія спустошили ринки в 1930-х, а невдовзі нафта до невпізнанності змінила кожне місто з його списку.\n\nДана вирішує пролетіти цей список. За тиждень він проведе її через п'ять країн: повз вежі Ель-Кувейту й уздовж саудівського узбережжя, мостом-дамбою до Бахрейну з його Перловим шляхом, далі до старого перлового міста Зубара в Катарі й внутрішнього моря Хор-ель-Удейд, а потім над водою до островів, де лежали найбагатші банки. Подорож закінчується в Шарджі, де 1932 року почали сідати британські авіалайнери на шляху до Індії, — у першому аеропорту, який будь-коли мала Затока.\n\nКожен етап — одна перлина й один рядок старої капітанської записки. Пролетіть їх по черзі й знову нанижіть історію на нитку."
+  },
+  "legs": [
+    {
+      "from": "OKDI",
+      "to": "XOK0003",
+      "via": [
+        {
+          "name": { "en": "Kuwait Towers", "uk": "Кувейтські вежі" },
+          "lat": 29.3897,
+          "lon": 48.0033
+        }
+      ],
+      "briefing": {
+        "en": "**Pearl 1 — the home port.** \"Kuwait, the first and the last,\" says the note. Every pearling season began and ended in the harbour of Kuwait Town, where the boats were built of teak brought from India and the families waited on the beach for the fleet to come home at the end of summer. Dana's first pearl is the palest of the eleven.\n\nShe starts from the desert airfield of Udairi in the north and flies to the coast, past the three slender Kuwait Towers with their spheres, which stand on the point where the old town met the sea, then south along the shore to a small skydiving strip.\n\n*Navigation:* fly south-east from Udairi over flat desert to the coast at Kuwait City, pass the Kuwait Towers on the waterfront at 1,500 ft above the city, then follow the coastline south past the oil port. Kuwait International lies close to the route: stay in contact with ATC. The skydiving strip is short (about 650 m) and paved: watch for parachutists and make a careful short-field landing.",
+        "uk": "**Перлина 1 — рідний порт.** «Кувейт — перший і останній», — каже записка. Кожен перловий сезон починався й закінчувався в гавані міста Кувейт, де човни будували з тику, привезеного з Індії, а родини наприкінці літа чекали на березі, коли флот повернеться додому. Перша Данина перлина — найблідіша з одинадцяти.\n\nВона стартує з пустельного аеродрому Удаїрі на півночі й летить до узбережжя, повз три стрункі Кувейтські вежі з кулями, що стоять на мисі, де старе місто сходилося з морем, а потім на південь уздовж берега до невеликої парашутної смуги.\n\n*Навігація:* летіть на південний схід від Удаїрі над пласкою пустелею до узбережжя в Ель-Кувейті, пройдіть повз Кувейтські вежі на набережній на висоті 1500 футів над містом, потім тримайтеся берегової лінії на південь повз нафтовий порт. Міжнародний аеропорт Кувейту поруч із маршрутом — тримайте зв'язок з УПР. Парашутна смуга коротка (близько 650 м), із твердим покриттям: стережіться парашутистів і сідайте обережно, як на короткий майданчик."
+      }
+    },
+    {
+      "from": "XOK0003",
+      "to": "OERM",
+      "via": [{ "airport": "OE45", "action": "low-pass", "lat": 28.3899, "lon": 48.5165 }],
+      "briefing": {
+        "en": "**Pearl 2 — the southern reefs.** \"Khafji: sweet water, bad reefs,\" the captain wrote, and Dana laughs aloud. The boats stopped along this coast to fill their water jars before heading for the open banks, and a diver's day depended on fresh water as much as on luck. The second pearl is small and round, with a faint pink glow.\n\nThis short hop crosses from Kuwait into Saudi Arabia along a flat, empty shoreline of sand and salt flats, with a low pass at Ras Khafji, and lands at Ras Mishab.\n\n*Navigation:* follow the coast south-east from the skydiving strip, cross the border into Saudi Arabia, make a low pass along the runway at Ras Khafji, then continue south down the coast to Ras Mishab. Cruise 1,500 ft. The coast is low and featureless: keep the shoreline on your left. Ras Mishab has a long paved runway close to the sea.",
+        "uk": "**Перлина 2 — південні рифи.** «Хафджі: солодка вода, погані рифи», — написав капітан, і Дана сміється вголос. Човни зупинялися вздовж цього узбережжя, щоб наповнити глеки водою, перш ніж іти на відкриті банки, і день пірнальника залежав від прісної води не менше, ніж від удачі. Друга перлина — дрібна й кругла, з ледь помітним рожевим відблиском.\n\nЦей короткий переліт перетинає кордон із Кувейту до Саудівської Аравії вздовж пласкої порожньої берегової смуги з піску й солончаків, з проходом на малій висоті над Рас-Хафджі, і закінчується в Рас-Мішабі.\n\n*Навігація:* тримайтеся узбережжя на південний схід від парашутної смуги, перетніть кордон Саудівської Аравії, пройдіть на малій висоті вздовж смуги Рас-Хафджі, потім продовжуйте на південь берегом до Рас-Мішаба. Крейсерська висота 1500 футів. Берег низький і одноманітний — тримайте лінію берега ліворуч. У Рас-Мішабі довга смуга з твердим покриттям біля самого моря."
+      }
+    },
+    {
+      "from": "OERM",
+      "to": "OEAA",
+      "via": [{ "airport": "OETN", "action": "low-pass", "lat": 27.8683, "lon": 48.7683 }],
+      "briefing": {
+        "en": "**Pearl 3 — the long sandbanks.** \"Sandbanks without end; we dived until the water was too warm.\" South of Ras Mishab the coast breaks into lagoons, spits and shallow bays, and the banks offshore were worked by boats from every port of the northern Gulf. The divers went down on a weighted rope with a nose clip of bone and a basket at the waist, many times a day, and the summer sea grew warm as a bath by August.\n\nDana flies over a coast now dotted with oil platforms and pipelines and lands on Abu Ali, a low island joined to the mainland by a causeway.\n\n*Navigation:* fly south-east along the coast from Ras Mishab, make a low pass at Ras Tanajib, then follow the shoreline and its lagoons south to Abu Ali. Cruise 1,500 ft. Avoid overflying the oil installations at low level. Abu Ali's runway is about 1,500 m, paved, on a flat island: crosswinds from the sea are common.",
+        "uk": "**Перлина 3 — довгі мілини.** «Мілини без кінця; пірнали, поки вода не стала надто теплою». На південь від Рас-Мішаба берег розпадається на лагуни, коси й мілкі затоки, а банки біля берега розробляли човни з усіх портів північної Затоки. Пірнальники спускалися на линві з вантажем, із кістяним затискачем на носі й кошиком при поясі — багато разів на день, а до серпня літнє море ставало теплим, як купіль.\n\nДана летить над узбережжям, яке тепер усіяне нафтовими платформами й трубопроводами, і сідає на Абу-Алі — низькому острові, з'єднаному з материком дамбою.\n\n*Навігація:* летіть на південний схід уздовж узбережжя від Рас-Мішаба, пройдіть на малій висоті над Рас-Танаджибом, потім тримайтеся берегової лінії з її лагунами на південь до Абу-Алі. Крейсерська висота 1500 футів. Не пролітайте над нафтовими об'єктами на малій висоті. Смуга на Абу-Алі близько 1500 м, із твердим покриттям, на пласкому острові: бічний вітер із моря — звичне явище."
+      }
+    },
+    {
+      "from": "OEAA",
+      "to": "OBBI",
+      "via": [
+        { "airport": "OERT", "action": "low-pass", "lat": 26.7233, "lon": 50.0317 },
+        {
+          "name": { "en": "King Fahd Causeway", "uk": "Дамба короля Фахда" },
+          "lat": 26.18,
+          "lon": 50.32
+        }
+      ],
+      "briefing": {
+        "en": "**Pearl 4 — the bridge of the future.** For this pearl the note says only \"Qatif, a good market.\" The old ports of this coast traded pearls for rice, timber and cloth, but in March 1938 a well near Dhahran struck oil in commercial quantity, the first in Saudi Arabia, and the coast's future turned in a new direction. Dana's fourth pearl is the darkest, almost grey.\n\nShe flies past Ras Tanura, where the oil terminal reaches out into the Gulf, and follows the King Fahd Causeway, opened in 1986, across the sea to Bahrain, the island that was the heart of the pearl trade.\n\n*Navigation:* fly south-east from Abu Ali along the coast, make a low pass at Ras Tanura, then continue south past Dammam and Al Khobar to the start of the causeway. Follow the causeway east across the water to Bahrain. Cruise 2,000 ft; busy airspace around King Fahd and Bahrain airports, so stay in contact with ATC. Bahrain International is on Muharraq island in the north-east.",
+        "uk": "**Перлина 4 — міст у майбутнє.** Про цю перлину в записці сказано тільки: «Катіф, добрий ринок». Старі порти цього узбережжя міняли перли на рис, деревину й тканини, але в березні 1938 року свердловина біля Дахрана дала нафту в промислових обсягах — першу в Саудівській Аравії, і майбутнє узбережжя повернуло в новий бік. Четверта Данина перлина — найтемніша, майже сіра.\n\nВона пролітає повз Рас-Тануру, де нафтовий термінал простягається в Затоку, і йде вздовж дамби короля Фахда, відкритої 1986 року, через море до Бахрейну — острова, що був серцем перлової торгівлі.\n\n*Навігація:* летіть на південний схід від Абу-Алі вздовж узбережжя, пройдіть на малій висоті над Рас-Танурою, потім продовжуйте на південь повз Даммам і Ель-Хобар до початку дамби. Ідіть уздовж дамби на схід через воду до Бахрейну. Крейсерська висота 2000 футів; навколо аеропортів імені короля Фахда й Бахрейну повітряний простір завантажений, тож тримайте зв'язок з УПР. Міжнародний аеропорт Бахрейну — на острові Мухаррак на північному сході."
+      }
+    },
+    {
+      "from": "OBBI",
+      "to": "XOT0002",
+      "via": [
+        {
+          "name": { "en": "Qal'at al-Bahrain", "uk": "Калат-ель-Бахрейн" },
+          "lat": 26.233,
+          "lon": 50.52
+        },
+        {
+          "name": { "en": "Mountain of Smoke", "uk": "Джебель-ед-Духан" },
+          "lat": 26.0389,
+          "lon": 50.5431,
+          "q": "Q1032812"
+        },
+        {
+          "name": { "en": "Al Zubarah Fort", "uk": "Форт Зубара" },
+          "lat": 25.977,
+          "lon": 51.029
+        }
+      ],
+      "briefing": {
+        "en": "**Pearl 5 — the pearling path.** \"Muharraq. The best pearls, the best prices, the best coffee.\" Bahrain's oyster beds were the richest of the Gulf, and the merchants' houses, warehouses and oyster beds of Muharraq are now protected by UNESCO as the Pearling Path. Dana buys coffee in the old town and drinks to her great-grandfather.\n\nThe leg crosses the island past Qal'at al-Bahrain, a fort on a mound of ancient cities going back thousands of years, and the Mountain of Smoke, Bahrain's only real hill, then heads out over the sea to Qatar. On the far shore stands Al Zubarah, a walled pearling town of the eighteenth century, also a World Heritage Site.\n\n*Navigation:* depart Muharraq westbound, pass Qal'at al-Bahrain on the north coast, then turn south to the Mountain of Smoke in the centre of the island. Head east-south-east across about 25 NM of open water to Al Zubarah fort on the Qatari coast, then south-east to Um Al Shkot. Cruise 2,000 ft. Um Al Shkot is a short private strip (about 730 m).",
+        "uk": "**Перлина 5 — Перловий шлях.** «Мухаррак. Найкращі перли, найкращі ціни, найкраща кава». Устричні банки Бахрейну були найбагатшими в Затоці, а купецькі будинки, склади й банки Мухаррака тепер охороняє ЮНЕСКО як Перловий шлях. Дана купує каву в старому місті й п'є за прадіда.\n\nЕтап перетинає острів повз Калат-ель-Бахрейн — форт на пагорбі, складеному з руїн давніх міст, що сягають у глибину тисячоліть, і повз Джебель-ед-Духан, Гору диму, єдиний справжній пагорб Бахрейну, а тоді виходить над морем до Катару. На протилежному березі стоїть Зубара — обнесене мурами перлове місто XVIII століття, теж об'єкт Світової спадщини.\n\n*Навігація:* вилітайте з Мухаррака на захід, пройдіть повз Калат-ель-Бахрейн на північному березі, потім поверніть на південь до Гори диму в центрі острова. Беріть курс на схід-південний схід через близько 25 NM відкритої води до форту Зубара на катарському узбережжі, потім на південний схід до Умм-ель-Шкота. Крейсерська висота 2000 футів. Умм-ель-Шкот — коротка приватна смуга (близько 730 м)."
+      }
+    },
+    {
+      "from": "XOT0002",
+      "to": "OTBD",
+      "via": [
+        {
+          "name": { "en": "Al Khor", "uk": "Ель-Хор" },
+          "lat": 25.68,
+          "lon": 51.5
+        },
+        {
+          "name": {
+            "en": "Museum of Islamic Art, Doha",
+            "uk": "Музей ісламського мистецтва, Доха"
+          },
+          "lat": 25.296,
+          "lon": 51.539
+        }
+      ],
+      "briefing": {
+        "en": "**Pearl 6 — the fishermen's bay.** \"Al Khor, where the old divers rest.\" The sheltered bay of Al Khor was home to boats and crews that worked the Qatari banks, and its watchtowers once looked out for the fleet returning in September. Dana's sixth pearl is shaped like a tiny drop.\n\nThe short leg follows the east coast of Qatar south to Doha, whose skyline grew from a fishing town in a single lifetime. At the end of the corniche stands the Museum of Islamic Art, a pale geometric building by I. M. Pei on its own island, opened in 2008. Dana lands at the old Doha airport across the bay.\n\n*Navigation:* fly east from Um Al Shkot to the coast at Al Khor, then follow the shoreline south to Doha. Pass the Museum of Islamic Art on the corniche at 1,500 ft above the city as cleared by Doha control. Hamad International lies next door: expect close coordination with ATC and wake turbulence from heavy jets.",
+        "uk": "**Перлина 6 — бухта рибалок.** «Ель-Хор, де відпочивають старі пірнальники». Захищена бухта Ель-Хора була домівкою для човнів і команд, що працювали на катарських банках, а її сторожові вежі колись виглядали флот, який повертався у вересні. Шоста Данина перлина має форму крихітної краплі.\n\nКороткий етап іде вздовж східного узбережжя Катару на південь до Дохи, чий обрис виріс із рибальського містечка за одне людське життя. В кінці набережної Корніш стоїть Музей ісламського мистецтва — світла геометрична будівля архітектора І. М. Пея на власному острові, відкрита 2008 року. Дана сідає в старому аеропорту Дохи на протилежному боці затоки.\n\n*Навігація:* летіть на схід від Умм-ель-Шкота до узбережжя в Ель-Хорі, потім тримайтеся берегової лінії на південь до Дохи. Пройдіть повз Музей ісламського мистецтва на Корніші на висоті 1500 футів над містом за дозволом диспетчера Дохи. Поруч — міжнародний аеропорт Хамад: розраховуйте на тісну взаємодію з УПР і супутній слід від важких лайнерів."
+      }
+    },
+    {
+      "from": "OTBD",
+      "to": "OEBT",
+      "via": [
+        {
+          "name": { "en": "Qurayn Abu al Bawl", "uk": "Курайн-Абу-ель-Бауль" },
+          "lat": 24.9461,
+          "lon": 51.1844,
+          "q": "Q1633034"
+        },
+        {
+          "name": { "en": "Khor Al Adaid (Inland Sea)", "uk": "Хор-ель-Удейд (Внутрішнє море)" },
+          "lat": 24.6,
+          "lon": 51.33
+        }
+      ],
+      "briefing": {
+        "en": "**Pearl 7 — the inland sea.** \"Khor Al Adaid: no pearls, only beauty. We sheltered from the shamal.\" Dana's seventh pearl was bought elsewhere, but her great-grandfather wrote about this place anyway: a deep tidal inlet that winds far into the desert among high dunes, where the sea meets the sand. Boats hid here from the strong north wind, the shamal.\n\nThe leg runs south-west across Qatar's stony interior past the low hills of Qurayn Abu al Bawl, then over the dunes and the blue water of Khor Al Adaid to the Saudi border town of Batha.\n\n*Navigation:* depart Doha south-west over the desert to the hills of Qurayn Abu al Bawl, then south to the inlet of Khor Al Adaid, unmistakable with its blue water between golden dunes. Cross into Saudi Arabia and land at Batha. Cruise 2,500 ft; the dunes rise to about 150 ft. Batha has a 1,700 m paved runway in open desert: watch for blowing sand.",
+        "uk": "**Перлина 7 — внутрішнє море.** «Хор-ель-Удейд: перлів немає, сама краса. Ховалися тут від шамалю». Сьому перлину Дана отримала з іншого місця, але прадід усе одно написав про це: глибока припливна затока, що в'ється далеко в пустелю серед високих дюн, там, де море сходиться з піском. Човни ховалися тут від сильного північного вітру — шамалю.\n\nЕтап іде на південний захід над кам'янистою серединою Катару повз низькі пагорби Курайн-Абу-ель-Бауль, потім над дюнами й синьою водою Хор-ель-Удейда до саудівського прикордонного містечка Батха.\n\n*Навігація:* вилітайте з Дохи на південний захід над пустелею до пагорбів Курайн-Абу-ель-Бауль, потім на південь до затоки Хор-ель-Удейд — її ні з чим не сплутаєш: синя вода між золотими дюнами. Перетніть кордон Саудівської Аравії й сідайте в Батсі. Крейсерська висота 2500 футів; дюни здіймаються приблизно на 150 футів. У Батсі смуга 1700 м із твердим покриттям серед відкритої пустелі: стережіться піщаної заметілі."
+      }
+    },
+    {
+      "from": "OEBT",
+      "to": "OMDL",
+      "via": [{ "airport": "XOMFP", "action": "low-pass", "lat": 24.5898, "lon": 51.7273 }],
+      "briefing": {
+        "en": "**Pearl 8 — Delma.** \"Delma: the market of the western banks.\" For centuries Delma island was the trading post of the pearling fleets in the west of what is now Abu Dhabi, with merchants' houses, wells of sweet water and a mosque. Boats from all over the Gulf sold their catch here in the middle of the season. The eighth pearl is the largest of the necklace, and the captain marked it with a small cross.\n\nThe leg crosses the border into the United Arab Emirates and heads out over turquoise shallows to the islands, the first real sea crossing of the tour.\n\n*Navigation:* fly north-east from Batha to the coast, then out over the shallow sea to Al Qaffay island for a low pass, and on east to Delma. Cruise 2,000 ft: high enough to glide to the shore from most of the route. Carry life jackets. Delma has a 2,500 m paved runway across the island; the wind blows straight off the water.",
+        "uk": "**Перлина 8 — Дельма.** «Дельма: ринок західних банок». Століттями острів Дельма був торговим пунктом перлових флотилій на заході нинішнього Абу-Дабі — з купецькими будинками, колодязями прісної води й мечеттю. Човни з усієї Затоки продавали тут свій улов у розпал сезону. Восьма перлина — найбільша в намисті, і капітан позначив її маленьким хрестиком.\n\nЕтап перетинає кордон Об'єднаних Арабських Еміратів і виходить над бірюзовим мілководдям до островів — це перший справжній морський переліт туру.\n\n*Навігація:* летіть на північний схід від Батхи до узбережжя, потім над мілким морем до острова Аль-Каффай — там прохід на малій висоті, і далі на схід до Дельми. Крейсерська висота 2000 футів — досить, щоб на більшій частині маршруту спланувати до берега. Візьміть рятувальні жилети. На Дельмі смуга 2500 м із твердим покриттям через увесь острів; вітер дме просто з води."
+      }
+    },
+    {
+      "from": "OMDL",
+      "to": "OMAS",
+      "via": [{ "airport": "OMAQ", "action": "low-pass", "lat": 24.9333, "lon": 52.85 }],
+      "briefing": {
+        "en": "**Pearl 9 — the outer banks.** \"The open banks north of Delma. Forty days without seeing land.\" The richest oyster beds lay far out in the middle of the Gulf, where the boats anchored for weeks and fresh water was brought by smaller supply boats. The divers' songs kept the rhythm of the work, led by a singer called the nahham. Dana's ninth pearl has a perfect silver lustre.\n\nToday the outer islands are oil islands, but from the air the shallow banks still show as pale patches in the deep blue sea.\n\n*Navigation:* fly north-east from Delma over open water, make a low pass at Qarnayn, a small island with a short runway, then continue north to Das Island. Cruise 2,500 ft; the longest stretch over water is about 30 NM. Carry life jackets and check the weather: haze can hide the horizon. Das has a 2,100 m paved runway on a small island packed with oil installations.",
+        "uk": "**Перлина 9 — далекі банки.** «Відкриті банки на північ від Дельми. Сорок днів без вигляду землі». Найбагатші устричні поклади лежали далеко посеред Затоки, де човни тижнями стояли на якорі, а прісну воду підвозили менші судна-водовози. Ритм роботи тримали пісні пірнальників, які заводив співак-наххам. Дев'ята Данина перлина має бездоганний сріблястий полиск.\n\nСьогодні далекі острови — нафтові, але згори мілкі банки досі видно світлими плямами на глибокій синяві моря.\n\n*Навігація:* летіть на північний схід від Дельми над відкритою водою, пройдіть на малій висоті над Карнайном — маленьким островом із короткою смугою, потім продовжуйте на північ до острова Дас. Крейсерська висота 2500 футів; найдовший відрізок над водою — близько 30 NM. Візьміть рятувальні жилети й перевірте погоду: серпанок може сховати обрій. На Дасі смуга 2100 м із твердим покриттям на маленькому острові, щільно забудованому нафтовими об'єктами."
+      }
+    },
+    {
+      "from": "OMAS",
+      "to": "OMSN",
+      "via": [{ "airport": "OMAZ", "action": "low-pass", "lat": 24.8633, "lon": 53.0758 }],
+      "briefing": {
+        "en": "**Pearl 10 — the lonely island.** \"Sir Abu Nu'ayr: turtles on the beach, sharks in the water, pearls in between.\" Far out in the Gulf, this small island with its rocky central hill was a landmark for every pearling boat, and its reefs gave fine pearls to the crews brave enough to work them. Today it is a protected island where turtles nest. The tenth pearl is tinged with gold.\n\nThe leg is the longest stretch over water on the tour, island to island across the open Gulf.\n\n*Navigation:* fly south-east from Das to Zirku island for a low pass, then east across open water to Sir Abu Nu'ayr. Cruise 3,000 ft and carry life jackets; the longest gap between islands is about 60 NM, so check the weather and fuel carefully before departure. Sir Abu Nu'ayr has a short paved runway of about 800 m beside the central hill: plan a short-field landing and expect gusty sea winds.",
+        "uk": "**Перлина 10 — самотній острів.** «Сір-Абу-Нуайр: черепахи на пляжі, акули у воді, а між ними — перли». Далеко в Затоці цей невеликий острів зі скелястим пагорбом посередині був орієнтиром для кожного перлового човна, а його рифи давали чудові перли тим командам, що мали відвагу там працювати. Сьогодні це заповідний острів, де гніздяться черепахи. Десята перлина має золотавий відтінок.\n\nЦей етап — найдовший переліт над водою за весь тур, від острова до острова через відкриту Затоку.\n\n*Навігація:* летіть на південний схід від Даса до острова Зірку — там прохід на малій висоті, потім на схід над відкритою водою до Сір-Абу-Нуайра. Крейсерська висота 3000 футів, візьміть рятувальні жилети; найдовший проміжок між островами — близько 60 NM, тож ретельно перевірте погоду й пальне перед вильотом. На Сір-Абу-Нуайрі коротка смуга з твердим покриттям, близько 800 м, біля центрального пагорба: плануйте посадку на короткий майданчик і очікуйте поривчастого морського вітру."
+      }
+    },
+    {
+      "from": "OMSN",
+      "to": "OMSJ",
+      "via": [
+        {
+          "name": { "en": "Al Mahatta Fort, Sharjah", "uk": "Форт Аль-Махатта, Шарджа" },
+          "lat": 25.343,
+          "lon": 55.392
+        }
+      ],
+      "briefing": {
+        "en": "**Pearl 11 — the first airport.** The last line of the note is different: \"Sharjah. The English aeroplanes land here now. Sold the boat.\" In 1932 Imperial Airways opened a rest house and airfield at Sharjah for its airliners flying from London to India, the first airport in the Gulf. Passengers spent the night in the fort-like building of Al Mahatta while the aircraft stood in a hangar beside it. Dana's great-grandfather, it seems, watched them land and understood that his world was ending. The eleventh pearl is the one he kept for himself.\n\n*Navigation:* fly east from Sir Abu Nu'ayr across open water to the coast at Sharjah, about 60 NM. Cruise 3,000 ft and carry life jackets. Pass Al Mahatta, now an aviation museum in the middle of the city, at 1,500 ft as cleared by ATC, then continue east to Sharjah International. Busy airspace near Dubai: contact approach early. Dana lands and closes the velvet box: the necklace is home.",
+        "uk": "**Перлина 11 — перший аеропорт.** Останній рядок записки інший: «Шарджа. Тепер тут сідають англійські аероплани. Продав човен». 1932 року компанія Imperial Airways відкрила в Шарджі готель і летовище для своїх лайнерів, що літали з Лондона до Індії, — перший аеропорт у Затоці. Пасажири ночували в схожій на форт будівлі Аль-Махатти, а літаки стояли в ангарі поруч. Схоже, Данин прадід дивився, як вони сідають, і розумів, що його світ добігає кінця. Одинадцята перлина — та, яку він залишив собі.\n\n*Навігація:* летіть на схід від Сір-Абу-Нуайра над відкритою водою до узбережжя в Шарджі, близько 60 NM. Крейсерська висота 3000 футів, візьміть рятувальні жилети. Пройдіть повз Аль-Махатту, нині авіаційний музей посеред міста, на висоті 1500 футів за дозволом УПР, потім продовжуйте на схід до міжнародного аеропорту Шарджі. Біля Дубая повітряний простір завантажений — заздалегідь виходьте на зв'язок із підходом. Дана сідає й закриває оксамитову скриньку: намисто вдома."
+      }
+    }
+  ],
+  "sources": []
+}

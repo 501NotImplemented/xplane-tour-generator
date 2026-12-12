@@ -1,0 +1,171 @@
+{
+  "id": "world-vfr-ba",
+  "countries": ["BA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Bosnia and Herzegovina: A Menu from Seven Valleys",
+    "uk": "Боснія і Герцеговина: Меню із семи долин"
+  },
+  "summary": {
+    "en": "A young chef from Mostar is about to open her own restaurant, and she wants every dish on the menu to come from a different corner of the country. Seven legs over the Neretva, the karst fields, the waterfalls of the Una and the Pliva, the salt town of Tuzla and the mountains around Sarajevo — one recipe card from every valley.",
+    "uk": "Молода кухарка з Мостара от-от відкриє власний ресторан і хоче, щоб кожна страва в меню походила з іншого куточка країни. Сім етапів над Неретвою, карстовими полями, водоспадами Уни й Пліви, соляною Тузлою та горами довкола Сараєва — по картці з рецептом із кожної долини."
+  },
+  "story": {
+    "en": "Lejla grew up above her grandmother's kitchen in Mostar, close enough to the Neretva to hear it at night. She trained as a cook abroad, worked in big hotel kitchens, and came home with a plan: a small restaurant in the old town with a menu of seven dishes, and not one of them from a book. Every recipe must come from the people who cook it, in the valley where it belongs.\n\nHer cousin Emir, a flying instructor at the Mostar aeroclub, offers to help. \"Seven valleys,\" he says, \"is seven legs. One week. You bring the notebook, I bring the aircraft.\" So on a clear spring morning they take off in a high-wing four-seater with a cool box in the back, a stack of blank recipe cards and a jar of Lejla's grandmother's fig jam as a gift for anyone who shares a secret.\n\nThe route is a loop around a country of mountains and rivers. North-west from Herzegovina over the stony karst fields to the cheese makers of Livno, across the high plateaus to the green Una at Bihać, east through the forests of the Krajina to Banja Luka and the waterfall town of Jajce, on to the salt lakes of Tuzla and the old bazaar of Sarajevo, and back south down the canyon of the Neretva to Mostar.\n\nEvery evening Lejla writes a card at the kitchen table of some guesthouse while Emir checks the weather for the next day. Each leg of the tour is one card. Fly them in order, and on the last evening you will have the whole menu — and a table booked for the opening night.",
+    "uk": "Лейла виросла над бабусиною кухнею в Мостарі, так близько до Неретви, що вночі чула ріку. Кухарської справи вона вчилася за кордоном, працювала на великих готельних кухнях і повернулася додому з планом: маленький ресторан у старому місті з меню із семи страв, і жодна не з книжки. Кожен рецепт має прийти від людей, що його готують, у долині, якій він належить.\n\nЇї двоюрідний брат Емір, льотний інструктор мостарського аероклубу, пропонує допомогу. «Сім долин, — каже він, — це сім етапів. Тиждень. Ти береш записник, я — літак». Тож одного ясного весняного ранку вони злітають на чотиримісному високоплані з сумкою-холодильником позаду, стосом порожніх карток для рецептів і слоїком бабусиного інжирного варення в подарунок кожному, хто поділиться секретом.\n\nМаршрут — коло над країною гір і рік. Із Герцеговини на північний захід над кам'янистими карстовими полями до сироварів Лівна, через високі плато до зеленої Уни в Біхачі, на схід лісами Країни до Баня-Луки й міста-водоспаду Яйце, далі до соляних озер Тузли й старого базару Сараєва — і назад на південь каньйоном Неретви до Мостара.\n\nЩовечора Лейла пише картку за кухонним столом якогось гостьового дому, а Емір тим часом перевіряє погоду на завтра. Кожен етап туру — одна картка. Пролетіть їх по черзі, і останнього вечора у вас буде все меню — і столик, заброньований на вечір відкриття."
+  },
+  "legs": [
+    {
+      "from": "LQMO",
+      "to": "XLQ0004",
+      "via": [
+        {
+          "name": { "en": "Stari Most, Mostar", "uk": "Старий міст, Мостар" },
+          "lat": 43.3373,
+          "lon": 17.815,
+          "q": "Q188528"
+        },
+        {
+          "name": { "en": "Kravica waterfall", "uk": "Водоспад Кравиця" },
+          "lat": 43.1558,
+          "lon": 17.6083,
+          "q": "Q37472"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 1 — Cheese from the karst field.** Emir begins with a salute to home: a slow turn over Stari Most, the slender stone arch built over the Neretva in the 16th century, rebuilt and reopened in 2004 and now on the UNESCO World Heritage List. Then south-west over vineyards and fig orchards to the Kravica waterfall, where the Trebižat river falls in a wide green semicircle into a pool. From there the land rises in steps of grey limestone to Livno, at the edge of one of the largest karst fields in the Dinaric mountains. Lejla's first card is for Livno cheese, a hard, aged cheese made here from sheep's and cow's milk, and the dairy owner keeps her talking until dark.\n\n*Navigation:* from Mostar north-west along the Neretva over the old town, then south-west to Kravica. Turn north-west over the karst plateaus past Posušje and Tomislavgrad, with the Buško Blato reservoir to the west, to Livno. Terrain rises to about 1,500 m: cruise 6,500 ft. Livno lies at about 2,400 ft on the edge of the field; paved runway of about 850 m. Expect strong bora wind in winter.",
+        "uk": "**Картка 1 — Сир із карстового поля.** Емір починає з привітання домівці: повільний віраж над Старим мостом — стрункою кам'яною аркою над Неретвою, збудованою в XVI столітті, відновленою й відкритою знову 2004 року, а нині внесеною до списку Світової спадщини ЮНЕСКО. Далі на південний захід над виноградниками й інжировими садами до водоспаду Кравиця, де річка Требіжат широким зеленим півколом падає в озерце. Звідти земля здіймається сірими вапняковими сходинками до Лівна, на краю одного з найбільших карстових полів Динарських гір. Перша Лейлина картка — про лівнянський сир, твердий витриманий сир з овечого й коров'ячого молока, і власник сироварні не відпускає її аж до темряви.\n\n*Навігація:* з Мостара на північний захід уздовж Неретви над старим містом, далі на південний захід до Кравиці. Поверніть на північний захід над карстовими плато повз Посушє й Томиславград, лишаючи водосховище Бушко Блато на заході, до Лівна. Рельєф сягає близько 1500 м: крейсерська висота 6500 футів. Лівно лежить на висоті близько 2400 футів на краю поля; бетонна смуга близько 850 м. Узимку чекайте сильної бори."
+      }
+    },
+    {
+      "from": "XLQ0004",
+      "to": "XLQ0007",
+      "via": [
+        {
+          "name": { "en": "Glamoč Fortress", "uk": "Фортеця Гламоч" },
+          "lat": 44.042,
+          "lon": 16.844,
+          "q": "Q5566582"
+        },
+        {
+          "name": { "en": "Šator mountain (pass beside)", "uk": "Гора Шатор (обминути збоку)" },
+          "lat": 44.1573,
+          "lon": 16.5897,
+          "q": "Q1291556"
+        },
+        {
+          "name": {
+            "en": "Una National Park, Martin Brod",
+            "uk": "Національний парк Уна, Мартин Брод"
+          },
+          "lat": 44.4969,
+          "lon": 16.1581,
+          "q": "Q3179381"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 2 — Trout from the green river.** Before take-off Lejla spots wild horses grazing on the hills above the Livno field; Emir says they have roamed here for generations. Then north over the empty high country: the old fortress of Glamoč above its own karst field, the bare ridge of Šator with a small glacial lake hidden below its peaks, and down to the Una. The river is famous for its colour, a clear emerald green, and for its waterfalls; at Martin Brod it breaks into dozens of cascades over travertine. The second card comes from a riverside inn near Bihać: trout from the Una, grilled simply, with nothing to hide the taste.\n\n*Navigation:* north from Livno across the field and over the ridge to Glamoč, then north-west past Šator — pass beside the mountain, not over it — and over the plateaus to the Una valley at Martin Brod. Follow the river north-west, through the national park, to Bihać. Cruise 7,000 ft over the high country; terrain reaches about 1,900 m. Bihać has a grass runway of about 1,050 m in the valley south of the town.",
+        "uk": "**Картка 2 — Форель із зеленої ріки.** Перед зльотом Лейла помічає диких коней, що пасуться на пагорбах над Лівнянським полем; Емір каже, що вони блукають тут уже багато поколінь. Далі на північ над порожнім високогір'ям: стара фортеця Гламоча над власним карстовим полем, голий хребет Шатора з маленьким льодовиковим озером, схованим під вершинами, — і вниз до Уни. Ріка славиться своїм кольором, чистим смарагдово-зеленим, і водоспадами: біля Мартин Брода вона розсипається на десятки каскадів по травертину. Друга картка — з прирічкової корчми біля Біхача: форель з Уни, просто засмажена на грилі, щоб ніщо не затуляло смаку.\n\n*Навігація:* з Лівна на північ через поле й хребет до Гламоча, далі на північний захід повз Шатор — обминайте гору збоку, не над вершиною — і над плато до долини Уни біля Мартин Брода. Ідіть уздовж ріки на північний захід, через національний парк, до Біхача. Над високогір'ям — 7000 футів; рельєф сягає близько 1900 м. У Біхачі трав'яна смуга близько 1050 м у долині на південь від міста."
+      }
+    },
+    {
+      "from": "XLQ0007",
+      "to": "XLQ0008",
+      "via": [
+        {
+          "name": { "en": "Ostrožac Castle", "uk": "Замок Острожац" },
+          "lat": 44.904,
+          "lon": 15.937,
+          "q": "Q2968336"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 3 — Plums of the Krajina.** North down the Una, past the castle of Ostrožac standing on a cliff above the river, then east into the rolling hills of the Bosanska Krajina. This is orchard country, and in late summer the plum trees bend under their fruit; plums here go into jam, into cakes and into the strong brandy that every household seems to make. Lejla's third card comes from a farm near Prijedor: a dumpling filled with a whole plum and rolled in sugar and breadcrumbs, the recipe written down for her by a woman who never measured anything in her life.\n\n*Navigation:* north from Bihać along the Una valley to the castle of Ostrožac, then east over the low wooded hills past Bosanska Krupa and Sanski Most to Prijedor. Cruise 3,500 ft; the hills are gentle here. Stay south of the Croatian border, which follows the Una further north. Prijedor has a grass runway of about 900 m near the town.",
+        "uk": "**Картка 3 — Сливи Країни.** На північ униз Уною, повз замок Острожац на скелі над рікою, тоді на схід у хвилясті пагорби Боснійської Країни. Це край садів, і наприкінці літа сливи гнуться під плодами; тутешні сливи йдуть на варення, на пироги й на міцну ракію, яку, здається, робить кожна родина. Третя Лейлина картка — з хутора біля Прієдора: вареник із цілою сливою всередині, обкачаний у цукрі й сухарях, рецепт якого їй записала жінка, що за все життя нічого не відміряла.\n\n*Навігація:* з Біхача на північ долиною Уни до замку Острожац, далі на схід над невисокими лісистими пагорбами повз Босанську Крупу й Санський Мост до Прієдора. Крейсерська висота 3500 футів; пагорби тут лагідні. Тримайтеся південніше хорватського кордону, що далі на північ іде вздовж Уни. У Прієдорі трав'яна смуга близько 900 м біля міста."
+      }
+    },
+    {
+      "from": "XLQ0008",
+      "to": "XLQ0005",
+      "via": [
+        {
+          "name": { "en": "Kozara National Park", "uk": "Національний парк Козара" },
+          "lat": 45.0083,
+          "lon": 16.8917,
+          "q": "Q2418337"
+        },
+        {
+          "name": {
+            "en": "Banja Luka, Cathedral of Christ the Saviour",
+            "uk": "Баня-Лука, собор Христа Спасителя"
+          },
+          "lat": 44.7722,
+          "lon": 17.1918,
+          "q": "Q135271"
+        },
+        {
+          "name": { "en": "Pliva Waterfall, Jajce", "uk": "Водоспад Пліва, Яйце" },
+          "lat": 44.3377,
+          "lon": 17.2706,
+          "q": "Q1451182"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 4 — The waterfall town.** The longest leg, and a day of two dishes. First the forests of Kozara, a green island of beech and oak above the plain, then Banja Luka on the Vrbas, a city of tree-lined avenues, where ćevapi are made in their own way, joined together and served in a block. Lejla eats two portions \"for research\". Then south up the Vrbas canyon to Jajce, a hill town where the Pliva river falls straight into the Vrbas in a waterfall right in the middle of town. Above it, on the Pliva lakes, a row of small wooden watermills still stands. The card from Jajce is for cornbread baked under a metal lid in the embers, made with flour ground in those mills.\n\n*Navigation:* north-east from Prijedor to the Kozara hills, then south-east across the plain to Banja Luka; stay below the Banja Luka airport traffic to the north. Follow the Vrbas canyon south to Jajce — terrain up to about 1,300 m on both sides, cruise 5,500 ft. Then south-east over the hills of central Bosnia to the Bosna valley at Visoko. Visoko has a grass runway of about 700 m on the valley floor.",
+        "uk": "**Картка 4 — Місто-водоспад.** Найдовший етап і день двох страв. Спершу ліси Козари — зелений острів бука й дуба над рівниною, — далі Баня-Лука на Врбасі, місто алей, де чевапі роблять по-своєму: зліпленими докупи й поданими цілим брусочком. Лейла з'їдає дві порції «заради дослідження». Тоді на південь угору каньйоном Врбаса до Яйце — міста на пагорбі, де річка Пліва падає водоспадом просто у Врбас посеред міста. Вище, на Плівських озерах, досі стоїть ряд маленьких дерев'яних водяних млинів. Картка з Яйце — про кукурудзяний хліб, спечений у жару під залізною кришкою, з борошна, змеленого на тих млинах.\n\n*Навігація:* із Прієдора на північний схід до пагорбів Козари, далі на південний схід через рівнину до Баня-Луки; тримайтеся нижче трафіку аеропорту Баня-Луки на півночі. Каньйоном Врбаса на південь до Яйце — рельєф до 1300 м з обох боків, крейсерська висота 5500 футів. Далі на південний схід над пагорбами центральної Боснії до долини Босни біля Високо. У Високо трав'яна смуга близько 700 м на дні долини."
+      }
+    },
+    {
+      "from": "XLQ0005",
+      "to": "XLQ0002",
+      "via": [
+        {
+          "name": { "en": "Modrac Lake", "uk": "Озеро Модрац" },
+          "lat": 44.4961,
+          "lon": 18.5214,
+          "q": "Q1282719"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 5 — The salt town.** North-east down the Bosna valley and over the hills to Tuzla, a town that owes its name and its history to salt: \"tuz\" means salt in Turkish, and brine has been drawn from beneath the town for centuries. In the middle of the city there are even salt-water lakes where people swim in summer. On the way Lejla sees the long blue Modrac lake among the hills. The fifth card is not a dish but an ingredient: a pinch of Tuzla salt goes into every recipe on her menu, and the old man at the market who sells it makes her promise to put that on the card.\n\n*Navigation:* north from Visoko along the Bosna valley past Kakanj and Zenica, then north-east over the hills to Modrac lake. Cruise 4,500 ft over the hills. Tuzla's main airport lies just west of Ćiljuge — stay clear of its control zone or ask for a crossing. Ćiljuge has a paved runway of about 1,100 m south-west of Tuzla.",
+        "uk": "**Картка 5 — Соляне місто.** На північний схід униз долиною Босни й через пагорби до Тузли — міста, що завдячує сіллю і своєю назвою, і своєю історією: «туз» турецькою означає «сіль», а розсіл із-під міста добувають уже століттями. Посеред міста є навіть солоні озера, у яких улітку купаються. Дорогою Лейла бачить довге синє озеро Модрац серед пагорбів. П'ята картка — не страва, а складник: дрібка тузланської солі піде в кожен рецепт її меню, і старий на ринку, що продає сіль, бере з неї слово так і написати на картці.\n\n*Навігація:* з Високо на північ долиною Босни повз Какань і Зеницю, далі на північний схід над пагорбами до озера Модрац. Над пагорбами — 4500 футів. Головний аеропорт Тузли лежить зовсім поруч на захід від Чилюге — оминайте його контрольовану зону або запросіть перетин. У Чилюге бетонна смуга близько 1100 м на південний захід від Тузли."
+      }
+    },
+    {
+      "from": "XLQ0002",
+      "to": "LQSA",
+      "via": [{ "airport": "XLQ000D", "action": "low-pass", "lat": 44.0709, "lon": 18.5093 }],
+      "briefing": {
+        "en": "**Card 6 — Coffee in the old bazaar.** South over the hills to the high Nišići plateau, with a low pass over its grass strip, and down to Sarajevo in its long valley ringed by mountains. The city hosted the Winter Olympics in 1984, and the slopes of Bjelašnica, Igman, Jahorina and Trebević still frame it on every side. In Baščaršija, the old bazaar with its wooden fountain and copper workshops, Lejla collects two cards in one afternoon: burek, the spiral pie of thin dough and minced meat, and Bosnian coffee, boiled in a small copper pot and served with a cube of sugar and a piece of rahat lokum. Emir says the coffee alone is worth the flight.\n\n*Navigation:* south from Ćiljuge over the hills to the Nišići plateau and a low pass along the strip, then south over the ridges into the Sarajevo valley. Cruise 5,500 ft; mountains around the valley reach 2,000 m. Sarajevo International lies west of the city: follow the controller's instructions, and expect valley fog in the morning and turbulence with south winds.",
+        "uk": "**Картка 6 — Кава на старому базарі.** На південь над пагорбами до високого плато Нішичі, з прольотом над його трав'яною смугою, і вниз до Сараєва в його довгій долині, оточеній горами. Місто приймало зимові Олімпійські ігри 1984 року, і схили Бєлашниці, Ігмана, Ягорини й Требевича досі обрамлюють його з усіх боків. На Башчаршії, старому базарі з дерев'яним фонтаном і мідними майстернями, Лейла за одне пообіддя збирає дві картки: бурек — спіральний пиріг із тонкого тіста й фаршу — і боснійську каву, зварену в маленькій мідній джезві й подану з кубиком цукру та шматочком рахат-лукуму. Емір каже, що вже сама кава варта перельоту.\n\n*Навігація:* із Чилюге на південь над пагорбами до плато Нішичі й прольоту над смугою, далі на південь через хребти в сараєвську долину. Крейсерська висота 5500 футів; гори довкола долини сягають 2000 м. Міжнародний аеропорт Сараєва — на захід від міста: виконуйте вказівки диспетчера, вранці чекайте туману в долині, а за південного вітру — турбулентності."
+      }
+    },
+    {
+      "from": "LQSA",
+      "to": "LQMO",
+      "via": [
+        {
+          "name": { "en": "Jablanica Lake", "uk": "Ябланицьке озеро" },
+          "lat": 43.6922,
+          "lon": 17.8275,
+          "q": "Q1541439"
+        },
+        {
+          "name": {
+            "en": "Blagaj Fortress and the Buna spring",
+            "uk": "Фортеця Благай і джерело Буни"
+          },
+          "lat": 43.26,
+          "lon": 17.9023,
+          "q": "Q4923842"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 7 — Lamb by the lake, and home.** The last card. West out of Sarajevo over the mountain pass to the long, winding Jablanica lake on the Neretva. The town of Jablanica is known all over the country for lamb roasted on a spit, and drivers stop here on the way to the coast just for that; Lejla gets the recipe, and the cook's blessing, in a roadside restaurant. Then south through the deep Neretva canyon between the walls of Prenj and Čvrsnica, and past Blagaj, where the Buna river bursts from a cave beneath a cliff and a dervish house of the 16th century stands beside the spring. Mostar appears, and Emir flies one more circle over the bridge before landing. The menu is complete.\n\n*Navigation:* west from Sarajevo over the Ivan saddle and down the Neretva to Konjic and Jablanica lake. Then south through the Neretva canyon — high mountains (above 2,000 m) on both sides, so cruise 7,500 ft or fly the canyon only in good visibility. Pass Blagaj south-east of Mostar and turn for the airport, which lies south of the city in the Neretva valley; expect strong winds funnelling along the valley.",
+        "uk": "**Картка 7 — Ягня біля озера, і додому.** Остання картка. Із Сараєва на захід через гірський перевал до довгого звивистого Ябланицького озера на Неретві. Містечко Ябланиця відоме на всю країну ягнятиною, засмаженою на рожні, і водії по дорозі до моря зупиняються тут саме заради неї; Лейла отримує рецепт — і благословення кухаря — у придорожньому ресторані. Далі на південь глибоким каньйоном Неретви між стінами Преня й Чврсниці й повз Благай, де річка Буна виривається з печери під скелею, а біля джерела стоїть дервіська текія XVI століття. З'являється Мостар, і Емір робить ще одне коло над мостом, перш ніж сісти. Меню готове.\n\n*Навігація:* із Сараєва на захід через сідловину Іван і вниз уздовж Неретви до Коніца та Ябланицького озера. Далі на південь каньйоном Неретви — з обох боків високі гори (понад 2000 м), тож летіть на 7500 футах або йдіть каньйоном лише за доброї видимості. Пройдіть повз Благай на південний схід від Мостара й поверніть на аеропорт, що лежить на південь від міста в долині Неретви; чекайте сильного вітру, що тягне вздовж долини."
+      }
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,284 @@
+{
+  "id": "world-vfr-vu",
+  "countries": ["VU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Vanuatu: The Fire Survey",
+    "uk": "Вануату: Вогняний облік"
+  },
+  "summary": {
+    "en": "A volcanologist and a Port Vila bush pilot fly a gas survey along the whole Vanuatu arc, from Aneityum in the south to the Banks Islands in the north. Thirteen legs over smoking craters, crater lakes, reefs and grass strips, one survey station after another.",
+    "uk": "Вулканологиня і пілот місцевих ліній із Порт-Віли вирушають на газовий облік уздовж усієї дуги Вануату — від Анейтьюма на півдні до островів Банкс на півночі. Тринадцять етапів над димними кратерами, кратерними озерами, рифами й трав'яними смугами — станція за станцією."
+  },
+  "story": {
+    "en": "Dr Maren Holt has spent her career looking down into volcanoes, but she has never seen a country made of them. Vanuatu is exactly that: a chain of more than eighty islands raised by the Pacific plate diving beneath the Australian plate, with active volcanoes from Tanna to the Banks Islands. Her institute has lent her a small ultraviolet spectrometer that measures sulphur dioxide from below a volcanic plume, and the money for one long season of flying.\n\nThe aircraft and the local knowledge come from Kalo Tari, who grew up on Epi and has flown island charters out of Port Vila for fifteen years. He knows which grass strips turn to mud after rain, where the trade wind tumbles off the ridges, and which village chief to greet before a stranger points an instrument at his mountain.\n\nThe plan is simple to write and long to fly. Start at the southern end of the arc on Mystery Island off Aneityum, measure each volcano in turn, refuel at Port Vila and Luganville, and finish in the far north among the Banks Islands. Each landing is a survey station: a page of numbers for Maren, a night in a guesthouse, a story told on a veranda.\n\nOn the way the islands tell their own history. Captain Cook saw the glow of Yasur from the sea in 1774. Pedro Fernandes de Queirós reached Espiritu Santo in 1606, believing he had found the great southern continent. The men of Pentecost still jump from their towers with vines tied to their ankles.\n\nFly the stations in order, read Maren's field notes in the briefings, and carry the measurements from one end of the fire chain to the other.",
+    "uk": "Доктор Марен Голт усе життя зазирає у вулкани згори, але ще ніколи не бачила країни, складеної з них. Вануату — саме така: понад вісімдесят островів, що їх підняла Тихоокеанська плита, пірнаючи під Австралійську, і діючі вулкани від Танни до островів Банкс. Інститут позичив Марен невеликий ультрафіолетовий спектрометр, який міряє сірчистий газ знизу, з-під вулканічного шлейфу, і дав грошей на один довгий сезон польотів.\n\nЛітак і знання місцевості — від Кало Тарі. Він виріс на Епі й п'ятнадцять років возить чартери островами з Порт-Віли. Він знає, які трав'яні смуги розмокають після дощу, де пасат перевалює через хребти й зриває літак донизу і якого вождя треба привітати, перш ніж чужинець наведе прилад на його гору.\n\nПлан легко записати й довго летіти. Почати на південному кінці дуги, на острові Містері біля Анейтьюма, проміряти вулкани один за одним, заправлятися в Порт-Вілі й Луганвілі й закінчити на крайній півночі серед островів Банкс. Кожна посадка — станція обліку: сторінка цифр для Марен, ніч у гостьовому будиночку, історія на веранді.\n\nДорогою острови розповідають власну історію. Капітан Кук бачив з моря заграву Ясура 1774 року. Педру Фернандеш де Кейрош дістався Еспіріту-Санто 1606 року й вірив, що знайшов великий південний материк. Чоловіки Пентекосту й досі стрибають зі своїх веж, прив'язавши до щиколоток ліани.\n\nПролетіть станції по черзі, читайте польові нотатки Марен у брифінгах і пронесіть заміри від одного кінця вогняного ланцюга до другого."
+  },
+  "legs": [
+    {
+      "from": "NVVA",
+      "to": "NVVF",
+      "via": [
+        {
+          "name": {
+            "en": "Aneityum",
+            "uk": "Анейтьюм"
+          },
+          "lat": -20.2,
+          "lon": 169.8167,
+          "q": "Q528884"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 1 — The quiet island.** The survey begins where the fire chain is oldest and coldest. Anatom's strip lies on Inyeug, the tiny islet that cruise passengers know as Mystery Island, and behind it rises Aneityum, the southernmost inhabited island of Vanuatu, its old volcano worn down into green ridges. Maren takes her first reading here only to have a zero to compare with: no plume, just clean trade-wind air. Kalo laughs that she has flown halfway round the world to measure nothing.\n\nThe real work starts with Futuna to the north-east, a lonely high island with a flat top and steep cliffs.\n\n*Navigation:* take off from Inyeug, circle once over the reef and the south coast of Aneityum for the photograph, then set course north-east over open sea. Futuna appears early as a single high block on the horizon. Cruise 3,000 ft. Futuna's grass strip sits on the high plateau; it is short and the approach crosses the cliff edge, so expect turbulence and sink in the trade wind.",
+        "uk": "**Станція 1 — Тихий острів.** Облік починається там, де вогняний ланцюг найстаріший і найхолодніший. Смуга Анатома лежить на Іньєугу — крихітному острівці, який пасажири круїзних лайнерів знають як острів Містері, а за ним підноситься Анейтьюм, найпівденніший заселений острів Вануату: його давній вулкан давно стерся в зелені хребти. Марен робить тут перший замір лише для того, щоб мати нуль для порівняння: жодного шлейфу, тільки чисте повітря пасату. Кало сміється, що вона перелетіла пів світу, аби проміряти ніщо.\n\nСправжня робота починається з Футуни на північному сході — самотнього високого острова з пласкою верхівкою та стрімкими кручами.\n\n*Навігація:* злітайте з Іньєуга, зробіть коло над рифом і південним берегом Анейтьюма для знімка, далі курс на північний схід над відкритим морем. Футуна рано з'являється на обрії самотньою високою брилою. Крейсерська висота 3000 футів. Трав'яна смуга Футуни лежить на високому плато; вона коротка, а захід проходить над краєм кручі — на пасаті чекайте бовтанки й низхідних потоків."
+      }
+    },
+    {
+      "from": "NVVF",
+      "to": "NVVW",
+      "via": [
+        {
+          "airport": "NVVB",
+          "action": "low-pass",
+          "lat": -19.234,
+          "lon": 169.6008
+        },
+        {
+          "name": {
+            "en": "Mount Yasur",
+            "uk": "Вулкан Ясур"
+          },
+          "lat": -19.5333,
+          "lon": 169.4417,
+          "q": "Q392766"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 2 — The lighthouse of the Pacific.** In August 1774 Captain James Cook anchored off Tanna in a bay he named Port Resolution after his ship, drawn in by the glow of a volcano on the night horizon. That volcano is Yasur, and it has been erupting in small bursts ever since, so steadily that sailors called it the lighthouse of the Pacific. For Maren it is the first real station: a plume she can fly beneath and measure.\n\nOn the way Kalo wants to show her Aniwa, a flat coral island with a lagoon in the middle, where the oranges are said to be the sweetest in the country.\n\n*Navigation:* head west-north-west from Futuna to low, flat Aniwa and fly a low pass along its grass strip. Then continue south-west to the east coast of Tanna, where Yasur's grey ash cone stands beside the black ash plain. Stay upwind and well clear of the crater and its plume; never cross over the vent. Cruise 2,500 ft, then follow the coast round to Whitegrass on the west side. Tanna's runway is paved.",
+        "uk": "**Станція 2 — Маяк Тихого океану.** У серпні 1774 року капітан Джеймс Кук став на якір біля Танни в затоці, яку назвав Порт-Резолюшн на честь свого корабля: його привабила заграва вулкана на нічному обрії. Цей вулкан — Ясур, і він відтоді вибухає невеликими викидами так рівно, що моряки прозвали його маяком Тихого океану. Для Марен це перша справжня станція: шлейф, під яким можна пролетіти й зробити замір.\n\nДорогою Кало хоче показати їй Аніву — плаский кораловий острів з лагуною посередині, де, кажуть, ростуть найсолодші апельсини в країні.\n\n*Навігація:* курс на захід-північний захід від Футуни до низької пласкої Аніви, низький прохід уздовж її трав'яної смуги. Далі на південний захід до східного берега Танни, де сірий попелястий конус Ясура стоїть поруч із чорною попелястою рівниною. Тримайтеся з навітряного боку, далеко від кратера та шлейфу; ніколи не перетинайте жерло. Крейсерська висота 2500 футів, далі вздовж узбережжя до аеропорту Вайтграс на західному боці. Смуга Танни бетонна."
+      }
+    },
+    {
+      "from": "NVVW",
+      "to": "NVVD",
+      "via": [
+        {
+          "airport": "NVVI",
+          "action": "low-pass",
+          "lat": -18.8565,
+          "lon": 169.2834
+        }
+      ],
+      "briefing": {
+        "en": "**Station 3 — The sandalwood coast.** Yasur gave Maren four pages of good numbers and a fine layer of ash in her hair. Erromango, the next island north, has no active volcano at all, and that is why she wants to land there: its old rocks show what a Vanuatu island becomes when the fire goes out. It is a big, steep, thinly peopled island of forest and river gorges. In the nineteenth century traders came for its sandalwood, and the trees still grow in the hills.\n\nKalo lands at Dillon's Bay on the west coast, where a river meets the sea under high cliffs and the guesthouse serves crab caught the same morning.\n\n*Navigation:* fly north from Tanna across the open channel to the south-east corner of Erromango and make a low pass over Ipota's grass strip. Then follow the south coast west and round to Dillon's Bay, keeping offshore of the cliffs. Cruise 2,500 ft. Dillon's Bay is a short grass strip close to high ground; plan a careful approach and watch for downdrafts off the hills.",
+        "uk": "**Станція 3 — Сандаловий берег.** Ясур дав Марен чотири сторінки добрих цифр і тонкий шар попелу у волоссі. На Ероманзі, наступному острові на північ, діючих вулканів немає зовсім — і саме тому Марен хоче там сісти: давні скелі показують, чим стає острів Вануату, коли вогонь згасає. Це великий, стрімкий, малолюдний острів лісів і річкових ущелин. У XIX столітті сюди припливали торговці по сандалове дерево, і воно досі росте на пагорбах.\n\nКало сідає в затоці Діллонс-Бей на західному березі, де річка впадає в море під високими кручами, а в гостьовому будиночку подають краба, спійманого того ж ранку.\n\n*Навігація:* курс на північ від Танни через відкриту протоку до південно-східного краю Ероманги, низький прохід над трав'яною смугою Іпоти. Далі вздовж південного берега на захід і в обхід до Діллонс-Бей, тримаючись над морем, подалі від круч. Крейсерська висота 2500 футів. Діллонс-Бей — коротка трав'яна смуга біля високих схилів; плануйте обережний захід і стережіться низхідних потоків з пагорбів."
+      }
+    },
+    {
+      "from": "NVVD",
+      "to": "NVVV",
+      "via": [
+        {
+          "name": {
+            "en": "Efate",
+            "uk": "Ефате"
+          },
+          "lat": -17.6667,
+          "lon": 168.4167,
+          "q": "Q266594"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 4 — The capital's harbour.** The longest sea crossing of the southern half takes the survey to Efate and Port Vila, the capital, for fuel, a spare battery for the spectrometer and a proper bed. The airport was built during the Second World War and is named Bauerfield after Harold Bauer, an American Marine fighter pilot. Kalo's mother runs a stall in the Port Vila market, and Maren discovers that the island's fruit is a field measurement worth repeating every morning.\n\nEfate itself is a volcanic island fringed with coral, its harbour one of the best in the South Pacific.\n\n*Navigation:* leave Dillon's Bay to the north and cross open water to the south coast of Efate. Fly along the coast east, keeping the green hills of the island's centre on your left, until Port Vila's harbour and the town open up. Cruise 3,500 ft over the sea, at least 1,500 ft over the town. Bauerfield is the international airport of the country: long paved runway, busy with regional traffic, so fly a tidy circuit.",
+        "uk": "**Станція 4 — Гавань столиці.** Найдовша морська переправа південної половини веде облік на Ефате, до столиці Порт-Віли — по пальне, запасний акумулятор для спектрометра й справжнє ліжко. Аеропорт збудували під час Другої світової війни й назвали Бауерфілдом на честь Гарольда Бауера, американського морського льотчика-винищувача. Мама Кало тримає ятку на ринку Порт-Віли, і Марен з'ясовує, що місцеві фрукти — польовий замір, який варто повторювати щоранку.\n\nСам Ефате — вулканічний острів, облямований коралами, а його гавань — одна з найкращих у південній частині Тихого океану.\n\n*Навігація:* з Діллонс-Бей на північ над відкритою водою до південного берега Ефате. Летіть уздовж узбережжя на схід, лишаючи зелені пагорби центру острова ліворуч, поки не відкриються гавань і місто Порт-Віла. Крейсерська висота 3500 футів над морем, щонайменше 1500 футів над містом. Бауерфілд — міжнародний аеропорт країни: довга бетонна смуга й жвавий регіональний рух, тож коло робіть охайно."
+      }
+    },
+    {
+      "from": "NVVV",
+      "to": "NVSV",
+      "via": [
+        {
+          "airport": "NVSE",
+          "action": "low-pass",
+          "lat": -17.0903,
+          "lon": 168.343
+        }
+      ],
+      "briefing": {
+        "en": "**Station 5 — The Shepherds.** North of Efate the islands come close together: Emae, Tongoa and the small peaks of the Shepherd Islands, which are the remains of a much larger volcano. Under the sea here lies Kuwae, a submarine caldera that Maren has wanted to see since she was a student. There is nothing to see on the surface except a slick of discoloured water on a calm day, but she asks Kalo to fly over the spot anyway and writes down the colour of the sea.\n\nThe destination is Epi, Kalo's home island. His aunt has already heard by phone that a plane with a scientist is coming.\n\n*Navigation:* climb out of Bauerfield to the north, over the north coast of Efate and the open water beyond, to Emae, and fly a low pass along the Siwo strip on its south-west side. Continue north past Tongoa and the small Shepherd Islands to the southern end of Epi. Cruise 3,000 ft. Valesdir is a grass strip near the coast; check the windsock, as the trade wind often blows across it.",
+        "uk": "**Станція 5 — Пастухи.** На північ від Ефате острови тісняться: Емае, Тонгоа і маленькі вершини островів Шеферд — рештки значно більшого вулкана. Під морем тут лежить Куває — підводна кальдера, яку Марен мріяла побачити ще студенткою. На поверхні нема на що дивитися, хіба що в тиху погоду — пляма знебарвленої води, але вона однаково просить Кало пролетіти над тим місцем і записує колір моря.\n\nПункт призначення — Епі, рідний острів Кало. Його тітка вже знає з телефонної розмови, що прилетить літак із науковицею.\n\n*Навігація:* набирайте висоту з Бауерфілда на північ, над північним берегом Ефате й відкритою водою до Емае, низький прохід уздовж смуги Сіво на його південно-західному боці. Далі на північ повз Тонгоа й маленькі острови Шеферд до південного краю Епі. Крейсерська висота 3000 футів. Валесдір — трав'яна смуга біля берега; перевірте вітроуказник, бо пасат часто дме впоперек."
+      }
+    },
+    {
+      "from": "NVSV",
+      "to": "NVSP",
+      "via": [
+        {
+          "name": {
+            "en": "Epi",
+            "uk": "Епі"
+          },
+          "lat": -16.7225,
+          "lon": 168.2314,
+          "q": "Q287248"
+        },
+        {
+          "airport": "NVSM",
+          "action": "low-pass",
+          "lat": -16.5844,
+          "lon": 168.1593
+        }
+      ],
+      "briefing": {
+        "en": "**Station 6 — The island of many languages.** After a night of stories on his aunt's veranda Kalo flies the length of Epi, past the village where he went to school, and makes a low pass over Lamen Bay, where dugongs graze the seagrass in the shallow water. To the east the perfect cone of Lopevi stands alone in the sea, and Maren notes its thin white plume.\n\nThen west to Malakula, the second-largest island of Vanuatu. It is famous not for volcanoes but for people: dozens of languages are spoken on this one island, and its villages kept old traditions of dance and carving.\n\n*Navigation:* fly north along the west coast of Epi to Lamen Bay and make a low pass over its grass strip, with Lopevi visible to the east (stay well clear of the volcano). Then turn north-west across the channel to the east coast of Malakula and Norsup near Lakatoro. Cruise 3,000 ft. Norsup has a short paved runway close to the coast.",
+        "uk": "**Станція 6 — Острів багатьох мов.** Після ночі історій на тітчиній веранді Кало пролітає Епі вздовж, повз село, де ходив до школи, і робить низький прохід над затокою Ламен-Бей, де на мілині пасуться на морській траві дюгоні. На сході самотньо стоїть у морі довершений конус Лопеві, і Марен записує його тонкий білий шлейф.\n\nДалі на захід, до Малекули — другого за величиною острова Вануату. Він славиться не вулканами, а людьми: на одному цьому острові говорять десятками мов, а його села зберегли давні традиції танцю й різьблення.\n\n*Навігація:* на північ уздовж західного берега Епі до Ламен-Бей, низький прохід над трав'яною смугою; на сході видно Лопеві (тримайтеся далеко від вулкана). Далі на північний захід через протоку до східного берега Малекули, до Норсупа біля Лакаторо. Крейсерська висота 3000 футів. У Норсупі коротка бетонна смуга біля самого берега."
+      }
+    },
+    {
+      "from": "NVSP",
+      "to": "NVSF",
+      "via": [
+        {
+          "name": {
+            "en": "Malakula Island",
+            "uk": "Малекула"
+          },
+          "lat": -16.25,
+          "lon": 167.5,
+          "q": "Q618594"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 7 — The black island.** From Malakula Ambrym looks like a dark wall across the strait, its top lost in its own cloud. It is one of the most active volcanoes in the country: a wide caldera with two great craters, Marum and Benbow, which for decades held lakes of boiling lava. Its black sand beaches and ash plains give it the name the pilots use, the black island. Maren's plan is to measure its plume from the west, downwind, where the gas drifts over the sea.\n\nThe people of Ambrym are known across Vanuatu for their carvings and for the tall slit drums that stand in their villages.\n\n*Navigation:* fly south over the hills of central Malakula, then turn east across the strait towards Ambrym. Keep the summit caldera and its plume on your left and well away; do not fly into the plume. Cruise 3,000 ft. Craig Cove is on the west coast of Ambrym with a paved runway; the slopes above it rise quickly inland.",
+        "uk": "**Станція 7 — Чорний острів.** З Малекули Амбрим видається темною стіною за протокою, верхівка якої губиться у власній хмарі. Це один із найактивніших вулканів країни: широка кальдера з двома великими кратерами, Марум і Бенбоу, де десятиліттями вирували озера розпеченої лави. Через чорні пляжі й попелясті рівнини пілоти звуть його чорним островом. Марен хоче проміряти шлейф із заходу, з підвітряного боку, де газ сповзає над морем.\n\nЛюдей Амбриму знають по всій Вануату за різьбленням і високими щілинними барабанами, що стоять у їхніх селах.\n\n*Навігація:* на південь над пагорбами центральної Малекули, далі на схід через протоку до Амбриму. Кальдеру на вершині та її шлейф тримайте ліворуч і далеко; у шлейф не входьте. Крейсерська висота 3000 футів. Крейг-Коув — на західному березі Амбриму, смуга бетонна; схили над нею швидко здіймаються вглиб острова."
+      }
+    },
+    {
+      "from": "NVSF",
+      "to": "NVSO",
+      "via": [
+        {
+          "name": {
+            "en": "Ambrym",
+            "uk": "Амбрим"
+          },
+          "lat": -16.25,
+          "lon": 168.1167,
+          "q": "Q459948"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 8 — The land divers.** The morning is clear, and Kalo takes the long way round so that Maren can see the Ambrym caldera from the north side, the steam rising from the craters like smoke from a kitchen. Then a short hop across the narrow strait to the south of Pentecost.\n\nPentecost is where the land dive, the naghol, is performed. In the yam season men climb towers of wood and vines built against a hillside and leap head first, stopped just above the ground by vines tied to their ankles. The ritual is often called the ancestor of bungee jumping. Maren has a station to measure, but she also has a ticket from the village to watch a jump.\n\n*Navigation:* climb out of Craig Cove to the north and fly round the north side of Ambrym, keeping the caldera to your right at a safe distance and staying out of the plume. Cross the strait north-east to the south coast of Pentecost. Cruise 3,000 ft. Lonorore is a grass strip near the south-west coast of Pentecost.",
+        "uk": "**Станція 8 — Ті, що стрибають.** Ранок ясний, і Кало обирає довший шлях, щоб Марен побачила кальдеру Амбриму з півночі: пара здіймається з кратерів, наче дим з кухні. Далі короткий перескок через вузьку протоку на південь Пентекосту.\n\nСаме на Пентекості виконують наґол — стрибок на землю. У сезон ямсу чоловіки видираються на вежі з дерева й ліан, збудовані на схилі, і стрибають униз головою, а ліани, прив'язані до щиколоток, зупиняють їх просто над землею. Цей обряд часто називають прабатьком банджі-джампінгу. У Марен заміри, але є в неї й запрошення від села подивитися на стрибок.\n\n*Навігація:* з Крейг-Коув на північ і в обхід північного боку Амбриму, кальдера праворуч на безпечній відстані, поза шлейфом. Перетніть протоку на північний схід до південного берега Пентекосту. Крейсерська висота 3000 футів. Лонороре — трав'яна смуга біля південно-західного берега Пентекосту."
+      }
+    },
+    {
+      "from": "NVSO",
+      "to": "NVSN",
+      "via": [
+        {
+          "name": {
+            "en": "Pentecost Island",
+            "uk": "Пентекост"
+          },
+          "lat": -15.75,
+          "lon": 168.1833,
+          "q": "Q960808"
+        },
+        {
+          "airport": "NVSH",
+          "action": "low-pass",
+          "lat": -15.4712,
+          "lon": 168.1526
+        }
+      ],
+      "briefing": {
+        "en": "**Station 9 — The long green island.** Pentecost is long and narrow, a single ridge of rainforest with villages on the shore and gardens of yam and taro on the slopes. It has no volcano of its own, and Maren uses the day to check her instrument and copy her notes, while Kalo flies the whole length of the island so she can sketch the coast. The island got its European name from the French navigator Bougainville, who sighted it on the day of Pentecost in 1768; its people had their own names for it long before.\n\nAt the northern tip Kalo salutes the tiny strip at Sara and crosses to Maewo, a thin island of rivers and waterfalls, one of the wettest places in the country.\n\n*Navigation:* follow the west coast of Pentecost north from Lonorore, the ridge on your right and Ambae on your left, and fly a low pass over the short Sara strip at the northern tip. Then cross the narrow channel north to Maewo and follow its west coast to Naone. Keep 2,500 ft over the shore and stay out of the cloud on the ridges. Maewo-Naone is a grass strip near the northern end of the island; it can be wet and soft.",
+        "uk": "**Станція 9 — Довгий зелений острів.** Пентекост довгий і вузький — один хребет дощового лісу, села на березі й городи ямсу й таро на схилах. Власного вулкана він не має, і Марен використовує день, щоб перевірити прилад і переписати нотатки, а Кало пролітає острів на всю довжину, щоб вона могла замалювати узбережжя. Європейське ім'я острову дав французький мореплавець Бугенвіль, який побачив його на П'ятидесятницю 1768 року; його люди мали власні назви задовго до того.\n\nНа північному краю Кало вітає крихітну смугу Сари й перелітає до Маево — тонкого острова річок і водоспадів, одного з найдощовитіших місць країни.\n\n*Навігація:* від Лонороре на північ уздовж західного берега Пентекосту: хребет праворуч, Амбае ліворуч; на північному краю — низький прохід над короткою смугою Сари. Далі через вузьку протоку на північ до Маево й уздовж його західного берега до Наоне. Тримайте 2500 футів над берегом і не заходьте в хмари на хребтах. Маево-Наоне — трав'яна смуга біля північного краю острова; вона буває мокрою й м'якою."
+      }
+    },
+    {
+      "from": "NVSN",
+      "to": "NVSS",
+      "via": [
+        {
+          "airport": "NVSG",
+          "action": "low-pass",
+          "lat": -15.3067,
+          "lon": 167.9672
+        },
+        {
+          "name": {
+            "en": "Ambae (Aoba)",
+            "uk": "Амбае (Аоба)"
+          },
+          "lat": -15.4,
+          "lon": 167.8333,
+          "q": "Q456599"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 10 — The lake in the sky.** Ambae is a huge shield volcano, its summit holding crater lakes high above the sea. In 2018 an eruption forced the whole island to be evacuated, and its people returned only when the mountain calmed. For Maren it is the most important station of the season: the volcano has been watched closely ever since, and her numbers will join a long record.\n\nOn the north-east coast Kalo makes a low pass over Longana, where the island's people welcomed back the first planes after the eruption. Then on to Espiritu Santo and Luganville, the second town of the country.\n\n*Navigation:* cross from Maewo south-west to the north-east coast of Ambae and fly a low pass over Longana. Follow the north coast of Ambae west, with the summit to your left at a safe distance and clear of any plume, then cross the open water to the south-east of Espiritu Santo. Cruise 3,000 ft. Santo Pekoa is a long paved runway just east of Luganville.",
+        "uk": "**Станція 10 — Озеро в небі.** Амбае — величезний щитовий вулкан, на вершині якого високо над морем лежать кратерні озера. 2018 року виверження змусило евакуювати весь острів, і його люди повернулися, лише коли гора вгамувалася. Для Марен це найважливіша станція сезону: відтоді за вулканом пильно стежать, і її цифри ляжуть у довгий ряд спостережень.\n\nНа північно-східному березі Кало робить низький прохід над Лонганою, де остров'яни зустрічали перші літаки після виверження. Далі — на Еспіріту-Санто, до Луганвіля, другого міста країни.\n\n*Навігація:* з Маево на південний захід до північно-східного берега Амбае, низький прохід над Лонганою. Далі вздовж північного берега Амбае на захід, вершина ліворуч на безпечній відстані й поза шлейфом, потім через відкриту воду до південного сходу Еспіріту-Санто. Крейсерська висота 3000 футів. Санто-Пекоа — довга бетонна смуга на схід від Луганвіля."
+      }
+    },
+    {
+      "from": "NVSS",
+      "to": "NVSZ",
+      "via": [
+        {
+          "name": {
+            "en": "Mount Tabwemasana",
+            "uk": "Гора Табвемасана"
+          },
+          "lat": -15.35,
+          "lon": 166.75,
+          "q": "Q1542459"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 11 — The island of the Holy Spirit.** Luganville is a town of wide streets built for a war. During the Second World War Espiritu Santo became a huge Allied base, and in October 1942 the troopship SS *President Coolidge* struck mines at the harbour entrance and sank; today she is one of the best-known wreck dives in the world. Long before, in 1606, Pedro Fernandes de Queirós sailed into the great bay in the north, named the land after the Holy Spirit and believed he had found the southern continent.\n\nMaren and Kalo fly to the north-west of the island, to Olpoi, past the highest mountains of Vanuatu.\n\n*Navigation:* climb out of Pekoa westward along the south coast of Santo, then turn north-west up the west side of the island, where Mount Tabwemasana (1,879 m, the highest peak of Vanuatu) rises in the range on your right. Pass it beside, never over, and keep clear of cloud on the ridges. Cruise 3,500 ft. Olpoi is a grass strip on the coastal flats of the north-west.",
+        "uk": "**Станція 11 — Острів Святого Духа.** Луганвіль — місто широких вулиць, прокладених для війни. У Другу світову Еспіріту-Санто перетворився на величезну базу союзників, а в жовтні 1942 року військовий транспорт «Президент Кулідж» підірвався на мінах при вході в гавань і затонув; нині це одне з найвідоміших місць для дайвінгу на затонулих суднах у світі. Задовго до того, 1606 року, Педру Фернандеш де Кейрош увійшов у велику затоку на півночі, назвав цю землю на честь Святого Духа й повірив, що знайшов південний материк.\n\nМарен і Кало летять на північний захід острова, до Олпоя, повз найвищі гори Вануату.\n\n*Навігація:* з Пекоа на захід уздовж південного берега Санто, далі на північний захід західним боком острова; праворуч у хребті здіймається гора Табвемасана (1879 м, найвища вершина Вануату). Проходьте поруч, не над нею, і обходьте хмари на хребтах. Крейсерська висота 3500 футів. Олпой — трав'яна смуга на прибережній рівнині північного заходу."
+      }
+    },
+    {
+      "from": "NVSZ",
+      "to": "NVSQ",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Letas",
+            "uk": "Озеро Летас"
+          },
+          "lat": -14.2833,
+          "lon": 167.5333,
+          "q": "Q530948"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 12 — The crescent lake.** The longest sea leg of the north takes the survey to the Banks Islands, the most remote part of the country. Gaua is almost round, and at its heart lies Lake Letas, the largest lake in Vanuatu, curving like a crescent around the volcano Mount Gharat, which rises from its shore. A waterfall spills from the lake towards the sea. Gharat is restless, and its ash has more than once fallen on the island's gardens; Maren's last important plume is here.\n\nKalo has never flown this far north with a passenger who was happy about the weather. Maren is delighted by the clouds piling over the lake.\n\n*Navigation:* leave Olpoi to the north-east over open sea, keeping an eye on the fuel and the weather ahead. Gaua appears as a high round island; fly beside the lake on its western side, keeping Mount Gharat and its plume at a safe distance. Cruise 3,500 ft over the water. The Gaua strip lies on the north-east coast; it is grass and can be soft after rain.",
+        "uk": "**Станція 12 — Озеро-півмісяць.** Найдовший морський етап півночі веде облік на острови Банкс — найвіддаленіший куток країни. Гауа майже кругла, а в її серці лежить Летас, найбільше озеро Вануату, що вигинається півмісяцем довкола вулкана Гарат, який здіймається з його берега. З озера до моря спадає водоспад. Гарат неспокійний, його попіл не раз сипався на остров'янські городи; тут останній важливий шлейф Марен.\n\nКало ще ніколи не літав так далеко на північ із пасажиркою, яка тішилася б погодою. Марен у захваті від хмар, що громадяться над озером.\n\n*Навігація:* з Олпоя на північний схід над відкритим морем, стежачи за пальним і погодою попереду. Гауа з'являється високим круглим островом; пройдіть поруч з озером із західного боку, тримаючи вулкан Гарат і його шлейф на безпечній відстані. Крейсерська висота 3500 футів над водою. Смуга Гауа — на північно-східному березі; вона трав'яна й після дощу може бути м'якою."
+      }
+    },
+    {
+      "from": "NVSQ",
+      "to": "NVSA",
+      "via": [
+        {
+          "airport": "NVSC",
+          "action": "low-pass",
+          "lat": -13.8527,
+          "lon": 167.5373
+        }
+      ],
+      "briefing": {
+        "en": "**Station 13 — The end of the chain.** The last station is a short hop across the Banks Islands. Vanua Lava, the largest of them, has its own steaming vents and hot springs on the slopes of an old volcano, and Kalo makes a low pass over its strip at Sola so that Maren can photograph the steam. Beyond lies Mota Lava, a small island with a fringing reef and a wide lagoon, where the survey ends at the northern edge of the fire chain.\n\nThat evening Maren counts her pages: thirteen landings, eleven plumes, a thousand numbers. Kalo counts something else: the strips where he landed without a puncture. They agree that both counts are excellent, and that next season they will come back and fly it all again.\n\n*Navigation:* fly north from Gaua over the strait to the east coast of Vanua Lava and make a low pass over the Vanua Lava strip near Sola. Continue north-east across the narrow channel to Mota Lava. Cruise 2,500 ft. Mota Lava's grass strip lies close to the shore and the reef; watch for birds and for gusts off the water on short final.",
+        "uk": "**Станція 13 — Кінець ланцюга.** Остання станція — короткий перескок островами Банкс. На Вануа-Лаві, найбільшому з них, на схилах давнього вулкана парують фумароли й б'ють гарячі джерела, і Кало робить низький прохід над смугою біля Соли, щоб Марен сфотографувала пару. Далі — Мота-Лава, маленький острів, оперезаний рифом, із широкою лагуною, де облік закінчується на північному краю вогняного ланцюга.\n\nУвечері Марен лічить сторінки: тринадцять посадок, одинадцять шлейфів, тисяча цифр. Кало лічить інше — смуги, на які він сів, не проколовши колеса. Вони сходяться на тому, що обидва підсумки чудові і що наступного сезону вони повернуться й пролетять усе знову.\n\n*Навігація:* з Гауа на північ через протоку до східного берега Вануа-Лави, низький прохід над смугою біля Соли. Далі на північний схід через вузьку протоку до Мота-Лави. Крейсерська висота 2500 футів. Трав'яна смуга Мота-Лави лежить біля самого берега й рифу; на короткій прямій стережіться птахів і поривів з води."
+      }
+    }
+  ],
+  "sources": []
+}

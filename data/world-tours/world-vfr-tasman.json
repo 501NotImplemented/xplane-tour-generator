@@ -1,0 +1,199 @@
+{
+  "id": "world-vfr-tasman",
+  "countries": ["NZ", "NF", "AU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Across the Tasman: Aiming Off — Twelve Navigation Lessons in Chichester's Wake",
+    "uk": "Через Тасманове море: свідома похибка — дванадцять уроків навігації слідом за Чичестером"
+  },
+  "summary": {
+    "en": "In 1931 Francis Chichester crossed the Tasman Sea alone in a Gipsy Moth on floats, finding two tiny islands with a sextant and a clever trick of navigation. A retired navigator and her newly licensed student fly his route again, from Auckland up Northland, over the ocean to Norfolk Island and Lord Howe, and down the New South Wales coast to Jervis Bay, one lesson per leg.",
+    "uk": "1931 року Френсіс Чичестер сам перетнув Тасманове море на гідролітаку Gipsy Moth, знайшовши два крихітні острови за допомогою секстанта й хитрого навігаційного прийому. Навігаторка на пенсії та її щойно сертифікований учень пролітають його маршрут знову: з Окленда вздовж Нортленду, через океан до острова Норфолк і Лорд-Гав і вниз узбережжям Нового Південного Уельсу до Джервіс-Бей — по уроку на кожен етап."
+  },
+  "story": {
+    "en": "Ruth Ngata spent thirty years as a navigator before satellites made her trade a hobby. Now she teaches it at a flying club in Auckland, and her favourite student, Liam Doyle, has just passed his commercial licence. As a graduation present she offers him a ferry flight: a club turboprop that has to go to Sydney, flown the long way round, on the route of the most famous small-aircraft crossing of the Tasman.\n\nIn March 1931 Francis Chichester, who had already flown a Gipsy Moth from England to Australia, fitted floats to his little biplane *Madame Elijah* and set out from the far north of New Zealand to fly to Australia by way of Norfolk Island and Lord Howe Island, both tiny specks in a huge sea. With no radio aids, he found them by *aiming off*: he steered deliberately to one side of the island, so that when his sextant told him he had reached the island's position line, he knew which way to turn. At Lord Howe a gale overturned the moored aircraft; with the islanders' help he rebuilt it, and in June he finally came down at Jervis Bay.\n\nRuth's rule for the trip is simple: Liam flies, she navigates, and on every leg he must learn one thing a GPS will never teach him — reading a coastline, timing a leg, trusting a heading over empty water, or knowing which way to turn when the island fails to appear. They start among the harbours and islands of Auckland and Northland, take Chichester's leap from Cape Reinga to Norfolk and Lord Howe, and finish with the forests and beaches of New South Wales, past the airfield from which Charles Kingsford Smith crossed the Tasman in the opposite direction in 1928.\n\nTwelve legs, two long ocean crossings, one sextant in Ruth's bag. Fly them in order and follow her lessons.",
+    "uk": "Рут Нґата тридцять років пропрацювала штурманом, поки супутники не перетворили її ремесло на хобі. Тепер вона викладає його в аероклубі Окленда, а її улюблений учень, Ліам Дойл, щойно склав іспит на комерційну ліцензію. На честь випуску вона пропонує йому перегін: клубний турбогвинтовий літак має потрапити до Сіднея, і летіти вони будуть довгою дорогою — маршрутом найвідомішого перельоту малого літака через Тасманове море.\n\nУ березні 1931 року Френсіс Чичестер, який уже пролетів на Gipsy Moth з Англії до Австралії, поставив свій маленький біплан «Мадам Ілайджа» на поплавці й вирушив із крайньої півночі Нової Зеландії до Австралії через острови Норфолк і Лорд-Гав — крихітні цятки посеред величезного моря. Без жодних радіозасобів він знаходив їх свідомою похибкою: навмисне тримав курс збоку від острова, щоб, коли секстант покаже, що він дійшов лінії положення острова, точно знати, куди повертати. На Лорд-Гаві шторм перекинув пришвартований літак; з допомогою острів'ян Чичестер відбудував його і в червні нарешті сів у Джервіс-Бей.\n\nПравило Рут на цю подорож просте: Ліам пілотує, вона прокладає курс, і на кожному етапі він має навчитися того, чого ніколи не навчить GPS: читати берегову лінію, рахувати час етапу, довіряти курсу над порожньою водою чи знати, куди повертати, коли острів не з'являється. Вони починають серед гаваней і островів Окленда й Нортленду, повторюють стрибок Чичестера від мису Реінга до Норфолка й Лорд-Гаву і завершують лісами й пляжами Нового Південного Уельсу — повз аеродром, з якого 1928 року Чарлз Кінгсфорд-Сміт перелетів Тасманове море у зворотному напрямку.\n\nДванадцять етапів, два довгі перельоти над океаном, один секстант у сумці Рут. Пролетіть їх по черзі й засвойте її уроки."
+  },
+  "legs": [
+    {
+      "from": "NZAR",
+      "to": "NZWT",
+      "via": [{ "airport": "NZTH", "action": "low-pass", "lat": -37.1567, "lon": 175.5503 }],
+      "briefing": {
+        "en": "**Lesson 1 — The coastline is your map.** Ruth hands Liam a paper chart and puts his tablet in her bag. \"Before the ocean, the coast,\" she says. The first leg crosses the Firth of Thames to the old gold-mining town of Thames at the foot of the Coromandel Peninsula, then over the forested ranges to Mercury Bay. The bay got its name from James Cook, who landed here in November 1769 to observe the transit of the planet Mercury and so fix the position of New Zealand on his charts. Ruth likes to start every course with that story: navigation began with someone looking up.\n\n*Navigation:* depart Ardmore to the east, cross the Hunua hills and the Firth of Thames to Thames and make a low pass over its airfield on the river flats. Then follow the Kauaeranga valley and cross the Coromandel Range to the east coast; the hills reach about 900 m, so cruise 4,000 ft and stay below the cloud. Whitianga's runway is a grass strip beside the Whitianga estuary; expect a short field and sea breezes.",
+        "uk": "**Урок 1 — Берег і є твоя карта.** Рут дає Ліамові паперову карту, а його планшет ховає до своєї сумки. «Перш ніж океан — берег», — каже вона. Перший етап перетинає затоку Темз до старого золотокопного міста Темз біля підніжжя півострова Коромандел, а тоді над лісистими хребтами до затоки Меркурі. Цю назву затоці дав Джеймс Кук, який висадився тут у листопаді 1769 року, щоб спостерігати проходження планети Меркурій і так визначити на своїх картах положення Нової Зеландії. Рут любить починати кожен курс цією історією: навігація почалася з того, що хтось подивився вгору.\n\n*Навігація:* вилітайте з Ардмора на схід, перетніть пагорби Хануа й затоку Темз до Темза і пройдіть на малій висоті над його аеродромом на річковій рівнині. Далі вздовж долини Кауаеранга перетніть хребет Коромандел до східного узбережжя; гори сягають близько 900 м, тож крейсерська висота 4000 футів, під хмарами. Смуга Вітіанги трав'яна, біля естуарію Вітіанга; чекайте короткого поля й морських бризів."
+      }
+    },
+    {
+      "from": "NZWT",
+      "to": "NZGB",
+      "via": [
+        { "name": { "en": "Mercury Bay", "uk": "Затока Меркурі" }, "lat": -36.79, "lon": 175.8 }
+      ],
+      "briefing": {
+        "en": "**Lesson 2 — Time and heading.** Great Barrier Island lies across a short stretch of open water, and Ruth makes Liam fly it on a stopwatch: heading, groundspeed, minutes, nothing else. Halfway across she tells him a story about messages over water. From 1897 the island was linked to Auckland by a pigeon post, the Great Barrier Pigeon-Gram Service, and the special stamps issued for it in 1898 are often called the world's first airmail stamps. \"Pigeons navigate better than most pilots,\" Ruth says. \"Let's see if you can beat one.\"\n\n*Navigation:* climb out over Mercury Bay and its islands, then head north-north-west over open water to Great Barrier Island. Cruise 3,500 ft, note your departure time and calculate the time to landfall. The island is mountainous, with Mount Hobson near its centre; the airport at Claris lies in a valley on the east coast. The runway is short and paved; expect turbulence when the westerly blows over the hills.",
+        "uk": "**Урок 2 — Час і курс.** Острів Грейт-Барр'єр лежить за невеликою ділянкою відкритої води, і Рут змушує Ліама летіти за секундоміром: курс, шляхова швидкість, хвилини — і нічого більше. Посеред протоки вона розповідає історію про листи над водою. З 1897 року острів з'єднувала з Оклендом голубина пошта Great Barrier Pigeon-Gram Service, а спеціальні марки, випущені для неї 1898 року, часто називають першими у світі марками авіапошти. «Голуби орієнтуються краще за більшість пілотів, — каже Рут. — Подивимося, чи ти переможеш хоч одного».\n\n*Навігація:* після зльоту пройдіть над затокою Меркурі та її островами, далі курс на північ-північний захід над відкритою водою до Грейт-Барр'єра. Крейсерська висота 3500 футів; запишіть час вильоту й розрахуйте час виходу до берега. Острів гористий, у центрі — гора Гобсон; аеропорт у Кларисі лежить у долині на східному березі. Смуга коротка, з твердим покриттям; коли над пагорбами дме західний вітер, чекайте турбулентності."
+      }
+    },
+    {
+      "from": "NZGB",
+      "to": "NZWR",
+      "via": [
+        {
+          "name": {
+            "en": "Little Barrier Island (Hauturu)",
+            "uk": "Острів Літл-Барр'єр (Гаутуру)"
+          },
+          "lat": -36.199,
+          "lon": 175.082
+        },
+        {
+          "name": { "en": "Hen and Chickens Islands", "uk": "Острови Ген-енд-Чікенс" },
+          "lat": -35.93,
+          "lon": 174.73
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 3 — Islands as stepping stones.** Over open water, Ruth explains, a navigator takes every fix the sea offers. This leg is a chain of them: Little Barrier Island, the steep volcanic cone the Māori call Hauturu, one of New Zealand's oldest nature reserves, then the Hen and Chickens Islands off Bream Head, and finally the long harbour of Whangarei. Liam has to call each island two minutes before it appears, and Ruth smiles when he gets the third one right.\n\nChichester learned the same way: his first long flights were along coasts and island chains, long before he dared the open Tasman.\n\n*Navigation:* fly west across the Hauraki Gulf to Little Barrier Island and pass beside it, keeping clear of the summit, then turn north-west to the Hen and Chickens group and on to Bream Head at the mouth of Whangarei Harbour. Cruise 3,500 ft, at least 1,500 ft over the city. Whangarei's airport lies on a hill at Onerahi, south-east of the city, with drop-offs at both runway ends.",
+        "uk": "**Урок 3 — Острови як сходинки.** Над відкритою водою, пояснює Рут, штурман бере кожну прив'язку, яку дає море. Цей етап — ціла низка таких прив'язок: острів Літл-Барр'єр, крутий вулканічний конус, який маорі називають Гаутуру, — один із найстаріших заповідників Нової Зеландії, тоді острови Ген-енд-Чікенс біля мису Брім і нарешті довга гавань Фангареї. Ліам має назвати кожен острів за дві хвилини до того, як той з'явиться, і Рут усміхається, коли він угадує третій.\n\nЧичестер учився так само: його перші довгі перельоти пролягали вздовж узбереж і острівних ланцюжків, задовго до того, як він наважився на відкрите Тасманове море.\n\n*Навігація:* летіть на захід через затоку Гауракі до Літл-Барр'єра й пройдіть збоку від нього, тримаючись подалі від вершини, далі на північний захід до групи Ген-енд-Чікенс і до мису Брім біля входу в гавань Фангареї. Крейсерська висота 3500 футів, над містом — щонайменше 1500 футів. Аеропорт Фангареї стоїть на пагорбі в Онерагі, на південному сході від міста, з обривами на обох кінцях смуги."
+      }
+    },
+    {
+      "from": "NZWR",
+      "to": "NZKK",
+      "via": [
+        {
+          "name": { "en": "Waitangi Treaty Grounds", "uk": "Меморіал договору Вайтанґі" },
+          "lat": -35.2683,
+          "lon": 174.0806
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 4 — Know where history happened.** Northland is where much of New Zealand's written history begins, and Ruth wants Liam to see it from above. At Waitangi, on the Bay of Islands, the Treaty of Waitangi was first signed on 6 February 1840; the treaty house still stands on the lawn above the bay. A few miles inland, at Kerikeri, stand the Mission House of 1822, the oldest surviving building in the country, and the Stone Store beside it, its oldest stone building.\n\n\"A good navigator knows the land by its stories,\" Ruth says. \"Then he never forgets where he is.\"\n\n*Navigation:* head north along State Highway 1 over rolling farmland, then turn north-east to the Bay of Islands and pass over Waitangi and Paihia at 1,500 ft or more, with the islands of the bay to your right. Then turn west up the Kerikeri inlet. Cruise 3,000 ft. Kerikeri airport lies on a plateau west of the town; the runway is paved, about 1,200 m.",
+        "uk": "**Урок 4 — Знай, де творилася історія.** Нортленд — край, де починається значна частина писаної історії Нової Зеландії, і Рут хоче, щоб Ліам побачив його згори. У Вайтанґі на березі Затоки Островів 6 лютого 1840 року вперше підписали договір Вайтанґі; будинок договору й досі стоїть на галявині над затокою. За кілька миль углиб суходолу, у Керікері, стоять Будинок місії 1822 року — найстаріша збережена будівля країни — і поруч Кам'яна крамниця, її найстаріша кам'яна будівля.\n\n«Добрий штурман знає землю за її історіями, — каже Рут. — Тоді він ніколи не забуде, де він».\n\n*Навігація:* летіть на північ уздовж шосе State Highway 1 над пагорбистими пасовищами, тоді поверніть на північний схід до Затоки Островів і пройдіть над Вайтанґі й Пагією на висоті не менше 1500 футів, острови затоки праворуч. Далі на захід уздовж затоки Керікері. Крейсерська висота 3000 футів. Аеропорт Керікері — на плато на захід від міста; смуга з твердим покриттям, близько 1200 м."
+      }
+    },
+    {
+      "from": "NZKK",
+      "to": "NZKT",
+      "via": [
+        {
+          "name": { "en": "Whangaroa Harbour", "uk": "Гавань Фангароа" },
+          "lat": -35.03,
+          "lon": 173.75
+        },
+        { "name": { "en": "Doubtless Bay", "uk": "Затока Даутлесс" }, "lat": -34.95, "lon": 173.45 }
+      ],
+      "briefing": {
+        "en": "**Lesson 5 — Reading names on the chart.** The names on Northland's coast are a lesson of their own. Doubtless Bay got its name in December 1769, when James Cook sailed past and wrote that it was \"doubtless a bay\"; he never went in to make sure. Ruth uses it to make a point: \"Cook guessed and was right. You don't guess.\" Before Doubtless Bay comes Whangaroa Harbour, a narrow, almost hidden inlet ringed by volcanic domes, the kind of harbour a sailor could pass a mile offshore and never see.\n\nKaitaia is the last town before the far north, and the last airfield before the ocean.\n\n*Navigation:* fly north to the coast at Whangaroa Harbour, then follow the coast west to Doubtless Bay, and turn south-west across the base of the Karikari Peninsula to Kaitaia. Cruise 2,500 ft. Kaitaia's airport lies north of the town on flat land near the start of Ninety Mile Beach; the runway is paved, about 1,400 m. Refuel to full here: tomorrow is the ocean.",
+        "uk": "**Урок 5 — Читай назви на карті.** Назви на узбережжі Нортленду — окремий урок. Затока Даутлесс отримала свою назву в грудні 1769 року, коли Джеймс Кук пропливав повз і записав, що це «безсумнівно затока» (doubtless a bay); пересвідчитися він так і не запливав. Рут робить із цього висновок: «Кук угадав і мав рацію. Ти не вгадуєш». Перед Даутлесс лежить гавань Фангароа — вузька, майже прихована затока серед вулканічних куполів, яку моряк міг пропливти за милю від берега й не помітити.\n\nКаїтая — останнє місто перед крайньою північчю й останній аеродром перед океаном.\n\n*Навігація:* летіть на північ до узбережжя біля гавані Фангароа, далі вздовж берега на захід до затоки Даутлесс і поверніть на південний захід через перешийок півострова Карікарі до Каїтаї. Крейсерська висота 2500 футів. Аеропорт Каїтаї — на північ від міста, на рівнині біля початку Дев'яностомильного пляжу; смуга з твердим покриттям, близько 1400 м. Заправтеся по вінця: завтра — океан."
+      }
+    },
+    {
+      "from": "NZKT",
+      "to": "YSNF",
+      "via": [
+        { "name": { "en": "Cape Reinga", "uk": "Мис Реінга" }, "lat": -34.4275, "lon": 172.6797 }
+      ],
+      "briefing": {
+        "en": "**Lesson 6 — Aiming off.** On 28 March 1931 Chichester took off from Parengarenga Harbour, near the northern tip of New Zealand, and turned north-west for Norfolk Island, more than 400 NM away. His trick was this: instead of steering straight for the island, he steered deliberately to one side of it. When the sun sight showed he had reached the island's position line, he knew for certain which way to turn and flew along the line until the island appeared. He found Norfolk the same day.\n\nRuth makes Liam do it by hand: aim ten degrees left, time the leg, turn right on her call. At Cape Reinga, where in Māori tradition the spirits of the dead depart, the land ends and the lesson begins.\n\n*Navigation:* fly north up Ninety Mile Beach to Cape Reinga and its lighthouse, then set course north-west over open ocean. Cruise 8,000–10,000 ft; file a flight plan and check fuel, reserves and winds. Norfolk Island appears as a green plateau with tall Norfolk pines; the airport is in the island's centre-south, at about 370 ft elevation.",
+        "uk": "**Урок 6 — Свідома похибка.** 28 березня 1931 року Чичестер злетів із гавані Паренґаренґа біля північного краю Нової Зеландії і взяв курс на північний захід, до острова Норфолк, за понад 400 миль. Його прийом був такий: замість того щоб тримати курс прямо на острів, він навмисне ішов збоку від нього. Коли спостереження сонця показувало, що він дійшов лінії положення острова, Чичестер напевно знав, куди повертати, і летів уздовж цієї лінії, поки не з'являвся острів. Норфолк він знайшов того ж дня.\n\nРут змушує Ліама зробити це вручну: прицілитися на десять градусів лівіше, засікти час етапу, повернути праворуч за її командою. На мисі Реінга, звідки, за переказами маорі, відходять у потойбіччя душі померлих, закінчується суходіл — і починається урок.\n\n*Навігація:* летіть на північ уздовж Дев'яностомильного пляжу до мису Реінга з маяком, далі курс на північний захід над відкритим океаном. Крейсерська висота 8000–10 000 футів; подайте план польоту, перевірте пальне, резерв і вітер. Острів Норфолк з'явиться як зелене плато з високими норфолкськими соснами; аеропорт — у південно-центральній частині острова, на висоті близько 370 футів."
+      }
+    },
+    {
+      "from": "YSNF",
+      "to": "YLHI",
+      "via": [
+        {
+          "name": { "en": "Nepean Island", "uk": "Острів Непіан" },
+          "lat": -29.0713,
+          "lon": 167.9651,
+          "q": "Q1636644"
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 7 — The longest line.** Norfolk Island keeps its past in stone: the Georgian buildings of Kingston, the old convict settlement on the south coast, are part of a UNESCO World Heritage site. Ruth and Liam walk along the seawall at dusk and plan the longest leg of the trip, nearly 500 NM to Lord Howe Island, a crescent of land barely 10 km long.\n\nChichester flew this leg too, and reached Lord Howe on 1 April 1931, the first pilot ever to land an aircraft there. Ruth's lesson today is patience: hold the heading, check the drift every quarter of an hour, and do not start doubting your figures just because the sea looks the same in every direction.\n\n*Navigation:* depart Norfolk, pass over Kingston and the small offshore Nepean Island south of it, then set course south-west over open ocean. Cruise 9,000–11,000 ft and plan for wind; there is nothing on the way. Lord Howe rises from the sea with the twin peaks of Mount Lidgbird and Mount Gower at its southern end; pass beside them. The runway is short (under 900 m) and crosses the island's narrow waist between the lagoon and the ocean; expect gusts and turbulence from the mountains.",
+        "uk": "**Урок 7 — Найдовша лінія.** Острів Норфолк зберігає своє минуле в камені: георгіанські будинки Кінгстона, старого каторжного поселення на південному березі, входять до об'єкта Світової спадщини ЮНЕСКО. Рут і Ліам гуляють уздовж морської стіни у присмерку й планують найдовший етап подорожі — майже 500 миль до острова Лорд-Гав, півмісяця суходолу завдовжки ледве 10 км.\n\nЧичестер теж пролетів цей етап і 1 квітня 1931 року дістався Лорд-Гаву — першим із пілотів, хто посадив там літак. Урок Рут сьогодні — терпіння: тримай курс, перевіряй знесення щочверть години й не починай сумніватися у своїх розрахунках лише тому, що море з усіх боків однакове.\n\n*Навігація:* після вильоту з Норфолка пройдіть над Кінгстоном і маленьким островом Непіан на південь від нього, далі курс на південний захід над відкритим океаном. Крейсерська висота 9000–11 000 футів, враховуйте вітер: дорогою немає нічого. Лорд-Гав підіймається з моря подвійними вершинами гір Лідґберд і Ґовер на південному кінці; обійдіть їх збоку. Смуга коротка (менше 900 м) і перетинає вузьку талію острова між лагуною й океаном; чекайте поривів і турбулентності від гір."
+      }
+    },
+    {
+      "from": "YLHI",
+      "to": "YKMP",
+      "via": [
+        {
+          "name": { "en": "Ball's Pyramid", "uk": "Піраміда Болла" },
+          "lat": -31.7539,
+          "lon": 159.2517
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 8 — When things go wrong.** On his first night at Lord Howe a gale struck, and in the morning Chichester found *Madame Elijah* upside down in the lagoon. It took weeks to rebuild her, with the help of the islanders, before he could take off again for Australia. Ruth tells the story on the beach before departure, because the lesson of this leg is what to do when the plan fails: always know your alternate, your fuel and your way back.\n\nOn the way out they fly past Ball's Pyramid, the remains of an ancient volcano rising more than 500 m sheer out of the sea, the tallest sea stack in the world. The Lord Howe group is a UNESCO World Heritage site.\n\n*Navigation:* depart Lord Howe to the south and pass beside Ball's Pyramid at a safe distance, never over it, then turn west over open ocean to the New South Wales coast. Cruise 9,000 ft. Make landfall near the mouth of the Macleay River and descend over the coastal plain. Kempsey's runway lies west of the town; it is paved, about 1,600 m, with the Great Dividing Range rising further west.",
+        "uk": "**Урок 8 — Коли щось іде не так.** Першої ж ночі на Лорд-Гаві вдарив шторм, і вранці Чичестер знайшов «Мадам Ілайджу» догори дриґом у лагуні. На відбудову з допомогою острів'ян пішли тижні, перш ніж він зміг знову злетіти до Австралії. Рут розповідає цю історію на пляжі перед вильотом, бо урок цього етапу — що робити, коли план зірвався: завжди знай свій запасний аеродром, своє пальне й свою дорогу назад.\n\nПісля вильоту вони пролітають повз Піраміду Болла — рештки давнього вулкана, що підноситься з моря прямовисною стіною понад 500 м, найвищу морську скелю-останець у світі. Острови Лорд-Гав — об'єкт Світової спадщини ЮНЕСКО.\n\n*Навігація:* вилітайте з Лорд-Гаву на південь і пройдіть збоку від Піраміди Болла на безпечній відстані, ніколи не над нею, тоді курс на захід над відкритим океаном до узбережжя Нового Південного Уельсу. Крейсерська висота 9000 футів. Виходьте до берега біля гирла річки Маклей і знижуйтеся над прибережною рівниною. Смуга Кемпсі лежить на захід від міста; з твердим покриттям, близько 1600 м, а далі на захід здіймається Великий Вододільний хребет."
+      }
+    },
+    {
+      "from": "YKMP",
+      "to": "YTRE",
+      "via": [
+        { "name": { "en": "Port Macquarie", "uk": "Порт-Маккуорі" }, "lat": -31.43, "lon": 152.91 }
+      ],
+      "briefing": {
+        "en": "**Lesson 9 — Landfall is not the end.** \"Most accidents happen after the hard part,\" Ruth says, and makes Liam fly the gentle coastal leg as carefully as the ocean. The New South Wales coast is a string of river mouths, each one a landmark: the Macleay at South West Rocks, the Hastings at Port Macquarie, the Manning at Taree. Port Macquarie, founded as a convict settlement in 1821, sits where the Hastings meets the sea, with long beaches and a lighthouse on the headland south of the town.\n\nLiam counts the rivers aloud, and for the first time Ruth lets him navigate without checking his chart.\n\n*Navigation:* head south-east to the coast and follow it south past Port Macquarie at 1,500 ft or more over the town, then continue down the beaches to the Manning River and turn inland to Taree. Cruise 2,500 ft. Taree's airport lies north of the town beside the Manning; the runway is paved, about 1,500 m.",
+        "uk": "**Урок 9 — Берег — ще не кінець.** «Більшість аварій стається після найважчого», — каже Рут і змушує Ліама летіти спокійний прибережний етап так само уважно, як океан. Узбережжя Нового Південного Уельсу — це низка річкових гирл, і кожне — орієнтир: Маклей біля Саут-Вест-Рокс, Гастінґс біля Порт-Маккуорі, Маннінґ біля Торі. Порт-Маккуорі, заснований 1821 року як каторжне поселення, стоїть там, де Гастінґс впадає в море, з довгими пляжами й маяком на мисі на південь від міста.\n\nЛіам уголос лічить річки, і вперше Рут дозволяє йому прокладати курс, не перевіряючи його карти.\n\n*Навігація:* курс на південний схід до узбережжя і вздовж нього на південь повз Порт-Маккуорі, над містом — не нижче 1500 футів; далі вздовж пляжів до річки Маннінґ і поворот углиб суходолу до Торі. Крейсерська висота 2500 футів. Аеропорт Торі — на північ від міста біля Маннінґа; смуга з твердим покриттям, близько 1500 м."
+      }
+    },
+    {
+      "from": "YTRE",
+      "to": "YCNK",
+      "via": [
+        {
+          "name": {
+            "en": "Barrington Tops National Park",
+            "uk": "Національний парк Беррінґтон-Топс"
+          },
+          "lat": -32.0483,
+          "lon": 151.5011,
+          "q": "Q808934"
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 10 — Mountains make their own weather.** After so much sea, Ruth gives Liam a lesson in hills. Barrington Tops is a high plateau of ancient rainforest and snow gums, part of the Gondwana Rainforests World Heritage area, and its summits often wear a cap of cloud even on a clear day. The rule: look at the clouds before you look at the chart, and leave yourself a way out.\n\nBeyond the plateau the land falls away to the Hunter Valley, with its vineyards around Cessnock, and Liam lands as the evening haze settles on the vines.\n\n*Navigation:* fly south-west from Taree over the forested foothills, keeping the Barrington Tops plateau on your right and passing beside it; the plateau rises to over 1,500 m, so cruise 6,500 ft only if the tops are clear, otherwise route lower to the south through the Gloucester valley. Then descend over the Hunter Valley to Cessnock. The runway is paved, about 1,100 m, among vineyards; watch for gliders and skydiving activity.",
+        "uk": "**Урок 10 — Гори роблять свою погоду.** Після стількох годин над морем Рут дає Ліамові урок про гори. Беррінґтон-Топс — високе плато давнього дощового лісу й снігових евкаліптів, частина об'єкта Світової спадщини «Дощові ліси Гондвани», і його вершини часто вкриті шапкою хмар навіть ясного дня. Правило: дивись на хмари раніше, ніж на карту, і завжди залишай собі шлях відступу.\n\nЗа плато земля спадає до долини Гантер з виноградниками довкола Сеснока, і Ліам сідає, коли вечірня імла лягає на лози.\n\n*Навігація:* від Торі летіть на південний захід над лісистими передгір'ями, тримаючи плато Беррінґтон-Топс праворуч і проходячи збоку від нього; плато сягає понад 1500 м, тож 6500 футів — лише якщо вершини чисті, інакше йдіть нижче на південь долиною Ґлостер. Далі знижуйтеся над долиною Гантер до Сеснока. Смуга з твердим покриттям, близько 1100 м, серед виноградників; стежте за планерами й парашутистами."
+      }
+    },
+    {
+      "from": "YCNK",
+      "to": "YSCN",
+      "via": [{ "airport": "YSRI", "action": "low-pass", "lat": -33.6006, "lon": 150.7808 }],
+      "briefing": {
+        "en": "**Lesson 11 — The other direction.** Chichester was not the first to fly across the Tasman. On 10 September 1928 Charles Kingsford Smith, Charles Ulm and two companions took off from Richmond, west of Sydney, in the three-engined Fokker *Southern Cross* and flew through the night to land at Wigram, near Christchurch, the next day: the first flight across the Tasman Sea. Ruth asks for a low pass over Richmond, today an air force base, to salute the field where it began.\n\nHer lesson is about crews: Kingsford Smith had a navigator and a radio operator; Chichester had only himself. \"Both ways work,\" she says. \"But only if somebody is doing the navigating.\"\n\n*Navigation:* fly south-west from Cessnock over the forested ranges of the Wollombi valley, then descend to the Hawkesbury River plain and make a low pass over Richmond with permission from its tower. Then continue south past Penrith, staying clear of Sydney's controlled airspace, to Camden. Cruise 4,500 ft over the ranges. Camden's paved runway lies beside the Nepean River; it is a busy training field.",
+        "uk": "**Урок 11 — У зворотному напрямку.** Чичестер не був першим, хто перелетів Тасманове море. 10 вересня 1928 року Чарлз Кінгсфорд-Сміт, Чарлз Алм і двоє їхніх супутників злетіли з Річмонда на захід від Сіднея на тримоторному «Фоккері» «Південний Хрест» і летіли всю ніч, щоб наступного дня сісти у Віґрамі біля Крайстчерча: це був перший переліт через Тасманове море. Рут просить пройти на малій висоті над Річмондом, нині базою військово-повітряних сил, щоб привітати поле, де все почалося.\n\nЇї урок — про екіпаж: у Кінгсфорд-Сміта були штурман і радист, а в Чичестера — лише він сам. «Можна і так, і так, — каже вона. — Але тільки якщо хтось справді прокладає курс».\n\n*Навігація:* від Сеснока летіть на південний захід над лісистими хребтами долини Воломбі, далі знижуйтеся до рівнини річки Гоксбері й пройдіть на малій висоті над Річмондом з дозволу його диспетчерської вежі. Потім на південь повз Пенріт, тримаючись поза контрольованим простором Сіднея, до Камдена. Крейсерська висота 4500 футів над хребтами. Смуга Камдена з твердим покриттям лежить біля річки Непіан; це жвавий навчальний аеродром."
+      }
+    },
+    {
+      "from": "YSCN",
+      "to": "YJBY",
+      "via": [
+        {
+          "name": { "en": "Mount Kembla", "uk": "Гора Кембла" },
+          "lat": -34.44,
+          "lon": 150.8094,
+          "q": "Q12062114"
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 12 — The last landfall.** In June 1931, weeks after the gale at Lord Howe, Chichester finally flew the rebuilt *Madame Elijah* across the last stretch of the Tasman and came down at Jervis Bay, alongside the seaplane carrier HMAS *Albatross*. It was the first solo flight across the Tasman Sea from east to west.\n\nRuth's last lesson is not about navigation at all. As the white sand of Jervis Bay appears, she hands Liam the sextant from her bag. \"Your turn to teach someone,\" she says. The flight ends where Chichester's did, on a bay so clear and blue it looks like one of the lagoons they left behind.\n\n*Navigation:* fly south-east from Camden over the forested plateau to the Illawarra escarpment, passing beside Mount Kembla above Wollongong, then follow the coast south past Shellharbour and Kiama to Jervis Bay. Cruise 3,500 ft over the escarpment, 1,500 ft or more over towns; stay clear of the naval air station at Nowra. Jervis Bay airfield lies on the southern headland of the bay, inside Commonwealth territory; the runway is paved, about 1,500 m.",
+        "uk": "**Урок 12 — Останній берег.** У червні 1931 року, через тижні після шторму на Лорд-Гаві, Чичестер нарешті перелетів на відбудованій «Мадам Ілайджі» останню ділянку Тасманового моря й сів у Джервіс-Бей, біля гідроавіаносця «Албатрос». Це був перший одиночний переліт через Тасманове море зі сходу на захід.\n\nОстанній урок Рут — зовсім не про навігацію. Коли з'являється білий пісок Джервіс-Бей, вона дістає із сумки секстант і віддає його Ліамові. «Тепер твоя черга когось навчити», — каже вона. Переліт закінчується там само, де закінчився переліт Чичестера, — над затокою такою прозорою й синьою, що вона здається однією з лагун, які вони залишили позаду.\n\n*Навігація:* від Камдена летіть на південний схід над лісистим плато до урвища Іллаварра, пройдіть збоку від гори Кембла над Вуллонґонґом, тоді вздовж берега на південь повз Шеллгарбор і Кайаму до Джервіс-Бей. Крейсерська висота 3500 футів над урвищем, над містами — не нижче 1500 футів; тримайтеся осторонь морської авіабази в Ноурі. Аеродром Джервіс-Бей лежить на південному мисі затоки, на території Співдружності; смуга з твердим покриттям, близько 1500 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Francis_Chichester",
+    "https://paperspast.natlib.govt.nz/newspapers/EP19310328.2.77",
+    "https://paperspast.natlib.govt.nz/newspapers/WT19310608.2.71",
+    "https://jervisbaymaritimemuseum.asn.au/francis-charles-chinchester-lands-in-jervis-bay/",
+    "https://monumentaustralia.org.au/themes/technology/industry/display/112378-first-solo-east-west-flight"
+  ]
+}

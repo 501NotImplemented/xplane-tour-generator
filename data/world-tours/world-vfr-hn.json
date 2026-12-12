@@ -1,0 +1,186 @@
+{
+  "id": "world-vfr-hn",
+  "countries": ["HN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Honduras: Following the Scarlet Macaw",
+    "uk": "Гондурас: Слідом за червоним ара"
+  },
+  "summary": {
+    "en": "A bird biologist and her pilot cross Honduras to count the scarlet macaw, the national bird, from the Maya ruins of Copán to the rainforests of La Mosquitia. Ten legs over mountains, lakes, cloud forests, the Bay Islands and the wild Caribbean coast.",
+    "uk": "Орнітологиня та її пілот перетинають Гондурас, щоб порахувати червоних ара — національного птаха країни, — від руїн майя в Копані до тропічних лісів Москітії. Десять етапів над горами, озерами, хмарними лісами, Острівами Затоки та диким карибським узбережжям."
+  },
+  "story": {
+    "en": "Dr Lucía Fúnez has spent her life listening for one sound: the harsh, two-note call of the scarlet macaw. The great red parrot is the national bird of Honduras, carved on the stones of Copán more than a thousand years ago and still flying, in pairs, over the forests of the east. But nobody knows exactly how many are left, or where.\n\nThis year Lucía has the money for a proper survey, and the one thing the forests cannot give her: a view from above. Her pilot is Tomás Mejía, who grew up in La Ceiba and learned to fly on cargo runs to the Bay Islands and the grass strips of La Mosquitia, where there are more airstrips than roads. His high-wing four-seater carries Lucía, her binoculars, a box of tags and a notebook with a red cover.\n\nThe plan is simple and long. Begin where the macaw first appears in history, at the Maya city of Copán, where birds have been returned to the valley in recent years. Cross the highlands past Lake Yojoa and the old capital Comayagua, salute the mountain runway of Tegucigalpa, and climb over the cloud forests of Olancho. Then down to the Caribbean: the green wall of Pico Bonito, the coral of the Bay Islands, Columbus's landfall at Trujillo. And finally east, into the largest rainforest of Central America, to the villages where people now guard macaw nests instead of robbing them.\n\nEach leg is a page of Lucía's red notebook, a field note with a count, a landscape and a story. Fly them in order and bring the count home to Rus Rus, deep in La Mosquitia.",
+    "uk": "Доктор Лусія Фунес усе життя дослухається до одного звуку — різкого двоскладового крику червоного ара. Великий червоний папуга — національний птах Гондурасу: його вирізьбили на каменях Копана понад тисячу років тому, і він досі літає парами над лісами сходу. Але скільки їх лишилося і де саме — не знає ніхто.\n\nЦього року Лусія має гроші на справжній облік і те, чого ліс дати не може: погляд згори. Її пілот — Томас Мехія, який виріс у Ла-Сейбі й навчився літати на вантажних рейсах до Островів Затоки та на трав'яні смуги Москітії, де аеродромів більше, ніж доріг. Його чотиримісний високоплан везе Лусію, її бінокль, коробку кілець і записник у червоній обкладинці.\n\nПлан простий і довгий. Почати там, де ара вперше з'являється в історії, — у місті майя Копані, куди останніми роками птахів повернули в долину. Перетнути нагір'я повз озеро Йохоа і стару столицю Комаяґуа, привітати гірську смугу Тегусігальпи й піднятися над хмарними лісами Оланчо. Потім униз, до Карибського моря: зелена стіна Піко-Боніто, корали Островів Затоки, місце, де Колумб ступив на материк біля Трухільйо. І нарешті на схід, у найбільший тропічний ліс Центральної Америки, до сіл, де люди тепер стережуть гнізда ара, а не розоряють їх.\n\nКожен етап — сторінка червоного записника Лусії, польова нотатка з підрахунком, пейзажем і історією. Пролетіть їх по черзі й довезіть облік додому, до Рус-Руса, у самому серці Москітії."
+  },
+  "legs": [
+    {
+      "from": "MHUY",
+      "to": "MHLM",
+      "via": [
+        {
+          "name": { "en": "Copán Maya ruins", "uk": "Руїни майя в Копані" },
+          "lat": 14.8375,
+          "lon": -89.1422
+        }
+      ],
+      "briefing": {
+        "en": "**Field note 1 — The birds on the stones.** Lucía starts where the macaw starts in Honduran history. Copán was one of the great cities of the Classic Maya, and its kings set up carved stelae and the Hieroglyphic Stairway, the longest known Maya inscription; the site is on the UNESCO World Heritage list since 1980. On its ball court the markers are carved as macaw heads. Today live macaws fly over the ruins again, birds raised and released in the valley.\n\nLucía counts eleven red birds over the plaza at dawn and writes the first number in the red notebook. Then Tomás turns north-east over the coffee mountains towards San Pedro Sula, where they collect the survey equipment.\n\n*Navigation:* depart Cucuyagua to the north-west and follow the valley towards Copán Ruinas, about 20 NM away near the Guatemalan border; the ruins lie in the green valley just east of the town. Pass at 1,500 ft AGL or above and stay on the Honduran side. Then fly north-east over the hills along the Chamelecón valley to the Sula plain. Cruise 7,500 ft. La Mesa is a large international airport: call early and expect airliner traffic.",
+        "uk": "**Польова нотатка 1 — Птахи на каменях.** Лусія починає там, де ара починається в гондураській історії. Копан був одним із великих міст класичних майя: його царі ставили різьблені стели і Ієрогліфічні сходи — найдовший відомий напис майя; з 1980 року пам'ятка в списку Світової спадщини ЮНЕСКО. На майданчику для гри в м'яч позначки вирізьблено у вигляді голів ара. Сьогодні над руїнами знову літають живі ара — птахи, вирощені й випущені в долині.\n\nНа світанку Лусія налічує над площею одинадцять червоних птахів і записує перше число в червоний записник. Далі Томас повертає на північний схід над кавовими горами до Сан-Педро-Сули, де вони забирають обладнання для обліку.\n\n*Навігація:* виліт із Кукуяґуа на північний захід, долиною до Копан-Руїнас, приблизно за 20 NM біля кордону з Гватемалою; руїни лежать у зеленій долині на схід від містечка. Проходьте не нижче 1500 футів над землею і тримайтеся гондураського боку. Далі на північний схід над пагорбами долиною Чамелекон до рівнини Сула. Крейсерська висота 7500 футів. Ла-Меса — великий міжнародний аеропорт: виходьте на зв'язок заздалегідь і чекайте лайнерів."
+      }
+    },
+    {
+      "from": "MHLM",
+      "to": "MHSC",
+      "via": [
+        {
+          "name": { "en": "El Cajón Dam", "uk": "Гребля Ель-Кахон" },
+          "lat": 15.0333,
+          "lon": -87.75,
+          "q": "Q1242251"
+        },
+        {
+          "name": { "en": "Lake Yojoa", "uk": "Озеро Йохоа" },
+          "lat": 14.8772,
+          "lon": -87.9806,
+          "q": "Q1305720"
+        }
+      ],
+      "briefing": {
+        "en": "**Field note 2 — Water in the mountains.** Macaws are not lake birds, but Lucía has a reason to come here: the shores of Lake Yojoa, the largest natural lake in Honduras, are among the best places in the country to watch birds, with hundreds of species recorded around its marshes and wooded hills. She counts herons and kingfishers and, high over the forest of the eastern shore, a pair of something red that might be macaws. She writes a question mark.\n\nOn the way Tomás shows her the great concrete arch of El Cajón, the dam that holds back a long winding reservoir in the mountains south of San Pedro Sula. After the lake they cross a ridge into the wide valley of Comayagua, the colonial capital of Honduras until 1880.\n\n*Navigation:* climb out of La Mesa to the south along the main highway (CA-5), then turn south-east to the El Cajón dam and its reservoir. Turn back south-west to the north end of Lake Yojoa, follow its eastern shore south, then cross the hills south-east into the Comayagua valley. Cruise 7,500 ft; Santa Bárbara mountain rises west of the lake. Palmerola is a large international airport near Comayagua, at about 2,000 ft.",
+        "uk": "**Польова нотатка 2 — Вода в горах.** Ара не озерні птахи, але Лусія має причину сюди прилетіти: береги озера Йохоа, найбільшого природного озера Гондурасу, — одне з найкращих місць у країні для спостереження за птахами, довкола його боліт і лісистих пагорбів записано сотні видів. Вона рахує чапель і рибалочок, а високо над лісом на східному березі — пару чогось червоного, що, може, й ара. Вона ставить знак питання.\n\nДорогою Томас показує їй велику бетонну арку Ель-Кахону — греблю, що тримає довге звивисте водосховище в горах на південь від Сан-Педро-Сули. За озером вони перетинають хребет і потрапляють у широку долину Комаяґуа — колоніальної столиці Гондурасу до 1880 року.\n\n*Навігація:* набирайте висоту з Ла-Меси на південь уздовж головного шосе (CA-5), потім на південний схід до греблі Ель-Кахон і водосховища. Поверніть назад на південний захід до північного краю озера Йохоа, ідіть уздовж східного берега на південь, далі через пагорби на південний схід у долину Комаяґуа. Крейсерська висота 7500 футів; на захід від озера — гора Санта-Барбара. Пальмерола — великий міжнародний аеропорт біля Комаяґуа, висота близько 2000 футів."
+      }
+    },
+    {
+      "from": "MHSC",
+      "to": "XMH0005",
+      "via": [
+        { "airport": "MHTG", "action": "low-pass", "lat": 14.0603, "lon": -87.2174 },
+        {
+          "name": { "en": "La Tigra National Park", "uk": "Національний парк Ла-Тіґра" },
+          "lat": 14.1848,
+          "lon": -87.0519,
+          "q": "Q6465411"
+        }
+      ],
+      "briefing": {
+        "en": "**Field note 3 — The capital in the hills.** Tomás has wanted this since flight school: a low pass at Toncontín. Tegucigalpa's old airport sits in a bowl of hills, and its approach, with a tight turn over the city onto a short runway, is famous among pilots all over the world. Since 2021 the big jets go to Palmerola, but Toncontín is still open. Lucía holds on to her notebook and counts no birds at all.\n\nAbove the capital lies La Tigra, a cloud forest on the mountains that gives Tegucigalpa much of its water. Quetzals live here, and toucans; Lucía sees their flight but not a single macaw, which is what she expected. Then the long leg east over the pine hills into Olancho, the largest department of Honduras, cattle country under forested mountains.\n\n*Navigation:* from Palmerola fly south-east over the hills to Tegucigalpa and make a low pass over Toncontín (elevation about 3,300 ft, terrain close on all sides; ask for it well ahead). Climb north-east to La Tigra and pass beside its summit ridge, then continue east-north-east over Talanga and the Guayape valley to Catacamas. Cruise 8,500 ft. El Aguacate lies in the flat valley near Catacamas, with mountains to the north.",
+        "uk": "**Польова нотатка 3 — Столиця в горах.** Томас мріяв про це ще з льотної школи: пройти низько над Тонконтіном. Старий аеропорт Тегусігальпи лежить у чаші пагорбів, і захід на нього, з крутим розворотом над містом на коротку смугу, відомий пілотам усього світу. З 2021 року великі літаки сідають у Пальмеролі, але Тонконтін досі відкритий. Лусія тримається за записник і жодного птаха не рахує.\n\nНад столицею лежить Ла-Тіґра — хмарний ліс у горах, що дає Тегусігальпі значну частину води. Тут живуть кетцалі й тукани; Лусія бачить їхній політ, але жодного ара, як і очікувала. А далі довгий переліт на схід над сосновими пагорбами в Оланчо, найбільший департамент Гондурасу, край скотарів під лісистими горами.\n\n*Навігація:* з Пальмероли на південний схід через пагорби до Тегусігальпи; низький прохід над Тонконтіном (висота близько 3300 футів, рельєф щільно з усіх боків; домовтеся заздалегідь). Набирайте висоту на північний схід до Ла-Тіґри, пройдіть поряд із її вершинним хребтом і далі на схід-північний схід над Таланґою та долиною Ґуаяпе до Катакамаса. Крейсерська висота 8500 футів. Ель-Агуакате лежить у рівній долині біля Катакамаса, на півночі — гори."
+      }
+    },
+    {
+      "from": "XMH0005",
+      "to": "MHLC",
+      "via": [
+        {
+          "name": {
+            "en": "Sierra de Agalta National Park",
+            "uk": "Національний парк Сьєрра-де-Аґальта"
+          },
+          "lat": 15.0103,
+          "lon": -85.8525,
+          "q": "Q7511632"
+        },
+        {
+          "name": { "en": "Pico Bonito National Park", "uk": "Національний парк Піко-Боніто" },
+          "lat": 15.6097,
+          "lon": -86.8722,
+          "q": "Q2054002"
+        }
+      ],
+      "briefing": {
+        "en": "**Field note 4 — Over the green wall.** North of Catacamas rises the Sierra de Agalta, a mountain range of cloud forest and dwarf forest near its top, one of the least visited parks in the country. Lucía counts the first sure macaws of the survey here, two pairs crossing a valley at the forest edge: \"Four. Certain. Red, yellow, blue.\"\n\nThen Tomás flies home. Ahead the Nombre de Dios range stands between the inland valleys and the sea, and its highest summit is Pico Bonito, a wall of rainforest falling straight down to La Ceiba. Rivers come out of the park white with rapids. Tomás calls it the most beautiful approach in Honduras, and Lucía, writing fast, does not argue.\n\n*Navigation:* depart El Aguacate to the north and pass the Sierra de Agalta on its western side, staying clear of the summits. Continue north-west over the Aguán valley, then follow it towards Olanchito and cross the Nombre de Dios range beside Pico Bonito, well clear of the peak and its cloud. Cruise 9,500 ft, descending over the coast. La Ceiba's Golosón lies on the coastal plain west of the city; sea breeze and afternoon showers.",
+        "uk": "**Польова нотатка 4 — Над зеленою стіною.** На північ від Катакамаса здіймається Сьєрра-де-Аґальта — гірський масив із хмарним лісом, а біля вершин низькорослим карликовим, один із найменш відвідуваних парків країни. Тут Лусія налічує перших певних ара за весь облік: дві пари перетинають долину на узліссі. «Чотири. Напевно. Червоний, жовтий, синій».\n\nДалі Томас летить додому. Попереду хребет Номбре-де-Діос стоїть між внутрішніми долинами й морем, і його найвища вершина — Піко-Боніто, стіна тропічного лісу, що спадає просто до Ла-Сейби. З парку виходять ріки, білі від порогів. Томас називає це найкрасивішим заходом у Гондурасі, і Лусія, яка швидко пише, не сперечається.\n\n*Навігація:* виліт з Ель-Агуакате на північ, Сьєрру-де-Аґальта обходьте із заходу, тримаючись осторонь вершин. Далі на північний захід над долиною Аґуан, уздовж неї до Оланчіто, і перетинайте хребет Номбре-де-Діос поруч із Піко-Боніто, далеко від вершини та її хмари. Крейсерська висота 9500 футів, зниження над узбережжям. Ґолосон у Ла-Сейбі лежить на прибережній рівнині на захід від міста; морський бриз і пообідні зливи."
+      }
+    },
+    {
+      "from": "MHLC",
+      "to": "MHRO",
+      "via": [
+        {
+          "name": { "en": "Cayos Cochinos", "uk": "Острови Кайос-Кочінос" },
+          "lat": 15.97,
+          "lon": -86.49
+        }
+      ],
+      "briefing": {
+        "en": "**Field note 5 — Islands of the reef.** No macaws over the sea, Lucía admits, but the notebook has room for other birds. Off La Ceiba lie the Cayos Cochinos, two small wooded islands and a scatter of sandy cays, protected as a marine reserve; the Garifuna fishing village on one of the cays has stilt houses over the water. Frigatebirds hang above them without moving their wings.\n\nBeyond lies Roatán, the largest of the Bay Islands, on the Mesoamerican Barrier Reef, the second longest barrier reef in the world. From the air the reef is a line of white surf with turquoise water inside and deep blue outside.\n\n*Navigation:* depart La Ceiba to the north-east over the coast and out to sea, about 25 NM to the Cayos Cochinos; pass them at 1,500 ft. Continue north over open water to Roatán, which you see from far off as a long green ridge. Cruise 3,500 ft and keep gliding distance to land where you can; carry life jackets. Roatán is a busy international airport on the south shore: expect airliners and helicopters, and gusty trade winds over the ridge.",
+        "uk": "**Польова нотатка 5 — Острови рифу.** Над морем ара не буває, визнає Лусія, але в записнику є місце й для інших птахів. Навпроти Ла-Сейби лежать Кайос-Кочінос — два невеликі лісисті острови і розсип піщаних острівців, що охороняються як морський заповідник; рибальське село ґаріфуна на одному з острівців має будиночки на палях над водою. Над ними, не ворухнувши крилом, висять фрегати.\n\nДалі — Роатан, найбільший з Островів Затоки, на Мезоамериканському бар'єрному рифі, другому за довжиною бар'єрному рифі світу. З повітря риф — смуга білого прибою, всередині бірюзова вода, назовні — темно-синя.\n\n*Навігація:* виліт із Ла-Сейби на північний схід через узбережжя у відкрите море, приблизно 25 NM до Кайос-Кочінос; проходьте над ними на висоті 1500 футів. Далі на північ над відкритою водою до Роатана — його видно здалеку як довгий зелений хребет. Крейсерська висота 3500 футів, де можливо, тримайтеся в межах планування до суходолу; візьміть рятувальні жилети. Роатан — жвавий міжнародний аеропорт на південному березі: лайнери, гелікоптери і поривчастий пасат над хребтом."
+      }
+    },
+    {
+      "from": "MHRO",
+      "to": "MHNJ",
+      "via": [
+        {
+          "name": { "en": "Roatán island", "uk": "Острів Роатан" },
+          "lat": 16.3834,
+          "lon": -86.4178,
+          "q": "Q1419813"
+        }
+      ],
+      "briefing": {
+        "en": "**Field note 6 — The island of pines.** A short hop along the chain. Tomás follows the length of Roatán, past the bays and the mangroves of its eastern end, and then out to Guanaja, the most remote of the three main Bay Islands. Most of its people live on a small cay off the main island, in a town of houses and walkways built over the water.\n\nGuanaja is where Christopher Columbus reached the coast of Central America on his fourth voyage, in July 1502. Lucía notes it, but her real interest is the hills: once covered in Caribbean pine, they were stripped by Hurricane Mitch in 1998 and are slowly growing green again. She counts parrots there, small green ones, and is happy.\n\n*Navigation:* depart Roatán and fly east along the island's north shore, past its eastern tip, Barbareta and the small cays beyond. Cross about 15 NM of open water to Guanaja. Cruise 2,500 ft. The airstrip lies on the main island beside a canal, with hills rising to the north: approach over the water and expect gusty winds off the hills.",
+        "uk": "**Польова нотатка 6 — Острів сосен.** Короткий переліт уздовж низки островів. Томас іде вздовж усього Роатана, повз затоки й мангри на східному кінці, а тоді — до Ґуанахи, найвіддаленішого з трьох головних Островів Затоки. Більшість її мешканців живе на маленькому острівці біля головного острова, у містечку будинків і містків над водою.\n\nСаме до Ґуанахи Христофор Колумб дістався у своїй четвертій подорожі, у липні 1502 року, коли вперше досяг берегів Центральної Америки. Лусія це занотовує, але насправді її цікавлять пагорби: колись вкриті карибською сосною, вони були оголені ураганом «Мітч» 1998 року і тепер повільно зеленіють знову. Вона рахує там папуг — маленьких, зелених — і радіє.\n\n*Навігація:* виліт із Роатана, на схід уздовж північного берега острова, повз його східний край, Барбарету й острівці за нею. Далі близько 15 NM відкритої води до Ґуанахи. Крейсерська висота 2500 футів. Смуга лежить на головному острові біля каналу, на півночі здіймаються пагорби: заходьте з боку води і чекайте поривчастого вітру з пагорбів."
+      }
+    },
+    {
+      "from": "MHNJ",
+      "to": "MHTJ",
+      "via": [
+        {
+          "name": {
+            "en": "Trujillo old town and fortress",
+            "uk": "Старе місто й фортеця Трухільйо"
+          },
+          "lat": 15.9167,
+          "lon": -85.955
+        }
+      ],
+      "briefing": {
+        "en": "**Field note 7 — The first shore.** From Guanaja, Columbus sailed on to the mainland, and in August 1502 his men went ashore near the place where Trujillo stands. The town that grew there became one of the first Spanish settlements on the mainland of Central America, and the old Spanish fortress of Santa Bárbara still looks out over the bay with its cannons.\n\nLucía spends the evening on the beach among the Garifuna villages east of town and listens to their drums. Tomás checks the fuel twice. From here on, he tells her, the roads end: east of Trujillo begins La Mosquitia, and every landing will be on a strip where the next fuel may be days away.\n\n*Navigation:* depart Guanaja to the south across about 30 NM of open sea towards the long peninsula that shelters Trujillo Bay. Cruise 3,500 ft with life jackets on board. Fly along the bay to the old town and its fortress above the beach at 1,500 ft AGL or above, then join for the airfield on the east side of town. The runway is short, with the sea at one end and hills close by.",
+        "uk": "**Польова нотатка 7 — Перший берег.** Із Ґуанахи Колумб поплив до материка, і в серпні 1502 року його люди зійшли на берег біля місця, де нині стоїть Трухільйо. Містечко, що там виросло, стало одним із перших іспанських поселень на материковій частині Центральної Америки, і стара іспанська фортеця Санта-Барбара досі дивиться гарматами на затоку.\n\nВечір Лусія проводить на пляжі серед сіл ґаріфуна на схід від міста і слухає їхні барабани. Томас двічі перевіряє пальне. Відтепер, каже він їй, дороги закінчуються: на схід від Трухільйо починається Москітія, і кожна посадка буде на смугу, звідки до наступного пального можуть бути дні шляху.\n\n*Навігація:* виліт із Ґуанахи на південь, близько 30 NM відкритого моря до довгого півострова, що прикриває затоку Трухільйо. Крейсерська висота 3500 футів, рятувальні жилети на борту. Пройдіть уздовж затоки до старого міста й фортеці над пляжем не нижче 1500 футів над землею, далі входьте в коло аеродрому на східному боці міста. Смуга коротка: з одного боку море, поряд пагорби."
+      }
+    },
+    {
+      "from": "MHTJ",
+      "to": "MHWD",
+      "via": [
+        {
+          "name": {
+            "en": "Río Plátano Biosphere Reserve",
+            "uk": "Біосферний заповідник Ріо-Платано"
+          },
+          "lat": 15.7444,
+          "lon": -84.675
+        }
+      ],
+      "briefing": {
+        "en": "**Field note 8 — The great forest.** East of Trujillo the land changes: lagoons, mangroves, savanna of pine and grass, and then the rainforest. The Río Plátano Biosphere Reserve, a UNESCO World Heritage site since 1982, protects one of the largest tropical forests left in Central America, with the river winding out of the mountains to the Caribbean.\n\nHere the notebook fills up. Lucía counts macaws in threes and fives over the river, and once a flock of fourteen, their tails long and red in the low sun. \"This is what Copán saw,\" she writes. Tomás turns south, inland, to Wampusirpi, a village on the banks of the Patuca river with a grass strip and no road at all.\n\n*Navigation:* depart Trujillo to the east along the coast past the lagoons and the mouth of the Aguán, then over the savanna and lagoons of the Mosquitia coast to the Río Plátano reserve, about 70 NM out. Turn south over the forest to the Patuca river and follow it to Wampusirpi. Cruise 4,500 ft; there is nowhere to land between the strips, so carry fuel for a return. Wampusirpi is a soft strip beside the river: check the surface after rain.",
+        "uk": "**Польова нотатка 8 — Великий ліс.** На схід від Трухільйо земля змінюється: лагуни, мангри, савана із сосон і трави, а тоді тропічний ліс. Біосферний заповідник Ріо-Платано, об'єкт Світової спадщини ЮНЕСКО з 1982 року, охороняє один із найбільших уцілілих тропічних лісів Центральної Америки, крізь який ріка в'ється з гір до Карибського моря.\n\nТут записник заповнюється. Лусія рахує ара трійками й п'ятірками над рікою, а якось — зграю з чотирнадцяти: їхні хвости довгі й червоні в низькому сонці. «Ось що бачив Копан», — пише вона. Томас повертає на південь, углиб суходолу, до Вампусірпі — села на березі ріки Патука з трав'яною смугою і без жодної дороги.\n\n*Навігація:* виліт із Трухільйо на схід уздовж узбережжя повз лагуни й гирло Аґуану, далі над саваною і лагунами москітського берега до заповідника Ріо-Платано, приблизно за 70 NM. Поверніть на південь над лісом до ріки Патука й ідіть уздовж неї до Вампусірпі. Крейсерська висота 4500 футів; між смугами сісти ніде, тож візьміть пальне на повернення. Вампусірпі — ґрунтова смуга біля ріки: після дощу перевірте покриття."
+      }
+    },
+    {
+      "from": "MHWD",
+      "to": "MHPL",
+      "via": [{ "airport": "MHDU", "action": "low-pass", "lat": 14.9917, "lon": -84.2042 }],
+      "briefing": {
+        "en": "**Field note 9 — The pine savanna.** East of the Patuca the forest opens into the pine savanna of La Mosquitia: wide grassland dotted with Caribbean pines, threaded by dark rivers and dotted with Miskito villages, each with its strip of grass. Macaws nest in the tall dead pines and in the forest patches along the rivers.\n\nTomás drops low over Durzona so that Lucía can wave to the rangers who wait there; they have climbed fourteen nest trees this season and found chicks in nine. She writes the numbers in red ink, the first good news of the year. Then on to Puerto Lempira, the main town of the region, on the shore of the great Caratasca Lagoon.\n\n*Navigation:* depart Wampusirpi to the east-south-east over the forest and the first savanna to Durzona, about 25 NM; make a low pass over the strip only after checking it is clear of people and animals. Then turn north-east over the savanna to the Caratasca Lagoon and Puerto Lempira on its southern shore. Cruise 3,500 ft. Puerto Lempira's runway is unpaved, close to the town and the lagoon.",
+        "uk": "**Польова нотатка 9 — Соснова савана.** На схід від Патуки ліс розступається, і починається соснова савана Москітії: широкий степ з поодинокими карибськими соснами, темними ріками й селами міскіто, у кожного з яких своя трав'яна смуга. Ара гніздяться у високих сухих соснах і в лісових острівцях уздовж рік.\n\nНад Дурсоною Томас знижується, щоб Лусія помахала рейнджерам, які там чекають: цього сезону вони вилізли на чотирнадцять гніздових дерев і в дев'яти знайшли пташенят. Вона записує числа червоним чорнилом — першу добру новину за рік. Далі — Пуерто-Лемпіра, головне місто краю, на березі великої лагуни Каратаска.\n\n*Навігація:* виліт із Вампусірпі на схід-південний схід над лісом і першою саваною до Дурсони, близько 25 NM; низький прохід над смугою — лише переконавшись, що на ній немає людей і худоби. Далі на північний схід над саваною до лагуни Каратаска і Пуерто-Лемпіри на її південному березі. Крейсерська висота 3500 футів. Смуга Пуерто-Лемпіри ґрунтова, поряд місто й лагуна."
+      }
+    },
+    {
+      "from": "MHPL",
+      "to": "MHRR",
+      "via": [{ "airport": "MHUC", "action": "low-pass", "lat": 14.9372, "lon": -83.8442 }],
+      "briefing": {
+        "en": "**Field note 10 — The nests of Rus Rus.** The last page. South of the lagoon, near the Nicaraguan border, lies Rus Rus, a village in the savanna that has become known for one thing: its people now protect the nests of the scarlet macaw. Young men who once climbed the pines to take chicks for the bird trade now climb them to check eggs and keep watch through the nesting season.\n\nLucía has come to give them the count. From Copán to Rus Rus she has recorded more macaws than anyone expected, and most of them are here, in the pines of La Mosquitia. Tomás lands on the grass, the villagers come out, and somewhere above the strip a pair of red birds calls twice and flies off south.\n\n*Navigation:* depart Puerto Lempira to the south over the savanna to Auca, about 20 NM, and make a low pass over its strip. Then turn south-west over the pine savanna and the rivers to Rus Rus. Cruise 3,500 ft and stay well north of the Nicaraguan border. Rus Rus is a soft grass strip beside the village: watch for people and animals on the runway and land long only if the surface is firm.",
+        "uk": "**Польова нотатка 10 — Гнізда Рус-Руса.** Остання сторінка. На південь від лагуни, біля кордону з Нікараґуа, лежить Рус-Рус — село в савані, що прославилося одним: його мешканці тепер оберігають гнізда червоного ара. Юнаки, які колись лазили на сосни по пташенят для торгівлі птахами, тепер лізуть туди, щоб перевірити яйця, і чергують увесь сезон гніздування.\n\nЛусія прилетіла віддати їм облік. Від Копана до Рус-Руса вона записала більше ара, ніж будь-хто сподівався, і більшість із них — тут, у соснах Москітії. Томас сідає на траву, селяни виходять назустріч, і десь над смугою пара червоних птахів двічі скрикує й відлітає на південь.\n\n*Навігація:* виліт із Пуерто-Лемпіри на південь над саваною до Ауки, близько 20 NM, низький прохід над її смугою. Далі на південний захід над сосновою саваною і ріками до Рус-Руса. Крейсерська висота 3500 футів, тримайтеся далеко на північ від кордону з Нікараґуа. Рус-Рус — ґрунтова трав'яна смуга біля села: стежте за людьми й тваринами на смузі і сідайте лише на тверде покриття."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve"]
+}

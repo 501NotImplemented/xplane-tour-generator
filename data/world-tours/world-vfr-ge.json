@@ -1,0 +1,221 @@
+{
+  "id": "world-vfr-ge",
+  "countries": ["GE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Georgia: The Vine Hunter",
+    "uk": "Грузія: Мисливиця за лозою"
+  },
+  "summary": {
+    "en": "A grape scientist and her cousin fly across Georgia to collect cuttings of rare old vines before the autumn frosts. Seven legs from the Black Sea to the Caucasus towers, the cave city of Vardzia, the desert monasteries of Gareja and the wine valleys of Kakheti, ending at the cross above Mtskheta.",
+    "uk": "Науковиця-виноградарка та її двоюрідний брат перелітають Грузію, щоб до осінніх приморозків зібрати живці рідкісних старих сортів. Сім етапів від Чорного моря до сванських веж, печерного міста Вардзія, пустельних монастирів Гареджі й винних долин Кахетії — аж до хреста над Мцхетою."
+  },
+  "story": {
+    "en": "Nino Abashidze studies grapevines. Georgia grows more than five hundred native varieties, and many survive only as a few old vines in a village garden or a churchyard. Every autumn Nino travels to collect cuttings for the national vine collection, and every autumn the roads take too long. This year her cousin Levan, a flying instructor at Natakhtari, offers his four-seater: \"Give me a list and I'll give you a week.\"\n\nThe list is a notebook of specimen cards, one for each place: a variety, a village, a name of the old grower who keeps it. Wine has been made in this land for about eight thousand years; Neolithic jars with traces of grape wine were found in the hills of Kvemo Kartli, south of Tbilisi. The Georgian way of fermenting wine in large clay *qvevri* buried in the ground is listed by UNESCO as intangible heritage of humanity. Nino wants the vines behind that history, not only the bottles.\n\nThe route runs from the subtropical coast at Batumi up the Enguri gorge to Svaneti, over the high pass of Ushguli to Racha, where the semi-sweet Khvanchkara is made, and down past Gelati to Kutaisi. Then south over the volcanic Javakheti plateau to the cave city of Vardzia, east across the semi-desert to the monasteries of David Gareja and the badlands of Vashlovani, and north into Kakheti, the heart of Georgian wine. The last leg crosses Tbilisi and lands beside Mtskheta, where Saint Nino is said to have arrived with a cross made of vine branches.\n\nEach briefing is one of Nino's specimen cards. Expect high terrain on almost every leg, valley winds in the afternoon and short mountain runways.",
+    "uk": "Ніно Абашидзе вивчає виноградну лозу. У Грузії понад п'ятсот аборигенних сортів, і чимало з них уціліли лише кількома старими кущами в сільському саду чи на церковному подвір'ї. Щоосені Ніно їздить по живці для національної колекції лози, і щоосені дороги забирають забагато часу. Цього року її двоюрідний брат Леван, інструктор у Натахтарі, пропонує свій чотиримісний літак: «Дай мені список — а я дам тобі тиждень».\n\nСписок — це записник із картками зразків, по одній на кожне місце: сорт, село, ім'я старого господаря, що його береже. Вино на цій землі роблять близько восьми тисяч років: неолітичні глеки зі слідами виноградного вина знайшли на пагорбах Квемо-Картлі, на південь від Тбілісі. Грузинський спосіб бродіння вина у великих глиняних *квеврі*, закопаних у землю, ЮНЕСКО внесло до нематеріальної спадщини людства. Ніно потрібна лоза, що стоїть за цією історією, а не лише пляшки.\n\nМаршрут пролягає від субтропічного узбережжя Батумі вгору ущелиною Інгурі до Сванетії, через високий перевал біля Ушгулі до Рачі, де роблять напівсолодку «Хванчкару», і вниз повз Гелаті до Кутаїсі. Далі на південь, над вулканічним плато Джавахеті, до печерного міста Вардзія, на схід через напівпустелю до монастирів Давид-Гареджі й безплідних пагорбів Вашловані, а тоді на північ, у Кахетію — серце грузинського вина. Останній етап перетинає Тбілісі й закінчується біля Мцхети, куди, за переказом, свята Ніно прийшла з хрестом, сплетеним із виноградної лози.\n\nКожен брифінг — одна з карток Ніно. Майже на кожному етапі чекайте високого рельєфу, пообідніх долинних вітрів і коротких гірських смуг."
+  },
+  "legs": [
+    {
+      "from": "UGSB",
+      "to": "UGMS",
+      "via": [
+        {
+          "name": {
+            "en": "Kolkheti National Park",
+            "uk": "Національний парк Колхеті"
+          },
+          "lat": 42.1108,
+          "lon": 41.6961,
+          "q": "Q1444561"
+        },
+        {
+          "name": {
+            "en": "Martvili Monastery",
+            "uk": "Мартвільський монастир"
+          },
+          "lat": 42.4053,
+          "lon": 42.3778,
+          "q": "Q5154204"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 1 — Ojaleshi, Samegrelo.** Nino starts in the warm, wet west. The wetlands of Kolkheti on the coast are the ancient Colchis of the Greek myth, where Jason came for the Golden Fleece. Inland, the green hills of Samegrelo keep Ojaleshi, a dark red variety that was once trained up tall trees around the farmhouses. The card names a vineyard below Martvili Monastery, which stands on a hilltop above the canyon of the Abasha. From there Levan turns north into the mountains, and the real climb begins: Svaneti lies at the top of the Enguri gorge, behind peaks of four and five thousand metres.\n\n*Navigation:* depart Batumi to the north along the coast, cross the Kolkheti marshes and the Rioni delta near Poti, then head inland to the monastery on its hill at 2,500 ft. Climb steadily north-east and follow the Enguri valley upstream to Mestia, cruising 9,500 ft and staying over the valley. Mestia lies at about 4,800 ft in a narrow valley; land on the uphill runway, watch for turbulence and afternoon valley wind.",
+        "uk": "**Картка 1 — Оджалеші, Самеґрело.** Ніно починає з теплого й вологого заходу. Болота Колхеті на узбережжі — це давня Колхіда з грецького міфу, куди Ясон приплив по золоте руно. У глибині суходолу зелені пагорби Самеґрело бережуть оджалеші — темно-червоний сорт, який колись пускали вгору високими деревами довкола хат. На картці — виноградник під Мартвільським монастирем, що стоїть на вершині пагорба над каньйоном Абаші. Звідти Леван повертає на північ, у гори, і починається справжній підйом: Сванетія лежить у верхів'ї ущелини Інгурі, за вершинами в чотири й п'ять тисяч метрів.\n\n*Навігація:* з Батумі вилітайте на північ уздовж узбережжя, перетніть болота Колхеті й дельту Ріоні біля Поті, далі вглиб суходолу до монастиря на пагорбі на 2500 футах. Поступово набирайте висоту на північний схід і йдіть угору долиною Інгурі до Местії, крейсерська висота 9500 футів, тримайтеся над долиною. Местія лежить на висоті близько 4800 футів у вузькій долині; сідайте на смугу в бік підйому, зважайте на турбулентність і пообідній долинний вітер."
+      }
+    },
+    {
+      "from": "UGMS",
+      "to": "UGAM",
+      "via": [
+        {
+          "name": {
+            "en": "Svan towers of Ushguli",
+            "uk": "Сванські вежі Ушгулі"
+          },
+          "lat": 42.9164,
+          "lon": 43.0114,
+          "q": "Q16375698"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 2 — Over the towers.** No vine grows in Svaneti: the valleys are too high and the winters too long. The card for this leg is empty except for one line in Nino's hand: *\"Ushguli — just look.\"* The stone defence towers of Upper Svaneti, built by families who guarded their homes against feuds and avalanches, are a UNESCO World Heritage Site, and Ushguli, at the foot of Shkhara, is one of the highest permanently inhabited villages in Europe.\n\nBeyond the pass the land drops into Racha, a quiet valley of the upper Rioni. Here the varieties Aleksandrouli and Mujuretuli give Khvanchkara, the famous naturally semi-sweet red, and Nino has a grower waiting at the airfield with a bundle of cuttings.\n\n*Navigation:* climb in the Mestia valley before heading south-east up the Enguri to Ushguli; pass the towers at a respectful height and keep the glaciers of Shkhara to your left. Cross the Zagari pass (about 8,600 ft) at 10,500 ft and descend along the Rioni valley to Ambrolauri. The runway lies in the valley floor at about 1,800 ft; expect mountain turbulence on the descent.",
+        "uk": "**Картка 2 — Над вежами.** У Сванетії лоза не росте: долини надто високі, а зими надто довгі. Картка на цей етап порожня, крім одного рядка рукою Ніно: *«Ушгулі — просто подивися»*. Кам'яні оборонні вежі Верхньої Сванетії, зведені родинами, що боронили свої оселі від кровної помсти й лавин, внесено до Світової спадщини ЮНЕСКО, а Ушгулі біля підніжжя Шхари — одне з найвищих постійно заселених сіл Європи.\n\nЗа перевалом земля спадає до Рачі — тихої долини верхнього Ріоні. Тут із сортів александроулі та муджуретулі роблять «Хванчкару», знамените природно напівсолодке червоне, і на аеродромі на Ніно вже чекає виноградар із в'язкою живців.\n\n*Навігація:* наберіть висоту в долині Местії, тоді йдіть на південний схід угору Інгурі до Ушгулі; вежі проходьте на шанобливій висоті, льодовики Шхари — ліворуч. Перевал Загарі (близько 8600 футів) перетинайте на 10 500 футах і знижуйтеся долиною Ріоні до Амбролаурі. Смуга лежить на дні долини на висоті близько 1800 футів; під час зниження очікуйте гірської турбулентності."
+      }
+    },
+    {
+      "from": "UGAM",
+      "to": "UGKO",
+      "via": [
+        {
+          "name": {
+            "en": "Nikortsminda Cathedral",
+            "uk": "Собор Нікорцмінда"
+          },
+          "lat": 42.4594,
+          "lon": 43.0879,
+          "q": "Q1802388"
+        },
+        {
+          "name": {
+            "en": "Gelati Monastery",
+            "uk": "Гелатський монастир"
+          },
+          "lat": 42.2947,
+          "lon": 42.7681,
+          "q": "Q679979"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 3 — Tsolikouri and Krakhuna, Imereti.** A short hop with two of the finest buildings in Georgia on the way. The cathedral of Nikortsminda, just south of Ambrolauri, was built in the early 11th century and is covered with carved stone ornament. Then Gelati, founded by King David IV the Builder in 1106 as a monastery and an academy; the king himself is buried under the stone of its gate. Gelati is part of the UNESCO site that once included Bagrati in Kutaisi.\n\nImereti, the province around Kutaisi, makes lighter white wines from Tsolikouri, Tsitska and Krakhuna, often in qvevri with only a little skin contact. Nino's grower here keeps a row of Krakhuna planted by his grandfather, and he will meet them at the airport with the cuttings wrapped in wet newspaper.\n\n*Navigation:* climb out of the Rioni valley to the south, pass the cathedral on your right, then cross the low wooded ridges south-west towards Kutaisi at 4,500 ft. Gelati sits on a hillside north-east of the city. Kutaisi is an international airport west of the city: call early and follow the controller's instructions.",
+        "uk": "**Картка 3 — Цолікаурі та крахуна, Імеретія.** Короткий переліт, а дорогою — дві з найкращих будівель Грузії. Собор Нікорцмінда, трохи на південь від Амбролаурі, звели на початку XI століття, і він увесь укритий різьбленим кам'яним орнаментом. Далі Гелаті, заснований 1106 року царем Давидом IV Будівничим як монастир і академія; сам цар похований під плитою його воріт. Гелаті входить до об'єкта ЮНЕСКО, до якого колись належав і Баграті в Кутаїсі.\n\nІмеретія, край довкола Кутаїсі, робить легші білі вина з цолікаурі, цицки та крахуни, часто у квеврі з коротким настоюванням на шкірці. Тутешній виноградар Ніно береже ряд крахуни, посаджений ще його дідом, і зустріне їх в аеропорту з живцями, загорнутими в мокру газету.\n\n*Навігація:* виберіться з долини Ріоні на південь, собор залиште праворуч, далі над низькими лісистими хребтами на південний захід до Кутаїсі на 4500 футах. Гелаті стоїть на схилі на північний схід від міста. Кутаїсі — міжнародний аеропорт на захід від міста: виходьте на зв'язок заздалегідь і виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "UGKO",
+      "to": "UG22",
+      "via": [
+        {
+          "name": {
+            "en": "Rabati Castle, Akhaltsikhe",
+            "uk": "Фортеця Рабаті, Ахалціхе"
+          },
+          "lat": 41.6429,
+          "lon": 42.9781,
+          "q": "Q16534749"
+        },
+        {
+          "name": {
+            "en": "Vardzia cave monastery",
+            "uk": "Печерний монастир Вардзія"
+          },
+          "lat": 41.3811,
+          "lon": 43.2842
+        },
+        {
+          "name": {
+            "en": "Paravani Lake",
+            "uk": "Озеро Паравані"
+          },
+          "lat": 41.4444,
+          "lon": 43.8122,
+          "q": "Q120352"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 4 — The vines in the rock.** The longest card in the notebook. Over the Rikoti forests to Akhaltsikhe and its restored Rabati fortress, then up the Mtkvari gorge to Vardzia, the cave city cut into the cliff in the 12th century under King Giorgi III and Queen Tamar. Hundreds of rooms, churches and passages honeycomb the rock face, and the slopes below were once terraced for vineyards. Nino has no cutting to take here, only a photograph to make for a lecture: proof that vines grew even at this height.\n\nThen the volcanic plateau of Javakheti, with Paravani, the largest lake in Georgia, at about 2,070 m, and down again to the warm plains of Kvemo Kartli. In these hills, at Gadachrili Gora and Shulaveri, archaeologists found Neolithic jars with traces of grape wine about eight thousand years old.\n\n*Navigation:* leave Kutaisi to the south-east, cross the Meskheti range at 8,500 ft to Akhaltsikhe, follow the Mtkvari upstream to Vardzia on the east bank, then climb to 9,500 ft over the plateau to Paravani. Descend east to Marneuli; long runway in flat farmland.",
+        "uk": "**Картка 4 — Лоза в скелі.** Найдовша картка в записнику. Над рікотськими лісами до Ахалціхе з відновленою фортецею Рабаті, далі вгору ущелиною Мтквари до Вардзії — печерного міста, вирубаного в стрімчаку в XII столітті за царя Ґіорґі III і цариці Тамари. Сотні келій, храмів і переходів пронизують скелю, а схили під нею колись були терасами виноградників. Живців тут Ніно не візьме — лише фото для лекції: доказ, що лоза росла навіть на такій висоті.\n\nДалі вулканічне плато Джавахеті з Паравані, найбільшим озером Грузії, на висоті близько 2070 м, і знову вниз, до теплих рівнин Квемо-Картлі. На цих пагорбах, у Гадачрілі-Гора та Шулавері, археологи знайшли неолітичні глеки зі слідами виноградного вина віком близько восьми тисяч років.\n\n*Навігація:* з Кутаїсі беріть на південний схід, Месхетський хребет перетинайте на 8500 футах до Ахалціхе, далі вгору Мтквари до Вардзії на східному березі, тоді наберіть 9500 футів над плато до Паравані. Знижуйтеся на схід до Марнеулі; довга смуга серед рівних полів."
+      }
+    },
+    {
+      "from": "UG22",
+      "to": "UG28",
+      "via": [
+        {
+          "name": {
+            "en": "David Gareja monastery",
+            "uk": "Монастир Давид-Гареджі"
+          },
+          "lat": 41.4469,
+          "lon": 45.3764
+        },
+        {
+          "name": {
+            "en": "Vashlovani National Park",
+            "uk": "Національний парк Вашловані"
+          },
+          "lat": 41.2,
+          "lon": 46.3833,
+          "q": "Q2097137"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 5 — The desert fathers.** East of Tbilisi the green ends. The ridge of Gareja rises out of a dry steppe, and on its slopes the monk David, one of the Thirteen Assyrian Fathers who came to Georgia in the 6th century, founded a cave monastery. Over the following centuries more than a dozen monasteries were cut into the soft rock, some with wall paintings still visible. Nino's card says only: *\"Monks need wine for the liturgy. Ask about the old vineyard at the Lavra.\"*\n\nFurther east lies Vashlovani, a national park of eroded clay badlands, pistachio woodland and the Alazani river on the border, more like Arizona than the Caucasus. The leg ends at the long, empty runway of Shiraki, on a high steppe used for centuries as winter pasture for sheep.\n\n*Navigation:* fly east from Marneuli at 3,500 ft, past the Jandari lake, to the long ridge of Gareja; stay clear of the border that runs along it. Continue east over the steppe to the badlands of Vashlovani, then turn north to Shiraki. Hot afternoons bring strong thermals; the runway is long and paved.",
+        "uk": "**Картка 5 — Пустельні отці.** На схід від Тбілісі зелень закінчується. Хребет Гареджі здіймається із сухого степу, і на його схилах чернець Давид, один із Тринадцяти ассирійських отців, що прийшли до Грузії в VI столітті, заснував печерний монастир. За наступні століття в м'якому камені вирубали понад десяток обителей, у деяких досі видно фрески. На картці Ніно лише: *«Ченцям потрібне вино для літургії. Запитай про старий виноградник біля Лаври»*.\n\nДалі на схід лежить Вашловані — національний парк із розмитих глинястих бедлендів, фісташкових рідколісь і річки Алазані на кордоні, більше схожий на Аризону, ніж на Кавказ. Етап закінчується на довгій і порожній смузі Шираки, у високому степу, де століттями зимували отари овець.\n\n*Навігація:* з Марнеулі летіть на схід на 3500 футах, повз озеро Джандарі, до довгого хребта Гареджі; тримайтеся осторонь кордону, що проходить ним. Далі на схід над степом до бедлендів Вашловані, тоді поверніть на північ до Шираки. Спекотного дня чекайте сильних термічних потоків; смуга довга, бетонна."
+      }
+    },
+    {
+      "from": "UG28",
+      "to": "UG25",
+      "via": [
+        {
+          "name": {
+            "en": "Bodbe Monastery",
+            "uk": "Бодбійський монастир"
+          },
+          "lat": 41.6068,
+          "lon": 45.9331,
+          "q": "Q642366"
+        },
+        {
+          "name": {
+            "en": "Nekresi Monastery",
+            "uk": "Монастир Некресі"
+          },
+          "lat": 41.9722,
+          "lon": 45.7677,
+          "q": "Q20578301"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 6 — Saperavi, Kakheti.** Now the heart of it. Kakheti, the long valley of the Alazani under the wall of the Greater Caucasus, makes most of Georgia's wine. Its two great varieties are the white Rkatsiteli and the red Saperavi, one of the few grapes in the world with red flesh as well as red skin. The card lists three growers in three villages and a fourth with a question mark: an old woman near Nekresi who is said to keep a variety nobody has named.\n\nOn the way Nino points out Bodbe below the walled hill town of Sighnaghi: the convent where, by tradition, Saint Nino, who brought Christianity to Georgia in the 4th century, is buried. Nekresi stands higher, on a forested slope across the valley, one of the oldest monastic sites of Kakheti.\n\n*Navigation:* fly north-west from Shiraki over the Gombori foothills to Sighnaghi and Bodbe at 3,500 ft, cross the Alazani valley to the monastery on the far slope, then follow the valley north-west to Telavi. The airfield lies in the valley east of the town; mountains rise steeply to the north.",
+        "uk": "**Картка 6 — Сапераві, Кахетія.** Тепер — саме серце. Кахетія, довга долина Алазані під стіною Великого Кавказу, дає більшу частину грузинського вина. Два її великі сорти — білий ркацителі й червоний сапераві, один із небагатьох сортів у світі, що має червоною не лише шкірку, а й м'якуш. На картці три виноградарі в трьох селах і четвертий зі знаком питання: стара жінка біля Некресі, яка, кажуть, береже сорт, що досі не має назви.\n\nДорогою Ніно показує Бодбе під обнесеним мурами містечком Сигнахі: монастир, де, за переказом, похована свята Ніно, що принесла християнство до Грузії в IV столітті. Некресі стоїть вище, на лісистому схилі по той бік долини, — одна з найдавніших чернечих обителей Кахетії.\n\n*Навігація:* з Шираки летіть на північний захід над передгір'ями до Сигнахі й Бодбе на 3500 футах, перетніть долину Алазані до монастиря на протилежному схилі, тоді вздовж долини на північний захід до Телаві. Аеродром — у долині на схід від міста; на півночі круто здіймаються гори."
+      }
+    },
+    {
+      "from": "UG25",
+      "to": "UGSA",
+      "via": [
+        {
+          "name": {
+            "en": "Chronicle of Georgia",
+            "uk": "Літопис Грузії"
+          },
+          "lat": 41.7706,
+          "lon": 44.8104,
+          "q": "Q65043165"
+        },
+        {
+          "name": {
+            "en": "Jvari Monastery",
+            "uk": "Монастир Джварі"
+          },
+          "lat": 41.8384,
+          "lon": 44.7333,
+          "q": "Q1262226"
+        }
+      ],
+      "briefing": {
+        "en": "**Card 7 — The cross of vines.** The last card is not a variety but a story. Tradition says that Saint Nino came to Mtskheta, the old capital, carrying a cross made of two vine branches bound with her own hair. The vine cross is still the symbol of the Georgian church, and Nino the scientist, who was named after the saint, has always liked that her two loves meet in it.\n\nLevan takes the long way home: over the Gombori ridge, over the northern edge of Tbilisi, where the giant bronze pillars of the Chronicle of Georgia monument tell the country's history above the Tbilisi Sea, then west up the Mtkvari to Jvari. The 6th-century church stands on a hill above the meeting of the Aragvi and the Mtkvari, looking down at Svetitskhoveli Cathedral in Mtskheta. The cuttings in the back will be planted in the national collection before the first frost.\n\n*Navigation:* climb west from Telavi over the Gombori pass at 6,500 ft, descend towards Tbilisi and follow the controller's routing past the Tbilisi Sea at 3,500 ft; keep clear of the international airport's approach. Continue north-west to Jvari and the river confluence, then turn north to Natakhtari, the home field, a short distance up the Aragvi valley.",
+        "uk": "**Картка 7 — Хрест із лози.** Остання картка — не про сорт, а про переказ. Кажуть, свята Ніно прийшла до Мцхети, давньої столиці, з хрестом із двох лозин, перев'язаних її власним волоссям. Хрест із лози й досі символ грузинської церкви, і Ніно-науковиці, названій на честь святої, завжди подобалося, що в ньому сходяться дві її любові.\n\nЛеван летить додому довшою дорогою: через Гомборський хребет, над північною околицею Тбілісі, де над Тбіліським морем велетенські бронзові колони пам'ятника «Літопис Грузії» розповідають історію країни, а тоді на захід угору Мтквари до Джварі. Храм VI століття стоїть на горі над злиттям Арагві й Мтквари і дивиться згори на собор Светицховелі в Мцхеті. Живці на задньому сидінні ще до перших приморозків посадять у національній колекції.\n\n*Навігація:* наберіть висоту на захід від Телаві через Гомборський перевал на 6500 футах, знижуйтеся до Тбілісі й пройдіть повз Тбіліське море на 3500 футах за вказівками диспетчера, тримаючись осторонь заходу на посадку міжнародного аеропорту. Далі на північний захід до Джварі та злиття річок, тоді на північ до Натахтарі — домашнього аеродрому, недалеко вгору долиною Арагві."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_wine",
+    "https://en.wikipedia.org/wiki/Gelati_Monastery",
+    "https://en.wikipedia.org/wiki/Vardzia",
+    "https://en.wikipedia.org/wiki/David_Gareja_monastery_complex"
+  ]
+}

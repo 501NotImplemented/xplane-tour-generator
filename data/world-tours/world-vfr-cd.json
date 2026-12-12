@@ -1,0 +1,121 @@
+{
+  "id": "world-vfr-cd",
+  "countries": ["CD", "BI"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "DR Congo: Field Notes from the Western Rift",
+    "uk": "ДР Конго: Польові нотатки Західного рифту"
+  },
+  "summary": {
+    "en": "A limnologist from Kinshasa needs aerial notes on the lakes and volcanoes of the Albertine Rift, and a bush pilot agrees to fly her from the Lualaba to Ituri. Seven survey stations: the rainforest of Maniema, the gorilla mountains of Kahuzi-Biega, Lake Tanganyika and Lake Kivu, the lava lake of Nyiragongo, Lake Edward and the Mountains of the Moon.",
+    "uk": "Лімнологиня з Кіншаси потребує аерознімальних нотаток про озера й вулкани Альбертинського рифту, і бушпілот погоджується провезти її від Луалаби до Ітурі. Сім станцій спостереження: дощовий ліс Маньєми, гори горил Кахузі-Бієга, озера Танганьїка й Ківу, лавове озеро Ньїрагонго, озеро Едуард і Місячні гори."
+  },
+  "story": {
+    "en": "Dr Esther Mukendi has spent fifteen years studying the great lakes of eastern Congo from boats. She knows their temperatures, their fish and the gas dissolved in their depths, but she has never seen them whole. For a new atlas of the Western Rift she needs what no boat can give: the shape of the shores, the colour of the water after the rains, the lava fields and the rivers that link one lake to the next, all recorded on a single journey from south-west to north.\n\nHer pilot is Patrice Lunda, who has flown supplies to forest airstrips in Maniema and Kivu for twenty years and calls every strip by its nickname. His high-wing four-seater carries Esther, a camera, a box of notebooks and — strictly against Patrice's rules about weight — a bag of water-sampling bottles she insists on bringing anyway.\n\nThe plan is a chain of seven survey stations. It starts on the Lualaba at Kindu, the river that explorers in the 1870s were still arguing about, crosses the forest to the mountain gorillas' cousins in Kahuzi-Biega, drops into the rift at Lake Kivu and follows the Rusizi river down to Lake Tanganyika. From there it runs back north along Lake Kivu to the volcanoes of the Virunga, past Lake Edward and the snow of the Rwenzori to the high plateau of Ituri.\n\nThe Western Rift is the most dramatic landscape in Central Africa and some of the most demanding flying: mountains above 3,000 m, airfields at more than 5,000 ft, afternoon storms that rise faster than any aircraft climbs. Fly the stations in order, read Esther's notes in each briefing and keep Patrice's first rule in mind: in the rift, the weather decides.",
+    "uk": "Доктор Естер Мукенді п'ятнадцять років вивчає великі озера сходу Конго з човнів. Вона знає їхні температури, їхню рибу й газ, розчинений у глибинах, але ніколи не бачила їх цілими. Для нового атласу Західного рифту їй потрібне те, чого не дасть жоден човен: обриси берегів, колір води після дощів, лавові поля й річки, що поєднують одне озеро з наступним, — і все це в одній подорожі з південного заходу на північ.\n\nЇї пілот — Патріс Лунда, який двадцять років возить вантажі на лісові злітні смуги Маньєми й Ківу і кличе кожну смугу на прізвисько. Його чотиримісний високоплан везе Естер, камеру, коробку блокнотів і — всупереч Патрісовим правилам щодо ваги — торбу пляшок для проб води, без яких вона відмовилася летіти.\n\nПлан — ланцюжок із семи станцій спостереження. Він починається на Луалабі в Кінду, на річці, про яку дослідники ще в 1870-х сперечалися, куди вона тече, перетинає ліс до родичів гірських горил у Кахузі-Бієга, пірнає в риф біля озера Ківу й уздовж річки Рузізі спускається до Танганьїки. Звідти маршрут повертає на північ уздовж Ківу до вулканів Вірунги, повз озеро Едуард і сніги Рувензорі до високого плато Ітурі.\n\nЗахідний рифт — найвражаючий краєвид Центральної Африки й один із найвимогливіших для польотів: гори понад 3000 м, аеродроми вище 5000 футів, пообідні грози, що ростуть швидше, ніж будь-який літак набирає висоту. Пролетіть станції по черзі, читайте нотатки Естер у брифінгах і пам'ятайте перше правило Патріса: у рифті все вирішує погода."
+  },
+  "legs": [
+    {
+      "from": "FZOA",
+      "to": "XFZ0005",
+      "via": [{ "name": { "en": "Pangi", "uk": "Пангі" }, "lat": -3.1706, "lon": 26.6361 }],
+      "briefing": {
+        "en": "**Station 1 — The river that was not the Nile.** Kindu stands on the Lualaba, the upper course of the Congo. In the 1870s explorers still argued where this great river went: David Livingstone believed it might be the source of the Nile, and only Henry Morton Stanley's descent of the river in 1876–77 proved that it becomes the Congo. Esther opens her first notebook with a sketch of the brown river and its sandbanks, then the forest swallows the view.\n\nFrom Kindu the route crosses the rainforest of Maniema east to Shabunda, a small town on the Ulindi river with a grass airstrip that Patrice calls *the green carpet*.\n\n*Navigation:* climb out of Kindu over the Lualaba and head south-east to the town of Pangi, then turn east-north-east over the forest to Shabunda. Cruise 3,500 ft; the forest is continuous and landmarks are few, so keep the rivers in view. Shabunda's strip is unpaved and under 1,000 m long: plan a short-field landing.",
+        "uk": "**Станція 1 — Річка, що не стала Нілом.** Кінду стоїть на Луалабі — верхній течії Конго. У 1870-х дослідники ще сперечалися, куди тече ця велика річка: Девід Лівінгстон вірив, що вона може бути витоком Нілу, і лише сплав Генрі Мортона Стенлі 1876–1877 років довів, що вона стає Конго. Естер відкриває перший блокнот ескізом бурої річки з піщаними мілинами — а тоді краєвид поглинає ліс.\n\nВід Кінду маршрут перетинає дощовий ліс Маньєми на схід до Шабунди — невеликого містечка на річці Улінді з трав'яною смугою, яку Патріс називає *зеленим килимом*.\n\n*Навігація:* наберіть висоту над Луалабою й беріть на південний схід до містечка Пангі, потім поверніть на схід-північний схід над лісом до Шабунди. Крейсерська висота 3500 футів; ліс суцільний, орієнтирів мало, тож тримайте річки в полі зору. Смуга Шабунди ґрунтова й коротша за 1000 м: плануйте посадку на коротку смугу."
+      }
+    },
+    {
+      "from": "XFZ0005",
+      "to": "FZMA",
+      "via": [
+        {
+          "name": { "en": "Kahuzi-Biéga National Park", "uk": "Національний парк Кахузі-Бієга" },
+          "lat": -2.3148,
+          "lon": 28.7587,
+          "q": "Q457324"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 2 — Two old volcanoes.** East of Shabunda the land rises in long forested steps towards the rim of the rift. Kahuzi-Biéga National Park takes its name from two extinct volcanoes, Kahuzi and Biéga, and protects the home of the eastern lowland gorilla, the largest of all gorillas. The park has been a UNESCO World Heritage Site since 1980. Esther looks for the bamboo zone on the higher slopes; Patrice looks for clouds on the summits, and finds them.\n\nOver the last ridge the ground falls away and Lake Kivu appears — Esther's first lake, and the reason for the bottles in the back.\n\n*Navigation:* climb steadily eastward from Shabunda over rising forest; the mountains of the park exceed 3,000 m, so cruise at 11,500 ft and pass the high summits on the side away from cloud. Descend over the park towards the lake. Bukavu's airport at Kavumu lies north of the city near the lake shore, at about 5,600 ft elevation: expect lower aircraft performance.",
+        "uk": "**Станція 2 — Два давні вулкани.** На схід від Шабунди земля довгими лісистими сходинками підіймається до краю рифту. Національний парк Кахузі-Бієга названо на честь двох згаслих вулканів, Кахузі та Бієги; він охороняє домівку східної рівнинної горили — найбільшої з усіх горил. З 1980 року парк внесено до Списку світової спадщини ЮНЕСКО. Естер шукає бамбуковий пояс на вищих схилах; Патріс шукає хмари на вершинах — і знаходить.\n\nЗа останнім гребенем земля обривається, і з'являється озеро Ківу — перше озеро Естер і причина пляшок на задньому сидінні.\n\n*Навігація:* рівномірно набирайте висоту на схід від Шабунди над лісом, що підіймається; гори парку перевищують 3000 м, тож тримайте 11 500 футів і обходьте високі вершини з боку, вільного від хмар. Над парком знижуйтеся до озера. Аеропорт Букаву в Кавуму лежить на північ від міста біля берега озера, на висоті близько 5600 футів: очікуйте гірших льотних характеристик."
+      }
+    },
+    {
+      "from": "FZMA",
+      "to": "HBBA",
+      "via": [
+        { "airport": "HRZA", "action": "low-pass", "lat": -2.4593, "lon": 28.9084 },
+        {
+          "name": { "en": "Rusizi National Park", "uk": "Національний парк Рузізі" },
+          "lat": -3.2477,
+          "lon": 29.2307,
+          "q": "Q3084675"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 3 — The staircase river.** Lake Kivu lies about 1,460 m above the sea, Lake Tanganyika about 690 m lower, and the Rusizi river joins them, falling through gorges and then winding across a flat valley floor. Esther wants the whole staircase on one roll of film. Patrice flies down the river past Bukavu and makes a low pass over Kamembe airport on the Rwandan bank, then follows the valley south to the papyrus marshes of Rusizi National Park, where the river reaches Lake Tanganyika.\n\nTanganyika is the longest freshwater lake in the world and the second deepest. Esther's note is short: *the sea of Central Africa.*\n\n*Navigation:* from Kavumu fly south past Bukavu to the Rusizi outlet and the Kamembe low pass, then follow the Rusizi valley south. Cruise 7,500 ft at first, descending over the valley to 4,000 ft. Bujumbura International sits on the plain north of the lake at about 2,600 ft; follow the tower's instructions.",
+        "uk": "**Станція 3 — Річка-сходи.** Озеро Ківу лежить приблизно на 1460 м над морем, Танганьїка — на 690 м нижче, а з'єднує їх річка Рузізі: спершу падає ущелинами, а потім петляє пласким дном долини. Естер хоче вмістити всі ці сходи в одну плівку. Патріс веде літак униз річкою повз Букаву, робить проліт над аеропортом Камембе на руандійському березі, а тоді долиною на південь до папірусових боліт національного парку Рузізі, де річка впадає в Танганьїку.\n\nТанганьїка — найдовше прісноводне озеро у світі й друге за глибиною. Нотатка Естер коротка: *море Центральної Африки.*\n\n*Навігація:* від Кавуму летіть на південь повз Букаву до витоку Рузізі й проліту над Камембе, потім ідіть долиною Рузізі на південь. Спочатку крейсерська висота 7500 футів, над долиною знижуйтеся до 4000. Міжнародний аеропорт Бужумбури лежить на рівнині на північ від озера, на висоті близько 2600 футів; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "HBBA",
+      "to": "FZNA",
+      "via": [
+        {
+          "name": { "en": "Kibira National Park", "uk": "Національний парк Кібіра" },
+          "lat": -2.9147,
+          "lon": 29.4336,
+          "q": "Q3084668"
+        },
+        { "name": { "en": "Idjwi", "uk": "Іджві" }, "lat": -2.105, "lon": 29.06, "q": "Q1194327" }
+      ],
+      "briefing": {
+        "en": "**Station 4 — The lake that breathes.** North of Bujumbura the Congo–Nile ridge rises steeply, and on its crest lies the mountain forest of Kibira, where the rain that falls on one side flows to the Nile and on the other to the Congo. Beyond it the crew finds Lake Kivu again, this time from the south-east, and flies its whole length past the green island of Idjwi, one of the largest inland islands in Africa.\n\nThis is the station Esther has come for. Kivu's deep water holds huge amounts of dissolved carbon dioxide and methane, and scientists watch it closely. From above it is simply beautiful: blue water, terraced hills, fishing boats in lines.\n\n*Navigation:* climb north from Bujumbura over Kibira's forested ridge — cruise 9,500 ft — then descend over Lake Kivu, pass Idjwi on its east side and follow the lake north to Goma. Goma International lies at the lake's northern end at about 5,100 ft; old lava flows lie beside the runway.",
+        "uk": "**Станція 4 — Озеро, що дихає.** На північ від Бужумбури круто здіймається хребет Конго–Ніл, а на його гребені лежить гірський ліс Кібіра: дощ, що падає з одного боку, тече до Нілу, а з другого — до Конго. За ним група знову бачить озеро Ківу, цього разу з південного сходу, і пролітає всю його довжину повз зелений острів Іджві — один із найбільших внутрішніх островів Африки.\n\nСаме заради цієї станції Естер і летить. Глибинні води Ківу містять величезні кількості розчиненого вуглекислого газу й метану, і науковці пильно стежать за озером. Згори воно просто прекрасне: блакитна вода, терасовані пагорби, рибальські човни рядами.\n\n*Навігація:* наберіть висоту на північ від Бужумбури над лісистим хребтом Кібіри — крейсерська 9500 футів, — потім знижуйтеся над озером Ківу, обійдіть Іджві зі східного боку й ідіть уздовж озера на північ до Гоми. Міжнародний аеропорт Гоми лежить на північному краю озера, на висоті близько 5100 футів; біля смуги — давні лавові потоки."
+      }
+    },
+    {
+      "from": "FZNA",
+      "to": "FZNI",
+      "via": [
+        {
+          "name": { "en": "Mount Nyiragongo", "uk": "Ньїрагонго" },
+          "lat": -1.5167,
+          "lon": 29.25,
+          "q": "Q214696"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 5 — The fire mountain.** Nyiragongo rises straight behind Goma, a steep cone that has held one of the world's largest lava lakes in its crater. Its fast, fluid lava reached the city in the eruptions of 1977, 2002 and 2021; in 2002 it flowed across part of the airport runway. Esther films the cone from a respectful distance, the steam drifting from the crater rim, and writes one word in capitals: *RESPECT*.\n\nNorth of the volcanoes lies Virunga National Park, founded in 1925 as Albert National Park, the first national park in Africa. The crew descends onto the Rwindi plains towards Lake Edward and the airstrip at Ishasha.\n\n*Navigation:* climb north out of Goma to 10,500 ft and pass east of Nyiragongo, keeping well clear of the summit (3,470 m) and of any volcanic plume; Mikeno and the other Virunga volcanoes stand to the east. Then descend north over the plains to Ishasha. The strip is unpaved; expect wildlife near the runway.",
+        "uk": "**Станція 5 — Вогняна гора.** Ньїрагонго здіймається просто за Гомою — крутий конус, у кратері якого вирувало одне з найбільших лавових озер світу. Його швидка, рідка лава доходила до міста під час вивержень 1977, 2002 і 2021 років; 2002 року вона перетнула частину злітної смуги аеропорту. Естер знімає конус із шанобливої відстані — пару, що тягнеться від краю кратера, — і пише одне слово великими літерами: *ПОВАГА*.\n\nНа північ від вулканів лежить національний парк Вірунга, заснований 1925 року як Національний парк Альберта — перший національний парк в Африці. Група знижується на рівнини Рвінді до озера Едуард і злітної смуги в Ішаші.\n\n*Навігація:* наберіть на північ від Гоми 10 500 футів і пройдіть на схід від Ньїрагонго, тримаючись далеко від вершини (3470 м) і від будь-якого вулканічного шлейфу; Мікено та інші вулкани Вірунги стоять на сході. Далі знижуйтеся на північ над рівнинами до Ішаші. Смуга ґрунтова; поблизу можуть бути тварини."
+      }
+    },
+    {
+      "from": "FZNI",
+      "to": "FZNP",
+      "via": [
+        {
+          "name": { "en": "Lake Edward", "uk": "Озеро Едуард" },
+          "lat": -0.3333,
+          "lon": 29.6,
+          "q": "Q125211"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 6 — The oldest arithmetic.** Lake Edward is a shallow, wide lake full of hippos and fishing boats, and at its northern end, where the Semliki river flows out, lies Ishango. There in 1950 the Belgian geologist Jean de Heinzelin found the Ishango bone, a small bone tool more than 20,000 years old marked with groups of notches that some researchers read as one of the earliest records of counting. Esther, a scientist to the bone, is delighted.\n\nTo the east, if the clouds allow, the Rwenzori rise to 5,109 m on Margherita Peak — the Mountains of the Moon, with glaciers almost on the equator.\n\n*Navigation:* fly north from Ishasha across Lake Edward, keeping the western shore in sight, to the Semliki outlet at the north end; then follow the Semliki valley north-west to Beni. Cruise 6,500 ft; the Rwenzori stay to your right, so do not drift east into the mountains. Beni's paved runway lies near the town.",
+        "uk": "**Станція 6 — Найдавніша арифметика.** Озеро Едуард — мілке широке озеро, повне бегемотів і рибальських човнів, а на його північному краю, де витікає річка Семліки, лежить Ішанго. Там 1950 року бельгійський геолог Жан де Айнцелен знайшов кістку з Ішанго — невелике кістяне знаряддя, старше за 20 000 років, з групами зарубок, у яких деякі дослідники бачать один із найдавніших записів лічби. Естер, науковиця до кісток, у захваті.\n\nНа сході, якщо дозволять хмари, Рувензорі здіймаються до 5109 м на піку Маргарити — Місячні гори з льодовиками майже на екваторі.\n\n*Навігація:* летіть на північ від Ішаші через озеро Едуард, тримаючи в полі зору західний берег, до витоку Семліки на північному краю; далі долиною Семліки на північний захід до Бені. Крейсерська висота 6500 футів; Рувензорі лишаються праворуч, тож не зносьтеся на схід у гори. Бетонна смуга Бені — біля міста."
+      }
+    },
+    {
+      "from": "FZNP",
+      "to": "FZKA",
+      "via": [{ "name": { "en": "Mont Hoyo", "uk": "Гора Хойо" }, "lat": 1.2458, "lon": 29.8197 }],
+      "briefing": {
+        "en": "**Station 7 — The forest giraffe.** The last station has no lake at all. North of Beni the great Ituri rainforest begins, home of the okapi, a shy forest relative of the giraffe that was described by science only in 1901. Mont Hoyo rises from the forest edge above the Semliki lowlands, and beyond it the land climbs to the open plateau of Bunia, high above Lake Albert.\n\nEsther closes the last notebook and counts: seven stations, four lakes, one volcano she will dream about. Patrice counts something else — the fuel, as always — and then asks when the next atlas is due.\n\n*Navigation:* fly north-north-east from Beni along the edge of the forest to Mont Hoyo, passing it on the side clear of cloud, then climb gently north-east onto the plateau to Bunia. Cruise 7,500 ft. Bunia's paved runway lies on the plateau at about 4,000 ft elevation; afternoon storms are common.",
+        "uk": "**Станція 7 — Лісовий жираф.** На останній станції немає жодного озера. На північ від Бені починається великий дощовий ліс Ітурі — домівка окапі, сором'язливого лісового родича жирафа, якого наука описала лише 1901 року. Гора Хойо здіймається на узліссі над низовиною Семліки, а за нею земля підіймається до відкритого плато Бунії, високо над озером Альберт.\n\nЕстер закриває останній блокнот і рахує: сім станцій, чотири озера, один вулкан, що їй снитиметься. Патріс рахує інше — як завжди, пальне, — а тоді питає, коли буде наступний атлас.\n\n*Навігація:* летіть на північ-північний схід від Бені вздовж краю лісу до гори Хойо, обходячи її з боку, вільного від хмар, потім поступово набирайте висоту на північний схід на плато до Бунії. Крейсерська висота 7500 футів. Бетонна смуга Бунії лежить на плато на висоті близько 4000 футів; по обіді часті грози."
+      }
+    }
+  ],
+  "sources": []
+}

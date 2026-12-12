@@ -1,0 +1,205 @@
+{
+  "id": "world-vfr-senegambia",
+  "countries": ["SN", "GM"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Senegal and the Gambia: The Letters of the Line",
+    "uk": "Сенегал і Гамбія: Листи Лінії"
+  },
+  "summary": {
+    "en": "In Saint-Louis, where the pilots of the old Aéropostale once set off across the South Atlantic, a class of schoolchildren writes letters to children all over Senegal and the Gambia. A young pilot volunteers to deliver them by air — eleven legs from the Senegal River past Dakar and Banjul, through the Casamance and up to the hills of Kédougou.",
+    "uk": "У Сен-Луї, звідки колись пілоти старої «Аеропосталь» вирушали через Південну Атлантику, клас школярів пише листи дітям по всьому Сенегалу й Гамбії. Молода пілотеса зголошується доставити їх повітрям — одинадцять етапів від ріки Сенегал повз Дакар і Банжул, через Казаманс і до пагорбів Кедугу."
+  },
+  "story": {
+    "en": "In the 1920s and 1930s Saint-Louis and Dakar were the end of *La Ligne* — the airmail route of the French company Aéropostale, which carried letters from Toulouse down the coast of Africa and then across the ocean to South America. Its pilots became legends. On 12 May 1930 Jean Mermoz lifted a heavily loaded seaplane off the Senegal River at Saint-Louis and, about twenty-one hours later, landed at Natal in Brazil with the first airmail carried across the South Atlantic by air.\n\nKhady Diop grew up in Saint-Louis hearing those stories. Today she flies a light aircraft for a flying club near the river, and when a teacher at her old school has an idea, she cannot say no. The children of the class have each written a letter to a school somewhere in Senegal or the Gambia — to a village by a salt lake, to a fishing town, to a school in the Casamance forest, to the hills near the border with Guinea. The post would take weeks. Khady offers to fly them.\n\nThe mailbag is small, and the route is long. It runs east along the Senegal River to the birds of Djoudj and the sugar town of Richard Toll, south through the herding country of the Ferlo to the holy city of Touba, west to the pink lake and the westernmost tip of Africa at Dakar, along the Petite Côte to the island of shells, down to Banjul and the river Gambia, south to the rice fields of the Casamance and finally east to the wild savanna of Niokolo-Koba and the Bassari hills.\n\nEach leg delivers one letter, and each letter has a reply. Fly them in order, read the children's words in the briefings, and keep the bag dry: this is still *La Ligne*.",
+    "uk": "У 1920–1930-х роках Сен-Луї й Дакар були кінцем *Лінії* — авіапоштового маршруту французької компанії «Аеропосталь», що возила листи з Тулузи вздовж узбережжя Африки, а потім через океан до Південної Америки. Її пілоти стали легендами. 12 травня 1930 року Жан Мермоз відірвав від води ріки Сенегал у Сен-Луї важко навантажений гідролітак і приблизно за двадцять одну годину сів у Наталі в Бразилії з першою повітряною поштою, перевезеною через Південну Атлантику.\n\nХаді Діоп виросла в Сен-Луї на цих історіях. Тепер вона літає на легкому літаку аероклубу біля ріки, і коли вчителька з її колишньої школи має ідею, Хаді не може відмовити. Кожна дитина з класу написала листа до якоїсь школи в Сенегалі чи Гамбії — до села біля соляного озера, до рибальського містечка, до школи в лісах Казамансу, до пагорбів біля кордону з Гвінеєю. Пошта йшла б тижнями. Хаді пропонує доставити листи літаком.\n\nПоштова торба маленька, а маршрут довгий. Він веде на схід уздовж ріки Сенегал до птахів Джуджа й цукрового містечка Рішар-Толь, на південь через пасовиська Ферло до священного міста Туба, на захід до рожевого озера й найзахіднішого краю Африки в Дакарі, уздовж Птіт-Кот до острова з мушель, униз до Банжула й ріки Гамбія, на південь до рисових полів Казамансу і нарешті на схід — до дикої савани Ніоколо-Коба й пагорбів басарі.\n\nКожен етап доставляє один лист, і кожен лист має відповідь. Летіть їх по черзі, читайте в брифінгах дитячі слова й бережіть торбу від води: це досі *Лінія*."
+  },
+  "legs": [
+    {
+      "from": "GOSS",
+      "to": "XGO0004",
+      "via": [
+        {
+          "name": { "en": "Djoudj National Bird Sanctuary", "uk": "Пташиний заповідник Джудж" },
+          "lat": 16.367,
+          "lon": -16.267
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 1 — To the birds.** Before take-off Khady walks across the old iron bridge to the island town of Saint-Louis, the colonial capital until the early 1900s and now a World Heritage Site, and stops in front of the Hôtel de la Poste, where the pilots of the Line once slept between flights. The first letter is addressed to a school near Djoudj, written by a boy who loves pelicans. Djoudj is one of the great bird sanctuaries of the world: every winter hundreds of thousands of birds from Europe gather in its reeds and lagoons on the Senegal River delta. From the air the water is white with pelicans and pink with flamingos.\n\n*Navigation:* depart Saint-Louis north-east and follow the Senegal River upstream to the lagoons of Djoudj, staying at least 1,500 ft above the sanctuary to avoid disturbing the birds; then continue east along the river and the sugar-cane fields to Richard Toll. Cruise 2,500 ft. Watch for birds at all heights near the delta. Richard Toll has an unpaved runway of about 1,500 m.",
+        "uk": "**Лист 1 — До птахів.** Перед зльотом Хаді переходить старим залізним мостом до острівного Сен-Луї — колоніальної столиці до початку 1900-х, а нині об'єкта світової спадщини — і зупиняється перед «Отель де ла Пост», де між рейсами ночували пілоти Лінії. Перший лист адресовано школі біля Джуджа; його написав хлопчик, який обожнює пеліканів. Джудж — один із найбільших пташиних заповідників світу: щозими сотні тисяч птахів із Європи збираються в очеретах і лагунах дельти ріки Сенегал. З повітря вода біла від пеліканів і рожева від фламінго.\n\n*Навігація:* від Сен-Луї беріть на північний схід і йдіть угору за течією ріки Сенегал до лагун Джуджа, тримаючись щонайменше 1500 футів над заповідником, щоб не тривожити птахів; далі на схід уздовж ріки й плантацій цукрової тростини до Рішар-Толя. Крейсерська висота 2500 футів. Біля дельти птахи трапляються на будь-якій висоті. Рішар-Толь має ґрунтову смугу близько 1500 м."
+      }
+    },
+    {
+      "from": "XGO0004",
+      "to": "XGO0002",
+      "via": [
+        {
+          "name": { "en": "Lac de Guiers", "uk": "Озеро Гієр" },
+          "lat": 16.25,
+          "lon": -15.8333,
+          "q": "Q1553762"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 2 — To the herders.** Richard Toll takes its name, people say, from the garden — *toll* in Wolof — of a French botanist named Richard, and today it is surrounded by sugar cane. South of the town lies the Lac de Guiers, a long freshwater lake fed by the river, which also supplies much of Dakar's drinking water. Beyond it the green ends abruptly. The Ferlo is dry savanna, grazed by the cattle of Fulani herders who move with the seasons, and the second letter goes to a school in Linguère, from a girl who wants to know whether children there ride horses to class. Khady thinks the answer may surprise her.\n\n*Navigation:* fly south from Richard Toll along the Lac de Guiers, then south-east across the flat, dry Ferlo, following the dry valley of the Ferlo towards Linguère. Cruise 3,500 ft. Few landmarks: use the GPS and watch for dust haze reducing visibility in the dry season. Linguère has a long paved runway near the town.",
+        "uk": "**Лист 2 — До пастухів.** Рішар-Толь, кажуть, дістав назву від саду — *толь* волофською — французького ботаніка на ім'я Рішар, а нині містечко оточене цукровою тростиною. На південь від нього лежить озеро Гієр — довге прісне озеро, яке живить ріка і яке дає Дакару значну частину питної води. За ним зелень раптово закінчується. Ферло — суха савана, де пасуться стада пастухів-фульбе, що кочують із сезонами, і другий лист летить до школи в Лінгері від дівчинки, яка хоче знати, чи тамтешні діти їздять до школи верхи. Хаді думає, що відповідь може її здивувати.\n\n*Навігація:* від Рішар-Толя летіть на південь уздовж озера Гієр, далі на південний схід через пласке сухе Ферло, вздовж сухої долини Ферло до Лінгера. Крейсерська висота 3500 футів. Орієнтирів мало: користуйтеся GPS і зважайте на пиловий серпанок, що в сухий сезон погіршує видимість. Лінгер має довгу бетонну смугу біля міста."
+      }
+    },
+    {
+      "from": "XGO0002",
+      "to": "XGO0003",
+      "via": [
+        {
+          "name": { "en": "Great Mosque of Touba", "uk": "Велика мечеть Туби" },
+          "lat": 14.8617,
+          "lon": -15.8758
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 3 — To the holy city.** Touba appears from far away: the tall minaret of its Great Mosque rises above the plain long before the city does. Touba was founded at the end of the nineteenth century by Cheikh Amadou Bamba, the founder of the Mouride brotherhood, and every year his followers come in their hundreds of thousands for the pilgrimage of the Grand Magal. The third letter goes to a Koranic school here, carefully written in two scripts. Then west over the groundnut fields to Thiès, the railway town, famous for its workshops where tapestries are woven by hand.\n\n*Navigation:* fly south-west from Linguère over dry savanna to Touba — pass beside the city and the mosque at least 1,500 ft above them — then continue west over farmland to Thiès. Cruise 3,500 ft. Thiès has a paved runway of about 1,900 m; the airspace of Blaise Diagne International lies close to the south-west, so listen carefully and stay clear.",
+        "uk": "**Лист 3 — До священного міста.** Тубу видно здалеку: високий мінарет її Великої мечеті здіймається над рівниною задовго до того, як з'являється місто. Тубу заснував наприкінці XIX століття шейх Амаду Бамба, засновник братства мюридів, і щороку на паломництво Великого Магалу сюди приходять сотні тисяч його послідовників. Третій лист летить до коранічної школи — старанно виписаний двома абетками. Далі на захід над арахісовими полями до Тієса, залізничного міста, відомого майстернями, де вручну ткуть гобелени.\n\n*Навігація:* від Лінгера летіть на південний захід над сухою саваною до Туби — проходьте збоку від міста й мечеті, щонайменше на 1500 футів вище за них, — далі на захід над полями до Тієса. Крейсерська висота 3500 футів. Тієс має бетонну смугу близько 1900 м; повітряний простір міжнародного аеропорту Блеза Діаня зовсім поруч на південному заході, тож уважно слухайте ефір і тримайтеся осторонь."
+      }
+    },
+    {
+      "from": "XGO0003",
+      "to": "GOOY",
+      "via": [
+        {
+          "name": { "en": "Lac Rose (Lake Retba)", "uk": "Рожеве озеро (Ретба)" },
+          "lat": 14.84,
+          "lon": -17.23
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 4 — To the pink lake.** The fourth letter is the shortest flight and the one the children argued about most, because everyone wanted to write to the school by the Lac Rose. The lake behind the coastal dunes is so salty that tiny algae turn its water pink, strongest in the dry season, and men stand chest-deep in it to harvest salt by hand. For many years it was also the finish of the Paris–Dakar rally. Khady circles the lake once so that she can describe the colour properly in her reply, then follows the coast to Dakar, on the Cap-Vert peninsula, the westernmost point of mainland Africa.\n\n*Navigation:* fly west from Thiès to the Lac Rose behind the dunes of the coast, then south-west along the shore to Dakar. Cruise 2,000 ft. Dakar's airspace is busy: contact approach before the lake and follow instructions. Léopold Sédar Senghor airport lies in the north of the city near the sea; expect a sea breeze and haze.",
+        "uk": "**Лист 4 — До рожевого озера.** Четвертий лист — найкоротший переліт, і через нього діти сперечалися найдовше, бо всі хотіли писати до школи біля Рожевого озера. Озеро за прибережними дюнами таке солоне, що крихітні водорості фарбують його воду в рожевий, найяскравіше в сухий сезон, а чоловіки стоять у ньому по груди й видобувають сіль руками. Багато років тут фінішувало ралі «Париж — Дакар». Хаді робить над озером одне коло, щоб у відповіді як слід описати колір, а тоді летить уздовж узбережжя до Дакара на півострові Зелений Мис — найзахіднішому краю материкової Африки.\n\n*Навігація:* від Тієса летіть на захід до Рожевого озера за дюнами узбережжя, далі на південний захід уздовж берега до Дакара. Крейсерська висота 2000 футів. Повітряний простір Дакара жвавий: виходьте на зв'язок із підходом ще до озера й виконуйте вказівки. Аеропорт імені Леопольда Седара Сенгора лежить на півночі міста біля моря; чекайте морського бризу й серпанку."
+      }
+    },
+    {
+      "from": "GOOY",
+      "to": "GOOK",
+      "via": [
+        {
+          "name": { "en": "Gorée Island", "uk": "Острів Горе" },
+          "lat": 14.667,
+          "lon": -17.398
+        },
+        {
+          "name": { "en": "Joal-Fadiouth", "uk": "Жоаль-Фадьют" },
+          "lat": 14.16,
+          "lon": -16.83
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 5 — To the island of shells.** Dakar was the end of the Line, and Khady makes a slow turn over the harbour for the old pilots. Just off the city lies Gorée, a small island of coloured houses that keeps the memory of the Atlantic slave trade; it was one of the first places named a World Heritage Site, in 1978, and its House of Slaves is a place of silence. Then south along the Petite Côte, past fishing beaches lined with painted pirogues, to Joal-Fadiouth, where Léopold Sédar Senghor, poet and first president of Senegal, was born in 1906. Fadiouth is an island built on shells, linked to the mainland by a wooden bridge. The fifth letter goes to a school there; the sixth waits in Kaolack.\n\n*Navigation:* depart Dakar to the south-east, pass Gorée at 1,500 ft, then follow the Petite Côte south-east to Joal-Fadiouth and turn east over the Saloum to Kaolack. Cruise 2,500 ft along the coast. Kaolack has a paved runway of about 1,800 m; the salt pans of the Saloum lie west of the town.",
+        "uk": "**Лист 5 — До острова з мушель.** Дакар був кінцем Лінії, і Хаді робить повільний віраж над гаванню на честь старих пілотів. Неподалік від міста лежить Горе — маленький острів кольорових будиночків, що береже пам'ять про атлантичну работоргівлю; 1978 року він одним із перших потрапив до Списку світової спадщини, а його Дім рабів — місце тиші. Далі на південь уздовж Птіт-Кот, повз рибальські пляжі з розмальованими пирогами, до Жоаль-Фадьюта, де 1906 року народився Леопольд Седар Сенгор, поет і перший президент Сенегалу. Фадьют — острів, збудований на мушлях і з'єднаний із суходолом дерев'яним мостом. П'ятий лист летить до тамтешньої школи; шостий чекає в Каолаку.\n\n*Навігація:* від Дакара беріть на південний схід, пройдіть над Горе на 1500 футах, далі вздовж Птіт-Кот на південний схід до Жоаль-Фадьюта й поверніть на схід над Салумом до Каолака. Крейсерська висота 2500 футів уздовж узбережжя. Каолак має бетонну смугу близько 1800 м; на захід від міста — соляні поля Салуму."
+      }
+    },
+    {
+      "from": "GOOK",
+      "to": "GBYD",
+      "via": [
+        {
+          "name": { "en": "Niumi National Park", "uk": "Національний парк Ніумі" },
+          "lat": 13.5667,
+          "lon": -16.5,
+          "q": "Q922736"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 6 — To the river country.** Kaolack is the market town of the groundnut basin, and its school sends Khady off with a reply already written. South of the town the Saloum delta breaks into mangrove islands and creeks, and then the border: the Gambia, the smallest country on the African mainland, a narrow ribbon of land along both banks of its river. The sixth letter crosses into another country, which delights the children, who have written it in English with great care. Over Niumi National Park, where the mangroves meet the sea, Khady sees the wide mouth of the Gambia River ahead, and Banjul on its island beyond.\n\n*Navigation:* fly south-south-west from Kaolack over the creeks of the Saloum, cross into the Gambia and pass over Niumi National Park on the north bank, then cross the river mouth to Banjul. Cruise 2,500 ft. This is an international flight: file a flight plan and arrange customs in advance. Banjul International is a large controlled airport south of the capital; follow instructions.",
+        "uk": "**Лист 6 — До краю ріки.** Каолак — торгове місто арахісового краю, і тамтешня школа проводжає Хаді вже написаною відповіддю. На південь від міста дельта Салуму розсипається на мангрові острови й протоки, а далі кордон: Гамбія, найменша країна африканського материка, вузька стрічка землі вздовж обох берегів своєї ріки. Шостий лист перетинає кордон іншої країни, і це тішить дітей, які старанно написали його англійською. Над Національним парком Ніумі, де мангри зустрічаються з морем, Хаді бачить попереду широке гирло ріки Гамбія, а за ним — Банжул на його острові.\n\n*Навігація:* від Каолака летіть на південь-південний захід над протоками Салуму, перетніть кордон Гамбії й пройдіть над Національним парком Ніумі на північному березі, тоді перетніть гирло ріки до Банжула. Крейсерська висота 2500 футів. Це міжнародний переліт: подайте план польоту й заздалегідь домовтеся про митний контроль. Міжнародний аеропорт Банжул — великий, з диспетчерським контролем, на південь від столиці; виконуйте вказівки."
+      }
+    },
+    {
+      "from": "GBYD",
+      "to": "GOGG",
+      "via": [
+        {
+          "name": { "en": "Kunta Kinteh Island", "uk": "Острів Кунта Кінте" },
+          "lat": 13.316,
+          "lon": -16.361
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 7 — To the island in the river.** The children in Banjul have prepared a surprise: a bag of replies to take back, and a request to visit the island upstream. Kunta Kinteh Island, formerly James Island, lies in the middle of the wide Gambia River, and the ruins of its fort tell of the centuries of the slave trade; together with sites on both banks it has been on the World Heritage List since 2003. Khady circles it slowly. Then south, across the forests and rice fields of the Casamance, to Ziguinchor, the river port where the seventh letter is waiting to be delivered to a school beside the water.\n\n*Navigation:* depart Banjul to the east and follow the Gambia River upstream to Kunta Kinteh Island in mid-river, then turn south across the border into Senegal and over the forests to the Casamance River and Ziguinchor. Cruise 2,500 ft. An international flight: arrange border formalities. Ziguinchor has a paved runway of about 2,000 m on the southern bank of the river.",
+        "uk": "**Лист 7 — До острова посеред ріки.** Діти в Банжулі приготували сюрприз: торбу відповідей, які треба відвезти назад, і прохання завітати на острів угору за течією. Острів Кунта Кінте, колишній острів Джеймс, лежить посеред широкої ріки Гамбія, і руїни його форту розповідають про століття работоргівлі; разом із пам'ятками на обох берегах він у Списку світової спадщини з 2003 року. Хаді повільно кружляє над ним. Далі на південь, над лісами й рисовими полями Казамансу, до Зігіншора — річкового порту, де сьомий лист чекає на школу біля води.\n\n*Навігація:* від Банжула беріть на схід і йдіть угору за течією ріки Гамбія до острова Кунта Кінте посеред ріки, далі поверніть на південь через кордон Сенегалу й над лісами до ріки Казаманс і Зігіншора. Крейсерська висота 2500 футів. Міжнародний переліт: подбайте про прикордонні формальності. Зігіншор має бетонну смугу близько 2000 м на південному березі ріки."
+      }
+    },
+    {
+      "from": "GOGG",
+      "to": "GOGS",
+      "via": [
+        {
+          "name": { "en": "Carabane Island", "uk": "Острів Карабан" },
+          "lat": 12.54,
+          "lon": -16.7
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 8 — To the edge of the ocean.** The Casamance is the greenest corner of Senegal: rice paddies, palm groves, mangroves and the round impluvium houses of the Diola villages. Downstream from Ziguinchor the river widens into a maze of channels and islands, and near the mouth lies Carabane, a small island that was an early French trading post in the nineteenth century and now keeps its old mission church and its quiet beaches. The eighth letter goes to the school at Cap Skiring, written by a girl who has never seen the sea from the other side. Khady promises to take a photograph of it for her.\n\n*Navigation:* fly west from Ziguinchor down the Casamance River, over the channels and mangroves to Carabane Island near the river mouth, then turn south-west along the beach to Cap Skiring. Cruise 1,500–2,000 ft. Cap Skiring has a paved runway of about 2,000 m close to the shore; watch for sea breeze and haze.",
+        "uk": "**Лист 8 — До краю океану.** Казаманс — найзеленіший куточок Сенегалу: рисові поля, пальмові гаї, мангри й круглі будинки-імплювії в селах діола. Нижче за течією від Зігіншора ріка розширюється в лабіринт проток і острівців, а біля гирла лежить Карабан — маленький острів, що в XIX столітті був одним із перших французьких торгових пунктів, а нині береже стару місійну церкву й тихі пляжі. Восьмий лист летить до школи в Кап-Скірингу від дівчинки, яка ніколи не бачила моря з того боку. Хаді обіцяє сфотографувати його для неї.\n\n*Навігація:* від Зігіншора летіть на захід униз рікою Казаманс над протоками й манграми до острова Карабан біля гирла, тоді поверніть на південний захід уздовж пляжу до Кап-Скірингу. Крейсерська висота 1500–2000 футів. Кап-Скіринг має бетонну смугу близько 2000 м біля берега; зважайте на морський бриз і серпанок."
+      }
+    },
+    {
+      "from": "GOGS",
+      "to": "GODK",
+      "via": [
+        {
+          "name": { "en": "Sédhiou", "uk": "Седіу" },
+          "lat": 12.71,
+          "lon": -15.56
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 9 — To the forest school.** Now the route turns east, up the Casamance valley into the interior. The river narrows, the mangroves give way to forest and fields, and at Sédhiou the old town sits on the riverbank among mango trees. The ninth letter is addressed to a school in Kolda, deep in the Upper Casamance, from a boy who asks a simple question: *what do you see from your window?* Khady has a feeling the answer will be the best letter of the whole journey. She flies low enough to wave at the pirogues and high enough to keep the river in sight all the way.\n\n*Navigation:* depart Cap Skiring to the east, pass north of Ziguinchor and follow the Casamance River upstream to Sédhiou, then continue east over forest and farmland to Kolda. Cruise 2,500 ft. Kolda has a paved runway of about 1,500 m north of the town; there is no control, so announce your position.",
+        "uk": "**Лист 9 — До лісової школи.** Тепер маршрут повертає на схід, угору долиною Казамансу, вглиб країни. Ріка вужчає, мангри поступаються лісам і полям, а в Седіу старе місто сидить на березі серед мангових дерев. Дев'ятий лист адресовано школі в Колді, глибоко у Верхньому Казамансі, від хлопчика, який ставить просте запитання: *що ти бачиш зі свого вікна?* Хаді передчуває, що відповідь стане найкращим листом усієї подорожі. Вона летить досить низько, щоб махати пирогам, і досить високо, щоб усю дорогу бачити ріку.\n\n*Навігація:* від Кап-Скірингу беріть на схід, пройдіть на північ від Зігіншора й летіть угору рікою Казаманс до Седіу, далі на схід над лісами й полями до Колди. Крейсерська висота 2500 футів. Колда має бетонну смугу близько 1500 м на північ від міста; диспетчера немає, тож повідомляйте свою позицію."
+      }
+    },
+    {
+      "from": "GODK",
+      "to": "GOTT",
+      "via": [
+        {
+          "name": { "en": "River Gambia National Park", "uk": "Національний парк ріки Гамбія" },
+          "lat": 13.6389,
+          "lon": -14.9594,
+          "q": "Q492185"
+        },
+        {
+          "name": { "en": "Wassu Stone Circles", "uk": "Кам'яні кола Вассу" },
+          "lat": 13.69,
+          "lon": -14.88
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 10 — To the stones.** One letter is addressed not to a school but to a museum: a girl who read about the stone circles wants to know who built them. North of Kolda the route crosses back over the Gambia River, where the River Gambia National Park protects islands in the stream that are home to chimpanzees. Nearby, at Wassu, stand circles of carved stone pillars, part of the Senegambian stone circles, more than a thousand monuments spread along the river and listed as a World Heritage Site in 2006. Nobody knows all their secrets, the museum guide writes back, which is the best answer of all. Then east to Tambacounda.\n\n*Navigation:* fly north from Kolda across the border, over the islands of the River Gambia National Park, then a short way north-east to the stone circles at Wassu; turn east across the border again to Tambacounda. Cruise 2,500 ft; do not descend over the park. Arrange border formalities for both crossings. Tambacounda has a paved runway of about 2,000 m.",
+        "uk": "**Лист 10 — До каменів.** Один лист адресовано не школі, а музею: дівчинка, яка прочитала про кам'яні кола, хоче знати, хто їх збудував. На північ від Колди маршрут знову перетинає ріку Гамбія, де Національний парк ріки Гамбія охороняє острови посеред течії, на яких живуть шимпанзе. Поруч, у Вассу, стоять кола з тесаних кам'яних стовпів — частина сенегамбійських кам'яних кіл, понад тисяча пам'яток уздовж ріки, внесених до Списку світової спадщини 2006 року. Ніхто не знає всіх їхніх таємниць, пише у відповідь екскурсовод, — і це найкраща відповідь. Далі на схід до Тамбаконди.\n\n*Навігація:* від Колди летіть на північ через кордон над островами Національного парку ріки Гамбія, далі трохи на північний схід до кам'яних кіл у Вассу; поверніть на схід, знову через кордон, до Тамбаконди. Крейсерська висота 2500 футів; над парком не знижуйтеся. Подбайте про прикордонні формальності для обох перетинів. Тамбаконда має бетонну смугу близько 2000 м."
+      }
+    },
+    {
+      "from": "GOTT",
+      "to": "GOTK",
+      "via": [
+        {
+          "name": { "en": "Niokolo-Koba National Park", "uk": "Національний парк Ніоколо-Коба" },
+          "lat": 13.0742,
+          "lon": -12.7222,
+          "q": "Q679891"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 11 — To the hills.** The last letter has travelled furthest. It goes to a school near Kédougou, in the Bassari country, where the Bassari, Fula and Bedik peoples live in villages on the hills — a cultural landscape listed by UNESCO in 2012. On the way lies Niokolo-Koba, Senegal's largest national park, a World Heritage Site since 1981, where the Gambia River winds through savanna and gallery forest, home to hippos, chimpanzees and the giant Derby eland. Khady flies the last miles with the empty mailbag on the seat beside her, and at Kédougou a crowd of children is waiting at the fence, holding a reply.\n\n*Navigation:* fly south-east from Tambacounda over the savanna and gallery forests of Niokolo-Koba National Park, keeping at least 1,500 ft above the ground, then continue south-east as the first hills rise towards Kédougou. Cruise 3,500 ft. Kédougou has a paved runway of about 2,000 m in the valley of the Gambia; hills up to about 1,400 ft lie to the south and east.",
+        "uk": "**Лист 11 — До пагорбів.** Останній лист подорожував найдалі. Він летить до школи біля Кедугу, в краю басарі, де народи басарі, фульбе й бедік живуть у селах на пагорбах, — культурний ландшафт, внесений до списку ЮНЕСКО 2012 року. Дорогою лежить Ніоколо-Коба, найбільший національний парк Сенегалу й об'єкт світової спадщини з 1981 року, де ріка Гамбія звивається серед савани й галерейних лісів — край бегемотів, шимпанзе й велетенської канни Дербі. Останні милі Хаді летить із порожньою торбою на сидінні поруч, а в Кедугу біля паркану на неї чекає юрба дітей із відповіддю.\n\n*Навігація:* від Тамбаконди летіть на південний схід над саваною й галерейними лісами Національного парку Ніоколо-Коба, тримаючись щонайменше 1500 футів над землею, далі на південний схід, де до Кедугу здіймаються перші пагорби. Крейсерська висота 3500 футів. Кедугу має бетонну смугу близько 2000 м у долині Гамбії; на південь і схід лежать пагорби заввишки до 1400 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jean_Mermoz",
+    "https://en.wikipedia.org/wiki/A%C3%A9ropostale",
+    "https://en.wikipedia.org/wiki/Senegambian_stone_circles",
+    "https://en.wikipedia.org/wiki/Kunta_Kinteh_Island"
+  ]
+}

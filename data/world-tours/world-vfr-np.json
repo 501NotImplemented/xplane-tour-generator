@@ -1,0 +1,162 @@
+{
+  "id": "world-vfr-np",
+  "countries": ["NP"],
+  "aircraftClass": "stol",
+  "title": {
+    "en": "Nepal: A Grandmother's Pilgrimage — From the Terai to Kanchenjunga",
+    "uk": "Непал: Бабусина проща — від Тераю до Канченджанги"
+  },
+  "summary": {
+    "en": "All her life Aama Kamala dreamed of visiting the holy places of Nepal, but the roads were long and the mountains steep. Now her grandson, a mountain pilot, flies her across the whole country in nine legs — from the jungles of the far west to the birthplace of the Buddha, up the Kali Gandaki to Muktinath, through Kathmandu and Janakpur to Lukla and the foot of Kanchenjunga.",
+    "uk": "Усе життя Ама Камала мріяла побувати у святих місцях Непалу, але дороги були довгі, а гори круті. Тепер її онук, гірський пілот, везе її через усю країну за дев'ять етапів — від джунглів далекого заходу до місця народження Будди, вгору долиною Калі-Гандакі до Муктінатха, через Катманду й Джанакпур до Лукли та підніжжя Канченджанги."
+  },
+  "story": {
+    "en": "Kamala Bhatta was born in a village near Mahendranagar, in the flat green Terai of the far west, and in seventy-eight years she has travelled no further than a bus could take her in a day. Every year at the festivals she told her grandchildren about the places she would see one day: the garden where the Buddha was born, the hundred and eight springs of Muktinath high in the mountains, the golden roofs of Pashupatinath, the white palace-temple of Janakpur, and the snow peaks of the east that touch the sky.\n\nHer grandson Arjun grew up listening. Today he flies a short take-off aircraft for a small mountain airline, landing on strips cut into hillsides where a missed approach is not an option. This spring he has a few days off, an aircraft he can borrow and a passenger who has never flown. \"Aama,\" he tells her, \"pack light. We are going on your pilgrimage.\"\n\nThe journey crosses the whole country from west to east, as the rivers and the hills allow. It follows the jungle parks of the Terai where tigers and rhinos still live, turns north up one of the deepest gorges on Earth between Dhaulagiri and Annapurna, comes down to the elephant grass of Chitwan, and climbs into the bowl of the Kathmandu valley. Then south to the plains of Janakpur, north again to the steep runway of Lukla at the gateway to Everest, and east across the Arun valley to Taplejung, under the third-highest mountain in the world.\n\nNine legs, nine prayers. Fly early, before the afternoon winds and clouds rise, and treat every mountain strip with respect: Aama Kamala wants to come home too.",
+    "uk": "Камала Бхатта народилася в селі біля Махендранагара, у пласкому зеленому Тераї далекого заходу, і за сімдесят вісім років не їздила далі, ніж автобус міг довезти за день. Щороку на свята вона розповідала онукам про місця, які колись побачить: сад, де народився Будда, сто вісім джерел Муктінатха високо в горах, золоті дахи Пашупатінатха, білий храм-палац Джанакпура й снігові вершини сходу, що торкаються неба.\n\nЇї онук Арджун виріс на цих розповідях. Тепер він літає на літаку короткого зльоту в невеликій гірській авіакомпанії й сідає на смуги, врізані в схили, де відхід на друге коло неможливий. Цієї весни в нього кілька вільних днів, літак, який можна позичити, і пасажирка, що ніколи не літала. «Амо, — каже він їй, — збирайся налегко. Ми вирушаємо на твою прощу».\n\nПодорож перетинає всю країну із заходу на схід — так, як дозволяють ріки й гори. Вона йде повз парки-джунглі Тераю, де ще живуть тигри й носороги, повертає на північ угору однією з найглибших ущелин на Землі між Дхаулагірі та Аннапурною, спускається до слонової трави Чітвану й підіймається в чашу долини Катманду. Далі на південь до рівнин Джанакпура, знову на північ до крутої смуги Лукли біля брами Евересту й на схід через долину Аруну до Тапледжунга, під третьою за висотою горою світу.\n\nДев'ять етапів — дев'ять молитов. Летіть зранку, поки не здійнялися пообідні вітри й хмари, і шануйте кожну гірську смугу: Ама Камала теж хоче повернутися додому."
+  },
+  "legs": [
+    {
+      "from": "VNMN",
+      "to": "VNNG",
+      "via": [
+        {
+          "name": { "en": "Shuklaphanta National Park", "uk": "Національний парк Шуклапханта" },
+          "lat": 28.8402,
+          "lon": 80.229,
+          "q": "Q1573525"
+        },
+        {
+          "name": { "en": "Bardiya National Park", "uk": "Національний парк Бардія" },
+          "lat": 28.47,
+          "lon": 81.47,
+          "q": "Q808021"
+        }
+      ],
+      "briefing": {
+        "en": "**First prayer — The grasslands of home.** The whole village comes to the grass strip of Mahendranagar to see Aama off, and she sits in the right seat in her best shawl, holding her prayer beads. Arjun takes off over the open grasslands of Shuklaphanta, where huge herds of swamp deer graze, and turns east along the foot of the hills.\n\nThe Terai is a strip of flat land between the Indian plain and the first ridges of the Himalaya: rice fields, sal forest and wide braided rivers coming out of the mountains. In Bardiya the forest is thick enough to hide tigers and wild elephants, and the Karnali, one of the great rivers of Nepal, spreads out over the plain in a dozen channels.\n\n*Navigation:* depart Mahendranagar (soft runway) to the south-west, circle over the Shuklaphanta grasslands, then fly east along the edge of the hills at 2,500 ft, crossing the Mahakali, Seti and Karnali rivers. Pass over Bardiya and descend south-east to Nepalgunj, a busy hub for mountain flights on the plain near the border.",
+        "uk": "**Перша молитва — Луки рідного краю.** Усе село приходить на трав'яну смугу Махендранагара проводжати Аму, і вона сідає праворуч у найкращій шалі, з чотками в руках. Арджун злітає над відкритими луками Шуклапханти, де пасуться величезні стада болотяних оленів, і повертає на схід уздовж підніжжя гір.\n\nТерай — смуга пласкої землі між Індійською рівниною й першими кряжами Гімалаїв: рисові поля, салові ліси й широкі розгалужені ріки, що виходять із гір. У Бардії ліс такий густий, що ховає тигрів і диких слонів, а Карналі, одна з великих рік Непалу, розтікається рівниною десятком рукавів.\n\n*Навігація:* злітайте з Махендранагара (ґрунтова смуга) на південний захід, зробіть коло над луками Шуклапханти, тоді летіть на схід уздовж краю гір на 2500 футах, перетинаючи ріки Махакалі, Сеті й Карналі. Пройдіть над Бардією і знижуйтеся на південний схід до Непалгунджа — жвавого вузла гірських рейсів на рівнині біля кордону."
+      }
+    },
+    {
+      "from": "VNNG",
+      "to": "VNBW",
+      "via": [
+        {
+          "name": { "en": "Banke National Park", "uk": "Національний парк Банке" },
+          "lat": 28.1911,
+          "lon": 81.9128,
+          "q": "Q3695702"
+        },
+        { "airport": "VNDG", "action": "low-pass", "lat": 28.1122, "lon": 82.2925 }
+      ],
+      "briefing": {
+        "en": "**Second prayer — Towards the Buddha.** Aama slept badly with excitement, but at dawn she is the first one at the aircraft. Today's leg runs east through the inner valleys of the Terai. Over the forests of Banke Arjun points out the Churia hills, the youngest and lowest wrinkle of the Himalaya, and then the wide, flat Dang valley opens between two ridges like a hidden garden.\n\nAfter a low pass over the strip at Dang they cross the hills again and come down onto the plain of Rupandehi. Somewhere ahead, among the rice fields, is the place Aama has dreamed of all her life.\n\n*Navigation:* climb out of Nepalgunj to the east over Banke at 3,000 ft. Cross the Churia hills (up to about 3,500 ft — cruise 5,500 ft) into the Dang valley, make a low pass at Dang, then continue east-south-east along the valleys and descend onto the plain to Bhairahawa. Gautam Buddha International is a large, new airport; a long paved runway after the short strips.",
+        "uk": "**Друга молитва — До Будди.** Ама погано спала від хвилювання, але на світанку першою стоїть біля літака. Сьогоднішній етап іде на схід внутрішніми долинами Тераю. Над лісами Банке Арджун показує на пагорби Чурія — наймолодшу й найнижчу зморшку Гімалаїв, а тоді між двома кряжами, мов прихований сад, відкривається широка пласка долина Данг.\n\nПісля низького прольоту над смугою в Дангу вони знову перетинають пагорби й спускаються на рівнину Рупандехі. Десь попереду, серед рисових полів, — місце, про яке Ама мріяла все життя.\n\n*Навігація:* злітайте з Непалгунджа на схід над Банке на 3000 футах. Перетніть пагорби Чурія (до 3500 футів — крейсерська 5500) у долину Данг, пройдіть низько над смугою Данга, далі на схід-південний схід долинами й знижуйтеся на рівнину до Бхайрахави. Міжнародний аеропорт Гаутами Будди — великий і новий; після коротких смуг — довга бетонна."
+      }
+    },
+    {
+      "from": "VNBW",
+      "to": "XVN0003",
+      "via": [
+        {
+          "name": { "en": "Lumbini, Maya Devi Temple", "uk": "Лумбіні, храм Майя-Деві" },
+          "lat": 27.4697,
+          "lon": 83.2757
+        }
+      ],
+      "briefing": {
+        "en": "**Third prayer — The garden of Lumbini.** They spent yesterday afternoon in Lumbini, where Prince Siddhartha Gautama, who became the Buddha, was born. Aama walked slowly around the Maya Devi temple, past the stone pillar raised by the emperor Ashoka and the pond where pilgrims sit in silence, and the whole garden, with its monasteries built by Buddhist countries from all over the world, is a World Heritage site. Now Arjun circles it once from the air so that she can see the long avenue and the eternal flame from above.\n\nThen north, out of the heat of the plain. The hills rise in green waves, and suddenly, above the haze, the white wall of the Annapurnas appears. Aama goes very quiet.\n\n*Navigation:* depart Bhairahawa to the west and circle Lumbini at 1,500 ft above the ground, then turn north-north-east. Climb to 7,500 ft over the Mahabharat hills and follow the valleys towards Pokhara. Pokhara International is the new airport east of the city; the old airport is a mile to the west, so do not confuse them.",
+        "uk": "**Третя молитва — Сад Лумбіні.** Учорашній вечір вони провели в Лумбіні, де народився царевич Сіддгартха Гаутама, що став Буддою. Ама повільно обійшла храм Майя-Деві, повз кам'яну колону, яку поставив імператор Ашока, і ставок, біля якого прочани сидять у мовчанні; увесь сад із монастирями, збудованими буддійськими країнами з усього світу, — об'єкт Світової спадщини. Тепер Арджун робить над ним коло, щоб бабуся побачила згори довгу алею й вічний вогонь.\n\nПотім на північ, геть зі спеки рівнини. Пагорби здіймаються зеленими хвилями, і раптом над серпанком з'являється біла стіна Аннапурн. Ама зовсім затихає.\n\n*Навігація:* злітайте з Бхайрахави на захід і зробіть коло над Лумбіні на 1500 футах над землею, тоді поверніть на північ-північний схід. Наберіть 7500 футів над пагорбами Махабхарат і йдіть долинами до Покхари. Міжнародний аеропорт Покхари — новий, на схід від міста; старий аеропорт — за милю на захід, не сплутайте їх."
+      }
+    },
+    {
+      "from": "XVN0003",
+      "to": "VNJS",
+      "via": [
+        {
+          "name": { "en": "Phewa Lake", "uk": "Озеро Пхева" },
+          "lat": 28.2142,
+          "lon": 83.9472,
+          "q": "Q1192928"
+        },
+        { "airport": "VNBL", "action": "low-pass", "lat": 28.2128, "lon": 83.6664 }
+      ],
+      "briefing": {
+        "en": "**Fourth prayer — The hundred and eight springs.** At first light Phewa Lake is a mirror. On its little island stands the temple of Tal Barahi, and behind it the fishtail peak of Machhapuchhre turns pink. Arjun takes off early for a reason: in the Kali Gandaki valley the wind starts to howl before noon, and flights to Jomsom only operate in the morning.\n\nThey fly west to Baglung and turn north into the gorge. The Kali Gandaki cuts straight through the Himalaya between Dhaulagiri and Annapurna, both higher than 8,000 metres, and the valley floor lies more than five kilometres below their summits. At the end of the gorge the land turns dry and brown: this is the edge of Tibet. From Jomsom, pilgrims go up to Muktinath, where the water of 108 spouts is holy to Hindus and Buddhists alike.\n\n*Navigation:* depart Pokhara International to the west, pass over Phewa Lake, follow the valleys west to Baglung for a low pass and turn north up the Kali Gandaki. Stay in the middle of the valley, climbing to 9,500 ft, and leave the high peaks well to either side. Jomsom lies at about 8,900 ft on the riverbank; land early — strong valley winds after mid-morning.",
+        "uk": "**Четверта молитва — Сто вісім джерел.** На світанку озеро Пхева — дзеркало. На маленькому острові стоїть храм Тал-Барахі, а за ним рожевіє вершина Мачапучаре, схожа на риб'ячий хвіст. Арджун злітає рано не просто так: у долині Калі-Гандакі вітер починає вити ще до полудня, тож до Джомсома літають лише вранці.\n\nВони летять на захід до Баглунга й повертають на північ в ущелину. Калі-Гандакі прорізає Гімалаї навпростець між Дхаулагірі та Аннапурною, обидві вищі за 8000 метрів, і дно долини лежить понад п'ять кілометрів нижче їхніх вершин. Наприкінці ущелини земля стає сухою й бурою: це край Тибету. З Джомсома прочани йдуть угору до Муктінатха, де вода зі 108 джерел свята і для індуїстів, і для буддистів.\n\n*Навігація:* злітайте з міжнародного аеропорту Покхари на захід, пройдіть над озером Пхева, долинами на захід до Баглунга для низького прольоту й поверніть на північ угору Калі-Гандакі. Тримайтеся середини долини з набором до 9500 футів, високі вершини лишайте далеко обабіч. Джомсом лежить на висоті близько 8900 футів на березі ріки; сідайте рано — після середини ранку сильні долинні вітри."
+      }
+    },
+    {
+      "from": "VNJS",
+      "to": "VNBP",
+      "via": [
+        {
+          "name": { "en": "Beni, Kali Gandaki valley", "uk": "Бені, долина Калі-Гандакі" },
+          "lat": 28.35,
+          "lon": 83.567
+        }
+      ],
+      "briefing": {
+        "en": "**Fifth prayer — Down to the rivers.** Aama went up to Muktinath in a jeep and stood under the cold spouts of water, laughing like a girl. Now she carries a small bottle of holy water in her bag and wants to take it all the way home. They fly back down the gorge before the wind wakes up, past the town of Beni where the Myagdi river joins the Kali Gandaki, and then south-east over endless terraced hills.\n\nThe Kali Gandaki flows on to meet the Trishuli, and together they become the Narayani, the river that waters the plain of Chitwan. Bharatpur stands at the edge of that plain, a few miles from the jungle where Arjun has promised his grandmother an elephant and, with luck, a rhino.\n\n*Navigation:* depart Jomsom down the valley (to the south) early in the morning, at 9,500 ft, and follow the Kali Gandaki to Beni. Then turn south-east across the hills, descending gradually over the Mahabharat range to 3,500 ft, and follow the Narayani out onto the plain to Bharatpur. Hazy air on the plain in spring.",
+        "uk": "**П'ята молитва — Униз, до рік.** Ама піднялася до Муктінатха джипом і стояла під холодними струменями води, сміючись, мов дівчинка. Тепер у її сумці маленька пляшечка святої води, яку вона хоче довезти аж додому. Вони летять назад униз ущелиною, поки не прокинувся вітер, повз містечко Бені, де Мʼягді впадає в Калі-Гандакі, а тоді на південний схід над безкраїми терасованими пагорбами.\n\nКалі-Гандакі тече далі назустріч Трішулі, і разом вони стають Нараяні — рікою, що напуває рівнину Чітвану. Бхаратпур стоїть на краю цієї рівнини, за кілька миль від джунглів, де Арджун пообіцяв бабусі слона, а якщо пощастить — і носорога.\n\n*Навігація:* злітайте з Джомсома вниз долиною (на південь) рано-вранці на 9500 футах і йдіть Калі-Гандакі до Бені. Тоді поверніть на південний схід над пагорбами з поступовим зниженням над хребтом Махабхарат до 3500 футів і виходьте вздовж Нараяні на рівнину до Бхаратпура. Навесні над рівниною серпанок."
+      }
+    },
+    {
+      "from": "VNBP",
+      "to": "VNKT",
+      "via": [
+        {
+          "name": { "en": "Chitwan National Park", "uk": "Національний парк Чітван" },
+          "lat": 27.5,
+          "lon": 84.3333,
+          "q": "Q1075023"
+        },
+        {
+          "name": { "en": "Dharahara", "uk": "Дхарахара" },
+          "lat": 27.7006,
+          "lon": 85.3117,
+          "q": "Q5269090"
+        }
+      ],
+      "briefing": {
+        "en": "**Sixth prayer — The valley of temples.** The rhino came, at the edge of the river at dusk: a one-horned giant wading through the reeds while Aama held her breath. Chitwan was Nepal's first national park and has been a World Heritage site since 1984. In the morning Arjun flies a last loop over its elephant grass and then turns east, climbing over the hills to the Kathmandu valley.\n\nThe valley is a bowl of terraced fields, brick towns and temples — seven groups of its monuments are listed together by UNESCO. They cross the city by the Dharahara, the white tower rebuilt after the 2015 earthquake, and Aama asks to see the golden roofs of Pashupatinath on the bank of the Bagmati before they land.\n\n*Navigation:* depart Bharatpur to the south, loop over the Chitwan forest at 1,500 ft above the ground, then climb east along the valleys to 8,500 ft to cross the hills into the Kathmandu valley. Kathmandu is busy controlled airspace: report at the published entry point, cross the city near the Dharahara at the height assigned and join for Tribhuvan, elevation 4,390 ft.",
+        "uk": "**Шоста молитва — Долина храмів.** Носоріг таки прийшов — на березі ріки в сутінках: однорогий велетень брів крізь очерет, поки Ама затамувала подих. Чітван був першим національним парком Непалу й з 1984 року входить до Світової спадщини. Зранку Арджун робить останнє коло над його слоновою травою, а тоді повертає на схід і набирає висоту над пагорбами до долини Катманду.\n\nДолина — чаша терасованих полів, цегляних міст і храмів; сім груп її пам'яток ЮНЕСКО внесло до спадщини разом. Вони перетинають місто біля Дхарахари, білої вежі, відбудованої після землетрусу 2015 року, і Ама просить показати їй золоті дахи Пашупатінатха на березі Багматі, перш ніж сісти.\n\n*Навігація:* злітайте з Бхаратпура на південь, зробіть коло над лісом Чітвану на 1500 футах над землею, тоді набирайте висоту на схід долинами до 8500 футів, щоб перевалити пагорби в долину Катманду. Катманду — напружений контрольований простір: доповідайте в опублікованій точці входу, перетинайте місто біля Дхарахари на заданій висоті й заходьте на Трибхуван, висота аеродрому 4390 футів."
+      }
+    },
+    {
+      "from": "VNKT",
+      "to": "VNJP",
+      "via": [
+        {
+          "name": { "en": "Kailashnath Mahadev Statue", "uk": "Статуя Кайлашнатх Махадев" },
+          "lat": 27.646,
+          "lon": 85.4748,
+          "q": "Q6347940"
+        }
+      ],
+      "briefing": {
+        "en": "**Seventh prayer — The city of Sita.** On the eastern rim of the valley a giant copper-coloured Shiva sits on a hill — the Kailashnath Mahadev statue, one of the tallest statues of the god in the world. Aama folds her hands as they pass it. Then the land drops away to the south in ridge after ridge, down to the hot plain of Mithila.\n\nJanakpur is the city of King Janaka, where, the Ramayana says, Sita was born and married Rama. The Janaki Mandir, a white palace-temple of domes and towers, stands in the middle of the town among sacred ponds, and in Mithila the women still paint the walls of their houses with bright traditional pictures.\n\n*Navigation:* depart Kathmandu to the east and pass the statue on the valley rim, climbing to 8,500 ft. Turn south and cross the Mahabharat and Churia ranges, then descend over the plain to 2,500 ft. Janakpur lies a few miles from the Indian border; the airport is at the southern edge of the town. Watch the border and the haze.",
+        "uk": "**Сьома молитва — Місто Сіти.** На східному краю долини на пагорбі сидить велетенський мідного кольору Шива — статуя Кайлашнатх Махадев, одна з найвищих статуй цього бога у світі. Ама складає долоні, коли вони пролітають повз. Потім земля кряж за кряжем спадає на південь, аж до спекотної рівнини Мітхіли.\n\nДжанакпур — місто царя Джанаки, де, за «Рамаяною», народилася Сіта і де вона вийшла заміж за Раму. Джанакі-Мандир, білий храм-палац із банями й вежами, стоїть посеред міста серед священних ставків, а жінки Мітхіли досі розписують стіни своїх осель яскравими традиційними малюнками.\n\n*Навігація:* злітайте з Катманду на схід і минайте статую на краю долини з набором до 8500 футів. Поверніть на південь, перетніть хребти Махабхарат і Чурія, тоді знижуйтеся над рівниною до 2500 футів. Джанакпур — за кілька миль від індійського кордону; аеропорт на південній околиці міста. Стежте за кордоном і серпанком."
+      }
+    },
+    {
+      "from": "VNJP",
+      "to": "VNLK",
+      "via": [{ "airport": "VNRC", "action": "low-pass", "lat": 27.3939, "lon": 86.0614 }],
+      "briefing": {
+        "en": "**Eighth prayer — The runway on the mountain.** This is the leg Arjun has been quietly preparing for. North of the plain the valleys of the Sun Koshi lead into the hills to Ramechhap, the airfield from which most flights to Lukla now leave in the busy season. From there it is a short, serious hop up the Dudh Koshi to Lukla.\n\nTenzing Norgay and Edmund Hillary reached the summit of Everest on 29 May 1953. Hillary later spent much of his life building schools and hospitals for the Sherpa people, and in 1964 he had this airstrip built on a slope above the valley; since 2008 it has carried both their names. The runway is about 500 metres long, climbs steeply uphill and ends at a wall. There is only one way in and one way out. Aama grips the seat — and then she sees the mountains.\n\n*Navigation:* depart Janakpur to the north, cross the Churia and Mahabharat ranges at 8,500 ft and follow the Sun Koshi valley to Ramechhap for a low pass. Then climb to 11,500 ft and follow the Dudh Koshi valley north-east. Lukla (about 9,300 ft): one-way runway 06 uphill, land early in calm air, no go-around once committed.",
+        "uk": "**Восьма молитва — Смуга на горі.** До цього етапу Арджун потай готувався весь шлях. На північ від рівнини долини Сун-Коші ведуть у гори до Рамечхапа — аеродрому, звідки в сезон тепер вилітає більшість рейсів до Лукли. Звідти — короткий, але серйозний переліт угору долиною Дудх-Коші до Лукли.\n\nТенцинг Норгей та Едмунд Гілларі піднялися на вершину Евересту 29 травня 1953 року. Згодом Гілларі віддав чималу частину життя будівництву шкіл і лікарень для шерпів, а 1964 року збудував цю смугу на схилі над долиною; з 2008 року вона носить імена їх обох. Смуга завдовжки близько 500 метрів круто йде вгору й закінчується стіною. Шлях сюди — один, і звідси — теж один. Ама вчепилася в сидіння — а тоді побачила гори.\n\n*Навігація:* злітайте з Джанакпура на північ, перетніть хребти Чурія й Махабхарат на 8500 футах і йдіть долиною Сун-Коші до Рамечхапа для низького прольоту. Тоді наберіть 11 500 футів і йдіть долиною Дудх-Коші на північний схід. Лукла (близько 9300 футів): смуга 06 лише в один бік, угору; сідайте рано в спокійному повітрі, після рішення про посадку відходу на друге коло немає."
+      }
+    },
+    {
+      "from": "VNLK",
+      "to": "VNTJ",
+      "via": [{ "airport": "VNTR", "action": "low-pass", "lat": 27.3172, "lon": 87.1953 }],
+      "briefing": {
+        "en": "**Ninth prayer — Under Kanchenjunga.** At dawn in Lukla Aama wraps herself in two shawls and watches the sun light the peaks above the Dudh Koshi; far up the valley, beyond Namche, lies the land of Sagarmatha — Everest — a World Heritage park since 1979. She has seen what she came to see. There is one more temple on her list, though, and it is the farthest of all.\n\nArjun flies east, dropping off the ridges into the deep, hot valley of the Arun, makes a low pass at Tumlingtar on its river terrace, and climbs again over the hills to Taplejung. From the ridge of Suketar the view opens to Kanchenjunga, the third-highest mountain on Earth, and pilgrims walk from here to the hilltop shrine of Pathibhara Devi. Aama takes out her bottle of water from Muktinath. \"Now,\" she says, \"we can go home.\"\n\n*Navigation:* depart Lukla downhill on runway 24, turn south and then east over the ridges at 11,500 ft into the Arun valley. Descend for a low pass at Tumlingtar (about 1,500 ft in the valley floor) and climb north-east up the valleys to Taplejung. Suketar is a ridge-top strip at nearly 8,000 ft; expect turbulence over the ridge and come early, before the clouds build.",
+        "uk": "**Дев'ята молитва — Під Канченджангою.** На світанку в Луклі Ама кутається у дві шалі й дивиться, як сонце запалює вершини над Дудх-Коші; далеко вгору долиною, за Намче, лежить край Сагарматхи — Евересту, парк Світової спадщини з 1979 року. Вона побачила те, по що їхала. Та в її списку лишився ще один храм — найдальший з усіх.\n\nАрджун летить на схід, спускаючись із кряжів у глибоку спекотну долину Аруну, проходить низько над Тумлінгтаром на річковій терасі й знову набирає висоту над пагорбами до Тапледжунга. З кряжа Сукетар відкривається вид на Канченджангу, третю за висотою гору Землі, а прочани йдуть звідси до храму Патхібхара-Деві на вершині пагорба. Ама дістає свою пляшечку води з Муктінатха. «Тепер, — каже вона, — можна й додому».\n\n*Навігація:* злітайте з Лукли вниз по смузі 24, поверніть на південь, а тоді на схід над кряжами на 11 500 футах у долину Аруну. Знижуйтеся для низького прольоту над Тумлінгтаром (дно долини близько 1500 футів) і набирайте висоту на північний схід долинами до Тапледжунга. Сукетар — смуга на гребені кряжа на висоті майже 8000 футів; чекайте турбулентності над кряжем і прилітайте рано, поки не збилися хмари."
+      }
+    }
+  ],
+  "sources": []
+}

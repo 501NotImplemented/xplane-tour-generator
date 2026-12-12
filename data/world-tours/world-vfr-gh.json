@@ -1,0 +1,148 @@
+{
+  "id": "world-vfr-gh",
+  "countries": ["GH"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Ghana: Grandfather's Road to the Sea",
+    "uk": "Гана: Дідова дорога до моря"
+  },
+  "summary": {
+    "en": "Seventy years ago a young man left Navrongo in the far north to look for work in the gold mines and on the coast. Now his granddaughter, a pilot from Accra, flies him along the same road — over the savanna, the forests of Ashanti and the old castles of the Gold Coast — to a family celebration at the foot of the Volta hills.",
+    "uk": "Сімдесят років тому юнак вирушив із Навронго на далекій півночі шукати роботи на золотих копальнях і на узбережжі. Тепер його онука, пілотеса з Аккри, везе його тією самою дорогою — над саваною, лісами Ашанті й старими фортецями Золотого Берега — на родинне свято біля підніжжя пагорбів Вольти."
+  },
+  "story": {
+    "en": "When Ama Abugri was a girl, her grandfather told the same story every Christmas. In the 1950s, a young man from Navrongo with one pair of shoes and a tin suitcase, he rode the back of a timber lorry south for five days. He stopped at every town on the way: Tamale, where he sold groundnuts to pay for the next ride; the forest at Kumasi, which frightened him because he had never seen trees so tall; the gold mine at Obuasi, where he worked underground for three years; and finally the harbour at Takoradi, where he saw the sea for the first time and stood on the beach until the sun went down.\n\nGrandfather Abugri is ninety now, and he has gone back to live in Navrongo. Ama flies a little four-seater out of Accra, and this year the family is gathering in Ho, at her mother's home in the Volta hills, for his birthday. She has a better idea than a bus ride. \"You took five days on a lorry,\" she tells him. \"I will take you down the same road, and you will show me every stop from above.\"\n\nThe old man agrees on one condition: they must land wherever his story landed. So the flight follows his memory rather than the shortest line — the baskets of Bolgatanga, the elephants of Mole, the crater lake near Kumasi, the castles at Elmina and Cape Coast. At every stop he remembers something new, and Ama writes it down for the grandchildren.\n\nFly the eight legs from the savanna to the hills, listen to Grandfather's stories, and get him to Ho in time for the party.",
+    "uk": "Коли Ама Абугрі була дівчинкою, дідусь щоразу на Різдво розповідав ту саму історію. У 1950-х, юнаком із Навронго з однією парою черевиків і бляшаною валізкою, він п'ять днів їхав на південь у кузові лісовоза. Зупинявся в кожному місті дорогою: у Тамале продавав арахіс, щоб заплатити за наступну поїздку; у лісі під Кумасі лякався, бо ніколи не бачив таких високих дерев; на золотій копальні в Обуасі три роки працював під землею; і нарешті в гавані Такораді вперше побачив море й простояв на пляжі, аж поки не сіло сонце.\n\nДідові Абугрі тепер дев'яносто, і він повернувся жити до Навронго. Ама літає на маленькому чотиримісному літаку з Аккри, а цього року родина збирається в Хо, в маминому домі серед пагорбів Вольти, на його день народження. Вона має кращу ідею, ніж автобус. «Ти їхав п'ять днів на вантажівці, — каже вона йому. — А я провезу тебе тією самою дорогою, і ти покажеш мені кожну зупинку згори».\n\nСтарий погоджується з однією умовою: сідати треба там, де зупинялася його історія. Тож переліт іде за його пам'яттю, а не найкоротшою лінією: кошики Болгатанги, слони Моле, кратерне озеро біля Кумасі, фортеці Ельміни й Кейп-Коста. На кожній зупинці він згадує щось нове, а Ама записує це для онуків.\n\nПролетіть вісім етапів від савани до пагорбів, послухайте дідові історії й доставте його до Хо якраз до свята."
+  },
+  "legs": [
+    {
+      "from": "DGLN",
+      "to": "DGLE",
+      "via": [{ "name": { "en": "Bolgatanga", "uk": "Болгатанга" }, "lat": 10.785, "lon": -0.851 }],
+      "briefing": {
+        "en": "**Stop 1 — The basket town.** They take off from Navrongo, where the old man points out the mud-walled cathedral with its painted walls and, a little to the north, the ponds of Paga, where crocodiles are sacred and nobody harms them. \"My lorry left from right there,\" he says, pointing at the road south. The first town on it is Bolgatanga, famous for the colourful straw baskets woven in the villages around it. Beyond it the savanna stretches flat and dry to the White Volta and Tamale, the great market town of the north, where he sold his groundnuts.\n\n*Navigation:* depart Navrongo's unpaved runway and turn east-south-east to Bolgatanga, then follow the main road south across the savanna to Tamale. Cruise 2,500 ft. In the dry season the harmattan haze can cut visibility badly; keep the road in sight. Tamale is a large airport with a long runway — call the tower early.",
+        "uk": "**Зупинка 1 — Місто кошиків.** Вони злітають із Навронго, де старий показує глинобитний собор із розписаними стінами, а трохи північніше — ставки Паги, де крокодили священні й ніхто їх не кривдить. «Моя вантажівка рушила звідти», — каже він, показуючи на дорогу на південь. Перше місто на ній — Болгатанга, славетна барвистими солом'яними кошиками, які плетуть у навколишніх селах. За нею савана тягнеться плоска й суха до Білої Вольти й Тамале — великого ринкового міста півночі, де він продавав свій арахіс.\n\n*Навігація:* злітайте з ґрунтової смуги Навронго й беріть на схід-південний схід до Болгатанги, потім ідіть уздовж головної дороги на південь через савану до Тамале. Крейсерська висота 2500 футів. У сухий сезон серпанок гарматану може сильно погіршити видимість — не випускайте дорогу з поля зору. Тамале — великий аеропорт із довгою смугою, викликайте вежу заздалегідь."
+      }
+    },
+    {
+      "from": "DGLE",
+      "to": "DGLW",
+      "via": [
+        {
+          "name": { "en": "Larabanga Mosque", "uk": "Мечеть Ларабанги" },
+          "lat": 9.2166,
+          "lon": -1.8666
+        },
+        {
+          "name": { "en": "Mole National Park", "uk": "Національний парк Моле" },
+          "lat": 9.3684,
+          "lon": -2.0935,
+          "q": "Q1585600"
+        }
+      ],
+      "briefing": {
+        "en": "**Stop 2 — The elephants' road.** Grandfather never went to Wa on his journey, but his best friend from the lorry did, and he always wanted to see the elephants his friend talked about. So Ama makes a detour west. The first landmark is the white mosque of Larabanga, a small building of mud and timber spikes in the Sudanese style, said to be one of the oldest in West Africa. Next to it begins Mole National Park, Ghana's largest wildlife reserve, where elephants come down to the waterholes near the escarpment. Then on to Wa, the capital of the Upper West.\n\n*Navigation:* fly west from Tamale along the road to Damongo and Larabanga, then continue over the edge of Mole National Park — stay at 2,000 ft AGL or higher over the park so as not to disturb the animals. Turn north-west to Wa. Cruise 3,000 ft. Wa has a paved runway south of the town.",
+        "uk": "**Зупинка 2 — Слонова дорога.** У Ва дідусь під час своєї мандрівки не бував, але туди поїхав його найкращий друг із вантажівки, і старому завжди кортіло побачити слонів, про яких той розповідав. Тож Ама робить гак на захід. Перший орієнтир — біла мечеть Ларабанги, невелика будівля з глини та дерев'яних шипів у суданському стилі, яку вважають однією з найстаріших у Західній Африці. Поруч починається національний парк Моле — найбільший заповідник Гани, де слони спускаються до водопоїв біля уступу. Далі — Ва, столиця Верхнього Заходу.\n\n*Навігація:* летіть від Тамале на захід уздовж дороги на Дамонго й Ларабангу, далі над краєм парку Моле — тримайтеся щонайменше 2000 футів над землею, щоб не тривожити тварин. Поверніть на північний захід до Ва. Крейсерська висота 3000 футів. Ва має асфальтову смугу на південь від міста."
+      }
+    },
+    {
+      "from": "DGLW",
+      "to": "DGSN",
+      "via": [
+        {
+          "name": { "en": "Bui National Park", "uk": "Національний парк Буй" },
+          "lat": 8.2998,
+          "lon": -2.3628,
+          "q": "Q1002702"
+        }
+      ],
+      "briefing": {
+        "en": "**Stop 3 — The Black Volta.** The longest leg runs due south along the Black Volta. Grandfather remembers crossing the river on a ferry, the lorry swaying on the planks. Today the river is held back by the Bui Dam, a hydroelectric dam completed in 2013, and the national park around it is home to hippos. South of the river the land changes: the dry savanna gives way to greener country, then to the first patches of forest. The old man goes quiet and watches. Sunyani, the capital of the Bono region, is a tidy town among cocoa farms.\n\n*Navigation:* fly south from Wa, keeping the Black Volta on your right, to the Bui reservoir and the national park, then continue south to Sunyani. Cruise 3,500 ft. This is a long leg over thinly settled country — check fuel before departure. Sunyani's paved runway is fairly short; plan a stabilised approach.",
+        "uk": "**Зупинка 3 — Чорна Вольта.** Найдовший етап іде строго на південь уздовж Чорної Вольти. Дідусь пам'ятає, як переправлявся через ріку поромом, а вантажівка гойдалася на дошках. Сьогодні ріку стримує гребля Буй — гідроелектростанція, завершена 2013 року, а в національному парку навколо живуть бегемоти. На південь від ріки земля змінюється: суха савана поступається зеленішому краю, а потім і першим клаптям лісу. Старий замовкає й дивиться. Суньяні, столиця регіону Боно, — охайне місто серед какао-ферм.\n\n*Навігація:* летіть від Ва на південь, тримаючи Чорну Вольту праворуч, до водосховища Буй і національного парку, далі на південь до Суньяні. Крейсерська висота 3500 футів. Етап довгий і над малозаселеним краєм — перевірте пальне перед вильотом. Асфальтова смуга Суньяні доволі коротка, плануйте стабілізований захід."
+      }
+    },
+    {
+      "from": "DGSN",
+      "to": "XDG0001",
+      "via": [{ "airport": "DGSI", "action": "low-pass", "lat": 6.7146, "lon": -1.5908 }],
+      "briefing": {
+        "en": "**Stop 4 — The gold town.** \"The trees!\" Grandfather says it the moment they cross into the Ashanti forest, and he laughs at the boy who was afraid of them. Kumasi, the capital of the Asante kingdom and the home of the Golden Stool, has grown into a city of millions; Ama makes a low pass along its runway as a greeting and flies on south. The land here is famous for gold — the old name of the coast was the Gold Coast for a reason — and Obuasi has one of the richest gold mines in the world. Here Grandfather spent three years underground.\n\n*Navigation:* fly south-east from Sunyani to Kumasi; ask the tower for a low pass along the runway, then continue south over the forest to Obuasi. Cruise 2,500 ft, and at least 1,500 ft above the city of Kumasi. Obuasi's paved runway lies near the mine; watch for hills and mining works around the field.",
+        "uk": "**Зупинка 4 — Золоте місто.** «Дерева!» — вигукує дідусь, щойно вони перетинають межу лісів Ашанті, і сміється з хлопчика, який колись їх боявся. Кумасі, столиця королівства Асанте й дім Золотого Стільця, виросло в мільйонне місто; Ама на привітання проходить низько над його смугою й летить далі на південь. Ця земля славиться золотом — недарма узбережжя колись звалося Золотим Берегом, — а в Обуасі одна з найбагатших золотих копалень світу. Тут дідусь три роки працював під землею.\n\n*Навігація:* летіть від Суньяні на південний схід до Кумасі; попросіть у вежі проліт уздовж смуги, далі тримайте на південь над лісом до Обуасі. Крейсерська висота 2500 футів, над Кумасі — щонайменше 1500 футів над містом. Асфальтова смуга Обуасі — біля копальні; стежте за пагорбами й гірничими спорудами довкола аеродрому."
+      }
+    },
+    {
+      "from": "XDG0001",
+      "to": "DGSI",
+      "via": [
+        { "name": { "en": "Lake Bosumtwi", "uk": "Озеро Босумтві" }, "lat": 6.5055, "lon": -1.4089 }
+      ],
+      "briefing": {
+        "en": "**Stop 5 — The crater lake.** On Sundays the young miners walked to Lake Bosumtwi, and Grandfather wants to see it again from the air. It is a perfect round lake in a ring of forested hills, about eight kilometres across — a crater left by a meteorite impact around a million years ago. For the Asante the lake is sacred. From there it is a short hop back to Kumasi, where this time they land: the family has a cousin in the city, and the old man has been promised a proper plate of fufu.\n\n*Navigation:* fly north-east from Obuasi to Lake Bosumtwi; circle it inside the crater rim at 2,500 ft, keeping clear of the hills around it, which rise several hundred feet above the water. Then head north-west to Kumasi and contact the tower well before the city. Kumasi has a long paved runway with scheduled traffic.",
+        "uk": "**Зупинка 5 — Кратерне озеро.** По неділях молоді шахтарі ходили пішки до озера Босумтві, і дідусь хоче побачити його знову, тепер згори. Це ідеально кругле озеро в кільці лісистих пагорбів, близько восьми кілометрів завширшки, — кратер, який лишив по собі метеорит близько мільйона років тому. Для асанте озеро священне. Звідти — коротенький перескок назад до Кумасі, де цього разу вони сідають: у місті живе родич, і старому пообіцяли справжню тарілку фуфу.\n\n*Навігація:* летіть від Обуасі на північний схід до озера Босумтві; зробіть коло всередині кратерного вала на 2500 футах, тримаючись подалі від пагорбів, що здіймаються на кількасот футів над водою. Потім беріть на північний захід до Кумасі й викликайте вежу задовго до міста. Кумасі має довгу асфальтову смугу з регулярними рейсами."
+      }
+    },
+    {
+      "from": "DGSI",
+      "to": "DGTK",
+      "via": [
+        {
+          "name": { "en": "Kakum National Park", "uk": "Національний парк Какум" },
+          "lat": 5.3536,
+          "lon": -1.3833,
+          "q": "Q568693"
+        }
+      ],
+      "briefing": {
+        "en": "**Stop 6 — The first sight of the sea.** This is the leg the old man has waited for. South of Kumasi the forest rolls on to the coast; near the end it becomes Kakum National Park, where visitors walk on a canopy walkway hung between the treetops. Then, suddenly, a silver line on the horizon: the Gulf of Guinea. Takoradi's harbour, opened in 1928 as the first deep-water port of the Gold Coast, is where Grandfather loaded cocoa sacks and saw the ocean for the first time. Ama banks the plane so he can see the beach.\n\n*Navigation:* fly south over the forest to Kakum National Park, then south-west to the coast and Takoradi. Cruise 2,500 ft; low cloud often hangs over the forest in the morning, so wait for it to lift. Takoradi is an air force base with civil traffic — follow ATC instructions precisely.",
+        "uk": "**Зупинка 6 — Перший погляд на море.** На цей етап старий чекав найбільше. На південь від Кумасі ліс котиться до самого узбережжя; під кінець він стає національним парком Какум, де відвідувачі ходять підвісною стежкою між верхівками дерев. А потім раптом — срібна смуга на обрії: Гвінейська затока. Гавань Такораді, відкрита 1928 року як перший глибоководний порт Золотого Берега, — саме тут дідусь вантажив мішки з какао й уперше побачив океан. Ама закладає віраж, щоб він побачив пляж.\n\n*Навігація:* летіть на південь над лісом до парку Какум, далі на південний захід до узбережжя й Такораді. Крейсерська висота 2500 футів; уранці над лісом часто висить низька хмарність — зачекайте, поки підніметься. Такораді — база ВПС із цивільним рухом, точно виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "DGTK",
+      "to": "DGAA",
+      "via": [
+        {
+          "name": { "en": "Elmina Castle", "uk": "Фортеця Ельміна" },
+          "lat": 5.0827,
+          "lon": -1.3482,
+          "q": "Q55264655"
+        },
+        {
+          "name": { "en": "Cape Coast Castle", "uk": "Фортеця Кейп-Кост" },
+          "lat": 5.1036,
+          "lon": -1.2412,
+          "q": "Q1254826"
+        },
+        {
+          "name": { "en": "Fort Goede Hoop", "uk": "Форт Гуде-Хоп" },
+          "lat": 5.3874,
+          "lon": -0.4898,
+          "q": "Q1963564"
+        }
+      ],
+      "briefing": {
+        "en": "**Stop 7 — The castles.** Now Ama takes the lead: the coast east of Takoradi is lined with forts built by European traders. Elmina Castle, founded by the Portuguese in 1482, is the oldest European building south of the Sahara; a few minutes later comes Cape Coast Castle, white above the surf. Both are World Heritage Sites and places of memory for the Atlantic slave trade. Grandfather asks Ama to fly slowly here. Further east, the small Dutch Fort Goede Hoop stands at Senya Beraku, and then Accra spreads along the shore.\n\n*Navigation:* fly east along the coast at 1,500 ft over the sea, just offshore: Elmina, Cape Coast, then across the bays to Senya Beraku. Climb to 2,000 ft before Accra and contact approach early — Kotoka International has heavy airline traffic, and you will be given a VFR route to the field.",
+        "uk": "**Зупинка 7 — Фортеці.** Тепер провідниця — Ама: узбережжя на схід від Такораді всіяне фортами, які будували європейські купці. Фортеця Ельміна, заснована португальцями 1482 року, — найстаріша європейська будівля на південь від Сахари; за кілька хвилин з'являється фортеця Кейп-Кост, біла над прибоєм. Обидві внесено до Світової спадщини, обидві — місця пам'яті про атлантичну работоргівлю. Дідусь просить Аму летіти тут повільно. Далі на схід у Сенья-Бераку стоїть невеликий голландський форт Гуде-Хоп, а потім уздовж берега розкидається Аккра.\n\n*Навігація:* летіть на схід уздовж берега на 1500 футах над морем, трохи від суходолу: Ельміна, Кейп-Кост, далі через затоки до Сенья-Бераку. Перед Аккрою наберіть 2000 футів і заздалегідь викличте підхід — у міжнародному аеропорту Котока щільний рух авіалайнерів, і вам дадуть ПВП-маршрут до аеродрому."
+      }
+    },
+    {
+      "from": "DGAA",
+      "to": "DGAH",
+      "via": [
+        {
+          "name": { "en": "Boti Falls", "uk": "Водоспад Боті" },
+          "lat": 6.1647,
+          "lon": -0.2014,
+          "q": "Q16845075"
+        },
+        { "name": { "en": "Akosombo Dam", "uk": "Гребля Акосомбо" }, "lat": 6.2997, "lon": 0.0592 }
+      ],
+      "briefing": {
+        "en": "**Stop 8 — The hills of the Volta.** The last leg goes north-east into the green hills of the Eastern and Volta regions. Boti Falls, a twin waterfall in the forest, comes first. Then the Akosombo Dam, completed in 1965, holding back Lake Volta, one of the largest artificial lakes in the world by surface area — a sheet of water that stretches north farther than the eye can see. Grandfather has never seen so much water away from the sea. Beyond the gorge lies Ho, the capital of the Volta Region, and on the runway's apron half the family is already waving.\n\n*Navigation:* fly north from Accra over the Akuapem hills to Boti Falls, then east to the Akosombo Dam on the Volta gorge. Cruise 3,000 ft; the hills either side of the gorge rise to about 2,000 ft. Cross the river below the dam and continue east-north-east to Ho. Ho's paved runway lies just south of the town; hills rise to the north and west.",
+        "uk": "**Зупинка 8 — Пагорби Вольти.** Останній етап веде на північний схід, у зелені пагорби Східного регіону й Вольти. Спершу — Боті, подвійний водоспад у лісі. Потім гребля Акосомбо, завершена 1965 року: вона тримає озеро Вольта, одне з найбільших штучних озер світу за площею, — водне плесо, що тягнеться на північ далі, ніж сягає око. Дідусь ніколи не бачив стільки води далеко від моря. За ущелиною — Хо, столиця регіону Вольта, а на пероні вже махає руками пів родини.\n\n*Навігація:* летіть від Аккри на північ над пагорбами Акуапем до водоспаду Боті, потім на схід до греблі Акосомбо в ущелині Вольти. Крейсерська висота 3000 футів; пагорби обабіч ущелини сягають близько 2000 футів. Перетніть ріку нижче греблі й тримайте на схід-північний схід до Хо. Асфальтова смуга Хо — одразу на південь від міста; на північ і захід здіймаються пагорби."
+      }
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,234 @@
+{
+  "id": "world-vfr-pe",
+  "countries": ["PE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Peru: Wings over the Desert Coast",
+    "uk": "Перу: Крила над пустельним узбережжям"
+  },
+  "summary": {
+    "en": "In 1931 the Shippee-Johnson expedition flew the length of Peru with a camera and found a forgotten wall in the desert. A young archaeologist and a bush pilot take the museum prints of those glass-plate photographs and fly the coast again, plate by plate, from the mangroves of Tumbes to the vineyards of Tacna.",
+    "uk": "1931 року експедиція Шиппі — Джонсона пролетіла вздовж усього Перу з фотокамерою і знайшла в пустелі забутий мур. Молода археологиня та пілот місцевих авіаліній беруть музейні відбитки тих аерознімків і знову летять узбережжям, знімок за знімком, — від мангрових заростей Тумбеса до виноградників Такни."
+  },
+  "story": {
+    "en": "In 1931 a Harvard-trained geologist and pilot, Robert Shippee, and the aerial photographer George R. Johnson spent eight months flying over Peru. Their expedition logged more than four hundred hours in the air and made the first systematic aerial survey of archaeological sites in South America. In the Santa valley they spotted a line nobody had mapped: a stone wall running some sixty kilometres inland from the sea, guarded by forts. The press called it the Great Wall of Peru.\n\nNinety-five years later Inés Salazar, an archaeology student from Arequipa, receives a folder of prints made from the expedition's negatives. Her thesis question is simple: what has changed? Rivers move, towns grow, sand covers and uncovers. The only way to answer is to stand where the camera stood — in the air.\n\nShe finds her pilot at a flying school in Trujillo. Diego Huamán flies charters over the Nazca lines in the busy season and is happy to trade tourists for a project with a purpose. His four-seat high-wing has a window that opens in flight, which is all Inés needs.\n\nThe plan is a coastal survey from north to south: the oil coast and Punta Pariñas, the adobe pyramids of Túcume and Sipán, the mud city of Chan Chan, the Santa valley, Caral and Pachacamac, the drawings of Paracas and Nazca, and finally the White City of Arequipa and the southern oases. Each leg matches one plate in the folder, and each plate has a short caption written in 1931.\n\nThe Peruvian coast is a desert squeezed between the Pacific and the Andes, crossed by green river valleys. Follow it, keep the mountains on your left, and help Inés put a date of 2026 beside every photograph from 1931.",
+    "uk": "1931 року геолог і пілот, випускник Гарварду Роберт Шиппі та аерофотограф Джордж Р. Джонсон вісім місяців літали над Перу. Їхня експедиція провела в повітрі понад чотириста годин і вперше в Південній Америці системно сфотографувала з повітря археологічні пам'ятки. У долині Санта вони помітили лінію, якої не було на жодній карті: кам'яний мур, що тягнеться від моря вглиб суходолу кілометрів на шістдесят, а обабіч його стоять фортеці. Газети назвали його Великим Перуанським муром.\n\nЧерез дев'яносто п'ять років Інес Саласар, студентка-археологиня з Арекіпи, отримує теку відбитків з негативів експедиції. Питання її дипломної роботи просте: що змінилося? Ріки міняють русла, міста ростуть, пісок засипає й відкриває. Відповісти можна лише одним способом — стати там, де стояла камера. Тобто в небі.\n\nПілота вона знаходить в аероклубі Трухільйо. Дієго Уаман у сезон возить туристів над лініями Наски й охоче міняє їх на справу з сенсом. У його чотиримісного високоплана вікно відчиняється в польоті — а більше Інес нічого й не треба.\n\nПлан — зйомка узбережжям з півночі на південь: нафтовий берег і мис Паріньяс, саманні піраміди Тукуме й Сіпана, глиняне місто Чан-Чан, долина Санта, Караль і Пачакамак, малюнки Паракаса й Наски, а наприкінці — Біле місто Арекіпа й південні оази. Кожен етап — це один знімок із теки, і під кожним — короткий підпис, зроблений 1931 року.\n\nПеруанське узбережжя — пустеля, затиснута між Тихим океаном і Андами, яку перетинають зелені долини річок. Тримайтеся берега, лишайте гори ліворуч і допоможіть Інес поставити дату «2026» поруч із кожною фотографією 1931-го."
+  },
+  "legs": [
+    {
+      "from": "SPME",
+      "to": "SPYL",
+      "via": [
+        { "name": { "en": "Cabo Blanco", "uk": "Кабо-Бланко" }, "lat": -4.25, "lon": -81.233 }
+      ],
+      "briefing": {
+        "en": "**Plate 1 — Where the desert begins.** The first print in the folder shows a river mouth lost in mangroves and a pale line of beach running south. Inés holds it against the window as Diego climbs out of Tumbes: the mangroves are still there, a green maze between Peru and the sea. A few miles south the green ends almost at once and the desert takes over — the coast that will stay beside them for the next thousand miles.\n\nThey pass Cabo Blanco, a small fishing cove famous among sport anglers for giant marlin, and fly on towards the derricks of Talara.\n\n*Navigation:* depart Tumbes and follow the coast south-west past Zorritos and Máncora; the beaches and the coastal highway are unmistakable. Cabo Blanco is a rocky point with a fishing village at its foot. Cruise 1,500–2,500 ft along the shore. Talara lies on a flat terrace above the sea, surrounded by oil fields; expect a long paved runway and a sea breeze from the south-west in the afternoon.",
+        "uk": "**Знімок 1 — Там, де починається пустеля.** На першому відбитку з теки — гирло річки, що губиться в мангрових заростях, і бліда смуга пляжу, яка тягнеться на південь. Інес прикладає його до скла, поки Дієго набирає висоту над Тумбесом: мангри нікуди не ділися — зелений лабіринт між Перу та морем. Кількома милями південніше зелень уривається майже враз, і починається пустеля — берег, що супроводжуватиме їх наступну тисячу миль.\n\nВони минають Кабо-Бланко — невелику рибальську бухту, відому серед спортивних рибалок велетенськими марлінами, — і летять далі, до нафтових вишок Таларі.\n\n*Навігація:* після зльоту з Тумбеса йдіть узбережжям на південний захід повз Соррітос і Манкору; пляжі й прибережне шосе не сплутаєш ні з чим. Кабо-Бланко — скелястий мис із рибальським селищем біля підніжжя. Крейсерська висота 1500–2500 футів над берегом. Талара лежить на пласкій терасі над морем серед нафтових полів; смуга довга, бетонна, після полудня чекайте морського бризу з південного заходу."
+      }
+    },
+    {
+      "from": "SPYL",
+      "to": "SPUR",
+      "via": [
+        { "name": { "en": "Punta Pariñas", "uk": "Мис Паріньяс" }, "lat": -4.6828, "lon": -81.3283 }
+      ],
+      "briefing": {
+        "en": "**Plate 2 — The edge of a continent.** Johnson's caption reads only: *Westernmost land, looking east.* Diego knows the place at once. Punta Pariñas, just south of Talara, is the westernmost point of mainland South America. Inés wants the same angle, so Diego takes the plane out over the water and turns back towards the low cliffs while she leans into the open window.\n\nThen inland across the Sechura desert to Piura, a city founded by the Spanish in 1532 as San Miguel and one of the oldest colonial towns in Peru. The old photograph shows a few square blocks beside the river; today the city fills the whole frame.\n\n*Navigation:* from Talara fly south-west for a few miles to the point, then turn south-east across the flat desert, crossing the Chira valley with its irrigated fields. Cruise 2,000 ft over the desert, at least 1,500 ft AGL over towns. Piura's airport lies on the eastern side of the city by the Piura river; paved runway, hot afternoons — keep an eye on density altitude even at sea level.",
+        "uk": "**Знімок 2 — Край континенту.** Підпис Джонсона короткий: *Найзахідніша земля, погляд на схід.* Дієго впізнає місце одразу. Мис Паріньяс, трохи південніше від Таларі, — найзахідніша точка материкової Південної Америки. Інес хоче той самий ракурс, тож Дієго виводить літак над воду й розвертає назад до низьких скель, поки вона висувається у відчинене вікно.\n\nДалі — углиб суходолу, через пустелю Сечура до Піури: це місто іспанці заснували 1532 року під назвою Сан-Мігель, і воно належить до найстаріших колоніальних міст Перу. На старому знімку — кілька кварталів біля річки; сьогодні місто заповнює весь кадр.\n\n*Навігація:* від Таларі кілька миль на південний захід до мису, потім розворот на південний схід над пласкою пустелею з перетином зрошуваної долини Чіри. Над пустелею 2000 футів, над містами не нижче 1500 футів над землею. Аеропорт Піури — на східному боці міста біля річки Піура; бетонна смуга, спекотні пообіддя — стежте за щільністю повітря навіть на рівні моря."
+      }
+    },
+    {
+      "from": "SPUR",
+      "to": "SPHI",
+      "via": [
+        {
+          "name": { "en": "Pyramids of Túcume", "uk": "Піраміди Тукуме" },
+          "lat": -6.5133,
+          "lon": -79.8467
+        },
+        {
+          "name": { "en": "St. Mary's Cathedral, Chiclayo", "uk": "Собор Святої Марії, Чиклайо" },
+          "lat": -6.7717,
+          "lon": -79.8376,
+          "q": "Q5657325"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 3 — The valley of the pyramids.** Plate three is the first that makes Inés catch her breath: a cluster of eroded hills that are not hills at all. Túcume is a group of more than twenty adobe pyramids at the foot of a lone rocky hill, built by the cultures of the Lambayeque valley long before the Inca. From the ground they look like melted sand; from the air the ramps, courtyards and walls stand out in the low morning light.\n\nThe long crossing of the Sechura desert before it is empty and bright. Diego reminds Inés that the coastal fog, the *garúa*, can hide the horizon in winter — today it is clear.\n\n*Navigation:* from Piura head south-south-east across the Sechura desert, following the Pan-American Highway, then pick up the green Lambayeque valley. Túcume's pyramids surround a steep hill north of the town. Cruise 2,500 ft; circle the site at 1,500 ft AGL. Pass the cathedral of Chiclayo on the main square and join for the airport on the east side of the city; paved runway, airline traffic.",
+        "uk": "**Знімок 3 — Долина пірамід.** На третьому відбитку Інес уперше затамовує подих: купа розмитих пагорбів, які зовсім не пагорби. Тукуме — це понад двадцять саманних пірамід біля підніжжя самотньої скелястої гори, зведених культурами долини Ламбаєке задовго до інків. Із землі вони схожі на розталий пісок; з повітря в низькому ранковому світлі проступають пандуси, двори й мури.\n\nДовгий переліт через пустелю Сечура перед тим порожній і сліпучий. Дієго нагадує, що взимку прибережна мряка — *гаруа* — може сховати горизонт; сьогодні ясно.\n\n*Навігація:* від Піури курс на південь-південний схід над пустелею Сечура вздовж Панамериканського шосе, далі виходьте на зелену долину Ламбаєке. Піраміди Тукуме оточують стрімку гору на північ від містечка. Крейсерська висота 2500 футів, коло над пам'яткою — на 1500 футах над землею. Пройдіть над собором на головній площі Чиклайо й заходьте на аеропорт на сході міста; бетонна смуга, рейсові літаки."
+      }
+    },
+    {
+      "from": "SPHI",
+      "to": "SPRU",
+      "via": [
+        {
+          "name": { "en": "Huaca Rajada (Sipán)", "uk": "Уака-Рахада (Сіпан)" },
+          "lat": -6.8044,
+          "lon": -79.6011
+        },
+        { "airport": "SPYO", "action": "low-pass", "lat": -7.4069, "lon": -79.5689 },
+        { "name": { "en": "Chan Chan", "uk": "Чан-Чан" }, "lat": -8.1058, "lon": -79.0747 }
+      ],
+      "briefing": {
+        "en": "**Plate 4 — The lords and the mud city.** There is no plate for Sipán: in 1931 nobody knew what lay inside the two worn mounds of Huaca Rajada. The royal Moche tomb found there in 1987, untouched by looters and full of gold and turquoise, became one of the great finds of American archaeology. Inés adds a new page to the folder.\n\nThe next plate is famous. Johnson photographed Chan Chan, the capital of the Chimú kingdom and the largest adobe city of the pre-Columbian Americas, a grid of walled compounds near the sea. It has been a UNESCO World Heritage site since 1986, and wind and rare rains still wear it down; Inés counts the walls that have lost their edges.\n\n*Navigation:* from Chiclayo fly east to Sipán in the cane fields, then south along the coast; fly a low pass over Pacasmayo's runway by the sea. Continue south-east along the shore to Chan Chan, the grey grid just west of Trujillo. Cruise 2,000 ft, 1,500 ft AGL over the site. Trujillo's airport is beside Huanchaco, close to the ruins — join early.",
+        "uk": "**Знімок 4 — Владарі й глиняне місто.** Знімка Сіпана в теці немає: 1931 року ніхто не знав, що ховають два стерті пагорби Уака-Рахади. Царська гробниця мочіка, яку знайшли там 1987 року — незайману грабіжниками, повну золота й бірюзи, — стала однією з найбільших знахідок американської археології. Інес додає до теки нову сторінку.\n\nНаступний знімок — знаменитий. Джонсон сфотографував Чан-Чан — столицю царства Чіму і найбільше саманне місто доколумбової Америки, сітку обнесених мурами кварталів біля моря. Від 1986 року воно у списку Світової спадщини ЮНЕСКО, а вітер і рідкісні дощі досі його точать; Інес рахує мури, що втратили гострі краї.\n\n*Навігація:* від Чиклайо на схід до Сіпана серед полів цукрової тростини, далі на південь уздовж узбережжя; низький проліт над смугою Пакасмайо біля моря. Потім берегом на південний схід до Чан-Чана — сірої сітки на захід від Трухільйо. Крейсерська висота 2000 футів, над пам'яткою 1500 футів над землею. Аеропорт Трухільйо — біля Уанчако, поруч із руїнами, тож заходьте на посадку завчасно."
+      }
+    },
+    {
+      "from": "SPRU",
+      "to": "SPEO",
+      "via": [
+        {
+          "name": { "en": "Trujillo Cathedral", "uk": "Собор Трухільйо" },
+          "lat": -8.1107,
+          "lon": -79.0282,
+          "q": "Q2942844"
+        },
+        {
+          "name": { "en": "Huaca de la Luna", "uk": "Уака-де-ла-Луна" },
+          "lat": -8.1339,
+          "lon": -78.9925
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 5 — The wall nobody had seen.** This is the leg Inés has waited for. Somewhere inland of the Santa river, Shippee and Johnson saw the long stone line they called the Great Wall of Peru, running some sixty kilometres from the coast with forts along it. Their pictures of it were published in 1932, and archaeologists still argue about who built it and why.\n\nFirst Diego shows her his home town: the yellow cathedral on Trujillo's main square, then the Moche temple of Huaca de la Luna below the bare Cerro Blanco, its painted walls hidden under shelters. Then south over the dunes to the Santa valley, where Inés searches the brown hills inland and finally sees a thin line climbing them.\n\n*Navigation:* overfly the old centre of Trujillo at 1,500 ft AGL or above, then the Huaca de la Luna south-east of the city at the foot of the hill. Follow the coast south over Virú and Chao, crossing the wide Santa river just north of Chimbote. Cruise 2,000 ft. Chimbote's runway lies south-east of the city near the sea.",
+        "uk": "**Знімок 5 — Мур, якого ніхто не бачив.** На цей етап Інес чекала найбільше. Десь углибині від річки Санта Шиппі й Джонсон побачили довгу кам'яну лінію, яку назвали Великим Перуанським муром: вона тягнеться від узбережжя кілометрів на шістдесят, а вздовж неї стоять фортеці. Їхні фотографії опублікували 1932 року, а археологи досі сперечаються, хто й навіщо його збудував.\n\nСпершу Дієго показує їй рідне місто: жовтий собор на головній площі Трухільйо, потім храм мочіка Уака-де-ла-Луна під голою горою Серро-Бланко, з розписаними стінами під навісами. Далі на південь над дюнами до долини Санта, де Інес обшукує поглядом бурі пагорби — і нарешті бачить тонку лінію, що здирається на них.\n\n*Навігація:* пройдіть над старим центром Трухільйо не нижче 1500 футів над землею, потім над Уака-де-ла-Луна на південному сході від міста біля підніжжя гори. Далі берегом на південь над Віру й Чао, широку річку Санта перетинаєте трохи північніше Чимботе. Крейсерська висота 2000 футів. Смуга Чимботе — на південному сході від міста, неподалік моря."
+      }
+    },
+    {
+      "from": "SPEO",
+      "to": "SPPG",
+      "via": [
+        { "name": { "en": "Cerro Sechín", "uk": "Серро-Сечин" }, "lat": -9.4675, "lon": -78.2622 },
+        {
+          "name": { "en": "Paramonga Fortress", "uk": "Фортеця Парамонга" },
+          "lat": -10.6686,
+          "lon": -77.8378
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 6 — Stone warriors and a red fortress.** Two plates for one leg. The first shows a low granite platform in the Casma valley: Cerro Sechín, whose walls carry hundreds of carved stone slabs of warriors and their defeated enemies, among the oldest monumental carvings in the Andes. From the air it is a small rectangle against a rocky hill, and Inés needs three passes to frame it.\n\nThe second plate closes the leg: the terraced adobe fortress of Paramonga, its stepped walls still red in places, standing on a hill above the sugar fields at the mouth of the Fortaleza river. In the old photograph the fields come right to its foot; they still do.\n\n*Navigation:* fly south along the coast past Casma, then turn a few miles inland to Cerro Sechín on the eastern edge of the Casma valley. Return to the coast and continue south over the deserts and small valleys of Huarmey. Cruise 2,000–2,500 ft. The fortress stands on a hill just west of the Paramonga runway; the strip is short — fly a careful pattern and keep clear of the sugar mill chimneys.",
+        "uk": "**Знімок 6 — Кам'яні воїни й червона фортеця.** На один етап — два знімки. На першому — низька гранітна платформа в долині Касма: Серро-Сечин, на стінах якої сотні різьблених кам'яних плит із воїнами та переможеними ворогами — одні з найдавніших монументальних рельєфів в Андах. З повітря це невеликий прямокутник під скелястим пагорбом, і Інес потрібні три заходи, щоб узяти його в кадр.\n\nДругий знімок завершує етап: терасована саманна фортеця Парамонга, її ступінчасті мури подекуди досі червоні, стоїть на пагорбі над полями цукрової тростини в гирлі річки Фортальєса. На старому фото поля підступають до самого її підніжжя — і досі підступають.\n\n*Навігація:* на південь уздовж узбережжя повз Касму, потім кілька миль углиб суходолу до Серро-Сечина на східному краю долини Касма. Поверніться до берега й ідіть далі на південь над пустелями й невеликими долинами Уармея. Крейсерська висота 2000–2500 футів. Фортеця стоїть на пагорбі просто на захід від смуги Парамонги; смуга коротка — акуратне коло й обережно з димарями цукрового заводу."
+      }
+    },
+    {
+      "from": "SPPG",
+      "to": "SPLP",
+      "via": [
+        {
+          "name": { "en": "Sacred City of Caral", "uk": "Священне місто Караль" },
+          "lat": -10.8925,
+          "lon": -77.5203
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 7 — The oldest city.** No plate again, and this time Inés is glad. In 1931 the mounds of Caral in the Supe valley looked like natural hills. Excavations from the 1990s showed them to be the pyramids of one of the oldest cities in the Americas, about five thousand years old — as old as the pyramids of Egypt. Caral is now a UNESCO World Heritage site, and from the air its sunken circular plazas are clearly visible on the dry terrace above the green valley floor.\n\nThen the long run down the coast to Lima, the capital, where the international airport is named after Jorge Chávez, the Peruvian aviator who in 1910 made the first flight across the Alps and died of his injuries after the landing.\n\n*Navigation:* from Paramonga fly south-east up the Supe valley to Caral on its northern edge, then back to the coast past Huacho. Cruise 2,500 ft. Lima's airspace is busy: contact approach early, follow the shoreline as cleared and stay well clear of Jorge Chávez. Las Palmas is an air force base in the south of the city.",
+        "uk": "**Знімок 7 — Найдавніше місто.** Знову без знімка, і цього разу Інес радіє. 1931 року насипи Караля в долині Супе здавалися природними пагорбами. Розкопки з 1990-х показали, що це піраміди одного з найдавніших міст Америки — йому близько п'яти тисяч років, стільки ж, скільки пірамідам Єгипту. Нині Караль у списку Світової спадщини ЮНЕСКО, і з повітря добре видно його заглиблені круглі площі на сухій терасі над зеленим дном долини.\n\nДалі — довгий переліт берегом до Ліми, столиці, де міжнародний аеропорт носить ім'я Хорхе Чавеса: цей перуанський авіатор 1910 року першим перелетів через Альпи й помер від травм після посадки.\n\n*Навігація:* від Парамонги на південний схід угору долиною Супе до Караля на її північному краю, потім назад до узбережжя повз Уачо. Крейсерська висота 2500 футів. Повітряний простір Ліми завантажений: зв'яжіться з підходом заздалегідь, ідіть уздовж берега за вказівками й тримайтеся далеко від аеропорту Хорхе Чавеса. Лас-Пальмас — авіабаза на півдні міста."
+      }
+    },
+    {
+      "from": "SPLP",
+      "to": "SPSO",
+      "via": [
+        { "name": { "en": "Pachacamac", "uk": "Пачакамак" }, "lat": -12.2564, "lon": -76.9003 }
+      ],
+      "briefing": {
+        "en": "**Plate 8 — The oracle by the sea.** Johnson's caption: *Pachacamac, temple of the Sun, from the south-west.* For more than a thousand years pilgrims came along the coast to the oracle of Pachacamac, and the Inca later built their Temple of the Sun on the highest terrace above the ocean. The plate shows bare sand all around; now the suburbs of Lima reach almost to the outer walls, and Inés photographs the line where the city stops.\n\nSouth of Lima the coast becomes quiet again: beaches, small fishing towns and the green valleys of Cañete and Chincha, famous for cotton, grapes and Afro-Peruvian music.\n\n*Navigation:* leave Las Palmas to the south as cleared by Lima approach and pass Pachacamac, the terraced ruin on the hills by the Lurín river mouth, at 1,500 ft AGL or above. Follow the shoreline south-east past Cañete and Chincha. Cruise 2,000 ft. Pisco is a long military and civil runway near the sea; afternoon winds from the south (the *paracas*) can raise sand and lower visibility.",
+        "uk": "**Знімок 8 — Оракул біля моря.** Підпис Джонсона: *Пачакамак, храм Сонця, з південного заходу.* Понад тисячу років прочани йшли узбережжям до оракула Пачакамака, а згодом інки звели свій Храм Сонця на найвищій терасі над океаном. На знімку довкола тільки голий пісок; тепер передмістя Ліми підступають майже до зовнішніх мурів, і Інес фотографує лінію, де закінчується місто.\n\nНа південь від Ліми берег знову стихає: пляжі, рибальські містечка й зелені долини Каньєте та Чинчі, відомі бавовною, виноградом і афроперуанською музикою.\n\n*Навігація:* виходьте з Лас-Пальмаса на південь за вказівками підходу Ліми й пройдіть над Пачакамаком — терасованими руїнами на пагорбах біля гирла річки Лурін — не нижче 1500 футів над землею. Далі берегом на південний схід повз Каньєте й Чинчу. Крейсерська висота 2000 футів. Піско — довга військово-цивільна смуга біля моря; пообідні південні вітри (*паракас*) здіймають пісок і погіршують видимість."
+      }
+    },
+    {
+      "from": "SPSO",
+      "to": "SPZA",
+      "via": [
+        {
+          "name": { "en": "Paracas Candelabra", "uk": "Канделябр Паракаса" },
+          "lat": -13.7928,
+          "lon": -76.3069
+        },
+        {
+          "name": { "en": "Huacachina Oasis", "uk": "Оаза Уакачина" },
+          "lat": -14.0875,
+          "lon": -75.7633
+        },
+        { "name": { "en": "Nazca Lines", "uk": "Лінії Наски" }, "lat": -14.692, "lon": -75.149 }
+      ],
+      "briefing": {
+        "en": "**Plate 9 — Drawings for the sky.** Diego's home ground. The leg opens with the Candelabra of Paracas, a huge figure cut into the sandy slope of the peninsula and seen best from the sea or the air. Then the small lagoon of Huacachina, palm trees ringed by dunes near Ica.\n\nThe expedition did not photograph the Nazca lines as figures; their study came later. The American historian Paul Kosok described them in the early 1940s, and the German mathematician Maria Reiche spent most of her life measuring and protecting them — the Nazca airport bears her name. Diego flies the figure-eights he has flown a thousand times, wing down over the hummingbird and the monkey, and for once he takes the photographs.\n\n*Navigation:* from Pisco fly south-west to the Candelabra on the northern shore of the Paracas peninsula, then south-east past Ica to Huacachina. Continue south-east over the desert to the Nazca pampa. Cruise 2,500 ft; over the lines keep a sharp lookout and announce your position — many sightseeing aircraft circle there. Nazca's short runway is just south-west of town at about 1,900 ft elevation.",
+        "uk": "**Знімок 9 — Малюнки для неба.** Рідні місця Дієго. Етап починається з Канделябра Паракаса — велетенської фігури, вирізаної на піщаному схилі півострова, яку найкраще видно з моря чи з повітря. Потім невелика лагуна Уакачина — пальми в кільці дюн біля Іки.\n\nЛінії Наски експедиція не сфотографувала як фігури: їх почали вивчати пізніше. Американський історик Пол Косок описав їх на початку 1940-х, а німецька математикиня Марія Райхе присвятила більшу частину життя їх вимірюванню та захисту — аеропорт Наски носить її ім'я. Дієго виписує вісімки, які пролітав уже тисячу разів, крилом донизу над колібрі й мавпою, — і цього разу фотографує сам.\n\n*Навігація:* від Піско на південний захід до Канделябра на північному березі півострова Паракас, потім на південний схід повз Іку до Уакачини. Далі над пустелею на південний схід до пампи Наски. Крейсерська висота 2500 футів; над лініями пильно стежте за повітрям і повідомляйте своє місце — там кружляє багато екскурсійних літаків. Коротка смуга Наски — на південному заході від міста, висота близько 1900 футів."
+      }
+    },
+    {
+      "from": "SPZA",
+      "to": "SPYU",
+      "via": [{ "airport": "SPJN", "action": "low-pass", "lat": -15.35, "lon": -75.15 }],
+      "briefing": {
+        "en": "**Plate 10 — Wind and sea lions.** Back to the folder. Plate ten is a strange one: a bare coastal plateau, the sea white with surf, and a caption that reads *Strong wind, photograph taken with difficulty.* The place is the Marcona coast, where the desert ends in high cliffs and the wind blows almost every afternoon. Today there is an iron-ore port and a mining town; the cliffs of Punta San Juan nearby are a protected colony of sea lions and Humboldt penguins.\n\nDiego flies a low pass along the San Juan de Marcona runway, then follows the cliffs south-east to the small field of Yauca in its narrow green valley.\n\n*Navigation:* from Nazca head south-west down the Grande river valley to the coast, then fly a low pass over San Juan de Marcona. Follow the cliffs south-east. Cruise 2,000 ft; expect strong, gusty winds from the south and turbulence near the cliffs. Yauca's runway lies in the valley close to the sea; check the wind before you commit to a direction.",
+        "uk": "**Знімок 10 — Вітер і морські леви.** Знову до теки. Десятий знімок дивний: голе прибережне плато, море біле від прибою і підпис: *Сильний вітер, знімали з труднощами.* Це узбережжя Маркони, де пустеля обривається високими скелями, а вітер дме майже щодня після полудня. Тепер тут порт для залізної руди й шахтарське містечко; сусідні скелі Пунта-Сан-Хуан — заповідна колонія морських левів і пінгвінів Гумбольдта.\n\nДієго робить низький проліт над смугою Сан-Хуан-де-Маркони, а тоді йде вздовж скель на південний схід до невеликого аеродрому Яука у вузькій зеленій долині.\n\n*Навігація:* від Наски на південний захід долиною річки Гранде до узбережжя, потім низький проліт над Сан-Хуан-де-Марконою. Далі вздовж скель на південний схід. Крейсерська висота 2000 футів; чекайте сильного поривчастого вітру з півдня й турбулентності біля скель. Смуга Яуки лежить у долині поблизу моря; перевірте вітер, перш ніж обрати напрямок посадки."
+      }
+    },
+    {
+      "from": "SPYU",
+      "to": "SPAM",
+      "via": [{ "airport": "XSP000R", "action": "low-pass", "lat": -15.8073, "lon": -74.287 }],
+      "briefing": {
+        "en": "**Plate 11 — The fish road.** Johnson's eleventh plate shows a thin track along the shore and a single truck. Inés knows the story behind it: in Inca times runners carried fresh fish from this coast up to Cusco, and the stone remains of the Inca port of Puerto Inca still stand on a cove near Chala. Now the Pan-American Highway runs where the track was, squeezed between cliffs and surf, and the truck has become a convoy.\n\nIt is the longest coastal leg so far, and the loneliest. Diego flies a low pass over the dirt strip at Chala, then the coast runs on, brown and empty, to the green delta of the Camaná river and its rice fields.\n\n*Navigation:* follow the shoreline south-east the whole way; the highway on the cliff edge is your line. Low pass over the Chala strip on the coast. Cruise 2,000–3,000 ft and stay over the shore — the hills inland rise steeply. Camaná's short runway lies in the river delta near the town; fields and power lines around it.",
+        "uk": "**Знімок 11 — Рибна дорога.** На одинадцятому знімку Джонсона — тонка колія вздовж берега й одна вантажівка. Інес знає історію цього шляху: за часів інків гінці несли свіжу рибу з цього узбережжя аж до Куско, а кам'яні рештки інкського порту Пуерто-Інка досі стоять у бухті неподалік Чали. Тепер там, де була колія, пролягає Панамериканське шосе, затиснуте між скелями й прибоєм, а вантажівка перетворилася на колону.\n\nЦе найдовший прибережний етап — і найсамотніший. Дієго проходить низько над ґрунтовою смугою в Чалі, а далі берег тягнеться, бурий і порожній, до зеленої дельти річки Камана з її рисовими полями.\n\n*Навігація:* увесь час уздовж берега на південний схід; шосе на краю скель — ваша лінія. Низький проліт над смугою Чали на узбережжі. Крейсерська висота 2000–3000 футів, тримайтеся над берегом — пагорби вглибині круто здіймаються. Коротка смуга Камани — в дельті річки біля міста; навколо поля й лінії електропередач."
+      }
+    },
+    {
+      "from": "SPAM",
+      "to": "SPQU",
+      "via": [
+        {
+          "name": { "en": "Basilica Cathedral of Arequipa", "uk": "Кафедральний собор Арекіпи" },
+          "lat": -16.3981,
+          "lon": -71.5364,
+          "q": "Q2942282"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 12 — The White City.** Inés is going home. Plate twelve is the only one taken in the mountains on this survey: Arequipa at the foot of the volcano El Misti, the city built of white volcanic stone, *sillar*, with the snowy cones of Chachani and Pichu Pichu beside it. Shippee and Johnson flew on from here into the Colca canyon, one of the deepest in the world; that is a story for another flight.\n\nFor a light aircraft this leg is a climb: from the sea to an airport at about 8,400 ft. Diego leans the mixture and takes his time, and the desert floor rises under them until the green fields of the Chili valley appear and the cathedral fills the square.\n\n*Navigation:* from Camaná climb steadily east-north-east over the desert plateau, crossing the deep Majes and Siguas valleys. Plan at least 10,500 ft and expect a slow climb. Keep El Misti and Chachani beside you, never over them. Pass the cathedral on the Plaza de Armas at 1,500 ft AGL or above, then join for Arequipa — high elevation, long paved runway, density altitude matters.",
+        "uk": "**Знімок 12 — Біле місто.** Інес повертається додому. Дванадцятий знімок — єдиний у цій частині зйомки, зроблений у горах: Арекіпа біля підніжжя вулкана Ель-Місті, місто з білого вулканічного каменю *сільяру*, а поруч — засніжені конуси Чачані й Пічу-Пічу. Звідси Шиппі й Джонсон полетіли далі, в каньйон Колька, один із найглибших у світі; але то історія для іншого польоту.\n\nДля легкого літака цей етап — набір висоти: від моря до аеропорту на висоті близько 8400 футів. Дієго збіднює суміш і не поспішає, пустельне плато підіймається під ними, аж поки не з'являються зелені поля долини Чилі, а собор не заповнює площу.\n\n*Навігація:* від Камани рівномірно набирайте висоту курсом на схід-північний схід над пустельним плато, перетинаючи глибокі долини Махес і Сігуас. Плануйте щонайменше 10 500 футів і повільний набір. Ель-Місті й Чачані лишайте збоку, ніколи не над ними. Пройдіть над собором на Пласа-де-Армас не нижче 1500 футів над землею й заходьте на Арекіпу — висока точка, довга бетонна смуга, щільність повітря має значення."
+      }
+    },
+    {
+      "from": "SPQU",
+      "to": "SPLO",
+      "via": [
+        {
+          "name": { "en": "Cerro Baúl", "uk": "Серро-Бауль" },
+          "lat": -17.1138,
+          "lon": -70.8624,
+          "q": "Q8344227"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 13 — The table mountain.** Descending again, south-east across the high desert towards Moquegua. Plate thirteen shows a flat-topped mountain with sheer sides rising above a green valley: Cerro Baúl. Archaeologists later found that its summit held a Wari settlement, an outpost of the empire that ruled much of the Andes centuries before the Inca. In the photograph the summit is a smooth table; Inés now knows what to look for and finds the outlines of buildings on its edge.\n\nBeyond it, the Moquegua valley's vineyards wind down to the sea at Ilo, a fishing and mining port.\n\n*Navigation:* leave Arequipa to the south, keeping well clear of El Misti and Pichu Pichu to the east. Cross the high desert at 10,500 ft, then descend gradually towards the Moquegua valley. Pass beside Cerro Baúl, the isolated flat-topped mountain north-east of Moquegua, not over it. Follow the valley south-west to the coast. Ilo's airport lies on the coastal terrace south of the town; expect a sea breeze.",
+        "uk": "**Знімок 13 — Гора-стіл.** Знову зниження, на південний схід через високогірну пустелю до Мокегуа. На тринадцятому знімку — гора з пласкою верхівкою і стрімкими боками над зеленою долиною: Серро-Бауль. Згодом археологи з'ясували, що на її вершині було поселення Варі — форпост імперії, яка правила значною частиною Анд за кілька століть до інків. На фото вершина — гладенький стіл; тепер Інес знає, що шукати, і знаходить на краю обриси будівель.\n\nЗа горою виноградники долини Мокегуа звиваються вниз до моря, до Іло — рибальського й гірничого порту.\n\n*Навігація:* виходьте з Арекіпи на південь, тримаючись далеко від Ель-Місті та Пічу-Пічу на сході. Перетніть високогірну пустелю на 10 500 футах, потім поступово знижуйтеся до долини Мокегуа. Пройдіть поруч із Серро-Бауль — самотньою горою з пласкою верхівкою на північний схід від Мокегуа, — але не над нею. Далі долиною на південний захід до узбережжя. Аеропорт Іло — на прибережній терасі на південь від міста; чекайте морського бризу."
+      }
+    },
+    {
+      "from": "SPLO",
+      "to": "SPTN",
+      "via": [
+        {
+          "name": { "en": "Arco Parabólico, Tacna", "uk": "Параболічна арка, Такна" },
+          "lat": -18.0139,
+          "lon": -70.2508
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 14 — The last oasis.** The final plate is the only one with a person in it: a man in a flying helmet standing by a wing, the desert behind him. The caption says *Tacna, end of the coastal survey.* Inés has carried the folder the length of the country; fourteen plates, three new pages, and a notebook full of differences.\n\nThe last leg runs along the coast and then inland to Tacna, the southernmost city of Peru, an oasis of orchards and vineyards in the Caplina valley. Diego circles the stone arch on the city's central avenue, and Inés asks him to land, stop the engine and stand by the wing. She takes the last photograph from the same angle as 1931.\n\n*Navigation:* from Ilo follow the coast south-east past the Ite wetlands and the mouth of the Locumba river, then turn east-north-east across the desert to Tacna. Cruise 2,500 ft. Pass the arch in the city centre at 1,500 ft AGL or above. Tacna's airport lies south-west of the city; long paved runway, elevation about 1,500 ft.",
+        "uk": "**Знімок 14 — Остання оаза.** Останній знімок — єдиний, на якому є людина: чоловік в авіаторському шоломі стоїть біля крила, позаду пустеля. Підпис: *Такна, кінець зйомки узбережжя.* Інес пронесла теку через усю країну: чотирнадцять знімків, три нові сторінки й записник, повний відмінностей.\n\nОстанній етап іде вздовж берега, а тоді вглиб суходолу до Такни — найпівденнішого міста Перу, оази садів і виноградників у долині Капліни. Дієго кружляє над кам'яною аркою на центральному проспекті, а Інес просить його сісти, заглушити двигун і стати біля крила. Останню фотографію вона робить з того самого ракурсу, що й 1931 року.\n\n*Навігація:* від Іло берегом на південний схід повз водно-болотні угіддя Іте й гирло річки Локумба, потім на схід-північний схід через пустелю до Такни. Крейсерська висота 2500 футів. Над аркою в центрі міста — не нижче 1500 футів над землею. Аеропорт Такни — на південному заході від міста; довга бетонна смуга, висота близько 1500 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://data.library.amnh.org/archives/repositories/3/resources/9755",
+    "https://collections.peabody.harvard.edu/objects/details/658367"
+  ]
+}

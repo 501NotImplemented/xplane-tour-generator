@@ -24,7 +24,11 @@ export const TourSource = {
   mine: 'mine',
   community: 'community',
   examples: 'examples',
+  /** The World VFR tours that come with the app. */
+  world: 'world',
 } as const;
+/** The tag of the World VFR tours (WorldTourTag.series in the API). */
+const WorldTourSeriesTag = 'world-vfr';
 export type TourSource = (typeof TourSource)[keyof typeof TourSource];
 
 /** A range of a figure, from `min` up to below `below`; below null: no upper end. */
@@ -174,6 +178,7 @@ export function tourBand(key: TourBandKey, id: string): TourBand | undefined {
 
 export function sourceOf(tour: TourSummary): Exclude<TourSource, ''> {
   if (tour.origin !== undefined) return TourSource.community;
+  if (tour.tags.includes(WorldTourSeriesTag)) return TourSource.world;
   return tour.tags.includes(TestTourTag) ? TourSource.examples : TourSource.mine;
 }
 

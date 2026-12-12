@@ -1,0 +1,309 @@
+{
+  "id": "world-vfr-no",
+  "countries": ["NO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Norway: Spring Runs North — A Film Crew Chasing the Season to the North Cape",
+    "uk": "Норвегія: Весна йде на північ — знімальна група наздоганяє сезон до Нордкапу"
+  },
+  "summary": {
+    "en": "A pilot and a wildlife cameraman have one month to film spring as it travels the length of Norway. Sixteen legs from the Oslofjord over stave churches, glaciers and fjords, across the Arctic Circle and through Lofoten, until the midnight sun rises over the North Cape.",
+    "uk": "Пілотеса й оператор-анімаліст мають місяць, щоб зняти, як весна пробігає всю Норвегію. Шістнадцять етапів від Осло-фіорду над каркасними церквами, льодовиками й фіордами, через Полярне коло й Лофотени — аж поки над Нордкапом не зійде опівнічне сонце."
+  },
+  "story": {
+    "en": "Every year spring arrives on the Oslofjord in late April and reaches the North Cape about a month later. It travels at roughly the pace of a walker, valley by valley: birch leaves first in the south, snowmelt waterfalls in the west, the last ice breaking on Arctic fjords. A small documentary studio in Oslo wants to film that journey from the air in one take, and it hires two people to do it.\n\nIngrid Solheim flies a high-wing four-seater for a living, mostly sightseeing trips over the fjords. Tomas Berg is a wildlife cameraman who has spent more of his life lying in wet heather than sitting in aircraft. Their brief is simple and impossible: stay exactly on the front edge of the season, one leg a day, and bring back a shot of every landscape spring touches on its way north.\n\nThe film is called *Spring Runs North*, and each leg is a scene of it. The crew starts in the farmland of Østfold, turns over the stave churches of Telemark and Valdres, crosses the glaciers above the Sognefjord and the UNESCO fjords of Geiranger, then follows the Atlantic coast past Trondheim, the Seven Sisters and the tidal whirlpools of Saltstraumen. Beyond the Arctic Circle the nights disappear. In Lofoten the cod racks are full; in Tromsø the crew remembers Roald Amundsen, who took off from there in 1928 on his last flight; and in the far north the season runs out of land.\n\nThe last scene is planned for the cliff of the North Cape, under a sun that no longer sets. Fly the legs in order, read each scene in the briefings, and help Ingrid and Tomas finish the film before summer overtakes them.",
+    "uk": "Щороку весна приходить на Осло-фіорд наприкінці квітня, а до Нордкапу дістається десь за місяць. Вона рухається приблизно з швидкістю пішохода, долина за долиною: спершу березове листя на півдні, далі водоспади талого снігу на заході, і нарешті останній лід, що тріскає на арктичних фіордах. Невелика документальна студія в Осло хоче зняти цю подорож з повітря одним рухом і наймає для цього двох людей.\n\nІнґрід Сульгейм заробляє польотами на високоплані-чотиримісці, здебільшого катає туристів над фіордами. Томас Берґ — оператор-анімаліст, який провів більше життя, лежачи в мокрому вересі, ніж сидячи в літаках. Завдання в них просте й неможливе водночас: триматися точно на передньому краї сезону, по етапу на день, і привезти кадр кожного краєвиду, якого весна торкається на шляху на північ.\n\nФільм зветься «Весна йде на північ», і кожен етап — його сцена. Група стартує з полів Естфолла, кружляє над каркасними церквами Телемарку й Вальдресу, перетинає льодовики над Согне-фіордом і внесені до списку ЮНЕСКО фіорди Ґейранґера, а тоді йде атлантичним узбережжям повз Тронгейм, Сім сестер і припливні вири Сальтстраумена. За Полярним колом ночі зникають. На Лофотенах сушарки повні тріски; у Тромсе група згадує Руаля Амундсена, який 1928 року злетів звідти у свій останній політ; а на крайній півночі весні просто забракне землі.\n\nОстання сцена запланована на скелі Нордкапу, під сонцем, яке вже не заходить. Пролетіть етапи по черзі, читайте кожну сцену в брифінгах і допоможіть Інґрід і Томасові закінчити фільм, поки літо їх не наздогнало."
+  },
+  "legs": [
+    {
+      "from": "ENRK",
+      "to": "ENNO",
+      "via": [
+        {
+          "name": { "en": "Oscarsborg Fortress", "uk": "Фортеця Оскарсборг" },
+          "lat": 59.6736,
+          "lon": 10.6067,
+          "q": "Q2033069"
+        },
+        {
+          "name": { "en": "Heddal Stave Church", "uk": "Каркасна церква в Геддалі" },
+          "lat": 59.5797,
+          "lon": 9.1745
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The first green.** The film opens in the flat farmland of Østfold, where the fields around Rakkestad are the first in the country to turn green. Tomas wants the opening shot over water, so Ingrid crosses the Oslofjord at its narrowest point, the Drøbak Sound, where the old fortress of Oscarsborg sits on its islets. Then west into Telemark, to Heddal, the largest stave church in Norway, its tarred roofs rising in tiers above the meadows. Notodden itself belongs, together with Rjukan, to a UNESCO World Heritage site of early 20th-century hydropower industry.\n\n*Navigation:* depart Rakkestad westbound across farmland and low forest to the Oslofjord; cross at the Drøbak narrows and circle Oscarsborg at 2,000 ft, staying clear of the Oslo control zones to the north. Continue west over the hills of Buskerud to Notodden; Heddal church stands beside the main road just west of the town. Cruise 2,500 ft. Notodden lies at the head of Lake Heddalsvatnet; the runway runs along the valley floor.",
+        "uk": "**Сцена 1 — Перша зелень.** Фільм починається серед рівних полів Естфолла: довкола Раккестада вони зеленіють першими в країні. Томас хоче, щоб перший кадр був над водою, тож Інґрід перетинає Осло-фіорд у найвужчому місці — протоці Дребак, де на острівцях стоїть стара фортеця Оскарсборг. Далі на захід, до Телемарку, до Геддаля — найбільшої каркасної церкви Норвегії, чиї просмолені дахи ярусами здіймаються над луками. Сам Нутодден разом із Рюканом входить до об'єкта Світової спадщини ЮНЕСКО — пам'ятки гідроенергетичної промисловості початку XX століття.\n\n*Навігація:* з Раккестада курс на захід над полями й невисоким лісом до Осло-фіорду; перетніть його біля протоки Дребак і зробіть коло над Оскарсборгом на 2000 футів, не заходячи в контрольовані зони Осло на півночі. Далі на захід над пагорбами Бускеруда до Нутоддена; церква в Геддалі стоїть біля головної дороги трохи на захід від міста. Крейсерська висота 2500 футів. Нутодден лежить у верхів'ї озера Геддалсватнет, смуга тягнеться дном долини."
+      }
+    },
+    {
+      "from": "ENNO",
+      "to": "ENFG",
+      "via": [
+        {
+          "name": { "en": "Rjukanfossen waterfall", "uk": "Водоспад Рюканфоссен" },
+          "lat": 59.8664,
+          "lon": 8.479,
+          "q": "Q986495"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — Meltwater.** In early May the snow on the Telemark plateau starts to give way, and every river in the valley runs white. Tomas wants the sound of it, even from the air. The crew follows the deep, narrow Vestfjorddalen towards Rjukan, a town built in a gorge so steep that for months the sun never reaches its streets; on the slopes above, a mirror now reflects light down into the square. Above the valley rises the cone of Gaustatoppen, still white. Then north over the empty uplands to Valdres, where the birches are only just showing the first green haze.\n\n*Navigation:* climb out of Notodden north-west along Lake Tinnsjå into the Vestfjorddalen; pass the Rjukanfossen falls at the head of the valley, keeping Gaustatoppen (1,883 m) well to your left. Climb to 6,500 ft for the plateau crossing and turn north-east over the empty uplands to the Valdres valley. Fagernes Leirin sits high on a shelf above the town at about 2,700 ft; expect turbulence in a westerly wind.",
+        "uk": "**Сцена 2 — Тала вода.** На початку травня сніг на плато Телемарку починає здаватися, і кожна річка в долині біліє від піни. Томас хоче записати цей шум бодай з повітря. Група йде глибокою вузькою долиною Вестфіорддален до Рюкана — містечка в ущелині такій крутій, що сонце місяцями не дістає його вулиць; тепер дзеркало на схилі відбиває світло прямо на площу. Над долиною здіймається ще білий конус Ґаустатоппена. Далі на північ над безлюдними високогір'ями до Вальдресу, де берези тільки-но вкриваються першим зеленим серпанком.\n\n*Навігація:* з Нутоддена набирайте висоту на північний захід уздовж озера Тінншо в долину Вестфіорддален; пройдіть повз водоспад Рюканфоссен у верхів'ї долини, лишаючи Ґаустатоппен (1883 м) далеко ліворуч. Для перетину плато наберіть 6500 футів і поверніть на північ до долини Вальдрес. Аеродром Фаґернес-Лейрін лежить високо на терасі над містом, близько 2700 футів; при західному вітрі чекайте турбулентності."
+      }
+    },
+    {
+      "from": "ENFG",
+      "to": "ENSG",
+      "via": [
+        {
+          "name": { "en": "Borgund Stave Church", "uk": "Каркасна церква в Боргунні" },
+          "lat": 61.0475,
+          "lon": 7.8122
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The dragon church.** Between Valdres and the Sognefjord lies the mountain pass of Filefjell, still deep in snow when spring arrives in the valleys on either side. Tomas wants exactly that contrast: white above, green below. On the western side of the pass, in the narrow Lærdal valley, stands Borgund, the best-preserved of Norway's stave churches, more than eight hundred years old, its gables crowned with carved dragon heads. Beyond it the valley drops to the Sognefjord, the longest and deepest fjord in Norway, and across the water lies Sogndal, where the fruit trees are in blossom.\n\n*Navigation:* fly west up the Valdres valley past Lake Vangsmjøsa and over the Filefjell pass (about 3,300 ft, terrain rising much higher on both sides; cross at 6,000 ft or more). Descend along the Lærdal valley, find Borgund church beside the river, then cross the Sognefjord north-west to Sogndal. Haukåsen airport sits on a hilltop above the fjord; the approach is over water with a steep drop-off before the threshold.",
+        "uk": "**Сцена 3 — Церква з драконами.** Між Вальдресом і Согне-фіордом лежить перевал Філеф'єлл — ще глибоко в снігу, коли в долинах обабіч уже весна. Томасові потрібен саме цей контраст: біле вгорі, зелене внизу. На західному боці перевалу, у вузькій долині Лердал, стоїть Боргунн — найкраще збережена з каркасних церков Норвегії, якій понад вісімсот років, з різьбленими головами драконів на фронтонах. Далі долина спадає до Согне-фіорду, найдовшого й найглибшого фіорду країни, а за водою лежить Согндал, де вже квітнуть фруктові сади.\n\n*Навігація:* летіть на захід долиною Вальдрес повз озеро Вангсм'єса і над перевалом Філеф'єлл (близько 3300 футів, але обабіч гори значно вищі; перетинайте на 6000 футів або вище). Знижуйтеся долиною Лердал, знайдіть церкву Боргунн біля річки, тоді перетніть Согне-фіорд на північний захід до Согндала. Аеропорт Гаукосен стоїть на пагорбі над фіордом; захід над водою, перед торцем смуги — крутий обрив."
+      }
+    },
+    {
+      "from": "ENSG",
+      "to": "ENSD",
+      "via": [
+        {
+          "name": { "en": "Jostedalsbreen glacier", "uk": "Льодовик Юстедалсбреєн" },
+          "lat": 61.6833,
+          "lon": 6.9833,
+          "q": "Q185602"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The ice cap.** This is the scene the studio bought the film for. Jostedalsbreen is the largest glacier in mainland Europe, a dome of ice some sixty kilometres long, and its tongues spill down into green valleys where farms keep sheep almost at the foot of the ice. In May the cap is still smooth and blinding white, while far below the first cows are let out to pasture. Tomas films one long, slow pass along the southern edge and calls it the best shot of his career; Ingrid quietly reminds him there are twelve legs to go.\n\n*Navigation:* leave Sogndal northbound up the Sogndalsdalen and climb early: the ice cap reaches about 6,500 ft. Fly along its eastern and northern edge at 8,000 ft or more, staying clear of cloud that often sits on the glacier, then descend west over Lake Breimsvatnet to the Nordfjord. Sandane lies on the fjord's southern shore; the runway is short and slopes, with the fjord at one end and hills at the other.",
+        "uk": "**Сцена 4 — Крижаний щит.** Заради цієї сцени студія й купила фільм. Юстедалсбреєн — найбільший льодовик материкової Європи, крижаний купол завдовжки близько шістдесяти кілометрів, і його язики сповзають у зелені долини, де ферми випасають овець мало не біля самого льоду. У травні щит ще гладенький і сліпучо-білий, а глибоко внизу на пасовища вже випускають перших корів. Томас знімає один довгий повільний проліт уздовж південного краю й називає його найкращим кадром у своєму житті; Інґрід тихо нагадує, що попереду ще дванадцять етапів.\n\n*Навігація:* з Согндала на північ долиною Согндалсдален, набирайте висоту завчасно: крижаний щит сягає близько 6500 футів. Пройдіть уздовж його східного й північного краю на 8000 футів або вище, обходячи хмари, що часто лежать на льодовику, тоді знижуйтеся на захід над озером Бреймсватнет до Нур-фіорду. Сандане — на південному березі фіорду; смуга коротка й похила, з фіордом на одному кінці та пагорбами на другому."
+      }
+    },
+    {
+      "from": "ENSD",
+      "to": "ENML",
+      "via": [
+        {
+          "name": { "en": "Hornindalsvatnet", "uk": "Озеро Горніндалсватнет" },
+          "lat": 61.9333,
+          "lon": 6.35,
+          "q": "Q200003"
+        },
+        {
+          "name": {
+            "en": "Dalsnibba above the Geirangerfjord",
+            "uk": "Гора Дальснібба над Ґейранґер-фіордом"
+          },
+          "lat": 62.0486,
+          "lon": 7.2692,
+          "q": "Q1158087"
+        },
+        {
+          "name": { "en": "Romsdalshornet", "uk": "Ромсдалсгорнет" },
+          "lat": 62.4911,
+          "lon": 7.7858,
+          "q": "Q3734782"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — Waterfalls.** Spring in western Norway is measured in waterfalls: every snowfield sends a thread of white down the cliffs. The crew passes Hornindalsvatnet, at over 500 metres the deepest lake in Europe, then turns east to the Geirangerfjord, listed by UNESCO together with the Nærøyfjord as the West Norwegian Fjords. The famous falls of the Seven Sisters hang on its northern wall. Beyond, the road of Trollstigen still lies under snow, and the great horn of Romsdalshornet towers over the Romsdal valley. Molde, the town of roses, waits on its fjord.\n\n*Navigation:* climb out of Sandane north-east over Hornindalsvatnet, then east to the head of the Geirangerfjord, passing beside Dalsnibba (1,476 m), not over it. Turn north across the mountains to the Romsdal valley, passing west of Romsdalshornet, and follow the Romsdalsfjord to Molde. Minimum 6,500 ft over the high ground; descend over the fjord. Molde Årø lies on the shore east of the town with an approach over water.",
+        "uk": "**Сцена 5 — Водоспади.** Весну на заході Норвегії міряють водоспадами: кожне сніжне поле спускає по скелях білу нитку. Група минає Горніндалсватнет — понад 500 метрів, найглибше озеро Європи, — тоді повертає на схід до Ґейранґер-фіорду, який разом із Нерей-фіордом внесено до списку ЮНЕСКО як Західнонорвезькі фіорди. На його північній стіні висять знамениті водоспади Сім сестер. Далі серпантин Тролльстіґен ще під снігом, а над долиною Ромсдал здіймається величезний ріг Ромсдалсгорнета. Молде, місто троянд, чекає на своєму фіорді.\n\n*Навігація:* із Сандане набирайте висоту на північний схід над Горніндалсватнетом, далі на схід до верхів'я Ґейранґер-фіорду, проходячи поруч із Дальсніббою (1476 м), а не над нею. Поверніть на північ через гори до долини Ромсдал, лишаючи Ромсдалсгорнет праворуч, і йдіть Ромсдалс-фіордом до Молде. Над високогір'ям щонайменше 6500 футів; знижуйтеся над фіордом. Аеропорт Молде-Оре — на березі на схід від міста, захід над водою."
+      }
+    },
+    {
+      "from": "ENML",
+      "to": "XEN0007",
+      "via": [
+        {
+          "name": { "en": "Atlantic Ocean Road", "uk": "Атлантична дорога" },
+          "lat": 63.0172,
+          "lon": 7.3546
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The road over the sea.** Tomas wants one shot of people living with the ocean, and the Atlantic Ocean Road gives it to him: a chain of low bridges and causeways hopping across skerries for eight kilometres, opened in 1989. On a calm spring day it looks like a ribbon thrown across the water; in a storm the waves break over the roadway. From the coast the crew turns inland, across the hills of Nordmøre and down into the farmland south of Trondheim, where the fields are being sown.\n\n*Navigation:* from Molde fly north over the Hustadvika coast to the Atlantic Ocean Road and circle the curved Storseisundet bridge at 1,500 ft. Then turn east past Kristiansund and follow the fjords and valleys of Nordmøre to the Gauldal valley south of Trondheim. Cruise 3,500 ft. Ler is a grass strip in the valley floor beside the river Gaula; check the surface after rain and look out for gliders.",
+        "uk": "**Сцена 6 — Дорога над морем.** Томасові потрібен один кадр людей, що живуть пліч-о-пліч з океаном, і Атлантична дорога дає його: ланцюжок низьких мостів і дамб, що на вісім кілометрів перестрибує зі шхери на шхеру, відкритий 1989 року. Тихого весняного дня вона схожа на стрічку, кинуту на воду; у шторм хвилі перехлюпують через проїжджу частину. Від узбережжя група повертає вглиб суходолу, над пагорбами Нурмере, і спускається до полів на південь від Тронгейма, де саме йде сівба.\n\n*Навігація:* з Молде на північ над узбережжям Густадвіка до Атлантичної дороги; зробіть коло над вигнутим мостом Сторсейсуннет на 1500 футів. Далі на схід повз Крістіансунн і фіордами та долинами Нурмере до долини Ґаулдал на південь від Тронгейма. Крейсерська висота 3500 футів. Лер — ґрунтова смуга на дні долини біля річки Ґаула; після дощу перевірте покриття й остерігайтеся планерів."
+      }
+    },
+    {
+      "from": "XEN0007",
+      "to": "ENNM",
+      "via": [
+        {
+          "name": { "en": "Nidaros Cathedral", "uk": "Нідароський собор" },
+          "lat": 63.4269,
+          "lon": 10.3969,
+          "q": "Q215023"
+        },
+        {
+          "name": { "en": "Steinvikholm Castle", "uk": "Замок Стейнвікгольм" },
+          "lat": 63.5438,
+          "lon": 10.8132,
+          "q": "Q1974677"
+        },
+        {
+          "name": { "en": "Snåsavatnet", "uk": "Озеро Сносаватне" },
+          "lat": 64.1874,
+          "lon": 12.0249,
+          "q": "Q1777782"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The pilgrims' city.** Trondheim was the goal of medieval pilgrims, who walked for weeks to the shrine of St Olav, and Nidaros Cathedral was built over his grave. Tomas films its green copper roofs above the river bend; Ingrid points out the small island of Munkholmen in the harbour. Across the fjord stands Steinvikholm, the island castle built by Norway's last Catholic archbishop in the 1520s. Then the land opens into the long farming valleys of Trøndelag and the lake of Snåsavatnet, where the ice has broken up only days before.\n\n*Navigation:* from Ler fly north down the Gauldal valley to Trondheim, coordinating with Værnes for the crossing of the city at 1,500 ft or above. Circle the cathedral, then cross the Trondheimsfjord north-east to Steinvikholm and follow the fjord to Steinkjer and the length of Snåsavatnet. Turn north-west over the forests to Namsos. Cruise 3,000 ft. Namsos airport lies on the shore of the Namsenfjord south of the town.",
+        "uk": "**Сцена 7 — Місто прочан.** Тронгейм був метою середньовічних прочан, які тижнями йшли пішки до гробниці святого Олафа, і Нідароський собор звели над його могилою. Томас знімає зелені мідні дахи собору над вигином річки; Інґрід показує острівець Мункгольмен у гавані. За фіордом стоїть Стейнвікгольм — острівний замок, який у 1520-х збудував останній католицький архієпископ Норвегії. Далі земля розкривається довгими хліборобськими долинами Тренделагу й озером Сносаватне, на якому лід зійшов лише кілька днів тому.\n\n*Навігація:* з Лера на північ долиною Ґаулдал до Тронгейма; переліт над містом на 1500 футів або вище погодьте з Вернесом. Зробіть коло над собором, тоді перетніть Тронгейм-фіорд на північний схід до Стейнвікгольма і йдіть фіордом до Стейнх'єра та вздовж усього Сносаватне. Поверніть на північний захід над лісами до Намсуса. Крейсерська висота 3000 футів. Аеропорт Намсус — на березі Намсен-фіорду на південь від міста."
+      }
+    },
+    {
+      "from": "ENNM",
+      "to": "ENBN",
+      "via": [
+        {
+          "name": { "en": "Salvatnet", "uk": "Озеро Салватне" },
+          "lat": 64.7108,
+          "lon": 11.5546,
+          "q": "Q2007634"
+        },
+        { "name": { "en": "Torghatten", "uk": "Гора Торґгаттен" }, "lat": 65.3983, "lon": 12.0997 }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — The hat with a hole.** North of Namsos the coast breaks into thousands of islands, and the crew enters Helgeland. The famous landmark here is Torghatten, a rounded mountain with a tunnel straight through it, about 160 metres long. Legend says a troll shot an arrow at a fleeing maiden and a giant threw his hat in the way; the arrow pierced the hat, and both turned to stone at sunrise. Tomas wants the shot with daylight showing through the hole, and Ingrid has to fly the line twice to get it.\n\n*Navigation:* from Namsos fly north over the lake of Salvatnet and the coastal hills, then out to the skerries of the Vikna and Leka area. Torghatten stands on an island just south of Brønnøysund; fly along its western side at 1,500 ft to look through the hole. Cruise 2,500 ft. Brønnøysund airport lies right on the shore west of the town; expect gusty crosswinds off the sea.",
+        "uk": "**Сцена 8 — Капелюх із діркою.** На північ від Намсуса узбережжя розсипається на тисячі островів, і група входить у Гельґеланн. Головний орієнтир тут — Торґгаттен, заокруглена гора з наскрізним тунелем завдовжки близько 160 метрів. Легенда каже, що троль пустив стрілу в дівчину, яка тікала від нього, а велетень кинув навперейми свій капелюх; стріла прошила капелюх, і зі сходом сонця обидва скам'яніли. Томасові потрібен кадр зі світлом крізь дірку, і Інґрід доводиться проходити лінію двічі.\n\n*Навігація:* з Намсуса на північ над озером Салватне й прибережними пагорбами, далі до шхер у районі Вікни й Леки. Торґгаттен стоїть на острові трохи на південь від Бреннейсунна; пройдіть уздовж його західного боку на 1500 футів, щоб зазирнути в отвір. Крейсерська висота 2500 футів. Аеропорт Бреннейсунн — просто на березі на захід від міста; чекайте поривчастого бокового вітру з моря."
+      }
+    },
+    {
+      "from": "ENBN",
+      "to": "ENRA",
+      "via": [
+        {
+          "name": { "en": "Alsta and the Seven Sisters", "uk": "Острів Алста і гори Сім сестер" },
+          "lat": 65.9667,
+          "lon": 12.6147,
+          "q": "Q2840250"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — Seven sisters.** On the island of Alsta stands a row of seven steep peaks known as the Seven Sisters, and the coast along here is one of the most beautiful in Norway. Tomas films the peaks from the sea side with the snow still in their gullies, while eider ducks gather in the sounds below. Then the crew turns inland up the Ranfjord, the long arm of the sea that leads to Mo i Rana, a steel town at the foot of the mountains and the gateway to the Arctic Circle.\n\n*Navigation:* fly north from Brønnøysund along the island coast, passing west of the Seven Sisters on Alsta at 2,500 ft (the peaks rise to over 1,000 m). Near Sandnessjøen turn east into the Ranfjord and follow it to its head at Mo i Rana. Cruise 3,000 ft. Røssvoll airport lies in the valley north-east of the town with mountains close on both sides; plan the approach along the valley.",
+        "uk": "**Сцена 9 — Сім сестер.** На острові Алста стоїть ряд із семи крутих вершин, відомих як Сім сестер, і це узбережжя — одне з найгарніших у Норвегії. Томас знімає вершини з боку моря, поки в їхніх кулуарах ще лежить сніг, а внизу в протоках збираються гаги. Далі група повертає вглиб суходолу Ран-фіордом — довгою морською затокою, що веде до Му-і-Рани, міста металургів біля підніжжя гір і воріт до Полярного кола.\n\n*Навігація:* з Бреннейсунна на північ уздовж острівного узбережжя, проходячи на захід від Семи сестер на Алсті на 2500 футів (вершини понад 1000 м). Біля Саннесш'єна поверніть на схід у Ран-фіорд і йдіть ним до самого верхів'я, до Му-і-Рани. Крейсерська висота 3000 футів. Аеропорт Рессволл — у долині на північний схід від міста, гори близько з обох боків; плануйте захід уздовж долини."
+      }
+    },
+    {
+      "from": "ENRA",
+      "to": "ENRG",
+      "via": [
+        {
+          "name": {
+            "en": "Saltfjellet–Svartisen National Park",
+            "uk": "Національний парк Салтф'єллет-Свартісен"
+          },
+          "lat": 66.6,
+          "lon": 14.1833,
+          "q": "Q1391076"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The line on the map.** The Arctic Circle crosses Norway on the bare plateau of Saltfjellet, at about 66°34′ north. Beyond it the sun does not set at midsummer, and Tomas wants the moment of crossing on film, with the black ice of Svartisen, Norway's second-largest glacier, glittering to the west. Ingrid counts down on the intercom; Tomas films a snow-covered plateau that looks exactly like the land behind it, and both laugh. Then the crew drops into the Saltdal valley, where spring has already arrived.\n\n*Navigation:* from Røssvoll fly north up the Dunderland valley, keeping the Svartisen ice cap to your left, and cross the Saltfjellet plateau along the railway and the E6 road (plateau about 2,300 ft; cruise 4,500 ft). Descend through the Saltdal valley to Rognan at the head of the Saltdalsfjord. The airfield is a short paved strip by the fjord; mountains rise steeply on both sides of the valley.",
+        "uk": "**Сцена 10 — Лінія на мапі.** Полярне коло перетинає Норвегію на голому плато Салтф'єллет, близько 66°34′ північної широти. За ним сонце в розпал літа не заходить, і Томас хоче зняти мить перетину, коли на заході виблискує темний лід Свартісена — другого за розміром льодовика Норвегії. Інґрід веде зворотний відлік в інтеркомі; Томас знімає засніжене плато, яке нічим не відрізняється від землі позаду, і обоє сміються. Потім група спускається в долину Салтдал, куди весна вже прийшла.\n\n*Навігація:* з Рессволла на північ долиною Дуннерланн, лишаючи льодовик Свартісен ліворуч, і перетніть плато Салтф'єллет уздовж залізниці та траси E6 (плато близько 2300 футів; крейсерська 4500). Знижуйтеся долиною Салтдал до Рогнана у верхів'ї Салтдалс-фіорду. Аеродром — коротка бетонна смуга біля фіорду; гори круто здіймаються з обох боків долини."
+      }
+    },
+    {
+      "from": "ENRG",
+      "to": "ENLK",
+      "via": [
+        { "name": { "en": "Saltstraumen", "uk": "Сальтстраумен" }, "lat": 67.2333, "lon": 14.6167 },
+        {
+          "name": { "en": "Reine, Moskenesøya", "uk": "Рейне, острів Москенесея" },
+          "lat": 67.932,
+          "lon": 13.089
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — The whirlpool and the wall.** Saltstraumen, near Bodø, is the strongest tidal current in the world: four times a day the sea pushes through a narrow strait and boils into whirlpools. Ingrid times the crossing for the turn of the tide so that Tomas can film the spirals. Then comes the open water of the Vestfjord and, rising from the sea like a jagged wall, the Lofoten Islands. The fishing village of Reine, red cabins on stilts under black peaks, is the shot every film of Norway needs, and spring here means the last weeks of the great cod season.\n\n*Navigation:* fly west down the Saltdalsfjord to Saltstraumen (stay clear of the Bodø control zone, contact Bodø when crossing), then set out over the Vestfjord for about 50 NM of open water; carry a life jacket and cruise at 4,500 ft or higher to stay in gliding range of land as long as possible. Pass Reine at the southern end of Moskenesøya, then fly north-east along the islands to Leknes. The runway is short and lies between hills and the sea.",
+        "uk": "**Сцена 11 — Вир і стіна.** Сальтстраумен біля Буде — найсильніша припливна течія у світі: чотири рази на добу море протискається крізь вузьку протоку й закипає вирами. Інґрід розраховує переліт на зміну припливу, щоб Томас зняв спіралі. Далі — відкрита вода Вест-фіорду і, мов зубчаста стіна просто з моря, Лофотенські острови. Рибальське селище Рейне — червоні хатки на палях під чорними вершинами — це кадр, без якого не обходиться жоден фільм про Норвегію, а весна тут означає останні тижні великого сезону тріски.\n\n*Навігація:* на захід Салтдалс-фіордом до Сальтстраумена (зону Буде обходьте, при перетині вийдіть на зв'язок із Буде), далі приблизно 50 миль над відкритою водою Вест-фіорду; майте рятувальний жилет і тримайте 4500 футів або вище, щоб якомога довше бути в межах планування до суші. Пройдіть повз Рейне на південному краю Москенесеї, тоді на північний схід уздовж островів до Лекнеса. Смуга коротка, між пагорбами й морем."
+      }
+    },
+    {
+      "from": "ENLK",
+      "to": "ENSK",
+      "via": [{ "airport": "ENSH", "action": "low-pass", "lat": 68.2433, "lon": 14.6692 }],
+      "briefing": {
+        "en": "**Scene 12 — The coastal express.** Near Leknes the Lofotr museum at Borg has rebuilt the largest Viking longhouse ever found, and Tomas films its long turf roof among new green fields. Then the crew flies past the cod racks of Henningsvær and Svolvær, where the rock pinnacle called the Svolvær Goat stands above the town. The leg ends at Stokmarknes, the birthplace of the Hurtigruten: in 1893 Captain Richard With started the coastal express here, the ships that still link the coast from Bergen to Kirkenes. Ingrid times the arrival to film a Hurtigruten ship passing through the narrow Raftsund.\n\n*Navigation:* fly north-east along the southern shore of Vestvågøya and Austvågøya, past Henningsvær, to Svolvær; fly a low pass over Helle airport if traffic allows. Continue north through the Raftsund strait with steep mountains on both sides (cruise 2,500 ft below the peaks, watch for downdrafts) and over Hadseløya to Stokmarknes. Skagen airport lies on a low island beside the bridge.",
+        "uk": "**Сцена 12 — Прибережний експрес.** Біля Лекнеса, у музеї Лофотр у Борґу, відтворили найбільший з усіх знайдених довгих будинків вікінгів, і Томас знімає його довгий дерновий дах серед свіжої зелені полів. Далі група летить повз сушарки тріски Геннінґсвера і Свольвера, де над містом стоїть скельний шпиль, прозваний Свольверською козою. Етап закінчується в Стокмаркнесі, батьківщині Гуртіґрутена: 1893 року капітан Ріхард Віт започаткував тут прибережний експрес — кораблі, які й досі з'єднують узбережжя від Бергена до Кіркенеса. Інґрід підгадує прибуття так, щоб зняти лайнер Гуртіґрутена у вузькій протоці Рафтсуннет.\n\n*Навігація:* на північний схід уздовж південного берега Вествогеї й Еуствогеї, повз Геннінґсвер, до Свольвера; якщо дозволяє рух, пройдіть на малій висоті над аеропортом Гелле. Далі на північ протокою Рафтсуннет між крутих гір (крейсерська 2500 футів, нижче вершин, остерігайтеся низхідних потоків) і над Гадселеєю до Стокмаркнеса. Аеропорт Скаген — на низькому острові біля мосту."
+      }
+    },
+    {
+      "from": "ENSK",
+      "to": "ENAN",
+      "via": [
+        {
+          "name": { "en": "Andøya", "uk": "Острів Андея" },
+          "lat": 69.1,
+          "lon": 15.7167,
+          "q": "Q528409"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 13 — Whales.** Off the northern tip of Andøya the continental shelf ends abruptly and the sea floor drops away into the deep. Sperm whales feed in that canyon all year, and Andenes has become a base for whale watching. Tomas has waited all trip for this: a dark back and a slanted blow far out on the sea, filmed with the long lens. Below, the bogs of Andøya are still brown, with cloudberry flowers just opening. The day ends in light: from late May there is no night here at all.\n\n*Navigation:* fly north from Stokmarknes over Langøya and along the flat, boggy length of Andøya on its western coast, with the open sea to your left. Cruise 2,000 ft. Do not chase whales at low level: keep 1,000 ft above the sea and well clear of the boats. Andenes is a long military runway at the northern tip of the island; announce yourself early and expect a strong crosswind.",
+        "uk": "**Сцена 13 — Кити.** Біля північного краю Андеї континентальний шельф різко обривається, і дно моря провалюється в глибину. У цьому каньйоні цілий рік живляться кашалоти, і Анденес став базою для спостереження за китами. Томас чекав цього всю подорож: темна спина й скісний фонтан далеко в морі, зняті довгим об'єктивом. Внизу болота Андеї ще бурі, на них тільки-но розкриваються квіти морошки. День закінчується світлом: з кінця травня ночі тут немає зовсім.\n\n*Навігація:* з Стокмаркнеса на північ над Лангеєю і вздовж рівного, заболоченого західного узбережжя Андеї, відкрите море ліворуч. Крейсерська 2000 футів. Не ганяйтеся за китами на малій висоті: тримайте 1000 футів над морем і далеко від човнів. Анденес — довга військова смуга на північному краю острова; виходьте на зв'язок завчасно й чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "ENAN",
+      "to": "ENSR",
+      "via": [
+        {
+          "name": { "en": "Senja", "uk": "Острів Сенья" },
+          "lat": 69.3333,
+          "lon": 17.5,
+          "q": "Q935821"
+        },
+        {
+          "name": { "en": "Tromsdalstinden above Tromsø", "uk": "Тромсдалстінден над Тромсе" },
+          "lat": 69.6072,
+          "lon": 19.1458,
+          "q": "Q2487508"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 14 — Amundsen's harbour.** Across the sound lies Senja, Norway's second-largest island, its outer coast a row of granite peaks dropping into the sea. Then Tromsø, the city that sent so many polar expeditions north. On 18 June 1928 Roald Amundsen took off from Tromsø in the French flying boat Latham 47 to search for the crew of the airship Italia, lost in the ice near Svalbard. He never returned. Ingrid circles the harbour in silence, and Tomas, for once, does not film. Beyond Tromsø the sharp Lyngen Alps rise straight from the fjords.\n\n*Navigation:* cross the Andfjord east to Senja and fly along its northern coast, then through the sounds to Tromsø, passing beside the peak of Tromsdalstinden east of the city (contact Tromsø for the crossing; cruise 3,500 ft). Continue east across the Lyngen peninsula, passing north of the highest Lyngen Alps, and descend to the Reisafjord. Sørkjosen airport lies on the shore at the head of the fjord with high terrain behind it.",
+        "uk": "**Сцена 14 — Гавань Амундсена.** За протокою лежить Сенья, другий за розміром острів Норвегії, чиє зовнішнє узбережжя — ряд гранітних вершин, що обриваються в море. Далі Тромсе — місто, звідки на північ вирушило стільки полярних експедицій. 18 червня 1928 року Руаль Амундсен злетів із Тромсе на французькому гідроплані «Латам-47», щоб шукати екіпаж дирижабля «Італія», який зазнав аварії в льодах біля Шпіцбергена. Він так і не повернувся. Інґрід мовчки кружляє над гаванню, і Томас цього разу не знімає. За Тромсе просто з фіордів здіймаються гострі Лінгенські Альпи.\n\n*Навігація:* перетніть Анн-фіорд на схід до Сеньї і летіть уздовж її північного берега, далі протоками до Тромсе, проходячи поруч із вершиною Тромсдалстінден на схід від міста (переліт погодьте з Тромсе; крейсерська 3500 футів). Далі на схід через півострів Лінген, на північ від найвищих вершин Лінгенських Альп, і знижуйтеся до Рейса-фіорду. Аеропорт Серкйосен — на березі у верхів'ї фіорду, позаду високий рельєф."
+      }
+    },
+    {
+      "from": "ENSR",
+      "to": "ENHF",
+      "via": [
+        {
+          "name": { "en": "Seiland", "uk": "Острів Сейланн" },
+          "lat": 70.4149,
+          "lon": 22.9762,
+          "q": "Q3245106"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 15 — The end of the arc.** Finnmark begins: bare hills, reindeer moving to their summer grazing on the coast, and the island of Seiland with its small glaciers. Hammerfest holds a quiet scientific monument: the northern end point of the Struve Geodetic Arc, a chain of survey stations stretching to the Black Sea that 19th-century astronomers used to measure the shape of the Earth, now a UNESCO World Heritage site. Tomas films the low tide shining on the sound, the light now coming from the north at midnight.\n\n*Navigation:* fly north-east from Sørkjosen over the Kvænangen fjord and the coastal plateau, then along the Altafjord past the glaciers of Seiland (keep 1,500 ft above the ice). Cross the Vargsund to Kvaløya and Hammerfest. Cruise 3,500 ft. Hammerfest airport sits on a hilltop above the town with a short runway; turbulence and windshear are common in strong winds.",
+        "uk": "**Сцена 15 — Кінець дуги.** Починається Фіннмарк: голі пагорби, північні олені, що йдуть на літні пасовища до узбережжя, і острів Сейланн зі своїми невеликими льодовиками. У Гаммерфесті є тиха наукова пам'ятка — північна кінцева точка Геодезичної дуги Струве, ланцюжка геодезичних пунктів аж до Чорного моря, за яким астрономи XIX століття вимірювали форму Землі; нині це об'єкт Світової спадщини ЮНЕСКО. Томас знімає відплив, що виблискує в протоці, — опівночі світло тепер падає з півночі.\n\n*Навігація:* із Серкйосена на північний схід над Квенанґен-фіордом і прибережним плато, далі вздовж Альта-фіорду повз льодовики Сейланна (над льодом тримайте 1500 футів запасу). Перетніть протоку Варґсунн до Квалеї й Гаммерфеста. Крейсерська 3500 футів. Аеропорт Гаммерфест — на пагорбі над містом, смуга коротка; при сильному вітрі часті турбулентність і зсув вітру."
+      }
+    },
+    {
+      "from": "ENHF",
+      "to": "ENHV",
+      "via": [{ "name": { "en": "North Cape", "uk": "Нордкап" }, "lat": 71.1708, "lon": 25.7836 }],
+      "briefing": {
+        "en": "**Scene 16 — The sun that stays.** The last scene. The crew flies over the island of Magerøya to the North Cape, a 300-metre cliff that has long been treated as the northern tip of Europe. From mid-May to late July the sun here does not set at all. Ingrid holds a slow orbit off the cliff at midnight; Tomas films the sun hanging low over the Barents Sea, and spring, which they have chased for sixteen legs, has run out of land. They land at Honningsvåg as the fishing boats head out into the bright night. The film is finished.\n\n*Navigation:* fly north-east from Hammerfest along the coast and across the Magerøysund to Magerøya. Orbit the North Cape plateau over the sea at 1,500 ft or more, keeping well clear of the cliff, then return south-east along the island to Honningsvåg. Cruise 3,000 ft. Valan airport is a short runway on a hillside above the harbour; expect strong, gusty winds and fast-changing visibility.",
+        "uk": "**Сцена 16 — Сонце, що лишається.** Остання сцена. Група летить над островом Магерея до Нордкапу — 300-метрової скелі, яку здавна вважають північним краєм Європи. Від середини травня до кінця липня сонце тут не заходить зовсім. Опівночі Інґрід повільно кружляє над морем біля скелі; Томас знімає сонце, що низько висить над Баренцовим морем, — і весна, за якою вони гналися шістнадцять етапів, добігла краю землі. Вони сідають у Гоннінґсвоґу, коли рибальські човни виходять у світлу ніч. Фільм знято.\n\n*Навігація:* з Гаммерфеста на північний схід уздовж узбережжя і через протоку Магересунн до Магереї. Кружляйте над морем біля плато Нордкапу на 1500 футів або вище, тримаючись далеко від скелі, тоді поверніть на південний схід уздовж острова до Гоннінґсвоґа. Крейсерська 3000 футів. Аеропорт Валан — коротка смуга на схилі над гаванню; чекайте сильного поривчастого вітру й мінливої видимості."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "https://en.wikipedia.org/wiki/Atlantic_Ocean_Road",
+    "https://en.wikipedia.org/wiki/Hurtigruten",
+    "https://en.wikipedia.org/wiki/Struve_Geodetic_Arc"
+  ]
+}

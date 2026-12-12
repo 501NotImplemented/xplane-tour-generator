@@ -1,0 +1,279 @@
+{
+  "id": "world-vfr-fi",
+  "countries": ["FI"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Finland: Water of a Thousand Lakes",
+    "uk": "Фінляндія: Вода тисячі озер"
+  },
+  "summary": {
+    "en": "A lake scientist from Helsinki takes her research to the air: one summer, one small aircraft and a camera to photograph the waters of Finland from the Baltic shore to Lake Inari. Fifteen legs across the Lakeland, Karelia, Kainuu and Lapland, from the southernmost town to the land of the midnight sun.",
+    "uk": "Дослідниця озер із Гельсінкі піднімає свою науку в повітря: одне літо, один легкомоторний літак і фотокамера, щоб зняти води Фінляндії від балтійського берега до озера Інарі. П'ятнадцять етапів через Озерний край, Карелію, Кайнуу й Лапландію — від найпівденнішого міста до краю опівнічного сонця."
+  },
+  "story": {
+    "en": "Dr. Aino Lehtonen has spent twenty summers in rubber boots and small boats, taking water samples from Finnish lakes one jar at a time. Every year the same question comes back: how do the lakes change from the salty Baltic coast to the clear, cold waters of the far north? From a boat she sees one bay. From the air she could see a whole basin in an afternoon.\n\nSo this summer she trades the boat for a high-wing four-seater rented at Hanko and fits a camera under the wing. Her plan is simple and a little mad: fly the length of the country, photograph each great lake system from above, land at the nearest airfield and drive to the shore for a sample. Each jar gets a number, and each number becomes a chapter of her field report.\n\nThe route follows the water. It starts where the Baltic meets the granite skerries of Hanko, crosses the archipelago to Turku, and turns inland to the long lakes of Häme and the ridges of Lahti. Then comes Saimaa, the labyrinth of a lake where the rare ringed seal survives, and the hills of Koli above Pielinen, the view Finnish painters made into a national symbol. North of Kajaani, where Elias Lönnrot once gathered the songs of the Kalevala, the forests open into the river country of Oulu and finally the fells and bogs of Lapland.\n\nShe ends at Lake Inari, beside the sacred island of Ukonsaari, with fifteen jars, a few thousand photographs and the sun that does not set. Fly the legs in order, read Aino's notes, and see Finland as she sees it: a country made of water with a little land in between.",
+    "uk": "Доктор Айно Легтонен двадцять літ провела в гумових чоботях і маленьких човнах, набираючи воду з фінських озер баночка за баночкою. Щороку повертається те саме питання: як змінюються озера від солонуватого балтійського узбережжя до прозорих холодних вод далекої півночі? З човна видно одну затоку. З повітря можна побачити цілий басейн за одне пообіддя.\n\nТож цього літа вона міняє човен на чотиримісний високоплан, орендований у Ганко, і кріпить під крилом фотокамеру. План простий і трохи божевільний: пролетіти країну вздовж, зняти згори кожну велику озерну систему, сісти на найближчому аеродромі й доїхати до берега по пробу. Кожна баночка отримує номер, а кожен номер стає розділом її польового звіту.\n\nМаршрут іде за водою. Він починається там, де Балтика зустрічається з гранітними шхерами Ганко, перетинає архіпелаг до Турку й повертає вглиб країни — до довгих озер Гяме й гряд Лахті. Далі Саймаа, озеро-лабіринт, де виживає рідкісна кільчаста нерпа, і пагорби Колі над Пієлиненом — краєвид, який фінські художники зробили символом країни. На північ від Каяані, де колись Еліас Леннрот збирав пісні «Калевали», ліси розступаються в річковий край Оулу, а там — сопки й болота Лапландії.\n\nЗавершує вона на озері Інарі, біля священного острова Уконсаарі, з п'ятнадцятьма баночками, кількома тисячами знімків і сонцем, що не сідає. Пролетіть етапи по черзі, читайте нотатки Айно — і побачте Фінляндію її очима: країну з води, між якою трохи суходолу."
+  },
+  "legs": [
+    {
+      "from": "EFHN",
+      "to": "EFOP",
+      "via": [
+        {
+          "name": { "en": "Kimito island", "uk": "Острів Кемьо (Кіміто)" },
+          "lat": 60.1561,
+          "lon": 22.7089,
+          "q": "Q1628757"
+        },
+        {
+          "name": { "en": "Turku Castle", "uk": "Абоський замок" },
+          "lat": 60.4353,
+          "lon": 22.2276,
+          "q": "Q136893"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 1 — Salt and granite.** The first jar comes from the harbour at Hanko, the southernmost town of mainland Finland, where the Baltic is only faintly salty. Aino wants to see how the sea changes as it soaks into the archipelago: thousands of islands, rocks and channels between Hanko and Turku. From two thousand feet the skerries look like a broken plate scattered on blue glass.\n\nAt Turku she photographs the mouth of the Aura river and the medieval castle that has guarded it since the late 13th century. Turku was the capital of Finland until 1812.\n\n*Navigation:* depart Hanko and follow the coast west-north-west over the archipelago, passing the large island of Kimito. Continue to Turku Castle at the mouth of the Aura, staying clear of Turku airport's control zone, then turn north over farmland to Oripää. Cruise 2,000–2,500 ft, at least 1,500 ft AGL over the city. Oripää is a quiet paved strip in the fields; watch for glider activity.",
+        "uk": "**Проба 1 — Сіль і граніт.** Перша баночка — з гавані Ганко, найпівденнішого міста материкової Фінляндії, де Балтика ледь солонувата. Айно хоче побачити, як море просочується в архіпелаг: тисячі островів, скель і проток між Ганко й Турку. З двох тисяч футів шхери схожі на розбиту тарілку, розсипану по блакитному склу.\n\nУ Турку вона знімає гирло річки Аура й середньовічний замок, що стереже його з кінця XIII століття. Турку був столицею Фінляндії до 1812 року.\n\n*Навігація:* після зльоту з Ганко йдіть уздовж узбережжя на захід-північний захід над архіпелагом, повз великий острів Кемьо. Далі до Абоського замку в гирлі Аури, оминаючи контрольовану зону аеропорту Турку, і поверніть на північ над полями до Оріпяя. Крейсерська висота 2000–2500 футів, над містом не нижче 1500 футів над землею. Оріпяя — тиха бетонна смуга серед полів; можливі планери."
+      }
+    },
+    {
+      "from": "EFOP",
+      "to": "EFRY",
+      "via": [{ "airport": "EFFO", "action": "low-pass", "lat": 60.8019, "lon": 23.6456 }],
+      "briefing": {
+        "en": "**Sample 2 — Where the gliders live.** A short hop east across the farmland of south-western Finland, and the first leg without big water: Aino uses it to check the camera mount and to sample a small river near Forssa. She flies a low pass over Forssa's little airfield to wave at the club members she met in spring.\n\nRäyskälä, her stop for the night, is the busiest gliding centre in Finland. On a good summer afternoon the sky above its runways fills with white wings circling in thermals over the fields and forests, and Aino will be told politely but firmly to keep her eyes open.\n\n*Navigation:* fly east from Oripää over open fields to Forssa, a small industrial town on the Loimijoki; make a low pass over the Forssa airfield north-east of the town if the circuit is clear. Continue east over forest to Räyskälä. Cruise 2,000 ft. Expect gliders, winch launches and tow planes at Räyskälä; listen carefully and join the circuit as published.",
+        "uk": "**Проба 2 — Де живуть планери.** Короткий переліт на схід над полями південно-західної Фінляндії — і перший етап без великої води: Айно перевіряє кріплення камери й бере пробу з невеликої річки біля Форсси. Над маленьким аеродромом Форсси вона проходить на малій висоті, щоб помахати крилом клубним знайомим із весни.\n\nРяюскяля, де вона ночуватиме, — найжвавіший планерний центр Фінляндії. Погожого літнього пообіддя небо над його смугами заповнюють білі крила, що кружляють у термічних потоках над полями й лісами, і Айно ввічливо, але твердо попросять пильнувати.\n\n*Навігація:* з Оріпяя на схід над відкритими полями до Форсси, невеликого промислового міста на річці Лоймійокі; якщо коло вільне, пройдіть низько над аеродромом на північному сході від міста. Далі на схід над лісом до Ряюскяля. Крейсерська висота 2000 футів. У Ряюскяля чекайте планерів, лебідкових запусків і буксирувальників; уважно слухайте ефір і входьте в коло за схемою."
+      }
+    },
+    {
+      "from": "EFRY",
+      "to": "EFHA",
+      "via": [
+        {
+          "name": { "en": "Häme Castle", "uk": "Замок Гяме" },
+          "lat": 61.0035,
+          "lon": 24.4598,
+          "q": "Q1012561"
+        },
+        {
+          "name": { "en": "Tampere Cathedral", "uk": "Кафедральний собор Тампере" },
+          "lat": 61.5025,
+          "lon": 23.7697,
+          "q": "Q1236638"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 3 — Between two lakes.** The red-brick Häme Castle stands on the shore of Lake Vanajavesi in Hämeenlinna, the town where Jean Sibelius was born in 1865. Aino circles it once, then follows the chain of lakes north to Tampere, a city built on a narrow ridge between two lakes, Näsijärvi and Pyhäjärvi. The Tammerkoski rapids that drop between them powered the mills that made Tampere Finland's first industrial city.\n\nAino's sample comes from both sides of the ridge: the two lakes differ by about eighteen metres in level, and she wants to know whether they differ in life too.\n\n*Navigation:* fly north-east to Hämeenlinna and pass the castle on the lake shore, then follow the lakes and the motorway north-west to Tampere. Stay outside Tampere-Pirkkala's control zone or call for transit; overfly the city at 1,500 ft AGL or above, then head north-east to Halli. Cruise 2,500 ft. Halli is a military-built field with a long runway among forests.",
+        "uk": "**Проба 3 — Між двома озерами.** Червоноцегляний замок Гяме стоїть на березі озера Ванаявесі в Гяменлінні — місті, де 1865 року народився Ян Сібеліус. Айно робить над ним одне коло, а тоді йде ланцюгом озер на північ до Тампере — міста на вузькій гряді між двома озерами, Нясіярві та Пюгяярві. Пороги Таммеркоскі між ними крутили млини, що зробили Тампере першим промисловим містом Фінляндії.\n\nПробу Айно бере з обох боків гряди: рівні двох озер різняться приблизно на вісімнадцять метрів, і вона хоче знати, чи різниться й життя в них.\n\n*Навігація:* на північний схід до Гяменлінни, пройдіть повз замок на березі, далі вздовж озер і автомагістралі на північний захід до Тампере. Тримайтеся поза зоною аеропорту Тампере-Пірккала або запитайте транзит; над містом не нижче 1500 футів над землею, потім на північний схід до Галлі. Крейсерська висота 2500 футів. Галлі — аеродром військової побудови з довгою смугою серед лісів."
+      }
+    },
+    {
+      "from": "EFHA",
+      "to": "EFLA",
+      "via": [
+        {
+          "name": { "en": "Lake Päijänne", "uk": "Озеро Пяйянне" },
+          "lat": 61.5081,
+          "lon": 25.3791,
+          "q": "Q213769"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 4 — The capital's water.** Päijänne is the second-largest lake in Finland and one of the deepest, a long blue finger more than a hundred kilometres from north to south. It is also the tap of Helsinki: the Päijänne Water Tunnel, about 120 kilometres long and cut through bedrock, carries its water to the capital. Aino's jar from Päijänne is the one her colleagues in the city will look at most closely.\n\nShe follows the lake south, past its pine-covered islands and the narrow ridges that cross it, to Lahti and its famous ski jumps on the Salpausselkä ridge.\n\n*Navigation:* from Halli fly east to the shore of Päijänne, then follow the lake south along its western side. Near the southern end turn south-east towards Lahti; the ski jump towers on the edge of the city are visible from far away. Cruise 2,500 ft. Lahti-Vesivehmaa lies north-east of Lahti beside Lake Vesijärvi; paved runway, active club field.",
+        "uk": "**Проба 4 — Вода столиці.** Пяйянне — друге за площею озеро Фінляндії й одне з найглибших: довгий блакитний палець, що тягнеться понад сто кілометрів з півночі на південь. А ще це кран Гельсінкі: водогінний тунель Пяйянне завдовжки близько 120 кілометрів, прорубаний у скелі, несе його воду до столиці. Баночку з Пяйянне колеги в місті розглядатимуть найприскіпливіше.\n\nАйно летить уздовж озера на південь, повз соснові острови й вузькі гряди, що перетинають воду, до Лахті з його славетними трамплінами на гряді Салпаусселькя.\n\n*Навігація:* з Галлі на схід до берега Пяйянне, далі на південь уздовж західного берега озера. Біля південного краю поверніть на південний схід до Лахті — вежі трамплінів на околиці міста видно здалеку. Крейсерська висота 2500 футів. Лахті-Весівегмаа — на північному сході від Лахті біля озера Весіярві; бетонна смуга, жвавий клубний аеродром."
+      }
+    },
+    {
+      "from": "EFLA",
+      "to": "EFMI",
+      "via": [{ "airport": "EFSE", "action": "low-pass", "lat": 61.0642, "lon": 26.7956 }],
+      "briefing": {
+        "en": "**Sample 5 — The headquarters town.** East of Lahti the land changes: fewer fields, more forest, and lakes that no longer lie in neat lines but scatter in every direction. Aino passes the grass airfield at Selänpää, a favourite of aviation enthusiasts, and turns north-east to Mikkeli.\n\nMikkeli is the gateway to the Saimaa lake system. During the Second World War it was the seat of the Finnish army's general headquarters under Marshal Mannerheim, and the town remembers that period in its museums. For Aino it is simply the last dry place before the great lake.\n\n*Navigation:* from Lahti-Vesivehmaa fly east over forest and small lakes to Selänpää, a grass field near Kouvola; low pass only if the field is quiet. Then turn north-east across the woods to Mikkeli. Cruise 2,500 ft. Mikkeli airport lies on the western side of the town; paved runway, light traffic.",
+        "uk": "**Проба 5 — Місто штабу.** На схід від Лахті край змінюється: менше полів, більше лісу, а озера вже не лежать рівними рядами, а розсипаються на всі боки. Айно минає трав'яний аеродром Селянпяя, улюблений аматорами авіації, і повертає на північний схід до Міккелі.\n\nМіккелі — брама до озерної системи Саймаа. У роки Другої світової тут розташовувалася ставка фінської армії на чолі з маршалом Маннергеймом, і місто пам'ятає той час у своїх музеях. Для Айно ж це просто останнє сухе місце перед великим озером.\n\n*Навігація:* з Лахті-Весівегмаа на схід над лісами й малими озерами до Селянпяя — трав'яного поля біля Коуволи; низький проліт лише якщо там тихо. Далі на північний схід через ліси до Міккелі. Крейсерська висота 2500 футів. Аеропорт Міккелі — на західному боці міста; бетонна смуга, рух невеликий."
+      }
+    },
+    {
+      "from": "EFMI",
+      "to": "EFSA",
+      "via": [
+        {
+          "name": { "en": "Pihlajavesi", "uk": "Озеро Пігляявесі" },
+          "lat": 61.6808,
+          "lon": 28.6765,
+          "q": "Q2062505"
+        },
+        {
+          "name": { "en": "Olavinlinna Castle", "uk": "Замок Олавінлінна" },
+          "lat": 61.8637,
+          "lon": 28.9012,
+          "q": "Q251272"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 6 — The seal's labyrinth.** Saimaa is not one lake but a maze of open basins, narrow straits and some thirteen thousand islands. In its quiet waters lives the Saimaa ringed seal, one of the rarest seals in the world, left behind in fresh water when the land rose after the last Ice Age. Aino will not see a seal from the air, but the clear basin of Pihlajavesi is one of their homes, and her sample goes to the team that protects them.\n\nAt Savonlinna she photographs Olavinlinna, the castle founded in 1475 on a rock in the strait. Every summer it hosts an opera festival inside its walls.\n\n*Navigation:* fly east from Mikkeli over the lake country to the wide open waters of Pihlajavesi, then north-east to Savonlinna. Pass the castle on its island at 1,500 ft AGL or above. Cruise 2,500 ft; few emergency fields among the islands, so keep gliding distance to land. Savonlinna airport is north-east of the town.",
+        "uk": "**Проба 6 — Лабіринт нерпи.** Саймаа — не одне озеро, а лабіринт відкритих плес, вузьких проток і близько тринадцяти тисяч островів. У його тихих водах живе сайменська кільчаста нерпа, один із найрідкісніших тюленів світу, що лишився в прісній воді, коли після останнього льодовикового періоду піднявся суходіл. З повітря нерпу Айно не побачить, але прозоре плесо Пігляявесі — один із її домів, і проба піде команді, яка її оберігає.\n\nУ Савонлінні вона знімає Олавінлінну — замок, заснований 1475 року на скелі посеред протоки. Щоліта в його мурах відбувається оперний фестиваль.\n\n*Навігація:* з Міккелі на схід над озерним краєм до широких плес Пігляявесі, далі на північний схід до Савонлінни. Замок на острові проходьте не нижче 1500 футів над землею. Крейсерська висота 2500 футів; серед островів мало майданчиків для вимушеної посадки, тож тримайтеся в межах планування до суходолу. Аеропорт Савонлінни — на північному сході від міста."
+      }
+    },
+    {
+      "from": "EFSA",
+      "to": "EFJO",
+      "via": [
+        {
+          "name": { "en": "New Valamo monastery", "uk": "Новий Валаамський монастир" },
+          "lat": 62.5631,
+          "lon": 28.7906,
+          "q": "Q1776224"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 7 — Bells by the water.** North of Savonlinna the lakes narrow into long waterways, and Aino follows them to Heinävesi, where the Orthodox monastery of New Valamo stands on a lake shore among the forest. The monks came here in 1940 from the old Valamo on Lake Ladoga, bringing their icons and bells with them. The onion domes, the timber buildings and the still water make one of the calmest pictures of her whole survey.\n\nThen she turns east into North Karelia and its capital, Joensuu, at the mouth of the Pielisjoki river.\n\n*Navigation:* from Savonlinna fly north along the waterways to New Valamo on its lake shore near Heinävesi; circle once without descending low over the monastery. Then head east-north-east over forest to Joensuu. Cruise 2,500 ft. Joensuu airport lies north-west of the city by Lake Pyhäselkä; long paved runway, scheduled traffic.",
+        "uk": "**Проба 7 — Дзвони над водою.** На північ від Савонлінни озера звужуються в довгі водні шляхи, і Айно йде ними до Гейнявесі, де на березі лісового озера стоїть православний Новий Валаамський монастир. Ченці прийшли сюди 1940 року зі старого Валааму на Ладозі, принісши з собою ікони й дзвони. Цибулясті бані, дерев'яні будівлі й нерухома вода складаються в одну з найспокійніших картин її подорожі.\n\nПотім вона повертає на схід, до Північної Карелії та її столиці Йоенсуу в гирлі річки Пієлісйокі.\n\n*Навігація:* із Савонлінни на північ уздовж водних шляхів до Нового Валааму на березі озера біля Гейнявесі; зробіть одне коло, не знижуючись над монастирем. Далі на схід-північний схід над лісом до Йоенсуу. Крейсерська висота 2500 футів. Аеропорт Йоенсуу — на північному заході від міста біля озера Пюгяселькя; довга бетонна смуга, регулярні рейси."
+      }
+    },
+    {
+      "from": "EFJO",
+      "to": "EFLN",
+      "via": [
+        {
+          "name": { "en": "Koli hills", "uk": "Пагорби Колі" },
+          "lat": 63.0944,
+          "lon": 29.8086,
+          "q": "Q13360737"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 8 — The national view.** At the end of the 19th century Finnish painters, writers and composers travelled to Koli to look down from its hills over Lake Pielinen. Eero Järnefelt painted the view again and again, and it became one of the great images of the Finnish landscape. Today it is a national park.\n\nAino flies beside the hills rather than over them, at the height where the painters once stood, and photographs the lake islands stretching away to the north. Her jar comes from the shore below Koli, the clearest water so far.\n\n*Navigation:* from Joensuu fly north along the western shore of Pielinen. The Koli hills rise steeply from the lake; pass them on the lake side at 2,500 ft or above, keeping well clear of the summit. Continue north over the lake to Nurmes. Lieksa-Nurmes airfield lies between the two towns; paved runway, no tower.",
+        "uk": "**Проба 8 — Краєвид нації.** Наприкінці XIX століття фінські художники, письменники й композитори їздили на Колі, щоб дивитися з його пагорбів на озеро Пієлинен. Ееро Ярнефельт малював цей краєвид знову й знову, і він став одним із головних образів фінської природи. Нині це національний парк.\n\nАйно летить уздовж пагорбів, а не над ними, — на тій висоті, де колись стояли художники, — і знімає острови, що тягнуться на північ. Проба з берега під Колі — найпрозоріша вода досі.\n\n*Навігація:* з Йоенсуу на північ уздовж західного берега Пієлинена. Пагорби Колі круто здіймаються над озером; проходьте їх з боку води на висоті не нижче 2500 футів, тримаючись подалі від вершини. Далі на північ над озером до Нурмеса. Аеродром Лієкса-Нурмес — між двома містами; бетонна смуга, без вежі."
+      }
+    },
+    {
+      "from": "EFLN",
+      "to": "EFKI",
+      "via": [
+        {
+          "name": { "en": "Nuasjärvi", "uk": "Озеро Нуасярві" },
+          "lat": 64.1511,
+          "lon": 28.0874,
+          "q": "Q1394566"
+        },
+        {
+          "name": { "en": "Kajaani Castle ruins", "uk": "Руїни Каяанського замку" },
+          "lat": 64.2291,
+          "lon": 27.7329,
+          "q": "Q2628629"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 9 — The doctor who collected songs.** In 1833 a young doctor named Elias Lönnrot became district physician in Kajaani. Between his rounds he travelled east into Karelia and wrote down the old songs of rune singers, and from them he put together the Kalevala, first published in 1835, the epic that gave Finland a voice of its own.\n\nAino flies into Kainuu over endless forest and the long lake Nuasjärvi, then finds the ruins of Kajaani Castle on an island in the rapids of the Kajaaninjoki, right in the middle of the town.\n\n*Navigation:* from Lieksa-Nurmes fly north-west over forest and bog, following the waterways to Nuasjärvi, then along the lake west to Kajaani. The castle ruins sit on a river island in the centre; pass at 1,500 ft AGL or above. Cruise 2,500 ft. Kajaani airport lies north-west of the town; long paved runway.",
+        "uk": "**Проба 9 — Лікар, що збирав пісні.** 1833 року молодий лікар Еліас Леннрот став повітовим лікарем у Каяані. Між обходами хворих він вирушав на схід, до Карелії, і записував старовинні пісні рунічних співців, а з них склав «Калевалу», вперше видану 1835 року, — епос, що дав Фінляндії власний голос.\n\nАйно влітає в Кайнуу над безкраїм лісом і довгим озером Нуасярві, а тоді знаходить руїни Каяанського замку на острові серед порогів річки Каяанійокі, просто в центрі міста.\n\n*Навігація:* з Лієкса-Нурмеса на північний захід над лісами й болотами, уздовж водних шляхів до Нуасярві, далі вздовж озера на захід до Каяані. Руїни замку — на річковому острові в центрі; проходьте не нижче 1500 футів над землею. Крейсерська висота 2500 футів. Аеропорт Каяані — на північному заході від міста; довга бетонна смуга."
+      }
+    },
+    {
+      "from": "EFKI",
+      "to": "EFAH",
+      "via": [
+        {
+          "name": { "en": "Oulujärvi", "uk": "Озеро Оулуярві" },
+          "lat": 64.3091,
+          "lon": 27.2681,
+          "q": "Q580019"
+        },
+        { "airport": "EFVL", "action": "low-pass", "lat": 64.5019, "lon": 26.76 }
+      ],
+      "briefing": {
+        "en": "**Sample 10 — The Sea of Kainuu.** Oulujärvi is so wide that locals call it the Sea of Kainuu. On a windy day it raises real waves, and its sandy beaches and the long Manamansalo island look more like a coast than a lake. All its water leaves through one river, the Oulujoki, which once carried tar boats down to the Gulf of Bothnia and now turns the turbines of a chain of power stations.\n\nAino crosses the lake, passes the little grass field at Vaala where the river begins, and follows the Oulujoki towards the sea.\n\n*Navigation:* from Kajaani fly west over Oulujärvi; over the open lake keep enough height to glide to the shore (2,500–3,000 ft). Low pass at Vaala at the lake's western outlet, then follow the Oulujoki river west to Ahmosuo south-east of Oulu. Ahmosuo is a narrow paved club strip in flat bog country; stay clear of Oulu's control zone.",
+        "uk": "**Проба 10 — Море Кайнуу.** Оулуярві таке широке, що місцеві звуть його морем Кайнуу. У вітряний день воно здіймає справжні хвилі, а піщані пляжі й довгий острів Манамансало більше схожі на узбережжя, ніж на озеро. Уся його вода витікає однією річкою, Оулуйокі, яка колись несла човни з дьогтем до Ботнічної затоки, а нині крутить турбіни цілого ланцюжка електростанцій.\n\nАйно перетинає озеро, минає маленьке трав'яне поле у Ваала, де починається річка, і йде вздовж Оулуйокі до моря.\n\n*Навігація:* з Каяані на захід над Оулуярві; над відкритою водою тримайте висоту, з якої можна спланувати до берега (2500–3000 футів). Низький проліт над Ваала біля західного витоку, далі вздовж річки Оулуйокі на захід до Агмосуо на південному сході від Оулу. Агмосуо — вузька бетонна клубна смуга серед рівнинних боліт; оминайте контрольовану зону Оулу."
+      }
+    },
+    {
+      "from": "EFAH",
+      "to": "EFRO",
+      "via": [
+        {
+          "name": { "en": "Oulu Cathedral", "uk": "Кафедральний собор Оулу" },
+          "lat": 65.0062,
+          "lon": 25.4585,
+          "q": "Q1257632"
+        },
+        { "airport": "EFML", "action": "low-pass", "lat": 65.3, "lon": 25.4167 },
+        { "airport": "EFRU", "action": "low-pass", "lat": 65.9731, "lon": 26.3653 }
+      ],
+      "briefing": {
+        "en": "**Sample 11 — Crossing the circle.** Oulu grew rich on tar: for centuries pine tar from the forests of the north was floated down the rivers and shipped from here across Europe. Aino passes the tall white cathedral by the river mouth and the shore of the Gulf of Bothnia, then turns north-east into the vast bogs and forests that lead to Lapland.\n\nShe greets the small field at Ii and the airstrip at Ranua, home of a well-known arctic wildlife park, and lands at Rovaniemi, almost exactly on the Arctic Circle. The town was burnt in 1944 and rebuilt to a plan by Alvar Aalto.\n\n*Navigation:* from Ahmosuo fly north-west to the Oulu river mouth; transit Oulu's control zone with permission or skirt it to the east. Follow the coast north to Ii, then turn north-east over bogland to Ranua and on to Rovaniemi on the Kemijoki. Cruise 3,000 ft; few roads, so plan fuel carefully. Rovaniemi has a long runway and scheduled traffic.",
+        "uk": "**Проба 11 — Через полярне коло.** Оулу розбагатів на дьогті: століттями сосновий дьоготь із північних лісів сплавляли річками й звідси везли кораблями по всій Європі. Айно минає високий білий собор біля гирла річки й берег Ботнічної затоки, а тоді повертає на північний схід — у неозорі болота й ліси, що ведуть до Лапландії.\n\nВона вітає маленьке поле в Ії та смугу в Рануа, відомому своїм арктичним зоопарком, і сідає в Рованіємі, майже точно на полярному колі. 1944 року місто згоріло, а відбудували його за планом Алвара Аалто.\n\n*Навігація:* з Агмосуо на північний захід до гирла річки Оулу; контрольовану зону Оулу перетинайте з дозволу або оминайте зі сходу. Уздовж узбережжя на північ до Ії, далі на північний схід над болотами до Рануа й до Рованіємі на річці Кемійокі. Крейсерська висота 3000 футів; доріг мало, тож пальне плануйте з запасом. У Рованіємі довга смуга й регулярні рейси."
+      }
+    },
+    {
+      "from": "EFRO",
+      "to": "EFSO",
+      "via": [
+        {
+          "name": { "en": "Luosto fell", "uk": "Сопка Луосто" },
+          "lat": 67.14,
+          "lon": 26.8967,
+          "q": "Q1255080"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 12 — The first fells.** North of Rovaniemi the forest begins to rise into rounded fells, worn down by ice ages into gentle domes. Luosto is one of the first of them, a low ridge with a ski slope and the amethyst mine on its flank. Aino flies past it under a sun that, at midsummer, simply circles the sky instead of setting.\n\nSodankylä, her stop, is a small town with two famous institutions: a geophysical observatory that has measured the northern sky for more than a century, and the Midnight Sun Film Festival, where films play through the bright night.\n\n*Navigation:* from Rovaniemi fly north-east along the Kemijoki valley and then north over forest to Luosto; pass the fell on its western side, well clear of the summit. Continue north-west to Sodankylä on the Kitinen river. Cruise 3,000 ft. Sodankylä airfield lies close to the town; paved runway, no services at night.",
+        "uk": "**Проба 12 — Перші сопки.** На північ від Рованіємі ліс починає здійматися округлими сопками, які льодовикові періоди стерли до лагідних куполів. Луосто — одна з перших: невисокий хребет із гірськолижним схилом і копальнею аметистів на боці. Айно пролітає повз неї під сонцем, яке в розпал літа не сідає, а лише ходить колом по небу.\n\nСоданкюля, де вона зупиняється, — невелике містечко з двома славетними закладами: геофізичною обсерваторією, що понад століття вимірює північне небо, і кінофестивалем Опівнічного сонця, де фільми крутять крізь світлу ніч.\n\n*Навігація:* з Рованіємі на північний схід долиною Кемійокі, далі на північ над лісом до Луосто; сопку проходьте із західного боку, подалі від вершини. Далі на північний захід до Соданкюля на річці Кітінен. Крейсерська висота 3000 футів. Аеродром Соданкюля — поруч із містом; бетонна смуга, вночі без обслуговування."
+      }
+    },
+    {
+      "from": "EFSO",
+      "to": "EFKT",
+      "via": [
+        {
+          "name": { "en": "Aakenustunturi", "uk": "Сопка Аакенустунтурі" },
+          "lat": 67.6917,
+          "lon": 24.4656,
+          "q": "Q1571816"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 13 — Bogs with a view.** Between Sodankylä and Kittilä lie some of the largest open bogs in Finland, aapa mires striped with pools and ridges like a fingerprint. From the air they are the strangest landscape of the survey, and for Aino the most important: these mires feed the rivers of Lapland and hold enormous amounts of carbon.\n\nShe photographs them in long strips, then swings west to the lone fell Aakenustunturi near Kittilä, part of the Pallas-Yllästunturi national park.\n\n*Navigation:* fly west from Sodankylä over the mires and forest, keeping a good height for gliding (3,000 ft or more); there are almost no roads in places. Pass Aakenustunturi on its southern side, then turn east back to Kittilä on the Ounasjoki river. Kittilä has a long runway serving the Levi ski resort; expect scheduled traffic in season.",
+        "uk": "**Проба 13 — Болота з краєвидом.** Між Соданкюля й Кіттіля лежать одні з найбільших відкритих боліт Фінляндії — аапа-болота, посмуговані озерцями й гривками, наче відбиток пальця. З повітря це найдивніший краєвид подорожі, а для Айно — найважливіший: ці болота живлять річки Лапландії й зберігають величезні запаси вуглецю.\n\nВона знімає їх довгими смугами, а тоді повертає на захід до самотньої сопки Аакенустунтурі біля Кіттіля, що входить до національного парку Паллас-Юлластунтурі.\n\n*Навігація:* із Соданкюля на захід над болотами й лісом, тримаючи висоту для планування (від 3000 футів); подекуди доріг майже немає. Аакенустунтурі проходьте з південного боку, далі поверніть на схід назад до Кіттіля на річці Оунасйокі. У Кіттіля довга смуга, що обслуговує гірськолижний курорт Леві; в сезон чекайте регулярних рейсів."
+      }
+    },
+    {
+      "from": "EFKT",
+      "to": "EFET",
+      "via": [
+        {
+          "name": { "en": "Pallastunturi", "uk": "Сопки Палластунтурі" },
+          "lat": 68.0747,
+          "lon": 24.0539,
+          "q": "Q3361507"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 14 — The cleanest air.** The Pallas fells form a long chain of bare summits above the treeline. The air here is among the cleanest measured anywhere in Europe, and scientists keep a monitoring station on one of the fells. Aino has a colleague up there who has promised to wave a red jacket.\n\nBeyond Pallas the land opens into the wide upland of Enontekiö, where reindeer graze on the fells and the village of Hetta sits on the shore of Ounasjärvi. This is Sámi country, and from here the road continues north to Kilpisjärvi and the highest fells of Finland.\n\n*Navigation:* from Kittilä fly north-west along the Ounasjoki and the road towards Pallas. Pass the fells on their eastern side, well clear of the summits (they rise above 2,600 ft), then continue north-west to Enontekiö. Cruise 3,500–4,000 ft. Enontekiö airport is at Hetta; long paved runway, very quiet outside the ski season.",
+        "uk": "**Проба 14 — Найчистіше повітря.** Сопки Паллас — довгий ланцюг голих вершин понад межею лісу. Повітря тут одне з найчистіших, які будь-де вимірювали в Європі, і на одній із сопок науковці тримають станцію моніторингу. Там працює колега Айно, який пообіцяв помахати червоною курткою.\n\nЗа Палласом край розгортається в широке нагір'я Енонтекіо, де на сопках пасуться північні олені, а село Гетта стоїть на березі Оунасярві. Це земля саамів, і звідси дорога веде далі на північ, до Кілпісярві й найвищих сопок Фінляндії.\n\n*Навігація:* з Кіттіля на північний захід уздовж Оунасйокі й дороги до Палласу. Сопки проходьте зі східного боку, подалі від вершин (вони здіймаються понад 2600 футів), далі на північний захід до Енонтекіо. Крейсерська висота 3500–4000 футів. Аеропорт Енонтекіо — в Гетті; довга бетонна смуга, поза лижним сезоном дуже тихо."
+      }
+    },
+    {
+      "from": "EFET",
+      "to": "EFIV",
+      "via": [
+        {
+          "name": { "en": "Ukonsaari island, Lake Inari", "uk": "Острів Уконсаарі, озеро Інарі" },
+          "lat": 68.9388,
+          "lon": 27.2923,
+          "q": "Q390151"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 15 — The sacred island.** The last leg crosses the empty heart of Lapland: fells, rivers and forests without a single town, all the way to Lake Inari, the third-largest lake in Finland, scattered with some three thousand islands. On one of them, the rocky Ukonsaari, the Sámi made offerings for centuries; it is still a protected sacred place.\n\nAino circles it at a respectful distance and takes her last photograph, then lands at Ivalo. Fifteen jars, from the faintly salty Baltic to the clear water of the north. The midnight sun lights her way to the hotel at two in the morning.\n\n*Navigation:* from Enontekiö fly east-north-east over remote wilderness; very few roads, so carry spare fuel and keep at least 3,500 ft. Reach Lake Inari north of Inari village and pass Ukonsaari without circling low; then turn south along the lake to Ivalo. Ivalo airport lies south of the village beside the Ivalojoki; long paved runway.",
+        "uk": "**Проба 15 — Священний острів.** Останній етап перетинає порожнє серце Лапландії: сопки, річки й ліси без жодного міста аж до озера Інарі — третього за площею у Фінляндії, всипаного трьома тисячами островів. На одному з них, скелястому Уконсаарі, саами століттями складали пожертви; це й досі охоронне священне місце.\n\nАйно обходить його на шанобливій відстані, робить останній знімок і сідає в Івало. П'ятнадцять баночок — від ледь солонуватої Балтики до прозорої води півночі. Опівнічне сонце освітлює їй дорогу до готелю о другій ночі.\n\n*Навігація:* з Енонтекіо на схід-північний схід над глухою дикою місцевістю; доріг дуже мало, тож беріть запас пального й тримайте не нижче 3500 футів. Вийдіть до озера Інарі на північ від селища Інарі й пройдіть повз Уконсаарі, не кружляючи низько; потім на південь уздовж озера до Івало. Аеропорт Івало — на південь від селища біля річки Івалойокі; довга бетонна смуга."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Elias_L%C3%B6nnrot",
+    "https://en.wikipedia.org/wiki/Olavinlinna",
+    "https://en.wikipedia.org/wiki/New_Valamo"
+  ]
+}

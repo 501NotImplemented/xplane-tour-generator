@@ -1,0 +1,224 @@
+{
+  "id": "world-vfr-pl",
+  "countries": ["PL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Poland: Eye in the Sky over the Vistula",
+    "uk": "Польща: Око в небі над Віслою"
+  },
+  "summary": {
+    "en": "Tomek has decided to paddle the whole Vistula, from the mountain springs to the Baltic. His sister Marta, a club pilot, promises to fly above him all the way. Eleven legs from the Tatra foothills past Kraków, Warsaw, Toruń and Malbork to the Hel Peninsula.",
+    "uk": "Томек вирішив пропливти байдаркою всю Віслу — від гірських джерел до Балтики. Його сестра Марта, клубна пілотеса, обіцяє летіти над ним усю дорогу. Одинадцять етапів від підніжжя Татр повз Краків, Варшаву, Торунь і Мальборк до півострова Гель."
+  },
+  "story": {
+    "en": "Every family has one dreamer. In the Nowak family it is Tomek, who announced one Sunday dinner that he would paddle the Vistula from its source to the sea. The Vistula is the longest river in Poland, more than a thousand kilometres from the slopes of Barania Góra in the Silesian Beskids to the Bay of Gdańsk. His mother went pale. His sister Marta, who flies a high-wing club aircraft out of a small field near Nowy Sącz, simply said: \"Then I'll be your eye in the sky.\"\n\nThe deal is made. Tomek paddles; Marta flies ahead, checks the weirs and the shallows, reports the weather and finds him a campsite for the night. Every few days she lands at the nearest airfield, takes a bus or a bike to the river bank and brings him dry socks and fresh bread.\n\nThe river shows them Poland from the inside. It is a young mountain stream under Czantoria, a royal river below Wawel, a wide and wild one between the sandbanks of Sandomierz and Kazimierz Dolny, a city river in Warsaw. It flows past the hill of Płock, once a royal seat, through the Gothic streets of Toruń where Copernicus was born, below the granaries of Grudziądz, and near the vast red castle of the Teutonic Knights at Malbork. Finally it breaks through the cut at Świbno straight into the Baltic.\n\nMarta's tour begins with a prologue in the Pieniny mountains and ends on the long thin finger of the Hel Peninsula, where brother and sister finally meet on the same beach. Fly the legs in order and keep an eye on the little red kayak below.",
+    "uk": "У кожній родині є свій мрійник. У родині Новаків це Томек, який одного недільного обіду оголосив, що пропливе Віслою від витоку до моря. Вісла — найдовша річка Польщі: понад тисячу кілометрів від схилів Бараньої Гури в Сілезьких Бескидах до Гданської затоки. Мама зблідла. А сестра Марта, що літає на клубному високоплані з маленького поля біля Нового Сонча, просто сказала: «Тоді я буду твоїм оком у небі».\n\nДомовилися. Томек гребе; Марта летить попереду, перевіряє греблі й мілини, повідомляє погоду й шукає йому місце для ночівлі. Що кілька днів вона сідає на найближчому аеродромі, автобусом чи велосипедом дістається до берега й привозить йому сухі шкарпетки та свіжий хліб.\n\nРіка показує їм Польщу зсередини. Під Чанторією це молодий гірський потік, під Вавелем — королівська річка, між піщаними косами Сандомира й Казімежа-Дольного — широка й дика, у Варшаві — міська. Вона тече повз пагорб Плоцька, колишньої королівської резиденції, крізь готичні вулиці Торуня, де народився Коперник, під зерносховищами Грудзьондза й неподалік величезного червоного замку тевтонських лицарів у Мальборку. А наприкінці проривається каналом у Свібно просто в Балтику.\n\nМартин тур починається прологом у горах П'єніни й закінчується на довгому тонкому пальці півострова Гель, де брат і сестра нарешті зустрічаються на одному пляжі. Пролетіть етапи по черзі й не випускайте з очей маленьку червону байдарку внизу."
+  },
+  "legs": [
+    {
+      "from": "EPNL",
+      "to": "EPNT",
+      "via": [
+        {
+          "name": { "en": "Pieniny National Park", "uk": "Національний парк П'єніни" },
+          "lat": 49.4,
+          "lon": 20.4569,
+          "q": "Q1783680"
+        }
+      ],
+      "briefing": {
+        "en": "**Prologue — The rehearsal.** Before the real journey Tomek wants a test, and Marta wants to see how a kayak looks from the air. They choose the Dunajec gorge in the Pieniny, where the river cuts a deep winding canyon through white limestone cliffs. Wooden rafts poled by highlanders in embroidered waistcoats have carried visitors through the gorge for generations.\n\nMarta circles above the cliffs, finds the tiny red dot among the rafts, and decides it works. Then she flies west to Nowy Targ, the capital of the Podhale highlands, with the Tatra peaks filling the windscreen.\n\n*Navigation:* from Łososina Dolna fly south up the Dunajec valley past the Rożnów and Czorsztyn reservoirs. Pass the Pieniny gorge at 1,500 ft AGL or above; the cliffs and the border lie close together, so stay on the Polish side. Turn west along the Podhale valley to Nowy Targ. Cruise 4,000 ft. Nowy Targ has a long grass runway at about 2,000 ft elevation; mountain winds can be gusty.",
+        "uk": "**Пролог — Репетиція.** Перед справжньою подорожжю Томек хоче випробування, а Марта — подивитися, як байдарка виглядає з повітря. Вони обирають ущелину Дунайця в П'єнінах, де річка прорізає глибокий звивистий каньйон крізь білі вапнякові скелі. Дерев'яні плоти, якими керують гуралі в гаптованих камізельках, возять туристів ущелиною вже багато поколінь.\n\nМарта кружляє над скелями, знаходить серед плотів крихітну червону цятку й вирішує: працює. Тоді летить на захід до Нового Торга, столиці Підгалля, а вершини Татр заповнюють усе лобове скло.\n\n*Навігація:* з Лососіни-Дольної на південь долиною Дунайця повз Рожнувське й Чорштинське водосховища. Ущелину П'єнін проходьте не нижче 1500 футів над землею; скелі й кордон тут поруч, тож тримайтеся польського боку. Поверніть на захід долиною Підгалля до Нового Торга. Крейсерська висота 4000 футів. У Новому Торзі довга трав'яна смуга на висоті близько 2000 футів; гірський вітер буває поривчастим."
+      }
+    },
+    {
+      "from": "EPNT",
+      "to": "EPKW",
+      "via": [
+        {
+          "name": { "en": "Babia Góra", "uk": "Баб'я Гура" },
+          "lat": 49.5731,
+          "lon": 19.5306,
+          "q": "Q595780"
+        },
+        {
+          "name": { "en": "Czantoria Wielka", "uk": "Чанторія Велика" },
+          "lat": 49.6788,
+          "lon": 18.8047,
+          "q": "Q1305490"
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 1 — The source.** The Vistula is born on the slopes of Barania Góra as two little streams, the White and the Black Vistula, which join above the town of Wisła. Tomek starts where the stream is just deep enough to float a kayak, and Marta flies over the Beskids to see him off.\n\nOn the way she passes Babia Góra, at 1,725 metres the highest peak of the Beskids, famous for weather that changes in minutes. Then she follows the young river past the town of Wisła and the ridge of Czantoria above Ustroń, and lands near Bielsko-Biała, a city known for the gliders built in its factories.\n\n*Navigation:* from Nowy Targ fly north-west; pass Babia Góra well to its northern side, never over the summit, and watch for cloud on the ridge. Continue west over the Beskid valleys to Czantoria and the upper Vistula at Ustroń, then turn north-east to Kaniów. Cruise 5,000 ft over the mountains. Kaniów lies near the Goczałkowice reservoir; paved runway, busy club and glider traffic.",
+        "uk": "**Вигин 1 — Витік.** Вісла народжується на схилах Бараньої Гури двома струмками, Білою та Чорною Вісельками, що зливаються над містечком Вісла. Томек стартує там, де потік щойно стає досить глибоким для байдарки, а Марта летить над Бескидами, щоб його провести.\n\nДорогою вона минає Баб'ю Гуру — найвищу вершину Бескидів (1725 метрів), відому погодою, що міняється за лічені хвилини. Потім іде за молодою річкою повз Віслу й хребет Чанторії над Устронем і сідає біля Бельсько-Бяли — міста, відомого планерами з його заводів.\n\n*Навігація:* з Нового Торга на північний захід; Баб'ю Гуру обходьте з півночі, ніколи над вершиною, і стежте за хмарами на хребті. Далі на захід над бескидськими долинами до Чанторії й верхньої Вісли біля Устроня, потім на північний схід до Канюва. Крейсерська висота над горами 5000 футів. Канюв — біля Гочалковицького водосховища; бетонна смуга, жвавий клубний і планерний рух."
+      }
+    },
+    {
+      "from": "EPKW",
+      "to": "EPKP",
+      "via": [
+        {
+          "name": { "en": "Tenczyn Castle", "uk": "Замок Теньчин" },
+          "lat": 50.1022,
+          "lon": 19.5818,
+          "q": "Q6380677"
+        },
+        {
+          "name": { "en": "Wawel Castle", "uk": "Королівський замок на Вавелі" },
+          "lat": 50.0544,
+          "lon": 19.9366,
+          "q": "Q18820"
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 2 — Under the royal hill.** The river grows quickly as it leaves the mountains, and in a few days Tomek is paddling through Kraków. Marta wants to see him pass below Wawel, the limestone hill where the royal castle and the cathedral stand. Polish kings were crowned and buried in that cathedral, and Kraków remained the royal capital until the court moved to Warsaw around the end of the 16th century.\n\nOn the way she passes the ruins of Tenczyn Castle on a wooded hill west of the city, one of the Eagles' Nests that once guarded the road between Kraków and Silesia.\n\n*Navigation:* from Kaniów fly east along the Vistula valley past Oświęcim, then to the ruins of Tenczyn. Kraków-Balice's control zone covers the area: call for a transit, pass Wawel at 1,500 ft AGL or above as cleared, then continue east to Pobiednik. Cruise 2,000 ft. Pobiednik is a grass field east of Kraków near the Vistula.",
+        "uk": "**Вигин 2 — Під королівським пагорбом.** Виходячи з гір, річка швидко росте, і за кілька днів Томек уже гребе через Краків. Марта хоче побачити, як він пропливає під Вавелем — вапняковим пагорбом, де стоять королівський замок і собор. У цьому соборі коронували й ховали польських королів, а Краків лишався королівською столицею, доки двір не переїхав до Варшави близько кінця XVI століття.\n\nДорогою вона минає руїни замку Теньчин на лісистому пагорбі на захід від міста — одного з Орлиних гнізд, що колись стерегли шлях між Краковом і Сілезією.\n\n*Навігація:* з Канюва на схід долиною Вісли повз Освенцим, далі до руїн Теньчина. Тут діє контрольована зона Кракова-Баліце: запитайте транзит, пройдіть над Вавелем не нижче 1500 футів над землею, як дозволять, і летіть на схід до Победника. Крейсерська висота 2000 футів. Победник — трав'яне поле на схід від Кракова біля Вісли."
+      }
+    },
+    {
+      "from": "EPKP",
+      "to": "EPST",
+      "via": [
+        {
+          "name": {
+            "en": "Church of St James, Sandomierz",
+            "uk": "Домініканський костел святого Якова, Сандомир"
+          },
+          "lat": 50.6771,
+          "lon": 21.7444,
+          "q": "Q1415136"
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 3 — The wild middle river.** Below Kraków the Vistula turns north-east and becomes a lowland river, wide and braided, with sandbanks, willow islands and long empty stretches. Tomek loves it. Marta spends this leg reading the river for him: where the main channel runs, where the shallows are, where a tributary pours in.\n\nAt Sandomierz the old town stands on a hill high above the river, crowned by the town hall and churches. The Dominican church of St James, one of the oldest brick churches in Poland, dates from the 13th century. Marta lands at Turbia, a grass field in the forests south-east of the town.\n\n*Navigation:* from Pobiednik follow the Vistula north-east across the flat valley, past the confluence with the Dunajec and the Nida. Pass Sandomierz on its hill at 1,500 ft AGL or above, then turn south-east over the San valley to Turbia near Stalowa Wola. Cruise 2,500 ft. Turbia is an unpaved club strip; check its condition after rain.",
+        "uk": "**Вигин 3 — Дика середня річка.** Нижче Кракова Вісла повертає на північний схід і стає рівнинною — широкою, розгалуженою, з піщаними косами, вербовими острівцями й довгими безлюдними плесами. Томекові це до вподоби. Марта на цьому етапі читає для нього річку: де головне русло, де мілини, де впадає притока.\n\nУ Сандомирі старе місто стоїть на пагорбі високо над річкою, увінчане ратушею й храмами. Домініканський костел святого Якова — один із найстаріших цегляних храмів Польщі — постав у XIII столітті. Марта сідає в Турбії, трав'яному полі серед лісів на південному сході від міста.\n\n*Навігація:* з Победника вздовж Вісли на північний схід над рівною долиною, повз гирла Дунайця й Ниди. Сандомир на пагорбі проходьте не нижче 1500 футів над землею, потім поверніть на південний схід над долиною Сяну до Турбії біля Сталевої Волі. Крейсерська висота 2500 футів. Турбія — ґрунтова клубна смуга; після дощу перевірте її стан."
+      }
+    },
+    {
+      "from": "EPST",
+      "to": "EPDE",
+      "via": [
+        {
+          "name": { "en": "Kazimierz Dolny", "uk": "Казімеж-Дольний" },
+          "lat": 51.3225,
+          "lon": 21.9469
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 4 — The painters' town and the eaglets.** North of Sandomierz the Vistula cuts through a gap in the loess hills, and in the gap lies Kazimierz Dolny, a small Renaissance town of granaries, a market square and a castle ruin above the river. Painters have come here for more than a century for the light on the water. Tomek pulls his kayak onto the sand below the town for a day of rest.\n\nMarta flies on to Dęblin, a name every Polish pilot knows. The air force academy there, nicknamed the School of Eaglets, has trained military pilots since the 1920s.\n\n*Navigation:* from Turbia fly north to the Vistula and follow it downstream past Annopol and Józefów. Kazimierz Dolny sits on the right bank where the river runs between high wooded slopes; pass at 1,500 ft AGL or above. Continue down the river to Dęblin. Cruise 2,500 ft. Dęblin is a military airfield: arrange your arrival in advance and follow controller instructions.",
+        "uk": "**Вигин 4 — Місто художників і орлята.** На північ від Сандомира Вісла прорізає пролом у лесових пагорбах, і в ньому лежить Казімеж-Дольний — маленьке ренесансне місто зерносховищ, ринкової площі й руїн замку над річкою. Художники приїздять сюди понад століття заради світла на воді. Томек витягає байдарку на пісок під містом і влаштовує день відпочинку.\n\nМарта летить далі, до Демблина — назви, яку знає кожен польський пілот. Тамтешня академія повітряних сил, прозвана Школою орлят, готує військових льотчиків із 1920-х років.\n\n*Навігація:* з Турбії на північ до Вісли й униз за течією повз Аннополь і Юзефув. Казімеж-Дольний — на правому березі, де річка тече між високими лісистими схилами; проходьте не нижче 1500 футів над землею. Далі вниз річкою до Демблина. Крейсерська висота 2500 футів. Демблин — військовий аеродром: погодьте прибуття заздалегідь і виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "EPDE",
+      "to": "EPBC",
+      "via": [
+        {
+          "name": { "en": "Royal Castle, Warsaw", "uk": "Королівський замок у Варшаві" },
+          "lat": 52.2478,
+          "lon": 21.0142,
+          "q": "Q756098"
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 5 — The city river.** Warsaw is the only European capital where a great river still runs with wild banks: sandy beaches and willow thickets on one side, the Old Town on its escarpment on the other. Tomek paddles under the bridges in the evening light while Marta, cleared through the control zone, sees the whole city at once.\n\nThe Royal Castle above the river was blown up during the Second World War and rebuilt from the ruins in the 1970s and 1980s, together with the Old Town around it, which is now a UNESCO World Heritage Site.\n\n*Navigation:* from Dęblin follow the Vistula north-west through the flat valley. Warsaw's airspace is busy: request a transit from Warsaw Chopin well in advance, follow the river through the city as cleared and pass the Royal Castle on the left bank at the assigned altitude. Then turn west to Babice. Cruise 2,000 ft or as cleared. Babice is Warsaw's general aviation airfield in the western suburbs.",
+        "uk": "**Вигин 5 — Міська річка.** Варшава — єдина європейська столиця, де велика річка досі тече з дикими берегами: з одного боку піщані пляжі й вербові хащі, з другого — Старе Місто на крутому березі. Томек гребе під мостами у вечірньому світлі, а Марта, отримавши дозвіл на проліт через зону, бачить усе місто одразу.\n\nКоролівський замок над річкою підірвали під час Другої світової, а в 1970–1980-х роках відбудували з руїн разом зі Старим Містом довкола, яке нині входить до Світової спадщини ЮНЕСКО.\n\n*Навігація:* з Демблина вздовж Вісли на північний захід рівною долиною. Повітряний простір Варшави жвавий: запитайте транзит у Варшави-Шопена заздалегідь, ідіть над річкою через місто, як дозволять, і пройдіть повз Королівський замок на лівому березі на призначеній висоті. Потім на захід до Бабіце. Крейсерська висота 2000 футів або як дозволять. Бабіце — аеродром авіації загального призначення на західній околиці Варшави."
+      }
+    },
+    {
+      "from": "EPBC",
+      "to": "EPPL",
+      "via": [
+        {
+          "name": { "en": "Site of the Warsaw radio mast", "uk": "Місце Варшавської радіощогли" },
+          "lat": 52.3678,
+          "lon": 19.8025,
+          "q": "Q1121720"
+        },
+        {
+          "name": { "en": "Płock Cathedral", "uk": "Плоцький собор" },
+          "lat": 52.5411,
+          "lon": 19.6898,
+          "q": "Q1434756"
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 6 — The tallest thing that ever stood.** West of Warsaw the river is broad and slow, and Marta has time for a detour. Near Gąbin, in open fields, stood the Warsaw radio mast. Finished in 1974 and 646 metres tall, it was the tallest structure in the world until it collapsed in August 1991. Today only its foundations and the remaining buildings mark the spot, and pilots of the region still point it out.\n\nThen Płock, on its high bank above the Vistula. In the late 11th and early 12th centuries it was the seat of the Polish rulers, and the cathedral on Tumskie Hill holds the tombs of two of them.\n\n*Navigation:* from Babice fly west over the Kampinos forest, keeping clear of the Modlin control zone to the north, then across farmland to the mast site near Gąbin. Turn north-west to the Vistula and pass Płock's cathedral hill at 1,500 ft AGL or above. Cruise 2,500 ft. Płock airfield lies north of the city; grass runway.",
+        "uk": "**Вигин 6 — Найвище, що будь-коли стояло.** На захід від Варшави річка широка й повільна, і Марта має час на гак. Біля Гомбіна, серед відкритих полів, стояла Варшавська радіощогла. Збудована 1974 року, заввишки 646 метрів, вона була найвищою спорудою світу, доки не впала в серпні 1991 року. Нині це місце позначають лише фундаменти й уцілілі будівлі, і місцеві пілоти досі показують його гостям.\n\nДалі Плоцьк на високому березі над Віслою. Наприкінці XI — на початку XII століття тут була резиденція польських володарів, а в соборі на Тумському пагорбі — гробниці двох із них.\n\n*Навігація:* з Бабіце на захід над Кампіноською пущею, оминаючи зону Модліна на півночі, далі над полями до місця щогли біля Гомбіна. Поверніть на північний захід до Вісли й пройдіть Тумський пагорб у Плоцьку не нижче 1500 футів над землею. Крейсерська висота 2500 футів. Аеродром Плоцька — на північ від міста; трав'яна смуга."
+      }
+    },
+    {
+      "from": "EPPL",
+      "to": "EPTO",
+      "via": [
+        { "airport": "EPWK", "action": "low-pass", "lat": 52.5846, "lon": 19.0155 },
+        {
+          "name": { "en": "Leaning Tower of Toruń", "uk": "Крива вежа в Торуні" },
+          "lat": 53.0083,
+          "lon": 18.6022,
+          "q": "Q2234463"
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 7 — Gingerbread and planets.** Below Płock the river becomes a long lake: the Włocławek dam, finished in 1970, holds back the Vistula for dozens of kilometres. Tomek grumbles about paddling without a current and the wind on the open water; Marta finds him the sheltered side and greets the small airfield at Włocławek with a low pass.\n\nToruń is the reward. Its Gothic old town on the riverbank is a UNESCO World Heritage Site, and in one of its narrow houses Nicolaus Copernicus was born in 1473. The town is also famous for gingerbread and for a medieval tower in the walls that leans visibly off the vertical.\n\n*Navigation:* from Płock fly west along the Włocławek reservoir, low pass at Włocławek-Kruszyn if the field is quiet, then follow the Vistula north-west to Toruń. Pass the old town and its walls on the river at 1,500 ft AGL or above. Cruise 2,000 ft. Toruń airfield lies north-east of the city; paved runway, active aero club.",
+        "uk": "**Вигин 7 — Пряники й планети.** Нижче Плоцька річка перетворюється на довге озеро: Влоцлавецька гребля, завершена 1970 року, підпирає Віслу на десятки кілометрів. Томек бурчить про весла без течії й вітер на відкритій воді; Марта знаходить йому затишний бік і вітає маленький аеродром Влоцлавека низьким проходом.\n\nНагорода — Торунь. Його готичне старе місто на березі входить до Світової спадщини ЮНЕСКО, а в одному з вузьких будинків 1473 року народився Миколай Коперник. Місто славиться також пряниками й середньовічною вежею в мурах, що помітно відхиляється від вертикалі.\n\n*Навігація:* із Плоцька на захід уздовж Влоцлавецького водосховища, низький проліт над Влоцлавеком-Крушином, якщо там тихо, далі вздовж Вісли на північний захід до Торуня. Старе місто з мурами над річкою проходьте не нижче 1500 футів над землею. Крейсерська висота 2000 футів. Аеродром Торуня — на північному сході від міста; бетонна смуга, активний аероклуб."
+      }
+    },
+    {
+      "from": "EPTO",
+      "to": "EPEL",
+      "via": [
+        { "airport": "EPGI", "action": "low-pass", "lat": 53.5244, "lon": 18.8493 },
+        {
+          "name": { "en": "Malbork Castle", "uk": "Замок у Мальборку" },
+          "lat": 54.0397,
+          "lon": 19.0278,
+          "q": "Q71279"
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 8 — The red fortress.** Downstream of Toruń the Vistula flows between high banks, and at Grudziądz a long row of old granaries stands on the escarpment like a city wall facing the river. Marta passes the airfield at Lisie Kąty nearby, then follows the river north to where it splits into arms across the delta.\n\nOn the Nogat, one of those arms, stands Malbork, the castle of the Teutonic Order and by area the largest brick castle in the world. Built from the late 13th century, it was the seat of the Order's Grand Masters and is now a UNESCO World Heritage Site. Tomek takes a day off to walk its walls.\n\n*Navigation:* from Toruń follow the Vistula north past Chełmno and Grudziądz; low pass at Lisie Kąty if clear. Continue north along the river and turn north-east to the Nogat and Malbork Castle; pass at 1,500 ft AGL or above and avoid the military field at Malbork. Then east to Elbląg. Cruise 2,000 ft. Elbląg has a short grass runway close to the city.",
+        "uk": "**Вигин 8 — Червона фортеця.** Нижче Торуня Вісла тече між високими берегами, а в Грудзьондзі на кручі стоїть довгий ряд старих зерносховищ, наче міська стіна, звернена до річки. Марта минає неподалік аеродром Лісє-Кути, а тоді йде за річкою на північ, туди, де вона розпадається на рукави дельти.\n\nНа Ногаті, одному з цих рукавів, стоїть Мальборк — замок Тевтонського ордену, за площею найбільший цегляний замок світу. Його будували з кінця XIII століття, тут сиділи великі магістри ордену, а нині це пам'ятка Світової спадщини ЮНЕСКО. Томек бере вихідний, щоб пройтися його мурами.\n\n*Навігація:* з Торуня вздовж Вісли на північ повз Хелмно й Грудзьондз; низький проліт над Лісє-Кути, якщо вільно. Далі на північ річкою й на північний схід до Ногату та замку Мальборк; проходьте не нижче 1500 футів над землею й оминайте військовий аеродром Мальборка. Потім на схід до Ельблонга. Крейсерська висота 2000 футів. В Ельблонгу коротка трав'яна смуга поруч із містом."
+      }
+    },
+    {
+      "from": "EPEL",
+      "to": "EPPR",
+      "via": [
+        {
+          "name": { "en": "Vistula mouth at Świbno", "uk": "Гирло Вісли в Свібно" },
+          "lat": 54.3567,
+          "lon": 18.95
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 9 — Into the sea.** The last kilometres of the river are not natural at all. To stop the floods that kept drowning the delta, engineers dug a straight cut through the sandy spit at Świbno in the 1890s, and since then the main stream of the Vistula runs directly into the Baltic. From the air the brown river water fans out into the blue sea like smoke.\n\nMarta circles the cut, waiting. Then she sees it: a red dot sliding out between the breakwaters onto open water. Tomek raises his paddle; she rocks her wings. Over a thousand kilometres, done.\n\n*Navigation:* from Elbląg fly west over the flat delta lowland, crossing the Nogat and the canals; much of it lies below sea level. Reach the coast at the river cut near Świbno and circle at 1,500 ft, staying clear of the coastal nature reserves at low level. Then turn south-west to Pruszcz Gdański, a paved field just south of Gdańsk; stay outside the Gdańsk control zone.",
+        "uk": "**Вигин 9 — У море.** Останні кілометри річки зовсім не природні. Щоб зупинити повені, які раз у раз затоплювали дельту, інженери в 1890-х роках прокопали прямий канал крізь піщану косу біля Свібно, і відтоді головна течія Вісли впадає просто в Балтику. З повітря бура річкова вода розходиться в синьому морі віялом, наче дим.\n\nМарта кружляє над каналом і чекає. І ось вона: червона цятка вислизає між хвилерізами на відкриту воду. Томек підносить весло; Марта гойдає крилами. Понад тисяча кілометрів — пройдено.\n\n*Навігація:* з Ельблонга на захід над пласкою низовиною дельти, через Ногат і канали; значна її частина лежить нижче рівня моря. Вийдіть до узбережжя біля каналу в Свібно й покружляйте на 1500 футах, не знижуючись над прибережними заповідниками. Потім на південний захід до Прущ-Гданського — бетонної смуги на південь від Гданська; тримайтеся поза зоною Гданська."
+      }
+    },
+    {
+      "from": "EPPR",
+      "to": "EPJA",
+      "via": [
+        { "name": { "en": "Westerplatte", "uk": "Вестерплатте" }, "lat": 54.4067, "lon": 18.6667 },
+        {
+          "name": { "en": "Oliwa Cathedral", "uk": "Оливський собор" },
+          "lat": 54.4111,
+          "lon": 18.5578,
+          "q": "Q1236685"
+        }
+      ],
+      "briefing": {
+        "en": "**Bend 10 — The same beach.** The river is finished, but the family deal is not: they promised their mother a photo together on the Hel Peninsula. Tomek takes the ferry; Marta flies. She passes Westerplatte at the harbour entrance, where the first shots of the Second World War were fired on 1 September 1939, and the twin spires of Oliwa Cathedral, famous for its great organ.\n\nThen she crosses the Bay of Gdańsk to Hel, a sandy spit some thirty-five kilometres long, never more than a few kilometres wide, with the bay on one side and the open Baltic on the other. On the beach at Jastarnia brother and sister finally stand side by side.\n\n*Navigation:* from Pruszcz Gdański request a transit from Gdańsk and fly north over the port to Westerplatte, then west along the coast to Oliwa at 1,500 ft AGL or above. Cross the bay north to the Hel Peninsula at a height that lets you glide to land, then turn to Jastarnia. Jastarnia is a short grass strip between pine forest and dunes; expect crosswind.",
+        "uk": "**Вигин 10 — Один пляж.** Річку пройдено, але сімейна угода ще ні: вони пообіцяли мамі спільне фото на півострові Гель. Томек їде поромом; Марта летить. Вона минає Вестерплатте біля входу до порту, де 1 вересня 1939 року пролунали перші постріли Другої світової, і два шпилі Оливського собору, відомого своїм великим органом.\n\nТоді перетинає Гданську затоку до Гелю — піщаної коси завдовжки близько тридцяти п'яти кілометрів і завширшки щонайбільше кілька кілометрів, з затокою з одного боку й відкритою Балтикою з другого. На пляжі в Ястарні брат і сестра нарешті стоять пліч-о-пліч.\n\n*Навігація:* із Прущ-Гданського запитайте транзит у Гданська й летіть на північ над портом до Вестерплатте, далі на захід уздовж берега до Оливи не нижче 1500 футів над землею. Затоку перетинайте на північ до півострова Гель на висоті, з якої можна спланувати до суходолу, і поверніть до Ястарні. Ястарня — коротка трав'яна смуга між сосновим лісом і дюнами; чекайте бокового вітру."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Warsaw_radio_mast",
+    "https://en.wikipedia.org/wiki/Vistula",
+    "https://en.wikipedia.org/wiki/Malbork_Castle"
+  ]
+}

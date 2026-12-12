@@ -1,0 +1,234 @@
+{
+  "id": "world-vfr-cu",
+  "countries": ["CU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Cuba: The Song Map",
+    "uk": "Куба: Мапа пісень"
+  },
+  "summary": {
+    "en": "A radio producer from Havana and her uncle, a retired crop-duster pilot, fly the length of Cuba to record its music where it was born. Fifteen legs from the tobacco fields of Pinar del Río to Baracoa at the eastern tip, from punto guajiro and danzón to son and changüí.",
+    "uk": "Радіопродюсерка з Гавани та її дядько, колишній пілот сільгоспавіації, пролітають Кубою з краю в край, щоб записати її музику там, де вона народилася. П'ятнадцять етапів від тютюнових полів Пінар-дель-Ріо до Баракоа на східному краєчку острова — від пунто гуахіро й дансону до сону й чангуї."
+  },
+  "story": {
+    "en": "Elena Ruiz makes music programmes for a Havana radio station, and for years she has dreamed of one series: *The Song Map*, a journey across the island in which every episode is recorded in the place where a rhythm was born. The problem is the island itself. Cuba is more than six hundred nautical miles long, the roads are slow, and her budget is small.\n\nThe answer is her uncle Tomás. For thirty years he sprayed sugar cane and rice fields from low-flying biplanes, and he knows every airstrip from Pinar del Río to Guantánamo. Now retired, he still keeps a tidy high-wing four-seater at the flying club. \"Pack your microphones,\" he tells her. \"We fly west to east, the way the sun crosses the cane.\"\n\nThe plan is simple. In the west they will record the improvised *décimas* of the tobacco farmers. In Matanzas, the danzón; on the Isle of Youth, the little-known sucu-suco. Cienfuegos and Trinidad bring the big bands and the colonial ballrooms; Remedios its Christmas parrandas; Camagüey and Holguín the guitar trios. In the east waits the music of the mountains and the coast: the street organs of Manzanillo, the son of Santiago, and the changüí of Guantánamo. The last episode will be recorded in Baracoa, the oldest town of the island, at the foot of the flat-topped El Yunque.\n\nTomás flies, Elena navigates and keeps the recorder running. Every leg is an episode of the series. Expect warm, humid air, cumulus building over the land by midday and sea breezes on the coasts: fly the mornings, as Tomás always did.",
+    "uk": "Олена Руїс робить музичні програми для гаванського радіо й роками мріє про один цикл — «Мапу пісень»: подорож островом, у якій кожен випуск записано там, де народився той чи той ритм. Заважає сам острів. Куба тягнеться понад шістсот морських миль, дороги повільні, а бюджет мізерний.\n\nРятунок — дядько Томас. Тридцять років він обприскував цукрову тростину й рисові поля з бипланів, що летіли над самою землею, і знає кожну злітну смугу від Пінар-дель-Ріо до Гуантанамо. Тепер він на пенсії, але в аероклубі досі стоїть його доглянутий чотиримісний високоплан. «Пакуй мікрофони, — каже він. — Летимо із заходу на схід, як сонце над тростиною».\n\nЗадум простий. На заході — імпровізовані десіми тютюнників. У Матансасі — дансон, на острові Хувентуд — маловідомий сукусуко. Сьєнфуеґос і Тринідад дадуть біг-бенди й колоніальні бальні зали, Ремедіос — різдвяні паранди, Камаґуей і Ольгін — гітарні тріо. На сході чекає музика гір і узбережжя: вуличні органи Мансанільйо, сон Сантьяґо й чангуї Гуантанамо. Останній випуск запишуть у Баракоа, найстаршому місті острова, під пласковерхою горою Ель-Юнке.\n\nТомас пілотує, Олена прокладає курс і не вимикає рекордер. Кожен етап — випуск циклу. Чекайте теплого вологого повітря, купчастих хмар над суходолом опівдні й морських бризів на узбережжях: літайте вранці, як завжди літав Томас."
+  },
+  "legs": [
+    {
+      "from": "MUPR",
+      "to": "MUSA",
+      "via": [
+        { "name": { "en": "Viñales Valley", "uk": "Долина Віньялес" }, "lat": 22.62, "lon": -83.72 }
+      ],
+      "briefing": {
+        "en": "**Episode 1 — Décimas among the mogotes.** The series opens in tobacco country. In a drying barn near Pinar del Río, a farmer improvises ten-line *décimas* to the strum of a *tres*, the punto guajiro of the Cuban countryside, and Elena records it with the smell of leaves around her. Then Tomás takes her north to the Viñales Valley, a UNESCO World Heritage cultural landscape since 1999, where round limestone hills called *mogotes* rise straight out of the red earth and the green fields. From there the flight runs east along the foothills of the Sierra del Rosario to San Antonio de los Baños, a quiet town south-west of Havana.\n\n*Navigation:* depart Pinar del Río to the north and find the Viñales Valley between its mogotes, then turn east along the southern edge of the Sierra del Rosario and the Guaniguanico hills, keeping the flat plain on your right. Cruise 2,500 ft, at least 1,000 ft above the hilltops. San Antonio de los Baños has a long paved runway in open country.",
+        "uk": "**Випуск 1 — Десіми серед моґотів.** Цикл починається в тютюновому краї. У сушарні біля Пінар-дель-Ріо фермер імпровізує десятирядкові десіми під перебір трес — це пунто гуахіро, музика кубинського села, — і Олена записує його, вдихаючи запах листя. Тоді Томас веде її на північ, до долини Віньялес — культурного ландшафту, що 1999 року потрапив до Світової спадщини ЮНЕСКО. Тут округлі вапнякові пагорби, моґоти, виростають просто з червоної землі й зелених полів. Далі маршрут веде на схід уздовж передгір'їв Сьєрра-дель-Росаріо до Сан-Антоніо-де-лос-Баньйос — тихого містечка на південний захід від Гавани.\n\n*Навігація:* після зльоту з Пінар-дель-Ріо беріть на північ і знайдіть долину Віньялес між моґотами, тоді поверніть на схід уздовж південного краю Сьєрра-дель-Росаріо, тримаючи рівнину праворуч. Крейсерська висота 2500 футів, щонайменше 1000 футів над вершинами пагорбів. У Сан-Антоніо-де-лос-Баньйос довга бетонна смуга серед відкритої місцевості."
+      }
+    },
+    {
+      "from": "MUSA",
+      "to": "MUKW",
+      "via": [
+        {
+          "name": { "en": "Havana Cathedral", "uk": "Гаванський собор" },
+          "lat": 23.1414,
+          "lon": -82.3519,
+          "q": "Q15043487"
+        },
+        { "name": { "en": "Matanzas", "uk": "Матансас" }, "lat": 23.041, "lon": -81.577 }
+      ],
+      "briefing": {
+        "en": "**Episode 2 — The city of bridges and the first danzón.** Tomás swings north over Old Havana, a World Heritage site since 1982: the baroque cathedral, the fortresses at the harbour mouth and the long curve of the Malecón. On 17 May 1913 the aviator Domingo Rosillo landed here after flying across the Florida Straits from Key West, and Tomás tips a wing to him. Then east along the coast to Matanzas, the city of bridges and rivers. In 1879 Miguel Faílde premiered *Las alturas de Simpson* here, the first danzón, and the stately dance became the music of Cuban ballrooms. Elena's episode is recorded with an old *charanga* orchestra. Beyond the bay lies the long sandy peninsula of Varadero.\n\n*Navigation:* fly north to the coast west of Havana and pass the old city and harbour entrance at 2,000 ft, staying clear of the airport zones to the south. Follow the coastline east to the Bay of Matanzas, then continue along the shore to the Hicacos peninsula. Kawama is a short paved strip at the western end of Varadero; expect a sea breeze across it.",
+        "uk": "**Випуск 2 — Місто мостів і перший дансон.** Томас повертає на північ, над Старою Гаваною, що з 1982 року внесена до Світової спадщини: бароковий собор, фортеці біля входу в гавань і довга дуга набережної Малекон. 17 травня 1913 року тут приземлився авіатор Домінґо Росільйо, перелетівши Флоридську протоку з Кі-Весту, і Томас вітає його помахом крила. Далі на схід уздовж узбережжя до Матансаса — міста мостів і річок. 1879 року Мігель Фаїльде вперше зіграв тут «Лас альтурас де Сімпсон», перший дансон, і цей поважний танець став музикою кубинських бальних зал. Олена записує випуск зі старим оркестром-чаранґою. За затокою лежить довгий піщаний півострів Варадеро.\n\n*Навігація:* летіть на північ до узбережжя на захід від Гавани й пройдіть над старим містом і входом у гавань на висоті 2000 футів, оминаючи зони аеропортів на півдні. Далі вздовж берега на схід до Матансаської затоки й понад узбережжям до півострова Ікакос. Кавама — коротка бетонна смуга на західному краю Варадеро; чекайте бокового морського бризу."
+      }
+    },
+    {
+      "from": "MUKW",
+      "to": "MUNG",
+      "via": [{ "airport": "MUNB", "action": "low-pass", "lat": 22.7563, "lon": -81.9209 }],
+      "briefing": {
+        "en": "**Episode 3 — Across the waist of the island.** Cuba is narrow here: from the Atlantic beaches of Varadero to the Caribbean shore of the Gulf of Batabanó it is barely fifty nautical miles. Tomás crosses it over flat sugar-cane country, the land where he learned his trade, and makes a low pass over the airstrip of San Nicolás de Bari for old times' sake. \"We used to load the chemicals from a truck right there,\" he tells Elena, who records him for the episode's introduction. Then they leave the coast behind and cross the shallow, turquoise Gulf of Batabanó to the Isle of Youth, the second largest island of Cuba, once called the Isle of Pines.\n\n*Navigation:* head south-west over the plains to San Nicolás de Bari and fly a low pass along its runway, then continue south-west to the coast near Batabanó and out over the gulf, about 45 NM of open water with small cays on the way. Cruise 3,000 ft over the sea to stay within gliding range of the cays as long as possible. Nueva Gerona's airport lies south-east of the town, below the marble hills.",
+        "uk": "**Випуск 3 — Через талію острова.** Тут Куба вузька: від атлантичних пляжів Варадеро до карибського берега затоки Батабано ледве п'ятдесят морських миль. Томас перетинає її над рівнинами цукрової тростини, де колись учився ремесла, і на згадку про молодість проходить на малій висоті над смугою Сан-Ніколас-де-Барі. «Отут ми завантажували хімікати просто з вантажівки», — розповідає він Олені, і вона записує це для вступу до випуску. Тоді узбережжя лишається позаду: попереду мілка бірюзова затока Батабано й острів Хувентуд, другий за величиною острів Куби, який колись називали Островом Сосон.\n\n*Навігація:* летіть на південний захід над рівниною до Сан-Ніколас-де-Барі й пройдіть уздовж його смуги на малій висоті, тоді продовжуйте на південний захід до узбережжя біля Батабано й над затокою — близько 45 миль відкритої води з невеликими острівцями на шляху. Над морем тримайте 3000 футів, щоб якомога довше залишатися в межах планування до острівців. Аеропорт Нуева-Ґерони — на південний схід від міста, під мармуровими пагорбами."
+      }
+    },
+    {
+      "from": "MUNG",
+      "to": "MUCL",
+      "via": [
+        {
+          "name": { "en": "Isla de la Juventud", "uk": "Ісла-де-ла-Хувентуд" },
+          "lat": 21.75,
+          "lon": -82.85,
+          "q": "Q115027"
+        }
+      ],
+      "briefing": {
+        "en": "**Episode 4 — Sucu-suco and the turtle beaches.** On the Isle of Youth Elena finds the music she came for: the sucu-suco, a rustic dance of the island, played on *tres*, guitar and a bass made from a box, with verses as cheeky as anything in the songbook. The musicians are farmers and fishermen, and they play until the evening breeze comes in. The next morning Tomás circles over the green interior of the island, with its pine woods and the swamps of the south, before setting course east along the chain of the Canarreos archipelago to Cayo Largo, a long sliver of white sand where sea turtles come ashore to lay their eggs.\n\n*Navigation:* climb out of Nueva Gerona and make a turn over the island's interior, then head east along the Canarreos cays: low islets, reefs and very shallow water most of the way, with up to 25 NM between the cays. Cruise 3,000 ft. Cayo Largo del Sur has a long paved runway along the shore; expect a strong easterly trade wind and bright, glaring sand.",
+        "uk": "**Випуск 4 — Сукусуко й черепашачі пляжі.** На острові Хувентуд Олена знаходить музику, по яку приїхала: сукусуко — сільський танець острова, який грають на трес, гітарі й басі зі скрині, з куплетами, зухвалішими за будь-що в пісеннику. Музиканти — фермери й рибалки, і грають вони, поки не повіє вечірній бриз. Наступного ранку Томас робить коло над зеленою серединою острова з її сосновими лісами й болотами на півдні, а тоді бере курс на схід уздовж ланцюжка архіпелагу Канарреос до Кайо-Ларґо — довгої смужки білого піску, де морські черепахи виходять на берег відкладати яйця.\n\n*Навігація:* після зльоту з Нуева-Ґерони зробіть розворот над серединою острова, тоді беріть на схід уздовж островів Канарреос: низькі острівці, рифи й дуже мілка вода майже всю дорогу, до 25 миль між острівцями. Крейсерська висота 3000 футів. На Кайо-Ларґо-дель-Сур довга бетонна смуга вздовж берега; чекайте сильного східного пасату й сліпучого піску."
+      }
+    },
+    {
+      "from": "MUCL",
+      "to": "MUCF",
+      "via": [
+        {
+          "name": { "en": "Juraguá dome", "uk": "Купол Хурагуа" },
+          "lat": 22.0669,
+          "lon": -80.5092,
+          "q": "Q1520114"
+        }
+      ],
+      "briefing": {
+        "en": "**Episode 5 — The Pearl of the South.** Cienfuegos is the city of Benny Moré, born in 1919 in nearby Santa Isabel de las Lajas, the singer the Cubans call *El Bárbaro del Ritmo*. Elena records a big band playing his songs in the old theatre, under painted ceilings. The city itself was founded in 1819 by French settlers from Bordeaux and Louisiana, and its neoclassical centre, laid out on a perfect grid around a wide square, is on the UNESCO World Heritage list. The way there crosses the open sea from Cayo Largo to the mainland coast and passes the great concrete dome of Juraguá, an unfinished power plant that has become a landmark for every pilot on this coast.\n\n*Navigation:* from Cayo Largo head north-east across about 40 NM of open water to the coast west of the Bay of Cienfuegos, using the dome at Juraguá as your landfall point. Then turn east past the narrow mouth of the bay and over the city. Cruise 3,500 ft over the sea, 2,000 ft over the city. Jaime González airport lies just north-east of Cienfuegos.",
+        "uk": "**Випуск 5 — Перлина Півдня.** Сьєнфуеґос — місто Бенні Море, народженого 1919 року в недалекій Санта-Ісабель-де-лас-Лахас: кубинці називають цього співака «Ель Барбаро дель Рітмо», Варваром ритму. Олена записує біг-бенд, що грає його пісні в старому театрі під розписаними стелями. Саме місто 1819 року заснували французькі поселенці з Бордо й Луїзіани, а його неокласичний центр, розпланований ідеальною сіткою довкола широкої площі, внесено до Світової спадщини ЮНЕСКО. Дорога туди веде через відкрите море від Кайо-Ларґо до узбережжя й повз величезний бетонний купол Хурагуа — недобудованої електростанції, що стала орієнтиром для кожного пілота на цьому березі.\n\n*Навігація:* від Кайо-Ларґо беріть на північний схід — близько 40 миль відкритої води до узбережжя на захід від Сьєнфуеґоської затоки; купол Хурагуа — ваша точка виходу на берег. Тоді поверніть на схід повз вузьке гирло затоки й над містом. Над морем 3500 футів, над містом 2000. Аеропорт Хайме Ґонсалес — одразу на північний схід від Сьєнфуеґоса."
+      }
+    },
+    {
+      "from": "MUCF",
+      "to": "MUSS",
+      "via": [
+        { "airport": "MUTD", "action": "low-pass", "lat": 21.7883, "lon": -79.9972 },
+        {
+          "name": {
+            "en": "Valley of the Sugar Mills (Manaca Iznaga)",
+            "uk": "Долина цукроварень (Манака-Існаґа)"
+          },
+          "lat": 21.847,
+          "lon": -79.772
+        }
+      ],
+      "briefing": {
+        "en": "**Episode 6 — Ballrooms and bell towers.** Between Cienfuegos and Trinidad the Escambray mountains rise steep and green straight from the coast. Tomás follows the shore beneath them to Trinidad, one of the best-preserved colonial towns of the Caribbean, with cobbled streets and pastel houses, and makes a low pass over its little airfield. Elena has already arranged the episode: an evening on the stone steps by the church, where a son band plays until midnight. East of the town lies the Valley of the Sugar Mills, which shares Trinidad's World Heritage listing since 1988. In its middle stands the slender tower of Manaca Iznaga, once used to watch over the cane fields. Then north-east to Sancti Spíritus, one of the seven towns founded by the Spaniards in the first years of the colony.\n\n*Navigation:* follow the coast south-east from Cienfuegos with the Escambray on your left, low-pass Trinidad's airfield, then turn north-east up the valley to the Manaca Iznaga tower and on to Sancti Spíritus. Cruise 2,000 ft along the coast; the mountains reach over 3,500 ft, so stay south of them. Sancti Spíritus airport lies north of the town.",
+        "uk": "**Випуск 6 — Бальні зали й дзвіниці.** Між Сьєнфуеґосом і Тринідадом просто від берега круто здіймаються зелені гори Ескамбрай. Томас летить уздовж узбережжя під ними до Тринідада — одного з найкраще збережених колоніальних міст Карибів із бруківкою й пастельними будиночками — і проходить на малій висоті над його маленьким аеродромом. Олена вже все домовила: вечір на кам'яних сходах біля церкви, де до півночі грає сон-бенд. На схід від міста лежить Долина цукроварень, що з 1988 року ділить із Тринідадом статус Світової спадщини. Посеред неї стоїть струнка вежа Манака-Існаґа, з якої колись наглядали за тростиновими полями. Далі на північний схід — до Санкті-Спірітуса, одного із семи міст, заснованих іспанцями в перші роки колонії.\n\n*Навігація:* від Сьєнфуеґоса летіть уздовж берега на південний схід, тримаючи Ескамбрай ліворуч, пройдіть низько над аеродромом Тринідада, тоді поверніть на північний схід долиною до вежі Манака-Існаґа й далі до Санкті-Спірітуса. Уздовж берега 2000 футів; гори сягають понад 3500 футів, тож тримайтеся південніше. Аеропорт Санкті-Спірітуса — на північ від міста."
+      }
+    },
+    {
+      "from": "MUSS",
+      "to": "MUBR",
+      "via": [{ "name": { "en": "Remedios", "uk": "Ремедіос" }, "lat": 22.4944, "lon": -79.5458 }],
+      "briefing": {
+        "en": "**Episode 7 — The parrandas.** Remedios, one of the oldest towns of Cuba, is famous for one night of the year. On Christmas Eve its two halves, the quarters of San Salvador and El Carmen, compete in the *parrandas*: huge illuminated floats, towers of lights, fireworks and drums until dawn. It is not December, but the drummers of El Carmen play for Elena in their workshop among half-built floats, and the episode is the loudest of the series. North of the town a causeway runs for miles across the sea to the cays of the north coast, and the flight follows it to Las Brujas.\n\n*Navigation:* head north from Sancti Spíritus across farmland to Remedios and its twin church towers on the central square, then continue north to the coast at Caibarién and follow the long causeway across the shallow bay to the cays. Cruise 2,500 ft. Las Brujas is a paved strip on a small cay; the approach is over water and the wind can be gusty.",
+        "uk": "**Випуск 7 — Паранди.** Ремедіос, одне з найстаріших міст Куби, славиться однією ніччю на рік. На Святвечір дві його половини, квартали Сан-Сальвадор і Ель-Кармен, змагаються в парандах: велетенські освітлені платформи, вежі вогнів, феєрверки й барабани до світанку. Зараз не грудень, але барабанщики Ель-Кармена грають для Олени у своїй майстерні серед недобудованих платформ, і цей випуск стає найгучнішим у циклі. На північ від міста на кілометри в море тягнеться дамба до островів північного узбережжя, і маршрут іде вздовж неї до Лас-Брухас.\n\n*Навігація:* від Санкті-Спірітуса беріть на північ над полями до Ремедіоса з двома церковними вежами на центральній площі, далі на північ до узбережжя біля Кайбарьєна й уздовж довгої дамби через мілку затоку до островів. Крейсерська висота 2500 футів. Лас-Брухас — бетонна смуга на невеликому острівці; захід над водою, вітер може бути поривчастим."
+      }
+    },
+    {
+      "from": "MUBR",
+      "to": "MUCC",
+      "via": [
+        {
+          "name": { "en": "Cayo Coco", "uk": "Кайо-Коко" },
+          "lat": 22.5147,
+          "lon": -78.5114,
+          "q": "Q1052012"
+        }
+      ],
+      "briefing": {
+        "en": "**Episode 8 — The flamingo coast.** There is no music on this leg, Elena decides, only the sound of the place: wind in the mangroves, waves on the reef, the cries of the birds. The Jardines del Rey, the King's Gardens, are a chain of cays along the northern coast, with white beaches on the ocean side and shallow lagoons on the other, where flocks of pink flamingos feed. Tomás flies slowly along the chain and Elena leans out with a microphone wrapped in fur against the wind. Cayo Coco, the largest of the cays, takes its name from a white ibis, not from coconuts.\n\n*Navigation:* fly east along the cays with the open Atlantic on your left and the lagoons on your right, past Cayo Santa María and Cayo Guillermo to Cayo Coco. Cruise 1,500 ft over the water, never lower over the bird colonies. Jardines del Rey airport has a long paved runway on Cayo Coco; watch for birds on the approach.",
+        "uk": "**Випуск 8 — Фламінгове узбережжя.** На цьому етапі музики не буде, вирішує Олена, — лише голос самого місця: вітер у мангрових заростях, хвилі на рифі, крики птахів. Хардінес-дель-Рей, Королівські сади, — це ланцюжок острівців уздовж північного берега: з боку океану білі пляжі, з іншого — мілкі лагуни, де годуються зграї рожевих фламінго. Томас повільно летить уздовж ланцюжка, а Олена висовується з мікрофоном, обгорнутим хутром від вітру. Кайо-Коко, найбільший з острівців, названо на честь білого ібіса, а не кокосових горіхів.\n\n*Навігація:* летіть на схід уздовж острівців, тримаючи відкритий Атлантичний океан ліворуч, а лагуни праворуч, повз Кайо-Санта-Марія й Кайо-Ґільєрмо до Кайо-Коко. Над водою 1500 футів, над пташиними колоніями не нижче. В аеропорту Хардінес-дель-Рей довга бетонна смуга на Кайо-Коко; на заході стережіться птахів."
+      }
+    },
+    {
+      "from": "MUCC",
+      "to": "MUFL",
+      "via": [
+        {
+          "name": { "en": "Laguna de Leche", "uk": "Лагуна-де-Лече" },
+          "lat": 22.2092,
+          "lon": -78.6214,
+          "q": "Q1286641"
+        }
+      ],
+      "briefing": {
+        "en": "**Episode 9 — The milky lagoon.** Back on the mainland, Tomás finds the Laguna de Leche, the Milk Lagoon, the largest natural lake of Cuba, named for the pale colour of its water stirred up from the limestone bottom. It lies just north of Morón, the town of the rooster: a bronze cockerel stands at its entrance. Elena records a group of *guajiros* singing *controversias*, sung duels in rhyme where two singers answer each other verse by verse. Then the flight turns south-east across the plains of Camagüey, cattle country with royal palms standing alone in the pastures, to the small town of Florida.\n\n*Navigation:* leave Cayo Coco southbound along the causeway to the mainland, circle the Laguna de Leche north of Morón, then head south-east over flat ranch land to Florida. Cruise 2,500 ft. Florida's airfield is a short paved strip of under 1,000 m east of the town: plan a careful approach.",
+        "uk": "**Випуск 9 — Молочна лагуна.** Знову над Великою землею Томас знаходить Лагуну-де-Лече, Молочну лагуну, — найбільше природне озеро Куби, назване так через блідий колір води, скаламученої з вапнякового дна. Вона лежить одразу на північ від Морона — міста півня: при в'їзді стоїть бронзовий когут. Олена записує гурт гуахірос, що співають контроверсії — пісенні поєдинки в риму, де двоє співаків відповідають одне одному куплет за куплетом. Тоді маршрут повертає на південний схід над рівнинами Камаґуея — скотарським краєм, де посеред пасовищ самотньо стоять королівські пальми, — до містечка Флорида.\n\n*Навігація:* від Кайо-Коко летіть на південь уздовж дамби до Великої землі, зробіть коло над Лагуною-де-Лече на північ від Морона, тоді беріть на південний схід над пласкими пасовищами до Флориди. Крейсерська висота 2500 футів. Аеродром Флориди — коротка бетонна смуга, менша за 1000 м, на схід від містечка: заходьте обережно."
+      }
+    },
+    {
+      "from": "MUFL",
+      "to": "MUSL",
+      "via": [{ "airport": "MUCM", "action": "low-pass", "lat": 21.4203, "lon": -77.8475 }],
+      "briefing": {
+        "en": "**Episode 10 — The city of clay jars.** Camagüey is a maze: its streets twist and fork on purpose, the story goes, to confuse pirates. Its people kept rainwater in huge clay jars called *tinajones*, and the town is still called the city of the tinajones. Its historic centre has been on the World Heritage list since 2008. Elena records a guitar trio playing boleros in a courtyard full of jars, and Tomás makes a low pass over the city's airport on the way to the north coast. Santa Lucía lies beside a long beach on the Atlantic, behind one of the largest coral reefs of the island.\n\n*Navigation:* fly east to Camagüey and low-pass the main runway of Ignacio Agramonte airport with permission, keeping well clear of the city to the south. Then continue east over the plains to the north coast. Cruise 2,500 ft. Santa Lucía has a paved runway near the beach; expect a crosswind from the trade winds.",
+        "uk": "**Випуск 10 — Місто глеків.** Камаґуей — справжній лабіринт: його вулиці навмисно звиваються й розгалужуються, кажуть, щоб заплутати піратів. Мешканці збирали дощову воду у величезні глиняні глеки — тінахони, — і місто досі називають містом тінахонів. Його історичний центр із 2008 року внесено до Світової спадщини. Олена записує гітарне тріо, що грає болеро в дворику, повному глеків, а Томас дорогою на північне узбережжя проходить на малій висоті над міським аеропортом. Санта-Лусія лежить біля довгого пляжу на Атлантиці, за одним із найбільших коралових рифів острова.\n\n*Навігація:* летіть на схід до Камаґуея й з дозволу пройдіть на малій висоті над головною смугою аеропорту Іґнасіо Аґрамонте, оминаючи місто на півдні. Далі на схід над рівнинами до північного узбережжя. Крейсерська висота 2500 футів. У Санта-Лусії бетонна смуга біля пляжу; чекайте бокового вітру від пасатів."
+      }
+    },
+    {
+      "from": "MUSL",
+      "to": "MUHG",
+      "via": [{ "name": { "en": "Gibara", "uk": "Хібара" }, "lat": 21.1097, "lon": -76.1317 }],
+      "briefing": {
+        "en": "**Episode 11 — Columbus's coast.** In October 1492 Christopher Columbus first reached Cuba on this green, hilly northern coast, and wrote that it was the most beautiful land human eyes had ever seen. Tomás follows the coastline east past bays and low hills to Gibara, a fishing town of white houses that the Cubans call *the white town*, guarded by a flat-topped hill. Then he turns inland to Holguín, the city of parks, where Elena records a *trova* singer with a guitar in one of its leafy squares. The hills grow higher to the east: the mountains of Oriente are near.\n\n*Navigation:* follow the north coast east from Santa Lucía, keeping the shore on your left, to Gibara at the mouth of its bay, then turn south to Holguín. Cruise 2,500 ft. Frank País airport is a large airport south of Holguín; ask for a VFR arrival and expect airline traffic.",
+        "uk": "**Випуск 11 — Узбережжя Колумба.** У жовтні 1492 року Христофор Колумб уперше дістався Куби саме на цьому зеленому горбистому північному березі й записав, що це найпрекрасніша земля, яку будь-коли бачили людські очі. Томас летить уздовж узбережжя на схід повз затоки й невисокі пагорби до Хібари — рибальського містечка білих будинків, яке кубинці звуть «білим містом»; над ним вартує пласковерхий пагорб. Тоді він повертає вглиб острова, до Ольгіна — міста парків, де Олена в одному з тінистих скверів записує співака трови з гітарою. На схід пагорби дедалі вищі: гори Орієнте вже близько.\n\n*Навігація:* від Санта-Лусії летіть на схід уздовж північного берега, тримаючи його ліворуч, до Хібари в гирлі затоки, тоді поверніть на південь до Ольгіна. Крейсерська висота 2500 футів. Аеропорт Франк Паїс — великий аеропорт на південь від Ольгіна; запитайте прибуття за ПВП і чекайте рейсових літаків."
+      }
+    },
+    {
+      "from": "MUHG",
+      "to": "MUMZ",
+      "via": [{ "airport": "MUBY", "action": "low-pass", "lat": 20.3964, "lon": -76.6214 }],
+      "briefing": {
+        "en": "**Episode 12 — The street organs of Manzanillo.** South-west of Holguín lies the valley of the Cauto, the longest river of Cuba, and beside it the old town of Bayamo, where horse carriages still clatter through the streets. Tomás makes a low pass over its airfield and follows the plain down to the Gulf of Guacanayabo. Manzanillo, on its shore, has a sound found nowhere else on the island: the *órganos*, big mechanical street organs fed with folded cardboard music, brought from France more than a century ago and copied by local makers. Elena records one playing a danzón under the trees of the seafront, a sound between a fairground and a ballroom.\n\n*Navigation:* fly south-west over farmland to Bayamo and low-pass its runway, then follow the Cauto plain west to the coast of the Gulf of Guacanayabo. Cruise 2,500 ft, with the Sierra Maestra rising on your left. Sierra Maestra airport lies south of Manzanillo, close to the foothills.",
+        "uk": "**Випуск 12 — Вуличні органи Мансанільйо.** На південний захід від Ольгіна лежить долина Кауто, найдовшої річки Куби, а біля неї — старе місто Баямо, де вулицями досі цокотять кінні екіпажі. Томас проходить на малій висоті над його аеродромом і слідом за рівниною спускається до затоки Гуаканаябо. Мансанільйо на її березі має звук, якого більше ніде на острові не почуєш: órganos — великі механічні вуличні органи, що грають зі складених картонних нотних стрічок; їх привезли з Франції понад століття тому, а згодом почали копіювати місцеві майстри. Олена записує, як один із них грає дансон під деревами набережної, — щось середнє між ярмарком і бальною залою.\n\n*Навігація:* летіть на південний захід над полями до Баямо й пройдіть низько над його смугою, далі рівниною Кауто на захід до узбережжя затоки Гуаканаябо. Крейсерська висота 2500 футів; ліворуч здіймається Сьєрра-Маестра. Аеропорт Сьєрра-Маестра — на південь від Мансанільйо, біля передгір'їв."
+      }
+    },
+    {
+      "from": "MUMZ",
+      "to": "MUCU",
+      "via": [
+        {
+          "name": { "en": "Pico Turquino", "uk": "Пік Туркіно" },
+          "lat": 19.9894,
+          "lon": -76.8358,
+          "q": "Q1145743"
+        }
+      ],
+      "briefing": {
+        "en": "**Episode 13 — Under the highest mountain.** This is the leg Tomás has been looking forward to. The Sierra Maestra falls straight into the Caribbean, and Pico Turquino, the highest mountain of Cuba at 1,974 m, stands only a few miles from the shore. Tomás crosses the range at its western end and then follows the southern coast eastwards with the mountain high on his left, the deep blue sea on his right and not a town in sight for miles. At the end of the coast lies Santiago de Cuba, the cradle of the son, the music that grew from the guitars of the countryside and the drums of the city and became the root of salsa. In the evening Elena records at the Casa de la Trova, where the old *soneros* still play every night.\n\n*Navigation:* climb to 6,500 ft before crossing the western end of the Sierra Maestra, or follow the valley south-west to the coast and fly along the shore. Then fly east along the coastline at 2,500 ft, passing beside Pico Turquino, never over it; expect turbulence and clouds on the peaks. Antonio Maceo airport lies south of Santiago on a plateau above the sea.",
+        "uk": "**Випуск 13 — Під найвищою горою.** На цей етап Томас чекав найбільше. Сьєрра-Маестра обривається просто в Карибське море, а пік Туркіно, найвища гора Куби заввишки 1974 м, стоїть лише за кілька миль від берега. Томас перетинає хребет на його західному краю, а тоді летить уздовж південного узбережжя на схід: ліворуч височить гора, праворуч глибоке синє море, і на милі довкола жодного міста. Наприкінці узбережжя лежить Сантьяґо-де-Куба — колиска сону, музики, що виросла з гітар села й барабанів міста і стала коренем сальси. Увечері Олена записує в Каса-де-ла-Трова, де старі сонерос досі грають щовечора.\n\n*Навігація:* перед перетином західного краю Сьєрра-Маестри наберіть 6500 футів або пройдіть долиною на південний захід до узбережжя й летіть уздовж берега. Далі на схід понад узбережжям на 2500 футах, повз пік Туркіно, але не над ним; на вершинах чекайте хмар і турбулентності. Аеропорт Антоніо Масео — на південь від Сантьяґо, на плато над морем."
+      }
+    },
+    {
+      "from": "MUCU",
+      "to": "MUGT",
+      "via": [
+        {
+          "name": { "en": "Castillo del Morro, Santiago", "uk": "Фортеця Морро в Сантьяґо" },
+          "lat": 19.9686,
+          "lon": -75.8714
+        }
+      ],
+      "briefing": {
+        "en": "**Episode 14 — Changüí.** Before leaving Santiago, Tomás circles the Castillo de San Pedro de la Roca, the Morro fortress that has guarded the entrance to the bay since the 17th century, its stone terraces stepping down the cliff to the sea. It has been on the World Heritage list since 1997. Then east along the dry coast to Guantánamo, where Elena records the changüí, an older cousin of the son, born among the farmers and sugar workers of the region: a *tres* with a sharp, ringing voice, bongos, a *marímbula* box bass and a scraped *güiro*. The musicians say it should be danced with dust on your shoes.\n\n*Navigation:* depart Santiago south and circle the Morro at the bay entrance at 1,500 ft, then fly east along the coast with the hills on your left. Before Guantánamo Bay, turn north-east inland to Mariana Grajales airport, north-east of the city; do not fly towards the bay itself, which is restricted airspace. Cruise 2,500 ft.",
+        "uk": "**Випуск 14 — Чангуї.** Перед тим як покинути Сантьяґо, Томас робить коло над Кастільйо-де-Сан-Педро-де-ла-Рока — фортецею Морро, що з XVII століття стереже вхід у затоку, спускаючись кам'яними терасами по скелі до моря. З 1997 року вона внесена до Світової спадщини. Далі на схід уздовж посушливого узбережжя до Гуантанамо, де Олена записує чангуї — старшого родича сону, народженого серед фермерів і робітників цукрових плантацій цього краю: трес із різким дзвінким голосом, бонго, скринька-бас марімбула й шкребок ґуїро. Музиканти кажуть, що танцювати його треба з пилом на черевиках.\n\n*Навігація:* злітайте з Сантьяґо на південь і зробіть коло над Морро біля входу в затоку на висоті 1500 футів, тоді летіть на схід уздовж узбережжя, тримаючи пагорби ліворуч. Не долітаючи до затоки Гуантанамо, поверніть на північний схід углиб суходолу до аеропорту Маріана Ґрахалес на північний схід від міста; до самої затоки не летіть — там заборонений повітряний простір. Крейсерська висота 2500 футів."
+      }
+    },
+    {
+      "from": "MUGT",
+      "to": "MUBA",
+      "via": [
+        {
+          "name": {
+            "en": "Alexander von Humboldt National Park",
+            "uk": "Національний парк Алехандро-де-Умбольдт"
+          },
+          "lat": 20.4967,
+          "lon": -74.8579,
+          "q": "Q48153"
+        },
+        {
+          "name": { "en": "El Yunque", "uk": "Ель-Юнке" },
+          "lat": 20.3522,
+          "lon": -74.5739,
+          "q": "Q1324721"
+        }
+      ],
+      "briefing": {
+        "en": "**Episode 15 — The anvil at the end of the island.** The last episode begins in the wildest corner of Cuba. North of Guantánamo the mountains are covered in rainforest, and the Alexander von Humboldt National Park, a World Heritage site since 2001, shelters more plants and animals found nowhere else than any other part of the island. Tomás crosses the green ridges and descends towards the coast, where El Yunque, the Anvil, stands above the sea with its strange flat top. At its foot lies Baracoa, founded by Diego Velázquez in 1511 as the first Spanish town of Cuba. Elena records the closing music on the seafront, a son band and a chorus of local voices, and the series ends where the island ends.\n\n*Navigation:* head north from Guantánamo and climb to 5,500 ft to cross the mountains over the national park, staying in clear air below the clouds and above the ridges; if they are covered, follow the coast road east and north instead. Then descend north-east and pass beside El Yunque, not over it. Gustavo Rizo airport lies on the coast just west of Baracoa's bay; approach over the sea.",
+        "uk": "**Випуск 15 — Ковадло на краю острова.** Останній випуск починається в найдикішому куточку Куби. На північ від Гуантанамо гори вкриті тропічним лісом, а Національний парк Алехандро-де-Умбольдт, із 2001 року внесений до Світової спадщини, оберігає більше рослин і тварин, яких ніде більше немає, ніж будь-яка інша частина острова. Томас перетинає зелені хребти й знижується до узбережжя, де над морем стоїть Ель-Юнке, Ковадло, зі своєю дивною пласкою верхівкою. Біля її підніжжя лежить Баракоа, яку 1511 року заснував Дієґо Веласкес як перше іспанське місто на Кубі. Олена записує фінальну музику на набережній — сон-бенд і хор місцевих голосів, — і цикл закінчується там, де закінчується острів.\n\n*Навігація:* від Гуантанамо беріть на північ і наберіть 5500 футів, щоб перетнути гори над національним парком, тримаючись чистого повітря під хмарами й над хребтами; якщо вершини закриті, летіть натомість уздовж прибережної дороги на схід і північ. Тоді знижуйтеся на північний схід і пройдіть повз Ель-Юнке, не над ним. Аеропорт Ґуставо Рісо — на узбережжі одразу на захід від затоки Баракоа; заходьте з боку моря."
+      }
+    }
+  ],
+  "sources": ["https://myfloridahistory.org/date-in-history/may-17-1913/florida-cuba"]
+}

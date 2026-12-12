@@ -1,0 +1,227 @@
+{
+  "id": "world-vfr-us",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United States: Location Scout over the Canyon Country",
+    "uk": "США: Пошук локацій над Країною каньйонів"
+  },
+  "summary": {
+    "en": "A Hollywood location manager has twelve days to find the landscapes for a new Western, and a veteran bush pilot to fly her there. Twelve legs across Arizona, Colorado and Utah — Meteor Crater, the Grand Canyon, Monument Valley, Mesa Verde, Arches, Bryce and Zion — ending in Kanab, the town they once called Little Hollywood.",
+    "uk": "Голлівудська менеджерка з локацій має дванадцять днів, щоб знайти пейзажі для нового вестерну, і досвідченого пілота, який її туди довезе. Дванадцять етапів над Аризоною, Колорадо та Ютою — Метеоритний кратер, Великий каньйон, Долина монументів, Меса-Верде, Арки, Брайс і Зайон — аж до Канаба, містечка, яке колись звали Маленьким Голлівудом."
+  },
+  "story": {
+    "en": "June Halloran has scouted locations for twenty years: car commercials on coastal highways, a war film in a disused quarry, a romance on a ferry. Now a director has handed her the script she always wanted — *The Long Mesa*, a Western in the old style, written page after page for places that must look as if no one had ever stood there. Twelve scenes, twelve landscapes, and a production meeting in Kanab in twelve days.\n\nYou cannot scout the canyon country from a car. The roads run around the things that matter. So June calls Ray Castillo, who flew supplies to ranches and trading posts for thirty years and now keeps a high-wing four-seater in a hangar in Winslow. Ray knows every strip on a mesa top and every afternoon thunderstorm by its first cloud. He also knows the movies: his father drove a truck for a film crew in Monument Valley.\n\nThe script reads like a map. A crater where the hero's story begins. Red rocks for a lonely ranch. A canyon too wide to shout across. Buttes standing in a valley like the last soldiers of an army. Cliff houses, stone arches, a river coiled like a rope, a forest of orange spires and a canyon wall for the final showdown.\n\nEach leg is a scene of the script. June marks the shots in her notebook; Ray reads the wind, the density altitude and the long shadows that make the desert worth filming. Fly the scenes in order, from the Arizona plateau to the cliffs of southern Utah, and bring the shot list to Kanab before the director arrives.",
+    "uk": "Джун Галлоран шукає знімальні локації двадцять років: реклама авто на прибережних шосе, воєнний фільм у покинутому кар'єрі, мелодрама на поромі. Тепер режисер вручив їй сценарій, про який вона завжди мріяла, — «Довга меса», вестерн у старому дусі, де кожна сторінка написана для місць, що мають виглядати так, ніби там ніколи не ступала людська нога. Дванадцять сцен, дванадцять пейзажів і нарада знімальної групи в Канабі за дванадцять днів.\n\nКраїну каньйонів з автомобіля не розвідаєш: дороги оминають усе найважливіше. Тож Джун дзвонить Реєві Кастільйо, який тридцять років возив вантажі на ранчо й торговельні факторії, а тепер тримає чотиримісний високоплан в ангарі у Вінслоу. Рей знає кожну смугу на вершині меси і кожну пообідню грозу — з першої хмари. А ще він знає кіно: його батько колись був водієм вантажівки в знімальної групи в Долині монументів.\n\nСценарій читається, як карта. Кратер, де починається історія героя. Червоні скелі для самотнього ранчо. Каньйон, через який не докричишся. Останці, що стоять у долині, як останні вояки розбитого війська. Скельні оселі, кам'яні арки, ріка, звита мотузкою, ліс помаранчевих шпилів і стіна каньйону для фінальної дуелі.\n\nКожен етап — сцена сценарію. Джун позначає кадри в записнику, Рей читає вітер, висоту за густиною повітря і довгі тіні, заради яких пустелю взагалі варто знімати. Пролетіть сцени по черзі, від Аризонського плато до урвищ південної Юти, і доставте список кадрів у Канаб раніше, ніж туди приїде режисер."
+  },
+  "legs": [
+    {
+      "from": "KINW",
+      "to": "KSEZ",
+      "via": [
+        {
+          "name": { "en": "Meteor Crater", "uk": "Метеоритний кратер" },
+          "lat": 35.027,
+          "lon": -111.0225
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Where the story falls from the sky.** The script opens with a hole in the earth, and Ray knows exactly which one. Meteor Crater, about 1.2 km across, was blasted into the plateau some 50,000 years ago; Daniel Barringer spent years in the early 1900s arguing that it was made by an impact and not by a volcano. From the air its rim looks drawn with a compass.\n\nRay's own hangar has history too. Winslow's airfield was laid out in 1929 for Transcontinental Air Transport, the coast-to-coast air-and-rail service that Charles Lindbergh helped plan, and it still carries his name. Then June gets her first red rocks: Sedona, where dozens of Hollywood Westerns were filmed in the 1940s and 1950s.\n\n*Navigation:* depart Winslow to the west along Interstate 40 and the railway. The crater lies about 15 NM out, south of the highway; circle it once, then continue west-south-west over the plateau and descend past the Mogollon Rim into the red-rock basin. Cruise 7,500 ft. Sedona's runway sits on top of a mesa with steep drop-offs at both ends: elevation about 4,800 ft, watch for turbulence and sink on short final.",
+        "uk": "**Сцена 1 — Там, де історія падає з неба.** Сценарій починається з діри в землі, і Рей точно знає, з якої. Метеоритний кратер, близько 1,2 км завширшки, вибило в плато приблизно 50 000 років тому; на початку 1900-х Деніел Беррінджер роками доводив, що його залишив удар, а не вулкан. З повітря його край виглядає накресленим циркулем.\n\nРеїв ангар теж має історію. Аеродром Вінслоу заклали 1929 року для Transcontinental Air Transport — трансконтинентального повітряно-залізничного сполучення, яке допомагав планувати Чарлз Ліндберг, і аеродром досі носить його ім'я. А далі Джун отримує свої перші червоні скелі: Седону, де в 1940–1950-х зняли десятки голлівудських вестернів.\n\n*Навігація:* виліт із Вінслоу на захід уздовж автостради I-40 і залізниці. Кратер — приблизно за 15 NM, на південь від шосе; зробіть над ним коло і йдіть далі на захід-південний захід над плато, знижуючись за урвищем Моґайон у басейн червоних скель. Крейсерська висота 7500 футів. Смуга Седони лежить на вершині меси з крутими урвищами з обох кінців: перевищення близько 4800 футів, на короткій прямій чекайте турбулентності й низхідних потоків."
+      }
+    },
+    {
+      "from": "KSEZ",
+      "to": "40G",
+      "via": [
+        {
+          "name": { "en": "Humphreys Peak", "uk": "Гамфріс-Пік" },
+          "lat": 35.3463,
+          "lon": -111.6779,
+          "q": "Q1239004"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The mountain behind the ranch.** \"Every Western needs a mountain on the horizon,\" June reads aloud, \"something the hero rides away from.\" Ray points to the San Francisco Peaks, the remains of a great volcano north of Flagstaff. Humphreys Peak, at 12,633 ft, is the highest point in Arizona, and it is often white with snow when the desert below is already hot.\n\nThey do not climb over it. Ray keeps the peaks off the right wing and lets June photograph them across the pine forest, the largest ponderosa forest in the country. Beyond them the land flattens into open grassland, and a small airstrip at Valle waits on the road to the Grand Canyon.\n\n*Navigation:* climb out of Sedona to the north up Oak Creek Canyon, then over the Mogollon Rim towards Flagstaff, staying clear of Flagstaff's airspace. Pass the San Francisco Peaks on their west side, well clear of the summit and its mountain wave, then continue north-north-west over the grassland along US 180. Cruise 9,500 ft. Valle lies at about 6,000 ft: expect high density altitude on a summer afternoon and a long take-off roll.",
+        "uk": "**Сцена 2 — Гора за ранчо.** «Кожному вестерну потрібна гора на обрії, — читає вголос Джун, — щось, від чого герой їде геть». Рей показує на гори Сан-Франциско, рештки великого вулкана на північ від Флагстаффа. Гамфріс-Пік заввишки 12 633 фути — найвища точка Аризони, і часто вона біла від снігу, коли пустеля внизу вже розпечена.\n\nЧерез гору вони не перелітають. Рей тримає вершини за правим крилом і дає Джун сфотографувати їх через сосновий ліс — найбільший масив жовтої сосни в країні. За горами земля вирівнюється у відкритий степ, і на дорозі до Великого каньйону чекає маленька смуга Валле.\n\n*Навігація:* набирайте висоту з Седони на північ уздовж каньйону Оук-Крік, далі через урвище Моґайон у бік Флагстаффа, оминаючи його повітряний простір. Гори Сан-Франциско проходьте із заходу, тримаючись далеко від вершини та гірської хвилі, потім на північ-північний захід над степом уздовж траси US 180. Крейсерська висота 9500 футів. Валле лежить на висоті близько 6000 футів: улітку по обіді чекайте великої висоти за густиною і довгого розбігу."
+      }
+    },
+    {
+      "from": "40G",
+      "to": "KPGA",
+      "via": [
+        {
+          "name": { "en": "Grand Canyon National Park", "uk": "Національний парк Ґранд-Каньйон" },
+          "lat": 36.0553,
+          "lon": -112.122,
+          "q": "Q220289"
+        },
+        {
+          "name": { "en": "Horseshoe Bend", "uk": "Підкова Колорадо (Горсшу-Бенд)" },
+          "lat": 36.8791,
+          "lon": -111.5104
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — Too wide to shout across.** For this scene June needs a canyon so big that two riders on opposite rims can see each other but never meet. The Grand Canyon, a national park since 1919, is up to 18 miles wide and a mile deep.\n\nRay is quiet over the rim. On 30 June 1956 a TWA Super Constellation and a United DC-7 collided above the canyon; all 128 people aboard died. The accident led to the Federal Aviation Act of 1958 and the modern air traffic system. Today the airspace over the canyon is a Special Flight Rules Area, and Ray flies it exactly as charted. North of the canyon the Colorado curls round Horseshoe Bend below Page — June circles it twice.\n\n*Navigation:* from Valle fly north to the South Rim near Grand Canyon Village. The canyon lies inside the Grand Canyon SFRA: cross only via a published general-aviation corridor at its charted altitude, or route around. North of the canyon continue north-east over the Marble Platform and Echo Cliffs to Horseshoe Bend, 4 NM south of Page. Cruise as charted for the corridor, then 7,500 ft. Page is at about 4,300 ft with a long runway beside the town.",
+        "uk": "**Сцена 3 — Не докричишся.** Для цієї сцени Джун потрібен каньйон такий великий, щоб двоє вершників на протилежних краях бачили один одного, але ніколи не зустрілися. Великий каньйон, національний парк з 1919 року, сягає 18 миль завширшки й милі завглибшки.\n\nНад краєм урвища Рей мовчить. 30 червня 1956 року над каньйоном зіткнулися Super Constellation компанії TWA і DC-7 компанії United; загинули всі 128 людей на борту. Ця катастрофа привела до Федерального закону про авіацію 1958 року і до сучасної системи керування повітряним рухом. Нині простір над каньйоном — зона особливих правил польотів, і Рей летить точно за картою. На північ від каньйону Колорадо звивається Підковою під Пейджем — Джун робить над нею два кола.\n\n*Навігація:* з Валле на північ до Південного краю біля селища Ґранд-Каньйон. Каньйон лежить у зоні особливих правил (SFRA): перетинайте його лише опублікованим коридором для загальної авіації на вказаній висоті або обходьте. За каньйоном — на північний схід над плато Марбл і скелями Ехо до Підкови, за 4 NM на південь від Пейджа. Висота — за коридором, далі 7500 футів. Пейдж — близько 4300 футів, довга смуга поруч із містом."
+      }
+    },
+    {
+      "from": "KPGA",
+      "to": "XKUT25",
+      "via": [
+        {
+          "name": { "en": "Rainbow Bridge", "uk": "Веселковий міст" },
+          "lat": 37.0775,
+          "lon": -110.9642
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The stone bridge.** Page grew up in the 1950s around the building of Glen Canyon Dam, finished in 1966. The lake behind it is named after John Wesley Powell, who led the first expedition down the Colorado through the canyons in 1869. June wants none of the boats, only the rock: Rainbow Bridge, one of the largest natural bridges on Earth, a national monument since 1910 and a sacred place for the Navajo.\n\nThe arch hides in a side canyon under Navajo Mountain. Ray finds it the old way, by counting bays along the lake, and keeps a respectful distance. Then the land opens east towards the most filmed valley in the West.\n\n*Navigation:* depart Page to the east over the dam and follow Lake Powell north-east to the mouth of Forbidding Canyon; Rainbow Bridge stands in the canyon on the north-west flank of Navajo Mountain. Pass the mountain on its north side, well clear of the summit (10,388 ft), then fly east over the plateau to Monument Valley. Cruise 9,500 ft. The Monument Valley strip lies near Goulding's at about 5,200 ft, with buttes and mesas close by: plan the circuit before you arrive.",
+        "uk": "**Сцена 4 — Кам'яний міст.** Пейдж виріс у 1950-х довкола будівництва греблі Глен-Каньйон, завершеної 1966 року. Озеро за нею назване на честь Джона Веслі Павелла, який 1869 року очолив першу експедицію вниз Колорадо крізь каньйони. Човни Джун не цікавлять — тільки камінь: Веселковий міст, один із найбільших природних мостів на Землі, національна пам'ятка з 1910 року і священне місце для навахо.\n\nАрка ховається в бічному каньйоні під горою Навахо. Рей знаходить її по-старому — рахуючи затоки вздовж озера — і тримається шанобливо віддалік. Далі земля розкривається на схід, до найчастіше знімованої долини Заходу.\n\n*Навігація:* виліт із Пейджа на схід над греблею, далі вздовж озера Павелл на північний схід до гирла каньйону Форбіддінг; Веселковий міст стоїть у каньйоні на північно-західному схилі гори Навахо. Гору обходьте з півночі, далеко від вершини (10 388 футів), далі на схід над плато до Долини монументів. Крейсерська висота 9500 футів. Смуга Монумент-Веллі — біля Ґолдінґс, на висоті близько 5200 футів, поряд останці й меси: сплануйте коло заздалегідь."
+      }
+    },
+    {
+      "from": "XKUT25",
+      "to": "KCEZ",
+      "via": [
+        {
+          "name": { "en": "Goosenecks of the San Juan", "uk": "Гусячі шиї Сан-Хуану" },
+          "lat": 37.1747,
+          "lon": -109.9269
+        },
+        {
+          "name": { "en": "Mesa Verde National Park", "uk": "Меса-Верде" },
+          "lat": 37.2604,
+          "lon": -108.4944,
+          "q": "Q237128"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The last soldiers.** Monument Valley is where the Western learned how to look. In 1939 John Ford shot *Stagecoach* here with a young John Wayne, after the Gouldings of the local trading post brought photographs of the valley to Hollywood; Ford came back again and again. June stands by the strip at dawn, when the buttes throw shadows a mile long, and fills six pages.\n\nThen north to the river. The San Juan has cut its bed a thousand feet deep in tight loops, the Goosenecks, \"like a rope dropped on the floor,\" June writes. Ray turns east to Mesa Verde, where Ancestral Puebloans built Cliff Palace and hundreds of other dwellings into the alcoves of the canyon walls. It became a national park in 1906.\n\n*Navigation:* climb out of Monument Valley north past Mexican Hat to the Goosenecks of the San Juan; then head east along the river past Bluff and the Ute Mountain, which you keep off the right wing. Mesa Verde is the high tableland south-east of Cortez; fly along its north edge, then return west to Cortez. Cruise 8,500 ft. Cortez lies at about 5,900 ft: long runway, mountain winds in the afternoon.",
+        "uk": "**Сцена 5 — Останні вояки.** Долина монументів — це місце, де вестерн навчився виглядати як вестерн. 1939 року Джон Форд зняв тут «Диліжанс» із молодим Джоном Вейном, після того як Ґолдінги з місцевої факторії привезли до Голлівуду фотографії долини; Форд повертався сюди знову й знову. Джун стоїть біля смуги на світанку, коли останці відкидають тіні завдовжки з милю, і списує шість сторінок.\n\nДалі — на північ, до ріки. Сан-Хуан урізав своє русло на тисячу футів углиб тісними петлями — Гусячими шиями, «наче мотузку впустили на підлогу», пише Джун. Рей повертає на схід до Меса-Верде, де предки пуебло вбудували Скельний палац і сотні інших осель у ніші стін каньйонів. Національним парком це місце стало 1906 року.\n\n*Навігація:* із Долини монументів на північ повз Мексикан-Гет до Гусячих шиїв Сан-Хуану; далі на схід уздовж ріки повз Блафф, гору Ют тримайте праворуч. Меса-Верде — високе плато на південний схід від Кортеса; пройдіть уздовж його північного краю й поверніть на захід до Кортеса. Крейсерська висота 8500 футів. Кортес — близько 5900 футів: довга смуга, по обіді гірський вітер."
+      }
+    },
+    {
+      "from": "KCEZ",
+      "to": "U43",
+      "via": [
+        {
+          "name": { "en": "Hovenweep National Monument", "uk": "Національна пам'ятка Ховенвіп" },
+          "lat": 37.383,
+          "lon": -109.075
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The towers in the empty land.** The script calls for \"a ruin nobody visits,\" and Ray takes June to Hovenweep. On the rims of small canyons on the Utah–Colorado border stand stone towers, square, round and D-shaped, built by Ancestral Puebloans in the 13th century. Nobody is quite sure what all of them were for: watchtowers, granaries, observatories for the sun.\n\nFrom the air they are hard to see, little brown shapes on brown rock, and that is exactly what June wants. She marks the shot as a wide one, the towers tiny against the sky, with the Abajo Mountains blue in the distance. Ray turns north towards those mountains and the high farm town of Monticello at their foot.\n\n*Navigation:* from Cortez fly west across the bean fields and the state line to Hovenweep, which lies on the canyon rims about 22 NM west; circle at 1,500 ft AGL or above. Then turn north-north-west over the sagebrush plateau towards the Abajo Mountains, keeping them off the left wing. Cruise 8,500 ft. Monticello is one of the highest airports on the tour, about 6,960 ft: lean the mixture and expect a long take-off roll.",
+        "uk": "**Сцена 6 — Вежі в порожнечі.** Сценарій вимагає «руїни, до якої ніхто не приїздить», і Рей везе Джун до Ховенвіпу. На краях невеликих каньйонів на межі Юти й Колорадо стоять кам'яні вежі — квадратні, круглі, у формі літери D, — збудовані предками пуебло в XIII столітті. Ніхто напевно не знає, для чого слугували всі вони: дозорні вежі, комори, обсерваторії для сонця.\n\nЗ повітря їх важко помітити — маленькі брунатні фігури на брунатному камені, — і це саме те, чого хоче Джун. Вона позначає кадр як загальний план: крихітні вежі на тлі неба, а вдалині сині гори Абахо. Рей повертає на північ, до цих гір і високого фермерського містечка Монтічелло біля їхнього підніжжя.\n\n*Навігація:* з Кортеса на захід над бобовими полями й межею штатів до Ховенвіпу — він лежить на краях каньйонів приблизно за 22 NM на захід; коло робіть не нижче 1500 футів над землею. Далі на північ-північний захід над полиновим плато до гір Абахо, тримаючи їх ліворуч. Крейсерська висота 8500 футів. Монтічелло — один із найвищих аеропортів туру, близько 6960 футів: збідніть суміш і чекайте довгого розбігу."
+      }
+    },
+    {
+      "from": "U43",
+      "to": "KCNY",
+      "via": [
+        {
+          "name": { "en": "Arches National Park", "uk": "Національний парк Арки" },
+          "lat": 38.7281,
+          "lon": -109.54,
+          "q": "Q223969"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — Windows in the rock.** The hero needs a place to hide, and the script says only: \"a window of stone with the whole desert behind it.\" Arches National Park, protected as a monument in 1929 and as a national park since 1971, holds more than 2,000 natural arches. Delicate Arch stands alone on a slickrock bowl; the Windows and Double Arch cluster together in the middle of the park.\n\nRay flies the park as a slow arc along its western edge so that June can see the fins of red sandstone lined up like pages of a book. Below them the Colorado River slides past Moab, the town that grew from uranium mines to mountain bikes.\n\n*Navigation:* depart Monticello to the north along US 191 through the valley past La Sal Junction, with the La Sal Mountains off the right wing. Descend towards Moab, keep the town and the Colorado River on your left and fly along the western side of Arches at 1,500 ft AGL or above. Canyonlands Field lies about 15 NM north of Moab, at about 4,550 ft; long runway, but strong crosswinds are common.",
+        "uk": "**Сцена 7 — Вікна в скелі.** Героєві потрібна схованка, і сценарій каже лише: «кам'яне вікно, а за ним уся пустеля». Національний парк Арки, з 1929 року пам'ятка, а з 1971-го національний парк, налічує понад 2000 природних арок. Делікатна арка стоїть сама на гладкій кам'яній чаші; Вікна й Подвійна арка тулляться одна до одної посеред парку.\n\nРей пролітає парк повільною дугою вздовж західного краю, щоб Джун побачила ребра червоного пісковику, вишикувані, як сторінки книги. Під ними Колорадо пропливає повз Моаб — містечко, що виросло з уранових копалень, а нині живе гірськими велосипедами.\n\n*Навігація:* виліт із Монтічелло на північ уздовж траси US 191 долиною повз Ла-Сал-Джанкшн, гори Ла-Сал праворуч. Знижуйтеся до Моаба, місто й Колорадо тримайте ліворуч і пройдіть уздовж західного краю Арок не нижче 1500 футів над землею. Аеропорт Каньйонлендс-Філд — приблизно за 15 NM на північ від Моаба, на висоті близько 4550 футів; смуга довга, але часто дме сильний бічний вітер."
+      }
+    },
+    {
+      "from": "KCNY",
+      "to": "U96",
+      "via": [
+        {
+          "name": { "en": "Canyonlands National Park", "uk": "Національний парк Каньйонлендс" },
+          "lat": 38.1669,
+          "lon": -109.76,
+          "q": "Q541856"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Where two rivers meet.** \"The posse loses the trail where the rivers join,\" says the script. In the heart of Canyonlands, a national park since 1964, the Green River and the Colorado meet at the bottom of a maze of canyons, and from the air the land breaks into three worlds: the high mesa of Island in the Sky, the red and white spires of the Needles and the wild Maze to the west.\n\nJune shoots the confluence with the sun behind her and calls it the most beautiful place she has ever failed to describe. Ray turns south-west over the empty plateau towards Lake Powell, where a lonely strip sits above Halls Crossing.\n\n*Navigation:* from Canyonlands Field fly south along the Colorado past Dead Horse Point, then over the Island in the Sky mesa to the confluence and the Needles district. Continue south-west over the plateau, with the Henry Mountains far off the right wing, to Lake Powell. Cruise 8,500 ft; there is nowhere to land between the airports. Cal Black Memorial lies on a plateau at about 4,400 ft above Halls Crossing: no services to speak of, check your fuel before leaving Moab.",
+        "uk": "**Сцена 8 — Там, де сходяться ріки.** «Загін губить слід там, де зливаються ріки», — каже сценарій. У серці Каньйонлендсу, національного парку з 1964 року, Грін-Ривер і Колорадо зустрічаються на дні лабіринту каньйонів, і з повітря земля розпадається на три світи: високу месу Острів-у-Небі, червоно-білі шпилі Голок і дикий Лабіринт на заході.\n\nДжун знімає злиття, коли сонце в неї за спиною, і називає його найкрасивішим місцем, яке їй так і не вдалося описати. Рей повертає на південний захід над порожнім плато до озера Павелл, де над переправою Голлз-Кросінг лежить самотня смуга.\n\n*Навігація:* з Каньйонлендс-Філд на південь уздовж Колорадо повз Дед-Горс-Пойнт, далі над месою Острів-у-Небі до злиття рік і району Голок. Потім на південний захід над плато, гори Генрі далеко праворуч, до озера Павелл. Крейсерська висота 8500 футів; між аеропортами сісти ніде. Кал-Блек-Меморіал лежить на плато на висоті близько 4400 футів над Голлз-Кросінгом: обслуговування майже немає, перевірте пальне ще в Моабі."
+      }
+    },
+    {
+      "from": "U96",
+      "to": "38U",
+      "via": [
+        {
+          "name": { "en": "Capitol Reef National Park", "uk": "Національний парк Капітол-Риф" },
+          "lat": 38.2,
+          "lon": -111.167,
+          "q": "Q129902"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The wall that runs forever.** The script needs a wall: \"a cliff that goes on beyond the end of the world.\" Capitol Reef, a national park since 1971, protects the Waterpocket Fold, a wrinkle in the Earth's crust nearly 100 miles long. Its white domes reminded early travellers of the Capitol building, and its cliffs blocked their way like a reef blocks a ship.\n\nRay flies up the fold from the south, following its spine like a road. At Fruita, the old Mormon orchard village in the park, June sees the green of fruit trees under red cliffs and adds a scene of her own: the hero buying apples. Then they climb to a high valley and the little town of Loa.\n\n*Navigation:* depart Cal Black to the north-west, keep the Henry Mountains off the right wing and pick up the Waterpocket Fold; follow it north to the Fremont River and Fruita. Then follow the river and Highway 24 west through Torrey into the Rabbit Valley. Cruise 9,500 ft. Wayne Wonderland lies at about 7,000 ft: high density altitude, and the valley is ringed by high plateaus.",
+        "uk": "**Сцена 9 — Стіна без кінця.** Сценарію потрібна стіна: «урвище, що тягнеться далі за край світу». Капітол-Риф, національний парк з 1971 року, оберігає Ватерпокетську складку — зморшку земної кори завдовжки майже 100 миль. Її білі куполи нагадували першим мандрівникам будівлю Капітолію, а скелі заступали їм дорогу, як риф заступає шлях кораблю.\n\nРей летить уздовж складки з півдня, тримаючись її хребта, наче дороги. У Фруїті, старому мормонському садовому селищі в парку, Джун бачить зелень фруктових дерев під червоними скелями і додає власну сцену: герой купує яблука. Потім вони набирають висоту до гірської долини й містечка Лоа.\n\n*Навігація:* виліт із Кал-Блек на північний захід, гори Генрі праворуч, знайдіть Ватерпокетську складку і йдіть уздовж неї на північ до ріки Фремонт і Фруїти. Далі вздовж ріки і траси 24 на захід через Торрі в долину Реббіт. Крейсерська висота 9500 футів. Вейн-Вандерленд — близько 7000 футів: велика висота за густиною, довкола долини високі плато."
+      }
+    },
+    {
+      "from": "38U",
+      "to": "KBCE",
+      "via": [
+        {
+          "name": { "en": "Bryce Canyon National Park", "uk": "Каньйон Брайс" },
+          "lat": 37.64,
+          "lon": -112.17,
+          "q": "Q219562"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The forest of stone.** \"A hell of a place to lose a cow,\" Ebenezer Bryce is said to have called the amphitheatre behind his homestead, and the name stuck. Bryce Canyon, a national park since 1928, is not really a canyon but a row of amphitheatres cut into the edge of the Paunsaugunt Plateau, filled with thousands of orange and white hoodoos.\n\nJune wants the dream sequence here, the hero lost among spires that glow at sunrise. Ray brings her over the rim early, when the light comes in low from the east, then lands at the airport just a few miles away, where the park visitors arrive.\n\n*Navigation:* from Loa fly south-south-west across the Awapa Plateau and the Sevier River valley, passing high terrain on both sides, then along the east edge of the Paunsaugunt Plateau to the Bryce amphitheatre. Stay at least 2,000 ft above the rim (about 8,000–9,000 ft) and do not fly low over the park. Cruise 11,500 ft. Bryce Canyon airport is at about 7,590 ft: very high density altitude, plan the climb out before you land.",
+        "uk": "**Сцена 10 — Кам'яний ліс.** «Пекельне місце, щоб загубити корову», — так нібито назвав Ебенезер Брайс амфітеатр за своєю садибою, і назва прижилася. Каньйон Брайс, національний парк з 1928 року, насправді не каньйон, а низка амфітеатрів, урізаних у край плато Паунсаґант і заповнених тисячами помаранчевих і білих скельних стовпів-гудуїв.\n\nТут Джун хоче зняти сон: герой блукає між шпилями, що жевріють на світанку. Рей виводить її на край амфітеатру рано, коли світло падає низько зі сходу, а тоді сідає в аеропорту за кілька миль, куди прилітають відвідувачі парку.\n\n*Навігація:* з Лоа на південь-південний захід через плато Авапа і долину ріки Сев'єр, обабіч високий рельєф, далі вздовж східного краю плато Паунсаґант до амфітеатру Брайс. Тримайтеся щонайменше на 2000 футів над краєм урвища (сам край — 8000–9000 футів) і не знижуйтеся над парком. Крейсерська висота 11 500 футів. Аеропорт Брайс-Каньйон — близько 7590 футів: дуже велика висота за густиною, сплануйте набір висоти ще до посадки."
+      }
+    },
+    {
+      "from": "KBCE",
+      "to": "KCDC",
+      "via": [
+        {
+          "name": {
+            "en": "Cedar Breaks National Monument",
+            "uk": "Національна пам'ятка Сідар-Брейкс"
+          },
+          "lat": 37.633,
+          "lon": -112.85
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — The amphitheatre in the clouds.** Ray has saved a secret for the second last day. West of Bryce, at the edge of the Markagunt Plateau, lies another amphitheatre, higher and almost empty of visitors: Cedar Breaks, its rim at about 10,000 ft. Its walls fall away in bands of orange, red and purple towards the valley of Cedar City, and its meadows are covered in wildflowers in summer and in snow most of the year.\n\nJune calls it the end of the chase, the place where the outlaw's horse stops at the edge and there is nowhere left to ride. She asks Ray to go round twice. He agrees, but only once they are well above the rim.\n\n*Navigation:* depart Bryce Canyon to the west past Panguitch and across the Sevier valley, then climb over the Markagunt Plateau, which rises above 10,000 ft. Cross the plateau at 12,500 ft and pass along the rim of Cedar Breaks, then descend west down Cedar Canyon into the valley. Watch the oxygen rules for your aircraft and the afternoon thunderstorms over the plateau. Cedar City lies at about 5,600 ft: long runway, a busy flight school.",
+        "uk": "**Сцена 11 — Амфітеатр у хмарах.** Свій секрет Рей приберіг на передостанній день. На захід від Брайсу, на краю плато Маркаґант, лежить ще один амфітеатр, вищий і майже без відвідувачів: Сідар-Брейкс, край якого на висоті близько 10 000 футів. Його стіни обриваються смугами помаранчевого, червоного й фіолетового до долини Сідар-Сіті, а луки влітку вкриті квітами, а більшу частину року снігом.\n\nДжун називає це кінцем погоні — місцем, де кінь розбійника зупиняється на краю і далі вже нікуди. Вона просить Рея пройти двічі. Він погоджується, але тільки коли вони добре над урвищем.\n\n*Навігація:* виліт із Брайс-Каньйон на захід повз Панґвіч через долину Сев'єр, далі набір над плато Маркаґант, що піднімається вище 10 000 футів. Перетинайте плато на висоті 12 500 футів, пройдіть уздовж краю Сідар-Брейкс і знижуйтеся на захід каньйоном Сідар у долину. Пам'ятайте про правила щодо кисню для вашого літака й пообідні грози над плато. Сідар-Сіті — близько 5600 футів: довга смуга, жвава льотна школа."
+      }
+    },
+    {
+      "from": "KCDC",
+      "to": "KKNB",
+      "via": [
+        {
+          "name": { "en": "Angels Landing, Zion", "uk": "Енджелс-Лендінг, Зайон" },
+          "lat": 37.2694,
+          "lon": -112.948,
+          "q": "Q2563959"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 12 — The showdown.** Every Western ends with two people and a wall of rock. June has saved Zion for the last page. Zion, Utah's first national park, created in 1919, is a deep canyon cut by the Virgin River into cliffs of cream and red Navajo sandstone; Angels Landing is the narrow fin of rock that rises 1,500 ft above the canyon floor in its middle.\n\nThen the last short hop to Kanab. In the 1940s and 1950s so many Westerns were filmed around this small town that it earned the name Little Hollywood, and film crews stayed in its motels between takes. June steps out of the plane with a full notebook and twelve scenes. Ray ties the aircraft down and asks whether the director needs a pilot.\n\n*Navigation:* from Cedar City fly south along Interstate 15, then turn south-east past the Kolob Canyons and pass along the west side of Zion Canyon, at least 2,000 ft above the rim and outside the park's noise-sensitive airspace as charted. Continue south-east past Mount Carmel to Kanab, just north of the Arizona line. Cruise 9,500 ft. Kanab lies at about 4,900 ft with a long paved runway; afternoon winds off the Vermilion Cliffs.",
+        "uk": "**Сцена 12 — Фінальна дуель.** Кожен вестерн закінчується двома людьми і стіною скель. Зайон Джун приберегла на останню сторінку. Зайон, перший національний парк Юти, створений 1919 року, — глибокий каньйон, який ріка Вірджин урізала у кремові й червоні скелі пісковику навахо; Енджелс-Лендінг — вузьке кам'яне ребро посеред каньйону, що здіймається на 1500 футів над його дном.\n\nА тоді останній короткий переліт до Канаба. У 1940–1950-х довкола цього містечка зняли стільки вестернів, що його прозвали Маленьким Голлівудом, а знімальні групи між дублями жили в його мотелях. Джун виходить із літака з повним записником і дванадцятьма сценами. Рей пришвартовує літак і питає, чи не потрібен режисерові пілот.\n\n*Навігація:* із Сідар-Сіті на південь уздовж автостради I-15, потім на південний схід повз каньйони Колоб і вздовж західного боку каньйону Зайон — щонайменше на 2000 футів над краєм і поза зазначеною на карті шумочутливою зоною парку. Далі на південний схід повз Маунт-Кармел до Канаба, трохи північніше межі з Аризоною. Крейсерська висота 9500 футів. Канаб — близько 4900 футів, довга бетонна смуга; по обіді вітер від Вермільйонових скель."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1956_Grand_Canyon_mid-air_collision",
+    "https://en.wikipedia.org/wiki/Winslow%E2%80%93Lindbergh_Regional_Airport",
+    "https://en.wikipedia.org/wiki/Stagecoach_(1939_film)"
+  ]
+}

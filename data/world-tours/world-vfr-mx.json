@@ -1,0 +1,196 @@
+{
+  "id": "world-vfr-mx",
+  "countries": ["MX"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Mexico: The Whale Count of Baja California",
+    "uk": "Мексика: Перепис китів Нижньої Каліфорнії"
+  },
+  "summary": {
+    "en": "Every winter a marine biologist and her pilot fly the length of the Baja California peninsula to count the gray whales that come south to give birth. Eleven legs from Ensenada to Land's End at Cabo San Lucas, between the Pacific and the Sea of Cortez, over deserts, missions, salt flats and the lagoons where the whales gather.",
+    "uk": "Щозими морська біологиня та її пілот пролітають увесь півострів Нижня Каліфорнія, щоб перелічити сірих китів, які припливають на південь народжувати дитинчат. Одинадцять етапів від Енсенади до Краю Землі біля Кабо-Сан-Лукаса — між Тихим океаном і морем Кортеса, над пустелями, місіями, солончаками й лагунами, де збираються кити."
+  },
+  "story": {
+    "en": "Dr. Lucía Ortega has counted whales for fifteen winters, and she still gets seasick on boats. That is why her census is done from the air. Each January she and Tomás Rivera, a bush pilot from Ensenada who has landed on half the dirt strips of the peninsula, load clipboards, binoculars, a camera and a thermos of coffee into a high-wing four-seater and fly the whole of Baja California from north to south.\n\nThe gray whales make one of the longest migrations of any mammal: from their summer feeding grounds in the Arctic seas they swim thousands of kilometres down the Pacific coast to the warm, shallow lagoons of Baja, where the calves are born. Lucía's job is to count them, mothers and calves apart, lagoon by lagoon, and to note the dolphins, sea lions and humpbacks on the way.\n\nThe peninsula is more than 1,200 kilometres long and in places barely 50 wide. On one side lies the cold Pacific, on the other the Gulf of California, the Sea of Cortez, which John Steinbeck and the marine biologist Ed Ricketts explored by boat in 1940. Between them rise granite sierras, cactus forests and salt flats, dotted with Jesuit missions founded three centuries ago.\n\nTomás has a rule: every leg gets one landmark, so that the count sheets also become a map. Lucía has her own: no landing until the numbers are written down.\n\nEach leg of the tour is one count sheet. Fly them in order, from the vineyards of Ensenada to the stone arch at Land's End, and help bring this winter's total home.",
+    "uk": "Доктор Лусія Ортега рахує китів уже п'ятнадцяту зиму — і досі страждає від морської хвороби на човнах. Саме тому її перепис ведуть із повітря. Щосічня вона й Томас Рівера, пілот із Енсенади, що сідав на половині ґрунтових смуг півострова, вантажать у чотиримісний високоплан планшети, біноклі, фотоапарат і термос кави та пролітають усю Нижню Каліфорнію з півночі на південь.\n\nСірі кити здійснюють одну з найдовших міграцій серед ссавців: від літніх пасовищ в арктичних морях вони пропливають тисячі кілометрів уздовж тихоокеанського узбережжя до теплих мілких лагун Нижньої Каліфорнії, де народжуються дитинчата. Завдання Лусії — перелічити їх, окремо матерів і малят, лагуну за лагуною, і записати дорогою дельфінів, морських левів і горбатих китів.\n\nПівострів тягнеться понад 1200 кілометрів, а подекуди має заледве 50 завширшки. З одного боку — холодний Тихий океан, з другого — Каліфорнійська затока, море Кортеса, яке 1940 року на човні досліджували Джон Стейнбек і морський біолог Ед Рікеттс. Між ними здіймаються гранітні сьєрри, кактусові ліси й солончаки, поміж яких розкидані єзуїтські місії, засновані три століття тому.\n\nУ Томаса є правило: кожен етап має свій орієнтир, щоб облікові листи водночас ставали картою. У Лусії — своє: жодної посадки, доки цифри не записано.\n\nКожен етап туру — один обліковий лист. Пролетіть їх по черзі, від виноградників Енсенади до кам'яної арки на Краю Землі, і допоможіть довезти додому цьогорічний підсумок."
+  },
+  "legs": [
+    {
+      "from": "MMES",
+      "to": "MMSF",
+      "via": [
+        {
+          "name": { "en": "Picacho del Diablo", "uk": "Пікачо-дель-Дьябло" },
+          "lat": 30.9908,
+          "lon": -115.375,
+          "q": "Q3817471"
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 1 — Over the Devil's Peak.** The census begins without a single whale. Before the count, Tomás always crosses the peninsula once, from ocean to gulf, so that Lucía can see the whole stage at a glance. Behind them lies Todos Santos Bay and the port of Ensenada; ahead rises the Sierra de San Pedro Mártir, crowned by Picacho del Diablo, at about 3,095 m the highest summit of Baja California. On a ridge nearby stands Mexico's national astronomical observatory, placed there for some of the darkest, clearest skies in North America. On the far side the land drops in one step to the white desert and the shallow northern Gulf, home of the vaquita, the smallest and rarest porpoise in the world.\n\n*Navigation:* climb out over Ensenada and follow Highway 3 east through Valle de la Trinidad, then turn south-east down the desert, keeping Picacho del Diablo well off your right wing; do not cross the summit ridge. Cruise 7,500–9,500 ft and expect turbulence on the lee side. San Felipe lies just inland from the gulf shore; watch for the strong afternoon wind.",
+        "uk": "**Лист обліку 1 — Над Чортовим піком.** Перепис починається без жодного кита. Перед обліком Томас завжди раз перетинає півострів, від океану до затоки, щоб Лусія охопила поглядом усю сцену. Позаду лишаються затока Тодос-Сантос і порт Енсенада, попереду здіймається Сьєрра-де-Сан-Педро-Мартір із Пікачо-дель-Дьябло — найвищою вершиною Нижньої Каліфорнії, близько 3095 метрів. На сусідньому хребті стоїть національна астрономічна обсерваторія Мексики: тут одне з найтемніших і найчистіших неб Північної Америки. По той бік земля одним уступом обривається до білої пустелі й мілкої північної частини затоки — дому вакіти, найменшої й найрідкіснішої морської свині у світі.\n\n*Навігація:* наберіть висоту над Енсенадою і йдіть на схід уздовж траси 3 через долину Трінідад, тоді поверніть на південний схід над пустелею, тримаючи Пікачо-дель-Дьябло далеко праворуч; через гребінь під вершиною не перелітайте. Крейсерська висота 7500–9500 футів, з підвітряного боку чекайте бовтанки. Сан-Феліпе — трохи вглиб від берега затоки; зважайте на сильний пообідній вітер."
+      }
+    },
+    {
+      "from": "MMSF",
+      "to": "MM23",
+      "via": [
+        {
+          "name": { "en": "Puertecitos hot springs", "uk": "Гарячі джерела Пуертесітос" },
+          "lat": 30.345,
+          "lon": -114.638
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 2 — The empty coast.** South of San Felipe the road thins and the coast empties. The tides of the northern Gulf are among the largest in Mexico, and at low water the bays turn into mirrors of wet sand. Lucía logs her first animals: a pod of bottlenose dolphins and a raft of brown pelicans off Puertecitos, a fishing hamlet where hot springs bubble up among the rocks and fill tide pools at the water's edge. Then Tomás turns inland, over a land of granite boulders the size of houses, cardón cacti and the strange, tapering cirio trees that grow almost nowhere else on Earth. Their overnight stop is a ranch strip in the middle of it all.\n\n*Navigation:* follow the gulf shore south from San Felipe to Puertecitos, then cut south-west inland across the desert towards the boulder fields of Cataviña and the Transpeninsular Highway. Cruise 4,500 ft; the hills inland reach about 3,000 ft. Rancho Santa Inés is a paved strip beside the highway; land into the wind and look out for dust devils in the afternoon.",
+        "uk": "**Лист обліку 2 — Порожній берег.** На південь від Сан-Феліпе дорога тоншає, а берег пустіє. Припливи північної частини затоки — одні з найбільших у Мексиці, і під час відпливу бухти стають дзеркалами мокрого піску. Лусія записує перших тварин: зграю афалін і плотик бурих пеліканів біля Пуертесітоса — рибальського селища, де серед скель б'ють гарячі джерела й наповнюють припливні калюжі біля самої води. Далі Томас повертає вглиб суходолу, над край гранітних брил завбільшки з хату, кактусів-кардонів і химерних звужених угору дерев-сиріо, що майже ніде більше на Землі не ростуть. Нічліг — на ранчо зі смугою посеред цієї пустелі.\n\n*Навігація:* ідіть уздовж берега затоки на південь від Сан-Феліпе до Пуертесітоса, тоді беріть на південний захід углиб пустелі, до брилових полів Катавіньї й Трансполуостровної траси. Крейсерська висота 4500 футів, пагорби в глибині сягають близько 3000 футів. Ранчо Санта-Інес — бетонна смуга біля траси; сідайте проти вітру й остерігайтеся пилових вихорів по обіді."
+      }
+    },
+    {
+      "from": "MM23",
+      "to": "MM58",
+      "via": [
+        {
+          "name": { "en": "Mission San Francisco de Borja", "uk": "Місія Сан-Франсиско-де-Борха" },
+          "lat": 28.744,
+          "lon": -113.754
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 3 — The mission in the desert.** Today's landmark is a church with no town around it. The Jesuits built a chain of missions along the peninsula in the 18th century, and San Francisco de Borja is one of the loneliest of them: a stone church standing alone in a dry valley, reached only by a rough track. Tomás circles once; Lucía, who is supposed to be counting, takes a photograph instead. Then the land flattens towards the Pacific, and on the horizon appears a dazzling white sheet: the salt pans of Guerrero Negro, among the largest in the world. Beyond them lies Laguna Ojo de Liebre, the first and busiest of the whale lagoons. Tomorrow the real count begins.\n\n*Navigation:* fly south-east along the Transpeninsular Highway, then leave it to find the mission church in its valley among the hills, and descend south-west over the Vizcaíno plain to Guerrero Negro. Cruise 5,500 ft over the hills, 3,500 ft over the plain. The airfield lies right on the 28th parallel, the border between Baja California and Baja California Sur; watch for coastal fog in the morning.",
+        "uk": "**Лист обліку 3 — Місія в пустелі.** Сьогоднішній орієнтир — храм, довкола якого немає міста. У XVIII столітті єзуїти збудували вздовж півострова ланцюг місій, і Сан-Франсиско-де-Борха — одна з найсамотніших: кам'яна церква сама-одна в сухій долині, куди веде лише вибоїста ґрунтівка. Томас робить коло, а Лусія, яка мала б рахувати, натомість фотографує. Далі земля вирівнюється до Тихого океану, і на обрії з'являється сліпуче біле полотно — соляні басейни Герреро-Негро, одні з найбільших у світі. За ними — лагуна Охо-де-Лʼєбре, перша й найлюдніша з китових лагун. Завтра почнеться справжній облік.\n\n*Навігація:* летіть на південний схід уздовж Трансполуостровної траси, тоді відверніть від неї, знайдіть церкву місії в долині між пагорбами й знижуйтеся на південний захід над рівниною Віскаїно до Герреро-Негро. Крейсерська висота 5500 футів над пагорбами, 3500 футів над рівниною. Аеродром лежить просто на 28-й паралелі — межі між Нижньою Каліфорнією та Південною Нижньою Каліфорнією; вранці можливий прибережний туман."
+      }
+    },
+    {
+      "from": "MM58",
+      "to": "MM10",
+      "via": [
+        {
+          "name": { "en": "Ojo de Liebre Lagoon", "uk": "Лагуна Охо-де-Лʼєбре" },
+          "lat": 27.75,
+          "lon": -114.2
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 4 — Mothers and calves.** This is the sheet Lucía has waited all year for. Laguna Ojo de Liebre and the lagoons around it form the El Vizcaíno whale sanctuary, a UNESCO World Heritage Site since 1993, and every winter they hold the largest gathering of gray whale mothers and calves anywhere. From 1,000 ft the whales are grey ovals in green water, the calves small shadows tucked beside them. Lucía counts in pairs and singles, Tomás flies long, slow lines across the lagoon, never lower than the rules allow. Then they head out to sea, to rugged Cedros Island, where the fishermen of the only village report what they have seen from their boats.\n\n*Navigation:* fly south from Guerrero Negro over the salt pans to the lagoon and survey it at no less than 1,000 ft, keeping clear of the whale-watching boats; then turn west across the open bay of Sebastián Vizcaíno to Cedros Island, about 35 NM of water. Cruise 3,500 ft. The airstrip lies in the south-east corner of the island; the mountains behind it rise above 3,500 ft and cause gusts in a west wind.",
+        "uk": "**Лист обліку 4 — Матері й малята.** Саме на цей лист Лусія чекала цілий рік. Лагуна Охо-де-Лʼєбре і сусідні з нею утворюють китовий заповідник Ель-Віскаїно, з 1993 року — об'єкт Світової спадщини ЮНЕСКО, і щозими тут збирається найбільше у світі товариство сірих китих із малятами. З тисячі футів кити — сірі овали в зеленій воді, а малята — невеликі тіні, притулені до них. Лусія рахує парами й поодинці, Томас веде довгі повільні галси над лагуною, ніколи не спускаючись нижче, ніж дозволяють правила. Потім вони беруть курс у море, до скелястого острова Седрос, де рибалки єдиного селища розповідають, що бачили зі своїх човнів.\n\n*Навігація:* летіть на південь від Герреро-Негро над соляними басейнами до лагуни й обстежуйте її не нижче 1000 футів, тримаючись подалі від човнів зі спостерігачами; тоді поверніть на захід через відкриту затоку Себастьян-Віскаїно до острова Седрос — близько 35 миль над водою. Крейсерська висота 3500 футів. Смуга — в південно-східному куті острова; гори за нею здіймаються вище 3500 футів і за західного вітру дають пориви."
+      }
+    },
+    {
+      "from": "MM10",
+      "to": "XMM000I",
+      "via": [
+        {
+          "name": { "en": "Natividad Island", "uk": "Острів Натівідад" },
+          "lat": 27.867,
+          "lon": -115.217
+        },
+        {
+          "name": { "en": "Punta Eugenia", "uk": "Мис Еухенія" },
+          "lat": 27.85,
+          "lon": -115.083
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 5 — The outer passage.** A short hop, but Lucía insists on it. The migrating whales pass close to the headlands on their way south, and the channel between Cedros, little Natividad Island and Punta Eugenia is a natural gate where they can be counted one by one as they go through. Natividad is a low, bare island white with seabirds; the fishermen there dive for abalone and lobster in the cold kelp beds. Lucía counts eleven spouts in the passage and one breach that makes Tomás bank the aeroplane without being asked. Their stop is Bahía Tortugas, a sheltered fishing harbour that sailors call Turtle Bay.\n\n*Navigation:* depart Cedros to the south-west, round Natividad Island at 1,500 ft, then turn east past Punta Eugenia and follow the coast of the Vizcaíno peninsula to Bahía Tortugas. Cruise 1,500–2,500 ft over the water. The paved strip lies above the village on the north side of the bay; the hills around it funnel the wind, so expect a crosswind.",
+        "uk": "**Лист обліку 5 — Зовнішня протока.** Короткий переліт, але Лусія на ньому наполягає. Кити, мігруючи на південь, пропливають близько від мисів, і протока між Седросом, маленьким островом Натівідад і мисом Еухенія — природна брама, де їх можна перелічити поодинці, коли вони минають її. Натівідад — низький голий острів, білий від морських птахів; тутешні рибалки пірнають по галіотисів і лангустів у холодних заростях ламінарії. Лусія налічує в протоці одинадцять фонтанів і один вистрибок, після якого Томас без жодного прохання закладає віраж. Зупинка — Баїя-Тортугас, затишна рибальська гавань, яку моряки звуть Черепашачою бухтою.\n\n*Навігація:* вилітайте з Седроса на південний захід, обійдіть острів Натівідад на висоті 1500 футів, тоді поверніть на схід повз мис Еухенія й ідіть уздовж берега півострова Віскаїно до Баїя-Тортугас. Над водою — 1500–2500 футів. Бетонна смуга — над селищем, на північному боці бухти; пагорби довкола спрямовують вітер, тож чекайте бокового."
+      }
+    },
+    {
+      "from": "XMM000I",
+      "to": "MRCX",
+      "via": [
+        {
+          "name": { "en": "Bahía Asunción", "uk": "Баїя-Асунсьйон" },
+          "lat": 27.14,
+          "lon": -114.3
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 6 — The friendly whales.** Laguna San Ignacio has a reputation that Lucía, a scientist, refuses to put into her notes and secretly loves. Since the 1970s its gray whales have been known to swim up to small boats, mothers pushing their calves towards outstretched hands, as if curious about the people who once hunted them. The lagoon is the least changed of the calving grounds, with no town on its shore. On the way Lucía counts along the surf line past the fishing village of Bahía Asunción, where sea lions haul out on the rocks. Tonight they sleep in a camp on the lagoon, and the sound of whales breathing in the dark carries across the water.\n\n*Navigation:* follow the Pacific coast south-east from Bahía Tortugas past Bahía Asunción and the long beaches beyond, then turn inland to the head of Laguna San Ignacio. Cruise 2,500 ft, at least 1,000 ft over the lagoon. The strip is unpaved and about 975 m long, close to the shore; check the surface and the wind sock, and expect salt haze.",
+        "uk": "**Лист обліку 6 — Привітні кити.** Лагуна Сан-Ігнасіо має славу, яку Лусія як науковиця відмовляється вносити до записів і потай обожнює. Від 1970-х тутешні сірі кити підпливають до маленьких човнів, і матері підштовхують малят до простягнутих рук, ніби їм цікаво подивитися на людей, які колись на них полювали. Це найменш змінене з місць народження китенят, і на його березі немає жодного міста. Дорогою Лусія рахує вздовж лінії прибою повз рибальське селище Баїя-Асунсьйон, де на скелі вилазять морські леви. Цієї ночі вони сплять у таборі на березі лагуни, і в темряві над водою чути, як дихають кити.\n\n*Навігація:* ідіть уздовж тихоокеанського берега на південний схід від Баїя-Тортугас повз Баїя-Асунсьйон і довгі пляжі за ним, тоді поверніть углиб до верхів'я лагуни Сан-Ігнасіо. Крейсерська висота 2500 футів, над лагуною — не нижче 1000. Смуга ґрунтова, близько 975 метрів, біля самого берега; перевірте покриття й вітровий конус і зважайте на соляний серпанок."
+      }
+    },
+    {
+      "from": "MRCX",
+      "to": "MMLT",
+      "via": [{ "airport": "XMM000K", "action": "low-pass", "lat": 26.2583, "lon": -112.4983 }],
+      "briefing": {
+        "en": "**Count sheet 7 — From ocean to gulf.** Today the census changes seas. Lucía finishes the Pacific coast at San Juanico, a village known to surfers as Scorpion Bay for its long right-hand waves, where Tomás makes a low pass over the dirt strip to greet a friend who runs the fishing camp. Then the aeroplane climbs over the Sierra de la Giganta, a wall of red volcanic rock, and the Sea of Cortez opens below, deep blue and glassy. On its shore lies Loreto. Here in 1697 the Jesuit Juan María de Salvatierra founded the Mission of Our Lady of Loreto, the first lasting mission in the Californias, and for many years the town was their capital.\n\n*Navigation:* fly south-east along the coast to San Juanico and make a low pass over its strip, then turn east across the Sierra de la Giganta, whose ridges reach about 5,000 ft, and descend to the gulf coast at Loreto. Cruise 6,500 ft over the sierra. Loreto's runway lies just south of the town, close to the shore; expect a sea breeze and some turbulence from the mountains.",
+        "uk": "**Лист обліку 7 — Від океану до затоки.** Сьогодні перепис міняє море. Лусія завершує тихоокеанське узбережжя в Сан-Хуаніко — селищі, яке серфери знають як Скорпіонову бухту за довгі праві хвилі; Томас проходить низько над його ґрунтовою смугою, вітаючи друга, що тримає рибальський табір. Далі літак набирає висоту над Сьєррою-де-ла-Хіганта, стіною червоних вулканічних скель, і внизу відкривається море Кортеса — глибоко-синє й гладеньке, мов скло. На його березі — Лорето. Тут 1697 року єзуїт Хуан Марія де Сальватьєрра заснував місію Богоматері Лоретської, першу сталу місію в Каліфорніях, і чимало років містечко було їхньою столицею.\n\n*Навігація:* летіть на південний схід уздовж берега до Сан-Хуаніко й пройдіть низько над його смугою, тоді поверніть на схід через Сьєрру-де-ла-Хіганта, хребти якої сягають близько 5000 футів, і знижуйтеся до берега затоки в Лорето. Над сьєррою — 6500 футів. Смуга Лорето — одразу на південь від містечка, біля берега; чекайте морського бризу й бовтанки від гір."
+      }
+    },
+    {
+      "from": "MMLT",
+      "to": "MM71",
+      "via": [
+        {
+          "name": { "en": "Isla del Carmen", "uk": "Острів Кармен" },
+          "lat": 25.9581,
+          "lon": -111.1614,
+          "q": "Q967564"
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 8 — The blue giants.** The gulf has whales of its own. In the protected waters of Loreto Bay National Marine Park, around Isla del Carmen, blue whales, the largest animals that have ever lived, come to feed in late winter. Lucía has seen them only twice in fifteen years. Today, off the eastern cliffs of the island, a spout rises straight and tall as a pillar, and she forgets to breathe. Tomás circles at a respectful height until she has her photographs. Then he turns back west over the sierra to the farming town of Ciudad Constitución, where green fields lie in the middle of the desert and the road leads on to Magdalena Bay, the third great whale lagoon of the Pacific coast.\n\n*Navigation:* depart Loreto to the east, circle Isla del Carmen at no less than 1,000 ft over the water, then head south-west back across the coast and the Sierra de la Giganta to the Santo Domingo valley. Cruise 6,500 ft over the mountains. Ciudad Constitución lies on flat farmland; the paved runway is easy to find from the grid of fields around the town.",
+        "uk": "**Лист обліку 8 — Сині велетні.** У затоки є свої кити. У заповідних водах національного морського парку бухти Лорето, довкола острова Кармен, наприкінці зими годуються сині кити — найбільші тварини, що будь-коли жили на Землі. Лусія за п'ятнадцять років бачила їх лише двічі. Сьогодні біля східних урвищ острова здіймається фонтан, прямий і високий, мов колона, і вона забуває дихати. Томас кружляє на шанобливій висоті, доки вона не зробить знімки. Тоді він повертає на захід через сьєрру до хліборобського містечка Сьюдад-Конститусьйон, де посеред пустелі зеленіють поля, а дорога веде далі до затоки Магдалена — третьої великої китової лагуни тихоокеанського узбережжя.\n\n*Навігація:* вилітайте з Лорето на схід, обійдіть острів Кармен не нижче 1000 футів над водою, тоді беріть на південний захід назад через берег і Сьєрру-де-ла-Хіганта до долини Санто-Домінго. Над горами — 6500 футів. Сьюдад-Конститусьйон стоїть серед рівних полів; бетонну смугу легко знайти за сіткою ділянок довкола міста."
+      }
+    },
+    {
+      "from": "MM71",
+      "to": "MMLP",
+      "via": [
+        {
+          "name": { "en": "Isla San José", "uk": "Острів Сан-Хосе" },
+          "lat": 24.9742,
+          "lon": -110.6144,
+          "q": "Q1578060"
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 9 — Steinbeck's harbour.** In the spring of 1940 the sardine boat *Western Flyer* sailed into the Gulf of California with John Steinbeck and his friend Ed Ricketts aboard, collecting animals from the tide pools; their book *Sea of Cortez* came out the following year. One of their stops was La Paz, and a story Steinbeck heard there about a poor diver and a great pearl later became his novella *The Pearl*. Lucía keeps a battered copy in the side pocket of the door. Today's sheet is full of life: sea lions on the rocks of Isla San José, a school of mobula rays leaping clear of the water, and, at the mouth of the bay, a mother humpback with her calf.\n\n*Navigation:* fly east from Ciudad Constitución across the sierra to the gulf coast, find Isla San José and follow the islands south-east into the Bay of La Paz. Cruise 5,500 ft over the sierra, then 2,500 ft along the coast. La Paz International is a controlled airport west of the city; call early and expect a long paved runway and a sea breeze.",
+        "uk": "**Лист обліку 9 — Гавань Стейнбека.** Навесні 1940 року сардиновий сейнер «Вестерн Флаєр» увійшов у Каліфорнійську затоку з Джоном Стейнбеком і його другом Едом Рікеттсом на борту — вони збирали тварин у припливних калюжах, а наступного року вийшла їхня книжка «Море Кортеса». Однією із зупинок був Ла-Пас, і почута там історія про бідного нирця й велику перлину згодом стала Стейнбековою повістю «Перлина». Пошарпаний примірник Лусія тримає в кишені на дверцятах. Сьогоднішній лист аж кишить життям: морські леви на скелях острова Сан-Хосе, зграя мобул, що вистрибують із води, а біля входу в бухту — горбата китиха з малям.\n\n*Навігація:* летіть на схід від Сьюдад-Конститусьйона через сьєрру до берега затоки, знайдіть острів Сан-Хосе й ідіть уздовж островів на південний схід у бухту Ла-Пас. Над сьєррою — 5500 футів, далі вздовж берега — 2500. Міжнародний аеропорт Ла-Паса — контрольований, на захід від міста; виходьте на зв'язок заздалегідь, чекайте довгої бетонної смуги й морського бризу."
+      }
+    },
+    {
+      "from": "MMLP",
+      "to": "MMPP",
+      "via": [
+        {
+          "name": { "en": "Jacques Cousteau Island", "uk": "Острів Жака Кусто" },
+          "lat": 24.215,
+          "lon": -109.88,
+          "q": "Q1578410"
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 10 — The world's aquarium.** The Gulf of California is so rich in life that Jacques Cousteau is often credited with calling it the aquarium of the world, and the long mountainous island east of La Paz, once called Cerralvo, now bears his name. Lucía counts dolphins in the channel, hundreds of them, a moving field of fins that she has to estimate rather than count. Tomás is quiet today: the census is almost over, and he always gets sad at the end. They land at Punta Pescadero, a small strip on the East Cape where the desert mountains come right down to the beach.\n\n*Navigation:* depart La Paz to the north-east, cross the low hills to the gulf coast and fly along the channel west of Jacques Cousteau Island, then follow the coast south-east to Punta Pescadero. Cruise 2,500–3,500 ft. The paved strip is short, about 1,000 m, with hills close on the inland side; fly a careful pattern over the sea and expect gusts off the slopes.",
+        "uk": "**Лист обліку 10 — Акваріум світу.** Каліфорнійська затока така багата на життя, що Жакові Кусто часто приписують слова про неї як про акваріум світу, а довгий гористий острів на схід від Ла-Паса, колись Серральво, тепер носить його ім'я. Лусія рахує дельфінів у протоці — їх сотні, це рухоме поле плавців, яке доводиться не так рахувати, як оцінювати. Томас сьогодні мовчазний: перепис майже скінчився, а наприкінці йому завжди сумно. Вони сідають у Пунта-Пескадеро — невеликій смузі на Східному мисі, де пустельні гори спускаються просто до пляжу.\n\n*Навігація:* вилітайте з Ла-Паса на північний схід, перетніть невисокі пагорби до берега затоки й ідіть протокою на захід від острова Жака Кусто, далі вздовж берега на південний схід до Пунта-Пескадеро. Крейсерська висота 2500–3500 футів. Бетонна смуга коротка, близько 1000 метрів, з боку суходолу впритул пагорби; будуйте коло обережно, над морем, і чекайте поривів зі схилів."
+      }
+    },
+    {
+      "from": "MMPP",
+      "to": "MM15",
+      "via": [
+        {
+          "name": { "en": "Sierra de la Laguna", "uk": "Сьєрра-де-ла-Лагуна" },
+          "lat": 23.5667,
+          "lon": -110.0,
+          "q": "Q2257840"
+        },
+        {
+          "name": { "en": "El Arco at Land's End", "uk": "Арка на Краю Землі" },
+          "lat": 22.8756,
+          "lon": -109.8964
+        }
+      ],
+      "briefing": {
+        "en": "**Count sheet 11 — Land's End.** The last sheet. Tomás passes beside the Sierra de la Laguna, an island of pine and oak forest rising out of the desert, now a biosphere reserve, and then lets the peninsula run out beneath them. At its very tip, at Land's End, the granite cliffs end in El Arco, a stone arch standing in the surf where the Pacific meets the Sea of Cortez. Off the arch the humpbacks are singing; they winter here as the gray whales do in the lagoons. Lucía adds the last numbers, draws a line under the column and writes the total. Then she hands the clipboard to Tomás, which she has never done before, and lets him read it first.\n\n*Navigation:* fly south-west from Punta Pescadero, keeping the Sierra de la Laguna on your right and well clear of its peaks (above 6,500 ft), then follow the coast south to Cabo San Lucas and circle El Arco at 1,500 ft over the water before turning back north to the airfield. Busy tourist traffic and the nearby Los Cabos International airspace: keep a sharp lookout and call early.",
+        "uk": "**Лист обліку 11 — Край Землі.** Останній лист. Томас проходить повз Сьєрру-де-ла-Лагуна — острів соснового й дубового лісу посеред пустелі, нині біосферний заповідник, — і дає півострову скінчитися під крилом. На самому його кінчику, на Краю Землі, гранітні скелі завершуються Аркою — кам'яним склепінням у прибої, де Тихий океан сходиться з морем Кортеса. Біля арки співають горбаті кити: вони зимують тут так само, як сірі в лагунах. Лусія дописує останні цифри, підводить риску під стовпчиком і виводить підсумок. А тоді вперше в житті простягає планшет Томасові й дає йому прочитати першим.\n\n*Навігація:* летіть на південний захід від Пунта-Пескадеро, тримаючи Сьєрру-де-ла-Лагуна праворуч і далеко від її вершин (вище 6500 футів), далі вздовж берега на південь до Кабо-Сан-Лукаса; обійдіть Арку на висоті 1500 футів над водою й поверніть на північ до аеродрому. Жвавий туристичний рух і поруч повітряний простір міжнародного аеропорту Лос-Кабос: пильнуйте небо й виходьте на зв'язок заздалегідь."
+      }
+    }
+  ],
+  "sources": []
+}

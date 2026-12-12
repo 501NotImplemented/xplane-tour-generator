@@ -1,0 +1,112 @@
+{
+  "id": "world-vfr-so",
+  "countries": ["SO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Somalia: The Perfumer and the Cape of Spices",
+    "uk": "Сомалі: Парфумерка й Мис прянощів"
+  },
+  "summary": {
+    "en": "A perfumer who grew up in Hargeisa returns to find the frankincense of her childhood at its source, on the cliffs above the Gulf of Aden. Nine legs across the north of the Horn of Africa: rock paintings, mountain passes and juniper forests, the old ports of the incense coast and the very tip of the continent at Cape Guardafui.",
+    "uk": "Парфумерка, що виросла в Харгейсі, повертається, щоб знайти ладан свого дитинства там, де він народжується, — на кручах над Аденською затокою. Дев'ять етапів північчю Африканського Рогу: наскельні розписи, гірські перевали й ялівцеві ліси, старі порти ладанного узбережжя й самий край континенту на мисі Гвардафуй."
+  },
+  "story": {
+    "en": "Hodan Warsame was nine when her family left Hargeisa, and the smell she remembers most is her grandmother's incense burner on Friday evenings: grey smoke, sweet and sharp at once. Thirty years later she works as a perfumer in the south of France, and frankincense is the heart of her new composition. Her suppliers send her resin in sacks with a country name on them. She wants more than that — she wants to see the trees.\n\nThe frankincense trees of Somalia grow where almost nothing else can: on bare limestone cliffs and mountain slopes facing the Gulf of Aden, gripping the rock with swollen roots. Harvesters cut the bark and come back weeks later to collect the hardened tears of resin. The trade is ancient: Greek and Roman sailors' guides already described this coast as the land of aromatics, and its eastern tip as the Cape of Spices.\n\nHodan's pilot is Abdirahman, a quiet man with a small high-wing aircraft and decades of flying in the region. Their route runs east along the whole northern coast, from the highlands of Hargeisa over the Golis mountains and the cedar-like junipers of Cal Madow, down to the old ports of the incense coast, and around the very tip of the Horn at Cape Guardafui. It ends where the land turns south to face the Indian Ocean.\n\nAt every stop Hodan fills a small glass phial — with resin, with sand, with a leaf, with the air of a place — and labels it. By the end she will have nine phials and, she hopes, a perfume. Fly the legs in order, respect the heat and the mountain winds, and follow the scent east.",
+    "uk": "Ходан Варсаме було дев'ять, коли її родина виїхала з Харгейси, і найбільше їй запам'ятався запах бабусиної курильниці в п'ятничні вечори: сірий дим, солодкий і різкий водночас. Через тридцять років вона працює парфумеркою на півдні Франції, і ладан — серце її нової композиції. Постачальники надсилають їй смолу в мішках із назвою країни. Їй цього замало — вона хоче побачити дерева.\n\nЛаданні дерева Сомалі ростуть там, де майже ніщо інше не виживає: на голих вапнякових кручах і гірських схилах над Аденською затокою, вчепившись у камінь набряклим корінням. Збирачі надрізають кору й повертаються за кілька тижнів, щоб зібрати затверділі сльози смоли. Ця торгівля давня: ще лоції грецьких і римських мореплавців описували це узбережжя як край пахощів, а його східний край — як Мис прянощів.\n\nПілот Ходан — Абдірахман, мовчазний чоловік із невеликим високопланом і десятиліттями польотів у цьому краї. Їхній маршрут біжить на схід уздовж усього північного узбережжя: з нагір'я Харгейси через гори Ґоліс і ялівцеві ліси Кал-Мадоу, вниз до старих портів ладанного узбережжя й довкола самого вістря Рогу на мисі Гвардафуй. Закінчується він там, де суходіл повертає на південь, до Індійського океану.\n\nНа кожній зупинці Ходан наповнює маленький скляний флакон — смолою, піском, листком, повітрям місця — і підписує його. Наприкінці в неї буде дев'ять флаконів і, як вона сподівається, парфуми. Пролетіть етапи по черзі, зважайте на спеку й гірські вітри — і йдіть за запахом на схід."
+  },
+  "legs": [
+    {
+      "from": "HCMH",
+      "to": "HCMI",
+      "via": [{ "name": { "en": "Laas Geel", "uk": "Лаас-Геель" }, "lat": 9.7803, "lon": 44.4433 }],
+      "briefing": {
+        "en": "**Phial 1 — Painted cattle.** Hodan's first phial is filled with red dust from the hills outside Hargeisa, the city of her childhood. The first stop on the way is older than any city: the rock shelters of Laas Geel, where in 2002 a French archaeological team recorded paintings of cattle with decorated necks and the people who tended them, painted thousands of years ago in red, white and ochre. They are among the best preserved rock paintings in Africa.\n\nFrom the granite outcrops of Laas Geel the land falls away towards the coast and the old port of Berbera on the Gulf of Aden.\n\n*Navigation:* climb out of Hargeisa (about 4,400 ft elevation) and fly north-east to the granite hills of Laas Geel, beside a dry river valley, then continue north-east down the escarpment to Berbera. Cruise 6,500 ft, descending over the coastal plain. Berbera has a very long paved runway close to the sea; expect heat and haze.",
+        "uk": "**Флакон 1 — Розписані корови.** Перший флакон Ходан наповнює червоним пилом із пагорбів під Харгейсою, містом її дитинства. Перша зупинка дорогою — старша за будь-яке місто: скельні укриття Лаас-Геель, де 2002 року французька археологічна експедиція описала розписи корів із прикрашеними шиями та людей, що їх доглядали, — намальовані тисячі років тому червоним, білим і вохрою. Це одні з найкраще збережених наскельних розписів Африки.\n\nВід гранітних скель Лаас-Гееля земля спадає до узбережжя й старого порту Бербера на Аденській затоці.\n\n*Навігація:* наберіть висоту над Харгейсою (перевищення близько 4400 футів) і летіть на північний схід до гранітних пагорбів Лаас-Гееля біля сухого річища, далі на північний схід униз уступом до Бербери. Крейсерська висота 6500 футів зі зниженням над прибережною рівниною. У Бербері дуже довга бетонна смуга біля моря; очікуйте спеки й серпанку."
+      }
+    },
+    {
+      "from": "HCMI",
+      "to": "HCMV",
+      "via": [{ "name": { "en": "Sheekh", "uk": "Шейх" }, "lat": 9.9292, "lon": 45.1917 }],
+      "briefing": {
+        "en": "**Phial 2 — The hairpin road.** Berbera has been a port for many centuries, trading livestock, hides and incense across the Gulf of Aden to Arabia; its old quarter still has coral-stone houses by the harbour. Hodan fills her second phial with sea salt from the shore.\n\nThen the route climbs. South of the coast the Golis mountains rise like a wall, and the road to the interior hauls itself up the escarpment in tight hairpins to the town of Sheekh. Beyond the pass lies the high plateau and Burao, a busy market town known for its huge livestock market.\n\n*Navigation:* fly south-east from Berbera over the coastal plain, then climb steadily to cross the Golis escarpment at the Sheekh pass, following the road. Cruise 8,500 ft over the mountains; expect strong turbulence over the escarpment in the afternoon. Burao lies on the plateau at about 3,400 ft; its runway is unpaved.",
+        "uk": "**Флакон 2 — Дорога-серпантин.** Бербера була портом багато століть: звідси через Аденську затоку до Аравії везли худобу, шкури й пахощі; у старому кварталі біля гавані досі стоять будинки з коралового каменю. Другий флакон Ходан наповнює морською сіллю з берега.\n\nДалі маршрут підіймається. На південь від узбережжя стіною здіймаються гори Ґоліс, і дорога вглиб країни видирається на уступ тугими серпантинами до містечка Шейх. За перевалом лежить високе плато й Бурао — жваве торгове місто, відоме величезним худобним ринком.\n\n*Навігація:* летіть на південний схід від Бербери над прибережною рівниною, потім рівномірно набирайте висоту, щоб перетнути уступ Ґоліс над перевалом Шейх, ідучи вздовж дороги. Над горами крейсерська висота 8500 футів; по обіді над уступом очікуйте сильної бовтанки. Бурао лежить на плато на висоті близько 3400 футів; смуга ґрунтова."
+      }
+    },
+    {
+      "from": "HCMV",
+      "to": "HCMU",
+      "via": [{ "name": { "en": "Shimbiris", "uk": "Шимбіріс" }, "lat": 10.7358, "lon": 47.245 }],
+      "briefing": {
+        "en": "**Phial 3 — The mountain of birds.** East of Burao the plateau rolls on for a long way, dry and wide, grazed by camels and goats. Then it rises into the Cal Madow range, and at its crest stands Shimbiris, the highest mountain in Somalia — its name is usually explained as *place of birds*. On the cool upper slopes grow old forests of juniper and wild olive, a green island above the desert, and on the steep northern cliffs below them the first frankincense trees cling to the rock.\n\nHodan fills the third phial with juniper needles, and for the first time the aircraft cabin smells of resin.\n\n*Navigation:* a long leg — check fuel. Fly east-north-east from Burao over the plateau to the Cal Madow range and pass Shimbiris on its southern side, keeping well clear of the summit and of cloud, then turn east-south-east to Erigavo. Cruise 9,500 ft near the mountains. Erigavo's unpaved runway lies at about 5,700 ft elevation: expect reduced climb performance.",
+        "uk": "**Флакон 3 — Гора птахів.** На схід від Бурао плато котиться ще довго — сухе й широке, де пасуться верблюди й кози. Потім воно здіймається хребтом Кал-Мадоу, на гребені якого стоїть Шимбіріс — найвища гора Сомалі; її назву зазвичай пояснюють як *місце птахів*. На прохолодних верхніх схилах ростуть старі ліси ялівцю й дикої оливи — зелений острів над пустелею, — а на крутих північних кручах під ними за камінь чіпляються перші ладанні дерева.\n\nТретій флакон Ходан наповнює ялівцевою хвоєю, і вперше кабіна літака пахне смолою.\n\n*Навігація:* довгий етап — перевірте пальне. Летіть на схід-північний схід від Бурао над плато до хребта Кал-Мадоу й обійдіть Шимбіріс із південного боку, тримаючись далеко від вершини й хмар, потім поверніть на схід-південний схід до Еригаво. Біля гір крейсерська висота 9500 футів. Ґрунтова смуга Еригаво лежить на висоті близько 5700 футів: очікуйте гіршої скоропідйомності."
+      }
+    },
+    {
+      "from": "HCMU",
+      "to": "HCMF",
+      "via": [
+        { "name": { "en": "Las Khorey", "uk": "Лас-Корей" }, "lat": 11.1833, "lon": 48.2167 }
+      ],
+      "briefing": {
+        "en": "**Phial 4 — Down to the incense coast.** From Erigavo the land drops more than a mile in a short distance, down steep gorges to the Gulf of Aden. These cliffs are frankincense country. Abdirahman flies slowly along the escarpment so that Hodan can see the trees: small, twisted, almost leafless in the dry season, growing straight out of bare rock. At the small coastal town of Las Khorey the route meets the sea and follows it east to Bosaso, today the biggest port of the north-east coast, from where much of the resin is shipped abroad.\n\nThe fourth phial holds her first real tears of frankincense, given to her by a harvester's family. She does not want to open it yet.\n\n*Navigation:* descend north-east from Erigavo down the escarpment — the terrain falls from about 6,000 ft to sea level, so keep a careful eye on your descent and on downdrafts — to the coast at Las Khorey, then follow the shoreline east to Bosaso. Cruise 2,500 ft along the coast. Bosaso has a long paved runway by the sea.",
+        "uk": "**Флакон 4 — Униз до ладанного узбережжя.** Від Еригаво земля на короткій відстані падає більш ніж на півтора кілометра — крутими ущелинами вниз до Аденської затоки. Ці кручі — край ладану. Абдірахман повільно веде літак уздовж уступу, щоб Ходан побачила дерева: маленькі, покручені, в сухий сезон майже безлисті, вони ростуть просто з голого каменю. Біля прибережного містечка Лас-Корей маршрут виходить до моря й іде вздовж нього на схід до Босасо — нині найбільшого порту північно-східного узбережжя, звідки чимало смоли вирушає за кордон.\n\nУ четвертому флаконі — її перші справжні сльози ладану, подаровані родиною збирача. Відкривати його вона поки не хоче.\n\n*Навігація:* знижуйтеся на північний схід від Еригаво вниз уступом — рельєф падає приблизно від 6000 футів до рівня моря, тож пильно стежте за зниженням і низхідними потоками — до узбережжя біля Лас-Корея, далі вздовж берега на схід до Босасо. Уздовж узбережжя 2500 футів. У Босасо довга бетонна смуга біля моря."
+      }
+    },
+    {
+      "from": "HCMF",
+      "to": "HCMC",
+      "via": [{ "name": { "en": "Burgaban", "uk": "Бургабан" }, "lat": 11.3614, "lon": 49.4692 }],
+      "briefing": {
+        "en": "**Phial 5 — Fishing villages.** East of Bosaso the coast becomes wilder: a narrow strip of sand and fishing villages squeezed between the sea and the mountains, with dry riverbeds running down from the hills. Abdirahman follows the shore past the village of Burgaban to Qandala, a small coastal town where boats are pulled up on the beach and the harbour smells of salt and dried fish.\n\nHodan's fifth phial is the most unexpected of all: she fills it with a pinch of the dried myrrh that a woman in the market burns to keep the flies away. Myrrh, she notes, was frankincense's companion on every ancient trade route.\n\n*Navigation:* a short coastal leg. Follow the coastline east from Bosaso, past Burgaban, to Qandala. Cruise 2,000 ft with the mountains on your right; watch for gusts coming down the valleys. Qandala's unpaved runway lies near the town.",
+        "uk": "**Флакон 5 — Рибальські селища.** На схід від Босасо узбережжя дичавіє: вузька смуга піску й рибальських селищ, затиснута між морем і горами, з сухими річищами, що збігають із пагорбів. Абдірахман іде вздовж берега повз селище Бургабан до Кандали — маленького прибережного містечка, де човни витягнуто на пляж, а гавань пахне сіллю й в'яленою рибою.\n\nП'ятий флакон — найнесподіваніший з усіх: Ходан кладе в нього дрібку сушеної мірри, яку жінка на ринку палить, щоб відганяти мух. Мірра, нотує вона, була супутницею ладану на кожному давньому торговому шляху.\n\n*Навігація:* короткий прибережний етап. Ідіть уздовж берегової лінії на схід від Босасо, повз Бургабан, до Кандали. Крейсерська висота 2000 футів, гори праворуч; стежте за поривами, що спускаються долинами. Ґрунтова смуга Кандали — біля міста."
+      }
+    },
+    {
+      "from": "HCMC",
+      "to": "HCMA",
+      "via": [{ "name": { "en": "Habo", "uk": "Хабо" }, "lat": 11.7833, "lon": 50.5167 }],
+      "briefing": {
+        "en": "**Phial 6 — The last town before the cape.** The coast turns more to the north-east now, towards the corner of the continent. Abdirahman follows it past the small town of Habo, with its palm trees and its bay, to Aluula, the last town before the tip of the Horn. Here the Gulf of Aden opens into the Indian Ocean, and the wind changes with the seasons: the monsoon that blew the ancient incense ships to India and back.\n\nHodan fills the sixth phial with sand from the Aluula beach, fine and almost white, and writes on the label: *the end of the gulf*.\n\n*Navigation:* follow the coast north-east from Qandala, pass Habo, and continue to Aluula. Cruise 2,000 ft. The monsoon winds can be very strong here, especially from June to September; check the wind before departure. Aluula's runway is unpaved and lies near the shore.",
+        "uk": "**Флакон 6 — Останнє місто перед мисом.** Тепер узбережжя дедалі більше повертає на північний схід, до кута континенту. Абдірахман іде вздовж нього повз містечко Хабо з пальмами й бухтою до Алули — останнього міста перед вістрям Рогу. Тут Аденська затока відкривається в Індійський океан, а вітер змінюється з порами року: це мусон, що колись ганяв давні ладанні кораблі до Індії й назад.\n\nШостий флакон Ходан наповнює піском з пляжу Алули — дрібним, майже білим, — і пише на етикетці: *кінець затоки*.\n\n*Навігація:* ідіть уздовж узбережжя на північний схід від Кандали, минайте Хабо й продовжуйте до Алули. Крейсерська висота 2000 футів. Мусонні вітри тут можуть бути дуже сильними, особливо з червня по вересень; перевірте вітер перед вильотом. Смуга Алули ґрунтова, лежить біля берега."
+      }
+    },
+    {
+      "from": "HCMA",
+      "to": "HCMS",
+      "via": [
+        {
+          "name": { "en": "Cape Guardafui", "uk": "Мис Гвардафуй" },
+          "lat": 11.8167,
+          "lon": 51.2833
+        }
+      ],
+      "briefing": {
+        "en": "**Phial 7 — The Cape of Spices.** This is the moment of the whole journey. Cape Guardafui is the tip of the Horn of Africa, a great headland where the Gulf of Aden meets the Indian Ocean. Ancient Greek sailors' guides called it the Cape of Spices, the last landmark of the aromatics coast. An old lighthouse built in the 1920s still stands on the cliffs. Hodan asks Abdirahman to circle once, and for a moment neither of them says anything.\n\nThen the route turns its back to the sea and heads south-west into the mountains of the interior, to the valley town of Iskushuban.\n\n*Navigation:* fly east along the coast from Aluula to Cape Guardafui and circle the headland seaward of the cliffs at 2,000 ft, then turn south-west inland over rising hills to Iskushuban. Climb to 6,500 ft over the interior. This leg is long and remote: carry full fuel. Iskushuban's unpaved runway lies in a valley.",
+        "uk": "**Флакон 7 — Мис прянощів.** Це мить усієї подорожі. Мис Гвардафуй — вістря Африканського Рогу, великий мис, де Аденська затока зустрічається з Індійським океаном. Давньогрецькі лоції називали його Мисом прянощів — останнім орієнтиром узбережжя пахощів. На кручах досі стоїть старий маяк, збудований у 1920-х. Ходан просить Абдірахмана зробити одне коло, і якусь мить обоє мовчать.\n\nПотім маршрут повертається спиною до моря й іде на південний захід у гори глибинки, до містечка Іскушубан у долині.\n\n*Навігація:* летіть на схід уздовж узбережжя від Алули до мису Гвардафуй і обійдіть мис над морем, на відстані від круч, на висоті 2000 футів, потім поверніть на південний захід углиб суходолу над пагорбами, що підвищуються, до Іскушубана. Над глибинкою наберіть 6500 футів. Етап довгий і безлюдний: беріть повні баки. Ґрунтова смуга Іскушубана лежить у долині."
+      }
+    },
+    {
+      "from": "HCMS",
+      "to": "HCMG",
+      "via": [
+        { "name": { "en": "Rako Raaxo", "uk": "Рако-Раахо" }, "lat": 9.7833, "lon": 49.7333 }
+      ],
+      "briefing": {
+        "en": "**Phial 8 — The resin road.** Inland the country is a maze of dry valleys and stony ridges, and the frankincense trees grow on the slopes in scattered groves. For centuries the resin travelled from here by camel down to the ports; today it goes by truck, but the routes are much the same. Abdirahman flies south-west past the village of Rako Raaxo towards Qardho, a market town in the Karkaar mountains, where traders buy and sort the resin into grades by colour and size.\n\nIn a warehouse in Qardho, Hodan learns to tell the grades apart by smell alone. The eighth phial holds the palest, finest grade she can find.\n\n*Navigation:* fly south-west from Iskushuban over the hills, pass Rako Raaxo, and continue to Qardho. Cruise 7,500 ft; the Karkaar mountains rise around Qardho, and afternoon turbulence over the ridges can be strong. Qardho's unpaved runway lies outside the town.",
+        "uk": "**Флакон 8 — Смоляний шлях.** У глибині країни — лабіринт сухих долин і кам'янистих гребенів, а ладанні дерева ростуть на схилах розкиданими гаями. Століттями смола йшла звідси верблюдами вниз до портів; нині її возять вантажівками, але шляхи майже ті самі. Абдірахман летить на південний захід повз селище Рако-Раахо до Кардо — торгового містечка в горах Каркаар, де купці скуповують смолу й сортують її за кольором і розміром.\n\nНа складі в Кардо Ходан вчиться розрізняти сорти лише за запахом. У восьмому флаконі — найсвітліший і найчистіший сорт, який їй вдалося знайти.\n\n*Навігація:* летіть на південний захід від Іскушубана над пагорбами, минайте Рако-Раахо й продовжуйте до Кардо. Крейсерська висота 7500 футів; довкола Кардо здіймаються гори Каркаар, і по обіді над гребенями бовтанка може бути сильною. Ґрунтова смуга Кардо — за містом."
+      }
+    },
+    {
+      "from": "HCMG",
+      "to": "HCME",
+      "via": [{ "name": { "en": "Dangorayo", "uk": "Дангорайо" }, "lat": 8.7278, "lon": 49.3417 }],
+      "briefing": {
+        "en": "**Phial 9 — The other ocean.** The last leg leaves the mountains and the gulf behind. South of Qardho the land slopes down to the wide Nugaal valley, and the route follows it past the town of Dangorayo to the coast at Eyl, a fishing town where the Nugaal reaches the Indian Ocean between steep cliffs. The air here is different — wetter, saltier, with the long swell of a real ocean beneath it.\n\nHodan opens the fourth phial at last, the frankincense tears from the cliffs above Las Khorey, and holds it next to the sea air. *This is it,* she says. *The top note is the ocean.* Abdirahman, who has smelled frankincense every day of his life, just smiles and starts the descent.\n\n*Navigation:* fly south-south-east from Qardho, descending from the mountains into the Nugaal valley, pass Dangorayo, and follow the valley to the coast at Eyl. Cruise 5,500 ft, descending to 2,000 ft near the coast. Eyl's unpaved runway lies near the town above the sea; expect a crosswind off the ocean.",
+        "uk": "**Флакон 9 — Інший океан.** Останній етап лишає позаду і гори, і затоку. На південь від Кардо земля сходить до широкої долини Нугаал, і маршрут іде нею повз містечко Дангорайо до узбережжя в Ейлі — рибальському містечку, де Нугаал між крутими кручами виходить до Індійського океану. Повітря тут інше — вологіше, солоніше, а під ним довга хвиля справжнього океану.\n\nХодан нарешті відкриває четвертий флакон — сльози ладану з круч над Лас-Кореєм — і тримає його поруч із морським повітрям. *Ось воно,* каже вона. *Верхня нота — океан.* Абдірахман, який нюхає ладан щодня все своє життя, лише всміхається й починає зниження.\n\n*Навігація:* летіть на південь-південний схід від Кардо, знижуючись із гір у долину Нугаал, минайте Дангорайо й ідіть долиною до узбережжя в Ейлі. Крейсерська висота 5500 футів зі зниженням до 2000 біля узбережжя. Ґрунтова смуга Ейла лежить біля міста над морем; очікуйте бічного вітру з океану."
+      }
+    }
+  ],
+  "sources": []
+}

@@ -59,6 +59,8 @@ import {
   TourLibrary,
   addTestTours,
   addBuiltInGrandTours,
+  addBuiltInWorldTours,
+  readWorldTours,
   localizeTestTours,
   airportAboutLookup,
   folderReportingPointStore,
@@ -409,6 +411,26 @@ async function main(): Promise<void> {
         events.broadcast(ServerEvent.toursChanged, { added: builtIn.added });
       } catch (error) {
         logger.error({ err: error }, 'built-in grand tours could not be added');
+      }
+      // The World VFR tours: one or more for every country (data/world-tours).
+      try {
+        const { tours: worldTours, broken } = await readWorldTours(assets.worldTours);
+        if (broken.length > 0) logger.warn({ broken }, 'world tours not read');
+        const world = await addBuiltInWorldTours(
+          testTourApi,
+          worldTours,
+          path.join(directories.data, FileName.builtInWorldTours),
+          settings.ui.language,
+        );
+        if (world.failed.length > 0) {
+          logger.warn({ failed: world.failed }, 'world tours not added yet');
+        }
+        if (world.added.length > 0) {
+          logger.info({ added: world.added.length }, 'world tours added');
+          events.broadcast(ServerEvent.toursChanged, { added: world.added });
+        }
+      } catch (error) {
+        logger.error({ err: error }, 'world tours could not be added');
       }
     });
   };

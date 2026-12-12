@@ -1,0 +1,133 @@
+{
+  "id": "world-vfr-bf",
+  "countries": ["BF", "ML", "GH"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Burkina Faso: The Last Reel for FESPACO",
+    "uk": "Буркіна-Фасо: Остання котушка для ФЕСПАКО"
+  },
+  "summary": {
+    "en": "A bush pilot flies a young documentary crew across the savanna to finish their film before the festival in Ouagadougou opens. Seven legs from Sikasso over waterfalls, hippo lakes, mud mosques and elephant country, with every shot still to be taken.",
+    "uk": "Пілотеса місцевих авіаліній везе молоду документальну знімальну групу через савану, щоб вони встигли дознімати фільм до відкриття фестивалю в Уагадугу. Сім етапів від Сікасо — над водоспадами, озерами з гіпопотамами, глинобитними мечетями й краєм слонів, і кожен кадр ще треба зняти."
+  },
+  "story": {
+    "en": "Every second year, in late winter, Ouagadougou becomes the capital of African cinema. FESPACO, the Pan-African Film and Television Festival, was first held here in 1969, and its highest award, the Golden Stallion of Yennenga, is named after the warrior princess of the Mossi legend. Directors from the whole continent come to the city, and the open-air screens are full every night.\n\nAwa Sawadogo flies a tired high-wing four-seater for anyone who needs to reach a place without a road worth the name. This time her passengers are two film students: Moussa, a director with too many ideas, and Fanta, a camerawoman who never puts her camera down. Their documentary, *The Water and the Sky*, has been accepted for a side programme of the festival, but it is missing its aerial shots — the whole film is about how rivers, lakes and rain shape life in the Sahel and the savanna, and nobody has yet seen that land from above.\n\nThey have one week. The plan is drawn on a paper chart with a felt pen: start in Sikasso, just across the border in Mali, where Fanta filmed the opening; fly over the waterfalls of Banfora and the hippo lake of Tengrela; follow the Black Volta into northern Ghana for the elephants of Mole and the crocodiles of Paga; come back over the great Bagré dam on the White Volta and the lakes of the north, and land in Ouagadougou the evening before the opening night.\n\nEach leg is one sequence of the film, with its own shot list. The weather is dry, the haze thick, the runways sometimes red earth. Fly them in order, keep the camera door shut on take-off, and bring the last reel to the festival in time.",
+    "uk": "Щодругого року, наприкінці зими, Уагадугу стає столицею африканського кіно. ФЕСПАКО — Панафриканський фестиваль кіно й телебачення — уперше відбувся тут 1969 року, а його найвища нагорода, «Золотий жеребець Єненги», названа на честь принцеси-воїтельки з легенди народу мосі. До міста з'їжджаються режисери з усього континенту, і щовечора просто неба не лишається вільних місць перед екранами.\n\nАва Савадого літає на втомленому чотиримісному високоплані для всіх, кому треба дістатися туди, куди немає путньої дороги. Цього разу її пасажири — двоє студентів кіношколи: Мусса, режисер, у якого завжди забагато ідей, і Фанта, операторка, що ніколи не випускає камери з рук. Їхній документальний фільм «Вода і небо» взяли до позаконкурсної програми фестивалю, але в ньому бракує зйомок з повітря: уся стрічка про те, як ріки, озера й дощі визначають життя в Сахелі та савані, — а цю землю згори ще ніхто з них не бачив.\n\nУ них один тиждень. План накреслено фломастером на паперовій карті: старт у Сікасо, щойно за кордоном у Малі, де Фанта зняла перші кадри; далі над водоспадами Банфори й озером гіпопотамів Тенгрела; уздовж Чорної Вольти в північну Гану — до слонів Моле й крокодилів Паги; назад над великою греблею Багре на Білій Вольті та північними озерами — і посадка в Уагадугу ввечері перед відкриттям.\n\nКожен етап — окремий епізод фільму зі своїм списком кадрів. Погода суха, серпанок густий, смуги часом із червоної землі. Пролетіть їх по черзі, не відчиняйте дверцят для камери на зльоті й довезіть останню котушку на фестиваль вчасно."
+  },
+  "legs": [
+    {
+      "from": "GASO",
+      "to": "DFOO",
+      "via": [
+        {
+          "name": { "en": "Lake Tengrela", "uk": "Озеро Тенгрела" },
+          "lat": 10.6333,
+          "lon": -4.85,
+          "q": "Q1253262"
+        },
+        {
+          "name": { "en": "Cascades de Karfiguéla", "uk": "Каскади Карфігуела" },
+          "lat": 10.7223,
+          "lon": -4.821,
+          "q": "Q954384"
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 1 — Falling water.** Fanta filmed the opening in Sikasso, the old capital of the Kénédougou kingdom, among the remains of its earthen walls. Now the film needs its first view from the sky. Awa crosses the border into Burkina Faso and heads for the south-west, the greenest corner of the country. At Lake Tengrela the hippos rest in the shallows among water lilies, and the fishermen say they are harmless if you leave them alone. A few kilometres north, the Karfiguéla cascades step down a sandstone ridge — in the dry season a silver thread, after the rains a white curtain. Moussa wants both in one wide shot. On the right, the highest point of the country, Mount Tenakourou, rises from the Sindou hills.\n\n*Navigation:* head south-east from Sikasso across farmland and low ridges into Burkina Faso, keep Mount Tenakourou to the right, find Lake Tengrela just west of Banfora, then the cascades on the ridge to the north. Turn north-east over sugar-cane fields to Bobo-Dioulasso. Cruise 2,500 ft. Long paved runway; watch the haze in the dry season.",
+        "uk": "**Епізод 1 — Падіння води.** Перші кадри Фанта зняла в Сікасо, давній столиці королівства Кенедугу, серед решток його глиняних мурів. Тепер фільмові потрібен перший погляд з неба. Ава перетинає кордон із Буркіна-Фасо й бере курс на південний захід — найзеленіший куточок країни. На озері Тенгрела гіпопотами відпочивають на мілководді серед латаття, а рибалки кажуть, що вони нікого не чіпають, якщо їх не турбувати. За кілька кілометрів на північ каскади Карфігуела спускаються сходами пісковикового пасма: посуху це срібна нитка, після дощів — біла завіса. Мусса хоче взяти обидва в один загальний план. Праворуч із пагорбів Сінду підноситься Тенакуру — найвища точка країни.\n\n*Навігація:* з Сікасо — на південний схід над полями й невисокими пасмами в Буркіна-Фасо; гору Тенакуру лишайте праворуч, знайдіть озеро Тенгрела на захід від Банфори, а тоді каскади на пасмі північніше. Далі на північний схід над плантаціями цукрової тростини до Бобо-Діуласо. Крейсерська висота 2500 футів. Довга бетонна смуга; у суху пору зважайте на серпанок."
+      }
+    },
+    {
+      "from": "DFOO",
+      "to": "DGLW",
+      "via": [
+        {
+          "name": { "en": "Grand Mosque of Bobo-Dioulasso", "uk": "Велика мечеть Бобо-Діуласо" },
+          "lat": 11.1817,
+          "lon": -4.2931
+        },
+        { "name": { "en": "Gaoua", "uk": "Гауа" }, "lat": 10.3254, "lon": -3.1742 }
+      ],
+      "briefing": {
+        "en": "**Sequence 2 — Mud and timber.** Bobo-Dioulasso, the second city of the country, has the shot Moussa dreams of: the Grand Mosque in the old Kibidwé quarter, built of banco — sun-dried earth — and bristling with the wooden beams that serve as permanent scaffolding when the walls are replastered after the rains. One slow circle, then south-east into Lobi country. Gaoua is its capital, and some forty kilometres to the west stand the Ruins of Loropéni, stone walls of a fortified settlement that in 2009 became the first World Heritage Site of Burkina Faso. Beyond the Black Volta, which forms the border here, the crew crosses into Ghana.\n\n*Navigation:* after take-off, circle the mosque north-east of the airport at no less than 1,500 ft above the town, then head south-east over wooded hills to Gaoua. Continue south-east, cross the Black Volta and fly on to Wa in Ghana. Cruise 3,000 ft. Wa has a paved runway on the edge of the town; expect a customs stop.",
+        "uk": "**Епізод 2 — Глина й дерево.** У Бобо-Діуласо, другому місті країни, є кадр, про який мріє Мусса: Велика мечеть у старому кварталі Кібідве, збудована з банко — висушеної на сонці глини — і вся наїжачена дерев'яними балками, що правлять за постійне риштовання, коли після дощів стіни обмазують наново. Одне повільне коло — і на південний схід, у край народу лобі. Його столиця — Гауа, а кілометрів за сорок на захід стоять руїни Лоропені: кам'яні мури укріпленого поселення, що 2009 року стали першою пам'яткою Світової спадщини в Буркіна-Фасо. За Чорною Вольтою, яка тут позначає кордон, група перелітає до Гани.\n\n*Навігація:* після зльоту опишіть коло над мечеттю на північний схід від аеродрому, не нижче 1500 футів над містом, тоді на південний схід над лісистими пагорбами до Гауа. Далі на південний схід, через Чорну Вольту — до Ва в Гані. Крейсерська висота 3000 футів. У Ва бетонна смуга на околиці міста; розраховуйте на митний контроль."
+      }
+    },
+    {
+      "from": "DGLW",
+      "to": "DGLE",
+      "via": [
+        {
+          "name": { "en": "Mole National Park", "uk": "Національний парк Моле" },
+          "lat": 9.3684,
+          "lon": -2.0935,
+          "q": "Q1585600"
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 3 — The elephants' water.** Mole is the largest national park in Ghana, a sea of open woodland where elephants walk down to the waterholes below the escarpment in the dry months. Fanta has asked for one shot only: a herd at the water, filmed from far enough away not to disturb a single animal. Awa keeps high and wide. Near the park entrance lies Larabanga, whose small whitewashed mosque with its pointed earthen buttresses is counted among the oldest in West Africa. Then east over the savanna to Tamale, the big market town of the north.\n\n*Navigation:* fly south-east from Wa over farmland and scattered villages to Mole; stay at least 2,000 ft above the park and do not circle low over the animals. From the escarpment turn east and follow the main road to Tamale. Cruise 3,000 ft. Tamale is a large airport with a long runway shared with the air force; follow ATC instructions.",
+        "uk": "**Епізод 3 — Вода слонів.** Моле — найбільший національний парк Гани, море розрідженого лісу, де в сухі місяці слони спускаються до водопоїв під уступом плато. Фанта просить лише один кадр: стадо біля води, зняте так здалеку, щоб жодна тварина не стривожилася. Ава тримається високо й осторонь. Біля входу до парку лежить Ларабанга, чия невелика побілена мечеть із загостреними глиняними контрфорсами вважається однією з найдавніших у Західній Африці. Далі на схід над саваною — до Тамале, великого торгового міста півночі.\n\n*Навігація:* з Ва — на південний схід над полями й розкиданими селами до Моле; над парком тримайтеся не нижче 2000 футів і не кружляйте низько над тваринами. Від уступу поверніть на схід і йдіть уздовж головної дороги до Тамале. Крейсерська висота 3000 футів. Тамале — великий аеропорт із довгою смугою, спільною з військовими; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "DGLE",
+      "to": "DGLN",
+      "via": [
+        { "name": { "en": "Bolgatanga", "uk": "Болгатанга" }, "lat": 10.7856, "lon": -0.8514 }
+      ],
+      "briefing": {
+        "en": "**Sequence 4 — Woven colours.** In the market of Bolgatanga the crew films the famous straw baskets, woven in stripes of every colour by the women of the surrounding villages — Moussa wants them as a cut between the elephants and the river. From the air the town is a patchwork of iron roofs and baobabs. Navrongo, a few minutes to the north-west, is close to Paga, where the sacred crocodiles of the village ponds are said to be so tame that visitors may touch them. Navrongo also has a cathedral built of mud brick and painted inside by local artists.\n\n*Navigation:* fly north from Tamale along the main road through Walewale to Bolgatanga, keeping 1,500 ft above the town, then turn north-west to Navrongo. Cruise 2,500 ft. The runway at Navrongo is unpaved and only about 1,500 m long; check the surface after rain and watch for people and animals crossing.",
+        "uk": "**Епізод 4 — Плетені барви.** На ринку Болгатанги група знімає славетні солом'яні кошики, які жінки з довколишніх сіл плетуть смугами всіх кольорів, — Мусса хоче вставити їх між слонами й рікою. Згори місто — клаптикова ковдра бляшаних дахів і баобабів. Навронго, за кілька хвилин на північний захід, лежить неподалік від Паги, де священні крокодили сільських ставків, кажуть, такі сумирні, що гості можуть їх торкнутися. А ще в Навронго є собор із глиняної цегли, розписаний усередині місцевими майстринями.\n\n*Навігація:* з Тамале — на північ уздовж головної дороги через Валевале до Болгатанги, над містом не нижче 1500 футів, потім на північний захід до Навронго. Крейсерська висота 2500 футів. Смуга в Навронго ґрунтова, лише близько 1500 м; після дощу перевірте покриття й зважайте на людей і тварин, що переходять поле."
+      }
+    },
+    {
+      "from": "DGLN",
+      "to": "DFEF",
+      "via": [
+        {
+          "name": { "en": "Bagré Dam", "uk": "Гребля Багре" },
+          "lat": 11.4769,
+          "lon": -0.5467,
+          "q": "Q20089011"
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 5 — The tamed river.** Back into Burkina Faso. The White Volta, called the Nakambé here, is held back by the Bagré dam, and the long lake behind it waters rice fields that stretch green across the dry plain. For the film this is the turning point: the river that people have learned to keep. Fanta shoots straight down over the spillway while Awa holds the aircraft steady in the bumpy midday air. Then east to Fada N'Gourma, the town of the Gourmantché, gateway to the wild parks along the borders of Niger and Benin.\n\n*Navigation:* head north-east from Navrongo, cross the border and find the lake behind the Bagré dam; overfly the dam wall, then continue north-east across open bush to Fada N'Gourma. Cruise 2,500 ft. Fada has an unpaved runway of about 1,500 m; expect dust and, in the afternoon, thermals.",
+        "uk": "**Епізод 5 — Приборкана ріка.** Назад до Буркіна-Фасо. Білу Вольту, яку тут звуть Накамбе, стримує гребля Багре, а довге озеро за нею зрошує рисові поля, що зеленіють посеред сухої рівнини. Для фільму це поворотний момент: ріка, яку люди навчилися втримати. Фанта знімає просто вниз над водоскидом, а Ава тримає літак рівно в бовтанці полудня. Далі на схід, до Фада-Нгурми — міста народу гурманче, воріт до диких парків уздовж кордонів із Нігером і Беніном.\n\n*Навігація:* з Навронго — на північний схід, перетніть кордон і знайдіть озеро за греблею Багре; пройдіть над тілом греблі, тоді далі на північний схід над чагарниковою рівниною до Фада-Нгурми. Крейсерська висота 2500 футів. У Фаді ґрунтова смуга близько 1500 м; чекайте пилу, а пополудні — термічних потоків."
+      }
+    },
+    {
+      "from": "DFEF",
+      "to": "DFEB",
+      "via": [
+        {
+          "name": { "en": "Koupéla crossroads", "uk": "Перехрестя Купела" },
+          "lat": 12.1794,
+          "lon": -0.3517
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 6 — Roads of the Sahel.** Moussa wants a shot of the roads — the thin red lines that tie the villages together and carry cattle, lorries and market women. Koupéla is where the great road from Ouagadougou splits: one branch east towards Fada and Niger, one south towards Ghana and Togo. From above, the crossroads looks like a knot in a piece of string. Then north into the drier country around Bogandé, where the bush thins out and the villages gather around their wells and small reservoirs. Fanta films a herd raising a long trail of dust in the evening light.\n\n*Navigation:* fly west from Fada along the road to Koupéla, circle the crossroads at 2,000 ft, then turn north across open, almost featureless bush to Bogandé; use the road north from Koupéla as a guide for the first part. Cruise 2,500 ft. Bogandé's runway is short and unpaved, about 1,000 m — fly a careful approach and check for animals.",
+        "uk": "**Епізод 6 — Дороги Сахелю.** Мусса хоче кадр із дорогами — тонкими червоними лініями, що зв'язують села й несуть худобу, вантажівки та жінок, які прямують на базар. У Купелі велика дорога з Уагадугу розходиться: одна гілка на схід, до Фади й Нігеру, друга на південь, до Гани й Того. Згори перехрестя схоже на вузлик на мотузці. Далі на північ, у сухіший край довкола Боганде, де чагарники рідшають, а села тісняться довкола криниць і невеликих водойм. Фанта знімає череду, що здіймає довгий шлейф пилу у вечірньому світлі.\n\n*Навігація:* з Фади — на захід уздовж дороги до Купели, опишіть коло над перехрестям на 2000 футах, потім на північ над відкритою, майже безорієнтирною саваною до Боганде; спершу тримайтеся дороги, що йде на північ від Купели. Крейсерська висота 2500 футів. Смуга в Боганде коротка й ґрунтова, близько 1000 м — заходьте обережно й перевірте, чи немає на ній тварин."
+      }
+    },
+    {
+      "from": "DFEB",
+      "to": "DFFD",
+      "via": [
+        {
+          "name": { "en": "Lake Dem", "uk": "Озеро Дем" },
+          "lat": 13.1881,
+          "lon": -1.1586,
+          "q": "Q1186639"
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 7 — The festival lights.** The last shot is the one the whole film has been waiting for: a lake in the middle of the dry north. Lake Dem lies near Kaya, a town known for its leather craft, and in the evening its surface turns gold under the dust haze. Fanta changes to the last reel. Then south-west, with the sun going down, to Ouagadougou, where the screens of FESPACO are being set up in the squares and the statue of film-makers on the Place des Cinéastes waits for the crowds. The film will be edited through the night. It will be ready.\n\n*Navigation:* fly west from Bogandé to Lake Dem, north-east of Kaya, then turn south-west and follow the main road from Kaya into Ouagadougou. Cruise 2,500 ft, at least 1,500 ft above the city. Ouagadougou is an international airport right in the city; follow ATC instructions and expect traffic.",
+        "uk": "**Епізод 7 — Вогні фестивалю.** Останній кадр — той, на який чекав увесь фільм: озеро посеред сухої півночі. Озеро Дем лежить біля Каї, міста, знаного своїми шкіряними виробами, і ввечері під пиловим серпанком його гладінь стає золотою. Фанта заряджає останню котушку. Далі на південний захід, назустріч сонцю, що сідає, — до Уагадугу, де на площах уже ставлять екрани ФЕСПАКО, а пам'ятник кінематографістам на площі Синеастів чекає на натовпи. Фільм монтуватимуть усю ніч. Він буде готовий.\n\n*Навігація:* з Боганде — на захід до озера Дем на північний схід від Каї, тоді поверніть на південний захід і йдіть уздовж головної дороги з Каї до Уагадугу. Крейсерська висота 2500 футів, над містом не нижче 1500 футів. Аеропорт Уагадугу міжнародний і лежить просто в місті; виконуйте вказівки диспетчера й зважайте на рух."
+      }
+    }
+  ],
+  "sources": []
+}

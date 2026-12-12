@@ -11,6 +11,18 @@ section becomes the notes of the GitHub release.
   the tour's class), and a VFR leg's waypoints named by the nearest town
   or village from Wikidata ("DCT NOVYI-OLEKSYNETS DCT BRODY") instead of
   coordinates; coordinates stay where no settlement is within 10 km.
+- **World VFR tours** come with the app: at least one VFR tour for every
+  country X-Plane 12 has an airfield in (Russia and Belarus excepted), 193
+  tours covering 240 countries and territories. Each tour is a story told
+  leg by leg — a pilot or crew, real places and real aviation history — in
+  10–16 legs of 30–130 NM between small airfields, with one to three
+  sights on the way of every leg as points to pass, and every briefing in
+  English and Ukrainian. Micro-states are flown together with their
+  neighbours; island countries get oceanic tours. The tours are added to
+  the library once, at the first start after the update; a deleted one does
+  not come back.
+- Tours → Source → **World VFR** shows only these tours (and hides them
+  from Mine).
 
 ## 0.9.5
 

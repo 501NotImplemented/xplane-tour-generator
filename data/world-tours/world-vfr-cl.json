@@ -1,0 +1,298 @@
+{
+  "id": "world-vfr-cl",
+  "countries": ["CL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Chile: The Spine of Fire — Filming the Volcano Road",
+    "uk": "Чилі: Вогняний хребет — зйомки на дорозі вулканів"
+  },
+  "summary": {
+    "en": "A documentary director and her pilot set out from Santiago to film a feature about fire and water in southern Chile. Sixteen scenes from the central valley to the Lake District, Chiloé and the Carretera Austral, past smoking volcanoes, wooden churches, hanging glaciers and the marble caves of General Carrera.",
+    "uk": "Режисерка-документалістка та її пілот вирушають із Сантьяго знімати повнометражний фільм про вогонь і воду півдня Чилі. Шістнадцять сцен — від Центральної долини до Озерного краю, Чилое та Південної траси, повз димні вулкани, дерев'яні церкви, висячі льодовики й мармурові печери озера Хенераль-Каррера."
+  },
+  "story": {
+    "en": "Catalina Vera has made films about cities all her life: markets, metro tunnels, crowded ports. For her new documentary she wants the opposite — the long, empty south of her own country, where the Andes are still being built and the ground sometimes moves under your feet. Its working title is *The Spine of Fire*.\n\nThe budget does not stretch to a helicopter. It does stretch to Ignacio Aravena, a flight instructor from Tobalaba who owns a tired but honest high-wing four-seater and knows the south from years of ferrying aircraft to Puerto Montt and Coyhaique. Catalina brings a camera on a gimbal, a notebook of scenes and a stubborn belief that the best shots come from the air at the slow speed of a light aircraft.\n\nThe shooting script is simple. Start in Santiago, where the city was founded in 1541 at the foot of Santa Lucía Hill. Fly south down the central valley, turning towards the sea and back to the mountains. Then film the chain of volcanoes one by one — Llaima, Villarrica, Osorno, Calbuco — and the lakes that lie at their feet. Cross to Chiloé for its wooden churches, then follow the Carretera Austral into Patagonia, where the roads are gravel, the airstrips short and the weather changes every hour.\n\nAlong the way they meet the real stories of the land: the great Valdivia earthquake of 1960, the strongest ever recorded; Charles Darwin, who watched Osorno erupt from Chiloé in 1835; the town of Chaitén, buried in ash in 2008 and rebuilt.\n\nEach leg is a scene. Fly them in order, frame the shots Catalina asks for, and bring the film home to the end of the road at Cochrane.",
+    "uk": "Каталіна Вера все життя знімала фільми про міста: ринки, тунелі метро, гамірні порти. Для нового документального фільму їй хочеться протилежного — довгого порожнього півдня власної країни, де Анди досі ростуть, а земля часом рухається під ногами. Робоча назва фільму — *«Вогняний хребет»*.\n\nНа гелікоптер бюджету не вистачає. Зате вистачає на Ігнасіо Аравену — льотного інструктора з Тобалаби, власника потертого, але чесного чотиримісного високоплана, який знає південь за роки перегонів літаків до Пуерто-Монта й Коїаїке. Каталіна бере камеру на стабілізаторі, зошит зі сценами й уперте переконання, що найкращі кадри знімають із повітря, на повільній швидкості легкого літака.\n\nСценарій зйомок простий. Почати в Сантьяго, яке заснували 1541 року біля підніжжя пагорба Санта-Лусія. Летіти на південь Центральною долиною, звертаючи то до моря, то знову до гір. Потім знімати ланцюг вулканів один за одним — Яйму, Вільярріку, Осорно, Кальбуко — і озера біля їхніх підніжь. Перелетіти на Чилое заради дерев'яних церков, а тоді рушити Південною трасою в Патагонію, де дороги гравійні, смуги короткі, а погода міняється щогодини.\n\nДорогою їм трапляються справжні історії цієї землі: великий Вальдивський землетрус 1960 року, найсильніший з усіх зареєстрованих; Чарлз Дарвін, який 1835 року дивився з Чилое на виверження Осорно; містечко Чайтен, засипане попелом 2008 року й відбудоване наново.\n\nКожен етап — сцена. Пролетіть їх по черзі, ловіть у кадр те, що просить Каталіна, і довезіть фільм до кінця дороги, у Кокрейн."
+  },
+  "legs": [
+    {
+      "from": "SCTB",
+      "to": "SCPM",
+      "via": [
+        {
+          "name": { "en": "Cerro San Cristóbal", "uk": "Пагорб Сан-Крістобаль" },
+          "lat": -33.4253,
+          "lon": -70.6333,
+          "q": "Q181523"
+        },
+        {
+          "name": {
+            "en": "Las Palmas de Cocalán National Park",
+            "uk": "Національний парк Лас-Пальмас-де-Кокалан"
+          },
+          "lat": -34.194,
+          "lon": -71.0965,
+          "q": "Q1702789"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The city under the mountains.** Catalina wants the opening shot to be Santiago from above, with the white wall of the Andes behind it. Ignacio climbs out of Tobalaba, the old flying-club field on the east side of the city, and swings past Cerro San Cristóbal with its statue of the Virgin. Pedro de Valdivia founded the city here in 1541, on the smaller Santa Lucía Hill just to the south.\n\nThen the city falls behind, and the coastal range takes over: dry hills, vineyards and the last wild Chilean wine palms of Cocalán. The scene ends on the Pacific at Pichilemu, the surfing capital of Chile.\n\n*Navigation:* depart Tobalaba to the north-west, pass west of San Cristóbal hill at no less than 1,500 ft above the city and keep well clear of Santiago's main airport to the west. Turn south-west across the coastal range to Cocalán, then west to the coast. Cruise 4,500 ft over the hills. Pichilemu has a short paved runway (about 600 m) on the plateau above the town; watch for sea breeze and low coastal cloud.",
+        "uk": "**Сцена 1 — Місто під горами.** Каталіна хоче, щоб першим кадром було Сантьяго згори, з білою стіною Анд позаду. Ігнасіо злітає з Тобалаби — старого аероклубного поля на східному боці міста — і обходить пагорб Сан-Крістобаль зі статуєю Діви Марії. Педро де Вальдивія заснував тут місто 1541 року, на меншому пагорбі Санта-Лусія трохи південніше.\n\nДалі місто лишається позаду, і починається Берегова кордильєра: сухі пагорби, виноградники й останні дикі чилійські винні пальми Кокалана. Сцена закінчується над Тихим океаном у Пічілему — серфінговій столиці Чилі.\n\n*Навігація:* виліт із Тобалаби на північний захід; пагорб Сан-Крістобаль проходьте західніше, не нижче 1500 футів над містом, і тримайтеся подалі від головного аеропорту Сантьяго на заході. Далі на південний захід через Берегову кордильєру до Кокалана й на захід до узбережжя. Крейсерська висота 4500 футів над пагорбами. У Пічілему коротка бетонна смуга (близько 600 м) на плато над містом; зважайте на морський бриз і низьку прибережну хмарність."
+      }
+    },
+    {
+      "from": "SCPM",
+      "to": "SCTL",
+      "via": [{ "airport": "SCIC", "action": "low-pass", "lat": -34.9667, "lon": -71.2164 }],
+      "briefing": {
+        "en": "**Scene 2 — The long green valley.** At dawn Catalina films the surfers at Punta de Lobos, the famous point break south of Pichilemu, black dots on grey water. Then the crew turns inland. Between the coastal range and the Andes lies the Central Valley, the orchard and vineyard of Chile: a patchwork of fields, poplar windbreaks and irrigation canals that runs for hundreds of kilometres.\n\nIgnacio flies a low pass over the General Freire airfield at Curicó so Catalina can film the valley floor and the snowy volcanoes on the eastern horizon in one frame. Then they follow the Pan-American Highway south to Talca.\n\n*Navigation:* from Pichilemu head south-east over the coastal hills, cross the Rapel and Mataquito valleys and find Curicó; fly a low pass along the runway of General Freire (check for traffic). Then follow Route 5, the Pan-American Highway, south to Talca. Cruise 3,500 ft. Panguilemo lies just north of Talca beside the highway; paved runway, flat ground.",
+        "uk": "**Сцена 2 — Довга зелена долина.** На світанку Каталіна знімає серферів у Пунта-де-Лобос — славетному місці хвиль на південь від Пічілему: чорні цятки на сірій воді. Потім знімальна група повертає вглиб суходолу. Між Береговою кордильєрою та Андами лежить Центральна долина — сад і виноградник Чилі: клаптики полів, тополині лісосмуги й зрошувальні канали на сотні кілометрів.\n\nНад аеродромом Хенераль-Фрейре в Куріко Ігнасіо робить низький прохід, щоб Каталіна зняла дно долини й засніжені вулкани на східному обрії в одному кадрі. Далі вони йдуть уздовж Панамериканського шосе на південь, до Талки.\n\n*Навігація:* з Пічілему на південний схід над прибережними пагорбами, через долини Рапеля й Матакіто до Куріко; низький прохід уздовж смуги Хенераль-Фрейре (стежте за рухом). Далі вздовж траси 5 — Панамериканського шосе — на південь до Талки. Крейсерська висота 3500 футів. Панґілемо — одразу на північ від Талки біля шосе; бетонна смуга, рівна місцевість."
+      }
+    },
+    {
+      "from": "SCTL",
+      "to": "SCCH",
+      "via": [
+        {
+          "name": { "en": "Colbún Lake", "uk": "Озеро Кольбун" },
+          "lat": -35.674,
+          "lon": -71.264,
+          "q": "Q3752685"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — Water from the mountains.** The valley lives on water that comes down from the Andes, and Catalina wants a shot that shows it. Colbún is a long reservoir on the Maule river, held back by a dam at the edge of the foothills; on a clear day the snow of the high cordillera is reflected in it.\n\nFrom the lake the crew follows the foothills south to Chillán. The town was the birthplace of Bernardo O'Higgins, the leader of Chile's independence, in 1778 — the airfield carries his name. Ignacio tells Catalina that this is the last leg of easy flat-land flying; from here on the volcanoes come closer every day.\n\n*Navigation:* from Panguilemo head south-east to the reservoir, the largest body of water in the area, and fly along its western shore. Then turn south-south-west along the line of the foothills, keeping the high ground to the east, to Chillán. Cruise 3,500 ft; the Andes to the east rise far higher, so stay over the valley. The Chillán airfield lies on the eastern edge of the town; paved runway.",
+        "uk": "**Сцена 3 — Вода з гір.** Долина живе водою, що спускається з Анд, і Каталіна хоче кадр, який це покаже. Кольбун — довге водосховище на річці Мауле, загачене греблею на краю передгір'я; ясного дня в ньому відбивається сніг високої кордильєри.\n\nВід озера група йде вздовж передгір'я на південь, до Чильяна. 1778 року тут народився Бернардо О'Хіґґінс, провідник боротьби Чилі за незалежність, — аеродром носить його ім'я. Ігнасіо каже Каталіні, що це останній етап легкого польоту над рівниною: далі вулкани з кожним днем ближчатимуть.\n\n*Навігація:* з Панґілемо на південний схід до водосховища — найбільшої водойми в окрузі — і вздовж його західного берега. Далі на південь-південний захід лінією передгір'я, тримаючи високі гори на сході, до Чильяна. Крейсерська висота 3500 футів; Анди на сході значно вищі, тож тримайтеся над долиною. Аеродром Чильяна — на східній околиці міста, бетонна смуга."
+      }
+    },
+    {
+      "from": "SCCH",
+      "to": "SCTO",
+      "via": [
+        {
+          "name": { "en": "Laja Falls", "uk": "Водоспад Лаха" },
+          "lat": -37.2156,
+          "lon": -72.3833,
+          "q": "Q391146"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The curtain of water.** The Laja river drops off a basalt ledge in a broad horseshoe of falls, split into several curtains of white water. From the ground the spray is all you see; from the air the whole shape opens up, and Catalina gets the first shot she is truly happy with.\n\nSouth of the Biobío the land changes. This is the Araucanía, the heartland of the Mapuche people, a country of rolling hills, wheat fields and pine plantations, with the volcano Antuco watching from the east. The scene ends at the small town of Victoria.\n\n*Navigation:* from Chillán fly south-south-west, crossing the Itata river, to the Laja river; the falls lie beside Route 5 where the highway crosses the river. Circle once at 2,500 ft, then continue south along the highway, crossing the wide Biobío, to Victoria. Cruise 3,000 ft. Victoria's airfield lies just west of the town; paved runway of about 1,100 m.",
+        "uk": "**Сцена 4 — Водяна завіса.** Річка Лаха зривається з базальтового уступу широкою підковою водоспадів, розбитою на кілька білих завіс. Із землі видно тільки бризки; з повітря відкривається вся форма, і Каталіна знімає перший кадр, яким справді задоволена.\n\nНа південь від Біобіо земля змінюється. Це Араукана — серце краю народу мапуче: пологі пагорби, пшеничні поля й соснові насадження, а зі сходу на все це дивиться вулкан Антуко. Сцена закінчується в містечку Вікторія.\n\n*Навігація:* з Чильяна на південь-південний захід через річку Ітату до річки Лахи; водоспади — біля траси 5, там, де шосе перетинає річку. Одне коло на 2500 футах, далі на південь уздовж шосе, через широку Біобіо, до Вікторії. Крейсерська висота 3000 футів. Аеродром Вікторії — одразу на захід від міста, бетонна смуга близько 1100 м."
+      }
+    },
+    {
+      "from": "SCTO",
+      "to": "SCPC",
+      "via": [
+        {
+          "name": {
+            "en": "Conguillío National Park (Llaima volcano)",
+            "uk": "Національний парк Конгільйо (вулкан Яйма)"
+          },
+          "lat": -38.6667,
+          "lon": -71.65,
+          "q": "Q680312"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The monkey-puzzle forest.** Catalina has been waiting for this: the first great volcano. Llaima rises from a field of black lava, one of the most active volcanoes in Chile, and around it grows the Conguillío forest of araucaria trees — the monkey-puzzle pines the Mapuche call *pehuén*, whose seeds were their winter food.\n\nIgnacio keeps the volcano off the left wing and lets Catalina film the forest and the lava rivers below. Then they slide south over the lakes towards Pucón, where the next volcano is already smoking on the horizon.\n\n*Navigation:* from Victoria head south-east towards Curacautín and the park; pass west of Llaima at a safe distance, never over the crater, with the araucaria forest and lava fields on your left. Then turn south-south-west to Pucón on the eastern shore of Lake Villarrica. Cruise 6,500 ft; the terrain rises steeply near the park. Pucón airfield lies just east of the town in a valley; watch for mountain winds and the volcano to the south.",
+        "uk": "**Сцена 5 — Араукарієвий ліс.** На це Каталіна чекала: перший великий вулкан. Яйма здіймається над полем чорної лави — це один із найактивніших вулканів Чилі, — а довкола росте ліс Конгільйо з араукарій, яких мапуче називають *пеуен*; їхнє насіння колись було зимовою їжею цього народу.\n\nІгнасіо тримає вулкан лівіше від крила й дає Каталіні зняти ліс і лавові річки внизу. Тоді вони сповзають на південь, понад озерами, до Пукона, де на обрії вже курить наступний вулкан.\n\n*Навігація:* з Вікторії на південний схід, у бік Куракаутіна й парку; Яйму обходьте західніше на безпечній відстані, ніколи не над кратером, тримаючи араукарієвий ліс і лавові поля ліворуч. Далі на південь-південний захід до Пукона на східному березі озера Вільярріка. Крейсерська висота 6500 футів: біля парку рельєф круто здіймається. Аеродром Пукона — одразу на схід від містечка, у долині; зважайте на гірський вітер і вулкан на півдні."
+      }
+    },
+    {
+      "from": "SCPC",
+      "to": "SCVD",
+      "via": [
+        {
+          "name": { "en": "Villarrica volcano", "uk": "Вулкан Вільярріка" },
+          "lat": -39.42,
+          "lon": -71.9392,
+          "q": "Q1048225"
+        },
+        {
+          "name": { "en": "Villarrica Lake", "uk": "Озеро Вільярріка" },
+          "lat": -39.25,
+          "lon": -72.0833,
+          "q": "Q1800412"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The smoking cone.** Villarrica is the volcano on every postcard of the south: a perfect snow cone above Pucón with a thin plume rising from the summit. Its last big eruption, in March 2015, sent a fountain of lava into the night sky. Catalina wants it at morning light, the lake in front and the plume behind.\n\nThen the crew heads west to Valdivia, the city of rivers. On 22 May 1960 the strongest earthquake ever recorded, magnitude 9.5, struck here; the ground sank, and drowned forests still stand along the rivers. Charles Darwin also felt the earth shake in Valdivia, in February 1835.\n\n*Navigation:* from Pucón turn south and pass the volcano on its northern side at a safe distance, well below the summit (about 9,300 ft) and never downwind of the plume. Then fly west along Lake Villarrica and on across farmland and forest to Valdivia. Cruise 4,500 ft, then descend into the lowlands. Pichoy airport lies north-east of the city; long paved runway, frequent rain and low cloud.",
+        "uk": "**Сцена 6 — Димний конус.** Вільярріка — вулкан із кожної листівки з півдня: досконалий сніговий конус над Пуконом і тонкий шлейф диму з вершини. Під час останнього великого виверження, у березні 2015 року, нічним небом бив фонтан лави. Каталіна хоче зняти його в ранковому світлі: озеро попереду, шлейф позаду.\n\nПотім група прямує на захід, до Вальдивії — міста річок. 22 травня 1960 року тут стався найсильніший із зареєстрованих землетрусів, магнітудою 9,5; земля осіла, і вздовж річок досі стоять затоплені ліси. У Вальдивії відчув поштовхи й Чарлз Дарвін — у лютому 1835 року.\n\n*Навігація:* з Пукона на південь; вулкан обходьте з північного боку на безпечній відстані, значно нижче вершини (близько 9300 футів) і ніколи не з підвітряного боку від шлейфу. Далі на захід уздовж озера Вільярріка й над полями та лісами до Вальдивії. Крейсерська висота 4500 футів, далі зниження в низовину. Аеропорт Пічой — на північному сході від міста; довга бетонна смуга, часті дощі й низька хмарність."
+      }
+    },
+    {
+      "from": "SCVD",
+      "to": "SCJO",
+      "via": [
+        {
+          "name": {
+            "en": "Alerce Costero National Park",
+            "uk": "Національний парк Алерсе-Костеро"
+          },
+          "lat": -40.0719,
+          "lon": -73.4056,
+          "q": "Q47003097"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The oldest trees.** In the coastal mountains south of Valdivia grow the alerces, Patagonian cypresses that live for thousands of years; one of them, in this park, is counted among the oldest living trees on Earth. From the air they are only a dark green roof on the ridges, but Catalina films it anyway — for her, this quiet forest is the counterpoint to the volcanoes.\n\nThe crew crosses back over the coastal range to Osorno, a town of German-built houses and dairy farms on the plain, with the volcano of the same name standing white on the eastern skyline.\n\n*Navigation:* from Pichoy head south-west over the Valdivia river estuary and the coastal range to the park, a forested ridge with no roads. Then turn south-east across the hills and descend to the plain of Osorno. Cruise 3,500 ft; the coastal ridges reach about 3,000 ft and are often in cloud — turn back to the valley if they are. Cañal Bajo airport lies east of Osorno; long paved runway.",
+        "uk": "**Сцена 7 — Найстаріші дерева.** У прибережних горах на південь від Вальдивії ростуть алерсе — патагонські кипариси, що живуть тисячоліттями; одне з них, саме в цьому парку, вважають одним із найстаріших живих дерев на Землі. З повітря це лише темно-зелений дах на хребтах, але Каталіна все одно знімає: для неї цей тихий ліс — противага вулканам.\n\nГрупа знову перетинає Берегову кордильєру й летить до Осорно — містечка будинків німецьких поселенців і молочних ферм на рівнині, з однойменним вулканом, що біліє на східному небокраї.\n\n*Навігація:* з Пічоя на південний захід над гирлом річки Вальдивії та Береговою кордильєрою до парку — лісистого хребта без доріг. Далі на південний схід над пагорбами й зниження до рівнини Осорно. Крейсерська висота 3500 футів; прибережні хребти сягають близько 3000 футів і часто ховаються в хмарах — тоді повертайте до долини. Аеропорт Каньяль-Бахо — на схід від Осорно, довга бетонна смуга."
+      }
+    },
+    {
+      "from": "SCJO",
+      "to": "SCPF",
+      "via": [
+        {
+          "name": { "en": "Osorno volcano", "uk": "Вулкан Осорно" },
+          "lat": -41.1,
+          "lon": -72.4931,
+          "q": "Q858808"
+        },
+        {
+          "name": { "en": "Calbuco volcano", "uk": "Вулкан Кальбуко" },
+          "lat": -41.3328,
+          "lon": -72.6111,
+          "q": "Q1026302"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Two volcanoes and a lake.** This is the scene Catalina has drawn in her notebook a dozen times: Osorno, the most perfect cone in Chile, mirrored in Lake Llanquihue. In January 1835 Darwin, aboard the *Beagle* off Chiloé, watched this volcano in eruption through the night. Its neighbour Calbuco looks broken and ragged; in April 2015 it woke without much warning and threw an ash column high into the sky.\n\nIgnacio flies between the two along the eastern end of the lake, the cones on either wing, then descends to Puerto Montt, the gateway to the south.\n\n*Navigation:* from Osorno head south-east over Lake Rupanco towards the volcano; pass Osorno on its western side, between the cone and Lake Llanquihue, at a safe distance from the summit (about 8,700 ft). Continue south past Calbuco on your left, then turn west to La Paloma field above Puerto Montt. Cruise 5,500 ft. Marcel Marchant lies on the hills north of the city; watch for rain showers off the sea.",
+        "uk": "**Сцена 8 — Два вулкани й озеро.** Цю сцену Каталіна десяток разів малювала в зошиті: Осорно, найдосконаліший конус Чилі, відбитий в озері Янкіуе. У січні 1835 року Дарвін з борту «Бігля» біля Чилое цілу ніч спостерігав виверження цього вулкана. Його сусід Кальбуко виглядає зламаним і пошарпаним; у квітні 2015 року він прокинувся майже без попередження й викинув стовп попелу високо в небо.\n\nІгнасіо пролітає між ними вздовж східного краю озера, з конусами обабіч крил, і знижується до Пуерто-Монта — воріт півдня.\n\n*Навігація:* з Осорно на південний схід над озером Рупанко до вулкана; Осорно обходьте із західного боку, між конусом і озером Янкіуе, на безпечній відстані від вершини (близько 8700 футів). Далі на південь, тримаючи Кальбуко ліворуч, і поворот на захід до поля Ла-Палома над Пуерто-Монтом. Крейсерська висота 5500 футів. Аеродром Марсель-Маршан — на пагорбах на північ від міста; зважайте на зливи з моря."
+      }
+    },
+    {
+      "from": "SCPF",
+      "to": "SCAC",
+      "via": [
+        {
+          "name": { "en": "Chacao Channel", "uk": "Протока Чакао" },
+          "lat": -41.8,
+          "lon": -73.52
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — Across the channel.** Chiloé is a world of its own, an island of fishermen, potato farmers and legends, separated from the mainland by the Chacao Channel. For centuries the only way across was by boat, and the island kept its own boats, its own stories and its own wooden way of building.\n\nCatalina films the ferries crossing the channel, small as toys in the current, then the green patchwork of Chiloé's fields. The scene ends at Ancud, the old Spanish stronghold at the island's northern tip.\n\n*Navigation:* from Puerto Montt head south-west along the shore of the Reloncaví sound and the coast towards Pargua, then cross the Chacao Channel where the ferries run. Turn west along the northern coast of Chiloé to Ancud. Cruise 2,500 ft; the channel has strong currents and often low cloud, so keep the coast in sight. Pupelde airfield lies south-east of Ancud on a low plateau; paved runway of about 800 m.",
+        "uk": "**Сцена 9 — Через протоку.** Чилое — окремий світ: острів рибалок, картоплярів і легенд, відділений від материка протокою Чакао. Століттями дістатися сюди можна було тільки човном, і острів зберіг власні човни, власні історії й власну дерев'яну манеру будувати.\n\nКаталіна знімає пороми в протоці — крихітні, мов іграшки, у сильній течії, — а тоді зелені клаптики полів Чилое. Сцена закінчується в Анкуді, старій іспанській твердині на північному краю острова.\n\n*Навігація:* з Пуерто-Монта на південний захід уздовж берега затоки Релонкаві й узбережжя до Парґуа, далі перетин протоки Чакао там, де ходять пороми. Поворот на захід уздовж північного берега Чилое до Анкуда. Крейсерська висота 2500 футів; у протоці сильні течії й часто низька хмарність, тож тримайте берег у полі зору. Аеродром Пупелде — на південному сході від Анкуда, на низькому плато; бетонна смуга близько 800 м."
+      }
+    },
+    {
+      "from": "SCAC",
+      "to": "SCON",
+      "via": [
+        {
+          "name": { "en": "Quinchao Island (Achao church)", "uk": "Острів Кінчао (церква в Ачао)" },
+          "lat": -42.4833,
+          "lon": -73.4833,
+          "q": "Q2123211"
+        },
+        {
+          "name": { "en": "Lemuy Island", "uk": "Острів Лемуй" },
+          "lat": -42.6,
+          "lon": -73.6667,
+          "q": "Q1788353"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The wooden churches.** The churches of Chiloé, built entirely of wood by local carpenters, joined with wooden pegs and covered in shingles, are on the UNESCO World Heritage list since 2000. Catalina wants to film them the way sailors see them: a pale tower above a cluster of houses on every inlet.\n\nIgnacio flies down the sheltered inner sea. On Quinchao Island the church of Achao is one of the oldest; Lemuy has three of the listed churches on one small island. In Castro, the island's capital, the houses on stilts — the *palafitos* — stand over the water at the edge of the bay.\n\n*Navigation:* from Ancud fly south-east over the hills to the inner sea and down the east coast of Chiloé; pass over Quinchao and Achao, then turn south-west to Lemuy, with Castro on its bay to your right. Continue south along the coast to Quellón at the southern tip. Cruise 2,000 ft over water, 1,500 ft above villages at least. Quellón has a paved runway on a hill above the town.",
+        "uk": "**Сцена 10 — Дерев'яні церкви.** Церкви Чилое, збудовані цілком із дерева місцевими теслями, скріплені дерев'яними кілками й криті ґонтом, від 2000 року внесено до Світової спадщини ЮНЕСКО. Каталіна хоче зняти їх такими, якими їх бачать моряки: світла вежа над купкою хат у кожній затоці.\n\nІгнасіо летить захищеним внутрішнім морем. На острові Кінчао церква в Ачао — одна з найстаріших; на маленькому Лемуї — одразу три церкви зі списку. У Кастро, столиці острова, будинки на палях — *палафітос* — стоять над водою на краю затоки.\n\n*Навігація:* з Анкуда на південний схід над пагорбами до внутрішнього моря й далі вздовж східного узбережжя Чилое; пройдіть над Кінчао й Ачао, тоді на південний захід до Лемуя — Кастро в затоці буде праворуч. Далі на південь уздовж берега до Кельйона на південному краю острова. Крейсерська висота 2000 футів над водою, над селами щонайменше 1500 футів. У Кельйоні бетонна смуга на пагорбі над містечком."
+      }
+    },
+    {
+      "from": "SCON",
+      "to": "SCTN",
+      "via": [{ "airport": "SCIK", "action": "low-pass", "lat": -42.7439, "lon": -72.9667 }],
+      "briefing": {
+        "en": "**Scene 11 — The town that came back.** The crew crosses the Gulf of Corcovado to the mainland. On the far shore stand two volcanoes: the sharp white cone of Corcovado to the south and, above the town of Chaitén, the low dome of the Chaitén volcano. In May 2008 it erupted after thousands of years of silence; the town was evacuated, and a river of ash and mud cut through its streets. Today Chaitén lives again, and the rebuilt airfield north of the town is called Nuevo Chaitén.\n\nCatalina films the grey scar of the dome still visible above green forest.\n\n*Navigation:* from Quellón head north-east across the gulf; fly a low pass over the small airstrip on Talcán island, then continue east to the mainland coast and the town of Chaitén. Corcovado is to the south of your track, the Chaitén dome to the north-east — pass beside it, never over. Cruise 3,000 ft over open water; carry life jackets. Nuevo Chaitén lies north of the town by the shore; paved runway, mountains close to the east.",
+        "uk": "**Сцена 11 — Місто, що повернулося.** Група перетинає затоку Корковадо до материка. На протилежному березі стоять два вулкани: гострий білий конус Корковадо на півдні й низький купол вулкана Чайтен над однойменним містечком. У травні 2008 року він вибухнув після тисячоліть мовчання; місто евакуювали, а річка попелу й багна прорізала його вулиці. Сьогодні Чайтен знову живе, а відбудований аеродром на північ від містечка називається Нуево-Чайтен.\n\nКаталіна знімає сірий шрам купола, що досі видніється над зеленим лісом.\n\n*Навігація:* з Кельйона на північний схід через затоку; низький прохід над маленькою смугою на острові Талкан, далі на схід до материкового берега й містечка Чайтен. Корковадо — на південь від курсу, купол Чайтена — на північному сході: обходьте його збоку, ніколи не над ним. Крейсерська висота 3000 футів над відкритою водою; візьміть рятувальні жилети. Нуево-Чайтен — на північ від містечка біля берега; бетонна смуга, гори впритул зі сходу."
+      }
+    },
+    {
+      "from": "SCTN",
+      "to": "SCFT",
+      "via": [
+        {
+          "name": { "en": "Yelcho Lake", "uk": "Озеро Єльчо" },
+          "lat": -43.3022,
+          "lon": -72.2944,
+          "q": "Q3110434"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 12 — Turquoise water.** From Chaitén the Carretera Austral, Route 7, runs south into the mountains. Catalina wants the road itself in this scene: a thin gravel line along the shore of Lake Yelcho, forests to the water's edge, glaciers hanging above.\n\nAt the end of the lake the crew turns east up the valley of the Futaleufú, a river of unreal turquoise colour that is famous among rafters around the world for its rapids. The little town of Futaleufú sits in a green bowl a few kilometres from the Argentine border.\n\n*Navigation:* from Nuevo Chaitén follow the road south through the valley to Lake Yelcho and fly along its length. At the south-eastern end turn east up the Futaleufú valley to the town. Cruise 4,500 ft in the valleys, with peaks above 6,000 ft on both sides — do not enter a valley in cloud. Futaleufú airfield lies beside the town in the valley; paved runway of about 950 m, mountains all around, the border just to the east.",
+        "uk": "**Сцена 12 — Бірюзова вода.** Від Чайтена Південна траса — дорога 7 — тягнеться на південь у гори. У цій сцені Каталіна хоче показати саму дорогу: тонку гравійну нитку вздовж берега озера Єльчо, ліси до самої води, льодовики, що нависають згори.\n\nНаприкінці озера група повертає на схід, у долину Футалеуфу — річки неймовірного бірюзового кольору, відомої серед рафтерів усього світу своїми порогами. Містечко Футалеуфу лежить у зеленій чаші за кілька кілометрів від аргентинського кордону.\n\n*Навігація:* з Нуево-Чайтена вздовж дороги на південь долиною до озера Єльчо й над ним на всю довжину. На південно-східному краю поворот на схід, у долину Футалеуфу, до містечка. Крейсерська висота 4500 футів у долинах, вершини обабіч понад 6000 футів — не заходьте в долину, якщо вона в хмарах. Аеродром Футалеуфу — поряд із містечком у долині; бетонна смуга близько 950 м, гори довкола, кордон одразу на сході."
+      }
+    },
+    {
+      "from": "SCFT",
+      "to": "SCPH",
+      "via": [{ "airport": "SCLJ", "action": "low-pass", "lat": -43.9753, "lon": -72.4131 }],
+      "briefing": {
+        "en": "**Scene 13 — The fjord village.** The road and the rivers lead the crew back west towards the sea. At La Junta two rivers meet, and the valley opens onto the long Puyuhuapi fjord, still as a mirror on a calm day.\n\nPuyuhuapi village was founded in the 1930s by German-speaking settlers who cleared the forest at the head of the fjord; their wooden houses and a carpet factory still stand. Catalina films the village from the water side, the forest climbing straight up from the shore into the clouds.\n\n*Navigation:* from Futaleufú return west down the valley, then turn south following the Palena river and Route 7 to La Junta; fly a low pass over the gravel strip. Continue south along the road and the Rosselot river to the head of the Puyuhuapi fjord. Cruise 4,500 ft in the valleys, lower over the fjord if cloud forces you. Puyuhuapi's paved runway lies at the edge of the fjord with steep slopes around; plan the approach from the water side.",
+        "uk": "**Сцена 13 — Село у фіорді.** Дорога й річки знову ведуть групу на захід, до моря. У Ла-Хунті зливаються дві річки, і долина виходить до довгого фіорду Пуюуапі, гладкого, мов дзеркало, у тиху погоду.\n\nСело Пуюуапі заснували в 1930-х німецькомовні поселенці, які розчистили ліс у верхів'ї фіорду; їхні дерев'яні будинки й килимова фабрика стоять досі. Каталіна знімає село з боку води: ліс підіймається від самого берега просто в хмари.\n\n*Навігація:* з Футалеуфу назад на захід долиною, далі на південь уздовж річки Палени й дороги 7 до Ла-Хунти; низький прохід над гравійною смугою. Далі на південь уздовж дороги й річки Росселот до верхів'я фіорду Пуюуапі. Крейсерська висота 4500 футів у долинах, нижче над фіордом, якщо змусить хмарність. Бетонна смуга Пуюуапі — на березі фіорду, довкола круті схили; заходьте на посадку з боку води."
+      }
+    },
+    {
+      "from": "SCPH",
+      "to": "SCCY",
+      "via": [
+        {
+          "name": {
+            "en": "Queulat National Park (hanging glacier)",
+            "uk": "Національний парк Кеулат (висячий льодовик)"
+          },
+          "lat": -44.4045,
+          "lon": -72.4035,
+          "q": "Q1703011"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 14 — The glacier that hangs.** Just south of Puyuhuapi, the Queulat glacier pours over the edge of a cliff and stops in mid-air; waterfalls drop from its blue ice into a green lagoon far below. It is the shot Catalina will put on the film poster, and she asks Ignacio for three passes.\n\nThen the road climbs over the Queulat pass and down the long valley of the Cisnes and the Mañihuales into the heart of Aysén, to Coyhaique, the only real town in hundreds of kilometres.\n\n*Navigation:* from Puyuhuapi fly south-east along the fjord to the glacier, which faces the road from the east; stay over the valley, well clear of the ice cliff. Then follow Route 7 south over the pass and along the valleys to Coyhaique. Cruise 5,500 ft; the pass is often in cloud, and the valleys channel strong westerly winds. Teniente Vidal lies just south-west of Coyhaique in the valley; paved runway, turbulence common in the westerlies.",
+        "uk": "**Сцена 14 — Льодовик, що висить.** Одразу на південь від Пуюуапі льодовик Кеулат переливається через край скелі й зупиняється в повітрі; з його блакитного льоду падають водоспади в зелену лагуну далеко внизу. Цей кадр Каталіна поставить на афішу фільму, тож просить Ігнасіо про три заходи.\n\nПотім дорога підіймається на перевал Кеулат і спускається довгою долиною Сіснеса й Маньїуалеса в серце Айсену — до Коїаїке, єдиного справжнього міста на сотні кілометрів.\n\n*Навігація:* з Пуюуапі на південний схід уздовж фіорду до льодовика — він дивиться на дорогу зі сходу; тримайтеся над долиною, подалі від крижаної стіни. Далі вздовж дороги 7 на південь через перевал і долинами до Коїаїке. Крейсерська висота 5500 футів; перевал часто в хмарах, а долини розганяють сильні західні вітри. Теньєнте-Відаль — одразу на південний захід від Коїаїке в долині; бетонна смуга, при західних вітрах звичайна турбулентність."
+      }
+    },
+    {
+      "from": "SCCY",
+      "to": "SCCC",
+      "via": [
+        {
+          "name": { "en": "Cerro Castillo", "uk": "Серро-Кастільйо" },
+          "lat": -46.065,
+          "lon": -72.2075,
+          "q": "Q5064873"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 15 — The castle of rock.** South of Coyhaique the forest thins and the land turns into steppe. Above it stands Cerro Castillo, a mountain of black basalt towers that really does look like a ruined castle, with small glaciers in its hollows. Catalina films it from the north-west, the towers lit by the afternoon sun.\n\nBeyond the mountain lies the great lake General Carrera, shared with Argentina, where it is called Buenos Aires. Its water is a deep milky blue, and on its southern shore lies Chile Chico, a town of orchards known for its dry, sunny climate.\n\n*Navigation:* from Teniente Vidal fly south along Route 7 past Balmaceda's airport (keep clear) and the Ibáñez valley; pass Cerro Castillo on your right at a safe distance. Then head south-east to Puerto Ibáñez and across the lake to Chile Chico. Cruise 6,500 ft; strong winds over the lake. Chile Chico's paved runway lies above the town on the southern shore; expect gusty crosswinds.",
+        "uk": "**Сцена 15 — Кам'яний замок.** На південь від Коїаїке ліс рідшає, і земля стає степом. Над ним стоїть Серро-Кастільйо — гора з чорних базальтових веж, що справді схожа на зруйнований замок, з маленькими льодовиками в западинах. Каталіна знімає її з північного заходу, коли вежі освітлює пообіднє сонце.\n\nЗа горою лежить велике озеро Хенераль-Каррера, спільне з Аргентиною, де його звуть Буенос-Айрес. Вода в ньому глибокого молочно-блакитного кольору, а на південному березі стоїть Чилі-Чико — містечко садів, відоме сухим сонячним кліматом.\n\n*Навігація:* з Теньєнте-Відаля на південь уздовж дороги 7 повз аеропорт Бальмаседа (тримайтеся осторонь) і долину Ібаньєса; Серро-Кастільйо обходьте праворуч на безпечній відстані. Далі на південний схід до Пуерто-Ібаньєса й через озеро до Чилі-Чико. Крейсерська висота 6500 футів; над озером сильні вітри. Бетонна смуга Чилі-Чико — над містечком на південному березі; чекайте поривчастого бічного вітру."
+      }
+    },
+    {
+      "from": "SCCC",
+      "to": "SCHR",
+      "via": [
+        {
+          "name": {
+            "en": "Marble Caves (Catedral de Mármol)",
+            "uk": "Мармурові печери (Катедраль-де-Мармоль)"
+          },
+          "lat": -46.6457,
+          "lon": -72.6089,
+          "q": "Q5758501"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 16 — The marble cathedral.** The last scene. On the western arm of General Carrera the waves have carved the marble shore into caves and arches, the *Catedral de Mármol*, whose white and blue walls reflect the water. From the air they are small islands of stone at the lake's edge, but Catalina has her final image: water and rock, after two weeks of fire.\n\nThen the crew follows the Baker, the most powerful river of Chile, south to Cochrane, a frontier town named after the admiral Lord Cochrane. Catalina closes her notebook. The film is shot.\n\n*Navigation:* from Chile Chico fly west along the southern shore of the lake to Puerto Río Tranquilo; the marble caves lie on the shore just south of the village. Then turn south-east over the hills, find Lake Bertrand and the Baker river, and follow the valley south to Cochrane. Cruise 6,500 ft over the lake, lower in the valley if cloud. Cochrane's paved runway lies just south of the town; mountains around, strong winds possible.",
+        "uk": "**Сцена 16 — Мармуровий собор.** Остання сцена. На західному рукаві Хенераль-Каррери хвилі виточили мармуровий берег у печери й арки — *Катедраль-де-Мармоль*, чиї біло-блакитні стіни відбивають воду. З повітря це лише маленькі кам'яні острівці біля берега, але Каталіна має свій фінальний кадр: вода й камінь після двох тижнів вогню.\n\nДалі група йде вздовж Бейкера, найповноводнішої річки Чилі, на південь до Кокрейна — прикордонного містечка, названого на честь адмірала лорда Кокрейна. Каталіна закриває зошит. Фільм знято.\n\n*Навігація:* з Чилі-Чико на захід уздовж південного берега озера до Пуерто-Ріо-Транкіло; мармурові печери — на березі трохи південніше селища. Далі на південний схід над пагорбами до озера Бертран і річки Бейкер, і долиною на південь до Кокрейна. Крейсерська висота 6500 футів над озером, нижче в долині, якщо заважає хмарність. Бетонна смуга Кокрейна — одразу на південь від містечка; гори довкола, можливий сильний вітер."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake",
+    "https://en.wikipedia.org/wiki/Churches_of_Chilo%C3%A9",
+    "https://en.wikipedia.org/wiki/2008_eruption_of_Chait%C3%A9n"
+  ]
+}

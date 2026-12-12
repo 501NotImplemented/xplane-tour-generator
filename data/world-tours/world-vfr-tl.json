@@ -1,0 +1,95 @@
+{
+  "id": "world-vfr-tl",
+  "countries": ["TL"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Timor-Leste: The Sandalwood Survey",
+    "uk": "Тимор-Лешті: Сандалова експедиція"
+  },
+  "summary": {
+    "en": "Sandalwood once brought ships from across Asia and Europe to Timor; today the wild trees are rare. A young botanist and a bush pilot fly a survey of the country in five legs — from Dili along the north coast to Baucau, out to the reefs of Atauro, across the mountains to the south coast and past Mount Ramelau to the old sandalwood harbour of Oecusse.",
+    "uk": "Колись сандалове дерево приводило до Тимору кораблі з усієї Азії та Європи; сьогодні дикі дерева — рідкість. Молода ботанікиня й пілот обстежують країну за п'ять етапів: від Ділі північним берегом до Баукау, до рифів Атауро, через гори до південного узбережжя й повз гору Рамелау до давньої сандалової гавані Окусі."
+  },
+  "story": {
+    "en": "For centuries the name of Timor smelled of sandalwood. The fragrant heartwood of *Santalum album* grew wild on the island's dry hills, and traders from China, Java and India came for it long before the Portuguese arrived in the sixteenth century. Portuguese traders and Dominican friars came to Lifau, on the coast of what is now Oecusse, and that little harbour became the first seat of Portuguese Timor, until the capital moved to Dili in 1769. The trade cut the forests faster than they could grow back, and today an old wild sandalwood tree is a rare sight.\n\nLúcia Belo grew up in Dili hearing her grandmother talk about the smell of sandalwood smoke at weddings. Now she is a botanist at the national university, and she has a project: to find and map the last stands of wild sandalwood across the country, so that seeds can be collected and the trees replanted. On foot it would take years. From the air, with a good camera and patience, she can find the candidate groves in days and send the field teams straight to them.\n\nHer pilot is Tomás Ximenes, who flies a small high-wing aircraft for medical and charter flights and knows every valley of the island. Their survey follows the country in a long arc: east along the north coast, out over the sea to the reef island of Atauro, south across the mountain spine to the wet, green south coast, west past Tatamailau, the highest mountain, and finally across the border hills to Oecusse — the place where the sandalwood story of Timor began.\n\nFive legs, one notebook of coordinates, and a forest waiting to come back.",
+    "uk": "Століттями ім'я Тимору пахло сандалом. Запашна серцевина *Santalum album* дико росла на сухих пагорбах острова, і купці з Китаю, Яви та Індії припливали по неї задовго до того, як у XVI столітті прибули португальці. Португальські купці й ченці-домініканці прийшли до Ліфау, на узбережжя нинішнього Окусі, і ця маленька гавань стала першим осідком португальського Тимору, аж поки 1769 року столицю не перенесли до Ділі. Торгівля вирубувала ліси швидше, ніж вони встигали відрости, і сьогодні старе дике сандалове дерево — рідкісне видовище.\n\nЛусія Белу виросла в Ділі на бабусиних розповідях про запах сандалового диму на весіллях. Тепер вона ботанікиня національного університету, і в неї є проєкт: знайти й нанести на мапу останні гаї дикого сандалу по всій країні, щоб зібрати насіння й знову висадити дерева. Пішки на це пішли б роки. З повітря, з доброю камерою й терпінням, вона знайде ймовірні гаї за кілька днів і відправить польові команди просто до них.\n\nЇї пілот — Томаш Шіменеш, який літає на невеликому високоплані з медичними й чартерними рейсами й знає кожну долину острова. Експедиція огинає країну довгою дугою: на схід уздовж північного берега, над морем до рифового острова Атауро, на південь через гірський хребет до вологого зеленого південного узбережжя, на захід повз Татамайлау, найвищу гору, і нарешті через прикордонні пагорби до Окусі — місця, де почалася сандалова історія Тимору.\n\nП'ять етапів, один записник координат і ліс, що чекає на повернення."
+  },
+  "legs": [
+    {
+      "from": "WPDL",
+      "to": "WPEC",
+      "via": [
+        {
+          "name": { "en": "Cristo Rei of Dili", "uk": "Крішту-Рей у Ділі" },
+          "lat": -8.5149,
+          "lon": 125.6081
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 1 — The dry north.** Lúcia's first transect runs along the north coast, the driest part of the island, where sandalwood once grew best. They take off over Dili's bay and pass the Cristo Rei, the great statue of Christ standing on a globe at the tip of Cape Fatucama, with a staircase of stations climbing the headland to it.\n\nEast of the capital the coastal hills are brown and bare in the dry season, cut by river beds that only run after the rains. Lúcia marks two possible groves in the gullies near Manatuto. Ahead, Baucau sits on a limestone plateau above the sea, the second city of the country, with an old Portuguese market hall and springs that feed swimming pools in the town.\n\n*Navigation:* depart Dili to the east along the shore, pass Cristo Rei at 1,500 ft and follow the coast east, with the sea on your left and the hills on your right. Cruise 2,500 ft. Baucau's long runway lies on the plateau west of the town, well above the sea; a big field for a small aircraft.",
+        "uk": "**День експедиції 1 — Суха північ.** Перший трансект Лусії йде вздовж північного берега — найсухішої частини острова, де колись найкраще ріс сандал. Вони злітають над затокою Ділі й минають Крішту-Рей — велику статую Христа на земній кулі на краю мису Фатукама, до якої мисом піднімаються сходи з хресною дорогою.\n\nНа схід від столиці прибережні пагорби в сухий сезон бурі й голі, порізані руслами, що наповнюються лише після дощів. Лусія позначає два ймовірні гаї в ярах біля Манатуто. Попереду, на вапняковому плато над морем, стоїть Баукау — друге місто країни зі старою португальською ринковою залою та джерелами, що живлять міські басейни.\n\n*Навігація:* злітайте з Ділі на схід уздовж берега, пройдіть Крішту-Рей на 1500 футах і тримайтеся узбережжя на схід — море ліворуч, пагорби праворуч. Крейсерська висота 2500 футів. Довга смуга Баукау лежить на плато на захід від міста, високо над морем; велике поле для маленького літака."
+      }
+    },
+    {
+      "from": "WPEC",
+      "to": "WPAT",
+      "via": [
+        {
+          "name": { "en": "Atauro Island", "uk": "Острів Атауро" },
+          "lat": -8.24,
+          "lon": 125.58,
+          "q": "Q753794"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 2 — The island of reefs.** Today is a day off from the trees — almost. Tomás flies north-west across the strait to Atauro, a mountain rising out of deep water opposite Dili. Its reefs are among the richest in the region, and divers come to see walls of coral, turtles and huge schools of fish; on clear days dolphins and even whales pass through the deep channel.\n\nLúcia has a reason to come, too: an old man on the island wrote to the university that his grandfather planted sandalwood above the village of Beloi. They circle the island once to look for it — a dark round crown on a dry slope — and then land on the grass strip beside the shore.\n\n*Navigation:* depart Baucau to the west along the coast, then cut across the strait to Atauro over open water (about 25 NM from the coast — carry life jackets). Circle the island at 2,500 ft, staying clear of its central ridge (about 3,300 ft). Atauro is a short soft strip on the east side of the island; land into the sea breeze and watch for people and animals on the runway.",
+        "uk": "**День експедиції 2 — Острів рифів.** Сьогодні вихідний від дерев — майже. Томаш летить на північний захід через протоку до Атауро — гори, що здіймається з глибокої води навпроти Ділі. Його рифи — одні з найбагатших у регіоні, і нирці приїздять подивитися на коралові стіни, черепах і величезні косяки риб; ясними днями глибокою протокою пропливають дельфіни і навіть кити.\n\nУ Лусії тут теж є справа: старий чоловік з острова написав до університету, що його дід посадив сандал над селом Белої. Вони роблять над островом коло, щоб відшукати його — темну круглу крону на сухому схилі, — і сідають на трав'яну смугу біля берега.\n\n*Навігація:* злітайте з Баукау на захід уздовж узбережжя, тоді перетніть протоку до Атауро над відкритою водою (близько 25 миль від берега — візьміть рятувальні жилети). Обійдіть острів колом на 2500 футах, тримаючись осторонь центрального хребта (близько 3300 футів). Атауро — коротка ґрунтова смуга на східному боці острова; сідайте проти морського бризу й стежте за людьми й тваринами на смузі."
+      }
+    },
+    {
+      "from": "WPAT",
+      "to": "WPVQ",
+      "via": [
+        {
+          "name": {
+            "en": "Immaculate Conception Cathedral, Dili",
+            "uk": "Собор Непорочного Зачаття, Ділі"
+          },
+          "lat": -8.5584,
+          "lon": 125.5676,
+          "q": "Q1736176"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 3 — Across the spine.** The tree above Beloi was real: Lúcia came back from the hill with a pocketful of seeds and a grin. Now the hardest crossing of the survey. They fly back over the strait to Dili, pass the cathedral in the middle of the city, and climb south into the mountains that run the length of Timor like a backbone.\n\nUp here the forest changes: eucalyptus on the ridges, shade trees over the coffee gardens on the slopes, villages of tall-roofed sacred houses on the spurs. Then the land falls away to the south, and the air becomes heavy and wet. The south coast gets far more rain than the north, and the plain around Viqueque is green with rice fields and coconut palms.\n\n*Navigation:* depart Atauro to the south, cross the strait to Dili and pass over the cathedral at 2,000 ft (talk to Dili tower), then climb steadily south-east to 9,500 ft to cross the central range — the ridges top 7,000 ft and clouds build early. Descend over the southern foothills to Viqueque, a soft strip near the town on the coastal plain.",
+        "uk": "**День експедиції 3 — Через хребет.** Дерево над Белої таки існувало: Лусія повернулася з пагорба з повною кишенею насіння й широкою усмішкою. Тепер — найважчий перехід експедиції. Вони летять назад через протоку до Ділі, минають собор у центрі міста й набирають висоту на південь, у гори, що тягнуться через увесь Тимор, наче хребет.\n\nНагорі ліс змінюється: евкаліпти на гребенях, тіньові дерева над кавовими садами на схилах, села з високодахими священними хатами на відрогах. Потім земля спадає на південь, і повітря стає важким і вологим. На південному узбережжі дощів набагато більше, ніж на північному, і рівнина довкола Вікеке зелена від рисових полів і кокосових пальм.\n\n*Навігація:* злітайте з Атауро на південь, перетніть протоку до Ділі й пройдіть над собором на 2000 футах (зв'язок із вежею Ділі), тоді рівно набирайте висоту на південний схід до 9500 футів, щоб перевалити центральний хребет, — гребені вищі за 7000 футів, а хмари збираються рано. Знижуйтеся над південними передгір'ями до Вікеке — ґрунтової смуги біля міста на прибережній рівнині."
+      }
+    },
+    {
+      "from": "WPVQ",
+      "to": "WPDB",
+      "via": [
+        {
+          "name": { "en": "Tatamailau (Mount Ramelau)", "uk": "Татамайлау (гора Рамелау)" },
+          "lat": -8.9067,
+          "lon": 125.4933,
+          "q": "Q1539961"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey day 4 — The mountain of pilgrims.** West of Viqueque the south coast is a long line of surf, mangroves and river mouths. Lúcia counts the shapes of trees along the dry ridges inland, but Tomás keeps one eye on the mountain growing ahead: Tatamailau, also called Mount Ramelau, the highest peak of Timor-Leste at 2,963 metres. A statue of the Virgin Mary stands on its summit, and every year pilgrims climb through the night to watch the sunrise from the top, with the sea visible on both sides of the island.\n\nThey pass beside the mountain, never over it, and drop down its southern slopes to Suai, a coastal town with a new airport on the plain.\n\n*Navigation:* depart Viqueque to the west and follow the south coast at 2,500 ft, then turn inland and climb to 8,500 ft to pass Tatamailau on its southern side, keeping at least 3 NM from the summit (9,700 ft) and out of the cloud that often caps it. Descend south-west over the foothills to Suai, a long paved runway near the coast.",
+        "uk": "**День експедиції 4 — Гора прочан.** На захід від Вікеке південне узбережжя — довга лінія прибою, мангрів і гирл. Лусія рахує обриси дерев на сухих гребенях углибині суходолу, та Томаш одним оком стежить за горою, що росте попереду: Татамайлау, або гора Рамелау, найвища вершина Тимору-Лешті заввишки 2963 метри. На вершині стоїть статуя Діви Марії, і щороку прочани йдуть угору цілу ніч, щоб зустріти схід сонця нагорі, звідки видно море з обох боків острова.\n\nВони минають гору обіч, ніколи не над нею, і спускаються її південними схилами до Суаю — прибережного містечка з новим аеропортом на рівнині.\n\n*Навігація:* злітайте з Вікеке на захід і йдіть уздовж південного берега на 2500 футах, тоді поверніть углиб і наберіть 8500 футів, щоб минути Татамайлау з півдня, не ближче як за 3 милі від вершини (9700 футів) і поза хмарою, що часто її накриває. Знижуйтеся на південний захід над передгір'ями до Суаю — довгої бетонної смуги біля узбережжя."
+      }
+    },
+    {
+      "from": "WPDB",
+      "to": "WPOC",
+      "via": [{ "airport": "WATA", "action": "low-pass", "lat": -9.0755, "lon": 124.903 }],
+      "briefing": {
+        "en": "**Survey day 5 — Back to Lifau.** The last leg crosses the island border. Oecusse is a piece of Timor-Leste on the north coast of West Timor, surrounded on land by Indonesia, and the shortest way there runs over the hills of the neighbour. Tomás files the cross-border flight plan, makes a low pass at Atambua, the border town on the Indonesian side, and then heads north-west over dry hills to the sea.\n\nOecusse is where the story began. At Lifau, a few miles west of the town, a monument marks the place where the Portuguese first settled in Timor; for a long time it was the heart of the sandalwood trade. Lúcia has saved her best news for the end: the hills behind Lifau still hold one of the largest wild groves of the whole survey. Seeds from Atauro, seeds from Oecusse — the forest can come back.\n\n*Navigation:* depart Suai to the north-west, climb to 6,500 ft over the hills, cross into Indonesia and make a low pass at Atambua (international flight — talk to the Indonesian controllers). Continue west-north-west over the hills, cross back into Timor-Leste and descend to the coast. Oecusse's runway lies by the sea next to the town of Pante Macassar.",
+        "uk": "**День експедиції 5 — Назад до Ліфау.** Останній етап перетинає кордон на острові. Окусі — шматочок Тимору-Лешті на північному узбережжі Західного Тимору, оточений суходолом Індонезії, і найкоротший шлях туди пролягає над пагорбами сусіда. Томаш подає план міжнародного польоту, проходить низько над Атамбуа — прикордонним містом з індонезійського боку — і бере на північний захід над сухими пагорбами до моря.\n\nОкусі — місце, де почалася вся історія. У Ліфау, за кілька миль на захід від міста, пам'ятник позначає місце, де португальці вперше осіли на Тиморі; довгий час воно було серцем сандалової торгівлі. Найкращу новину Лусія приберегла наостанок: пагорби за Ліфау досі ховають один із найбільших диких гаїв за всю експедицію. Насіння з Атауро, насіння з Окусі — ліс може повернутися.\n\n*Навігація:* злітайте з Суаю на північний захід, наберіть 6500 футів над пагорбами, перетніть кордон Індонезії й пройдіть низько над Атамбуа (міжнародний політ — зв'язок з індонезійськими диспетчерами). Далі на захід-північний захід над пагорбами, знову перетніть кордон Тимору-Лешті й знижуйтеся до узбережжя. Смуга Окусі — біля моря поруч із містом Панте-Макассар."
+      }
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,146 @@
+{
+  "id": "world-vfr-mw",
+  "countries": ["MW"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Malawi: The Book Run",
+    "uk": "Малаві: Книжковий рейс"
+  },
+  "summary": {
+    "en": "A pilot from Blantyre flies boxes of donated books to village school libraries the length of Malawi. Eight legs from the sugar fields of the Lower Shire to the dinosaur town of Karonga — past Mount Mulanje, the old capital Zomba, the fish of Lake Malawi and an island cathedral in the middle of the lake.",
+    "uk": "Пілотеса з Блантайра розвозить ящики подарованих книжок до шкільних бібліотек по всій довжині Малаві. Вісім етапів від цукрових полів Нижнього Шире до «динозаврового» міста Каронга — повз гору Муланже, стару столицю Зомбу, риб озера Малаві та острівний собор посеред озера."
+  },
+  "story": {
+    "en": "Tiyamike Phiri learned to read in a school that had eleven books for three hundred children. She remembers each of them: an atlas with half the pages missing, a book of fairy tales, a tattered manual about bicycle repair that she read so many times she could fix any bicycle in the village. Today she is a commercial pilot in Blantyre, and in her spare time she runs a small charity that collects books — donated by publishers, libraries and families — and delivers them to rural schools.\n\nThis year the collection has been bigger than ever: thirty-two boxes, sorted by age, with picture books for the youngest and novels, atlases and science books for the oldest. Trucks would take weeks on the lakeshore roads in the rainy season. So Tiyamike borrows a high-wing four-seater from the flying club, takes out the rear seats and plans a run the whole length of the country, from the Lower Shire in the south to Karonga at the northern tip of the lake.\n\nAt every stop a school is waiting. The children have been told that the books are coming by air, and each school has prepared something in return — a song, a drawing, a list of the books they wish for next time. Tiyamike keeps the lists in a folder on the passenger seat. By the end of the trip it is thicker than any of the books.\n\nFly the eight legs, follow the Shire river and the endless shore of Lake Malawi, and deliver every box before the rains close the roads.",
+    "uk": "Тіяміке Пхірі навчилася читати в школі, де на триста дітей було одинадцять книжок. Вона пам'ятає кожну: атлас без половини сторінок, книжку казок, пошарпаний посібник із ремонту велосипедів, який вона перечитала стільки разів, що могла полагодити будь-який велосипед у селі. Сьогодні вона комерційна пілотеса в Блантайрі, а у вільний час веде невеличку благодійну справу: збирає книжки — від видавців, бібліотек і родин — і розвозить їх до сільських шкіл.\n\nЦього року зібрали більше, ніж будь-коли: тридцять два ящики, розкладені за віком, — книжки з картинками для найменших, романи, атласи й наукові книжки для старших. Вантажівки повзли б приозерними дорогами в сезон дощів цілі тижні. Тож Тіяміке позичає в аероклубі чотиримісний високоплан, знімає задні сидіння й планує рейс через усю країну — від Нижнього Шире на півдні до Каронги на північному краю озера.\n\nНа кожній зупинці чекає школа. Дітям сказали, що книжки прилетять повітрям, і кожна школа приготувала щось навзаєм — пісню, малюнок, список книжок, які вони хочуть наступного разу. Тіяміке складає списки в теку на пасажирському сидінні. Під кінець подорожі тека товща за будь-яку з книжок.\n\nПролетіть вісім етапів, тримайтеся річки Шире й нескінченного берега озера Малаві й доставте кожен ящик, перш ніж дощі закриють дороги."
+  },
+  "legs": [
+    {
+      "from": "FWCL",
+      "to": "XFW0002",
+      "via": [
+        {
+          "name": { "en": "Kapichira Falls", "uk": "Водоспад Капічіра" },
+          "lat": -15.9006,
+          "lon": 34.7509,
+          "q": "Q1728533"
+        }
+      ],
+      "briefing": {
+        "en": "**Box 1 — Down the Shire.** The run starts in Blantyre, the commercial capital, named after the Scottish town where the explorer David Livingstone was born. The first delivery goes south, down the escarpment into the hot valley of the Lower Shire. Tiyamike follows the river to Kapichira Falls, where the Shire tumbles over rocks and a hydroelectric station turns its water into light for the cities. Below the falls the valley opens into green squares of sugar cane: Nchalo is the heart of Malawi's sugar estates, and the school there gets the first box — picture books.\n\n*Navigation:* depart Chileka south-west and descend gently with the terrain as you leave the Shire Highlands. Pick up the Shire river and follow it to Kapichira Falls, then continue south over the plantations to Nchalo. Cruise 3,500 ft, then 2,000 ft in the valley. Nchalo's paved strip is surrounded by cane fields; it is hot down here, so expect a longer take-off roll.",
+        "uk": "**Ящик 1 — Униз по Шире.** Рейс починається в Блантайрі, діловій столиці, названій на честь шотландського містечка, де народився дослідник Девід Лівінгстон. Перша доставка — на південь, униз уступом у спекотну долину Нижнього Шире. Тіяміке веде літак за рікою до водоспаду Капічіра, де Шире перекочується через каміння, а гідроелектростанція перетворює її воду на світло для міст. Нижче водоспаду долина розгортається зеленими квадратами цукрової тростини: Нчало — серце цукрових плантацій Малаві, і тамтешня школа отримує перший ящик — книжки з картинками.\n\n*Навігація:* злітайте з Чілеки на південний захід і плавно знижуйтеся разом із рельєфом, залишаючи нагір'я Шире. Знайдіть ріку Шире й ідіть за нею до водоспаду Капічіра, потім на південь над плантаціями до Нчало. Крейсерська висота 3500 футів, у долині — 2000 футів. Асфальтову смугу Нчало оточують поля тростини; тут спекотно, тож розбіг буде довшим."
+      }
+    },
+    {
+      "from": "XFW0002",
+      "to": "FWZA",
+      "via": [
+        {
+          "name": { "en": "Sapitwa, Mount Mulanje", "uk": "Сапітва, гора Муланже" },
+          "lat": -15.9495,
+          "lon": 35.5925,
+          "q": "Q3044073"
+        }
+      ],
+      "briefing": {
+        "en": "**Box 2 — The island in the sky.** The second leg climbs out of the valley towards a wall of granite: Mount Mulanje, rising straight out of the tea plantations. Its highest summit, Sapitwa, is the highest point in Malawi at just over 3,000 metres, and the plateau on top, often lost in cloud, is home to the rare Mulanje cedar. Tiyamike passes it well clear on the west side and turns north to Zomba, the old colonial capital at the foot of the Zomba Plateau. Malawi's capital moved from here to Lilongwe in 1975. The school in Zomba gets atlases.\n\n*Navigation:* fly east from Nchalo, climbing to 6,500 ft, and pass Mount Mulanje on its western side with several miles of clearance — the massif tops out near 10,000 ft and makes its own weather. Then turn north over the tea estates to Zomba. Zomba's runway lies on the plain below the plateau; the plateau rises steeply to the west of the town.",
+        "uk": "**Ящик 2 — Острів у небі.** Другий етап виводить із долини до гранітної стіни: гора Муланже здіймається просто з чайних плантацій. Її найвища вершина, Сапітва, — найвища точка Малаві, трохи понад 3000 метрів, а на плато нагорі, часто сповитому хмарами, росте рідкісний муланджійський кедр. Тіяміке оминає гору з великим запасом із заходу й повертає на північ до Зомби — старої колоніальної столиці біля підніжжя плато Зомба. Звідси столицю Малаві 1975 року перенесли до Лілонгве. Школа в Зомбі отримує атласи.\n\n*Навігація:* летіть від Нчало на схід, набираючи 6500 футів, і обминіть масив Муланже із західного боку з запасом у кілька миль — він сягає майже 10 000 футів і сам творить собі погоду. Потім поверніть на північ над чайними плантаціями до Зомби. Смуга Зомби — на рівнині під плато; плато круто здіймається на захід від міста."
+      }
+    },
+    {
+      "from": "FWZA",
+      "to": "XFW0004",
+      "via": [
+        {
+          "name": { "en": "Lake Chilwa", "uk": "Озеро Чилва" },
+          "lat": -15.3,
+          "lon": 35.7,
+          "q": "Q746975"
+        },
+        {
+          "name": { "en": "Liwonde National Park", "uk": "Національний парк Ліуонде" },
+          "lat": -14.8333,
+          "lon": 35.3333,
+          "q": "Q2739189"
+        },
+        {
+          "name": { "en": "Lake Malombe", "uk": "Озеро Маломбе" },
+          "lat": -14.6667,
+          "lon": 35.25,
+          "q": "Q1887719"
+        }
+      ],
+      "briefing": {
+        "en": "**Box 3 — Three waters.** East of Zomba lies Lake Chilwa, wide, shallow and fringed with reeds, a lake without an outlet whose fishermen live on floating camps. Then Tiyamike crosses back west to the Shire again, here a slow river winding through Liwonde National Park, where elephants and hippos gather on the banks. Upstream the river widens into Lake Malombe, and beyond it the great lake begins. The school at Mangochi, on the southern tip of Lake Malawi, asked for books about animals — the children see hippos on the way to class.\n\n*Navigation:* from Zomba fly north-east to Lake Chilwa, then north-west to the Shire river and follow it upstream through Liwonde National Park — at least 2,000 ft above ground over the park — to Lake Malombe. Cruise 3,000 ft. Club Makokola's unpaved runway lies right on the lakeshore north of Mangochi; watch for lake breezes across the runway in the afternoon.",
+        "uk": "**Ящик 3 — Три води.** На схід від Зомби лежить озеро Чилва — широке, мілке, облямоване очеретом, озеро без стоку, рибалки якого живуть на плавучих таборах. Далі Тіяміке знову повертає на захід, до Шире, яка тут повільно в'ється крізь національний парк Ліуонде, де на берегах збираються слони й бегемоти. Вище за течією ріка розливається озером Маломбе, а за ним починається велике озеро. Школа в Мангочі, на південному краю озера Малаві, попросила книжок про тварин — діти бачать бегемотів дорогою на уроки.\n\n*Навігація:* від Зомби летіть на північний схід до озера Чилва, потім на північний захід до Шире й угору за течією через парк Ліуонде — над парком не нижче 2000 футів над землею — до озера Маломбе. Крейсерська висота 3000 футів. Ґрунтова смуга Клаб-Макоколи — просто на березі озера на північ від Мангочі; пополудні зважайте на бічний озерний бриз."
+      }
+    },
+    {
+      "from": "XFW0004",
+      "to": "FWLE",
+      "via": [
+        {
+          "name": { "en": "Lake Malawi National Park", "uk": "Національний парк «Озеро Малаві»" },
+          "lat": -14.0333,
+          "lon": 34.8833,
+          "q": "Q1077596"
+        }
+      ],
+      "briefing": {
+        "en": "**Box 4 — The fish that made a World Heritage Site.** Tiyamike flies up the shore to Cape Maclear and Lake Malawi National Park, the first freshwater park on the World Heritage list. Its clear water holds hundreds of species of cichlids, small bright fish found nowhere else, which scientists study to understand how new species form. Lake Malawi itself is the third largest lake in Africa, stretching almost 600 kilometres to the north. Then she turns inland, over the escarpment and across the plateau to the capital, Lilongwe. The school here gets science books — with a whole chapter on the cichlids.\n\n*Navigation:* fly north-west along the lakeshore to the Nankumba peninsula and Cape Maclear, then turn west and climb over the escarpment onto the central plateau. Cruise 5,500 ft. Lilongwe's old airfield lies south of the city; the international airport is north of it, so stay below its traffic and talk to Lilongwe approach.",
+        "uk": "**Ящик 4 — Риби, що створили об'єкт Світової спадщини.** Тіяміке летить уздовж берега до мису Маклір і національного парку «Озеро Малаві» — першого прісноводного парку в списку Світової спадщини. У його прозорій воді живуть сотні видів цихлід — дрібних яскравих рибок, яких більше ніде немає; вчені вивчають їх, щоб зрозуміти, як народжуються нові види. Саме озеро Малаві — третє за величиною в Африці, воно тягнеться на північ майже на 600 кілометрів. Далі вона повертає вглиб суходолу, через уступ і плато, до столиці Лілонгве. Тутешня школа отримує наукові книжки — з цілим розділом про цихлід.\n\n*Навігація:* летіть на північний захід уздовж берега до півострова Нанкумба й мису Маклір, потім поверніть на захід і наберіть висоту над уступом, виходячи на центральне плато. Крейсерська висота 5500 футів. Старий аеродром Лілонгве — на південь від міста, міжнародний аеропорт — на північ від нього, тож тримайтеся нижче його руху й зв'яжіться з підходом Лілонгве."
+      }
+    },
+    {
+      "from": "FWLE",
+      "to": "FWKG",
+      "via": [{ "airport": "FWKI", "action": "low-pass", "lat": -13.7833, "lon": 33.7775 }],
+      "briefing": {
+        "en": "**Box 5 — Tobacco country.** The leg north from the capital crosses the rolling farmland of the central plateau, where tobacco barns and maize fields stretch to the horizon. On the way Tiyamike asks Lilongwe tower for a low pass over the international airport — a small salute from a flying club four-seater to the airliners. Kasungu is a district town at the edge of Kasungu National Park, a large reserve of miombo woodland along the Zambian border. The school here gets the bicycle-repair manuals; Tiyamike insisted on those.\n\n*Navigation:* climb out of Lilongwe north and coordinate a low pass along the runway of Lilongwe International with the tower, then continue north-north-west over the plateau to Kasungu. Cruise 5,500 ft; the plateau lies at around 3,500 ft. Kasungu's paved runway is short and at a high elevation — on a hot afternoon, check your take-off performance for the next leg.",
+        "uk": "**Ящик 5 — Тютюновий край.** Етап на північ від столиці перетинає хвилясті поля центрального плато, де тютюнові сушарні й кукурудзяні лани тягнуться до обрію. Дорогою Тіяміке просить вежу Лілонгве дозволити проліт над міжнародним аеропортом — маленьке вітання від аероклубного чотиримісника авіалайнерам. Касунгу — районне містечко на краю національного парку Касунгу, великого заповідника рідколісся міомбо вздовж замбійського кордону. Тутешня школа отримує посібники з ремонту велосипедів — Тіяміке на цьому наполягла.\n\n*Навігація:* злітайте з Лілонгве на північ і погодьте з вежею проліт уздовж смуги міжнародного аеропорту, далі тримайте на північ-північний захід над плато до Касунгу. Крейсерська висота 5500 футів; саме плато — на висоті близько 3500 футів. Асфальтова смуга Касунгу коротка й висока — спекотного пообіддя перевірте злітні характеристики на наступний етап."
+      }
+    },
+    {
+      "from": "FWKG",
+      "to": "XFW0003",
+      "via": [{ "name": { "en": "Nkhotakota", "uk": "Нкхотакота" }, "lat": -12.93, "lon": 34.3 }],
+      "briefing": {
+        "en": "**Box 6 — The cathedral on the island.** This is the most beautiful leg. Tiyamike flies east, down the escarpment to the old lakeshore market town of Nkhotakota, and then straight out over the water. For half an hour there is nothing but blue below, and then Likoma Island appears, close to the Mozambican shore but part of Malawi. On it stands St Peter's Cathedral, built by Anglican missionaries in the early twentieth century, astonishingly large for such a small island. Likoma's school gets novels, and the children sing for her on the runway.\n\n*Navigation:* fly east from Kasungu, descending over the escarpment to Nkhotakota on the shore, then head north-east across Lake Malawi to Likoma. Cruise 4,500 ft over the water so you can glide to the shore; check that your life jackets are aboard. Likoma's runway is short; the island is small and the Mozambican coast is close — do not stray east.",
+        "uk": "**Ящик 6 — Собор на острові.** Це найкрасивіший етап. Тіяміке летить на схід, униз уступом до старого приозерного торговельного містечка Нкхотакота, а потім просто над водою. Пів години внизу тільки синява — і раптом з'являється острів Лікома: він лежить біля самого мозамбіцького берега, але належить Малаві. На ньому стоїть собор Святого Петра, збудований англіканськими місіонерами на початку XX століття, — дивовижно великий для такого маленького острова. Школа Лікоми отримує романи, а діти співають для неї просто на смузі.\n\n*Навігація:* летіть від Касунгу на схід, знижуючись над уступом до Нкхотакоти на березі, далі беріть на північний схід через озеро Малаві до Лікоми. Над водою тримайте 4500 футів, щоб у разі чого дотягнути до берега, і перевірте, чи на борту рятувальні жилети. Смуга Лікоми коротка; острів маленький, а мозамбіцький берег поруч — не відхиляйтеся на схід."
+      }
+    },
+    {
+      "from": "XFW0003",
+      "to": "FWUU",
+      "via": [{ "name": { "en": "Nkhata Bay", "uk": "Нкхата-Бей" }, "lat": -11.61, "lon": 34.3 }],
+      "briefing": {
+        "en": "**Box 7 — Back to the mainland.** The old lake steamer *Ilala* has carried passengers and cargo between the lakeshore ports and the islands for decades, and Tiyamike crosses its route on the way back west. She makes landfall at Nkhata Bay, a fishing town of little coves and wooden boats, and then climbs into the hills of the north. Mzuzu, the capital of the Northern Region, sits on a plateau among rubber and pine plantations. The school here gets two boxes, because the teachers promised to share them with three villages around.\n\n*Navigation:* fly west across the lake to Nkhata Bay, keeping 4,500 ft over the water, then climb with the terrain westward to the Mzuzu plateau. Cruise 6,500 ft over the hills. Mzuzu's paved runway lies at about 4,000 ft elevation on the edge of the town; afternoon cloud often builds over the hills around it.",
+        "uk": "**Ящик 7 — Назад на суходіл.** Старий озерний пароплав «Ілала» десятиліттями возить пасажирів і вантажі між приозерними портами й островами, і Тіяміке, повертаючись на захід, перетинає його маршрут. Вона виходить до берега біля Нкхата-Бей — рибальського містечка з маленькими бухтами й дерев'яними човнами, — а тоді набирає висоту над пагорбами півночі. Мзузу, столиця Північного регіону, стоїть на плато серед каучукових і соснових плантацій. Школа тут отримує два ящики, бо вчителі пообіцяли поділитися з трьома навколишніми селами.\n\n*Навігація:* летіть на захід через озеро до Нкхата-Бей на 4500 футах над водою, потім набирайте висоту разом із рельєфом на захід, до плато Мзузу. Над пагорбами — 6500 футів. Асфальтова смуга Мзузу — на висоті близько 4000 футів на околиці міста; пополудні над довколишніми пагорбами часто наростає хмарність."
+      }
+    },
+    {
+      "from": "FWUU",
+      "to": "FWKA",
+      "via": [
+        {
+          "name": { "en": "Lake Kazuni", "uk": "Озеро Казуні" },
+          "lat": -11.1333,
+          "lon": 33.6667,
+          "q": "Q6476432"
+        },
+        {
+          "name": { "en": "Nyika National Park", "uk": "Національний парк Ніїка" },
+          "lat": -10.6667,
+          "lon": 33.8333,
+          "q": "Q1567460"
+        }
+      ],
+      "briefing": {
+        "en": "**Box 8 — The dinosaur school.** The last leg leads over the wildest country in Malawi. Lake Kazuni is a small lake in the valley of the South Rukuru, then the Nyika Plateau rises ahead: Malawi's largest national park, a high rolling grassland where zebras and antelope graze and orchids flower after the rains. From its northern edge the land falls steeply to the lakeshore at Karonga. Fossils of a long-necked dinosaur, named *Malawisaurus*, were found in the district, and the town has a museum about it. The last box — books about dinosaurs, of course.\n\n*Navigation:* fly north-west from Mzuzu to Lake Kazuni, then north along the eastern edge of the Nyika Plateau. The plateau rises above 7,000 ft — stay clear of it to the east, or fly at 9,500 ft if you cross the edge. Descend down the escarpment to the lake and Karonga. Karonga's paved runway lies near the shore; expect gusty winds from the lake.",
+        "uk": "**Ящик 8 — Динозаврова школа.** Останній етап веде над найдикішим краєм Малаві. Спершу Казуні — невелике озеро в долині Південної Рукуру, а попереду здіймається плато Ніїка: найбільший національний парк Малаві, високий хвилястий степ, де пасуться зебри й антилопи, а після дощів квітнуть орхідеї. З північного краю плато земля круто спадає до берега озера біля Каронги. У цьому районі знайшли скам'янілості довгошиїх динозаврів, яких назвали *малавізаврами*, і в місті є музей, присвячений їм. Останній ящик — звісно, книжки про динозаврів.\n\n*Навігація:* летіть від Мзузу на північний захід до озера Казуні, далі на північ уздовж східного краю плато Ніїка. Плато здіймається понад 7000 футів — обминайте його зі сходу або тримайте 9500 футів, якщо перетинаєте край. Знижуйтеся уступом до озера й Каронги. Асфальтова смуга Каронги — біля берега; чекайте поривчастого вітру з озера."
+      }
+    }
+  ],
+  "sources": []
+}

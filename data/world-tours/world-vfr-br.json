@@ -1,0 +1,245 @@
+{
+  "id": "world-vfr-br",
+  "countries": ["BR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Brazil: Shooting the Royal Road",
+    "uk": "Бразилія: Знімаючи Королівську дорогу"
+  },
+  "summary": {
+    "en": "A small documentary crew hires a bush pilot to film the Estrada Real, the old gold and diamond road of Minas Gerais, from the air. Ten legs from Diamantina through Ouro Preto and the baroque towns of the mountains, past the birthplace of Santos-Dumont, down to Rio and the colonial port of Paraty.",
+    "uk": "Невелика документальна знімальна група наймає пілотку, щоб зняти з повітря Estrada Real — стару дорогу золота й діамантів штату Мінас-Жерайс. Десять етапів від Діамантіни через Ору-Прету й барокові містечка гір, повз батьківщину Сантуса-Дюмона, аж до Ріо й колоніального порту Параті."
+  },
+  "story": {
+    "en": "For three centuries the riches of Minas Gerais left the mountains on the backs of mules. Gold from Ouro Preto and diamonds from Diamantina travelled the Estrada Real, the Royal Road the Portuguese crown declared the only legal way to the sea, down to the ports of Paraty and Rio de Janeiro. Today the stone-paved tracks are walked by pilgrims and ridden by cyclists, but nobody, says director Marta Fonseca, has ever filmed the whole road in one go from above.\n\nMarta has a small grant, a stabilised camera and a sound man, Caio, who has never flown in anything smaller than an airliner. What she needs is a pilot. She finds Luísa Andrade, who flies survey and ferry jobs out of the airfields of the interior and knows every ridge of the Serra do Espinhaço. Luísa reads the script, laughs at the shot list, and agrees on one condition: the weather decides, not the schedule.\n\nThe film is cut into scenes, and so is the flight. It opens in Diamantina, where the diamond road began, follows the spine of the mountains past Serra do Cipó to Belo Horizonte and Niemeyer's Pampulha, and then dives into the baroque heart of Minas: Ouro Preto, Mariana, Aleijadinho's prophets at Congonhas, Tiradentes. Near Barbacena the crew makes a detour for aviation — the hills where Alberto Santos-Dumont was born in 1873. Finally the road drops over the Serra do Mar to Rio de Janeiro and follows the green coast past Ilha Grande to Paraty, where the gold once went aboard the ships.\n\nEach leg is a scene of Marta's film. Fly them in order, keep the camera steady, and bring the last shot home to the sea.",
+    "uk": "Три століття багатства Мінас-Жерайсу покидали гори на спинах мулів. Золото з Ору-Прету й діаманти з Діамантіни везли Estrada Real — Королівською дорогою, яку португальська корона оголосила єдиним законним шляхом до моря, — до портів Параті й Ріо-де-Жанейро. Нині бруковані стежки сходили прочани й об'їздили велосипедисти, але ніхто, каже режисерка Марта Фонсека, ще не зняв усю дорогу за один раз згори.\n\nУ Марти є невеликий грант, стабілізована камера і звукорежисер Кайу, який ніколи не літав нічим меншим за лайнер. Бракує тільки пілота. Вона знаходить Луїзу Андраде, яка виконує аерозйомку й перегони літаків з аеродромів глибинки і знає кожен хребет Серра-ду-Еспіньясу. Луїза читає сценарій, сміється з переліку кадрів і погоджується з однією умовою: вирішує погода, а не графік.\n\nФільм поділено на сцени — так само й політ. Він починається в Діамантіні, де брала початок діамантова дорога, тягнеться хребтом гір повз Серра-ду-Сіпу до Белу-Орізонті й нім'єрівської Пампульї, а тоді пірнає в барокове серце Мінасу: Ору-Прету, Маріана, пророки Алейжадінью в Конгоньясі, Тірадентіс. Біля Барбасени група робить гак заради авіації — до пагорбів, де 1873 року народився Алберту Сантус-Дюмон. Наостанок дорога спадає через Серра-ду-Мар до Ріо-де-Жанейро і йде зеленим узбережжям повз Ілья-Гранді до Параті, де колись золото вантажили на кораблі.\n\nКожен етап — сцена Мартиного фільму. Пролетіть їх по черзі, тримайте камеру рівно й привезіть останній кадр додому, до моря."
+  },
+  "legs": [
+    {
+      "from": "SNDT",
+      "to": "SNKD",
+      "via": [
+        {
+          "airport": "SNSO",
+          "action": "low-pass",
+          "lat": -18.6085,
+          "lon": -43.4241
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Where the diamonds were.** Marta wants the opening shot at dawn over Diamantina: white houses and coloured window frames on a steep slope of the Serra do Espinhaço. Diamonds were found here in the early 18th century, and the town grew rich enough to become a UNESCO World Heritage Site in 1999. It is also where Juscelino Kubitschek, the president who later built Brasília, was born in 1902. Caio records church bells from the open window before the engine starts.\n\nThe road runs south along the mountains to Serro, an old cheese and gold town, and on to Conceição do Mato Dentro.\n\n*Navigation:* Diamantina's airfield sits high on the plateau, about 4,400 ft — expect long take-off runs in the heat. Fly south-south-east over rocky highlands to Serro and make a low pass over its small paved strip, then continue south along the valley to Conceição do Mato Dentro. Cruise 7,000 ft; ridges reach above 5,000 ft. The destination runway lies in hilly country.",
+        "uk": "**Сцена 1 — Там, де були діаманти.** Марта хоче вступний кадр на світанку над Діамантіною: білі будиночки з кольоровими віконницями на крутому схилі Серра-ду-Еспіньясу. Діаманти знайшли тут на початку XVIII століття, і місто розбагатіло настільки, що 1999 року стало об'єктом Світової спадщини ЮНЕСКО. Тут же 1902 року народився Жуселіну Кубічек — президент, який згодом збудував Бразиліа. Кайу записує дзвони церков крізь відчинене вікно, поки ще не запущено двигун.\n\nДорога веде на південь уздовж гір до Серру — старого містечка золота й сиру — і далі до Консейсан-ду-Мату-Дентру.\n\n*Навігація:* аеродром Діамантіни лежить високо на плато, близько 4400 футів, — у спеку розбіг буде довгим. Курс на південь-південний схід над скелястим високогір'ям до Серру, пройдіть низько над його маленькою смугою з твердим покриттям, далі на південь долиною до Консейсан-ду-Мату-Дентру. Крейсерська висота 7000 футів; хребти здіймаються понад 5000 футів. Смуга призначення — серед пагорбів."
+      }
+    },
+    {
+      "from": "SNKD",
+      "to": "SBBH",
+      "via": [
+        {
+          "name": {
+            "en": "Serra do Cipó National Park",
+            "uk": "Національний парк Серра-ду-Сіпу"
+          },
+          "lat": -19.3883,
+          "lon": -43.5472,
+          "q": "Q1136747"
+        },
+        {
+          "name": {
+            "en": "Lagoa Santa",
+            "uk": "Лагоа-Санта"
+          },
+          "lat": -19.632,
+          "lon": -43.89
+        },
+        {
+          "name": {
+            "en": "Church of Saint Francis of Assisi, Pampulha",
+            "uk": "Церква Святого Франциска Ассізького, Пампулья"
+          },
+          "lat": -19.858,
+          "lon": -43.978
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — Stone and modern curves.** The second scene is a contrast Marta has dreamed of. First the wild quartzite ridges and waterfalls of Serra do Cipó, then the lakes of Lagoa Santa, where in 1975 archaeologists found the skull of \"Luzia\", one of the oldest human remains in the Americas. And then, by Pampulha lake in Belo Horizonte, the little church of Saint Francis with its wavy concrete roofs, designed by Oscar Niemeyer in the 1940s. The Pampulha ensemble has been on the UNESCO list since 2016.\n\nCaio, by now less green, asks for one more circle over the lake.\n\n*Navigation:* fly south-west along the Serra do Cipó, keeping the highest ridges on your left, then descend over the karst country to Lagoa Santa. Confins international airport lies just north of the town — stay in contact with approach. Continue south-west to Pampulha lake; the church stands on its northern shore and the airport on the eastern side. Cruise 6,500 ft, then as cleared over the city.",
+        "uk": "**Сцена 2 — Камінь і модерні вигини.** Друга сцена — контраст, про який Марта давно мріяла. Спершу дикі кварцитові хребти й водоспади Серра-ду-Сіпу, далі озера Лагоа-Санти, де 1975 року археологи знайшли череп «Лузії» — одні з найдавніших людських решток в Америці. А тоді, біля озера Пампулья в Белу-Орізонті, — невеличка церква Святого Франциска з хвилястими бетонними дахами, яку в 1940-х спроєктував Оскар Нім'єр. Ансамбль Пампульї внесено до списку ЮНЕСКО 2016 року.\n\nКайу, вже не такий зелений, просить ще одне коло над озером.\n\n*Навігація:* летіть на південний захід уздовж Серра-ду-Сіпу, тримаючи найвищі хребти ліворуч, потім знижуйтеся над карстовими краями до Лагоа-Санти. Одразу на північ від містечка — міжнародний аеропорт Конфінс, тож тримайте зв'язок із підходом. Далі на південний захід до озера Пампулья: церква стоїть на його північному березі, аеропорт — на східному. Крейсерська висота 6500 футів, над містом — як дозволить диспетчер."
+      }
+    },
+    {
+      "from": "SBBH",
+      "to": "SNCZ",
+      "via": [
+        {
+          "name": {
+            "en": "Ouro Preto",
+            "uk": "Ору-Прету"
+          },
+          "lat": -20.3856,
+          "lon": -43.5035
+        },
+        {
+          "name": {
+            "en": "Mariana",
+            "uk": "Маріана"
+          },
+          "lat": -20.3778,
+          "lon": -43.4161
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — Black gold.** This is the heart of the film. Ouro Preto, \"black gold\", was named after the dark, iron-coated gold nuggets found in its streams, and in the 18th century it was the capital of Minas and one of the richest towns in the Americas. In 1980 it became Brazil's first UNESCO World Heritage Site. Its steep streets climb between baroque churches, and just to the east lies Mariana, the first town of Minas, founded in 1696.\n\nMarta asks Luísa to fly the line of the old road between the two towns, slowly, with the sun behind the camera.\n\n*Navigation:* leave Belo Horizonte to the south-east, over the iron-ore hills of the Quadrilátero Ferrífero. Ouro Preto lies in a deep valley below the Itacolomi peak (about 5,800 ft) — pass beside the peak, not over it. Follow the valley east to Mariana, then continue east down to Ponte Nova on the Piranga river. Cruise 7,500 ft over the hills, never below 1,500 ft above the towns.",
+        "uk": "**Сцена 3 — Чорне золото.** Це серце фільму. Ору-Прету, «чорне золото», дістав назву від темних, укритих залізом самородків, які знаходили в його струмках; у XVIII столітті він був столицею Мінасу й одним із найбагатших міст Америки. 1980 року він став першим у Бразилії об'єктом Світової спадщини ЮНЕСКО. Його круті вулиці дряпаються вгору між бароковими церквами, а трохи на схід лежить Маріана — перше місто Мінасу, засноване 1696 року.\n\nМарта просить Луїзу пройти лінією старої дороги між двома містами — повільно, із сонцем за камерою.\n\n*Навігація:* вийдіть із Белу-Орізонті на південний схід над залізорудними пагорбами Куадрилатеру-Ферріферу. Ору-Прету лежить у глибокій долині під піком Ітаколомі (близько 5800 футів) — обходьте пік збоку, а не над ним. Долиною на схід до Маріани, далі на схід униз до Понті-Нови на річці Піранга. Крейсерська висота 7500 футів над пагорбами, над містами не нижче 1500 футів."
+      }
+    },
+    {
+      "from": "SNCZ",
+      "to": "SNKF",
+      "via": [
+        {
+          "name": {
+            "en": "Sanctuary of Bom Jesus do Congonhas",
+            "uk": "Святилище Бон-Жезус у Конгоньясі"
+          },
+          "lat": -20.4936,
+          "lon": -43.8603
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The prophets.** Marta's favourite artist of colonial Brazil is Antônio Francisco Lisboa, known as Aleijadinho, \"the little cripple\", who kept carving even after illness had crippled his hands. His last great work stands on a hillside in Congonhas: twelve Old Testament prophets in soapstone in front of the Sanctuary of Bom Jesus de Matosinhos, with chapels of life-size wooden figures below. The sanctuary has been a World Heritage Site since 1985.\n\nThe crew lands for the night at Conselheiro Lafaiete, a few miles to the south. Caio wants to record the market in the morning.\n\n*Navigation:* climb out of Ponte Nova to the west, back across the hills south of Ouro Preto, and continue west to Congonhas. The sanctuary sits on a hill on the north side of the town; one gentle orbit is enough. Then turn south to Conselheiro Lafaiete. Cruise 7,000 ft; mining areas around Congonhas have tall structures. The destination runway is paved and fairly short.",
+        "uk": "**Сцена 4 — Пророки.** Улюблений митець колоніальної Бразилії для Марти — Антоніу Франсіску Лісбоа на прізвисько Алейжадінью, «каліка», який різьбив і тоді, коли хвороба скалічила йому руки. Його останній великий твір стоїть на схилі в Конгоньясі: дванадцять старозавітних пророків із мильного каменю перед святилищем Бон-Жезус-ді-Матозіньюс, а нижче — каплиці з дерев'яними фігурами на зріст людини. Святилище — об'єкт Світової спадщини з 1985 року.\n\nНа ніч група сідає в Консельєйру-Лафаєті за кілька миль на південь. Кайу хоче вранці записати ринок.\n\n*Навігація:* після зльоту з Понті-Нови курс на захід, знову над пагорбами на південь від Ору-Прету, і далі на захід до Конгоньяса. Святилище — на пагорбі в північній частині міста; одного плавного кола досить. Потім поверніть на південь до Консельєйру-Лафаєті. Крейсерська висота 7000 футів; довкола Конгоньяса копальні з високими спорудами. Смуга призначення з твердим покриттям і доволі коротка."
+      }
+    },
+    {
+      "from": "SNKF",
+      "to": "SNJR",
+      "via": [
+        {
+          "name": {
+            "en": "Tiradentes",
+            "uk": "Тірадентіс"
+          },
+          "lat": -21.1097,
+          "lon": -44.1781
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The little train.** A short hop, and the most cinematic one. Tiradentes is a tiny colonial town of stone streets under the wall of the Serra de São José, renamed after Joaquim José da Silva Xavier, nicknamed Tiradentes, who was born in the region and became the hero of the Inconfidência Mineira of 1789. A narrow-gauge steam train still runs the few miles between Tiradentes and São João del-Rei on a line opened in 1881.\n\nMarta has checked the timetable. If the train is on time, Luísa can fly parallel to its plume of smoke along the river valley.\n\n*Navigation:* head south-west over rolling farmland to the Serra de São José, a long rocky ridge; Tiradentes lies at its southern foot. Follow the railway and the Rio das Mortes west to São João del-Rei. Cruise 5,500 ft, at least 1,500 ft above the towns. São João del-Rei's paved runway is on the north side of the city.",
+        "uk": "**Сцена 5 — Маленький потяг.** Короткий перескок — і найкінематографічніший. Тірадентіс — крихітне колоніальне містечко з кам'яними вулицями під стіною Серра-ді-Сан-Жозе, перейменоване на честь Жоакіна Жозе да Сілви Шав'єра на прізвисько Тірадентіс, який народився в цих краях і став героєм Інконфіденсії Мінейри 1789 року. Між Тірадентісом і Сан-Жуан-дел-Реєм досі ходить вузькоколійний паротяг на лінії, відкритій 1881 року.\n\nМарта перевірила розклад. Якщо потяг прийде вчасно, Луїза зможе летіти паралельно до його пасма диму вздовж долини.\n\n*Навігація:* на південний захід над хвилястими полями до Серра-ді-Сан-Жозе — довгого скелястого хребта; Тірадентіс лежить біля його південного підніжжя. Далі вздовж залізниці й річки Ріу-дас-Мортіс на захід до Сан-Жуан-дел-Рея. Крейсерська висота 5500 футів, над містами щонайменше 1500 футів. Смуга Сан-Жуан-дел-Рея з твердим покриттям — на північ від міста."
+      }
+    },
+    {
+      "from": "SNJR",
+      "to": "SBJF",
+      "via": [
+        {
+          "airport": "SBBQ",
+          "action": "low-pass",
+          "lat": -21.2642,
+          "lon": -43.7628
+        },
+        {
+          "name": {
+            "en": "Santos Dumont (town)",
+            "uk": "Сантус-Дюмон (місто)"
+          },
+          "lat": -21.4567,
+          "lon": -43.5525
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The father of flight.** Luísa insists on this detour, and Marta gives in: a film about Minas cannot leave out its most famous son. Alberto Santos-Dumont was born on 20 July 1873 on a farm near the village of Palmira, now the town that bears his name. In Paris he flew airships around the Eiffel Tower, and on 23 October 1906 his 14-bis made the first public powered aeroplane flight in Europe. He died in 1932, the same year Palmira was renamed in his honour.\n\nOn the way, a low pass over Barbacena, the hilltop city whose airfield serves the Air Force's preparatory school for cadets.\n\n*Navigation:* fly east from São João del-Rei to Barbacena, high on the Serra da Mantiqueira, and make a low pass along its runway. Then follow the old railway and the BR-040 highway south-east to Santos Dumont, and on to Juiz de Fora's regional airport. Cruise 6,500 ft. The destination lies on a hilltop south-west of the city; expect turbulence on the approach.",
+        "uk": "**Сцена 6 — Батько польоту.** На цьому гаку наполягає Луїза, і Марта поступається: фільм про Мінас не може обійти його найславетнішого сина. Алберту Сантус-Дюмон народився 20 липня 1873 року на фазенді біля села Пальміра — нині це місто його імені. У Парижі він облітав на дирижаблях Ейфелеву вежу, а 23 жовтня 1906 року його «14-біс» здійснив перший у Європі публічний політ літака з двигуном. Він помер 1932 року — того ж року Пальміру перейменували на його честь.\n\nДорогою — проліт над Барбасеною, містом на вершині пагорба, чий аеродром обслуговує підготовчу школу кадетів Повітряних сил.\n\n*Навігація:* на схід від Сан-Жуан-дел-Рея до Барбасени високо на Серра-да-Мантікейра, пройдіть низько вздовж її смуги. Далі вздовж старої залізниці й траси BR-040 на південний схід до Сантус-Дюмона і до регіонального аеропорту Жуїз-ді-Фори. Крейсерська висота 6500 футів. Аеропорт призначення — на вершині пагорба на південний захід від міста; на заході на посадку чекайте турбулентності."
+      }
+    },
+    {
+      "from": "SBJF",
+      "to": "SJTQ",
+      "via": [
+        {
+          "name": {
+            "en": "Três Rios on the Paraíba do Sul",
+            "uk": "Трес-Ріус на Параїба-ду-Сул"
+          },
+          "lat": -22.1167,
+          "lon": -43.2089
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The new road.** In the early 18th century the crown opened the Caminho Novo, a shorter branch of the Royal Road that went straight from the mines to Rio de Janeiro instead of the long way round through Paraty. Juiz de Fora grew up along it. Today the crew follows the Caminho Novo south, into the valley of the Paraíba do Sul, the great river that later carried Brazil's coffee boom.\n\nAt Três Rios, where three rivers meet, Caio hangs a microphone out of the window to catch the sound of the rapids. It catches only wind, and Luísa tells him so.\n\n*Navigation:* fly south from Juiz de Fora along the Paraibuna valley and the BR-040 to Três Rios on the Paraíba do Sul. Cross the river and continue south into the first hills of the Serra dos Órgãos to Fazenda Santa Tereza. Cruise 5,500 ft. The destination is a short grass farm strip in hilly ground — fly a careful circuit and plan a precise touchdown.",
+        "uk": "**Сцена 7 — Нова дорога.** На початку XVIII століття корона відкрила Caminho Novo — коротшу гілку Королівської дороги, що вела від копалень просто до Ріо-де-Жанейро, а не довгим колом через Параті. Уздовж неї виріс Жуїз-ді-Фора. Сьогодні група йде Новою дорогою на південь, у долину Параїба-ду-Сул — великої ріки, яка згодом несла бразильський кавовий бум.\n\nУ Трес-Ріусі, де зливаються три ріки, Кайу вивішує мікрофон у вікно, щоб записати шум порогів. Записує лише вітер, про що Луїза йому й повідомляє.\n\n*Навігація:* на південь від Жуїз-ді-Фори долиною Параїбуни й уздовж траси BR-040 до Трес-Ріуса на Параїба-ду-Сул. Перетніть ріку й летіть далі на південь у перші пагорби Серра-дус-Органус до Фазенди Санта-Терези. Крейсерська висота 5500 футів. Аеродром призначення — коротка трав'яна смуга фазенди серед пагорбів: уважне коло і точне приземлення."
+      }
+    },
+    {
+      "from": "SJTQ",
+      "to": "SBJR",
+      "via": [
+        {
+          "name": {
+            "en": "Petrópolis",
+            "uk": "Петрополіс"
+          },
+          "lat": -22.505,
+          "lon": -43.1789
+        },
+        {
+          "name": {
+            "en": "Christ the Redeemer",
+            "uk": "Христос-Спаситель"
+          },
+          "lat": -22.9519,
+          "lon": -43.2105,
+          "q": "Q79961"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Down the Serra.** The Caminho Novo ends with a plunge: from the cool mountains around Petrópolis, the summer town of the Brazilian emperors, the old road falls almost a thousand metres to the bay of Guanabara. Santos-Dumont built a small house in Petrópolis, \"A Encantada\", with a famous staircase whose steps let you start each climb only with the right foot. Luísa promised Marta a shot of it.\n\nThen the city opens up below: the bay, Sugarloaf Mountain and Christ the Redeemer on the Corcovado, opened in 1931.\n\n*Navigation:* fly south over Petrópolis, then descend along the Serra do Mar escarpment towards the bay. Rio's airspace is busy and tightly controlled: request a VFR corridor, pass west of Galeão and Santos Dumont airports as instructed, and route past the Corcovado at the height given — the statue stands about 2,300 ft above sea level. Continue south-west over the Tijuca forest to Jacarepaguá. Over the city at least 1,500 ft AGL.",
+        "uk": "**Сцена 8 — Униз із Серри.** Нова дорога закінчується стрімким спуском: із прохолодних гір довкола Петрополіса, літньої столиці бразильських імператорів, старий шлях падає майже на тисячу метрів до затоки Гуанабара. Сантус-Дюмон збудував у Петрополісі невеликий будинок «A Encantada» зі славетними сходами, на кожну сходинку яких можна ступити лише правою ногою. Луїза пообіцяла Марті цей кадр.\n\nА тоді внизу відкривається місто: затока, гора Цукрова Голова і Христос-Спаситель на Корковаду, відкритий 1931 року.\n\n*Навігація:* на південь над Петрополісом, потім знижуйтеся вздовж уступу Серра-ду-Мар до затоки. Простір Ріо завантажений і суворо контрольований: запитайте коридор VFR, пройдіть на захід від Галеана й аеропорту Сантус-Дюмон, як скажуть, і минайте Корковаду на заданій висоті — статуя стоїть приблизно на 2300 футах над морем. Далі на південний захід над лісом Тіжука до Жакарепагуа. Над містом не нижче 1500 футів над землею."
+      }
+    },
+    {
+      "from": "SBJR",
+      "to": "SDAG",
+      "via": [
+        {
+          "name": {
+            "en": "Ilha Grande",
+            "uk": "Ілья-Гранді"
+          },
+          "lat": -23.1333,
+          "lon": -44.1667,
+          "q": "Q1369095"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The green coast.** The gold of the Caminho Velho, the old road, did not go to Rio by land: mules carried it down to Paraty, and ships sailed it along this coast to the capital. Today it is the Costa Verde, a coast of jungle-covered mountains falling straight into hundreds of islands. The largest of them, Ilha Grande, has no cars at all; for centuries it sheltered pirates and smugglers, later a quarantine station and a prison, and now it is protected forest.\n\nMarta films the island from the south side, with the open Atlantic beyond. Caio, finally relaxed, falls asleep over the sea.\n\n*Navigation:* depart Jacarepaguá to the west along the beaches, past the long sand bar of Marambaia, and fly over the bay of Sepetiba to Ilha Grande. Pass south of the island's peaks, then turn north to Angra dos Reis. Cruise 3,500 ft over the water. Angra's short paved runway lies right by the bay, with steep hills close behind — plan the approach from the sea.",
+        "uk": "**Сцена 9 — Зелене узбережжя.** Золото Caminho Velho, Старої дороги, ішло до Ріо не суходолом: мули зносили його до Параті, а кораблі везли вздовж цього берега до столиці. Нині це Коста-Верде — узбережжя вкритих джунглями гір, що падають просто в сотні островів. Найбільший із них, Ілья-Гранді, не має жодного автомобіля; століттями він ховав піратів і контрабандистів, згодом карантинну станцію і в'язницю, а тепер це заповідний ліс.\n\nМарта знімає острів із південного боку, з відкритим Атлантичним океаном позаду. Кайу, нарешті розслабившись, засинає над морем.\n\n*Навігація:* після зльоту з Жакарепагуа на захід уздовж пляжів, повз довгу піщану косу Марамбая, і над затокою Сепетиба до Ілья-Гранді. Обійдіть вершини острова з півдня, потім поверніть на північ до Анґра-дус-Рейса. Крейсерська висота над водою 3500 футів. Коротка смуга Анґри з твердим покриттям лежить біля самої затоки, одразу за нею круті пагорби — заходьте з боку моря."
+      }
+    },
+    {
+      "from": "SDAG",
+      "to": "SDTK",
+      "via": [
+        {
+          "name": {
+            "en": "Serra da Bocaina National Park",
+            "uk": "Національний парк Серра-да-Бокайна"
+          },
+          "lat": -22.963,
+          "lon": -44.67,
+          "q": "Q7455207"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The end of the road.** The last scene goes up before it goes down. In the Serra da Bocaina the old gold road climbed out of the forest over the mountains, and stretches of its stone paving can still be walked in the woods above Paraty. Marta wants the final shot to follow it: from the cloud forest on the ridge down the valley to the sea, where the white houses and churches of Paraty stand at the water's edge.\n\nLuísa lands, shuts down and opens the door. Caio records the silence. Marta checks the last clip on the camera screen and nods: it's a wrap.\n\n*Navigation:* from Angra dos Reis fly west along the bay, then turn up into the Serra da Bocaina; the ridges rise above 5,000 ft and are often wrapped in cloud — turn back to the coast if they are. Descend south over the forest to Paraty. Cruise 6,000 ft over the mountains, 2,000 ft along the coast. Paraty's runway is short and close to the town, with mountains to the west.",
+        "uk": "**Сцена 10 — Кінець дороги.** Остання сцена спершу йде вгору, а вже потім униз. У Серра-да-Бокайна стара дорога золота вибиралася з лісу через гори, і відтинки її кам'яної бруківки ще можна пройти лісом над Параті. Марта хоче, щоб фінальний кадр ішов нею: від хмарного лісу на хребті долиною до моря, де білі будинки й церкви Параті стоять біля самої води.\n\nЛуїза сідає, глушить двигун і відчиняє двері. Кайу записує тишу. Марта переглядає останній кліп на екрані камери й киває: знято.\n\n*Навігація:* з Анґра-дус-Рейса летіть на захід уздовж затоки, потім поверніть угору, у Серра-да-Бокайна; хребти здіймаються понад 5000 футів і часто в хмарах — якщо так, повертайтеся до узбережжя. Знижуйтеся на південь над лісом до Параті. Крейсерська висота 6000 футів над горами, 2000 футів уздовж берега. Смуга Параті коротка й близько до міста, на заході гори."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Santos_Dumont,_Minas_Gerais",
+    "https://www.almg.gov.br/legislacao-mineira/texto/DEC/10447/1932/"
+  ]
+}

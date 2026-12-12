@@ -1,0 +1,224 @@
+{
+  "id": "world-vfr-gt",
+  "countries": ["GT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Guatemala: The Shot List of the Quetzal",
+    "uk": "Гватемала: Знімальний план «Кетцаля»"
+  },
+  "summary": {
+    "en": "A small documentary crew charters a high-wing bush plane to film Guatemala from the air for a series called \"Land of the Quetzal\". Eleven legs from the temples of Tikal to the Caribbean, the volcano highway, the lakes of the highlands and back to the Petén, one scene of the shot list at a time.",
+    "uk": "Невелика документальна знімальна група фрахтує високоплан, щоб зняти Гватемалу з повітря для серіалу «Земля кетцаля». Одинадцять етапів — від храмів Тікаля до Карибського моря, повз вулкани й гірські озера і назад до Петену, сцена за сценою зі знімального плану."
+  },
+  "story": {
+    "en": "Lucía Morales has wanted to make this film since she was a student in Guatemala City: the whole country seen from above, from the jungle of the north to the black-sand beaches of the Pacific, with no narrator talking over the pictures. This year a television channel finally said yes. The budget is small, so the crew is small too: Lucía with her notebook, Tomás the cameraman with a gyro-stabilised camera on the door frame, and their pilot Andrés Pop, a Q'eqchi' bush pilot from Cobán who has landed on half the grass strips in the country.\n\nThe aircraft is a rugged high-wing single with the right rear door removed for filming. The plan is a loop that starts and ends at Flores on Lake Petén Itzá. Lucía's shot list has eleven scenes, and every scene is one leg: the temples of Tikal rising out of the canopy, the green gorge of the Río Dulce, the stelae of Quiriguá, the crater lake of Ipala, the volcanoes Pacaya, Agua and Fuego, Antigua's ruined churches, Lake Atitlán between its three cones, the Cuchumatanes, the turquoise pools of Semuc Champey and the round lake of Lachuá.\n\nThe country is not easy to fly. The highlands rise above 7,000 ft, afternoon clouds build over the volcanoes, and several strips are short, high or unpaved. Andrés has his rules: fly early, keep the volcanoes beside you and never above you, and leave a way out of every valley. Tomás has only one rule: if the light is good, go round again.\n\nRead each briefing as a page of Lucía's shot list, with Andrés's flying notes underneath, and bring the footage home to Flores.",
+    "uk": "Лусія Моралес мріяла про цей фільм ще студенткою в місті Гватемала: уся країна згори, від джунглів півночі до чорних пляжів Тихого океану, і жодного диктора поверх кадру. Цього року телеканал нарешті погодився. Бюджет скромний, тож і група невелика: Лусія з блокнотом, оператор Томас зі стабілізованою камерою на дверному прорізі та пілот Андрес Поп — к'екчі з Кобана, що сідав чи не на всіх трав'яних смугах країни.\n\nЛітак — витривалий високоплан, у якого для зйомок знято праві задні двері. Маршрут — коло, що починається й закінчується у Флоресі на озері Петен-Іца. У знімальному плані Лусії одинадцять сцен, і кожна сцена — один етап: храми Тікаля, що виринають із крон, зелена ущелина Ріо-Дульсе, стели Кірігуа, кратерне озеро Іпали, вулкани Пакая, Агуа й Фуего, зруйновані церкви Антигуа, озеро Атітлан між трьома конусами, гори Кучуматанес, бірюзові купелі Семук-Чампею і кругле озеро Лачуа.\n\nЛітати тут непросто. Нагір'я здіймається вище 7000 футів, по обіді над вулканами набрякають хмари, а чимало смуг короткі, високогірні або ґрунтові. В Андреса свої правила: вилітати зранку, тримати вулкани збоку, а не під собою, і мати шлях відступу з кожної долини. У Томаса правило одне: якщо світло гарне — ще одне коло.\n\nЧитайте кожен брифінг як сторінку знімального плану Лусії з льотними нотатками Андреса внизу — і довезіть відзнятий матеріал додому, до Флореса."
+  },
+  "legs": [
+    {
+      "from": "MGTK",
+      "to": "MGRD",
+      "via": [
+        {
+          "name": { "en": "Tikal", "uk": "Тікаль" },
+          "lat": 17.2167,
+          "lon": -89.6167,
+          "q": "Q6063031"
+        },
+        { "airport": "MGPP", "action": "low-pass", "lat": 16.3261, "lon": -89.4164 }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Temples above the canopy.** Lucía wants the opening shot before the mist lifts: the roof combs of Tikal breaking through a sea of green. The Maya city flourished for more than a thousand years, and its tallest pyramid, Temple IV, still rises above the highest trees. Film fans know the view from 1977, when Tikal played the rebel base in the first *Star Wars*. Tomás gets three passes in soft morning light; then the crew turns south over the empty forests of the Petén, salutes the old army strip of Poptún with a low pass, and heads for the Caribbean side of the country.\n\n*Navigation:* depart Flores to the north-east over the lake and orbit Tikal at 2,000 ft AGL, staying clear of the temples' airspace above the park. Then fly south past Poptún (low pass), keeping the Maya Mountains on your left, and descend to Río Dulce. Cruise 3,500 ft. The paved runway at Río Dulce is under 1,000 m and lies close to the town: plan a careful approach.",
+        "uk": "**Сцена 1 — Храми над кронами.** Лусія хоче зняти перший кадр, поки не розвіявся туман: гребені храмів Тікаля, що прориваються крізь зелене море. Місто мая квітло понад тисячу років, і найвища його піраміда, Храм IV, досі здіймається над найвищими деревами. Кіномани знають цей краєвид із 1977 року, коли Тікаль зіграв базу повстанців у першій «Зоряній війні». Томас має три заходи в м'якому ранковому світлі; потім група повертає на південь над безлюдними лісами Петену, вітає низьким проходом стару армійську смугу Поптуна і бере курс на карибський бік країни.\n\n*Навігація:* злітайте з Флореса на північний схід над озером і кружляйте над Тікалем на висоті 2000 футів над рельєфом, не знижуючись над парком. Далі на південь повз Поптун (низький прохід), гори Мая лишайте ліворуч, і знижуйтеся до Ріо-Дульсе. Крейсерська висота 3500 футів. Тверда смуга Ріо-Дульсе коротша за 1000 м і лежить біля самого містечка — заходьте обережно."
+      }
+    },
+    {
+      "from": "MGRD",
+      "to": "MGPB",
+      "via": [
+        {
+          "name": { "en": "El Golfete", "uk": "Ель-Гольфете" },
+          "lat": 15.7644,
+          "lon": -88.8694,
+          "q": "Q2982342"
+        },
+        {
+          "name": { "en": "Livingston", "uk": "Лівінгстон" },
+          "lat": 15.8283,
+          "lon": -88.7506
+        },
+        {
+          "name": { "en": "Amatique Bay", "uk": "Затока Аматіке" },
+          "lat": 15.87,
+          "lon": -88.66
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The sweet river.** The Río Dulce carries the water of Lake Izabal to the sea, and Lucía has planned this scene as one continuous take. Near the bridge the Spanish built the fort of San Felipe to keep pirates out of the lake. Downstream the river widens into El Golfete, a calm inland lagoon fringed with mangroves, then squeezes through a gorge of white limestone walls hung with jungle. At its mouth lies Livingston, a Garifuna town with no road to the rest of the country: everything and everyone arrives by boat. Tomás films the river meeting the open Caribbean, and Andrés swings across Amatique Bay to the old banana port of Puerto Barrios.\n\n*Navigation:* follow the Río Dulce downstream from the bridge over El Golfete and through the gorge at 1,500 ft, staying low over the water but above the cliff tops. Pass Livingston, then cross Amatique Bay to the south-east. Puerto Barrios has a long paved runway right by the port; expect a sea breeze and humid haze.",
+        "uk": "**Сцена 2 — Солодка річка.** Ріо-Дульсе несе воду озера Ісабаль до моря, і Лусія задумала цю сцену як один безперервний кадр. Біля мосту іспанці звели форт Сан-Феліпе, щоб не пускати піратів в озеро. Нижче за течією річка розливається в Ель-Гольфете — тиху внутрішню лагуну в мангрових заростях, а тоді протискається ущелиною з білих вапнякових стін, обвішаних джунглями. У гирлі лежить Лівінгстон — місто гаріфуна, до якого немає жодної дороги: усе й усі прибувають сюди човнами. Томас знімає, як річка зустрічається з відкритим Карибським морем, а Андрес повертає через затоку Аматіке до старого бананового порту Пуерто-Барріос.\n\n*Навігація:* ідіть уздовж Ріо-Дульсе вниз від мосту над Ель-Гольфете і крізь ущелину на 1500 футах — низько над водою, але вище за верхівки скель. Минайте Лівінгстон і перетинайте затоку Аматіке на південний схід. У Пуерто-Барріосі довга тверда смуга біля самого порту; чекайте морського бризу й вологого серпанку."
+      }
+    },
+    {
+      "from": "MGPB",
+      "to": "MGES",
+      "via": [
+        {
+          "name": { "en": "Quiriguá", "uk": "Кірігуа" },
+          "lat": 15.2697,
+          "lon": -89.0403
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The giants of Quiriguá.** Inland from the coast, the valley of the Motagua river is a carpet of banana plantations, and in the middle of it stands a small clearing with the tallest stone monuments the Maya ever raised. The stelae of Quiriguá, carved in the 8th century, are covered with portraits of kings and long hieroglyphic texts; Stela E is about ten metres tall. From the air they are tiny, and Tomás has to fly the long lens. Then the valley narrows, the hills turn dry and brown, and the white basilica of Esquipulas appears in its bowl of mountains. Pilgrims from all of Central America come here to the dark wooden Christ in the church.\n\n*Navigation:* fly south-west up the Motagua valley over the plantations, find the Quiriguá park on the north side of the river and circle at 1,500 ft AGL, then turn south across the hills to Esquipulas. Cruise 4,500 ft over the ridges. Esquipulas lies at about 3,000 ft in a valley; its paved runway is short, so watch the density altitude in the afternoon heat.",
+        "uk": "**Сцена 3 — Велетні Кірігуа.** Углиб від узбережжя долина річки Мотагуа вкрита килимом бананових плантацій, а посеред неї — невелика галявина з найвищими кам'яними монументами, які будь-коли зводили мая. Стели Кірігуа, вирізьблені у VIII столітті, вкриті портретами володарів і довгими ієрогліфічними текстами; Стела E має близько десяти метрів заввишки. З повітря вони крихітні, і Томасу доводиться працювати довгофокусним об'єктивом. Далі долина звужується, пагорби стають сухими й брунатними, і в чаші гір з'являється біла базиліка Есквіпуласа. Сюди до темного дерев'яного Христа прочани приходять з усієї Центральної Америки.\n\n*Навігація:* летіть на південний захід угору долиною Мотагуа над плантаціями, знайдіть парк Кірігуа на північному березі річки й покружляйте на 1500 футах над рельєфом, тоді повертайте на південь через пагорби до Есквіпуласа. Крейсерська висота 4500 футів над хребтами. Есквіпулас лежить на висоті близько 3000 футів у долині; смуга тверда, але коротка — у полуденну спеку зважайте на висоту за густиною."
+      }
+    },
+    {
+      "from": "MGES",
+      "to": "MGJU",
+      "via": [
+        {
+          "name": { "en": "Lake Ipala", "uk": "Озеро Іпала" },
+          "lat": 14.5556,
+          "lon": -89.6389,
+          "q": "Q3182080"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — A lake in a volcano.** Lucía calls this one \"the eye\". Volcán Ipala is an old, quiet cone in the dry east of the country, and its summit crater holds a round green lake. From above it looks exactly like an eye staring at the sky. Andrés circles the crater wide, high above the rim, while Tomás films the clouds reflected in the water. To the south the land breaks into more volcanic hills, Suchitán and Chingo among them, scattered over the cattle country of Jutiapa near the border with El Salvador.\n\n*Navigation:* climb west out of the Esquipulas valley, pass Volcán Ipala on its north side and orbit the crater lake 1,500 ft above the rim, then turn south-west to Jutiapa. Cruise 6,500 ft; the rim of Ipala is above 5,000 ft. Jutiapa's strip is unpaved and only about 800 m long: check the wind, use the full length, and make a soft-field landing.",
+        "uk": "**Сцена 4 — Озеро у вулкані.** Лусія називає цю сцену «око». Вулкан Іпала — старий, давно спокійний конус на посушливому сході країни, і в кратері на його вершині лежить кругле зелене озеро. Згори воно справді схоже на око, що дивиться в небо. Андрес широко обходить кратер високо над краєм, а Томас знімає хмари, що відбиваються у воді. На південь земля розсипається ще вулканічними пагорбами — серед них Сучітан і Чінго, — розкиданими пасовиськами Хутьяпи біля кордону з Сальвадором.\n\n*Навігація:* набирайте висоту на захід із долини Есквіпуласа, минайте вулкан Іпала з північного боку й кружляйте над кратерним озером на 1500 футів вище краю, тоді повертайте на південний захід до Хутьяпи. Крейсерська висота 6500 футів: край кратера Іпали вищий за 5000 футів. Смуга Хутьяпи ґрунтова, лише близько 800 м: перевірте вітер, використовуйте всю довжину й сідайте як на м'яке поле."
+      }
+    },
+    {
+      "from": "MGJU",
+      "to": "MGSJ",
+      "via": [
+        {
+          "name": { "en": "Laguna de Ayarza", "uk": "Лагуна Аярса" },
+          "lat": 14.4167,
+          "lon": -90.1167,
+          "q": "Q5730441"
+        },
+        {
+          "name": { "en": "Pacaya volcano", "uk": "Вулкан Пакая" },
+          "lat": 14.3808,
+          "lon": -90.6011,
+          "q": "Q753924"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The smoking neighbour.** The next scene is about fire. Laguna de Ayarza fills a deep volcanic caldera, its water changing from blue to green with the light. Further west, Pacaya smokes on the horizon. It is one of the most active volcanoes in Central America, only a short drive from the capital, and on many days a grey plume drifts from its summit. Tomás wants the plume back-lit by the sun; Andrés wants to stay well upwind. They agree on a wide arc to the south, then down the slope to the Pacific plain, where sugar-cane fields run all the way to the black-sand coast at Puerto San José.\n\n*Navigation:* fly west over Laguna de Ayarza, then pass Pacaya at least 3 NM to the south and upwind of any ash; never overfly the summit. Cruise 7,500 ft until clear of the volcano, then descend over the coastal plain. San José has a long paved runway near the coast; expect heat, haze and gusty sea breeze in the afternoon.",
+        "uk": "**Сцена 5 — Сусід, що димить.** Наступна сцена — про вогонь. Лагуна Аярса заповнює глибоку вулканічну кальдеру, і її вода змінює колір від синього до зеленого залежно від світла. Далі на захід на обрії димить Пакая — один із найактивніших вулканів Центральної Америки, зовсім недалеко від столиці; часто з його вершини тягнеться сірий шлейф. Томас хоче зняти шлейф проти сонця, Андрес — триматися з навітряного боку. Зрештою вони домовляються про широку дугу з півдня, а тоді вниз схилом на тихоокеанську рівнину, де поля цукрової тростини тягнуться до самого чорного узбережжя в Пуерто-Сан-Хосе.\n\n*Навігація:* летіть на захід над лагуною Аярса, тоді минайте Пакаю щонайменше за 3 милі з півдня й з навітряного боку від попелу; над вершиною не пролітайте. Крейсерська висота 7500 футів, доки не минете вулкан, далі знижуйтеся над прибережною рівниною. У Сан-Хосе довга тверда смуга біля берега; по обіді чекайте спеки, серпанку й поривчастого морського бризу."
+      }
+    },
+    {
+      "from": "MGSJ",
+      "to": "MGQZ",
+      "via": [
+        {
+          "name": { "en": "Antigua Guatemala", "uk": "Антигуа-Гватемала" },
+          "lat": 14.5572,
+          "lon": -90.7333
+        },
+        {
+          "name": { "en": "Lake Atitlán", "uk": "Озеро Атітлан" },
+          "lat": 14.7,
+          "lon": -91.2
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — Between the volcanoes.** This is the scene the channel paid for. North of the coast the three giants stand in a row: Agua, Acatenango and the restless Fuego. At their feet lies Antigua, the colonial capital, with its grid of streets and roofless churches; the earthquakes of 1773 ruined it so badly that the capital was moved to the site of today's Guatemala City. Then comes Lake Atitlán, a deep blue lake filling an ancient caldera, with the volcanoes Atitlán, Tolimán and San Pedro on its southern shore and Maya villages around the water. Lucía stops talking for a whole minute. Beyond the lake the plane climbs to Quetzaltenango, Guatemala's second city, which everyone calls Xela.\n\n*Navigation:* fly north over the coastal plain and climb, passing east of Volcán de Agua to Antigua; stay clear of Guatemala City's airspace. Turn west, keeping Fuego and Acatenango well to your left, cross to Lake Atitlán, then continue north-west to Xela. Cruise 10,500 ft. Quetzaltenango lies at about 7,800 ft: lean the mixture and expect a long take-off roll next time.",
+        "uk": "**Сцена 6 — Між вулканами.** Саме за цю сцену заплатив канал. На північ від узбережжя в ряд стоять три велетні: Агуа, Акатенанго й неспокійний Фуего. Біля їхнього підніжжя — Антигуа, колоніальна столиця з сіткою вулиць і церквами без дахів; землетруси 1773 року зруйнували її так тяжко, що столицю перенесли туди, де нині стоїть місто Гватемала. Далі — Атітлан, глибоке синє озеро в давній кальдері, з вулканами Атітлан, Толіман і Сан-Педро на південному березі та селами мая довкола води. Лусія мовчить цілу хвилину. За озером літак набирає висоту до Кесальтенанго — другого міста країни, яке всі звуть Шела.\n\n*Навігація:* летіть на північ над прибережною рівниною з набором висоти, минаючи вулкан Агуа зі сходу, до Антигуа; тримайтеся поза повітряним простором міста Гватемала. Поверніть на захід, тримаючи Фуего й Акатенанго далеко ліворуч, перетніть озеро Атітлан і далі на північний захід до Шели. Крейсерська висота 10 500 футів. Кесальтенанго лежить на висоті близько 7800 футів: збідніть суміш і зважайте на довгий розбіг під час наступного зльоту."
+      }
+    },
+    {
+      "from": "MGQZ",
+      "to": "MGNB",
+      "via": [
+        { "airport": "MGHT", "action": "low-pass", "lat": 15.3167, "lon": -91.505 },
+        {
+          "name": { "en": "Zaculeu", "uk": "Сакулеу" },
+          "lat": 15.3347,
+          "lon": -91.4925
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The roof of the country.** North of Xela the land keeps rising. Andrés follows the valleys to Huehuetenango and flies a low pass along its little runway, so that Tomás can film the ruins of Zaculeu just beyond: the old capital of the Mam Maya, its white platforms standing on a terrace above a ravine. Then the wall of the Sierra de los Cuchumatanes rises ahead, the highest mountains in Guatemala that are not volcanoes, with cold limestone plateaus, sheep and pine woods. On the far side lies Nebaj, a town of the Ixil Maya, famous for the red woven blouses of its women. Lucía lists \"colours\" as the theme of the scene.\n\n*Navigation:* fly north from Xela through the valleys to Huehuetenango (low pass), look for Zaculeu just west of the town, then turn east along the southern edge of the Cuchumatanes to Nebaj. Cruise 11,500 ft and watch for cloud on the ridges. Nebaj is an unpaved strip of about 800 m at roughly 6,300 ft, surrounded by hills: land early in the day and plan the go-around.",
+        "uk": "**Сцена 7 — Дах країни.** На північ від Шели земля й далі піднімається. Андрес іде долинами до Уеуетенанго і проходить низько над його невеличкою смугою, щоб Томас зняв руїни Сакулеу трохи далі — давню столицю мая-мам, білі платформи якої стоять на терасі над яром. Попереду виростає стіна Сьєрра-де-лос-Кучуматанес — найвищих у Гватемалі гір, що не є вулканами: холодні вапнякові плато, вівці й соснові ліси. По той бік лежить Небах, містечко мая-іхіль, відоме червоними тканими блузами місцевих жінок. Темою сцени Лусія записує «кольори».\n\n*Навігація:* летіть із Шели на північ долинами до Уеуетенанго (низький прохід), шукайте Сакулеу одразу на захід від міста, тоді повертайте на схід уздовж південного краю Кучуматанес до Небаха. Крейсерська висота 11 500 футів; стежте за хмарами на хребтах. Небах — ґрунтова смуга близько 800 м на висоті приблизно 6300 футів серед пагорбів: сідайте зранку й продумайте відхід на друге коло."
+      }
+    },
+    {
+      "from": "MGNB",
+      "to": "MGCB",
+      "via": [
+        {
+          "name": { "en": "Chixoy reservoir", "uk": "Водосховище Чіхой" },
+          "lat": 15.2815,
+          "lon": -90.491,
+          "q": "Q2885449"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Cloud forest.** East of Nebaj the mountains fall into the deep valley of the Chixoy river, dammed into a long, winding reservoir that feeds the country's largest hydroelectric plant. Beyond it begins the Verapaz: wet, green hills wrapped in cloud for half the day. This is Andrés's home, and he narrates the scene himself: coffee on the slopes, cardamom under the trees, and in the cloud forests the white orchid called *monja blanca*, Guatemala's national flower, and the resplendent quetzal, the bird that gave the currency and the series their name. Tomás does not see a quetzal, but he gets the clouds.\n\n*Navigation:* fly east from Nebaj, descending along the valleys to the Chixoy reservoir, then climb north-east over the hills to Cobán. Cruise 8,500 ft; clouds often sit on the ridges around Cobán, so keep a way back to the Chixoy valley. Cobán's paved runway is about 1,000 m long, at 4,300 ft, on the edge of the town.",
+        "uk": "**Сцена 8 — Хмарний ліс.** На схід від Небаха гори обриваються в глибоку долину річки Чіхой, перегороджену греблею в довге звивисте водосховище, що живить найбільшу гідроелектростанцію країни. За ним починається Верапас — вологі зелені пагорби, що півдня оповиті хмарами. Це дім Андреса, і він сам озвучує сцену: кава на схилах, кардамон під деревами, а в хмарних лісах — біла орхідея *монха бланка*, національна квітка Гватемали, і чудовий кетцаль — птах, що дав назву і грошам країни, і серіалу. Кетцаля Томас так і не бачить, зате хмари в нього вийшли.\n\n*Навігація:* летіть із Небаха на схід, знижуючись долинами до водосховища Чіхой, тоді набирайте висоту на північний схід над пагорбами до Кобана. Крейсерська висота 8500 футів; хмари часто лежать на хребтах довкола Кобана, тож тримайте шлях назад до долини Чіхой. Тверда смуга Кобана близько 1000 м на висоті 4300 футів, на краю міста."
+      }
+    },
+    {
+      "from": "MGCB",
+      "to": "MG13",
+      "via": [
+        {
+          "name": { "en": "Semuc Champey", "uk": "Семук-Чампей" },
+          "lat": 15.5333,
+          "lon": -89.9611,
+          "q": "Q1850670"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The river underground.** Semuc Champey is the shot Tomás has kept for his showreel. In a narrow jungle gorge the Cahabón river disappears under a natural bridge of limestone, and on top of the bridge lies a staircase of turquoise pools, fed by springs and small streams. From the air the pools look painted onto the forest. Andrés flies the gorge twice at a safe height, banking so that the camera looks straight down. Then the hills open into the lowlands of the north, cattle country and forest, and the crew lands at a quiet strip near the village of Inta for fuel and a night in hammocks.\n\n*Navigation:* fly east from Cobán along the Cahabón valley to Semuc Champey, orbit above the gorge at 1,500 ft AGL (the ridges either side rise steeply), then turn north over the hills to Inta Northeast. Cruise 5,500 ft. The paved strip is about 1,200 m long with forest around it; expect convective showers in the afternoon.",
+        "uk": "**Сцена 9 — Річка під землею.** Семук-Чампей Томас приберіг для свого шоуріла. У вузькій ущелині в джунглях річка Кахабон зникає під природним вапняковим мостом, а згори на мості лежать сходинки бірюзових купелей, які живлять джерела й струмки. З повітря купелі здаються намальованими на лісі. Андрес двічі проходить над ущелиною на безпечній висоті, закладаючи крен так, щоб камера дивилася просто вниз. Потім пагорби розступаються в низовини півночі — пасовища й ліси, — і група сідає на тихій смузі біля села Інта, щоб заправитися й переночувати в гамаках.\n\n*Навігація:* летіть із Кобана на схід долиною Кахабону до Семук-Чампею, кружляйте над ущелиною на 1500 футах над рельєфом (хребти обабіч круто здіймаються), тоді повертайте на північ над пагорбами до Інта-Нортест. Крейсерська висота 5500 футів. Тверда смуга завдовжки близько 1200 м оточена лісом; по обіді можливі грозові зливи."
+      }
+    },
+    {
+      "from": "MG13",
+      "to": "MGPG",
+      "via": [
+        {
+          "name": { "en": "Laguna Lachuá", "uk": "Лагуна Лачуа" },
+          "lat": 15.9167,
+          "lon": -90.6667,
+          "q": "Q3308988"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The perfect circle.** In the middle of the lowland forest near the Mexican border lies Laguna Lachuá, an almost perfectly round lake of dark blue water inside a national park. It is a karst lake: the ground beneath it is limestone, and the water smells faintly of sulphur. Around it the forest stretches unbroken for miles, home to howler monkeys and tapirs. Lucía wants the circle in the centre of the frame with nothing but trees to every edge, so Andrés climbs high and flies a slow, straight line over the middle. Then a short hop west to Playa Grande on the Chixoy river, here called the Salinas, which forms the border with Mexico.\n\n*Navigation:* fly west across the lowlands, find Laguna Lachuá and pass over its centre at 3,000 ft AGL, then continue west to Playa Grande. Cruise 3,500 ft. Playa Grande has an unpaved runway of about 1,800 m; it can be soft after rain, and the river and Mexico are just to the west, so do not overshoot the border.",
+        "uk": "**Сцена 10 — Ідеальне коло.** Посеред низинного лісу біля мексиканського кордону лежить Лагуна Лачуа — майже ідеально кругле озеро темно-синьої води в національному парку. Це карстове озеро: під ним вапняк, і вода ледь чутно пахне сіркою. Довкола на милі тягнеться суцільний ліс, де живуть ревуни й тапіри. Лусія хоче коло в центрі кадру й нічого, крім дерев, до самих країв, тож Андрес набирає висоту й повільно проходить по прямій над серединою. Потім короткий переліт на захід до Плая-Гранде на річці Чіхой, яку тут звуть Салінас; вона тече кордоном із Мексикою.\n\n*Навігація:* летіть на захід через низовини, знайдіть Лагуну Лачуа й пройдіть над її центром на 3000 футах над рельєфом, тоді далі на захід до Плая-Гранде. Крейсерська висота 3500 футів. У Плая-Гранде ґрунтова смуга близько 1800 м; після дощу вона може розкиснути, а річка й Мексика зовсім поруч на заході — не перелетіть кордон."
+      }
+    },
+    {
+      "from": "MGPG",
+      "to": "MGTK",
+      "via": [
+        {
+          "name": { "en": "Lake Petexbatún", "uk": "Озеро Петешбатун" },
+          "lat": 16.4324,
+          "lon": -90.1873,
+          "q": "Q973897"
+        },
+        {
+          "name": { "en": "Lake Petén Itzá and Flores", "uk": "Озеро Петен-Іца і Флорес" },
+          "lat": 16.9833,
+          "lon": -89.8,
+          "q": "Q1347461"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — The island at the end.** The last scene follows water home. North-east of Playa Grande the Pasión river winds through the forest to Sayaxché, and just south of it lies Lake Petexbatún, surrounded by Maya sites such as Aguateca and Dos Pilas, hidden under the trees. Then the forest opens onto Lake Petén Itzá and the little island town of Flores, its red roofs and church packed onto a hump of land joined to the shore by a causeway. Here stood Nojpetén, capital of the Itza Maya, the last independent Maya kingdom, which fell to the Spanish only in 1697. Tomás films the island in the evening light, and Lucía writes the last line of the shot list: \"Fade to black.\"\n\n*Navigation:* fly north-east along the Pasión river to Lake Petexbatún, then north over the forest to Lake Petén Itzá. Orbit Flores at 1,500 ft, staying clear of Mundo Maya's approach path, and join for the long paved runway on the south shore. Cruise 3,000 ft.",
+        "uk": "**Сцена 11 — Острів наприкінці.** Остання сцена веде додому вздовж води. На північний схід від Плая-Гранде річка Пасьйон в'ється лісом до Саяшче, а трохи південніше лежить озеро Петешбатун, довкола якого під деревами ховаються міста мая, як-от Агуатека й Дос-Пілас. Далі ліс розступається над озером Петен-Іца й острівним містечком Флорес: червоні дахи й церква тісняться на горбку землі, з'єднаному з берегом дамбою. Тут стояв Нохпетен — столиця мая-іца, останнього незалежного царства мая, яке впало під натиском іспанців лише 1697 року. Томас знімає острів у вечірньому світлі, а Лусія записує останній рядок знімального плану: «Затемнення».\n\n*Навігація:* летіть на північний схід уздовж річки Пасьйон до озера Петешбатун, тоді на північ над лісом до озера Петен-Іца. Покружляйте над Флоресом на 1500 футах, не заходячи на глісаду аеропорту Мундо-Мая, і заходьте на довгу тверду смугу на південному березі. Крейсерська висота 3000 футів."
+      }
+    }
+  ],
+  "sources": []
+}

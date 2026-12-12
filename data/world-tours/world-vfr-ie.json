@@ -1,0 +1,216 @@
+{
+  "id": "world-vfr-ie",
+  "countries": ["IE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Ireland: Shot from Above",
+    "uk": "Ірландія: Знято з неба"
+  },
+  "summary": {
+    "en": "A small film crew has nine flying days to shoot the aerial scenes of a documentary about Ireland. From the cliffs of Donegal down the Wild Atlantic Way to Kerry, then east through the castles of Munster, the monasteries of the midlands and the Boyne valley, where the oldest story of the island began.",
+    "uk": "Невелика знімальна група має дев'ять льотних днів, щоб зняти повітряні сцени документального фільму про Ірландію. Від скель Донеголу вниз Диким атлантичним шляхом до Керрі, а тоді на схід — повз замки Манстера, монастирі серця країни й долину Бойну, де почалася найдавніша історія острова."
+  },
+  "story": {
+    "en": "The documentary has a title, a budget that is far too small and a director who will not compromise. Gráinne Ní Bhriain wants the whole of Ireland in ninety minutes, and she wants it from the air: \"People have seen the cliffs from the ground a thousand times. I want them to see the island the way the birds and the first aviators saw it.\"\n\nHer crew is two people. Declan, the pilot, flies a high-wing four-seater out of a midlands airfield and knows every grass strip in the country. Siobhán, the camera operator, has a gyro-stabilised camera bolted to the open window frame, a hat pulled over her ears and a list of shots three pages long.\n\nThe script follows the island's story from the edges to the heart. It begins in the far north-west, among the mountains of Donegal and under Ben Bulben, and runs down the Atlantic coast past Croagh Patrick and Kylemore, the bog near Clifden where Alcock and Brown ended the first non-stop transatlantic flight in 1919, the Aran Islands, the Cliffs of Moher and the lakes of Killarney. Then it turns inland through Cahir and the Rock of Cashel to Viking Waterford, Kilkenny and St Kevin's Glendalough, to the great telescope of Birr and the monastery of Clonmacnoise on the Shannon. The last scene is the oldest: Tara and Newgrange in the valley of the Boyne, built before the pyramids.\n\nEvery leg is a scene of the film. Fly them in order, keep the wings level when Siobhán is shooting, and bring the footage home.",
+    "uk": "У документального фільму є назва, геть замалий бюджет і режисерка, що не йде на компроміси. Ґранє Ні Вріен хоче вмістити всю Ірландію в дев'яносто хвилин — і зняти її з повітря: «Скелі з землі люди бачили тисячу разів. Я хочу, щоб вони побачили острів таким, яким його бачили птахи й перші авіатори».\n\nЇї група — двоє людей. Деклан, пілот, літає на чотиримісному високоплані з аеродрому в центрі країни і знає кожну трав'яну смугу в Ірландії. Шивон, операторка, прикрутила до рами відчиненого вікна камеру з гіростабілізатором, натягла шапку на вуха й тримає список кадрів на три сторінки.\n\nСценарій веде історію острова від країв до серця. Він починається на далекому північному заході, серед гір Донеголу та під Бен-Балбеном, і йде вниз атлантичним узбережжям повз Кроа-Патрік і Кайлмор, повз болото біля Кліфдена, де 1919 року Алкок і Браун завершили перший безпосадковий переліт через Атлантику, повз Аранські острови, скелі Мохер і озера Кілларні. Далі він повертає вглиб країни — через Кейр і Скелю Кашел до вікінзького Вотерфорда, Кілкенні та Глендалоха святого Кевіна, до великого телескопа в Бірі й монастиря Клонмакнойс на Шенноні. Остання сцена — найдавніша: Тара і Ньюгрейндж у долині Бойну, збудовані раніше за піраміди.\n\nКожен етап — сцена фільму. Пролетіть їх по черзі, тримайте крила рівно, коли Шивон знімає, і привезіть матеріал додому."
+  },
+  "legs": [
+    {
+      "from": "EIDL",
+      "to": "EISG",
+      "via": [
+        {
+          "name": { "en": "Glenveagh National Park", "uk": "Національний парк Ґленвей" },
+          "lat": 55.0167,
+          "lon": -8.05,
+          "q": "Q140033"
+        },
+        {
+          "name": { "en": "Donegal Castle", "uk": "Замок Донегол" },
+          "lat": 54.655,
+          "lon": -8.111,
+          "q": "Q3662597"
+        },
+        {
+          "name": { "en": "Ben Bulben", "uk": "Бен-Балбен" },
+          "lat": 54.3667,
+          "lon": -8.4667,
+          "q": "Q816458"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The wild north-west.** The film opens on Errigal, the quartzite cone that is Donegal's highest mountain, and the empty glens of Glenveagh National Park beside it, with a Victorian castle hidden on the shore of a lough. Siobhán wants the mountain in morning light, so Declan is airborne from Carrickfinn at dawn.\n\nSouth through the Blue Stack Mountains to the town of Donegal and the tower house of the O'Donnell chieftains on the River Eske. Then the shot Gráinne has been dreaming of: Ben Bulben, the flat-topped mountain over Sligo Bay, with W. B. Yeats's grave in the churchyard of Drumcliff beneath it.\n\n*Navigation:* from Donegal Airport (Carrickfinn) fly east, passing south of Errigal (do not overfly the summit), over Glenveagh, then south through the Barnesmore Gap to Donegal town. Follow the coast of Donegal Bay south-west past Bundoran and pass along the northern side of Ben Bulben at 2,500 ft. Sligo airport is at Strandhill on the coast west of the town; paved runway, ending close to the sea.",
+        "uk": "**Сцена 1 — Дикий північний захід.** Фільм відкривається Еррігалом — кварцитовим конусом, найвищою горою Донеголу, — і порожніми долинами національного парку Ґленвей поруч, де на березі озера захований вікторіанський замок. Шивон хоче гору в ранковому світлі, тож Деклан злітає з Каррікфінна на світанку.\n\nНа південь через гори Блу-Стек до містечка Донегол і баштового замку вождів О'Доннеллів над річкою Еске. А тоді кадр, про який мріяла Ґранє: Бен-Балбен, гора з пласкою вершиною над затокою Слайго, а під нею, на цвинтарі в Драмкліффі, могила В. Б. Єйтса.\n\n*Навігація:* з аеропорту Донегол (Каррікфінн) летіть на схід, південніше Еррігала (не над вершиною), над Ґленвеєм, далі на південь через ущелину Барнсмор до Донегола. Уздовж берега затоки Донегол на південний захід повз Бандоран, і пройдіть уздовж північного боку Бен-Балбена на 2500 футах. Аеропорт Слайго — у Страндгіллі на узбережжі, на захід від міста; бетонна смуга закінчується біля самого моря."
+      }
+    },
+    {
+      "from": "EISG",
+      "to": "EICA",
+      "via": [
+        {
+          "name": { "en": "Croagh Patrick", "uk": "Кроа-Патрік" },
+          "lat": 53.7595,
+          "lon": -9.6584,
+          "q": "Q628687"
+        },
+        {
+          "name": { "en": "Kylemore Abbey", "uk": "Абатство Кайлмор" },
+          "lat": 53.5617,
+          "lon": -9.8893,
+          "q": "Q132220"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The holy mountain and the bog.** Across Mayo to Clew Bay, scattered with drowned drumlin islands, and Croagh Patrick above it, the mountain where St Patrick is said to have fasted for forty days. On the last Sunday of July thousands of pilgrims climb it, some barefoot.\n\nThen into Connemara: Kylemore Abbey, a Victorian castle on the shore of a lake under a wooded mountain, home of Benedictine nuns since 1920. Off the right wing lies Clifden, and south of it the Derrygimlagh bog where, on 15 June 1919, John Alcock and Arthur Whitten Brown landed their Vickers Vimy nose-first after the first non-stop flight across the Atlantic, from Newfoundland. Siobhán films the bog for a long time. \"It looks like nothing,\" says Declan. \"That's the point,\" says Gráinne.\n\n*Navigation:* south-west from Sligo across Mayo, passing east of Knock's zone, to Clew Bay; pass Croagh Patrick on its northern side at 3,000 ft (do not overfly the summit). Continue south-west over Killary Harbour to Kylemore, then south-east across the bogs to Connemara airfield at Inverin. Short paved runway near the coast.",
+        "uk": "**Сцена 2 — Свята гора і болото.** Через Мейо до затоки Клу-Бей, всіяної затопленими острівцями-драмлінами, і над нею — Кроа-Патрік, гора, де, за переказом, сорок днів постив святий Патрик. Останньої неділі липня на неї сходять тисячі прочан, дехто босоніж.\n\nДалі — Коннемара: абатство Кайлмор, вікторіанський замок на березі озера під лісистою горою, де з 1920 року живуть черниці-бенедиктинки. Праворуч від крила — Кліфден, а на південь від нього болото Деррігімла, де 15 червня 1919 року Джон Алкок і Артур Віттен Браун посадили свій «Віккерс Вімі» носом у торф після першого безпосадкового перельоту через Атлантику з Ньюфаундленду. Шивон довго знімає болото. «Тут нема на що дивитися», — каже Деклан. «У тім-то й річ», — відповідає Ґранє.\n\n*Навігація:* із Слайго на південний захід через Мейо, оминаючи зі сходу зону аеропорту Нок, до затоки Клу-Бей; Кроа-Патрік проходьте з півночі на 3000 футах (не над вершиною). Далі на південний захід над фіордом Кілларі до Кайлмора, потім на південний схід над болотами до аеродрому Коннемара в Інверіні. Коротка бетонна смуга біля узбережжя."
+      }
+    },
+    {
+      "from": "EICA",
+      "to": "EIKY",
+      "via": [
+        { "airport": "EIIM", "action": "touch-and-go", "lat": 53.1069, "lon": -9.6531 },
+        {
+          "name": { "en": "Cliffs of Moher", "uk": "Скелі Мохер" },
+          "lat": 52.9715,
+          "lon": -9.4309
+        },
+        {
+          "name": { "en": "Loop Head", "uk": "Мис Луп-Гед" },
+          "lat": 52.5608,
+          "lon": -9.9306
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The edge of Europe.** The Aran Islands lie across the mouth of Galway Bay like stepping stones of grey limestone, divided into thousands of tiny fields by dry-stone walls. On Inishmore the prehistoric fort of Dún Aonghasa stands on the very edge of a sheer cliff. Declan does a touch-and-go on the island's short strip just so Siobhán can film the walls racing past at wheel height.\n\nAcross the sound to the Cliffs of Moher, rising more than 200 metres straight out of the Atlantic, and down the Clare coast to Loop Head, where a lighthouse marks the mouth of the Shannon. Then across the estuary into Kerry.\n\n*Navigation:* from Connemara fly south-west across the sound to Inishmore; touch-and-go on the short paved strip (watch for crosswind and birds). Continue south-east to the Cliffs of Moher, staying offshore and at least 1,000 ft above the cliff top, then follow the Clare coast south-west to Loop Head. Cross the Shannon estuary (Shannon's zone lies to the east) to Kerry airport at Farranfore; long paved runway.",
+        "uk": "**Сцена 3 — Край Європи.** Аранські острови лежать упоперек гирла затоки Голвей, мов каміння для переходу через потік: сірий вапняк, поділений сухими кам'яними мурами на тисячі крихітних полів. На Інішморі над самим краєм прямовисної скелі стоїть доісторичний форт Дун-Енгус. Деклан робить торкання й зліт на короткій острівній смузі лише для того, щоб Шивон зняла мури, які мчать повз на висоті коліс.\n\nЧерез протоку до скель Мохер, що здіймаються понад 200 метрів просто з Атлантики, і вниз узбережжям Клера до мису Луп-Гед, де маяк позначає гирло Шеннону. Далі через естуарій у Керрі.\n\n*Навігація:* з Коннемари на південний захід через протоку до Інішмора; торкання й зліт на короткій бетонній смузі (зважайте на боковий вітер і птахів). Далі на південний схід до скель Мохер — над морем і щонайменше на 1000 футів вище краю скелі, — потім берегом Клера на південний захід до Луп-Геда. Перетніть естуарій Шеннону (зона аеропорту Шеннон — на сході) до аеропорту Керрі у Фарранфорі; довга бетонна смуга."
+      }
+    },
+    {
+      "from": "EIKY",
+      "to": "XEI001Q",
+      "via": [
+        {
+          "name": { "en": "Ross Castle", "uk": "Замок Росс" },
+          "lat": 52.041,
+          "lon": -9.531,
+          "q": "Q1855987"
+        },
+        {
+          "name": { "en": "Whiddy Island", "uk": "Острів Відді" },
+          "lat": 51.6894,
+          "lon": -9.5003,
+          "q": "Q2038045"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The lakes of Killarney.** Killarney National Park was the first national park in Ireland, created in 1932 when the Muckross estate was given to the nation. From the air it is a jigsaw of lakes, oak woods and mountains, with Ross Castle, a fifteenth-century tower house, standing on the shore of Lough Leane. Behind it rise MacGillycuddy's Reeks and Carrauntoohil, the highest mountain in Ireland.\n\nSouth over the mountain passes to Bantry Bay, one of the deepest natural harbours in Europe, with Whiddy Island in the middle of it, and then east along the coast of West Cork to Clonakilty. The Wild Atlantic Way ends nearby at Kinsale; tonight the crew watch the first rough cut on a laptop in a pub.\n\n*Navigation:* from Kerry fly south to Killarney and pass over Lough Leane and Ross Castle at 2,500 ft, keeping the Reeks well to the west. Continue south over the hills (above 2,000 ft high ground — watch the cloud) to Bantry Bay and Whiddy Island, then east along the coast to Clonakilty. Grass strip; check its condition after rain.",
+        "uk": "**Сцена 4 — Озера Кілларні.** Національний парк Кілларні став першим національним парком Ірландії: його створили 1932 року, коли маєток Макросс передали державі. З повітря це мозаїка озер, дубових лісів і гір, а на березі озера Лох-Лейн стоїть замок Росс — баштовий будинок XV століття. За ним здіймаються хребет Макгіллікаддіз-Рікс і Каррантухіл, найвища гора Ірландії.\n\nНа південь через гірські перевали до затоки Бантрі, однієї з найглибших природних гаваней Європи, з островом Відді посередині, а тоді на схід узбережжям Західного Корка до Клонакілті. Дикий атлантичний шлях закінчується неподалік, у Кінсейлі; увечері група дивиться перший чорновий монтаж на ноутбуці в пабі.\n\n*Навігація:* з Керрі на південь до Кілларні, пройдіть над Лох-Лейн і замком Росс на 2500 футах, лишаючи Рікс далеко на заході. Далі на південь над пагорбами (рельєф вище 2000 футів — стежте за хмарністю) до затоки Бантрі й острова Відді, потім на схід уздовж берега до Клонакілті. Трав'яна смуга; після дощу перевірте її стан."
+      }
+    },
+    {
+      "from": "XEI001Q",
+      "to": "EIWF",
+      "via": [
+        {
+          "name": { "en": "Cahir Castle", "uk": "Замок Кейр" },
+          "lat": 52.3745,
+          "lon": -7.9272,
+          "q": "Q764573"
+        },
+        {
+          "name": { "en": "Rock of Cashel", "uk": "Скеля Кашел" },
+          "lat": 52.52,
+          "lon": -7.89,
+          "q": "Q1255597"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The kings of Munster.** The film turns inland. North-east across the hills of Cork, past the Galtee Mountains, to Cahir, where one of the largest castles in Ireland stands on a rock island in the River Suir.\n\nA few miles north, the Rock of Cashel rises out of the Golden Vale: a limestone outcrop crowned with a round tower, a roofless Gothic cathedral and Cormac's Chapel. This was the seat of the kings of Munster, and legend says St Patrick came here to convert the king. Siobhán films it from four sides as the light changes.\n\nThen down the valley of the Suir to Waterford, founded by the Vikings in the tenth century and the oldest city in Ireland.\n\n*Navigation:* from Clonakilty fly north-east, keeping west and north of Cork's control zone, across the Blackwater valley to Cahir; the Galtee Mountains rise above 3,000 ft to the west. Continue north to Cashel, circle the Rock at 2,000 ft, then follow the Suir east past Carrick-on-Suir to Waterford. Waterford airport lies south-east of the city; long paved runway.",
+        "uk": "**Сцена 5 — Королі Манстера.** Фільм повертає вглиб країни. На північний схід над пагорбами Корка, повз гори Голті, до Кейра, де на скелястому острові посеред річки Шур стоїть один із найбільших замків Ірландії.\n\nЗа кілька миль на північ із Золотої долини здіймається Скеля Кашел: вапнякова скеля з круглою вежею, готичним собором без даху й каплицею Кормака. Тут була резиденція королів Манстера, і, за легендою, сюди приходив святий Патрик навертати короля. Шивон знімає скелю з чотирьох боків, поки змінюється світло.\n\nДалі долиною Шуру до Вотерфорда, заснованого вікінгами в X столітті, — найстарішого міста Ірландії.\n\n*Навігація:* з Клонакілті на північний схід, оминаючи із заходу й півночі контрольовану зону Корка, через долину Блеквотера до Кейра; на заході гори Голті здіймаються понад 3000 футів. Далі на північ до Кашела, обійдіть Скелю колом на 2000 футах, потім уздовж Шуру на схід повз Каррік-он-Шур до Вотерфорда. Аеропорт Вотерфорд — на південному сході від міста; довга бетонна смуга."
+      }
+    },
+    {
+      "from": "EIWF",
+      "to": "EIHN",
+      "via": [
+        {
+          "name": { "en": "Kilkenny Castle", "uk": "Замок Кілкенні" },
+          "lat": 52.6503,
+          "lon": -7.2492,
+          "q": "Q2453267"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The marble city.** North up the valley of the Nore to Kilkenny, a medieval town of black limestone streets, cathedral and abbey. The great castle on the river bend was the seat of the Butler family, earls and dukes of Ormonde, for nearly six centuries after they bought it in 1391.\n\nGráinne wants the castle and its long lawn shot in a single smooth arc, and it takes Declan three tries to get the turn perfect. Then east over the farmland of Carlow, with the long ridge of Mount Leinster and the Blackstairs to the south, to Hacketstown in the foothills of the Wicklow Mountains, where the crew sleep in a farmhouse beside the strip.\n\n*Navigation:* from Waterford fly north up the Nore valley via Thomastown to Kilkenny; pass the castle at 1,500 ft above the town, keeping the turn wide. Then east-north-east across the Barrow valley near Carlow to Hacketstown. Cruise 2,000 ft. Hacketstown is a grass strip on rising ground; the Wicklow hills climb steeply to the north-east.",
+        "uk": "**Сцена 6 — Мармурове місто.** На північ долиною Нору до Кілкенні — середньовічного міста з вулицями з чорного вапняку, собором і абатством. Великий замок на вигині річки майже шість століть був резиденцією родини Батлерів, графів і герцогів Ормонд, відколи вони купили його 1391 року.\n\nҐранє хоче зняти замок і його довгий газон однією плавною дугою, і Деклан лише з третьої спроби робить ідеальний віраж. Далі на схід над полями Карлоу — на півдні довгий хребет Маунт-Ленстер і гори Блекстерз — до Гекетстауна в передгір'ї Віклоу, де група ночує на фермі біля смуги.\n\n*Навігація:* з Вотерфорда на північ долиною Нору через Томастаун до Кілкенні; замок проходьте на 1500 футах над містом, віраж широкий. Потім на схід-північний схід через долину Барроу біля Карлоу до Гекетстауна. Крейсерська висота 2000 футів. Гекетстаун — трав'яна смуга на підйомі; на північному сході круто здіймаються пагорби Віклоу."
+      }
+    },
+    {
+      "from": "EIHN",
+      "to": "EIBR",
+      "via": [
+        {
+          "name": { "en": "Glendalough", "uk": "Глендалох" },
+          "lat": 53.0103,
+          "lon": -6.3275,
+          "q": "Q691153"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The valley of two lakes.** Glendalough lies deep in the Wicklow Mountains: a glacial valley with an upper and a lower lake, and beside them the monastic city founded by St Kevin in the sixth century. Its round tower, about thirty metres tall, still stands among the ruined churches and the yew trees.\n\nSiobhán films it from high above, the valley shaped like a sword cut in the hills. Then a long, quiet flight west across the flat heart of Ireland — the plains of Kildare, the brown bogs of Offaly — to Birr. In the castle demesne at Birr the third Earl of Rosse built the Leviathan in 1845, a telescope with a six-foot mirror that remained the largest in the world for more than seventy years.\n\n*Navigation:* from Hacketstown fly north-east into the Wicklow Mountains to Glendalough, staying above 3,000 ft over the high ground and clear of Lugnaquilla. Turn west across the plains past the Curragh, keeping south of Dublin's controlled airspace, and over the Offaly bogs to Birr. Cruise 2,500 ft. Birr is a grass airfield close to the town and castle.",
+        "uk": "**Сцена 7 — Долина двох озер.** Глендалох лежить глибоко в горах Віклоу: льодовикова долина з верхнім і нижнім озерами, а біля них монастирське місто, засноване святим Кевіном у VI столітті. Його кругла вежа, заввишки близько тридцяти метрів, досі стоїть серед зруйнованих церков і тисів.\n\nШивон знімає долину з висоти: вона схожа на слід меча, що розсік пагорби. Далі довгий тихий переліт на захід через рівне серце Ірландії — рівнини Кілдера, бурі болота Оффалі — до Біра. У маєтку замку Бір третій граф Росс збудував 1845 року «Левіафан» — телескоп із шестифутовим дзеркалом, що понад сімдесят років залишався найбільшим у світі.\n\n*Навігація:* з Гекетстауна на північний схід у гори Віклоу до Глендалоха, над високим рельєфом не нижче 3000 футів і осторонь Лагнаквілли. Поверніть на захід над рівнинами повз Каррах, тримаючись на південь від контрольованого простору Дубліна, і над болотами Оффалі до Біра. Крейсерська висота 2500 футів. Бір — трав'яний аеродром біля міста й замку."
+      }
+    },
+    {
+      "from": "EIBR",
+      "to": "EIAB",
+      "via": [
+        {
+          "name": { "en": "Clonmacnoise", "uk": "Клонмакнойс" },
+          "lat": 53.3239,
+          "lon": -7.9911,
+          "q": "Q927223"
+        },
+        {
+          "name": { "en": "Lough Ree", "uk": "Лох-Рі" },
+          "lat": 53.5,
+          "lon": -7.9667,
+          "q": "Q608133"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — The river of monks.** North to the Shannon, the longest river in Ireland, winding slowly through wide water meadows. On its east bank stands Clonmacnoise, founded by St Ciarán in the sixth century, one of the great monastic schools of early medieval Europe: round towers, high crosses and the ruins of seven churches on a ridge above the river.\n\nUpstream the Shannon opens into Lough Ree, a long lake full of wooded islands. Siobhán's camera battery dies over the lake, and Declan circles patiently while she swaps it with frozen fingers. Abbeyshrule, a friendly grass-and-tarmac airfield beside the Royal Canal, is Declan's home field; tonight the crew eat in his kitchen.\n\n*Navigation:* from Birr fly north to the Shannon and follow it upstream past Shannonbridge to Clonmacnoise on the east bank; pass at 1,500 ft. Continue north past Athlone (keep clear of the town) along Lough Ree, then turn east to Abbeyshrule. Cruise 1,500–2,000 ft. Abbeyshrule: short paved runway, trees at both ends.",
+        "uk": "**Сцена 8 — Річка ченців.** На північ до Шеннону, найдовшої річки Ірландії, що повільно звивається широкими заплавними луками. На її східному березі стоїть Клонмакнойс, заснований святим К'яраном у VI столітті, — одна з великих монастирських шкіл ранньосередньовічної Європи: круглі вежі, високі хрести й руїни семи церков на гряді над рікою.\n\nВище за течією Шеннон розливається в Лох-Рі — довге озеро, повне лісистих островів. Над озером у камери Шивон сідає батарея, і Деклан терпляче кружляє, поки вона змерзлими пальцями міняє її. Аббішрул — привітний аеродром біля Королівського каналу — домашній для Деклана; увечері група вечеряє в нього на кухні.\n\n*Навігація:* з Біра на північ до Шеннону і вгору за течією повз Шеннонбрідж до Клонмакнойса на східному березі; проходьте на 1500 футах. Далі на північ повз Атлон (не над містом) уздовж Лох-Рі, потім на схід до Аббішрула. Крейсерська висота 1500–2000 футів. Аббішрул — коротка бетонна смуга, дерева з обох кінців."
+      }
+    },
+    {
+      "from": "EIAB",
+      "to": "XEI001A",
+      "via": [
+        {
+          "name": { "en": "Abbey of Kells", "uk": "Келлське абатство" },
+          "lat": 53.7262,
+          "lon": -6.8791,
+          "q": "Q2363280"
+        },
+        {
+          "name": { "en": "Hill of Tara", "uk": "Пагорб Тара" },
+          "lat": 53.5797,
+          "lon": -6.6119
+        },
+        {
+          "name": { "en": "Newgrange", "uk": "Ньюгрейндж" },
+          "lat": 53.6947,
+          "lon": -6.4755
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — Before the pyramids.** The final scene goes back to the beginning. East over the lakes of Westmeath to Kells, whose monastery gave its name to the Book of Kells, the illuminated Gospel book now kept in Trinity College Dublin. Then the Hill of Tara, a low green hill with grassy earthworks, the legendary seat of the High Kings of Ireland.\n\nAnd last, in a bend of the Boyne, Newgrange: a great round passage tomb faced with white quartz, built around 3200 BC — older than Stonehenge and the pyramids of Giza. At the winter solstice the rising sun shines along its passage into the inner chamber. Siobhán films it as the sun drops low. Gráinne, watching the monitor, says nothing at all — which, Declan has learned, means the film is finished.\n\n*Navigation:* from Abbeyshrule fly east past Lough Derravaragh and Lough Lene to Kells, then south-east to the Hill of Tara. Turn north-east to the Boyne valley and pass Newgrange at 1,500 ft without circling low (World Heritage Site, Brú na Bóinne). Dublin's controlled airspace begins to the south-east — stay below and outside it. Dowth Hall is a private grass strip just east of Newgrange.",
+        "uk": "**Сцена 9 — Раніше за піраміди.** Фінальна сцена повертається до початку. На схід над озерами Вестміту до Келлса, чий монастир дав назву Келлській книзі — ілюмінованому Євангелію, що нині зберігається в Трініті-коледжі в Дубліні. Далі пагорб Тара — невисокий зелений пагорб із трав'янистими валами, легендарна резиденція верховних королів Ірландії.\n\nІ насамкінець, на вигині Бойну, Ньюгрейндж: великий круглий коридорний курган, облицьований білим кварцом, збудований близько 3200 року до н. е. — раніше за Стоунгендж і піраміди Гізи. У день зимового сонцестояння світло сонця, що сходить, проходить коридором аж до внутрішньої камери. Шивон знімає курган, коли сонце хилиться низько. Ґранє дивиться в монітор і не каже ні слова — а це, як уже знає Деклан, означає, що фільм готовий.\n\n*Навігація:* з Аббішрула на схід повз озера Дерраварра й Лох-Лейн до Келлса, потім на південний схід до пагорба Тара. Поверніть на північний схід до долини Бойну і пройдіть Ньюгрейндж на 1500 футах, не кружляючи низько (пам'ятка Світової спадщини Бру-на-Бойне). На південному сході починається контрольований простір Дубліна — тримайтеся під ним і поза ним. Даут-Голл — приватна трав'яна смуга одразу на схід від Ньюгрейнджа."
+      }
+    }
+  ],
+  "sources": []
+}

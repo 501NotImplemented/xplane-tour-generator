@@ -1,0 +1,145 @@
+{
+  "id": "world-vfr-ml",
+  "countries": ["ML", "GN", "BF"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Mali: The Griot's River",
+    "uk": "Малі: Ріка гріота"
+  },
+  "summary": {
+    "en": "An old griot, keeper of the songs of the Mali Empire, wants to sing them one last time along the river that carried them. His granddaughter flies him down the Niger country from the river's young waters in Guinea through Bamako, the balafon towns and the mud mosque of Djenné to Timbuktu — seven verses, seven flights.",
+    "uk": "Старий гріот, хранитель пісень імперії Малі, хоче востаннє проспівати їх уздовж ріки, яка їх несла. Онука везе його краєм Нігеру — від молодих вод ріки в Гвінеї через Бамако, міста балафона й глиняну мечеть Дженне до Тімбукту: сім куплетів, сім перельотів."
+  },
+  "story": {
+    "en": "In the Manding lands, history is not written; it is sung. For eight hundred years the griots — the *djeli* — have carried the story of Sundiata Keita, the lion king who founded the Mali Empire in the thirteenth century, from father to son, together with the names of the families, the deeds of the kings and the proverbs of the river.\n\nDjeli Mamadou Kouyaté has sung that story at weddings and naming ceremonies for sixty years. Now his voice is tired, and he has decided to sing the whole epic one last time, not in a courtyard but along the river itself: the Niger, the great road of the old empire, which rises in the hills of Guinea and curves north-east across Mali to the edge of the Sahara before turning south to the sea.\n\nHis granddaughter Awa is a pilot with a flying school in Bamako. She knows the songs only in pieces, the way young people do. So she makes him an offer: she will fly him from the young river to Timbuktu, and at every stop he will sing one verse and she will record it. The aircraft is small, the distances in this country are large and the airfields few, so the route bends where the river cannot be followed — through the balafon country of Sikasso and across the border to Bobo-Dioulasso — before it finds the water again in the inner delta.\n\nEach leg is a verse of the song: the gold of Bouré, the crocodile river of Bamako, the walls of Sikasso, the waterfalls of Banfora, the mosque of Djenné, the port of Mopti and, at the end, the city of Mansa Musa. Fly the verses in order. The kora is in the back seat.",
+    "uk": "У мандінгських землях історію не пишуть — її співають. Вісімсот років гріоти, *джелі*, передають від батька до сина оповідь про Сундіату Кейту, царя-лева, який у XIII столітті заснував імперію Малі, а з нею — імена родів, діяння царів і прислів'я ріки.\n\nДжелі Мамаду Куяте шістдесят років співав цю оповідь на весіллях і родинних святах. Тепер його голос утомився, і він вирішив проспівати весь епос востаннє — не на подвір'ї, а вздовж самої ріки: Нігеру, великого шляху давньої імперії, що бере початок у пагорбах Гвінеї й дугою тече на північний схід через Малі аж до краю Сахари, а тоді повертає на південь, до моря.\n\nЙого онука Ава — пілотеса льотної школи в Бамако. Пісні вона знає лише уривками, як знає їх молодь. Тож вона пропонує дідові: довезе його від молодої ріки до Тімбукту, а на кожній зупинці він проспіває один куплет, і вона його запише. Літак маленький, відстані в цій країні великі, а аеродромів мало, тож маршрут відходить від ріки там, де за нею не пролетіти, — через край балафона Сікассо і за кордон до Бобо-Діуласо, — аж поки знову не знаходить воду у внутрішній дельті.\n\nКожен етап — куплет пісні: золото Буре, крокодилова ріка Бамако, мури Сікассо, водоспади Банфори, мечеть Дженне, порт Мопті і, наприкінці, місто Манси Муси. Летіть куплети по черзі. Кора лежить на задньому сидінні."
+  },
+  "legs": [
+    {
+      "from": "GUFH",
+      "to": "XGU0003",
+      "via": [
+        {
+          "name": { "en": "Upper Niger National Park", "uk": "Національний парк Верхнього Нігеру" },
+          "lat": 10.5,
+          "lon": -10.2,
+          "q": "Q2944459"
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 1 — The young river.** The song begins where the river begins. Faranah, in the hills of Guinea, lies on the Niger only a short way from its source, where it is still a narrow brown stream between forest banks. Mamadou dips his hand in the water before take-off and sings the opening of the epic: the names of the ancestors, the prophecy of a lion king born to a buffalo woman. Then they follow the river north-east over the Upper Niger National Park, a wilderness of forest and savanna, to Siguiri, where the gold of Bouré once filled the treasury of the Mali Empire.\n\n*Navigation:* depart Faranah and follow the Niger north-east over the forest and savanna of Upper Niger National Park; the river is your line all the way. Cruise 4,500 ft; low hills on both sides. Siguiri has an unpaved runway of about 1,500 m close to the town at the meeting of the Niger and the Tinkisso; watch for gold-digging pits and people on the surrounding ground.",
+        "uk": "**Куплет 1 — Молода ріка.** Пісня починається там, де починається ріка. Фарана в пагорбах Гвінеї стоїть на Нігері недалеко від його витоку, де він ще вузький бурий потік між лісистими берегами. Перед зльотом Мамаду занурює руку у воду й співає початок епосу: імена предків, пророцтво про царя-лева, якого народить жінка-буйволиця. Потім вони летять уздовж ріки на північний схід над Національним парком Верхнього Нігеру, диким краєм лісу й савани, до Сігірі, де колись золото Буре наповнювало скарбницю імперії Малі.\n\n*Навігація:* від Фарани летіть уздовж Нігеру на північний схід над лісами й саваною Національного парку Верхнього Нігеру; ріка — ваш орієнтир усю дорогу. Крейсерська висота 4500 футів; обабіч невисокі пагорби. Сігірі має ґрунтову смугу близько 1500 м біля міста, при злитті Нігеру й Тінкіссо; стежте за ямами золотошукачів і людьми на землі довкола."
+      }
+    },
+    {
+      "from": "XGU0003",
+      "to": "GABS",
+      "via": [
+        {
+          "name": { "en": "Niani", "uk": "Ніані" },
+          "lat": 11.38,
+          "lon": -8.38
+        },
+        {
+          "name": { "en": "Lake Sélingué", "uk": "Озеро Селінге" },
+          "lat": 11.6167,
+          "lon": -8.2333,
+          "q": "Q2723824"
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 2 — The lion's city.** East of Siguiri, on the Sankarani River, lies the village of Niani, named by tradition as the capital of Sundiata's empire. Nothing of the royal city is visible from the air, only fields and a riverbank, but Mamadou asks Awa to circle, and he sings of the exile who came home to unite the Manding clans. A little downstream the Sankarani has been dammed to form Lake Sélingué, a wide blue water with fishing villages on its shores. Then north to Bamako, whose name, people say, means \"crocodile river\" in Bambara, the city where Awa learned to fly.\n\n*Navigation:* fly east from Siguiri to Niani on the Sankarani, then north-east along the river to the dam of Lake Sélingué, and north across the border to Bamako. Cruise 4,500 ft. Bamako-Sénou is a large controlled airport south of the city and the Niger: contact approach in good time, expect airline traffic, and keep 1,500 ft above the city.",
+        "uk": "**Куплет 2 — Місто лева.** На схід від Сігірі, на річці Санкарані, лежить село Ніані — традиція називає його столицею імперії Сундіати. З повітря від царського міста не видно нічого, лише поля й берег ріки, але Мамаду просить Аву зробити коло й співає про вигнанця, що повернувся додому й об'єднав мандінгські роди. Трохи нижче за течією Санкарані перегородили греблею, і постало озеро Селінге — широка синя вода з рибальськими селами на берегах. Далі на північ до Бамако, назва якого, кажуть, бамбарською означає «крокодилова ріка», — міста, де Ава навчилася літати.\n\n*Навігація:* від Сігірі летіть на схід до Ніані на Санкарані, далі на північний схід уздовж ріки до греблі озера Селінге і на північ через кордон до Бамако. Крейсерська висота 4500 футів. Бамако-Сену — великий аеропорт із диспетчерським контролем на південь від міста й Нігеру: виходьте на зв'язок із підходом заздалегідь, зважайте на рейсові літаки й тримайтеся 1500 футів над містом."
+      }
+    },
+    {
+      "from": "GABS",
+      "to": "GASO",
+      "via": [
+        {
+          "name": { "en": "Dioïla", "uk": "Діоїла" },
+          "lat": 12.49,
+          "lon": -6.8
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 3 — The balafon walls.** From Bamako the river runs north-east to Ségou, but there is nowhere to land on its banks, so Awa turns south-east into the green farmland of the south, the cotton and mango country. The longest flight of the journey passes Dioïla on the Baoulé River and crosses wide plains to Sikasso, the old capital of the Kénédougou kingdom, whose earthen walls held out until 1898. Sikasso is also the home of the balafon, the wooden xylophone of the Manding, and in the evening a local player joins Mamadou. The third verse is the longest: the war of Sundiata and the sorcerer king Soumaoro.\n\n*Navigation:* depart Bamako to the east, pass Dioïla and its river, then turn south-east over farmland and scattered woodland to Sikasso. Cruise 5,500 ft. This is a long leg over country with few landmarks — check your fuel before departure and use the GPS. Sikasso has a paved runway of about 1,600 m north of the town.",
+        "uk": "**Куплет 3 — Мури балафона.** Від Бамако ріка тече на північний схід до Сегу, та на її берегах ніде сісти, тож Ава повертає на південний схід, у зелені поля півдня — край бавовни й манго. Найдовший переліт подорожі проходить повз Діоїлу на річці Бауле й перетинає широкі рівнини до Сікассо, давньої столиці царства Кенедугу, глиняні мури якої трималися до 1898 року. Сікассо — ще й батьківщина балафона, дерев'яного ксилофона мандінго, і ввечері до Мамаду приєднується місцевий музикант. Третій куплет найдовший: війна Сундіати з царем-чаклуном Сумаоро.\n\n*Навігація:* від Бамако беріть на схід, пройдіть повз Діоїлу та її ріку, далі поверніть на південний схід над полями й рідколіссям до Сікассо. Крейсерська висота 5500 футів. Це довгий етап над краєм, де мало орієнтирів: перевірте пальне перед вильотом і користуйтеся GPS. Сікассо має бетонну смугу близько 1600 м на північ від міста."
+      }
+    },
+    {
+      "from": "GASO",
+      "to": "DFOO",
+      "via": [
+        {
+          "name": { "en": "Lake Tengrela", "uk": "Озеро Тенгрела" },
+          "lat": 10.6333,
+          "lon": -4.85,
+          "q": "Q1253262"
+        },
+        {
+          "name": { "en": "Karfiguéla Falls", "uk": "Водоспади Карфігуела" },
+          "lat": 10.7223,
+          "lon": -4.821,
+          "q": "Q954384"
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 4 — Water over stone.** The song does not stop at borders, Mamadou says, because the Manding world never did. They cross into Burkina Faso and fly over the sandstone country around Banfora. Lake Tengrela is a quiet lake where hippos live close to the villages, and a few kilometres away the Karfiguéla Falls tumble in steps over the rock, at their best after the rains. Awa circles both while her grandfather sings of Sundiata's mother and the patience of the weak who become strong. Then north-east to Bobo-Dioulasso, Burkina's second city, with its old quarter and its great earthen mosque.\n\n*Navigation:* fly east-south-east from Sikasso across the border to Lake Tengrela west of Banfora, then over the Karfiguéla Falls just to the north-east, and on north-east along the sandstone escarpment to Bobo-Dioulasso. Cruise 4,500 ft; low ridges near Banfora. Bobo-Dioulasso has a long paved runway south-west of the city; it is a controlled airport — call in good time.",
+        "uk": "**Куплет 4 — Вода над каменем.** Пісня не зупиняється на кордонах, каже Мамаду, бо мандінгський світ ніколи на них не зупинявся. Вони перетинають кордон Буркіна-Фасо й летять над краєм пісковиків довкола Банфори. Тенгрела — тихе озеро, де бегемоти живуть поруч із селами, а за кілька кілометрів сходинками скелі падають водоспади Карфігуела, найкращі після дощів. Ава кружляє над обома, поки дід співає про матір Сундіати й про терпіння слабких, які стають сильними. Далі на північний схід до Бобо-Діуласо, другого міста Буркіна-Фасо, зі старим кварталом і великою глиняною мечеттю.\n\n*Навігація:* від Сікассо летіть на схід-південний схід через кордон до озера Тенгрела на захід від Банфори, потім над водоспадами Карфігуела трохи на північний схід і далі на північний схід уздовж уступу пісковиків до Бобо-Діуласо. Крейсерська висота 4500 футів; біля Банфори невисокі хребти. Бобо-Діуласо має довгу бетонну смугу на південний захід від міста; аеропорт контрольований — виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "DFOO",
+      "to": "DFOD",
+      "via": [
+        {
+          "name": { "en": "Mare aux Hippopotames", "uk": "Озеро бегемотів (Мар-о-Іпопотам)" },
+          "lat": 11.58,
+          "lon": -4.17
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 5 — The masks.** North-east of Bobo lies the Mare aux Hippopotames, a lake in a protected forest where, as the name promises, hippos spend their days half asleep in the water. Beyond it the land opens into the plains of the Mouhoun, the Black Volta. Dédougou is known for its festival of masks, when villages from all around bring their carved and costumed masks to dance. Mamadou has no mask, only his voice and the kora, but he is received like a guest of honour, and the fifth verse — Sundiata's alliance with the kings of the land — is sung under a mango tree to a crowd of children.\n\n*Navigation:* depart Bobo-Dioulasso to the north-east and pass over the Mare aux Hippopotames, then continue north-east over flat savanna and the valley of the Mouhoun to Dédougou. Cruise 4,500 ft. Dédougou has a paved runway of about 1,500 m next to the town; there is no tower, so announce your intentions on the local frequency.",
+        "uk": "**Куплет 5 — Маски.** На північний схід від Бобо лежить Мар-о-Іпопотам — озеро в заповідному лісі, де, як і обіцяє назва, бегемоти цілими днями дрімають у воді. За ним земля розкривається рівнинами Мухуна, Чорної Вольти. Дедугу відоме святом масок, коли села з усієї округи привозять танцювати свої різьблені маски в строях. У Мамаду маски немає, лише голос і кора, але його приймають як почесного гостя, і п'ятий куплет — союз Сундіати з царями краю — він співає під манговим деревом для гурту дітей.\n\n*Навігація:* від Бобо-Діуласо беріть на північний схід, пройдіть над Мар-о-Іпопотам і далі на північний схід над пласкою саваною та долиною Мухуна до Дедугу. Крейсерська висота 4500 футів. Дедугу має бетонну смугу близько 1500 м біля міста; диспетчера немає, тож повідомляйте про свої наміри на місцевій частоті."
+      }
+    },
+    {
+      "from": "DFOD",
+      "to": "GAMB",
+      "via": [
+        {
+          "name": { "en": "Great Mosque of Djenné", "uk": "Велика мечеть Дженне" },
+          "lat": 13.906,
+          "lon": -4.555
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 6 — The mosque of mud.** Back across the border into Mali, and back to the water. Djenné stands on an island in the floodplain of the Bani, and its Great Mosque, rebuilt in 1907, is the largest mud-brick building in the world. Every year the whole town gathers to replaster it with fresh mud before the rains, in a festival of work and music. The old town has been a World Heritage Site since 1988. From Djenné the river guides them north to Mopti, where the Bani meets the Niger and pirogues crowd the harbour — the town some call the Venice of Mali. East of it rise the cliffs of Bandiagara, home of the Dogon.\n\n*Navigation:* fly north-west from Dédougou across the border and over the floodplain to Djenné — circle the town at 1,500 ft above it — then follow the Bani north-east to Mopti. Cruise 4,500 ft. In the flood season much of the plain is under water and roads disappear. Mopti-Ambodédjo airport lies east of the town with a long paved runway.",
+        "uk": "**Куплет 6 — Мечеть із глини.** Назад через кордон до Малі — і назад до води. Дженне стоїть на острові серед заплави Бані, і його Велика мечеть, відбудована 1907 року, — найбільша будівля з сирцевої цегли у світі. Щороку перед дощами все місто збирається, щоб вкрити її новим шаром глини, — це свято праці й музики. Старе місто є об'єктом світової спадщини з 1988 року. Від Дженне ріка веде їх на північ до Мопті, де Бані впадає в Нігер, а гавань заповнюють пироги, — місто, яке дехто зве Венецією Малі. На схід від нього здіймаються урвища Бандіагари, батьківщина догонів.\n\n*Навігація:* від Дедугу летіть на північний захід через кордон і над заплавою до Дженне — зробіть коло над містом на висоті 1500 футів над ним, — далі вздовж Бані на північний схід до Мопті. Крейсерська висота 4500 футів. У сезон повені велика частина рівнини під водою і дороги зникають. Аеропорт Мопті-Амбодеджо лежить на схід від міста, смуга довга й бетонна."
+      }
+    },
+    {
+      "from": "GAMB",
+      "to": "GATB",
+      "via": [
+        {
+          "name": { "en": "Lake Débo", "uk": "Озеро Дебо" },
+          "lat": 15.3444,
+          "lon": -4.1958,
+          "q": "Q1270436"
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 7 — The city of Mansa Musa.** The last verse belongs to the most famous king of Mali. In 1324 Mansa Musa travelled to Mecca with a caravan so rich in gold that, the chroniclers wrote, its value fell in Cairo for years after. On his return he had the Djinguereber Mosque built in Timbuktu, and the city became a centre of learning whose libraries still keep thousands of manuscripts. Awa follows the Niger through the inner delta, past Lake Débo, where the river spreads into a maze of lakes and channels, to the edge of the Sahara. In Timbuktu, Mamadou sings the end of the epic, and Awa saves the recording twice.\n\n*Navigation:* depart Mopti to the north and follow the Niger downstream through the inner delta to Lake Débo, then on north-east along the river and its channels to Timbuktu. Cruise 4,500 ft. A long leg over water and floodplain with few landing options — carry ample fuel. Timbuktu airport lies south of the town with a paved runway; expect heat, dust and haze reducing visibility.",
+        "uk": "**Куплет 7 — Місто Манси Муси.** Останній куплет належить найславетнішому цареві Малі. 1324 року Манса Муса вирушив до Мекки з караваном, таким багатим на золото, що, як писали хроністи, його ціна в Каїрі ще багато років трималася низькою. Повернувшись, він звелів збудувати в Тімбукту мечеть Джингеребер, і місто стало осередком науки, бібліотеки якого досі зберігають тисячі рукописів. Ава летить за Нігером через внутрішню дельту, повз озеро Дебо, де ріка розливається лабіринтом озер і проток, до краю Сахари. У Тімбукту Мамаду співає кінець епосу, а Ава зберігає запис двічі.\n\n*Навігація:* від Мопті беріть на північ і летіть униз за течією Нігеру через внутрішню дельту до озера Дебо, далі на північний схід уздовж ріки та її проток до Тімбукту. Крейсерська висота 4500 футів. Довгий етап над водою й заплавою, де мало місць для посадки, — візьміть пального із запасом. Аеропорт Тімбукту лежить на південь від міста, смуга бетонна; зважайте на спеку, пил і серпанок, що погіршують видимість."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+    "https://en.wikipedia.org/wiki/Djinguereber_Mosque",
+    "https://en.wikipedia.org/wiki/Musa_I_of_Mali"
+  ]
+}
