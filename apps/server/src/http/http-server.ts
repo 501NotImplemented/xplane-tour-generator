@@ -168,6 +168,8 @@ export interface HttpServerServices {
   readonly printBooklet?: (tourId: string, language: string) => Promise<Buffer>;
   /** The shipped well-known sights, for routes that prefer them. */
   readonly sights?: TourApiOptions['sights'];
+  /** The nearest settlement to a point (Wikidata): IVAO plans name VFR waypoints by it. */
+  readonly nearestSettlement?: TourApiOptions['nearestSettlement'];
   /** Places to eat near a field (OpenStreetMap); absent: the endpoint answers 503. */
   readonly fieldFood?: (
     field: GeoPoint & { readonly ident: string },
@@ -331,6 +333,9 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.metars === undefined ? {} : { metars: services.metars }),
     ...(services.fieldFood === undefined ? {} : { fieldFood: services.fieldFood }),
+    ...(services.nearestSettlement === undefined
+      ? {}
+      : { nearestSettlement: services.nearestSettlement }),
     ...(services.sights === undefined ? {} : { sights: services.sights }),
     ...(services.flights === undefined
       ? {}

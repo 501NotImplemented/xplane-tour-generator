@@ -70,6 +70,7 @@ import {
   httpFetchWithKey,
   legSightsLookup,
   fieldFoodLookup,
+  nearestSettlementLookup,
   shippedSights,
   folderFoodStore,
   OverpassTimeoutMs,
@@ -671,6 +672,9 @@ async function main(): Promise<void> {
       logger,
     }),
     metars,
+    nearestSettlement: nearestSettlementLookup(
+      oneAtATime(httpFetchJson(WikimediaUserAgent, SparqlTimeoutMs)),
+    ),
     fieldFood: fieldFoodLookup({
       fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent, OverpassTimeoutMs)),
       store: folderFoodStore(path.join(directories.data, FileName.food)),

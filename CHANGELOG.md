@@ -6,6 +6,12 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.6
 
+- IVAO flight plan: two alternates always when the database has them (an
+  imported tour's legs, which keep none, get the nearest suitable ones for
+  the tour's class), and a VFR leg's waypoints named by the nearest town
+  or village from Wikidata ("DCT NOVYI-OLEKSYNETS DCT BRODY") instead of
+  coordinates; coordinates stay where no settlement is within 10 km.
+
 ## 0.9.5
 
 ### Added
