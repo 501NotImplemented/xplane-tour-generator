@@ -4,6 +4,15 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.8.3
+
+### Fixed
+
+- The IVAO flight plan of a VFR leg with waypoints follows the ICAO rules
+  for the route field: every waypoint as coordinates, an airport too (an
+  aerodrome is not a route point), with no DCT between them and none after
+  the last one, as in `DCT 4726N01143E 4747N01300E`.
+
 ## 0.8.2
 
 ### Fixed
