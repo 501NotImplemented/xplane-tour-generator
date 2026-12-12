@@ -1273,7 +1273,9 @@ dialog.fly-leg label:not(.choice) {
   position: absolute;
   z-index: 5;
   top: calc(100% + 2px);
-  left: 0;
+  /* Opens leftward from the picker's right edge: the picker stands in the
+     panel's right column, and a list opened rightward went past the panel. */
+  right: 0;
   width: max(100%, 16rem);
   padding: 6px;
   border: 1px solid var(--rule);
@@ -2132,6 +2134,16 @@ button.dragging {
   align-items: center;
 }
 
+/* A long choice (the aircraft class) wraps inside the panel, not past it. */
+.grand-form > label {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.grand-form > label select {
+  max-width: 100%;
+}
+
 .grand-form .wide {
   flex-basis: 100%;
   margin: 0;
@@ -2639,6 +2651,27 @@ button.dragging {
   gap: 1rem;
   align-items: flex-start;
 }
+/* A timetable's own fields: as many columns as the panel holds, each a
+   label over its field (the settings' two-column grid is too wide here). */
+.field-grid.timetable-fields {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr));
+  align-items: end;
+  justify-items: stretch;
+}
+
+.timetable-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.timetable-fields label > input,
+.timetable-fields label > select {
+  width: 100%;
+  min-width: 0;
+}
+
 .timetable-picture {
   flex: 1 1 16rem;
   max-width: 100%;
