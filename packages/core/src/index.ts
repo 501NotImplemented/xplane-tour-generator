@@ -100,6 +100,7 @@ export * from './airline/airline-tour';
 export * from './airline/openflights';
 export * from './airline/aircraft-types';
 export * from './airline/flight-schedules';
+export * from './airline/opensky-flights';
 export * from './airline/wikidata-hubs';
 export * from './companion/companion-state';
 export * from './companion/companion-rules';

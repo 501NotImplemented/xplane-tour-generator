@@ -41,6 +41,7 @@ export interface TimetableLegTime {
 /** Minutes east of UTC of the printed times at an airport. */
 export function timetableOffsetMinutes(basis: TimeBasis, longitude: number): number {
   if (basis === TimeBasis.moscow) return MoscowOffsetMinutes;
+  if (basis === TimeBasis.utc) return 0;
   return Math.round(longitude / DegreesPerHour) * MinutesPerHour;
 }
 

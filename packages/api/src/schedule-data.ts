@@ -1,16 +1,35 @@
 /**
- * Airline schedules from the pilot's own Random Flight Database file
- * (packages/core flight-schedules): read once from the program's archive
- * or one of its databases, and kept in the data folder as an airline list
- * and a file of flights per airline. Nothing is downloaded or shared.
+ * Airline schedules from the pilot's own files (packages/core
+ * flight-schedules): the Random Flight Database program's archive or one of
+ * its databases, or OpenSky Network's monthly flight lists the pilot
+ * downloaded (a file, or a folder of them). Read once and kept in the data
+ * folder as an airline list and a file of flights per airline. Nothing is
+ * downloaded or shared.
  */
-import { access, mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { createReadStream } from 'node:fs';
+import {
+  access,
+  mkdir,
+  mkdtemp,
+  readFile,
+  readdir,
+  rename,
+  rm,
+  stat,
+  writeFile,
+} from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import { createInterface } from 'node:readline';
 import { DatabaseSync } from 'node:sqlite';
+import { createGunzip } from 'node:zlib';
 import { unzipSync } from 'fflate';
 import {
+  OpenSkyFlights,
+  OpenSkySource,
   ScheduleSource,
+  TimeBasis,
+  openSkyColumns,
   airlineFacts,
   flightNumberPrefix,
   scheduleNetworkFlights,
@@ -25,6 +44,8 @@ const NotFoundCode = 'ENOENT';
 const ListFile = 'airlines.json';
 const FlightsFolder = 'flights';
 const ZipExtension = '.zip';
+const GzipExtension = '.gz';
+const CsvExtension = /\.csv(\.gz)?$/iu;
 /** The columns a schedule table has (the program's French names). */
 const ScheduleColumns = ['Compagnies', 'ICAO_DEP', 'ICAO_ARR', 'Heure_DEP', 'Jours'] as const;
 const IcaoCode = /^[A-Z]{3}$/u;
@@ -43,12 +64,27 @@ export interface ScheduleAirline extends Airline {
   readonly routes: number;
 }
 
+/** Where the schedules were read from. */
+export const ScheduleKind = { randomFlightDatabase: 'rfdb', openSky: 'opensky' } as const;
+export type ScheduleKind = (typeof ScheduleKind)[keyof typeof ScheduleKind];
+
 export interface ScheduleList {
   /** When the file was read. */
   readonly importedAt: string;
-  /** The file's name, for the pilot to know which. */
+  /** The file's (or folder's) name, for the pilot to know which. */
   readonly file: string;
+  /** Absent in lists read before OpenSky's files could be: Random Flight Database. */
+  readonly kind?: ScheduleKind;
+  /** The times of the flights: local (Random Flight Database) or UTC (OpenSky). */
+  readonly timeBasis?: TimeBasis;
   readonly airlines: readonly ScheduleAirline[];
+}
+
+/** An airline the app knows by its ICAO code: its name for OpenSky's callsigns. */
+export interface KnownAirline {
+  readonly name: string;
+  readonly iata: string;
+  readonly country?: string | undefined;
 }
 
 /** The file holds no schedules the app can read. */
@@ -176,6 +212,51 @@ export function scheduleCodes(
   });
 }
 
+/**
+ * OpenSky's flight lists to read: the file itself when it is one (a CSV,
+ * gzipped or not), the folder's flightlist_….csv(.gz) files when it is a
+ * folder; undefined for any other file.
+ */
+async function openSkyFiles(file: string): Promise<string[] | undefined> {
+  if ((await stat(file)).isDirectory()) {
+    const names = (await readdir(file)).filter((name) => OpenSkySource.file.test(name)).sort();
+    if (names.length === 0) {
+      throw new NoSchedulesError(
+        `${path.basename(file)} has no ${OpenSkySource.name} flight lists (flightlist_….csv.gz).`,
+      );
+    }
+    return names.map((name) => path.join(file, name));
+  }
+  return CsvExtension.test(file) ? [file] : undefined;
+}
+
+/** One flight list read line by line, unpacked on the way when gzipped. */
+async function readOpenSky(file: string, flights: OpenSkyFlights): Promise<void> {
+  const raw = createReadStream(file);
+  const input = file.toLowerCase().endsWith(GzipExtension) ? raw.pipe(createGunzip()) : raw;
+  const lines = createInterface({ input, crlfDelay: Infinity });
+  let columns: ReturnType<typeof openSkyColumns>;
+  let first = true;
+  try {
+    for await (const line of lines) {
+      if (first) {
+        first = false;
+        columns = openSkyColumns(line);
+        if (columns === undefined) {
+          throw new NoSchedulesError(
+            `${path.basename(file)} is not one of ${OpenSkySource.name}'s flight lists.`,
+          );
+        }
+        continue;
+      }
+      if (columns !== undefined && line !== '') flights.add(line, columns);
+    }
+  } finally {
+    lines.close();
+    raw.destroy();
+  }
+}
+
 const safeCode = (code: string): string => code.toUpperCase().replace(/[^A-Z0-9]/gu, '');
 
 async function writeAtomic(file: string, content: string): Promise<void> {
@@ -217,7 +298,44 @@ export class ScheduleData {
    * Reads the program's archive (Random Flight Database.zip) or one of its
    * databases, in place of the schedules read before.
    */
-  async import(file: string): Promise<ScheduleList> {
+  async import(
+    file: string,
+    known: ReadonlyMap<string, KnownAirline> = new Map(),
+  ): Promise<ScheduleList> {
+    const lists = await openSkyFiles(file);
+    if (lists !== undefined) return this.importOpenSky(file, lists, known);
+    return this.importDatabase(file);
+  }
+
+  /**
+   * OpenSky's flight lists: each airline callsign and route seen at least
+   * twice is a flight on the weekdays it was seen, at the UTC time it was
+   * most often first seen. Airlines are named as the app knows their codes.
+   */
+  private async importOpenSky(
+    file: string,
+    lists: readonly string[],
+    known: ReadonlyMap<string, KnownAirline>,
+  ): Promise<ScheduleList> {
+    const flights = new OpenSkyFlights();
+    for (const list of lists) await readOpenSky(list, flights);
+    const name = (code: string): string => known.get(code)?.name ?? code;
+    const airlines = scheduledAirlines(flights.rows(name));
+    if (airlines.length === 0) {
+      throw new NoSchedulesError(
+        `${path.basename(file)} has no airline flights with both airports: choose ${OpenSkySource.name}'s flight lists (flightlist_….csv.gz) or their folder.`,
+      );
+    }
+    const names = new Map(
+      [...known].map(([icao, airline]) => [
+        airline.name.toLowerCase(),
+        { icao, iata: airline.iata, country: airline.country },
+      ]),
+    );
+    return this.save(file, airlines, names, ScheduleKind.openSky, TimeBasis.utc);
+  }
+
+  private async importDatabase(file: string): Promise<ScheduleList> {
     const scratch = await mkdtemp(path.join(os.tmpdir(), 'xtour-schedules-'));
     try {
       const { databases, airlineList } = await this.databases(file, scratch);
@@ -237,35 +355,54 @@ export class ScheduleData {
         );
       }
       const names = airlineList === undefined ? new Map() : listedNames(airlineList);
-      const coded = scheduleCodes(airlines, names);
-      const flightsFolder = path.join(this.folder, FlightsFolder);
-      await rm(flightsFolder, { recursive: true, force: true });
-      await mkdir(flightsFolder, { recursive: true });
-      const listed: ScheduleAirline[] = [];
-      for (const { airline, listed: entry } of coded) {
-        await writeFile(
-          path.join(flightsFolder, `${safeCode(entry.code)}.json`),
-          JSON.stringify(airline.flights),
-          'utf8',
-        );
-        const facts = airlineFacts(scheduleNetworkFlights(airline.flights));
-        listed.push({
-          ...entry,
-          flights: airline.flights.length,
-          base: facts.base,
-          routes: facts.routes,
-        });
-      }
-      const list: ScheduleList = {
-        importedAt: this.now().toISOString(),
-        file: path.basename(file),
-        airlines: listed.sort((a, b) => a.name.localeCompare(b.name)),
-      };
-      await writeAtomic(path.join(this.folder, ListFile), JSON.stringify(list));
-      return list;
+      return await this.save(
+        file,
+        airlines,
+        names,
+        ScheduleKind.randomFlightDatabase,
+        TimeBasis.local,
+      );
     } finally {
       await rm(scratch, { recursive: true, force: true });
     }
+  }
+
+  /** The airlines coded and kept, each with its flights, in place of those read before. */
+  private async save(
+    file: string,
+    airlines: readonly ScheduledAirline[],
+    names: ReadonlyMap<string, ListedName>,
+    kind: ScheduleKind,
+    timeBasis: TimeBasis,
+  ): Promise<ScheduleList> {
+    const coded = scheduleCodes(airlines, names);
+    const flightsFolder = path.join(this.folder, FlightsFolder);
+    await rm(flightsFolder, { recursive: true, force: true });
+    await mkdir(flightsFolder, { recursive: true });
+    const listed: ScheduleAirline[] = [];
+    for (const { airline, listed: entry } of coded) {
+      await writeFile(
+        path.join(flightsFolder, `${safeCode(entry.code)}.json`),
+        JSON.stringify(airline.flights),
+        'utf8',
+      );
+      const facts = airlineFacts(scheduleNetworkFlights(airline.flights));
+      listed.push({
+        ...entry,
+        flights: airline.flights.length,
+        base: facts.base,
+        routes: facts.routes,
+      });
+    }
+    const list: ScheduleList = {
+      importedAt: this.now().toISOString(),
+      file: path.basename(file),
+      kind,
+      timeBasis,
+      airlines: listed.sort((a, b) => a.name.localeCompare(b.name)),
+    };
+    await writeAtomic(path.join(this.folder, ListFile), JSON.stringify(list));
+    return list;
   }
 
   /** The schedule databases and the airline list of the file, unpacked when an archive. */

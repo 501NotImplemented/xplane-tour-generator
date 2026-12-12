@@ -151,8 +151,9 @@ export interface AirlineSource {
   readonly caveat: string;
   /** OpenFlights' historic routes (2014). */
   readonly historic: boolean;
-  /** The pilot's own schedules file (Random Flight Database). */
+  /** The pilot's own schedules file (Random Flight Database or OpenSky's flight lists). */
   readonly schedules?: boolean;
+  readonly scheduleKind?: 'rfdb' | 'opensky';
 }
 
 /** Which airlines the Airline tab shows. */

@@ -125,7 +125,7 @@ export const ImportTimetableInput = z.object({
   validTo: short.nullable().default(null),
   timeBasis: values(TimeBasis)
     .default(TimeBasis.unknown)
-    .describe('local, moscow, or unknown: ask the pilot when the timetable does not say'),
+    .describe('local, moscow, utc, or unknown: ask the pilot when the timetable does not say'),
   currency: short.nullable().default(null),
   layout: values(TimetableLayout).describe(
     'airport-board: one airport, the origin in the heading; advert: routes, no times; ' +

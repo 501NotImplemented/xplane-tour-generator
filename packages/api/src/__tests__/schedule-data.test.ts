@@ -1,8 +1,8 @@
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
-import { zipSync } from 'fflate';
+import { gzipSync, strToU8, zipSync } from 'fflate';
 import { afterEach, describe, expect, it } from 'vitest';
 import { NoSchedulesError, ScheduleData } from '../schedule-data';
 
@@ -122,5 +122,59 @@ describe('ScheduleData', () => {
     await expect(data.import(other)).rejects.toThrow(NoSchedulesError);
     // The schedules read before stay.
     expect(await data.flights('LVH')).toHaveLength(1);
+  });
+
+  it("reads a folder of OpenSky's flight lists, naming airlines the app knows", async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-schedules-test-'));
+    const lists = path.join(directory, 'OpenSky');
+    await mkdir(lists);
+    const header =
+      'callsign,number,icao24,registration,typecode,origin,destination,firstseen,lastseen,day,latitude_1,longitude_1,altitude_1,latitude_2,longitude_2,altitude_2';
+    const line = (callsign: string, from: string, to: string, at: string) =>
+      `${callsign},,508c63,UR-PSA,B738,${from},${to},${at},${at},${at.slice(0, 10)} 00:00:00+00:00,0,0,0,0,0,0`;
+    const month = (lines: string[]) => [header, ...lines].join('\n') + '\n';
+    await writeFile(
+      path.join(lists, 'flightlist_20210901_20210930.csv.gz'),
+      gzipSync(
+        strToU8(
+          month([
+            line('AUI101', 'UKBB', 'LTFM', '2021-09-06 05:10:00+00:00'),
+            line('SQP117', 'UKBB', 'UKOO', '2021-09-07 06:00:00+00:00'),
+          ]),
+        ),
+      ),
+    );
+    await writeFile(
+      path.join(lists, 'flightlist_20211001_20211031.csv'),
+      month([
+        line('AUI101', 'UKBB', 'LTFM', '2021-10-04 05:10:00+00:00'),
+        line('SQP117', 'UKBB', 'UKOO', '2021-10-05 06:00:00+00:00'),
+      ]),
+    );
+    // Not a flight list: left alone.
+    await writeFile(path.join(lists, 'readme.md'), 'OpenSky');
+    const data = new ScheduleData(path.join(directory, 'data'));
+    const list = await data.import(
+      lists,
+      new Map([
+        ['AUI', { name: 'Ukraine International Airlines', iata: 'PS', country: 'Ukraine' }],
+      ]),
+    );
+    expect(list).toMatchObject({ file: 'OpenSky', kind: 'opensky', timeBasis: 'utc' });
+    expect(list.airlines.map((airline) => [airline.code, airline.name, airline.iata])).toEqual([
+      ['SQP', 'SQP', ''],
+      ['AUI', 'Ukraine International Airlines', 'PS'],
+    ]);
+    expect(await data.flights('AUI')).toEqual([
+      {
+        flightNumber: 'AUI101',
+        from: 'UKBB',
+        to: 'LTFM',
+        departs: '05:10',
+        aircraft: 'B738',
+        days: [1],
+      },
+    ]);
+    await expect(data.import(path.join(directory, 'data'))).rejects.toThrow(NoSchedulesError);
   });
 });

@@ -30,7 +30,12 @@ import {
   splitRoutes,
   tickedRoutes,
 } from './airline-view';
-import { AirlineSearchDelayMs, ScheduleFileFilter } from './airline.constants';
+import {
+  AirlineSearchDelayMs,
+  OpenSkyFlightListsUrl,
+  OpenSkyTermsUrl,
+  ScheduleFileFilter,
+} from './airline.constants';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
 import { BusyLabel } from './BusyLabel';
 import { MyAircraftPicker } from './MyAircraftPicker';
@@ -152,6 +157,26 @@ export function AirlineCard({
       });
       if (path !== null) setSearch(await api.importSchedules(path));
     });
+  // A folder of OpenSky's flight lists the pilot downloaded.
+  const importOpenSky = (): Promise<void> =>
+    run(async () => {
+      const { path } = await api.pickPath({
+        kind: 'folder',
+        title: t(CommonKey.airlinesOpenSkyPick),
+        initial: null,
+      });
+      if (path !== null) setSearch(await api.importSchedules(path));
+    });
+  const scheduleButtons = (
+    <>
+      <button type="button" disabled={busy} onClick={() => void importSchedules()}>
+        <BusyLabel busy={busy}>{t(CommonKey.airlinesSchedulesImport)}</BusyLabel>
+      </button>{' '}
+      <button type="button" disabled={busy} onClick={() => void importOpenSky()}>
+        <BusyLabel busy={busy}>{t(CommonKey.airlinesOpenSkyImport)}</BusyLabel>
+      </button>
+    </>
+  );
   const number = (value: number) => value.toLocaleString(i18n.language);
 
   const aircraft = (
@@ -365,26 +390,43 @@ export function AirlineCard({
         </button>
       </div>
       {historic && <p className="muted small">{t(CommonKey.airlinesHistoricNote)}</p>}
-      {mode === 'schedules' && <p className="muted small">{t(CommonKey.airlinesSchedulesNote)}</p>}
+      {mode === 'schedules' && (
+        <>
+          <p className="muted small">{t(CommonKey.airlinesSchedulesNote)}</p>
+          <details className="muted small">
+            <summary>{t(CommonKey.airlinesOpenSkyHowTitle)}</summary>
+            <ol>
+              <li>
+                {t(CommonKey.airlinesOpenSkyHowDownload)}{' '}
+                <a href={OpenSkyFlightListsUrl} target="_blank" rel="noreferrer">
+                  {OpenSkyFlightListsUrl}
+                </a>
+              </li>
+              <li>
+                {t(CommonKey.airlinesOpenSkyHowTerms)}{' '}
+                <a href={OpenSkyTermsUrl} target="_blank" rel="noreferrer">
+                  {OpenSkyTermsUrl}
+                </a>
+              </li>
+              <li>{t(CommonKey.airlinesOpenSkyHowFolder)}</li>
+              <li>{t(CommonKey.airlinesOpenSkyHowRead)}</li>
+            </ol>
+          </details>
+        </>
+      )}
       {mode === 'schedules' && search?.source.schedules === true ? (
         search.fetchedAt === null ? (
-          <p>
-            <button type="button" disabled={busy} onClick={() => void importSchedules()}>
-              <BusyLabel busy={busy}>{t(CommonKey.airlinesSchedulesImport)}</BusyLabel>
-            </button>
-          </p>
+          <p>{scheduleButtons}</p>
         ) : (
-          <p className="muted small">
-            {t(CommonKey.airlinesSchedulesFrom, { date: date(search.fetchedAt) })}{' '}
-            <button
-              type="button"
-              className="link"
-              disabled={busy}
-              onClick={() => void importSchedules()}
-            >
-              {t(CommonKey.airlinesSchedulesAgain)}
-            </button>
-          </p>
+          <>
+            <p className="muted small">
+              {t(CommonKey.airlinesSchedulesFrom, { date: date(search.fetchedAt) })} ·{' '}
+              {search.source.name}
+              {search.source.scheduleKind === 'opensky' && ` · ${t(CommonKey.airlinesOpenSkyUtc)}`}
+            </p>
+            <p className="muted small">{t(CommonKey.airlinesSchedulesAgain)}</p>
+            <p>{scheduleButtons}</p>
+          </>
         )
       ) : mode === 'schedules' ? null : search !== undefined && search.fetchedAt === null ? (
         <p>
