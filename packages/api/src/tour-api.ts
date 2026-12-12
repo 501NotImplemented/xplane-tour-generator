@@ -174,6 +174,20 @@ import {
   ScheduleSource,
   OpenSkySource,
   wikidataHubsOf,
+  mergeAirlineLists,
+  flightAirlineCode,
+  builtInBoard,
+  type BuiltInBoard,
+  parseDays,
+  AirlineListSource,
+  type AirlineSources,
+  type MergedAirline,
+  AirlineSort,
+  sortAirlines,
+  ScheduleImportStage,
+  type ScheduleImportProgress,
+  englishCountryName,
+  englishNameOfCountryCode,
   scheduleNetworkFlights,
   scheduleTimetableLines,
   airlineFacts,
@@ -205,6 +219,7 @@ import {
   type AircraftProfile,
   type RequiredPerformance,
   checkTimetable,
+  isBuiltInTimetable,
   timetableRoutes,
   timetableSchedule,
   flightLines,
@@ -434,6 +449,8 @@ export interface TourApiOptions {
   readonly airlineData?: AirlineData;
   /** The pilot's own airline schedules, read from a file; absent: not offered. */
   readonly scheduleData?: ScheduleData;
+  /** Told how far reading the schedules got, to show the pilot. */
+  readonly onScheduleProgress?: (progress: ScheduleImportProgress) => void;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
   /**
@@ -538,13 +555,38 @@ export interface AirlineSearchResult {
   readonly airlines: readonly ListedAirline[];
   /** The countries of the airlines the words find, with how many each: the country filter. */
   readonly countries: readonly { readonly country: string; readonly count: number }[];
+  /** The merged list: when each source was downloaded or read; null: not yet. */
+  readonly sourceDates?: {
+    readonly current: string | null;
+    readonly historic: string | null;
+    readonly schedules: string | null;
+    readonly scheduleKind?: ScheduleKind;
+  };
 }
 
 /**
  * An airline in the list: its base and routes from its own routes once
  * downloaded, else from OpenFlights (as of 2014, `factsOf2014`).
  */
+/** How the airline list is sorted: a column, its direction, and the alphabet. */
+interface AirlineOrder {
+  readonly sort: AirlineSort;
+  readonly descending: boolean;
+  readonly language: string;
+  /** How many airlines the page holds at most. */
+  readonly limit: number;
+}
+const UnsortedAirlines: AirlineOrder = {
+  sort: AirlineSort.none,
+  descending: false,
+  language: 'en',
+  limit: ApiLimit.maxAirlineResults,
+};
+
 export interface ListedAirline extends Airline {
+  /** In the merged list: unique, and the airline's code in each source that has it. */
+  readonly id?: string;
+  readonly sources?: AirlineSources;
   readonly base?: string;
   readonly routes?: number;
   /** The base and routes are OpenFlights' of June 2014, not the airline's current ones. */
@@ -553,6 +595,53 @@ export interface ListedAirline extends Airline {
   readonly baseOfWikidata?: boolean;
   /** All its hubs on Wikidata, the base first, when the base is Wikidata's. */
   readonly hubs?: readonly string[];
+}
+
+/**
+ * The airline's code in each source a tour draws on: the merged list's, or
+ * the one source the older inputs name.
+ */
+function tourSources(
+  input: Pick<AirlineTourInput, 'code' | 'historic' | 'schedules' | 'sources'>,
+): AirlineSources {
+  if (input.sources !== undefined) return input.sources;
+  if (input.code === undefined) return {};
+  const code = input.code.toUpperCase();
+  if (input.schedules) return { schedules: code };
+  return input.historic ? { historic: code } : { current: code };
+}
+
+/** A flight on a route as a schedule or a board gives it. */
+export interface RouteDeparture {
+  readonly from: string;
+  readonly to: string;
+  readonly flightNumber: string;
+  /** 1 Monday … 7 Sunday; empty: not known. */
+  readonly days: readonly number[];
+  /** "HH:MM" as the source gives it. */
+  readonly departs: string;
+  /** The time is UTC (OpenSky, the boards that come with the app), not local. */
+  readonly utc?: boolean;
+  /** The board it is on: one that comes with the app, or the pilot's own by title. */
+  readonly board?: BoardRef;
+}
+
+/** A board that comes with the app by airport and season, or the pilot's own by its title. */
+export type BoardRef = BuiltInBoard | { readonly title: string };
+
+/** Boards named in the data line of a network at most. */
+const MaxBoardTitles = 3;
+
+/** The same flight from several seasons' boards, once. */
+function uniqueDepartures(flights: readonly RouteDeparture[]): RouteDeparture[] {
+  const seen = new Map<string, RouteDeparture>();
+  for (const flight of flights) {
+    const key = `${flight.flightNumber}|${flight.from}|${flight.departs}|${flight.days.join('')}`;
+    if (!seen.has(key)) seen.set(key, flight);
+  }
+  return [...seen.values()].sort(
+    (a, b) => a.from.localeCompare(b.from) || a.departs.localeCompare(b.departs),
+  );
 }
 
 export interface AirlineNetworkResult {
@@ -565,7 +654,22 @@ export interface AirlineNetworkResult {
   readonly hubsOnly: boolean;
   /** Routes in the data, before the hub filter. */
   readonly allRoutes: number;
-  readonly routes: readonly AirlineRoute[];
+  readonly routes: readonly (AirlineRoute & {
+    /** The merged network: the sources that have the route. */
+    readonly sources?: readonly AirlineListSource[];
+    /** The flights the schedules and boards give it, each way, with days and time. */
+    readonly departures?: readonly RouteDeparture[];
+  })[];
+  /** The merged network: each source's routes and when they were fetched. */
+  readonly parts?: readonly {
+    readonly source: AirlineListSource;
+    readonly info: AirlineSourceInfo;
+    readonly fetchedAt: string;
+    /** The boards the routes come from, the latest first. */
+    readonly boards?: readonly BoardRef[];
+  }[];
+  /** The merged network: 2014's routes are there to add (`with2014`). */
+  readonly has2014?: boolean;
   /** The airports of the routes the database knows, to draw them. */
   readonly airports: readonly {
     readonly ident: string;
@@ -2686,8 +2790,9 @@ export class TourApi {
    * databases) in place of the schedules read before; answers their airlines.
    */
   async importSchedules(input: ImportSchedulesInput): Promise<AirlineSearchResult> {
+    const report = this.options.onScheduleProgress ?? (() => undefined);
     try {
-      await this.scheduleData().import(input.file, await this.knownAirlines());
+      await this.scheduleData().import(input.file, await this.knownAirlines(), report);
     } catch (error) {
       if (error instanceof ApiError) throw error;
       throw new ApiError(
@@ -2696,17 +2801,20 @@ export class TourApi {
           ? error.message
           : `${input.file} could not be read: ${(error as Error).message}`,
       );
+    } finally {
+      report({ stage: ScheduleImportStage.done });
     }
     return this.searchSchedules('', '', '');
   }
 
   /** An airline tour's timetable from the schedules: undefined when the tour is not from them. */
   private async scheduleTimetable(
-    input: Pick<AirlineTourInput, 'code' | 'schedules'>,
+    input: Pick<AirlineTourInput, 'code' | 'schedules' | 'historic' | 'sources'>,
   ): Promise<Pick<Timetable, 'lines' | 'timeBasis' | 'currency'> | undefined> {
-    if (!input.schedules || input.code === undefined) return undefined;
+    const code = tourSources(input).schedules;
+    if (code === undefined) return undefined;
     const schedules = this.scheduleData();
-    const flights = await schedules.flights(input.code);
+    const flights = await schedules.flights(code);
     if (flights === undefined) return undefined;
     const timeBasis = (await schedules.list())?.timeBasis ?? TimeBasis.local;
     return { lines: scheduleTimetableLines(flights), timeBasis, currency: null };
@@ -2760,15 +2868,47 @@ export class TourApi {
    */
   async searchAirlines(
     input: Pick<SearchAirlinesInput, 'query' | 'historic'> &
-      Partial<Pick<SearchAirlinesInput, 'country' | 'base' | 'schedules' | 'withRoutes'>>,
+      Partial<
+        Pick<
+          SearchAirlinesInput,
+          | 'country'
+          | 'base'
+          | 'schedules'
+          | 'withRoutes'
+          | 'sort'
+          | 'descending'
+          | 'language'
+          | 'limit'
+          | 'merged'
+          | 'source'
+        >
+      >,
   ): Promise<AirlineSearchResult> {
+    const order: AirlineOrder = {
+      sort: input.sort ?? AirlineSort.none,
+      descending: input.descending ?? false,
+      language: input.language ?? 'en',
+      limit: input.limit ?? ApiLimit.maxAirlineResults,
+    };
     const country = input.country ?? '';
     const base = input.base?.toUpperCase() ?? '';
     // The current list knows an airline's routes only once it is opened: there no airline is
     // left out for having none known. The historic list and the schedules know them all.
-    const withRoutes = (input.withRoutes ?? false) && (input.historic || input.schedules === true);
+    const withRoutes =
+      (input.withRoutes ?? false) &&
+      (input.historic || input.schedules === true || input.merged === true);
+    if (input.merged === true) {
+      return this.searchMergedAirlines(
+        input.query,
+        input.source ?? '',
+        country,
+        base,
+        withRoutes,
+        order,
+      );
+    }
     if (input.schedules === true) {
-      return this.searchSchedules(input.query, country, base, withRoutes);
+      return this.searchSchedules(input.query, country, base, withRoutes, order);
     }
     const data = this.airlines();
     const historicList = await data.historicAirlines();
@@ -2788,9 +2928,32 @@ export class TourApi {
               (airline) => !byCode(airline) && airline.name.toUpperCase().includes(query),
             ),
           ];
+    return this.airlineSearchResult(
+      fetchedAt,
+      this.airlineSource(input.historic),
+      await this.listedAirlines(matched, input.historic, kept),
+      country,
+      base,
+      withRoutes,
+      order,
+    );
+  }
+
+  /**
+   * The airlines of today's list or of 2014's as the list shows them: the
+   * country, and the base and routes from their own routes once kept, else
+   * OpenFlights' of 2014, else the hub Wikidata names.
+   */
+  private async listedAirlines(
+    airlines: readonly Airline[],
+    historicList: boolean,
+    kept: ReadonlySet<string>,
+  ): Promise<ListedAirline[]> {
+    const data = this.airlines();
+    const historicAirlines = (await data.historicAirlines()).airlines;
     // The current list names no country and no base: OpenFlights does, as of 2014.
     const historicByIcao = new Map(
-      historicList.airlines.flatMap((airline) =>
+      historicAirlines.flatMap((airline) =>
         airline.icao === '' ? [] : [[airline.icao, airline] as const],
       ),
     );
@@ -2798,7 +2961,7 @@ export class TourApi {
     const wikidataHubs = await data.hubs();
     const ownFacts = new Map(
       await Promise.all(
-        matched
+        airlines
           .filter((airline) => kept.has(airline.code))
           .map(async (airline) => {
             const flights = (await data.routes(airline.code))?.flights ?? [];
@@ -2808,7 +2971,7 @@ export class TourApi {
     );
     const listed = (airline: Airline): ListedAirline => {
       const { code, name, icao, iata } = airline;
-      const historic = input.historic ? airline : historicByIcao.get(icao);
+      const historic = historicList ? airline : historicByIcao.get(icao);
       const country = airline.country ?? historic?.country;
       const own = ownFacts.get(code);
       const old = historic === undefined ? undefined : historicFacts.get(historic.code);
@@ -2826,19 +2989,104 @@ export class TourApi {
           : {
               routes: facts.routes,
               ...(facts.base === undefined ? {} : { base: facts.base }),
-              ...(own === undefined && !input.historic ? { factsOf2014: true } : {}),
+              ...(own === undefined && !historicList ? { factsOf2014: true } : {}),
             }),
         ...(hubs?.[0] === undefined ? {} : { base: hubs[0], hubs, baseOfWikidata: true }),
       };
     };
-    return this.airlineSearchResult(
-      fetchedAt,
-      this.airlineSource(input.historic),
-      matched.map(listed),
+    return airlines.map(listed);
+  }
+
+  /**
+   * The three sources as one list (plan, section 22.1): each airline once,
+   * with its code in each source that has it. A source not downloaded or
+   * read yet adds nothing. With no words the airlines with most routes come
+   * first.
+   */
+  private async searchMergedAirlines(
+    rawQuery: string,
+    source: '' | AirlineListSource,
+    country: string,
+    base: string,
+    withRoutes: boolean,
+    order: AirlineOrder,
+  ): Promise<AirlineSearchResult> {
+    const data = this.options.airlineData;
+    const current = data === undefined ? undefined : await data.airlines().catch(() => undefined);
+    const historic =
+      data === undefined ? undefined : await data.historicAirlines().catch(() => undefined);
+    const schedules = await this.options.scheduleData?.list().catch(() => undefined);
+    const kept = data === undefined ? new Set<string>() : await data.keptRouteCodes();
+    const boards = [...(await this.boardFlights()).entries()].map(([code, lines]) => ({
+      code,
+      routes: new Set(lines.map((line) => [line.from, line.to].sort().join('-'))).size,
+    }));
+    const merged = mergeAirlineLists({
+      boards,
+      current:
+        current === undefined || current.airlines.length === 0
+          ? []
+          : await this.listedAirlines(current.airlines, false, kept),
+      schedules: (schedules?.airlines ?? []).map(
+        ({ code, name, icao, iata, country: where, base: hub, routes }) => ({
+          code,
+          name,
+          icao,
+          iata,
+          routes,
+          ...(where === undefined ? {} : { country: where }),
+          ...(hub === undefined ? {} : { base: hub }),
+        }),
+      ),
+      historic:
+        historic === undefined || historic.airlines.length === 0
+          ? []
+          : await this.listedAirlines(historic.airlines, true, new Set()),
+    });
+    const query = rawQuery.trim().toUpperCase();
+    const byCode = (airline: MergedAirline): boolean =>
+      airline.icao === query ||
+      airline.iata === query ||
+      Object.values(airline.sources).includes(query);
+    const ofSource = merged.filter(
+      (airline) => source === '' || airline.sources[source] !== undefined,
+    );
+    const matched =
+      query === ''
+        ? [...ofSource].sort(
+            (a, b) => (b.routes ?? -1) - (a.routes ?? -1) || a.name.localeCompare(b.name),
+          )
+        : [
+            ...ofSource.filter(byCode),
+            ...ofSource.filter(
+              (airline) => !byCode(airline) && airline.name.toUpperCase().includes(query),
+            ),
+          ];
+    const dates = {
+      current: current?.fetchedAt ?? null,
+      historic: historic?.fetchedAt ?? null,
+      schedules: schedules?.importedAt ?? null,
+    };
+    const latest = [dates.current, dates.historic, dates.schedules]
+      .filter((date): date is string => date !== null)
+      .sort()
+      .at(-1);
+    const result = await this.airlineSearchResult(
+      latest ?? null,
+      this.airlineSource(false),
+      matched,
       country,
       base,
       withRoutes,
+      order,
     );
+    return {
+      ...result,
+      sourceDates: {
+        ...dates,
+        ...(schedules === undefined ? {} : { scheduleKind: schedules.kind }),
+      },
+    };
   }
 
   /** The pilot's own schedules searched as the airline list is. */
@@ -2847,6 +3095,7 @@ export class TourApi {
     country: string,
     base: string,
     withRoutes = false,
+    order: AirlineOrder = UnsortedAirlines,
   ): Promise<AirlineSearchResult> {
     const list = await this.scheduleData().list();
     const airlines = list?.airlines ?? [];
@@ -2878,18 +3127,62 @@ export class TourApi {
       country,
       base,
       withRoutes,
+      order,
     );
   }
 
+  /**
+   * An airline's country, in one English spelling: the list's own, else
+   * OpenFlights' by ICAO code (by IATA code for an airline with none), else
+   * the country of its base or of a hub.
+   */
+  private async airlineCountries(): Promise<(airline: ListedAirline) => string | undefined> {
+    const data = this.options.airlineData;
+    const historic =
+      data === undefined
+        ? []
+        : (await data.historicAirlines().catch(() => ({ airlines: [] }))).airlines;
+    const byIcao = new Map<string, string>();
+    const byIata = new Map<string, string>();
+    for (const airline of historic) {
+      if (airline.country === undefined) continue;
+      if (airline.icao !== '' && !byIcao.has(airline.icao))
+        byIcao.set(airline.icao, airline.country);
+      if (airline.iata !== '' && !byIata.has(airline.iata))
+        byIata.set(airline.iata, airline.country);
+    }
+    const airportCountry = (ident: string): string | undefined => {
+      const iso = this.options.airports.airport(ident)?.isoCountry;
+      return iso === null || iso === undefined ? undefined : englishNameOfCountryCode(iso);
+    };
+    return (airline) => {
+      const named =
+        airline.country ??
+        (airline.icao === '' ? byIata.get(airline.iata) : byIcao.get(airline.icao));
+      if (named !== undefined) return englishCountryName(named);
+      for (const ident of [airline.base, ...(airline.hubs ?? [])]) {
+        const where = ident === undefined ? undefined : airportCountry(ident);
+        if (where !== undefined) return where;
+      }
+      return undefined;
+    };
+  }
+
   /** A search's answer: filtered by country and base, a page of it, and the countries. */
-  private airlineSearchResult(
+  private async airlineSearchResult(
     fetchedAt: string | null,
     source: AirlineSourceInfo,
-    every: readonly ListedAirline[],
+    listed: readonly ListedAirline[],
     country: string,
     base: string,
     withRoutes: boolean,
-  ): AirlineSearchResult {
+    order: AirlineOrder = UnsortedAirlines,
+  ): Promise<AirlineSearchResult> {
+    const countryOf = await this.airlineCountries();
+    const every = listed.map((airline) => {
+      const where = countryOf(airline);
+      return where === undefined ? airline : { ...airline, country: where };
+    });
     // Only with routes: the airlines with none are left out, of the countries' counts too.
     const all = withRoutes ? every.filter((airline) => (airline.routes ?? 0) > 0) : every;
     const countryCounts = new Map<string, number>();
@@ -2907,7 +3200,10 @@ export class TourApi {
       fetchedAt,
       source,
       total: found.length,
-      airlines: found.slice(0, ApiLimit.maxAirlineResults),
+      airlines: sortAirlines(found, order.sort, order.descending, order.language).slice(
+        0,
+        order.limit,
+      ),
       countries: [...countryCounts]
         .map(([country, count]) => ({ country, count }))
         .sort((a, b) => a.country.localeCompare(b.country)),
@@ -2936,6 +3232,7 @@ export class TourApi {
    * (or with `refresh`), the hubs, and why the class cannot fly a route.
    */
   async airlineNetwork(input: AirlineNetworkInput): Promise<AirlineNetworkResult> {
+    if (input.sources !== undefined) return this.mergedNetwork(input, input.sources);
     const code = input.code.toUpperCase();
     if (input.schedules) {
       const schedules = this.scheduleData();
@@ -2992,6 +3289,263 @@ export class TourApi {
     return addition === undefined ? result : { ...result, addedFrom: addition.source };
   }
 
+  /**
+   * An airline's routes from every source that has it, each route with the
+   * sources that have it: the schedules, today's routes, and 2014's when
+   * asked for or when the airline is in no other source.
+   */
+  private async mergedNetwork(
+    input: AirlineNetworkInput,
+    sources: AirlineSources,
+  ): Promise<AirlineNetworkResult> {
+    const parts: {
+      source: AirlineListSource;
+      info: AirlineSourceInfo;
+      fetchedAt: string;
+      flights: readonly AirlineFlight[];
+      boards?: readonly BoardRef[];
+    }[] = [];
+    let airline: Airline | undefined;
+    if (sources.schedules !== undefined) {
+      const schedules = this.scheduleData();
+      const list = await schedules.list();
+      const found = list?.airlines.find((entry) => entry.code === sources.schedules);
+      const flights = await schedules.flights(sources.schedules);
+      if (list !== undefined && found !== undefined && flights !== undefined) {
+        airline = { code: found.code, name: found.name, icao: found.icao, iata: found.iata };
+        parts.push({
+          source: AirlineListSource.schedules,
+          info: this.airlineSource(false, true, list.kind),
+          fetchedAt: list.importedAt,
+          flights: scheduleNetworkFlights(flights),
+        });
+      }
+    }
+    let addedFrom: AirlineNetworkResult['addedFrom'];
+    if (sources.current !== undefined) {
+      const data = this.airlines();
+      const code = sources.current;
+      const found = (await data.airlines()).airlines.find((entry) => entry.code === code);
+      if (found !== undefined) {
+        airline = { code: found.code, name: found.name, icao: found.icao, iata: found.iata };
+      }
+      let kept = input.refresh ? undefined : await data.routes(code);
+      if (kept === undefined) {
+        try {
+          kept = await data.refreshRoutes(code);
+        } catch (error) {
+          // No routes today is no error while another source has some.
+          if (!(error instanceof NoAirlineRoutesError)) {
+            throw new ApiError(ApiErrorCode.noAirlineData, (error as Error).message);
+          }
+        }
+      }
+      if (kept !== undefined) {
+        parts.push({
+          source: AirlineListSource.current,
+          info: this.airlineSource(false),
+          fetchedAt: kept.fetchedAt,
+          flights: kept.flights,
+        });
+      }
+      addedFrom = AirlineRouteAdditions.find((entry) => entry.icao === found?.icao)?.source;
+    }
+    const only2014 = sources.current === undefined && sources.schedules === undefined;
+    if (sources.historic !== undefined && (input.with2014 || only2014)) {
+      const data = this.airlines();
+      const kept = await data.historicRoutes(sources.historic);
+      if (airline === undefined) {
+        const found = (await data.historicAirlines()).airlines.find(
+          (entry) => entry.code === sources.historic,
+        );
+        if (found !== undefined) {
+          airline = { code: found.code, name: found.name, icao: found.icao, iata: found.iata };
+        }
+      }
+      if (kept !== undefined) {
+        parts.push({
+          source: AirlineListSource.historic,
+          info: this.airlineSource(true),
+          fetchedAt: kept.fetchedAt,
+          flights: kept.flights,
+        });
+      }
+    }
+    const departures: RouteDeparture[] = [];
+    if (sources.schedules !== undefined) {
+      const schedules = this.scheduleData();
+      const utc = (await schedules.list())?.kind === ScheduleKind.openSky;
+      for (const flight of (await schedules.flights(sources.schedules)) ?? []) {
+        departures.push({
+          from: flight.from,
+          to: flight.to,
+          flightNumber: flight.flightNumber,
+          days: flight.days,
+          departs: flight.departs,
+          ...(utc ? { utc } : {}),
+        });
+      }
+    }
+    if (sources.board !== undefined) {
+      const board = (await this.boardFlights()).get(sources.board) ?? [];
+      if (board.length > 0) {
+        const titles = [...new Set(board.map((line) => line.title))];
+        const boards = [...new Map(board.map((line) => [line.title, line.board])).values()];
+        parts.push({
+          source: AirlineListSource.board,
+          info: {
+            name:
+              titles.slice(0, MaxBoardTitles).join('; ') +
+              (titles.length > MaxBoardTitles ? '; …' : ''),
+            site: '',
+            license: "The boards that come with the app and the pilot's own timetables",
+            caveat:
+              'Flights read from airport boards and timetables, by the airline code in the flight number.',
+            historic: false,
+          },
+          boards,
+          fetchedAt:
+            board
+              .map((line) => line.updatedAt)
+              .sort()
+              .at(-1) ?? '',
+          flights: board.map((line) => ({
+            callsign: line.flightNumber,
+            airports: [line.from, line.to],
+          })),
+        });
+        for (const line of board) {
+          if (line.departs !== null) {
+            departures.push({
+              from: line.from,
+              to: line.to,
+              flightNumber: line.flightNumber,
+              days: line.days,
+              departs: line.departs,
+              board: line.board,
+              ...(line.utc ? { utc: true } : {}),
+            });
+          }
+        }
+      }
+    }
+    if (parts.length === 0) {
+      throw new ApiError(
+        ApiErrorCode.noAirlineRoutes,
+        `No source has routes for ${input.code.toUpperCase()}.`,
+      );
+    }
+    const code = input.code.toUpperCase();
+    const result = this.networkResult(
+      airline ?? { code, name: code, icao: '', iata: '' },
+      {
+        fetchedAt:
+          parts
+            .map((part) => part.fetchedAt)
+            .sort()
+            .at(-1) ?? '',
+        flights: parts.flatMap((part) => part.flights),
+      },
+      parts[0]?.info ?? this.airlineSource(false),
+      input,
+    );
+    const keys = parts.map(
+      (part) =>
+        [
+          part.source,
+          new Set(airlinePairs(part.flights).map((pair) => `${pair.from}-${pair.to}`)),
+        ] as const,
+    );
+    return {
+      ...result,
+      routes: result.routes.map((route) => {
+        const flights = departures.filter(
+          (flight) =>
+            (flight.from === route.from && flight.to === route.to) ||
+            (flight.from === route.to && flight.to === route.from),
+        );
+        return {
+          ...route,
+          sources: keys
+            .filter(([, pairs]) => pairs.has(`${route.from}-${route.to}`))
+            .map(([source]) => source),
+          ...(flights.length === 0 ? {} : { departures: uniqueDepartures(flights) }),
+        };
+      }),
+      parts: parts.map(({ source, info, fetchedAt, boards }) => ({
+        source,
+        info,
+        fetchedAt,
+        ...(boards === undefined ? {} : { boards }),
+      })),
+      has2014: sources.historic !== undefined && !only2014,
+      ...(addedFrom === undefined ? {} : { addedFrom }),
+    };
+  }
+
+  /**
+   * The flights of the airport boards and the pilot's own timetables by the
+   * airline code in their numbers: only lines with both airports known.
+   */
+  private async boardFlights(): Promise<
+    Map<
+      string,
+      {
+        readonly from: string;
+        readonly to: string;
+        readonly flightNumber: string;
+        readonly days: readonly number[];
+        readonly departs: string | null;
+        readonly title: string;
+        readonly board: BoardRef;
+        readonly utc: boolean;
+        readonly updatedAt: string;
+      }[]
+    >
+  > {
+    const byCode = new Map<
+      string,
+      {
+        from: string;
+        to: string;
+        flightNumber: string;
+        days: readonly number[];
+        departs: string | null;
+        title: string;
+        board: BoardRef;
+        utc: boolean;
+        updatedAt: string;
+      }[]
+    >();
+    const timetables = (await this.options.timetables?.list().catch(() => [])) ?? [];
+    // The latest season first: its board is named first.
+    const ordered = [...timetables].sort(
+      (a, b) => (builtInBoard(b.id)?.year ?? 0) - (builtInBoard(a.id)?.year ?? 0),
+    );
+    for (const timetable of ordered) {
+      const board: BoardRef = builtInBoard(timetable.id) ?? { title: timetable.title };
+      for (const line of timetable.lines) {
+        const code = flightAirlineCode(line.flightNumber ?? '');
+        if (code === undefined || line.fromIdent === null || line.toIdent === null) continue;
+        if (line.fromIdent === line.toIdent) continue;
+        const list = byCode.get(code) ?? [];
+        list.push({
+          from: line.fromIdent,
+          to: line.toIdent,
+          flightNumber: (line.flightNumber ?? '').replace(/\s+/gu, ''),
+          days: parseDays(line.days ?? '') ?? [],
+          departs: line.departs,
+          title: timetable.title,
+          board,
+          utc: timetable.timeBasis === TimeBasis.utc,
+          updatedAt: timetable.updatedAt,
+        });
+        byCode.set(code, list);
+      }
+    }
+    return byCode;
+  }
+
   /** An airline's routes for the aircraft class asked, with its hubs and airports. */
   private networkResult(
     airline: Airline,
@@ -3038,7 +3592,7 @@ export class TourApi {
 
   /** What an airline tour would be: the chain, its parts, distance and time; nothing is saved. */
   async previewAirlineTour(input: AirlineTourInput): Promise<AirlineTourPreview> {
-    const airline = await this.airlineNamed(input.code, input.historic, input.schedules);
+    const airline = await this.airlineNamed(input);
     const plan = this.planAirline({
       ...input,
       aircraftClass: input.aircraftClass,
@@ -3055,7 +3609,7 @@ export class TourApi {
    */
   async createAirlineTour(input: AirlineTourInput): Promise<GrandTourView> {
     const library = this.grandLibrary();
-    const airline = await this.airlineNamed(input.code, input.historic, input.schedules);
+    const airline = await this.airlineNamed(input);
     const fleet = await this.fleetClassesOf(input);
     const plan = this.planAirline({
       ...input,
@@ -3145,24 +3699,31 @@ export class TourApi {
    * not have it. No code: the pilot's own route list.
    */
   private async airlineNamed(
-    rawCode: string | undefined,
-    historic: boolean,
-    schedules = false,
+    input: Pick<AirlineTourInput, 'code' | 'historic' | 'schedules' | 'sources'>,
   ): Promise<{ code: string; name: string }> {
-    if (rawCode === undefined) return { code: '', name: OwnRoutesWord };
-    const code = rawCode.toUpperCase();
-    if (schedules) {
-      const list = await this.options.scheduleData?.list();
-      return { code, name: list?.airlines.find((entry) => entry.code === code)?.name ?? code };
-    }
+    if (input.code === undefined) return { code: '', name: OwnRoutesWord };
+    const code = input.code.toUpperCase();
+    const sources = tourSources(input);
     const data = this.options.airlineData;
-    const list =
-      data === undefined
-        ? []
-        : historic
-          ? (await data.historicAirlines()).airlines
-          : (await data.airlines()).airlines;
-    return { code, name: list.find((entry) => entry.code === code)?.name ?? code };
+    // As today's list names it, else the schedules, else 2014's.
+    if (sources.current !== undefined && data !== undefined) {
+      const found = (await data.airlines()).airlines.find(
+        (entry) => entry.code === sources.current,
+      );
+      if (found !== undefined) return { code, name: found.name };
+    }
+    if (sources.schedules !== undefined) {
+      const list = await this.options.scheduleData?.list();
+      const found = list?.airlines.find((entry) => entry.code === sources.schedules);
+      if (found !== undefined) return { code, name: found.name };
+    }
+    if (sources.historic !== undefined && data !== undefined) {
+      const found = (await data.historicAirlines()).airlines.find(
+        (entry) => entry.code === sources.historic,
+      );
+      if (found !== undefined) return { code, name: found.name };
+    }
+    return { code, name: code };
   }
 
   /** The routes chained and cut into parts; an error when none can be flown. */
@@ -3299,10 +3860,9 @@ export class TourApi {
     const pool = new Map(
       this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
     );
+    const historicCode = tourSources(input).historic;
     const kept =
-      input.code !== undefined && input.historic
-        ? await this.airlines().historicRoutes(input.code)
-        : undefined;
+      historicCode === undefined ? undefined : await this.airlines().historicRoutes(historicCode);
     const equipment = new Map(
       airlinePairs(kept?.flights ?? []).map((pair) => [
         `${pair.from}-${pair.to}`,
@@ -3331,7 +3891,11 @@ export class TourApi {
       throw new ApiError(ApiErrorCode.noTourStore, 'Timetables are not available here.');
     }
     const at = this.now().toISOString();
-    const previous = input.id === undefined ? undefined : await library?.get(input.id);
+    // One that comes with the app stays as it is: the pilot's changes are saved as their own copy.
+    const previous =
+      input.id === undefined || isBuiltInTimetable(input.id)
+        ? undefined
+        : await library?.get(input.id);
     const origin = input.origin;
     const lines: TimetableLine[] = [
       ...input.lines.map((line) => ({
@@ -3413,13 +3977,14 @@ export class TourApi {
     };
   }
 
-  /** The pilot's timetables, newest first. */
+  /** The pilot's timetables, newest first, then those that come with the app. */
   async listTimetables(): Promise<{ readonly timetables: readonly TimetableSummary[] }> {
     const all = (await this.options.timetables?.list()) ?? [];
+    const own = all.filter((timetable) => !isBuiltInTimetable(timetable.id));
+    const builtIn = all.filter((timetable) => isBuiltInTimetable(timetable.id));
     return {
-      timetables: [...all]
-        .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
-        .map((timetable) => ({
+      timetables: [...own.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)), ...builtIn].map(
+        (timetable) => ({
           id: timetable.id,
           title: timetable.title,
           validFrom: timetable.validFrom,
@@ -3427,7 +3992,10 @@ export class TourApi {
           lines: timetable.lines.length,
           routes: timetableRoutes(timetable.lines).length,
           updatedAt: timetable.updatedAt,
-        })),
+          builtIn: isBuiltInTimetable(timetable.id),
+          origin: timetableOrigin(timetable.lines),
+        }),
+      ),
     };
   }
 
@@ -4916,6 +5484,17 @@ export interface TimetableSummary {
   readonly lines: number;
   readonly routes: number;
   readonly updatedAt: string;
+  /** One that comes with the app (VEKTARO's archived schedules), not the pilot's. */
+  readonly builtIn: boolean;
+  /** The airport every line leaves from (an airport board); null when they leave from several. */
+  readonly origin: string | null;
+}
+
+/** The airport every line leaves from; null when they leave from several or none is matched. */
+function timetableOrigin(lines: readonly TimetableLine[]): string | null {
+  const origins = new Set(lines.map((line) => line.fromIdent));
+  const [only] = origins;
+  return origins.size === 1 && only !== undefined ? only : null;
 }
 
 /**

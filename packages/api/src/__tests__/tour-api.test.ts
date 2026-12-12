@@ -23,6 +23,12 @@ import {
   type CyclingEdition,
   SightIndex,
   SightKind,
+  LineReading,
+  ScheduleImportStage,
+  TimeBasis,
+  TimetableFormat,
+  TimetableLayout,
+  type ScheduleImportProgress,
 } from '@xtour/core';
 import type { AirportSource } from '../airport-source';
 import {
@@ -2713,5 +2719,155 @@ describe('airline schedules', () => {
       departAt: '2027-06-16T07:00:00.000Z',
       timetable: { flightNumber: 'GRD105', days: '3', departs: '09:00' },
     });
+  });
+
+  it('merges the schedules into the one list and times the legs they have', async () => {
+    const { api, library, file } = await withSchedules();
+    await api.importSchedules({ file });
+    const list = await api.searchAirlines({ query: 'grid', historic: false, merged: true });
+    expect(list.airlines).toEqual([
+      expect.objectContaining({ name: 'Grid Air', sources: { schedules: 'GRD' }, routes: 1 }),
+    ]);
+    expect(list.sourceDates).toMatchObject({ schedules: now.toISOString(), current: null });
+    const network = await api.airlineNetwork(
+      AirlineNetworkInput.parse({ code: 'GRD', sources: { schedules: 'GRD' }, hubsOnly: false }),
+    );
+    expect(network.routes.map((route) => route.sources)).toEqual([['schedules']]);
+    expect(network.routes[0]?.departures).toEqual([
+      { from: 'G55', to: 'G56', flightNumber: 'GRD106', days: [3], departs: '13:00' },
+      { from: 'G56', to: 'G55', flightNumber: 'GRD105', days: [3], departs: '09:00' },
+    ]);
+    expect(network.parts?.map((part) => part.source)).toEqual(['schedules']);
+    const view = await api.createAirlineTour(
+      AirlineTourInput.parse({
+        code: 'GRD',
+        sources: { schedules: 'GRD' },
+        aircraftClass: AircraftClassId.lightPiston,
+        routes: [['G56', 'G55']],
+        start: 'G56',
+        plannedAt: now.toISOString(),
+      }),
+    );
+    const tour = present(await library.get(present(view.grandTour.stages[0]).tourId));
+    expect(tour.legs[0]?.departAt).toBe('2027-06-16T07:00:00.000Z');
+  });
+});
+
+describe('airline list problems found by the pilot', () => {
+  /**
+   * Grid Air flies from G56 to five fields: G56 is its base. The list and
+   * OpenFlights name no country; the airports are all in Ukraine. A saved
+   * timetable of the pilot has one more Grid Air flight, GRD 7 to G57.
+   */
+  async function withGridAir() {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airline-problems-'));
+    const file = path.join(directory, 'Database.db');
+    const database = new DatabaseSync(file);
+    database.exec(
+      'CREATE TABLE Database (Compagnies TEXT, ICAO_DEP TEXT, ICAO_ARR TEXT, Avion TEXT, Heure_DEP TEXT, Numero_Vol TEXT, Registration TEXT, Jours TEXT)',
+    );
+    const insert = database.prepare('INSERT INTO Database VALUES (?, ?, ?, ?, ?, ?, NULL, ?)');
+    for (const [index, to] of ['G50', 'G51', 'G52', 'G53', 'G54'].entries()) {
+      insert.run('Grid Air', 'G56', to, 'Antonov An-2', '09:00', `GRD10${index}`, 'Mercredi');
+    }
+    database.close();
+    const timetables = new TimetableLibrary(path.join(directory, 'timetables'));
+    await timetables.save({
+      format: TimetableFormat.name,
+      formatVersion: TimetableFormat.version,
+      id: '00000000-0000-4000-8000-000000000777',
+      title: 'Grid Air summer',
+      issuer: null,
+      validFrom: null,
+      validTo: null,
+      timeBasis: TimeBasis.local,
+      currency: null,
+      layout: TimetableLayout.airportBoard,
+      pictureName: null,
+      lines: [
+        {
+          from: 'Field G56',
+          to: 'Field G57',
+          fromIdent: 'G56',
+          toIdent: 'G57',
+          flightNumber: 'GRD 7',
+          aircraft: null,
+          days: '1',
+          departs: '12:00',
+          arrives: null,
+          fare: null,
+          remarks: null,
+          reading: LineReading.sure,
+        },
+      ],
+      createdAt: now.toISOString(),
+      updatedAt: now.toISOString(),
+    });
+    const progress: ScheduleImportProgress[] = [];
+    const api = new TourApi({
+      airports: {
+        ...source,
+        // The airport database knows each field's country.
+        airport: (ident) =>
+          pool.some((airport) => airport.ident === ident)
+            ? ({ ident, isoCountry: 'UA' } as AirportDetail)
+            : undefined,
+      },
+      tours: new TourLibrary(path.join(directory, 'tours'), 'test'),
+      grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+      scheduleData: new ScheduleData(path.join(directory, 'schedules'), () => now),
+      timetables,
+      onScheduleProgress: (next) => progress.push(next),
+      now: () => now,
+    });
+    return { api, file, progress };
+  }
+
+  // Reported: airlines without a country in the list had an empty Country cell.
+  it('gives an airline the list names no country that of its base', async () => {
+    const { api, file } = await withGridAir();
+    await api.importSchedules({ file });
+    const list = await api.searchAirlines({ query: 'GRD', historic: false, merged: true });
+    expect(list.airlines[0]).toMatchObject({ name: 'Grid Air', base: 'G56', country: 'Ukraine' });
+    expect(list.countries).toEqual([{ country: 'Ukraine', count: 1 }]);
+  });
+
+  // Asked: the boards and own timetables shown in the airline list, not in a fold of their own.
+  it("joins a saved timetable's flights to the airline by the code in their numbers", async () => {
+    const { api, file } = await withGridAir();
+    await api.importSchedules({ file });
+    const list = await api.searchAirlines({ query: 'GRD', historic: false, merged: true });
+    expect(list.airlines[0]?.sources).toEqual({ schedules: 'GRD', board: 'GRD' });
+    const network = await api.airlineNetwork(
+      AirlineNetworkInput.parse({
+        code: 'GRD',
+        sources: { schedules: 'GRD', board: 'GRD' },
+        hubsOnly: false,
+      }),
+    );
+    const toG57 = network.routes.find((route) => route.to === 'G57' || route.from === 'G57');
+    expect(toG57?.sources).toEqual(['board']);
+    expect(toG57?.departures).toEqual([
+      {
+        from: 'G56',
+        to: 'G57',
+        flightNumber: 'GRD7',
+        days: [1],
+        departs: '12:00',
+        board: { title: 'Grid Air summer' },
+      },
+    ]);
+    expect(network.parts?.find((part) => part.source === 'board')?.boards).toEqual([
+      { title: 'Grid Air summer' },
+    ]);
+  });
+
+  // Reported: the import showed no stage; the line must also go when reading fails.
+  it('ends the import progress also when the file cannot be read', async () => {
+    const { api, progress } = await withGridAir();
+    await expect(
+      api.importSchedules({ file: path.join(directory ?? '', 'none.zip') }),
+    ).rejects.toMatchObject({ code: ApiErrorCode.noSchedules });
+    expect(progress.at(-1)).toEqual({ stage: ScheduleImportStage.done });
   });
 });

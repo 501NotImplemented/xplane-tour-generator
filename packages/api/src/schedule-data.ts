@@ -26,6 +26,8 @@ import { createGunzip } from 'node:zlib';
 import { unzipSync } from 'fflate';
 import {
   OpenSkyFlights,
+  ScheduleImportStage,
+  type ScheduleImportProgress,
   OpenSkySource,
   ScheduleSource,
   TimeBasis,
@@ -257,6 +259,9 @@ async function readOpenSky(file: string, flights: OpenSkyFlights): Promise<void>
   }
 }
 
+/** Saving tells how far it got once in so many airlines. */
+const SavingReportEvery = 50;
+
 const safeCode = (code: string): string => code.toUpperCase().replace(/[^A-Z0-9]/gu, '');
 
 async function writeAtomic(file: string, content: string): Promise<void> {
@@ -267,6 +272,9 @@ async function writeAtomic(file: string, content: string): Promise<void> {
 }
 
 export class ScheduleData {
+  /** Told how far the import being run got. */
+  private report: (progress: ScheduleImportProgress) => void = () => undefined;
+
   constructor(
     private readonly folder: string,
     private readonly now: () => Date = () => new Date(),
@@ -301,10 +309,16 @@ export class ScheduleData {
   async import(
     file: string,
     known: ReadonlyMap<string, KnownAirline> = new Map(),
+    onProgress: (progress: ScheduleImportProgress) => void = () => undefined,
   ): Promise<ScheduleList> {
-    const lists = await openSkyFiles(file);
-    if (lists !== undefined) return this.importOpenSky(file, lists, known);
-    return this.importDatabase(file);
+    this.report = onProgress;
+    try {
+      const lists = await openSkyFiles(file);
+      if (lists !== undefined) return await this.importOpenSky(file, lists, known);
+      return await this.importDatabase(file);
+    } finally {
+      this.report = () => undefined;
+    }
   }
 
   /**
@@ -318,7 +332,15 @@ export class ScheduleData {
     known: ReadonlyMap<string, KnownAirline>,
   ): Promise<ScheduleList> {
     const flights = new OpenSkyFlights();
-    for (const list of lists) await readOpenSky(list, flights);
+    for (const [index, list] of lists.entries()) {
+      this.report({
+        stage: ScheduleImportStage.reading,
+        index: index + 1,
+        total: lists.length,
+        file: path.basename(list),
+      });
+      await readOpenSky(list, flights);
+    }
     const name = (code: string): string => known.get(code)?.name ?? code;
     const airlines = scheduledAirlines(flights.rows(name));
     if (airlines.length === 0) {
@@ -338,11 +360,20 @@ export class ScheduleData {
   private async importDatabase(file: string): Promise<ScheduleList> {
     const scratch = await mkdtemp(path.join(os.tmpdir(), 'xtour-schedules-'));
     try {
+      if (file.toLowerCase().endsWith(ZipExtension)) {
+        this.report({ stage: ScheduleImportStage.unpacking, file: path.basename(file) });
+      }
       const { databases, airlineList } = await this.databases(file, scratch);
       // The first database's airlines are kept whole; another adds only airlines it lacks.
       const airlines: ScheduledAirline[] = [];
       const seen = new Set<string>();
-      for (const database of databases) {
+      for (const [index, database] of databases.entries()) {
+        this.report({
+          stage: ScheduleImportStage.reading,
+          index: index + 1,
+          total: databases.length,
+          file: path.basename(database),
+        });
         const found = scheduledAirlines(scheduleRows(database)).filter(
           (airline) => !seen.has(airline.name.toLowerCase()),
         );
@@ -380,7 +411,10 @@ export class ScheduleData {
     await rm(flightsFolder, { recursive: true, force: true });
     await mkdir(flightsFolder, { recursive: true });
     const listed: ScheduleAirline[] = [];
-    for (const { airline, listed: entry } of coded) {
+    for (const [index, { airline, listed: entry }] of coded.entries()) {
+      if (index % SavingReportEvery === 0) {
+        this.report({ stage: ScheduleImportStage.saving, index: index + 1, total: coded.length });
+      }
       await writeFile(
         path.join(flightsFolder, `${safeCode(entry.code)}.json`),
         JSON.stringify(airline.flights),

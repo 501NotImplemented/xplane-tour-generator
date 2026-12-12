@@ -16,6 +16,7 @@ import {
 import {
   api,
   type AirlineSourceMode,
+  type AirlineSources,
   type AirlineTourBody,
   type AirlineTourPreview,
 } from './api-client';
@@ -30,6 +31,7 @@ export function AirlineTourPlanner({
   hubs,
   code,
   mode,
+  sources,
   aircraftClass,
   onSaved,
   name,
@@ -42,6 +44,8 @@ export function AirlineTourPlanner({
   /** Absent: the pilot's own list. */
   readonly code?: string | undefined;
   readonly mode: AirlineSourceMode;
+  /** The merged list: the airline's code in each source; mode is then not used. */
+  readonly sources?: AirlineSources | undefined;
   /** Undefined: each route with the aircraft the airline would fly it with. */
   readonly aircraftClass: AircraftClassId | undefined;
   readonly onSaved: (grandTourId: string) => void;
@@ -71,7 +75,9 @@ export function AirlineTourPlanner({
   const body = (): AirlineTourBody => ({
     ...(code === undefined
       ? {}
-      : { code, historic: mode === 'historic', schedules: mode === 'schedules' }),
+      : sources !== undefined
+        ? { code, sources }
+        : { code, historic: mode === 'historic', schedules: mode === 'schedules' }),
     ...(aircraftClass === undefined ? {} : { aircraftClass }),
     routes,
     partLegs,
@@ -183,7 +189,11 @@ export function AirlineTourPlanner({
       >
         {t(CommonKey.airlinesTourSave)}
       </button>
-      {error !== undefined && <p className="error small">{error}</p>}
+      {error !== undefined && (
+        <p className="error small" role="alert">
+          {error}
+        </p>
+      )}
       {preview !== undefined && (
         <div className="small">
           <p>

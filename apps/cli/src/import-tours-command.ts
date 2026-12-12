@@ -16,6 +16,7 @@ import path from 'node:path';
 import {
   ApiError,
   CommunityImport,
+  UpdateTourInput,
   aircraftClassFor,
   medianLegNm,
   choosePlanSets,
@@ -113,6 +114,45 @@ interface TourMeta {
   readonly retrieved: string;
   readonly source: string;
   readonly routes?: string;
+  /** The author's briefing of the tour by language code (an IVAO tour's introduction). */
+  readonly briefings?: Readonly<Record<string, { readonly title: string; readonly text: string }>>;
+  /** Briefings of single legs, found by their two airports; Markdown by language code. */
+  readonly legBriefings?: readonly LegBriefing[];
+}
+
+interface LegBriefing {
+  readonly from: string;
+  readonly to: string;
+  readonly booklet: Readonly<Record<string, string>>;
+}
+
+/**
+ * The leg changes that give each leg of the tour its briefing: the first
+ * briefing not used yet for the same two airports, so a route flown twice
+ * gets both of its texts.
+ */
+export function legBooklets(
+  legs: readonly { readonly from: string; readonly to: string }[],
+  briefings: readonly LegBriefing[],
+): { index: number; booklet: Record<string, string> }[] {
+  const used = new Set<number>();
+  const same = (a: string, b: string) => a.toUpperCase() === b.toUpperCase();
+  const changes: { index: number; booklet: Record<string, string> }[] = [];
+  for (const [index, leg] of legs.entries()) {
+    const found = briefings.findIndex(
+      (briefing, at) => !used.has(at) && same(briefing.from, leg.from) && same(briefing.to, leg.to),
+    );
+    const briefing = briefings[found];
+    if (briefing === undefined) continue;
+    used.add(found);
+    const booklet = Object.fromEntries(
+      Object.entries(briefing.booklet)
+        .filter(([, text]) => text.trim() !== '')
+        .map(([language, text]) => [language, truncate(text, TourLimit.maxBookletLength)]),
+    );
+    if (Object.keys(booklet).length > 0) changes.push({ index, booklet });
+  }
+  return changes;
 }
 
 export interface ImportedTour {
@@ -258,6 +298,23 @@ function description(meta: TourMeta): string {
   return truncate((meta.description ?? '').trim(), TourLimit.maxDescriptionLength);
 }
 
+/** The tour briefings within the tour's limits. */
+function tourBriefings(
+  briefings: NonNullable<TourMeta['briefings']>,
+): Record<string, { title: string; text: string }> {
+  return Object.fromEntries(
+    Object.entries(briefings)
+      .filter(([, briefing]) => briefing.text.trim() !== '')
+      .map(([language, briefing]) => [
+        language,
+        {
+          title: truncate(briefing.title, TourLimit.maxNameLength),
+          text: truncate(briefing.text, TourLimit.maxBookletLength),
+        },
+      ]),
+  );
+}
+
 /** Imports one tour folder; never throws for a bad tour, it reports it. */
 export async function importTourFolder(api: TourApi, folder: string): Promise<FolderReport> {
   const meta = JSON.parse(
@@ -307,12 +364,21 @@ export async function importTourFolder(api: TourApi, folder: string): Promise<Fo
           if (!(error instanceof ApiError)) throw error;
         }
       }
-      await api.updateTour({
+      const base = {
         id,
         description: description(meta),
         tags: [CommunityImport.tag],
         ...(coverSet ? { coverCredit: `${origin.author}, ${origin.site}` } : {}),
+      };
+      const briefings = meta.briefings === undefined ? undefined : tourBriefings(meta.briefings);
+      const legChanges = legBooklets(made.tour.legs, meta.legBriefings ?? []);
+      const withBriefings = UpdateTourInput.safeParse({
+        ...base,
+        ...(briefings === undefined ? {} : { briefings }),
+        ...(legChanges.length === 0 ? {} : { legs: legChanges }),
       });
+      // Briefings the schema refuses are left out; the tour stays.
+      await api.updateTour(withBriefings.success ? withBriefings.data : base);
       return {
         id,
         name,

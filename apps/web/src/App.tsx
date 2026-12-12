@@ -366,7 +366,7 @@ export function App() {
                     />
                   )}
                   {planMode === PlanMode.airline && (
-                    <AirlineCard onShow={showRoute.airlines} onSaved={showGrand} />
+                    <AirlineCard onShow={showRoute.airlines} onSaved={showGrand} events={events} />
                   )}
                   {planMode === PlanMode.ferry && (
                     <FerryPlannerCard

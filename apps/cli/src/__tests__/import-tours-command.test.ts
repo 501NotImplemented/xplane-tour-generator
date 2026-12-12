@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { TourApi, TourLibrary, type AirportSource } from '@xtour/api';
 import type { AirportDetail, AirportSummary, GeneratorAirport } from '@xtour/core';
-import { parseImportToursArguments, runImportTours } from '../import-tours-command';
+import { legBooklets, parseImportToursArguments, runImportTours } from '../import-tours-command';
 
 /** A row of grass strips 0.5° apart around 49°N 30°E: made up. */
 const pool: GeneratorAirport[] = Array.from({ length: 6 }, (_, index) => ({
@@ -153,5 +153,57 @@ describe('runImportTours', () => {
     const state = JSON.parse(await readFile(path.join(data, 'community-import.json'), 'utf8'));
     expect(Object.keys(state.imported)).toEqual(['1', '2']);
     expect(lines[0]).toBe('1: 1 tour(s)\n');
+  });
+});
+
+describe('legBooklets', () => {
+  it('gives each leg the first unused briefing of its two airports', () => {
+    const legs = [
+      { from: 'G00', to: 'G01' },
+      { from: 'G01', to: 'G00' },
+      { from: 'G00', to: 'G01' },
+      { from: 'G01', to: 'G02' },
+    ];
+    const briefings = [
+      { from: 'g00', to: 'g01', booklet: { en: 'First', pl: 'Pierwszy' } },
+      { from: 'G00', to: 'G01', booklet: { en: 'Again' } },
+      { from: 'G01', to: 'G02', booklet: { en: ' ' } },
+    ];
+    expect(legBooklets(legs, briefings)).toEqual([
+      { index: 0, booklet: { en: 'First', pl: 'Pierwszy' } },
+      { index: 2, booklet: { en: 'Again' } },
+    ]);
+  });
+});
+
+describe('runImportTours briefings', () => {
+  it("keeps the tour's and the legs' briefings from meta.json", async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-import-'));
+    const root = path.join(directory, 'downloads');
+    const data = path.join(directory, 'data');
+    await mkdir(data, { recursive: true });
+    await tourFolder(
+      root,
+      'ivao',
+      { '01.fms': fms('G00', 'G01'), '02.fms': fms('G01', 'G02'), '03.fms': fms('G02', 'G03') },
+      {
+        ...meta('Division tour'),
+        briefings: { pl: { title: 'Wycieczka', text: 'Lecimy.' } },
+        legBriefings: [{ from: 'G01', to: 'G02', booklet: { en: 'Over the river.' } }],
+      },
+    );
+    const api = new TourApi({
+      airports: source,
+      tours: new TourLibrary(path.join(data, 'tours'), 'test'),
+    });
+    const [report] = await runImportTours(
+      api,
+      data,
+      { folder: root, msfsOnly: false },
+      () => undefined,
+    );
+    const { tour } = await api.getTour({ id: report?.imported[0]?.id ?? '' });
+    expect(tour.briefings).toEqual({ pl: { title: 'Wycieczka', text: 'Lecimy.' } });
+    expect(tour.legs.map((leg) => leg.booklet)).toEqual([null, { en: 'Over the river.' }, null]);
   });
 });

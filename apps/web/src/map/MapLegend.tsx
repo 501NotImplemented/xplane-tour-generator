@@ -18,6 +18,8 @@ export interface LegendEntry {
   readonly ring?: string;
   /** Drawn as a tinted area, not a dot. */
   readonly area?: boolean;
+  /** Drawn as a stretch of line. */
+  readonly line?: boolean;
 }
 
 export const LegendEntries: readonly LegendEntry[] = [
@@ -38,6 +40,13 @@ export const LegMarkLegendEntries: readonly LegendEntry[] = [
   { label: CommonKey.mapLegendOtherAirspace, fill: MapColor.otherAirspace, area: true },
 ];
 
+/** Shown while a grand tour is drawn whole: the part to fly now, the others, those flown. */
+export const GrandTourLegendEntries: readonly LegendEntry[] = [
+  { label: CommonKey.mapLegendCurrentPart, fill: MapColor.currentPart, line: true },
+  { label: CommonKey.mapLegendOtherParts, fill: MapColor.route, line: true },
+  { label: CommonKey.mapLegendFlownParts, fill: MapColor.targetVisited, line: true },
+];
+
 /** Shown while the route keeps to a country or region. */
 export const AreaLegendEntry: LegendEntry = {
   label: CommonKey.mapLegendArea,
@@ -48,9 +57,12 @@ export const AreaLegendEntry: LegendEntry = {
 export function MapLegend({
   legMarks,
   area = false,
+  grandTour = false,
   onCheckFrameRate,
 }: {
   legMarks?: LegMarks;
+  /** A grand tour is drawn whole, its current part apart. */
+  grandTour?: boolean;
   /** An area limit is outlined on the map. */
   area?: boolean;
   /** Moves the map and times its frames (frame-rate.ts). */
@@ -69,16 +81,25 @@ export function MapLegend({
         <ul>
           {[
             ...LegendEntries,
+            ...(grandTour ? GrandTourLegendEntries : []),
             ...(area ? [AreaLegendEntry] : []),
             ...(marked(legMarks) ? LegMarkLegendEntries : []),
           ].map((entry) => (
             <li key={entry.label}>
               <span
-                className={entry.area === true ? 'swatch area' : 'swatch'}
+                className={
+                  entry.area === true
+                    ? 'swatch area'
+                    : entry.line === true
+                      ? 'swatch line'
+                      : 'swatch'
+                }
                 style={
                   entry.area === true
                     ? { borderColor: entry.fill, color: entry.fill }
-                    : { background: entry.fill, borderColor: entry.ring ?? MapColor.stroke }
+                    : entry.line === true
+                      ? { background: entry.fill }
+                      : { background: entry.fill, borderColor: entry.ring ?? MapColor.stroke }
                 }
               />
               {t(entry.label)}

@@ -4,6 +4,94 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.5
+
+### Added
+
+- Plan → Airline → Timetable from a picture → **Timetables of Ukrainian
+  airports**: 178 timetables of departures from 20 Ukrainian airports
+  (Boryspil, Lviv, Odesa, Dnipro, Zhuliany, Kharkiv and others), a season
+  each, 1975–2021, from the archived airline schedules on VEKTARO. Choose
+  an airport, open a season to see its flights as a departures board
+  (flight, airline, destination, days, departure and arrival in UTC,
+  aircraft) and **Plan a tour** that flies on its days and at its times.
+  MCP `list_timetables` lists them too. Only some flights of a few
+  airlines each year, not the whole schedule.
+- The map offers a third base map, **Street map (OpenStreetMap, online)**:
+  OpenStreetMap's standard tiles, besides the topographic and the simple
+  offline maps.
+- `xtg import-tours` keeps the briefings a download carries: the tour's
+  introduction in each language and the briefing of each leg, found by its
+  two airports (`briefings` and `legBriefings` in `meta.json`), so IVAO
+  division tours come with their texts.
+
+### Fixed
+
+- Plan → Airlines: the country filter no longer offers callsigns
+  (ACOM, AIRPAC…) for countries: OpenFlights lines with a comma written
+  unquoted were read one column off. Countries are named in the UI
+  language and sorted by that name; an airline the list names no country
+  for takes OpenFlights' by its code, else its base's country.
+- Plan → Airlines → My schedules: only the button clicked shows it is
+  reading, and the reading tells its stage: which file of how many, then
+  which airline of how many is saved.
+- Plan → Airlines: hints (i) explain the Code column (ICAO and IATA
+  codes), Country, Base, Routes and "Only routes through the hubs".
+- Plan → Airlines, list: a click on a column header sorts the whole list
+  by it (countries by their name in the UI language), a second click the
+  other way; the country filter is a box that completes as you type; the
+  VRS introduction shows only with today's airlines; reading schedules
+  asks before it replaces those read before; "Only with routes" shows on
+  My schedules too, where it always applied; the 2014 and WD marks
+  explain themselves on hover; an airline with no ICAO or IATA code shows
+  a dash instead of an inner code (Z001).
+- Grand tour and series forms: each checkbox on a row of its own, on the
+  fields' left edge, with the same gap to its text.
+- Map: a grand tour is drawn whole: the part to fly now in a colour of its
+  own, the other parts in the route colour, the parts flown in green, and
+  the legend says which is which. Before, only the current part was a line
+  (Great Loop of Poland showed 3 of its 22 legs).
+- Plan → Airlines: the Ukrainian airports' boards are shown only in the
+  airline list, no longer in a fold of their own; a board is named in the
+  UI language ("Chernivtsi (UKLN) departures, winter 2021", in Ukrainian
+  with the city's Ukrainian name), and times from the boards and OpenSky
+  say UTC. The country filter has its own list in the theme's colours, a
+  country and its count on one line, instead of Chrome's white datalist.
+- Map: the airport popup takes the night theme; its text was light on
+  white.
+- Plan → Airlines: the airport boards and your saved timetables join the
+  one list as a fourth source ("Board"), by the airline code in the flight
+  number; routes from schedules and boards show their days and times; the
+  "Data sources" fold tells each source's date while closed, and a first
+  visit downloads both lists with one button; "Update the VRS routes" sits
+  by the VRS line; base and routes of 2014 are in pale italics instead of a
+  second "2014" mark; the source names match their marks, also in the
+  night theme; your own routes and timetables have their own heading.
+- Plan → Airlines: one list instead of three tabs. Today's airlines (VRS),
+  OpenFlights' of 2014 and your own schedules (Random Flight Database,
+  OpenSky) are merged by ICAO code (IATA without one, the exact name
+  without either); each airline shows its sources and a "Source" filter
+  narrows the list. An opened airline's routes come from all its sources,
+  each route marked with them; 2014's are added only on "Add the routes of
+  2014", unless the airline is gone since. Legs your schedules have leave
+  at their days and times. The downloads sit together in "Data sources".
+- Plan → Airlines: a search that finds nothing says so and offers to
+  clear the filters; "Show 30 more" grows the list up to 600 airlines;
+  another aircraft or "Only routes through the hubs" dims the routes while
+  they update and keeps their ticks; texts fit the source (schedules read,
+  the fleet's routes that cannot be flown); "Plan a tour" is one name for
+  one action; the aircraft for your own routes and timetables stands above
+  both folds; the Ukrainian airports' timetables have their own fold.
+- Own timetable: replacing a draft with changes (new, a saved one, CSV)
+  asks first, and a removed line can be put back. Errors are announced to
+  screen readers, grid cells are labelled, and the focus follows an
+  airline opened and closed.
+- Ukrainian: the Airlines tab reads «Авіакомпанії», the list of today's
+  airlines «Діючі авіакомпанії».
+- Reading OpenSky flight lists no longer runs out of memory on many
+  months: all 48 lists of 2019–2022 are read in one go (about ten minutes,
+  up to some 3 GB of memory).
+
 ## 0.9.4
 
 ### Added

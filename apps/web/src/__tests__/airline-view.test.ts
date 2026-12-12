@@ -1,8 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { CommonKey, RouteGap, type AirlineRoute } from '@xtour/core';
+import { CommonKey, RouteGap, ScheduleImportStage, type AirlineRoute } from '@xtour/core';
+import type { TFunction } from 'i18next';
 import type { AirlineNetwork } from '../api-client';
 import {
+  boardTitle,
+  boardTitles,
   badgeHue,
+  countryChoice,
+  countryOptions,
+  importProgressText,
   GapKeys,
   drawnNetwork,
   routeKey,
@@ -78,5 +84,82 @@ describe('badgeHue', () => {
     expect(badgeHue('PSO')).not.toBe(badgeHue('AUA'));
     expect(badgeHue('LOT')).toBeGreaterThanOrEqual(0);
     expect(badgeHue('LOT')).toBeLessThan(360);
+  });
+});
+
+describe('countryOptions', () => {
+  it('names the countries in the UI language and sorts them by that name', () => {
+    const options = countryOptions(
+      [
+        { country: 'Ukraine', count: 3 },
+        { country: 'Austria', count: 1 },
+        { country: 'Germany', count: 2 },
+      ],
+      'uk',
+    );
+    expect(options.map((entry) => entry.name)).toEqual(['Австрія', 'Німеччина', 'Україна']);
+    expect(options[0]?.country).toBe('Austria');
+  });
+});
+
+describe('importProgressText', () => {
+  const t = ((key: string, values: Record<string, unknown>) =>
+    `${key} ${JSON.stringify(values)}`) as unknown as TFunction;
+
+  it('tells which file of how many is being read', () => {
+    expect(
+      importProgressText(
+        { stage: ScheduleImportStage.reading, index: 3, total: 48, file: 'flightlist.csv.gz' },
+        t,
+      ),
+    ).toBe(`${CommonKey.airlinesImportReading} {"index":3,"total":48,"file":"flightlist.csv.gz"}`);
+  });
+
+  it('says nothing once done', () => {
+    expect(importProgressText({ stage: ScheduleImportStage.done }, t)).toBe('');
+  });
+});
+
+describe('countryChoice', () => {
+  const options = [
+    { country: 'Ukraine', name: 'Україна' },
+    { country: 'Austria', name: 'Австрія' },
+  ];
+
+  it('finds the country the words name, case aside, with or without its count', () => {
+    expect(countryChoice(options, 'україна')).toBe('Ukraine');
+    expect(countryChoice(options, 'Австрія (12)')).toBe('Austria');
+    expect(countryChoice(options, 'Ukraine')).toBe('Ukraine');
+  });
+
+  it('chooses none while the words are only the start of a name', () => {
+    expect(countryChoice(options, 'Укр')).toBeUndefined();
+  });
+});
+
+describe('boardTitle', () => {
+  const t = ((key: string, values?: Record<string, unknown>) =>
+    values === undefined ? key : `${key} ${JSON.stringify(values)}`) as unknown as TFunction;
+
+  it("names a board of the app's by its city in the language, season and year", () => {
+    expect(boardTitle({ origin: 'UKLN', season: 'winter', year: 2021 }, t, 'uk')).toBe(
+      `${CommonKey.airlinesBoardTitle} ${JSON.stringify({
+        city: 'Чернівці',
+        ident: 'UKLN',
+        season: CommonKey.airlinesSeasonWinter,
+        year: 2021,
+      })}`,
+    );
+    expect(boardTitle({ origin: 'UKLN', season: 'summer', year: 2018 }, t, 'en')).toContain(
+      '"city":"Chernivtsi"',
+    );
+  });
+
+  it("keeps the pilot's own title and counts the boards past three", () => {
+    expect(boardTitle({ title: 'My timetable' }, t, 'uk')).toBe('My timetable');
+    const own = (title: string) => ({ title });
+    expect(boardTitles([own('a'), own('b'), own('c'), own('d'), own('e')], t, 'uk')).toBe(
+      'a; b; c; +2',
+    );
   });
 });

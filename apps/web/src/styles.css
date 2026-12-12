@@ -1725,6 +1725,14 @@ dialog.fly-leg label:not(.choice) {
 }
 
 /* An airspace: a tinted square in its outline colour. */
+.map-legend .swatch.line {
+  width: 16px;
+  height: 4px;
+  border: 0;
+  border-radius: 2px;
+  vertical-align: 2px;
+}
+
 .map-legend .swatch.area {
   border-width: 1.5px;
   border-radius: 2px;
@@ -1757,10 +1765,35 @@ dialog.fly-leg label:not(.choice) {
   padding: 4px 8px;
 }
 
-.maplibregl-popup-content {
+/* maplibre-gl.css comes with the map, after this file: these win by being more specific. */
+.maplibregl-map .maplibregl-popup-content {
   background: var(--surface);
   color: var(--ink);
   font-family: var(--text);
+}
+
+.maplibregl-map .maplibregl-popup-close-button {
+  color: var(--ink-soft);
+}
+
+.maplibregl-map .maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.maplibregl-map .maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.maplibregl-map .maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: var(--surface);
+}
+
+.maplibregl-map .maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.maplibregl-map .maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.maplibregl-map .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: var(--surface);
+}
+
+.maplibregl-map .maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: var(--surface);
+}
+
+.maplibregl-map .maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: var(--surface);
 }
 
 .airport-popup {
@@ -2176,6 +2209,22 @@ button.dragging {
 
 .grand-form > label select {
   max-width: 100%;
+}
+
+/* The checkboxes: one a row, the box on the fields' left edge, one gap to its text. */
+.grand-form > label.check {
+  display: flex;
+  flex-basis: 100%;
+  align-items: center;
+  gap: 8px;
+}
+
+.grand-form > label.check + label.check {
+  margin-top: -0.25rem;
+}
+
+.grand-form > label.check > input[type='checkbox'] {
+  margin: 0;
 }
 
 .grand-form .wide {
@@ -2786,6 +2835,62 @@ button.dragging {
   background: color-mix(in srgb, var(--error, #c33) 12%, transparent);
 }
 
+/* A timetable as a departures board: a rounded panel, quiet column heads,
+   rows parted by hairlines, codes in the figures face. */
+.board-season {
+  margin-bottom: 0.5rem;
+}
+.board-season > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.3rem 0;
+}
+.board-season > summary .muted {
+  font-weight: 400;
+}
+.timetable-board {
+  overflow-x: auto;
+  margin: 0.4rem 0 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.timetable-board table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--step--1);
+}
+.timetable-board th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink-soft);
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--rule);
+  white-space: nowrap;
+}
+.timetable-board td {
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+}
+.timetable-board tr:last-child td {
+  border-bottom: 0;
+}
+.timetable-board tbody tr:hover td {
+  background: var(--inset);
+}
+.timetable-board td.figures,
+.timetable-board .figures {
+  font-family: var(--figures);
+  white-space: nowrap;
+}
+.timetable-board .board-type + .board-type {
+  margin-left: 0.4em;
+}
+.timetable-board [title] {
+  cursor: help;
+}
+
 /* Route Replay (Phase 10). */
 .flight-replay {
   margin: 0.4rem 0;
@@ -3279,6 +3384,118 @@ button.dragging {
 
 .airline-base-filter {
   width: 9em;
+}
+
+/* Routes being fetched again: the old ones stay, dimmed, until the new come. */
+.airline-network.reloading table,
+.airline-network.reloading h3 {
+  opacity: 0.5;
+}
+
+.source-tag {
+  display: inline-block;
+  margin-right: 3px;
+  padding: 0 4px;
+  border-radius: 3px;
+  font-size: 0.75em;
+  line-height: 1.5;
+  white-space: nowrap;
+  border: 1px solid currentColor;
+}
+.source-tag.source-current {
+  color: var(--green);
+}
+.source-tag.source-historic {
+  color: var(--amber);
+}
+.source-tag.source-schedules {
+  color: var(--blue);
+}
+
+.source-tag.source-board {
+  color: var(--magenta);
+}
+
+/* Base and routes OpenFlights gave in 2014: shown, but not as today's. */
+.airline-table .facts-old {
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.route-table .departure {
+  display: block;
+  white-space: nowrap;
+}
+
+.airline-own-section {
+  margin-top: 24px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+}
+
+.airline-sources > summary .source-tag {
+  margin-left: 2px;
+}
+
+.airline-sources table td {
+  vertical-align: top;
+}
+
+.airline-own-aircraft {
+  margin-top: 12px;
+}
+
+/* The country filter's own list: Chrome's datalist takes no theme. */
+.combo {
+  position: relative;
+  display: inline-block;
+}
+
+.combo-list {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  max-height: 18em;
+  margin: 2px 0 0;
+  padding: 4px 0;
+  overflow-y: auto;
+  list-style: none;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 25%);
+}
+
+.combo-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 3px 10px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.combo-list li[aria-selected='true'] {
+  background: var(--inset);
+}
+
+.combo-count {
+  color: var(--ink-soft);
+  font-family: var(--figures);
+}
+
+.airline-country-filter {
+  width: 14em;
+}
+
+/* A column header that sorts the list: reads as the header, not as a link. */
+.airline-table .sort-header {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
 }
 
 /* Base and routes from OpenFlights of 2014, not the airline's current ones. */

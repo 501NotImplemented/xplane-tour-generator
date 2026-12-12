@@ -8,6 +8,7 @@
  * it back in a header (plan, section 15).
  */
 import {
+  type AirlineSort,
   ApiHeader,
   ApiPath,
   SessionTokenFragmentParameter,
@@ -157,7 +158,10 @@ export interface AirlineSource {
 }
 
 /** Which airlines the Airline tab shows. */
-export type AirlineSourceMode = 'current' | 'historic' | 'schedules';
+export type AirlineSourceMode = 'current' | 'historic' | 'schedules' | 'board';
+
+/** The airline's code in each source that has it (the merged list). */
+export type AirlineSources = { readonly [source in AirlineSourceMode]?: string };
 
 export interface AirlineSearch {
   readonly fetchedAt: string | null;
@@ -167,6 +171,13 @@ export interface AirlineSearch {
   readonly airlines: ListedAirline[];
   /** The countries of the airlines the words find, with how many each. */
   readonly countries?: readonly { readonly country: string; readonly count: number }[];
+  /** The merged list: when each source was downloaded or read; null: not yet. */
+  readonly sourceDates?: {
+    readonly current: string | null;
+    readonly historic: string | null;
+    readonly schedules: string | null;
+    readonly scheduleKind?: 'rfdb' | 'opensky';
+  };
 }
 
 /**
@@ -174,6 +185,9 @@ export interface AirlineSearch {
  * downloaded, else OpenFlights' of 2014 (`factsOf2014`).
  */
 export interface ListedAirline extends Airline {
+  /** The merged list: unique, and the airline's code in each source that has it. */
+  readonly id?: string;
+  readonly sources?: AirlineSources;
   readonly base?: string;
   readonly routes?: number;
   readonly factsOf2014?: boolean;
@@ -182,6 +196,24 @@ export interface ListedAirline extends Airline {
   /** All its hubs on Wikidata, when the base is Wikidata's. */
   readonly hubs?: readonly string[];
 }
+
+/** A flight on a route as a schedule or a board gives it. */
+export interface RouteDeparture {
+  readonly from: string;
+  readonly to: string;
+  readonly flightNumber: string;
+  /** 1 Monday … 7 Sunday; empty: not known. */
+  readonly days: readonly number[];
+  readonly departs: string;
+  /** The time is UTC, not local. */
+  readonly utc?: boolean;
+  readonly board?: BoardRef;
+}
+
+/** A board that comes with the app by airport and season, or the pilot's own by its title. */
+export type BoardRef =
+  | { readonly origin: string; readonly season: 'summer' | 'winter'; readonly year: number }
+  | { readonly title: string };
 
 export interface AirlineNetwork {
   /** Routes added to the data from another source, which it names. */
@@ -192,7 +224,21 @@ export interface AirlineNetwork {
   readonly hubs: string[];
   readonly hubsOnly: boolean;
   readonly allRoutes: number;
-  readonly routes: AirlineRoute[];
+  readonly routes: (AirlineRoute & {
+    readonly sources?: readonly AirlineSourceMode[];
+    /** The flights schedules and boards give the route, with days and time. */
+    readonly departures?: readonly RouteDeparture[];
+  })[];
+  /** The merged network: each source's routes and when they were fetched. */
+  readonly parts?: readonly {
+    readonly source: AirlineSourceMode;
+    readonly info: AirlineSource;
+    readonly fetchedAt: string;
+    /** The boards the routes come from, the latest first. */
+    readonly boards?: readonly BoardRef[];
+  }[];
+  /** 2014's routes are there to add (with2014). */
+  readonly has2014?: boolean;
   readonly airports: { ident: string; name: string; latitude: number; longitude: number }[];
 }
 
@@ -277,6 +323,8 @@ export interface AirlineTourBody {
   readonly code?: string;
   readonly historic?: boolean;
   readonly schedules?: boolean;
+  /** The merged list: the airline's code in each source. */
+  readonly sources?: AirlineSources;
   readonly style?: 'chain' | 'out-and-back';
   /** Absent: each route with the aircraft the airline would fly it with. */
   readonly aircraftClass?: AircraftClassId;
@@ -313,6 +361,10 @@ export interface TimetableSummary {
   readonly lines: number;
   readonly routes: number;
   readonly updatedAt: string;
+  /** One that comes with the app, not the pilot's. */
+  readonly builtIn: boolean;
+  /** The airport every line leaves from; null when several. */
+  readonly origin: string | null;
 }
 
 /** What an airline tour would be (TourApi.previewAirlineTour). */
@@ -964,6 +1016,16 @@ export const api = {
       readonly base?: string;
       /** Only airlines with routes in the data. */
       readonly withRoutes?: boolean;
+      /** Sort the whole list by this column. */
+      readonly sort?: AirlineSort;
+      readonly descending?: boolean;
+      /** The alphabet that sorts, and the language that names countries. */
+      readonly language?: string;
+      /** How many airlines at most. */
+      readonly limit?: number;
+      /** One list of all sources; `source` keeps those one source has. */
+      readonly merged?: boolean;
+      readonly source?: AirlineSourceMode | '';
     } = {},
   ): Promise<AirlineSearch> =>
     send(
@@ -975,6 +1037,12 @@ export const api = {
         country: filter.country ?? '',
         base: filter.base ?? '',
         withRoutes: String(filter.withRoutes ?? false),
+        sort: filter.sort ?? '',
+        descending: String(filter.descending ?? false),
+        language: filter.language ?? 'en',
+        ...(filter.limit === undefined ? {} : { limit: String(filter.limit) }),
+        merged: String(filter.merged ?? false),
+        source: filter.source ?? '',
       }).toString()}`,
     ),
   refreshAirlines: async (historic = false): Promise<AirlineSearch> =>
@@ -990,6 +1058,8 @@ export const api = {
     refresh?: boolean;
     historic?: boolean;
     schedules?: boolean;
+    sources?: AirlineSources;
+    with2014?: boolean;
   }): Promise<AirlineNetwork> => send('POST', ApiPath.airlineNetwork, request),
   airlineTourPreview: async (request: AirlineTourBody): Promise<AirlineTourPreview> =>
     send('POST', ApiPath.airlineTourPreview, request),
@@ -1180,7 +1250,7 @@ export const api = {
   removeAircraftProfile: (id: string): Promise<unknown> =>
     send('DELETE', ApiPath.aircraftProfile.replace(':id', encodeURIComponent(id))),
 
-  /** The pilot's timetables read from pictures, newest first. */
+  /** The pilot's timetables, newest first, then those that come with the app. */
   timetables: async (): Promise<readonly TimetableSummary[]> =>
     (await send<{ timetables: TimetableSummary[] }>('GET', ApiPath.timetables)).timetables,
   timetable: (id: string): Promise<Timetable> =>
