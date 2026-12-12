@@ -4,6 +4,17 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.3
+
+### Added
+
+- Plan → Airline → My schedules → **Read OpenSky flight lists**: choose a
+  folder of OpenSky Network's monthly flight lists (2019–2022) you
+  downloaded yourself; the app works out each airline's flights, weekdays
+  and departure times (UTC) on your computer. The panel says where to
+  download them and under which terms. MCP `import_schedules` takes such a
+  file or folder too.
+
 ## 0.9.2
 
 ### Fixed

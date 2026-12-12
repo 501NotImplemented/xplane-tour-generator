@@ -91,6 +91,23 @@ Flies a real airline's routes.
   tour from them leaves each leg on the airline's next day and at its
   time; the arrival is worked out from the flight time. The file stays on
   your computer.
+- **Read OpenSky flight lists** does the same from OpenSky Network's
+  monthly flight lists (2019–2022), which you download yourself:
+  1. Download one or more `flightlist_YYYYMMDD_YYYYMMDD.csv.gz` files
+     (150–220 MB each) from <https://zenodo.org/records/7923702>.
+  2. The data is OpenSky Network's, under its terms
+     (<https://opensky-network.org/about/terms-of-use>): non-commercial use
+     only, and not to be passed on. It stays on your computer.
+  3. Put the files in one folder (one to three months are enough; each
+     takes a minute or two to read) and choose that folder.
+
+  Each callsign and route seen at least twice becomes a flight on the
+  weekdays it was seen, leaving at the time it was most often first seen,
+  in UTC: near the real departure, not to the minute. Airlines are named
+  from the airline list when it is downloaded. OpenSky does not always
+  find both airports, so some routes are missing, most of all where it
+  has few receivers.
+
 - Open an airline to see its routes in a table and on the map, with the
   hubs and the number of flights on each route.
 - **Aircraft**: _As the airline's fleet_ gives each route its own

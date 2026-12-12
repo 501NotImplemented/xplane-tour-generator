@@ -25,6 +25,7 @@ describe('flying a timetable as printed', () => {
   it('takes Moscow time as UTC+3 and a local time by the longitude', () => {
     expect(timetableOffsetMinutes(TimeBasis.moscow, 23.96)).toBe(180);
     expect(timetableOffsetMinutes(TimeBasis.local, 23.96)).toBe(120);
+    expect(timetableOffsetMinutes(TimeBasis.utc, 23.96)).toBe(0);
     expect(timetableOffsetMinutes(TimeBasis.unknown, -73.8)).toBe(-300);
   });
 

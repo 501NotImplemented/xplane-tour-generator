@@ -171,6 +171,7 @@ import {
   VrsSource,
   OpenFlightsSource,
   ScheduleSource,
+  OpenSkySource,
   wikidataHubsOf,
   scheduleNetworkFlights,
   scheduleTimetableLines,
@@ -295,7 +296,12 @@ import {
 } from './navdata-source';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
 import { NoAirlineRoutesError, type AirlineData } from './airline-data';
-import { NoSchedulesError, type ScheduleData } from './schedule-data';
+import {
+  NoSchedulesError,
+  ScheduleKind,
+  type KnownAirline,
+  type ScheduleData,
+} from './schedule-data';
 import { MaxOwnEvents, type EventLibrary } from './event-library';
 import { readGrandTourPackage, writeGrandTourPackage } from './grand-tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
@@ -505,12 +511,16 @@ export interface AirlineSourceInfo {
   readonly caveat: string;
   /** OpenFlights' historic routes (2014), not current ones. */
   readonly historic: boolean;
-  /** The pilot's own schedules file (Random Flight Database). */
+  /** The pilot's own schedules file (Random Flight Database or OpenSky's flight lists). */
   readonly schedules?: boolean;
+  /** Which kind of file the schedules were read from. */
+  readonly scheduleKind?: ScheduleKind;
 }
 
 const ScheduleSourceCaveat =
   "From the pilot's own Random Flight Database file, kept on this computer only: flights with their weekdays and departure times, taken as local time; how current they are depends on the file.";
+const OpenSkySourceCaveat =
+  "Worked out on this computer from OpenSky Network's flight lists the pilot downloaded under OpenSky's terms (opensky-network.org): flights seen at least twice, on the weekdays seen, leaving at the UTC time they were most often first seen, near the real departure. Nothing is passed on.";
 
 const HistoricSourceCaveat =
   'Historic: routes as of June 2014, of historical value only. Data from OpenFlights (openflights.org), ODbL 1.0.';
@@ -2617,7 +2627,22 @@ export class TourApi {
 
   // --- airline routes (plan, section 22.1) -----------------------------------
 
-  private airlineSource(historic = false, schedules = false): AirlineSourceInfo {
+  private airlineSource(
+    historic = false,
+    schedules = false,
+    kind: ScheduleKind = ScheduleKind.randomFlightDatabase,
+  ): AirlineSourceInfo {
+    if (schedules && kind === ScheduleKind.openSky) {
+      return {
+        name: OpenSkySource.name,
+        site: OpenSkySource.site,
+        license: "OpenSky Network's terms, the pilot's own download",
+        caveat: OpenSkySourceCaveat,
+        historic: false,
+        schedules: true,
+        scheduleKind: kind,
+      };
+    }
     if (schedules) {
       return {
         name: ScheduleSource.name,
@@ -2626,6 +2651,7 @@ export class TourApi {
         caveat: ScheduleSourceCaveat,
         historic: false,
         schedules: true,
+        scheduleKind: kind,
       };
     }
     return historic
@@ -2658,7 +2684,7 @@ export class TourApi {
    */
   async importSchedules(input: ImportSchedulesInput): Promise<AirlineSearchResult> {
     try {
-      await this.scheduleData().import(input.file);
+      await this.scheduleData().import(input.file, await this.knownAirlines());
     } catch (error) {
       if (error instanceof ApiError) throw error;
       throw new ApiError(
@@ -2676,9 +2702,43 @@ export class TourApi {
     input: Pick<AirlineTourInput, 'code' | 'schedules'>,
   ): Promise<Pick<Timetable, 'lines' | 'timeBasis' | 'currency'> | undefined> {
     if (!input.schedules || input.code === undefined) return undefined;
-    const flights = await this.scheduleData().flights(input.code);
+    const schedules = this.scheduleData();
+    const flights = await schedules.flights(input.code);
     if (flights === undefined) return undefined;
-    return { lines: scheduleTimetableLines(flights), timeBasis: TimeBasis.local, currency: null };
+    const timeBasis = (await schedules.list())?.timeBasis ?? TimeBasis.local;
+    return { lines: scheduleTimetableLines(flights), timeBasis, currency: null };
+  }
+
+  /**
+   * The airlines the app knows by ICAO code, to name OpenSky's callsigns:
+   * the downloaded current list, with the historic one's country; empty
+   * when neither was downloaded.
+   */
+  private async knownAirlines(): Promise<Map<string, KnownAirline>> {
+    const data = this.options.airlineData;
+    const known = new Map<string, KnownAirline>();
+    if (data === undefined) return known;
+    const historic = (await data.historicAirlines()).airlines;
+    const countries = new Map(historic.map((airline) => [airline.icao, airline.country]));
+    for (const airline of historic) {
+      if (airline.icao !== '' && !known.has(airline.icao)) {
+        known.set(airline.icao, {
+          name: airline.name,
+          iata: airline.iata,
+          country: airline.country,
+        });
+      }
+    }
+    // The current list's names win: they are the newer.
+    for (const airline of (await data.airlines()).airlines) {
+      if (airline.icao === '') continue;
+      known.set(airline.icao, {
+        name: airline.name,
+        iata: airline.iata,
+        country: airline.country ?? countries.get(airline.icao),
+      });
+    }
+    return known;
   }
 
   private airlines(): AirlineData {
@@ -2787,6 +2847,7 @@ export class TourApi {
   ): Promise<AirlineSearchResult> {
     const list = await this.scheduleData().list();
     const airlines = list?.airlines ?? [];
+    const kind = list?.kind ?? ScheduleKind.randomFlightDatabase;
     const query = rawQuery.trim().toUpperCase();
     const byCode = (airline: Airline): boolean =>
       airline.code === query || airline.icao === query || airline.iata === query;
@@ -2801,7 +2862,7 @@ export class TourApi {
           ];
     return this.airlineSearchResult(
       list?.importedAt ?? null,
-      this.airlineSource(false, true),
+      this.airlineSource(false, true, kind),
       matched.map(({ code, name, icao, iata, country: where, base: hub, routes }) => ({
         code,
         name,
@@ -2884,7 +2945,7 @@ export class TourApi {
       return this.networkResult(
         { code: found.code, name: found.name, icao: found.icao, iata: found.iata },
         { fetchedAt: list.importedAt, flights: scheduleNetworkFlights(flights) },
-        this.airlineSource(false, true),
+        this.airlineSource(false, true, list.kind),
         input,
       );
     }
