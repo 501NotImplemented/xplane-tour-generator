@@ -6,6 +6,15 @@ section becomes the notes of the GitHub release.
 
 ## 0.8.2
 
+### Fixed
+
+- The IVAO flight plan of a leg with waypoints routes through them
+  (coordinates as 4724N01200E, an airport by its code) instead of a bare
+  DCT.
+- The timetable form (Plan → Airline → Timetable from a picture) and the
+  grand tour's aircraft field no longer reach past the side panel.
+- The country filter of the tour list opens inside the panel.
+
 ## 0.8.1
 
 ### Changed
