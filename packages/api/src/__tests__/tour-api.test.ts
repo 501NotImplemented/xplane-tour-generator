@@ -2139,7 +2139,7 @@ describe('airline routes', () => {
           return strToU8(JSON.stringify(wikidataAnswer));
         }
         if (url.endsWith('airlines.csv')) {
-          return strToU8('Code,Name,ICAO,IATA\nGRD,Grid Air,GRD,GR\n');
+          return strToU8('Code,Name,ICAO,IATA\nGRD,Grid Air,GRD,GR\nNWX,Newer Wings,NWX,\n');
         }
         if (url.endsWith('GRD-all.csv')) return strToU8(routes);
         if (url.endsWith('airlines.dat')) {
@@ -2534,6 +2534,11 @@ describe('airline routes', () => {
     expect(all.total).toBe(2);
     expect(flown.total).toBe(2);
     expect(flown.airlines.every((airline) => (airline.routes ?? 0) > 0)).toBe(true);
+    // The current list knows routes only once opened: the filter leaves it whole.
+    await api.refreshAirlines();
+    // Newer Wings is not in OpenFlights: its routes are unknown until opened, not none.
+    const current = await api.searchAirlines({ query: '', historic: false, withRoutes: true });
+    expect(current.airlines.map((airline) => airline.code)).toContain('NWX');
   });
 
   it('says when the data cannot be downloaded', async () => {
