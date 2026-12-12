@@ -11,6 +11,8 @@ export const ApiLimit = {
   maxEventAlternates: 10,
   /** Airlines a search returns at most. */
   maxAirlineResults: 30,
+  /** "Show more" grows the page up to this many airlines. */
+  maxAirlineResultsShown: 600,
   maxAirlineCodeLength: 4,
   /** Routes an airline tour flies at most. */
   maxAirlineTourRoutes: 1000,

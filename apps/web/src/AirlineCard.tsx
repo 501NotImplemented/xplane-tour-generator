@@ -79,6 +79,8 @@ export function AirlineCard({
     descending: false,
   });
   const confirm = useConfirm();
+  // The page of airlines: "Show more" grows it, another search starts it again.
+  const [limit, setLimit] = useState(AirlinePage);
   const [baseFilter, setBaseFilter] = useState('');
   // Most airlines of the lists have no routes: those are left out unless asked for.
   const [withRoutes, setWithRoutes] = useState(true);
@@ -107,6 +109,9 @@ export function AirlineCard({
   const historic = mode === 'historic';
   const [ownText, setOwnText] = useState('');
   const planner = useRef<HTMLDivElement>(null);
+  // Opening an airline moves the focus to its heading; closing it, back to its row.
+  const heading = useRef<HTMLHeadingElement>(null);
+  const lastOpened = useRef<string>(undefined);
 
   const run = async (work: () => Promise<void>): Promise<void> => {
     setBusy(true);
@@ -130,11 +135,16 @@ export function AirlineCard({
           sort: order.sort,
           descending: order.descending,
           language: i18n.language,
+          limit,
         })
         .then(setSearch, (failure: unknown) => setError(errorText(failure, t)));
     }, AirlineSearchDelayMs);
     return () => clearTimeout(timer);
-  }, [query, mode, countryFilter, baseFilter, withRoutes, order, i18n.language, t, network]);
+  }, [query, mode, countryFilter, baseFilter, withRoutes, order, limit, i18n.language, t, network]);
+
+  useEffect(() => {
+    setLimit(AirlinePage);
+  }, [query, mode, countryFilter, baseFilter, withRoutes, order]);
 
   useEffect(() => {
     onShow(network === undefined ? undefined : drawnNetwork(network, unticked));
@@ -150,8 +160,8 @@ export function AirlineCard({
         historic,
         schedules: mode === 'schedules',
       });
+      // Ticks stay on the routes still listed: another class or "hubs only" keeps them.
       setNetwork(next);
-      setUnticked(new Set());
     });
 
   // Opening an airline asks for its routes; so does another class or "hubs only".
@@ -163,7 +173,22 @@ export function AirlineCard({
   const close = () => {
     setAirline(undefined);
     setNetwork(undefined);
+    setUnticked(new Set());
     setRouteClass('');
+  };
+  useEffect(() => {
+    if (airline !== undefined) heading.current?.focus();
+    else if (lastOpened.current !== undefined) {
+      document
+        .querySelector<HTMLButtonElement>(`[data-airline="${CSS.escape(lastOpened.current)}"]`)
+        ?.focus();
+    }
+  }, [airline]);
+  const resetFilters = () => {
+    setQuery('');
+    setCountryText('');
+    setCountryFilter('');
+    setBaseFilter('');
   };
 
   const toggle = (key: string): void =>
@@ -278,7 +303,7 @@ export function AirlineCard({
             {t(CommonKey.airlinesBack)}
           </button>
         </p>
-        <h2 className="airline-heading">
+        <h2 className="airline-heading" ref={heading} tabIndex={-1}>
           <AirlineBadge airline={airline} /> {airline.name}
         </h2>
         {airline.country !== undefined && (
@@ -302,9 +327,9 @@ export function AirlineCard({
             ))}
           </select>
           <span className="field-hint">
-            {routeClass === ''
-              ? t(CommonKey.airlinesAsFleetHint)
-              : aircraftClassSummary(routeClass, unit, t)}
+            {routeClass !== ''
+              ? aircraftClassSummary(routeClass, unit, t)
+              : t(historic ? CommonKey.airlinesAsFleetHint : CommonKey.airlinesAsFleetHintCurrent)}
           </span>
         </label>
         <label>
@@ -316,20 +341,31 @@ export function AirlineCard({
           {t(CommonKey.airlinesHubsOnly)}
         </label>{' '}
         <HintTip>{t(CommonKey.airlinesHubsOnlyHint)}</HintTip>
-        {error !== undefined && <p className="error small">{error}</p>}
+        {error !== undefined && (
+          <p className="error small" role="alert">
+            {error}
+          </p>
+        )}
         {network === undefined && busy && (
           <p className="muted">
             <BusyLabel busy>{t(CommonKey.airlinesLoading)}</BusyLabel>
           </p>
         )}
         {network !== undefined && split !== undefined && (
-          <div className="airline-network">
+          <div className={busy ? 'airline-network reloading' : 'airline-network'} aria-busy={busy}>
+            {busy && (
+              <p className="muted small" role="status">
+                <BusyLabel busy>{t(CommonKey.airlinesReloading)}</BusyLabel>
+              </p>
+            )}
             <p className="muted small">
-              {t(CommonKey.airlinesDataFrom, {
-                date: date(network.fetchedAt),
-                source: network.source.name,
-                license: network.source.license,
-              })}{' '}
+              {mode === 'schedules'
+                ? `${t(CommonKey.airlinesSchedulesFrom, { date: date(network.fetchedAt) })} · ${network.source.name}`
+                : t(CommonKey.airlinesDataFrom, {
+                    date: date(network.fetchedAt),
+                    source: network.source.name,
+                    license: network.source.license,
+                  })}{' '}
               <button
                 type="button"
                 className="link"
@@ -438,7 +474,8 @@ export function AirlineCard({
             {split.gaps.length > 0 && (
               <details>
                 <summary>
-                  {t(CommonKey.airlinesGaps)} ({split.gaps.length})
+                  {t(routeClass === '' ? CommonKey.airlinesGapsFleet : CommonKey.airlinesGaps)} (
+                  {split.gaps.length})
                 </summary>
                 <ul className="airline-routes small">
                   {split.gaps.map((route) => (
@@ -555,7 +592,11 @@ export function AirlineCard({
           </p>
         )
       )}
-      {error !== undefined && <p className="error small">{error}</p>}
+      {error !== undefined && (
+        <p className="error small" role="alert">
+          {error}
+        </p>
+      )}
       {search?.fetchedAt != null && (
         <>
           <input
@@ -616,80 +657,93 @@ export function AirlineCard({
               </label>
             )}
           </div>
-          <table className="airline-table">
-            <thead>
-              <tr>
-                <th aria-sort={ariaSort(AirlineSort.code)}>
-                  {sortButton(AirlineSort.code, t(CommonKey.airlinesColCode))}{' '}
-                  <HintTip>{t(CommonKey.airlinesColCodeHint)}</HintTip>
-                </th>
-                <th aria-sort={ariaSort(AirlineSort.name)}>
-                  {sortButton(AirlineSort.name, t(CommonKey.airlinesColName))}
-                </th>
-                <th aria-sort={ariaSort(AirlineSort.country)}>
-                  {sortButton(AirlineSort.country, t(CommonKey.airlinesColCountry))}{' '}
-                  <HintTip>{t(CommonKey.airlinesColCountryHint)}</HintTip>
-                </th>
-                <th aria-sort={ariaSort(AirlineSort.base)}>
-                  {sortButton(AirlineSort.base, t(CommonKey.airlinesColBase))}{' '}
-                  <HintTip>{t(CommonKey.airlinesColBaseHint)}</HintTip>
-                </th>
-                <th className="figure" aria-sort={ariaSort(AirlineSort.routes)}>
-                  {sortButton(AirlineSort.routes, t(CommonKey.airlinesColRoutes))}{' '}
-                  <HintTip>{t(CommonKey.airlinesColRoutesHint)}</HintTip>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {search.airlines.map((entry) => (
-                <tr key={entry.code}>
-                  <td>
-                    <AirlineBadge airline={entry} />
-                  </td>
-                  <td>
-                    <button
-                      type="button"
-                      className="link"
-                      aria-label={t(CommonKey.airlinesOpen, { name: entry.name })}
-                      onClick={() => setAirline(entry)}
-                    >
-                      {entry.name}
-                    </button>
-                  </td>
-                  <td className="muted">
-                    {entry.country === undefined ? '' : countryName(entry.country)}
-                  </td>
-                  <td>
-                    {entry.base === undefined ? (
-                      ''
-                    ) : (
-                      <code title={entry.hubs?.join(', ')}>{entry.base}</code>
-                    )}
-                    {entry.baseOfWikidata === true ? (
-                      <sup className="facts-2014" title={t(CommonKey.airlinesBaseOfWikidata)}>
-                        WD
-                      </sup>
-                    ) : (
-                      entry.factsOf2014 === true &&
-                      entry.base !== undefined && (
+          {search.airlines.length === 0 ? (
+            <p className="muted" role="status">
+              {t(CommonKey.airlinesNothingFound)}{' '}
+              <button type="button" className="link" onClick={resetFilters}>
+                {t(CommonKey.airlinesResetFilters)}
+              </button>
+            </p>
+          ) : (
+            <table className="airline-table">
+              <thead>
+                <tr>
+                  <th aria-sort={ariaSort(AirlineSort.code)}>
+                    {sortButton(AirlineSort.code, t(CommonKey.airlinesColCode))}{' '}
+                    <HintTip>{t(CommonKey.airlinesColCodeHint)}</HintTip>
+                  </th>
+                  <th aria-sort={ariaSort(AirlineSort.name)}>
+                    {sortButton(AirlineSort.name, t(CommonKey.airlinesColName))}
+                  </th>
+                  <th aria-sort={ariaSort(AirlineSort.country)}>
+                    {sortButton(AirlineSort.country, t(CommonKey.airlinesColCountry))}{' '}
+                    <HintTip>{t(CommonKey.airlinesColCountryHint)}</HintTip>
+                  </th>
+                  <th aria-sort={ariaSort(AirlineSort.base)}>
+                    {sortButton(AirlineSort.base, t(CommonKey.airlinesColBase))}{' '}
+                    <HintTip>{t(CommonKey.airlinesColBaseHint)}</HintTip>
+                  </th>
+                  <th className="figure" aria-sort={ariaSort(AirlineSort.routes)}>
+                    {sortButton(AirlineSort.routes, t(CommonKey.airlinesColRoutes))}{' '}
+                    <HintTip>{t(CommonKey.airlinesColRoutesHint)}</HintTip>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {search.airlines.map((entry) => (
+                  <tr key={entry.code}>
+                    <td>
+                      <AirlineBadge airline={entry} />
+                    </td>
+                    <td>
+                      <button
+                        type="button"
+                        className="link"
+                        aria-label={t(CommonKey.airlinesOpen, { name: entry.name })}
+                        data-airline={entry.code}
+                        onClick={() => {
+                          lastOpened.current = entry.code;
+                          setAirline(entry);
+                        }}
+                      >
+                        {entry.name}
+                      </button>
+                    </td>
+                    <td className="muted">
+                      {entry.country === undefined ? '' : countryName(entry.country)}
+                    </td>
+                    <td>
+                      {entry.base === undefined ? (
+                        ''
+                      ) : (
+                        <code title={entry.hubs?.join(', ')}>{entry.base}</code>
+                      )}
+                      {entry.baseOfWikidata === true ? (
+                        <sup className="facts-2014" title={t(CommonKey.airlinesBaseOfWikidata)}>
+                          WD
+                        </sup>
+                      ) : (
+                        entry.factsOf2014 === true &&
+                        entry.base !== undefined && (
+                          <sup className="facts-2014" title={t(CommonKey.airlinesFactsOf2014)}>
+                            2014
+                          </sup>
+                        )
+                      )}
+                    </td>
+                    <td className="figure">
+                      {entry.routes === undefined ? '' : number(entry.routes)}
+                      {entry.factsOf2014 === true && entry.routes !== undefined && (
                         <sup className="facts-2014" title={t(CommonKey.airlinesFactsOf2014)}>
                           2014
                         </sup>
-                      )
-                    )}
-                  </td>
-                  <td className="figure">
-                    {entry.routes === undefined ? '' : number(entry.routes)}
-                    {entry.factsOf2014 === true && entry.routes !== undefined && (
-                      <sup className="facts-2014" title={t(CommonKey.airlinesFactsOf2014)}>
-                        2014
-                      </sup>
-                    )}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
           {search.airlines.some((entry) => entry.factsOf2014 === true) && (
             <p className="muted small">{t(CommonKey.airlinesFactsOf2014)}</p>
           )}
@@ -701,11 +755,26 @@ export function AirlineCard({
               {t(CommonKey.airlinesShownOf, {
                 shown: number(search.airlines.length),
                 total: number(search.total),
-              })}
+              })}{' '}
+              {search.airlines.length < AirlinePageMax && (
+                <button
+                  type="button"
+                  className="link"
+                  onClick={() => setLimit((now) => Math.min(now + AirlinePage, AirlinePageMax))}
+                >
+                  {t(CommonKey.airlinesShowMore, {
+                    count: Math.min(AirlinePage, search.total - search.airlines.length),
+                  })}
+                </button>
+              )}
             </p>
           )}
         </>
       )}
+      <div className="airline-own-aircraft">
+        <p className="small">{t(CommonKey.airlinesOwnAircraft)}</p>
+        {aircraft}
+      </div>
       <details className="airline-own">
         <summary>{t(CommonKey.airlinesOwnTitle)}</summary>
         <p className="muted small">{t(CommonKey.airlinesOwnIntro)}</p>
@@ -720,7 +789,6 @@ export function AirlineCard({
           {own.skippedLines.length > 0 &&
             ` ${t(CommonKey.airlinesOwnSkipped, { lines: own.skippedLines.join(', ') })}`}
         </p>
-        {aircraft}
         {own.routes.length > 0 && (
           <AirlineTourPlanner
             routes={own.routes}
@@ -735,6 +803,10 @@ export function AirlineCard({
     </section>
   );
 }
+
+/** Airlines asked for at a time, and at most ("Show more"). */
+const AirlinePage = 30;
+const AirlinePageMax = 600;
 
 /** The airline's code on a steady colour: in place of a logo, which the data has not. */
 function AirlineBadge({ airline }: { readonly airline: Airline }) {

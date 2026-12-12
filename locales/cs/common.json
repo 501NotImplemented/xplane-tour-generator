@@ -709,6 +709,13 @@
     "aircraft": "Letadlo",
     "asFleet": "Jako flotila aerolinky: každá trasa vlastním letadlem",
     "asFleetHint": "Proudové letadlo pro dopravní trasu, regionální turbovrtulové pro krátký skok, menší letadlo tam, kde je krátká dráha; historická aerolinka létá typy, které na trase létala. Okruh se rozdělí na části podle letadla, každá část se svým.",
+    "asFleetHintCurrent": "Proudové letadlo pro trasu dopravního letadla, regionální turbovrtulové pro krátký skok, menší letadlo tam, kde je dráha krátká. Okruh se dělí na části podle letadla, každá má své.",
+    "reloading": "Aktualizuji trasy…",
+    "gapsFleet": "Trasy, které nelze odletět",
+    "nothingFound": "Nic nenalezeno.",
+    "resetFilters": "Zrušit filtry",
+    "showMore": "Zobrazit dalších {{count}}",
+    "ownAircraft": "Letadlo pro vlastní trasy a jízdní řády",
     "colAircraft": "Letadlo",
     "fleetPart": "{{aircraft}}: trasy {{routes}}, části {{parts}}"
   },
@@ -1685,7 +1692,7 @@
     "profilesHint": "Profily jsou uloženy v sekci Profily letadel; používá je přelet i okruhy."
   },
   "timetable": {
-    "title": "Letový řád z obrázku",
+    "title": "Vlastní jízdní řád (obrázek nebo CSV)",
     "intro": "Tištěný letový řád, řádek po řádku: otevřete jeho obrázek vedle tabulky (zůstává v tomto počítači), pak řádky napište nebo vložte, nebo je za vás přečte Claude. Zaškrtnutí označí řádky k opětovné kontrole; z tras vznikne okruh.",
     "savedList": "Uložené letové řády",
     "counts": "Řádky: {{lines}}, trasy: {{routes}}",
@@ -1720,6 +1727,12 @@
     "unsure": "nejisté",
     "unread": "nečitelné",
     "removeLine": "Odebrat řádek",
+    "discardConfirm": "Jízdní řád má neuložené změny. Zahodit je?",
+    "discard": "Zahodit změny",
+    "restoreLine": "Vrátit řádek",
+    "row": "řádek {{n}}",
+    "fromIdent": "ICAO odletu",
+    "toIdent": "ICAO příletu",
     "addLine": "Přidat řádek",
     "sources": "Kde najít letové řády",
     "sourcesIntro": "Otevřete letový řád na jednom z těchto webů, uložte stránku jako obrázek (nebo zkopírujte její tabulku) a přečtěte ji zde. Aplikace na ně jen odkazuje: jejich stránky nestahuje ani neuchovává a žádný z webů nepovoluje další použití svých dat.",
@@ -1754,7 +1767,7 @@
     "builtInCount": "řádů: {{count}}",
     "airline": "Aerolinka",
     "daily": "Denně",
-    "planTour": "Naplánovat túru",
+    "planTour": "Naplánovat okruh",
     "utc": "UTC"
   },
   "poster": {

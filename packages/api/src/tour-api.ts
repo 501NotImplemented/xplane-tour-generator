@@ -558,11 +558,14 @@ interface AirlineOrder {
   readonly sort: AirlineSort;
   readonly descending: boolean;
   readonly language: string;
+  /** How many airlines the page holds at most. */
+  readonly limit: number;
 }
 const UnsortedAirlines: AirlineOrder = {
   sort: AirlineSort.none,
   descending: false,
   language: 'en',
+  limit: ApiLimit.maxAirlineResults,
 };
 
 export interface ListedAirline extends Airline {
@@ -2787,7 +2790,14 @@ export class TourApi {
       Partial<
         Pick<
           SearchAirlinesInput,
-          'country' | 'base' | 'schedules' | 'withRoutes' | 'sort' | 'descending' | 'language'
+          | 'country'
+          | 'base'
+          | 'schedules'
+          | 'withRoutes'
+          | 'sort'
+          | 'descending'
+          | 'language'
+          | 'limit'
         >
       >,
   ): Promise<AirlineSearchResult> {
@@ -2795,6 +2805,7 @@ export class TourApi {
       sort: input.sort ?? AirlineSort.none,
       descending: input.descending ?? false,
       language: input.language ?? 'en',
+      limit: input.limit ?? ApiLimit.maxAirlineResults,
     };
     const country = input.country ?? '';
     const base = input.base?.toUpperCase() ?? '';
@@ -2989,7 +3000,7 @@ export class TourApi {
       total: found.length,
       airlines: sortAirlines(found, order.sort, order.descending, order.language).slice(
         0,
-        ApiLimit.maxAirlineResults,
+        order.limit,
       ),
       countries: [...countryCounts]
         .map(([country, count]) => ({ country, count }))

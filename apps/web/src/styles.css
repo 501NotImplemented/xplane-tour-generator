@@ -3337,6 +3337,16 @@ button.dragging {
   width: 9em;
 }
 
+/* Routes being fetched again: the old ones stay, dimmed, until the new come. */
+.airline-network.reloading table,
+.airline-network.reloading h3 {
+  opacity: 0.5;
+}
+
+.airline-own-aircraft {
+  margin-top: 12px;
+}
+
 .airline-country-filter {
   width: 14em;
 }

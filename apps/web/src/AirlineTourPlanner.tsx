@@ -183,7 +183,11 @@ export function AirlineTourPlanner({
       >
         {t(CommonKey.airlinesTourSave)}
       </button>
-      {error !== undefined && <p className="error small">{error}</p>}
+      {error !== undefined && (
+        <p className="error small" role="alert">
+          {error}
+        </p>
+      )}
       {preview !== undefined && (
         <div className="small">
           <p>
