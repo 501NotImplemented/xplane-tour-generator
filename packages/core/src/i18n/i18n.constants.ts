@@ -1185,6 +1185,8 @@ export const CommonKey = {
   airlinesHistoric: 'airlines.historic',
   airlinesHistoricNote: 'airlines.historicNote',
   airlinesDownloadHistoric: 'airlines.downloadHistoric',
+  airlinesWithRoutes: 'airlines.withRoutes',
+  airlinesBaseOfWikidata: 'airlines.baseOfWikidata',
   airlinesSchedules: 'airlines.schedules',
   airlinesSchedulesNote: 'airlines.schedulesNote',
   airlinesSchedulesImport: 'airlines.schedulesImport',

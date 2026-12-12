@@ -623,6 +623,8 @@
     "historic": "Historic airlines (2014)",
     "historicNote": "Routes as of June 2014 from OpenFlights (openflights.org, ODbL 1.0): of historical value only, for airlines that are gone or have changed, such as Malév, Air Berlin or Transaero.",
     "downloadHistoric": "Download the historic airlines (a few MB)",
+    "withRoutes": "Only with routes",
+    "baseOfWikidata": "WD: no routes in the data to tell the base, so it is the airline's hub on Wikidata (CC0).",
     "schedules": "My schedules",
     "schedulesNote": "Schedules from your own Random Flight Database file (the free program's archive, Random Flight Database.zip, or its Database.db). Flights keep their numbers, weekdays and departure times, taken as local time at the departure airport; arrival times are worked out. The file stays on this computer; how current it is depends on the file.",
     "schedulesImport": "Read the Random Flight Database file",

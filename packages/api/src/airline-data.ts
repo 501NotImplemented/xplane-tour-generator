@@ -21,6 +21,10 @@ import {
   type AirlineFacts,
   type AirlineFlight,
   type HistoricAirline,
+  WikidataHubSource,
+  parseWikidataHubs,
+  wikidataHubsByIcao,
+  type WikidataHubs,
 } from '@xtour/core';
 import type { FetchBytes } from './catalog-client';
 
@@ -36,7 +40,11 @@ export const AirlineFile = {
   routes: 'routes',
   /** OpenFlights' files (historic airlines), as downloaded. */
   historic: 'openflights',
+  /** Airline hubs from Wikidata, as read from its answer. */
+  hubs: 'wikidata-hubs.json',
 } as const;
+/** Wikidata's answer is about half a megabyte. */
+const MaxHubsBytes = 8_000_000;
 
 interface Meta {
   /** When the airline list was fetched; per airline, when its routes were. */
@@ -44,6 +52,8 @@ interface Meta {
   readonly routesAt: Readonly<Record<string, string>>;
   /** When OpenFlights' files were fetched (historic airlines). */
   readonly historicAt?: string | null;
+  /** When Wikidata's airline hubs were fetched. */
+  readonly hubsAt?: string | null;
 }
 
 /** The data has no routes for the airline (none of its files exists), not a failed download. */
@@ -83,6 +93,7 @@ export class AirlineData {
   /** historicFacts, kept for the download they were read from. */
   private facts:
     { readonly fetchedAt: string; readonly byCode: ReadonlyMap<string, AirlineFacts> } | undefined;
+  private hubsByIcao: ReadonlyMap<string, readonly WikidataHubs[]> | undefined;
 
   constructor(
     private readonly folder: string,
@@ -99,6 +110,7 @@ export class AirlineData {
         airlinesAt: parsed.airlinesAt ?? null,
         routesAt: parsed.routesAt ?? {},
         historicAt: parsed.historicAt ?? null,
+        hubsAt: parsed.hubsAt ?? null,
       };
     } catch {
       return EmptyMeta;
@@ -134,6 +146,35 @@ export class AirlineData {
     await this.saveMeta({ ...(await this.meta()), airlinesAt: fetchedAt });
     await this.refreshHistoric().catch(() => undefined);
     return fetchedAt;
+  }
+
+  /** Downloads the airline hubs of Wikidata again (half a megabyte). */
+  async refreshHubs(): Promise<string> {
+    const url = `${WikidataHubSource.endpoint}?${new URLSearchParams({
+      format: 'json',
+      query: WikidataHubSource.query,
+    }).toString()}`;
+    const hubs = parseWikidataHubs(JSON.parse(strFromU8(await this.fetchBytes(url, MaxHubsBytes))));
+    if (hubs.length === 0) throw new Error('Wikidata answered with no airline hubs.');
+    await writeAtomic(path.join(this.folder, AirlineFile.hubs), JSON.stringify(hubs));
+    const fetchedAt = this.now().toISOString();
+    await this.saveMeta({ ...(await this.meta()), hubsAt: fetchedAt });
+    this.hubsByIcao = undefined;
+    return fetchedAt;
+  }
+
+  /** Wikidata's airline hubs by ICAO code; empty before they are downloaded. */
+  async hubs(): Promise<ReadonlyMap<string, readonly WikidataHubs[]>> {
+    if (this.hubsByIcao !== undefined) return this.hubsByIcao;
+    const text = await readText(path.join(this.folder, AirlineFile.hubs));
+    let airlines: WikidataHubs[];
+    try {
+      airlines = text === undefined ? [] : (JSON.parse(text) as WikidataHubs[]);
+    } catch {
+      airlines = [];
+    }
+    this.hubsByIcao = wikidataHubsByIcao(airlines);
+    return this.hubsByIcao;
   }
 
   /** An airline's routes as kept; undefined when they were never downloaded. */
@@ -211,6 +252,8 @@ export class AirlineData {
     }
     const fetchedAt = this.now().toISOString();
     await this.saveMeta({ ...(await this.meta()), historicAt: fetchedAt });
+    // Bases for the airlines with no routes; their failing to come does not fail the list.
+    await this.refreshHubs().catch(() => undefined);
     return fetchedAt;
   }
 

@@ -171,6 +171,7 @@ import {
   VrsSource,
   OpenFlightsSource,
   ScheduleSource,
+  wikidataHubsOf,
   scheduleNetworkFlights,
   scheduleTimetableLines,
   airlineFacts,
@@ -537,6 +538,10 @@ export interface ListedAirline extends Airline {
   readonly routes?: number;
   /** The base and routes are OpenFlights' of June 2014, not the airline's current ones. */
   readonly factsOf2014?: boolean;
+  /** The airline has no routes in the data: its base is its hub on Wikidata. */
+  readonly baseOfWikidata?: boolean;
+  /** All its hubs on Wikidata, the base first, when the base is Wikidata's. */
+  readonly hubs?: readonly string[];
 }
 
 export interface AirlineNetworkResult {
@@ -2692,11 +2697,14 @@ export class TourApi {
    */
   async searchAirlines(
     input: Pick<SearchAirlinesInput, 'query' | 'historic'> &
-      Partial<Pick<SearchAirlinesInput, 'country' | 'base' | 'schedules'>>,
+      Partial<Pick<SearchAirlinesInput, 'country' | 'base' | 'schedules' | 'withRoutes'>>,
   ): Promise<AirlineSearchResult> {
     const country = input.country ?? '';
     const base = input.base?.toUpperCase() ?? '';
-    if (input.schedules === true) return this.searchSchedules(input.query, country, base);
+    const withRoutes = input.withRoutes ?? false;
+    if (input.schedules === true) {
+      return this.searchSchedules(input.query, country, base, withRoutes);
+    }
     const data = this.airlines();
     const historicList = await data.historicAirlines();
     const { fetchedAt, airlines } = input.historic ? historicList : await data.airlines();
@@ -2722,6 +2730,7 @@ export class TourApi {
       ),
     );
     const historicFacts = await data.historicFacts();
+    const wikidataHubs = await data.hubs();
     const ownFacts = new Map(
       await Promise.all(
         matched
@@ -2739,6 +2748,8 @@ export class TourApi {
       const own = ownFacts.get(code);
       const old = historic === undefined ? undefined : historicFacts.get(historic.code);
       const facts = own ?? old;
+      // No base from routes: the airline's hub on Wikidata, when it names one.
+      const hubs = facts?.base === undefined ? wikidataHubsOf(airline, wikidataHubs) : undefined;
       return {
         code,
         name,
@@ -2752,6 +2763,7 @@ export class TourApi {
               ...(facts.base === undefined ? {} : { base: facts.base }),
               ...(own === undefined && !input.historic ? { factsOf2014: true } : {}),
             }),
+        ...(hubs?.[0] === undefined ? {} : { base: hubs[0], hubs, baseOfWikidata: true }),
       };
     };
     return this.airlineSearchResult(
@@ -2760,6 +2772,7 @@ export class TourApi {
       matched.map(listed),
       country,
       base,
+      withRoutes,
     );
   }
 
@@ -2768,6 +2781,7 @@ export class TourApi {
     rawQuery: string,
     country: string,
     base: string,
+    withRoutes = false,
   ): Promise<AirlineSearchResult> {
     const list = await this.scheduleData().list();
     const airlines = list?.airlines ?? [];
@@ -2797,6 +2811,7 @@ export class TourApi {
       })),
       country,
       base,
+      withRoutes,
     );
   }
 
@@ -2804,10 +2819,13 @@ export class TourApi {
   private airlineSearchResult(
     fetchedAt: string | null,
     source: AirlineSourceInfo,
-    all: readonly ListedAirline[],
+    every: readonly ListedAirline[],
     country: string,
     base: string,
+    withRoutes: boolean,
   ): AirlineSearchResult {
+    // Only with routes: the airlines with none are left out, of the countries' counts too.
+    const all = withRoutes ? every.filter((airline) => (airline.routes ?? 0) > 0) : every;
     const countryCounts = new Map<string, number>();
     for (const airline of all) {
       if (airline.country !== undefined) {
@@ -2816,7 +2834,8 @@ export class TourApi {
     }
     const found = all.filter(
       (airline) =>
-        (country === '' || airline.country === country) && (base === '' || airline.base === base),
+        (country === '' || airline.country === country) &&
+        (base === '' || airline.base === base || (airline.hubs ?? []).includes(base)),
     );
     return {
       fetchedAt,
