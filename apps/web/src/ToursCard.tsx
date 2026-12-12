@@ -934,6 +934,7 @@ function TourEditor({
                       count: result.files.length,
                       folder: result.folder,
                     }),
+                    keep: true,
                   });
                 }, 'export')
               }
@@ -951,6 +952,7 @@ function TourEditor({
                       count: result.files.length,
                       folder: result.folder,
                     }),
+                    keep: true,
                   });
                 }, 'export')
               }
@@ -972,7 +974,7 @@ function TourEditor({
                   const pdf = await api.bookletPdf(tour.id, i18n.language);
                   const file = bookletFileName(tour.name);
                   saveBlob(pdf, file);
-                  onMessage({ text: t(CommonKey.toursBookletSaved, { file }) });
+                  onMessage({ text: t(CommonKey.toursBookletSaved, { file }), keep: true });
                 }, 'export')
               }
             >
