@@ -406,9 +406,11 @@ async function main(): Promise<void> {
         if (builtIn.failed.length > 0) {
           logger.warn({ failed: builtIn.failed }, 'built-in grand tours not added yet');
         }
-        if (builtIn.added.length === 0) return;
-        logger.info({ added: builtIn.added }, 'built-in grand tours added');
-        events.broadcast(ServerEvent.toursChanged, { added: builtIn.added });
+        // No return when none were added: the World VFR tours below still run.
+        if (builtIn.added.length > 0) {
+          logger.info({ added: builtIn.added }, 'built-in grand tours added');
+          events.broadcast(ServerEvent.toursChanged, { added: builtIn.added });
+        }
       } catch (error) {
         logger.error({ err: error }, 'built-in grand tours could not be added');
       }
