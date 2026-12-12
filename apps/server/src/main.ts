@@ -640,6 +640,7 @@ async function main(): Promise<void> {
       httpFetchBytes(WikimediaUserAgent),
     ),
     scheduleData: new ScheduleData(path.join(directories.data, 'airlines', 'schedules')),
+    onScheduleProgress: (progress) => events.broadcast(ServerEvent.scheduleImport, progress),
     navdata,
     fmsFolder: () =>
       installationPath === null ? undefined : path.join(installationPath, ...FmsFormat.folder),

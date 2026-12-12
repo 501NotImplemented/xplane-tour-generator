@@ -174,6 +174,10 @@ import {
   ScheduleSource,
   OpenSkySource,
   wikidataHubsOf,
+  ScheduleImportStage,
+  type ScheduleImportProgress,
+  englishCountryName,
+  englishNameOfCountryCode,
   scheduleNetworkFlights,
   scheduleTimetableLines,
   airlineFacts,
@@ -435,6 +439,8 @@ export interface TourApiOptions {
   readonly airlineData?: AirlineData;
   /** The pilot's own airline schedules, read from a file; absent: not offered. */
   readonly scheduleData?: ScheduleData;
+  /** Told how far reading the schedules got, to show the pilot. */
+  readonly onScheduleProgress?: (progress: ScheduleImportProgress) => void;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
   /**
@@ -2687,8 +2693,9 @@ export class TourApi {
    * databases) in place of the schedules read before; answers their airlines.
    */
   async importSchedules(input: ImportSchedulesInput): Promise<AirlineSearchResult> {
+    const report = this.options.onScheduleProgress ?? (() => undefined);
     try {
-      await this.scheduleData().import(input.file, await this.knownAirlines());
+      await this.scheduleData().import(input.file, await this.knownAirlines(), report);
     } catch (error) {
       if (error instanceof ApiError) throw error;
       throw new ApiError(
@@ -2697,6 +2704,8 @@ export class TourApi {
           ? error.message
           : `${input.file} could not be read: ${(error as Error).message}`,
       );
+    } finally {
+      report({ stage: ScheduleImportStage.done });
     }
     return this.searchSchedules('', '', '');
   }
@@ -2882,15 +2891,57 @@ export class TourApi {
     );
   }
 
+  /**
+   * An airline's country, in one English spelling: the list's own, else
+   * OpenFlights' by ICAO code (by IATA code for an airline with none), else
+   * the country of its base or of a hub.
+   */
+  private async airlineCountries(): Promise<(airline: ListedAirline) => string | undefined> {
+    const data = this.options.airlineData;
+    const historic =
+      data === undefined
+        ? []
+        : (await data.historicAirlines().catch(() => ({ airlines: [] }))).airlines;
+    const byIcao = new Map<string, string>();
+    const byIata = new Map<string, string>();
+    for (const airline of historic) {
+      if (airline.country === undefined) continue;
+      if (airline.icao !== '' && !byIcao.has(airline.icao))
+        byIcao.set(airline.icao, airline.country);
+      if (airline.iata !== '' && !byIata.has(airline.iata))
+        byIata.set(airline.iata, airline.country);
+    }
+    const airportCountry = (ident: string): string | undefined => {
+      const iso = this.options.airports.airport(ident)?.isoCountry;
+      return iso === null || iso === undefined ? undefined : englishNameOfCountryCode(iso);
+    };
+    return (airline) => {
+      const named =
+        airline.country ??
+        (airline.icao === '' ? byIata.get(airline.iata) : byIcao.get(airline.icao));
+      if (named !== undefined) return englishCountryName(named);
+      for (const ident of [airline.base, ...(airline.hubs ?? [])]) {
+        const where = ident === undefined ? undefined : airportCountry(ident);
+        if (where !== undefined) return where;
+      }
+      return undefined;
+    };
+  }
+
   /** A search's answer: filtered by country and base, a page of it, and the countries. */
-  private airlineSearchResult(
+  private async airlineSearchResult(
     fetchedAt: string | null,
     source: AirlineSourceInfo,
-    every: readonly ListedAirline[],
+    listed: readonly ListedAirline[],
     country: string,
     base: string,
     withRoutes: boolean,
-  ): AirlineSearchResult {
+  ): Promise<AirlineSearchResult> {
+    const countryOf = await this.airlineCountries();
+    const every = listed.map((airline) => {
+      const where = countryOf(airline);
+      return where === undefined ? airline : { ...airline, country: where };
+    });
     // Only with routes: the airlines with none are left out, of the countries' counts too.
     const all = withRoutes ? every.filter((airline) => (airline.routes ?? 0) > 0) : every;
     const countryCounts = new Map<string, number>();

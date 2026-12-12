@@ -9,6 +9,7 @@
  * airports.dat turns IATA codes into ICAO idents.
  */
 import type { Airline, AirlineFlight } from './airline-network';
+import { englishCountryName } from '../geo/country-names';
 import { csvFields } from './csv';
 
 export const OpenFlightsSource = {
@@ -40,6 +41,20 @@ export interface HistoricAirline extends Airline {
 }
 
 /**
+ * The country of an airlines.dat line; undefined when it names none. A
+ * name with a comma written unquoted ("Airpac Airlines, Inc.") shifts the
+ * line by one: the callsign then stands where the country should, in
+ * capitals ("AIRPAC"), and a few lines hold only "S". Countries are
+ * written in mixed case, so a value without a small letter is no country.
+ * One country spelt several ways ("Russia", "Russian Federation") gets
+ * its one English name.
+ */
+export function openFlightsCountry(value: string): string | undefined {
+  const country = value.trim();
+  return /\p{Ll}/u.test(country) ? englishCountryName(country) : undefined;
+}
+
+/**
  * airlines.dat: `ID,Name,Alias,IATA,ICAO,Callsign,Country,Active`. The code
  * is the ICAO code, else the IATA code; airlines with neither, and later
  * ones with a code already taken, are left out.
@@ -55,13 +70,14 @@ export function parseOpenFlightsAirlines(text: string): HistoricAirline[] {
     const code = validIcao === '' ? validIata : validIcao;
     if (code === '' || name === '' || taken.has(code)) continue;
     taken.add(code);
+    const place = openFlightsCountry(country);
     airlines.push({
       id,
       code,
       name,
       icao: validIcao,
       iata: validIata,
-      ...(country.trim() === '' ? {} : { country: country.trim() }),
+      ...(place === undefined ? {} : { country: place }),
     });
   }
   return airlines;

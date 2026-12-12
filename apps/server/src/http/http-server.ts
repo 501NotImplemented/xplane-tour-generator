@@ -155,6 +155,8 @@ export interface HttpServerServices {
   readonly ferryText?: TourApiOptions['ferryText'];
   readonly airlineData?: AirlineData;
   readonly scheduleData?: ScheduleData;
+  /** Told how far reading the schedules got. */
+  readonly onScheduleProgress?: TourApiOptions['onScheduleProgress'];
   /** X-Plane's navdata for IFR routes (plan, section 22); absent: legs stay direct. */
   readonly navdata?: TourApiOptions['navdata'];
   readonly openPlan?: TourApiOptions['openPlan'];
@@ -323,6 +325,9 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.ferryText === undefined ? {} : { ferryText: services.ferryText }),
     ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
     ...(services.scheduleData === undefined ? {} : { scheduleData: services.scheduleData }),
+    ...(services.onScheduleProgress === undefined
+      ? {}
+      : { onScheduleProgress: services.onScheduleProgress }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.metars === undefined ? {} : { metars: services.metars }),
     ...(services.fieldFood === undefined ? {} : { fieldFood: services.fieldFood }),

@@ -1,8 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { CommonKey, RouteGap, type AirlineRoute } from '@xtour/core';
+import { CommonKey, RouteGap, ScheduleImportStage, type AirlineRoute } from '@xtour/core';
+import type { TFunction } from 'i18next';
 import type { AirlineNetwork } from '../api-client';
 import {
   badgeHue,
+  countryOptions,
+  importProgressText,
   GapKeys,
   drawnNetwork,
   routeKey,
@@ -78,5 +81,38 @@ describe('badgeHue', () => {
     expect(badgeHue('PSO')).not.toBe(badgeHue('AUA'));
     expect(badgeHue('LOT')).toBeGreaterThanOrEqual(0);
     expect(badgeHue('LOT')).toBeLessThan(360);
+  });
+});
+
+describe('countryOptions', () => {
+  it('names the countries in the UI language and sorts them by that name', () => {
+    const options = countryOptions(
+      [
+        { country: 'Ukraine', count: 3 },
+        { country: 'Austria', count: 1 },
+        { country: 'Germany', count: 2 },
+      ],
+      'uk',
+    );
+    expect(options.map((entry) => entry.name)).toEqual(['Австрія', 'Німеччина', 'Україна']);
+    expect(options[0]?.country).toBe('Austria');
+  });
+});
+
+describe('importProgressText', () => {
+  const t = ((key: string, values: Record<string, unknown>) =>
+    `${key} ${JSON.stringify(values)}`) as unknown as TFunction;
+
+  it('tells which file of how many is being read', () => {
+    expect(
+      importProgressText(
+        { stage: ScheduleImportStage.reading, index: 3, total: 48, file: 'flightlist.csv.gz' },
+        t,
+      ),
+    ).toBe(`${CommonKey.airlinesImportReading} {"index":3,"total":48,"file":"flightlist.csv.gz"}`);
+  });
+
+  it('says nothing once done', () => {
+    expect(importProgressText({ stage: ScheduleImportStage.done }, t)).toBe('');
   });
 });

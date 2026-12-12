@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   csvFields,
+  openFlightsCountry,
   openFlightsAirportIdents,
   parseOpenFlightsAirlines,
   parseOpenFlightsRoutes,
@@ -27,6 +28,16 @@ const routes = [
 ].join('\n');
 
 describe('OpenFlights historic airlines', () => {
+  it('takes no callsign of a shifted line for a country', () => {
+    // "Airpac Airlines, Inc." written unquoted: the callsign stands in the country's place.
+    const [line] = parseOpenFlightsAirlines(
+      '377,"Airpac Airlines",\\N,"","APC"," Inc.","AIRPAC","N"',
+    );
+    expect(line?.country).toBeUndefined();
+    expect(openFlightsCountry('S')).toBeUndefined();
+    expect(openFlightsCountry(' Russian Federation ')).toBe(openFlightsCountry('Russia'));
+  });
+
   it('reads quoted CSV fields with commas, and \\N as empty', () => {
     expect(csvFields('597,"Malev, Hungarian",\\N,"MA"')).toEqual([
       '597',

@@ -11,6 +11,7 @@ export * from './geo/area-outline';
 export * from './geo/geo.constants';
 export * from './geo/capitals.constants';
 export * from './geo/country-continents';
+export * from './geo/country-names';
 export * from './geo/islands';
 export * from './geo/great-circle';
 export * from './geo/magnetic';

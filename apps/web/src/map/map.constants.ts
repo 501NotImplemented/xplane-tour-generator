@@ -10,6 +10,8 @@ export const BaseMapUrl = {
 export const BaseMap = {
   /** OpenTopoMap raster tiles: relief, rivers, towns, roads (online). */
   topographic: 'topographic',
+  /** OpenStreetMap's own raster tiles: the usual street map (online). */
+  street: 'street',
   /** Natural Earth land, lakes and borders shipped with the application (offline). */
   simple: 'simple',
 } as const;
@@ -33,6 +35,18 @@ export const TopoTiles = {
   maxZoom: 17,
   attribution:
     'Map data: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM · Map style: © <a href="https://opentopomap.org">OpenTopoMap</a> (CC-BY-SA)',
+} as const;
+
+/**
+ * OpenStreetMap's standard tiles (tile.openstreetmap.org). Its tile usage
+ * policy allows an application's interactive map with this attribution;
+ * no bulk downloading or prefetching, so tiles come only as the user views.
+ */
+export const StreetTiles = {
+  urls: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+  tileSize: 256,
+  maxZoom: 19,
+  attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
 } as const;
 
 export const MapColor = {

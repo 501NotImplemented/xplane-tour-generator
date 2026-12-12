@@ -3,7 +3,15 @@
  * card lists them and the map draws them, apart from the component so
  * they can be tested without a page.
  */
-import { CommonKey, RouteGap, type AirlineRoute } from '@xtour/core';
+import type { TFunction } from 'i18next';
+import {
+  CommonKey,
+  RouteGap,
+  ScheduleImportStage,
+  localCountryName,
+  type AirlineRoute,
+  type ScheduleImportProgress,
+} from '@xtour/core';
 import type { AirlineNetwork } from './api-client';
 import type { DrawnRoute } from './map/route-layers';
 import { FullHue, HueHashFactor } from './airline.constants';
@@ -73,4 +81,37 @@ export function badgeHue(code: string): number {
   let hash = 0;
   for (const char of code) hash = (hash * HueHashFactor + char.charCodeAt(0)) % FullHue;
   return hash;
+}
+
+/**
+ * The country filter's choices: each country named in the UI language
+ * (the data names them in English) and sorted by that name.
+ */
+export function countryOptions(
+  countries: readonly { readonly country: string; readonly count: number }[],
+  language: string,
+): { readonly country: string; readonly name: string; readonly count: number }[] {
+  const collator = new Intl.Collator(language);
+  return countries
+    .map((entry) => ({ ...entry, name: localCountryName(entry.country, language) }))
+    .sort((a, b) => collator.compare(a.name, b.name));
+}
+
+/** How far reading the schedules got, in words: "Reading file 3 of 48: …". */
+export function importProgressText(progress: ScheduleImportProgress, t: TFunction): string {
+  const values = {
+    index: progress.index ?? 0,
+    total: progress.total ?? 0,
+    file: progress.file ?? '',
+  };
+  switch (progress.stage) {
+    case ScheduleImportStage.unpacking:
+      return t(CommonKey.airlinesImportUnpacking, values);
+    case ScheduleImportStage.reading:
+      return t(CommonKey.airlinesImportReading, values);
+    case ScheduleImportStage.saving:
+      return t(CommonKey.airlinesImportSaving, values);
+    default:
+      return '';
+  }
 }
