@@ -1,0 +1,135 @@
+{
+  "id": "world-vfr-samoa",
+  "countries": ["WS", "AS"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Samoa and American Samoa: One Birthday, Two Days",
+    "uk": "Самоа й Американське Самоа: один день народження, два дні"
+  },
+  "summary": {
+    "en": "A grandmother's eightieth birthday falls on the same date in two countries — a day apart. Her granddaughter, a young pilot from Apia, gathers the family from Upolu and Savai'i, celebrates in Samoa, then flies east across the date line to celebrate the very same date again in Pago Pago and on Ta'u, where her grandmother was born.",
+    "uk": "Вісімдесятий день народження бабусі припадає на ту саму дату у двох країнах — з різницею в добу. Її онука, молода пілотеса з Апіа, збирає родину з Уполу й Саваї, святкує в Самоа, а тоді летить на схід через лінію зміни дат, щоб відсвяткувати ту саму дату ще раз — у Паго-Паго й на Тау, де бабуся народилася."
+  },
+  "story": {
+    "en": "Grandma Tina was born on Ta'u, the easternmost of the Manu'a islands, eighty years ago this June. She married a schoolteacher from Upolu, raised six children in Apia and never quite stopped calling Manu'a home. Her family now lives on both sides of the water: some in Samoa, some across in American Samoa, and her sisters' grandchildren still on Ta'u itself.\n\nFor a long time the two Samoas shared the same calendar. Then, at the end of 2011, Samoa moved to the western side of the international date line to keep its days in step with New Zealand and Australia: the country went to bed on Thursday 29 December and woke up on Saturday 31 December. American Samoa stayed where it was. Since then, two islands seventy miles apart have been a whole day apart.\n\nGrandma's granddaughter Leilani flies a small high-wing aircraft out of Fagali'i, the little airfield on the edge of Apia. Looking at the calendar, she saw a chance no other family has: Grandma can have her birthday twice. First in Samoa, on the day itself, with the family from Upolu and Savai'i. Then, after a flight east across the date line, the same date again in American Samoa — and the last party on Ta'u, where it all began.\n\nThere is a list, of course. A cousin in Maota is baking the cake. An uncle in Asau is bringing the mats. The choir from Faleolo has promised a song, and the aunties on Tutuila have been cooking for a week. Leilani has to collect them all, fit them into a very small aeroplane and keep the cake upright over the open sea.\n\nSix short legs over Savai'i's lava fields, the islands of the Apolima Strait, the harbour of Pago Pago and the cliffs of Manu'a. Two days. One birthday.",
+    "uk": "Бабуся Тіна народилася на Тау, найсхіднішому з островів Мануа, вісімдесят років тому цього червня. Вона вийшла заміж за вчителя з Уполу, виростила шістьох дітей в Апіа і так і не перестала звати Мануа домом. Тепер її родина живе по обидва боки води: хтось у Самоа, хтось навпроти, в Американському Самоа, а онуки її сестер і досі на самому Тау.\n\nДовгий час обидва Самоа жили за одним календарем. А наприкінці 2011 року Самоа перейшло на західний бік міжнародної лінії зміни дат, щоб її дні збігалися з Новою Зеландією та Австралією: країна лягла спати в четвер, 29 грудня, а прокинулася в суботу, 31-го. Американське Самоа лишилося, де було. Відтоді два острови за сімдесят миль один від одного розділяє цілий день.\n\nБабусина онука Лейлані літає на маленькому високоплані з Фагаліі — невеличкого аеродрому на краю Апіа. Глянувши в календар, вона побачила нагоду, якої немає в жодній іншій родині: бабуся може святкувати день народження двічі. Спочатку в Самоа, у сам день, з родиною з Уполу й Саваї. А тоді, після перельоту на схід через лінію зміни дат, ту саму дату ще раз — в Американському Самоа, і останнє свято на Тау, звідки все почалося.\n\nЗвісно, є список. Двоюрідна сестра в Маоті пече торт. Дядько в Асау везе плетені мати. Хор із Фалеоло пообіцяв пісню, а тітоньки на Тутуїлі вже тиждень готують частування. Лейлані треба всіх зібрати, вмістити в дуже маленький літак і довезти торт рівно над відкритим морем.\n\nШість коротких етапів над лавовими полями Саваї, острівцями протоки Аполіма, гаванню Паго-Паго й кручами Мануа. Два дні. Один день народження."
+  },
+  "legs": [
+    {
+      "from": "NSFI",
+      "to": "NSMA",
+      "via": [
+        {
+          "name": { "en": "Manono Island", "uk": "Маноно" },
+          "lat": -13.85,
+          "lon": -172.1111,
+          "q": "Q681871"
+        },
+        {
+          "name": { "en": "Apolima", "uk": "Аполіма" },
+          "lat": -13.8167,
+          "lon": -172.15,
+          "q": "Q618891"
+        }
+      ],
+      "briefing": {
+        "en": "**Candle 1 — The cake in Maota.** Leilani takes off from Fagali'i at sunrise with Grandma Tina in the right seat. Behind Apia rises Mount Vaea, where Robert Louis Stevenson, the author of *Treasure Island*, was buried in 1894 above his house at Vailima; the Samoans called him Tusitala, the teller of tales. Grandma waves at the mountain, as she has done all her life.\n\nThe first stop is Maota on Savai'i, where cousin Sina has baked an enormous cake. To get there Leilani crosses the Apolima Strait past its two small islands: low, green Manono and Apolima, a village sitting inside the crater of an old volcano.\n\n*Navigation:* depart Fagali'i to the west and follow the north coast of Upolu past Apia harbour and Faleolo airport — stay clear of its traffic zone or call the tower. Pass Manono to its north, then Apolima, and cross the strait to the south-east coast of Savai'i. Cruise 2,000 ft. Maota is a short paved strip close to the shore; the island rises gently behind it.",
+        "uk": "**Свічка 1 — Торт у Маоті.** Лейлані злітає з Фагаліі на світанку, бабуся Тіна — на правому кріслі. За Апіа здіймається гора Ваеа, де 1894 року над своїм будинком у Ваілімі поховано Роберта Луїса Стівенсона, автора «Острова скарбів»; самоанці звали його Тузітала — «той, хто розповідає історії». Бабуся махає горі, як робила все життя.\n\nПерша зупинка — Маота на Саваї, де двоюрідна сестра Сіна спекла величезний торт. Дорогою Лейлані перетинає протоку Аполіма повз два її острівці: низький зелений Маноно й Аполіму — село всередині кратера давнього вулкана.\n\n*Навігація:* виліт із Фагаліі на захід, уздовж північного берега Уполу повз гавань Апіа й аеропорт Фалеоло — обійдіть його зону або викличте вежу. Минайте Маноно з півночі, тоді Аполіму, і перетніть протоку до південно-східного берега Саваї. Крейсерська висота 2000 футів. Маота — коротка бетонна смуга біля берега; за нею острів полого здіймається вгору."
+      }
+    },
+    {
+      "from": "NSMA",
+      "to": "NSAU",
+      "via": [
+        {
+          "name": { "en": "Alofaaga Blowholes, Taga", "uk": "Гейзери Алофаага, Таґа" },
+          "lat": -13.8022,
+          "lon": -172.5197
+        }
+      ],
+      "briefing": {
+        "en": "**Candle 2 — The mats from Asau.** With the cake strapped to the back seat — Sina refuses to let it travel alone, so she comes too — Leilani flies west along the south coast of Savai'i. At Taga the Pacific swell is forced through holes in the black lava rock and bursts into the air in fountains taller than the palm trees: the Alofaaga blowholes. Grandma says that as a girl she watched people throw coconuts into them to see how high they would fly.\n\nFrom Taga Leilani turns north-west over the shoulder of the island to Asau, where Uncle Pita is waiting with the fine mats for the party.\n\n*Navigation:* follow the south coast west at 2,000 ft and find the blowholes by their white spray on the lava coast. Then climb to at least 6,500 ft to cross the western end of the island — Savai'i rises to about 1,850 m at Silisili, so keep the summit well to the east — or follow the coast around the western tip if there is cloud. Asau lies on the north coast by a lagoon; the paved strip is short.",
+        "uk": "**Свічка 2 — Мати з Асау.** Торт пристебнутий на задньому сидінні — Сіна не відпускає його самого, тож летить теж, — і Лейлані прямує на захід уздовж південного берега Саваї. У Таґа тихоокеанська хвиля проривається крізь отвори в чорній лаві й злітає в повітря фонтанами, вищими за пальми: це гейзери Алофаага. Бабуся каже, що в дитинстві бачила, як люди кидали туди кокоси, щоб подивитися, як високо ті злетять.\n\nВід Таґа Лейлані повертає на північний захід через плече острова до Асау, де дядько Піта чекає з тонкими плетеними матами для свята.\n\n*Навігація:* ідіть південним берегом на захід на 2000 футах і знайдіть гейзери за білими бризками на лавовому березі. Тоді наберіть щонайменше 6500 футів, щоб перетнути західний край острова, — Саваї здіймається до приблизно 1850 м на Сілісілі, тож тримайте вершину далеко на сході, — або, якщо хмари, обійдіть узбережжям довкола західного мису. Асау — на північному березі біля лагуни; бетонна смуга коротка."
+      }
+    },
+    {
+      "from": "NSAU",
+      "to": "NSFA",
+      "via": [
+        {
+          "name": { "en": "Mount Matavanu", "uk": "Матавану" },
+          "lat": -13.5333,
+          "lon": -172.4,
+          "q": "Q6922059"
+        }
+      ],
+      "briefing": {
+        "en": "**Candle 3 — The church in the lava.** The aeroplane is full now and heavy, and Leilani takes the north coast back east. Between 1905 and 1911 the volcano Matavanu erupted here, and its lava flowed down to the sea and buried villages along the coast. At Saleaula the walls of a church still stand in the middle of the black lava field, with the lava that filled it still inside.\n\nGrandma tells the story her own grandmother told her about the years when the sky over Savai'i glowed red at night. Then the strait again, and Faleolo, where the choir is waiting to sing the first birthday song of the day on the apron.\n\n*Navigation:* climb out of Asau to the east and follow the north coast of Savai'i at 2,500 ft. Pass Matavanu's crater well to the south of your track and look for the lava field reaching the sea near Saleaula. From the eastern tip of Savai'i cross the Apolima Strait to Upolu. Faleolo is Samoa's international airport with a long paved runway: call the tower in good time.",
+        "uk": "**Свічка 3 — Церква в лаві.** Літак тепер повний і важкий, і Лейлані повертає на схід північним берегом. Між 1905 і 1911 роками тут вивергався вулкан Матавану, і його лава стікала до моря, засипаючи села вздовж берега. У Салеаулі посеред чорного лавового поля досі стоять стіни церкви, а лава, що її заповнила, так і лишилася всередині.\n\nБабуся переказує історію, яку чула від своєї бабусі, — про роки, коли небо над Саваї ночами світилося червоним. Далі знову протока, і Фалеоло, де на пероні вже чекає хор, щоб заспівати першу іменинну пісню дня.\n\n*Навігація:* набирайте висоту з Асау на схід і йдіть уздовж північного берега Саваї на 2500 футах. Кратер Матавану лишайте далеко на південь від шляху й шукайте лавове поле, що сягає моря біля Салеаули. Від східного краю Саваї перетніть протоку Аполіма до Уполу. Фалеоло — міжнародний аеропорт Самоа з довгою бетонною смугою: викличте вежу заздалегідь."
+      }
+    },
+    {
+      "from": "NSFA",
+      "to": "NSTU",
+      "via": [
+        {
+          "name": { "en": "Upolu", "uk": "Уполу" },
+          "lat": -13.9167,
+          "lon": -171.75,
+          "q": "Q274569"
+        },
+        {
+          "name": { "en": "Nu'utele", "uk": "Нуутеле" },
+          "lat": -14.063,
+          "lon": -171.423,
+          "q": "Q1218653"
+        }
+      ],
+      "briefing": {
+        "en": "**Candle 4 — Back to yesterday.** The first party lasts until the evening. The next morning Leilani, Grandma and the cake take off for American Samoa — and as soon as they cross the water, the calendar runs back to the day before. It is Grandma's birthday all over again.\n\nThe route crosses Upolu past the hills above Apia, then follows the island to its eastern end, where the small Aleipata islands lie off the coast: Nu'utele, steep and wooded, and its neighbours. Beyond them is 45 NM of open ocean, and then the dark green ridges of Tutuila.\n\n*Navigation:* depart Faleolo to the east and cross Upolu along its central ridge at 3,500 ft, keeping the summits beside you. Pass the Aleipata islands, then hold an east-south-easterly heading over open water to Tutuila. Pago Pago International lies on the flat southern shore of Tutuila; the island's ridges rise steeply behind the harbour, so join the circuit from the south and contact the tower before the coast.",
+        "uk": "**Свічка 4 — Назад у вчора.** Перше свято триває до вечора. Наступного ранку Лейлані, бабуся й торт вилітають до Американського Самоа — і щойно вони перетнуть воду, календар відкрутиться на день назад. У бабусі знову день народження.\n\nМаршрут перетинає Уполу повз пагорби над Апіа, а тоді йде вздовж острова до східного краю, де біля берега лежать острівці Алеіпата: крутий лісистий Нуутеле та його сусіди. За ними — 45 миль відкритого океану, а тоді темно-зелені хребти Тутуїли.\n\n*Навігація:* виліт із Фалеоло на схід, перетніть Уполу вздовж центрального хребта на 3500 футах, тримаючи вершини збоку. Минайте острівці Алеіпата, тоді тримайте курс на схід-південний схід над відкритою водою до Тутуїли. Міжнародний аеропорт Паго-Паго — на пласкому південному березі Тутуїли; за гаванню круто здіймаються хребти, тож вливайтеся в коло з півдня й викличте вежу ще до берега."
+      }
+    },
+    {
+      "from": "NSTU",
+      "to": "NSAS",
+      "via": [
+        {
+          "name": { "en": "Aunu'u", "uk": "Ауну'у" },
+          "lat": -14.2837,
+          "lon": -170.5539,
+          "q": "Q773919"
+        }
+      ],
+      "briefing": {
+        "en": "**Candle 5 — The aunties of Tutuila.** In Pago Pago the aunties have cooked for a week, and the second birthday is louder than the first. The harbour below Rainmaker Mountain is one of the deepest in the Pacific; in the Apollo years several crews of astronauts recovered from the ocean were brought through Pago Pago on their way home. Much of the island's rainforest, reef and coast is now protected as the National Park of American Samoa, established in 1988.\n\nThe last stage of the journey is to Manu'a. Leilani flies along the coast to Aunu'u, the little volcanic island off the eastern tip of Tutuila, and then out over the sea to Ofu.\n\n*Navigation:* depart Pago Pago to the east along the south coast of Tutuila at 2,500 ft and pass Aunu'u. Then head east over about 50 NM of open water. Ofu and Olosega appear as two high islands joined by a bridge. Ofu's strip is short, paved and right by the beach, with the steep island rising behind it: watch the wind and expect turbulence off the cliffs.",
+        "uk": "**Свічка 5 — Тітоньки з Тутуїли.** У Паго-Паго тітоньки готували тиждень, і друге свято гучніше за перше. Гавань під горою Рейнмейкер — одна з найглибших у Тихому океані; за часів «Аполлонів» через Паго-Паго везли додому кілька екіпажів астронавтів, яких підібрали з океану. Більша частина дощових лісів, рифів і узбережжя острова тепер охороняється як Національний парк Американського Самоа, заснований 1988 року.\n\nОстанній відтинок подорожі — до Мануа. Лейлані летить уздовж берега до Ауну'у, маленького вулканічного острівця біля східного краю Тутуїли, а тоді над морем до Офу.\n\n*Навігація:* виліт із Паго-Паго на схід уздовж південного берега Тутуїли на 2500 футах, минайте Ауну'у. Далі на схід, близько 50 миль над відкритою водою. Офу й Олосега постануть двома високими островами, з'єднаними мостом. Смуга на Офу коротка, бетонна, біля самого пляжу, а за нею круто здіймається острів: зважайте на вітер і чекайте турбулентності від круч."
+      }
+    },
+    {
+      "from": "NSAS",
+      "to": "NSFQ",
+      "via": [
+        {
+          "name": { "en": "Ofu-Olosega", "uk": "Офу-Олосега" },
+          "lat": -14.1667,
+          "lon": -169.6167,
+          "q": "Q1631727"
+        },
+        {
+          "name": { "en": "Ta'u", "uk": "Тау" },
+          "lat": -14.2381,
+          "lon": -169.4761,
+          "q": "Q21847427"
+        }
+      ],
+      "briefing": {
+        "en": "**Candle 6 — Where it all began.** On Ofu the cousins pick up the last guests, and Leilani makes the shortest hop of the journey, across the strait to Ta'u. In 1925–26 the young American anthropologist Margaret Mead lived on Ta'u while writing *Coming of Age in Samoa*; Grandma's own grandmother, the family says, remembered the visitor who asked so many questions.\n\nTa'u is a great volcanic island whose southern side falls to the sea in some of the highest sea cliffs in the world, and Lata Mountain, nearly 1,000 m, is the highest point of American Samoa. On the grass beside Fitiuta, eighty years after she was born on this island, Grandma Tina blows out the candles for the second time in two days — on the same date.\n\n*Navigation:* climb out of Ofu to the east, pass along the north shore of Olosega and cross the 6 NM strait to Ta'u. Keep Lata Mountain and its cloud well to the south. Cruise 2,000 ft. Fitiuta is at the north-eastern end of Ta'u on a plateau above the sea; the paved runway is short, with trade-wind gusts over the cliff edge.",
+        "uk": "**Свічка 6 — Там, де все почалося.** На Офу двоюрідні брати забирають останніх гостей, і Лейлані робить найкоротший стрибок подорожі — через протоку до Тау. У 1925–1926 роках на Тау жила молода американська антропологиня Маргарет Мід, яка писала «Дорослішання на Самоа»; бабусина бабуся, як переказують у родині, пам'ятала ту гостю, що ставила стільки запитань.\n\nТау — великий вулканічний острів, чий південний бік обривається в море одними з найвищих морських круч світу, а гора Лата, майже 1000 м, — найвища точка Американського Самоа. На траві біля Фітіути, через вісімдесят років після того, як вона народилася на цьому острові, бабуся Тіна задуває свічки вдруге за два дні — в ту саму дату.\n\n*Навігація:* набирайте висоту з Офу на схід, ідіть уздовж північного берега Олосеги й перетніть 6-мильну протоку до Тау. Гору Лату з її хмарою тримайте далеко на півдні. Крейсерська висота 2000 футів. Фітіута — на північно-східному краю Тау, на плато над морем; бетонна смуга коротка, над краєм кручі — пориви пасату."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Alofaaga_Blowholes"]
+}

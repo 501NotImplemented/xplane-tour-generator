@@ -1,0 +1,191 @@
+{
+  "id": "world-vfr-fj",
+  "countries": ["FJ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Fiji: Scouting for the Southern Cross — A Film Location Hunt by Air",
+    "uk": "Фіджі: у пошуках «Південного Хреста» — авіарозвідка місць для зйомок"
+  },
+  "summary": {
+    "en": "A film studio is preparing a picture about the first flight across the Pacific, which landed in Suva in 1928, and a location scout has two weeks to find every scene in Fiji. With a Nausori charter pilot she flies twelve legs from the high interior of Viti Levu to the Mamanuca lagoons, the colonial port of Levuka, the remote Lau islands and the 180th meridian on Taveuni.",
+    "uk": "Кіностудія готує фільм про перший переліт через Тихий океан, що 1928 року завершив свій океанський етап у Суві, і скаутка локацій має два тижні, щоб знайти на Фіджі місце для кожної сцени. Разом із чартерним пілотом із Наусорі вона пролітає дванадцять етапів — від гірського серця Віті-Леву до лагун Мамануки, колоніального порту Левука, далеких островів Лау та 180-го меридіана на Тавеуні."
+  },
+  "story": {
+    "en": "Clara Lind has found locations for car chases in Lisbon and for a war film in the Scottish hills, but never for an aeroplane. Her new script is about the *Southern Cross*, the three-engined Fokker that Charles Kingsford Smith, Charles Ulm and their two American crewmen, Harry Lyon and James Warner, flew from California to Australia in 1928. After Hawaii the aircraft came down in Fiji, on the cricket ground of Albert Park in Suva, where trees and wires had been cleared for it. Being too short for a fully fuelled take-off, the park sent them on to Naselai Beach, and from there they flew on to Brisbane.\n\nThe director wants every Fijian scene shot where it could really have happened, and from the air. So Clara hires Tomasi Vula, a charter pilot who has flown out of Nausori for twenty years and knows every island strip by its windsock. Her list is pinned to the instrument panel: a mountain to cross in cloud, a lagoon as blue as on a postcard, a reef that could wreck a ship, an old port town, a field where a crowd could run to meet an aeroplane, and an island where the date changes.\n\nTomasi adds a few places of his own. He wants her to see the Lau islands, where the canoes of Tonga once landed; Rabi, where a whole people from distant Banaba made a new home; and the Bay of Islands on Vanua Balavu, which no film has ever done justice.\n\nEach leg is one location on Clara's list. Fly them in order, read her notes in the briefings, and by the end she will have a film, and Tomasi will have a credit on the screen.",
+    "uk": "Клара Лінд шукала місця для автомобільних погонь у Лісабоні й для воєнного фільму в шотландських горах, але для літака — ще ніколи. Її новий сценарій — про «Південний Хрест», тримоторний «Фоккер», на якому 1928 року Чарлз Кінгсфорд-Сміт, Чарлз Алм і двоє американців, Гаррі Лайон та Джеймс Ворнер, перелетіли з Каліфорнії до Австралії. Після Гаваїв літак сів на Фіджі — на крикетному полі Альберт-парку в Суві, де заради нього вирубали дерева й зняли дроти. Для злету з повними баками парк був закороткий, тож екіпаж перебрався на пляж Населаї і вже звідти полетів до Брисбена.\n\nРежисер хоче знімати кожну фіджійську сцену там, де вона справді могла статися, — і з повітря. Тож Клара наймає Томасі Вулу, чартерного пілота, який двадцять років літає з Наусорі й знає кожну острівну смугу за її вітровим конусом. Її список пришпилено до приладової дошки: гора, яку треба перетнути в хмарах, лагуна блакитна, як на листівці, риф, що може розбити корабель, старе портове містечко, поле, де натовп біг би назустріч літакові, і острів, на якому змінюється дата.\n\nТомасі додає кілька місць від себе. Він хоче показати їй острови Лау, куди колись приставали каное з Тонги; Рабі, де цілий народ із далекої Банаби знайшов новий дім; і Затоку островів на Вануа-Балаву, якій жоден фільм досі не віддав належного.\n\nКожен етап — одна локація з Клариного списку. Пролетіть їх по черзі, читайте її нотатки в брифінгах — і наприкінці в неї буде фільм, а в Томасі — його ім'я в титрах."
+  },
+  "legs": [
+    {
+      "from": "NFNA",
+      "to": "NFFN",
+      "via": [
+        {
+          "name": { "en": "Mount Tomanivi", "uk": "Гора Томаніві" },
+          "lat": -17.6331,
+          "lon": 178.0167,
+          "q": "Q1513944"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 1 — The mountain in the clouds.** The script opens with the *Southern Cross* lost in rain over an unknown island. Clara wants real cloud on real mountains, and Tomasi says there is only one choice: straight across the middle of Viti Levu, past Tomanivi, at about 1,324 m the highest peak in Fiji. Most mornings the summit hides in its own cloud while the valleys below stay green and clear.\n\nThey take off from Nausori over the brown delta of the Rewa river and climb into the hills. Clara films the cloud cap through the side window and writes the first tick on her list.\n\n*Navigation:* depart Nausori to the north-west and follow the Rewa and Wainibuka valleys into the interior. Pass Tomanivi on its southern side, never over the top, at 6,500 ft or higher and with the cloud base well above you; if the cloud is low, turn back and follow the north coast road via Rakiraki instead. Descend west over the cane fields to Nadi. Nadi is the international gateway: expect jets, follow ATC and keep the light-aircraft circuit tight.",
+        "uk": "**Локація 1 — Гора в хмарах.** Сценарій починається з того, що «Південний Хрест» блукає під дощем над невідомим островом. Клара хоче справжніх хмар на справжніх горах, і Томасі каже, що вибір тут один: просто через середину Віті-Леву, повз Томаніві — найвищу вершину Фіджі, близько 1324 метрів. Майже щоранку вершина ховається у власній хмарі, а долини під нею лишаються зеленими й ясними.\n\nВони злітають із Наусорі над бурою дельтою річки Рева й набирають висоту над пагорбами. Клара знімає хмарну шапку крізь бічне вікно і ставить у списку першу позначку.\n\n*Навігація:* з Наусорі беріть на північний захід і йдіть долинами Реви та Вайнібуки вглиб острова. Томаніві обходьте з південного боку, ніколи не над вершиною, на висоті 6500 футів або вище, і щоб нижня межа хмар була значно вище за вас; якщо хмари низько, поверніть і летіть уздовж північної прибережної дороги через Ракіракі. Знижуйтеся на захід над плантаціями цукрової тростини до Наді. Наді — міжнародні ворота країни: очікуйте реактивних літаків, виконуйте вказівки диспетчера й тримайте коло для легких літаків щільним."
+      }
+    },
+    {
+      "from": "NFFN",
+      "to": "NFSW",
+      "via": [{ "airport": "NFMA", "action": "low-pass", "lat": -17.6728, "lon": 177.0985 }],
+      "briefing": {
+        "en": "**Location 2 — The postcard lagoon.** For the dream sequence, the moment when the exhausted crew imagine paradise below them, Clara needs water so clear that the reef shows through it. Tomasi takes her out over the Mamanuca islands, a scatter of white beaches just off Nadi, and makes a low pass along the short strip on Mana. Then north along the Yasawa chain, long volcanic islands with a necklace of sand on their western side.\n\nClara counts the shades of blue and runs out of names at seven. Tomasi only laughs: \"Wait for the Lau islands.\"\n\n*Navigation:* depart Nadi to the west and cross the lagoon to Mana; fly a low pass along its runway at 500 ft, watching for resort traffic. Then turn north-north-east and follow the Yasawa group, keeping the islands on your right. Cruise 2,500 ft. Yasawa's grass strip lies near the northern end of the chain; it is short and soft, so plan a careful approach and expect a bumpy roll-out.",
+        "uk": "**Локація 2 — Лагуна з листівки.** Для сцени мрії — миті, коли виснажений екіпаж уявляє під собою рай, — Кларі потрібна вода, крізь яку видно риф. Томасі веде її над островами Мамануки, розсипом білих пляжів одразу за Наді, і проходить на низькій висоті над короткою смугою на Мані. Далі на північ уздовж ланцюга Ясава — довгих вулканічних островів із намистом піску на західному боці.\n\nКлара рахує відтінки блакитного й на сьомому вичерпує назви. Томасі лише сміється: «Зачекайте до островів Лау».\n\n*Навігація:* з Наді на захід, через лагуну до Мани; пройдіть над смугою на висоті 500 футів, пильнуючи курортний рух. Потім курс на північ-північний схід уздовж групи Ясава, острови праворуч. Крейсерська висота 2500 футів. Ґрунтова смуга Ясави — біля північного краю ланцюга; вона коротка й м'яка, тож заходьте обережно і будьте готові до тряского пробігу."
+      }
+    },
+    {
+      "from": "NFSW",
+      "to": "NFFO",
+      "via": [
+        {
+          "name": { "en": "Monuriki (Cast Away island)", "uk": "Монурікі (острів із «Вигнанця»)" },
+          "lat": -17.6097,
+          "lon": 177.0323
+        }
+      ],
+      "briefing": {
+        "en": "**Location 3 — The castaway's island.** Every scout in the trade knows Monuriki: a small, steep island at the southern end of the Mamanuca group, where the film *Cast Away* with Tom Hanks was shot in 2000. Clara wants to see it with her own eyes, if only to make sure her film looks different. Tomasi circles the island once; there is the beach, the rocky ridge, the reef with the long surf line.\n\n\"Too famous,\" Clara decides, and crosses it off. But the lagoon next to it goes straight into her notebook.\n\n*Navigation:* fly south from Yasawa along the western side of the Yasawa chain at 2,500 ft, then cross open water to Monuriki at the south-western corner of the Mamanucas. Circle the island at 1,000 ft or higher without disturbing visitors on the beach, then turn south-east to Malololailai. The strip is short and soft, and resort buildings and boats are close to the runway ends.",
+        "uk": "**Локація 3 — Острів самітника.** Монурікі знає кожен скаут: невеликий крутий острівець на південному краю групи Мамануки, де 2000 року знімали «Вигнанця» з Томом Генксом. Клара хоче побачити його на власні очі — хоча б для того, щоб її фільм виглядав інакше. Томасі робить одне коло над островом: ось пляж, скелястий гребінь, риф із довгою смугою прибою.\n\n«Надто відомий», — вирішує Клара й викреслює його. Зате сусідня лагуна відразу потрапляє до її записника.\n\n*Навігація:* летіть із Ясави на південь уздовж західного боку ланцюга на 2500 футах, далі над відкритою водою до Монурікі в південно-західному куті Мамануки. Зробіть коло над островом не нижче 1000 футів, не турбуючи людей на пляжі, і поверніть на південний схід до Малололайлаї. Смуга коротка й ґрунтова, а курортні будинки й човни зовсім поруч із торцями."
+      }
+    },
+    {
+      "from": "NFFO",
+      "to": "NFKD",
+      "via": [{ "airport": "NFVL", "action": "touch-and-go", "lat": -18.5122, "lon": 177.6386 }],
+      "briefing": {
+        "en": "**Location 4 — The reef that breaks ships.** A good film needs danger, and Clara wants a reef that looks as if it could tear the bottom out of a boat. Tomasi knows one: the Great Astrolabe Reef around Kadavu, named after the French ship *Astrolabe* of the explorer Dumont d'Urville, which came close to being wrecked there. On the way they touch down on Vatulele, a flat limestone island south of Viti Levu, because Tomasi likes its strip.\n\nOff Kadavu the surf draws a white line for miles across the sea. Clara asks him to fly along it twice.\n\n*Navigation:* from Malololailai head south-south-east across the open sea to Vatulele; fly a touch-and-go on the soft strip. Continue south-east across the Kadavu Passage, about 40 NM of water, at 3,000 ft. Kadavu is mountainous; the airfield lies at Vunisea on a narrow neck of the island, with hills close by. Expect gusts and wind shear when the trade wind blows across the island.",
+        "uk": "**Локація 4 — Риф, що ламає кораблі.** Добрий фільм потребує небезпеки, і Клара хоче риф, який виглядав би так, ніби здатен розпороти днище човна. Томасі знає такий: Великий риф Астролябії довкола Кадаву, названий на честь французького корабля «Астролябія» мандрівника Дюмон-Дюрвіля, що мало не розбився тут. Дорогою вони торкаються смуги на Ватулеле — пласкому вапняковому острові на південь від Віті-Леву, бо Томасі любить цю смугу.\n\nБіля Кадаву прибій прокреслює на морі білу лінію на багато миль. Клара просить пролетіти вздовж неї двічі.\n\n*Навігація:* з Малололайлаї курс на південь-південний схід через відкрите море до Ватулеле; виконайте торкання на ґрунтовій смузі. Далі на південний схід через протоку Кадаву — близько 40 морських миль води — на 3000 футах. Кадаву гористий; аеродром у Вунісеа, на вузькому перешийку острова, пагорби поруч. Коли пасат дме впоперек острова, чекайте поривів і зсуву вітру."
+      }
+    },
+    {
+      "from": "NFKD",
+      "to": "NFNB",
+      "via": [
+        {
+          "name": { "en": "Albert Park, Suva", "uk": "Альберт-парк, Сува" },
+          "lat": -18.149,
+          "lon": 178.4245
+        },
+        {
+          "name": { "en": "Bau Island", "uk": "Острів Бау" },
+          "lat": -17.9724,
+          "lon": 178.6154,
+          "q": "Q2353856"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 5 — The cricket ground.** This is the heart of the film. In June 1928 the *Southern Cross* came out of the Pacific and landed on the cricket ground of Albert Park in Suva, where the crowd had helped to cut down trees and take down wires. Today the park is still an open green field in the middle of the capital. Clara photographs it from 1,500 ft and goes quiet for a long time.\n\nThen north-east past Bau, the tiny island that was the seat of the chief Cakobau, who signed Fiji over to Britain in 1874, and on to Levuka, where the deed was signed.\n\n*Navigation:* from Kadavu fly north-north-east across the sea to Suva, keeping clear of Nausori's control zone (ask ATC for a transit). Pass Albert Park near Government Buildings at 1,500 ft or higher, then follow the coast north-east past the Rewa delta to Bau, a small island just off shore. Cross to Ovalau. Levuka's strip lies on the west coast of Ovalau, with steep hills close inland; land towards the sea in a crosswind.",
+        "uk": "**Локація 5 — Крикетне поле.** Це серце фільму. У червні 1928 року «Південний Хрест» вийшов з-над Тихого океану й сів на крикетному полі Альберт-парку в Суві, де люди допомагали вирубувати дерева й знімати дроти. Парк і досі — відкрите зелене поле посеред столиці. Клара фотографує його з 1500 футів і надовго замовкає.\n\nДалі на північний схід повз Бау — крихітний острів, де жив вождь Какобау, який 1874 року передав Фіджі Британії, — і до Левуки, де підписали той акт.\n\n*Навігація:* з Кадаву на північ-північний схід через море до Суви, оминаючи контрольовану зону Наусорі (запитайте в диспетчера дозвіл на транзит). Пройдіть над Альберт-парком біля урядових будівель не нижче 1500 футів, далі вздовж узбережжя на північний схід повз дельту Реви до Бау — маленького острова біля самого берега. Перетніть протоку до Овалау. Смуга Левуки — на західному узбережжі Овалау, круті пагорби зовсім поруч; за бічного вітру сідайте в бік моря."
+      }
+    },
+    {
+      "from": "NFNB",
+      "to": "NFNG",
+      "via": [
+        {
+          "name": { "en": "Ovalau", "uk": "Овалау" },
+          "lat": -17.6881,
+          "lon": 178.7906,
+          "q": "Q1150566"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 6 — The old capital.** Levuka is the old port town on Clara's list, and it is better than she hoped: a single street of wooden shopfronts along the water, churches, a wharf, and the green wall of Ovalau's hills behind. It was Fiji's first colonial capital until the government moved to Suva in 1882, and it is now a UNESCO World Heritage Site. Clara spends a day walking the waterfront with a camera, imagining the crowds of 1928 reading the news of the flight.\n\nNext morning they fly a circle around Ovalau for the establishing shot, then head south-east to Gau.\n\n*Navigation:* after take-off fly once around Ovalau at 2,000 ft, keeping clear of its high, steep interior, then set course south-east across the Koro Sea, about 40 NM of water. Gau is a high island with a reef all around; the airfield is a short soft strip at its southern tip, close to the sea. Look out for birds and for people crossing the strip.",
+        "uk": "**Локація 6 — Стара столиця.** Левука — те саме старе портове містечко з Клариного списку, і воно краще, ніж вона сподівалася: одна вулиця дерев'яних крамничок уздовж води, церкви, причал і зелена стіна пагорбів Овалау позаду. Це була перша колоніальна столиця Фіджі, аж поки 1882 року уряд не перебрався до Суви; нині місто — пам'ятка Світової спадщини ЮНЕСКО. Клара цілий день ходить набережною з камерою й уявляє натовпи 1928 року, що читають новини про переліт.\n\nНаступного ранку вони роблять коло над Овалау для загального плану й беруть курс на південний схід, до Гау.\n\n*Навігація:* після злету облетіть Овалау на 2000 футах, тримаючись осторонь його високої крутої середини, далі курс на південний схід через море Коро — близько 40 миль води. Гау — високий острів, оточений рифом; аеродром — коротка ґрунтова смуга на південному краю, біля самого моря. Стережіться птахів і людей, що переходять смугу."
+      }
+    },
+    {
+      "from": "NFNG",
+      "to": "NFMO",
+      "via": [
+        {
+          "name": { "en": "Gau Island", "uk": "Острів Гау" },
+          "lat": -18.0667,
+          "lon": 179.3167,
+          "q": "Q48317"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 7 — The empty sea.** The *Southern Cross* flew for hours over water with nothing in sight, and Clara needs that shot: a small island fading behind the tail and nothing ahead. Tomasi gives it to her. They fly north along the green flank of Gau for one last look at its forests, then turn south-east, and soon the island is a grey shape behind them and Moala is not yet in sight.\n\nFor ten minutes there is only the sea, the hum of the engine and the shadow of the aeroplane on the swell. Clara says nothing and lets the camera run.\n\n*Navigation:* climb out from Gau, fly north along the island's western coast at 2,000 ft, then turn south-east for Moala, about 45 NM of open water. Moala is a volcanic island with a rugged centre; the airstrip is short, unpaved and lies close to the shore. Check the windsock on the first pass and expect a rough surface after rain.",
+        "uk": "**Локація 7 — Порожнє море.** «Південний Хрест» годинами летів над водою, не бачачи нічого, і Кларі потрібен саме такий кадр: маленький острів тане за хвостом, а попереду — нічого. Томасі дає їй цей кадр. Вони летять на північ уздовж зеленого схилу Гау, щоб іще раз глянути на його ліси, тоді повертають на південний схід — і невдовзі острів позаду стає сірою плямою, а Моали ще не видно.\n\nДесять хвилин є тільки море, гул двигуна й тінь літака на хвилях. Клара мовчить і не вимикає камеру.\n\n*Навігація:* після злету з Гау летіть на північ уздовж західного берега острова на 2000 футах, тоді поверніть на південний схід до Моали — близько 45 миль відкритої води. Моала — вулканічний острів із пересіченою серединою; смуга коротка, ґрунтова, біля самого берега. На першому проході подивіться на вітровий конус і після дощу чекайте нерівного покриття."
+      }
+    },
+    {
+      "from": "NFMO",
+      "to": "NFNK",
+      "via": [
+        {
+          "name": { "en": "Lakeba", "uk": "Лакеба" },
+          "lat": -18.2167,
+          "lon": -178.7833,
+          "q": "Q1725479"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 8 — The islands of the east.** This leg is Tomasi's gift. East of Moala begin the Lau islands, the far eastern edge of Fiji, closer to Tonga than to Suva. For centuries the double canoes of Tonga and Fiji crossed this sea, and Lau still shows it, in its houses, its names and its finely made canoes and mats. Lakeba, round and green with a wide lagoon, is one of the chief islands of the group.\n\nClara is supposed to be scouting, but for once she forgets the list and simply looks. Tomasi notes the moment in his own logbook.\n\n*Navigation:* from Moala fly east across about 70 NM of open sea at 3,000 ft; you cross the 180th meridian on the way, though the date line itself bends around Fiji. Lakeba appears as a round island inside its reef. Fly along its coast at 1,500 ft, then join for the airstrip; the runway is long but unpaved.",
+        "uk": "**Локація 8 — Острови сходу.** Цей етап — подарунок Томасі. На схід від Моали починаються острови Лау — далекий східний край Фіджі, ближчий до Тонги, ніж до Суви. Століттями подвійні каное Тонги й Фіджі перетинали це море, і Лау досі це пам'ятає — в будинках, у назвах, у майстерно зроблених каное та матах. Лакеба, кругла й зелена, з широкою лагуною, — один із головних островів групи.\n\nКлара мала б шукати локації, але цього разу забуває про список і просто дивиться. Томасі занотовує цю мить у власному бортжурналі.\n\n*Навігація:* з Моали на схід, близько 70 миль відкритого моря на 3000 футах; дорогою ви перетинаєте 180-й меридіан, хоча сама лінія зміни дат обходить Фіджі. Лакеба з'являється круглим островом у кільці рифу. Пройдіть уздовж берега на 1500 футах і заходьте на смугу; вона довга, але ґрунтова."
+      }
+    },
+    {
+      "from": "NFNK",
+      "to": "XNF0003",
+      "via": [{ "airport": "NFCI", "action": "touch-and-go", "lat": -17.7436, "lon": -179.3419 }],
+      "briefing": {
+        "en": "**Location 9 — The coconut island.** Clara's script has a short scene in which the crew, flying low, see an island and argue about whether it is on their map. She wants a flat, quiet place covered in palms, and Tomasi finds it at Cicia, a low island in northern Lau known for its coconut plantations. They touch down on its strip, roll past the palms and take off again without stopping the engine.\n\nThen north to Vanua Balavu, whose name Tomasi has been saying for days as if it were a promise.\n\n*Navigation:* fly north-west from Lakeba across about 40 NM of water to Cicia at 2,500 ft and fly a touch-and-go on the soft strip. Continue north-north-east to Vanua Balavu. The airstrip is short and unpaved, on the island's western side, with trees close to both ends; keep the approach stable and touch down early.",
+        "uk": "**Локація 9 — Кокосовий острів.** У Клариному сценарії є коротка сцена: екіпаж на низькій висоті бачить острів і сперечається, чи є він на їхній карті. Їй потрібне пласке тихе місце під пальмами, і Томасі знаходить його на Сісії — низькому острові на півночі Лау, відомому кокосовими плантаціями. Вони торкаються смуги, прокочуються повз пальми й знову злітають, не зупиняючи двигуна.\n\nДалі на північ, до Вануа-Балаву, назву якого Томасі вже кілька днів вимовляє, ніби обіцянку.\n\n*Навігація:* з Лакеби на північний захід, близько 40 миль над водою, до Сісії на 2500 футах; виконайте торкання на ґрунтовій смузі. Далі на північ-північний схід до Вануа-Балаву. Смуга коротка, ґрунтова, на західному боці острова, з деревами біля обох торців; тримайте захід стабільним і сідайте на початку смуги."
+      }
+    },
+    {
+      "from": "XNF0003",
+      "to": "NFNM",
+      "via": [
+        {
+          "name": { "en": "Bay of Islands, Vanua Balavu", "uk": "Затока островів, Вануа-Балаву" },
+          "lat": -17.2167,
+          "lon": -178.9333,
+          "q": "Q2291065"
+        },
+        { "airport": "NFKB", "action": "low-pass", "lat": -17.2544, "lon": -179.4886 }
+      ],
+      "briefing": {
+        "en": "**Location 10 — The Bay of Islands.** Tomasi was right. On the north-west of Vanua Balavu the sea has carved the limestone into dozens of small islets, each one green on top and undercut at the waterline like a mushroom, standing in calm turquoise water. Clara decides on the spot that the final scene of the film, the crew's dream of a safe landing, will be shot here.\n\nThey fly a low pass over the private strip on Kaibu, then head west to Taveuni, the Garden Island, where the 180th meridian crosses the land.\n\n*Navigation:* after take-off circle the Bay of Islands at 1,500 ft, then fly west and make a low pass along Kaibu's paved strip at 500 ft without landing. Continue west across about 40 NM of water to Taveuni. Matei airfield lies at the island's northern tip; Taveuni's spine rises steeply inland, so expect turbulence on the lee side in a strong trade wind.",
+        "uk": "**Локація 10 — Затока островів.** Томасі мав рацію. На північному заході Вануа-Балаву море вирізьбило у вапняку десятки острівців — зелених зверху й підмитих біля води, мов гриби, — що стоять у спокійній бірюзовій воді. Клара тут-таки вирішує: фінальну сцену фільму, сон екіпажу про щасливу посадку, знімуть саме тут.\n\nВони проходять на низькій висоті над приватною смугою на Кайбу й беруть курс на захід, до Тавеуні — Острова-саду, де суходіл перетинає 180-й меридіан.\n\n*Навігація:* після злету облетіть Затоку островів на 1500 футах, далі на захід і пройдіть над бетонною смугою Кайбу на 500 футах без посадки. Далі близько 40 миль над водою на захід до Тавеуні. Аеродром Матеї — на північному краю острова; хребет Тавеуні круто здіймається вглиб, тож за сильного пасату чекайте турбулентності з підвітряного боку."
+      }
+    },
+    {
+      "from": "NFNM",
+      "to": "NFNL",
+      "via": [{ "airport": "NFFR", "action": "low-pass", "lat": -16.5337, "lon": 179.9757 }],
+      "briefing": {
+        "en": "**Location 11 — Yesterday and today.** On Taveuni the 180th meridian runs across the island, and there is a sign where one foot can stand in today and the other in yesterday. Clara takes the obvious photograph and is not ashamed of it: her film is about a crew that crossed the meridian on the same voyage.\n\nOn the way to Vanua Levu Tomasi flies over Rabi. In 1945 the people of Banaba, an island in today's Kiribati ruined by phosphate mining, were resettled here, far from their home, and their descendants still keep their own language and dances. Clara listens and writes it down for another film.\n\n*Navigation:* from Matei fly north across the Somosomo Strait to Rabi and make a low pass along its soft strip at 500 ft. Then turn west along the north coast of Vanua Levu at 2,000 ft to Labasa, the sugar town. The airport lies on the flat land south of the town; watch for the cane fields' smoke in the harvest season.",
+        "uk": "**Локація 11 — Учора й сьогодні.** На Тавеуні 180-й меридіан перетинає острів, і там стоїть знак, біля якого можна однією ногою стати в сьогодні, а другою — у вчора. Клара робить очевидне фото й не соромиться цього: її фільм — про екіпаж, що перетнув меридіан у тому самому перельоті.\n\nДорогою до Вануа-Леву Томасі пролітає над Рабі. 1945 року сюди переселили людей з Банаби — острова в нинішньому Кірибаті, спустошеного видобутком фосфатів, — далеко від рідного дому, і їхні нащадки досі бережуть свою мову й танці. Клара слухає й записує — для іншого фільму.\n\n*Навігація:* з Матеї на північ через протоку Сомосомо до Рабі, пройдіть над ґрунтовою смугою на 500 футах. Далі на захід уздовж північного берега Вануа-Леву на 2000 футах до Лабаси — міста цукрової тростини. Аеропорт — на рівнині на південь від міста; у сезон збору врожаю зважайте на дим над полями тростини."
+      }
+    },
+    {
+      "from": "NFNL",
+      "to": "NFNA",
+      "via": [
+        { "airport": "NFNS", "action": "low-pass", "lat": -16.7997, "lon": 179.3389 },
+        { "airport": "NFNO", "action": "low-pass", "lat": -17.3458, "lon": 179.4219 }
+      ],
+      "briefing": {
+        "en": "**Location 12 — The wrap.** The list on the instrument panel is full of ticks, and Clara has one last request: the arrival of the *Southern Cross*, seen from the aircraft, over the sea towards Suva. Tomasi flies it the way he imagines Kingsford Smith did, from the open ocean towards the high green coast of Viti Levu.\n\nFirst over the hills of Vanua Levu to Savusavu, a sheltered bay of yachts where hot springs steam along the shore, then across the Koro Sea past Koro island, and finally home to Nausori. On the apron Clara hands Tomasi a pen and the script: his name is already written in the credits.\n\n*Navigation:* from Labasa cross the island's hills southbound at 3,500 ft and make a low pass at Savusavu, whose strip lies close to the town and the shore. Then fly south across the Koro Sea, low pass along Koro's soft strip, and continue south-west over about 65 NM of open water to the Rewa delta. Contact Nausori early; the airport lies on the flat delta north-east of Suva.",
+        "uk": "**Локація 12 — Кінець зйомок.** Список на приладовій дошці весь у позначках, і в Клари лишилося останнє прохання: прибуття «Південного Хреста» очима екіпажу — над морем у бік Суви. Томасі летить так, як, на його думку, летів Кінгсфорд-Сміт: від відкритого океану до високого зеленого берега Віті-Леву.\n\nСпершу через пагорби Вануа-Леву до Савусаву — тихої затоки з яхтами, де вздовж берега парують гарячі джерела, далі через море Коро повз острів Коро — і нарешті додому, до Наусорі. На пероні Клара простягає Томасі ручку й сценарій: його ім'я вже вписане в титри.\n\n*Навігація:* з Лабаси перетніть пагорби острова курсом на південь на 3500 футах і пройдіть низько над Савусаву — смуга лежить біля міста й берега. Далі на південь через море Коро, низький прохід над ґрунтовою смугою Коро, і на південний захід близько 65 миль відкритої води до дельти Реви. Зв'яжіться з Наусорі заздалегідь; аеропорт — на пласкій дельті на північний схід від Суви."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Southern_Cross_(aircraft)",
+    "https://fiji.embassy.gov.au/suva/MR2003smith.html",
+    "https://en.wikipedia.org/wiki/Monuriki"
+  ]
+}

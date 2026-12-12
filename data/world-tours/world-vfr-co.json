@@ -1,0 +1,215 @@
+{
+  "id": "world-vfr-co",
+  "countries": ["CO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Colombia: The Painted Flora — In the Footsteps of Mutis and Humboldt",
+    "uk": "Колумбія: Мальована флора — слідами Мутіса й Гумбольдта"
+  },
+  "summary": {
+    "en": "A Bogotá pilot who paints plants for a living takes a commission no one else wants: fourteen new botanical plates, one for every stage of the great scientific journeys of colonial New Granada. From the walls of Cartagena up the Magdalena to Mariquita and the high plateau, then over the Quindío pass to the volcanoes of the south.",
+    "uk": "Пілотеса з Боготи, яка заробляє на життя тим, що малює рослини, береться за замовлення, від якого всі відмовилися: чотирнадцять нових ботанічних таблиць, по одній на кожен етап великих наукових подорожей колоніальної Нової Гранади. Від мурів Картахени вгору Магдаленою до Марикіти й високого плато, а далі через перевал Кіндіо до вулканів півдня."
+  },
+  "story": {
+    "en": "Inés Caicedo learned to fly before she learned to paint, but it is the painting that pays for the fuel. For years she has drawn orchids and passionflowers for books and museums in Bogotá. Then a botanical garden asks her for something strange: a new album, made in the field, that follows the two great scientific journeys of the colony — not with copies of old plates, but with living plants seen with her own eyes.\n\nThe first journey belongs to José Celestino Mutis, a doctor from Cádiz who landed at Cartagena in 1760 and never went home. In 1783 he began the Royal Botanical Expedition of New Granada, first at Mariquita in the hot Magdalena valley, and from 1791 in Santa Fe de Bogotá. His workshop of painters produced thousands of plates of astonishing precision; they are kept today in the Royal Botanical Garden in Madrid.\n\nThe second journey belongs to Alexander von Humboldt and Aimé Bonpland. In 1801 they came up the Magdalena by boat, spent weeks with the old Mutis in Bogotá, and then crossed the Andes on foot through the Quindío pass, south to Popayán and Pasto on their way to Quito.\n\nInés will need a river, a plateau and a lot of mountains. Her high-wing four-seater carries a folding easel, a box of watercolours and a plant press strapped behind the seats. Each leg is one plate: a mangrove, a ceiba, a cinchona, a wax palm. Fly the legs in order from the Caribbean to the border of Ecuador, and help her bring the album home — two centuries after the first one was painted.",
+    "uk": "Інес Кайседо навчилася літати раніше, ніж малювати, але пальне оплачує саме малювання. Роками вона малює орхідеї й пасифлори для книжок і музеїв Боготи. Аж ось ботанічний сад просить у неї дивного: новий альбом, зроблений у полі, слідами двох великих наукових подорожей колонії — не копії старих таблиць, а живі рослини, побачені на власні очі.\n\nПерша подорож належить Хосе Селестіно Мутісу, лікареві з Кадіса, який зійшов на берег у Картахені 1760 року й так і не повернувся додому. 1783 року він почав Королівську ботанічну експедицію Нової Гранади — спершу в Марикіті, у спекотній долині Магдалени, а з 1791-го в Санта-Фе-де-Боготі. Його майстерня художників створила тисячі таблиць дивовижної точності; нині вони зберігаються в Королівському ботанічному саду в Мадриді.\n\nДруга подорож належить Александрові фон Гумбольдту та Еме Бонплану. 1801 року вони піднялися Магдаленою човном, провели кілька тижнів у старого Мутіса в Боготі, а тоді пішки перетнули Анди через перевал Кіндіо й рушили на південь — до Попаяна й Пасто, а звідти до Кіто.\n\nІнес знадобляться річка, плато і дуже багато гір. У її чотиримісному високоплані за сидіннями прив'язані складаний мольберт, коробка акварелі та гербарний прес. Кожен етап — одна таблиця: мангр, сейба, хинне дерево, воскова пальма. Пролетіть етапи по черзі від Карибського моря до кордону з Еквадором і допоможіть їй привезти альбом додому — через два століття після того, як намалювали перший."
+  },
+  "legs": [
+    {
+      "from": "SKCG",
+      "to": "SKMG",
+      "via": [{ "airport": "SKCZ", "action": "low-pass", "lat": 9.3326, "lon": -75.2852 }],
+      "briefing": {
+        "en": "**Plate 1 — The doctor from Cádiz.** In 1760 a young Spanish physician, José Celestino Mutis, stepped ashore here as doctor to the new viceroy. He meant to stay a few years and stayed forty-eight, until his death in Bogotá in 1808. Inés starts where he started, under the stone walls of the old port, with a sketchbook on the right seat. Her first plate is the red mangrove, the tree that holds this coast together with its tangle of stilt roots.\n\nThen she turns her back to the sea: south over the cattle savannas of Sucre towards the great wetlands where the Magdalena, the Cauca and the San Jorge meet.\n\n*Navigation:* depart Cartagena to the south-east, staying clear of the city and the bay. Follow the main road south over flat farmland to Corozal and fly a low pass over Las Brujas airfield. Then head east across the marshes and lagoons to Magangué on the bank of the Magdalena. Cruise 2,500 ft. Magangué is hot and flat, with birds over the river; the runway lies beside the town.",
+        "uk": "**Таблиця 1 — Лікар із Кадіса.** 1760 року молодий іспанський лікар Хосе Селестіно Мутіс зійшов тут на берег як особистий медик нового віцекороля. Він збирався пробути кілька років, а пробув сорок вісім — аж до смерті в Боготі 1808 року. Інес починає там, де почав він, під кам'яними мурами старого порту, з альбомом на правому сидінні. Перша таблиця — червоний мангр, дерево, що тримає докупи це узбережжя сплетінням коренів-ходуль.\n\nПотім вона повертається до моря спиною: на південь, над пасовиськами Сукре, до великих боліт, де сходяться Магдалена, Каука й Сан-Хорхе.\n\n*Навігація:* вилітайте з Картахени на південний схід, оминаючи місто й затоку. Ідіть уздовж головної дороги на південь над рівнинними полями до Коросаля й пройдіть на малій висоті над аеродромом Лас-Брухас. Далі на схід над болотами й лагунами до Маганге на березі Магдалени. Крейсерська висота 2500 футів. У Маганге спекотно й рівно, над річкою птахи; смуга — просто біля міста."
+      }
+    },
+    {
+      "from": "SKMG",
+      "to": "SKBC",
+      "via": [{ "airport": "SKMP", "action": "low-pass", "lat": 9.2584, "lon": -74.4383 }],
+      "briefing": {
+        "en": "**Plate 2 — The town the river left behind.** Mompox was one of the richest river ports of the colony, a stop for every boat going up the Magdalena. When the main stream moved away from its branch, the town fell asleep and kept its colonial streets almost untouched; UNESCO listed its historic centre in 1995. Inés paints a ceiba on the riverbank, a tree so big that a whole market fits in its shade.\n\nThe river had one more surprise. In 1919 SCADTA was founded in Barranquilla, one of the first airlines of the Americas, and its Junkers floatplanes were soon flying up the Magdalena, turning weeks of travel into hours.\n\n*Navigation:* from Magangué follow the Brazo de Mompox east. Mompox's white churches stand along the water; its airfield, San Bernardo, is just beside the town — fly a low pass over it. Continue east-south-east along the river, past wide marshes, to El Banco where the Cesar flows in. Cruise 2,000 ft over open country, 1,500 ft AGL or more over the towns. El Banco: flat terrain, runway close to the river.",
+        "uk": "**Таблиця 2 — Місто, яке покинула річка.** Момпос був одним із найбагатших річкових портів колонії, зупинкою для кожного човна, що йшов угору Магдаленою. Коли головне русло відійшло від його рукава, місто заснуло й зберегло колоніальні вулиці майже недоторканими; 1995 року ЮНЕСКО внесло його історичний центр до списку Світової спадщини. Інес малює сейбу на березі — дерево таке велике, що в його тіні вміщається цілий базар.\n\nРічка мала ще одну несподіванку. 1919 року в Барранкільї заснували SCADTA, одну з перших авіакомпаній Америки, і невдовзі її поплавкові «Юнкерси» вже літали вгору Магдаленою, перетворюючи тижні дороги на години.\n\n*Навігація:* з Маганге йдіть уздовж рукава Момпос на схід. Білі церкви Момпоса стоять над водою; його аеродром Сан-Бернардо — просто біля міста, пройдіть над ним на малій висоті. Далі на схід-південний схід уздовж річки, повз широкі болота, до Ель-Банко, де впадає Сесар. Крейсерська висота 2000 футів над відкритою місцевістю, над містечками — не нижче 1500 футів над землею. Ель-Банко: рівнина, смуга недалеко від річки."
+      }
+    },
+    {
+      "from": "SKBC",
+      "to": "SKEJ",
+      "via": [{ "airport": "XSK0005", "action": "low-pass", "lat": 8.2472, "lon": -73.5822 }],
+      "briefing": {
+        "en": "**Plate 3 — Upstream.** In 1801 Humboldt and Bonpland came this way in a long river boat poled by boatmen against the current, under rain, sun and mosquitoes, collecting plants at every stop. What took them weeks takes Inés an hour and a half, and she feels almost guilty about it. She lands in her mind at every sandbank and paints a heliconia, the red and yellow lobster-claw flower that grows wherever the forest meets the river.\n\nTo the east the land begins to rise: the first foothills of the Eastern Cordillera, the mountains she will have to climb in a few days.\n\n*Navigation:* follow the Magdalena south from El Banco. Where the river swings west, keep south over flat country to Aguachica and fly a low pass over the Hacaritama airfield, with the hills of the Eastern Cordillera on your left. Rejoin the river and follow it south to Barrancabermeja; the refinery and its flares are unmistakable. Cruise 2,500 ft. Yariguíes airport lies south-east of the city; expect heat, haze and afternoon storms.",
+        "uk": "**Таблиця 3 — Проти течії.** 1801 року Гумбольдт і Бонплан ішли тут довгим річковим човном, який весляри штовхали жердинами проти течії — під дощем, сонцем і москітами, збираючи рослини на кожній зупинці. Те, на що в них пішли тижні, Інес пролітає за півтори години, і їй майже соромно. Подумки вона сідає на кожній піщаній косі й малює геліконію — червоно-жовту квітку «клешня омара», що росте всюди, де ліс зустрічається з річкою.\n\nНа сході земля починає підніматися: перші передгір'я Східної Кордильєри, гір, на які їй доведеться видертися за кілька днів.\n\n*Навігація:* від Ель-Банко йдіть уздовж Магдалени на південь. Там, де річка повертає на захід, тримайте на південь над рівниною до Агуачіки й пройдіть на малій висоті над аеродромом Акаритама; пагорби Східної Кордильєри — ліворуч. Поверніться до річки й ідіть уздовж неї на південь до Барранкабермехи — нафтопереробний завод із факелами не сплутаєш ні з чим. Крейсерська висота 2500 футів. Аеропорт Ярігуїес — на південному сході від міста; спека, серпанок і післяобідні грози."
+      }
+    },
+    {
+      "from": "SKEJ",
+      "to": "SKVL",
+      "via": [{ "airport": "SKPR", "action": "low-pass", "lat": 6.4599, "lon": -74.4106 }],
+      "briefing": {
+        "en": "**Plate 4 — The middle river.** The Magdalena Medio is wide, brown and patient. Inés flies low enough to see herons standing in the shallows and cattle swimming across the side channels. On this stretch Mutis's collectors sent their bundles of dried plants downriver to Cartagena and on to Spain; many arrived ruined by damp, which is one reason he trusted painters more than presses.\n\nHer fourth plate is a passionflower she finds climbing a fence at the airfield: purple, white and impossibly complicated, the kind of flower that made the expedition's artists spend days on a single sheet.\n\n*Navigation:* leave Barrancabermeja to the south-west and pick up the Magdalena again. Follow it south to Puerto Berrío and fly a low pass over Morela airfield beside the river. Continue south along the river to Puerto Boyacá. Cruise 2,000 ft, at least 1,500 ft AGL over the towns. The hills on both sides stay low here, but watch for thunderstorms building over the cordilleras in the afternoon. Velásquez airfield is on flat ground near the river.",
+        "uk": "**Таблиця 4 — Середня течія.** Магдалена Медіо широка, бура й терпляча. Інес летить досить низько, щоб бачити чаплі на мілинах і худобу, що перепливає бічні протоки. Саме цим відтинком збирачі Мутіса відправляли вниз річкою, до Картахени й далі до Іспанії, в'язки засушених рослин; чимало з них доходило зіпсованими від вологи — одна з причин, чому він більше довіряв художникам, ніж гербарним пресам.\n\nЧетверта таблиця — пасифлора, яку Інес знаходить на паркані аеродрому: фіолетова, біла й неймовірно складна — з тих квітів, на один аркуш із якими художники експедиції витрачали по кілька днів.\n\n*Навігація:* з Барранкабермехи беріть на південний захід і знову виходьте на Магдалену. Ідіть уздовж неї на південь до Пуерто-Беррйо й пройдіть на малій висоті над аеродромом Морела біля річки. Далі вздовж річки на південь до Пуерто-Бояки. Крейсерська висота 2000 футів, над містечками — не нижче 1500 футів над землею. Пагорби з обох боків тут невисокі, але пополудні над кордильєрами наростають грози. Аеродром Веласкес — на рівному місці біля річки."
+      }
+    },
+    {
+      "from": "SKVL",
+      "to": "SKQU",
+      "via": [{ "name": { "en": "Honda", "uk": "Онда" }, "lat": 5.2069, "lon": -74.7378 }],
+      "briefing": {
+        "en": "**Plate 5 — The bark that cured fever.** At Honda the Magdalena breaks over rapids, and for centuries this was the end of the river road: travellers left their boats and went on by mule up to Bogotá. A few miles west lies Mariquita, where Mutis set up the Royal Botanical Expedition in 1783. Here, in the warm valley, he studied the cinchona, the tree whose bark gives quinine against malaria.\n\nThe airfield at Mariquita carries his name. Inés lands, finds a young cinchona in a garden near the town square and paints it leaf by leaf — glossy leaves, pink flower clusters, the bark that was once worth its weight in silver.\n\n*Navigation:* continue south along the Magdalena. Honda appears where the valley narrows, with several bridges and white water below them; pass the town at 1,500 ft AGL or more. Turn west across the river to Mariquita, only a few miles away. Cruise 2,000 ft. José Celestino Mutis airfield lies in the valley at about 1,500 ft elevation; the Central Cordillera rises steeply to the west.",
+        "uk": "**Таблиця 5 — Кора, що лікувала від гарячки.** Біля Онди Магдалена розбивається на пороги, і впродовж століть тут закінчувався річковий шлях: мандрівники залишали човни й далі їхали на мулах угору до Боготи. За кілька миль на захід лежить Марикіта, де 1783 року Мутіс розгорнув Королівську ботанічну експедицію. Тут, у теплій долині, він вивчав хинне дерево, з кори якого отримують хінін проти малярії.\n\nАеродром Марикіти носить його ім'я. Інес сідає, знаходить молоде хинне дерево в садку біля головної площі й малює його листок за листком: блискуче листя, рожеві суцвіття, кору, яку колись цінували на вагу срібла.\n\n*Навігація:* продовжуйте на південь уздовж Магдалени. Онда з'являється там, де долина звужується: кілька мостів і білі буруни під ними; місто проходьте не нижче 1500 футів над землею. Поверніть на захід через річку до Марикіти — до неї лише кілька миль. Крейсерська висота 2000 футів. Аеродром Хосе Селестіно Мутіса лежить у долині на висоті близько 1500 футів; на заході круто здіймається Центральна Кордильєра."
+      }
+    },
+    {
+      "from": "SKQU",
+      "to": "SKGY",
+      "via": [{ "name": { "en": "Guaduas", "uk": "Гуадуас" }, "lat": 5.0669, "lon": -74.5983 }],
+      "briefing": {
+        "en": "**Plate 6 — The royal road.** In 1791 the expedition moved up to Santa Fe de Bogotá, and its painters, presses and crates of paper went the way every traveller went: by mule along the old royal road from Honda through Guaduas and over the mountains to the plateau. The climb took days. For Inés it is the hardest half-hour so far — from the hot valley to a city at 8,600 ft.\n\nOn the way she sketches a guadua, the giant bamboo that gave Guaduas its name and still builds houses, bridges and fences all over the Andes.\n\n*Navigation:* depart Mariquita to the east, cross the Magdalena and climb steadily. Guaduas lies in a green valley on the western slope of the Eastern Cordillera. From there keep climbing over the ridges to at least 10,500 ft, then descend onto the Sabana de Bogotá. Avoid El Dorado's controlled airspace or ask for a clearance. Guaymaral is north of the city at about 8,400 ft elevation: long take-off and landing rolls, lean the mixture, and expect clouds on the ridges by midday.",
+        "uk": "**Таблиця 6 — Королівська дорога.** 1791 року експедиція перебралася нагору, до Санта-Фе-де-Боготи, і її художники, преси й скрині з папером рушили тим самим шляхом, що й усі мандрівники: на мулах старою королівською дорогою з Онди через Гуадуас і гори на плато. Підйом тривав кілька днів. Для Інес це найважчі пів години подорожі: зі спекотної долини до міста на висоті 2600 метрів.\n\nДорогою вона замальовує гуадуа — велетенський бамбук, що дав назву Гуадуасу й досі йде на будинки, мости та огорожі по всіх Андах.\n\n*Навігація:* вилітайте з Марикіти на схід, перетніть Магдалену й рівно набирайте висоту. Гуадуас лежить у зеленій долині на західному схилі Східної Кордильєри. Звідти й далі набирайте над хребтами щонайменше 10 500 футів, а тоді знижуйтеся на Сабану-де-Боготу. Оминайте контрольовану зону Ельдорадо або просіть дозвіл. Гуаймараль — на півночі від міста, на висоті близько 8400 футів: довгі розбіг і пробіг, збідніть суміш, і зважайте, що до полудня хребти затягує хмарами."
+      }
+    },
+    {
+      "from": "SKGY",
+      "to": "SKPA",
+      "via": [
+        {
+          "name": { "en": "Lake Guatavita", "uk": "Озеро Гуатавіта" },
+          "lat": 4.9772,
+          "lon": -73.7756,
+          "q": "Q1552915"
+        },
+        {
+          "name": { "en": "Lake Iguaque", "uk": "Озеро Ігуаке" },
+          "lat": 5.6428,
+          "lon": -73.5647,
+          "q": "Q3049825"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 7 — Lakes of gold and of origins.** In Bogotá Mutis's house became the meeting point of a whole generation of scientists, and in 1801 Humboldt and Bonpland arrived after their long river journey to spend weeks with the old botanist and his painters. Inés gives herself one day off from their story and flies north into the older one of the Muisca people.\n\nLake Guatavita, a round lake in a green bowl, is where a Muisca ruler covered in gold dust was said to plunge into the water with offerings — the ceremony behind the legend of El Dorado. Further north, Lake Iguaque in the páramo is where, in Muisca tradition, the mother goddess Bachué rose from the water to people the earth. Inés paints the frailejón, the woolly-leaved plant of the páramo.\n\n*Navigation:* from Guaymaral head north-east across the Sabana to the Tominé reservoir; Lake Guatavita is the small circular lake in the hills just east of it. Then fly north past Villa de Leyva's valley to the Iguaque páramo, keeping at least 1,500 ft above the ridges (about 12,500 ft). Descend north-east to Paipa, at about 8,200 ft elevation beside Lake Sochagota.",
+        "uk": "**Таблиця 7 — Озера золота й початку.** У Боготі дім Мутіса став місцем зустрічі цілого покоління науковців, і 1801 року після довгої річкової дороги сюди прибули Гумбольдт і Бонплан, щоб провести кілька тижнів зі старим ботаніком і його художниками. Інес дає собі день перепочинку від їхньої історії й летить на північ — у давнішу, історію народу муїсків.\n\nОзеро Гуатавіта, кругле озеро в зеленій чаші, — місце, де, за переказами, вкритий золотим пилом володар муїсків поринав у воду з дарами: саме з цього обряду виросла легенда про Ельдорадо. Далі на півночі, у парамо, лежить озеро Ігуаке, з якого, за віруваннями муїсків, вийшла богиня-мати Бачуе, щоб заселити землю людьми. Інес малює фрайлехон — рослину парамо з пухнастим листям.\n\n*Навігація:* з Гуаймараля беріть на північний схід через Сабану до водосховища Томіне; Гуатавіта — маленьке кругле озеро в пагорбах одразу на схід від нього. Далі на північ, повз долину Вілья-де-Лейви, до парамо Ігуаке, тримаючись щонайменше на 1500 футів вище хребтів (близько 12 500 футів). Знижуйтеся на північний схід до Пайпи — висота близько 8200 футів, біля озера Сочагота."
+      }
+    },
+    {
+      "from": "SKPA",
+      "to": "XSK000M",
+      "via": [
+        {
+          "name": { "en": "Laguna de Fúquene", "uk": "Лагуна Фукене" },
+          "lat": 5.4667,
+          "lon": -73.75,
+          "q": "Q821238"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 8 — Where the plates went.** Mutis died in Bogotá in 1808, and his nephew Sinforoso carried on the work. During the wars that followed, the whole collection — thousands of painted plates, manuscripts and dried plants — was packed into crates and shipped to Spain. It is still in the Royal Botanical Garden in Madrid, and much of it was only published in the twentieth century.\n\nInés thinks about that as she flies over the reed beds of Fúquene: some of the best paintings ever made of Colombian plants have spent two centuries an ocean away. Her eighth plate is a reed and a water lily, painted with her boots in the mud.\n\n*Navigation:* from Paipa fly south-west over the farmland of Boyacá to Laguna de Fúquene, a long, shallow lake half covered with reeds. Then follow the Ubaté valley south towards the northern edge of the Sabana. Cruise 10,500 ft, at least 1,500 ft above the hills. Las Acacias is a high-plateau field at well over 8,000 ft: check density altitude before landing and plan the take-off for the cool morning.",
+        "uk": "**Таблиця 8 — Куди поділися таблиці.** Мутіс помер у Боготі 1808 року, і справу продовжив його небіж Сінфоросо. Під час війн, що настали згодом, усю колекцію — тисячі мальованих таблиць, рукописи й гербарій — запакували в скрині й відправили до Іспанії. Вона й досі в Королівському ботанічному саду в Мадриді, і значну її частину опублікували лише у XX столітті.\n\nІнес думає про це, пролітаючи над очеретами Фукене: одні з найкращих зображень колумбійських рослин, будь-коли створених, два століття провели за океаном. Восьма таблиця — очерет і латаття, намальовані, стоячи в багні в чоботях.\n\n*Навігація:* з Пайпи беріть на південний захід над полями Бояки до лагуни Фукене — довгого мілкого озера, наполовину зарослого очеретом. Далі долиною Убате на південь, до північного краю Сабани. Крейсерська висота 10 500 футів, щонайменше на 1500 футів вище пагорбів. Лас-Акасіас — аеродром на високому плато, значно вище 8000 футів: перед посадкою перевірте висоту за щільністю, а виліт плануйте на прохолодний ранок."
+      }
+    },
+    {
+      "from": "XSK000M",
+      "to": "SKIB",
+      "via": [
+        {
+          "name": { "en": "Tequendama Falls", "uk": "Водоспад Текендама" },
+          "lat": 4.5749,
+          "lon": -74.2934,
+          "q": "Q490295"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 9 — The edge of the plateau.** When Humboldt left Bogotá in 1801, he did not miss Tequendama: here the Bogotá river leaves the plateau and drops more than a hundred metres into a forested gorge. He measured and drew the falls, as every scientist who came to the city seemed to do. From here the story changes hands: Inés follows Humboldt now, west and south.\n\nAt the rim of the falls the cold plateau forest gives way to warm cloud forest in a few hundred metres of height. Her ninth plate is an orchid from that wet, mossy edge.\n\n*Navigation:* fly south-west across the Sabana, keeping well west of Bogotá and outside El Dorado's controlled airspace (or with a clearance). The falls are where the river leaves the plateau's south-western rim, beside a large old hotel building. Then descend over the mountains into the Magdalena valley, cross the river near Girardot and continue west to Ibagué at the foot of the Central Cordillera. Cruise 10,500 ft over the plateau, 6,500 ft over the valley. Perales airport lies east of Ibagué at about 3,000 ft.",
+        "uk": "**Таблиця 9 — Край плато.** Залишаючи Боготу 1801 року, Гумбольдт не оминув Текендаму: тут річка Богота покидає плато й обривається більш ніж на сотню метрів у вкриту лісом ущелину. Він виміряв і замалював водоспад — як, здається, робив кожен науковець, що потрапляв до міста. Звідси історія переходить в інші руки: тепер Інес іде за Гумбольдтом, на захід і на південь.\n\nНа краю водоспаду холодний ліс плато за кількасот метрів висоти змінюється теплим хмарним лісом. Дев'ята таблиця — орхідея з цього вологого, порослого мохом краю.\n\n*Навігація:* летіть на південний захід через Сабану, тримаючись далеко на захід від Боготи й поза контрольованою зоною Ельдорадо (або з дозволом). Водоспад — там, де річка залишає південно-західний край плато, біля великої старої будівлі готелю. Далі знижуйтеся над горами в долину Магдалени, перетніть річку біля Жирардота й продовжуйте на захід до Ібаге біля підніжжя Центральної Кордильєри. Крейсерська висота 10 500 футів над плато, 6500 футів над долиною. Аеропорт Пералес — на схід від Ібаге, на висоті близько 3000 футів."
+      }
+    },
+    {
+      "from": "SKIB",
+      "to": "SKPE",
+      "via": [
+        {
+          "name": {
+            "en": "Quindío Pass (Alto de La Línea)",
+            "uk": "Перевал Кіндіо (Альто-де-ла-Лінеа)"
+          },
+          "lat": 4.49,
+          "lon": -75.53
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 10 — The wax palms.** The Quindío pass was the most feared stretch of the whole road: mud, rain and a narrow trail through the cloud forest over the Central Cordillera. Humboldt and Bonpland crossed it on foot in 1801 and came down with their boots in pieces. Among the things they described here were the tall wax palms, the highest-growing palms in the world, which stand above the pastures like grey columns.\n\nThe wax palm is now Colombia's national tree. Inés lands in Pereira and drives out to the valleys of Quindío to paint one: a trunk as straight as a ship's mast and a crown far up in the mist.\n\n*Navigation:* fly this leg only in clear morning weather. From Ibagué climb west along the road towards the pass at La Línea (about 10,700 ft); cross at 12,500 ft with the snow peak of Nevado del Tolima well to the north. Descend west over the coffee hills of Quindío towards Armenia, then north to Pereira. Matecaña airport lies on a ridge on the west side of the city at about 4,400 ft; clouds often build here after noon.",
+        "uk": "**Таблиця 10 — Воскові пальми.** Перевал Кіндіо був найстрашнішим відтинком усієї дороги: багно, дощ і вузька стежка крізь хмарний ліс через Центральну Кордильєру. Гумбольдт і Бонплан перейшли його пішки 1801 року й спустилися з подертими на клапті черевиками. Серед того, що вони тут описали, — високі воскові пальми, що ростуть вище за всі пальми світу й стоять над пасовиськами, мов сірі колони.\n\nВоскова пальма тепер — національне дерево Колумбії. Інес сідає в Перейрі й їде в долини Кіндіо, щоб намалювати одну з них: стовбур рівний, як щогла, і крона високо в тумані.\n\n*Навігація:* цей етап летіть лише ясного ранку. З Ібаге набирайте висоту на захід уздовж дороги до перевалу Ла-Лінеа (близько 10 700 футів); перетинайте його на 12 500 футах, залишивши засніжений Невадо-дель-Толіма далеко на півночі. Знижуйтеся на захід над кавовими пагорбами Кіндіо до Армениї, а далі на північ до Перейри. Аеропорт Матекання лежить на хребті на західному боці міста, на висоті близько 4400 футів; пополудні тут часто збираються хмари."
+      }
+    },
+    {
+      "from": "SKPE",
+      "to": "SKUL",
+      "via": [{ "airport": "SKGO", "action": "low-pass", "lat": 4.7584, "lon": -75.9561 }],
+      "briefing": {
+        "en": "**Plate 11 — The coffee hills.** Coffee came to these hills long after Humboldt, but today the region is known for nothing else: steep slopes striped with bushes, small farms painted in bright colours, and towns on the ridgelines. In 2011 UNESCO listed the Coffee Cultural Landscape of Colombia as a World Heritage site. Inés paints a coffee branch with white flowers and red cherries on the same twig.\n\nHumboldt came down from the pass to Cartago on the Cauca, and from there went south along the wide valley. So does Inés.\n\n*Navigation:* from Pereira fly west to the Cauca valley and make a low pass over Santa Ana airfield at Cartago. Then turn south and follow the broad, flat valley of the Cauca, green with sugar cane, with the Central Cordillera on your left and the Western Cordillera on your right. Cruise 4,500 ft. Tuluá's airfield lies on the valley floor at about 3,100 ft; its runway is on the short side, so plan a stabilised approach.",
+        "uk": "**Таблиця 11 — Кавові пагорби.** Кава прийшла на ці пагорби значно пізніше за Гумбольдта, але сьогодні край славиться саме нею: круті схили в смужках кущів, маленькі ферми, пофарбовані в яскраві кольори, містечка на гребенях. 2011 року ЮНЕСКО внесло Кавовий культурний ландшафт Колумбії до списку Світової спадщини. Інес малює гілку кави з білими квітами й червоними ягодами на одному пагінці.\n\nГумбольдт спустився з перевалу до Картаго на Кауці, а звідти рушив на південь широкою долиною. Так само робить і Інес.\n\n*Навігація:* з Перейри летіть на захід до долини Кауки й пройдіть на малій висоті над аеродромом Санта-Ана в Картаго. Далі поверніть на південь і йдіть широкою рівною долиною Кауки, зеленою від цукрової тростини: Центральна Кордильєра ліворуч, Західна — праворуч. Крейсерська висота 4500 футів. Аеродром Тулуа — на дні долини, на висоті близько 3100 футів; смуга короткувата, тож заходьте стабілізовано."
+      }
+    },
+    {
+      "from": "SKUL",
+      "to": "SKPP",
+      "via": [
+        {
+          "name": { "en": "Calima Lake", "uk": "Озеро Каліма" },
+          "lat": 3.8917,
+          "lon": -76.4917,
+          "q": "Q3133513"
+        },
+        {
+          "name": { "en": "Farallones de Cali", "uk": "Фаральйонес-де-Калі" },
+          "lat": 3.34,
+          "lon": -76.6958,
+          "q": "Q8538001"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 12 — The boy who boiled water.** Popayán, the white city, was home to Francisco José de Caldas, born there in 1768, who joined Mutis's expedition and became one of the first scientists of New Granada. Short of instruments, he worked out how to measure altitude from the temperature at which water boils — an idea he used to map the heights of the Andes. Popayán is also famous for its Holy Week processions, listed by UNESCO in 2009.\n\nInés paints a plate of Andean blueberries and a sketch of a pot boiling on a camping stove, in his honour.\n\n*Navigation:* from Tuluá fly south-west to Calima Lake, a long reservoir in the hills of the Western Cordillera. Turn south and pass the high peaks of the Farallones de Cali on your right, with the city of Cali in the valley on your left; call Cali approach and keep to the foothills. Continue south up the Cauca valley to Popayán. Cruise 11,500 ft near the Farallones, 8,500 ft further south. Popayán's airport is next to the city at about 5,700 ft.",
+        "uk": "**Таблиця 12 — Хлопець, що кип'ятив воду.** Попаян, «біле місто», — батьківщина Франсиско Хосе де Кальдаса, який народився тут 1768 року, приєднався до експедиції Мутіса й став одним із перших науковців Нової Гранади. Не маючи досить приладів, він придумав, як визначати висоту за температурою, за якої закипає вода, і скористався цим, щоб нанести на мапу висоти Анд. Попаян славиться також процесіями Страсного тижня, які ЮНЕСКО внесло до свого списку 2009 року.\n\nНа його честь Інес малює таблицю з андською лохиною і ескіз казанка, що кипить на туристичному пальнику.\n\n*Навігація:* з Тулуа летіть на південний захід до озера Каліма — довгого водосховища в горах Західної Кордильєри. Поверніть на південь і пройдіть повз високі вершини Фаральйонес-де-Калі, залишаючи їх праворуч, а місто Калі в долині — ліворуч; викличте підхід Калі й тримайтеся передгір'їв. Далі на південь угору долиною Кауки до Попаяна. Крейсерська висота 11 500 футів біля Фаральйонес, 8500 футів далі на південь. Аеропорт Попаяна — поруч із містом, на висоті близько 5700 футів."
+      }
+    },
+    {
+      "from": "SKPP",
+      "to": "SKPS",
+      "via": [
+        {
+          "name": { "en": "Doña Juana volcano", "uk": "Вулкан Донья-Хуана" },
+          "lat": 1.4708,
+          "lon": -76.9249,
+          "q": "Q26546"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 13 — The varnish of Pasto.** Humboldt reached Pasto at the end of 1801, on his way to Quito, and found a high, cold town among volcanoes. Pasto has a craft found nowhere else: artisans chew and stretch the resin of the mopa-mopa shrub, which grows in the Amazon foothills, into thin coloured films and lay them on wood to make the shining decoration called *barniz de Pasto*.\n\nInés's thirteenth plate is the mopa-mopa branch itself, with a small square of finished varnish glued in the corner by a workshop that let her watch.\n\n*Navigation:* from Popayán fly south-south-west down into the hot, dry Patía valley, then climb into the highlands of Nariño. Pass the Doña Juana volcano on your left, keeping clear of its summit. Continue south-west to Pasto. Cruise 11,500 ft once in the highlands. Antonio Nariño airport sits on a ridge at Chachagüí north of the city, at about 5,900 ft, with steep drops off the runway ends and gusty winds; fly a careful approach.",
+        "uk": "**Таблиця 13 — Лак Пасто.** Гумбольдт дістався Пасто наприкінці 1801 року, дорогою до Кіто, і побачив високе, холодне місто серед вулканів. У Пасто є ремесло, якого немає ніде більше: майстри розжовують і розтягують смолу куща мопа-мопа, що росте в передгір'ях Амазонії, на тонкі кольорові плівки й накладають їх на дерево — так постає блискучий декор, який називають *barniz de Pasto*, «лак Пасто».\n\nТринадцята таблиця Інес — сама гілка мопа-мопа, а в куточку наклеєний квадратик готового лаку від майстерні, де їй дозволили подивитися на роботу.\n\n*Навігація:* з Попаяна летіть на південь-південний захід униз, у спекотну суху долину Патія, а тоді набирайте висоту над нагір'ям Наріньйо. Вулкан Донья-Хуана залишайте ліворуч, тримаючись подалі від вершини. Далі на південний захід до Пасто. Крейсерська висота 11 500 футів над нагір'ям. Аеропорт Антоніо Наріньйо стоїть на хребті в Чачагуї на північ від міста, на висоті близько 5900 футів: за торцями смуги — круті урвища, вітер поривчастий; заходьте обережно."
+      }
+    },
+    {
+      "from": "SKPS",
+      "to": "SKIP",
+      "via": [
+        {
+          "name": { "en": "Galeras volcano", "uk": "Вулкан Ґалерас" },
+          "lat": 1.2167,
+          "lon": -77.3667,
+          "q": "Q235062"
+        },
+        {
+          "name": { "en": "Las Lajas Sanctuary", "uk": "Святилище Лас-Лахас" },
+          "lat": 0.8053,
+          "lon": -77.5856
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 14 — The church in the canyon.** The last plate. Humboldt went on from here to Quito, Chimborazo and the rest of his journey, but Inés stops at the border. Below Ipiales the Guáitara river has cut a deep canyon, and across it stands the sanctuary of Las Lajas, a neo-Gothic church built between 1916 and 1949 on a bridge between the two walls of the gorge.\n\nShe paints the final sheet on the canyon rim: the flowers that grow in the cracks of the rock beneath the church. Then she closes the album. Fourteen plates, two centuries after the first ones. The flight home can wait until tomorrow.\n\n*Navigation:* from Pasto climb south-west and pass the active Galeras volcano on your right, well clear of the summit and of any ash plume. Continue south over the high farmland of Nariño to the Guáitara canyon; Las Lajas stands in the gorge just east of Ipiales. Cruise 12,500 ft. San Luis airport at Ipiales is at about 9,500 ft elevation: check performance carefully. The border with Ecuador is only a few miles south — do not cross it.",
+        "uk": "**Таблиця 14 — Церква в каньйоні.** Остання таблиця. Гумбольдт пішов звідси далі — до Кіто, Чимборасо і решти своєї подорожі, а Інес зупиняється біля кордону. Нижче Іп'ялеса річка Гуайтара прорізала глибокий каньйон, і над ним стоїть святилище Лас-Лахас — неоготична церква, збудована між 1916 і 1949 роками на мосту між двома стінами ущелини.\n\nОстанній аркуш вона малює на краю каньйону: квіти, що ростуть у розколинах скелі під церквою. Потім закриває альбом. Чотирнадцять таблиць — через два століття після перших. Політ додому почекає до завтра.\n\n*Навігація:* з Пасто набирайте висоту на південний захід і пройдіть повз діючий вулкан Ґалерас, залишаючи його праворуч, далеко від вершини й будь-якого шлейфу попелу. Далі на південь над високими полями Наріньйо до каньйону Гуайтари; Лас-Лахас стоїть в ущелині одразу на схід від Іп'ялеса. Крейсерська висота 12 500 футів. Аеропорт Сан-Луїс в Іп'ялесі — на висоті близько 9500 футів: ретельно перевірте льотні характеристики. Кордон з Еквадором — лише за кілька миль на південь, не перетинайте його."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Royal_Botanical_Expedition_to_New_Granada"]
+}

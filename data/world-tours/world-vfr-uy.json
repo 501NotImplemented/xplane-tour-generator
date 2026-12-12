@@ -1,0 +1,206 @@
+{
+  "id": "world-vfr-uy",
+  "countries": ["UY"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Uruguay: The Flying Vet's Spring Round",
+    "uk": "Уругвай: Весняний обхід летючої ветеринарки"
+  },
+  "summary": {
+    "en": "Every spring a country veterinarian from Montevideo flies a loop around Uruguay to visit the estancias, dairies and horse farms she looks after. Twelve legs along the Río de la Plata and the Uruguay River, over the gaucho hills of the north and down the wild Atlantic coast, with a sick foal, a lost dog and a great deal of mate along the way.",
+    "uk": "Щовесни сільська ветеринарка з Монтевідео облітає Уругвай колом, щоб навідати естансії, молочні ферми й кінні заводи, за якими доглядає. Дванадцять етапів уздовж Ла-Плати й ріки Уругвай, над гаучівськими пагорбами півночі й диким атлантичним узбережжям — із хворим лошам, загубленим собакою і безліччю горняток мате дорогою."
+  },
+  "story": {
+    "en": "Dr. Lucía Ferreira has been a country vet for twenty years. Uruguay has more cows than people, by a wide margin, and many of them live on estancias hours away from the nearest paved road. So every September, when the grass turns green and the calves and foals arrive, Lucía takes her old high-wing four-seater out of its hangar at Melilla, loads it with vaccines, a medical bag and a thermos of hot water for mate, and flies a round of the whole country.\n\nThe route never changes much. West along the Río de la Plata to the old Portuguese town of Colonia, north up the Uruguay River past the meat-packing works of Fray Bentos and the hot springs of Salto, across the rolling gaucho country of Artigas, Rivera and Tacuarembó, south-east through the hills of Cerro Largo and Treinta y Tres to the lagoons on the Brazilian border, and finally down the Atlantic coast, past fortresses, lighthouses and sea lion colonies, home to Montevideo.\n\nAt every airfield someone is waiting: a dairy farmer with a lame cow, a horse breeder with a sick foal, a ranch foreman with a pickup truck and a pot of stew. Lucía knows every field, every windsock and every family, and she has heard every story at least twice. This year she has also been asked to bring home a dog that ran away in the north and was found three hundred kilometres from its owners.\n\nFly with her. Each leg is one call on her list. Mind the cattle on the grass strips, accept the mate when it is offered, and bring the dog home.",
+    "uk": "Лусія Феррейра вже двадцять років працює сільською ветеринаркою. Корів в Уругваї набагато більше, ніж людей, і чимало з них живе на естансіях за кілька годин їзди від найближчої асфальтованої дороги. Тож щовересня, коли трава зеленіє й з'являються телята та лошата, Лусія викочує свій старий високоплан-чотиримісник з ангара в Мелільї, вантажить вакцини, медичну сумку й термос гарячої води для мате і вирушає облітати всю країну.\n\nМаршрут майже не змінюється. На захід уздовж Ла-Плати до старого португальського містечка Колонія, на північ угору рікою Уругвай повз м'ясокомбінат Фрай-Бентоса й гарячі джерела Сальто, через хвилясті гаучівські краї Артігаса, Ривери й Такуарембо, на південний схід пагорбами Серро-Ларго й Трейнта-і-Трес до лагун на бразильському кордоні, а тоді вниз атлантичним узбережжям — повз фортеці, маяки й колонії морських левів — додому, до Монтевідео.\n\nНа кожному аеродромі хтось чекає: фермер із кульгавою коровою, конярка з хворим лошам, управитель естансії з пікапом і казанком тушкованого м'яса. Лусія знає кожне поле, кожен вітроказ і кожну родину, і кожну історію чула щонайменше двічі. Цього року її ще й попросили забрати додому собаку, який утік на півночі й знайшовся за триста кілометрів від господарів.\n\nЛетіть із нею. Кожен етап — один виклик зі списку. Стережіться худоби на ґрунтових смугах, не відмовляйтеся від мате, коли пропонують, і поверніть собаку додому."
+  },
+  "legs": [
+    {
+      "from": "SUAA",
+      "to": "SUCA",
+      "via": [
+        {
+          "name": {
+            "en": "Historic Quarter of Colonia del Sacramento",
+            "uk": "Історичний квартал Колонії-дель-Сакраменто"
+          },
+          "lat": -34.4714,
+          "lon": -57.8506
+        }
+      ],
+      "briefing": {
+        "en": "**Call 1 — The old town on the river.** Lucía's first call is a dairy farm near Colonia, where a herd is due for spring vaccinations. She flies west over the green farmland of San José, the country's dairy belt, with the brown Río de la Plata on her left. Colonia del Sacramento was founded by the Portuguese in 1680 on a point of land facing Buenos Aires across the river, and changed hands between Portugal and Spain many times. Its cobbled streets and lighthouse are a UNESCO World Heritage site. Lucía circles the old quarter, as she does every year, before landing at the aerodrome east of town.\n\n*Navigation:* depart Melilla to the west, stay clear of Carrasco's airspace, and follow the coast of the Río de la Plata west, keeping the water on your left. Circle the historic quarter on its peninsula at 1,500 ft or above, then turn back east to Laguna de los Patos aerodrome. Cruise 2,000 ft. Paved runway, easy approach.",
+        "uk": "**Виклик 1 — Старе місто над рікою.** Перший виклик Лусії — молочна ферма біля Колонії, де стадо чекає на весняні щеплення. Вона летить на захід над зеленими полями Сан-Хосе, молочним краєм країни, а ліворуч тягнеться бура Ла-Плата. Колонію-дель-Сакраменто заснували португальці 1680 року на мисі навпроти Буенос-Айреса, і місто не раз переходило від Португалії до Іспанії й назад. Його бруковані вулички й маяк внесені до Світової спадщини ЮНЕСКО. Як і щороку, Лусія робить коло над старим кварталом і лише тоді сідає на аеродромі на схід від міста.\n\n*Навігація:* зліт із Мелільї на захід, обходьте зону Карраско й ідіть уздовж берега Ла-Плати на захід, вода — ліворуч. Зробіть коло над історичним кварталом на півострові на висоті не менше 1500 футів, тоді поверніть на схід до аеродрому Лагуна-де-лос-Патос. Крейсерська висота 2000 футів. Смуга з твердим покриттям, простий захід."
+      }
+    },
+    {
+      "from": "SUCA",
+      "to": "SUME",
+      "via": [{ "airport": "SULO", "action": "low-pass", "lat": -33.9639, "lon": -58.2883 }],
+      "briefing": {
+        "en": "**Call 2 — Vineyards and a river port.** North of Colonia the farmland turns to vineyards around Carmelo, a little river town founded in 1816 and known today for its wine and its wooden swing bridge. Lucía waves to the aeroclub with a low pass and heads up the coast to the mouth of the Río Negro. At Mercedes, on the Río Negro, a horse breeder is waiting with a mare that has just foaled: mother and foal are well, and the breeder's grandmother has already put the kettle on.\n\n*Navigation:* fly north-west along the shore of the Río de la Plata and the delta islands of the Paraná on your left. Make a low pass over Carmelo aerodrome, then continue north past Nueva Palmira to the Río Negro and follow it east to Mercedes. Cruise 2,000 ft. Mercedes aerodrome is on the edge of the town by the river; paved runway.",
+        "uk": "**Виклик 2 — Виноградники й річковий порт.** На північ від Колонії поля переходять у виноградники довкола Кармело — річкового містечка, заснованого 1816 року й відомого нині вином і дерев'яним поворотним мостом. Лусія вітає аероклуб низьким проходом і йде вгору узбережжям до гирла Ріо-Неґро. У Мерседесі на Ріо-Неґро на неї чекає конярка з кобилою, яка щойно ожеребилася: мати й лоша здорові, а бабуся господині вже поставила чайник.\n\n*Навігація:* курс на північний захід уздовж берега Ла-Плати, ліворуч — острови дельти Парани. Пройдіть низько над аеродромом Кармело, далі на північ повз Нуева-Пальміру до Ріо-Неґро і вздовж неї на схід до Мерседеса. Крейсерська висота 2000 футів. Аеродром Мерседеса — на околиці міста біля ріки, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "SUME",
+      "to": "SUPU",
+      "via": [
+        {
+          "name": {
+            "en": "Fray Bentos Industrial Landscape (El Anglo)",
+            "uk": "Індустріальний ландшафт Фрай-Бентоса («Ель-Англо»)"
+          },
+          "lat": -33.12,
+          "lon": -58.28
+        }
+      ],
+      "briefing": {
+        "en": "**Call 3 — The kitchen of the world.** On the bank of the Uruguay River at Fray Bentos stand the brick halls and chimneys of the old meat-packing works, once run by the Liebig company and later known as El Anglo. For a century they turned Uruguayan cattle into meat extract and corned beef shipped all over the world; the site has been a UNESCO World Heritage site since 2015. For a vet, Lucía says, it is a monument to the cow. Further north waits Paysandú and a cattle auction where she must check the animals before the sale.\n\n*Navigation:* fly west from Mercedes to the Uruguay River and find the works on the shore east of Fray Bentos, near the bridge to Argentina. Then follow the river north, keeping it on your left and staying on the Uruguayan side. Cruise 2,000 ft. Paysandú aerodrome lies north of the city; paved runway.",
+        "uk": "**Виклик 3 — Кухня світу.** На березі ріки Уругвай у Фрай-Бентосі стоять цегляні цехи й комини старого м'ясокомбінату, яким колись володіла компанія «Лібіх», а згодом він став відомий як «Ель-Англо». Ціле століття тут перетворювали уругвайську худобу на м'ясний екстракт і консерви, що їх везли по всьому світу; з 2015 року це об'єкт Світової спадщини ЮНЕСКО. Для ветеринара, каже Лусія, це пам'ятник корові. Далі на півночі чекає Пайсанду й худобячий аукціон, де вона мусить оглянути тварин перед продажем.\n\n*Навігація:* курс на захід від Мерседеса до ріки Уругвай; комбінат на березі на схід від Фрай-Бентоса, неподалік мосту до Аргентини. Далі вздовж ріки на північ, ріка — ліворуч, не залітайте на аргентинський бік. Крейсерська висота 2000 футів. Аеродром Пайсанду — на північ від міста, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "SUPU",
+      "to": "SUSO",
+      "via": [
+        {
+          "name": { "en": "Cathedral of Salto", "uk": "Кафедральний собор Сальто" },
+          "lat": -31.3888,
+          "lon": -57.9595,
+          "q": "Q5908977"
+        }
+      ],
+      "briefing": {
+        "en": "**Call 4 — Oranges and hot springs.** The country between Paysandú and Salto is orange and grapefruit country, with long rows of citrus trees along the river. Salto, the second city of the interior, was the birthplace in 1878 of Horacio Quiroga, the writer of jungle tales loved by every schoolchild in the region. Around the city, hot springs rise from deep underground and feed spa pools. Lucía's call here is at a riding school, where a horse has a cut leg; she will spend the evening, as always, soaking in the hot water.\n\n*Navigation:* follow the Uruguay River north, keeping it on your left. Find the cathedral in the centre of Salto, then turn south-east to Nueva Hespérides aerodrome just outside the city. Cruise 2,000 ft, at least 1,500 ft over the city. Paved runway.",
+        "uk": "**Виклик 4 — Апельсини й гарячі джерела.** Між Пайсанду і Сальто — край апельсинів і грейпфрутів, довгі ряди цитрусових уздовж ріки. Сальто, друге місто внутрішніх районів, 1878 року стало батьківщиною Орасіо Кіроги, автора казок про сельву, яких любить кожен школяр у цих краях. Довкола міста з глибин б'ють гарячі джерела, що наповнюють купальні. Виклик Лусії тут — до кінної школи, де кінь розітнув ногу; вечір вона, як завжди, проведе в гарячій воді.\n\n*Навігація:* ідіть уздовж ріки Уругвай на північ, ріка — ліворуч. Знайдіть собор у центрі Сальто, тоді поверніть на південний схід до аеродрому Нуева-Есперідес за містом. Крейсерська висота 2000 футів, над містом щонайменше 1500. Смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "SUSO",
+      "to": "XSU0006",
+      "via": [
+        {
+          "name": { "en": "Salto Grande Dam", "uk": "Гребля Сальто-Гранде" },
+          "lat": -31.275,
+          "lon": -57.938
+        }
+      ],
+      "briefing": {
+        "en": "**Call 5 — The stone country.** North of Salto the Uruguay River is held back by the Salto Grande dam, a hydroelectric plant built jointly by Uruguay and Argentina, with a long lake stretching upstream. From here Lucía turns north-east, away from the river, over the rolling basalt plateau of the north. The soil is thin and the pastures are wide. Artigas, on the Cuareim river that marks the border with Brazil, is famous for the amethysts and agates dug from its hills, and Lucía's patient here is a sheepdog with a thorn in its paw.\n\n*Navigation:* fly north to the dam, staying on the Uruguayan side, then turn north-east over open grassland and low ridges to Artigas. Few roads: navigate by heading and time, with Route 30 as a back-up line. Cruise 2,500 ft. Artigas aerodrome lies south of the town; paved runway.",
+        "uk": "**Виклик 5 — Кам'яний край.** На північ від Сальто ріку Уругвай стримує гребля Сальто-Гранде — гідроелектростанція, яку разом збудували Уругвай та Аргентина, а вище за течією тягнеться довге водосховище. Звідси Лусія повертає на північний схід, геть від ріки, над хвилястим базальтовим плато півночі. Ґрунт тут тонкий, пасовища широкі. Артігас на річці Куарейм, що відмежовує країну від Бразилії, славиться аметистами й агатами з місцевих пагорбів, а пацієнт Лусії тут — вівчарка зі скалкою в лапі.\n\n*Навігація:* курс на північ до греблі, не залітаючи на аргентинський бік, тоді на північний схід над відкритими луками й невисокими пасмами до Артігаса. Доріг мало: тримайте курс і час, запасний лінійний орієнтир — траса № 30. Крейсерська висота 2500 футів. Аеродром Артігаса — на південь від міста, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "XSU0006",
+      "to": "XSU0003",
+      "via": [{ "airport": "SURV", "action": "low-pass", "lat": -30.9694, "lon": -55.4733 }],
+      "briefing": {
+        "en": "**Call 6 — The border town.** At Rivera the border with Brazil runs down the middle of a street: on one side Rivera, on the other Santana do Livramento, and people cross from one country to the other to buy bread. Lucía flies a low pass over Rivera's airport to drop a note to a colleague, then turns south-west to Tacuarembó, the heart of gaucho country. Every March the town holds the Patria Gaucha festival, with horsemen in traditional dress from all over the country. Here she collects the runaway dog, a sheepish collie that has travelled three hundred kilometres on its own.\n\n*Navigation:* fly east along the border hills to Rivera, keeping south of the border, and make a low pass over the airport. Then turn south-west along Route 5 over the low sandstone ridges to Tacuarembó. Cruise 2,500 ft. Tacuarembó aerodrome is south of the town; paved runway.",
+        "uk": "**Виклик 6 — Прикордонне місто.** У Ривері кордон із Бразилією пролягає посеред вулиці: з одного боку Ривера, з другого Сантана-ду-Лівраменту, і люди переходять з країни в країну по хліб. Лусія проходить низько над аеропортом Ривери, щоб скинути записку колезі, і повертає на південний захід до Такуарембо — серця гаучівського краю. Щоберезня тут проходить фестиваль «Патрія Гауча», на який з'їжджаються вершники в традиційному вбранні з усієї країни. Тут вона забирає собаку-втікача — зніяковілого коллі, який сам-один пройшов триста кілометрів.\n\n*Навігація:* курс на схід уздовж прикордонних пагорбів до Ривери, тримаючись південніше кордону, і низький проліт над аеропортом. Далі на південний захід уздовж траси № 5 над невисокими пісковиковими пасмами до Такуарембо. Крейсерська висота 2500 футів. Аеродром Такуарембо — на південь від міста, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "XSU0003",
+      "to": "XSU0002",
+      "via": [{ "airport": "SUVO", "action": "low-pass", "lat": -31.75, "lon": -54.6 }],
+      "briefing": {
+        "en": "**Call 7 — Wide sky, few roads.** East of Tacuarembó lies the emptiest part of Uruguay: endless grassland, cattle, a few eucalyptus groves and the white dots of estancia houses. The collie sleeps on the back seat. Lucía stops by the strip at Vichadero, a small village where she once spent three days waiting for the rain to stop, and then continues to Melo, the capital of Cerro Largo. Her call here is to a sheep farm where shearing season has just begun.\n\n*Navigation:* fly east over open grassland; the line of Route 26 is the main guide. Make a low pass over Vichadero aerodrome, then turn south-east to Melo. Cruise 2,500 ft. Cerro Largo aerodrome is north of Melo; paved runway. Look out for livestock near the smaller strips.",
+        "uk": "**Виклик 7 — Широке небо, мало доріг.** На схід від Такуарембо лежить найбезлюдніша частина Уругваю: безкраї луки, худоба, кілька евкаліптових гаїв і білі цятки садиб естансій. Коллі спить на задньому сидінні. Лусія навідується до смуги у Вічадеро — селищі, де вона колись три дні чекала, поки скінчиться дощ, — і летить далі, до Мело, столиці Серро-Ларго. Тут її виклик — на вівчарську ферму, де щойно почалася стрижка.\n\n*Навігація:* курс на схід над відкритими луками; головний орієнтир — траса № 26. Пройдіть низько над аеродромом Вічадеро, тоді на південний схід до Мело. Крейсерська висота 2500 футів. Аеродром Серро-Ларго — на північ від Мело, смуга з твердим покриттям. Біля менших смуг стережіться худоби."
+      }
+    },
+    {
+      "from": "XSU0002",
+      "to": "SUTR",
+      "via": [
+        {
+          "name": { "en": "Quebrada de los Cuervos", "uk": "Кебрада-де-лос-Куервос" },
+          "lat": -32.933,
+          "lon": -54.467
+        }
+      ],
+      "briefing": {
+        "en": "**Call 8 — The ravine of the crows.** South of Melo the hills of the Cuchilla Grande grow steeper, and a deep, wooded ravine cuts into them: the Quebrada de los Cuervos, named after the vultures that circle above it. It is a protected landscape, with subtropical forest growing in the shade of its walls, a surprise in a land of open grass. Lucía flies beside it, never low over it, and then down to Treinta y Tres, a town named after the Thirty-Three Orientals, the band of patriots who crossed the Uruguay River in 1825. A dairy cow with a fever waits for her here.\n\n*Navigation:* fly south-south-west from Melo over rolling hills; find the dark green cleft of the ravine and pass beside it, then continue south-east to Treinta y Tres on the Olimar river. Cruise 2,500 ft, higher over the hills. Treinta y Tres aerodrome lies by the town; paved runway.",
+        "uk": "**Виклик 8 — Ущелина круків.** На південь від Мело пагорби Кучилья-Гранде стають крутішими, і в них урізається глибока лісиста ущелина — Кебрада-де-лос-Куервос, названа на честь грифів, що кружляють над нею. Це заповідний ландшафт: у затінку її стін росте субтропічний ліс — несподіванка в краю відкритих трав. Лусія пролітає поруч, а не низько над нею, і спускається до Трейнта-і-Трес — міста, названого на честь Тридцяти трьох орієнталів, загону патріотів, що 1825 року переправився через ріку Уругвай. Тут на неї чекає молочна корова з гарячкою.\n\n*Навігація:* курс на південь-південний захід від Мело над хвилястими пагорбами; знайдіть темно-зелену розколину ущелини й пройдіть повз неї, тоді на південний схід до Трейнта-і-Трес на річці Олімар. Крейсерська висота 2500 футів, над пагорбами вище. Аеродром Трейнта-і-Трес — біля міста, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "SUTR",
+      "to": "XSU0008",
+      "via": [
+        {
+          "name": { "en": "Fortress of San Miguel", "uk": "Фортеця Сан-Мігель" },
+          "lat": -33.69,
+          "lon": -53.54
+        }
+      ],
+      "briefing": {
+        "en": "**Call 9 — Rice fields and an old fort.** East of Treinta y Tres the land drops to the wetlands around Laguna Merín, a huge lagoon shared with Brazil. Here the pastures give way to flooded rice fields, shining like mirrors, and flocks of herons and storks rise from the reeds. Lucía's call is at a horse farm near Chuy, the town on the Brazilian border. On the way she passes the small stone Fortress of San Miguel, built in the eighteenth century, when this coast was disputed between the Spanish and Portuguese crowns.\n\n*Navigation:* fly east over farmland and rice paddies, with Laguna Merín visible on the left. Find the fortress on its low hill west of Chuy, then continue to the town. Cruise 2,000 ft. Chuy's strip is unpaved and short-ish (about 850 m): check the wind and the surface, and watch for birds.",
+        "uk": "**Виклик 9 — Рисові поля й старий форт.** На схід від Трейнта-і-Трес земля спускається до боліт довкола Лагуна-Мерін — величезної лагуни, яку Уругвай ділить із Бразилією. Пасовища тут поступаються затопленим рисовим полям, що блищать, мов дзеркала, а з очерету здіймаються зграї чапель і лелек. Виклик Лусії — на кінну ферму біля Чуя, містечка на бразильському кордоні. Дорогою вона минає невелику кам'яну фортецю Сан-Мігель, збудовану у XVIII столітті, коли за це узбережжя сперечалися іспанська й португальська корони.\n\n*Навігація:* курс на схід над полями й рисовими чеками, ліворуч видно Лагуна-Мерін. Знайдіть фортецю на невисокому пагорбі на захід від Чуя, тоді далі до містечка. Крейсерська висота 2000 футів. Смуга Чуя ґрунтова й не надто довга (близько 850 м): перевірте вітер і покриття, стережіться птахів."
+      }
+    },
+    {
+      "from": "XSU0008",
+      "to": "XSU0007",
+      "via": [
+        {
+          "name": { "en": "Santa Teresa National Park", "uk": "Національний парк Санта-Тереза" },
+          "lat": -33.9975,
+          "lon": -53.567,
+          "q": "Q2054006"
+        },
+        { "name": { "en": "Cabo Polonio", "uk": "Кабо-Полоніо" }, "lat": -34.402, "lon": -53.784 }
+      ],
+      "briefing": {
+        "en": "**Call 10 — Sea lions and a lighthouse.** Now the Atlantic. Lucía turns south along the coast, over the Santa Teresa National Park with its eighteenth-century fortress, its pine and eucalyptus woods and its long empty beaches. Further on, Cabo Polonio sits on a rocky point among sand dunes: a village with a lighthouse, no roads in, and one of the largest sea lion colonies on the coast. The collie presses its nose to the window. Then she turns inland to Rocha, where the dog's owners are waiting at the aeroclub. There are tears, and a great deal of barking.\n\n*Navigation:* follow the coast south-west from Chuy, keeping the beach on your right. Pass over Santa Teresa park and its fortress, continue along the dunes to the Cabo Polonio lighthouse, staying offshore of the sea lion rocks at 1,500 ft or above, then turn north-west to Rocha. Cruise 2,000 ft. Rocha Aeroclub is a grass strip of about 850 m; watch for soft ground after rain.",
+        "uk": "**Виклик 10 — Морські леви й маяк.** Тепер Атлантика. Лусія повертає на південь уздовж узбережжя, над національним парком Санта-Тереза з його фортецею XVIII століття, сосновими й евкаліптовими гаями та довгими безлюдними пляжами. Далі, на скелястому мисі серед піщаних дюн, лежить Кабо-Полоніо: селище з маяком, до якого не веде жодна дорога, і одна з найбільших колоній морських левів на узбережжі. Коллі тицяється носом у скло. Потім Лусія повертає вглиб суходолу, до Рочі, де в аероклубі на собаку чекають господарі. Сльози — і дуже багато гавкоту.\n\n*Навігація:* ідіть уздовж берега на південний захід від Чуя, пляж — праворуч. Пролетіть над парком Санта-Тереза та його фортецею, далі вздовж дюн до маяка Кабо-Полоніо, тримаючись над морем осторонь скель із морськими левами на висоті щонайменше 1500 футів, тоді на північний захід до Рочі. Крейсерська висота 2000 футів. Аероклуб Рочі — ґрунтова смуга близько 850 м; після дощу ґрунт може бути м'яким."
+      }
+    },
+    {
+      "from": "XSU0007",
+      "to": "SUPE",
+      "via": [
+        {
+          "name": {
+            "en": "Cabo Santa María lighthouse, La Paloma",
+            "uk": "Маяк Кабо-Санта-Марія, Ла-Палома"
+          },
+          "lat": -34.668,
+          "lon": -54.155
+        }
+      ],
+      "briefing": {
+        "en": "**Call 11 — The peninsula.** The dog is home, and Lucía has one more call before her own: a polo horse farm near Punta del Este. She flies back to the coast at La Paloma, where the Cabo Santa María lighthouse stands on its rocky point, and follows the beaches and lagoons west. Punta del Este, on its narrow peninsula between the river and the ocean, is the country's most famous resort. On the cliffs nearby stands Casapueblo, the white, sculpted house that the artist Carlos Páez Vilaró built over many years. The small El Jagüel aerodrome sits right among the houses.\n\n*Navigation:* fly south to the coast at La Paloma and its lighthouse, then follow the shore west past José Ignacio and the coastal lagoons. Cruise 1,500–2,000 ft, at least 1,500 ft over the towns. El Jagüel has a short paved runway (under 600 m) surrounded by houses: plan a careful, stabilised approach, or divert to the larger Laguna del Sauce airport.",
+        "uk": "**Виклик 11 — Півострів.** Собака вдома, і перед власним домом Лусія має ще один виклик — кінну ферму для поло біля Пунта-дель-Есте. Вона повертається до берега в Ла-Паломі, де на скелястому мисі стоїть маяк Кабо-Санта-Марія, і йде на захід уздовж пляжів і лагун. Пунта-дель-Есте на вузькому півострові між рікою та океаном — найвідоміший курорт країни. На кручах поблизу стоїть Касапуебло — білий, наче виліплений будинок, який художник Карлос Паес Вілларо будував багато років. Маленький аеродром Ель-Хагуель затиснутий серед будинків.\n\n*Навігація:* курс на південь до берега в Ла-Паломі й до маяка, далі на захід уздовж берега повз Хосе-Ігнасіо та прибережні лагуни. Крейсерська висота 1500–2000 футів, над містами щонайменше 1500. Ель-Хагуель має коротку смугу з твердим покриттям (менш як 600 м) серед будинків: плануйте ретельний стабілізований захід або йдіть на більший аеропорт Лагуна-дель-Саусе."
+      }
+    },
+    {
+      "from": "SUPE",
+      "to": "SUAA",
+      "via": [
+        {
+          "name": { "en": "Laguna del Sauce", "uk": "Лагуна-дель-Саусе" },
+          "lat": -34.8253,
+          "lon": -55.0603,
+          "q": "Q1580425"
+        },
+        {
+          "name": {
+            "en": "Legislative Palace, Montevideo",
+            "uk": "Законодавчий палац, Монтевідео"
+          },
+          "lat": -34.8911,
+          "lon": -56.1873,
+          "q": "Q283417"
+        }
+      ],
+      "briefing": {
+        "en": "**Call 12 — Home.** The last leg runs home along the coast. Lucía passes Laguna del Sauce, the lake beside Punta del Este's airport, and the hills of Piriápolis, then the long beaches of Canelones. Over Montevideo she looks for two landmarks she loves: the marble Legislative Palace, opened in 1925, and, a little to the east, the Estadio Centenario, built for the first football World Cup in 1930, which Uruguay won. Then she lands at Melilla, writes up her notes, and starts counting the months until next September.\n\n*Navigation:* fly west along the coast, past Laguna del Sauce (stay clear of its airport traffic) and the Piriápolis hills. Contact Carrasco and follow their instructions for crossing Montevideo; overfly the Legislative Palace at no less than 1,500 ft, then continue north-west to Ángel Adami aerodrome at Melilla. Cruise 2,000 ft. Paved runway; light aircraft and training traffic.",
+        "uk": "**Виклик 12 — Додому.** Останній етап веде додому вздовж узбережжя. Лусія минає Лагуна-дель-Саусе, озеро біля аеропорту Пунта-дель-Есте, і пагорби Піріаполіса, а тоді довгі пляжі Канелонеса. Над Монтевідео вона шукає два улюблені орієнтири: мармуровий Законодавчий палац, відкритий 1925 року, і трохи на схід — стадіон «Сентенаріо», збудований до першого чемпіонату світу з футболу 1930 року, який виграв Уругвай. Потім вона сідає в Мелільї, дописує нотатки й починає лічити місяці до наступного вересня.\n\n*Навігація:* курс на захід уздовж берега повз Лагуна-дель-Саусе (обходьте рух її аеропорту) і пагорби Піріаполіса. Вийдіть на зв'язок із Карраско й перетинайте Монтевідео за їхніми вказівками; над Законодавчим палацом — не нижче 1500 футів, тоді на північний захід до аеродрому Анхель-Адамі в Мелільї. Крейсерська висота 2000 футів. Смуга з твердим покриттям, легкомоторний і навчальний рух."
+      }
+    }
+  ],
+  "sources": ["https://www.internationalparks.org/uruguay/Quebrada%20de%20los%20Cuervos"]
+}

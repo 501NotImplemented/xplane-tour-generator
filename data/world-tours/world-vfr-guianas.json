@@ -1,0 +1,225 @@
+{
+  "id": "world-vfr-guianas",
+  "countries": ["GY", "SR", "GF"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "The Three Guianas: The Mailbag from the Rafters",
+    "uk": "Три Гвіани: Поштова торба з-під даху"
+  },
+  "summary": {
+    "en": "A young bush pilot finds a forgotten mailbag of letters from the 1950s in an old storehouse at Lethem and decides to deliver them, sixty years late. Fourteen legs across Guyana, Suriname and French Guiana — from the Rupununi savanna and Kaieteur Falls to the rice coast, the Maroni river, the gold country of Saül and the islands of the old penal colony.",
+    "uk": "Молода пілотеса з бушу знаходить у старій коморі в Летемі забуту поштову торбу з листами 1950-х і вирішує доставити їх — із запізненням на шістдесят років. Чотирнадцять етапів через Гаяну, Суринам і Французьку Гвіану: від савани Рупунуні й водоспаду Кайетур до рисового узбережжя, річки Мароні, золотого краю Саюля й островів колишньої каторги."
+  },
+  "story": {
+    "en": "Marisa Persaud flies a rugged single-engine utility aircraft out of Lethem, on the savanna at the Brazilian border. Her days are made of short strips and heavy loads: diesel for a village generator, a sick child for the hospital, school books, a crate of chickens. When the old storehouse by the airstrip is finally pulled down, the workmen bring her something they found in the rafters — a canvas mailbag, its lock rusted shut, stamped with the name of a little bush air service that disappeared long ago.\n\nInside are forty-one letters with postmarks from the 1950s. They never left the savanna. The addresses read like a map of the three Guianas: a priest in Georgetown, a schoolteacher in New Amsterdam, a rice farmer at Nickerie, a shop on the Maroni, a gold digger in Saül, the post office of Saint-Laurent. Most of the people they were written to are long gone, but houses, parishes, families and archives remain.\n\nMarisa decides that the mail should arrive. Over her days off she plans one long run from the savanna to the Atlantic coast and along the three countries — Guyana, Suriname and French Guiana, once British, Dutch and French — to deliver every letter she can to whoever is left: a grandson, a parish register, a town museum.\n\nThe way is the way the bush pilots always flew: along the rivers, which never lie, over a forest that covers almost everything, from airstrip to airstrip. Kaieteur Falls thunders on the second day; the wooden cathedrals of Georgetown and Paramaribo, the drowned forest of Brokopondo, the space centre at Kourou and the Îles du Salut follow.\n\nEach leg is a letter. Fly them in order, read what the envelopes tell you, and bring the empty mailbag to the end of the line.",
+    "uk": "Марісса Персауд літає на витривалому одномоторному вантажно-пасажирському літаку з Летема — містечка в савані на кордоні з Бразилією. Її дні — це короткі смуги й важкі вантажі: дизель для сільського генератора, хвора дитина до лікарні, шкільні підручники, ящик курей. Коли стару комору біля смуги нарешті розбирають, робітники приносять їй знахідку з-під даху — брезентову поштову торбу з іржавим замком і штампом маленької авіапошти з бушу, якої давно вже немає.\n\nУсередині — сорок один лист зі штемпелями 1950-х років. Вони так і не покинули савану. Адреси читаються як мапа трьох Гвіан: священник у Джорджтауні, вчителька в Нью-Амстердамі, рисороб у Нікері, крамниця на Мароні, золотошукач у Саюлі, пошта Сен-Лорана. Більшості адресатів давно немає, але лишилися будинки, парафії, родини й архіви.\n\nМарісса вирішує, що пошта має дійти. На вихідні вона планує один довгий рейс від савани до атлантичного узбережжя й далі через три країни — Гаяну, Суринам і Французьку Гвіану, колись британську, нідерландську й французьку, — щоб доставити кожен лист, який зможе, тим, хто лишився: онукові, парафіяльній книзі, міському музею.\n\nШлях той самий, яким завжди літали пілоти бушу: уздовж річок, які ніколи не брешуть, над лісом, що вкриває майже все, від смуги до смуги. Другого дня гримить водоспад Кайетур; далі — дерев'яні собори Джорджтауна й Парамарибо, затоплений ліс Брокопондо, космодром у Куру й Острови Порятунку.\n\nКожен етап — лист. Пролетіть їх по черзі, читайте, що розповідають конверти, і довезіть порожню торбу до кінця маршруту."
+  },
+  "legs": [
+    {
+      "from": "SYLT",
+      "to": "SYAN",
+      "via": [{ "airport": "SYKR", "action": "low-pass", "lat": 3.7709, "lon": -59.3423 }],
+      "briefing": {
+        "en": "**Letter 1 — The savanna.** The first envelope is the easiest: it is addressed to a ranch on the Rupununi, a day's ride from Lethem. The ranch is still there, and so is the family. The letter goes to a great-granddaughter who reads it on the veranda and laughs at a line about the price of a cow.\n\nThe Rupununi is a sea of grass between the Kanuku Mountains and the forest, crossed by rivers that flood it every rainy season. Marisa flies a low pass over the old ranch strip at Karanambo, where giant river otters are cared for, then heads north to Annai, at the edge of the Iwokrama rainforest.\n\n*Navigation:* from Lethem fly north-east across the open savanna, with the Kanuku Mountains behind you to the south; find the Rupununi river and the strip at Karanambo beside it and fly a low pass. Then continue north along the savanna to Annai, where the forest begins. Cruise 2,500 ft. Annai has an unpaved strip of about 1,000 m; check its condition after rain.",
+        "uk": "**Лист 1 — Савана.** Перший конверт найпростіший: його адресовано ранчо на Рупунуні, за день їзди верхи від Летема. Ранчо досі стоїть, і родина теж на місці. Лист отримує правнучка — читає його на веранді й сміється з рядка про ціну корови.\n\nРупунуні — це море трав між горами Кануку й лісом, яке перетинають річки, щосезону дощів заливаючи його. Марісса робить низький прохід над старою смугою ранчо Каранамбо, де доглядають гігантських річкових видр, і бере на північ до Аннаї — на краю дощового лісу Івокрама.\n\n*Навігація:* з Летема на північний схід над відкритою саваною, гори Кануку лишаються позаду на півдні; знайдіть річку Рупунуні й смугу Каранамбо біля неї та зробіть низький прохід. Далі на північ саваною до Аннаї, де починається ліс. Крейсерська висота 2500 футів. В Аннаї ґрунтова смуга близько 1000 м; після дощу перевірте її стан."
+      }
+    },
+    {
+      "from": "SYAN",
+      "to": "SYOR",
+      "via": [
+        {
+          "name": { "en": "Paramakatoi", "uk": "Парамакатоі" },
+          "lat": 4.7167,
+          "lon": -59.7,
+          "q": "Q3322025"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 2 — The highlands.** The second letter is written in a careful schoolboy hand to a mission school in the Pakaraima Mountains. The school still exists, and the teacher pins the envelope to the wall beside a map of Guyana.\n\nNorth of the savanna the land rises in steps to the highlands of the Patamona and Macushi peoples: grassy plateaus, deep forested valleys and villages on the ridges. Marisa climbs over Paramakatoi, a village spread along a high ridge, and then heads west to Orinduik, where the Ireng river, the border with Brazil, tumbles over terraces of red jasper rock.\n\n*Navigation:* from Annai climb north-west over the forest and the rising plateaus to Paramakatoi on its ridge, then turn west to the Ireng valley and the falls. Cruise 5,500 ft; the plateaus reach well above 2,500 ft, and cloud builds over the ridges by midday. Orinduik's strip lies beside the falls on high ground; land long before the afternoon showers.",
+        "uk": "**Лист 2 — Нагір'я.** Другий лист старанно виведено рукою школяра й адресовано місійній школі в горах Пакарайма. Школа досі працює, і вчителька пришпилює конверт до стіни поруч із мапою Гаяни.\n\nНа північ від савани земля сходинками підіймається до нагір'я народів патамона й макуші: трав'янисті плато, глибокі лісисті долини, села на хребтах. Марісса набирає висоту над Парамакатоі — селом, що розкинулося вздовж високого хребта, — і повертає на захід до Оріндуїка, де річка Іренг, кордон із Бразилією, скочується терасами червоного яшмового каменю.\n\n*Навігація:* з Аннаї набирайте висоту на північний захід над лісом і плато, що здіймаються, до Парамакатоі на хребті, далі на захід до долини Іренгу й водоспадів. Крейсерська висота 5500 футів; плато сягають значно вище 2500 футів, і до полудня над хребтами наростають хмари. Смуга Оріндуїка — поряд із водоспадами на височині; сідайте задовго до пообідніх злив."
+      }
+    },
+    {
+      "from": "SYOR",
+      "to": "XSY0002",
+      "via": [
+        { "airport": "SYKK", "action": "low-pass", "lat": 4.7192, "lon": -59.9082 },
+        {
+          "name": { "en": "Kaieteur Falls", "uk": "Водоспад Кайетур" },
+          "lat": 5.1781,
+          "lon": -59.4823,
+          "q": "Q38120"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 3 — The old man's fall.** This envelope has no proper address, only *To the warden, Kaieteur*. Inside is a child's drawing of the falls. Marisa delivers it to the park rangers, who promise to frame it.\n\nKaieteur is one of the great waterfalls of the world: the Potaro river drops about 226 metres in a single sheer fall from a sandstone table into a gorge of rainforest. The geologist Charles Barrington Brown was the first European to see it, in 1870. Marisa circles over the gorge with the roar coming through the headset, then lands on the strip just above the falls.\n\n*Navigation:* from Orinduik fly east, low pass over the Kurukabaru strip on its ridge, then continue east-north-east over the forested plateau to the Potaro gorge. Fly along the gorge at 1,500 ft above the plateau, with the falls on your side, then join for the strip. Cruise 5,500 ft. Kaieteur's runway is short (about 600 m) and lies on the plateau near the falls; spray and low cloud can drift over it.",
+        "uk": "**Лист 3 — Водоспад старого.** На цьому конверті немає справжньої адреси, лише *Доглядачеві, Кайетур*. Усередині — дитячий малюнок водоспаду. Марісса передає його рейнджерам парку, і ті обіцяють узяти його в рамку.\n\nКайетур — один із великих водоспадів світу: річка Потаро падає приблизно на 226 метрів одним прямовисним струменем зі столової гори пісковику в ущелину дощового лісу. Першим європейцем, який його побачив, був геолог Чарлз Баррінгтон Браун — 1870 року. Марісса кружляє над ущелиною, і гуркіт пробивається крізь навушники, а тоді сідає на смугу просто над водоспадом.\n\n*Навігація:* з Оріндуїка на схід, низький прохід над смугою Курукабару на хребті, далі на схід-північний схід над лісистим плато до ущелини Потаро. Пройдіть уздовж ущелини на 1500 футів над плато, тримаючи водоспад на своєму боці, і заходьте на смугу. Крейсерська висота 5500 футів. Смуга Кайетура коротка (близько 600 м) і лежить на плато біля водоспаду; над нею можуть пливти бризки й низькі хмари."
+      }
+    },
+    {
+      "from": "XSY0002",
+      "to": "SYLD",
+      "via": [{ "airport": "SYMD", "action": "low-pass", "lat": 5.2768, "lon": -59.1518 }],
+      "briefing": {
+        "en": "**Letter 4 — The diggers' town.** A thick envelope for a storekeeper in Mahdia, the gold and diamond town on the road into the interior. The store is gone, but a cousin of the family still lives in town; Marisa drops the letter with a mining crew's pilot friend on the radio frequency and flies a low pass to wave.\n\nFrom Mahdia the forest runs unbroken towards the coast. The Essequibo, the greatest river of Guyana, glints to the west; ahead lies Linden on the Demerara, a town built on bauxite, the red ore of aluminium, whose mines and waste lakes show as orange scars in the green.\n\n*Navigation:* from Kaieteur fly east to Mahdia and low pass along its strip, then head north-east over the forest to the Demerara river and Linden. Cruise 3,500 ft; there is nowhere to land between the strips, so keep fuel and height. Linden's paved runway of about 1,500 m lies beside the town; the open bauxite pits around it make good landmarks.",
+        "uk": "**Лист 4 — Місто старателів.** Грубий конверт для крамаря з Магдії — міста золота й діамантів на дорозі вглиб країни. Крамниці вже немає, але в місті досі живе родич тієї сім'ї; Марісса домовляється по радіо з приятелем-пілотом старательської бригади, що той передасть листа, і робить низький прохід, щоб помахати крилами.\n\nВід Магдії ліс тягнеться суцільно до самого узбережжя. На заході виблискує Ессекібо, найбільша річка Гаяни; попереду — Лінден на Демерарі, місто, що виросло на бокситі, червоній руді алюмінію; його кар'єри й шламові озера видно помаранчевими шрамами на зеленому.\n\n*Навігація:* з Кайетура на схід до Магдії, низький прохід уздовж смуги, далі на північний схід над лісом до річки Демерара й Ліндена. Крейсерська висота 3500 футів; між смугами сісти ніде, тож бережіть паливо й висоту. Бетонна смуга Ліндена близько 1500 м — поряд із містом; відкриті бокситові кар'єри довкола — добрі орієнтири."
+      }
+    },
+    {
+      "from": "SYLD",
+      "to": "SYEC",
+      "via": [
+        {
+          "name": {
+            "en": "St. George's Cathedral, Georgetown",
+            "uk": "Собор Святого Георгія, Джорджтаун"
+          },
+          "lat": 6.8117,
+          "lon": -58.1597
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 5 — The wooden cathedral.** The fifth letter is addressed to a priest at St. George's in Georgetown. The priest is long dead, but the cathedral keeps a parish archive, and the letter — a thank-you for a christening — goes into it, sixty years after it was written.\n\nSt. George's Anglican Cathedral, completed at the end of the 19th century, is one of the tallest wooden churches in the world, a white Gothic spire above the city's tree-lined avenues. Georgetown itself lies below the level of the high tide, protected by a long sea wall and Dutch-built drainage canals.\n\n*Navigation:* from Linden follow the Demerara river north through the forest to the coast; the river leads straight into Georgetown. Pass over the cathedral at no less than 1,500 ft above the city, keeping clear of the international airport to the south, then turn east along the sea wall to Ogle. Cruise 2,000 ft. Eugene F. Correia airport at Ogle lies on the coast just east of the city; paved runway, busy local traffic.",
+        "uk": "**Лист 5 — Дерев'яний собор.** П'ятий лист адресовано священникові храму Святого Георгія в Джорджтауні. Священника давно немає, але собор зберігає парафіяльний архів, і лист — подяка за хрестини — лягає туди через шістдесят років після того, як його написали.\n\nАнгліканський собор Святого Георгія, завершений наприкінці XIX століття, — одна з найвищих дерев'яних церков світу: білий готичний шпиль над обсадженими деревами алеями міста. Сам Джорджтаун лежить нижче рівня припливу, і його захищають довга морська дамба та дренажні канали, прокладені ще голландцями.\n\n*Навігація:* з Ліндена вздовж річки Демерара на північ через ліс до узбережжя — річка виводить просто до Джорджтауна. Над собором проходьте не нижче 1500 футів над містом, тримаючись подалі від міжнародного аеропорту на півдні, тоді поворот на схід уздовж дамби до Оґла. Крейсерська висота 2000 футів. Аеропорт Юджина Ф. Коррейї в Оґлі — на узбережжі одразу на схід від міста; бетонна смуга, жвавий місцевий рух."
+      }
+    },
+    {
+      "from": "SYEC",
+      "to": "SMNI",
+      "via": [
+        {
+          "name": { "en": "New Amsterdam", "uk": "Нью-Амстердам" },
+          "lat": 6.2486,
+          "lon": -57.5167
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 6 — Across the border river.** Two letters on this leg. One is for a schoolteacher in New Amsterdam, the old town on the Berbice river founded by the Dutch; her niece, now an old lady herself, still lives in the same street. The other crosses the Corentyne river into Suriname, to a rice farmer near Nieuw Nickerie.\n\nThe coast of the Guianas is a flat green ribbon of polders, sugar cane and rice, cut by brown rivers running into a brown sea. Marisa follows it east, past the mouth of the Berbice, and over the wide Corentyne, the border between Guyana and Suriname.\n\n*Navigation:* from Ogle fly east-south-east along the coast over the canals and villages, cross the Mahaica and Mahaicony rivers and pass New Amsterdam on the east bank of the Berbice at 1,500 ft above the town. Continue along the coast across the Corentyne estuary to Nieuw Nickerie. Cruise 2,500 ft. Major Fernandes airfield lies beside the town; paved runway of about 700 m among rice fields.",
+        "uk": "**Лист 6 — Через прикордонну річку.** На цьому етапі два листи. Один — учительці з Нью-Амстердама, старого містечка на річці Бербіс, заснованого голландцями; її небога, тепер уже сама старенька, досі живе на тій самій вулиці. Другий перетинає річку Корентейн і летить до Суринаму, рисоробові біля Ньїв-Нікері.\n\nУзбережжя Гвіан — пласка зелена стрічка польдерів, цукрової тростини й рису, порізана бурими річками, що впадають у буре море. Марісса йде вздовж нього на схід, повз гирло Бербісу, і перетинає широкий Корентейн — кордон між Гаяною та Суринамом.\n\n*Навігація:* з Оґла на схід-південний схід уздовж узбережжя над каналами й селами; через річки Магаїка й Магаїконі, Нью-Амстердам на східному березі Бербісу проходьте на 1500 футів над містом. Далі вздовж берега через гирло Корентейну до Ньїв-Нікері. Крейсерська висота 2500 футів. Аеродром Майора Фернандеса — поряд із містом; бетонна смуга близько 700 м серед рисових полів."
+      }
+    },
+    {
+      "from": "SMNI",
+      "to": "SMCO",
+      "via": [
+        {
+          "name": { "en": "Wageningen rice polders", "uk": "Рисові польдери Вагенінгена" },
+          "lat": 5.767,
+          "lon": -56.683
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 7 — The coconut coast.** The seventh letter was written in Dutch to a family in Coronie, the quiet coastal district of coconut palms and old plantations between Nickerie and Paramaribo. Marisa asks at the district office in Totness and finds a grandson who drives in on a motorbike to fetch it.\n\nOn the way she passes Wageningen, a village laid out around huge mechanised rice polders, as square and green as a chessboard. To the north the mangroves and mud flats of the Atlantic shore are full of scarlet ibis and herons.\n\n*Navigation:* from Nieuw Nickerie head east-south-east over the rice fields to Wageningen and its geometric polders, then turn east-north-east towards the coast and the long road through Coronie to Totness. Cruise 2,000 ft. Totness has an unpaved strip of about 650 m close to the coast; check the surface after rain and land into the sea breeze.",
+        "uk": "**Лист 7 — Кокосове узбережжя.** Сьомий лист написано нідерландською до родини з Короні — тихого прибережного округу кокосових пальм і старих плантацій між Нікері та Парамарибо. Марісса розпитує в окружній управі в Тотнессі й знаходить онука, який приїжджає мотоциклом забрати конверт.\n\nДорогою вона пролітає над Вагенінгеном — селищем довкола величезних механізованих рисових польдерів, квадратних і зелених, як шахівниця. На півночі мангри й мулисті мілини атлантичного берега кишать червоними ібісами й чаплями.\n\n*Навігація:* з Ньїв-Нікері на схід-південний схід над рисовими полями до Вагенінгена з його геометричними польдерами, далі на схід-північний схід до узбережжя й довгої дороги через Короні до Тотнесса. Крейсерська висота 2000 футів. У Тотнессі ґрунтова смуга близько 650 м біля самого берега; після дощу перевірте покриття й сідайте проти морського бризу."
+      }
+    },
+    {
+      "from": "SMCO",
+      "to": "SMZO",
+      "via": [
+        {
+          "name": {
+            "en": "Cathedral Basilica of St. Peter and Paul, Paramaribo",
+            "uk": "Собор Святих Петра й Павла, Парамарибо"
+          },
+          "lat": 5.8287,
+          "lon": -55.1541,
+          "q": "Q2736107"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 8 — The city of wood.** In Paramaribo two letters wait to be delivered: one to a tailor's shop in the old town, whose great-grandson now runs a café on the same corner, and one to the Catholic cathedral.\n\nThe historic inner city of Paramaribo, with its white wooden houses on brick foundations, has been on the UNESCO World Heritage list since 2002. At its heart stands the Cathedral Basilica of St. Peter and Paul, a huge church built entirely of wood, cream-coloured with twin towers. Not far away, a mosque and a synagogue stand side by side on the same street.\n\n*Navigation:* from Totness follow the coast east, crossing the Coppename and Saramacca river mouths, and reach the Suriname river at Paramaribo. Pass over the old town and the cathedral at no less than 1,500 ft above the city, then turn back west to Zorg en Hoop. Cruise 2,000 ft. Zorg en Hoop lies inside the city on its western side; paved runway of about 750 m, buildings close around.",
+        "uk": "**Лист 8 — Дерев'яне місто.** У Парамарибо чекають на доставку два листи: до кравецької майстерні в старому місті, де тепер правнук власника тримає кав'ярню на тому самому розі, і до католицького собору.\n\nІсторичний центр Парамарибо з білими дерев'яними будинками на цегляних підмурках від 2002 року внесено до Світової спадщини ЮНЕСКО. У його серці стоїть собор Святих Петра й Павла — величезна церква, збудована цілком із дерева, кремового кольору, з двома вежами. Неподалік, на одній вулиці, поруч стоять мечеть і синагога.\n\n*Навігація:* з Тотнесса на схід уздовж берега, через гирла Коппенаме й Сарамакки, до річки Суринам у Парамарибо. Над старим містом і собором проходьте не нижче 1500 футів над містом, потім поворот назад на захід до Зорг-ен-Гоп. Крейсерська висота 2000 футів. Зорг-ен-Гоп — у межах міста, на його західному боці; бетонна смуга близько 750 м, довкола щільна забудова."
+      }
+    },
+    {
+      "from": "SMZO",
+      "to": "SMDA",
+      "via": [
+        {
+          "name": { "en": "Brokopondo Reservoir", "uk": "Водосховище Брокопондо" },
+          "lat": 4.8406,
+          "lon": -55.0731,
+          "q": "Q926100"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 9 — The drowned forest.** This letter was meant for a village on the Suriname river that no longer exists. In the 1960s the Afobaka dam closed the river, and Brokopondo, one of the largest reservoirs in the world, flooded the valley; the villages were moved, and the dead trees of the old forest still stand in the water. Marisa takes the letter to the community that was resettled, and they keep it.\n\nBeyond the lake there are no roads. The forest runs to the horizon, crossed only by rivers, and the Maroon villages along them are reached by boat or by air.\n\n*Navigation:* from Zorg en Hoop fly south along the Suriname river over the savanna belt to the dam at Afobaka and over the reservoir, with its grey forest of dead trunks. Continue south-south-east over unbroken forest to the Tapanahony river and Drietabbetje. Cruise 3,000 ft. Drietabbetje has a short unpaved strip (about 530 m) by the river; plan a careful short-field landing and check the surface.",
+        "uk": "**Лист 9 — Затоплений ліс.** Цей лист мав дійти до села на річці Суринам, якого більше немає. У 1960-х гребля Афобака перекрила річку, і Брокопондо, одне з найбільших водосховищ світу, затопило долину; села переселили, а мертві дерева старого лісу досі стоять у воді. Марісса відвозить листа громаді, яку колись переселили, і там його зберігають.\n\nЗа озером доріг немає. Ліс тягнеться до обрію, його перетинають лише річки, а до сіл маронів на їхніх берегах дістаються човном або повітрям.\n\n*Навігація:* із Зорг-ен-Гоп на південь уздовж річки Суринам над смугою саван до греблі в Афобаці й над водосховищем із його сірим лісом мертвих стовбурів. Далі на південь-південний схід над суцільним лісом до річки Тапанахоні й Дриєтаббетьє. Крейсерська висота 3000 футів. У Дриєтаббетьє коротка ґрунтова смуга (близько 530 м) біля річки; плануйте обережну посадку на короткий майданчик і перевірте покриття."
+      }
+    },
+    {
+      "from": "SMDA",
+      "to": "SOOA",
+      "via": [{ "airport": "SOGS", "action": "low-pass", "lat": 4.2833, "lon": -54.3812 }],
+      "briefing": {
+        "en": "**Letter 10 — The river frontier.** The tenth letter goes to a riverside shop on the Lawa, the upper Maroni, which forms the border between Suriname and French Guiana. Here the river is the main street: long dugout canoes with outboard motors carry people, fuel and goods between the villages on both banks.\n\nMarisa follows the Tapanahony down to the Lawa, flies a low pass over the strip at Grand-Santi on the French bank, and then turns upstream to Maripasoula, the biggest town of the upper river. The shop is still there, run by the same family, and the letter is read aloud to everyone who happens to be inside.\n\n*Navigation:* from Drietabbetje follow the Tapanahony east to its meeting with the Lawa, then fly a low pass over Grand-Santi airfield. Turn south and follow the Lawa upstream, rapids and islands below, to Maripasoula. Cruise 2,500 ft. Maripasoula's paved runway of about 1,200 m lies beside the town on the river; watch for afternoon showers.",
+        "uk": "**Лист 10 — Річковий кордон.** Десятий лист — до крамниці над Лавою, верхньою течією Мароні, що розділяє Суринам і Французьку Гвіану. Тут річка — головна вулиця: довгі видовбані човни з підвісними моторами возять людей, пальне й крам між селами обох берегів.\n\nМарісса йде вздовж Тапанахоні до її злиття з Лавою, робить низький прохід над смугою Гран-Санті на французькому березі й повертає вгору за течією до Марипасули — найбільшого містечка верхньої річки. Крамниця досі працює, її тримає та сама родина, і листа читають уголос усім, хто якраз опинився всередині.\n\n*Навігація:* з Дриєтаббетьє вздовж Тапанахоні на схід до злиття з Лавою, низький прохід над аеродромом Гран-Санті. Далі на південь, угору за течією Лави, над порогами й островами, до Марипасули. Крейсерська висота 2500 футів. Бетонна смуга Марипасули близько 1200 м — поряд із містечком на річці; зважайте на пообідні зливи."
+      }
+    },
+    {
+      "from": "SOOA",
+      "to": "SOOS",
+      "via": [
+        {
+          "name": { "en": "Bellevue de l'Inini", "uk": "Бельвю-де-л'Ініні" },
+          "lat": 3.5406,
+          "lon": -53.5733,
+          "q": "Q2550799"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 11 — The heart of the forest.** The most mysterious envelope is addressed simply *Saül, the gold placer*. Saül is a village in the very centre of French Guiana, born from a gold rush, with no road to the outside world; everything arrives by air. Today it lies inside the Guiana Amazonian Park, and its few inhabitants and the walkers on its forest trails are its whole population. The letter goes to the little town hall.\n\nOn the way Marisa passes the granite domes of Bellevue de l'Inini, among the highest summits of the territory, rising bare above the canopy.\n\n*Navigation:* from Maripasoula fly east over the forest towards the Inini valley; pass the domes of Bellevue de l'Inini beside you, never over them in cloud. Continue east to Saül. Cruise 4,500 ft; the hills reach around 2,800 ft, and there is nowhere to land between the strips. Saül's unpaved strip of about 1,250 m lies in a clearing beside the village; check its surface and land before the afternoon storms.",
+        "uk": "**Лист 11 — Серце лісу.** Найзагадковіший конверт адресовано просто: *Саюль, золотий розсип*. Саюль — село в самому центрі Французької Гвіани, народжене золотою лихоманкою, без жодної дороги до зовнішнього світу; усе прибуває повітрям. Тепер воно лежить у межах Амазонського парку Гвіани, і кілька мешканців та туристи на лісових стежках — це все його населення. Лист потрапляє до маленької мерії.\n\nДорогою Марісса минає гранітні куполи Бельвю-де-л'Ініні — одні з найвищих вершин краю, що голими лобами здіймаються над пологом лісу.\n\n*Навігація:* з Марипасули на схід над лісом у бік долини Ініні; куполи Бельвю-де-л'Ініні обходьте збоку, ніколи не над ними в хмарах. Далі на схід до Саюля. Крейсерська висота 4500 футів; пагорби сягають близько 2800 футів, і між смугами сісти ніде. Ґрунтова смуга Саюля близько 1250 м — на галявині біля села; перевірте покриття й сідайте до пообідніх гроз."
+      }
+    },
+    {
+      "from": "SOOS",
+      "to": "SOOG",
+      "via": [{ "airport": "SOOC", "action": "low-pass", "lat": 3.1728, "lon": -52.336 }],
+      "briefing": {
+        "en": "**Letter 12 — The Oyapock.** The twelfth letter crossed an ocean before it got stuck in Lethem: it was written to a family at Saint-Georges, on the Oyapock river, the border between French Guiana and Brazil. Marisa flies there the long way, over the forest to Camopi, a village at the meeting of the Camopi and Oyapock rivers, then downstream with the river.\n\nAt Saint-Georges the bridge over the Oyapock links France and Brazil — one of the few land borders between the European Union and South America. The family's house is now a guesthouse, and the owner insists on lunch.\n\n*Navigation:* from Saül fly east-south-east over the forest to the Oyapock valley and Camopi; low pass over the strip by the river. Then turn north-east and follow the Oyapock downstream to Saint-Georges, with Brazil on the far bank. Cruise 3,000 ft. Saint-Georges-de-l'Oyapock has a paved runway of about 1,200 m beside the town; the border is the river, so stay on the French side.",
+        "uk": "**Лист 12 — Ояпок.** Дванадцятий лист перетнув океан, перш ніж застряг у Летемі: його написали родині в Сен-Жорж на річці Ояпок — кордоні між Французькою Гвіаною та Бразилією. Марісса летить туди довшим шляхом, над лісом до Камопі — села на злитті річок Камопі й Ояпок, — а тоді вниз за течією.\n\nУ Сен-Жоржі міст через Ояпок з'єднує Францію з Бразилією — це один із небагатьох сухопутних кордонів між Європейським Союзом і Південною Америкою. Будинок родини тепер став гостьовим, і господиня наполягає на обіді.\n\n*Навігація:* із Саюля на схід-південний схід над лісом до долини Ояпоку й Камопі; низький прохід над смугою біля річки. Далі на північний схід уздовж Ояпоку вниз за течією до Сен-Жоржа, Бразилія — на протилежному березі. Крейсерська висота 3000 футів. У Сен-Жорж-де-л'Ояпок бетонна смуга близько 1200 м поряд із містечком; кордон проходить річкою, тож тримайтеся французького боку."
+      }
+    },
+    {
+      "from": "SOOG",
+      "to": "SOCA",
+      "via": [{ "airport": "SOOR", "action": "low-pass", "lat": 4.3135, "lon": -52.1327 }],
+      "briefing": {
+        "en": "**Letter 13 — The capital.** The thirteenth letter is official: a request for a birth certificate addressed to the town hall of Cayenne. The archive clerk finds the answer in a ledger and promises to post it — properly, this time.\n\nMarisa flies north-west over the forest and the wide Approuague river to Régina, a small town on its bank, and then on across the marshes towards Cayenne. The capital of French Guiana sits on a peninsula between two river mouths, with the Atlantic beyond and the hill of Fort Cépérou above the old town.\n\n*Navigation:* from Saint-Georges head north-west over the forest to the Approuague river and fly a low pass over Régina's strip. Then continue north-west over the Kaw marshes and the hills to the coast at Cayenne. Cruise 2,500 ft. Félix Éboué is the main airport of the territory, south of the city: follow controller instructions, expect jet traffic and a long paved runway.",
+        "uk": "**Лист 13 — Столиця.** Тринадцятий лист офіційний: прохання про свідоцтво про народження, адресоване мерії Кайєнни. Архіваріуска знаходить відповідь у реєстрі й обіцяє надіслати її поштою — цього разу як слід.\n\nМарісса летить на північний захід над лісом і широкою річкою Апруаг до Режини — містечка на її березі, — а далі над болотами до Кайєнни. Столиця Французької Гвіани лежить на півострові між двома гирлами річок, за нею Атлантика, а над старим містом здіймається пагорб форту Сеперу.\n\n*Навігація:* із Сен-Жоржа на північний захід над лісом до річки Апруаг, низький прохід над смугою Режини. Далі на північний захід над болотами Каву й пагорбами до узбережжя біля Кайєнни. Крейсерська висота 2500 футів. Фелікс-Ебуе — головний аеропорт краю, на південь від міста: виконуйте вказівки диспетчера, чекайте реактивних літаків і довгої бетонної смуги."
+      }
+    },
+    {
+      "from": "SOCA",
+      "to": "SOOM",
+      "via": [
+        {
+          "name": { "en": "Île Royale", "uk": "Острів Руаяль" },
+          "lat": 5.2872,
+          "lon": -52.5889,
+          "q": "Q2633190"
+        },
+        {
+          "name": { "en": "Devil's Island", "uk": "Острів Диявола" },
+          "lat": 5.2939,
+          "lon": -52.5833,
+          "q": "Q220385"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 14 — The end of the line.** The last letter is addressed to the post office of Saint-Laurent-du-Maroni, from a boy who asks for stamps for his collection. Marisa decides to bring the empty mailbag there too.\n\nOn the way she passes Kourou, where the Guiana Space Centre has launched Ariane rockets since 1979, and the Îles du Salut offshore. These three green islands held the harshest part of the penal colony; Captain Alfred Dreyfus was imprisoned on Devil's Island from 1895 to 1899. The convicts first landed at Saint-Laurent, at the Camp de la Transportation; the penal colony was closed in the 1950s. Today the camp is a museum — and it gladly accepts a mailbag.\n\n*Navigation:* from Félix Éboué fly west-north-west along the coast, keep clear of the space centre's restricted areas around Kourou, and circle the Îles du Salut at 1,500 ft. Then follow the coast west, past Iracoubo and Mana, to the Maroni river and Saint-Laurent. Cruise 2,500 ft. Saint-Laurent's paved runway lies beside the town on the river.",
+        "uk": "**Лист 14 — Кінець маршруту.** Останній лист адресовано пошті Сен-Лоран-дю-Мароні: хлопчик просить марок для своєї колекції. Марісса вирішує відвезти туди й порожню поштову торбу.\n\nДорогою вона минає Куру, де Гвіанський космічний центр запускає ракети «Аріан» від 1979 року, і Острови Порятунку в морі. На цих трьох зелених островах була найсуворіша частина каторги; капітана Альфреда Дрейфуса тримали на Острові Диявола з 1895 до 1899 року. Каторжники спершу висаджувалися в Сен-Лорані, у Таборі транспортації; каторгу закрили в 1950-х. Тепер табір став музеєм — і охоче приймає поштову торбу.\n\n*Навігація:* з Фелікс-Ебуе на захід-північний захід уздовж узбережжя; тримайтеся подалі від заборонених зон космодрому довкола Куру й зробіть коло над Островами Порятунку на 1500 футах. Далі вздовж берега на захід, повз Іракубо й Ману, до річки Мароні й Сен-Лорана. Крейсерська висота 2500 футів. Бетонна смуга Сен-Лорана — поряд із містом на річці."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kaieteur_Falls",
+    "https://en.wikipedia.org/wiki/Devil%27s_Island",
+    "https://en.wikipedia.org/wiki/Brokopondo_Reservoir",
+    "https://en.wikipedia.org/wiki/Historic_Inner_City_of_Paramaribo"
+  ]
+}

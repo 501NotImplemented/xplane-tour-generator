@@ -1,0 +1,199 @@
+{
+  "id": "world-vfr-pf",
+  "countries": ["PF"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "French Polynesia: Landfall — A Film Crew Chasing First Sightings",
+    "uk": "Французька Полінезія: «Берег на обрії» — знімальна група шукає перші зустрічі з землею"
+  },
+  "summary": {
+    "en": "A small documentary crew has three weeks and one chartered turboprop to film a story about landfall: the moment a traveller first sees an island rise from the sea. Thirteen legs from the green spires of the Marquesas over the atolls of the Tuamotu, where the Kon-Tiki raft ended its voyage, to Tahiti, Point Venus and the lagoon of Bora Bora.",
+    "uk": "Невелика документальна група має три тижні й один зафрахтований турбогвинтовий літак, щоб зняти фільм про перший берег — мить, коли мандрівник бачить, як з океану виростає острів. Тринадцять етапів від зелених шпилів Маркізьких островів над атолами Туамоту, де скінчив свою подорож пліт «Кон-Тікі», до Таїті, мису Венери й лагуни Бора-Бора."
+  },
+  "story": {
+    "en": "Director Claire Moreau has wanted to make this film for ten years. Its working title is *Landfall*, and its idea is simple: every island in the eastern Pacific was once seen for the first time by someone standing on a deck, a raft or a canoe, and the people who found them carried that moment home as a story. Claire wants to film the moment from the air, as the camera sees a speck on the horizon turn into reefs, palms and mountains.\n\nHer crew is three people and a lot of hard cases: Claire herself, sound recordist Malia Tetuanui from Papeete, and camera operator Joe Kalani, who gets airsick on boats but never in aeroplanes. Their pilot is Teva Lenoir, who learned to fly ferrying freight between the atolls and knows every reef pass by its colour.\n\nThe shooting script follows the history of arrivals in rough order. It starts in the Marquesas, among the first islands of eastern Polynesia to be settled, where Herman Melville jumped ship in 1842 and Paul Gauguin painted his last canvases. It then runs south-west with the route of Thor Heyerdahl's balsa raft *Kon-Tiki*, which sighted Puka-Puka, sailed past Angatau and was wrecked on the reef of Raroia in August 1947. It crosses the low atolls of the Tuamotu, whose lagoons look green from the sky, to Tahiti, where James Cook watched the transit of Venus in 1769, and ends in the Leeward Islands, at the sacred marae of Raiatea and the old wartime runway of Bora Bora.\n\nThirteen legs, some of them long hops over open ocean. Every briefing is a scene of the film: fly it, find the island before the camera does, and help Claire get her landfall.",
+    "uk": "Режисерка Клер Моро мріє зняти цей фільм уже десять років. Його робоча назва — «Берег на обрії», а задум простий: кожен острів на сході Тихого океану колись уперше побачила людина на палубі, на плоту чи в каное, і ті, хто його знайшов, переказували цю мить як легенду. Клер хоче зняти цю мить із повітря — так, як камера бачить, що цятка на обрії перетворюється на рифи, пальми й гори.\n\nУ групі троє людей і гора кофрів: сама Клер, звукорежисерка Малія Тетуануї з Папеете та оператор Джо Калані, якого заколисує на човнах, але ніколи — в літаку. Пілот — Тева Ленуар: він навчився літати, возячи вантажі між атолами, і впізнає кожен прохід у рифі за кольором води.\n\nСценарій іде за історією прибуттів приблизно по черзі. Він починається на Маркізьких островах — одних із перших заселених островів східної Полінезії, де 1842 року втік із корабля Герман Мелвілл, а Поль Ґоґен написав свої останні полотна. Далі — на південний захід, маршрутом бальсового плоту Тура Хеєрдала «Кон-Тікі», який побачив Пука-Пука, пройшов повз Ангатау й розбився на рифі Рароя в серпні 1947 року. Потім — над низькими атолами Туамоту, чиї лагуни з неба здаються зеленими, до Таїті, де 1769 року Джеймс Кук спостерігав проходження Венери, і насамкінець — Підвітряні острови, священний марае Раіатеа та стара воєнна смуга Бора-Бора.\n\nТринадцять етапів, деякі з них — довгі перельоти над відкритим океаном. Кожен брифінг — сцена фільму: пролетіть її, знайдіть острів раніше за камеру й допоможіть Клер зняти її перший берег."
+  },
+  "legs": [
+    {
+      "from": "NTMD",
+      "to": "NTMU",
+      "via": [
+        {
+          "name": { "en": "Vaipo Waterfall", "uk": "Водоспад Ваїпо" },
+          "lat": -8.907,
+          "lon": -140.166,
+          "q": "Q37318"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The deserter's island.** The film opens on Nuku Hiva, the largest of the Marquesas. In 1842 a young American sailor named Herman Melville deserted his whaling ship here and spent weeks in the Taipivai valley; four years later the adventure became his first book, *Typee*. Claire wants the opening shot to be a valley that swallows a ship's horizon, and Joe gets it over the Hakaui valley, where the Vaipo waterfall drops down a sheer wall, one of the tallest falls in French Polynesia.\n\nThen a short hop east to Ua Huka, a dry, wind-swept island known for the wild horses that roam its hills.\n\n*Navigation:* from Nuku Hiva's airport on the island's dry north-western plateau, fly south across the island to the Hakaui valley west of Taiohae Bay and pass beside the waterfall, keeping well clear of the ridges. Then head east over open water to Ua Huka. Cruise 3,000 ft over the island, lower over the sea. Ua Huka's runway is short (about 750 m) and sits on a hillside near the coast; expect gusts and a sloping approach.",
+        "uk": "**Сцена 1 — Острів утікача.** Фільм починається на Нуку-Хіві, найбільшому з Маркізьких островів. 1842 року молодий американський моряк Герман Мелвілл утік тут зі свого китобійного судна й кілька тижнів прожив у долині Таїпіваї; за чотири роки ця пригода стала його першою книжкою — «Тайпі». Клер хоче, щоб перший кадр показав долину, яка ковтає обрій корабля, і Джо знімає його над долиною Гакауї, де водоспад Ваїпо падає з прямовисної стіни — один із найвищих водоспадів Французької Полінезії.\n\nДалі — короткий перескок на схід, до Уа-Гуки, сухого, обвітреного острова, відомого дикими кіньми, що блукають його пагорбами.\n\n*Навігація:* з аеропорту Нуку-Хіви на сухому північно-західному плато летіть на південь через острів до долини Гакауї на захід від затоки Таїохае і пройдіть збоку від водоспаду, тримаючись подалі від хребтів. Потім курс на схід над відкритою водою до Уа-Гуки. Крейсерська висота 3000 футів над островом, нижче над морем. Смуга Уа-Гуки коротка (близько 750 м) і лежить на схилі біля берега; чекайте поривів і похилого заходу."
+      }
+    },
+    {
+      "from": "NTMU",
+      "to": "NTMP",
+      "via": [
+        {
+          "name": { "en": "Ua Pou", "uk": "Уа-Поу" },
+          "lat": -9.4,
+          "lon": -140.0667,
+          "q": "Q614645"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The cathedral of stone.** Malia records the wind on Ua Huka's ridge for twenty minutes before Claire lets anyone board. \"Every island has its own voice,\" she says, and she is right: Ua Huka hisses, while the next island seems to hum. Ua Pou rises from the sea as a cluster of basalt spires, volcanic plugs left standing after the softer rock around them wore away. Seen from the north at dawn they look like the towers of a cathedral, and that is exactly the image the script asks for: the first sight of land that does not look like land at all.\n\nTeva flies a wide arc so Joe can film the spires against the light, then lands on the island's short strip.\n\n*Navigation:* head south-west across the channel, passing the south coast of Nuku Hiva on your right. Fly around the southern side of Ua Pou, keeping the spires beside you and never over them; clouds often cap the peaks. Cruise 3,500 ft. Ua Pou's runway is short (about 820 m) and lies between hills on the north coast; plan a careful, stabilised approach.",
+        "uk": "**Сцена 2 — Кам'яний собор.** Малія двадцять хвилин записує вітер на хребті Уа-Гуки, і лише тоді Клер дозволяє всім сідати в літак. «Кожен острів має свій голос», — каже вона, і має рацію: Уа-Гука шипить, а наступний острів ніби гуде. Уа-Поу виростає з моря жмутом базальтових шпилів — вулканічних пробок, що залишилися стояти, коли м'якша порода довкола них вивітрилася. На світанку з півночі вони схожі на вежі собору, і саме такого кадру вимагає сценарій: перший погляд на землю, що зовсім не схожа на землю.\n\nТева йде широкою дугою, щоб Джо зняв шпилі проти світла, а тоді сідає на коротку смугу острова.\n\n*Навігація:* курс на південний захід через протоку, південний берег Нуку-Хіви лишається праворуч. Обійдіть Уа-Поу з півдня, тримаючи шпилі збоку від себе, ніколи не над ними; вершини часто вкриті хмарами. Крейсерська висота 3500 футів. Смуга Уа-Поу коротка (близько 820 м) і лежить між пагорбами на північному березі; плануйте обережний, стабілізований захід."
+      }
+    },
+    {
+      "from": "NTMP",
+      "to": "NTMN",
+      "via": [
+        {
+          "name": { "en": "Tahuata", "uk": "Тауата" },
+          "lat": -9.9333,
+          "lon": -139.1,
+          "q": "Q572723"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The painter's last harbour.** Hiva Oa is the island of artists. Paul Gauguin spent his last years in the village of Atuona and died there in 1903; he lies in the Calvary cemetery on the hill above the bay. The Belgian singer Jacques Brel, who flew his own aeroplane between the Marquesas islands in the 1970s, is buried a few steps away. Claire wants to come in the way an old schooner would, through the narrow Bordelais Channel between Hiva Oa and its small neighbour Tahuata, and show Atuona's bay opening up behind the headland.\n\nJoe straps in by the open window; Malia guards the tape boxes.\n\n*Navigation:* a long leg south-east over open sea from Ua Pou. Pick up Tahuata ahead, pass along its western side and turn north-east through the channel towards Hiva Oa. Cruise 4,500 ft over water, then descend beside the island. Hiva Oa's airport sits on a high ridge above Atuona; expect turbulence from the mountains and a runway that seems to end in the sky.",
+        "uk": "**Сцена 3 — Остання гавань художника.** Хіва-Оа — острів митців. Поль Ґоґен прожив останні роки в селищі Атуона і помер тут 1903 року; він похований на цвинтарі Кальварії на пагорбі над затокою. За кілька кроків від нього лежить бельгійський співак Жак Брель, який у 1970-х сам літав на власному літаку між Маркізькими островами. Клер хоче зайти так, як заходила б стара шхуна, — вузькою протокою Бордле між Хіва-Оа та її маленьким сусідом Тауатою, щоб затока Атуони відкрилася за мисом.\n\nДжо пристібається біля відчиненого вікна; Малія стереже коробки з записами.\n\n*Навігація:* довгий етап на південний схід над відкритим морем від Уа-Поу. Знайдіть попереду Тауату, пройдіть уздовж її західного берега й поверніть на північний схід протокою до Хіва-Оа. Крейсерська висота 4500 футів над водою, зниження — збоку від острова. Аеропорт Хіва-Оа стоїть на високому хребті над Атуоною; чекайте турбулентності від гір і смуги, що ніби обривається в небо."
+      }
+    },
+    {
+      "from": "NTMN",
+      "to": "NTGP",
+      "via": [
+        {
+          "name": { "en": "Fatu Hiva", "uk": "Фату-Хіва" },
+          "lat": -10.4856,
+          "lon": -138.65,
+          "q": "Q632061"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — Where the raft was born.** In 1937 a young Norwegian, Thor Heyerdahl, and his wife Liv came to Fatu Hiva to live for a year as far from modern life as they could. Listening to the island's stories, Heyerdahl began to think about how people had crossed the Pacific, an idea that ten years later put him on a balsa raft. So the film's longest hop starts here: a last look at Fatu Hiva's green cliffs and the Bay of Virgins at Hanavave, then 260 NM of empty ocean towards Puka-Puka, the first land the *Kon-Tiki* crew saw after more than three months at sea.\n\nClaire asks Teva to say nothing when the atoll appears. She wants the crew's real reaction on tape.\n\n*Navigation:* from Hiva Oa fly south to Fatu Hiva and pass along its western coast, keeping the cliffs beside you. Then set course south-west over open ocean and cruise at 8,000–10,000 ft; check fuel and winds before departure. Puka-Puka is a low, narrow atoll that appears very late; the runway lies on its coral rim, with water at both ends.",
+        "uk": "**Сцена 4 — Де народився пліт.** 1937 року молодий норвежець Тур Хеєрдал зі своєю дружиною Лів приїхав на Фату-Хіву, щоб прожити рік якомога далі від сучасного життя. Слухаючи перекази острів'ян, Хеєрдал почав думати про те, як люди перетнули Тихий океан, — і за десять років ця думка привела його на бальсовий пліт. Тож найдовший переліт фільму починається тут: останній погляд на зелені скелі Фату-Хіви та Затоку Дів у Ганававе, а тоді 260 миль порожнього океану до Пука-Пука — першої землі, яку побачила команда «Кон-Тікі» після понад трьох місяців у морі.\n\nКлер просить Теву мовчати, коли з'явиться атол. Їй потрібна справжня реакція групи на плівці.\n\n*Навігація:* з Хіва-Оа летіть на південь до Фату-Хіви й пройдіть уздовж її західного берега, тримаючи скелі збоку. Потім курс на південний захід над відкритим океаном, крейсерська висота 8000–10 000 футів; перед вильотом перевірте пальне й вітер. Пука-Пука — низький вузький атол, що з'являється дуже пізно; смуга лежить на кораловому обідку, з водою з обох кінців."
+      }
+    },
+    {
+      "from": "NTGP",
+      "to": "NTGB",
+      "via": [{ "airport": "NTKH", "action": "low-pass", "lat": -15.9922, "lon": -140.1647 }],
+      "briefing": {
+        "en": "**Scene 5 — The island they could not reach.** The *Kon-Tiki* drifted past Puka-Puka at the end of July 1947, too far to land. A few days later the six men reached Angatau, today called Fangatau, and even spoke briefly with islanders, but the raft could not get through the surf on the reef and the current carried them on. Claire calls this the saddest scene in the film: land so close you can smell it.\n\nTeva gives her an approach the raft never had. He swings south past the tiny atoll of Fakahina for a low pass, then lines up on Fangatau's runway, while Joe films the surf breaking white on the outer reef.\n\n*Navigation:* fly south-west over open sea to Fakahina and make a low pass along its runway (no lower than 500 ft over the village), then turn west-north-west to Fangatau. Cruise 5,500 ft. Both atolls are flat and only a few metres high; navigate by heading and time, and look for the colour change of the lagoons. Fangatau's runway is paved and lies along the atoll's rim.",
+        "uk": "**Сцена 5 — Острів, до якого не дісталися.** «Кон-Тікі» пропливав повз Пука-Пука наприкінці липня 1947 року — надто далеко, щоб пристати. За кілька днів шестеро чоловіків дісталися Ангатау, що нині зветься Фангатау, навіть ненадовго перемовилися з острів'янами, але пліт не зміг пройти крізь прибій на рифі, і течія понесла їх далі. Клер називає це найсумнішою сценою фільму: земля так близько, що чуєш її запах.\n\nТева дарує їй захід, якого пліт так і не мав. Він відхиляється на південь до крихітного атола Факахіна, проходить над ним на малій висоті, а тоді виходить на смугу Фангатау, поки Джо знімає білий прибій на зовнішньому рифі.\n\n*Навігація:* летіть на південний захід над відкритим морем до Факахіни й пройдіть уздовж її смуги на малій висоті (не нижче 500 футів над селищем), тоді курс на захід-північний захід до Фангатау. Крейсерська висота 5500 футів. Обидва атоли пласкі, заввишки лише кілька метрів; орієнтуйтеся за курсом і часом і виглядайте зміну кольору лагун. Смуга Фангатау бетонна й тягнеться вздовж обідка атола."
+      }
+    },
+    {
+      "from": "NTGB",
+      "to": "NTKO",
+      "via": [{ "airport": "NTKM", "action": "low-pass", "lat": -15.8556, "lon": -142.2683 }],
+      "briefing": {
+        "en": "**Scene 6 — The reef of Raroia.** On 7 August 1947, after 101 days at sea, the *Kon-Tiki* was driven onto the reef of Raroia. The raft was wrecked but all six men waded ashore safely onto a small uninhabited islet, where islanders from the inhabited side of the atoll later found them. The raft itself was later taken back to Norway and stands in a museum in Oslo.\n\nThis is the heart of the film. Malia records the reef from the air, a long low roar; Joe films the islets on the eastern rim; Claire, for once, says nothing at all.\n\n*Navigation:* fly west over open sea to Takume, the atoll just north-east of Raroia, and make a low pass along its runway, then continue south-west along the chain to Raroia. Cruise 4,500 ft, descend to 1,500 ft for the reef shots. Raroia's runway is paved and short-to-medium; watch for birds over the lagoon edge.",
+        "uk": "**Сцена 6 — Риф Рароя.** 7 серпня 1947 року, після 101 дня в морі, «Кон-Тікі» викинуло на риф Рароя. Пліт розбився, але всі шестеро чоловіків вибрели на берег маленького безлюдного острівця, де згодом їх знайшли острів'яни з населеного боку атола. Сам пліт згодом перевезли до Норвегії, і тепер він стоїть у музеї в Осло.\n\nЦе серце фільму. Малія записує риф із повітря — довгий низький гул; Джо знімає острівці на східному обідку; Клер — уперше — не каже нічого.\n\n*Навігація:* летіть на захід над відкритим морем до Такуме — атола трохи на північний схід від Рароя — і пройдіть на малій висоті вздовж його смуги, тоді продовжуйте вздовж ланцюжка на південний захід до Рароя. Крейсерська висота 4500 футів, для зйомки рифу знижуйтеся до 1500 футів. Смуга Рароя бетонна, коротка-середня; стежте за птахами над краєм лагуни."
+      }
+    },
+    {
+      "from": "NTKO",
+      "to": "NTGM",
+      "via": [
+        { "name": { "en": "Taenga atoll", "uk": "Атол Таенга" }, "lat": -16.35, "lon": -143.12 }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — A necklace in the sea.** With the *Kon-Tiki* chapter in the can, the film turns to the atolls themselves. Teva explains them to the camera: each is the rim of a reef that once grew around a volcanic island; the island sank long ago, and the reef kept growing towards the light. What is left is a ring of coral islets around a lagoon, sometimes tens of kilometres wide.\n\nThe Tuamotu are the largest chain of atolls in the world, and from 4,000 ft they look like a necklace someone dropped in the sea. Joe films Taenga's ring on the way, then the long lagoon of Makemo, where pearl farms float like dots on the water.\n\n*Navigation:* head south-west over open sea, passing the small atoll of Taenga on the way, then follow the long northern rim of Makemo to its airport near the main village at the eastern end. Cruise 4,000 ft. The lagoons are your landmarks: dark-blue ocean outside, turquoise water inside. Makemo's runway is paved and about 1,500 m long.",
+        "uk": "**Сцена 7 — Намисто в морі.** Коли розділ «Кон-Тікі» знято, фільм звертається до самих атолів. Тева пояснює їх у камеру: кожен атол — це обідок рифу, що колись виріс довкола вулканічного острова; острів давно занурився, а риф і далі ріс до світла. Лишилося кільце коралових острівців довкола лагуни, часом завширшки в десятки кілометрів.\n\nТуамоту — найбільший ланцюг атолів у світі, і з 4000 футів вони схожі на намисто, яке хтось упустив у море. Джо знімає дорогою кільце Таенги, а тоді довгу лагуну Макемо, де перлинні ферми плавають на воді, мов цятки.\n\n*Навігація:* курс на південний захід над відкритим морем повз невеликий атол Таенга, далі вздовж довгого північного обідка Макемо до аеропорту біля головного селища на східному кінці. Крейсерська висота 4000 футів. Лагуни — ваші орієнтири: темно-синій океан зовні, бірюзова вода всередині. Смуга Макемо бетонна, близько 1500 м."
+      }
+    },
+    {
+      "from": "NTGM",
+      "to": "NTGF",
+      "via": [{ "airport": "NTKT", "action": "low-pass", "lat": -16.3394, "lon": -144.4031 }],
+      "briefing": {
+        "en": "**Scene 8 — The wall of sharks.** Malia grew up hearing about Fakarava from her uncle, a diver. The atoll and its neighbours form a UNESCO biosphere reserve, and its southern pass, Tumakohua, is famous for the hundreds of grey reef sharks that gather in the current. Claire wants an aerial of the pass at slack water, when the lagoon and the ocean meet in a line of colour.\n\nOn the way Teva drops down for a low pass over Katiu, and the village children run along the runway waving at the aeroplane, which is the shot Joe likes best of the whole day.\n\n*Navigation:* fly west over open sea to Katiu and make a low pass along its runway, then continue west to the big rectangular atoll of Fakarava. Cruise 4,500 ft. If you have time, fly down the eastern rim to look at the southern pass from 2,000 ft, then return north. Fakarava's airport is near the northern Garuae pass, the widest pass in the Tuamotu; the runway is paved, about 1,400 m.",
+        "uk": "**Сцена 8 — Стіна акул.** Малія з дитинства чула про Факараву від дядька-дайвера. Атол і його сусіди утворюють біосферний заповідник ЮНЕСКО, а його південний прохід Тумакохуа славиться сотнями сірих рифових акул, що збираються в течії. Клер хоче зняти прохід з повітря під час стоячої води, коли лагуна й океан сходяться в одну кольорову лінію.\n\nДорогою Тева знижується, щоб пройти над Катіу, і сільські діти біжать уздовж смуги, махаючи літакові, — найкращий кадр дня, на думку Джо.\n\n*Навігація:* летіть на захід над відкритим морем до Катіу й пройдіть на малій висоті вздовж смуги, далі на захід до великого прямокутного атола Факарава. Крейсерська висота 4500 футів. Якщо є час, пролетіть уздовж східного обідка, подивіться на південний прохід із 2000 футів і поверніться на північ. Аеропорт Факарави — біля північного проходу Гаруае, найширшого на Туамоту; смуга бетонна, близько 1400 м."
+      }
+    },
+    {
+      "from": "NTGF",
+      "to": "NTTG",
+      "via": [{ "airport": "NTGU", "action": "low-pass", "lat": -15.2464, "lon": -146.6203 }],
+      "briefing": {
+        "en": "**Scene 9 — The endless lagoon.** Rangiroa is one of the largest atolls in the world: its lagoon is so wide that from one shore you cannot see the other. Teva calls it \"the sea inside the sea\". For the film it is the perfect counterpoint to the Marquesas: no peaks, no valleys, just a thin line of palms drawn around a sky-coloured lake. In Tiputa pass, near the airport, dolphins often play in the tidal current.\n\nOn the way the crew passes the atolls of Apataki and Arutua, and Joe, who has not been airsick once, begins to talk about learning to fly.\n\n*Navigation:* head north-west over open sea, keeping the atolls of Toau and Apataki on your left, and make a low pass over Arutua's runway. Then continue north-west to Rangiroa and fly along its northern rim to the airport between the Avatoru and Tiputa passes. Cruise 4,500 ft. Rangiroa's runway is paved, about 1,500 m, with the lagoon on one side and the ocean on the other.",
+        "uk": "**Сцена 9 — Безкрая лагуна.** Рангіроа — один із найбільших атолів світу: його лагуна така широка, що з одного берега не видно іншого. Тева називає її «морем у морі». Для фільму це ідеальний контрапункт до Маркізьких островів: ні вершин, ні долин, лише тонка лінія пальм довкола озера кольору неба. У проході Тіпута біля аеропорту в припливній течії часто граються дельфіни.\n\nДорогою група минає атоли Апатакі й Арутуа, а Джо, якого ще жодного разу не заколисало, починає говорити про те, щоб навчитися літати.\n\n*Навігація:* курс на північний захід над відкритим морем, атоли Тоау й Апатакі ліворуч; пройдіть на малій висоті над смугою Арутуа. Далі на північний захід до Рангіроа і вздовж її північного обідка до аеропорту між проходами Аватору й Тіпута. Крейсерська висота 4500 футів. Смуга Рангіроа бетонна, близько 1500 м: з одного боку лагуна, з іншого — океан."
+      }
+    },
+    {
+      "from": "NTTG",
+      "to": "NTGC",
+      "via": [
+        {
+          "name": {
+            "en": "Rangiroa lagoon, western rim",
+            "uk": "Лагуна Рангіроа, західний обідок"
+          },
+          "lat": -15.05,
+          "lon": -147.85
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — Pink sand.** A short hop, and a rest day. Tikehau, Rangiroa's small neighbour, is known for beaches of pinkish sand made of crushed coral and shell, and for a lagoon full of fish. Claire gives the crew the afternoon off, which in a film crew means that Joe films the sunset anyway and Malia records the sound of the lagoon at night for the closing credits.\n\nTeva uses the spare time to check the long leg to Tahiti: open water, a lot of it, and then the mountains.\n\n*Navigation:* climb out over Rangiroa's lagoon and follow its western rim, then cross the short stretch of open sea to Tikehau, a round atoll to the west. Cruise 2,500 ft. Tikehau's runway is paved, about 1,300 m, on the southern rim near the village of Tuherahera; expect crosswind from the trade winds.",
+        "uk": "**Сцена 10 — Рожевий пісок.** Короткий переліт і день відпочинку. Тікегау, невеликий сусід Рангіроа, відомий пляжами рожевуватого піску з подрібнених коралів і черепашок і лагуною, повною риби. Клер дає групі вільний день, а це у знімальній групі означає, що Джо все одно знімає захід сонця, а Малія вночі записує звук лагуни для фінальних титрів.\n\nТева використовує вільний час, щоб підготувати довгий етап до Таїті: відкрита вода, багато води, а тоді гори.\n\n*Навігація:* після зльоту пройдіть над лагуною Рангіроа вздовж її західного обідка, далі перетніть невелику ділянку відкритого моря до Тікегау — круглого атола на заході. Крейсерська висота 2500 футів. Смуга Тікегау бетонна, близько 1300 м, на південному обідку біля селища Тугерагера; чекайте бокового вітру від пасатів."
+      }
+    },
+    {
+      "from": "NTGC",
+      "to": "NTTM",
+      "via": [
+        { "airport": "NTTE", "action": "low-pass", "lat": -17.0147, "lon": -149.5889 },
+        { "name": { "en": "Point Venus", "uk": "Мис Венери" }, "lat": -17.4953, "lon": -149.495 }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — The astronomer's beach.** The film's European chapter begins at Point Venus on Tahiti's north coast. Samuel Wallis's ship anchored in Matavai Bay in 1767, and two years later James Cook set up an observatory on this black-sand point to watch the transit of Venus on 3 June 1769, part of a worldwide effort to measure the distance to the Sun. In 1788 William Bligh's *Bounty* anchored in the same bay to collect breadfruit plants.\n\nOn the way the crew passes Tetiaroa, the atoll north of Tahiti that was once a retreat of Tahitian chiefs, and then Tahiti itself grows out of the haze: the first high island since the Marquesas.\n\n*Navigation:* a long leg south-west over open ocean. Make a low pass over Tetiaroa's airstrip, then continue south to Point Venus with its white lighthouse, and turn west along the coast past Papeete to Moorea. Cruise 6,500 ft over the sea, 2,000 ft along the coast; stay clear of Faa'a's approach and talk to Tahiti control. Moorea's runway is on the island's north-eastern point, facing Tahiti.",
+        "uk": "**Сцена 11 — Пляж астронома.** Європейський розділ фільму починається на мисі Венери на північному березі Таїті. Корабель Семюела Волліса став на якір у затоці Матаваї 1767 року, а за два роки Джеймс Кук облаштував на цьому мисі з чорним піском обсерваторію, щоб 3 червня 1769 року спостерігати проходження Венери — частину всесвітньої спроби виміряти відстань до Сонця. 1788 року в тій самій затоці став на якір «Баунті» Вільяма Блая — по саджанці хлібного дерева.\n\nДорогою група минає Тетіароа — атол на північ від Таїті, колишній прихисток таїтянських вождів, а тоді з імли виростає сам Таїті — перший високий острів після Маркізьких.\n\n*Навігація:* довгий етап на південний захід над відкритим океаном. Пройдіть на малій висоті над смугою Тетіароа, далі на південь до мису Венери з білим маяком і поверніть на захід уздовж берега повз Папеете до Муреа. Крейсерська висота 6500 футів над морем, 2000 футів уздовж берега; тримайтеся осторонь заходу на Фааа і вийдіть на зв'язок із диспетчером Таїті. Смуга Муреа — на північно-східному мисі острова, навпроти Таїті."
+      }
+    },
+    {
+      "from": "NTTM",
+      "to": "NTTH",
+      "via": [
+        {
+          "name": { "en": "Mount Tohivea", "uk": "Гора Тохівеа" },
+          "lat": -17.55,
+          "lon": -149.8167,
+          "q": "Q1945450"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 12 — The garden island.** Moorea is the island every postcard of Tahiti shows from the other side: jagged green peaks, with Mount Tohivea the highest of them, and two deep bays cut into the north coast, Cook's Bay and Opunohu. Claire films Moorea from the air at first light and then sends the crew north-west to Huahine, the quietest of the Society Islands, where the stone marae of Maeva line the shore of a lake.\n\nMalia, who has family on Huahine, is the only one who stays awake on the flight.\n\n*Navigation:* climb out of Moorea, pass along the island's south-eastern side beside Mount Tohivea, staying clear of the peaks, then set course north-west over open sea to Huahine. Cruise 4,500 ft. Huahine is two islands joined inside one reef, Huahine Nui and Huahine Iti; the airport lies on the northern tip of Huahine Nui, beside the lagoon.",
+        "uk": "**Сцена 12 — Острів-сад.** Муреа — той острів, який кожна листівка з Таїті показує з іншого боку: зубчасті зелені вершини, найвища з яких — гора Тохівеа, і дві глибокі затоки, врізані в північний берег, — затока Кука й Опуногу. Клер знімає Муреа з повітря на світанку, а тоді відправляє групу на північний захід, до Гуагіне — найтихішого з островів Товариства, де вздовж берега озера стоять кам'яні марае Маеви.\n\nМалія, у якої на Гуагіне рідня, — єдина, хто не спить під час перельоту.\n\n*Навігація:* після зльоту з Муреа пройдіть уздовж південно-східного боку острова, збоку від гори Тохівеа, тримаючись подалі від вершин, далі курс на північний захід над відкритим морем до Гуагіне. Крейсерська висота 4500 футів. Гуагіне — це два острови в межах одного рифу, Гуагіне-Нуї та Гуагіне-Іті; аеропорт — на північному краю Гуагіне-Нуї, біля лагуни."
+      }
+    },
+    {
+      "from": "NTTH",
+      "to": "NTTB",
+      "via": [
+        {
+          "name": { "en": "Raiatea", "uk": "Раіатеа" },
+          "lat": -16.82,
+          "lon": -151.44,
+          "q": "Q847008"
+        },
+        { "name": { "en": "Tahaa", "uk": "Тахаа" }, "lat": -16.61, "lon": -151.5, "q": "Q1686674" }
+      ],
+      "briefing": {
+        "en": "**Scene 13 — The first and the last landfall.** The film ends where many Polynesian stories begin. Raiatea, once called Havai'i, was a sacred centre of eastern Polynesia, and the great marae of Taputapuatea on its south-eastern coast, a UNESCO World Heritage site since 2017, was where voyaging canoes set out and returned. Next to it, inside the same lagoon, lies Tahaa, the vanilla island.\n\nThe last landing is Bora Bora. During the Second World War the United States built a supply base here and an airfield on the motu of the northern reef, opened in 1943; after the war long-haul airliners landed here, until Faa'a opened on Tahiti in 1960. Claire's final shot is Mount Otemanu above the lagoon, filmed as the wheels touch down. *Landfall* is in the can.\n\n*Navigation:* fly west over open sea to Raiatea, pass along its eastern coast, then turn north over Tahaa's lagoon and cross to Bora Bora. Cruise 3,000 ft. The airport lies on Motu Mute, a reef islet north of the main island; the runway is paved, with water all around, and passengers continue to the main island by boat.",
+        "uk": "**Сцена 13 — Перший і останній берег.** Фільм закінчується там, де починається багато полінезійських легенд. Раіатеа, що колись звалася Гаваїї, була священним осередком східної Полінезії, а великий марае Тапутапуатеа на її південно-східному березі — з 2017 року об'єкт Світової спадщини ЮНЕСКО — був місцем, звідки вирушали й куди поверталися мореплавні каное. Поруч, у тій самій лагуні, лежить Тахаа — ванільний острів.\n\nОстання посадка — Бора-Бора. Під час Другої світової війни Сполучені Штати збудували тут базу постачання й аеродром на моту північного рифу, відкритий 1943 року; після війни сюди прилітали далекомагістральні лайнери, аж поки 1960 року на Таїті не відкрився Фааа. Останній кадр Клер — гора Отеману над лагуною, знята в мить, коли колеса торкаються смуги. «Берег на обрії» знято.\n\n*Навігація:* летіть на захід над відкритим морем до Раіатеа, пройдіть уздовж її східного берега, тоді поверніть на північ над лагуною Тахаа й перетніть протоку до Бора-Бора. Крейсерська висота 3000 футів. Аеропорт — на Моту-Муте, рифовому острівці на північ від головного острова; смуга бетонна, довкола вода, а пасажири добираються на головний острів човном."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kon-Tiki_expedition",
+    "https://en.wikipedia.org/wiki/Bora_Bora_Airport"
+  ]
+}

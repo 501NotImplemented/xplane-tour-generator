@@ -1,0 +1,157 @@
+{
+  "id": "world-vfr-wf",
+  "countries": ["WF", "FJ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Wallis, Futuna and Fiji: Counting the Colours of the Reef",
+    "uk": "Волліс, Футуна і Фіджі: перелік кольорів рифу"
+  },
+  "summary": {
+    "en": "After a hot summer, a reef scientist from Suva and a pilot from Wallis fly a low-level survey to photograph the coral from the air. Eleven legs from the lagoon of Wallis and the mountains of Futuna across the 180th meridian into Fiji — through the Lau Islands, the old capital Levuka, the Yasawas and around Viti Levu to the Great Astrolabe Reef.",
+    "uk": "Після спекотного літа дослідниця рифів із Суви й пілот із Волліса вирушають на низьковисотну зйомку, щоб сфотографувати корали з повітря. Одинадцять етапів від лагуни Волліса й гір Футуни через 180-й меридіан на Фіджі — островами Лау, старою столицею Левукою, Ясавами й довкола Віті-Леву до Великого рифу Астролябії."
+  },
+  "story": {
+    "en": "Every reef has a colour when it is healthy: brown, green, purple, gold. When the sea grows too warm for too long, the corals turn white, and if the heat does not pass, they die. Dr Litia Rokovou has spent twenty years diving on the reefs of Fiji, and after a summer of record-warm water she wants to see as many of them as she can before the next one — not from a boat, one reef at a time, but from the air.\n\nHer pilot is Soane Halagahu, who grew up on Wallis and flies a four-seat high-wing piston aircraft between the islands. He has fitted a camera to the right-hand window, and Litia has drawn the survey lines on a chart that is now more pencil than paper. The plan is simple: fly low and slow along each reef in the morning light, when the water is calm and clear, photograph it, and land somewhere for the night.\n\nThe route starts at Soane's home, the great lagoon of Wallis, and crosses to the steep island of Futuna. Then comes the longest sea crossing of the trip, south-west to Fiji, where the date line bends around the islands and the 180th meridian runs right across Taveuni. From there the survey runs south through the scattered Lau group, west through the islands of the Koro Sea and the old capital Levuka, along the north of Vanua Levu to the Yasawas, and finally around Viti Levu to Kadavu and one of the largest barrier reefs in the world.\n\nEach leg is one survey line. Fly them in order, keep the speed low and the water in sight, and help Litia find out how many colours the reef has kept.",
+    "uk": "Кожен здоровий риф має свій колір: бурий, зелений, фіолетовий, золотий. Коли море надто довго лишається надто теплим, корали біліють, а якщо спека не минає — гинуть. Доктор Літія Роковоу двадцять років пірнає на рифах Фіджі, і після літа з рекордно теплою водою хоче побачити якомога більше з них до наступного — не з човна, риф за рифом, а з повітря.\n\nЇї пілот — Соане Халагаху, що виріс на Воллісі й літає між островами на чотиримісному поршневому високоплані. Він закріпив камеру на правому вікні, а Літія накреслила лінії зйомки на карті, на якій тепер більше олівця, ніж паперу. План простий: зранку, коли вода спокійна й прозора, низько й повільно летіти вздовж кожного рифу, фотографувати його й десь сідати на ніч.\n\nМаршрут починається вдома в Соане, над великою лагуною Волліса, і перетинає море до стрімкої Футуни. Далі — найдовший морський перехід подорожі, на південний захід до Фіджі, де лінія зміни дат огинає острови, а 180-й меридіан проходить просто через Тавеуні. Звідти зйомка йде на південь розкиданими островами Лау, на захід крізь острови моря Коро й стару столицю Левуку, уздовж півночі Вануа-Леву до Ясав і нарешті довкола Віті-Леву до Кадаву й одного з найбільших бар'єрних рифів світу.\n\nКожен етап — одна лінія зйомки. Пролетіть їх по черзі, тримайте малу швидкість і воду в полі зору — і допоможіть Літії з'ясувати, скільки кольорів зберіг риф."
+  },
+  "legs": [
+    {
+      "from": "NLWW",
+      "to": "NLWF",
+      "via": [
+        {
+          "name": { "en": "Wallis Island (Uvea)", "uk": "Острів Волліс (Увеа)" },
+          "lat": -13.3,
+          "lon": -176.2,
+          "q": "Q489003"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey line 1 — Soane's lagoon.** The first photographs are of home. Wallis, or Uvea, is a low volcanic island ringed by a wide lagoon and a chain of small islets on the barrier reef. Its interior hides round crater lakes; the deepest, Lalolalo, lies just south of the airport, a perfect circle of dark water between steep walls. Soane flies one slow lap along the reef while Litia shoots the first frames of the trip: healthy brown coral, and a few patches of white she marks on the chart.\n\nThen it is south-west across open sea to Futuna, a steep, forested island with its uninhabited twin Alofi beside it, separated only by a narrow channel.\n\n*Navigation:* depart Hihifo, fly south along the west side of Wallis at 1,500 ft over the lagoon, then climb to 5,500 ft and head west-south-west over open sea. Futuna rises high ahead; its summit, Mont Puke (524 m), stays to your right. Pointe Vele airport lies on the eastern tip of the island, with a short runway ending near the sea.",
+        "uk": "**Лінія зйомки 1 — Лагуна Соане.** Перші фото — дім. Волліс, або Увеа, — низький вулканічний острів, оточений широкою лагуною й ланцюжком острівців на бар'єрному рифі. У його глибині ховаються круглі кратерні озера; найглибше, Лалолало, лежить трохи на південь від аеропорту — бездоганне коло темної води між стрімкими стінами. Соане робить одне повільне коло вздовж рифу, а Літія знімає перші кадри подорожі: здоровий бурий корал і кілька білих плям, які вона позначає на карті.\n\nДалі — на південний захід через відкрите море до Футуни, стрімкого лісистого острова з безлюдним близнюком Алофі поруч, від якого його відділяє лише вузька протока.\n\n*Навігація:* злітайте з Гіхіфо, летіть на південь уздовж західного боку Волліса на 1500 футах над лагуною, далі наберіть 5500 футів і беріть на захід-південний захід над відкритим морем. Попереду високо здіймається Футуна; її вершина, гора Пуке (524 м), лишається праворуч. Аеропорт Пуент-Веле — на східному кінчику острова, коротка смуга закінчується біля моря."
+      }
+    },
+    {
+      "from": "NLWF",
+      "to": "NFNM",
+      "via": [{ "airport": "NFFR", "action": "low-pass", "lat": -16.5337, "lon": 179.9757 }],
+      "briefing": {
+        "en": "**Survey line 2 — Across the meridian.** The longest leg of the survey. Soane plans it like an ocean crossing: full tanks, life jackets on, a position report every half hour. For more than an hour there is nothing below but deep blue water, until the high islands of northern Fiji appear in the haze.\n\nFirst comes Rabi, a hilly island where the Banaban people settled in 1945 after leaving their own home, Banaba, far to the north. Then Taveuni, the ‘Garden Island’, green from shore to summit. The 180th meridian runs right across it; the date line itself bends around Fiji so that the whole country keeps one day, but Litia still makes Soane fly back and forth across the meridian once, just to say they did.\n\n*Navigation:* a long oceanic leg — plan fuel with generous reserves. Fly south-west at 7,500 ft to Rabi and make a low pass over its strip at 1,000 ft, then cross the Somosomo Strait south-east to Taveuni. Matei airport lies on the island's northern tip; short paved runway close to the shore.",
+        "uk": "**Лінія зйомки 2 — Через меридіан.** Найдовший етап зйомки. Соане планує його як океанський перехід: повні баки, рятувальні жилети вдягнуті, доповідь про місцеположення щопівгодини. Понад годину внизу нічого, крім глибокої синьої води, аж поки в серпанку не постануть високі острови північного Фіджі.\n\nСпершу Рабі — горбистий острів, де 1945 року оселилися банабанці, покинувши свою батьківщину Банабу далеко на півночі. Тоді Тавеуні, «острів-сад», зелений від берега до вершини. Через нього проходить 180-й меридіан; сама лінія зміни дат огинає Фіджі, щоб уся країна жила одним днем, але Літія все одно змушує Соане раз пролетіти туди й назад через меридіан — аби потім казати, що були.\n\n*Навігація:* довгий океанський етап — плануйте пальне зі щедрим запасом. Летіть на південний захід на 7500 футах до Рабі й пройдіть над його смугою на 1000 футах, далі перетніть протоку Сомосомо на південний схід до Тавеуні. Аеропорт Матеї — на північному кінчику острова; коротка бетонна смуга біля самого берега."
+      }
+    },
+    {
+      "from": "NFNM",
+      "to": "XNF0003",
+      "via": [{ "airport": "NFNH", "action": "low-pass", "lat": -16.7467, "lon": -179.6667 }],
+      "briefing": {
+        "en": "**Survey line 3 — The Bay of Islands.** East of Taveuni lie the small islands of Qamea and Laucala, edged with reefs as bright as paint. Soane flies a low pass over the Laucala strip, and Litia photographs the reef flats on both sides of the channel.\n\nThen the plane leaves the big islands behind and enters the Lau group, a long scatter of small islands strung across the eastern edge of Fiji. Vanua Balavu is the first and one of the most beautiful: an island of limestone hills curving around a lagoon full of mushroom-shaped islets, undercut by the sea, the famous Bay of Islands. The coral here is healthy, and Litia's mood improves with every frame.\n\n*Navigation:* climb out of Matei to the east, low pass over Laucala at 1,000 ft, then fly south-east over open water at 3,500 ft to Vanua Balavu. Descend over the lagoon for photographs at no lower than 1,000 ft. The airstrip is short and unpaved; check the wind and land with care.",
+        "uk": "**Лінія зйомки 3 — Затока островів.** На схід від Тавеуні лежать острівці Камеа й Лаукала, облямовані рифами, яскравими, мов фарба. Соане проходить низько над смугою Лаукали, а Літія фотографує рифові плато по обидва боки протоки.\n\nПотім літак лишає великі острови позаду й входить в архіпелаг Лау — довгий розсип острівців уздовж східного краю Фіджі. Вануа-Балаву — перший і один з найгарніших: острів вапнякових пагорбів, що вигинається довкола лагуни, повної підмитих морем острівців-грибів, — славетна Затока островів. Корал тут здоровий, і настрій Літії поліпшується з кожним кадром.\n\n*Навігація:* з Матеї набирайте висоту на схід, пройдіть над Лаукалою на 1000 футах, далі на південний схід над відкритою водою на 3500 футах до Вануа-Балаву. Над лагуною знижуйтеся для зйомки не нижче 1000 футів. Смуга коротка й ґрунтова; перевірте вітер і сідайте обережно."
+      }
+    },
+    {
+      "from": "XNF0003",
+      "to": "NFNK",
+      "via": [{ "airport": "NFCI", "action": "low-pass", "lat": -17.7436, "lon": -179.3419 }],
+      "briefing": {
+        "en": "**Survey line 4 — The chiefly island.** South through the Lau group, island by island. Cicia is a low, round island with a strip among its coconut plantations; Soane salutes it with a low pass and Litia photographs the fringing reef that surrounds it like a white ring.\n\nLakeba has long been the chiefly centre of the southern Lau Islands, and its history reaches far beyond Fiji: canoes from Tonga came and went here for centuries, and in 1835 the first Christian missionaries to settle in Fiji landed on its beach. Today it is a quiet island of villages and gardens. In the evening an old fisherman tells Litia which reefs have changed in his lifetime, and she adds his notes to her chart.\n\n*Navigation:* fly south-south-west at 3,500 ft over open water to Cicia and make a low pass along its strip, then continue south-east to Lakeba. The island is round and hilly in the middle; the unpaved runway lies on its north-western side near the coast.",
+        "uk": "**Лінія зйомки 4 — Острів вождів.** На південь архіпелагом Лау, острів за островом. Сісія — низький круглий острів зі смугою серед кокосових плантацій; Соане вітає його проходом на малій висоті, а Літія фотографує прибережний риф, що оточує острів білим кільцем.\n\nЛакеба здавна була осередком вождів південного Лау, і її історія сягає далеко за межі Фіджі: каное з Тонги століттями припливали сюди й відпливали, а 1835 року на її пляж висадилися перші християнські місіонери, що осіли на Фіджі. Нині це тихий острів сіл і городів. Увечері старий рибалка розповідає Літії, які рифи змінилися за його життя, і вона додає його нотатки до своєї карти.\n\n*Навігація:* летіть на південь-південний захід на 3500 футах над відкритою водою до Сісії й пройдіть уздовж її смуги, далі на південний схід до Лакеби. Острів круглий, посередині горбистий; ґрунтова смуга — на північно-західному боці, біля узбережжя."
+      }
+    },
+    {
+      "from": "NFNK",
+      "to": "NFNG",
+      "via": [{ "airport": "NFMO", "action": "low-pass", "lat": -18.5672, "lon": 179.9511 }],
+      "briefing": {
+        "en": "**Survey line 5 — The petrel's island.** Now the survey turns west across the Koro Sea. Moala, a volcanic island in the middle of the sea, is the halfway mark; Soane makes a low pass over its strip and crosses the 180th meridian again, this time westbound.\n\nGau is the fifth-largest island of Fiji, mountainous and forested. It is famous among naturalists for the Fiji petrel: in 1855 a single specimen of this seabird was collected here, and then for well over a century almost nobody saw one again. Litia has no hope of spotting a petrel from the cockpit, but she photographs Gau's long barrier reef, among the best preserved she has seen on the trip.\n\n*Navigation:* fly west-south-west at 4,500 ft over open sea to Moala and make a low pass at 1,000 ft, then continue north-west to Gau. Gau's hills rise steeply behind the coast; the unpaved runway lies at the southern end of the island, with the approach over the water.",
+        "uk": "**Лінія зйомки 5 — Острів буревісника.** Тепер зйомка повертає на захід через море Коро. Моала, вулканічний острів посеред моря, — половина шляху; Соане проходить низько над його смугою й знову перетинає 180-й меридіан, цього разу на захід.\n\nГау — п'ятий за величиною острів Фіджі, гористий і лісистий. Натуралістам він відомий завдяки фіджійському буревіснику: 1855 року тут здобули єдиний екземпляр цього морського птаха, а потім понад століття його майже ніхто не бачив. Літія й не сподівається помітити буревісника з кабіни, але фотографує довгий бар'єрний риф Гау — один з найкраще збережених за всю подорож.\n\n*Навігація:* летіть на захід-південний захід на 4500 футах над відкритим морем до Моали й пройдіть на 1000 футах, далі на північний захід до Гау. Пагорби Гау круто здіймаються за узбережжям; ґрунтова смуга — на південному кінці острова, захід над водою."
+      }
+    },
+    {
+      "from": "NFNG",
+      "to": "NFNB",
+      "via": [
+        {
+          "name": { "en": "Ovalau", "uk": "Овалау" },
+          "lat": -17.6881,
+          "lon": 178.7906,
+          "q": "Q1150566"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey line 6 — The old capital.** A short hop north-west to Ovalau, a high, green volcanic island with steep peaks rising straight behind the shore. Levuka, on its eastern coast, was the first capital of Fiji until the government moved to Suva in 1882. Its wooden shopfronts, churches and old harbour buildings have changed so little that the town became a UNESCO World Heritage Site in 2013.\n\nSoane flies once around the island so that Litia can photograph the reef that shelters Levuka's harbour. In the evening they walk along Beach Street, and Litia finds an old chart of the reefs in a shop window — drawn more than a century ago, and still almost right.\n\n*Navigation:* fly north-west from Gau at 3,500 ft over open water to Ovalau, then circle the island clockwise at 2,000 ft or higher, keeping clear of the steep interior peaks. The airfield lies on the island's western coast, near the shore; the runway is short and paved, and wind can swirl off the hills.",
+        "uk": "**Лінія зйомки 6 — Стара столиця.** Короткий переліт на північний захід до Овалау — високого зеленого вулканічного острова зі стрімкими вершинами просто за берегом. Левука на його східному узбережжі була першою столицею Фіджі, доки 1882 року уряд не перебрався до Суви. Її дерев'яні крамниці, церкви й старі портові будівлі змінилися так мало, що 2013 року місто стало об'єктом Світової спадщини ЮНЕСКО.\n\nСоане облітає острів, щоб Літія сфотографувала риф, який захищає гавань Левуки. Увечері вони гуляють вулицею Біч-стріт, і у вітрині крамниці Літія знаходить стару карту рифів — накреслену понад століття тому й досі майже точну.\n\n*Навігація:* з Гау на північний захід на 3500 футах над відкритою водою до Овалау, далі облетіть острів за годинниковою стрілкою не нижче 2000 футів, тримаючись осторонь крутих внутрішніх вершин. Аеродром — на західному узбережжі острова, біля берега; смуга коротка й бетонна, від пагорбів може крутити вітер."
+      }
+    },
+    {
+      "from": "NFNB",
+      "to": "NFNS",
+      "via": [{ "airport": "NFNO", "action": "low-pass", "lat": -17.3458, "lon": 179.4219 }],
+      "briefing": {
+        "en": "**Survey line 7 — Hot springs.** North-east across the Koro Sea to Koro, a volcanic island with a ridge of forested hills along its length. Litia photographs its fringing reef from a low pass over the island's strip, then they continue north to Vanua Levu, the second-largest island of Fiji.\n\nSavusavu sits on a wide, sheltered bay where yachts from all over the Pacific wait out the cyclone season. Hot springs bubble up right in the town, so hot that people once cooked food in them. Soane, who has had enough of sandwiches in the cockpit, insists on trying it.\n\n*Navigation:* fly north-east from Levuka at 3,500 ft over open water to Koro, low pass along its strip at 1,000 ft, then continue north across the sea to Savusavu Bay. The airfield lies on the bay shore close to the town; the paved runway is short, with hills close by, so plan a precise approach.",
+        "uk": "**Лінія зйомки 7 — Гарячі джерела.** На північний схід через море Коро до Коро — вулканічного острова з гребенем лісистих пагорбів уздовж усієї довжини. Літія фотографує його прибережний риф під час проходу над острівною смугою, а тоді вони летять далі на північ до Вануа-Леву, другого за величиною острова Фіджі.\n\nСавусаву стоїть над широкою затишною затокою, де яхти з усього Тихого океану перечікують сезон циклонів. Гарячі джерела б'ють просто в місті — такі гарячі, що колись люди варили в них їжу. Соане, якому набридли бутерброди в кабіні, наполягає, щоб спробувати.\n\n*Навігація:* з Левуки на північний схід на 3500 футах над відкритою водою до Коро, пройдіть уздовж смуги на 1000 футах, далі на північ через море до затоки Савусаву. Аеродром — на березі затоки неподалік від міста; бетонна смуга коротка, поруч пагорби, тож плануйте точний захід."
+      }
+    },
+    {
+      "from": "NFNS",
+      "to": "NFSW",
+      "via": [{ "airport": "NFNL", "action": "low-pass", "lat": -16.4686, "lon": 179.3397 }],
+      "briefing": {
+        "en": "**Survey line 8 — Sugar and the Blue Lagoon.** Across the spine of Vanua Levu to Labasa, a sugar-cane town on the island's northern plain, where the mill chimney is the tallest thing for miles. After a low pass over the airfield, the plane turns west over the wide reefs of the north coast and out across Bligh Water — named after William Bligh, who sailed through here in an open boat in 1789 after the mutiny on the Bounty.\n\nAt the end of the leg lie the Yasawa Islands, a chain of dry, grassy volcanic islands with white beaches and clear water. The 1949 film *The Blue Lagoon* was shot here. Litia's photographs show bright, healthy reefs, and she finally lets herself smile.\n\n*Navigation:* climb north from Savusavu over the central ridge of Vanua Levu at 4,500 ft, low pass over Labasa, then fly west along the north coast reefs and across Bligh Water to the northern Yasawas. Yasawa's strip is short and unpaved on a narrow island; watch the crosswind.",
+        "uk": "**Лінія зйомки 8 — Цукор і Блакитна лагуна.** Через хребет Вануа-Леву до Ламбаси — міста цукрової тростини на північній рівнині острова, де комин цукроварні найвищий на милі довкола. Після проходу над аеродромом літак повертає на захід над широкими рифами північного узбережжя й виходить над протоку Блай — названу на честь Вільяма Блая, який пройшов тут у відкритому човні 1789 року після заколоту на «Баунті».\n\nНаприкінці етапу лежать острови Ясава — ланцюжок сухих трав'янистих вулканічних островів з білими пляжами й прозорою водою. Тут 1949 року знімали фільм «Блакитна лагуна». На Літіїних фото — яскраві здорові рифи, і вона нарешті дозволяє собі всміхнутися.\n\n*Навігація:* з Савусаву набирайте висоту на північ через центральний хребет Вануа-Леву на 4500 футах, пройдіть низько над Ламбасою, далі на захід уздовж рифів північного узбережжя й через протоку Блай до північних Ясав. Смуга Ясави коротка й ґрунтова на вузькому острові; зважайте на боковий вітер."
+      }
+    },
+    {
+      "from": "NFSW",
+      "to": "NFFN",
+      "via": [
+        { "airport": "NFMA", "action": "low-pass", "lat": -17.6728, "lon": 177.0985 },
+        { "airport": "NFFO", "action": "low-pass", "lat": -17.7781, "lon": 177.1967 }
+      ],
+      "briefing": {
+        "en": "**Survey line 9 — Castaway islands.** South along the whole chain of the Yasawas, one island after another, and on into the Mamanuca group, small islands surrounded by reefs off the west coast of Viti Levu. The uninhabited islet of Monuriki here was the setting of the film *Cast Away* in 2000. Soane flies low passes over the strips on Mana and Malololailai, and Litia photographs the reef flats between them, where the water is so clear that every coral head shows.\n\nThen it is a short run east to Nadi, the main gateway of Fiji, to refuel, back up the photographs and rest before the last lines of the survey.\n\n*Navigation:* fly south-south-west along the Yasawa chain at 2,500 ft, staying over the water, low pass over Mana and then Malololailai at 1,000 ft, and turn east to Nadi. Nadi is a busy international airport: contact the tower early and expect to hold for airliners. The long paved runways lie north of the town.",
+        "uk": "**Лінія зйомки 9 — Острови потерпілих.** На південь уздовж усього ланцюжка Ясав, острів за островом, і далі в групу Мамануса — острівці в рифах біля західного узбережжя Віті-Леву. Безлюдний острівець Монурікі тут став 2000 року декорацією фільму «Вигнанець». Соане проходить низько над смугами на Мані й Малололаїлаї, а Літія фотографує рифові плато між ними, де вода така прозора, що видно кожну коралову голову.\n\nДалі короткий переліт на схід до Наді, головних воріт Фіджі, — заправитися, скопіювати фото й відпочити перед останніми лініями зйомки.\n\n*Навігація:* летіть на південь-південний захід уздовж ланцюжка Ясав на 2500 футах, тримаючись над водою, пройдіть на 1000 футах над Маною, потім над Малололаїлаї й поверніть на схід до Наді. Наді — завантажений міжнародний аеропорт: виходьте на зв'язок з вежею заздалегідь і будьте готові чекати, поки сядуть лайнери. Довгі бетонні смуги — на північ від міста."
+      }
+    },
+    {
+      "from": "NFFN",
+      "to": "NFNA",
+      "via": [
+        {
+          "name": { "en": "Mount Tomanivi", "uk": "Гора Томаніві" },
+          "lat": -17.6331,
+          "lon": 178.0167,
+          "q": "Q1513944"
+        },
+        {
+          "name": { "en": "Bau Island", "uk": "Острів Бау" },
+          "lat": -17.9724,
+          "lon": 178.6154,
+          "q": "Q2353856"
+        }
+      ],
+      "briefing": {
+        "en": "**Survey line 10 — Over the big island.** No reefs on this line: Litia wants to see where the rivers that feed them begin. The plane crosses Viti Levu, the largest island of Fiji, past Mount Tomanivi, at 1,324 m the highest point of the country, its summit often hidden in cloud. The Rewa River gathers water from these hills and carries it to the sea near Suva, and after heavy rain its brown plume spreads far over the reefs.\n\nOn the east coast lies the tiny island of Bau, no bigger than a village, which in the 19th century was the seat of the most powerful chiefdom in Fiji. From the air it looks almost too small to have mattered so much.\n\n*Navigation:* climb east out of Nadi over the cane fields and the dry hills, keep Mount Tomanivi to your left at a safe distance at 6,500 ft, then descend east down the valleys towards the Rewa delta and the coast. Pass Bau at 1,500 ft and turn south to Nausori. Nausori is Suva's airport, with a paved runway on the Rewa delta; expect showers and rain over the wet east side of the island.",
+        "uk": "**Лінія зйомки 10 — Над великим островом.** На цій лінії рифів немає: Літія хоче побачити, де починаються річки, що їх живлять. Літак перетинає Віті-Леву, найбільший острів Фіджі, повз Томаніві — найвищу точку країни, 1324 м, чия вершина часто в хмарах. Річка Рева збирає воду з цих пагорбів і несе до моря біля Суви, а після сильних дощів її бурий шлейф розтікається далеко над рифами.\n\nНа східному узбережжі лежить крихітний острів Бау, не більший за село, що в XIX столітті був осідком наймогутнішого вождівства Фіджі. З повітря він здається замалим, щоб так багато важити.\n\n*Навігація:* з Наді набирайте висоту на схід над полями тростини й сухими пагорбами, тримайте Томаніві ліворуч на безпечній відстані на 6500 футах, потім знижуйтеся на схід долинами до дельти Реви й узбережжя. Пройдіть над Бау на 1500 футах і поверніть на південь до Наусорі. Наусорі — аеропорт Суви, бетонна смуга в дельті Реви; на вологому східному боці острова чекайте злив."
+      }
+    },
+    {
+      "from": "NFNA",
+      "to": "NFKD",
+      "via": [
+        {
+          "name": { "en": "Beqa", "uk": "Мбенга" },
+          "lat": -18.4,
+          "lon": 178.133
+        }
+      ],
+      "briefing": {
+        "en": "**Survey line 11 — The Great Astrolabe Reef.** The last line. South-west from the Rewa delta lies Beqa, a high island inside its own lagoon, home of the Sawau people, famous for the ceremony of walking across hot stones. Then the plane crosses the Kadavu Passage to Kadavu, a long, mountainous island fringed by the Great Astrolabe Reef, one of the largest barrier reefs in the world. It takes its name from the French ship *Astrolabe* of Jules Dumont d'Urville, which nearly ran aground on it in 1827.\n\nLitia saved this reef for last. Soane flies its whole outer edge slowly, and the photographs show brown and green and gold, with only a few white patches. In the evening, on the beach at Vunisea, she counts the colours on her laptop and declares the survey a success.\n\n*Navigation:* fly south-west from Nausori over the coast at 2,500 ft, pass Beqa and its lagoon, then cross the open Kadavu Passage at 3,500 ft. Kadavu's airfield at Vunisea lies on a narrow isthmus in the middle of the island; the paved runway is short, with hills on both sides.",
+        "uk": "**Лінія зйомки 11 — Великий риф Астролябії.** Остання лінія. На південний захід від дельти Реви лежить Мбенга (Beqa) — високий острів у власній лагуні, батьківщина народу савау, славетного обрядом ходіння по розпеченому камінню. Далі літак перетинає протоку Кадаву до Кадаву — довгого гористого острова, облямованого Великим рифом Астролябії, одним з найбільших бар'єрних рифів світу. Назву риф дістав від французького корабля «Астролябія» Жуля Дюмон-Дюрвіля, який 1827 року ледь не сів на нього.\n\nЦей риф Літія приберегла наостанок. Соане повільно облітає весь його зовнішній край, і на фото — бурий, зелений і золотий, лише подекуди білі плями. Увечері на пляжі у Вунісеа вона перелічує кольори на ноутбуці й оголошує зйомку вдалою.\n\n*Навігація:* з Наусорі летіть на південний захід над узбережжям на 2500 футах, пройдіть Мбенгу з її лагуною, далі перетніть відкриту протоку Кадаву на 3500 футах. Аеродром Кадаву у Вунісеа лежить на вузькому перешийку посередині острова; бетонна смуга коротка, з пагорбами з обох боків."
+      }
+    }
+  ],
+  "sources": []
+}

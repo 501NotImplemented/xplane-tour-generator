@@ -1,0 +1,174 @@
+{
+  "id": "world-vfr-py",
+  "countries": ["PY", "AR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Paraguay: The Harp's Concert Tour",
+    "uk": "Парагвай: Концертне турне арфи"
+  },
+  "summary": {
+    "en": "A young harpist flies a new Paraguayan harp across her country on a concert tour, collecting one song in every region for her first album. Ten legs from the dry Chaco to the red earth of the missions, along the great rivers to the thunder of Iguazu and a final concert by the Itaipu dam.",
+    "uk": "Молода арфістка везе нову парагвайську арфу через усю країну в концертне турне й збирає по пісні в кожному краї для свого першого альбому. Десять етапів від сухого Чако до червоної землі місій, уздовж великих рік до гуркоту Ігуасу й прощального концерту біля греблі Ітайпу."
+  },
+  "story": {
+    "en": "The harp came to Paraguay with the missionaries in the seventeenth century, and the Guaraní of the Jesuit missions soon became famous as makers and players of instruments. Four centuries later the Paraguayan harp, light and bright-voiced, with thirty-odd strings and no pedals, is the sound of the country itself.\n\nLucía Benítez has just finished her studies at the conservatory in Asunción, and her teacher has given her a strange graduation task: before recording her first album, she must play in every corner of Paraguay and bring back one song from each place — a polka, a guarania, a hymn, a lullaby. Her new harp was built in Luque, the town of harp makers and filigree silversmiths, the same town where Asunción's airport stands.\n\nThe buses would take a month. Her cousin Ramón, who flies a high-wing four-seater for a crop-survey company, offers a better idea. The harp, in a padded case, rides in the back seats, strapped in like a passenger. Ramón handles the weather — summer storms build fast over the plains — and Lucía handles the concerts.\n\nThe tour begins in the Chaco, among the Mennonite colonies, follows the Paraguay river past the place where a long war ended, crosses the Tropic of Capricorn, and comes to Asunción and the lake of the country's most famous song. Then it runs south through the wetlands to the great Paraná, to the Jesuit ruins where the first Paraguayan harps may have been played, and across the river into Argentina. The finale is set beside the falls of Iguazu and the Itaipu dam.\n\nEvery leg is a song. Fly them in order, and by the end Lucía's album will be complete.",
+    "uk": "Арфа прийшла до Парагваю разом із місіонерами в XVII столітті, і ґуарані з єзуїтських місій невдовзі прославилися як майстри й виконавці. Через чотири століття парагвайська арфа — легка, дзвінкоголоса, з тридцятьма з гаком струнами й без педалей — стала голосом самої країни.\n\nЛусія Бенітес щойно закінчила консерваторію в Асунсьйоні, і викладач дав їй дивне випускне завдання: перш ніж записати перший альбом, вона має зіграти в кожному куточку Парагваю й привезти з кожного місця по одній пісні — польку, гуаранію, гімн, колискову. Її нову арфу зробили в Луке — місті арфових майстрів і срібних справ майстрів-філігранників, тому самому, де стоїть аеропорт Асунсьйона.\n\nАвтобусами це забрало б місяць. Її двоюрідний брат Рамон, який літає на чотиримісному високоплані для компанії, що обстежує посіви, пропонує ліпший задум. Арфа в м'якому футлярі їде на задніх сидіннях, пристебнута, наче пасажирка. Рамон дбає про погоду — літні грози над рівнинами збираються швидко, — а Лусія дбає про концерти.\n\nТурне починається в Чако, серед менонітських колоній, іде вздовж ріки Парагвай повз місце, де скінчилася довга війна, перетинає тропік Козерога й приходить до Асунсьйона та озера з найвідомішої пісні країни. Далі — на південь, крізь болота до великої Парани, до руїн єзуїтських місій, де, можливо, звучали перші парагвайські арфи, і через ріку до Аргентини. Фінал призначено біля водоспадів Ігуасу й греблі Ітайпу.\n\nКожен етап — пісня. Пролетіть їх по черзі, і наприкінці альбом Лусії буде готовий."
+  },
+  "legs": [
+    {
+      "from": "SGFI",
+      "to": "SG65",
+      "via": [
+        {
+          "name": { "en": "Loma Plata", "uk": "Лома-Плата" },
+          "lat": -22.383,
+          "lon": -59.85
+        }
+      ],
+      "briefing": {
+        "en": "**Song 1 — A hymn in the thorn forest.** The first concert is in Filadelfia, in the heart of the Chaco, the centre of the Fernheim colony, settled from 1930 by Mennonite refugees from the Soviet Union. A few years earlier, in 1927, Mennonites from Canada had founded the Menno colony around Loma Plata. They turned dry thorn scrub into farms and dairies, and their choirs still sing four-part hymns in German. Lucía's song from here is one of those hymns, arranged for harp — the strangest and most beautiful page of her album, she says.\n\nThen the long hop east over the empty Chaco, a green-grey carpet of scrub and palm savanna, to the Paraguay river.\n\n*Navigation:* depart Filadelfia east and pass over Loma Plata, the centre of the Menno colony, then hold an easterly course over the Chaco towards the Paraguay river. There are few landmarks and few roads: keep your heading and check it against the ranch tracks. Cruise 3,500 ft. The Juan Plate strip lies near the west bank of the river; look for it among the river towns of the Alto Paraguay.",
+        "uk": "**Пісня 1 — Гімн у колючому лісі.** Перший концерт — у Філадельфії, в самому серці Чако. Це центр колонії Фернгайм, яку від 1930 року заселяли менонітські біженці з Радянського Союзу. А за кілька років до того, 1927-го, меноніти з Канади заснували колонію Менно довкола Лома-Плати. Вони перетворили суху колючу чагарникову пустку на ферми й молочарні, а їхні хори досі співають німецькою чотириголосі гімни. Пісня Лусії звідси — один із цих гімнів у переспіві для арфи; за її словами, це найдивніша й найгарніша сторінка альбому.\n\nДалі — довгий переліт на схід над порожнім Чако, сіро-зеленим килимом чагарників і пальмових саван, до ріки Парагвай.\n\n*Навігація:* вилітайте з Філадельфії на схід і пройдіть над Лома-Платою, центром колонії Менно, тоді тримайте східний курс над Чако до ріки Парагвай. Орієнтирів і доріг тут мало: тримайте курс і звіряйте його з дорогами до естансій. Крейсерська висота 3500 футів. Смуга Хуан-Плате лежить біля західного берега ріки; шукайте її серед річкових містечок Альто-Парагваю."
+      }
+    },
+    {
+      "from": "SG65",
+      "to": "SGPJ",
+      "via": [{ "airport": "SGST", "action": "low-pass", "lat": -22.6233, "lon": -56.635 }],
+      "briefing": {
+        "en": "**Song 2 — A polka for the cattle drovers.** On the upper Paraguay river the towns grew up around ports, quebracho forests and cattle. Lucía plays on a river bank for an audience of ranch hands and their families, and they send her away with a lively Paraguayan polka about a cattle drive, sung half in Spanish and half in Guaraní — the two languages almost every Paraguayan speaks.\n\nThe flight east crosses the river and the low hills of Concepción and Amambay. Ramón flies a low pass over the airfield of Santa Teresa on the way, then the land rises to the red earth and forested ridges of the Amambay hills on the Brazilian border.\n\n*Navigation:* cross the Paraguay river eastbound and head over the ranch country to Santa Teresa for a low pass, then continue east, climbing gently as the Amambay hills rise ahead. Cruise 3,500 ft. Pedro Juan Caballero's airport lies at about 2,000 ft on the hills just outside the city; the city is joined to the Brazilian town of Ponta Porã, with only a street as the border — do not stray east of it.",
+        "uk": "**Пісня 2 — Полька для погоничів худоби.** На верхньому Парагваї містечка виростали довкола пристаней, лісів кебрачо й худоби. Лусія грає на березі ріки для пастухів з естансій та їхніх родин, і ті на прощання дарують їй жваву парагвайську польку про перегін худоби, яку співають наполовину іспанською, наполовину ґуарані — двома мовами, якими говорить майже кожен парагвайець.\n\nДорогою на схід маршрут перетинає ріку й невисокі пагорби Консепсьйону та Амамбаю. Дорогою Рамон проходить на малій висоті над аеродромом Санта-Тереса, а тоді земля здіймається до червоного ґрунту й лісистих хребтів пагорбів Амамбай на бразильському кордоні.\n\n*Навігація:* перетніть ріку Парагвай курсом на схід і йдіть над пасовиськами до Санта-Тереси, де пройдіть на малій висоті, тоді далі на схід, поступово набираючи висоту, бо попереду здіймаються пагорби Амамбай. Крейсерська висота 3500 футів. Аеропорт Педро-Хуан-Кабальєро — на висоті близько 2000 футів на пагорбах біля міста; місто зрослося з бразильським Понта-Пора, і кордоном між ними є лише вулиця — не залітайте на схід від неї."
+      }
+    },
+    {
+      "from": "SGPJ",
+      "to": "SG67",
+      "via": [
+        {
+          "name": { "en": "Cerro Corá National Park", "uk": "Національний парк Серро-Кора" },
+          "lat": -22.6514,
+          "lon": -56.0179,
+          "q": "Q3646784"
+        }
+      ],
+      "briefing": {
+        "en": "**Song 3 — A lament in the hills.** West of Pedro Juan Caballero lie the steep wooded hills of Cerro Corá. Here, on 1 March 1870, the War of the Triple Alliance came to its end — a war that cost Paraguay a huge part of its people. Today the place is a national park of forest, rocky hills and the clear Aquidabán river, and a quiet memorial.\n\nLucía asks Ramón to circle the hills slowly. Her song from Amambay is a slow, old lament, the kind the harp does best. Then the flight turns south to a cattle estancia, where the concert is on a veranda and the audience arrives on horseback.\n\n*Navigation:* depart west and circle over Cerro Corá National Park, recognisable by its isolated rocky hills rising out of the forest, then turn south over farmland and pasture to Estancia Pai Quara. Cruise 3,000 ft. The estancia's paved strip is private and has no services: expect cattle near the runway, make a low pass to check it is clear before landing, and watch for crosswind.",
+        "uk": "**Пісня 3 — Плач серед пагорбів.** На захід від Педро-Хуан-Кабальєро лежать круті лісисті пагорби Серро-Кора. Тут 1 березня 1870 року скінчилася Війна Потрійного альянсу — війна, що забрала величезну частину населення Парагваю. Нині це національний парк із лісом, скелястими пагорбами й прозорою річкою Акідабан, тихе місце пам'яті.\n\nЛусія просить Рамона повільно покружляти над пагорбами. Її пісня з Амамбаю — повільний старовинний плач, саме такий, який найкраще вдається арфі. А тоді маршрут повертає на південь, до естансії, де концерт відбувається на веранді, а слухачі приїздять верхи.\n\n*Навігація:* вилітайте на захід і зробіть коло над національним парком Серро-Кора — його легко впізнати за окремими скелястими пагорбами, що здіймаються з лісу, — тоді поверніть на південь над полями й пасовиськами до естансії Пай-Куара. Крейсерська висота 3000 футів. Бетонна смуга естансії приватна й без обслуговування: біля неї може бути худоба, тож перед посадкою пройдіть низько й переконайтеся, що вона вільна, і зважайте на бічний вітер."
+      }
+    },
+    {
+      "from": "SG67",
+      "to": "SGCO",
+      "via": [
+        {
+          "name": { "en": "Horqueta", "uk": "Оркета" },
+          "lat": -23.333,
+          "lon": -57.05
+        }
+      ],
+      "briefing": {
+        "en": "**Song 4 — Under the Tropic.** The road west to the Paraguay river runs almost exactly along the Tropic of Capricorn, the line where the sun stands straight overhead at noon on the December solstice. Ramón promises Lucía that they will cross it at least twice today, and Lucía writes a little waltz about it in the back of her notebook.\n\nConcepción, the \"pearl of the north\", is an old river port with wide streets and painted houses, where riverboats still bring goods and passengers from the upper river. In the evening Lucía plays on the waterfront, and an old boatman teaches her a song the river crews used to sing.\n\n*Navigation:* fly west over pastures and palm groves, passing over the town of Horqueta, then follow the road to the Paraguay river. Cruise 3,000 ft. Concepción's airport lies just east of the city; the long brown river and the city's waterfront are unmistakable. Summer afternoons bring thunderstorms over the plain: plan to land before they build.",
+        "uk": "**Пісня 4 — Під тропіком.** Дорога на захід до ріки Парагвай пролягає майже точно вздовж тропіка Козерога — лінії, над якою в день грудневого сонцестояння опівдні сонце стоїть просто в зеніті. Рамон обіцяє Лусії, що сьогодні вони перетнуть його щонайменше двічі, і Лусія пише про це маленький вальс на останній сторінці свого блокнота.\n\nКонсепсьйон, «перлина півночі», — старий річковий порт із широкими вулицями й розфарбованими будинками, куди річкові судна досі привозять вантажі й пасажирів з верхів'їв. Увечері Лусія грає на набережній, і старий човняр навчає її пісні, яку колись співали річкові команди.\n\n*Навігація:* ідіть на захід над пасовиськами й пальмовими гаями, пройдіть над містечком Оркета, тоді вздовж дороги до ріки Парагвай. Крейсерська висота 3000 футів. Аеропорт Консепсьйона — одразу на схід від міста; довгу буру ріку й міську набережну годі з чимось сплутати. Улітку пополудні над рівниною збираються грози: плануйте сісти раніше, ніж вони розвинуться."
+      }
+    },
+    {
+      "from": "SGCO",
+      "to": "SGAS",
+      "via": [
+        {
+          "name": { "en": "Cathedral of San Lorenzo", "uk": "Собор Сан-Лоренсо" },
+          "lat": -25.3419,
+          "lon": -57.5083,
+          "q": "Q5758574"
+        }
+      ],
+      "briefing": {
+        "en": "**Song 5 — The capital's guarania.** The long leg south follows the Paraguay river, wide and slow, curling through wetlands and islands. In 1925 the Asunción musician José Asunción Flores created the guarania, a slow, melancholy song form that became the second voice of Paraguayan music beside the polka. For the capital, Lucía's teacher has chosen her song in advance: a guarania, of course.\n\nRamón brings the aircraft down the river towards the city, then swings around the airport to pass over the cathedral of San Lorenzo, a landmark rising above the southern suburbs, before landing in Luque — at home, so to speak, for the harp, which was built a few kilometres away.\n\n*Navigation:* follow the Paraguay river south from Concepción, keeping the river on your right, then pass east of Asunción to the cathedral of San Lorenzo, at least 1,500 ft above the city. Cruise 3,500 ft. Silvio Pettirossi International lies in Luque north-east of the capital: this is Paraguay's main airport, so expect airline traffic and follow ATC instructions.",
+        "uk": "**Пісня 5 — Гуаранія столиці.** Довгий етап на південь іде вздовж ріки Парагвай — широкої й повільної, що в'ється серед боліт і островів. 1925 року асунсьйонський музикант Хосе Асунсьйон Флорес створив гуаранію — повільний, меланхолійний пісенний жанр, що став другим голосом парагвайської музики поряд із полькою. Для столиці викладач Лусії вибрав пісню заздалегідь: гуаранію, звісно.\n\nРамон веде літак униз річкою до міста, а тоді обходить аеропорт, щоб пройти над собором Сан-Лоренсо, що височіє над південними передмістями, і сідає в Луке — для арфи це, можна сказати, вдома, бо її зробили за кілька кілометрів звідси.\n\n*Навігація:* ідіть від Консепсьйона на південь уздовж ріки Парагвай, тримаючи її праворуч, тоді обійдіть Асунсьйон зі сходу до собору Сан-Лоренсо, щонайменше 1500 футів над містом. Крейсерська висота 3500 футів. Міжнародний аеропорт Сільвіо-Петтіроссі — у Луке на північний схід від столиці; це головний аеропорт Парагваю, тож зважайте на рейсові літаки й виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "SGAS",
+      "to": "SGPI",
+      "via": [
+        {
+          "name": { "en": "Lake Ypacaraí", "uk": "Озеро Іпакараї" },
+          "lat": -25.3,
+          "lon": -57.35,
+          "q": "Q2571350"
+        }
+      ],
+      "briefing": {
+        "en": "**Song 6 — The lake from the song.** No Paraguayan song has travelled further than *Recuerdos de Ypacaraí*, a guarania about a love met on the shore of a lake. It has been sung in dozens of languages around the world, and Lucía cannot leave it off the album. So before heading south, Ramón takes her east over the lake itself, with the old lakeside towns of Areguá and San Bernardino on its shores and the green hills of the Cordillera beyond.\n\nThen the route turns south, over farmland and the great wetlands of Ñeembucú, to Pilar on the Paraguay river, a quiet town of fishermen and cotton mills at the south-western corner of the country.\n\n*Navigation:* depart Silvio Pettirossi east to Lake Ypacaraí and circle it, then turn south-south-west, passing west of the Ypoá wetlands and over the marshes of Ñeembucú. Cruise 3,000 ft. Pilar's airport lies beside the city on the bank of the Paraguay river; across the water is Argentina. Watch for birds over the wetlands.",
+        "uk": "**Пісня 6 — Озеро з пісні.** Жодна парагвайська пісня не мандрувала так далеко, як *Recuerdos de Ypacaraí* — гуаранія про кохання, зустрінуте на березі озера. Її співали десятками мов по всьому світу, і Лусія не може не включити її до альбому. Тож перш ніж рушати на південь, Рамон везе її на схід над самим озером, з давніми прибережними містечками Арегуа й Сан-Бернардіно на берегах і зеленими пагорбами Кордильєри за ними.\n\nДалі маршрут повертає на південь, над полями й величезними болотами Ньеембуку, до Пілара на ріці Парагвай — тихого містечка рибалок і бавовняних фабрик у південно-західному кутку країни.\n\n*Навігація:* вилітайте із Сільвіо-Петтіроссі на схід до озера Іпакараї й зробіть над ним коло, тоді поверніть на південь-південний захід, лишаючи болота Іпоа на сході, і йдіть над маршами Ньеембуку. Крейсерська висота 3000 футів. Аеропорт Пілара — поруч із містом на березі ріки Парагвай; на тому боці води — Аргентина. Над болотами зважайте на птахів."
+      }
+    },
+    {
+      "from": "SGPI",
+      "to": "SGAY",
+      "via": [{ "airport": "SA2V", "action": "low-pass", "lat": -27.3828, "lon": -57.6442 }],
+      "briefing": {
+        "en": "**Song 7 — The river of the dorado.** South of Pilar the Paraguay river flows into the Paraná, and the joined waters turn east as one of the greatest rivers of the continent. Lucía's song from this stretch is a fishermen's polka about the golden dorado, the fighting fish that brings anglers to these waters from far away.\n\nRamón follows the river upstream, the Paraguayan bank on the left and Argentina on the right, with a low pass over a farm strip on the Argentine shore. Ahead the river widens into the lake of the Yacyretá dam, built jointly by Paraguay and Argentina. Ayolas, at its edge, is named after the Spanish explorer Juan de Ayolas.\n\n*Navigation:* fly south-east from Pilar over the wetlands to the Paraná, then follow the river east. Make a low pass over the Berón de Astrada strip on the southern bank, then continue up the river to Ayolas. Cruise 2,500 ft. Ayolas's airport lies by the town near the dam; the wide water makes it easy to find. Expect gusty winds across the river.",
+        "uk": "**Пісня 7 — Ріка дорадо.** На південь від Пілара ріка Парагвай впадає в Парану, і злиті води повертають на схід — одна з найбільших рік континенту. Пісня Лусії з цього краю — рибальська полька про золотого дорадо, бійцівську рибу, заради якої сюди з'їжджаються рибалки здалеку.\n\nРамон іде вгору проти течії: ліворуч парагвайський берег, праворуч Аргентина, з проходом на малій висоті над фермерською смугою на аргентинському березі. Попереду ріка розливається у водосховище греблі Ясірета, яку Парагвай і Аргентина збудували спільно. Айолас на його краю названо на честь іспанського дослідника Хуана де Айоласа.\n\n*Навігація:* ідіть від Пілара на південний схід над болотами до Парани, тоді вздовж ріки на схід. Пройдіть на малій висоті над смугою Берон-де-Астрада на південному березі й продовжуйте вгору рікою до Айоласа. Крейсерська висота 2500 футів. Аеропорт Айоласа — біля міста поблизу греблі; широка вода допоможе його знайти. Над рікою чекайте поривчастого бічного вітру."
+      }
+    },
+    {
+      "from": "SGAY",
+      "to": "XSG0003",
+      "via": [
+        {
+          "name": {
+            "en": "La Santísima Trinidad del Paraná",
+            "uk": "Ла-Сантісіма-Трінідад-де-Парана"
+          },
+          "lat": -27.132,
+          "lon": -55.702,
+          "q": "Q1366015"
+        }
+      ],
+      "briefing": {
+        "en": "**Song 8 — Stones that sang.** In the Jesuit missions of the seventeenth and eighteenth centuries, Guaraní craftsmen built organs, violins and harps, and mission choirs and orchestras were admired by every European visitor. The ruins of Trinidad and of nearby Jesús de Tavarangüé, a UNESCO World Heritage Site since 1993, are the finest in Paraguay: red sandstone walls, a carved frieze of angels playing instruments, a bell tower among the palms.\n\nLucía has been waiting for this leg since the beginning. She plays inside the ruined church at Trinidad, the harp's voice echoing off the old stones, and the song she takes away is a baroque piece from the mission archives.\n\n*Navigation:* follow the Paraná east from Ayolas, then leave the river north of Encarnación to circle the ruins of Trinidad on their hilltop beside Route 6; Jesús lies about 10 km to the north. Cruise 2,500 ft. Encarnación's airport lies north of the city; the long bridge to Posadas in Argentina crosses the river just to the south.",
+        "uk": "**Пісня 8 — Каміння, що співало.** У єзуїтських місіях XVII–XVIII століть ґуаранійські майстри будували органи, скрипки й арфи, а місійними хорами й оркестрами захоплювався кожен європейський гість. Руїни Трінідаду й сусіднього Хесус-де-Таваранґуе, з 1993 року об'єкт Світової спадщини ЮНЕСКО, — найкращі в Парагваї: мури з червоного пісковику, різьблений фриз з ангелами, що грають на інструментах, дзвіниця серед пальм.\n\nЛусія чекала цього етапу від самого початку. Вона грає в зруйнованій церкві Трінідаду, голос арфи відлунює від давнього каміння, а пісня, яку вона забирає звідси, — барокова п'єса з місійних архівів.\n\n*Навігація:* ідіть від Айоласа на схід уздовж Парани, тоді на північ від Енкарнасьйона покиньте ріку й зробіть коло над руїнами Трінідаду на пагорбі біля шосе № 6; Хесус — приблизно за 10 км на північ. Крейсерська висота 2500 футів. Аеропорт Енкарнасьйона — на північ від міста; довгий міст до аргентинського Посадаса перетинає ріку трохи південніше."
+      }
+    },
+    {
+      "from": "XSG0003",
+      "to": "SATD",
+      "via": [
+        {
+          "name": { "en": "San Ignacio Miní", "uk": "Сан-Іґнасіо-Міні" },
+          "lat": -27.2553,
+          "lon": -55.5317,
+          "q": "Q868799"
+        }
+      ],
+      "briefing": {
+        "en": "**Song 9 — Across the river.** The missions never knew the border that now runs down the middle of the Paraná: there were thirty Guaraní towns on both banks, linked by the river. On the Argentine side, San Ignacio Miní is the best preserved of them, its red stone church front carved in a style the Guaraní made their own. It has been a UNESCO World Heritage Site since 1984.\n\nLucía's concert tonight is in Eldorado, a town of red earth, yerba mate plantations and pine woods founded by European settlers along the river. Her song from Misiones is a chamamé, the accordion music shared by both banks, which she has bravely arranged for harp.\n\n*Navigation:* cross the Paraná south-east from Encarnación to San Ignacio Miní and circle the ruins, then follow the Argentine bank of the river north-east over the rolling hills of Misiones. Cruise 3,000 ft. You are entering Argentina: file accordingly. Eldorado's airstrip lies east of the town in hilly country; the red soil and rows of plantations make good landmarks.",
+        "uk": "**Пісня 9 — Через ріку.** Місії не знали кордону, що нині пролягає серединою Парани: тридцять ґуаранійських містечок стояли на обох берегах, і ріка їх єднала. На аргентинському боці найкраще збереглася Сан-Іґнасіо-Міні — її фасад із червоного каменю вкритий різьбою в стилі, який ґуарані зробили своїм. З 1984 року це об'єкт Світової спадщини ЮНЕСКО.\n\nСьогоднішній концерт Лусії — в Ельдорадо, містечку червоної землі, плантацій мате й соснових лісів, заснованому європейськими поселенцями над рікою. Її пісня з Місьйонесу — чамаме, акордеонна музика, спільна для обох берегів, яку вона сміливо переклала для арфи.\n\n*Навігація:* перетніть Парану на південний схід від Енкарнасьйона до Сан-Іґнасіо-Міні й зробіть коло над руїнами, тоді йдіть на північний схід уздовж аргентинського берега над хвилястими пагорбами Місьйонесу. Крейсерська висота 3000 футів. Ви влітаєте до Аргентини — подайте відповідний план польоту. Смуга Ельдорадо — на схід від міста в горбистій місцевості; червоний ґрунт і ряди плантацій — добрі орієнтири."
+      }
+    },
+    {
+      "from": "SATD",
+      "to": "SGIB",
+      "via": [
+        {
+          "name": { "en": "Iguazu Falls", "uk": "Водоспади Ігуасу" },
+          "lat": -25.6953,
+          "lon": -54.4367,
+          "q": "Q36332"
+        }
+      ],
+      "briefing": {
+        "en": "**Song 10 — Thunder and water.** The last song has no words. Lucía wants to play the sound of water, and there is no better place to listen to it than Iguazu: some 275 falls along nearly three kilometres of the Iguazu river, where it drops off the basalt plateau on the border of Argentina and Brazil. In the middle, the Devil's Throat swallows half the river in a cloud of spray. The Guaraní word *Iguazu* simply means \"great water\".\n\nThen, at the meeting of three countries, the flight turns up the Paraná to Itaipu, the giant dam built jointly by Paraguay and Brazil, one of the largest hydroelectric plants in the world. Lucía's final concert is on the shore of its lake. The album is complete.\n\n*Navigation:* fly north from Eldorado along the Paraná to the Iguazu river and circle the falls at the altitude the local rules allow, then follow the Paraná north past the Friendship Bridge between Ciudad del Este and Foz do Iguaçu to the Itaipu dam. Cruise 3,000 ft; expect sightseeing helicopters near the falls. Itaipu's airstrip lies on the Paraguayan side close to the dam, north of Ciudad del Este.",
+        "uk": "**Пісня 10 — Грім і вода.** Остання пісня — без слів. Лусія хоче зіграти звук води, а слухати його найкраще біля Ігуасу: близько 275 водоспадів уздовж майже трьох кілометрів річки Ігуасу, там, де вона зривається з базальтового плато на кордоні Аргентини й Бразилії. Посередині Горло Диявола ковтає половину річки в хмарі бризок. Слово ґуарані *Iguazu* означає просто «велика вода».\n\nДалі, там, де сходяться три країни, маршрут повертає вгору Параною до Ітайпу — велетенської греблі, яку спільно збудували Парагвай і Бразилія, однієї з найбільших гідроелектростанцій світу. Прощальний концерт Лусії — на березі її водосховища. Альбом готовий.\n\n*Навігація:* ідіть з Ельдорадо на північ уздовж Парани до річки Ігуасу й зробіть коло над водоспадами на висоті, яку дозволяють місцеві правила, тоді вздовж Парани на північ повз Міст Дружби між Сьюдад-дель-Есте та Фос-ду-Іґуасу до греблі Ітайпу. Крейсерська висота 3000 футів; біля водоспадів зважайте на екскурсійні гелікоптери. Смуга Ітайпу — на парагвайському боці неподалік від греблі, на північ від Сьюдад-дель-Есте."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fernheim_Colony",
+    "https://en.wikipedia.org/wiki/Menno_Colony",
+    "https://en.wikipedia.org/wiki/Battle_of_Cerro_Cor%C3%A1",
+    "https://mennoniteheritagevillage.com/the-mennonite-migration-to-paraguay/"
+  ]
+}
