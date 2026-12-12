@@ -603,6 +603,7 @@ export const CommonKey = {
   toursSourceMine: 'tours.sourceMine',
   toursSourceCommunity: 'tours.sourceCommunity',
   toursSourceExamples: 'tours.sourceExamples',
+  toursSourceWorld: 'tours.sourceWorld',
   toursSourceLabel: 'tours.sourceLabel',
   toursFilterContinent: 'tours.filterContinent',
   toursFilterCountries: 'tours.filterCountries',

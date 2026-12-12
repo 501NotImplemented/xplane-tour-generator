@@ -94,6 +94,16 @@ describe('tour list', () => {
     expect(counts.sources.get(TourSource.examples)).toBe(1);
   });
 
+  it('keeps the World VFR tours that come with the app apart, as their own source', () => {
+    const world = tour('Antonov Trail', ['UA'], { tags: ['built-in', 'world-vfr', 'vfr'] });
+    const tours = [tour('Kyiv loop', ['UA']), world];
+    expect(sourceOf(world)).toBe(TourSource.world);
+    const counts = tourFacetCounts(tours, NoTourFilter);
+    expect(counts.sources.get(TourSource.mine)).toBe(1);
+    expect(counts.sources.get(TourSource.world)).toBe(1);
+    expect(filterTours(tours, { ...NoTourFilter, source: TourSource.world })).toEqual([world]);
+  });
+
   it('filters by source, continent, any of the countries, type, aircraft, status and length', () => {
     const names = (filter: Partial<typeof NoTourFilter>) =>
       filterTours(Tours, { ...NoTourFilter, ...filter }).map((t) => t.name);

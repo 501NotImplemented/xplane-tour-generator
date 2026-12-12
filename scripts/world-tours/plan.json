@@ -1,0 +1,1078 @@
+{
+  "notCoverable": {
+    "GS": "no airport",
+    "HM": "no airport",
+    "PN": "no airstrip",
+    "TF": "no airport",
+    "TK": "no airport",
+    "XP": "disputed islands, no airport",
+    "ZZ": "not a country"
+  },
+  "excluded": ["RU", "BY"],
+  "tours": [
+    {
+      "id": "world-vfr-at",
+      "region": "europe",
+      "countries": ["AT"]
+    },
+    {
+      "id": "world-vfr-be",
+      "region": "europe",
+      "countries": ["BE"]
+    },
+    {
+      "id": "world-vfr-bg",
+      "region": "europe",
+      "countries": ["BG"]
+    },
+    {
+      "id": "world-vfr-cz",
+      "region": "europe",
+      "countries": ["CZ"]
+    },
+    {
+      "id": "world-vfr-de",
+      "region": "europe",
+      "countries": ["DE"]
+    },
+    {
+      "id": "world-vfr-dk",
+      "region": "europe",
+      "countries": ["DK"]
+    },
+    {
+      "id": "world-vfr-ee",
+      "region": "europe",
+      "countries": ["EE"]
+    },
+    {
+      "id": "world-vfr-fi",
+      "region": "europe",
+      "countries": ["FI"]
+    },
+    {
+      "id": "world-vfr-gb",
+      "region": "europe",
+      "countries": ["GB"]
+    },
+    {
+      "id": "world-vfr-gr",
+      "region": "europe",
+      "countries": ["GR"]
+    },
+    {
+      "id": "world-vfr-hr",
+      "region": "europe",
+      "countries": ["HR"]
+    },
+    {
+      "id": "world-vfr-hu",
+      "region": "europe",
+      "countries": ["HU"]
+    },
+    {
+      "id": "world-vfr-ie",
+      "region": "europe",
+      "countries": ["IE"]
+    },
+    {
+      "id": "world-vfr-is",
+      "region": "europe",
+      "countries": ["IS"]
+    },
+    {
+      "id": "world-vfr-lt",
+      "region": "europe",
+      "countries": ["LT"]
+    },
+    {
+      "id": "world-vfr-lv",
+      "region": "europe",
+      "countries": ["LV"]
+    },
+    {
+      "id": "world-vfr-nl",
+      "region": "europe",
+      "countries": ["NL"]
+    },
+    {
+      "id": "world-vfr-no",
+      "region": "europe",
+      "countries": ["NO"]
+    },
+    {
+      "id": "world-vfr-pl",
+      "region": "europe",
+      "countries": ["PL"]
+    },
+    {
+      "id": "world-vfr-pt",
+      "region": "europe",
+      "countries": ["PT"]
+    },
+    {
+      "id": "world-vfr-ro",
+      "region": "europe",
+      "countries": ["RO"]
+    },
+    {
+      "id": "world-vfr-rs",
+      "region": "europe",
+      "countries": ["RS"]
+    },
+    {
+      "id": "world-vfr-se",
+      "region": "europe",
+      "countries": ["SE"]
+    },
+    {
+      "id": "world-vfr-si",
+      "region": "europe",
+      "countries": ["SI"]
+    },
+    {
+      "id": "world-vfr-sk",
+      "region": "europe",
+      "countries": ["SK"]
+    },
+    {
+      "id": "world-vfr-ua",
+      "region": "europe",
+      "countries": ["UA"]
+    },
+    {
+      "id": "world-vfr-ba",
+      "region": "europe",
+      "countries": ["BA"]
+    },
+    {
+      "id": "world-vfr-cy",
+      "region": "europe",
+      "countries": ["CY"]
+    },
+    {
+      "id": "world-vfr-ch",
+      "region": "europe",
+      "countries": ["CH"],
+      "coversWithoutStop": ["LI"],
+      "hint": "pass Vaduz/Liechtenstein Rhine valley as a sight"
+    },
+    {
+      "id": "world-vfr-fr",
+      "region": "europe",
+      "countries": ["FR"],
+      "coversWithoutStop": ["MC"],
+      "hint": "include a Riviera leg passing Monaco as a sight"
+    },
+    {
+      "id": "world-vfr-es",
+      "region": "europe",
+      "countries": ["ES"]
+    },
+    {
+      "id": "world-vfr-it",
+      "region": "europe",
+      "countries": ["IT", "SM"],
+      "coversWithoutStop": ["VA"],
+      "hint": "stop at San Marino Torraccia field; St Peter's Basilica (Vatican) as a sight"
+    },
+    {
+      "id": "world-vfr-pyrenees",
+      "region": "europe",
+      "countries": ["ES", "FR"],
+      "coversWithoutStop": ["AD"],
+      "hint": "Pyrenees crossing tour; Andorra as a sight (no airport)"
+    },
+    {
+      "id": "world-vfr-mt",
+      "region": "europe",
+      "countries": ["MT", "IT"],
+      "hint": "Sicily and Malta"
+    },
+    {
+      "id": "world-vfr-gi",
+      "region": "europe",
+      "countries": ["GI", "ES"],
+      "hint": "Andalusia and the Rock of Gibraltar"
+    },
+    {
+      "id": "world-vfr-channel-islands",
+      "region": "europe",
+      "countries": ["GG", "JE", "FR"],
+      "hint": "Normandy/Brittany and the Channel Islands (Alderney, Guernsey, Jersey)"
+    },
+    {
+      "id": "world-vfr-im",
+      "region": "europe",
+      "countries": ["IM", "GB", "IE"],
+      "hint": "Irish Sea: Isle of Man with Ireland and northern England/Scotland"
+    },
+    {
+      "id": "world-vfr-fo",
+      "region": "europe",
+      "countries": ["FO", "GB", "IS"],
+      "oceanic": true,
+      "hint": "North Atlantic stepping stones: Scotland, Shetland, Faroes, Iceland"
+    },
+    {
+      "id": "world-vfr-lu",
+      "region": "europe",
+      "countries": ["LU", "BE", "DE", "FR"],
+      "hint": "Ardennes and Moselle around Luxembourg"
+    },
+    {
+      "id": "world-vfr-md",
+      "region": "europe",
+      "countries": ["MD", "RO"],
+      "hint": "Prut and Dniester valleys, Moldova with Romanian Moldavia"
+    },
+    {
+      "id": "world-vfr-western-balkans",
+      "region": "europe",
+      "countries": ["AL", "ME", "XK", "MK"],
+      "hint": "Albania, Montenegro, Kosovo, North Macedonia"
+    },
+    {
+      "id": "world-vfr-ae",
+      "region": "asia",
+      "countries": ["AE"]
+    },
+    {
+      "id": "world-vfr-af",
+      "region": "asia",
+      "countries": ["AF"],
+      "hint": "neutral: nature, ancient history, aviation history; no politics"
+    },
+    {
+      "id": "world-vfr-az",
+      "region": "asia",
+      "countries": ["AZ"]
+    },
+    {
+      "id": "world-vfr-bd",
+      "region": "asia",
+      "countries": ["BD"]
+    },
+    {
+      "id": "world-vfr-cn",
+      "region": "asia",
+      "countries": ["CN"]
+    },
+    {
+      "id": "world-vfr-ge",
+      "region": "asia",
+      "countries": ["GE"]
+    },
+    {
+      "id": "world-vfr-id",
+      "region": "asia",
+      "countries": ["ID"]
+    },
+    {
+      "id": "world-vfr-il",
+      "region": "asia",
+      "countries": ["IL"]
+    },
+    {
+      "id": "world-vfr-in",
+      "region": "asia",
+      "countries": ["IN"]
+    },
+    {
+      "id": "world-vfr-iq",
+      "region": "asia",
+      "countries": ["IQ"],
+      "hint": "neutral: nature, ancient history, aviation history; no politics"
+    },
+    {
+      "id": "world-vfr-ir",
+      "region": "asia",
+      "countries": ["IR"],
+      "hint": "neutral: nature, ancient history, aviation history; no politics"
+    },
+    {
+      "id": "world-vfr-jp",
+      "region": "asia",
+      "countries": ["JP"]
+    },
+    {
+      "id": "world-vfr-kg",
+      "region": "asia",
+      "countries": ["KG"]
+    },
+    {
+      "id": "world-vfr-kh",
+      "region": "asia",
+      "countries": ["KH"]
+    },
+    {
+      "id": "world-vfr-kp",
+      "region": "asia",
+      "countries": ["KP"],
+      "hint": "neutral: nature, ancient history, aviation history; no politics"
+    },
+    {
+      "id": "world-vfr-kr",
+      "region": "asia",
+      "countries": ["KR"]
+    },
+    {
+      "id": "world-vfr-kz",
+      "region": "asia",
+      "countries": ["KZ"]
+    },
+    {
+      "id": "world-vfr-la",
+      "region": "asia",
+      "countries": ["LA"]
+    },
+    {
+      "id": "world-vfr-lb",
+      "region": "asia",
+      "countries": ["LB"]
+    },
+    {
+      "id": "world-vfr-lk",
+      "region": "asia",
+      "countries": ["LK"]
+    },
+    {
+      "id": "world-vfr-mm",
+      "region": "asia",
+      "countries": ["MM"]
+    },
+    {
+      "id": "world-vfr-mn",
+      "region": "asia",
+      "countries": ["MN"]
+    },
+    {
+      "id": "world-vfr-my",
+      "region": "asia",
+      "countries": ["MY"]
+    },
+    {
+      "id": "world-vfr-np",
+      "region": "asia",
+      "countries": ["NP"]
+    },
+    {
+      "id": "world-vfr-om",
+      "region": "asia",
+      "countries": ["OM"]
+    },
+    {
+      "id": "world-vfr-ph",
+      "region": "asia",
+      "countries": ["PH"]
+    },
+    {
+      "id": "world-vfr-pk",
+      "region": "asia",
+      "countries": ["PK"]
+    },
+    {
+      "id": "world-vfr-sa",
+      "region": "asia",
+      "countries": ["SA"]
+    },
+    {
+      "id": "world-vfr-sy",
+      "region": "asia",
+      "countries": ["SY"],
+      "hint": "neutral: nature, ancient history, aviation history; no politics"
+    },
+    {
+      "id": "world-vfr-th",
+      "region": "asia",
+      "countries": ["TH"]
+    },
+    {
+      "id": "world-vfr-tj",
+      "region": "asia",
+      "countries": ["TJ"]
+    },
+    {
+      "id": "world-vfr-tl",
+      "region": "asia",
+      "countries": ["TL"]
+    },
+    {
+      "id": "world-vfr-tm",
+      "region": "asia",
+      "countries": ["TM"]
+    },
+    {
+      "id": "world-vfr-tr",
+      "region": "asia",
+      "countries": ["TR"]
+    },
+    {
+      "id": "world-vfr-tw",
+      "region": "asia",
+      "countries": ["TW"]
+    },
+    {
+      "id": "world-vfr-uz",
+      "region": "asia",
+      "countries": ["UZ"]
+    },
+    {
+      "id": "world-vfr-vn",
+      "region": "asia",
+      "countries": ["VN"]
+    },
+    {
+      "id": "world-vfr-ye",
+      "region": "asia",
+      "countries": ["YE"],
+      "hint": "neutral: nature, ancient history, aviation history; no politics"
+    },
+    {
+      "id": "world-vfr-am",
+      "region": "asia",
+      "countries": ["AM", "GE"],
+      "hint": "Armenia, with Georgia if needed"
+    },
+    {
+      "id": "world-vfr-jo",
+      "region": "asia",
+      "countries": ["JO"],
+      "coversWithoutStop": ["PS"],
+      "hint": "Jordan Valley and Dead Sea; Jericho or Bethlehem as a sight"
+    },
+    {
+      "id": "world-vfr-gulf",
+      "region": "asia",
+      "countries": ["KW", "SA", "BH", "QA", "AE"],
+      "hint": "Gulf coast: Kuwait, Bahrain, Qatar, to the Emirates"
+    },
+    {
+      "id": "world-vfr-bn",
+      "region": "asia",
+      "countries": ["BN", "MY"],
+      "hint": "Borneo: Brunei with Sabah/Sarawak"
+    },
+    {
+      "id": "world-vfr-bt",
+      "region": "asia",
+      "countries": ["BT", "IN"],
+      "hint": "Bhutan with Sikkim/Assam"
+    },
+    {
+      "id": "world-vfr-sg",
+      "region": "asia",
+      "countries": ["SG", "MY", "ID"],
+      "hint": "Singapore, Johor, Riau islands"
+    },
+    {
+      "id": "world-vfr-hk",
+      "region": "asia",
+      "countries": ["HK", "MO", "CN"],
+      "hint": "Pearl River Delta: Hong Kong, Macau, Guangdong"
+    },
+    {
+      "id": "world-vfr-christmas-cocos",
+      "region": "asia",
+      "countries": ["ID", "CX", "CC"],
+      "oceanic": true,
+      "hint": "Java to Christmas Island to the Cocos (Keeling) Islands"
+    },
+    {
+      "id": "world-vfr-mv",
+      "region": "asia",
+      "countries": ["MV", "IO"],
+      "oceanic": true,
+      "hint": "Maldives atolls, then the long hop to Diego Garcia"
+    },
+    {
+      "id": "world-vfr-us",
+      "region": "north-america",
+      "countries": ["US"]
+    },
+    {
+      "id": "world-vfr-ca",
+      "region": "north-america",
+      "countries": ["CA"]
+    },
+    {
+      "id": "world-vfr-mx",
+      "region": "north-america",
+      "countries": ["MX"]
+    },
+    {
+      "id": "world-vfr-cu",
+      "region": "north-america",
+      "countries": ["CU"]
+    },
+    {
+      "id": "world-vfr-bs",
+      "region": "north-america",
+      "countries": ["BS"]
+    },
+    {
+      "id": "world-vfr-bz",
+      "region": "north-america",
+      "countries": ["BZ"]
+    },
+    {
+      "id": "world-vfr-cr",
+      "region": "north-america",
+      "countries": ["CR"]
+    },
+    {
+      "id": "world-vfr-gt",
+      "region": "north-america",
+      "countries": ["GT"]
+    },
+    {
+      "id": "world-vfr-hn",
+      "region": "north-america",
+      "countries": ["HN"]
+    },
+    {
+      "id": "world-vfr-ni",
+      "region": "north-america",
+      "countries": ["NI"]
+    },
+    {
+      "id": "world-vfr-pa",
+      "region": "north-america",
+      "countries": ["PA"]
+    },
+    {
+      "id": "world-vfr-sv",
+      "region": "north-america",
+      "countries": ["SV"]
+    },
+    {
+      "id": "world-vfr-do",
+      "region": "north-america",
+      "countries": ["DO"]
+    },
+    {
+      "id": "world-vfr-pr",
+      "region": "north-america",
+      "countries": ["PR"]
+    },
+    {
+      "id": "world-vfr-gl",
+      "region": "north-america",
+      "countries": ["GL"],
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-jm",
+      "region": "north-america",
+      "countries": ["JM"]
+    },
+    {
+      "id": "world-vfr-northern-leewards",
+      "region": "north-america",
+      "countries": ["VI", "VG", "AI", "SX", "MF", "BL", "BQ", "KN", "MS", "AG"],
+      "oceanic": true,
+      "hint": "US/British Virgin Is., Anguilla, St Martin, St Barth, Saba/St Eustatius, St Kitts, Montserrat, Antigua"
+    },
+    {
+      "id": "world-vfr-windwards",
+      "region": "north-america",
+      "countries": ["GP", "DM", "MQ", "LC", "VC", "GD", "BB", "TT"],
+      "oceanic": true,
+      "hint": "Guadeloupe down the Windward chain to Trinidad, with Barbados"
+    },
+    {
+      "id": "world-vfr-abc-islands",
+      "region": "north-america",
+      "countries": ["AW", "CW", "BQ", "VE"],
+      "hint": "Aruba, Curaçao, Bonaire and the Venezuelan coast"
+    },
+    {
+      "id": "world-vfr-ky",
+      "region": "north-america",
+      "countries": ["KY", "JM", "CU"],
+      "oceanic": true,
+      "hint": "Cayman Islands with Jamaica and southern Cuba"
+    },
+    {
+      "id": "world-vfr-tc",
+      "region": "north-america",
+      "countries": ["TC", "BS"],
+      "hint": "Turks and Caicos with the southern Bahamas"
+    },
+    {
+      "id": "world-vfr-hispaniola",
+      "region": "north-america",
+      "countries": ["HT", "DO"],
+      "hint": "Haiti and the Dominican Republic"
+    },
+    {
+      "id": "world-vfr-bm",
+      "region": "north-america",
+      "countries": ["BM", "US"],
+      "oceanic": true,
+      "hint": "US east coast and the long hop to Bermuda"
+    },
+    {
+      "id": "world-vfr-pm",
+      "region": "north-america",
+      "countries": ["PM", "CA"],
+      "hint": "Newfoundland and Saint-Pierre et Miquelon"
+    },
+    {
+      "id": "world-vfr-ar",
+      "region": "south-america",
+      "countries": ["AR"]
+    },
+    {
+      "id": "world-vfr-bo",
+      "region": "south-america",
+      "countries": ["BO"]
+    },
+    {
+      "id": "world-vfr-br",
+      "region": "south-america",
+      "countries": ["BR"]
+    },
+    {
+      "id": "world-vfr-cl",
+      "region": "south-america",
+      "countries": ["CL"]
+    },
+    {
+      "id": "world-vfr-co",
+      "region": "south-america",
+      "countries": ["CO"]
+    },
+    {
+      "id": "world-vfr-ec",
+      "region": "south-america",
+      "countries": ["EC"]
+    },
+    {
+      "id": "world-vfr-pe",
+      "region": "south-america",
+      "countries": ["PE"]
+    },
+    {
+      "id": "world-vfr-py",
+      "region": "south-america",
+      "countries": ["PY"]
+    },
+    {
+      "id": "world-vfr-uy",
+      "region": "south-america",
+      "countries": ["UY"]
+    },
+    {
+      "id": "world-vfr-ve",
+      "region": "south-america",
+      "countries": ["VE"]
+    },
+    {
+      "id": "world-vfr-fk",
+      "region": "south-america",
+      "countries": ["FK"],
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-guianas",
+      "region": "south-america",
+      "countries": ["GY", "SR", "GF"],
+      "hint": "Guyana, Suriname, French Guiana"
+    },
+    {
+      "id": "world-vfr-aq",
+      "region": "south-america",
+      "countries": ["AQ"],
+      "oceanic": true,
+      "hint": "Antarctic Peninsula (with Chile/Argentina if needed)"
+    },
+    {
+      "id": "world-vfr-ao",
+      "region": "africa",
+      "countries": ["AO"]
+    },
+    {
+      "id": "world-vfr-bf",
+      "region": "africa",
+      "countries": ["BF"]
+    },
+    {
+      "id": "world-vfr-bw",
+      "region": "africa",
+      "countries": ["BW"]
+    },
+    {
+      "id": "world-vfr-cd",
+      "region": "africa",
+      "countries": ["CD"]
+    },
+    {
+      "id": "world-vfr-cg",
+      "region": "africa",
+      "countries": ["CG"]
+    },
+    {
+      "id": "world-vfr-ci",
+      "region": "africa",
+      "countries": ["CI"]
+    },
+    {
+      "id": "world-vfr-cm",
+      "region": "africa",
+      "countries": ["CM"]
+    },
+    {
+      "id": "world-vfr-cv",
+      "region": "africa",
+      "countries": ["CV"],
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-dz",
+      "region": "africa",
+      "countries": ["DZ"]
+    },
+    {
+      "id": "world-vfr-eg",
+      "region": "africa",
+      "countries": ["EG"]
+    },
+    {
+      "id": "world-vfr-et",
+      "region": "africa",
+      "countries": ["ET"]
+    },
+    {
+      "id": "world-vfr-ga",
+      "region": "africa",
+      "countries": ["GA"]
+    },
+    {
+      "id": "world-vfr-gh",
+      "region": "africa",
+      "countries": ["GH"]
+    },
+    {
+      "id": "world-vfr-ke",
+      "region": "africa",
+      "countries": ["KE"]
+    },
+    {
+      "id": "world-vfr-ls",
+      "region": "africa",
+      "countries": ["LS"]
+    },
+    {
+      "id": "world-vfr-ly",
+      "region": "africa",
+      "countries": ["LY"]
+    },
+    {
+      "id": "world-vfr-ma",
+      "region": "africa",
+      "countries": ["MA"]
+    },
+    {
+      "id": "world-vfr-mg",
+      "region": "africa",
+      "countries": ["MG"]
+    },
+    {
+      "id": "world-vfr-ml",
+      "region": "africa",
+      "countries": ["ML"]
+    },
+    {
+      "id": "world-vfr-mr",
+      "region": "africa",
+      "countries": ["MR"]
+    },
+    {
+      "id": "world-vfr-mw",
+      "region": "africa",
+      "countries": ["MW"]
+    },
+    {
+      "id": "world-vfr-mz",
+      "region": "africa",
+      "countries": ["MZ"]
+    },
+    {
+      "id": "world-vfr-na",
+      "region": "africa",
+      "countries": ["NA"]
+    },
+    {
+      "id": "world-vfr-ne",
+      "region": "africa",
+      "countries": ["NE"]
+    },
+    {
+      "id": "world-vfr-ng",
+      "region": "africa",
+      "countries": ["NG"]
+    },
+    {
+      "id": "world-vfr-sc",
+      "region": "africa",
+      "countries": ["SC"],
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-sd",
+      "region": "africa",
+      "countries": ["SD"]
+    },
+    {
+      "id": "world-vfr-so",
+      "region": "africa",
+      "countries": ["SO"]
+    },
+    {
+      "id": "world-vfr-ss",
+      "region": "africa",
+      "countries": ["SS"]
+    },
+    {
+      "id": "world-vfr-sz",
+      "region": "africa",
+      "countries": ["SZ"]
+    },
+    {
+      "id": "world-vfr-td",
+      "region": "africa",
+      "countries": ["TD"]
+    },
+    {
+      "id": "world-vfr-tn",
+      "region": "africa",
+      "countries": ["TN"]
+    },
+    {
+      "id": "world-vfr-tz",
+      "region": "africa",
+      "countries": ["TZ"]
+    },
+    {
+      "id": "world-vfr-ug",
+      "region": "africa",
+      "countries": ["UG"]
+    },
+    {
+      "id": "world-vfr-za",
+      "region": "africa",
+      "countries": ["ZA"]
+    },
+    {
+      "id": "world-vfr-zm",
+      "region": "africa",
+      "countries": ["ZM"]
+    },
+    {
+      "id": "world-vfr-zw",
+      "region": "africa",
+      "countries": ["ZW"]
+    },
+    {
+      "id": "world-vfr-great-lakes",
+      "region": "africa",
+      "countries": ["RW", "BI"],
+      "hint": "Rwanda and Burundi (with neighbours if needed)"
+    },
+    {
+      "id": "world-vfr-bight-of-benin",
+      "region": "africa",
+      "countries": ["GH", "TG", "BJ"],
+      "hint": "Ghana, Togo, Benin coast"
+    },
+    {
+      "id": "world-vfr-cf",
+      "region": "africa",
+      "countries": ["CF", "CD", "CM"],
+      "hint": "Central African Republic, the Ubangi river"
+    },
+    {
+      "id": "world-vfr-horn",
+      "region": "africa",
+      "countries": ["DJ", "ER"],
+      "hint": "Djibouti and Eritrea, Red Sea coast"
+    },
+    {
+      "id": "world-vfr-eh",
+      "region": "africa",
+      "countries": ["EH", "MA", "MR"],
+      "hint": "Atlantic Sahara coast; neutral, no politics"
+    },
+    {
+      "id": "world-vfr-senegambia",
+      "region": "africa",
+      "countries": ["SN", "GM"],
+      "hint": "Senegal and the Gambia"
+    },
+    {
+      "id": "world-vfr-upper-guinea",
+      "region": "africa",
+      "countries": ["GW", "GN", "SL", "LR"],
+      "hint": "Guinea-Bissau, Guinea, Sierra Leone, Liberia"
+    },
+    {
+      "id": "world-vfr-gulf-of-guinea-islands",
+      "region": "africa",
+      "countries": ["GQ", "ST", "GA", "CM"],
+      "oceanic": true,
+      "hint": "Bioko, São Tomé and Príncipe, Gabon and Cameroon coast"
+    },
+    {
+      "id": "world-vfr-comoros",
+      "region": "africa",
+      "countries": ["KM", "YT", "MG"],
+      "oceanic": true,
+      "hint": "Comoros, Mayotte, northern Madagascar"
+    },
+    {
+      "id": "world-vfr-mascarenes",
+      "region": "africa",
+      "countries": ["RE", "MU"],
+      "oceanic": true,
+      "hint": "Réunion, Mauritius, Rodrigues"
+    },
+    {
+      "id": "world-vfr-sh",
+      "region": "africa",
+      "countries": ["SH", "NA"],
+      "oceanic": true,
+      "hint": "Namibia coast then the long ocean hops to St Helena and Ascension"
+    },
+    {
+      "id": "world-vfr-au",
+      "region": "oceania",
+      "countries": ["AU"]
+    },
+    {
+      "id": "world-vfr-nz",
+      "region": "oceania",
+      "countries": ["NZ"]
+    },
+    {
+      "id": "world-vfr-pg",
+      "region": "oceania",
+      "countries": ["PG"]
+    },
+    {
+      "id": "world-vfr-fj",
+      "region": "oceania",
+      "countries": ["FJ"],
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-sb",
+      "region": "oceania",
+      "countries": ["SB"],
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-vu",
+      "region": "oceania",
+      "countries": ["VU"],
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-nc",
+      "region": "oceania",
+      "countries": ["NC"],
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-pf",
+      "region": "oceania",
+      "countries": ["PF"],
+      "oceanic": true,
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-mh",
+      "region": "oceania",
+      "countries": ["MH"],
+      "oceanic": true,
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-ki",
+      "region": "oceania",
+      "countries": ["KI"],
+      "oceanic": true,
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-ck",
+      "region": "oceania",
+      "countries": ["CK"],
+      "oceanic": true,
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-fm",
+      "region": "oceania",
+      "countries": ["FM"],
+      "oceanic": true,
+      "hint": "oceanic allowed"
+    },
+    {
+      "id": "world-vfr-samoa",
+      "region": "oceania",
+      "countries": ["WS", "AS"],
+      "oceanic": true,
+      "hint": "Samoa and American Samoa"
+    },
+    {
+      "id": "world-vfr-marianas",
+      "region": "oceania",
+      "countries": ["GU", "MP"],
+      "oceanic": true,
+      "hint": "Guam, Rota, Tinian, Saipan"
+    },
+    {
+      "id": "world-vfr-central-pacific",
+      "region": "oceania",
+      "countries": ["NR", "KI", "TV"],
+      "oceanic": true,
+      "hint": "Nauru, the Gilberts, Tuvalu"
+    },
+    {
+      "id": "world-vfr-tasman",
+      "region": "oceania",
+      "countries": ["AU", "NF", "NZ"],
+      "oceanic": true,
+      "hint": "Lord Howe, Norfolk Island, northern New Zealand"
+    },
+    {
+      "id": "world-vfr-to",
+      "region": "oceania",
+      "countries": ["TO", "NU"],
+      "oceanic": true,
+      "hint": "Tonga islands and Niue"
+    },
+    {
+      "id": "world-vfr-pw",
+      "region": "oceania",
+      "countries": ["PW", "FM"],
+      "oceanic": true,
+      "hint": "Palau and Yap"
+    },
+    {
+      "id": "world-vfr-wf",
+      "region": "oceania",
+      "countries": ["WF", "FJ"],
+      "oceanic": true,
+      "hint": "Wallis and Futuna with Fiji"
+    },
+    {
+      "id": "world-vfr-um",
+      "region": "oceania",
+      "countries": ["US", "UM"],
+      "oceanic": true,
+      "hint": "Hawaii and the US minor outlying islands (Johnston, Midway, Wake) where X-Plane has them"
+    }
+  ]
+}
