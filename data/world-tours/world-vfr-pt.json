@@ -1,0 +1,282 @@
+{
+  "id": "world-vfr-pt",
+  "countries": ["PT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Portugal: Location Scouting for Nine Centuries",
+    "uk": "Португалія: Пошук локацій для дев'яти століть"
+  },
+  "summary": {
+    "en": "A young director and her old cameraman have two weeks to find the filming locations for a series about the whole history of Portugal. Eleven legs from the green Minho to the Algarve, over castles, monasteries, wine terraces and capes where the land ends and the sea begins.",
+    "uk": "Молода режисерка та її старий оператор мають два тижні, щоб знайти місця зйомок для серіалу про всю історію Португалії. Одинадцять етапів від зеленого Міню до Алгарве — над замками, монастирями, винними терасами й мисами, де закінчується земля й починається море."
+  },
+  "story": {
+    "en": "Inês Carvalho has never made anything longer than a short film, and now a television studio in Lisbon has given her a series: eight episodes, nine centuries, the whole history of Portugal from its first king to its first aviators. The money is real, the deadline is cruel, and the producer wants a list of locations on his desk in two weeks.\n\nHer cameraman, Joaquim, has filmed in every corner of the country for forty years and refuses to scout from a car. \"You do not see a castle from the road,\" he says. \"You see a wall. From the air you see why it was built there.\" His nephew Rui flies a high-wing four-seater out of a little strip in the Minho, and the back seat fills up with cameras, maps and a folder of sketches.\n\nThe series begins where Portugal began, at Guimarães, and the scouting flight follows the story south through time: the Douro terraces where port wine is born, the rock engravings of the Côa, the frontier castles of Marvão and Elvas, the Roman temple of Évora, the Templar fortresses on the Tagus, the great monasteries of Batalha and Alcobaça, the fairy-tale palaces of Sintra, the Tagus shore from which Gago Coutinho and Sacadura Cabral took off in 1922 to fly the South Atlantic, and finally the capes of the south, where the caravels set out into the unknown.\n\nEvery leg is a location. Rui flies, Joaquim films, and Inês fills her notebook — this castle for the siege, that river for the wine harvest, this cliff for the last shot of the last episode. Fly them in order, and help a first-time director find her country.",
+    "uk": "Інеш Карвалью ще ніколи не знімала нічого довшого за короткометражку, а тепер лісабонська телестудія доручила їй серіал: вісім серій, дев'ять століть, уся історія Португалії від першого короля до перших авіаторів. Гроші справжні, дедлайн жорстокий, і продюсер хоче за два тижні мати на столі список локацій.\n\nЇї оператор Жуакін сорок років знімав у кожному куточку країни й навідріз відмовляється шукати локації з машини. «З дороги замку не побачиш, — каже він. — Побачиш стіну. А з повітря видно, чому його поставили саме тут». Його небіж Руй літає на високоплані-чотиримісникові з невеличкої смуги в Міню, і заднє сидіння заповнюється камерами, мапами й текою ескізів.\n\nСеріал починається там, де почалася Португалія, — у Гімарайнші, — і пошуковий переліт іде за історією на південь крізь час: тераси Дору, де народжується портвейн, наскельні гравюри Коа, прикордонні замки Марвана й Елваша, римський храм Евори, тамплієрські фортеці над Тежу, великі монастирі Баталі й Алкобаси, казкові палаци Сінтри, берег Тежу, з якого 1922 року Гагу Коутінью й Сакадура Кабрал вирушили літаком через Південну Атлантику, і нарешті південні миси, звідки каравели виходили в невідоме.\n\nКожен етап — локація. Руй пілотує, Жуакін знімає, а Інеш заповнює нотатник: цей замок — для облоги, ця річка — для збору винограду, ця круча — для останнього кадру останньої серії. Пролетіть їх по черзі й допоможіть режисерці-дебютантці знайти свою країну."
+  },
+  "legs": [
+    {
+      "from": "XLP0055",
+      "to": "LPVL",
+      "via": [
+        {
+          "name": { "en": "Bom Jesus do Monte, Braga", "uk": "Бон-Жезуш-ду-Монті, Брага" },
+          "lat": 41.5545,
+          "lon": -8.3772
+        },
+        {
+          "name": { "en": "Castle of Guimarães", "uk": "Замок Гімарайнша" },
+          "lat": 41.4478,
+          "lon": -8.2903,
+          "q": "Q2658498"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 1 — Where Portugal was born.** The first episode needs a cradle, and Joaquim knows exactly where it is. Rui climbs out of the green Minho valley, past the granite hills that roll up to the Peneda-Gerês mountains, to Braga and the sanctuary of Bom Jesus do Monte, whose zigzag baroque stairway climbs the hillside like a white thread. A few minutes south lies Guimarães, where Afonso Henriques, the first king of Portugal, won the battle of São Mamede in 1128; an old wall in the town still reads *Aqui nasceu Portugal* — Portugal was born here. Inês circles the keep three times, and writes the first line in her notebook.\n\n*Navigation:* fly south-east from Cerval over the Lima valley to Braga and Bom Jesus on the hillside east of the city, then south-east to Guimarães and its castle on the hill above the old town, and south-west to Vilar de Luz. Cruise 2,500 ft; the hills rise above 2,000 ft. Vilar de Luz lies north of Porto, close to its control zone; call Porto early.",
+        "uk": "**Локація 1 — Де народилася Португалія.** Першій серії потрібна колиска, і Жуакін точно знає, де вона. Руй набирає висоту над зеленою долиною Міню, повз гранітні пагорби, що хвилями піднімаються до гір Пенеда-Жереш, — до Браги й святилища Бон-Жезуш-ду-Монті, чиї зигзагуваті барокові сходи тягнуться схилом, наче біла нитка. За кілька хвилин на південь лежить Гімарайнш, де Афонсу Енрікеш, перший король Португалії, 1128 року виграв битву під Сан-Мамеде; на старому мурі міста досі написано *Aqui nasceu Portugal* — тут народилася Португалія. Інеш тричі облітає донжон і записує в нотатник перший рядок.\n\n*Навігація:* із Сервала летіть на південний схід над долиною Ліми до Браги й Бон-Жезуша на схилі на схід від міста, тоді на південний схід до Гімарайнша й замку на пагорбі над старим містом і на південний захід до Вілар-де-Луша. Крейсерська висота 2500 футів; пагорби здіймаються понад 2000 футів. Вілар-де-Луш лежить на північ від Порту, біля його зони контролю; виходьте на зв'язок із Порту заздалегідь."
+      }
+    },
+    {
+      "from": "LPVL",
+      "to": "LPMI",
+      "via": [
+        {
+          "name": { "en": "Porto Cathedral", "uk": "Кафедральний собор Порту" },
+          "lat": 41.1428,
+          "lon": -8.6112,
+          "q": "Q1441255"
+        },
+        {
+          "name": { "en": "Peso da Régua on the Douro", "uk": "Пезу-да-Регуа на Дору" },
+          "lat": 41.1636,
+          "lon": -7.7869
+        },
+        {
+          "name": { "en": "Pinhão on the Douro", "uk": "Піньян на Дору" },
+          "lat": 41.1906,
+          "lon": -7.5458
+        }
+      ],
+      "briefing": {
+        "en": "**Location 2 — The river of wine.** Over Porto first, where the cathedral stands on its rock above the Ribeira and the iron arch of the Dom Luís I bridge, opened in 1886, spans the Douro gorge. Then up the river. Beyond the coastal hills the valley turns into the Alto Douro, where the slopes have been cut into thousands of stone terraces for vines; the region was demarcated for port wine in 1756, one of the oldest in the world, and is now a World Heritage Site. Joaquim wants the harvest episode filmed here, between Régua and Pinhão, with the grapes going down to the river as they did when they were shipped to Porto in flat-bottomed boats.\n\n*Navigation:* fly south to Porto with a clearance (at least 1,500 ft over the city), then follow the Douro upstream (east) past Régua to Pinhão, staying above the rims of the gorge, and turn north-east over the hills to Mirandela. Cruise 3,000 ft; the ridges reach 3,000 ft. Mirandela's short paved runway lies on a plateau by the Tua river.",
+        "uk": "**Локація 2 — Ріка вина.** Спершу над Порту, де собор стоїть на скелі над Рібейрою, а залізна арка мосту Дона Луїша I, відкритого 1886 року, перекидається через ущелину Дору. Далі вгору річкою. За прибережними пагорбами долина переходить у Верхнє Дору, де схили вирізані в тисячі кам'яних терас під лозу; 1756 року цей край отримав чіткі межі як край портвейну — один із найстаріших винних регіонів світу, — а нині це Світова спадщина. Жуакін хоче знімати тут серію про збір винограду, між Регуа й Піньяном: щоб виноград спускали до річки, як тоді, коли його сплавляли до Порту пласкодонними човнами.\n\n*Навігація:* летіть на південь до Порту з дозволом (щонайменше 1500 футів над містом), тоді вгору Дору (на схід) повз Регуа до Піньяна, тримаючись вище за краї ущелини, і поверніть на північний схід над пагорбами до Мірандели. Крейсерська висота 3000 футів; хребти сягають 3000 футів. Коротка бетонна смуга Мірандели лежить на плато над річкою Туа."
+      }
+    },
+    {
+      "from": "LPMI",
+      "to": "LPSE",
+      "via": [
+        {
+          "name": { "en": "Côa Valley rock art", "uk": "Наскельні гравюри долини Коа" },
+          "lat": 41.08,
+          "lon": -7.12
+        },
+        {
+          "name": { "en": "Cathedral of Guarda", "uk": "Собор Гуарди" },
+          "lat": 40.5383,
+          "lon": -7.2693,
+          "q": "Q3487144"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 3 — Before history.** The series has a prologue, and Joaquim wants it older than any castle. In the Côa valley thousands of horses, aurochs and goats were scratched into the schist rocks in the Old Stone Age; a dam project was abandoned in the 1990s to save them, and the engravings are now a World Heritage Site. From the air they are invisible, of course, but the valley itself — dry, steep, silent — is exactly what Inês needs. South across the high plateau to Guarda, the highest city in Portugal, its fortress cathedral of grey granite standing over the frontier. Ahead, Serra da Estrela fills the windscreen.\n\n*Navigation:* fly south from Mirandela across the Douro to the Côa valley near Vila Nova de Foz Côa, then south over the plateau to Guarda and its cathedral, and west along the northern slopes of Serra da Estrela to Seia. Cruise 4,500 ft: Guarda stands at about 3,400 ft and the mountains to the south are much higher. Seia's runway lies on the mountain foot at about 1,600 ft; expect turbulence in westerly wind.",
+        "uk": "**Локація 3 — До історії.** У серіалу є пролог, і Жуакін хоче, щоб він був старший за будь-який замок. У долині Коа ще за давнього кам'яного віку на сланцевих скелях видряпали тисячі коней, турів і кіз; у 1990-х тут відмовилися від будівництва греблі, щоб їх урятувати, і нині гравюри — Світова спадщина. З повітря їх, звісно, не видно, але сама долина — суха, крута, тиха — саме те, що треба Інеш. На південь через високе плато до Гуарди, найвищого міста Португалії, де над кордоном стоїть собор-фортеця із сірого граніту. Попереду лобове скло заповнює Серра-да-Ештрела.\n\n*Навігація:* з Мірандели летіть на південь через Дору до долини Коа біля Віла-Нова-де-Фош-Коа, далі на південь над плато до Гуарди з її собором і на захід уздовж північних схилів Серра-да-Ештрели до Сеї. Крейсерська висота 4500 футів: Гуарда стоїть на висоті близько 3400 футів, а гори на півдні значно вищі. Смуга Сеї лежить біля підніжжя гір на висоті близько 1600 футів; за західного вітру чекайте турбулентності."
+      }
+    },
+    {
+      "from": "LPSE",
+      "to": "LPCB",
+      "via": [
+        {
+          "name": { "en": "Torre, Serra da Estrela", "uk": "Торре, Серра-да-Ештрела" },
+          "lat": 40.3219,
+          "lon": -7.6129,
+          "q": "Q2746237"
+        },
+        {
+          "name": { "en": "Serra da Gardunha", "uk": "Серра-да-Гардунья" },
+          "lat": 40.099,
+          "lon": -7.5109,
+          "q": "Q3028369"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 4 — The star mountain.** Serra da Estrela, the Mountain Range of the Star, is the roof of mainland Portugal: its summit, Torre, reaches 1,993 metres, and in winter it is the only place in the country with real snow. Shepherds still graze their flocks on its slopes and make the soft cheese that carries the mountain's name. Inês wants it for the episode about the hard life of the interior. Rui passes the summit on its western side, never over it, then crosses the deep Zêzere valley to the Serra da Gardunha, and comes down into the open plain of Castelo Branco.\n\n*Navigation:* climb out of Seia and pass Torre to the west with a wide margin, then fly south-east across the Zêzere valley to the Gardunha ridge and on to Castelo Branco. Cruise at least 7,500 ft near the summit, or route around the west of the range at 5,000 ft if cloud covers the tops. Castelo Branco has a long paved runway north of the city.",
+        "uk": "**Локація 4 — Зоряна гора.** Серра-да-Ештрела, Зоряний хребет, — дах материкової Португалії: її вершина Торре сягає 1993 метрів, і взимку це єдине місце в країні зі справжнім снігом. Пастухи досі випасають на її схилах отари й роблять м'який сир, що носить ім'я гори. Інеш хоче її для серії про суворе життя внутрішніх земель. Руй минає вершину із західного боку, ніколи не над нею, тоді перетинає глибоку долину Зезере до Серра-да-Гардуньї й спускається на відкриту рівнину Каштелу-Бранку.\n\n*Навігація:* після зльоту з Сеї обійдіть Торре із заходу з великим запасом, тоді летіть на південний схід через долину Зезере до хребта Гардунья й далі до Каштелу-Бранку. Крейсерська висота щонайменше 7500 футів біля вершини або, якщо хмари накрили верхівки, обхід хребта із заходу на 5000 футів. У Каштелу-Бранку довга бетонна смуга на північ від міста."
+      }
+    },
+    {
+      "from": "LPCB",
+      "to": "LPEV",
+      "via": [
+        {
+          "name": { "en": "Castle of Marvão", "uk": "Замок Марвана" },
+          "lat": 39.3964,
+          "lon": -7.3797,
+          "q": "Q3811187"
+        },
+        {
+          "name": { "en": "Fortifications of Elvas", "uk": "Укріплення Елваша" },
+          "lat": 38.8835,
+          "lon": -7.1629,
+          "q": "Q213362"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 5 — The frontier.** For centuries this was the edge of the kingdom, and the castles on it were built to be seen from far away. Marvão sits on a granite crag more than 800 metres high, its walls running straight out of the rock, so high that Joaquim says it looks down on eagles. Further south, Elvas guards the road from Spain behind a star of bastions and ditches, the largest such system of dry-ditch fortifications in the world and a World Heritage Site, with a great aqueduct striding into the town. Then west over the cork oaks and wheat of the Alentejo to Évora.\n\n*Navigation:* fly south from Castelo Branco across the Tagus to Marvão on its crag (pass beside the summit), then south along the Spanish border to Elvas, keeping on the Portuguese side, and west over the Alentejo plain to Évora. Cruise 3,500 ft near Marvão and 2,500 ft over the plain. Évora has a paved runway south-west of the city; summer afternoons bring heat and turbulence.",
+        "uk": "**Локація 5 — Кордон.** Століттями тут був край королівства, і замки на ньому будували так, щоб їх було видно здалеку. Марван сидить на гранітній скелі понад 800 метрів заввишки, і його мури виростають просто зі скелі — так високо, що, за словами Жуакіна, він дивиться на орлів згори. Південніше Елваш стереже дорогу з Іспанії за зіркою бастіонів і ровів — найбільшою у світі системою укріплень із сухими ровами, Світовою спадщиною, — а до міста крокує великий акведук. Далі на захід над корковими дубами й пшеницею Алентежу до Евори.\n\n*Навігація:* з Каштелу-Бранку летіть на південь через Тежу до Марвана на його скелі (минаючи вершину збоку), тоді на південь уздовж іспанського кордону до Елваша, тримаючись португальського боку, і на захід над рівниною Алентежу до Евори. Крейсерська висота 3500 футів біля Марвана й 2500 футів над рівниною. В Евори бетонна смуга на південний захід від міста; літніми днями чекайте спеки й турбулентності."
+      }
+    },
+    {
+      "from": "LPEV",
+      "to": "XLP000B",
+      "via": [
+        {
+          "name": { "en": "Cathedral of Évora", "uk": "Собор Евори" },
+          "lat": 38.5717,
+          "lon": -7.9067,
+          "q": "Q650037"
+        },
+        {
+          "name": { "en": "Castle of Almourol", "uk": "Замок Алмоурол" },
+          "lat": 39.4619,
+          "lon": -8.3838,
+          "q": "Q2599326"
+        },
+        {
+          "name": { "en": "Convent of Christ, Tomar", "uk": "Монастир Христа, Томар" },
+          "lat": 39.6036,
+          "lon": -8.4193,
+          "q": "Q736692"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 6 — The knights.** Évora's old town, a World Heritage Site, keeps a Roman temple with its granite columns still standing beside the cathedral, and Inês marks it for the Roman scene of the prologue. Then north-west to the Tagus and the episode of the knights. Almourol is a castle on a rocky island in the middle of the river, rebuilt by the Templars in the twelfth century, and it looks exactly as a castle should in a children's book. Upstream on the Nabão, the Templar fortress of Tomar grew into the Convent of Christ, seat of the order that took over from the Templars; Prince Henry the Navigator was its governor.\n\n*Navigation:* overfly Évora's old town and cathedral after take-off, then fly north-west across the Alentejo to the Tagus at Almourol (stay clear of the military fields at Tancos and Santa Margarida), north to Tomar and the convent above the town, and west to Pias Longas. Cruise 2,500 ft. Pias Longas is a short unpaved strip in the hills; inspect it from overhead before landing.",
+        "uk": "**Локація 6 — Лицарі.** Старе місто Евори, Світова спадщина, зберігає римський храм, чиї гранітні колони досі стоять поряд із собором, і Інеш позначає його для римської сцени прологу. Далі на північний захід до Тежу й серії про лицарів. Алмоурол — замок на скелястому острові посеред річки, який тамплієри відбудували у XII столітті, і він виглядає саме так, як має виглядати замок у дитячій книжці. Вище по Набану тамплієрська фортеця Томара виросла в Монастир Христа — осідок ордену, що став наступником тамплієрів; його правителем був принц Енріке Мореплавець.\n\n*Навігація:* після зльоту пройдіть над старим містом Евори й собором, тоді летіть на північний захід над Алентежу до Тежу біля Алмоурола (оминаючи військові аеродроми Танкуш і Санта-Маргарида), на північ до Томара з монастирем над містом і на захід до Піаш-Лонгаш. Крейсерська висота 2500 футів. Піаш-Лонгаш — коротка ґрунтова смуга серед пагорбів; перед посадкою огляньте її згори."
+      }
+    },
+    {
+      "from": "XLP000B",
+      "to": "LPSC",
+      "via": [
+        {
+          "name": { "en": "Monastery of Batalha", "uk": "Монастир Баталья" },
+          "lat": 39.6589,
+          "lon": -8.8261
+        },
+        {
+          "name": { "en": "Monastery of Alcobaça", "uk": "Монастир Алкобаса" },
+          "lat": 39.5481,
+          "lon": -8.9797
+        },
+        {
+          "name": { "en": "Castle of Óbidos", "uk": "Замок Обідуша" },
+          "lat": 39.3642,
+          "lon": -9.1576,
+          "q": "Q2579998"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 7 — Kings and queens.** Three stops for the medieval episodes, each a few minutes apart. The Monastery of Batalha, a forest of Gothic pinnacles, was built in thanks for the victory at Aljubarrota in 1385, which kept the kingdom independent. At Alcobaça, in the great Cistercian church, lie King Pedro I and Inês de Castro, the woman he loved, in two carved tombs set foot to foot, so that, as the story says, the first thing they see on the Day of Judgement will be each other. Inês the director pretends not to be moved. Then Óbidos, a white town inside a complete ring of walls, which King Dinis gave to Queen Isabel as a wedding present.\n\n*Navigation:* fly west from Pias Longas to Batalha beside the motorway, then south-west to Alcobaça, south to the walls of Óbidos, and south along the coast to Santa Cruz. Cruise 2,000 ft. Santa Cruz is a short paved strip on the cliffs above the Atlantic; expect a strong sea breeze and turbulence over the cliff edge.",
+        "uk": "**Локація 7 — Королі й королеви.** Три зупинки для середньовічних серій, по кілька хвилин одна від одної. Монастир Баталья, ліс готичних шпилів, збудували на подяку за перемогу під Алжубарротою 1385 року, яка зберегла незалежність королівства. В Алкобасі, у великому цистерціанському храмі, лежать король Педру I та Інеш де Каштру, жінка, яку він кохав, — у двох різьблених гробницях, поставлених ногами одна до одної, щоб, як каже переказ, у день Страшного суду вони першими побачили одне одного. Інеш-режисерка вдає, що її це не зворушило. Далі Обідуш — біле місто в суцільному кільці мурів, яке король Дініш подарував королеві Ізабелі на весілля.\n\n*Навігація:* із Піаш-Лонгаш летіть на захід до Батальї біля автомагістралі, тоді на південний захід до Алкобаси, на південь до мурів Обідуша й уздовж узбережжя на південь до Санта-Круша. Крейсерська висота 2000 футів. Санта-Круш — коротка бетонна смуга на кручі над Атлантикою; чекайте сильного морського бризу й турбулентності над краєм кручі."
+      }
+    },
+    {
+      "from": "LPSC",
+      "to": "LPCS",
+      "via": [
+        {
+          "name": { "en": "Palace of Mafra", "uk": "Палац Мафра" },
+          "lat": 38.9369,
+          "lon": -9.3264,
+          "q": "Q599223"
+        },
+        {
+          "name": { "en": "Cabo da Roca", "uk": "Мис Рока" },
+          "lat": 38.7803,
+          "lon": -9.4989
+        },
+        {
+          "name": { "en": "Pena Palace, Sintra", "uk": "Палац Пена, Сінтра" },
+          "lat": 38.7878,
+          "lon": -9.3906,
+          "q": "Q69513"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 8 — Gold and dreams.** The eighteenth century needs gold, and Mafra has it: the vast palace, basilica and convent that King João V built with the riches of Brazil, its façade so long that Rui needs a full minute to fly past it. Then the end of the continent. Cabo da Roca is the westernmost point of mainland Europe, a cliff where the poet Camões wrote that the land ends and the sea begins. Inês wants that line, and that cliff, for the last shot of the series. Above it in the Sintra hills, red and yellow among the trees, rises Pena Palace, a romantic king's dream of a castle built in the nineteenth century.\n\n*Navigation:* fly south from Santa Cruz to Mafra, then south-west to Cabo da Roca and its lighthouse, and east along the Sintra ridge to Pena Palace (pass beside the hilltop), then south to Cascais. Cruise 2,000 ft, staying outside the Lisbon zones; Sintra air base lies to the north. Cascais is busy with training traffic; call early.",
+        "uk": "**Локація 8 — Золото й мрії.** XVIII століттю потрібне золото, і в Мафри воно є: величезний палац, базиліка й монастир, які король Жуан V збудував на багатства Бразилії, з фасадом таким довгим, що Руєві потрібна ціла хвилина, щоб пролетіти повз нього. Далі — кінець континенту. Мис Рока — найзахідніша точка материкової Європи, круча, про яку поет Камоенс написав, що тут закінчується земля й починається море. Інеш хоче цей рядок і цю кручу для останнього кадру серіалу. Над нею, на пагорбах Сінтри, червоний і жовтий серед дерев, здіймається палац Пена — романтична королівська мрія про замок, збудована в XIX столітті.\n\n*Навігація:* із Санта-Круша летіть на південь до Мафри, тоді на південний захід до мису Рока з маяком і на схід уздовж хребта Сінтри до палацу Пена (минаючи вершину збоку), далі на південь до Кашкайша. Крейсерська висота 2000 футів поза зонами Лісабона; на півночі — авіабаза Сінтра. У Кашкайші багато навчальних польотів; виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "LPCS",
+      "to": "XLP0009",
+      "via": [
+        {
+          "name": { "en": "Belém Tower, Lisbon", "uk": "Вежа Белен, Лісабон" },
+          "lat": 38.6916,
+          "lon": -9.216
+        },
+        {
+          "name": { "en": "Cabo Espichel", "uk": "Мис Ешпішел" },
+          "lat": 38.4147,
+          "lon": -9.2167
+        }
+      ],
+      "briefing": {
+        "en": "**Location 9 — The first flight.** The last episode belongs to the air. On 30 March 1922 two naval officers, Gago Coutinho and Sacadura Cabral, took off from the Tagus at Lisbon in a Fairey seaplane named *Lusitânia* and, navigating with a sextant Coutinho had adapted for aircraft, reached Rio de Janeiro that June — the first aerial crossing of the South Atlantic. Rui flies along the river to the Belém Tower, the little stone fortress that watched the caravels leave, close to where the airmen set off. Then across the mouth of the Tagus to Cabo Espichel, a lonely sanctuary on cliffs where dinosaurs once left their footprints, and over the Sado estuary to the rice fields of Comporta.\n\n*Navigation:* this leg needs a Lisbon clearance: fly east along the coast to Belém at the altitude ATC gives you, then south across the Tagus mouth and over the Arrábida coast to Cabo Espichel, and south-east across the Sado estuary to Comporta. Cruise 2,000 ft. Comporta is an unpaved private strip among pines and rice fields; check it from overhead.",
+        "uk": "**Локація 9 — Перший переліт.** Остання серія належить небу. 30 березня 1922 року два морські офіцери, Гагу Коутінью й Сакадура Кабрал, злетіли з Тежу в Лісабоні на гідроплані «Ферей» на ім'я «Лузітанія» і, прокладаючи курс за секстантом, який Коутінью пристосував для літаків, того червня досягли Ріо-де-Жанейро — це був перший переліт через Південну Атлантику. Руй летить уздовж річки до вежі Белен, маленької кам'яної фортеці, що проводжала каравели, неподалік від місця, звідки вирушили авіатори. Далі через гирло Тежу до мису Ешпішел — самотнього святилища на кручах, де колись лишали сліди динозаври, — і над лиманом Саду до рисових полів Компорти.\n\n*Навігація:* на цей етап потрібен дозвіл Лісабона: летіть на схід уздовж берега до Белена на висоті, яку дасть диспетчер, тоді на південь через гирло Тежу й над узбережжям Аррабіди до мису Ешпішел і на південний схід через лиман Саду до Компорти. Крейсерська висота 2000 футів. Компорта — приватна ґрунтова смуга серед сосен і рисових полів; огляньте її згори."
+      }
+    },
+    {
+      "from": "XLP0009",
+      "to": "LPLG",
+      "via": [
+        {
+          "name": { "en": "Pessegueiro Island", "uk": "Острів Пессегейру" },
+          "lat": 37.8337,
+          "lon": -8.7975,
+          "q": "Q1658438"
+        },
+        {
+          "name": { "en": "Cape St. Vincent", "uk": "Мис Сан-Вісенті" },
+          "lat": 37.0228,
+          "lon": -8.9967
+        },
+        {
+          "name": { "en": "Fortress of Sagres", "uk": "Фортеця Сагреш" },
+          "lat": 37.0007,
+          "lon": -8.9476
+        }
+      ],
+      "briefing": {
+        "en": "**Location 10 — The edge of the known world.** South along the wild Alentejo coast, over empty beaches and the little Pessegueiro island with its ruined fort, to the south-western corner of Europe. Cape St. Vincent ends in sheer cliffs with a lighthouse on top, and beside it the Sagres headland carries the fortress linked by tradition to Prince Henry the Navigator, who gathered sailors, map-makers and shipbuilders in the Algarve in the fifteenth century. From here, Joaquim says, the ships went out to find a world they did not know existed. Inês changes her mind: the last shot will be here after all. Rui says she has changed it four times.\n\n*Navigation:* follow the Atlantic coast south from Comporta past Sines (avoid flying low over the port and industrial area) and Pessegueiro island, continue south along the Costa Vicentina to Cape St. Vincent and Sagres, then east along the Algarve coast to Lagos. Cruise 2,000 ft. Lagos is a short paved strip by the coast; expect a strong westerly wind.",
+        "uk": "**Локація 10 — Край відомого світу.** На південь уздовж дикого узбережжя Алентежу, над порожніми пляжами й маленьким островом Пессегейру зі зруйнованим фортом, до південно-західного кута Європи. Мис Сан-Вісенті закінчується прямовисними кручами з маяком нагорі, а поряд мис Сагреш несе фортецю, яку традиція пов'язує з принцом Енріке Мореплавцем, що у XV столітті збирав в Алгарве моряків, картографів і корабелів. Звідси, каже Жуакін, кораблі вирушали шукати світ, про існування якого й не знали. Інеш передумує: останній кадр буде все-таки тут. Руй каже, що вона передумує вже вчетверте.\n\n*Навігація:* летіть уздовж атлантичного узбережжя на південь від Компорти повз Сінеш (не летіть низько над портом і промзоною) і острів Пессегейру, далі на південь уздовж Кошта-Вісентіни до мису Сан-Вісенті й Сагреша, тоді на схід уздовж узбережжя Алгарве до Лагуша. Крейсерська висота 2000 футів. Лагуш — коротка бетонна смуга біля узбережжя; чекайте сильного західного вітру."
+      }
+    },
+    {
+      "from": "LPLG",
+      "to": "LPFR",
+      "via": [
+        {
+          "name": { "en": "Castle of Silves", "uk": "Замок Сілвеша" },
+          "lat": 37.191,
+          "lon": -8.4379,
+          "q": "Q1971757"
+        },
+        {
+          "name": { "en": "Cathedral of Faro", "uk": "Собор Фару" },
+          "lat": 37.0133,
+          "lon": -7.9347,
+          "q": "Q648397"
+        }
+      ],
+      "briefing": {
+        "en": "**Location 11 — The wrap.** One location is still missing: the Moorish centuries, before the kingdom reached the south. Silves was once a Moorish city of the Algarve, and its castle of red sandstone still crowns the hill above the river, among orange groves. Joaquim films it in the evening light, and Inês closes the notebook. The last hop runs along the coast to Faro, where the old town and its cathedral stand behind walls on the edge of the Ria Formosa lagoon, a maze of sandbanks, channels and salt pans. The producer is waiting in the terminal. The list is ready — and for once, says Joaquim, nobody will have to fake a castle in a studio.\n\n*Navigation:* fly north-east from Lagos to Silves and its castle, then south-east to the coast and east along it past Albufeira to Faro, with the old town and cathedral by the lagoon. Cruise 2,000 ft; at least 1,500 ft over the resorts. Faro is a busy international airport; follow ATC instructions and the VFR reporting points.",
+        "uk": "**Локація 11 — Знято.** Бракує ще однієї локації: маврських століть, до того як королівство дійшло до півдня. Сілвеш колись був маврським містом Алгарве, і його замок із червоного пісковику досі вінчає пагорб над річкою серед помаранчевих гаїв. Жуакін знімає його у вечірньому світлі, і Інеш закриває нотатник. Останній переліт іде вздовж узбережжя до Фару, де старе місто й собор стоять за мурами на краю лагуни Ріа-Формоза — лабіринту мілин, проток і солеварень. Продюсер чекає в терміналі. Список готовий — і цього разу, каже Жуакін, нікому не доведеться підробляти замок у павільйоні.\n\n*Навігація:* з Лагуша летіть на північний схід до Сілвеша й замку, тоді на південний схід до узбережжя й на схід уздовж нього повз Албуфейру до Фару, зі старим містом і собором біля лагуни. Крейсерська висота 2000 футів, щонайменше 1500 футів над курортами. Фару — жвавий міжнародний аеропорт; виконуйте вказівки диспетчера й ідіть через точки звітності ПВП."
+      }
+    }
+  ],
+  "sources": []
+}

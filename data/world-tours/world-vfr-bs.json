@@ -1,0 +1,171 @@
+{
+  "id": "world-vfr-bs",
+  "countries": ["BS"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Bahamas: The Christmas Mail to the Out Islands",
+    "uk": "Багами: Різдвяна пошта для Далеких островів"
+  },
+  "summary": {
+    "en": "A week before Christmas the old mailboat breaks down, and a young island pilot volunteers to carry the holiday mail by air. Twelve legs from Bimini around the Abacos, Eleuthera, Cat Island and San Salvador, down the Exuma Cays and back over Andros, delivering one sack at a time.",
+    "uk": "За тиждень до Різдва старий поштовий катер ламається, і молода острівна пілотеса зголошується доставити святкову пошту повітрям. Дванадцять етапів від Біміні довкола Абако, Ельютери, Кет-Айленду й Сан-Сальвадору, вниз уздовж островів Ексума й назад над Андросом — по одному мішку за раз."
+  },
+  "story": {
+    "en": "For as long as anyone in the Out Islands can remember, Christmas has arrived by sea. The mailboats of the Bahamas still carry letters, parcels, groceries and building timber from island to island, and in December their decks disappear under boxes wrapped in brown paper. This year the *Lady Clementine* has thrown a propeller shaft off Bimini, and the spare part will not come before the New Year.\n\nCeleste Knowles grew up on Bimini watching the boat come in. She is twenty-six, flies a high-wing four-seater for a small charter company, and knows every reef and runway between the Gulf Stream and the Tongue of the Ocean. When the postmaster asks, half joking, whether an aeroplane could do the boat's work, she has already pulled out her charts. The sacks will not all fit at once, so she plans a loop: twelve hops, one island group at a time, picking up and dropping mail at every stop.\n\nThe route is a tour of the whole northern and central Bahamas. It runs from Bimini over Grand Bahama to the lonely cays of the north, down the Loyalist towns of the Abacos and the long thin island of Eleuthera, out to Cat Island and its hilltop hermitage, to San Salvador, where Columbus is traditionally believed to have made his first landfall in 1492, then back down the turquoise chain of the Exumas and over Andros, the largest island of them all.\n\nEach leg is a mailbag: a sack of letters, a story from the island that is waiting for it, and the colours of the shallow sea that every Bahamian pilot learns to read. Fly them in order and bring the empty sacks home to Bimini on Christmas Eve.",
+    "uk": "Скільки пам'ятають мешканці Далеких островів, Різдво завжди припливало морем. Поштові катери Багамів досі возять від острова до острова листи, посилки, продукти й будівельний ліс, і в грудні їхні палуби зникають під коробками в коричневому папері. Цього року «Леді Клементина» зламала гребний вал біля Біміні, а запчастину привезуть не раніше Нового року.\n\nСелеста Ноулз виросла на Біміні й дитиною бігала дивитися, як заходить катер. Їй двадцять шість, вона літає на чотиримісному високоплані невеликої чартерної компанії й знає кожен риф і кожну смугу між Гольфстрімом і глибоководною западиною Язик Океану. Коли поштмейстер напівжартома питає, чи не впорався б із роботою катера літак, вона вже розгортає карти. Усі мішки за раз не влізуть, тож вона планує коло: дванадцять перельотів, по одній групі островів, з поштою, яку вона забирає й залишає на кожній зупинці.\n\nМаршрут — це подорож усіма північними й центральними Багамами. Він веде з Біміні над Великою Багамою до безлюдних північних острівців, уздовж лоялістських містечок Абако й довгої вузької Ельютери, до Кет-Айленду з його пустинькою на пагорбі, до Сан-Сальвадору, де, за усталеною традицією, 1492 року вперше ступив на землю Колумб, а тоді назад уздовж бірюзового ланцюжка Ексуми й над Андросом, найбільшим з усіх островів.\n\nКожен етап — поштовий мішок: пачка листів, історія острова, що на них чекає, і барви мілкого моря, які вчиться читати кожен багамський пілот. Пролетіть їх по черзі й поверніть порожні мішки додому, на Біміні, на Святвечір."
+  },
+  "legs": [
+    {
+      "from": "MYBS",
+      "to": "MYAW",
+      "via": [{ "airport": "MYGM", "action": "low-pass", "lat": 26.6317, "lon": -78.3598 }],
+      "briefing": {
+        "en": "**Mailbag 1 — The far north.** The first sack is the lightest and goes the farthest: a handful of cards for Walker's Cay, the northernmost island of the Bahamas, famous among sport fishermen for marlin and the deep blue water at the edge of the banks. Celeste lifts off from South Bimini, where Ernest Hemingway spent his fishing summers in the 1930s, and heads north over the Gulf Stream, a river of dark blue water flowing between the island and Florida. Grand Bahama passes under the left wing, and she rocks her wings over its old auxiliary airfield before crossing the Little Bahama Bank.\n\n*Navigation:* depart South Bimini north-east across the Gulf Stream to the western end of Grand Bahama, keeping clear of Freeport's control zone. Fly a low pass along Grand Bahama Auxiliary Field, then cross the island and the shallow bank due north to Walker's Cay. Cruise 3,000 ft. Walker's Cay has a short soft runway on a tiny island: plan a careful approach and check the surface before landing.",
+        "uk": "**Мішок 1 — Далека північ.** Перший мішок найлегший, але летить найдалі: жменька листівок для Вокерс-Кей, найпівнічнішого острова Багамів, відомого серед рибалок марлінами й темно-синьою глибиною на краю мілин. Селеста злітає з Південного Біміні, де в 1930-х проводив рибальські літа Ернест Гемінґвей, і бере на північ над Гольфстрімом — рікою темно-синьої води, що тече між островом і Флоридою. Велика Багама пропливає під лівим крилом; Селеста гойдає крилами над її старим допоміжним аеродромом і перетинає мілину Малої Багами.\n\n*Навігація:* з Південного Біміні на північний схід через Гольфстрім до західного краю Великої Багами, оминаючи контрольовану зону Фріпорта. Пройдіть на малій висоті над допоміжним аеродромом Великої Багами, далі через острів і мілку банку строго на північ до Вокерс-Кей. Крейсерська 3000 футів. На Вокерс-Кей коротка ґрунтова смуга на крихітному острові: обережно плануйте захід і огляньте поверхню перед посадкою."
+      }
+    },
+    {
+      "from": "MYAW",
+      "to": "MYAT",
+      "via": [{ "airport": "MYAX", "action": "low-pass", "lat": 26.9504, "lon": -77.5437 }],
+      "briefing": {
+        "en": "**Mailbag 2 — The string of cays.** From Walker's Cay a chain of small islands curves south-east like a necklace towards the mainland of Abaco: Grand Cay, the Double Breasted Cays, Carters Cay, Spanish Cay. Beyond them lies the Sea of Abaco, a sheltered lagoon so clear that from the air the anchor chains of the sailing boats seem to hang in nothing. Celeste follows the cays, waves to the dock at Spanish Cay with a low pass, and lands at Treasure Cay, whose beach is often called one of the most beautiful in the islands. The sack holds a box of seed potatoes and a wedding invitation.\n\n*Navigation:* follow the chain of cays south-east from Walker's Cay along the edge of the Little Bahama Bank. Fly a low pass along the runway at Spanish Cay, then continue south-east across the Sea of Abaco to Treasure Cay. Cruise 2,000 ft. Treasure Cay has a long paved runway inland of the beach; watch for birds and for the afternoon sea breeze.",
+        "uk": "**Мішок 2 — Намисто острівців.** Від Вокерс-Кей ланцюжок маленьких островів вигинається на південний схід, мов намисто, до головного острова Абако: Гранд-Кей, Дабл-Брестед-Кейс, Картерс-Кей, Спаніш-Кей. За ними лежить море Абако — захищена лагуна, така прозора, що згори якірні ланцюги вітрильників ніби висять у порожнечі. Селеста летить уздовж острівців, вітає пірс Спаніш-Кей проходом на малій висоті й сідає на Трежер-Кей, чий пляж часто називають одним із найгарніших на островах. У мішку — ящик насіннєвої картоплі й весільне запрошення.\n\n*Навігація:* уздовж ланцюжка острівців на південний схід від Вокерс-Кей, краєм мілини Малої Багами. Пройдіть на малій висоті над смугою Спаніш-Кей, далі на південний схід через море Абако до Трежер-Кей. Крейсерська 2000 футів. На Трежер-Кей довга бетонна смуга за пляжем; стережіться птахів і пообіднього морського бризу."
+      }
+    },
+    {
+      "from": "MYAT",
+      "to": "MYEH",
+      "via": [
+        { "airport": "MYAM", "action": "low-pass", "lat": 26.5101, "lon": -77.0851 },
+        {
+          "name": { "en": "Elbow Reef Lighthouse, Hope Town", "uk": "Маяк Елбоу-Риф, Гоуп-Таун" },
+          "lat": 26.5394,
+          "lon": -76.9597
+        }
+      ],
+      "briefing": {
+        "en": "**Mailbag 3 — The Loyalist towns.** After the American Revolution, Loyalists who had sided with the British Crown came to Abaco in 1783 and built the clapboard villages that still line its cays. The most famous landmark is the red-and-white striped lighthouse of Hope Town on Elbow Cay, built in the 1860s and still lit by a kerosene burner and wound by hand. Celeste passes Marsh Harbour, the biggest town of Abaco, circles the lighthouse for the keeper's family, whose parcel is in the sack, and then sets out across the Northeast Providence Channel to Eleuthera.\n\n*Navigation:* fly south-east along the Sea of Abaco, make a low pass at Marsh Harbour (Leonard M. Thompson), then circle Hope Town lighthouse at 1,500 ft. Head south-south-east across the deep Northeast Providence Channel, about 60 NM of open water, to North Eleuthera. Cruise 3,500 ft. North Eleuthera serves Harbour Island and Spanish Wells; expect small commuter traffic.",
+        "uk": "**Мішок 3 — Містечка лоялістів.** Після Американської революції лоялісти, що стали на бік британської корони, 1783 року прибули на Абако й збудували дощаті селища, які досі тягнуться вздовж його острівців. Найвідоміший орієнтир — червоно-білий смугастий маяк Гоуп-Тауна на острові Елбоу-Кей, збудований у 1860-х: він досі світить гасовим пальником і заводиться вручну. Селеста проходить Марш-Гарбор, найбільше місто Абако, кружляє над маяком для родини доглядача, чия посилка лежить у мішку, і вирушає через протоку Північно-Східний Провіденс до Ельютери.\n\n*Навігація:* на південний схід уздовж моря Абако, прохід на малій висоті над Марш-Гарбором (аеропорт Леонарда М. Томпсона), коло над маяком Гоуп-Тауна на 1500 футах. Далі на південь-південний схід через глибоку протоку Північно-Східний Провіденс — близько 60 миль відкритої води — до Північної Ельютери. Крейсерська 3500 футів. Північна Ельютера обслуговує Гарбор-Айленд і Спаніш-Веллс; чекайте невеликих приміських літаків."
+      }
+    },
+    {
+      "from": "MYEH",
+      "to": "MYER",
+      "via": [{ "airport": "MYEM", "action": "low-pass", "lat": 25.2836, "lon": -76.3302 }],
+      "briefing": {
+        "en": "**Mailbag 4 — The island of freedom.** Eleuthera takes its name from the Greek word for freedom: in the 1640s a group of settlers from Bermuda, the Eleutheran Adventurers, sailed here in search of a place to worship as they wished. The island is more than a hundred miles long and in places only a few hundred metres wide, with the deep blue Atlantic on one side and the pale green bank on the other. At the Glass Window the two seas almost touch under a narrow bridge. Celeste follows the spine of the island, drops a sack at Governor's Harbour with a low pass for the waiting postmistress, and lands at Rock Sound.\n\n*Navigation:* fly south-east along Eleuthera, keeping the Atlantic on your left, past the Glass Window bridge and Gregory Town. Make a low pass at Governor's Harbour, then follow the island south to Rock Sound. Cruise 2,000 ft. Rock Sound has a long paved runway in the south of the island; trade-wind crosswinds are common.",
+        "uk": "**Мішок 4 — Острів свободи.** Ельютера отримала назву від грецького слова «свобода»: у 1640-х гурт переселенців із Бермуд, «Ельютерські шукачі пригод», приплив сюди в пошуках місця, де можна молитися по-своєму. Острів має понад сотню миль завдовжки, а подекуди лише кілька сотень метрів завширшки: з одного боку темно-синя Атлантика, з другого — блідо-зелена мілина. Біля Скляного Вікна два моря майже торкаються під вузьким мостом. Селеста летить уздовж хребта острова, залишає мішок у Гавернорс-Гарборі проходом на малій висоті для поштарки, що чекає внизу, і сідає в Рок-Саунді.\n\n*Навігація:* на південний схід уздовж Ельютери, тримаючи Атлантику ліворуч, повз міст Скляне Вікно й Грегорі-Таун. Прохід на малій висоті над Гавернорс-Гарбором, далі вздовж острова на південь до Рок-Саунда. Крейсерська 2000 футів. У Рок-Саунді довга бетонна смуга на півдні острова; часто дме боковий пасат."
+      }
+    },
+    {
+      "from": "MYER",
+      "to": "MYCB",
+      "via": [
+        {
+          "name": { "en": "Mount Alvernia", "uk": "Гора Альвернія" },
+          "lat": 24.2942,
+          "lon": -75.4083,
+          "q": "Q746274"
+        }
+      ],
+      "briefing": {
+        "en": "**Mailbag 5 — The hermit's hill.** The biggest parcel of the trip is for Cat Island: a crate of hymn books for the churches of New Bight. Above the village rises Mount Alvernia, only 63 metres high but the highest point of the Bahamas. On its top stands the Hermitage, a tiny stone monastery with a chapel and a bell tower, built by hand by Father Jerome, an English architect turned priest who lived here as a hermit. Celeste has always loved its miniature arches; from the air it looks like a toy left on the hill by a giant child.\n\n*Navigation:* depart Rock Sound south-east across Exuma Sound, about 40 NM of deep water, to the north of Cat Island, then follow the island's west coast south past Arthur's Town and Smith Bay. Circle the Hermitage on Mount Alvernia at 1,000 ft above the hill and land at New Bight just beside it. Cruise 2,500 ft. New Bight's paved runway lies along the shore; watch for goats near the field.",
+        "uk": "**Мішок 5 — Пагорб пустельника.** Найбільша посилка подорожі — для Кет-Айленду: ящик молитовників для церков Нью-Байта. Над селом здіймається гора Альвернія — лише 63 метри заввишки, але це найвища точка Багамів. На її вершині стоїть Пустинька — крихітний кам'яний монастир із каплицею й дзвіницею, збудований власноруч отцем Джеромом, англійським архітектором, що став священником і жив тут пустельником. Селеста завжди любила його мініатюрні арки: згори він схожий на іграшку, яку велетенська дитина забула на пагорбі.\n\n*Навігація:* із Рок-Саунда на південний схід через протоку Ексума-Саунд — близько 40 миль глибокої води — до північного краю Кет-Айленду, далі вздовж західного берега острова на південь повз Артурс-Таун і Сміт-Бей. Зробіть коло над Пустинькою на горі Альвернія на 1000 футів над пагорбом і сідайте в Нью-Байті поруч. Крейсерська 2500 футів. Бетонна смуга Нью-Байта тягнеться вздовж берега; стережіться кіз біля летовища."
+      }
+    },
+    {
+      "from": "MYCB",
+      "to": "MYSM",
+      "via": [
+        { "airport": "MYE4", "action": "low-pass", "lat": 24.1543, "lon": -75.5192 },
+        {
+          "name": { "en": "San Salvador Island", "uk": "Острів Сан-Сальвадор" },
+          "lat": 24.035,
+          "lon": -74.4975,
+          "q": "Q845540"
+        }
+      ],
+      "briefing": {
+        "en": "**Mailbag 6 — The landfall island.** San Salvador is the loneliest stop of the route, a small island on the Atlantic edge of the Bahamas with a great salt lake in its middle. It is traditionally held to be Guanahani, the island where Christopher Columbus first landed in the Americas on 12 October 1492, and several monuments along its western shore mark the event. For the islanders, though, the day that matters this week is the one when the mail arrives. Celeste carries cards from children in Nassau to the school here.\n\n*Navigation:* fly south along Cat Island to a low pass at Hawks Nest on its southern tip, then head east across about 55 NM of open Atlantic to San Salvador. Look for the island's inland lakes and the white tower of the Dixon Hill lighthouse in the north-east. Cruise 3,500 ft. San Salvador's long runway is on the north-west of the island near Cockburn Town.",
+        "uk": "**Мішок 6 — Острів першого берега.** Сан-Сальвадор — найсамотніша зупинка маршруту: невеликий острів на атлантичному краю Багамів із великим солоним озером посередині. За традицією його вважають Гуанагані — островом, де 12 жовтня 1492 року Христофор Колумб уперше ступив на землю Америки, і кілька пам'ятників уздовж західного берега нагадують про цю подію. Утім, для острів'ян цього тижня найважливіший день — той, коли прибуде пошта. Селеста везе сюди до школи листівки від дітей із Нассау.\n\n*Навігація:* на південь уздовж Кет-Айленду до проходу на малій висоті над Гокс-Нест на його південному краю, далі на схід — близько 55 миль відкритої Атлантики — до Сан-Сальвадору. Шукайте внутрішні озера острова й білу вежу маяка Діксон-Гілл на північному сході. Крейсерська 3500 футів. Довга смуга Сан-Сальвадору — на північному заході острова біля Кокберн-Тауна."
+      }
+    },
+    {
+      "from": "MYSM",
+      "to": "MYEF",
+      "via": [{ "airport": "MYLS", "action": "low-pass", "lat": 23.5831, "lon": -75.2688 }],
+      "briefing": {
+        "en": "**Mailbag 7 — The regatta harbour.** On the way back west Celeste crosses to the northern tip of Long Island, where Stella Maris waits for a bag of letters dropped off with a low pass. Then she heads for Great Exuma and George Town, a pastel village on Elizabeth Harbour, the wide sheltered water where hundreds of yachts anchor in winter and where Bahamian wooden sloops race every spring in the Family Island Regatta. The sack for George Town is the heaviest of the day: half of the Exumas collect their mail here.\n\n*Navigation:* depart San Salvador west across about 50 NM of open sea to the north of Long Island. Fly a low pass at Stella Maris, then continue west across Exuma Sound to Great Exuma. Cruise 3,500 ft. Exuma International lies north of George Town; expect commuter traffic and a crosswind from the trade winds.",
+        "uk": "**Мішок 7 — Гавань регати.** Дорогою назад на захід Селеста перелітає до північного краю Лонг-Айленду, де Стелла-Маріс чекає на мішок листів, скинутий проходом на малій висоті. Далі вона бере курс на Велику Ексуму й Джорджтаун — пастельне містечко над гаванню Елізабет, широкою захищеною водою, де взимку стоять на якорі сотні яхт і де щовесни на Регаті Далеких островів змагаються багамські дерев'яні шлюпи. Мішок для Джорджтауна — найважчий за день: тут забирає свою пошту пів Ексуми.\n\n*Навігація:* із Сан-Сальвадору на захід — близько 50 миль відкритого моря — до північного краю Лонг-Айленду. Прохід на малій висоті над Стелла-Маріс, далі на захід через Ексума-Саунд до Великої Ексуми. Крейсерська 3500 футів. Міжнародний аеропорт Ексуми — на північ від Джорджтауна; чекайте приміських літаків і бокового пасату."
+      }
+    },
+    {
+      "from": "MYEF",
+      "to": "MYES",
+      "via": [{ "airport": "MYEL", "action": "low-pass", "lat": 23.775, "lon": -76.103 }],
+      "briefing": {
+        "en": "**Mailbag 8 — The swimming pigs.** North of Great Exuma the islands break up into the Exuma Cays, hundreds of rocks and islets strung along the edge of the bank, with the indigo depths of Exuma Sound on one side and water so shallow and bright on the other that it seems lit from below. Celeste makes a low pass at Lee Stocking Island, once home to a marine research station, and lands at Staniel Cay. Next door is Big Major Cay, where pigs swim out to meet the boats, and Thunderball Grotto, the cave where part of the James Bond film *Thunderball* was shot in 1965.\n\n*Navigation:* fly north-west along the Exuma Cays, keeping the deep water of Exuma Sound on your right. Make a low pass at Lee Stocking, then continue up the chain to Staniel Cay. Cruise 1,500 ft over the water. Staniel Cay has a short paved runway that ends at the sea on both sides: fly a precise approach and keep your speed under control.",
+        "uk": "**Мішок 8 — Свині-плавці.** На північ від Великої Ексуми острови розсипаються на острівці Ексуми — сотні скель і клаптиків суходолу вздовж краю мілини: з одного боку індигова глибина Ексума-Саунду, з другого — вода така мілка й яскрава, ніби її підсвічують знизу. Селеста проходить на малій висоті над островом Лі-Стокінг, де колись працювала морська дослідна станція, і сідає на Станієл-Кей. Поруч Біг-Мейджор-Кей, де свині випливають назустріч човнам, і грот Тандерболл — печера, де 1965 року знімали частину фільму про Джеймса Бонда «Кульова блискавка».\n\n*Навігація:* на північний захід уздовж острівців Ексуми, тримаючи глибоку воду Ексума-Саунду праворуч. Прохід на малій висоті над Лі-Стокінгом, далі вздовж ланцюжка до Станієл-Кей. Крейсерська 1500 футів над водою. На Станієл-Кей коротка бетонна смуга, що з обох кінців закінчується морем: заходьте точно й тримайте швидкість під контролем."
+      }
+    },
+    {
+      "from": "MYES",
+      "to": "MYEN",
+      "via": [
+        {
+          "name": {
+            "en": "Exuma Cays Land and Sea Park",
+            "uk": "Наземний і морський парк островів Ексума"
+          },
+          "lat": 24.4008,
+          "lon": -76.6332
+        }
+      ],
+      "briefing": {
+        "en": "**Mailbag 9 — The park of the iguanas.** There is no post office in the Exuma Cays Land and Sea Park, only a ranger station on Warderick Wells, but the rangers get Christmas mail too. Founded in 1958, the park was the first marine reserve in the Bahamas: no fishing, no taking of shells or coral, and its reefs and seagrass beds have become a nursery for fish, conch and lobster. Rock iguanas sun themselves on its cays and hutias, small native rodents, live in its scrub. Celeste flies the length of the park slowly, the rangers' parcel ready for the next boat from Normans Cay.\n\n*Navigation:* follow the Exuma Cays north-west from Staniel Cay through the park. Stay at or above 1,500 ft over the park so as not to disturb wildlife, then continue up the chain to Normans Cay. Cruise 1,500 ft. Normans Cay has a paved runway across a narrow island; expect gusty winds across the field.",
+        "uk": "**Мішок 9 — Парк ігуан.** У Наземному й морському парку островів Ексума немає пошти — лише станція рейнджерів на Вордерік-Веллс, але й рейнджери отримують різдвяні листи. Парк, заснований 1958 року, став першим морським заповідником Багамів: тут не можна рибалити, збирати мушлі чи корали, тож його рифи й луки морської трави стали розсадником для риби, стромбусів і лангустів. На острівцях гріються на сонці скельні ігуани, а в чагарниках живуть хутії — маленькі місцеві гризуни. Селеста повільно пролітає парк від краю до краю, і посилка для рейнджерів уже чекає на найближчий човен із Норманс-Кей.\n\n*Навігація:* уздовж острівців Ексуми на північний захід від Станієл-Кей через парк. Над парком тримайтеся не нижче 1500 футів, щоб не турбувати тварин, далі вздовж ланцюжка до Норманс-Кей. Крейсерська 1500 футів. На Норманс-Кей бетонна смуга впоперек вузького острова; чекайте поривчастого бокового вітру."
+      }
+    },
+    {
+      "from": "MYEN",
+      "to": "MYAF",
+      "via": [
+        {
+          "name": { "en": "New Providence", "uk": "Нью-Провіденс" },
+          "lat": 25.03,
+          "lon": -77.405,
+          "q": "Q858513"
+        }
+      ],
+      "briefing": {
+        "en": "**Mailbag 10 — The capital's sack.** Celeste's route passes Nassau only to collect the last sacks from the General Post Office. New Providence is a small island, but it holds most of the country's people: the pastel government buildings on Bay Street, the cruise ships at Prince George Wharf, the old forts that once guarded the harbour from pirates. Then she turns away from the bustle across the Tongue of the Ocean, a deep marine canyon more than a mile deep, its water so dark it looks like ink after the bright shallows of the Exumas.\n\n*Navigation:* depart Normans Cay north-west across the Yellow Bank towards New Providence. Contact Nassau approach early and follow its instructions around the island at 2,000 ft or as cleared. Then head south-west across the Tongue of the Ocean to Andros Town on the east coast of Andros. Cruise 2,500 ft. Andros Town (Fresh Creek) has a paved runway near the shore; the island beyond is low forest and mangroves.",
+        "uk": "**Мішок 10 — Мішок зі столиці.** Маршрут Селести проходить повз Нассау лише заради останніх мішків із Головного поштамту. Нью-Провіденс — невеликий острів, але тут живе більшість населення країни: пастельні урядові будівлі на Бей-стріт, круїзні лайнери біля пристані Принца Джорджа, старі форти, що колись захищали гавань від піратів. Тоді вона відвертає від метушні через Язик Океану — глибоководний морський каньйон завглибшки понад милю, чия вода після яскравих мілин Ексуми здається чорнилом.\n\n*Навігація:* із Норманс-Кей на північний захід через мілину Єллоу-Бенк до Нью-Провіденсу. Заздалегідь вийдіть на зв'язок із підходом Нассау й обходьте острів на 2000 футах або як дозволять. Далі на південний захід через Язик Океану до Андрос-Тауна на східному березі Андросу. Крейсерська 2500 футів. В Андрос-Тауні (Фреш-Крік) бетонна смуга біля берега; далі острів — низький ліс і мангри."
+      }
+    },
+    {
+      "from": "MYAF",
+      "to": "MYBG",
+      "via": [{ "airport": "MYAN", "action": "low-pass", "lat": 25.0539, "lon": -78.0489 }],
+      "briefing": {
+        "en": "**Mailbag 11 — The island of blue holes.** Andros is the largest island of the Bahamas and the least crowded: a maze of pine forest, mangrove creeks and tidal flats, bordered on the east by one of the longest barrier reefs in the world. Its land and sea are dotted with blue holes, deep round sinkholes that look like dark eyes in the green from the air. In Fresh Creek Celeste leaves a parcel at the workshop where Androsia batik cloth is dyed and printed, then flies north over the creeks to San Andros and across to the Berry Islands, a fishing archipelago where the post comes by boat once a week.\n\n*Navigation:* fly north-west along the east coast of Andros with the barrier reef on your right, looking for blue holes inland. Make a low pass at San Andros, then cross the bank north to Great Harbour Cay in the Berry Islands. Cruise 2,000 ft. Great Harbour Cay has a paved runway on a long narrow island; watch for crosswinds.",
+        "uk": "**Мішок 11 — Острів блакитних дір.** Андрос — найбільший острів Багамів і найменш залюднений: лабіринт соснового лісу, мангрових проток і припливних мілин, облямований зі сходу одним із найдовших бар'єрних рифів світу. Його суходіл і море всіяні блакитними дірами — глибокими круглими карстовими провалами, що згори виглядають темними очима в зелені. У Фреш-Кріку Селеста залишає посилку в майстерні, де фарбують і друкують батик «Андросія», а тоді летить на північ над протоками до Сан-Андросу й далі до островів Беррі — рибальського архіпелагу, куди пошта приходить човном раз на тиждень.\n\n*Навігація:* на північний захід уздовж східного берега Андросу, з бар'єрним рифом праворуч, шукаючи блакитні діри в глибині острова. Прохід на малій висоті над Сан-Андросом, далі через мілину на північ до Грейт-Гарбор-Кей на островах Беррі. Крейсерська 2000 футів. На Грейт-Гарбор-Кей бетонна смуга на довгому вузькому острові; зважайте на боковий вітер."
+      }
+    },
+    {
+      "from": "MYBG",
+      "to": "MYBS",
+      "via": [{ "airport": "MYCC", "action": "low-pass", "lat": 25.5544, "lon": -79.2753 }],
+      "briefing": {
+        "en": "**Mailbag 12 — Home for Christmas Eve.** The sacks are empty. Celeste flies west across the Great Bahama Bank, a vast plain of shallow water where the sand ripples on the bottom can be seen from 2,000 feet and the colours run from white to emerald. Ahead lies the dark line of the Gulf Stream and the low silhouettes of the Biminis. She swings south to rock her wings over Cat Cay, where the mailboat's captain is waiting for his spare part, and turns north for home. On the dock at Alice Town the postmaster has already hung the first lights. The Christmas mail has arrived, this year by air.\n\n*Navigation:* depart Great Harbour Cay west across the Great Bahama Bank, about 75 NM of shallow water with no islands. Fly a low pass at North Cat Cay, then follow the edge of the bank north to South Bimini. Cruise 2,000 ft. South Bimini has a long paved runway; keep clear of the Gulf Stream showers that often build in the afternoon.",
+        "uk": "**Мішок 12 — Додому на Святвечір.** Мішки порожні. Селеста летить на захід над Великою Багамською мілиною — безкраєю рівниною мілкої води, де з 2000 футів видно піщані брижі на дні, а барви переходять від білої до смарагдової. Попереду темніє смуга Гольфстріму й низькі силуети островів Біміні. Вона звертає на південь, щоб погойдати крилами над Кет-Кей, де капітан поштового катера чекає на свою запчастину, і повертає на північ — додому. На пристані в Еліс-Тауні поштмейстер уже повісив перші вогники. Різдвяна пошта прибула — цього року повітрям.\n\n*Навігація:* із Грейт-Гарбор-Кей на захід через Велику Багамську мілину — близько 75 миль мілкої води без жодного острова. Прохід на малій висоті над Норт-Кет-Кей, далі краєм мілини на північ до Південного Біміні. Крейсерська 2000 футів. На Південному Біміні довга бетонна смуга; оминайте зливи над Гольфстрімом, що часто наростають по обіді."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Exuma_Cays_Land_and_Sea_Park",
+    "https://bnt.bs/explore/exuma/exuma-cays-land-sea-park/"
+  ]
+}

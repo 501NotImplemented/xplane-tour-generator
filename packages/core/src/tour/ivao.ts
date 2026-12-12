@@ -149,22 +149,53 @@ export function icaoRoutePoint(latitude: number, longitude: number): string {
   );
 }
 
+/** A place name as one word of a route: "Velyki Mosty" → "VELYKI-MOSTY". */
+export function routePlaceName(name: string): string {
+  return planText(name)
+    .replace(/[^A-Z0-9-]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
 /**
- * A leg flown by sight: direct from the departure through its waypoints,
- * each as coordinates (ICAO Doc 4444, appendix 2, item 15: a route names
- * points, not aerodromes; no DCT between two points given as coordinates;
- * the route ends at its last point, the destination being a field of its
- * own). Without waypoints: DCT.
+ * A leg flown by sight: direct from the departure through its waypoints.
+ * A point with a settlement's name (the nearest one, looked up by the
+ * caller) is filed by that name, as a pilot tells a VFR route: "DCT
+ * NOVYI-OLEKSYNETS DCT BRODY". One without is written as coordinates
+ * (ICAO Doc 4444, appendix 2, item 15; no DCT between two coordinates).
+ * Without waypoints: DCT.
  */
-function waypointRoute(leg: Tour['legs'][number]): string {
-  const points = (leg.waypoints ?? []).map((waypoint) =>
-    icaoRoutePoint(waypoint.latitude, waypoint.longitude),
-  );
-  return ['DCT', ...points].join(' ');
+function waypointRoute(leg: Tour['legs'][number], places: readonly (string | undefined)[]): string {
+  const words = ['DCT'];
+  let afterCoordinates = false;
+  (leg.waypoints ?? []).forEach((waypoint, index) => {
+    const name = places[index] === undefined ? '' : routePlaceName(places[index]);
+    const coordinates = name === '';
+    // DCT between named points, none between two coordinates.
+    if (words.length > 1 && !(coordinates && afterCoordinates)) words.push('DCT');
+    words.push(coordinates ? icaoRoutePoint(waypoint.latitude, waypoint.longitude) : name);
+    afterCoordinates = coordinates;
+  });
+  return words.join(' ');
+}
+
+/** What the caller found for the plan beyond the tour itself. */
+export interface IvaoPlanExtras {
+  /**
+   * Alternates near the destination, best first, for a leg that has fewer
+   * than two of its own (an imported tour keeps none).
+   */
+  readonly alternates?: readonly string[];
+  /** The nearest settlement of each of the leg's waypoints, in their order (VFR). */
+  readonly places?: readonly (string | undefined)[];
 }
 
 /** The leg's plan for IVAO's form; undefined when the tour has no such leg. */
-export function ivaoFlightPlan(tour: Tour, legIndex: number): IvaoFlightPlan | undefined {
+export function ivaoFlightPlan(
+  tour: Tour,
+  legIndex: number,
+  extras: IvaoPlanExtras = {},
+): IvaoFlightPlan | undefined {
   const leg = tour.legs[legIndex];
   const from = tour.stops[legIndex] as TourStop | undefined;
   const to = tour.stops[legIndex + 1] as TourStop | undefined;
@@ -190,9 +221,14 @@ export function ivaoFlightPlan(tour: Tour, legIndex: number): IvaoFlightPlan | u
   remarks.push(
     `RMK/${planText(`${tour.name} leg ${legIndex + 1} of ${tour.legs.length}`)} X-PLANE TOUR GENERATOR`,
   );
-  const alternates = leg.alternates
-    .map((alternate) => alternate.ident)
-    .filter((ident) => IcaoAirport.test(ident));
+  // The leg's own alternates first, then the ones found near the destination.
+  const alternates = [
+    ...new Set(
+      [...leg.alternates.map((alternate) => alternate.ident), ...(extras.alternates ?? [])].filter(
+        (ident) => IcaoAirport.test(ident) && ident !== arrivalId && ident !== departureId,
+      ),
+    ),
+  ];
   const flightLevel = feet >= FlightLevelFromFeet;
   return {
     flightRules: ifr ? 'I' : 'V',
@@ -209,7 +245,7 @@ export function ivaoFlightPlan(tour: Tour, legIndex: number): IvaoFlightPlan | u
     ),
     altitudeType: flightLevel ? 'F' : 'A',
     altitude: Math.round(feet / HundredFeet),
-    route: leg.ifr?.routeString.trim() || waypointRoute(leg),
+    route: leg.ifr?.routeString.trim() || waypointRoute(leg, extras.places ?? []),
     arrivalId,
     eet: Math.round(leg.minutes) * SecondsPerMinute,
     ...(alternates[0] === undefined ? {} : { alternativeId: alternates[0] }),

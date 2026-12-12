@@ -1,0 +1,146 @@
+{
+  "id": "world-vfr-ar",
+  "countries": ["AR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Argentina: The Covers of the Patagonian Line",
+    "uk": "Аргентина: Конверти Патагонської лінії"
+  },
+  "summary": {
+    "en": "A flight instructor from San Fernando agrees to carry a sack of commemorative envelopes from Buenos Aires to the Welsh valley of the Chubut, stamping them at every airfield on the way. Eleven legs across the pampas, the dunes of the Atlantic coast and the empty Patagonian plateau, in the wake of the mail pilots of Aeroposta Argentina and of Antoine de Saint-Exupéry.",
+    "uk": "Льотна інструкторка із Сан-Фернандо погоджується відвезти мішок пам'ятних конвертів із Буенос-Айреса до валлійської долини Чубуту й поставити на них штемпель кожного аеродрому дорогою. Одинадцять етапів над пампою, дюнами атлантичного узбережжя та порожнім Патагонським плато — слідами поштових пілотів «Аеропости Архентини» та Антуана де Сент-Екзюпері."
+  },
+  "story": {
+    "en": "Inés Albarracín teaches flying at San Fernando, on the edge of the Paraná delta. One autumn evening an elderly gentleman from a stamp collectors' club walks into the flight school with a canvas bag. Her late grandfather, he explains, was a member for forty years, and the club has one last wish of his to fulfil: to send a set of envelopes by air, the old way, from Buenos Aires to Patagonia, each one postmarked at every field where the aircraft lands.\n\nThe idea is not a whim. In 1929 the French-owned airline Aeroposta Argentina opened its Patagonian line. Its director in Buenos Aires was a young pilot named Antoine de Saint-Exupéry, and on 1 November 1929 he flew the inaugural service south from Bahía Blanca to Comodoro Rivadavia, with stops at San Antonio Oeste and Trelew. Two years later he published *Night Flight*, a novel about the Argentine air mail, its pilots and the man who waits for them in the office in Buenos Aires.\n\nInés's grandfather loved that book. Inside the bag she finds his copy, the envelopes, a rubber stamp and a list of airfields in his careful handwriting: the pampas, the coast, the sierras, Bahía Blanca, the Río Negro, and at the end Trelew, where the Welsh settlers' valley meets the old mail route.\n\nShe agrees. Her aircraft is a modern four-seater, not a Laté 25, and she will fly by day, not by night. But the land below is the same wide, flat, windy country, the rivers still lead south, and the wind still blows from the west. Each leg is a new postmark. Fly them in order, and bring the last cover to Trelew.",
+    "uk": "Інес Альбаррасін навчає літати в Сан-Фернандо, на краю дельти Парани. Одного осіннього вечора до льотної школи заходить літній пан із клубу філателістів і несе полотняну торбу. Її покійний дідусь, пояснює він, сорок років був членом клубу, і клуб хоче виконати його останнє бажання: відправити добірку конвертів повітрям, по-старому, з Буенос-Айреса до Патагонії, щоб на кожному стояв штемпель кожного аеродрому, де сяде літак.\n\nЦе не примха. 1929 року авіакомпанія «Аеропоста Архентина», що належала французам, відкрила Патагонську лінію. Її директором у Буенос-Айресі був молодий пілот Антуан де Сент-Екзюпері, і 1 листопада 1929 року він сам провів перший рейс на південь — із Баїя-Бланки до Комодоро-Рівадавії з посадками в Сан-Антоніо-Оесте й Трелеві. За два роки вийшов його роман «Нічний політ» — про аргентинську повітряну пошту, її пілотів і людину, яка чекає на них у конторі в Буенос-Айресі.\n\nДідусь Інес цю книжку любив. У торбі вона знаходить його примірник, конверти, гумовий штемпель і список аеродромів, виписаний акуратним почерком: пампа, узбережжя, гори, Баїя-Бланка, Ріо-Неґро, а наприкінці — Трелев, де долина валлійських поселенців зустрічається зі старою поштовою трасою.\n\nВона погоджується. Її літак — сучасний чотиримісник, а не «Лате-25», і летітиме вона вдень, а не вночі. Але земля внизу та сама — широка, пласка, вітряна, ріки так само ведуть на південь, а вітер так само дме із заходу. Кожен етап — новий штемпель. Пролетіть їх по черзі й довезіть останній конверт до Трелева."
+  },
+  "legs": [
+    {
+      "from": "SADF",
+      "to": "SA4A",
+      "via": [
+        {
+          "name": { "en": "Cathedral of La Plata", "uk": "Кафедральний собор Ла-Плати" },
+          "lat": -34.9229,
+          "lon": -57.9563,
+          "q": "Q1050663"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 1 — The planned city.** Inés stamps the first cover in the club room at San Fernando, under the eyes of the old gentleman, and loads the sack behind her seat. The first leg takes her south-east along the Río de la Plata, past the sprawl of Buenos Aires, to La Plata. The provincial capital was founded in 1882 as a planned city, laid out on a perfect square with diagonal avenues, and its neo-Gothic cathedral is the tallest building in the grid. Then the pampas begin, and with them Chascomús and its wide lagoon.\n\n*Navigation:* depart San Fernando to the south-east, keep the river shore on your left and stay clear of the Aeroparque and Ezeiza airspace. Find the twin spires of the cathedral in the middle of La Plata's square grid, then turn south across flat farmland to the big lagoon of Chascomús. Cruise 2,000 ft, at least 1,500 ft above the towns. The aerodrome lies by the town on the lagoon's western side; paved runway.",
+        "uk": "**Штемпель 1 — Місто за планом.** Перший конверт Інес штемпелює в клубній кімнаті в Сан-Фернандо, під пильним поглядом старого пана, і вкладає торбу за своє сидіння. Перший етап веде на південний схід уздовж Ла-Плати, повз безмежний Буенос-Айрес, до міста Ла-Плата. Столицю провінції заснували 1882 року як місто за планом — ідеальний квадрат із діагональними проспектами, а неоготичний собор найвищий у цій сітці. Далі починається пампа, а з нею — Часкомус і його широка лагуна.\n\n*Навігація:* зліт із Сан-Фернандо на південний схід, берег ріки тримайте ліворуч і обходьте зони Аеропарке та Есейси. Знайдіть дві вежі собору посеред квадратної сітки Ла-Плати, тоді беріть на південь над рівними полями до великої лагуни Часкомуса. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Аеродром біля міста на західному березі лагуни, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "SA4A",
+      "to": "SAZV",
+      "via": [{ "airport": "SAZD", "action": "low-pass", "lat": -36.3214, "lon": -57.7211 }],
+      "briefing": {
+        "en": "**Postmark 2 — Pines on the dunes.** In her grandfather's copy of *Night Flight* Inés finds a pencil line under a passage about the pilot who sees the lights of the farms scattered across the dark plain like ships at sea. By day the pampas south of Chascomús are a green sea indeed: cattle, lagoons, rows of eucalyptus around lonely estancias. She salutes the old town of Dolores with a low pass and heads for the Atlantic. Villa Gesell was founded in 1931 by Carlos Gesell, who planted pines and acacias to hold the moving sand dunes in place; today the town lives among his forest.\n\n*Navigation:* fly south-south-east over the flat, wet pampas, with many shallow lagoons as checkpoints. Make a low pass over the Dolores aerodrome south of the town, then continue south-east until the coastal dunes and the dark band of pine forest appear. Cruise 2,000 ft. Villa Gesell's paved runway lies inland of the town; expect a sea breeze across the runway in the afternoon.",
+        "uk": "**Штемпель 2 — Сосни на дюнах.** У дідусевому примірнику «Нічного польоту» Інес знаходить підкреслений олівцем уривок про пілота, якому вогні ферм, розкидані темною рівниною, нагадують кораблі в морі. Удень пампа на південь від Часкомуса і справді схожа на зелене море: худоба, лагуни, ряди евкаліптів довкола самотніх естансій. Старе місто Долорес Інес вітає низьким проходом і бере курс до Атлантики. Вілья-Хесель 1931 року заснував Карлос Хесель — він садив сосни й акації, щоб зупинити мандрівні піщані дюни; тепер містечко живе посеред його лісу.\n\n*Навігація:* курс на південь-південний схід над рівною, вологою пампою, де орієнтирами правлять численні мілкі лагуни. Пройдіть низько над аеродромом Долорес на південь від міста, далі на південний схід, доки не з'являться прибережні дюни й темна смуга соснового лісу. Крейсерська висота 2000 футів. Смуга Вілья-Хеселя з твердим покриттям — углибині суходолу від міста; по обіді чекайте бокового морського бризу."
+      }
+    },
+    {
+      "from": "SAZV",
+      "to": "SAEM",
+      "via": [{ "airport": "SAZM", "action": "low-pass", "lat": -37.9342, "lon": -57.5733 }],
+      "briefing": {
+        "en": "**Postmark 3 — The tango city.** The third leg follows the beaches south to Mar del Plata, the great seaside resort of Argentina. Its airport bears the name of Astor Piazzolla, the composer who changed tango forever and was born in the city in 1921. Inés hums a few bars of *Libertango* over the radio-quiet coast, flies a low pass along the airport's runway and continues to the smaller field at Miramar, where the club has a friend waiting with a fresh ink pad for the postmark.\n\n*Navigation:* follow the coastline south-west from Villa Gesell past Mar Chiquita lagoon, keeping the beach on your left. Request a low pass at Mar del Plata (controlled airport) and keep at least 1,500 ft over the city, then continue along the cliffs and beaches to Miramar. Cruise 1,500–2,000 ft. Miramar's paved runway lies north-west of the town; watch for gusty winds off the sea.",
+        "uk": "**Штемпель 3 — Місто танго.** Третій етап веде пляжами на південь до Мар-дель-Плати, найбільшого морського курорту Аргентини. Її аеропорт носить ім'я Астора П'яццолли — композитора, що назавжди змінив танго й народився в цьому місті 1921 року. Інес наспівує кілька тактів «Лібертанго» над тихим узбережжям, проходить низько над смугою аеропорту й летить далі, до маленького поля в Мірамарі, де на неї чекає друг клубу зі свіжою штемпельною подушкою.\n\n*Навігація:* ідіть уздовж берега на південний захід від Вілья-Хеселя повз лагуну Мар-Чікіта, пляж — ліворуч. Запросіть низький проліт у Мар-дель-Платі (контрольований аеропорт) і тримайте щонайменше 1500 футів над містом, далі вздовж круч і пляжів до Мірамара. Крейсерська висота 1500–2000 футів. Смуга Мірамара з твердим покриттям — на північний захід від міста; зважайте на поривчастий вітер із моря."
+      }
+    },
+    {
+      "from": "SAEM",
+      "to": "SA1B",
+      "via": [{ "airport": "SA2O", "action": "low-pass", "lat": -37.9151, "lon": -58.3443 }],
+      "briefing": {
+        "en": "**Postmark 4 — Champion and moving stone.** Inland now, towards the first hills of the pampas. Balcarce, at the foot of the Sierra de la Tinta, is the hometown of Juan Manuel Fangio, born here in 1911 and five times Formula One world champion; the town keeps his memory in a motor-racing museum. Inés flies a low pass over the little aerodrome in his honour. Beyond lies Tandil, in a ring of granite hills. The town was famous for the Piedra Movediza, a huge rocking stone balanced on the edge of a hill, which finally fell on 29 February 1912; a replica now stands in its place.\n\n*Navigation:* head north-west across farmland to Balcarce and make a low pass over its aerodrome west of the town, then follow the line of low sierras north-west to Tandil. Cruise 3,000 ft: the hills rise to about 1,600 ft. Tandil Aeroclub is a grass field on the northern side of the town; check the windsock, the hills cause turbulence in strong winds.",
+        "uk": "**Штемпель 4 — Чемпіон і хиткий камінь.** Тепер углиб суходолу, до перших пагорбів пампи. Балькарсе біля підніжжя Сьєрра-де-ла-Тінта — рідне місто Хуана Мануеля Фанхіо, що народився тут 1911 року й п'ять разів ставав чемпіоном світу у «Формулі-1»; місто береже пам'ять про нього в музеї автоперегонів. На його честь Інес проходить низько над маленьким аеродромом. Далі — Тандиль у кільці гранітних пагорбів. Місто славилося П'єдра-Мовесідою — величезним хитким каменем на краю схилу, який нарешті впав 29 лютого 1912 року; тепер на його місці стоїть копія.\n\n*Навігація:* курс на північний захід над полями до Балькарсе, низький проліт над аеродромом на захід від міста, далі вздовж пасма невисоких гір на північний захід до Тандиля. Крейсерська висота 3000 футів: пагорби сягають близько 1600 футів. Аероклуб Тандиля — ґрунтове поле на північній околиці міста; гляньте на вітроказ, у сильний вітер над пагорбами бовтанка."
+      }
+    },
+    {
+      "from": "SA1B",
+      "to": "SAZH",
+      "via": [{ "airport": "SA6R", "action": "low-pass", "lat": -38.0331, "lon": -60.1339 }],
+      "briefing": {
+        "en": "**Postmark 5 — The wheat road.** South-west of Tandil the hills fall away and the land opens into the wheat country of the southern pampas. The grain elevators of every small town stand like lighthouses, and the railway lines run straight to the horizon. In *Night Flight* the mail pilots measure the plain by the lights of such towns; Inés measures it by silos. She stamps a cover with a low pass over González Chaves and lands at Tres Arroyos, a farming town settled by many immigrant families, among them a large Danish community.\n\n*Navigation:* fly south-west over open farmland; railway lines and the grain silos of the towns are the best checkpoints. Make a low pass over González Chaves aerodrome, then continue south to Tres Arroyos. Cruise 2,500 ft. Tres Arroyos has a paved runway west of the town, easy to find beside the main road.",
+        "uk": "**Штемпель 5 — Пшенична дорога.** На південний захід від Тандиля пагорби відступають, і земля розгортається пшеничним краєм південної пампи. Елеватори кожного містечка стоять, мов маяки, а залізниці біжать навпростець до обрію. У «Нічному польоті» поштові пілоти міряють рівнину вогнями таких містечок, а Інес міряє її силосними вежами. Конверт вона штемпелює після низького проходу над Гонсалес-Чавесом і сідає в Трес-Арройосі — хліборобському місті, яке заселяли родини іммігрантів, серед них велика данська громада.\n\n*Навігація:* курс на південний захід над відкритими полями; найкращі орієнтири — залізниці й елеватори містечок. Пройдіть низько над аеродромом Гонсалес-Чавеса, далі на південь до Трес-Арройоса. Крейсерська висота 2500 футів. Смуга Трес-Арройоса з твердим покриттям — на захід від міста, її легко знайти біля головної дороги."
+      }
+    },
+    {
+      "from": "SAZH",
+      "to": "SA92",
+      "via": [{ "airport": "SA71", "action": "low-pass", "lat": -38.2164, "lon": -61.7508 }],
+      "briefing": {
+        "en": "**Postmark 6 — Villa Harding Green.** Ahead the Sierra de la Ventana rises from the plain, the highest hills of Buenos Aires province, its ridges topped by the peak with a hole through it that gave the range its name, the \"window\". Inés passes the village of Saldungaray at the foot of the range and turns south towards the sea. Bahía Blanca was the starting point of the Patagonian line: on 1 November 1929 Saint-Exupéry took off from the airfield at Villa Harding Green here on the inaugural mail flight to Comodoro Rivadavia. From now on, Inés is flying his route.\n\n*Navigation:* head west across farmland until the Sierra de la Ventana appears on the right; pass south of the range, never over the ridges, and make a low pass over Saldungaray aerodrome. Then turn south-west to Bahía Blanca. Cruise 3,500 ft near the hills (peaks over 3,500 ft), descending to 2,000 ft. The Aeroclub field lies north of the city; stay clear of the Comandante Espora airspace.",
+        "uk": "**Штемпель 6 — Вілья-Гардінг-Грін.** Попереду з рівнини здіймається Сьєрра-де-ла-Вентана — найвищі гори провінції Буенос-Айрес; на одному з гребенів стоїть вершина з наскрізним отвором, що й дала пасму ім'я — «вікно». Інес минає селище Сальдунгарай біля підніжжя гір і повертає на південь, до моря. Баїя-Бланка була початком Патагонської лінії: 1 листопада 1929 року Сент-Екзюпері злетів тут з аеродрому Вілья-Гардінг-Грін у перший поштовий рейс до Комодоро-Рівадавії. Відтепер Інес летить його трасою.\n\n*Навігація:* курс на захід над полями, доки праворуч не постане Сьєрра-де-ла-Вентана; обходьте пасмо з півдня, не над гребенями, і пройдіть низько над аеродромом Сальдунгарая. Далі на південний захід до Баїя-Бланки. Біля гір тримайте 3500 футів (вершини понад 3500 футів), потім знижуйтеся до 2000. Поле аероклубу — на північ від міста; обходьте зону Команданте-Еспори."
+      }
+    },
+    {
+      "from": "SA92",
+      "to": "SAA9",
+      "via": [{ "airport": "SAZB", "action": "low-pass", "lat": -38.7272, "lon": -62.1533 }],
+      "briefing": {
+        "en": "**Postmark 7 — The edge of the pampas.** A short hop to warm up for Patagonia. Inés flies over Bahía Blanca's big airport, shared with the naval air base of Comandante Espora, and follows the muddy channels and salt marshes of the estuary south-west. Beyond them the green pampas fade into the grey-brown scrub of the *monte*. At Pedro Luro the Río Colorado, coming down from the Andes, waters a ribbon of onion fields and orchards: the traditional border between the pampas and Patagonia.\n\n*Navigation:* depart south, make a low pass over Comandante Espora with ATC permission, then follow the estuary coast south-west and continue across scrubland to the Río Colorado. Cruise 2,000 ft. Pedro Luro is a grass strip beside the town on the river; look for the line of irrigated fields.",
+        "uk": "**Штемпель 7 — Край пампи.** Короткий перескок, щоб розігрітися перед Патагонією. Інес пролітає над великим аеропортом Баїя-Бланки, який ділить смугу з морською авіабазою Команданте-Еспора, і йде на південний захід уздовж мулистих проток і солончаків естуарію. За ними зелена пампа тьмяніє до сіро-бурого чагарнику — *монте*. У Педро-Луро Ріо-Колорадо, що збігає з Анд, поїть стрічку цибулевих полів і садів: це традиційна межа між пампою та Патагонією.\n\n*Навігація:* виліт на південь, низький проліт над Команданте-Еспорою з дозволу диспетчера, далі вздовж берега естуарію на південний захід і над чагарниками до Ріо-Колорадо. Крейсерська висота 2000 футів. Педро-Луро — ґрунтова смуга біля міста на річці; шукайте смугу зрошених полів."
+      }
+    },
+    {
+      "from": "SAA9",
+      "to": "SA3R",
+      "via": [
+        {
+          "name": { "en": "Bahía San Blas", "uk": "Баїя-Сан-Блас" },
+          "lat": -40.548,
+          "lon": -62.237
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 8 — The fort on the river.** Now the sea is the guide. Inés crosses the Colorado delta and follows the empty coast to Bahía San Blas, a fishing village among islands and tidal flats. Then she cuts south-west to the Río Negro. On its northern bank stands Carmen de Patagones, founded in 1779 as the Fuerte del Carmen, the southernmost town of Buenos Aires province; in 1827 its inhabitants beat off a Brazilian naval landing, and captured Brazilian flags are still kept in its church. Across the river lies Viedma.\n\n*Navigation:* fly south over the Colorado delta to the coast, follow the shoreline to the village and bays of San Blas, then turn south-west over the scrub to the Río Negro. Cruise 2,000 ft. Carmen de Patagones has an unpaved runway north of the town; Viedma's larger paved airport across the river is a good alternate.",
+        "uk": "**Штемпель 8 — Форт над рікою.** Тепер провідник — море. Інес перетинає дельту Колорадо й іде порожнім узбережжям до Баїя-Сан-Бласу, рибальського селища серед островів і ваттів. Звідти вона зрізає на південний захід до Ріо-Неґро. На її північному березі стоїть Кармен-де-Патагонес, заснований 1779 року як форт Кармен, — найпівденніше місто провінції Буенос-Айрес; 1827 року його мешканці відбили бразильський морський десант, і захоплені тоді прапори досі зберігаються в місцевій церкві. За рікою — Вʼєдма.\n\n*Навігація:* курс на південь над дельтою Колорадо до берега, уздовж берега до селища й заток Сан-Бласу, тоді на південний захід над чагарниками до Ріо-Неґро. Крейсерська висота 2000 футів. Кармен-де-Патагонес має ґрунтову смугу на північ від міста; більший аеропорт Вʼєдми з твердим покриттям за рікою — добрий запасний."
+      }
+    },
+    {
+      "from": "SA3R",
+      "to": "SAVN",
+      "via": [
+        {
+          "name": {
+            "en": "El Cóndor and the Río Negro lighthouse",
+            "uk": "Ель-Кондор і маяк Ріо-Неґро"
+          },
+          "lat": -41.05,
+          "lon": -62.82
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 9 — Saint-Exupéry's field.** Inés follows the Río Negro down to its mouth at El Cóndor, where an old lighthouse has guarded the river entrance since the nineteenth century, and turns west along the high cliffs of the Gulf of San Matías. The cliffs are home to colonies of sea lions and burrowing parrots. At the end of the leg waits San Antonio Oeste, one of the stops of the 1929 Patagonian line. Its airport today carries the name of Antoine de Saint-Exupéry, who passed through it many times while surveying the routes. Inés stamps the cover here with special care.\n\n*Navigation:* follow the Río Negro south-east to its mouth and the lighthouse, then turn west and fly along the cliff coast of the gulf. Cruise 1,500–2,000 ft, offshore of the cliffs, not over the wildlife colonies. San Antonio Oeste's paved runway lies north of the town at the head of a shallow bay; strong westerly winds are common.",
+        "uk": "**Штемпель 9 — Поле Сент-Екзюпері.** Інес іде вниз Ріо-Неґро до гирла біля Ель-Кондора, де ще з XIX століття вхід у ріку стереже старий маяк, і повертає на захід уздовж високих круч затоки Сан-Матіас. На кручах живуть колонії морських левів і норних папуг. Наприкінці етапу чекає Сан-Антоніо-Оесте — одна з посадок Патагонської лінії 1929 року. Сьогодні аеропорт носить ім'я Антуана де Сент-Екзюпері, який не раз бував тут, прокладаючи траси. Тут Інес ставить штемпель з особливою старанністю.\n\n*Навігація:* ідіть уздовж Ріо-Неґро на південний схід до гирла й маяка, тоді поверніть на захід і летіть уздовж скелястого берега затоки. Крейсерська висота 1500–2000 футів, над морем біля круч, а не над колоніями тварин. Смуга Сан-Антоніо-Оесте з твердим покриттям — на північ від міста, біля мілкої затоки; часто дмуть сильні західні вітри."
+      }
+    },
+    {
+      "from": "SAVN",
+      "to": "SAVS",
+      "via": [{ "name": { "en": "Las Grutas", "uk": "Лас-Грутас" }, "lat": -40.81, "lon": -65.08 }],
+      "briefing": {
+        "en": "**Postmark 10 — The plateau.** Past the beach town of Las Grutas, named for the caves the sea has carved into its cliffs, the green ends for good. South of the gulf lies the Patagonian plateau: flat, grey-green, endless, crossed only by Route 3 and the wind. This is the land Saint-Exupéry flew over with only a compass, a watch and the road for company, and Inés understands for the first time why the pilots in his book feel so alone. Sierra Grande, an old iron-mining town, is the only place where people live along the way.\n\n*Navigation:* depart south, pass over Las Grutas, then follow National Route 3 south across the plateau; it is the only reliable line feature. Cruise 2,500 ft. Sierra Grande has a long paved runway near the town and the road; expect strong, gusty westerly crosswinds.",
+        "uk": "**Штемпель 10 — Плато.** За курортом Лас-Грутас, названим так через печери, які море вимило в його кручах, зелень зникає остаточно. На південь від затоки лежить Патагонське плато: пласке, сіро-зелене, безкрає, яке перетинають лише траса № 3 і вітер. Над цією землею Сент-Екзюпері літав, маючи за товаришів тільки компас, годинник і дорогу, і Інес уперше розуміє, чому пілоти в його книжці почуваються такими самотніми. Сьєрра-Гранде, давнє містечко залізорудників, — єдине людське житло дорогою.\n\n*Навігація:* виліт на південь, пройдіть над Лас-Грутасом, тоді тримайтеся Національної траси № 3 на південь через плато — це єдиний надійний лінійний орієнтир. Крейсерська висота 2500 футів. Сьєрра-Гранде має довгу смугу з твердим покриттям біля міста й траси; чекайте сильного поривчастого західного бокового вітру."
+      }
+    },
+    {
+      "from": "SAVS",
+      "to": "SA34",
+      "via": [{ "airport": "SAVY", "action": "low-pass", "lat": -42.7592, "lon": -65.1028 }],
+      "briefing": {
+        "en": "**Postmark 11 — The Welsh valley.** The last leg. To the east Península Valdés reaches into the Atlantic, and Inés flies along the shore of the Golfo Nuevo to Puerto Madryn. Here, on 28 July 1865, the ship *Mimosa* landed about 150 Welsh settlers, who walked south to the Chubut valley and turned the desert green with irrigation canals. Their towns still keep chapels and Welsh tea houses. Trelew, the final stop, was named after one of them, Lewis Jones: *Tre Lew*, the town of Lewis. It was also a stop of the 1929 mail line. In the aeroclub office Inés stamps the last cover, writes the date beside it, and sends the sack home to Buenos Aires by ordinary post.\n\n*Navigation:* follow Route 3 south across the plateau to the Golfo Nuevo, make a low pass over Puerto Madryn's El Tehuelche airport, then continue south over the plateau to the green Chubut valley. Cruise 2,500 ft. Trelew Aeroclub is south-west of the city, next to the main airport; stay clear of its traffic.",
+        "uk": "**Штемпель 11 — Валлійська долина.** Останній етап. На сході в Атлантику врізається півострів Вальдес, а Інес летить уздовж берега затоки Гольфо-Нуево до Пуерто-Мадрина. Тут 28 липня 1865 року корабель «Мімоза» висадив близько 150 валлійських поселенців, які пішки дійшли на південь до долини Чубуту й зрошувальними каналами перетворили пустелю на зелень. У їхніх містечках досі стоять каплиці й валлійські чайні. Трелев, кінцеву зупинку, назвали на честь одного з них, Льюїса Джонса: *Tre Lew* — «місто Льюїса». Він був і посадкою поштової лінії 1929 року. У конторі аероклубу Інес штемпелює останній конверт, дописує поруч дату й відсилає торбу додому, до Буенос-Айреса, звичайною поштою.\n\n*Навігація:* ідіть трасою № 3 на південь через плато до Гольфо-Нуево, низький проліт над аеропортом Пуерто-Мадрина Ель-Теуельче, далі на південь над плато до зеленої долини Чубуту. Крейсерська висота 2500 футів. Аероклуб Трелева — на південний захід від міста, поряд із головним аеропортом; уникайте його руху."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aeroposta_Argentina",
+    "https://en.wikipedia.org/wiki/Antoine_de_Saint_Exup%C3%A9ry_Airport"
+  ]
+}

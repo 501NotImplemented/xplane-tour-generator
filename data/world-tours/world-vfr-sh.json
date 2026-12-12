@@ -1,0 +1,159 @@
+{
+  "id": "world-vfr-sh",
+  "countries": ["NA", "SH"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "St Helena and Ascension: In the Wake of the Beagle",
+    "uk": "Свята Єлена й Вознесіння: Слідом за «Біглем»"
+  },
+  "summary": {
+    "en": "A historian of science and a ferry pilot follow the last South Atlantic stages of Darwin's voyage on the Beagle — first along the desert coast of Namibia, then across a thousand nautical miles of ocean to St Helena and on to Ascension. Ten legs from diamond ghost towns and red dunes to two of the remotest islands on Earth.",
+    "uk": "Історикиня науки й пілот-перегонник ідуть слідом за останніми південноатлантичними етапами Дарвінової подорожі на «Біглі» — спершу вздовж пустельного узбережжя Намібії, а потім через тисячу морських миль океану до Святої Єлени й далі до острова Вознесіння. Десять етапів — від алмазних міст-привидів і червоних дюн до двох найвіддаленіших островів Землі."
+  },
+  "story": {
+    "en": "In June 1836, after almost five years around the world, HMS *Beagle* left Cape Town and turned north-west for home. On board, the young naturalist Charles Darwin filled his notebooks as the ship called at St Helena in early July and at Ascension a fortnight later, before crossing to Brazil. Those two specks of volcanic rock in the middle of the South Atlantic stayed in his memory: he walked across St Helena from end to end and climbed the bare cinder cones of Ascension.\n\nDr. Nadia Ferreira is writing a book about that homeward voyage, and she wants to see the islands the way Darwin first saw them — rising out of an empty ocean after days of nothing. Her chance comes with Tom Hale, a ferry pilot who has to deliver a single-engine turboprop to Ascension Island. The aircraft has a ferry tank in the cabin and just enough range for the longest hop.\n\nThey start where the *Beagle* passed far offshore: the coast of Namibia, where the Namib desert runs straight into the cold Atlantic. For a week they work north from Lüderitz — past a ghost town half-buried in sand, a castle in the desert, the red dunes of Sossusvlei, the lagoon of Sandwich Harbour, granite mountains and the fog-bound Skeleton Coast — to the last airstrip in the far north-west. From there the turboprop heads out over the ocean: over a thousand nautical miles to St Helena, then seven hundred more to Ascension.\n\nEach leg is a chapter of Nadia's book. Fly them in order, plan the fuel for the ocean legs with the greatest care, and watch for the wind shear on St Helena's cliff-top runway.",
+    "uk": "У червні 1836 року, після майже п'яти років навколо світу, корабель Його Величності «Бігль» вийшов із Кейптауна й повернув на північний захід, додому. На борту молодий натураліст Чарлз Дарвін заповнював свої записники, поки судно на початку липня заходило на Святу Єлену, а за два тижні — на острів Вознесіння, перш ніж перетнути океан до Бразилії. Ці дві цятки вулканічної скелі посеред Південної Атлантики закарбувалися в його пам'яті: він перейшов Святу Єлену з краю в край і піднявся на голі шлакові конуси Вознесіння.\n\nДоктор Надія Феррейра пише книжку про цю дорогу додому й хоче побачити острови так, як Дарвін побачив їх уперше, — коли вони постають із порожнього океану після днів самої води. Нагода з'являється завдяки Томові Гейлу, пілотові-перегоннику, який має доставити однодвигунний турбогвинтовий літак на острів Вознесіння. У салоні стоїть перегінний бак — пального вистачає якраз на найдовший переліт.\n\nВони починають там, де «Бігль» пройшов далеко від берега: на узбережжі Намібії, де пустеля Наміб упирається просто в холодну Атлантику. Тиждень вони просуваються на північ від Людеріца — повз місто-привид, наполовину засипане піском, замок у пустелі, червоні дюни Соссусфлею, лагуну Сендвіч-Гарбор, гранітні гори й оповитий туманом Берег Скелетів — до останньої злітної смуги на далекому північному заході. Звідти турбогвинтовий літак іде над океаном: понад тисячу морських миль до Святої Єлени й ще сімсот — до Вознесіння.\n\nКожен етап — розділ Надіїної книжки. Пролетіть їх по черзі, з найбільшою ретельністю плануйте пальне на океанські переліти й стережіться зсуву вітру на смузі Святої Єлени, що лежить на краю кручі."
+  },
+  "legs": [
+    {
+      "from": "FYLZ",
+      "to": "FYHH",
+      "via": [
+        {
+          "name": { "en": "Kolmanskop", "uk": "Колманскоп" },
+          "lat": -26.7036,
+          "lon": 15.2297
+        },
+        { "airport": "FYAS", "action": "low-pass", "lat": -26.6682, "lon": 16.293 }
+      ],
+      "briefing": {
+        "en": "**Chapter 1 — Diamonds in the sand.** Lüderitz, a harbour town of pastel houses on a rocky bay, is where the Portuguese navigator Bartolomeu Dias raised a stone cross in 1488 on his way around Africa. Nadia starts her book here, with the explorers who came before the *Beagle*. Just inland lies Kolmanskop, a town built after a railway worker found a diamond in the sand in 1908; within a few decades it was abandoned, and today the dunes flow through its doors and fill its ballroom.\n\nOn the plateau beyond Aus, wild horses graze the edge of the Namib.\n\n*Navigation:* depart Lüderitz to the east and circle Kolmanskop at 1,500 ft, staying out of the restricted diamond area to the south. Follow the railway and the road east up the escarpment to Aus and make a low pass over its strip, then turn north-east over the plateau to Helmeringhausen. Cruise 7,500 ft — the plateau lies at 4,500–5,000 ft. Helmeringhausen's gravel strip is short; plan a careful approach.",
+        "uk": "**Розділ 1 — Алмази в піску.** Людеріц, портове містечко пастельних будиночків на скелястій затоці, — місце, де португальський мореплавець Бартоломеу Діаш 1488 року поставив кам'яний хрест, огинаючи Африку. Надія починає книжку саме тут — із дослідників, що були до «Бігля». Трохи вглиб суходолу лежить Колманскоп — місто, збудоване після того, як 1908 року залізничник знайшов у піску алмаз; за кілька десятиліть його покинули, і нині дюни течуть крізь його двері й заповнюють бальну залу.\n\nНа плато за Аусом на краю Намібу пасуться дикі коні.\n\n*Навігація:* злітайте з Людеріца на схід і зробіть коло над Колманскопом на 1500 футах, не залітаючи в закриту алмазну зону на півдні. Ідіть уздовж залізниці й дороги на схід угору на уступ до Ауса, пройдіть на малій висоті над його смугою, потім поверніть на північний схід над плато до Гельмерінггаузена. Крейсерська висота 7500 футів — плато лежить на 4500–5000 футах. Гравійна смуга Гельмерінггаузена коротка; заходьте уважно."
+      }
+    },
+    {
+      "from": "FYHH",
+      "to": "FYSS",
+      "via": [{ "airport": "FY0V", "action": "low-pass", "lat": -25.275, "lon": 16.5403 }],
+      "briefing": {
+        "en": "**Chapter 2 — A castle in the desert.** The strangest building of the trip stands in a dry valley north of Helmeringhausen: Duwisib Castle, a fortress of red stone with battlements, built in 1908–1909 for a German baron and his American wife, with furniture and stone masons brought all the way from Europe. Tom makes a low pass beside it, and Nadia notes that the *Beagle*'s crew would have found it no stranger than she does.\n\nThen north-west towards the edge of the great sand sea.\n\n*Navigation:* fly north-west from Helmeringhausen across the plateau to Duwisib and make a low pass over its strip near the castle, then continue north-west along the edge of the escarpment to Sesriem. The Naukluft mountains rise to the north. Cruise 7,500 ft. Sesriem's gravel strip lies at about 2,500 ft elevation near the gate to Sossusvlei; expect heat and strong thermals in the afternoon.",
+        "uk": "**Розділ 2 — Замок у пустелі.** Найдивніша споруда мандрівки стоїть у сухій долині на північ від Гельмерінггаузена: замок Дувізіб — фортеця з червоного каменю із зубчастими стінами, збудована 1908–1909 років для німецького барона та його дружини-американки, з меблями й каменярами, привезеними аж із Європи. Том проходить на малій висоті поруч, і Надія записує, що екіпажеві «Бігля» він видався б не дивнішим, ніж їй.\n\nДалі на північний захід — до краю великого піщаного моря.\n\n*Навігація:* летіть на північний захід від Гельмерінггаузена над плато до Дувізіба й пройдіть на малій висоті над його смугою біля замку, потім далі на північний захід уздовж краю уступу до Сесрієма. На півночі здіймаються гори Науклюфт. Крейсерська висота 7500 футів. Гравійна смуга Сесрієма лежить на висоті близько 2500 футів біля в'їзду до Соссусфлею; по обіді чекайте спеки й сильних термічних потоків."
+      }
+    },
+    {
+      "from": "FYSS",
+      "to": "FYMB",
+      "via": [
+        {
+          "name": { "en": "Sossusvlei", "uk": "Соссусфлей" },
+          "lat": -24.7333,
+          "lon": 15.2917
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 3 — The red sea of sand.** At dawn the dunes of Sossusvlei turn from purple to orange to red. They are among the highest in the world, some rising more than 300 m above the clay pans between them. In Deadvlei, next door, the black skeletons of camel-thorn trees have stood on white clay for centuries, too dry even to rot. The Namib Sand Sea is a UNESCO World Heritage Site, and Nadia, who has read Darwin's pages on the deserts of Patagonia and Chile, cannot stop taking photographs.\n\nBeyond the dunes lies the Atlantic and Meob Bay, a strip of gravel between the sand and the surf.\n\n*Navigation:* fly west from Sesriem along the dry Tsauchab valley to Sossusvlei and circle at 1,500 ft above the dunes, then continue west across the sand sea to the coast at Meob Bay. Cruise 3,500 ft. Coastal fog often covers Meob Bay in the morning; have a return plan to Sesriem. The strip is gravel and short.",
+        "uk": "**Розділ 3 — Червоне море піску.** На світанку дюни Соссусфлею стають із фіолетових помаранчевими, а потім червоними. Вони — серед найвищих у світі: деякі здіймаються понад 300 м над глинистими западинами між ними. Сусідній Деадфлей — це чорні кістяки акацій на білій глині, що стоять там століттями, надто сухі навіть для того, щоб згнити. Піщане море Наміб — об'єкт Світової спадщини ЮНЕСКО, і Надія, яка читала Дарвінові сторінки про пустелі Патагонії та Чилі, не може відірватися від фотоапарата.\n\nЗа дюнами — Атлантика й затока Меоб, гравійна смужка між піском і прибоєм.\n\n*Навігація:* летіть на захід від Сесрієма вздовж сухої долини Цаухаб до Соссусфлею й зробіть коло на 1500 футах над дюнами, потім далі на захід через піщане море до узбережжя біля затоки Меоб. Крейсерська висота 3500 футів. Уранці затоку Меоб часто вкриває прибережний туман — майте план повернення до Сесрієма. Смуга гравійна й коротка."
+      }
+    },
+    {
+      "from": "FYMB",
+      "to": "FYSM",
+      "via": [
+        {
+          "name": { "en": "Sandwich Harbour", "uk": "Сендвіч-Гарбор" },
+          "lat": -23.37,
+          "lon": 14.5
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 4 — Where the dunes meet the sea.** North of Meob Bay the dunes march straight into the Atlantic, with no beach at all at high tide. At Sandwich Harbour they cradle a lagoon where flamingos and pelicans feed in thousands, and further on, the bay of Walvis Bay is pink with flamingos too. The cold Benguela current, flowing up from the Antarctic, makes this one of the richest seas on Earth and one of the driest coasts.\n\nIn Swakopmund, a seaside town of German colonial houses, Tom checks the aircraft from nose to tail before the long flight ahead.\n\n*Navigation:* follow the coast north from Meob Bay, keeping the surf on your left. Circle the Sandwich Harbour lagoon at 1,500 ft, then continue past Walvis Bay to Swakopmund, staying clear of Walvis Bay airport's traffic. Cruise 2,000 ft below the fog layer when it is present. Swakopmund's gravel strip lies east of the town.",
+        "uk": "**Розділ 4 — Де дюни зустрічають море.** На північ від затоки Меоб дюни йдуть просто в Атлантику, і під час припливу пляжу немає зовсім. У Сендвіч-Гарборі вони обіймають лагуну, де тисячами годуються фламінго й пелікани, а далі й затока Волфіш-Бей рожева від фламінго. Холодна Бенгельська течія, що йде від Антарктики, робить це море одним із найбагатших на Землі, а узбережжя — одним із найсухіших.\n\nУ Свакопмунді, приморському містечку німецьких колоніальних будинків, Том оглядає літак від носа до хвоста перед довгою дорогою.\n\n*Навігація:* ідіть уздовж узбережжя на північ від затоки Меоб, тримаючи прибій ліворуч. Зробіть коло над лагуною Сендвіч-Гарбор на 1500 футах, потім далі повз Волфіш-Бей до Свакопмунда, тримаючись осторонь від трафіку аеропорту Волфіш-Бей. Крейсерська висота 2000 футів — під шаром туману, якщо він є. Гравійна смуга Свакопмунда — на схід від міста."
+      }
+    },
+    {
+      "from": "FYSM",
+      "to": "FYUS",
+      "via": [
+        {
+          "name": { "en": "Spitzkoppe", "uk": "Шпіцкоппе" },
+          "lat": -21.8256,
+          "lon": 15.1951,
+          "q": "Q2124779"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 5 — The granite horn.** Inland from Swakopmund the gravel plains of the Namib stretch to the horizon, and out of them rises Spitzkoppe, a sharp granite peak sometimes called the Matterhorn of Namibia, with smooth domes and natural arches around its foot. Darwin was fascinated by granite and wrote at length about the rocks of every coast he visited; Nadia reads his notes on St Helena's volcanic cliffs, which they will see in a few days.\n\nThen north to the old tin-mining town of Uis.\n\n*Navigation:* fly north-east from Swakopmund over the gravel plains of the Namib to Spitzkoppe and pass it on its side, not over the summit, at 6,000 ft. Continue north to Uis. Cruise 6,500 ft. The Brandberg massif rises west of Uis — keep it in sight. Uis has a long gravel runway at about 2,600 ft elevation.",
+        "uk": "**Розділ 5 — Гранітний ріг.** Углибині від Свакопмунда гравійні рівнини Намібу тягнуться до обрію, і з них постає Шпіцкоппе — гострий гранітний пік, якого інколи називають Матергорном Намібії, з гладенькими куполами й природними арками біля підніжжя. Дарвін захоплювався гранітом і докладно писав про скелі кожного узбережжя, де бував; Надія читає його нотатки про вулканічні кручі Святої Єлени, які вони побачать за кілька днів.\n\nДалі на північ — до старого оловодобувного містечка Уїс.\n\n*Навігація:* летіть на північний схід від Свакопмунда над гравійними рівнинами Намібу до Шпіцкоппе й обійдіть його збоку, не над вершиною, на 6000 футах. Далі на північ до Уїса. Крейсерська висота 6500 футів. На захід від Уїса здіймається масив Брандберг — тримайте його в полі зору. В Уїсі довга гравійна смуга на висоті близько 2600 футів."
+      }
+    },
+    {
+      "from": "FYUS",
+      "to": "FYTE",
+      "via": [
+        {
+          "name": { "en": "Brandberg", "uk": "Брандберг" },
+          "lat": -21.1495,
+          "lon": 14.5775,
+          "q": "Q897834"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 6 — The burning mountain.** The Brandberg is Namibia's highest mountain, a vast granite dome that glows red at sunset — hence its name, \"burning mountain\". In its ravines the ancient hunter-gatherers of the Namib left thousands of rock paintings, the most famous of them a figure known as the White Lady. Tom flies around the massif in a wide arc while Nadia counts the gorges.\n\nThen west to the coast, where the fog rolls in from the sea and the Skeleton Coast begins.\n\n*Navigation:* fly west from Uis and pass the Brandberg on its northern side, keeping well clear of the summit — it rises to over 8,000 ft. Continue north-west over the gravel plains to the coast and Terrace Bay. Cruise 9,500 ft near the massif, then descend below the coastal fog if it allows. Terrace Bay is a remote gravel strip by the sea; if fog covers it, return inland.",
+        "uk": "**Розділ 6 — Палаюча гора.** Брандберг — найвища гора Намібії, величезний гранітний купол, що на заході сонця палає червоним, — звідси й назва, «палаюча гора». У його ущелинах давні мисливці-збирачі Намібу лишили тисячі наскельних малюнків, і найвідоміший із них — постать, яку називають Білою Пані. Том облітає масив широкою дугою, а Надія рахує ущелини.\n\nДалі на захід — до узбережжя, де з моря накочується туман і починається Берег Скелетів.\n\n*Навігація:* летіть на захід від Уїса й обійдіть Брандберг із півночі, тримаючись подалі від вершини — вона здіймається вище за 8000 футів. Далі на північний захід над гравійними рівнинами до узбережжя й Террас-Бею. Біля масиву крейсерська висота 9500 футів, потім знижуйтеся під прибережний туман, якщо він дозволяє. Террас-Бей — віддалена гравійна смуга біля моря; якщо її накрив туман, повертайтеся вглиб суходолу."
+      }
+    },
+    {
+      "from": "FYTE",
+      "to": "FYPU",
+      "via": [{ "airport": "FYMW", "action": "low-pass", "lat": -19.392, "lon": 12.7422 }],
+      "briefing": {
+        "en": "**Chapter 7 — The coast of shipwrecks.** The Skeleton Coast earned its name from the whale bones and ship hulls scattered along its beaches. Sailors feared it: thick fog, heavy surf and no water for hundreds of kilometres. In 1942 the liner *Dunedin Star* ran aground near the Kunene, and the rescue became an epic — even an aircraft sent to help got stuck in the sand of the beach. Nadia notes that the *Beagle* wisely stayed far out to sea.\n\nAt Möwe Bay, the park's research station, Tom makes a low pass, and then turns inland up a dry riverbed to Purros.\n\n*Navigation:* follow the coast north from Terrace Bay over the dunes and the surf to Möwe Bay and make a low pass over its strip, then turn north-east inland across the gravel plains to Purros on the Hoarusib river. Cruise 3,000 ft along the coast, 5,000 ft inland. Purros is a short, rough gravel strip; watch for desert elephants and giraffes in the riverbed.",
+        "uk": "**Розділ 7 — Берег корабельних аварій.** Берег Скелетів отримав свою назву від китових кісток і корабельних корпусів, розкиданих по його пляжах. Моряки його боялися: густий туман, важкий прибій і жодної прісної води на сотні кілометрів. 1942 року біля Кунене сів на мілину лайнер «Данідін Стар», і порятунок став епопеєю — навіть літак, надісланий на допомогу, застряг у піску пляжу. Надія записує, що «Бігль» мудро тримався далеко в морі.\n\nУ затоці Мьове, де стоїть дослідницька станція парку, Том проходить на малій висоті, а потім повертає вглиб суходолу, угору сухим руслом до Пурроса.\n\n*Навігація:* ідіть уздовж узбережжя на північ від Террас-Бею над дюнами й прибоєм до затоки Мьове й пройдіть на малій висоті над її смугою, потім поверніть на північний схід углиб суходолу через гравійні рівнини до Пурроса на річці Хоарусиб. Над узбережжям крейсерська висота 3000 футів, углибині — 5000. Пуррос — коротка нерівна гравійна смуга; стежте за пустельними слонами й жирафами в руслі."
+      }
+    },
+    {
+      "from": "FYPU",
+      "to": "FYHV",
+      "via": [{ "airport": "FY3A", "action": "low-pass", "lat": -18.1597, "lon": 12.5707 }],
+      "briefing": {
+        "en": "**Chapter 8 — The last strip.** The far north-west of Namibia is one of the emptiest corners of Africa: red mountains, gravel valleys and the scattered villages of the Himba, who still herd cattle here as their ancestors did. Hartmann's Valley runs down to the Kunene river, the border with Angola, a green ribbon of palms in a land of stone.\n\nThis is the last airstrip before the ocean. Tom fills the ferry tank, Nadia packs her notebooks, and they sleep early.\n\n*Navigation:* fly north-west from Purros over the mountains to Orupembe and make a low pass over its strip, then continue north-west through the valleys to Hartmann's Valley. Cruise 6,500 ft — the terrain rises above 4,000 ft. Hartmann Valley's gravel strip lies in a broad valley south of the Kunene; do not cross the river into Angola.",
+        "uk": "**Розділ 8 — Остання смуга.** Далекий північний захід Намібії — один із найпорожніших куточків Африки: червоні гори, гравійні долини й розкидані поселення хімба, які досі випасають тут худобу, як їхні предки. Долина Гартманна спускається до річки Кунене, кордону з Анголою, — зеленої стрічки пальм у краю каменю.\n\nЦе остання злітна смуга перед океаном. Том заправляє перегінний бак, Надія пакує записники, і вони рано лягають спати.\n\n*Навігація:* летіть на північний захід від Пурроса над горами до Орупембе й пройдіть на малій висоті над його смугою, потім далі на північний захід долинами до долини Гартманна. Крейсерська висота 6500 футів — рельєф здіймається вище за 4000 футів. Гравійна смуга долини Гартманна лежить у широкій долині на південь від Кунене; не перетинайте річку в бік Анголи."
+      }
+    },
+    {
+      "from": "FYHV",
+      "to": "FHSH",
+      "via": [
+        {
+          "name": { "en": "Saint Helena", "uk": "Острів Святої Єлени" },
+          "lat": -15.965,
+          "lon": -5.715,
+          "q": "Q34497"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 9 — A thousand miles of water.** Seven hours of ocean, and then, exactly as Darwin described it, St Helena rises from the sea like a black castle, its cliffs dropping straight into the surf. The island is best known as Napoleon's last place of exile: he was sent here in 1815 and died at Longwood House in 1821. Darwin landed in July 1836, lodged near Napoleon's then-empty tomb, and spent days walking the island's green interior. Since 2017 the island has had scheduled flights, but its cliff-top runway is famous among pilots for wind shear.\n\n*Navigation:* climb out over the Kunene coast and set a direct course west-north-west over the open South Atlantic — over 1,000 NM with no alternate at all. Cruise at a high, economical altitude and recompute fuel hourly; turn back early if the numbers do not work. Approach St Helena along its coast and land on the runway at Prosperous Bay Plain in the east, expecting turbulence and wind shear at the cliff edge.",
+        "uk": "**Розділ 9 — Тисяча миль води.** Сім годин океану — і ось, точно як описав Дарвін, Свята Єлена постає з моря, наче чорний замок, а її кручі падають просто в прибій. Острів найбільше відомий як останнє місце заслання Наполеона: його привезли сюди 1815 року, і 1821 року він помер у Лонгвуд-Хаусі. Дарвін висадився в липні 1836 року, зупинився поблизу тодішньої порожньої могили Наполеона й кілька днів ходив зеленою серединою острова. Від 2017 року на острів літають рейсові літаки, але його смуга на краю кручі славиться серед пілотів зсувом вітру.\n\n*Навігація:* наберіть висоту над узбережжям Кунене й беріть прямий курс на захід-північний захід над відкритою Південною Атлантикою — понад 1000 миль без жодного запасного аеродрому. Летіть на великій економічній висоті й щогодини перераховуйте пальне; якщо цифри не сходяться — повертайте завчасно. Підходьте до Святої Єлени вздовж берега й сідайте на смугу на рівнині Проспер-Бей на сході, чекаючи турбулентності й зсуву вітру біля краю кручі."
+      }
+    },
+    {
+      "from": "FHSH",
+      "to": "FHAW",
+      "via": [
+        {
+          "name": { "en": "Ascension Island", "uk": "Острів Вознесіння" },
+          "lat": -7.95,
+          "lon": -14.35,
+          "q": "Q46197"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 10 — The green mountain.** Ascension was, in Darwin's day, a bare heap of cinders with a single peak catching the clouds. Years later, the botanist Joseph Hooker, Darwin's friend, advised planting trees on that peak, and Green Mountain is now covered with a man-made cloud forest — an experiment in creating an ecosystem that Darwin would have loved. The airfield below was built in 1942 and named Wideawake after the noisy sooty terns that nest nearby.\n\nTom hands over the aircraft. Nadia writes the last line: \"From here the *Beagle* sailed for Brazil, and Darwin for the rest of his life.\"\n\n*Navigation:* depart St Helena to the north-west and fly over 700 NM of open ocean to Ascension, again with no alternate. Cruise at a high, economical altitude and keep checking fuel and winds. Ascension appears as a cluster of red and black cones with Green Mountain in the middle. Pass the mountain on its side and land at Wideawake Field in the south-west; it is a military airfield — prior permission required.",
+        "uk": "**Розділ 10 — Зелена гора.** За Дарвінових часів Вознесіння було голою купою шлаку з єдиною вершиною, що ловила хмари. Згодом ботанік Джозеф Гукер, Дарвінів друг, порадив насадити на тій вершині дерева, і тепер Зелену гору вкриває рукотворний хмарний ліс — експеримент зі створення екосистеми, який Дарвін би полюбив. Аеродром унизу збудували 1942 року й назвали Вайдвейк — на честь галасливих темних крячків, що гніздяться поруч.\n\nТом передає літак. Надія записує останній рядок: «Звідси „Бігль“ вирушив до Бразилії, а Дарвін — у решту свого життя».\n\n*Навігація:* злітайте зі Святої Єлени на північний захід і летіть понад 700 миль над відкритим океаном до Вознесіння — знову без запасного. Летіть на великій економічній висоті й постійно перевіряйте пальне та вітер. Вознесіння з'явиться як скупчення червоних і чорних конусів із Зеленою горою посередині. Обійдіть гору збоку й сідайте на аеродромі Вайдвейк на південному заході; це військовий аеродром — потрібен попередній дозвіл."
+      }
+    }
+  ],
+  "sources": []
+}

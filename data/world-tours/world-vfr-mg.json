@@ -1,0 +1,186 @@
+{
+  "id": "world-vfr-mg",
+  "countries": ["MG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Madagascar: Twelve Envelopes of Seeds",
+    "uk": "Мадагаскар: Дванадцять конвертів із насінням"
+  },
+  "summary": {
+    "en": "A botanist from the capital's seed bank and a bush pilot fly the length of the Red Island to collect seeds from its most remarkable trees. Twelve legs from the perfume island of Nosy Be down the rainforest coast, over the highlands and the baobab plains to the spiny south.",
+    "uk": "Ботанік зі столичного банку насіння й пілотеса місцевих авіаліній пролітають Червоний острів з краю в край, щоб зібрати насіння його найдивовижніших дерев. Дванадцять етапів — від парфумерного острова Нусі-Бе вздовж узбережжя дощових лісів, над високогір'ям і рівнинами баобабів до колючого півдня."
+  },
+  "story": {
+    "en": "Madagascar split away from the rest of the world so long ago that most of its plants and animals live nowhere else: six of the world's eight species of baobab, hundreds of kinds of orchids, palms that fan out like peacocks' tails, and the lemurs that leap between them. Every year some of these forests shrink, and the seed bank in Antananarivo is racing to keep at least their seeds safe, dried and frozen, for the day they may be planted again.\n\nRivo Andrianaivo, a botanist with more notebooks than shirts, has been given a list of twelve trees and a single dry season to collect them. He has also been given Lalao, who flies a battered high-wing aircraft between airstrips that rarely see anyone else. She has carried vanilla brokers, doctors, schoolbooks and, once, a crate of chickens; a botanist with a cool box of paper envelopes is a pleasant change.\n\nThe route runs from north to south, from wet to dry. It starts among the ylang-ylang plantations of Nosy Be and the cloud forest of Amber Mountain, follows the vanilla coast and the rainforests of Masoala and Andasibe, climbs to the highland capital and the volcanic lake of Itasy, then drops to the west, where the great baobabs of Morondava line the red road, and ends on the Tropic of Capricorn in the spiny forest of Toliara.\n\nEach leg fills one envelope. Rivo writes the name of the tree, the place and the date on it in pencil; Lalao keeps the fuel log beside it. Fly them in order, watch the weather over the mountains, and bring the twelve envelopes home safely.",
+    "uk": "Мадагаскар відколовся від решти світу так давно, що більшість його рослин і тварин не живе більше ніде: шість із восьми видів баобабів на планеті, сотні видів орхідей, пальми, що розкриваються віялом, мов павичевий хвіст, і лемури, які стрибають між ними. Щороку якісь із цих лісів меншають, і банк насіння в Антананаріву поспішає зберегти принаймні їхнє насіння — висушене й заморожене до дня, коли його знову можна буде посадити.\n\nРіво Андріанайво, ботанік, у якого записників більше, ніж сорочок, отримав перелік із дванадцяти дерев і один сухий сезон, щоб їх зібрати. А ще йому дали Лалао, яка літає на пошарпаному високоплані між смугами, де рідко буває хтось інший. Вона возила скупників ванілі, лікарів, шкільні підручники й навіть ящик курей; ботанік із сумкою-холодильником, повною паперових конвертів, — приємна зміна.\n\nМаршрут пролягає з півночі на південь, від вологого до сухого. Він починається серед плантацій іланг-ілангу на Нусі-Бе й хмарного лісу Бурштинової гори, іде ванільним узбережжям і дощовими лісами Масоали та Андасібе, підіймається до столиці на високогір'ї й вулканічного озера Ітасі, тоді спускається на захід, де велетенські баобаби Морондави стоять уздовж червоної дороги, і закінчується на тропіку Козерога, у колючому лісі Туліари.\n\nКожен етап наповнює один конверт. Ріво олівцем пише на ньому назву дерева, місце й дату, а Лалао поруч веде журнал пального. Пролетіть етапи по черзі, стежте за погодою над горами й довезіть усі дванадцять конвертів цілими."
+  },
+  "legs": [
+    {
+      "from": "FMNN",
+      "to": "FMNA",
+      "via": [{ "airport": "FMNE", "action": "touch-and-go", "lat": -13.1833, "lon": 48.9833 }],
+      "briefing": {
+        "en": "**Envelope 1 — Ylang-ylang.** Nosy Be is called the perfume island, and in the morning the air over its plantations smells sweet. The first envelope holds seeds of ylang-ylang, whose yellow flowers are distilled here into one of the world's most famous perfume oils. Lalao takes off over the turquoise channel, crosses to the mainland and heads east past the sugar-cane fields to Ambilobe, a market town on the road north, for a quick touch-and-go. Then north over dry hills and the limestone country towards the great bay of Antsiranana, the old Diego-Suarez, one of the largest natural harbours in the Indian Ocean.\n\n*Navigation:* from Nosy Be cross the channel south-east to the mainland, follow the coast and then the valley east to Ambilobe for a touch-and-go, then turn north-north-east along the main road to Antsiranana. Cruise 3,000 ft. Arrachart airport lies south of the bay; expect strong trade winds, the *varatraza*, in the dry season.",
+        "uk": "**Конверт 1 — Іланг-іланг.** Нусі-Бе називають парфумерним островом, і вранці повітря над його плантаціями солодко пахне. У першому конверті — насіння іланг-ілангу, з жовтих квітів якого тут переганяють одну з найвідоміших у світі парфумерних олій. Лалао злітає над бірюзовою протокою, перелітає на материк і бере на схід повз поля цукрової тростини до Амбілубе — торгового містечка на дорозі на північ — для короткого торкання. Далі на північ над сухими пагорбами й вапняковим краєм до великої затоки Анціранани, колишнього Дієго-Суареса, однієї з найбільших природних гаваней Індійського океану.\n\n*Навігація:* з Нусі-Бе — через протоку на південний схід до материка, уздовж берега, а потім долиною на схід до Амбілубе на торкання, тоді на північний північний схід уздовж головної дороги до Анціранани. Крейсерська висота 3000 футів. Аеропорт Аррашар — на південь від затоки; у суху пору чекайте сильного пасату, варатрази."
+      }
+    },
+    {
+      "from": "FMNA",
+      "to": "FMNV",
+      "via": [
+        {
+          "name": {
+            "en": "Amber Mountain National Park",
+            "uk": "Національний парк Бурштинова гора"
+          },
+          "lat": -12.595,
+          "lon": 49.155,
+          "q": "Q1968934"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 2 — The cloud forest.** South of the dry, windy bay rises an old volcanic massif, and it catches every passing cloud. Amber Mountain is wrapped in green rainforest, with crater lakes, waterfalls and tree ferns, while a few kilometres away the land is brown savanna. Rivo collects seeds from a tree fern growing at the forest edge — the second envelope. Lalao flies around the mountain rather than over it; its summit is often in cloud. Then south-east to the coast and the town of Vohemar, the northern gate of the vanilla country.\n\n*Navigation:* fly south-west from Antsiranana to Amber Mountain and pass beside its eastern slopes at 4,000 ft, staying clear of cloud. Then head south-east across the hills to the coast and follow it to Vohémar. Cruise 4,000 ft over the hills, 2,500 ft along the coast. Vohémar's runway lies close to the sea; watch for crosswind.",
+        "uk": "**Конверт 2 — Хмарний ліс.** На південь від сухої вітряної затоки підноситься давній вулканічний масив, і він ловить кожну хмару, що пропливає повз. Бурштинова гора вкрита зеленим дощовим лісом із кратерними озерами, водоспадами й деревоподібними папоротями, хоча за кілька кілометрів довкола тягнеться бура савана. Ріво збирає спори деревоподібної папороті на узліссі — другий конверт. Лалао облітає гору, а не пролітає над нею: її вершина часто в хмарах. Далі на південний схід — до узбережжя й містечка Вохемар, північних воріт ванільного краю.\n\n*Навігація:* з Анціранани — на південний захід до Бурштинової гори, пройдіть уздовж її східних схилів на 4000 футах, тримаючись осторонь хмар. Тоді на південний схід над пагорбами до узбережжя й уздовж нього до Вохемара. Крейсерська висота 4000 футів над пагорбами, 2500 футів над берегом. Смуга Вохемара — біля самого моря; зважайте на бічний вітер."
+      }
+    },
+    {
+      "from": "FMNV",
+      "to": "FMNH",
+      "via": [{ "airport": "FMNS", "action": "low-pass", "lat": -14.2786, "lon": 50.1746 }],
+      "briefing": {
+        "en": "**Envelope 3 — Black gold.** The SAVA region — Sambava, Antalaha, Vohémar and Andapa — grows most of the world's vanilla. The orchid vines climb on support trees in small family gardens, and each flower must be pollinated by hand, one by one, on the single morning it opens. In the drying season the pods lie on mats in every courtyard. Rivo needs no seeds here — vanilla is grown from cuttings — but he fills the third envelope with seeds of the support trees, and Lalao buys a bundle of pods for her mother. To the west, the granite peaks of Marojejy rise out of the rainforest.\n\n*Navigation:* follow the coast south from Vohémar to Sambava, make a low pass along its runway, then continue along the beaches and river mouths to Antalaha. Cruise 2,500 ft, the mountains of Marojejy to your right. Antalaha's runway is short and lies near the shore; expect showers coming in from the sea.",
+        "uk": "**Конверт 3 — Чорне золото.** Край SAVA — Самбава, Анталаха, Вохемар і Андапа — вирощує більшу частину ванілі у світі. Ліани цієї орхідеї в'ються по деревах-опорах у невеликих родинних садах, а кожну квітку треба запилити вручну, одну за одною, того єдиного ранку, коли вона розкривається. У пору сушіння стручки лежать на матах у кожному дворі. Насіння Ріво тут не потрібне — ваніль розмножують живцями, — але він наповнює третій конверт насінням дерев-опор, а Лалао купує пучок стручків для мами. На заході з дощового лісу підносяться гранітні вершини Мароджеджі.\n\n*Навігація:* з Вохемара — на південь уздовж берега до Самбави, пройдіть на малій висоті над її смугою, далі вздовж пляжів і гирл річок до Анталахи. Крейсерська висота 2500 футів, гори Мароджеджі праворуч. Смуга Анталахи коротка й лежить біля берега; чекайте злив, що надходять з моря."
+      }
+    },
+    {
+      "from": "FMNH",
+      "to": "FMNR",
+      "via": [
+        {
+          "name": { "en": "Masoala Peninsula", "uk": "Півострів Масоала" },
+          "lat": -15.4,
+          "lon": 50.1
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 4 — Forest to the sea.** The Masoala peninsula holds the largest protected rainforest in Madagascar, and in places the trees grow right down to the coral reefs. It is home to the red ruffed lemur, found nowhere else on the island. Lalao crosses the green neck of the peninsula low enough to see the canopy and the river gorges, while Rivo marks the fourth envelope: seeds of a forest palm. Ahead opens the Bay of Antongil, where humpback whales come to give birth between July and September, and at its head lies Maroantsetra, a town reached by almost no road.\n\n*Navigation:* fly south-west from Antalaha across the base of the Masoala peninsula; the hills are covered in forest and cloud builds over them in the afternoon. Cruise 3,500 ft. Descend over the head of the Bay of Antongil to Maroantsetra, whose runway lies among rice fields near the river mouth; it may be wet after rain.",
+        "uk": "**Конверт 4 — Ліс до самого моря.** На півострові Масоала — найбільший заповідний дощовий ліс Мадагаскару, і подекуди дерева сходять до самих коралових рифів. Тут живе червоний вар — лемур, якого на острові більше ніде немає. Лалао перетинає зелений перешийок півострова так низько, щоб видно було крони й ущелини річок, а Ріво підписує четвертий конверт: насіння лісової пальми. Попереду відкривається затока Антонжиль, куди з липня по вересень припливають народжувати горбаті кити, а на її вершині лежить Маруанцетра — місто, до якого майже немає доріг.\n\n*Навігація:* з Анталахи — на південний захід через основу півострова Масоала; пагорби вкриті лісом, пополудні над ними збираються хмари. Крейсерська висота 3500 футів. Знижуйтеся над вершиною затоки Антонжиль до Маруанцетри, чия смуга лежить серед рисових полів біля гирла ріки; після дощу вона може бути мокрою."
+      }
+    },
+    {
+      "from": "FMNR",
+      "to": "FMNC",
+      "via": [
+        { "name": { "en": "Nosy Mangabe", "uk": "Нусі-Мангабе" }, "lat": -15.497, "lon": 49.764 }
+      ],
+      "briefing": {
+        "en": "**Envelope 5 — The island of the aye-aye.** Just off Maroantsetra lies Nosy Mangabe, a small island covered in rainforest, where aye-ayes were released in the 1960s to protect them. The aye-aye is the strangest of the lemurs, with a long thin finger to tap the bark and pull out insects, and it is so rarely seen that Rivo has never met one. He settles for the fifth envelope — seeds of a rainforest tree gathered on the shore. Then south along the western side of the bay and the coast to Mananara, a quiet town among clove and lychee groves.\n\n*Navigation:* overfly Nosy Mangabe just south of Maroantsetra at 1,500 ft, then follow the western shore of the Bay of Antongil south and continue along the coast to Mananara. Cruise 2,000 ft. Mananara's runway is short and close to the sea; watch for low cloud and rain squalls.",
+        "uk": "**Конверт 5 — Острів ай-ая.** Неподалік від Маруанцетри лежить Нусі-Мангабе — острівець, укритий дощовим лісом, куди в 1960-х випустили ай-аїв, щоб їх уберегти. Ай-ай — найдивніший із лемурів: довгим тонким пальцем він простукує кору й витягає з неї комах, і трапляється на очі так рідко, що Ріво ще жодного разу його не бачив. Доводиться вдовольнитися п'ятим конвертом — насінням лісового дерева, зібраним на березі. Далі на південь західним берегом затоки й уздовж узбережжя до Мананари — тихого містечка серед гаїв гвоздики й лічі.\n\n*Навігація:* пройдіть над Нусі-Мангабе трохи південніше від Маруанцетри на 1500 футах, тоді на південь уздовж західного берега затоки Антонжиль і далі узбережжям до Мананари. Крейсерська висота 2000 футів. Смуга Мананари коротка й близько до моря; зважайте на низьку хмарність і шквали з дощем."
+      }
+    },
+    {
+      "from": "FMNC",
+      "to": "FMMS",
+      "via": [
+        {
+          "name": {
+            "en": "Nosy Boraha (Île Sainte-Marie)",
+            "uk": "Нусі-Бураха (острів Сент-Марі)"
+          },
+          "lat": -16.9,
+          "lon": 49.9,
+          "q": "Q1321311"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 6 — The pirates' island.** Nosy Boraha, better known as Île Sainte-Marie, is a long narrow island off the east coast. In the late seventeenth and early eighteenth centuries it was a haven for pirates of the Indian Ocean, and an old cemetery above the bay still holds their graves. Today its reefs and lagoons draw divers, and in winter the humpback whales pass through the channel. Rivo collects the sixth envelope — seeds of the traveller's palm, *ravenala*, the fan-shaped tree that is the emblem of Madagascar. Lalao follows the island from its northern tip to the airstrip at the southern end.\n\n*Navigation:* fly south along the coast from Mananara, cross the narrow channel to the northern tip of Nosy Boraha and follow the island south at 1,500 ft. The airstrip is at the southern tip, close to the water at both ends; expect gusty trade winds.",
+        "uk": "**Конверт 6 — Острів піратів.** Нусі-Бураха, краще відомий як острів Сент-Марі, — довгий вузький острів біля східного узбережжя. Наприкінці XVII й на початку XVIII століття він був притулком піратів Індійського океану, і на старому кладовищі над затокою досі є їхні могили. Сьогодні його рифи й лагуни приваблюють дайверів, а взимку протокою пропливають горбаті кити. Ріво збирає шостий конверт — насіння равенали, «дерева мандрівників», схожого на розкрите віяло, яке стало емблемою Мадагаскару. Лалао йде вздовж острова від північного мису до смуги на південному краї.\n\n*Навігація:* з Мананари — на південь уздовж узбережжя, перетніть вузьку протоку до північного мису Нусі-Бураха й летіть уздовж острова на південь на 1500 футах. Смуга — на південному мисі, з обох кінців близько до води; чекайте поривчастого пасату."
+      }
+    },
+    {
+      "from": "FMMS",
+      "to": "FMMT",
+      "via": [
+        { "name": { "en": "Fénérive-Est", "uk": "Фенеріве-Ест" }, "lat": -17.3805, "lon": 49.4091 }
+      ],
+      "briefing": {
+        "en": "**Envelope 7 — The clove coast.** Back across the channel to the mainland at Fénérive-Est, where the hills behind the coast are planted with clove trees and the smell of the drying buds drifts out to sea in season. Rivo fills the seventh envelope with seeds of a coastal tree from the remnants of littoral forest, one of the most threatened forest types on the island. Then south along the long straight beaches to Toamasina, the island's main port, where ships load vanilla, cloves and coffee and the road climbs to the highlands.\n\n*Navigation:* cross the channel west from Sainte-Marie to Fénérive-Est, then follow the coastline south-south-west to Toamasina. Cruise 2,000 ft. Toamasina is a busy airport north of the city; contact ATC early and expect afternoon showers along the coast.",
+        "uk": "**Конверт 7 — Гвоздичне узбережжя.** Назад через протоку на материк, до Фенеріве-Ест, де пагорби за берегом засаджені гвоздичними деревами, а в сезон запах бутонів, що сохнуть, долинає аж до моря. Ріво наповнює сьомий конверт насінням прибережного дерева з решток узбережного лісу — одного з найуразливіших типів лісу на острові. Далі на південь уздовж довгих рівних пляжів до Туамасіни, головного порту острова, де кораблі вантажать ваніль, гвоздику й каву і звідки дорога підіймається на високогір'я.\n\n*Навігація:* перетніть протоку із Сент-Марі на захід до Фенеріве-Ест, тоді вздовж берегової лінії на південний південний захід до Туамасіни. Крейсерська висота 2000 футів. Туамасіна — завантажений аеропорт на північ від міста; виходьте на зв'язок із диспетчером заздалегідь і чекайте пообідніх злив над узбережжям."
+      }
+    },
+    {
+      "from": "FMMT",
+      "to": "FMMI",
+      "via": [{ "name": { "en": "Andasibe", "uk": "Андасібе" }, "lat": -18.9333, "lon": 48.4167 }],
+      "briefing": {
+        "en": "**Envelope 8 — The song of the indri.** The road and the railway climb from the coast through steep forested valleys to the plateau. Near Andasibe the rainforest of Analamazaotra and Mantadia is home to the indri, the largest living lemur, whose eerie wailing song carries for kilometres through the morning mist. Rivo has heard it once and talks about it all the way. The eighth envelope holds seeds of a highland rainforest tree. Then up onto the plateau of terraced rice fields and red hills to Antananarivo, the capital, crowned by the Rova, the old royal palace on its highest hill.\n\n*Navigation:* fly west-south-west from Toamasina over the coastal plain, then climb along the railway valley over the escarpment to Andasibe. Cross the plateau west to Antananarivo. Cruise 6,500 ft: the plateau lies at about 4,000 ft. Ivato is at 4,200 ft elevation; watch density altitude and the hills around the city.",
+        "uk": "**Конверт 8 — Пісня індрі.** Дорога й залізниця підіймаються від узбережжя крутими лісистими долинами на плато. Біля Андасібе в дощових лісах Аналамазаутри й Мантадії живе індрі — найбільший із нині живих лемурів, чий моторошний протяжний спів у ранковому тумані чути за кілометри. Ріво чув його лише раз і розповідає про це всю дорогу. У восьмому конверті — насіння дерева гірського дощового лісу. Далі нагору, на плато терасованих рисових полів і червоних пагорбів, до Антананаріву, столиці, яку вінчає Рува — старий королівський палац на найвищому пагорбі.\n\n*Навігація:* з Туамасіни — на захід південний захід над прибережною рівниною, тоді набирайте висоту вздовж залізничної долини над уступом до Андасібе. Перетніть плато на захід до Антананаріву. Крейсерська висота 6500 футів: плато лежить на висоті близько 4000 футів. Івату на висоті 4200 футів; зважайте на висоту за густиною й пагорби довкола міста."
+      }
+    },
+    {
+      "from": "FMMI",
+      "to": "FMMN",
+      "via": [
+        {
+          "name": { "en": "Lake Itasy", "uk": "Озеро Ітасі" },
+          "lat": -19.0667,
+          "lon": 46.7833,
+          "q": "Q3214947"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 9 — The volcano lake.** West of the capital lies a land of extinct volcanoes, with cones and crater lakes scattered among the fields. Lake Itasy, the third largest lake in Madagascar, formed when lava flows dammed a valley. Rivo collects the ninth envelope from a tree of the *tapia* woodland, whose leaves feed the wild silkworms of the highlands. Then the plateau ends: the land falls away in a long escarpment to the hot western lowlands and the town of Miandrivazo, on the Tsiribihina river, known as one of the hottest places on the island.\n\n*Navigation:* fly west from Antananarivo across the hills to Lake Itasy, then continue west-south-west over the edge of the plateau and descend into the lowlands to Miandrivazo. Cruise 6,500 ft over the highlands. Miandrivazo's runway is short and lies by the river; expect strong heat, turbulence and reduced climb performance.",
+        "uk": "**Конверт 9 — Вулканічне озеро.** На захід від столиці лежить край згаслих вулканів: конуси й кратерні озера розкидані поміж полів. Озеро Ітасі, третє за розміром на Мадагаскарі, утворилося, коли потоки лави загатили долину. Ріво наповнює дев'ятий конверт насінням тапії — дерева з рідколісся, листям якого живляться дикі шовкопряди високогір'я. А тоді плато закінчується: земля довгим уступом обривається до спекотних західних низовин і містечка Міандрівазу на річці Цірібіхіна, що має славу одного з найгарячіших місць на острові.\n\n*Навігація:* з Антананаріву — на захід над пагорбами до озера Ітасі, далі на захід південний захід над краєм плато й знижуйтеся в низовину до Міандрівазу. Крейсерська висота 6500 футів над високогір'ям. Смуга Міандрівазу коротка й лежить біля ріки; чекайте сильної спеки, бовтанки й слабшого набору висоти."
+      }
+    },
+    {
+      "from": "FMMN",
+      "to": "FMMV",
+      "via": [
+        {
+          "name": { "en": "Avenue of the Baobabs", "uk": "Алея баобабів" },
+          "lat": -20.2508,
+          "lon": 44.4183
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 10 — The giants of the road.** Down the Tsiribihina valley and across the dry plains to the west coast. Just before Morondava, a dirt road runs between two rows of enormous baobabs of the species *Adansonia grandidieri*, their smooth trunks rising like columns to a crown of short branches. They are the survivors of a forest that once covered the plain, and the place has become the most photographed in Madagascar. Rivo is almost silent as he fills the tenth envelope with the hard seeds from a fallen fruit. Lalao times the arrival for the late afternoon, when the trunks glow red.\n\n*Navigation:* follow the Tsiribihina valley west, then cross the plains south-west to the Avenue of the Baobabs, north-east of Morondava. Overfly it at 1,500 ft without circling low over the visitors, then continue to Morondava airport on the coast. Cruise 3,000 ft. Expect sea breeze on the approach.",
+        "uk": "**Конверт 10 — Велетні при дорозі.** Униз долиною Цірібіхіни й через сухі рівнини до західного узбережжя. Перед самою Морондавою ґрунтова дорога пролягає між двома рядами величезних баобабів виду *Adansonia grandidieri*: їхні гладенькі стовбури здіймаються колонами до крони з коротких гілок. Це ті, що вціліли від лісу, який колись укривав рівнину, і тепер це найфотографованіше місце Мадагаскару. Ріво майже мовчить, наповнюючи десятий конверт твердим насінням із упалого плоду. Лалао розраховує прибуття на пізнє пообіддя, коли стовбури світяться червоним.\n\n*Навігація:* долиною Цірібіхіни на захід, тоді над рівнинами на південний захід до Алеї баобабів на північний схід від Морондави. Пройдіть над нею на 1500 футах, не кружляючи низько над туристами, і далі до аеропорту Морондави на узбережжі. Крейсерська висота 3000 футів. На заході чекайте морського бризу."
+      }
+    },
+    {
+      "from": "FMMV",
+      "to": "FMSR",
+      "via": [
+        {
+          "name": { "en": "Kirindy Mitea National Park", "uk": "Національний парк Кіринді-Мітеа" },
+          "lat": -20.8103,
+          "lon": 44.1422,
+          "q": "Q1386661"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 11 — The dry forest.** South of Morondava the coast is a maze of mangroves, lagoons and sand dunes, and inland lies Kirindy Mitea, a park of dry deciduous forest where three species of baobab grow side by side. In the dry season the trees stand leafless and grey, storing water in their trunks. The eleventh envelope holds seeds of the smallest of them. Then on along the lonely coast of the Vezo, the fishing people who sail outrigger canoes out to the reefs, to the town of Morombe at the mouth of the Mangoky river.\n\n*Navigation:* fly south from Morondava along the coast, then slightly inland over Kirindy Mitea; continue south-south-west along the shore, crossing the wide delta of the Mangoky, to Morombe. Cruise 2,500 ft. There are few landmarks: keep the coast in sight. Morombe's runway is near the shore; check for sand on the surface.",
+        "uk": "**Конверт 11 — Сухий ліс.** На південь від Морондави узбережжя — лабіринт мангрів, лагун і піщаних дюн, а вглибині лежить Кіринді-Мітеа, парк сухого листопадного лісу, де пліч-о-пліч ростуть три види баобабів. У суху пору дерева стоять безлисті й сірі, запасаючи воду у своїх стовбурах. В одинадцятому конверті — насіння найменшого з них. Далі — уздовж безлюдного узбережжя народу везу, рибалок, які виходять до рифів на пірогах із балансирами, до містечка Моромбе в гирлі ріки Мангукі.\n\n*Навігація:* з Морондави — на південь уздовж берега, тоді трохи вглиб над Кіринді-Мітеа; далі на південний південний захід уздовж берега, через широку дельту Мангукі, до Моромбе. Крейсерська висота 2500 футів. Орієнтирів мало: не губіть берег з очей. Смуга Моромбе — біля самого берега; перевірте, чи не наніс на неї пісок."
+      }
+    },
+    {
+      "from": "FMSR",
+      "to": "FMST",
+      "via": [
+        {
+          "name": { "en": "Lake Ihotry", "uk": "Озеро Іхутрі" },
+          "lat": -21.9167,
+          "lon": 43.6667,
+          "q": "Q1249710"
+        }
+      ],
+      "briefing": {
+        "en": "**Envelope 12 — The spiny forest.** The last leg crosses the driest country on the island. Lake Ihotry, a shallow salt lake behind the coast, draws flamingos to its edges. Further south begins the spiny forest, a landscape found nowhere else on Earth: the strange, thorny, upright stems of the Didiereaceae family that look like cactuses but are not, with squat bottle-shaped baobabs among them. Rivo fills the twelfth envelope at the edge of Toliara, a few kilometres from the Tropic of Capricorn. The cool box is full. Lalao writes the last line in the fuel log and turns the aircraft into the wind.\n\n*Navigation:* fly south-east from Morombe to Lake Ihotry, then south along the coastal plain, inland of the reef lagoons, to Toliara. Cruise 2,500 ft. Toliara airport lies east of the town; expect a hot, dusty approach and gusty sea breeze.",
+        "uk": "**Конверт 12 — Колючий ліс.** Останній етап перетинає найпосушливіший край острова. Озеро Іхутрі, мілке солоне озеро за береговою смугою, приваблює до своїх берегів фламінго. Далі на південь починається колючий ліс — краєвид, якого немає більше ніде на Землі: дивні колючі стебла рослин родини дідієреєвих, що стоять сторч і схожі на кактуси, але ними не є, а поміж ними — присадкуваті баобаби, схожі на пляшки. Ріво наповнює дванадцятий конверт на околиці Туліари, за кілька кілометрів від тропіка Козерога. Сумка-холодильник повна. Лалао записує останній рядок у журнал пального й розвертає літак проти вітру.\n\n*Навігація:* з Моромбе — на південний схід до озера Іхутрі, тоді на південь над прибережною рівниною, углиб від рифових лагун, до Туліари. Крейсерська висота 2500 футів. Аеропорт Туліари — на схід від міста; чекайте спекотного курного заходу й поривчастого морського бризу."
+      }
+    }
+  ],
+  "sources": []
+}

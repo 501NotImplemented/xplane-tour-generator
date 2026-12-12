@@ -1,0 +1,190 @@
+{
+  "id": "world-vfr-ao",
+  "countries": ["AO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Angola: From the Great River to the Desert",
+    "uk": "Ангола: Від великої ріки до пустелі"
+  },
+  "summary": {
+    "en": "A small documentary crew charters a high-wing four-seater to film one idea: the journey of water across Angola. Eleven legs from the mouth of the Congo past thundering falls, the dams of the Kwanza and the cool highlands, down to the Namib desert, where a plant drinks the sea fog.",
+    "uk": "Невелика знімальна група фрахтує чотиримісний високоплан, щоб зняти одну ідею — подорож води через Анголу. Одинадцять етапів від гирла Конго повз гримучі водоспади, греблі Кванзи й прохолодні нагір'я аж до пустелі Наміб, де одна рослина п'є морський туман."
+  },
+  "story": {
+    "en": "Teresa Kiala flies charters out of Luanda, and she is used to passengers who want the fastest way from one town to another. This booking is different. Three people from a small film studio — director Joana, cameraman Paulo and sound recordist Abel — want to go slowly, low and the long way round. Their film has a working title scribbled on the hard case of the camera: *Water*.\n\nThe idea is simple. Angola is a country shaped by rivers. The Congo pours into the Atlantic in the far north; the Lucala falls over a cliff at Kalandula; the Kwanza is held back by dams that light the capital; the Cunene starts in the highlands and runs south to the desert border. And at the very end of the journey lies the Namib, where it almost never rains and the strangest plant in Africa lives on fog.\n\nSo the crew wants to follow water from abundance to scarcity: start where a whole continent drains into the sea and finish where every drop counts. Teresa plans the route on the kitchen table, a thumb's width per leg: Soyo, M'banza Kongo, Negage, Malanje, the Kwanza valley, the coast at Cabo Ledo, the highlands of Huambo and Lubango, and finally the escarpment road down to Namibe.\n\nEvery leg is a scene of the film. Paulo shoots from the open window, Abel records the engine and the falls, Joana writes the narration in the evenings in small hotel rooms. Fly the scenes in order, from the brown water of the Congo to the grey-green leaves in the sand, and help the crew bring home a film about the most precious thing on the map.",
+    "uk": "Тереза Кіала літає з Луанди чартерами, і вона звикла до пасажирів, яким треба якнайшвидше з одного міста в інше. Це замовлення інакше. Троє людей із маленької кіностудії — режисерка Жоана, оператор Пауло і звукорежисер Абел — хочуть летіти повільно, низько й найдовшою дорогою. Робоча назва їхнього фільму нашкрябана маркером на кофрі від камери: «Вода».\n\nЗадум простий. Анголу виліпили ріки. Конго на крайній півночі вливається в Атлантику; Лукала падає з урвища біля Каландули; Кванзу тримають греблі, що освітлюють столицю; Кунене народжується в нагір'ях і біжить на південь до пустельного кордону. А в самому кінці шляху лежить Наміб, де дощів майже не буває, а найдивніша рослина Африки живе з туману.\n\nТож група хоче простежити воду від достатку до нестачі: почати там, де в море стікає пів континенту, і закінчити там, де рахують кожну краплю. Тереза прокладає маршрут на кухонному столі, по ширині пальця на етап: Сойо, Мбанза-Конго, Негаже, Маланже, долина Кванзи, узбережжя біля Кабо-Ледо, нагір'я Уамбо й Лубанго і, наостанок, серпантин униз до Намібе.\n\nКожен етап — сцена фільму. Пауло знімає з відчиненого вікна, Абел записує двигун і водоспади, Жоана вечорами в тісних готельних номерах пише дикторський текст. Пролетіть сцени по черзі — від бурої води Конго до сіро-зелених листків у піску — і допоможіть групі привезти додому фільм про найцінніше, що є на мапі."
+  },
+  "legs": [
+    {
+      "from": "FNSO",
+      "to": "FNBC",
+      "via": [
+        {
+          "name": { "en": "M'banza-Kongo old town", "uk": "Старе місто Мбанза-Конго" },
+          "lat": -6.2667,
+          "lon": 14.25
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Where a continent meets the sea.** The film opens at Soyo, on the south bank of the Congo estuary. Paulo wants the first shot from the ground: the brown river pushing its colour far out into the blue Atlantic. Portuguese ships under Diogo Cão reached this mouth in the 1480s, and the first contacts with the Kingdom of Kongo began here. Then the crew climbs inland, to the old capital of that kingdom. M'banza-Kongo stands on a plateau, and its historic centre, with the ruins of an early cathedral, was added to the UNESCO World Heritage List in 2017. Joana asks for one slow orbit over the town before landing.\n\n*Navigation:* depart Soyo to the east, leave the wide estuary and its mangroves behind and follow the rising country across green hills and river valleys. Cruise 3,500 ft, climbing as the terrain rises to about 1,800 ft at the plateau. Circle the old town at 1,500 ft above it, then land; the runway lies right beside the town.",
+        "uk": "**Сцена 1 — Де континент зустрічає море.** Фільм починається в Сойо, на південному березі естуарію Конго. Перший кадр Пауло хоче зняти із землі: бура ріка виносить свій колір далеко в синю Атлантику. Португальські кораблі Діогу Кана дісталися цього гирла у 1480-х, і саме тут почалися перші зв'язки з королівством Конго. Далі група підіймається вглиб країни, до давньої столиці цього королівства. Мбанза-Конго стоїть на плато, а її історичний центр із руїнами ранньої катедри 2017 року внесли до Списку світової спадщини ЮНЕСКО. Жоана просить одне повільне коло над містом перед посадкою.\n\n*Навігація:* злітайте із Сойо на схід, залиште позаду широкий естуарій із мангровими заростями й тримайтеся місцевості, що здіймається, — зелених пагорбів і річкових долин. Крейсерська висота 3500 футів, набирайте її в міру того, як рельєф підіймається до приблизно 1800 футів на плато. Облетіть старе місто на 1500 футах над ним і сідайте: смуга лежить просто біля міста."
+      }
+    },
+    {
+      "from": "FNBC",
+      "to": "FNNG",
+      "via": [{ "airport": "FNUG", "action": "low-pass", "lat": -7.6029, "lon": 15.0277 }],
+      "briefing": {
+        "en": "**Scene 2 — The coffee hills.** South-east of M'banza-Kongo the land turns into a sea of forested ridges. This is Uíge, for decades the heart of Angola's coffee country; in the colonial years Angola was among the world's large coffee exporters, and much of it grew on these slopes in the shade of tall trees. Abel records the rain on the wing during a short shower, and Joana decides it will be the sound behind the opening titles. Teresa makes a low pass along Uíge's runway so Paulo can film the town from its own approach, then continues a few miles more to Negage, where the crew stops for the night.\n\n*Navigation:* head south-east over hilly, wooded terrain with scattered villages and red dirt roads. Cruise 4,500 ft; the ground rises above 3,000 ft around Uíge. Low pass over Uíge, then Negage is just 16 NM east-south-east. Watch for afternoon showers and low cloud over the ridges.",
+        "uk": "**Сцена 2 — Кавові пагорби.** На південний схід від Мбанза-Конго земля перетворюється на море лісистих хребтів. Це Уїже — десятиліттями серце ангольського кавового краю; за колоніальних часів Ангола була серед великих світових експортерів кави, і чимало її росло саме на цих схилах, у затінку високих дерев. Під час короткої зливи Абел записує дощ по крилу, і Жоана вирішує, що цей звук стоятиме під початковими титрами. Тереза проходить на малій висоті над смугою Уїже, щоб Пауло зняв місто з його ж посадкового курсу, а тоді пролітає ще кілька миль до Негаже, де група ночує.\n\n*Навігація:* курс на південний схід над горбистою лісистою місцевістю з розкиданими селами й червоними ґрунтовими дорогами. Крейсерська висота 4500 футів; довкола Уїже рельєф піднімається понад 3000 футів. Проліт над Уїже, далі Негаже лише за 16 миль на схід-південний схід. Зважайте на пообідні зливи й низьку хмарність над хребтами."
+      }
+    },
+    {
+      "from": "FNNG",
+      "to": "FNMA",
+      "via": [
+        {
+          "name": { "en": "Kalandula Falls", "uk": "Водоспад Каландула" },
+          "lat": -9.0758,
+          "lon": 16.0033,
+          "q": "Q940305"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The thunder of Kalandula.** This is the scene the whole film was planned around. The Lucala River, a tributary of the Kwanza, drops over a curved cliff more than a hundred metres high at Kalandula, one of the largest waterfalls in Africa by volume. In the rainy season the spray rises like smoke and can be seen from miles away. Teresa flies two wide orbits, keeping the falls on Paulo's side, while Abel tries to catch the roar over the engine. Then it is a short hop to Malanje, the town at the edge of the great inland plateau.\n\n*Navigation:* fly south-south-east from Negage over rolling savanna and gallery forest. Look for the Lucala valley and the white spray of the falls; orbit at 1,500 ft above the river, no lower. Cruise 4,500 ft. Malanje lies 33 NM south-east of the falls on a plateau at about 3,800 ft; the runway is long and paved.",
+        "uk": "**Сцена 3 — Грім Каландули.** Саме навколо цієї сцени планували весь фільм. Річка Лукала, притока Кванзи, падає біля Каландули з вигнутого урвища понад сто метрів заввишки — це один із найбільших за об'ємом води водоспадів Африки. У сезон дощів бризки здіймаються, мов дим, і їх видно за багато миль. Тереза робить два широкі кола, тримаючи водоспад з боку Пауло, а Абел намагається вловити гуркіт крізь шум двигуна. А далі — короткий перескок до Маланже, міста на краю великого внутрішнього плато.\n\n*Навігація:* летіть на південь-південний схід від Негаже над хвилястою саваною й галерейними лісами. Шукайте долину Лукали й білу хмару бризок; кола — на 1500 футах над рікою, не нижче. Крейсерська висота 4500 футів. Маланже лежить за 33 милі на південний схід від водоспаду, на плато близько 3800 футів; смуга довга, з твердим покриттям."
+      }
+    },
+    {
+      "from": "FNMA",
+      "to": "XFN0003",
+      "via": [
+        {
+          "name": { "en": "Black Rocks of Pungo Andongo", "uk": "Чорні скелі Пунгу-Андонгу" },
+          "lat": -9.6667,
+          "lon": 15.5833
+        },
+        {
+          "name": { "en": "Capanda Dam", "uk": "Гребля Капанда" },
+          "lat": -9.7948,
+          "lon": 15.4669,
+          "q": "Q2885177"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — Stone and power.** From Malanje the crew flies west to two very different landmarks. First the Black Rocks of Pungo Andongo: huge dark boulders rising straight out of the savanna like a giant's playthings. Local legend says the hollows in one of the rocks are the footprints of Queen Njinga, the seventeenth-century ruler of Ndongo and Matamba. A few miles on, the Kwanza River is held back by the Capanda Dam, one of the largest power stations in the country. Joana's narration for this scene is one line: the same water that shaped the rocks now lights the cities.\n\n*Navigation:* head west-south-west from Malanje over open plateau. The Black Rocks are unmistakable — a cluster of dark domes about 40 NM out; orbit them at 1,500 ft above the ground. Then follow the Kwanza to the dam wall and the reservoir. Cruise 4,000 ft. Capanda's paved runway lies just north of the dam.",
+        "uk": "**Сцена 4 — Камінь і сила.** Із Маланже група летить на захід до двох зовсім різних орієнтирів. Спершу — Чорні скелі Пунгу-Андонгу: величезні темні брили, що стирчать просто із савани, ніби іграшки велетня. Місцева легенда каже, що заглибини в одній зі скель — сліди королеви Нзінги, правительки Ндонго й Матамби XVII століття. Кілька миль далі ріку Кванзу перепиняє гребля Капанда — одна з найбільших електростанцій країни. Дикторський текст Жоани до цієї сцени — один рядок: та сама вода, що виточила скелі, тепер освітлює міста.\n\n*Навігація:* курс на захід-південний захід від Маланже над відкритим плато. Чорні скелі не сплутаєш ні з чим — купа темних куполів приблизно за 40 миль; облетіть їх на 1500 футах над землею. Тоді тримайтеся Кванзи до стіни греблі й водосховища. Крейсерська висота 4000 футів. Смуга Капанди з твердим покриттям — одразу на північ від греблі."
+      }
+    },
+    {
+      "from": "XFN0003",
+      "to": "FN19",
+      "via": [
+        {
+          "name": { "en": "Cambambe Dam", "uk": "Гребля Камбамбе" },
+          "lat": -9.75,
+          "lon": 14.4833
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — Down the Kwanza.** Now the crew follows the river itself. Below Capanda the Kwanza cuts through gorges and drops towards the coastal plain, and at Cambambe, near the town of Dondo, a second dam turns its fall into electricity. Paulo films the spillway from the side window, then the valley opens and the river begins to wander in wide loops through a flat, green plain. Ahead the air turns hazy and salty: the Atlantic. The crew lands at Cabo Ledo, a long runway near a coast of cliffs and surf beaches south of Luanda.\n\n*Navigation:* fly west along the Kwanza valley; the river is the line to follow all the way. Cruise 4,500 ft over the escarpment, descending to 2,500 ft once past Cambambe and over the plain. Do not orbit the dams below 1,500 ft above them. Cabo Ledo lies a few miles inland from the coast; expect a sea breeze and coastal haze on arrival.",
+        "uk": "**Сцена 5 — Униз Кванзою.** Тепер група йде за самою рікою. Нижче Капанди Кванза прорізає ущелини й спадає до прибережної рівнини, а біля Камбамбе, поруч із містечком Дондо, друга гребля перетворює її падіння на електрику. Пауло знімає водоскид із бічного вікна, а тоді долина розкривається, і ріка починає блукати широкими петлями пласкою зеленою рівниною. Попереду повітря стає імлистим і солоним: Атлантика. Група сідає в Кабо-Ледо — на довгій смузі неподалік узбережжя скель і пляжів із прибоєм, на південь від Луанди.\n\n*Навігація:* летіть на захід уздовж долини Кванзи; ріка — ваша лінія на весь шлях. Крейсерська висота 4500 футів над уступом, після Камбамбе над рівниною знижуйтеся до 2500 футів. Над греблями не опускайтеся нижче 1500 футів. Кабо-Ледо лежить за кілька миль від берега; на підході чекайте морського бризу й прибережної імли."
+      }
+    },
+    {
+      "from": "FN19",
+      "to": "FNPA",
+      "via": [
+        {
+          "name": { "en": "Quiçama National Park", "uk": "Національний парк Кісама" },
+          "lat": -9.75,
+          "lon": 13.5833,
+          "q": "Q3179197"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — Baobabs by the sea.** South of Cabo Ledo the Kwanza meets the ocean, and between it and the Longa River lies Quiçama, Angola's best-known national park. From the air it is a dry, open land of grass, thorn bush and great grey baobabs, with lagoons near the shore. Animals that had vanished from the park were brought back from neighbouring countries, and with luck Paulo gets a distant shot of elephants under the trees. Joana wants the contrast: a river behind, the sea to the right, and a land in between that waits for rain for months.\n\n*Navigation:* head south-east from Cabo Ledo over the park, staying at 2,000 ft or above to avoid disturbing wildlife. Then follow the coastline south past river mouths and cliffs to Porto Amboim. Cruise 2,500 ft. Porto Amboim's runway is short (about 1,000 m) and unpaved — plan a careful approach and check the wind.",
+        "uk": "**Сцена 6 — Баобаби біля моря.** На південь від Кабо-Ледо Кванза зустрічається з океаном, а між нею й річкою Лонга лежить Кісама — найвідоміший національний парк Анголи. З повітря це суха відкрита земля трав, колючих чагарників і величезних сірих баобабів, із лагунами біля берега. Тварин, що зникли з парку, повернули сюди із сусідніх країн, і якщо пощастить, Пауло зніме здалеку слонів під деревами. Жоані потрібен контраст: позаду ріка, праворуч море, а між ними земля, що місяцями чекає на дощ.\n\n*Навігація:* беріть на південний схід від Кабо-Ледо над парком, тримаючись не нижче 2000 футів, щоб не турбувати тварин. Далі вздовж узбережжя на південь повз гирла рік і кручі до Порту-Амбоїна. Крейсерська висота 2500 футів. Смуга Порту-Амбоїна коротка (близько 1000 м) і ґрунтова — плануйте обережний захід і перевірте вітер."
+      }
+    },
+    {
+      "from": "FNPA",
+      "to": "FNWK",
+      "via": [{ "airport": "FNSU", "action": "low-pass", "lat": -11.1681, "lon": 13.8476 }],
+      "briefing": {
+        "en": "**Scene 7 — Climbing the wall.** Behind the coast of Kwanza Sul rises an escarpment, the edge of the great central plateau. The crew first follows the shore to Sumbe, a coastal town at the mouth of the Cuvo River, and Teresa makes a low pass along its runway. Then she turns inland and climbs. The view changes in minutes: dry coast, then green hills where coffee and bananas grow on the Amboim slopes, then cool open farmland. Abel notes how the sound of the engine changes as the air thins. Waku Kungo, on the plateau, is a farming town in a broad valley.\n\n*Navigation:* follow the coast south for 27 NM to Sumbe and make a low pass, then turn east-south-east and climb steadily: the escarpment rises to over 4,500 ft within about 30 NM. Cruise 6,500 ft. Waku Kungo's paved runway is at about 4,300 ft elevation — expect reduced climb performance and longer take-off rolls from here on.",
+        "uk": "**Сцена 7 — Підйом на стіну.** За узбережжям Південної Кванзи здіймається уступ — край великого центрального плато. Спершу група йде берегом до Сумбе, прибережного міста в гирлі річки Куву, і Тереза пролітає на малій висоті над його смугою. Тоді повертає вглиб і набирає висоту. Краєвид змінюється за лічені хвилини: сухе узбережжя, далі зелені пагорби, де на схилах Амбоїну ростуть кава й банани, а далі прохолодні відкриті поля. Абел помічає, як змінюється звук двигуна в розрідженому повітрі. Ваку-Кунго на плато — хліборобське містечко в широкій долині.\n\n*Навігація:* 27 миль берегом на південь до Сумбе, проліт над смугою, тоді поворот на схід-південний схід і рівний набір: уступ піднімається понад 4500 футів на відстані близько 30 миль. Крейсерська висота 6500 футів. Смуга Ваку-Кунго з твердим покриттям на висоті близько 4300 футів — відтепер чекайте гіршої скороподібності й довшого розбігу."
+      }
+    },
+    {
+      "from": "FNWK",
+      "to": "FNHU",
+      "via": [
+        {
+          "name": { "en": "Mount Moco", "uk": "Гора Моко" },
+          "lat": -12.4667,
+          "lon": 15.1833,
+          "q": "Q1348116"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — The roof of Angola.** The highlands are the water tower of the country: several great rivers, among them the Kwanza and the Cunene, rise on this plateau. Its highest point is Mount Moco, about 2,620 m, whose ravines still hold patches of rare mountain forest. Teresa keeps the mountain off the left wing, never over it, while Paulo films the bare granite summit above the grassland. Then the city of Huambo appears in the haze. It was founded in 1912 and for decades was called Nova Lisboa; today it is the country's highland capital, with a mild climate thanks to its height.\n\n*Navigation:* fly south from Waku Kungo over high grassland. Pass Mount Moco on its eastern side, staying at least 2 NM clear and well above the ridges. Cruise 8,500 ft. Huambo lies about 40 NM south-east of the mountain; the airport is at about 5,600 ft, so expect a long roll and slow climb in the afternoon heat.",
+        "uk": "**Сцена 8 — Дах Анголи.** Нагір'я — водонапірна вежа країни: на цьому плато беруть початок кілька великих рік, серед них Кванза й Кунене. Найвища його точка — гора Моко, близько 2620 м, у чиїх ярах досі вціліли клаптики рідкісного гірського лісу. Тереза тримає гору ліворуч, ніколи не над нею, а Пауло знімає голу гранітну вершину над луками. Тоді в імлі з'являється Уамбо. Місто засноване 1912 року й десятиліттями звалося Нова-Лісабон; нині це столиця нагір'я з м'яким завдяки висоті кліматом.\n\n*Навігація:* летіть на південь від Ваку-Кунго над високими луками. Обійдіть гору Моко зі сходу, щонайменше за 2 милі й значно вище хребтів. Крейсерська висота 8500 футів. Уамбо — приблизно за 40 миль на південний схід від гори; аеропорт на висоті близько 5600 футів, тож у пообідню спеку розбіг буде довгим, а набір повільним."
+      }
+    },
+    {
+      "from": "FNHU",
+      "to": "FN18",
+      "via": [
+        {
+          "name": { "en": "Gove Dam", "uk": "Гребля Гове" },
+          "lat": -13.4512,
+          "lon": 15.8683,
+          "q": "Q17018454"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The river that goes south.** Not far from Huambo a young river begins its long journey to the desert. The Cunene flows south across the plateau, through dams and rapids, until it forms part of the border with Namibia and falls over the cliffs at Ruacana. The crew meets it at the Gove Dam, a reservoir in rolling, lightly wooded country, and follows it downstream. Joana watches the land grow drier with every mile: the grass turns from green to gold, the villages thin out. They land at Matala, a town built where a second dam crosses the Cunene.\n\n*Navigation:* head south-south-east from Huambo to the Gove reservoir, then turn south-west and follow the Cunene valley. Cruise 7,500 ft; terrain falls gently from about 5,500 ft to 4,000 ft. Matala's paved runway lies near the river at about 4,000 ft elevation.",
+        "uk": "**Сцена 9 — Ріка, що тече на південь.** Неподалік Уамбо молода ріка починає довгий шлях до пустелі. Кунене тече на південь через плато, крізь греблі й пороги, аж поки не стане частиною кордону з Намібією й не впаде з круч біля Руакани. Група зустрічає її біля греблі Гове — водосховища серед хвилястої, рідко порослої лісом місцевості — і йде за течією. Жоана бачить, як земля сухішає з кожною милею: трава з зеленої стає золотою, села рідшають. Посадка в Маталі — місті, збудованому там, де Кунене перетинає друга гребля.\n\n*Навігація:* курс на південь-південний схід від Уамбо до водосховища Гове, далі поворот на південний захід уздовж долини Кунене. Крейсерська висота 7500 футів; рельєф плавно знижується з приблизно 5500 до 4000 футів. Смуга Матали з твердим покриттям лежить біля ріки на висоті близько 4000 футів."
+      }
+    },
+    {
+      "from": "FN18",
+      "to": "FNUB",
+      "via": [
+        {
+          "name": { "en": "Tundavala Gap", "uk": "Ущелина Тундавала" },
+          "lat": -14.8177,
+          "lon": 13.3814
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The edge of the world.** West of Matala the plateau rises once more into the Huíla highlands and then simply ends. At the Tundavala Gap the ground falls away in a sheer cliff of roughly a thousand metres, and on a clear day the lowlands below stretch towards the coast. It is the most dramatic view of the whole journey, and Paulo asks for it twice. Teresa then turns back to Lubango, a city in a bowl of hills, watched over by a white statue of Christ on the ridge above it.\n\n*Navigation:* fly west over the high plateau, passing north of Lubango to the Tundavala viewpoint on the escarpment edge. Stay at least 1,000 ft above the cliff top and beware of strong turbulence and downdraughts at the edge when the wind blows from the west. Cruise 8,500 ft. Lubango's airport lies at about 5,800 ft — use full-length runway and lean the mixture for take-off.",
+        "uk": "**Сцена 10 — Край світу.** На захід від Матали плато ще раз здіймається в нагір'я Уїла — а тоді просто уривається. В ущелині Тундавала земля падає прямовисною кручею приблизно на тисячу метрів, і в ясний день низовина внизу тягнеться аж до узбережжя. Це найефектніший краєвид усієї подорожі, і Пауло просить пройти двічі. Потім Тереза повертає до Лубанго — міста в чаші пагорбів, над яким із хребта дивиться біла статуя Христа.\n\n*Навігація:* летіть на захід над високим плато, на північ від Лубанго, до оглядового місця Тундавала на краю уступу. Тримайтеся щонайменше на 1000 футів вище від верху кручі й зважайте на сильну турбулентність і низхідні потоки на краю при західному вітрі. Крейсерська висота 8500 футів. Аеропорт Лубанго на висоті близько 5800 футів — використовуйте всю довжину смуги й збіднюйте суміш для зльоту."
+      }
+    },
+    {
+      "from": "FNUB",
+      "to": "FNMO",
+      "via": [
+        {
+          "name": { "en": "Serra da Leba pass", "uk": "Перевал Серра-да-Леба" },
+          "lat": -15.0711,
+          "lon": 13.2486
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — The plant that drinks fog.** The last scene begins with the famous road of the Serra da Leba, a ribbon of hairpin bends falling down the escarpment. Below it the land turns to rock and sand, and the cold Atlantic makes fog instead of rain. Here the Austrian botanist Friedrich Welwitsch found, in 1859, a plant that looked like nothing else: two long leathery leaves growing for its whole life from a woody stump. It was named *Welwitschia mirabilis*, and some plants are thought to be over a thousand years old. The crew lands at Namibe, the airport that carries its name, and Joana writes the final line of the film: here, every drop counts.\n\n*Navigation:* from Lubango fly south-west to the Leba pass and follow the road down the escarpment, then descend west over the desert towards the coast. Cruise 8,500 ft at the edge, then 3,000 ft over the lowlands. Expect strong winds and possible coastal fog at Namibe.",
+        "uk": "**Сцена 11 — Рослина, що п'є туман.** Остання сцена починається зі славетної дороги Серра-да-Леба — стрічки серпантинів, що спадає по уступу. Нижче земля стає камінням і піском, а холодна Атлантика дає не дощ, а туман. Саме тут австрійський ботанік Фрідріх Вельвіч 1859 року знайшов рослину, не схожу ні на що інше: два довгі шкірясті листки, що ростуть усе її життя з дерев'янистого пня. Її назвали вельвічією дивовижною, і вік деяких рослин оцінюють у понад тисячу років. Група сідає в Намібе, в аеропорту, що носить її ім'я, і Жоана пише останній рядок фільму: тут рахують кожну краплю.\n\n*Навігація:* з Лубанго летіть на південний захід до перевалу Леба й тримайтеся дороги вниз уступом, далі знижуйтеся на захід над пустелею до узбережжя. На краю уступу — 8500 футів, над низовиною — 3000 футів. У Намібе чекайте сильного вітру й можливого прибережного туману."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q10355488",
+    "https://www.wikidata.org/wiki/Q5481535",
+    "https://www.wikidata.org/wiki/Q7852875",
+    "https://www.wikidata.org/wiki/Q21412317"
+  ]
+}

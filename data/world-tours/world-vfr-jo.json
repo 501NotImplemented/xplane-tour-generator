@@ -1,0 +1,136 @@
+{
+  "id": "world-vfr-jo",
+  "countries": ["JO", "IL"],
+  "coversWithoutStop": ["PS"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Jordan: The Water Line — From the Red Sea to the Jordan River",
+    "uk": "Йорданія: Лінія води — від Червоного моря до ріки Йордан"
+  },
+  "summary": {
+    "en": "In one of the driest countries on Earth, every drop of water has a story. A hydrologist and her pilot follow the water through Jordan in five legs: from the reefs of Aqaba past the cisterns of Petra and Wadi Rum, along the shrinking shore of the Dead Sea, over the oasis of Jericho and up the Jordan valley to the Sea of Galilee, and home across the green hills of Ajloun and Jerash to Amman.",
+    "uk": "В одній із найпосушливіших країн світу кожна крапля води має свою історію. Гідрологиня та її пілот ідуть за водою через Йорданію за п'ять етапів: від рифів Акаби повз цистерни Петри й Ваді-Рам, уздовж берега Мертвого моря, що міліє, над оазою Єрихона й угору долиною Йордану до Галілейського моря, а тоді додому через зелені пагорби Аджлуна й Джераша до Аммана."
+  },
+  "story": {
+    "en": "Dr. Rania Haddad has spent her working life measuring water in a land that has very little of it. Jordan is one of the most water-scarce countries in the world: most of it is desert, the rain falls on a narrow strip of hills in the west, and the great river that gave the country its name now carries only a fraction of the water it once did. Every year Rania's team measures the level of the Dead Sea, and every year the shore is further away — the lake has been falling by about a metre a year.\n\nThis year she wants to see the whole system at once, from the air: where the water comes from, where it goes and how people have caught and kept it for thousands of years. Her old friend Samir Khoury, a flight instructor from Amman, offers to fly her in a four-seat high-wing trainer. They plan five legs along the line of the Great Rift Valley, crossing the border where the valley and the airfields demand it.\n\nThe journey starts at the only sea Jordan touches, the coral coast of Aqaba. It climbs to the red sandstone of Wadi Rum and the rock city of Petra, where the Nabataeans built dams, channels and cisterns to survive in the desert two thousand years ago. It follows the salt shore of the Dead Sea, the lowest place on land, past the castle of Kerak and the canyon of the Mujib. Then north over Mount Nebo and the ancient oasis of Jericho, up the Jordan valley to the freshwater Sea of Galilee where the river leaves the lake — and finally back across the wooded hills of Ajloun and the Roman columns of Jerash to Amman.\n\nFive legs, one long blue line on the map. Fly it slowly, and look for the water.",
+    "uk": "Доктор Ранія Хаддад усе робоче життя вимірює воду в краю, де її дуже мало. Йорданія — одна з найбідніших на воду країн світу: здебільшого це пустеля, дощі випадають на вузькій смузі пагорбів на заході, а велика ріка, що дала країні ім'я, нині несе лише дещицю колишньої води. Щороку команда Ранії вимірює рівень Мертвого моря, і щороку берег відступає далі — озеро міліє приблизно на метр на рік.\n\nЦього року вона хоче побачити всю систему відразу, з повітря: звідки береться вода, куди тече і як люди тисячоліттями ловили й зберігали її. Її давній друг Самір Хурі, льотний інструктор з Аммана, пропонує прокатати її на чотиримісному навчальному високоплані. Вони планують п'ять етапів уздовж Великого рифтового розлому, перетинаючи кордон там, де цього вимагають долина й аеродроми.\n\nПодорож починається біля єдиного моря, якого торкається Йорданія, — коралового узбережжя Акаби. Вона підіймається до червоного пісковику Ваді-Раму й скельного міста Петри, де набатеї дві тисячі років тому будували дамби, канали й цистерни, щоб вижити в пустелі. Вона йде соляним берегом Мертвого моря, найнижчим місцем на суходолі, повз замок Карак і каньйон Муджиб. Далі на північ над горою Нево та давньою оазою Єрихона, вгору долиною Йордану до прісного Галілейського моря, звідки ріка витікає з озера, — і нарешті назад через лісисті пагорби Аджлуна й римські колони Джераша до Аммана.\n\nП'ять етапів, одна довга синя лінія на мапі. Летіть повільно — і шукайте воду."
+  },
+  "legs": [
+    {
+      "from": "OJAQ",
+      "to": "LLEY",
+      "via": [
+        {
+          "name": { "en": "Jabal Ram, Wadi Rum", "uk": "Джебель-Рам, Ваді-Рам" },
+          "lat": 29.5833,
+          "lon": 35.4,
+          "q": "Q541800"
+        },
+        {
+          "name": {
+            "en": "Mount Hor (Jabal Harun) above Petra",
+            "uk": "Гора Ор (Джебель-Гарун) над Петрою"
+          },
+          "lat": 30.3168,
+          "lon": 35.4065,
+          "q": "Q2915115"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 1 — Stone that holds water.** Aqaba is Jordan's only window to the sea, a short stretch of coast at the head of the Red Sea with coral reefs just off the beach. Rania starts here because this is where the water story ends for most of the region: the sea. Then Samir turns inland, into the desert.\n\nWadi Rum is a valley of red sand and towering sandstone and granite mountains, a World Heritage site since 2011. Rain that falls here soaks into the sandstone and seeps out in small springs at the foot of the cliffs, where people have camped and carved inscriptions for thousands of years. Further north lies Petra, the rock-cut capital of the Nabataeans: they built dams to tame flash floods and carved channels and cisterns into the rock to catch every winter shower. Above the city rises Mount Hor, with a small white shrine on its summit.\n\n*Navigation:* depart Aqaba to the north-east and climb to 6,500 ft over the mountains; pass Jabal Ram on its western side, then fly north along the plateau. Pass Mount Hor and Petra beside them at 6,500 ft, then turn west and descend steeply into the Arava. Cross the border with an international flight plan to Ein Yahav, a desert strip on the valley floor.",
+        "uk": "**Розділ 1 — Камінь, що тримає воду.** Акаба — єдине вікно Йорданії до моря, короткий відтинок узбережжя на краю Червоного моря з кораловими рифами просто біля пляжу. Ранія починає тут, бо саме тут для більшої частини регіону закінчується історія води — у морі. Потім Самір повертає вглиб суходолу, у пустелю.\n\nВаді-Рам — долина червоного піску й велетенських гір із пісковику та граніту, об'єкт Світової спадщини з 2011 року. Дощ, що падає тут, вбирається в пісковик і просочується невеликими джерелами біля підніжжя скель, де люди тисячоліттями ставали табором і вирізали написи. Далі на північ лежить Петра, висічена в скелі столиця набатеїв: вони будували дамби, щоб приборкати раптові повені, й вирубували в камені канали та цистерни, щоб зловити кожну зимову зливу. Над містом здіймається гора Ор із маленькою білою святинею на вершині.\n\n*Навігація:* злітайте з Акаби на північний схід і наберіть 6500 футів над горами; Джебель-Рам минайте із заходу, далі на північ над плато. Гору Ор і Петру минайте обіч на 6500 футах, тоді поверніть на захід і круто знижуйтеся в Араву. Кордон перетинайте з планом міжнародного польоту до Ейн-Ягава — пустельної смуги на дні долини."
+      }
+    },
+    {
+      "from": "LLEY",
+      "to": "LLMZ",
+      "via": [
+        {
+          "name": { "en": "Sanctuary of Agios Lot", "uk": "Святилище святого Лота" },
+          "lat": 31.0468,
+          "lon": 35.5027,
+          "q": "Q7415721"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 2 — The sea that is leaving.** North of Ein Yahav the Arava slopes down below sea level, and the southern basin of the Dead Sea appears — no longer a natural lake, but a chessboard of evaporation ponds where potash and salts are harvested. Rania points out the white lines on the slopes around the northern basin: old shorelines, left behind year after year as the water drops.\n\nOn the eastern hillside above the plain of Safi, archaeologists found a Byzantine monastery built around a cave that tradition links with Lot, the nephew of Abraham, who fled the destruction of Sodom. From the air it is a small terrace of stone above the green fields, looking out over a sea that has moved away from it.\n\n*Navigation:* fly north up the Arava, descending below sea level — set the altimeter carefully. Cross towards the eastern side of the valley to pass the sanctuary on its hillside above Safi at about 1,000 ft above the ground, staying on the right side of the border as cleared. Then turn north-west across the southern basin to Bar Yehuda, about 1,200 ft below sea level, under the cliffs of Masada.",
+        "uk": "**Розділ 2 — Море, що відходить.** На північ від Ейн-Ягава Арава опускається нижче рівня моря, і з'являється південна частина Мертвого моря — вже не природне озеро, а шахівниця випарних басейнів, де добувають поташ і солі. Ранія показує на білі смуги на схилах довкола північної частини: старі береги, що лишаються позаду рік за роком, коли вода спадає.\n\nНа східному схилі над рівниною Сафі археологи знайшли візантійський монастир, збудований довкола печери, яку переказ пов'язує з Лотом, небожем Авраама, що втік від загибелі Содому. З повітря це маленька кам'яна тераса над зеленими полями, яка дивиться на море, що відійшло від неї.\n\n*Навігація:* летіть на північ Аравою зі зниженням нижче рівня моря — уважно виставте висотомір. Перейдіть до східного боку долини, щоб минути святилище на схилі над Сафі приблизно на 1000 футах над землею, тримаючись свого боку кордону згідно з дозволом. Тоді поверніть на північний захід через південний басейн до Бар-Єгуди — близько 1200 футів нижче рівня моря, під скелями Масади."
+      }
+    },
+    {
+      "from": "LLMZ",
+      "to": "OJAI",
+      "via": [
+        {
+          "name": { "en": "Kerak Castle", "uk": "Замок Карак" },
+          "lat": 31.1806,
+          "lon": 35.7014,
+          "q": "Q844694"
+        },
+        {
+          "name": { "en": "Mujib Dam", "uk": "Дамба Муджиб" },
+          "lat": 31.4444,
+          "lon": 35.8175,
+          "q": "Q1951988"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 3 — Castles and canyons.** At dawn the Dead Sea is so still that it mirrors the mountains of Moab on the far shore. Samir crosses it and climbs the eastern escarpment, more than four thousand feet of bare rock in a few miles, to Kerak, the great Crusader castle of the twelfth century that guarded the caravan road from Damascus to Egypt. Its walls still crown the hilltop above the town.\n\nNorth of Kerak the plateau is cut by the Wadi Mujib, the Arnon of the Bible, a canyon so deep that it falls from the high plateau to below sea level. A dam now holds back the winter floods in the upper valley, and Rania's team measures how much of that water reaches the farms — and how little reaches the Dead Sea.\n\n*Navigation:* depart Bar Yehuda to the east across the Dead Sea at 1,500 ft above the water and climb steadily — the escarpment rises to over 3,000 ft above sea level. Pass Kerak at 5,500 ft, follow the King's Highway north to the Mujib dam and continue north to Queen Alia International, the main airport of Jordan, in contact with Amman approach.",
+        "uk": "**Розділ 3 — Замки й каньйони.** На світанку Мертве море таке тихе, що віддзеркалює гори Моаву на протилежному березі. Самір перетинає його й набирає висоту над східним уступом — понад чотири тисячі футів голої скелі на кількох милях — до Карака, великого замку хрестоносців XII століття, що стеріг караванний шлях з Дамаска до Єгипту. Його мури досі вінчають пагорб над містом.\n\nНа північ від Карака плато розтинає Ваді-Муджиб, біблійний Арнон, — каньйон такий глибокий, що спадає з високого плато нижче рівня моря. Дамба тепер стримує зимові повені у верхній долині, і команда Ранії вимірює, скільки цієї води доходить до ферм — і як мало доходить до Мертвого моря.\n\n*Навігація:* злітайте з Бар-Єгуди на схід через Мертве море на 1500 футах над водою й рівно набирайте висоту — уступ підіймається понад 3000 футів над рівнем моря. Карак минайте на 5500 футах, далі Царським шляхом на північ до дамби Муджиб і на північ до міжнародного аеропорту Королеви Алії, головного аеропорту Йорданії, на зв'язку з підходом Аммана."
+      }
+    },
+    {
+      "from": "OJAI",
+      "to": "LLIB",
+      "via": [
+        {
+          "name": { "en": "Mount Nebo", "uk": "Гора Нево" },
+          "lat": 31.7678,
+          "lon": 35.7256,
+          "q": "Q680161"
+        },
+        {
+          "name": { "en": "Hisham's Palace, Jericho", "uk": "Палац Гішама, Єрихон" },
+          "lat": 31.8819,
+          "lon": 35.4598,
+          "q": "Q2456319"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 4 — The river.** On the edge of the plateau stands Mount Nebo, where, the Bible says, Moses looked out over the land he would never enter. From its terrace and its Byzantine church full of mosaics the view falls to the Jordan valley, the Dead Sea and, on clear days, the hills around Jerusalem.\n\nSamir descends into the valley to the oasis of Jericho, one of the oldest towns in the world, alive for some ten thousand years thanks to a single strong spring. Its palm groves are startlingly green against the desert, and on its northern edge lie the ruins of Hisham's Palace, an eighth-century Umayyad residence famous for its mosaic of a tree of life. Then north, following the Jordan as it winds through its thicket of tamarisk and reeds — a small river now, but still the line that joins the Sea of Galilee to the Dead Sea.\n\n*Navigation:* depart Queen Alia to the west, pass Mount Nebo at 4,500 ft, then descend into the valley and pass the palace north of Jericho at 1,500 ft above the ground, on the routing and border crossing agreed with the controllers. Follow the valley north at 1,000 ft above the valley floor to the Sea of Galilee, then climb north along the western shore to Rosh Pina, on the hillside above the lake.",
+        "uk": "**Розділ 4 — Ріка.** На краю плато стоїть гора Нево, з якої, за Біблією, Мойсей дивився на землю, куди йому не судилося ввійти. З її тераси й візантійської церкви, повної мозаїк, погляд падає в долину Йордану, на Мертве море, а ясного дня — й на пагорби довкола Єрусалима.\n\nСамір спускається в долину до оази Єрихона — одного з найдавніших міст світу, яке живе вже близько десяти тисяч років завдяки одному потужному джерелу. Його пальмові гаї вражаюче зелені серед пустелі, а на північній околиці лежать руїни палацу Гішама — резиденції Омеядів VIII століття, славетної мозаїкою з деревом життя. Далі на північ, уздовж Йордану, що звивається в заростях тамариску й очерету, — тепер це невелика річка, але досі та сама лінія, що з'єднує Галілейське море з Мертвим.\n\n*Навігація:* злітайте з аеропорту Королеви Алії на захід, гору Нево минайте на 4500 футах, тоді знижуйтеся в долину й пройдіть палац на північ від Єрихона на 1500 футах над землею — за маршрутом і з перетином кордону, погодженими з диспетчерами. Ідіть долиною на північ на 1000 футах над її дном до Галілейського моря, тоді набирайте висоту на північ уздовж західного берега до Рош-Піни на схилі над озером."
+      }
+    },
+    {
+      "from": "LLIB",
+      "to": "OJAM",
+      "via": [
+        {
+          "name": { "en": "Ajloun Castle", "uk": "Замок Аджлун" },
+          "lat": 32.3252,
+          "lon": 35.7273,
+          "q": "Q1480575"
+        },
+        {
+          "name": { "en": "Jerash (Gerasa)", "uk": "Джераш (Гераса)" },
+          "lat": 32.2803,
+          "lon": 35.8913
+        },
+        {
+          "name": {
+            "en": "Temple of Hercules, Amman Citadel",
+            "uk": "Храм Геракла, цитадель Аммана"
+          },
+          "lat": 31.9538,
+          "lon": 35.9349,
+          "q": "Q20423672"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 5 — The green hills.** From the Sea of Galilee the Jordan begins its journey south, and the Yarmouk joins it from the east. Rania has followed the water all the way from the sea up to the lake that feeds the river; now she goes home. Samir crosses back over the valley and climbs into the hills of Ajloun, the wettest corner of Jordan, covered in oak and pine forest and olive groves.\n\nOn the highest hill stands Ajloun Castle, built in the late twelfth century by one of Saladin's commanders to watch over the valley and the iron mines. A few miles east lies Jerash, ancient Gerasa, one of the best-preserved Roman provincial towns anywhere, with its oval plaza, colonnaded street and theatres. The last turn takes them over the Citadel hill of Amman, where the columns of the Temple of Hercules look down on the Roman theatre and the white city. Rania closes her notebook: every drop accounted for.\n\n*Navigation:* depart Rosh Pina to the south, pass the southern shore of the Sea of Galilee and follow the Jordan valley south with border clearance, then climb east into the hills at 5,000 ft (terrain over 4,000 ft). Pass Ajloun Castle and Jerash, then fly south to Amman and pass the Citadel at 1,500 ft above the city as cleared. Marka is the civil airfield in the north-east of Amman, home of flying schools.",
+        "uk": "**Розділ 5 — Зелені пагорби.** Від Галілейського моря Йордан починає свою дорогу на південь, і зі сходу до нього впадає Ярмук. Ранія простежила воду від моря аж до озера, що живить ріку; тепер вона повертається додому. Самір знову перетинає долину й набирає висоту над пагорбами Аджлуна — найвологішого куточка Йорданії, вкритого дубовими й сосновими лісами та оливковими гаями.\n\nНа найвищому пагорбі стоїть замок Аджлун, зведений наприкінці XII століття одним із воєначальників Саладіна, щоб стерегти долину й залізні копальні. За кілька миль на схід лежить Джераш, давня Гераса, — одне з найкраще збережених римських провінційних міст будь-де у світі, з овальною площею, вулицею з колонадою і театрами. Останній поворот веде їх над пагорбом Цитаделі в Аммані, де колони храму Геракла дивляться згори на римський театр і біле місто. Ранія закриває записник: кожна крапля врахована.\n\n*Навігація:* злітайте з Рош-Піни на південь, пройдіть південним берегом Галілейського моря й ідіть долиною Йордану на південь із дозволом на перетин кордону, тоді набирайте висоту на схід над пагорбами до 5000 футів (рельєф понад 4000). Минайте замок Аджлун і Джераш, далі на південь до Аммана й пройдіть над Цитаделлю на 1500 футах над містом за дозволом. Марка — цивільний аеродром на північному сході Аммана, домівка льотних шкіл."
+      }
+    }
+  ],
+  "sources": []
+}

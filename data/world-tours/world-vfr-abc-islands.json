@@ -1,0 +1,145 @@
+{
+  "id": "world-vfr-abc-islands",
+  "countries": ["CW", "AW", "VE", "BQ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Aruba, Curaçao and Bonaire: The Christmas Mail of the Snip",
+    "uk": "Аруба, Кюрасао й Бонайре: Різдвяна пошта «Снайпа»"
+  },
+  "summary": {
+    "en": "In December 1934 the Fokker *Snip* brought the first air mail across the Atlantic to Curaçao, just in time for Christmas. More than ninety years later a young pilot from Willemstad flies a Christmas mail run of her own: seven legs from Curaçao to Aruba, along the Venezuelan coast to the Los Roques archipelago and home by way of Bonaire.",
+    "uk": "У грудні 1934 року «Фоккер» «Снайп» привіз на Кюрасао першу авіапошту через Атлантику — якраз на Різдво. Понад дев'яносто років по тому молода пілотеса з Віллемстада летить власним різдвяним поштовим рейсом: сім етапів від Кюрасао до Аруби, вздовж венесуельського узбережжя до архіпелагу Лос-Рокес і додому через Бонайре."
+  },
+  "story": {
+    "en": "On 22 December 1934 a three-engined Fokker F.XVIII named *Snip* landed at Hato on Curaçao. It had left Amsterdam on 15 December and crossed the Atlantic with a cargo of Christmas mail, the first flight of its kind between the Netherlands and the West Indies. Half the island came out to meet it. The *Snip* never flew home: it stayed in the Caribbean, and its arrival marked the beginning of regular air service in the islands, the start of an aviation story that the people of Curaçao still tell with pride.\n\nNaomi Martina grew up hearing that story from her grandfather, who as a boy was among the crowd at Hato. Now she flies for the island's aero club, and this December she has a mission of her own. The schoolchildren of Willemstad have written Christmas letters to pen pals around the region: on Aruba, on the Paraguaná peninsula, in the old town of Coro, in Puerto Cabello, on the islands of Los Roques and on Bonaire. Instead of posting them, the club has decided to deliver them by air, in a small high-wing aeroplane, one stop at a time.\n\nThe route is a ring around the southern Caribbean: across to Aruba, down to the dunes and colonial streets of the Venezuelan coast, out to the coral cays of Los Roques and back over Bonaire to Curaçao. On the way Naomi follows the islands' landmarks, their hills, salt pans, lighthouses and reefs.\n\nEach leg of the tour carries one postmark. Fly them in order, deliver every letter, and land at Hato in time for Christmas, just as the *Snip* did.",
+    "uk": "22 грудня 1934 року на летовищі Гато на Кюрасао приземлився тримоторний «Фоккер F.XVIII» на ім'я «Снайп». Він вилетів з Амстердама 15 грудня й перетнув Атлантику з вантажем різдвяної пошти — це був перший такий політ між Нідерландами й Вест-Індією. Зустрічати його вийшла половина острова. Додому «Снайп» так і не повернувся: він залишився на Карибах, і з його прибуття почалося регулярне авіасполучення між островами — початок авіаційної історії, яку на Кюрасао й досі розповідають із гордістю.\n\nНаомі Мартіна виросла на цій історії: її дід хлопчиком стояв у натовпі на Гато. Тепер вона літає в острівному аероклубі, і цього грудня в неї своя місія. Школярі Віллемстада написали різдвяні листи друзям по листуванню по всьому краю — на Арубі, на півострові Парагуана, у старому місті Коро, у Пуерто-Кабельйо, на островах Лос-Рокес і на Бонайре. Замість відправляти їх поштою, клуб вирішив доставити їх повітрям, маленьким високопланом, зупинка за зупинкою.\n\nМаршрут — кільце довкола південних Карибів: на Арубу, далі вниз до дюн і колоніальних вуличок венесуельського узбережжя, до коралових острівців Лос-Рокес і назад через Бонайре на Кюрасао. Дорогою Наомі тримається острівних орієнтирів — пагорбів, соляних озер, маяків і рифів.\n\nКожен етап туру має свій поштовий штемпель. Пролетіть їх по черзі, доставте кожен лист і сядьте на Гато до Різдва — так само, як колись «Снайп»."
+  },
+  "legs": [
+    {
+      "from": "TNCC",
+      "to": "TNCA",
+      "via": [
+        {
+          "name": { "en": "Christoffelberg", "uk": "Гора Крістоффел" },
+          "lat": 12.3369,
+          "lon": -69.1233,
+          "q": "Q1430850"
+        },
+        {
+          "name": { "en": "Mount Jamanota", "uk": "Гора Яманота" },
+          "lat": 12.4872,
+          "lon": -69.9403,
+          "q": "Q594885"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 1 — The first sack.** Naomi starts where the *Snip* landed, at Hato, with a canvas mail bag on the right seat and a photograph of the old Fokker taped to the panel. The first letters go to Aruba, the same short hop over the sea that the island service flew in its early days. She flies past the Christoffelberg, at 372 m the highest hill of Curaçao, rising out of the national park in the island's dry west, then sets out over the channel. Ahead the low outline of Aruba appears, and she aims for the Jamanota, the island's highest point at 188 m, before turning down to Queen Beatrix airport and its little crowd of children waiting at the fence.\n\n*Navigation:* depart Hato to the north-west along the island, pass the Christoffelberg off your left wing, then cross about 45 NM of open water to Aruba. Pass over the hills near the Jamanota and descend south-west to the airport. Cruise 3,500 ft over the water, life jackets on. Reina Beatrix is an international airport with jet traffic: call early and follow the controller's instructions; the trade wind blows steadily from the east.",
+        "uk": "**Штемпель 1 — Перший мішок.** Наомі починає там, де приземлився «Снайп», — на Гато, з полотняним поштовим мішком на правому кріслі й світлиною старого «Фоккера», приклеєною до приладової дошки. Перші листи — на Арубу, тим самим коротким перельотом над морем, яким у перші роки літало острівне сполучення. Вона минає Крістоффел — найвищий пагорб Кюрасао, 372 метри, що здіймається над національним парком на посушливому заході острова, і вирушає над протоку. Попереду виринає низький обрис Аруби; Наомі цілиться на Яманоту, найвищу точку острова з її 188 метрами, а тоді знижується до аеропорту королеви Беатрікс, де біля огорожі вже чекає гурт дітей.\n\n*Навігація:* вилітайте з Гато на північний захід уздовж острова, лишіть Крістоффел ліворуч, тоді перетніть близько 45 миль відкритої води до Аруби. Пройдіть над пагорбами біля Яманоти й знижуйтеся на південний захід до аеропорту. Над водою — 3500 футів, рятувальні жилети вдягнені. Рейна-Беатрікс — міжнародний аеропорт із реактивним рухом: виходьте на зв'язок заздалегідь і виконуйте вказівки диспетчера; пасат рівно дме зі сходу."
+      }
+    },
+    {
+      "from": "TNCA",
+      "to": "SVJC",
+      "via": [
+        {
+          "name": { "en": "Cabo San Román", "uk": "Мис Сан-Роман" },
+          "lat": 12.19,
+          "lon": -70.0
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 2 — The nearest mainland.** From Aruba the coast of South America is so close that on a clear day it shows on the horizon as a grey line. That line is the Paraguaná peninsula of Venezuela, and its northern tip, Cabo San Román, is the northernmost point of the Venezuelan mainland. Naomi crosses the strait and makes landfall over the cape, a flat, windswept land of cactus and scrub where goats outnumber people. The letters on this leg go to a school in Punto Fijo, the peninsula's main town, whose pupils have been writing to Willemstad for years. Their teacher meets the aeroplane at Las Piedras with a box of homemade sweets for the return trip.\n\n*Navigation:* depart Aruba to the south and cross the strait, about 15 NM of open water, to Cabo San Román, then fly south along the western shore of Paraguaná to Las Piedras. Cruise 3,000 ft. The airport lies on flat ground near the refinery towers of the west coast; watch for the strong, steady trade wind and blowing dust.",
+        "uk": "**Штемпель 2 — Найближчий материк.** Від Аруби берег Південної Америки такий близький, що ясного дня проступає на обрії сірою смужкою. Ця смужка — венесуельський півострів Парагуана, а його північний кінчик, мис Сан-Роман, — найпівнічніша точка материкової Венесуели. Наомі перетинає протоку й виходить на берег над мисом — пласким, вітряним краєм кактусів і чагарників, де кіз більше, ніж людей. Листи цього етапу — для школи в Пунто-Фіхо, головному місті півострова, учні якої вже багато років листуються з Віллемстадом. Їхня вчителька зустрічає літак у Лас-П'єдрас із коробкою домашніх солодощів на зворотну дорогу.\n\n*Навігація:* вилітайте з Аруби на південь і перетніть протоку — близько 15 миль відкритої води — до мису Сан-Роман, тоді летіть на південь уздовж західного берега Парагуани до Лас-П'єдрас. Крейсерська висота 3000 футів. Аеропорт лежить на рівнині біля веж нафтопереробного заводу на західному березі; зважайте на сильний рівний пасат і піщані завіси."
+      }
+    },
+    {
+      "from": "SVJC",
+      "to": "SVCR",
+      "via": [
+        {
+          "name": {
+            "en": "Médanos de Coro National Park",
+            "uk": "Національний парк Меданос-де-Коро"
+          },
+          "lat": 11.6064,
+          "lon": -69.7376,
+          "q": "Q1244809"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 3 — Desert by the sea.** The strangest landscape of the trip. Paraguaná hangs from the mainland by a narrow neck of land, and across that neck the trade wind has heaped up a real desert: the Médanos de Coro, a national park of moving sand dunes, some of them tens of metres high, between the Caribbean and the Gulf of Coro. Naomi flies along the dunes, their crests smoking in the wind, and then lands at Coro. Founded in 1527, it is one of the oldest cities of South America, and its colonial centre of painted houses built of earth, together with its old port of La Vela, is a UNESCO World Heritage Site. Tonight's letters go to a music school in the old town.\n\n*Navigation:* depart Las Piedras to the south-east across the isthmus of the Médanos, follow the dunes south towards Coro and join the circuit north of the town. Cruise 2,500 ft, at least 1,500 ft over the city. Coro's runway lies right next to the old town; expect gusty crosswinds and blowing sand from the dunes.",
+        "uk": "**Штемпель 3 — Пустеля біля моря.** Найдивніший краєвид подорожі. Парагуана тримається материка вузьким перешийком, і на ньому пасат намів справжню пустелю — Меданос-де-Коро, національний парк мандрівних піщаних дюн, деякі заввишки в десятки метрів, між Карибським морем і затокою Коро. Наомі летить уздовж дюн, гребені яких куряться на вітрі, а тоді сідає в Коро. Засноване 1527 року, воно — одне з найстаріших міст Південної Америки, і його колоніальний центр із фарбованих глинобитних будинків разом зі старим портом Ла-Вела внесено до Світової спадщини ЮНЕСКО. Сьогоднішні листи — для музичної школи в старому місті.\n\n*Навігація:* вилітайте з Лас-П'єдрас на південний схід через перешийок Меданос, ідіть уздовж дюн на південь до Коро й входьте в коло на північ від міста. Крейсерська висота 2500 футів, над містом — не нижче 1500. Смуга Коро — впритул до старого міста; чекайте поривчастого бокового вітру й піску з дюн."
+      }
+    },
+    {
+      "from": "SVCR",
+      "to": "SVPC",
+      "via": [
+        { "airport": "SVRB", "action": "low-pass", "lat": 11.512, "lon": -69.315 },
+        {
+          "name": { "en": "Morrocoy National Park", "uk": "Національний парк Моррокой" },
+          "lat": 10.856,
+          "lon": -68.306,
+          "q": "Q3896391"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 4 — Cays and mangroves.** The longest coastal leg. Naomi follows the shore east out of Coro, with a low pass over the small strip of Puerto Cumarebo to wave to its fishermen, then along a lonely coast of salt flats and beaches. Beyond the Golfo Triste the sea turns turquoise and the coast breaks up into little islands: Morrocoy National Park, a maze of coral cays, white beaches and mangrove channels where scarlet ibis and flamingos feed. She circles once for the photograph the children asked for. Then the mountains of the coast range rise ahead, and at their foot lies Puerto Cabello, one of the oldest ports of the country, guarded by the colonial Castillo San Felipe.\n\n*Navigation:* fly east along the coast from Coro, make a low pass over Puerto Cumarebo, continue along the shore across the mouth of the Golfo Triste to Morrocoy, then turn south-east along the coast to Puerto Cabello. Cruise 2,500 ft, at least 1,000 ft over the park. The airport lies on the coastal plain with mountains above 4,000 ft close to the south: fly the circuit on the sea side.",
+        "uk": "**Штемпель 4 — Острівці й мангри.** Найдовший прибережний етап. Наомі йде на схід від Коро вздовж берега, низько проходить над невеликою смугою Пуерто-Кумаребо, щоб помахати рибалкам, і летить далі над безлюдним берегом солончаків і пляжів. За затокою Гольфо-Трісте море стає бірюзовим, а берег розсипається на острівці: національний парк Моррокой — лабіринт коралових кейсів, білих пляжів і мангрових проток, де годуються червоні ібіси й фламінго. Вона робить одне коло для світлини, про яку просили діти. Попереду здіймаються гори Прибережного хребта, а біля їхнього підніжжя — Пуерто-Кабельйо, один із найстаріших портів країни, під охороною колоніального замку Сан-Феліпе.\n\n*Навігація:* летіть на схід уздовж берега від Коро, пройдіть низько над Пуерто-Кумаребо, далі вздовж берега через гирло Гольфо-Трісте до Моррокою, а тоді на південний схід уздовж узбережжя до Пуерто-Кабельйо. Крейсерська висота 2500 футів, над парком — не нижче 1000. Аеропорт — на прибережній рівнині, а гори понад 4000 футів стоять зовсім близько на півдні: будуйте коло з боку моря."
+      }
+    },
+    {
+      "from": "SVPC",
+      "to": "SVRS",
+      "via": [
+        {
+          "name": { "en": "San Esteban National Park", "uk": "Національний парк Сан-Естебан" },
+          "lat": 10.3908,
+          "lon": -67.9803,
+          "q": "Q849280"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 5 — Out to the reef.** The boldest leg of the run. Naomi climbs out along the green slopes of San Esteban National Park, where the cloud forest of the coast range comes down almost to the sea, then turns north-east and leaves the mainland behind. For an hour there is only blue water, and then the colour changes: pale green, turquoise, white. Los Roques, a national park since 1972, is a ring of dozens of coral islands and sandbanks around a vast shallow lagoon, one of the largest coral atolls of the Caribbean. The only village is on Gran Roque, the one island with a hill. The letters here go to the children of fishing families, who meet the aeroplane barefoot on the sand.\n\n*Navigation:* depart Puerto Cabello to the east along the San Esteban coast, then turn north-east over the open sea, about 90 NM of water, to Los Roques. Cruise 5,500 ft for gliding range, life jackets on, and file a flight plan. The Gran Roque strip is short, about 820 m, between the village and the hill: approach precisely and expect gusty trade winds.",
+        "uk": "**Штемпель 5 — До рифу.** Найсміливіший етап рейсу. Наомі набирає висоту вздовж зелених схилів національного парку Сан-Естебан, де хмарний ліс Прибережного хребта спускається майже до моря, тоді повертає на північний схід і лишає материк позаду. Цілу годину довкола тільки синя вода, а тоді колір змінюється: блідо-зелений, бірюзовий, білий. Лос-Рокес, національний парк із 1972 року, — кільце з десятків коралових острівців і піщаних мілин довкола величезної мілкої лагуни, один із найбільших коралових атолів Карибів. Єдине селище — на Гран-Роке, єдиному острові з пагорбом. Листи тут — для дітей рибальських родин, які босоніж зустрічають літак на піску.\n\n*Навігація:* вилітайте з Пуерто-Кабельйо на схід уздовж берега Сан-Естебана, тоді поверніть на північний схід над відкрите море — близько 90 миль води — до Лос-Рокес. Крейсерська висота 5500 футів заради запасу планування, рятувальні жилети вдягнені, план польоту поданий. Смуга на Гран-Роке коротка, близько 820 метрів, між селищем і пагорбом: заходьте точно й чекайте поривчастого пасату."
+      }
+    },
+    {
+      "from": "SVRS",
+      "to": "TNCB",
+      "via": [
+        {
+          "name": { "en": "Las Aves Islands", "uk": "Острови Лас-Авес" },
+          "lat": 11.97,
+          "lon": -67.45
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 6 — The bird islands.** Heading home westward, Naomi passes Las Aves, two small groups of coral islets in the open sea that, as their name says, belong to the birds: boobies, frigatebirds and terns nest there in thousands. Then, low on the horizon, Bonaire appears, long and flat in the south, hilly in the north. It is famous for its flamingos, which breed on the island's salt flats, and for a marine park that protects the reefs all around its shores. In the south the salt pans shine pink and white beside the old slave huts by the shore, a quiet reminder of the island's past. The last letters but one go to a school in Kralendijk.\n\n*Navigation:* depart Los Roques to the west and cross the open sea, about 95 NM of water, passing Las Aves on the way, then make landfall on Bonaire's east coast and fly to Flamingo airport on the west side near Kralendijk. Cruise 5,500 ft, life jackets on. Keep well clear of the flamingo breeding area in the south of the island, and expect a steady crosswind on the runway.",
+        "uk": "**Штемпель 6 — Пташині острови.** Повертаючи додому на захід, Наомі минає Лас-Авес — дві невеликі групи коралових острівців у відкритому морі, що, як і каже їхня назва, належать птахам: олуші, фрегати й крячки гніздяться там тисячами. Тоді низько на обрії з'являється Бонайре — довгий і плаский на півдні, горбистий на півночі. Він славиться фламінго, що виводять пташенят на острівних солончаках, і морським парком, який охороняє рифи довкола всього узбережжя. На півдні рожевим і білим сяють соляні басейни, а поряд, біля берега, стоять старі хатини рабів — тихе нагадування про минуле острова. Передостанні листи — для школи в Кралендейку.\n\n*Навігація:* вилітайте з Лос-Рокес на захід і перетніть відкрите море — близько 95 миль води, минаючи дорогою Лас-Авес, — тоді вийдіть на східний берег Бонайре й летіть до аеропорту «Фламінго» на західному боці біля Кралендейка. Крейсерська висота 5500 футів, рятувальні жилети вдягнені. Тримайтеся далеко від місць гніздування фламінго на півдні острова й чекайте рівного бокового вітру на смузі."
+      }
+    },
+    {
+      "from": "TNCB",
+      "to": "TNCC",
+      "via": [
+        {
+          "name": { "en": "Klein Curaçao", "uk": "Клейн-Кюрасао" },
+          "lat": 11.99,
+          "lon": -68.645
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 7 — Home for Christmas.** The bag is almost empty: only one letter is left, and it is addressed to Naomi's grandfather, written by the children of the club. She flies west from Bonaire to Klein Curaçao, a flat, uninhabited islet with a lonely lighthouse and the rusting wreck of a ship on its windward shore, then turns towards Curaçao. The sun is low when Willemstad comes into view, the coloured gables of the Handelskade along St. Anna Bay, a waterfront that is part of a UNESCO World Heritage Site. At Hato, more than ninety years after the *Snip* and almost to the day, Naomi lands and taxies to the apron, where her grandfather is waiting by the fence to receive the last letter.\n\n*Navigation:* depart Bonaire to the south-west across the channel to Klein Curaçao, about 20 NM of water, then fly north-west to the south-east tip of Curaçao and along the south coast past Willemstad to Hato on the north shore. Cruise 2,500 ft, at least 1,500 ft over the city. Hato is an international airport with a long runway: call early and expect a steady east wind.",
+        "uk": "**Штемпель 7 — Додому на Різдво.** Мішок майже порожній: лишився один лист, і він адресований дідові Наомі — його написали діти з клубу. Вона летить на захід від Бонайре до Клейн-Кюрасао — пласкої безлюдної цятки суходолу з самотнім маяком та іржавим кістяком корабля на навітряному березі, — а тоді повертає до Кюрасао. Сонце вже низько, коли з'являється Віллемстад: барвисті фронтони Гандельскаде вздовж бухти Святої Анни, набережна, що є частиною об'єкта Світової спадщини ЮНЕСКО. На Гато, понад дев'яносто років після «Снайпа» й майже день у день, Наомі сідає й рулить на перон, де біля огорожі на неї чекає дід, щоб отримати останній лист.\n\n*Навігація:* вилітайте з Бонайре на південний захід через протоку до Клейн-Кюрасао — близько 20 миль води, — тоді летіть на північний захід до південно-східного краю Кюрасао й уздовж південного берега повз Віллемстад до Гато на північному узбережжі. Крейсерська висота 2500 футів, над містом — не нижче 1500. Гато — міжнародний аеропорт із довгою смугою: виходьте на зв'язок заздалегідь і чекайте рівного східного вітру."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Snip_(aircraft)",
+    "https://fokker-history.com/en-gb/de-snip-naar-west-indie",
+    "https://blog.klm.com/from-snipe-to-alm-the-history-of-klms-west-indian-operation/"
+  ]
+}

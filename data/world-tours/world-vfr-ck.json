@@ -1,0 +1,116 @@
+{
+  "id": "world-vfr-ck",
+  "countries": ["CK"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Cook Islands: Seven Paddles for Seven Islands",
+    "uk": "Острови Кука: сім весел для семи островів"
+  },
+  "summary": {
+    "en": "An old canoe builder on Rarotonga has carved seven paddles, one for every island where he once landed by sea. His granddaughter, a turboprop pilot, delivers them by air — first around the high islands of the south, then far north across open ocean to the pearl atolls and Penrhyn, the island he came from.",
+    "uk": "Старий майстер каное з Раротонги вирізьбив сім весел — по одному для кожного острова, куди колись припливав морем. Його онука, пілотеса турбогвинтового літака, доставляє їх повітрям: спершу довкола високих островів півдня, а тоді далеко на північ через відкритий океан до перлинних атолів і Пенріна — острова, звідки він родом."
+  },
+  "story": {
+    "en": "Papa Tere has built canoes on Rarotonga for sixty years. As a young man he crewed on boats between the islands, steering by the stars, the swell and the flight of birds, and he never forgot the people who fed him on every beach. Now his hands are slow, but he has spent a whole year in his shed carving seven paddles from island timber, each with the name of an island and a pattern of its own.\n\nHis granddaughter Ina flies for a living — island hops in a twin turboprop, the kind of flying where the runway is coral and the alternate airport is three hundred miles away. When Papa Tere asks her to take the paddles to the islands, she arranges a week off, borrows the aircraft for a charter and asks him to come along. He refuses to fly at first, and then sits in the right-hand seat for the whole trip, telling her which star he once used for each island.\n\nThe Cook Islands are fifteen islands scattered over an area of ocean about the size of western Europe. The southern group is high and green: Rarotonga with its sharp peaks, the fossil reef cliffs of Mangaia, the caves of Atiu and Mitiaro, the lagoon of Aitutaki. The northern group is a handful of low atolls, a day's flight away, where black pearls grow in the lagoons and the nearest neighbours are hundreds of miles off.\n\nEach leg is one paddle. Fly them in order, from the mountains of Rarotonga to the great lagoon of Penrhyn, where the last paddle — the one with Papa Tere's own name on it — goes home.",
+    "uk": "Папа Тере шістдесят років будує каное на Раротонзі. Замолоду він ходив матросом на човнах між островами, правлячи за зорями, хвилею й летом птахів, і ніколи не забув людей, що годували його на кожному пляжі. Тепер руки в нього повільні, але цілий рік він провів у своїй повітці, вирізаючи з острівного дерева сім весел — на кожному назва острова й власний візерунок.\n\nЙого онука Іна заробляє на життя польотами: острівні перескоки на двомоторному турбогвинтовому літаку, де смуга з корала, а запасний аеродром — за триста миль. Коли Папа Тере просить її відвезти весла на острови, вона бере тиждень відпустки, винаймає літак під чартер і кличе діда з собою. Спершу він відмовляється летіти, а потім усю подорож сидить у правому кріслі й розповідає, на яку зорю колись правив до кожного острова.\n\nОстрови Кука — це п'ятнадцять клаптиків суходолу, розкиданих океаном завбільшки з Західну Європу. Південна група висока й зелена: Раротонга з гострими вершинами, скелі викопного рифу на Мангаїї, печери Атіу й Мітіаро, лагуна Аітутакі. Північна — жменька низьких атолів за день польоту звідти, де в лагунах ростуть чорні перли, а найближчі сусіди — за сотні миль.\n\nКожен етап — одне весло. Пролетіть їх по черзі, від гір Раротонги до великої лагуни Пенріна, куди повертається додому останнє весло — те, на якому вирізане ім'я самого Папи Тере."
+  },
+  "legs": [
+    {
+      "from": "NCRG",
+      "to": "NCMG",
+      "via": [
+        {
+          "name": { "en": "Te Manga", "uk": "Те Манга" },
+          "lat": -21.2389,
+          "lon": -159.7891,
+          "q": "Q498069"
+        }
+      ],
+      "briefing": {
+        "en": "**Paddle 1 — The oldest island.** Papa Tere has never seen Rarotonga from above. Ina climbs out over the lagoon and turns along the inland peaks so that he can see Te Manga, at 653 m the highest point of the island, its green ridges sharp as broken glass. He is quiet for a long time, and then says only: ‘It is smaller than I thought.’\n\nThe first paddle goes south-east to Mangaia, the oldest island of the group. Its centre is a low volcanic hill, and around it runs a ring of raised fossil coral — the makatea — that rises in grey cliffs above the shore. The paddle for Mangaia is carved with the pattern of those cliffs.\n\n*Navigation:* depart Rarotonga, climb on a wide turn around the southern side of the island so that Te Manga stays on your left at a safe distance, then set course east-south-east over open ocean. Cruise 8,500 ft. Mangaia's unpaved runway lies near the north coast, inside the makatea ring; watch for crosswind gusts off the cliffs.",
+        "uk": "**Весло 1 — Найстаріший острів.** Папа Тере ніколи не бачив Раротонгу згори. Іна набирає висоту над лагуною й повертає вздовж внутрішніх вершин, щоб він побачив Те Мангу — найвищу точку острова, 653 м, з зеленими гребенями, гострими, мов бите скло. Дід довго мовчить, а потім каже тільки: «Він менший, ніж я думав».\n\nПерше весло летить на південний схід, на Мангаїю, найстаріший острів групи. Її середина — низький вулканічний пагорб, а довкола нього кільцем іде піднятий викопний корал — макатеа, що встає над берегом сірими скелями. Весло для Мангаїї вкрите візерунком тих скель.\n\n*Навігація:* злітайте з Раротонги, набирайте висоту широким розворотом довкола південного боку острова так, щоб Те Манга лишалася ліворуч на безпечній відстані, далі курс на схід-південний схід над відкритим океаном. Крейсерська висота 8500 футів. Ґрунтова смуга Мангаїї — біля північного узбережжя, всередині кільця макатеа; зважайте на пориви бокового вітру від скель."
+      }
+    },
+    {
+      "from": "NCMG",
+      "to": "NCMK",
+      "via": [
+        {
+          "name": { "en": "Mangaia island", "uk": "Острів Мангаїа" },
+          "lat": -21.917,
+          "lon": -157.917
+        }
+      ],
+      "briefing": {
+        "en": "**Paddle 2 — The garden island.** Before leaving, Ina circles Mangaia once so that Papa Tere can see the whole ring of the makatea and the taro swamps inside it, bright green against the grey rock. Then she turns north-north-east for the longest southern leg, over an empty sea.\n\nMauke is small, flat and full of flowers, and its people are famous for the scented garlands they make. In the middle of the island stands a church shared by two villages, built so that each has its own side and its own door. Papa Tere laughs when he sees it: when he was a boy, he says, he could never decide which side he belonged to. The paddle for Mauke is the only one with flowers carved on it.\n\n*Navigation:* make one circuit over Mangaia at 2,000 ft or higher, then climb to 8,500 ft and fly north-north-east across open sea. Mauke appears low on the horizon only in the last minutes. The unpaved runway lies along the island's coast; it is level, but expect heavy showers in the wet season.",
+        "uk": "**Весло 2 — Острів-сад.** Перед відльотом Іна робить коло над Мангаїєю, щоб Папа Тере побачив усе кільце макатеа й болота з таро всередині, яскраво-зелені на тлі сірого каменю. Тоді вона повертає на північ-північний схід, на найдовший південний етап, над порожнім морем.\n\nМауке маленький, плаский і весь у квітах, а його люди славляться духмяними гірляндами. Посеред острова стоїть церква, спільна для двох сіл: збудована так, що кожне має власну половину й власні двері. Папа Тере сміється, побачивши її: малим, каже, він ніяк не міг вирішити, на чий бік йому ставати. Весло для Мауке — єдине з вирізаними квітами.\n\n*Навігація:* зробіть коло над Мангаїєю не нижче 2000 футів, потім наберіть 8500 футів і летіть на північ-північний схід над відкритим морем. Мауке з'являється низько над обрієм лише в останні хвилини. Ґрунтова смуга тягнеться вздовж узбережжя острова; вона рівна, але в сезон дощів чекайте сильних злив."
+      }
+    },
+    {
+      "from": "NCMK",
+      "to": "NCAT",
+      "via": [{ "airport": "NCMR", "action": "low-pass", "lat": -19.8411, "lon": -157.7104 }],
+      "briefing": {
+        "en": "**Paddle 3 — The land of birds.** Three islands lie close together here: Mauke, Mitiaro and Atiu. Papa Tere remembers paddling between them in a single day. Ina flies a low pass over Mitiaro, a flat island with two shallow lakes and freshwater pools hidden in limestone caves, and the people on the runway wave as the turboprop passes.\n\nAtiu has an old name that means ‘land of birds’. Its interior is a plateau of forest and gardens, and in the limestone caves of the makatea nest small swiftlets, the kopeka, which find their way in the dark by clicking. Papa Tere asks to see the caves; Ina takes him, and he stands in the darkness listening to the birds, the paddle for Atiu in his hands.\n\n*Navigation:* a short leg. Climb to 2,500 ft, fly north-west to Mitiaro and make a low pass along its runway, then continue west to Atiu. Atiu's unpaved runway lies on the north side of the island, near the coast; the raised plateau inland can cause turbulence in strong trade winds.",
+        "uk": "**Весло 3 — Земля птахів.** Тут поруч лежать три острови: Мауке, Мітіаро й Атіу. Папа Тере пам'ятає, як за один день обійшов їх на веслах. Іна проходить на малій висоті над Мітіаро — пласким островом з двома мілкими озерами й прісними купелями, схованими у вапнякових печерах, і люди на смузі махають услід турбогвинтовику.\n\nДавня назва Атіу означає «земля птахів». Нутро острова — плато з лісами й городами, а у вапнякових печерах макатеа гніздяться маленькі салангани, копека, які орієнтуються в темряві клацанням. Папа Тере просить показати печери; Іна веде його туди, і він стоїть у темряві, слухаючи птахів, з веслом для Атіу в руках.\n\n*Навігація:* короткий етап. Наберіть 2500 футів, летіть на північний захід до Мітіаро й пройдіть низько вздовж його смуги, далі на захід до Атіу. Ґрунтова смуга Атіу — на північному боці острова, біля узбережжя; підняте плато в глибині острова за сильного пасату може давати турбулентність."
+      }
+    },
+    {
+      "from": "NCAT",
+      "to": "NCAI",
+      "via": [{ "airport": "NCMN", "action": "low-pass", "lat": -19.2671, "lon": -158.9593 }],
+      "briefing": {
+        "en": "**Paddle 4 — The lagoon.** On the way north-west lies Manuae, two low islets on a reef around a lagoon. James Cook saw them in 1773 and called them the Hervey Islands. Nobody lives there now; it is a reserve for seabirds and turtles, and Ina keeps the low pass high enough not to disturb the birds.\n\nAitutaki is the jewel of the south: a small hilly island inside a vast turquoise lagoon edged with tiny motu islets. William Bligh came here with HMS Bounty in April 1789, only weeks before the famous mutiny. Papa Tere once sailed into this lagoon in a storm, and he remembers the colour of the water better than the waves. The fourth paddle is painted blue.\n\n*Navigation:* fly west-north-west at 6,500 ft, descend over Manuae for a pass at no lower than 1,000 ft along the reef, then continue to Aitutaki. Approach over the lagoon to the paved runway at the northern end of the island; the long runway was built during the Second World War.",
+        "uk": "**Весло 4 — Лагуна.** Дорогою на північний захід лежить Мануае — два низькі острівці на рифі довкола лагуни. Джеймс Кук побачив їх 1773 року й назвав островами Герві. Тепер тут ніхто не живе: це заповідник морських птахів і черепах, тож Іна проходить над ним досить високо, щоб не сполохати птахів.\n\nАітутакі — перлина півдня: невеликий горбистий острів посеред величезної бірюзової лагуни, облямованої крихітними острівцями-моту. Вільям Блай припливав сюди на «Баунті» у квітні 1789 року, лише за кілька тижнів до славетного заколоту. Папа Тере колись заходив у цю лагуну в шторм і пам'ятає колір води краще за хвилі. Четверте весло пофарбоване в блакитне.\n\n*Навігація:* летіть на захід-північний захід на 6500 футах, над Мануае знизьтеся для проходу вздовж рифу не нижче 1000 футів, далі до Аітутакі. Заходьте над лагуною на бетонну смугу в північній частині острова; довга смуга збудована ще за Другої світової війни."
+      }
+    },
+    {
+      "from": "NCAI",
+      "to": "NCPK",
+      "via": [
+        {
+          "name": { "en": "Suwarrow Atoll", "uk": "Атол Суворова" },
+          "lat": -13.25,
+          "lon": -163.1
+        }
+      ],
+      "briefing": {
+        "en": "**Paddle 5 — The long night sea.** Now the real ocean begins. North of Aitutaki there is nothing but water for hundreds of miles, and Papa Tere talks about the nights he spent on deck here, watching for the right star to rise. Halfway lies Suwarrow, a ring of reef and palm islets that is now a national park. A New Zealander, Tom Neale, lived alone on it for years in the 1950s and 1960s and wrote a book about it. From the air it looks like a necklace dropped on the sea.\n\nPukapuka, at the end of the leg, has its own language and its own customs, closer to Samoa than to Rarotonga. The fifth paddle carries a star carved on its blade.\n\n*Navigation:* a long oceanic leg — plan fuel with generous reserves and no alternate. Fly north-west at FL110 or the best altitude for winds, descend to pass Suwarrow at 2,000 ft, then continue north-west to Pukapuka. The unpaved runway lies on one of the atoll's islets; land with care on the coral surface.",
+        "uk": "**Весло 5 — Довге нічне море.** Тепер починається справжній океан. На північ від Аітутакі сотні миль — сама вода, і Папа Тере розповідає про ночі, проведені тут на палубі в чеканні, коли зійде потрібна зоря. На півдорозі лежить Суворов — кільце рифу й пальмових острівців, тепер національний парк. Новозеландець Том Ніл роками жив тут сам у 1950–1960-х і написав про це книжку. З повітря атол схожий на намисто, впущене в море.\n\nПукапука наприкінці етапу має власну мову й власні звичаї, ближчі до Самоа, ніж до Раротонги. На лопаті п'ятого весла вирізана зоря.\n\n*Навігація:* довгий океанський етап — плануйте пальне зі щедрим запасом і без запасного аеродрому. Летіть на північний захід на FL110 або на найвигіднішій за вітром висоті, знизьтеся, щоб пройти над Суворовим на 2000 футах, далі на північний захід до Пукапуки. Ґрунтова смуга лежить на одному з острівців атола; сідайте обережно на кораловому покритті."
+      }
+    },
+    {
+      "from": "NCPK",
+      "to": "NCMH",
+      "via": [
+        {
+          "name": { "en": "Nassau", "uk": "Острів Нассау" },
+          "lat": -11.55,
+          "lon": -165.42
+        }
+      ],
+      "briefing": {
+        "en": "**Paddle 6 — Black pearls.** Just south of Pukapuka lies Nassau, a single round islet without a lagoon, where Pukapukans keep gardens of taro and coconuts. Ina flies past it low enough to see the canoes drawn up on the sand, and Papa Tere points out how differently they are built from his own.\n\nThen it is a long run east to Manihiki, an atoll whose lagoon is dotted with pearl farms on stilts. The black pearls of Manihiki are among the most valuable products of the Cook Islands, and every family seems to have a diver. The sixth paddle is inlaid with a single slice of pearl shell that Papa Tere kept for forty years for exactly this purpose.\n\n*Navigation:* fly south-east to pass Nassau at 1,500 ft, then turn east and climb to FL090 for the long oceanic stretch to Manihiki. Plan fuel carefully. Manihiki's unpaved runway lies on the atoll's rim; expect a strong trade wind across it and a bright, glaring lagoon on approach.",
+        "uk": "**Весло 6 — Чорні перли.** Трохи на південь від Пукапуки лежить Нассау — самотній круглий острівець без лагуни, де пукапуканці тримають городи таро й кокосові гаї. Іна пролітає повз нього досить низько, щоб роздивитися каное, витягнуті на пісок, і Папа Тере показує, як інакше їх збудовано, ніж його власні.\n\nДалі — довгий перегін на схід, до Маніхікі, атола, чия лагуна всіяна перлинними фермами на палях. Чорні перли Маніхікі — одне з найцінніших багатств Островів Кука, і, здається, у кожній родині є свій пірнальник. У шосте весло вставлена єдина пластинка перламутру, яку Папа Тере сорок років беріг саме для цього.\n\n*Навігація:* летіть на південний схід, пройдіть над Нассау на 1500 футах, далі поверніть на схід і наберіть FL090 для довгого океанського відрізку до Маніхікі. Ретельно плануйте пальне. Ґрунтова смуга Маніхікі — на обідку атола; чекайте сильного бокового пасату й сліпучого відблиску лагуни на заході."
+      }
+    },
+    {
+      "from": "NCMH",
+      "to": "NCPY",
+      "via": [
+        {
+          "name": { "en": "Rakahanga", "uk": "Ракаханга" },
+          "lat": -10.033,
+          "lon": -161.083
+        }
+      ],
+      "briefing": {
+        "en": "**Paddle 7 — Home to Tongareva.** The last paddle has Papa Tere's own name on it. Ina first flies north to Rakahanga, Manihiki's small sister atoll, where families from both islands once moved between the two to tend their gardens. Then she turns east for Penrhyn, the island its people call Tongareva and the place where Papa Tere was born.\n\nPenrhyn has the largest lagoon in the Cook Islands, so wide that the far side sinks below the horizon. It took its English name from the ship Lady Penrhyn, which sighted it in 1788, and in the Second World War American forces built the long airstrip that Ina will land on. When the wheels touch the coral, Papa Tere takes off his hat. The seventh paddle stays in his hands until the evening, when he gives it to the school.\n\n*Navigation:* fly north to pass Rakahanga at 1,500 ft, then climb to FL090 and set course east over open ocean to Penrhyn. The atoll is low and appears late; look for the colour of the lagoon first. The long unpaved runway lies on the western side of the rim.",
+        "uk": "**Весло 7 — Додому, на Тонгареву.** На останньому веслі вирізане ім'я самого Папи Тере. Спершу Іна летить на північ до Ракаханги — малого атола-сестри Маніхікі, між якими родини обох островів колись переселялися, доглядаючи свої городи. Тоді повертає на схід, до Пенріна — острова, який його люди звуть Тонгарева і де народився Папа Тере.\n\nУ Пенріна найбільша лагуна на Островах Кука, така широка, що протилежний берег ховається за обрієм. Англійську назву острів дістав від корабля «Леді Пенрін», що побачив його 1788 року, а в Другу світову американці збудували тут довгу смугу, на яку сідатиме Іна. Коли колеса торкаються корала, Папа Тере знімає капелюха. Сьоме весло лишається в його руках до вечора, а тоді він дарує його школі.\n\n*Навігація:* летіть на північ, пройдіть над Ракахангою на 1500 футах, далі наберіть FL090 і беріть курс на схід над відкритим океаном до Пенріна. Атол низький і з'являється пізно — спершу шукайте колір лагуни. Довга ґрунтова смуга лежить на західному боці обідка."
+      }
+    }
+  ],
+  "sources": []
+}

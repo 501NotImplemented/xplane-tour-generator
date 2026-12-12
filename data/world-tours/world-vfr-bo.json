@@ -1,0 +1,215 @@
+{
+  "id": "world-vfr-bo",
+  "countries": ["BO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Bolivia: Fourteen Violins for the Missions",
+    "uk": "Болівія: Чотирнадцять скрипок для місій"
+  },
+  "summary": {
+    "en": "An old violin maker from the Pantanal has built fourteen instruments for the children's orchestras of Bolivia, and his granddaughter flies them to their new owners. Fourteen legs from the swamps of Puerto Suárez through the Jesuit missions of Chiquitos, up into the Andean valleys of Samaipata, Toro Toro, Sucre and Cochabamba, and down again to the rivers of Moxos and the edge of Madidi.",
+    "uk": "Старий скрипковий майстер із Пантаналу зробив чотирнадцять інструментів для дитячих оркестрів Болівії, а його онука розвозить їх новим власникам. Чотирнадцять етапів — від боліт Пуерто-Суареса через єзуїтські місії Чикітос, угору до андських долин Самайпати, Торо-Торо, Сукре й Кочабамби і знову вниз, до річок Мохос і порога Мадіді."
+  },
+  "story": {
+    "en": "Don Anselmo Vaca has made violins for sixty years in a workshop that smells of cedar and varnish, a few streets from the shore of Laguna Cáceres. He learned the trade in the mission towns of Chiquitos, where violins have been built since Jesuit missionaries founded the reductions in the late seventeenth and eighteenth centuries and taught the Chiquitano people to play and make instruments. The Jesuits were expelled in 1767, but the music stayed: the churches still stand, the scores were copied and recopied, and today children's orchestras play baroque music in towns that have no traffic lights.\n\nThis year Don Anselmo has finished fourteen violins, one for a young musician in each town on a list he wrote in pencil. He is too old for fourteen bus journeys, so his granddaughter Clara, a flying instructor in Santa Cruz, borrows the club's high-wing four-seater, straps the cases into the back seats and takes him along as navigator.\n\nThe route is his: first the missions where he learned his trade — San José, San Rafael, San Miguel, San Ignacio, Concepción, San Javier — then up into the valleys of the Andes, to the stone carvings of Samaipata, the dinosaur tracks of Toro Toro, the white city of Sucre and the Christ above Cochabamba, the city where Bolivian airline flying began in 1925. Finally down over the Cordillera to the endless wet plains of Moxos, where the Jesuits also founded missions, and on to the foothills at the edge of the Madidi forest.\n\nEach leg is one violin and one chapter. Watch the elevation: the airfields range from 100 m above the sea to almost 3,000 m, and the Bolivian afternoon brings cloud over the mountains. Deliver the instruments, hear each one played for the first time, and bring Don Anselmo home with an empty back seat.",
+    "uk": "Дон Ансельмо Вака вже шістдесят років робить скрипки в майстерні, що пахне кедром і лаком, за кілька вулиць від берега лагуни Касерес. Ремесла він навчився в місійних містечках Чикітос, де скрипки роблять відтоді, як наприкінці XVII–XVIII століття єзуїти заснували тут редукції й навчили народ чикітано грати та майструвати інструменти. 1767 року єзуїтів вигнали, але музика лишилася: церкви стоять досі, партитури переписували знову й знову, і сьогодні дитячі оркестри грають бароко в містечках, де немає жодного світлофора.\n\nЦього року дон Ансельмо закінчив чотирнадцять скрипок — по одній для юного музиканта в кожному містечку зі списку, складеного олівцем. Для чотирнадцяти автобусних поїздок він уже застарий, тож онука Клара, льотна інструкторка із Санта-Крусу, позичає в аероклубі чотиримісний високоплан, пристібає футляри на задніх сидіннях і бере діда штурманом.\n\nМаршрут — його власний: спершу місії, де він учився, — Сан-Хосе, Сан-Рафаель, Сан-Мігель, Сан-Ігнасіо, Консепсьйон, Сан-Хав'єр, — потім угору, в долини Анд: до кам'яних різьблень Самайпати, слідів динозаврів у Торо-Торо, білого міста Сукре і статуї Христа над Кочабамбою, містом, де 1925 року почалися болівійські авіалінії. І нарешті вниз, через Кордильєру, до безкраїх мокрих рівнин Мохос, де єзуїти теж засновували місії, а звідти — до передгір'їв на краю лісів Мадіді.\n\nКожен етап — одна скрипка й один розділ. Стежте за висотою: аеродроми лежать від 100 м над морем до майже 3000 м, а по обіді над горами в Болівії збираються хмари. Доставте інструменти, почуйте, як кожен із них звучить уперше, і привезіть дона Ансельмо додому з порожнім заднім сидінням."
+  },
+  "legs": [
+    {
+      "from": "SLPS",
+      "to": "XSL002H",
+      "via": [
+        {
+          "name": { "en": "Laguna Cáceres", "uk": "Лагуна Касерес" },
+          "lat": -18.9667,
+          "lon": -57.7667,
+          "q": "Q527122"
+        }
+      ],
+      "briefing": {
+        "en": "**Violin 1 — Leaving the lagoon.** Clara loads the last case at dawn while the herons are still standing in the shallows of Laguna Cáceres. Puerto Suárez is Bolivia's door to the Pantanal, the largest tropical wetland on Earth, and from the air the lagoon is a mirror laced with floating plants. Don Anselmo asks for one turn over the water, where he fished as a boy, before they head west.\n\nThe first violin goes to Santiago de Chiquitos, a mission village high on a sandstone plateau, where a girl named Rosa has been practising on a borrowed instrument for two years.\n\n*Navigation:* take off and make a gentle turn over Laguna Cáceres just east of the airport, then fly west along the railway and the road towards Roboré, with the green Otuquis wetlands to the south. The Serranía de Chiquitos rises ahead as a long line of flat-topped hills. Cruise 3,500 ft, climbing to 4,500 ft as you approach the plateau. Saahaqui is a short grass strip near Santiago de Chiquitos; plan a careful approach and expect a rough surface.",
+        "uk": "**Скрипка 1 — Прощання з лагуною.** Клара вантажить останній футляр на світанку, коли чаплі ще стоять на мілині лагуни Касерес. Пуерто-Суарес — двері Болівії до Пантаналу, найбільших тропічних боліт на Землі, і згори лагуна схожа на дзеркало, обплетене плавучими травами. Дон Ансельмо просить зробити одне коло над водою, де він хлопчиком ловив рибу, і лише тоді рушати на захід.\n\nПерша скрипка їде до Сантьяго-де-Чикітос — місійного села високо на пісковиковому плато, де дівчинка Роза вже два роки вчиться на позиченому інструменті.\n\n*Навігація:* після зльоту зробіть плавний розворот над лагуною Касерес одразу на схід від аеропорту, далі на захід уздовж залізниці й дороги на Роборе; на півдні — зелені болота Отукіс. Попереду встає Серранія-де-Чикітос — довгий ланцюг пагорбів із пласкими вершинами. Крейсерська висота 3500 футів, перед плато наберіть 4500. Саахакі — коротка ґрунтова смуга біля Сантьяго-де-Чикітос: заходьте обережно й чекайте нерівного покриття."
+      }
+    },
+    {
+      "from": "XSL002H",
+      "to": "SLJE",
+      "via": [{ "airport": "SLRB", "action": "low-pass", "lat": -18.3278, "lon": -59.7658 }],
+      "briefing": {
+        "en": "**Violin 2 — The stone church.** Rosa plays a scale, then a hymn her grandmother taught her, and Don Anselmo pretends not to wipe his eyes. Below the plateau lies Roboré, a railway town that grew when the line from Santa Cruz to the Brazilian border was built; Clara flies a low pass along its runway to wave to the old station.\n\nThe second violin is for San José de Chiquitos. Its mission church is unlike the others: where the Jesuits elsewhere built in wood and adobe, here they built in stone, and the long white façade with its bell tower still closes one side of the great town square.\n\n*Navigation:* descend from the plateau to the west, fly a low pass over Roboré's runway, then follow the railway west-north-west along the foot of the Serranía de Chiquitos. Cruise 3,500 ft. San José de Chiquitos is a grass strip just south of the town; the stone church faces the plaza in the centre and is easy to spot from downwind.",
+        "uk": "**Скрипка 2 — Кам'яна церква.** Роза грає гаму, потім гімн, якого її навчила бабуся, а дон Ансельмо вдає, що не витирає очей. Під плато лежить Роборе — залізничне містечко, що виросло разом із колією від Санта-Круса до бразильського кордону; Клара проходить низько над його смугою, щоб помахати старій станції.\n\nДруга скрипка — для Сан-Хосе-де-Чикітос. Тутешня місійна церква не схожа на інші: деінде єзуїти будували з дерева й саману, а тут — із каменю, і довгий білий фасад із дзвіницею досі замикає один бік великої міської площі.\n\n*Навігація:* спустіться з плато на захід, пройдіть низько над смугою Роборе, далі тримайтеся залізниці на захід-північний захід уздовж підніжжя Серранії-де-Чикітос. Крейсерська висота 3500 футів. Сан-Хосе-де-Чикітос — ґрунтова смуга одразу на південь від містечка; кам'яна церква стоїть на центральній площі й добре видна з траверзу."
+      }
+    },
+    {
+      "from": "SLJE",
+      "to": "SLSI",
+      "via": [
+        {
+          "name": { "en": "San Rafael de Velasco mission", "uk": "Місія Сан-Рафаель-де-Веласко" },
+          "lat": -16.785,
+          "lon": -60.674
+        },
+        { "airport": "XSL000O", "action": "low-pass", "lat": -16.707, "lon": -60.9718 }
+      ],
+      "briefing": {
+        "en": "**Violin 3 — The Swiss musician's churches.** In San José a boy called Julián tunes his new violin by ear and gets it right. Now the route turns north into the heart of Chiquitos. Don Anselmo tells the story of Martin Schmid, a Swiss Jesuit who arrived here in the 1730s as a musician and became an architect: he designed the churches of San Rafael, San Javier and Concepción, built instruments and taught music. In 1990 the mission towns of Chiquitos were inscribed on UNESCO's World Heritage List.\n\nThey circle San Rafael's church, pass San Miguel with its painted façade, and land at San Ignacio de Velasco, the largest of the mission towns.\n\n*Navigation:* fly north over low forest and cattle ranches to San Rafael, a small town around a plaza with the long church roof on one side. Turn west-north-west to San Miguel and fly a low pass over its strip south of the town, then north to San Ignacio. Cruise 3,000 ft, 1,500 ft above the towns. San Ignacio's runway lies on the edge of the town near a large lagoon; expect a grass or gravel surface.",
+        "uk": "**Скрипка 3 — Церкви швейцарського музиканта.** У Сан-Хосе хлопчик Хуліан настроює нову скрипку на слух — і не помиляється. Тепер маршрут повертає на північ, у серце Чикітос. Дон Ансельмо розповідає про Мартіна Шмідта, швейцарського єзуїта, що прибув сюди в 1730-х як музикант і став архітектором: він спроєктував церкви Сан-Рафаеля, Сан-Хав'єра й Консепсьйона, майстрував інструменти й навчав музики. 1990 року місійні містечка Чикітос внесли до Списку світової спадщини ЮНЕСКО.\n\nВони кружляють над церквою Сан-Рафаеля, минають Сан-Мігель із розписаним фасадом і сідають у Сан-Ігнасіо-де-Веласко, найбільшому з місійних містечок.\n\n*Навігація:* на північ над низьким лісом і пасовиськами до Сан-Рафаеля — невеликого містечка навколо площі з довгим дахом церкви з одного боку. Потім на захід-північний захід до Сан-Мігеля, низький прохід над його смугою на південь від містечка, і далі на північ до Сан-Ігнасіо. Крейсерська висота 3000 футів, над містечками — 1500 футів над землею. Смуга Сан-Ігнасіо — на краю міста біля великої лагуни; покриття ґрунтове або гравійне."
+      }
+    },
+    {
+      "from": "SLSI",
+      "to": "SLJV",
+      "via": [{ "airport": "SLCP", "action": "low-pass", "lat": -16.1383, "lon": -62.0286 }],
+      "briefing": {
+        "en": "**Violin 4 — The archive of songs.** San Ignacio's violin goes to the oldest pupil on the list, a young man who already teaches the beginners. Then west across a long stretch of forest to Concepción, the town where Don Anselmo learned to plane his first spruce top. Concepción keeps an archive of music from the mission era: thousands of handwritten pages of masses, motets and dances, copied by generations of Chiquitano musicians long after the Jesuits had gone. A festival of Renaissance and Baroque music now fills the mission churches with players from many countries.\n\nClara flies a low pass over Concepción's strip and lands at San Javier, the first of the Chiquitos missions.\n\n*Navigation:* fly west over forest and scattered ranches, with low granite hills here and there. Concepción lies on a gentle rise with its church on the main square; low pass over the airstrip on the town's edge, then continue west-south-west to San Javier, about 25 NM further. Cruise 3,000 ft. San Javier is a grass strip; watch for cattle and birds on short final.",
+        "uk": "**Скрипка 4 — Архів пісень.** Скрипка із Сан-Ігнасіо дістається найстаршому учневі зі списку — юнакові, що вже сам навчає початківців. Далі на захід, над довгою смугою лісу, до Консепсьйона — містечка, де дон Ансельмо вперше стругав ялинову деку. Консепсьйон береже архів музики місійних часів: тисячі рукописних сторінок мес, мотетів і танців, які покоління музикантів-чикітано переписували ще довго після того, як єзуїти пішли. Нині фестиваль ренесансної й барокової музики наповнює місійні церкви виконавцями з багатьох країн.\n\nКлара проходить низько над смугою Консепсьйона й сідає в Сан-Хав'єрі — першій із місій Чикітос.\n\n*Навігація:* на захід над лісом і поодинокими ранчо, подекуди трапляються низькі гранітні пагорби. Консепсьйон стоїть на пологому підвищенні, церква — на головній площі; низький прохід над смугою на околиці, потім на захід-південний захід до Сан-Хав'єра, ще близько 25 миль. Крейсерська висота 3000 футів. Сан-Хав'єр — ґрунтова смуга; на короткій прямій стежте за худобою й птахами."
+      }
+    },
+    {
+      "from": "SLJV",
+      "to": "XSL002J",
+      "via": [{ "airport": "XSL002A", "action": "low-pass", "lat": -16.793, "lon": -63.1699 }],
+      "briefing": {
+        "en": "**Violin 5 — Home to the club.** San Javier's church, the oldest of Martin Schmid's buildings, glows ochre in the morning sun as a girl called Mariela carries her violin case across the plaza like a trophy. The missions are done; Clara flies south-west towards her own airfield in Santa Cruz to refuel, rest and pick up charts for the mountains.\n\nThe fifth violin is for the club mechanic's son, who has been promised one for a year and who has learned to play while sitting on a toolbox in the hangar.\n\n*Navigation:* fly south-west over the farmland and forest of the Chiquitano lowlands, with the wide sandy bed of the Río Grande to the west. Fly a low pass over the YP strip, then continue south over the farms of the Santa Cruz plain. Cruise 3,000 ft and keep clear of the Viru Viru and El Trompillo control zones; contact Santa Cruz approach as required. Aeroparque Piraí is a short paved strip south of the city; fly a precise pattern.",
+        "uk": "**Скрипка 5 — Додому, в клуб.** Церква Сан-Хав'єра, найстаріша з будівель Мартіна Шмідта, золотиться в ранковому сонці, а дівчинка Маріела несе футляр через площу, наче кубок. Місії позаду; Клара летить на південний захід, до свого аеродрому в Санта-Крусі, — дозаправитися, відпочити й узяти карти для гір.\n\nП'ята скрипка — для сина клубного механіка: йому обіцяли інструмент цілий рік, і грати він навчився, сидячи на ящику з інструментами в ангарі.\n\n*Навігація:* на південний захід над полями й лісами низин Чикітанії; на заході тягнеться широке піщане русло Ріо-Гранде. Низький прохід над смугою YP, далі на південь над фермами рівнини Санта-Крусу. Крейсерська висота 3000 футів; обходьте контрольовані зони Віру-Віру та Ель-Тромпільйо, за потреби виходьте на зв'язок із підходом Санта-Крусу. Аеропарк Піраї — коротка бетонна смуга на південь від міста; коло виконуйте точно."
+      }
+    },
+    {
+      "from": "XSL002J",
+      "to": "XSL000T",
+      "via": [
+        {
+          "name": { "en": "El Fuerte de Samaipata", "uk": "Ель-Фуерте-де-Самайпата" },
+          "lat": -18.1786,
+          "lon": -63.8189
+        }
+      ],
+      "briefing": {
+        "en": "**Violin 6 — The carved mountain.** Now the plains end. West of Santa Cruz the first ridges of the Andes rise out of the forest of Amboró, and the road climbs along the Piraí valley. Above the village of Samaipata lies El Fuerte, a whole sandstone hilltop carved with channels, seats, animals and niches by the peoples who lived here before the Inca, and later used by the Inca themselves. UNESCO inscribed it on the World Heritage List in 1998.\n\nClara circles the carved rock while Don Anselmo leans against the window. The sixth violin goes to Samaipata's music school.\n\n*Navigation:* climb west out of Santa Cruz along the Piraí river valley and the road to Samaipata, with the forested ridges of Amboró National Park on your right. Cruise 7,500 ft; the terrain rises to over 6,000 ft. Circle El Fuerte on its ridge east of the village, staying well above the ruins, then land at Samaipata, a short grass strip at about 5,400 ft elevation. Density altitude is high on warm afternoons: lean the mixture and expect a long landing roll.",
+        "uk": "**Скрипка 6 — Вирізьблена гора.** Тепер рівнини закінчуються. На захід від Санта-Круса з лісів Амборо встають перші хребти Анд, і дорога дереться вгору долиною Піраї. Над селищем Самайпата лежить Ель-Фуерте — ціла пісковикова вершина, на якій народи, що жили тут до інків, вирізьбили канали, сидіння, звірів і ніші; згодом її використовували й самі інки. 1998 року ЮНЕСКО внесла її до Списку світової спадщини.\n\nКлара кружляє над різьбленою скелею, а дон Ансельмо притуляється до вікна. Шоста скрипка — для музичної школи Самайпати.\n\n*Навігація:* набирайте висоту на захід від Санта-Круса долиною річки Піраї вздовж дороги на Самайпату; праворуч — лісисті хребти національного парку Амборо. Крейсерська висота 7500 футів, рельєф піднімається понад 6000. Зробіть коло над Ель-Фуерте на хребті на схід від селища, тримаючись високо над руїнами, і сідайте в Самайпаті — короткій ґрунтовій смузі на висоті близько 5400 футів. Спекотного пообіддя висота за густиною велика: збіднюйте суміш і чекайте довгого пробігу."
+      }
+    },
+    {
+      "from": "XSL000T",
+      "to": "XSL001I",
+      "via": [
+        { "airport": "SLVG", "action": "low-pass", "lat": -18.4825, "lon": -64.0994 },
+        { "airport": "XSL0007", "action": "low-pass", "lat": -18.2148, "lon": -65.1868 }
+      ],
+      "briefing": {
+        "en": "**Violin 7 — Footprints in the rock.** The road west from Samaipata winds through dry valleys of cactus and red earth. Clara follows it to Vallegrande, a colonial town in a high basin, then over the ridges to Aiquile, the town of charangos, where the little ten-stringed Andean guitar is made in workshops along the main street. Don Anselmo insists on a low pass: in his view anyone who makes instruments deserves a salute.\n\nThe seventh violin goes to Toro Toro, a village in a canyon country where the rock layers are printed with the footprints of dinosaurs, hundreds of them, preserved in what was once soft mud.\n\n*Navigation:* fly south-west to Vallegrande and make a low pass over its strip, then west over high ridges to Aiquile in its valley and a second low pass there. Continue north-west to Toro Toro. Cruise 12,500 ft; ridges reach above 10,000 ft and afternoon cumulus builds early. Toro Toro is a short unpaved strip at about 8,900 ft elevation beside the village and the canyons: use the full length, a long approach and expect very poor climb performance.",
+        "uk": "**Скрипка 7 — Сліди в камені.** Дорога на захід від Самайпати в'ється сухими долинами з кактусами й червоною землею. Клара йде вздовж неї до Вальєгранде — колоніального містечка у високогірній улоговині, а потім через хребти до Айкіле, міста чаранго, де маленьку десятиструнну андську гітару роблять у майстернях уздовж головної вулиці. Дон Ансельмо наполягає на низькому проході: на його думку, кожен, хто робить інструменти, заслуговує на привітання.\n\nСьома скрипка їде до Торо-Торо — села в краю каньйонів, де шари скель вкриті слідами динозаврів, сотнями слідів, що збереглися в колишньому м'якому мулі.\n\n*Навігація:* на південний захід до Вальєгранде, низький прохід над його смугою, далі на захід через високі хребти до Айкіле в долині і ще один низький прохід там. Потім на північний захід до Торо-Торо. Крейсерська висота 12 500 футів: хребти перевищують 10 000, а купчасті хмари по обіді наростають рано. Торо-Торо — коротка ґрунтова смуга на висоті близько 8900 футів поруч із селом і каньйонами: використовуйте всю довжину, заходьте здалеку й не розраховуйте на добру скоропідйомність."
+      }
+    },
+    {
+      "from": "XSL001I",
+      "to": "SLSU",
+      "via": [
+        {
+          "name": { "en": "Sucre Cathedral", "uk": "Кафедральний собор Сукре" },
+          "lat": -19.0486,
+          "lon": -65.2603,
+          "q": "Q7633160"
+        }
+      ],
+      "briefing": {
+        "en": "**Violin 8 — The white city.** A girl in Toro Toro plays her first notes outside the little school with a canyon behind her and a dinosaur statue at the door. Now south to Sucre, Bolivia's constitutional capital. In 1825 the declaration of independence was signed here in the Casa de la Libertad, and the city's whitewashed colonial centre has been a World Heritage Site since 1991.\n\nThe eighth violin is for a cathedral choirboy who wants to play rather than sing. Clara circles the cathedral and the white roofs before landing at the old airport, named after Juana Azurduy de Padilla, a heroine of the wars of independence.\n\n*Navigation:* fly south over dry highland valleys and the deep gorge of the Río Grande, then over the hills north of Sucre. Cruise 12,500 ft. Sucre's white centre and the cathedral on the main square are easy to see; circle well above the city at 1,500 ft AGL or more, then land at Juana Azurduy de Padilla airport, close to the city at about 9,500 ft elevation. Terrain surrounds the field: fly the published pattern carefully.",
+        "uk": "**Скрипка 8 — Біле місто.** Дівчинка з Торо-Торо грає перші ноти перед маленькою школою — позаду каньйон, біля дверей статуя динозавра. Тепер на південь, до Сукре, конституційної столиці Болівії. 1825 року тут, у Будинку Свободи, підписали декларацію незалежності, а вибілений колоніальний центр міста з 1991 року належить до світової спадщини.\n\nВосьма скрипка — для хлопчика з соборного хору, який хоче грати, а не співати. Клара кружляє над собором і білими дахами, а тоді сідає на старому аеропорту, названому на честь Хуани Асурдуй де Падільї — героїні війн за незалежність.\n\n*Навігація:* на південь над сухими високогірними долинами й глибокою ущелиною Ріо-Гранде, далі над пагорбами на північ від Сукре. Крейсерська висота 12 500 футів. Білий центр Сукре й собор на головній площі добре видно; кружляйте високо над містом, щонайменше 1500 футів над землею, і сідайте в аеропорту Хуани Асурдуй де Падільї неподалік міста, на висоті близько 9500 футів. Довкола смуги — гори: коло виконуйте ретельно."
+      }
+    },
+    {
+      "from": "SLSU",
+      "to": "SLCB",
+      "via": [
+        {
+          "name": { "en": "Cristo de la Concordia", "uk": "Крісто-де-ла-Конкордія" },
+          "lat": -17.3843,
+          "lon": -66.135,
+          "q": "Q259633"
+        }
+      ],
+      "briefing": {
+        "en": "**Violin 9 — Where the airline was born.** North-west now, across a wide country of eroded hills, to Cochabamba, the city of eternal spring. On 15 September 1925 Lloyd Aéreo Boliviano was founded here, one of the oldest airlines in South America, and the city's airport carries the name of Jorge Wilstermann, the first Bolivian commercial pilot. Clara grew up on stories of the old Junkers that flew from this valley, and Don Anselmo remembers the first time he saw one.\n\nOn the hill of San Pedro above the city stands the Cristo de la Concordia, a statue of Christ completed in 1994 and slightly taller than the one in Rio de Janeiro. The ninth violin is for a girl who lives at its foot.\n\n*Navigation:* fly north-west over the high hills and valleys between Sucre and Cochabamba, keeping well clear of the higher summits. Cruise 13,500 ft. Descend into the Cochabamba valley from the south-east and pass east of the Cristo on its hill above the city, then contact Cochabamba approach for Jorge Wilstermann International at about 8,400 ft elevation; the Tunari range rises steeply to the north.",
+        "uk": "**Скрипка 9 — Де народилася авіалінія.** Тепер на північний захід, через широкий край розмитих пагорбів, до Кочабамби — міста вічної весни. 15 вересня 1925 року тут заснували Lloyd Aéreo Boliviano, одну з найстаріших авіакомпаній Південної Америки, а міський аеропорт носить ім'я Хорхе Вільстермана — першого болівійського комерційного пілота. Клара виросла на історіях про старі «Юнкерси», що злітали з цієї долини, а дон Ансельмо пам'ятає, як уперше побачив один із них.\n\nНа пагорбі Сан-Педро над містом стоїть Крісто-де-ла-Конкордія — статуя Христа, завершена 1994 року й трохи вища за ту, що в Ріо-де-Жанейро. Дев'ята скрипка — для дівчинки, яка живе біля її підніжжя.\n\n*Навігація:* на північний захід над високими пагорбами й долинами між Сукре й Кочабамбою, тримаючись подалі від вищих вершин. Крейсерська висота 13 500 футів. Знижуйтеся в долину Кочабамби з південного сходу, пройдіть на схід від статуї Христа на пагорбі над містом і виходьте на підхід Кочабамби до міжнародного аеропорту імені Хорхе Вільстермана на висоті близько 8400 футів; на півночі круто здіймається хребет Тунарі."
+      }
+    },
+    {
+      "from": "SLCB",
+      "to": "SLCH",
+      "via": [
+        {
+          "name": { "en": "Carrasco National Park", "uk": "Національний парк Карраско" },
+          "lat": -17.3833,
+          "lon": -65.05,
+          "q": "Q1651467"
+        }
+      ],
+      "briefing": {
+        "en": "**Violin 10 — Down the cloud forest.** This is the leg Clara has worried about since Santa Cruz. East of Cochabamba the Cordillera stands between the valley and the Amazon lowlands, and on its far side the mountains fall away through the cloud forests of Carrasco National Park, one of the wettest places in Bolivia, where caves shelter colonies of oilbirds. In a single descent the land drops from bare high puna to steaming jungle.\n\nThey go early, before the clouds rise, and land at Chimoré in the Chapare, where the tenth violin goes to a boy whose family grows bananas and pineapples.\n\n*Navigation:* leave Cochabamba to the east along the valley, climb to 14,500 ft and cross the Cordillera following the road to the Chapare, passing beside the high ground of Carrasco National Park; do not attempt this leg if the passes are in cloud. Once over the ridge, descend steadily over the forest into the lowlands, which lie below 1,000 ft. Chimoré has a very long paved runway in flat country; humidity and rain showers are common.",
+        "uk": "**Скрипка 10 — Униз крізь хмарний ліс.** Цього етапу Клара боялася ще від Санта-Круса. На схід від Кочабамби між долиною й амазонськими низинами стоїть Кордильєра, а з того боку гори обриваються вниз хмарними лісами національного парку Карраско — одного з найвологіших місць Болівії, де в печерах живуть колонії гуахаро. За один спуск земля переходить від голої високогірної пуни до парких джунглів.\n\nВони вилітають рано, поки хмари не піднялися, і сідають у Чиморе в Чапаре, де десята скрипка дістається хлопчикові з родини, що вирощує банани й ананаси.\n\n*Навігація:* вилітайте з Кочабамби на схід уздовж долини, наберіть 14 500 футів і перетніть Кордильєру вздовж дороги на Чапаре, минаючи високогір'я національного парку Карраско збоку; якщо перевали в хмарах — не летіть. Переваливши хребет, плавно знижуйтеся над лісом до низин, що лежать нижче 1000 футів. У Чиморе дуже довга бетонна смуга на рівнині; волога й зливи тут звична справа."
+      }
+    },
+    {
+      "from": "SLCH",
+      "to": "SLSM",
+      "via": [{ "airport": "XSL0017", "action": "low-pass", "lat": -15.5496, "lon": -65.5485 }],
+      "briefing": {
+        "en": "**Violin 11 — Into the land of water.** North of the Chapare the forest thins into the plains of Moxos, the great savannas of the Beni that flood for months every year. Here too the Jesuits founded missions in the late seventeenth century, and here too music outlived them. From the air the plains are covered with traces of much older peoples: raised fields, canals and earth mounds built long before the Spanish came.\n\nThe eleventh violin is for San Ignacio de Moxos, whose great festival, the Ichapekene Piesta, was recognised by UNESCO in 2012 as intangible cultural heritage. A teenage girl who plays in the town's baroque ensemble is waiting on the strip.\n\n*Navigation:* fly north over the edge of the forest and then open savanna crossed by winding rivers and oxbow lakes. Make a low pass over the San Lorenzo strip, then continue north to San Ignacio de Moxos. Cruise 2,500 ft. There are few roads to follow: navigate by the rivers and keep a careful track. San Ignacio's runway is long but unpaved; after rain it can be soft.",
+        "uk": "**Скрипка 11 — У країну води.** На північ від Чапаре ліс рідшає й переходить у рівнини Мохос — великі савани Бені, які щороку на кілька місяців затоплює вода. Тут єзуїти теж заснували місії наприкінці XVII століття, і тут музика теж їх пережила. Згори на рівнинах видно сліди значно давніших народів: підняті поля, канали й земляні насипи, збудовані задовго до приходу іспанців.\n\nОдинадцята скрипка — для Сан-Ігнасіо-де-Мохос, чиє велике свято Ічапекене П'єста 2012 року ЮНЕСКО визнала нематеріальною культурною спадщиною. На смузі чекає дівчина-підліток, яка грає в міському бароковому ансамблі.\n\n*Навігація:* на північ над краєм лісу, а далі — відкрита савана, порізана звивистими річками й старицями. Низький прохід над смугою Сан-Лоренсо, далі на північ до Сан-Ігнасіо-де-Мохос. Крейсерська висота 2500 футів. Доріг, уздовж яких можна летіти, майже немає: орієнтуйтеся за річками й ретельно тримайте курс. Смуга Сан-Ігнасіо довга, але ґрунтова; після дощу може розкиснути."
+      }
+    },
+    {
+      "from": "SLSM",
+      "to": "SLSA",
+      "via": [{ "airport": "XSL001H", "action": "low-pass", "lat": -14.081, "lon": -65.6582 }],
+      "briefing": {
+        "en": "**Violin 12 — Cattle and herons.** The festival band plays Clara out of San Ignacio with drums and flutes. North, the savanna becomes ranch country: estancias scattered across the grass, herds of white cattle, and on every pond flocks of storks and herons that lift off as the aircraft passes. Small airstrips like Camiare are the roads of the Beni, and for many families the aircraft is the only way out in the wet season.\n\nThe twelfth violin goes to Santa Ana del Yacuma on the Yacuma river, a ranching town where the school orchestra rehearses in the parish hall.\n\n*Navigation:* fly north over open savanna, wetlands and gallery forest along the rivers. Make a low pass over the Camiare ranch strip, then turn north-east to Santa Ana del Yacuma on its river. Cruise 2,500 ft and watch for large birds below 1,500 ft. Santa Ana has a paved runway next to the town; the terrain is flat in every direction.",
+        "uk": "**Скрипка 12 — Худоба й чаплі.** Святковий гурт проводжає Клару із Сан-Ігнасіо барабанами й флейтами. Далі на північ савана стає скотарським краєм: естансії, розкидані в траві, стада білої худоби, а на кожному ставку зграї лелек і чапель, що злітають, коли пролітає літак. Маленькі смуги на кшталт Камьяре — це дороги Бені, і для багатьох родин у сезон дощів літак — єдиний шлях до світу.\n\nДванадцята скрипка їде до Санта-Ани-дель-Якума на річці Якума — скотарського містечка, де шкільний оркестр репетирує в парафіяльній залі.\n\n*Навігація:* на північ над відкритою саваною, болотами й галерейними лісами вздовж річок. Низький прохід над ранчовою смугою Камьяре, потім на північний схід до Санта-Ани-дель-Якума на березі річки. Крейсерська висота 2500 футів; нижче 1500 стережіться великих птахів. У Санта-Ані бетонна смуга поруч із містечком; місцевість рівна на всі боки."
+      }
+    },
+    {
+      "from": "SLSA",
+      "to": "SLRY",
+      "via": [
+        {
+          "name": { "en": "Lake Rogagua", "uk": "Озеро Рогагуа" },
+          "lat": -13.9647,
+          "lon": -66.9836,
+          "q": "Q1475508"
+        }
+      ],
+      "briefing": {
+        "en": "**Violin 13 — The lake of the river dolphins.** West now, along the Yacuma, a river famous for its pink river dolphins, caimans and capybaras; in the morning the boats of wildlife guides leave long wakes in the brown water. Beyond the river the savanna is dotted with lakes, and the biggest of them, Rogagua, shines like a sheet of tin among the marshes.\n\nThe thirteenth violin goes to Reyes, an old town on the plain just before the first ridges of the Andes rise again in the west. Don Anselmo has a cousin here who has not seen him for twenty years, and the delivery takes the whole afternoon.\n\n*Navigation:* follow the Yacuma river west from Santa Ana over savanna and wetlands, then continue west to Lake Rogagua and cross its northern part. From the lake turn south-west to Reyes. Cruise 2,500 ft. The first Andean foothills appear ahead on the horizon. Reyes has a paved runway on the edge of the town; Rurrenabaque is only a few miles further west.",
+        "uk": "**Скрипка 13 — Озеро річкових дельфінів.** Тепер на захід, уздовж Якуми — річки, відомої рожевими річковими дельфінами, кайманами й капібарами; вранці човни провідників лишають довгі сліди на коричневій воді. За річкою савана всіяна озерами, і найбільше з них, Рогагуа, блищить серед боліт, наче бляшаний аркуш.\n\nТринадцята скрипка — для Рейєса, старого містечка на рівнині, якраз перед тим, як на заході знову встають перші хребти Анд. Тут живе двоюрідний брат дона Ансельмо, якого той не бачив двадцять років, тож доставка затягується на ціле пообіддя.\n\n*Навігація:* від Санта-Ани йдіть на захід уздовж річки Якума над саваною й болотами, далі на захід до озера Рогагуа й перетніть його північну частину. Від озера поверніть на південний захід до Рейєса. Крейсерська висота 2500 футів. Попереду на обрії з'являються перші андські передгір'я. У Рейєсі бетонна смуга на околиці містечка; Рурренабаке — лише за кілька миль на захід."
+      }
+    },
+    {
+      "from": "SLRY",
+      "to": "SLAP",
+      "via": [
+        { "airport": "SLRQ", "action": "low-pass", "lat": -14.4261, "lon": -67.4986 },
+        {
+          "name": { "en": "Madidi National Park", "uk": "Національний парк Мадіді" },
+          "lat": -14.3333,
+          "lon": -68.3333,
+          "q": "Q647206"
+        }
+      ],
+      "briefing": {
+        "en": "**Violin 14 — The last case.** Only one case is left on the back seat. Clara flies a low pass over Rurrenabaque, where the Beni river breaks out of the mountains through a narrow gorge and the river boats leave for the forests of Madidi. Madidi National Park climbs from the Amazon lowlands to the glaciers of the Andes and is counted among the places with the richest variety of life on the planet; from the air it is an unbroken green sea of ridges and clouds.\n\nThe fourteenth violin goes to Apolo, a small town high in the foothills, to a girl who wrote Don Anselmo a letter in her best handwriting. Clara lets her grandfather hand it over himself. On the way home, he says, they will fly with the windows open.\n\n*Navigation:* fly a low pass over Rurrenabaque's runway beside the Beni river, then head west along the edge of Madidi's forested ridges and turn south-west to Apolo. Cruise 8,500 ft, keeping well above the ridges, which rise to over 6,000 ft, and away from building cloud. Apolo's paved runway lies on a high, hilly plateau at about 4,600 ft elevation, surrounded by ridges: plan the approach early.",
+        "uk": "**Скрипка 14 — Останній футляр.** На задньому сидінні лишився один футляр. Клара проходить низько над Рурренабаке, де річка Бені виривається з гір вузькою ущелиною і звідки човни вирушають у ліси Мадіді. Національний парк Мадіді підіймається від амазонських низин до андських льодовиків і вважається одним із місць із найбагатшим розмаїттям життя на планеті; згори це суцільне зелене море хребтів і хмар.\n\nЧотирнадцята скрипка їде до Аполо — маленького містечка високо в передгір'ях, до дівчинки, яка написала донові Ансельмо листа найкращим своїм почерком. Клара дозволяє дідові вручити скрипку самому. Додому, каже він, вони летітимуть із прочиненими вікнами.\n\n*Навігація:* низький прохід над смугою Рурренабаке біля річки Бені, потім на захід уздовж краю лісистих хребтів Мадіді й поворот на південний захід до Аполо. Крейсерська висота 8500 футів — значно вище за хребти, що сягають понад 6000, і подалі від купчастих хмар, які наростають. Бетонна смуга Аполо лежить на високому горбистому плато на висоті близько 4600 футів серед хребтів: готуйтеся до заходу завчасно."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/529",
+    "https://whc.unesco.org/en/list/883",
+    "https://whc.unesco.org/en/list/566",
+    "https://en.wikipedia.org/wiki/Martin_Schmid",
+    "https://en.wikipedia.org/wiki/Lloyd_A%C3%A9reo_Boliviano",
+    "https://en.wikipedia.org/wiki/Cristo_de_la_Concordia",
+    "https://ich.unesco.org/en/RL/ichapekene-piesta-the-biggest-festival-of-san-ignacio-de-moxos-00627"
+  ]
+}

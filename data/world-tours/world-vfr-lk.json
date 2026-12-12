@@ -1,0 +1,184 @@
+{
+  "id": "world-vfr-lk",
+  "countries": ["LK"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Sri Lanka: The Island from Above",
+    "uk": "Шрі-Ланка: Острів згори"
+  },
+  "summary": {
+    "en": "A small film crew hires a pilot and a high-wing aircraft to shoot the aerial scenes of a documentary about Sri Lanka. Ten legs from Colombo over the hill capital of Kandy, the ancient cities of the north, the lagoons of the east, the elephant and leopard country of the south and the sacred mountain, ending at the old flying-boat base of Koggala.",
+    "uk": "Невелика знімальна група наймає пілота й високоплан, щоб зняти повітряні сцени документального фільму про Шрі-Ланку. Десять етапів із Коломбо — над гірською столицею Канді, стародавніми містами півночі, лагунами сходу, краєм слонів і леопардів на півдні та священною горою — до старої бази летючих човнів у Коггалі."
+  },
+  "story": {
+    "en": "The documentary is called *The Island from Above*, and so far it exists only as a title, a budget the size of a fishing boat and a director who refuses to compromise. Nilmini Perera has spent two years filming Sri Lanka from the ground — temple drummers, tea pluckers, fishermen on stilts — and now she needs the sky. The money does not stretch to a helicopter, so she hires the next best thing: Dinesh, a flying instructor from Ratmalana with a high-wing four-seater, its right door removed so that her cameraman, a lanky Dutchman called Joost, can lean out on a harness.\n\nThe shot list is pinned to the instrument panel. Kandy and its lake at dawn. The rock of Sigiriya rising out of the forest. The great white domes of Anuradhapura. The causeway to Mannar and the palmyra palms of Jaffna. The harbour of Trincomalee from the temple cliff. Elephants gathering on the shore of the Minneriya tank. The lagoons of Batticaloa, the leopard country of Yala, and — if the clouds allow — the cone of Adam's Peak, the sacred mountain. Last of all, the walls of Galle and the lake at Koggala, where flying boats once guarded the island.\n\nSri Lanka is small enough to cross in an afternoon, but it holds a whole continent's worth of landscapes: wet green hills in the south-west, dry plains of ancient reservoirs in the north, white surf on the east coast, misty highlands in the middle. Weather rules everything — afternoon storms build over the mountains, and the light is best in the first hours after sunrise. So each day begins in the dark, with Dinesh preflighting by torchlight and Nilmini drinking her tea too hot.\n\nEach leg is a scene of the film. Fly them in order, mind the hills and the clouds, and bring the footage home to the edit suite.",
+    "uk": "Документальний фільм зветься «Острів згори», і поки що він існує лише як назва, бюджет завбільшки з рибальський човен і режисерка, яка не йде на компроміси. Нілміні Перера два роки знімала Шрі-Ланку з землі — храмових барабанщиків, збирачок чаю, рибалок на палях, — а тепер їй потрібне небо. На гелікоптер грошей не вистачає, тож вона наймає найкраще з можливого: Дінеша, льотного інструктора з Ратмалани, з чотиримісним високопланом, у якого знято праві двері, щоб оператор, довготелесий голландець Йост, міг висуватися назовні на страховці.\n\nСписок кадрів пришпилено до приладової дошки. Канді та його озеро на світанку. Скеля Сігірія, що здіймається з лісу. Великі білі куполи Анурадхапури. Дамба до Маннару й пальміри Джаффни. Гавань Трінкомалі з храмової скелі. Слони, що сходяться на березі водойми Міннерія. Лагуни Баттікалоа, леопардовий край Яли і — якщо хмари дозволять — конус Піку Адама, священної гори. Наостанок — мури Галле й озеро в Коггалі, де колись острів вартували летючі човни.\n\nШрі-Ланка така мала, що її можна перетнути за пообіддя, але в ній уміщаються краєвиди цілого континенту: вологі зелені пагорби на південному заході, сухі рівнини стародавніх водосховищ на півночі, білий прибій на східному узбережжі, туманне нагір'я посередині. Усім керує погода: пообідні грози наростають над горами, а найкраще світло — в перші години після сходу сонця. Тож кожен день починається затемна: Дінеш оглядає літак при світлі ліхтарика, а Нілміні п'є надто гарячий чай.\n\nКожен етап — сцена фільму. Пролетіть їх по черзі, зважайте на пагорби й хмари та довезіть відзняте до монтажної."
+  },
+  "legs": [
+    {
+      "from": "VCCC",
+      "to": "VC15",
+      "via": [
+        {
+          "name": { "en": "Kandy Lake", "uk": "Озеро Канді" },
+          "lat": 7.2917,
+          "lon": 80.6396,
+          "q": "Q5966035"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The hill capital.** They take off from Ratmalana, Colombo's oldest airport, before sunrise, and climb east into the hills while the coast is still grey. Nilmini wants Kandy in the first light: the last royal capital of the island, its lake mirror-still, and on the shore the golden roof of the Temple of the Sacred Tooth Relic, the most revered Buddhist shrine of Sri Lanka. Joost leans out on his harness and films two slow orbits. Then north over the Matale valley and the first dry forests to Sigiriya, where the crew will sleep within sight of the great rock.\n\n*Navigation:* depart Ratmalana to the north-east, keeping clear of Colombo and the Bandaranaike control zone, and follow the Kelani valley and the Kandy road into the hills; the ridge at Kadugannawa rises to about 3,000 ft. Circle Kandy Lake at least 1,500 ft above the town, then follow the Matale valley north to Sigiriya. Cruise 5,500 ft. Afternoon storms build quickly over the hills — fly this leg early.",
+        "uk": "**Сцена 1 — Гірська столиця.** Вони злітають із Ратмалани, найстарішого аеропорту Коломбо, ще до сходу сонця й набирають висоту на схід, у пагорби, поки узбережжя ще сіре. Нілміні хоче зняти Канді в перших променях: останню королівську столицю острова, його дзеркально тихе озеро, а на березі — золотий дах Храму Священного Зуба, найшанованішої буддійської святині Шрі-Ланки. Йост висувається на страховці й знімає два повільні кола. Далі на північ над долиною Матале й першими сухими лісами до Сігірії, де група ночуватиме з видом на велику скелю.\n\n*Навігація:* вилітайте з Ратмалани на північний схід, оминаючи Коломбо й контрольовану зону Бандаранаїке, і йдіть долиною Келані та дорогою на Канді в пагорби; хребет біля Кадуганнави сягає близько 3000 футів. Зробіть коло над озером Канді не нижче 1500 футів над містом, далі долиною Матале на північ до Сігірії. Крейсерська висота 5500 футів. Пообідні грози швидко наростають над пагорбами — летіть цей етап зранку."
+      }
+    },
+    {
+      "from": "VC15",
+      "to": "VCCA",
+      "via": [
+        {
+          "name": { "en": "Sigiriya rock fortress", "uk": "Скельна фортеця Сігірія" },
+          "lat": 7.957,
+          "lon": 80.7598
+        },
+        {
+          "name": { "en": "Mihintale", "uk": "Міхінтале" },
+          "lat": 8.3506,
+          "lon": 80.5169,
+          "q": "Q1478212"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The rock and the sacred hill.** The opening shot of the film: Sigiriya at sunrise. In the fifth century King Kashyapa built a palace on top of this 200-metre rock, with a staircase between the paws of a giant lion and frescoes of women painted on the cliff. From the air the summit is a terraced garden floating over the forest. Then north-west over the dry zone to Mihintale, the hill where, by tradition, the monk Mahinda brought Buddhism to the island in the third century BC and met King Devanampiya Tissa while he was hunting. Anuradhapura, the ancient capital, lies a few miles further on.\n\n*Navigation:* take off from Sigiriya and orbit the rock to the east of the airfield at a respectful height — at least 1,000 ft above the summit, never over it. Then fly north-west over the forest and village tanks to the hill of Mihintale with its white stupa, and continue west to Anuradhapura. Cruise 3,000 ft. Anuradhapura's runway lies south-east of the old city.",
+        "uk": "**Сцена 2 — Скеля і священний пагорб.** Перший кадр фільму: Сігірія на світанку. У п'ятому столітті король Кашьяпа збудував палац на вершині цієї двохсотметрової скелі, зі сходами між лапами велетенського лева й фресками жінок, намальованими на урвищі. Згори вершина — терасований сад, що пливе над лісом. Далі на північний захід над сухою зоною до Міхінтале — пагорба, де, за переказом, у третьому столітті до нашої ери чернець Махінда приніс на острів буддизм і зустрів короля Деванампію Тіссу на полюванні. Анурадхапура, стародавня столиця, — кількома милями далі.\n\n*Навігація:* після зльоту з Сігірії зробіть коло довкола скелі на схід від аеродрому на шанобливій висоті — щонайменше 1000 футів над вершиною і ніколи не просто над нею. Далі на північний захід над лісом і сільськими водоймами до пагорба Міхінтале з білою ступою й на захід до Анурадхапури. Крейсерська висота 3000 футів. Смуга Анурадхапури — на південному сході від старого міста."
+      }
+    },
+    {
+      "from": "VCCA",
+      "to": "VCCJ",
+      "via": [
+        {
+          "name": { "en": "Mannar Island", "uk": "Острів Маннар" },
+          "lat": 9.05,
+          "lon": 79.8333,
+          "q": "Q426532"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The bridge of sand.** Anuradhapura was the capital of the island for more than a thousand years, and its stupas are among the largest brick structures of the ancient world; at dawn Joost films the white dome of the Ruwanwelisaya and the sacred Bodhi tree, grown from a cutting brought here more than two thousand years ago. Then the land flattens and dries towards the north-west coast. Mannar is a long, low island joined to the mainland by a causeway; beyond it a chain of sandbanks, Adam's Bridge, runs almost all the way to India. Joost gets the shot Nilmini wanted most: the shoals glowing turquoise in the sun. Then north over the lagoons to the Jaffna peninsula.\n\n*Navigation:* depart Anuradhapura to the north-west over the dry zone to the coast and Mannar Island; do not follow the sandbanks out to sea — the international boundary is close. Then fly north-east along the coast and over the Jaffna lagoon to Palaly on the northern shore of the peninsula. Cruise 2,500 ft.",
+        "uk": "**Сцена 3 — Міст із піску.** Анурадхапура понад тисячу років була столицею острова, а її ступи — серед найбільших цегляних споруд стародавнього світу; на світанку Йост знімає білий купол Руванвелісаї та священне дерево Бодгі, вирощене з паростка, привезеного сюди понад дві тисячі років тому. Далі земля вирівнюється й висихає в бік північно-західного узбережжя. Маннар — довгий низький острів, з'єднаний із суходолом дамбою; за ним ланцюжок піщаних мілин, Міст Адама, тягнеться майже до самої Індії. Йост знімає кадр, якого Нілміні хотіла найбільше: мілини, що світяться бірюзою на сонці. Потім на північ над лагунами до півострова Джаффна.\n\n*Навігація:* вилітайте з Анурадхапури на північний захід над сухою зоною до узбережжя й острова Маннар; не йдіть уздовж мілин у море — міжнародний кордон поруч. Далі на північний схід уздовж берега й над лагуною Джаффни до Палалі на північному березі півострова. Крейсерська висота 2500 футів."
+      }
+    },
+    {
+      "from": "VCCJ",
+      "to": "VC13",
+      "via": [
+        { "name": { "en": "Jaffna Fort", "uk": "Форт Джаффни" }, "lat": 9.6617, "lon": 80.0083 }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The palmyra land.** The Jaffna peninsula is another country of light: flat red earth, lagoons, and thousands of palmyra palms whose fruit, leaves and timber have fed and housed people here for centuries. In the morning Nilmini films the golden tower of the Nallur temple in Jaffna town, and then the star-shaped walls of Jaffna Fort on the lagoon shore, built by the Portuguese in the seventeenth century and rebuilt by the Dutch. Then the crew turn south across the lagoon and down the long road through the Vanni, the dry forest of the north, to the market town of Vavuniya.\n\n*Navigation:* depart Palaly to the south-west to Jaffna town and the fort on the shore of the lagoon, staying at least 1,500 ft above the town. Then cross the lagoon south-east and follow the A9 road south through the forest to Vavuniya. Cruise 2,500 ft. Vavuniya has a paved runway north of the town.",
+        "uk": "**Сцена 4 — Край пальмір.** Півострів Джаффна — інша країна світла: пласка червона земля, лагуни й тисячі пальм-пальмір, чиї плоди, листя й деревина століттями годують і дають дах людям тут. Уранці Нілміні знімає золоту вежу храму Наллур у місті Джаффна, а потім зіркоподібні мури форту Джаффни на березі лагуни, збудованого португальцями в сімнадцятому столітті й перебудованого голландцями. Далі група повертає на південь через лагуну й уздовж довгої дороги крізь Ванні, сухий ліс півночі, до торговельного містечка Вавунія.\n\n*Навігація:* вилітайте з Палалі на південний захід до міста Джаффна й форту на березі лагуни, тримаючись не нижче 1500 футів над містом. Потім перетніть лагуну на південний схід і йдіть дорогою A9 на південь крізь ліс до Вавунії. Крейсерська висота 2500 футів. У Вавунії бетонна смуга на північ від міста."
+      }
+    },
+    {
+      "from": "VC13",
+      "to": "VCCT",
+      "via": [
+        {
+          "name": { "en": "Koneswaram Temple, Swami Rock", "uk": "Храм Конесварам, скеля Свамі" },
+          "lat": 8.5822,
+          "lon": 81.2453
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The temple on the cliff.** East across the dry plains, dotted with the round mirrors of village tanks, to the coast at Trincomalee. Its harbour is one of the finest natural harbours in the world, a deep bay with arms and islands that has drawn sailors for as long as ships have crossed the Indian Ocean. On the headland of Swami Rock, high above the sea, stands the Koneswaram temple, dedicated to Shiva. Joost films it from the seaward side with the surf breaking below, and Nilmini, normally unmoved, says only \"Again.\" They do two more passes. China Bay airfield lies across the inner harbour.\n\n*Navigation:* depart Vavuniya to the east and fly over the forest and tanks to the coast. Pass north of Trincomalee town, circle Swami Rock offshore — no lower than 1,000 ft — and then cross the harbour south-west to China Bay. Cruise 2,500 ft. China Bay is also an air force base; expect instructions from the tower.",
+        "uk": "**Сцена 5 — Храм на скелі.** На схід над сухими рівнинами, всіяними круглими дзеркалами сільських водойм, до узбережжя біля Трінкомалі. Тамтешня гавань — одна з найкращих природних гаваней світу, глибока затока з рукавами й островами, що вабила моряків відтоді, як кораблі перетинають Індійський океан. На мисі Свамі, високо над морем, стоїть храм Конесварам, присвячений Шиві. Йост знімає його з боку моря, коли внизу розбивається прибій, і Нілміні, зазвичай незворушна, каже лише: «Ще раз». Вони роблять ще два заходи. Аеродром Чайна-Бей — по той бік внутрішньої гавані.\n\n*Навігація:* вилітайте з Вавунії на схід і летіть над лісом і водоймами до узбережжя. Пройдіть на північ від міста Трінкомалі, обійдіть скелю Свамі з боку моря — не нижче 1000 футів — і перетніть гавань на південний захід до Чайна-Бей. Крейсерська висота 2500 футів. Чайна-Бей — також авіабаза; чекайте вказівок диспетчера."
+      }
+    },
+    {
+      "from": "VCCT",
+      "to": "VC12",
+      "via": [
+        {
+          "name": { "en": "Kaudulla National Park", "uk": "Національний парк Каудулла" },
+          "lat": 8.1611,
+          "lon": 80.905,
+          "q": "Q6378661"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The gathering.** This is the scene the film has been built around. In the dry season, as the forests parch, Asian elephants come out to the grassy shores of the ancient reservoirs of Kaudulla and Minneriya in their hundreds — one of the largest gatherings of wild elephants anywhere. The Minneriya tank itself was built by King Mahasena in the third century and still waters the rice fields around it. Dinesh flies high and wide so as not to frighten the herds; Joost works the long lens, and the elephants move below like grey boulders that have learned to walk. Then a short hop to the airstrip beside the tank.\n\n*Navigation:* depart China Bay to the south-west over the forest to the Kaudulla tank. Stay at least 2,000 ft above the ground over the national parks — never low over the animals. Then continue south to the Minneriya tank and the airfield on its eastern side. Cruise 2,500 ft. Minneriya is a military airfield; arrange the landing in advance.",
+        "uk": "**Сцена 6 — Збори.** Довкола цієї сцени збудовано весь фільм. У сухий сезон, коли ліси спрагло всихають, азійські слони сотнями виходять на трав'янисті береги стародавніх водойм Каудулли й Міннерії — це одне з найбільших скупчень диких слонів у світі. Саму водойму Міннерія збудував король Махасена в третьому столітті, і вона досі зрошує рисові поля довкола. Дінеш летить високо й широкими колами, щоб не налякати стада; Йост працює довгим об'єктивом, а слони внизу рухаються, мов сірі валуни, що навчилися ходити. Потім короткий переліт до смуги біля водойми.\n\n*Навігація:* вилітайте з Чайна-Бей на південний захід над лісом до водойми Каудулла. Над національними парками тримайтеся не нижче 2000 футів над землею — ніколи не низько над тваринами. Далі на південь до водойми Міннерія й аеродрому на її східному боці. Крейсерська висота 2500 футів. Міннерія — військовий аеродром; домовтеся про посадку заздалегідь."
+      }
+    },
+    {
+      "from": "VC12",
+      "to": "VCCB",
+      "via": [
+        {
+          "name": { "en": "Maduru Oya National Park", "uk": "Національний парк Мадуру-Оя" },
+          "lat": 7.5758,
+          "lon": 81.1428,
+          "q": "Q6728863"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — Towards the sunrise coast.** South-east the forest grows thicker and wilder over Maduru Oya, a national park of scrub jungle and reservoirs where elephants roam beyond any road. Joost films a lone tusker crossing a dry riverbed, then puts the camera down and simply watches. Beyond the park the land opens again into paddy fields and coconut groves, and the coast appears: a long white line of surf and, behind it, the great lagoon of Batticaloa, its islands and channels shining like scattered glass. Batticaloa is a town of bridges, with a small Dutch fort on the water and a legend of fish that sing on full-moon nights.\n\n*Navigation:* depart Minneriya to the south-east over the forest of Maduru Oya — stay above 2,000 ft over the park — and continue east to the coast. Follow the lagoon south to Batticaloa. Cruise 2,500 ft. Batticaloa airport lies on the south-western side of the town beside the lagoon.",
+        "uk": "**Сцена 7 — До берега світанку.** На південному сході ліс стає густішим і дикішим над Мадуру-Оя — національним парком чагарникових джунглів і водойм, де слони блукають далеко від будь-яких доріг. Йост знімає самотнього слона-бивня, що перетинає сухе русло, потім відкладає камеру й просто дивиться. За парком земля знову розкривається рисовими полями й кокосовими гаями, і з'являється узбережжя: довга біла лінія прибою, а за нею велика лагуна Баттікалоа, чиї острови й протоки сяють, наче розсипане скло. Баттікалоа — місто мостів, із невеличким голландським фортом над водою й легендою про риб, що співають у ночі повного місяця.\n\n*Навігація:* вилітайте з Міннерії на південний схід над лісом Мадуру-Оя — над парком не нижче 2000 футів — і далі на схід до узбережжя. Ідіть уздовж лагуни на південь до Баттікалоа. Крейсерська висота 2500 футів. Аеропорт Баттікалоа — на південно-західному боці міста біля лагуни."
+      }
+    },
+    {
+      "from": "VCCB",
+      "to": "VCCW",
+      "via": [
+        {
+          "name": { "en": "Kumana National Park", "uk": "Національний парк Кумана" },
+          "lat": 6.5131,
+          "lon": 81.6878,
+          "q": "Q6443439"
+        },
+        {
+          "name": { "en": "Yala National Park", "uk": "Національний парк Яла" },
+          "lat": 6.55,
+          "lon": 81.5,
+          "q": "Q1530863"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Leopard country.** South along the east coast the villages thin out and the surf beaches grow longer and emptier. Kumana, at the south-eastern corner of the island, is famous for its mangrove swamp where thousands of waterbirds nest; then comes Yala, a wilderness of rock outcrops, scrub and lagoons with one of the highest densities of leopards in the world. Joost hopes to film one from the air and, of course, fails — leopards do not pose for aircraft — but he gets a herd of water buffalo in a lagoon and the long rocky coast with its lonely beaches. At Wirawila the lagoon is pink with flamingos, and Bundala's wetlands spread to the sea.\n\n*Navigation:* depart Batticaloa to the south along the coast past Kalmunai and Arugam Bay, then cross Kumana and Yala, staying above 2,000 ft over the parks. Turn south-west along the coast towards Hambantota and Wirawila. Cruise 2,500 ft. Wirawila's runway lies beside the Wirawila tank; Mattala International is just north — mind its control zone.",
+        "uk": "**Сцена 8 — Край леопардів.** На південь уздовж східного узбережжя села рідшають, а пляжі з прибоєм стають довшими й порожнішими. Кумана в південно-східному куті острова славиться мангровим болотом, де гніздяться тисячі водоплавних птахів; далі — Яла, дика місцина скельних останців, чагарників і лагун з однією з найвищих у світі густот леопардів. Йост сподівається зняти леопарда з повітря і, звісно, марно — леопарди не позують літакам, — зате знімає стадо буйволів у лагуні й довгий скелястий берег із самотніми пляжами. У Віравілі лагуна рожева від фламінго, а мочарі Бундали тягнуться до моря.\n\n*Навігація:* вилітайте з Баттікалоа на південь уздовж узбережжя повз Калмунай і затоку Аруґам, далі над Куманою та Ялою, тримаючись не нижче 2000 футів над парками. Поверніть на південний захід уздовж берега до Гамбантоти й Віравіли. Крейсерська висота 2500 футів. Смуга Віравіли — біля водойми Віравіла; одразу на північ — міжнародний аеропорт Маттала, зважайте на його контрольовану зону."
+      }
+    },
+    {
+      "from": "VCCW",
+      "to": "VCCN",
+      "via": [
+        {
+          "name": { "en": "Udawalawe National Park", "uk": "Національний парк Удавалаве" },
+          "lat": 6.4383,
+          "lon": 80.8885,
+          "q": "Q131875"
+        },
+        {
+          "name": { "en": "Adam's Peak (Sri Pada)", "uk": "Пік Адама (Шрі-Пада)" },
+          "lat": 6.8094,
+          "lon": 80.4997,
+          "q": "Q60789"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The sacred mountain.** The hardest shot of the film. Adam's Peak, Sri Pada, rises to 2,243 m in the south-western highlands, a sharp cone with a small shrine on the summit around a footprint-shaped hollow in the rock, revered by Buddhists, Hindus, Muslims and Christians alike. Every pilgrimage season thousands climb its stairway at night to watch the sunrise. Most days the peak hides in cloud by mid-morning, so the crew leave Wirawila in darkness, pass the Udawalawe reservoir and its elephants at first light, and find the peak just as the sun clears the mountains. The shadow of the cone falls far across the valleys. Then they descend through the rubber and tea estates to the coast.\n\n*Navigation:* depart Wirawila to the west-north-west over Udawalawe and its reservoir, then climb towards the highlands. Pass Adam's Peak on its southern side, at least 2 NM from the summit and well above it — never in cloud. Descend west over the Ratnapura valley and the hills to the coast at Kalutara and Katukurunda. Cruise 8,500 ft near the peak. Katukurunda's runway is short (about 1,000 m) and close to the sea.",
+        "uk": "**Сцена 9 — Священна гора.** Найважчий кадр фільму. Пік Адама, Шрі-Пада, здіймається на 2243 метри на південно-західному нагір'ї — гострий конус із невеличким святилищем на вершині довкола заглиблення у скелі, схожого на слід ноги, яке шанують буддисти, індуїсти, мусульмани й християни. Щосезону паломництва тисячі людей уночі підіймаються його сходами, щоб зустріти світанок. Здебільшого вже до середини ранку вершина ховається в хмарах, тож група вилітає з Віравіли затемна, минає водосховище Удавалаве з його слонами в перших променях і знаходить пік саме тоді, коли сонце піднімається над горами. Тінь конуса падає далеко через долини. Потім вони знижуються над каучуковими й чайними плантаціями до узбережжя.\n\n*Навігація:* вилітайте з Віравіли на захід-північний захід над Удавалаве та його водосховищем, потім набирайте висоту до нагір'я. Пік Адама обходьте з південного боку, щонайменше за 2 милі від вершини й значно вище за неї — ніколи в хмарах. Знижуйтеся на захід над долиною Ратнапури й пагорбами до узбережжя біля Калутари й Катукурунди. Біля піку крейсерська висота 8500 футів. Смуга Катукурунди коротка (близько 1000 м) і близько до моря."
+      }
+    },
+    {
+      "from": "VCCN",
+      "to": "VCCK",
+      "via": [{ "name": { "en": "Galle Fort", "uk": "Форт Галле" }, "lat": 6.026, "lon": 80.217 }],
+      "briefing": {
+        "en": "**Scene 10 — The flying-boat lake.** The closing scene follows the south-west coast, a ribbon of palms, fishing boats and golden beaches, down to Galle. Its fort, a walled town on a headland fortified by the Portuguese and rebuilt by the Dutch in the seventeenth century, is a UNESCO World Heritage Site, its ramparts and lighthouse catching the evening light. A few miles further lies Koggala, with a lake that served as a base for Catalina flying boats during the Second World War. On 4 April 1942 a Catalina from Koggala, flown by Squadron Leader Leonard Birchall, spotted a Japanese carrier fleet approaching Ceylon and radioed the warning before being shot down — he became known as the \"Saviour of Ceylon\". Nilmini ends the film over that lake, in silence.\n\n*Navigation:* depart Katukurunda to the south-east and follow the coast past Bentota and Hikkaduwa to Galle. Orbit the fort offshore at 1,500 ft, then continue east along the coast to Koggala. Cruise 1,500 ft along the beach. Koggala's runway lies beside the lake; it is short (under 1,000 m).",
+        "uk": "**Сцена 10 — Озеро летючих човнів.** Фінальна сцена йде південно-західним узбережжям — стрічкою пальм, рибальських човнів і золотих пляжів — до Галле. Його форт, обнесене мурами місто на мисі, укріплене португальцями й перебудоване голландцями в сімнадцятому столітті, внесений до Світової спадщини ЮНЕСКО; його вали й маяк ловлять вечірнє світло. Кількома милями далі — Коггала з озером, яке під час Другої світової війни правило за базу летючим човнам «Каталіна». 4 квітня 1942 року «Каталіна» з Коггали під командуванням командира ескадрильї Леонарда Бірчелла помітила японське авіаносне з'єднання, що наближалося до Цейлону, і встигла передати попередження, перш ніж її збили, — його прозвали «рятівником Цейлону». Нілміні завершує фільм над цим озером, у тиші.\n\n*Навігація:* вилітайте з Катукурунди на південний схід і йдіть уздовж берега повз Бентоту й Хіккадуву до Галле. Обійдіть форт із боку моря на 1500 футах, далі на схід уздовж узбережжя до Коггали. Крейсерська висота над пляжем 1500 футів. Смуга Коггали — біля озера, коротка (менш як 1000 м)."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Leonard_Birchall"]
+}

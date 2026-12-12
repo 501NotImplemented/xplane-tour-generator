@@ -29,7 +29,7 @@ const isWindows = process.platform === 'win32';
 const executable = path.join(dist, isWindows ? 'XTourGenerator.exe' : 'xtour-generator');
 
 // Keep in step with AssetLayout in apps/server/src/assets.ts.
-const AssetFolders = ['web', 'locales', 'tray', 'ourairports', 'areas', 'plugin'];
+const AssetFolders = ['web', 'locales', 'tray', 'ourairports', 'areas', 'world-tours', 'plugin'];
 const ManifestKey = 'asset-manifest.json';
 const SeaFuse = 'NODE_SEA_FUSE_fce680ab2cc467b6e072b8b5df1996b2';
 

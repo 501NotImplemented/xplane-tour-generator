@@ -1,0 +1,209 @@
+{
+  "id": "world-vfr-fo",
+  "countries": ["FO", "GB", "IS"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "North Atlantic Stepping Stones: The Seabird Census from Scotland to Iceland",
+    "uk": "Сходинки Північної Атлантики: перепис морських птахів від Шотландії до Ісландії"
+  },
+  "summary": {
+    "en": "A seabird scientist and her pilot fly the old Norse sea road island by island to count gannets, puffins and petrels before the breeding season ends. Twelve legs from the Bass Rock over Orkney, Shetland and the Faroes to the glaciers of Iceland, with two long crossings of open ocean.",
+    "uk": "Науковиця, що вивчає морських птахів, і її пілот летять давнім морським шляхом норманів від острова до острова, щоб порахувати олуш, тупиків і буревісників, поки не скінчився сезон гніздування. Дванадцять етапів від скелі Басс над Оркнеями, Шетлендами й Фарерами до льодовиків Ісландії — з двома довгими перельотами над відкритим океаном."
+  },
+  "story": {
+    "en": "Every June, millions of seabirds crowd onto the cliffs and stacks of the North Atlantic. They nest on the same islands the Norse settlers used as stepping stones more than a thousand years ago, when longships sailed from Norway to Shetland and Orkney, on to the Faroes and finally to Iceland. Dr Morag Lennox, a seabird ecologist from Edinburgh, has spent twenty summers counting those birds from small boats and cliff tops. This year her project has money for something new: one aerial census of the whole chain, flown in a single season, with the same camera and the same method from the first colony to the last.\n\nHer pilot is Ruairidh Mackay, who flies island air services in the north of Scotland and knows how quickly the weather changes between Orkney and Shetland. The aircraft is a rugged high-winger with long-range tanks, life raft, survival suits and a camera port cut in the floor. The plan is simple on paper: hop up the coast of Scotland, cross the islands of the north, then take the two big jumps across open ocean, to the Faroes and to Iceland, waiting as long as needed for the right weather.\n\nThe census becomes a journey through time as well. Morag and Ruairidh fly over Neolithic villages and Iron Age towers, the cathedral of the Norse earls of Orkney, the turf-roofed villages of the Faroes and the rift valley where Iceland's parliament first met in 930. Every leg is a page of Morag's field notebook: a colony, a count, and a little of the history of the people who lived beside the birds.\n\nFly the legs in order, read the notebook in the briefings, and plan each ocean crossing with care. The birds will not wait, but the North Atlantic is never in a hurry.",
+    "uk": "Щочервня мільйони морських птахів заповнюють скелі й кекури Північної Атлантики. Вони гніздяться на тих самих островах, якими понад тисячу років тому переходили, мов сходинками, нормани-переселенці, коли драккари пливли з Норвегії до Шетлендів і Оркней, далі до Фарерів і врешті до Ісландії. Доктор Мораг Леннокс, екологиня з Единбурга, двадцять літ рахувала цих птахів з маленьких човнів і верхівок скель. Цього року її проєкт має гроші на щось нове: один авіаоблік усього ланцюга, пролетілий за один сезон, з тією самою камерою й тим самим методом від першої колонії до останньої.\n\nЇї пілот — Руарі Маккей, який літає на острівних авіалініях півночі Шотландії й знає, як швидко міняється погода між Оркнеями та Шетлендами. Літак — витривалий високоплан із баками підвищеної місткості, рятувальним плотом, гідрокостюмами й люком для камери в підлозі. На папері план простий: стрибками вгору вздовж узбережжя Шотландії, через північні острови, а тоді два великі перельоти над відкритим океаном — до Фарерів і до Ісландії, чекаючи стільки, скільки треба, на слушну погоду.\n\nПерепис перетворюється й на подорож у часі. Мораг і Руарі пролітають над неолітичними селищами й вежами залізної доби, над собором норманських ярлів Оркней, над фарерськими селами з дерновими дахами і над рифтовою долиною, де 930 року вперше зібрався парламент Ісландії. Кожен етап — сторінка польового записника Мораг: колонія, підрахунок і трохи історії людей, які жили поруч із птахами.\n\nПролетіть етапи по черзі, читайте записник у брифінгах і ретельно плануйте кожен переліт над океаном. Птахи не чекатимуть, але Північна Атлантика ніколи не поспішає."
+  },
+  "legs": [
+    {
+      "from": "XCHA",
+      "to": "EGPJ",
+      "via": [
+        { "name": { "en": "Bass Rock", "uk": "Скеля Басс" }, "lat": 56.0775, "lon": -2.6406 },
+        { "name": { "en": "Isle of May", "uk": "Острів Мей" }, "lat": 56.1858, "lon": -2.5567 }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 1 — The white rock.** The census starts with the biggest colony of all. The Bass Rock, a volcanic plug at the mouth of the Firth of Forth, turns white every summer: it holds one of the largest northern gannet colonies in the world, tens of thousands of pairs packed so close they look like snow. Morag tests the floor camera on two slow passes, then they cross to the Isle of May, where puffins nest in burrows on the clifftop grass. Ruairidh lands at Fife with the first numbers in the logbook.\n\n*Navigation:* depart Charterhall in the Scottish Borders north across the Lammermuir Hills to the coast near Dunbar. Pass the Bass Rock and the Isle of May no lower than 1,500 ft: both are protected nature reserves and low aircraft scare the birds off their nests. Cross the Firth of Forth north-west to Fife (Glenrothes), staying clear of the Edinburgh control zone to the west. Cruise 2,000 ft. Fife airport has a short paved runway; watch for training traffic and gliders from nearby Portmoak.",
+        "uk": "**Записник, сторінка 1 — Біла скеля.** Перепис починається з найбільшої колонії. Скеля Басс, вулканічний останець у гирлі затоки Ферт-оф-Форт, щоліта біліє: тут одна з найбільших у світі колоній північних олуш — десятки тисяч пар, що сидять так щільно, ніби скелю вкрив сніг. Мораг випробовує камеру в підлозі на двох повільних проходах, а тоді вони перелітають до острова Мей, де тупики гніздяться в норах у траві на вершині скель. Руарі сідає у Файфі з першими числами в журналі.\n\n*Навігація:* з Чартергола в Шотландському Прикордонні на північ через пагорби Ламмермюр до узбережжя біля Данбара. Скелю Басс і острів Мей проходьте не нижче 1500 футів: обидва — заповідники, і низький літак зганяє птахів із гнізд. Перетніть Ферт-оф-Форт на північний захід до Файфа (Гленротс), не заходячи в зону Единбурга на заході. Крейсерська 2000 футів. Аеропорт Файф має коротку бетонну смугу; зважайте на навчальні польоти й планери з сусіднього Портмоука."
+      }
+    },
+    {
+      "from": "EGPJ",
+      "to": "EG38",
+      "via": [
+        {
+          "name": { "en": "Blair Castle", "uk": "Замок Блер" },
+          "lat": 56.7734,
+          "lon": -3.8575,
+          "q": "Q532627"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 2 — Fish hawks.** Before the islands, Morag wants one inland count. Ospreys, the great fish-eating hawks, died out in Britain in the early 20th century and came back on their own in the 1950s to the pine forests of Strathspey, near Loch Garten. Their return started one of the best-known conservation stories in Scotland. On the way north Ruairidh passes the white walls of Blair Castle in the Atholl valley, then threads the Pass of Drumochter into the Spey valley under the Cairngorm plateau, where snow lies in the gullies even in June.\n\n*Navigation:* fly north from Fife over Perth and up the Tay and Tummel valleys to Blair Atholl, following the A9 road and the railway. Cross the Pass of Drumochter (about 1,500 ft at the road, hills to over 3,000 ft on both sides; cruise 4,500 ft and stay out of cloud). Descend into the Spey valley to Feshiebridge, a grass strip by the river Feshie used by gliders; expect mountain turbulence and wave in strong winds.",
+        "uk": "**Записник, сторінка 2 — Рибні яструби.** Перед островами Мораг хоче провести один облік у глибині суходолу. Скопи, великі хижаки-рибоїди, зникли у Британії на початку XX століття і в 1950-х самі повернулися до соснових лісів Стратспею, біля Лох-Гартен. Їхнє повернення стало початком однієї з найвідоміших історій охорони природи в Шотландії. Дорогою на північ Руарі пролітає повз білі мури замку Блер у долині Атолл, а тоді протискається перевалом Драмохтер у долину Спей під плато Кернгормс, де навіть у червні в кулуарах лежить сніг.\n\n*Навігація:* з Файфа на північ над Пертом і вгору долинами Тею й Таммела до Блер-Атолла, уздовж траси A9 і залізниці. Перетніть перевал Драмохтер (близько 1500 футів біля дороги, обабіч пагорби понад 3000 футів; крейсерська 4500 футів, тримайтеся поза хмарами). Знижуйтеся в долину Спей до Фешібриджа — трав'яної смуги біля річки Феші, якою користуються планеристи; при сильному вітрі чекайте гірської турбулентності й хвилі."
+      }
+    },
+    {
+      "from": "EG38",
+      "to": "EGPC",
+      "via": [
+        {
+          "name": { "en": "Dunrobin Castle", "uk": "Замок Данробін" },
+          "lat": 57.9817,
+          "lon": -3.9455,
+          "q": "Q946702"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 3 — The edge of the mainland.** North of Inverness the coast of Sutherland and Caithness runs empty for mile after mile, with Dunrobin Castle standing like a French château above the sea near Golspie. Beyond Helmsdale the cliffs grow higher and the first big seabird colonies appear: guillemots and kittiwakes on every ledge. Morag counts from the window while Ruairidh keeps the aircraft steady along the coast. Wick, the old herring port, is the last stop on the Scottish mainland before the islands.\n\n*Navigation:* fly north from Feshiebridge over the Monadhliath hills and Inverness (contact Inverness for the zone transit), then cross the Cromarty and Dornoch Firths and follow the coast north-east past Dunrobin Castle and Helmsdale. Stay at least 1,500 ft over the seabird cliffs. Cruise 3,000 ft. Wick John O'Groats airport lies just north of the town on the clifftop; expect strong winds.",
+        "uk": "**Записник, сторінка 3 — Край суходолу.** На північ від Інвернесса узбережжя Сазерленду й Кейтнесу миля за милею тягнеться безлюдне, і лише біля Голспі над морем стоїть замок Данробін, схожий на французький палац. За Гелмсдейлом скелі стають вищими, і з'являються перші великі пташині базари: кайри й моївки на кожному виступі. Мораг рахує з вікна, а Руарі рівно веде літак уздовж берега. Вік, старий оселедцевий порт, — остання зупинка на шотландському суходолі перед островами.\n\n*Навігація:* з Фешібриджа на північ над пагорбами Монадліа й Інвернессом (транзит через зону погодьте з Інвернессом), далі через затоки Кромарті й Дорнох і вздовж узбережжя на північний схід повз замок Данробін і Гелмсдейл. Над пташиними скелями тримайте щонайменше 1500 футів. Крейсерська 3000 футів. Аеропорт Вік лежить трохи на північ від міста на вершині скель; чекайте сильного вітру."
+      }
+    },
+    {
+      "from": "EGPC",
+      "to": "EGEW",
+      "via": [
+        {
+          "name": { "en": "Old Man of Hoy", "uk": "Кекур Старий з Гоя" },
+          "lat": 58.8853,
+          "lon": -3.4266
+        },
+        { "name": { "en": "Skara Brae", "uk": "Скара-Брей" }, "lat": 59.0487, "lon": -3.3418 }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 4 — Older than the pyramids.** Across the Pentland Firth lies Orkney. On the west coast of Hoy stands the Old Man of Hoy, a sandstone sea stack about 137 metres tall, with fulmars gliding along its face. A few miles north, on the shore of the Bay of Skaill, is Skara Brae, a Neolithic village of stone houses with stone beds and dressers, about five thousand years old and part of the UNESCO site Heart of Neolithic Orkney. Morag notes that people have lived beside these birds for longer than anyone has written history. The leg ends on Westray, famous for its puffins at Castle o' Burrian.\n\n*Navigation:* cross the Pentland Firth north-west from Wick, where tidal races can make the sea rough, to the west coast of Hoy. Pass the Old Man of Hoy offshore at 1,500 ft, then follow the west coast of Mainland north to Skara Brae. Cross the Westray Firth to Westray. Cruise 2,000 ft. Westray airfield is a very short strip: plan a careful short-field landing and check the wind.",
+        "uk": "**Записник, сторінка 4 — Старші за піраміди.** За протокою Пентленд-Ферт лежать Оркнеї. На західному березі острова Гой стоїть Старий з Гоя — пісковиковий кекур заввишки близько 137 метрів, уздовж якого ширяють глупаки. За кілька миль на північ, на березі затоки Скейл, — Скара-Брей, неолітичне селище кам'яних осель із кам'яними ліжками й полицями, якому близько п'яти тисяч років; воно входить до об'єкта ЮНЕСКО «Серце неолітичних Оркней». Мораг записує, що люди живуть поруч із цими птахами довше, ніж існує писана історія. Етап закінчується на Вестреї, відомому своїми тупиками.\n\n*Навігація:* з Віка на північний захід через Пентленд-Ферт, де припливні течії можуть розгойдати море, до західного берега Гоя. Пройдіть Старого з Гоя над морем на 1500 футів, далі на північ уздовж західного берега острова Мейнленд до Скара-Брей. Перетніть протоку Вестрей-Ферт до Вестрея. Крейсерська 2000 футів. Аеродром Вестрей — дуже коротка смуга: плануйте обережну посадку на короткий майданчик і перевірте вітер."
+      }
+    },
+    {
+      "from": "EGEW",
+      "to": "EGET",
+      "via": [
+        { "name": { "en": "Fair Isle", "uk": "Острів Фер-Айл" }, "lat": 59.535, "lon": -1.63 },
+        { "name": { "en": "Mousa Broch", "uk": "Брох Муса" }, "lat": 59.9952, "lon": -1.1816 }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 5 — The tower of petrels.** Halfway between Orkney and Shetland lies Fair Isle, a tiny island with a famous bird observatory, where tired migrants land in spring and autumn and rare birds from all over the world turn up. Then Shetland, and on the little island of Mousa the best-preserved broch in the world, a round drystone tower of the Iron Age still about 13 metres tall. Storm petrels, small black seabirds, nest in the gaps of its walls and come home only after dark. Morag cannot count them from the air, but she writes the broch into her notebook anyway.\n\n*Navigation:* leave Westray north-east over the open sea for about 40 NM to Fair Isle; carry survival kit and cruise at 3,000 ft. Pass Fair Isle at 1,500 ft, then continue north-east to Sumburgh Head (contact Sumburgh) and up the east coast of Mainland to Mousa. Cross Mainland west of Lerwick to Tingwall, a short paved runway in a valley north-west of the town; expect turbulence in strong westerlies.",
+        "uk": "**Записник, сторінка 5 — Вежа буревісників.** На півдорозі між Оркнеями та Шетлендами лежить Фер-Айл — крихітний острів зі знаменитою орнітологічною станцією, де навесні й восени сідають перепочити втомлені мігранти і з'являються рідкісні птахи з усього світу. Далі Шетленди, а на острівці Муса — найкраще збережений у світі брох, кругла вежа залізної доби із сухої кладки, досі заввишки близько 13 метрів. У щілинах її стін гніздяться качурки — маленькі чорні морські птахи, які повертаються додому лише по темряві. Мораг не може порахувати їх із повітря, але все одно вписує брох до записника.\n\n*Навігація:* з Вестрея на північний схід близько 40 миль над відкритим морем до Фер-Айла; майте рятувальне спорядження й тримайте 3000 футів. Пройдіть Фер-Айл на 1500 футів, далі на північний схід до мису Самборо (зв'язок із Самборо) і вгору східним берегом Мейнленду до Муси. Перетніть Мейнленд на захід від Леруїка до Тінгволла — короткої бетонної смуги в долині на північний захід від міста; при сильному західному вітрі чекайте турбулентності."
+      }
+    },
+    {
+      "from": "EGET",
+      "to": "EGPW",
+      "via": [
+        {
+          "name": { "en": "Muckle Flugga and Hermaness", "uk": "Маккл-Флагга і Германесс" },
+          "lat": 60.8556,
+          "lon": -0.8853
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 6 — The top of Britain.** North of Tingwall the land breaks into Yell and Unst. At the northern tip of Unst the cliffs of Hermaness, a national nature reserve, hold gannets, puffins and the great skuas that Shetlanders call bonxies, which dive at anyone walking near their nests. Just offshore stands the lighthouse of Muckle Flugga on its rock, the most northerly lighthouse in Britain. Morag counts the gannets on the stacks below it and closes the British part of the census. Tomorrow, if the weather allows, comes the first ocean crossing.\n\n*Navigation:* fly north from Tingwall over Yell Sound and along Yell and Unst at 2,000 ft. Round Hermaness and Muckle Flugga offshore at 1,500 ft or above, then return south along Unst to the airstrip near Baltasound. Unst airfield is short and exposed to the wind; check its status in advance and plan fuel and survival equipment for the long crossing to come.",
+        "uk": "**Записник, сторінка 6 — Верхівка Британії.** На північ від Тінгволла суходіл розпадається на острови Єлл і Анст. На північному краю Анста скелі Германесса, національного заповідника, населяють олуші, тупики й великі поморники, яких шетлендці звуть «бонксі»: вони пікірують на кожного, хто наближається до гнізда. Неподалік від берега на своїй скелі стоїть маяк Маккл-Флагга — найпівнічніший маяк Британії. Мораг рахує олуш на кекурах під ним і закриває британську частину перепису. Завтра, якщо дозволить погода, — перший переліт над океаном.\n\n*Навігація:* з Тінгволла на північ через протоку Єлл-Саунд і вздовж Єлла й Анста на 2000 футів. Обійдіть Германесс і Маккл-Флаггу над морем на 1500 футів або вище, тоді поверніть на південь уздовж Анста до смуги біля Балтасаунда. Аеродром Анст короткий і відкритий вітрам; заздалегідь перевірте його стан і сплануйте пальне та рятувальне спорядження для довгого перельоту."
+      }
+    },
+    {
+      "from": "EGPW",
+      "to": "EKVG",
+      "via": [
+        {
+          "name": { "en": "Slættaratindur, Eysturoy", "uk": "Слеттаратіндур, Естурой" },
+          "lat": 62.2967,
+          "lon": -7.0132,
+          "q": "Q738746"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 7 — Two hundred miles of grey.** The Norse sailed from Shetland to the Faroes in open boats; Morag and Ruairidh have a life raft, survival suits and a satellite tracker, and they still wait three days for a clear forecast. Then nothing but sea for two hours, until the Faroes rise out of the haze: eighteen steep green islands with cliffs dropping hundreds of metres into the ocean. They come in over Eysturoy, under Slættaratindur, at 880 metres the highest mountain of the islands, and land at Vágar on the only runway in the Faroes.\n\n*Navigation:* this is a long overwater leg of about 200 NM. File a flight plan, carry a life raft and survival suits, and check the weather on both ends; turn back early if the Faroes are in low cloud. Cruise 5,500 ft for radio contact and gliding range. Make landfall on the north-east of the islands, pass beside Slættaratindur (not over it), and follow the sounds south-west to Vágar. The runway lies in a valley between mountains; strong winds bring severe turbulence and windshear, so follow the published procedures.",
+        "uk": "**Записник, сторінка 7 — Двісті миль сірого.** Нормани пливли від Шетлендів до Фарерів у відкритих човнах; Мораг і Руарі мають рятувальний пліт, гідрокостюми й супутниковий трекер — і все одно три дні чекають ясного прогнозу. Потім дві години — нічого, крім моря, аж поки з імли не виринають Фарери: вісімнадцять крутих зелених островів зі скелями, що на сотні метрів обриваються в океан. Вони заходять над Естуроєм, під Слеттаратіндуром — 880 метрів, найвищою горою островів, — і сідають у Воарі, на єдиній смузі Фарерів.\n\n*Навігація:* це довгий етап над водою, близько 200 миль. Подайте план польоту, майте рятувальний пліт і гідрокостюми, перевірте погоду на обох кінцях; якщо Фарери в низьких хмарах, повертайте завчасно. Крейсерська 5500 футів — для радіозв'язку й запасу планування. Вийдіть до берега на північному сході островів, пройдіть поруч зі Слеттаратіндуром (не над ним) і протоками на південний захід до Воара. Смуга лежить у долині між горами; сильний вітер приносить сильну турбулентність і зсув вітру, тож дотримуйтеся опублікованих процедур."
+      }
+    },
+    {
+      "from": "EKVG",
+      "to": "BIDV",
+      "via": [
+        { "name": { "en": "Mykines", "uk": "Острів Мюкінес" }, "lat": 62.1036, "lon": -7.6467 }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 8 — The puffin island and the long jump.** The census in the Faroes belongs to Mykines, the westernmost island, where a tiny village of turf-roofed houses shares the cliffs with thousands of puffins, and gannets nest on the islet beyond. Morag's count here is the best of the trip. Then the longest leg: almost 250 NM of ocean north-west to Iceland. Ruairidh remembers that the Norse called this crossing a matter of days with a fair wind; for them it is three hours with a fair forecast. At last the mountains of eastern Iceland appear, white-capped above the fjords, and they land on the gravel at Djúpivogur.\n\n*Navigation:* depart Vágar westbound and pass Mykines at 1,500 ft, then set course north-west for about 240 NM over open ocean. Same rules as the last crossing: flight plan, life raft, survival suits, and a firm turn-back point. Cruise 6,500 ft. Make landfall on the south-east coast of Iceland near the Berufjörður fjord. Djúpivogur is a short gravel strip by the fjord with mountains close by; inspect the surface from the air before landing.",
+        "uk": "**Записник, сторінка 8 — Острів тупиків і довгий стрибок.** Фарерський облік належить Мюкінесу, найзахіднішому острову, де крихітне село з дерновими дахами ділить скелі з тисячами тупиків, а на острівці за ним гніздяться олуші. Підрахунок Мораг тут — найкращий за всю подорож. Далі найдовший етап: майже 250 миль океану на північний захід до Ісландії. Руарі згадує, що нормани міряли цей переліт днями при попутному вітрі; для них це три години при доброму прогнозі. Нарешті над фіордами з'являються засніжені гори східної Ісландії, і вони сідають на гравій у Д'юпівоґурі.\n\n*Навігація:* з Воара на захід, пройдіть Мюкінес на 1500 футів, тоді курс на північний захід — близько 240 миль над відкритим океаном. Правила ті самі, що й минулого разу: план польоту, пліт, гідрокостюми й чітка точка повернення. Крейсерська 6500 футів. Вийдіть до південно-східного узбережжя Ісландії біля фіорду Берюфьордюр. Д'юпівоґур — коротка гравійна смуга біля фіорду, гори зовсім близько; перед посадкою огляньте покриття з повітря."
+      }
+    },
+    {
+      "from": "BIDV",
+      "to": "BISL",
+      "via": [
+        {
+          "name": { "en": "Jökulsárlón glacier lagoon", "uk": "Льодовикова лагуна Йокюльсаурлоун" },
+          "lat": 64.0484,
+          "lon": -16.1795
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 9 — Ice on the water.** South-west of Djúpivogur the coast runs under Vatnajökull, the largest ice cap in Iceland, whose outlet glaciers creep down almost to the sea. At Jökulsárlón the Breiðamerkurjökull glacier calves icebergs into a lagoon, and they drift slowly out to the ocean past seals and arctic terns. Morag counts the great skuas nesting on the black sand plains between the glacier rivers. The leg ends at Skaftafell, a green oasis of birch woods under the ice, with the Svartifoss waterfall falling between columns of black basalt.\n\n*Navigation:* fly south-west along the coast from Djúpivogur past the Vestrahorn mountain and Höfn at 3,000 ft. Continue along the edge of Vatnajökull to Jökulsárlón and circle the lagoon at 1,500 ft. Then follow the coastal sand plains west to Skaftafell; Öræfajökull, Iceland's highest mountain, rises to the north-east, so pass beside it, not over it. Skaftafell is a gravel strip on the sandur; gusty katabatic winds flow down from the glacier.",
+        "uk": "**Записник, сторінка 9 — Лід на воді.** На південний захід від Д'юпівоґура узбережжя тягнеться під Ватнайокюдлем, найбільшою льодовою шапкою Ісландії, чиї льодовики-язики сповзають мало не до моря. У Йокюльсаурлоуні льодовик Брейдамеркюрйокюдль відколює айсберги в лагуну, і вони повільно дрейфують до океану повз тюленів і полярних крячків. Мораг рахує великих поморників, що гніздяться на чорних піщаних рівнинах між льодовиковими річками. Етап закінчується в Скафтафеллі, зеленій оазі березових гаїв під льодом, де водоспад Свартіфосс падає між колонами чорного базальту.\n\n*Навігація:* з Д'юпівоґура на південний захід уздовж узбережжя повз гору Вестрагорн і Гебн на 3000 футів. Далі краєм Ватнайокюдля до Йокюльсаурлоуна, зробіть коло над лагуною на 1500 футів. Потім прибережними піщаними рівнинами на захід до Скафтафелля; на північному сході здіймається Ерайвайокюдль, найвища гора Ісландії, — обходьте її збоку, не над нею. Скафтафелль — гравійна смуга на піщаній рівнині; з льодовика спадають поривчасті стокові вітри."
+      }
+    },
+    {
+      "from": "BISL",
+      "to": "BIVM",
+      "via": [
+        {
+          "name": { "en": "Reynisdrangar sea stacks, Vík", "uk": "Кекури Рейнісдрангар, Вік" },
+          "lat": 63.4045,
+          "lon": -19.0446
+        },
+        {
+          "name": { "en": "Skógafoss", "uk": "Водоспад Скоугафосс" },
+          "lat": 63.5297,
+          "lon": -19.5139,
+          "q": "Q1130718"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 10 — The island that burned.** West of Skaftafell lies the great black lava field of Eldhraun and then Vík, with the basalt sea stacks of Reynisdrangar standing offshore. Puffins nest on the cliffs of Dyrhólaey nearby. Past the Skógafoss waterfall the leg turns out to sea, to the Westman Islands. In January 1973 a new volcano, Eldfell, opened on the edge of the town on Heimaey; the people were evacuated by boat in a single night, and the town was saved partly by spraying seawater on the advancing lava. Today Heimaey holds one of the largest puffin colonies in the world. To the south-west lies Surtsey, an island born from the sea in 1963.\n\n*Navigation:* fly west along the south coast from Skaftafell at 3,000 ft, keeping the Mýrdalsjökull ice cap (over the Katla volcano) well to your right. Pass the Reynisdrangar stacks offshore at 1,500 ft and the Skógafoss falls, then cross about 15 NM of sea to Heimaey. Vestmannaeyjar airport lies on the island between steep hills; expect strong turbulence and sudden gusts.",
+        "uk": "**Записник, сторінка 10 — Острів, що горів.** На захід від Скафтафелля лежить велике чорне лавове поле Ельдгройн, а далі Вік і базальтові кекури Рейнісдрангар у морі. Неподалік, на скелях Дирголаея, гніздяться тупики. За водоспадом Скоугафосс етап повертає в море, до Вестманнових островів. У січні 1973 року на околиці міста на Геймаеї розкрився новий вулкан, Ельдфедль; мешканців за одну ніч вивезли човнами, а місто врятували, зокрема, тим, що поливали морською водою лаву, яка наступала. Сьогодні на Геймаеї — одна з найбільших колоній тупиків у світі. На південному заході лежить Сюртсей, острів, що народився з моря 1963 року.\n\n*Навігація:* із Скафтафелля на захід уздовж південного узбережжя на 3000 футів, лишаючи льодову шапку Мірдальсйокюдль (над вулканом Катла) далеко праворуч. Пройдіть кекури Рейнісдрангар над морем на 1500 футів і водоспад Скоугафосс, тоді близько 15 миль над морем до Геймаея. Аеропорт Вестманнаейяр лежить на острові між крутими пагорбами; чекайте сильної турбулентності й раптових поривів."
+      }
+    },
+    {
+      "from": "BIVM",
+      "to": "BIRK",
+      "via": [
+        {
+          "name": { "en": "Þingvellir and Öxarárfoss", "uk": "Тінґветлір і водоспад Ексараурфосс" },
+          "lat": 64.2658,
+          "lon": -21.118,
+          "q": "Q307675"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 11 — The parliament in the rift.** The Norse who settled Iceland met in 930 at Þingvellir to found the Althing, one of the oldest parliaments in the world. They gathered in a valley where the North American and Eurasian plates are pulling apart, and from the air the rift is plain to see: long cracks in the lava running north-east, with the river Öxará falling over the edge as a waterfall and the lake of Þingvallavatn beyond. Morag has no birds to count here, only history. Then west to Reykjavík, which by tradition takes its name from the steam the first settler saw rising from hot springs.\n\n*Navigation:* return to the mainland from Heimaey and fly north over the Landeyjar plains and the farmland around Selfoss at 2,500 ft, keeping Hekla well to the east. Climb to 3,500 ft over the Hengill hills to Þingvellir and circle the rift valley. Then fly west over the moorland to Reykjavík (contact Reykjavík Tower early). The domestic airport lies in the middle of the city beside the bay.",
+        "uk": "**Записник, сторінка 11 — Парламент у розломі.** Нормани, що заселили Ісландію, 930 року зібралися в Тінґветлірі й заснували Альтинг, один із найстаріших парламентів світу. Вони сходилися в долині, де Північноамериканська та Євразійська плити розходяться, і з повітря розлом добре видно: довгі тріщини в лаві тягнуться на північний схід, річка Ексаура зривається з краю водоспадом, а за ним лежить озеро Тінґветлаватн. Птахів, щоб рахувати, тут немає — лише історія. Далі на захід до Рейк'явіка, який, за переказом, отримав ім'я від пари, що її перший поселенець побачив над гарячими джерелами.\n\n*Навігація:* поверніться з Геймаея на суходіл і летіть на північ над рівнинами Ландейяр і полями довкола Селфосса на 2500 футів, лишаючи Геклу далеко на сході. Наберіть 3500 футів над пагорбами Генгітль до Тінґветліра й зробіть коло над рифтовою долиною. Далі на захід над вересовищами до Рейк'явіка (завчасно вийдіть на зв'язок із вежею Рейк'явіка). Внутрішній аеропорт лежить посеред міста біля затоки."
+      }
+    },
+    {
+      "from": "BIRK",
+      "to": "BIRF",
+      "via": [
+        {
+          "name": { "en": "Snæfellsjökull", "uk": "Снайфедльсйокюдль" },
+          "lat": 64.8071,
+          "lon": -23.7762,
+          "q": "Q1315012"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 12 — The door to the centre of the Earth.** The last page belongs to Snæfellsjökull, the glacier-capped volcano at the tip of its peninsula, visible from Reykjavík across the bay on a clear day. Jules Verne chose its crater as the entrance in *Journey to the Centre of the Earth*. Below the mountain the cliffs of Snæfellsnes are full of kittiwakes and fulmars, and the census ends where it began, with a white rock full of birds. Morag closes the notebook at Rif, a fishing village at the foot of the glacier, with a count from the Firth of Forth to the edge of the Arctic, and Ruairidh starts planning the long way home.\n\n*Navigation:* depart Reykjavík north-west across Faxaflói bay (about 30 NM of water; cruise 4,500 ft) to the south coast of Snæfellsnes, then follow the coast west. Pass Snæfellsjökull on its southern and western side, keeping clear of the summit (1,446 m) and the cloud that often caps it, and round the tip of the peninsula to Rif. The runway lies between the village and the sea; expect strong, gusty winds off the mountain.",
+        "uk": "**Записник, сторінка 12 — Двері до центру Землі.** Остання сторінка належить Снайфедльсйокюдлю — вулкану під льодовою шапкою на краю свого півострова, якого ясного дня видно з Рейк'явіка через затоку. Саме його кратер Жуль Верн обрав входом у «Подорожі до центру Землі». Під горою скелі Снайфедльснесу повні моївок і глупаків, і перепис закінчується там, де почався, — білою скелею, повною птахів. Мораг закриває записник у Ріфі, рибальському селищі біля підніжжя льодовика, з підрахунком від Ферт-оф-Форту до краю Арктики, а Руарі починає планувати довгу дорогу додому.\n\n*Навігація:* з Рейк'явіка на північний захід через затоку Фахафлоуї (близько 30 миль над водою; крейсерська 4500 футів) до південного берега Снайфедльснесу, далі вздовж берега на захід. Обійдіть Снайфедльсйокюдль із південного й західного боку, тримаючись далеко від вершини (1446 м) і хмари, що часто її вкриває, і обігніть край півострова до Ріфа. Смуга лежить між селищем і морем; чекайте сильного поривчастого вітру з гори."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bass_Rock",
+    "https://en.wikipedia.org/wiki/Mousa_Broch",
+    "https://en.wikipedia.org/wiki/Eldfell",
+    "https://en.wikipedia.org/wiki/Althing"
+  ]
+}

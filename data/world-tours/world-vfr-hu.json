@@ -1,0 +1,237 @@
+{
+  "id": "world-vfr-hu",
+  "countries": ["HU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Hungary: The Cello in the Back Seat",
+    "uk": "Угорщина: Віолончель на задньому сидінні"
+  },
+  "summary": {
+    "en": "A string quartet is booked for ten summer concerts across Hungary, and its cellist, a private pilot, refuses to put her instrument on a bus. Ten legs from the Danube Bend to the plains, the lakes and the palace where Haydn wrote his symphonies, ending under the dome of Esztergom.",
+    "uk": "Струнний квартет має десять літніх концертів по всій Угорщині, а його віолончелістка, приватна пілотеса, відмовляється везти свій інструмент автобусом. Десять етапів від Дунайської луки до рівнин, озер і палацу, де Гайдн писав свої симфонії, з фіналом під куполом Естергома."
+  },
+  "story": {
+    "en": "The Danubia Quartet has a problem that every string quartet knows: three of its instruments fit under a seat, and the fourth is a cello. For years Réka Fehér bought it a ticket of its own on trains and buses, strapped it into the seat beside her and listened to the jokes. Then she learned to fly. This summer the quartet is booked for ten concerts across Hungary, in castles, churches, wine cellars and town squares, and Réka has decided that she and the cello will travel by air. The violinists and the viola player take the car and bet on who arrives first.\n\nHer aircraft is a small four-seater. The cello rides in the back seat, belted in, in its hard white case, and Réka swears it hums when the engine reaches cruise power.\n\nThe programme follows the country's own music. The tour starts in Budapest and climbs to the Danube Bend, then turns east to the castle of Eger and the vineyards of Tokaj. It crosses the great plain of the Hortobágy, where the cranes gather in autumn, and comes down to Kecskemét, the birthplace of Zoltán Kodály, and to Szeged by the Tisza. In the south-west wait the Mediterranean light of Pécs and the long blue water of Lake Balaton. Near the Austrian border lies the palace of Eszterháza, where Joseph Haydn spent many years as Kapellmeister to the Esterházy princes. The last concert is the biggest of all: the basilica of Esztergom, for which Franz Liszt wrote a Mass in 1856.\n\nFly the ten concerts in order. Each briefing tells you what is on the music stand that evening and how to get there before the others.",
+    "uk": "Квартет «Данубія» має проблему, знайому кожному струнному квартету: три його інструменти поміщаються під сидінням, а четвертий — віолончель. Роками Река Фегер купувала їй окремий квиток у потягах і автобусах, пристібала на сусідньому сидінні й вислуховувала жарти. А тоді навчилася літати. Цього літа квартет має десять концертів по всій Угорщині — у замках, церквах, винних льохах і на міських площах, — і Река вирішила, що вони з віолончеллю подорожуватимуть повітрям. Скрипалі й альтист їдуть машиною і закладаються, хто приїде першим.\n\nЇї літак — невеликий чотиримісник. Віолончель їде на задньому сидінні, пристебнута, у твердому білому футлярі, і Река присягається, що та гуде, коли двигун виходить на крейсерський режим.\n\nПрограма йде за музикою самої країни. Тур починається в Будапешті й підіймається до Дунайської луки, тоді повертає на схід до Егерського замку й виноградників Токаю. Він перетинає велику рівнину Гортобадь, де восени збираються журавлі, і спускається до Кечкемета, де народився Золтан Кодаї, та до Сегеда над Тисою. На південному заході чекають середземноморське світло Печа й довга блакитна вода Балатона. Біля австрійського кордону стоїть палац Естергаза, де Йозеф Гайдн багато років служив капельмейстером у князів Естергазі. Останній концерт — найбільший: базиліка Естергома, для освячення якої Ференц Ліст 1856 року написав месу.\n\nЛетіть десять концертів по черзі. Кожен брифінг розповідає, що того вечора стоїть на пюпітрі і як дістатися туди раніше за інших."
+  },
+  "legs": [
+    {
+      "from": "LHBS",
+      "to": "LHER",
+      "via": [
+        {
+          "name": { "en": "Matthias Church, Buda", "uk": "Церква Матяша, Буда" },
+          "lat": 47.5019,
+          "lon": 19.0342,
+          "q": "Q493133"
+        },
+        {
+          "name": { "en": "Visegrád Citadel", "uk": "Вишеградська цитадель" },
+          "lat": 47.7936,
+          "lon": 18.9817
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 1 — Overture on the Danube.** The tour opens with a morning departure from Budaörs, the old grass airfield on the western edge of Budapest. Réka climbs over the Buda hills and passes the roofs of Matthias Church, its coloured tiles bright in the sun, and the long palace on Castle Hill. North of the city the Danube swings round the Danube Bend between wooded hills. High on a rock above the river stands the citadel of Visegrád, where in 1335 the kings of Hungary, Poland and Bohemia met for a famous congress. Then east over the Mátra hills to Eger, where the first concert is in the courtyard of the castle.\n\n*Navigation:* depart Budaörs and stay outside Budapest's controlled airspace or follow the published VFR routes with clearance. Fly north along the Danube to Visegrád, then east-north-east over the Börzsöny and Mátra foothills to Eger. Cruise 2,500 ft, 3,500 ft over the Mátra. Eger has an 800 m grass runway south of the town, with hills to the north.",
+        "uk": "**Концерт 1 — Увертюра над Дунаєм.** Тур відкривається ранковим вильотом із Будаерша — старого ґрунтового аеродрому на західному краю Будапешта. Река набирає висоту над Будайськими горами й минає дахи церкви Матяша з барвистою черепицею, що сяє на сонці, і довгий палац на Замковій горі. На північ від міста Дунай робить широку петлю — Дунайську луку — між лісистими пагорбами. Високо на скелі над рікою стоїть Вишеградська цитадель, де 1335 року відбувся відомий з'їзд королів Угорщини, Польщі й Чехії. Далі на схід над горами Матра до Егера, де перший концерт звучатиме на подвір'ї замку.\n\n*Навігація:* вилітайте з Будаерша і тримайтеся поза контрольованим простором Будапешта або йдіть опублікованими ПВП-маршрутами з дозволом. Летіть на північ уздовж Дунаю до Вишеграда, тоді на схід-північний схід над передгір'ями Бержені й Матри до Егера. Крейсерська висота 2500 футів, 3500 футів над Матрою. В Егері ґрунтова смуга 800 м на південь від міста, на півночі — пагорби."
+      }
+    },
+    {
+      "from": "LHER",
+      "to": "LHNY",
+      "via": [
+        {
+          "name": { "en": "Diósgyőr Castle, Miskolc", "uk": "Замок Діошдьйор, Мішкольц" },
+          "lat": 48.0972,
+          "lon": 20.6889,
+          "q": "Q647886"
+        },
+        {
+          "name": { "en": "Tokaj and its hill", "uk": "Токай і його гора" },
+          "lat": 48.1167,
+          "lon": 21.4083
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 2 — Allegro among the vines.** Last night's concert ended late: Eger Castle still remembers the siege of 1552, when István Dobó and a small garrison held it against a far larger Ottoman army, and the audience would not let the quartet go without an encore. This morning Réka flies north-east past the four towers of Diósgyőr Castle at Miskolc, then over the hills of the Zemplén to Tokaj. Here, where the Bodrog meets the Tisza, volcanic slopes give the sweet aszú wine that made the region famous; the wine landscape has been a UNESCO World Heritage site since 2002. Tonight's concert is in a cellar cut into the hill. The cello case smells of oak for days afterwards.\n\n*Navigation:* from Eger fly north-east along the southern edge of the Bükk hills to Miskolc and Diósgyőr, then east to the hill of Tokaj at the meeting of the rivers. Turn south-east across the plain to Nyíregyháza. Cruise 3,000 ft, keeping clear of the Bükk summits. Nyíregyháza has a 1,000 m paved runway south of the city.",
+        "uk": "**Концерт 2 — Алегро серед виноградників.** Учорашній концерт закінчився пізно: Егерський замок досі пам'ятає облогу 1552 року, коли Іштван Добо з невеликим гарнізоном утримав його проти значно більшого османського війська, і публіка не відпускала квартет без біса. Цього ранку Река летить на північний схід повз чотири вежі замку Діошдьйор у Мішкольці, а тоді над пагорбами Земплена до Токаю. Тут, де Бодрог впадає в Тису, вулканічні схили дають солодке вино асу, що прославило край; винний краєвид Токаю з 2002 року належить до Світової спадщини ЮНЕСКО. Сьогоднішній концерт — у льоху, вирубаному в горі. Футляр віолончелі ще кілька днів пахне дубом.\n\n*Навігація:* з Егера летіть на північний схід уздовж південного краю гір Бюкк до Мішкольца й Діошдьйора, далі на схід до гори Токай при злитті річок. Звідти на південний схід над рівниною до Ньїредьгази. Крейсерська висота 3000 футів, подалі від вершин Бюкка. У Ньїредьгазі смуга з твердим покриттям 1000 м на південь від міста."
+      }
+    },
+    {
+      "from": "LHNY",
+      "to": "LHSS",
+      "via": [
+        {
+          "name": { "en": "St Anne's Cathedral, Debrecen", "uk": "Собор Святої Анни, Дебрецен" },
+          "lat": 47.5269,
+          "lon": 21.63,
+          "q": "Q1296238"
+        },
+        {
+          "name": { "en": "Nine-Arch Bridge, Hortobágy", "uk": "Дев'ятиарковий міст, Гортобадь" },
+          "lat": 47.5822,
+          "lon": 21.1513
+        },
+        {
+          "name": { "en": "Lake Tisza", "uk": "Тисо-озеро" },
+          "lat": 47.6,
+          "lon": 20.6667,
+          "q": "Q1072359"
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 3 — Adagio for the great plain.** No hills today, only the sky. Réka passes Debrecen, the great town of the east, and then the land opens into the Hortobágy, the largest natural grassland of Central Europe and Hungary's first national park. Grey long-horned cattle and racka sheep with spiral horns graze around the old stone Nine-Arch Bridge, and in autumn tens of thousands of cranes rest on the fishponds. West of the puszta lies Lake Tisza, a broad reservoir on the river, full of islands, reeds and backwaters. The evening concert in Szolnok is an adagio programme, and the cellist plays it with the plain still in her eyes.\n\n*Navigation:* fly south from Nyíregyháza to Debrecen; stay clear of Debrecen airport's controlled airspace. Turn west over the Hortobágy, find the Nine-Arch Bridge on the main road, then cross Lake Tisza and follow the river south-west to Szolnok. Cruise 2,000 ft; keep at least 1,000 ft over the bird reserves. Szolnok Szandaszőlős is a grass airfield south-east of the city; the military air base lies close by, so check its activity.",
+        "uk": "**Концерт 3 — Адажіо для великої рівнини.** Сьогодні ніяких пагорбів — тільки небо. Река минає Дебрецен, велике місто сходу, а далі земля розкривається в Гортобадь — найбільший природний степ Центральної Європи й перший національний парк Угорщини. Сіра довгорога худоба й вівці ракка зі спіральними рогами пасуться довкола старого кам'яного Дев'ятиаркового мосту, а восени на рибних ставках відпочивають десятки тисяч журавлів. На захід від пусти лежить Тисо-озеро — широке водосховище на річці, повне острівців, очеретів і проток. Вечірній концерт у Сольноку — програма адажіо, і віолончелістка грає її, ще бачачи перед собою рівнину.\n\n*Навігація:* з Ньїредьгази летіть на південь до Дебрецена, тримаючись поза контрольованим простором його аеропорту. Поверніть на захід над Гортобадем, знайдіть Дев'ятиарковий міст на головній дорозі, тоді перетніть Тисо-озеро й ідіть уздовж ріки на південний захід до Сольнока. Крейсерська висота 2000 футів, щонайменше 1000 футів над пташиними заказниками. Сольнок-Сандасевлеш — ґрунтовий аеродром на південний схід від міста; поруч військова авіабаза, тож перевірте її активність."
+      }
+    },
+    {
+      "from": "LHSS",
+      "to": "LHUD",
+      "via": [
+        {
+          "name": { "en": "Kecskemét town centre", "uk": "Центр Кечкемета" },
+          "lat": 46.907,
+          "lon": 19.692
+        },
+        {
+          "name": { "en": "Votive Church of Szeged", "uk": "Вотивна церква Сегеда" },
+          "lat": 46.249,
+          "lon": 20.1492,
+          "q": "Q897812"
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 4 — Kodály's town.** A detour for the heart. Zoltán Kodály, the composer who collected thousands of Hungarian folk songs and taught a whole country to sing, was born in Kecskemét in 1882. Réka circles the town's Art Nouveau centre and its ornate town hall once, a quiet salute from the cello in the back seat. Then she flies south over the sand country and orchards of the Kiskunság to Szeged on the Tisza. The city was almost destroyed by the great flood of 1879 and rebuilt with wide boulevards; the twin-towered Votive Church was promised in thanks for its rebirth. In summer the square in front of it becomes a vast open-air stage, and tonight the quartet plays there.\n\n*Navigation:* from Szolnok fly south-west to Kecskemét; the military air base east of the town has its own controlled airspace, so call it or stay clear. Continue south over the flat farmland to Szeged. Cruise 2,500 ft, 1,500 ft over the towns. Szeged has a paved 1,200 m runway on the southern edge of the city, close to the Tisza.",
+        "uk": "**Концерт 4 — Місто Кодаї.** Гак заради серця. Золтан Кодаї — композитор, який зібрав тисячі угорських народних пісень і навчив співати цілу країну, — народився в Кечкеметі 1882 року. Река один раз облітає модерновий центр міста з його вигадливою ратушею — тихе вітання від віолончелі на задньому сидінні. Потім вона летить на південь над піщаним краєм і садами Кішкуншагу до Сегеда над Тисою. Місто майже знищила велика повінь 1879 року, і його відбудували з широкими бульварами; двобаштову Вотивну церкву пообіцяли спорудити на подяку за це відродження. Улітку площа перед нею стає величезною сценою просто неба, і сьогодні квартет грає там.\n\n*Навігація:* із Сольнока летіть на південний захід до Кечкемета; військова авіабаза на схід від міста має власний контрольований простір, тож викликайте її або обходьте. Далі на південь над рівними полями до Сегеда. Крейсерська висота 2500 футів, 1500 футів над містами. У Сегеді смуга з твердим покриттям 1200 м на південному краю міста, поблизу Тиси."
+      }
+    },
+    {
+      "from": "LHUD",
+      "to": "LHOY",
+      "via": [
+        {
+          "name": { "en": "Kalocsa Cathedral", "uk": "Собор у Калочі" },
+          "lat": 46.53,
+          "lon": 18.9737,
+          "q": "Q601589"
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 5 — Red paprika, blue Danube.** Westward across the southern plain, between the two great rivers. In late summer the fields around Kalocsa turn red with paprika, and the town is famous for it as well as for its embroidery of bright flowers. Its baroque cathedral, seat of one of Hungary's oldest archbishoprics, is the landmark Réka needs before she crosses the Danube. On the far bank the river spreads into the Gemenc forest, a maze of oxbows and flooded woods where red deer and black storks live. The evening concert is in Szekszárd, a wine town on the hills above the floodplain, and the landing is at the grass field of Őcsény nearby.\n\n*Navigation:* fly west from Szeged across the plain, passing south of Kiskunhalas, to Kalocsa. Cross the Danube south-west of the town and continue over the Gemenc floodplain to Őcsény. Cruise 2,500 ft. Őcsény has a 1,200 m grass runway east of Szekszárd, on the edge of the floodplain; watch for birds near the forest.",
+        "uk": "**Концерт 5 — Червона паприка, блакитний Дунай.** На захід через південну рівнину, між двома великими ріками. Наприкінці літа поля довкола Калочі червоніють від паприки, і місто славиться нею так само, як і вишивкою з яскравих квітів. Його бароковий собор, осідок одного з найстаріших архієпископств Угорщини, — орієнтир, потрібний Реці перед перетином Дунаю. На тому березі ріка розливається лісом Геменц — лабіринтом стариць і затоплених гаїв, де живуть благородні олені й чорні лелеки. Вечірній концерт — у Сексарді, винному містечку на пагорбах над заплавою, а посадка — на ґрунтовому аеродромі Очень неподалік.\n\n*Навігація:* із Сегеда летіть на захід через рівнину, південніше від Кішкунгалаша, до Калочі. Перетніть Дунай на південний захід від міста і далі над заплавою Геменц до Оченя. Крейсерська висота 2500 футів. В Очені ґрунтова смуга 1200 м на схід від Сексарда, на краю заплави; поблизу лісу зважайте на птахів."
+      }
+    },
+    {
+      "from": "LHOY",
+      "to": "LHKV",
+      "via": [
+        {
+          "name": { "en": "Pécs Cathedral", "uk": "Печський собор" },
+          "lat": 46.0786,
+          "lon": 18.2236,
+          "q": "Q723968"
+        },
+        {
+          "name": { "en": "Kaposvár Cathedral", "uk": "Собор у Капошварі" },
+          "lat": 46.3568,
+          "lon": 17.7886,
+          "q": "Q7382957"
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 6 — The southern light.** Pécs feels like the south: fig trees, warm stone and the four towers of its cathedral on the slope of the Mecsek hills. Beneath the old town lie early Christian burial chambers with painted walls, a UNESCO World Heritage site, and in 2010 the city was a European Capital of Culture. The quartet plays a matinée there, then Réka takes the cello on north-west over the rolling hills of Somogy, past the cathedral of Kaposvár, to the small airfield of Kaposújlak for the evening concert.\n\n*Navigation:* fly south-west from Őcsény over the hills to Pécs; the Mecsek rises to about 2,000 ft just north of the city, so pass south of it and stay clear of Pécs-Pogány airport's traffic. Turn north-west to Kaposvár and land at Kaposújlak just west of the town. Cruise 3,000 ft. Kaposújlak has a short paved runway of about 650 m: plan a stabilised approach and use the full length.",
+        "uk": "**Концерт 6 — Південне світло.** Печ схожий на південь: фігові дерева, теплий камінь і чотири вежі собору на схилі гір Мечек. Під старим містом лежать ранньохристиянські поховальні камери з розписаними стінами — об'єкт Світової спадщини ЮНЕСКО, а 2010 року місто було Культурною столицею Європи. Квартет грає там денний концерт, а тоді Река везе віолончель на північний захід над хвилястими пагорбами Шомоді, повз собор у Капошварі, до маленького аеродрому Капошуйлак на вечірній концерт.\n\n*Навігація:* з Оченя летіть на південний захід над пагорбами до Печа; Мечек підіймається приблизно до 2000 футів одразу на північ від міста, тож проходьте південніше від нього й не заважайте руху аеропорту Печ-Погань. Поверніть на північний захід до Капошвара і сідайте в Капошуйлаку, одразу на захід від міста. Крейсерська висота 3000 футів. У Капошуйлаку коротка тверда смуга, близько 650 м: плануйте стабілізований захід і використовуйте всю довжину."
+      }
+    },
+    {
+      "from": "LHKV",
+      "to": "LHSA",
+      "via": [
+        {
+          "name": { "en": "Tihany Abbey", "uk": "Тиганське абатство" },
+          "lat": 46.9139,
+          "lon": 17.8894,
+          "q": "Q334331"
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 7 — The echo of Tihany.** A short hop, and the most beautiful one. North of Kaposvár the hills fall away and Lake Balaton appears, the largest lake in Central Europe, milky blue and full of white sails. Réka crosses it towards the Tihany peninsula, where the twin towers of the Benedictine abbey look down on the water. The abbey's founding charter of 1055 holds some of the oldest surviving words written in Hungarian. Tihany is also famous for its echo, and the quartet's violinist has promised to test it with a single long note. The concert is in Veszprém, the queens' town, and the landing is at the former military airfield of Szentkirályszabadja on the plateau above the lake.\n\n*Navigation:* fly north from Kaposújlak over the Somogy hills to the south shore of Balaton, cross the lake to the Tihany peninsula, then climb north over the Balaton uplands to Szentkirályszabadja. Cruise 2,500 ft; over the lake stay within gliding distance of the shore. Szentkirályszabadja has a long paved runway at about 900 ft, south of Veszprém.",
+        "uk": "**Концерт 7 — Тиганська луна.** Короткий перескок — і найкрасивіший. На північ від Капошвара пагорби відступають, і з'являється Балатон, найбільше озеро Центральної Європи, молочно-блакитне й повне білих вітрил. Река перетинає його в бік півострова Тигань, де дві вежі бенедиктинського абатства дивляться на воду. Фундаційна грамота абатства 1055 року містить одні з найдавніших збережених слів, записаних угорською. Тигань славиться й своєю луною, і скрипаль квартету пообіцяв випробувати її однією довгою нотою. Концерт — у Веспремі, місті королев, а посадка — на колишньому військовому аеродромі Сенткірайсабадья на плато над озером.\n\n*Навігація:* з Капошуйлака летіть на північ над пагорбами Шомоді до південного берега Балатона, перетніть озеро до півострова Тигань і набирайте висоту на північ над Балатонським нагір'ям до Сенткірайсабадьї. Крейсерська висота 2500 футів; над озером тримайтеся в межах планерування до берега. Сенткірайсабадья має довгу тверду смугу на висоті близько 900 футів, на південь від Веспрема."
+      }
+    },
+    {
+      "from": "LHSA",
+      "to": "LHSM",
+      "via": [
+        {
+          "name": { "en": "Sümeg Castle", "uk": "Шюмезький замок" },
+          "lat": 46.9822,
+          "lon": 17.2822,
+          "q": "Q264599"
+        },
+        {
+          "name": { "en": "Festetics Palace, Keszthely", "uk": "Палац Фештетичів, Кестгей" },
+          "lat": 46.7706,
+          "lon": 17.2417,
+          "q": "Q604953"
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 8 — Volcanoes and a library.** Along the north shore of Balaton rise strange flat-topped hills, the worn cones of ancient volcanoes, with vineyards on their slopes. Réka flies past them to Sümeg, where a castle crowns a lonely limestone hill, and then south to Keszthely at the western end of the lake. The Festetics Palace there is one of the grandest in Hungary; the family founded the Georgikon, one of Europe's first agricultural colleges, in 1797, and the palace library is lined with tens of thousands of books. Tonight's concert is in its mirrored hall, and the landing is at the airport near Hévíz, beside one of the largest thermal lakes in the world.\n\n*Navigation:* from Szentkirályszabadja fly west over the Bakony foothills and the volcanic buttes of the Tapolca basin, passing beside them, to Sümeg. Turn south to Keszthely and the western tip of Balaton, then to Hévíz-Balaton airport south of the town. Cruise 2,500 ft. Hévíz-Balaton (Sármellék) has a 2,500 m paved runway; it is quiet, but expect occasional airline traffic.",
+        "uk": "**Концерт 8 — Вулкани й бібліотека.** Уздовж північного берега Балатона здіймаються дивні пагорби з пласкими вершинами — зношені конуси давніх вулканів із виноградниками на схилах. Река пролітає повз них до Шюмега, де замок вінчає самотній вапняковий пагорб, а тоді на південь до Кестгея на західному кінці озера. Тамтешній палац Фештетичів — один із найпишніших в Угорщині; родина 1797 року заснувала Георгікон, одну з перших у Європі сільськогосподарських шкіл, а палацова бібліотека заставлена десятками тисяч книжок. Сьогоднішній концерт — у її дзеркальній залі, а посадка — в аеропорту біля Хевіза, поруч з одним із найбільших у світі термальних озер.\n\n*Навігація:* із Сенткірайсабадьї летіть на захід над передгір'ями Баконю й вулканічними останцями Тапольцької улоговини, оминаючи їх збоку, до Шюмега. Поверніть на південь до Кестгея й західного кінця Балатона, а звідти до аеропорту Хевіз-Балатон на південь від міста. Крейсерська висота 2500 футів. Хевіз-Балатон (Шармеллек) має тверду смугу 2500 м; тут тихо, але часом бувають рейси авіакомпаній."
+      }
+    },
+    {
+      "from": "LHSM",
+      "to": "LHFM",
+      "via": [
+        {
+          "name": { "en": "Szombathely Cathedral", "uk": "Собор у Сомбатгеї" },
+          "lat": 47.2313,
+          "lon": 16.6174,
+          "q": "Q583323"
+        },
+        {
+          "name": { "en": "Esterházy Palace, Fertőd", "uk": "Палац Естергазі, Фертед" },
+          "lat": 47.6183,
+          "lon": 16.8711
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 9 — Haydn's palace.** For a string quartet, this is a pilgrimage. Réka flies north along the Austrian border, over the green hills of Zala and Vas, past the cathedral of Szombathely, the Roman Savaria. Then the flat land by Lake Fertő opens out, and in the middle of it stands the yellow palace of Eszterháza at Fertőd, often called the Hungarian Versailles. Joseph Haydn worked here for many years as Kapellmeister to Prince Nikolaus Esterházy; here in 1772 he wrote the *Farewell* Symphony, in which the musicians leave the stage one by one as a hint to the prince that they wanted to go home. The quartet plays Haydn tonight, of course, in the palace's concert hall.\n\n*Navigation:* fly north-west from Hévíz over the hills to Szombathely, then north across the farmland, staying inside Hungary close to the border, to Fertőd. The palace lies just west of the town; the airfield of Fertőszentmiklós is a couple of miles to the south. Cruise 2,500 ft. Fertőszentmiklós has a paved runway of about 1,000 m on flat ground.",
+        "uk": "**Концерт 9 — Палац Гайдна.** Для струнного квартету це паломництво. Река летить на північ уздовж австрійського кордону, над зеленими пагорбами Зали й Вашу, повз собор у Сомбатгеї, римській Саварії. Далі розкривається рівнина біля озера Фертьо, а посеред неї стоїть жовтий палац Естергаза у Фертеді, який часто називають угорським Версалем. Йозеф Гайдн багато років працював тут капельмейстером у князя Миколая Естергазі; саме тут 1772 року він написав «Прощальну» симфонію, у якій музиканти один за одним залишають сцену — натяк князеві, що їм час додому. Сьогодні квартет, звісно, грає Гайдна — у концертній залі палацу.\n\n*Навігація:* з Хевіза летіть на північний захід над пагорбами до Сомбатгея, тоді на північ над полями, тримаючись в Угорщині поблизу кордону, до Фертеда. Палац — одразу на захід від містечка; аеродром Фертесентміклош — за пару миль на південь. Крейсерська висота 2500 футів. У Фертесентміклоші тверда смуга близько 1000 м на рівній місцевості."
+      }
+    },
+    {
+      "from": "LHFM",
+      "to": "LHEM",
+      "via": [
+        {
+          "name": { "en": "Győr Basilica", "uk": "Базиліка в Дьйорі" },
+          "lat": 47.689,
+          "lon": 17.6313,
+          "q": "Q1030709"
+        },
+        {
+          "name": { "en": "Pannonhalma Archabbey", "uk": "Архіабатство Паннонгалма" },
+          "lat": 47.5528,
+          "lon": 17.7611,
+          "q": "Q936285"
+        },
+        {
+          "name": { "en": "Esztergom Basilica", "uk": "Естергомська базиліка" },
+          "lat": 47.7989,
+          "lon": 18.7364,
+          "q": "Q991832"
+        }
+      ],
+      "briefing": {
+        "en": "**Concert 10 — Finale under the dome.** The last leg follows the Danube's old road east. At Győr, where three rivers meet, Réka passes the basilica on Chapter Hill, then turns to the hilltop archabbey of Pannonhalma, founded by Benedictine monks in 996 and a UNESCO World Heritage site. The Danube appears on the left, and at the end of the leg the great green dome of Esztergom Basilica rises above the river, the largest church in Hungary. For its consecration in 1856 Franz Liszt wrote and conducted his *Esztergom Mass*. Tonight the quartet plays beneath that dome. The car arrives forty minutes after the aeroplane; the cello wins the bet.\n\n*Navigation:* from Fertőszentmiklós fly east to Győr, staying clear of Győr-Pér airport, then south-east to Pannonhalma on its hill. Turn east-north-east over the Bakony foothills and the Gerecse to the Danube at Esztergom. Do not cross into Slovakia on the north bank. Cruise 2,500 ft. Esztergom has a 1,000 m grass runway south of the town, close to the river.",
+        "uk": "**Концерт 10 — Фінал під куполом.** Останній етап іде давнім шляхом Дунаю на схід. У Дьйорі, де сходяться три річки, Река минає базиліку на Капітульній горі, тоді повертає до архіабатства Паннонгалма на вершині пагорба — його заснували ченці-бенедиктинці 996 року, нині це об'єкт Світової спадщини ЮНЕСКО. Ліворуч з'являється Дунай, а наприкінці етапу над рікою постає величезний зелений купол Естергомської базиліки — найбільшого храму Угорщини. Для її освячення 1856 року Ференц Ліст написав і продиригував свою «Естергомську месу». Сьогодні квартет грає під цим куполом. Машина приїжджає через сорок хвилин після літака; парі виграє віолончель.\n\n*Навігація:* із Фертесентміклоша летіть на схід до Дьйора, оминаючи аеропорт Дьйор-Пер, тоді на південний схід до Паннонгалми на пагорбі. Поверніть на схід-північний схід над передгір'ями Баконю й Герече до Дунаю біля Естергома. Не перетинайте кордон зі Словаччиною на північному березі. Крейсерська висота 2500 футів. В Естергомі ґрунтова смуга 1000 м на південь від міста, поблизу річки."
+      }
+    }
+  ],
+  "sources": []
+}

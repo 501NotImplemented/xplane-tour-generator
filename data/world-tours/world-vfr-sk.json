@@ -1,0 +1,225 @@
+{
+  "id": "world-vfr-sk",
+  "countries": ["SK"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Slovakia: Ten Telescopes for the General's Stars",
+    "uk": "Словаччина: Десять телескопів для зірок генерала"
+  },
+  "summary": {
+    "en": "A retired physics teacher from Bratislava has restored ten old telescopes and flies them, one by one, to school astronomy clubs across Slovakia. Ten legs from the Danube to the dark skies of the far east, past castles, mining towns and the peaks of the High Tatras, in honour of the astronomer-aviator Milan Rastislav Štefánik.",
+    "uk": "Фізичка на пенсії з Братислави відреставрувала десять старих телескопів і розвозить їх літаком, один за одним, шкільним астрономічним гурткам по всій Словаччині. Десять етапів від Дунаю до темного неба на крайньому сході — повз замки, гірничі містечка й вершини Високих Татр, на честь астронома й авіатора Мілана Растислава Штефаника."
+  },
+  "story": {
+    "en": "For thirty years Katarína Benková taught physics in a Bratislava grammar school, and for thirty years she ran its astronomy club on the roof. When she retired, the club's old telescopes were about to be thrown away. She took them home instead — ten of them, brass and black enamel, some older than she was — and spent two winters in her garage cleaning mirrors, regrinding eyepieces and repainting tubes.\n\nNow they are ready, and each has a new owner: a school club somewhere in Slovakia that has no telescope of its own. Katarína could send them by courier. She does not. She has had a pilot's licence since she was twenty-five, and she wants to hand each telescope over herself, show the children how to find Saturn, and fly on.\n\nHer club was always named after Milan Rastislav Štefánik, the astronomer who became an aviator and a general, one of the founders of Czechoslovakia, who died in an air crash near Bratislava on 4 May 1919, just short of his thirty-ninth birthday. Bratislava's airport carries his name, and his white tomb stands on the hill of Bradlo in the west of the country. Katarína's route starts with him.\n\nFrom the Danube she flies north past castles on every hilltop, through the valleys of central Slovakia and the old mining towns, under the granite wall of the High Tatras and on to the east, to the edge of the Carpathian beech forests, where the sky at night is darker than almost anywhere in Europe. Each leg is one telescope delivered. Fly them in order, and at the end look up.",
+    "uk": "Тридцять років Катаріна Бенкова викладала фізику в братиславській гімназії і тридцять років вела на її даху астрономічний гурток. Коли вона пішла на пенсію, старі телескопи гуртка збиралися викинути. Натомість вона забрала їх додому — десять штук, латунних, у чорній емалі, деякі старші за неї саму, — і дві зими просиділа в гаражі, чистячи дзеркала, перешліфовуючи окуляри й перефарбовуючи труби.\n\nТепер вони готові, і кожен має нового власника — шкільний гурток десь у Словаччині, що не має власного телескопа. Катаріна могла б відправити їх кур'єром. Але не відправляє. Пілотське посвідчення вона має з двадцяти п'яти років і хоче вручити кожен телескоп сама, показати дітям, як знайти Сатурн, — і летіти далі.\n\nЇї гурток завжди носив ім'я Мілана Растислава Штефаника — астронома, що став авіатором і генералом, одного із засновників Чехословаччини, який загинув в авіакатастрофі біля Братислави 4 травня 1919 року, трохи не доживши до тридцяти дев'яти. Його ім'я носить аеропорт Братислави, а його біла гробниця стоїть на пагорбі Брадло на заході країни. Катаринин маршрут починається з нього.\n\nВід Дунаю вона летить на північ повз замки на кожному пагорбі, долинами центральної Словаччини й старими гірничими містечками, під гранітною стіною Високих Татр і далі на схід — до краю карпатських букових пралісів, де нічне небо темніше, ніж майже будь-де в Європі. Кожен етап — один доставлений телескоп. Пролетіть їх по черзі, а наприкінці подивіться вгору."
+  },
+  "legs": [
+    {
+      "from": "XLZ0004",
+      "to": "LZHL",
+      "via": [
+        {
+          "name": { "en": "Bratislava Castle", "uk": "Братиславський град" },
+          "lat": 48.1422,
+          "lon": 17.1,
+          "q": "Q593311"
+        },
+        {
+          "name": { "en": "Devín Castle", "uk": "Замок Девін" },
+          "lat": 48.1739,
+          "lon": 16.9781,
+          "q": "Q830976"
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 1 — Where the rivers meet.** The first telescope, the smallest, goes to a school in Holíč on the Morava river. Katarína takes off from the grass strip at Kvetoslavov on the Rye Island, the great flat island of the Danube, and turns west to say goodbye to her city: Bratislava Castle, the white square block with four corner towers above the river, and the old town below it. Then Devín, the ruined castle on a cliff where the Morava flows into the Danube, a place guarded since ancient times. From there she simply follows the Morava north, the border river, to Holíč.\n\n*Navigation:* north-west from Kvetoslavov across the Danube lowland to Bratislava; stay clear of the Bratislava airport control zone or ask for a crossing, and pass the castle at 2,000 ft. Continue west along the Danube to Devín, then north along the Morava valley — the river is the Austrian, later Czech, border: keep east of it. Cruise 2,000 ft. Holíč has a long grass runway on the plain.",
+        "uk": "**Телескоп № 1 — Де зустрічаються ріки.** Перший телескоп, найменший, їде до школи в Голічі на Мораві. Катаріна злітає з трав'яної смуги в Кветославові на Житньому острові — великому пласкому острові Дунаю — і повертає на захід, щоб попрощатися зі своїм містом: Братиславський град, білий квадратний масив із чотирма кутовими вежами над рікою, і старе місто під ним. Далі Девін — руїни замку на скелі там, де Морава впадає в Дунай, місце, яке стерегли ще з давніх часів. Звідти вона просто йде вздовж Морави на північ, прикордонною рікою, до Голіча.\n\n*Навігація:* із Кветославова на північний захід над Придунайською низовиною до Братислави; оминайте контрольовану зону аеропорту або запросіть перетин і пройдіть над замком на 2000 футах. Далі на захід уздовж Дунаю до Девіна, тоді на північ долиною Морави — ріка є кордоном з Австрією, а далі з Чехією: тримайтеся східніше неї. Крейсерська висота 2000 футів. У Голічі довга трав'яна смуга на рівнині."
+      }
+    },
+    {
+      "from": "LZHL",
+      "to": "LZTN",
+      "via": [
+        {
+          "name": { "en": "Štefánik's tomb on Bradlo", "uk": "Гробниця Штефаника на Брадлі" },
+          "lat": 48.6617,
+          "lon": 17.4733
+        },
+        {
+          "name": { "en": "Čachtice Castle", "uk": "Чахтицький замок" },
+          "lat": 48.7247,
+          "lon": 17.7608,
+          "q": "Q612364"
+        },
+        {
+          "name": { "en": "Trenčín Castle", "uk": "Тренчинський град" },
+          "lat": 48.8942,
+          "lon": 18.0447,
+          "q": "Q678465"
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 2 — The white tomb.** This leg is a pilgrimage. Over the Little Carpathians lies Bradlo, a lone hill above the village of Košariská where Štefánik was born in 1880. On its top stands his tomb, designed by the architect Dušan Jurkovič and unveiled in 1928: a white terraced mound with four tall obelisks, visible from far away. Katarína circles it once with the wings level. Then past the ruins of Čachtice, the castle of dark legends about Countess Elizabeth Báthory, who spent her last years confined there, to Trenčín, whose castle rock carries a Roman inscription from the year 179. The telescope goes to a school beneath the castle.\n\n*Navigation:* east from Holíč over the low hills of Záhorie, then across the ridge of the Little Carpathians (about 2,500 ft) to Bradlo, the hill with the white monument on top. Continue east over the Váh valley to the ruins of Čachtice on the edge of the hills, then north-east up the Váh to Trenčín. Cruise 3,000 ft. Trenčín's long paved runway lies beside the Váh, south-west of the castle.",
+        "uk": "**Телескоп № 2 — Біла гробниця.** Цей етап — паломництво. За Малими Карпатами лежить Брадло, самотній пагорб над селом Кошаріска, де 1880 року народився Штефаник. На його вершині стоїть гробниця, спроєктована архітектором Душаном Юрковичем і відкрита 1928 року: білий терасовий курган із чотирма високими обелісками, видний здалеку. Катаріна робить над нею одне коло з рівними крилами. Далі повз руїни Чахтиць — замку похмурих легенд про графиню Єлизавету Баторі, яка провела там під вартою свої останні роки, — до Тренчина, на чиїй замковій скелі збереглося римський напис 179 року. Телескоп їде до школи під замком.\n\n*Навігація:* з Голіча на схід над невисокими пагорбами Загор'я, далі через хребет Малих Карпат (близько 2500 футів) до Брадла — пагорба з білим пам'ятником на вершині. Тримайте на схід через долину Вагу до руїн Чахтиць на краю пагорбів, далі на північний схід угору Вагом до Тренчина. Крейсерська висота 3000 футів. Довга бетонна смуга Тренчина лежить біля Вагу, на південний захід від замку."
+      }
+    },
+    {
+      "from": "LZTN",
+      "to": "LZNI",
+      "via": [
+        {
+          "name": { "en": "Beckov Castle", "uk": "Замок Бецков" },
+          "lat": 48.7908,
+          "lon": 17.8981,
+          "q": "Q1010951"
+        },
+        {
+          "name": { "en": "Nitra Castle", "uk": "Нітранський замок" },
+          "lat": 48.3183,
+          "lon": 18.0864,
+          "q": "Q577021"
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 3 — The oldest town.** Back south down the Váh, past Beckov, a ruin that seems to grow out of its white limestone cliff, and the spa town of Piešťany, to Nitra. Nitra is one of the oldest towns in Slovakia; on its castle hill stands the cathedral of St Emmeram, and above the town rises Zobor, the hill where one of the oldest monasteries in the region stood. The third telescope goes to a grammar school in the old town. It is a fine refractor with a brass tube, and the children are so excited that Katarína stays for the evening and shows them the Moon over Zobor.\n\n*Navigation:* south-west from Trenčín along the Váh valley to the cliff castle of Beckov, then south past Piešťany (its airport lies by the river — stay clear) and south-east across the Danube lowland to Nitra and its castle hill. Cruise 2,500 ft. Nitra airfield is a grass field south-east of the city; the Zobor hill (about 1,900 ft) rises just north of the town.",
+        "uk": "**Телескоп № 3 — Найстаріше місто.** Назад на південь униз Вагом, повз Бецков — руїну, що ніби виростає зі своєї білої вапнякової скелі, — і курортні Пєштяни до Нітри. Нітра — одне з найстаріших міст Словаччини: на її замковому пагорбі стоїть собор святого Еммерама, а над містом здіймається Зобор, гора, де стояв один із найдавніших монастирів краю. Третій телескоп їде до гімназії в старому місті. Це чудовий рефрактор у латунній трубі, і діти так радіють, що Катаріна лишається на вечір і показує їм Місяць над Зобором.\n\n*Навігація:* із Тренчина на південний захід долиною Вагу до скельного замку Бецков, далі на південь повз Пєштяни (їхній аеропорт біля ріки — оминайте) і на південний схід над Придунайською низовиною до Нітри та її замкового пагорба. Крейсерська висота 2500 футів. Аеродром Нітри — трав'яне поле на південний схід від міста; на північ від міста здіймається Зобор (близько 1900 футів)."
+      }
+    },
+    {
+      "from": "LZNI",
+      "to": "LZPE",
+      "via": [
+        {
+          "name": { "en": "Bojnice Castle", "uk": "Бойницький замок" },
+          "lat": 48.7798,
+          "lon": 18.5778
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 4 — The fairy-tale castle.** North up the Nitra valley into the hills of the Upper Nitra region. At the end of the valley stands Bojnice, the most romantic castle in Slovakia: Count Ján Pálffy rebuilt the medieval fortress between 1889 and 1910 in the style of the castles of the Loire, with pointed roofs and turrets, and every spring it hosts a festival of ghosts and spirits. The telescope for Prievidza is the heaviest of the ten, a big reflector, and Katarína has strapped it in the right seat like a passenger. It gets a seat-belt and a name: \"the Professor\".\n\n*Navigation:* north-east from Nitra along the Nitra valley, between the Tribeč hills on the right and the Považský Inovec on the left, to Partizánske and on to Prievidza. Bojnice castle stands on a travertine hill just north-west of the town. Cruise 3,000 ft; the hills on both sides reach about 3,000 ft. Prievidza has a paved runway of about 1,000 m south-east of the town.",
+        "uk": "**Телескоп № 4 — Казковий замок.** На північ долиною Нітри в пагорби Горного Понітря. У кінці долини стоїть Бойніце — найромантичніший замок Словаччини: граф Ян Палфі в 1889–1910 роках перебудував середньовічну фортецю на манір замків Луари, з гострими дахами й баштами, і щовесни тут відбувається фестиваль привидів і духів. Телескоп для Прєвідзи — найважчий із десяти, великий рефлектор, і Катаріна пристебнула його на правому кріслі, як пасажира. Він отримує пасок безпеки й ім'я — «Професор».\n\n*Навігація:* з Нітри на північний схід долиною Нітри, між пагорбами Трибеч праворуч і Поважським Іновцем ліворуч, до Партизанське й далі до Прєвідзи. Бойницький замок стоїть на травертиновому пагорбі трохи на північний захід від міста. Крейсерська висота 3000 футів; пагорби з обох боків сягають близько 3000 футів. Бетонна смуга Прєвідзи завдовжки близько 1000 м — на південний схід від міста."
+      }
+    },
+    {
+      "from": "LZPE",
+      "to": "XLZNIVA",
+      "via": [
+        {
+          "name": { "en": "New Castle, Banská Štiavnica", "uk": "Новий замок, Банська Штявниця" },
+          "lat": 48.4558,
+          "lon": 18.8962,
+          "q": "Q4175884"
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 5 — The silver town.** South-east over the Vtáčnik mountains to Banská Štiavnica, a town built in the crater of an ancient volcano and made rich by silver and gold. Its Mining Academy, founded in 1762, was one of the first technical universities in the world, and the whole town, with its mining landscape, is on the UNESCO World Heritage List. The white New Castle, a watchtower built against the Ottomans, stands on a hill above the roofs. Katarína delivers the fifth telescope to a club whose members meet in an old mining house, and they promise her photographs of Jupiter by autumn.\n\n*Navigation:* south-east from Prievidza over the Vtáčnik ridge (about 4,500 ft — cruise 5,500 ft) and the Hron valley at Žiar, then over the Štiavnica hills to the town in its crater. Pass the New Castle at 1,500 ft above the town, then east to Dobrá Niva. The field is small, with a short paved runway of about 570 m among hills: plan your approach carefully.",
+        "uk": "**Телескоп № 5 — Срібне місто.** На південний схід через гори Втачник до Банської Штявниці — міста, збудованого в кратері давнього вулкана й розбагатілого на сріблі та золоті. Її Гірнича академія, заснована 1762 року, була одним із перших технічних університетів світу, а все місто з гірничим краєвидом довкола внесене до списку Світової спадщини ЮНЕСКО. Білий Новий замок, сторожова вежа, збудована проти османів, стоїть на пагорбі над дахами. Катаріна передає п'ятий телескоп гуртку, що збирається в старому гірничому будинку, і вони обіцяють до осені надіслати їй фотографії Юпітера.\n\n*Навігація:* із Прєвідзи на південний схід через хребет Втачник (близько 4500 футів — летіть на 5500) і долину Грону біля Жяру, далі над Штявницькими горами до міста в кратері. Пройдіть над Новим замком на 1500 футах над містом, тоді на схід до Доброї Ниви. Поле маленьке, з короткою бетонною смугою близько 570 м серед пагорбів: заходьте обережно."
+      }
+    },
+    {
+      "from": "XLZNIVA",
+      "to": "LZRU",
+      "via": [
+        {
+          "name": { "en": "Zvolen Castle", "uk": "Зволенський замок" },
+          "lat": 48.5729,
+          "lon": 19.1274,
+          "q": "Q1315015"
+        },
+        {
+          "name": {
+            "en": "Ďumbier, Low Tatras (pass beside)",
+            "uk": "Дюмб'єр, Низькі Татри (обминути збоку)"
+          },
+          "lat": 48.9366,
+          "lon": 19.6402,
+          "q": "Q341905"
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 6 — Over the Low Tatras.** North past Zvolen, whose Gothic castle was a hunting seat of Hungarian kings, and up the Hron valley, then over the main ridge of the Low Tatras. Ďumbier, at 2,043 m their highest peak, and its neighbour Chopok with the ski lifts rise in a long grassy wall above the forests. Katarína crosses the ridge beside them, never over the summits, and drops into the Liptov basin to Ružomberok. The sixth telescope goes to a club in a mountain school, where the head teacher tells her the stars here are \"almost as good as in the east\".\n\n*Navigation:* north from Dobrá Niva to Zvolen and the castle above the river junction, then north-east up the Hron valley past Banská Bystrica (Sliač control zone to the east — ask for a crossing). Cross the Low Tatras ridge west of Ďumbier at about 7,000 ft, only in clear weather, then descend north into the Váh valley at Ružomberok. Ružomberok has a grass runway of about 940 m in the valley, with mountains close on all sides.",
+        "uk": "**Телескоп № 6 — Над Низькими Татрами.** На північ повз Зволен, чий готичний замок був мисливською резиденцією угорських королів, і вгору долиною Грону, а тоді через головний хребет Низьких Татр. Дюмб'єр, їхня найвища вершина заввишки 2043 м, і сусідній Хопок із підйомниками здіймаються довгою трав'янистою стіною над лісами. Катаріна перетинає хребет поряд із ними, ніколи не над вершинами, і спускається в Ліптовську котловину до Ружомберока. Шостий телескоп їде до гуртка в гірській школі, де директор каже їй, що зорі тут «майже такі ж, як на сході».\n\n*Навігація:* з Доброї Ниви на північ до Зволена й замку над злиттям річок, далі на північний схід угору долиною Грону повз Банську Бистрицю (на сході контрольована зона Сляча — запросіть перетин). Перетинайте хребет Низьких Татр західніше Дюмб'єра на висоті близько 7000 футів і лише в ясну погоду, тоді знижуйтеся на північ у долину Вагу біля Ружомберока. У Ружомбероку трав'яна смуга близько 940 м у долині, з усіх боків близько гори."
+      }
+    },
+    {
+      "from": "LZRU",
+      "to": "LZSV",
+      "via": [
+        {
+          "name": { "en": "Liptovská Mara", "uk": "Водосховище Ліптовська Мара" },
+          "lat": 49.0986,
+          "lon": 19.4889,
+          "q": "Q1130334"
+        },
+        {
+          "name": { "en": "Popradské pleso, High Tatras", "uk": "Попрадське плесо, Високі Татри" },
+          "lat": 49.1531,
+          "lon": 20.0803,
+          "q": "Q265976"
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 7 — The granite wall.** The most spectacular leg of the journey. East over the wide water of Liptovská Mara, the largest reservoir in Slovakia, towards the High Tatras, the smallest high mountains in the world, rising straight out of the plain. Gerlachovský štít, at 2,655 m the highest peak of the whole Carpathian chain, stands among a crowd of granite spires, with mountain lakes like Popradské pleso shining in the valleys below them. Above Tatranská Lomnica, Katarína can see the domes of the Skalnaté pleso observatory, where Slovak astronomers have discovered comets. The seventh telescope is for Spišská Nová Ves.\n\n*Navigation:* east from Ružomberok along the Váh and Liptovská Mara, then east past Liptovský Hrádok and along the southern foot of the High Tatras, staying south of the peaks at about 7,500 ft — strong mountain waves and turbulence with any wind from the north. Pass above Popradské pleso and Štrbské pleso, keep clear of the Poprad-Tatry control zone, and turn south-east over the Hornád valley to Spišská Nová Ves. Long grass runway.",
+        "uk": "**Телескоп № 7 — Гранітна стіна.** Найвидовищніший етап подорожі. На схід над широкою водою Ліптовської Мари, найбільшого водосховища Словаччини, до Високих Татр — найменших високих гір світу, що здіймаються просто з рівнини. Герлаховський штит, заввишки 2655 м найвища вершина всього Карпатського ланцюга, стоїть серед натовпу гранітних шпилів, а в долинах під ними блищать гірські озера, як-от Попрадське плесо. Над Татранською Ломницею Катаріна бачить бані обсерваторії на Скалнатому плесі, де словацькі астрономи відкривали комети. Сьомий телескоп — для Спишської Нової Весі.\n\n*Навігація:* з Ружомберока на схід уздовж Вагу й Ліптовської Мари, далі на схід повз Ліптовський Градок і вздовж південного підніжжя Високих Татр, тримаючись південніше вершин на висоті близько 7500 футів, — за будь-якого північного вітру сильні гірські хвилі й турбулентність. Пройдіть над Попрадським і Штрбським плесами, оминіть контрольовану зону Попрад-Татри й поверніть на південний схід над долиною Горнаду до Спишської Нової Весі. Довга трав'яна смуга."
+      }
+    },
+    {
+      "from": "LZSV",
+      "to": "LZBD",
+      "via": [
+        {
+          "name": { "en": "Spiš Castle", "uk": "Спишський град" },
+          "lat": 49.0006,
+          "lon": 20.7683,
+          "q": "Q205558"
+        },
+        {
+          "name": {
+            "en": "St Elisabeth Cathedral, Košice",
+            "uk": "Собор святої Єлизавети, Кошице"
+          },
+          "lat": 48.7205,
+          "lon": 21.2576,
+          "q": "Q569428"
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 8 — The white ruin.** East across the Spiš region, where every village has a Gothic church and every hill a story. The ruins of Spiš Castle spread over a whole limestone hill: it is one of the largest castle complexes in Central Europe and, with the town below it, a UNESCO World Heritage Site. Then over the Slovak Ore Mountains to Košice, the metropolis of the east, whose St Elisabeth Cathedral is the largest church in Slovakia. The eighth telescope, a modern one Katarína bought with money collected by her former students, goes to a school in a village near Bidovce.\n\n*Navigation:* east from Spišská Nová Ves along the Hornád valley to Spiš Castle, unmistakable on its white hill. Then south-east over the forested hills to Košice. Košice has a busy airport south of the city: ask for a crossing of its control zone, pass the cathedral in the old town at 2,500 ft, then east to Bidovce. Cruise 4,000 ft over the hills. Bidovce has a short grass runway of about 540 m.",
+        "uk": "**Телескоп № 8 — Біла руїна.** На схід через Спиш, де в кожному селі готичний костел, а в кожного пагорба своя історія. Руїни Спишського граду розкинулися на цілому вапняковому пагорбі: це один із найбільших замкових комплексів Центральної Європи, а разом із містечком під ним — об'єкт Світової спадщини ЮНЕСКО. Далі через Словацькі Рудні гори до Кошиць, столиці сходу, чий собор святої Єлизавети — найбільший храм Словаччини. Восьмий телескоп, сучасний, який Катаріна купила за гроші, зібрані її колишніми учнями, їде до школи в селі біля Бідовців.\n\n*Навігація:* зі Спишської Нової Весі на схід долиною Горнаду до Спишського граду, який не сплутаєш ні з чим на його білому пагорбі. Далі на південний схід над лісистими пагорбами до Кошиць. Кошице — жвавий аеропорт на південь від міста: запросіть перетин контрольованої зони, пройдіть над собором у старому місті на 2500 футах, тоді на схід до Бідовців. Над пагорбами — 4000 футів. У Бідовцях коротка трав'яна смуга близько 540 м."
+      }
+    },
+    {
+      "from": "LZBD",
+      "to": "LZSK",
+      "via": [{ "airport": "LZPW", "action": "low-pass", "lat": 49.0267, "lon": 21.305 }],
+      "briefing": {
+        "en": "**Telescope No. 9 — Wooden churches.** North through Šariš, the hilly country above Prešov, with a low pass at Prešov's grass airfield for the gliding club, who wave from the hangar. Beyond it the land rises into the Low Beskids, gentle forested ridges along the Polish border, where the Rusyn villages keep their wooden churches with onion domes and shingle roofs; several of the wooden churches of this Carpathian region are on the UNESCO list. The ninth telescope goes to Svidník, to a club that meets in the town's museum, and the children have built their own observatory dome out of an old water tank.\n\n*Navigation:* north from Bidovce across the Torysa valley to Prešov and a low pass along its grass runway, staying clear of the Košice control zone in the south. Then north-east over the hills of the Ondava highlands to Svidník. Cruise 3,500 ft; the ridges are low but wooded, with few landing options. Svidník has a paved runway of about 1,200 m in the valley.",
+        "uk": "**Телескоп № 9 — Дерев'яні церкви.** На північ через Шариш, горбистий край над Пряшевом, із прольотом над трав'яним аеродромом Пряшева для планерного клубу, що махає з ангара. Далі земля здіймається в Низькі Бескиди — лагідні лісисті хребти вздовж польського кордону, де русинські села бережуть свої дерев'яні церкви з цибулястими банями й гонтовими дахами; кілька дерев'яних церков цього карпатського краю внесені до списку ЮНЕСКО. Дев'ятий телескоп їде до Свидника, гуртку, що збирається в міському музеї, а діти вже збудували власний купол обсерваторії зі старого водяного бака.\n\n*Навігація:* з Бідовців на північ через долину Торисі до Пряшева й прольоту над його трав'яною смугою, оминаючи контрольовану зону Кошиць на півдні. Далі на північний схід над пагорбами Ондавської височини до Свидника. Крейсерська висота 3500 футів; хребти невисокі, але лісисті, з малою кількістю місць для вимушеної посадки. У Свиднику бетонна смуга близько 1200 м у долині."
+      }
+    },
+    {
+      "from": "LZSK",
+      "to": "LZKC",
+      "via": [
+        {
+          "name": {
+            "en": "Medzilaborce, Andy Warhol Museum",
+            "uk": "Меджилабірці, музей Енді Ворхола"
+          },
+          "lat": 49.2717,
+          "lon": 21.9036
+        }
+      ],
+      "briefing": {
+        "en": "**Telescope No. 10 — The darkest sky.** The last telescope, the best one, is for the far east. On the way Katarína passes Medzilaborce, a small town with an unexpected museum: Andy Warhol's parents came from the nearby village of Miková, and since 1991 the town has had a museum of modern art in his name. Then south over the forests to Kamenica nad Cirochou, at the gate of the Poloniny National Park, whose ancient beech forests are a World Heritage Site. Since 2010 Poloniny has been Slovakia's first dark-sky park. That night Katarína sets up the telescope in a meadow with the children of the local club, points it at Saturn, and steps back. Štefánik, she thinks, would have liked this sky.\n\n*Navigation:* east from Svidník over the wooded ridges of the Low Beskids to Medzilaborce in the Laborec valley, then south down the valley and south-east to Kamenica, at the foot of the Vihorlat hills. Cruise 3,500 ft. Keep well clear of the Polish and Ukrainian borders to the north and east. Kamenica has a grass runway of about 870 m in the Cirocha valley.",
+        "uk": "**Телескоп № 10 — Найтемніше небо.** Останній телескоп, найкращий, — для крайнього сходу. Дорогою Катаріна пролітає Меджилабірці — маленьке місто з несподіваним музеєм: батьки Енді Ворхола були родом із сусіднього села Мікова, і з 1991 року в місті є музей сучасного мистецтва його імені. Далі на південь над лісами до Кам'яниці-над-Цирохою, біля воріт національного парку Полонини, чиї давні букові праліси є об'єктом Світової спадщини. З 2010 року Полонини — перший у Словаччині парк темного неба. Того вечора Катаріна разом із дітьми з місцевого гуртка ставить телескоп на луці, наводить його на Сатурн і відступає на крок. Штефаникові, думає вона, це небо сподобалося б.\n\n*Навігація:* зі Свидника на схід над лісистими хребтами Низьких Бескидів до Меджилабірців у долині Лабірця, далі на південь униз долиною й на південний схід до Кам'яниці біля підніжжя Вигорлату. Крейсерська висота 3500 футів. Тримайтеся далеко від польського та українського кордонів на півночі й сході. У Кам'яниці трав'яна смуга близько 870 м у долині Цирохи."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tomb_of_Milan_Rastislav_%C5%A0tef%C3%A1nik",
+    "https://en.wikipedia.org/wiki/Poloniny_Dark-Sky_Park"
+  ]
+}

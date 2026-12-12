@@ -1,0 +1,116 @@
+{
+  "id": "world-vfr-ci",
+  "countries": ["CI"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Côte d'Ivoire: The Sound Map",
+    "uk": "Кот-д'Івуар: Звукова мапа"
+  },
+  "summary": {
+    "en": "A radio sound engineer from Abidjan has a few weeks, a borrowed microphone kit and a pilot friend with a four-seater. Seven legs from the cocoa port of San Pedro through the forests, the mountains of Man and the Senufo savanna, back to the lagoons of Abidjan, recording the voices of the country for a new radio archive.",
+    "uk": "Звукорежисерка абіджанського радіо має кілька тижнів, позичений набір мікрофонів і друга-пілота з чотиримісним літаком. Сім етапів — від какаового порту Сан-Педро крізь ліси, гори Мана й савану сенуфо назад до лагун Абіджана, щоб записати голоси країни для нового радіоархіву."
+  },
+  "story": {
+    "en": "Awa Diabaté works nights in the sound room of a radio station in Abidjan. When an old cupboard of tapes from the station's early years is found ruined by damp, her chief makes her an offer: rebuild the music archive, region by region, before the next season starts. There is no budget for road trips across the whole country, but there is Koffi, an old school friend who flies a high-wing four-seater for a cocoa cooperative and owes her a favour.\n\nThey plan the route like a map of sound. In the west, on the coast, the cargo cranes of San Pedro and the fishermen's work songs. Inland, the rainforest along the Sassandra and the Bété towns around Daloa. Then the mountains of Man, where the Dan carve their famous masks and dancers walk on stilts. North of the forest the land opens into savanna: Malinké griots in Odienné, the balafons of the Senufo around Korhogo, the potters of Katiola. Finally the Baoulé heartland, Lake Kossou and the white dome of Yamoussoukro, and home to Abidjan, where zouglou was born in the student halls of the 1990s.\n\nCôte d'Ivoire is a country you can read from the air: forest in the south, savanna in the north, rivers running down to the lagoons. Koffi flies, Awa listens. Each leg is a track on her sound map. Fly them in order, from the Atlantic surf at San Pedro to the lagoon at Abidjan, and help her fill the archive again.",
+    "uk": "Ава Діабате працює нічними змінами в апаратній радіостанції в Абіджані. Коли стару шафу з плівками перших років станції знаходять зіпсованою вологою, начальник пропонує їй завдання: відновити музичний архів — регіон за регіоном — до початку нового сезону. Грошей на поїздки дорогами через усю країну немає, зате є Коффі, давній шкільний друг, який літає на чотиримісному високоплані для какаового кооперативу й винен їй послугу.\n\nМаршрут вони складають як мапу звуків. На заході, на узбережжі, — вантажні крани Сан-Педро й робочі пісні рибалок. Углиб країни — дощовий ліс над Сасандрою і міста народу бете довкола Далоа. Далі гори Мана, де дани вирізьблюють свої славетні маски, а танцівники ходять на ходулях. На північ від лісу земля розкривається саваною: гріоти малінке в Одієнне, балафони сенуфо довкола Корого, гончарі Катіоли. Наостанок — серце краю бауле, озеро Коссу й білий купол Ямусукро, а тоді додому, в Абіджан, де в студентських гуртожитках 1990-х народився зуглу.\n\nКот-д'Івуар можна читати з повітря: ліс на півдні, савана на півночі, річки, що стікають до лагун. Коффі пілотує, Ава слухає. Кожен етап — доріжка на її звуковій мапі. Пролетіть їх по черзі, від атлантичного прибою в Сан-Педро до лагуни Абіджана, і допоможіть їй знову наповнити архів."
+  },
+  "legs": [
+    {
+      "from": "DISP",
+      "to": "DIDL",
+      "via": [
+        {
+          "name": { "en": "Soubré on the Sassandra River", "uk": "Субре на річці Сасандра" },
+          "lat": 5.785,
+          "lon": -6.594
+        }
+      ],
+      "briefing": {
+        "en": "**Track 1 — Cranes and cocoa.** Awa's first recording is made on the quay at San Pedro before sunrise: the creak of the cargo cranes, the shouts of the dockers, the sea behind them. Côte d'Ivoire is the world's largest cocoa producer, and a good share of the beans leaves through this port. Koffi knows the route inland by heart — he has flown it for the cooperative for years: north over the plantations to the Sassandra River at Soubré, where the water tumbles over rocks and a hydroelectric dam now holds it back, then on through the forest to Daloa, a market town of the Bété.\n\n*Navigation:* depart San Pedro to the north and pick up the Sassandra valley; the river leads you to Soubré, where you cross it and hold north-north-east over a green carpet of cocoa and forest. Cruise 2,500 ft, at least 1,500 ft above the towns. Daloa's paved runway lies at the edge of the town; the terrain around it is flat.",
+        "uk": "**Доріжка 1 — Крани й какао.** Перший запис Ава робить на причалі Сан-Педро ще до світанку: скрип вантажних кранів, вигуки докерів, а за ними море. Кот-д'Івуар — найбільший у світі виробник какао, і чимала частка бобів вирушає саме з цього порту. Коффі знає маршрут углиб країни напам'ять — роками літав ним для кооперативу: на північ над плантаціями до річки Сасандра біля Субре, де вода перекочується через каміння, а тепер її стримує гідроелектростанція, а далі крізь ліс до Далоа, ринкового міста народу бете.\n\n*Навігація:* злітайте із Сан-Педро на північ і знайдіть долину Сасандри; річка приведе вас до Субре, там перетніть її й тримайте на північ-північний схід над зеленим килимом какао й лісу. Крейсерська висота 2500 футів, над містами щонайменше 1500 футів. Бетонна смуга Далоа — на околиці міста, рельєф довкола рівний."
+      }
+    },
+    {
+      "from": "DIDL",
+      "to": "DIMN",
+      "via": [
+        {
+          "name": { "en": "Mont Péko National Park", "uk": "Національний парк Мон-Пеко" },
+          "lat": 7.025,
+          "lon": -7.2389,
+          "q": "Q370370"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 2 — Masks in the mountains.** In Daloa Awa records a choir rehearsing in a courtyard, then Koffi points the nose west, towards a line of blue hills. Mont Péko rises out of the forest like an island; beyond it the land crumples into the mountains around Man, the \"city of eighteen mountains\". This is the country of the Dan, whose carved wooden masks are known far beyond Africa, and of dancers who perform on tall stilts. Further west, on the border with Guinea and Liberia, Mount Nimba is the highest point of Côte d'Ivoire at 1,752 m. Awa hopes the masks will let her record their music.\n\n*Navigation:* fly west over forest and the Sassandra basin to the ridge of Mont Péko National Park, then continue west-north-west into the hills. Cruise 3,500 ft; peaks near Man reach well above 3,000 ft, so stay in the valleys and keep the summits beside you. Man's runway lies north of the town in a basin between the hills; fly a careful circuit.",
+        "uk": "**Доріжка 2 — Маски в горах.** У Далоа Ава записує хор, що репетирує на подвір'ї, а тоді Коффі розвертає ніс літака на захід, до смуги синіх пагорбів. Мон-Пеко підіймається з лісу, мов острів; за ним земля збирається складками гір довкола Мана — «міста вісімнадцяти гір». Це край народу дан, чиї різьблені дерев'яні маски відомі далеко за межами Африки, і танцівників, що виступають на високих ходулях. Західніше, на кордоні з Гвінеєю й Ліберією, височіє гора Німба — найвища точка Кот-д'Івуару, 1752 м. Ава сподівається, що маски дозволять їй записати свою музику.\n\n*Навігація:* летіть на захід над лісом і басейном Сасандри до хребта національного парку Мон-Пеко, далі на захід-північний захід у пагорби. Крейсерська висота 3500 футів; вершини біля Мана сягають понад 3000 футів, тож тримайтеся долин і залишайте верхівки збоку. Смуга Мана — на північ від міста, в улоговині між горами; заходьте обережно."
+      }
+    },
+    {
+      "from": "DIMN",
+      "to": "XDI0004",
+      "via": [{ "name": { "en": "Touba", "uk": "Туба" }, "lat": 8.283, "lon": -7.683 }],
+      "briefing": {
+        "en": "**Track 3 — Where the forest ends.** The longest leg of the journey, and Awa spends it with her headphones off, watching the landscape change. North of Man the rainforest thins into patches along the rivers, the hills fall back and the savanna opens: tall grass, scattered trees, villages of round houses with conical roofs. Touba, a small town at the foot of the last hills, marks the change. Odienné, in the far north-west, is Malinké country, and the griots there keep the long epic songs of the Mande world, passed down from parent to child.\n\n*Navigation:* climb out of the Man basin to the north, leaving the higher summits to the west, and follow the road north to Touba. From there hold north-north-east across open savanna to Odienné. Cruise 3,500 ft, then 2,500 ft once the hills are behind you. Long leg with few towns: check fuel and keep the road in sight. Odienné's runway is long and paved, with low hills to the south of the town.",
+        "uk": "**Доріжка 3 — Там, де закінчується ліс.** Найдовший етап подорожі, і Ава летить його без навушників, спостерігаючи, як змінюється краєвид. На північ від Мана дощовий ліс рідшає до клаптів уздовж річок, пагорби відступають і відкривається савана: висока трава, поодинокі дерева, села з круглими хатами під конічними дахами. Межу позначає Туба, невелике містечко біля підніжжя останніх пагорбів. Одієнне, на далекому північному заході, — край малінке, і тамтешні гріоти зберігають довгі епічні пісні мандинського світу, що передаються від батьків до дітей.\n\n*Навігація:* наберіть висоту з улоговини Мана на північ, залишаючи вищі вершини на заході, і йдіть уздовж дороги на північ до Туби. Звідти тримайте на північ-північний схід через відкриту савану до Одієнне. Крейсерська 3500 футів, а коли пагорби залишаться позаду — 2500. Довгий етап, мало міст: перевірте пальне й не губіть дорогу з поля зору. Смуга Одієнне довга й бетонна, на південь від міста — невисокі пагорби."
+      }
+    },
+    {
+      "from": "XDI0004",
+      "to": "DIKO",
+      "via": [{ "name": { "en": "Boundiali", "uk": "Боундіалі" }, "lat": 9.517, "lon": -6.483 }],
+      "briefing": {
+        "en": "**Track 4 — The wooden keys.** In Odienné a griot sings for Awa for almost an hour, and she nearly forgets to change the batteries. Now the route runs east through the dry north, over Boundiali to Korhogo, the main town of the Senufo. The Senufo are famous for their balafons — xylophones of wooden keys with gourds hanging beneath them as resonators — and for the painted cloth of Korhogo, decorated with figures of animals and masked dancers. Awa has been promised a rehearsal of a balafon ensemble in the evening; Koffi has been promised a dinner.\n\n*Navigation:* fly east over flat savanna, following the road from Odienné towards Boundiali; the town makes a good checkpoint halfway. Continue east to Korhogo. Cruise 2,500 ft. The dry season brings harmattan haze from the Sahara, which can cut the visibility sharply — keep the road and the towns in sight. Korhogo's long runway lies north-west of the city.",
+        "uk": "**Доріжка 4 — Дерев'яні клавіші.** В Одієнне гріот співає для Ави майже годину, і вона мало не забуває замінити батарейки. Тепер маршрут іде на схід через суху північ, над Боундіалі до Корого, головного міста народу сенуфо. Сенуфо славляться своїми балафонами — ксилофонами з дерев'яних клавіш, під якими висять гарбузи-резонатори, — і розписними тканинами Корого з фігурами звірів і танцівників у масках. Аві пообіцяли вечірню репетицію ансамблю балафонів; Коффі пообіцяли вечерю.\n\n*Навігація:* летіть на схід над рівною саваною вздовж дороги з Одієнне до Боундіалі; місто — зручна контрольна точка посередині шляху. Далі на схід до Корого. Крейсерська висота 2500 футів. У сухий сезон харматан приносить із Сахари імлу, що може різко погіршити видимість, — тримайте дорогу й міста в полі зору. Довга смуга Корого — на північний захід від міста."
+      }
+    },
+    {
+      "from": "DIKO",
+      "to": "DIBK",
+      "via": [{ "name": { "en": "Katiola", "uk": "Катіола" }, "lat": 8.133, "lon": -5.1 }],
+      "briefing": {
+        "en": "**Track 5 — Clay and rhythm.** The balafons played until midnight. In the morning Awa and Koffi head south towards the centre of the country. On the way they stop the engine only in Awa's imagination: below them lies Katiola, a town known for its pottery, where women shape large clay jars by hand and fire them in the open. Awa wants the sound of it for her archive — the slap of wet clay, the crackle of the fire. Further south, Bouaké is the second city of the country and the heart of the Baoulé lands; its carnival fills the streets with music every year.\n\n*Navigation:* fly south-south-east from Korhogo over savanna dotted with granite hills, following the main north–south road to Katiola, then on to Bouaké. Cruise 2,500 ft; stay at least 1,500 ft above Bouaké. The long runway of Bouaké lies on the western side of the city.",
+        "uk": "**Доріжка 5 — Глина й ритм.** Балафони грали до півночі. Уранці Ава й Коффі беруть курс на південь, до середини країни. Дорогою вони «зупиняються» лише в уяві Ави: під крилом Катіола, містечко, відоме своєю керамікою, де жінки вручну ліплять великі глиняні глеки й випалюють їх просто неба. Ава хоче мати цей звук в архіві — ляскіт мокрої глини, тріск вогню. Південніше лежить Буаке — друге місто країни й серце земель бауле; щороку його карнавал наповнює вулиці музикою.\n\n*Навігація:* летіть на південь-південний схід від Корого над саваною, поцяткованою гранітними пагорбами, уздовж головної дороги північ — південь до Катіоли, а далі до Буаке. Крейсерська висота 2500 футів; над Буаке — щонайменше 1500 футів. Довга смуга Буаке — на західному боці міста."
+      }
+    },
+    {
+      "from": "DIBK",
+      "to": "DIYO",
+      "via": [
+        {
+          "name": { "en": "Lake Kossou", "uk": "Озеро Коссу" },
+          "lat": 7.15,
+          "lon": -5.59,
+          "q": "Q267679"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 6 — The drowned valley.** From Bouaké Koffi takes a detour west to show Awa the largest lake in the country. Lake Kossou is not natural: it filled the valley of the Bandama behind the Kossou dam, finished in the early 1970s, and whole villages had to move to higher ground. Fishermen in dugouts work among the drowned trees. Awa records the slap of paddles from the shore later that afternoon. Then south-east to Yamoussoukro, the political capital since 1983, where the dome of the Basilica of Our Lady of Peace, consecrated in 1990, rises above the trees — one of the largest churches in the world.\n\n*Navigation:* fly south-west from Bouaké to the northern arms of Lake Kossou, follow the shore south, then turn south-east to Yamoussoukro; the basilica dome is visible from far away. Cruise 2,500 ft. Yamoussoukro's runway is long and wide; traffic is light.",
+        "uk": "**Доріжка 6 — Затоплена долина.** Від Буаке Коффі робить гак на захід, щоб показати Аві найбільше озеро країни. Коссу — озеро не природне: воно заповнило долину Бандами за греблею Коссу, збудованою на початку 1970-х, і цілі села мусили перебратися вище. Рибалки в довбаних човнах працюють серед затоплених дерев. Того ж дня Ава записує з берега хлюпіт весел. Далі на південний схід до Ямусукро — політичної столиці з 1983 року, де над деревами здіймається купол базиліки Богоматері Миру, освяченої 1990 року, — одного з найбільших храмів світу.\n\n*Навігація:* летіть від Буаке на південний захід до північних рукавів озера Коссу, пройдіть уздовж берега на південь, тоді поверніть на південний схід до Ямусукро; купол базиліки видно здалеку. Крейсерська висота 2500 футів. Смуга Ямусукро довга й широка, руху мало."
+      }
+    },
+    {
+      "from": "DIYO",
+      "to": "DIAP",
+      "via": [
+        {
+          "name": { "en": "Basilica of Our Lady of Peace", "uk": "Базиліка Богоматері Миру" },
+          "lat": 6.8125,
+          "lon": -5.2961
+        },
+        {
+          "name": { "en": "Banco National Park", "uk": "Національний парк Банко" },
+          "lat": 5.3945,
+          "lon": -4.052,
+          "q": "Q1858100"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 7 — The lagoon city.** The last track is the one Awa knows best. Koffi circles the basilica once — the dome and its colonnades look like a model from above — and then sets course south-east to the coast. The savanna patches give way to forest and plantations again, and then Abidjan appears: the towers of the Plateau, the bridges over the Ébrié Lagoon and, right in the middle of the city, the dark green rectangle of Banco National Park, a piece of original rainforest that survived inside a metropolis. Abidjan was also home to Air Afrique, the airline founded in 1961 by a group of newly independent African states. Awa's archive is full again — from griots to zouglou.\n\n*Navigation:* after the basilica fly south-east over forest and plantations; the road to Abidjan is a good line. Find Banco forest north-west of the city, then follow the lagoon to the airport at Port-Bouët. Cruise 2,500 ft, at least 1,500 ft above the city. Abidjan is a busy international airport: call early and expect airliner traffic.",
+        "uk": "**Доріжка 7 — Місто на лагуні.** Останню доріжку Ава знає найкраще. Коффі робить одне коло над базилікою — купол і колонади згори схожі на макет — і бере курс на південний схід, до узбережжя. Острівці савани знову змінюються лісом і плантаціями, а тоді з'являється Абіджан: вежі Плато, мости над лагуною Ебріє і просто посеред міста темно-зелений прямокутник національного парку Банко — клапоть первісного дощового лісу, що вцілів усередині мегаполіса. В Абіджані розташовувалася й «Ейр Афрік» — авіакомпанія, яку 1961 року заснувала група молодих незалежних африканських держав. Архів Ави знову повний — від гріотів до зуглу.\n\n*Навігація:* після базиліки летіть на південний схід над лісом і плантаціями; дорога на Абіджан — добра лінія. Знайдіть ліс Банко на північний захід від міста, тоді йдіть уздовж лагуни до аеропорту в Порт-Буе. Крейсерська висота 2500 футів, над містом щонайменше 1500 футів. Абіджан — завантажений міжнародний аеропорт: виходьте на зв'язок заздалегідь і зважайте на лайнери."
+      }
+    }
+  ],
+  "sources": []
+}

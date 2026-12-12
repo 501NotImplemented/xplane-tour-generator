@@ -1,0 +1,80 @@
+{
+  "id": "world-vfr-sz",
+  "countries": ["SZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Eswatini: The Four Steps",
+    "uk": "Есватіні: Чотири сходинки"
+  },
+  "summary": {
+    "en": "A geography student needs aerial photographs of all four landscapes of Eswatini for her thesis, and her father, a retired crop-spraying pilot from the sugar estates, has an old aircraft and a free week. Five short legs across a small country that steps down from misty highlands to hot sugar plains and climbs again to the Lubombo ridge.",
+    "uk": "Студентці-географині для дипломної потрібні аерофото всіх чотирьох ландшафтів Есватіні, а її батько, пілот-аграрник на пенсії з цукрових плантацій, має старий літак і вільний тиждень. П'ять коротких етапів над маленькою країною, що сходинками спускається від туманних високогір'їв до спекотних цукрових рівнин і знову підіймається до хребта Лубомбо."
+  },
+  "story": {
+    "en": "Every schoolchild in Eswatini learns that the country is made of four regions, laid side by side from west to east like steps: the Highveld of misty mountains and pine forests along the border with South Africa; the rolling Middleveld, where most people live and farm; the hot, flat Lowveld of thorn bush and sugar cane; and, on the eastern edge, the long wall of the Lubombo mountains facing Mozambique. The whole country is less than 200 km from north to south. From the air you can see all four steps in a single afternoon.\n\nThandeka is writing her geography thesis about exactly that — how land use changes from one step to the next — and she needs her own photographs, taken at the same height and angle, across all four regions. Her father Sipho spent thirty years spraying the cane fields of the Lowveld from a low-wing crop duster and knows every field and windsock between Big Bend and Mhlume. He has since swapped the sprayer for a tired but honest four-seater, and he has a week free.\n\nSo they plan five legs. From Nhlangano in the southern highlands to the Middleveld at Matsapha; up past the capital Mbabane and down the escarpment into the cane fields of the north-east; across Hlane, where lions and rhinos live, and up onto the Lubombo plateau at Siteki; then back through the sugar country along the Great Usutu river to the estates where Sipho worked. Thandeka takes the photographs. Sipho tells the stories. Fly the steps with them.",
+    "uk": "Кожен школяр в Есватіні знає, що країна складається з чотирьох регіонів, викладених поруч із заходу на схід, мов сходинки: Гайвельд — туманні гори й соснові ліси вздовж кордону з Південною Африкою; хвилястий Мідлвельд, де живе й господарює більшість людей; спекотний рівний Лоувельд колючого бушу й цукрової тростини; а на східному краю — довга стіна гір Лубомбо, звернена до Мозамбіку. Уся країна завдовжки менш ніж 200 км із півночі на південь. З повітря всі чотири сходинки можна побачити за одне пообіддя.\n\nТандека пише дипломну з географії саме про це — як змінюється використання землі від сходинки до сходинки, — і їй потрібні власні фотографії, зняті з однакової висоти й під однаковим кутом, над усіма чотирма регіонами. Її батько Сіпо тридцять років обприскував тростинні поля Лоувельду з низькоплана-аграрника й знає кожне поле й кожен вітровказ між Біг-Бендом і Мхлуме. Відтоді він проміняв обприскувач на втомлений, але чесний чотиримісник, і в нього вільний тиждень.\n\nТож вони планують п'ять етапів. Від Нхлангано в південних горах до Мідлвельду в Матсафі; угору повз столицю Мбабане й униз уступом до тростинних полів північного сходу; над Хлане, де живуть леви й носороги, і вгору на плато Лубомбо в Сітекі; а тоді назад через цукровий край уздовж Великої Усуту до плантацій, де працював Сіпо. Тандека фотографує. Сіпо розповідає. Пролетіть ці сходинки разом із ними."
+  },
+  "legs": [
+    {
+      "from": "XFD0007",
+      "to": "FDMS",
+      "via": [{ "name": { "en": "Hlatikulu", "uk": "Хлатікулу" }, "lat": -26.967, "lon": 31.317 }],
+      "briefing": {
+        "en": "**Step 1 — Down from the south.** Nhlangano lies high in the south-west, close to the border, among grassy hills and plantations of pine and eucalyptus. Thandeka takes her first photograph straight after take-off: the Highveld, green and cool, with mist still lying in the valleys. Sipho turns north-east along the ridge to Hlatikulu, an old hill town with views across half the country, and from there the land begins to fall away in long, rolling slopes — the Middleveld, a patchwork of homesteads, maize fields and orchards. Ahead lies Matsapha, the industrial heart of Eswatini and for decades its main airport, until the new international airport at Sikhuphe opened in the east.\n\n*Navigation:* depart Nhlangano's short unpaved strip carefully — it lies at about 3,500 ft. Fly north-east along the ridge to Hlatikulu, then north over the rolling Middleveld to Matsapha. Cruise 5,500 ft. Matsapha has a long paved runway at about 2,100 ft, with the hills of Manzini and the Ezulwini valley to the north.",
+        "uk": "**Сходинка 1 — Униз із півдня.** Нхлангано лежить високо на південному заході, біля самого кордону, серед трав'янистих пагорбів і посадок сосни та евкаліпта. Перший знімок Тандека робить одразу після зльоту: Гайвельд, зелений і прохолодний, у долинах ще лежить туман. Сіпо повертає на північний схід уздовж гребеня до Хлатікулу — старого містечка на пагорбі, звідки видно пів країни, — а звідти земля починає спадати довгими хвилястими схилами: Мідлвельд, клаптикова ковдра садиб, кукурудзяних полів і садів. Попереду Матсафа — промислове серце Есватіні й десятиліттями його головний аеропорт, аж поки на сході не відкрили новий міжнародний аеропорт у Сікупе.\n\n*Навігація:* злітайте з короткої ґрунтової смуги Нхлангано обережно — вона лежить на висоті близько 3500 футів. Летіть на північний схід уздовж гребеня до Хлатікулу, тоді на північ над хвилястим Мідлвельдом до Матсафи. Крейсерська висота 5500 футів. У Матсафі довга бетонна смуга на висоті близько 2100 футів, на півночі пагорби Манзіні й долина Езулвіні."
+      }
+    },
+    {
+      "from": "FDMS",
+      "to": "XFD0008",
+      "via": [{ "name": { "en": "Mbabane", "uk": "Мбабане" }, "lat": -26.3167, "lon": 31.1333 }],
+      "briefing": {
+        "en": "**Step 2 — Over the top and down.** Thandeka wants the whole staircase in one leg, so Sipho first climbs north-west up the Ezulwini valley — the \"valley of heaven\", lined with craft markets and the Mantenga falls — to Mbabane, the capital, spread across the hills of the Highveld. Nearby rises Sibebe, one of the largest granite domes in the world, and further north-west the hills hide the Ngwenya iron-ore mine, one of the oldest known mines on Earth, where people dug red ochre tens of thousands of years ago. Then Sipho turns east, and the whole country drops away beneath them: Middleveld, then the flat, hot Lowveld, where the sugar estates of Mhlume spread in green squares along the irrigation canals.\n\n*Navigation:* fly north-west from Matsapha up the Ezulwini valley to Mbabane, keeping at least 1,500 ft above the city and clear of the high ground, then turn east and descend over the Middleveld to the Lowveld and Mhlume. Cruise 6,500 ft over the Highveld. Mhlume's strip is unpaved, among cane fields at about 900 ft; expect heat and thermals.",
+        "uk": "**Сходинка 2 — Через вершину й униз.** Тандека хоче всі сходи за один етап, тож Сіпо спершу набирає висоту на північний захід угору долиною Езулвіні — «небесною долиною» з ремісничими ринками й водоспадом Мантенга — до столиці Мбабане, що розкинулася на пагорбах Гайвельду. Неподалік здіймається Сібебе — одна з найбільших гранітних бань світу, а північно-західніше пагорби ховають залізорудну копальню Нгвенья, одну з найдавніших відомих копалень на Землі, де люди видобували червону вохру десятки тисяч років тому. А тоді Сіпо повертає на схід, і вся країна спадає під ними: Мідлвельд, далі рівний спекотний Лоувельд, де цукрові плантації Мхлуме лежать зеленими квадратами вздовж зрошувальних каналів.\n\n*Навігація:* летіть від Матсафи на північний захід угору долиною Езулвіні до Мбабане, тримаючись щонайменше на 1500 футів над містом і подалі від високих гір, тоді поверніть на схід і знижуйтеся над Мідлвельдом до Лоувельду й Мхлуме. Крейсерська 6500 футів над Гайвельдом. Ґрунтова смуга Мхлуме — серед тростини, на висоті близько 900 футів; зважайте на спеку й термічні потоки."
+      }
+    },
+    {
+      "from": "XFD0008",
+      "to": "XFD0003",
+      "via": [
+        {
+          "name": {
+            "en": "Hlane Royal National Park",
+            "uk": "Королівський національний парк Хлане"
+          },
+          "lat": -26.25,
+          "lon": 31.88,
+          "q": "Q9067090"
+        },
+        { "name": { "en": "Siteki", "uk": "Сітекі" }, "lat": -26.45, "lon": 31.95 }
+      ],
+      "briefing": {
+        "en": "**Step 3 — Lions and the last wall.** South of Mhlume the cane fields stop at a fence, and beyond it the bush takes over: Hlane Royal National Park, a flat land of knob-thorn and leadwood trees where lions, elephants and white rhinos live, and where vultures nest in large colonies. Sipho flies high to leave the animals in peace. Then the fourth step appears to the east: the Lubombo mountains, a long, flat-topped ridge rising abruptly from the plain. Siteki, the main town of the Lubombo region, sits on its edge with views over the whole Lowveld. Thandeka photographs the escarpment from the west, the last of her four landscapes, before Sipho turns south over the plain to Nsoko.\n\n*Navigation:* fly south from Mhlume over Hlane at 3,500 ft — no lower over the park — then climb towards the Lubombo escarpment and Siteki, at least 1,500 ft above the plateau. Turn south along the foot of the ridge to Nsoko. Cruise 4,000 ft. Nsoko's unpaved strip lies in the far south-east Lowveld at about 600 ft; watch for cattle near the field.",
+        "uk": "**Сходинка 3 — Леви й остання стіна.** На південь від Мхлуме тростинні поля впираються в огорожу, а за нею починається буш: Королівський національний парк Хлане — рівнина акацій і комбретумів, де живуть леви, слони й білі носороги, а грифи гніздяться великими колоніями. Сіпо летить високо, щоб не тривожити тварин. А тоді на сході з'являється четверта сходинка: гори Лубомбо — довгий пласковерхий хребет, що круто здіймається з рівнини. Сітекі, головне місто регіону Лубомбо, стоїть на самому його краю, і звідти видно весь Лоувельд. Тандека фотографує уступ із заходу — останній із її чотирьох ландшафтів, — перш ніж Сіпо повертає на південь над рівниною до Нсоко.\n\n*Навігація:* летіть від Мхлуме на південь над Хлане на 3500 футах — не нижче над парком, — тоді набирайте висоту до уступу Лубомбо й Сітекі, щонайменше 1500 футів над плато. Поверніть на південь уздовж підніжжя хребта до Нсоко. Крейсерська висота 4000 футів. Ґрунтова смуга Нсоко — на крайньому південному сході Лоувельду, на висоті близько 600 футів; стежте за худобою біля поля."
+      }
+    },
+    {
+      "from": "XFD0003",
+      "to": "XFD0005",
+      "via": [
+        { "airport": "XFD0009", "action": "low-pass", "lat": -26.8333, "lon": 31.9219 },
+        { "airport": "FDSK", "action": "low-pass", "lat": -26.3587, "lon": 31.7171 }
+      ],
+      "briefing": {
+        "en": "**Step 4 — Sipho's country.** Now it is Sipho's turn to show his daughter something. North of Nsoko the Great Usutu — the Lusutfu, the largest river of Eswatini — winds out of the hills, and on its banks lies Big Bend, a sugar town named after the wide bend the river makes here. Sipho flies a low pass along the strip where he took off thousands of times with a hopper full of spray, and tells the story of the morning a kudu ran across the runway in front of him. Then north over the cane to the new international airport at Sikhuphe, with its long runway built for jets, and on to Tambankulu, another estate strip, for the night.\n\n*Navigation:* fly north from Nsoko to Big Bend for a low pass over the strip, then north-north-west across the Lowveld to King Mswati III International for a low pass (with clearance), then north-east to Tambankulu. Cruise 2,500 ft over the cane fields, at least 1,500 ft above towns. Tambankulu's unpaved strip is short and lies among the fields; check the wind.",
+        "uk": "**Сходинка 4 — Край Сіпо.** Тепер черга Сіпо щось показати доньці. На північ від Нсоко з пагорбів вигинається Велика Усуту — Лусутфу, найбільша річка Есватіні, — а на її берегах лежить Біг-Бенд, цукрове містечко, назване на честь широкого коліна, яке тут робить річка. Сіпо проходить низько над смугою, з якої тисячі разів злітав із повним баком хімікатів, і розповідає, як одного ранку перед ним через смугу пробіг куду. Далі на північ над тростиною до нового міжнародного аеропорту в Сікупе з довгою смугою для реактивних лайнерів, а тоді до Тамбанкулу, ще однієї смуги при плантації, — на нічліг.\n\n*Навігація:* летіть від Нсоко на північ до Біг-Бенду для низького прольоту над смугою, тоді на північ-північний захід над Лоувельдом до міжнародного аеропорту імені Мсваті III для низького прольоту (з дозволу), далі на північний схід до Тамбанкулу. Крейсерська 2500 футів над тростиною, над містами щонайменше 1500 футів. Ґрунтова смуга Тамбанкулу коротка й лежить серед полів; перевірте вітер."
+      }
+    },
+    {
+      "from": "XFD0005",
+      "to": "XFD0004",
+      "via": [{ "airport": "XFD0006", "action": "touch-and-go", "lat": -26.1991, "lon": 31.9273 }],
+      "briefing": {
+        "en": "**Step 5 — The view from the cane.** The last leg is a gift from Thandeka to her father: she asks him to fly it the way he used to, low over the estates, and she takes no photographs at all. They make a touch-and-go at Simunye, a company town laid out among the cane fields with the Lubombo ridge as its backdrop, and then fly south down the length of the Lowveld, with the four steps of the country lined up on the right: the Lubombo wall beside them, the plain beneath, the Middleveld hills and, far away on the horizon, the blue edge of the Highveld where they started. Ubombo Ranches, beside the Great Usutu at Big Bend, is the end of the journey — and, Sipho says, the place where his own story began.\n\n*Navigation:* fly a touch-and-go at Simunye's unpaved strip, then south along the foot of the Lubombo ridge over the Lowveld to Ubombo Ranches. Cruise 2,500 ft, at least 1,500 ft above settlements. The strip at Ubombo is short and unpaved, at about 450 ft, close to the river; expect heat and gusty winds in the afternoon.",
+        "uk": "**Сходинка 5 — Погляд із тростини.** Останній етап — подарунок Тандеки батькові: вона просить його пролетіти так, як він літав колись, низько над плантаціями, і не робить жодного знімка. Вони виконують «дотик і зліт» у Сімунье — робітничому містечку, розпланованому серед тростинних полів на тлі хребта Лубомбо, — а тоді летять на південь через увесь Лоувельд, і праворуч вишиковуються чотири сходинки країни: стіна Лубомбо поруч, рівнина внизу, пагорби Мідлвельду й далеко на обрії синій край Гайвельду, звідки вони вирушили. Убомбо-Ренчес на Великій Усуту біля Біг-Бенду — кінець подорожі і, каже Сіпо, місце, де почалася його власна історія.\n\n*Навігація:* виконайте «дотик і зліт» на ґрунтовій смузі Сімунье, тоді летіть на південь уздовж підніжжя хребта Лубомбо над Лоувельдом до Убомбо-Ренчес. Крейсерська висота 2500 футів, над поселеннями щонайменше 1500 футів. Смуга в Убомбо коротка й ґрунтова, на висоті близько 450 футів, біля річки; пополудні зважайте на спеку й поривчастий вітер."
+      }
+    }
+  ],
+  "sources": []
+}

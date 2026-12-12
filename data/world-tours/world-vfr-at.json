@@ -1,0 +1,226 @@
+{
+  "id": "world-vfr-at",
+  "countries": ["AT"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Austria: The Piano Tuner's Summer",
+    "uk": "Австрія: Літо настроювачки роялів"
+  },
+  "summary": {
+    "en": "Every June a piano tuner from Zell am See loads her tool case into a small aircraft and flies from festival to festival, getting the instruments of Austria ready for the summer. Ten legs from the Grossglockner to Vienna and back west to the floating stage of Bregenz, past lakes, abbeys and the houses of great composers.",
+    "uk": "Щочервня настроювачка роялів із Целль-ам-Зее вантажить свою валізку з інструментами в маленький літак і летить від фестивалю до фестивалю, готуючи музичні інструменти Австрії до літа. Десять етапів від Гросглокнера до Відня й назад на захід, до плавучої сцени Брегенца, повз озера, абатства й домівки великих композиторів."
+  },
+  "story": {
+    "en": "Lena Hofer tunes pianos for a living, and in Austria that is a serious trade. Concert halls, festival tents, abbey libraries and lakeside villas all want their instruments perfect by the first week of July, and there are only so many people who can do it properly. Lena's father did the rounds by car, with a trunk full of felts and tuning hammers and a thermos of coffee. Lena does them by air.\n\nHer aircraft is an old high-wing two-seater with a padded case strapped into the right seat where a passenger would sit. The case holds her tuning hammer, mutes, a box of spare strings and a small notebook in which every instrument she has ever tuned has its own page: the Bösendorfer in a Viennese salon, the battered upright in a mountain hut, the concert grand that goes out on a lake on a barge every summer.\n\nThis year's list is long. It starts at home under the Grossglockner and runs south over the Alps to the lakes of Carinthia, east through Styria to Haydn's palace and the concert halls of Vienna, then back west along the Danube and the lakes of the Salzkammergut, past Mozart's Salzburg and through Tyrol, to the festival on Lake Constance where the season opens.\n\nEach leg is one piece in her summer programme. The briefings follow Lena's notebook — what waits for her at each stop, the music that grew up in each valley, and how to find the way there through the mountains. Fly them in order and arrive in Bregenz in time for the first rehearsal.",
+    "uk": "Лена Гофер заробляє на життя настроюванням роялів, а в Австрії це поважне ремесло. Концертні зали, фестивальні намети, бібліотеки абатств і вілли на озерах — усі хочуть, щоб до першого тижня липня їхні інструменти звучали бездоганно, а людей, що вміють це робити як слід, не так уже й багато. Ленин батько об'їжджав їх машиною, з багажником, повним повсті й ключів для настроювання, та з термосом кави. Лена облітає їх повітрям.\n\nЇї літак — старий двомісний високоплан, у якому на правому кріслі, де мав би сидіти пасажир, пристебнута м'яка валізка. У ній — ключ для настроювання, клинці-глушники, коробка запасних струн і записничок, де кожен інструмент, який вона будь-коли настроювала, має свою сторінку: «Безендорфер» у віденському салоні, пошарпане піаніно в гірській хатині, концертний рояль, що щоліта виїжджає на баржі на озеро.\n\nЦього року список довгий. Він починається вдома, під Гросглокнером, і веде на південь через Альпи до озер Каринтії, на схід через Штирію до палацу Гайдна й концертних залів Відня, тоді назад на захід уздовж Дунаю та озер Зальцкаммергуту, повз Моцартів Зальцбург і через Тіроль — до фестивалю на Боденському озері, що відкриває сезон.\n\nКожен етап — одна п'єса в її літній програмі. Брифінги йдуть за Ленним записничком: що чекає на неї на кожній зупинці, яка музика виросла в кожній долині і як знайти туди дорогу крізь гори. Пролетіть їх по черзі й встигніть до Брегенца на першу репетицію."
+  },
+  "legs": [
+    {
+      "from": "LOWZ",
+      "to": "LOKL",
+      "via": [
+        {
+          "name": { "en": "Grossglockner (pass beside)", "uk": "Гросглокнер (обминути збоку)" },
+          "lat": 47.0745,
+          "lon": 12.6938,
+          "q": "Q3388"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 1 — Overture under the glacier.** Lena's season always begins the same way: one last look at the lake from her kitchen window, the case strapped in, and south over the main ridge of the Alps. The first instrument on the list is a small grand in a hotel in Lienz, but the real overture is the view. The Grossglockner, at 3,798 m the highest mountain in Austria, stands at the head of the Pasterze glacier, and below it winds the High Alpine Road, opened in 1935. Lena never flies over the summit; she passes it to the east, with the ice on her right.\n\n*Navigation:* from Zell am See south up the Fusch valley along the Grossglockner High Alpine Road, climbing early. Cross the ridge near the Hochtor pass east of the Grossglockner with at least 11,000 ft, only in clear, calm weather, then descend south into the Möll and Drava valleys to Lienz. Lienz–Nikolsdorf lies in the Drava valley east of the town at about 2,100 ft; short paved runway with high mountains on both sides.",
+        "uk": "**П'єса № 1 — Увертюра під льодовиком.** Ленин сезон завжди починається однаково: останній погляд на озеро з кухонного вікна, пристебнута валізка — і на південь через головний хребет Альп. Перший інструмент у списку — невеликий рояль у готелі в Лієнці, але справжня увертюра — це краєвид. Гросглокнер, найвища гора Австрії заввишки 3798 м, здіймається над льодовиком Пастерце, а під ним в'ється Високоальпійська дорога, відкрита 1935 року. Над вершиною Лена ніколи не летить — вона обминає її зі сходу, тримаючи лід праворуч.\n\n*Навігація:* із Целль-ам-Зее на південь долиною Фуша вздовж Високоальпійської дороги Гросглокнера, набираючи висоту заздалегідь. Перетинайте хребет біля перевалу Гохтор на схід від Гросглокнера на висоті щонайменше 11 000 футів і лише в ясну тиху погоду, тоді знижуйтеся на південь у долини Мелля й Драви до Лієнца. Лієнц-Нікольсдорф лежить у долині Драви на схід від міста, на висоті близько 2100 футів; коротка бетонна смуга, з обох боків високі гори."
+      }
+    },
+    {
+      "from": "LOKL",
+      "to": "LOKF",
+      "via": [
+        {
+          "name": { "en": "Weissensee", "uk": "Озеро Вайсензее" },
+          "lat": 46.7055,
+          "lon": 13.3405,
+          "q": "Q700635"
+        },
+        {
+          "name": { "en": "Millstätter See", "uk": "Озеро Мілльштеттер-Зее" },
+          "lat": 46.795,
+          "lon": 13.5797,
+          "q": "Q220241"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 2 — Lake songs.** Carinthia is a land of lakes and of choirs; almost every village has one, and the old Carinthian songs are sung in slow, close harmony. Lena's notebook has a page for the upright piano of a choir hall by the lakes, \"tuned a little low, the way the old singers like it\". From Lienz she follows the Drava east and turns south over the hills to the long, narrow Weissensee, the highest of the big Carinthian bathing lakes, then north-east to the Millstätter See, the deepest lake in the region, before dropping down to Feldkirchen.\n\n*Navigation:* east from Lienz along the Drava valley, then south-east over the ridge to Weissensee, lying east–west among wooded mountains. Continue east to Spittal and the Millstätter See, then south-east past Villach's northern hills to the Ossiacher See and Feldkirchen at its north-eastern end. Cruise 6,500 ft over the ridges. Feldkirchen has a grass runway of about 700 m on the valley floor.",
+        "uk": "**П'єса № 2 — Пісні озер.** Каринтія — край озер і хорів: хор є майже в кожному селі, а старі каринтійські пісні співають повільно, у щільній гармонії. У Ленному записничку є сторінка для піаніно в хоровій залі біля озер — «настроювати трохи нижче, як люблять старі співаки». Із Лієнца вона йде вздовж Драви на схід і повертає на південь через пагорби до довгого й вузького Вайсензее — найвищого з великих купальних озер Каринтії, а тоді на північний схід до Мілльштеттер-Зее, найглибшого озера краю, і спускається до Фельдкірхена.\n\n*Навігація:* з Лієнца на схід долиною Драви, далі на південний схід через хребет до Вайсензее, що витягнувся зі сходу на захід серед лісистих гір. Тримайте на схід до Шпітталя й Мілльштеттер-Зее, тоді на південний схід повз північні пагорби Філлаха до Оссіахер-Зее й Фельдкірхена на його північно-східному кінці. Над хребтами — 6500 футів. У Фельдкірхені трав'яна смуга близько 700 м на дні долини."
+      }
+    },
+    {
+      "from": "LOKF",
+      "to": "LOKW",
+      "via": [
+        {
+          "name": { "en": "Wörthersee", "uk": "Озеро Вертерзее" },
+          "lat": 46.625,
+          "lon": 14.15,
+          "q": "Q546146"
+        },
+        {
+          "name": { "en": "Hochosterwitz Castle", "uk": "Замок Гохостервіц" },
+          "lat": 46.7559,
+          "lon": 14.4524,
+          "q": "Q679248"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 3 — Summer symphonies.** The Wörthersee has a special place in Lena's notebook. In the summer of 1877 Johannes Brahms stayed at Pörtschach on its northern shore and wrote his Second Symphony there; years later Gustav Mahler built a small composing hut in the woods above Maiernigg on the southern shore and worked there in the summers. Lena tunes a concert grand in a villa on the lake, then flies on past Hochosterwitz, a castle on a lone rock whose road climbs through fourteen gates, to the Lavant valley and Wolfsberg.\n\n*Navigation:* south from Feldkirchen to the western end of the Wörthersee, then east along the lake, staying north of Klagenfurt's control zone. Continue north-east to the castle rock of Hochosterwitz, unmistakable above the plain, and east over the Saualpe ridge into the Lavant valley. Cruise 4,500 ft, 6,000 ft over the Saualpe. Wolfsberg has a grass runway of about 750 m in the valley.",
+        "uk": "**П'єса № 3 — Літні симфонії.** Вертерзее посідає в Ленному записничку особливе місце. Улітку 1877 року Йоганнес Брамс жив у Пертшаху на північному березі й написав там свою Другу симфонію; через роки Густав Малер збудував маленьку хатинку для роботи в лісі над Маєрніггом на південному березі й компонував там щоліта. Лена настроює концертний рояль у віллі на озері, а тоді летить далі, повз Гохостервіц — замок на самотній скелі, до якого дорога піднімається крізь чотирнадцять брам, — до долини Лаванту й Вольфсберга.\n\n*Навігація:* із Фельдкірхена на південь до західного кінця Вертерзее, далі на схід уздовж озера, північніше контрольованої зони Клагенфурта. Тримайте на північний схід до замкової скелі Гохостервіц, яку важко не помітити над рівниною, і на схід через хребет Зауальпе в долину Лаванту. Крейсерська висота 4500 футів, над Зауальпе — 6000. У Вольфсберзі трав'яна смуга близько 750 м у долині."
+      }
+    },
+    {
+      "from": "LOKW",
+      "to": "LOGF",
+      "via": [
+        {
+          "name": { "en": "Eggenberg Palace, Graz", "uk": "Палац Еггенберг, Грац" },
+          "lat": 47.0739,
+          "lon": 15.3913,
+          "q": "Q203797"
+        },
+        {
+          "name": { "en": "Graz Cathedral", "uk": "Собор святого Егідія, Грац" },
+          "lat": 47.0719,
+          "lon": 15.4422,
+          "q": "Q262563"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 4 — The planets' palace.** Over the Pack pass into Styria and down to Graz, Austria's second city. Eggenberg Palace on the western edge of the town was built in the 17th century as a model of the universe: 365 outer windows for the days of the year, 24 state rooms for the hours of the day — Lena knows the story by heart and tells it to every client. Inside, a fortepiano waits for her; old instruments need gentle hands. Then over the red roofs of the old town and the cathedral to the hills of eastern Styria, the land of vineyards and thermal springs, and down to Fürstenfeld.\n\n*Navigation:* north-east from Wolfsberg over the Koralpe and the Pack saddle — terrain about 2,000 m to the south, so cruise 7,000 ft — then descend into the Mur valley. Eggenberg lies on the western edge of Graz; stay clear of Graz's control zone or ask for a crossing, pass the cathedral and the Schlossberg, then fly east over rolling hills to Fürstenfeld. Paved runway of about 700 m on the Feistritz river, close to the Hungarian border.",
+        "uk": "**П'єса № 4 — Палац планет.** Через перевал Пак у Штирію й униз до Граца, другого міста Австрії. Палац Еггенберг на західній околиці міста збудували в XVII столітті як модель Всесвіту: 365 зовнішніх вікон — за днями року, 24 парадні зали — за годинами доби. Лена знає цю історію напам'ять і розповідає її кожному замовникові. Усередині на неї чекає фортепіано старого зразка — давні інструменти потребують лагідних рук. Далі над червоними дахами старого міста й собором до пагорбів Східної Штирії, краю виноградників і термальних джерел, і вниз до Фюрстенфельда.\n\n*Навігація:* з Вольфсберга на північний схід через Коральпе й сідловину Пак — на півдні рельєф близько 2000 м, тож летіть на 7000 футах, — далі знижуйтеся в долину Мури. Еггенберг — на західній околиці Граца; тримайтеся поза контрольованою зоною Граца або запросіть перетин, пройдіть над собором і Шлосбергом і летіть на схід над хвилястими пагорбами до Фюрстенфельда. Бетонна смуга близько 700 м на річці Файстриц, поблизу угорського кордону."
+      }
+    },
+    {
+      "from": "LOGF",
+      "to": "LOAV",
+      "via": [
+        {
+          "name": { "en": "Esterházy Palace, Eisenstadt", "uk": "Палац Естергазі, Айзенштадт" },
+          "lat": 47.8465,
+          "lon": 16.5193,
+          "q": "Q686787"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 5 — Haydn's hall.** North through Burgenland, the youngest and flattest of the Austrian provinces, to Eisenstadt. Here Joseph Haydn served the Esterházy princes for decades as their court musician, and the great hall of their palace, now called the Haydn Hall, is still one of the finest concert rooms in the country. Lena is not allowed to tune anything in the hall itself — \"that is for the house tuner\" — but she has a harpsichord in a music school nearby. She allows herself one turn around the palace and the vineyards on the slopes of the Leitha hills before heading for Vienna's doorstep.\n\n*Navigation:* north from Fürstenfeld across the hills of southern Burgenland, keeping the Hungarian border to your right, past the Geschriebenstein ridge and over the Bucklige Welt to the plain of Eisenstadt. Circle the palace at 2,500 ft, then west past Wiener Neustadt (busy training airspace) to Bad Vöslau at the foot of the Vienna Woods. Cruise 4,000 ft over the hills. Vöslau has a paved runway of about 950 m.",
+        "uk": "**П'єса № 5 — Зала Гайдна.** На північ через Бургенланд, наймолодшу й найрівнішу з австрійських земель, до Айзенштадта. Тут Йозеф Гайдн десятиліттями служив придворним музикантом князів Естергазі, а велика зала їхнього палацу, нині Зала Гайдна, досі одна з найкращих концертних зал країни. Самої зали Лені торкатися не дозволено — «це справа штатного майстра», — зате неподалік, у музичній школі, на неї чекає клавесин. Вона дозволяє собі одне коло над палацом і виноградниками на схилах Лейтських гір, перш ніж узяти курс на поріг Відня.\n\n*Навігація:* із Фюрстенфельда на північ над пагорбами Південного Бургенланду, тримаючи угорський кордон праворуч, повз хребет Гешрібенштайн і над Буклігою Вельт до айзенштадтської рівнини. Зробіть коло над палацом на 2500 футах, далі на захід повз Вінер-Нойштадт (жвавий навчальний простір) до Бад-Феслау біля підніжжя Віденського лісу. Над пагорбами — 4000 футів. У Феслау бетонна смуга близько 950 м."
+      }
+    },
+    {
+      "from": "LOAV",
+      "to": "LOAG",
+      "via": [
+        {
+          "name": { "en": "Hofburg, Vienna", "uk": "Гофбург, Відень" },
+          "lat": 48.2064,
+          "lon": 16.3653,
+          "q": "Q46242"
+        },
+        {
+          "name": { "en": "Kahlenberg", "uk": "Каленберг" },
+          "lat": 48.2761,
+          "lon": 16.3333,
+          "q": "Q697119"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 6 — The city of music.** The busiest day of the summer. Vienna is where Mozart, Beethoven, Schubert, Brahms and the Strauss family lived and worked, and where the New Year's Concert is played every year in the golden hall of the Musikverein. Lena spends the morning in salons and rehearsal rooms, then takes off in the afternoon for a slow pass over the Hofburg, the imperial palace, and the Ring with the State Opera. At the Kahlenberg she looks down on Heiligenstadt, where in 1802 the young Beethoven, losing his hearing, wrote his famous letter to his brothers. Then up the Danube to Krems.\n\n*Navigation:* north from Vöslau along the edge of the Vienna Woods. The city lies under the Schwechat control zone: request a VFR crossing and follow the route the controller gives you, usually along the Danube. Then north-west past the Kahlenberg and Klosterneuburg Abbey, along the Danube past Tulln to Krems. Cruise 2,500 ft over the city as cleared. Krems–Langenlois has a paved runway of about 900 m among the vineyards north of the river.",
+        "uk": "**П'єса № 6 — Місто музики.** Найнапруженіший день літа. У Відні жили й працювали Моцарт, Бетховен, Шуберт, Брамс і родина Штраусів, і тут щороку в золотій залі Музікферайну грають Новорічний концерт. Ранок Лена проводить у салонах і репетиційних залах, а пополудні злітає, щоб повільно пройти над Гофбургом, імператорським палацом, і Рінгом з Державною оперою. Над Каленбергом вона дивиться вниз на Гайлігенштадт, де 1802 року молодий Бетховен, утрачаючи слух, написав свого славетного листа братам. Далі вгору Дунаєм до Кремса.\n\n*Навігація:* із Феслау на північ уздовж краю Віденського лісу. Місто лежить під контрольованою зоною Швехата: запросіть ПВП-перетин і тримайтеся маршруту, який дасть диспетчер, зазвичай уздовж Дунаю. Далі на північний захід повз Каленберг і абатство Клостернойбург, уздовж Дунаю повз Тулльн до Кремса. Над містом — 2500 футів, як дозволять. Кремс-Ланґенлойс має бетонну смугу близько 900 м серед виноградників на північ від річки."
+      }
+    },
+    {
+      "from": "LOAG",
+      "to": "LOLU",
+      "via": [
+        {
+          "name": { "en": "Melk Abbey", "uk": "Мелькське абатство" },
+          "lat": 48.2284,
+          "lon": 15.3312,
+          "q": "Q660082"
+        },
+        {
+          "name": { "en": "St. Florian Monastery", "uk": "Монастир святого Флоріана" },
+          "lat": 48.2069,
+          "lon": 14.3783,
+          "q": "Q877136"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 7 — Organ and river.** Up the Wachau, the Danube's most beautiful stretch, with terraced vineyards and ruined castles on both banks, to Melk, where the yellow baroque abbey sits on a rock above the river. Then to St. Florian near Linz, the abbey where Anton Bruckner was a choirboy and later organist; at his own wish he was buried in the crypt beneath the great organ in 1896. Lena has no organ to tune today, only a grand piano in the abbey's summer concert hall, but she always stops there in her thoughts for a minute. The day ends on the Traunsee at Gmunden.\n\n*Navigation:* west from Krems along the Danube through the Wachau, past Dürnstein and Aggstein, to Melk Abbey. Leave the river and fly west over farmland to St. Florian, south-east of Linz — stay clear of Linz's control zone — then south-west to the northern end of the Traunsee. Cruise 2,500 ft along the river, 3,000 ft over the hills. Gmunden–Laakirchen has a short paved runway of about 540 m: precise speed on final.",
+        "uk": "**П'єса № 7 — Орган і ріка.** Угору Вахау, найкрасивішою ділянкою Дунаю з терасами виноградників і руїнами замків на обох берегах, до Мелька, де жовте барокове абатство стоїть на скелі над рікою. Далі до Санкт-Флоріана біля Лінца — абатства, де Антон Брукнер співав хлопчиком у хорі, а згодом був органістом; 1896 року, за його власним бажанням, його поховали в крипті під великим органом. Органа сьогодні Лена не настроює — лише рояль у літній концертній залі абатства, — але щоразу подумки спиняється там на хвилину. День закінчується на Траунзее, у Гмундені.\n\n*Навігація:* із Кремса на захід уздовж Дунаю крізь Вахау, повз Дюрнштайн і Аґґштайн, до Мелькського абатства. Покиньте ріку й летіть на захід над полями до Санкт-Флоріана на південний схід від Лінца — оминайте контрольовану зону Лінца, — тоді на південний захід до північного краю Траунзее. Над рікою — 2500 футів, над пагорбами — 3000. Гмунден-Лаакірхен має коротку бетонну смугу близько 540 м: точно витримуйте швидкість на прямій."
+      }
+    },
+    {
+      "from": "LOLU",
+      "to": "LOIJ",
+      "via": [
+        {
+          "name": { "en": "Mondsee", "uk": "Озеро Мондзее" },
+          "lat": 47.8194,
+          "lon": 13.3833,
+          "q": "Q577250"
+        },
+        {
+          "name": { "en": "Hohensalzburg Fortress", "uk": "Фортеця Гоензальцбург" },
+          "lat": 47.795,
+          "lon": 13.0473,
+          "q": "Q679292"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 8 — Mozart's town.** West across the Salzkammergut, the lake country. At Mondsee the twin yellow towers of the basilica stand at the end of the lake; its interior was filmed for the wedding scene of *The Sound of Music*, and Lena's clients from abroad never fail to ask about it. Then Salzburg: Wolfgang Amadeus Mozart was born here in 1756, and since 1920 the Salzburg Festival has filled the town every summer. The fortress of Hohensalzburg rises above the domes of the old town. Lena's instruments here are already tuned by the festival's own people, so she only waves to the city and heads into Tyrol.\n\n*Navigation:* west from Gmunden past the Attersee to the Mondsee, then over the low hills to Salzburg. Ask Salzburg for a crossing of its control zone and pass the fortress, then south-west along the Saalach valley past Lofer to St. Johann in Tyrol. Watch the German border, which runs close to the west of Salzburg. Cruise 4,500 ft, higher in the valleys if needed. St. Johann's paved runway lies in a wide valley at about 2,200 ft.",
+        "uk": "**П'єса № 8 — Місто Моцарта.** На захід через Зальцкаммергут, край озер. У Мондзее на краю озера стоять дві жовті вежі базиліки; у її стінах знімали весільну сцену фільму «Звуки музики», і Ленні іноземні замовники ніколи не забувають про це спитати. Далі Зальцбург: тут 1756 року народився Вольфганг Амадей Моцарт, і від 1920 року Зальцбурзький фестиваль щоліта наповнює місто. Фортеця Гоензальцбург височіє над банями старого міста. Тутешні інструменти вже настроїли майстри фестивалю, тож Лена лише махає місту крилом і бере курс на Тіроль.\n\n*Навігація:* із Гмундена на захід повз Аттерзее до Мондзее, далі над невисокими пагорбами до Зальцбурга. Запросіть у Зальцбурга перетин контрольованої зони, пройдіть над фортецею, тоді на південний захід долиною Заалаху повз Лофер до Санкт-Йоганна в Тіролі. Стежте за німецьким кордоном, що проходить зовсім близько на захід від Зальцбурга. Крейсерська висота 4500 футів, у долинах — вище за потреби. Бетонна смуга Санкт-Йоганна лежить у широкій долині на висоті близько 2200 футів."
+      }
+    },
+    {
+      "from": "LOIJ",
+      "to": "LOWI",
+      "via": [
+        {
+          "name": { "en": "Kufstein Fortress", "uk": "Фортеця Куфштайн" },
+          "lat": 47.5812,
+          "lon": 12.1691,
+          "q": "Q700709"
+        },
+        {
+          "name": { "en": "Achensee", "uk": "Озеро Ахензее" },
+          "lat": 47.4333,
+          "lon": 11.7167,
+          "q": "Q615711"
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 9 — The heroes' organ.** Lena times this leg to the minute. In the fortress of Kufstein, above the Inn river, stands the Heroes' Organ, one of the largest open-air organs in the world, and every day at noon it plays across the town and the valley. If she is overhead at twelve she cannot hear it, of course — but she likes to think she can. Then west to the Achensee, the largest lake in Tyrol, deep green between steep mountains, and down into the Inn valley to Innsbruck, the city that hosted the Winter Olympics in 1964 and 1976.\n\n*Navigation:* north-west from St. Johann past the Wilder Kaiser massif to Kufstein in the Inn valley. Turn south-west up the valley, then climb north-west over the Rofan ridge to the Achensee, and descend south to the Inn valley at Jenbach. Follow the valley west to Innsbruck. Cruise 6,500 ft, higher over the Rofan. Innsbruck has a busy airport in a narrow valley: follow the published VFR routes and the controller's instructions, and expect turbulence with any wind.",
+        "uk": "**П'єса № 9 — Орган героїв.** Цей етап Лена розраховує до хвилини. У фортеці Куфштайна над Інном стоїть Орган героїв — один із найбільших органів просто неба у світі, — і щодня опівдні він грає над містом і долиною. Якщо о дванадцятій вона буде над фортецею, то, звісно, нічого не почує, але любить уявляти, що чує. Далі на захід до Ахензее, найбільшого озера Тіролю, темно-зеленого між крутими горами, і вниз у долину Інну до Інсбрука — міста, що приймало зимові Олімпійські ігри 1964 і 1976 років.\n\n*Навігація:* із Санкт-Йоганна на північний захід повз масив Вільдер-Кайзер до Куфштайна в долині Інну. Поверніть на південний захід уздовж долини, тоді наберіть висоту на північний захід через хребет Рофан до Ахензее і знижуйтеся на південь у долину Інну біля Єнбаха. Долиною на захід до Інсбрука. Крейсерська висота 6500 футів, над Рофаном — вище. Інсбрук — жвавий аеропорт у вузькій долині: тримайтеся опублікованих ПВП-маршрутів і вказівок диспетчера, за будь-якого вітру чекайте турбулентності."
+      }
+    },
+    {
+      "from": "LOWI",
+      "to": "LOIH",
+      "via": [
+        {
+          "name": { "en": "St. Anton am Arlberg", "uk": "Санкт-Антон-ам-Арльберг" },
+          "lat": 47.1286,
+          "lon": 10.2636
+        },
+        {
+          "name": { "en": "Bregenz lake stage", "uk": "Плавуча сцена Брегенца" },
+          "lat": 47.5067,
+          "lon": 9.7369
+        }
+      ],
+      "briefing": {
+        "en": "**Piece No. 10 — Finale on the water.** The last leg of the summer programme runs through the high west of Austria. Up the Inn valley, over the Arlberg pass at St. Anton, into Vorarlberg, the westernmost province, and out to Lake Constance. At Bregenz the festival plays opera on a huge floating stage built out on the lake, with the audience in an open-air arena on the shore, and every couple of years the stage gets a new, enormous set. The concert grand for the opening night is waiting in the festival house. Lena circles the stage once, sees the scenery towering over the water, and lands at Hohenems with the last page of her notebook still empty.\n\n*Navigation:* west from Innsbruck up the Inn valley past Landeck, then up the Stanzer valley to St. Anton and over the Arlberg pass (about 1,800 m) — cruise 9,000 ft and cross only in good weather. Descend down the Klostertal and the Walgau to the Rhine valley, fly north to Bregenz and the lake stage, then turn back south to Hohenems. Stay clear of Swiss airspace on the far side of the Rhine. Hohenems–Dornbirn has a short paved runway of about 640 m.",
+        "uk": "**П'єса № 10 — Фінал на воді.** Останній етап літньої програми веде крізь високий захід Австрії. Угору долиною Інну, через перевал Арльберг біля Санкт-Антона, у Форарльберг, найзахіднішу землю країни, — і до Боденського озера. У Брегенці фестиваль грає оперу на величезній плавучій сцені, збудованій просто на озері, а глядачі сидять на березі під відкритим небом; кожні кілька років сцена отримує нові велетенські декорації. Концертний рояль для вечора відкриття вже чекає у фестивальному домі. Лена робить одне коло над сценою, бачить декорації, що здіймаються над водою, і сідає в Гогенемсі з ще порожньою останньою сторінкою записничка.\n\n*Навігація:* з Інсбрука на захід угору долиною Інну повз Ландек, далі долиною Штанцер до Санкт-Антона й через перевал Арльберг (близько 1800 м): крейсерська висота 9000 футів, перетинайте лише в добру погоду. Знижуйтеся долинами Клостерталь і Вальгау до долини Рейну, летіть на північ до Брегенца й плавучої сцени, тоді поверніть назад на південь до Гогенемса. Не заходьте у швейцарський простір за Рейном. Гогенемс-Дорнбірн має коротку бетонну смугу близько 640 м."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Eggenberg_Castle"]
+}

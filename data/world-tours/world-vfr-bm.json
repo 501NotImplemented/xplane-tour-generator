@@ -1,0 +1,225 @@
+{
+  "id": "world-vfr-bm",
+  "countries": ["BM", "US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Bermuda: Something Old, Something Blue — A Wedding Flight down the East Coast",
+    "uk": "Бермуди: щось старе, щось блакитне — весільний переліт уздовж Східного узбережжя"
+  },
+  "summary": {
+    "en": "Nell Whitaker is getting married in Bermuda, and her brother Sam has eleven days to fly the family's old turboprop from Cape Cod down the American east coast, collecting relatives, lucky charms and one very nervous grandmother on the way. Ten coastal legs past islands, lighthouses and the dunes of Kitty Hawk, then the long hop over the ocean to Bermuda.",
+    "uk": "Нелл Вітакер виходить заміж на Бермудах, а її брат Сем має одинадцять днів, щоб перегнати старий родинний турбогвинтовий літак від Кейп-Коду вздовж східного узбережжя Америки, збираючи дорогою родичів, обереги й одну дуже схвильовану бабусю. Десять прибережних етапів повз острови, маяки й дюни Кітті-Гок, а тоді довгий стрибок через океан на Бермуди."
+  },
+  "story": {
+    "en": "The invitation arrived in March: *Nell & David, Bermuda, the last Saturday of June.* Everybody in the Whitaker family said yes at once, and then everybody remembered that the Whitakers are spread along five hundred miles of coast and that half of them do not like airliners.\n\nSo Sam, Nell's older brother, offered the family aeroplane. It is a single-engine turboprop that their late grandfather bought second-hand and kept in a hangar at Provincetown, six seats, long range, and a logbook full of trips to the islands. Sam has flown it for years; he has never flown it with his whole family aboard, or six hundred miles over open water.\n\nThere is also a list. Nell, who believes in tradition when it suits her, wants the old rhyme done properly: *something old, something new, something borrowed, something blue* — and each of those things is in a different town. Grandma Ruth's lace veil is in Nantucket. A borrowed brooch waits with cousins in Newport. Aunt Maggie in New Jersey has promised something blue and will not say what. And somewhere in Virginia lives Uncle Pete, who is bringing the rings and insists on coming in person.\n\nThe route follows the coast south, as sailors have always done: Cape Cod, the islands, Long Island, the skyline of New York seen from the Hudson, the beaches of New Jersey and Delaware, the Chesapeake, and the Outer Banks of North Carolina, where flying itself began. From there the only way to Bermuda is straight out to sea, a speck of land 570 nautical miles from the nearest coast.\n\nFly the days in order, pick up the family and the lucky charms, and get everyone to the church on time.",
+    "uk": "Запрошення надійшло в березні: *Нелл і Девід, Бермуди, остання субота червня.* Усі Вітакери відразу відповіли «так», а тоді всі згадали, що родина розкидана на п'ятсот миль узбережжя і що половина з них не любить авіалайнерів.\n\nТож Сем, старший брат Нелл, запропонував родинний літак. Це одномоторний турбогвинтовий літак, який їхній покійний дід купив уживаним і тримав в ангарі в Провінстауні: шість місць, велика дальність і бортовий журнал, повний перельотів на острови. Сем літає на ньому роками, але ще ніколи не літав із усією родиною на борту — і ніколи шістсот миль над відкритою водою.\n\nА ще є список. Нелл, яка вірить у традиції, коли їй так зручно, хоче, щоб старий віршик виконали як слід: *щось старе, щось нове, щось позичене й щось блакитне* — і кожна з цих речей в іншому місті. Мереживна фата бабусі Рут — у Нантакеті. Позичена брошка чекає в кузенів у Ньюпорті. Тітка Меґґі з Нью-Джерсі пообіцяла щось блакитне й не каже, що саме. А десь у Вірджинії живе дядько Піт, який везе обручки й наполягає, що доставить їх особисто.\n\nМаршрут іде на південь уздовж узбережжя, як завжди ходили моряки: Кейп-Код, острови, Лонг-Айленд, обриси Нью-Йорка з-над Гудзону, пляжі Нью-Джерсі й Делаверу, Чесапік і Зовнішні мілини Північної Кароліни, де народилася сама авіація. Звідти на Бермуди можна дістатися лише просто в море — до цятки суходолу за 570 морських миль від найближчого берега.\n\nПролетіть дні по черзі, зберіть родину й обереги і доставте всіх до церкви вчасно."
+  },
+  "legs": [
+    {
+      "from": "KPVC",
+      "to": "KACK",
+      "via": [{ "airport": "KCQX", "action": "low-pass", "lat": 41.6883, "lon": -69.9896 }],
+      "briefing": {
+        "en": "**Day 1 — Something old.** The trip starts at the tip of Cape Cod, where the Pilgrims of the *Mayflower* first came ashore in November 1620; the tall granite Pilgrim Monument above Provincetown marks the spot. Sam loads the luggage, his mother and a garment bag that nobody is allowed to touch, and heads south along the outer beach of the Cape.\n\nFirst errand: Grandma Ruth in Nantucket, with the lace veil she wore at her own wedding — something old. Nantucket was once the whaling capital of the world, and its grey-shingled town still looks as if the ships might come back any day. Ruth has never flown in a small aircraft. She has decided to be brave about it.\n\n*Navigation:* depart Provincetown and follow the outer beach of Cape Cod south past the dunes and lighthouses to Chatham for a low pass, then cross Nantucket Sound south to Nantucket, about 25 NM of water. Cruise 2,500 ft. Nantucket has long runways but busy summer traffic, and sea fog can roll in quickly from the south.",
+        "uk": "**День 1 — Щось старе.** Подорож починається на самому кінчику Кейп-Коду, де в листопаді 1620 року вперше зійшли на берег пілігрими з «Мейфлавера»; це місце позначає висока гранітна вежа Пам'ятника пілігримам над Провінстауном. Сем вантажить багаж, свою маму й чохол для сукні, якого нікому не можна торкатися, і бере курс на південь уздовж зовнішнього пляжу Кейпу.\n\nПерше доручення: бабуся Рут у Нантакеті з мереживною фатою, у якій вона сама колись ішла до шлюбу, — щось старе. Колись Нантакет був світовою столицею китобійного промислу, і його містечко з сірих гонтових будинків досі має такий вигляд, наче кораблі ось-ось повернуться. Рут ніколи не літала на малому літаку. Вона вирішила бути хороброю.\n\n*Навігація:* зліт із Провінстауна, далі на південь уздовж зовнішнього пляжу Кейп-Коду повз дюни й маяки до Четема, прохід над смугою, потім на південь через протоку Нантакет до Нантакета, близько 25 миль над водою. Крейсерська висота 2500 футів. Нантакет має довгі смуги, але влітку там жвавий рух, а з півдня швидко насуває морський туман."
+      }
+    },
+    {
+      "from": "KACK",
+      "to": "KUUU",
+      "via": [
+        {
+          "name": { "en": "Martha's Vineyard", "uk": "Мартас-Віньярд" },
+          "lat": 41.4,
+          "lon": -70.6167,
+          "q": "Q49148"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 2 — Something borrowed.** Grandma Ruth sits in the front seat, holding the veil box on her knees, and by the time Martha's Vineyard slides under the wing she has stopped holding the armrest. The island's western end, Aquinnah, is famous for its clay cliffs striped in red, white and grey above the sea.\n\nIn Newport the cousins wait with the borrowed brooch. Newport is a sailing town above all: the America's Cup was raced off its shores for half a century, and every other June yachts leave from here on the long ocean race to Bermuda — the same destination as the Whitakers, only much slower. Along the cliff walk stand the summer \"cottages\" of the Gilded Age, marble mansions of the richest families of the 1890s.\n\n*Navigation:* from Nantucket fly west along the south shore of Martha's Vineyard, past the Aquinnah cliffs, then across Rhode Island Sound to Newport on Aquidneck Island. Cruise 2,500 ft. Newport State has a short runway inland on the island; keep clear of the Navy airspace around Narragansett Bay.",
+        "uk": "**День 2 — Щось позичене.** Бабуся Рут сидить попереду з коробкою з фатою на колінах, і поки під крилом пропливає Мартас-Віньярд, вона вже не тримається за підлокітник. Західний край острова, Аквінна, славиться глиняними кручами в червоні, білі й сірі смуги над морем.\n\nУ Ньюпорті кузени чекають із позиченою брошкою. Ньюпорт — понад усе місто вітрил: біля його берегів пів століття розігрували Кубок Америки, а кожного другого червня звідси стартують яхти довгих океанських перегонів до Бермуд — туди ж, куди летять Вітакери, тільки значно повільніше. Уздовж стежки над кручами стоять літні «котеджі» Позолоченої доби — мармурові маєтки найбагатших родин 1890-х.\n\n*Навігація:* з Нантакета на захід уздовж південного берега Мартас-Віньярду повз кручі Аквінни, потім через протоку Род-Айленд до Ньюпорта на острові Аквіднек. Крейсерська висота 2500 футів. Ньюпорт-Стейт має коротку смугу вглибині острова; тримайтеся осторонь військового повітряного простору над затокою Наррагансетт."
+      }
+    },
+    {
+      "from": "KUUU",
+      "to": "KHTO",
+      "via": [
+        { "airport": "KBID", "action": "low-pass", "lat": 41.1681, "lon": -71.5778 },
+        {
+          "name": { "en": "Montauk Point Lighthouse", "uk": "Маяк Монток-Пойнт" },
+          "lat": 41.0709,
+          "lon": -71.8572
+        }
+      ],
+      "briefing": {
+        "en": "**Day 3 — Lighthouses for the bride.** A short day, and Nell has asked for photographs: she wants a wall of lighthouses at the reception. Block Island, out in the sound, has two of them, and its little airport sits on a hilltop in the middle of the island; Sam flies a low pass while his cousin leans out of the window with the camera.\n\nMontauk Point at the eastern tip of Long Island is the prize. Its lighthouse was authorised by Congress under President George Washington and finished in 1796, the first lighthouse in the state of New York, and it still stands on its bluff above the Atlantic. Grandma Ruth, who has started enjoying herself, asks for a second pass.\n\n*Navigation:* from Newport fly south-west across Block Island Sound to Block Island for a low pass, then west to Montauk Point and along the South Fork of Long Island to East Hampton. Cruise 2,000 ft. East Hampton has a seasonal control tower and noise-abatement procedures; fly the published routes and keep clear of the beaches at low level.",
+        "uk": "**День 3 — Маяки для нареченої.** Короткий день, і Нелл попросила фотографій: вона хоче стіну маяків на весільному прийнятті. На острові Блок, що в протоці, їх два, а маленький аеропорт стоїть на пагорбі посеред острова; Сем проходить на малій висоті, а кузен висувається з вікна з камерою.\n\nГоловний приз — Монток-Пойнт на східному кінчику Лонг-Айленда. Маяк тут заклали з дозволу Конгресу за президента Джорджа Вашингтона й добудували 1796 року — це перший маяк штату Нью-Йорк, і він досі стоїть на своїй кручі над Атлантикою. Бабуся Рут, якій уже починає подобатися, просить другий захід.\n\n*Навігація:* з Ньюпорта на південний захід через протоку Блок-Айленд до острова Блок, прохід над смугою, потім на захід до Монток-Пойнту й уздовж Південного Форку Лонг-Айленда до Іст-Гемптона. Крейсерська висота 2000 футів. Іст-Гемптон має сезонну диспетчерську вежу й правила зниження шуму; тримайтеся опублікованих маршрутів і не літайте низько над пляжами."
+      }
+    },
+    {
+      "from": "KHTO",
+      "to": "KFRG",
+      "via": [
+        {
+          "name": { "en": "Long Island", "uk": "Лонг-Айленд" },
+          "lat": 40.7889,
+          "lon": -73.2335,
+          "q": "Q18438"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 4 — Grandpa's island.** Long Island is where the Whitakers' grandfather learned to fly, and Sam has planned this leg for him. Before the war the island was the cradle of American aviation: in May 1927 Charles Lindbergh took off from Roosevelt Field, a few miles west of today's route, and flew alone to Paris. During the Second World War, Republic Aviation at Farmingdale built thousands of P-47 Thunderbolt fighters on the field where Sam will land tonight.\n\nThe island below is a long green strip with the barrier beaches of the south shore on the left and the bluffs of the north shore far to the right. Grandma Ruth points out the town where she and Grandpa met at a dance.\n\n*Navigation:* from East Hampton fly west along the middle of Long Island, past the pine barrens and the Shinnecock canal, keeping clear of the Gabreski Class D and under the New York Class B shelves as you approach the west end. Cruise 2,000 ft. Republic Airport is busy with training and business traffic; listen to the ATIS early.",
+        "uk": "**День 4 — Дідів острів.** На Лонг-Айленді дід Вітакерів навчився літати, і Сем спланував цей етап для нього. До війни острів був колискою американської авіації: у травні 1927 року Чарлз Ліндберг злетів із Рузвельт-Філду, за кілька миль на захід від сьогоднішнього маршруту, і сам-один долетів до Парижа. Під час Другої світової Republic Aviation у Фармінгдейлі збудувала тисячі винищувачів P-47 «Тандерболт» на тому самому летовищі, де Сем сідатиме сьогодні ввечері.\n\nОстрів унизу — довга зелена смуга: ліворуч бар'єрні пляжі південного берега, далеко праворуч — кручі північного. Бабуся Рут показує містечко, де вони з дідом познайомилися на танцях.\n\n*Навігація:* з Іст-Гемптона на захід посередині Лонг-Айленда, повз соснові пустища й канал Шиннекок, осторонь зони класу D Габрескі й під уступами зони класу B Нью-Йорка, коли наближатиметеся до західного краю. Крейсерська висота 2000 футів. Аеропорт Ріпаблік завантажений навчальними й діловими польотами; слухайте ATIS заздалегідь."
+      }
+    },
+    {
+      "from": "KFRG",
+      "to": "KBLM",
+      "via": [
+        {
+          "name": { "en": "Central Park Reservoir", "uk": "Резервуар у Центральному парку" },
+          "lat": 40.7851,
+          "lon": -73.9605,
+          "q": "Q1190219"
+        },
+        {
+          "name": { "en": "Statue of Liberty", "uk": "Статуя Свободи" },
+          "lat": 40.6892,
+          "lon": -74.0445
+        }
+      ],
+      "briefing": {
+        "en": "**Day 5 — Down the Hudson.** Nell made one request for herself: \"Fly the river and wave at New York for me.\" The Hudson River corridor lets small aircraft fly below the busy airspace of three major airports, right past the towers of Manhattan, as long as they stay low, keep their speed down and announce themselves on the radio.\n\nSo the Whitakers go sightseeing: the George Washington Bridge, the long green rectangle of Central Park with its reservoir, the skyscrapers of Midtown and Lower Manhattan, and at the end the Statue of Liberty, dedicated in 1886, holding her torch above the harbour. Grandma Ruth cries a little, which she says is the altitude.\n\n*Navigation:* from Republic cross Long Island Sound and fly west under the Class B to the Hudson near the Tappan Zee, then follow the Hudson River exclusion south at or below 1,300 ft, self-announcing on the corridor frequency. Pass the George Washington Bridge and Central Park, circle the Statue of Liberty, exit south over the Verrazzano-Narrows Bridge and follow the New Jersey shore to Monmouth Executive. Study the corridor rules before you go.",
+        "uk": "**День 5 — Униз по Гудзону.** Для себе Нелл попросила одного: «Пролети над річкою й помахай за мене Нью-Йоркові». Коридор над Гудзоном дозволяє малим літакам пролітати під завантаженим повітряним простором трьох великих аеропортів, просто повз хмарочоси Мангеттена, — якщо вони тримаються низько, не женуть і повідомляють про себе по радіо.\n\nТож Вітакери вирушають на екскурсію: міст Джорджа Вашингтона, довгий зелений прямокутник Центрального парку з резервуаром, хмарочоси Мідтауна й Нижнього Мангеттена, а наприкінці — Статуя Свободи, відкрита 1886 року, що тримає факел над гаванню. Бабуся Рут трохи плаче й каже, що це від висоти.\n\n*Навігація:* з Ріпабліка перетніть протоку Лонг-Айленд і летіть на захід під зоною класу B до Гудзону біля Таппан-Зі, потім на південь коридором над Гудзоном не вище 1300 футів, повідомляючи про себе на частоті коридору. Пройдіть міст Джорджа Вашингтона й Центральний парк, облетіть Статую Свободи, вийдіть на південь над мостом Верразано-Нарроуз і вздовж берега Нью-Джерсі долетіть до Монмут-Екзек'ютив. Перед вильотом вивчіть правила коридору."
+      }
+    },
+    {
+      "from": "KBLM",
+      "to": "KOBI",
+      "via": [
+        {
+          "name": { "en": "Barnegat Lighthouse", "uk": "Маяк Барнегат" },
+          "lat": 39.7642,
+          "lon": -74.1062
+        },
+        {
+          "name": { "en": "Lucy the Elephant, Margate", "uk": "Слониха Люсі, Маргейт" },
+          "lat": 39.3206,
+          "lon": -74.5119
+        }
+      ],
+      "briefing": {
+        "en": "**Day 6 — Something blue.** Aunt Maggie lives near Cape May and has kept her promise a secret for three months. To get there the family flies the length of the Jersey Shore: Barnegat Bay, the long sandbar of Long Beach Island with the red-and-white tower of \"Old Barney\", the Barnegat Lighthouse, at its northern tip, then the casinos and boardwalk of Atlantic City.\n\nJust south of Atlantic City, in Margate, stands the strangest landmark of the trip: Lucy the Elephant, a six-storey wooden elephant built in 1881 to attract buyers to a seaside property scheme. Sam circles her twice for the photo wall. At Woodbine Aunt Maggie is waiting on the ramp with a small blue box, and she still will not say what is inside.\n\n*Navigation:* from Monmouth Executive fly south along the coast to Barnegat Inlet and the lighthouse, then follow the barrier islands south past Atlantic City to Margate; stay clear of the Atlantic City Class C or call approach. Cruise 2,000 ft. Woodbine is a quiet airfield in the pine woods inland of the shore.",
+        "uk": "**День 6 — Щось блакитне.** Тітка Меґґі живе біля Кейп-Мей і вже три місяці тримає свою обіцянку в таємниці. Щоб дістатися до неї, родина пролітає вздовж усього узбережжя Нью-Джерсі: затока Барнегат, довга піщана коса острова Лонг-Біч із червоно-білою вежею «Старого Барні», маяка Барнегат, на північному кінці, далі казино й дощаний променад Атлантік-Сіті.\n\nТрохи на південь від Атлантік-Сіті, у Маргейті, стоїть найдивніший орієнтир подорожі: слониха Люсі — шестиповерховий дерев'яний слон, збудований 1881 року, щоб приваблювати покупців до курортного земельного проєкту. Сем двічі облітає її для фотостіни. У Вудбайні тітка Меґґі чекає на пероні з маленькою блакитною коробочкою — і досі не каже, що всередині.\n\n*Навігація:* з Монмут-Екзек'ютив на південь уздовж узбережжя до протоки Барнегат і маяка, потім уздовж бар'єрних островів на південь повз Атлантік-Сіті до Маргейта; тримайтеся осторонь зони класу C Атлантік-Сіті або викличте підхід. Крейсерська висота 2000 футів. Вудбайн — тихий аеродром у сосновому лісі, вглибині від узбережжя."
+      }
+    },
+    {
+      "from": "KOBI",
+      "to": "KGED",
+      "via": [
+        {
+          "name": { "en": "Cape May Lighthouse", "uk": "Маяк Кейп-Мей" },
+          "lat": 38.9332,
+          "lon": -74.9603
+        }
+      ],
+      "briefing": {
+        "en": "**Day 7 — Across the bay.** The aeroplane is full now — Sam, his mother, Grandma Ruth, the cousin with the camera and Aunt Maggie — and the luggage locker is a careful puzzle of suitcases, a veil box, a brooch case and a mysterious blue box. Sam does the weight and balance twice.\n\nThe leg is short but pretty. Cape May, at the very southern tip of New Jersey, is a Victorian seaside town of painted wooden houses, and its lighthouse stands among the dunes of the point. Beyond it the mouth of Delaware Bay is about ten miles wide, with ferries crossing to Cape Henlopen and its old lighthouse dunes on the far shore. Then the flat farmland of Delaware and a quiet field at Georgetown.\n\n*Navigation:* from Woodbine fly south to Cape May Point and its lighthouse, then cross the mouth of Delaware Bay south-west, about 12 NM of water, to Cape Henlopen, and continue inland to Delaware Coastal. Cruise 3,000 ft over the water so that you can glide to either shore. Delaware Coastal (Georgetown) has two paved runways and little traffic.",
+        "uk": "**День 7 — Через затоку.** Літак тепер повний — Сем, його мама, бабуся Рут, кузен із камерою й тітка Меґґі, — а багажне відділення перетворилося на ретельну головоломку з валіз, коробки з фатою, футляра з брошкою й таємничої блакитної коробочки. Сем двічі перераховує масу й центрування.\n\nЕтап короткий, але гарний. Кейп-Мей на самому південному кінчику Нью-Джерсі — вікторіанське курортне містечко з фарбованими дерев'яними будинками, а його маяк стоїть серед дюн мису. За ним гирло затоки Делавер завширшки близько десяти миль; пороми перетинають його до мису Генлопен із дюнами на протилежному березі. Далі рівнинні поля Делаверу й тихий аеродром у Джорджтауні.\n\n*Навігація:* з Вудбайна на південь до мису Кейп-Мей і маяка, потім через гирло затоки Делавер на південний захід, близько 12 миль над водою, до мису Генлопен і далі вглиб суходолу до Делавер-Костал. Над водою тримайте 3000 футів, щоб у разі чого спланувати до будь-якого берега. Делавер-Костал (Джорджтаун) має дві бетонні смуги й мало руху."
+      }
+    },
+    {
+      "from": "KGED",
+      "to": "KTGI",
+      "via": [
+        {
+          "name": { "en": "Assateague Island", "uk": "Острів Ассатіг" },
+          "lat": 38.0918,
+          "lon": -75.2038,
+          "q": "Q289161"
+        },
+        {
+          "name": { "en": "Wallops Island", "uk": "Острів Воллопс" },
+          "lat": 37.8532,
+          "lon": -75.4741,
+          "q": "Q2110026"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 8 — Wild ponies and rockets.** A detour for the cousin, who is twelve and has been promised ponies. Assateague Island, a long empty barrier island on the Maryland and Virginia coast, is home to herds of wild horses that graze the salt marsh and wander the beach. Just south lies Wallops Island, where NASA and its predecessor have launched rockets since 1945; the launch pads stand among the dunes, a strange sight next to the ponies.\n\nThen west across the Chesapeake to Tangier, a tiny island of crab boats and narrow lanes, whose people have their own old-fashioned way of speaking. Uncle Pete has driven his boat over from the mainland to meet them — with the rings.\n\n*Navigation:* from Delaware Coastal fly south along the coast past Ocean City to Assateague Island, then follow the island south to Wallops. Stay well clear of the Wallops restricted area and check whether it is active. Turn west across the Eastern Shore and the Chesapeake to Tangier Island. Cruise 2,500 ft. Tangier's runway is short and right beside the water; mind the crosswind.",
+        "uk": "**День 8 — Дикі поні й ракети.** Гак заради кузена, якому дванадцять і якому обіцяли поні. Острів Ассатіг, довгий безлюдний бар'єрний острів біля узбережжя Меріленду й Вірджинії, — дім табунів диких коней, що пасуться на солончаках і бродять пляжем. Трохи південніше лежить острів Воллопс, звідки NASA та її попередниця запускають ракети з 1945 року; стартові майданчики стоять серед дюн — дивне видовище поруч із поні.\n\nДалі на захід через Чесапік до Танжира — крихітного острова крабових човнів і вузьких провулків, мешканці якого розмовляють по-своєму, на старовинний лад. Дядько Піт приплив сюди своїм човном із материка, щоб зустріти їх, — з обручками.\n\n*Навігація:* з Делавер-Костал на південь уздовж узбережжя повз Оушен-Сіті до острова Ассатіг, потім уздовж острова на південь до Воллопса. Тримайтеся далеко від забороненої зони Воллопс і перевірте, чи вона активна. Поверніть на захід через Східний берег і Чесапік до острова Танжир. Крейсерська висота 2500 футів. Смуга Танжира коротка й біля самої води; зважайте на бічний вітер."
+      }
+    },
+    {
+      "from": "KTGI",
+      "to": "KONX",
+      "via": [
+        {
+          "name": {
+            "en": "Chesapeake Bay Bridge–Tunnel",
+            "uk": "Міст-тунель через Чесапікську затоку"
+          },
+          "lat": 37.02,
+          "lon": -76.05
+        }
+      ],
+      "briefing": {
+        "en": "**Day 9 — The bridge that dives.** Uncle Pete takes the last free seat, pats the pocket with the rings every five minutes, and asks Sam what the long thing in the water is. It is the Chesapeake Bay Bridge–Tunnel, opened in 1964: nearly eighteen miles of low trestles across the mouth of the bay, which twice plunge into tunnels under the shipping channels and come up again on artificial islands. From the air the road seems simply to vanish into the sea.\n\nSouth of the bridge lie the naval harbours of Norfolk and the beaches of Virginia Beach, and beyond them the sounds and marshes of North Carolina. The family spends the night at Currituck, close to the Outer Banks, with the ocean leg only a day away.\n\n*Navigation:* from Tangier fly south down the Chesapeake, keeping over the bay and clear of the Norfolk Class C and the military areas, to the Bridge–Tunnel, then south past Virginia Beach over Back Bay and Currituck Sound to Currituck County. Cruise 2,500 ft; talk to Norfolk approach. Currituck has a long paved runway on the mainland shore of the sound.",
+        "uk": "**День 9 — Міст, що пірнає.** Дядько Піт займає останнє вільне місце, кожні п'ять хвилин плескає по кишені з обручками й питає Сема, що то за довга штука у воді. Це міст-тунель через Чесапікську затоку, відкритий 1964 року: майже вісімнадцять миль низьких естакад через гирло затоки, які двічі пірнають у тунелі під судноплавними фарватерами й виринають на штучних островах. Згори здається, що дорога просто зникає в морі.\n\nНа південь від мосту — військово-морські гавані Норфолка й пляжі Вірджинія-Біч, а за ними протоки й болота Північної Кароліни. Родина ночує в Карратаку, неподалік Зовнішніх мілин, — до океанського етапу лишається один день.\n\n*Навігація:* з Танжира на південь над Чесапіком, тримаючись над затокою й осторонь зони класу C Норфолка та військових зон, до мосту-тунелю, потім на південь повз Вірджинія-Біч над затокою Бек-Бей і протокою Карратак до Карратак-Каунті. Крейсерська висота 2500 футів; тримайте зв'язок із підходом Норфолка. Карратак має довгу бетонну смугу на материковому березі протоки."
+      }
+    },
+    {
+      "from": "KONX",
+      "to": "KMQI",
+      "via": [
+        {
+          "name": { "en": "Currituck Beach Lighthouse", "uk": "Маяк Карратак-Біч" },
+          "lat": 36.3766,
+          "lon": -75.8306
+        },
+        {
+          "name": {
+            "en": "Wright Brothers National Memorial",
+            "uk": "Національний меморіал братів Райт"
+          },
+          "lat": 36.0142,
+          "lon": -75.6681
+        }
+      ],
+      "briefing": {
+        "en": "**Day 10 — Where it all began.** Sam has saved this for the morning before the crossing. On 17 December 1903, on the sand at Kill Devil Hills, Orville and Wilbur Wright made the first controlled, powered flights of an aeroplane; the longest that day covered 852 feet in 59 seconds. A granite monument now stands on top of the big dune they used for their glider flights, and the small First Flight airstrip lies right beside it.\n\nOn the way the family passes the Currituck Beach Lighthouse, a tower of bare red brick, and at the end of the day they land on Roanoke Island, where English colonists settled in 1587 and then vanished — the \"Lost Colony\". Tomorrow there will be nothing but sea.\n\n*Navigation:* from Currituck cross the sound to the Currituck Beach Lighthouse at Corolla, then follow the Outer Banks south along the beach to Kill Devil Hills and circle the Wright Memorial, staying above 1,500 ft over the town and clear of the memorial's airstrip traffic. Continue south across the sound to Dare County Regional on Roanoke Island. Cruise 2,000 ft. Top off the tanks: the next leg is long.",
+        "uk": "**День 10 — Там, де все почалося.** Це Сем приберіг на ранок перед перельотом через океан. 17 грудня 1903 року на піску в Кілл-Девіл-Гіллз Орвілл і Вілбур Райти здійснили перші керовані польоти літака з двигуном; найдовший того дня тривав 59 секунд і склав 852 фути. Нині на вершині великої дюни, з якої вони запускали свої планери, стоїть гранітний пам'ятник, а поруч лежить маленька смуга Ферст-Флайт.\n\nДорогою родина минає маяк Карратак-Біч — вежу з неоштукатуреної червоної цегли, а наприкінці дня сідає на острові Роанок, де 1587 року оселилися англійські колоністи, а потім безслідно зникли, — «Загублена колонія». Завтра не буде нічого, крім моря.\n\n*Навігація:* з Карратака через протоку до маяка Карратак-Біч у Короллі, потім на південь уздовж пляжів Зовнішніх мілин до Кілл-Девіл-Гіллз; облетіть меморіал Райтів не нижче 1500 футів над містом і осторонь руху на смузі меморіалу. Далі на південь через протоку до Дер-Каунті-Ріджинал на острові Роанок. Крейсерська висота 2000 футів. Заправтеся повністю: наступний етап довгий."
+      }
+    },
+    {
+      "from": "KMQI",
+      "to": "TXKF",
+      "via": [
+        {
+          "name": { "en": "Cape Hatteras Lighthouse", "uk": "Маяк мису Гаттерас" },
+          "lat": 35.2505,
+          "lon": -75.5288
+        },
+        {
+          "name": { "en": "Town Hill, Bermuda", "uk": "Таун-Гілл, Бермуди" },
+          "lat": 32.3167,
+          "lon": -64.7333,
+          "q": "Q6421145"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 11 — Something new.** The last leg begins with a farewell to the coast. The Cape Hatteras Lighthouse, black-and-white spiral stripes, the tallest brick lighthouse in America, watches over Diamond Shoals, the \"Graveyard of the Atlantic\". Then the beach falls behind, and for nearly six hundred miles there is only the blue water of the Gulf Stream and the open ocean.\n\nBermuda appears at last as a pale green hook ringed with reefs. Its story began with a shipwreck: in 1609 the *Sea Venture*, bound for Virginia, was driven onto these reefs, and its survivors became the first settlers. Sam flies once along the island past Town Hill, its highest point at less than 80 m, then lands at L.F. Wade. Nell is at the airport. The something new, it turns out, is her: the bride.\n\n*Navigation:* from Manteo fly south along the Outer Banks to Cape Hatteras, then set course east-south-east, about 570 NM over the ocean. File a flight plan, carry life jackets and a raft, check the weather for the Gulf Stream and the Bermuda forecast, and keep fuel reserves for a return. Cruise FL170 or as filed. On arrival follow Bermuda Approach; the runway lies on St David's Island at the eastern end.",
+        "uk": "**День 11 — Щось нове.** Останній етап починається з прощання з узбережжям. Маяк мису Гаттерас у чорно-білу спіральну смугу, найвищий цегляний маяк Америки, стереже Даймонд-Шолз — «Цвинтар Атлантики». Потім пляж лишається позаду, і майже шістсот миль немає нічого, крім синьої води Гольфстріму й відкритого океану.\n\nНарешті з'являються Бермуди — блідо-зелений гачок в оправі рифів. Їхня історія почалася з корабельної аварії: 1609 року «Сі Венчер», що йшов до Вірджинії, викинуло на ці рифи, і ті, хто вижив, стали першими поселенцями. Сем один раз пролітає вздовж острова повз Таун-Гілл, найвищу точку, нижчу за 80 м, і сідає в аеропорту імені Л. Ф. Вейда. Нелл чекає в аеропорту. Щось нове, як з'ясовується, — це вона сама: наречена.\n\n*Навігація:* з Мантео на південь уздовж Зовнішніх мілин до мису Гаттерас, потім курс на схід-південний схід, близько 570 миль над океаном. Подайте план польоту, візьміть рятувальні жилети й пліт, перевірте погоду над Гольфстрімом і прогноз для Бермуд, майте запас пального на повернення. Крейсерський ешелон FL170 або згідно з планом. Після прибуття виконуйте вказівки Bermuda Approach; смуга лежить на острові Сент-Девідс на східному краю."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Montauk_Point_Light",
+    "https://en.wikipedia.org/wiki/Lucy_the_Elephant",
+    "https://en.wikipedia.org/wiki/Chesapeake_Bay_Bridge%E2%80%93Tunnel",
+    "https://en.wikipedia.org/wiki/Cape_Hatteras_Light",
+    "https://en.wikipedia.org/wiki/Sea_Venture"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "world-vfr-ky",
+  "countries": ["KY", "CU", "JM"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Cayman, Cuba and Jamaica: Where the Turtles Go",
+    "uk": "Кайман, Куба й Ямайка: Куди пливуть черепахи"
+  },
+  "summary": {
+    "en": "Every satellite tag tells a story. A marine biologist from the Cayman Islands and her pilot follow the signals of the green turtles that nested on Cayman beaches this summer, across the Caribbean to the south coast of Cuba and around Jamaica. Ten legs over reefs, cays, mountains and wide blue water.",
+    "uk": "Кожна супутникова мітка розповідає історію. Морська біологиня з Кайманових островів і її пілот ідуть за сигналами зелених черепах, що цього літа відклали яйця на кайманових пляжах, — через Карибське море до південного узбережжя Куби й довкола Ямайки. Десять етапів над рифами, острівцями, горами й широкою синьою водою."
+  },
+  "story": {
+    "en": "When Christopher Columbus sighted the two smaller Cayman Islands in May 1503, the sea around them was so full of turtles that he named them *Las Tortugas*. For centuries afterwards Caymanian schooners sailed to the cays south of Cuba and far beyond to catch green turtles, and the turtle is still on the islands' coat of arms. Today the turtles are protected, and the people who follow them carry not harpoons but antennas.\n\nDr. Maya Bodden studies the green turtles that come ashore on the beaches of the three islands. This summer her team fixed small satellite tags to the shells of six nesting females. When the season ended, the turtles left the beaches and swam away to their feeding grounds, and the signals spread across the map like spilled ink: one north to the seagrass south of Cuba, others east along the Cuban coast, two to the shores of Jamaica. To see where they have settled, and what the waters are like, Maya needs to go there herself.\n\nHer pilot is Leon Ebanks, who flies charters between the islands and has spent more hours over open water than over land. His four-seater carries life jackets, a raft, a long-range radio, and now a tracking receiver taped to the glare shield. \"Just tell me where the turtle is,\" he says, \"and I'll tell you if we have the fuel.\"\n\nThe route starts on Cayman Brac and crosses more than a hundred miles of sea to Cuba, follows the south of the island past Trinidad, Camagüey and the Sierra Maestra, jumps to Jamaica, and comes home over the open Caribbean to Little Cayman and Grand Cayman. Each leg follows one signal. Plan your fuel with reserves for every sea crossing, file a flight plan and carry survival equipment: there is nothing but water between the islands.",
+    "uk": "Коли Христофор Колумб у травні 1503 року побачив два менші Кайманові острови, море довкола них так кишіло черепахами, що він назвав їх Лас-Тортуґас — Черепашачими. Відтоді століттями кайманові шхуни ходили до острівців на південь від Куби й ще далі ловити зелених черепах, і черепаха досі красується на гербі островів. Нині черепахи під охороною, а ті, хто йде їхнім слідом, носять не гарпуни, а антени.\n\nДокторка Мая Бодден вивчає зелених черепах, які виходять на пляжі трьох островів. Цього літа її команда закріпила невеликі супутникові мітки на панцирах шести самиць, що відкладали яйця. Коли сезон скінчився, черепахи покинули пляжі й попливли до своїх пасовищ, і сигнали розтеклися мапою, мов розлите чорнило: одна на північ, до морських трав на південь від Куби, інші на схід уздовж кубинського узбережжя, дві — до берегів Ямайки. Щоб побачити, де вони оселилися і які там води, Мая мусить побувати там сама.\n\nЇї пілот — Леон Ебенкс, який літає чартерами між островами й налітав над відкритою водою більше годин, ніж над суходолом. У його чотиримісному літаку — рятувальні жилети, пліт, далекобійна рація, а тепер ще й приймач сигналів, приклеєний скотчем до козирка приладової дошки. «Ти тільки скажи, де черепаха, — каже він, — а я скажу, чи вистачить пального».\n\nМаршрут починається на Кайман-Браку й перетинає понад сто миль моря до Куби, тягнеться півднем острова повз Тринідад, Камаґуей і Сьєрра-Маестру, перестрибує на Ямайку й повертається додому над відкритим Карибським морем на Літл-Кайман і Великий Кайман. Кожен етап іде за одним сигналом. Плануйте пальне із запасом на кожен морський перетин, подавайте план польоту й беріть рятувальне спорядження: між островами нічого, крім води."
+  },
+  "legs": [
+    {
+      "from": "MWCB",
+      "to": "MUTD",
+      "via": [
+        {
+          "name": { "en": "The Bluff of Cayman Brac", "uk": "Блаф на Кайман-Браку" },
+          "lat": 19.72,
+          "lon": -79.79
+        }
+      ],
+      "briefing": {
+        "en": "**Signal 1 — The long crossing.** The first turtle, tag number one, which Maya calls *Bluff*, left Cayman Brac in a straight line to the north and has been feeding for weeks on the seagrass off the south coast of Cuba near Trinidad. Leon takes off past the Bluff, the limestone cliff that rises along the spine of the island to about 140 ft above the sea, its caves once used as shelters from hurricanes. Then there is only water: more than a hundred nautical miles of the deep Caribbean, with Maya watching the receiver and the sea for the dark shapes of turtles at the surface. At last the mountains of the Escambray appear on the horizon, and below them the old colonial town of Trinidad.\n\n*Navigation:* depart Cayman Brac eastbound along the Bluff, then turn north for Trinidad, about 120 NM over open sea. Cruise 7,500 ft to stay in radio contact and gain gliding range; carry life jackets and a raft and file a flight plan. Make landfall west of Trinidad, with the Escambray mountains rising beyond. Alberto Delgado airfield lies just north of the town.",
+        "uk": "**Сигнал 1 — Довгий перетин.** Перша черепаха, мітка номер один, яку Мая звуть Блаф, рушила з Кайман-Браку прямо на північ і вже кілька тижнів пасеться на морських травах біля південного узбережжя Куби поблизу Тринідада. Леон злітає повз Блаф — вапнякову кручу, що здіймається вздовж хребта острова приблизно на 140 футів над морем; у її печерах колись ховалися від ураганів. Далі — тільки вода: понад сто морських миль глибокого Карибського моря, і Мая стежить то за приймачем, то за морем, виглядаючи темні обриси черепах на поверхні. Нарешті на обрії з'являються гори Ескамбрай, а під ними — старе колоніальне місто Тринідад.\n\n*Навігація:* злітайте з Кайман-Браку на схід уздовж Блафа, тоді беріть на північ, на Тринідад — близько 120 миль над відкритим морем. Крейсерська висота 7500 футів, щоб не втрачати радіозв'язку й мати запас планування; візьміть рятувальні жилети й пліт і подайте план польоту. Виходьте на берег на захід від Тринідада, за яким здіймаються гори Ескамбрай. Аеродром Альберто Дельґадо — одразу на північ від міста."
+      }
+    },
+    {
+      "from": "MUTD",
+      "to": "MUCA",
+      "via": [
+        {
+          "name": {
+            "en": "Valley of the Sugar Mills (Manaca Iznaga)",
+            "uk": "Долина цукроварень (Манака-Існаґа)"
+          },
+          "lat": 21.847,
+          "lon": -79.772
+        },
+        { "airport": "MUSS", "action": "low-pass", "lat": 21.97, "lon": -79.4427 }
+      ],
+      "briefing": {
+        "en": "**Signal 2 — Inland, for once.** Bluff is where she should be, grazing in a shallow bay, and Maya is satisfied. The next signal, from turtle number two, comes from much further east, so Leon takes the shortest way across the land. East of Trinidad lies the Valley of the Sugar Mills, which shares the town's place on the UNESCO World Heritage list since 1988; in its middle rises the slender tower of Manaca Iznaga, from which overseers once watched the cane fields. Further on Leon makes a low pass over the airfield of Sancti Spíritus, one of the first towns the Spaniards founded on the island, and then follows the flat farmland to Ciego de Ávila, a town of pineapple fields in the narrowest part of central Cuba.\n\n*Navigation:* depart Trinidad north-east up the valley to the Manaca Iznaga tower, continue to Sancti Spíritus and low-pass its runway, then head east over flat country to Ciego de Ávila. Cruise 2,500 ft. Máximo Gómez airport lies north of the town, with a long paved runway.",
+        "uk": "**Сигнал 2 — Цього разу суходолом.** Блаф там, де й має бути, — пасеться в мілкій затоці, і Мая задоволена. Наступний сигнал, від черепахи номер два, приходить набагато далі на сході, тож Леон бере найкоротший шлях через суходіл. На схід від Тринідада лежить Долина цукроварень, що з 1988 року ділить із містом місце в списку Світової спадщини ЮНЕСКО; посередині здіймається струнка вежа Манака-Існаґа, з якої наглядачі колись стежили за тростиновими полями. Далі Леон проходить на малій висоті над аеродромом Санкті-Спірітуса, одного з перших міст, заснованих іспанцями на острові, і понад пласкими полями летить до Сьєґо-де-Авіли — міста ананасових плантацій у найвужчій частині центральної Куби.\n\n*Навігація:* від Тринідада летіть на північний схід долиною до вежі Манака-Існаґа, далі до Санкті-Спірітуса, пройдіть низько над його смугою, тоді беріть на схід над рівниною до Сьєґо-де-Авіли. Крейсерська висота 2500 футів. Аеропорт Максімо Ґомес — на північ від міста, з довгою бетонною смугою."
+      }
+    },
+    {
+      "from": "MUCA",
+      "to": "MUCM",
+      "via": [{ "airport": "MUFL", "action": "low-pass", "lat": 21.4997, "lon": -78.2028 }],
+      "briefing": {
+        "en": "**Signal 3 — The gardens of the queen.** Turtle number two, *Reina*, has chosen the richest feeding ground of all: the Jardines de la Reina, the Gardens of the Queen, a long chain of mangrove cays and coral reefs off the south coast, named by Columbus in honour of the Spanish queen and now a marine park where fishing is strictly limited. There is no airfield on the cays, so Maya can only read the signal as they fly south-east across the cattle plains of Camagüey, with royal palms standing alone in the pastures and the coast a blue line on the right. Leon makes a low pass over the little strip at Florida, then lands at Camagüey, a city of twisting streets and great clay water jars.\n\n*Navigation:* fly south-east over flat ranch land to Florida and low-pass its short runway, then continue east to Camagüey. Cruise 2,500 ft. Ignacio Agramonte airport lies north-east of the city; ask for a VFR arrival and expect airline traffic.",
+        "uk": "**Сигнал 3 — Сади королеви.** Черепаха номер два, Рейна, обрала найбагатше пасовище: Хардінес-де-ла-Рейна, Сади Королеви, — довгий ланцюжок мангрових острівців і коралових рифів біля південного узбережжя, названий Колумбом на честь іспанської королеви; нині це морський парк, де рибальство суворо обмежене. На острівцях немає аеродрому, тож Мая може лише читати сигнал, поки вони летять на південний схід над скотарськими рівнинами Камаґуея, де посеред пасовищ самотньо стоять королівські пальми, а праворуч синіє смужка узбережжя. Леон проходить низько над маленькою смугою у Флориді й сідає в Камаґуеї — місті звивистих вулиць і великих глиняних глеків для води.\n\n*Навігація:* летіть на південний схід над пласкими пасовищами до Флориди й пройдіть низько над її короткою смугою, тоді далі на схід до Камаґуея. Крейсерська висота 2500 футів. Аеропорт Іґнасіо Аґрамонте — на північний схід від міста; запитайте прибуття за ПВП і чекайте рейсових літаків."
+      }
+    },
+    {
+      "from": "MUCM",
+      "to": "MUMZ",
+      "via": [{ "airport": "MUVT", "action": "low-pass", "lat": 20.9878, "lon": -76.9358 }],
+      "briefing": {
+        "en": "**Signal 4 — The gulf of the river.** Turtle number three, *Lucky*, earned her name on the nesting beach, where she dug her nest a hand's width from the high-tide line. Her signal now comes from the Gulf of Guacanayabo, the wide, shallow bay into which the Cauto, the longest river of Cuba, pours its brown water. Leon flies south-east over sugar cane and pasture, makes a low pass over Las Tunas, and then descends towards the gulf, where the green sea is spotted with mangrove islets. Maya counts the dark shapes in the shallows and smiles: Lucky is not alone. At the head of the gulf lies Manzanillo, its seafront famous for the big mechanical street organs that play danzones on Sunday afternoons.\n\n*Navigation:* fly south-east from Camagüey to Las Tunas and low-pass its runway, then turn south-west over the Cauto plain to the coast of the Gulf of Guacanayabo. Cruise 2,500 ft, with the Sierra Maestra rising ahead. Sierra Maestra airport lies south of Manzanillo, near the foothills.",
+        "uk": "**Сигнал 4 — Затока річки.** Черепаха номер три, Щаслива, заробила своє ім'я ще на пляжі, викопавши гніздо на долоню від лінії припливу. Тепер її сигнал іде із затоки Гуаканаябо — широкої мілкої бухти, куди Кауто, найдовша річка Куби, несе свою буру воду. Леон летить на південний схід над тростиною й пасовищами, проходить низько над Лас-Тунасом, а тоді знижується до затоки, де зелене море поцятковане мангровими острівцями. Мая лічить темні обриси на мілині й усміхається: Щаслива не сама. У глибині затоки лежить Мансанільйо, чия набережна славиться великими механічними вуличними органами, що недільними пообіддями грають дансони.\n\n*Навігація:* від Камаґуея летіть на південний схід до Лас-Тунаса й пройдіть низько над його смугою, тоді поверніть на південний захід над рівниною Кауто до узбережжя затоки Гуаканаябо. Крейсерська висота 2500 футів; попереду здіймається Сьєрра-Маестра. Аеропорт Сьєрра-Маестра — на південь від Мансанільйо, біля передгір'їв."
+      }
+    },
+    {
+      "from": "MUMZ",
+      "to": "MUCU",
+      "via": [
+        {
+          "name": { "en": "Pico Turquino", "uk": "Пік Туркіно" },
+          "lat": 19.9894,
+          "lon": -76.8358,
+          "q": "Q1145743"
+        }
+      ],
+      "briefing": {
+        "en": "**Signal 5 — Under the mountains.** Turtle number four, *Sierra*, went where the water is deepest: the narrow southern coast of eastern Cuba, where the Sierra Maestra falls straight into the sea and Pico Turquino, the highest mountain of the island at 1,974 m, stands only a few miles from the shore. Here the reef is a thin fringe and the sea bed drops away to the abyss of the Cayman Trench. Leon flies along the empty coast with the mountain high on his left, and Maya hears Sierra's tag ping close below, near a little bay of black sand. The leg ends at Santiago de Cuba, the second city of the island, at the head of its deep, bottle-shaped bay.\n\n*Navigation:* cross the western end of the Sierra Maestra at 6,500 ft, or follow the valley south-west to the coast, then fly east along the shoreline at 2,500 ft, passing beside Pico Turquino, never over it; expect clouds and turbulence on the peaks. Antonio Maceo airport lies on a plateau above the sea south of Santiago.",
+        "uk": "**Сигнал 5 — Під горами.** Черепаха номер чотири, Сьєрра, попливла туди, де вода найглибша: до вузького південного узбережжя східної Куби, де Сьєрра-Маестра обривається просто в море, а пік Туркіно, найвища гора острова заввишки 1974 м, стоїть лише за кілька миль від берега. Риф тут — тоненька облямівка, а дно провалюється в безодню Кайманового жолоба. Леон летить уздовж безлюдного узбережжя, ліворуч височіє гора, і Мая чує, як мітка Сьєрри пищить зовсім поруч, біля маленької бухти з чорним піском. Етап закінчується в Сантьяґо-де-Куба, другому місті острова, у глибині його глибокої затоки, схожої на пляшку.\n\n*Навігація:* перетніть західний край Сьєрра-Маестри на 6500 футах або пройдіть долиною на південний захід до узбережжя, тоді летіть на схід понад берегом на 2500 футах, повз пік Туркіно, але не над ним; на вершинах чекайте хмар і турбулентності. Аеропорт Антоніо Масео — на плато над морем на південь від Сантьяґо."
+      }
+    },
+    {
+      "from": "MUCU",
+      "to": "MKKJ",
+      "via": [
+        {
+          "name": { "en": "Castillo del Morro, Santiago", "uk": "Фортеця Морро в Сантьяґо" },
+          "lat": 19.9686,
+          "lon": -75.8714
+        }
+      ],
+      "briefing": {
+        "en": "**Signal 6 — To the island of springs.** The last two signals come from Jamaica, and the way there crosses the open sea. Leon climbs out past the Castillo de San Pedro de la Roca, the Morro fortress on the cliff at the mouth of Santiago's bay, built from the 17th century onwards and listed by UNESCO in 1997. Then he points the nose south-east. For almost an hour there is nothing but blue water, until the Blue Mountains of Jamaica rise from the haze, their tops wrapped in cloud. Jamaica's name is often traced to the Taíno word *Xaymaca*, the land of wood and water, and from the air you see why: green slopes, rivers and waterfalls everywhere. Port Antonio, with its twin harbours and the little Navy Island between them, waits on the north-east coast.\n\n*Navigation:* depart Santiago west, circle the Morro at 1,500 ft, then turn south-east for Port Antonio, about 110 NM over open sea. Cruise 7,500 ft; carry survival equipment and file a flight plan. Make landfall on Jamaica's north-east coast, keeping the Blue Mountains on your left. Ken Jones is a short paved strip on the coast west of Port Antonio; expect a sea breeze and showers over the hills.",
+        "uk": "**Сигнал 6 — На острів джерел.** Останні два сигнали йдуть із Ямайки, і шлях туди лежить через відкрите море. Леон набирає висоту повз Кастільйо-де-Сан-Педро-де-ла-Рока — фортецю Морро на скелі біля входу в затоку Сантьяґо, будовану з XVII століття й 1997 року внесену до списку ЮНЕСКО. Тоді він спрямовує ніс на південний схід. Майже годину внизу тільки синя вода, аж поки з серпанку не постають Сині гори Ямайки з вершинами, оповитими хмарами. Назву Ямайки часто виводять зі слова таїно «Хаймака» — земля лісів і вод, — і згори видно чому: зелені схили, ріки й водоспади всюди. Порт-Антоніо з двома гаванями й маленьким островом Нейві-Айленд між ними чекає на північно-східному узбережжі.\n\n*Навігація:* злітайте з Сантьяґо на захід, зробіть коло над Морро на 1500 футах, тоді беріть на південний схід, на Порт-Антоніо, — близько 110 миль над відкритим морем. Крейсерська висота 7500 футів; візьміть рятувальне спорядження й подайте план польоту. Виходьте на північно-східний берег Ямайки, тримаючи Сині гори ліворуч. Кен-Джонс — коротка бетонна смуга на узбережжі на захід від Порт-Антоніо; чекайте морського бризу й злив над пагорбами."
+      }
+    },
+    {
+      "from": "MKKJ",
+      "to": "MKBS",
+      "via": [
+        {
+          "name": {
+            "en": "Blue and John Crow Mountains National Park",
+            "uk": "Національний парк Блу-Маунтінс і Джон Кроу"
+          },
+          "lat": 18.0775,
+          "lon": -76.5711,
+          "q": "Q4930049"
+        }
+      ],
+      "briefing": {
+        "en": "**Signal 7 — The Blue Mountains.** Turtle number five, *Misty*, feeds in the seagrass along Jamaica's north coast, so today Maya has time for the mountains. Leon flies south towards the Blue and John Crow Mountains National Park, a UNESCO World Heritage site since 2015, both for its rainforest and for the memory of the Maroons, who found freedom in these hills. The peaks rise to 2,256 m at Blue Mountain Peak, and the famous coffee grows on the misty slopes below. Leon turns back before the clouds close in and follows the green north coast west to the airport named after Ian Fleming, who wrote his James Bond novels at his house on this coast. Below, Maya finally sees Misty's signal light up the screen.\n\n*Navigation:* climb out of Ken Jones southbound towards the mountains, turn west along their northern slopes at 5,500 ft, staying below the clouds and well clear of the peaks, then descend north-west to the coast and follow it west. Ian Fleming International lies on the coast east of Ocho Ríos; expect showers over the hills.",
+        "uk": "**Сигнал 7 — Сині гори.** Черепаха номер п'ять, Імла, пасеться на морських травах уздовж північного узбережжя Ямайки, тож сьогодні в Маї є час для гір. Леон летить на південь, до Національного парку Блу-Маунтінс і Джон Кроу, який із 2015 року внесено до Світової спадщини ЮНЕСКО — і за тропічний ліс, і за пам'ять про маронів, що знайшли свободу в цих горах. Вершини сягають 2256 м на Блу-Маунтін-Пік, а на туманних схилах нижче росте знаменита кава. Леон повертає, перш ніж хмари зімкнуться, і понад зеленим північним узбережжям летить на захід до аеропорту імені Яна Флемінґа, який писав романи про Джеймса Бонда у своєму будинку на цьому березі. Унизу Мая нарешті бачить, як на екрані спалахує сигнал Імли.\n\n*Навігація:* після зльоту з Кен-Джонса беріть на південь до гір, поверніть на захід уздовж їхніх північних схилів на 5500 футах, тримаючись під хмарами й далеко від вершин, тоді знижуйтеся на північний захід до узбережжя й летіть уздовж нього на захід. Міжнародний аеропорт Яна Флемінґа — на узбережжі на схід від Очо-Ріоса; над пагорбами чекайте злив."
+      }
+    },
+    {
+      "from": "MKBS",
+      "to": "MKNG",
+      "via": [
+        {
+          "name": { "en": "Dunn's River Falls", "uk": "Водоспад Даннс-Рівер" },
+          "lat": 18.417,
+          "lon": -77.135
+        },
+        { "airport": "MKJS", "action": "low-pass", "lat": 18.5037, "lon": -77.9134 }
+      ],
+      "briefing": {
+        "en": "**Signal 8 — The west end.** The sixth and last turtle, *Seven*, went furthest: to the reefs off Negril, at the western tip of Jamaica. Leon follows the north coast past Ocho Ríos and Dunn's River Falls, where the river tumbles over limestone terraces straight onto the beach, then past the bays and old sugar estates of Trelawny to Montego Bay, where he makes a low pass along the runway of Sangster International. Beyond, the coast turns south-west, the hills fall back, and Negril appears: a long white beach on one side and dark cliffs on the other, with the turquoise reef between them. Seven's signal is strong and steady. All six turtles are found.\n\n*Navigation:* follow the north coast west at 2,000 ft with the sea on your right, past Dunn's River Falls to Montego Bay; request a low pass at Sangster International, then continue along the coast to Negril. Negril aerodrome is a short paved strip of under 800 m just behind the beach: plan a precise approach and watch for crosswind.",
+        "uk": "**Сигнал 8 — Західний край.** Шоста й остання черепаха, Сьома, запливла найдалі — до рифів біля Неґріла, на західному краєчку Ямайки. Леон летить уздовж північного узбережжя повз Очо-Ріос і водоспад Даннс-Рівер, де річка сходами вапнякових терас спадає просто на пляж, далі повз затоки й старі цукрові маєтки Трелоні до Монтеґо-Бею, де проходить на малій висоті вздовж смуги Міжнародного аеропорту Сенґстер. За ним берег повертає на південний захід, пагорби відступають, і з'являється Неґріл: з одного боку довгий білий пляж, з іншого — темні скелі, а між ними бірюзовий риф. Сигнал Сьомої сильний і рівний. Усі шість черепах знайдено.\n\n*Навігація:* летіть уздовж північного узбережжя на захід на 2000 футах, тримаючи море праворуч, повз водоспад Даннс-Рівер до Монтеґо-Бею; запитайте проліт на малій висоті над Сенґстером, тоді далі вздовж узбережжя до Неґріла. Аеродром Неґріла — коротка бетонна смуга менш як 800 м одразу за пляжем: заходьте точно й зважайте на боковий вітер."
+      }
+    },
+    {
+      "from": "MKNG",
+      "to": "MWCL",
+      "via": [
+        {
+          "name": { "en": "Negril Lighthouse", "uk": "Маяк Неґріла" },
+          "lat": 18.249,
+          "lon": -78.366
+        }
+      ],
+      "briefing": {
+        "en": "**Signal 9 — Homeward over the deep.** Now the journey turns for home. Leon takes off and circles the white lighthouse on the cliffs of Negril's West End, the westernmost point of Jamaica, then sets course north-west across the open Caribbean. It is the longest leg of the trip, and Maya spends it writing her report on her knees: six turtles, six feeding grounds, all healthy. Below them lies the Cayman Trench, the deepest part of the Caribbean Sea. At last a low green line appears ahead: Little Cayman, the smallest and quietest of the three islands, where the red-footed boobies nest by the hundred around a salt pond and the reef wall of Bloody Bay drops into blue darkness.\n\n*Navigation:* depart Negril and circle the lighthouse, then head north-west for Little Cayman, about 125 NM over open sea. Cruise 7,500 ft; carry survival equipment and file a flight plan. Little Cayman's Edward Bodden Airfield is a short paved strip of under 900 m on the south side of the island: watch for birds from the pond beside it.",
+        "uk": "**Сигнал 9 — Додому над безоднею.** Тепер подорож повертає додому. Леон злітає й робить коло над білим маяком на скелях Вест-Енду в Неґрілі — найзахіднішій точці Ямайки, — а тоді бере курс на північний захід через відкрите Карибське море. Це найдовший етап подорожі, і Мая весь час пише звіт на колінах: шість черепах, шість пасовищ, усі здорові. Під ними — Кайманів жолоб, найглибше місце Карибського моря. Нарешті попереду з'являється низька зелена смужка: Літл-Кайман, найменший і найтихіший із трьох островів, де сотнями гніздяться червононогі олуші довкола солоного ставка, а рифова стіна затоки Бладі-Бей обривається в синю темряву.\n\n*Навігація:* злітайте з Неґріла й зробіть коло над маяком, тоді беріть на північний захід, на Літл-Кайман, — близько 125 миль над відкритим морем. Крейсерська висота 7500 футів; візьміть рятувальне спорядження й подайте план польоту. Аеродром Едварда Боддена на Літл-Каймані — коротка бетонна смуга менш як 900 м на південному боці острова: стережіться птахів зі ставка поруч."
+      }
+    },
+    {
+      "from": "MWCL",
+      "to": "MWCR",
+      "via": [
+        {
+          "name": { "en": "Grand Cayman (East End)", "uk": "Великий Кайман (Іст-Енд)" },
+          "lat": 19.33,
+          "lon": -81.24,
+          "q": "Q737765"
+        }
+      ],
+      "briefing": {
+        "en": "**Signal 10 — The nesting beach.** The last leg brings the team home to Grand Cayman, the largest of the islands, where Maya will present her findings. Leon crosses the sea west and makes landfall at the East End, where the reef is close to the shore and the waves break white all along it. He follows the south coast past Bodden Town, the old capital, and Maya points out the beach where turtle number one was tagged on a June night. Over the North Sound, sandbars glow pale green under the water, and the long curve of Seven Mile Beach shines on the western shore. Next summer the turtles will come back to these beaches, and Maya will be waiting with new tags.\n\n*Navigation:* fly west from Little Cayman over about 60 NM of open sea at 4,500 ft and make landfall at the East End of Grand Cayman. Follow the south coast west at 1,500 ft towards George Town. Owen Roberts International lies just east of George Town; contact the tower early, it is a busy airport with airline traffic.",
+        "uk": "**Сигнал 10 — Пляж, де все почалося.** Останній етап повертає команду додому, на Великий Кайман, найбільший з островів, де Мая представить свої знахідки. Леон перетинає море на захід і виходить на берег біля Іст-Енду, де риф підступає до самого берега, а хвилі біло розбиваються вздовж нього. Він летить південним узбережжям повз Боддентаун, давню столицю, і Мая показує пляж, де червневої ночі мітили черепаху номер один. Над Норт-Саундом піщані мілини світяться блідо-зеленим під водою, а на західному березі сяє довга дуга пляжу Севен-Майл-Біч. Наступного літа черепахи повернуться на ці пляжі, і Мая чекатиме на них із новими мітками.\n\n*Навігація:* від Літл-Каймана летіть на захід — близько 60 миль відкритого моря на 4500 футах — і виходьте на берег біля Іст-Енду Великого Каймана. Далі на захід уздовж південного узбережжя на 1500 футах до Джорджтауна. Міжнародний аеропорт Оуена Робертса — одразу на схід від Джорджтауна; виходьте на зв'язок із вежею заздалегідь, це жвавий аеропорт із рейсовими літаками."
+      }
+    }
+  ],
+  "sources": ["https://gov.ky/history"]
+}

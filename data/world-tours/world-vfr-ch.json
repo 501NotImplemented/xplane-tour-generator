@@ -1,0 +1,261 @@
+{
+  "id": "world-vfr-ch",
+  "countries": ["CH"],
+  "coversWithoutStop": ["LI"],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Switzerland: The Bider Film — Scenes from the Roof of Europe",
+    "uk": "Швейцарія: Фільм про Бідера — сцени з даху Європи"
+  },
+  "summary": {
+    "en": "A small film crew is shooting a documentary about Oskar Bider, who flew a Blériot across the Alps in 1913. Their pilot must find every shot from the air: watch valleys, glaciers, passes and lakes. Twelve legs around Switzerland, past Liechtenstein's Rhine valley, and back to the shores of Lake Geneva.",
+    "uk": "Невелика знімальна група робить документальний фільм про Оскара Бідера, який 1913 року перелетів Альпи на «Блеріо». Їхній пілот має знайти з повітря кожен кадр: долини годинникарів, льодовики, перевали й озера. Дванадцять етапів довкола Швейцарії, повз Рейнську долину Ліхтенштейну — і назад до берегів Женевського озера."
+  },
+  "story": {
+    "en": "On 13 July 1913, at four in the morning, a young Swiss pilot named Oskar Bider took off from a field in Bern in a fragile Blériot monoplane. He climbed towards the Bernese Alps, crossed the saddle of the Jungfraujoch at about 3,600 metres with very little height to spare, landed at Domodossola for fuel and flew on to Milan. Weeks later he flew back across the mountains by another route, the first pilot to cross the Alps in both directions.\n\nMore than a century later a director from Lausanne wants to tell his story on screen. Her budget is small, her crew is three people and one camera, and her only aircraft is a four-seat high-wing from an aero club on the shore of Lake Geneva. The pilot, a retired mountain flying instructor, has one condition: every scene will be flown properly, with the weather, the passes and the density altitude treated with respect.\n\nThe film is not only about one flight. The director wants the whole country that made Bider possible: the watchmaking valleys of the Jura where precision is a way of life, the lakes of the Bernese Oberland, the glaciers of the Valais, the Simplon pass where Jorge Chávez flew in 1910, the sunny lakes of Ticino, the high Engadine with Europe's highest airport, the Rhine valley under the castle of Vaduz, the hangars of Altenrhein where Dornier built its giant flying boat, the Rhine Falls, Lucerne and the balloon village of Château-d'Œx.\n\nEach leg is a scene in the shooting script. Fly them in order, find the shot the director wants, and bring the crew home to the vineyards of La Côte with the film in the can.",
+    "uk": "13 липня 1913 року, о четвертій ранку, молодий швейцарський пілот Оскар Бідер злетів із поля в Берні на крихкому моноплані «Блеріо». Він набрав висоту в бік Бернських Альп, перетнув сідловину Юнгфрауйох на висоті близько 3600 метрів, маючи під собою зовсім малий запас, сів у Домодоссолі по пальне й полетів далі до Мілана. За кілька тижнів він повернувся через гори іншим маршрутом — першим пілотом, який перелетів Альпи в обидва боки.\n\nПонад століття потому режисерка з Лозанни хоче розповісти його історію на екрані. Бюджет у неї малий, група — троє людей і одна камера, а єдиний літак — чотиримісний високоплан аероклубу з берега Женевського озера. Пілот, інструктор гірських польотів на пенсії, ставить одну умову: кожну сцену літатимуть як слід, із повагою до погоди, перевалів і висоти за щільністю.\n\nФільм не лише про один переліт. Режисерка хоче показати всю країну, що зробила Бідера можливим: годинникарські долини Юри, де точність — спосіб життя, озера Бернського Оберланду, льодовики Вале, перевал Сімплон, де 1910 року летів Хорхе Чавес, сонячні озера Тічино, високий Енгадин із найвищим аеропортом Європи, Рейнську долину під замком Вадуца, ангари Альтенрайна, де Dornier будував свій велетенський літаючий човен, Рейнський водоспад, Люцерн і повітроплавне село Шато-д'Е.\n\nКожен етап — сцена зі сценарію. Пролетіть їх по черзі, знайдіть кадр, якого хоче режисерка, і поверніть групу додому, до виноградників Ла-Кот, з відзнятим фільмом."
+  },
+  "legs": [
+    {
+      "from": "LSGP",
+      "to": "LSGC",
+      "via": [
+        {
+          "name": { "en": "Lac de Joux", "uk": "Озеро Жу" },
+          "lat": 46.6394,
+          "lon": 6.2858,
+          "q": "Q14472"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Precision.** The director wants to open the film not with mountains but with a clock: Bider grew up in a country where things were made to work exactly. So the first shot is the Vallée de Joux, a long high valley in the Jura with a lake at its bottom, where farming families once spent the winters making watch parts and where some of the world's finest watches are still made.\n\nFrom there the crew follows the forested ridges of the Jura north-east to La Chaux-de-Fonds, a town laid out on a grid around its watch workshops and now a UNESCO World Heritage Site together with neighbouring Le Locle.\n\n*Navigation:* climb out of La Côte to the north-west over the vineyards and the Jura foot, then into the Vallée de Joux along the lake. Follow the Jura ridges north-east, staying below cloud on the crests. Cruise 5,000–6,000 ft. Les Eplatures lies west of La Chaux-de-Fonds at about 3,370 ft elevation; paved runway.",
+        "uk": "**Сцена 1 — Точність.** Режисерка хоче відкрити фільм не горами, а годинником: Бідер виріс у країні, де речі робили так, щоб вони працювали бездоганно. Тож перший кадр — долина Жу, довга висока долина в Юрі з озером на дні, де селянські родини колись зимами виготовляли деталі для годинників і де досі роблять одні з найкращих годинників світу.\n\nЗвідти група йде лісистими хребтами Юри на північний схід до Ла-Шо-де-Фона — міста, розпланованого сіткою довкола годинникових майстерень, яке разом із сусіднім Ле-Локлем входить до Світової спадщини ЮНЕСКО.\n\n*Навігація:* після зльоту з Ла-Кот на північний захід над виноградниками й підніжжям Юри, далі в долину Жу вздовж озера. Ідіть хребтами Юри на північний схід, тримаючись нижче хмар на гребенях. Крейсерська висота 5000–6000 футів. Ле-Еплатюр — на захід від Ла-Шо-де-Фона, перевищення близько 3370 футів; бетонна смуга."
+      }
+    },
+    {
+      "from": "LSGC",
+      "to": "LSZB",
+      "via": [
+        {
+          "name": { "en": "Lake Biel", "uk": "Біленське озеро" },
+          "lat": 47.0856,
+          "lon": 7.1742,
+          "q": "Q14429"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The field in Bern.** The crew drops from the Jura to Lake Biel, the town of Biel at its end, and the vineyards on its northern shore, then crosses the farmland of the Mittelland to Bern. The director wants a quiet establishing shot of the capital in the morning light: the old town on its loop of the Aare, the bridges, the green roofs.\n\nIt was from the Beundenfeld, a field on the edge of Bern, that Bider took off in the dark on 13 July 1913. Nothing of that airfield remains, but the crew films the sunrise over the city, as close to four in the morning as the pilot will allow.\n\n*Navigation:* from Les Eplatures descend east over the Jura to Lake Biel and follow its northern shore, then turn south-east over the Seeland to Bern. Bern-Belp has a control zone: call early, follow the reporting points and stay at 1,500 ft AGL or above over the city. Cruise 4,500 ft. Bern-Belp lies in the Aare valley south of the city; watch for scheduled traffic.",
+        "uk": "**Сцена 2 — Поле в Берні.** Група спускається з Юри до Біленського озера, міста Біль на його краю й виноградників на північному березі, а тоді перетинає поля Міттелланду до Берна. Режисерка хоче спокійний загальний план столиці в ранковому світлі: старе місто в петлі Ааре, мости, зелені дахи.\n\nСаме з Боєнденфельда, поля на околиці Берна, Бідер злетів у темряві 13 липня 1913 року. Від того аеродрому нічого не лишилося, але група знімає світанок над містом — так близько до четвертої ранку, як дозволить пілот.\n\n*Навігація:* з Ле-Еплатюр знижуйтеся на схід над Юрою до Біленського озера й ідіть уздовж північного берега, далі поверніть на південний схід над Зееландом до Берна. Берн-Бельп має контрольовану зону: виходьте на зв'язок завчасно, дотримуйтеся пунктів обов'язкового доповіді й над містом не нижче 1500 футів над землею. Крейсерська висота 4500 футів. Берн-Бельп — у долині Ааре на південь від міста; можливі регулярні рейси."
+      }
+    },
+    {
+      "from": "LSZB",
+      "to": "LSMM",
+      "via": [
+        {
+          "name": { "en": "Lake Thun", "uk": "Тунське озеро" },
+          "lat": 46.6833,
+          "lon": 7.7167,
+          "q": "Q14426"
+        },
+        {
+          "name": { "en": "Lake Brienz", "uk": "Брієнцьке озеро" },
+          "lat": 46.7167,
+          "lon": 7.95,
+          "q": "Q14442"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The wall ahead.** From Bern Bider flew straight at the mountains, and the crew does the same. Up the Aare valley to Thun, along the lake, past Interlaken on its narrow strip of land between two lakes, and along turquoise Lake Brienz. All the way the great wall of the Bernese Alps fills the right-hand window: Eiger, Mönch and Jungfrau, the peaks Bider had to cross.\n\nThe director gets her shot of the north face of the Eiger glowing in the morning, and the crew lands at Meiringen at the head of the lake, a military airfield deep in the valley, to wait for the clouds on the passes to clear.\n\n*Navigation:* from Bern-Belp follow the Aare valley south-east to Thun, then fly along Lake Thun and Lake Brienz, passing Interlaken at 1,500 ft AGL or above. Keep the mountains on your right and do not enter the side valleys. Cruise 5,000 ft. Meiringen is a military airfield: arrange your arrival in advance; the valley is narrow, so plan the circuit carefully.",
+        "uk": "**Сцена 3 — Стіна попереду.** Із Берна Бідер полетів просто на гори, і група робить те саме. Угору долиною Ааре до Туна, уздовж озера, повз Інтерлакен на вузькій смужці суходолу між двома озерами й уздовж бірюзового Брієнцького озера. Усю дорогу праве вікно заповнює велика стіна Бернських Альп: Айгер, Мьонх і Юнгфрау — вершини, які Бідер мусив перелетіти.\n\nРежисерка отримує свій кадр північної стіни Айгера, що палає в ранковому світлі, а група сідає в Майрінгені на краю озера — військовому аеродромі глибоко в долині, — щоб дочекатися, доки з перевалів зійдуть хмари.\n\n*Навігація:* з Берна-Бельп долиною Ааре на південний схід до Туна, далі вздовж Тунського й Брієнцького озер, Інтерлакен проходьте не нижче 1500 футів над землею. Тримайте гори праворуч і не заходьте в бічні долини. Крейсерська висота 5000 футів. Майрінген — військовий аеродром: погодьте прибуття заздалегідь; долина вузька, тож ретельно плануйте коло."
+      }
+    },
+    {
+      "from": "LSMM",
+      "to": "LSTA",
+      "via": [
+        {
+          "name": { "en": "Reichenbach Falls", "uk": "Райхенбахський водоспад" },
+          "lat": 46.7136,
+          "lon": 8.1831,
+          "q": "Q183395"
+        },
+        { "name": { "en": "Jungfraujoch", "uk": "Юнгфрауйох" }, "lat": 46.5475, "lon": 7.9853 }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — A hundred metres to spare.** This is the scene the whole film is built around. Above Meiringen the Reichenbach Falls drop down the valley wall, the place where Arthur Conan Doyle sent Sherlock Holmes over the edge in 1893. Then the climb: Bider crossed the Jungfraujoch, the icy saddle between the Mönch and the Jungfrau, at about 3,600 metres, with only some hundred metres between his wheels and the snow.\n\nThe crew flies the same line, with far more power and far more margin, over the Aletsch glacier and down into the Rhône valley of the Valais. Raron, where they land, is the village where the poet Rainer Maria Rilke is buried.\n\n*Navigation:* climb in the Haslital before leaving the valley; cross the Jungfraujoch area at 12,500 ft or higher only in stable weather, with oxygen planned, keeping well clear of the summits. If you cannot reach that height, route via the Grimsel pass instead. Descend over the Aletsch glacier to the Rhône valley. Raron's runway lies in the valley floor at about 2,000 ft; expect valley winds.",
+        "uk": "**Сцена 4 — Сто метрів запасу.** Довкола цієї сцени збудовано весь фільм. Над Майрінгеном зі стіни долини падає Райхенбахський водоспад — місце, де 1893 року Артур Конан Дойл скинув у безодню Шерлока Голмса. Далі набір висоти: Бідер перетнув Юнгфрауйох, крижану сідловину між Мьонхом і Юнгфрау, на висоті близько 3600 метрів, маючи між колесами й снігом лише якусь сотню метрів.\n\nГрупа летить тією самою лінією — з куди більшою потужністю й куди більшим запасом — над льодовиком Алеч і вниз, у долину Рони в кантоні Вале. Рарон, де вони сідають, — село, де похований поет Райнер Марія Рільке.\n\n*Навігація:* набирайте висоту в долині Гасліталь, перш ніж її покинути; район Юнгфрауйоха перетинайте на 12 500 футах або вище лише за стійкої погоди, спланувавши кисень, і тримайтеся подалі від вершин. Якщо такої висоти не досягнете, летіть через перевал Грімзель. Знижуйтеся над льодовиком Алеч до долини Рони. Смуга Рарона — на дні долини, близько 2000 футів; чекайте долинних вітрів."
+      }
+    },
+    {
+      "from": "LSTA",
+      "to": "LSZA",
+      "via": [
+        {
+          "name": { "en": "Simplon Pass", "uk": "Перевал Сімплон" },
+          "lat": 46.2503,
+          "lon": 8.0328
+        },
+        {
+          "name": { "en": "Lake Maggiore", "uk": "Озеро Маджоре" },
+          "lat": 46.0981,
+          "lon": 8.7147,
+          "q": "Q14379"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — Chávez.** Bider was not the first to dream of flying over the Alps. In September 1910 the Peruvian pilot Jorge Chávez took off from Brig, crossed the Simplon pass in a Blériot and reached Domodossola on the Italian side, but his aircraft broke up on the approach; he died of his injuries a few days later. The director wants his story in the film, told over images of the pass he conquered.\n\nThe crew climbs out of the Rhône valley over the Simplon, follows the valley down towards Domodossola, where Bider later stopped to refuel, and then turns east over Lake Maggiore into sunny Ticino.\n\n*Navigation:* from Raron climb east in the Rhône valley past Brig, then turn south over the Simplon pass at 8,000 ft or above. The route beyond the pass briefly crosses Italian territory around Domodossola; follow the valley to Lake Maggiore and continue east to Lugano. Lugano's approach is between steep hills: follow the published VFR procedures carefully.",
+        "uk": "**Сцена 5 — Чавес.** Бідер не перший мріяв перелетіти Альпи. У вересні 1910 року перуанський пілот Хорхе Чавес злетів із Бріга, перетнув на «Блеріо» перевал Сімплон і дістався Домодоссоли на італійському боці, але на заході на посадку його літак зруйнувався; за кілька днів пілот помер від ран. Режисерка хоче мати його історію у фільмі — на тлі перевалу, який він підкорив.\n\nГрупа вибирається з долини Рони над Сімплоном, іде долиною вниз до Домодоссоли, де згодом сідав по пальне Бідер, а тоді повертає на схід над озером Маджоре в сонячне Тічино.\n\n*Навігація:* з Рарона набирайте висоту на схід долиною Рони повз Бріг, потім поверніть на південь через перевал Сімплон на 8000 футах або вище. За перевалом маршрут ненадовго заходить на італійську територію довкола Домодоссоли; ідіть долиною до озера Маджоре й далі на схід до Лугано. Захід у Лугано пролягає між крутими пагорбами: суворо дотримуйтеся опублікованих ПВП-схем."
+      }
+    },
+    {
+      "from": "LSZA",
+      "to": "LSZS",
+      "via": [
+        { "airport": "LSML", "action": "low-pass", "lat": 46.295, "lon": 8.9933 },
+        {
+          "name": { "en": "Lake Sils", "uk": "Озеро Зільс" },
+          "lat": 46.4167,
+          "lon": 9.7333,
+          "q": "Q14512"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The highest airport.** From the palms of Lugano to the larches of the Engadine is less than an hour's flight and a whole climate away. The crew flies north up the Ticino valley, salutes the old military strip at Lodrino, and then turns east across the mountains of Graubünden to the Upper Engadine, a high valley strung with lakes.\n\nAt Sils, where the philosopher Friedrich Nietzsche spent his summers in the 1880s, the lakes shine like mirrors under the Bernina massif. Samedan, a few minutes further, is the highest airport in Europe at about 1,700 metres. Every take-off here is a lesson in thin air.\n\n*Navigation:* from Lugano fly north past Bellinzona up the Ticino valley; low pass at Lodrino if the field is quiet. Turn east over the mountains at 10,000 ft or higher, then descend over the Maloja into the Engadine and follow the lakes of Sils and Silvaplana to Samedan. Samedan lies at about 5,600 ft: lean the mixture and expect long take-off runs.",
+        "uk": "**Сцена 6 — Найвищий аеропорт.** Від пальм Лугано до модрин Енгадину — менше години польоту й цілий клімат. Група летить на північ долиною Тічино, вітає стару військову смугу в Лодріно, а тоді повертає на схід через гори Граубюндену до Верхнього Енгадину — високої долини, нанизаної на озера.\n\nУ Зільсі, де у 1880-х роках проводив літо філософ Фрідріх Ніцше, озера сяють, наче дзеркала, під масивом Берніна. Самедан, за кілька хвилин далі, — найвищий аеропорт Європи, близько 1700 метрів. Кожен зліт тут — урок розрідженого повітря.\n\n*Навігація:* з Лугано на північ повз Беллінцону долиною Тічино; низький проліт над Лодріно, якщо там тихо. Поверніть на схід через гори на 10 000 футах або вище, потім знижуйтеся над Малоєю в Енгадин і йдіть уздовж озер Зільс і Сільваплана до Самедана. Самедан лежить на висоті близько 5600 футів: збіднюйте суміш і готуйтеся до довгого розбігу."
+      }
+    },
+    {
+      "from": "LSZS",
+      "to": "LSZR",
+      "via": [
+        {
+          "name": { "en": "Swiss National Park", "uk": "Швейцарський національний парк" },
+          "lat": 46.7,
+          "lon": 10.095,
+          "q": "Q83397"
+        },
+        {
+          "name": { "en": "Vaduz Castle, Liechtenstein", "uk": "Замок Вадуц, Ліхтенштейн" },
+          "lat": 47.1394,
+          "lon": 9.5244,
+          "q": "Q694782"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The Rhine and the castle.** The director wants wilderness, so the crew flies down the Engadine to the Swiss National Park, founded in 1914 as the first national park in the Alps, where nature has been left alone for more than a century. Overflight is restricted, so the shots are taken from its edge.\n\nThen north over the mountains to the Rhine valley. On the far bank lies Liechtenstein, a principality without an airport of its own, and above its capital Vaduz stands the castle of its princes, white walls on a rocky ledge. The crew films it from the Swiss side of the river and follows the Rhine down to Lake Constance.\n\n*Navigation:* from Samedan fly north-east down the Engadine; stay outside the national park's protected airspace and above the published minimum height. Cross the Flüela or Vereina area at 10,000 ft, descend into the Rhine valley near Landquart and fly north along the river past Vaduz at 1,500 ft AGL or above, without entering Austrian airspace. St. Gallen-Altenrhein lies on the shore of Lake Constance; follow the control zone instructions.",
+        "uk": "**Сцена 7 — Рейн і замок.** Режисерка хоче дикої природи, тож група летить униз Енгадином до Швейцарського національного парку, заснованого 1914 року як перший національний парк в Альпах, де природу понад століття лишають у спокої. Проліт над ним обмежено, тож знімають із краю.\n\nДалі на північ через гори до Рейнської долини. На протилежному березі — Ліхтенштейн, князівство без власного аеропорту, а над його столицею Вадуцом стоїть замок князів: білі мури на скелястому уступі. Група знімає його зі швейцарського боку річки й іде за Рейном униз до Боденського озера.\n\n*Навігація:* із Самедана на північний схід униз Енгадином; тримайтеся поза охоронним повітряним простором національного парку й вище опублікованої мінімальної висоти. Перетніть район Флюели або Вереїни на 10 000 футах, знижуйтеся в Рейнську долину біля Ландкварта й летіть на північ уздовж річки повз Вадуц не нижче 1500 футів над землею, не заходячи в повітряний простір Австрії. Санкт-Галлен-Альтенрайн — на березі Боденського озера; виконуйте вказівки контрольованої зони."
+      }
+    },
+    {
+      "from": "LSZR",
+      "to": "LSMF",
+      "via": [
+        {
+          "name": { "en": "Säntis", "uk": "Зентіс" },
+          "lat": 47.2492,
+          "lon": 9.3433,
+          "q": "Q15224"
+        },
+        {
+          "name": { "en": "Walensee", "uk": "Валензее" },
+          "lat": 47.1167,
+          "lon": 9.2,
+          "q": "Q14444"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — The giant of Altenrhein.** Before take-off the crew films the hangars at Altenrhein. Here, on the Swiss shore of Lake Constance, Dornier built the Do X, the largest flying boat in the world when it first flew in 1929, with twelve engines mounted on its wing. Bider did not live to see it: he died in a flying accident in 1919. The director wants the two stories side by side, the lone Blériot and the giant.\n\nThen south over the green hills of Appenzell to Säntis, the mountain with the weather station on its summit, and over the steep walls of the Walensee to Mollis in the valley of Glarus.\n\n*Navigation:* from Altenrhein climb south-west over Appenzell. Pass Säntis well to the east or west of the summit at 8,500 ft or more; the summit is often in cloud. Descend over the Walensee, whose northern shore is a sheer cliff, and turn west into the Linth plain to Mollis. Mollis is a former military airfield with a long runway in a narrow valley.",
+        "uk": "**Сцена 8 — Велетень з Альтенрайна.** Перед зльотом група знімає ангари в Альтенрайні. Тут, на швейцарському березі Боденського озера, Dornier збудував Do X — найбільший у світі літаючий човен на час першого польоту 1929 року, з дванадцятьма двигунами над крилом. Бідер цього не побачив: він загинув в авіакатастрофі 1919 року. Режисерка хоче поставити дві історії поруч — самотній «Блеріо» й велетня.\n\nДалі на південь над зеленими пагорбами Аппенцелля до Зентіса — гори з метеостанцією на вершині — і над прямовисними стінами Валензее до Молліса в долині Гларуса.\n\n*Навігація:* з Альтенрайна набирайте висоту на південний захід над Аппенцеллем. Зентіс обходьте далеко на схід або на захід від вершини на 8500 футах або вище; вершина часто в хмарах. Знижуйтеся над Валензее, північний берег якого — суцільна скеля, і поверніть на захід у рівнину Лінта до Молліса. Молліс — колишній військовий аеродром із довгою смугою у вузькій долині."
+      }
+    },
+    {
+      "from": "LSMF",
+      "to": "LSPF",
+      "via": [
+        {
+          "name": { "en": "Einsiedeln Abbey", "uk": "Айнзідельнське абатство" },
+          "lat": 47.1267,
+          "lon": 8.7514,
+          "q": "Q125072234"
+        },
+        {
+          "name": { "en": "Lake Zurich", "uk": "Цюрихське озеро" },
+          "lat": 47.2475,
+          "lon": 8.6775,
+          "q": "Q14407"
+        },
+        {
+          "name": { "en": "Rhine Falls", "uk": "Рейнський водоспад" },
+          "lat": 47.6772,
+          "lon": 8.6158,
+          "q": "Q214924"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — Water falling.** A scene of transitions: from the mountains to the plateau, from silence to the roar of the Rhine. The crew passes the great baroque abbey of Einsiedeln, for a thousand years a goal of pilgrims, then crosses Lake Zurich and the rolling country east of the city.\n\nAt the end waits the Rhine Falls near Schaffhausen, the largest waterfall in Europe by volume of water: the whole river plunges about twenty-three metres over a rock ledge, with a castle on one bank and a rock standing in the middle of the spray. The director films it from every side the pilot allows.\n\n*Navigation:* from Mollis fly west to Einsiedeln, then north over Lake Zurich. Stay east of Zurich's control zone and below its terminal area, following the published VFR corridors, past Winterthur to the Rhine. Circle the falls at 1,500 ft AGL or above, then land at Schaffhausen. Schaffhausen is a short grass strip; check the runway in use before arrival.",
+        "uk": "**Сцена 9 — Падіння води.** Сцена переходів: від гір до плато, від тиші до гуркоту Рейну. Група минає велике барокове абатство Айнзідельн, уже тисячу років мету прочан, тоді перетинає Цюрихське озеро й горбисту місцевість на схід від міста.\n\nНаприкінці чекає Рейнський водоспад біля Шаффгаузена — найбільший водоспад Європи за об'ємом води: уся річка падає приблизно з двадцяти трьох метрів через скельний уступ, з замком на одному березі й скелею посеред бризок. Режисерка знімає його з усіх боків, які дозволяє пілот.\n\n*Навігація:* з Молліса на захід до Айнзідельна, далі на північ над Цюрихським озером. Тримайтеся на схід від контрольованої зони Цюриха й нижче його термінального району, ідучи опублікованими ПВП-коридорами повз Вінтертур до Рейну. Над водоспадом кружляйте не нижче 1500 футів над землею, потім сідайте в Шаффгаузені. Шаффгаузен — коротка трав'яна смуга; перед прибуттям уточніть робочий курс."
+      }
+    },
+    {
+      "from": "LSPF",
+      "to": "LSZC",
+      "via": [
+        {
+          "name": { "en": "Habsburg Castle", "uk": "Замок Габсбург" },
+          "lat": 47.4625,
+          "lon": 8.1807,
+          "q": "Q317096"
+        },
+        {
+          "name": { "en": "Lake Lucerne", "uk": "Фірвальдштеттське озеро" },
+          "lat": 47.0194,
+          "lon": 8.4011,
+          "q": "Q14381"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — Museums and makers.** The modest castle on a wooded hill in Aargau gave its name to one of the most powerful dynasties of Europe: the Habsburgs began here, in a stone tower built in the 11th century. The crew films it for a quick scene about how small beginnings can grow.\n\nThen south to Lucerne. In the Swiss Museum of Transport by the lake, early aircraft from Bider's time hang in the aviation hall, and the director spends a day filming there. The crew lands at Buochs, on the shore of Lake Lucerne, right beside the works where Pilatus has built aircraft since the 1940s.\n\n*Navigation:* from Schaffhausen fly south-west, keeping west of Zurich's control zone, to the Habsburg castle above the Aare near Brugg. Continue south over the Reuss valley to Lake Lucerne; stay clear of the Emmen military zone and pass the city at 1,500 ft AGL or above. Buochs lies on the southern shore of the lake between steep mountains; follow the local procedures.",
+        "uk": "**Сцена 10 — Музеї й творці.** Скромний замок на лісистому пагорбі в Ааргау дав ім'я одній із наймогутніших династій Європи: Габсбурги почалися тут, у кам'яній вежі, збудованій в XI столітті. Група знімає його для короткої сцени про те, як із малого починається велике.\n\nДалі на південь до Люцерна. У Швейцарському музеї транспорту біля озера в авіаційній залі висять ранні літаки часів Бідера, і режисерка цілий день знімає там. Група сідає в Буохсі на березі Фірвальдштеттського озера, просто біля заводу, де Pilatus будує літаки з 1940-х років.\n\n*Навігація:* із Шаффгаузена на південний захід, тримаючись на захід від зони Цюриха, до замку Габсбург над Ааре біля Бругга. Далі на південь долиною Ройсу до Фірвальдштеттського озера; оминайте військову зону Еммена, а над містом — не нижче 1500 футів над землею. Буохс — на південному березі озера між крутими горами; дотримуйтеся місцевих процедур."
+      }
+    },
+    {
+      "from": "LSZC",
+      "to": "LSGT",
+      "via": [
+        {
+          "name": { "en": "Mount Pilatus", "uk": "Гора Пілатус" },
+          "lat": 46.9739,
+          "lon": 8.2411,
+          "q": "Q15265"
+        },
+        { "name": { "en": "Château-d'Œx", "uk": "Шато-д'Е" }, "lat": 46.4747, "lon": 7.1336 }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — Balloons.** The crew passes Mount Pilatus, the craggy mountain that gave its name to the aircraft factory below, and heads south-west over the hills of the Emmental and the Bernese pre-Alps towards the Pays-d'Enhaut.\n\nIn the village of Château-d'Œx the director wants a scene about a different kind of flight. Every winter the valley fills with hot-air balloons, and in March 1999 a balloon launched from here became the first to fly non-stop around the world. Bider would have loved it. The crew lands at Gruyères, below the hilltop castle and the town that gave its name to the cheese.\n\n*Navigation:* from Buochs pass Pilatus on its northern side, well clear of the summit and the cable cars, then fly south-west over the Emmental at 7,500 ft. Follow the valleys to Château-d'Œx; balloons may be flying, so keep a good lookout. Turn north to Gruyères. Gruyères is a grass strip at about 2,250 ft in the Saane valley.",
+        "uk": "**Сцена 11 — Повітряні кулі.** Група минає Пілатус — скелясту гору, що дала ім'я авіазаводу внизу, — і бере на південний захід над пагорбами Емменталю й Бернських передгір'їв до краю Пеї-д'Ено.\n\nУ селі Шато-д'Е режисерка хоче сцену про зовсім інший політ. Щозими долину заповнюють теплові аеростати, а в березні 1999 року куля, що стартувала звідси, першою облетіла світ без посадки. Бідерові це сподобалося б. Група сідає в Грюєрі — під замком на пагорбі й містечком, що дало назву сиру.\n\n*Навігація:* з Буохса обійдіть Пілатус із північного боку, подалі від вершини й канатних доріг, далі на південний захід над Емменталем на 7500 футах. Ідіть долинами до Шато-д'Е; там можуть літати аеростати, тож пильно стежте за повітрям. Поверніть на північ до Грюєра. Грюєр — трав'яна смуга на висоті близько 2250 футів у долині Зане."
+      }
+    },
+    {
+      "from": "LSGT",
+      "to": "LSGP",
+      "via": [
+        {
+          "name": { "en": "Chillon Castle", "uk": "Шильйонський замок" },
+          "lat": 46.4142,
+          "lon": 6.9275
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 12 — The last light.** The final shot of the film has been in the director's head from the start: a small aircraft over Lake Geneva at sunset, the Alps of Savoy turning pink across the water. The crew drops from Gruyères to the lake at Montreux and passes Chillon Castle, standing on a rock in the water, which Lord Byron made famous in 1816 with his poem The Prisoner of Chillon.\n\nThen along the terraced vineyards of Lavaux, past Lausanne, home to the director, and back to La Côte. The last words of the film will be Bider's own route, written on the screen: Bern, Jungfraujoch, Domodossola, Milan.\n\n*Navigation:* from Gruyères fly south-west down the valley and over the ridge to Montreux; pass Chillon at 1,500 ft AGL or above. Follow the northern shore of Lake Geneva west past Lausanne, staying below Geneva's terminal area and clear of its control zone. La Côte is a grass strip among vineyards between Rolle and Nyon.",
+        "uk": "**Сцена 12 — Останнє світло.** Фінальний кадр фільму був у голові режисерки від самого початку: маленький літак над Женевським озером на заході сонця, а Альпи Савойї по той бік води рожевіють. Група спускається з Грюєра до озера біля Монтре й минає Шильйонський замок на скелі у воді, який 1816 року прославив лорд Байрон поемою «Шильйонський в'язень».\n\nДалі вздовж терасових виноградників Лаво, повз Лозанну, де живе режисерка, і назад до Ла-Кот. Останніми словами фільму буде маршрут самого Бідера, написаний на екрані: Берн, Юнгфрауйох, Домодоссола, Мілан.\n\n*Навігація:* з Грюєра на південний захід долиною й через хребет до Монтре; Шильйон проходьте не нижче 1500 футів над землею. Ідіть північним берегом Женевського озера на захід повз Лозанну, нижче термінального району Женеви й поза її контрольованою зоною. Ла-Кот — трав'яна смуга серед виноградників між Ролем і Ньйоном."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oskar_Bider",
+    "https://en.wikipedia.org/wiki/Jorge_Ch%C3%A1vez",
+    "https://en.wikipedia.org/wiki/Dornier_Do_X"
+  ]
+}

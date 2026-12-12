@@ -1,0 +1,186 @@
+{
+  "id": "world-vfr-za",
+  "countries": ["ZA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "South Africa: Location Scout",
+    "uk": "Південна Африка: Пошук локацій"
+  },
+  "summary": {
+    "en": "A film director has written a road movie that crosses the southern tip of Africa, and she needs locations — fast. Her scout and a Cape bush pilot fly the whole script in ten legs: from the surf of Jeffreys Bay along the Garden Route, over the Swartberg into the Karoo, under the dark skies of Sutherland, through the spring flowers and the Cederberg, to Cape Agulhas, Cape Point and Table Mountain.",
+    "uk": "Режисерка написала роуд-муві, що перетинає південний край Африки, і їй терміново потрібні локації. Її скаутка разом із капським пілотом бушу пролітають увесь сценарій за десять етапів: від хвиль Джеффріс-Бей уздовж Садового шляху, через Свартберг у Кару, під темним небом Сазерленда, крізь весняні квіти й Седерберг — до мису Агульяс, мису Кейп-Пойнт і Столової гори."
+  },
+  "story": {
+    "en": "The script is called *The Long Way Round*, and its story is simple: a grandmother and her teenage grandson drive from the Eastern Cape to Cape Town in an old car, taking every wrong turn the country can offer. The director has the actors, the car and the money for six weeks of shooting. What she does not have is a single confirmed location — and the producers want photographs on their desk by the end of the month.\n\nSo the job falls to Marisa Jacobs, location scout, who has found deserts, beaches and haunted farmhouses for a dozen films. Driving the route would take her weeks. Instead she calls Sipho Ndlovu, who flies a high-wing four-seater out of the Cape and knows every farm strip from the Karoo to the coast. They agree on ten flights, one for every block of scenes in the script, flying the story in the order it is written: east to west.\n\nThe film begins with surfers at Jeffreys Bay and ends with the view of Table Mountain across the bay — the shot every Cape Town film ends with, Marisa sighs, but the director insists. In between lie the forests and lagoons of the Garden Route, the ostrich country of Oudtshoorn, the gravel switchbacks of the Swartberg Pass, the empty Karoo, the giant telescope at Sutherland, the flowers of Namaqualand, the rock art of the Cederberg, the vineyards of the Hex River valley and the lighthouse at the southern tip of the continent.\n\nEach leg of this tour is one scene block of the script, with Marisa's notes for the director in the briefing. Fly them in order, look at the land the way a camera would, and bring back the pictures before the producers call again.",
+    "uk": "Сценарій називається «Довга дорога в обхід», і історія в ньому проста: бабуся з онуком-підлітком їдуть старою машиною зі Східної Капської провінції до Кейптауна, звертаючи на кожен хибний поворот, який може запропонувати країна. У режисерки є актори, машина й гроші на шість тижнів зйомок. Немає лише жодної підтвердженої локації — а продюсери хочуть бачити фото на своєму столі до кінця місяця.\n\nТож робота дістається Марисі Джейкобс, скаутці локацій, яка знаходила пустелі, пляжі й моторошні фермерські садиби для десятка фільмів. Машиною вона їхала б маршрутом тижнями. Натомість вона дзвонить Сіфо Ндлову, що літає на чотиримісному високоплані з Капу й знає кожну фермерську смугу від Кару до узбережжя. Вони домовляються про десять перельотів — по одному на кожен блок сцен сценарію, — і летять історію в тому порядку, в якому її написано: зі сходу на захід.\n\nФільм починається із серферів у Джеффріс-Бей і закінчується видом на Столову гору через затоку — кадр, яким закінчується кожен кейптаунський фільм, зітхає Мариса, але режисерка наполягає. Між ними — ліси й лагуни Садового шляху, страусиний край Аудтсгорна, гравійні серпантини перевалу Свартберг, порожня Кару, велетенський телескоп у Сазерленді, квіти Намакваленду, наскельні малюнки Седербергу, виноградники долини Гекс-Рівер і маяк на південному краю континенту.\n\nКожен етап туру — один блок сцен сценарію з Марисиними нотатками для режисерки в брифінгу. Летіть їх по черзі, дивіться на землю так, як дивилася б камера, і привезіть знімки раніше, ніж продюсери подзвонять знову."
+  },
+  "legs": [
+    {
+      "from": "FAPX",
+      "to": "FAPG",
+      "via": [
+        {
+          "name": {
+            "en": "Storms River Mouth (Tsitsikamma)",
+            "uk": "Гирло Сторм-Рівер (Цітсікамма)"
+          },
+          "lat": -34.02,
+          "lon": 23.89
+        }
+      ],
+      "briefing": {
+        "en": "**Scenes 1–9 — Opening titles.** The film opens on the water: the grandson watching surfers ride the long right-hand waves of Jeffreys Bay, famous among surfers all over the world. Marisa photographs the beach from the air at dawn and is happy within ten minutes. Then west along a coast that grows wilder by the mile. In the Tsitsikamma section of the Garden Route National Park, ancient forest runs down to cliffs that drop straight into the Indian Ocean, and at Storms River Mouth a suspension bridge hangs over the river where it meets the sea. \"Scene 7,\" Marisa writes. \"The car breaks down here. Obviously.\"\n\n*Navigation:* depart Paradise Beach west along the coast past Cape St Francis, then follow the cliffs and forests of the Tsitsikamma coast to Storms River Mouth, and on west to Plettenberg Bay. Cruise 3,500 ft, staying over the coastline; the mountains inland rise above 5,000 ft and often hold cloud. Plettenberg Bay has a paved runway of about 1,250 m on a plateau above the town.",
+        "uk": "**Сцени 1–9 — Початкові титри.** Фільм відкривається на воді: онук дивиться, як серфери ловлять довгі праві хвилі Джеффріс-Бей, відомої серферам усього світу. Мариса фотографує пляж із повітря на світанку й уже за десять хвилин задоволена. Далі на захід уздовж узбережжя, що з кожною милею стає диким. У секції Цітсікамма Національного парку Садового шляху прадавній ліс спускається до урвищ, що падають просто в Індійський океан, а в гирлі Сторм-Рівер над річкою, там, де вона зустрічається з морем, висить підвісний міст. «Сцена 7, — пише Мариса. — Тут ламається машина. Очевидно».\n\n*Навігація:* від Парадайз-Біч летіть на захід уздовж узбережжя повз мис Сент-Френсіс, далі над урвищами й лісами узбережжя Цітсікамма до гирла Сторм-Рівер і на захід до Плеттенберг-Бей. Крейсерська висота 3500 футів, тримайтеся над береговою лінією; гори вглиб суходолу здіймаються понад 5000 футів і часто тримають хмари. Плеттенберг-Бей має бетонну смугу близько 1250 м на плато над містом."
+      }
+    },
+    {
+      "from": "FAPG",
+      "to": "FAGG",
+      "via": [
+        {
+          "name": { "en": "Knysna Heads", "uk": "Кнайсна-Гедс" },
+          "lat": -34.083,
+          "lon": 23.06
+        }
+      ],
+      "briefing": {
+        "en": "**Scenes 10–18 — The lagoon.** The script asks for a quiet night by the water, and the Garden Route has more lagoons than Marisa can count. The best of them is Knysna: a wide tidal lagoon closed off from the ocean by two great sandstone cliffs, the Heads, with a narrow and famously dangerous channel between them. From the air the swell breaks white on both sides of the gap. Behind the town the forests climb towards the Outeniqua Mountains. Marisa marks the eastern Head as a sunset location and asks Sipho to fly the same line three times — \"for the drone team\" — before they continue west to George.\n\n*Navigation:* fly west along the coast from Plettenberg Bay, past the Robberg peninsula, to Knysna; pass the Heads at no less than 1,500 ft above the town and cliffs, then continue west along the coast and lakes to George. Cruise 3,500 ft. George is a controlled airport with airline traffic at the foot of the Outeniqua Mountains; low cloud and drizzle are common on this coast.",
+        "uk": "**Сцени 10–18 — Лагуна.** Сценарій вимагає тихої ночі біля води, а на Садовому шляху лагун більше, ніж Мариса може порахувати. Найкраща з них — Кнайсна: широка припливна лагуна, відгороджена від океану двома величезними пісковиковими скелями, Гедс, із вузьким і славнозвісно небезпечним проходом між ними. З повітря видно, як хвилі б'ються білим по обидва боки щілини. За містом ліси здіймаються до гір Аутенікуа. Мариса позначає східну скелю як локацію для заходу сонця й просить Сіфо пролетіти ту саму лінію тричі — «для команди з дроном», — перш ніж вони продовжать на захід до Джорджа.\n\n*Навігація:* від Плеттенберг-Бей летіть на захід уздовж узбережжя повз півострів Робберг до Кнайсни; Гедс проходьте не нижче 1500 футів над містом і скелями, далі на захід уздовж узбережжя й озер до Джорджа. Крейсерська висота 3500 футів. Джордж — контрольований аеропорт із рейсовими літаками біля підніжжя гір Аутенікуа; на цьому узбережжі часті низька хмарність і мряка."
+      }
+    },
+    {
+      "from": "FAGG",
+      "to": "FAPC",
+      "via": [
+        {
+          "name": { "en": "Cango Caves", "uk": "Печери Канго" },
+          "lat": -33.393,
+          "lon": 22.214
+        },
+        {
+          "name": { "en": "Swartberg Pass", "uk": "Перевал Свартберг" },
+          "lat": -33.35,
+          "lon": 22.05
+        }
+      ],
+      "briefing": {
+        "en": "**Scenes 19–30 — Over the mountains.** North of George the Outeniqua range divides two worlds: green coast behind, dry Little Karoo ahead. Around Oudtshoorn the fields are full of ostriches — the town grew rich on their feathers when they were the height of fashion, more than a century ago. The grandmother in the script once worked in the Cango Caves, the great limestone caverns in the foothills, and Marisa photographs the entrance from above. Then the scene she has been waiting for: the Swartberg Pass, a gravel road built by the engineer Thomas Bain in the 1880s, twisting through red folded rock to the summit and down to the Karoo village of Prince Albert.\n\n*Navigation:* climb north out of George over the Outeniqua Mountains (cross at 7,500 ft or more), descend over the Little Karoo to the Cango Caves north of Oudtshoorn, then follow the Swartberg Pass road north over the range and down to Prince Albert. Peaks reach about 7,000 ft — keep at least 1,000 ft above the ridges and watch for turbulence on the lee side. Prince Albert has an unpaved strip of about 1,400 m.",
+        "uk": "**Сцени 19–30 — Через гори.** На північ від Джорджа хребет Аутенікуа розділяє два світи: позаду зелене узбережжя, попереду суха Мала Кару. Довкола Аудтсгорна поля повні страусів: місто розбагатіло на їхньому пір'ї, коли воно було на піку моди понад століття тому. Бабуся зі сценарію колись працювала в печерах Канго — великих вапнякових гротах у передгір'ях, — і Мариса фотографує вхід згори. А тоді сцена, на яку вона чекала: перевал Свартберг, гравійна дорога, яку в 1880-х збудував інженер Томас Бейн, що в'ється крізь червоні зім'яті складками скелі до вершини й униз, до каруського села Принс-Альберт.\n\n*Навігація:* від Джорджа набирайте висоту на північ над горами Аутенікуа (перетинайте на 7500 футах або вище), знижуйтеся над Малою Кару до печер Канго на північ від Аудтсгорна, далі вздовж дороги перевалу Свартберг на північ через хребет і вниз до Принс-Альберта. Вершини сягають близько 7000 футів — тримайтеся щонайменше на 1000 футів вище хребтів і зважайте на турбулентність із підвітряного боку. Принс-Альберт має ґрунтову смугу близько 1400 м."
+      }
+    },
+    {
+      "from": "FAPC",
+      "to": "XFA000Y",
+      "via": [
+        {
+          "name": { "en": "Laingsburg", "uk": "Лейнгсбург" },
+          "lat": -33.196,
+          "lon": 20.858
+        }
+      ],
+      "briefing": {
+        "en": "**Scenes 31–40 — The empty road.** The middle of the script is silence: the car on a straight road through the Great Karoo, nothing on either side but low bushes, flat-topped hills and windmills. From the air the Karoo is a map of dry riverbeds. Laingsburg, on the main road west, is a quiet town with a hard memory: in January 1981 a flood on the Buffels River swept through it and destroyed much of the town in a single day. Marisa writes the date in her notes for the director, then turns north with Sipho towards the high, cold plateau of the Roggeveld, where the next scenes play under the stars.\n\n*Navigation:* fly west from Prince Albert over the Great Karoo, following the main road to Laingsburg, then turn north-north-west and climb onto the Roggeveld plateau to Sutherland. Cruise 7,500 ft; the plateau rises to about 5,500 ft. Sutherland's paved strip lies at high elevation (about 4,800 ft): expect a long take-off run on warm days and very cold nights in winter.",
+        "uk": "**Сцени 31–40 — Порожня дорога.** Середина сценарію — тиша: машина на прямій дорозі через Велику Кару, обабіч нічого, крім низьких кущів, пласковерхих пагорбів і вітряків. З повітря Кару — це мапа сухих русел. Лейнгсбург на головній дорозі на захід — тихе містечко з тяжкою пам'яттю: у січні 1981 року повінь на річці Баффелс за один день пройшла крізь нього й зруйнувала більшу частину міста. Мариса записує дату в нотатках для режисерки, а тоді разом із Сіфо повертає на північ, до високого холодного плато Роггевелд, де наступні сцени розігруються під зорями.\n\n*Навігація:* від Принс-Альберта летіть на захід над Великою Кару вздовж головної дороги до Лейнгсбурга, потім поверніть на північ-північний захід і набирайте висоту на плато Роггевелд до Сазерленда. Крейсерська висота 7500 футів; плато підіймається приблизно до 5500 футів. Бетонна смуга Сазерленда лежить високо (близько 4800 футів): у теплі дні розбіг буде довгим, а зимові ночі тут дуже холодні."
+      }
+    },
+    {
+      "from": "XFA000Y",
+      "to": "FACV",
+      "via": [
+        {
+          "name": {
+            "en": "Southern African Large Telescope",
+            "uk": "Великий південноафриканський телескоп"
+          },
+          "lat": -32.3757,
+          "lon": 20.8107
+        }
+      ],
+      "briefing": {
+        "en": "**Scenes 41–47 — The night sky.** Sutherland is known as the coldest town in South Africa, and its clear, dark skies are among the best in the world for astronomy. On the hills east of the town stand the domes of the South African Astronomical Observatory, the largest of them housing SALT, the Southern African Large Telescope, the biggest single optical telescope in the southern hemisphere. In the script the grandson sees the Milky Way for the first time here. Marisa spends the night at the observatory's visitor centre and decides on the spot. In the morning they fly north-west over the Roggeveld to Calvinia, a small town at the foot of the Hantam mountain.\n\n*Navigation:* depart Sutherland, pass beside the observatory domes on the hilltop east of the town — do not overfly them at low level — then fly north-west across the Roggeveld plateau and descend to Calvinia. Cruise 7,500 ft. Calvinia has a paved runway of about 1,250 m at about 3,200 ft elevation.",
+        "uk": "**Сцени 41–47 — Нічне небо.** Сазерленд відомий як найхолодніше місто Південної Африки, а його ясне темне небо — одне з найкращих у світі для астрономії. На пагорбах на схід від міста стоять куполи Південноафриканської астрономічної обсерваторії, найбільший із них ховає SALT — Великий південноафриканський телескоп, найбільший однодзеркальний оптичний телескоп південної півкулі. За сценарієм онук уперше бачить тут Чумацький Шлях. Мариса ночує у візит-центрі обсерваторії й вирішує одразу. Уранці вони летять на північний захід над Роггевелдом до Калвінії, містечка біля підніжжя гори Гантам.\n\n*Навігація:* від Сазерленда пройдіть збоку від куполів обсерваторії на пагорбі на схід від міста — не пролітайте над ними на малій висоті, — далі на північний захід через плато Роггевелд і зниження до Калвінії. Крейсерська висота 7500 футів. Калвінія має бетонну смугу близько 1250 м на висоті близько 3200 футів."
+      }
+    },
+    {
+      "from": "FACV",
+      "to": "FAVR",
+      "via": [
+        {
+          "name": { "en": "Nieuwoudtville", "uk": "Ньївоутвіль" },
+          "lat": -31.37,
+          "lon": 19.11
+        }
+      ],
+      "briefing": {
+        "en": "**Scenes 48–55 — The flowers.** For most of the year the western edge of the plateau is brown. Then, after the winter rains, usually in August and September, it explodes into colour: carpets of orange, white and purple daisies and bulbs that stretch to the horizon. Nieuwoudtville, perched on the edge of the escarpment, calls itself the bulb capital of the world. Sipho times the flight for midday, when the flowers open towards the sun, and Marisa photographs fields that look painted. Then the land falls away down the Vanrhyns Pass to the Knersvlakte and the green vineyards along the Olifants River at Vredendal.\n\n*Navigation:* fly west from Calvinia over the Hantam plateau to Nieuwoudtville on the edge of the escarpment, then descend west over the escarpment and the Knersvlakte plain to Vredendal in the Olifants River valley. Cruise 6,500 ft over the plateau, descending to 3,500 ft beyond the escarpment. Vredendal has a paved runway of about 1,300 m.",
+        "uk": "**Сцени 48–55 — Квіти.** Більшу частину року західний край плато бурий. А тоді, після зимових дощів, зазвичай у серпні й вересні, він вибухає кольором: килими помаранчевих, білих і фіолетових стокроток і цибулинних, що тягнуться до обрію. Ньївоутвіль на самому краю уступу називає себе світовою столицею цибулинних. Сіфо розраховує політ на полудень, коли квіти розкриваються до сонця, і Мариса фотографує поля, що здаються намальованими. Далі земля спадає перевалом Ванрейнс до рівнини Кнерсвлакте й зелених виноградників уздовж річки Олифантс у Вредендалі.\n\n*Навігація:* від Калвінії летіть на захід над плато Гантам до Ньївоутвіля на краю уступу, потім знижуйтеся на захід над уступом і рівниною Кнерсвлакте до Вредендаля в долині річки Олифантс. Крейсерська висота 6500 футів над плато зі зниженням до 3500 футів за уступом. Вредендаль має бетонну смугу близько 1300 м."
+      }
+    },
+    {
+      "from": "FAVR",
+      "to": "FACE",
+      "via": [{ "airport": "XFA0015", "action": "low-pass", "lat": -32.0333, "lon": 19.0422 }],
+      "briefing": {
+        "en": "**Scenes 56–64 — The painted rocks.** South of Vredendal the Cederberg rises in orange sandstone towers, wind-carved into arches and cracks. These mountains are the only place in the world where rooibos tea is grown, and their overhangs hide thousands of rock paintings left by the San over thousands of years. The script has the grandmother tell the boy a story here, and Marisa wants the light on the rocks. At the Bushmans Kloof reserve Sipho flies a low pass along the strip so she can see the valley up close. Then south, along the eastern side of the mountains, to the fruit orchards of the Ceres valley.\n\n*Navigation:* fly south-east from Vredendal past Clanwilliam and its dam to Bushmans Kloof, low pass along the strip, then continue south along the eastern side of the Cederberg and over the Koue Bokkeveld to Ceres. Cruise 7,500 ft; peaks reach about 6,600 ft. Ceres has an unpaved strip of about 1,500 m in a valley ringed by mountains — plan the approach and departure with care.",
+        "uk": "**Сцени 56–64 — Розписані скелі.** На південь від Вредендаля здіймається Седерберг — помаранчеві пісковикові вежі, вирізьблені вітром в арки й тріщини. Ці гори — єдине місце у світі, де вирощують ройбуш, а під їхніми навісами ховаються тисячі наскельних малюнків, які впродовж тисячоліть лишали сан. За сценарієм тут бабуся розповідає хлопцеві казку, і Мариса хоче світла на скелях. Над заповідником Бушменс-Клоф Сіфо пролітає вздовж смуги на малій висоті, щоб вона побачила долину зблизька. Далі на південь, уздовж східного боку гір, до фруктових садів долини Сірес.\n\n*Навігація:* від Вредендаля летіть на південний схід повз Кланвільям і його водосховище до Бушменс-Клоф, проліт на малій висоті вздовж смуги, далі на південь уздовж східного боку Седербергу й над Куе-Боккевелдом до Сіреса. Крейсерська висота 7500 футів; вершини сягають близько 6600 футів. Сірес має ґрунтову смугу близько 1500 м у долині, оточеній горами, — ретельно плануйте захід і виліт."
+      }
+    },
+    {
+      "from": "FACE",
+      "to": "FASX",
+      "via": [{ "airport": "XFA000U", "action": "low-pass", "lat": -33.4557, "lon": 19.6848 }],
+      "briefing": {
+        "en": "**Scenes 65–72 — The vineyards.** East of Ceres the Hex River valley is one long ribbon of vineyards between high mountains, where table grapes are grown for export and the peaks are often dusted with snow in winter. The car in the script runs out of petrol at De Doorns, and Sipho makes a low pass over the little airstrip so Marisa can choose the exact farm stall. Then south-east down the Breede River valley, past Worcester and Robertson and their wine estates, to Swellendam, one of the oldest towns in South Africa, founded in the eighteenth century at the foot of the Langeberg.\n\n*Navigation:* depart Ceres east over the pass into the Hex River valley, low pass at De Doorns, then follow the Breede River valley south-east past Worcester and Robertson to Swellendam. Cruise 5,500 ft in the valleys, at least 7,500 ft if you cross the ridges. Swellendam has a paved runway of about 1,000 m at the foot of the Langeberg; mountain wave and gusts are possible on windy days.",
+        "uk": "**Сцени 65–72 — Виноградники.** На схід від Сіреса долина Гекс-Рівер — одна довга стрічка виноградників між високими горами: тут вирощують столовий виноград на експорт, а вершини взимку часто припорошені снігом. Машина зі сценарію лишається без бензину в Де-Дорнсі, і Сіфо пролітає над маленькою смугою на малій висоті, щоб Мариса обрала конкретну придорожню фермерську крамничку. Далі на південний схід долиною річки Бреде, повз Вустер і Робертсон з їхніми винними маєтками, до Свеллендама — одного з найстаріших міст Південної Африки, заснованого у XVIII столітті біля підніжжя Лангебергу.\n\n*Навігація:* від Сіреса летіть на схід через перевал у долину Гекс-Рівер, проліт на малій висоті над Де-Дорнсом, далі долиною Бреде на південний схід повз Вустер і Робертсон до Свеллендама. Крейсерська висота 5500 футів у долинах і щонайменше 7500 футів, якщо перетинаєте хребти. Свеллендам має бетонну смугу близько 1000 м біля підніжжя Лангебергу; у вітряні дні можливі гірські хвилі й пориви."
+      }
+    },
+    {
+      "from": "FASX",
+      "to": "FAAF",
+      "via": [
+        {
+          "name": { "en": "Cape Agulhas", "uk": "Мис Агульяс" },
+          "lat": -34.8297,
+          "lon": 20.0089
+        }
+      ],
+      "briefing": {
+        "en": "**Scenes 73–80 — The end of Africa.** The grandson in the script wants to stand at the very bottom of the continent, so the car turns south across the wheat fields of the Overberg. Cape Agulhas is the southernmost point of Africa and the official meeting place of the Atlantic and Indian Oceans; a low stone marker stands on the rocks and a red-and-white lighthouse, lit in 1849, watches over one of the most treacherous coasts in the world, with many shipwrecks along it. Marisa photographs the marker, the waves and an empty horizon. Then Sipho turns back to land at Andrew's Field, just along the shore at Struisbaai.\n\n*Navigation:* fly south from Swellendam over the rolling farmland of the Overberg to the coast at Cape Agulhas — pass the lighthouse at a respectful height — then turn north-east along the shore to Andrew's Field. Cruise 3,500 ft. Avoid the restricted area around the Overberg test range to the east. Andrew's Field has a paved runway of about 1,100 m near the beach; strong crosswinds are common.",
+        "uk": "**Сцени 73–80 — Кінець Африки.** Онук зі сценарію хоче постояти на самому дні континенту, тож машина повертає на південь через пшеничні поля Оверберга. Мис Агульяс — найпівденніша точка Африки й офіційне місце зустрічі Атлантичного та Індійського океанів; на скелях стоїть низький кам'яний знак, а червоно-білий маяк, запалений 1849 року, стереже одне з найпідступніших узбереж світу, вздовж якого чимало розбитих кораблів. Мариса фотографує знак, хвилі й порожній обрій. Тоді Сіфо повертає назад, щоб сісти на Ендрюс-Філд, трохи далі вздовж берега, у Стройсбаї.\n\n*Навігація:* від Свеллендама летіть на південь над горбистими полями Оверберга до узбережжя біля мису Агульяс — маяк проходьте на шанобливій висоті, — тоді поверніть на північний схід уздовж берега до Ендрюс-Філд. Крейсерська висота 3500 футів. Оминайте зону обмежень довкола випробувального полігону Оверберг на сході. Ендрюс-Філд має бетонну смугу близько 1100 м біля пляжу; часто дме сильний бічний вітер."
+      }
+    },
+    {
+      "from": "FAAF",
+      "to": "FADX",
+      "via": [
+        {
+          "name": { "en": "Hermanus", "uk": "Германус" },
+          "lat": -34.42,
+          "lon": 19.24
+        },
+        {
+          "name": { "en": "Cape Point", "uk": "Кейп-Пойнт" },
+          "lat": -34.357,
+          "lon": 18.497
+        },
+        {
+          "name": { "en": "Table Mountain", "uk": "Столова гора" },
+          "lat": -33.9622,
+          "lon": 18.4135,
+          "q": "Q213360"
+        }
+      ],
+      "briefing": {
+        "en": "**Scenes 81–90 — Final shot.** The last block of the script is a whole day by the sea. At Hermanus, southern right whales come into Walker Bay to calve in the southern winter and spring, sometimes so close to the cliffs that you can hear them breathe. Across False Bay lies Cape Point, the rocky end of the Cape Peninsula, near the Cape of Good Hope that Bartolomeu Dias rounded in 1488. And then the final shot of the film: Table Mountain, flat as a table, with its \"tablecloth\" of cloud pouring over the edge, seen from across the bay at Bloubergstrand. Marisa takes the picture, sends it to the director, and switches off her phone.\n\n*Navigation:* fly west along the coast to Hermanus and Walker Bay, cross False Bay to Cape Point, then follow the Atlantic side of the peninsula north to Table Mountain — pass west of it over the sea, following Cape Town approach instructions — and continue north across Table Bay to Delta 200. Cruise 2,500–3,500 ft along the coast, at least 1,500 ft above towns. Expect strong south-easterly wind and turbulence near the mountain. Delta 200 has a short paved strip of about 730 m.",
+        "uk": "**Сцени 81–90 — Фінальний кадр.** Останній блок сценарію — цілий день біля моря. У Германусі південні гладкі кити запливають у затоку Вокер народжувати китенят південної зими й весни, часом так близько до скель, що чути, як вони дихають. За Фолс-Бей лежить Кейп-Пойнт, скелястий кінець Капського півострова, поруч із мисом Доброї Надії, який 1488 року обігнув Бартоломеу Діаш. А тоді фінальний кадр фільму: Столова гора, пласка, як стіл, зі своєю «скатертиною» хмар, що переливається через край, — вигляд через затоку з Блаубергстранда. Мариса робить знімок, надсилає його режисерці й вимикає телефон.\n\n*Навігація:* летіть на захід уздовж узбережжя до Германуса й затоки Вокер, перетніть Фолс-Бей до Кейп-Пойнту, далі вздовж атлантичного боку півострова на північ до Столової гори — обійдіть її із заходу над морем, виконуючи вказівки кейптаунського підходу, — і через Столову затоку на північ до Delta 200. Крейсерська висота 2500–3500 футів уздовж узбережжя, щонайменше 1500 футів над містами. Біля гори чекайте сильного південно-східного вітру й турбулентності. Delta 200 має коротку бетонну смугу близько 730 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Southern_African_Large_Telescope",
+    "https://en.wikipedia.org/wiki/Cape_Agulhas",
+    "https://en.wikipedia.org/wiki/Swartberg_Pass",
+    "https://en.wikipedia.org/wiki/Laingsburg,_Western_Cape"
+  ]
+}

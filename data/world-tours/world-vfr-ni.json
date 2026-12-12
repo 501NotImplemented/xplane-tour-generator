@@ -1,0 +1,164 @@
+{
+  "id": "world-vfr-ni",
+  "countries": ["NI"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Nicaragua: Following the Lake Sharks",
+    "uk": "Нікарагуа: Слідами озерних акул"
+  },
+  "summary": {
+    "en": "A marine biologist and her pilot cousin set out to trace the strangest journey in Nicaraguan nature: the bull sharks that swim from the Caribbean up the Río San Juan into a freshwater lake. Eight legs from the volcano chain of the Pacific side over Lake Nicaragua, down the river to the sea and up the Caribbean coast to the gold country of the north.",
+    "uk": "Морська біологиня та її двоюрідний брат-пілот вирушають простежити найдивнішу подорож у природі Нікарагуа: тупорилих акул, що запливають із Карибського моря вгору річкою Сан-Хуан у прісне озеро. Вісім етапів — від ланцюга вулканів тихоокеанського боку над озером Нікарагуа, униз річкою до моря й угору карибським узбережжям до золотого краю на півночі."
+  },
+  "story": {
+    "en": "Inés Morales studies sharks, and she has spent most of her career at sea. But the question that brought her into biology was a freshwater one. As a girl in Granada she heard fishermen talk about the *tiburón del lago*, the shark of the lake, and nobody believed her when she repeated it at school.\n\nThe fishermen were right. Lake Nicaragua, the largest lake in Central America, is home to bull sharks, one of the few sharks that can live in fresh water. For a long time scientists thought they were a separate landlocked species; tagging studies in the 1960s and 1970s showed that they are ordinary bull sharks that swim up the Río San Juan from the Caribbean, climbing its rapids on the way, and later return to the sea.\n\nNow Inés is planning a survey of the whole route, from the lake to the river mouth and the coast beyond, and she wants to see it first from the air. Her cousin Tomás flies a high-wing four-seater out of a field near Managua, and he has never refused her anything that involved flying.\n\nThey start in the north-west, where the chain of the Maribios volcanoes runs down the Pacific plain, because Inés insists that every story of Nicaraguan water begins with fire: the lakes lie in a great rift beside the volcanoes. From there the route crosses the lake past the twin cones of Ometepe, follows the shark road down the San Juan past an old Spanish fortress to the Caribbean, hops out to the Corn Islands and turns north along the wild Miskito coast.\n\nEach leg is a page of Inés's field notebook. Fly them in order and follow the sharks from the lake to the sea.",
+    "uk": "Інес Моралес вивчає акул і майже всю кар'єру провела в морі. Але запитання, яке привело її в біологію, було прісноводним. Дівчинкою в Гранаді вона чула, як рибалки розповідають про *tiburón del lago* — акулу з озера, — і ніхто в школі їй не вірив, коли вона це переказувала.\n\nРибалки мали рацію. В озері Нікарагуа, найбільшому в Центральній Америці, живуть тупорилі акули — одні з небагатьох акул, здатних жити в прісній воді. Довго науковці вважали їх окремим видом, замкненим в озері; лише мічення 1960–1970-х показало, що це звичайні тупорилі акули, які запливають із Карибського моря вгору річкою Сан-Хуан, долаючи дорогою пороги, а згодом повертаються до моря.\n\nТепер Інес готує дослідження всього шляху — від озера до гирла річки й далі вздовж узбережжя — і хоче спершу побачити його з повітря. Її двоюрідний брат Томас літає на чотиримісному високоплані з летовища під Манагуа і ще ніколи не відмовляв їй у тому, що пов'язане з польотами.\n\nПочинають вони на північному заході, де тихоокеанською рівниною тягнеться ланцюг вулканів Марібіос, бо Інес наполягає: кожна історія нікарагуанської води починається з вогню — озера лежать у великому розломі поруч із вулканами. Звідти маршрут перетинає озеро повз два конуси Ометепе, іде акулячою дорогою вниз Сан-Хуаном повз стару іспанську фортецю до Карибського моря, перескакує на Кукурудзяні острови й повертає на північ уздовж дикого узбережжя Москітії.\n\nКожен етап — сторінка польового щоденника Інес. Пролетіть їх по черзі й пройдіть за акулами від озера до моря."
+  },
+  "legs": [
+    {
+      "from": "XMN0002",
+      "to": "MNBR",
+      "via": [
+        {
+          "name": { "en": "San Cristóbal volcano", "uk": "Вулкан Сан-Крістобаль" },
+          "lat": 12.7035,
+          "lon": -87.0062,
+          "q": "Q607196"
+        },
+        {
+          "name": { "en": "Cerro Negro", "uk": "Серро-Негро" },
+          "lat": 12.5078,
+          "lon": -86.7033,
+          "q": "Q607078"
+        },
+        {
+          "name": { "en": "Momotombo", "uk": "Момотомбо" },
+          "lat": 12.4247,
+          "lon": -86.5385,
+          "q": "Q575891"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 1 — Fire first.** Tomás picks Inés up at Chinandega, in the sugar-cane country of the far north-west, and they fly down the Maribios chain: a line of volcanoes standing on the plain like a row of tents. San Cristóbal, the highest, often trails a thin plume of gas. Cerro Negro is the youngest — it was born in a field in 1850 and its slopes are still bare black gravel. Momotombo, a perfect cone, stands on the shore of Lake Managua.\n\n“The lakes are here because the volcanoes are here,” Inés writes. “Same crack in the Earth.”\n\n*Navigation:* depart Chinandega south-east and keep the volcanoes on your left, passing beside each at a safe distance — never over the craters, and stay out of any gas plume. Cruise 4,500 ft; San Cristóbal rises to about 5,700 ft. Pass west of León, then along the north-west shore of Lake Managua past Momotombo. Los Brasiles is a small paved field west of Managua; keep below the Managua control zone.",
+        "uk": "**Щоденник, сторінка 1 — Спершу вогонь.** Томас забирає Інес у Чинандезі, у краю цукрової тростини на крайньому північному заході, і вони летять уздовж ланцюга Марібіос — рядом вулканів, що стоять на рівнині, мов намети. Найвищий, Сан-Крістобаль, часто тягне за собою тонкий шлейф газу. Серро-Негро наймолодший — він народився посеред поля 1850 року, і його схили досі вкриті голим чорним гравієм. Момотомбо, бездоганний конус, стоїть на березі озера Манагуа.\n\n«Озера тут тому, що тут вулкани, — записує Інес. — Та сама тріщина в Землі».\n\n*Навігація:* вилітайте з Чинандеги на південний схід, вулкани тримайте ліворуч і проходьте кожен збоку на безпечній відстані — ніколи над кратерами, і не заходьте в газові шлейфи. Крейсерська висота 4500 футів; Сан-Крістобаль здіймається приблизно до 5700 футів. Пройдіть західніше від Леона, далі вздовж північно-західного берега озера Манагуа повз Момотомбо. Лос-Бразілес — невелике летовище з бетонною смугою на захід від Манагуа; тримайтеся нижче зони контролю столиці."
+      }
+    },
+    {
+      "from": "MNBR",
+      "to": "MNLP",
+      "via": [
+        {
+          "name": { "en": "Old Cathedral of Managua", "uk": "Старий собор Манагуа" },
+          "lat": 12.1563,
+          "lon": -86.2713,
+          "q": "Q1542099"
+        },
+        {
+          "name": { "en": "Masaya volcano", "uk": "Вулкан Масая" },
+          "lat": 11.9822,
+          "lon": -86.1621,
+          "q": "Q613424"
+        },
+        {
+          "name": { "en": "Mombacho", "uk": "Момбачо" },
+          "lat": 11.8273,
+          "lon": -85.9599,
+          "q": "Q1537774"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 2 — The mouth of hell and the lake.** They pass the old cathedral of Managua on the lake shore, a shell since the earthquake of December 1972, and fly south to Masaya, where a lake of lava glows at the bottom of the crater. The Spanish called it the mouth of hell.\n\nBeyond it lies Granada, founded in 1524 and one of the oldest cities built by Europeans in the Americas, with Mombacho volcano standing over it. Then the lake opens ahead like a sea. Inés's grandfather fished from Granada's shore; she points out his beach to Tomás and makes the first entry of the survey: water colour, wind, one fishing boat.\n\n*Navigation:* from Los Brasiles request a transit along the south shore of Lake Managua and past the old centre, as cleared by Managua. Turn south-east to Masaya; stay upwind and clear of the gas plume, at least 1,500 ft above the crater rim. Pass Granada and Mombacho to the west at 3,500 ft, then cross the lake to Ometepe. La Paloma lies on the island's north-west shore, below Concepción.",
+        "uk": "**Щоденник, сторінка 2 — Паща пекла й озеро.** Вони минають старий собор Манагуа на березі озера — порожню коробку після землетрусу грудня 1972 року — і летять на південь до Масаї, де на дні кратера жевріє озеро лави. Іспанці називали його пащею пекла.\n\nЗа ним — Гранада, заснована 1524 року, одне з найстаріших міст, збудованих європейцями в Америці, а над нею височіє вулкан Момбачо. Попереду, мов море, відкривається озеро. Дід Інес рибалив із гранадського берега; вона показує Томасові його пляж і робить перший запис дослідження: колір води, вітер, один рибальський човен.\n\n*Навігація:* з Лос-Бразілеса запросіть транзит уздовж південного берега озера Манагуа повз старий центр, як дозволить Манагуа. Поверніть на південний схід до Масаї; тримайтеся з навітряного боку й осторонь газового шлейфу, щонайменше на 1500 футів вище краю кратера. Гранаду й Момбачо залиште на заході, на 3500 футах, тоді перетніть озеро до Ометепе. Летовище Ла-Палома — на північно-західному березі острова, під Консепсьйоном."
+      }
+    },
+    {
+      "from": "MNLP",
+      "to": "XMN0003",
+      "via": [
+        {
+          "name": { "en": "Concepción volcano", "uk": "Вулкан Консепсьйон" },
+          "lat": 11.5333,
+          "lon": -85.6167,
+          "q": "Q1067452"
+        },
+        {
+          "name": { "en": "Maderas volcano", "uk": "Вулкан Мадерас" },
+          "lat": 11.4458,
+          "lon": -85.515,
+          "q": "Q1156943"
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 3 — The island of two fires.** Ometepe is two volcanoes joined by a low neck of land: Concepción, a tall, active cone, and Maderas, older and quiet, its top wrapped in cloud forest with a small crater lake. Inés talks to the fishermen of the island; they still see the sharks, though far more rarely than their grandfathers did.\n\nThen Tomás flies the length of the lake towards its south-eastern corner, where the water leaves through the town of San Carlos and becomes the Río San Juan — the gate of the shark road.\n\n*Navigation:* depart La Paloma and pass beside Concepción (5,300 ft) and Maderas (4,500 ft) on their eastern, lake side — do not fly over the summits, which are often in cloud. Then head east-south-east across the open lake at 2,500 ft; the far shore is low and may be hazy. San Carlos lies where the lake narrows into the river; short unpaved runway of about 800 m — plan a careful approach.",
+        "uk": "**Щоденник, сторінка 3 — Острів двох вогнів.** Ометепе — це два вулкани, з'єднані низьким перешийком: Консепсьйон, високий діючий конус, і Мадерас, старший і спокійний, із верхівкою в хмарному лісі та маленьким озером у кратері. Інес розмовляє з острівними рибалками; акул вони бачать і досі, хоча значно рідше, ніж їхні діди.\n\nПотім Томас летить уздовж усього озера до його південно-східного кута, де вода витікає повз містечко Сан-Карлос і стає річкою Сан-Хуан — брамою акулячої дороги.\n\n*Навігація:* вилітайте з Ла-Паломи й пройдіть повз Консепсьйон (5300 футів) та Мадерас (4500 футів) з їхнього східного, озерного боку — над вершинами, часто закритими хмарами, не летіть. Далі на схід-південний схід над відкритим озером на 2500 футах; протилежний берег низький і може тонути в імлі. Сан-Карлос стоїть там, де озеро звужується в річку; коротка ґрунтова смуга близько 800 м — заходьте обережно."
+      }
+    },
+    {
+      "from": "XMN0003",
+      "to": "XMN0004",
+      "via": [
+        {
+          "name": { "en": "El Castillo fortress", "uk": "Фортеця Ель-Кастільйо" },
+          "lat": 11.0153,
+          "lon": -84.4011
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 4 — The shark road.** This is the leg Inés has waited for. The Río San Juan runs from the lake to the Caribbean through rainforest, with rapids along its course, and the sharks swim up through them. At the rapids of El Castillo the Spanish built the Fortress of the Immaculate Conception in the 1670s to stop pirates from sailing up to Granada. In 1780 a British force attacked it; a young captain called Horatio Nelson took part in that expedition.\n\nInés counts the rapids from the air and marks each one on her chart.\n\n*Navigation:* follow the Río San Juan east from San Carlos at 2,000 ft. The river forms the border with Costa Rica along much of this stretch: stay over the river or its northern bank. Circle the fortress on its hill above the rapids, then continue downstream through the forest towards the coast. San Juan de Nicaragua lies near the river mouth; isolated, no services — arrive with fuel for the next leg.",
+        "uk": "**Щоденник, сторінка 4 — Акуляча дорога.** На цей етап Інес чекала найбільше. Річка Сан-Хуан тече від озера до Карибського моря крізь тропічний ліс, на її шляху є пороги, і акули долають їх, запливаючи вгору. Біля порогів Ель-Кастільйо іспанці в 1670-х збудували фортецю Непорочного Зачаття, щоб не пустити піратів угору до Гранади. 1780 року на неї напали британці; в експедиції брав участь молодий капітан на ім'я Гораціо Нельсон.\n\nІнес рахує пороги з повітря й позначає кожен на своїй карті.\n\n*Навігація:* ідіть уздовж Сан-Хуана на схід від Сан-Карлоса на 2000 футів. На більшій частині цього відрізка річка є кордоном із Коста-Рикою: тримайтеся над річкою або її північним берегом. Зробіть коло над фортецею на пагорбі над порогами й ідіть далі за течією крізь ліс до узбережжя. Сан-Хуан-де-Нікарагуа — біля гирла річки; глухе місце без обслуговування, прилітайте з паливом на наступний етап."
+      }
+    },
+    {
+      "from": "XMN0004",
+      "to": "MNCI",
+      "via": [{ "airport": "MNBL", "action": "low-pass", "lat": 11.991, "lon": -83.7741 }],
+      "briefing": {
+        "en": "**Notebook, page 5 — Salt water.** The sharks reach the sea here, and so do Inés and Tomás. They fly north along the Caribbean coast — lagoons, mangroves and a beach with no road — to Bluefields, the main town of the southern Caribbean coast, said to be named after a Dutch sea captain of the 17th century. Tomás makes a low pass over its airport and then turns out to sea.\n\nForty miles offshore lie the Corn Islands, small, green and ringed with reefs. Inés has colleagues here who count sharks on the reefs; tonight the notebook gets its first sea entry.\n\n*Navigation:* follow the coastline north from San Juan de Nicaragua at 2,500 ft, past the lagoons, to Bluefields for a low pass. Then head east over open sea to Great Corn Island — about 40 NM of water, so climb to 6,500 ft for gliding distance and carry life jackets. Corn Island's runway crosses the island near the main village; trade winds are often gusty.",
+        "uk": "**Щоденник, сторінка 5 — Солона вода.** Тут акули виходять у море — і Інес із Томасом теж. Вони летять на північ уздовж карибського узбережжя — лагуни, мангри й пляж без жодної дороги — до Блуфілдса, головного міста південного Карибського узбережжя; кажуть, його назвали на честь голландського морського капітана XVII століття. Томас проходить на малій висоті над його аеропортом і повертає в море.\n\nЗа сорок миль від берега лежать Кукурудзяні острови — маленькі, зелені, оточені рифами. Тут працюють колеги Інес, які рахують акул на рифах; сьогодні в щоденнику з'являється перший морський запис.\n\n*Навігація:* ідіть уздовж берега на північ від Сан-Хуан-де-Нікарагуа на 2500 футів, повз лагуни, до Блуфілдса, і пройдіть над ним на малій висоті. Далі на схід над відкритим морем до острова Великий Корн — близько 40 морських миль над водою, тож наберіть 6500 футів для запасу планування й візьміть рятувальні жилети. Смуга на Корн-Айленді перетинає острів біля головного селища; пасати часто поривчасті."
+      }
+    },
+    {
+      "from": "MNCI",
+      "to": "MNBL",
+      "via": [
+        {
+          "name": { "en": "Little Corn Island", "uk": "Острів Малий Корн" },
+          "lat": 12.295,
+          "lon": -82.98
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 6 — The reef.** In the morning Inés goes diving with her colleagues off Little Corn, the smaller island to the north, where nurse sharks sleep under the coral ledges and the water is clear to thirty metres. She comes up laughing: “Not a bull shark, but a shark.”\n\nIn the afternoon Tomás flies a lap around Little Corn so she can sketch the reef line from above, then takes them back to the mainland at Bluefields to refuel for the long coast ahead.\n\n*Navigation:* depart Corn Island north to Little Corn, about 8 NM, and circle the island at 1,500 ft over the reef. Then head west across open water to Bluefields — about 45 NM, so climb to 6,500 ft for gliding distance and keep your life jackets on. Bluefields airport lies south of the town by the lagoon; long paved runway. Afternoon showers are common: check the weather before you leave the island.",
+        "uk": "**Щоденник, сторінка 6 — Риф.** Уранці Інес пірнає з колегами біля Малого Корна — меншого острова на півночі, де під кораловими виступами сплять акули-няньки, а вода прозора на тридцять метрів. Вона виринає зі сміхом: «Не тупорила, але ж акула».\n\nПо обіді Томас робить коло над Малим Корном, щоб Інес замалювала лінію рифу згори, і везе їх назад на материк, до Блуфілдса, — дозаправитися перед довгим узбережжям.\n\n*Навігація:* вилітайте з Корн-Айленда на північ до Малого Корна, близько 8 морських миль, і зробіть коло над островом і рифом на 1500 футах. Далі на захід над відкритою водою до Блуфілдса — близько 45 морських миль, тож наберіть 6500 футів для запасу планування й не знімайте рятувальних жилетів. Аеропорт Блуфілдса — на південь від міста, біля лагуни; довга бетонна смуга. По обіді часто бувають зливи: перевірте погоду, перш ніж залишати острів."
+      }
+    },
+    {
+      "from": "MNBL",
+      "to": "MNPC",
+      "via": [
+        { "name": { "en": "Pearl Lagoon", "uk": "Перлова лагуна" }, "lat": 12.343, "lon": -83.671 },
+        {
+          "name": { "en": "Prinzapolka river mouth", "uk": "Гирло річки Принсаполька" },
+          "lat": 13.405,
+          "lon": -83.56
+        }
+      ],
+      "briefing": {
+        "en": "**Notebook, page 7 — The long coast.** The longest leg of the survey, and the emptiest. North of Bluefields lies Pearl Lagoon, a wide brackish lake behind the dunes with Creole and Garifuna fishing villages on its shores, and then the coast runs for a hundred miles with only a few river mouths, savanna and pine forest behind the beach. Inés notes every river: bull sharks enter rivers all along this coast, not just the San Juan.\n\nAt the end of the day the tin roofs of Puerto Cabezas, known locally as Bilwi, shine at the edge of the sea.\n\n*Navigation:* depart Bluefields north over Pearl Lagoon and follow the coastline north at 2,500 ft, past the mouth of the Prinzapolka river. There are no airfields and few roads on the way: check fuel and weather before departure and keep the beach within gliding reach. Puerto Cabezas lies on the shore at the end of the leg; long paved runway on the edge of the town.",
+        "uk": "**Щоденник, сторінка 7 — Довге узбережжя.** Найдовший етап дослідження — і найпорожніший. На північ від Блуфілдса лежить Перлова лагуна — широке солонувате озеро за дюнами з рибальськими селами креолів і гаріфуна на берегах, — а далі узбережжя тягнеться на сотню миль, і там лише кілька гирл річок, савана й сосновий ліс за пляжем. Інес записує кожну річку: тупорилі акули заходять у ріки вздовж усього цього берега, не лише в Сан-Хуан.\n\nНаприкінці дня на краю моря блищать бляшані дахи Пуерто-Кабесаса, якого місцеві звуть Більві.\n\n*Навігація:* вилітайте з Блуфілдса на північ над Перловою лагуною й ідіть уздовж берега на північ на 2500 футів, повз гирло річки Принсаполька. Летовищ дорогою немає, доріг майже теж: перевірте паливо й погоду перед вильотом і тримайте пляж у межах досяжності планування. Пуерто-Кабесас — на березі наприкінці етапу; довга бетонна смуга на околиці міста."
+      }
+    },
+    {
+      "from": "MNPC",
+      "to": "XMN0005",
+      "via": [{ "name": { "en": "Rosita", "uk": "Росіта" }, "lat": 13.93, "lon": -84.4 }],
+      "briefing": {
+        "en": "**Notebook, page 8 — Upriver to the gold country.** The last leg turns inland, away from the sharks and into the hills of the north-east, where the rivers start. Inés wants to see where the water of this coast comes from. The pine savanna gives way to dense forest, and then to the mining towns of the Golden Triangle — Rosita, Bonanza and Siuna — where gold has been dug for more than a century.\n\nAt Bonanza the survey's first chapter ends. Inés closes the notebook on eight pages of water, from a volcano's gas plume to a coral reef, and writes on the cover: *the shark road — seen from above*.\n\n*Navigation:* depart Puerto Cabezas west over the flat pine savanna at 3,000 ft. Pass over the town of Rosita, then follow the valley west-north-west to Bonanza as the hills rise to around 2,000 ft. Bonanza's unpaved runway lies in a valley near the town; watch for low cloud over the hills and a soft surface after rain.",
+        "uk": "**Щоденник, сторінка 8 — Угору річкою, до золотого краю.** Останній етап повертає вглиб суходолу, геть від акул, у пагорби північного сходу, де беруть початок річки. Інес хоче побачити, звідки береться вода цього узбережжя. Соснова савана поступається густому лісу, а тоді — гірничим містечкам Золотого трикутника: Росіті, Бонансі й Сьюні, де золото добувають уже понад століття.\n\nУ Бонансі закінчується перший розділ дослідження. Інес закриває щоденник на восьми сторінках води — від газового шлейфу вулкана до коралового рифу — і пише на обкладинці: *акуляча дорога — погляд згори*.\n\n*Навігація:* вилітайте з Пуерто-Кабесаса на захід над рівною сосновою саваною на 3000 футах. Пройдіть над містечком Росіта, далі долиною на захід-північний захід до Бонанси; пагорби тут здіймаються приблизно до 2000 футів. Ґрунтова смуга Бонанси лежить у долині біля міста; пильнуйте низьку хмарність над пагорбами й розм'яклу поверхню після дощу."
+      }
+    }
+  ],
+  "sources": []
+}

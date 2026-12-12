@@ -1,0 +1,144 @@
+{
+  "id": "world-vfr-sa",
+  "countries": ["SA"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Saudi Arabia: Then and Now, from the Najd to the Gulf",
+    "uk": "Саудівська Аравія: Тоді й тепер — від Неджду до Затоки"
+  },
+  "summary": {
+    "en": "A photographer from Buraydah sets out to rephotograph the desert from the air, ninety years after the first aerial survey of eastern Arabia. Ten legs from Qassim across the Najd to Riyadh and Diriyah, over the red sands of Ad-Dahna to the oasis of Al-Ahsa, and up the Gulf coast to Jubail and Khafji.",
+    "uk": "Фотографиня з Бурайди вирушає перезняти пустелю з повітря — через дев'яносто років після першого аерофотознімання Східної Аравії. Десять етапів від Касиму через Недж до Ер-Ріяда й Ед-Діріїї, над червоними пісками Ед-Дахни до оази Ель-Ахса й угору узбережжям Затоки до Джубайля та Хафджі."
+  },
+  "story": {
+    "en": "In March 1934 a single-engine Fairchild 71 landed on a freshly cleared strip at Jubail, then a small fishing and pearling town on the Gulf coast. It belonged to the oil company that had just won a concession in eastern Arabia, and it had been specially fitted with an extra fuel tank so that geologists could see from the air what would take weeks to cross by camel. Over the next two years its crews flew hundreds of hours of reconnaissance, and the photographer-pilot Joseph Mountain filled albums with views of a land almost no one had ever seen from above: dunes, gravel plains, salt flats, villages of mud brick.\n\nHuda Al-Qahtani grew up in Buraydah with a framed copy of one of those photographs on her father's wall, and she has spent her career as a photographer collecting the rest. Her project is simple to describe and hard to do: fly over the same kind of country again, from the heart of the Najd to the Gulf, and photograph it as it is now — the desert that has not changed in a thousand years beside the cities that did not exist ninety years ago.\n\nHer pilot is Salem, a retired airline captain who keeps a four-seat high-wing aircraft at Riyadh's general-aviation field for the pleasure of flying low and slow. He has agreed to the project on one condition: they fly only in the cool hours after dawn, because the desert heat thins the air and turns the afternoons into a rodeo of thermals and dust.\n\nThe route runs east, the way the country's modern history flowed: from the farms of Qassim across the escarpments of the Najd, past Diriyah, the first Saudi capital, over the sand river of Ad-Dahna to the great oasis of Al-Ahsa, then north along the coast where the oil age began. Each leg is a pair of photographs, then and now. Fly them in order, and find the past in the present.",
+    "uk": "У березні 1934 року одномоторний «Фейрчайлд 71» сів на щойно розчищену смугу в Джубайлі — тоді невеликому містечку рибалок і ловців перлів на узбережжі Затоки. Літак належав нафтовій компанії, яка щойно отримала концесію у Східній Аравії, і його спеціально обладнали додатковим паливним баком, щоб геологи могли побачити з повітря те, на що верблюдом пішли б тижні. Упродовж наступних двох років його екіпажі налітали сотні годин розвідки, а фотограф і пілот Джозеф Маунтін заповнив альбоми краєвидами землі, яку майже ніхто ще не бачив згори: дюни, щебеневі рівнини, солончаки, глинобитні села.\n\nГуда аль-Кахтані виросла в Бурайді, де на стіні в батька висіла копія однієї з тих світлин у рамці, і все своє фотографське життя збирала решту. Її задум легко описати й важко втілити: пролетіти над тим самим краєм знову, від серця Неджду до Затоки, і сфотографувати його таким, яким він є тепер, — пустелю, що не змінилася за тисячу років, поруч із містами, яких дев'яносто років тому не існувало.\n\nЇї пілот — Салем, капітан авіалайнера на пенсії, який тримає чотиримісний високоплан на аеродромі загальної авіації Ер-Ріяда заради втіхи літати низько й повільно. Він погодився на одній умові: літати лише в прохолодні години після світанку, бо пустельна спека розріджує повітря й перетворює пообідні години на родео з терміками й пилом.\n\nМаршрут іде на схід — туди, куди текла сучасна історія країни: від ферм Касиму через уступи Неджду, повз Ед-Діріїю, першу саудівську столицю, над піщаною рікою Ед-Дахни до великої оази Ель-Ахса, а потім на північ уздовж узбережжя, де почалася нафтова доба. Кожен етап — пара світлин: тоді й тепер. Пролетіть їх по черзі й знайдіть минуле в сьогоденні."
+  },
+  "legs": [
+    {
+      "from": "OEGS",
+      "to": "OE52",
+      "via": [{ "name": { "en": "Al-Zulfi", "uk": "Ез-Зульфі" }, "lat": 26.2994, "lon": 44.8153 }],
+      "briefing": {
+        "en": "**Pair 1 — Green circles.** Huda's first photograph is her father's: a village of mud brick and a few palm gardens in the Qassim, taken from the air in the 1930s. Today the same country is dotted with green circles of centre-pivot irrigation, each one a kilometre wide, fed by water pumped from deep below the sand. She photographs them from Salem's open window as they climb out of Qassim. Then east across a tongue of red sand to the old town of Al-Zulfi, and on over the gravel plains to the small airstrip at Al Artawiyah.\n\n*Navigation:* depart Qassim (Buraydah) to the east, keeping clear of the city, and fly over the farms and dunes to Al-Zulfi. Continue east-north-east over the plateau to Al Artawiyah. Cruise 4,500 ft (ground elevation around 2,000 ft). Fly early: by midday the heat makes the air bumpy and dusty, and density altitude is high.",
+        "uk": "**Пара 1 — Зелені кола.** Перша світлина Гуди — батькова: глинобитне село й кілька пальмових садів у Касимі, зняті з повітря в 1930-х. Сьогодні той самий край усіяний зеленими колами кругового зрошення, кожне завширшки з кілометр, напоєне водою, яку качають з-під піску з великої глибини. Вона фотографує їх із відчиненого вікна, поки Салем набирає висоту над Касимом. Далі на схід над язиком червоного піску до старого міста Ез-Зульфі і над щебеневими рівнинами до невеликої смуги в Ель-Артавії.\n\n*Навігація:* вилітайте з Касиму (Бурайда) на схід, оминаючи місто, і летіть над фермами й дюнами до Ез-Зульфі. Далі на схід-північний схід над плато до Ель-Артавії. Крейсерська висота 4500 футів (висота місцевості близько 2000 футів). Летіть зранку: опівдні спека робить повітря бовтанким і запиленим, а висота за щільністю велика."
+      }
+    },
+    {
+      "from": "OE52",
+      "to": "OETH",
+      "via": [{ "airport": "OE54", "action": "low-pass", "lat": 25.9934, "lon": 46.5367 }],
+      "briefing": {
+        "en": "**Pair 2 — The long escarpment.** South-east of Artawiyah the land falls away in steps. Huda's archive photograph shows a line of cliffs disappearing into haze — the Tuwaiq escarpment, a limestone wall that runs for hundreds of kilometres through the middle of Arabia like the edge of a giant table. From the air it still looks exactly the same; the only new things are a highway and a power line climbing its face. Salem flies a low pass over the strip at Hafar al Atk, an outpost in the gravel desert, and then follows the plateau south towards Riyadh, whose towers appear on the horizon long before the city does. They land at Thumamah, Salem's home field, on the desert edge north of the city.\n\n*Navigation:* depart Al Artawiyah to the south-east over the gravel plains to Hafar al Atk and fly the low pass. Continue south over the plateau, keeping east of Riyadh King Khalid International's control zone, to Thumamah. Cruise 4,500 ft. Thumamah has a long paved runway in the desert; call Riyadh approach early.",
+        "uk": "**Пара 2 — Довгий уступ.** На південний схід від Артавії земля сходить уступами. Архівна світлина Гуди показує лінію урвищ, що зникає в імлі, — уступ Тувайк, вапнякову стіну, яка сотнями кілометрів тягнеться через середину Аравії, мов край велетенського столу. Згори він виглядає точнісінько так само; нові тільки шосе й лінія електропередачі, що вибираються на його схил. Салем робить низький проліт над смугою Хафр-ель-Атк — форпостом у щебеневій пустелі — і йде плато на південь до Ер-Ріяда, чиї вежі з'являються на обрії задовго до самого міста. Вони сідають у Сумамі, домашньому аеродромі Салема, на краю пустелі на північ від міста.\n\n*Навігація:* вилітайте з Ель-Артавії на південний схід над щебеневими рівнинами до Хафр-ель-Атка й виконайте низький проліт. Далі на південь над плато, тримаючись на схід від контрольованої зони міжнародного аеропорту імені короля Халіда, до Сумами. Крейсерська висота 4500 футів. У Сумамі довга бетонна смуга серед пустелі; виходьте на зв'язок із підходом Ер-Ріяда заздалегідь."
+      }
+    },
+    {
+      "from": "OETH",
+      "to": "XOE0002",
+      "via": [
+        {
+          "name": { "en": "At-Turaif, Diriyah", "uk": "Ат-Тураїф, Ед-Діріїя" },
+          "lat": 24.7342,
+          "lon": 46.5725
+        },
+        {
+          "name": { "en": "Murabba Palace", "uk": "Палац Мурабба" },
+          "lat": 24.6465,
+          "lon": 46.7093,
+          "q": "Q16250443"
+        }
+      ],
+      "briefing": {
+        "en": "**Pair 3 — Two capitals.** On the west bank of Wadi Hanifa, just outside Riyadh, stand the restored mud-brick walls of At-Turaif in Diriyah, the first capital of the Saudi state in the eighteenth century and a UNESCO World Heritage Site since 2010. Its towers and palaces glow gold in the morning sun above the palm groves of the wadi. A few minutes east, in the heart of the modern city, is Murabba Palace, built of mud brick in the 1930s for King Abdulaziz when Riyadh was still a walled town. Huda's archive has no aerial photograph of Riyadh from that time — the survey plane worked far to the east — so she takes a new one to start the album's second chapter: old palace, glass towers, all in one frame.\n\n*Navigation:* depart Thumamah to the south-west, follow Wadi Hanifa to Diriyah and circle At-Turaif at least 1,500 ft above the ground. Then cross the city east to Murabba Palace — follow Riyadh approach instructions exactly — and continue south-east to the strip at Khashm Alan. Cruise 4,000 ft.",
+        "uk": "**Пара 3 — Дві столиці.** На західному березі ваді Ханіфа, одразу за Ер-Ріядом, стоять відреставровані глинобитні мури Ат-Тураїфа в Ед-Діріїї — першої столиці саудівської держави у вісімнадцятому столітті, від 2010 року об'єкта Світової спадщини ЮНЕСКО. Його вежі й палаци золотяться в ранковому сонці над пальмовими гаями ваді. За кілька хвилин на схід, у серці сучасного міста, — палац Мурабба, зведений із сирцевої цегли в 1930-х для короля Абдель-Азіза, коли Ер-Ріяд іще був містом за мурами. В архіві Гуди немає аерофото тодішнього Ер-Ріяда — літак розвідки працював далеко на сході, — тож вона робить новий кадр, щоб почати другий розділ альбому: старий палац і скляні вежі в одній рамці.\n\n*Навігація:* вилітайте з Сумами на південний захід, ідіть ваді Ханіфа до Ед-Діріїї й обійдіть Ат-Тураїф не нижче 1500 футів над землею. Потім перетніть місто на схід до палацу Мурабба — точно виконуйте вказівки підходу Ер-Ріяда — і далі на південний схід до смуги Хашм-Алан. Крейсерська висота 4000 футів."
+      }
+    },
+    {
+      "from": "XOE0002",
+      "to": "OE51",
+      "via": [{ "name": { "en": "Al-Kharj", "uk": "Ель-Хардж" }, "lat": 24.155, "lon": 47.334 }],
+      "briefing": {
+        "en": "**Pair 4 — The wells of Al-Kharj.** South-east of Riyadh the plateau drops into the basin of Al-Kharj, where deep natural sinkholes once held pools of water and gave the oasis its farms. In the 1940s it became the site of a large experimental farm, one of the first attempts at modern agriculture in the kingdom. Huda's archive picture is a dusty ground shot of palm trunks and an irrigation channel; from the air today Al-Kharj is a carpet of fields, dairy barns and greenhouses spreading into the desert. She photographs the edge where the green stops dead against the sand, then Salem lands at the strip east of the town.\n\n*Navigation:* depart Khashm Alan to the south-east, descend gently with the land into the Al-Kharj basin and pass over the town at least 1,500 ft above the ground. Continue east to Al Kharj East. Cruise 4,000 ft. Prince Sultan Air Base is just next door — stay strictly on your clearance and do not enter its zone.",
+        "uk": "**Пара 4 — Колодязі Ель-Харджа.** На південний схід від Ер-Ріяда плато спускається в улоговину Ель-Харджа, де глибокі природні карстові провалля колись тримали озерця води й давали оазі її поля. У 1940-х тут постала велика дослідна ферма — одна з перших спроб сучасного землеробства в королівстві. Архівний кадр Гуди — запилений наземний знімок пальмових стовбурів і зрошувального каналу; згори сьогоднішній Ель-Хардж — килим полів, молочних ферм і теплиць, що розповзаються в пустелю. Вона фотографує межу, де зелень обривається просто об пісок, а тоді Салем сідає на смузі на схід від міста.\n\n*Навігація:* вилітайте з Хашм-Алана на південний схід, плавно знижуйтеся разом із місцевістю в улоговину Ель-Харджа й пройдіть над містом не нижче 1500 футів над землею. Далі на схід до Ель-Хардж-Схід. Крейсерська висота 4000 футів. Поруч авіабаза Принца Султана — суворо дотримуйтеся дозволу й не заходьте в її зону."
+      }
+    },
+    {
+      "from": "OE51",
+      "to": "OEHR",
+      "via": [
+        {
+          "name": { "en": "Ad-Dahna sand belt", "uk": "Піщаний пояс Ед-Дахна" },
+          "lat": 24.08,
+          "lon": 48.05
+        }
+      ],
+      "briefing": {
+        "en": "**Pair 5 — The river of sand.** This is the photograph Huda loves most in the whole archive: a band of red dunes stretching from one edge of the frame to the other, with a single line of camels crossing it. Ad-Dahna is a narrow belt of sand, often only a few dozen kilometres wide but well over a thousand long, curving through Arabia like a dry river and joining the Nafud in the north to the Empty Quarter in the south. Its sand is strikingly red in the low sun. Salem crosses it at right angles and Huda shoots the same composition, ninety years later — and there, impossibly, a line of camels again. Beyond lie the flat gravel plains of the east and Harad, a gas plant and airstrip in the empty desert.\n\n*Navigation:* depart Al Kharj East to the east over the gravel plain and cross the red dunes of Ad-Dahna; there are no towns and few roads — navigate by heading and time. Continue east to Harad. Cruise 4,500 ft. Carry water, plan fuel with a good reserve and avoid days with blowing dust.",
+        "uk": "**Пара 5 — Ріка з піску.** Цю світлину Гуда любить у всьому архіві найбільше: смуга червоних дюн від краю до краю кадру й одинокий ланцюжок верблюдів, що перетинає її. Ед-Дахна — вузький пояс піску, часто лише кілька десятків кілометрів завширшки, але значно понад тисячу завдовжки; він вигинається через Аравію, мов суха ріка, і з'єднує Нефуд на півночі з Руб-ель-Халі на півдні. У низькому сонці його пісок вражаюче червоний. Салем перетинає пояс під прямим кутом, і Гуда знімає ту саму композицію через дев'яносто років — і, неймовірно, там знову ланцюжок верблюдів. За дюнами — пласкі щебеневі рівнини сходу й Харад, газовий завод і смуга посеред порожньої пустелі.\n\n*Навігація:* вилітайте з Ель-Хардж-Схід на схід над щебеневою рівниною й перетніть червоні дюни Ед-Дахни; міст і доріг майже немає — навігуйте за курсом і часом. Далі на схід до Харада. Крейсерська висота 4500 футів. Візьміть воду, плануйте паливо з добрим запасом і уникайте днів із пиловими бурями."
+      }
+    },
+    {
+      "from": "OEHR",
+      "to": "OEAH",
+      "via": [{ "airport": "OEUD", "action": "low-pass", "lat": 25.145, "lon": 49.3283 }],
+      "briefing": {
+        "en": "**Pair 6 — The giant underground.** From Harad north to Udhailiyah and beyond, the route follows a line that looks like nothing at all from the air: a long, low swell in the desert. Beneath it lies Ghawar, the largest conventional oil field in the world, more than 250 kilometres long. In the 1930s no one knew it was there; the survey photographs show only gravel and scrub. Today the line is traced by pipelines, well pads and gas-oil separation plants spaced along the horizon. Salem flies a low pass over the Udhailiyah strip, and then the desert breaks into green: the date palms of Al-Ahsa, an oasis so large that it disappears over the horizon.\n\n*Navigation:* depart Harad to the north, following the roads and pipelines along the Ghawar field to Udhailiyah, and fly the low pass. Continue north-east to Al-Ahsa (Hofuf). Cruise 3,000 ft. Do not overfly industrial plants at low level. Al-Ahsa airport lies north-west of Hofuf.",
+        "uk": "**Пара 6 — Велетень під землею.** Від Харада на північ до Удайлії й далі маршрут іде лінією, яка згори не схожа взагалі ні на що: довге пологе підняття в пустелі. Під ним лежить Гавар — найбільше у світі звичайне нафтове родовище, завдовжки понад 250 кілометрів. У 1930-х ніхто не знав, що воно там; на світлинах розвідки — лише щебінь і чагарник. Сьогодні цю лінію прокреслюють трубопроводи, майданчики свердловин і установки підготовки нафти вздовж обрію. Салем робить низький проліт над смугою Удайлії, а тоді пустеля проривається зеленню: фінікові пальми Ель-Ахси, оази такої великої, що вона зникає за обрієм.\n\n*Навігація:* вилітайте з Харада на північ, ідіть дорогами й трубопроводами вздовж родовища Гавар до Удайлії й виконайте низький проліт. Далі на північний схід до Ель-Ахси (Хуфуф). Крейсерська висота 3000 футів. Не пролітайте низько над промисловими об'єктами. Аеропорт Ель-Ахса — на північному заході від Хуфуфа."
+      }
+    },
+    {
+      "from": "OEAH",
+      "to": "OEBQ",
+      "via": [
+        {
+          "name": {
+            "en": "Al-Ahsa Oasis and Jabal al-Qarah",
+            "uk": "Оаза Ель-Ахса й гора Ель-Кара"
+          },
+          "lat": 25.41,
+          "lon": 49.67
+        }
+      ],
+      "briefing": {
+        "en": "**Pair 7 — Three million palms.** Al-Ahsa is often called the largest palm oasis in the world, with millions of date palms watered by springs that have flowed since prehistory; it became a UNESCO World Heritage Site in 2018. Huda's archive photograph shows the oasis as a dark mass with a mud-walled town inside it. Today Hofuf and Al-Mubarraz have grown into one city, but the palms still close around it like a forest. East of the gardens rises Jabal al-Qarah, a flat-topped hill riddled with cool caves and narrow canyons, carved by wind into the yellow rock. Salem circles it twice, then turns north over the desert to Abqaiq, the oil town that grew up around one of the largest crude-processing plants on Earth.\n\n*Navigation:* depart Al-Ahsa to the east over the palm gardens and find Jabal al-Qarah on the eastern edge of the oasis. Then fly north over the desert to Abqaiq. Cruise 2,500 ft, at least 1,500 ft over the towns. Stay clear of the processing plant — land on Abqaiq's runway as instructed.",
+        "uk": "**Пара 7 — Три мільйони пальм.** Ель-Ахсу часто називають найбільшою пальмовою оазою світу: мільйони фінікових пальм п'ють тут воду джерел, що б'ють з доісторичних часів; 2018 року оаза стала об'єктом Світової спадщини ЮНЕСКО. На архівній світлині Гуди оаза — темна маса з глинобитним містом усередині. Сьогодні Хуфуф і Ель-Мубарраз зрослися в одне місто, але пальми досі обступають його, мов ліс. На схід від садів здіймається Ель-Кара — плосковерха гора, поточена прохолодними печерами й вузькими каньйонами, які вітер вирізьбив у жовтій скелі. Салем обходить її двічі й повертає на північ над пустелею до Абкайка — нафтового міста, що виросло довкола одного з найбільших у світі заводів з підготовки нафти.\n\n*Навігація:* вилітайте з Ель-Ахси на схід над пальмовими садами й знайдіть гору Ель-Кара на східному краю оази. Далі на північ над пустелею до Абкайка. Крейсерська висота 2500 футів, над містами не нижче 1500 футів. Тримайтеся подалі від заводу — сідайте на смугу Абкайка за вказівками."
+      }
+    },
+    {
+      "from": "OEBQ",
+      "to": "OERT",
+      "via": [
+        { "name": { "en": "Dhahran", "uk": "Ез-Захран" }, "lat": 26.29, "lon": 50.11 },
+        { "name": { "en": "Tarut Island", "uk": "Острів Тарут" }, "lat": 26.57, "lon": 50.06 }
+      ],
+      "briefing": {
+        "en": "**Pair 8 — Well number seven.** Here the oil age of Arabia began. In the archive the low hills of Dhahran — the Dammam Dome — are bare rock with a geologists' camp of tents. Drilling started in 1935, and well after well disappointed, until in March 1938 Dammam No. 7 finally struck oil in commercial quantities. Today Dhahran, Dammam and Al-Khobar form one metropolis on the Gulf, and the first photograph and the new one share only the shape of the hills. Then north to Tarut Island, one of the oldest inhabited places on the Gulf coast, where a small fort stands on an ancient mound among palm gardens, and on to Ras Tanura, a sandy spit with a refinery and an oil terminal at its tip.\n\n*Navigation:* depart Abqaiq to the north-east towards Dhahran; follow Dammam approach instructions closely — the airspace is busy with the air base and King Fahd International. Pass Dhahran at least 2,000 ft above the ground, then fly north along the coast to Tarut Island and on to Ras Tanura. Cruise 2,000 ft over the water's edge.",
+        "uk": "**Пара 8 — Свердловина номер сім.** Тут почалася нафтова доба Аравії. На архівному знімку низькі пагорби Ез-Захрана — Даммамський купол — гола скеля з наметовим табором геологів. Буріння почалося 1935 року, свердловина за свердловиною розчаровувала, аж поки в березні 1938-го «Даммам № 7» не дала нафту в промислових обсягах. Сьогодні Ез-Захран, Даммам і Ель-Хубар утворюють одну агломерацію на березі Затоки, і стара світлина з новою мають спільними хіба обриси пагорбів. Далі на північ до острова Тарут — одного з найдавніше заселених місць на узбережжі Затоки, де невеличкий форт стоїть на стародавньому пагорбі серед пальмових садів, — і до Рас-Танури, піщаної коси з нафтопереробним заводом і нафтовим терміналом на кінці.\n\n*Навігація:* вилітайте з Абкайка на північний схід до Ез-Захрана; ретельно виконуйте вказівки підходу Даммама — простір завантажений авіабазою й аеропортом імені короля Фахда. Ез-Захран минайте не нижче 2000 футів над землею, далі на північ уздовж берега до острова Тарут і Рас-Танури. Крейсерська висота над узбережжям 2000 футів."
+      }
+    },
+    {
+      "from": "OERT",
+      "to": "OETN",
+      "via": [{ "airport": "OEJB", "action": "low-pass", "lat": 27.039, "lon": 49.4051 }],
+      "briefing": {
+        "en": "**Pair 9 — Where the plane landed.** The last photograph in Huda's father's frame was taken at Jubail: a few houses, a jetty, fishing boats pulled up on the beach and the pale strip where the Fairchild landed in 1934. Ninety years later Jubail is one of the largest industrial cities in the Middle East, with ports, plants and a new town stretching for kilometres along the shore. Salem flies a low pass along the runway — Huda is crying behind her camera and refuses to admit it — and then they follow the coast north past the sabkhas, glittering salt flats, and the long spit of Abu Ali island to the oil terminal of Ras Tanajib.\n\n*Navigation:* depart Ras Tanura to the north-west across Tarut Bay to Jubail and fly the low pass as cleared. Continue north-west along the coast over the salt flats to Ras Tanajib. Cruise 2,000 ft. Keep clear of industrial plants and their flare stacks; the coastal haze in summer can reduce visibility sharply.",
+        "uk": "**Пара 9 — Там, де сів літак.** Остання світлина в батьковій рамці зроблена в Джубайлі: кілька будиночків, пристань, витягнуті на пляж рибальські човни й бліда смуга, на яку 1934 року сів «Фейрчайлд». Через дев'яносто років Джубайль — одне з найбільших промислових міст Близького Сходу, з портами, заводами й новим містом, що на кілометри тягнеться вздовж берега. Салем робить низький проліт уздовж смуги — Гуда за камерою плаче й нізащо в цьому не зізнається, — і вони йдуть уздовж узбережжя на північ, над себхами, блискучими солончаками, повз довгу косу острова Абу-Алі до нафтового термінала Рас-Танаджиб.\n\n*Навігація:* вилітайте з Рас-Танури на північний захід через затоку Тарут до Джубайля й виконайте низький проліт за дозволом. Далі на північний захід уздовж берега над солончаками до Рас-Танаджиба. Крейсерська висота 2000 футів. Тримайтеся подалі від заводів і їхніх факелів; улітку прибережна імла може різко погіршити видимість."
+      }
+    },
+    {
+      "from": "OETN",
+      "to": "OE45",
+      "via": [{ "airport": "OERM", "action": "low-pass", "lat": 28.079, "lon": 48.6112 }],
+      "briefing": {
+        "en": "**Pair 10 — The empty frame.** For the last leg Huda has no archive photograph at all. She asked Salem to fly to the northern end of the coast so that she could make one picture with nothing to compare it to — a photograph for someone ninety years from now. They follow the shore past Ras Mishab, where turquoise shallows and white sandbanks fade into the open Gulf, to Ras Al Khafji, the last town before the border with Kuwait. Huda shoots one frame: the coast, the sea, the desert and a single light aircraft's shadow on the sand. Then she puts the camera away and lets Salem land.\n\n*Navigation:* depart Ras Tanajib to the north along the coast and fly a low pass over Ras Mishab. Continue north along the shore to Ras Al Khafji. Cruise 1,500 ft along the beach. The border with Kuwait lies just north of Khafji — do not continue past the town. The Khafji runway lies on the coast south of the town.",
+        "uk": "**Пара 10 — Порожня рамка.** Для останнього етапу в Гуди немає жодної архівної світлини. Вона попросила Салема долетіти до північного краю узбережжя, щоб зробити один знімок, якому нема з чим порівнятися, — світлину для когось через дев'яносто років. Вони йдуть уздовж берега повз Рас-Мішаб, де бірюзові мілини й білі піщані коси розчиняються у відкритій Затоці, до Рас-ель-Хафджі — останнього міста перед кордоном з Кувейтом. Гуда робить один кадр: берег, море, пустеля й тінь маленького літака на піску. Потім ховає камеру й дає Салемові сісти.\n\n*Навігація:* вилітайте з Рас-Танаджиба на північ уздовж берега й виконайте низький проліт над Рас-Мішабом. Далі на північ уздовж узбережжя до Рас-ель-Хафджі. Крейсерська висота над пляжем 1500 футів. Кордон з Кувейтом одразу на північ від Хафджі — не летіть далі за місто. Смуга Хафджі — на березі на південь від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://archive.aramcoworld.com/issue/196804/discovery.the.story.of.aramco.then-chapter.4.the.plane.htm",
+    "https://airandspace.si.edu/stories/editorial/mountain-arabia",
+    "https://www.aramco.com/en/news-media/elements-magazine/2025/the-soaring-legacy-of-aramcos-aviation"
+  ]
+}

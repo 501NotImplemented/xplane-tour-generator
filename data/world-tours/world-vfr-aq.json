@@ -1,0 +1,203 @@
+{
+  "id": "world-vfr-aq",
+  "countries": ["AQ", "CL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Antarctica: The Wilkins Reels — Filming the First Flight South",
+    "uk": "Антарктида: Бобіни Вілкінса — знімаючи перший політ на південь"
+  },
+  "summary": {
+    "en": "A small documentary crew charters a Twin Otter to film the place where flying in Antarctica began: Deception Island, where Hubert Wilkins and Ben Eielson took off in November 1928. From Patagonia across Cape Horn and the Drake Passage, down the Antarctic Peninsula past the Ukrainian Vernadsky station to Rothera, and back among the islands of the Weddell Sea.",
+    "uk": "Невелика знімальна група фрахтує «Твін Оттер», щоб зняти місце, де почалися польоти в Антарктиді: острів Десепшен, звідки в листопаді 1928 року злетіли Г'юберт Вілкінс і Бен Ейелсон. З Патагонії повз мис Горн і через протоку Дрейка, далі вздовж Антарктичного півострова повз українську станцію «Академік Вернадський» до Ротери — і назад серед островів моря Ведделла."
+  },
+  "story": {
+    "en": "Solomiia Bondar spent a winter at Vernadsky station years ago as a meteorologist, and she came home with two things: a camera habit and a story she could not stop telling. On 16 November 1928, on the black volcanic beach of Deception Island, the Australian explorer Hubert Wilkins and his American pilot Carl Ben Eielson took off in a Lockheed Vega for a twenty-minute circuit — the first powered flight in Antarctica. A month later, on 20 December, they flew far south along the Antarctic Peninsula and back in a single day, over coastline no one had ever seen from above.\n\nNow Solomiia is making a film about it, and she needs someone to fly the camera. Ivo Delgado, a bush pilot from Punta Arenas, has a ski-and-wheel Twin Otter, a thermos the size of a fire extinguisher and opinions about the weather on the Drake Passage. They agree on a plan: start in Patagonia, cross the sea the way the old supply flights do, film Deception Island, follow the line of Wilkins's December flight down the peninsula, and visit the places where other Antarctic stories happened — Elephant Island, Hope Bay, Snow Hill.\n\nEach leg is a scene of the film. The weather will decide the shooting schedule; the crew will decide nothing else. Fly the legs in order, bring the reels to Marambio, and give the first Antarctic aviators the film they never had.",
+    "uk": "Соломія Бондар колись провела зимівлю на станції «Академік Вернадський» як метеорологиня і привезла додому дві речі: звичку не розлучатися з камерою та історію, яку не могла перестати розповідати. 16 листопада 1928 року з чорного вулканічного пляжу острова Десепшен австралійський дослідник Г'юберт Вілкінс і його американський пілот Карл Бен Ейелсон злетіли на «Локгід Вега» і зробили двадцятихвилинне коло — перший моторний політ в Антарктиді. Через місяць, 20 грудня, вони за один день пролетіли далеко на південь уздовж Антарктичного півострова й назад — над узбережжям, якого ніхто досі не бачив згори.\n\nТепер Соломія знімає про це фільм, і їй потрібен хтось, хто повезе камеру. Іво Дельгадо, пілот малої авіації з Пунта-Аренаса, має «Твін Оттер» на лижно-колісному шасі, термос завбільшки з вогнегасник і власну думку про погоду над протокою Дрейка. Вони домовляються про план: почати в Патагонії, перетнути море так, як літають давні рейси постачання, зняти Десепшен, пройти лінією грудневого польоту Вілкінса вздовж півострова й побувати там, де розгорталися інші антарктичні історії, — Елефант, Гоуп-Бей, Сноу-Гілл.\n\nКожен етап — сцена фільму. Розклад зйомок визначатиме погода, а більше нічого екіпаж не вирішує. Пролетіть етапи по черзі, довезіть бобіни до Марамбіо і подаруйте першим антарктичним авіаторам фільм, якого вони ніколи не мали."
+  },
+  "legs": [
+    {
+      "from": "SCNT",
+      "to": "SCCI",
+      "via": [
+        {
+          "name": {
+            "en": "Cueva del Milodón",
+            "uk": "Печера Мілодона"
+          },
+          "lat": -51.5677,
+          "lon": -72.6156
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Loading the reels.** The film begins with boxes: camera cases, spare batteries kept warm in a sleeping bag, and a drone Ivo calls “the mosquito”. Solomiia wants an opening shot of something old, so the first leg starts with a detour to the Cueva del Milodón near Puerto Natales, the huge cave where remains of an extinct giant ground sloth were found in the 1890s. “Patagonia keeps everything,” she says into the microphone. “Ice, bones, stories.”\n\nThen they turn south-east across the steppe to Punta Arenas, where the real preparations begin.\n\n*Navigation:* depart Puerto Natales to the north and find the cave in the low cliffs of the hills north-west of the town. Then turn south-east across the open Patagonian steppe, with the fjords and mountains on your right, to Punta Arenas on the Strait of Magellan. Cruise 3,500 ft. Expect strong westerly wind and turbulence on the lee of the hills. Punta Arenas has long runways; mind the crosswind.",
+        "uk": "**Сцена 1 — Вантажимо бобіни.** Фільм починається з ящиків: кофри з камерами, запасні батареї, які гріють у спальнику, і дрон, якого Іво називає «комаром». Соломії хочеться почати з чогось давнього, тож перший етап починається з гачка до печери Мілодона біля Пуерто-Наталеса — величезної печери, де в 1890-х знайшли рештки вимерлого гігантського лінивця. «Патагонія зберігає все, — каже вона в мікрофон. — Лід, кістки, історії».\n\nДалі вони беруть на південний схід через степ до Пунта-Аренаса, де починається справжня підготовка.\n\n*Навігація:* вилітайте з Пуерто-Наталеса на північ і знайдіть печеру в невисоких скелях пагорбів на північний захід від міста. Потім поверніть на південний схід над відкритим патагонським степом — фіорди й гори праворуч — до Пунта-Аренаса на Магеллановій протоці. Крейсерська висота 3500 футів. Чекайте сильного західного вітру й турбулентності з підвітряного боку пагорбів. У Пунта-Аренасі довгі смуги; зважайте на бічний вітер."
+      }
+    },
+    {
+      "from": "SCCI",
+      "to": "SCBI",
+      "via": [
+        {
+          "airport": "SCFM",
+          "action": "low-pass",
+          "lat": -53.2536,
+          "lon": -70.3192
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The strait.** In 1520 Ferdinand Magellan's ships found the passage between the Atlantic and the Pacific here, and the strait still carries his name. Solomiia films it from the open cargo door, the water steel-grey and streaked with wind. Ivo is more interested in the forecast for the Drake Passage, which he checks every hour like a man watching a pot.\n\nAcross the strait lies Tierra del Fuego, the big island shared by Chile and Argentina. Their target is a quiet airstrip in its Chilean half, to wait for weather in peace.\n\n*Navigation:* depart Punta Arenas to the east and cross the Strait of Magellan to Porvenir; fly a low pass over its airfield on the shore of the bay. Then head south-east across the rolling grassland of Tierra del Fuego, past lakes and sheep farms, to Pampa Guanaco. Cruise 3,000 ft. Keep a close eye on the wind: gusts of 30 knots are normal here. Pampa Guanaco is a small paved strip in open country with no services.",
+        "uk": "**Сцена 2 — Протока.** 1520 року кораблі Фернана Магеллана знайшли тут прохід між Атлантикою й Тихим океаном, і протока досі носить його ім'я. Соломія знімає її з відчинених вантажних дверей: вода сталево-сіра, у смугах від вітру. Іво цікавить радше прогноз над протокою Дрейка — він перевіряє його щогодини, як каструлю на плиті.\n\nПо той бік протоки лежить Вогняна Земля — великий острів, який ділять Чилі й Аргентина. Їхня мета — тиха злітна смуга в чилійській частині, щоб спокійно перечекати погоду.\n\n*Навігація:* вилітайте з Пунта-Аренаса на схід і перетніть Магелланову протоку до Порвеніра; пройдіть на малій висоті над його аеродромом на березі затоки. Далі на південний схід над хвилястими луками Вогняної Землі, повз озера й вівчарські ферми, до Пампа-Гуанако. Крейсерська висота 3000 футів. Пильнуйте вітер: пориви по 30 вузлів тут звична річ. Пампа-Гуанако — невелика бетонна смуга серед відкритої місцевості, без жодних служб."
+      }
+    },
+    {
+      "from": "SCBI",
+      "to": "SCGZ",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Fagnano",
+            "uk": "Озеро Фаньяно"
+          },
+          "lat": -54.6333,
+          "lon": -68,
+          "q": "Q1315570"
+        },
+        {
+          "airport": "SAWH",
+          "action": "low-pass",
+          "lat": -54.8433,
+          "lon": -68.2956
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The end of the road.** South of the grasslands the island turns into mountains and beech forest. Lake Fagnano lies in a long valley that runs east to west across Tierra del Fuego, and beyond it the last range drops straight into the Beagle Channel. Ushuaia, on the Argentine shore, likes to call itself the southernmost city in the world; across the channel, the Chilean town of Puerto Williams on Navarino Island is smaller and even further south.\n\nThey will wait here for the weather window. Ivo fills the long-range tanks and repeats the rule of the Drake: “We go when the sea lets us, not when we are bored.”\n\n*Navigation:* fly south-east to Lake Fagnano and follow its northern shore east, then cross the mountains southwards through a pass at 6,500 ft or higher, only in good visibility. Descend to the Beagle Channel and fly a low pass along the runway of Ushuaia's airport on its peninsula; coordinate with Ushuaia tower. Then cross the channel east-south-east to Puerto Williams. Strong winds and rotor near the mountains; the runway at Puerto Williams runs along the shore.",
+        "uk": "**Сцена 3 — Кінець дороги.** На південь від лук острів перетворюється на гори й буковий ліс. Озеро Фаньяно лежить у довгій долині, що перетинає Вогняну Землю зі сходу на захід, а за ним останній хребет обривається просто в протоку Бігль. Аргентинська Ушуая на північному березі любить називати себе найпівденнішим містом світу; по той бік протоки чилійське містечко Пуерто-Вільямс на острові Наваріно менше — і ще південніше.\n\nТут вони чекатимуть погодного вікна. Іво заправляє додаткові баки й повторює правило Дрейка: «Летимо, коли море дозволяє, а не коли нам нудно».\n\n*Навігація:* летіть на південний схід до озера Фаньяно й ідіть уздовж його північного берега на схід, а тоді перетніть гори на південь через перевал на висоті щонайменше 6500 футів — лише за доброї видимості. Знижуйтеся до протоки Бігль і пройдіть на малій висоті вздовж смуги аеропорту Ушуаї на півострові, узгодивши це з вежею. Далі через протоку на схід-південний схід до Пуерто-Вільямса. Біля гір — сильний вітер і ротори; смуга в Пуерто-Вільямсі тягнеться вздовж берега."
+      }
+    },
+    {
+      "from": "SCGZ",
+      "to": "SCRM",
+      "via": [
+        {
+          "name": {
+            "en": "Cape Horn",
+            "uk": "Мис Горн"
+          },
+          "lat": -55.9817,
+          "lon": -67.275
+        },
+        {
+          "name": {
+            "en": "Elephant Island",
+            "uk": "Острів Елефант"
+          },
+          "lat": -61.14,
+          "lon": -55.12,
+          "q": "Q988689"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — Across the Drake.** The window opens at dawn. They pass Cape Horn, the black headland at the end of the Americas, and then there is nothing but grey sea for hours. Solomiia films the albatrosses that follow the aircraft as if it were a ship.\n\nTheir long way round leads to Elephant Island. In April 1916 the men of Ernest Shackleton's *Endurance* expedition landed here after their ship was crushed by the ice. Shackleton sailed on in a small boat to South Georgia for help, and the twenty-two men left at Point Wild waited more than four months under two upturned boats. On 30 August 1916 the Chilean tug *Yelcho*, under Luis Pardo, took every one of them off alive. Ivo, a Chilean, flies the island's coast in silence.\n\n*Navigation:* a long sea leg — check fuel, alternates and the latest weather before departure. Fly south past Cape Horn, then south-east across the Drake Passage to Elephant Island; pass along its north coast clear of the cliffs and glaciers. Then turn west-south-west along the South Shetland Islands to King George Island. Cruise 9,000 ft or as icing allows. Teniente Marsh is a gravel runway on the Fildes Peninsula; expect low cloud, fog and crosswind.",
+        "uk": "**Сцена 4 — Через Дрейк.** Вікно відчиняється на світанку. Вони минають мис Горн, чорний мис на краю Америки, а далі годинами немає нічого, крім сірого моря. Соломія знімає альбатросів, які супроводжують літак, ніби це корабель.\n\nЇхній довгий обхідний шлях веде до острова Елефант. У квітні 1916 року сюди висадилися люди з експедиції Ернеста Шеклтона на «Ендьюранс» після того, як криги розчавили їхнє судно. Шеклтон вирушив далі на маленькому човні до Південної Георгії по допомогу, а двадцять два чоловіки, які залишилися на мисі Вайлд, понад чотири місяці чекали під двома перевернутими човнами. 30 серпня 1916 року чилійський буксир «Єлчо» під командою Луїса Пардо забрав їх усіх живими. Іво, чилієць, облітає узбережжя острова мовчки.\n\n*Навігація:* довгий морський етап — перед вильотом перевірте пальне, запасні аеродроми й свіжу погоду. Летіть на південь повз мис Горн, далі на південний схід через протоку Дрейка до острова Елефант; пройдіть уздовж його північного берега, тримаючись подалі від скель і льодовиків. Потім поверніть на захід-південний захід уздовж Південних Шетландських островів до острова Кінг-Джордж. Крейсерська висота 9000 футів або стільки, скільки дозволяє обледеніння. Теньєнте Марш — ґрунтово-гравійна смуга на півострові Філдс; чекайте низької хмарності, туману й бічного вітру."
+      }
+    },
+    {
+      "from": "SCRM",
+      "to": "EGAR",
+      "via": [
+        {
+          "name": {
+            "en": "Deception Island",
+            "uk": "Острів Десепшен"
+          },
+          "lat": -62.95,
+          "lon": -60.633,
+          "q": "Q1045820"
+        },
+        {
+          "name": {
+            "en": "Vernadsky Research Base",
+            "uk": "Станція «Академік Вернадський»"
+          },
+          "lat": -65.2458,
+          "lon": -64.2575
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — Where it began.** Deception Island is a drowned volcano: a ring of black hills around a flooded caldera, which ships enter through a narrow gap called Neptune's Bellows. On the beach of Whalers Bay, among the old whaling tanks, Wilkins and Eielson assembled their Lockheed Vega in 1928, and on 16 November they made the first powered flight in Antarctica. Solomiia gets her shot: the Twin Otter's shadow running along the same black sand.\n\nThen south along the line of the December flight, past the station where she once wintered. Vernadsky, on the Argentine Islands, was the British Faraday station until it was handed over to Ukraine in 1996; its weather records are among the longest on the continent. The crew wave from the air; the radio crackles with greetings.\n\n*Navigation:* fly south-west to Deception Island and circle the caldera at 1,500 ft or above. Continue south-west along the Gerlache Strait and the coast of the peninsula to the Argentine Islands, then on past the Antarctic Circle to Adelaide Island. Cruise 6,500 ft below the cloud, well clear of the coastal peaks. Rothera's gravel runway ends at the sea; watch for katabatic winds.",
+        "uk": "**Сцена 5 — Там, де все почалося.** Острів Десепшен — затоплений вулкан: кільце чорних пагорбів навколо залитої морем кальдери, куди кораблі заходять крізь вузький прохід, названий Міхами Нептуна. На пляжі Вейлерс-Бей, серед старих китобійних цистерн, Вілкінс і Ейелсон 1928 року зібрали свій «Локгід Вега», а 16 листопада здійснили перший моторний політ в Антарктиді. Соломія отримує свій кадр: тінь «Твін Оттера» біжить тим самим чорним піском.\n\nДалі на південь — лінією грудневого польоту, повз станцію, де вона колись зимувала. «Академік Вернадський» на Аргентинських островах була британською станцією «Фарадей», доки 1996 року її не передали Україні; її метеоспостереження — одні з найтриваліших на континенті. Екіпаж махає крилами, у радіо тріщать привітання.\n\n*Навігація:* летіть на південний захід до острова Десепшен і зробіть коло над кальдерою не нижче 1500 футів. Далі на південний захід протокою Жерлаш і вздовж узбережжя півострова до Аргентинських островів, а звідти за Південне полярне коло до острова Аделейд. Крейсерська висота 6500 футів під хмарами, подалі від прибережних вершин. Гравійна смуга Ротери закінчується біля моря; зважайте на стоковий вітер."
+      }
+    },
+    {
+      "from": "EGAR",
+      "to": "AT19",
+      "via": [
+        {
+          "name": {
+            "en": "Anvers Island",
+            "uk": "Острів Антверпен"
+          },
+          "lat": -64.6,
+          "lon": -63.5,
+          "q": "Q612965"
+        },
+        {
+          "name": {
+            "en": "Brabant Island",
+            "uk": "Острів Брабант"
+          },
+          "lat": -64.25,
+          "lon": -62.3333,
+          "q": "Q896462"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The long day.** On 20 December 1928 Wilkins and Eielson took off from Deception and flew south along this coast for hours, sketching and photographing mountains, glaciers and bays that had never been seen from above, then turned back and landed the same day. Wilkins reported some 1,200 miles flown. Earlier that year the same two men had crossed the Arctic from Alaska to Spitsbergen; now they had seen the far south too.\n\nSolomiia films the return leg the way Wilkins must have seen it: the endless white wall of the peninsula on the right, icebergs on the left, and the tiny aircraft in between.\n\n*Navigation:* depart Rothera north-east along the coast. Pass Anvers Island with its high ice cap, home of Palmer Station, then Brabant Island beside its mountains. Continue north-east to the tip of the peninsula. Cruise 7,500 ft, keeping clear of the high peaks on both islands. O'Higgins skiway lies on the glacier above the station: a snow strip with soft surface, sloping and often in whiteout — land only with good contrast.",
+        "uk": "**Сцена 6 — Довгий день.** 20 грудня 1928 року Вілкінс і Ейелсон злетіли з Десепшена й годинами летіли на південь уздовж цього узбережжя, замальовуючи й фотографуючи гори, льодовики й затоки, яких ніхто досі не бачив згори, а тоді повернули назад і того ж дня сіли. Вілкінс повідомив про близько 1200 пролетілих миль. На початку того ж року вони вдвох перелетіли Арктику з Аляски на Шпіцберген, а тепер побачили й далекий південь.\n\nСоломія знімає зворотний шлях так, як мусив бачити його Вілкінс: нескінченна біла стіна півострова праворуч, айсберги ліворуч і крихітний літак між ними.\n\n*Навігація:* з Ротери беріть на північний схід уздовж узбережжя. Пройдіть повз острів Антверпен із високою крижаною шапкою, де стоїть станція Палмер, а далі повз гори острова Брабант. Продовжуйте на північний схід до краю півострова. Крейсерська висота 7500 футів, тримайтеся подалі від високих вершин на обох островах. Лижна смуга О'Хіґґінс — на льодовику над станцією: сніг, м'яке покриття, ухил і часта біла мла — сідайте лише за доброго контрасту."
+      }
+    },
+    {
+      "from": "AT19",
+      "to": "SA47",
+      "via": [
+        {
+          "name": {
+            "en": "Hope Bay (Esperanza Base)",
+            "uk": "Гоуп-Бей (база Есперанса)"
+          },
+          "lat": -63.3975,
+          "lon": -56.9967
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — Three men in a stone hut.** Not every Antarctic story is about flying. In 1903 three men of Otto Nordenskjöld's Swedish expedition, unable to reach their leader at Snow Hill, wintered at Hope Bay, at the very tip of the peninsula, in a hut of piled stones under a tent roof, living on penguins and seals. They survived and in spring walked on to meet the others.\n\nSolomiia films the ruins from the air and then the view east across the Antarctic Sound: the Weddell Sea side of the peninsula, with flat-topped tabular icebergs drifting past Dundee Island, where the crew stop at the Argentine Petrel base — Ivo for coffee, Solomiia for an interview about life on the ice.\n\n*Navigation:* from O'Higgins fly east along the north coast of the peninsula to Hope Bay, where the Argentine Esperanza base stands among brown rocks; pass at 1,500 ft or above and do not disturb the penguin colony. Cross the Antarctic Sound south-east to Dundee Island. Cruise 3,500 ft. Watch for sea smoke and low stratus. Petrel's strip is unpaved; check the surface report and expect drifting snow.",
+        "uk": "**Сцена 7 — Троє в кам'яній хатині.** Не кожна антарктична історія — про польоти. 1903 року троє учасників шведської експедиції Отто Норденшельда, які не змогли дістатися свого керівника на Сноу-Гілл, перезимували в Гоуп-Бей, на самому кінчику півострова, у хатині з накладеного каміння під наметовим дахом, живучи з пінгвінів і тюленів. Вони вижили, а навесні пішки рушили назустріч іншим.\n\nСоломія знімає руїни з повітря, а тоді краєвид на схід, через протоку Антарктик: бік півострова над морем Ведделла, пласкі столоподібні айсберги, що пропливають повз острів Данді. Там екіпаж зупиняється на аргентинській базі «Петрель» — Іво по каву, Соломія по інтерв'ю про життя на кризі.\n\n*Навігація:* з О'Хіґґінса летіть на схід уздовж північного берега півострова до Гоуп-Бей, де серед бурих скель стоїть аргентинська база Есперанса; проходьте не нижче 1500 футів і не турбуйте колонію пінгвінів. Перетніть протоку Антарктик на південний схід до острова Данді. Крейсерська висота 3500 футів. Зважайте на морський туман і низьку шарувату хмарність. Смуга «Петреля» без твердого покриття; перевірте звіт про стан поверхні й чекайте поземку."
+      }
+    },
+    {
+      "from": "SA47",
+      "to": "SAWB",
+      "via": [
+        {
+          "name": {
+            "en": "Dundee Island",
+            "uk": "Острів Данді"
+          },
+          "lat": -63.5,
+          "lon": -55.9167,
+          "q": "Q1265560"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Final reel.** Just south of Marambio lies Snow Hill Island, where Nordenskjöld himself wintered twice in a wooden hut. In November 1903 the Argentine corvette *Uruguay* reached the stranded men and brought the whole expedition home. Marambio, opened in 1969 on the flat top of Seymour Island, gave this corner of Antarctica a runway for wheeled aircraft and a link to the mainland by air — and it is where the crew will catch their ride north.\n\nSolomiia has the black beach of Deception, the line of the December flight, the ice cliffs of Elephant Island and the stone hut at Hope Bay. The closing shot is this: the Twin Otter landing on Seymour. “Wilkins had no film like this,” Ivo says. “He had a notebook and a frozen camera.” Solomiia smiles: “So we made it for him.”\n\n*Navigation:* depart Petrel to the east, round the east coast of Dundee Island, then turn south across the Erebus and Terror Gulf, over sea ice and icebergs, to Seymour Island with Snow Hill Island beyond it. Cruise 4,500 ft. Marambio's unpaved runway lies on a high, flat plateau; it is soft after thaw and the edges drop steeply to the sea.",
+        "uk": "**Сцена 8 — Остання бобіна.** Трохи південніше від Марамбіо лежить острів Сноу-Гілл, де сам Норденшельд двічі перезимував у дерев'яній хатині. У листопаді 1903 року аргентинський корвет «Уругвай» дістався до відрізаних від світу людей і забрав усю експедицію додому. Марамбіо, відкрита 1969 року на пласкій верхівці острова Сеймур, дала цьому куточку Антарктиди смугу для літаків на колісному шасі й повітряний зв'язок із материком — і саме звідси екіпаж полетить на північ.\n\nУ Соломії є чорний пляж Десепшена, лінія грудневого польоту, крижані урвища острова Елефант і кам'яна хатина в Гоуп-Бей. Фінальний кадр — ось він: «Твін Оттер» сідає на Сеймурі. «Вілкінс такого фільму не мав, — каже Іво. — У нього був записник і замерзла камера». Соломія всміхається: «От ми й зняли його для нього».\n\n*Навігація:* вилітайте з «Петреля» на схід, обійдіть східний берег острова Данді, а тоді поверніть на південь через затоку Еребус-і-Террор, над морською кригою й айсбергами, до острова Сеймур, за яким видно Сноу-Гілл. Крейсерська висота 4500 футів. Ґрунтова смуга Марамбіо лежить на високому рівному плато; після відлиги вона м'якне, а краї плато круто обриваються до моря."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.antarctica.gov.au/news/2018/celebrating-90-years-of-antarctic-aviation/",
+    "https://www.samemory.sa.gov.au/site/page.cfm?c=3964"
+  ]
+}

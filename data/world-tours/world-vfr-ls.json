@@ -1,0 +1,97 @@
+{
+  "id": "world-vfr-ls",
+  "countries": ["LS"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "title": {
+    "en": "Lesotho: The Last Mailbag Before the Snow",
+    "uk": "Лесото: Останній мішок пошти перед снігом"
+  },
+  "summary": {
+    "en": "Every May a bush pilot flies one last round of mail, medicine and seed to the mountain villages of Lesotho before winter snow closes the passes. Six short, demanding legs between gravel strips at over 2,000 m, past Katse Dam, the highest peak in southern Africa and the smoking falls of Semonkong.",
+    "uk": "Щотравня пілотка малої авіації робить останній рейс із поштою, ліками й насінням до гірських сіл Лесото, перш ніж зимовий сніг закриє перевали. Шість коротких, вимогливих етапів між ґрунтовими смугами на висоті понад 2000 м — повз греблю Катсе, найвищу вершину Південної Африки й «димлячий» водоспад Семонконга."
+  },
+  "story": {
+    "en": "Lesotho is the kingdom in the sky: the whole country lies above 1,000 m, and most of it is folded mountains where the roads end long before the villages do. For generations the people of the highlands travelled on sure-footed Basotho ponies, wrapped in the thick woollen blankets that are still the national dress. Since the second half of the 20th century small aircraft have joined the ponies, landing on short strips of gravel and grass cut into the mountainsides.\n\nPalesa Mokoena grew up in Maseru and learned to fly in the lowlands, but the mountains are where she wanted to work. Every autumn, in late May, she flies what the old pilots call the last mailbag: a round of letters, school books, vaccines, seed potatoes and spare parts for the villages that will be cut off by snow for weeks of the winter. Her aircraft is a rugged short take-off machine, and she needs every metre of its performance: the strips are short, high and often sloped, and the wind over the ridges can turn from friendly to dangerous in minutes.\n\nThis year Palesa carries something extra in the mailbag: a letter for every village from the schoolchildren of Maseru, written for children they have never met. Her route makes a loop through the whole country — north to Leribe, across the dam lakes of the Highlands Water Project, up to Mokhotlong under the roof of southern Africa, south along the Senqu river, past the falls of Semonkong and home through the mission town of Morija.\n\nFly the six legs in order. Each briefing is one mailbag and one village, and each landing will test your short-field technique.",
+    "uk": "Лесото — королівство в небі: уся країна лежить вище 1000 м, і більша її частина — це складки гір, де дороги закінчуються набагато раніше, ніж села. Поколіннями горяни пересувалися на витривалих басутських поні, загорнувшись у товсті вовняні ковдри, які й досі є національним вбранням. Від другої половини XX століття до поні приєдналися малі літаки, що сідають на короткі смуги з гравію й трави, вирізані в схилах гір.\n\nПалеса Мокоена виросла в Масеру й навчилася літати в низовині, але працювати вона хотіла саме в горах. Щоосені, наприкінці травня, вона виконує рейс, який старі пілоти звуть «останнім мішком пошти»: листи, шкільні підручники, вакцини, насіннєва картопля й запчастини для сіл, які взимку на тижні відріже сніг. Її літак — міцна машина короткого зльоту й посадки, і Палесі потрібен кожен метр його можливостей: смуги короткі, високі, часто похилі, а вітер над хребтами за лічені хвилини може обернутися з приязного на небезпечний.\n\nЦього року в мішку є дещо особливе: лист для кожного села від школярів Масеру, написаний дітям, яких вони ніколи не бачили. Маршрут Палеси — петля через усю країну: на північ до Лерібе, над озерами-водосховищами Високогірного водного проєкту, до Мохотлонга під дахом Південної Африки, на південь уздовж річки Сенку, повз водоспад Семонконга й додому через місіонерське містечко Морія.\n\nЛетіть шість етапів по черзі. Кожен брифінг — один мішок пошти й одне село, і кожна посадка випробує вашу техніку посадки на короткі смуги."
+  },
+  "legs": [
+    {
+      "from": "FXMU",
+      "to": "FXLR",
+      "via": [{ "name": { "en": "Teyateyaneng", "uk": "Теятеянен" }, "lat": -29.15, "lon": 27.75 }],
+      "briefing": {
+        "en": "**Mailbag 1 — The town of quick sands.** Palesa loads the first bags at Mejametalana, Maseru's old airport beside the city. To the east, on the horizon, stands Thaba Bosiu, the flat-topped mountain where King Moshoeshoe I built his stronghold in the 1820s and founded the Basotho nation; no army ever took it. Her first stop is the craft town of Teyateyaneng, whose name means \"place of quick sands\" and whose weavers make tapestries and rugs sold around the world. She drops a bundle of wool orders there by road contact and flies on north to Leribe.\n\n*Navigation:* depart Maseru to the north-east, staying clear of Moshoeshoe I International to the south. Follow the main north road through the lowlands and farmland to Teyateyaneng on its ridge, overflying the town at 1,500 ft above ground or more. Continue north-east along the Caledon river valley, the border with South Africa, to Leribe. Cruise 7,500 ft. Leribe (Hlotse) has an unpaved runway at about 1,700 m elevation.",
+        "uk": "**Мішок 1 — Місто сипучих пісків.** Перші мішки Палеса завантажує в Меджаметалані — старому аеропорту Масеру біля самого міста. На сході, на обрії, стоїть Таба-Босіу — гора з пласкою вершиною, де в 1820-х король Мошвешве I збудував свою твердиню й заснував націю басуто; жодне військо так і не взяло її. Перша зупинка — ремісниче містечко Теятеянен, чия назва означає «місце сипучих пісків» і чиї ткалі роблять гобелени й килими, які продають по всьому світу. Звідти Палеса передає по рації замовлення на вовну й летить далі на північ, до Лерібе.\n\n*Навігація:* вилітайте з Масеру на північний схід, тримаючись осторонь міжнародного аеропорту імені Мошвешве I на півдні. Летіть уздовж північної траси через низовину й поля до Теятеянена на його хребті; над містом — щонайменше 1500 футів над землею. Далі на північний схід долиною Каледону, що позначає кордон із ПАР, до Лерібе. Крейсерська висота 7500 футів. У Лерібе (Хлотсе) ґрунтова смуга на висоті близько 1700 м."
+      }
+    },
+    {
+      "from": "FXLR",
+      "to": "FXMK",
+      "via": [
+        {
+          "name": { "en": "Katse Dam", "uk": "Гребля Катсе" },
+          "lat": -29.3371,
+          "lon": 28.506,
+          "q": "Q1433794"
+        }
+      ],
+      "briefing": {
+        "en": "**Mailbag 2 — Water for a neighbour.** Today Palesa leaves the lowlands for good and climbs into the Maloti mountains. Her landmark is Katse Dam, a curved concrete wall about 185 m high, completed in the late 1990s as the heart of the Lesotho Highlands Water Project. Its lake winds for kilometres through the valleys, and its water flows through tunnels under the mountains to South Africa — one of Lesotho's most valuable exports. Beyond the dam lies Mokhotlong, the most remote district town in the country, where the mailbag is always the heaviest.\n\n*Navigation:* climb steadily south-east from Leribe over the first Maloti ridges; passes rise above 3,000 m, so reach 11,500 ft before the main range and only cross it in clear weather. Find the long, branching lake and the dam wall at its northern end, then continue east over the high plateau to the Senqu valley and Mokhotlong. The strip lies at about 2,400 m and is short and unpaved: fly a careful approach and expect very poor climb performance.",
+        "uk": "**Мішок 2 — Вода для сусіда.** Сьогодні Палеса остаточно полишає низовину й набирає висоту в горах Малоті. Її орієнтир — гребля Катсе, вигнута бетонна стіна заввишки близько 185 м, добудована наприкінці 1990-х як серце Високогірного водного проєкту Лесото. Її озеро кілометрами в'ється долинами, а вода тунелями під горами тече до Південної Африки — один із найцінніших експортних товарів Лесото. За греблею лежить Мохотлонг, найвіддаленіше районне місто країни, де мішок пошти завжди найважчий.\n\n*Навігація:* рівномірно набирайте висоту на південний схід від Лерібе над першими хребтами Малоті; перевали сягають понад 3000 м, тож вийдіть на 11 500 футів до головного хребта й перетинайте його лише в ясну погоду. Знайдіть довге розгалужене озеро й стіну греблі на його північному кінці, далі летіть на схід над високим плато до долини Сенку й Мохотлонга. Смуга лежить на висоті близько 2400 м, коротка й ґрунтова: заходьте обережно й зважайте на дуже слабку швидкість набору висоти."
+      }
+    },
+    {
+      "from": "FXMK",
+      "to": "FXQN",
+      "via": [
+        {
+          "name": { "en": "Thabana Ntlenyana", "uk": "Табана-Нтленьяна" },
+          "lat": -29.4667,
+          "lon": 29.2667,
+          "q": "Q733132"
+        }
+      ],
+      "briefing": {
+        "en": "**Mailbag 3 — Under the roof of the south.** Mokhotlong means \"place of the bald ibis\", and Palesa sees a few of the dark birds on the ridge as she takes off. Her route passes beside Thabana Ntlenyana, which at 3,482 m is the highest point in southern Africa. Just to its north the gravel road from South Africa climbs the hairpins of the Sani Pass. Then she turns south along the Drakensberg escarpment to Qacha's Nek, a border town of sandstone houses and tall Californian redwoods planted in colonial times.\n\n*Navigation:* climb out of Mokhotlong to the south-east and pass Thabana Ntlenyana on its western side, well clear of the summit and its rotor; the ground around you is over 3,000 m, so cruise at 12,500 ft or higher. Follow the high plateau south-west, with the escarpment and South Africa on your left, then descend to Qacha's Nek at about 1,970 m. Short paved runway in hilly terrain; land into wind.",
+        "uk": "**Мішок 3 — Під дахом півдня.** Мохотлонг означає «місце лисого ібіса», і на зльоті Палеса бачить на хребті кількох темних птахів. Її маршрут пролягає поруч із Табана-Нтленьяна — горою заввишки 3482 м, найвищою точкою Південної Африки. Трохи північніше гравійна дорога з ПАР дереться серпантинами перевалу Сані. Далі Палеса повертає на південь уздовж уступу Дракенсбергу до Кача-Нек — прикордонного містечка з будинками з пісковику й високими каліфорнійськими секвоями, посадженими ще за колоніальних часів.\n\n*Навігація:* після зльоту з Мохотлонга беріть на південний схід і пройдіть Табана-Нтленьяна з західного боку, подалі від вершини та її роторних потоків; рельєф довкола понад 3000 м, тож крейсерська висота 12 500 футів або вище. Летіть високим плато на південний захід, тримаючи уступ і ПАР ліворуч, потім знижуйтеся до Кача-Нек на висоті близько 1970 м. Коротка смуга з твердим покриттям серед пагорбів; сідайте проти вітру."
+      }
+    },
+    {
+      "from": "FXQN",
+      "to": "FXMN",
+      "via": [{ "airport": "FXSH", "action": "touch-and-go", "lat": -29.729, "lon": 28.768 }],
+      "briefing": {
+        "en": "**Mailbag 4 — The painted shelter.** Sehonghong lies deep in the gorge of the Senqu, Lesotho's great river, which becomes the Orange in South Africa. In a rock shelter near the village, archaeologists have found traces of people living there for tens of thousands of years, and the walls carry San rock paintings. Palesa has no time to walk there today: she touches down, hands the mailbag to the teacher waiting by the strip, and is off again before the wind picks up. Her stop for the night is Mantsonyane, on a ridge between deep valleys in the heart of the country.\n\n*Navigation:* fly north-west from Qacha's Nek and descend into the Senqu valley. Sehonghong's strip lies on a terrace above the river; fly a careful touch-and-go and climb out along the valley, not towards the walls. Then climb north-west over the Thaba-Putsoa range to Mantsonyane. Cruise 10,500 ft. Mantsonyane's strip is short, unpaved and at about 2,100 m; check the windsock early.",
+        "uk": "**Мішок 4 — Розмальований прихисток.** Сехонгхонг лежить глибоко в ущелині Сенку — великої річки Лесото, що в Південній Африці стає Оранжевою. У скельному прихистку біля села археологи знайшли сліди людей, які жили тут десятки тисяч років, а на стінах збереглися наскельні малюнки сан. Сьогодні Палесі ніколи туди йти: вона торкається смуги, передає мішок учительці, що чекає біля краю, і злітає знову, поки не посилився вітер. Ночує вона в Манцоньяне — на хребті між глибокими долинами в самому серці країни.\n\n*Навігація:* летіть на північний захід від Кача-Нек і знижуйтеся в долину Сенку. Смуга Сехонгхонга лежить на терасі над річкою; виконайте обережний «торкання-зліт» і набирайте висоту вздовж долини, а не в бік стін. Потім набирайте висоту на північний захід через хребет Таба-Пуцоа до Манцоньяне. Крейсерська висота 10 500 футів. Смуга Манцоньяне коротка, ґрунтова, на висоті близько 2100 м; заздалегідь подивіться на вітровий конус."
+      }
+    },
+    {
+      "from": "FXMN",
+      "to": "XFX0002",
+      "via": [
+        { "airport": "FXSM", "action": "low-pass", "lat": -29.838, "lon": 28.056 },
+        {
+          "name": { "en": "Maletsunyane Falls", "uk": "Водоспад Малецуньяне" },
+          "lat": -29.8686,
+          "lon": 28.0517,
+          "q": "Q37683"
+        }
+      ],
+      "briefing": {
+        "en": "**Mailbag 5 — The place of smoke.** Semonkong means \"place of smoke\", after the spray that rises from the Maletsunyane Falls, where the river drops nearly 200 m in a single leap into a deep gorge — one of the highest single-drop waterfalls in southern Africa. In the coldest winters the falls freeze into a column of ice. Palesa makes a low pass over the Semonkong strip to drop a sack of post for the lodge, swings out over the gorge to see the falls, and then flies on to Nohana, a tiny village strip that sees only a handful of aircraft a year.\n\n*Navigation:* fly south-west from Mantsonyane across high grassland. Semonkong's strip lies just north of the village; make a low pass at a safe height, then turn south to the gorge and circle the falls above the rim — the gorge is narrow, keep plenty of room to turn. Continue south-west to Nohana. Cruise 10,500 ft. Nohana's strip is very short (about 550 m) and unpaved: a true short-field landing.",
+        "uk": "**Мішок 5 — Місце диму.** Семонконг означає «місце диму» — через бризки над водоспадом Малецуньяне, де річка одним стрибком падає майже на 200 м у глибоку ущелину; це один із найвищих однокаскадних водоспадів Південної Африки. У найхолодніші зими він замерзає в крижаний стовп. Палеса проходить на малій висоті над смугою Семонконга, скидає мішок пошти для гостьового будинку, розвертається над ущелиною, щоб побачити водоспад, і летить далі до Нохани — крихітної сільської смуги, яка бачить лише кілька літаків на рік.\n\n*Навігація:* летіть на південний захід від Манцоньяне над високогірними луками. Смуга Семонконга лежить трохи на північ від села; пройдіть над нею на безпечній висоті, тоді поверніть на південь до ущелини й покружляйте над водоспадом вище бровки — ущелина вузька, залишайте досить місця для розвороту. Далі на південний захід до Нохани. Крейсерська висота 10 500 футів. Смуга Нохани дуже коротка (близько 550 м) і ґрунтова: справжня посадка на короткий майданчик."
+      }
+    },
+    {
+      "from": "XFX0002",
+      "to": "FXMU",
+      "via": [{ "name": { "en": "Morija", "uk": "Морія" }, "lat": -29.62, "lon": 27.52 }],
+      "briefing": {
+        "en": "**Mailbag 6 — The last letter.** The bag is almost empty: one letter remains, addressed to the children of Morija. This small town at the foot of the mountains is where French Protestant missionaries settled in 1833 at the invitation of Moshoeshoe I; it became a centre of printing and schooling in the Sesotho language, and today the Morija Museum keeps the story of the country and its people. Palesa circles the old church, waves to the pupils in the schoolyard and turns north for Maseru. The passes behind her are already white.\n\n*Navigation:* leave Nohana to the north-west and descend out of the mountains over the last ridges into the lowlands. Morija lies at the foot of a sandstone ridge beside the main south road; overfly the town at 1,500 ft above ground or more. Then follow the road north to Maseru, avoiding the Moshoeshoe I International zone. Cruise 9,500 ft over the mountains, 7,500 ft in the lowlands. Mejametalana lies inside the city, at about 1,550 m.",
+        "uk": "**Мішок 6 — Останній лист.** Мішок майже порожній: лишився один лист, адресований дітям Морії. У цьому містечку біля підніжжя гір 1833 року на запрошення Мошвешве I оселилися французькі протестантські місіонери; воно стало осередком книгодрукування й освіти мовою сесото, а сьогодні Музей Морії зберігає історію країни та її людей. Палеса кружляє над старою церквою, махає крилами учням на шкільному подвір'ї й бере курс на північ, до Масеру. Перевали позаду вже білі.\n\n*Навігація:* з Нохани беріть на північний захід і знижуйтеся з гір через останні хребти в низовину. Морія лежить біля підніжжя хребта з пісковику поруч із південною трасою; над містом — щонайменше 1500 футів над землею. Далі летіть уздовж траси на північ до Масеру, оминаючи зону міжнародного аеропорту імені Мошвешве I. Крейсерська висота 9500 футів над горами, 7500 над низовиною. Меджаметалана лежить у межах міста на висоті близько 1550 м."
+      }
+    }
+  ],
+  "sources": []
+}

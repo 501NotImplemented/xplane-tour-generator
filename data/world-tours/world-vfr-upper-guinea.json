@@ -1,0 +1,144 @@
+{
+  "id": "world-vfr-upper-guinea",
+  "countries": ["SL", "GN", "GW", "LR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Upper Guinea Coast: The Album of Rivers",
+    "uk": "Узбережжя Верхньої Гвінеї: Альбом річок"
+  },
+  "summary": {
+    "en": "A music producer from Freetown sets out to record a field album across four countries, one track in every town, and hires a pilot to fly her and her microphones. Nine legs from the Sierra Leone River to the Bijagós islands, up into the Fouta Djallon, past the source of the Niger and down through the forests of Liberia to Monrovia.",
+    "uk": "Музична продюсерка з Фрітауна вирішує записати польовий альбом у чотирьох країнах — по треку в кожному місті — і наймає пілота, щоб той возив її з мікрофонами. Дев'ять етапів від річки Сьєрра-Леоне до островів Біжагош, угору на плато Фута-Джаллон, повз витік Нігеру й через ліси Ліберії до Монровії."
+  },
+  "story": {
+    "en": "Mariama Kanu grew up in Freetown listening to her grandfather's palm-wine records: a guitar, a voice, a bottle tapped with a coin for rhythm. Today she runs a small recording studio, and she has a plan she has been dreaming about for years — an album of the Upper Guinea coast, recorded on location, with one track from every town along the way. Musicians do not need to come to the studio; the studio will come to them.\n\nThe studio fits into two flight cases: microphones, a field recorder, cables and a folding windshield made from an old umbrella. The pilot is Lucas Mendes, who grew up in Bissau, flies charters across the region and plays a decent guitar himself. He agrees to the job on one condition: that he gets to play on one track.\n\nThe route is a song cycle of rivers. It starts on the estuary of the Sierra Leone River, follows the coast north past the islands of Los to Conakry, crosses the bauxite country and the mangrove rivers of Guinea-Bissau to the Bijagós archipelago, and then turns inland. In the highlands of the Fouta Djallon, the water tower of West Africa, rise the Senegal, the Gambia and the Niger. The album follows the Niger almost to its source, then descends through the forested hills to Liberia and ends on the coast near Monrovia.\n\nNine legs, nine tracks: gumbe rhythms in Bissau, a Fula flute in Labé, a griot's song on the banks of the young Niger. Fly the legs in order, listen to the stories behind each track, and watch the weather — this is one of the rainiest coasts in Africa.",
+    "uk": "Маріама Кану виросла у Фрітауні на дідусевих платівках палм-вайн: гітара, голос і пляшка, по якій для ритму стукають монетою. Сьогодні вона має невелику студію звукозапису й план, про який мріяла роками, — альбом узбережжя Верхньої Гвінеї, записаний на місці, по треку з кожного міста дорогою. Музикантам не треба їхати до студії — студія приїде до них.\n\nСтудія вміщується у два кофри: мікрофони, польовий рекордер, кабелі й складаний вітрозахист зі старої парасольки. Пілот — Лукаш Мендеш, який виріс у Бісау, літає чартерами по всьому регіону й і сам непогано грає на гітарі. Він погоджується за однієї умови: зіграти на одному з треків.\n\nМаршрут — це пісенний цикл річок. Він починається в естуарії річки Сьєрра-Леоне, іде узбережжям на північ повз острови Лос до Конакрі, перетинає бокситовий край і мангрові річки Гвінеї-Бісау до архіпелагу Біжагош, а тоді повертає вглиб суходолу. На нагір'ї Фута-Джаллон, водонапірній башті Західної Африки, народжуються Сенегал, Гамбія й Нігер. Альбом іде вздовж Нігеру майже до його витоку, потім спускається лісистими пагорбами до Ліберії й закінчується на узбережжі біля Монровії.\n\nДев'ять етапів, дев'ять треків: ритми гумбе в Бісау, фульська флейта в Лабе, пісня гріота на березі молодого Нігеру. Пролетіть етапи по черзі, слухайте історії за кожним треком і стежте за погодою — це одне з найдощовіших узбереж Африки."
+  },
+  "legs": [
+    {
+      "from": "GFLL",
+      "to": "GUCY",
+      "via": [
+        { "name": { "en": "Îles de Los", "uk": "Острови Лос" }, "lat": 9.4625, "lon": -13.795 }
+      ],
+      "briefing": {
+        "en": "**Track 1 — Palm-wine on the estuary.** The first track is recorded before take-off, in a bar by the ferry at Lungi: an old guitarist plays palm-wine music while Mariama holds the microphone and Lucas taps the rhythm on a bottle. Freetown itself lies across the wide estuary of the Sierra Leone River, on the hills of the peninsula; it was founded in 1792 as a settlement for freed slaves, and its name was a promise.\n\nThen north along the coast to the islands of Los, a small archipelago of forested islands off the tip of the Kaloum peninsula, and on to Conakry, the capital of Guinea.\n\n*Navigation:* depart Lungi and fly north-west along the coast, crossing the border into Guinea, to the Îles de Los; then turn north-east to Conakry. Cruise 2,000 ft over the coast. Conakry International is a busy airport on the peninsula; follow the tower's instructions. In the rainy season (June to October) expect heavy showers and low cloud.",
+        "uk": "**Трек 1 — Палм-вайн над естуарієм.** Перший трек записують іще до зльоту, в барі біля порома в Лунгі: старий гітарист грає палм-вайн, Маріама тримає мікрофон, а Лукаш вистукує ритм по пляшці. Сам Фрітаун лежить за широким естуарієм річки Сьєрра-Леоне, на пагорбах півострова; його заснували 1792 року як поселення для звільнених рабів, і назва міста — «вільне місто» — була обіцянкою.\n\nДалі на північ узбережжям до островів Лос — невеликого архіпелагу лісистих островів біля краю півострова Калум, — і далі до Конакрі, столиці Гвінеї.\n\n*Навігація:* вилітайте з Лунгі й ідіть на північний захід уздовж узбережжя, перетинаючи кордон Гвінеї, до островів Лос; тоді поверніть на північний схід до Конакрі. Над узбережжям крейсерська висота 2000 футів. Міжнародний аеропорт Конакрі — завантажений аеропорт на півострові; виконуйте вказівки диспетчера. У сезон дощів (червень–жовтень) очікуйте сильних злив і низької хмарності."
+      }
+    },
+    {
+      "from": "GUCY",
+      "to": "GUFA",
+      "via": [{ "name": { "en": "Dubréka", "uk": "Дубрека" }, "lat": 9.7897, "lon": -13.4989 }],
+      "briefing": {
+        "en": "**Track 2 — Hills behind the capital.** Conakry's track is a big one: a dance band rehearsing in a courtyard, brass and electric guitars in the tradition of the great Guinean orchestras of the 1960s. Mariama records three takes and keeps the one where a neighbour's rooster joins in.\n\nNorth of the city the coastal plain gives way to green hills. The route passes the town of Dubréka, beneath the forested mountain of Kakoulima, and follows the Konkouré valley to Fria, a town that grew up around a bauxite mine and alumina plant — Guinea has some of the largest bauxite reserves in the world.\n\n*Navigation:* a short leg. Climb out of Conakry to the north-east, pass Dubréka with the Kakoulima massif on your right, then continue north to Fria. Cruise 2,500 ft. Fria's runway is unpaved and about 1,600 m long; the plant's stacks are a good landmark.",
+        "uk": "**Трек 2 — Пагорби за столицею.** Трек Конакрі — великий: танцювальний бенд репетирує у дворі, мідь і електрогітари в традиції великих гвінейських оркестрів 1960-х. Маріама записує три дублі й лишає той, де до гурту приєднується сусідський півень.\n\nНа північ від міста прибережна рівнина поступається зеленим пагорбам. Маршрут минає містечко Дубрека під лісистою горою Какуліма й іде долиною Конкуре до Фрії — міста, що виросло довкола бокситової копальні й глиноземного заводу: Гвінея має одні з найбільших запасів бокситів у світі.\n\n*Навігація:* короткий етап. Наберіть висоту на північний схід від Конакрі, минайте Дубреку, тримаючи масив Какуліма праворуч, далі на північ до Фрії. Крейсерська висота 2500 футів. Смуга Фрії ґрунтова, завдовжки близько 1600 м; труби заводу — добрий орієнтир."
+      }
+    },
+    {
+      "from": "GUFA",
+      "to": "GGCF",
+      "via": [
+        { "name": { "en": "Kamsar", "uk": "Камсар" }, "lat": 10.65, "lon": -14.6167 },
+        {
+          "name": {
+            "en": "Cantanhez Forest National Park",
+            "uk": "Національний парк ліс Кантаньєш"
+          },
+          "lat": 11.204,
+          "lon": -15.0299,
+          "q": "Q5033548"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 3 — Mangrove rivers.** From Fria the route runs north-west to the coast at Kamsar, the port where the bauxite of the Boké region is loaded onto ships, and then along a coast that is more water than land: wide river mouths, mangrove channels and tidal flats that change shape with every tide. Crossing into Guinea-Bissau, the crew flies over the Cantanhez forest, a patchwork of forest and villages where chimpanzees live close to people.\n\nIn a village near Cufar, Mariama records women singing as they pound rice — track 3, with the pestles as the drums.\n\n*Navigation:* fly west-north-west from Fria to the coast at Kamsar, then north-west along the coast and across the border into Guinea-Bissau over the Cantanhez forest to Cufar. Cruise 2,000 ft. The many river mouths look alike: keep track of your position. Cufar's paved runway lies in the forest; expect birds.",
+        "uk": "**Трек 3 — Мангрові річки.** Від Фрії маршрут біжить на північний захід до узбережжя в Камсарі — порту, де боксити регіону Боке вантажать на кораблі, — а далі вздовж берега, де води більше, ніж суходолу: широкі гирла річок, мангрові протоки й осушки, що змінюють обриси з кожним припливом. Перетнувши кордон Гвінеї-Бісау, група пролітає над лісом Кантаньєш — мозаїкою лісу й сіл, де шимпанзе живуть поряд із людьми.\n\nУ селі біля Куфара Маріама записує, як жінки співають, товкучи рис, — трек 3, де товкачі правлять за барабани.\n\n*Навігація:* летіть на захід-північний захід від Фрії до узбережжя в Камсарі, далі на північний захід уздовж берега й через кордон Гвінеї-Бісау над лісом Кантаньєш до Куфара. Крейсерська висота 2000 футів. Численні гирла схожі одне на одне — пильнуйте своє місцеперебування. Бетонна смуга Куфара лежить у лісі; стежте за птахами."
+      }
+    },
+    {
+      "from": "GGCF",
+      "to": "GGOV",
+      "via": [
+        {
+          "name": { "en": "Bolama Island", "uk": "Острів Болама" },
+          "lat": 11.5642,
+          "lon": -15.5298,
+          "q": "Q12722851"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 4 — The old capital.** Lucas grew up in Bissau, and this leg is his. He flies out over the estuary to Bolama, an island at the edge of the Bijagós archipelago, which was the capital of Portuguese Guinea until 1941. Its grand colonial buildings now stand half-empty among the trees. Beyond lie the Bijagós islands, a UNESCO biosphere reserve of mangroves, sandbanks, sea turtles and saltwater hippos.\n\nIn Bissau that evening, Lucas finally gets his wish: he plays guitar on a gumbe track with friends from his old neighbourhood, and Mariama admits it is one of the best takes of the trip.\n\n*Navigation:* fly north-west from Cufar across the Rio Grande de Buba estuary to Bolama Island and pass over it, then cross the Geba estuary north to Bissau. Cruise 1,500 ft over the water; strong tides and haze are common. Bissau's international airport lies north-west of the city with a long paved runway.",
+        "uk": "**Трек 4 — Стара столиця.** Лукаш виріс у Бісау, і цей етап — його. Він веде літак над естуарієм до Боламі — острова на краю архіпелагу Біжагош, що до 1941 року був столицею Португальської Гвінеї. Його величні колоніальні будівлі тепер стоять напівпорожні серед дерев. Далі лежать острови Біжагош — біосферний заповідник ЮНЕСКО з мангрів, мілин, морських черепах і бегемотів, що живуть у солоній воді.\n\nУвечері в Бісау Лукаш нарешті отримує своє: він грає на гітарі в треку гумбе з друзями зі свого старого кварталу, і Маріама визнає, що це один із найкращих дублів подорожі.\n\n*Навігація:* летіть на північний захід від Куфара через естуарій Ріу-Гранді-ді-Буба до острова Болама й пройдіть над ним, потім перетніть естуарій Жеби на північ до Бісау. Над водою 1500 футів; часті сильні припливні течії й серпанок. Міжнародний аеропорт Бісау лежить на північний захід від міста, з довгою бетонною смугою."
+      }
+    },
+    {
+      "from": "GGOV",
+      "to": "GG64",
+      "via": [
+        {
+          "name": {
+            "en": "Lagoas de Cufada Natural Park",
+            "uk": "Природний парк Лагоаш-ді-Куфада"
+          },
+          "lat": 11.7101,
+          "lon": -15.0794
+        }
+      ],
+      "briefing": {
+        "en": "**Track 5 — Lakes and palm groves.** South-east of Bissau, across the Geba, lies the Lagoas de Cufada Natural Park, a rare chain of freshwater lakes surrounded by forest and palm groves, alive with water birds. Lucas circles once so that Mariama can record the sound of the place through the open window — birds, wind, and the engine, which she promises to remove later.\n\nThe track for this leg comes from Quebo, a small town on the road towards the Guinean border, where a balafon player tunes his gourds in the shade of a mango tree.\n\n*Navigation:* fly south-east from Bissau across the Geba estuary to the lakes of Cufada, then continue east-south-east over forest and savanna to Quebo. Cruise 2,000 ft. Quebo's paved strip is about 1,200 m long; check the windsock and watch for people and animals near the runway.",
+        "uk": "**Трек 5 — Озера й пальмові гаї.** На південний схід від Бісау, за Жебою, лежить природний парк Лагоаш-ді-Куфада — рідкісний ланцюжок прісних озер серед лісу й пальмових гаїв, сповнений водоплавних птахів. Лукаш робить одне коло, щоб Маріама записала звук цього місця крізь відчинене вікно: птахи, вітер і двигун, якого вона обіцяє потім прибрати.\n\nТрек цього етапу — з Кебу, невеликого містечка на дорозі до гвінейського кордону, де балафоніст настроює свої гарбузи-резонатори в тіні мангового дерева.\n\n*Навігація:* летіть на південний схід від Бісау через естуарій Жеби до озер Куфади, потім продовжуйте на схід-південний схід над лісом і саваною до Кебу. Крейсерська висота 2000 футів. Бетонна смуга Кебу завдовжки близько 1200 м; перевірте вітроуказник і стежте за людьми й тваринами біля смуги."
+      }
+    },
+    {
+      "from": "GG64",
+      "to": "GULB",
+      "via": [{ "name": { "en": "Gaoual", "uk": "Гаоуаль" }, "lat": 11.75, "lon": -13.2 }],
+      "briefing": {
+        "en": "**Track 6 — The water tower.** Now the album climbs. East of Quebo the land rises from coastal savanna into the Fouta Djallon, a highland of sandstone plateaus, cliffs and waterfalls. So much rain falls here that three of West Africa's great rivers — the Senegal, the Gambia and the Niger — rise in or near these hills, and geographers call it the water tower of West Africa.\n\nLabé is the heart of the Fouta Djallon and of the Fula culture. Here Mariama records track 6: a shepherd's flute, breathy and clear, played on a hillside above the town. Even Lucas stops talking.\n\n*Navigation:* a long leg — check fuel. Fly east from Quebo across the border into Guinea, pass the town of Gaoual, and climb onto the Fouta Djallon plateau to Labé. Cruise 6,500 ft; the plateau and its escarpments rise to over 4,000 ft, and cloud often covers the high ground in the rainy season. Labé's long unpaved runway lies at about 3,400 ft elevation.",
+        "uk": "**Трек 6 — Водонапірна башта.** Тепер альбом підіймається вгору. На схід від Кебу земля здіймається від прибережної савани до Фута-Джаллону — нагір'я з пісковикових плато, урвищ і водоспадів. Дощів тут випадає стільки, що три великі річки Західної Африки — Сенегал, Гамбія й Нігер — беруть початок на цих пагорбах або поблизу, і географи називають край водонапірною баштою Західної Африки.\n\nЛабе — серце Фута-Джаллону й фульської культури. Тут Маріама записує трек 6: пастушу флейту, повітряну й чисту, на схилі над містом. Навіть Лукаш замовкає.\n\n*Навігація:* довгий етап — перевірте пальне. Летіть на схід від Кебу через кордон Гвінеї, минайте містечко Гаоуаль і підіймайтеся на плато Фута-Джаллон до Лабе. Крейсерська висота 6500 футів; плато та його уступи здіймаються понад 4000 футів, а в сезон дощів хмари часто накривають висоти. Довга ґрунтова смуга Лабе лежить на висоті близько 3400 футів."
+      }
+    },
+    {
+      "from": "GULB",
+      "to": "GUFH",
+      "via": [
+        {
+          "name": { "en": "Tinkisso Falls", "uk": "Водоспади Тінкіссо" },
+          "lat": 10.7291,
+          "lon": -11.17,
+          "q": "Q37987"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 7 — The young Niger.** South-east of Labé the plateau breaks into rivers. The Tinkisso falls over a rocky step on its way to join the Niger, and the crew circles the falls once before following the hills down to Faranah. Here the Niger, which will travel some 4,000 km through Mali, Niger and Nigeria to the Atlantic, is still a modest river winding through savanna and gallery forest.\n\nFaranah stands on the edge of the old Manding world, the land of griots, the hereditary musicians and keepers of history. On the riverbank a griot sings track 7 to the sound of a kora, and Mariama decides that this will be the title track.\n\n*Navigation:* fly east-south-east from Labé over the plateau to the Tinkisso Falls, then south-east, descending, to Faranah on the Niger. Cruise 5,500 ft over the Fouta Djallon. Faranah has a long paved runway beside the town and the river.",
+        "uk": "**Трек 7 — Молодий Нігер.** На південний схід від Лабе плато розпадається на річки. Тінкіссо падає зі скельного уступу дорогою до Нігеру, і група робить коло над водоспадом, а тоді пагорбами спускається до Фарани. Тут Нігер, якому ще належить пройти близько 4000 км через Малі, Нігер і Нігерію до Атлантики, — досі скромна річка, що петляє саваною й галерейним лісом.\n\nФарана стоїть на краю давнього світу мандінка — краю гріотів, спадкових музикантів і хранителів історії. На березі річки гріот співає трек 7 під кору, і Маріама вирішує, що це буде заголовна пісня альбому.\n\n*Навігація:* летіть на схід-південний схід від Лабе над плато до водоспадів Тінкіссо, потім на південний схід зі зниженням до Фарани на Нігері. Над Фута-Джаллоном крейсерська висота 5500 футів. У Фарані довга бетонна смуга біля міста й річки."
+      }
+    },
+    {
+      "from": "GUFH",
+      "to": "XGLFOY",
+      "via": [
+        {
+          "name": { "en": "Source of the Niger (Tembakounda)", "uk": "Витік Нігеру (Тембакунда)" },
+          "lat": 9.65,
+          "lon": -10.8667
+        }
+      ],
+      "briefing": {
+        "en": "**Track 8 — Where the river begins.** South of Faranah, in the hills near the border with Sierra Leone, the Niger begins as a spring at Tembakounda. From the air there is little to see — a fold of forested hills, a thread of water — but Mariama wants the album's map to touch the source, and Lucas obliges with a slow orbit.\n\nBeyond the hills the land turns greener and wetter as the route crosses into Liberia. Foya, in Lofa County, sits in the far north of the country among rolling hills and rice farms. The local track is a call-and-response song of farmers clearing a field, with a slit drum keeping time.\n\n*Navigation:* fly south from Faranah into the hills to the Niger source area, then continue south-south-east across the border into Liberia to Foya. Cruise 5,500 ft; the terrain is hilly and often covered by cloud in the rainy season. Foya's unpaved strip is about 1,300 m long; check its condition after rain.",
+        "uk": "**Трек 8 — Там, де починається річка.** На південь від Фарани, в пагорбах біля кордону зі Сьєрра-Леоне, Нігер починається джерелом у Тембакунді. З повітря бачити небагато — складку лісистих пагорбів, нитку води, — але Маріама хоче, щоб мапа альбому торкнулася витоку, і Лукаш робить повільне коло.\n\nЗа пагорбами земля стає зеленішою й вологішою — маршрут перетинає кордон Ліберії. Фоя в окрузі Лоффа лежить на самій півночі країни серед хвилястих пагорбів і рисових полів. Місцевий трек — пісня-перегук хліборобів, що розчищають поле, а ритм тримає щілинний барабан.\n\n*Навігація:* летіть на південь від Фарани в пагорби до місця витоку Нігеру, потім продовжуйте на південь-південний схід через кордон Ліберії до Фої. Крейсерська висота 5500 футів; рельєф горбистий, у сезон дощів часто вкритий хмарами. Ґрунтова смуга Фої завдовжки близько 1300 м; після дощу перевірте її стан."
+      }
+    },
+    {
+      "from": "XGLFOY",
+      "to": "GLRB",
+      "via": [{ "name": { "en": "Kakata", "uk": "Каката" }, "lat": 6.53, "lon": -10.3517 }],
+      "briefing": {
+        "en": "**Track 9 — The coda.** The last leg crosses the whole of Liberia from north to south, over hills covered by rainforest and then over the coastal plain. Near the end the route passes Kakata and the rubber plantations around Harbel, where the Firestone company began its huge plantation in 1926. Roberts International, the destination, began as Roberts Field, built during the Second World War. Monrovia, Liberia's capital, founded in 1822 and named after the American president James Monroe, lies just to the north-west.\n\nThe album's last track is recorded in a church hall: a choir that sings in harmony so close that Mariama forgets to check the levels. Nine towns, nine tracks — and the album has its name: *Rivers of the Coast*.\n\n*Navigation:* a long leg — check fuel. Fly south from Foya over the forested hills, then across the coastal plain to Kakata, and on south to Roberts International. Cruise 3,500 ft. Roberts International is a large airport with a long paved runway; follow the tower's instructions and expect showers near the coast.",
+        "uk": "**Трек 9 — Кода.** Останній етап перетинає всю Ліберію з півночі на південь — над пагорбами в дощовому лісі, а потім над прибережною рівниною. Наприкінці маршрут минає Какату й каучукові плантації довкола Гарбела, де 1926 року компанія Firestone заклала свою величезну плантацію. Аеропорт призначення, Робертс Інтернешнл, починався як аеродром Робертс-Філд, збудований під час Другої світової війни. Монровія, столиця Ліберії, заснована 1822 року й названа на честь американського президента Джеймса Монро, лежить трохи на північний захід.\n\nОстанній трек альбому записують у церковній залі: хор співає в такій щільній гармонії, що Маріама забуває стежити за рівнями. Дев'ять міст, дев'ять треків — і альбом має назву: *Річки узбережжя*.\n\n*Навігація:* довгий етап — перевірте пальне. Летіть на південь від Фої над лісистими пагорбами, далі через прибережну рівнину до Какати й на південь до Робертс Інтернешнл. Крейсерська висота 3500 футів. Робертс Інтернешнл — великий аеропорт із довгою бетонною смугою; виконуйте вказівки диспетчера й очікуйте злив біля узбережжя."
+      }
+    }
+  ],
+  "sources": []
+}

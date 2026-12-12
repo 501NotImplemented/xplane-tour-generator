@@ -1,0 +1,146 @@
+{
+  "id": "world-vfr-uz",
+  "countries": ["UZ"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Uzbekistan: The Silk Road Stamp Rally",
+    "uk": "Узбекистан: Ралі печаток Шовкового шляху"
+  },
+  "summary": {
+    "en": "Two sisters enter a friendly air rally along the Silk Road: at every checkpoint a stamp in a paper passport, and a rival crew always one leg ahead. Nine legs from the Buddhist ruins of Termez through Bukhara and Samarkand, across the Hungry Steppe and over the Kamchik pass into the Fergana Valley.",
+    "uk": "Дві сестри вирушають на дружнє авіаралі Шовковим шляхом: на кожному пункті — печатка в паперовому паспорті, а суперницький екіпаж завжди на етап попереду. Дев'ять етапів від буддійських руїн Термеза через Бухару й Самарканд, через Голодний степ і перевал Камчик — у Ферганську долину."
+  },
+  "story": {
+    "en": "The rules of the Silk Road Stamp Rally fit on a single card. Fly from Termez to Namangan in nine legs, land at every checkpoint, and get your passport stamped by the official waiting there — usually a retired pilot with a samovar and a rubber stamp carved with the town's emblem. There is no prize except the last page of the passport, which shows a caravan of camels and an aircraft flying above them, and the right to boast for a year.\n\nMalika and Dilnoza Yusupova are sisters from Tashkent. Malika, the elder, flies; Dilnoza, who teaches history at a school in Chirchik, navigates and tells stories whether anyone asks or not. Their aircraft is a borrowed high-wing four-seater with a cracked map holder and a cooler full of apricots. Their rivals are the crew of a smart white low-wing machine from Samarkand who won last year, who wave politely at every checkpoint and always seem to have taken off five minutes earlier.\n\nThe route follows the old caravan road the way merchants walked it for two thousand years: from the Amu Darya, where Buddhist monks once built monasteries, across the steppe to Bukhara and its minaret, past the caravanserais of the desert to Samarkand and the blue domes of the Registan, then through the gorge of Tamerlane's Gate and over the Syr Darya to the mountains. The last stage crosses the Kamchik pass into the Fergana Valley — the green, crowded garden of Central Asia, where silk is still woven by hand.\n\nUzbekistan is a land of contrasts from the air: brown desert, then a sudden ribbon of green along a river, then a city of turquoise domes, then snow-capped ridges. Each leg is a page of the passport. Fly them in order, collect your stamps, and see if you can catch the white aircraft before Namangan.",
+    "uk": "Правила Ралі печаток Шовкового шляху вміщаються на одній картці. Пролетіти з Термеза до Намангана за дев'ять етапів, сісти на кожному контрольному пункті й поставити печатку в паспорт у чиновника, який там чекає, — зазвичай це пілот на пенсії із самоваром і гумовою печаткою з гербом міста. Призу немає, крім останньої сторінки паспорта, на якій караван верблюдів і літак над ним, і права хвалитися цілий рік.\n\nМаліка й Дільноза Юсупови — сестри з Ташкента. Старша, Маліка, пілотує; Дільноза, яка викладає історію в школі в Чирчику, штурманує й розповідає історії, хоч би хтось просив чи ні. Їхній літак — позичений чотиримісний високоплан із тріснутим планшетом для мап і холодильною сумкою, повною абрикосів. Їхні суперники — екіпаж охайного білого низькоплана із Самарканда, торішні переможці, які чемно махають на кожному пункті й, здається, завжди злітають на п'ять хвилин раніше.\n\nМаршрут іде старим караванним шляхом так, як дві тисячі років ходили купці: від Амудар'ї, де колись буддійські ченці будували монастирі, через степ до Бухари та її мінарета, повз пустельні караван-сараї до Самарканда й блакитних бань Регістану, далі ущелиною Тамерланових воріт і через Сирдар'ю до гір. Останній відрізок перетинає перевал Камчик у Ферганську долину — зелений, густо заселений сад Середньої Азії, де шовк досі тчуть руками.\n\nЗгори Узбекистан — земля контрастів: бура пустеля, потім раптова зелена стрічка вздовж ріки, потім місто бірюзових бань, потім засніжені хребти. Кожен етап — сторінка паспорта. Пролетіть їх по черзі, зберіть печатки й спробуйте наздогнати білий літак до Намангана."
+  },
+  "legs": [
+    {
+      "from": "UTST",
+      "to": "UTSK",
+      "via": [
+        {
+          "name": { "en": "Kara Tepe Buddhist monastery", "uk": "Буддійський монастир Кара-Тепе" },
+          "lat": 37.2781,
+          "lon": 67.1825,
+          "q": "Q4213429"
+        }
+      ],
+      "briefing": {
+        "en": "**Stamp 1 — Monks by the river.** The rally starts at Termez, the southernmost city of Uzbekistan, on the bank of the Amu Darya, the river the ancient Greeks called the Oxus. Before setting off west, Dilnoza insists on a detour to Kara Tepe, a hill of ruins just outside the city where Buddhist monks dug cave monasteries and built stupas in the first centuries AD, when this region belonged to the Kushan empire. From the air the low hills are pocked with excavations. The white aircraft has already gone. Then north-west across the dry foothills and the Karshi steppe, where cotton fields and canals appear out of the dust, to Karshi.\n\n*Navigation:* depart Termez to the west and find Kara Tepe on the low ridge north of the river, west of the city. The Amu Darya is the border with Afghanistan — stay on the northern side and do not fly over the river. Then turn north-west and fly across the steppe, keeping the Baysun mountains well to your right, to Karshi. Cruise 4,500 ft. Watch the summer heat and dust haze.",
+        "uk": "**Печатка 1 — Ченці над рікою.** Ралі починається в Термезі, найпівденнішому місті Узбекистану, на березі Амудар'ї — ріки, яку стародавні греки звали Оксом. Перш ніж рушити на захід, Дільноза наполягає на гаку до Кара-Тепе — пагорба руїн одразу за містом, де в перших століттях нашої ери, коли цей край належав Кушанській імперії, буддійські ченці викопували печерні монастирі й зводили ступи. Згори низькі пагорби поцятковані розкопами. Білий літак уже злетів. Далі на північний захід над сухими передгір'ями й Каршинським степом, де з пилу проступають бавовняні поля й канали, до Карші.\n\n*Навігація:* вилітайте з Термеза на захід і знайдіть Кара-Тепе на низькому пасмі на північ від ріки, на захід від міста. Амудар'я — кордон з Афганістаном: тримайтеся північного берега й не пролітайте над рікою. Далі поверніть на північний захід і летіть над степом, лишаючи Байсунські гори далеко праворуч, до Карші. Крейсерська висота 4500 футів. Зважайте на літню спеку й пилову імлу."
+      }
+    },
+    {
+      "from": "UTSK",
+      "to": "UTSB",
+      "via": [
+        {
+          "name": { "en": "Kalyan Minaret, Bukhara", "uk": "Мінарет Калян, Бухара" },
+          "lat": 39.7757,
+          "lon": 64.4142
+        }
+      ],
+      "briefing": {
+        "en": "**Stamp 2 — The tower of Bukhara.** North-west of Karshi the land empties into desert, a flat brown plain crossed by a railway and a few canals. Then, rising out of the haze long before the city around it, comes the Kalyan Minaret of Bukhara, built in 1127 and nearly fifty metres tall; for centuries it was a lighthouse for caravans crossing the desert. Bukhara's old centre, a UNESCO World Heritage Site, is a maze of mosques, madrasas and covered bazaars around it. Malika circles the minaret once at a careful height while Dilnoza recites, with great satisfaction, the legend that even Genghis Khan spared it. At the checkpoint the white crew's stamp is still wet in the logbook.\n\n*Navigation:* depart Karshi to the north-west over the desert, following the railway towards Bukhara. Pass the old city and the minaret at least 1,500 ft above the ground, then turn east to Bukhara International. Cruise 4,000 ft. Do not overfly the old town at low level.",
+        "uk": "**Печатка 2 — Вежа Бухари.** На північний захід від Карші земля порожніє до пустелі — пласкої бурої рівнини, яку перетинають залізниця й кілька каналів. А тоді з імли, задовго до самого міста довкола, виринає мінарет Калян у Бухарі, збудований 1127 року, заввишки майже п'ятдесят метрів; століттями він правив за маяк для караванів, що перетинали пустелю. Старе місто Бухари, об'єкт Світової спадщини ЮНЕСКО, — лабіринт мечетей, медресе й критих базарів довкола нього. Маліка обходить мінарет одним колом на обачній висоті, а Дільноза з великим задоволенням переказує легенду про те, що навіть Чингісхан пощадив його. На контрольному пункті печатка білого екіпажу в журналі ще не висохла.\n\n*Навігація:* вилітайте з Карші на північний захід над пустелею вздовж залізниці до Бухари. Старе місто й мінарет минайте не нижче 1500 футів над землею, далі поверніть на схід до міжнародного аеропорту Бухари. Крейсерська висота 4000 футів. Не пролітайте низько над старим містом."
+      }
+    },
+    {
+      "from": "UTSB",
+      "to": "XUT0004",
+      "via": [
+        {
+          "name": { "en": "Rabati Malik Caravanserai", "uk": "Караван-сарай Рабаті-Малік" },
+          "lat": 40.1222,
+          "lon": 65.1474,
+          "q": "Q4386673"
+        }
+      ],
+      "briefing": {
+        "en": "**Stamp 3 — The caravan inn.** A short leg along the Zarafshan, the \"gold-strewing\" river that waters both Bukhara and Samarkand, with the Kyzylkum desert to the north. Just before Navoi, beside the old road, stand the ruins of Rabati Malik, an eleventh-century royal caravanserai whose great portal still faces the desert; across the road a domed cistern, a sardoba, once stored water for travellers. Dilnoza explains that caravans covered about one day's march between inns like this one — roughly the distance the sisters are covering in twenty minutes. Navoi, named after the fifteenth-century poet Alisher Navoi, is a modern industrial city with a long runway.\n\n*Navigation:* depart Bukhara to the north-east and follow the Zarafshan valley and the highway towards Navoi. Find Rabati Malik beside the road on the western approach to the city, then join the circuit at Navoi. Cruise 3,000 ft. The desert begins right at the edge of the irrigated land — keep the green valley in sight.",
+        "uk": "**Печатка 3 — Караванний заїзд.** Короткий етап уздовж Зеравшану — «золотоносної» ріки, що напуває і Бухару, і Самарканд; на півночі — пустеля Кизилкум. Перед самим Навої, біля старої дороги, стоять руїни Рабаті-Маліка — царського караван-сараю одинадцятого століття, чий великий портал досі дивиться в пустелю; через дорогу купольна цистерна, сардоба, колись зберігала воду для мандрівників. Дільноза пояснює, що каравани долали приблизно день ходу між такими заїздами — десь стільки, скільки сестри пролітають за двадцять хвилин. Навої, назване на честь поета п'ятнадцятого століття Алішера Навої, — сучасне промислове місто з довгою смугою.\n\n*Навігація:* вилітайте з Бухари на північний схід і йдіть долиною Зеравшану й шосе до Навої. Знайдіть Рабаті-Малік біля дороги на західному під'їзді до міста й увійдіть у коло Навої. Крейсерська висота 3000 футів. Пустеля починається одразу за межею зрошених земель — тримайте зелену долину в полі зору."
+      }
+    },
+    {
+      "from": "XUT0004",
+      "to": "UTSS",
+      "via": [
+        {
+          "name": { "en": "Registan, Samarkand", "uk": "Регістан, Самарканд" },
+          "lat": 39.6547,
+          "lon": 66.9758
+        }
+      ],
+      "briefing": {
+        "en": "**Stamp 4 — The blue domes.** Up the Zarafshan valley, a band of orchards, cotton and villages between the desert hills, to the most famous city of the Silk Road. Samarkand's Registan is a square framed by three great madrasas covered in tiles of turquoise, blue and gold: Ulugh Beg's from the fifteenth century, and Sher-Dor and Tilya-Kori from the seventeenth. Ulugh Beg, Timur's grandson, was an astronomer as well as a ruler, and his observatory on a hill north of the city measured the length of the year with remarkable precision. The sisters take their stamp, eat plov in the old town, and learn that the white crew is staying the night too. The race is on.\n\n*Navigation:* depart Navoi to the east and follow the Zarafshan valley upstream past Kattakurgan towards Samarkand, with low hills on both sides. Pass the city at least 1,500 ft above the ground and follow approach instructions; the Registan lies in the centre of the old city. Samarkand International lies north of the city. Cruise 4,500 ft.",
+        "uk": "**Печатка 4 — Блакитні бані.** Угору долиною Зеравшану — смугою садів, бавовни й сіл між пустельними пагорбами — до найславетнішого міста Шовкового шляху. Самаркандський Регістан — площа в обрамленні трьох величних медресе, вкритих плиткою бірюзового, синього й золотого кольору: медресе Улугбека п'ятнадцятого століття, Шердор і Тілля-Карі — сімнадцятого. Улугбек, онук Тимура, був не лише правителем, а й астрономом, і його обсерваторія на пагорбі на північ від міста виміряла тривалість року з дивовижною точністю. Сестри отримують печатку, їдять плов у старому місті й дізнаються, що білий екіпаж теж ночує тут. Перегони почалися.\n\n*Навігація:* вилітайте з Навої на схід і йдіть долиною Зеравшану вгору за течією повз Каттакурган до Самарканда, між низькими пагорбами з обох боків. Місто минайте не нижче 1500 футів над землею й виконуйте вказівки підходу; Регістан — у центрі старого міста. Міжнародний аеропорт Самарканда — на північ від міста. Крейсерська висота 4500 футів."
+      }
+    },
+    {
+      "from": "UTSS",
+      "to": "UT1Q",
+      "via": [{ "name": { "en": "Jizzakh", "uk": "Джиззак" }, "lat": 40.1158, "lon": 67.8422 }],
+      "briefing": {
+        "en": "**Stamp 5 — Tamerlane's Gate.** North-east of Samarkand the old road climbs over a low saddle and squeezes through a narrow rocky gorge on its way to Jizzakh. Travellers have called it Tamerlane's Gate for centuries, and rulers carved inscriptions into its cliffs to mark their campaigns. The sisters fly beside the gorge with the white aircraft visible for the first time, a dot two miles ahead. Beyond Jizzakh the mountains fall back and the land opens into the Mirzachul, the \"Hungry Steppe\" — once a waterless plain, now a grid of canals and cotton fields. The checkpoint is the strip at Pakhtakor, whose name means \"cotton grower\".\n\n*Navigation:* depart Samarkand to the north-east, follow the highway and the railway over the saddle and along the gorge to Jizzakh — the Nuratau and Turkestan ranges rise on both sides, so stay in the valley. Pass Jizzakh at least 1,500 ft above the town and continue north-west over the irrigated steppe to Pakhtakor. Cruise 5,000 ft.",
+        "uk": "**Печатка 5 — Тамерланові ворота.** На північний схід від Самарканда стара дорога вибирається на невисоку сідловину й протискається вузькою скелястою ущелиною на шляху до Джиззака. Мандрівники століттями звуть її Тамерлановими воротами, а правителі вирізали на її стінах написи на пам'ять про свої походи. Сестри летять поруч з ущелиною і вперше бачать білий літак — цятку за дві милі попереду. За Джиззаком гори відступають, і земля розкривається в Мірзачуль, «Голодний степ», — колись безводну рівнину, а нині сітку каналів і бавовняних полів. Контрольний пункт — смуга в Пахтакорі, чия назва означає «бавовнороб».\n\n*Навігація:* вилітайте із Самарканда на північний схід, ідіть уздовж шосе й залізниці через сідловину й ущелину до Джиззака — з обох боків здіймаються хребти Нуратау й Туркестанський, тож тримайтеся долини. Джиззак минайте не нижче 1500 футів над містом і далі на північний захід над зрошеним степом до Пахтакора. Крейсерська висота 5000 футів."
+      }
+    },
+    {
+      "from": "UT1Q",
+      "to": "UA66",
+      "via": [
+        {
+          "name": { "en": "Syr Darya at Chinaz", "uk": "Сирдар'я біля Чиназа" },
+          "lat": 40.936,
+          "lon": 68.758
+        }
+      ],
+      "briefing": {
+        "en": "**Stamp 6 — The second great river.** North-east across the Hungry Steppe to the Syr Darya, the Jaxartes of the ancient writers, the second of the two great rivers of Central Asia that once fed the Aral Sea. At Chinaz the river winds wide and brown between willow thickets and rice fields. Dilnoza delivers a lecture on Alexander the Great, who reached this river and founded a city near it; Malika pretends not to listen and follows the river north. Beyond lie the endless suburbs of Tashkent, the capital, and the town of Chirchik at the foot of the mountains, where Dilnoza teaches. Her pupils are waiting at the checkpoint with a banner.\n\n*Navigation:* depart Pakhtakor to the north-east over the steppe to the Syr Darya at Chinaz. Then fly north-east, keeping well clear of Tashkent International's control zone to the south and east of the city, to Chirchik on the Chirchik river. Cruise 3,500 ft, at least 1,500 ft over towns. The Chimgan mountains rise just east of Chirchik.",
+        "uk": "**Печатка 6 — Друга велика ріка.** На північний схід через Голодний степ до Сирдар'ї — Яксарту стародавніх авторів, другої з двох великих рік Середньої Азії, що колись живили Аральське море. Біля Чиназа ріка широко в'ється, бура, між вербовими заростями й рисовими полями. Дільноза читає лекцію про Олександра Македонського, який дійшов до цієї ріки й заснував біля неї місто; Маліка вдає, що не слухає, і йде за рікою на північ. Далі — нескінченні передмістя Ташкента, столиці, і місто Чирчик біля підніжжя гір, де вчителює Дільноза. Її учні чекають на контрольному пункті з транспарантом.\n\n*Навігація:* вилітайте з Пахтакора на північний схід над степом до Сирдар'ї біля Чиназа. Далі на північний схід, тримаючись подалі від контрольованої зони міжнародного аеропорту Ташкента на південь і схід від міста, до Чирчика на однойменній річці. Крейсерська висота 3500 футів, над містами не нижче 1500 футів. Одразу на схід від Чирчика здіймаються Чимганські гори."
+      }
+    },
+    {
+      "from": "UA66",
+      "to": "UT1S",
+      "via": [
+        { "name": { "en": "Kamchik Pass", "uk": "Перевал Камчик" }, "lat": 41.1, "lon": 70.52 },
+        {
+          "name": { "en": "Palace of Khudayar Khan, Kokand", "uk": "Палац Худояр-хана, Коканд" },
+          "lat": 40.5383,
+          "lon": 70.9375,
+          "q": "Q7126242"
+        }
+      ],
+      "briefing": {
+        "en": "**Stamp 7 — Over the pass.** The hardest leg of the rally. Between Tashkent and the Fergana Valley stand the Kurama mountains, and the only road through them climbs to the Kamchik pass at about 2,270 m. The sisters climb out of Chirchik in the cool of dawn and follow the road up the Angren valley, past coal pits and snowfields, until the ridge drops away beneath them and the whole Fergana Valley opens ahead — a green basin ringed by mountains, hazy with dust and orchards. The first city below is Kokand, once the capital of a khanate, where the tiled palace of Khudayar Khan, built in the 1870s, still shows its bright façade. The white aircraft, they learn at Fergana, had to turn back at the pass for cloud. They are ahead.\n\n*Navigation:* depart Chirchik to the south-east, cross to the Angren valley and follow the road east up to the Kamchik pass — summits nearby exceed 3,000 m, so cruise 9,500 ft and do not attempt the pass in cloud or strong wind. Descend into the Fergana Valley to Kokand, then fly east along the valley to Fergana. The borders with Tajikistan and Kyrgyzstan are close on both sides of the valley — stay over Uzbek territory.",
+        "uk": "**Печатка 7 — Через перевал.** Найважчий етап ралі. Між Ташкентом і Ферганською долиною стоять Кураминські гори, і єдина дорога крізь них підіймається на перевал Камчик заввишки близько 2270 метрів. Сестри злітають із Чирчика в ранковій прохолоді й ідуть дорогою вгору Ангренською долиною, повз вугільні кар'єри й сніжники, аж поки хребет не провалюється під ними, а попереду не відкривається вся Ферганська долина — зелена улоговина в кільці гір, імлиста від пилу й садів. Перше місто внизу — Коканд, колись столиця ханства, де палац Худояр-хана, збудований у 1870-х, досі сяє яскравим кахляним фасадом. Білий літак, як вони дізнаються у Фергані, мусив повернути від перевалу через хмари. Вони попереду.\n\n*Навігація:* вилітайте з Чирчика на південний схід, перейдіть в Ангренську долину й ідіть дорогою на схід до перевалу Камчик — вершини поруч понад 3000 м, тож крейсерська висота 9500 футів, і не пробуйте перевал у хмарах чи за сильного вітру. Знижуйтеся у Ферганську долину до Коканда, далі на схід уздовж долини до Фергани. Кордони з Таджикистаном і Киргизстаном близько з обох боків долини — тримайтеся над узбецькою територією."
+      }
+    },
+    {
+      "from": "UT1S",
+      "to": "UTFA",
+      "via": [{ "name": { "en": "Margilan", "uk": "Маргілан" }, "lat": 40.4711, "lon": 71.7246 }],
+      "briefing": {
+        "en": "**Stamp 8 — The silk town.** A short hop across the heart of the valley. Margilan, just north of Fergana, has been a silk town for centuries; in its workshops women still dye threads by hand and weave *atlas* and *adras*, the shimmering ikat fabrics whose patterns blur like a mirage. The sisters fly over the mulberry trees that feed the silkworms and the roofs of the workshops, and Dilnoza buys — over the radio, she claims — a scarf for their mother. Then east to Andijan, an old city of the valley and the birthplace, in 1483, of Babur, the poet-prince who went on to found the Mughal empire in India.\n\n*Navigation:* depart Fergana to the north and pass over Margilan at least 1,500 ft above the town, then turn north-east and follow the canals and roads across the valley to Andijan. Cruise 3,000 ft. The border with Kyrgyzstan lies just east and south of Andijan — do not overshoot the city.",
+        "uk": "**Печатка 8 — Місто шовку.** Короткий переліт через серце долини. Маргілан, одразу на північ від Фергани, століттями був містом шовку; у його майстернях жінки досі вручну фарбують нитки й ткуть атлас і адрас — мерехтливі ікатні тканини, чиї візерунки розпливаються, мов марево. Сестри пролітають над шовковицями, що годують шовкопрядів, і дахами майстерень, а Дільноза купує — по радіо, як вона запевняє, — хустку для мами. Далі на схід до Андижана, старого міста долини, де 1483 року народився Бабур — поет і принц, що згодом заснував державу Великих Моголів в Індії.\n\n*Навігація:* вилітайте з Фергани на північ і пройдіть над Маргіланом не нижче 1500 футів над містом, далі поверніть на північний схід і йдіть уздовж каналів і доріг через долину до Андижана. Крейсерська висота 3000 футів. Кордон із Киргизстаном одразу на схід і південь від Андижана — не проскакуйте місто."
+      }
+    },
+    {
+      "from": "UTFA",
+      "to": "UTFN",
+      "via": [
+        {
+          "name": { "en": "Uchkurgan on the Naryn", "uk": "Учкурган на Нарині" },
+          "lat": 41.1136,
+          "lon": 72.0789
+        }
+      ],
+      "briefing": {
+        "en": "**Stamp 9 — Where the river is born.** The last leg crosses the north of the valley. At Uchkurgan the Naryn river comes rushing out of the Kyrgyz mountains, grey-green with snowmelt; a little further west it joins the Kara Darya, and together they become the Syr Darya, the river the sisters crossed two days ago at Chinaz. Dilnoza finds this unbearably poetic. Malika finds the white aircraft — on the radio, on final at Namangan, five minutes ahead after all. The sisters land second, get their last stamp, and receive the last page of the passport anyway, because the organisers have only one rule they never break: everyone who finishes gets the caravan.\n\n*Navigation:* depart Andijan to the north, cross the Kara Darya and fly to Uchkurgan where the Naryn leaves the mountains — the border with Kyrgyzstan is right there, so stay south and west of the town. Then turn south-west down the valley to Namangan. Cruise 3,500 ft. Namangan airport lies south-east of the city.",
+        "uk": "**Печатка 9 — Там, де народжується ріка.** Останній етап перетинає північ долини. В Учкургані з киргизьких гір вибігає Нарин, сіро-зелений від талого снігу; трохи західніше він зливається з Карадар'єю, і разом вони стають Сирдар'єю — рікою, яку сестри перетнули два дні тому біля Чиназа. Дільноза вважає це нестерпно поетичним. Маліка знаходить білий літак — у радіоефірі, на посадковій прямій у Намангані, таки на п'ять хвилин попереду. Сестри сідають другими, отримують останню печатку — і все одно останню сторінку паспорта, бо організатори мають лише одне правило, якого ніколи не порушують: кожен, хто фінішує, отримує свій караван.\n\n*Навігація:* вилітайте з Андижана на північ, перетніть Карадар'ю й летіть до Учкургана, де Нарин виходить із гір, — кордон із Киргизстаном зовсім поруч, тож тримайтеся на південь і захід від міста. Далі поверніть на південний захід долиною до Намангана. Крейсерська висота 3500 футів. Аеропорт Намангана — на південному сході від міста."
+      }
+    }
+  ]
+}

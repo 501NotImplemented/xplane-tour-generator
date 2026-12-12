@@ -116,6 +116,9 @@ import {
   planWaypoints,
   defaultRules,
   FlightRules,
+  ivaoFlightPlan,
+  ivaoFlightPlanLink,
+  type IvaoFlightPlan,
   LnmplnError,
   type LnmplnPlan,
   TourSource,
@@ -324,6 +327,8 @@ import { coverMediaType, coverVersion } from './tour-cover';
 import type { PicturePlace } from './wikimedia-picture';
 
 /** Decimals of a position in messages: about 10 m. */
+/** An IVAO plan has room for two alternates. */
+const IvaoAlternates = 2;
 const PositionDecimals = 4;
 /** A race week's part starts a week after the one before. */
 const WeekMs = 604_800_000;
@@ -420,6 +425,11 @@ export interface TourApiOptions {
   readonly timetables?: TimetableLibrary;
   /** TAFs for airports (aviationweather.gov); absent: no weather check. */
   readonly tafs?: (airports: readonly MetarAirport[]) => Promise<TafReports>;
+  /**
+   * The nearest settlement's name to a point (Wikidata, on request): a VFR
+   * leg's waypoints in an IVAO plan; absent or unanswered: coordinates.
+   */
+  readonly nearestSettlement?: (point: GeoPoint) => Promise<string | undefined>;
   /** Places to eat near a field (OpenStreetMap via Overpass, on request); absent: not offered. */
   readonly fieldFood?: (
     field: GeoPoint & { readonly ident: string },
@@ -1556,6 +1566,47 @@ export class TourApi {
 
   async getTour(input: TourIdInput): Promise<TourResult> {
     return { tour: await this.tour(input.id) };
+  }
+
+  /**
+   * A leg as IVAO's flight plan and the link that opens its form filled in
+   * (plan, section 22). A leg with fewer than two alternates of its own (an
+   * imported tour keeps none) gets the nearest suitable ones for the tour's
+   * class; a VFR leg's waypoints are named by their nearest settlements.
+   */
+  async ivaoFlightPlan(
+    input: LegInput,
+  ): Promise<{ readonly plan: IvaoFlightPlan; readonly link: string }> {
+    const tour = await this.tour(input.id);
+    const leg = tour.legs[input.leg];
+    const destination = tour.stops[input.leg + 1];
+    if (leg === undefined || destination === undefined) {
+      throw new ApiError(ApiErrorCode.noSuchLeg, `The tour has no leg ${input.leg + 1}.`);
+    }
+    let alternates: readonly string[] = [];
+    if (leg.alternates.length < IvaoAlternates) {
+      try {
+        alternates = this.getAlternates({
+          ident: destination.ident,
+          aircraftClass: tour.aircraft.classId,
+          count: IvaoAlternates + leg.alternates.length + 1,
+          at: leg.departAt,
+        }).alternates.map((alternate) => alternate.ident);
+      } catch {
+        // A destination not in the database, or not a land airport: the leg's own only.
+      }
+    }
+    const lookup = this.options.nearestSettlement;
+    const vfr = leg.ifr === undefined && tour.rules.flightRules !== FlightRules.ifr;
+    const places =
+      vfr && lookup !== undefined
+        ? await Promise.all((leg.waypoints ?? []).map((waypoint) => lookup(waypoint)))
+        : [];
+    const plan = ivaoFlightPlan(tour, input.leg, { alternates, places });
+    if (plan === undefined) {
+      throw new ApiError(ApiErrorCode.noSuchLeg, `The tour has no leg ${input.leg + 1}.`);
+    }
+    return { plan, link: ivaoFlightPlanLink(plan) };
   }
 
   async copyTour(input: CopyTourInput): Promise<TourResult> {

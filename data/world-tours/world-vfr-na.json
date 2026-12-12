@@ -1,0 +1,202 @@
+{
+  "id": "world-vfr-na",
+  "countries": ["NA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Namibia: Shooting the Oldest Desert",
+    "uk": "Намібія: Знімаючи найстарішу пустелю"
+  },
+  "summary": {
+    "en": "A small documentary crew charters a bush pilot to film the Namib from end to end. Fifteen legs from the ghost town of Kolmanskop past the red dunes of Sossusvlei, the Skeleton Coast hinterland and the Kunene river to Etosha and Windhoek — one scene for every landing.",
+    "uk": "Невелика документальна знімальна група наймає пілота малої авіації, щоб зняти Наміб від краю до краю. П'ятнадцять етапів від міста-привида Колманскоп повз червоні дюни Соссусфлею, глибинку Берега Скелетів і річку Кунене до Етоші та Віндгука — одна сцена на кожну посадку."
+  },
+  "story": {
+    "en": "The Namib is often called the oldest desert on Earth: its dunes and gravel plains have been dry for tens of millions of years. Director Lena Haufiku has wanted to film it from the air since she was a child in Windhoek, watching the light change on the hills. Now she has a small grant, a camera operator, a sound recordist and one condition from the broadcaster: the film must cover the whole country, from the diamond coast in the south to the Kunene river in the north.\n\nThe crew hires Johannes \"Jo\" Kambonde, a bush pilot who has flown tourists and supplies to lodges across Namibia for twenty years. His four-seater has a camera port cut in the rear door and a long-range tank; he knows which strips are firm gravel and which turn to soft sand after rain, where the morning fog of the coast burns off and where the afternoon wind picks up the dust.\n\nThe shooting script reads like a geography lesson. A diamond town swallowed by sand. Wild horses in the desert. A castle built by a homesick officer. The tallest dunes on the planet and the research station that studies the fog that feeds them. Rock art in the Brandberg and Twyfelfontein, desert elephants, the Himba country, the thundering Epupa Falls, the white emptiness of the Etosha pan. Each landing is a scene; each scene must be shot in the right light, which means early starts and long waits on hot strips.\n\nFly the fifteen legs in order. Every briefing is a page of Lena's shooting script, with Jo's notes on how to get there and how not to bend the aeroplane.",
+    "uk": "Наміб часто називають найстарішою пустелею Землі: її дюни й гравійні рівнини сухі вже десятки мільйонів років. Режисерка Лена Хауфіку мріяла зняти її з повітря ще дівчинкою у Віндгуку, коли дивилася, як світло змінюється на пагорбах. Тепер у неї є невеликий грант, оператор, звукорежисер і одна умова від телеканалу: фільм має охопити всю країну — від діамантового узбережжя на півдні до річки Кунене на півночі.\n\nГрупа наймає Йоганнеса «Джо» Камбонде, пілота малої авіації, який двадцять років возить туристів і вантажі до лоджів по всій Намібії. У задніх дверях його чотиримісника вирізано віконце для камери, є й додатковий бак; Джо знає, які смуги тверді гравійні, а які після дощу стають сипким піском, де розсіюється ранковий туман узбережжя і де після обіду вітер здіймає пил.\n\nСценарій зйомок читається як урок географії. Діамантове місто, яке поглинає пісок. Дикі коні в пустелі. Замок, збудований офіцером, що тужив за домом. Найвищі дюни планети й дослідницька станція, яка вивчає туман, що їх живить. Наскельне мистецтво Брандберга й Твайфелфонтейна, пустельні слони, край народу хімба, гуркітливий водоспад Епупа, біла порожнеча солончака Етоша. Кожна посадка — сцена; кожну сцену треба зняти у правильному світлі, а це означає ранні підйоми й довге чекання на розпечених смугах.\n\nЛетіть п'ятнадцять етапів по черзі. Кожен брифінг — сторінка сценарію Лени з нотатками Джо про те, як туди дістатися і як не погнути літак."
+  },
+  "legs": [
+    {
+      "from": "FYLZ",
+      "to": "FYAS",
+      "via": [
+        { "name": { "en": "Kolmanskop", "uk": "Колманскоп" }, "lat": -26.704, "lon": 15.229 }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Sand in the ballroom.** The film opens in a ghost town. Diamonds were found near Lüderitz in 1908, and within a few years Kolmanskop grew into a rich little German town with a hospital, a bowling alley and a ballroom. When richer deposits were found further south the people left, and by the 1950s the town was empty. Today the dunes walk through the houses and sand lies knee-deep in the rooms. Lena wants the opening shot from above: roofs half buried in a sea of sand. Then the crew heads inland to Aus, where the wild horses of the Namib gather at a waterhole on the plain.\n\n*Navigation:* depart Lüderitz to the east; Kolmanskop lies just beside the main road a few miles inland — circle at 1,500 ft. Then follow the road and railway east across the open desert, climbing gradually onto the escarpment to Aus. Cruise 6,500 ft. Watch for strong southerly winds and blowing sand near the coast. Aus has a gravel strip at about 1,400 m.",
+        "uk": "**Сцена 1 — Пісок у бальній залі.** Фільм починається в місті-привиді. 1908 року біля Людериця знайшли діаманти, і за кілька років Колманскоп перетворився на багате німецьке містечко з лікарнею, кеглельбаном і бальною залою. Коли багатші поклади знайшли південніше, люди поїхали, і до 1950-х місто спорожніло. Тепер дюни мандрують крізь будинки, а пісок у кімнатах сягає колін. Лена хоче вступний кадр згори: дахи, напівзасипані морем піску. Далі група прямує вглиб суходолу до Аусу, де дикі коні Наміба збираються біля водопою на рівнині.\n\n*Навігація:* вилітайте з Людериця на схід; Колманскоп лежить біля головної дороги за кілька миль від берега — покружляйте на 1500 футах. Далі вздовж дороги й залізниці на схід через відкриту пустелю, поступово набираючи висоту на уступ, до Аусу. Крейсерська висота 6500 футів. Біля узбережжя зважайте на сильний південний вітер і летючий пісок. В Аусі гравійна смуга на висоті близько 1400 м."
+      }
+    },
+    {
+      "from": "FYAS",
+      "to": "FYHH",
+      "via": [{ "airport": "FY4N", "action": "low-pass", "lat": -25.891, "lon": 16.275 }],
+      "briefing": {
+        "en": "**Scene 2 — The horses and the red mountains.** At dawn the camera team films the wild horses from a hide; nobody knows for certain where they came from, though most stories trace them to horses left behind in the early 20th century. In the afternoon Jo takes the crew north along the edge of the desert to the Tiras mountains, red granite hills rising out of yellow grass and pale sand. The cameraman leans out of the open port as Jo flies low over the conservancy strip, then turns east to the tiny farm settlement of Helmeringhausen, with its general store, its old farm machines and a famous apple cake.\n\n*Navigation:* fly north from Aus along the line where the escarpment meets the dunes, with the Tiras mountains ahead. Make a low pass over the Tiras conservancy strip, then turn north-east over farmland to Helmeringhausen. Cruise 7,500 ft; the ground rises to about 1,500 m. Helmeringhausen's strip is short gravel: check it from overhead before landing.",
+        "uk": "**Сцена 2 — Коні й червоні гори.** На світанку оператори знімають диких коней зі схованки; ніхто достеменно не знає, звідки вони взялися, хоча більшість історій виводить їх від коней, покинутих на початку XX століття. Після обіду Джо веде групу на північ уздовж краю пустелі до гір Тірас — червоних гранітних пагорбів, що здіймаються з жовтої трави й блідого піску. Оператор вихиляється з відкритого віконця, поки Джо низько проходить над смугою заповідника, а тоді повертає на схід до крихітного фермерського поселення Гелмерінгхаузен з крамницею, старими сільгоспмашинами й славетним яблучним пирогом.\n\n*Навігація:* летіть на північ від Аусу вздовж лінії, де уступ сходиться з дюнами, тримаючи гори Тірас попереду. Пройдіть на малій висоті над смугою заповідника Тірас, потім поверніть на північний схід над фермами до Гелмерінгхаузена. Крейсерська висота 7500 футів; рельєф сягає близько 1500 м. Смуга Гелмерінгхаузена коротка, гравійна: перед посадкою огляньте її згори."
+      }
+    },
+    {
+      "from": "FYHH",
+      "to": "FYSS",
+      "via": [{ "airport": "FY0V", "action": "low-pass", "lat": -25.275, "lon": 16.5403 }],
+      "briefing": {
+        "en": "**Scene 3 — A castle in the desert.** Duwisib Castle looks as if it has been dropped into the wrong continent: a sandstone fortress with towers and battlements in the middle of the dry farmland. It was built in 1909 for a German officer, Hansheinrich von Wolf, and his American wife; he died in the First World War and never came back. Lena wants the castle and its long shadow in the low evening sun, so Jo plans the leg for late afternoon and continues north-west to Sesriem, the gate to the dunes.\n\n*Navigation:* fly north-west from Helmeringhausen over farmland and low hills to Duwisib; the castle has its own airstrip beside it — make a low pass and circle. Then continue north-west along the edge of the escarpment towards the red dunes; the Naukluft mountains rise to the north. Cruise 7,500 ft, descending to 5,500 ft. Sesriem's gravel strip lies at about 1,000 m near the canyon; afternoon heat and dust devils are common.",
+        "uk": "**Сцена 3 — Замок у пустелі.** Замок Дуісіб має такий вигляд, наче його занесло не на той континент: фортеця з пісковику з вежами й зубцями посеред сухих ферм. Його збудували 1909 року для німецького офіцера Гансгайнріха фон Вольфа та його дружини-американки; він загинув у Першій світовій війні й так і не повернувся. Лена хоче зняти замок і його довгу тінь у низькому вечірньому сонці, тож Джо планує етап на пізнє пообіддя й далі прямує на північний захід до Сесріма — воріт до дюн.\n\n*Навігація:* летіть на північний захід від Гелмерінгхаузена над фермами й низькими пагорбами до Дуісіба; біля замку є власна смуга — пройдіть над нею на малій висоті й покружляйте. Далі на північний захід уздовж краю уступу до червоних дюн; на півночі здіймаються гори Науклюфт. Крейсерська висота 7500 футів, потім знижуйтеся до 5500. Гравійна смуга Сесріма лежить на висоті близько 1000 м біля каньйону; пообідня спека й пилові вихори тут звичні."
+      }
+    },
+    {
+      "from": "FYSS",
+      "to": "FYGO",
+      "via": [
+        {
+          "name": {
+            "en": "Namib-Naukluft National Park (Sossusvlei dunes)",
+            "uk": "Національний парк Наміб-Науклюфт (дюни Соссусфлею)"
+          },
+          "lat": -24.5464,
+          "lon": 15.3297,
+          "q": "Q1773441"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The fog that feeds the dunes.** This is the shot the whole film is sold on. At sunrise the dunes of Sossusvlei glow red and orange, some of them among the tallest in the world, and in the clay pan of Deadvlei the black skeletons of camelthorn trees have stood for hundreds of years. Jo keeps high and wide so as not to disturb visitors on the ground. Then he follows the dry Tsauchab and turns north across the sand sea to Gobabeb, the desert research station on the Kuiseb river, founded in the early 1960s. Its scientists study, among other things, the beetles that drink the morning fog drifting in from the Atlantic.\n\n*Navigation:* depart Sesriem to the west along the Tsauchab valley, then turn north-west over the dune sea; there are no landmarks except the dunes, so keep your heading and fuel in mind. The Kuiseb river appears as a green line separating the sand from the gravel plains; Gobabeb lies on its north bank. Cruise 4,500 ft, at least 1,000 ft above the dunes. Gravel strip; respect the research area.",
+        "uk": "**Сцена 4 — Туман, що живить дюни.** На цьому кадрі тримається весь фільм. На світанку дюни Соссусфлею палають червоним і помаранчевим — деякі з них серед найвищих у світі, — а на глиняному дні Дедфлею вже сотні років стоять чорні кістяки верблюжих акацій. Джо тримається високо й осторонь, щоб не турбувати відвідувачів унизу. Далі він іде за сухим руслом Цаухаба й повертає на північ через піщане море до Гобабеба — пустельної дослідницької станції на річці Кейсеб, заснованої на початку 1960-х. Її науковці серед іншого вивчають жуків, що п'ють ранковий туман, який натягує з Атлантики.\n\n*Навігація:* вилітайте із Сесріма на захід долиною Цаухаба, потім поверніть на північний захід над морем дюн; орієнтирів, крім самих дюн, немає, тож стежте за курсом і пальним. Річка Кейсеб з'явиться зеленою лінією, що відділяє пісок від гравійних рівнин; Гобабеб лежить на її північному березі. Крейсерська висота 4500 футів, щонайменше 1000 футів над дюнами. Гравійна смуга; шануйте дослідницьку зону."
+      }
+    },
+    {
+      "from": "FYGO",
+      "to": "FYSM",
+      "via": [{ "airport": "FYWB", "action": "low-pass", "lat": -22.98, "lon": 14.6453 }],
+      "briefing": {
+        "en": "**Scene 5 — Flamingos and the cold sea.** The crew reaches the Atlantic. The cold Benguela current makes this coast cool and foggy even when the desert inland bakes, and it is that fog the Namib lives on. In the lagoon of Walvis Bay thousands of flamingos feed in the shallows; the sound recordist wants their calls, so Jo makes a low, wide pass along the airport and stays well away from the birds. Then north along the beach, where the dunes run straight into the surf, to Swakopmund, a seaside town founded in the 1890s whose German-era buildings still line its streets.\n\n*Navigation:* fly west from Gobabeb over the gravel plains to Walvis Bay; contact the tower early and make a low pass as cleared. Then follow the coast north between the dunes and the sea to Swakopmund, at 1,000 ft over the beach but no lower than 1,500 ft over the town. Morning fog can cover the whole coast until midday — be ready to wait. Swakopmund's strip is gravel, just east of the town.",
+        "uk": "**Сцена 5 — Фламінго й холодне море.** Група досягає Атлантики. Холодна Бенгельська течія робить це узбережжя прохолодним і туманним навіть тоді, коли пустеля в глибині розпечена, і саме цим туманом живе Наміб. У лагуні Волфіш-Бею тисячі фламінго годуються на мілині; звукорежисер хоче записати їхні крики, тож Джо робить низький широкий проліт уздовж аеропорту й тримається подалі від птахів. Далі на північ уздовж пляжу, де дюни сходять просто в прибій, до Свакопмунда — приморського міста, заснованого в 1890-х, де вулиці досі обрамлюють будівлі німецької доби.\n\n*Навігація:* летіть на захід від Гобабеба над гравійними рівнинами до Волфіш-Бею; заздалегідь зв'яжіться з вежею й пройдіть на малій висоті за дозволом. Далі вздовж узбережжя на північ між дюнами й морем до Свакопмунда — 1000 футів над пляжем, але не нижче 1500 над містом. Ранковий туман може вкривати все узбережжя до полудня — будьте готові чекати. Смуга Свакопмунда гравійна, трохи на схід від міста."
+      }
+    },
+    {
+      "from": "FYSM",
+      "to": "FYUS",
+      "via": [
+        {
+          "name": { "en": "Spitzkoppe", "uk": "Шпіцкоппе" },
+          "lat": -21.8256,
+          "lon": 15.1951,
+          "q": "Q2124779"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The Matterhorn of Namibia.** Inland, the gravel desert stretches to the horizon, broken only by islands of granite. The most famous is Spitzkoppe, a sharp peak of more than 1,700 m that people call the Matterhorn of Namibia, with smooth orange domes and natural rock arches around its base. Lena films it in the soft afternoon light, then the crew continues north to Uis, an old tin-mining town at the foot of the Brandberg, where they will sleep before the rock-art scenes.\n\n*Navigation:* climb out of Swakopmund to the north-east, out of the coastal fog, over the flat gravel plains. Spitzkoppe is visible from far away; pass beside it, not over it, and circle at a safe distance. Then head north-west to Uis, with the dark mass of the Brandberg growing ahead. Cruise 6,500 ft. Uis has a long gravel runway at about 800 m; the mine dumps beside the town are good landmarks.",
+        "uk": "**Сцена 6 — Маттергорн Намібії.** У глибині суходолу гравійна пустеля тягнеться до обрію, і лише гранітні острови порушують її рівність. Найвідоміший із них — Шпіцкоппе, гострий пік заввишки понад 1700 м, який називають Маттергорном Намібії; довкола його підніжжя — гладкі помаранчеві куполи й природні кам'яні арки. Лена знімає його в м'якому пообідньому світлі, і група летить далі на північ до Уїса — старого містечка оловодобувників біля підніжжя Брандберга, де вони заночують перед сценами з наскельним мистецтвом.\n\n*Навігація:* після зльоту зі Свакопмунда беріть на північний схід, виходьте з прибережного туману й летіть над пласкими гравійними рівнинами. Шпіцкоппе видно здалеку; пройдіть поруч, а не над ним, і покружляйте на безпечній відстані. Далі на північний захід до Уїса, а попереду виростатиме темна громада Брандберга. Крейсерська висота 6500 футів. В Уїсі довга гравійна смуга на висоті близько 800 м; відвали копальні біля містечка — добрий орієнтир."
+      }
+    },
+    {
+      "from": "FYUS",
+      "to": "FYTF",
+      "via": [
+        {
+          "name": { "en": "Brandberg", "uk": "Брандберг" },
+          "lat": -21.1495,
+          "lon": 14.5775,
+          "q": "Q897834"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The White Lady and the engraved rocks.** The Brandberg is Namibia's highest mountain, a vast granite massif rising to about 2,570 m out of the flat desert. In one of its gorges is the rock painting known as the White Lady, one of thousands of paintings left in the mountain by ancient hunter-gatherers. Further north, at Twyfelfontein, people engraved giraffes, rhinos, lions and footprints into the sandstone; the site became Namibia's first UNESCO World Heritage Site in 2007. Lena films both from the air and on foot, and the crew camps near the engravings.\n\n*Navigation:* fly west from Uis and pass along the eastern and northern side of the Brandberg, keeping well clear of the massif — its summit is far above your cruise and causes strong turbulence in wind. Then turn north across the plains and the Ugab valley to the red sandstone hills of Twyfelfontein. Cruise 7,500 ft. Twyfelfontein's gravel strip lies in a valley among hills; plan your approach with the terrain in mind.",
+        "uk": "**Сцена 7 — Біла пані й гравійовані скелі.** Брандберг — найвища гора Намібії, величезний гранітний масив, що здіймається приблизно до 2570 м над пласкою пустелею. В одній з його ущелин є наскельний малюнок, відомий як «Біла пані», — один із тисяч малюнків, залишених у горі давніми мисливцями-збирачами. Північніше, у Твайфелфонтейні, люди вибили на пісковику жирафів, носорогів, левів і сліди; 2007 року це місце стало першою в Намібії пам'яткою Світової спадщини ЮНЕСКО. Лена знімає обидва місця з повітря й пішки, а група ночує біля петрогліфів.\n\n*Навігація:* летіть на захід від Уїса й пройдіть уздовж східного й північного боку Брандберга, подалі від масиву: його вершина значно вища за вашу крейсерську висоту, а у вітер біля неї сильна турбулентність. Далі поверніть на північ через рівнини й долину Угабу до червоних пагорбів із пісковику біля Твайфелфонтейна. Крейсерська висота 7500 футів. Гравійна смуга Твайфелфонтейна лежить у долині серед пагорбів — плануйте захід з урахуванням рельєфу."
+      }
+    },
+    {
+      "from": "FYTF",
+      "to": "FYSF",
+      "via": [{ "airport": "FYDC", "action": "low-pass", "lat": -20.4286, "lon": 14.1245 }],
+      "briefing": {
+        "en": "**Scene 8 — Elephants of the dry rivers.** North of Twyfelfontein the land becomes wilder: flat-topped basalt hills, dry riverbeds lined with green trees, and almost no people. This is the range of the desert-adapted elephants, which walk long distances between waterholes along the riverbeds. Jo knows where to look, and for once the crew gets the shot on the first try: a small herd moving along the sand of a dry river in single file. Their stop is Sesfontein, an oasis town whose name means \"six springs\", with palm trees and an old fort built in the German colonial era.\n\n*Navigation:* fly north-west from Twyfelfontein over the basalt hills and make a low pass over the Damaraland Camp strip. Then continue north across the rugged hills, following the dry riverbeds where possible, to Sesfontein in its valley. Cruise 7,500 ft; keep at least 1,000 ft above ground over wildlife. Sesfontein's gravel strip lies among hills near the village; watch for animals on the runway.",
+        "uk": "**Сцена 8 — Слони сухих рік.** На північ від Твайфелфонтейна край дичавіє: базальтові пагорби з пласкими вершинами, сухі русла, облямовані зеленими деревами, і майже жодних людей. Це царство пустельних слонів, які долають довгі відстані між водопоями вздовж русел. Джо знає, куди дивитися, і цього разу група знімає кадр з першої спроби: невелике стадо, що ланцюжком іде піском сухої річки. Зупинка — Сесфонтейн, оаза, чия назва означає «шість джерел», з пальмами й старим фортом, збудованим за німецьких колоніальних часів.\n\n*Навігація:* летіть на північний захід від Твайфелфонтейна над базальтовими пагорбами й пройдіть на малій висоті над смугою Дамараленд-Кемп. Далі на північ над порізаними пагорбами, де можливо — уздовж сухих русел, до Сесфонтейна в його долині. Крейсерська висота 7500 футів; над тваринами тримайтеся щонайменше 1000 футів над землею. Гравійна смуга Сесфонтейна лежить серед пагорбів біля селища; стежте, чи немає тварин на смузі."
+      }
+    },
+    {
+      "from": "FYSF",
+      "to": "FYEF",
+      "via": [{ "airport": "FYKW", "action": "low-pass", "lat": -17.4387, "lon": 13.2777 }],
+      "briefing": {
+        "en": "**Scene 9 — Himba country.** The Kaokoveld is one of the emptiest regions of southern Africa, a land of mountains, dry valleys and mopane trees. It is home to the Himba, semi-nomadic cattle herders known for the red ochre and butterfat paste with which the women cover their skin and hair. Lena has arranged to film in a village with the help of a local guide, and on the way the crew flies over Okangwati to greet the guide's family. The leg ends on the Kunene river, the border with Angola, where the thunder of the Epupa Falls can be heard from the strip.\n\n*Navigation:* fly north from Sesfontein across rugged mountains and valleys, passing west of Opuwo. Make a low pass over the Okangwati strip, then continue north to the Kunene, a green ribbon of palms in the dry hills. Cruise 7,500 ft; the terrain rises above 1,500 m. Epupa Falls has a short gravel strip in hilly terrain near the river; check it from overhead and do not cross into Angola.",
+        "uk": "**Сцена 9 — Край хімба.** Каоковелд — один із найбезлюдніших регіонів Південної Африки: гори, сухі долини й дерева мопане. Тут живуть хімба — напівкочові скотарі, відомі пастою з червоної вохри та масла, якою жінки вкривають шкіру й волосся. Лена домовилася про зйомки в селі за допомогою місцевого провідника, і дорогою група пролітає над Оканґваті, щоб привітати його родину. Етап закінчується на річці Кунене, кордоні з Анголою, де гуркіт водоспаду Епупа чути просто зі смуги.\n\n*Навігація:* летіть на північ від Сесфонтейна над порізаними горами й долинами, лишаючи Опуво на сході. Пройдіть на малій висоті над смугою Оканґваті, далі на північ до Кунене — зеленої стрічки пальм серед сухих пагорбів. Крейсерська висота 7500 футів; рельєф сягає понад 1500 м. Біля Епупи коротка гравійна смуга серед пагорбів неподалік річки; огляньте її згори й не перетинайте кордону з Анголою."
+      }
+    },
+    {
+      "from": "FYEF",
+      "to": "FYRC",
+      "via": [
+        {
+          "name": { "en": "Epupa Falls", "uk": "Водоспад Епупа" },
+          "lat": -17.0,
+          "lon": 13.25,
+          "q": "Q187918"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The foaming water.** Epupa means \"foam\" in the Herero language, and the name fits: the Kunene splits into dozens of channels among baobabs and palms and falls about 40 m into a narrow gorge, throwing up spray that makes rainbows in the morning sun. The crew films at first light, then Jo follows the river upstream, east along the Angolan border, to Ruacana. There the Kunene drops again at the Ruacana Falls, though most of its water now runs through a hydroelectric power station built into the rock.\n\n*Navigation:* take off from Epupa and circle the falls once at 1,500 ft above the river, staying on the Namibian side. Then follow the Kunene east through hills and gorges, keeping the river on your left, to Ruacana. Cruise 6,500 ft. Ruacana has a paved runway at about 1,100 m near the power station; the falls lie a short way west of the town.",
+        "uk": "**Сцена 10 — Пінна вода.** Епупа мовою гереро означає «піна», і назва влучна: Кунене розпадається на десятки проток серед баобабів і пальм і падає приблизно на 40 м у вузьку ущелину, здіймаючи бризки, в яких уранішнє сонце малює веселки. Група знімає на світанку, а тоді Джо летить угору за течією, на схід уздовж ангольського кордону, до Руакани. Там Кунене знову падає водоспадом Руакана, хоча більша частина її води тепер тече крізь гідроелектростанцію, вбудовану в скелю.\n\n*Навігація:* після зльоту з Епупи зробіть одне коло над водоспадом на 1500 футах над річкою, не залишаючи намібійського боку. Далі летіть уздовж Кунене на схід через пагорби й ущелини, тримаючи річку ліворуч, до Руакани. Крейсерська висота 6500 футів. У Руакані смуга з твердим покриттям на висоті близько 1100 м біля електростанції; водоспад лежить трохи на захід від містечка."
+      }
+    },
+    {
+      "from": "FYRC",
+      "to": "FYOS",
+      "via": [{ "airport": "FYOH", "action": "low-pass", "lat": -17.8812, "lon": 15.0761 }],
+      "briefing": {
+        "en": "**Scene 11 — Land of the palms.** East of Ruacana the hills end abruptly, and the crew flies out over the flat, densely settled north: the Owambo country, the most populated part of Namibia. In the rainy season the shallow channels called oshanas fill with water from Angola and the whole plain shines like a mirror; in the dry season it is a patchwork of millet fields, homesteads surrounded by wooden palisades, and tall makalani palms. Lena films a homestead from above, its rings of fences like a maze, before landing at Oshakati, the busy regional town.\n\n*Navigation:* fly south-east from Ruacana down onto the flat plain, then east to Okahao and make a low pass over its strip. Continue east over the oshanas and villages to Oshakati. Cruise 4,500 ft; keep at least 1,500 ft above ground over the towns. The land is featureless, so use the main roads as lines. Oshakati has a paved runway on the edge of the town.",
+        "uk": "**Сцена 11 — Край пальм.** На схід від Руакани пагорби різко закінчуються, і група вилітає над пласку густонаселену північ — край овамбо, найлюднішу частину Намібії. У сезон дощів мілкі протоки, які звуть ошанами, наповнюються водою з Анголи, і вся рівнина сяє, мов дзеркало; у сухий сезон це клаптикова ковдра просяних полів, садиб за дерев'яними частоколами й високих пальм макалані. Лена знімає садибу згори — її кільця огорож схожі на лабіринт, — а тоді група сідає в Ошакаті, гамірному обласному місті.\n\n*Навігація:* летіть на південний схід від Руакани, спускаючись на пласку рівнину, далі на схід до Окахао й пройдіть на малій висоті над його смугою. Далі на схід над ошанами й селами до Ошакаті. Крейсерська висота 4500 футів; над містами щонайменше 1500 футів над землею. Місцевість одноманітна, тож використовуйте головні дороги як лінійні орієнтири. В Ошакаті смуга з твердим покриттям на краю міста."
+      }
+    },
+    {
+      "from": "FYOS",
+      "to": "FYNG",
+      "via": [
+        {
+          "name": { "en": "Etosha National Park", "uk": "Національний парк Етоша" },
+          "lat": -18.7853,
+          "lon": 16.2639,
+          "q": "Q675633"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 12 — The great white place.** Etosha's name is usually translated as \"great white place\", and from the air the reason is obvious: a salt pan of several thousand square kilometres, flat and dazzling white, shimmering in the heat. Around its edges lie waterholes where elephants, zebras, springbok, lions and rhinos come to drink. Flying over the park itself is restricted, so Jo skirts its western part at a respectful height and lets the long lens do the work, then lands at Ongava, a private reserve on the park's southern boundary.\n\n*Navigation:* fly south-east from Oshakati over the plain to the north-western edge of the pan; keep high — at least 2,500 ft above ground — and do not circle low over the park. Pass along the western shore of the pan, then turn south to Ongava near the Andersson Gate. Cruise 6,500 ft. The pan has no landmarks and its glare can be blinding; use sunglasses and your heading. Ongava has a gravel strip; animals may cross it.",
+        "uk": "**Сцена 12 — Велике біле місце.** Назву Етоші зазвичай перекладають як «велике біле місце», і з повітря зрозуміло чому: солончак на кілька тисяч квадратних кілометрів, плаский і сліпучо-білий, мерехтить у спеці. Довкола його країв — водопої, куди приходять пити слони, зебри, спрингбоки, леви й носороги. Політи над самим парком обмежені, тож Джо обходить його західну частину на шанобливій висоті й покладається на довгофокусний об'єктив, а тоді сідає в Онґаві — приватному заповіднику на південній межі парку.\n\n*Навігація:* летіть на південний схід від Ошакаті над рівниною до північно-західного краю солончака; тримайтеся високо — щонайменше 2500 футів над землею — і не кружляйте низько над парком. Пройдіть уздовж західного берега солончака, потім поверніть на південь до Онґави біля воріт Андерссона. Крейсерська висота 6500 футів. На солончаку немає орієнтирів, а його відблиск може сліпити — сонцезахисні окуляри й курс вам на допомогу. В Онґаві гравійна смуга; її можуть перетинати тварини."
+      }
+    },
+    {
+      "from": "FYNG",
+      "to": "FYOW",
+      "via": [{ "airport": "FYOJ", "action": "low-pass", "lat": -20.0783, "lon": 16.1266 }],
+      "briefing": {
+        "en": "**Scene 13 — Fastest on four legs.** Heading home, the crew needs one more animal scene, and Otjiwarongo is the place for it: the countryside around the town is home to one of the largest wild cheetah populations in the world, and conservation projects there work with farmers to protect the cats. On the way Jo flies over the small town of Outjo, a crossroads on the road to Etosha. Lena spends the afternoon with the cheetahs while Jo refuels and checks the oil — the aeroplane has earned it.\n\n*Navigation:* fly south from Ongava over bushveld and farmland to Outjo, making a low pass over its strip west of the town. Then continue south-east along the main road to Otjiwarongo. Cruise 6,500 ft; the ground is about 1,300–1,500 m high. Otjiwarongo's gravel runway lies just outside the town; thunderstorms build quickly over this country in the summer rainy season.",
+        "uk": "**Сцена 13 — Найшвидший на чотирьох лапах.** Дорогою додому групі потрібна ще одна сцена з тваринами, і Оджіваронго — саме те місце: в околицях міста живе одна з найбільших популяцій диких гепардів у світі, а природоохоронні проєкти співпрацюють тут із фермерами, щоб захистити цих кішок. Дорогою Джо пролітає над містечком Оутьо — перехрестям на шляху до Етоші. Лена проводить пообіддя з гепардами, поки Джо заправляється й перевіряє оливу — літак на це заслужив.\n\n*Навігація:* летіть на південь від Онґави над бушем і фермами до Оутьо, пройдіть на малій висоті над його смугою на захід від містечка. Далі на південний схід уздовж головної дороги до Оджіваронго. Крейсерська висота 6500 футів; рельєф лежить на висоті приблизно 1300–1500 м. Гравійна смуга Оджіваронго — одразу за містом; влітку, у сезон дощів, грози тут збираються дуже швидко."
+      }
+    },
+    {
+      "from": "FYOW",
+      "to": "FYON",
+      "via": [
+        {
+          "name": { "en": "Waterberg Plateau", "uk": "Плато Ватерберг" },
+          "lat": -20.46,
+          "lon": 17.2
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 14 — The red table mountain.** The Waterberg rises like a fortress out of the bush east of Otjiwarongo: a long sandstone plateau with sheer red cliffs, about 200 m above the plain, green on top thanks to the springs that give it its name. Rare antelopes and white rhinos have been moved to its protected summit. Lena wants the cliffs glowing in the evening light as the final landscape of the film. Then Jo turns south over the farmland to Okahandja, the town of the woodcarvers' market.\n\n*Navigation:* fly east from Otjiwarongo to the Waterberg and follow its western cliffs; stay above 7,500 ft and away from the plateau edge, where the air can be turbulent. Then turn south-south-west over bushveld and farms to Okahandja. Cruise 7,500 ft. Okahandja has a short paved runway near the town; the Windhoek airspace begins just to the south.",
+        "uk": "**Сцена 14 — Червона столова гора.** Ватерберг здіймається над бушем на схід від Оджіваронго, мов фортеця: довге плато з пісковику з прямовисними червоними урвищами, приблизно на 200 м вище рівнини, зелене згори завдяки джерелам, що дали йому назву. На його захищену вершину переселили рідкісних антилоп і білих носорогів. Лена хоче, щоб останнім пейзажем фільму стали урвища, які палають у вечірньому світлі. Тоді Джо повертає на південь над фермами до Окаханджі — міста ринку різьбярів по дереву.\n\n*Навігація:* летіть на схід від Оджіваронго до Ватерберга й ідіть уздовж його західних урвищ; тримайтеся вище 7500 футів і подалі від краю плато, де повітря буває неспокійним. Потім поверніть на південь-південний захід над бушем і фермами до Окаханджі. Крейсерська висота 7500 футів. В Окаханджі коротка смуга з твердим покриттям біля міста; одразу на південь починається повітряний простір Віндгука."
+      }
+    },
+    {
+      "from": "FYON",
+      "to": "FYWE",
+      "via": [{ "airport": "FYSN", "action": "low-pass", "lat": -22.1078, "lon": 16.9792 }],
+      "briefing": {
+        "en": "**Scene 15 — Wrap.** The last leg is short, and nobody films it. The cameras are packed, the sound recordist is asleep against the window and Lena is writing the voice-over in her notebook. Jo makes a last low pass over the Osona strip south of Okahandja for the crew's farewell photo, then follows the valley into Windhoek, the capital, set among hills at about 1,700 m. Eros airport, the busiest general aviation field in the country, lies on the south side of the city. In the editing room the fifteen scenes will become an hour of film; in Jo's logbook they are fifteen landings and not a single scratch on the aeroplane.\n\n*Navigation:* fly south-south-east from Okahandja and make a low pass over Osona, then follow the main road and railway south through the valley between the hills to Windhoek. Contact Eros early; the airport sits close to Hosea Kutako International's airspace and the city. Cruise 7,500 ft. Eros lies at about 1,700 m — long take-off and landing rolls on hot days.",
+        "uk": "**Сцена 15 — Знято.** Останній етап короткий, і його ніхто не знімає. Камери спаковано, звукорежисер спить, прихилившись до вікна, а Лена пише в блокноті закадровий текст. Джо робить останній низький проліт над смугою Осона на південь від Окаханджі для прощального фото групи, а тоді йде долиною до Віндгука — столиці серед пагорбів на висоті близько 1700 м. Аеропорт Ерос, найзавантаженіший аеродром малої авіації в країні, лежить на південному боці міста. У монтажній п'ятнадцять сцен стануть годиною фільму; у бортжурналі Джо — п'ятнадцятьма посадками й жодною подряпиною на літаку.\n\n*Навігація:* летіть на південь-південний схід від Окаханджі, пройдіть на малій висоті над Осоною, далі вздовж головної дороги й залізниці на південь долиною між пагорбами до Віндгука. Заздалегідь зв'яжіться з Еросом: аеропорт лежить близько до міста й повітряного простору міжнародного аеропорту Хосеа Кутако. Крейсерська висота 7500 футів. Ерос лежить на висоті близько 1700 м — у спеку розбіг і пробіг будуть довгими."
+      }
+    }
+  ],
+  "sources": []
+}

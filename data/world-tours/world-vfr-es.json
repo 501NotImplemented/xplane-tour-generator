@@ -1,0 +1,209 @@
+{
+  "id": "world-vfr-es",
+  "countries": ["ES"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Spain: The Letter Bag — From the Pyrenees to Seville",
+    "uk": "Іспанія: Торба з листами — від Піренеїв до Севільї"
+  },
+  "summary": {
+    "en": "A young pilot carries a canvas bag of children's letters from a Pyrenean valley to Seville, collecting more at every stop. Eleven legs down the Mediterranean coast along the old mail line of Latécoère, then across Andalusia past the Alhambra and the gorge of Ronda.",
+    "uk": "Молода пілотеса везе брезентову торбу з дитячими листами з піренейської долини до Севільї й на кожній зупинці збирає нові. Одинадцять етапів уздовж Середземного моря старою поштовою лінією Латекоера, а далі через Андалусію — повз Альгамбру й ущелину Ронди."
+  },
+  "story": {
+    "en": "Lucía Serra grew up above the post office in Puigcerdà, where her grandfather sorted letters for forty years. Now she flies a little high-wing from the airfield of La Cerdanya, and every spring the valley school asks her the same favour: to take the children's letters south by air, to a partner school in Seville, the way mail was carried a hundred years ago.\n\nThis year the bag is heavier than ever. Word has spread along the coast, and schools in Barcelona, Alicante, Murcia, Granada and Málaga have promised to add their own envelopes when she lands. Each stop means another bundle tied with string, another stamp, another story the children want her to tell when she arrives.\n\nThe first half of the route follows a famous line. On Christmas Day 1918 an aircraft of the Lignes Aériennes Latécoère flew from Toulouse to Barcelona, the first step of the air mail route that soon ran on through Alicante and Málaga to Morocco and later to South America. Antoine de Saint-Exupéry flew mail on it in the 1920s and wrote about it in his novel *Southern Mail*. Lucía has a copy in the side pocket.\n\nThe second half is her own: across the deserts of Almería, past the red walls of the Alhambra, over the gorge of Ronda and down the Guadalquivir to Seville, the city whose General Archive of the Indies keeps letters written across the ocean five centuries ago.\n\nEach leg is a letter from the bag. Read it in the briefing, fly it, and deliver the whole bundle to Seville.",
+    "uk": "Лусія Серра виросла над поштою в Пучсерді, де її дід сорок років сортував листи. Тепер вона літає на маленькому високоплані з аеродрому Ла-Серданья, і щовесни школа в долині просить у неї однієї послуги: відвезти дитячі листи на південь повітрям, до школи-побратима в Севільї, — так, як пошту возили сто років тому.\n\nЦього року торба важча, ніж будь-коли. Чутка пішла узбережжям, і школи Барселони, Аліканте, Мурсії, Гранади й Малаги пообіцяли докласти свої конверти, щойно вона приземлиться. Кожна зупинка — ще один пакунок, перев'язаний мотузкою, ще одна марка, ще одна історія, яку діти просять переказати по прибутті.\n\nПерша половина маршруту йде славетною лінією. На Різдво 1918 року літак компанії Lignes Aériennes Latécoère пролетів із Тулузи до Барселони — це був перший крок повітряної пошти, яка невдовзі пролягла далі через Аліканте й Малагу до Марокко, а згодом і до Південної Америки. У 1920-х на ній возив пошту Антуан де Сент-Екзюпері, який описав її в романі «Південна пошта». Примірник лежить у Лусії в бічній кишені.\n\nДруга половина — її власна: через пустелі Альмерії, повз червоні мури Альгамбри, над ущелиною Ронди й униз Гвадалквівіром до Севільї — міста, де Генеральний архів Індій береже листи, писані через океан п'ять століть тому.\n\nКожен етап — лист із торби. Прочитайте його в брифінгу, пролетіть — і доставте весь пакунок до Севільї."
+  },
+  "legs": [
+    {
+      "from": "LECD",
+      "to": "LEAP",
+      "via": [
+        {
+          "name": { "en": "Lake of Banyoles", "uk": "Озеро Баньолес" },
+          "lat": 42.1253,
+          "lon": 2.7553,
+          "q": "Q1369765"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 1 — From the valley.** The first envelope is written in pencil by a girl from the valley school: \"Dear Seville, we have snow and you have oranges. Can we swap?\" Lucía tucks it on top of the pile and takes off from La Cerdanya, a high valley shared with France; the little Spanish town of Llívia sits entirely surrounded by French land a few miles to the north-east.\n\nShe follows the valley east, crosses the hills to the lake of Banyoles, where the rowing races of the 1992 Barcelona Olympics were held, and runs down to the Costa Brava and the marina town of Empuriabrava.\n\n*Navigation:* La Cerdanya lies at about 3,600 ft between high mountains; climb in the valley before turning east and cross the ridges at a safe height (at least 6,500 ft until clear of the high ground). Descend past Olot to the lake of Banyoles, then continue east to the Bay of Roses. Empuriabrava is a busy skydiving centre: listen out for drop announcements and keep clear of the drop zone.",
+        "uk": "**Лист 1 — З долини.** Перший конверт підписала олівцем дівчинка зі школи в долині: «Люба Севільє, у нас сніг, а у вас апельсини. Поміняємося?» Лусія кладе його на самий верх і злітає з Ла-Серданьї — високої долини, яку Іспанія ділить із Францією; за кілька миль на північний схід лежить іспанське містечко Льївія, з усіх боків оточене французькою землею.\n\nВона йде долиною на схід, перетинає пагорби до озера Баньолес, де 1992 року відбувалися веслярські змагання Олімпіади в Барселоні, і спускається до Коста-Брави, до міста-марини Емпуріабрава.\n\n*Навігація:* Ла-Серданья лежить на висоті близько 3600 футів серед високих гір; наберіть висоту в долині, перш ніж повертати на схід, і перетинайте хребти з запасом (щонайменше 6500 футів, доки не мине високогір'я). Знижуйтеся повз Олот до озера Баньолес, далі на схід до затоки Росес. Емпуріабрава — жвавий центр парашутного спорту: слухайте оголошення про викидання й тримайтеся осторонь зони стрибків."
+      }
+    },
+    {
+      "from": "LEAP",
+      "to": "LELL",
+      "via": [
+        {
+          "name": { "en": "Montserrat", "uk": "Монсеррат" },
+          "lat": 41.6054,
+          "lon": 1.8115,
+          "q": "Q732115"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 2 — The serrated mountain.** A boy from Empuriabrava draws the ruins of Empúries next to his letter: Greek traders founded a town on this shore more than two and a half thousand years ago, and its stones still stand by the beach. He asks the children in Seville whether they have ruins older than that.\n\nLucía heads inland, past Girona, to the strangest mountain in Catalonia. Montserrat rises out of the plain like a row of stone fingers, and the Benedictine monastery tucked into its cliffs has been a place of pilgrimage for a thousand years. She turns back east along its flank to Sabadell, the busy general aviation field north of Barcelona.\n\n*Navigation:* fly south-west past Girona, staying clear of Girona airport's controlled airspace, and continue over the hills of the Vallès to Montserrat. Pass beside the massif, not over it — the peaks reach about 4,000 ft and the air around them can be turbulent. Cruise 4,500 ft. Sabadell sits under Barcelona's terminal area: keep to the published VFR points and the altitude you are given.",
+        "uk": "**Лист 2 — Зубчаста гора.** Хлопчик з Емпуріабрави намалював біля свого листа руїни Емпуріеса: грецькі купці заснували місто на цьому березі понад дві з половиною тисячі років тому, і його каміння досі стоїть біля пляжу. Він питає севільських дітей, чи є в них руїни, старші за ці.\n\nЛусія бере вглиб суходолу, повз Жирону, до найдивовижнішої гори Каталонії. Монсеррат здіймається з рівнини, мов ряд кам'яних пальців, а бенедиктинський монастир, що тулиться до його скель, уже тисячу років приймає прочан. Уздовж його схилу вона повертає назад на схід, до Сабаделя — жвавого аеродрому малої авіації на північ від Барселони.\n\n*Навігація:* летіть на південний захід повз Жирону, оминаючи контрольований простір її аеропорту, і далі над пагорбами Вальєсу до Монсеррату. Проходьте збоку масиву, а не над ним: вершини сягають близько 4000 футів, і повітря довкола них буває неспокійне. Крейсерська висота 4500 футів. Сабадель лежить під термінальним районом Барселони — тримайтеся опублікованих точок ПВП і заданої висоти."
+      }
+    },
+    {
+      "from": "LELL",
+      "to": "LERS",
+      "via": [
+        {
+          "name": { "en": "Montjuïc", "uk": "Монжуїк" },
+          "lat": 41.3642,
+          "lon": 2.1581,
+          "q": "Q1122701"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 3 — Where the line began.** The Barcelona school hands over the thickest bundle yet, and one envelope is addressed simply \"To the pilot\". Inside is a postcard of an old biplane and a note: this city was the first stop of the Latécoère line. On Christmas Day 1918 an aircraft from Toulouse landed here, and within a few years mail was flying on to Alicante, Málaga and Casablanca.\n\nLucía flies out over the city to Montjuïc, the hill above the port with its castle and the stadium of the 1992 Olympics, then follows the coast south-west past Sitges to Reus, near the Roman city of Tarragona.\n\n*Navigation:* this short leg crosses the edge of Barcelona's controlled airspace — ask for a VFR transit along the coast and expect to be held low and to a fixed route. From Montjuïc follow the shoreline south-west past the Llobregat delta, the Garraf cliffs and Sitges. Minimum 1,500 ft over the city; cruise 2,500 ft along the coast. Reus has a long paved runway and airline traffic; join as instructed.",
+        "uk": "**Лист 3 — Там, де почалася лінія.** Барселонська школа передає найгрубший пакунок, і один конверт адресовано просто: «Пілотові». Усередині — листівка зі старим біпланом і записка: це місто було першою зупинкою лінії Латекоера. На Різдво 1918 року тут приземлився літак із Тулузи, а за кілька років пошта вже летіла далі — до Аліканте, Малаги й Касабланки.\n\nЛусія виходить над містом до Монжуїка — пагорба над портом із фортецею й стадіоном Олімпіади 1992 року, а тоді йде узбережжям на південний захід повз Сіджес до Реуса, поблизу римського міста Таррагона.\n\n*Навігація:* цей короткий етап зачіпає край контрольованого простору Барселони — запросіть транзит ПВП уздовж узбережжя й будьте готові до низької висоти та фіксованого маршруту. Від Монжуїка тримайтеся берегової лінії на південний захід — повз дельту Льобрегату, скелі Гаррафу й Сіджес. Над містом щонайменше 1500 футів, уздовж узбережжя — 2500. У Реусі довга бетонна смуга й рейсові літаки; заходьте за вказівками диспетчера."
+      }
+    },
+    {
+      "from": "LERS",
+      "to": "LECN",
+      "via": [
+        {
+          "name": { "en": "Ebro Delta", "uk": "Дельта Ебро" },
+          "lat": 40.7,
+          "lon": 0.75
+        },
+        {
+          "name": { "en": "Peñíscola Castle", "uk": "Замок Пеньїскола" },
+          "lat": 40.3589,
+          "lon": 0.4065
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 4 — The pope on the rock.** A teacher in Reus slips in a letter of her own, about a stubborn old man. Pope Benedict XIII, Pedro de Luna, refused to give up his title when the Church chose another pope, and spent his last years in the castle of Peñíscola, on a rocky peninsula above the sea. The children in Seville, she writes, should know that some people never give up.\n\nLucía crosses the flat green fan of the Ebro Delta, all rice fields and lagoons where flamingos winter, and follows the coast to Peñíscola's castle, built by the Knights Templar. From there it is a short hop to the grass strip of El Pinar at Castellón.\n\n*Navigation:* fly south past Cambrils and the cape of l'Ametlla to the Ebro Delta; the delta is a nature reserve, so stay at 2,000 ft or above and do not disturb the birds. Follow the shoreline south to the walled peninsula of Peñíscola, then continue along the coast to Castellón. Cruise 2,500 ft. El Pinar is a short unpaved strip near the beach: plan a careful approach.",
+        "uk": "**Лист 4 — Папа на скелі.** Учителька з Реуса докладає власний лист — про впертого старого. Папа Бенедикт XIII, Педро де Луна, відмовився зректися титулу, коли Церква обрала іншого папу, і доживав віку в замку Пеньїскола на скелястому півострові над морем. Севільські діти, пише вона, мають знати, що є люди, які не здаються ніколи.\n\nЛусія перетинає пласке зелене віяло дельти Ебро — рисові поля й лагуни, де зимують фламінго, — і йде узбережжям до замку Пеньїскола, збудованого тамплієрами. Звідти рукою подати до ґрунтової смуги Ель-Пінар у Кастельйоні.\n\n*Навігація:* летіть на південь повз Камбрілс і мис Л'Аметлья до дельти Ебро; дельта — заповідник, тож тримайтеся не нижче 2000 футів і не турбуйте птахів. Далі берегом на південь до обнесеного мурами півострова Пеньїскола і вздовж узбережжя до Кастельйона. Крейсерська висота 2500 футів. Ель-Пінар — коротка ґрунтова смуга біля пляжу: готуйте заходження ретельно."
+      }
+    },
+    {
+      "from": "LECN",
+      "to": "LERE",
+      "via": [
+        {
+          "name": { "en": "Sagunto Castle", "uk": "Замок Сагунто" },
+          "lat": 39.6797,
+          "lon": -0.2747
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 5 — The siege.** The Castellón envelope is from twins who love history, and they have written about Saguntum. In 219 BC Hannibal laid siege to this town, an ally of Rome, and its fall started the Second Punic War. The ruins of the fortress still run for almost a kilometre along the ridge above the modern town of Sagunto.\n\nLucía flies down the coast to the long castle on its hill, then turns inland, away from the orange groves and the city of Valencia, climbing over the dry hills to the vineyards of Requena, a wine town of the Valencian highlands.\n\n*Navigation:* follow the coast south from Castellón to Sagunto, where the castle walls crown the hill west of the steelworks and the port. Turn west before Valencia's controlled airspace and follow the A-3 motorway up into the hills. Cruise 4,000 ft; the plateau around Requena lies at about 2,300 ft. Requena's paved runway is short and sits among vineyards.",
+        "uk": "**Лист 5 — Облога.** Конверт із Кастельйона — від близнят, що люблять історію, і пишуть вони про Сагунт. 219 року до н. е. Ганнібал узяв в облогу це місто, союзника Риму, і його падіння розпочало Другу Пунічну війну. Руїни фортеці досі тягнуться майже на кілометр уздовж хребта над сучасним містом Сагунто.\n\nЛусія летить берегом до довгого замку на пагорбі, а тоді повертає вглиб суходолу — геть від апельсинових гаїв і Валенсії — і набирає висоту над сухими пагорбами до виноградників Реквени, винного містечка валенсійського нагір'я.\n\n*Навігація:* від Кастельйона йдіть берегом на південь до Сагунто — мури замку вінчають пагорб на захід від металургійного заводу й порту. Поверніть на захід, не доходячи до контрольованого простору Валенсії, і тримайтеся автостради A-3 угору в пагорби. Крейсерська висота 4000 футів; плато довкола Реквени лежить на висоті близько 2300 футів. Бетонна смуга Реквени коротка й оточена виноградниками."
+      }
+    },
+    {
+      "from": "LERE",
+      "to": "LEMU",
+      "via": [
+        {
+          "name": { "en": "Castle of Almansa", "uk": "Замок Альманса" },
+          "lat": 38.8716,
+          "lon": -1.0934,
+          "q": "Q1049138"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 6 — The castle on the rock.** In Requena a grandmother brings a letter in careful old handwriting. She remembers, she writes, when the mail still came by train and by mule, and she wants the children to know how fast the world has become. Lucía promises to read it aloud in Seville.\n\nThe route runs south across the highlands to Almansa, where a castle sits on a single limestone crag above the town like a crown on a fist. Beyond it the land falls away towards the sea, and Lucía descends to Mutxamel, the general aviation field just inland from Alicante — a city that was a stop on the Latécoère mail line.\n\n*Navigation:* head south over the plateau, following the A-31 motorway towards Almansa; the castle on its crag is easy to spot from 10 miles out. Continue south-east down the valleys towards the coast, keeping clear of Alicante airport's controlled airspace to the south. Cruise 4,500 ft over the high ground. Mutxamel lies north of Alicante among hills; check the circuit side before joining.",
+        "uk": "**Лист 6 — Замок на скелі.** У Реквені бабуся приносить лист, виведений старанним старим почерком. Вона пам'ятає, пише вона, як пошту ще возили потягом і мулами, і хоче, щоб діти знали, яким швидким став світ. Лусія обіцяє прочитати його вголос у Севільї.\n\nМаршрут іде на південь через нагір'я до Альманси, де замок сидить на одинокій вапняковій скелі над містом, мов корона на кулаці. За ним земля спадає до моря, і Лусія знижується до Мучамеля — аеродрому малої авіації трохи вглиб від Аліканте, міста, що було зупинкою поштової лінії Латекоера.\n\n*Навігація:* ідіть на південь над плато вздовж автостради A-31 до Альманси — замок на скелі видно миль за десять. Далі на південний схід долинами до узбережжя, оминаючи контрольований простір аеропорту Аліканте на півдні. Над високогір'ям крейсерська висота 4500 футів. Мучамель лежить на північ від Аліканте серед пагорбів; перевірте бік кола, перш ніж приєднуватися."
+      }
+    },
+    {
+      "from": "LEMU",
+      "to": "LELH",
+      "via": [
+        {
+          "name": { "en": "Murcia Cathedral", "uk": "Собор Мурсії" },
+          "lat": 37.984,
+          "lon": -1.1286,
+          "q": "Q2419290"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 7 — The garden of Europe.** The Alicante children send drawings of palm trees: Elche, just south of here, has the largest palm grove in Europe, planted in the time of the Moors. A boy adds that the date palms are older than his great-great-grandparents.\n\nLucía flies south-west over the huerta, the irrigated orchard plain of the Segura river that feeds half of Europe with lemons and lettuce. Above it rises the baroque tower of Murcia Cathedral, the tallest belfry in the region. Beyond the city she reaches the airfield of Alhama de Murcia under the Sierra de Espuña.\n\n*Navigation:* fly south-west past Elche's palm groves, staying west of Alicante airport and north of the military zones around San Javier and the Mar Menor. Follow the Segura valley to Murcia and circle the cathedral at 2,000 ft or above, then continue south-west along the A-7 motorway to Alhama. Cruise 3,000 ft. The Sierra de Espuña rises to almost 5,000 ft north-west of the field.",
+        "uk": "**Лист 7 — Сад Європи.** Діти з Аліканте надсилають малюнки пальм: Ельче, трохи південніше, має найбільший пальмовий гай Європи, насаджений ще за маврів. Один хлопчик додає, що фінікові пальми старші за його прапрадідусів.\n\nЛусія летить на південний захід над уертою — зрошуваною садовою рівниною річки Сегура, що годує пів Європи лимонами й салатом. Над нею здіймається барокова вежа собору Мурсії, найвища дзвіниця краю. За містом — аеродром Альхама-де-Мурсія під горами Сьєрра-де-Еспунья.\n\n*Навігація:* летіть на південний захід повз пальмові гаї Ельче, на захід від аеропорту Аліканте й на північ від військових зон довкола Сан-Хав'єра й лагуни Мар-Менор. Тримайтеся долини Сегури до Мурсії, обійдіть собор не нижче 2000 футів і далі на південний захід уздовж автостради A-7 до Альхами. Крейсерська висота 3000 футів. На північний захід від аеродрому Сьєрра-де-Еспунья здіймається майже до 5000 футів."
+      }
+    },
+    {
+      "from": "LELH",
+      "to": "XLE002Y",
+      "via": [{ "airport": "XLE0013", "action": "low-pass", "lat": 37.9273, "lon": -1.775 }],
+      "briefing": {
+        "en": "**Letter 8 — The desert of the westerns.** The Murcia letters are full of questions about deserts, and Lucía knows where to find one. South-west of Lorca the land turns bare and red, and around Tabernas lies the driest corner of Europe. In the 1960s film crews came here to shoot westerns, and the badlands stood in for the American frontier; some of the film sets still stand.\n\nShe salutes the little strip at Lorca with a low pass, crosses the Almanzora valley and lands at Gérgal, at the foot of the Sierra de los Filabres. On the ridge above the field the white domes of the Calar Alto observatory catch the sun at more than 2,100 metres.\n\n*Navigation:* fly west along the Guadalentín valley to Lorca and make a low pass along its strip, then head south-west across the hills of the Almanzora and the Filabres. Cruise 6,500 ft over the ridges. Gérgal lies at about 2,500 ft with high ground to the north; expect strong afternoon thermals and gusty winds.",
+        "uk": "**Лист 8 — Пустеля вестернів.** Листи з Мурсії повні запитань про пустелі, і Лусія знає, де їх шукати. На південний захід від Лорки земля стає голою й рудою, а довкола Табернаса лежить найпосушливіший куточок Європи. У 1960-х сюди приїздили знімальні групи робити вестерни, і безплідні яри грали роль американського Дикого Заходу; деякі декорації стоять досі.\n\nВона вітає маленьку смугу в Лорці проходом на малій висоті, перетинає долину Альмансори й сідає в Хергалі, біля підніжжя Сьєрра-де-лос-Філабрес. На хребті над аеродромом білі куполи обсерваторії Калар-Альто ловлять сонце на висоті понад 2100 метрів.\n\n*Навігація:* летіть на захід долиною Гвадалентіну до Лорки й пройдіть над її смугою на малій висоті, тоді на південний захід через пагорби Альмансори й Філабрес. Над хребтами крейсерська висота 6500 футів. Хергаль лежить на висоті близько 2500 футів, на північ від нього — високі гори; чекайте сильних пообідніх термиків і поривчастого вітру."
+      }
+    },
+    {
+      "from": "XLE002Y",
+      "to": "LEAX",
+      "via": [
+        {
+          "name": { "en": "Guadix Cathedral", "uk": "Собор Гуадікса" },
+          "lat": 37.3012,
+          "lon": -3.1363,
+          "q": "Q2942680"
+        },
+        {
+          "name": { "en": "Alhambra", "uk": "Альгамбра" },
+          "lat": 37.1763,
+          "lon": -3.5882,
+          "q": "Q47476"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 9 — The red castle.** Granada's school could not wait for Lucía to land, so a teacher drove the letters to Gérgal. On top is a poem about the Alhambra, the palace-fortress of the Nasrid sultans, whose name comes from the Arabic for \"the red one\". In 1492 the last sultan handed the keys of Granada to Ferdinand and Isabella, and the same year Columbus sailed west.\n\nLucía flies past Guadix, a town where thousands of people still live in cave houses dug into the soft hills, then along the northern foot of the Sierra Nevada to the Alhambra on its ridge above the city. From Granada she crosses the mountains to the coast near Vélez-Málaga.\n\n*Navigation:* fly west over the high plain to Guadix, then follow the A-92 motorway to Granada, keeping well north of the Sierra Nevada, whose peaks rise above 11,000 ft. Pass the Alhambra at 2,000 ft or more above the city, stay clear of Granada airport, then turn south-west through the pass towards the sea. Cruise 7,500 ft until over the coast. Leoni Benabu lies in hilly country: watch the terrain on approach.",
+        "uk": "**Лист 9 — Червоний замок.** Гранадська школа не змогла дочекатися Лусії, тож учитель привіз листи до Хергаля машиною. Згори — вірш про Альгамбру, палац-фортецю насридських султанів, чия назва походить від арабського «червона». 1492 року останній султан передав ключі від Гранади Фердинандові й Ізабеллі, і того ж року Колумб вирушив на захід.\n\nЛусія летить повз Гуадікс — місто, де тисячі людей досі живуть у печерних будинках, вкопаних у м'які пагорби, — а далі вздовж північного підніжжя Сьєрра-Невади до Альгамбри на хребті над містом. З Гранади вона перетинає гори до узбережжя біля Велес-Малаги.\n\n*Навігація:* летіть на захід над високою рівниною до Гуадікса, далі вздовж автостради A-92 до Гранади, тримаючись далеко на північ від Сьєрра-Невади, чиї вершини сягають понад 11 000 футів. Пройдіть повз Альгамбру щонайменше на 2000 футів над містом, оминіть аеропорт Гранади й поверніть на південний захід через перевал до моря. Крейсерська висота 7500 футів, доки не вийдете до узбережжя. Леоні-Бенабу лежить у горбистій місцевості — пильнуйте рельєф на заході."
+      }
+    },
+    {
+      "from": "LEAX",
+      "to": "XLE002P",
+      "via": [
+        {
+          "name": { "en": "Alcazaba of Málaga", "uk": "Алькасаба Малаги" },
+          "lat": 36.7212,
+          "lon": -4.4157,
+          "q": "Q3127243"
+        },
+        {
+          "name": { "en": "Ronda gorge and Puente Nuevo", "uk": "Ущелина Ронди й Новий міст" },
+          "lat": 36.7408,
+          "lon": -5.1658
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 10 — The last stop of the line.** Málaga was the last Spanish stop of the Latécoère route before the mail planes crossed to Africa, and the Málaga children know it: their envelope carries a drawing of a biplane over the sea, heading south. Lucía looks across the water herself before turning inland, as the old pilots never could.\n\nShe passes the Alcazaba, the Moorish fortress above the port, and climbs into the mountains to Ronda, a white town split in two by a gorge more than a hundred metres deep. The Puente Nuevo, finished in the late 18th century, spans it in a single tall stone leap. Beyond lie the hills of the Sierra de Cádiz.\n\n*Navigation:* follow the coast west to Málaga, asking for a transit and staying clear of the airport's final approach, and pass the Alcazaba above the port. Then turn west into the mountains to Ronda. Cruise 6,000 ft over the Serranía de Ronda; pass the gorge at 1,500 ft above the town. The destination is a short paved strip in rolling farmland.",
+        "uk": "**Лист 10 — Остання зупинка лінії.** Малага була останньою іспанською зупинкою лінії Латекоера, звідки поштові літаки перетинали море до Африки, і малазькі діти це знають: на їхньому конверті — біплан над морем, що летить на південь. Лусія й сама дивиться за воду, перш ніж повернути вглиб суходолу, як ніколи не могли старі пілоти.\n\nВона минає Алькасабу — мавританську фортецю над портом — і піднімається в гори до Ронди, білого міста, яке розтинає надвоє ущелина завглибшки понад сто метрів. Новий міст, завершений наприкінці XVIII століття, перекидається через неї одним високим кам'яним стрибком. Далі — пагорби Сьєрра-де-Кадіс.\n\n*Навігація:* ідіть узбережжям на захід до Малаги, запросіть транзит і не перетинайте посадкового курсу аеропорту; пройдіть повз Алькасабу над портом. Тоді на захід у гори до Ронди. Над Серранією-де-Ронда крейсерська висота 6000 футів; повз ущелину — щонайменше 1500 футів над містом. Пункт призначення — коротка бетонна смуга серед хвилястих полів."
+      }
+    },
+    {
+      "from": "XLE002P",
+      "to": "LEJU",
+      "via": [
+        {
+          "name": { "en": "Alcázar of Seville", "uk": "Севільський Алькасар" },
+          "lat": 37.3844,
+          "lon": -5.9912,
+          "q": "Q498261"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 11 — Delivered.** The last leg is short, and the bag on the back seat is now so full that the zip will not close. Seville was the gateway to the Americas for two centuries, and next to its cathedral the General Archive of the Indies keeps the letters and maps of that age. Lucía's bag is smaller, but it is just as full of news from far away.\n\nShe flies north-west over the olive groves and the Guadalquivir plain, circles the Alcázar, the royal palace whose gardens and courtyards grew over a thousand years, and lands at La Juliana west of the river, where the partner school is waiting at the fence. The first letter she hands over is the one in pencil about snow and oranges.\n\n*Navigation:* fly north-west across the farmland towards the Guadalquivir. Seville lies inside controlled airspace: ask for a VFR transit, pass the Alcázar and the cathedral at the height you are given (at least 1,500 ft over the city), then cross the river west to La Juliana. Cruise 2,500 ft. Watch for other light aircraft near the field.",
+        "uk": "**Лист 11 — Доставлено.** Останній етап короткий, а торба на задньому сидінні вже така повна, що блискавка не застібається. Два століття Севілья була брамою до Америк, і поруч із її собором Генеральний архів Індій береже листи й мапи тієї доби. Торба Лусії менша, але так само повна новин здалеку.\n\nВона летить на північний захід над оливковими гаями й рівниною Гвадалквівіру, кружляє над Алькасаром — королівським палацом, чиї сади й подвір'я росли тисячу років, — і сідає в Ла-Хуліані на захід від річки, де біля огорожі вже чекає школа-побратим. Першим вона віддає лист олівцем — про сніг і апельсини.\n\n*Навігація:* летіть на північний захід над полями до Гвадалквівіру. Севілья — у контрольованому просторі: запросіть транзит ПВП, пройдіть повз Алькасар і собор на заданій висоті (над містом щонайменше 1500 футів), тоді перетніть річку на захід до Ла-Хуліани. Крейсерська висота 2500 футів. Біля аеродрому пильнуйте інші легкі літаки."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/A%C3%A9ropostale",
+    "https://en.wikipedia.org/wiki/Siege_of_Saguntum",
+    "https://en.wikipedia.org/wiki/Antipope_Benedict_XIII",
+    "https://en.wikipedia.org/wiki/Puente_Nuevo"
+  ]
+}

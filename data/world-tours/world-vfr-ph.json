@@ -1,0 +1,221 @@
+{
+  "id": "world-vfr-ph",
+  "countries": ["PH"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Philippines: The Ring of Fire Rounds",
+    "uk": "Філіппіни: Обхід Вогняного кільця"
+  },
+  "summary": {
+    "en": "A volcanologist flies her own aircraft from volcano to volcano to service the monitoring stations before the typhoon season. Twelve legs from the plains of Luzon past Pinatubo, Taal and Mayon, across the Visayan islands to Kanlaon and the fire island of Camiguin.",
+    "uk": "Вулканологиня на власному літаку облітає вулкан за вулканом, щоб обслужити станції спостереження до сезону тайфунів. Дванадцять етапів від рівнин Лусону повз Пінатубо, Тааль і Майон, через Вісайські острови до Канлаона й вогняного острова Камігин."
+  },
+  "story": {
+    "en": "The Philippines lie on the Pacific Ring of Fire, and more than twenty of their volcanoes are counted as active. Each one is watched: seismometers in the forest, gas sensors on the crater rim, GPS stations that feel the ground swell by a few millimetres. Before every typhoon season someone has to visit them, change batteries, clean solar panels and bring back the data cards.\n\nDr. Isabel Reyes has done this round for eleven years. Her colleagues travel by bus and boat, but Isabel learned to fly in Pampanga as a teenager, in the shadow of Pinatubo, and she does the round in a rented four-seater with the back seats full of cases and cables. It takes her two weeks and twelve landings, from the rice plains north of Manila to the island of Camiguin off Mindanao.\n\nShe calls it *the rounds*, like a doctor visiting patients. Pinatubo, which blew its top in 1991 and is now a quiet turquoise lake. Taal, the volcano island inside a lake, which woke up in January 2020. Mayon, the perfect cone that buried a town in 1814. Bulusan, Kanlaon, Hibok-Hibok — each has a character, and each briefing in her notebook starts with the patient's history.\n\nThis is island flying: short sea crossings, coastal airstrips, mountains that make their own weather and afternoon thunderstorms in the wet season. Never fly over a crater — the volcanoes are passed beside, at a respectful distance — and check the volcano bulletins before you go. Follow Isabel's rounds station by station, and bring the data home.",
+    "uk": "Філіппіни лежать на Тихоокеанському вогняному кільці, і понад двадцять їхніх вулканів вважаються активними. За кожним стежать: сейсмометри в лісі, газові датчики на краю кратера, GPS-станції, що відчувають, як земля здіймається на кілька міліметрів. Перед кожним сезоном тайфунів хтось мусить їх обійти: замінити акумулятори, почистити сонячні панелі й забрати картки з даними.\n\nДоктор Ізабель Рейєс робить цей обхід уже одинадцять років. Її колеги їздять автобусами й човнами, але Ізабель ще підлітком навчилася літати в Пампанзі, в тіні Пінатубо, і робить обхід на орендованому чотиримісному літаку із задніми сидіннями, заваленими кофрами й кабелями. Це забирає два тижні й дванадцять посадок — від рисових рівнин на північ від Маніли до острова Камігин біля Мінданао.\n\nВона називає це *обходом*, як лікар, що відвідує пацієнтів. Пінатубо, що 1991 року знесло собі верхівку, а тепер стало тихим бірюзовим озером. Тааль — вулканічний острів посеред озера, що прокинувся в січні 2020-го. Майон, досконалий конус, що 1814 року поховав містечко. Булусан, Канлаон, Хібок-Хібок — кожен має свій характер, і кожен запис у її нотатнику починається з історії хвороби.\n\nЦе острівні польоти: короткі перельоти над морем, прибережні смуги, гори, що самі творять собі погоду, і пообідні грози в сезон дощів. Ніколи не літайте над кратером — вулкани минають збоку, на шанобливій відстані, — і перед вильотом перевіряйте вулканологічні бюлетені. Пройдіть обхід Ізабель станція за станцією й привезіть дані додому."
+  },
+  "legs": [
+    {
+      "from": "RPUX",
+      "to": "RPUI",
+      "via": [
+        {
+          "name": { "en": "Mount Arayat", "uk": "Гора Араят" },
+          "lat": 15.2,
+          "lon": 120.742,
+          "q": "Q626809"
+        },
+        {
+          "name": { "en": "Mount Pinatubo", "uk": "Пінатубо" },
+          "lat": 15.13,
+          "lon": 120.35,
+          "q": "Q1451"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 1 — The mountain that blew its top.** Isabel loads the cases at Plaridel, a small field north of Manila, and flies over the Pampanga plain, where the lone cone of Mount Arayat rises from the rice fields like an island; in local legend it is the home of the goddess Mariang Sinukuan. Then the real patient: Pinatubo. In June 1991 it produced the second-largest volcanic eruption of the twentieth century, after centuries of silence; ash fell across the region and the summit collapsed into a caldera. Today a turquoise lake fills it. Isabel checks the station on the rim, then crosses the Zambales mountains to the coast at Iba.\n\n*Navigation:* depart north-west across the plain to Mount Arayat and pass it on its south side. Continue west, remaining clear of Clark's airspace, to Pinatubo; view the crater lake from its eastern side at no less than 7,000 ft and do not overfly the caldera. Cross the Zambales range (ridges about 5,000 ft) to Iba on the coast. Iba has a short paved runway (about 900 m) close to the sea.",
+        "uk": "**Станція 1 — Гора, що знесла собі верхівку.** Ізабель вантажить кофри в Пларіделі, невеликому аеродромі на північ від Маніли, і летить над рівниною Пампанги, де посеред рисових полів, мов острів, здіймається самотній конус гори Араят; за місцевою легендою, там живе богиня Маріанг Сінукуан. А тоді справжній пацієнт — Пінатубо. У червні 1991 року після століть тиші він дав друге за силою виверження XX століття; попіл укрив увесь край, а вершина обвалилася в кальдеру. Сьогодні її заповнює бірюзове озеро. Ізабель перевіряє станцію на краю кратера, а тоді перетинає гори Самбалес до узбережжя біля Іби.\n\n*Навігація:* вилітайте на північний захід над рівниною до гори Араят і минайте її з півдня. Далі на захід, оминаючи простір Кларка, до Пінатубо; оглядайте кратерне озеро зі східного боку не нижче 7000 футів і не пролітайте над кальдерою. Перетніть хребет Самбалес (вершини близько 5000 футів) до Іби на узбережжі. Смуга Іби коротка (близько 900 м), з твердим покриттям, біля самого моря."
+      }
+    },
+    {
+      "from": "RPUI",
+      "to": "RPLU",
+      "via": [
+        {
+          "name": { "en": "Mount Mariveles", "uk": "Гора Маривелес" },
+          "lat": 14.506,
+          "lon": 120.5,
+          "q": "Q1161733"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 2 — The sleeping guardian.** South along the Zambales coast, past white beaches and fishing boats, lies the Bataan peninsula, made of two old volcanoes. The southern one, Mariveles, guards the entrance to Manila Bay beside the island of Corregidor. It has been quiet for a very long time, and Isabel's station here is a reference point: a volcano that does nothing, against which the restless ones are measured. From the tip of Bataan she crosses the open water to the island of Lubang, off the north-western corner of Mindoro.\n\n*Navigation:* follow the coast south from Iba at 2,500 ft, staying offshore of the ridges. Pass Mariveles on its western side and keep clear of the Manila control zone to the east. From the southern tip of Bataan cross about 40 NM of open water south-west to Lubang — check the weather and carry life jackets. Lubang's paved runway lies near the north coast of the island.",
+        "uk": "**Станція 2 — Сплячий вартовий.** На південь уздовж узбережжя Самбалесу, повз білі пляжі й рибальські човни, лежить півострів Батаан, складений із двох старих вулканів. Південний, Маривелес, стереже вхід до Манільської затоки поруч з островом Коррехідор. Він мовчить уже дуже давно, і станція Ізабель тут — точка відліку: вулкан, що нічого не робить, із яким порівнюють неспокійних. З краю Батаана вона перелітає відкрите море до острова Лубанг біля північно-західного кута Міндоро.\n\n*Навігація:* ідіть уздовж узбережжя на південь від Іби на 2500 футах, тримаючись над морем, осторонь хребтів. Минайте Маривелес із заходу й тримайтеся осторонь Манільської контрольованої зони на сході. З південного краю Батаана перелетіть близько 40 миль відкритого моря на південний захід до Лубанга — перевірте погоду й візьміть рятувальні жилети. Смуга Лубанга з твердим покриттям лежить біля північного берега острова."
+      }
+    },
+    {
+      "from": "RPLU",
+      "to": "RPUL",
+      "via": [
+        {
+          "name": { "en": "Taal Volcano", "uk": "Вулкан Тааль" },
+          "lat": 14.01,
+          "lon": 120.9975,
+          "q": "Q818475"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 3 — The island in the lake.** Taal is Isabel's most demanding patient. It is a volcano island inside a lake that itself fills a great caldera, and on the island there is a crater lake with a small island of its own. Taal is among the most active volcanoes in the country: an eruption in 1911 killed more than a thousand people, and in January 2020 it woke again with a tall column of ash that closed Manila's airport. The stations here are the densest network of her rounds, and she checks the alert level before she even starts the engine.\n\n*Navigation:* cross the water east from Lubang to the coast of Batangas at 3,500 ft. Approach Taal Lake from the west and view the volcano island from the lake shore — never overfly the island; observe any exclusion zone announced in the volcano bulletin. Continue east to Lipa. Fernando Air Base is a military field with a paved runway: arrange your arrival in advance.",
+        "uk": "**Станція 3 — Острів в озері.** Тааль — найвибагливіший пацієнт Ізабель. Це вулканічний острів посеред озера, яке саме заповнює велику кальдеру, а на острові є кратерне озеро з власним маленьким острівцем. Тааль — один із найактивніших вулканів країни: виверження 1911 року забрало понад тисячу життів, а в січні 2020-го він знову прокинувся високою колоною попелу, що закрила аеропорт Маніли. Станції тут — найщільніша мережа всього обходу, і рівень небезпеки Ізабель перевіряє ще до запуску двигуна.\n\n*Навігація:* перелетіть море на схід від Лубанга до узбережжя Батангаса на 3500 футах. Підходьте до озера Тааль із заходу й оглядайте вулканічний острів із берега озера — ніколи не летіть над островом; дотримуйтеся зони відчуження, оголошеної у вулканологічному бюлетені. Далі на схід до Ліпи. Авіабаза Фернандо — військовий аеродром зі смугою з твердим покриттям: домовтеся про прибуття заздалегідь."
+      }
+    },
+    {
+      "from": "RPUL",
+      "to": "RPUW",
+      "via": [
+        {
+          "name": { "en": "Mount Banahaw", "uk": "Гора Банахао" },
+          "lat": 14.0667,
+          "lon": 121.4833,
+          "q": "Q806074"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 4 — The holy mountain.** East of Lipa stands Mount Banahaw, a forested volcano held sacred by many Filipinos; pilgrims climb its slopes in Holy Week to pray at springs and caves. Its last eruption was centuries ago, but its neighbours on the Laguna volcanic field are watched together, and Isabel's station sits in the coconut groves on its southern foot. Then she heads south over Tayabas Bay to the heart-shaped island of Marinduque, famous for its Holy Week Moriones festival with masked Roman soldiers parading through the towns.\n\n*Navigation:* fly east from Lipa over coconut country and pass Mount Banahaw on its south side — the summit is about 7,000 ft, cruise 3,500 ft and keep a good distance from the slopes. Then turn south-east across Tayabas Bay (about 30 NM of water) to Marinduque. The paved runway lies near the coast on the island's west side.",
+        "uk": "**Станція 4 — Свята гора.** На схід від Ліпи стоїть гора Банахао — заліснений вулкан, який багато філіппінців вважають святим; на Страсному тижні паломники піднімаються її схилами молитися біля джерел і печер. Востаннє вона вивергалася століття тому, але за вулканами Лагунського поля стежать разом, і станція Ізабель стоїть серед кокосових гаїв біля її південного підніжжя. Потім вона бере на південь над затокою Таябас до острова Мариндуке, схожого на серце, — він славиться святом Моріонес на Страсному тижні, коли вулицями містечок крокують римські вояки в масках.\n\n*Навігація:* летіть на схід від Ліпи над кокосовим краєм і минайте гору Банахао з півдня — вершина близько 7000 футів, крейсерська 3500 і тримайтеся подалі від схилів. Далі поверніть на південний схід через затоку Таябас (близько 30 миль над водою) до Мариндуке. Смуга з твердим покриттям лежить біля узбережжя на західному боці острова."
+      }
+    },
+    {
+      "from": "RPUW",
+      "to": "RPUN",
+      "via": [
+        {
+          "name": { "en": "Mount Isarog", "uk": "Гора Ісарог" },
+          "lat": 13.6592,
+          "lon": 123.3733,
+          "q": "Q1673747"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 5 — The green giant of Bicol.** The longest sea crossing of the rounds takes Isabel east over the Bondoc peninsula and Ragay Gulf into the Bicol region. Mount Isarog rises above the city of Naga, a broad volcano covered with some of the last old forest of southern Luzon and protected as a natural park. It shows no signs of recent activity, but it is big and close to a large city, so it has its own station. Isabel flies around its western slopes to see the clouds pouring over the ridge and lands at Naga.\n\n*Navigation:* depart Marinduque eastbound, cross the Bondoc peninsula and Ragay Gulf at 4,500 ft. Coastline and islands give good references. Approach Naga from the west and pass Isarog on its western side only for a view — the summit is about 6,500 ft and often in cloud. Naga's paved runway lies east of the city at the foot of the mountain.",
+        "uk": "**Станція 5 — Зелений велетень Біколу.** Найдовший морський переліт обходу веде Ізабель на схід над півостровом Бондок і затокою Рагай до регіону Бікол. Над містом Нага здіймається гора Ісарог — широкий вулкан, укритий одним із останніх старих лісів південного Лусону й захищений як природний парк. Ознак недавньої активності вона не виявляє, але гора велика й стоїть біля великого міста, тож має власну станцію. Ізабель облітає її західні схили, щоб побачити, як хмари переливаються через хребет, і сідає в Назі.\n\n*Навігація:* вилітайте з Мариндуке на схід, перетніть півострів Бондок і затоку Рагай на 4500 футах. Берегова лінія й острови дають добрі орієнтири. Підходьте до Наги із заходу й минайте Ісарог із західного боку лише для огляду — вершина близько 6500 футів і часто в хмарах. Смуга Наги з твердим покриттям лежить на схід від міста біля підніжжя гори."
+      }
+    },
+    {
+      "from": "RPUN",
+      "to": "RPUV",
+      "via": [
+        {
+          "name": { "en": "Lake Buhi", "uk": "Озеро Бухі" },
+          "lat": 13.45,
+          "lon": 123.5167,
+          "q": "Q1002637"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 6 — The lake of the smallest fish.** Lake Buhi lies at the foot of Mount Iriga, held there by an old volcanic landslide; it is famous for the sinarapan, one of the smallest fish in the world that people catch for food. Isabel's station measures the slope of Iriga above it. Then out over the Pacific side: Catanduanes, an island facing the open ocean, the first land many typhoons hit. Its people call it the land of the howling winds. Here Isabel's work is different — a weather station, not a volcano, and she shares it with the typhoon forecasters.\n\n*Navigation:* fly south-east from Naga past Mount Iriga to Lake Buhi at 3,500 ft, keeping clear of the slopes. Then head east over the coast and Maqueda Channel (about 20 NM of water) to Catanduanes. Virac's paved runway lies near the south coast of the island; expect gusty easterly winds.",
+        "uk": "**Станція 6 — Озеро найменшої рибки.** Озеро Бухі лежить біля підніжжя гори Ірига, утримане там давнім вулканічним зсувом; воно славиться сінарапаном — однією з найменших у світі рибок, яку люди ловлять на їжу. Станція Ізабель вимірює схил Іриги над озером. Потім — на тихоокеанський бік: Катандуанес, острів, повернутий до відкритого океану, перша земля, в яку б'ють багато тайфунів. Його мешканці звуть його краєм завиваючих вітрів. Тут робота Ізабель інша — метеостанція, а не вулкан, і вона ділить її з синоптиками, що стежать за тайфунами.\n\n*Навігація:* летіть на південний схід від Наги повз гору Ірига до озера Бухі на 3500 футах, тримаючись подалі від схилів. Далі на схід над узбережжям і протокою Македа (близько 20 миль над водою) до Катандуанеса. Смуга Вірака з твердим покриттям лежить біля південного берега острова; чекайте поривчастого східного вітру."
+      }
+    },
+    {
+      "from": "RPUV",
+      "to": "XRP0042",
+      "via": [
+        {
+          "name": { "en": "Mayon Volcano", "uk": "Вулкан Майон" },
+          "lat": 13.2567,
+          "lon": 123.685,
+          "q": "Q1484"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 7 — The perfect cone.** Mayon is the most famous volcano of the Philippines and its most active: an almost perfect cone rising straight from the coastal plain of Albay. On 1 February 1814 it buried the town of Cagsawa under its flows; the old church tower still stands among the fields as a memorial. Isabel's stations ring the mountain, and she lands at the new Bicol International Airport south of it, with the cone filling the windscreen on final. She once told a student that Mayon never looks the same twice: sometimes a plume, sometimes a cap of cloud, sometimes perfectly clear.\n\n*Navigation:* cross back from Catanduanes west-south-west over Lagonoy Gulf at 4,500 ft. Pass Mayon on its north-eastern side at a good distance — the summit is about 8,100 ft; never overfly the crater and respect the permanent danger zone around it. Continue round the volcano's eastern foot to Bicol International at Daraga. Long paved runway; contact the tower early.",
+        "uk": "**Станція 7 — Досконалий конус.** Майон — найвідоміший вулкан Філіппін і найактивніший: майже досконалий конус, що здіймається просто з прибережної рівнини Албаю. 1 лютого 1814 року він поховав під своїми потоками містечко Кагсава; стара церковна дзвіниця досі стоїть серед полів як пам'ятник. Станції Ізабель оточують гору кільцем, і вона сідає в новому міжнародному аеропорту Бікол на південь від неї, а на прямій конус заповнює все лобове скло. Якось вона сказала студентові, що Майон ніколи не буває однаковим: то шлейф, то хмарна шапка, то цілковито ясне небо.\n\n*Навігація:* перелетіть із Катандуанеса назад на захід-південний захід над затокою Лагоной на 4500 футах. Минайте Майон із північно-східного боку на добрій відстані — вершина близько 8100 футів; ніколи не летіть над кратером і поважайте постійну небезпечну зону довкола нього. Обійдіть східне підніжжя вулкана до аеропорту Бікол біля Дараги. Довга смуга з твердим покриттям; виходьте на зв'язок із вежею заздалегідь."
+      }
+    },
+    {
+      "from": "XRP0042",
+      "to": "RPVF",
+      "via": [
+        {
+          "name": { "en": "Mount Bulusan", "uk": "Вулкан Булусан" },
+          "lat": 12.77,
+          "lon": 124.05,
+          "q": "Q473435"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 8 — The restless neighbour.** At the very southern tip of Luzon stands Bulusan, a smaller and less famous volcano than Mayon but a restless one, with frequent steam and ash bursts. A crater lake lies in the forest on its flank. Isabel's station there is a gas sensor that often needs cleaning. Then she leaves Luzon behind and crosses the San Bernardino Strait, where the Pacific pours into the inland seas, to the island of Samar and the town of Catarman on its northern coast.\n\n*Navigation:* fly south-east from Daraga along the Sorsogon peninsula at 4,500 ft. Pass Bulusan well to its west and south — summit about 5,100 ft, never overfly. From the southern tip cross the San Bernardino Strait (about 15 NM of water, often turbulent) to northern Samar. Catarman's paved runway lies near the north coast.",
+        "uk": "**Станція 8 — Неспокійний сусід.** На самому південному кінчику Лусону стоїть Булусан — менший і не такий славетний вулкан, як Майон, але неспокійний, із частими викидами пари й попелу. На його схилі в лісі лежить кратерне озеро. Станція Ізабель тут — газовий датчик, який часто доводиться чистити. Потім вона залишає Лусон позаду й перетинає протоку Сан-Бернардіно, де Тихий океан уливається у внутрішні моря, до острова Самар і містечка Катарман на його північному узбережжі.\n\n*Навігація:* летіть на південний схід від Дараги вздовж півострова Сорсогон на 4500 футах. Минайте Булусан далеко на захід і південь від нього — вершина близько 5100 футів, ніколи не летіть над нею. З південного краю перелетіть протоку Сан-Бернардіно (близько 15 миль над водою, часто турбулентно) до північного Самару. Смуга Катармана з твердим покриттям лежить біля північного берега."
+      }
+    },
+    {
+      "from": "RPVF",
+      "to": "RPVO",
+      "via": [{ "airport": "RPVQ", "action": "low-pass", "lat": 11.5159, "lon": 124.429 }],
+      "briefing": {
+        "en": "**Station 9 — The volcanic island.** South from Catarman lies Biliran, a small island built by volcanoes, with hot springs, waterfalls and steep green peaks. It has had no confirmed eruption in modern times, but steam vents still breathe on its slopes and Isabel checks a seismometer there every year. She salutes its little airstrip with a low pass and continues to Ormoc on Leyte, a port town in a bay between mountains, where the next case of instruments is waiting at the airport.\n\n*Navigation:* fly south-south-west from Catarman over the hills of western Samar and the Samar Sea at 3,500 ft. Make a low pass along Biliran's runway on the island's south side, then continue south along the west coast of Leyte to Ormoc Bay. Ormoc's paved runway lies at the head of the bay with mountains to the east.",
+        "uk": "**Станція 9 — Вулканічний острів.** На південь від Катармана лежить Біліран — невеликий острів, збудований вулканами, з гарячими джерелами, водоспадами й крутими зеленими вершинами. Підтверджених вивержень за сучасної доби на ньому не було, але на схилах досі дихають парові отвори, і Ізабель щороку перевіряє тут сейсмометр. Вона вітає його маленьку смугу проходом на малій висоті й летить далі до Ормока на Лейте — портового містечка в затоці між горами, де в аеропорту на неї чекає наступний кофр із приладами.\n\n*Навігація:* летіть на південь-південний захід від Катармана над пагорбами західного Самару й Самарським морем на 3500 футах. Пройдіть на малій висоті вздовж смуги Біліраня на південному боці острова, далі на південь уздовж західного берега Лейте до затоки Ормок. Смуга Ормока з твердим покриттям лежить у вершині затоки, на сході — гори."
+      }
+    },
+    {
+      "from": "RPVO",
+      "to": "RPVB",
+      "via": [{ "airport": "XRP001K", "action": "low-pass", "lat": 10.6599, "lon": 124.3701 }],
+      "briefing": {
+        "en": "**Station 10 — Across the Visayan Sea.** This leg has no volcano at all, only islands. Isabel crosses to the Camotes, a scatter of low coral islands with white beaches, flies over the long mountain spine of Cebu and the Tañon Strait, and lands at Bacolod on Negros, the sugar island. Ahead, on the horizon, a great dark mountain stands in a hat of cloud: Kanlaon, tomorrow's patient. At the hotel she spreads the data cards on the bed and finds that the Taal station has recorded a small swarm of earthquakes; she sends the file to Manila before dinner.\n\n*Navigation:* depart Ormoc westbound over the Camotes Sea at 3,500 ft and make a low pass along the Camotes airstrip. Continue west across Cebu island — the central ridge rises to about 3,000 ft, climb to 4,500 ft — and the Tañon Strait to Negros. Contact Bacolod-Silay early; the airport lies north-east of Bacolod on the coastal plain.",
+        "uk": "**Станція 10 — Через Вісайське море.** На цьому етапі вулканів немає зовсім, самі острови. Ізабель перелітає до Камотес — розсипу низьких коралових островів із білими пляжами, — пролітає над довгим гірським хребтом Себу й протокою Таньйон і сідає в Баколоді на Негросі, цукровому острові. Попереду на обрії в хмарному капелюсі стоїть велика темна гора — Канлаон, завтрашній пацієнт. У готелі Ізабель розкладає картки з даними на ліжку й бачить, що станція на Таалі записала невеликий рій землетрусів; вона надсилає файл до Маніли ще до вечері.\n\n*Навігація:* вилітайте з Ормока на захід над морем Камотес на 3500 футах і пройдіть на малій висоті вздовж смуги Камотес. Далі на захід через острів Себу — центральний хребет сягає близько 3000 футів, наберіть 4500 — і протоку Таньйон до Негроса. Виходьте на зв'язок із Баколод-Силай заздалегідь; аеропорт лежить на північний схід від Баколода на прибережній рівнині."
+      }
+    },
+    {
+      "from": "RPVB",
+      "to": "RPVD",
+      "via": [
+        {
+          "name": { "en": "Kanlaon Volcano", "uk": "Вулкан Канлаон" },
+          "lat": 10.4119,
+          "lon": 123.1319,
+          "q": "Q1723814"
+        },
+        {
+          "name": {
+            "en": "Mount Talinis (Cuernos de Negros)",
+            "uk": "Гора Талініс (Куернос-де-Негрос)"
+          },
+          "lat": 9.25,
+          "lon": 123.1667,
+          "q": "Q1143188"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 11 — The highest in the Visayas.** Kanlaon, at about 2,465 metres, is the highest mountain in the central islands and one of the most active volcanoes in the country, known for sudden explosive bursts. Its slopes are covered with forest and sugar cane, and its stations are among the hardest of the rounds to reach on foot. Isabel flies its western side, reads the plume, and then follows the spine of Negros south to the twin peaks of Mount Talinis, the Horns of Negros, above the university town of Dumaguete.\n\n*Navigation:* fly south from Bacolod along the plain and pass Kanlaon on its western side at least 4 NM from the summit — check the bulletin for its current danger zone. Cruise 5,500 ft over the central ridge, passing Talinis on its eastern side, and descend to Dumaguete on the coast. Dumaguete's paved runway is close to the sea with the mountain behind.",
+        "uk": "**Станція 11 — Найвищий у Вісаях.** Канлаон, заввишки близько 2465 метрів, — найвища гора центральних островів і один із найактивніших вулканів країни, відомий раптовими вибуховими викидами. Його схили вкриті лісом і цукровою тростиною, а його станції — одні з найважчих для пішого доступу за весь обхід. Ізабель летить уздовж його західного боку, читає шлейф, а тоді йде хребтом Негроса на південь до двох вершин гори Талініс, «Рогів Негроса», над університетським містом Думагете.\n\n*Навігація:* летіть на південь від Баколода над рівниною й минайте Канлаон із заходу щонайменше за 4 милі від вершини — перевірте в бюлетені його поточну небезпечну зону. Крейсерська 5500 футів над центральним хребтом, минайте Талініс зі сходу й знижуйтеся до Думагете на узбережжі. Смуга Думагете з твердим покриттям біля самого моря, позаду — гора."
+      }
+    },
+    {
+      "from": "RPVD",
+      "to": "RPMH",
+      "via": [
+        { "airport": "RPVZ", "action": "low-pass", "lat": 9.2105, "lon": 123.4711 },
+        {
+          "name": { "en": "Mount Hibok-Hibok", "uk": "Вулкан Хібок-Хібок" },
+          "lat": 9.2006,
+          "lon": 124.6681,
+          "q": "Q1319819"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 12 — The island born of fire.** The last leg is a sea crossing to the most beautiful patient of all. Isabel passes Siquijor, the small island of healers and folk legends, with a low pass, and then flies across the Bohol Sea to Camiguin, an island off the north coast of Mindanao that is made entirely of volcanoes. Its highest, Hibok-Hibok, erupted in 1951 with deadly glowing avalanches, and that disaster helped start serious volcano monitoring in the Philippines. Isabel lands, changes the last battery, and sits by the sea with the data cards in her pocket. The rounds are done until next year.\n\n*Navigation:* depart Dumaguete eastbound, make a low pass along Siquijor's runway, then cross the Bohol Sea east (about 60 NM over open water — carry life jackets and check the weather) to Camiguin. Pass Hibok-Hibok on its western side, staying clear of the summit, and land at Camiguin on the north coast. Paved runway between the sea and the mountains.",
+        "uk": "**Станція 12 — Острів, народжений вогнем.** Останній етап — переліт морем до найгарнішого пацієнта з усіх. Ізабель вітає проходом на малій висоті Сікіхор, маленький острів цілителів і народних легенд, а потім перелітає море Бохоль до Камігина — острова біля північного берега Мінданао, повністю складеного з вулканів. Найвищий із них, Хібок-Хібок, 1951 року вибухнув смертоносними розпеченими лавинами, і ця катастрофа допомогла започаткувати на Філіппінах справжні спостереження за вулканами. Ізабель сідає, міняє останній акумулятор і сидить біля моря з картками даних у кишені. Обхід завершено до наступного року.\n\n*Навігація:* вилітайте з Думагете на схід, пройдіть на малій висоті вздовж смуги Сікіхора, далі перелетіть море Бохоль на схід (близько 60 миль над відкритою водою — візьміть рятувальні жилети й перевірте погоду) до Камігина. Минайте Хібок-Хібок із заходу, осторонь вершини, і сідайте в Камігині на північному узбережжі. Смуга з твердим покриттям між морем і горами."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1991_eruption_of_Mount_Pinatubo",
+    "https://en.wikipedia.org/wiki/Taal_Volcano",
+    "https://en.wikipedia.org/wiki/Mayon",
+    "https://en.wikipedia.org/wiki/Mount_Hibok-Hibok"
+  ]
+}

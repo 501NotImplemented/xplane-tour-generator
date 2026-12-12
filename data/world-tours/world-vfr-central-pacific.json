@@ -1,0 +1,133 @@
+{
+  "id": "world-vfr-central-pacific",
+  "countries": ["NR", "KI", "TV"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Nauru, Kiribati, Tuvalu: Grandmother's Long Way Home",
+    "uk": "Науру, Кірибаті, Тувалу: Бабусин довгий шлях додому"
+  },
+  "summary": {
+    "en": "Grandmother Losa has lived on Nauru for fifty years, and now she wants to go home to Funafuti for her granddaughter's wedding — but only the long way, through every Gilbert island she remembers from her youth. Her grandson, a young island pilot, flies her across the equator twice and down the whole chain of Kiribati to Tuvalu.",
+    "uk": "Бабуся Лоса п'ятдесят років прожила на Науру, а тепер хоче повернутися на Фунафуті на весілля онуки — але тільки довгим шляхом, через усі острови Гілберта, які пам'ятає з юності. Її онук, молодий острівний пілот, везе її двічі через екватор і вздовж усього ланцюга Кірибаті до Тувалу."
+  },
+  "story": {
+    "en": "Losa Tefaga was born on Funafuti, in the days when Tuvalu was still called the Ellice Islands and was governed together with the Gilberts. As a girl she followed her father, a schoolteacher, from island to island through the Gilbert group; as a young woman she went to Nauru, where her husband worked in the phosphate industry, and she stayed for fifty years. She speaks Tuvaluan, Gilbertese and English, cooks the best breadfruit on Nauru, and has never once been in a small aeroplane.\n\nNow her granddaughter is getting married on Funafuti, and Losa has made up her mind. She will not take the scheduled flight. She wants to see the islands again, one by one, the way she remembers them: the maneaba meeting houses, the lagoons, the friends of her youth and their grandchildren. The only person in the family who can make that happen is her grandson Ioane, twenty-six, who flies a single-engine turboprop for an island charter company and has just been given a week off.\n\nThe route is long and almost all of it is water. From Nauru past Banaba, the lonely phosphate island, to Tarawa; north to Marakei and Makin, where the Gilbert chain begins; then south island by island — Maiana, Aranuka, Abemama, Nonouti, the Tabiteueas, Onotoa, Beru, Nikunau — across the equator and down to Arorae at the southern end. And then the last big crossing, past the northern atolls of Tuvalu, to Funafuti.\n\nEach leg is a day of the journey. Fly them in order, read what Losa remembers, keep an eye on the fuel, and deliver your passenger to the wedding on time.",
+    "uk": "Лоса Тефаґа народилася на Фунафуті тоді, коли Тувалу ще звалося островами Елліс і ними правили разом з островами Гілберта. Дівчинкою вона мандрувала за батьком-учителем з острова на острів групи Гілберта; молодою жінкою поїхала на Науру, де її чоловік працював на фосфатах, — і лишилася там на п'ятдесят років. Вона говорить тувалуською, кірибатською та англійською, пече найкращий хлібний плід на Науру і жодного разу не сиділа в малому літаку.\n\nТепер її онука виходить заміж на Фунафуті, і Лоса все вирішила. Рейсовим літаком вона не полетить. Вона хоче знову побачити острови, один за одним, такими, якими їх пам'ятає: манеаби — громадські доми, лагуни, друзів юності та їхніх онуків. Єдиний у родині, хто може це влаштувати, — онук Іоане, двадцяти шести років, що літає на одномоторному турбогвинтовому літаку острівної чартерної компанії й щойно дістав тиждень відпустки.\n\nМаршрут довгий і майже весь над водою. З Науру повз Банабу, самотній фосфатний острів, до Тарави; на північ до Маракеї й Макіна, де починається ланцюг Гілберта; далі на південь, острів за островом — Маяна, Аранука, Абемама, Нонуті, обидві Табітеуеа, Онотоа, Беру, Нікунау — через екватор і вниз до Ароре на південному краю. А тоді останній великий переліт повз північні атоли Тувалу до Фунафуті.\n\nКожен етап — день подорожі. Пролетіть їх по черзі, слухайте Лосині спогади, стежте за пальним і доставте пасажирку на весілля вчасно."
+  },
+  "legs": [
+    {
+      "from": "ANYN",
+      "to": "NGTA",
+      "via": [
+        {
+          "name": { "en": "Buada Lagoon", "uk": "Лагуна Буада" },
+          "lat": -0.5351,
+          "lon": 166.9223,
+          "q": "Q997345"
+        },
+        {
+          "name": { "en": "Banaba Island", "uk": "Острів Банаба" },
+          "lat": -0.8594,
+          "lon": 169.5369,
+          "q": "Q271901"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1 — Farewell to the rock.** Nauru is one of the smallest countries in the world, a single raised island of coral and phosphate only about twenty kilometres around. Before setting course, Ioane flies a slow circle so his grandmother can say goodbye: the ring road along the coast, the grey pinnacles of the mined-out plateau, and in the south-west the small green pool of Buada Lagoon among palms, the only real lake on the island.\n\nThe first leg is the longest of the tour. Banaba, about 160 NM east, is Nauru's twin: another lonely raised island that was mined for phosphate through much of the twentieth century. Losa remembers it from the deck of a ship. From there it is another long stretch of ocean, across the equator, to Tarawa, the capital of Kiribati.\n\n*Navigation:* depart Nauru, circle Buada Lagoon, then fly east over open ocean to Banaba and on to the north-east to South Tarawa. Cruise 8,000–10,000 ft, plan fuel with a generous reserve and check the weather at Tarawa before leaving. Bonriki has a long paved runway at the eastern end of the atoll.",
+        "uk": "**День 1 — Прощання зі скелею.** Науру — одна з найменших країн світу: один піднятий острів із корала й фосфатів, лише двадцять кілометрів по колу. Перш ніж лягти на курс, Іоане робить повільне коло, щоб бабуся могла попрощатися: кільцева дорога вздовж берега, сірі скелясті шпилі вибраного копальнями плато, а на південному заході — маленьке зелене плесо лагуни Буада серед пальм, єдине справжнє озеро острова.\n\nПерший етап — найдовший у турі. Банаба, за 160 миль на схід, — близнюк Науру: ще один самотній піднятий острів, де фосфати добували більшу частину двадцятого століття. Лоса пам'ятає його з палуби корабля. Звідти — ще довгий відтинок океану, через екватор, до Тарави, столиці Кірибаті.\n\n*Навігація:* злітайте з Науру, обійдіть колом лагуну Буада, тоді летіть на схід над відкритим океаном до Банаби й далі на північний схід до Південної Тарави. Крейсерська висота 8000–10 000 футів; плануйте пальне з великим запасом і перед вильотом перевірте погоду в Тараві. Боніркі має довгу смугу з покриттям на східному кінці атола."
+      }
+    },
+    {
+      "from": "NGTA",
+      "to": "NGMK",
+      "via": [{ "airport": "NGAB", "action": "low-pass", "lat": 1.7991, "lon": 173.0404 }],
+      "briefing": {
+        "en": "**Day 2 — Mauri, Tarawa.** The morning in Tarawa begins with greetings: *Mauri!* Losa's schoolfriend Teretia, now a great-grandmother herself, comes to the airfield with garlands of flowers and a basket of food for the journey, and the two old women talk for an hour while Ioane checks the oil.\n\nTarawa is an atoll in the shape of a broken triangle around a wide lagoon. At its western corner lies Betio, where one of the fiercest battles of the Pacific war was fought in November 1943; rusted guns still stand on the beach. The flight north follows the chain: across the pass to Abaiang, the long atoll north of Tarawa, with a low pass over its little airstrip, and on to round Marakei, whose lagoon is almost closed by a ring of land.\n\n*Navigation:* depart Bonriki and fly north-west along the lagoon side of North Tarawa, cross the gap to Abaiang and make a low pass along its strip, then continue north-east to Marakei. Cruise 2,000 ft. Marakei's runway is unpaved and under 1,000 m; watch for people and animals crossing it.",
+        "uk": "**День 2 — Маурі, Тарава.** Ранок у Тараві починається з привітань: *Маурі!* Лосина шкільна подруга Тереція, тепер уже сама прабабуся, приходить на аеродром із гірляндами квітів і кошиком їжі в дорогу, і дві старенькі розмовляють цілу годину, поки Іоане перевіряє оливу.\n\nТарава — атол у формі розірваного трикутника довкола широкої лагуни. На його західному розі лежить Бетіо, де в листопаді 1943 року точилася одна з найзапекліших битв тихоокеанської війни; на пляжі досі стоять іржаві гармати. Політ на північ іде вздовж ланцюга: через прохід до Абаянга — довгого атола на північ від Тарави, з проходом на малій висоті над його маленькою смугою, — і далі до круглої Маракеї, чию лагуну майже замикає кільце суходолу.\n\n*Навігація:* від Боніркі летіть на північний захід уздовж лагунного боку Північної Тарави, перетніть протоку до Абаянга й пройдіть на малій висоті над його смугою, тоді продовжуйте на північний схід до Маракеї. Крейсерська висота 2000 футів. Смуга Маракеї ґрунтова й коротша за 1000 м; стережіться людей і тварин, що переходять її."
+      }
+    },
+    {
+      "from": "NGMK",
+      "to": "NGMN",
+      "via": [{ "airport": "NGTU", "action": "low-pass", "lat": 3.0833, "lon": 172.8167 }],
+      "briefing": {
+        "en": "**Day 3 — Stevenson's island.** Butaritari is the greenest atoll of the Gilberts, with more rain than its southern neighbours, breadfruit and taro pits under the coconut palms. In 1889 the Scottish writer Robert Louis Stevenson arrived here on the trading schooner *Equator* and later wrote about it in his book *In the South Seas*. Losa's father used to read the pages aloud to his pupils, and she can still recite a sentence or two.\n\nThe atoll also saw war: Marine raiders landed here from submarines in August 1942, and American forces took it in November 1943, at the same time as Tarawa. Ioane flies a low pass along the airstrip on the main island, then crosses the narrow channel to Makin, the northernmost island of the chain, where Losa once spent a school holiday.\n\n*Navigation:* depart Marakei north over about 65 NM of open sea to Butaritari, make a low pass along its strip, then follow the reef north-east to Makin. Cruise 2,500 ft. Makin's runway is short and unpaved; the island is small and flat, with the sea on both sides.",
+        "uk": "**День 3 — Острів Стівенсона.** Бутарітарі — найзеленіший атол островів Гілберта: дощів тут більше, ніж у південних сусідів, під кокосовими пальмами — хлібні дерева й ями з таро. 1889 року сюди прибув на торговельній шхуні *«Екватор»* шотландський письменник Роберт Луїс Стівенсон, який згодом описав ці місця в книжці *«У Південних морях»*. Лосин батько читав ці сторінки вголос учням, і вона й досі може продекламувати речення-два.\n\nБачив атол і війну: у серпні 1942 року тут висадилися з підводних човнів морські піхотинці-рейдери, а в листопаді 1943-го, водночас із Таравою, його захопили американські війська. Іоане проходить на малій висоті над смугою на головному острові, а тоді перетинає вузьку протоку до Макіна — найпівнічнішого острова ланцюга, де Лоса колись провела шкільні канікули.\n\n*Навігація:* від Маракеї летіть на північ — близько 65 миль відкритого моря — до Бутарітарі, пройдіть на малій висоті над його смугою, тоді тримайтеся рифу на північний схід до Макіна. Крейсерська висота 2500 футів. Смуга Макіна коротка й ґрунтова; острів малий і плаский, море з обох боків."
+      }
+    },
+    {
+      "from": "NGMN",
+      "to": "NGMA",
+      "via": [{ "airport": "NGTA", "action": "low-pass", "lat": 1.3812, "lon": 173.1463 }],
+      "briefing": {
+        "en": "**Day 4 — The whole chain at once.** Today the journey turns south for good. From Makin the Gilbert chain runs south-south-east for hundreds of miles, and on a clear day from 8,000 ft Ioane can see three atolls at once, each a pale ring of reef and palms on the dark blue sea. Losa names them one after another without looking at the map: Butaritari, Marakei, Abaiang, Tarawa.\n\nThey pass Tarawa again, this time with a low pass along Bonriki's long runway and a wave to the tower, and cross the short gap to Maiana. In Losa's memory Maiana is the island of the best fish in the Gilberts, and she intends to check whether that is still true. Her friend's grandson is waiting at the strip with a bicycle and a cool box.\n\n*Navigation:* depart Makin south over open sea, about 120 NM to Tarawa, keeping the atolls of the chain to your left; make a low pass at Bonriki (ask for permission), then cross south-west to Maiana. Cruise 8,000 ft for the long stretch, descending for the low pass. Maiana's runway is unpaved, about 1,000 m long.",
+        "uk": "**День 4 — Увесь ланцюг одразу.** Сьогодні подорож остаточно повертає на південь. Від Макіна ланцюг Гілберта тягнеться на південь-південний схід на сотні миль, і ясного дня з 8000 футів Іоане бачить одразу три атоли — блідо-зелені кільця рифів і пальм на темно-синьому морі. Лоса називає їх один за одним, не дивлячись на карту: Бутарітарі, Маракеї, Абаянг, Тарава.\n\nВони знову минають Тараву — цього разу проходом на малій висоті над довгою смугою Боніркі й помахом рукою вежі — і перетинають коротку протоку до Маяни. У Лосиній пам'яті Маяна — острів найкращої риби на островах Гілберта, і вона має намір перевірити, чи це досі так. Онук її подруги чекає біля смуги з велосипедом і сумкою-холодильником.\n\n*Навігація:* від Макіна летіть на південь над відкритим морем — близько 120 миль до Тарави, атоли ланцюга ліворуч; пройдіть на малій висоті над Боніркі (попросіть дозволу), тоді перетніть протоку на південний захід до Маяни. На довгому відтинку 8000 футів, до проходу знижуйтеся. Смуга Маяни ґрунтова, близько 1000 м."
+      }
+    },
+    {
+      "from": "NGMA",
+      "to": "NGUK",
+      "via": [{ "airport": "NGKT", "action": "low-pass", "lat": 0.2189, "lon": 173.4426 }],
+      "briefing": {
+        "en": "**Day 5 — Two islands and a channel.** Kuria and Aranuka are the quiet middle of the chain: two small islands a few miles apart, few people, many birds. Losa's father taught on Kuria for a year when she was nine, and she remembers the maneaba where the whole village gathered in the evenings, its great thatched roof resting on low pillars so that everyone had to bow on the way in.\n\nIoane makes a low pass over Kuria's airstrip, slowly, so that she can look for the maneaba among the palms. She thinks she sees it. Then they cross the narrow channel to Aranuka, a triangle of land around a shallow lagoon, where they spend the night with a family who once knew Losa's father.\n\n*Navigation:* depart Maiana south-east over about 50 NM of open sea to Kuria and make a low pass along its strip, then cross east to Aranuka. Cruise 2,500 ft. Aranuka's runway is unpaved and under 1,000 m; there is no fuel, so plan the next legs from here with care.",
+        "uk": "**День 5 — Два острови й протока.** Курія й Аранука — тиха середина ланцюга: два невеликі острови за кілька миль один від одного, мало людей, багато птахів. Лосин батько рік учителював на Курії, коли їй було дев'ять, і вона пам'ятає манеабу, де вечорами збиралося все село: її великий солом'яний дах спирався на низькі стовпи, тож кожен, заходячи, мусив уклонитися.\n\nІоане повільно проходить на малій висоті над смугою Курії, щоб бабуся могла пошукати манеабу між пальмами. Їй здається, що вона її бачить. Тоді вони перетинають вузьку протоку до Арануки — трикутника суходолу довкола мілкої лагуни, — де ночують у родині, яка колись знала Лосиного батька.\n\n*Навігація:* від Маяни летіть на південний схід — близько 50 миль відкритого моря — до Курії й пройдіть на малій висоті над її смугою, тоді перетніть протоку на схід до Арануки. Крейсерська висота 2500 футів. Смуга Арануки ґрунтова й коротша за 1000 м; пального немає, тож наступні етапи плануйте звідси дуже уважно."
+      }
+    },
+    {
+      "from": "NGUK",
+      "to": "NGTE",
+      "via": [
+        { "airport": "NGTB", "action": "low-pass", "lat": 0.5, "lon": 173.8333 },
+        { "airport": "NGTO", "action": "low-pass", "lat": -0.6397, "lon": 174.428 }
+      ],
+      "briefing": {
+        "en": "**Day 6 — Crossing the line.** First a short detour north to Abemama, where Robert Louis Stevenson stayed for several weeks in 1889 as the guest of the island's ruler, Tem Binoka, and wrote about him in *In the South Seas*. Losa insists on the low pass: her father would never forgive her for flying past.\n\nThen the long leg south-east, and somewhere between Abemama and Nonouti the GPS shows the latitude ticking down to zero. Ioane rocks the wings as they cross the equator, as pilots do; Losa says that the last time she crossed it was on a ship, and the sailors threw a bucket of water over the young passengers. A low pass over Nonouti's long lagoon, and on to Tabiteuea, a long, narrow atoll where the villages stand in a line along the lagoon shore.\n\n*Navigation:* depart Aranuka north-east to Abemama for a low pass, then turn south-east over about 75 NM of open sea, crossing the equator, to Nonouti for a low pass, and on to Tabiteuea North. Cruise 4,500 ft. Tabiteuea North's runway is unpaved, about 1,000 m long.",
+        "uk": "**День 6 — Через лінію.** Спершу коротке відхилення на північ до Абемами, де 1889 року кілька тижнів гостював у правителя острова Тем Бінокі Роберт Луїс Стівенсон, а згодом написав про нього в книжці *«У Південних морях»*. Лоса наполягає на проході на малій висоті: батько ніколи не пробачив би їй, якби вони пролетіли повз.\n\nТоді довгий етап на південний схід, і десь між Абемамою й Нонуті GPS показує, як широта падає до нуля. Іоане погойдує крилами над екватором, як годиться пілотам; Лоса каже, що востаннє перетинала його на кораблі, і моряки вилили на молодих пасажирів відро води. Прохід над довгою лагуною Нонуті — і далі до Табітеуеа, довгого вузького атола, де села стоять рядком уздовж лагунного берега.\n\n*Навігація:* від Арануки летіть на північний схід до Абемами для проходу на малій висоті, тоді поверніть на південний схід — близько 75 миль відкритого моря через екватор — до Нонуті для проходу й далі до Північної Табітеуеа. Крейсерська висота 4500 футів. Смуга Північної Табітеуеа ґрунтова, близько 1000 м."
+      }
+    },
+    {
+      "from": "NGTE",
+      "to": "NGBR",
+      "via": [
+        { "airport": "NGTS", "action": "low-pass", "lat": -1.4744, "lon": 175.0648 },
+        { "airport": "NGON", "action": "low-pass", "lat": -1.7962, "lon": 175.526 }
+      ],
+      "briefing": {
+        "en": "**Day 7 — The dry south.** South of the equator the Gilberts grow drier. The rain is less reliable, the palms thinner, and the people of these islands are famous for making the most of very little: fish from the lagoon, pandanus, coconut, and pits of giant swamp taro dug down to the fresh water under the sand. Losa remembers drought years when her father's school had only one meal a day.\n\nIoane flies down the long reef of Tabiteuea to its southern half, with a low pass over the strip there, then crosses to Onotoa, a lagoon fringed with a thin line of islets, for another low pass. Beru, the end of today's leg, is where Losa's mother's family has its roots, and half the island seems to come to the strip to meet her.\n\n*Navigation:* depart Tabiteuea North south-east along the atoll to Tabiteuea South for a low pass, cross open sea to Onotoa for a low pass, then continue east to Beru. Cruise 2,500 ft. Beru's runway is unpaved, just under 1,000 m long; expect a crowd near it.",
+        "uk": "**День 7 — Посушливий південь.** На південь від екватора острови Гілберта сухішають. Дощі менш надійні, пальми рідші, а люди цих островів славляться тим, що вміють вижити з дуже малого: риба з лагуни, пандан, кокос і ями з велетенським болотяним таро, викопані до прісної води під піском. Лоса пам'ятає посушливі роки, коли в батьковій школі їли раз на день.\n\nІоане летить уздовж довгого рифу Табітеуеа до його південної половини з проходом на малій висоті над тамтешньою смугою, тоді перетинає протоку до Онотоа — лагуни, облямованої тонкою смужкою острівців, — для ще одного проходу. На Беру, кінцевій точці сьогоднішнього етапу, коріння Лосиної материнської родини, і на смугу, здається, сходиться пів острова, щоб її зустріти.\n\n*Навігація:* від Північної Табітеуеа летіть на південний схід уздовж атола до Південної Табітеуеа для проходу на малій висоті, перетніть море до Онотоа для ще одного проходу, тоді продовжуйте на схід до Беру. Крейсерська висота 2500 футів. Смуга Беру ґрунтова, трохи коротша за 1000 м; біля неї чекайте натовпу."
+      }
+    },
+    {
+      "from": "NGBR",
+      "to": "NGTR",
+      "via": [{ "airport": "NGNU", "action": "low-pass", "lat": -1.3147, "lon": 176.4096 }],
+      "briefing": {
+        "en": "**Day 8 — The last of the Gilberts.** A day of short hops and long goodbyes. Nikunau, just east of Beru, is a single narrow island without a proper lagoon; Ioane makes a low pass while Losa waves a scarf out of the window at the people of a village she visited sixty years ago.\n\nThen the long leg south-east to Arorae, the southernmost island of the Gilbert chain and the last stop in Kiribati. It is a small, flat, solitary island, and for Losa it is a door: beyond it lies the ocean she crossed as a child, coming the other way, from the Ellice Islands to the Gilberts with her father's trunk of school books. Tonight she is quiet at dinner, and Ioane checks the fuel calculations for tomorrow three times.\n\n*Navigation:* depart Beru east to Nikunau and make a low pass along its strip, then turn south-east over about 80 NM of open sea to Arorae. Cruise 4,500 ft. Arorae's runway is unpaved and under 1,000 m long; the island is tiny, so join the circuit with the runway in sight.",
+        "uk": "**День 8 — Останній з островів Гілберта.** День коротких перельотів і довгих прощань. Нікунау, на схід від Беру, — один вузький острів без справжньої лагуни; Іоане проходить на малій висоті, а Лоса махає з вікна хусткою людям села, де бувала шістдесят років тому.\n\nТоді довгий етап на південний схід до Ароре — найпівденнішого острова ланцюга Гілберта й останньої зупинки в Кірибаті. Це малий, плаский, самотній острів, і для Лоси він — двері: за ним лежить океан, який вона перетнула дитиною в зворотному напрямку, з островів Елліс до островів Гілберта, разом із батьковою скринею шкільних книжок. Увечері за вечерею вона мовчить, а Іоане тричі перераховує пальне на завтра.\n\n*Навігація:* від Беру летіть на схід до Нікунау й пройдіть на малій висоті над його смугою, тоді поверніть на південний схід — близько 80 миль відкритого моря — до Ароре. Крейсерська висота 4500 футів. Смуга Ароре ґрунтова й коротша за 1000 м; острів крихітний, тож входьте в коло, коли бачите смугу."
+      }
+    },
+    {
+      "from": "NGTR",
+      "to": "NGFU",
+      "via": [
+        {
+          "name": { "en": "Niutao", "uk": "Ніутао" },
+          "lat": -6.11,
+          "lon": 177.34
+        },
+        {
+          "name": { "en": "Nukufetau", "uk": "Нукуфетау" },
+          "lat": -8.0,
+          "lon": 178.37
+        }
+      ],
+      "briefing": {
+        "en": "**Day 9 — Talofa, Tuvalu.** The last leg is the longest stretch of open water since Nauru, about four hundred miles south to Funafuti. Tuvalu has only one airfield, but Ioane plans the route past two of its outer islands so that his grandmother can greet them. Niutao, a single round island with lakes in its middle, comes up after more than three hours; Losa's cousins live there, and she tells Ioane to rock the wings. Then Nukufetau, a wide atoll lagoon ringed with islets, and finally the long thin curve of Funafuti.\n\nOn Fongafale, Funafuti's main islet, the runway built by American forces in 1943 is the widest open space of the whole country; in the evenings people play football and volleyball on it. Today it has been cleared, and at the end of it waits the whole family, a band and a bride. *Talofa*, says Losa as the door opens. Ninety-four years old, and home the long way.\n\n*Navigation:* depart Arorae south-east over open ocean to Niutao, about 210 NM, then on to Nukufetau and Funafuti. Cruise 9,000–10,000 ft; plan fuel with a full reserve and alternates in mind. Funafuti's paved runway runs along a narrow islet with the lagoon on one side and the ocean on the other; watch for people on the runway edges.",
+        "uk": "**День 9 — Талофа, Тувалу.** Останній етап — найдовший відтинок відкритої води від самого Науру: близько чотирьохсот миль на південь до Фунафуті. У Тувалу лише один аеродром, але Іоане прокладає маршрут повз два зовнішні острови, щоб бабуся могла їх привітати. Ніутао — один круглий острів з озерами посередині — з'являється більш ніж за три години; там живуть Лосині кузени, і вона велить Іоане погойдати крилами. Потім Нукуфетау — широка лагуна атола в кільці острівців, — і нарешті довгий тонкий вигин Фунафуті.\n\nНа Фонґафале, головному острівці Фунафуті, смуга, яку 1943 року збудували американські війська, — найбільший відкритий простір у всій країні; вечорами на ній грають у футбол і волейбол. Сьогодні її звільнили, і на її кінці чекає вся родина, оркестр і наречена. *Талофа*, — каже Лоса, коли відчиняються двері. Дев'яносто чотири роки — і вдома, довгим шляхом.\n\n*Навігація:* від Ароре летіть на південний схід над відкритим океаном до Ніутао — близько 210 миль, — тоді далі до Нукуфетау й Фунафуті. Крейсерська висота 9000–10 000 футів; плануйте пальне з повним запасом і пам'ятайте про запасні аеродроми. Смуга Фунафуті з покриттям тягнеться вздовж вузького острівця: з одного боку лагуна, з другого — океан; стежте за людьми на узбіччях смуги."
+      }
+    }
+  ],
+  "sources": []
+}

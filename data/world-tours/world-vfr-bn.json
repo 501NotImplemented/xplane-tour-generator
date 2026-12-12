@@ -1,0 +1,229 @@
+{
+  "id": "world-vfr-bn",
+  "countries": ["MY", "BN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Borneo: Twelve Days to the Rafflesia",
+    "uk": "Борнео: Дванадцять днів до раффлезії"
+  },
+  "summary": {
+    "en": "A ranger in the Crocker Range reports a giant Rafflesia bud that will open in about twelve days, and a botanist from Kuching sets out to fly the length of northern Borneo to be there when it blooms. Twelve legs through Sarawak, Brunei and Sabah — rainforest rivers, limestone caves, highland rice fields, a water village and the granite giant of Kinabalu.",
+    "uk": "Рейнджер у хребті Крокер повідомляє про велетенський бутон раффлезії, що розкриється приблизно за дванадцять днів, і ботанікиня з Кучинга вирушає пролетіти всю північ Борнео, щоб устигнути на цвітіння. Дванадцять етапів через Саравак, Бруней і Сабах — ріки дощового лісу, вапнякові печери, високогірні рисові поля, село на воді й гранітний велетень Кінабалу."
+  },
+  "story": {
+    "en": "Rafflesia is the largest single flower in the world. It has no leaves, no stem and no roots of its own: it lives hidden inside a forest vine, and once in a long while it pushes out a bud like a dark cabbage that swells for months. Then it opens into a five-petalled flower that can be close to a metre across, smells of rotting meat to attract flies, and dies within a week. Many botanists have spent careers in Borneo and never seen one in full bloom.\n\nDr. Hana Jalil, of a herbarium in Kuching, is one of them. Then, one rainy evening, a message arrives from a ranger near Tambunan in Sabah, with a photograph: a bud the size of a football, cracking at the top. *Twelve days, maybe less.*\n\nHana could take an airliner. Instead she takes the herbarium's old four-seater, because there is a promise to keep: for years she has wanted to fly the whole of northern Borneo and see the forests she studies from above. Twelve days, twelve legs. She will follow the coast of Sarawak past the great rivers, climb to the caves of Mulu and the highlands of Bario, cross Brunei with its water village and its forested Temburong, island-hop to Kota Kinabalu, round the Tip of Borneo and pass Mount Kinabalu to reach the valley where the bud is waiting.\n\nIt is a race, but a gentle one. The real enemy is the weather: low cloud on the hills in the morning, towering thunderstorms in the afternoon, and runways that are short, wet and surrounded by trees. Fly early, keep an alternate in mind and count the days.",
+    "uk": "Раффлезія — найбільша поодинока квітка у світі. Вона не має ні листя, ні стебла, ні власного коріння: живе схована всередині лісової ліани й зрідка виштовхує назовні бутон, схожий на темну капустину, що росте місяцями. Потім він розкривається п'ятипелюстковою квіткою, що буває майже метр завширшки, пахне гнилим м'ясом, щоб приваблювати мух, і за тиждень гине. Багато ботаніків провели на Борнео все життя, так і не побачивши її в повному цвітінні.\n\nДоктор Хана Джаліль із гербарію в Кучингу — одна з них. Аж ось одного дощового вечора приходить повідомлення від рейнджера з-під Тамбунана в Сабаху, з фотографією: бутон завбільшки з футбольний м'яч, що тріскає згори. «Дванадцять днів, може, менше».\n\nХана могла б сісти на авіалайнер. Натомість вона бере старий чотиримісний літак гербарію, бо має обіцянку, яку треба дотримати: роками вона мріяла пролетіти всю північ Борнео й побачити згори ліси, які вивчає. Дванадцять днів, дванадцять етапів. Вона пройде вздовж узбережжя Саравака повз великі ріки, підніметься до печер Мулу й нагір'я Баріо, перетне Бруней із його селом на воді й лісистим Тембуронгом, перескочить островами до Кота-Кінабалу, обігне мис Борнео й мине гору Кінабалу, щоб дістатися долини, де чекає бутон.\n\nЦе перегони, але лагідні. Справжній ворог — погода: низькі хмари на пагорбах уранці, височенні грозові хмари по обіді й смуги — короткі, мокрі, оточені деревами. Літайте рано, тримайте в голові запасний аеродром і лічіть дні."
+  },
+  "legs": [
+    {
+      "from": "WBGG",
+      "to": "WBTM",
+      "via": [
+        {
+          "name": { "en": "Bako National Park", "uk": "Національний парк Бако" },
+          "lat": 1.72,
+          "lon": 110.45
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1 — The pitcher plants of Bako.** Hana leaves Kuching at dawn with a camera, a field press and a box of sandwiches. Her first salute is to Bako, Sarawak's oldest national park, founded in 1957 on a sandstone peninsula where the river meets the sea. Its cliffs and heath forests hide pitcher plants that catch insects in their cups, and proboscis monkeys feed in the mangroves. Then the coast turns into a maze of muddy estuaries, and Hana follows it east to Tanjung Manis at the mouth of the Rajang, Malaysia's longest river.\n\n*Navigation:* depart Kuching northbound down the Sarawak River to the coast at 2,000 ft and pass the Bako peninsula offshore. Then follow the coast east over mangrove estuaries and peat swamp forest to the Rajang delta. Few landmarks besides the rivers — keep track of which one you are crossing. Tanjung Manis has a paved runway of about 1,500 m in flat delta country.",
+        "uk": "**День 1 — Глечики Бако.** Хана вилітає з Кучинга на світанку з камерою, польовим пресом для рослин і коробкою канапок. Перше її вітання — Бако, найстарішому національному паркові Саравака, заснованому 1957 року на пісковиковому півострові там, де ріка зустрічається з морем. Його скелі й вересові ліси ховають непентеси, що ловлять комах у свої глечики, а в мангрових заростях годуються носачі. Далі узбережжя перетворюється на лабіринт мулистих лиманів, і Хана йде ним на схід до Танджунг-Маніса в гирлі Раджангу, найдовшої ріки Малайзії.\n\n*Навігація:* вилітайте з Кучинга на північ униз річкою Саравак до узбережжя на 2000 футах і минайте півострів Бако над морем. Далі вздовж узбережжя на схід над мангровими лиманами й торф'яними болотними лісами до дельти Раджангу. Орієнтирів, крім рік, мало — стежте, яку саме ріку перетинаєте. Танджунг-Маніс має смугу з твердим покриттям близько 1500 м серед рівнинної дельти."
+      }
+    },
+    {
+      "from": "WBTM",
+      "to": "WBGS",
+      "via": [
+        {
+          "name": { "en": "Rajang River at Sarikei", "uk": "Ріка Раджанг біля Сарікея" },
+          "lat": 2.12,
+          "lon": 111.52
+        }
+      ],
+      "briefing": {
+        "en": "**Day 2 — Up the great river.** For centuries the Rajang was the highway of central Sarawak, and it still is: express boats, timber barges and longboats crowd the brown water. Hana follows it upstream past Sarikei, a river town known for its pineapples, to Sibu, the busy port where the river is still wide enough for sea-going ships some sixty miles from the coast. At the airport café she phones the ranger. The bud has grown a little; still about ten days. She orders a bowl of kampua noodles, the dish Sibu is proud of, and plans tomorrow.\n\n*Navigation:* a short leg. Follow the Rajang upstream from the delta at 2,000 ft, staying over the river, past Sarikei on its southern bank to Sibu. Sibu's long paved runway lies south of the town. Afternoon thunderstorms build quickly over the interior — plan to land before midday.",
+        "uk": "**День 2 — Угору великою рікою.** Століттями Раджанг був головним шляхом центрального Саравака, і досі ним є: швидкісні катери, баржі з деревиною й довгі човни заповнюють буру воду. Хана йде ним угору за течією повз Сарікей, річкове містечко, відоме ананасами, до Сібу — жвавого порту, де ріка ще достатньо широка для морських суден за якихось шістдесят миль від узбережжя. У кав'ярні аеропорту вона дзвонить рейнджерові. Бутон трохи підріс; ще десь десять днів. Вона замовляє миску локшини кампуа, якою пишається Сібу, і планує завтрашній день.\n\n*Навігація:* короткий етап. Ідіть Раджангом угору від дельти на 2000 футах, тримаючись над рікою, повз Сарікей на південному березі до Сібу. Довга смуга Сібу з твердим покриттям лежить на південь від міста. Пообідні грози над глибинкою наростають швидко — плануйте посадку до полудня."
+      }
+    },
+    {
+      "from": "WBGS",
+      "to": "WBGB",
+      "via": [{ "airport": "WBGK", "action": "low-pass", "lat": 2.9069, "lon": 112.075 }],
+      "briefing": {
+        "en": "**Day 3 — The sago coast.** North of Sibu lies the coast of the Melanau people, whose villages stand on stilts along the rivers and who have long lived from the sago palm, beating its pith into flour. Hana flies a low pass over Mukah, the heart of the Melanau country, then follows the long straight beaches north-east. Peat swamp forest stretches inland as far as she can see, a world of black water and tall trees that few people ever enter. At Bintulu the flat coast gives way to the flares and tanks of the gas terminal, and Hana lands for the night.\n\n*Navigation:* depart Sibu northbound over swamp forest at 2,000 ft to the coast at Mukah and make a low pass along its runway. Then follow the coastline north-east to Bintulu. Long paved runway just inland of the town; keep clear of the industrial area at Kidurong to the north.",
+        "uk": "**День 3 — Саговий берег.** На північ від Сібу лежить узбережжя народу меланау, чиї села стоять на палях уздовж рік і хто здавна живе із сагової пальми, вибиваючи з її серцевини борошно. Хана проходить на малій висоті над Мукахом, серцем краю меланау, а тоді йде довгими прямими пляжами на північний схід. Торф'яний болотяний ліс тягнеться вглиб, скільки сягає око, — світ чорної води й високих дерев, куди мало хто заходить. Біля Бінтулу рівний берег поступається факелам і резервуарам газового термінала, і Хана сідає на ніч.\n\n*Навігація:* вилітайте з Сібу на північ над болотяним лісом на 2000 футах до узбережжя біля Мукаха й пройдіть на малій висоті вздовж його смуги. Далі вздовж берегової лінії на північний схід до Бінтулу. Довга смуга з твердим покриттям трохи вглиб від міста; тримайтеся осторонь промзони Кідуронг на півночі."
+      }
+    },
+    {
+      "from": "WBGB",
+      "to": "WBGR",
+      "via": [
+        { "name": { "en": "Niah Caves", "uk": "Печери Ніа" }, "lat": 3.8139, "lon": 113.7667 }
+      ],
+      "briefing": {
+        "en": "**Day 4 — The deep skull.** Inland from the coast rises a lonely limestone massif covered with forest: Niah. Its Great Cave is one of the most important archaeological sites in South-East Asia. In 1958 the curator Tom Harrisson found there a human skull about 40,000 years old, the *Deep Skull*, among the oldest remains of modern humans in the region. Collectors still climb bamboo poles into the cave roof to gather swiftlet nests. Hana circles the massif, then follows the coast to Miri, the town where Sarawak's oil story began with its first well on Canada Hill in 1910.\n\n*Navigation:* fly north-east from Bintulu along the coast at 2,500 ft, then turn slightly inland to the Niah massif and circle it at 1,500 ft above the forest — the limestone rises steeply. Continue north-east back to the coast and Miri. Miri's paved runway lies south of the town near the coast; the Brunei border is close to the north.",
+        "uk": "**День 4 — Глибокий череп.** Углибині від узбережжя здіймається самотній вапняковий масив, укритий лісом, — Ніа. Її Велика печера — одна з найважливіших археологічних пам'яток Південно-Східної Азії. 1958 року куратор Том Гаррісон знайшов там людський череп віком близько 40 000 років — «Глибокий череп», одні з найдавніших решток сучасної людини в регіоні. Збирачі досі лізуть бамбуковими жердинами під склепіння печери по гнізда салангани. Хана робить коло над масивом, а тоді йде вздовж узбережжя до Мірі — міста, де 1910 року першою свердловиною на пагорбі Канада почалася нафтова історія Саравака.\n\n*Навігація:* летіть на північний схід від Бінтулу вздовж узбережжя на 2500 футах, потім трохи вглиб до масиву Ніа й зробіть над ним коло на 1500 футах над лісом — вапняк здіймається круто. Далі на північний схід назад до узбережжя й Мірі. Смуга Мірі з твердим покриттям лежить на південь від міста біля берега; кордон із Брунеєм близько на півночі."
+      }
+    },
+    {
+      "from": "WBGR",
+      "to": "WBMU",
+      "via": [
+        {
+          "name": { "en": "Lambir Hills National Park", "uk": "Національний парк Ламбір-Гіллз" },
+          "lat": 4.213,
+          "lon": 114.03,
+          "q": "Q6481482"
+        },
+        { "airport": "WBGM", "action": "low-pass", "lat": 4.1775, "lon": 114.3219 }
+      ],
+      "briefing": {
+        "en": "**Day 5 — Into the caves.** Just south of Miri, Lambir Hills is a small park with an astonishing record: scientists have counted more tree species in a few hectares here than in whole countries elsewhere. Hana flies over its sandstone ridges and then up the Baram river, saluting the old river town of Marudi with a low pass. Then the limestone of Gunung Mulu rises out of the forest — a World Heritage Site since 2000, with Deer Cave, one of the largest cave passages in the world, and the Sarawak Chamber, one of the largest known underground chambers. At dusk Hana watches millions of bats stream out of Deer Cave in long ribbons.\n\n*Navigation:* depart Miri southbound over Lambir Hills at 2,500 ft, then follow the Baram river south-east to Marudi and make a low pass. Continue up the river valleys to Mulu. The paved runway lies beside the park in a valley with steep limestone hills nearby; cloud often sits low on the peaks.",
+        "uk": "**День 5 — У печери.** Трохи на південь від Мірі Ламбір-Гіллз — невеликий парк із дивовижним рекордом: науковці нарахували тут на кількох гектарах більше видів дерев, ніж в інших місцях у цілих країнах. Хана пролітає над його пісковиковими хребтами, а тоді вгору річкою Барам, вітаючи старе річкове містечко Маруді проходом на малій висоті. Потім із лісу здіймається вапняк Гунунг-Мулу — з 2000 року пам'ятка Світової спадщини, з печерою Дір, одним із найбільших печерних ходів світу, і Саравакською залою, однією з найбільших відомих підземних зал. Надвечір Хана дивиться, як мільйони кажанів довгими стрічками вилітають із печери Дір.\n\n*Навігація:* вилітайте з Мірі на південь над Ламбір-Гіллз на 2500 футах, далі вздовж Бараму на південний схід до Маруді й пройдіть над смугою на малій висоті. Далі вгору долинами рік до Мулу. Смуга з твердим покриттям лежить поруч із парком у долині, поблизу круті вапнякові пагорби; хмари часто низько сидять на вершинах."
+      }
+    },
+    {
+      "from": "WBMU",
+      "to": "XWB0004",
+      "via": [
+        {
+          "name": { "en": "Mount Api pinnacles", "uk": "Піки гори Апі" },
+          "lat": 4.1019,
+          "lon": 114.8931,
+          "q": "Q31763521"
+        },
+        {
+          "name": { "en": "Mount Murud", "uk": "Гора Мурут" },
+          "lat": 3.9167,
+          "lon": 115.3333,
+          "q": "Q633612"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 6 — Rice in the clouds.** On the flank of Gunung Api, high above the forest, stand the Pinnacles: razor-sharp blades of limestone up to some forty-five metres tall. Hana passes them in the morning light and climbs east towards the Kelabit Highlands. Mount Murud, the highest mountain of Sarawak, stands to her right, and then a green plateau opens among the hills: Bario, at about a thousand metres, famous for its fragrant highland rice. For decades the village has been linked to the outside world mainly by small aircraft such as the Twin Otters of the rural air service. Hana sleeps in a longhouse and wakes to frost-cold mist.\n\n*Navigation:* depart Mulu, pass the pinnacles on Gunung Api at a safe distance, then climb east over forested ridges — cruise 8,500 ft. Keep Mount Murud (about 8,000 ft) well to the south. Descend onto the Bario plateau, about 3,300 ft elevation. The runway is short (about 670 m): fly a stabilised approach, and do not attempt it if cloud covers the plateau.",
+        "uk": "**День 6 — Рис у хмарах.** На схилі Гунунг-Апі, високо над лісом, стоять Піки — гострі, як бритва, вапнякові леза заввишки до сорока п'яти метрів. Хана минає їх у ранковому світлі й набирає висоту на схід до нагір'я Келабіт. Праворуч стоїть гора Мурут, найвища гора Саравака, а тоді серед пагорбів розкривається зелене плато — Баріо, на висоті близько тисячі метрів, славетне запашним гірським рисом. Десятиліттями село поєднували зі світом здебільшого маленькі літаки — як-от «Твін Оттери» сільської авіаслужби. Хана ночує в довгому домі й прокидається в холодному, як іній, тумані.\n\n*Навігація:* вилітайте з Мулу, минайте піки на Гунунг-Апі на безпечній відстані, далі набирайте висоту на схід над залісненими хребтами — крейсерська 8500 футів. Тримайте гору Мурут (близько 8000 футів) далеко на півдні. Знижуйтеся на плато Баріо, перевищення близько 3300 футів. Смуга коротка (близько 670 м): стабілізований захід, і не пробуйте сідати, якщо плато вкрите хмарами."
+      }
+    },
+    {
+      "from": "XWB0004",
+      "to": "WBSB",
+      "via": [
+        {
+          "name": { "en": "Bukit Pagon", "uk": "Букіт-Пагон" },
+          "lat": 4.3,
+          "lon": 115.3333,
+          "q": "Q1003282"
+        },
+        {
+          "name": { "en": "Ulu Temburong National Park", "uk": "Національний парк Улу-Тембуронг" },
+          "lat": 4.478,
+          "lon": 115.208,
+          "q": "Q9055985"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 7 — The green heart of Brunei.** North of Bario the ridges run to Bukit Pagon, the highest point of Brunei, and beyond it lies Temburong, the part of Brunei cut off from the rest by a strip of Sarawak. Most of it is untouched rainforest, protected in Ulu Temburong National Park, where a canopy walkway lets visitors stand among the treetops. Hana flies low enough to see hornbills crossing the valleys, then follows the rivers out to Brunei Bay and the capital, Bandar Seri Begawan. The ranger calls: the bud is splitting. Five days.\n\n*Navigation:* depart Bario north over the highlands — cruise 8,500 ft — and pass Bukit Pagon (about 6,000 ft) on its western side. Descend north over Temburong's forest along the river valleys to Brunei Bay. Contact Brunei approach early; the international airport lies north of the capital with a long runway.",
+        "uk": "**День 7 — Зелене серце Брунею.** На північ від Баріо хребти тягнуться до Букіт-Пагона, найвищої точки Брунею, а за ним лежить Тембуронг — частина Брунею, відрізана від решти країни смугою Саравака. Здебільшого це незайманий дощовий ліс, захищений у національному парку Улу-Тембуронг, де підвісна стежка в кронах дає змогу постояти серед верхівок дерев. Хана летить досить низько, щоб бачити, як птахи-носороги перетинають долини, а тоді йде річками до Брунейської затоки й столиці Бандар-Сері-Бегаван. Дзвонить рейнджер: бутон розколюється. П'ять днів.\n\n*Навігація:* вилітайте з Баріо на північ над нагір'ям — крейсерська 8500 футів — і минайте Букіт-Пагон (близько 6000 футів) із західного боку. Знижуйтеся на північ над лісом Тембуронгу вздовж річкових долин до Брунейської затоки. Виходьте на зв'язок із брунейським підходом заздалегідь; міжнародний аеропорт лежить на північ від столиці, смуга довга."
+      }
+    },
+    {
+      "from": "WBSB",
+      "to": "WBKL",
+      "via": [
+        {
+          "name": { "en": "Istana Nurul Iman", "uk": "Палац Істана Нурул Іман" },
+          "lat": 4.872,
+          "lon": 114.9208,
+          "q": "Q1323932"
+        },
+        {
+          "name": { "en": "Kampong Ayer water village", "uk": "Село на воді Кампонг-Аєр" },
+          "lat": 4.886,
+          "lon": 114.94
+        }
+      ],
+      "briefing": {
+        "en": "**Day 8 — The city on the water.** In the morning Hana takes a water taxi through Kampong Ayer, the great water village of Bandar Seri Begawan, where houses, schools and mosques stand on stilts over the Brunei River and have done so for centuries. In the afternoon she sees it again from the air, with the golden dome of the Omar Ali Saifuddien Mosque beside it and, upstream, the vast roofs of the Istana Nurul Iman palace on the riverbank. Then she crosses Brunei Bay to the island of Labuan, a free port at the mouth of the bay.\n\n*Navigation:* a short leg in controlled airspace. Depart Brunei southbound as cleared, pass the palace and the water village at no lower than 1,500 ft AGL as ATC allows, then turn north-east across Brunei Bay at 2,000 ft — about 20 NM over water. Labuan's long paved runway lies in the middle of the island.",
+        "uk": "**День 8 — Місто на воді.** Уранці Хана пливе водним таксі крізь Кампонг-Аєр — велике село на воді в Бандар-Сері-Бегавані, де будинки, школи й мечеті стоять на палях над річкою Бруней, і так уже століттями. По обіді вона бачить його знову з повітря — з золотою банею мечеті Омара Алі Сайфуддіна поруч, а вище за течією — величезні дахи палацу Істана Нурул Іман на березі. Далі вона перелітає Брунейську затоку до острова Лабуан — вільного порту біля входу в затоку.\n\n*Навігація:* короткий етап у контрольованому просторі. Вилітайте з Брунею на південь за дозволом, минайте палац і село на воді не нижче 1500 футів над землею, як дозволить диспетчер, далі поверніть на північний схід через Брунейську затоку на 2000 футах — близько 20 миль над водою. Довга смуга Лабуана з твердим покриттям лежить посередині острова."
+      }
+    },
+    {
+      "from": "WBKL",
+      "to": "WBKK",
+      "via": [
+        { "name": { "en": "Pulau Tiga", "uk": "Острів Пулау-Тіга" }, "lat": 5.72, "lon": 115.65 }
+      ],
+      "briefing": {
+        "en": "**Day 9 — The mud volcano island.** North-east of Labuan lies Pulau Tiga, a small forested island with bubbling mud volcanoes; in 2000 it became famous around the world as the setting of the first season of the television show *Survivor*. Hana circles it and follows the coast of Sabah towards Kota Kinabalu. Behind the city the Crocker Range rises like a wall, and somewhere beyond it is the valley of Tambunan. Hana is in Sabah, three days ahead of the flower. She buys new batteries for her camera and does not sleep well.\n\n*Navigation:* depart Labuan north-eastbound over the sea at 2,000 ft to Pulau Tiga — about 30 NM of water — then follow the coast north-east past the Klias peninsula to Kota Kinabalu. Contact Kota Kinabalu approach early; the international airport lies on the coast south of the city with a long runway.",
+        "uk": "**День 9 — Острів грязьових вулканів.** На північний схід від Лабуана лежить Пулау-Тіга — невеликий лісистий острів із вируючими грязьовими вулканами; 2000 року він прославився на весь світ як місце зйомок першого сезону телешоу «Survivor». Хана робить над ним коло й іде вздовж узбережжя Сабаху до Кота-Кінабалу. За містом стіною здіймається хребет Крокер, і десь за ним — долина Тамбунана. Хана вже в Сабаху, на три дні попереду квітки. Вона купує нові акумулятори для камери й погано спить.\n\n*Навігація:* вилітайте з Лабуана на північний схід над морем на 2000 футах до Пулау-Тіги — близько 30 миль над водою, — далі вздовж узбережжя на північний схід повз півострів Кліас до Кота-Кінабалу. Виходьте на зв'язок із підходом Кота-Кінабалу заздалегідь; міжнародний аеропорт лежить на узбережжі на південь від міста, смуга довга."
+      }
+    },
+    {
+      "from": "WBKK",
+      "to": "WBKT",
+      "via": [
+        { "airport": "WBKB", "action": "low-pass", "lat": 6.3664, "lon": 116.4633 },
+        {
+          "name": {
+            "en": "Tip of Borneo (Tanjung Simpang Mengayau)",
+            "uk": "Мис Борнео (Танджунг-Сімпанг-Менгаяу)"
+          },
+          "lat": 7.0333,
+          "lon": 116.7333
+        }
+      ],
+      "briefing": {
+        "en": "**Day 10 — The northern tip.** With two days to wait, Hana flies to the end of the island. North of Kota Kinabalu the plain of Kota Belud is cattle country, where the Bajau horsemen ride in festival costume; she salutes its airstrip with a low pass. Then the land narrows to the Kudat peninsula and ends at the Tip of Borneo, a rocky cape where the South China Sea meets the Sulu Sea. Hana circles the cape, watching the two seas break on the rocks, then lands at Kudat, a little town of coconut palms and the longhouses of the Rungus people, known for their beadwork.\n\n*Navigation:* depart Kota Kinabalu northbound along the coast at 2,000 ft. Make a low pass along the Kota Belud strip (unpaved), then continue north up the peninsula to the cape and circle at 1,500 ft. Turn south-east to Kudat. The runway is short (about 730 m) and paved; expect gusty sea breezes.",
+        "uk": "**День 10 — Північний мис.** Маючи два дні очікування, Хана летить на край острова. На північ від Кота-Кінабалу рівнина Кота-Белуд — скотарський край, де вершники баджау виїжджають у святкових строях; вона вітає її злітну смугу проходом на малій висоті. Далі суходіл звужується в півострів Кудат і закінчується мисом Борнео — скелястим мисом, де Південнокитайське море зустрічається з морем Сулу. Хана робить коло над мисом, дивлячись, як два моря розбиваються об скелі, а тоді сідає в Кудаті — містечку кокосових пальм і довгих домів народу рунгус, відомого вишивкою бісером.\n\n*Навігація:* вилітайте з Кота-Кінабалу на північ уздовж узбережжя на 2000 футах. Пройдіть на малій висоті вздовж ґрунтової смуги Кота-Белуд, далі на північ півостровом до мису й зробіть коло на 1500 футах. Поверніть на південний схід до Кудата. Смуга коротка (близько 730 м), з твердим покриттям; чекайте поривчастого морського бризу."
+      }
+    },
+    {
+      "from": "WBKT",
+      "to": "WBKG",
+      "via": [
+        {
+          "name": { "en": "Kinabalu Park", "uk": "Парк Кінабалу" },
+          "lat": 6.15,
+          "lon": 116.65,
+          "q": "Q834893"
+        },
+        {
+          "name": { "en": "Tambunan valley", "uk": "Долина Тамбунан" },
+          "lat": 5.6667,
+          "lon": 116.3667
+        }
+      ],
+      "briefing": {
+        "en": "**Day 11 — The flower.** At dawn the ranger's message is one word: *Today.* Hana takes off with the sun and flies south towards the granite wall of Mount Kinabalu, at about 4,095 metres one of the highest mountains in South-East Asia and the heart of a park that has been a World Heritage Site since 2000; its forests hold an extraordinary number of plant species, among them many orchids and pitcher plants found nowhere else. She passes the mountain on its eastern side and drops into the Tambunan valley. A ranger's truck waits at Keningau. Two hours later, on a forest slope, she kneels beside a flower almost a metre wide, rust-red with pale spots, smelling exactly as bad as the books say. She has made it.\n\n*Navigation:* depart Kudat southbound over the peninsula, climbing to 9,500 ft. Pass Kinabalu on its EASTERN side, at least 5 NM from the summit and its granite cliffs; turn back if the mountain is in cloud. Continue south over the Crocker Range foothills into the Tambunan valley and then to Keningau. Keningau's runway is unpaved and short (about 870 m) at about 1,600 ft.",
+        "uk": "**День 11 — Квітка.** На світанку повідомлення рейнджера складається з одного слова: «Сьогодні». Хана злітає разом із сонцем і летить на південь до гранітної стіни гори Кінабалу — близько 4095 метрів, одна з найвищих гір Південно-Східної Азії й серце парку, що з 2000 року входить до Світової спадщини; його ліси мають надзвичайну кількість видів рослин, серед них багато орхідей і непентесів, яких немає більше ніде. Вона минає гору зі східного боку й спускається в долину Тамбунан. У Кенінгау чекає вантажівка рейнджера. За дві години на лісовому схилі Хана стає навколішки біля квітки майже метр завширшки — іржаво-червоної, з блідими цятками, що пахне саме так погано, як пишуть у книжках. Вона встигла.\n\n*Навігація:* вилітайте з Кудата на південь над півостровом, набираючи 9500 футів. Минайте Кінабалу зі СХІДНОГО боку, щонайменше за 5 миль від вершини та її гранітних урвищ; повертайте назад, якщо гора в хмарах. Далі на південь над передгір'ями хребта Крокер у долину Тамбунан і до Кенінгау. Смуга Кенінгау ґрунтова й коротка (близько 870 м), на висоті близько 1600 футів."
+      }
+    },
+    {
+      "from": "WBKG",
+      "to": "WBKS",
+      "via": [
+        {
+          "name": {
+            "en": "Sepilok Orangutan Rehabilitation Centre",
+            "uk": "Центр реабілітації орангутанів Сепілок"
+          },
+          "lat": 5.865,
+          "lon": 117.95
+        }
+      ],
+      "briefing": {
+        "en": "**Day 12 — Epilogue in the forest.** The flower is fading already; by tomorrow it will be a black heap. Hana has her photographs, her notes and a small sample for the herbarium, and one more visit to make before she flies home by airliner. She crosses the whole width of Sabah, over the Kinabatangan basin, to Sepilok near Sandakan, where since 1964 orphaned orangutans have been raised and returned to the forest. A young orangutan is swinging on the feeding platform as she arrives. Hana thinks that the forest has given her two of its rarest sights in two days, and writes the last line in her notebook: *Day 12. Flower seen. Promise kept.*\n\n*Navigation:* the longest leg. Depart Keningau eastbound, climbing to 6,500 ft over the hills of the interior, then descend over the lowland forests and oil palm of the Kinabatangan basin. Sepilok lies just west of Sandakan; pass it at 1,500 ft AGL and continue to Sandakan airport, which lies on a ridge north-west of the town. Long paved runway.",
+        "uk": "**День 12 — Епілог у лісі.** Квітка вже в'яне; до завтра від неї залишиться чорна купка. Хана має свої знімки, нотатки й невеликий зразок для гербарію, а ще одну зустріч, перш ніж повернутися додому авіалайнером. Вона перетинає Сабах на всю ширину, над басейном Кінабатангану, до Сепілока біля Сандакана, де від 1964 року вирощують осиротілих орангутанів і повертають їх у ліс. Коли вона прибуває, молодий орангутан гойдається на платформі для годування. Хана думає, що ліс подарував їй два зі своїх найрідкісніших видовищ за два дні, і пише останній рядок у нотатнику: «День 12. Квітку бачила. Обіцянку дотримано».\n\n*Навігація:* найдовший етап. Вилітайте з Кенінгау на схід, набираючи 6500 футів над пагорбами глибинки, потім знижуйтеся над низинними лісами й олійними пальмами басейну Кінабатангану. Сепілок лежить трохи на захід від Сандакана; минайте його на 1500 футах над землею й далі до аеропорту Сандакана на хребті на північний захід від міста. Довга смуга з твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rafflesia",
+    "https://en.wikipedia.org/wiki/Niah_National_Park",
+    "https://en.wikipedia.org/wiki/Gunung_Mulu_National_Park",
+    "https://en.wikipedia.org/wiki/Sepilok_Orang_Utan_Rehabilitation_Centre",
+    "https://en.wikipedia.org/wiki/Bako_National_Park"
+  ]
+}

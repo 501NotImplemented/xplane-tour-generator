@@ -1,0 +1,142 @@
+{
+  "id": "world-vfr-mh",
+  "countries": ["MH"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Marshall Islands: The Stick Chart — Reading the Swells from the Air",
+    "uk": "Маршаллові Острови: Карта з паличок — читати хвилі з неба"
+  },
+  "summary": {
+    "en": "A young pilot from Majuro inherits her grandfather's stick chart, the navigator's map of ocean swells made from palm ribs and shells. She sets out to fly the atolls it shows, both island chains of the Marshalls, to see from above what the old navigators felt through the hull of a canoe. Eleven legs over lagoons, reefs and open Pacific.",
+    "uk": "Молода пілотеса з Маджуро успадковує від діда карту з паличок — мапу океанських хвиль, складену з пальмових жилок і мушель. Вона вирушає облетіти атоли, позначені на ній, обидва острівні ланцюги Маршаллів, щоб побачити згори те, що давні мореплавці відчували крізь днище каное. Одинадцять етапів над лагунами, рифами й відкритим Тихим океаном."
+  },
+  "story": {
+    "en": "The Marshall Islands are almost nothing but water: twenty-nine coral atolls and five low islands scattered over a vast stretch of the Pacific, arranged in two chains. The eastern one is Ratak, the sunrise chain; the western one is Ralik, the sunset chain. For centuries Marshallese navigators sailed between them in outrigger canoes without compass or chart on board. They read the swells instead: the long waves that bend around every atoll and cross each other in patterns a trained navigator could feel in his body.\n\nTo teach those patterns, they made stick charts. Thin ribs of the coconut palm, tied together, show the swells and their crossings; small shells mark the islands. A navigator studied the chart on land and left it at home. The sea itself was the map.\n\nLeilani Lokot flies a small high-wing aircraft for a charter company in Majuro. Her grandfather, a canoe builder from Arno, left her a stick chart wrapped in a pandanus mat, together with one sentence: *the chart is not the sea, but it teaches you to see it*. Leilani has crossed these atolls many times on autopilot. Now she wants to fly them the old way, from island to island, watching the water for the swell lines her grandfather tied in sticks.\n\nThe route runs south from Majuro to Mili and Jaluit, the old colonial capital, west to Kili and Namdrik, north across the sunset chain to the great lagoon of Kwajalein, then east along the sunrise chain to Wotje, Utirik and Maloelap, and home. Each leg is one rib of the chart. Fly them in order and learn to read the Pacific as the navigators did.",
+    "uk": "Маршаллові Острови — це майже сама вода: двадцять дев'ять коралових атолів і п'ять низьких островів, розкиданих по величезному простору Тихого океану у два ланцюги. Східний — Ратак, ланцюг світанку; західний — Ралік, ланцюг заходу сонця. Століттями маршалльські мореплавці ходили між ними на каное з балансиром, не маючи на борту ні компаса, ні мапи. Натомість вони читали хвилі — довгі вали, що огинають кожен атол і перетинаються у візерунки, які навчений стерновий відчував усім тілом.\n\nЩоб навчати цих візерунків, вони робили карти з паличок. Тонкі жилки кокосової пальми, зв'язані докупи, показують хвилі та їхні перетини, а маленькі мушлі позначають острови. Мореплавець вивчав карту на суходолі й лишав її вдома. Мапою було саме море.\n\nЛейлані Локот літає на маленькому високоплані чартерної компанії в Маджуро. Дід, будівничий каное з Арно, залишив їй карту з паличок, загорнуту в мату з пандануса, і одне речення: *карта — не море, але вона вчить його бачити*. Лейлані сотні разів перетинала ці атоли на автопілоті. Тепер вона хоче пролетіти їх по-старому, від острова до острова, видивляючись у воді лінії хвиль, які дід зв'язав із паличок.\n\nМаршрут іде на південь від Маджуро до Мілі та Джалуїта, колишньої колоніальної столиці, на захід до Кілі й Намдріку, на північ уздовж ланцюга заходу до великої лагуни Кваджалейну, а тоді на схід уздовж ланцюга світанку — до Вотьє, Утіріку й Малоелапу — і додому. Кожен етап — одна жилка карти. Пролетіть їх по черзі й навчіться читати Тихий океан так, як читали його мореплавці."
+  },
+  "legs": [
+    {
+      "from": "PKMJ",
+      "to": "N18",
+      "via": [{ "airport": "N20", "action": "low-pass", "lat": 7.0054, "lon": 171.6567 }],
+      "briefing": {
+        "en": "**Rib 1 — Grandfather's atoll.** The first rib of the chart is the shortest: from Majuro to Arno, the neighbouring atoll to the east, where Leilani's grandfather built canoes on the lagoon shore. Majuro itself is a thin ribbon of land around a lagoon, with the capital's houses packed along the road from the airport to Delap.\n\nLeilani flies a low pass over the strip at Ine, where her cousins still live, then follows Arno's reef east to Tinak. On the way she looks down for the first time with the chart in mind: on the ocean side the swell breaks white on the reef, on the lagoon side the water is calm and pale green.\n\n*Navigation:* depart Majuro to the east and cross about 20 NM of open water to Arno Atoll. Cruise 1,500 ft. Fly a low pass along the Ine strip, then follow the southern reef of Arno east to Tinak. Tinak is a short unpaved strip close to the water; watch for people and animals on the runway.",
+        "uk": "**Жилка 1 — Дідів атол.** Перша жилка карти — найкоротша: з Маджуро до Арно, сусіднього атолу на сході, де дід Лейлані будував каное на березі лагуни. Саме Маджуро — тонка стрічка суходолу довкола лагуни, і будинки столиці тісняться вздовж дороги від аеропорту до Делапу.\n\nЛейлані проходить низько над смугою в Іне, де досі живуть її кузени, а тоді йде вздовж рифу Арно на схід до Тінака. Дорогою вона вперше дивиться вниз із картою в думках: з океанського боку хвиля розбивається на рифі білою піною, з боку лагуни вода спокійна й блідо-зелена.\n\n*Навігація:* виліт із Маджуро на схід, близько 20 миль відкритої води до атолу Арно. Крейсерська висота 1500 футів. Пройдіть низько вздовж смуги в Іне, далі вздовж південного рифу Арно на схід до Тінака. У Тінаку коротка ґрунтова смуга біля самої води; зважайте на людей і тварин на смузі."
+      }
+    },
+    {
+      "from": "N18",
+      "to": "1Q9",
+      "via": [{ "name": { "en": "Mili Atoll", "uk": "Атол Мілі" }, "lat": 6.1262, "lon": 171.98 }],
+      "briefing": {
+        "en": "**Rib 2 — The southern corner.** Mili lies at the south-eastern corner of the Marshalls, a big atoll with many islets on a reef that runs for miles. On the stick chart it sits where the curved ribs meet: here, Leilani's grandfather explained, the swell from the east and the swell from the south cross each other, and a navigator could feel the boat pitch in two directions at once.\n\nFrom the air the meeting is easy to see on a clear day: two sets of long lines on the water, at an angle, like the weave of a mat. Leilani circles the eastern side of the atoll before landing and takes her first photograph for the chart.\n\n*Navigation:* fly south from Tinak over about 50 NM of open water to Mili Atoll. Cruise 2,500 ft. Pass the eastern islets of Mili, then follow the reef west to the airstrip on Mili islet. The Mili runway is unpaved and short; expect gusty trade winds from the north-east.",
+        "uk": "**Жилка 2 — Південний ріг.** Мілі лежить на південно-східному розі Маршаллів — великий атол із безліччю острівців на рифі, що тягнеться на милі. На карті з паличок він стоїть там, де сходяться вигнуті жилки: тут, пояснював дід Лейлані, хвиля зі сходу перетинає хвилю з півдня, і мореплавець відчував, як човен хитається одразу у два боки.\n\nУ ясний день цю зустріч легко побачити згори: два ряди довгих ліній на воді, під кутом, наче переплетення мати. Перед посадкою Лейлані кружляє над східним боком атолу й робить перше фото для карти.\n\n*Навігація:* на південь від Тінака, близько 50 миль відкритої води до атолу Мілі. Крейсерська висота 2500 футів. Пройдіть над східними острівцями Мілі, а тоді вздовж рифу на захід до смуги на острівці Мілі. Смуга в Мілі ґрунтова й коротка; чекайте поривчастого пасату з північного сходу."
+      }
+    },
+    {
+      "from": "1Q9",
+      "to": "N55",
+      "via": [
+        { "name": { "en": "Jaluit Atoll", "uk": "Атол Джалуїт" }, "lat": 6.0, "lon": 169.5667 }
+      ],
+      "briefing": {
+        "en": "**Rib 3 — The old capital.** The longest rib so far crosses from the sunrise chain to the sunset chain, more than a hundred miles with nothing but ocean below. The old navigators knew the moment when one atoll's swell faded and the next one's began; Leilani has a GPS, but she switches its screen off for a while and steers by the sun and the swell lines.\n\nJaluit appears as a dark line of palms on the horizon. When the islands were a German colony, the administration sat at Jabor on Jaluit, and traders came here for copra. In the Second World War it became a Japanese seaplane base, and rusting remains can still be found among the palms.\n\n*Navigation:* set course west from Mili over about 120 NM of open ocean. Cruise 4,500 ft for range and radio coverage, and carry plenty of fuel. Cross Jaluit's lagoon to its southern side and land at the Jaluit strip. The runway is long but unpaved; check the surface after rain.",
+        "uk": "**Жилка 3 — Стара столиця.** Найдовша поки що жилка веде від ланцюга світанку до ланцюга заходу — понад сотню миль, і внизу тільки океан. Давні мореплавці знали мить, коли хвиля одного атолу згасала й починалася хвиля наступного; у Лейлані є GPS, але вона на якийсь час вимикає екран і править за сонцем і лініями хвиль.\n\nДжалуїт з'являється на обрії темною смужкою пальм. Коли острови були німецькою колонією, адміністрація сиділа в Джаборі на Джалуїті, і сюди припливали торговці по копру. У Другу світову тут була японська база гідролітаків, і серед пальм досі можна натрапити на іржаві рештки.\n\n*Навігація:* курс на захід від Мілі, близько 120 миль відкритого океану. Крейсерська висота 4500 футів — заради запасу й радіозв'язку; візьміть пального з запасом. Перетніть лагуну Джалуїта до її південного боку й сідайте на смугу Джалуїт. Смуга довга, але ґрунтова — після дощу перевірте покриття."
+      }
+    },
+    {
+      "from": "N55",
+      "to": "Q51",
+      "via": [
+        { "name": { "en": "Jaluit Lagoon", "uk": "Лагуна Джалуїта" }, "lat": 6.0, "lon": 169.5667 }
+      ],
+      "briefing": {
+        "en": "**Rib 4 — An island without a lagoon.** Kili is unusual in the Marshalls: a single small island with no lagoon at all, surrounded by a reef where the surf breaks hard. On the stick chart it is a lonely shell with the swell lines bending tightly around it. Landing a canoe here was always difficult, and Leilani's grandfather used to say that Kili teaches patience.\n\nThe hop from Jaluit is short. Leilani flies once more across the wide lagoon of Jaluit, then out through the reef into deep blue water, and soon the green dot of Kili appears in the surf.\n\n*Navigation:* depart Jaluit to the north, cross the lagoon, then turn west-south-west over about 30 NM of open water to Kili. Cruise 2,000 ft. The Kili strip runs along the island; it is unpaved and the surf is close to both ends, so expect turbulence and salt spray on a windy day.",
+        "uk": "**Жилка 4 — Острів без лагуни.** Кілі — незвичний для Маршаллів: один маленький острів зовсім без лагуни, оточений рифом, на якому б'ється важкий прибій. На карті з паличок це самотня мушля, а лінії хвиль тісно огинають її. Причалити сюди на каное завжди було важко, і дід Лейлані казав, що Кілі вчить терпіння.\n\nПереліт із Джалуїта короткий. Лейлані ще раз пролітає над широкою лагуною Джалуїта, а тоді крізь риф виходить над глибоку синю воду, і невдовзі в прибої з'являється зелена цятка Кілі.\n\n*Навігація:* виліт із Джалуїта на північ через лагуну, далі на захід-південний захід, близько 30 миль відкритої води до Кілі. Крейсерська висота 2000 футів. Смуга на Кілі тягнеться вздовж острова, вона ґрунтова, а прибій підходить до обох її кінців — у вітряний день чекайте турбулентності й солоних бризок."
+      }
+    },
+    {
+      "from": "Q51",
+      "to": "3N0",
+      "via": [
+        { "name": { "en": "Namdrik Atoll", "uk": "Атол Намдрік" }, "lat": 5.6167, "lon": 168.1167 }
+      ],
+      "briefing": {
+        "en": "**Rib 5 — The garden atoll.** Namdrik, also written Namorik, is a small atoll at the south-western edge of the country. It is known for its gardens: breadfruit, pandanus and the taro grown in pits dug into the coral, as well as the fine handicrafts the women of the atoll weave. Leilani brings a gift from her grandmother for a weaver here, and in return she will take home a new pandanus mat for the stick chart.\n\nThe flight is a straight line west along the southern edge of the Ralik chain, with the sun behind and the swell rolling under the wings.\n\n*Navigation:* fly due west from Kili over about 60 NM of open ocean. Cruise 3,000 ft. Namdrik's islets appear as a small green ring; pass over the lagoon and land on the strip on the main islet. The runway is short and unpaved, with palms close to the edges.",
+        "uk": "**Жилка 5 — Атол-сад.** Намдрік, або Наморік, — маленький атол на південно-західному краю країни. Він славиться городами: хлібне дерево, пандан і таро, яке вирощують у ямах, вибитих у кораловій породі, а ще тонкими виробами, що їх плетуть жінки атолу. Лейлані везе тутешній ткалі гостинець від бабусі, а натомість забере додому нову мату з пандануса для карти з паличок.\n\nПереліт — пряма лінія на захід уздовж південного краю ланцюга Ралік: сонце позаду, а під крилами котиться хвиля.\n\n*Навігація:* рівно на захід від Кілі, близько 60 миль відкритого океану. Крейсерська висота 3000 футів. Острівці Намдріку видно як маленьке зелене кільце; пройдіть над лагуною й сідайте на смугу на головному острівці. Смуга коротка й ґрунтова, пальми стоять при самих краях."
+      }
+    },
+    {
+      "from": "3N0",
+      "to": "PKWA",
+      "via": [
+        {
+          "name": { "en": "Ailinglaplap Atoll", "uk": "Атол Айлінглаплап" },
+          "lat": 7.5,
+          "lon": 168.7333
+        },
+        { "name": { "en": "Namu Atoll", "uk": "Атол Наму" }, "lat": 7.9833, "lon": 168.1736 }
+      ],
+      "briefing": {
+        "en": "**Rib 6 — Up the sunset chain.** This is the longest rib of the chart, running north through the heart of the Ralik chain. Ailinglaplap is one of the largest atolls of the country, a wide lagoon ringed by dozens of islets. Namu follows, a long triangle of reef. Between them Leilani practises what her grandfather called *seeing the island before it appears*: the swell bends and changes rhythm while the atoll is still below the horizon.\n\nAt the end lies Kwajalein, which encloses one of the largest lagoons in the world. Its southern island is home to a US military base with a long runway.\n\n*Navigation:* fly north-north-east from Namdrik over open ocean to Ailinglaplap, then north-west past Namu to Kwajalein, about 200 NM in total. Cruise 5,500 ft, carry generous fuel reserves and file a flight plan. Kwajalein is a controlled military airfield with a long paved runway; contact the tower in good time.",
+        "uk": "**Жилка 6 — Угору ланцюгом заходу.** Це найдовша жилка карти, вона йде на північ крізь серце ланцюга Ралік. Айлінглаплап — один із найбільших атолів країни: широка лагуна в кільці з десятків острівців. Далі — Наму, довгий трикутник рифу. Між ними Лейлані вправляється в тому, що дід називав *бачити острів до того, як він з'явиться*: хвиля змінює напрямок і ритм, коли атол ще за обрієм.\n\nНаприкінці лежить Кваджалейн, що обіймає одну з найбільших лагун світу. На його південному острові — військова база США з довгою злітною смугою.\n\n*Навігація:* на північ-північний схід від Намдріку над відкритим океаном до Айлінглаплапу, далі на північний захід повз Наму до Кваджалейну, разом близько 200 миль. Крейсерська висота 5500 футів, щедрий запас пального й поданий план польоту. Кваджалейн — контрольований військовий аеродром із довгою бетонною смугою; виходьте на зв'язок із вежею завчасно."
+      }
+    },
+    {
+      "from": "PKWA",
+      "to": "PKRO",
+      "via": [
+        { "name": { "en": "Omelek Island", "uk": "Острів Омелек" }, "lat": 9.0478, "lon": 167.7431 }
+      ],
+      "briefing": {
+        "en": "**Rib 7 — The lagoon of history.** Kwajalein's reef runs in a vast loop with about ninety islets strung along it. In early 1944 American forces captured the atoll in the Battle of Kwajalein, fighting at the southern end and on the twin islands of Roi and Namur in the north. Today Roi-Namur is joined by a causeway and has an airfield of its own.\n\nOn the way north Leilani passes the tiny islet of Omelek. In September 2008 a Falcon 1 rocket launched from here became the first privately developed liquid-fuelled rocket to reach Earth orbit. Her grandfather would have liked that, she thinks: a rocket also has to read the sky.\n\n*Navigation:* fly north along the eastern reef of Kwajalein Atoll at 2,000 ft, keeping the lagoon on your left, past Omelek to Roi-Namur at the northern corner. Both airfields are military and controlled; expect restricted areas around the islands and follow ATC instructions. Roi-Namur has a paved runway surrounded by water.",
+        "uk": "**Жилка 7 — Лагуна історії.** Риф Кваджалейну тягнеться величезною петлею, на якій нанизано близько дев'яноста острівців. На початку 1944 року американські війська захопили атол у битві за Кваджалейн, бої йшли на південному краю та на островах-близнюках Рой і Намур на півночі. Нині Рой-Намур з'єднує дамба, і там є власний аеродром.\n\nДорогою на північ Лейлані минає крихітний острівець Омелек. У вересні 2008 року ракета Falcon 1, запущена звідси, стала першою приватно розробленою рідинною ракетою, що вийшла на орбіту Землі. Дідові це сподобалося б, думає вона: ракета теж мусить уміти читати небо.\n\n*Навігація:* на північ уздовж східного рифу атолу Кваджалейн на 2000 футах, лагуна ліворуч, повз Омелек до Рой-Намура на північному розі. Обидва аеродроми військові й контрольовані; довкола островів чекайте зон обмеження й виконуйте вказівки диспетчера. На Рой-Намурі бетонна смуга, з усіх боків оточена водою."
+      }
+    },
+    {
+      "from": "PKRO",
+      "to": "N36",
+      "via": [
+        { "name": { "en": "Likiep Atoll", "uk": "Атол Лікієп" }, "lat": 9.885, "lon": 169.1435 }
+      ],
+      "briefing": {
+        "en": "**Rib 8 — Crossing to the sunrise.** Now the chart turns east, across the gap between the two chains. Likiep lies in the middle of the Ratak chain, a quiet atoll that grew rich on copra plantations in the late 19th and early 20th centuries; some of the old plantation houses still stand among the palms.\n\nThis is the leg Leilani has been waiting for. Her grandfather tied one long curved rib across this gap: the swell coming from the east, the one a navigator kept on the same side of the canoe for a whole day and night. Today the trade winds are steady, and from 4,500 ft she can see the long lines march across the sea below, exactly as the sticks show them.\n\n*Navigation:* fly east from Roi-Namur over about 100 NM of open ocean to Likiep, then east-south-east to Wotje. Cruise 4,500 ft. Wotje's airstrip lies on the main islet in the north-west of the atoll; the runway is unpaved, and you may see the remains of Second World War installations on the islet.",
+        "uk": "**Жилка 8 — Переправа до світанку.** Тепер карта повертає на схід, через проміжок між двома ланцюгами. Лікієп лежить посередині ланцюга Ратак — тихий атол, що розбагатів на копрових плантаціях наприкінці XIX — на початку XX століття; деякі старі плантаторські будинки досі стоять серед пальм.\n\nЦього етапу Лейлані чекала найбільше. Через цей проміжок дід перекинув одну довгу вигнуту жилку: хвилю зі сходу, яку стерновий цілу добу тримав з одного боку каное. Сьогодні пасат рівний, і з 4500 футів вона бачить, як унизу через море марширують довгі лінії — точнісінько так, як показують палички.\n\n*Навігація:* на схід від Рой-Намура, близько 100 миль відкритого океану до Лікієпу, далі на схід-південний схід до Вотьє. Крейсерська висота 4500 футів. Смуга Вотьє — на головному острівці в північно-західній частині атолу; вона ґрунтова, а на острівці видно рештки споруд часів Другої світової."
+      }
+    },
+    {
+      "from": "N36",
+      "to": "03N",
+      "via": [
+        { "name": { "en": "Ailuk Atoll", "uk": "Атол Айлук" }, "lat": 10.3167, "lon": 169.9333 }
+      ],
+      "briefing": {
+        "en": "**Rib 9 — The far north.** North of Wotje the sunrise chain thins out into small, remote atolls. Ailuk is a quiet ring of islets with fishing canoes on its lagoon, and Leilani dips a wing to the boats below. Utirik, further north, is one of the northernmost inhabited atolls of the country, with a short airstrip and only an occasional flight.\n\nOn the chart this part is drawn with only a few sticks. Her grandfather never sailed here; he knew it from the songs of other navigators. Leilani writes down what she sees so that the next chart, the one she plans to make herself, will have more ribs in the north.\n\n*Navigation:* fly north from Wotje over about 50 NM of open water to Ailuk, then continue north to Utirik. Cruise 3,500 ft. The Utirik strip is short and unpaved, on the main islet of a small atoll; flights are rare, so check the runway on a low pass before landing.",
+        "uk": "**Жилка 9 — Далека північ.** На північ від Вотьє ланцюг світанку рідшає і розсипається на маленькі віддалені атоли. Айлук — тихе кільце острівців із рибальськими каное на лагуні, і Лейлані хитає крилом човнам унизу. Утірік, ще далі на північ, — один із найпівнічніших заселених атолів країни, з короткою смугою й нечастими рейсами.\n\nНа карті ця частина позначена лише кількома паличками. Дід ніколи сюди не плавав; він знав ці місця з пісень інших мореплавців. Лейлані записує все, що бачить, щоб у наступній карті — тій, яку вона збирається зробити сама, — на півночі було більше жилок.\n\n*Навігація:* на північ від Вотьє, близько 50 миль відкритої води до Айлуку, далі на північ до Утіріку. Крейсерська висота 3500 футів. Смуга в Утіріку коротка й ґрунтова, на головному острівці маленького атолу; рейси тут рідкісні, тож перед посадкою оглядайте смугу з низького проходу."
+      }
+    },
+    {
+      "from": "03N",
+      "to": "3N1",
+      "via": [
+        { "name": { "en": "Mejit Island", "uk": "Острів Меджит" }, "lat": 10.2775, "lon": 170.8692 }
+      ],
+      "briefing": {
+        "en": "**Rib 10 — The lone island.** Mejit is one of the few single islands of the sunrise chain, a raised coral island with a small freshwater lake in its middle, rare in the Marshalls. On the chart it is a shell sitting outside the main line of the chain, with the swell bending around it like water around a stone in a stream.\n\nFrom there Leilani turns south towards Maloelap. On Taroa, one of its islets, lie the ruins of a Japanese airfield from the Second World War, with aircraft wrecks rusting in the bush. She remembers her grandfather telling her that the elders here learned the names of aircraft before they learned to read.\n\n*Navigation:* fly south-east from Utirik over about 80 NM of open ocean to Mejit, then south over another 95 NM to Maloelap. Cruise 4,500 ft and plan fuel for the long water crossing. The Maloelap strip is on Taroa islet on the eastern side of the atoll; unpaved runway.",
+        "uk": "**Жилка 10 — Самотній острів.** Меджит — один із небагатьох одиночних островів ланцюга світанку: піднятий кораловий острів із маленьким прісним озером посередині, що для Маршаллів рідкість. На карті це мушля осторонь головної лінії ланцюга, а хвиля огинає її, як вода в потоці огинає камінь.\n\nЗвідти Лейлані повертає на південь, до Малоелапу. На Тароа, одному з його острівців, лежать руїни японського аеродрому часів Другої світової, а в чагарях іржавіють уламки літаків. Вона пригадує, як дід розповідав, що старійшини тут вивчили назви літаків раніше, ніж навчилися читати.\n\n*Навігація:* на південний схід від Утіріку, близько 80 миль відкритого океану до Меджита, далі на південь ще близько 95 миль до Малоелапу. Крейсерська висота 4500 футів; розрахуйте пальне на довгу переправу над водою. Смуга Малоелапу — на острівці Тароа в східній частині атолу; ґрунтова."
+      }
+    },
+    {
+      "from": "3N1",
+      "to": "PKMJ",
+      "via": [{ "name": { "en": "Aur Atoll", "uk": "Атол Аур" }, "lat": 8.2, "lon": 171.1 }],
+      "briefing": {
+        "en": "**Rib 11 — Home with a new chart.** The last rib runs south down the sunrise chain past Aur, a quiet atoll of fishermen and canoe sailors, to Majuro. Leilani has flown both chains now, more than a thousand miles of ocean, and she has seen with her own eyes the swells her grandfather tied in sticks.\n\nAt home she will sit down with the old chart, a bundle of fresh palm ribs and a box of shells, and begin a new one with her cousins in Arno. It will not be a copy. It will show what she saw from above: the lines crossing near Mili, the curve around Kili, the long swell between the chains. *The chart is not the sea*, her grandfather said. But now she knows how to see it.\n\n*Navigation:* fly south from Maloelap over about 30 NM of water to Aur, then continue south over about 70 NM of open ocean to Majuro. Cruise 3,500 ft. Majuro's Marshall Islands International Airport lies on the narrow southern rim of the atoll; long paved runway with water on both sides, so expect crosswinds.",
+        "uk": "**Жилка 11 — Додому з новою картою.** Остання жилка йде на південь уздовж ланцюга світанку повз Аур — тихий атол рибалок і стернових каное — до Маджуро. Лейлані облетіла вже обидва ланцюги, понад тисячу миль океану, і на власні очі бачила хвилі, які дід зв'язав із паличок.\n\nВдома вона сяде зі старою картою, оберемком свіжих пальмових жилок і коробкою мушель і разом із кузенами з Арно почне нову. Це не буде копія. Вона покаже те, що Лейлані бачила згори: перехрещені лінії біля Мілі, вигин довкола Кілі, довгу хвилю між ланцюгами. *Карта — не море*, казав дід. Але тепер вона вміє його бачити.\n\n*Навігація:* на південь від Малоелапу, близько 30 миль води до Ауру, далі на південь ще близько 70 миль відкритого океану до Маджуро. Крейсерська висота 3500 футів. Міжнародний аеропорт Маджуро лежить на вузькому південному обідку атолу; довга бетонна смуга з водою по обидва боки, тож чекайте бокового вітру."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart"]
+}

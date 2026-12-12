@@ -1,0 +1,223 @@
+{
+  "id": "world-vfr-ir",
+  "countries": ["IR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Iran: The Autumn Bird Count from Lake Urmia to the Caspian",
+    "uk": "Іран: Осінній облік птахів від озера Урмія до Каспію"
+  },
+  "summary": {
+    "en": "Two ornithologists borrow a light aircraft to count the waterbirds of northern Iran during the autumn migration. Twelve legs from the Armenian monasteries near Mount Ararat past Lake Urmia, over the green Caspian shore where the world's wetland treaty was signed, to the brick tower of Gonbad-e Qabus and the edge of the desert.",
+    "uk": "Двоє орнітологів позичають легкий літак, щоб полічити водоплавних птахів півночі Ірану під час осінньої міграції. Дванадцять етапів — від вірменських монастирів біля Арарату повз озеро Урмія, над зеленим каспійським берегом, де підписали світову угоду про водно-болотні угіддя, до цегляної вежі Гонбад-е Кабус і краю пустелі."
+  },
+  "story": {
+    "en": "Every October millions of birds pour south out of Siberia and the Kazakh steppe. Many of them stop in northern Iran: on the salt shores of Lake Urmia, in the lagoons and rice fields of the Caspian coast, in the reed beds of Gorgan Bay. Counting them from the ground takes weeks. Counting them from the air takes a good pilot, a steady hand on the clipboard and a lot of patience.\n\nDr Shirin Rahimi has counted birds for twenty years, mostly with binoculars and muddy boots. This autumn her university has found the money for something new: a week of flying in a high-wing four-seater, low and slow, from the Turkish border to the edge of the great desert. Her pilot is Kaveh, a former crop-sprayer pilot who knows how to fly at 500 feet over a marsh without frightening anything, and who claims he can tell a flamingo from a pelican at a hundred knots.\n\nTheir route follows the birds. It begins in the far north-west, beside the snowy cone of Ararat and the old Armenian monastery of Saint Thaddeus, then runs down to Lake Urmia, once one of the largest salt lakes in the world and now much shrunken. From Tabriz it crosses the shoulder of Mount Sabalan to Ardabil and drops down to the Caspian shore, where the land lies below sea level. Along the coast are the Anzali lagoon, the tea hills of Lahijan, the town of Ramsar that gave its name to the world's treaty on wetlands, the rice fields of Mazandaran and the long sandy arm of Miankaleh. At the end, the birds' road turns east into the Turkmen steppe and Shirin's into the dry country of Shahroud and Semnan.\n\nEach leg is one page of the tally sheet. Fly it low where the briefing allows, high where the mountains demand, and help Shirin add up the numbers.",
+    "uk": "Щожовтня мільйони птахів линуть на південь із Сибіру та казахського степу. Чимало з них зупиняється на півночі Ірану: на солоних берегах Урмії, в лагунах і рисових полях каспійського узбережжя, в очеретах Горганської затоки. Лічити їх із землі — справа на тижні. Лічити з повітря — потрібен добрий пілот, тверда рука з планшетом і безмежне терпіння.\n\nДокторка Ширін Рахімі рахує птахів уже двадцять років — здебільшого з біноклем і в заляпаних болотом чоботях. Цієї осені її університет знайшов гроші на щось нове: тиждень польотів на чотиримісному високоплані, низько й повільно, від турецького кордону до краю великої пустелі. Її пілот — Кavé… Каве, колишній пілот сільгоспавіації, що вміє пройти над болотом на п'ятистах футах і нікого не сполохати, і запевняє, що відрізнить фламінго від пелікана на швидкості сто вузлів.\n\nЇхній маршрут іде за птахами. Він починається на крайньому північному заході, біля засніженого конуса Арарату й давнього вірменського монастиря Святого Тадея, спускається до Урмії — колись одного з найбільших солоних озер світу, а нині дуже обмілілого. Від Тебриза веде через плече гори Сабалан до Ардебіля й опускається до Каспію, де суходіл лежить нижче рівня моря. Уздовж узбережжя — лагуна Анзалі, чайні пагорби Лахіджана, місто Рамсар, що дало назву світовій угоді про водно-болотні угіддя, рисові поля Мазендерану й довга піщана рука Міанкале. Наприкінці пташиний шлях повертає на схід, у туркменський степ, а Ширінин — у посушливий край Шахруда й Семнана.\n\nКожен етап — одна сторінка облікового бланка. Летіть низько, де дозволяє брифінг, і високо, де вимагають гори, — і допоможіть Ширін підбити підсумки."
+  },
+  "legs": [
+    {
+      "from": "XOI0003",
+      "to": "OITK",
+      "via": [
+        {
+          "name": { "en": "Monastery of Saint Thaddeus", "uk": "Монастир Святого Тадея" },
+          "lat": 39.0922,
+          "lon": 44.5444,
+          "q": "Q842826"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 1 — Under Ararat.** The count begins with a mountain, not a bird. From Maku, squeezed into a narrow gorge, Kaveh climbs out and there it is to the north, across the border: Ararat, its snow cap bright above the haze. The first flock of the trip, a long skein of geese, crosses in front of it, and Shirin writes the first number of the survey with a shaking pencil. Then they turn south-west into the hills to find the Monastery of Saint Thaddeus, the \"Black Church\", standing alone in a bare valley. Together with other Armenian monasteries of the region it was inscribed on the UNESCO World Heritage List in 2008. From the air its dark and light stones are as clear as a chessboard.\n\n*Navigation:* climb out of Maku's valley carefully; the field is above 4,000 ft and surrounded by ridges. Fly south-west over the hills to the monastery, then south-east down the valleys to the plain of Khoy. Cruise 7,500 ft and stay well inside Iranian airspace, clear of the borders to the west and north. Khoy lies on an open plain at about 3,900 ft.",
+        "uk": "**Обліковий бланк 1 — Під Араратом.** Облік починається з гори, а не з птаха. З Маку, затиснутого у вузькій ущелині, Каве набирає висоту — і ось вона на півночі, за кордоном: Арарат, його снігова шапка сяє над серпанком. Перша зграя подорожі, довгий ключ гусей, перетинає небо на тлі гори, і Ширін тремтячим олівцем записує перше число обліку. Потім вони повертають на південний захід, у пагорби, шукати монастир Святого Тадея — «Чорну церкву», що самотньо стоїть у голій долині. Разом з іншими вірменськими монастирями краю 2008 року його внесли до Списку світової спадщини ЮНЕСКО. З повітря його темне й світле каміння видно чітко, мов шахівницю.\n\n*Навігація:* вибирайтеся з долини Маку обережно: аеродром лежить вище 4000 футів, навколо гребені. Летіть на південний захід над пагорбами до монастиря, потім на південний схід долинами до рівнини Хоя. Крейсерська висота 7500 футів; тримайтеся глибоко в іранському просторі, далеко від кордонів на заході й півночі. Хой — на відкритій рівнині, на висоті близько 3900 футів."
+      }
+    },
+    {
+      "from": "OITK",
+      "to": "OITR",
+      "via": [
+        {
+          "name": { "en": "Seh Gonbad Tower, Urmia", "uk": "Вежа Се-Гонбад, Урмія" },
+          "lat": 37.5432,
+          "lon": 45.0763,
+          "q": "Q5952369"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 2 — The western shore.** South of Khoy the plain opens towards Lake Urmia, and the first wetlands appear: river mouths, flooded meadows, salt flats glittering white. Kaveh drops to 1,000 ft above the ground and slows down. Shirin counts ducks and coots in hundreds and waders in thousands, calling numbers into her recorder because writing has become impossible. On the far side of the city of Urmia the old brick tomb tower of Seh Gonbad, a medieval monument, stands among modern streets; Kaveh circles it once while Shirin catches up with her notes. The lake itself is visible to the east as a pale line on the horizon. Shirin says that when she was a student it came almost up to the edge of the city's fields.\n\n*Navigation:* fly south from Khoy over the plain, keeping the lake to your left and the border mountains well to your right. Pass over the city of Urmia at 2,000 ft above ground or higher and find the brick tower in the centre, then turn north-east to the airport. Cruise 6,000 ft. Urmia airport lies east of the city, close to the lake shore, at about 4,300 ft.",
+        "uk": "**Обліковий бланк 2 — Західний берег.** На південь від Хоя рівнина розкривається до озера Урмія, і з'являються перші угіддя: гирла річок, затоплені луки, солончаки, що виблискують білим. Каве знижується до тисячі футів над землею й збавляє швидкість. Ширін лічить качок і лисок сотнями, а куликів — тисячами, і вже диктує числа на диктофон, бо писати стало неможливо. По той бік Урмії серед сучасних вулиць стоїть стара цегляна гробниця-вежа Се-Гонбад, середньовічна пам'ятка; Каве робить над нею коло, поки Ширін наздоганяє записи. Саме озеро видніє на сході блідою смугою на обрії. Ширін каже, що коли вона була студенткою, воно підступало майже до міських полів.\n\n*Навігація:* летіть на південь від Хоя над рівниною, озеро тримайте ліворуч, прикордонні гори — далеко праворуч. Над Урмією тримайтеся не нижче 2000 футів над землею, знайдіть цегляну вежу в центрі, потім поверніть на північний схід до аеропорту. Крейсерська висота 6000 футів. Аеропорт Урмії — на схід від міста, біля берега озера, на висоті близько 4300 футів."
+      }
+    },
+    {
+      "from": "OITR",
+      "to": "OITT",
+      "via": [
+        {
+          "name": { "en": "Shahi Island, Lake Urmia", "uk": "Острів Шахі, озеро Урмія" },
+          "lat": 37.85,
+          "lon": 45.5,
+          "q": "Q2016478"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 3 — The pink water.** Lake Urmia is a hypersaline lake, far saltier than the sea, and in its warm shallows tiny brine shrimp live in vast numbers. They are what the flamingos come for, and when algae bloom the water itself turns red and pink. Over the past decades the lake has lost much of its water, and large parts of the old bed are now white salt desert; in wet years it partly fills again. Today there is water around Shahi, once an island and now joined to the shore, and Shirin finds what she hoped for: a line of flamingos along the edge, pink on pink. Kaveh keeps well away and high, and she counts them through binoculars. Beyond the lake rise the volcanic slopes of Sahand, and Tabriz, one of the great trading cities of the Silk Road, with a historic bazaar on the UNESCO World Heritage List.\n\n*Navigation:* fly east across the lake to Shahi, then north-east along the shore past the causeway towards Tabriz. Stay at 1,500 ft or more above the water near birds, then climb to 6,500 ft for the hills. Tabriz is a busy international airport west of the city; call early.",
+        "uk": "**Обліковий бланк 3 — Рожева вода.** Урмія — гіперсолоне озеро, значно солоніше за море, і в його теплих мілинах у величезній кількості живуть крихітні солоноводні рачки-артемії. Саме по них прилітають фламінго, а коли цвітуть водорості, сама вода стає червоною й рожевою. За останні десятиліття озеро втратило багато води, і великі ділянки колишнього дна тепер — біла соляна пустеля; у дощові роки воно частково наповнюється знову. Сьогодні біля Шахі — колись острова, а тепер з'єднаного з берегом — вода є, і Ширін знаходить те, на що сподівалася: шеренгу фламінго вздовж краю, рожеве на рожевому. Каве тримається далеко й високо, а вона лічить їх у бінокль. За озером здіймаються вулканічні схили Сехенду і Тебриз — одне з великих торгових міст Шовкового шляху, чий історичний базар внесено до Списку світової спадщини ЮНЕСКО.\n\n*Навігація:* летіть на схід через озеро до Шахі, потім на північний схід уздовж берега повз дамбу до Тебриза. Біля птахів тримайтеся не нижче 1500 футів над водою, а над пагорбами наберіть 6500. Тебриз — жвавий міжнародний аеропорт на захід від міста; виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "OITT",
+      "to": "OITL",
+      "via": [
+        {
+          "name": { "en": "Mount Sabalan", "uk": "Гора Сабалан" },
+          "lat": 38.2669,
+          "lon": 47.8369,
+          "q": "Q1364168"
+        },
+        {
+          "name": { "en": "Shorabil Lake", "uk": "Озеро Шорабіль" },
+          "lat": 38.2133,
+          "lon": 48.2828,
+          "q": "Q3539715"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 4 — The shoulder of Sabalan.** Today's page is nearly empty, and Shirin does not mind: this is the leg for the mountains. East of Tabriz the road climbs onto high, bare plateaus, and ahead rises Sabalan, an extinct volcano more than 4,800 m high with a small crater lake near its summit that stays frozen for much of the year. Kaveh keeps the mountain on his left and flies along its southern shoulder, where shepherds' summer camps dot the high pastures. On the far side lies Ardabil, an old city on a cold plateau, home of the shrine of Sheikh Safi al-Din, a UNESCO World Heritage site. Just outside the city the little Shorabil Lake gives Shirin her only numbers of the day: a few dozen grebes and a pair of ruddy shelducks.\n\n*Navigation:* fly east from Tabriz over the plateau and pass well south of Sabalan's summit; do not try to cross the mountain. Cruise 9,500 ft; expect mountain waves and turbulence on the lee side in a westerly wind. Then descend towards Ardabil and find Shorabil Lake on the south edge of the city. Ardabil's airport lies at about 4,300 ft.",
+        "uk": "**Обліковий бланк 4 — Плече Сабалану.** Сьогоднішня сторінка майже порожня, і Ширін це не засмучує: цей етап — для гір. На схід від Тебриза дорога здіймається на високі голі плато, а попереду виростає Сабалан — згаслий вулкан заввишки понад 4800 метрів із невеличким кратерним озером біля вершини, що більшу частину року стоїть замерзле. Каве тримає гору ліворуч і летить уздовж її південного плеча, де на високих пасовищах біліють літні табори пастухів. По той бік лежить Ардебіль — давнє місто на холодному плато, де стоїть усипальниця шейха Сафі ад-Діна, об'єкт світової спадщини ЮНЕСКО. Біля самого міста невеличке озеро Шорабіль дає Ширін єдині за день числа: кілька десятків пірникоз і пару огарів.\n\n*Навігація:* летіть на схід від Тебриза над плато й обходьте вершину Сабалану далеко з півдня; не намагайтеся перетнути гору. Крейсерська висота 9500 футів; при західному вітрі чекайте гірських хвиль і турбулентності з підвітряного боку. Потім знижуйтеся до Ардебіля й знайдіть озеро Шорабіль на південній околиці міста. Аеропорт Ардебіля — на висоті близько 4300 футів."
+      }
+    },
+    {
+      "from": "OITL",
+      "to": "OIGG",
+      "via": [
+        { "name": { "en": "Anzali Lagoon", "uk": "Лагуна Анзалі" }, "lat": 37.45, "lon": 49.4 }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 5 — Down to the sea.** This is the most dramatic descent of the trip. From Ardabil's dry plateau, more than 4,000 ft up, the land falls away to the east in a wall of forested ridges, and below them lies the Caspian coast: green, wet, rice fields and tea gardens, and the sea itself, which lies about 28 m below the ocean level. Kaveh shows Shirin the altimeter on the approach later in the day: a field elevation below zero. The prize of the leg is the Anzali Lagoon, a great shallow wetland of reeds and water lilies behind the port of Bandar Anzali. Here Shirin's numbers explode: coots, pochards, cormorants, herons, and a flock of pelicans riding a thermal over the reed beds.\n\n*Navigation:* fly east from Ardabil and cross the Talysh ridges at 8,500 ft or higher; cloud often sits on the eastern slopes, so turn back if it does. Descend over the coastal plain to Anzali and fly along the lagoon's edge at no less than 1,000 ft above the water. Then head south-east to Rasht. Rasht's runway is almost at sea level; expect humid air and low cloud.",
+        "uk": "**Обліковий бланк 5 — Униз до моря.** Це найефектніше зниження всієї подорожі. Від сухого плато Ардебіля, вищого за 4000 футів, земля на сході обривається стіною лісистих хребтів, а під ними лежить каспійське узбережжя: зелене, вологе, рисові поля й чайні сади, і саме море — приблизно на 28 метрів нижче рівня океану. Пізніше на заході Каве показує Ширін висотомір: висота аеродрому нижче нуля. Головна здобич етапу — лагуна Анзалі, велике мілке угіддя з очеретами й лататтям за портом Бендер-Анзалі. Тут Ширінині числа злітають до небес: лиски, черні, баклани, чаплі й зграя пеліканів, що кружляє на висхідному потоці над очеретами.\n\n*Навігація:* летіть на схід від Ардебіля й перетинайте Талиські хребти на висоті не менше 8500 футів; на східних схилах часто лежать хмари — якщо так, повертайте назад. Знижуйтеся над прибережною рівниною до Анзалі й ідіть уздовж краю лагуни не нижче 1000 футів над водою. Потім на південний схід до Решта. Смуга Решта майже на рівні моря; чекайте вологого повітря й низької хмарності."
+      }
+    },
+    {
+      "from": "OIGG",
+      "to": "OINR",
+      "via": [
+        {
+          "name": { "en": "Lahijan tea hills", "uk": "Чайні пагорби Лахіджана" },
+          "lat": 37.207,
+          "lon": 50.004
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 6 — The town of the treaty.** Shirin has saved this leg for a reason. On 2 February 1971 delegates from eighteen countries met in the small Caspian resort of Ramsar and signed the Convention on Wetlands, the first global treaty to protect a type of habitat. It is still known simply as the Ramsar Convention, and 2 February is World Wetlands Day. For an ornithologist, landing at Ramsar is a kind of pilgrimage. On the way Kaveh follows the coast past the Sefidrud delta and the town of Lahijan, where tea gardens climb the hills in neat green rows; tea growing came to this coast at the beginning of the 20th century and it is still Iran's tea country. Behind the hills rises the dark Hyrcanian forest, a relic woodland now on the UNESCO World Heritage List.\n\n*Navigation:* fly east from Rasht across the Sefidrud and its delta to Lahijan, then follow the coastal plain east between the sea and the forested mountains. Cruise 2,000 ft; low cloud is common, so keep the coast in sight. Ramsar's runway is short, lies below sea level and is squeezed between the sea and the town; plan a careful approach.",
+        "uk": "**Обліковий бланк 6 — Місто угоди.** Цей етап Ширін приберегла недарма. 2 лютого 1971 року делегати вісімнадцяти країн зібралися в маленькому каспійському курортному містечку Рамсар і підписали Конвенцію про водно-болотні угіддя — першу світову угоду про охорону певного типу середовища. Її й досі називають просто Рамсарською конвенцією, а 2 лютого — Всесвітній день водно-болотних угідь. Для орнітолога посадка в Рамсарі — своєрідне паломництво. Дорогою Каве йде вздовж узбережжя повз дельту Сефідруду й місто Лахіджан, де чайні сади підіймаються пагорбами рівними зеленими рядами; чай прийшов на це узбережжя на початку XX століття, і це досі чайний край Ірану. За пагорбами темніє гірканський ліс — реліктовий праліс, нині внесений до Списку світової спадщини ЮНЕСКО.\n\n*Навігація:* летіть на схід від Решта через Сефідруд і його дельту до Лахіджана, далі прибережною рівниною на схід між морем і лісистими горами. Крейсерська висота 2000 футів; низька хмарність тут звична, тож не випускайте берег з очей. Смуга Рамсара коротка, лежить нижче рівня моря й затиснута між морем і містом; заходьте уважно."
+      }
+    },
+    {
+      "from": "OINR",
+      "to": "OINN",
+      "via": [
+        {
+          "name": { "en": "Marble Palace, Ramsar", "uk": "Мармуровий палац, Рамсар" },
+          "lat": 36.9036,
+          "lon": 50.6542,
+          "q": "Q15078644"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 7 — Between forest and sea.** A short hop today, and a lazy morning first: Shirin spends it in the old marble summer palace on the hill above Ramsar, now a museum, while Kaveh refuels and checks the weather. Then they follow one of the most beautiful coasts in Iran. On the right hand the Alborz rises steeply, its slopes covered in beech, hornbeam and ironwood; somewhere above the clouds stands Alam-Kuh, the second-highest peak of the range. On the left the sea is grey-green and calm. Between them runs a narrow ribbon of villages, orange groves and rice paddies, and the little river mouths where gulls and terns gather. Shirin counts a raft of several thousand coots resting just offshore and writes \"estimate\" beside it with an apologetic smile.\n\n*Navigation:* take off from Ramsar, pass the palace on its wooded hill above the town, and follow the coastline east to Noshahr. Cruise 1,500 ft over the shore, higher over towns. Do not enter the valleys into the mountains; cloud can close them quickly. Noshahr's runway lies right beside the sea, below sea level.",
+        "uk": "**Обліковий бланк 7 — Між лісом і морем.** Сьогодні короткий переліт, а спершу — неквапливий ранок: Ширін проводить його в старому мармуровому літньому палаці на пагорбі над Рамсаром, нині музеї, а Каве тим часом заправляє літак і перевіряє погоду. Потім вони летять уздовж одного з найгарніших узбереж Ірану. Праворуч круто здіймається Ельбурс, його схили вкриті буком, грабом і залізним деревом; десь над хмарами стоїть Алам-Кух — друга за висотою вершина хребта. Ліворуч сіро-зелене спокійне море. Між ними тягнеться вузька стрічка сіл, апельсинових гаїв і рисових чеків, і маленькі гирла річок, де збираються мартини й крячки. Ширін налічує біля самого берега плот із кількох тисяч лисок, що відпочивають на воді, і з винуватою усмішкою пише поруч: «приблизно».\n\n*Навігація:* злітайте з Рамсара, пройдіть повз палац на лісистому пагорбі над містом і летіть уздовж берегової лінії на схід до Ношехра. Над узбережжям 1500 футів, над містами вище. Не заходьте в долини до гір: хмари можуть швидко їх закрити. Смуга Ношехра — просто біля моря, нижче його рівня."
+      }
+    },
+    {
+      "from": "OINN",
+      "to": "OINZ",
+      "via": [
+        {
+          "name": {
+            "en": "Shams al-Rasul Mausoleum, Amol",
+            "uk": "Мавзолей Шамс аль-Расуль, Амоль"
+          },
+          "lat": 36.4815,
+          "lon": 52.3552,
+          "q": "Q5951319"
+        },
+        {
+          "name": { "en": "Fereydunkenar wetlands", "uk": "Угіддя Ферейдункенара" },
+          "lat": 36.69,
+          "lon": 52.52
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 8 — The lonely crane.** East of Noshahr the mountains step back and the plain of Mazandaran widens into a sea of rice fields. On a clear day Kaveh points out a white cone far to the south above the ridges: Damavand, the highest mountain in Iran, a dormant volcano more than 5,600 m high. Near the old city of Amol stands the tomb tower of Shams al-Rasul, one of the brick towers that the medieval rulers of this coast built for their dead. Then Kaveh turns north to Fereydunkenar, where flooded fields are managed every winter for ducks and geese. This place is famous among ornithologists for a sad reason: for years a single Siberian crane, the last of its western flock, came back here alone each winter. Shirin looks for the tall white bird in every field. She does not find it, but she counts eleven thousand ducks.\n\n*Navigation:* fly south-east from Noshahr over the plain to Amol, find the brick tower in the city, then turn north-east over the rice fields to the wetlands near Fereydunkenar on the coast. Keep 1,500 ft or more above the wetlands. Then east to Sari, whose airport lies north-west of the city on the flat plain.",
+        "uk": "**Обліковий бланк 8 — Самотній журавель.** На схід від Ношехра гори відступають, і рівнина Мазендерану розливається морем рисових полів. Ясного дня Каве показує далеко на півдні над хребтами білий конус: Демавенд — найвища гора Ірану, сплячий вулкан заввишки понад 5600 метрів. Біля давнього міста Амоль стоїть вежа-гробниця Шамс аль-Расуль — одна з цегляних веж, які середньовічні правителі цього узбережжя зводили для своїх померлих. Далі Каве повертає на північ до Ферейдункенара, де щозими залиті поля готують для качок і гусей. Серед орнітологів це місце відоме сумною історією: роками сюди щозими самотою повертався один-єдиний стерх — останній зі своєї західної зграї. Ширін шукає високого білого птаха на кожному полі. Не знаходить — зате налічує одинадцять тисяч качок.\n\n*Навігація:* летіть на південний схід від Ношехра над рівниною до Амоля, знайдіть у місті цегляну вежу, потім поверніть на північний схід над рисовими полями до угідь біля Ферейдункенара на узбережжі. Над угіддями тримайтеся не нижче 1500 футів. Далі на схід до Сарі — його аеропорт лежить на північний захід від міста, на рівнині."
+      }
+    },
+    {
+      "from": "OINZ",
+      "to": "OING",
+      "via": [
+        {
+          "name": {
+            "en": "Ashuradeh and the Miankaleh peninsula",
+            "uk": "Ашураде й півострів Міанкале"
+          },
+          "lat": 36.75,
+          "lon": 53.5833,
+          "q": "Q726696"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 9 — The sandy arm.** At the south-eastern corner of the Caspian a long, thin spit of sand, the Miankaleh peninsula, curls around the shallow Gorgan Bay, with the little island of Ashuradeh at its tip. The whole area is a wildlife refuge, and in winter it is one of the richest bird sites on the coast: flamingos and swans in the bay, eagles hunting over the reeds, waders on every mud bank. Shirin asked Kaveh to fly the full length of the spit and back along the bay shore, and this is the longest page of her tally sheet: forty minutes of numbers without a break. When she finally lowers the binoculars, the steppe and the wooded slopes behind Gorgan are already in the windscreen.\n\n*Navigation:* fly north-east from Sari to the coast and follow the Miankaleh spit east towards Ashuradeh, at 1,000 ft or more above the water and never lower near flocks. Then turn south-east along the bay shore to Gorgan. Cruise 1,500 ft. Gorgan's runway lies on the plain north of the city, with forested mountains rising to the south.",
+        "uk": "**Обліковий бланк 9 — Піщана рука.** У південно-східному куті Каспію довга тонка піщана коса — півострів Міанкале — вигинається довкола мілкої Горганської затоки, а на її кінчику лежить острівець Ашураде. Уся місцевість — заказник, і взимку це одне з найбагатших на птахів місць узбережжя: фламінго й лебеді в затоці, орли, що полюють над очеретами, кулики на кожній мулистій косі. Ширін попросила Каве пройти косою на всю довжину й повернутися вздовж берега затоки, і це найдовша сторінка її бланка: сорок хвилин чисел без перерви. Коли вона нарешті опускає бінокль, у лобовому склі вже степ і лісисті схили за Горганом.\n\n*Навігація:* летіть на північний схід від Сарі до узбережжя й ідіть косою Міанкале на схід до Ашураде, не нижче 1000 футів над водою, а біля зграй — ще вище. Потім поверніть на південний схід уздовж берега затоки до Горгана. Крейсерська висота 1500 футів. Смуга Горгана — на рівнині на північ від міста, на південь здіймаються лісисті гори."
+      }
+    },
+    {
+      "from": "OING",
+      "to": "OI24",
+      "via": [
+        {
+          "name": { "en": "Gonbad-e Qabus tower", "uk": "Вежа Гонбад-е Кабус" },
+          "lat": 37.2581,
+          "lon": 55.169,
+          "q": "Q606763"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 10 — The tower on the steppe.** Here the birds' road and Shirin's part ways for a while: the flocks fly on along the coast, and the plane turns east into the Turkmen steppe, a rolling land of wheat fields and grassland. Across it once ran the Great Wall of Gorgan, a Sasanian brick wall about 200 km long, now a low ridge visible only in the right light. Ahead rises the strangest building of the trip: Gonbad-e Qabus, a brick tower more than fifty metres tall, built in 1006–07 as the tomb of the ruler Qabus. It has stood for a thousand years without decoration except for its ten sharp flanges and two bands of inscription, and it is on the UNESCO World Heritage List. Kaveh flies one slow circle around it. Even Shirin forgets to count the kestrels hovering at its top.\n\n*Navigation:* fly north-east from Gorgan over the farmland to the town of Gonbad-e Kavus; the tower stands on a mound in a park in the town. Circle it at 1,500 ft above the ground, then land at the town's airfield just to the west. Cruise 2,500 ft. Gonbad's runway is short, about 1,000 m; watch for crosswinds on the open steppe.",
+        "uk": "**Обліковий бланк 10 — Вежа в степу.** Тут шляхи птахів і Ширін ненадовго розходяться: зграї летять далі вздовж узбережжя, а літак повертає на схід, у туркменський степ — хвилястий край пшеничних полів і трав. Колись через нього тягнувся Великий Горганський мур — сасанідська цегляна стіна завдовжки близько 200 кілометрів, тепер лише низький вал, видимий тільки при вдалому світлі. Попереду встає найдивніша споруда подорожі: Гонбад-е Кабус, цегляна вежа заввишки понад п'ятдесят метрів, зведена 1006–1007 року як гробниця правителя Кабуса. Тисячу років вона стоїть без жодних прикрас, окрім десяти гострих ребер і двох поясів напису, і внесена до Списку світової спадщини ЮНЕСКО. Каве робить довкола неї одне повільне коло. Навіть Ширін забуває полічити боривітрів, що зависають над її верхівкою.\n\n*Навігація:* летіть на північний схід від Горгана над полями до міста Гонбад-е Кавус; вежа стоїть на пагорбі в міському парку. Облетіть її на 1500 футах над землею, потім сідайте на міському аеродромі трохи західніше. Крейсерська висота 2500 футів. Смуга Гонбада коротка, близько 1000 метрів; у відкритому степу чекайте бокового вітру."
+      }
+    },
+    {
+      "from": "OI24",
+      "to": "OIMJ",
+      "via": [{ "name": { "en": "Bastam", "uk": "Бастам" }, "lat": 36.485, "lon": 55.0 }],
+      "briefing": {
+        "en": "**Tally sheet 11 — Over the last ridge.** South of the steppe the Alborz rises again, the eastern end of the same range that walls the Caspian coast. Its northern slopes catch the moisture and are covered in forest; its southern side is dry and bare, and the change happens in a few kilometres. Kaveh calls it \"the door between two countries\". On the far side the plateau stretches south into the haze of the great salt desert. Shirin's count today is mountain birds: griffon vultures circling on the ridge, a golden eagle, a flock of choughs. Then the old town of Bastam appears below, with the medieval shrine complex of the Sufi mystic Bayazid Bastami among its gardens, and a few minutes later the long runway of Shahroud.\n\n*Navigation:* fly south from Gonbad across the farmland and climb to cross the eastern Alborz through the lowest pass; cruise 9,500 ft and watch for turbulence on the southern side. Descend over the plateau to Bastam, just north of Shahroud. Shahroud's airport lies at about 4,400 ft on the plain; it is hot in the afternoon, so expect a longer take-off run.",
+        "uk": "**Обліковий бланк 11 — Через останній хребет.** На південь від степу знову встає Ельбурс — східний кінець того самого хребта, що муром стоїть над каспійським узбережжям. Його північні схили ловлять вологу й укриті лісом, південні — сухі й голі, і зміна стається за кілька кілометрів. Каве називає це «дверима між двома країнами». По той бік плато тягнеться на південь, у серпанок великої солончакової пустелі. Сьогодні Ширін лічить гірських птахів: білоголових сипів, що кружляють над гребенем, беркута, зграю галок. Потім унизу з'являється давнє місто Бастам із середньовічним комплексом гробниці суфійського містика Баязида Бастамі серед садів, а за кілька хвилин — довга смуга Шахруда.\n\n*Навігація:* летіть на південь від Гонбада над полями й набирайте висоту, щоб перетнути східний Ельбурс найнижчим перевалом; крейсерська висота 9500 футів, на південному боці стережіться турбулентності. Знижуйтеся над плато до Бастама, трохи на північ від Шахруда. Аеропорт Шахруда — на рівнині, на висоті близько 4400 футів; по обіді тут спекотно, тож розбіг буде довшим."
+      }
+    },
+    {
+      "from": "OIMJ",
+      "to": "XOI0005",
+      "via": [
+        {
+          "name": { "en": "Gerdkuh fortress", "uk": "Фортеця Гірдкух" },
+          "lat": 36.1619,
+          "lon": 54.1567,
+          "q": "Q2088795"
+        }
+      ],
+      "briefing": {
+        "en": "**Tally sheet 12 — The desert's edge.** The last page. The plane flies west along the old road between the mountains and the desert, the route of caravans for thousands of years. To the north the brown wall of the Alborz; to the south the land fades into the Dasht-e Kavir, the great salt desert, shimmering white in the distance. Near Damghan a cone-shaped hill rises from the plain, crowned with the ruins of Gerdkuh, a medieval mountain fortress that held out for many years against the Mongol armies in the 13th century. There are almost no birds out here, just a pair of desert larks at the runway's edge in Semnan. Shirin adds up her columns on the final approach and announces the total: a little over two hundred thousand birds. Kaveh asks whether she counted the flamingos twice. She refuses to answer.\n\n*Navigation:* fly west-south-west from Shahroud along the foot of the mountains and the main road past Damghan; the fortress hill stands alone on the plain west of the town. Pass it at 1,500 ft above ground or higher. Cruise 6,500 ft. Semnan's airport lies at about 3,700 ft on the plain south of the city; expect heat, dust and a strong afternoon wind.",
+        "uk": "**Обліковий бланк 12 — Край пустелі.** Остання сторінка. Літак летить на захід давньою дорогою між горами й пустелею — шляхом караванів упродовж тисячоліть. На півночі бура стіна Ельбурсу; на півдні земля тане в Дешт-е Кевірі — великій солончаковій пустелі, що здалеку мерехтить білим. Біля Дамгана з рівнини здіймається конусоподібний пагорб, увінчаний руїнами Гірдкуха — середньовічної гірської фортеці, що в XIII столітті багато років трималася проти монгольських військ. Птахів тут майже немає — хіба пара пустельних жайворонків на краю смуги в Семнані. На останній прямій Ширін підсумовує стовпчики й оголошує загальне число: трохи більше двохсот тисяч птахів. Каве питає, чи не порахувала вона фламінго двічі. Вона відмовляється відповідати.\n\n*Навігація:* летіть на захід-південний захід від Шахруда вздовж підніжжя гір і головної траси повз Дамган; пагорб із фортецею самотньо стоїть на рівнині на захід від міста. Проходьте його не нижче 1500 футів над землею. Крейсерська висота 6500 футів. Аеропорт Семнана — на рівнині на південь від міста, на висоті близько 3700 футів; чекайте спеки, пилу й сильного вітру по обіді."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.ramsar.org/about/history-of-the-ramsar-convention",
+    "https://whc.unesco.org/en/list/1262",
+    "https://whc.unesco.org/en/list/1398",
+    "https://whc.unesco.org/en/list/1584"
+  ]
+}

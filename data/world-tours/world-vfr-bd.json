@@ -1,0 +1,219 @@
+{
+  "id": "world-vfr-bd",
+  "countries": ["BD"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Bangladesh: The Winter Bird Count",
+    "uk": "Бангладеш: Зимовий облік птахів"
+  },
+  "summary": {
+    "en": "An ornithologist and a bush pilot fly the winter waterbird count over the world's largest river delta. Twelve legs from Dhaka over the Jamuna and the Padma, the mangroves and the islands of the Meghna, the hills of Chittagong and the tea country of Sylhet — and back with a notebook full of wings.",
+    "uk": "Орнітологиня і пілот лісових трас вирушають на зимовий облік водоплавних птахів над найбільшою річковою дельтою світу. Дванадцять етапів із Дакки — над Джамуною й Падмою, мангровими лісами та островами Мегхни, пагорбами Читтагонга й чайним краєм Сілхета — і назад, із зошитом, повним крил."
+  },
+  "story": {
+    "en": "Every winter, when the monsoon floods have drained back into the rivers, millions of ducks, waders and storks fly south over the Himalaya to spend the cold months in Bangladesh. Somebody has to count them. This year the job falls to Dr. Farzana Haque, an ornithologist from Dhaka, and to the pilot she has hired for three weeks: Rafiq, a quiet man who learned to fly crop-spraying the rice fields of the north and knows every river bend by its colour.\n\nTheir aircraft is a small high-wing four-seater with a camera port cut in the floor and a clipboard tied to the yoke. Farzana's plan is a great loop around the delta, landing wherever there is a runway and a cup of tea: the sandbanks of the Jamuna, the mango country around Rajshahi, the edge of the Sundarbans, the low islands where the Meghna meets the Bay of Bengal, the reservoir in the Chittagong hills, and finally the haors — the vast seasonal wetlands of the north-east where the birds gather in their thousands.\n\nBangladesh from the air is a lesson in water. Three of Asia's great rivers — the Ganges, here called the Padma, the Brahmaputra, here the Jamuna, and the Meghna — braid together into a landscape that changes shape every year. Islands appear and vanish; villages stand on raised mounds; boats outnumber cars. Between the counts, Farzana and Rafiq find the country's history on the riverbanks: an ancient city near Bogra, terracotta temples, Tagore's house on the Padma, a mosque city from the fifteenth century, a Mughal river fort.\n\nEach leg is a day of the survey. Fly them in order, keep a sharp eye on the water below, and bring the count home to Dhaka before the birds start their long journey north.",
+    "uk": "Щозими, коли мусонні повені стікають назад у річки, мільйони качок, куликів і лелек перелітають через Гімалаї на південь, щоб перечекати холодні місяці в Бангладеш. Хтось мусить їх порахувати. Цього року ця робота дістається докторці Фарзані Хак, орнітологині з Дакки, і пілотові, якого вона найняла на три тижні: Рафікові, мовчазному чоловікові, що вчився літати, обприскуючи рисові поля на півночі, і впізнає кожен вигин річки за кольором води.\n\nЇхній літак — маленький чотиримісний високоплан із фотолюком у підлозі й планшетом, прив'язаним до штурвала. Фарзана задумала велике коло довкола дельти з посадками всюди, де є смуга й чашка чаю: піщані коси Джамуни, манговий край довкола Раджшахі, узлісся Сундарбану, низинні острови, де Мегхна зустрічається з Бенгальською затокою, водосховище серед читтагонзьких пагорбів і, наостанок, хаори — неосяжні сезонні мочарі північного сходу, де птахи збираються тисячами.\n\nБангладеш згори — це урок про воду. Три великі річки Азії — Ганг, який тут звуть Падмою, Брахмапутра, тут Джамуна, і Мегхна — сплітаються в краєвид, що щороку змінює обриси. Острови з'являються й зникають, села стоять на насипних пагорбах, човнів більше, ніж машин. Між обліками Фарзана й Рафік знаходять на берегах і історію країни: стародавнє місто біля Богри, теракотові храми, дім Тагора на Падмі, місто мечетей п'ятнадцятого століття, могольську річкову фортецю.\n\nКожен етап — день експедиції. Пролетіть їх по черзі, пильно дивіться на воду внизу й привезіть облік додому, до Дакки, перш ніж птахи рушать у довгу дорогу на північ."
+  },
+  "legs": [
+    {
+      "from": "VGTJ",
+      "to": "VGBG",
+      "via": [
+        {
+          "name": { "en": "Jamuna Bridge", "uk": "Міст через Джамуну" },
+          "lat": 24.3991,
+          "lon": 89.7853,
+          "q": "Q10729282"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1 — The braided river.** The survey starts at Tejgaon, Dhaka's first airport, built during the Second World War and long since swallowed by the city. Farzana loads her binoculars, a thermos and three counting clickers; Rafiq loads the fuel. The first target is the Jamuna, the Bangladeshi name for the lower Brahmaputra — a river so wide and restless that its sandbanks, the chars, move every monsoon. Opened in 1998, the Jamuna Bridge runs for nearly five kilometres across it. North of the bridge the chars are covered with resting ruddy shelducks, and Farzana's first clicker starts ticking before they reach Bogra.\n\n*Navigation:* leave Dhaka to the north-west, keeping clear of the busy international airport to the north. Follow the highway west across the flat rice country to the Jamuna Bridge, cross the river beside the bridge and continue north-west to Bogra. Cruise 2,000 ft, at least 1,500 ft over towns. Bogra has a short paved runway of about 900 m.",
+        "uk": "**День 1 — Сплетена ріка.** Облік починається в Теджгаоні — першому аеропорту Дакки, збудованому під час Другої світової війни, який місто давно вже оточило з усіх боків. Фарзана вантажить біноклі, термос і три механічні лічильники, Рафік — пальне. Перша ціль — Джамуна, як у Бангладеш звуть нижню Брахмапутру: ріку таку широку й неспокійну, що її піщані коси, чари, переміщуються щомусону. Відкритий 1998 року міст через Джамуну тягнеться над нею майже на п'ять кілометрів. На північ від мосту на чарах відпочивають огарі, і перший лічильник Фарзани починає клацати ще до Богри.\n\n*Навігація:* виходьте з Дакки на північний захід, тримаючись подалі від завантаженого міжнародного аеропорту на півночі. Ідіть уздовж шосе на захід над рівнинними рисовими полями до мосту через Джамуну, перетніть ріку біля мосту й продовжуйте на північний захід до Богри. Крейсерська висота 2000 футів, над містами не нижче 1500 футів. У Богрі коротка бетонна смуга близько 900 м."
+      }
+    },
+    {
+      "from": "VGBG",
+      "to": "VGSD",
+      "via": [
+        { "name": { "en": "Mahasthangarh", "uk": "Махастхангарх" }, "lat": 24.961, "lon": 89.345 }
+      ],
+      "briefing": {
+        "en": "**Day 2 — The oldest city.** Just north of Bogra, on the bank of the little Karatoya river, lie the earthworks of Mahasthangarh, the ancient city of Pundranagara. It is one of the earliest urban sites ever found in Bangladesh, inhabited at least since the third century BC. From the air its walls are a faint brown rectangle among the green fields. Rafiq circles once so Farzana can photograph the herons fishing in the old moat, and then they press on north to Saidpur, a town that grew up around a great railway workshop in the days of the British railways. Over the flat fields the grey storks are already standing in the flooded paddies.\n\n*Navigation:* depart Bogra to the north and follow the Karatoya river and the highway; Mahasthangarh is about 6 NM north of the town on the west bank. Continue north-north-west over the rice plains to Saidpur. Cruise 2,000 ft. Saidpur has a long paved runway east of the town.",
+        "uk": "**День 2 — Найдавніше місто.** Одразу на північ від Богри, на березі невеличкої річки Каратоя, лежать вали Махастхангарха — стародавнього міста Пундранагари. Це одне з найраніших міських поселень, знайдених у Бангладеш: тут жили щонайменше з третього століття до нашої ери. Згори його мури — ледь помітний бурий прямокутник серед зелених полів. Рафік робить одне коло, щоб Фарзана сфотографувала чапель, які рибалять у старому рові, і вони прямують на північ до Саїдпура — міста, що виросло довкола великих залізничних майстерень ще за британської залізниці. Над рівнинами в затоплених рисових чеках уже стоять сірі лелеки.\n\n*Навігація:* вилітайте з Богри на північ уздовж річки Каратоя й шосе; Махастхангарх — приблизно за 6 миль на північ від міста, на західному березі. Далі на північний північний захід над рисовими рівнинами до Саїдпура. Крейсерська висота 2000 футів. У Саїдпурі довга бетонна смуга на схід від міста."
+      }
+    },
+    {
+      "from": "VGSD",
+      "to": "VGRJ",
+      "via": [
+        {
+          "name": { "en": "Ramsagar National Park", "uk": "Національний парк Рамсагар" },
+          "lat": 25.6668,
+          "lon": 88.4888,
+          "q": "Q7290101"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 3 — The raja's tank.** South-west of Dinajpur lies Ramsagar, a huge rectangular reservoir dug by hand in the eighteenth century for a raja of Dinajpur. Its straight banks are lined with trees, and in winter the open water draws diving ducks that Farzana rarely sees elsewhere in the north. She counts them twice to be sure. Then the survey turns south over the old mango orchards of the Barind, a slightly higher tract of red soil, towards Rajshahi on the Padma — the Ganges itself, wide and pale with silt. Rajshahi is famous for its silk and its mangoes, and Rafiq has promised his mother a basket of both.\n\n*Navigation:* fly west from Saidpur towards Dinajpur and find the long straight water of Ramsagar south of the town. Then turn south over the Barind country to the Padma at Rajshahi. Cruise 2,500 ft. Do not cross the Padma: the border with India runs along the river west of the city. Rajshahi's runway lies north-east of the city.",
+        "uk": "**День 3 — Ставок раджі.** На південний захід від Динаджпура лежить Рамсагар — величезне прямокутне водосховище, викопане вручну у вісімнадцятому столітті для раджі Динаджпура. Його рівні береги обсаджені деревами, а взимку відкрита вода приваблює пірнальних качок, яких Фарзана на півночі майже ніде більше не бачить. Вона рахує їх двічі, щоб не помилитися. Далі облік повертає на південь над старими манговими садами Барінду — трохи вищої місцини з червоною землею — до Раджшахі на Падмі, тобто на самому Гангу, широкому й блідому від намулу. Раджшахі славиться шовком і манго, і Рафік пообіцяв матері кошик того й іншого.\n\n*Навігація:* летіть із Саїдпура на захід до Динаджпура й знайдіть довгу пряму воду Рамсагара на південь від міста. Потім курс на південь над Баріндом до Падми в Раджшахі. Крейсерська висота 2500 футів. Падму не перетинайте: на захід від міста кордон з Індією проходить річкою. Смуга Раджшахі — на північному сході від міста."
+      }
+    },
+    {
+      "from": "VGRJ",
+      "to": "VGIS",
+      "via": [
+        {
+          "name": { "en": "Puthia temple complex", "uk": "Храми Путхії" },
+          "lat": 24.3617,
+          "lon": 88.8361
+        },
+        {
+          "name": { "en": "Rooppur Nuclear Power Plant", "uk": "АЕС Руппур" },
+          "lat": 24.0701,
+          "lon": 89.0462,
+          "q": "Q7380438"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 4 — Terracotta and steel.** A short hop today, because Farzana wants to count the egrets roosting along the Padma at dusk. On the way lies Puthia, the old seat of a family of zamindars, where a cluster of Hindu temples stands around a palace and a pond — the Govinda temple is covered with terracotta panels that glow red in the low winter sun. Further on, beside the river, two modern domes rise from the fields: Rooppur, the country's first nuclear power plant. Just downstream the Hardinge railway bridge, opened in 1915, still spans the Padma on its steel girders. Ishurdi airfield lies a few minutes north.\n\n*Navigation:* leave Rajshahi to the east along the railway and the highway; Puthia is about 13 NM east of the city. Continue south-east to the Padma and the Rooppur plant on its north bank — do not overfly the plant, pass beside it — then turn north to Ishurdi. Cruise 2,000 ft. Ishurdi has a paved runway of about 1,400 m.",
+        "uk": "**День 4 — Теракота і сталь.** Сьогодні короткий переліт: Фарзана хоче порахувати чапель, які сутінками збираються на ночівлю вздовж Падми. Дорогою — Путхія, давня садиба родини заміндарів, де довкола палацу й ставка стоїть гурт індуїстських храмів; храм Ґовінди вкритий теракотовими панелями, що червоніють у низькому зимовому сонці. Далі, біля самої річки, з полів підіймаються два сучасні куполи — Руппур, перша атомна електростанція країни. Трохи нижче за течією Падму досі перетинає на сталевих фермах залізничний міст Гардінжа, відкритий 1915 року. Аеродром Ішурді — за кілька хвилин на північ.\n\n*Навігація:* виходьте з Раджшахі на схід уздовж залізниці й шосе; Путхія — приблизно за 13 миль на схід від міста. Далі на південний схід до Падми й станції Руппур на її північному березі — не пролітайте над самою станцією, обійдіть її збоку — і поверніть на північ до Ішурді. Крейсерська висота 2000 футів. В Ішурді бетонна смуга близько 1400 м."
+      }
+    },
+    {
+      "from": "VGIS",
+      "to": "VGJR",
+      "via": [
+        {
+          "name": { "en": "Shilaidaha Kuthibari (Tagore's house)", "uk": "Шилайдаха — дім Тагора" },
+          "lat": 23.9167,
+          "lon": 89.2167
+        }
+      ],
+      "briefing": {
+        "en": "**Day 5 — The poet's river.** Across the Padma, near Kushtia, stands a red-roofed house among trees: Shilaidaha Kuthibari. In the 1890s Rabindranath Tagore spent long stretches here managing his family's estates, travelling the rivers on a houseboat and writing about the people and the water around him. Farzana reads a few of his lines aloud over the intercom while Rafiq crosses the river; below them a fisherman's boat drifts exactly as it must have done then. South of Kushtia the land becomes greener and wetter, cut by old, half-silted river channels — good country for the little cormorants Farzana is tallying today.\n\n*Navigation:* depart Ishurdi to the south, cross the Padma east of the Hardinge Bridge and find Shilaidaha on the south bank, a few miles north-east of Kushtia. Then fly south over the green plains to Jessore. Cruise 2,000 ft. Jessore is an air force base with a long runway; the border with India lies only a few miles to the west, so do not drift west of the town.",
+        "uk": "**День 5 — Річка поета.** За Падмою, біля Куштії, серед дерев стоїть будинок під червоним дахом — Шилайдаха Кутхібарі. У 1890-х Рабіндранат Тагор подовгу жив тут, доглядаючи родинні маєтки, подорожував річками на плавучому будиночку й писав про людей і воду довкола. Фарзана читає в інтерком кілька його рядків, поки Рафік перетинає ріку; внизу пливе рибальський човен — певно, так само, як і тоді. На південь від Куштії земля стає зеленішою й вологішою, її розтинають старі, напівзамулені русла — добрий край для малих бакланів, яких Фарзана сьогодні рахує.\n\n*Навігація:* вилітайте з Ішурді на південь, перетніть Падму на схід від мосту Гардінжа й знайдіть Шилайдаху на південному березі, за кілька миль на північний схід від Куштії. Далі на південь над зеленими рівнинами до Джессора. Крейсерська висота 2000 футів. Джессор — авіабаза з довгою смугою; кордон з Індією лише за кілька миль на захід, тож не зносьтеся на захід від міста."
+      }
+    },
+    {
+      "from": "VGJR",
+      "to": "VGBR",
+      "via": [
+        {
+          "name": {
+            "en": "Sixty Dome Mosque, Bagerhat",
+            "uk": "Шістдесятикупольна мечеть, Багерхат"
+          },
+          "lat": 22.6744,
+          "lon": 89.7417
+        }
+      ],
+      "briefing": {
+        "en": "**Day 6 — The edge of the mangroves.** Today the rivers turn salty. South-east of Jessore the survey reaches Bagerhat, the mosque city founded in the fifteenth century by the saint and ruler Khan Jahan Ali, now a UNESCO World Heritage Site. Its largest building, the Sixty Dome Mosque, is a long brick hall under rows of small domes, easy to pick out by its pond. To the south, on the horizon, lies the dark green line of the Sundarbans, the largest mangrove forest in the world and the home of the Bengal tiger. Farzana counts the lesser adjutant storks on the mudbanks, and then the aircraft turns east over a maze of rivers to Barishal, the city of canals.\n\n*Navigation:* fly south-east from Jessore past Khulna (keep clear of the city) to Bagerhat and its mosque on the western edge of the town. Then head east across the wide rivers of the delta to Barishal. Cruise 2,000 ft. Barishal airport lies north of the city; note that there are few roads here — the rivers are the landmarks.",
+        "uk": "**День 6 — На краю мангрів.** Сьогодні річки стають солоними. На південний схід від Джессора облік доходить до Багерхата — міста мечетей, заснованого в п'ятнадцятому столітті святим і правителем Хан Джаханом Алі, нині об'єкта Світової спадщини ЮНЕСКО. Найбільша його будівля, Шістдесятикупольна мечеть, — довга цегляна зала під рядами невеличких куполів, яку легко впізнати за ставком поруч. На південь, на обрії, темніє зелена смуга Сундарбану — найбільшого мангрового лісу світу й домівки бенгальського тигра. Фарзана рахує яванських марабу на мулистих мілинах, а тоді літак повертає на схід, над лабіринтом рік, до Барисала — міста каналів.\n\n*Навігація:* летіть із Джессора на південний схід повз Кхулну (тримайтеся подалі від міста) до Багерхата й мечеті на західній околиці. Далі на схід через широкі ріки дельти до Барисала. Крейсерська висота 2000 футів. Аеропорт Барисала — на північ від міста; доріг тут мало, орієнтирами слугують ріки."
+      }
+    },
+    {
+      "from": "VGBR",
+      "to": "VGCB",
+      "via": [
+        {
+          "name": { "en": "Bhola Island", "uk": "Острів Бхола" },
+          "lat": 22.4967,
+          "lon": 90.7564,
+          "q": "Q368807"
+        },
+        {
+          "name": { "en": "Hatia Island", "uk": "Острів Хатія" },
+          "lat": 22.2586,
+          "lon": 91.1137,
+          "q": "Q3128311"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 7 — Islands of silt.** The longest leg of the survey crosses the mouth of the Meghna, where all the water of the three rivers pours into the Bay of Bengal. Bhola, the largest island of Bangladesh, comes first, a long green spindle in brown water. Beyond it lies Hatia, and around both new chars rise from the sea and old ones wash away. These mudflats are the winter home of rare waders, and Farzana has her camera pointed through the floor port the whole way. Then the coast bends south and the aircraft follows the endless beach of Cox's Bazar, one of the longest natural sea beaches in the world.\n\n*Navigation:* depart Barishal to the south-east, cross the Tetulia river to Bhola, then the Meghna estuary to Hatia — about 15 NM of open water each time. Continue south-east across the bay to the coast and follow the beach south to Cox's Bazar. Cruise 2,500 ft; carry life jackets. Cox's Bazar has a long paved runway right beside the sea.",
+        "uk": "**День 7 — Острови з намулу.** Найдовший етап експедиції перетинає гирло Мегхни, де вся вода трьох рік вливається в Бенгальську затоку. Першою з'являється Бхола — найбільший острів Бангладеш, довге зелене веретено в бурій воді. За нею — Хатія, а довкола обох із моря постають нові чари, а старі змиває хвиля. Ці мулисті рівнини — зимівля рідкісних куликів, і Фарзана всю дорогу тримає камеру націленою в люк у підлозі. Далі берег завертає на південь, і літак іде вздовж нескінченного пляжу Кокс-Базара — одного з найдовших природних морських пляжів світу.\n\n*Навігація:* вилітайте з Барисала на південний схід, перетніть річку Тетулія до Бхоли, далі естуарій Мегхни до Хатії — щоразу близько 15 миль над відкритою водою. Продовжуйте на південний схід через затоку до берега й ідіть уздовж пляжу на південь до Кокс-Базара. Крейсерська висота 2500 футів; візьміть рятувальні жилети. У Кокс-Базарі довга бетонна смуга біля самого моря."
+      }
+    },
+    {
+      "from": "VGCB",
+      "to": "VGEG",
+      "via": [
+        {
+          "name": { "en": "Kutubdia Island", "uk": "Острів Кутубдія" },
+          "lat": 21.8167,
+          "lon": 91.8583
+        }
+      ],
+      "briefing": {
+        "en": "**Day 8 — Salt and ships.** A morning of rest on the beach, then a short coastal hop north. The route passes Kutubdia, a low island just off the coast where the fields are not of rice but of salt: shallow pans where seawater dries in the sun, laid out like a white chessboard. Farzana counts gulls and terns over the pans while Rafiq watches the horizon fill with ships — the anchorage of Chittagong, the country's main seaport, at the mouth of the Karnaphuli river. Chittagong's airport lies on the Patenga peninsula between the river and the sea.\n\n*Navigation:* depart Cox's Bazar to the north and follow the coast past Maheshkhali island to Kutubdia. Continue north along the coast to the mouth of the Karnaphuli. Cruise 2,000 ft over the water. Shah Amanat International is a busy airport — call early and expect to be sequenced with airliners; the runway lies along the shore of the bay.",
+        "uk": "**День 8 — Сіль і кораблі.** Ранок відпочинку на пляжі, потім короткий переліт на північ уздовж узбережжя. Маршрут проходить повз Кутубдію — низинний острів біля самого берега, де поля засіяні не рисом, а сіллю: мілкі басейни, в яких на сонці висихає морська вода, розкладені, мов біла шахівниця. Фарзана рахує мартинів і крячків над басейнами, а Рафік дивиться, як обрій заповнюється кораблями — це рейд Читтагонга, головного морського порту країни, біля гирла річки Карнапхулі. Аеропорт Читтагонга — на півострові Патенга між рікою й морем.\n\n*Навігація:* вилітайте з Кокс-Базара на північ і йдіть уздовж берега повз острів Махешкхалі до Кутубдії. Далі вздовж узбережжя на північ до гирла Карнапхулі. Крейсерська висота 2000 футів над водою. Шах-Аманат — завантажений аеропорт: виходьте на зв'язок заздалегідь і будьте готові до черги з авіалайнерами; смуга тягнеться вздовж берега затоки."
+      }
+    },
+    {
+      "from": "VGEG",
+      "to": "VGCM",
+      "via": [
+        {
+          "name": { "en": "Kaptai Lake", "uk": "Озеро Каптай" },
+          "lat": 22.4958,
+          "lon": 92.2292,
+          "q": "Q10995968"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 9 — The drowned valleys.** Inland from Chittagong the delta ends and the hills begin. In the early 1960s a dam on the Karnaphuli flooded the valleys of the Chittagong Hill Tracts and created Kaptai Lake, a reservoir of countless fingers and islands among forested ridges. From the air it looks like spilled ink on green velvet. Farzana counts the fish eagles perched on dead trees standing in the water, then the aircraft turns north-west, out of the hills and back over the flat plains to Comilla. Near the town, on the low Mainamati ridge, lie the ruins of Buddhist monasteries more than a thousand years old.\n\n*Navigation:* climb out of Chittagong to the north-east and follow the Karnaphuli upstream to Kaptai Lake; the ridges around it rise to about 1,500 ft, so cruise 3,000 ft. Turn north-west and descend over the plains, passing west of Feni to Comilla. The Comilla strip is short (about 900 m) and unpaved — plan a careful short-field landing.",
+        "uk": "**День 9 — Затоплені долини.** Углиб від Читтагонга дельта закінчується й починаються пагорби. На початку 1960-х гребля на Карнапхулі затопила долини Читтагонзького гірського краю й утворила озеро Каптай — водосховище з безліччю рукавів і островів серед лісистих хребтів. Згори воно схоже на розлите чорнило на зеленому оксамиті. Фарзана рахує орланів, що сидять на сухих деревах просто у воді, а тоді літак повертає на північний захід, геть із пагорбів, і знову над рівниною — до Комілли. Поблизу міста, на низькому пасмі Майнаматі, лежать руїни буддійських монастирів, яким понад тисячу років.\n\n*Навігація:* набирайте висоту з Читтагонга на північний схід і йдіть угору за течією Карнапхулі до озера Каптай; хребти довкола сягають близько 1500 футів, тож крейсерська висота 3000 футів. Поверніть на північний захід і знижуйтеся над рівниною, проходячи на захід від Фені, до Комілли. Смуга в Коміллі коротка (близько 900 м) і ґрунтова — плануйте обережну посадку на короткий майданчик."
+      }
+    },
+    {
+      "from": "VGCM",
+      "to": "VGSY",
+      "via": [
+        {
+          "name": { "en": "Satchari National Park", "uk": "Національний парк Сатчарі" },
+          "lat": 24.12,
+          "lon": 91.4507,
+          "q": "Q7425977"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 10 — The singing forest.** North of Comilla the land rises gently into low hills covered with tea gardens and patches of old forest. Satchari National Park is one of the last of them, a hill forest where hoolock gibbons, the only apes of Bangladesh, sing at dawn. Farzana cannot hear them over the engine, but she spots hornbills crossing the canopy and adds them to the list with a grin. Beyond Satchari the tea gardens take over, rows of bright green bushes shaded by tall trees, all the way to Sylhet — a city on the Surma river, known for the shrine of the saint Shah Jalal and for the oldest tea estates of the country.\n\n*Navigation:* depart Comilla to the north, keeping east of the Titas river and Brahmanbaria; the border with India is a few miles east, so stay on the western side of the hills. Find the forest of Satchari beside the Dhaka–Sylhet highway, then follow the highway north-east to Sylhet. Cruise 2,500 ft. Osmany International lies north-east of the city, among tea gardens.",
+        "uk": "**День 10 — Співочий ліс.** На північ від Комілли земля плавно підіймається в низькі пагорби, вкриті чайними плантаціями й клаптями старого лісу. Національний парк Сатчарі — один з останніх таких лісів, де на світанку співають гібони-хулоки, єдині людиноподібні мавпи Бангладеш. За гулом двигуна Фарзана їх не чує, зате помічає птахів-носорогів над кронами й, усміхаючись, дописує їх до списку. За Сатчарі все займають чайні сади — ряди яскраво-зелених кущів у тіні високих дерев — аж до Сілхета, міста на річці Сурма, відомого гробницею святого Шах Джалала й найстарішими чайними маєтками країни.\n\n*Навігація:* вилітайте з Комілли на північ, тримаючись на схід від річки Тітас і Брахманбарії; кордон з Індією за кілька миль на схід, тож залишайтеся на західному боці пагорбів. Знайдіть ліс Сатчарі біля шосе Дакка — Сілхет і йдіть уздовж шосе на північний схід до Сілхета. Крейсерська висота 2500 футів. Аеропорт Османі — на північному сході від міста, серед чайних садів."
+      }
+    },
+    {
+      "from": "VGSY",
+      "to": "VGSH",
+      "via": [
+        { "name": { "en": "Hakaluki Haor", "uk": "Хаор Хакалукі" }, "lat": 24.6667, "lon": 92.05 }
+      ],
+      "briefing": {
+        "en": "**Day 11 — The great count.** This is the day the whole survey has been building up to. South-east of Sylhet lies Hakaluki Haor, the largest of the haors — a bowl of land that becomes an inland sea in the monsoon and, in winter, shrinks into dozens of shallow lakes ringed by grass. Here the migrant ducks gather in their tens of thousands: pintails, wigeons, teals, and the rare Baer's pochard Farzana has been hoping to see for years. Rafiq flies slow, wide circles at a careful height so as not to disturb the flocks, and for an hour the cockpit is silent except for clickers. Then they drop south to Shamshernagar, a wartime airstrip among the tea estates.\n\n*Navigation:* depart Sylhet to the south-east and find the lakes of Hakaluki between the low hills about 20 NM out; stay at 2,000 ft or above over the wetland so as not to disturb the birds. Then turn south-west to Shamshernagar. The border with India is very close to the east — do not drift east of the haor. Shamshernagar's paved runway lies in the middle of tea gardens.",
+        "uk": "**День 11 — Великий облік.** Це день, до якого готувалася вся експедиція. На південний схід від Сілхета лежить Хакалукі — найбільший із хаорів, улоговина, що в мусон стає внутрішнім морем, а взимку всихає до десятків мілких озер, облямованих травою. Тут збираються десятки тисяч перелітних качок: шилохвості, свищі, чирянки — і рідкісна чорноголова чернь, яку Фарзана роками мріяла побачити. Рафік повільно кружляє широкими колами на обачній висоті, щоб не сполохати зграї, і цілу годину в кабіні чути тільки клацання лічильників. Потім вони спускаються на південь до Шамшернагара — злітної смуги воєнних часів серед чайних маєтків.\n\n*Навігація:* вилітайте з Сілхета на південний схід і знайдіть озера Хакалукі між низькими пагорбами приблизно за 20 миль; над мочарами тримайтеся не нижче 2000 футів, щоб не турбувати птахів. Потім поверніть на південний захід до Шамшернагара. Кордон з Індією зовсім поруч на сході — не зносьтеся на схід від хаору. Бетонна смуга Шамшернагара лежить посеред чайних садів."
+      }
+    },
+    {
+      "from": "VGSH",
+      "to": "VGTJ",
+      "via": [
+        {
+          "name": { "en": "Lawachara National Park", "uk": "Національний парк Лавачара" },
+          "lat": 24.3197,
+          "lon": 91.7836,
+          "q": "Q3350641"
+        },
+        {
+          "name": { "en": "Sonakanda Fort", "uk": "Форт Сонаканда" },
+          "lat": 23.607,
+          "lon": 90.5121,
+          "q": "Q19898428"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 12 — Home with the count.** The last leg begins over Lawachara, a strip of rainforest near Srimangal, the tea capital of Bangladesh, where the railway runs straight through the trees. Then the hills fall away behind and the aircraft crosses the great Meghna, wide as a sea, and reaches the outskirts of Dhaka. Near Narayanganj, on the bank of the Shitalakshya, stands Sonakanda Fort, a Mughal river fort from the seventeenth century built to guard the waterways against raiders. Farzana closes the notebook: forty-one species, and more ducks than she dares to write down before checking the photographs. Rafiq lines up for Tejgaon, and the survey is over until next winter.\n\n*Navigation:* depart Shamshernagar to the south-west over Lawachara and Srimangal, then fly west across the Meghna towards Narayanganj and find Sonakanda Fort on the east bank of the Shitalakshya. Turn north-west to Tejgaon in the centre of Dhaka. Cruise 2,500 ft, at least 1,500 ft over the city; Dhaka's airspace is busy, so call early.",
+        "uk": "**День 12 — Додому з обліком.** Останній етап починається над Лавачарою — смугою тропічного лісу біля Срімангала, чайної столиці Бангладеш, де залізниця йде просто крізь дерева. Далі пагорби відступають, і літак перетинає велику Мегхну, широку, мов море, та виходить на околиці Дакки. Біля Нараянганджа, на березі Шиталакх'ї, стоїть форт Сонаканда — могольська річкова фортеця сімнадцятого століття, збудована, щоб боронити водні шляхи від нападників. Фарзана закриває зошит: сорок один вид і стільки качок, що вона не наважується записати число, доки не перевірить світлини. Рафік виходить на посадкову пряму Теджгаона, і облік завершено — до наступної зими.\n\n*Навігація:* вилітайте з Шамшернагара на південний захід над Лавачарою й Срімангалом, потім на захід через Мегхну до Нараянганджа; форт Сонаканда — на східному березі Шиталакх'ї. Поверніть на північний захід до Теджгаона в центрі Дакки. Крейсерська висота 2500 футів, над містом не нижче 1500 футів; повітряний простір Дакки завантажений, тож виходьте на зв'язок заздалегідь."
+      }
+    }
+  ],
+  "sources": []
+}

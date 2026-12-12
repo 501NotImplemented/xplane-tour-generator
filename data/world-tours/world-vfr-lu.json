@@ -1,0 +1,198 @@
+{
+  "id": "world-vfr-lu",
+  "countries": ["LU", "BE", "DE", "FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Luxembourg and the Ardennes: The Birthday Menu",
+    "uk": "Люксембург і Арденни: Святкове меню"
+  },
+  "summary": {
+    "en": "A Luxembourg chef has three days to gather the ingredients for her grandmother's ninetieth birthday dinner, and every one of them must come from its own valley. Eight short legs through the Ardennes, the Eifel and the Moselle, across four countries, over castles, abbeys and vineyards.",
+    "uk": "Шеф-кухарка з Люксембурга має три дні, щоб зібрати продукти для святкової вечері на дев'яностиріччя своєї бабусі, — і кожен має походити зі своєї долини. Вісім коротких етапів Арденнами, Айфелем і Мозелем, через чотири країни, над замками, абатствами й виноградниками."
+  },
+  "story": {
+    "en": "Mireille Hoffmann runs a small restaurant in the Grund, down by the river under the walls of Luxembourg City. Her grandmother Lily, who taught her to cook, turns ninety on Sunday, and Lily has made one wish: a dinner in which every dish comes from a place she knew as a girl, when the borders of the Ardennes meant little to the farmers on either side.\n\nThe list is written in Lily's careful hand on the back of an old menu. Ham from the forests of Saint-Hubert. Honey biscuits from Dinant. Herve cheese and a bottle of water from Spa. A Riesling from the steep slopes of Bernkastel. Crémant from the Luxembourg Moselle. Mirabelle plums from Lorraine. Bread, cheese and beer from the monks of Orval. The trout, she adds, must be caught by somebody honest.\n\nBy road it would take a week. Mireille's cousin Tom flies a four-seater from the grass field at Useldange, and he does the sums on a napkin: eight hops, three days, four countries, and the back seats folded down for the cool boxes.\n\nThe Greater Region is small enough to cross in half an hour and old enough to fill a lifetime. On the way lie the castles of the Sûre and the Meuse, the moors of the High Fens, the racing circuit of the Nürburgring, the Roman gate of Trier, the fortress rock of Luxembourg, the citadels of Montmédy and Sedan, and the abbey of Orval in its golden valley. Each leg brings one more ingredient to the cool box and one more of Lily's stories to the table.\n\nFly the legs, collect the list, and get back to Useldange in time for the soup.",
+    "uk": "Мірей Гофман тримає невеликий ресторан у Ґрунді — внизу, біля річки, під мурами Люксембурга. Її бабуся Лілі, яка навчила її куховарити, у неділю святкує дев'яносто, і в Лілі одне бажання: вечеря, де кожна страва походить із місця, яке вона знала дівчинкою, — коли кордони Арденн мало що важили для селян по обидва боки.\n\nСписок написаний акуратним почерком Лілі на звороті старого меню. Шинка з лісів Сент-Юбера. Медові коржі з Дінана. Сир ерв і пляшка води зі Спа. Рислінг зі стрімких схилів Бернкастеля. Креман із люксембурзького Мозеля. Сливи мірабель із Лотарингії. Хліб, сир і пиво від ченців Орваля. А форель, дописує вона, має впіймати хтось чесний.\n\nДорогою на це пішов би тиждень. Двоюрідний брат Мірей, Том, літає на чотиримісному літаку з трав'яного поля в Юзельданжі, і він рахує все на серветці: вісім перельотів, три дні, чотири країни, а задні сидіння складені під сумки-холодильники.\n\nВеликий регіон досить малий, щоб перетнути його за пів години, і досить старий, щоб заповнити ціле життя. Дорогою — замки над Зауером і Маасом, болота Високих Вен, гоночна траса Нюрбургринга, римська брама Трира, скеля-фортеця Люксембурга, цитаделі Монмеді й Седана й абатство Орваль у своїй золотій долині. Кожен етап додає до холодильника ще один продукт, а до столу — ще одну історію Лілі.\n\nПролетіть етапи, зберіть список і встигніть до Юзельданжа якраз до супу."
+  },
+  "legs": [
+    {
+      "from": "ELUS",
+      "to": "EBSH",
+      "via": [
+        {
+          "name": { "en": "Esch-sur-Sûre Castle", "uk": "Замок Еш-сюр-Сюр" },
+          "lat": 49.9111,
+          "lon": 5.9347,
+          "q": "Q2968219"
+        },
+        {
+          "name": { "en": "Upper Sûre Lake", "uk": "Озеро Верхнього Зауера" },
+          "lat": 49.9,
+          "lon": 5.8667,
+          "q": "Q2621998"
+        }
+      ],
+      "briefing": {
+        "en": "**First course — Ardennes ham.** Tom lifts off from the grass at Useldange, beside the ruins of its castle, and turns north into the Luxembourg Ardennes. The Sûre river winds through deep wooded gorges here, and the village of Esch-sur-Sûre sits inside one of its loops, with a ruined castle on the rock above the roofs. Upstream lies the Upper Sûre Lake, the reservoir behind the dam that supplies much of the country's drinking water. Then across the border into Belgium, over endless forest, to Saint-Hubert, named after the patron saint of hunters, whose basilica stands in a town famous for its ham.\n\n*Navigation:* fly north from Useldange to Esch-sur-Sûre in its river loop, then west along the Upper Sûre Lake and across the Belgian border to Saint-Hubert. Cruise 2,500 ft; the plateau lies at about 1,800 ft. Saint-Hubert civil is a grass strip next to the military field; check the surface and look for gliders.",
+        "uk": "**Перша страва — арденська шинка.** Том злітає з трави в Юзельданжі, біля руїн тамтешнього замку, і повертає на північ, у люксембурзькі Арденни. Річка Зауер петляє тут глибокими лісистими ущелинами, і село Еш-сюр-Сюр сидить усередині однієї з її петель, а над дахами на скелі — руїни замку. Вище за течією лежить озеро Верхнього Зауера — водосховище за греблею, з якого бере питну воду значна частина країни. Далі через кордон у Бельгію, над безкраїм лісом, до Сент-Юбера, названого на честь святого покровителя мисливців: його базиліка стоїть у містечку, славному своєю шинкою.\n\n*Навігація:* з Юзельданжа летіть на північ до Еш-сюр-Сюра в річковій петлі, тоді на захід уздовж озера Верхнього Зауера й через бельгійський кордон до Сент-Юбера. Крейсерська висота 2500 футів; плато лежить на висоті близько 1800 футів. Цивільний аеродром Сент-Юбер — ґрунтова смуга поряд із військовим летовищем; перевірте покриття й зважайте на планери."
+      }
+    },
+    {
+      "from": "EBSH",
+      "to": "EBNM",
+      "via": [
+        {
+          "name": { "en": "Han-sur-Lesse caves", "uk": "Печери Ан-сюр-Лес" },
+          "lat": 50.125,
+          "lon": 5.189
+        },
+        {
+          "name": { "en": "Citadel of Dinant", "uk": "Цитадель Дінана" },
+          "lat": 50.26,
+          "lon": 4.9139
+        },
+        {
+          "name": { "en": "Citadel of Namur", "uk": "Цитадель Намюра" },
+          "lat": 50.46,
+          "lon": 4.86
+        }
+      ],
+      "briefing": {
+        "en": "**Second course — honey biscuits.** North-west over the Lesse valley, where the river vanishes underground into the caves of Han-sur-Lesse and comes out again on the far side of the hill. Then the Meuse and Dinant, squeezed between the river and a sheer cliff, with its onion-domed church below the citadel. Adolphe Sax, the inventor of the saxophone, was born here in 1814, and the town still bakes the *couque de Dinant*, a honey biscuit so hard that Lily says you should never bite it, only break it. Down the Meuse to Namur, whose citadel guards the meeting of the Sambre and the Meuse.\n\n*Navigation:* fly north-west from Saint-Hubert to Han-sur-Lesse, then to the Meuse at Dinant and follow the river north to the citadel of Namur. Cruise 2,000 ft, staying above the valley rims and at least 1,500 ft above the towns. Namur Suarlée is a short paved runway north-west of the city; watch for training traffic.",
+        "uk": "**Друга страва — медові коржі.** На північний захід над долиною Лесу, де річка зникає під землею в печерах Ан-сюр-Леса й виходить знову по той бік пагорба. Далі — Маас і Дінан, затиснутий між річкою й прямовисною скелею, з цибулястою банею церкви під цитаделлю. Тут 1814 року народився Адольф Сакс, винахідник саксофона, і місто досі пече «кук де Дінан» — медовий корж такий твердий, що, як каже Лілі, його ніколи не кусають, а тільки ламають. Униз Маасом до Намюра, чия цитадель стереже злиття Самбри й Маасу.\n\n*Навігація:* із Сент-Юбера летіть на північний захід до Ан-сюр-Леса, далі до Маасу в Дінані й уздовж річки на північ до цитаделі Намюра. Крейсерська висота 2000 футів — над краями долини й щонайменше 1500 футів над містами. Намюр-Сюарле — коротка бетонна смуга на північний захід від міста; зважайте на навчальні польоти."
+      }
+    },
+    {
+      "from": "EBNM",
+      "to": "EBSP",
+      "via": [
+        {
+          "name": { "en": "Huy on the Meuse", "uk": "Юї на Маасі" },
+          "lat": 50.519,
+          "lon": 5.239
+        }
+      ],
+      "briefing": {
+        "en": "**Third course — Herve cheese and Spa water.** East along the Meuse, past the old town of Huy with its fort on the hill above the bridges, and then up out of the valley into the green, hedged country towards Spa. The little town gave its name to every spa in the world: its springs were famous long before the word meant anything else. On the hills between Liège and Verviers lies the Herve country, home of a soft, strong-smelling cheese that Lily insists must ride in its own box, \"or the ham will never forgive us\". Tom flies with a window open anyway.\n\n*Navigation:* follow the Meuse east from Namur past Huy, leave the river before Liège (stay clear of its control zone), and continue east over the hills to Spa. Cruise 2,500 ft. Spa-La Sauvenière is a paved strip on the plateau above the town, at about 1,500 ft elevation; expect turbulence over the wooded slopes.",
+        "uk": "**Третя страва — сир ерв і вода зі Спа.** На схід уздовж Маасу, повз старе місто Юї з фортом на пагорбі над мостами, а тоді вгору з долини в зелений край живоплотів, до Спа. Це містечко дало назву всім курортам світу: його джерела славилися задовго до того, як слово набуло іншого значення. На пагорбах між Льєжем і Вервьє лежить край Ерв — батьківщина м'якого сиру з дуже сильним запахом, і Лілі наполягає, щоб він їхав в окремій коробці, «бо інакше шинка нам ніколи не пробачить». Том однаково летить із прочиненим вікном.\n\n*Навігація:* летіть уздовж Маасу на схід від Намюра повз Юї, залиште річку перед Льєжем (оминаючи його зону контролю) і продовжуйте на схід над пагорбами до Спа. Крейсерська висота 2500 футів. Спа-Ла-Совеньєр — бетонна смуга на плато над містом, на висоті близько 1500 футів; над лісистими схилами чекайте турбулентності."
+      }
+    },
+    {
+      "from": "EBSP",
+      "to": "EDRV",
+      "via": [
+        {
+          "name": { "en": "Signal de Botrange", "uk": "Сіньяль-де-Ботранж" },
+          "lat": 50.5017,
+          "lon": 6.0931,
+          "q": "Q322824"
+        },
+        {
+          "name": { "en": "Lake Bütgenbach", "uk": "Озеро Бютгенбах" },
+          "lat": 50.4275,
+          "lon": 6.2278,
+          "q": "Q470432"
+        }
+      ],
+      "briefing": {
+        "en": "**Fourth course — the trout.** East of Spa the land rises to the High Fens, a wide moor of peat bogs, heather and wooden walkways, often in cloud when the valleys are clear. Its top, the Signal de Botrange at 694 metres, is the highest point in Belgium, marked by a tower that is a few metres higher still. Beyond it, among the villages of the German-speaking east of Belgium, lies Lake Bütgenbach, and then the border and the Eifel hills of Germany. The trout come from a fish farm in a quiet Eifel valley, and Tom, who is honest, catches them himself while Mireille negotiates.\n\n*Navigation:* fly east from Spa over the High Fens, passing the Botrange tower on its plateau, then south-east to Lake Bütgenbach and east across the German border to Wershofen. Cruise 3,500 ft: the moor is about 2,200 ft high and often has low cloud. Wershofen is a short grass strip on an Eifel ridge at about 1,600 ft; check the slope and the wind.",
+        "uk": "**Четверта страва — форель.** На схід від Спа земля підіймається до Високих Вен — широкого плоскогір'я з торфовищами, вересом і дерев'яними кладками, часто сховане в хмарі, коли в долинах ясно. Його вершина, Сіньяль-де-Ботранж, 694 метри, — найвища точка Бельгії, позначена вежею, що підносить її ще на кілька метрів. За нею, серед сіл німецькомовного сходу Бельгії, лежить озеро Бютгенбах, а далі — кордон і айфельські пагорби Німеччини. Форель дає рибне господарство в тихій айфельській долині, і Том, який чесний, ловить її сам, поки Мірей торгується.\n\n*Навігація:* зі Спа летіть на схід над Високими Венами повз вежу Ботранж на плато, тоді на південний схід до озера Бютгенбах і на схід через німецький кордон до Версгофена. Крейсерська висота 3500 футів: плато лежить на висоті близько 2200 футів і часто має низьку хмарність. Версгофен — коротка ґрунтова смуга на айфельському хребті на висоті близько 1600 футів; перевірте ухил і вітер."
+      }
+    },
+    {
+      "from": "EDRV",
+      "to": "EDRT",
+      "via": [
+        {
+          "name": { "en": "Nürburg and the Nürburgring", "uk": "Нюрбург і Нюрбургринг" },
+          "lat": 50.3436,
+          "lon": 6.9531
+        },
+        {
+          "name": { "en": "Reichsburg Cochem", "uk": "Замок Райхсбург у Кохемі" },
+          "lat": 50.1469,
+          "lon": 7.1667
+        },
+        {
+          "name": { "en": "Bernkastel-Kues", "uk": "Бернкастель-Кюс" },
+          "lat": 49.9161,
+          "lon": 7.0703
+        }
+      ],
+      "briefing": {
+        "en": "**Fifth course — Riesling.** Over the Eifel to the Nürburg, a castle ruin on a volcanic cone wrapped in the loops of the Nürburgring, whose Nordschleife opened in 1927 and winds for more than twenty kilometres through the forest. Then south to the Moselle at Cochem, where the turreted Reichsburg sits high above the town, and up the river through its long bends, the slopes on both sides striped with vines so steep that the pickers work on ropes. At Bernkastel-Kues, with its half-timbered market square, Mireille buys the Riesling — from a slope Lily remembers by name.\n\n*Navigation:* fly south-east from Wershofen to the Nürburg and the circuit, then south-east to the Moselle at Cochem, and follow the river upstream (south-west) to Bernkastel-Kues. Turn west over the Hunsrück foothills to Trier-Föhren. Cruise 3,000 ft over the hills and 2,000 ft or more above the river. Stay clear of the military fields at Büchel and Spangdahlem. Föhren has a paved runway north-east of Trier.",
+        "uk": "**П'ята страва — рислінг.** Над Айфелем до Нюрбурга — руїн замку на вулканічному конусі, оповитому петлями Нюрбургринга, чия Північна петля відкрилася 1927 року й в'ється лісом понад двадцять кілометрів. Далі на південь до Мозеля в Кохемі, де над містом високо сидить баштовий Райхсбург, і вгору річкою її довгими вигинами: схили обабіч смугасті від лоз, такі стрімкі, що збирачі працюють на мотузках. У Бернкастель-Кюсі з його фахверковою ринковою площею Мірей купує рислінг — зі схилу, назву якого Лілі пам'ятає досі.\n\n*Навігація:* з Версгофена летіть на південний схід до Нюрбурга й траси, далі на південний схід до Мозеля в Кохемі й угору річкою (на південний захід) до Бернкастель-Кюса. Тоді поверніть на захід над передгір'ями Гунсрюка до Трир-Ферена. Крейсерська висота 3000 футів над пагорбами й не менш як 2000 футів над річкою. Оминайте військові аеродроми Бюхель і Шпангдалем. У Ферена бетонна смуга на північний схід від Трира."
+      }
+    },
+    {
+      "from": "EDRT",
+      "to": "LFAW",
+      "via": [
+        {
+          "name": { "en": "Porta Nigra, Trier", "uk": "Порта Нігра, Трир" },
+          "lat": 49.7597,
+          "lon": 6.6439
+        },
+        {
+          "name": { "en": "Grevenmacher on the Moselle", "uk": "Гревенмахер на Мозелі" },
+          "lat": 49.68,
+          "lon": 6.4417
+        },
+        {
+          "name": { "en": "The Bock, Luxembourg City", "uk": "Скеля Бок, Люксембург" },
+          "lat": 49.6118,
+          "lon": 6.137,
+          "q": "Q2714250"
+        }
+      ],
+      "briefing": {
+        "en": "**Sixth course — Crémant and mirabelles.** Trier was a capital of the Roman Empire, and its great black gate, the Porta Nigra, built of sandstone blocks without mortar in the second century, still stands at the edge of the old town. Up the Moselle, now the border between Germany and Luxembourg, to the wine town of Grevenmacher, where the Crémant for the toast is waiting in a cool cellar. Then the Bock, the rock on which Luxembourg City was founded, honeycombed with casemate tunnels; Mireille points out her restaurant's roof in the Grund below. South over the border, in Lorraine, the mirabelle plums wait in jars.\n\n*Navigation:* fly south-west from Föhren over Trier and the Porta Nigra, follow the Moselle upstream to Grevenmacher, then fly west to Luxembourg City with a clearance from Luxembourg (the Bock lies just inside its zone), and south-west over the border to Villerupt. Cruise 2,500 ft; at least 1,500 ft above the cities. Villerupt is a grass strip on the plateau; watch for the industrial towns around it.",
+        "uk": "**Шоста страва — креман і мірабель.** Трир був однією зі столиць Римської імперії, і його велика чорна брама, Порта Нігра, складена в II столітті з пісковикових блоків без розчину, досі стоїть на краю старого міста. Угору Мозелем, що тепер править за кордон між Німеччиною й Люксембургом, до винного містечка Гревенмахер, де в прохолодному погребі чекає креман для тосту. Далі — Бок, скеля, на якій заснували Люксембург, уся поточена тунелями казематів; Мірей показує внизу, у Ґрунді, дах свого ресторану. На південь через кордон, у Лотарингії, у слоїках чекають сливи мірабель.\n\n*Навігація:* із Ферена летіть на південний захід над Триром і Порта Нігра, угору Мозелем до Гревенмахера, тоді на захід до Люксембурга з дозволом диспетчера (Бок лежить одразу всередині його зони) і на південний захід через кордон до Вільрюпта. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Вільрюпт — ґрунтова смуга на плато; зважайте на промислові містечка довкола."
+      }
+    },
+    {
+      "from": "LFAW",
+      "to": "LFSJ",
+      "via": [
+        {
+          "name": { "en": "Citadel of Montmédy", "uk": "Цитадель Монмеді" },
+          "lat": 49.5206,
+          "lon": 5.3653
+        },
+        {
+          "name": { "en": "Orval Abbey", "uk": "Абатство Орваль" },
+          "lat": 49.6397,
+          "lon": 5.3489,
+          "q": "Q334099"
+        }
+      ],
+      "briefing": {
+        "en": "**Seventh course — the monks' table.** West along the border to Montmédy, a walled citadel on its hilltop, strengthened by Vauban in the seventeenth century, and then just across into Belgium to Orval. The Trappist abbey stands in a wooded valley beside the ruins of its medieval church. The legend says that Countess Matilda of Tuscany lost her wedding ring in the spring here, and a trout brought it back to her — so she called the place the Valley of Gold, *Val d'Or*. The monks still make bread, cheese and a famous beer, and the trout on the label holds the ring in its mouth. Lily, says Mireille, will like that.\n\n*Navigation:* fly west from Villerupt along the French-Belgian border to the citadel of Montmédy, then north to Orval Abbey in its forest valley, and west across the Semois forests to Sedan. Cruise 2,500 ft. Sedan Douzy is a grass runway east of the town; avoid the Meuse valley mist in the morning.",
+        "uk": "**Сьома страва — чернечий стіл.** На захід уздовж кордону до Монмеді — оточеної мурами цитаделі на вершині пагорба, яку у XVII столітті укріпив Вобан, — а тоді трохи на північ, у Бельгію, до Орваля. Абатство траппістів стоїть у лісистій долині поряд із руїнами своєї середньовічної церкви. Легенда каже, що графиня Матильда Тосканська впустила тут у джерело обручку, і форель повернула її, — тож графиня назвала це місце Золотою долиною, *Val d'Or*. Ченці й досі печуть хліб, роблять сир і славетне пиво, а форель на етикетці тримає в роті ту саму обручку. Лілі, каже Мірей, це сподобається.\n\n*Навігація:* з Вільрюпта летіть на захід уздовж франко-бельгійського кордону до цитаделі Монмеді, тоді на північ до абатства Орваль у лісовій долині й на захід над лісами Семуа до Седана. Крейсерська висота 2500 футів. Седан-Дузі — ґрунтова смуга на схід від міста; уранці стережіться туману в долині Маасу."
+      }
+    },
+    {
+      "from": "LFSJ",
+      "to": "ELUS",
+      "via": [
+        {
+          "name": { "en": "Château de Sedan", "uk": "Седанський замок" },
+          "lat": 49.7019,
+          "lon": 4.9494,
+          "q": "Q1013993"
+        },
+        {
+          "name": { "en": "Bouillon Castle", "uk": "Замок Буйон" },
+          "lat": 49.7936,
+          "lon": 5.0661
+        }
+      ],
+      "briefing": {
+        "en": "**Dessert — the way home.** The last morning starts with a fortress: the castle of Sedan, one of the largest fortified castles in Europe, its massive walls filling the old town by the Meuse. A few minutes north, over the border again, Bouillon Castle stretches along its narrow ridge in a loop of the Semois; it belonged to Godfrey of Bouillon, who left from here as one of the leaders of the First Crusade. Then east over the Ardennes forest, back into Luxembourg, with the cool boxes full and the back seat smelling of cheese, to Useldange, where Lily is already laying the table.\n\n*Navigation:* depart Sedan Douzy west to the castle in the town, then north to Bouillon in the Semois valley, and east over the forests of the Belgian Ardennes into Luxembourg and to Useldange. Cruise 2,500 ft; the plateau rises to about 1,600 ft. Useldange is a grass strip in the Attert valley; keep the published circuit and look for the castle tower as a landmark.",
+        "uk": "**Десерт — дорога додому.** Останній ранок починається з фортеці: Седанський замок, один із найбільших укріплених замків Європи, своїми масивними мурами заповнює старе місто над Маасом. За кілька хвилин на північ, знову за кордоном, на вузькому кряжі в петлі Семуа тягнеться замок Буйон; він належав Готфріду Бульйонському, який вирушив звідси як один із ватажків Першого хрестового походу. Далі на схід над арденським лісом, назад у Люксембург, — з повними холодильниками й заднім сидінням, що пахне сиром, — до Юзельданжа, де Лілі вже накриває на стіл.\n\n*Навігація:* із Седан-Дузі летіть на захід до замку в місті, тоді на північ до Буйона в долині Семуа й на схід над лісами бельгійських Арденн у Люксембург, до Юзельданжа. Крейсерська висота 2500 футів; плато підіймається приблизно до 1600 футів. Юзельданж — ґрунтова смуга в долині Аттерту; тримайтеся встановленого кола, орієнтир — вежа замку."
+      }
+    }
+  ],
+  "sources": []
+}

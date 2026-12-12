@@ -1,0 +1,212 @@
+{
+  "id": "world-vfr-ec",
+  "countries": ["EC"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Ecuador: The Arc of the Meridian",
+    "uk": "Еквадор: Дуга меридіана"
+  },
+  "summary": {
+    "en": "In the 1730s a French and Spanish expedition spent years in the Andes measuring the shape of the Earth. A geodesy student and her pilot set out to check the old survey from the air — fourteen legs from the northern highlands down to the Pacific, up to Cuenca and Loja, through the Amazon foothills and home to the foot of Chimborazo.",
+    "uk": "У 1730-х роках французько-іспанська експедиція кілька років провела в Андах, вимірюючи форму Землі. Студентка-геодезистка та її пілот вирушають перевірити давні виміри з повітря — чотирнадцять етапів від північного високогір'я до Тихого океану, вгору до Куенки й Лохи, через передгір'я Амазонії і до підніжжя Чимборасо."
+  },
+  "story": {
+    "en": "In 1735 the French Academy of Sciences sent an expedition to the equator to settle a quarrel: was the Earth flattened at the poles, as Newton claimed, or stretched like a lemon? To find out, someone had to measure the length of one degree of latitude as close to the equator as possible. Louis Godin, Pierre Bouguer and Charles-Marie de La Condamine sailed for the Spanish province of Quito, joined by two young Spanish naval officers, Jorge Juan and Antonio de Ulloa. They measured a base line on the plain of Yaruquí near Quito in 1736 and then spent years carrying a chain of triangles south along the Andes, from mountain top to mountain top, to a second base near Cuenca. Their result helped prove Newton right.\n\nInès Moreau is writing her thesis in geodesy in Quito. Her idea is simple and a little mad: to fly along the old arc with a satellite receiver on the glare shield and compare what the eighteenth-century surveyors saw with what she sees. Her pilot is Tomás Andrade, who flies a turbocharged high-wing four-seater out of the highlands and knows that up here the air is thin and the afternoon clouds come early.\n\nInès plans the route as a survey: every landing is a *station*, every leg a line in her field book. The flight goes from the topiary gardens of Tulcán to the equator monument, along the Avenue of the Volcanoes, down to the coast where the expedition arrived, over the gulf of Guayaquil to Cuenca, south to Loja and into the green foothills of the Amazon. The last line ends where it must: beside Chimborazo, the summit farthest from the centre of the Earth — the bulge the surveyors came here to measure.\n\nFly early in the day, watch your density altitude, and keep the field book open.",
+    "uk": "1735 року Французька академія наук відрядила експедицію до екватора, щоб розв'язати суперечку: чи сплющена Земля біля полюсів, як стверджував Ньютон, чи витягнута, мов лимон? Для цього треба було виміряти довжину одного градуса широти якомога ближче до екватора. Луї Годен, П'єр Бугер і Шарль-Марі де Ла Кондамін вирушили до іспанської провінції Кіто, а до них приєдналися двоє молодих іспанських морських офіцерів — Хорхе Хуан і Антоніо де Ульоа. 1736 року на рівнині Ярукі поблизу Кіто вони виміряли базис, а потім роками тягнули ланцюг трикутників на південь уздовж Анд, від вершини до вершини, до другого базису біля Куенки. Їхній результат допоміг довести правоту Ньютона.\n\nІнес Моро пише в Кіто дипломну роботу з геодезії. Її задум простий і трохи божевільний: пролетіти вздовж старої дуги із супутниковим приймачем на козирку приладової панелі й порівняти те, що бачили землеміри XVIII століття, з тим, що бачить вона. Її пілот — Томас Андраде, який літає на чотиримісному високоплані з турбонаддувом і добре знає, що тут, нагорі, повітря розріджене, а пообідні хмари збираються рано.\n\nІнес планує маршрут як польову зйомку: кожна посадка — *станція*, кожен етап — рядок у польовому журналі. Шлях веде від садів-лабіринтів Тулкана до пам'ятника на екваторі, Алеєю вулканів, униз до узбережжя, куди колись прибула експедиція, над затокою Гуаякіль до Куенки, на південь до Лохи і в зелені передгір'я Амазонії. Остання лінія закінчується там, де й мусить: біля Чимборасо, вершини, найвіддаленішої від центру Землі, — того самого екваторіального здуття, яке приїхали виміряти землеміри.\n\nЛітайте зранку, стежте за висотою за щільністю й не закривайте польового журналу."
+  },
+  "legs": [
+    {
+      "from": "SETU",
+      "to": "SEQM",
+      "via": [
+        {
+          "name": { "en": "Cuicocha crater lake", "uk": "Кратерне озеро Куїкоча" },
+          "lat": 0.3006,
+          "lon": -78.3628,
+          "q": "Q1143300"
+        },
+        {
+          "name": { "en": "Ciudad Mitad del Mundo", "uk": "Місто середини світу" },
+          "lat": -0.0022,
+          "lon": -78.4558,
+          "q": "Q1806478"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 1 — Crossing the line.** Inès starts in Tulcán, close to the Colombian border, where the town cemetery is famous for its cypress hedges clipped into arches and figures. Her first line runs south over the green basin of Ibarra to Cuicocha, a crater lake with two wooded islands at the foot of Cotacachi. Then comes the moment every geodesist dreams of: crossing latitude zero. The monument at Mitad del Mundo was raised in honour of the 1736 expedition, and busts of its members line the avenue below the tower.\n\nTomás points out that the satellite line of the equator lies a couple of hundred metres from the painted one. \"Good enough for the eighteenth century,\" says Inès.\n\n*Navigation:* Tulcán lies at about 9,700 ft — use the full runway and lean for take-off. Follow the Pan-American highway south, keeping Imbabura to your left, circle Cuicocha, then pass the Mitad del Mundo monument north of Quito. Cruise 12,500 ft, staying clear of the Pululagua crater rim. Quito's Mariscal Sucre airport lies on the Tababela plateau east of the city, elevation about 7,900 ft; expect airline traffic.",
+        "uk": "**Станція 1 — Перетнути лінію.** Інес починає в Тулкані, біля колумбійського кордону, де міське кладовище славиться кипарисовими живоплотами, підстриженими в арки й фігури. Перша лінія тягнеться на південь над зеленою улоговиною Ібарри до Куїкочі — кратерного озера з двома лісистими острівцями біля підніжжя Котакачі. А тоді настає мить, про яку мріє кожен геодезист: перетин нульової широти. Пам'ятник у Мітад-дель-Мундо звели на честь експедиції 1736 року, і погруддя її учасників стоять уздовж алеї під вежею.\n\nТомас зауважує, що супутниковий екватор пролягає за пару сотень метрів від намальованого. «Для XVIII століття — цілком пристойно», — відповідає Інес.\n\n*Навігація:* Тулкан лежить на висоті близько 9700 футів — використовуйте всю смугу й збідніть суміш на зльоті. Ідіть на південь уздовж Панамериканського шосе, лишаючи Імбабуру ліворуч, зробіть коло над Куїкочею, тоді пройдіть над пам'ятником Мітад-дель-Мундо на північ від Кіто. Крейсерська висота 12 500 футів, тримайтеся осторонь краю кратера Пулулагуа. Аеропорт Маріскаль-Сукре — на плато Табабела на схід від міста, висота близько 7900 футів; зважайте на рейсові літаки."
+      }
+    },
+    {
+      "from": "SEQM",
+      "to": "SELT",
+      "via": [
+        {
+          "name": { "en": "Cathedral of Quito", "uk": "Кафедральний собор Кіто" },
+          "lat": -0.2203,
+          "lon": -78.5142,
+          "q": "Q5758380"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 2 — The base line.** Quito's new airport stands on the very plain where the expedition measured its first base line in 1736: a dead-straight distance of some twelve kilometres between Yaruquí and Caraburo, laid out with wooden rods end to end, measured again and again for weeks. Inès photographs the plateau from the climb and laughs: an airliner now lands on the surveyors' baseline every few minutes.\n\nThen west over the canyon of the Guayllabamba to the old town of Quito, one of the first places inscribed as a UNESCO World Heritage Site in 1978. The expedition members argued, wrote and calculated here for years. From the cathedral the line turns south into the Avenue of the Volcanoes, with the perfect white cone of Cotopaxi ahead on the left.\n\n*Navigation:* climb out of Tababela, fly west over the gorge to the historic centre and the hill of El Panecillo, keeping 1,500 ft above the city. Turn south along the Pan-American highway between Pasochoa and Rumiñahui, and pass well west of Cotopaxi. Cruise 12,500 ft. Latacunga's long runway lies at about 9,200 ft just north of the town.",
+        "uk": "**Станція 2 — Базис.** Новий аеропорт Кіто стоїть на тій самій рівнині, де 1736 року експедиція виміряла свій перший базис: ідеально пряму відстань близько дванадцяти кілометрів між Ярукі та Карабуро, яку тижнями відміряли дерев'яними жердинами, кладучи їх кінець до кінця, і перемірювали знову й знову. Інес фотографує плато під час набору висоти й сміється: тепер на базис землемірів що кілька хвилин сідає авіалайнер.\n\nДалі — на захід над каньйоном Гуайльябамби до старого міста Кіто, одного з перших об'єктів, внесених 1978 року до Світової спадщини ЮНЕСКО. Учасники експедиції роками сперечалися, писали й рахували тут. Від собору лінія повертає на південь, в Алею вулканів, і попереду ліворуч з'являється бездоганний білий конус Котопахі.\n\n*Навігація:* після зльоту з Табабели йдіть на захід над ущелиною до історичного центру й пагорба Ель-Панесільйо, тримаючи 1500 футів над містом. Поверніть на південь уздовж Панамериканського шосе між Пасочоа й Руміньяуї та обійдіть Котопахі далеко із заходу. Крейсерська висота 12 500 футів. Довга смуга Латакунги — на висоті близько 9200 футів одразу на північ від міста."
+      }
+    },
+    {
+      "from": "SELT",
+      "to": "SESD",
+      "via": [
+        {
+          "name": { "en": "Quilotoa crater lake", "uk": "Кратерне озеро Кілотоа" },
+          "lat": -0.8612,
+          "lon": -78.8973,
+          "q": "Q1641276"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 3 — Off the edge of the Andes.** The surveyors climbed the western cordillera again and again to set up their signals, often waiting days in cloud for a clear sight to the next peak. Inès wants to see what they were waiting for. West of Latacunga the land folds into deep valleys until it suddenly opens on Quilotoa: a crater three kilometres wide filled with water of an impossible green-blue.\n\nBeyond the crater the Andes simply fall away. In a few minutes the páramo turns to cloud forest, then to banana plantations in the hot lowlands. Tomás reminds her that the expedition crossed this same slope on mules, through mud and rain, on their way up from the coast.\n\n*Navigation:* climb to 14,000 ft before turning west, cross the ridge and pass beside the Quilotoa crater, then descend steadily north-west over the forested slopes towards Santo Domingo de los Colorados. Clouds often build on the western slope by late morning; turn back if the valleys close in. Santo Domingo's runway lies at about 1,800 ft at the edge of the town; expect heat and humidity after the cool highlands.",
+        "uk": "**Станція 3 — З краю Анд.** Землеміри знову й знову видиралися на західну Кордильєру, щоб поставити свої сигнали, і часто днями чекали в хмарах, поки відкриється вид на наступну вершину. Інес хоче побачити, на що вони чекали. На захід від Латакунги земля складається в глибокі долини, аж раптом відкривається Кілотоа — кратер завширшки три кілометри, заповнений водою неймовірного зеленкувато-блакитного кольору.\n\nЗа кратером Анди просто обриваються. За кілька хвилин парамо змінюється хмарним лісом, а тоді банановими плантаціями в жаркій низовині. Томас нагадує, що експедиція перетинала цей самий схил на мулах, у багнюці й під дощем, дорогою з узбережжя.\n\n*Навігація:* наберіть 14 000 футів, перш ніж повертати на захід, перетніть хребет і пройдіть біля кратера Кілотоа, тоді рівномірно знижуйтеся на північний захід над лісистими схилами до Санто-Домінго-де-лос-Колорадос. До пізнього ранку на західному схилі часто збираються хмари; повертайте назад, якщо долини затягує. Смуга Санто-Домінго — на висоті близько 1800 футів на околиці міста; після прохолодного високогір'я чекайте спеки й вологи."
+      }
+    },
+    {
+      "from": "SESD",
+      "to": "SESV",
+      "via": [{ "airport": "SE11", "action": "low-pass", "lat": -0.5359, "lon": -79.3719 }],
+      "briefing": {
+        "en": "**Station 4 — To the sea.** Inès turns her back on the mountains for a while. The expedition reached the province of Quito by sea in 1736, and she wants to follow its arrival, not just its triangles. Her notes say the members split up on the coast: some went inland by river towards Guayaquil, while La Condamine and Bouguer stayed to make observations near the shore before travelling up to Quito.\n\nThe flight crosses a sea of plantations and small rivers, past a little airstrip among the palms, to the Pacific at the mouth of the Chone river. Bahía de Caráquez sits on a sandy peninsula across the estuary, with a long bridge joining it to San Vicente, where the airport lies.\n\n*Navigation:* fly south-west to the KM 60 airstrip for a low pass, then west across the coastal lowlands, following the valley of the Chone river to the estuary. Cruise 2,500 ft. Los Perales airport is on the northern shore of the estuary at San Vicente, at sea level; watch for sea breeze across the runway in the afternoon.",
+        "uk": "**Станція 4 — До моря.** Інес на якийсь час повертається спиною до гір. Експедиція прибула до провінції Кіто морем 1736 року, і їй хочеться пройти шляхом цього прибуття, а не лише трикутників. За її нотатками, на узбережжі учасники розділилися: одні вирушили річкою вглиб країни, до Гуаякіля, а Ла Кондамін і Бугер лишилися робити спостереження біля берега, перш ніж піднятися до Кіто.\n\nЛіт пролягає над морем плантацій і невеликих річок, повз маленьку злітну смугу серед пальм, до Тихого океану в гирлі річки Чоне. Баїя-де-Каракес лежить на піщаному півострові по той бік лиману, і довгий міст з'єднує її із Сан-Вісенте, де розташований аеропорт.\n\n*Навігація:* ідіть на південний захід до смуги KM 60 і пройдіть над нею на малій висоті, тоді на захід над прибережною низовиною, уздовж долини річки Чоне до лиману. Крейсерська висота 2500 футів. Аеропорт Лос-Пералес — на північному березі лиману в Сан-Вісенте, на рівні моря; пополудні зважайте на морський бриз упоперек смуги."
+      }
+    },
+    {
+      "from": "SESV",
+      "to": "XSE000I",
+      "via": [{ "airport": "SEMT", "action": "low-pass", "lat": -0.9461, "lon": -80.6789 }],
+      "briefing": {
+        "en": "**Station 5 — The hat makers' coast.** South of Bahía the coast is a line of headlands, fishing villages and long beaches. Manta, the great tuna port, is where Inès asks Tomás for a low pass: the expedition's ship called at this bay, and some of its members came ashore here. Just inland stands Montecristi, the town where the finest so-called Panama hats are woven from toquilla straw — they took their misleading name from being shipped through Panama.\n\nFurther south the coast turns dry and wild. Machalilla National Park guards cliffs and dry forest, and Isla de la Plata lies offshore. Inès writes down the colours of the sea; Tomás counts the fishing boats.\n\n*Navigation:* follow the coast south-west to Manta and fly a low pass along the runway of Eloy Alfaro airport, then continue south along the shore past Puerto López and the Machalilla headlands. Cruise 2,000 ft, at least 1,500 ft above the towns. Manglaralto's strip lies just behind the beach among the villages of the Ruta del Spondylus; check the wind and watch for birds over the shore.",
+        "uk": "**Станція 5 — Узбережжя капелюшників.** На південь від Баїї берег — це низка мисів, рибальських сіл і довгих пляжів. Над Мантою, великим тунцевим портом, Інес просить Томаса пройти на малій висоті: корабель експедиції заходив у цю затоку, і частина її учасників зійшла тут на берег. Трохи вглиб суходолу лежить Монтекрісті — містечко, де з соломки токільї плетуть найкращі так звані панамські капелюхи; оманливу назву вони дістали тому, що їх везли на продаж через Панаму.\n\nДалі на південь узбережжя стає сухим і диким. Національний парк Мачалілья береже скелі й сухий ліс, а в морі видніє острів Ла-Плата. Інес записує кольори моря, Томас рахує рибальські човни.\n\n*Навігація:* ідіть уздовж берега на південний захід до Манти й пройдіть на малій висоті вздовж смуги аеропорту Елой-Альфаро, тоді продовжуйте на південь уздовж берега повз Пуерто-Лопес і миси Мачалільї. Крейсерська висота 2000 футів, щонайменше 1500 футів над містечками. Смуга Мангларальто — одразу за пляжем серед сіл Ruta del Spondylus; перевірте вітер і зважайте на птахів над берегом."
+      }
+    },
+    {
+      "from": "XSE000I",
+      "to": "XSE000N",
+      "via": [{ "airport": "SESA", "action": "low-pass", "lat": -2.2058, "lon": -80.9847 }],
+      "briefing": {
+        "en": "**Station 6 — The western cape.** The Santa Elena peninsula is the westernmost land of mainland Ecuador, a dry finger of land pointing at the open Pacific. At its tip, past the resort town of Salinas, the cliffs of La Chocolatera take the full swell of the ocean. Inès wants a photograph of the cape for a simple reason: a surveyor always marks the ends of things.\n\nAfter Salinas the coast turns back south-east along wide beaches to General Villamil, a fishing town known simply as Playas, \"the beaches\". Fishermen here still go out on balsa rafts with sails, a sight that would not have surprised the eighteenth-century visitors.\n\n*Navigation:* follow the coast south to the Santa Elena peninsula and fly a low pass along the runway of Salinas, then round the cape and follow the beaches south-east to Playas. Cruise 2,000 ft. The Playas strip is short at under 600 m: plan a stabilised approach at the right speed and use the full length. Watch for gusts off the sea.",
+        "uk": "**Станція 6 — Західний мис.** Півострів Санта-Елена — найзахідніший край материкового Еквадору, сухий палець суходолу, що вказує у відкритий Тихий океан. На самому кінчику, за курортним містечком Салінас, скелі Ла-Чоколатера приймають на себе весь океанський накат. Інес хоче сфотографувати мис із простої причини: землемір завжди позначає кінці.\n\nЗа Салінасом берег знову повертає на південний схід уздовж широких пляжів до Хенераль-Вільяміля — рибальського містечка, яке всі звуть просто Плаяс, «Пляжі». Тутешні рибалки й досі виходять у море на бальсових плотах під вітрилом — видовище, яке не здивувало б гостей XVIII століття.\n\n*Навігація:* ідіть уздовж берега на південь до півострова Санта-Елена й пройдіть на малій висоті вздовж смуги Салінаса, тоді обігніть мис і йдіть пляжами на південний схід до Плаяса. Крейсерська висота 2000 футів. Смуга Плаяса коротка, менш як 600 м: будуйте стабілізований захід на правильній швидкості й використовуйте всю довжину. Зважайте на пориви з моря."
+      }
+    },
+    {
+      "from": "XSE000N",
+      "to": "SEPS",
+      "via": [
+        {
+          "name": { "en": "Puná Island", "uk": "Острів Пуна" },
+          "lat": -2.8333,
+          "lon": -80.1333,
+          "q": "Q2117213"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 7 — The gulf.** The Gulf of Guayaquil is the largest estuary on the Pacific coast of South America, a maze of channels, mangroves and mud banks where the Guayas river meets the sea. In the middle lies Puná, a large flat island fringed with mangrove. Ships bound for Guayaquil, the expedition's among them, had to pick their way past it up the river.\n\nInès flies the crossing with the field book on her knee, sketching the channels as the surveyors would have done, while Tomás keeps an eye on the haze that often lies over the gulf. On the far side come the shrimp ponds and banana country of El Oro, and Machala, which calls itself the banana capital of the world.\n\n*Navigation:* head south-east over the water to Puná Island and cross it, then continue over the mangroves and shrimp ponds to Machala. Cruise 2,500 ft; the crossing is about 25 NM over water, so keep gliding distance to land where you can. Machala's airport lies at sea level right next to the city; watch for low haze.",
+        "uk": "**Станція 7 — Затока.** Затока Гуаякіль — найбільший лиман тихоокеанського узбережжя Південної Америки, лабіринт проток, мангрів і мулистих мілин там, де річка Гуаяс зустрічається з морем. Посередині лежить Пуна — великий плаский острів в облямівці мангрів. Кораблі, що прямували до Гуаякіля, зокрема й корабель експедиції, мусили обережно пробиратися повз нього вгору річкою.\n\nІнес пролітає над затокою з польовим журналом на колінах і замальовує протоки, як це зробили б землеміри, а Томас стежить за серпанком, що часто висить над затокою. На тому боці починаються креветкові ставки й бананові краї провінції Ель-Оро та Мачала, що називає себе банановою столицею світу.\n\n*Навігація:* ідіть на південний схід над водою до острова Пуна й перетніть його, тоді продовжуйте над мангрими й креветковими ставками до Мачали. Крейсерська висота 2500 футів; переліт над водою — близько 25 морських миль, тож де можна, тримайтеся в межах планування до суходолу. Аеропорт Мачали — на рівні моря поруч із містом; зважайте на низький серпанок."
+      }
+    },
+    {
+      "from": "SEPS",
+      "to": "SECU",
+      "via": [
+        {
+          "name": { "en": "El Cajas National Park", "uk": "Національний парк Ель-Кахас" },
+          "lat": -2.8461,
+          "lon": -79.2203,
+          "q": "Q1295864"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 8 — Two hundred lakes.** From sea level back to the roof of the Andes in one leg: this is the hardest climb of the journey, and Tomás plans it carefully. They circle over the coastal plain to gain height before facing the western cordillera, then cross into El Cajas, a high páramo of grey rock and hundreds of glacial lakes scattered like broken mirrors.\n\nBeyond the lakes the valley of Cuenca opens up: red tiled roofs, the blue domes of the new cathedral, four rivers running through the city. Cuenca's historic centre has been a UNESCO World Heritage Site since 1999. For Inès it is the southern end of the arc — the place where the expedition laid out its second base line, so that the chain of triangles from Quito could be checked against a measured distance.\n\n*Navigation:* climb over the coastal plain to at least 13,500 ft before heading north-east into the mountains; cross the Cajas lakes, then descend east into the Cuenca valley. Clouds close the Cajas often after midday. Cuenca's Mariscal Lamar airport lies inside the city at about 8,300 ft, with a runway under 2,000 m: fly a careful approach and expect a long landing roll.",
+        "uk": "**Станція 8 — Двісті озер.** Від рівня моря назад на дах Анд за один етап — це найважчий набір висоти за всю подорож, і Томас планує його ретельно. Вони кружляють над прибережною рівниною, набираючи висоту, перш ніж іти на західну Кордильєру, а тоді перелітають у Ель-Кахас — високе парамо із сірого каміння й сотень льодовикових озер, розкиданих, наче уламки дзеркала.\n\nЗа озерами відкривається долина Куенки: червоні черепичні дахи, блакитні бані нового собору, чотири річки, що течуть крізь місто. Історичний центр Куенки з 1999 року — об'єкт Світової спадщини ЮНЕСКО. Для Інес це південний кінець дуги — місце, де експедиція виміряла другий базис, щоб звірити ланцюг трикутників від Кіто з виміряною відстанню.\n\n*Навігація:* наберіть над прибережною рівниною щонайменше 13 500 футів, перш ніж брати на північний схід у гори; перетніть озера Кахасу, тоді знижуйтеся на схід у долину Куенки. Після полудня Кахас часто затягує хмарами. Аеропорт Маріскаль-Ламар — у самому місті на висоті близько 8300 футів, смуга коротша за 2000 м: заходьте обережно й чекайте довгого пробігу."
+      }
+    },
+    {
+      "from": "SECU",
+      "to": "SECA",
+      "via": [{ "airport": "XSE000M", "action": "low-pass", "lat": -3.0492, "lon": -79.044 }],
+      "briefing": {
+        "en": "**Station 9 — The southern base.** Just south of Cuenca lies the plain of Tarqui, where the expedition measured its southern base line. Inès asks for a low pass over the little Huairapamba airfield on the way, close enough to look down on the open ground the surveyors chose for their rods. The base was measured to check the whole chain: if the calculated and the measured lengths agreed, the triangles from Quito were sound.\n\nBeyond Tarqui the Pan-American highway winds south through the high, folded country of Saraguro, where many people still wear the black dress of their ancestors. Then the land drops towards the warm valley of Catamayo, the airport for the city of Loja, known in Ecuador for its music and its university.\n\n*Navigation:* depart south, fly a low pass over the Huairapamba strip on the Tarqui plain, then follow the Pan-American highway south through the mountains past Oña and Saraguro. Cruise 12,500 ft, staying in the valleys if clouds lower. Catamayo lies in a dry valley at about 4,000 ft west of Loja; afternoon winds can be strong and gusty.",
+        "uk": "**Станція 9 — Південний базис.** Одразу на південь від Куенки лежить рівнина Тарке, де експедиція виміряла південний базис. Дорогою Інес просить пройти на малій висоті над маленьким аеродромом Уайрапамба — досить низько, щоб роздивитися відкриту місцевість, яку землеміри обрали для своїх жердин. Базис вимірювали, щоб перевірити весь ланцюг: якщо обчислена й виміряна довжини збігалися, трикутники від Кіто були правильні.\n\nЗа Тарке Панамериканське шосе в'ється на південь крізь високий, зібганий у складки край Сарагуро, де багато людей досі вбираються в чорний одяг своїх предків. Далі земля спадає до теплої долини Катамайо — аеропорту міста Лоха, яке в Еквадорі славиться музикою та університетом.\n\n*Навігація:* вилітайте на південь, пройдіть на малій висоті над смугою Уайрапамба на рівнині Тарке, тоді йдіть уздовж Панамериканського шосе на південь крізь гори повз Онью й Сарагуро. Крейсерська висота 12 500 футів; якщо хмари опускаються, тримайтеся долин. Катамайо лежить у сухій долині на висоті близько 4000 футів на захід від Лохи; пополудні вітер буває сильним і поривчастим."
+      }
+    },
+    {
+      "from": "SECA",
+      "to": "SEGZ",
+      "via": [{ "airport": "XSE000L", "action": "low-pass", "lat": -4.0191, "lon": -78.8876 }],
+      "briefing": {
+        "en": "**Station 10 — Over the cordillera.** The expedition's arc ended at Cuenca, but its members did not all go home the same way. In 1743 La Condamine travelled from the Andes down to the Amazon and sailed the whole length of the river to the Atlantic, mapping it as he went. Inès decides to turn east as well, across the eastern cordillera into the forest.\n\nAbove Loja the mountains of Podocarpus National Park rise to the south, cloud forest and páramo full of rare birds. On the far side the Zamora river cuts a deep green valley towards the Amazon basin. A low pass over the strip at Cumbaratza, then north up the valley to Gualaquiza, a quiet town of orchids and rivers.\n\n*Navigation:* climb over the Catamayo valley, pass north of Loja and cross the cordillera, keeping the Podocarpus peaks to your right. Descend east into the Zamora valley for a low pass at Cumbaratza, then follow the valleys north-east to Gualaquiza. Cruise 11,500 ft until past the ridge. Gualaquiza's runway lies in a river valley among forested hills; expect rain showers and humid air.",
+        "uk": "**Станція 10 — Через Кордильєру.** Дуга експедиції закінчувалася в Куенці, але додому її учасники поверталися різними шляхами. 1743 року Ла Кондамін спустився з Анд до Амазонки й пройшов річкою аж до Атлантики, складаючи дорогою її мапу. Інес вирішує теж повернути на схід, через Східну Кордильєру в ліс.\n\nНад Лохою на півдні здіймаються гори національного парку Подокарпус — хмарний ліс і парамо, повні рідкісних птахів. По той бік річка Самора прорізає глибоку зелену долину до басейну Амазонки. Проліт на малій висоті над смугою в Кумбараці, а тоді на північ долиною до Гуалакіси — тихого містечка орхідей і річок.\n\n*Навігація:* наберіть висоту над долиною Катамайо, пройдіть на північ від Лохи й перетніть Кордильєру, лишаючи вершини Подокарпусу праворуч. Знижуйтеся на схід у долину Самори для проходу на малій висоті над Кумбарацею, тоді йдіть долинами на північний схід до Гуалакіси. Крейсерська висота 11 500 футів, доки не мине хребет. Смуга Гуалакіси лежить у річковій долині серед лісистих пагорбів; чекайте злив і вологого повітря."
+      }
+    },
+    {
+      "from": "SEGZ",
+      "to": "SEMC",
+      "via": [{ "airport": "SEPC", "action": "low-pass", "lat": -2.7514, "lon": -78.2634 }],
+      "briefing": {
+        "en": "**Station 11 — The green side.** Here the eighteenth-century field book has nothing to say: the surveyors kept to the highlands. Inès starts her own pages. The flight runs north along the foot of the Andes, with the wall of the cordillera on the left and the endless forest of the Amazon basin on the right, cut by brown rivers.\n\nThis is the country of the Shuar people, whose communities are linked by small airstrips like the one at Patuca, where Tomás flies a low pass. For many villages here a light aircraft is still the quickest way to a doctor or a market. Macas, the capital of Morona Santiago, sits on a terrace above the Upano river; on a clear morning the smoking cone of Sangay shows to the north-west.\n\n*Navigation:* follow the Andean foothills north along the valleys of the Zamora and Upano, flying a low pass at the Patuca strip on the way. Cruise 5,500 ft, below the cloud that often hugs the mountains, keeping the ridges in sight. Macas lies on the edge of town at about 3,400 ft, above the Upano river; afternoon storms build quickly.",
+        "uk": "**Станція 11 — Зелений бік.** Тут польовому журналу XVIII століття нічого сказати: землеміри трималися високогір'я. Інес починає власні сторінки. Маршрут веде на північ уздовж підніжжя Анд: ліворуч — стіна Кордильєри, праворуч — безкраї ліси басейну Амазонки, розрізані бурими річками.\n\nЦе край народу шуар, чиї громади пов'язані невеликими злітними смугами, як-от у Патуці, де Томас проходить на малій висоті. Для багатьох тутешніх сіл легкий літак досі найшвидший шлях до лікаря чи на ринок. Макас, столиця провінції Морона-Сантьяго, стоїть на терасі над річкою Упано; ясного ранку на північному заході видно димний конус Сангаю.\n\n*Навігація:* ідіть уздовж андських передгір'їв на північ долинами Самори й Упано, дорогою пройдіть на малій висоті над смугою Патуки. Крейсерська висота 5500 футів, нижче хмар, що часто тиснуться до гір; не втрачайте хребтів із поля зору. Макас — на околиці міста на висоті близько 3400 футів над річкою Упано; пообідні грози збираються швидко."
+      }
+    },
+    {
+      "from": "SEMC",
+      "to": "SESM",
+      "via": [
+        {
+          "name": { "en": "Sangay National Park", "uk": "Національний парк Сангай" },
+          "lat": -1.8333,
+          "lon": -78.3333,
+          "q": "Q839603"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 12 — The restless mountain.** Sangay is one of the most active volcanoes in the world, almost always puffing ash from its summit far above the forest. The national park around it, a UNESCO World Heritage Site, reaches from the glaciers down to the Amazon lowlands and shelters spectacled bears and mountain tapirs. Inès logs every plume she sees; Tomás logs the distance he keeps from them.\n\nNorth of the park the Pastaza river comes roaring out of the Andes onto the plain. Shell, on its bank, owes its name to the oil company that built the airstrip in the 1930s and 1940s. It became the gateway of the Ecuadorian Amazon, home to bush pilots, missionary flyers and the army.\n\n*Navigation:* fly north along the foothills over the eastern edge of Sangay National Park, keeping the volcano far to the west and never downwind of its ash. Cruise 6,500 ft. Cross the Pastaza valley to Shell. The airfield sits at about 3,500 ft beside the town of Shell next to Puyo; check for military and local traffic.",
+        "uk": "**Станція 12 — Неспокійна гора.** Сангай — один із найактивніших вулканів світу: майже завжди він випускає попіл зі своєї вершини, високо над лісом. Національний парк навколо нього, об'єкт Світової спадщини ЮНЕСКО, тягнеться від льодовиків до амазонських низовин і дає притулок очковим ведмедям та гірським тапірам. Інес записує кожен шлейф, який бачить; Томас — відстань, яку від них тримає.\n\nНа північ від парку річка Пастаса з ревом вилітає з Анд на рівнину. Шелл на її березі завдячує назвою нафтовій компанії, яка в 1930–1940-х збудувала тут злітну смугу. Він став воротами еквадорської Амазонії — домівкою бушпілотів, місіонерських льотчиків і армії.\n\n*Навігація:* ідіть на північ уздовж передгір'їв над східним краєм національного парку Сангай, тримаючи вулкан далеко на заході й ніколи не опиняючись із підвітряного боку від попелу. Крейсерська висота 6500 футів. Перетніть долину Пастаси до Шелла. Аеродром — на висоті близько 3500 футів біля містечка Шелл поруч із Пуйо; зважайте на військовий і місцевий рух."
+      }
+    },
+    {
+      "from": "SESM",
+      "to": "SEAM",
+      "via": [
+        {
+          "name": { "en": "Baños de Agua Santa", "uk": "Баньос-де-Агуа-Санта" },
+          "lat": -1.3964,
+          "lon": -78.4247
+        }
+      ],
+      "briefing": {
+        "en": "**Station 13 — The road of waterfalls.** The way back up into the highlands follows the Pastaza gorge, the gate between the Amazon and the Andes. Dozens of waterfalls pour down its walls; the Pailón del Diablo thunders into a narrow canyon. Inès opens the window vent just to hear it, which Tomás claims is impossible over the engine.\n\nAt the head of the gorge lies Baños, a spa town at the foot of Tungurahua, a volcano whose name is often translated as \"throat of fire\". Beyond it the valley widens towards Ambato, the city of flowers and fruit, rebuilt after the great earthquake of 1949.\n\n*Navigation:* follow the Pastaza river west up the gorge from Shell, climbing steadily; the valley narrows, so keep to the centre and do not enter if cloud fills it. Pass over Baños, keeping Tungurahua well to your left, then follow the Patate valley north-west to Ambato. Cruise 9,500 ft, climbing to 11,000 ft past Baños. Ambato's Chachoán airport lies at about 8,500 ft on the edge of the city in a deep valley; plan for thin air on landing.",
+        "uk": "**Станція 13 — Дорога водоспадів.** Назад на високогір'я шлях лежить ущелиною Пастаси — брамою між Амазонією та Андами. Десятки водоспадів спадають її стінами; Пайлон-дель-Дьябло з гуркотом обрушується у вузький каньйон. Інес відчиняє кватирку, щоб його почути, хоча Томас запевняє, що крізь гул двигуна це неможливо.\n\nУ верхів'ї ущелини лежить Баньос — курортне містечко біля підніжжя Тунгурауа, вулкана, чию назву часто перекладають як «вогняне горло». За ним долина розширюється до Амбато, міста квітів і фруктів, відбудованого після великого землетрусу 1949 року.\n\n*Навігація:* від Шелла йдіть на захід уздовж Пастаси вгору ущелиною, рівномірно набираючи висоту; долина звужується, тож тримайтеся середини й не заходьте в неї, якщо її затягло хмарою. Пройдіть над Баньосом, лишаючи Тунгурауа далеко ліворуч, тоді долиною Патате на північний захід до Амбато. Крейсерська висота 9500 футів, після Баньоса — набір до 11 000. Аеропорт Чачоан — на висоті близько 8500 футів на околиці міста в глибокій долині; зважайте на розріджене повітря під час посадки."
+      }
+    },
+    {
+      "from": "SEAM",
+      "to": "SERB",
+      "via": [
+        {
+          "name": { "en": "Chimborazo", "uk": "Чимборасо" },
+          "lat": -1.4692,
+          "lon": -78.8175,
+          "q": "Q14081"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 14 — The highest point from the centre.** Chimborazo is not the highest mountain on Earth above sea level, but because the Earth bulges at the equator, its summit is the point on the surface farthest from the planet's centre. That bulge is exactly what the expedition proved. On 23 June 1802 Alexander von Humboldt climbed high on its slopes with Aimé Bonpland and Carlos Montúfar, higher than anyone in Europe then believed a person could go.\n\nInès asks for nothing more than a slow orbit at a respectful distance from the ice. She writes the last line in her field book: the arc closed, the shape of the Earth confirmed once more, this time by a satellite and a small aeroplane. Then Tomás turns for Riobamba, where Ecuador's first constituent assembly met in 1830.\n\n*Navigation:* depart Ambato south-west past Carihuairazo, then pass along the eastern flank of Chimborazo, well clear of the glacier and its turbulence. Cruise 14,000 ft; oxygen is advisable this high. Descend south-east to Riobamba. Chimborazo airport lies at about 9,100 ft on the northern edge of the city; density altitude is high, so expect a long landing roll.",
+        "uk": "**Станція 14 — Найдальша точка від центру.** Чимборасо — не найвища гора Землі над рівнем моря, та оскільки на екваторі Земля опукла, його вершина — точка на поверхні, найвіддаленіша від центру планети. Саме це здуття й довела експедиція. 23 червня 1802 року Александер фон Гумбольдт разом з Еме Бонпланом і Карлосом Монтуфаром піднявся високо на його схили — вище, ніж тодішня Європа вважала можливим для людини.\n\nІнес просить лише про одне: повільне коло на шанобливій відстані від криги. Вона записує в польовий журнал останній рядок: дугу замкнено, форму Землі підтверджено ще раз — цього разу супутником і маленьким літаком. А тоді Томас повертає на Ріобамбу, де 1830 року зібралися перші Установчі збори Еквадору.\n\n*Навігація:* вилітайте з Амбато на південний захід повз Каріуайрасо, тоді пройдіть уздовж східного схилу Чимборасо, тримаючись далеко від льодовика й турбулентності над ним. Крейсерська висота 14 000 футів; на такій висоті варто мати кисень. Знижуйтеся на південний схід до Ріобамби. Аеропорт Чимборасо — на висоті близько 9100 футів на північній околиці міста; висота за щільністю велика, тож чекайте довгого пробігу."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/French_Geodesic_Mission_to_the_Equator",
+    "https://en.wikipedia.org/wiki/Chimborazo"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "world-vfr-lv",
+  "countries": ["LV"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Latvia: The Autumn Count",
+    "uk": "Латвія: Осінній облік"
+  },
+  "summary": {
+    "en": "An ornithologist from Riga has one week of clear September weather to count the birds gathering for migration, from the capes of the Baltic to the great lakes of Latgale. Seven legs around Latvia with a pilot who knows nothing about birds and learns fast.",
+    "uk": "Орнітологиня з Риги має один тиждень ясної вересневої погоди, щоб порахувати птахів, які збираються у вирій, — від балтійських мисів до великих озер Латгалії. Сім етапів довкола Латвії з пілотом, який нічого не тямить у птахах, але швидко вчиться."
+  },
+  "story": {
+    "en": "Every autumn millions of birds leave the north-east of Europe, and a great many of them pass over Latvia. The coast funnels them south-west, the wetlands feed them, and the lakes of the east hold geese and cranes by the thousand. Dr Aija Kalniņa has spent twenty Septembers counting them from the ground, with binoculars, a notebook and cold fingers. This year the institute has given her something new: a week of flying hours in a small high-wing aircraft, to count the flocks resting on lakes and marshes that no one can reach on foot.\n\nHer pilot is Mārtiņš Ozols, a former crop-spraying pilot from Zemgale who has flown over every field in the country and could not tell a crane from a heron. By the second day he is calling out \"Whooper swans, left, about forty\" before she has seen them.\n\nThe route follows the birds and the weather. It starts at Spilve, the old airfield of Riga, and runs up the coast to Cape Kolka, the narrow tip of Courland where the Gulf of Riga meets the open Baltic and the migrants crowd together. Then it turns to the Venta and Liepāja, crosses Zemgale past the palace of Rundāle, follows the Daugava to Daugavpils, and reaches Lake Lubāns, the largest lake in Latvia and one of its richest bird wetlands. The last days lead through the Gauja valley, with its red sandstone cliffs and castles, and back down the Daugava to Riga.\n\nFly the seven counts in order. Each briefing tells you what Aija hopes to see and how to get there. Keep a respectful height over the reserves: the birds were there first, and a flock that takes flight cannot be counted.",
+    "uk": "Щоосені мільйони птахів покидають північний схід Європи, і дуже багато з них пролітає над Латвією. Узбережжя спрямовує їх на південний захід, болота годують, а озера сходу на кілька тижнів стають домом для тисяч гусей і журавлів. Доктор Айя Калниня двадцять вересней поспіль рахувала їх із землі — з біноклем, блокнотом і змерзлими пальцями. Цього року інститут дав їй щось нове: тиждень льотних годин на невеликому високоплані, щоб порахувати зграї на озерах і болотах, куди пішки не дістатися.\n\nЇї пілот — Мартиньш Озолс, колишній пілот сільгоспавіації із Земгалії, який пролітав над кожним полем країни, але не відрізнив би журавля від чаплі. На другий день він уже гукає «Лебеді-кликуни, ліворуч, десь сорок», ще до того, як вона їх помітила.\n\nМаршрут іде за птахами й погодою. Він починається на Спілве — старому аеродромі Риги — і тягнеться узбережжям до мису Колка, вузького кінчика Курземе, де Ризька затока зустрічається з відкритою Балтикою і перелітні птахи збиваються в тісні потоки. Далі — Вента й Лієпая, Земгалія з палацом Рундале, Даугава до Даугавпілса й озеро Лубанс, найбільше в Латвії і одне з найбагатших на птахів боліт країни. Останні дні ведуть долиною Гауї з її червоними пісковиковими урвищами й замками і назад, униз Даугавою, до Риги.\n\nЛетіть сім обліків по черзі. Кожен брифінг розповідає, що Айя сподівається побачити і як туди дістатися. Тримайте шанобливу висоту над заповідниками: птахи були тут першими, а зграю, що знялася в повітря, вже не порахуєш."
+  },
+  "legs": [
+    {
+      "from": "EVRS",
+      "to": "EVVA",
+      "via": [
+        {
+          "name": { "en": "Lake Engure", "uk": "Озеро Енгуре" },
+          "lat": 57.2667,
+          "lon": 23.1,
+          "q": "Q570564"
+        },
+        { "name": { "en": "Cape Kolka", "uk": "Мис Колка" }, "lat": 57.757, "lon": 22.606 }
+      ],
+      "briefing": {
+        "en": "**Count 1 — The cape where the birds crowd.** Spilve was Riga's first real airport; today light aircraft taxi past its old terminal. Aija's first target is Lake Engure, a long, shallow coastal lake with reedbeds and islands, one of Latvia's most important nesting and resting places for waterbirds. Then up the coast of the Gulf of Riga to Cape Kolka. On a good September morning tens of thousands of small birds and raptors pass the cape, hesitating before they cross the open water. Mārtiņš holds a gentle orbit offshore while Aija counts, then they cross the forests of Slītere to Ventspils.\n\n*Navigation:* depart Spilve westbound, staying north of Riga's controlled airspace or in contact with Riga. Follow the coast of the Gulf past Jūrmala to Lake Engure, then north along the shore of Courland to the tip at Kolka. Turn south-west over the forests to Ventspils. Cruise 1,500–2,000 ft over the coast; stay at least 1,000 ft above the reserves. Ventspils has a 1,300 m paved runway beside the port.",
+        "uk": "**Облік 1 — Мис, де тісно птахам.** Спілве був першим справжнім аеропортом Риги; сьогодні повз його старий термінал рулюють легкі літаки. Перша мета Айї — озеро Енгуре, довге мілке приморське озеро з очеретами й острівцями, одне з найважливіших у Латвії місць гніздування й відпочинку водоплавних птахів. Далі — узбережжям Ризької затоки до мису Колка. Ясного вересневого ранку повз мис пролітають десятки тисяч дрібних птахів і хижаків, що вагаються перед відкритою водою. Мартиньш тримає плавне коло над морем, поки Айя рахує, а тоді вони перетинають ліси Слітере до Вентспілса.\n\n*Навігація:* вилітайте зі Спілве на захід, тримаючись північніше від контрольованого простору Риги або на зв'язку з Ригою. Ідіть уздовж затоки повз Юрмалу до озера Енгуре, далі на північ берегом Курземе до кінчика мису Колка. Звідти на південний захід над лісами до Вентспілса. Крейсерська висота 1500–2000 футів над берегом, щонайменше 1000 футів над заповідниками. У Вентспілсі смуга з твердим покриттям 1300 м поруч із портом."
+      }
+    },
+    {
+      "from": "EVVA",
+      "to": "EVLA",
+      "via": [
+        {
+          "name": { "en": "Venta Rapid, Kuldīga", "uk": "Водоспад Вентас-Румба, Кулдіга" },
+          "lat": 56.9681,
+          "lon": 21.9789,
+          "q": "Q1939427"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 2 — The widest waterfall.** A day of rivers. The Venta winds south from Ventspils through farmland and forest to Kuldīga, a small town of wooden houses and red roofs. Here the river drops over the Venta Rapid, a waterfall only about two metres high but well over two hundred metres wide, often called the widest in Europe. In spring the vimba fish leap up it on their way upstream; in autumn grey herons fish below it, and Aija counts them while Mārtiņš admires the old brick bridge. Then south-west to Liepāja, the windy port on the open Baltic, between the sea and Lake Liepāja.\n\n*Navigation:* from Ventspils follow the Venta upstream to the south-east as far as Kuldīga, then head south-west over the farmland of Courland to Liepāja. Cruise 2,000 ft, 1,500 ft above Kuldīga. Liepāja airport lies east of the city, close to Lake Liepāja; the runway is long and paved, but crosswinds off the sea are common, and so are birds over the lake.",
+        "uk": "**Облік 2 — Найширший водоспад.** День річок. Вента в'ється від Вентспілса на південь крізь поля й ліси до Кулдіги — невеликого міста з дерев'яними будинками й червоними дахами. Тут річка спадає водоспадом Вентас-Румба: заввишки лише близько двох метрів, зате завширшки понад двісті метрів, його часто називають найширшим у Європі. Навесні через нього вистрибує риба сирть, що йде на нерест угору течією; восени під ним полюють сірі чаплі, і Айя рахує їх, поки Мартиньш милується старим цегляним мостом. Далі на південний захід до Лієпаї — вітряного порту на відкритій Балтиці, між морем і Лієпайським озером.\n\n*Навігація:* із Вентспілса йдіть угору Вентою на південний схід до Кулдіги, тоді на південний захід над полями Курземе до Лієпаї. Крейсерська висота 2000 футів, 1500 футів над Кулдігою. Аеропорт Лієпаї — на схід від міста, біля Лієпайського озера; смуга довга й тверда, але часто дме бічний вітер із моря, а над озером багато птахів."
+      }
+    },
+    {
+      "from": "EVLA",
+      "to": "EVJA",
+      "via": [
+        {
+          "name": { "en": "Jaunpils Castle", "uk": "Замок Яунпілс" },
+          "lat": 56.7306,
+          "lon": 23.0211,
+          "q": "Q3798865"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 3 — Storks over the fields.** The long way east across Courland is Mārtiņš's favourite kind of flying: open fields, small lakes, farmsteads hidden in clumps of oak and lime. It is also white stork country. By September most of them have already left for Africa, but the empty nests on poles, barns and water towers are everywhere, and Aija marks the late families that are still gathering in the stubble. Near the end of the leg the medieval castle of Jaunpils, built by the Livonian Order, stands beside its millpond like a picture from a children's book. The day ends at the former military airfield of Jūrmala, near the town of Tukums.\n\n*Navigation:* from Liepāja fly east-north-east over the farmland and forests of Courland, passing south of Kuldīga and Saldus. Find Jaunpils castle and its pond, then continue north-east to the airfield. Cruise 2,500 ft. Jūrmala airport (Tukums) has a long concrete runway in the forest, south-west of the resort town.",
+        "uk": "**Облік 3 — Лелеки над полями.** Довгий шлях на схід через Курземе — улюблений тип польотів Мартиньша: відкриті поля, маленькі озера, хутори, сховані в гаях дубів і лип. Це також край білих лелек. У вересні більшість із них уже відлетіла до Африки, але порожні гнізда на стовпах, клунях і водонапірних вежах тут усюди, і Айя позначає запізнілі родини, що ще збираються на стерні. Наприкінці етапу середньовічний замок Яунпілс, збудований Лівонським орденом, стоїть біля свого млинового ставу, наче ілюстрація з дитячої книжки. День закінчується на колишньому військовому аеродромі Юрмали поблизу міста Тукумс.\n\n*Навігація:* з Лієпаї летіть на схід-північний схід над полями й лісами Курземе, південніше від Кулдіги й Салдуса. Знайдіть замок Яунпілс і його став, далі на північний схід до аеродрому. Крейсерська висота 2500 футів. Аеропорт Юрмала (Тукумс) має довгу бетонну смугу серед лісу, на південний захід від курортного міста."
+      }
+    },
+    {
+      "from": "EVJA",
+      "to": "XEV0002",
+      "via": [
+        {
+          "name": { "en": "Rundāle Palace", "uk": "Рундальський палац" },
+          "lat": 56.4133,
+          "lon": 24.0248,
+          "q": "Q1123987"
+        },
+        {
+          "name": { "en": "Bauska Castle", "uk": "Баускський замок" },
+          "lat": 56.4036,
+          "lon": 24.1736,
+          "q": "Q645898"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 4 — The palace and the river of the east.** The longest leg of the week. It crosses Zemgale, the flattest and most fertile part of Latvia, where Mārtiņš once sprayed fields. Rundāle Palace appears in the middle of the plain: a baroque summer residence designed by Bartolomeo Rastrelli for Duke Ernst Johann von Biron in the 1730s, the same architect who later built the Winter Palace. A few miles east, Bauska Castle stands on the point where the Mēmele and the Mūsa join to form the Lielupe. Then the crew heads south-east over forests and marshes to the Daugava and Daugavpils, the second city of Latvia and the birthplace of the painter Mark Rothko in 1903.\n\n*Navigation:* fly south-east from Jūrmala, passing west of Jelgava, to Rundāle and Bauska. Turn east-south-east, keeping close to the Lithuanian border but inside Latvia, until you reach the Daugava valley. Cruise 2,500 ft. Griva is a small grass strip on the south bank of the Daugava opposite Daugavpils; check the wind and the condition of the grass.",
+        "uk": "**Облік 4 — Палац і ріка сходу.** Найдовший етап тижня. Він перетинає Земгалію — найрівнішу й найродючішу частину Латвії, де Мартиньш колись обробляв поля. Посеред рівнини постає Рундальський палац: барокова літня резиденція, яку в 1730-х роках спроєктував Бартоломео Растреллі для герцога Ернста Йоганна фон Бірона, — той самий архітектор, що згодом збудував Зимовий палац. За кілька миль на схід на мисі, де Мемеле й Муса зливаються в Лієлупе, стоїть Баускський замок. Далі група бере на південний схід над лісами й болотами до Даугави й Даугавпілса — другого за величиною міста Латвії, де 1903 року народився художник Марк Ротко.\n\n*Навігація:* із Юрмали летіть на південний схід, західніше від Єлгави, до Рундале й Бауски. Поверніть на схід-південний схід, тримаючись поблизу литовського кордону, але в межах Латвії, аж до долини Даугави. Крейсерська висота 2500 футів. Грива — невелика ґрунтова смуга на південному березі Даугави навпроти Даугавпілса; перевірте вітер і стан трави."
+      }
+    },
+    {
+      "from": "XEV0002",
+      "to": "EVCA",
+      "via": [
+        {
+          "name": { "en": "Lake Lubāns", "uk": "Озеро Лубанс" },
+          "lat": 56.7658,
+          "lon": 26.8581,
+          "q": "Q1282738"
+        },
+        {
+          "name": { "en": "Lake Alauksts", "uk": "Озеро Алаукстс" },
+          "lat": 57.0936,
+          "lon": 25.7722,
+          "q": "Q6112816"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 5 — The lake of geese.** This is the day Aija planned the whole week around. North of Daugavpils lies Latgale, the land of blue lakes, and at its edge Lake Lubāns, the largest lake in Latvia: wide, shallow, ringed with fish ponds, reeds and flooded meadows. In September it fills with geese, ducks, swans and cranes resting on their way south. Mārtiņš flies a long, wide circuit around the shore, never across the flocks, while Aija counts in blocks of a hundred and dictates numbers into a recorder. Then north-west over the forests and the small lake of Alauksts to the hills of Vidzeme and the old town of Cēsis.\n\n*Navigation:* leave Griva northbound, cross the Daugava and the lake district north of Daugavpils, and fly to Lake Lubāns. Circle the lake well outside the shoreline at 2,000 ft or more, then head north-west past Lake Alauksts to Cēsis. Cruise 2,500 ft. Cēsis has a 770 m grass runway on the hills north-east of the town; expect some turbulence in westerly winds.",
+        "uk": "**Облік 5 — Озеро гусей.** Під цей день Айя планувала весь тиждень. На північ від Даугавпілса лежить Латгалія — край блакитних озер, а на її краю озеро Лубанс, найбільше в Латвії: широке, мілке, оточене рибними ставками, очеретами й заплавними луками. У вересні воно повниться гусьми, качками, лебедями й журавлями, що відпочивають дорогою на південь. Мартиньш облітає озеро довгим широким колом уздовж берега, ніколи не над зграями, а Айя рахує сотнями й надиктовує числа на диктофон. Далі на північний захід над лісами й невеликим озером Алаукстс — до пагорбів Відземе й старого міста Цесіс.\n\n*Навігація:* вилітайте з Гриви на північ, перетніть Даугаву й озерний край на північ від Даугавпілса і летіть до озера Лубанс. Обійдіть озеро далеко за лінією берега на висоті щонайменше 2000 футів, тоді беріть на північний захід повз озеро Алаукстс до Цесіса. Крейсерська висота 2500 футів. У Цесісі ґрунтова смуга 770 м на пагорбах на північний схід від міста; за західного вітру можлива бовтанка."
+      }
+    },
+    {
+      "from": "EVCA",
+      "to": "XEV0003",
+      "via": [
+        {
+          "name": { "en": "Cēsis Castle", "uk": "Цесіський замок" },
+          "lat": 57.3133,
+          "lon": 25.27,
+          "q": "Q2512369"
+        },
+        {
+          "name": { "en": "Turaida Castle", "uk": "Турайдський замок" },
+          "lat": 57.1822,
+          "lon": 24.8503,
+          "q": "Q2075107"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 6 — The valley of red cliffs.** A day off from counting, or so Aija claims, though the binoculars never leave her lap. The Gauja river cuts a deep, wooded valley through Vidzeme, with cliffs and caves of red Devonian sandstone; it was Latvia's first national park. Above Cēsis rise the ruins of the castle that was once the seat of the masters of the Livonian Order. Downstream, the red brick tower of Turaida stands on its hill over the valley near Sigulda; local legend tells of the Rose of Turaida, a girl who chose death over dishonour. Black storks nest in these forests, and Aija is happy. Then south to the Daugava at Lielvārde, the homeland of the epic hero Lāčplēsis, the Bear-Slayer of Andrejs Pumpurs' poem of 1888.\n\n*Navigation:* from Cēsis follow the Gauja valley south-west past Cēsis castle and Līgatne to Sigulda and Turaida. Turn south across the forests to the Daugava and Lielvārde. Cruise 2,000 ft, 1,500 ft over Cēsis and Sigulda. Lielvārde is a large former military airfield with a long concrete runway; check that it is available before you land.",
+        "uk": "**Облік 6 — Долина червоних урвищ.** День відпочинку від обліку — так принаймні каже Айя, хоча бінокль не сходить із її колін. Гауя прорізає крізь Відземе глибоку лісисту долину з урвищами й печерами з червоного девонського пісковику; це був перший національний парк Латвії. Над Цесісом здіймаються руїни замку, що колись був резиденцією магістрів Лівонського ордену. Нижче за течією на пагорбі над долиною біля Сігулди стоїть червона цегляна вежа Турайди; місцева легенда розповідає про Турайдську Троянду — дівчину, яка обрала смерть, а не безчестя. У цих лісах гніздяться чорні лелеки, і Айя щаслива. Далі на південь до Даугави й Лієлварде — батьківщини епічного героя Лачплесіса, Ведмедеборця з поеми Андрейса Пумпурса 1888 року.\n\n*Навігація:* із Цесіса йдіть долиною Гауї на південний захід повз Цесіський замок і Лігатне до Сігулди й Турайди. Поверніть на південь над лісами до Даугави й Лієлварде. Крейсерська висота 2000 футів, 1500 футів над Цесісом і Сігулдою. Лієлварде — великий колишній військовий аеродром із довгою бетонною смугою; перед посадкою переконайтеся, що він доступний."
+      }
+    },
+    {
+      "from": "XEV0003",
+      "to": "EVRS",
+      "via": [
+        { "airport": "EVPA", "action": "low-pass", "lat": 56.815, "lon": 24.5278 },
+        {
+          "name": { "en": "Riga Cathedral", "uk": "Ризький Домський собор" },
+          "lat": 56.9492,
+          "lon": 24.1044,
+          "q": "Q1133059"
+        },
+        {
+          "name": { "en": "Lake Ķīšezers", "uk": "Озеро Кішезерс" },
+          "lat": 57.0226,
+          "lon": 24.172,
+          "q": "Q1576080"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 7 — Home down the Daugava.** The last count is a short one, and the most relaxed. The crew follows the Daugava downstream towards Riga. At Ikšķile, Mārtiņš makes a low pass over the little airfield; on an island near here stand the remains of the church Bishop Meinhard built in the late 12th century, one of the first stone buildings in Latvia. Then the towers of Riga appear: the Dome Cathedral, St Peter's spire, the castle on the riverbank, the Art Nouveau quarters of a city founded in 1201. The final birds of the week are the gulls and cormorants of Lake Ķīšezers, just north of the centre. Aija closes her notebook: tens of thousands of birds, every one of them counted.\n\n*Navigation:* from Lielvārde follow the Daugava north-west, make a low pass at Ikšķile, and continue along the river to Riga. Ask Riga for a transit over the city or keep to the published VFR routes, then pass Lake Ķīšezers and join for Spilve. Cruise 1,500 ft over the city. Spilve has a 1,000 m paved runway close to the Daugava, north-west of the old town.",
+        "uk": "**Облік 7 — Додому вниз Даугавою.** Останній облік короткий і найспокійніший. Група йде Даугавою вниз за течією до Риги. В Ікшкіле Мартиньш проходить на малій висоті над маленьким аеродромом; на острові поблизу стоять рештки церкви, яку єпископ Мейнгард збудував наприкінці XII століття, — однієї з перших кам'яних споруд Латвії. Далі з'являються вежі Риги: Домський собор, шпиль Святого Петра, замок на березі річки, модернові квартали міста, заснованого 1201 року. Останні птахи тижня — мартини й баклани на озері Кішезерс, одразу на північ від центру. Айя закриває блокнот: десятки тисяч птахів, і кожного пораховано.\n\n*Навігація:* з Лієлварде йдіть уздовж Даугави на північний захід, пройдіть на малій висоті над Ікшкіле і далі річкою до Риги. Запитайте в Риги транзит над містом або тримайтеся опублікованих ПВП-маршрутів, тоді пройдіть над озером Кішезерс і заходьте на Спілве. Крейсерська висота 1500 футів над містом. На Спілве смуга з твердим покриттям 1000 м поблизу Даугави, на північний захід від старого міста."
+      }
+    }
+  ],
+  "sources": []
+}

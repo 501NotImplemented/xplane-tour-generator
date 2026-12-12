@@ -1,0 +1,198 @@
+{
+  "id": "world-vfr-bt",
+  "countries": ["BT", "IN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Bhutan, Sikkim and Assam: The Himalayan Air Mail",
+    "uk": "Бутан, Сіккім і Ассам: Гімалайська авіапошта"
+  },
+  "summary": {
+    "en": "A stamp-collectors' society hires a pilot to fly a bag of commemorative envelopes from Sikkim to the Brahmaputra, with a postmark at every airfield. Ten legs from the ridge-top runway of Pakyong past Darjeeling and the rhino parks of the Dooars, through the valleys and fortress-monasteries of Bhutan, and down to the river islands of Assam.",
+    "uk": "Товариство філателістів наймає пілота, щоб перевезти торбу пам'ятних конвертів із Сіккіму до Брахмапутри, ставлячи штемпель на кожному аеродромі. Десять етапів — від злітної смуги на гребені в Пакьонгу повз Дарджилінг і заповідники носорогів у Дуарах, крізь долини й монастирі-фортеці Бутану, униз до річкових островів Ассаму."
+  },
+  "story": {
+    "en": "Philatelists love a *flown cover*: an envelope that has really travelled by air, with a postmark from every place it touched. The members of a small stamp society in Kolkata decide to make their own. They print two hundred envelopes with a drawing of a light aircraft over the Himalaya, and they hire Anjali, a charter pilot from Bagdogra who flies tourists and medical supplies across the eastern hills, to carry them on a route of their choosing.\n\nThe route they choose is a philatelist's dream. Bhutan has issued its own stamps only since 1962, but it quickly became famous among collectors for strange and wonderful ones, including stamps in the 1970s that were tiny playable records. Sikkim, Darjeeling and Assam have their own treasures: the toy train, the tea gardens, the rhinos of Kaziranga. The society's secretary, a retired schoolmaster called Mr Bose, insists on coming along to supervise the postmarks personally. He brings a leather satchel, a rubber stamp in a tin and a thermos of Darjeeling tea.\n\nThe plan is ten legs. From Pakyong in Sikkim, with Kanchenjunga on the horizon, down past Darjeeling to the plains, across the forests and rhino grasslands of the Dooars, up into Bhutan at Paro beneath the Tiger's Nest monastery, east along the great valleys past the dzongs of Wangdue and Trongsa to Bumthang and Trashigang, back down to the plains at Gelephu, and along the Brahmaputra through Guwahati and Tezpur to Kaziranga and the river island of Majuli.\n\nThis is mountain flying of the most demanding kind: deep valleys, short runways at high elevation, afternoon winds and clouds that build quickly over the ridges. Anjali plans every leg for the early morning. Fly them in order, deliver Mr Bose's satchel safely, and make sure every envelope gets its postmark.",
+    "uk": "Філателісти обожнюють *авіаконверт* — конверт, що справді подорожував повітрям, зі штемпелем кожного місця, якого торкнувся. Члени невеликого філателістичного товариства в Калькутті вирішують зробити власний. Вони друкують двісті конвертів із малюнком легкого літака над Гімалаями й наймають Анджалі — чартерну пілотесу з Багдогри, яка возить туристів і медикаменти над східними горами, — щоб вона перевезла їх маршрутом, який вони оберуть.\n\nОбраний маршрут — мрія філателіста. Бутан випускає власні марки лише з 1962 року, але швидко прославився серед колекціонерів дивовижними й незвичайними марками, серед яких були й марки 1970-х, що були крихітними платівками, які можна програти. Сіккім, Дарджилінг і Ассам мають свої скарби: іграшковий поїзд, чайні плантації, носорогів Казіранги. Секретар товариства, учитель на пенсії пан Босе, наполягає, що полетить сам, аби особисто наглядати за штемпелями. Він бере шкіряну сумку, гумовий штемпель у бляшанці й термос дарджилінзького чаю.\n\nПлан — десять етапів. З Пакьонга в Сіккімі, з Канченджангою на обрії, униз повз Дарджилінг на рівнини, через ліси й носорожі луки Дуарів, угору в Бутан до Паро під монастирем Гніздо тигриці, на схід великими долинами повз дзонги Вангді й Тронгси до Бумтангу й Трашиганга, знову вниз на рівнини в Гелепху — і вздовж Брахмапутри через Гувахаті й Тезпур до Казіранги та річкового острова Маджулі.\n\nЦе гірські польоти найвибагливішого ґатунку: глибокі долини, короткі смуги високо в горах, вітри по обіді й хмари, що швидко наростають над гребенями. Анджалі планує кожен етап на ранній ранок. Пролетіть їх по черзі, бережно доставте сумку пана Босе й простежте, щоб кожен конверт дістав свій штемпель."
+  },
+  "legs": [
+    {
+      "from": "VEPY",
+      "to": "VEBD",
+      "via": [{ "name": { "en": "Darjeeling", "uk": "Дарджилінг" }, "lat": 27.041, "lon": 88.266 }],
+      "briefing": {
+        "en": "**Postmark 1 — Kanchenjunga at dawn.** The first postmark goes on in the little terminal at Pakyong, Sikkim's first airport, opened in 2018 on a ridge so steep that the engineers had to build up the ground beneath the runway. At dawn the view to the west is the reason Mr Bose chose to start here: Kanchenjunga, at 8,586 m the third-highest mountain on Earth, glowing pink above a sea of cloud. Anjali takes off and heads south-west over the Teesta valley to Darjeeling, the old hill station strung along its ridge among tea gardens. Below, the Darjeeling Himalayan Railway, opened in 1881 and part of a UNESCO World Heritage site, winds its loops and zigzags through the town. Mr Bose spots the little blue train and announces that it deserves a stamp of its own.\n\n*Navigation:* take off from Pakyong, which sits at about 4,600 ft on a ridge with steep drops on all sides. Fly south-west across the Teesta valley to Darjeeling at 8,500 ft, keeping clear of cloud on the ridges. Then descend south over the tea-covered foothills to the plains and Bagdogra. Bagdogra is a busy airport shared with the air force; follow the controller's instructions.",
+        "uk": "**Штемпель 1 — Канченджанга на світанку.** Перший штемпель ставлять у маленькому терміналі Пакьонга — першого аеропорту Сіккіму, відкритого 2018 року на такому крутому гребені, що інженерам довелося насипати ґрунт під злітну смугу. На світанку вид на захід — саме те, заради чого пан Босе вирішив почати звідси: Канченджанга, 8586 метрів, третя за висотою гора Землі, рожево сяє над морем хмар. Анджалі злітає й бере на південний захід над долиною Тісти до Дарджилінга — старого гірського курорту, нанизаного на гребінь серед чайних плантацій. Унизу Дарджилінзька гімалайська залізниця, відкрита 1881 року й внесена до Списку світової спадщини ЮНЕСКО, в'ється петлями й зиґзаґами крізь місто. Пан Босе помічає маленький синій поїзд і оголошує, що той заслуговує на окрему марку.\n\n*Навігація:* злітайте з Пакьонга, що лежить на висоті близько 4600 футів на гребені з крутими урвищами з усіх боків. Летіть на південний захід через долину Тісти до Дарджилінга на 8500 футах, обходячи хмари на гребенях. Потім знижуйтеся на південь над укритими чаєм передгір'ями до рівнин і Багдогри. Багдогра — жвавий аеропорт, спільний із військовою авіацією; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "VEBD",
+      "to": "VECO",
+      "via": [
+        {
+          "name": { "en": "Gorumara National Park", "uk": "Національний парк Горумара" },
+          "lat": 26.7,
+          "lon": 88.8,
+          "q": "Q2985148"
+        },
+        {
+          "name": { "en": "Jaldapara National Park", "uk": "Національний парк Джалдапара" },
+          "lat": 26.6286,
+          "lon": 89.3775,
+          "q": "Q3350362"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 2 — The rhinos of the Dooars.** East of Bagdogra lies the Dooars, the \"doors\" to the hills: a broad strip of plain at the foot of the Himalaya, crossed by fast rivers from the mountains, covered in tea gardens, forests and tall elephant grass. Anjali follows it east at a respectful height over Gorumara and Jaldapara, two national parks where the greater one-horned rhinoceros grazes in the grasslands alongside wild elephants, bison and deer. Mr Bose has never seen a rhino and presses his face to the window until he sees two, grey and solid as boulders in a clearing. Then they turn south-east to Cooch Behar, once the capital of a princely state, where the domed palace of its maharajas stands in a park in the middle of the town.\n\n*Navigation:* fly east from Bagdogra across the Teesta and along the Dooars, keeping the hills on your left. Cruise 2,500 ft, at least 2,000 ft above the parks so as not to disturb the animals. Pass Gorumara and Jaldapara, then turn south-east to Cooch Behar. Cooch Behar's runway is short, about 1,000 m, on the edge of the town; watch for birds.",
+        "uk": "**Штемпель 2 — Носороги Дуарів.** На схід від Багдогри лежать Дуари — «двері» до гір: широка смуга рівнини біля підніжжя Гімалаїв, перетята бурхливими гірськими річками, вкрита чайними плантаціями, лісами й високою слоновою травою. Анджалі йде нею на схід на шанобливій висоті над Горумарою й Джалдапарою — двома національними парками, де на луках пасеться великий однорогий носоріг поруч із дикими слонами, гаурами й оленями. Пан Босе ніколи не бачив носорога й притискається обличчям до вікна, аж поки не помічає двох — сірих і масивних, мов валуни, на галявині. Потім вони повертають на південний схід до Куч-Бехара, колишньої столиці князівства, де посеред міста в парку стоїть палац його магараджів під банею.\n\n*Навігація:* летіть на схід від Багдогри через Тісту й уздовж Дуарів, пагорби тримайте ліворуч. Крейсерська висота 2500 футів, над парками — не менше 2000 футів над землею, щоб не тривожити тварин. Минайте Горумару й Джалдапару, потім поверніть на південний схід до Куч-Бехара. Смуга Куч-Бехара коротка, близько 1000 м, на околиці міста; стережіться птахів."
+      }
+    },
+    {
+      "from": "VECO",
+      "to": "VQPR",
+      "via": [
+        {
+          "name": { "en": "Buxa Tiger Reserve", "uk": "Тигровий заповідник Букса" },
+          "lat": 26.65,
+          "lon": 89.58,
+          "q": "Q2340037"
+        },
+        {
+          "name": {
+            "en": "Taktsang (Tiger's Nest) Monastery",
+            "uk": "Монастир Тактсанг (Гніздо тигриці)"
+          },
+          "lat": 27.4914,
+          "lon": 89.3634
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 3 — Into the dragon's valleys.** The big day. North of Cooch Behar the forests of the Buxa Tiger Reserve climb the first ridges, and then the wall of the Himalaya rises almost straight out of the plain. On the other side lies Bhutan, the Land of the Thunder Dragon, whose valleys are famously difficult to fly into. Paro, its international airport, sits in a narrow valley at about 7,300 ft, surrounded by ridges higher than the approach, and only specially trained pilots fly there in daylight and good weather. Anjali has done it many times. She follows the valleys north, passing high above the wooded slopes, and turns into the Paro valley past the Tiger's Nest, Taktsang, a monastery clinging to a sheer cliff some 900 m above the valley floor. Mr Bose holds his breath through the final turns and only lets it out when the wheels touch.\n\n*Navigation:* fly north from Cooch Behar over the Buxa forests, then climb steadily to 13,500 ft over the foothills and follow the valleys north into Bhutan. Pass the Tiger's Nest cliff to the north-west of Paro and turn down the valley for the approach. Paro has no straight-in approach for light aircraft: fly the valley visually, with the runway appearing only in the final turn. Do it only in clear weather and in the morning.",
+        "uk": "**Штемпель 3 — У долини дракона.** Великий день. На північ від Куч-Бехара ліси тигрового заповідника Букса здіймаються на перші гребені, а тоді стіна Гімалаїв встає майже просто з рівнини. По той бік лежить Бутан, Країна Громового Дракона, у чиї долини славетно важко залітати. Паро, його міжнародний аеропорт, сидить у вузькій долині на висоті близько 7300 футів, оточений гребенями, вищими за траєкторію заходу, і літають туди лише спеціально навчені пілоти — вдень і за доброї погоди. Анджалі робила це багато разів. Вона йде долинами на північ, високо над лісистими схилами, і повертає в долину Паро повз Гніздо тигриці — Тактсанг, монастир, що чіпляється за прямовисну скелю приблизно за 900 метрів над дном долини. Пан Босе затамовує подих на останніх розворотах і видихає, лише коли колеса торкаються смуги.\n\n*Навігація:* летіть на північ від Куч-Бехара над лісами Букси, потім рівномірно набирайте висоту до 13 500 футів над передгір'ями й ідіть долинами на північ у Бутан. Пройдіть повз скелю Гнізда тигриці на північний захід від Паро й поверніть униз долиною на посадку. Прямого заходу для легких літаків у Паро немає: летіть долиною візуально, смуга з'являється лише на останньому розвороті. Робіть це тільки в ясну погоду й уранці."
+      }
+    },
+    {
+      "from": "VQPR",
+      "to": "VQBT",
+      "via": [
+        {
+          "name": { "en": "Wangdue Phodrang Dzong", "uk": "Дзонг Вангді-Пходранг" },
+          "lat": 27.475,
+          "lon": 89.8972,
+          "q": "Q16739736"
+        },
+        { "name": { "en": "Trongsa Dzong", "uk": "Дзонг Тронгса" }, "lat": 27.4994, "lon": 90.5072 }
+      ],
+      "briefing": {
+        "en": "**Postmark 4 — The fortresses of the valleys.** In Paro Mr Bose spends an hour at the post office buying Bhutanese stamps for every envelope. Then east, across the grain of the country. Bhutan's great valleys run north to south, so the way east crosses one high ridge after another. In each valley stands a dzong, a fortress-monastery with white walls, red-roofed towers and a central tower, that serves both as the seat of the district government and as the home of its monks. Wangdue Phodrang's dzong stands on a long ridge above the meeting of two rivers; it was badly damaged by fire in 2012 and has since been rebuilt. Further east, beyond the Pele La pass, Trongsa Dzong stretches down a spur above the deep gorge of the Mangde river, one of the largest dzongs in the country. And then the broad, gentle valleys of Bumthang, the spiritual heartland of Bhutan.\n\n*Navigation:* fly east from Paro over the Dochu La area towards Wangdue, cruising at 13,500 ft to clear the ridges; never enter a valley you cannot turn round in. Pass Wangdue on its ridge, cross the Pele La and descend towards Trongsa above the Mangde gorge, then over the last ridge to Bumthang. Bathpalathang's runway is short (about 1,200 m) at about 8,500 ft; expect strong valley winds by late morning.",
+        "uk": "**Штемпель 4 — Фортеці долин.** У Паро пан Босе годину проводить на пошті, купуючи бутанські марки для кожного конверта. Далі на схід — упоперек рельєфу країни. Великі долини Бутану тягнуться з півночі на південь, тож дорога на схід перетинає один високий хребет за одним. У кожній долині стоїть дзонг — монастир-фортеця з білими мурами, вежами під червоними дахами й центральною баштою, що водночас є осідком окружної влади й домом ченців. Дзонг Вангді-Пходранг стоїть на довгому гребені над злиттям двох річок; 2012 року він сильно постраждав від пожежі, а відтоді його відбудували. Далі на схід, за перевалом Пеле-Ла, дзонг Тронгса тягнеться вниз по відрогу над глибокою ущелиною річки Мангде — один із найбільших дзонгів країни. А тоді — широкі лагідні долини Бумтангу, духовного серця Бутану.\n\n*Навігація:* летіть на схід від Паро через район перевалу Дочу-Ла до Вангді на крейсерській висоті 13 500 футів, щоб перелетіти гребені; ніколи не заходьте в долину, де не зможете розвернутися. Минайте Вангді на його гребені, перетніть Пеле-Ла й знижуйтеся до Тронгси над ущелиною Мангде, потім через останній хребет до Бумтангу. Смуга Батпалатангу коротка (близько 1200 м), на висоті близько 8500 футів; ближче до полудня чекайте сильних долинних вітрів."
+      }
+    },
+    {
+      "from": "VQBT",
+      "to": "VQTY",
+      "via": [
+        {
+          "name": { "en": "Phrumsengla National Park", "uk": "Національний парк Пхрумсенгла" },
+          "lat": 27.2831,
+          "lon": 90.9778,
+          "q": "Q3331373"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 5 — The unclimbed mountain.** Bumthang's valleys are home to some of the oldest temples in Bhutan, and the people here say that the saint Padmasambhava meditated in a cave in the valley. On a clear morning Anjali points north, to a white pyramid on the Tibetan border: Gangkhar Puensum, about 7,570 m high, which has never been climbed. Bhutan does not allow climbing on its highest mountains, out of respect for the local belief that spirits live on them, so it may well remain the highest unclimbed mountain in the world. Then the route crosses the Thrumshing La, one of the highest road passes in the country, through the cloud forests of Phrumsengla National Park, where rhododendrons grow as tall as trees, and drops into the far east of Bhutan towards Trashigang.\n\n*Navigation:* fly south-east from Bathpalathang and cross the ridge of the Thrumshing La area at 14,500 ft or higher, over the forests of Phrumsengla. Do not attempt the crossing if cloud sits on the pass. Then descend east over the deep valleys to Yongphulla, which lies on a ridge top at about 9,000 ft with steep drops at both ends of its short runway (about 1,100 m).",
+        "uk": "**Штемпель 5 — Нескорена гора.** У долинах Бумтангу стоять одні з найдавніших храмів Бутану, і тутешні люди кажуть, що святий Падмасамбхава медитував у печері в цій долині. Ясного ранку Анджалі показує на північ, на білу піраміду на тибетському кордоні: Гангкхар Пуенсум, близько 7570 метрів, на яку ніхто ніколи не сходив. Бутан не дозволяє сходжень на свої найвищі вершини з поваги до місцевого вірування, що там живуть духи, тож ця гора цілком може лишитися найвищою нескореною вершиною світу. Далі маршрут перетинає Трумшинг-Ла — один із найвищих автомобільних перевалів країни — над туманними лісами національного парку Пхрумсенгла, де рододендрони виростають заввишки з дерево, і спускається на крайній схід Бутану, до Трашиганга.\n\n*Навігація:* летіть на південний схід від Батпалатангу й перетинайте гребінь у районі перевалу Трумшинг-Ла на висоті не менше 14 500 футів, над лісами Пхрумсенгли. Не пробуйте перелітати, якщо на перевалі лежать хмари. Потім знижуйтеся на схід над глибокими долинами до Йонгпхулли, що лежить на вершині гребеня на висоті близько 9000 футів, з крутими урвищами на обох кінцях її короткої смуги (близько 1100 м)."
+      }
+    },
+    {
+      "from": "VQTY",
+      "to": "VQGP",
+      "via": [
+        {
+          "name": {
+            "en": "Royal Manas National Park",
+            "uk": "Королівський національний парк Манас"
+          },
+          "lat": 26.8994,
+          "lon": 90.7581,
+          "q": "Q4280157"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 6 — Down to the jungle.** From the cool ridge of Yongphulla the route drops south-west more than 8,000 ft, from pine forest through oak and rhododendron to steaming subtropical jungle. Royal Manas National Park, Bhutan's oldest, protects the forests along the Manas river where it leaves the mountains: tigers, elephants, golden langurs and great hornbills live here, and across the river it joins India's Manas National Park, forming one of the largest protected areas of the eastern Himalaya. Mr Bose, who packed a woollen scarf for Bhutan, takes it off, then his sweater, then wishes he had brought a fan. Gelephu sits at the foot of the mountains on the Indian border, at the edge of the plain, its runway built on flat ground beside the town.\n\n*Navigation:* fly south-west from Yongphulla, crossing the ridges at 11,500 ft, then descend along the valleys towards the plains, keeping well above the forested slopes. Pass over the Manas river where it leaves the hills, then fly west along the foothills to Gelephu. The runway lies at only about 1,000 ft; expect heat, humidity and afternoon thunderstorms over the hills in summer.",
+        "uk": "**Штемпель 6 — Униз до джунглів.** З прохолодного гребеня Йонгпхулли маршрут спускається на південний захід більш ніж на 8000 футів — від соснового лісу через дуби й рододендрони до парких субтропічних джунглів. Королівський національний парк Манас, найстаріший у Бутані, охороняє ліси вздовж річки Манас там, де вона виходить із гір: тут живуть тигри, слони, золотисті лангури й великі птахи-носороги, а за річкою він сходиться з індійським національним парком Манас, утворюючи одну з найбільших заповідних територій Східних Гімалаїв. Пан Босе, що взяв до Бутану вовняний шарф, знімає його, потім светр, а потім шкодує, що не прихопив віяла. Гелепху сидить біля підніжжя гір на індійському кордоні, на краю рівнини, і його смуга збудована на рівному місці біля міста.\n\n*Навігація:* летіть на південний захід від Йонгпхулли, перетинаючи гребені на 11 500 футах, потім знижуйтеся долинами до рівнин, тримаючись високо над лісистими схилами. Пройдіть над річкою Манас там, де вона виходить із пагорбів, далі на захід уздовж передгір'їв до Гелепху. Смуга лежить лише на висоті близько 1000 футів; влітку чекайте спеки, вологи й грозових хмар над пагорбами по обіді."
+      }
+    },
+    {
+      "from": "VQGP",
+      "to": "VEGT",
+      "via": [
+        {
+          "name": { "en": "Manas National Park", "uk": "Національний парк Манас" },
+          "lat": 26.7167,
+          "lon": 90.9333,
+          "q": "Q506511"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 7 — The river of the son of Brahma.** Back across the border into India, and now the mountains are behind. Manas National Park, on the Indian side of the river, is a UNESCO World Heritage site: a mosaic of grassland and forest that is home to tigers, rhinos, wild water buffalo and the pygmy hog, one of the rarest mammals on Earth. South of it the plain runs down to the Brahmaputra, the great river that rises in Tibet, cuts through the Himalaya in one of the deepest gorges in the world and flows across Assam several kilometres wide in places, braided with sandbanks and islands. Its name means \"son of Brahma\". Guwahati spreads along its southern bank among green hills; Mr Bose posts a letter to his wife from its airport, just to have it postmarked by the river.\n\n*Navigation:* fly south-east from Gelephu across the Manas national park at 2,500 ft or above, then south over the plain to the Brahmaputra. Call Guwahati early: it is a busy airport on the south bank west of the city. Expect haze over the river and thunderstorms in the monsoon months.",
+        "uk": "**Штемпель 7 — Ріка сина Брахми.** Назад через кордон в Індію, і тепер гори вже позаду. Національний парк Манас на індійському березі річки — об'єкт світової спадщини ЮНЕСКО: мозаїка луків і лісів, де живуть тигри, носороги, дикі буйволи й карликова свиня — один із найрідкісніших ссавців на Землі. На південь від нього рівнина спускається до Брахмапутри — великої ріки, що бере початок у Тибеті, прорізає Гімалаї однією з найглибших ущелин світу й тече через Ассам подекуди завширшки в кілька кілометрів, заплетена косами й островами. Її назва означає «син Брахми». Гувахаті розкинувся вздовж її південного берега серед зелених пагорбів; пан Босе надсилає з аеропорту лист дружині — просто щоб на ньому був штемпель біля ріки.\n\n*Навігація:* летіть на південний схід від Гелепху над національним парком Манас на 2500 футах або вище, потім на південь над рівниною до Брахмапутри. Виходьте на зв'язок із Гувахаті заздалегідь: це жвавий аеропорт на південному березі на захід від міста. Над річкою чекайте серпанку, а в місяці мусону — гроз."
+      }
+    },
+    {
+      "from": "VEGT",
+      "to": "VETZ",
+      "via": [
+        {
+          "name": { "en": "Umananda Island", "uk": "Острів Умананда" },
+          "lat": 26.1964,
+          "lon": 91.745,
+          "q": "Q7881087"
+        },
+        {
+          "name": { "en": "Orang National Park", "uk": "Національний парк Оранг" },
+          "lat": 26.61,
+          "lon": 92.36,
+          "q": "Q2989176"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 8 — Up the great river.** Now the route simply follows the Brahmaputra upstream. In the middle of the river at Guwahati sits Umananda, a tiny rocky island with a temple to Shiva on its top, reached by ferry; it is often called one of the smallest inhabited river islands in the world. Beyond the city the river widens again into a maze of channels and sandbars, where fishermen's boats look like grains of rice. On the north bank lies Orang National Park, a small, beautiful patch of grassland and wetland sometimes called a miniature Kaziranga, with its own rhinos. Mr Bose has started to recognise them from the air and calls out \"rhino!\" before Anjali does, which pleases him enormously. Tezpur sits on the north bank among small hills, an old town whose name is often translated as \"city of blood\" from a legend of a great battle between gods.\n\n*Navigation:* fly north-east from Guwahati past Umananda island in the river, then follow the Brahmaputra upstream along its north bank at 2,000 ft. Pass over Orang National Park at no less than 2,000 ft above the ground, then continue to Tezpur, whose airport lies north-west of the town and is shared with the air force; follow the controller's instructions.",
+        "uk": "**Штемпель 8 — Угору великою рікою.** Тепер маршрут просто йде Брахмапутрою проти течії. Посеред ріки в Гувахаті сидить Умананда — крихітний скелястий острівець із храмом Шиви на вершині, до якого ходить пором; його часто називають одним із найменших заселених річкових островів світу. За містом ріка знову розливається лабіринтом проток і мілин, де рибальські човни схожі на рисові зернята. На північному березі лежить національний парк Оранг — невеликий чарівний клапоть луків і боліт, який іноді називають мініатюрною Казірангою, зі своїми носорогами. Пан Босе вже навчився впізнавати їх із повітря й вигукує «носоріг!» раніше за Анджалі, що його неймовірно тішить. Тезпур сидить на північному березі серед невисоких пагорбів — давнє місто, чию назву часто перекладають як «місто крові» — за легендою про велику битву між богами.\n\n*Навігація:* летіть на північний схід від Гувахаті повз острів Умананда посеред ріки, потім ідіть Брахмапутрою проти течії вздовж її північного берега на 2000 футах. Над парком Оранг тримайтеся не нижче 2000 футів над землею, потім далі до Тезпура: його аеропорт на північний захід від міста спільний із військовою авіацією, тож виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "VETZ",
+      "to": "VEJT",
+      "via": [
+        {
+          "name": { "en": "Kaziranga National Park", "uk": "Національний парк Казіранга" },
+          "lat": 26.6667,
+          "lon": 93.35,
+          "q": "Q192764"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 9 — Two thirds of the world's rhinos.** This is the leg everyone wanted. Across the river from Tezpur lies Kaziranga, the most famous national park in India and a UNESCO World Heritage site, a vast floodplain of elephant grass, marshes and forest between the Brahmaputra and the Karbi hills. It is home to about two thirds of all the greater one-horned rhinoceroses in the world, and to tigers, elephants, wild buffalo and swamp deer. Every monsoon the river floods much of the park, and the animals move up to higher ground. Anjali flies high along its edge and from 2,500 ft the rhinos are grey dots among the green, dozens of them. Then the land changes again: neat rows of tea bushes under shade trees, the gardens of upper Assam, and Jorhat, a tea town. During the Second World War the airfields of upper Assam were bases for the famous \"Hump\" airlift that flew supplies over the Himalaya to China.\n\n*Navigation:* fly east from Tezpur along the south side of the Brahmaputra over Kaziranga at 2,500 ft or above, never lower, and do not circle over the animals. Continue east over the tea gardens to Jorhat, whose airport lies west of the town. Expect morning fog in winter and haze in summer.",
+        "uk": "**Штемпель 9 — Дві третини носорогів світу.** Цього етапу чекали всі. За рікою навпроти Тезпура лежить Казіранга — найвідоміший національний парк Індії й об'єкт світової спадщини ЮНЕСКО, величезна заплава слонової трави, боліт і лісів між Брахмапутрою й пагорбами Карбі. Тут живуть близько двох третин усіх великих однорогих носорогів світу, а ще тигри, слони, дикі буйволи й болотяні олені. Щомусону ріка затоплює більшу частину парку, і тварини перебираються на вищі місця. Анджалі летить високо вздовж його краю, і з 2500 футів носороги — сірі цятки серед зелені, їх десятки. Потім земля знову змінюється: рівні ряди чайних кущів під тіньовими деревами, плантації Верхнього Ассаму і Джорхат — чайне місто. За Другої світової аеродроми Верхнього Ассаму були базами знаменитого повітряного мосту «Горб», що возив вантажі через Гімалаї до Китаю.\n\n*Навігація:* летіть на схід від Тезпура південним боком Брахмапутри над Казірангою на 2500 футах або вище, ніколи нижче, і не кружляйте над тваринами. Далі на схід над чайними плантаціями до Джорхата, чий аеропорт лежить на захід від міста. Взимку вранці чекайте туману, влітку — серпанку."
+      }
+    },
+    {
+      "from": "VEJT",
+      "to": "VELR",
+      "via": [
+        { "name": { "en": "Majuli island", "uk": "Острів Маджулі" }, "lat": 26.95, "lon": 94.17 }
+      ],
+      "briefing": {
+        "en": "**Postmark 10 — The island in the river.** The last envelope needs one more postmark, and Mr Bose has saved the best for the end. In the Brahmaputra north of Jorhat lies Majuli, one of the largest river islands in the world, a flat green world of rice fields, ponds and bamboo villages. Since the 16th century it has been a centre of the Vaishnavite tradition of Assam, with monasteries called *satras* where monks keep alive dance, drama and mask-making. The island is also slowly shrinking: every flood season the river eats away at its banks. Anjali flies across it slowly from south to north, and then over the main channel of the river to Lilabari, on the north bank beneath the hills of Arunachal. Mr Bose stamps the last envelope on the wing, carefully, and then, to everyone's surprise, stamps Anjali's logbook too.\n\n*Navigation:* fly north from Jorhat across the southern channel of the Brahmaputra to Majuli and cross the island at 2,000 ft, then cross the main channel to the north bank and North Lakhimpur. Lilabari's airport lies on the plain just south of the foothills; expect low cloud over the hills to the north.",
+        "uk": "**Штемпель 10 — Острів посеред ріки.** Останньому конвертові бракує ще одного штемпеля, і найкраще пан Босе приберіг на кінець. У Брахмапутрі на північ від Джорхата лежить Маджулі — один із найбільших річкових островів світу, пласкі зелені краї рисових полів, ставків і бамбукових сіл. Від XVI століття це осередок вайшнавської традиції Ассаму з монастирями-*сатрами*, де ченці бережуть танець, драму й ремесло масок. А ще острів поволі меншає: щосезону повеней ріка підмиває його береги. Анджалі повільно перетинає його з півдня на північ, а тоді летить над головним руслом до Лілабарі на північному березі під пагорбами Аруначалу. Пан Босе обережно ставить штемпель на останньому конверті просто на крилі, а потім, на загальний подив, штемпелює й льотну книжку Анджалі.\n\n*Навігація:* летіть на північ від Джорхата через південну протоку Брахмапутри до Маджулі й перетніть острів на 2000 футах, потім перетніть головне русло до північного берега й Північного Лакхімпура. Аеропорт Лілабарі лежить на рівнині трохи на південь від передгір'їв; над пагорбами на півночі чекайте низької хмарності."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/944",
+    "https://whc.unesco.org/en/list/337",
+    "https://whc.unesco.org/en/list/338"
+  ]
+}

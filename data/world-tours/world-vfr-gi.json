@@ -1,0 +1,171 @@
+{
+  "id": "world-vfr-gi",
+  "countries": ["GI", "ES"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Gibraltar and Andalusia: Tales on the Road to the Alhambra",
+    "uk": "Гібралтар і Андалусія: Оповідки дорогою до Альгамбри"
+  },
+  "summary": {
+    "en": "A pilot from Gibraltar flies a young American scholar through Andalusia in the footsteps of Washington Irving, who rode to Granada in 1829 and wrote the Tales of the Alhambra. Eight legs from the Rock past Trafalgar, Cádiz, Doñana, Seville, Córdoba and the olive sea of Jaén to the red palace above Granada.",
+    "uk": "Пілотка з Гібралтару везе молодого американського науковця Андалусією слідами Вашингтона Ірвінга, який 1829 року приїхав верхи до Гранади й написав «Оповідки Альгамбри». Вісім етапів від Скелі повз Трафальгар, Кадіс, Доньяну, Севілью, Кордову й оливкове море Хаена до червоного палацу над Гранадою."
+  },
+  "story": {
+    "en": "In the spring of 1829 the American writer Washington Irving rode on horseback from Seville to Granada, through a country of bandits, mule tracks and Moorish castles. In Granada he was allowed to live for a time in the half-ruined rooms of the Alhambra, and the stories he collected there — of hidden treasure, enchanted soldiers and Moorish princesses — became the *Tales of the Alhambra*, published in 1832. The book made the palace famous all over the world.\n\nTom Whitaker, a fictional graduate student from New York, is writing his thesis on that book, and he has a problem: he has never seen Andalusia. His supervisor knows a flying instructor in Gibraltar, Elena Sánchez, who grew up on the Rock and has flown light aircraft over southern Spain for twenty years. She agrees to take him on one condition: \"We do it properly. Not just Seville to Granada — the whole of Andalusia, the way Irving would have wanted to see it if he'd had wings.\"\n\nSo the journey begins at the Rock itself, among the macaques and the wind, and follows the Atlantic coast past Trafalgar to Cádiz and the marshes of Doñana. Then inland to Seville, where Irving's journey began, to the Roman and Moorish city of Córdoba, to the Lovers' Rock at Antequera and the white villages of the Axarquía, to the Moorish fortress of Almería and the desert of Tabernas, through the olive groves of Jaén, and at last over the walls of the Alhambra.\n\nEvery leg is a tale. Tom reads Irving aloud on the intercom; Elena adds stories of her own. Fly them in order, and arrive in Granada the way Irving never could.",
+    "uk": "Навесні 1829 року американський письменник Вашингтон Ірвінг вирушив верхи із Севільї до Гранади — краєм розбійників, мулячих стежок і мавританських замків. У Гранаді йому дозволили певний час пожити в напівзруйнованих покоях Альгамбри, і легенди, які він там зібрав, — про сховані скарби, зачарованих вояків і мавританських принцес — стали «Оповідками Альгамбри», виданими 1832 року. Книжка прославила палац на весь світ.\n\nТом Вітакер, вигаданий аспірант із Нью-Йорка, пише дисертацію про цю книжку, і в нього є проблема: він ніколи не бачив Андалусії. Його науковий керівник знає льотну інструкторку з Гібралтару, Олену Санчес, яка виросла на Скелі й двадцять років літає на легких літаках над півднем Іспанії. Вона погоджується взяти його з однією умовою: «Робимо як слід. Не просто Севілья — Гранада, а вся Андалусія — так, як Ірвінг хотів би її побачити, якби мав крила».\n\nТож подорож починається на самій Скелі, серед макак і вітру, і йде атлантичним узбережжям повз Трафальгар до Кадіса й боліт Доньяни. Далі вглиб — до Севільї, звідки почав свою мандрівку Ірвінг, до римської й мавританської Кордови, до Скелі закоханих біля Антекери й білих сіл Ашаркії, до мавританської фортеці Альмерії й пустелі Табернас, крізь оливкові гаї Хаена — і нарешті над мурами Альгамбри.\n\nКожен етап — оповідка. Том читає Ірвінга вголос по інтеркому, Олена додає власні історії. Пролетіть їх по черзі й прибудьте до Гранади так, як Ірвінг не міг і мріяти."
+  },
+  "legs": [
+    {
+      "from": "LXGB",
+      "to": "LETJ",
+      "via": [
+        {
+          "name": { "en": "Cape Trafalgar", "uk": "Мис Трафальгар" },
+          "lat": 36.1828,
+          "lon": -6.0353
+        },
+        {
+          "name": { "en": "Cádiz old town", "uk": "Старе місто Кадіса" },
+          "lat": 36.5297,
+          "lon": -6.2925
+        }
+      ],
+      "briefing": {
+        "en": "**Tale 1 — The Pillar of Hercules.** The ancients called the Rock of Gibraltar one of the Pillars of Hercules, the end of the known world; across the strait the mountains of Africa stand only about twenty kilometres away. Elena's departure is a local speciality: the runway crosses the main road into town, and the traffic is stopped by barriers while aircraft take off and land.\n\nWest along the strait, with Tarifa, the southernmost point of continental Europe, off the left wing, to Cape Trafalgar and its lighthouse. Off this cape, on 21 October 1805, Nelson's fleet defeated the combined French and Spanish fleets; Nelson himself was killed in the battle. Then north to Cádiz, founded by Phoenician traders some three thousand years ago, a white city on a narrow spit of land almost surrounded by the sea.\n\n*Navigation:* depart Gibraltar under ATC instructions (strong turbulence downwind of the Rock in an easterly Levante wind). Follow the coast west past Tarifa at 1,500 ft to Cape Trafalgar, then north along the beaches to Cádiz; stay clear of the Rota naval air base zone to the north. Continue north-east over the Guadalquivir marshes to Trebujena, a small paved strip among vineyards.",
+        "uk": "**Оповідка 1 — Стовп Геракла.** Давні називали Гібралтарську скелю одним зі Стовпів Геракла — краєм відомого світу; через протоку гори Африки стоять лише за двадцять кілометрів. Виліт Олени — місцева дивина: злітна смуга перетинає головну дорогу до міста, і поки літаки злітають і сідають, рух зупиняють шлагбауми.\n\nНа захід уздовж протоки — ліворуч від крила Таріфа, найпівденніша точка континентальної Європи, — до мису Трафальгар з його маяком. Біля цього мису 21 жовтня 1805 року флот Нельсона розбив об'єднаний французько-іспанський флот; сам Нельсон загинув у бою. Далі на північ до Кадіса, заснованого фінікійськими купцями близько трьох тисяч років тому, — білого міста на вузькій косі, майже з усіх боків оточеного морем.\n\n*Навігація:* виліт із Гібралтару за вказівками диспетчера (за східного вітру левант із підвітряного боку Скелі сильна турбулентність). Узбережжям на захід повз Таріфу на 1500 футах до мису Трафальгар, далі на північ уздовж пляжів до Кадіса; тримайтеся осторонь зони військово-морської авіабази Рота на півночі. Далі на північний схід над маршами Гвадалквівіру до Требухени — короткої бетонної смуги серед виноградників."
+      }
+    },
+    {
+      "from": "LETJ",
+      "to": "LEMF",
+      "via": [
+        {
+          "name": { "en": "Doñana National Park", "uk": "Національний парк Доньяна" },
+          "lat": 37.02,
+          "lon": -6.44,
+          "q": "Q463141"
+        }
+      ],
+      "briefing": {
+        "en": "**Tale 2 — The marshes.** Trebujena lies on the edge of the sherry country; Tom has been warned that Jerez is only a few miles away and has been told firmly that pilots do not taste wine before flying.\n\nAcross the Guadalquivir lies Doñana, one of the largest wetlands in Europe and a World Heritage Site: marshes, shifting dunes and cork-oak woods where hundreds of thousands of migrating birds stop each year and the rare Iberian lynx still lives. Elena keeps high so as not to disturb the flamingos.\n\nNorth-west lies Huelva, and near it the little port of Palos de la Frontera, from where Christopher Columbus sailed on 3 August 1492. \"Irving wrote a biography of Columbus too,\" says Tom, \"before he ever got to Granada.\"\n\n*Navigation:* from Trebujena cross the Guadalquivir west and fly over Doñana at no less than 2,000 ft (protected area, low flying prohibited — some parts have higher limits; check the chart). Continue north-west past the Rio Tinto estuary and Huelva to Gibraleón. Mafe-Gibraleón is a small paved airfield north of Huelva.",
+        "uk": "**Оповідка 2 — Болота.** Требухена лежить на краю хересного краю; Тома попередили, що до Хереса кілька миль, і твердо сказали, що пілоти не куштують вина перед польотом.\n\nЗа Гвадалквівіром — Доньяна, одне з найбільших водно-болотних угідь Європи й пам'ятка Світової спадщини: марші, рухомі дюни й ліси коркового дуба, де щороку зупиняються сотні тисяч перелітних птахів і досі живе рідкісна іберійська рись. Олена тримається високо, щоб не сполохати фламінго.\n\nНа північному заході — Уельва, а біля неї маленький порт Палос-де-ла-Фронтера, звідки 3 серпня 1492 року вирушив у плавання Христофор Колумб. «Ірвінг і біографію Колумба написав, — каже Том, — ще до того, як дістався Гранади».\n\n*Навігація:* з Требухени перетніть Гвадалквівір на захід і пролітайте над Доньяною не нижче 2000 футів (заповідна зона, низькі польоти заборонено — для деяких ділянок обмеження вищі, звіртеся з картою). Далі на північний захід повз гирло Ріо-Тінто й Уельву до Гібралеона. Мафе-Гібралеон — невеликий аеродром із бетонною смугою на північ від Уельви."
+      }
+    },
+    {
+      "from": "LEMF",
+      "to": "XLE000A",
+      "via": [
+        { "airport": "XLE002T", "action": "low-pass", "lat": 37.3493, "lon": -6.6856 },
+        {
+          "name": { "en": "Royal Alcázar of Seville", "uk": "Севільський Алькасар" },
+          "lat": 37.3844,
+          "lon": -5.9912,
+          "q": "Q498261"
+        }
+      ],
+      "briefing": {
+        "en": "**Tale 3 — Where Irving set out.** East along the valley of the Rio Tinto to Niebla, a small town still enclosed by its long Moorish walls of red earth; Elena flies a low pass along the little grass strip beside it so that Tom can see the towers.\n\nThen Seville. From the air the city is a maze of white and ochre around the great cathedral and its bell tower, the Giralda, once the minaret of the mosque. Beside it lie the gardens and courtyards of the Royal Alcázar, a palace begun under Moorish rulers and rebuilt by the kings of Castile in the Mudéjar style. It was from here, in 1829, that Irving set out on horseback for Granada. Tom photographs the city through the window for his thesis cover.\n\n*Navigation:* from Gibraleón fly east along the A-49 motorway to Niebla; low pass at the strip only if clear of people. Continue east to Seville: the city lies within Seville's control zone, so request a crossing at 2,000 ft over the river and the old town, or route around it as instructed. Then south-east to Utrera; Martínez Ridao is a small paved strip west of the town.",
+        "uk": "**Оповідка 3 — Звідки вирушив Ірвінг.** На схід долиною Ріо-Тінто до Ньєбли — містечка, яке й досі оперізують довгі мавританські мури з червоної землі; Олена проходить на малій висоті над маленькою трав'яною смугою поруч, щоб Том розгледів вежі.\n\nДалі Севілья. З повітря місто — лабіринт білого й охристого довкола величезного собору та його дзвіниці Хіральди, колись мінарету мечеті. Поруч — сади й патіо Королівського Алькасару, палацу, закладеного за мавританських правителів і перебудованого кастильськими королями в стилі мудехар. Саме звідси 1829 року Ірвінг вирушив верхи до Гранади. Том фотографує місто крізь вікно для обкладинки дисертації.\n\n*Навігація:* з Гібралеона на схід уздовж автомагістралі A-49 до Ньєбли; прохід над смугою — лише якщо на ній немає людей. Далі на схід до Севільї: місто в контрольованій зоні, тож запросіть проліт на 2000 футах над річкою й старим містом або обійдіть його за вказівками. Потім на південний схід до Утрери; Мартінес-Рідао — невелика бетонна смуга на захід від міста."
+      }
+    },
+    {
+      "from": "XLE000A",
+      "to": "LEBA",
+      "via": [
+        {
+          "name": { "en": "Carmona", "uk": "Кармона" },
+          "lat": 37.4714,
+          "lon": -5.6461
+        },
+        {
+          "name": { "en": "Castle of Almodóvar del Río", "uk": "Замок Альмодовар-дель-Ріо" },
+          "lat": 37.8074,
+          "lon": -5.0237,
+          "q": "Q626232"
+        }
+      ],
+      "briefing": {
+        "en": "**Tale 4 — The caliphs' city.** North-east to Carmona, an ancient town on a ridge above the plain, with Roman tombs and a Moorish gateway; from its walls the whole wide valley of the Guadalquivir lies open. Elena follows the river upstream through orange groves and cotton fields.\n\nOn a hill above the river stands the castle of Almodóvar del Río, its towers so perfect that it served as a film set for a famous fantasy television series. Tom is unimpressed: \"Irving would have had a ghost in every tower.\" Then Córdoba, in the tenth century the capital of the Caliphate of Córdoba and one of the largest cities in Europe. Its Great Mosque, with a cathedral built in its middle, stands beside the Roman bridge over the Guadalquivir.\n\n*Navigation:* from Utrera fly north-east to Carmona on its ridge, then follow the Guadalquivir valley east past Palma del Río to Almodóvar del Río (castle on a conical hill north of the river). Cruise 2,000 ft. Córdoba airport lies on the south-west edge of the city; contact Córdoba early. Long paved runway, very hot in summer — expect poor climb performance.",
+        "uk": "**Оповідка 4 — Місто халіфів.** На північний схід до Кармони — давнього міста на гряді над рівниною, з римськими гробницями й мавританською брамою; з його мурів відкривається вся широка долина Гвадалквівіру. Олена йде вгору за течією над апельсиновими гаями й бавовняними полями.\n\nНа пагорбі над рікою стоїть замок Альмодовар-дель-Ріо, чиї вежі такі довершені, що він став декорацією відомого фентезійного серіалу. Тома це не вражає: «Ірвінг поселив би привида в кожній вежі». Далі Кордова, у X столітті столиця Кордовського халіфату й одне з найбільших міст Європи. Її Велика мечеть, посеред якої збудовано собор, стоїть біля римського мосту через Гвадалквівір.\n\n*Навігація:* з Утрери на північний схід до Кармони на гряді, далі долиною Гвадалквівіру на схід повз Пальма-дель-Ріо до Альмодовар-дель-Ріо (замок на конічному пагорбі на північ від ріки). Крейсерська висота 2000 футів. Аеропорт Кордови — на південно-західній околиці міста; виходьте на зв'язок заздалегідь. Довга бетонна смуга; влітку дуже спекотно — набір висоти буде млявим."
+      }
+    },
+    {
+      "from": "LEBA",
+      "to": "LEAX",
+      "via": [
+        {
+          "name": { "en": "Peña de los Enamorados", "uk": "Скеля закоханих" },
+          "lat": 37.0678,
+          "lon": -4.49,
+          "q": "Q1983409"
+        }
+      ],
+      "briefing": {
+        "en": "**Tale 5 — The Lovers' Rock.** South over the rolling hills of the Campiña, wheat and olives to every horizon, to Antequera. Beside the town rises the Peña de los Enamorados, a limestone mountain shaped like a sleeping face. Legend says that two lovers — a Christian and a Moor, from families at war — leapt together from its cliffs rather than be parted. It is exactly the kind of tale Irving loved, and Tom reads him a page about Moorish lovers while Elena circles.\n\nAt the foot of the rock lie the Antequera dolmens, great megalithic tombs aligned on the mountain, a World Heritage Site since 2016. Then over the mountains to the coast: the Axarquía, a land of white villages, vineyards for raisins and avocado terraces above the sea.\n\n*Navigation:* from Córdoba fly south across the Campiña, passing west of the Sierra Subbética, to Antequera; pass beside the Peña de los Enamorados (rises to about 2,900 ft) at 4,000 ft. Continue south-east past the Sierra de Camarolos and descend towards Vélez-Málaga, staying east of Málaga's busy control zone. Leoni Benabu: paved strip in a valley, hills close by.",
+        "uk": "**Оповідка 5 — Скеля закоханих.** На південь над горбистою Кампіньєю — пшениця й оливки до самого обрію — до Антекери. Поруч із містом здіймається Пенья-де-лос-Енаморадос, вапнякова гора, схожа на обличчя сплячої людини. За легендою, двоє закоханих — християнин і мавританка з ворожих родин — разом кинулися з її скель, щоб їх не розлучили. Саме такі історії любив Ірвінг, і поки Олена кружляє, Том читає їй сторінку про мавританських закоханих.\n\nБіля підніжжя скелі — дольмени Антекери, великі мегалітичні гробниці, зорієнтовані на гору, з 2016 року пам'ятка Світової спадщини. Далі через гори до моря: Ашаркія — край білих сіл, виноградників для родзинок і авокадових терас над морем.\n\n*Навігація:* з Кордови на південь над Кампіньєю, західніше Сьєрри-Суббетіки, до Антекери; Пенью-де-лос-Енаморадос (близько 2900 футів) проходьте збоку на 4000 футах. Далі на південний схід повз Сьєрру-де-Камаролос і знижуйтеся до Велес-Малаги, тримаючись на схід від жвавої контрольованої зони Малаги. Леоні-Бенабу — бетонна смуга в долині, поруч пагорби."
+      }
+    },
+    {
+      "from": "LEAX",
+      "to": "XLE002Y",
+      "via": [
+        {
+          "name": { "en": "Alcazaba of Almería", "uk": "Алькасаба Альмерії" },
+          "lat": 36.8411,
+          "lon": -2.4719,
+          "q": "Q24024872"
+        }
+      ],
+      "briefing": {
+        "en": "**Tale 6 — The fortress and the desert.** East along the Costa Tropical, where the snow of the Sierra Nevada is visible above palm trees and sugar-cane fields — Mulhacén, at 3,479 metres the highest mountain of mainland Spain, stands behind the coastal ridges.\n\nAlmería's Alcazaba, a Moorish fortress begun in the tenth century, climbs a long ridge above the harbour with its walls zigzagging over the hills. Inland the land turns to desert: the badlands of Tabernas, where many Western films were shot in the 1960s, with Wild West sets still standing. On the mountain above Gérgal shine the white domes of the Calar Alto observatory. \"No Moorish princesses here,\" says Elena. \"Only cowboys and astronomers.\"\n\n*Navigation:* from Leoni Benabu fly east along the coast past Nerja, Motril and Adra at 2,000 ft, staying offshore of the towns. At Almería contact the controller for a crossing over the Alcazaba and the harbour, then turn north over the Tabernas desert to Gérgal. Paved strip at about 2,500 ft elevation at the foot of the Sierra de los Filabres; strong thermals and turbulence on summer afternoons.",
+        "uk": "**Оповідка 6 — Фортеця і пустеля.** На схід уздовж Коста-Тропікаль, де над пальмами й полями цукрової тростини видно сніги Сьєрра-Невади: за прибережними хребтами стоїть Муласен — 3479 метрів, найвища гора материкової Іспанії.\n\nАлькасаба Альмерії, мавританська фортеця, закладена в X столітті, підіймається довгим гребенем над гаванню, а її мури зиґзаґами біжать пагорбами. Углиб суходолу земля стає пустелею: безплідні яри Табернасу, де в 1960-х знімали багато вестернів, — декорації Дикого Заходу стоять і досі. На горі над Хергалем біліють куполи обсерваторії Калар-Альто. «Мавританських принцес тут нема, — каже Олена. — Лише ковбої й астрономи».\n\n*Навігація:* з Леоні-Бенабу на схід уздовж узбережжя повз Нерху, Мотриль і Адру на 2000 футах, над морем, осторонь міст. В Альмерії запросіть у диспетчера проліт над Алькасабою та гаванню, потім поверніть на північ над пустелею Табернас до Хергаля. Бетонна смуга на висоті близько 2500 футів біля підніжжя Сьєрра-де-лос-Фільябрес; улітку по обіді сильні терміки й турбулентність."
+      }
+    },
+    {
+      "from": "XLE002Y",
+      "to": "LEBE",
+      "via": [
+        {
+          "name": { "en": "Jabalcón", "uk": "Гора Хабалькон" },
+          "lat": 37.5758,
+          "lon": -2.8189,
+          "q": "Q3750768"
+        }
+      ],
+      "briefing": {
+        "en": "**Tale 7 — The lonely mountain.** North across the high, dry plateau of Baza, a landscape of pale earth and canyons where people still live in cave houses dug into the soft hillsides. In the middle of the plain stands Jabalcón, a solitary mountain rising above the reservoir of Negratín, visible from far away.\n\nThen the land turns green again as the valleys climb towards the Sierra de Cazorla, where the Guadalquivir — the river Elena followed past Seville and Córdoba — has its source. Beas de Segura is a quiet airfield among olive groves under the mountains. Tom finds a passage in which Irving complains about the inns of Andalusia; the airfield café, he decides, would have made Irving very happy.\n\n*Navigation:* from Gérgal climb north over the Sierra de los Filabres (above 6,000 ft — cross with a safe margin or go round to the west via the Fiñana pass), then cross the Baza plateau to Jabalcón; pass it on the west side. Continue north-north-west over the hills, with the Sierra de Cazorla to the east, to Beas de Segura. Cruise 6,500 ft at first, then 4,500 ft. Paved runway at about 1,900 ft elevation.",
+        "uk": "**Оповідка 7 — Самотня гора.** На північ через високе сухе плато Баси — край блідої землі й каньйонів, де люди й досі живуть у печерних будинках, видовбаних у м'яких схилах. Посеред рівнини стоїть Хабалькон — самотня гора над водосховищем Неґратін, яку видно здалеку.\n\nДалі земля знову зеленіє: долини підіймаються до Сьєрра-де-Касорла, де бере початок Гвадалквівір — та сама ріка, вздовж якої Олена летіла повз Севілью й Кордову. Беас-де-Сеґура — тихий аеродром серед оливкових гаїв під горами. Том знаходить уривок, де Ірвінг скаржиться на андалузькі заїзди; аеродромне кафе, вирішує він, Ірвінга б дуже потішило.\n\n*Навігація:* з Хергаля наберіть висоту на північ над Сьєрра-де-лос-Фільябрес (понад 6000 футів — перетинайте із запасом або обійдіть із заходу через перевал Фіньяна), потім через плато Баси до Хабалькона; обійдіть його із заходу. Далі на північ-північний захід над пагорбами — на сході Сьєрра-де-Касорла — до Беас-де-Сеґури. Спершу 6500 футів, далі 4500. Бетонна смуга на висоті близько 1900 футів."
+      }
+    },
+    {
+      "from": "LEBE",
+      "to": "LEGA",
+      "via": [
+        {
+          "name": { "en": "Cathedral of Baeza", "uk": "Собор Баези" },
+          "lat": 37.9901,
+          "lon": -3.4689,
+          "q": "Q2942581"
+        },
+        {
+          "name": { "en": "Jaén Cathedral", "uk": "Собор Хаена" },
+          "lat": 37.765,
+          "lon": -3.7899,
+          "q": "Q425898"
+        },
+        {
+          "name": { "en": "Alhambra", "uk": "Альгамбра" },
+          "lat": 37.1763,
+          "lon": -3.5882,
+          "q": "Q47476"
+        }
+      ],
+      "briefing": {
+        "en": "**Tale 8 — The red palace.** West over a sea of olive trees in perfect rows — the province of Jaén produces more olive oil than any other region in the world. On a ridge above the Guadalquivir stand Baeza and its twin town Úbeda, Renaissance jewels and together a World Heritage Site. Then Jaén, its huge Renaissance cathedral rising above the roofs under the castle hill.\n\nAnd at last Granada. On 2 January 1492 the last Moorish kingdom of Spain surrendered the city to the Catholic Monarchs. On its hill above the city stands the Alhambra, the red palace-fortress of the Nasrid sultans, with the Generalife gardens beside it and the snows of the Sierra Nevada behind. Tom closes the book. \"He lived right there,\" he says quietly, \"in those rooms.\" Elena banks gently so that he can look as long as he likes.\n\n*Navigation:* from Beas de Segura fly west to Baeza on its ridge, then south-west to Jaén. Turn south through the mountains along the A-44 motorway towards Granada (high ground on both sides, peaks above 5,000 ft). Granada's control zone covers the city: request a crossing to pass the Alhambra at 1,500 ft above the city, without circling low, then land at Granada-Armilla, south of the city.",
+        "uk": "**Оповідка 8 — Червоний палац.** На захід над морем оливкових дерев у бездоганних рядах — провінція Хаен виробляє більше оливкової олії, ніж будь-який інший регіон світу. На гряді над Гвадалквівіром стоять Баеса та її місто-близнюк Убеда — ренесансні перлини, разом пам'ятка Світової спадщини. Далі Хаен: його величезний ренесансний собор здіймається над дахами під замковим пагорбом.\n\nІ нарешті Гранада. 2 січня 1492 року останнє мавританське королівство Іспанії здало місто Католицьким королям. На пагорбі над містом стоїть Альгамбра — червоний палац-фортеця султанів Насридів, поруч сади Хенераліфе, а за ними сніги Сьєрра-Невади. Том закриває книжку. «Він жив просто там, — тихо каже він, — у тих покоях». Олена плавно кренить літак, щоб він міг дивитися скільки завгодно.\n\n*Навігація:* з Беас-де-Сеґури на захід до Баеси на гряді, далі на південний захід до Хаена. Поверніть на південь через гори вздовж автомагістралі A-44 до Гранади (обабіч високий рельєф, вершини понад 5000 футів). Контрольована зона Гранади охоплює місто: запросіть проліт, щоб пройти Альгамбру на 1500 футах над містом, не кружляючи низько, і сідайте в Гранаді-Армільї на південь від міста."
+      }
+    }
+  ],
+  "sources": []
+}

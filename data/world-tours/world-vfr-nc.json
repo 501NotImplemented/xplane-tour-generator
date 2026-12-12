@@ -1,0 +1,187 @@
+{
+  "id": "world-vfr-nc",
+  "countries": ["NC"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "New Caledonia: The Lagoon Count",
+    "uk": "Нова Каледонія: Перепис лагуни"
+  },
+  "summary": {
+    "en": "A marine biologist hires a bush pilot for twelve days to fly a census of the world's great lagoon: turtles, reef edges, mangroves and the colour of the water. From Nouméa to the Isle of Pines, the Loyalty Islands, the wild north-east coast and back across the mountains of Grande Terre.",
+    "uk": "Морська біологиня наймає пілота на дванадцять днів, щоб з повітря переписати одну з найбільших лагун світу: черепах, краї рифів, мангри й колір води. Від Нумеа до острова Пен, островів Луайоте, дикого північно-східного узбережжя й назад через гори Ґранд-Терр."
+  },
+  "story": {
+    "en": "Every few years someone has to count the lagoon. Not every fish, of course, but the things a scientist can see from a few hundred metres up: where the reef edge is bright and where it has turned pale, where the mangroves have grown or shrunk, how many turtle tracks lead up a beach after a night of nesting. In 2008 the lagoons of New Caledonia were inscribed on UNESCO's World Heritage List, and the barrier reef that wraps Grande Terre is one of the longest on Earth. Watching it is a long job, and much of it is done from the air.\n\nThis year the job belongs to Dr Hélène Marchetti, a reef biologist from the research station in Nouméa, and to the pilot she has hired: Joël Wamytan, who grew up in Hienghène and has flown cargo and doctors around the islands for fifteen years. Hélène brings a camera on a home-made mount, a clipboard of empty tables and a thermos of coffee. Joël brings a high-wing four-seater with the right door taken off for photographs, and opinions about the weather.\n\nThe plan is a loop of twelve stations. South first, to the lighthouse on Amédée and the pines of the Isle of Pines. Then east over open water to Maré, Lifou and Ouvéa, the raised coral islands of the Loyalty group. Then the wild north-east coast of Grande Terre, the islands of the far north, the mangroves of the west coast with their famous heart, the turtle beach at Bourail, the old nickel country of Thio, and home across the mountains.\n\nEach leg is a station in Hélène's notebook. Fly them in order, read what she writes and what Joël tells her, and bring the count home to Nouméa.",
+    "uk": "Що кілька років хтось мусить порахувати лагуну. Не кожну рибину, звісно, а те, що науковиця бачить із кількох сотень метрів: де край рифу яскравий, а де вже зблід, де мангри розрослися, а де відступили, скільки черепашачих слідів веде на пляж після ночі кладки. 2008 року лагуни Нової Каледонії внесли до Списку світової спадщини ЮНЕСКО, а бар'єрний риф, що оперізує Ґранд-Терр, — один із найдовших на Землі. Стежити за ним — довга праця, і чимала її частина робиться з повітря.\n\nЦього року ця праця дісталася Елен Маркетті, біологині рифів із дослідницької станції в Нумеа, і пілотові, якого вона найняла: Жоелю Вамітану, що виріс в Єнґені й п'ятнадцять років возить між островами вантажі та лікарів. Елен бере фотоапарат на саморобному кріпленні, планшет із порожніми таблицями й термос кави. Жоель — чотиримісний високоплан зі знятими правими дверима для зйомки та власну думку про погоду.\n\nПлан — коло з дванадцяти станцій. Спершу на південь, до маяка на Амеде й сосен острова Пен. Далі на схід над відкритим морем до Маре, Ліфу й Увеа — піднятих коралових островів групи Луайоте. Потім дике північно-східне узбережжя Ґранд-Терр, острови крайньої півночі, мангри західного берега з їхнім славетним серцем, черепашачий пляж у Бураї, старий нікелевий край Тіо — і додому через гори.\n\nКожен етап — станція в нотатнику Елен. Пролетіть їх по черзі, читайте, що пише вона і що розповідає їй Жоель, і привезіть перепис додому, в Нумеа."
+  },
+  "legs": [
+    {
+      "from": "NWWM",
+      "to": "NWWE",
+      "via": [
+        {
+          "name": { "en": "Amédée Lighthouse", "uk": "Маяк Амеде" },
+          "lat": -22.4775,
+          "lon": 166.4675
+        }
+      ],
+      "briefing": {
+        "en": "**Station 1 — The iron lighthouse.** Hélène's first table is headed *Southern lagoon, outer reef*. The first landmark is easy: the white tower of the Amédée lighthouse on its tiny sandy island at the edge of the reef. It was made of iron in France, shipped to New Caledonia in pieces and lit in 1865, and it still guides ships through the Boulari Pass into Nouméa. Joël circles it once so Hélène can photograph the reef edge, where the turquoise lagoon meets the deep blue ocean in a line of white surf.\n\nThen they head south-east across the lagoon to the Isle of Pines, where tall columnar pines stand along the shore like rows of green pencils.\n\n*Navigation:* depart Magenta and fly south over the lagoon to the Amédée lighthouse, then turn south-east along the inside of the barrier reef and cross to the Isle of Pines, about 55 NM of water. Cruise 2,000 ft. Moué lies in the middle of the island; the runway is paved, the surroundings flat, but showers can come in fast from the east.",
+        "uk": "**Станція 1 — Залізний маяк.** Перша таблиця Елен має заголовок *Південна лагуна, зовнішній риф*. Перший орієнтир простий: біла вежа маяка Амеде на крихітному піщаному острівці біля краю рифу. Його зробили із заліза у Франції, привезли до Нової Каледонії частинами й засвітили 1865 року, і він досі веде кораблі крізь прохід Буларі до Нумеа. Жоель робить над ним коло, щоб Елен сфотографувала край рифу, де бірюзова лагуна зустрічається з темно-синім океаном лінією білого прибою.\n\nДалі вони беруть на південний схід через лагуну до острова Пен, де вздовж берега, мов ряди зелених олівців, стоять високі колоноподібні сосни.\n\n*Навігація:* після зльоту з Маженти летіть на південь над лагуною до маяка Амеде, тоді поверніть на південний схід уздовж внутрішнього боку бар'єрного рифу й перетніть море до острова Пен — близько 55 миль над водою. Крейсерська висота 2000 футів. Муе лежить посеред острова; смуга з покриттям, довкола рівно, але зливи можуть швидко налетіти зі сходу."
+      }
+    },
+    {
+      "from": "NWWE",
+      "to": "NWWR",
+      "via": [
+        {
+          "name": { "en": "Maré Island", "uk": "Острів Маре" },
+          "lat": -21.55,
+          "lon": 167.8833,
+          "q": "Q9729"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 2 — The raised island.** Seventy miles of open ocean lie between the Isle of Pines and Maré, the southernmost of the Loyalty Islands. Hélène uses the crossing to explain what she is looking at. The Loyalties are not volcanic peaks with a reef around them; they are old coral reefs that were lifted out of the sea, so their coasts are cliffs of grey limestone with caves and pools, and their beaches are short and bright. There are no rivers on Maré, only fresh water hidden in the rock.\n\nJoël, who has flown here in every season, points out the long beaches of the west coast and the dark green forest of the interior. Hélène notes *no visible bleaching* in a neat hand.\n\n*Navigation:* depart Moué to the north-east over open sea, keeping the coast of Maré ahead, and fly along the island's coast to La Roche on its eastern side. Cruise 3,000 ft over the water for gliding distance. La Roche has a paved runway on the plateau; expect gusty trade winds over the cliffs.",
+        "uk": "**Станція 2 — Піднятий острів.** Між островом Пен і Маре, найпівденнішим з островів Луайоте, — сімдесят миль відкритого океану. Елен використовує переліт, щоб пояснити, на що вона дивиться. Луайоте — це не вулканічні вершини з рифом довкола, а давні коралові рифи, підняті з моря, тож їхні береги — сірі вапнякові кручі з печерами й озерцями, а пляжі короткі й сліпучі. На Маре немає жодної річки — лише прісна вода, захована в скелі.\n\nЖоель, що літав тут у будь-яку пору року, показує довгі пляжі західного берега й темно-зелений ліс усередині острова. Елен охайно записує: *знебарвлення не видно*.\n\n*Навігація:* від Муе беріть на північний схід над відкритим морем, тримаючи берег Маре попереду, і летіть уздовж узбережжя острова до Ла-Рош на його східному боці. Над водою тримайте 3000 футів, щоб мати запас планерування. Ла-Рош має смугу з покриттям на плато; над кручами чекайте поривчастого пасату."
+      }
+    },
+    {
+      "from": "NWWR",
+      "to": "NWWL",
+      "via": [{ "airport": "NWWA", "action": "low-pass", "lat": -21.0961, "lon": 167.8039 }],
+      "briefing": {
+        "en": "**Station 3 — The smallest airfield.** Between Maré and Lifou lies Tiga, a scrap of raised coral only a few kilometres long, with a village, a church and a runway that seems to take up half the island. Joël cannot resist a low pass; he says every pilot in New Caledonia has to see Tiga at least once from a hundred feet. Hélène counts the green turtles resting in the shallows of its reef and writes the number down twice to be sure.\n\nLifou is the largest of the Loyalty Islands, famous for its vanilla, its limestone cliffs and the clear water of its bays. The night's stop is at Wanaham in the north of the island.\n\n*Navigation:* depart La Roche to the north over the sea to Tiga and make a low pass along its runway, then continue north-west to Lifou and along its coast to Wanaham. Cruise 2,500 ft. Wanaham's runway is paved and long enough; the island is flat, but watch for birds near the coast.",
+        "uk": "**Станція 3 — Найменший аеродром.** Між Маре й Ліфу лежить Тіга — клаптик піднятого корала завдовжки лише кілька кілометрів, із селом, церквою і смугою, що займає, здається, пів острова. Жоель не може втриматися від проходу на малій висоті: каже, що кожен пілот Нової Каледонії мусить хоч раз побачити Тігу зі ста футів. Елен рахує зелених черепах, що відпочивають на мілинах її рифу, і для певності записує число двічі.\n\nЛіфу — найбільший з островів Луайоте, знаний своєю ваніллю, вапняковими кручами й прозорою водою заток. Ночівля — у Ванаамі на півночі острова.\n\n*Навігація:* від Ла-Рош летіть на північ над морем до Тіги й пройдіть над її смугою на малій висоті, тоді продовжуйте на північний захід до Ліфу й уздовж його берега до Ванаама. Крейсерська висота 2500 футів. Смуга Ванаама з покриттям і достатньо довга; острів рівний, але біля берега стережіться птахів."
+      }
+    },
+    {
+      "from": "NWWL",
+      "to": "NWWV",
+      "via": [
+        {
+          "name": { "en": "Ouvéa Island", "uk": "Острів Увеа" },
+          "lat": -20.6522,
+          "lon": 166.562,
+          "q": "Q18655796"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 4 — Twenty-five kilometres of sand.** Ouvéa is a different shape from its neighbours: a thin crescent of land curving around a lagoon of its own, with one beach that runs along its whole western side for some twenty-five kilometres. From the air it looks like someone drew the island with a single stroke of white chalk. Hélène has been waiting for this station since Nouméa; Ouvéa's lagoon is part of the World Heritage area, and its water is a colour her camera never quite gets right.\n\nShe photographs the reef islets that close the lagoon to the north and south, and Joël flies a slow arc over the water before lining up to land.\n\n*Navigation:* depart Wanaham to the west across the strait, about 35 NM of open sea, and arrive over the eastern side of Ouvéa; fly a wide circle over the lagoon, then land at Ouvéa airfield in the middle of the island. Cruise 2,000 ft. The runway is paved; the land is flat and low, with the lagoon close by.",
+        "uk": "**Станція 4 — Двадцять п'ять кілометрів піску.** Увеа має зовсім іншу форму, ніж сусіди: тонкий півмісяць суходолу вигинається довкола власної лагуни, а один пляж тягнеться вздовж усього західного боку на якихось двадцять п'ять кілометрів. З повітря здається, ніби острів намалювали одним рухом білої крейди. Елен чекала на цю станцію від самої Нумеа: лагуна Увеа входить до зони світової спадщини, а її вода має колір, якого фотоапарат ніяк не може передати.\n\nВона знімає рифові острівці, що замикають лагуну на півночі й півдні, а Жоель повільно описує дугу над водою, перш ніж вийти на посадку.\n\n*Навігація:* від Ванаама летіть на захід через протоку — близько 35 миль відкритого моря — і вийдіть на східний бік Увеа; зробіть широке коло над лагуною й сідайте на аеродромі Увеа посеред острова. Крейсерська висота 2000 футів. Смуга з покриттям; земля рівна й низька, лагуна зовсім поруч."
+      }
+    },
+    {
+      "from": "NWWV",
+      "to": "NWWU",
+      "via": [
+        {
+          "name": { "en": "Poindimié", "uk": "Пуендімьє" },
+          "lat": -20.937,
+          "lon": 165.329
+        }
+      ],
+      "briefing": {
+        "en": "**Station 5 — The green coast.** The longest sea crossing of the tour brings them back to Grande Terre on its eastern side, and the change is sudden. After the flat coral islands, the mainland rises out of the sea in steep green ridges, cut by rivers and waterfalls. The east coast catches the trade winds and the rain, and the forest comes right down to the water.\n\nJoël makes landfall over Poindimié, the main town of the coast, and turns north along the shore. Hélène notes the brown plumes where the rivers spill sediment into the lagoon after rain, one of the things her team watches most closely. Touho, with its small airfield by the sea, is the stop for the night.\n\n*Navigation:* depart Ouvéa to the west over about 70 NM of open sea, cross the reef and make landfall at Poindimié, then follow the coast north-west to Touho. Cruise 3,000 ft over the water, at least 1,500 ft over the coast. The mountains rise steeply just inland; Touho's paved runway lies beside the sea.",
+        "uk": "**Станція 5 — Зелений берег.** Найдовший морський переліт туру повертає їх до Ґранд-Терр зі східного боку, і зміна приголомшлива. Після пласких коралових островів головний острів здіймається з моря крутими зеленими хребтами, порізаними річками й водоспадами. Східний берег ловить пасати й дощі, і ліс сходить до самої води.\n\nЖоель виходить на берег над Пуендімьє, головним містечком узбережжя, і повертає на північ уздовж берега. Елен занотовує бурі шлейфи там, де річки після дощу виносять у лагуну мул, — за цим її команда стежить найпильніше. Туо з маленьким аеродромом біля моря — ночівля.\n\n*Навігація:* від Увеа летіть на захід — близько 70 миль відкритого моря, — перетніть риф і вийдіть на берег біля Пуендімьє, тоді йдіть уздовж узбережжя на північний захід до Туо. Над водою 3000 футів, над берегом щонайменше 1500. Відразу за берегом круто здіймаються гори; смуга Туо з покриттям лежить біля моря."
+      }
+    },
+    {
+      "from": "NWWU",
+      "to": "NWWC",
+      "via": [
+        {
+          "name": { "en": "Hienghène Bay and the Brooding Hen", "uk": "Затока Єнґен і Квочка" },
+          "lat": -20.675,
+          "lon": 164.945
+        }
+      ],
+      "briefing": {
+        "en": "**Station 6 — Joël's coast.** This is the leg Joël has been talking about since Nouméa. Hienghène, where he grew up, sits in a bay guarded by tall black limestone rocks rising straight out of the water; the most famous of them is called the Brooding Hen, and from the right angle it really does look like a hen sitting on her nest. Beyond the bay the coast becomes wild: no road for long stretches, waterfalls falling into the sea, and above it all Mont Panié, at 1,628 m the highest summit of New Caledonia, often wrapped in cloud.\n\nHélène stops writing for a while and just looks. Then she photographs the reef, all the way north to the Belep islands, where they land on a tiny strip at Waala.\n\n*Navigation:* depart Touho north-west along the coast to Hienghène Bay and its rocks, then continue along the coast north-west, keeping over the shore or the lagoon with Mont Panié well to your left; cross to the Belep islands at the end. Cruise 2,000 ft over the sea. Waala's runway is short (about 600 m): plan a careful approach.",
+        "uk": "**Станція 6 — Жоелів берег.** Про цей етап Жоель говорив від самої Нумеа. Єнґен, де він виріс, лежить у затоці, яку стережуть високі чорні вапнякові скелі, що здіймаються просто з води; найвідоміша з них зветься Квочкою, і під правильним кутом вона справді схожа на курку, що сидить на гнізді. За затокою берег дичавіє: подекуди немає жодної дороги, водоспади падають просто в море, а над усім — гора Пані, 1628 м, найвища вершина Нової Каледонії, часто захована в хмарах.\n\nЕлен на якийсь час перестає писати й просто дивиться. Потім фотографує риф аж до островів Белеп на півночі, де вони сідають на крихітній смузі у Ваалі.\n\n*Навігація:* від Туо летіть на північний захід уздовж берега до затоки Єнґен з її скелями, далі тримайтеся узбережжя на північний захід — над берегом чи лагуною, гора Пані далеко ліворуч; наприкінці перетніть протоку до островів Белеп. Над морем 2000 футів. Смуга Ваали коротка (близько 600 м) — плануйте заходження уважно."
+      }
+    },
+    {
+      "from": "NWWC",
+      "to": "NWWK",
+      "via": [{ "airport": "NWWP", "action": "low-pass", "lat": -20.2892, "lon": 164.0994 }],
+      "briefing": {
+        "en": "**Station 7 — The northern tip.** The far north of Grande Terre is dry country: red earth, grassland, mangroves in the river mouths, and a lagoon so wide that the barrier reef is out of sight from the shore. Hélène's table here is about the reef passes, the gaps where the tide pours in and out of the lagoon and where the fish gather. Joël knows them all by name, and she fills two pages.\n\nOn the way they make a low pass over the grass strip at Poum, at the northern end of the main island, and then fly down the west coast to Koumac, the largest town of the north and the base for fuel and a hot meal.\n\n*Navigation:* depart Waala to the south-east across the channel to the tip of Grande Terre, make a low pass along the unpaved strip at Poum, then follow the west coast south to Koumac. Cruise 2,000 ft. Koumac's paved runway lies just east of the town, with low hills behind it.",
+        "uk": "**Станція 7 — Північний край.** Крайня північ Ґранд-Терр — посушливий край: червона земля, пасовища, мангри в гирлах річок і лагуна така широка, що бар'єрного рифу з берега не видно. Таблиця Елен тут — про рифові проходи, розриви, крізь які приплив і відплив вливаються в лагуну й виливаються з неї і де збирається риба. Жоель знає їх усіх на ім'я, і вона заповнює дві сторінки.\n\nДорогою вони проходять на малій висоті над ґрунтовою смугою в Пумі, на північному кінці головного острова, а тоді летять уздовж західного берега до Кумака — найбільшого містечка півночі, де можна заправитися й гаряче поїсти.\n\n*Навігація:* від Ваали летіть на південний схід через протоку до краю Ґранд-Терр, пройдіть на малій висоті над ґрунтовою смугою Пума, тоді тримайтеся західного берега на південь до Кумака. Крейсерська висота 2000 футів. Смуга Кумака з покриттям лежить на схід від містечка, за нею невисокі пагорби."
+      }
+    },
+    {
+      "from": "NWWK",
+      "to": "NWWD",
+      "via": [
+        {
+          "name": { "en": "Heart of Voh", "uk": "Серце Вох" },
+          "lat": -20.9356,
+          "lon": 164.6589
+        }
+      ],
+      "briefing": {
+        "en": "**Station 8 — The heart in the mangroves.** Hélène has a soft spot for mangroves. They look untidy from the ground, she says, but they hold the coast together, filter the mud the rivers bring down and shelter the young fish of the whole lagoon. The west coast of Grande Terre is fringed with them, and near Voh they hide the most photographed clearing in the Pacific: a natural opening in the mangrove forest shaped almost perfectly like a heart, made famous by an aerial photograph on the cover of a book about the Earth seen from the sky.\n\nJoël flies a slow circle around it at the height where the shape is clearest. Hélène, the scientist, notes the salt flat, the vegetation line and the state of the mangrove edge. Then she takes the same photograph as everyone else.\n\n*Navigation:* depart Koumac south-east along the west coast, keeping the mangroves and the lagoon on your right, circle the Heart of Voh, then continue to Koné. Cruise 1,500 ft for the heart, which is best seen from no higher than 1,500 ft. Koné's paved runway lies on the coastal plain.",
+        "uk": "**Станція 8 — Серце в манграх.** Елен має слабкість до мангрів. Із землі вони здаються неохайними, каже вона, але тримають берег, фільтрують мул, що його несуть річки, і дають прихисток малькам усієї лагуни. Західний берег Ґранд-Терр облямований ними, а біля Воха вони ховають найфотографованішу галявину Тихого океану: природну прогалину в мангровому лісі майже ідеальної форми серця, яку прославила аерофотографія на обкладинці книжки про Землю, побачену з неба.\n\nЖоель повільно кружляє довкола на висоті, з якої форму видно найкраще. Елен-науковиця занотовує солончак, межу рослинності й стан краю мангрів. А тоді робить ту саму фотографію, що й усі.\n\n*Навігація:* від Кумака летіть на південний схід уздовж західного берега, мангри й лагуна праворуч, зробіть коло над Серцем Вох, тоді продовжуйте до Коне. Для серця тримайте 1500 футів — вище форму видно гірше. Смуга Коне з покриттям лежить на прибережній рівнині."
+      }
+    },
+    {
+      "from": "NWWD",
+      "to": "NWWB",
+      "via": [
+        {
+          "name": { "en": "La Roche Percée, Bourail", "uk": "Ла-Рош-Персе, Бурай" },
+          "lat": -21.606,
+          "lon": 165.465
+        }
+      ],
+      "briefing": {
+        "en": "**Station 9 — Turtle tracks.** At Bourail the coast changes again. Here the barrier reef comes close to the shore, and the surf breaks right in front of the beaches; at the mouth of the Néra river stands La Roche Percée, a headland of rock pierced by an arch, and next to it the beach where loggerhead turtles come ashore to lay their eggs in the warm season.\n\nThis is the station Hélène cares about most. Early in the morning, before the wind smooths the sand, the tracks of the night's nesting turtles are still visible from the air as fine lines from the water to the dunes. She counts them with her face almost pressed to the open door while Joël flies slowly along the beach at a respectful height, so as not to disturb anyone.\n\n*Navigation:* depart Koné south-east along the coastal plain, with the mountains of the central chain on your left, to the coast at Bourail and La Roche Percée, then turn west to Bourail airfield at Poé. Cruise 2,000 ft. The runway is short (about 800 m) and paved, close to the beach.",
+        "uk": "**Станція 9 — Черепашачі сліди.** У Бураї берег знову змінюється. Тут бар'єрний риф підходить близько до суходолу, і прибій розбивається просто перед пляжами; у гирлі річки Нера стоїть Ла-Рош-Персе — скелястий мис, пробитий аркою, а поруч пляж, куди в теплу пору виходять відкладати яйця логерхеди.\n\nЦя станція для Елен найважливіша. Рано-вранці, поки вітер не розгладив пісок, сліди нічних черепах ще видно з повітря — тонкі лінії від води до дюн. Вона рахує їх, мало не притулившись обличчям до відчинених дверей, а Жоель повільно летить уздовж пляжу на шанобливій висоті, щоб нікого не потурбувати.\n\n*Навігація:* від Коне летіть на південний схід прибережною рівниною, гори центрального хребта ліворуч, до берега біля Бураю й Ла-Рош-Персе, тоді поверніть на захід до аеродрому Бураю в По. Крейсерська висота 2000 футів. Смуга коротка (близько 800 м), з покриттям, неподалік пляжу."
+      }
+    },
+    {
+      "from": "NWWB",
+      "to": "XNW0003",
+      "via": [{ "airport": "NWWT", "action": "low-pass", "lat": -21.8197, "lon": 165.8608 }],
+      "briefing": {
+        "en": "**Station 10 — Over the chain.** To reach the east coast they must cross the central chain, the spine of mountains that runs the length of Grande Terre. Joël waits for the morning, before the clouds build up on the peaks, and follows the coast south-east first, past the cattle country of La Foa, where they make a low pass over the little airfield. Then he turns inland and climbs.\n\nThe mountains here are a surprise to Hélène, who has spent her life looking down at water. The soil is red and orange, the slopes are bare in places where the old nickel mines scraped them, and in the valleys grows a dense forest found nowhere else on Earth. On the far side, at Ouinné, a mining airstrip of packed earth lies beside a river mouth on the east coast.\n\n*Navigation:* depart Bourail south-east along the coast to La Foa and make a low pass, then turn east across the central chain through the lowest gap you can see, at least 4,500 ft, and descend to the east coast at Ouinné. Watch the clouds over the ridges. Ouinné's runway is unpaved; check the surface before landing.",
+        "uk": "**Станція 10 — Через хребет.** Щоб дістатися східного берега, треба перетнути центральний хребет — гірський кряж, що тягнеться вздовж усієї Ґранд-Терр. Жоель чекає ранку, поки на вершинах не наросли хмари, і спершу йде вздовж берега на південний схід, повз скотарський край Ла-Фоа, де вони проходять на малій висоті над маленьким аеродромом. Тоді повертає вглиб острова й набирає висоту.\n\nГори тут — несподіванка для Елен, що все життя дивилася згори на воду. Ґрунт червоний і помаранчевий, схили де-не-де голі там, де їх обдерли старі нікелеві копальні, а в долинах росте густий ліс, якого немає ніде більше на Землі. По той бік, в Уїнне, біля гирла річки на східному березі лежить ґрунтова смуга копальні.\n\n*Навігація:* від Бураю летіть уздовж берега на південний схід до Ла-Фоа й пройдіть над ним на малій висоті, тоді поверніть на схід через центральний хребет найнижчим проходом, який бачите, — щонайменше 4500 футів — і знижуйтеся до східного берега в Уїнне. Стежте за хмарами над хребтами. Смуга Уїнне ґрунтова; перед посадкою огляньте покриття."
+      }
+    },
+    {
+      "from": "XNW0003",
+      "to": "NWWX",
+      "via": [
+        {
+          "name": { "en": "Thio", "uk": "Тіо" },
+          "lat": -21.613,
+          "lon": 166.215
+        }
+      ],
+      "briefing": {
+        "en": "**Station 11 — The nickel town.** In 1864 the French engineer Jules Garnier found a green nickel ore in New Caledonia, and the mineral still bears his name: garnierite. Thio, on the east coast, became one of the first great mining towns of the island, and the mountains behind it still show the terraces cut into their red slopes. Joël's grandfather worked there as a young man; Joël points out the loading pier where the ore ships still tie up.\n\nHélène's interest is lower down: what the red soil does to the lagoon when it washes off the hills. She photographs the river mouths and the reef in front of them, and in the margin writes a question for her colleagues. Canala, a short hop up the coast, has a sheltered bay and a quiet airfield for the last night away from home.\n\n*Navigation:* depart Ouinné north-west along the east coast to Thio and its mining pier, then follow the coast to Canala Bay. Cruise 2,000 ft, staying seaward of the steep slopes. Canala's paved runway is under 1,000 m, with hills close by.",
+        "uk": "**Станція 11 — Нікелеве місто.** 1864 року французький інженер Жуль Гарньє знайшов у Новій Каледонії зелену нікелеву руду, і мінерал досі носить його ім'я — гарньєрит. Тіо на східному березі стало одним із перших великих шахтарських містечок острова, і гори за ним досі показують тераси, вирізані на червоних схилах. Жоелів дід працював там замолоду; Жоель показує причал, біля якого й досі стають рудовози.\n\nЕлен цікавить нижче: що червоний ґрунт робить із лагуною, коли змивається з пагорбів. Вона фотографує гирла річок і риф перед ними, а на полях записує питання для колег. Канала, за короткий скок угору берегом, має затишну затоку й тихий аеродром для останньої ночі поза домом.\n\n*Навігація:* від Уїнне летіть на північний захід уздовж східного берега до Тіо з його рудним причалом, тоді тримайтеся узбережжя до затоки Канала. Крейсерська висота 2000 футів, над морем, подалі від крутих схилів. Смуга Канали з покриттям коротша за 1000 м, пагорби поруч."
+      }
+    },
+    {
+      "from": "NWWX",
+      "to": "NWWM",
+      "via": [
+        { "airport": "NWWW", "action": "low-pass", "lat": -22.0164, "lon": 166.2161 },
+        {
+          "name": { "en": "Tjibaou Cultural Centre", "uk": "Культурний центр Чібау" },
+          "lat": -22.2547,
+          "lon": 166.4881
+        }
+      ],
+      "briefing": {
+        "en": "**Station 12 — Home with the count.** The last crossing of the chain takes them back to the west coast, to La Tontouta, the international airport, which began as an airfield of the Second World War when Nouméa was a great Allied base in the Pacific. Joël asks for a low pass along its long runway, the same way he finished his first solo flight years ago.\n\nThen the lagoon of Nouméa opens ahead, and on the Tina peninsula stand the tall curved wooden shells of the Tjibaou Cultural Centre, designed by Renzo Piano and opened in 1998, shaped like the great houses of Kanak tradition. Hélène closes her notebook: twelve stations, eight hundred photographs, and a lagoon in better shape than she feared. She will write the report next week. Tonight, she says, the coffee is on her.\n\n*Navigation:* depart Canala south-west across the central chain at least 4,000 ft, make a low pass at La Tontouta (ask for permission), then follow the coast south-east past Mont-Dore's lagoon to the Tjibaou Cultural Centre and land at Magenta. Cruise 2,000 ft over Nouméa's suburbs. Magenta lies in the city, with a busy circuit.",
+        "uk": "**Станція 12 — Додому з переписом.** Останній переліт через хребет повертає їх на західний берег, до Ла-Тонтути — міжнародного аеропорту, що постав як аеродром Другої світової, коли Нумеа була великою базою союзників у Тихому океані. Жоель просить дозволу пройти на малій висоті над її довгою смугою — так само, як років тому завершив свій перший самостійний політ.\n\nПотім попереду розкривається лагуна Нумеа, а на півострові Тіна стоять високі вигнуті дерев'яні оболонки Культурного центру Чібау, спроєктованого Ренцо Піано й відкритого 1998 року, — у формі великих хатин канацької традиції. Елен закриває нотатник: дванадцять станцій, вісімсот фотографій і лагуна в кращому стані, ніж вона боялася. Звіт вона напише наступного тижня. А сьогодні, каже вона, кава за її рахунок.\n\n*Навігація:* від Канали летіть на південний захід через центральний хребет щонайменше на 4000 футах, пройдіть на малій висоті над Ла-Тонтутою (попросіть дозволу), тоді тримайтеся берега на південний схід до Культурного центру Чібау й сідайте в Маженті. Над передмістями Нумеа 2000 футів. Мажента лежить у місті, коло там жваве."
+      }
+    }
+  ],
+  "sources": []
+}

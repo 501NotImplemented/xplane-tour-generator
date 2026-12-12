@@ -7,6 +7,7 @@
 //   dist/tray/           the tray helper, when it has been built (Windows)
 //   dist/ourairports/    the OurAirports snapshot (data/ourairports)
 //   dist/areas/          country and region outlines (data/areas)
+//   dist/world-tours/    the World VFR tours (data/world-tours)
 //   dist/plugin/         the X-Plane plugin, when it has been built (npm run plugin:build)
 //
 // CommonJS because Node's single-executable feature runs a CommonJS main script.
@@ -49,6 +50,11 @@ await cp(path.join(root, 'data', 'ourairports'), path.join(dist, 'ourairports'),
 });
 
 await cp(path.join(root, 'data', 'areas'), path.join(dist, 'areas'), {
+  recursive: true,
+  filter: (source) => !source.endsWith('.md'),
+});
+
+await cp(path.join(root, 'data', 'world-tours'), path.join(dist, 'world-tours'), {
   recursive: true,
   filter: (source) => !source.endsWith('.md'),
 });

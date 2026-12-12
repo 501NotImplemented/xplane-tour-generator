@@ -1,0 +1,172 @@
+{
+  "id": "world-vfr-um",
+  "countries": ["US", "UM"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Hawaii to Wake: The Clipper Mail — A Letter Run along the 1935 Ocean Airway",
+    "uk": "Від Гаваїв до Вейка: пошта «Кліпера» — лист у дорогу океанською трасою 1935 року"
+  },
+  "summary": {
+    "en": "In 1935 Pan American's China Clipper carried the first airmail across the Pacific by way of Hawaii, Midway and Wake. Ninety years on, a Honolulu pilot ferrying a turboprop to Wake takes a sack of schoolchildren's letters along the same airway: first through the Hawaiian islands, then out along the chain of the Northwestern Hawaiian Islands to Midway and across the empty ocean to Wake.",
+    "uk": "1935 року «Чайна Кліпер» компанії Pan American перевіз першу авіапошту через Тихий океан — через Гаваї, Мідвей і Вейк. Через дев'яносто років пілотеса з Гонолулу, яка переганяє турбогвинтовий літак на Вейк, бере мішок дитячих листів і летить тією самою трасою: спершу через Гавайські острови, далі вздовж ланцюга Північно-Західних Гавайських островів до Мідвею і через порожній океан до Вейка."
+  },
+  "story": {
+    "en": "Noelani Akana has a simple job on paper: deliver a single-engine turboprop from the Big Island to Wake Island, where a contractor is waiting for it. Then her niece's school in Honolulu hears about the trip. The class has been learning about the *China Clipper*, the Martin flying boat that left Alameda in California on 22 November 1935 under Captain Edwin Musick, with Fred Noonan as navigator, and reached Manila a week later after stops at Pearl Harbor, Midway, Wake and Guam. It carried more than a hundred thousand letters and opened the first air route across the Pacific.\n\nThe children want to do it again, on a small scale. They write letters to the few people who live and work on Midway and Wake — wildlife staff, mechanics, weather observers — and to each other, with drawings of albatrosses and flying boats. Every envelope is to be stamped with a home-made postmark at each island where the aircraft lands.\n\nNoelani agrees, and then looks at the map. A flying boat could alight in any lagoon; her aeroplane needs runways and fuel. So she plans the route in two halves. First a tour of the main islands, from the volcanoes of Hawaii to the cliffs of Molokai, the harbour where the Clipper landed and the green mountains of Kauai. Then the long road north-west: past Nihoa and Necker to the runway on Tern Island at French Frigate Shoals, along the chain of reefs and bird islands to Midway, and finally the longest leg of all, more than a thousand miles of ocean to Wake.\n\nEach leg is a postmark in the children's book. Fly them in order, read Noelani's notes in the briefings, and deliver the mail.",
+    "uk": "На папері в Ноелані Акани просте завдання: перегнати однодвигунний турбогвинтовий літак із Великого острова на Вейк, де на нього чекає підрядник. Аж тут про переліт дізнається школа її племінниці в Гонолулу. Клас саме вивчав «Чайна Кліпер» — летючий човен «Мартін», що 22 листопада 1935 року вилетів з Аламіди в Каліфорнії під командою капітана Едвіна М'юзіка, зі штурманом Фредом Нунаном, і за тиждень дістався Маніли, сідаючи в Перл-Гарборі, на Мідвеї, Вейку й Гуамі. Він віз понад сто тисяч листів і відкрив першу повітряну трасу через Тихий океан.\n\nДіти хочуть повторити це — у малому масштабі. Вони пишуть листи тим небагатьом, хто живе й працює на Мідвеї та Вейку, — працівникам заповідника, механікам, метеоспостерігачам — і одне одному, з малюнками альбатросів і летючих човнів. Кожен конверт мають проштемпелювати саморобним штемпелем на кожному острові, де сяде літак.\n\nНоелані погоджується, а тоді дивиться на карту. Летючий човен міг сісти в будь-якій лагуні; її літакові потрібні смуги й пальне. Тож вона ділить маршрут на дві половини. Спершу — головні острови: від вулканів Гаваїв до скель Молокаї, гавані, де сідав «Кліпер», і зелених гір Кауаї. Потім — довга дорога на північний захід: повз Ніхоа й Некер до смуги на острові Терн у рифах Френч-Фрігат, уздовж ланцюга рифів і пташиних островів до Мідвею і, нарешті, найдовший етап — понад тисячу миль океану до Вейка.\n\nКожен етап — штемпель у дитячій книжці. Пролетіть їх по черзі, читайте нотатки Ноелані в брифінгах і доставте пошту."
+  },
+  "legs": [
+    {
+      "from": "PHKO",
+      "to": "PHTO",
+      "via": [
+        {
+          "name": {
+            "en": "Hawaiʻi Volcanoes National Park",
+            "uk": "Національний парк «Гавайські вулкани»"
+          },
+          "lat": 19.4008,
+          "lon": -155.1236,
+          "q": "Q205952"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 1 — Fire island.** The aircraft waits at Kona, on the dry lava coast of the Big Island, and Noelani's first postmark is a volcano drawn by her niece. Before she heads out to sea she wants the children's letters to see where the islands come from: Kīlauea, one of the most active volcanoes on Earth, inside Hawaiʻi Volcanoes National Park. On a clear day the steam rises from the crater and the black lava fields run down to the sea.\n\nThe leg ends on the wet side of the island, at Hilo, where the clouds of the trade wind meet the slopes and the forest is green to the shore.\n\n*Navigation:* depart Kona southbound along the coast, then cross the saddle south of Mauna Loa towards Kīlauea, staying well clear of the high ground. Keep at least 1,500 ft above the park and respect its overflight rules; do not fly through volcanic plumes. Continue north-east down to Hilo Bay at 4,500 ft. Hilo has a long runway, but showers are frequent; expect rain on the approach.",
+        "uk": "**Штемпель 1 — Вогняний острів.** Літак чекає в Коні, на сухому лавовому узбережжі Великого острова, і перший штемпель Ноелані — вулкан, намальований її племінницею. Перш ніж вирушити в море, вона хоче, щоб дитячі листи побачили, звідки беруться острови: Кілауеа, один із найактивніших вулканів Землі, у Національному парку «Гавайські вулкани». У ясний день над кратером здіймається пара, а чорні лавові поля збігають до моря.\n\nЕтап закінчується на вологому боці острова, в Гіло, де хмари пасату впираються в схили, а ліс зелений до самого берега.\n\n*Навігація:* з Кони на південь уздовж узбережжя, далі через сідловину на південь від Мауна-Лоа до Кілауеа, тримаючись подалі від височин. Над парком — не нижче 1500 футів, дотримуйтеся правил прольоту над ним; не входьте у вулканічні шлейфи. Далі на північний схід, знижуючись до затоки Гіло, на 4500 футах. У Гіло довга смуга, але зливи тут часті; чекайте дощу на заході на посадку."
+      }
+    },
+    {
+      "from": "PHTO",
+      "to": "PHHN",
+      "via": [{ "airport": "PHUP", "action": "low-pass", "lat": 20.2652, "lon": -155.8599 }],
+      "briefing": {
+        "en": "**Postmark 2 — The quiet grave.** Up the Hāmākua coast, past waterfalls dropping straight into the sea and the deep valley of Waipiʻo, Noelani flies a low pass over Upolu at the northern tip of the island, in North Kohala, the land where Kamehameha I, who united the islands, was born.\n\nAcross the channel lies Maui and the village of Hāna. Near it, at Kīpahulu, Charles Lindbergh is buried in a small churchyard above the sea. The man who flew the Atlantic alone in 1927 chose to spend his last years here and died in 1974. The children have drawn the *Spirit of St. Louis* on the second postmark.\n\n*Navigation:* from Hilo follow the Hāmākua coast north-west at 2,000 ft, keeping Mauna Kea's slopes on your left, and fly a low pass along Upolu's runway. Then cross the ʻAlenuihāhā Channel, about 30 NM of often rough air and strong wind, at 4,500 ft. Hāna's airport lies on the coast north of the village, with Haleakalā's slopes rising behind; expect gusty trade winds and turbulence.",
+        "uk": "**Штемпель 2 — Тиха могила.** Уздовж узбережжя Гамакуа, повз водоспади, що падають просто в море, і глибоку долину Вайпіо, Ноелані проходить на низькій висоті над Уполу на північному краю острова — у Північній Когалі, землі, де народився Камехамеха I, об'єднавець островів.\n\nЗа протокою лежить Мауї й село Гана. Неподалік, у Кіпагулу, на невеликому цвинтарі над морем похований Чарлз Ліндберг. Людина, що 1927 року сама перелетіла Атлантику, обрала це місце для останніх років життя й померла тут 1974 року. На другому штемпелі діти намалювали «Спірит оф Сент-Луїс».\n\n*Навігація:* з Гіло на північний захід уздовж узбережжя Гамакуа на 2000 футах, схили Мауна-Кеа ліворуч; пройдіть низько над смугою Уполу. Далі через протоку Аленуїгага — близько 30 миль, часто з сильним вітром і бовтанкою — на 4500 футах. Аеропорт Гани — на узбережжі на північ від села, за ним здіймаються схили Халеакали; чекайте поривчастого пасату й турбулентності."
+      }
+    },
+    {
+      "from": "PHHN",
+      "to": "PHNY",
+      "via": [{ "airport": "PHOG", "action": "low-pass", "lat": 20.8986, "lon": -156.4305 }],
+      "briefing": {
+        "en": "**Postmark 3 — The pineapple island.** The road to Hāna is famous for its bends, and from the air Noelani can count them: hundreds of curves and narrow bridges along a coast of rainforest and waterfalls. She follows it west to the flat isthmus of central Maui and asks Kahului tower for a low approach, so the children's letters can say they visited Maui's main airport.\n\nThen across to Lānaʻi, the small island that James Dole's company bought in 1922 and turned into the largest pineapple plantation in the world. The pineapples are gone now, but the town still stands among its tall pines in the middle of the island.\n\n*Navigation:* from Hāna follow the north coast of Maui west at 2,500 ft, then make a low approach at Kahului as cleared by ATC. Cross the isthmus south-west, pass the West Maui Mountains on your right and cross the ʻAuʻau Channel to Lānaʻi at 3,500 ft. The airport lies on the plateau south-west of Lānaʻi City, at about 1,300 ft elevation.",
+        "uk": "**Штемпель 3 — Ананасовий острів.** Дорога до Гани славиться своїми поворотами, і з повітря Ноелані може їх порахувати: сотні вигинів і вузьких мостів уздовж узбережжя з дощовим лісом і водоспадами. Вона йде нею на захід до плаского перешийка в центрі Мауї й просить у вежі Кахулуї низький прохід, щоб дитячі листи могли сказати, що побували в головному аеропорту Мауї.\n\nДалі — на Ланаї, невеликий острів, який компанія Джеймса Доула купила 1922 року й перетворила на найбільшу ананасову плантацію у світі. Ананасів уже немає, але містечко й досі стоїть серед високих сосен посеред острова.\n\n*Навігація:* з Гани на захід уздовж північного узбережжя Мауї на 2500 футах, далі низький прохід у Кахулуї з дозволу диспетчера. Перетніть перешийок на південний захід, гори Західного Мауї праворуч, і через протоку Ауау до Ланаї на 3500 футах. Аеропорт — на плато на південний захід від Ланаї-Сіті, на висоті близько 1300 футів."
+      }
+    },
+    {
+      "from": "PHNY",
+      "to": "PHLU",
+      "via": [
+        {
+          "name": { "en": "Oloʻupena Falls", "uk": "Водоспад Олоупена" },
+          "lat": 21.1558,
+          "lon": -156.8567,
+          "q": "Q38305"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 4 — The highest cliffs.** The north coast of Molokaʻi is a wall: sea cliffs that rise more than a thousand metres straight out of the ocean, cut by hanging valleys and ribbons of water. Oloʻupena Falls, dropping down the cliff face in several steps, is counted among the tallest waterfalls in the world. Noelani flies along the wall at a respectful distance.\n\nBelow the cliffs, on a flat peninsula, lies Kalaupapa. For a century people with leprosy were sent here, cut off from the rest of the islands. Father Damien, a Belgian priest, came in 1873 to care for them and died here in 1889; he was made a saint in 2009. The settlement is now a national historical park.\n\n*Navigation:* from Lānaʻi fly north across the Kalohi Channel and round the east end of Molokaʻi to the north coast at 2,500 ft. Fly west along the cliffs, keeping well offshore, past Oloʻupena Falls. Kalaupapa's strip lies at the tip of the peninsula; it is short, with the sea on three sides and the cliffs behind. Visits need a permit; downdrafts off the cliffs are common.",
+        "uk": "**Штемпель 4 — Найвищі скелі.** Північне узбережжя Молокаї — це стіна: морські скелі, що здіймаються з океану понад на тисячу метрів, порізані висячими долинами й стрічками води. Водоспад Олоупена, що спадає по скелі кількома уступами, вважають одним із найвищих у світі. Ноелані летить уздовж стіни на шанобливій відстані.\n\nПід скелями, на пласкому півострові, лежить Калаупапа. Ціле століття сюди відсилали хворих на проказу, відрізаних від решти островів. Отець Дам'ян, бельгійський священник, прибув сюди 1873 року, щоб доглядати їх, і помер тут 1889 року; 2009 року його проголосили святим. Нині поселення — національний історичний парк.\n\n*Навігація:* з Ланаї на північ через протоку Калогі, довкола східного краю Молокаї до північного узбережжя на 2500 футах. Летіть на захід уздовж скель, тримаючись далеко від берега, повз водоспад Олоупена. Смуга Калаупапи — на краю півострова; вона коротка, море з трьох боків, скелі позаду. Для відвідин потрібен дозвіл; низхідні потоки зі скель тут звичні."
+      }
+    },
+    {
+      "from": "PHLU",
+      "to": "PHJR",
+      "via": [
+        { "airport": "PHMK", "action": "low-pass", "lat": 21.1529, "lon": -157.0963 },
+        {
+          "name": { "en": "Ford Island, Pearl Harbor", "uk": "Острів Форд, Перл-Гарбор" },
+          "lat": 21.3639,
+          "lon": -157.9603,
+          "q": "Q2485027"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 5 — Where the Clipper landed.** This is the postmark the children care about most. In November 1935 the *China Clipper* alighted at Pearl Harbor, beside the Pan American base on the Pearl City peninsula, and Honolulu crowds came out to see the great flying boat. Six years later, on 7 December 1941, the same harbour around Ford Island was the target of the Japanese attack that brought the United States into the Second World War. Today the memorials stand on the water.\n\nNoelani flies past at a respectful height and lands at Kalaeloa, the former Naval Air Station Barbers Point, where the class is waiting on the apron with the postmark stamp.\n\n*Navigation:* from Kalaupapa climb over the Molokaʻi plain and make a low pass at Molokaʻi airport, then cross the Kaiwi Channel west to Oʻahu at 3,500 ft. Contact Honolulu early: the harbour lies under busy airspace. Pass Pearl Harbor as cleared and continue west to Kalaeloa. The airfield is large, with long runways; follow its tower's instructions and keep clear of Honolulu's arrival paths.",
+        "uk": "**Штемпель 5 — Там, де сідав «Кліпер».** Цей штемпель для дітей найважливіший. У листопаді 1935 року «Чайна Кліпер» сів на воду в Перл-Гарборі, біля бази Pan American на півострові Перл-Сіті, і натовпи з Гонолулу вийшли подивитися на величезний летючий човен. За шість років, 7 грудня 1941 року, та сама гавань довкола острова Форд стала ціллю японського нападу, що втягнув Сполучені Штати в Другу світову війну. Нині меморіали стоять просто на воді.\n\nНоелані пролітає повз на шанобливій висоті й сідає в Калаелоа — колишній морській авіабазі Барберс-Пойнт, де на пероні вже чекає клас зі штемпелем.\n\n*Навігація:* з Калаупапи наберіть висоту над рівниною Молокаї й пройдіть низько над аеропортом Молокаї, далі на захід через протоку Каїві до Оаху на 3500 футах. Зв'яжіться з Гонолулу заздалегідь: гавань лежить під жвавим повітряним простором. Пройдіть Перл-Гарбор, як дозволить диспетчер, і далі на захід до Калаелоа. Аеродром великий, із довгими смугами; виконуйте вказівки вежі й тримайтеся осторонь траєкторій прибуття Гонолулу."
+      }
+    },
+    {
+      "from": "PHJR",
+      "to": "PHLI",
+      "via": [{ "airport": "PHDH", "action": "low-pass", "lat": 21.5795, "lon": -158.1973 }],
+      "briefing": {
+        "en": "**Postmark 6 — The garden island.** Oʻahu has its own place in Pacific flying. In 1927 Army fliers Lester Maitland and Albert Hegenberger made the first flight from California to Hawaii, landing at Wheeler Field in the middle of the island, and in January 1935, from the same field, Amelia Earhart took off to become the first person to fly solo from Hawaii to California. Noelani passes the central plain and flies a low pass over Dillingham, the glider field on the North Shore.\n\nThen out over the Kaʻieʻie Waho Channel to Kauaʻi, the oldest and greenest of the main islands, whose central peak Waiʻaleʻale is one of the wettest places on Earth.\n\n*Navigation:* from Kalaeloa fly north-west along the Waiʻanae coast at 2,000 ft, round Kaʻena Point and make a low pass at Dillingham, watching for gliders, tow planes and parachutists. Then cross about 65 NM of open water north-west to Kauaʻi at 4,500 ft. Līhuʻe lies on the east coast; the mountains of the interior are often in cloud, so stay on the coastal side.",
+        "uk": "**Штемпель 6 — Острів-сад.** Оаху має своє місце в історії тихоокеанських польотів. 1927 року армійські льотчики Лестер Мейтленд і Альберт Гегенбергер здійснили перший переліт із Каліфорнії на Гаваї й сіли на Вілер-Філд посеред острова, а в січні 1935 року з того самого аеродрому злетіла Амелія Ергарт, щоб першою самотужки перелетіти з Гаваїв до Каліфорнії. Ноелані минає центральну рівнину й проходить на низькій висоті над Ділінгемом — планерним аеродромом на Північному березі.\n\nДалі — над протокою Каїеіе-Вахо до Кауаї, найстарішого й найзеленішого з головних островів, чия центральна вершина Ваїалеале — одне з найдощовіших місць на Землі.\n\n*Навігація:* з Калаелоа на північний захід уздовж узбережжя Ваянае на 2000 футах, обійдіть мис Каєна й пройдіть низько над Ділінгемом, стежачи за планерами, буксирувальниками й парашутистами. Далі близько 65 миль відкритої води на північний захід до Кауаї на 4500 футах. Ліхуе — на східному узбережжі; гори в глибині острова часто в хмарах, тож тримайтеся прибережного боку."
+      }
+    },
+    {
+      "from": "PHLI",
+      "to": "PHFS",
+      "via": [
+        {
+          "name": { "en": "Lehua", "uk": "Легуа" },
+          "lat": 22.02,
+          "lon": -160.0975,
+          "q": "Q1789871"
+        },
+        {
+          "name": { "en": "Nihoa", "uk": "Ніхоа" },
+          "lat": 23.0606,
+          "lon": -161.9219,
+          "q": "Q843411"
+        },
+        {
+          "name": { "en": "Necker Island (Mokumanamana)", "uk": "Острів Некер (Мокуманамана)" },
+          "lat": 23.575,
+          "lon": -164.7003,
+          "q": "Q853419"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 7 — The ancestors' islands.** Beyond Kauaʻi and Niʻihau the Hawaiian chain goes on for more than a thousand miles: older islands worn down by the sea to rocks, reefs and atolls. Today they form Papahānaumokuākea, one of the largest marine protected areas in the world and a UNESCO World Heritage Site. Nihoa, a steep remnant of a volcano, and Necker, a low ridge of rock, still carry the stone terraces and shrines of the Native Hawaiians who sailed here long ago.\n\nThe leg ends at French Frigate Shoals, named after the two French frigates of La Pérouse that almost ran aground here in 1786. On little Tern Island a runway was built during the Second World War.\n\n*Navigation:* from Līhuʻe fly west past the crescent islet of Lehua off Niʻihau, then north-west over about 120 NM of sea to Nihoa and 155 NM on to Necker. Do not descend below 1,500 ft near the islands; they are protected wildlife areas, and landing is allowed only with a permit. Cruise FL100 or as filed. Tern Island's strip is short, unpaved and surrounded by water; expect birds on and above it.",
+        "uk": "**Штемпель 7 — Острови предків.** За Кауаї й Ніїхау Гавайський ланцюг тягнеться ще понад тисячу миль: старші острови, сточені морем до скель, рифів і атолів. Нині це Папаханаумокуакеа — одна з найбільших морських заповідних зон у світі й пам'ятка Світової спадщини ЮНЕСКО. Ніхоа — крутий залишок вулкана — і Некер — низький скелястий гребінь — досі зберігають кам'яні тераси й святилища корінних гавайців, які колись припливали сюди.\n\nЕтап закінчується на рифах Френч-Фрігат, названих на честь двох французьких фрегатів Лаперуза, що 1786 року мало не сіли тут на мілину. На маленькому острові Терн під час Другої світової війни збудували злітну смугу.\n\n*Навігація:* з Ліхуе на захід повз острівець-півмісяць Легуа біля Ніїхау, далі на північний захід близько 120 миль над морем до Ніхоа і ще 155 миль до Некера. Біля островів не знижуйтеся нижче 1500 футів: це заповідні території, а посадка дозволена лише з дозволом. Крейсерський ешелон FL100 або за планом. Смуга на Терні коротка, ґрунтова й оточена водою; чекайте птахів на ній і над нею."
+      }
+    },
+    {
+      "from": "PHFS",
+      "to": "PMDY",
+      "via": [
+        {
+          "name": { "en": "Gardner Pinnacles", "uk": "Скелі Гарднер" },
+          "lat": 24.999,
+          "lon": -167.9989,
+          "q": "Q1494164"
+        },
+        {
+          "name": { "en": "Laysan", "uk": "Лайсан" },
+          "lat": 25.77,
+          "lon": -171.7375,
+          "q": "Q34720"
+        },
+        {
+          "name": { "en": "Lisianski Island", "uk": "Острів Лисянського" },
+          "lat": 26.0642,
+          "lon": -173.9656,
+          "q": "Q661708"
+        }
+      ],
+      "briefing": {
+        "en": "**Postmark 8 — Albatross country.** A long day over a string of tiny islands. The Gardner Pinnacles are two bare rocks white with birds. Laysan, a low island around a salty lake, is home to the rare Laysan duck and to huge colonies of albatrosses. Lisianski is named after the captain of the sloop *Neva*, Yuri Lisianski, born in Nizhyn in Ukraine, who ran aground on its reef in 1805 during a voyage around the world. Noelani's niece, whose class wrote a letter about him, insisted on this point.\n\nMidway at last: an atoll of two islands where Pan American built a base for its Clippers in 1935, and where the Battle of Midway turned the war in the Pacific in June 1942. Now it is a wildlife refuge, home to the largest Laysan albatross colony in the world.\n\n*Navigation:* fly north-west from Tern Island past Gardner Pinnacles (115 NM), Laysan (210 NM further) and Lisianski (120 NM), then about 220 NM to Midway. Stay above 1,500 ft near the islands. Cruise FL100 or as filed. Landing at Midway needs prior permission; albatrosses nest beside the runway, so watch for birds on short final.",
+        "uk": "**Штемпель 8 — Країна альбатросів.** Довгий день над низкою крихітних островів. Скелі Гарднер — дві голі брили, білі від птахів. Лайсан — низький острів довкола солоного озера — дім рідкісної лайсанської качки й величезних колоній альбатросів. Острів Лисянського названо на честь капітана шлюпа «Нева» Юрія Лисянського, уродженця Ніжина, який 1805 року під час навколосвітнього плавання сів тут на риф. На цьому пункті наполягла племінниця Ноелані: її клас написав про нього листа.\n\nНарешті Мідвей — атол із двох островів, де 1935 року Pan American збудувала базу для своїх «Кліперів» і де в червні 1942 року битва за Мідвей переломила хід війни на Тихому океані. Нині це заповідник, дім найбільшої у світі колонії лайсанських альбатросів.\n\n*Навігація:* з Терна на північний захід повз скелі Гарднер (115 миль), Лайсан (ще 210 миль) і острів Лисянського (120 миль), далі близько 220 миль до Мідвею. Біля островів тримайтеся вище 1500 футів. Крейсерський ешелон FL100 або за планом. Посадка на Мідвеї — лише з попереднім дозволом; альбатроси гніздяться біля самої смуги, тож на короткій прямій стежте за птахами."
+      }
+    },
+    {
+      "from": "PMDY",
+      "to": "PWAK",
+      "via": [{ "airport": "PM64", "action": "low-pass", "lat": 28.3914, "lon": -178.2922 }],
+      "briefing": {
+        "en": "**Postmark 9 — The last island.** The children's letters for Midway stay behind with the refuge staff, and the rest go on to Wake. Noelani passes Kure first, the last atoll of the Hawaiian chain, with its abandoned runway, and then crosses the 180th meridian: she leaves on one day and arrives on the next.\n\nThe leg is more than a thousand miles of ocean without a single island, the same stretch the *China Clipper* flew in 1935. On Wake, Pan American built a base and a small hotel for its passengers on Peale Island, and in December 1941 the atoll was the scene of a hard-fought battle. Noelani lands on the long runway, hands the mail sack to the station manager, and stamps the last postmark: a flying boat over three small islands.\n\n*Navigation:* from Midway fly west-north-west 50 NM to Kure and make a low pass over its closed strip without landing, then turn west-south-west for Wake, about 990 NM of open ocean. This is a long-range leg: file a flight plan, carry survival equipment, plan fuel with generous reserves and check the winds aloft. Cruise FL200 or as filed. Wake is military-controlled and needs prior permission; the runway lies along the south side of the atoll.",
+        "uk": "**Штемпель 9 — Останній острів.** Листи для Мідвею лишаються з працівниками заповідника, решта летить далі, на Вейк. Ноелані спершу минає Кур — останній атол Гавайського ланцюга з покинутою смугою, — а тоді перетинає 180-й меридіан: вилітає одного дня, а прибуває наступного.\n\nЕтап — понад тисячу миль океану без жодного острова, той самий відрізок, що його «Чайна Кліпер» пролетів 1935 року. На Вейку, на острові Піл, Pan American збудувала базу й невеликий готель для пасажирів, а в грудні 1941 року атол став ареною запеклого бою. Ноелані сідає на довгу смугу, передає мішок із поштою начальникові станції й ставить останній штемпель: летючий човен над трьома маленькими островами.\n\n*Навігація:* з Мідвею на захід-північний захід 50 миль до Куру, пройдіть низько над закритою смугою без посадки, далі курс на захід-південний захід до Вейка — близько 990 миль відкритого океану. Це далекий етап: подайте план польоту, візьміть рятувальне спорядження, розрахуйте паливо з великим запасом і перевірте вітер на висоті. Крейсерський ешелон FL200 або за планом. Вейк перебуває під військовим контролем, потрібен попередній дозвіл; смуга тягнеться вздовж південного боку атолу."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/China_Clipper",
+    "https://en.wikipedia.org/wiki/Papah%C4%81naumoku%C4%81kea_Marine_National_Monument",
+    "https://en.wikipedia.org/wiki/French_Frigate_Shoals",
+    "https://en.wikipedia.org/wiki/Yuri_Lisyansky",
+    "https://en.wikipedia.org/wiki/Father_Damien"
+  ]
+}

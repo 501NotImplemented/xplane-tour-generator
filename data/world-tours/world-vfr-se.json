@@ -1,0 +1,257 @@
+{
+  "id": "world-vfr-se",
+  "countries": ["SE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Sweden: Flying with the Wild Geese",
+    "uk": "Швеція: Політ із дикими гусьми"
+  },
+  "summary": {
+    "en": "A grandmother and her ten-year-old grandson follow the spring migration of the wild geese from Skåne to Lapland, reading Selma Lagerlöf's Nils Holgersson aloud at every stop. Fifteen legs over castles, islands, great lakes and the High Coast to the Arctic Circle at Jokkmokk.",
+    "uk": "Бабуся та її десятирічний онук летять услід за весняним перельотом диких гусей зі Сконе до Лапландії й на кожній зупинці читають уголос «Нільса Гольгерссона» Сельми Лагерлеф. П'ятнадцять етапів над замками, островами, великими озерами й Високим берегом — аж до Полярного кола в Йокмокку."
+  },
+  "story": {
+    "en": "Every April the grey geese pass over Ingrid Lind's farm near Höganäs, calling as they go north. Ingrid flew for forty years before she retired to the coast of Skåne, and every April her grandson Leo asks the same question: where are they going?\n\nThis year she answers it properly. In 1906 and 1907 Selma Lagerlöf published *The Wonderful Adventures of Nils*, a book written as a geography reader for Swedish schools. Nils Holgersson, a lazy farm boy from Västra Vemmenhög in Skåne, is shrunk by a tomte and carried off on the back of Morten, the farm's white gander, who joins a flock of wild geese led by old Akka from Kebnekaise. Through one spring and summer the boy sees the whole country from above, and learns to be kind on the way. Three years later, in 1909, Lagerlöf became the first woman to receive the Nobel Prize in Literature.\n\nIngrid's high-wing four-seater is white, so Leo names it *Morten* before the engine is even started. The plan is simple: fly north with the geese, land wherever the book lands, and read the matching chapter aloud on the wing while the fuel truck comes. From the crane dance at Kullaberg and the rats of Glimmingehus, over the naval city of Karlskrona, the islands of Öland and Gotland, the castle lakes of Östergötland, Stockholm, the copper mountain of Falun and the forests of Norrland, the route climbs the map until the farms give way to Lapland.\n\nEach leg is a chapter. Watch for the real geese below you, fly the coasts and lakes that Nils saw from Morten's back, and bring Leo to the Arctic Circle before the summer comes.",
+    "uk": "Щоквітня сірі гуси пролітають над садибою Інгрід Лінд біля Гоганеса й перегукуються, тягнучи на північ. Інгрід сорок років літала, перш ніж осіла на узбережжі Сконе, і щоквітня її онук Лео питає одне й те саме: куди вони летять?\n\nЦього року вона відповідає по-справжньому. У 1906–1907 роках Сельма Лагерлеф видала «Чудесну мандрівку Нільса Гольгерссона по Швеції» — книжку, написану як підручник географії для шведських шкіл. Нільса, ледачого хлопця з хутора у Вестра-Веммінгеге в Сконе, домовик-томте зменшує до розміру пальця, і хлопця забирає на спині Мортен — білий хутірський гусак, що пристає до зграї диких гусей на чолі зі старою Аккою з Кебнекайсе. За одну весну й одне літо хлопець бачить згори всю країну й дорогою вчиться доброти. А 1909 року Лагерлеф стала першою жінкою, що отримала Нобелівську премію з літератури.\n\nВисокоплан Інгрід — білий, тож Лео охрещує його «Мортеном», ще до того як запустили двигун. План простий: летіти на північ разом із гусьми, сідати там, де сідає книжка, і читати вголос відповідний розділ, сидячи на крилі, поки під'їжджає паливозаправник. Від танцю журавлів на Куллабергу й щурів Глімінгегуса, над морським містом Карлскруною, островами Еланд і Готланд, замковими озерами Естерйотланду, Стокгольмом, мідною горою Фалуна й лісами Норрланду маршрут піднімається мапою, аж поки хутори не поступляться Лапландії.\n\nКожен етап — розділ. Шукайте внизу справжніх гусей, летіть уздовж берегів і озер, які Нільс бачив зі спини Мортена, і доправте Лео до Полярного кола, перш ніж настане літо."
+  },
+  "legs": [
+    {
+      "from": "ESMH",
+      "to": "ESTO",
+      "via": [
+        {
+          "name": { "en": "Kullen Lighthouse, Kullaberg", "uk": "Маяк Куллен, Куллаберг" },
+          "lat": 56.3017,
+          "lon": 12.4528
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 1 — The crane dance.** Leo reads the first pages before take-off: Nils, too lazy for church, mocks the tomte and wakes up the size of a thumb. Then the geese fly over, Morten the gander tries to follow them, and Nils, clinging to his neck, is gone. In the book the animals of Skåne gather every spring on Kullaberg, the rocky headland just north of Höganäs, to watch the great crane dance. Ingrid starts the journey there, with a turn around the lighthouse at the tip, and then crosses Skåne towards Nils's home country in the south-east.\n\n*Navigation:* depart Höganäs north-west to the Kullen lighthouse on the tip of the Kullaberg peninsula, then turn south-east across the farmland of Skåne, passing well clear of Helsingborg and Lund. Cruise 2,000 ft. Tommelilla is a grass strip in flat fields; look for it east of the town.",
+        "uk": "**Розділ 1 — Танець журавлів.** Перші сторінки Лео читає ще до зльоту: Нільс, якому лінь іти до церкви, глузує з томте й прокидається завбільшки з палець. Аж ось над хутором пролітають гуси, гусак Мортен кидається за ними, а Нільс, учепившись йому в шию, зникає разом із ним. У книжці звірі Сконе щовесни сходяться на Куллаберг — скелястий мис просто на північ від Гоганеса, — щоб подивитися на великий танець журавлів. Звідти Інгрід і починає мандрівку: коло над маяком на самому краю мису, а тоді — через усе Сконе до рідних країв Нільса на південному сході.\n\n*Навігація:* після зльоту з Гоганеса беріть на північний захід, до маяка Куллен на краю півострова Куллаберг, тоді поверніть на південний схід над полями Сконе, тримаючись подалі від Гельсінгборга й Лунда. Крейсерська висота 2000 футів. Томмелілла — ґрунтова смуга серед рівних полів; шукайте її на схід від містечка."
+      }
+    },
+    {
+      "from": "ESTO",
+      "to": "ESDF",
+      "via": [
+        {
+          "name": { "en": "Glimmingehus", "uk": "Замок Глімінгегус" },
+          "lat": 55.5008,
+          "lon": 14.2308,
+          "q": "Q1531449"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 2 — The rats of Glimmingehus.** A few miles east of Tommelilla stands Glimmingehus, a stone tower house begun in 1499 and still the best-preserved medieval castle in Scandinavia. In the book an army of grey rats marches on the castle to drive out the old black rats, and Nils saves it by playing a magic pipe and leading the whole army away behind him. Leo insists on circling it twice, \"to make sure the rats are gone\".\n\nThen the flock turns north-east into Blekinge, the land of small hills, oak woods and a coast broken into a thousand islands.\n\n*Navigation:* fly east to Glimmingehus near the coast south of Simrishamn, then turn north-east along the Hanö Bay coast past Åhus and Sölvesborg. Cruise 2,000 ft. Ronneby is a busy military and civil airport; call early, and expect the runway north of the town.",
+        "uk": "**Розділ 2 — Щурі Глімінгегуса.** За кілька миль на схід від Томмелілли стоїть Глімінгегус — кам'яний замок-вежа, закладений 1499 року і досі найкраще збережений середньовічний замок Скандинавії. У книжці армія сірих щурів іде на замок, щоб вигнати звідти старих чорних, і Нільс рятує його: грає на чарівній дудочці й виводить за собою все щуряче військо. Лео вимагає облетіти замок двічі — «щоб точно переконатися, що щурів нема».\n\nДалі зграя повертає на північний схід, до Блекінге — краю невисоких пагорбів, дубових гаїв і берега, розсипаного на тисячу островів.\n\n*Навігація:* летіть на схід до Глімінгегуса біля узбережжя на південь від Сімрисгамна, тоді поверніть на північний схід уздовж затоки Гане повз Огус і Сельвесборг. Крейсерська висота 2000 футів. Роннебю — жвавий військово-цивільний аеропорт; виходьте на зв'язок заздалегідь, смуга — на північ від міста."
+      }
+    },
+    {
+      "from": "ESDF",
+      "to": "ESMQ",
+      "via": [
+        {
+          "name": { "en": "Karlskrona naval port", "uk": "Військовий порт Карлскруна" },
+          "lat": 56.1612,
+          "lon": 15.5869
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 3 — The statue that walked.** Karlskrona was built on its islands in the 1680s as the base of the Swedish navy, and today the naval port is a UNESCO World Heritage Site. In the book's most frightening night, Nils makes fun of the bronze statue of King Charles XI in the main square, and the king climbs down from his pedestal and chases him through the moonlit streets. Nils is saved by Rosenbom, the old wooden figure of a boatswain outside the Admiralty Church, who hides him under his hat.\n\nIngrid lets Leo find the church tower from the air, then follows the coast north to Kalmar.\n\n*Navigation:* from Ronneby fly south-east to Karlskrona and its islands, then follow the coast of the Kalmar Strait north-east, with Öland's long low shape off the right wing. Cruise 2,000 ft, at least 1,500 ft above the town. Kalmar has a long paved runway west of the city.",
+        "uk": "**Розділ 3 — Статуя, що ходила.** Карлскруну збудували на островах у 1680-х як базу шведського флоту, і нині цей військовий порт — пам'ятка Світової спадщини ЮНЕСКО. У найстрашнішу ніч книжки Нільс кепкує з бронзової статуї короля Карла XI на головній площі, і король сходить із постаменту та женеться за ним місячними вулицями. Рятує хлопця Розенбом — стара дерев'яна фігура боцмана біля Адміралтейської церкви: ховає його під своїм капелюхом.\n\nІнгрід дає Лео самому знайти з повітря церковну вежу, а тоді веде літак уздовж берега на північ, до Кальмара.\n\n*Навігація:* з Роннебю летіть на південний схід до Карлскруни з її островами, далі вздовж берега Кальмарської протоки на північний схід; довгий низький силует Еланду — праворуч. Крейсерська висота 2000 футів, щонайменше 1500 футів над містом. У Кальмара довга бетонна смуга на захід від міста."
+      }
+    },
+    {
+      "from": "ESMQ",
+      "to": "ESMZ",
+      "via": [
+        {
+          "name": { "en": "Kalmar Castle", "uk": "Кальмарський замок" },
+          "lat": 56.6589,
+          "lon": 16.3556
+        },
+        {
+          "name": { "en": "Borgholm Castle", "uk": "Замок Боргхольм" },
+          "lat": 56.8706,
+          "lon": 16.6433,
+          "q": "Q1589230"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 4 — The long island.** Öland is a narrow limestone island more than a hundred kilometres long, and the geese of the book rest on its windy southern plain, the Alvar, before they cross the sea. Leo has been told there is a bridge to it, and here it is: the Öland Bridge, six kilometres of concrete from Kalmar to the island, opened in 1972. Beside its western end Kalmar Castle sits on its own island, and across the strait the great ruin of Borgholm Castle stands on the island's ridge, roofless since a fire in the early 1800s.\n\nIngrid follows the island north to its tip, where the last airfield before the open sea waits among pines.\n\n*Navigation:* overfly Kalmar Castle south of the bridge, cross the strait along the bridge to Borgholm and its ruin, then follow the west coast of Öland north. Cruise 2,000 ft. Byxelkrok is a short paved strip near the northern tip; land with care and plan the go-around over the sea.",
+        "uk": "**Розділ 4 — Довгий острів.** Еланд — вузький вапняковий острів завдовжки понад сто кілометрів, і гуси з книжки відпочивають на його вітряній південній рівнині, Альварі, перш ніж рушити через море. Лео казали, що на острів веде міст, — і ось він: Еландський міст, шість кілометрів бетону від Кальмара до острова, відкритий 1972 року. Біля його західного кінця на власному острівці стоїть Кальмарський замок, а по той бік протоки на кряжі острова здіймаються величезні руїни замку Боргхольм, що стоїть без даху відтоді, як на початку XIX століття його спустошила пожежа.\n\nІнгрід веде літак уздовж острова на північ, до самого краю, де серед сосен чекає останній аеродром перед відкритим морем.\n\n*Навігація:* пройдіть над Кальмарським замком на південь від мосту, перетніть протоку вздовж мосту до Боргхольма з його руїнами, далі — на північ уздовж західного берега Еланду. Крейсерська висота 2000 футів. Бюкселькрок — коротка бетонна смуга біля північного краю острова; сідайте уважно й плануйте відхід на друге коло над морем."
+      }
+    },
+    {
+      "from": "ESMZ",
+      "to": "ESSV",
+      "via": [
+        {
+          "name": { "en": "Stora Karlsö", "uk": "Стура-Карлсе" },
+          "lat": 57.2833,
+          "lon": 17.9667
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 5 — The city under the sea.** Out over the Baltic the flock of the book rests on a sandbank, and Nils, wandering alone at night, finds a magnificent city rising from the water — the drowned city of Vineta, which appears once every hundred years. Because he has not a single coin to buy anything from its merchants, it sinks again. The next morning, when the geese fly over Visby, he sees the same walls and towers, grey and worn, and understands what he saw.\n\nIngrid's crossing is shorter than the geese's. Halfway over, the cliffs of Stora Karlsö rise out of the sea, a bird island where thousands of guillemots nest on the ledges, protected as a reserve since the 1880s.\n\n*Navigation:* from Byxelkrok fly east over open sea to Stora Karlsö off Gotland's west coast, then follow the coast north to Visby. Cruise 3,000 ft over water and carry life jackets. Visby is a large paved airport north-east of the old town.",
+        "uk": "**Розділ 5 — Місто під морем.** Посеред Балтики зграя з книжки спочиває на піщаній мілині, і Нільс, блукаючи вночі сам, бачить, як із води підноситься пишне місто — затонула Вінета, що з'являється раз на сто років. А що в нього немає жодної монети, аби купити бодай щось у її купців, місто знову йде під воду. Наступного ранку, коли гуси пролітають над Вісбю, він бачить ті самі мури й вежі, тільки сірі й постарілі, — і розуміє, що саме йому привиділося.\n\nПереліт Інгрід коротший за гусячий. На півдорозі з моря виринають скелі Стура-Карлсе — пташиного острова, де на уступах гніздяться тисячі кайр; заповідником він є ще з 1880-х років.\n\n*Навігація:* з Бюкселькрока летіть на схід над відкритим морем до Стура-Карлсе біля західного берега Готланду, далі вздовж берега на північ до Вісбю. Крейсерська висота 3000 футів над водою; майте рятувальні жилети. Вісбю — великий аеропорт із бетонною смугою на північний схід від старого міста."
+      }
+    },
+    {
+      "from": "ESSV",
+      "to": "ESSW",
+      "via": [
+        {
+          "name": { "en": "Visby city wall", "uk": "Міський мур Вісбю" },
+          "lat": 57.6406,
+          "lon": 18.2955
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 6 — The ring wall.** Leo reads the Vineta chapter again on the terrace above the harbour, then wants to walk the whole wall. Visby was one of the great Hanseatic towns of the Baltic, and its medieval ring wall, more than three kilometres long with dozens of towers, still encloses the old town; the town has been a UNESCO World Heritage Site since 1995. From the air, after take-off, the wall draws a complete grey line around the red roofs and church ruins.\n\nThen the long water again, west to the mainland and the skerries of Tjust, where the geese of the book come back to Småland.\n\n*Navigation:* after departure fly a wide circle south-west over the ring wall of Visby, then head west across the sea to the archipelago off Västervik. Cruise 3,000 ft over water. Västervik's paved runway lies just west of the town; the islands make a good landmark on the approach.",
+        "uk": "**Розділ 6 — Кільцевий мур.** Розділ про Вінету Лео перечитує на терасі над гаванню, а тоді хоче обійти весь мур. Вісбю був одним із великих ганзейських міст Балтики, і його середньовічний кільцевий мур — понад три кілометри завдовжки, з десятками веж — досі обіймає старе місто; з 1995 року воно в списку Світової спадщини ЮНЕСКО. З повітря, щойно після зльоту, мур проводить суцільну сіру лінію навколо червоних дахів і руїн церков.\n\nА далі знову довга вода — на захід, до материка й шхер Тʼюста, де гуси з книжки повертаються до Смоланду.\n\n*Навігація:* після зльоту пройдіть широким колом на південний захід над кільцевим муром Вісбю, тоді беріть на захід через море до архіпелагу біля Вестервіка. Крейсерська висота 3000 футів над водою. Бетонна смуга Вестервіка — одразу на захід від міста; острови — добрий орієнтир на заході на посадку."
+      }
+    },
+    {
+      "from": "ESSW",
+      "to": "XESV3",
+      "via": [
+        {
+          "name": { "en": "Vadstena Castle", "uk": "Вадстенський замок" },
+          "lat": 58.446,
+          "lon": 14.8836,
+          "q": "Q1757808"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 7 — Lake Tåkern.** In the book the flock spends days on Tåkern, a shallow reed lake in the plain of Östergötland, one of the finest bird lakes in Sweden. Ingrid flies past it to the shore of Vättern, the second largest lake in the country, so clear and cold that Leo thinks it looks like the sea. On its shore stands Vadstena Castle, begun by King Gustav Vasa in 1545, next to the abbey founded by Saint Birgitta, and to the south rises the dark wooded hill of Omberg.\n\nThe day ends at Motala, where the Göta Canal, opened in 1832, leaves Vättern for the east.\n\n*Navigation:* fly north-west from Västervik over forest and lakes to the plain of Östergötland, keep Lake Tåkern and the Omberg hill on your left, and find Vadstena Castle on the Vättern shore. Then turn east along the shore to Motala. Cruise 2,500 ft. Skärstad is a grass strip; check the wind and land long if the grass is wet.",
+        "uk": "**Розділ 7 — Озеро Токерн.** У книжці зграя кілька днів проводить на Токерні — мілкому очеретяному озері серед рівнин Естерйотланду, одному з найкращих пташиних озер Швеції. Інгрід пролітає повз нього до берега Веттерна — другого за величиною озера країни, такого прозорого й холодного, що Лео здається, ніби це море. На його березі стоїть Вадстенський замок, який 1545 року заклав король Густав Ваза, поруч із монастирем, заснованим святою Біргіттою, а на півдні темніє лісистий пагорб Омберг.\n\nДень закінчується в Мутали, де Гета-канал, відкритий 1832 року, виходить із Веттерна на схід.\n\n*Навігація:* з Вестервіка летіть на північний захід над лісами й озерами до рівнини Естерйотланду; озеро Токерн і пагорб Омберг лишайте ліворуч, знайдіть Вадстенський замок на березі Веттерна. Тоді поверніть на схід уздовж берега до Мутали. Крейсерська висота 2500 футів. Шерстад — ґрунтова смуга; перевірте вітер і, якщо трава мокра, сідайте з запасом."
+      }
+    },
+    {
+      "from": "XESV3",
+      "to": "ESSE",
+      "via": [
+        {
+          "name": { "en": "Gripsholm Castle", "uk": "Замок Гріпсгольм" },
+          "lat": 59.2561,
+          "lon": 17.2192,
+          "q": "Q714783"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 8 — Towards the capital.** The geese cross Sörmland, a land of manor houses, oak meadows and narrow lakes, and Nils sees more castles in a day than he has seen in his life. Ingrid picks one: Gripsholm, the round-towered red-brick castle at Mariefred on the shore of Lake Mälaren, built by Gustav Vasa from 1537. Leo counts its towers, loses count in the reflections, and gives up.\n\nBeyond Mariefred Mälaren opens into a maze of bays and islands. The night stop is on one of them, a quiet grass field on Färingsö, a short hop from Stockholm.\n\n*Navigation:* fly north-east from Motala along the Göta Canal, then over the forests of Sörmland to Mariefred and Gripsholm Castle on Mälaren. Continue north-east over the lake, staying below the Stockholm control zones. Cruise 2,500 ft. Ska-Edeby is a grass strip on an island; watch for gliders and keep to the published circuit.",
+        "uk": "**Розділ 8 — До столиці.** Гуси перетинають Сермланд — край маєтків, дубових лук і вузьких озер, — і Нільс за один день бачить більше замків, ніж за все життя. Інгрід вибирає один: Гріпсгольм, червоноцегляний замок із круглими вежами в Маріфреді на березі озера Меларен, який Густав Ваза почав будувати 1537 року. Лео рахує вежі, збивається через їхні відображення у воді й здається.\n\nЗа Маріфредом Меларен розгортається лабіринтом заток і островів. Нічліг — на одному з них, на тихому трав'яному полі на Ферінгсе, за кілька хвилин льоту від Стокгольма.\n\n*Навігація:* з Мутали летіть на північний схід уздовж Гета-каналу, далі над лісами Сермланду до Маріфреда й замку Гріпсгольм на Меларені. Продовжуйте на північний схід над озером, нижче зон контролю Стокгольма. Крейсерська висота 2500 футів. Ска-Едебю — трав'яна смуга на острові; зважайте на планери й тримайтеся встановленого кола."
+      }
+    },
+    {
+      "from": "ESSE",
+      "to": "ESKT",
+      "via": [
+        {
+          "name": { "en": "Skansen, Stockholm", "uk": "Скансен, Стокгольм" },
+          "lat": 59.3268,
+          "lon": 18.1036
+        },
+        {
+          "name": { "en": "Uppsala Castle", "uk": "Уппсальський замок" },
+          "lat": 59.8536,
+          "lon": 17.6354,
+          "q": "Q1475894"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 9 — The fiddler of Skansen.** In Stockholm Nils is caught and ends up at Skansen, the open-air museum on the island of Djurgården that Artur Hazelius founded in 1891, with old farmhouses carried there from every province. There an old fiddler, Clement Larsson from Hälsingland, helps him get free again. Ingrid and Leo fly over the green island and the city on its water, then turn north to Uppsala, the old university town, where the pink castle sits on its hill above the cathedral.\n\n*Navigation:* this leg needs a Stockholm clearance: fly east along Mälaren to the city, cross Djurgården and Skansen at the altitude ATC gives you (at least 1,500 ft over the city), then turn north-west to Uppsala and its castle beside the twin cathedral spires. Continue north over the Uppland plain to Tierp. Cruise 2,500 ft outside the zones. Tierp has a long paved runway in open farmland.",
+        "uk": "**Розділ 9 — Скрипаль зі Скансена.** У Стокгольмі Нільса ловлять, і він опиняється в Скансені — музеї просто неба на острові Юргорден, який 1891 року заснував Артур Хазеліус і куди перевезли старі хати з усіх провінцій. Там старий скрипаль Клемент Ларссон із Гельсінгланду допомагає йому знову вибратися на волю. Інгрід і Лео пролітають над зеленим островом і містом на воді, а тоді повертають на північ, до Уппсали — старого університетського міста, де рожевий замок стоїть на пагорбі над собором.\n\n*Навігація:* на цей етап потрібен дозвіл Стокгольма: летіть на схід уздовж Меларена до міста, перетніть Юргорден і Скансен на висоті, яку дасть диспетчер (щонайменше 1500 футів над містом), тоді на північний захід до Уппсали й замку біля двох соборних шпилів. Далі на північ над рівниною Уппланду до Тієрпа. Крейсерська висота 2500 футів поза зонами. У Тієрпі довга бетонна смуга серед полів."
+      }
+    },
+    {
+      "from": "ESKT",
+      "to": "ESKM",
+      "via": [
+        {
+          "name": { "en": "Falun Mine", "uk": "Фалунська копальня" },
+          "lat": 60.5992,
+          "lon": 15.6122
+        },
+        {
+          "name": { "en": "Lake Siljan", "uk": "Озеро Сільян" },
+          "lat": 60.85,
+          "lon": 14.8,
+          "q": "Q217430"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 10 — Red earth and a round lake.** Dalarna is the province of red houses, and the red comes from here: the great copper mine of Falun, worked for a thousand years, whose waste earth is boiled into Falu red paint. From above, the Great Pit is a raw open wound in the town, and the mining landscape has been a UNESCO World Heritage Site since 2001. Further west lies Siljan, a lake that fills part of a ring left by a meteorite impact hundreds of millions of years ago.\n\nLeo has saved his pocket money for one thing: a carved, red-painted Dala horse from the workshops near Mora.\n\n*Navigation:* fly west from Tierp over forest to Falun and the Great Pit on its western edge, then north-west to the southern shore of Siljan and along the lake to Mora. Cruise 2,500 ft. Mora-Siljan has a long paved runway south-west of the town; the hills begin to rise around it.",
+        "uk": "**Розділ 10 — Червона земля й кругле озеро.** Даларна — край червоних хат, і червоне береться саме звідси: з великої мідної копальні Фалуна, яку розробляли тисячу років і з відвальної землі якої виварюють фарбу «фалунська червона». Згори Великий кар'єр — відкрита рана посеред міста; гірничий ландшафт Фалуна з 2001 року в списку Світової спадщини ЮНЕСКО. Західніше лежить Сільян — озеро, що заповнює частину кільця, яке лишив удар метеорита сотні мільйонів років тому.\n\nЛео збирав кишенькові гроші на одну річ: різьблену червону далекарлійську конячку з майстерень біля Мури.\n\n*Навігація:* з Тієрпа летіть на захід над лісами до Фалуна й Великого кар'єра на західній околиці міста, далі на північний захід до південного берега Сільяну й уздовж озера до Мури. Крейсерська висота 2500 футів. У Мури-Сільян довга бетонна смуга на південний захід від міста; навколо вже здіймаються пагорби."
+      }
+    },
+    {
+      "from": "ESKM",
+      "to": "ESNH",
+      "via": [{ "airport": "ESUB", "action": "low-pass", "lat": 61.5125, "lon": 16.3725 }],
+      "briefing": {
+        "en": "**Chapter 11 — Hälsingland.** At Mora the geese of the book start the long northern half of the journey, and the farms become fewer, the forests deeper. Hälsingland, the fiddler's province, is famous for its big wooden farmhouses with painted rooms, built by wealthy farmers in the eighteenth and nineteenth centuries and now a World Heritage Site. Leo reads that Clement Larsson came from here, and decides they owe the fiddler a visit.\n\nIngrid follows the Ljusnan valley east, salutes the little forest strip at Arbrå with a low pass, and comes down to the sea again at Hudiksvall, an old timber town on its bay.\n\n*Navigation:* fly east from Mora over forested hills to the Ljusnan river, make a low pass over the grass strip of Arbrå, then follow the valley east and north-east to the coast at Hudiksvall. Cruise 3,000 ft; the forest has few landing options. Hudiksvall's paved runway lies by the bay south of the town.",
+        "uk": "**Розділ 11 — Гельсінгланд.** У Мурі гуси з книжки починають довгу північну половину мандрівки: хуторів стає менше, ліси — глибші. Гельсінгланд, батьківщина скрипаля, славиться великими дерев'яними хатами з розписаними кімнатами, які у XVIII–XIX століттях будували заможні селяни; нині вони — Світова спадщина. Лео вичитує, що Клемент Ларссон був саме звідси, і вирішує, що скрипаля треба провідати.\n\nІнгрід веде літак долиною Люснана на схід, вітає низьким проходом маленьку лісову смугу в Арбро й знову спускається до моря в Гудіксваллі — старому лісопромисловому містечку над затокою.\n\n*Навігація:* з Мури летіть на схід над лісистими пагорбами до річки Люснан, пройдіть низько над ґрунтовою смугою Арбро, тоді долиною на схід і північний схід до узбережжя в Гудіксваллі. Крейсерська висота 3000 футів — майданчиків для вимушеної посадки в лісі мало. Бетонна смуга Гудіксвалля — біля затоки на південь від міста."
+      }
+    },
+    {
+      "from": "ESNH",
+      "to": "ESUI",
+      "via": [
+        {
+          "name": { "en": "Skuleskogen National Park", "uk": "Національний парк Скулескуген" },
+          "lat": 63.111,
+          "lon": 18.4842,
+          "q": "Q1754183"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 12 — The coast that rises.** North of Sundsvall the coast changes. This is the High Coast, a World Heritage Site since 2000, where the land is still rising after the weight of the Ice Age glaciers was lifted from it — the old shoreline now stands almost three hundred metres above the sea, the highest such shoreline in the world. Steep red granite hills drop straight into deep bays, and in Skuleskogen National Park a narrow cleft splits the mountain in two. Leo presses his face to the window and asks whether the hills are still growing. They are, Ingrid says: almost a centimetre a year.\n\n*Navigation:* follow the Bothnian coast north past Sundsvall, cross the Ångerman river estuary near the High Coast suspension bridge, and pass Skuleskogen's hills on the coast, keeping well above the ridges. Then turn inland north-west to Mellansel. Cruise 3,000 ft. Mellansel is a grass strip in a forest valley; check the surface before landing.",
+        "uk": "**Розділ 12 — Берег, що підіймається.** На північ від Сундсвалля узбережжя змінюється. Це Високий берег, Світова спадщина з 2000 року, де земля досі підіймається, відколи з неї зійшла вага льодовиків льодовикової доби: давня берегова лінія тепер лежить майже на триста метрів вище за море — найвища така берегова лінія у світі. Круті пагорби з червоного граніту падають просто в глибокі затоки, а в національному парку Скулескуген вузька ущелина розколює гору надвоє. Лео притискається лобом до вікна й питає, чи пагорби досі ростуть. Ростуть, каже Інгрід: майже на сантиметр на рік.\n\n*Навігація:* летіть уздовж Ботнічного узбережжя на північ повз Сундсвалль, перетніть гирло Онгерманельвена біля підвісного мосту Високого берега й пройдіть повз пагорби Скулескугена на узбережжі, тримаючись добре вище за хребти. Тоді поверніть углиб суходолу на північний захід до Мелланселя. Крейсерська висота 3000 футів. Меллансель — ґрунтова смуга в лісовій долині; перед посадкою перевірте покриття."
+      }
+    },
+    {
+      "from": "ESUI",
+      "to": "ESNL",
+      "via": [
+        {
+          "name": { "en": "Björnlandet National Park", "uk": "Національний парк Бйорнландет" },
+          "lat": 63.974,
+          "lon": 18.0149,
+          "q": "Q119150"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 13 — Bear country.** The name says it: Björnlandet, the land of bears, a small national park of old forest, boulder fields and steep cliffs where no axe has worked for a very long time. Somewhere below, Ingrid tells Leo, live the brown bears of the book's northern chapters, the elk and the wolverines. They see none, of course, but they see the forest go on to every horizon without a single road, and Leo stops talking for almost ten minutes.\n\nLycksele, on the Ume river, is the gateway to Lapland. Its zoo keeps the animals of the north, and Leo is promised a visit.\n\n*Navigation:* fly north-west from Mellansel over unbroken forest to Björnlandet, recognisable by its steep cliffs and boulder slopes, then north to the Ume river and Lycksele. Cruise 3,000 ft and keep a good margin of fuel; fields for an emergency landing are rare. Lycksele has a long paved runway south of the town.",
+        "uk": "**Розділ 13 — Ведмежий край.** Назва все каже: Бйорнландет, «ведмежа земля» — невеликий національний парк зі старим лісом, кам'яними розсипами й стрімкими скелями, де сокира не працювала дуже давно. Десь унизу, каже Інгрід онукові, живуть бурі ведмеді з північних розділів книжки, лосі й росомахи. Звісно, вони не бачать жодного звіра, зате бачать, як ліс тягнеться до кожного обрію без жодної дороги, — і Лео замовкає майже на десять хвилин.\n\nЛікселе на річці Уме — ворота Лапландії. Його зоопарк тримає звірів Півночі, і Лео обіцяють туди сходити.\n\n*Навігація:* з Мелланселя летіть на північний захід над суцільним лісом до Бйорнландета, який упізнаєте за стрімкими скелями й кам'яними схилами, тоді на північ до річки Уме й Лікселе. Крейсерська висота 3000 футів; майте добрий запас пального — полів для вимушеної посадки тут мало. У Лікселе довга бетонна смуга на південь від міста."
+      }
+    },
+    {
+      "from": "ESNL",
+      "to": "ESNX",
+      "via": [{ "airport": "XESU2", "action": "low-pass", "lat": 65.2141, "lon": 18.6833 }],
+      "briefing": {
+        "en": "**Chapter 14 — Into Lapland.** Here the book's geese are almost home. The forest thins into bogs and lakes still white with ice in spring, the rivers run broad and brown, and reindeer cross the roads. Ingrid makes a low pass over the little strip at Malå, a forest village where a single paved runway is the only straight line for miles. Then on to Arvidsjaur, a Lapland town where every winter car makers test their cars on the frozen lakes.\n\nLeo reads ahead in the book and finds the flock's summer home in the mountains near Kebnekaise. \"We can't go that far,\" Ingrid says, \"but we can cross the Arctic Circle tomorrow.\"\n\n*Navigation:* fly north from Lycksele over forest and bog to Malå and make a low pass along its paved strip, then turn north-east to Arvidsjaur. Cruise 3,000 ft; the terrain rises gently to the west. Arvidsjaur has a long paved runway east of the town; in spring expect snow on the ground around it.",
+        "uk": "**Розділ 14 — У Лапландію.** Тут гуси з книжки вже майже вдома. Ліс рідшає, переходячи в болота й озера, ще білі від криги навесні, річки течуть широкі й бурі, а дороги перетинають північні олені. Інгрід низько проходить над маленькою смугою в Мало — лісовому селищі, де єдина бетонна смуга — єдина пряма лінія на багато миль. Далі — Арвідсяур, лапландське містечко, де щозими автовиробники випробовують машини на замерзлих озерах.\n\nЛео забігає наперед у книжці й знаходить літній дім зграї в горах біля Кебнекайсе. «Так далеко ми не долетимо, — каже Інгрід, — але завтра перетнемо Полярне коло».\n\n*Навігація:* з Лікселе летіть на північ над лісами й болотами до Мало й пройдіть низько вздовж його бетонної смуги, тоді поверніть на північний схід до Арвідсяура. Крейсерська висота 3000 футів; на заході рельєф поволі підіймається. В Арвідсяурі довга бетонна смуга на схід від містечка; навесні довкола неї ще може лежати сніг."
+      }
+    },
+    {
+      "from": "ESNX",
+      "to": "ESNJ",
+      "via": [
+        {
+          "name": { "en": "Jokkmokk and the Arctic Circle", "uk": "Йокмокк і Полярне коло" },
+          "lat": 66.6066,
+          "lon": 19.8228
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 15 — The circle.** The last chapter Leo reads on the way is not the last of the book: in the autumn the geese fly south again, and Nils comes home to Skåne and gets his own size back. But this is spring, and the geese are still flying north. Jokkmokk is a centre of Sámi culture, where a winter market has been held since 1605, and just south of the town the Arctic Circle crosses the forest. Ingrid flies Leo over it, banks over the town so he can see the line on the map under the wing, and only then comes back to land.\n\nOn the apron a skein of geese passes high overhead, still going north. Leo waves. They do not wave back, but he is sure Morten would have.\n\n*Navigation:* fly north from Arvidsjaur over the Pite and Lule river forests, cross the Arctic Circle and circle Jokkmokk town on the Lule river, then turn back south to the airfield. Cruise 3,000 ft. Jokkmokk's paved runway lies south of the town; expect cold air, snow banks and possibly ice in spring.",
+        "uk": "**Розділ 15 — Коло.** Останній розділ, який Лео читає в дорозі, — не останній у книжці: восени гуси знову летять на південь, і Нільс повертається додому в Сконе й знову стає звичайного зросту. Але зараз весна, і гуси ще летять на північ. Йокмокк — осередок культури саамів, де зимовий ярмарок відбувається від 1605 року, а трохи на південь від містечка Полярне коло перетинає ліс. Інгрід перелітає з Лео через нього, закладає віраж над містечком, щоб онук побачив на мапі під крилом ту саму лінію, і лише тоді повертається на посадку.\n\nНад пероном високо пролітає ключ гусей — і досі на північ. Лео махає їм рукою. Гуси у відповідь не махають, але він певен: Мортен помахав би.\n\n*Навігація:* з Арвідсяура летіть на північ над лісами річок Пите й Луле, перетніть Полярне коло й обійдіть колом містечко Йокмокк на річці Луле, тоді поверніть назад на південь до аеродрому. Крейсерська висота 3000 футів. Бетонна смуга Йокмокка — на південь від містечка; навесні чекайте холодного повітря, снігових валів і, можливо, ожеледі."
+      }
+    }
+  ],
+  "sources": []
+}

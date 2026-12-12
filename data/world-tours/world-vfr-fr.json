@@ -1,0 +1,236 @@
+{
+  "id": "world-vfr-fr",
+  "countries": ["FR"],
+  "coversWithoutStop": ["MC"],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "France: Shooting the Sky, from the Seine to the Riviera",
+    "uk": "Франція: Знімаємо небо — від Сени до Рив'єри"
+  },
+  "summary": {
+    "en": "A small film crew has eleven flying days to shoot the aerial scenes of a documentary about France seen from above. From the vintage hangars of La Ferté-Alais to the cliffs of Monaco, every leg is a scene: cathedrals, castles, volcanoes, viaducts, Roman stones and the blue coast where the first seaplane races were flown.",
+    "uk": "Невелика знімальна група має одинадцять льотних днів, щоб зняти повітряні сцени документального фільму про Францію з висоти. Від старовинних ангарів Ла-Ферте-Але до скель Монако кожен етап — окрема сцена: собори, замки, вулкани, віадуки, римське каміння й лазуровий берег, де відбулися перші перегони гідролітаків."
+  },
+  "story": {
+    "en": "The script is called *La France vue du ciel* and it is three pages too long. Its director, Hélène Marchand, wants one continuous journey from the meadows south of Paris to the Mediterranean, filmed from a single light aircraft with the door off on the right side. The pilot is Julien Roux, who flies glider tugs at weekends and has never said no to a strange request. In the back seat sits Inès, the camerawoman, strapped in with a harness and a gyro-stabilised camera that weighs as much as a suitcase.\n\nThey have eleven flying days and a shot list taped to the instrument panel. Each leg is a scene. Scene one opens among the old aeroplanes of La Ferté-Alais, where France keeps its flying history alive. Then come the spires of Chartres rising from the wheat, the double staircase of Chambord, the dark domes of the Auvergne volcanoes, two viaducts a century apart, the walls of Carcassonne, the salt marshes of the Camargue and the Pope's palace at Avignon. The last scenes belong to the sea: Fréjus, where Roland Garros took off in 1913 to cross the Mediterranean, and Monaco, where the first Schneider Trophy race for seaplanes was flown the same year.\n\nHélène has one rule: \"The landscape is the star. We only show what is really there.\" Julien has another: \"We go where the weather lets us.\" Between those two rules lies the whole film.\n\nFly the scenes in order. Each briefing tells you what the crew wants to capture and how to get there, with a suggested altitude. Keep the cathedral spires off your wingtips, respect the controlled airspace around the big cities, and save some fuel and patience for the Alps before the final shot over the Riviera.",
+    "uk": "Сценарій має назву *La France vue du ciel* і він на три сторінки задовгий. Режисерка Елен Маршан хоче однієї безперервної подорожі — від лук на південь від Парижа до Середземного моря, знятої з одного легкомоторного літака зі знятими правими дверцятами. Пілот — Жульєн Ру, який на вихідних буксирує планери й ніколи не відмовлявся від дивних прохань. На задньому сидінні — операторка Інес, пристебнута страхувальною системою, з гіростабілізованою камерою завважки з валізу.\n\nУ них одинадцять льотних днів і перелік кадрів, приклеєний скотчем до приладової дошки. Кожен етап — сцена. Перша починається серед старих літаків Ла-Ферте-Але, де Франція береже свою авіаційну історію. Далі — шпилі Шартра, що виростають із пшениці, подвійні сходи Шамбора, темні куполи овернських вулканів, два віадуки, між якими століття, мури Каркассона, солончаки Камарги й папський палац в Авіньйоні. Останні сцени належать морю: Фрежюс, звідки 1913 року Ролан Гаррос вирушив перелетіти Середземне море, і Монако, де того ж року відбулися перші перегони гідролітаків на Кубок Шнайдера.\n\nЕлен має одне правило: «Головний герой — краєвид. Показуємо тільки те, що є насправді». Жульєн має інше: «Летимо туди, куди пускає погода». Між цими двома правилами вміщається весь фільм.\n\nЛетіть сцени по черзі. Кожен брифінг розповідає, що група хоче зняти і як туди дістатися, з рекомендованою висотою. Тримайте шпилі соборів подалі від законцівок крил, поважайте контрольований простір довкола великих міст і збережіть трохи пального й терпіння для Альп перед фінальним кадром над Рив'єрою."
+  },
+  "legs": [
+    {
+      "from": "LFFQ",
+      "to": "LFOQ",
+      "via": [
+        {
+          "name": { "en": "Chartres Cathedral", "uk": "Шартрський собор" },
+          "lat": 48.4478,
+          "lon": 1.4878
+        },
+        {
+          "name": { "en": "Château de Châteaudun", "uk": "Замок Шатоден" },
+          "lat": 48.0706,
+          "lon": 1.3236,
+          "q": "Q1815544"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Spires above the wheat.** The film opens on the grass of La Ferté-Alais, among biplanes and warbirds that still fly at the famous spring air show. Inès films the take-off from the back seat, then Hélène asks for the shot she has dreamed of for years: the two unequal spires of Chartres growing out of the flat Beauce plain. The cathedral was rebuilt after a fire in 1194, and its stained glass is among the finest of the Middle Ages. Further south-west, the castle of Châteaudun stands on its cliff above the Loir, and the Loire valley opens ahead.\n\n*Navigation:* depart La Ferté-Alais to the west, staying south of the Paris terminal area. Chartres is visible from far away; orbit the cathedral at a respectful distance, then follow the N10 and the Loir south to Châteaudun and on to Blois. Cruise 2,500 ft, at least 1,500 ft above the towns. Blois Le Breuil lies north of the city with a paved runway; watch for glider activity.",
+        "uk": "**Сцена 1 — Шпилі над пшеницею.** Фільм починається на траві Ла-Ферте-Але, серед біпланів і бойових літаків минулого, що й досі літають на знаменитому весняному авіашоу. Інес знімає зліт із заднього сидіння, а тоді Елен просить кадр, про який мріяла роками: два нерівні шпилі Шартра, що виростають із пласкої рівнини Бос. Собор відбудували після пожежі 1194 року, а його вітражі — серед найкращих у середньовічній Європі. Далі на південний захід на скелі над Луаром стоїть замок Шатоден, а попереду розкривається долина Луари.\n\n*Навігація:* вилітайте з Ла-Ферте-Але на захід, тримаючись південніше від паризького термінального району. Шартр видно здалеку; обійдіть собор на шанобливій відстані, тоді йдіть уздовж траси N10 і річки Луар на південь до Шатодена і далі до Блуа. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Блуа-Ле-Бройль — на північ від міста, смуга з твердим покриттям; зважайте на польоти планерів."
+      }
+    },
+    {
+      "from": "LFOQ",
+      "to": "LFLT",
+      "via": [
+        {
+          "name": { "en": "Château de Chambord", "uk": "Замок Шамбор" },
+          "lat": 47.6161,
+          "lon": 1.517
+        },
+        {
+          "name": { "en": "Bourges Cathedral", "uk": "Собор у Буржі" },
+          "lat": 47.0822,
+          "lon": 2.3994
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The king's hunting lodge.** The morning mist lies in the forest of Sologne, and out of it rises Chambord, the largest castle of the Loire, begun in 1519 for King Francis I. From the air its roof looks like a small city of chimneys, towers and lanterns. Hélène wants a slow orbit, high enough to show the whole park wall. Then the crew turns south-east across the forests and farmland of Berry to Bourges, where the vast Gothic cathedral of Saint-Étienne sits on the hill above the old town, and on to Montluçon at the edge of the Massif Central.\n\n*Navigation:* from Blois head east to Chambord, about 13 NM away, then south-east over the Sologne woods to Bourges. Stay clear of the military airspace of Avord east of Bourges. From Bourges follow the Cher valley south to Montluçon. Cruise 2,500 ft. Montluçon Domérat has a 1,000 m paved runway west of the town, with rising ground to the south.",
+        "uk": "**Сцена 2 — Мисливський дім короля.** Ранковий туман лежить у лісах Солоні, і з нього виринає Шамбор — найбільший замок Луари, закладений 1519 року для короля Франциска I. З повітря його дах схожий на маленьке місто з димарів, веж і ліхтарів. Елен хоче повільне коло, достатньо високо, щоб у кадр потрапив увесь мур парку. Потім група повертає на південний схід — над лісами й полями Беррі до Буржа, де на пагорбі над старим містом височіє величезний готичний собор Святого Стефана, і далі до Монлюсона на краю Центрального масиву.\n\n*Навігація:* з Блуа беріть на схід до Шамбора, до нього близько 13 миль, далі на південний схід над лісами Солоні до Буржа. Обходьте військовий простір Авора на схід від Буржа. Від Буржа йдіть долиною Шеру на південь до Монлюсона. Крейсерська висота 2500 футів. Монлюсон-Домера має смугу з твердим покриттям завдовжки 1000 м на захід від міста; на південь місцевість підіймається."
+      }
+    },
+    {
+      "from": "LFLT",
+      "to": "LFHQ",
+      "via": [
+        { "name": { "en": "Puy de Dôme", "uk": "Пюї-де-Дом" }, "lat": 45.7725, "lon": 2.9644 },
+        {
+          "name": { "en": "Murol Castle", "uk": "Замок Мюроль" },
+          "lat": 45.5783,
+          "lon": 2.9453,
+          "q": "Q1013167"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The sleeping volcanoes.** This is the scene Inès has been waiting for: the Chaîne des Puys, a line of some eighty extinct volcanoes west of Clermont-Ferrand. Their highest dome, the Puy de Dôme, has its own place in aviation history. In March 1911 Eugène Renaux landed a Farman biplane on its summit with a passenger and won the Michelin prize for a flight from Paris to the top of the volcano. Centuries earlier, in 1648, Blaise Pascal's brother-in-law carried a barometer up this mountain and proved that air pressure falls with height. South of the domes, the ruined castle of Murol watches over the lake of Chambon.\n\n*Navigation:* fly south-east from Montluçon over the Combrailles hills. Pass beside the Puy de Dôme (1,465 m), never over its summit, and keep west of Clermont-Ferrand's controlled airspace. Continue south past Murol and the Monts Dore to Saint-Flour. Cruise 6,500 ft. Saint-Flour Coltines sits on a plateau at about 3,200 ft; expect wind and turbulence.",
+        "uk": "**Сцена 3 — Сплячі вулкани.** На цю сцену Інес чекала найбільше: Ланцюг Пюї — шерег із приблизно вісімдесяти згаслих вулканів на захід від Клермон-Феррана. Найвищий купол, Пюї-де-Дом, має власне місце в історії авіації. У березні 1911 року Ежен Рено посадив біплан «Фарман» із пасажиром просто на його вершину й виграв приз Мішлена за переліт із Парижа на вершину вулкана. А за кілька століть до того, 1648 року, шуряк Блеза Паскаля виніс на цю гору барометр і довів, що з висотою тиск повітря падає. На південь від куполів над озером Шамбон стоять руїни замку Мюроль.\n\n*Навігація:* з Монлюсона летіть на південний схід над пагорбами Комбрай. Пройдіть поруч із Пюї-де-Домом (1465 м), але не над вершиною, і тримайтеся на захід від контрольованого простору Клермон-Феррана. Далі на південь повз Мюроль і гори Мон-Дор до Сен-Флура. Крейсерська висота 6500 футів. Сен-Флур-Колтін лежить на плато на висоті близько 3200 футів; очікуйте вітру й бовтанки."
+      }
+    },
+    {
+      "from": "LFHQ",
+      "to": "LFCM",
+      "via": [
+        {
+          "name": { "en": "Garabit Viaduct", "uk": "Віадук Гарабі" },
+          "lat": 44.9786,
+          "lon": 3.1775
+        },
+        { "name": { "en": "Millau Viaduct", "uk": "Віадук Мійо" }, "lat": 44.0775, "lon": 3.0225 }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — Two bridges, one century.** Hélène calls it the engineers' scene. Just south of Saint-Flour, the red iron arch of the Garabit viaduct crosses the Truyère gorge; it was built by Gustave Eiffel's company and completed in 1884, a few years before his tower in Paris. Ninety miles further south, the Millau viaduct carries the motorway over the Tarn valley on slender piers. It opened in 2004, and the top of its highest mast stands 343 m above the river. Inès films both bridges from the same angle so that the film can cut straight from one to the other.\n\n*Navigation:* from Saint-Flour head south-east to Garabit, then south over the high Aubrac and Lévézou plateaus to the Tarn valley at Millau. Do not fly under or close to the viaducts; film from the side, well clear of the masts. Cruise 5,500 ft. Millau Larzac lies on the limestone plateau south-east of the town at about 2,600 ft, with a paved runway.",
+        "uk": "**Сцена 4 — Два мости, одне століття.** Елен називає її сценою інженерів. Одразу на південь від Сен-Флура червона залізна арка віадука Гарабі перетинає ущелину Трюєру; його збудувала компанія Гюстава Ейфеля й завершила 1884 року, за кілька років до знаменитої паризької вежі. На дев'яносто миль південніше віадук Мійо переносить автостраду через долину Тарну на тонких опорах. Його відкрили 2004 року, і верхівка найвищого пілона здіймається на 343 м над річкою. Інес знімає обидва мости з однакового ракурсу, щоб у фільмі можна було змонтувати прямий перехід від одного до другого.\n\n*Навігація:* із Сен-Флура летіть на південний схід до Гарабі, тоді на південь над високими плато Обрак і Левезу до долини Тарну біля Мійо. Не пролітайте під віадуками й не наближайтеся до них; знімайте збоку, далеко від пілонів. Крейсерська висота 5500 футів. Мійо-Ларзак лежить на вапняковому плато на південний схід від міста на висоті близько 2600 футів, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LFCM",
+      "to": "LFMW",
+      "via": [
+        {
+          "name": { "en": "Palais de la Berbie, Albi", "uk": "Палац Бербі, Альбі" },
+          "lat": 43.9292,
+          "lon": 2.1431,
+          "q": "Q3361047"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The red city and the canal.** The light turns warm as the crew leaves the plateaus for the south-west. At Albi, the brick cathedral of Sainte-Cécile and the bishops' Palais de la Berbie, today the Toulouse-Lautrec museum, glow red above the Tarn. Julien points out that this is the country of the Aéropostale: from Toulouse, just to the west, the mail pilots of the Latécoère lines set out after 1918 for Spain, Africa and South America. The day ends at Castelnaudary on the Canal du Midi, the waterway Pierre-Paul Riquet completed in 1681 to link the Atlantic side with the Mediterranean.\n\n*Navigation:* leave Millau westbound down the Tarn valley, keeping the river on your left, to Albi. Turn south-south-west across the Lauragais hills, passing well east of Toulouse's controlled airspace, to Castelnaudary. Cruise 3,500 ft. Castelnaudary Villeneuve has an 800 m paved runway; the Canal du Midi and its plane trees run just south of the field.",
+        "uk": "**Сцена 5 — Червоне місто й канал.** Світло теплішає, коли група лишає плато й повертає на південний захід. В Альбі цегляний собор Святої Цецилії та єпископський палац Бербі, де нині музей Тулуз-Лотрека, палають червоним над Тарном. Жульєн нагадує, що це край «Аеропосталі»: із Тулузи, зовсім поруч на заході, пілоти поштових ліній Латекоера після 1918 року вирушали до Іспанії, Африки й Південної Америки. День закінчується в Кастельнодарі на Південному каналі — водному шляху, який П'єр-Поль Ріке завершив 1681 року, щоб з'єднати атлантичний бік країни із Середземним морем.\n\n*Навігація:* із Мійо беріть на захід долиною Тарну, тримаючи річку ліворуч, до Альбі. Звідти поверніть на південь-південний захід над пагорбами Лораге, тримаючись далеко на схід від контрольованого простору Тулузи, до Кастельнодарі. Крейсерська висота 3500 футів. Кастельнодарі-Вільнев має смугу з твердим покриттям 800 м; Південний канал із платанами тягнеться одразу на південь від аеродрому."
+      }
+    },
+    {
+      "from": "LFMW",
+      "to": "LFNN",
+      "via": [
+        {
+          "name": { "en": "La Cité, Carcassonne", "uk": "Ситé, Каркассон" },
+          "lat": 43.2063,
+          "lon": 2.3637
+        },
+        {
+          "name": { "en": "Lagrasse Abbey", "uk": "Абатство Лаграс" },
+          "lat": 43.0901,
+          "lon": 2.6172,
+          "q": "Q334259"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The walled city.** Carcassonne at dawn is the shot that sold the film to the producers. The medieval Cité, with its double ring of walls and more than fifty towers, rises on a hill above the Aude. Much of what we see today was restored in the 19th century by the architect Eugène Viollet-le-Duc, which is why its pointed slate roofs look like a storybook. Inès films it twice, once from the north with the Pyrenees behind. Then the crew drifts east into the Corbières, where the old abbey of Lagrasse hides in a vine-covered valley, and descends towards the Mediterranean at Narbonne.\n\n*Navigation:* from Castelnaudary follow the Canal du Midi and the A61 motorway east to Carcassonne; stay clear of the approach to Carcassonne Salvaza airport west of the city. Continue east-south-east over the Corbières hills to Lagrasse, then east to Narbonne. Cruise 3,000 ft. Narbonne has a 710 m grass runway close to the city; expect the strong north-west wind, the *cers*.",
+        "uk": "**Сцена 6 — Місто в мурах.** Каркассон на світанку — це кадр, яким Елен переконала продюсерів. Середньовічне Ситé з подвійним кільцем мурів і понад п'ятдесятьма вежами стоїть на пагорбі над Одом. Значну частину того, що ми бачимо сьогодні, у XIX столітті відновив архітектор Ежен Віолле-ле-Дюк, тому гострі шиферні дахи веж такі казкові. Інес знімає місто двічі, вдруге з півночі, на тлі Піренеїв. Потім група повільно сходить на схід, у Корб'єр, де в долині серед виноградників ховається старе абатство Лаграс, і знижується до Середземного моря біля Нарбонни.\n\n*Навігація:* із Кастельнодарі йдіть уздовж Південного каналу й автостради A61 на схід до Каркассона; не заходьте в зону підходу аеропорту Каркассон-Сальваза на захід від міста. Далі на схід-південний схід над пагорбами Корб'єр до Лаграса, а звідти на схід до Нарбонни. Крейсерська висота 3000 футів. У Нарбонні ґрунтова смуга 710 м поруч із містом; зважайте на сильний північно-західний вітер — сер."
+      }
+    },
+    {
+      "from": "LFNN",
+      "to": "LFNG",
+      "via": [
+        {
+          "name": { "en": "Béziers Cathedral", "uk": "Собор у Безьє" },
+          "lat": 43.3414,
+          "lon": 3.21,
+          "q": "Q1736174"
+        },
+        {
+          "name": { "en": "Agde Cathedral", "uk": "Собор в Агді" },
+          "lat": 43.3139,
+          "lon": 3.4692,
+          "q": "Q2561189"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The lagoons.** A short, easy leg, and Hélène wants it flown slowly. North-east of Narbonne, the fortified cathedral of Saint-Nazaire crowns the hill of Béziers above the Orb, near the place where the Canal du Midi climbs the nine locks of Fonseranes. The coast then becomes a chain of lagoons and sand bars. Agde's cathedral, built of black volcanic stone, looks like a fortress, and beyond the extinct cone of Mont Saint-Loup the Étang de Thau spreads out with its oyster beds in neat rows. The crew lands among the vineyards at Candillargues, on the edge of the lagoons east of Montpellier.\n\n*Navigation:* fly north-east from Narbonne to Béziers, then east to Agde and along the coast past Sète and the Étang de Thau. Keep south and east of Béziers and Montpellier airports' controlled airspace and ask for transit if needed. Cruise 2,000 ft over the shore, 1,500 ft above the towns. Candillargues has a 900 m paved runway close to the Étang de l'Or; flamingos are common.",
+        "uk": "**Сцена 7 — Лагуни.** Короткий, легкий етап, і Елен хоче пролетіти його повільно. На північний схід від Нарбонни укріплений собор Сен-Назер вінчає пагорб Безьє над Орбом, поруч із місцем, де Південний канал підіймається дев'ятьма шлюзами Фонсеран. Далі узбережжя стає ланцюгом лагун і піщаних кіс. Собор в Агді, збудований із чорного вулканічного каменю, схожий на фортецю, а за згаслим конусом гори Сен-Лу розкинулася лагуна То з рівними рядами устричних ферм. Група сідає серед виноградників у Кандійярг, на краю лагун на схід від Монпельє.\n\n*Навігація:* із Нарбонни летіть на північний схід до Безьє, звідти на схід до Агда і вздовж берега повз Сет і лагуну То. Тримайтеся південніше й східніше від контрольованого простору аеропортів Безьє та Монпельє, за потреби запитайте транзит. Крейсерська висота 2000 футів над берегом, 1500 футів над містами. У Кандійярг смуга з твердим покриттям 900 м біля лагуни Ор; тут часто бувають фламінго."
+      }
+    },
+    {
+      "from": "LFNG",
+      "to": "LFNH",
+      "via": [
+        { "name": { "en": "Aigues-Mortes", "uk": "Ег-Морт" }, "lat": 43.5667, "lon": 4.1917 },
+        { "name": { "en": "Pont du Gard", "uk": "Пон-дю-Гар" }, "lat": 43.9475, "lon": 4.5353 },
+        {
+          "name": { "en": "Palais des Papes, Avignon", "uk": "Папський палац, Авіньйон" },
+          "lat": 43.9508,
+          "lon": 4.8075,
+          "q": "Q143463"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Salt, stone and popes.** Three shots on one leg. First the perfect rectangle of Aigues-Mortes, the walled town Louis IX built as his Mediterranean port, from which he sailed on crusade in 1248; around it the salt pans of the Camargue shine pink and white. Then north to the Pont du Gard, the three-tiered Roman aqueduct over the Gardon, built in the first century to carry water to Nîmes. Last, the Rhône and Avignon, where the popes lived in the 14th century and left the massive Palais des Papes beside the famous broken bridge. Inès runs out of memory cards for the first time.\n\n*Navigation:* from Candillargues fly east to Aigues-Mortes, then north-north-east past Nîmes (keep clear of Nîmes Garons) to the Pont du Gard. Follow the Gardon to the Rhône and cross it at Avignon, then north-east to Carpentras. Avignon has controlled airspace: call for transit or stay below it. Cruise 2,000–2,500 ft. Carpentras has a paved runway; Mont Ventoux dominates the view to the north-east.",
+        "uk": "**Сцена 8 — Сіль, камінь і папи.** Три кадри за один етап. Спершу — бездоганний прямокутник Ег-Морта, міста в мурах, яке Людовик IX збудував як свій середземноморський порт і звідки 1248 року вирушив у хрестовий похід; довкола рожевіють і біліють соляні басейни Камарги. Потім на північ — до Пон-дю-Гара, триярусного римського акведука над Гардоном, збудованого в I столітті, щоб подавати воду до Німа. І наостанок — Рона й Авіньйон, де в XIV столітті жили папи й лишили по собі масивний Папський палац поруч зі славетним недобудованим мостом. Уперше за подорож в Інес закінчуються картки пам'яті.\n\n*Навігація:* із Кандійярга летіть на схід до Ег-Морта, тоді на північ-північний схід повз Нім (обходьте Нім-Гарон) до Пон-дю-Гара. Ідіть уздовж Гардона до Рони, перетніть її біля Авіньйона, а звідти на північний схід до Карпантра. В Авіньйоні контрольований простір: запитайте транзит або тримайтеся під ним. Крейсерська висота 2000–2500 футів. У Карпантрі смуга з твердим покриттям; на північному сході над усім панує гора Ванту."
+      }
+    },
+    {
+      "from": "LFNH",
+      "to": "LFMF",
+      "via": [
+        {
+          "name": { "en": "Sénanque Abbey", "uk": "Абатство Сенанк" },
+          "lat": 43.9283,
+          "lon": 5.1869,
+          "q": "Q1245463"
+        },
+        {
+          "name": { "en": "Lake of Sainte-Croix, Verdon", "uk": "Озеро Сент-Круа, Вердон" },
+          "lat": 43.7636,
+          "lon": 6.1839,
+          "q": "Q258818"
+        },
+        { "name": { "en": "Fréjus", "uk": "Фрежюс" }, "lat": 43.433, "lon": 6.737 }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — Lavender and the first crossing.** In early summer the Cistercian abbey of Sénanque sits in a sea of purple lavender, and Hélène gets her postcard shot. East of the Luberon, the Verdon river leaves its deep gorge and pours into the turquoise Lake of Sainte-Croix. Then the crew flies down to the sea at Fréjus. On 23 September 1913 Roland Garros took off from here in a Morane-Saulnier monoplane and, almost eight hours later, landed at Bizerte in Tunisia: the first flight across the Mediterranean. Julien circles once over the bay in silence before turning inland to Fayence, the gliding centre in the hills.\n\n*Navigation:* from Carpentras head south-east to Sénanque, then east along the Luberon and across the Durance to the Lake of Sainte-Croix; pass south of the Verdon gorge, not inside it. Continue south-east over the Var hills to Fréjus, then 11 NM north to Fayence. Cruise 4,500 ft. Fayence is one of Europe's busiest gliding sites: grass runway, winch and tug traffic, keep a sharp lookout.",
+        "uk": "**Сцена 9 — Лаванда й перший переліт.** На початку літа цистерціанське абатство Сенанк стоїть посеред моря фіолетової лаванди, і Елен отримує свій кадр-листівку. На схід від Люберону річка Вердон виходить із глибокої ущелини й вливається в бірюзове озеро Сент-Круа. Потім група спускається до моря біля Фрежюса. 23 вересня 1913 року Ролан Гаррос злетів звідси на моноплані «Моран-Сольньє» і майже через вісім годин приземлився в Бізерті в Тунісі — це був перший переліт через Середземне море. Жульєн мовчки робить одне коло над затокою і лише тоді повертає вглиб суходолу, до Файянса — планерного центру серед пагорбів.\n\n*Навігація:* із Карпантра беріть на південний схід до Сенанка, далі на схід уздовж Люберону, через Дюрансу до озера Сент-Круа; проходьте південніше від ущелини Вердону, а не всередині неї. Далі на південний схід над пагорбами Вару до Фрежюса, а звідти 11 миль на північ до Файянса. Крейсерська висота 4500 футів. Файянс — один із найжвавіших планерних центрів Європи: ґрунтова смуга, лебідка й буксирувальники, уважно дивіться довкола."
+      }
+    },
+    {
+      "from": "LFMF",
+      "to": "LFMR",
+      "via": [
+        {
+          "name": { "en": "Lac d'Allos", "uk": "Озеро Аллос" },
+          "lat": 44.2333,
+          "lon": 6.7083,
+          "q": "Q2570609"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — Into the Alps.** Hélène wants one scene of true mountains before the sea, and Julien chooses the Ubaye. The crew climbs north from Fayence over the gorges of the Var hinterland into the Alps of Haute-Provence. Lac d'Allos, a wide natural lake, lies in a bowl of rock at 2,200 m below the peaks of the Mercantour. Beyond the ridge the valley of Barcelonnette opens, a town known for the grand villas built by local families who made their fortunes in Mexico in the 19th century and came home.\n\n*Navigation:* climb steadily northbound from Fayence, crossing the Verdon valley near Castellane. Pass beside Lac d'Allos with the high ridges on your right, then descend into the Ubaye valley. Cruise 10,500 ft; fly only in good weather, mind the turbulence on the lee side of ridges and the density altitude. Barcelonnette Saint-Pons lies at about 3,700 ft in a narrow valley with an 800 m paved runway; plan the circuit inside the valley.",
+        "uk": "**Сцена 10 — В Альпи.** Перед морем Елен хоче однієї сцени справжніх гір, і Жульєн обирає долину Юбаї. Група набирає висоту на північ від Файянса — над ущелинами глибинки Вару — у бік Альп Верхнього Провансу. Озеро Аллос лежить у кам'яній чаші на висоті 2200 м під вершинами Меркантуру. За хребтом відкривається долина Барселоннетти — міста, відомого розкішними віллами, які в XIX столітті збудували місцеві родини, що розбагатіли в Мексиці й повернулися додому.\n\n*Навігація:* рівномірно набирайте висоту курсом на північ від Файянса, перетинаючи долину Вердону біля Кастеллана. Пройдіть повз озеро Аллос, тримаючи високі хребти праворуч, і знижуйтеся в долину Юбаї. Крейсерська висота 10 500 футів; летіть лише за доброї погоди, зважайте на бовтанку з підвітряного боку хребтів і на висоту за густиною. Барселоннетт-Сен-Понс лежить на висоті близько 3700 футів у вузькій долині, смуга з твердим покриттям 800 м; плануйте коло в межах долини."
+      }
+    },
+    {
+      "from": "LFMR",
+      "to": "LFMN",
+      "via": [
+        {
+          "name": { "en": "Trophy of Augustus, La Turbie", "uk": "Трофей Августа, Ла-Тюрбі" },
+          "lat": 43.7448,
+          "lon": 7.4018,
+          "q": "Q747588"
+        },
+        {
+          "name": {
+            "en": "Monaco, the Rock and the Prince's Palace",
+            "uk": "Монако, Скеля й Княжий палац"
+          },
+          "lat": 43.7314,
+          "lon": 7.42
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — The final shot.** The last scene is written in capital letters in the script: THE SEA. From Barcelonnette the crew crosses the Mercantour and follows the valleys down towards the coast. On the last ridge above Monaco stands the Trophy of Augustus at La Turbie, raised by Rome around 6 BC to celebrate the conquest of the Alpine tribes. Below it lies the Principality of Monaco, the old town on its Rock with the Prince's Palace and the harbour packed with yachts. In April 1913 this harbour hosted the first Schneider Trophy race for seaplanes, won by Maurice Prévost in a Deperdussin. Inès films the coast all the way to Nice, and Hélène finally says the word everyone has waited eleven days for: \"Cut.\"\n\n*Navigation:* from Barcelonnette climb south over the Mercantour passes, staying west of the highest peaks, then descend along the Vésubie valley. Contact Nice approach early: Monaco and the coast lie inside Nice's controlled airspace and the routes are published. Pass La Turbie and the Rock of Monaco offshore, then follow the coast west to Nice. Cruise 9,500 ft over the mountains, 1,500 ft along the coast. Nice Côte d'Azur is a busy international airport by the sea; expect a long-final sequence.",
+        "uk": "**Сцена 11 — Фінальний кадр.** Остання сцена записана у сценарії великими літерами: МОРЕ. З Барселоннетти група перетинає Меркантур і спускається долинами до узбережжя. На останньому хребті над Монако стоїть Трофей Августа в Ла-Тюрбі, споруджений Римом близько 6 року до н. е. на честь підкорення альпійських племен. Унизу — князівство Монако: старе місто на Скелі з Княжим палацом і гавань, тісна від яхт. У квітні 1913 року в цій гавані відбулися перші перегони гідролітаків на Кубок Шнайдера, і переміг у них Моріс Прево на «Депердюссені». Інес знімає узбережжя аж до Ніцци, і Елен нарешті вимовляє слово, на яке всі чекали одинадцять днів: «Стоп, знято».\n\n*Навігація:* з Барселоннетти набирайте висоту на південь через перевали Меркантуру, тримаючись західніше від найвищих вершин, потім знижуйтеся долиною Везюбії. Завчасно зв'яжіться з підходом Ніцци: Монако й узбережжя лежать у контрольованому просторі Ніцци, маршрути опубліковані. Пройдіть Ла-Тюрбі й Скелю Монако над морем, а тоді вздовж берега на захід до Ніцци. Крейсерська висота 9500 футів над горами, 1500 футів уздовж берега. Ніцца-Лазуровий Берег — жвавий міжнародний аеропорт біля моря; очікуйте довгої прямої на посадку."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Michelin_Cup"]
+}

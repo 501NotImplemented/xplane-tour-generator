@@ -1,0 +1,172 @@
+{
+  "id": "world-vfr-ae",
+  "countries": ["AE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United Arab Emirates: The Winter Wildlife Count",
+    "uk": "Об'єднані Арабські Емірати: Зимовий облік дикої природи"
+  },
+  "summary": {
+    "en": "A field biologist and her pilot have one week of clear winter weather to count the wildlife of the Emirates from the air. Nine legs from the islands of Abu Dhabi to the Liwa dunes, the Hajar Mountains, the east coast and back to the flamingos of the capital.",
+    "uk": "Польова біологиня та її пілот мають один тиждень ясної зимової погоди, щоб порахувати дику природу Еміратів з повітря. Дев'ять етапів від островів Абу-Дабі до дюн Ліви, гір Хаджар, східного узбережжя й назад — до фламінго столиці."
+  },
+  "story": {
+    "en": "Every winter, when the summer haze has cleared and the migrating birds have arrived from the north, Dr Noura Al Mansoori runs her survey. She is a field biologist, and her clipboard has columns for everything: dugongs and turtles in the shallow seas, oryx and gazelles on the islands, flamingos and herons in the lagoons, the rare mountain animals of the Hajar. Counting them from the ground would take months. From a high-wing four-seater flown low and slow, it takes a week.\n\nHer pilot this year is Karim, a former crop-duster who has never counted anything more lively than fuel drums. Noura gives him a pair of binoculars, a tally counter and one rule: the animals come first. No low passes over nesting colonies, no circling the herds, and if anything looks disturbed, they climb away.\n\nThe route is a loop through every kind of wild place the country has. It starts among the mangroves and islands of Abu Dhabi, where seagrass meadows feed one of the largest dugong populations in the world. It runs west to the island where Sheikh Zayed brought back the Arabian oryx, then south into the great dunes of Liwa, east to the limestone ridge of Jebel Hafit and the oasis of Al Ain, over the Hajar Mountains to the Gulf of Oman, north to the wadis of the east coast, and back along the Gulf past the lagoons of Dubai to the flamingo pools on the edge of the capital.\n\nEach leg is a page of Noura's survey. Fly them in order, watch the ground for movement and bring the numbers home before the weather turns.",
+    "uk": "Щозими, коли літній серпанок розвіюється, а з півночі прилітають перелітні птахи, доктор Нура аль-Мансурі проводить свій облік. Вона польова біологиня, і в її планшеті є графи для всього: дюгоні й черепахи на мілководді, орикси й газелі на островах, фламінго й чаплі в лагунах, рідкісні гірські тварини Хаджару. Порахувати їх із землі — справа на місяці. З високоплана-чотиримісника, що летить низько й повільно, — на тиждень.\n\nЦього року її пілот — Карім, колишній льотчик сільгоспавіації, який досі не рахував нічого жвавішого за бочки з пальним. Нура дає йому бінокль, механічний лічильник і одне правило: тварини понад усе. Жодних проходів на малій висоті над колоніями, жодних кіл над стадами, а якщо щось виглядає наполоханим — набирати висоту й іти геть.\n\nМаршрут — коло через усі дикі куточки країни. Воно починається серед мангрів і островів Абу-Дабі, де луки морської трави годують одну з найбільших у світі популяцій дюгоня. Далі — на захід, до острова, куди шейх Заїд повернув аравійського орикса, на південь — у великі дюни Ліви, на схід — до вапнякового хребта Джебель-Хафіт і оази Ель-Айн, через гори Хаджар до Оманської затоки, на північ — до ваді східного узбережжя, і назад уздовж Перської затоки, повз лагуни Дубая, до ставків із фламінго на околиці столиці.\n\nКожен етап — сторінка Нуриного обліку. Пролетіть їх по черзі, стежте за рухом на землі й привезіть цифри додому, поки не зіпсувалася погода."
+  },
+  "legs": [
+    {
+      "from": "OMAD",
+      "to": "XOMAX",
+      "via": [
+        {
+          "name": { "en": "Sheikh Zayed Grand Mosque", "uk": "Велика мечеть шейха Заїда" },
+          "lat": 24.4128,
+          "lon": 54.475
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1, morning — the mangrove coast.** Noura's survey begins on Al Bateen's apron at sunrise, with coffee in a flask and the tally counter clipped to Karim's knee. They take off past the white domes of the Sheikh Zayed Grand Mosque, then turn west over the channels and islands that fringe Abu Dhabi. Below, dark green mangroves line the creeks, and in the shallow water herons stand motionless on the mud. Noura counts the first ospreys of the day on their nests of driftwood.\n\nThe destination is Abu Al Abyad, a long flat island west of the capital, the first stop on the island chain.\n\n*Navigation:* depart Al Bateen eastbound to pass the Grand Mosque, then turn west along the coast. Follow the line of islands and lagoons, keeping the mainland on your left. Cruise 1,500 ft over the sea, higher over the city. Abu Al Abyad has a long paved runway in flat terrain; watch for birds on short final.",
+        "uk": "**День 1, ранок — мангрове узбережжя.** Облік Нури починається на світанку на пероні Аль-Батін — з кавою в термосі й лічильником, пристебнутим до Карімового коліна. Вони злітають повз білі бані Великої мечеті шейха Заїда, потім повертають на захід над протоками й острівцями, що облямовують Абу-Дабі. Унизу темно-зелені мангри облягають затоки, а на мілководді непорушно стоять на мулі чаплі. Нура рахує перших за день скоп на гніздах із плавника.\n\nПункт призначення — Абу-ель-Абьяд, довгий плаский острів на захід від столиці, перша зупинка в острівному ланцюжку.\n\n*Навігація:* вилітайте з Аль-Батін на схід, щоб пройти повз Велику мечеть, потім поверніть на захід уздовж берега. Тримайтеся лінії островів і лагун, материк — ліворуч. Крейсерська висота 1500 футів над морем, над містом вище. На Абу-ель-Абьяді довга бетонна смуга на пласкій місцевості; на короткій прямій стережіться птахів."
+      }
+    },
+    {
+      "from": "XOMAX",
+      "to": "OMDL",
+      "via": [
+        {
+          "name": { "en": "Marawah Island", "uk": "Острів Марава" },
+          "lat": 24.2983,
+          "lon": 53.2889,
+          "q": "Q2091525"
+        },
+        {
+          "name": { "en": "Sir Bani Yas Island", "uk": "Острів Сір-Бані-Яс" },
+          "lat": 24.3333,
+          "lon": 52.6333,
+          "q": "Q2289965"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1, afternoon — dugongs and oryx.** The waters around Marawah belong to a marine biosphere reserve, and the seagrass meadows here feed dugongs, the gentle sea cows that graze the bottom like cattle. From 1,000 ft over the clear water Noura spots grey shapes moving slowly in pairs, and Karim learns to hold the aircraft steady while she counts.\n\nFurther west lies Sir Bani Yas, which Sheikh Zayed turned into a wildlife reserve in the 1970s. Arabian oryx, once hunted to extinction in the wild, roam its plains again together with gazelles. The day ends on Delma, an old pearling island with a small town and a long runway.\n\n*Navigation:* fly west over the sea past Marawah, then on to Sir Bani Yas with its central hills. Stay at 1,000 ft or above over the water and above 2,000 ft over Sir Bani Yas to avoid disturbing the animals. Continue north-west to Delma; the runway crosses the island, and the wind blows straight off the sea.",
+        "uk": "**День 1, по обіді — дюгоні й орикси.** Води довкола Марави належать до морського біосферного заповідника, і тутешні луки морської трави годують дюгонів — сумирних морських корів, що пасуться на дні, мов худоба. З висоти 1000 футів над прозорою водою Нура помічає сірі силуети, що повільно рухаються парами, і Карім вчиться тримати літак рівно, поки вона рахує.\n\nДалі на захід лежить Сір-Бані-Яс, який шейх Заїд у 1970-х перетворив на заповідник. Аравійські орикси, яких колись винищили в дикій природі, знову ходять його рівнинами разом із газелями. День закінчується на Дельмі — старому перловому острові з невеликим містечком і довгою смугою.\n\n*Навігація:* летіть на захід над морем повз Мараву, далі до Сір-Бані-Яса з пагорбами в центрі. Тримайтеся не нижче 1000 футів над водою й не нижче 2000 футів над Сір-Бані-Ясом, щоб не турбувати тварин. Продовжуйте на північний захід до Дельми; смуга перетинає острів, а вітер дме просто з моря."
+      }
+    },
+    {
+      "from": "OMDL",
+      "to": "OMAH",
+      "via": [{ "airport": "OMAJ", "action": "low-pass", "lat": 24.1819, "lon": 52.6236 }],
+      "briefing": {
+        "en": "**Day 2, morning — the turtle shallows.** Delma's fishermen tell Noura that hawksbill turtles have been seen feeding on the reefs south of the island, and the first count of the day confirms it: small brown shells drifting over the coral heads. Pearl divers worked these same reefs for centuries, and Delma was one of the busiest pearling markets of the coast until cultured pearls ended the trade in the twentieth century.\n\nThe short hop returns to the mainland past Jebel Dhana, where the oil terminals of the western region meet the sea, and lands at Al Hamra, the starting point for the desert crossing.\n\n*Navigation:* fly south-east from Delma across the channel, make a low pass over Jebel Dhana's runway on the coast, then follow the shoreline west to Al Hamra. Cruise 1,500 ft. Stay clear of the industrial areas and flare stacks of Ruwais. Al Hamra has a paved runway in flat desert near the coast.",
+        "uk": "**День 2, ранок — черепашаче мілководдя.** Рибалки Дельми розповідають Нурі, що на рифах на південь від острова годуються черепахи-бісси, і перший облік дня це підтверджує: невеликі брунатні панцири дрейфують над кораловими голівками. На цих самих рифах століттями працювали ловці перлів, і Дельма була одним із найжвавіших перлових ринків узбережжя, аж поки у XX столітті культивовані перли не поклали край цьому промислу.\n\nКороткий переліт повертає на материк повз Джебель-Дхану, де нафтові термінали західного регіону сходяться з морем, і закінчується в Аль-Хамрі — вихідній точці для переходу через пустелю.\n\n*Навігація:* летіть на південний схід від Дельми через протоку, пройдіть на малій висоті над смугою Джебель-Дхани на березі, потім тримайтеся берегової лінії на захід до Аль-Хамри. Крейсерська висота 1500 футів. Оминайте промислові зони й факели Рувайса. В Аль-Хамрі смуга з твердим покриттям на пласкій пустельній місцевості біля узбережжя."
+      }
+    },
+    {
+      "from": "OMAH",
+      "to": "OMSM",
+      "via": [{ "airport": "OMAB", "action": "low-pass", "lat": 23.5997, "lon": 53.3794 }],
+      "briefing": {
+        "en": "**Day 2, afternoon — into the sand sea.** South of the coast the land rises into the dunes of the Liwa, the northern edge of the Rub' al Khali, the Empty Quarter. Here the survey changes: no more waterbirds, but tracks. Noura reads the sand like a page, picking out the lines left by Arabian red foxes, the neat prints of sand gazelles and the wandering trails of desert hares.\n\nThe Liwa Oasis curves in a long crescent of date farms between the dunes, and the families who farmed it were among the ancestors of the ruling houses of Abu Dhabi and Dubai. Karim lands at the edge of the oasis as the dunes turn orange in the low sun.\n\n*Navigation:* fly south into the desert, make a low pass over the oil-field strip at Buhasa, then continue east-south-east over the dunes to Liwa. There are few landmarks: use the roads and the oasis crescent. Cruise 2,500 ft; the dunes rise several hundred feet. Expect thermals and dust in the afternoon.",
+        "uk": "**День 2, по обіді — у піщане море.** На південь від узбережжя земля здіймається дюнами Ліви — північним краєм Руб-ель-Халі, Порожньої Чверті. Тут облік змінюється: замість водоплавних птахів — сліди. Нура читає пісок, мов сторінку, вирізняючи лінії, лишені аравійськими лисицями, акуратні відбитки піщаних газелей і петлясті стежки пустельних зайців.\n\nОаза Ліва вигинається довгим півмісяцем фінікових ферм між дюнами, і родини, що її обробляли, були серед предків правлячих домів Абу-Дабі й Дубая. Карім сідає на краю оази, коли дюни вже помаранчевіють у низькому сонці.\n\n*Навігація:* летіть на південь у пустелю, пройдіть на малій висоті над смугою нафтового промислу Бухаса, потім продовжуйте на схід-південний схід над дюнами до Ліви. Орієнтирів мало — користуйтеся дорогами й півмісяцем оази. Крейсерська висота 2500 футів; дюни здіймаються на кілька сотень футів. По обіді очікуйте терміків і пилу."
+      }
+    },
+    {
+      "from": "OMSM",
+      "to": "XOMAP",
+      "via": [
+        {
+          "name": { "en": "Jebel Hafit", "uk": "Джебель-Хафіт" },
+          "lat": 24.058,
+          "lon": 55.7809,
+          "q": "Q1261870"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 3 — the mountain in the desert.** The longest leg of the survey crosses the inland desert to the east, where a single long ridge of limestone rises out of the plain: Jebel Hafit. Its slopes are full of marine fossils, proof that this desert was once a sea floor, and around its foot stand stone tombs about five thousand years old, so typical that archaeologists named a whole period of Arabian prehistory after the mountain.\n\nNoura is here for the birds of prey that ride the updrafts along the ridge. Karim keeps well away from the cliffs while she counts, then turns north to the green oasis city of Al Ain and the small airfield of Zakher.\n\n*Navigation:* a long leg of about 120 NM over open desert: plan fuel with a margin. Fly east, then pass Jebel Hafit on its western side, keeping at least 2 NM from the ridge, which rises to about 4,000 ft. Cruise 5,500 ft. Zakher lies on the south-western edge of Al Ain; avoid the city at low level.",
+        "uk": "**День 3 — гора в пустелі.** Найдовший етап обліку перетинає внутрішню пустелю на схід, де з рівнини здіймається єдиний довгий вапняковий хребет — Джебель-Хафіт. Його схили сповнені морських скам'янілостей — доказ того, що ця пустеля колись була морським дном, а біля підніжжя стоять кам'яні гробниці віком близько п'яти тисяч років, настільки характерні, що археологи назвали на честь гори цілий період аравійської передісторії.\n\nНура тут заради хижих птахів, що ширяють у висхідних потоках уздовж хребта. Карім тримається подалі від скель, поки вона рахує, а потім повертає на північ — до зеленої оази Ель-Айн і невеликого аеродрому Захер.\n\n*Навігація:* довгий етап, близько 120 NM над відкритою пустелею, — пальне плануйте із запасом. Летіть на схід, обходьте Джебель-Хафіт із західного боку щонайменше за 2 NM від хребта, що здіймається приблизно до 4000 футів. Крейсерська висота 5500 футів. Захер лежить на південно-західній околиці Ель-Айна; над містом на малій висоті не літайте."
+      }
+    },
+    {
+      "from": "XOMAP",
+      "to": "OMFJ",
+      "via": [
+        {
+          "name": { "en": "Hatta Dam", "uk": "Дамба Хатта" },
+          "lat": 24.82,
+          "lon": 56.13
+        }
+      ],
+      "briefing": {
+        "en": "**Day 4, morning — across the Hajar.** Today the survey climbs into the mountains. The Hajar range runs like a spine down the east of the country, bare and brown from the air but full of life in its wadis: pools with fish and dragonflies, wild figs, and on the highest slopes the shy Arabian tahr, a mountain goat found nowhere else in the world. Noura does not expect to see one; nobody ever does at the first try.\n\nAt Hatta a dam holds a turquoise lake between the peaks, startling after days of sand. Beyond it the mountains drop to the Gulf of Oman and the port of Fujairah.\n\n*Navigation:* fly north-east from Zakher along the western foothills, then cross the mountains via the Hatta valley, keeping the lake in sight. Cruise 6,500 ft: the ridges reach over 4,000 ft and the wind can tumble over them. Descend over the coastal plain to Fujairah. The runway lies near the shore with high ground to the west.",
+        "uk": "**День 4, ранок — через Хаджар.** Сьогодні облік піднімається в гори. Хребет Хаджар тягнеться хребтиною вздовж сходу країни — голий і брунатний згори, але сповнений життя у своїх ваді: озерця з рибою та бабками, дикі фіги, а на найвищих схилах — полохливий аравійський тар, гірський козел, якого більше ніде у світі немає. Нура й не сподівається його побачити: з першої спроби не щастить нікому.\n\nУ Хатті дамба тримає між вершинами бірюзове озеро — приголомшливе видовище після днів піску. За ним гори спадають до Оманської затоки й порту Фуджейра.\n\n*Навігація:* летіть на північний схід від Захера вздовж західних передгір'їв, потім перетніть гори долиною Хатти, не випускаючи озеро з поля зору. Крейсерська висота 6500 футів: хребти сягають понад 4000 футів, і вітер може перекочуватися через них. Знижуйтеся над прибережною рівниною до Фуджейри. Смуга лежить біля берега, на заході — високий рельєф."
+      }
+    },
+    {
+      "from": "OMFJ",
+      "to": "OM01",
+      "via": [
+        {
+          "name": { "en": "Al Bidya Mosque", "uk": "Мечеть Аль-Бідья" },
+          "lat": 25.44,
+          "lon": 56.36
+        },
+        {
+          "name": { "en": "Jabal Yibir", "uk": "Джабаль-Ібір" },
+          "lat": 25.6486,
+          "lon": 56.1286,
+          "q": "Q1261909"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 4, afternoon — the east coast.** The Gulf of Oman is a different sea: deeper, cooler, with coral reefs close to the beaches and sharks and rays over the sand. Noura counts cormorants in long black lines on the water and a pod of dolphins off Khor Fakkan. At Al Bidya, Karim circles once over the oldest mosque still in use in the Emirates, a small building of stone and mud with four low domes, at least several centuries old.\n\nThen they turn inland and cross the mountains back to the west coast, passing the dark bulk of Jabal Yibir, to the little airfield of Al Saqr in Ras Al Khaimah.\n\n*Navigation:* fly north along the coast from Fujairah past Khor Fakkan to Al Bidya, then turn north-west into the mountains and pass south of Jabal Yibir. Cruise 2,000 ft along the coast and 6,500 ft over the mountains. Al Saqr has a short paved runway of under 800 m: plan a careful short-field landing.",
+        "uk": "**День 4, по обіді — східне узбережжя.** Оманська затока — інше море: глибше, прохолодніше, з кораловими рифами біля самих пляжів, з акулами й скатами над піском. Нура рахує бакланів, що довгими чорними шеренгами сидять на воді, і зграю дельфінів біля Хор-Факкана. В Аль-Бідьї Карім робить коло над найстарішою з досі діючих мечетей Еміратів — невеликою будівлею з каменю й глини з чотирма низькими банями, якій щонайменше кілька століть.\n\nПотім вони повертають углиб суходолу й перетинають гори назад до західного узбережжя, повз темну громаду Джабаль-Ібіра, до маленького аеродрому Ас-Сакр у Рас-ель-Хаймі.\n\n*Навігація:* летіть на північ уздовж узбережжя від Фуджейри повз Хор-Факкан до Аль-Бідьї, потім поверніть на північний захід у гори й пройдіть на південь від Джабаль-Ібіра. Крейсерська висота 2000 футів уздовж берега й 6500 футів над горами. В Ас-Сакрі коротка смуга з твердим покриттям, менше 800 м: плануйте обережну посадку на короткий майданчик."
+      }
+    },
+    {
+      "from": "OM01",
+      "to": "OMSJ",
+      "via": [
+        {
+          "name": { "en": "Jazirat Al Hamra old town", "uk": "Старе місто Джазірат-ель-Хамра" },
+          "lat": 25.705,
+          "lon": 55.795
+        }
+      ],
+      "briefing": {
+        "en": "**Day 5, morning — the abandoned pearling town.** On the coast south of Ras Al Khaimah stands Jazirat Al Hamra, a pearling and fishing town whose people left in the late twentieth century. From the air its coral-stone houses, wind towers and old mosque look like a model laid out on the sand. Noura counts the terns and gulls resting on the empty roofs; nature has quietly taken the town over.\n\nThe rest of the leg runs down a coast of lagoons and sandbars past Umm Al Quwain, where mangroves and islands shelter crab plovers and flamingos, to Sharjah.\n\n*Navigation:* fly south-west along the coast from Al Saqr, pass Jazirat Al Hamra on the shore, then follow the coastline past the lagoons of Umm Al Quwain and Ajman. Cruise 1,500 ft, higher over the towns. Sharjah is a busy international airport: contact approach early and expect to be sequenced with airliners.",
+        "uk": "**День 5, ранок — покинуте перлове місто.** На узбережжі на південь від Рас-ель-Хайми стоїть Джазірат-ель-Хамра — місто ловців перлів і рибалок, мешканці якого покинули його наприкінці XX століття. Згори його будинки з коралового каменю, вітрові вежі й стара мечеть схожі на макет, розкладений на піску. Нура рахує крячків і мартинів, що відпочивають на порожніх дахах: природа тихо забрала місто собі.\n\nРешта етапу пролягає вздовж узбережжя лагун і піщаних кіс повз Умм-ель-Кайвайн, де мангри й острівці дають прихисток крабовим ржанкам і фламінго, до Шарджі.\n\n*Навігація:* летіть на південний захід уздовж узбережжя від Ас-Сакра, пройдіть повз Джазірат-ель-Хамру на березі, потім тримайтеся берегової лінії повз лагуни Умм-ель-Кайвайна й Аджмана. Крейсерська висота 1500 футів, над містами вище. Шарджа — завантажений міжнародний аеропорт: заздалегідь виходьте на зв'язок із підходом і будьте готові до черги разом з авіалайнерами."
+      }
+    },
+    {
+      "from": "OMSJ",
+      "to": "XOMNK",
+      "via": [
+        {
+          "name": { "en": "Ras Al Khor Wildlife Sanctuary", "uk": "Заповідник Рас-ель-Хор" },
+          "lat": 25.19,
+          "lon": 55.335
+        },
+        {
+          "name": { "en": "Palm Jebel Ali", "uk": "Пальма Джебель-Алі" },
+          "lat": 24.99,
+          "lon": 54.99
+        },
+        {
+          "name": {
+            "en": "Al Wathba Wetland Reserve",
+            "uk": "Водно-болотний заповідник Аль-Ватба"
+          },
+          "lat": 24.26,
+          "lon": 54.61
+        }
+      ],
+      "briefing": {
+        "en": "**Day 5, afternoon — flamingos at both ends.** The last page of the survey is the most surprising. At the head of Dubai Creek, in the shadow of the city's towers, lies Ras Al Khor, a protected lagoon where hundreds of greater flamingos wade through the shallows within sight of the motorways. Further down the coast the artificial island of Palm Jebel Ali stretches into the sea. And on the edge of Abu Dhabi, at Al Wathba, flamingos gather on salty pools in the desert.\n\nNoura totals the numbers on her knee as Karim lands at Sas Al Nakhl: a week, nine legs and thousands of animals, all counted without disturbing one.\n\n*Navigation:* depart Sharjah south-west, pass Ras Al Khor at the head of the creek at 1,500 ft above the city as cleared by Dubai control, then follow the coast past Palm Jebel Ali. Turn inland to Al Wathba, keeping 2,000 ft over the reserve, then north-west to Sas Al Nakhl. Busy airspace throughout: stay in contact with ATC.",
+        "uk": "**День 5, по обіді — фламінго з обох кінців.** Остання сторінка обліку найнесподіваніша. У верхів'ї Дубайської затоки, в тіні міських хмарочосів, лежить Рас-ель-Хор — заповідна лагуна, де сотні рожевих фламінго бродять мілководдям просто на очах в автострад. Далі вздовж узбережжя в море тягнеться штучний острів Пальма Джебель-Алі. А на околиці Абу-Дабі, в Аль-Ватбі, фламінго збираються на солоних ставках посеред пустелі.\n\nНура підбиває підсумки на коліні, поки Карім сідає в Сас-ель-Нахлі: тиждень, дев'ять етапів і тисячі тварин — усіх пораховано, і жодну не потурбовано.\n\n*Навігація:* вилітайте з Шарджі на південний захід, пройдіть над Рас-ель-Хором у верхів'ї затоки на висоті 1500 футів над містом за дозволом дубайського диспетчера, потім тримайтеся узбережжя повз Пальму Джебель-Алі. Поверніть углиб суходолу до Аль-Ватби, тримаючи 2000 футів над заповідником, потім на північний захід до Сас-ель-Нахля. Повітряний простір усюди завантажений: тримайте зв'язок з УПР."
+      }
+    }
+  ],
+  "sources": []
+}

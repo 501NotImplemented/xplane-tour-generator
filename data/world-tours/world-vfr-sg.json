@@ -1,0 +1,139 @@
+{
+  "id": "world-vfr-sg",
+  "countries": ["SG", "MY", "ID"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Singapore, Riau and Johor: Grandmother's Laksa",
+    "uk": "Сінгапур, Ріау й Джохор: Бабусина лакса"
+  },
+  "summary": {
+    "en": "A flight instructor from Seletar inherits her grandmother's handwritten recipe book — and finds one word in the famous laksa recipe smudged beyond reading. Eight legs around the Strait of Singapore, the Riau islands, Melaka and Johor, visiting the kitchens where her grandmother learned to cook, in search of the missing ingredient.",
+    "uk": "Льотна інструкторка із Селетара отримує в спадок бабусину рукописну книгу рецептів — і виявляє, що одне слово в рецепті славетної лакси розмите так, що не прочитати. Вісім етапів довкола Сінгапурської протоки, островів Ріау, Малакки й Джохору — кухнями, де бабуся вчилася готувати, у пошуках зниклого інгредієнта."
+  },
+  "story": {
+    "en": "Everyone in the family agrees that nobody made laksa like Grandma Siew Lan. Her version — a curry-coconut broth, rich and orange, poured over thick rice noodles with prawns, cockles and a scatter of chopped leaves — was the centre of every New Year and every birthday for fifty years. When she moved in with her daughter and stopped cooking, she gave her notebook to her granddaughter Rachel, a flight instructor at Seletar, with one instruction: \"Make it properly.\"\n\nRachel tries. The laksa is good, but it is not *the* laksa. She reads the recipe again and finds the problem: one line, halfway down the page, has been splashed with broth decades ago, and the ingredient written there is a brown stain. Grandma, asked directly, only smiles and says she learned that recipe a little at a time, from a lot of kitchens.\n\nThe notebook itself is the map. Its margins are full of names and places: a fishmonger on Bintan, a sago mill on Lingga, a coffee shop in Kluang, an aunt in Melaka who taught her to make spice paste on a stone. Grandma Siew Lan grew up in a world where the Strait of Singapore was a neighbourhood, not a border, and families, cooks and recipes moved freely between the islands of Riau, the Malay peninsula and the port city at its tip.\n\nRachel books a week off, borrows the flying club's high-wing four-seater and plans a loop: south across the strait into Indonesia's Riau islands, west along the chain to Karimun and Bengkalis, north across the Strait of Malacca to Melaka, through the rubber and palm-oil country of Johor to the island of Tioman, and home to Singapore. At each stop she will ask the same question.\n\nEach leg is a page of the notebook. Fly them in order — over warm sea, green islands and the busiest shipping lanes in the world — and find out what the stain is hiding.",
+    "uk": "Уся родина згодна: ніхто не готував лаксу так, як бабуся Сю Лань. Її варіант — каррі-кокосовий бульйон, густий і помаранчевий, налитий на товсту рисову локшину з креветками, серцевидками й жменькою посіченого листя, — п'ятдесят років був серцем кожного Нового року й кожних іменин. Коли бабуся переїхала до доньки й перестала куховарити, вона віддала свій зошит онуці Рейчел, льотній інструкторці в Селетарі, з одним напуттям: «Готуй як слід».\n\nРейчел старається. Лакса виходить добра, але це не та лакса. Вона перечитує рецепт і знаходить причину: один рядок посеред сторінки десятиліття тому забризкало бульйоном, і інгредієнт, записаний там, — тепер просто бура пляма. Бабуся на пряме запитання лише всміхається й каже, що вчилася цього рецепта потроху, на багатьох кухнях.\n\nСам зошит і є мапою. Його поля повні імен і місць: рибний торговець на Бінтані, саговий млин на Лінгзі, кав'ярня в Клуанзі, тітка в Малацці, яка навчила її розтирати пасту зі спецій на камені. Бабуся Сю Лань виросла у світі, де Сінгапурська протока була сусідством, а не кордоном, і родини, кухарі й рецепти вільно переходили між островами Ріау, Малайським півостровом і портовим містом на його кінчику.\n\nРейчел бере тиждень відпустки, позичає в аероклубу чотиримісний високоплан і планує коло: на південь через протоку до індонезійських островів Ріау, на захід уздовж ланцюжка до Карімуну й Бенгкаліса, на північ через Малаккську протоку до Малакки, крізь каучуковий і пальмовий край Джохору до острова Тіоман — і додому, до Сінгапуру. На кожній зупинці вона ставитиме те саме запитання.\n\nКожен етап — сторінка зошита. Пролетіть їх по черзі — над теплим морем, зеленими островами й найжвавішими судноплавними шляхами світу — і дізнайтеся, що ховає пляма."
+  },
+  "legs": [
+    {
+      "from": "WSSL",
+      "to": "WIDN",
+      "via": [
+        {
+          "name": { "en": "Helix Bridge, Marina Bay", "uk": "Міст Подвійної спіралі, Марина-Бей" },
+          "lat": 1.2876,
+          "lon": 103.861,
+          "q": "Q2681107"
+        },
+        {
+          "name": { "en": "Batam Island", "uk": "Острів Батам" },
+          "lat": 1.0875,
+          "lon": 104.0197,
+          "q": "Q4842953"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 1 — The fishmonger of Bintan.** Rachel takes off from Seletar, built as a Royal Air Force base in the late 1920s and now Singapore's home of light aviation, and flies a farewell pass along the city: the towers of the financial district, the double-helix footbridge across Marina Bay, and the anchorages beyond, where hundreds of ships lie waiting. Then south across the Strait of Singapore, over the industrial shores of Batam, to Bintan and the port of Tanjung Pinang. The notebook's first margin note reads *Pak Harun, fish market, Tanjung Pinang — the prawns must be from here*. Pak Harun's son still runs the stall. He has never heard of the stain, but he laughs and says Siew Lan always bought double.\n\n*Navigation:* depart Seletar and follow Singapore ATC instructions closely — the airspace is among the busiest in Asia. Pass south of the city over Marina Bay, cross the strait south-east to Batam, keeping clear of Hang Nadim's zone, and continue east across the water to Bintan and Tanjung Pinang. Cruise 2,000 ft; life jackets aboard. International flight — clear customs at Tanjung Pinang.",
+        "uk": "**Сторінка 1 — Рибалка з Бінтана.** Рейчел злітає із Селетара — колишньої бази Королівських ВПС, збудованої наприкінці 1920-х, а нині домівки легкої авіації Сінгапуру — і робить прощальний проліт уздовж міста: вежі фінансового кварталу, пішохідний міст у формі подвійної спіралі через Марина-Бей і рейди за ним, де на якорі чекають сотні суден. Далі на південь через Сінгапурську протоку, над промисловими берегами Батама, до Бінтана й порту Танджунг-Пінанг. Перша нотатка на полях зошита: *Пак Харун, рибний ринок, Танджунг-Пінанг — креветки тільки звідси*. Ятку досі тримає син Пак Харуна. Про пляму він не чув, але сміється й каже, що Сю Лань завжди брала подвійну порцію.\n\n*Навігація:* вилітайте із Селетара й ретельно виконуйте вказівки сінгапурського диспетчера — це один із найзавантаженіших просторів Азії. Пройдіть на південь від міста над Марина-Бей, перетніть протоку на південний схід до Батама, оминаючи зону Ханг-Надіма, і далі на схід над водою до Бінтана й Танджунг-Пінанга. Крейсерська висота 2000 футів; рятувальні жилети на борту. Міжнародний переліт — митне оформлення в Танджунг-Пінангу."
+      }
+    },
+    {
+      "from": "WIDN",
+      "to": "WIDS",
+      "via": [
+        {
+          "name": { "en": "Lingga Island", "uk": "Острів Лінгга" },
+          "lat": -0.1356,
+          "lon": 104.6254,
+          "q": "Q1862862"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 2 — Sago and tin.** South of Bintan the Riau islands scatter across a shallow green sea, and the route crosses the equator — Rachel insists on a little wing-waggle as the GPS ticks from north to south. Lingga was once the seat of the Riau-Lingga sultanate, and above its forests rises Mount Daik with its notched, split summit, a landmark sailors have used for centuries. The notebook says *sago from Lingga — not the shop kind*. Just south lies Singkep, an island that lived for a century on its tin mines; the old pits are now green lakes. At Dabo an old woman at the market sells Rachel a bag of pearl sago and a recipe for a dessert, but shakes her head at the stain.\n\n*Navigation:* depart Tanjung Pinang to the south and fly over the islands and straits to Lingga; pass Mount Daik on its eastern side, well clear of the summit. Continue south across the strait to Singkep and Dabo. Cruise 3,000 ft. Afternoon thunderstorms are common here — fly in the morning and keep an island within gliding reach where you can.",
+        "uk": "**Сторінка 2 — Саго й олово.** На південь від Бінтана острови Ріау розсипаються мілким зеленим морем, і маршрут перетинає екватор — Рейчел наполягає на маленькому помахуванні крилами, коли GPS перескакує з півночі на південь. Лінгга колись була осідком султанату Ріау-Лінгга, а над її лісами здіймається гора Дайк із зазубреною, розщепленою вершиною — орієнтир, яким моряки користуються століттями. У зошиті сказано: *саго з Лінгги — не крамничне*. Трохи південніше — Сінгкеп, острів, що століття жив зі своїх олов'яних копалень; старі кар'єри тепер — зелені озера. На ринку в Дабо стара жінка продає Рейчел мішечок перлового саго й рецепт десерту, але на пляму лише хитає головою.\n\n*Навігація:* вилітайте з Танджунг-Пінанга на південь і летіть над островами й протоками до Лінгги; гору Дайк обходьте зі східного боку, подалі від вершини. Далі на південь через протоку до Сінгкепа й Дабо. Крейсерська висота 3000 футів. Пообідні грози тут звичні — летіть уранці й, де можна, тримайте острів у межах планування."
+      }
+    },
+    {
+      "from": "WIDS",
+      "to": "WIBT",
+      "via": [
+        {
+          "name": { "en": "Kundur Island", "uk": "Острів Кундур" },
+          "lat": 0.7356,
+          "lon": 103.4278,
+          "q": "Q1792129"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 3 — The long crossing.** The longest leg: north-west from Singkep across a wide stretch of open water dotted with tiny islands and fishing platforms on stilts, back over the equator, to Kundur and Karimun. Rachel flies it with one eye on the clouds and the other on the engine gauges; the sea below is the colour of jade. Karimun sits at the southern entrance of the Strait of Malacca, and from its hills the parade of ships heading to and from Singapore never ends. The notebook names an *Auntie Rosnah, Tanjung Balai — sambal*. Auntie Rosnah's granddaughter makes the sambal now, so fierce that Rachel's eyes stream. \"Your grandma could never eat it,\" she says. \"She came for the conversation.\"\n\n*Navigation:* depart Dabo to the north-west and cross about 60 NM of open water with scattered islands to Kundur; carry life jackets and a raft, and plan fuel with a reserve. Continue north across the strait to Karimun. Cruise 3,500 ft for gliding range. Karimun's runway lies on the island's south side.",
+        "uk": "**Сторінка 3 — Довга переправа.** Найдовший етап: на північний захід від Сінгкепа через широку відкриту воду, поцятковану крихітними острівцями й рибальськими платформами на палях, назад через екватор до Кундура й Карімуна. Рейчел летить, одним оком стежачи за хмарами, а другим — за приладами двигуна; море внизу кольору нефриту. Карімун стоїть біля південного входу до Малаккської протоки, і з його пагорбів видно нескінченну процесію суден, що йдуть до Сінгапуру й назад. Зошит називає *тітку Роснах, Танджунг-Балай — самбал*. Самбал тепер готує онука тітки Роснах, такий лютий, що в Рейчел течуть сльози. «Твоя бабуся ніколи не могла його їсти, — каже вона. — Вона приїжджала заради розмови».\n\n*Навігація:* вилітайте з Дабо на північний захід і перетніть близько 60 миль відкритої води з розкиданими острівцями до Кундура; візьміть рятувальні жилети й пліт, плануйте паливо із запасом. Далі на північ через протоку до Карімуна. Крейсерська висота 3500 футів — заради дальності планування. Смуга Карімуна — на південному боці острова."
+      }
+    },
+    {
+      "from": "WIBT",
+      "to": "WIBS",
+      "via": [
+        {
+          "name": { "en": "Rangsang Island", "uk": "Острів Рангсанг" },
+          "lat": 1.0214,
+          "lon": 102.9192,
+          "q": "Q1852295"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 4 — The coast of mangroves.** West of Karimun the islands change character: no more granite hills, but low, flat land fringed by mangroves and cut by dark tea-coloured rivers draining the peat forests of Sumatra. Rangsang, Padang and Bengkalis lie off the coast like a row of green rafts. Bengkalis is known for the terubuk, a fish prized for its roe, and the notebook says simply *Bengkalis — ask about the dried shrimp*. The man at the airfield, a retired refinery worker, knows exactly whom to ask; within an hour Rachel is sitting on a wooden veranda over the water with a sack of tiny pink dried shrimp in her lap. Closer — but the stain, the old lady insists, is not shrimp.\n\n*Navigation:* depart Karimun to the west across the strait and fly along the chain of low islands — Rangsang, then Padang — to Bengkalis, crossing the narrow channel to the Sumatran shore at Sei Pakning. Cruise 2,000 ft. The terrain is flat and featureless; navigate by the island shapes and the river mouths. The Sei Pakning strip is short (about 800 m) beside the refinery.",
+        "uk": "**Сторінка 4 — Мангровий берег.** На захід від Карімуна острови змінюються: жодних гранітних пагорбів, лише низька пласка земля в облямівці мангрів, порізана темними річками кольору чаю, що стікають із торф'яних лісів Суматри. Рангсанг, Паданг і Бенгкаліс лежать біля берега, мов ряд зелених плотів. Бенгкаліс славиться рибою терубук, яку цінують за ікру, а в зошиті написано просто: *Бенгкаліс — спитати про сушені креветки*. Чоловік на аеродромі, колишній працівник нафтопереробного заводу, точно знає, кого питати; за годину Рейчел уже сидить на дерев'яній веранді над водою з мішком крихітних рожевих сушених креветок на колінах. Ближче — але пляма, запевняє стара пані, не креветки.\n\n*Навігація:* вилітайте з Карімуна на захід через протоку й летіть уздовж ланцюжка низьких островів — Рангсанг, потім Паданг — до Бенгкаліса, перетинаючи вузьку протоку до суматранського берега в Сей-Пакнінгу. Крейсерська висота 2000 футів. Місцевість пласка й одноманітна — орієнтуйтеся за обрисами островів і гирлами річок. Смуга Сей-Пакнінга коротка (близько 800 м), біля заводу."
+      }
+    },
+    {
+      "from": "WIBS",
+      "to": "WMKM",
+      "via": [
+        {
+          "name": { "en": "Bengkalis Island", "uk": "Острів Бенгкаліс" },
+          "lat": 1.4748,
+          "lon": 102.2946,
+          "q": "Q1136429"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 5 — Across the busiest strait.** North across the Strait of Malacca, one of the busiest shipping lanes on Earth: from 3,000 ft the tankers and container ships look like a moving line of bricks laid across the water. On the far side lies Melaka, the old trading port that gave the strait its name, a UNESCO World Heritage city since 2008, with the red Dutch Stadthuys and its Chinese shophouses along the river. This is the page Rachel has been waiting for: *Aunty Bee Hoon, Jonker Street — rempah on the batu lesung*. Aunty Bee Hoon's daughter shows her how to pound the spice paste on a granite mortar, the Nyonya way, and adds a spoonful of dark palm sugar, gula Melaka. Rachel writes everything down. It is very good. It is still not the laksa.\n\n*Navigation:* depart Sei Pakning to the north-east over Bengkalis Island, then cross the Strait of Malacca — about 35 NM of open water — to the Malaysian coast. Life jackets aboard; stay above 2,500 ft over the shipping lanes. Melaka airport lies north of the city. International flight — clear customs at Melaka.",
+        "uk": "**Сторінка 5 — Через найжвавішу протоку.** На північ через Малаккську протоку, один із найжвавіших судноплавних шляхів на Землі: з 3000 футів танкери й контейнеровози схожі на рухомий ряд цеглин, викладених через воду. На тому боці — Малакка, старий торговий порт, що дав протоці ім'я, від 2008 року місто Світової спадщини ЮНЕСКО, з червоною голландською ратушею Стадтгейс і китайськими крамницями-будинками вздовж ріки. На цю сторінку Рейчел чекала: *Тітонька Бі Хун, вулиця Джонкер — ремпах на бату-лесунгу*. Донька тітоньки Бі Хун показує, як розтирати пасту зі спецій у гранітній ступці по-ньонськи, і додає ложку темного пальмового цукру, ґула-малака. Рейчел усе записує. Дуже смачно. І все одно не та лакса.\n\n*Навігація:* вилітайте із Сей-Пакнінга на північний схід над островом Бенгкаліс, далі перетніть Малаккську протоку — близько 35 миль відкритої води — до малайзійського берега. Рятувальні жилети на борту; над судноплавними шляхами не нижче 2500 футів. Аеропорт Малакки — на північ від міста. Міжнародний переліт — митне оформлення в Малацці."
+      }
+    },
+    {
+      "from": "WMKM",
+      "to": "WMAP",
+      "via": [
+        {
+          "name": { "en": "Mount Ledang", "uk": "Гора Леданг" },
+          "lat": 2.3742,
+          "lon": 102.6078,
+          "q": "Q8520849"
+        }
+      ],
+      "briefing": {
+        "en": "**Page 6 — Coffee by the railway.** Inland from Melaka rises Mount Ledang, Gunung Ledang, at 1,276 m the highest peak of Johor, the setting of the old Malay legend of a fairy princess who set a sultan impossible conditions for her hand. Rachel passes it on the south side, then flies over endless rows of oil palms and rubber trees to Kluang, a railway town in the heart of Johor. The notebook's note is the shortest yet: *Kluang — coffee, kaya, ask Ah Seng*. Ah Seng is long gone, but the coffee shop by the station still roasts its beans with butter and sugar, and the old men at the marble tables remember a lady from Singapore who came every year for the kaya. One of them squints at the stain. \"Leaf,\" he says. \"That's a leaf.\"\n\n*Navigation:* depart Melaka to the east, pass Mount Ledang on its southern side — clouds often cap the summit — and continue east over the plantations to Kluang. Cruise 3,500 ft. Kluang's runway is unpaved (about 1,250 m) and can be soft after rain.",
+        "uk": "**Сторінка 6 — Кава біля залізниці.** Углиб від Малакки здіймається гора Леданг, Ґунунг-Леданг, — 1276 метрів, найвища вершина Джохору, місце дії старої малайської легенди про чарівну принцесу, яка поставила султанові нездійсненні умови свого шлюбу. Рейчел минає гору з південного боку й летить над нескінченними рядами олійних пальм і гевей до Клуанга, залізничного містечка в серці Джохору. Нотатка в зошиті — найкоротша: *Клуанг — кава, кая, спитати Ах Сенга*. Ах Сенга давно нема, але кав'ярня біля вокзалу досі смажить зерна з маслом і цукром, а старі чоловіки за мармуровими столиками пам'ятають пані із Сінгапуру, яка щороку приїжджала по каю. Один із них мружиться на пляму. «Листок, — каже він. — Це листок».\n\n*Навігація:* вилітайте з Малакки на схід, обійдіть гору Леданг з південного боку — вершину часто накриває хмара — і далі на схід над плантаціями до Клуанга. Крейсерська висота 3500 футів. Смуга Клуанга ґрунтова (близько 1250 м) і після дощу може розкиснути."
+      }
+    },
+    {
+      "from": "WMAP",
+      "to": "WMBT",
+      "via": [{ "airport": "WMAU", "action": "low-pass", "lat": 2.3833, "lon": 103.865 }],
+      "briefing": {
+        "en": "**Page 7 — The island of the dragon.** A leaf, then. Rachel flies east across Johor to the South China Sea coast at Mersing, the little fishing town from which the boats leave for the islands, and makes a low pass over its grass strip. Ahead, out at sea, rises Tioman: a mountainous island covered with rainforest, its southern tip crowned by two sharp rock peaks that local legend says are the horns of a dragon who turned into the island. The notebook says *Tioman — Mak Som — the green*. Mak Som's kitchen is now a beach café, run by her grandson, and behind it grows a patch of a slender, pungent herb. He picks a handful and holds it out. Rachel recognises the smell instantly: it is the smell of every New Year of her childhood.\n\n*Navigation:* depart Kluang to the north-east over the plantations and forest to Mersing on the coast and fly a low pass over the short strip. Then cross about 30 NM of sea to Tioman. Cruise 3,000 ft. Tioman's runway (about 900 m) lies on the west coast between the sea and steep forested slopes — fly a careful approach from the sea and expect turbulence near the hills.",
+        "uk": "**Сторінка 7 — Острів дракона.** Отже, листок. Рейчел летить на схід через Джохор до узбережжя Південнокитайського моря в Мерсінгу — рибальському містечку, звідки відходять човни на острови, — і робить низький проліт над його трав'яною смугою. Попереду в морі здіймається Тіоман: гористий острів у тропічному лісі, чий південний край увінчують дві гострі скелі, які, за місцевою легендою, є рогами дракона, що обернувся на острів. У зошиті: *Тіоман — Мак Сом — зелень*. Кухня Мак Сом тепер — пляжна кав'ярня її онука, а за нею росте грядка тонкої, пахучої трави. Він зриває жменю й простягає. Рейчел упізнає запах одразу: так пахнув кожен Новий рік її дитинства.\n\n*Навігація:* вилітайте з Клуанга на північний схід над плантаціями й лісом до Мерсінга на узбережжі й виконайте низький проліт над короткою смугою. Далі перетніть близько 30 миль моря до Тіомана. Крейсерська висота 3000 футів. Смуга Тіомана (близько 900 м) лежить на західному березі між морем і крутими лісистими схилами — заходьте обережно з боку моря й чекайте турбулентності біля пагорбів."
+      }
+    },
+    {
+      "from": "WMBT",
+      "to": "WSSL",
+      "via": [{ "airport": "WMKJ", "action": "low-pass", "lat": 1.6406, "lon": 103.6703 }],
+      "briefing": {
+        "en": "**Page 8 — The leaf at home.** The herb is daun kesum, laksa leaf, the sharp, peppery leaf scattered over every bowl of laksa in the region. Rachel has bought it in plastic packets all her life and never once thought of writing it down. She flies home with a bunch of it in a wet towel on the back seat, south along the coast of Johor and over Senai, Johor Bahru's airport, with a low pass for the controllers who have watched her go by all week. Then across the Strait of Johor to Seletar. That evening she cooks for the whole family. Grandma Siew Lan tastes the broth, puts down the spoon and points out of the window at her old flowerpot on the balcony, where a slender green herb has been growing for thirty years. \"I told you,\" she says. \"A little at a time, from a lot of kitchens. The last one is yours.\"\n\n*Navigation:* depart Tioman to the south-west, cross the sea back to the Johor coast and fly south-west over the forest and plantations to Senai for the low pass as cleared. Then cross the Strait of Johor to Seletar, following Singapore ATC instructions exactly. Cruise 3,000 ft. International flight — clear customs at Seletar.",
+        "uk": "**Сторінка 8 — Листок удома.** Ця трава — даун-кесум, лаксовий листок, гострий, перцевий, яким посипають кожну миску лакси в цьому краї. Рейчел усе життя купувала його в пластикових пакетиках і жодного разу не подумала записати. Вона летить додому з пучком у мокрому рушнику на задньому сидінні — на південь уздовж узбережжя Джохору й над Сенаї, аеропортом Джохор-Бару, з низьким прольотом для диспетчерів, які цілий тиждень спостерігали, як вона пролітає. Далі через Джохорську протоку до Селетара. Того вечора вона готує для всієї родини. Бабуся Сю Лань куштує бульйон, відкладає ложку й показує у вікно на свій старий вазон на балконі, де тридцять років росте тонка зелена трава. «Я ж казала, — мовить вона. — Потроху, на багатьох кухнях. Остання — твоя».\n\n*Навігація:* вилітайте з Тіомана на південний захід, перетніть море назад до узбережжя Джохору й летіть на південний захід над лісом і плантаціями до Сенаї для низького прольоту за дозволом. Далі перетніть Джохорську протоку до Селетара, точно виконуючи вказівки сінгапурського диспетчера. Крейсерська висота 3000 футів. Міжнародний переліт — митне оформлення в Селетарі."
+      }
+    }
+  ]
+}

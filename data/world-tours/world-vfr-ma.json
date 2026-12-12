@@ -1,0 +1,191 @@
+{
+  "id": "world-vfr-ma",
+  "countries": ["MA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Morocco: The Schoolchildren's Mail",
+    "uk": "Марокко: Пошта школярів"
+  },
+  "summary": {
+    "en": "A young pilot carries a sack of letters written by children of the Rif to children on the edge of the Sahara, and every school on the way adds its own. Ten legs from the Mediterranean over the imperial cities and the High Atlas to the Atlantic coast, in the wake of the old airmail pilots.",
+    "uk": "Молода пілотеса везе мішок листів, які діти з Рифу написали дітям на краю Сахари, і кожна школа на шляху докладає свої. Десять етапів від Середземного моря через імперські міста й Високий Атлас до атлантичного узбережжя — слідами давніх пілотів авіапошти."
+  },
+  "story": {
+    "en": "It began as a school project in Al Hoceima. A geography teacher asked her class to write letters to children they would never meet, in a town at the other end of the country, and to send them the old way — by air. Salma, a young pilot who once sat in that same classroom, offered to fly them.\n\nThe idea grew. A school in Tetouan heard about it and wanted to add letters, then one in Fes, then one in Marrakech. By the time Salma finished planning, her route crossed the whole of Morocco: from the Mediterranean through the Rif, past the imperial cities, over the High Atlas and down the Atlantic coast to Tan-Tan, where a class was waiting for the sack of mail. At every stop a teacher would meet the aircraft, hand over a bundle of envelopes and stamp the sack with the school's cachet.\n\nSalma knows she is following famous wings. A hundred years ago the pilots of the Latécoère airmail line flew letters from France to Casablanca and on down this coast to Cape Juby and Dakar, in open-cockpit biplanes, over a desert where a forced landing could mean days of waiting. At Cape Juby, just south of Tan-Tan, Antoine de Saint-Exupéry was station chief in 1927 and 1928 and wrote his first novel, *Southern Mail*.\n\nHer aircraft is a modern four-seater with a GPS, but the rules of the mail have not changed: the letters must arrive. Fly the ten legs in order, collect a bundle at every stop, and deliver the children's words to the edge of the Sahara.",
+    "uk": "Усе почалося зі шкільного проєкту в Ель-Хосеймі. Учителька географії попросила клас написати листи дітям, яких вони ніколи не зустрінуть, у місто на іншому кінці країни, — і відправити їх по-старому, повітрям. Сальма, молода пілотеса, яка колись сиділа в тому самому класі, зголосилася їх відвезти.\n\nЗадум розрісся. Про нього почула школа в Тетуані й захотіла додати своїх листів, потім школа у Фесі, потім у Марракеші. Коли Сальма закінчила планування, її маршрут перетнув усе Марокко: від Середземного моря через Риф, повз імперські міста, над Високим Атласом і вниз атлантичним узбережжям до Тан-Тану, де на мішок пошти чекав клас. На кожній зупинці літак зустрічатиме вчитель, передаватиме пачку конвертів і ставитиме на мішок шкільну печатку.\n\nСальма знає, що летить за славетними крилами. Сто років тому пілоти авіапоштової лінії Латекоера возили листи з Франції до Касабланки й далі вниз цим узбережжям до мису Джубі й Дакара — на біпланах із відкритими кабінами, над пустелею, де вимушена посадка могла означати дні очікування. На мисі Джубі, трохи південніше від Тан-Тану, Антуан де Сент-Екзюпері 1927–1928 років був начальником станції й написав свій перший роман «Південна пошта».\n\nЇї літак — сучасний чотиримісник із GPS, але закон пошти не змінився: листи мусять дійти. Пролетіть десять етапів по черзі, забирайте пачку на кожній зупинці й доставте дитячі слова на край Сахари."
+  },
+  "legs": [
+    {
+      "from": "GMTA",
+      "to": "GMTN",
+      "via": [
+        {
+          "name": { "en": "Al Hoceima National Park", "uk": "Національний парк Ель-Хосейма" },
+          "lat": 35.1803,
+          "lon": -4.1216,
+          "q": "Q3132083"
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 1 — The bay of Al Hoceima.** The whole class comes to the airfield to see the sack loaded: forty envelopes, some decorated with drawings of the sea, one with a pressed flower. Salma takes off over the bay, one of the most beautiful on the Mediterranean, and turns west along the coast of Al Hoceima National Park, where the Rif mountains plunge into clear water in cliffs and hidden coves. Fishing villages sit at the mouths of valleys that can be reached only by sea or by steep tracks. Then the mountains open to the plain of Tetouan, a city whose white medina is on the UNESCO World Heritage List.\n\n*Navigation:* depart west over the bay and follow the coastline with the shore on your left, at 2,500 ft and at least 500 ft above the cliff tops. Past Jebha the coast turns north-west; cut inland across the foothills to Tetouan. The Rif rises steeply behind the coast. Tetouan's runway lies near the sea east of the city.",
+        "uk": "**Пачка 1 — Затока Ель-Хосейми.** Подивитися, як вантажать мішок, на летовище приходить увесь клас: сорок конвертів, деякі прикрашені малюнками моря, один — із засушеною квіткою. Сальма злітає над затокою, однією з найгарніших на Середземномор'ї, і повертає на захід уздовж узбережжя національного парку Ель-Хосейма, де гори Рифу обриваються в прозору воду кручами й прихованими бухтами. Рибальські села тулляться в гирлах долин, до яких можна дістатися лише морем або крутими стежками. А далі гори розступаються до рівнини Тетуана — міста, чия біла медина внесена до Списку світової спадщини ЮНЕСКО.\n\n*Навігація:* вилітайте на захід над затокою й тримайтеся берегової лінії, з берегом ліворуч, на 2500 футах і щонайменше на 500 футів вище від верху круч. За Джебхою узбережжя повертає на північний захід; зріжте вглиб над передгір'ями до Тетуана. За берегом Риф круто здіймається вгору. Смуга Тетуана — біля моря на схід від міста."
+      }
+    },
+    {
+      "from": "GMTN",
+      "to": "GMFA",
+      "via": [
+        {
+          "name": { "en": "Chefchaouen", "uk": "Шефшауен" },
+          "lat": 35.1688,
+          "lon": -5.2683
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 2 — The blue town.** In Tetouan a teacher hands over a bundle tied with a green ribbon and the first cachet goes onto the sack. Then Salma flies south into the Rif to Chefchaouen, founded in 1471 on a mountainside below two peaks. Its old town is painted in every shade of blue, and from above it looks like a patch of sky fallen among the grey rocks and green slopes of the Talassemtane forests. Beyond the mountains the land softens into rolling hills of olive groves around Ouezzane, an old pilgrimage town of the zawiya, where the next school waits at a small grass strip.\n\n*Navigation:* head south from Tetouan up the valley towards Chefchaouen, cruising 6,500 ft — the Rif peaks around the town exceed 6,000 ft. Orbit the blue medina at 1,500 ft above it, staying clear of the mountain behind. Then descend south-west over hills to Ouezzane. The runway is unpaved and only about 1,200 m long — check the surface and the wind.",
+        "uk": "**Пачка 2 — Синє місто.** У Тетуані вчителька передає пачку, перев'язану зеленою стрічкою, і на мішку з'являється перша печатка. Далі Сальма летить на південь у Риф, до Шефшауена, заснованого 1471 року на схилі під двома вершинами. Його старе місто пофарбоване в усі відтінки синього, і згори воно схоже на клаптик неба, що впав між сірих скель і зелених схилів лісів Таласемтану. За горами земля м'якшає в хвилясті пагорби з оливковими гаями довкола Уеззана — давнього паломницького міста завії, де на невеликій ґрунтовій смузі чекає наступна школа.\n\n*Навігація:* курс на південь від Тетуана вгору долиною до Шефшауена, крейсерська висота 6500 футів — вершини Рифу довкола міста перевищують 6000 футів. Облетіть синю медину на 1500 футах над нею, подалі від гори за містом. Далі зниження на південний захід над пагорбами до Уеззана. Смуга ґрунтова, лише близько 1200 м завдовжки — перевірте покриття й вітер."
+      }
+    },
+    {
+      "from": "GMFA",
+      "to": "GMFF",
+      "via": [
+        {
+          "name": { "en": "Volubilis", "uk": "Волюбіліс" },
+          "lat": 34.04,
+          "lon": -5.5627
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 3 — Roman stones and the oldest university.** South of Ouezzane the plain stretches towards the Zerhoun massif, and on its slope lie the ruins of Volubilis, a Roman town on the far edge of the empire, with a triumphal arch, a basilica and mosaics still in place; it is a UNESCO World Heritage Site. Just above it, the holy town of Moulay Idriss clings to two hills. Salma circles the ruins once and then flies east to Fes. In its old medina stands al-Qarawiyyin, founded in 859 by Fatima al-Fihri and often called the oldest continuously operating university in the world. The children of a Fes school have written their letters in three languages.\n\n*Navigation:* fly south-south-east from Ouezzane over farmland and low hills to Volubilis, on the western slope of Jebel Zerhoun; orbit at 1,500 ft. Then head east to Fes. Cruise 4,500 ft. Fes Saïss is a large airport south of the city at about 1,900 ft; ask for a VFR arrival early.",
+        "uk": "**Пачка 3 — Римське каміння й найстаріший університет.** На південь від Уеззана рівнина тягнеться до масиву Зерхун, а на його схилі лежать руїни Волюбіліса — римського міста на далекому краю імперії, з тріумфальною аркою, базилікою й мозаїками, що досі на своїх місцях; це пам'ятка світової спадщини ЮНЕСКО. Трохи вище чіпляється за два пагорби святе місто Мулай-Ідріс. Сальма облітає руїни один раз і летить на схід до Феса. У його старій медині стоїть аль-Каравіїн, заснований 859 року Фатімою аль-Фіхрі, — його часто називають найстарішим безперервно чинним університетом світу. Діти однієї з феських шкіл написали свої листи трьома мовами.\n\n*Навігація:* летіть на південь-південний схід від Уеззана над полями й низькими пагорбами до Волюбіліса на західному схилі Джебель-Зерхуна; облетіть його на 1500 футах. Далі на схід до Феса. Крейсерська висота 4500 футів. Фес-Саїс — великий аеропорт на південь від міста, на висоті близько 1900 футів; заздалегідь запитайте VFR-прибуття."
+      }
+    },
+    {
+      "from": "GMFF",
+      "to": "GMMD",
+      "via": [
+        {
+          "name": { "en": "Ifrane National Park", "uk": "Національний парк Іфран" },
+          "lat": 33.4318,
+          "lon": -5.1302,
+          "q": "Q1438561"
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 4 — The cedar forest.** From Fes the land climbs steadily into the Middle Atlas. Around Ifrane, a mountain town of sloping roofs that often sees snow in winter, the national park protects great forests of Atlas cedar, home to troops of Barbary macaques, and volcanic lakes among the hills. Salma flies over the dark green canopy and the limestone plateaus, then follows the long wall of the Middle Atlas south-west. At its foot lies Beni Mellal, a city of olive and orange groves fed by springs that burst from the mountainside.\n\n*Navigation:* climb south from Fes over the Saïss plain to Ifrane, cruising 8,500 ft: the plateau lies at around 5,500 ft and ridges rise higher. Then turn south-west along the mountains, keeping the main ridge on your left, and descend into the Tadla plain. Beni Mellal's long paved runway lies north of the city at about 1,600 ft, with the mountains close to the south.",
+        "uk": "**Пачка 4 — Кедровий ліс.** Від Феса земля рівно підіймається в Середній Атлас. Довкола Іфрана — гірського містечка зі спадистими дахами, де взимку нерідко лежить сніг, — національний парк охороняє великі ліси атласького кедра, де живуть зграї берберійських макак, і вулканічні озера серед пагорбів. Сальма летить над темно-зеленим пологом і вапняковими плато, а тоді тримається довгої стіни Середнього Атласу на південний захід. Біля її підніжжя лежить Бені-Меллаль — місто оливкових і апельсинових гаїв, які живлять джерела, що б'ють зі схилу гори.\n\n*Навігація:* набирайте висоту на південь від Феса над рівниною Саїс до Іфрана, крейсерська висота 8500 футів: плато лежить на висоті близько 5500 футів, а хребти вищі. Далі поворот на південний захід уздовж гір, з головним хребтом ліворуч, і зниження до рівнини Тадла. Довга смуга Бені-Меллаля з твердим покриттям — на північ від міста, на висоті близько 1600 футів, гори зовсім близько на півдні."
+      }
+    },
+    {
+      "from": "GMMD",
+      "to": "GMMZ",
+      "via": [
+        {
+          "name": { "en": "Ighil M'Goun", "uk": "Ігіль-М'Гун" },
+          "lat": 31.51,
+          "lon": -6.44,
+          "q": "Q3050555"
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 5 — Over the High Atlas.** This is the leg Salma has been preparing for. To reach Ouarzazate she must cross the High Atlas, passing the massif of Ighil M'Goun, at about 4,070 m the second-highest summit in Morocco. The northern slopes are green with valleys of walnut trees and terraced fields; on the far side the colours change to red, ochre and bare rock, and the first desert light appears. She flies early, in calm air, with the sack strapped to the rear seat. Ouarzazate, on its high plateau, is known as a film town: its studios and the desert around them have stood in for many distant lands on screen.\n\n*Navigation:* climb out of Beni Mellal to the south while still over the plain, reaching at least 13,500 ft before the main ridge, and pass M'Goun on its eastern side at least 3 NM clear. Oxygen rules apply — keep the crossing short. Then descend south-west over the Dades and Ouarzazate basins. Expect strong mountain wave in any wind. Ouarzazate lies at about 3,800 ft.",
+        "uk": "**Пачка 5 — Над Високим Атласом.** До цього етапу Сальма готувалася найдовше. Щоб дістатися Уарзазата, їй треба перетнути Високий Атлас, минаючи масив Ігіль-М'Гун — близько 4070 м, другу за висотою вершину Марокко. Північні схили зелені від долин із горіховими деревами й терасованих полів; на тому боці барви змінюються на червоні, охристі й голий камінь, і з'являється перше пустельне світло. Вона летить рано, у спокійному повітрі, з мішком, пристебнутим до заднього сидіння. Уарзазат на високому плато відомий як кіномісто: його студії й пустеля довкола них не раз грали на екрані далекі країни.\n\n*Навігація:* набирайте висоту на південь від Бені-Меллаля ще над рівниною, щоб до головного хребта мати щонайменше 13 500 футів, і обходьте М'Гун зі сходу щонайменше за 3 милі. Діють правила щодо кисню — робіть перетин коротким. Далі зниження на південний захід над улоговинами Дадесу й Уарзазата. За будь-якого вітру чекайте сильної гірської хвилі. Уарзазат лежить на висоті близько 3800 футів."
+      }
+    },
+    {
+      "from": "GMMZ",
+      "to": "GMMX",
+      "via": [
+        {
+          "name": { "en": "Aït Benhaddou", "uk": "Айт-Бен-Хаду" },
+          "lat": 31.047,
+          "lon": -7.131
+        },
+        {
+          "name": { "en": "Tizi n'Tichka pass", "uk": "Перевал Тізі-н-Тішка" },
+          "lat": 31.2858,
+          "lon": -7.3808
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 6 — The ksar and the pass.** The Ouarzazate school adds a bundle of drawings of camels and film cameras. On the way back north Salma passes Aït Benhaddou, a fortified village of earthen houses and towers climbing a hill above a river; it has been a UNESCO World Heritage Site since 1987 and has appeared in many films. Then she follows the road up the valley to the Tizi n'Tichka, the highest main road pass of the High Atlas, at about 2,260 m, and drops down the hairpins on the northern side towards the red city of Marrakech, founded by the Almoravids in the eleventh century, with the Koutoubia minaret rising above the palms.\n\n*Navigation:* fly north-west from Ouarzazate to Aït Benhaddou (about 15 NM); orbit at 1,500 ft above the ksar. Then follow the valley and the N9 road north to the Tichka pass, crossing it at 10,500 ft or higher, and descend over the foothills to Marrakech. Ask for the VFR arrival early — Menara is a busy airport.",
+        "uk": "**Пачка 6 — Ксар і перевал.** Школа в Уарзазаті докладає пачку малюнків із верблюдами й кінокамерами. Дорогою назад на північ Сальма минає Айт-Бен-Хаду — укріплене село з глиняних будинків і веж, що видираються на пагорб над рікою; від 1987 року воно у Списку світової спадщини ЮНЕСКО і з'являлося в багатьох фільмах. Далі вона тримається дороги вгору долиною до Тізі-н-Тішка — найвищого перевалу Високого Атласу на головній дорозі, близько 2260 м, — і спускається серпантинами північного боку до червоного Марракеша, заснованого Альморавідами в XI столітті, з мінаретом Кутубії над пальмами.\n\n*Навігація:* летіть на північний захід від Уарзазата до Айт-Бен-Хаду (близько 15 миль); облетіть ксар на 1500 футах над ним. Далі вздовж долини й дороги N9 на північ до перевалу Тішка, перетинаючи його на 10 500 футах або вище, і знижуйтеся над передгір'ями до Марракеша. Запитайте VFR-прибуття заздалегідь — Менара жвавий аеропорт."
+      }
+    },
+    {
+      "from": "GMMX",
+      "to": "GMMI",
+      "via": [
+        {
+          "name": { "en": "Medina of Essaouira", "uk": "Медина Ессуейри" },
+          "lat": 31.5144,
+          "lon": -9.7689
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 7 — Towards the ocean.** The Marrakech school sends the thickest bundle yet, and Salma has to repack the sack. West of the city the land opens into a dry plain dotted with argan trees, whose oil is pressed only in this corner of Morocco; goats famously climb into their branches to eat the fruit. Gradually the air turns cooler and the ocean appears: Essaouira, the old Mogador, with its eighteenth-century ramparts and harbour full of blue fishing boats. Its medina is a UNESCO World Heritage Site, and the strong trade wind that blows here most of the year makes it a town of kitesurfers. Here Salma's route meets the coast the airmail pilots once followed.\n\n*Navigation:* head west from Marrakech over the plain and low hills, cruising 4,500 ft. Approaching the coast, fly a wide turn over the medina and the harbour at 1,500 ft, then turn south-east to the airport inland. Expect a strong, gusty north wind at Essaouira, often across the runway.",
+        "uk": "**Пачка 7 — До океану.** Школа в Марракеші передає найтовщу пачку, і Сальмі доводиться перепаковувати мішок. На захід від міста земля розкривається в суху рівнину, всіяну деревами арганії, олію з яких тиснуть лише в цьому куточку Марокко; кози тут славетно видираються на гілки по плоди. Поступово повітря холоднішає, і з'являється океан: Ессуейра, давній Могадор, із мурами XVIII століття й гаванню, повною синіх рибальських човнів. Її медина — пам'ятка світової спадщини ЮНЕСКО, а сильний пасат, що дме тут більшу частину року, зробив місто столицею кайтсерферів. Тут маршрут Сальми зустрічається з узбережжям, яким колись летіли пілоти авіапошти.\n\n*Навігація:* курс на захід від Марракеша над рівниною й низькими пагорбами, крейсерська висота 4500 футів. Біля узбережжя зробіть широкий віраж над мединою й гаванню на 1500 футах, тоді поверніть на південний схід до аеропорту вглибині суходолу. В Ессуейрі чекайте сильного поривчастого північного вітру, часто бічного до смуги."
+      }
+    },
+    {
+      "from": "GMMI",
+      "to": "GMAA",
+      "via": [
+        {
+          "name": { "en": "Cape Ghir", "uk": "Мис Гір" },
+          "lat": 30.6333,
+          "lon": -9.8833
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 8 — The airmail coast.** Now Salma flies the coast exactly as the Latécoère pilots did, with the Atlantic on her right and the land on her left. The western end of the High Atlas reaches the sea at Cape Ghir, a headland of cliffs with a lighthouse, where the mountains finally end. Past it the surf beaches of Taghazout curve towards the wide bay of Agadir. The city was destroyed by an earthquake in 1960 and rebuilt a little to the south, below the ruined walls of the old kasbah on the hill. The Inezgane airfield, south of the city, is a quiet place to collect the eighth bundle.\n\n*Navigation:* follow the coast south from Essaouira at 2,500 ft, staying over the shoreline and clear of the hills inland. Round Cape Ghir offshore, then continue along the beaches to Agadir. Keep clear of Agadir Al Massira's airspace to the south-east. Inezgane lies just inland of the coast; watch for sea fog in the morning.",
+        "uk": "**Пачка 8 — Узбережжя авіапошти.** Тепер Сальма летить берегом точнісінько так, як пілоти Латекоера: Атлантика праворуч, суходіл ліворуч. Західний край Високого Атласу виходить до моря на мисі Гір — скелястому виступі з маяком, де гори нарешті закінчуються. За ним пляжі серферів Тагазута вигинаються до широкої затоки Агадіра. Місто зруйнував землетрус 1960 року, і його відбудували трохи південніше, під зруйнованими мурами старої касби на пагорбі. Летовище Інезган на південь від міста — тихе місце, щоб забрати восьму пачку.\n\n*Навігація:* тримайтеся узбережжя на південь від Ессуейри на 2500 футах, над береговою лінією й подалі від пагорбів у глибині. Обійдіть мис Гір з боку моря й далі вздовж пляжів до Агадіра. Тримайтеся осторонь від повітряного простору Агадір-Аль-Масіри на південному сході. Інезган лежить трохи вглиб від берега; вранці стережіться морського туману."
+      }
+    },
+    {
+      "from": "GMAA",
+      "to": "GMAG",
+      "via": [
+        {
+          "name": { "en": "Souss-Massa National Park", "uk": "Національний парк Сус-Маса" },
+          "lat": 30.075,
+          "lon": -9.67,
+          "q": "Q784621"
+        },
+        {
+          "name": { "en": "Sidi Ifni", "uk": "Сіді-Іфні" },
+          "lat": 29.3798,
+          "lon": -10.173
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 9 — The ibis and the arches.** South of Agadir the coast becomes wilder. Souss-Massa National Park protects dunes, estuaries and cliffs, and it is one of the last places in the wild where the northern bald ibis still nests. Further on, the little town of Sidi Ifni stands on a cliff above the ocean, its art deco buildings painted white and blue. Then Salma turns inland to Guelmim, long called the gateway of the Sahara, where caravans from the desert once traded camels and salt. The landscape is now stony and bare, and the light has the hard, white glare of the desert.\n\n*Navigation:* follow the coast south at 2,500 ft over the park, staying at least 1,000 ft above the estuaries to avoid disturbing the birds. Pass Sidi Ifni, then turn south-east inland over arid hills to Guelmim. Cruise 3,500 ft. Guelmim's runway is long and paved; expect heat, dust and gusty winds.",
+        "uk": "**Пачка 9 — Ібіс і арки.** На південь від Агадіра узбережжя стає диким. Національний парк Сус-Маса охороняє дюни, естуарії й кручі; це одне з останніх місць у дикій природі, де ще гніздиться лисий ібіс. Далі на скелі над океаном стоїть містечко Сіді-Іфні з будинками в стилі ар-деко, пофарбованими в біле й синє. Тоді Сальма повертає вглиб до Гельміма, який здавна звуть брамою Сахари: тут колись каравани з пустелі торгували верблюдами й сіллю. Краєвид уже кам'янистий і голий, а світло має жорсткий білий полиск пустелі.\n\n*Навігація:* тримайтеся узбережжя на південь на 2500 футах над парком, щонайменше на 1000 футів вище від естуаріїв, щоб не турбувати птахів. Минайте Сіді-Іфні й повертайте на південний схід углиб над посушливими пагорбами до Гельміма. Крейсерська висота 3500 футів. Смуга Гельміма довга, з твердим покриттям; чекайте спеки, пилу й поривчастого вітру."
+      }
+    },
+    {
+      "from": "GMAG",
+      "to": "GMAT",
+      "via": [
+        {
+          "name": { "en": "Plage Blanche", "uk": "Пляж Плаж-Бланш" },
+          "lat": 28.87,
+          "lon": -10.78
+        }
+      ],
+      "briefing": {
+        "en": "**Bundle 10 — Delivered.** The last leg runs back to the ocean and along Plage Blanche, a white beach that stretches for dozens of kilometres without a single building, where the desert meets the surf. Salma flies it slowly, imagining a biplane of the airmail line droning along the same line a century ago, its pilot watching the oil pressure and the sand. Then the town of Tan-Tan appears beyond the dunes. It is famous for its moussem, a great gathering of desert peoples recognised by UNESCO as part of the world's intangible heritage. On the apron a whole class is waiting. The sack has grown to six times its size, and every child gets a letter.\n\n*Navigation:* fly south-west from Guelmim to the coast and follow Plage Blanche south-west at 2,000 ft, then cut inland to Tan-Tan. Cruise 3,000 ft. Visibility can drop quickly in blowing sand and coastal haze. Tan-Tan's paved runway lies near the coast west of the town.",
+        "uk": "**Пачка 10 — Доставлено.** Останній етап повертає до океану й іде вздовж Плаж-Бланш — білого пляжу, що тягнеться на десятки кілометрів без жодної будівлі, там, де пустеля зустрічається з прибоєм. Сальма летить повільно й уявляє біплан авіапоштової лінії, що гудів над цією ж лінією сто років тому, а його пілот стежив за тиском оливи й за піском. Тоді за дюнами з'являється Тан-Тан. Місто славиться своїм мусемом — великим зібранням народів пустелі, яке ЮНЕСКО визнало частиною нематеріальної спадщини людства. На пероні чекає цілий клас. Мішок виріс ушестеро, і кожна дитина отримує лист.\n\n*Навігація:* летіть на південний захід від Гельміма до узбережжя й тримайтеся Плаж-Бланш на південний захід на 2000 футах, тоді зріжте вглиб до Тан-Тану. Крейсерська висота 3000 футів. У піщаній куряві й прибережній імлі видимість може швидко впасти. Смуга Тан-Тану з твердим покриттям — біля узбережжя на захід від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q391215",
+    "https://www.wikidata.org/wiki/Q2737891",
+    "https://www.wikidata.org/wiki/Q11858823",
+    "https://www.wikidata.org/wiki/Q3390828"
+  ]
+}

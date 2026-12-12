@@ -1,0 +1,207 @@
+{
+  "id": "world-vfr-sy",
+  "countries": ["SY"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Syria: Retracing the Flying Archaeologist",
+    "uk": "Сирія: Слідами летючого археолога"
+  },
+  "summary": {
+    "en": "An archaeologist sets out with a box of old aerial photographs to find the sites a pioneer of aerial archaeology photographed from a biplane in the 1920s. Ten legs around Syria, from the crusader castles of the coast to Damascus, the desert palaces, Palmyra and the Euphrates.",
+    "uk": "Археологиня вирушає в дорогу зі скринькою старих аерофотознімків, щоб знайти памʼятки, які піонер авіаційної археології фотографував із біплана в 1920-х. Десять етапів довкола Сирії — від хрестоносних замків узбережжя до Дамаска, пустельних палаців, Пальміри та Євфрату."
+  },
+  "story": {
+    "en": "Between 1925 and 1932 a French Jesuit named Antoine Poidebard did something no one had done in the Middle East before. He climbed into military biplanes, leaned out over the Syrian desert with a camera, and photographed what could not be seen from the ground: the faint lines of Roman roads, the squares of forgotten forts, the circles of ancient wells. In 1934 he published the results in a great book with an atlas, *La trace de Rome dans le désert de Syrie*, and aerial archaeology in the region was born.\n\nDr Nour Haddad found a set of prints from that era in the archive of her university: grey photographs with pencilled notes on the back, many of them never matched to a modern map. She is an archaeologist and a private pilot, and the idea came almost by itself. With a high-wing four-seater, a modern camera and the old prints in a folder on her knees, she will fly a loop around the country and try to photograph the same places from the same angle, almost a century later.\n\nHer route follows the layers of Syrian history. It begins on the coast with the castles of the crusaders and their opponents, crosses the Homs Gap to the mountains and monasteries around Damascus, one of the oldest continuously inhabited cities in the world, and then turns into the desert: the palaces of the Umayyad caliphs, the oasis city of Palmyra, and the great river Euphrates with its castles and lakes. It returns through Aleppo and the Orontes valley, past the water wheels of Hama and the ruins of Apamea.\n\nEach leg is a plate in Nour's folder. Fly them in order, compare the old and the new, and see the land as the first flying archaeologist saw it.",
+    "uk": "Між 1925 і 1932 роками французький єзуїт Антуан Пуадбар зробив те, чого на Близькому Сході ще ніхто не робив. Він сідав у військові біплани, перехилявся з фотоапаратом над сирійською пустелею й знімав те, чого не видно із землі: ледь помітні лінії римських доріг, квадрати забутих фортів, кола давніх колодязів. 1934 року він видав результати у великій книжці з атласом — «Слід Риму в Сирійській пустелі», — і так у регіоні народилася авіаційна археологія.\n\nДоктор Нур Хаддад натрапила в архіві свого університету на добірку відбитків тієї доби: сірі фотографії з олівцевими нотатками на звороті, чимало з яких так і не звірили із сучасною мапою. Вона археологиня й приватна пілотеса, тож ідея зʼявилася майже сама собою. На чотиримісному високоплані, із сучасною камерою та старими знімками в теці на колінах, вона облетить країну колом і спробує сфотографувати ті самі місця з того самого ракурсу — майже через століття.\n\nЇї маршрут іде шарами сирійської історії. Він починається на узбережжі із замків хрестоносців та їхніх супротивників, перетинає Хомський прохід до гір і монастирів довкола Дамаска — одного з найдавніших безперервно заселених міст світу, — а тоді повертає в пустелю: палаци халіфів з династії Омеядів, оазис Пальміра й велика ріка Євфрат з її замками й озерами. Назад він веде через Алеппо й долину Оронта, повз водяні колеса Хами й руїни Апамеї.\n\nКожен етап — знімок у теці Нур. Пролетіть їх по черзі, порівняйте давнє й нове — і побачте землю такою, якою її бачив перший летючий археолог."
+  },
+  "legs": [
+    {
+      "from": "OSLK",
+      "to": "OS70",
+      "via": [
+        {
+          "name": { "en": "Margat Castle", "uk": "Замок Маргат" },
+          "lat": 35.1511,
+          "lon": 35.9492,
+          "q": "Q906516"
+        },
+        {
+          "name": { "en": "Krak des Chevaliers", "uk": "Крак-де-Шевальє" },
+          "lat": 34.757,
+          "lon": 36.294
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 1 — The knights' castles.** Nour's first print shows a black basalt fortress on a hill above the sea. Margat was held by the Knights Hospitaller in the twelfth and thirteenth centuries, and from its walls the garrison could watch the coast road for miles. She finds the same angle on her second try.\n\nThen inland to the most famous castle of the crusades. Krak des Chevaliers, rebuilt by the Hospitallers in the twelfth century and taken by the Mamluk sultan Baybars in 1271, guards the Homs Gap, the only easy passage between the coast and the interior. In 2006 it was listed by UNESCO together with the Citadel of Salah ed-Din.\n\n*Navigation:* fly south along the coast from Latakia at 2,000 ft to Margat above Baniyas, then turn south-east into the hills. Climb to 4,500 ft and pass beside Krak des Chevaliers on its ridge. Descend east through the Homs Gap, past Lake Homs, to Al Qusayr, a long runway in the Orontes valley.",
+        "uk": "**Знімок 1 — Лицарські замки.** Перший відбиток Нур показує чорну базальтову фортецю на пагорбі над морем. Маргат у XII–XIII століттях тримали лицарі-госпітальєри, і з його мурів залога бачила прибережну дорогу на милі довкола. Той самий ракурс Нур знаходить із другої спроби.\n\nДалі вглиб суходолу, до найвідомішого замку хрестових походів. Крак-де-Шевальє, перебудований госпітальєрами в XII столітті й узятий мамлюцьким султаном Бейбарсом 1271 року, стереже Хомський прохід — єдиний легкий шлях між узбережжям і глибиною країни. 2006 року ЮНЕСКО внесло його до списку разом із цитаделлю Салах ад-Діна.\n\n*Навігація:* на південь уздовж узбережжя від Латакії на 2000 футах до Маргата над Баніясом, потім поверніть на південний схід у пагорби. Наберіть 4500 футів і пройдіть поруч із Крак-де-Шевальє на його хребті. Знижуйтеся на схід через Хомський прохід, повз Хомське озеро, до Аль-Кусайра — довгої смуги в долині Оронта."
+      }
+    },
+    {
+      "from": "OS70",
+      "to": "OS64",
+      "via": [
+        {
+          "name": {
+            "en": "Monastery of Saint Moses the Abyssinian",
+            "uk": "Монастир Святого Мойсея Ефіопа"
+          },
+          "lat": 34.0217,
+          "lon": 36.8423,
+          "q": "Q1157645"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 2 — The monastery on the cliff.** South of Homs the land rises towards the Qalamoun mountains, bare limestone ridges between the Orontes valley and the desert. Deep in a gorge on the desert side clings the monastery of Mar Musa al-Habashi, Saint Moses the Abyssinian, a stone building on a cliff ledge reached by a long staircase. Its church holds wall paintings from the eleventh and twelfth centuries, uncovered and restored in recent decades.\n\nThe old print is blurred, taken from too high, and Nour realises with a smile that Poidebard was not interested in monasteries at all: he was looking for the Roman road that ran along the edge of the mountains.\n\n*Navigation:* fly south-south-east from Al Qusayr over the plain, with the Anti-Lebanon ridges on your right. Cruise 5,500 ft. Pass beside the gorge of Mar Musa on the eastern slope of the Qalamoun — terrain rises to over 6,000 ft to the west — then descend south to An Nasiriyah, a long runway at about 2,700 ft.",
+        "uk": "**Знімок 2 — Монастир на скелі.** На південь від Хомса земля підіймається до гір Каламун — голих вапнякових хребтів між долиною Оронта й пустелею. Глибоко в ущелині з пустельного боку тулиться монастир Мар-Муса аль-Хабаші, Святого Мойсея Ефіопа, — камʼяна будівля на скельному карнизі, до якої ведуть довгі сходи. У його церкві збереглися розписи XI–XII століть, розчищені й відреставровані за останні десятиліття.\n\nСтарий знімок розмитий, зроблений надто високо, і Нур з усмішкою розуміє, що Пуадбара монастирі зовсім не цікавили: він шукав римську дорогу, що йшла вздовж краю гір.\n\n*Навігація:* на південь-південний схід від Аль-Кусайра над рівниною, хребти Антиливану праворуч. Крейсерська висота 5500 футів. Пройдіть поруч з ущелиною Мар-Муси на східному схилі Каламуну — на заході рельєф вищий за 6000 футів, — потім знижуйтеся на південь до Ен-Насірії, довгої смуги на висоті близько 2700 футів."
+      }
+    },
+    {
+      "from": "OS64",
+      "to": "OS63",
+      "via": [
+        {
+          "name": {
+            "en": "Our Lady of Saidnaya Monastery",
+            "uk": "Сейднайський монастир Богородиці"
+          },
+          "lat": 33.6994,
+          "lon": 36.375,
+          "q": "Q3320189"
+        },
+        {
+          "name": { "en": "Citadel of Damascus", "uk": "Цитадель Дамаска" },
+          "lat": 33.5117,
+          "lon": 36.3019,
+          "q": "Q206246"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 3 — The oldest city.** The convent of Our Lady of Saidnaya stands like a fortress on a rock in the mountains north of Damascus, and has drawn pilgrims for many centuries. Beyond it the ridge of Mount Qasioun drops to the green oasis of the Ghouta and the great city below.\n\nDamascus is counted among the oldest continuously inhabited cities in the world. Nour photographs the old city from a respectful height: the citadel at its north-western corner, the long straight street the Romans laid through it, and the courtyard of the Umayyad Mosque, built in the early eighth century on the site of a Roman temple and a later church.\n\n*Navigation:* climb out of An Nasiriyah to the west and cross the Qalamoun at 8,500 ft to Saidnaya, then descend south over Mount Qasioun. Pass over the old city at least 2,000 ft above it — Damascus airspace is busy, so request a transit — and continue south to Marj Ruhayyil, a long runway at about 2,200 ft.",
+        "uk": "**Знімок 3 — Найдавніше місто.** Монастир Богородиці в Сейднаї стоїть, наче фортеця, на скелі в горах на північ від Дамаска й багато століть приваблює прочан. За ним хребет гори Касьюн спадає до зеленого оазису Гута й великого міста внизу.\n\nДамаск вважають одним із найдавніших безперервно заселених міст світу. Нур фотографує старе місто зі шанобливої висоти: цитадель у його північно-західному куті, довгу пряму вулицю, яку крізь нього проклали римляни, і двір мечеті Омеядів, збудованої на початку VIII століття на місці римського храму та пізнішої церкви.\n\n*Навігація:* після зльоту з Ен-Насірії беріть на захід і перетніть Каламун на 8500 футах до Сейднаї, потім знижуйтеся на південь над горою Касьюн. Пройдіть над старим містом щонайменше на 2000 футів вище — простір Дамаска жвавий, тож запитайте транзит — і далі на південь до Мардж-Рухайїля, довгої смуги на висоті близько 2200 футів."
+      }
+    },
+    {
+      "from": "OS63",
+      "to": "OS68",
+      "via": [{ "airport": "OS61", "action": "low-pass", "lat": 33.6093, "lon": 36.7506 }],
+      "briefing": {
+        "en": "**Plate 4 — Where the desert begins.** East of Damascus the green ends almost at a line. Beyond the last orchards of the Ghouta lies the stony steppe, and the old caravan roads to Palmyra and the Euphrates set off across it. Poidebard's prints of this area are full of thin pale lines: tracks worn by centuries of camels, crossed here and there by the straight line of a Roman road.\n\nAt Dumayr Nour makes a low pass near the small town that keeps the remains of a Roman temple, then crosses the bare hills to Sayqal. Here she finally takes her first perfect match: a dry riverbed and an old track, exactly as in the photograph.\n\n*Navigation:* fly north-east from Marj Ruhayyil over the eastern edge of the Damascus oasis at 4,500 ft, keeping clear of Damascus International to the north. Make a low pass at Dumayr, then continue east over the steppe to Sayqal. Few landmarks: keep track of your heading and the low ridges to the north.",
+        "uk": "**Знімок 4 — Там, де починається пустеля.** На схід від Дамаска зелень уривається майже лінією. За останніми садами Гути лежить камʼянистий степ, і через нього вирушають старі караванні дороги до Пальміри й Євфрату. Знімки Пуадбара з цього краю сповнені тонких світлих ліній: стежок, витоптаних століттями верблюдів, що їх тут і там перетинає пряма римська дорога.\n\nНад Думайром Нур проходить на малій висоті біля містечка, де збереглися рештки римського храму, а тоді перетинає голі пагорби до Сайкаля. Тут вона нарешті робить перший ідеальний збіг: сухе русло й давня стежка — точнісінько як на фотографії.\n\n*Навігація:* на північний схід від Мардж-Рухайїля над східним краєм дамаського оазису на 4500 футах, тримаючись осторонь міжнародного аеропорту Дамаска на півночі. Проліт над Думайром, далі на схід над степом до Сайкаля. Орієнтирів мало: стежте за курсом і низькими хребтами на півночі."
+      }
+    },
+    {
+      "from": "OS68",
+      "to": "OSPR",
+      "via": [
+        {
+          "name": { "en": "Qasr al-Hayr al-Gharbi", "uk": "Каср аль-Хейр аль-Гарбі" },
+          "lat": 34.3744,
+          "lon": 37.6058,
+          "q": "Q2277692"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 5 — The caliph's desert palace.** In the early eighth century the Umayyad caliphs, who ruled from Damascus, built palaces and estates in the steppe, with dams, canals and gardens. Qasr al-Hayr al-Gharbi was built under Caliph Hisham around 727; its splendid carved gateway was taken down stone by stone and rebuilt as the entrance of the National Museum in Damascus. From the air, the square walls and the long line of the old water channel are still visible in the sand.\n\nThen north-east to Palmyra, the oasis city of palms that grew rich on the caravan trade between Rome and the East and, under Queen Zenobia in the third century, briefly challenged Rome itself.\n\n*Navigation:* fly north-north-east from Sayqal over open steppe to Qasr al-Hayr al-Gharbi and circle at 3,500 ft. Continue east-north-east to Palmyra, whose palm groves and long colonnade appear at the foot of bare hills. The airport lies east of the oasis at about 1,300 ft.",
+        "uk": "**Знімок 5 — Пустельний палац халіфа.** На початку VIII століття халіфи з династії Омеядів, що правили з Дамаска, зводили в степу палаци й маєтки з греблями, каналами й садами. Каср аль-Хейр аль-Гарбі збудували за халіфа Хішама близько 727 року; його розкішну різьблену браму розібрали камінь за каменем і знову склали як вхід до Національного музею в Дамаску. Згори квадратні мури й довга лінія давнього водогону досі проступають у піску.\n\nДалі на північний схід, до Пальміри — оазису пальм, що збагатився на караванній торгівлі між Римом і Сходом, а в III столітті, за цариці Зенобії, ненадовго кинув виклик самому Риму.\n\n*Навігація:* на північ-північний схід від Сайкаля над відкритим степом до Каср аль-Хейр аль-Гарбі, коло на 3500 футах. Далі на схід-північний схід до Пальміри: її пальмові гаї й довга колонада зʼявляються біля підніжжя голих пагорбів. Аеропорт — на схід від оазису, на висоті близько 1300 футів."
+      }
+    },
+    {
+      "from": "OSPR",
+      "to": "OSDZ",
+      "via": [
+        {
+          "name": { "en": "Qasr al-Hayr al-Sharqi", "uk": "Каср аль-Хайр аш-Шаркі" },
+          "lat": 35.0739,
+          "lon": 39.0711,
+          "q": "Q1149473"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 6 — The eastern palace.** Before leaving Palmyra Nour photographs the oasis from the north-west, where the tower tombs stand in the Valley of the Tombs and the great colonnade leads towards the sanctuary of Bel. The old print and the new one no longer match: much of the ancient city was badly damaged in recent years. She keeps both pictures, side by side.\n\nThe second Umayyad palace of the tour, Qasr al-Hayr al-Sharqi, lies alone in the steppe on the way to the Euphrates: two walled enclosures built under Hisham around 728–729, with a huge walled garden once watered by a long canal. Poidebard photographed it often. Beyond it, the green ribbon of the Euphrates appears.\n\n*Navigation:* fly north-east from Palmyra over the empty steppe, with the Bishri hills to the north. Cruise 3,500 ft. Circle Qasr al-Hayr al-Sharqi, then continue east to the Euphrates and Deir ez-Zor. The runway at Deir ez-Zor is listed as unpaved: check its condition and expect a rough surface.",
+        "uk": "**Знімок 6 — Східний палац.** Перед відльотом із Пальміри Нур фотографує оазис із північного заходу, де в Долині гробниць стоять баштові усипальниці, а велика колонада веде до святилища Бела. Старий знімок і новий уже не збігаються: значну частину давнього міста в останні роки тяжко пошкоджено. Вона зберігає обидві фотографії поруч.\n\nДругий омеядський палац туру, Каср аль-Хайр аш-Шаркі, самотньо лежить у степу на шляху до Євфрату: дві обнесені мурами садиби, зведені за Хішама близько 728–729 років, із величезним обгородженим садом, який колись поливав довгий канал. Пуадбар часто його фотографував. За ним зʼявляється зелена стрічка Євфрату.\n\n*Навігація:* на північний схід від Пальміри над порожнім степом, пагорби Бішрі на півночі. Крейсерська висота 3500 футів. Опишіть коло над Каср аль-Хайр аш-Шаркі, далі на схід до Євфрату й Дейр-ез-Зора. Смуга в Дейр-ез-Зорі значиться ґрунтовою: перевірте її стан і будьте готові до нерівного покриття."
+      }
+    },
+    {
+      "from": "OSDZ",
+      "to": "OS59",
+      "via": [
+        {
+          "name": { "en": "Baath Dam on the Euphrates", "uk": "Гребля Ель-Баас на Євфраті" },
+          "lat": 35.8853,
+          "lon": 38.7472,
+          "q": "Q2885439"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 7 — Along the great river.** The Euphrates is the oldest highway of the region. Downstream from Deir ez-Zor lie the ruins of Dura-Europos, a frontier city on a cliff above the river, which Poidebard flew over and photographed; it was rediscovered in 1920 when soldiers digging a trench uncovered its painted walls. Nour turns the other way, upstream, following the river north-west through its green belt of fields between the desert cliffs.\n\nThe river widens into reservoirs near Tabqa, where a great dam completed in the 1970s holds back the largest lake in the country. The smaller Baath dam downstream marks the end of the leg.\n\n*Navigation:* follow the Euphrates north-west from Deir ez-Zor at 2,500 ft, keeping the river on your left or right as it bends — it is the only landmark you need. Pass the Baath dam, then continue a few miles west to Tabqa, a long runway south of the lake.",
+        "uk": "**Знімок 7 — Уздовж великої ріки.** Євфрат — найдавніший шлях регіону. Нижче за течією від Дейр-ез-Зора лежать руїни Дура-Європос — прикордонного міста на кручі над рікою, над яким пролітав і яке фотографував Пуадбар; його відкрили наново 1920 року, коли солдати, копаючи окоп, натрапили на розписані стіни. Нур повертає в інший бік, проти течії, і йде рікою на північний захід зеленим поясом полів між пустельними кручами.\n\nБіля Табки ріка розливається водосховищами: велика гребля, завершена в 1970-х, тримає найбільше озеро країни. Менша гребля Ель-Баас нижче за течією позначає кінець етапу.\n\n*Навігація:* ідіть Євфратом на північний захід від Дейр-ез-Зора на 2500 футах, тримаючи ріку то ліворуч, то праворуч на вигинах, — це єдиний орієнтир, який вам потрібен. Пройдіть греблю Ель-Баас, далі кілька миль на захід до Табки — довгої смуги на південь від озера."
+      }
+    },
+    {
+      "from": "OS59",
+      "to": "OSAP",
+      "via": [
+        {
+          "name": { "en": "Qal'at Ja'bar", "uk": "Калʼат Джабар" },
+          "lat": 35.8975,
+          "lon": 38.4808,
+          "q": "Q1857888"
+        },
+        {
+          "name": { "en": "Sabkhat al-Jabbul", "uk": "Солоне озеро Джаббуль" },
+          "lat": 35.9956,
+          "lon": 37.5716,
+          "q": "Q3072369"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 8 — The island castle and the salt lake.** Qal'at Ja'bar once stood on a hill above the Euphrates valley. When the Tabqa dam filled the lake in the 1970s, the rising water turned the hill into a peninsula, and the brick castle now rises straight out of the blue. Nour's old print shows it above dry fields; her new one shows it above water. It is the most striking pair in the folder.\n\nWest of the lake lies Sabkhat al-Jabbul, a large shallow salt lake where flamingos gather in winter and salt has been collected since ancient times. Then Aleppo, whose great citadel crowns a mound in the middle of the city.\n\n*Navigation:* fly north from Tabqa to the castle on the southern shore of the lake, circle at 2,000 ft, then head west over farmland to the white shores of Sabkhat al-Jabbul. Continue west-north-west to Aleppo International, east of the city; contact approach early. Cruise 3,000 ft.",
+        "uk": "**Знімок 8 — Острівний замок і солоне озеро.** Калʼат Джабар колись стояв на пагорбі над долиною Євфрату. Коли в 1970-х гребля в Табці наповнила озеро, вода піднялася й перетворила пагорб на півострів, і тепер цегляний замок здіймається просто з блакиті. На старому знімку Нур він стоїть над сухими полями, на новому — над водою. Це найвражаюча пара в теці.\n\nНа захід від озера лежить Сабхат-ель-Джаббуль — велике мілке солоне озеро, де взимку збираються фламінго й де здавна добувають сіль. Далі Алеппо, чию величну цитадель на пагорбі видно посеред міста.\n\n*Навігація:* на північ від Табки до замку на південному березі озера, коло на 2000 футах, далі на захід над полями до білих берегів Сабхат-ель-Джаббуля. Продовжуйте на захід-північний захід до міжнародного аеропорту Алеппо на схід від міста; виходьте на звʼязок із підходом завчасно. Крейсерська висота 3000 футів."
+      }
+    },
+    {
+      "from": "OSAP",
+      "to": "OS58",
+      "via": [
+        {
+          "name": { "en": "Qasr ibn Wardan", "uk": "Каср-ібн-Вардан" },
+          "lat": 35.3667,
+          "lon": 37.2333,
+          "q": "Q2662617"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 9 — The Byzantine frontier.** Before leaving Aleppo Nour photographs the citadel, a fortified mound used since ancient times, with its great gateway and bridge built in the Middle Ages. Then she flies south into the steppe to a building that looks out of place: Qasr ibn Wardan, a palace, church and barracks of striped brick and basalt, built in the sixth century in the time of Emperor Justinian to guard the eastern edge of the Byzantine world.\n\nPoidebard's lines of forts reached this far too. From Qasr ibn Wardan the route turns south-west to Hama on the Orontes, where giant wooden water wheels, the norias, have lifted river water into aqueducts for centuries.\n\n*Navigation:* depart Aleppo south over farmland, then fly south through the steppe to Qasr ibn Wardan and circle at 2,500 ft. Turn south-west to the Orontes and Hama. Cruise 3,000 ft. Hama airfield lies just west of the city.",
+        "uk": "**Знімок 9 — Візантійський кордон.** Перед відльотом з Алеппо Нур фотографує цитадель — укріплений пагорб, заселений з давніх часів, з величною брамою й мостом, збудованими в Середньовіччі. Тоді вона летить на південь, у степ, до будівлі, що здається тут чужою: Каср-ібн-Вардан — палац, церква й казарми зі смугастої цегли та базальту, зведені в VI столітті за імператора Юстиніана, щоб стерегти східний край візантійського світу.\n\nЛанцюги фортів Пуадбара сягали й сюди. Від Каср-ібн-Вардана маршрут повертає на південний захід до Хами на Оронті, де велетенські деревʼяні водяні колеса — норії — століттями підіймають річкову воду в акведуки.\n\n*Навігація:* вилітайте з Алеппо на південь над полями, далі на південь через степ до Каср-ібн-Вардана, коло на 2500 футах. Поверніть на південний захід до Оронта й Хами. Крейсерська висота 3000 футів. Аеродром Хами — одразу на захід від міста."
+      }
+    },
+    {
+      "from": "OS58",
+      "to": "OSLK",
+      "via": [
+        {
+          "name": { "en": "Qalaat al-Madiq (Apamea)", "uk": "Калʼат-ель-Мудік (Апамея)" },
+          "lat": 35.42,
+          "lon": 36.3921,
+          "q": "Q7265911"
+        },
+        {
+          "name": { "en": "Citadel of Salah Ed-Din", "uk": "Цитадель Салах ад-Діна" },
+          "lat": 35.5958,
+          "lon": 36.0572,
+          "q": "Q277531"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 10 — The colonnade and the cliff.** Above the Ghab valley the castle of Qalaat al-Madiq crowns a hill, and beside it stretch the ruins of Apamea, one of the great cities of Roman Syria, with a colonnaded main street about two kilometres long. From the air the line of columns is as straight as a ruler.\n\nThe last plate in the folder is the Citadel of Salah ed-Din, perched on a ridge between two gorges in the coastal mountains. To separate it from the hill, its builders cut a channel through the solid rock, and a single needle of stone was left standing to carry a bridge. Nour photographs it, closes the folder and turns towards the sea.\n\n*Navigation:* fly north-west from Hama over the plain to Qalaat al-Madiq and Apamea at 3,000 ft. Cross the Ghab valley and climb to 5,000 ft over the coastal mountains to the citadel, then descend west to the coast and Latakia's airport south of the city.",
+        "uk": "**Знімок 10 — Колонада і скеля.** Над долиною Габ замок Калʼат-ель-Мудік вінчає пагорб, а поруч тягнуться руїни Апамеї — одного з великих міст римської Сирії з головною вулицею-колонадою завдовжки близько двох кілометрів. Згори лінія колон пряма, як лінійка.\n\nОстанній знімок у теці — цитадель Салах ад-Діна на хребті між двома ущелинами в прибережних горах. Щоб відокремити її від пагорба, будівничі прорубали канал у суцільній скелі й лишили стояти одну камʼяну голку, що тримала міст. Нур фотографує її, закриває теку й повертає до моря.\n\n*Навігація:* на північний захід від Хами над рівниною до Калʼат-ель-Мудіка й Апамеї на 3000 футах. Перетніть долину Габ і наберіть 5000 футів над прибережними горами до цитаделі, далі знижуйтеся на захід до узбережжя й аеропорту Латакії на південь від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Antoine_Poidebard",
+    "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/poidebard-la-trace-de-rome-dans-le-desert-de-syrie-le-limes-de-trajan-a-la-conquete-arabe-recherches-aeriennes-19251932-paris-paul-geuthner-1934-texte-pp-213-xxiv-atlas-map-161-plates-350-francs/55D9B756B5772BCB8AEA88D1A0648548"
+  ]
+}

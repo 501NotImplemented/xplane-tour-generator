@@ -1,0 +1,141 @@
+{
+  "id": "world-vfr-mz",
+  "countries": ["MZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Mozambique: From the Zambezi to the Island",
+    "uk": "Мозамбік: Від Замбезі до Острова"
+  },
+  "summary": {
+    "en": "A small film crew from Maputo has one aircraft, one camera and one idea: a documentary that follows the land from the great dam on the Zambezi across the northern highlands and Lake Niassa to the Indian Ocean. Eight legs from Cahora Bassa to the old island capital of Mozambique and the bay of Pemba.",
+    "uk": "Невелика знімальна група з Мапуту має один літак, одну камеру й одну ідею: документальний фільм, що йде за землею від великої греблі на Замбезі через північні високогір'я та озеро Ньяса до Індійського океану. Вісім етапів — від Кахора-Баси до старої острівної столиці Мозамбіку й затоки Пемба."
+  },
+  "story": {
+    "en": "Lúcia has made films about Maputo for ten years — its markets, its music, its night buses. Now a television channel has given her a slot for something bigger: a documentary about the north of her own country, which most of her friends in the capital have never seen. The budget is small. It pays for Tomás, a cameraman who can sleep anywhere, for a gyro-stabilised camera mounted under the wing, and for Zé, a bush pilot who has flown supplies around the northern provinces in his high-wing four-seater for twenty years.\n\nLúcia's idea is simple: start where the water is held back and follow the land to where it meets the sea. The film opens on the Zambezi at Cahora Bassa, one of the largest dams in Africa, and on the bridges of Tete. It climbs onto the cool green plateau of Angónia, crosses the southern waters of Lake Niassa — the lake David Livingstone reached in 1859 — and lands in Lichinga, high above the shore. Then it follows the railway of the Nacala corridor east, past Cuamba and the granite inselbergs of Nampula, to Ilha de Moçambique, the small coral island that gave the whole country its name, and on along the coast to Nacala and Pemba.\n\nZé reads the weather and the terrain, Tomás watches the light, and Lúcia writes the voice-over in a notebook on her knee. Each leg is a sequence of the film. Fly them in order and help the crew bring the north of Mozambique to the screen.",
+    "uk": "Лусія десять років знімала фільми про Мапуту — його ринки, музику, нічні автобуси. Тепер телеканал дав їй ефір для чогось більшого: документального фільму про північ її власної країни, якої більшість її друзів зі столиці ніколи не бачили. Бюджет невеликий. Його вистачає на Томаша, оператора, що вміє спати будь-де, на гіростабілізовану камеру під крилом і на Зе — пілота з бушу, який двадцять років возить вантажі північними провінціями на своєму чотиримісному високоплані.\n\nЗадум Лусії простий: почати там, де воду стримує гребля, і йти за землею туди, де вона зустрічається з морем. Фільм відкривається Замбезі біля Кахора-Баси, однієї з найбільших гребель Африки, та мостами Тете. Він підіймається на прохолодне зелене плато Ангонія, перетинає південні води озера Ньяса — того, до якого 1859 року дійшов Девід Лівінгстон, — і сідає в Лішинзі, високо над берегом. Далі він іде за залізницею Накальського коридору на схід, повз Куамбу й гранітні останці Нампули, до Ілья-ді-Мосамбіке — маленького коралового острова, що дав назву всій країні, — і вздовж узбережжя до Накали й Пемби.\n\nЗе читає погоду й рельєф, Томаш ловить світло, а Лусія пише закадровий текст у блокноті на коліні. Кожен етап — епізод фільму. Пролетіть їх по черзі й допоможіть групі привезти північ Мозамбіку на екран."
+  },
+  "legs": [
+    {
+      "from": "FQSG",
+      "to": "FQTT",
+      "via": [
+        {
+          "name": { "en": "Cahora Bassa Dam", "uk": "Гребля Кахора-Баса" },
+          "lat": -15.586,
+          "lon": 32.703
+        },
+        {
+          "name": { "en": "Kassuende Bridge", "uk": "Міст Кассуенде" },
+          "lat": -16.1923,
+          "lon": 33.6188,
+          "q": "Q12270259"
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 1 — The wall in the gorge.** The opening shot: Zé takes off from Songo, the town built for the dam's workers, and banks over the concrete arch of Cahora Bassa, wedged into a narrow gorge of the Zambezi. Behind it the reservoir stretches west for more than 250 km; below it the river, released through the turbines, rushes on towards the sea. The dam, finished in the 1970s, is one of the largest hydroelectric schemes in Africa. Then they follow the Zambezi downstream through dry hills to Tete, the hottest town in the country, where two bridges cross the river — the old suspension bridge of 1973 and the new Kassuende bridge just upstream.\n\n*Navigation:* depart Songo, circle the dam wall at a respectful height, then follow the Zambezi south-east through the hills. Pick up the Kassuende bridge west of Tete and continue to the airport on the northern bank. Cruise 3,500 ft; terrain around the gorge rises above 3,000 ft. Tete is very hot: expect turbulence and long take-off runs.",
+        "uk": "**Епізод 1 — Стіна в ущелині.** Перший кадр: Зе злітає із Сонгу, містечка, збудованого для робітників греблі, і закладає віраж над бетонною аркою Кахора-Баси, втиснутою у вузьку ущелину Замбезі. За нею водосховище тягнеться на захід понад 250 км; нижче річка, пропущена крізь турбіни, мчить далі до моря. Гребля, завершена в 1970-х, — одна з найбільших гідроелектростанцій Африки. Далі вони йдуть униз за течією Замбезі між сухими пагорбами до Тете, найспекотнішого міста країни, де річку перетинають два мости — старий висячий 1973 року й новий міст Кассуенде трохи вище за течією.\n\n*Навігація:* злітайте із Сонгу, обійдіть стіну греблі на шанобливій висоті, тоді йдіть за Замбезі на південний схід між пагорбами. Знайдіть міст Кассуенде на захід від Тете й продовжуйте до аеропорту на північному березі. Крейсерська висота 3500 футів; рельєф довкола ущелини перевищує 3000 футів. У Тете дуже спекотно: зважайте на бовтанку й довгий розбіг."
+      }
+    },
+    {
+      "from": "FQTT",
+      "to": "FQUG",
+      "via": [{ "name": { "en": "Moatize", "uk": "Моатізе" }, "lat": -16.117, "lon": 33.733 }],
+      "briefing": {
+        "en": "**Sequence 2 — Up to the cool country.** From the furnace of Tete Zé climbs north-east. Below the right wing lies Moatize, where the coal of the Zambezi valley is dug out of huge open pits — Tomás films the black terraces against the red earth. Then the ground starts to rise in steps until the bush gives way to green fields, pine plantations and red-brick villages: the Angónia plateau, high and cool, where farmers grow potatoes and maize and the evenings can be cold enough for a jacket. Ulongwe is its main town, close to the border with Malawi. Lúcia notes: \"Twenty degrees cooler in fifty minutes.\"\n\n*Navigation:* climb out of Tete to the east over Moatize, then turn north-east and follow the road towards the Malawi border, climbing with the terrain. Cruise 6,500 ft: the plateau lies above 4,000 ft and some hills rise higher. Ulongwe's paved runway lies on the plateau at about 4,300 ft; cloud can sit on the hills in the wet season.",
+        "uk": "**Епізод 2 — Угору, до прохолоди.** З пекла Тете Зе набирає висоту на північний схід. Під правим крилом — Моатізе, де вугілля долини Замбезі видобувають із величезних кар'єрів; Томаш знімає чорні тераси на тлі червоної землі. А тоді земля починає сходинками підійматися, аж поки буш не поступається зеленим полям, сосновим посадкам і селам із червоної цегли: плато Ангонія, високе й прохолодне, де фермери вирощують картоплю й кукурудзу, а вечорами буває так холодно, що потрібна куртка. Його головне містечко — Улонгве, біля кордону з Малаві. Лусія записує: «На двадцять градусів прохолодніше за п'ятдесят хвилин».\n\n*Навігація:* наберіть висоту з Тете на схід над Моатізе, тоді поверніть на північний схід і йдіть уздовж дороги до кордону з Малаві, підіймаючись разом із рельєфом. Крейсерська висота 6500 футів: плато лежить вище 4000 футів, деякі пагорби ще вищі. Бетонна смуга Улонгве — на плато, на висоті близько 4300 футів; у сезон дощів на пагорбах можуть лежати хмари."
+      }
+    },
+    {
+      "from": "FQUG",
+      "to": "FQLC",
+      "via": [
+        {
+          "name": { "en": "Lake Malawi National Park", "uk": "Національний парк Озеро Малаві" },
+          "lat": -14.0333,
+          "lon": 34.8833,
+          "q": "Q1077596"
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 3 — The lake of stars.** The most beautiful sequence of the film, Tomás insists. From Ulongwe the route crosses the southern end of Lake Niassa — called Lake Malawi on the other shore — past the rocky peninsula of Cape Maclear, a national park famous for hundreds of species of colourful cichlid fish found nowhere else. David Livingstone reached the lake in 1859, and the mission stations that followed him are still marked on the old maps. The water is so clear that Zé can see the rocks under the surface. On the eastern shore the land climbs steeply to the plateau of Lichinga, the capital of Niassa province.\n\n*Navigation:* fly north-east from Ulongwe across the border area to the southern arm of the lake and Cape Maclear (Malawi), then continue north-east across the water and climb to Lichinga on the plateau. Cruise 6,500 ft; over the lake keep within gliding distance of the shore. Lichinga lies at about 4,500 ft; the escarpment above the lake can produce strong turbulence in the afternoon.",
+        "uk": "**Епізод 3 — Озеро зірок.** Найкрасивіший епізод фільму, наполягає Томаш. Від Улонгве маршрут перетинає південний край озера Ньяса — на тому березі його називають озером Малаві — повз скелястий півострів Кейп-Маклір, національний парк, славетний сотнями видів барвистих риб-цихлід, що більше ніде не водяться. Девід Лівінгстон дійшов до озера 1859 року, і місії, що з'явилися слідом за ним, досі позначені на старих мапах. Вода така прозора, що Зе бачить каміння під поверхнею. На східному березі земля круто підіймається до плато Лішинги, столиці провінції Ньяса.\n\n*Навігація:* летіть від Улонгве на північний схід через прикордоння до південного рукава озера й Кейп-Макліра (Малаві), тоді далі на північний схід над водою і вгору до Лішинги на плато. Крейсерська висота 6500 футів; над озером тримайтеся в межах планування до берега. Лішинга лежить на висоті близько 4500 футів; уступ над озером пополудні може дати сильну бовтанку."
+      }
+    },
+    {
+      "from": "FQLC",
+      "to": "XFQ0002",
+      "via": [
+        {
+          "name": { "en": "Lake Amaramba", "uk": "Озеро Амарамба" },
+          "lat": -14.3775,
+          "lon": 35.9219,
+          "q": "Q454821"
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 4 — The quiet lakes.** In Lichinga the crew films the market in the early morning, women selling dried fish from the lake and baskets of beans. Then Zé flies south-east, down off the plateau, into a lower land of miombo woodland and shallow lakes. Lake Amaramba and its neighbour Lake Chiuta, just across the border in Malawi, sit in a broad marshy basin; fishermen work from dugouts among the reeds, and in the dry season the shores are crowded with birds. Beyond them lies Cuamba, a railway town where the line from the port of Nacala meets the line to Malawi. From here on the railway will be the crew's guide to the sea.\n\n*Navigation:* descend south-east from Lichinga over woodland to Lake Amaramba, then fly east-south-east to Cuamba; the railway approaching the town from the east makes a good line. Cruise 5,500 ft leaving the plateau, then 3,500 ft over the lake basin. Cuamba's long paved runway lies at about 2,000 ft near the town, with granite hills around.",
+        "uk": "**Епізод 4 — Тихі озера.** У Лішинзі група знімає ранковий ринок: жінки продають в'ялену озерну рибу й кошики квасолі. А тоді Зе летить на південний схід, спускаючись із плато в нижчий край лісів міомбо й мілких озер. Озеро Амарамба та його сусід Чіута, вже по той бік кордону в Малаві, лежать у широкій болотистій улоговині; рибалки працюють із довбанок серед очерету, а в сухий сезон береги вкриті птахами. За ними — Куамба, залізничне місто, де лінія з порту Накала сходиться з лінією на Малаві. Відтепер залізниця буде провідником групи до моря.\n\n*Навігація:* знижуйтеся з Лішинги на південний схід над лісом до озера Амарамба, тоді летіть на схід-південний схід до Куамби; залізниця, що підходить до міста зі сходу, — добра лінія. Крейсерська 5500 футів, поки сходите з плато, далі 3500 футів над улоговиною. Довга бетонна смуга Куамби — біля міста на висоті близько 2000 футів, довкола гранітні пагорби."
+      }
+    },
+    {
+      "from": "XFQ0002",
+      "to": "FQNP",
+      "via": [
+        { "name": { "en": "Malema", "uk": "Малема" }, "lat": -14.9486, "lon": 37.4144 },
+        { "name": { "en": "Ribáuè", "uk": "Рібауе" }, "lat": -14.9447, "lon": 38.3236 }
+      ],
+      "briefing": {
+        "en": "**Sequence 5 — The stone giants.** The long leg of the film, and the strangest landscape. East of Cuamba the plain is studded with inselbergs — bare domes of granite rising hundreds of metres straight out of the green bush, some smooth as eggs, some split into towers. Tomás runs the camera without stopping. The railway threads between them through Malema and Ribáuè, two small towns where the trains stop and the platforms fill with traders selling bananas and charcoal. At the end of the line lies Nampula, the largest city of the north, with its white cathedral and its own rocky hills on the horizon.\n\n*Navigation:* follow the railway east from Cuamba through Malema and Ribáuè to Nampula. Cruise 4,500 ft: some inselbergs rise above 3,000 ft and stand very close to the line — pass beside them, never between them in poor visibility. A long leg with few landing options: check fuel. Nampula is a busy regional airport; call early.",
+        "uk": "**Епізод 5 — Кам'яні велетні.** Довгий етап фільму і найдивніший краєвид. На схід від Куамби рівнина всіяна останцями — голими гранітними банями, що здіймаються на сотні метрів просто із зеленого бушу: одні гладенькі, мов яйце, інші розколоті на вежі. Томаш знімає без зупину. Залізниця в'ється між ними через Малему й Рібауе — два містечка, де потяги зупиняються, а перони заповнюють торговці бананами й деревним вугіллям. У кінці лінії — Нампула, найбільше місто півночі, з білим собором і власними скелястими пагорбами на обрії.\n\n*Навігація:* ідіть за залізницею на схід від Куамби через Малему й Рібауе до Нампули. Крейсерська висота 4500 футів: окремі останці вищі за 3000 футів і стоять зовсім близько до лінії — минайте їх збоку і ніколи не протискайтеся між ними за поганої видимості. Довгий етап, мало місць для посадки: перевірте пальне. Нампула — завантажений регіональний аеропорт; виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "FQNP",
+      "to": "FQLU",
+      "via": [
+        { "name": { "en": "Monapo", "uk": "Монапо" }, "lat": -14.9169, "lon": 40.3022 },
+        {
+          "name": { "en": "Ilha de Moçambique", "uk": "Ілья-ді-Мосамбіке" },
+          "lat": -15.035,
+          "lon": 40.735
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 6 — The island that named a country.** The heart of the film. East of Monapo the land flattens towards the coast, and then a narrow causeway bridge leads out to a sliver of coral: Ilha de Moçambique, barely three kilometres long. Vasco da Gama anchored here in 1498, and for centuries the island was the capital of Portuguese East Africa, until the seat moved south to Lourenço Marques, today's Maputo, in 1898. Its northern half is the Stone Town, with the fortress of São Sebastião and its palaces and churches; the southern half is the Macuti Town of houses roofed with palm thatch. The whole island is a UNESCO World Heritage Site. Lúcia asks Zé for three slow passes.\n\n*Navigation:* fly east from Nampula along the road to Monapo, then on to the coast and over the bridge to Ilha de Moçambique; circle the island at 1,500 ft without disturbing the town. Lumbo's runway lies on the mainland just across the strait. Cruise 3,000 ft inland; expect a sea breeze on the coast.",
+        "uk": "**Епізод 6 — Острів, що дав ім'я країні.** Серце фільму. На схід від Монапо земля вирівнюється до узбережжя, а тоді вузький міст-гребля веде до смужки коралу: Ілья-ді-Мосамбіке, заледве три кілометри завдовжки. 1498 року тут кинув якір Васко да Гама, і впродовж століть острів був столицею Португальської Східної Африки, аж поки 1898 року її не перенесли на південь, до Лоренсу-Маркіша, сьогоднішнього Мапуту. Північна половина острова — Кам'яне місто з фортецею Сан-Себастьян, палацами й церквами; південна — місто Макуті з будиночками під пальмовою стріхою. Увесь острів — об'єкт Світової спадщини ЮНЕСКО. Лусія просить Зе пройти над ним тричі, повільно.\n\n*Навігація:* летіть від Нампули на схід уздовж дороги до Монапо, далі до узбережжя й над мостом до Ілья-ді-Мосамбіке; обійдіть острів на 1500 футах, не турбуючи місто. Смуга Лумбо — на материку одразу через протоку. Крейсерська висота 3000 футів над суходолом; на узбережжі зважайте на морський бриз."
+      }
+    },
+    {
+      "from": "FQLU",
+      "to": "FQNC",
+      "via": [{ "name": { "en": "Mossuril", "uk": "Моссуріл" }, "lat": -14.9678, "lon": 40.6639 }],
+      "briefing": {
+        "en": "**Sequence 7 — Bays and dhows.** A short coastal hop, flown low and slow for the camera. North of Lumbo the shore breaks into bays and creeks: Mossuril Bay, with the old village of Cabaceira on its point, where the governors of the island once kept their summer houses, and fishing dhows with patched sails crossing the shallow water. Then Nacala comes into view, one of the deepest natural harbours on the east coast of Africa and the end of the railway the crew has followed from Cuamba. Tomás films a cargo ship gliding into the bay; Lúcia writes the line that will close the railway part of the film.\n\n*Navigation:* fly north from Lumbo along the shore of Mossuril Bay, then follow the coast north to the large bay of Nacala. Cruise 1,500–2,000 ft over the water and beaches, at least 1,500 ft above the town. Nacala's airport lies inland of the bay and has a very long runway; traffic is light.",
+        "uk": "**Епізод 7 — Затоки й доу.** Коротенький прибережний переліт — низько й повільно, для камери. На північ від Лумбо берег розбивається на затоки й протоки: затока Моссуріл зі старим селом Кабасейра на мисі, де колись мали літні резиденції губернатори острова, і рибальські доу з латаними вітрилами, що перетинають мілину. А тоді з'являється Накала — одна з найглибших природних гаваней на східному узбережжі Африки й кінцева станція залізниці, якою група йшла від Куамби. Томаш знімає вантажне судно, що повільно входить у затоку; Лусія пише фразу, якою закінчиться залізнична частина фільму.\n\n*Навігація:* летіть від Лумбо на північ уздовж берега затоки Моссуріл, далі за узбережжям на північ до великої затоки Накали. Крейсерська 1500–2000 футів над водою й пляжами, над містом щонайменше 1500 футів. Аеропорт Накали — углибині від затоки, смуга дуже довга, руху мало."
+      }
+    },
+    {
+      "from": "FQNC",
+      "to": "FQPB",
+      "via": [
+        {
+          "name": { "en": "Mouth of the Lúrio River", "uk": "Гирло річки Луріо" },
+          "lat": -13.5137,
+          "lon": 40.5238
+        }
+      ],
+      "briefing": {
+        "en": "**Sequence 8 — Where the rivers end.** The final sequence. Zé follows the coast north over long beaches and coral reefs to the mouth of the Lúrio, one of the great rivers of the north, which rises far inland and here spreads into a delta of sandbanks and mangroves before it meets the ocean. Lúcia has her closing image: brown river water fanning out into the blue. Beyond it lies the wide, sheltered bay of Pemba and the town on its peninsula, gateway to the coral islands of the Quirimbas archipelago. The crew lands with every memory card full. Lúcia already knows the title.\n\n*Navigation:* fly north from Nacala along the coast, staying over the beaches, to the mouth of the Lúrio, then continue north to Pemba Bay; the airport lies on the peninsula near the town. Cruise 2,000 ft along the coast, at least 1,500 ft above towns. Pemba has scheduled traffic: call early and expect a sea breeze across the runway.",
+        "uk": "**Епізод 8 — Там, де закінчуються ріки.** Останній епізод. Зе йде вздовж узбережжя на північ над довгими пляжами й кораловими рифами до гирла Луріо — однієї з великих річок півночі, що бере початок далеко вглибині суходолу, а тут розтікається дельтою мілин і мангрів, перш ніж зустрітися з океаном. Лусія має свій фінальний кадр: бура річкова вода віялом розходиться в синяві. Далі — широка захищена затока Пемби й місто на її півострові, ворота до коралових островів архіпелагу Кірімбаш. Група сідає з усіма заповненими картками пам'яті. Лусія вже знає назву фільму.\n\n*Навігація:* летіть від Накали на північ уздовж берега, тримаючись над пляжами, до гирла Луріо, далі на північ до затоки Пемба; аеропорт — на півострові біля міста. Крейсерська висота 2000 футів уздовж узбережжя, над містами щонайменше 1500 футів. У Пембі регулярні рейси: виходьте на зв'язок заздалегідь і зважайте на морський бриз упоперек смуги."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Malema",
+    "https://www.geodatos.net/en/coordinates/mozambique/ribaue",
+    "https://www.geodatos.net/en/coordinates/mozambique/monapo",
+    "https://www.geodatos.net/en/coordinates/mozambique/mossuril",
+    "https://en.wikipedia.org/wiki/L%C3%BArio_River"
+  ]
+}

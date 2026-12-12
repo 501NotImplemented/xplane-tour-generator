@@ -34,6 +34,11 @@ Ask only what is missing, in one short message:
 Ukrainian An-2 airfields, around Frankfurt). They are a good start when the
 user wants an example.
 
+For a ready VFR tour of a country, look in the library first: the app ships
+the World VFR tours, at least one story tour for every country X-Plane has an
+airfield in, tagged `world-vfr` and `country-<iso code>` (`list_tours` with
+`tag`).
+
 ## 2. Generate and compare
 
 - **Generate.** Call `generate_candidates` (or `surprise_me` when the user wants

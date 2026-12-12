@@ -1,0 +1,166 @@
+{
+  "id": "world-vfr-lt",
+  "countries": ["LT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Lithuania: The Lituanica Mail Run",
+    "uk": "Литва: Пошта «Літуаніки»"
+  },
+  "summary": {
+    "en": "In 1933 the flyers Darius and Girėnas set out to carry a bag of mail across the Atlantic to Kaunas and never arrived. A volunteer pilot from the aviation museum flies a symbolic mail run around Lithuania, collecting letters from every corner of the country and bringing them home to Kaunas, as Lituanica was meant to.",
+    "uk": "1933 року льотчики Даріус і Ґіренас вирушили через Атлантику до Каунаса з мішком пошти — і так і не долетіли. Пілотка-волонтерка авіаційного музею пролітає символічний поштовий рейс навколо Литви: збирає листи з усіх куточків країни й привозить їх додому, до Каунаса, як мала зробити «Літуаніка»."
+  },
+  "story": {
+    "en": "On 15 July 1933 two Lithuanian-American pilots, Steponas Darius and Stasys Girėnas, took off from New York in an orange single-engine Bellanca named *Lituanica*. Their goal was Kaunas, then the capital of Lithuania, and in the cabin they carried a bag of mail. After more than 6,400 kilometres and about 37 hours in the air, the aircraft crashed in the night of 17 July in a forest near Soldin in Germany, today Pszczelnik in Poland. Both men were killed. The letters were found in the wreck, and Kaunas, where tens of thousands had gathered to meet them, waited in vain.\n\nNinety years on, the airfield on the edge of Kaunas carries their names, and the Lithuanian Aviation Museum stands beside it. Rūta Kairytė, a fictional volunteer at the museum and a private pilot, has an idea for the anniversary: a mail run that finishes what *Lituanica* began. She will fly a small four-seater around the country, collect letters written by schoolchildren in every town she lands in, and on the last day bring the whole bag back to Kaunas.\n\nThe route is a circle through Lithuania's history and landscapes: the old capitals of Kernavė, Trakai and Vilnius, the lakes of the east, the Hill of Crosses, the hills and lakes of Samogitia, the amber coast of Palanga, the great dunes of the Curonian Spit, the castles along the Nemunas and the marshes of Žuvintas. Each leg is one letter in her bag — read them in the briefings, and land in Kaunas with the mail that was never delivered.",
+    "uk": "15 липня 1933 року двоє американських литовців, пілоти Степонас Даріус і Стасіс Ґіренас, злетіли з Нью-Йорка на помаранчевій одномоторній «Белланці» на ім'я *«Літуаніка»*. Метою був Каунас, тодішня столиця Литви, а в кабіні вони везли мішок пошти. Після понад 6400 кілометрів і приблизно 37 годин у повітрі в ніч на 17 липня літак розбився в лісі біля Зольдіна в Німеччині — нині це Пщельник у Польщі. Обидва загинули. Листи знайшли серед уламків, а Каунас, де їх зустрічали десятки тисяч людей, чекав марно.\n\nДев'яносто років потому аеродром на околиці Каунаса носить їхні імена, а поруч стоїть Литовський авіаційний музей. Рута Кайрите, вигадана волонтерка музею й пілотка-аматорка, має ідею до річниці: поштовий рейс, який завершить те, що почала «Літуаніка». Вона облетить країну на маленькому чотиримісному літаку, збере листи, написані школярами в кожному місті, де сідатиме, і останнього дня привезе весь мішок назад до Каунаса.\n\nМаршрут — коло литовською історією та краєвидами: давні столиці Кернаве, Тракай і Вільнюс, озера сходу, Гора хрестів, пагорби й озера Жемайтії, бурштинове узбережжя Паланги, великі дюни Куршської коси, замки над Німаном і болота Жувінтаса. Кожен етап — ще один лист у її мішку. Читайте їх у брифінгах і сідайте в Каунасі з поштою, яку так і не доставили."
+  },
+  "legs": [
+    {
+      "from": "EYKS",
+      "to": "EYVK",
+      "via": [
+        {
+          "name": { "en": "Kernavė", "uk": "Кернаве" },
+          "lat": 54.8833,
+          "lon": 24.85,
+          "q": "Q215315"
+        },
+        {
+          "name": { "en": "Gediminas' Tower, Vilnius", "uk": "Вежа Гедиміна, Вільнюс" },
+          "lat": 54.6868,
+          "lon": 25.2907,
+          "q": "Q1497616"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 1 — The old capitals.** Rūta starts with an empty mail bag and a photograph of *Lituanica* taped to the panel. The first letters wait in Vilnius, but on the way she follows the Neris to Kernavė, where five wooded hill forts stand in a row above the river valley. In the thirteenth century this was one of the first centres of the Lithuanian state; today it is a World Heritage Site.\n\nThen Vilnius itself: the red-brick Gediminas' Tower on its hill above the cathedral and the baroque roofs of the Old Town. The first letter, from a school in the Old Town, asks Rūta to wave at the tower. She does.\n\n*Navigation:* from S. Darius and S. Girėnas airfield fly east along the winding Neris valley to Kernavė (hill forts on the south bank). Continue up the Neris to Vilnius; the city lies inside Vilnius control zone, so ask for a crossing at 2,000 ft or pass north of the centre. Then a short run east to Kyviškės. Grass strip, 655 m, among fields and woods.",
+        "uk": "**Лист 1 — Давні столиці.** Рута стартує з порожнім поштовим мішком і фотографією «Літуаніки», приклеєною до панелі. Перші листи чекають у Вільнюсі, але дорогою вона йде вздовж Нярісу до Кернаве, де над долиною ріки в ряд стоять п'ять порослих лісом городищ. У XIII столітті тут був один із перших осередків Литовської держави, нині це пам'ятка Світової спадщини.\n\nДалі сам Вільнюс: червоняста цегляна вежа Гедиміна на пагорбі над собором і барокові дахи Старого міста. Перший лист, від школи зі Старого міста, просить Руту помахати вежі. Вона махає.\n\n*Навігація:* з аеродрому імені С. Даріуса і С. Ґіренаса летіть на схід звивистою долиною Нярісу до Кернаве (городища на південному березі). Далі вгору Нярісом до Вільнюса; місто в контрольованій зоні аеропорту, тож запросіть проліт на 2000 футах або обійдіть центр з півночі. Потім коротко на схід до Кивішкес. Трав'яна смуга 655 м серед полів і лісів."
+      }
+    },
+    {
+      "from": "EYVK",
+      "to": "EYPP",
+      "via": [
+        {
+          "name": { "en": "Lake Asveja", "uk": "Озеро Асвея" },
+          "lat": 55.0405,
+          "lon": 25.5094,
+          "q": "Q2453410"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 2 — The land of lakes.** North of Vilnius the country turns blue and green: Aukštaitija, the Highlands, is scattered with hundreds of lakes left by the glaciers. Lake Asveja is one of the longest in Lithuania, a narrow ribbon of water winding through the forest for some thirty kilometres, at the heart of a regional park.\n\nThe second letter is from a village school on its shore, and it is mostly drawings: a heron, a canoe, a small aeroplane with the word *Lituanica* written on it in careful capitals. Rūta reads it twice, then turns north-west across the farmland towards Panevėžys.\n\n*Navigation:* fly north from Kyviškės over forest to Lake Asveja and follow the long lake north at 1,500–2,000 ft. Then turn north-west across open farmland, past Ukmergė to the right of track, to Panevėžys. Pajuostis is a former military airfield east of the city with a long paved runway, now used by general aviation; arrive from the east and expect plenty of space.",
+        "uk": "**Лист 2 — Край озер.** На північ від Вільнюса країна стає синьо-зеленою: Аукштайтія, «Горішня земля», всіяна сотнями озер, що їх залишили льодовики. Асвея — одне з найдовших озер Литви: вузька стрічка води звивається лісом близько тридцяти кілометрів, у самому серці регіонального парку.\n\nДругий лист — від сільської школи на його березі, і там здебільшого малюнки: чапля, каное, маленький літачок, на якому старанними великими літерами написано *Lituanica*. Рута перечитує його двічі й повертає на північний захід через поля до Паневежиса.\n\n*Навігація:* з Кивішкес на північ над лісом до озера Асвея і далі вздовж нього на північ на 1500–2000 футах. Потім на північний захід над відкритими полями, лишаючи Укмерге праворуч від курсу, до Паневежиса. Паюостіс — колишній військовий аеродром на схід від міста з довгою бетонною смугою, нині для авіації загального призначення; заходьте зі сходу, місця вдосталь."
+      }
+    },
+    {
+      "from": "EYPP",
+      "to": "EYSB",
+      "via": [
+        {
+          "name": { "en": "Hill of Crosses", "uk": "Гора хрестів" },
+          "lat": 56.0153,
+          "lon": 23.4167
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 3 — A hill of a hundred thousand crosses.** West of Panevėžys the plain is wide and flat, and the Hill of Crosses near Šiauliai is not a hill at all but a low mound covered with crosses of every size — many thousands of them, wooden and metal, carved and simple, brought by pilgrims over generations. Pope John Paul II visited it in 1993.\n\nThe third letter comes from a girl whose grandfather carved one of those crosses. She asks Rūta to look for it, \"the one with a little sun on top.\" From a thousand feet it is impossible, but Rūta circles twice anyway, and promises to write back.\n\n*Navigation:* fly west from Pajuostis across flat farmland, passing north of Šiauliai airport's control zone (the former military base with a very long runway — talk to them). The Hill of Crosses lies about 12 km north of Šiauliai, east of the Riga road (A12): circle it at 1,500 ft without low passes. Barysiai is just to the north-west, a small paved runway.",
+        "uk": "**Лист 3 — Пагорб на сотню тисяч хрестів.** На захід від Паневежиса рівнина широка й пласка, а Гора хрестів біля Шяуляя — зовсім не гора, а невисокий пагорб, укритий хрестами всіх розмірів: їх багато тисяч, дерев'яних і металевих, різьблених і простих, — їх приносили прочани поколіннями. 1993 року тут побував Папа Іван Павло II.\n\nТретій лист — від дівчинки, чий дідусь вирізьбив один із цих хрестів. Вона просить Руту знайти його — «той, що з маленьким сонечком угорі». З тисячі футів це неможливо, але Рута все одно робить два кола й обіцяє написати у відповідь.\n\n*Навігація:* з Паюостіса на захід над рівними полями, обходячи з півночі контрольовану зону аеропорту Шяуляй (колишня військова база з дуже довгою смугою — виходьте на зв'язок). Гора хрестів — приблизно за 12 км на північ від Шяуляя, на схід від Ризької траси (A12): обійдіть її колом на 1500 футах, без низьких проходів. Барисяй — трохи на північний захід, коротка бетонна смуга."
+      }
+    },
+    {
+      "from": "EYSB",
+      "to": "EYPA",
+      "via": [
+        {
+          "name": { "en": "Telšiai Cathedral", "uk": "Тельшяйський собор" },
+          "lat": 55.9823,
+          "lon": 22.2462,
+          "q": "Q1736136"
+        },
+        {
+          "name": { "en": "Lake Plateliai", "uk": "Озеро Плателяй" },
+          "lat": 56.0472,
+          "lon": 21.8731,
+          "q": "Q2464737"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 4 — Samogitia.** West of Šiauliai the land starts to roll: this is Žemaitija, Samogitia, with its own dialect, its own stubborn character and its own hills. Telšiai, its capital, climbs the slopes above Lake Mastis, crowned by the cathedral of St Anthony of Padua.\n\nBeyond lies Žemaitija National Park and Lake Plateliai, the largest lake in Samogitia, with seven islands and a manor park on its shore. The fourth letter is written in the Samogitian dialect, and Rūta needs help from the Palanga ground staff to read it all.\n\nPalanga is Lithuania's summer resort: a long sandy beach, the pier, and the Tiškevičiai palace, home of the Amber Museum.\n\n*Navigation:* from Barysiai head west over rolling farmland to Telšiai and its lake, then west-north-west into the forests of Žemaitija National Park to Lake Plateliai. Cruise 2,000 ft. From Plateliai fly west to the coast and join for Palanga, an international airport just north of the town, close to the beach; follow the controller's instructions.",
+        "uk": "**Лист 4 — Жемайтія.** На захід від Шяуляя земля починає хвилюватися: це Жемайтія — зі своїм діалектом, своїм упертим характером і своїми пагорбами. Тельшяй, її столиця, здіймається схилами над озером Мастіс, а вінчає його собор святого Антонія Падуанського.\n\nДалі — Жемайтійський національний парк і Плателяй, найбільше озеро Жемайтії, із сімома островами й садибним парком на березі. Четвертий лист написаний жемайтійською говіркою, і щоб прочитати його повністю, Руті доводиться просити допомоги в наземного персоналу Паланги.\n\nПаланга — литовський літній курорт: довгий піщаний пляж, пірс і палац Тишкевичів, де міститься Музей бурштину.\n\n*Навігація:* з Барисяй на захід над горбистими полями до Тельшяя та його озера, далі на захід-північний захід у ліси Жемайтійського національного парку до озера Плателяй. Крейсерська висота 2000 футів. Від Плателяй — на захід до узбережжя і заходьте на Палангу, міжнародний аеропорт трохи на північ від міста, поруч із пляжем; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "EYPA",
+      "to": "EYND",
+      "via": [
+        { "airport": "XEY0002", "action": "low-pass", "lat": 55.7119, "lon": 21.2428 },
+        {
+          "name": { "en": "Uostadvaris Lighthouse", "uk": "Маяк Уостадваріс" },
+          "lat": 55.3443,
+          "lon": 21.2915,
+          "q": "Q3489834"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 5 — The dunes.** South along the beach to Klaipėda, Lithuania's only seaport, where the Curonian Lagoon meets the Baltic through a narrow strait. A low pass over the little grass airfield north of the city, and then the strangest landscape in the country: the Curonian Spit, a ribbon of sand and pine forest almost a hundred kilometres long, with some of the highest drifting dunes in Europe. It is a World Heritage Site.\n\nRūta crosses to the lagoon side to see the red-brick Uostadvaris lighthouse in the Nemunas delta, and then turns back over the water to Nida. In the 1930s the writer Thomas Mann built a summer house on the hill above the village. The fifth letter is from a school in Nida, and smells faintly of pine resin.\n\n*Navigation:* fly south along the coast from Palanga, crossing Klaipėda's control zone with clearance; low pass at Klaipėda airfield (grass), then south over the lagoon at 1,500 ft to the Uostadvaris lighthouse on the eastern shore. Turn west across the lagoon to Nida. The Russian border lies just south of Nida — do not continue south. Nida: short paved runway in the forest.",
+        "uk": "**Лист 5 — Дюни.** На південь уздовж пляжу до Клайпеди, єдиного морського порту Литви, де Куршська затока з'єднується з Балтикою вузькою протокою. Прохід на малій висоті над маленьким трав'яним аеродромом на північ від міста — і далі найдивовижніший краєвид країни: Куршська коса, стрічка піску й соснового лісу завдовжки майже сто кілометрів, з одними з найвищих рухомих дюн Європи. Це пам'ятка Світової спадщини.\n\nРута перелітає на бік затоки, щоб побачити цегляний маяк Уостадваріс у дельті Німану, а тоді повертає над водою до Ніди. У 1930-х письменник Томас Манн збудував собі літній будинок на пагорбі над селищем. П'ятий лист — від школи в Ніді, і він ледь чутно пахне сосновою живицею.\n\n*Навігація:* з Паланги на південь уздовж берега, перетинаючи зону Клайпеди з дозволом; прохід над аеродромом Клайпеда (трав'яний), далі на південь над затокою на 1500 футах до маяка Уостадваріс на східному березі. Поверніть на захід через затоку до Ніди. Російський кордон проходить одразу на південь від Ніди — далі на південь не летіть. Ніда — коротка бетонна смуга в лісі."
+      }
+    },
+    {
+      "from": "EYND",
+      "to": "XEY0004",
+      "via": [
+        {
+          "name": { "en": "Panemunė Castle", "uk": "Панямуне (замок)" },
+          "lat": 55.099,
+          "lon": 22.986,
+          "q": "Q1023846"
+        },
+        {
+          "name": { "en": "Lake Žuvintas", "uk": "Озеро Жувінтас" },
+          "lat": 54.4708,
+          "lon": 23.6286,
+          "q": "Q3504077"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 6 — Castles of the Nemunas.** The longest leg, and the bag is getting heavy. East across the lagoon and the meadows of the delta, then up the Nemunas, the great river of Lithuania, past the castle-studded bank of Panemunė. Panemunė Castle, built in the seventeenth century, stands on a terrace above the valley among old trees.\n\nThen south across the farmland of Suvalkija to Žuvintas, a lake slowly turning into marsh, protected since 1937 as the oldest nature reserve in Lithuania and today a biosphere reserve full of birds. The sixth letter, from a schoolboy in Alytus, is a list of all the birds he has seen at Žuvintas. It is very long.\n\n*Navigation:* from Nida cross the lagoon east, keeping well north of the Nemunas delta where it forms the border with Russia's Kaliningrad region. Follow the north bank of the Nemunas east past Jurbarkas to Panemunė Castle, then turn south-east across open farmland to Lake Žuvintas (stay high over the reserve, 2,000 ft) and on to Alytus. Alytus is a grass airfield south-west of the town.",
+        "uk": "**Лист 6 — Замки над Німаном.** Найдовший етап, і мішок стає важким. На схід через затоку й луки дельти, далі вгору Німаном, великою рікою Литви, повз береги, усіяні замками. Панямунський замок, збудований у XVII столітті, стоїть серед старих дерев на терасі над долиною.\n\nДалі — на південь над полями Сувалкії до Жувінтаса, озера, що поволі стає болотом; з 1937 року воно охороняється як найстаріший заповідник Литви, а нині це біосферний резерват, повний птахів. Шостий лист, від школяра з Алітуса, — це список усіх птахів, яких він бачив на Жувінтасі. Дуже довгий.\n\n*Навігація:* з Ніди через затоку на схід, тримаючись далеко на північ від дельти Німану, де ріка є кордоном із Калінінградською областю Росії. Північним берегом Німану на схід повз Юрбаркас до Панямунського замку, потім на південний схід над полями до озера Жувінтас (над заповідником тримайтеся високо, 2000 футів) і далі до Алітуса. Алітус — трав'яний аеродром на південному заході від міста."
+      }
+    },
+    {
+      "from": "XEY0004",
+      "to": "EYVP",
+      "via": [{ "airport": "XEY0003", "action": "touch-and-go", "lat": 54.4959, "lon": 24.7181 }],
+      "briefing": {
+        "en": "**Letter 7 — Pine forests of Dzūkija.** East of Alytus begins Dzūkija, the land of pine forests on sandy soil, of mushroom pickers and wooden villages. The rivers here are clear and fast, and the forest goes on to the horizon.\n\nThis is a short hop, but the seventh letter has to be collected in person: the pupils of a small village school are waiting at the Rudiškės strip, so Rūta touches down, rolls past the waving children, takes the envelope through the window and is airborne again a minute later. The letter is an invitation to come back in autumn, for mushrooms.\n\n*Navigation:* from Alytus fly east-north-east across the Nemunas and over the forests to Rudiškės, a short grass strip: fly a careful touch-and-go, watching for people near the field. Continue east to Paluknys, another grass airfield in the forest south-east of Trakai. Cruise 1,500 ft. The terrain is flat but landmarks are few: follow the roads and the small lakes.",
+        "uk": "**Лист 7 — Соснові ліси Дзукії.** На схід від Алітуса починається Дзукія — край соснових лісів на піщаному ґрунті, грибників і дерев'яних сіл. Ріки тут прозорі й бистрі, а ліс тягнеться до самого обрію.\n\nПереліт короткий, але сьомий лист треба забрати особисто: на смузі в Рудішкес чекають учні маленької сільської школи. Рута торкається землі, прокочується повз дітей, що махають руками, бере конверт у віконце — і за хвилину знову в повітрі. У листі — запрошення повернутися восени, по гриби.\n\n*Навігація:* з Алітуса на схід-північний схід через Німан і над лісами до Рудішкес — короткої трав'яної смуги: виконайте обережне торкання й зліт, зважаючи на людей біля поля. Далі на схід до Палукніса, ще одного трав'яного аеродрому в лісі на південний схід від Тракая. Крейсерська висота 1500 футів. Рельєф рівний, але орієнтирів мало: тримайтеся доріг і невеликих озер."
+      }
+    },
+    {
+      "from": "EYVP",
+      "to": "EYKS",
+      "via": [
+        {
+          "name": { "en": "Trakai Island Castle", "uk": "Тракайський острівний замок" },
+          "lat": 54.6525,
+          "lon": 24.9331,
+          "q": "Q1482013"
+        },
+        {
+          "name": { "en": "Pažaislis Monastery", "uk": "Пажайсляйський монастир" },
+          "lat": 54.876,
+          "lon": 24.022,
+          "q": "Q1775811"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 8 — Delivered.** The last letter is the one Rūta wrote herself, to Darius and Girėnas, and she has kept it in her jacket the whole way.\n\nFirst Trakai: the red-brick Island Castle on Lake Galvė, built in the fourteenth and fifteenth centuries, the residence of the grand dukes of Lithuania, its towers reflected in the water. Then west along the motorway and the Kaunas Reservoir to Pažaislis, a baroque monastery from the seventeenth century on the shore of the reservoir. Kaunas lies ahead, and the airfield named after the two flyers.\n\nThe welcome is smaller than the crowd of 1933, but there is a band, a museum director and a post office van. Ninety years late, the mail of *Lituanica* has arrived.\n\n*Navigation:* north-west from Paluknys to Trakai — circle the island castle at 1,500 ft, staying clear of Vilnius's controlled airspace to the east. Then west along the A1 motorway to the Kaunas Reservoir and Pažaislis on its north shore. S. Darius and S. Girėnas airfield is just beyond, close to the city centre in the Nemunas valley; paved runway.",
+        "uk": "**Лист 8 — Доставлено.** Останній лист Рута написала сама — Даріусу та Ґіренасу — і всю дорогу носила його у внутрішній кишені куртки.\n\nСпершу Тракай: червоний цегляний острівний замок на озері Гальве, зведений у XIV–XV століттях, резиденція великих князів литовських, чиї вежі віддзеркалюються у воді. Далі на захід уздовж автомагістралі й Каунаського водосховища до Пажайсляя — барокового монастиря XVII століття на березі водосховища. Попереду Каунас і аеродром, названий на честь двох льотчиків.\n\nЗустріч скромніша, ніж натовп 1933 року, але є оркестр, директор музею і поштовий фургон. Із запізненням на дев'яносто років пошта «Літуаніки» прибула.\n\n*Навігація:* з Палукніса на північний захід до Тракая — обійдіть острівний замок на 1500 футах, тримаючись осторонь контрольованого простору Вільнюса на сході. Потім на захід уздовж автомагістралі A1 до Каунаського водосховища і Пажайсляя на його північному березі. Аеродром імені С. Даріуса і С. Ґіренаса — одразу за ним, близько до центру міста в долині Німану; бетонна смуга."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Lituanica"]
+}

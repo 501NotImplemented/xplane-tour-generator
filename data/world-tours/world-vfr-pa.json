@@ -1,0 +1,170 @@
+{
+  "id": "world-vfr-pa",
+  "countries": ["PA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Panama: Between Two Oceans — A Film Crew's Journey",
+    "uk": "Панама: Між двома океанами — подорож знімальної групи"
+  },
+  "summary": {
+    "en": "A small documentary crew has ten days and one aeroplane to film Panama from the air for a film called *Between Two Oceans*. Ten legs from the Caribbean islands of Bocas del Toro over volcanoes, Pacific islands, the rainforest of Darién and the Guna Yala coast to the canal that joins the two seas.",
+    "uk": "Невелика документальна група має десять днів і один літак, щоб зняти Панаму з повітря для фільму «Між двома океанами». Десять етапів від карибських островів Бокас-дель-Торо — над вулканами, тихоокеанськими островами, тропічним лісом Дар'єна й узбережжям Гуна-Яли — до каналу, що з'єднує два моря."
+  },
+  "story": {
+    "en": "The film has a title, a modest budget and a deadline: *Between Two Oceans*, a documentary about the narrow country that joins two continents and divides two seas. Its director, Inés Batista, wants it shot almost entirely from the air, because, as she puts it, in Panama you only understand the land when you see both coasts at once.\n\nHer crew is three people. Rafael Morán, the pilot, grew up in Chitré and learned to fly over the cane fields of Coclé; he knows where the clouds build every afternoon and which strips turn to mud after rain. Nico Herrera, the camera operator, has filmed whales, carnivals and boxing matches, but never with a door removed and a harness clipped to the floor. Inés herself sits in the back with a script that changes every evening.\n\nThe plan is a journey from west to east and back to the middle: the Caribbean islands of Bocas del Toro, the volcano that watches both oceans, the wild island of Coiba, the folk towns of the Azuero peninsula, the Pearl Islands, the great forest of Darién where the road ends, the islands of Guna Yala, the Spanish forts of Portobelo — and finally the canal, opened in 1914, the reason the whole world knows Panama's name.\n\nEach leg of the tour is one scene of the film. Rafa flies, Nico films, Inés narrates. Fly them in order, keep the light behind the camera, and bring the last reel home to Panama City before the rain comes.",
+    "uk": "У фільму є назва, скромний бюджет і дедлайн: «Між двома океанами» — документальна стрічка про вузьку країну, що з'єднує два континенти й розділяє два моря. Режисерка Інес Батіста хоче зняти її майже повністю з повітря, бо, за її словами, Панаму розумієш лише тоді, коли бачиш обидва узбережжя водночас.\n\nЇї група — троє людей. Рафаель Моран, пілот, виріс у Чітре й навчився літати над тростинними полями Кокле; він знає, де щодня по обіді громадяться хмари і які смуги після дощу перетворюються на багно. Ніко Еррера, оператор, знімав китів, карнавали й боксерські поєдинки, але ще ніколи — зі знятими дверцятами й пристебнутою до підлоги страховкою. Сама Інес сидить ззаду зі сценарієм, який щовечора змінюється.\n\nЗадум — подорож із заходу на схід і назад до середини: карибські острови Бокас-дель-Торо, вулкан, з якого видно обидва океани, дикий острів Коїба, фольклорні містечка півострова Асуеро, Перлові острови, великий ліс Дар'єна, де закінчується дорога, острови Гуна-Яли, іспанські форти Портобело — і нарешті канал, відкритий 1914 року, завдяки якому про Панаму знає весь світ.\n\nКожен етап туру — одна сцена фільму. Рафа пілотує, Ніко знімає, Інес веде оповідь. Пролетіть їх по черзі, тримайте сонце за камерою й довезіть останню бобіну до міста Панама, поки не почалася злива."
+  },
+  "legs": [
+    {
+      "from": "MPBO",
+      "to": "MPDA",
+      "via": [
+        {
+          "name": { "en": "Volcán Barú", "uk": "Вулкан Бару" },
+          "lat": 8.808,
+          "lon": -82.543,
+          "q": "Q594726"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Both oceans at once.** The film opens on the Caribbean: the islands of Bocas del Toro scattered over turquoise water, mangroves, stilt houses and the little town on Isla Colón. Nico films the take-off with the sea filling the frame. Then Rafa climbs south towards the Talamanca mountains, and the shot Inés has dreamed of comes into view: Volcán Barú, at about 3,474 m the highest point of Panama. On a clear morning both the Caribbean and the Pacific can be seen from its summit. They see them too, for a few minutes, before the clouds close in, and Nico swears he has it on film. On the far side the land falls through coffee farms to the plains of Chiriquí and the city of David.\n\n*Navigation:* depart Bocas del Toro to the south across the Chiriquí Lagoon, climb early and cross the cordillera east of Volcán Barú, keeping the volcano well off your right wing; then descend over the coffee slopes to David. Cruise 8,500 ft; the ridges exceed 6,000 ft and cloud builds by late morning, so go early. David's long runway lies south of the city on flat ground.",
+        "uk": "**Сцена 1 — Обидва океани водночас.** Фільм відкривається Карибами: острови Бокас-дель-Торо, розсипані бірюзовою водою, мангри, хатки на палях і містечко на острові Колон. Ніко знімає зліт так, щоб море заповнило весь кадр. Далі Рафа набирає висоту на південь до гір Таламанки, і в полі зору з'являється кадр, про який мріяла Інес: вулкан Бару, найвища точка Панами, близько 3474 метрів. Ясного ранку з його вершини видно і Карибське море, і Тихий океан. Вони теж бачать обидва — кілька хвилин, перш ніж зійдуться хмари, — і Ніко присягається, що все зняв. По той бік земля спадає крізь кавові плантації до рівнин Чирикі й міста Давид.\n\n*Навігація:* вилітайте з Бокас-дель-Торо на південь через лагуну Чирикі, набирайте висоту завчасно й перетинайте кордильєру на схід від вулкана Бару, тримаючи його далеко праворуч; потім знижуйтеся над кавовими схилами до Давида. Крейсерська висота 8500 футів: хребти вищі за 6000 футів, а хмари наростають уже до полудня, тож вилітайте рано. Довга смуга Давида — на південь від міста, на рівнині."
+      }
+    },
+    {
+      "from": "MPDA",
+      "to": "XMP0005",
+      "via": [
+        {
+          "name": { "en": "Coiba National Park", "uk": "Національний парк Коїба" },
+          "lat": 7.48,
+          "lon": -81.79,
+          "q": "Q741636"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The island that was left alone.** Coiba is the largest island on the Pacific coast of Central America, and for most of the 20th century it was a penal colony. Almost nobody else was allowed to land, and so its forests and reefs were left nearly untouched. Today the island and the sea around it form Coiba National Park, a UNESCO World Heritage Site since 2005, with coral reefs, sea turtles, sharks and the scarlet macaws that have vanished from much of the mainland. Inés wants a long, slow shot along the green coast. Rafa gives her three passes and then lands on the grass strip at the ranger station, where the crew will spend the night.\n\n*Navigation:* fly south-east from David over the Gulf of Chiriquí, past the small islands off the coast, then cross about 25 NM of open sea to Coiba. Cruise 3,500 ft over the water and stay above 1,000 ft over the park. The strip is unpaved and about 830 m long; check the wind and the surface after rain, and land with care.",
+        "uk": "**Сцена 2 — Острів, який залишили в спокої.** Коїба — найбільший острів на тихоокеанському узбережжі Центральної Америки, і більшу частину XX століття тут була виправна колонія. Майже нікому іншому не дозволяли тут висаджуватися, тож ліси й рифи острова лишилися майже незайманими. Нині острів і море навколо утворюють національний парк Коїба, з 2005 року — об'єкт Світової спадщини ЮНЕСКО: коралові рифи, морські черепахи, акули й червоні ара, що зникли з більшої частини материка. Інес хоче довгий повільний план уздовж зеленого берега. Рафа дає їй три заходи, а тоді сідає на трав'яну смугу біля станції рейнджерів, де група заночує.\n\n*Навігація:* летіть на південний схід від Давида над затокою Чирикі, повз острівці біля берега, тоді перетніть близько 25 миль відкритого моря до Коїби. Над водою — 3500 футів, над парком — не нижче 1000. Смуга ґрунтова, близько 830 метрів; після дощу перевірте вітер і покриття й сідайте обережно."
+      }
+    },
+    {
+      "from": "XMP0005",
+      "to": "MPCE",
+      "via": [{ "airport": "MPSA", "action": "low-pass", "lat": 8.0843, "lon": -80.9451 }],
+      "briefing": {
+        "en": "**Scene 3 — The heart of the isthmus.** Back on the mainland, the film turns from wild nature to the people. Rafa flies over Santiago de Veraguas, the busy crossroads town on the Pan-American Highway, with a low pass along its runway for a shot of the city waking up. Then he heads south-east onto the Azuero peninsula, his home ground: cattle pastures, dry forest and small colonial towns with whitewashed churches. Azuero is the heartland of Panamanian folklore, famous for the embroidered pollera dresses and for some of the liveliest carnivals in the country. Rafa's mother is waiting at the airfield in Chitré with a pot of sancocho for the crew.\n\n*Navigation:* depart Coiba to the north-east across the sea to the mainland coast, fly a low pass over Santiago's runway, then turn south-east over the Azuero lowlands to Chitré. Cruise 3,500 ft, at least 1,500 ft above Santiago. Chitré's paved runway lies just west of the town near the Parita Bay shore; afternoon showers are common in the wet season.",
+        "uk": "**Сцена 3 — Серце перешийка.** Повернувшись на материк, фільм переходить від дикої природи до людей. Рафа пролітає над Сантьяго-де-Верагуас — жвавим містом-перехрестям на Панамериканському шосе — і проходить низько над його смугою, щоб зняти, як прокидається місто. Далі він бере на південний схід, на півострів Асуеро, свої рідні краї: пасовища, сухий ліс і маленькі колоніальні містечка з побіленими церквами. Асуеро — серце панамського фольклору, славне вишитими сукнями-польєрами й одними з найгучніших карнавалів у країні. На аеродромі в Чітре на групу чекає Рафина мама з казанком санкочо.\n\n*Навігація:* вилітайте з Коїби на північний схід через море до материкового берега, пройдіть низько над смугою Сантьяго, тоді поверніть на південний схід над низовинами Асуеро до Чітре. Крейсерська висота 3500 футів, над Сантьяго — не нижче 1500. Бетонна смуга Чітре — одразу на захід від міста, біля берега затоки Паріта; у сезон дощів по обіді часто бувають зливи."
+      }
+    },
+    {
+      "from": "MPCE",
+      "to": "MP00",
+      "via": [{ "airport": "MP20", "action": "low-pass", "lat": 7.8575, "lon": -80.2761 }],
+      "briefing": {
+        "en": "**Scene 4 — The first cry.** A short leg with a historic scene. In the town of La Villa de Los Santos, on 10 November 1821, the townspeople proclaimed their independence from Spain, the first such call on the isthmus, remembered in Panama as the *Primer Grito*. Nico films the old church square from the air while Rafa flies a low pass over the airfield of Los Santos. Then they follow the coast south towards Pedasí, a quiet fishing town near the tip of the peninsula, where the beaches face the open Pacific and the sea turtles come ashore to nest. Inés records her narration on the beach at sunset, with the waves as background.\n\n*Navigation:* fly south-east from Chitré across the La Villa river to Los Santos and make a low pass over its strip, then follow the coast road south-east to Pedasí. Cruise 2,000 ft, at least 1,500 ft over the towns. The Pedasí strip is paved, about 1,000 m long, close to the coast; expect a crosswind from the sea in the afternoon.",
+        "uk": "**Сцена 4 — Перший поклик.** Короткий етап з історичною сценою. У містечку Ла-Вілья-де-Лос-Сантос 10 листопада 1821 року мешканці проголосили незалежність від Іспанії — це був перший такий заклик на перешийку, і в Панамі його пам'ятають як «Перший поклик». Ніко знімає з повітря стару церковну площу, а Рафа проходить низько над аеродромом Лос-Сантоса. Далі вони йдуть уздовж берега на південь до Педасі — тихого рибальського містечка біля краю півострова, де пляжі дивляться на відкритий Тихий океан і морські черепахи виходять на берег відкладати яйця. Інес записує закадровий текст на пляжі під час заходу сонця, з хвилями на тлі.\n\n*Навігація:* летіть на південний схід від Чітре через річку Ла-Вілья до Лос-Сантоса й пройдіть низько над його смугою, тоді вздовж прибережної дороги на південний схід до Педасі. Крейсерська висота 2000 футів, над містечками — не нижче 1500. Смуга в Педасі бетонна, близько 1000 метрів, біля берега; по обіді чекайте бокового вітру з моря."
+      }
+    },
+    {
+      "from": "MP00",
+      "to": "MPRA",
+      "via": [
+        {
+          "name": { "en": "Isla del Rey", "uk": "Острів Рей" },
+          "lat": 8.3915,
+          "lon": -78.9084,
+          "q": "Q2574926"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The Pearl Islands.** The longest sea crossing of the film. Rafa checks the weather twice, then sets out across the Gulf of Panama towards the Archipiélago de las Perlas, the Pearl Islands, which gave Spain a fortune in pearls in the 16th century. Isla del Rey, the largest of them, is a wide green island of forest and quiet villages; Nico films the beaches from the open door, a harness tight across his chest. The crew lands on Contadora, a small island whose name, the story goes, comes from the place where the Spanish counted the pearls. In the evening Inés reads the script for tomorrow and crosses out half of it.\n\n*Navigation:* depart Pedasí to the north-east and cross the Gulf of Panama, about 70 NM of open water, to Isla del Rey; then turn north-west along the islands to Contadora. Cruise 4,500 ft for gliding range, life jackets on. The Contadora strip is short, under 700 m, and runs across the island close to the sea at both ends: fly a precise approach and stop promptly.",
+        "uk": "**Сцена 5 — Перлові острови.** Найдовший морський переліт фільму. Рафа двічі перевіряє погоду, а тоді вирушає через Панамську затоку до архіпелагу Перлас — Перлових островів, що в XVI столітті принесли Іспанії цілі статки в перлах. Острів Рей, найбільший з них, — широкий зелений острів лісів і тихих сіл; Ніко знімає пляжі з відчинених дверей, туго пристебнутий страховкою. Група сідає на Контадорі — маленькому острові, назва якого, за переказом, походить від місця, де іспанці лічили перли. Увечері Інес читає завтрашній сценарій і викреслює половину.\n\n*Навігація:* вилітайте з Педасі на північний схід і перетинайте Панамську затоку — близько 70 миль відкритої води — до острова Рей; тоді поверніть на північний захід уздовж островів до Контадори. Крейсерська висота 4500 футів заради запасу планування, рятувальні жилети вдягнені. Смуга на Контадорі коротка, менш як 700 метрів, і перетинає острів з морем на обох кінцях: заходьте точно й гальмуйте вчасно."
+      }
+    },
+    {
+      "from": "MPRA",
+      "to": "XMP0009",
+      "via": [{ "airport": "MP26", "action": "low-pass", "lat": 8.225, "lon": -78.9042 }],
+      "briefing": {
+        "en": "**Scene 6 — Balboa's sea.** In September 1513 the Spanish explorer Vasco Núñez de Balboa crossed the isthmus through the forests of Darién and became the first European to see the Pacific from the shores of the Americas. He waded into the gulf that he named San Miguel, the gulf the crew now crosses. Inés wants the scene to feel like a discovery, so Rafa flies low along the southern tip of Isla del Rey at Punta Cocos, then heads out over the water until the mountains of Darién rise green and endless ahead. Their stop is Jaqué, a village between the beach and the rainforest, reachable only by sea or by air.\n\n*Navigation:* fly south along the Pearl Islands to Punta Cocos at the southern end of Isla del Rey and make a low pass over its strip, then cross the Gulf of San Miguel south-east to the Darién coast and follow it to Jaqué. Cruise 3,500 ft over the water. The Jaqué strip is paved, about 1,200 m, between the village and the river mouth; showers form quickly over the hills, so keep an escape route to the sea.",
+        "uk": "**Сцена 6 — Море Бальбоа.** У вересні 1513 року іспанський дослідник Васко Нуньєс де Бальбоа перетнув перешийок крізь ліси Дар'єна й став першим європейцем, який побачив Тихий океан з берегів Америки. Він увійшов у воду затоки, яку назвав Сан-Мігель, — ту саму, яку тепер перетинає група. Інес хоче, щоб сцена відчувалася як відкриття, тож Рафа низько проходить над південним кінчиком острова Рей біля Пунта-Кокос, а тоді бере над воду, аж поки попереду не постають зелені й безкраї гори Дар'єна. Зупинка — Хаке, село між пляжем і тропічним лісом, куди можна дістатися лише морем або повітрям.\n\n*Навігація:* летіть на південь уздовж Перлових островів до Пунта-Кокос на південному кінці острова Рей і пройдіть низько над його смугою, тоді перетніть затоку Сан-Мігель на південний схід до берега Дар'єна й ідіть уздовж нього до Хаке. Над водою — 3500 футів. Смуга в Хаке бетонна, близько 1200 метрів, між селом і гирлом річки; над пагорбами зливи збираються швидко, тож тримайте шлях відступу до моря."
+      }
+    },
+    {
+      "from": "XMP0009",
+      "to": "XMP0002",
+      "via": [
+        {
+          "name": { "en": "Darién National Park", "uk": "Національний парк Дар'єн" },
+          "lat": 7.7361,
+          "lon": -77.5472,
+          "q": "Q48608"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — Where the road ends.** For this scene nobody speaks. Darién National Park, a UNESCO World Heritage Site since 1981, is one of the largest and wildest rainforests of Central America: unbroken canopy over mountains and river valleys, home to jaguars, tapirs and the harpy eagle, the national bird of Panama. Nico films a long take of the forest with mist rising from the valleys, and Inés decides on the spot that it will be the middle of the film. At the edge of the forest lies Yaviza, a river town where the Pan-American Highway, running all the way from Alaska, simply ends.\n\n*Navigation:* fly inland north-east from Jaqué over the hills to the Darién National Park, then turn north down the Tuira valley to Yaviza. Cruise 5,500 ft over the forest; the ridges reach about 4,000 ft and there is nowhere to land between the strips. The Yaviza strip is unpaved and only about 620 m long, beside the river; land only in good weather and check the surface first.",
+        "uk": "**Сцена 7 — Там, де закінчується дорога.** У цій сцені ніхто не говорить. Національний парк Дар'єн, з 1981 року — об'єкт Світової спадщини ЮНЕСКО, — один із найбільших і найдикіших тропічних лісів Центральної Америки: суцільний полог над горами й долинами річок, дім ягуарів, тапірів і гарпії — національного птаха Панами. Ніко знімає довгий план лісу, над долинами якого здіймається туман, і Інес тут-таки вирішує, що це буде середина фільму. На узліссі лежить Явіса — річкове містечко, де Панамериканське шосе, що тягнеться аж від Аляски, просто уривається.\n\n*Навігація:* летіть углиб на північний схід від Хаке через пагорби до національного парку Дар'єн, тоді поверніть на північ долиною Туїри до Явіси. Над лісом — 5500 футів: хребти сягають близько 4000 футів, і між смугами сісти ніде. Смуга в Явісі ґрунтова, лише близько 620 метрів, біля річки; сідайте тільки в добру погоду й спершу перевірте покриття."
+      }
+    },
+    {
+      "from": "XMP0002",
+      "to": "MPWN",
+      "via": [{ "airport": "XMP0003", "action": "low-pass", "lat": 8.1072, "lon": -77.7256 }],
+      "briefing": {
+        "en": "**Scene 8 — Across the isthmus.** Today the crew crosses Panama from the Pacific side to the Caribbean in less than an hour. Rafa first flies a low pass over El Real de Santa María, an old river town on the Tuira that the Spanish founded as a gold-route outpost, then climbs north over the Chucunaque valley and the forested range of the San Blas mountains. On the far side the Caribbean appears, and with it a line of tiny islands along the coast: the land of the Guna people, Guna Yala, a self-governing region with its own traditions, famous for the colourful mola panels that Guna women sew. They land at Wannukandi, a strip near the coast, where the film's local guide is waiting.\n\n*Navigation:* depart Yaviza to the west, make a low pass over El Real, then fly north over the Chucunaque valley and cross the San Blas range to the Caribbean coast. Cruise 5,500 ft; the range reaches about 3,000 ft and is often in cloud, so look for a gap before crossing. The Wannukandi strip is short, under 700 m; fly a careful approach from the sea side.",
+        "uk": "**Сцена 8 — Через перешийок.** Сьогодні група перетинає Панаму від тихоокеанського боку до Карибів менш ніж за годину. Спершу Рафа низько проходить над Ель-Реаль-де-Санта-Марія — старим річковим містечком на Туїрі, яке іспанці заснували як форпост на шляху золота, — тоді набирає висоту на північ над долиною Чукунаке й лісистим хребтом гір Сан-Блас. По той бік з'являється Карибське море, а з ним — низка крихітних острівців уздовж берега: земля народу гуна, Гуна-Яла, самоврядний край зі своїми традиціями, відомий барвистими панно-молами, які шиють жінки гуна. Вони сідають у Ваннуканді, на смузі біля берега, де на них чекає місцевий провідник фільму.\n\n*Навігація:* вилітайте з Явіси на захід, пройдіть низько над Ель-Реалем, тоді летіть на північ над долиною Чукунаке й перетніть хребет Сан-Блас до карибського берега. Крейсерська висота 5500 футів: хребет сягає близько 3000 футів і часто сидить у хмарах, тож перед перетином пошукайте просвіт. Смуга Ваннуканді коротка, менш як 700 метрів; заходьте обережно з боку моря."
+      }
+    },
+    {
+      "from": "MPWN",
+      "to": "MPEJ",
+      "via": [
+        {
+          "name": { "en": "El Porvenir, Guna Yala", "uk": "Ель-Порвенір, Гуна-Яла" },
+          "lat": 9.5584,
+          "lon": -78.9483
+        },
+        {
+          "name": { "en": "Portobelo forts", "uk": "Форти Портобело" },
+          "lat": 9.553,
+          "lon": -79.655
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — Islands and forts.** The most colourful scene of the film. Rafa follows the Guna Yala coast westward, over hundreds of small islands, some crowded with thatched houses, others holding nothing but a few palms and a ring of white sand. At El Porvenir, the administrative centre of the region, the islands end and the coast grows steeper. Further on lies Portobelo, the bay that Christopher Columbus named in 1502. For two centuries Spanish treasure fleets loaded silver here, and the stone forts that guarded the harbour, together with Fort San Lorenzo at the mouth of the Chagres, are a UNESCO World Heritage Site. Nico films the cannons on the walls, still pointing at the sea.\n\n*Navigation:* follow the Caribbean coast west from Wannukandi along the Guna Yala islands to El Porvenir, continue along the steep coast to Portobelo Bay, then fly south-west to Colón. Cruise 2,500 ft, at least 1,500 ft over the villages. Colón's airport lies close to the canal's Caribbean entrance: call early, mind the ships' masts and cranes, and expect busy airspace.",
+        "uk": "**Сцена 9 — Острови й форти.** Найбарвистіша сцена фільму. Рафа йде на захід уздовж узбережжя Гуна-Яли, над сотнями острівців: одні тісно забудовані хатками під пальмовими дахами, на інших — лише кілька пальм і кільце білого піску. Біля Ель-Порвеніра, адміністративного центру краю, острови закінчуються, а берег стає крутішим. Далі — Портобело, бухта, яку 1502 року назвав Христофор Колумб. Два століття іспанські «срібні флоти» вантажили тут срібло, і кам'яні форти, що стерегли гавань, разом із фортом Сан-Лоренсо в гирлі Чагресу внесено до Світової спадщини ЮНЕСКО. Ніко знімає гармати на мурах, що й досі дивляться в море.\n\n*Навігація:* ідіть уздовж карибського берега на захід від Ваннуканді над островами Гуна-Яли до Ель-Порвеніра, далі вздовж крутого берега до бухти Портобело, а тоді на південний захід до Колона. Крейсерська висота 2500 футів, над селами — не нижче 1500. Аеропорт Колона — біля карибського входу в канал: виходьте на зв'язок заздалегідь, зважайте на щогли суден і крани й чекайте жвавого повітряного руху."
+      }
+    },
+    {
+      "from": "MPEJ",
+      "to": "MPMG",
+      "via": [
+        {
+          "name": { "en": "Atlantic Bridge", "uk": "Атлантичний міст" },
+          "lat": 9.3081,
+          "lon": -79.9189,
+          "q": "Q7784787"
+        },
+        {
+          "name": { "en": "Barro Colorado Island", "uk": "Острів Барро-Колорадо" },
+          "lat": 9.15,
+          "lon": -79.85,
+          "q": "Q808962"
+        },
+        {
+          "name": { "en": "Ancon Hill", "uk": "Пагорб Анкон" },
+          "lat": 8.9573,
+          "lon": -79.5494,
+          "q": "Q3493016"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The canal.** The last reel, and the reason for the title. The Panama Canal opened on 15 August 1914, and ships have been climbing over the isthmus ever since, raised by locks to the level of Gatún Lake, which was made by damming the Chagres river and was the largest artificial lake in the world when it filled. Rafa flies over the Atlantic Bridge at the Caribbean entrance, then follows the ship channel across the lake past Barro Colorado Island, a hilltop turned island by the rising water and now one of the most studied patches of tropical forest on Earth. Through the Culebra Cut, past the locks, Ancon Hill and its great flag appear above Panama City, and Inés finally says: *cut*.\n\n*Navigation:* depart Colón to the south-west, pass over the Atlantic Bridge, follow the canal across Gatún Lake past Barro Colorado Island, then along the Culebra Cut to the Pacific side and Ancon Hill. Cruise 2,000 ft and follow the published VFR routes along the canal; stay clear of Howard and Tocumen. Albrook lies at the foot of Ancon Hill in the city: call early and expect busy traffic.",
+        "uk": "**Сцена 10 — Канал.** Остання бобіна — і причина назви фільму. Панамський канал відкрили 15 серпня 1914 року, і відтоді судна перевалюють через перешийок: шлюзи піднімають їх до рівня озера Гатун, створеного греблею на річці Чагрес, — коли воно наповнилося, це було найбільше штучне озеро у світі. Рафа пролітає над Атлантичним мостом біля карибського входу, тоді йде фарватером через озеро повз острів Барро-Колорадо — вершину пагорба, що стала островом, коли піднялася вода, а нині одну з найретельніше вивчених ділянок тропічного лісу на Землі. Крізь виїмку Кулебра, повз шлюзи над містом Панама виринає пагорб Анкон із величезним прапором, і Інес нарешті каже: «Стоп, знято».\n\n*Навігація:* вилітайте з Колона на південний захід, пройдіть над Атлантичним мостом, ідіть уздовж каналу через озеро Гатун повз острів Барро-Колорадо, далі виїмкою Кулебра до тихоокеанського боку й пагорба Анкон. Крейсерська висота 2000 футів; тримайтеся опублікованих VFR-маршрутів уздовж каналу й оминайте Говард і Токумен. Альбрук лежить біля підніжжя пагорба Анкон у місті: виходьте на зв'язок заздалегідь і чекайте жвавого руху."
+      }
+    }
+  ],
+  "sources": []
+}

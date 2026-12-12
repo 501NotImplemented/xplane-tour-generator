@@ -1,0 +1,189 @@
+import { afterEach, describe, expect, it } from 'vitest';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import type { AirportDetail, AirportSummary, GeneratorAirport } from '@xtour/core';
+import type { AirportSource } from '../airport-source';
+import {
+  WorldTourAuthor,
+  addBuiltInWorldTours,
+  readWorldTours,
+  worldTourTags,
+  type WorldTour,
+} from '../built-in-world-tours';
+import { GrandTourLibrary } from '../grand-tour-library';
+import { TourApi } from '../tour-api';
+import { TourLibrary } from '../tour-library';
+
+const Fields: readonly (readonly [string, number, number])[] = [
+  ['XUK0012', 50.43, 30.29667],
+  ['XUK000G', 50.27, 28.738],
+  ['UKLR', 50.60833, 26.13972],
+  ['UKKM', 50.60028, 30.19361],
+];
+
+function field([ident, latitude, longitude]: readonly [string, number, number]): GeneratorAirport {
+  return {
+    ident,
+    name: `Field ${ident}`,
+    latitude,
+    longitude,
+    kind: 'land',
+    closed: false,
+    isoCountry: 'UA',
+    airportType: 'small_airport',
+    scheduledService: false,
+    installedScenery: false,
+    military: false,
+    runways: [{ lengthMeters: 1200, surface: 'grass' }],
+  };
+}
+
+function source(pool: readonly GeneratorAirport[]): AirportSource {
+  return {
+    search: () => [] as AirportSummary[],
+    airport: (ident) =>
+      pool.some((airport) => airport.ident === ident) ? ({ ident } as AirportDetail) : undefined,
+    generatorPool: () => pool,
+    ourAirportsSnapshot: () => '2026-12-04',
+  };
+}
+
+const Tour: WorldTour = {
+  id: 'world-vfr-test',
+  countries: ['UA'],
+  aircraftClass: 'light-piston',
+  title: { en: 'Test Trail', uk: 'Тестовий шлях' },
+  summary: { en: 'A short test.', uk: 'Коротка перевірка.' },
+  story: { en: 'The story.', uk: 'Історія.' },
+  legs: [
+    {
+      from: 'XUK0012',
+      to: 'XUK000G',
+      via: [{ airport: 'UKKM', action: 'low-pass', lat: 50.60028, lon: 30.19361 }],
+      briefing: { en: 'Leg one.', uk: 'Етап перший.' },
+    },
+    {
+      from: 'XUK000G',
+      to: 'UKLR',
+      via: [
+        {
+          name: { en: 'Ostroh Castle', uk: 'Острозький замок' },
+          lat: 50.33,
+          lon: 26.52,
+        },
+      ],
+      briefing: { en: 'Leg two.', uk: 'Етап другий.' },
+    },
+  ],
+};
+
+let directory: string | undefined;
+afterEach(async () => {
+  if (directory) await rm(directory, { recursive: true, force: true });
+  directory = undefined;
+});
+
+async function setUp(pool: readonly GeneratorAirport[] = Fields.map(field)) {
+  directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-world-'));
+  let ids = 0;
+  const api = new TourApi({
+    airports: source(pool),
+    tours: new TourLibrary(path.join(directory, 'tours'), 'test'),
+    grandTours: new GrandTourLibrary(path.join(directory, 'grand-tours')),
+    now: () => new Date('2027-05-01T08:00:00.000Z'),
+    newId: () => `00000000-0000-4000-8000-${String((ids += 1)).padStart(12, '0')}`,
+  });
+  return { api, marker: path.join(directory, 'built-in-world-tours.json'), directory };
+}
+
+describe('addBuiltInWorldTours', () => {
+  it('saves a tour with its story, legs briefed and sights on the way, once', async () => {
+    const { api, marker } = await setUp();
+    expect(await addBuiltInWorldTours(api, [Tour], marker, 'uk')).toEqual({
+      added: [Tour.id],
+      failed: [],
+    });
+    const { tours } = await api.listTours({ tag: 'world-vfr' });
+    expect(tours).toHaveLength(1);
+    const { tour } = await api.getTour({ id: tours[0]?.id ?? '' });
+    expect(tour.name).toBe('Тестовий шлях');
+    expect(tour.description).toBe('Коротка перевірка.');
+    expect(tour.tags).toEqual(['built-in', 'world-vfr', 'vfr', 'country-ua']);
+    expect(tour.author?.name).toBe(WorldTourAuthor);
+    expect(tour.stops.map((stop) => stop.ident)).toEqual(['XUK0012', 'XUK000G', 'UKLR']);
+    expect(tour.briefings?.en).toEqual({ title: 'Test Trail', text: 'The story.' });
+    expect(tour.briefings?.uk).toEqual({ title: 'Тестовий шлях', text: 'Історія.' });
+    expect(tour.legs[0]?.waypoints[0]).toMatchObject({ ident: 'UKKM', action: 'low-pass' });
+    expect(tour.legs[1]?.waypoints[0]).toMatchObject({
+      name: 'Острозький замок',
+      radiusNm: 1.5,
+    });
+    expect(tour.legs[1]?.booklet).toEqual({ en: 'Leg two.', uk: 'Етап другий.' });
+
+    expect(await addBuiltInWorldTours(api, [Tour], marker, 'uk')).toEqual({
+      added: [],
+      failed: [],
+    });
+    expect(JSON.parse(await readFile(marker, 'utf8'))).toEqual({ added: [Tour.id] });
+  });
+
+  it('leaves a tour X-Plane lacks an airport for to the next start', async () => {
+    const { api, marker } = await setUp(Fields.slice(0, 2).map(field));
+    const result = await addBuiltInWorldTours(api, [Tour], marker, 'en');
+    expect(result.added).toEqual([]);
+    expect(result.failed.map((entry) => entry.id)).toEqual([Tour.id]);
+    expect((await api.listTours({ tag: 'world-vfr' })).tours).toHaveLength(0);
+  });
+
+  it('tags oceanic tours and their countries', () => {
+    expect(worldTourTags({ ...Tour, countries: ['WS', 'AS'], oceanic: true })).toEqual([
+      'built-in',
+      'world-vfr',
+      'vfr',
+      'oceanic',
+      'country-ws',
+      'country-as',
+    ]);
+  });
+});
+
+describe('readWorldTours', () => {
+  it('reads the tours of a folder and names the broken files', async () => {
+    const { directory: folder } = await setUp();
+    await writeFile(path.join(folder, 'world-vfr-test.json'), JSON.stringify(Tour));
+    await writeFile(path.join(folder, 'world-vfr-bad.json'), '{"id": "x"}');
+    await writeFile(path.join(folder, 'README.md'), '# not a tour');
+    const read = await readWorldTours(folder);
+    expect(read.tours.map((tour) => tour.id)).toEqual([Tour.id]);
+    expect(read.broken.map((entry) => entry.file)).toEqual(['world-vfr-bad.json']);
+  });
+
+  it('finds no tours where there is no folder', async () => {
+    expect(await readWorldTours(path.join(os.tmpdir(), 'xtour-no-such-folder'))).toEqual({
+      tours: [],
+      broken: [],
+    });
+  });
+
+  it('ships tours that all read, join up and speak English and Ukrainian', async () => {
+    const folder = path.resolve(import.meta.dirname, '..', '..', '..', '..', 'data', 'world-tours');
+    const { tours, broken } = await readWorldTours(folder);
+    expect(broken).toEqual([]);
+    for (const tour of tours) {
+      for (const texts of [tour.title, tour.summary, tour.story]) {
+        expect(Object.keys(texts).sort(), tour.id).toEqual(['en', 'uk']);
+      }
+      expect(tour.countries, tour.id).not.toContain('RU');
+      expect(tour.countries, tour.id).not.toContain('BY');
+      tour.legs.forEach((leg, index) => {
+        expect(Object.keys(leg.briefing).sort(), `${tour.id} leg ${index + 1}`).toEqual([
+          'en',
+          'uk',
+        ]);
+        if (index > 0)
+          expect(leg.from, `${tour.id} leg ${index + 1}`).toBe(tour.legs[index - 1]?.to);
+      });
+    }
+  });
+});

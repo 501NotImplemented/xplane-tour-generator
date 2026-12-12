@@ -1,0 +1,183 @@
+{
+  "id": "world-vfr-tw",
+  "countries": ["TW"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Taiwan: An Island on a Plate",
+    "uk": "Тайвань: Острів на тарілці"
+  },
+  "summary": {
+    "en": "A Taipei chef has ten days to gather the ingredients for a banquet of ten courses, one for each corner of Taiwan, and her nephew flies her round the island to fetch them. Ten legs past volcanoes, tea hills, basalt islands, old forts, coral coasts and marble cliffs, from the night markets of Taipei back to her kitchen.",
+    "uk": "Шеф-кухарка з Тайбея має десять днів, щоб зібрати продукти для бенкету з десяти страв — по одній на кожен куточок Тайваню, — і її небіж облітає з нею острів, щоб усе привезти. Десять етапів повз вулкани, чайні пагорби, базальтові острови, старі форти, коралові береги й мармурові скелі — від нічних ринків Тайбея назад до її кухні."
+  },
+  "story": {
+    "en": "Auntie Mei has cooked in the same narrow restaurant near the Dadaocheng wharf for thirty-five years. This spring it closes for a month to be rebuilt, and she has decided that it will reopen with a banquet nobody will forget: ten courses, and every one of them from a different part of the island. Rice noodles from windy Hsinchu. Black tea from the hills around Sun Moon Lake. Milkfish from the ponds of Tainan. Flying fish from Orchid Island, dried in the sun the way the Tao people have always dried it. Seaweed and peanuts from Penghu, sugar-apple from Taitung, and something from the mountains of Hualien she refuses to name.\n\nShe could order most of it by delivery. She will not. \"An ingredient,\" she says, \"must be met.\"\n\nSo her nephew Jun-hao, who flies a high-wing four-seater out of Songshan on weekends and has never once been allowed to cook in her kitchen, becomes the banquet's air freight. He plans a loop clockwise around the island: down the busy west coast with its plains and cities, out to the windswept Penghu islands in the strait, through the old capital of Tainan to the coral coast of Kenting at the southern tip, across the open Pacific to Orchid Island and Green Island, and home along the wild east coast, where the mountains fall straight into the sea.\n\nTaiwan is small but tall: more than two hundred peaks rise above 3,000 m, and the central range divides the island into two different worlds. The weather changes from one side to the other in minutes. Jun-hao has studied it all, and Auntie Mei has packed a cool box, a bag of rice and a list in red ink.\n\nEach leg is a course of the banquet. Fly them in order, collect every ingredient, and bring them all back to Taipei in one piece.",
+    "uk": "Тітонька Мей тридцять п'ять років готує в одному й тому самому вузькому ресторанчику біля пристані Дадаочен. Цієї весни його на місяць закривають на перебудову, і вона вирішила, що відкриється він бенкетом, якого ніхто не забуде: десять страв, і кожна — з іншої частини острова. Рисова локшина з вітряного Сіньчжу. Чорний чай із пагорбів довкола озера Сонця й Місяця. Молочна риба зі ставків Тайнаня. Летюча риба з Острова орхідей, висушена на сонці так, як її завжди сушив народ тао. Водорості й арахіс із Пенху, цукрове яблуко з Тайдуна і щось із гір Хуаляня, чого вона відмовляється назвати.\n\nБільшість цього можна було б замовити з доставкою. Вона не хоче. «З продуктом, — каже вона, — треба познайомитися».\n\nТож її небіж Цзюнь-хао, який на вихідних літає на чотиримісному високоплані з Суншаня і якого жодного разу не пустили куховарити на її кухню, стає вантажною авіацією бенкету. Він планує коло за годинниковою стрілкою: униз жвавим західним узбережжям із рівнинами й містами, до обвітрених островів Пенху в протоці, через стару столицю Тайнань до коралового узбережжя Кеньдіна на південному кінчику, через відкритий Тихий океан до Острова орхідей і Зеленого острова — і додому диким східним берегом, де гори обриваються просто в море.\n\nТайвань маленький, але високий: понад двісті вершин здіймаються вище 3000 метрів, а центральний хребет ділить острів на два різні світи. Погода з одного боку на інший змінюється за лічені хвилини. Цзюнь-хао все вивчив, а тітонька Мей спакувала сумку-холодильник, торбинку рису й список червоним чорнилом.\n\nКожен етап — страва бенкету. Пролетіть їх по черзі, зберіть усі продукти й довезіть їх до Тайбея цілими."
+  },
+  "legs": [
+    {
+      "from": "RCSS",
+      "to": "RCPO",
+      "via": [
+        {
+          "name": { "en": "Yangmingshan National Park", "uk": "Національний парк Янміншань" },
+          "lat": 25.1775,
+          "lon": 121.5475,
+          "q": "Q709029"
+        },
+        {
+          "name": { "en": "Mount Guanyin", "uk": "Гора Гуаньїнь" },
+          "lat": 25.1358,
+          "lon": 121.4267,
+          "q": "Q14657877"
+        }
+      ],
+      "briefing": {
+        "en": "**Course 1 — Wind and noodles.** Auntie Mei insists on starting with a look at home. Just north of Taipei rise the green volcanic hills of Yangmingshan, where steam and sulphur still escape from vents in the slopes and hot-spring villages hide in the valleys. Beyond them the Tamsui river flows out to the sea, and Mount Guanyin stands over its mouth, its outline said to resemble the reclining profile of the goddess of mercy. Then Jun-hao turns south-west along the coast to Hsinchu, the \"windy city\", where the strong north-east monsoon blows down the coast from autumn to spring. That wind is the secret of Hsinchu's famous rice noodles: they are dried outdoors on racks in the sea breeze. Auntie Mei buys twenty kilograms and asks whether the plane can take it. It can, just.\n\n*Navigation:* depart Songshan as instructed and fly north over the Yangmingshan hills at 3,500 ft, keeping clear of the higher summits in cloud. Turn west past Mount Guanyin and the Tamsui river mouth, then follow the coast south-west, staying clear of Taoyuan International's airspace, to Hsinchu. Expect a strong crosswind at Hsinchu in the monsoon season.",
+        "uk": "**Страва 1 — Вітер і локшина.** Тітонька Мей наполягає, що почати треба з погляду на рідні місця. Одразу на північ від Тайбея здіймаються зелені вулканічні пагорби Янміншаню, де з отворів на схилах досі виходять пара й сірка, а в долинах ховаються селища з гарячими джерелами. За ними до моря тече річка Даньшуй, а над її гирлом стоїть гора Гуаньїнь, чий обрис, кажуть, нагадує профіль богині милосердя, що лежить. Далі Цзюнь-хао повертає на південний захід уздовж узбережжя до Сіньчжу — «вітряного міста», де від осені до весни вздовж берега дме сильний північно-східний мусон. Цей вітер — таємниця славетної сіньчжуської рисової локшини: її сушать надворі на стелажах під морським бризом. Тітонька Мей купує двадцять кілограмів і питає, чи літак це підніме. Підніме — ледь-ледь.\n\n*Навігація:* вилітайте з Суншаня за вказівками диспетчера й летіть на північ над пагорбами Янміншаню на 3500 футах, обходячи вищі вершини в хмарах. Поверніть на захід повз гору Гуаньїнь і гирло Даньшую, потім ідіть узбережжям на південний захід до Сіньчжу, оминаючи простір міжнародного аеропорту Таоюань. У сезон мусонів у Сіньчжу чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "RCPO",
+      "to": "RCMQ",
+      "via": [
+        {
+          "name": { "en": "Dajia Jenn Lann Temple", "uk": "Храм Чжень-Лань у Дацзя" },
+          "lat": 24.3469,
+          "lon": 120.6227
+        }
+      ],
+      "briefing": {
+        "en": "**Course 2 — The sun cake.** South of Hsinchu the coastal plain narrows between the sea and the foothills, a patchwork of rice fields, wind turbines and small towns. In the town of Dajia stands the Jenn Lann Temple, dedicated to Mazu, the sea goddess who protects fishermen and sailors. Every spring a procession carries her statue on foot from here on a journey of more than a week through central Taiwan, followed by huge crowds of pilgrims. Auntie Mei lights incense for a safe trip; Jun-hao, who has a pilot's respect for anyone who protects travellers, does the same. Then on to Taichung, the island's second-largest city, home of the flaky sun cake filled with malt sugar, and of more than one teahouse that claims to have invented bubble tea. Auntie Mei is not interested in bubble tea. The sun cakes go into the cool box.\n\n*Navigation:* fly south-west from Hsinchu along the coast at 2,500 ft, with the foothills on your left. Find the town of Dajia near the mouth of the Dajia river and its temple in the centre. Taichung's airport lies just south-east of Dajia; it shares the field with the air force, so follow the controller's instructions exactly.",
+        "uk": "**Страва 2 — Сонячний пиріжок.** На південь від Сіньчжу прибережна рівнина звужується між морем і передгір'ями — клаптикова ковдра рисових полів, вітряків і містечок. У містечку Дацзя стоїть храм Чжень-Лань, присвячений Мацзу — морській богині, що оберігає рибалок і моряків. Щовесни звідси процесія понад тиждень несе її статую пішки центральним Тайванем, а слідом ідуть величезні натовпи прочан. Тітонька Мей запалює пахощі на щасливу дорогу; Цзюнь-хао, який як пілот шанує кожного, хто береже мандрівників, робить те саме. Далі — Тайчжун, друге за величиною місто острова, батьківщина листкового сонячного пиріжка з солодовою начинкою і не однієї чайної, що претендує на винайдення бабл-чаю. Бабл-чай тітоньку Мей не цікавить. Сонячні пиріжки вирушають у холодильник.\n\n*Навігація:* летіть на південний захід від Сіньчжу вздовж узбережжя на 2500 футах, передгір'я — ліворуч. Знайдіть містечко Дацзя біля гирла однойменної річки й храм у його центрі. Аеропорт Тайчжуна лежить трохи на південний схід від Дацзя; він спільний із військовою авіацією, тож точно виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "RCMQ",
+      "to": "RCKU",
+      "via": [
+        {
+          "name": { "en": "Sun Moon Lake", "uk": "Озеро Сонця й Місяця" },
+          "lat": 23.8667,
+          "lon": 120.9167,
+          "q": "Q716206"
+        }
+      ],
+      "briefing": {
+        "en": "**Course 3 — Tea from the lake.** Now the plane turns into the mountains. Sun Moon Lake, the largest lake in Taiwan, lies in the foothills of the central range at about 750 m, its eastern part round like the sun and its western part curved like a crescent moon, which is how it got its name. In the middle sits tiny Lalu Island, sacred to the Thao people, one of the smallest of Taiwan's indigenous peoples, who live by the lake. On the hills around it grow tea gardens, and the black tea of Sun Moon Lake, introduced here in the first half of the 20th century, is one of the island's best. Auntie Mei buys a whole season's worth from a grower she has known for years. To the south-east, if the cloud allows, Yushan shows its summit, the highest peak of Taiwan at almost 4,000 m. Then down to the plain at Chiayi, starting point of the Alishan Forest Railway, opened in 1912.\n\n*Navigation:* fly south-east from Taichung into the foothills, climbing to 6,500 ft, and follow the valleys to Sun Moon Lake. Do not continue into the high mountains if cloud covers the ridges. From the lake turn south-west and descend over the foothills to Chiayi, whose airport lies south-west of the city on the plain.",
+        "uk": "**Страва 3 — Чай з озера.** Тепер літак повертає в гори. Озеро Сонця й Місяця, найбільше на Тайвані, лежить у передгір'ях центрального хребта на висоті близько 750 метрів: його східна частина кругла, як сонце, а західна вигнута, як молодик, — звідси й назва. Посередині сидить крихітний острів Лалу, священний для народу сао — одного з найменших корінних народів Тайваню, що живе біля озера. На пагорбах довкола ростуть чайні сади, і чорний чай з озера Сонця й Місяця, завезений сюди в першій половині XX століття, — один із найкращих на острові. Тітонька Мей купує запас на цілий сезон у виробника, якого знає багато років. На південному сході, якщо дозволять хмари, показує вершину Юйшань — найвища гора Тайваню, майже 4000 метрів. Далі вниз, на рівнину до Цзяї — звідси починається Алішаньська лісова залізниця, відкрита 1912 року.\n\n*Навігація:* летіть на південний схід від Тайчжуна в передгір'я, набираючи 6500 футів, і йдіть долинами до озера Сонця й Місяця. Не заходьте у високі гори, якщо хмари вкривають гребені. Від озера поверніть на південний захід і знижуйтеся над передгір'ями до Цзяї, чий аеропорт лежить на південний захід від міста, на рівнині."
+      }
+    },
+    {
+      "from": "RCKU",
+      "to": "RCQC",
+      "via": [
+        {
+          "name": { "en": "Budai fishing harbour", "uk": "Рибальська гавань Будай" },
+          "lat": 23.378,
+          "lon": 120.137
+        }
+      ],
+      "briefing": {
+        "en": "**Course 4 — Islands of basalt.** The next course comes from the sea. West of Chiayi the coast is a flat land of fish ponds, salt pans and oyster racks, and at the little harbour of Budai the fishing boats and the ferries for the islands tie up side by side. Then Jun-hao heads out over the Taiwan Strait, forty minutes of open water, to the Penghu archipelago: about ninety low, flat islands built of dark volcanic basalt, which in places has cooled into tall columns like organ pipes. The islands are windy, dry and almost treeless, and the farmers protect their fields of peanuts and sweet potatoes with low walls of coral stone. In Magong, the main town, stands the Tianhou Temple, often called the oldest Mazu temple in Taiwan. Auntie Mei buys dried seaweed, peanuts and a bag of tiny dried fish.\n\n*Navigation:* fly west from Chiayi over the fish ponds to Budai harbour, then out over the strait to Penghu. Cruise 3,500 ft; carry life jackets and check the weather carefully, because the winter monsoon can be very strong over the strait. Penghu's airport lies on the main island east of Magong; expect strong crosswinds.",
+        "uk": "**Страва 4 — Базальтові острови.** Наступна страва — з моря. На захід від Цзяї узбережжя пласке: рибні ставки, соляні поля й устричні стелажі, а в маленькій гавані Будай рибальські човни й пороми на острови стоять пліч-о-пліч. Далі Цзюнь-хао виходить над Тайванську протоку — сорок хвилин відкритої води — до архіпелагу Пенху: близько дев'яноста низьких пласких островів із темного вулканічного базальту, що подекуди застиг високими стовпами, мов органні труби. Острови вітряні, сухі й майже безлісі, і селяни захищають свої поля арахісу та батату низькими мурами з коралового каменю. У Магуні, головному місті, стоїть храм Тяньхоу, який часто називають найстарішим храмом Мацзу на Тайвані. Тітонька Мей купує сушені водорості, арахіс і торбинку крихітної сушеної рибки.\n\n*Навігація:* летіть на захід від Цзяї над рибними ставками до гавані Будай, потім над протокою до Пенху. Крейсерська висота 3500 футів; візьміть рятувальні жилети й уважно перевірте погоду: зимовий мусон над протокою буває дуже сильним. Аеропорт Пенху — на головному острові, на схід від Магуна; чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "RCQC",
+      "to": "RCNN",
+      "via": [
+        {
+          "name": { "en": "Eternal Golden Castle", "uk": "Вічний золотий замок" },
+          "lat": 22.9886,
+          "lon": 120.1603,
+          "q": "Q697518"
+        }
+      ],
+      "briefing": {
+        "en": "**Course 5 — The old capital's fish.** Back across the strait to Tainan, the oldest city in Taiwan and, everyone there will tell you, the capital of Taiwanese food. In the 1620s the Dutch East India Company built Fort Zeelandia at Anping on the coast here, and for two centuries afterwards Tainan was the island's capital. South of Anping, near the harbour mouth, lies the Eternal Golden Castle, a brick fort with earth ramparts built in the 1870s to defend the coast, now a quiet park. From the air its star-shaped walls are easy to see. Around the city lie the ponds where milkfish have been farmed for centuries; Tainan's breakfast is milkfish soup, and Auntie Mei will not cook it with fish from anywhere else. Jun-hao is sent to the market at five in the morning.\n\n*Navigation:* fly south-east from Penghu over the strait at 3,500 ft and make landfall at Anping, west of Tainan; the fort lies by the canal mouth on the south side of the harbour. Tainan's airport, shared with the air force, lies south-east of the city; follow the controller's instructions and expect a long runway.",
+        "uk": "**Страва 5 — Риба старої столиці.** Назад через протоку до Тайнаня — найстарішого міста Тайваню й, як вам тут скаже кожен, столиці тайванської кухні. У 1620-х роках Нідерландська Ост-Індська компанія збудувала тут на узбережжі, в Аньпіні, форт Зеландія, і впродовж двох наступних століть Тайнань був столицею острова. На південь від Аньпіну, біля входу в гавань, лежить Вічний золотий замок — цегляний форт із земляними валами, зведений у 1870-х для захисту узбережжя, нині тихий парк. З повітря його зіркоподібні мури видно легко. Довкола міста лежать ставки, де століттями розводять молочну рибу; тайнанський сніданок — юшка з молочної риби, і тітонька Мей не варитиме її з рибою звідкись іще. Цзюнь-хао посилають на ринок о п'ятій ранку.\n\n*Навігація:* летіть на південний схід від Пенху над протокою на 3500 футах і виходьте на берег біля Аньпіну, на захід від Тайнаня; форт — біля гирла каналу на південному боці гавані. Аеропорт Тайнаня, спільний із військовою авіацією, лежить на південний схід від міста; виконуйте вказівки диспетчера, смуга довга."
+      }
+    },
+    {
+      "from": "RCNN",
+      "to": "RCKW",
+      "via": [
+        {
+          "name": { "en": "Chengcing Lake", "uk": "Озеро Ченцін" },
+          "lat": 22.6606,
+          "lon": 120.351,
+          "q": "Q57333"
+        }
+      ],
+      "briefing": {
+        "en": "**Course 6 — Onions and coral.** South of Tainan the plain is a single city after another until Kaohsiung, Taiwan's great port, where container ships queue offshore. On its north-eastern edge lies Chengcing Lake, a reservoir surrounded by parkland and bridges, a quiet green island in the urban sprawl. Further south the land narrows into the Hengchun peninsula, the island's tropical tail: coral reefs, sand dunes, grassland and the forested hills of Kenting, Taiwan's first national park. The peninsula is also known for the fierce winter winds that come down off the mountains, and for onions; Auntie Mei wants both the onions and a photograph of the wind, and settles for the onions. Hengchun's little airport sits on a plain among the hills.\n\n*Navigation:* fly south from Tainan at 2,500 ft, keeping clear of Kaohsiung International's airspace by following the controller's routing. Find Chengcing Lake north-east of the city, then continue south down the coast past the Pingtung plain to the Hengchun peninsula. Hengchun's runway is about 1,700 m; strong gusty winds come down the slopes in winter, so be ready for a challenging approach.",
+        "uk": "**Страва 6 — Цибуля й корали.** На південь від Тайнаня рівнина — суцільне місто за містом аж до Гаосюна, великого порту Тайваню, де на рейді шикуються контейнеровози. На його північно-східній околиці лежить озеро Ченцін — водосховище в оточенні парків і містків, тихий зелений острівець серед міської забудови. Далі на південь суходіл звужується в півострів Хенчунь — тропічний хвіст острова: коралові рифи, піщані дюни, луки й лісисті пагорби Кеньдіна, першого національного парку Тайваню. Півострів відомий ще й лютими зимовими вітрами, що спадають із гір, і цибулею; тітонька Мей хоче і цибулю, і фото вітру, а зрештою задовольняється цибулею. Маленький аеропорт Хенчуня сидить на рівнині серед пагорбів.\n\n*Навігація:* летіть на південь від Тайнаня на 2500 футах, оминаючи простір міжнародного аеропорту Гаосюна за маршрутом диспетчера. Знайдіть озеро Ченцін на північний схід від міста, потім ідіть узбережжям на південь повз Пінтунську рівнину до півострова Хенчунь. Смуга Хенчуня — близько 1700 м; узимку зі схилів спадають сильні поривчасті вітри, тож будьте готові до складного заходу."
+      }
+    },
+    {
+      "from": "RCKW",
+      "to": "RCLY",
+      "via": [
+        {
+          "name": { "en": "Eluanbi Lighthouse", "uk": "Маяк Елуаньбі" },
+          "lat": 21.902,
+          "lon": 120.853
+        }
+      ],
+      "briefing": {
+        "en": "**Course 7 — The flying fish.** The longest sea crossing of the trip. At the southern tip of Taiwan the white Eluanbi lighthouse, built in the late 19th century, stands on a coral headland above the meeting of the Pacific and the Bashi Channel. From there Jun-hao heads east over the open ocean to Orchid Island, Lanyu, a steep green volcanic island rising out of the deep blue water. It is the home of the Tao people, who build beautiful plank canoes, the *tatala*, carved and painted with red, white and black patterns, and whose life follows the seasons of the flying fish that arrive with the warm current each spring. Auntie Mei came here as a young woman and has wanted to come back ever since. She buys sun-dried flying fish from a family by the harbour, and she asks permission before taking a single photograph.\n\n*Navigation:* fly south-east from Hengchun to the Eluanbi lighthouse at the southern tip, then east across the sea to Lanyu, about 40 NM of open water. Cruise 3,500 ft with life jackets on board, and do not go if the weather over the channel is doubtful. Lanyu's runway is short and lies on the west coast between the mountains and the sea; expect strong winds and turbulence off the peaks.",
+        "uk": "**Страва 7 — Летюча риба.** Найдовший морський переліт подорожі. На південному кінчику Тайваню на кораловому мисі над місцем зустрічі Тихого океану й протоки Баші стоїть білий маяк Елуаньбі, зведений наприкінці XIX століття. Звідти Цзюнь-хао бере на схід, над відкритим океаном, до Острова орхідей — Ланьюя, крутого зеленого вулканічного острова, що виринає з глибокої синьої води. Тут живе народ тао, що будує чудові дощаті човни *татала*, різьблені й розписані червоними, білими й чорними візерунками, і чиє життя підкоряється сезонам летючої риби, що щовесни припливає з теплою течією. Тітонька Мей бувала тут молодою і відтоді мріяла повернутися. Вона купує сушену на сонці летючу рибу в родини біля гавані — і питає дозволу, перш ніж зробити бодай одне фото.\n\n*Навігація:* летіть на південний схід від Хенчуня до маяка Елуаньбі на південному кінчику, потім на схід через море до Ланьюя — близько 40 миль відкритої води. Крейсерська висота 3500 футів, рятувальні жилети на борту; не летіть, якщо погода над протокою сумнівна. Смуга Ланьюя коротка й лежить на західному березі між горами й морем; чекайте сильного вітру й турбулентності від вершин."
+      }
+    },
+    {
+      "from": "RCLY",
+      "to": "RCGI",
+      "via": [
+        {
+          "name": { "en": "Green Island Lighthouse", "uk": "Маяк Зеленого острова" },
+          "lat": 22.674,
+          "lon": 121.467
+        }
+      ],
+      "briefing": {
+        "en": "**Course 8 — The sea that boils.** A short hop north over the ocean to Green Island, Lüdao, another small volcanic island off the east coast. In December 1937 the American liner *President Hoover* ran aground on its reefs in a storm; all the passengers were saved, and a lighthouse was built on the island's north-west point soon afterwards, partly with American donations. It still stands by the airfield, white against the green. Green Island's coral reefs are among the best diving grounds in Taiwan, and on its southern shore there is a rare treat: a saltwater hot spring, one of very few in the world, where you can sit in warm pools at the edge of the sea. Auntie Mei sits in one for an hour and declares the banquet half finished. Jun-hao looks at the empty half of her list and says nothing.\n\n*Navigation:* fly north from Lanyu over the open sea at 3,000 ft with life jackets on board. Green Island appears ahead; pass its north-west point with the white lighthouse and join for the runway, which lies right beside it on the coast. The runway is short (about 900 m), and the wind often blows hard across it.",
+        "uk": "**Страва 8 — Море, що кипить.** Короткий переліт на північ над океаном до Зеленого острова, Люйдао, — ще одного маленького вулканічного острова біля східного узбережжя. У грудні 1937 року американський лайнер «Президент Гувер» під час шторму сів тут на рифи; усіх пасажирів урятували, а невдовзі на північно-західному мисі острова збудували маяк — частково на американські пожертви. Він і досі стоїть біля аеродрому, білий на тлі зелені. Коралові рифи Зеленого острова — одні з найкращих місць для дайвінгу на Тайвані, а на південному березі є рідкісна втіха: гаряче джерело з морською водою, одне з небагатьох у світі, де можна сидіти в теплих купелях на самому краю моря. Тітонька Мей сидить в одній цілу годину й оголошує, що бенкет наполовину готовий. Цзюнь-хао дивиться на порожню половину її списку й мовчить.\n\n*Навігація:* летіть на північ від Ланьюя над відкритим морем на 3000 футах, рятувальні жилети на борту. Попереду з'являється Зелений острів; пройдіть повз його північно-західний мис із білим маяком і заходьте на смугу, що лежить просто поруч на березі. Смуга коротка (близько 900 м), і вітер часто сильно дме впоперек."
+      }
+    },
+    {
+      "from": "RCGI",
+      "to": "RCYU",
+      "via": [
+        { "name": { "en": "Sanxiantai", "uk": "Саньсяньтай" }, "lat": 23.124, "lon": 121.41 }
+      ],
+      "briefing": {
+        "en": "**Course 9 — The coast of the eight arches.** Jun-hao crosses back to the main island and turns north along the east coast, the least crowded side of Taiwan. Here the Coastal Mountain Range rises straight from the Pacific, and between it and the central range runs the long, narrow East Rift Valley, green with rice and pomelo orchards. On the shore stands Sanxiantai, a small rocky islet joined to the coast by a footbridge of eight arches that rises and falls over the water like a sea dragon. Auntie Mei collects sugar-apples from a farm near Taitung, which arrived by car, and a sack of rice from the rift valley, famous for its clean water. Then the Pacific coast runs on and on, empty beaches and river mouths, until Hualien appears on its plain beneath the mountains.\n\n*Navigation:* fly north-west from Green Island to the coast, then follow the shoreline north at 2,500 ft with the coastal mountains on your left. Pass the eight-arch bridge of Sanxiantai and continue along the coast past the mouth of the Xiuguluan river to Hualien. Low cloud often sits on the mountains; stay over the coast. Hualien's airport, shared with the air force, lies north of the city by the sea.",
+        "uk": "**Страва 9 — Узбережжя восьми арок.** Цзюнь-хао повертається на головний острів і бере на північ уздовж східного узбережжя — найбезлюднішого боку Тайваню. Тут Прибережний хребет здіймається просто з Тихого океану, а між ним і центральним хребтом тягнеться довга вузька Східна рифтова долина, зелена від рису й помело. На березі стоїть Саньсяньтай — скелястий острівець, з'єднаний з узбережжям пішохідним мостом із восьми арок, що здіймається й опускається над водою, мов морський дракон. Тітонька Мей забирає цукрові яблука з ферми біля Тайдуна, які привезли машиною, і мішок рису з рифтової долини, славетної своєю чистою водою. А далі тихоокеанське узбережжя тягнеться без кінця — порожні пляжі й гирла річок, — аж поки на рівнині під горами не з'являється Хуалянь.\n\n*Навігація:* летіть на північний захід від Зеленого острова до узбережжя, потім ідіть берегом на північ на 2500 футах, прибережні гори — ліворуч. Минайте восьмиарковий міст Саньсяньтаю й летіть далі вздовж берега повз гирло річки Сюгулуань до Хуаляня. На горах часто лежить низька хмарність; тримайтеся над узбережжям. Аеропорт Хуаляня, спільний із військовою авіацією, — на північ від міста біля моря."
+      }
+    },
+    {
+      "from": "RCYU",
+      "to": "RCSS",
+      "via": [
+        { "name": { "en": "Qingshui Cliffs", "uk": "Скелі Ціншуй" }, "lat": 24.2, "lon": 121.67 },
+        {
+          "name": { "en": "Shifen Waterfall", "uk": "Водоспад Шифень" },
+          "lat": 25.0494,
+          "lon": 121.7877,
+          "q": "Q38369"
+        }
+      ],
+      "briefing": {
+        "en": "**Course 10 — Marble and home.** The last ingredient is the one Auntie Mei would not name. In Hualien she buys it at last: wild mountain greens picked by an Amis family in the hills, the secret of her mother's soup. Then the most spectacular coast of the trip. North of Hualien the Taroko Gorge cuts deep into the marble of the central range, and where the mountains meet the sea they form the Qingshui Cliffs, sheer walls rising almost a thousand metres straight out of the Pacific, with a road clinging to their face. Beyond Su'ao the land opens into the Yilan plain, and then the route climbs over the hills to the Keelung river, where the broad Shifen Waterfall pours over its rock ledge in the forest. Twenty minutes later the towers of Taipei rise ahead. That night the restaurant reopens, and Jun-hao, for the first time ever, is allowed into the kitchen. To wash the dishes.\n\n*Navigation:* fly north from Hualien along the coast at 2,500 ft past the mouth of the Taroko Gorge and along the Qingshui Cliffs, staying offshore of the cliff faces. Cross the Yilan plain, then climb to 4,500 ft over the hills to Shifen and follow the Keelung river valley west into Taipei. Contact Songshan early; it lies right in the city.",
+        "uk": "**Страва 10 — Мармур і дім.** Останній продукт — той, якого тітонька Мей не хотіла називати. У Хуаляні вона нарешті його купує: дику гірську зелень, зібрану в пагорбах родиною народу амі, — таємницю маминого супу. А далі — найефектніше узбережжя подорожі. На північ від Хуаляня ущелина Тароко глибоко врізається в мармур центрального хребта, а там, де гори сходяться з морем, вони утворюють скелі Ціншуй — прямовисні стіни, що здіймаються майже на тисячу метрів просто з Тихого океану, з дорогою, яка чіпляється за їхнє обличчя. За Суао суходіл розкривається в рівнину Ілань, а далі маршрут перевалює через пагорби до річки Цзілун, де в лісі широкий водоспад Шифень спадає через кам'яний уступ. За двадцять хвилин попереду виростають вежі Тайбея. Того ж вечора ресторан відкривається знову, і Цзюнь-хао вперше в житті пускають на кухню. Мити посуд.\n\n*Навігація:* летіть на північ від Хуаляня вздовж узбережжя на 2500 футах повз гирло ущелини Тароко й уздовж скель Ціншуй, тримаючись над морем, подалі від скельних стін. Перетніть рівнину Ілань, потім наберіть 4500 футів над пагорбами до Шифеня й ідіть долиною річки Цзілун на захід до Тайбея. Виходьте на зв'язок із Суншанем заздалегідь: він лежить просто в місті."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/SS_President_Hoover_(1930)",
+    "https://en.wikipedia.org/wiki/L%C3%BCdao_Lighthouse"
+  ]
+}

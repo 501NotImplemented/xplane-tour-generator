@@ -1,0 +1,223 @@
+{
+  "id": "world-vfr-it",
+  "countries": ["IT", "SM"],
+  "coversWithoutStop": ["VA"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Italy: Reels of the Thousand Miles",
+    "uk": "Італія: Плівки «Тисячі миль»"
+  },
+  "summary": {
+    "en": "A small film studio in Cremona is making a documentary about the Mille Miglia, the legendary road race from Brescia to Rome and back, and its pilot has to shoot the aerial footage. Eleven legs over the Po valley, the Apennines, the Republic of San Marino, the dome of St Peter's and the hills of Tuscany — one reel of film for every flight.",
+    "uk": "Невелика кіностудія з Кремони знімає документальний фільм про «Міллє Мілья» — легендарні перегони дорогами від Брешії до Рима й назад, — і її пілотеса має зняти все з повітря. Одинадцять етапів над долиною По, Апеннінами, Республікою Сан-Марино, куполом собору Святого Петра й пагорбами Тоскани — по котушці плівки на кожен політ."
+  },
+  "story": {
+    "en": "Giulia Ferri flies a camera plane for a studio of four people in a courtyard behind Cremona's cathedral. Usually the work is weddings, vineyards and the odd real-estate brochure. This spring the studio has landed something bigger: a documentary about the Mille Miglia, the thousand-mile road race that ran from Brescia to Rome and back between 1927 and 1957, and that has lived on since 1977 as a run for classic cars.\n\nThe director, a stubborn old film editor called Aldo, does not want only cars. He wants the country the drivers saw at full speed and never had time to look at: the lakes and walled cities of the north, the mountain roads of the Apennines, the towers of Siena, the passes above Florence where races were won and lost. He also wants two places the race never stopped in — San Marino on its rock, and the dome of St Peter's in the smallest state on earth — \"because a film about Italy without them is not a film\".\n\nSo Giulia and her camera operator Nico load the high-wing four-seater with lenses, batteries and a box of sandwiches and set off on a loop of their own. The plan sheet taped to the panel lists eleven shots, one for every leg, each labelled like a film can: Reel 1, Reel 2, Reel 3. Some days the light is perfect; some days Nico films the clouds and calls it art.\n\nFly the reels in order. Each briefing is a scene from the shooting script and a page of Giulia's notes on how to get there — and at the end, the last reel brings the whole crew home to the city of violins.",
+    "uk": "Джулія Феррі літає на знімальному літаку для студії з чотирьох людей у дворику за кремонським собором. Зазвичай це весілля, виноградники й часом буклет для агенції нерухомості. Але цієї весни студія отримала щось більше: документальний фільм про «Міллє Мілья» — перегони на тисячу миль, що в 1927–1957 роках пролягали дорогами від Брешії до Рима й назад, а з 1977 року живуть далі як пробіг класичних автомобілів.\n\nРежисер, упертий старий монтажер Альдо, хоче не лише машин. Він хоче країну, яку гонщики бачили на повній швидкості й так і не встигли роздивитися: озера й обнесені мурами міста Півночі, гірські дороги Апеннін, вежі Сієни, перевали над Флоренцією, де перегони вигравали й програвали. А ще — два місця, де гонка ніколи не зупинялася: Сан-Марино на його скелі та купол собору Святого Петра в найменшій державі світу, «бо фільм про Італію без них — не фільм».\n\nТож Джулія і її оператор Ніко завантажують чотиримісний високоплан об'єктивами, акумуляторами й коробкою бутербродів і вирушають у власне коло. На аркуші, приклеєному до приладової дошки, — одинадцять кадрів, по одному на етап, і кожен підписаний, як коробка з плівкою: «Котушка 1», «Котушка 2», «Котушка 3». Іноді світло ідеальне, іноді Ніко знімає хмари й називає це мистецтвом.\n\nПролетіть котушки по черзі. Кожен брифінг — сцена зі сценарію і сторінка Джуліїних нотаток про те, як туди дістатися. А остання котушка поверне всю знімальну групу додому, до міста скрипок."
+  },
+  "legs": [
+    {
+      "from": "LILR",
+      "to": "LIPU",
+      "via": [
+        {
+          "name": { "en": "Brescia, New Cathedral", "uk": "Брешія, Новий собор" },
+          "lat": 45.5386,
+          "lon": 10.2219,
+          "q": "Q2942599"
+        },
+        {
+          "name": { "en": "Scaliger Castle, Sirmione", "uk": "Замок Скалігерів, Сірміоне" },
+          "lat": 45.4923,
+          "lon": 10.6083,
+          "q": "Q3662370"
+        },
+        {
+          "name": { "en": "Basilica Palladiana, Vicenza", "uk": "Базиліка Палладіана, Віченца" },
+          "lat": 45.5469,
+          "lon": 11.5464,
+          "q": "Q284719"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 1 — The start line.** Aldo's first scene is Brescia, where the race began and ended every year. Nico wants the big green dome of the New Cathedral rising out of the old town, \"the last thing the drivers saw before they floored it\". Then east to Lake Garda, where the moated castle of the Scaliger lords guards the narrow peninsula of Sirmione, and on past Verona to Vicenza, the city of the architect Andrea Palladio: his Basilica, with its white arcades and copper roof, is the centre of the old town. The day ends in Padua, home of one of Europe's oldest universities, founded in 1222.\n\n*Navigation:* north-east from Cremona to Brescia, then east along the foot of the Alps to the southern tip of Lake Garda and Sirmione. Continue east, keeping Verona to your left, and follow the motorway to Vicenza. Padua lies south-east across flat country. Cruise 2,500 ft; busy airspace around Verona and the Venice area. Padua's paved runway is just west of the city.",
+        "uk": "**Котушка 1 — Лінія старту.** Перша сцена Альдо — Брешія, звідки перегони щороку стартували й де фінішували. Ніко хоче великий зелений купол Нового собору над старим містом — «останнє, що бачили гонщики, перш ніж утопити педаль». Далі на схід, до озера Гарда, де замок володарів Скалігерів, оточений водою, стереже вузький півострів Сірміоне, а тоді повз Верону до Віченци — міста архітектора Андреа Палладіо: його Базиліка з білими арками й мідним дахом стоїть у самому серці старого міста. День закінчується в Падуї, де 1222 року заснували один із найстаріших університетів Європи.\n\n*Навігація:* з Кремони на північний схід до Брешії, далі на схід уздовж підніжжя Альп до південного краю Гарди й Сірміоне. Тримайте на схід, залишивши Верону ліворуч, і вздовж автостради йдіть до Віченци. Падуя — на південний схід, через рівнину. Крейсерська висота 2500 футів; навколо Верони й Венеції жвавий повітряний простір. Бетонна смуга Падуї — на західній околиці міста."
+      }
+    },
+    {
+      "from": "LIPU",
+      "to": "LIDG",
+      "via": [
+        {
+          "name": { "en": "Castello Estense, Ferrara", "uk": "Естенський замок, Феррара" },
+          "lat": 44.8376,
+          "lon": 11.6194,
+          "q": "Q1048836"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 2 — The prancing horse.** This reel is about a symbol. In Ferrara stands the castle of the Este family, begun in 1385, a red-brick fortress with four towers and a moat right in the middle of the city. Nico frames it from the south so the moat catches the sky. Then the plane drops down to Lugo di Romagna, the home town of Francesco Baracca, Italy's leading fighter ace of the First World War. His aircraft carried a black prancing horse; after his death, in 1923, his mother urged a young racing driver called Enzo Ferrari to put the horse on his cars for luck. Aldo wants the opening titles of the film to begin right here.\n\n*Navigation:* south from Padua across the Euganean Hills' eastern edge and the flat plain to the Po, which marks the border of Emilia-Romagna. Ferrara lies a few miles south of the river; circle the castle at 2,000 ft and continue south-south-east across canals and orchards to Lugo. Lugo's paved runway is short — about 800 m — so plan a stabilised approach.",
+        "uk": "**Котушка 2 — Кінь, що здибився.** Ця котушка — про символ. У Феррарі стоїть замок роду Есте, закладений 1385 року: фортеця з червоної цегли з чотирма вежами й ровом посеред міста. Ніко бере його з півдня, щоб у воді рову відбилося небо. Потім літак спускається до Луго-ді-Романья — рідного міста Франческо Баракки, найрезультативнішого італійського аса Першої світової. На його літаку був намальований чорний кінь, що здибився; 1923 року, вже після загибелі льотчика, його мати порадила молодому автогонщикові Енцо Феррарі взяти цього коня на свої машини — на щастя. Альдо хоче, щоб титри фільму починалися саме тут.\n\n*Навігація:* з Падуї на південь — повз східний край Евганейських пагорбів і рівниною до По, що позначає межу Емілії-Романьї. Феррара — за кілька миль на південь від річки; зробіть коло над замком на 2000 футах і далі на південь-південний схід над каналами й садами до Луго. Бетонна смуга Луго коротка, близько 800 м, тож заходьте стабілізовано."
+      }
+    },
+    {
+      "from": "LIDG",
+      "to": "SMTO",
+      "via": [{ "airport": "LIDR", "action": "low-pass", "lat": 44.3644, "lon": 12.2247 }],
+      "briefing": {
+        "en": "**Reel 3 — The republic on the rock.** Aldo calls this \"the scene with no cars\". Ravenna, once a capital of the late Roman Empire, keeps the most famous early Christian mosaics in the world and the tomb of Dante, who died here in exile in 1321. Giulia gives Nico a low pass along Ravenna's airfield for a moving shot of the pine woods and the sea beyond. Then the coast bends south towards Rimini, and inland the grey cliff of Monte Titano rises with three towers on its crest: San Marino, which by tradition dates its founding to the year 301 and is one of the oldest republics in the world.\n\n*Navigation:* east from Lugo over the plain to Ravenna and a low pass along its runway, then south along the coast past Cervia, keeping clear of the Cervia and Rimini control zones. Turn inland before Rimini towards the cliff of Monte Titano. Cruise 2,000 ft, then climb to 3,000 ft over the hills. Torraccia is a short field of about 600 m below the mountain: hilly terrain, a careful approach, full flaps.",
+        "uk": "**Котушка 3 — Республіка на скелі.** Альдо називає це «сценою без машин». Равенна, колись столиця пізньої Римської імперії, зберігає найславетніші ранньохристиянські мозаїки світу й гробницю Данте, що помер тут у вигнанні 1321 року. Джулія проводить Ніко на малій висоті вздовж смуги равеннського аеродрому — рухомий кадр соснового лісу й моря за ним. Далі узбережжя завертає на південь до Ріміні, а вглибині суходолу здіймається сіра круча Монте-Титано з трьома вежами на гребені: Сан-Марино, яке за переказом веде свій початок від 301 року і є однією з найстаріших республік світу.\n\n*Навігація:* з Луго на схід рівниною до Равенни й проліт над її смугою, далі на південь уздовж узбережжя повз Червію, оминаючи контрольовані зони Червії та Ріміні. Перед Ріміні поверніть углиб суходолу до кручі Монте-Титано. Крейсерська висота 2000 футів, над пагорбами — 3000. Торраччя — коротка смуга близько 600 м під горою: пагорби довкола, обережний захід, закрилки повністю."
+      }
+    },
+    {
+      "from": "SMTO",
+      "to": "LIAF",
+      "via": [
+        {
+          "name": { "en": "Ducal Palace, Urbino", "uk": "Палац герцогів, Урбіно" },
+          "lat": 43.7242,
+          "lon": 12.636,
+          "q": "Q1267721"
+        },
+        {
+          "name": { "en": "Assisi, San Rufino Cathedral", "uk": "Ассізі, собор Сан-Руфіно" },
+          "lat": 43.0704,
+          "lon": 12.6178,
+          "q": "Q1433207"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 4 — Hill towns.** Nico wakes up in a bad mood: haze. By ten it burns off, and the hills of the Marche are sharp again. First stop for the camera is Urbino, where Duke Federico da Montefeltro built a palace of slender towers in the 15th century, and where the painter Raphael was born in 1483. Then south along the spine of Italy to Assisi, the town of Saint Francis, its pale stone houses climbing the slope of Monte Subasio. Aldo's script calls for \"silence and bells\"; Giulia throttles back and lets Nico film.\n\n*Navigation:* south from San Marino over rolling hills to Urbino on its ridge, then south over the Apennine foothills, past Gubbio to the west, into the Umbrian valley. Assisi lies on the western slope of Monte Subasio — pass beside the mountain, not over it. Cruise 4,500 ft over the hills, descending in the valley. Foligno's paved runway lies in the flat valley floor south of Assisi.",
+        "uk": "**Котушка 4 — Міста на пагорбах.** Ніко прокидається не в гуморі: серпанок. Під десяту він розвіюється, і пагорби Марке знову чіткі. Перший кадр — Урбіно, де в XV столітті герцог Федеріко да Монтефельтро звів палац зі стрункими вежами і де 1483 року народився Рафаель. Далі на південь, уздовж хребта Італії, до Ассізі — міста святого Франциска, чиї світлі кам'яні будинки здіймаються схилом Монте-Субазіо. У сценарії Альдо значиться «тиша і дзвони»; Джулія прибирає газ і дає Ніко знімати.\n\n*Навігація:* із Сан-Марино на південь над хвилястими пагорбами до Урбіно на його гребені, далі на південь над передгір'ями Апеннін, залишивши Губбіо на заході, — в умбрійську долину. Ассізі лежить на західному схилі Монте-Субазіо: обминайте гору збоку, а не над вершиною. Над пагорбами — 4500 футів, у долині знижуйтеся. Бетонна смуга Фоліньо — на рівному дні долини на південь від Ассізі."
+      }
+    },
+    {
+      "from": "LIAF",
+      "to": "LIAP",
+      "via": [
+        {
+          "name": { "en": "Marmore Falls", "uk": "Водоспад Марморе" },
+          "lat": 42.5511,
+          "lon": 12.7152,
+          "q": "Q38580"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 5 — Water and stone.** Today the film crosses the Apennines, as the race did in many of its years. First the Marmore Falls near Terni, a waterfall about 165 m high that the ancient Romans created by cutting a channel for the Velino river. The flow is controlled by a hydroelectric plant, and Nico has checked the timetable: the falls are opened at fixed hours, and he wants the full roar. Then east into the high mountains to L'Aquila, under the Gran Sasso massif, whose Corno Grande is the highest peak of the Apennines at 2,912 m.\n\n*Navigation:* south down the Umbrian valley past Spoleto to Terni and the falls just east of the town. Then follow the Velino valley east past Rieti and into the mountains towards L'Aquila. Terrain rises above 2,000 m around the route: cruise 7,500 ft, fly the valleys, and leave the Gran Sasso peaks well to the north. Aeroporto dei Parchi lies in the valley east of L'Aquila at about 2,200 ft elevation.",
+        "uk": "**Котушка 5 — Вода й камінь.** Сьогодні фільм перетинає Апенніни, як і перегони в багато зі своїх років. Спершу водоспад Марморе біля Терні — каскад заввишки близько 165 м, який створили ще давні римляни, прорізавши русло для річки Веліно. Потоком керує гідроелектростанція, і Ніко перевірив розклад: водоспад відкривають у певні години, а він хоче почути повний гуркіт. Далі на схід у високі гори, до Л'Акуїли під масивом Гран-Сассо, чия вершина Корно-Гранде — найвища в Апеннінах, 2912 м.\n\n*Навігація:* на південь умбрійською долиною повз Сполето до Терні й водоспаду трохи на схід від міста. Потім долиною Веліно на схід повз Рієті в гори, до Л'Акуїли. Рельєф уздовж маршруту понад 2000 м: крейсерська висота 7500 футів, тримайтеся долин, вершини Гран-Сассо залиште далеко на півночі. Аеропорт деї Паркі — у долині на схід від Л'Акуїли, на висоті близько 2200 футів."
+      }
+    },
+    {
+      "from": "LIAP",
+      "to": "LIRU",
+      "via": [{ "airport": "LIRG", "action": "low-pass", "lat": 41.9961, "lon": 12.7347 }],
+      "briefing": {
+        "en": "**Reel 6 — Rome, the turning point.** For the drivers Rome was the halfway mark: the cars swung round and headed back north. For the film it is the reel Aldo has been waiting for. Giulia brings the plane down out of the mountains towards the Tiber, with a low pass over Guidonia, an airfield that for decades was a centre of Italian aviation research, and then a careful run into Rome Urbe, the little city airport tucked inside a loop of the Tiber. Tonight Nico wants to film the sunset from the riverbank; tomorrow the most important shot of the whole film.\n\n*Navigation:* south-west from L'Aquila through the mountain valleys, past the Monti Simbruini, down towards Tivoli and the plain of Rome. Cruise 6,500 ft over the mountains, descending to 2,000 ft over the plain. Low pass at Guidonia, then west to Urbe. Rome is surrounded by busy controlled airspace (Ciampino and Fiumicino): follow the published VFR routes and talk to the controllers. Urbe's runway is short and lies beside the river.",
+        "uk": "**Котушка 6 — Рим, точка повороту.** Для гонщиків Рим був половиною шляху: машини розверталися й мчали назад на північ. Для фільму це котушка, на яку Альдо чекав найдовше. Джулія виводить літак із гір до Тибру, з прольотом над Гвідонією — аеродромом, що десятиліттями був осередком італійських авіаційних досліджень, — а тоді обережно заходить на Рим-Урбе, маленький міський аеропорт у петлі Тибру. Увечері Ніко хоче зняти захід сонця з берега річки; завтра — найважливіший кадр усього фільму.\n\n*Навігація:* з Л'Акуїли на південний захід гірськими долинами, повз гори Сімбруїні, вниз до Тіволі й римської рівнини. Над горами — 6500 футів, над рівниною знижуйтеся до 2000. Проліт над Гвідонією, далі на захід до Урбе. Рим оточений жвавим контрольованим простором (Чампіно і Фьюмічино): тримайтеся опублікованих ПВП-маршрутів і підтримуйте зв'язок із диспетчерами. Смуга Урбе коротка й лежить біля річки."
+      }
+    },
+    {
+      "from": "LIRU",
+      "to": "LIRV",
+      "via": [
+        {
+          "name": {
+            "en": "St Peter's Basilica, Vatican City",
+            "uk": "Собор Святого Петра, Ватикан"
+          },
+          "lat": 41.9022,
+          "lon": 12.4539
+        },
+        {
+          "name": { "en": "Lake Bracciano", "uk": "Озеро Браччано" },
+          "lat": 42.12,
+          "lon": 12.23
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 7 — The smallest state.** The race never stopped here, but Aldo insisted: Vatican City, an independent state of about 44 hectares, the smallest in the world. Its heart is St Peter's Basilica, whose great dome was designed by Michelangelo and rises about 136 m above the square. Nico gets the dome with the colonnade of the square below it in a single slow pass. Then north-west over the volcanic hills to Lake Bracciano, a round crater lake with a castle on its shore, and on to Viterbo, the city of the popes, where in the 13th century the cardinals were locked in to make them finally elect a pope.\n\n*Navigation:* from Urbe west across the Tiber to the dome of St Peter's — the centre of Rome is a no-fly area at low level, so keep to the altitude and route the controllers give you and film from a distance. Then north-west along the Via Cassia to Lake Bracciano and north past Lake Vico to Viterbo. Cruise 2,500 ft. Viterbo's runway lies on the north-eastern edge of the city.",
+        "uk": "**Котушка 7 — Найменша держава.** Перегони тут ніколи не зупинялися, але Альдо наполіг: Ватикан — незалежна держава площею близько 44 гектарів, найменша у світі. Її серце — собор Святого Петра, чий величезний купол спроєктував Мікеланджело; він здіймається приблизно на 136 м над площею. Ніко бере купол разом із колонадою площі внизу за один повільний проліт. Далі на північний захід над вулканічними пагорбами до озера Браччано — круглого кратерного озера із замком на березі — і до Вітербо, міста пап, де в XIII столітті кардиналів замкнули, щоб змусити їх нарешті обрати папу.\n\n*Навігація:* з Урбе на захід через Тибр до купола Святого Петра. Центр Рима закритий для польотів на малій висоті, тож тримайтеся висоти й маршруту, які дадуть диспетчери, і знімайте здалеку. Далі на північний захід уздовж Віа Кассія до Браччано і на північ повз озеро Віко до Вітербо. Крейсерська висота 2500 футів. Смуга Вітербо — на північно-східній околиці міста."
+      }
+    },
+    {
+      "from": "LIRV",
+      "to": "LIQS",
+      "via": [
+        {
+          "name": { "en": "Lake Bolsena", "uk": "Озеро Больсена" },
+          "lat": 42.6,
+          "lon": 11.93
+        },
+        {
+          "name": { "en": "Torre del Mangia, Siena", "uk": "Вежа Манджа, Сієна" },
+          "lat": 43.3182,
+          "lon": 11.3322,
+          "q": "Q2472396"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 8 — The shell-shaped square.** North into Tuscany, the most filmed landscape in Italy, and Aldo wants to film it differently: from above, in the hard light of noon, \"so the roads look like veins\". First Lake Bolsena, the largest volcanic lake in Europe, with its two little islands. Then the cypress lines and clay hills of the Val d'Orcia, with Monte Amiata standing alone to the west, and finally Siena: the Piazza del Campo, shaped like a shell, where the Palio horse race is run every 2 July and 16 August, and above it the slender Torre del Mangia.\n\n*Navigation:* north from Viterbo to Lake Bolsena, along its eastern shore, then north-north-west over the Val d'Orcia, leaving Monte Amiata well to the west. Cruise 3,500 ft over the hills. Circle the tower of Siena at 2,500 ft, clear of the old town, then turn south-west to Ampugnano, a few miles from the city. Paved runway; rolling terrain around the field.",
+        "uk": "**Котушка 8 — Площа-мушля.** На північ, у Тоскану — найчастіше зняту місцевість Італії, і Альдо хоче зняти її інакше: згори, у різкому полуденному світлі, «щоб дороги були як жили». Спершу озеро Больсена — найбільше вулканічне озеро Європи з двома острівцями. Далі кипарисові алеї та глиняні пагорби Валь-д'Орча, Монте-Аміата, що самотньо стоїть на заході, і нарешті Сієна: площа Пьяцца-дель-Кампо у формі мушлі, де щороку 2 липня і 16 серпня мчать коні Паліо, і над нею струнка вежа Манджа.\n\n*Навігація:* з Вітербо на північ до озера Больсена, уздовж його східного берега, далі на північ-північний захід над Валь-д'Орча, залишивши Монте-Аміату далеко на заході. Над пагорбами — 3500 футів. Зробіть коло над вежею Сієни на 2500 футах, не заходячи над старе місто, і поверніть на південний захід до Ампуньяно за кілька миль від міста. Бетонна смуга; навколо поля хвилястий рельєф."
+      }
+    },
+    {
+      "from": "LIQS",
+      "to": "LIKO",
+      "via": [
+        {
+          "name": { "en": "Florence Cathedral", "uk": "Собор Санта-Марія-дель-Фйоре, Флоренція" },
+          "lat": 43.7731,
+          "lon": 11.2569,
+          "q": "Q191739"
+        },
+        { "airport": "XLI001L", "action": "low-pass", "lat": 43.9873, "lon": 11.3884 }
+      ],
+      "briefing": {
+        "en": "**Reel 9 — The passes.** The most dramatic chapter of the race was the crossing of the Apennines north of Florence, over the Futa and Raticosa passes, where tired drivers fought hairpins in the dark. In 1955 Stirling Moss and his navigator Denis Jenkinson came through here in a Mercedes 300 SLR on their way to the fastest Mille Miglia ever, ten hours and seven minutes. Before the mountains, Nico wants Brunelleschi's dome of Florence Cathedral, completed in 1436. Then a low pass over the grass strip at Collina, high in the hills, and down to the plain of Bologna.\n\n*Navigation:* north from Siena over the Chianti hills to Florence; stay outside the Florence control zone or ask for a crossing. Then north into the Mugello and over the ridge: terrain reaches about 1,200 m, so cruise 6,000 ft and cross only in good weather. Low pass at Collina, then descend north-east to Ozzano, east of Bologna. Grass runway of about 950 m; Bologna's control zone is close to the west.",
+        "uk": "**Котушка 9 — Перевали.** Найдраматичнішим розділом перегонів був перетин Апеннін на північ від Флоренції, через перевали Фута й Ратікоза, де втомлені гонщики в темряві воювали із серпантинами. 1955 року Стірлінг Мосс і його штурман Деніс Дженкінсон пройшли тут на «Мерседесі 300 SLR» дорогою до найшвидшої «Міллє Мілья» в історії — десять годин і сім хвилин. Перед горами Ніко хоче зняти купол Брунеллескі над флорентійським собором, завершений 1436 року. Далі проліт над трав'яною смугою Колліна високо в пагорбах — і вниз, на рівнину Болоньї.\n\n*Навігація:* із Сієни на північ над пагорбами К'янті до Флоренції; тримайтеся поза контрольованою зоною Флоренції або запросіть перетин. Далі на північ у Муджелло й через хребет: рельєф сягає близько 1200 м, тож летіть на 6000 футах і перетинайте хребет лише в добру погоду. Проліт над Колліною, далі знижуйтеся на північний схід до Оццано, на схід від Болоньї. Трав'яна смуга близько 950 м; контрольована зона Болоньї зовсім поруч на заході."
+      }
+    },
+    {
+      "from": "LIKO",
+      "to": "LIDE",
+      "via": [
+        {
+          "name": { "en": "Ferrari factory, Maranello", "uk": "Завод Ferrari, Маранелло" },
+          "lat": 44.5326,
+          "lon": 10.8645
+        },
+        {
+          "name": { "en": "Modena Cathedral", "uk": "Моденський кафедральний собор" },
+          "lat": 44.6464,
+          "lon": 10.9253,
+          "q": "Q753721"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 10 — Motor valley.** The black horse from Lugo returns. Enzo Ferrari was born in Modena in 1898, and from the 1940s his factory grew in the small town of Maranello at the foot of the hills; red cars from here won the Mille Miglia again and again in its last decade. Nico films the factory and its test track from a respectful height, then the Romanesque cathedral of Modena with its tall bell tower, the Ghirlandina, a UNESCO World Heritage Site. Aldo is so pleased with the rushes that he buys everyone dinner in Reggio Emilia.\n\n*Navigation:* west from Ozzano along the foot of the Apennines, passing south of Bologna and its control zone. Maranello lies at the edge of the hills south of Modena; then turn north to the cathedral in the city centre, and west along the Via Emilia to Reggio Emilia. Cruise 2,000 ft over the plain, 2,500 ft over the towns. Reggio Emilia's paved runway lies just north of the city.",
+        "uk": "**Котушка 10 — Долина моторів.** Чорний кінь із Луго повертається. Енцо Феррарі народився в Модені 1898 року, а з 1940-х його завод виріс у містечку Маранелло біля підніжжя пагорбів; червоні машини звідси раз у раз вигравали «Міллє Мілья» в останнє її десятиліття. Ніко знімає завод і його випробувальний трек з шанобливої висоти, тоді романський собор Модени з високою дзвіницею Гірландіною — об'єкт Світової спадщини ЮНЕСКО. Альдо так тішиться відзнятим, що пригощає всіх вечерею в Реджо-Емілії.\n\n*Навігація:* з Оццано на захід уздовж підніжжя Апеннін, південніше Болоньї та її контрольованої зони. Маранелло лежить на краю пагорбів на південь від Модени; далі поверніть на північ до собору в центрі міста й на захід уздовж Віа Емілія до Реджо-Емілії. Над рівниною — 2000 футів, над містами — 2500. Бетонна смуга Реджо-Емілії — одразу на північ від міста."
+      }
+    },
+    {
+      "from": "LIDE",
+      "to": "LILR",
+      "via": [
+        {
+          "name": { "en": "Palazzo della Pilotta, Parma", "uk": "Палаццо делла Пілотта, Парма" },
+          "lat": 44.805,
+          "lon": 10.3261,
+          "q": "Q822085"
+        }
+      ],
+      "briefing": {
+        "en": "**Reel 11 — The city of violins.** The last reel is short, and Aldo wants it quiet. Over Parma, Nico films the huge brick Palazzo della Pilotta, built by the Farnese dukes, with its wooden Teatro Farnese hidden inside. Then north across the Po, wide and brown and lined with poplars, to Cremona, where Antonio Stradivari made his violins three centuries ago and where violin makers still work today; their craft is on UNESCO's list of intangible heritage. Giulia circles the Torrazzo, the tall bell tower beside the cathedral, and lands at home. In the courtyard behind the cathedral, the studio is already setting up the editing desk.\n\n*Navigation:* north-west from Reggio Emilia along the Via Emilia to Parma, circle the Pilotta at 2,500 ft, then north-west across the Po to Cremona. Cruise 2,000 ft over the plain. Cremona-Migliaro is a small field north of the city with a short paved runway of about 650 m: watch your speed on final.",
+        "uk": "**Котушка 11 — Місто скрипок.** Остання котушка коротка, і Альдо хоче, щоб вона була тихою. Над Пармою Ніко знімає величезне цегляне Палаццо делла Пілотта, збудоване герцогами Фарнезе, з дерев'яним театром Фарнезе, схованим усередині. Далі на північ через По — широку, каламутну, обсаджену тополями — до Кремони, де три століття тому Антоніо Страдіварі робив свої скрипки і де майстри працюють досі; їхнє ремесло внесене до списку нематеріальної спадщини ЮНЕСКО. Джулія робить коло над Торраццо, високою дзвіницею біля собору, і сідає вдома. У дворику за собором студія вже ставить монтажний стіл.\n\n*Навігація:* з Реджо-Емілії на північний захід уздовж Віа Емілія до Парми, коло над Пілоттою на 2500 футах, далі на північний захід через По до Кремони. Над рівниною — 2000 футів. Кремона-Мільяро — невелике поле на північ від міста з короткою бетонною смугою близько 650 м: стежте за швидкістю на прямій."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mille_Miglia",
+    "https://en.wikipedia.org/wiki/Francesco_Baracca",
+    "https://en.wikipedia.org/wiki/Prancing_Horse"
+  ]
+}

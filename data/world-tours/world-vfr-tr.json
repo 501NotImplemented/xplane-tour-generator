@@ -1,0 +1,271 @@
+{
+  "id": "world-vfr-tr",
+  "countries": ["TR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Türkiye: Wonders of Anatolia — Aerial Unit Shooting Script",
+    "uk": "Туреччина: Дива Анатолії — сценарій повітряної знімальної групи"
+  },
+  "summary": {
+    "en": "A documentary crew hires a pilot to film Anatolia from the air, from the walls of Troy to the fairy chimneys of Cappadocia. Eleven legs, eleven scenes: two of the Seven Wonders of the ancient world, Pergamon and Ephesus, the white terraces of Pamukkale, the theatre of Aspendos and the oldest town of the Konya plain.",
+    "uk": "Документалісти наймають пілотесу, щоб зняти Анатолію з повітря — від мурів Трої до кам'яних «димарів фей» Каппадокії. Одинадцять етапів, одинадцять сцен: два з семи чудес стародавнього світу, Пергам і Ефес, білі тераси Памуккале, театр Аспендоса й найдавніше містечко Конійської рівнини."
+  },
+  "story": {
+    "en": "Emre Kaya has been trying to make his film for six years. *Anatolia: The Land of Wonders* is meant to tell the story of the peninsula through the places where history left its biggest marks — and Emre is convinced that only from the air can you understand how they fit into the land: why Troy watches the straits, why Pergamon sits on its crag, why the caravans needed an inn every day's march across the steppe.\n\nThe money finally arrives for a two-week aerial shoot. Emre hires Defne Aksoy, a flying instructor from İzmir with a good eye and a calm hand, and her four-seater with a camera port in the door. The rest of the crew is a camera operator named Burak, who gets airsick, and a shooting script with eleven scenes. Defne reads it the night before and draws the route over the chart: north to south down the Aegean coast, inland to the white cliffs of Pamukkale and the lakes, down to the Mediterranean at Antalya, then up over the Taurus to the Konya plain and Cappadocia.\n\nThe script asks for a lot. Two of the Seven Wonders of the ancient world stood on this coast — the Temple of Artemis at Ephesus and the Mausoleum at Halicarnassus — and Emre wants both, even though little more than foundations remains. He wants the steepest theatre in the world at Pergamon and the best-preserved one at Aspendos, the Neolithic mounds of Çatalhöyük and the volcano whose ash built Cappadocia.\n\nEach leg is a scene. Fly them in order, give Burak a steady platform, keep clear of the big airports, and bring the last shot home over the fairy chimneys.",
+    "uk": "Емре Кая намагається зняти свій фільм уже шість років. «Анатолія: Земля див» має розповісти історію півострова через місця, де історія залишила найглибші сліди, — і Емре переконаний, що тільки з повітря можна зрозуміти, як вони вписані в землю: чому Троя стереже протоки, чому Пергам сидить на своїй скелі, чому каравани потребували заїзду через кожен день шляху степом.\n\nНарешті з'являються гроші на двотижневі повітряні зйомки. Емре наймає Дефне Аксой — льотну інструкторку з Ізміра з добрим оком і спокійною рукою — та її чотиримісний літак із віконцем для камери в дверцятах. Решта групи — оператор Бурак, якого заколисує, і знімальний сценарій на одинадцять сцен. Дефне читає його напередодні ввечері й прокладає маршрут на карті: з півночі на південь уздовж Егейського узбережжя, углиб суходолу до білих урвищ Памуккале, вниз до Середземного моря біля Анталії, а тоді через Тавр на Конійську рівнину й до Каппадокії.\n\nСценарій вимагає чимало. На цьому узбережжі стояли два з семи чудес стародавнього світу — храм Артеміди в Ефесі й Мавзолей у Галікарнасі, — і Емре хоче обидва, хоч від них лишилися мало не самі підмурки. Він хоче найкрутіший театр світу в Пергамі й найкраще збережений в Аспендосі, неолітичні пагорби Чатал-Гююка й вулкан, чий попіл збудував Каппадокію.\n\nКожен етап — це сцена. Пролетіть їх по черзі, дайте Буракові стійкий літак, тримайтеся осторонь великих аеропортів і привезіть останній кадр над «димарями фей»."
+  },
+  "legs": [
+    {
+      "from": "LTFK",
+      "to": "LTFD",
+      "via": [
+        {
+          "name": {
+            "en": "Troy (Hisarlik)",
+            "uk": "Троя (Гіссарлик)"
+          },
+          "lat": 39.9575,
+          "lon": 26.2389
+        },
+        {
+          "name": {
+            "en": "Assos",
+            "uk": "Ассос"
+          },
+          "lat": 39.4875,
+          "lon": 26.3367
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — From Troy to Mount Ida.** The film opens on Gökçeada, the largest island of Türkiye, at the mouth of the Dardanelles — then the camera crosses the water to the low hill of Hisarlık. Here, from 1871, Heinrich Schliemann dug for Homer's Troy and found not one city but layer upon layer of them, built over some four thousand years; the site has been on UNESCO's list since 1998. The hill commands the plain and the entrance to the straits, and from the air that explains everything. Then south to Assos, where the columns of a Temple of Athena stand on a volcanic crag above the sea and where Aristotle lived for a few years in the fourth century BC. Last comes the Gulf of Edremit under Mount Ida, where Greek myth set the judgement of Paris — the beauty contest that began the Trojan War. Emre is delighted: the story has its beginning and its end in one morning.\n\n*Navigation:* depart Gökçeada eastbound across about 12 NM of open water at 2,500 ft. Make landfall south of the Dardanelles entrance, circle the mound of Troy at 1,500 ft AGL, then fly south over the hills of the Troad to Assos and circle on the sea side. Follow the coast east along the gulf with Mount Ida (about 5,800 ft) on your left. Balıkesir Koca Seyit airport lies near the coast at Edremit; long paved runway.",
+        "uk": "**Сцена 1 — Від Трої до гори Іди.** Фільм починається на Гекчеаді, найбільшому острові Туреччини, біля входу в Дарданелли, — а тоді камера перелітає воду до низького пагорба Гіссарлик. Тут від 1871 року Генріх Шліман шукав Гомерову Трою й знайшов не одне місто, а шар за шаром багатьох, збудованих протягом приблизно чотирьох тисяч років; з 1998 року пам'ятка в списку ЮНЕСКО. Пагорб панує над рівниною й над входом до проток, і з повітря це все пояснює. Далі на південь до Ассоса, де на вулканічній скелі над морем стоять колони храму Афіни і де в IV столітті до н. е. кілька років жив Аристотель. Насамкінець — Едреміцька затока під горою Іда, де грецький міф поселив суд Паріса, конкурс краси, з якого почалася Троянська війна. Емре в захваті: історія має свій початок і кінець в одному ранку.\n\n*Навігація:* вилітайте з Гекчеади на схід — близько 12 миль відкритої води на 2500 футах. Виходьте на берег на південь від входу в Дарданелли, зробіть коло над пагорбом Трої на 1500 футах над землею, далі на південь над пагорбами Троади до Ассоса й зробіть коло з морського боку. Ідіть уздовж узбережжя на схід затокою, гора Іда (близько 5800 футів) ліворуч. Аеропорт Баликесір Коджа Сеїт лежить біля узбережжя в Едреміті; довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LTFD",
+      "to": "LTBT",
+      "via": [
+        {
+          "name": {
+            "en": "Pergamon Acropolis",
+            "uk": "Акрополь Пергама"
+          },
+          "lat": 39.1325,
+          "lon": 27.1842
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The steepest theatre.** Pergamon was the capital of a Hellenistic kingdom, and its kings built their acropolis on a crag above the modern town of Bergama. Its theatre is cut into the hillside so steeply that it is often called the steepest in the ancient world. Its library was a rival of Alexandria's, and the word *parchment* comes from the city's name. The great Altar of Pergamon now stands in a museum in Berlin; the site has been a World Heritage Site since 2014. Burak forgets his airsickness: the theatre seen from the side looks like a waterfall of stone.\n\n*Navigation:* fly south-east from Edremit over hills (up to about 3,000 ft — cruise 4,000 ft) to the Bakırçay valley at Bergama. The acropolis stands on the hill north of the town; circle at 1,500 ft above the summit. Then continue south-east across the valley to Akhisar. Akhisar is a military field with a long paved runway — arrange your arrival.",
+        "uk": "**Сцена 2 — Найкрутіший театр.** Пергам був столицею елліністичного царства, і його царі звели акрополь на скелі над сучасним містом Бергама. Його театр врізаний у схил так круто, що його часто називають найкрутішим в античному світі. Його бібліотека суперничала з Александрійською, а слово «пергамент» походить від назви міста. Великий Пергамський вівтар нині стоїть у музеї в Берліні; з 2014 року пам'ятка в списку Світової спадщини. Бурак забуває про морську хворобу: театр збоку схожий на кам'яний водоспад.\n\n*Навігація:* летіть на південний схід від Едреміта над пагорбами (до 3000 футів — крейсерська 4000) до долини Бакирчаю біля Бергами. Акрополь стоїть на пагорбі на північ від міста; зробіть коло на 1500 футах над вершиною. Далі на південний схід через долину до Акхісара. Акхісар — військовий аеродром із довгою смугою з твердим покриттям; домовтеся про прибуття."
+      }
+    },
+    {
+      "from": "LTBT",
+      "to": "LTFB",
+      "via": [
+        {
+          "name": {
+            "en": "Sardis",
+            "uk": "Сарди"
+          },
+          "lat": 38.4883,
+          "lon": 28.0403
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The king of gold.** Sardis was the capital of Lydia and of its proverbially rich king Croesus, whose wealth was said to come from the gold dust of the Pactolus stream that runs past the city. In Lydia, in the seventh century BC, the first true coins were struck from electrum, a natural alloy of gold and silver. Below the crumbling acropolis stand the columns of the great Temple of Artemis of Sardis. Then Defne flies down the Küçük Menderes valley towards Selçuk and the small airfield of Efes, at the gates of Ephesus.\n\n*Navigation:* fly south from Akhisar across the Gediz plain at 3,000 ft. Sardis lies at the foot of Mount Tmolus (Bozdağ, about 7,100 ft) — circle the temple at 1,500 ft AGL, staying north of the mountain. Turn south-west, cross the ridge through the pass towards Ödemiş and follow the valley to Selçuk. Keep clear of İzmir's airspace to the west. Efes airfield has a paved runway of about 1,500 m.",
+        "uk": "**Сцена 3 — Золотий цар.** Сарди були столицею Лідії та її казково багатого царя Креза, чиє багатство, як казали, походило від золотого піску річки Пактол, що тече повз місто. Саме в Лідії в VII столітті до н. е. почали карбувати перші справжні монети — з електру, природного сплаву золота й срібла. Під руїнами акрополя стоять колони великого храму Артеміди Сардської. Далі Дефне летить долиною Малого Мендересу до Сельчука й маленького аеродрому Ефес біля брами античного Ефеса.\n\n*Навігація:* летіть на південь від Акхісара над Гедизькою рівниною на 3000 футах. Сарди лежать біля підніжжя гори Тмол (Боздаг, близько 7100 футів) — зробіть коло над храмом на 1500 футах над землею, тримаючись на північ від гори. Поверніть на південний захід, перетніть хребет перевалом до Едеміша й ідіть долиною до Сельчука. Тримайтеся осторонь простору Ізміра на заході. Аеродром Ефес має смугу близько 1500 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "LTFB",
+      "to": "LTBS",
+      "via": [
+        {
+          "name": {
+            "en": "Temple of Apollo, Didyma",
+            "uk": "Храм Аполлона в Дідимах"
+          },
+          "lat": 37.3847,
+          "lon": 27.2561
+        },
+        {
+          "name": {
+            "en": "Mausoleum at Halicarnassus",
+            "uk": "Мавзолей у Галікарнасі"
+          },
+          "lat": 37.0379,
+          "lon": 27.4241,
+          "q": "Q45368"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — Two wonders.** Before take-off Emre films the single re-erected column of the Temple of Artemis in the marsh below Selçuk: all that stands of one of the Seven Wonders. Next door lie the marble streets of Ephesus, the Library of Celsus and the great theatre. Then south past the oracle of Apollo at Didyma, with its forest of huge columns, to Bodrum, ancient Halicarnassus. Here King Mausolus was buried around 350 BC in a tomb so splendid that it gave every later mausoleum its name. In the fifteenth century the Knights Hospitaller used its stones to build the Castle of St Peter in the harbour.\n\n*Navigation:* depart Efes southbound over the Küçük Menderes delta at 2,500 ft, cross the old Maeander plain and follow the coast to Didyma; circle at 1,500 ft AGL. Continue south across the Gulf of Güllük to Bodrum, where the Mausoleum site lies above the harbour near the castle — stay at 1,500 ft above the town. Then east across the Gulf of Gökova to Dalaman, an international airport with a long runway: call early.",
+        "uk": "**Сцена 4 — Два чуда.** Перед зльотом Емре знімає єдину знову поставлену колону храму Артеміди в болотистій низині під Сельчуком — усе, що стоїть від одного з семи чудес світу. Поруч лежать мармурові вулиці Ефеса, бібліотека Цельса й великий театр. Далі на південь повз оракул Аполлона в Дідимах із лісом велетенських колон — до Бодрума, античного Галікарнаса. Тут близько 350 року до н. е. поховали царя Мавсола в гробниці такій пишній, що вона дала ім'я всім пізнішим мавзолеям. У XV столітті лицарі-госпітальєри пустили її камінь на будівництво замку Святого Петра в гавані.\n\n*Навігація:* вилітайте з Ефеса на південь над дельтою Малого Мендересу на 2500 футах, перетніть давню Меандрову рівнину й ідіть уздовж узбережжя до Дідим; зробіть коло на 1500 футах над землею. Далі на південь через затоку Гюллюк до Бодрума, де руїни Мавзолею лежать над гаванню біля замку, — тримайтеся 1500 футів над містом. Потім на схід через затоку Гекова до Даламана — міжнародного аеропорту з довгою смугою; виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "LTBS",
+      "to": "LTAY",
+      "via": [
+        {
+          "name": {
+            "en": "Pamukkale and Hierapolis",
+            "uk": "Памуккале та Ієраполь"
+          },
+          "lat": 37.9204,
+          "lon": 29.1206
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The cotton castle.** Pamukkale means cotton castle, and from the air the name is exact: a white cliff of travertine terraces, built by warm mineral springs that have poured down the slope for thousands of years, with blue pools in every step. On the plateau above lie the ruins of the Roman spa town of Hierapolis, with its theatre and a vast necropolis; the whole site has been a World Heritage Site since 1988. Emre had saved the afternoon light for this scene. It glows.\n\n*Navigation:* depart Dalaman northbound over the mountains of Muğla — ridges up to about 6,000 ft, cruise 7,500 ft — and descend into the Büyük Menderes and Lycus valleys near Denizli. The white terraces are unmistakable on the north-eastern side of the valley; circle at 1,500 ft AGL and do not descend lower over the site. Continue east to Çardak, a long paved runway on a high plain at about 2,800 ft near salt Lake Acıgöl.",
+        "uk": "**Сцена 5 — Бавовняний замок.** Памуккале означає «бавовняний замок», і з повітря назва точна: біле урвище травертинових терас, збудованих теплими мінеральними джерелами, що тисячі років стікають схилом, із блакитними басейнами на кожному щаблі. На плато над ними лежать руїни римського курортного міста Ієраполь із театром і величезним некрополем; з 1988 року все це в списку Світової спадщини. Для цієї сцени Емре зберіг пообіднє світло. Тераси сяють.\n\n*Навігація:* вилітайте з Даламана на північ над горами Мугли — хребти до 6000 футів, крейсерська 7500 — і знижуйтеся в долини Великого Мендересу й Лікосу біля Денізлі. Білі тераси неможливо не впізнати на північно-східному боці долини; зробіть коло на 1500 футах над землею й не знижуйтеся над пам'яткою. Далі на схід до Чардака — довгої смуги з твердим покриттям на високій рівнині, близько 2800 футів, біля солоного озера Аджигель."
+      }
+    },
+    {
+      "from": "LTAY",
+      "to": "LTBM",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Burdur",
+            "uk": "Озеро Бурдур"
+          },
+          "lat": 37.7337,
+          "lon": 30.1781,
+          "q": "Q1010475"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The lake district.** East of Çardak lies a country of lakes, each a different colour: the white salt crust of Acıgöl, the green and blue of Burdur, the deep blue of Eğirdir further on. Lake Burdur is salty and has no outlet, and in winter it shelters a large share of the world's white-headed ducks; Burak films a raft of them from a respectful height. Then Defne lands at Isparta, the city of roses, whose fields supply much of the world's rose oil. The crew arrives in the season of the harvest, and the whole airfield smells of it.\n\n*Navigation:* fly east from Çardak over the high plain at 5,000 ft (terrain about 3,000 ft) to Lake Burdur; follow its northern shore at 1,500 ft above the water, keeping clear of bird flocks. Continue east over low hills to Isparta. Isparta's runway is short (about 1,000 m) and lies at about 3,300 ft elevation in a basin ringed by mountains — plan a careful approach and allow for density altitude on hot days.",
+        "uk": "**Сцена 6 — Озерний край.** На схід від Чардака лежить країна озер, і кожне має свою барву: біла сольова кірка Аджигелю, зелень і синява Бурдура, глибока синь Еґірдіра далі. Озеро Бурдур солоне й не має стоку, а взимку дає прихисток значній частині світової популяції савки; Бурак знімає зграю з шанобливої висоти. Потім Дефне сідає в Іспарті, місті троянд, чиї поля дають значну частку світової трояндової олії. Група прибуває в сезон збору, і весь аеродром пахне трояндами.\n\n*Навігація:* летіть на схід від Чардака над високою рівниною на 5000 футах (місцевість близько 3000 футів) до озера Бурдур; ідіть уздовж його північного берега на 1500 футах над водою, оминаючи зграї птахів. Далі на схід над низькими пагорбами до Іспарти. Смуга Іспарти коротка (близько 1000 м) і лежить на висоті близько 3300 футів в улоговині серед гір — плануйте захід ретельно й враховуйте висоту за щільністю в спекотні дні."
+      }
+    },
+    {
+      "from": "LTBM",
+      "to": "LTAI",
+      "via": [
+        {
+          "name": {
+            "en": "Termessos",
+            "uk": "Термессос"
+          },
+          "lat": 36.9839,
+          "lon": 30.4644
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — The eagle's nest.** High in the Taurus above Antalya, at more than 1,000 metres, lie the ruins of Termessos, a city of the Pisidians so hard to reach that, according to the ancient historians, even Alexander the Great gave up the idea of taking it in 333 BC and marched on. Its theatre hangs on the edge of a gorge with the Mediterranean far below. Emre asks for the shot from the sea side, the theatre and then nothing but blue air. Defne gives it to him, and then descends to the coast and the long beaches of Antalya.\n\n*Navigation:* depart Isparta southbound over mountains — ridges up to about 7,500 ft, cruise 9,000 ft — and follow the valleys down towards the Antalya plain. Termessos lies on a mountain north-west of the city; pass it at least 1,500 ft above the ruins. Descend over the plain and contact Antalya early — it is a very busy international airport; expect a VFR routing along the coast.",
+        "uk": "**Сцена 7 — Орлине гніздо.** Високо в Таврі над Анталією, на висоті понад 1000 метрів, лежать руїни Термессоса — міста пісидійців, до якого так важко дістатися, що, за античними істориками, навіть Олександр Македонський 333 року до н. е. відмовився від думки його взяти й рушив далі. Його театр висить на краю ущелини, а далеко внизу — Середземне море. Емре просить кадр із морського боку: театр, а потім нічого, крім блакитного повітря. Дефне дає йому цей кадр, а тоді знижується до узбережжя й довгих пляжів Анталії.\n\n*Навігація:* вилітайте з Іспарти на південь над горами — хребти до 7500 футів, крейсерська 9000 — і йдіть долинами вниз до Анталійської рівнини. Термессос лежить на горі на північний захід від міста; минайте його щонайменше на 1500 футів вище за руїни. Знижуйтеся над рівниною й виходьте на зв'язок з Анталією заздалегідь — це дуже жвавий міжнародний аеропорт; чекайте VFR-маршруту вздовж узбережжя."
+      }
+    },
+    {
+      "from": "LTAI",
+      "to": "LTFG",
+      "via": [
+        {
+          "name": {
+            "en": "Aspendos Theatre",
+            "uk": "Театр Аспендоса"
+          },
+          "lat": 36.9389,
+          "lon": 31.1722
+        },
+        {
+          "name": {
+            "en": "Manavgat Waterfall",
+            "uk": "Водоспад Манавгат"
+          },
+          "lat": 36.8133,
+          "lon": 31.4545,
+          "q": "Q2574216"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — The best seat in the house.** The Roman theatre of Aspendos was built in the second century AD, in the reign of Marcus Aurelius, and is the best-preserved ancient theatre anywhere: its stage building still stands to its full height, and performances are held in it today. From the air its half-circle of seats looks freshly made. A little further east the Manavgat river tumbles over a wide low waterfall before reaching the sea. Then the coast grows steeper and wilder, with banana plantations on the terraces, until Defne lands at Gazipaşa below the mountains.\n\n*Navigation:* depart Antalya eastbound along the coast as instructed by ATC. Aspendos lies inland beside the Köprüçay river; circle the theatre at 1,500 ft AGL. Continue east to the Manavgat waterfall north of the town, then follow the coast south-east past Alanya and its castle rock at 2,500 ft. Gazipaşa's paved runway lies on a narrow coastal strip with mountains close to the north.",
+        "uk": "**Сцена 8 — Найкраще місце в залі.** Римський театр Аспендоса збудували в II столітті н. е., за правління Марка Аврелія, і це найкраще збережений античний театр у світі: сценічна будівля досі стоїть на всю висоту, а вистави дають у ньому й сьогодні. З повітря півколо його рядів виглядає щойно збудованим. Трохи далі на схід річка Манавгат перекочується через широкий низький водоспад, перш ніж дійти до моря. Далі узбережжя стає крутішим і дикішим, із банановими плантаціями на терасах, аж поки Дефне не сідає в Газіпаші під горами.\n\n*Навігація:* вилітайте з Анталії на схід уздовж узбережжя за вказівками диспетчера. Аспендос лежить углибині біля річки Кепрючай; зробіть коло над театром на 1500 футах над землею. Далі на схід до водоспаду Манавгат на північ від міста, потім уздовж узбережжя на південний схід повз Аланію та її замкову скелю на 2500 футах. Смуга Газіпаші з твердим покриттям лежить на вузькій прибережній смузі, гори близько на півночі."
+      }
+    },
+    {
+      "from": "LTFG",
+      "to": "LTAN",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Suğla",
+            "uk": "Озеро Сугла"
+          },
+          "lat": 37.33,
+          "lon": 32.005,
+          "q": "Q6111551"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — Over the Taurus.** The script says only: *the wall*. The Taurus range rises straight out of the Mediterranean, and for millennia it separated the warm coast from the high plateau of central Anatolia. Defne climbs in circles over the sea and then crosses it: forests of cedar and pine, limestone gorges, high pastures, and then suddenly the flat, dry plateau with Lake Suğla shining in its basin. Beyond it lies Konya, the old capital of the Seljuk sultans, where the poet and mystic Rumi — Mevlana — died in 1273; his green-tiled tomb is the city's landmark.\n\n*Navigation:* climb over the coast to 10,500 ft before heading north; the Taurus ridges here reach about 8,500 ft. Cross in clear weather only and expect turbulence in the lee. Descend over Lake Suğla onto the plateau and continue north-east to Konya. Konya is a joint civil-military airport at about 3,400 ft with a long runway — contact it early.",
+        "uk": "**Сцена 9 — Над Тавром.** У сценарії сказано лише: «стіна». Хребет Тавр здіймається просто з Середземного моря й тисячоліттями відділяв тепле узбережжя від високого плато Центральної Анатолії. Дефне набирає висоту колами над морем, а тоді перетинає його: кедрові й соснові ліси, вапнякові ущелини, високогірні пасовища — і раптом пласке сухе плато з озером Сугла, що сяє у своїй улоговині. За ним лежить Конья, давня столиця сельджуцьких султанів, де 1273 року помер поет і містик Румі — Мевляна; його гробниця під зеленою черепицею — символ міста.\n\n*Навігація:* наберіть над узбережжям 10 500 футів, перш ніж брати на північ; хребти Тавру тут сягають близько 8500 футів. Перетинайте лише в ясну погоду й чекайте турбулентності з підвітряного боку. Знижуйтеся над озером Сугла на плато й далі на північний схід до Коньї. Конья — спільний цивільно-військовий аеропорт на висоті близько 3400 футів із довгою смугою; виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "LTAN",
+      "to": "LTAZ",
+      "via": [
+        {
+          "name": {
+            "en": "Çatalhöyük",
+            "uk": "Чатал-Гююк"
+          },
+          "lat": 37.6667,
+          "lon": 32.8278
+        },
+        {
+          "name": {
+            "en": "Sultanhanı Caravanserai",
+            "uk": "Караван-сарай Султанхани"
+          },
+          "lat": 38.2483,
+          "lon": 33.5464
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The oldest town and the caravan inn.** South-east of Konya two low mounds rise from the fields: Çatalhöyük, one of the oldest towns in the world, settled from about 7100 BC. Its people lived in houses packed so tightly that they entered through the roofs, and painted their walls with hunting scenes. It has been a World Heritage Site since 2012. Then the plain stretches to the north-east along the old caravan road to Aksaray, and at Sultanhanı stands one of the largest Seljuk caravanserais, built in 1229 for Sultan Kayqubad I — a fortress-inn for merchants a day's march from the next. Emre films it from the corner so that its walls look endless.\n\n*Navigation:* fly south-east from Konya over flat farmland at 4,500 ft (plateau about 3,300 ft). Find Çatalhöyük's twin mounds and circle at 1,500 ft AGL. Turn north-east along the highway to Sultanhanı, then continue to Cappadocia with Mount Hasan (about 10,700 ft) well to the south. Kapadokya airport lies on a high plain at about 3,100 ft; long paved runway.",
+        "uk": "**Сцена 10 — Найдавніше місто й караванний заїзд.** На південний схід від Коньї з полів здіймаються два низькі пагорби — Чатал-Гююк, одне з найдавніших міст світу, заселене приблизно з 7100 року до н. е. Його мешканці жили в будинках, притулених так тісно, що входили в них через дахи, і розписували стіни мисливськими сценами. З 2012 року це пам'ятка Світової спадщини. Далі рівнина тягнеться на північний схід старим караванним шляхом до Аксарая, і в Султанхани стоїть один із найбільших сельджуцьких караван-сараїв, збудований 1229 року для султана Кейкубада I, — заїзд-фортеця для купців за день шляху від наступного. Емре знімає його з кута, щоб мури здавалися безкінечними.\n\n*Навігація:* летіть на південний схід від Коньї над рівними полями на 4500 футах (плато близько 3300 футів). Знайдіть два пагорби Чатал-Гююка й зробіть коло на 1500 футах над землею. Поверніть на північний схід уздовж шосе до Султанхани, далі до Каппадокії, тримаючи гору Хасан (близько 10 700 футів) далеко на півдні. Аеропорт Каппадокія лежить на високій рівнині, близько 3100 футів; довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LTAZ",
+      "to": "LTAU",
+      "via": [
+        {
+          "name": {
+            "en": "Göreme",
+            "uk": "Гереме"
+          },
+          "lat": 38.6431,
+          "lon": 34.8289
+        },
+        {
+          "name": {
+            "en": "Mount Erciyes",
+            "uk": "Гора Ерджіяс"
+          },
+          "lat": 38.5317,
+          "lon": 35.45,
+          "q": "Q126804"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — The fairy chimneys.** The final scene. Millions of years ago the volcanoes of central Anatolia, Erciyes among them, covered the land with ash that hardened into soft tuff; wind and water have carved it into cones, pillars and valleys, and people have dug homes, churches and whole underground towns into it. Around Göreme the rock churches are painted with Byzantine frescoes, and at dawn the sky fills with hot-air balloons. Defne flies the valley at a respectful height, past the balloons, then turns towards the snow cone of Erciyes and lands at Kayseri — a city that built aircraft at its own factory in the 1920s and 1930s. Emre says *cut*. The film is shot.\n\n*Navigation:* depart Kapadokya eastbound to Göreme at 5,500 ft (terrain about 3,500 ft). Stay above 1,500 ft AGL and well clear of balloons, which have right of way — avoid the dawn balloon window. Then head east, passing Erciyes (about 12,850 ft) on its northern side without approaching the slopes, and descend to Kayseri Erkilet, north of the city. Long paved runway at about 3,500 ft.",
+        "uk": "**Сцена 11 — «Димарі фей».** Фінальна сцена. Мільйони років тому вулкани Центральної Анатолії, серед них і Ерджіяс, укрили землю попелом, що затвердів у м'який туф; вітер і вода вирізьбили з нього конуси, стовпи й долини, а люди видовбали в ньому оселі, церкви й цілі підземні міста. Довкола Гереме скельні церкви розписані візантійськими фресками, а на світанку небо заповнюють повітряні кулі. Дефне пролітає долиною на шанобливій висоті, повз кулі, тоді повертає до сніжного конуса Ерджіяса й сідає в Кайсері — місті, що в 1920-х і 1930-х будувало літаки на власному заводі. Емре каже «Стоп». Фільм знято.\n\n*Навігація:* вилітайте з Каппадокії на схід до Гереме на 5500 футах (місцевість близько 3500 футів). Тримайтеся вище 1500 футів над землею й далеко від куль — вони мають перевагу; уникайте світанкового вікна польотів куль. Далі на схід, минаючи Ерджіяс (близько 12 850 футів) із північного боку, не наближаючись до схилів, і знижуйтеся до Кайсері-Еркілет на північ від міста. Довга смуга з твердим покриттям на висоті близько 3500 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus",
+    "https://en.wikipedia.org/wiki/Lake_Burdur",
+    "https://en.wikipedia.org/wiki/Aspendos",
+    "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+    "https://en.wikipedia.org/wiki/Sultanhan%C4%B1_Caravanserai"
+  ]
+}

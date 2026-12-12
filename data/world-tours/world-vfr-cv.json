@@ -1,0 +1,158 @@
+{
+  "id": "world-vfr-cv",
+  "countries": ["CV"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Cape Verde: The Island Songbook",
+    "uk": "Кабо-Верде: Пісенник островів"
+  },
+  "summary": {
+    "en": "A sound engineer from Mindelo sets out to record one song on every island of Cape Verde before her studio's anniversary concert. Eight hops across the Atlantic archipelago — volcano, salt flats, dunes and the old capital — with a borrowed four-seater and a case full of microphones.",
+    "uk": "Звукорежисерка з Мінделу вирішує записати по одній пісні на кожному острові Кабо-Верде до ювілейного концерту своєї студії. Вісім перельотів над атлантичним архіпелагом — вулкан, соляні озера, дюни й стара столиця — на позиченому чотиримісному літаку з валізою мікрофонів."
+  },
+  "story": {
+    "en": "Ana Lima runs a small recording studio in Mindelo, three rooms above a bakery near the harbour. For its twentieth anniversary she has promised the town something unusual: an album with one song from each inhabited island, recorded where it is sung — on a porch, in a courtyard, in a fishing boat pulled up on the sand.\n\nThe trouble is the sea. Cape Verde is ten islands scattered over the Atlantic some five hundred kilometres off Africa, and the ferries do not wait for a sound engineer. So Ana calls Rui Tavares, an old school friend who flies a high-wing four-seater for a flying club in Praia, and asks him to lend her a week and a few hundred litres of fuel.\n\nThe islands are a songbook of their own. Brava gave the world the poet Eugénio Tavares and the slow, aching *morna*. Santiago dances to the drums of *batuque* and the accordion of *funaná*. Mindelo is the town of Cesária Évora, the barefoot singer who carried *morna* to concert halls across the world. Between the songs there is the landscape: the black cone of Fogo, the green ridges of Santiago, the salt pans of Sal, the white dunes of Boa Vista.\n\nRui plans the route like a mail run: from Praia to Fogo, north across open water to São Nicolau and São Vicente, east to the flat islands of Sal, Boa Vista and Maio, back west past Brava to Fogo and home to Praia. Each leg is a track on Ana's album. Fly them in order, keep an eye on the trade wind and the dust haze, and bring the songs home.",
+    "uk": "Ана Ліма тримає невелику студію звукозапису в Мінделу — три кімнати над пекарнею біля гавані. На двадцяту річницю студії вона пообіцяла містові щось незвичне: альбом, де кожен заселений острів подарує одну пісню, записану там, де її співають, — на ґанку, у дворику, у рибальському човні, витягнутому на пісок.\n\nЗаважає море. Кабо-Верде — це десять островів, розкиданих Атлантикою за півтисячі кілометрів від Африки, і пороми не чекають на звукорежисерку. Тож Ана телефонує Руї Таварешу, давньому шкільному другові, що літає на високоплані-чотиримісці в аероклубі Праї, і просить позичити їй тиждень і кілька сотень літрів пального.\n\nОстрови й самі — пісенник. Брава дала світові поета Еуженіу Тавареша й повільну, щемку *морну*. Сантьягу танцює під барабани *батуке* й акордеон *фунана*. Мінделу — місто Сезарії Евори, босоногої співачки, що винесла *морну* на сцени концертних залів усього світу. А між піснями — краєвиди: чорний конус Фогу, зелені хребти Сантьягу, соляні копальні Салу, білі дюни Боавішти.\n\nРуї планує маршрут, як поштовий рейс: із Праї на Фогу, на північ над відкритим морем до Сан-Ніколау й Сан-Вісенті, на схід до пласких Салу, Боавішти й Маю, потім на захід повз Браву до Фогу і додому, до Праї. Кожен етап — трек Аниного альбому. Пролетіть їх по черзі, стежте за пасатом і пиловою імлою — і привезіть пісні додому."
+  },
+  "legs": [
+    {
+      "from": "GVNP",
+      "to": "GVMT",
+      "via": [
+        {
+          "name": { "en": "Pico da Antónia", "uk": "Піку-да-Антонія" },
+          "lat": 15.05,
+          "lon": -23.625,
+          "q": "Q3136638"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 1 — Drums in the hills.** Before they leave Santiago, Ana records a *batuque* group in a village under Pico da Antónia, the island's highest summit at about 1,390 m: a circle of women beating rolled cloths on their laps, one voice calling, the rest answering. Rui loads the microphones and the cool box of tapes, and they climb out over the green ridges towards Fogo, where a fiddler is waiting in Mosteiros.\n\n*Navigation:* depart Praia to the north-west and pass Pico da Antónia on its southern side, never over the top — clouds often sit on the summit. Cross the island's west coast and the 30 NM of open sea to Fogo. Cruise 5,500 ft. Mosteiros is a short unpaved strip squeezed between the sea and the steep north-east flank of the volcano: expect gusts off the slope and a one-way approach from the sea.",
+        "uk": "**Трек 1 — Барабани в горах.** Перш ніж покинути Сантьягу, Ана записує гурт *батуке* в селі під Піку-да-Антонія, найвищою вершиною острова, близько 1390 м: коло жінок, що б'ють згорнутими тканинами по колінах, один голос кличе — решта відповідають. Руї вантажить мікрофони й термосумку з касетами, і вони набирають висоту над зеленими хребтами, курсом на Фогу, де в Мостейруші чекає скрипаль.\n\n*Навігація:* злітайте з Праї на північний захід і обійдіть Піку-да-Антонія з півдня, а не над вершиною — на ній часто лежить хмара. Перетніть західне узбережжя острова й 30 миль відкритого моря до Фогу. Крейсерська висота 5500 футів. Мостейруш — коротка ґрунтова смуга, затиснута між морем і крутим північно-східним схилом вулкана: чекайте поривів зі схилу й заходу з боку моря."
+      }
+    },
+    {
+      "from": "GVMT",
+      "to": "GVSN",
+      "via": [
+        {
+          "name": { "en": "São Nicolau", "uk": "Сан-Ніколау" },
+          "lat": 16.6153,
+          "lon": -24.2711,
+          "q": "Q492509"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 2 — The fiddle under the volcano.** In Mosteiros the fiddler plays on his porch while coffee dries on mats beside him; behind the house the slope rises all the way to the cone of Pico do Fogo, 2,829 m, the highest point of the country. Its last eruption, in 2014–2015, buried the villages of Chã das Caldeiras inside the crater, and the song he gives Ana is about the people who went back to rebuild.\n\nNow comes the longest stretch of water of the week, north to São Nicolau.\n\n*Navigation:* climb over the sea before turning north — the volcano's slopes rise steeply right behind the strip. About 90 NM of open Atlantic follow; carry life jackets and keep the radio busy. Monte Gordo, São Nicolau's 1,300 m peak, appears ahead first. Cruise 6,500 ft. Preguiça lies on the south-east coast of the island; the runway is paved but the surrounding hills cause turbulence in the trade wind.",
+        "uk": "**Трек 2 — Скрипка під вулканом.** У Мостейруші скрипаль грає на своєму ґанку, а поруч на рогожах сохне кава; за хатою схил здіймається аж до конуса Піку-ду-Фогу, 2829 м, найвищої точки країни. Останнє виверження, у 2014–2015 роках, поховало села Ша-даш-Калдейраш усередині кратера, і пісня, яку він дарує Ані, — про людей, що повернулися їх відбудовувати.\n\nПопереду найдовший морський відрізок тижня — на північ, до Сан-Ніколау.\n\n*Навігація:* наберіть висоту над морем, перш ніж повертати на північ, — схили вулкана круто здіймаються одразу за смугою. Далі близько 90 миль відкритої Атлантики: рятувальні жилети й постійний радіозв'язок. Першою попереду з'явиться Монте-Гордо, 1300-метрова вершина Сан-Ніколау. Крейсерська висота 6500 футів. Прегіса — на південно-східному березі острова; смуга з покриттям, але пагорби довкола дають турбулентність при пасаті."
+      }
+    },
+    {
+      "from": "GVSN",
+      "to": "GVSV",
+      "via": [
+        {
+          "name": { "en": "Santa Luzia", "uk": "Санта-Лузія" },
+          "lat": 16.76,
+          "lon": -24.75
+        }
+      ],
+      "briefing": {
+        "en": "**Track 3 — The empty island.** On São Nicolau a schoolteacher in Ribeira Brava sings a *coladeira*, the quicker, teasing cousin of *morna*, with her pupils clapping the rhythm. Then the plane turns west towards Ana's own island. Halfway there lies Santa Luzia, the only island of the archipelago with nobody living on it, a long brown ridge ringed by surf, with the islets of Branco and Raso to the south — refuges of rare seabirds.\n\n*Navigation:* follow the north coast of São Nicolau westwards, then cross to Santa Luzia and pass along its southern shore; do not descend low over the islets, which are bird reserves. São Vicente rises ahead with Monte Verde at its centre. Cruise 3,500 ft. São Pedro airport lies on the south-west coast; the channel between São Vicente and Santo Antão funnels the trade wind, so expect a strong, gusty crosswind.",
+        "uk": "**Трек 3 — Безлюдний острів.** На Сан-Ніколау вчителька з Рібейра-Брави співає *коладейру* — жвавішу й пустотливу сестру *морни*, а учні відбивають ритм у долоні. Потім літак повертає на захід, до Аниного рідного острова. На півдорозі лежить Санта-Лузія — єдиний острів архіпелагу, де ніхто не живе: довгий бурий хребет у кільці прибою, а на південь від нього острівці Бранку й Разу, притулок рідкісних морських птахів.\n\n*Навігація:* ідіть уздовж північного берега Сан-Ніколау на захід, потім перетніть протоку до Санта-Лузії й пройдіть уздовж її південного берега; не знижуйтеся над острівцями — це пташині заповідники. Попереду постане Сан-Вісенті з Монте-Верде посередині. Крейсерська висота 3500 футів. Аеропорт Сан-Педру — на південно-західному березі; протока між Сан-Вісенті й Санту-Антаном розганяє пасат, тож чекайте сильного поривчастого бічного вітру."
+      }
+    },
+    {
+      "from": "GVSV",
+      "to": "GVAC",
+      "via": [
+        {
+          "name": { "en": "Monte Verde", "uk": "Монте-Верде" },
+          "lat": 16.8708,
+          "lon": -24.9417,
+          "q": "Q526591"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 4 — Mindelo nights.** Home for one evening. In a bar on the waterfront, Ana's uncle and his friends play *morna* the way Cesária Évora sang it in this very town — guitar, cavaquinho, a violin and a voice that sounds like it has crossed the ocean and come back. Mindelo's deep harbour, Porto Grande, made it a coaling station for steamships, and in the spring of 1922 the Portuguese aviators Gago Coutinho and Sacadura Cabral stopped here on the first aerial crossing of the South Atlantic.\n\n*Navigation:* climb out and pass beside Monte Verde, the island's highest summit, then set course east across 110 NM of sea, leaving Santa Luzia, Raso and São Nicolau to starboard. Cruise 6,500 ft. Sal is flat and brown and appears late in the haze; Amílcar Cabral International is a busy airport with a very long runway — follow the controllers' instructions.",
+        "uk": "**Трек 4 — Ночі Мінделу.** Один вечір удома. У барі на набережній Анин дядько з друзями грає *морну* так, як співала її в цьому самому місті Сезарія Евора: гітара, кавакінью, скрипка й голос, що ніби перетнув океан і повернувся. Глибока гавань Мінделу, Порту-Гранді, зробила місто вугільною станцією для пароплавів, а навесні 1922 року тут зупинялися португальські льотчики Гагу Коутінью й Сакадура Кабрал під час першого перельоту через Південну Атлантику.\n\n*Навігація:* після зльоту пройдіть збоку від Монте-Верде, найвищої вершини острова, і беріть курс на схід через 110 миль моря, лишаючи Санта-Лузію, Разу й Сан-Ніколау праворуч. Крейсерська висота 6500 футів. Сал пласкатий і бурий, з імли виринає пізно; міжнародний аеропорт імені Амілкара Кабрала жвавий, із дуже довгою смугою — виконуйте вказівки диспетчерів."
+      }
+    },
+    {
+      "from": "GVAC",
+      "to": "GVBA",
+      "via": [
+        {
+          "name": { "en": "Santa Maria, Sal", "uk": "Санта-Марія, Сал" },
+          "lat": 16.5978,
+          "lon": -22.905
+        }
+      ],
+      "briefing": {
+        "en": "**Track 5 — Salt and wind.** Sal was named for its salt. In the crater of Pedra de Lume, near the airport, seawater seeps in and evaporates into white pans where visitors now float as in the Dead Sea. The island's airport has served airliners crossing the Atlantic since the middle of the last century. Ana records a fisherman's work song on the pier at Santa Maria, the waves keeping time, and they take off for the dunes of Boa Vista.\n\n*Navigation:* fly south along the island to the beach town of Santa Maria at its southern tip, then cross the 25 NM channel to Boa Vista. Cruise 2,500 ft — low enough to see the kitesurfers. Rabil airport lies on the west side of Boa Vista near the town of Sal Rei; the terrain is flat, but blowing sand can reduce visibility in the afternoon.",
+        "uk": "**Трек 5 — Сіль і вітер.** Сал названо на честь солі. У кратері Педра-де-Луме, неподалік аеропорту, морська вода просочується всередину й випаровується в білі басейни, де тепер туристи лежать на воді, як у Мертвому морі. Аеропорт острова з середини минулого століття приймає лайнери, що перетинають Атлантику. Ана записує робочу пісню рибалок на пірсі в Санта-Марії, хвилі відбивають такт — і вони злітають до дюн Боавішти.\n\n*Навігація:* летіть на південь уздовж острова до курортного містечка Санта-Марія на південному краю, потім перетніть 25-мильну протоку до Боавішти. Крейсерська висота 2500 футів — досить низько, щоб роздивитися кайтсерферів. Аеропорт Рабіл — на західному боці Боавішти, поблизу міста Сал-Рей; рельєф пласкатий, але вдень пил і пісок можуть погіршити видимість."
+      }
+    },
+    {
+      "from": "GVBA",
+      "to": "GVMA",
+      "via": [
+        {
+          "name": { "en": "Monte Estância", "uk": "Монте-Ештансія" },
+          "lat": 16.0458,
+          "lon": -22.7542,
+          "q": "Q484829"
+        },
+        {
+          "name": { "en": "Maio", "uk": "Маю" },
+          "lat": 15.2306,
+          "lon": -23.1561,
+          "q": "Q492551"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 6 — Dunes like snow.** Boa Vista looks like a piece of the Sahara that drifted out to sea: white dunes, dry riverbeds, palm groves and long empty beaches where loggerhead turtles come ashore to nest. An old woman in Rabil sings a lullaby to Ana's microphone while her granddaughter translates the Creole words she has forgotten.\n\nThe next island, Maio, is the quietest of all — salt, fishing boats and a single small town.\n\n*Navigation:* pass beside Monte Estância, the highest hill in the south of Boa Vista, then follow the empty south coast and cross about 50 NM of sea to Maio. Cruise 3,500 ft. Maio's airport lies just north of the town of Vila do Maio on the south-west coast; the runway is paved, the surroundings flat and sandy. Watch for goats near the fence.",
+        "uk": "**Трек 6 — Дюни, як сніг.** Боавішта схожа на клапоть Сахари, що відплив у море: білі дюни, сухі русла, пальмові гаї й довгі порожні пляжі, куди виходять гніздитися морські черепахи-логерхеди. Стара жінка в Рабілі співає в Анин мікрофон колискову, а онука перекладає креольські слова, які та вже забула.\n\nНаступний острів, Маю, — найтихіший з усіх: сіль, рибальські човни й одне невеличке містечко.\n\n*Навігація:* пройдіть збоку від Монте-Ештансії, найвищого пагорба на півдні Боавішти, потім уздовж порожнього південного берега й близько 50 миль над морем до Маю. Крейсерська висота 3500 футів. Аеропорт Маю — одразу на північ від містечка Віла-ду-Маю на південно-західному березі; смуга з покриттям, довкола пласко й піщано. Стежте за козами біля огорожі."
+      }
+    },
+    {
+      "from": "GVMA",
+      "to": "GVSF",
+      "via": [
+        {
+          "name": { "en": "Serra da Malagueta", "uk": "Серра-да-Малагета" },
+          "lat": 15.1792,
+          "lon": -23.6833,
+          "q": "Q3073175"
+        },
+        {
+          "name": { "en": "Brava", "uk": "Брава" },
+          "lat": 14.85,
+          "lon": -24.7
+        }
+      ],
+      "briefing": {
+        "en": "**Track 7 — The island of morna.** On Maio, Ana records a *funaná* played on a battered accordion and an iron bar scraped with a knife. Then comes the leg she has been waiting for. Brava, the smallest inhabited island, is the home of Eugénio Tavares (1867–1930), the poet whose verses made *morna* the song of farewell and longing — for the sea, for emigrants, for home. Brava has no airport, so Rui circles it once while Ana records the wind in the open window, and then lands on Fogo next door.\n\n*Navigation:* cross to Santiago and pass beside the forested ridge of Serra da Malagueta in the north of the island, then head west over the sea, leaving Fogo's cone to port, and circle Brava at 3,000 ft. Cruise 6,500 ft over Santiago. São Filipe lies on Fogo's west coast above cliffs; approach from the sea and expect turbulence downwind of the volcano.",
+        "uk": "**Трек 7 — Острів морни.** На Маю Ана записує *фунана* на пошарпаному акордеоні й залізному пруті, по якому шкрябають ножем. А далі — етап, на який вона чекала. Брава, найменший заселений острів, — батьківщина Еуженіу Тавареша (1867–1930), поета, чиї вірші зробили *морну* піснею прощання й туги — за морем, за емігрантами, за домом. Аеропорту на Браві немає, тож Руї робить над нею одне коло, поки Ана записує вітер у відчиненому вікні, і сідає на сусідньому Фогу.\n\n*Навігація:* перетніть протоку до Сантьягу й пройдіть збоку від лісистого хребта Серра-да-Малагета на півночі острова, потім курс на захід над морем, лишаючи конус Фогу ліворуч, і коло над Бравою на 3000 футах. Над Сантьягу крейсерська висота 6500 футів. Сан-Філіпі — на західному березі Фогу над кручами; заходьте з боку моря й чекайте турбулентності з підвітряного боку вулкана."
+      }
+    },
+    {
+      "from": "GVSF",
+      "to": "GVNP",
+      "via": [
+        {
+          "name": { "en": "Cidade Velha", "uk": "Сідаді-Велья" },
+          "lat": 14.9153,
+          "lon": -23.6053
+        }
+      ],
+      "briefing": {
+        "en": "**Track 8 — The old town.** The last song is recorded in São Filipe, among the colonial houses on the cliff, by a choir that sings in the church on Sundays. On the way home Rui makes one detour: Cidade Velha, the old Ribeira Grande, founded in the 1460s and the first European colonial town in the tropics, now a UNESCO World Heritage Site. Its fortress on the hill once guarded the islands' first harbour; its stone streets are where the history of Cape Verde began.\n\nThe tapes go back to Mindelo on the ferry. The album will open with the wind over Brava.\n\n*Navigation:* climb out over the sea and fly east, keeping Fogo's cone behind you, across 45 NM of water to Santiago's south-west coast. Pass Cidade Velha and the fort above it at 2,000 ft, then follow the coast east to Praia. Nelson Mandela International lies just north-east of the city on a plateau above the sea.",
+        "uk": "**Трек 8 — Старе місто.** Останню пісню записано в Сан-Філіпі, серед колоніальних будинків на кручі, — це хор, що співає в церкві щонеділі. Дорогою додому Руї робить один гак: Сідаді-Велья, колишня Рібейра-Гранді, заснована в 1460-х роках, — перше європейське колоніальне місто в тропіках, тепер об'єкт Світової спадщини ЮНЕСКО. Фортеця на пагорбі колись стерегла першу гавань островів, а його кам'яні вулички — місце, де почалася історія Кабо-Верде.\n\nКасети попливуть до Мінделу поромом. Альбом відкриватиметься вітром над Бравою.\n\n*Навігація:* наберіть висоту над морем і летіть на схід, лишаючи конус Фогу позаду, через 45 миль води до південно-західного берега Сантьягу. Пройдіть над Сідаді-Вельєю й фортом на 2000 футах, потім уздовж узбережжя на схід до Праї. Міжнародний аеропорт імені Нельсона Мандели — на північний схід від міста, на плато над морем."
+      }
+    }
+  ],
+  "sources": []
+}

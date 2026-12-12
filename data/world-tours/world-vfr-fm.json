@@ -1,0 +1,144 @@
+{
+  "id": "world-vfr-fm",
+  "countries": ["FM", "GU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Micronesia: Five Knots for the Paddle — Along the Sea Road of the Navigators",
+    "uk": "Мікронезія: п'ять вузлів на веслі — морським шляхом навігаторів"
+  },
+  "summary": {
+    "en": "A young pilot from Kosrae must deliver a carved steering paddle to Yap for the launch of a new voyaging canoe. At every island on the way a knot of coconut cord is tied on it, and the route follows the old sea road of the Caroline Islands navigators: past stone cities, a lagoon full of wartime wrecks and the atolls where the art of finding land by the stars survived.",
+    "uk": "Молода пілотеса з Косрае має доставити на Яп різьблене стернове весло для спуску на воду нового мореплавного каное. На кожному острові дорогою на весло зав'язують вузол із кокосового шнура, а маршрут іде давнім морським шляхом навігаторів Каролінських островів — повз кам'яні міста, лагуну, повну затонулих кораблів, і атоли, де вціліло мистецтво знаходити землю за зорями."
+  },
+  "story": {
+    "en": "Lina Sigrah flies an old single-engine turboprop for a small island air service, and most of her days are spent carrying fish, mail and schoolteachers between Kosrae and Pohnpei. Then her uncle, a woodcarver in Lelu, finishes the work of a whole year: a steering paddle of breadfruit wood, longer than Lina is tall, carved for a new voyaging canoe that a canoe house on Yap will launch in the spring.\n\nThe paddle cannot go by cargo ship, her uncle says. It must travel the way the canoes once did, from island to island, westward along the Carolines, and it must arrive with five knots of coconut-fibre cord tied on its handle, one from each place it rests. It is a family idea, not an old custom, but nobody on Kosrae argues with him.\n\nSo Lina plans the route like a navigator. The Caroline Islands stretch for more than 1,500 nautical miles across the western Pacific, and for centuries their sailors crossed the gaps between them in outrigger canoes, steering by stars, swells and birds. When modern instruments arrived, a few atolls kept the old art alive. In 1976 Mau Piailug, a master navigator from tiny Satawal, guided the Hawaiian canoe *Hōkūleʻa* from Hawaii to Tahiti without a compass or chart, and the voyage revived traditional navigation across the Pacific.\n\nLina's aircraft has a GPS, a fuel gauge and a weather radar, but the distances are the same. Five legs, from the stone city of Leluh to the stone money of Yap, past Nan Madol, the wrecks of Chuuk, the navigators' atolls and Guam. Fly them in order, collect the five knots and bring the paddle to its canoe.",
+    "uk": "Ліна Сігра літає на старому однодвигунному турбогвинтовому літаку невеликої острівної авіаслужби, і майже всі її дні минають у рейсах із рибою, поштою та вчителями між Косрае й Понпеї. Аж ось її дядько, різьбяр із Лелу, завершує роботу цілого року: стернове весло з дерева хлібного дерева, довше, ніж Ліна заввишки, вирізане для нового мореплавного каное, яке навесні спустить на воду човнярський дім на Япі.\n\nВесло не можна відправити вантажним судном, каже дядько. Воно має подорожувати так, як колись подорожували каное, — від острова до острова, на захід уздовж Каролін, — і прибути з п'ятьма вузлами кокосового шнура на руків'ї, по одному з кожного місця, де воно спочивало. Це родинна вигадка, а не давній звичай, але ніхто на Косрае з ним не сперечається.\n\nТож Ліна прокладає маршрут, як навігатор. Каролінські острови тягнуться понад 1500 морських миль через західну частину Тихого океану, і століттями їхні мореплавці долали проміжки між ними на каное з балансиром, орієнтуючись за зорями, хвилями й птахами. Коли прийшли сучасні прилади, кілька атолів зберегли давнє мистецтво. 1976 року Мау Піаілуг, майстер-навігатор із крихітного Сатавалу, провів гавайське каное «Хокулеа» з Гаваїв до Таїті без компаса й карти, і той похід відродив традиційну навігацію по всьому Тихому океану.\n\nУ Ліниному літаку є GPS, паливомір і метеорадар, але відстані ті самі. П'ять етапів — від кам'яного міста Лелух до кам'яних грошей Япу, повз Нан-Мадол, затонулі кораблі Чуука, атоли навігаторів і Гуам. Пролетіть їх по черзі, зберіть п'ять вузлів і доправте весло до його каное."
+  },
+  "legs": [
+    {
+      "from": "PTSA",
+      "to": "PTPN",
+      "via": [
+        {
+          "name": { "en": "Leluh ruins, Lelu Island", "uk": "Руїни Лелуха, острів Лелу" },
+          "lat": 5.3325,
+          "lon": 163.025,
+          "q": "Q17366581"
+        },
+        {
+          "name": { "en": "Nan Madol", "uk": "Нан-Мадол" },
+          "lat": 6.8419,
+          "lon": 158.3322,
+          "q": "Q846967"
+        }
+      ],
+      "briefing": {
+        "en": "**Knot 1 — Two stone cities.** The first knot is tied on Kosrae, by Lina's uncle himself, on the shore of Lelu. Behind the village lie the ruins of Leluh, a city of walls built of huge basalt logs and coral blocks, once the seat of the island's ruling chiefs. Lina circles it once after take-off so the paddle can say goodbye.\n\nThree hundred miles later, on the reef off Pohnpei, she meets its sister: Nan Madol, a city of nearly a hundred artificial islets built of stacked basalt columns in a shallow lagoon, the seat of the Saudeleur rulers. It became a UNESCO World Heritage Site in 2016.\n\n*Navigation:* depart Kosrae, which is high and often wrapped in cloud, and circle Lelu Island on the east coast at 1,500 ft. Then set course west-north-west, about 300 NM of open ocean with no island on the way; file a flight plan and carry survival equipment. Cruise FL100 or as filed. Pohnpei rises from the sea long before you reach it. Fly over Nan Madol on the south-east coast at 1,500 ft or higher, then follow the coast to the airport on its small island off Kolonia.",
+        "uk": "**Вузол 1 — Два кам'яні міста.** Перший вузол зав'язує на Косрае сам Лінин дядько, на березі Лелу. За селом лежать руїни Лелуха — міста з мурами, складеними з величезних базальтових колод і коралових брил, колись осідку верховних вождів острова. Після злету Ліна робить над ним коло, щоб весло попрощалося.\n\nЗа триста миль, на рифі біля Понпеї, вона зустрічає його сестру: Нан-Мадол — місто з майже сотні штучних острівців, складених із базальтових стовпів на мілкій лагуні, осідок правителів Саудел'юр. 2016 року його внесено до Світової спадщини ЮНЕСКО.\n\n*Навігація:* злітайте з Косрае — острів високий і часто огорнутий хмарами — і зробіть коло над островом Лелу на східному узбережжі на 1500 футах. Далі курс на захід-північний захід, близько 300 миль відкритого океану без жодного острова; подайте план польоту й візьміть рятувальне спорядження. Крейсерський ешелон FL100 або за планом. Понпеї здіймається з моря задовго до того, як ви до нього долетите. Пройдіть над Нан-Мадолом на південно-східному узбережжі не нижче 1500 футів, далі вздовж берега до аеропорту на острівці біля Колонії."
+      }
+    },
+    {
+      "from": "PTPN",
+      "to": "PTKK",
+      "via": [
+        {
+          "name": { "en": "Pakin Atoll", "uk": "Атол Пакін" },
+          "lat": 7.0667,
+          "lon": 157.8,
+          "q": "Q1986725"
+        },
+        {
+          "name": { "en": "Oroluk Atoll", "uk": "Атол Оролук" },
+          "lat": 7.6333,
+          "lon": 155.1667,
+          "q": "Q1521653"
+        },
+        {
+          "name": { "en": "Nama Island", "uk": "Острів Нама" },
+          "lat": 6.9917,
+          "lon": 152.575,
+          "q": "Q374714"
+        }
+      ],
+      "briefing": {
+        "en": "**Knot 2 — Stepping stones.** On Pohnpei the second knot is tied by a woman who weaves sennit cord for the canoe house in Kolonia; she shows Lina how to pull it tight with her teeth. The leg to Chuuk is the longest so far, and Lina flies it the way a canoe would sail it, from one low atoll to the next, so that land is never far behind: Pakin just off Pohnpei, lonely Oroluk in the middle of the sea, and Nama on the doorstep of Chuuk.\n\nEach atoll appears first as a green tint on the underside of the clouds, long before the palms themselves come into view. Lina remembers that navigators read exactly this sign.\n\n*Navigation:* depart Pohnpei westbound and pass Pakin Atoll, then continue west over about 160 NM of open water to Oroluk and another 160 NM to Nama. Cruise FL100 or as filed; carry survival equipment. Chuuk Lagoon is a ring of reef about 30 NM across with high islands inside; the airport is on Weno in the north-east of the lagoon. Mountains rise close to the runway; follow the published circuit.",
+        "uk": "**Вузол 2 — Камінці для переходу.** На Понпеї другий вузол зав'язує жінка, що плете шнур із кокосового волокна для човнярського дому в Колонії; вона показує Ліні, як затягувати його зубами. Етап до Чуука — найдовший досі, і Ліна летить так, як ішло б каное: від одного низького атолу до наступного, щоб суходіл ніколи не лишався далеко позаду. Пакін одразу за Понпеї, самотній Оролук посеред моря і Нама на порозі Чуука.\n\nКожен атол спершу з'являється зеленкуватим відсвітом на нижньому боці хмар — задовго до того, як видно самі пальми. Ліна згадує, що навігатори читали саме цю прикмету.\n\n*Навігація:* злітайте з Понпеї на захід і пройдіть атол Пакін, далі на захід близько 160 миль відкритої води до Оролука і ще 160 миль до Нами. Крейсерський ешелон FL100 або за планом; візьміть рятувальне спорядження. Лагуна Чуук — кільце рифу близько 30 миль у поперечнику з високими островами всередині; аеропорт на Вено, у північно-східній частині лагуни. Гори піднімаються поруч зі смугою; дотримуйтеся опублікованої схеми."
+      }
+    },
+    {
+      "from": "PTKK",
+      "to": "PGUM",
+      "via": [
+        {
+          "name": { "en": "Tamatam (near Puluwat)", "uk": "Таматам (біля Пулувату)" },
+          "lat": 7.5385,
+          "lon": 149.4142,
+          "q": "Q1604777"
+        },
+        {
+          "name": { "en": "Satawal", "uk": "Сатавал" },
+          "lat": 7.382,
+          "lon": 147.032,
+          "q": "Q1851644"
+        },
+        {
+          "name": { "en": "Pikelot", "uk": "Пікелот" },
+          "lat": 8.105,
+          "lon": 147.6458,
+          "q": "Q1107401"
+        }
+      ],
+      "briefing": {
+        "en": "**Knot 3 — The navigators' atolls.** Chuuk Lagoon was a main base of the Japanese fleet until February 1944, when American carrier aircraft attacked it in Operation Hailstone; dozens of ships sank inside the lagoon and lie there still, now one of the world's great wreck dives. The third knot is tied on Weno by an old diver who has spent his life among them.\n\nThen Lina flies west into the heart of the story: Tamatam beside Puluwat, Satawal, the home of Mau Piailug, and the uninhabited islet of Pikelot, where Satawal's sailors still go by canoe. From there she turns north for Guam, as Carolinian canoes once sailed north to the Marianas.\n\n*Navigation:* depart Chuuk westbound across about 145 NM of sea to Tamatam and the Puluwat group, then another 140 NM to Satawal, a single small island with no lagoon. Pass at 1,500 ft or higher and do not disturb the villages. Turn north-north-east to Pikelot, then north-north-west across about 360 NM of open ocean to Guam. Cruise FL120 or as filed; check fuel at Satawal before committing. Guam Agana has airline and military traffic; follow ATC.",
+        "uk": "**Вузол 3 — Атоли навігаторів.** Лагуна Чуук була однією з головних баз японського флоту до лютого 1944 року, коли американська палубна авіація атакувала її в операції «Град»; десятки кораблів затонули всередині лагуни й лежать там досі — нині це одне з найвідоміших місць для дайвінгу на затонулих суднах у світі. Третій вузол на Вено зав'язує старий дайвер, що прожив серед них усе життя.\n\nДалі Ліна летить на захід, у саме серце історії: Таматам біля Пулувату, Сатавал — батьківщина Мау Піаілуга — і безлюдний острівець Пікелот, куди мореплавці Сатавалу досі ходять на каное. Звідти вона повертає на північ, до Гуаму, як колись каролінські каное ходили на північ, до Маріанських островів.\n\n*Навігація:* з Чуука на захід, близько 145 миль над морем до Таматаму й групи Пулуват, потім іще 140 миль до Сатавалу — одного маленького острова без лагуни. Проходьте не нижче 1500 футів і не турбуйте села. Поверніть на північ-північний схід до Пікелота, далі на північ-північний захід близько 360 миль відкритого океану до Гуаму. Крейсерський ешелон FL120 або за планом; над Сатавалом перевірте паливо, перш ніж іти далі. В Агані на Гуамі — авіалінійний і військовий рух; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "PGUM",
+      "to": "TT02",
+      "via": [
+        {
+          "name": { "en": "Mount Lamlam", "uk": "Гора Ламлам" },
+          "lat": 13.3386,
+          "lon": 144.6628,
+          "q": "Q4380977"
+        },
+        {
+          "name": { "en": "Fais Island", "uk": "Острів Фаїс" },
+          "lat": 9.7603,
+          "lon": 140.5208,
+          "q": "Q1393489"
+        }
+      ],
+      "briefing": {
+        "en": "**Knot 4 — The great anchorage.** On Guam the fourth knot is tied by a family from the outer islands of Chuuk who settled on Guam long ago; at home they still speak their own language beside English. Lina leaves past Mount Lamlam, the highest point of Guam, which stands above the nearby Mariana Trench, so by some measures, counted from the sea floor, it is one of the tallest mountains on Earth.\n\nThe leg ends at Ulithi, a vast lagoon ringed by tiny islets. In 1944 and 1945 it was the main forward anchorage of the American Pacific Fleet, crowded with hundreds of ships. Today the lagoon is quiet again, and canoes still sail between its islands.\n\n*Navigation:* depart Guam to the south-west and pass Mount Lamlam on the island's south-west side at 2,500 ft or higher, keeping clear of the high ground. Set course south-west across about 325 NM of open ocean to Fais, a raised coral island, then 45 NM west to Ulithi. Cruise FL100 or as filed. The airstrip is on Falalop at the lagoon's eastern edge; it is short for a turboprop, with water at both ends.",
+        "uk": "**Вузол 4 — Велика якірна стоянка.** На Гуамі четвертий вузол зав'язує родина з далеких атолів Чуука, що давно оселилася на Гуамі; вдома вони досі розмовляють своєю мовою, а не лише англійською. Ліна вилітає повз гору Ламлам — найвищу точку Гуаму, яка стоїть над сусіднім Маріанським жолобом, тож, за деякими підрахунками, якщо міряти від морського дна, це одна з найвищих гір Землі.\n\nЕтап закінчується на Уліті — величезній лагуні в кільці крихітних острівців. 1944 і 1945 року це була головна передова якірна стоянка американського Тихоокеанського флоту, де тіснилися сотні кораблів. Нині лагуна знову тиха, і між її островами досі ходять каное.\n\n*Навігація:* злітайте з Гуаму на південний захід і пройдіть гору Ламлам із південно-західного боку острова не нижче 2500 футів, оминаючи височини. Далі курс на південний захід, близько 325 миль відкритого океану до Фаїсу — піднятого коралового острова, потім 45 миль на захід до Уліті. Крейсерський ешелон FL100 або за планом. Смуга — на острові Фалалоп на східному краю лагуни; для турбогвинтового літака вона коротка, вода з обох торців."
+      }
+    },
+    {
+      "from": "TT02",
+      "to": "PTYA",
+      "via": [
+        {
+          "name": { "en": "Falalop, Ulithi", "uk": "Фалалоп, Уліті" },
+          "lat": 10.0178,
+          "lon": 139.7908,
+          "q": "Q520485"
+        }
+      ],
+      "briefing": {
+        "en": "**Knot 5 — The stone money island.** The last knot is tied on Falalop by the children of the island school, who argue for ten minutes about who gets to pull the cord. Lina flies one slow circle over the Ulithi lagoon, so they can see the paddle's aircraft turn above them, and sets off for Yap.\n\nYap is famous for its stone money: great discs of limestone with a hole in the middle, some taller than a man, quarried on Palau and carried across hundreds of miles of sea by canoe and raft. They still stand in rows along village paths, and they still change owners without moving. At the canoe house the new hull is waiting. Lina hands over the paddle with its five knots, and the oldest navigator present ties a sixth, for her.\n\n*Navigation:* circle the Ulithi lagoon at 1,500 ft, then fly south-west across about 105 NM of open sea to Yap. Cruise 8,500 ft. Yap is a group of hilly islands inside one reef; the airport lies in the centre of the main island south of Colonia. Expect showers building over the hills in the afternoon.",
+        "uk": "**Вузол 5 — Острів кам'яних грошей.** Останній вузол на Фалалопі зав'язують діти з острівної школи, які хвилин десять сперечаються, кому тягнути шнур. Ліна робить одне повільне коло над лагуною Уліті, щоб вони побачили, як літак із веслом розвертається над ними, і вирушає на Яп.\n\nЯп славиться кам'яними грошима — великими вапняковими дисками з отвором посередині, деякі вищі за людину. Їх видобували на Палау й перевозили через сотні миль моря на каное та плотах. Вони досі стоять рядами вздовж сільських стежок і досі змінюють власників, не зрушуючи з місця. У човнярському домі чекає новий корпус каное. Ліна передає весло з п'ятьма вузлами, і найстарший із присутніх навігаторів зав'язує шостий — для неї.\n\n*Навігація:* зробіть коло над лагуною Уліті на 1500 футах, далі на південний захід близько 105 миль відкритого моря до Япу. Крейсерська висота 8500 футів. Яп — група пагорбистих островів усередині одного рифу; аеропорт у середині головного острова, на південь від Колонії. Пополудні над пагорбами можуть наростати зливи."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mau_Piailug",
+    "https://en.wikipedia.org/wiki/Nan_Madol",
+    "https://en.wikipedia.org/wiki/Operation_Hailstone",
+    "https://en.wikipedia.org/wiki/Ulithi",
+    "https://en.wikipedia.org/wiki/Rai_stones"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "world-vfr-dk",
+  "countries": ["DK"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Denmark: The Flying Puppet Theatre",
+    "uk": "Данія: Летючий ляльковий театр"
+  },
+  "summary": {
+    "en": "An old puppeteer and his niece, a young pilot, carry a travelling marionette theatre across Denmark for one summer, playing a different Hans Christian Andersen tale at every island and town. Twelve legs from Bornholm over cliffs, castles, sandy capes and Viking stones to Andersen's own Odense.",
+    "uk": "Старий ляльковод і його небога, молода пілотеса, ціле літо возять мандрівний театр маріонеток Данією й на кожному острові та в кожному місті показують іншу казку Ганса Крістіана Андерсена. Дванадцять етапів від Борнгольма над кручами, замками, піщаними мисами й камінням вікінгів — до Андерсенового Оденсе."
+  },
+  "story": {
+    "en": "Asger Holm has carved marionettes for fifty years, and for fifty summers he has toured Denmark with a van, a folding stage and a trunk of puppets. This year the van has died, and his niece Freja, who has just earned her pilot's licence, makes an offer he cannot refuse: the stage fits in the back of a four-seater if the puppets travel on the seats.\n\nThe theatre is called *Fyrtøjet*, after Andersen's *Tinderbox*, and that is no accident. Hans Christian Andersen, born in Odense in 1805, had a puppet theatre of his own as a boy and sewed the costumes for his dolls himself. At fourteen he went to Copenhagen to become an actor, failed, and became instead the author whose tales are read in every language on earth. He died in Copenhagen in 1875.\n\nAsger's rule is simple: every town gets the tale it deserves. Holger Danske under Kronborg, the Little Mermaid by the Copenhagen harbour, the storks for Ribe, the steadfast tin soldier for a lighthouse that refused to fall into the sea. Freja's rule is simpler still: the puppets wear seat belts.\n\nThe tour starts on the rock of Bornholm and crosses the whole kingdom island by island: the white cliffs of Stevns and Møn, the bridges over the Great Belt, the lonely islands of the Kattegat, the sand cape at Skagen where two seas meet, the castles of the Limfjord, the rune stones of Jelling, the marsh towns of the west and the soft southern islands. The last performance is in Odense, the town where it all began, and the last tale is the one Andersen is said to have told about himself.\n\nFly the twelve legs, see the curtain rise at every stop, and bring the theatre home.",
+    "uk": "Асгер Гольм вирізає маріонетки вже п'ятдесят років і п'ятдесят літ поспіль об'їжджає Данію з фургоном, розкладною сценою й скринею ляльок. Цього року фургон помер, і його небога Фрея, яка щойно отримала пілотське свідоцтво, робить пропозицію, від якої неможливо відмовитися: сцена вміщується в багажник чотиримісника, якщо ляльки летітимуть на сидіннях.\n\nТеатр зветься «Фюртойет» — на честь Андерсенового «Кресала», — і це не випадково. Ганс Крістіан Андерсен, що народився 1805 року в Оденсе, хлопчиком мав власний ляльковий театр і сам шив костюми своїм лялькам. У чотирнадцять він поїхав до Копенгагена, щоб стати актором, зазнав невдачі — і став натомість автором, чиї казки читають усіма мовами світу. Помер він у Копенгагені 1875 року.\n\nПравило Асгера просте: кожне місто дістає ту казку, на яку заслуговує. Голгер Данське під Кронборгом, Русалонька біля копенгагенської гавані, лелеки для Рібе, стійкий олов'яний солдатик для маяка, який відмовився падати в море. Правило Фреї ще простіше: ляльки пристебнуті.\n\nТурне починається на скелястому Борнгольмі й перетинає все королівство від острова до острова: білі кручі Стевнса й Мена, мости над Великим Бельтом, самотні острови Каттегату, піщаний мис біля Скагена, де зустрічаються два моря, замки Лім-фіорду, рунічні камені Єллінга, болотяні містечка заходу й лагідні південні острови. Остання вистава — в Оденсе, місті, де все почалося, а остання казка — та, яку, кажуть, Андерсен розповів про себе самого.\n\nПролетіть дванадцять етапів, побачте, як на кожній зупинці підіймається завіса, і поверніть театр додому."
+  },
+  "legs": [
+    {
+      "from": "EKRN",
+      "to": "EKGH",
+      "via": [
+        {
+          "name": { "en": "Hammershus", "uk": "Гаммерсгус" },
+          "lat": 55.2712,
+          "lon": 14.7558,
+          "q": "Q700384"
+        },
+        {
+          "name": { "en": "Kronborg Castle, Helsingør", "uk": "Замок Кронборг, Гельсінгер" },
+          "lat": 56.039,
+          "lon": 12.6211
+        }
+      ],
+      "briefing": {
+        "en": "**First performance — Holger Danske.** The season opens on Bornholm, the granite island far out in the Baltic, and Freja's first sight of the morning is Hammershus, the largest castle ruin in northern Europe, spread along its cliff at the north tip. Then the long crossing west, over the Swedish coast of Skåne and the narrow Øresund, to Kronborg at Helsingør — Shakespeare's Elsinore. Andersen wrote that Holger Danske, the old Danish hero, sleeps in its dark cellars with his beard grown into the table, and will wake when Denmark needs him. Asger's Holger puppet has a beard of real horsehair, and he gets the first show of the summer.\n\n*Navigation:* depart Rønne north along Bornholm's west coast to Hammershus, then fly west-north-west over the sea and the Skåne coast of Sweden (stay clear of its control zones), crossing the Øresund to Kronborg. Cruise 3,000 ft over water. Grønholt is a paved strip in the north Zealand forests; watch for glider and microlight traffic.",
+        "uk": "**Перша вистава — Голгер Данське.** Сезон відкривається на Борнгольмі — гранітному острові далеко в Балтиці, — і перше, що Фрея бачить уранці, — Гаммерсгус, найбільші руїни замку в Північній Європі, розкидані на кручі північного мису. Далі довгий переліт на захід, над шведським берегом Сконе й вузьким Ересунном, до Кронборга в Гельсінгері — шекспірівського Ельсинора. Андерсен писав, що в його темних підземеллях спить Голгер Данське, давній данський герой, борода якого вросла в стіл, і що він прокинеться, коли Данія його потребуватиме. Борода в Асгерового Голгера — зі справжнього кінського волосу, і йому дістається перша вистава літа.\n\n*Навігація:* із Ренне летіть на північ уздовж західного берега Борнгольму до Гаммерсгуса, тоді на захід-північний захід над морем і шведським узбережжям Сконе (оминаючи його зони контролю), через Ересунн до Кронборга. Крейсерська висота 3000 футів над водою. Гренгольт — бетонна смуга серед лісів Північної Зеландії; зважайте на планери й мікролітаки."
+      }
+    },
+    {
+      "from": "EKGH",
+      "to": "EKMN",
+      "via": [
+        {
+          "name": { "en": "The Little Mermaid, Copenhagen", "uk": "Русалонька, Копенгаген" },
+          "lat": 55.6929,
+          "lon": 12.5993
+        },
+        {
+          "name": { "en": "Stevns Klint", "uk": "Кручі Стевнс-Клінт" },
+          "lat": 55.28,
+          "lon": 12.44
+        },
+        {
+          "name": { "en": "Møns Klint", "uk": "Кручі Менс-Клінт" },
+          "lat": 54.9667,
+          "lon": 12.5444
+        }
+      ],
+      "briefing": {
+        "en": "**Second performance — The Little Mermaid.** Down the Øresund coast to Copenhagen, where the bronze Little Mermaid by Edvard Eriksen has sat on her stone at Langelinie since 1913. She is small — everybody says so — and from the air Freja needs Asger's binoculars to find her. Then south along the cliffs: Stevns Klint, a World Heritage Site where a thin dark layer in the chalk marks the end of the dinosaurs, and the high white chalk of Møns Klint, falling more than a hundred metres into a sea the colour of the mermaid's tail. The show that evening is in a barn on Møn, and the children cry at the end, as they always do.\n\n*Navigation:* fly south along the Øresund coast, past Copenhagen with a clearance from Kastrup (at least 1,500 ft over the city), then follow the Køge Bay coast to Stevns Klint and cross to Møns Klint. Cruise 2,000 ft. Koster Vig is a short grass strip on the west of Møn; land on the first part of the runway.",
+        "uk": "**Друга вистава — Русалонька.** Уздовж берега Ересунну до Копенгагена, де бронзова Русалонька Едварда Еріксена з 1913 року сидить на своєму камені на Лангеліньє. Вона маленька — так кажуть усі, — і з повітря Фреї доводиться позичати в Асгера бінокль, щоб її знайти. Далі на південь уздовж круч: Стевнс-Клінт, пам'ятка Світової спадщини, де тонкий темний шар у крейді позначає кінець динозаврів, і високі білі крейдяні стіни Менс-Клінта, що падають у море понад сто метрів, у воду кольору русалчиного хвоста. Увечері вистава в стодолі на Мені, і діти наприкінці плачуть, як завжди.\n\n*Навігація:* летіть на південь уздовж берега Ересунну, повз Копенгаген із дозволом Каструпа (щонайменше 1500 футів над містом), далі вздовж затоки Ке до Стевнс-Клінта й через протоку до Менс-Клінта. Крейсерська висота 2000 футів. Костер-Віг — коротка ґрунтова смуга на заході Мена; сідайте на початок смуги."
+      }
+    },
+    {
+      "from": "EKMN",
+      "to": "EKKO",
+      "via": [
+        {
+          "name": { "en": "Goose Tower, Vordingborg", "uk": "Гусяча вежа, Вордінгборг" },
+          "lat": 55.0069,
+          "lon": 11.9117,
+          "q": "Q1014431"
+        },
+        {
+          "name": { "en": "Gavnø", "uk": "Гавне" },
+          "lat": 55.1847,
+          "lon": 11.7111,
+          "q": "Q1496460"
+        }
+      ],
+      "briefing": {
+        "en": "**Third performance — The Princess and the Pea.** At Vordingborg the Goose Tower, the last tower of a great royal castle of the Middle Ages, still carries a golden goose on its spire. Asger tells Freja the story he tells every year: King Valdemar Atterdag put it there to show what he thought of his enemies' threats — no more than the cackling of geese. A few minutes later comes Gavnø, a baroque manor on its own island, with gardens that bloom with tulips in spring. A place like that, Asger says, deserves a princess who cannot sleep on twenty mattresses because of one pea.\n\n*Navigation:* fly west from Møn to Vordingborg and the Goose Tower beside the Storstrøm bridges, then north-west to Gavnø island in the fjord south of Næstved, and on across south-west Zealand to Korsør. Cruise 2,000 ft. Korsør is a grass strip near the coast; expect a sea breeze and possible crosswind.",
+        "uk": "**Третя вистава — Принцеса на горошині.** У Вордінгборзі Гусяча вежа — остання вежа великого королівського замку Середньовіччя — досі несе на шпилі золотого гусака. Асгер розповідає Фреї історію, яку розповідає щороку: король Вальдемар Аттердаг поставив його туди, щоб показати, що думає про погрози своїх ворогів, — не більше ніж гусяче ґелґотіння. За кілька хвилин з'являється Гавне — бароковий маєток на власному острові з садами, що навесні цвітуть тюльпанами. Таке місце, каже Асгер, заслуговує на принцесу, яка не може заснути на двадцяти перинах через одну горошину.\n\n*Навігація:* летіть на захід від Мена до Вордінгборга й Гусячої вежі біля мостів Стурстрему, тоді на північний захід до острова Гавне у фіорді на південь від Нестведа й далі через південно-західну Зеландію до Корсера. Крейсерська висота 2000 футів. Корсер — ґрунтова смуга біля узбережжя; чекайте морського бризу й можливого бокового вітру."
+      }
+    },
+    {
+      "from": "EKKO",
+      "to": "EKSS",
+      "via": [
+        {
+          "name": {
+            "en": "Great Belt Bridge at Sprogø",
+            "uk": "Міст через Великий Бельт біля Спроге"
+          },
+          "lat": 55.3333,
+          "lon": 10.9667
+        }
+      ],
+      "briefing": {
+        "en": "**Fourth performance — The Wild Swans.** Out of Korsør the Great Belt Bridge strides across the water: the East Bridge, one of the longest suspension bridges in the world, and the low West Bridge, meeting on the little island of Sprogø; the link opened in 1998. For the princess Elisa in *The Wild Swans* there was no bridge — her eleven brothers, turned into swans, carried her across the sea in a net of willow bark, resting on a single rock in the waves. Freja flies the crossing in twelve minutes and admits it is easier. On Samsø, the island in the middle of Denmark, the show is played in front of a windmill.\n\n*Navigation:* depart Korsør west along the bridge to Sprogø (stay well above the pylons, which rise over 250 m), then fly north-west across the Belt, past the tip of Funen's Hindsholm peninsula, to Samsø. Cruise 2,000 ft over water. Samsø's grass runway lies in the middle of the island; watch for wind turbines nearby.",
+        "uk": "**Четверта вистава — Дикі лебеді.** За Корсером над водою крокує міст через Великий Бельт: Східний міст, один із найдовших висячих мостів світу, і низький Західний, що сходяться на острівці Спроге; сполучення відкрили 1998 року. Для принцеси Елізи з «Диких лебедів» мосту не було — одинадцять братів, обернених на лебедів, несли її через море в сітці з верболозу, відпочиваючи на одній-єдиній скелі серед хвиль. Фрея долає цей переліт за дванадцять хвилин і визнає, що їй легше. На Самсе, острові посеред Данії, виставу грають біля вітряка.\n\n*Навігація:* із Корсера летіть на захід уздовж мосту до Спроге (тримайтеся високо над пілонами, що здіймаються понад 250 м), тоді на північний захід через Бельт, повз край фюнського півострова Гіндсгольм, до Самсе. Крейсерська висота 2000 футів над водою. Ґрунтова смуга Самсе — посеред острова; зважайте на вітрові турбіни поблизу."
+      }
+    },
+    {
+      "from": "EKSS",
+      "to": "EKAT",
+      "via": [
+        {
+          "name": { "en": "Kalø Castle ruin", "uk": "Руїни замку Кале" },
+          "lat": 56.2745,
+          "lon": 10.4671,
+          "q": "Q753714"
+        }
+      ],
+      "briefing": {
+        "en": "**Fifth performance — The Nightingale.** North to the coast of Djursland, where the brick ruin of Kalø Castle stands at the end of a narrow causeway in the bay. In 1518 a young Swedish nobleman, Gustav Eriksson Vasa, was held prisoner there; he escaped the next year and went on to become king of Sweden. Then Freja turns out over the Kattegat to Anholt, a lonely island with a small harbour, a seal colony and a stretch of heath and dunes known as the Desert. There is no theatre and no barn, so Asger plays *The Nightingale* on the beach at sunset, and a real bird sings somewhere in the dunes before the emperor's mechanical one breaks.\n\n*Navigation:* fly north from Samsø across Aarhus Bay to Kalø and its causeway, then east-north-east over the open Kattegat to Anholt. Cruise 2,500 ft over water and carry life jackets. Anholt has a short grass strip near the west end of the island; land with care.",
+        "uk": "**П'ята вистава — Соловей.** На північ до берегів Юрсланду, де в кінці вузької греблі посеред затоки стоять цегляні руїни замку Кале. 1518 року там тримали в полоні молодого шведського шляхтича Густава Еріксона Вазу; наступного року він утік, а згодом став королем Швеції. Далі Фрея повертає над Каттегат до Ангольта — самотнього острова з маленькою гаванню, колонією тюленів і смугою вересовищ і дюн, яку звуть Пустелею. Ні театру, ні стодоли тут немає, тож Асгер грає «Солов'я» просто на пляжі на заході сонця — і десь у дюнах співає справжня пташка, ще до того як ламається механічний соловей імператора.\n\n*Навігація:* із Самсе летіть на північ через Орхуську затоку до Кале з його греблею, тоді на схід-північний схід над відкритим Каттегатом до Ангольта. Крейсерська висота 2500 футів над водою; майте рятувальні жилети. На Ангольті коротка ґрунтова смуга біля західного краю острова; сідайте уважно."
+      }
+    },
+    {
+      "from": "EKAT",
+      "to": "EKSN",
+      "via": [
+        { "airport": "EKLS", "action": "low-pass", "lat": 57.2772, "lon": 11.0001 },
+        {
+          "name": { "en": "Grenen, Skagen", "uk": "Мис Гренен, Скаген" },
+          "lat": 57.7438,
+          "lon": 10.6364
+        }
+      ],
+      "briefing": {
+        "en": "**Sixth performance — The Snow Queen.** Over the Kattegat to Læsø, an island of salt meadows where the old farmhouses wear thick roofs of seaweed, and a low pass for the islanders who wave from the field. Then north to the very top of Denmark, Grenen, the sand spit beyond Skagen where the Skagerrak and the Kattegat meet and you can see the waves of two seas run into each other. The light here drew the Skagen painters at the end of the nineteenth century, and in midsummer it barely gets dark. It is as far north as the theatre goes, so Asger plays the northern tale: Gerda's long journey to the Snow Queen's palace to bring Kai home.\n\n*Navigation:* fly north-west from Anholt to Læsø and make a low pass over its airfield, then north-west to Skagen and the tip of Grenen, then south-west along the coast to Sindal. Cruise 2,000 ft. Sindal has a paved runway inland from Hjørring; expect sea fog on the coasts in early summer.",
+        "uk": "**Шоста вистава — Снігова королева.** Над Каттегатом до Лесе — острова солончакових лук, де старі хати вкриті товстими дахами з морської трави, — і низький проліт для остров'ян, які махають із поля. Далі на північ, на саму маківку Данії, до Гренена — піщаної коси за Скагеном, де зустрічаються Скагеррак і Каттегат і видно, як хвилі двох морів набігають одна на одну. Тутешнє світло наприкінці XIX століття принадило скагенських художників, а влітку тут ледве смеркає. Далі на північ театр не їде, тож Асгер грає північну казку: довгу мандрівку Герди до палацу Снігової королеви, щоб повернути Кая додому.\n\n*Навігація:* з Ангольта летіть на північний захід до Лесе й пройдіть низько над його аеродромом, тоді на північний захід до Скагена й краю Гренена, далі на південний захід уздовж берега до Сіндаля. Крейсерська висота 2000 футів. У Сіндаля бетонна смуга вглибині суходолу від Г'єррінга; на початку літа на узбережжях буває морський туман."
+      }
+    },
+    {
+      "from": "EKSN",
+      "to": "EKTS",
+      "via": [
+        {
+          "name": { "en": "Rubjerg Knude Lighthouse", "uk": "Маяк Рубʼєрг-Кнуде" },
+          "lat": 57.449,
+          "lon": 9.7744
+        }
+      ],
+      "briefing": {
+        "en": "**Seventh performance — The Steadfast Tin Soldier.** On the North Sea coast stands Rubjerg Knude lighthouse, half buried by a moving dune and threatened by the sea eating the cliff below it. In 2019 engineers put the whole tower on rails and slid it some seventy metres inland, and it is still standing. Asger declares it the steadfast tin soldier of lighthouses, standing on one leg against everything, and that night's show is dedicated to it. Then down the wild west coast, past the surf and the empty beaches of Thy, to the fishing country of Thisted.\n\n*Navigation:* fly west from Sindal to the coast and Rubjerg Knude lighthouse on its dune, then follow the North Sea coast south-west past Løkken and Blokhus, cross the Jammer Bay coast and turn inland to Thisted. Cruise 2,000 ft. Thisted has a paved runway north of the town; westerly winds off the sea are common.",
+        "uk": "**Сьома вистава — Стійкий олов'яний солдатик.** На березі Північного моря стоїть маяк Рубʼєрг-Кнуде — напівзасипаний мандрівною дюною, якому загрожує море, що підточує кручу під ним. 2019 року інженери поставили всю вежу на рейки й відсунули її приблизно на сімдесят метрів углиб суходолу — і вона досі стоїть. Асгер оголошує її стійким олов'яним солдатиком серед маяків, що стоїть на одній нозі всупереч усьому, і вечірню виставу присвячують саме йому. Далі вниз диким західним узбережжям, повз прибій і порожні пляжі Тю, до рибальського краю Тістеда.\n\n*Навігація:* із Сіндаля летіть на захід до узбережжя й маяка Рубʼєрг-Кнуде на дюні, тоді вздовж берега Північного моря на південний захід повз Леккен і Блокгус, перетніть узбережжя затоки Яммер і поверніть углиб суходолу до Тістеда. Крейсерська висота 2000 футів. У Тістеда бетонна смуга на північ від міста; західні вітри з моря тут звичні."
+      }
+    },
+    {
+      "from": "EKTS",
+      "to": "EKVB",
+      "via": [
+        {
+          "name": { "en": "Mors island", "uk": "Острів Морс" },
+          "lat": 56.79,
+          "lon": 8.7453,
+          "q": "Q920763"
+        },
+        {
+          "name": { "en": "Spøttrup Castle", "uk": "Замок Спеттруп" },
+          "lat": 56.6396,
+          "lon": 8.7827,
+          "q": "Q643731"
+        }
+      ],
+      "briefing": {
+        "en": "**Eighth performance — The Tinderbox.** The Limfjord is not a fjord but a long chain of sounds and broads cutting across all of northern Jutland, and its largest island, Mors, lies in the middle of it, ringed by clay cliffs. Beyond it stands Spøttrup, a medieval castle with double moats and ramparts, one of the best preserved in Denmark. It is the theatre's own tale tonight: the soldier home from the war, the witch, the three dogs with eyes as big as teacups, saucers and round towers. Freja has heard it a hundred times, and still laughs at the dog with eyes like the Round Tower.\n\n*Navigation:* fly south from Thisted across the Limfjord to Mors, then south over the sound to Spøttrup Castle, and south-east across the farmland of Salling to Viborg. Cruise 2,000 ft. Viborg is a grass strip; check the surface after rain and look for the twin towers of the cathedral as a landmark.",
+        "uk": "**Восьма вистава — Кресало.** Лім-фіорд — зовсім не фіорд, а довгий ланцюг проток і розливів, що перетинає всю північну Ютландію, а його найбільший острів, Морс, лежить посередині, обведений глиняними кручами. За ним стоїть Спеттруп — середньовічний замок із подвійними ровами й валами, один із найкраще збережених у Данії. Сьогодні — казка самого театру: солдат, що вертається з війни, відьма, три пси з очима завбільшки з чашку, з тарілку й з круглу вежу. Фрея чула її сто разів і все одно сміється з пса, в якого очі як Кругла вежа.\n\n*Навігація:* з Тістеда летіть на південь через Лім-фіорд до Морса, тоді на південь через протоку до замку Спеттруп і на південний схід над полями Саллінгу до Віборга. Крейсерська висота 2000 футів. Віборг — ґрунтова смуга; після дощу перевірте покриття, орієнтир — дві вежі собору."
+      }
+    },
+    {
+      "from": "EKVB",
+      "to": "EKVD",
+      "via": [
+        {
+          "name": { "en": "Himmelbjerget", "uk": "Гіммельб'єрґет" },
+          "lat": 56.1006,
+          "lon": 9.6847
+        },
+        {
+          "name": { "en": "Jelling Stones", "uk": "Камені з Єллінга" },
+          "lat": 55.7564,
+          "lon": 9.4197
+        }
+      ],
+      "briefing": {
+        "en": "**Ninth performance — The Emperor's New Clothes.** South over the lakes of central Jutland to Himmelbjerget, the \"Sky Mountain\", 147 metres high, which Freja points out with a perfectly straight face as a mountain. Then Jelling, where two great burial mounds stand beside a white church and two rune stones. The larger one was raised by King Harald Bluetooth in the tenth century, who boasted on it that he had won all of Denmark and made the Danes Christian; the site is a World Heritage Site. Kings who boast make Asger think of one tale only, and the show in Kolding that night ends with a child shouting that the emperor has nothing on.\n\n*Navigation:* fly south-east from Viborg to the lakes around Silkeborg and Himmelbjerget on the shore of Julsø, then south to Jelling and its mounds, and south-west to Vamdrup. Cruise 2,000 ft. Kolding Vamdrup has a paved runway west of Kolding; expect training traffic.",
+        "uk": "**Дев'ята вистава — Нове вбрання короля.** На південь над озерами Центральної Ютландії до Гіммельб'єрґета, «Небесної гори» заввишки 147 метрів, яку Фрея з цілком серйозним обличчям показує як гору. Далі — Єллінг, де біля білої церкви стоять два великі кургани й два рунічні камені. Більший поставив у X столітті король Гаральд Синьозубий і похвалився на ньому, що здобув усю Данію й навернув данців до християнства; місце внесене до Світової спадщини. Хвалькуваті королі нагадують Асгерові лише одну казку, і вечірня вистава в Колдингу закінчується тим, що дитина кричить: король же голий!\n\n*Навігація:* з Віборга летіть на південний схід до озер біля Сількеборга й Гіммельб'єрґета на березі Юльсе, тоді на південь до Єллінга з його курганами й на південний захід до Вамдрупа. Крейсерська висота 2000 футів. У Колдинг-Вамдрупа бетонна смуга на захід від Колдинга; чекайте навчальних польотів."
+      }
+    },
+    {
+      "from": "EKVD",
+      "to": "EKTD",
+      "via": [
+        {
+          "name": { "en": "Ribe Cathedral", "uk": "Собор у Рібе" },
+          "lat": 55.3276,
+          "lon": 8.7608
+        }
+      ],
+      "briefing": {
+        "en": "**Tenth performance — The Storks.** Ribe is the oldest town in Denmark, a cluster of crooked red roofs around a great Romanesque cathedral on the edge of the marshes. Storks once nested on many of its roofs, and the town still loves them. There is only one possible tale: Andersen's *The Storks*, about a mother stork, her young ones learning to fly, and the boys who sang mocking songs at them. Beyond Ribe the marshes run flat to the Wadden Sea, where the tide uncovers miles of sand twice a day, and the road south leads to Tønder, the old lace-making town near the German border.\n\n*Navigation:* fly west from Vamdrup to Ribe and its cathedral, then south over the marshes along the Wadden Sea coast to Tønder. Cruise 1,500–2,000 ft; at least 1,500 ft over the town. Tønder is a grass strip in flat marsh country; strong westerly winds are common, and the German border lies just south.",
+        "uk": "**Десята вистава — Лелеки.** Рібе — найстаріше місто Данії, гроно кривих червоних дахів довкола великого романського собору на краю маршів. Колись лелеки гніздилися на багатьох його дахах, і місто досі їх любить. Казка тут можлива лише одна — Андерсенові «Лелеки», про маму-лелеку, її пташенят, що вчаться літати, і хлопців, які співали їм глузливих пісеньок. За Рібе марші тягнуться рівниною до Ваттового моря, де відплив двічі на день оголює милі піску, а дорога на південь веде до Тендера — старого містечка мереживниць біля німецького кордону.\n\n*Навігація:* із Вамдрупа летіть на захід до Рібе й собору, тоді на південь над маршами вздовж узбережжя Ваттового моря до Тендера. Крейсерська висота 1500–2000 футів, щонайменше 1500 футів над містом. Тендер — ґрунтова смуга серед рівних маршів; сильні західні вітри тут звичні, а німецький кордон — одразу на південь."
+      }
+    },
+    {
+      "from": "EKTD",
+      "to": "EKAE",
+      "via": [
+        {
+          "name": { "en": "Sønderborg Castle", "uk": "Замок Сеннерборг" },
+          "lat": 54.9093,
+          "lon": 9.7885
+        }
+      ],
+      "briefing": {
+        "en": "**Eleventh performance — Thumbelina.** East across the neck of Jutland to Als and Sønderborg, where the old castle stands by the harbour at the mouth of the sound. Then over the water to Ærø, a small island of hedgerows, windmills and the cobbled town of Ærøskøbing, whose painted houses look like a toy town from the air. Thumbelina, the girl no bigger than a thumb, was carried south by a swallow over the sea to a land of flowers, and Asger says Ærø is exactly what Andersen must have imagined. Freja, who has to land on its short grass runway, is less poetic.\n\n*Navigation:* fly east from Tønder across southern Jutland to Sønderborg and its castle on the Als Sound, then east over the Little Belt to Ærø. Cruise 2,000 ft. Ærø's grass runway lies near Marstal at the south-east end of the island; it is short, so fly a careful approach and stop before the hedges.",
+        "uk": "**Одинадцята вистава — Дюймовочка.** На схід через шийку Ютландії до Альса й Сеннерборга, де біля гавані, у гирлі протоки, стоїть старий замок. Далі над водою до Еро — маленького острова живоплотів, вітряків і брукованого містечка Ероскебінга, чиї розфарбовані будиночки з повітря скидаються на іграшкове місто. Дюймовочку, дівчинку, не більшу за великий палець, ластівка понесла на південь через море до краю квітів, і Асгер каже, що Еро — саме те, що уявляв собі Андерсен. Фрея, якій сідати на його коротку трав'яну смугу, налаштована менш поетично.\n\n*Навігація:* з Тендера летіть на схід через південну Ютландію до Сеннерборга й замку над протокою Альс, тоді на схід над Малим Бельтом до Еро. Крейсерська висота 2000 футів. Трав'яна смуга Еро — біля Марсталя на південно-східному краю острова; вона коротка, тож заходьте обережно й зупиніться до живоплоту."
+      }
+    },
+    {
+      "from": "EKAE",
+      "to": "EKOD",
+      "via": [
+        {
+          "name": { "en": "Egeskov Castle", "uk": "Замок Егесков" },
+          "lat": 55.1764,
+          "lon": 10.4894,
+          "q": "Q857504"
+        }
+      ],
+      "briefing": {
+        "en": "**Last performance — The Ugly Duckling.** The final crossing is short: over the South Funen archipelago to Egeskov, the red Renaissance castle completed in 1554 that stands in its lake on a foundation of oak piles, and then north over the gentle hills of Funen to Odense. Andersen was born here in a poor shoemaker's family, and his childhood home is now part of a museum in the old town. The last show of the summer is in Odense, and the tale is the one many readers see as Andersen's own story: the ugly duckling, mocked in the farmyard, who survives a hard winter and finds in spring that he is a swan. Asger takes his bow; Freja, for once, cries too.\n\n*Navigation:* fly north from Ærø over the islands of the South Funen archipelago to Egeskov Castle in its lake, then north to Odense. Cruise 2,000 ft. Hans Christian Andersen Airport lies north-west of Odense; contact the tower early, and enjoy the name.",
+        "uk": "**Остання вистава — Гидке каченя.** Останній переліт короткий: над архіпелагом Південного Фюну до Егескова — червоного ренесансного замку, добудованого 1554 року, що стоїть посеред озера на фундаменті з дубових паль, — а тоді на північ над лагідними пагорбами Фюну до Оденсе. Андерсен народився тут, у бідній родині шевця, і його дитячий дім нині — частина музею в старому місті. Остання вистава літа — в Оденсе, і казка — та, яку багато читачів вважають історією самого Андерсена: гидке каченя, з якого глузував увесь пташник, переживає люту зиму й навесні бачить, що воно — лебідь. Асгер кланяється; Фрея цього разу теж плаче.\n\n*Навігація:* з Еро летіть на північ над островами архіпелагу Південного Фюну до замку Егесков посеред озера, тоді на північ до Оденсе. Крейсерська висота 2000 футів. Аеропорт імені Ганса Крістіана Андерсена — на північний захід від Оденсе; виходьте на зв'язок із вежею заздалегідь і насолоджуйтеся назвою."
+      }
+    }
+  ],
+  "sources": []
+}

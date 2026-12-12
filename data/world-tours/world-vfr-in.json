@@ -1,0 +1,232 @@
+{
+  "id": "world-vfr-in",
+  "countries": ["IN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "India: Location Scout over Rajasthan",
+    "uk": "Індія: Пошук локацій над Раджастханом"
+  },
+  "summary": {
+    "en": "A film director needs eleven locations for a historical epic, and her location scout has two weeks and a small aircraft to find them. Eleven legs from Delhi past the Taj Mahal, the Pink City, the blue city of Jodhpur, the golden fort of Jaisalmer and the lakes of Udaipur to the Chambal at Kota.",
+    "uk": "Режисерці потрібні одинадцять локацій для історичного епосу, і її локейшн-менеджер має два тижні й невеликий літак, щоб їх знайти. Одинадцять етапів від Делі повз Тадж-Махал, Рожеве місто, блакитний Джодхпур, золотий форт Джайсалмера й озера Удайпура — до Чамбалу в Коті."
+  },
+  "story": {
+    "en": "Rohan Mehra finds places for a living. For ten years he has scouted locations for Mumbai film crews: a crumbling haveli for a ghost story, a railway bridge for a chase, a mango orchard for a love song. This winter the director Anjali Rao hands him the biggest list of his career. Her new film follows a travelling troupe of musicians across the old kingdoms of Rajasthan, and the script calls for eleven scenes in eleven very different places: a marble tomb at dawn, a lake full of birds, a palace of windows, a salt flat, a holy lake, a blue city, a temple town, a golden fort in the sand, a mountain with marble temples, a palace on a lake and a river gorge.\n\nDriving the whole route would take a month. Rohan has two weeks. So he calls his old school friend Meera, who flies a high-wing four-seater out of Delhi's historic Safdarjung airfield, and offers her the job of camera aircraft. She agrees on one condition: she chooses the altitudes, and he stops hanging out of the window with his camera when she is landing.\n\nThe route runs from Delhi south to Agra, west to Jaipur and the lakes of Ajmer and Pushkar, into the Thar Desert to Jodhpur, Phalodi and Jaisalmer, south past Barmer and Mount Abu to Udaipur, and east past the great fort of Chittorgarh to Bundi and Kota on the Chambal. Rohan photographs everything; Meera keeps them out of trouble.\n\nEach leg is one scene of Anjali's script. Fly them in order, frame the shot, and bring back eleven locations before the shooting starts.",
+    "uk": "Рохан Мехра шукає місця — це його професія. Десять років він підбирає локації для мумбайських знімальних груп: напівзруйнована хавелі для історії з привидами, залізничний міст для погоні, манговий сад для пісні про кохання. Цієї зими режисерка Анджалі Рао вручає йому найбільший список у його кар'єрі. Її новий фільм — про мандрівну трупу музикантів, що перетинає старі князівства Раджастхану, і сценарій вимагає одинадцяти сцен в одинадцяти зовсім різних місцях: мармурова гробниця на світанку, озеро, повне птахів, палац вікон, соляна рівнина, святе озеро, блакитне місто, місто храмів, золотий форт у пісках, гора з мармуровими храмами, палац на озері й ущелина річки.\n\nПроїхати весь маршрут машиною — це місяць. У Рохана два тижні. Тож він дзвонить шкільній подрузі Мірі, яка літає на високоплані-чотиримісникові з історичного делійського аеродрому Сафдарджанг, і пропонує їй роботу літака для зйомок. Вона погоджується з однією умовою: висоти обирає вона, а він не висовується з камерою у вікно, коли вона сідає.\n\nМаршрут пролягає з Делі на південь до Агри, на захід до Джайпура й озер Аджмера та Пушкара, у пустелю Тар до Джодхпура, Пхалоді й Джайсалмера, на південь повз Бармер і гору Абу до Удайпура, а потім на схід повз великий форт Читторгарх до Бунді й Коти на Чамбалі. Рохан фотографує все; Міра стежить, щоб вони не вскочили в халепу.\n\nКожен етап — одна сцена з Анджаліного сценарію. Пролетіть їх по черзі, знайдіть кадр і привезіть одинадцять локацій до початку зйомок."
+  },
+  "legs": [
+    {
+      "from": "VIDD",
+      "to": "VIAG",
+      "via": [
+        {
+          "name": { "en": "Keoladeo National Park", "uk": "Національний парк Кеоладео" },
+          "lat": 27.1667,
+          "lon": 77.5167,
+          "q": "Q235878"
+        },
+        {
+          "name": { "en": "Taj Mahal", "uk": "Тадж-Махал" },
+          "lat": 27.175,
+          "lon": 78.042
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — the lake of birds and the tomb at dawn.** The film opens with the musicians walking past a marsh full of birds towards a white tomb. Rohan already knows where: Keoladeo, the former duck-hunting reserve of the maharajas of Bharatpur, now a World Heritage bird sanctuary where painted storks, pelicans and cranes spend the winter. Then the Taj Mahal, built by the emperor Shah Jahan in the seventeenth century in memory of his wife Mumtaz Mahal. From the air the white marble seems to float above the Yamuna.\n\n*Navigation:* depart Safdarjung, Delhi's oldest airfield, inside busy controlled airspace and follow ATC instructions out to the south. Fly south over the plain to the wetlands of Keoladeo near Bharatpur, then east to Agra. Cruise 3,000 ft; winter haze often limits visibility to a few kilometres. Restricted airspace protects the Taj Mahal: view it from the distance permitted by ATC. Agra is a military field with civil traffic; follow ATC closely.",
+        "uk": "**Сцена 1 — озеро птахів і гробниця на світанку.** Фільм починається з того, що музиканти йдуть повз болото, повне птахів, до білої гробниці. Рохан уже знає, де це: Кеоладео — колишні мисливські угіддя магараджів Бхаратпура, а нині пташиний заповідник Світової спадщини, де зимують мальовані лелеки, пелікани й журавлі. А потім — Тадж-Махал, який імператор Шах-Джахан звів у XVII столітті в пам'ять про дружину Мумтаз-Махал. Згори білий мармур ніби пливе над Ямуною.\n\n*Навігація:* вилітайте з Сафдарджанга, найстарішого летовища Делі, в завантаженому контрольованому просторі й виходьте на південь за вказівками УПР. Летіть на південь над рівниною до боліт Кеоладео біля Бхаратпура, потім на схід до Агри. Крейсерська висота 3000 футів; зимовий серпанок часто обмежує видимість до кількох кілометрів. Тадж-Махал захищає заборонена зона: дивіться на нього з тієї відстані, яку дозволить диспетчер. Агра — військовий аеродром із цивільним рухом; суворо дотримуйтеся вказівок УПР."
+      }
+    },
+    {
+      "from": "VIAG",
+      "to": "VIJP",
+      "via": [
+        {
+          "name": { "en": "Fatehpur Sikri", "uk": "Фатехпур-Сікрі" },
+          "lat": 27.094,
+          "lon": 77.661
+        },
+        {
+          "name": { "en": "Amber Fort", "uk": "Форт Амбер" },
+          "lat": 26.9859,
+          "lon": 75.8507,
+          "q": "Q456817"
+        },
+        {
+          "name": { "en": "Hawa Mahal", "uk": "Гава-Магал" },
+          "lat": 26.924,
+          "lon": 75.8267,
+          "q": "Q836531"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — the palace of windows.** Anjali wants a scene where the musicians play in a street while hidden faces watch from above. Jaipur's Hawa Mahal, the Palace of Winds, was built at the end of the eighteenth century for exactly that: a honeycomb of small latticed windows from which the women of the court could watch the city unseen. The Pink City around it was painted its famous colour for a royal visit in 1876.\n\nOn the way Rohan photographs Fatehpur Sikri, the red sandstone capital of the emperor Akbar, and the Amber Fort above its lake in the hills north of Jaipur.\n\n*Navigation:* fly west from Agra past the ridge of Fatehpur Sikri, then over the plain to the Aravalli hills north of Jaipur. Find the Amber Fort on its hillside above Maota Lake, then turn south over the old city and the Hawa Mahal, staying at least 1,500 ft above the town. Cruise 3,500 ft. Jaipur International lies south of the city; contact ATC early.",
+        "uk": "**Сцена 2 — палац вікон.** Анджалі хоче сцену, де музиканти грають на вулиці, а згори на них дивляться приховані обличчя. Джайпурський Гава-Магал, Палац вітрів, звели наприкінці XVIII століття саме для цього: стільники дрібних ґратчастих віконець, з яких жінки двору могли непомітно спостерігати за містом. Рожеве місто довкола пофарбували в його знаменитий колір 1876 року — до королівського візиту.\n\nДорогою Рохан фотографує Фатехпур-Сікрі — столицю імператора Акбара з червоного пісковику, і форт Амбер над озером у пагорбах на північ від Джайпура.\n\n*Навігація:* летіть на захід від Агри повз гряду Фатехпур-Сікрі, потім над рівниною до пагорбів Араваллі на північ від Джайпура. Знайдіть форт Амбер на схилі над озером Маота, потім поверніть на південь над старим містом і Гава-Магалом, тримаючись не нижче 1500 футів над містом. Крейсерська висота 3500 футів. Міжнародний аеропорт Джайпура — на південь від міста; заздалегідь виходьте на зв'язок з УПР."
+      }
+    },
+    {
+      "from": "VIJP",
+      "to": "XVI0009",
+      "via": [
+        {
+          "name": { "en": "Sambhar Salt Lake", "uk": "Солоне озеро Самбхар" },
+          "lat": 26.93,
+          "lon": 75.12
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — the white plain.** The script calls for a dream sequence on an endless white surface. Sambhar, the largest inland salt lake in India, is perfect: in the dry season it turns into a glittering crust of salt, crossed by the thin lines of old salt railways and dotted in winter with pink flamingos at the water's edge. Rohan shoots the whole frame in white and blue.\n\nThe leg ends at Kishangarh, a small princely town famous for its school of miniature painting, whose elegant portraits with long almond eyes are among the treasures of Indian art.\n\n*Navigation:* fly west from Jaipur over farmland to the shining surface of Sambhar Lake; it is huge and unmistakable. Cross its southern part, then turn south-west to Kishangarh. Cruise 3,000 ft. The glare over the salt can be blinding and the horizon disappears in haze: fly on instruments if needed. Kishangarh airport has a 2,000 m paved runway among marble quarries and factories.",
+        "uk": "**Сцена 3 — біла рівнина.** Сценарій вимагає сцени-сну на безкраїй білій поверхні. Самбхар, найбільше внутрішнє солоне озеро Індії, — те, що треба: у сухий сезон воно перетворюється на блискучу кірку солі, перетяту тонкими лініями старих соляних залізниць, а взимку край води всіяний рожевими фламінго. Рохан знімає весь кадр у білому й синьому.\n\nЕтап закінчується в Кішангархі — невеликому князівському місті, відомому своєю школою мініатюрного живопису: його витончені портрети з довгими мигдалевими очима — серед скарбів індійського мистецтва.\n\n*Навігація:* летіть на захід від Джайпура над полями до блискучої поверхні озера Самбхар — воно величезне, його не сплутаєш. Перетніть його південну частину, потім поверніть на південний захід до Кішангарха. Крейсерська висота 3000 футів. Відблиск над сіллю може засліплювати, а обрій зникає в серпанку: за потреби летіть за приладами. В аеропорту Кішангарха смуга 2000 м із твердим покриттям серед мармурових кар'єрів і фабрик."
+      }
+    },
+    {
+      "from": "XVI0009",
+      "to": "VIJO",
+      "via": [
+        {
+          "name": { "en": "Ana Sagar Lake", "uk": "Озеро Ана-Сагар" },
+          "lat": 26.475,
+          "lon": 74.625,
+          "q": "Q4750496"
+        },
+        {
+          "name": { "en": "Pushkar Lake", "uk": "Озеро Пушкар" },
+          "lat": 26.4872,
+          "lon": 74.5542,
+          "q": "Q7261801"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — the holy lake.** The musicians reach a pilgrim town and play on the steps of a sacred lake. Pushkar is one of the holiest towns of India, with ghats around its small lake and one of the very few temples dedicated to the god Brahma. Every autumn it hosts a great camel fair. Just before it, on the other side of a ridge, lies Ajmer with its own lake, Ana Sagar, built by a Chauhan king in the twelfth century.\n\nThen the land opens out into the dry country of Marwar and the leg ends at Jodhpur, the blue city.\n\n*Navigation:* fly south-west from Kishangarh to Ajmer and pass Ana Sagar on the edge of the city, then cross the narrow ridge of the Aravalli to Pushkar, just behind it. Keep at least 1,500 ft above the towns and respect the pilgrims: no low flying. Continue west over the semi-desert to Jodhpur. Cruise 4,000 ft. Jodhpur is a military airfield with civil traffic: follow ATC.",
+        "uk": "**Сцена 4 — святе озеро.** Музиканти приходять у місто прочан і грають на сходах священного озера. Пушкар — одне з найсвятіших міст Індії: гхати довкола невеликого озера й один із дуже небагатьох храмів, присвячених богові Брахмі. Щоосені тут відбувається великий верблюжий ярмарок. Перед ним, по той бік гряди, лежить Аджмер із власним озером Ана-Сагар, яке в XII столітті спорудив один із царів династії Чаухан.\n\nДалі земля розгортається в посушливий край Марвар, і етап закінчується в Джодхпурі — блакитному місті.\n\n*Навігація:* летіть на південний захід від Кішангарха до Аджмера й пройдіть повз Ана-Сагар на краю міста, потім перетніть вузьку гряду Араваллі до Пушкара одразу за нею. Тримайтеся не нижче 1500 футів над містами й шануйте прочан: жодних польотів на малій висоті. Продовжуйте на захід над напівпустелею до Джодхпура. Крейсерська висота 4000 футів. Джодхпур — військовий аеродром із цивільним рухом: дотримуйтеся вказівок УПР."
+      }
+    },
+    {
+      "from": "VIJO",
+      "to": "VA2A",
+      "via": [
+        {
+          "name": { "en": "Mehrangarh Fort", "uk": "Форт Мехрангарх" },
+          "lat": 26.298,
+          "lon": 73.018
+        },
+        {
+          "name": { "en": "Osian temples", "uk": "Храми Осіана" },
+          "lat": 26.72,
+          "lon": 72.91
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — the blue city and the temple town.** The most famous shot of the film will be a wide view over a sea of blue houses beneath a giant fortress. Mehrangarh rises on a sheer rock above Jodhpur, its walls growing straight out of the cliff, and the old town below is painted in every shade of indigo. Meera circles once while Rohan fills a memory card.\n\nNorth of the city lies Osian, an old caravan town in the desert with a cluster of carved Hindu and Jain temples from more than a thousand years ago. Then on to Phalodi, a desert town known for salt and for the cranes of Khichan nearby.\n\n*Navigation:* depart Jodhpur and pass Mehrangarh at 1,500 ft or more above the town, then fly north over the sandy plain to Osian, then north-west to Phalodi. Cruise 3,500 ft. Phalodi has a short paved strip of about 1,100 m; summer temperatures here are among the highest in India, so expect long take-off runs in the heat.",
+        "uk": "**Сцена 5 — блакитне місто й місто храмів.** Найвідомішим кадром фільму стане широка панорама моря блакитних будинків під велетенською фортецею. Мехрангарх здіймається на прямовисній скелі над Джодхпуром — його мури виростають просто з урвища, а старе місто внизу пофарбоване в усі відтінки індиго. Міра робить одне коло, поки Рохан заповнює карту пам'яті.\n\nНа північ від міста лежить Осіан — старе караванне місто в пустелі з групою різьблених індуїстських і джайнських храмів, яким понад тисячу років. Далі — до Пхалоді, пустельного містечка, відомого сіллю та журавлями сусіднього Кхічана.\n\n*Навігація:* вилітайте з Джодхпура й пройдіть повз Мехрангарх на висоті щонайменше 1500 футів над містом, потім летіть на північ над піщаною рівниною до Осіана, а звідти на північний захід до Пхалоді. Крейсерська висота 3500 футів. У Пхалоді коротка смуга з твердим покриттям, близько 1100 м; літні температури тут — одні з найвищих в Індії, тож у спеку очікуйте довгого розбігу."
+      }
+    },
+    {
+      "from": "VA2A",
+      "to": "VIJR",
+      "via": [
+        {
+          "name": { "en": "Jaisalmer Fort", "uk": "Форт Джайсалмер" },
+          "lat": 26.9124,
+          "lon": 70.9126
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — the golden fort.** Before leaving Phalodi, Rohan drives to Khichan at sunrise, where every winter thousands of demoiselle cranes from Central Asia land in the fields to be fed by the villagers. Then the long flight into the heart of the Thar.\n\nAt the end of it a golden hill appears on the horizon. Jaisalmer Fort, founded in the twelfth century, is built of yellow sandstone that glows like honey in the evening light, and people still live inside its walls. It is one of the Hill Forts of Rajasthan on the World Heritage list, and for Anjali's film it will be the troupe's destination.\n\n*Navigation:* fly west from Phalodi over the Thar Desert, following the road and railway to Jaisalmer. Cruise 4,000 ft; there are few landmarks, so keep the railway in sight. Pass the fort at 1,500 ft above the town, then land at Jaisalmer, a military airfield with a civil terminal south of the city. Military restricted areas surround the region: stay on the route and in contact with ATC.",
+        "uk": "**Сцена 6 — золотий форт.** Перед вильотом із Пхалоді Рохан на світанку їде до Кхічана, де щозими тисячі журавлів-красавок із Центральної Азії сідають у поля, а селяни їх годують. А потім — довгий переліт у саме серце Тару.\n\nНаприкінці на обрії з'являється золотий пагорб. Форт Джайсалмер, заснований у XII столітті, збудований із жовтого пісковику, що ввечері світиться, мов мед, і люди досі живуть у його мурах. Це один із гірських фортів Раджастхану зі списку Світової спадщини, і в Анджаліному фільмі саме сюди прямує трупа.\n\n*Навігація:* летіть на захід від Пхалоді над пустелею Тар, тримаючись дороги й залізниці до Джайсалмера. Крейсерська висота 4000 футів; орієнтирів мало, тож не випускайте залізницю з поля зору. Пройдіть повз форт на висоті 1500 футів над містом, потім сідайте в Джайсалмері — військовому аеродромі з цивільним терміналом на південь від міста. Регіон оточують військові заборонені зони: тримайтеся маршруту й зв'язку з УПР."
+      }
+    },
+    {
+      "from": "VIJR",
+      "to": "VIUT",
+      "via": [
+        {
+          "name": { "en": "Desert National Park", "uk": "Національний парк «Пустеля»" },
+          "lat": 26.3167,
+          "lon": 70.5167,
+          "q": "Q3058213"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — the dunes.** Every desert film needs dunes, and the script wants the troupe crossing them at sunset with their camels. South-west of Jaisalmer, the Desert National Park protects rolling sand, grassland and the last refuge of the great Indian bustard, a huge, critically endangered bird that walks the grasslands like a small ostrich. Rohan finds the dunes he wants on the edge of the park and marks them on the map.\n\nThen south across the desert to Barmer, a town of bright embroidery and carved wooden furniture.\n\n*Navigation:* fly south-west from Jaisalmer to the Desert National Park and stay above 2,000 ft over the reserve to avoid disturbing the wildlife, then turn south-east to Uttarlai near Barmer. Cruise 3,500 ft. Uttarlai is an Indian Air Force station: obtain clearance, stay on the published route and expect military traffic. The border area to the west is closed to civil flying.",
+        "uk": "**Сцена 7 — дюни.** Кожному фільму про пустелю потрібні дюни, і сценарій хоче, щоб трупа перетинала їх на заході сонця разом із верблюдами. На південний захід від Джайсалмера Національний парк «Пустеля» охороняє хвилясті піски, степ і останній притулок великої індійської дрохви — величезного птаха на межі зникнення, що ходить степом, як невеликий страус. Рохан знаходить потрібні дюни на краю парку й позначає їх на карті.\n\nДалі — на південь через пустелю до Бармера, міста яскравої вишивки й різьблених дерев'яних меблів.\n\n*Навігація:* летіть на південний захід від Джайсалмера до Національного парку «Пустеля» й тримайтеся вище 2000 футів над заповідником, щоб не турбувати тварин, потім поверніть на південний схід до Уттарлая біля Бармера. Крейсерська висота 3500 футів. Уттарлай — база Повітряних сил Індії: отримайте дозвіл, тримайтеся опублікованого маршруту й очікуйте військового руху. Прикордонна зона на заході закрита для цивільних польотів."
+      }
+    },
+    {
+      "from": "VIUT",
+      "to": "VA74",
+      "via": [
+        {
+          "name": { "en": "Jalore Fort", "uk": "Форт Джалор" },
+          "lat": 25.35,
+          "lon": 72.61
+        },
+        {
+          "name": { "en": "Guru Shikhar", "uk": "Гуру-Шикхар" },
+          "lat": 24.6653,
+          "lon": 72.7819,
+          "q": "Q3533921"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — the mountain of marble temples.** After days of sand the script turns green: the troupe climbs to a cool hill town to play at a temple festival. Mount Abu is the only hill station of Rajasthan, a forested plateau rising from the plain, with the small Nakki Lake and the Dilwara temples, Jain shrines whose white marble ceilings are carved as finely as lace. Guru Shikhar, the highest point of the Aravalli range at about 1,720 m, rises at its north-eastern end.\n\nOn the way Rohan photographs Jalore Fort, crowning a granite hill above its town.\n\n*Navigation:* fly east from Uttarlai over the plain to Jalore, then south-east towards the long ridge of Mount Abu. Pass east of Guru Shikhar, keeping at least 2 NM from the peak and staying above 7,000 ft near the plateau, then descend to Abu Road at the foot of the mountain. Abu Road has a short paved strip of about 1,100 m in a valley: expect turbulence off the slopes.",
+        "uk": "**Сцена 8 — гора мармурових храмів.** Після днів піску сценарій зеленіє: трупа піднімається до прохолодного гірського містечка, щоб грати на храмовому святі. Гора Абу — єдина гірська станція Раджастхану, лісисте плато над рівниною з невеликим озером Наккі та храмами Ділвара — джайнськими святинями, чиї білі мармурові стелі вирізьблені тонко, мов мереживо. Гуру-Шикхар, найвища точка хребта Араваллі заввишки близько 1720 м, здіймається на його північно-східному краю.\n\nДорогою Рохан фотографує форт Джалор, що вінчає гранітний пагорб над своїм містом.\n\n*Навігація:* летіть на схід від Уттарлая над рівниною до Джалора, потім на південний схід до довгої гряди гори Абу. Обходьте Гуру-Шикхар зі сходу щонайменше за 2 NM від вершини й тримайтеся вище 7000 футів біля плато, потім знижуйтеся до Абу-Роуд біля підніжжя гори. В Абу-Роуд коротка смуга з твердим покриттям, близько 1100 м, у долині: очікуйте бовтанки від схилів."
+      }
+    },
+    {
+      "from": "VA74",
+      "to": "VAUD",
+      "via": [
+        {
+          "name": { "en": "Monsoon Palace", "uk": "Палац мусонів" },
+          "lat": 24.594,
+          "lon": 73.639,
+          "q": "Q3321537"
+        },
+        {
+          "name": { "en": "Lake Palace, Lake Pichola", "uk": "Озерний палац на озері Пічола" },
+          "lat": 24.5751,
+          "lon": 73.6802,
+          "q": "Q2187746"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — the palace on the lake.** Udaipur has been in films before, and Anjali knows it: the 1983 James Bond film *Octopussy* used both the white Lake Palace, floating in the middle of Lake Pichola, and the Monsoon Palace on its hilltop above the city. For her film, the Lake Palace will be the home of the maharana who invites the troupe to play at a royal wedding.\n\nRohan wants the shot from the hills, looking down past the Monsoon Palace onto the lake with the City Palace on its shore and the Lake Palace in the middle.\n\n*Navigation:* fly east from Abu Road over the forested hills of the southern Aravalli. Pass north of the Monsoon Palace on its hill, then over Lake Pichola at 1,500 ft above the city, and continue east to Udaipur airport at Dabok. Cruise 5,000 ft over the hills. Udaipur's runway lies in a valley surrounded by hills: fly the published circuit.",
+        "uk": "**Сцена 9 — палац на озері.** Удайпур уже з'являвся в кіно, і Анджалі це знає: фільм про Джеймса Бонда «Восьминіжка» 1983 року знімали і в білому Озерному палаці, що пливе посеред озера Пічола, і в Палаці мусонів на вершині пагорба над містом. У її фільмі Озерний палац стане домівкою махарани, який запрошує трупу грати на королівському весіллі.\n\nРохан хоче кадр із пагорбів: погляд униз повз Палац мусонів на озеро з Міським палацом на березі й Озерним палацом посередині.\n\n*Навігація:* летіть на схід від Абу-Роуд над лісистими пагорбами південних Араваллі. Пройдіть на північ від Палацу мусонів на його пагорбі, потім над озером Пічола на висоті 1500 футів над містом і продовжуйте на схід до аеропорту Удайпура в Дабоку. Крейсерська висота над пагорбами 5000 футів. Смуга Удайпура лежить у долині, оточеній пагорбами: виконуйте опубліковану схему."
+      }
+    },
+    {
+      "from": "VAUD",
+      "to": "VA1H",
+      "via": [
+        {
+          "name": { "en": "Vijaya Stambha, Chittorgarh", "uk": "Віджая-Стамбха, Читторгарх" },
+          "lat": 24.8879,
+          "lon": 74.6451,
+          "q": "Q2724452"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — the great fort.** The climax of the script is a siege, and only one place is big enough. Chittorgarh is the largest fort in India, a walled city spread along the top of a long, steep-sided plateau, with palaces, temples and water tanks inside. In its centre stands the Vijaya Stambha, the Tower of Victory, raised by Rana Kumbha in the fifteenth century and carved with gods from base to top. The fort's history of sieges is told in Rajasthan's ballads to this day.\n\nThe leg ends at the small strip of Ondwa, near the textile town of Bhilwara.\n\n*Navigation:* fly north-east from Udaipur over hilly country to Chittorgarh; the plateau with its walls is unmistakable, about 5 km long. Pass the Tower of Victory at 1,500 ft above the fort, then continue north to Ondwa. Cruise 4,000 ft. Ondwa has a paved runway of about 1,450 m in flat farmland.",
+        "uk": "**Сцена 10 — великий форт.** Кульмінація сценарію — облога, і для неї досить великий лише один форт. Читторгарх — найбільший форт Індії: обнесене мурами місто, що розкинулося вздовж вершини довгого плато з крутими схилами, з палацами, храмами й водоймами всередині. У його центрі стоїть Віджая-Стамбха, Вежа перемоги, яку звів Рана Кумбха в XV столітті й від підніжжя до верху вкрив різьбленими богами. Про облоги форту в раджастханських баладах співають і досі.\n\nЕтап закінчується на невеликій смузі Ондва біля текстильного міста Бхілвара.\n\n*Навігація:* летіть на північний схід від Удайпура над горбистою місцевістю до Читторгарха; плато з мурами завдовжки близько 5 км ні з чим не сплутаєш. Пройдіть повз Вежу перемоги на висоті 1500 футів над фортом, потім продовжуйте на північ до Ондви. Крейсерська висота 4000 футів. В Ондві смуга з твердим покриттям близько 1450 м серед рівнинних полів."
+      }
+    },
+    {
+      "from": "VA1H",
+      "to": "VIKO",
+      "via": [
+        {
+          "name": { "en": "Taragarh Fort, Bundi", "uk": "Форт Тарагарх, Бунді" },
+          "lat": 25.45,
+          "lon": 75.64
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — the river at the end.** The film ends quietly: the troupe disbands on the bank of a wide river, each musician going home. Rohan has saved the Chambal for last, one of the cleanest rivers of northern India, home of the rare gharial crocodile further downstream. On the way he photographs Bundi, a small town of blue houses, stepwells and painted palaces beneath the Taragarh fort, which climbs the hill like a staircase.\n\nMeera lands at Kota on the Chambal. Rohan uploads eleven folders to Anjali and falls asleep in the terminal before she can answer.\n\n*Navigation:* fly east from Ondwa over farmland and low hills to Bundi; find Taragarh on the ridge above the town and pass it at 1,500 ft above the town. Turn south-east to Kota and the Chambal river. Cruise 3,500 ft. Kota's airport lies inside the city: its paved runway is about 1,200 m long, so plan a careful approach over the houses.",
+        "uk": "**Сцена 11 — річка наприкінці.** Фільм закінчується тихо: трупа розходиться на березі широкої річки, і кожен музикант повертається додому. Чамбал Рохан приберіг наостанок — одна з найчистіших річок Північної Індії, нижче за течією в ній живе рідкісний гавіал. Дорогою він фотографує Бунді — невелике місто блакитних будинків, ступінчастих колодязів і розписаних палаців під фортом Тарагарх, що здирається на пагорб, наче сходами.\n\nМіра сідає в Коті на Чамбалі. Рохан надсилає Анджалі одинадцять тек і засинає в терміналі, не дочекавшись відповіді.\n\n*Навігація:* летіть на схід від Ондви над полями й низькими пагорбами до Бунді; знайдіть Тарагарх на гряді над містом і пройдіть повз нього на висоті 1500 футів над містом. Поверніть на південний схід до Коти й річки Чамбал. Крейсерська висота 3500 футів. Аеропорт Коти лежить усередині міста: смуга з твердим покриттям завдовжки близько 1200 м, тож плануйте обережний захід над будинками."
+      }
+    }
+  ],
+  "sources": []
+}

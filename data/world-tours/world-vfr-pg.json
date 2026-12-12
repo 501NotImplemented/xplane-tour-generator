@@ -1,0 +1,157 @@
+{
+  "id": "world-vfr-pg",
+  "countries": ["PG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "title": {
+    "en": "Papua New Guinea: Field Recordings from Coast to Coast",
+    "uk": "Папуа Нова Гвінея: польові записи від узбережжя до узбережжя"
+  },
+  "summary": {
+    "en": "A music researcher and a bush pilot set out to record the sounds of a country with more than 800 languages. Twelve legs from the Coral Sea over the Owen Stanley Range, through the gold valleys and the Highlands to the Sepik River and the north coast — one recording on every airstrip.",
+    "uk": "Дослідниця музики й пілот бушових ліній вирушають записати звуки країни, де говорять понад вісімсот мовами. Дванадцять етапів від Коралового моря через хребет Оуен-Стенлі, золоті долини й Гайлендс до річки Сепік і північного узбережжя — по одному запису на кожній злітній смузі."
+  },
+  "story": {
+    "en": "Dr Hana Kove teaches music in Port Moresby, and for years she has kept a list on the inside cover of her notebook: places whose songs she has only heard about. The slit drums of the Sepik that can be heard across a river. The bamboo flutes of the Highlands. The chants of the Huli and the string bands of the coast. Papua New Guinea has more than 800 languages, and nearly every valley sings in its own.\n\nThis year the list finally has a plan. Joel Siune, a bush pilot who learned to fly on the short strips of the Eastern Highlands, has a high-wing STOL single with room for two seats, a crate of recording gear and a box of spare batteries. Together they will cross the island from the south coast to the north, landing wherever a strip is long enough and the morning weather is kind.\n\nThe route is a lesson in the country's history as much as its music. It climbs over the Owen Stanley Range above the Kokoda Track, passes the volcano that buried Higaturu in 1951, follows the gold valleys where Junkers trimotors once carried whole dredges in pieces, and climbs into the Highlands that outsiders first saw from the air only in the 1930s. Then it drops to the brown loops of the Sepik and ends at Wewak, facing the Bismarck Sea.\n\nEvery leg is a track on Hana's album — a place, a sound and a story. Joel's rule is simpler: take off early, before the clouds sit on the ridges, and never fly into a valley you cannot turn around in. Fly the tracks in order, and listen.",
+    "uk": "Доктор Гана Кове викладає музику в Порт-Морсбі і вже багато років тримає на звороті обкладинки свого записника список: місця, чиї пісні вона знає лише з чуток. Щілинні барабани Сепіку, які чути через усю річку. Бамбукові флейти Гайлендсу. Співи гулі й струнні гурти узбережжя. У Папуа Новій Гвінеї понад вісімсот мов, і мало не кожна долина співає по-своєму.\n\nЦього року список нарешті перетворюється на план. Джоел Сіуне, пілот бушових ліній, який учився літати на коротких смугах Східного Гайлендсу, має одномоторний високоплан короткого злету — два крісла, ящик звукозаписної апаратури й коробка запасних батарейок. Удвох вони перетнуть острів від південного узбережжя до північного, сідаючи всюди, де смуга досить довга, а ранкова погода — ласкава.\n\nМаршрут — це урок історії країни не менше, ніж її музики. Він здіймається над хребтом Оуен-Стенлі понад Кокодською стежкою, минає вулкан, що 1951 року поховав Хігатуру, іде золотими долинами, де тримоторні «Юнкерси» колись перевозили цілі драги по частинах, і підіймається в Гайлендс, який сторонні люди вперше побачили з повітря лише в 1930-х. А тоді спускається до бурих петель Сепіку й закінчується у Веваку, перед Бісмарковим морем.\n\nКожен етап — доріжка на Ганиному альбомі: місце, звук і історія. Правило Джоела простіше: злітати рано, поки хмари не сіли на хребти, і ніколи не залітати в долину, де не розвернешся. Пролетіть доріжки по черзі — і слухайте."
+  },
+  "legs": [
+    {
+      "from": "AYPY",
+      "to": "AYKP",
+      "via": [
+        {
+          "name": { "en": "Mount Victoria", "uk": "Гора Вікторія" },
+          "lat": -8.8925,
+          "lon": 147.5333,
+          "q": "Q2666968"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 1 — Over the range.** Hana's first recording is the sound of the engine itself at dawn on the Port Moresby ramp, with the Coral Sea behind. Ahead stands the Owen Stanley Range, the spine of Papua. In 1942 Australian soldiers and Papuan carriers fought along the Kokoda Track below, a foot path across these mountains; the carriers who brought the wounded back became known as the ‘Fuzzy Wuzzy Angels’. Joel flies the crossing in a few minutes that once took soldiers more than a week. At Kokoda, an old man sings them a carriers' song while Hana's recorder runs.\n\n*Navigation:* depart early to the north-east, climb steadily over the foothills and the Sogeri plateau. Leave Mount Victoria (4,038 m) well to your right and cross the range through the lowest gap you can see, at about 9,500 ft, only with clear tops. Descend north into the valley to Kokoda. The strip is unpaved and short; cloud builds fast over the range after mid-morning.",
+        "uk": "**Доріжка 1 — Через хребет.** Перший Ганин запис — це звук самого двигуна на світанку на пероні Порт-Морсбі, за спиною Коралове море. Попереду — хребет Оуен-Стенлі, хребет усієї Папуа. 1942 року тут, на Кокодській стежці — пішохідному шляху через ці гори, — билися австралійські солдати й папуаські носії; тих носіїв, що виносили поранених, прозвали «кучерявими янголами». Перехід, на який солдати витрачали понад тиждень, Джоел долає за лічені хвилини. У Кокоді старий чоловік співає їм пісню носіїв, поки Ганин рекордер пише.\n\n*Навігація:* вилітайте рано на північний схід, рівно набирайте висоту над передгір'ями й плато Согері. Гору Вікторію (4038 м) лишіть далеко праворуч і перетинайте хребет найнижчим видимим перевалом, приблизно на 9500 футах, — лише коли вершини чисті. Знижуйтеся на північ у долину до Кокоди. Смуга ґрунтова й коротка; після середини ранку над хребтом швидко наростають хмари."
+      }
+    },
+    {
+      "from": "AYKP",
+      "to": "AYGR",
+      "via": [
+        {
+          "name": { "en": "Mount Lamington", "uk": "Вулкан Ламінгтон" },
+          "lat": -8.95,
+          "lon": 148.15,
+          "q": "Q1367889"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 2 — The quiet mountain.** Mount Lamington looked like a forested hill until January 1951, when it erupted without much warning. A glowing cloud swept down its slopes and destroyed the government station at Higaturu; nearly 3,000 people died. The new provincial centre was built farther away, at Popondetta, which Girua airport serves today.\n\nHana does not record anything over the volcano. She keeps the microphone off for a minute, and Joel flies on in silence. In Popondetta the sound she wants is softer: women beating bark into tapa cloth with wooden mallets, the rhythm Oro Province is known for.\n\n*Navigation:* a short leg east over the lowlands. Pass Mount Lamington on its northern side, well clear of the crater and at least 2,000 ft above the forest, then continue east to Girua. Cruise 3,500 ft. Girua has a long paved runway north of Popondetta; expect showers building over the volcano in the afternoon.",
+        "uk": "**Доріжка 2 — Тиха гора.** Ламінгтон здавався порослим лісом пагорбом аж до січня 1951 року, коли він вибухнув майже без попередження. Розпечена хмара скотилася схилами й знищила урядову станцію в Хігатуру; загинуло майже три тисячі людей. Новий адміністративний центр збудували далі, у Попондетті, яку нині обслуговує аеропорт Гіруа.\n\nНад вулканом Гана нічого не записує. На хвилину вона вимикає мікрофон, і Джоел летить далі в тиші. У Попондетті потрібний їй звук м'якший: жінки дерев'яними калатальцями вибивають з кори тапу — тканину, якою славиться провінція Оро.\n\n*Навігація:* короткий етап на схід над низовиною. Ламінгтон обходьте з північного боку, далеко від кратера і щонайменше на 2000 футів над лісом, далі на схід до Гіруа. Крейсерська висота 3500 футів. Гіруа має довгу бетонну смугу на північ від Попондетти; по обіді над вулканом наростають зливи."
+      }
+    },
+    {
+      "from": "AYGR",
+      "to": "GAR",
+      "via": [
+        {
+          "name": { "en": "Buna", "uk": "Буна" },
+          "lat": -8.667,
+          "lon": 148.4
+        }
+      ],
+      "briefing": {
+        "en": "**Track 3 — Surf and silence.** First a detour to the coast. At Buna the jungle meets a grey-sand beach, and the village is peaceful now; on 2 January 1943 Australian and American troops recaptured it at the end of the hard Battle of Buna–Gona. Hana records the surf for half a minute — the only sea on the album until the last track.\n\nThen the plane turns its back on the Solomon Sea and heads north-west into the mountains of Morobe. Garaina sits in a narrow valley, and the people there greet the plane the way remote strips always do: children running beside the runway, a crowd at the fence, someone with a guitar.\n\n*Navigation:* from Girua fly north-east to the coast at Buna, then turn north-west along the river valleys towards the Garaina basin. Climb to 7,500 ft before the ridges and keep the valley floor in sight. Garaina is a short grass strip in a valley; fly a careful circuit, as the surrounding terrain is high and the go-around is limited.",
+        "uk": "**Доріжка 3 — Прибій і тиша.** Спершу гак до узбережжя. У Буні джунглі сходяться з сірим піщаним пляжем, і нині тут спокійно; 2 січня 1943 року австралійські й американські війська відбили селище наприкінці важкої битви за Буну й Гону. Пів хвилини Гана записує прибій — єдине море на альбомі аж до останньої доріжки.\n\nПотім літак обертається спиною до Соломонового моря й іде на північний захід, у гори Моробе. Гараїна лежить у вузькій долині, і тут літак зустрічають так, як завжди на віддалених смугах: діти біжать поруч зі смугою, натовп біля огорожі, хтось із гітарою.\n\n*Навігація:* з Гіруа летіть на північний схід до узбережжя біля Буни, далі розверніться на північний захід і йдіть річковими долинами до улоговини Гараїни. Наберіть 7500 футів до хребтів і тримайте дно долини в полі зору. Гараїна — коротка трав'яна смуга в долині; заходьте обережно, довкола високий рельєф, можливості піти на друге коло обмежені."
+      }
+    },
+    {
+      "from": "GAR",
+      "to": "BUL",
+      "via": [{ "airport": "BPD", "action": "low-pass", "lat": -7.7436, "lon": 147.0206 }],
+      "briefing": {
+        "en": "**Track 4 — The gold valley.** Bulolo is where aviation in New Guinea grew up. In the early 1930s there was no road from the coast to the gold fields, so the dredging company bought Junkers G 31 trimotors and flew whole gold dredges up from Lae in pieces — engines, steel plates, buckets — one load at a time. For a few years more freight was flown here than almost anywhere in the world. The rusting dredges still lie in the valley.\n\nAt Bulolo Hana records the town's sawmill whistle and a choir practising in a church hall. Joel just looks at the old dredge ponds below and shakes his head at the thought of those heavy loads.\n\n*Navigation:* climb out of Garaina to the north-west and fly a low pass over the small Bapi strip, then follow the valleys north-west into the Bulolo valley. Cruise 7,500 ft over the ridges, descending as the valley opens. Bulolo's long unpaved runway lies by the town, with pine plantations around it.",
+        "uk": "**Доріжка 4 — Золота долина.** Булоло — місце, де виросла авіація Нової Гвінеї. На початку 1930-х дороги від узбережжя до золотих родовищ не було, тож компанія, що мила золото, купила тримоторні «Юнкерси» G 31 і переправляла з Лае цілі драги по частинах — двигуни, сталеві листи, черпаки — вантаж за вантажем. Кілька років сюди перевозили повітрям більше вантажів, ніж майже будь-куди у світі. Іржаві драги досі лежать у долині.\n\nУ Булоло Гана записує гудок лісопильні й хор, що репетирує в церковній залі. Джоел лише дивиться згори на старі ставки драг і хитає головою, уявляючи ті важкі вантажі.\n\n*Навігація:* з Гараїни набирайте висоту на північний захід, пройдіть на малій висоті над невеликою смугою Бапі, далі долинами на північний захід до долини Булоло. Крейсерська висота 7500 футів над хребтами, знижуйтеся, коли долина розкриється. Довга ґрунтова смуга Булоло — біля міста, довкола соснові плантації."
+      }
+    },
+    {
+      "from": "BUL",
+      "to": "AYAY",
+      "via": [{ "airport": "AYNZ", "action": "low-pass", "lat": -6.5698, "lon": 146.7262 }],
+      "briefing": {
+        "en": "**Track 5 — Eight hundred languages.** North of Bulolo the mountains open onto the wide, flat Markham valley. On 5 September 1943 American paratroopers jumped onto the grasslands at Nadzab, and the airfield built there afterwards is still the airport for Lae. Joel salutes it with a low pass along the runway.\n\nThen it is up into the Eastern Highlands to Aiyura, a cool valley above 5,000 ft. Next to it lies Ukarumpa, a centre of language research, where linguists have worked for decades on the hundreds of languages of the country. Hana spends the evening comparing notes and leaves with a list of words for ‘song’ in a dozen languages.\n\n*Navigation:* follow the Snake and Watut valleys north to the Markham, fly a low pass along Nadzab's long runway, then turn west-north-west up the Markham valley and climb into the Highlands towards Kainantu. Cruise 7,500 ft. Aiyura is an unpaved strip at high elevation; expect reduced climb performance and valley winds in the afternoon.",
+        "uk": "**Доріжка 5 — Вісімсот мов.** На північ від Булоло гори розступаються, відкриваючи широку пласку долину Маркхем. 5 вересня 1943 року на луки біля Надзаба стрибнули американські парашутисти, і аеродром, збудований тут згодом, досі служить аеропортом для Лае. Джоел вітає його проходом на малій висоті вздовж смуги.\n\nА далі — нагору, у Східний Гайлендс, до Аюри, прохолодної долини вище 5000 футів. Поруч лежить Укарумпа — осередок мовних досліджень, де лінгвісти десятиліттями вивчають сотні мов країни. Гана проводить вечір за порівнянням нотаток і їде звідти зі списком слів «пісня» десятком мов.\n\n*Навігація:* долинами Снейк і Ватут на північ до Маркхема, пройдіть низько вздовж довгої смуги Надзаба, далі на захід-північний захід угору долиною Маркхем і набирайте висоту в Гайлендс у бік Кайнанту. Крейсерська висота 7500 футів. Аюра — ґрунтова смуга на великій висоті; зважайте на гіршу скоропідйомність і долинні вітри по обіді."
+      }
+    },
+    {
+      "from": "AYAY",
+      "to": "AYMD",
+      "via": [{ "airport": "GAP", "action": "low-pass", "lat": -6.0581, "lon": 145.964 }],
+      "briefing": {
+        "en": "**Track 6 — Down to the palms.** A rare descent on this trip: from the cool Highlands down into the hot, green Ramu valley. Gusap was one of the airfields built in the valley in 1943, when the war moved along the north coast; today it is a quiet grass strip among cattle paddocks and sugar cane.\n\nMadang is the reward. The town lies on a harbour dotted with small islands, its streets shaded by huge old trees, and it is a good place to find a string band — guitars, ukuleles and voices, the most popular music of the whole country. Hana records three songs on the waterfront and Joel joins in on the last one.\n\n*Navigation:* descend north from Aiyura into the Ramu valley, fly a low pass over Gusap, then follow the valley north-west with the Finisterre Range on your right. Turn north-east through the gap towards the coast and Madang. Cruise 4,500 ft. Madang's paved runway lies south of town by the harbour; watch for showers over the coast.",
+        "uk": "**Доріжка 6 — Униз, до пальм.** Рідкісне на цьому маршруті зниження: з прохолодного Гайлендсу в гарячу зелену долину Раму. Гусап — один з аеродромів, збудованих у долині 1943 року, коли війна сунула вздовж північного узбережжя; нині це тиха трав'яна смуга серед пасовищ і цукрової тростини.\n\nНагорода — Маданг. Місто стоїть над гаванню, усипаною острівцями, вулиці в затінку величезних старих дерев, і тут легко знайти струнний гурт — гітари, укулеле й голоси, найулюбленіша музика всієї країни. Гана записує три пісні на набережній, а в останній підспівує й Джоел.\n\n*Навігація:* знижуйтеся з Аюри на північ у долину Раму, пройдіть низько над Гусапом, далі долиною на північний захід, тримаючи хребет Фіністерре праворуч. Через прохід поверніть на північний схід до узбережжя й Маданга. Крейсерська висота 4500 футів. Бетонна смуга Маданга — на південь від міста біля гавані; зважайте на зливи над узбережжям."
+      }
+    },
+    {
+      "from": "AYMD",
+      "to": "AYGA",
+      "via": [{ "airport": "XAY002T", "action": "low-pass", "lat": -5.8325, "lon": 145.0974 }],
+      "briefing": {
+        "en": "**Track 7 — Under the highest peak.** Back up into the mountains, this time to the roof of the country. Mount Wilhelm, 4,509 m, is the highest summit of Papua New Guinea, and on a clear morning frost can be seen on its upper slopes. Keglsugl, one of the highest airstrips in the land, sits at its foot, where climbers start the walk to the summit.\n\nGoroka is the heart of the Eastern Highlands and home of the Goroka Show, where groups from all over the country gather to dance and sing. Nearby live the Asaro Mudmen, known for their clay masks. Hana records a bamboo flute and the deep thump of a kundu drum made from hollowed wood and lizard skin.\n\n*Navigation:* climb south-west out of Madang across the Bismarck Range, at 11,500 ft or higher only in clear weather, and fly a low pass well above Keglsugl, keeping Mount Wilhelm to your right. Then descend south-east down the Chimbu and Asaro valleys to Goroka. Goroka's paved runway lies at about 5,200 ft beside the town.",
+        "uk": "**Доріжка 7 — Під найвищою вершиною.** Знову в гори, цього разу на дах країни. Вільгельм заввишки 4509 м — найвища вершина Папуа Нової Гвінеї, і ясного ранку на її верхніх схилах видно іній. Біля підніжжя лежить Кеглсугл, одна з найвисокогірніших смуг країни, звідки альпіністи вирушають на вершину.\n\nГорока — серце Східного Гайлендсу й дім Горокського шоу, куди з'їжджаються гурти з усієї країни танцювати й співати. Неподалік живуть «глиняні люди» з Асаро, відомі своїми масками. Гана записує бамбукову флейту й глибокий гул кунду — барабана з видовбаного дерева, обтягнутого шкурою ящірки.\n\n*Навігація:* з Маданга набирайте висоту на південний захід через хребет Бісмарка, на 11 500 футах або вище і лише в ясну погоду; пройдіть високо над Кеглсуглом, тримаючи Вільгельм праворуч. Далі знижуйтеся на південний схід долинами Чімбу та Асаро до Гороки. Бетонна смуга Гороки — біля міста, на висоті близько 5200 футів."
+      }
+    },
+    {
+      "from": "AYGA",
+      "to": "AYMH",
+      "via": [{ "airport": "AYCH", "action": "low-pass", "lat": -6.0243, "lon": 144.97 }],
+      "briefing": {
+        "en": "**Track 8 — The valley seen from the air.** For a long time outsiders believed the interior of New Guinea was empty mountains. In 1933 the prospectors Mick and Dan Leahy and patrol officer Jim Taylor flew over and then walked into the Wahgi valley and found it full of gardens, villages and tens of thousands of people. The Highlands were among the last large populated regions of the world to meet outsiders.\n\nToday Mount Hagen is a busy town with a famous show of its own. Hana records men singing in deep unison, their faces painted and their headdresses of feathers moving with every step.\n\n*Navigation:* fly west from Goroka over the Daulo pass at 8,500 ft and descend into the Chimbu valley; fly a low pass over the steep, sloping strip at Kundiawa (Chimbu) — do not attempt a landing. Then follow the broad Wahgi valley west to Mount Hagen. Mount Hagen airport (Kagamuga) lies north-east of the town at about 5,400 ft; long paved runway.",
+        "uk": "**Доріжка 8 — Долина, побачена з неба.** Довго сторонні люди вважали, що нутро Нової Гвінеї — порожні гори. 1933 року старателі Мік і Ден Ліхі разом з патрульним офіцером Джимом Тейлором пролетіли над долиною Вагі, а потім прийшли туди пішки — і знайшли її повною городів, сіл і десятків тисяч людей. Гайлендс був одним з останніх великих заселених країв світу, що зустрівся з чужинцями.\n\nНині Маунт-Гаген — гамірне місто зі славетним власним шоу. Гана записує чоловіків, що співають низькими голосами в унісон: обличчя розмальовані, пір'яні убори гойдаються з кожним кроком.\n\n*Навігація:* з Гороки на захід через перевал Дауло на 8500 футах і зниження в долину Чімбу; пройдіть низько над крутою похилою смугою в Кундіаві (Чімбу) — сідати не намагайтеся. Далі широкою долиною Вагі на захід до Маунт-Гагена. Аеропорт Маунт-Гаген (Кагамуга) — на північному сході від міста, близько 5400 футів, довга бетонна смуга."
+      }
+    },
+    {
+      "from": "AYMH",
+      "to": "AYTA",
+      "via": [
+        { "airport": "AYWD", "action": "low-pass", "lat": -5.6353, "lon": 143.8923 },
+        {
+          "name": { "en": "Mount Giluwe", "uk": "Гора Гілуве" },
+          "lat": -6.0389,
+          "lon": 143.8861,
+          "q": "Q1813475"
+        }
+      ],
+      "briefing": {
+        "en": "**Track 9 — The wigmen's valley.** West of Hagen the plane crosses into Enga and the Southern Highlands. Mount Giluwe, the broad old volcano that is the country's second-highest mountain, rises above the moss forest to the left. Beyond it lies the Tari basin, home of the Huli people.\n\nHuli men are famous for the ceremonial wigs they grow from their own hair and decorate with feathers and flowers. Hana is lucky: a group rehearsing for a festival lets her record their chant, a slow call and answer that seems to come from the hills themselves.\n\n*Navigation:* fly north-west from Mount Hagen down the Lai valley and make a low pass over Wapenamanda, then turn south past the eastern side of Mount Giluwe, keeping well clear of its summit (4,368 m). Continue west-south-west across the ridges to the Tari basin at 10,500 ft, descending only with the valley in sight. Tari's paved runway lies at about 5,500 ft; cloud often closes the passes by midday.",
+        "uk": "**Доріжка 9 — Долина людей у перуках.** На захід від Гагена літак перетинає межу Енги та Південного Гайлендсу. Ліворуч над моховим лісом здіймається Гілуве — широкий старий вулкан, друга за висотою гора країни. За нею лежить улоговина Тарі, батьківщина народу гулі.\n\nЧоловіки гулі славляться церемоніальними перуками, які вирощують з власного волосся й прикрашають пір'ям і квітами. Гані щастить: гурт, що готується до свята, дозволяє записати свій спів — повільні заклики й відгуки, які наче лунають із самих пагорбів.\n\n*Навігація:* з Маунт-Гагена на північний захід долиною Лаї, пройдіть низько над Вапенамандою, далі поверніть на південь повз східний бік Гілуве, тримаючись далеко від вершини (4368 м). Потім на захід-південний захід через хребти до улоговини Тарі на 10 500 футах, знижуйтеся лише тоді, коли бачите долину. Бетонна смуга Тарі — на висоті близько 5500 футів; до полудня хмари часто закривають перевали."
+      }
+    },
+    {
+      "from": "AYTA",
+      "to": "AYTE",
+      "via": [{ "airport": "XAY0035", "action": "low-pass", "lat": -5.39, "lon": 142.5 }],
+      "briefing": {
+        "en": "**Track 10 — Where the rivers begin.** This is the wildest leg of the trip. North-west of Tari the Highlands break into deep gorges, and the Strickland River cuts through them on its way to the Fly. Lake Kopiago, with its small strip, is the last landmark before the long stretch of forested ridges.\n\nTelefomin lies high in a valley near the headwaters of the Sepik, among the people who call themselves Min. Hana records a song sung for the opening of a new house, and she is told that its words describe the path of the river from these mountains all the way to the sea — the same path the plane will take next.\n\n*Navigation:* fly north-west from Tari, low pass over the Lake Kopiago strip, then continue west-north-west across the ridges and the Strickland gorge at 11,500 ft. Fly this leg only in clear morning weather and keep an escape route behind you. Telefomin's unpaved strip lies in a narrow valley surrounded by high ground; plan a precise approach.",
+        "uk": "**Доріжка 10 — Де починаються річки.** Найдикіший етап подорожі. На північний захід від Тарі Гайлендс розколюється глибокими ущелинами, і крізь них прорізається річка Стрікленд на шляху до Флаю. Озеро Копіаго зі своєю маленькою смугою — останній орієнтир перед довгою смугою лісистих хребтів.\n\nТелефомін лежить високо в долині біля верхів'їв Сепіку, серед народу, що називає себе мін. Гана записує пісню, яку співають на відкриття нового дому, і їй пояснюють: слова описують шлях річки від цих гір аж до моря — той самий шлях, яким далі полетить літак.\n\n*Навігація:* з Тарі на північний захід, пройдіть низько над смугою біля озера Копіаго, далі на захід-північний захід через хребти й ущелину Стрікленда на 11 500 футах. Летіть цей етап лише ясного ранку й завжди майте шлях відступу за спиною. Ґрунтова смуга Телефоміна лежить у вузькій долині серед високих гір — плануйте точний захід."
+      }
+    },
+    {
+      "from": "AYTE",
+      "to": "AUJ",
+      "via": [{ "airport": "XAY003C", "action": "low-pass", "lat": -5.2437, "lon": 142.1652 }],
+      "briefing": {
+        "en": "**Track 11 — The voice of the river.** From Telefomin the land falls away north to the flat green lowlands of the Sepik, one of the great rivers of the Pacific, more than 1,100 km long and winding in endless loops through swamp and grassland. Its villages are known for their carvings and for the tall, peaked spirit houses, the haus tambaran.\n\nAt Ambunti Hana finally hears the sound that started her list: the garamut, a slit drum carved from a single log. Beaten with a heavy stick, it sends messages from village to village across the water. She records it from the riverbank, and then from the plane on the next day's take-off, as the beat follows them into the sky.\n\n*Navigation:* fly east from Telefomin and low pass over the Tekin strip, then descend north-east out of the mountains to the Sepik lowlands, cruising 4,500 ft and lower as the hills end. Pick up the Sepik and follow its loops to Ambunti, a short grass strip beside the river; watch for heavy rain showers over the plain.",
+        "uk": "**Доріжка 11 — Голос річки.** Від Телефоміна земля спадає на північ до пласких зелених низин Сепіку — однієї з великих річок Тихого океану, понад 1100 км завдовжки, що безкінечними петлями в'ється між болотами й луками. Його села славляться різьбою та високими гостроверхими домами духів — гаус тамбаран.\n\nВ Амбунті Гана нарешті чує звук, з якого почався її список: гарамут, щілинний барабан, видовбаний з цілої колоди. Від удару важкою палицею він передає вісті від села до села через воду. Гана записує його з берега, а наступного дня — з літака на зльоті, і ритм проводжає їх у небо.\n\n*Навігація:* з Телефоміна на схід, пройдіть низько над смугою Текін, далі знижуйтеся на північний схід з гір до низин Сепіку — 4500 футів і нижче, коли закінчаться пагорби. Знайдіть Сепік і йдіть його петлями до Амбунті — короткої трав'яної смуги біля річки; над рівниною часті сильні зливи."
+      }
+    },
+    {
+      "from": "AUJ",
+      "to": "AYWK",
+      "via": [{ "airport": "TCK", "action": "low-pass", "lat": -4.0915, "lon": 143.3867 }],
+      "briefing": {
+        "en": "**Track 12 — The sea again.** The last track. East of Ambunti the river country gives way to the low Prince Alexander Mountains, and beyond them the sea shines all the way to the horizon. Wewak sits on a headland above the Bismarck Sea, with islands offshore. At Cape Wom, just west of the town, the Japanese army in New Guinea formally surrendered in September 1945; the place is now a quiet memorial park by the beach.\n\nHana's album ends where it began, with the sound of the sea — but this time with a crowd of children on the beach singing the song they learned at school. Joel shuts down the engine, and for a moment the recorder catches nothing but waves.\n\n*Navigation:* fly east from Ambunti over the Sepik plain, low pass over the Tinboli strip, then turn north-east across the Prince Alexander Mountains at 4,500 ft and descend to the coast. Wewak airport (Boram) lies east of the town along the shore; paved runway, sea breeze in the afternoon.",
+        "uk": "**Доріжка 12 — Знову море.** Остання доріжка. На схід від Амбунті річковий край поступається низьким горам Принца Олександра, а за ними аж до обрію сяє море. Вевак стоїть на мисі над Бісмарковим морем, перед ним острови. На мисі Вом, трохи на захід від міста, у вересні 1945 року японська армія в Новій Гвінеї офіційно капітулювала; нині там тихий меморіальний парк біля пляжу.\n\nГанин альбом закінчується тим, з чого почався, — звуком моря, але цього разу з гуртом дітей на пляжі, які співають пісню, вивчену в школі. Джоел глушить двигун, і на мить рекордер не чує нічого, крім хвиль.\n\n*Навігація:* з Амбунті на схід над рівниною Сепіку, пройдіть низько над смугою Тінболі, далі на північний схід через гори Принца Олександра на 4500 футах і зниження до узбережжя. Аеропорт Вевак (Борам) — на схід від міста вздовж берега; бетонна смуга, по обіді морський бриз."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Buna,_Papua_New_Guinea"]
+}

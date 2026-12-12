@@ -1,0 +1,321 @@
+{
+  "id": "world-vfr-ca",
+  "countries": ["CA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Canada: The River Mail — from Niagara to the Gaspé",
+    "uk": "Канада: Річкова пошта — від Ніагари до Ґаспе"
+  },
+  "summary": {
+    "en": "A bush pilot carries a canvas mailbag of schoolchildren's letters from Niagara Falls to the tip of the Gaspé Peninsula, picking up new letters at every stop. Thirteen legs down Lake Ontario and the St. Lawrence, past Kingston, Ottawa, Montreal and Quebec City, following the route of Canada's first airmail and then the river all the way to the sea.",
+    "uk": "Пілотка з півночі везе полотняну поштову торбу з листами школярів — від Ніагарського водоспаду до самого краю півострова Ґаспе, і на кожній зупинці торба важчає. Тринадцять етапів уздовж озера Онтаріо та річки Святого Лаврентія — повз Кінгстон, Оттаву, Монреаль і Квебек, — слідами першої канадської авіапошти, а далі річкою аж до моря."
+  },
+  "story": {
+    "en": "Claire Gagnon flies floats out of the north in summer and wheels in the south in the off-season, and she has never turned down an odd job. This one came from a schoolteacher in Niagara: her class had written letters to pen pals in a little school on the Gaspé coast, and wouldn't it be wonderful if they travelled the way mail travelled when flying was new?\n\nClaire liked the idea so much that it grew. Every school along the route was invited to add its own letters to the bag — Toronto, Kingston, Ottawa, Montreal, Trois-Rivières, Quebec, the lower St. Lawrence. By the time she was ready, the canvas mailbag had a stamped route card sewn to its flap and a waiting list of classrooms at every airfield.\n\nThe idea has history behind it. On 24 June 1918 Captain Brian Peck took off from Montreal in a Curtiss JN-4 and flew a small sack of letters to Toronto — the first official airmail flight in Canada. Claire's route runs the same corridor in the other direction, then keeps going where the mail of 1918 never went: down the widening river past Quebec City, along the cliffs of the south shore and around the Gaspé to the sea where Jacques Cartier landed in 1534.\n\nThe river does most of the navigating. Lake Ontario, the Thousand Islands, the Ottawa River, the St. Lawrence: water is the line on the map from the first leg to the last, and it gets wider every day until the far shore disappears.\n\nEach leg is one stage of the mail run. Fly them in order, stamp the route card, and deliver the bag to Bonaventure with every letter on board.",
+    "uk": "Клер Ґаньйон улітку літає на поплавках на півночі, а в міжсезоння — на колесах на півдні, і ще жодного разу не відмовилася від незвичної роботи. Цю запропонувала вчителька з Ніагари: її клас написав листи друзям по листуванню з маленької школи на узбережжі Ґаспе — от би вони помандрували так, як мандрувала пошта, коли політ ще був дивом.\n\nКлер ідея так сподобалася, що почала рости. Кожну школу на маршруті запросили докласти до торби власні листи — Торонто, Кінгстон, Оттава, Монреаль, Труа-Рів'єр, Квебек, нижня течія Святого Лаврентія. Коли все було готово, до клапана полотняної торби вже пришили маршрутну картку для штемпелів, а на кожному летовищі чекала черга класів.\n\nЗа цією ідеєю стоїть історія. 24 червня 1918 року капітан Браян Пек злетів у Монреалі на «Кертіссі» JN-4 і доправив до Торонто невеликий мішок листів — це був перший офіційний поштовий авіарейс Канади. Маршрут Клер проходить тим самим коридором у зворотному напрямку, а потім іде туди, куди пошта 1918 року не діставалася: униз ширшою й ширшою річкою повз Квебек, уздовж скель південного берега й довкола Ґаспе — до моря, де 1534 року висадився Жак Картьє.\n\nБільшу частину навігації бере на себе вода. Озеро Онтаріо, Тисяча островів, річка Оттава, Святий Лаврентій — від першого етапу до останнього вода є лінією на карті, і щодня вона ширшає, аж поки протилежний берег не зникне за обрієм.\n\nКожен етап — один перегін поштового рейсу. Пролетіть їх по черзі, проставте штемпелі в картці й доставте торбу до Бонавентюра — з усіма листами на борту."
+  },
+  "legs": [
+    {
+      "from": "CYSN",
+      "to": "CYOO",
+      "via": [
+        {
+          "name": {
+            "en": "Horseshoe Falls",
+            "uk": "Водоспад Підкова"
+          },
+          "lat": 43.0773,
+          "lon": -79.0756,
+          "q": "Q1373778"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 1 — The first stamp.** The teacher hands over the bag on the apron at St. Catharines, thirty letters tied with string and a route card with one empty square for every stop. Claire's first job is a salute to the most famous water in the country: Horseshoe Falls, where the Niagara River drops over a curved ledge between Canada and the United States.\n\nThen north across Lake Ontario. Off the left wing the towers of Toronto rise from the water, with the CN Tower above them all; somewhere among those streets was the field at Leaside where Brian Peck landed the first airmail in June 1918. A Toronto school has driven its letters out to Oshawa to meet her.\n\n*Navigation:* depart Niagara District to the south-east and pass the Horseshoe Falls on the Canadian side at 3,000 ft, staying within the published sightseeing limits. Turn north and cross Lake Ontario — about 35 NM of open water, so climb to 4,500 ft for gliding distance, with Toronto well to your left. Oshawa lies just north of the shore; controlled field with a busy flying school.",
+        "uk": "**Перегін 1 — Перший штемпель.** Учителька передає торбу на пероні в Сент-Катерінсі: тридцять листів, перев'язаних шпагатом, і маршрутна картка з порожньою клітинкою для кожної зупинки. Перше завдання Клер — привітати найславетнішу воду країни: водоспад Підкова, де річка Ніагара зривається з вигнутого уступу на кордоні Канади та США.\n\nДалі на північ через озеро Онтаріо. Ліворуч із води виростають вежі Торонто, а над ними всіма — Сі-Ен Тауер; десь серед тих вулиць було поле в Лісайді, де в червні 1918 року Браян Пек посадив першу авіапошту. Школа з Торонто привезла свої листи до Ошави, щоб зустріти Клер.\n\n*Навігація:* вилітайте з Ніагари на південний схід і пройдіть Підкову з канадського боку на 3000 футів, тримаючись меж для оглядових польотів. Поверніть на північ і перетніть озеро Онтаріо — близько 35 морських миль відкритої води, тож наберіть 4500 футів для запасу планування; Торонто залишиться далеко ліворуч. Ошава — одразу на північ від берега; контрольоване летовище з жвавою льотною школою."
+      }
+    },
+    {
+      "from": "CYOO",
+      "to": "CYGK",
+      "via": [
+        {
+          "airport": "CYPQ",
+          "action": "low-pass",
+          "lat": 44.2305,
+          "lon": -78.3632
+        },
+        {
+          "name": {
+            "en": "Rice Lake",
+            "uk": "Озеро Райс"
+          },
+          "lat": 44.1833,
+          "lon": -78.1667,
+          "q": "Q1548883"
+        },
+        {
+          "name": {
+            "en": "Fort Henry",
+            "uk": "Форт Генрі"
+          },
+          "lat": 44.2306,
+          "lon": -76.4597
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 2 — The limestone city.** Forty Toronto letters go into the bag, and Claire turns east along the lake that Peck had followed in the opposite direction. At Peterborough, the town of the famous Lift Lock on the Trent–Severn Waterway, she makes a low pass and a school waves a banner painted with canoes.\n\nThen south-east over Rice Lake and along the Bay of Quinte to Kingston, the city of grey limestone where Lake Ontario pours into the St. Lawrence. In 1841 Kingston became the first capital of the united Province of Canada, and Fort Henry, built in the 1830s on the hill above the harbour, still guards the entrance to the Rideau Canal.\n\n*Navigation:* from Oshawa fly north-east over farmland to Peterborough for a low pass, then south to Rice Lake and east along the Bay of Quinte at 3,000 ft, keeping clear of the military zone around CFB Trenton (check NOTAMs). Circle Fort Henry east of Kingston, then turn back west to Norman Rogers airport on the shore west of downtown.",
+        "uk": "**Перегін 2 — Вапнякове місто.** Сорок листів із Торонто лягають у торбу, і Клер повертає на схід уздовж озера, яким Пек летів у протилежному напрямку. У Пітерборо — місті знаменитого шлюзу-підйомника на водному шляху Трент–Северн — вона проходить на малій висоті, а школярі махають транспарантом із намальованими каное.\n\nДалі на південний схід над озером Райс і вздовж затоки Квінті до Кінгстона — міста сірого вапняку там, де озеро Онтаріо переливається у Святий Лаврентій. 1841 року Кінгстон став першою столицею об'єднаної провінції Канада, а форт Генрі, зведений у 1830-х на пагорбі над гаванню, досі стереже вхід до каналу Рідо.\n\n*Навігація:* з Ошави летіть на північний схід над полями до Пітерборо й пройдіть над ним на малій висоті, тоді на південь до озера Райс і на схід уздовж затоки Квінті на 3000 футів, оминаючи військову зону бази Трентон (перевірте NOTAM). Зробіть коло над фортом Генрі на схід від Кінгстона й поверніть назад на захід до аеропорту Норман-Роджерс на березі, західніше від центру."
+      }
+    },
+    {
+      "from": "CYGK",
+      "to": "CNL3",
+      "via": [
+        {
+          "name": {
+            "en": "Wolfe Island",
+            "uk": "Острів Вулф"
+          },
+          "lat": 44.1703,
+          "lon": -76.4081,
+          "q": "Q680569"
+        },
+        {
+          "name": {
+            "en": "Thousand Islands",
+            "uk": "Тисяча островів"
+          },
+          "lat": 44.35,
+          "lon": -75.95
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 3 — A thousand islands, one bag.** A short, beautiful hop. Claire crosses over Wolfe Island with its rows of wind turbines and follows the river into the Thousand Islands, where the St. Lawrence breaks into nearly two thousand pieces of granite, pine and summer cottages. Some islands are so small they hold one house and one tree. The border between Canada and the United States weaves between them, and a passenger in Claire's seat could count the flags on the docks.\n\nThe Brockville school sends its children to the airport fence to watch her land.\n\n*Navigation:* from Kingston cross the river mouth to Wolfe Island, then follow the Canadian channel north-east through the islands at 2,500 ft. The international border runs down the river — stay on the Canadian side. Brockville's 1000 Islands Regional airport lies north of the town; paved runway, light traffic.",
+        "uk": "**Перегін 3 — Тисяча островів і одна торба.** Короткий і дуже гарний переліт. Клер проходить над островом Вулф із його рядами вітряків і йде річкою в Тисячу островів, де Святий Лаврентій розсипається майже на дві тисячі шматочків граніту, сосен і літніх котеджів. Деякі острівці такі маленькі, що на них уміщаються один дім і одне дерево. Кордон між Канадою та США петляє між ними, і пасажир на місці Клер міг би полічити прапори на причалах.\n\nШкола з Броквілла приводить дітей до паркану летовища подивитися на посадку.\n\n*Навігація:* з Кінгстона перетніть гирло річки до острова Вулф, тоді канадським рукавом на північний схід крізь острови на 2500 футів. Державний кордон проходить річкою — тримайтеся канадського боку. Аеропорт Броквілла лежить на північ від міста; бетонна смуга, рух невеликий."
+      }
+    },
+    {
+      "from": "CNL3",
+      "to": "CYND",
+      "via": [
+        {
+          "name": {
+            "en": "Parliament Hill, Ottawa",
+            "uk": "Парламентський пагорб, Оттава"
+          },
+          "lat": 45.4236,
+          "lon": -75.7009
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 4 — The canal to the capital.** From Brockville the route turns north, away from the big river, towards Ottawa. Claire follows the Rideau system of lakes and locks: the Rideau Canal, opened in 1832 to link Kingston with the Ottawa River, is still worked by hand-cranked locks and has been a UNESCO World Heritage Site since 2007.\n\nAt the end of the canal the Parliament buildings rise on their cliff above the Ottawa River, and the letters from a school in the capital are waiting across the river in Gatineau.\n\n*Navigation:* fly north from Brockville over farmland to Smiths Falls, then follow the Rideau River and canal north to Ottawa at 3,000 ft. The city lies under the Ottawa control zone — request a transit and pass east of Parliament Hill as cleared. Cross the Ottawa River into Quebec; Gatineau airport lies on the flat north bank east of the city.",
+        "uk": "**Перегін 4 — Каналом до столиці.** Від Броквілла маршрут повертає на північ, геть від великої річки, до Оттави. Клер іде системою озер і шлюзів Рідо: канал Рідо, відкритий 1832 року, щоб з'єднати Кінгстон із річкою Оттава, досі працює на шлюзах із ручними воротами, а з 2007 року внесений до Світової спадщини ЮНЕСКО.\n\nУ кінці каналу на скелі над річкою Оттава здіймаються будівлі парламенту, а листи зі столичної школи чекають на другому березі, у Гатіно.\n\n*Навігація:* летіть на північ від Броквілла над полями до Смітс-Фолс, далі вздовж річки й каналу Рідо на північ до Оттави на 3000 футів. Місто лежить у зоні контролю Оттави — запросіть транзит і пройдіть східніше Парламентського пагорба, як дозволять. Перетніть річку Оттава в Квебек; аеропорт Гатіно — на рівному північному березі на схід від міста."
+      }
+    },
+    {
+      "from": "CYND",
+      "to": "CYHU",
+      "via": [
+        {
+          "name": {
+            "en": "Île Jésus (Laval)",
+            "uk": "Острів Ісуса (Лаваль)"
+          },
+          "lat": 45.6106,
+          "lon": -73.7233,
+          "q": "Q292060"
+        },
+        {
+          "name": {
+            "en": "Mount Royal",
+            "uk": "Мон-Руаяль"
+          },
+          "lat": 45.5064,
+          "lon": -73.5889,
+          "q": "Q1757764"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 5 — Peck's city.** Now Claire flies the corridor of 1918 itself, down the Ottawa River to Montreal, where Brian Peck took off with the first airmail. The bag is heavy enough now that she weighs it before departure and writes the number on the route card.\n\nShe crosses Laval and passes beside Mount Royal, the hill that gave the city its name, and lands at St-Hubert, one of the oldest airports in Canada. In August 1930 the British airship R100 moored here at a mast built specially for it, after crossing the Atlantic.\n\n*Navigation:* follow the Ottawa River east past Hawkesbury and the Lake of Two Mountains at 3,000 ft, staying below the Montreal terminal area as published. Cross Laval, pass Mount Royal to the side, then cross the St. Lawrence to St-Hubert on the south shore. Busy controlled airspace: plan your VFR routing in advance and expect training traffic at St-Hubert.",
+        "uk": "**Перегін 5 — Місто Пека.** Тепер Клер летить самим коридором 1918 року — униз річкою Оттава до Монреаля, звідки Браян Пек злетів із першою авіапоштою. Торба вже така важка, що перед вильотом Клер її зважує й записує число в маршрутну картку.\n\nВона перетинає Лаваль, минає збоку Мон-Руаяль — гору, що дала місту ім'я, — і сідає в Сент-Юбері, одному з найстаріших аеропортів Канади. У серпні 1930 року тут, біля щогли, збудованої спеціально для нього, пришвартувався британський дирижабль R100 після перельоту через Атлантику.\n\n*Навігація:* ідіть уздовж річки Оттава на схід повз Гоксбері та озеро Двох Гір на 3000 футів, нижче від термінального району Монреаля за опублікованими висотами. Перетніть Лаваль, Мон-Руаяль залиште збоку, тоді через Святий Лаврентій до Сент-Юбері на південному березі. Простір жвавий і контрольований: продумайте ПВП-маршрут заздалегідь і чекайте навчальних літаків у Сент-Юбері."
+      }
+    },
+    {
+      "from": "CYHU",
+      "to": "CYRQ",
+      "via": [
+        {
+          "airport": "CSY3",
+          "action": "low-pass",
+          "lat": 45.9803,
+          "lon": -73.0422
+        },
+        {
+          "name": {
+            "en": "Lac Saint-Pierre",
+            "uk": "Озеро Сен-П'єр"
+          },
+          "lat": 46.2,
+          "lon": -72.85
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 6 — Three rivers.** Beyond Montreal, Claire leaves Peck's route behind: from here on the river mail is her own. She follows the St. Lawrence north-east past Sorel, where the Richelieu joins it, and over Lac Saint-Pierre, a wide shallow widening of the river dotted with marshy islands and full of birds in spring and autumn.\n\nTrois-Rivières, founded in 1634, is one of the oldest French towns in North America. Its name comes from the mouth of the Saint-Maurice, which splits around two islands and looks like three rivers to anyone coming upstream.\n\n*Navigation:* depart St-Hubert north-east and follow the south bank of the St. Lawrence at 2,500 ft. Fly a low pass at Sorel, then cross over the islands of Lac Saint-Pierre. Trois-Rivières airport lies north-east of the city on the north shore; long runway and a quiet circuit.",
+        "uk": "**Перегін 6 — Три річки.** За Монреалем Клер покидає маршрут Пека: віднині річкова пошта — її власна. Вона йде Святим Лаврентієм на північний схід повз Сорель, де в нього впадає Рішельє, і над озером Сен-П'єр — широким мілким розливом річки з болотистими острівцями, де навесні й восени повно птахів.\n\nТруа-Рів'єр, заснований 1634 року, — одне з найстаріших французьких міст Північної Америки. Назва походить від гирла Сен-Моріса: річка розходиться довкола двох островів, і тому, хто пливе знизу, здається, що це три річки.\n\n*Навігація:* вилітайте з Сент-Юбері на північний схід і тримайтеся південного берега Святого Лаврентія на 2500 футів. Пройдіть на малій висоті над Сорелем, тоді над острівцями озера Сен-П'єр. Аеропорт Труа-Рів'єр — на північному сході від міста, на північному березі; довга смуга і спокійне коло."
+      }
+    },
+    {
+      "from": "CYRQ",
+      "to": "CSG5",
+      "via": [
+        {
+          "name": {
+            "en": "Quebec Bridge",
+            "uk": "Квебекський міст"
+          },
+          "lat": 46.7464,
+          "lon": -71.2878
+        },
+        {
+          "name": {
+            "en": "Château Frontenac",
+            "uk": "Шато Фронтенак"
+          },
+          "lat": 46.8119,
+          "lon": -71.2053
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 7 — The old capital.** The river narrows as Claire approaches Quebec City; the name is said to come from an Indigenous word for the place where the river narrows. First comes the Quebec Bridge, finished in 1917 after two disastrous collapses during construction; its cantilever span is still the longest in the world. Then the walls of the old city, the only fortified city north of Mexico, and the green roofs of the Château Frontenac, the hotel that opened on the cliff in 1893.\n\nThe Quebec letters are written in French, with drawings of the château in crayon.\n\n*Navigation:* follow the north shore of the St. Lawrence north-east at 3,000 ft. Pass beside the Quebec Bridge, then over the river opposite the old town, keeping out of the Jean Lesage control zone unless cleared. St-Jean-Chrysostome lies on the south shore behind Lévis; paved runway about 1,000 m.",
+        "uk": "**Перегін 7 — Стара столиця.** Біля Квебека річка звужується; кажуть, і сама назва походить від індіанського слова «місце, де річка вужчає». Спершу з'являється Квебекський міст, добудований 1917 року після двох катастрофічних обвалів під час будівництва; його консольний проліт і досі найдовший у світі. Потім — мури старого міста, єдиного укріпленого міста на північ від Мексики, і зелені дахи Шато Фронтенак — готелю, що відкрився на скелі 1893 року.\n\nКвебецькі листи написані французькою, з малюнками замку кольоровими олівцями.\n\n*Навігація:* ідіть північним берегом Святого Лаврентія на північний схід на 3000 футів. Пройдіть повз Квебекський міст, далі над річкою навпроти старого міста, не заходячи в зону контролю аеропорту Жан-Лесаж без дозволу. Летовище Сен-Жан-Кризостом — на південному березі за Леві; бетонна смуга близько 1000 м."
+      }
+    },
+    {
+      "from": "CSG5",
+      "to": "CYML",
+      "via": [
+        {
+          "name": {
+            "en": "Montmorency Falls",
+            "uk": "Водоспад Монморансі"
+          },
+          "lat": 46.8908,
+          "lon": -71.1478
+        },
+        {
+          "name": {
+            "en": "Île d'Orléans",
+            "uk": "Острів Орлеан"
+          },
+          "lat": 46.9358,
+          "lon": -70.9472,
+          "q": "Q128172"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 8 — The higher waterfall.** The Niagara children have asked Claire one thing: is it true there is a waterfall near Quebec higher than theirs? It is. Montmorency Falls drops about 83 metres into the St. Lawrence, some thirty metres more than Niagara, though it is much narrower. Claire photographs it for them.\n\nThen she follows the island of Orléans, its farms and old churches, and the north shore under the first high hills of the Laurentians into Charlevoix, a huge crater-shaped valley left by a meteorite impact hundreds of millions of years ago.\n\n*Navigation:* climb out of St-Jean-Chrysostome north across the river, pass Montmorency Falls at 2,500 ft, then fly along the Île d'Orléans and the north shore past Sainte-Anne-de-Beaupré. Terrain rises steeply from the water to over 2,500 ft: stay over the river side at 3,500 ft. Charlevoix airport stands on high ground above La Malbaie; watch for turbulence near the hills.",
+        "uk": "**Перегін 8 — Вищий за Ніагару.** Діти з Ніагари попросили Клер про одне: чи правда, що біля Квебека є водоспад, вищий за їхній? Правда. Монморансі падає у Святий Лаврентій із висоти близько 83 метрів — десь на тридцять метрів вище за Ніагару, хоча він значно вужчий. Клер фотографує його для них.\n\nПотім вона летить уздовж острова Орлеан із його фермами й старими церквами та північним берегом під першими високими пагорбами Лаврентид — до Шарлевуа, величезної улоговини-кратера, яку сотні мільйонів років тому залишив удар метеорита.\n\n*Навігація:* з Сен-Жан-Кризостома наберіть висоту й перетніть річку на північ, пройдіть водоспад Монморансі на 2500 футів, далі вздовж острова Орлеан і північного берега повз Сент-Анн-де-Бопре. Рельєф круто здіймається від води понад 2500 футів: тримайтеся ближче до річки на 3500 футів. Аеропорт Шарлевуа стоїть на височині над Ла-Мальбе; біля пагорбів можлива турбулентність."
+      }
+    },
+    {
+      "from": "CYML",
+      "to": "CYXK",
+      "via": [
+        {
+          "name": {
+            "en": "Tadoussac and the Saguenay Fjord",
+            "uk": "Тадуссак і фіорд Саґне"
+          },
+          "lat": 48.14,
+          "lon": -69.71
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 9 — Whales below.** At Tadoussac the dark Saguenay fjord meets the St. Lawrence, cold deep water rises from the bottom, and whales come in summer to feed. Tadoussac was one of the first European trading posts in Canada, founded around 1600 for the fur trade. Claire circles the mouth of the fjord and spots the white backs of belugas.\n\nHere she leaves the north shore and crosses the estuary, now so wide that it tastes of salt, to Rimouski on the south side.\n\n*Navigation:* follow the north shore north-east from Charlevoix at 3,500 ft, staying beside the hills, to the mouth of the Saguenay at Tadoussac. Do not descend over the marine park: keep at least 2,000 ft. Then cross the estuary south-east to Rimouski — about 25 NM over cold water, so climb to 5,500 ft for gliding distance and wear a life jacket. Rimouski airport lies on the shore east of the town.",
+        "uk": "**Перегін 9 — Кити під крилом.** У Тадуссаку темний фіорд Саґне зустрічається зі Святим Лаврентієм, холодна глибинна вода піднімається з дна, і влітку сюди припливають годуватися кити. Тадуссак був одним із перших європейських торгових пунктів у Канаді — його заснували близько 1600 року для торгівлі хутром. Клер робить коло над гирлом фіорду й помічає білі спини білух.\n\nТут вона покидає північний берег і перетинає естуарій — тепер такий широкий, що вода в ньому солона, — до Римускі на південному боці.\n\n*Навігація:* ідіть від Шарлевуа північним берегом на північний схід на 3500 футів, обабіч пагорбів, до гирла Саґне біля Тадуссака. Над морським парком не знижуйтеся: не менше 2000 футів. Далі перетніть естуарій на південний схід до Римускі — близько 25 морських миль над холодною водою, тож наберіть 5500 футів, щоб мати запас планування, і вдягніть рятувальний жилет. Аеропорт Римускі — на березі на схід від міста."
+      }
+    },
+    {
+      "from": "CYXK",
+      "to": "CYME",
+      "via": [
+        {
+          "name": {
+            "en": "Pointe-au-Père Lighthouse",
+            "uk": "Маяк Пуент-о-Пер"
+          },
+          "lat": 48.5172,
+          "lon": -68.47
+        },
+        {
+          "airport": "CYYY",
+          "action": "low-pass",
+          "lat": 48.609,
+          "lon": -68.2076
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 10 — The lighthouse and the liner.** Just east of Rimouski stands the tall lighthouse of Pointe-au-Père. Offshore from it, on 29 May 1914, the liner *Empress of Ireland* sank after a collision in fog, with the loss of more than a thousand lives — one of the worst disasters in Canadian waters. The Rimouski children have put a letter in the bag addressed simply to the lighthouse keeper of long ago.\n\nClaire flies a low pass at Mont-Joli, the regional airport, and follows the shore to Matane, the gateway to the Gaspé.\n\n*Navigation:* depart Rimouski east along the shoreline, pass the Pointe-au-Père lighthouse at 2,000 ft, then fly a low pass at Mont-Joli. Continue along the coast past Sainte-Flavie and Métis at 2,500 ft, with the river on your left. Matane airport lies on the shore west of the town; expect wind off the water.",
+        "uk": "**Перегін 10 — Маяк і лайнер.** Одразу на схід від Римускі стоїть високий маяк Пуент-о-Пер. Навпроти нього, у річці, 29 травня 1914 року після зіткнення в тумані затонув лайнер *«Емпрес оф Айрленд»*; загинуло понад тисячу людей — це одна з найстрашніших катастроф у канадських водах. Діти з Римускі поклали в торбу лист, адресований просто «доглядачеві маяка з давніх часів».\n\nКлер проходить на малій висоті над регіональним аеропортом Мон-Жолі й іде берегом до Матана — воріт до Ґаспе.\n\n*Навігація:* вилітайте з Римускі на схід уздовж берега, пройдіть маяк Пуент-о-Пер на 2000 футів, тоді — на малій висоті над Мон-Жолі. Далі вздовж узбережжя повз Сент-Флаві та Метіс на 2500 футів, річка ліворуч. Аеропорт Матана — на березі на захід від міста; чекайте вітру з води."
+      }
+    },
+    {
+      "from": "CYME",
+      "to": "CYSZ",
+      "via": [
+        {
+          "name": {
+            "en": "Cap-Chat",
+            "uk": "Кап-Ша"
+          },
+          "lat": 49.1,
+          "lon": -66.69
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 11 — Edge of the mountains.** The coast of the Gaspé begins here: a single road squeezed between the river, now twenty-five miles wide and looking like the sea, and the steep wooded slopes of the Chic-Choc Mountains. Villages sit at the mouth of every stream. At Cap-Chat the hills are lined with wind turbines, and the rock that gave the cape its name — it looks a little like a sitting cat — stands at the shore.\n\nAt Sainte-Anne-des-Monts the smallest school on the route hands over eleven letters and a jar of homemade jam for the pilot.\n\n*Navigation:* a short, easy coastal leg: follow the shoreline north-east from Matane at 2,500 ft with the water on your left, past Cap-Chat and its wind farm (stay clear of the turbines). Sainte-Anne-des-Monts airport lies on the coastal plain just west of the town; paved runway about 1,200 m, often a crosswind from the river.",
+        "uk": "**Перегін 11 — Край гір.** Тут починається узбережжя Ґаспе: одна-єдина дорога, затиснута між річкою, що розлилася вже на двадцять п'ять миль і схожа на море, та стрімкими лісистими схилами гір Шік-Шок. У гирлі кожного струмка — село. Біля Кап-Ша пагорби вкриті вітряками, а скеля, що дала мисові назву, — вона трохи нагадує кота, що сидить, — стоїть просто на березі.\n\nУ Сент-Анн-де-Мон найменша школа маршруту передає одинадцять листів і банку домашнього варення для пілотки.\n\n*Навігація:* короткий легкий етап уздовж берега: від Матана на північний схід на 2500 футів, вода ліворуч, повз Кап-Ша та його вітрову електростанцію (тримайтеся подалі від вітряків). Аеропорт Сент-Анн-де-Мон — на прибережній рівнині одразу на захід від міста; бетонна смуга близько 1200 м, часто бічний вітер із річки."
+      }
+    },
+    {
+      "from": "CYSZ",
+      "to": "CYGP",
+      "via": [
+        {
+          "name": {
+            "en": "Forillon National Park",
+            "uk": "Національний парк Форійон"
+          },
+          "lat": 48.9,
+          "lon": -64.35,
+          "q": "Q1437338"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 12 — Land's end.** The longest coastal leg: the road and the shore curve east under the highest mountains in southern Quebec. Mont Jacques-Cartier and Mont Albert stand inland, often with snow on them into June. At the end of the peninsula the land rises to the cliffs of Forillon National Park, where the Gaspé ends in a sheer point above the Gulf of St. Lawrence.\n\nClaire rounds the cape and turns into Gaspé Bay. In July 1534 Jacques Cartier landed on its shore and raised a cross there, claiming the land for the King of France. Four centuries later, the town at the head of the bay waits for its mail.\n\n*Navigation:* follow the north coast of the peninsula east at 3,000 ft; the mountains rise steeply just inland, so stay over the shoreline. Round the cliffs of Forillon at 2,500 ft, then fly west up Gaspé Bay. Gaspé airport lies at the head of the bay west of the town, in a valley between hills.",
+        "uk": "**Перегін 12 — Край землі.** Найдовший прибережний етап: дорога й берег вигинаються на схід під найвищими горами південного Квебеку. Углибині стоять Мон-Жак-Картьє та Мон-Альбер, часто зі снігом аж до червня. На кінці півострова суходіл здіймається скелями національного парку Форійон, де Ґаспе закінчується урвистим мисом над затокою Святого Лаврентія.\n\nКлер огинає мис і повертає в бухту Ґаспе. У липні 1534 року на її березі висадився Жак Картьє й поставив хрест, оголосивши цю землю володінням французького короля. Через чотири століття містечко на вершині бухти чекає на свою пошту.\n\n*Навігація:* ідіть північним узбережжям півострова на схід на 3000 футів; одразу за берегом круто здіймаються гори, тож тримайтеся над береговою лінією. Обігніть скелі Форійона на 2500 футів і летіть на захід угору бухтою Ґаспе. Аеропорт Ґаспе — на вершині бухти, на захід від міста, у долині між пагорбами."
+      }
+    },
+    {
+      "from": "CYGP",
+      "to": "CYVB",
+      "via": [
+        {
+          "name": {
+            "en": "Percé Rock",
+            "uk": "Скеля Персе"
+          },
+          "lat": 48.5236,
+          "lon": -64.2069
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 13 — Delivery.** The last stamp. Claire flies south to Percé Rock, the great pierced limestone ship standing in the sea, with Bonaventure Island behind it — home to one of the largest northern gannet colonies in the world, white with birds all summer.\n\nThen west along the Baie des Chaleurs to Bonaventure, where the pen pals' school has come to the airfield in a yellow bus. The canvas bag that left Niagara with thirty letters now holds several hundred. The children open it on the apron, and the first letter out is the one from St. Catharines.\n\n*Navigation:* depart Gaspé south over the hills to the coast at Percé and pass the rock and Bonaventure Island at 2,000 ft, staying clear of the bird sanctuary. Then follow the south coast of the peninsula west along the Baie des Chaleurs at 2,500 ft. Bonaventure airport lies on the coastal plain near the town; long paved runway.",
+        "uk": "**Перегін 13 — Доставка.** Останній штемпель. Клер летить на південь до скелі Персе — величезного проламаного вапнякового корабля посеред моря, — за якою видно острів Бонавентюр: тут одна з найбільших у світі колоній північних олуш, і все літо він білий від птахів.\n\nДалі на захід уздовж затоки Шалер до Бонавентюра, де школа друзів по листуванню приїхала на летовище жовтим автобусом. Полотняна торба, що вирушила з Ніагари з тридцятьма листами, тепер уміщає кілька сотень. Діти відкривають її просто на пероні, і першим дістають лист із Сент-Катерінса.\n\n*Навігація:* вилітайте з Ґаспе на південь над пагорбами до узбережжя біля Персе й пройдіть скелю та острів Бонавентюр на 2000 футів, оминаючи пташиний заповідник. Далі південним берегом півострова на захід уздовж затоки Шалер на 2500 футів. Аеропорт Бонавентюра — на прибережній рівнині біля міста; довга бетонна смуга."
+      }
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,242 @@
+{
+  "id": "world-vfr-ve",
+  "countries": ["VE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Venezuela: In Search of the Lost World",
+    "uk": "Венесуела: У пошуках Загубленого світу"
+  },
+  "summary": {
+    "en": "A small documentary crew flies across Venezuela to film the story of Jimmie Angel, the bush pilot who put the world's highest waterfall on the map. Thirteen legs from the dunes of Coro along the Caribbean coast, through the Orinoco delta to Ciudad Bolívar, and up among the tepuis of the Gran Sabana to the foot of Mount Roraima.",
+    "uk": "Невелика знімальна група летить через усю Венесуелу, щоб зняти фільм про Джиммі Ейнджела — пілота-бродягу, який наніс на карту найвищий водоспад світу. Тринадцять етапів — від дюн Коро вздовж Карибського узбережжя, через дельту Ориноко до Сьюдад-Болівара й угору, між тепуї Гран-Сабани, до підніжжя гори Рорайма."
+  },
+  "story": {
+    "en": "Elena Rojas has made documentaries about rivers, birds and fishermen, but the film she has wanted to make since childhood is about a waterfall. On 16 November 1933 an American pilot named Jimmie Angel, flying over the Guiana Highlands in search of a legendary river of gold, saw water falling from the edge of a table mountain for almost a kilometre. Nobody believed him at first. In October 1937 he came back with his wife Marie and two companions, Gustavo Heny and Miguel Delgado, and landed his Flamingo monoplane *El Río Caroní* on top of Auyán-tepui. The wheels sank into the bog, the aircraft never flew again, and the four of them walked down the mountain through the forest for eleven days. The falls carry his name to this day.\n\nElena wants to tell the story the way Angel saw it — from the air. Her crew is small: Tomás, a cameraman who gets airsick but never stops filming, and Andrés, a bush pilot from Ciudad Bolívar who has flown the Gran Sabana for twenty years and lends them his four-seater with a camera port in the rear window.\n\nThe film needs more than the waterfall, Elena says: it needs the whole road to it. So they start far in the west, among the sand dunes of Coro, and follow the Caribbean coast past the cloud forests of Henri Pittier, the green wall of the Ávila above Caracas, the islands of the east and the peninsula where Columbus first saw the mainland of the Americas. Then south over the endless channels of the Orinoco delta to Ciudad Bolívar, where Angel's aircraft now stands, restored, in front of the airport.\n\nThe last chapters belong to the tepuis: Auyán-tepui and its great waterfall, the savannas of the Pemón people and the cliffs of Roraima, the mountain that inspired *The Lost World*. Each leg is a scene of the film. Fly them in order, and keep the camera rolling.",
+    "uk": "Олена Рохас знімала документальні фільми про річки, птахів і рибалок, але фільм, про який вона мріє з дитинства, — про водоспад. 16 листопада 1933 року американський пілот Джиммі Ейнджел, пролітаючи над Гвіанським нагір'ям у пошуках легендарної золотої річки, побачив, як із краю столової гори майже на кілометр униз падає вода. Спершу йому ніхто не повірив. У жовтні 1937 року він повернувся з дружиною Марі й двома супутниками, Густаво Ені та Мігелем Дельгадо, і посадив свій моноплан «Фламінго» на ім'я *El Río Caroní* на вершині Ауян-тепуї. Колеса загрузли в болоті, літак більше ніколи не злетів, і всі четверо одинадцять днів спускалися з гори пішки крізь ліс. Водоспад досі носить його ім'я.\n\nОлена хоче розповісти цю історію так, як її бачив Ейнджел, — з повітря. Група в неї невелика: оператор Томас, якого заколисує в польоті, але який ніколи не перестає знімати, і Андрес, пілот-бродяга із Сьюдад-Болівара, що двадцять років літає над Гран-Сабаною і позичає їм свій чотиримісник із віконцем для камери в задньому склі.\n\nФільмові потрібен не лише водоспад, каже Олена, — йому потрібна вся дорога до нього. Тож вони починають далеко на заході, серед піщаних дюн Коро, і йдуть уздовж Карибського узбережжя: повз хмарні ліси Анрі Пітьє, зелену стіну Авіли над Каракасом, острови сходу й півострів, де Колумб уперше побачив материк Америки. Потім на південь — над нескінченними протоками дельти Ориноко до Сьюдад-Болівара, де нині стоїть відреставрований літак Ейнджела, просто перед аеропортом.\n\nОстанні розділи належать тепуї: Ауян-тепуї з його великим водоспадом, саванам народу пемон і скелям Рорайми — гори, що надихнула «Загублений світ». Кожен етап — сцена фільму. Пролетіть їх по черзі й не вимикайте камеру."
+  },
+  "legs": [
+    {
+      "from": "SVJC",
+      "to": "SVHH",
+      "via": [
+        {
+          "name": {
+            "en": "Médanos de Coro National Park",
+            "uk": "Національний парк Меданос-де-Коро"
+          },
+          "lat": 11.6064,
+          "lon": -69.7376,
+          "q": "Q1244809"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Sand.** Elena's opening shot is not jungle at all: it is a desert. The Paraguaná peninsula hangs from the mainland by a narrow isthmus, and on that isthmus the trade winds pile up the Médanos de Coro, real sand dunes that wander a few metres every year. Just beyond them lies Coro, one of the oldest towns of Venezuela, whose colonial centre with its port of La Vela has been a World Heritage Site since 1993.\n\nTomás films the dunes with the low morning sun throwing long shadows, and then Andrés turns south towards the green hills of the Sierra de San Luis.\n\n*Navigation:* depart Las Piedras and fly south along the Paraguaná peninsula to the isthmus, then follow the dunes of Médanos de Coro, keeping clear of the Coro control zone and at least 1,500 ft above the town. Continue south over dry scrubland into the hills of the Sierra de San Luis. Cruise 4,500 ft; the hills rise to over 4,000 ft. Churuguara has a paved runway on a ridge-top plateau at about 3,000 ft elevation.",
+        "uk": "**Сцена 1 — Пісок.** Перший кадр Олени — зовсім не джунглі, а пустеля. Півострів Парагуана тримається за материк вузьким перешийком, і саме там пасати насипають Меданос-де-Коро — справжні піщані дюни, що щороку мандрують на кілька метрів. Одразу за ними лежить Коро, одне з найстаріших міст Венесуели, чий колоніальний центр разом із портом Ла-Вела з 1993 року належить до світової спадщини.\n\nТомас знімає дюни, на які низьке ранкове сонце кидає довгі тіні, а тоді Андрес повертає на південь, до зелених пагорбів Сьєрра-де-Сан-Луїс.\n\n*Навігація:* злетівши з Лас-П'єдраса, ідіть на південь уздовж півострова Парагуана до перешийка, далі над дюнами Меданос-де-Коро, оминаючи контрольовану зону Коро й тримаючись щонайменше 1500 футів над містом. Потім на південь над сухими чагарниками в пагорби Сьєрра-де-Сан-Луїс. Крейсерська висота 4500 футів, пагорби вищі за 4000. У Чуругуарі бетонна смуга на плато на вершині хребта, на висоті близько 3000 футів."
+      }
+    },
+    {
+      "from": "SVHH",
+      "to": "SVPC",
+      "via": [
+        {
+          "name": { "en": "Morrocoy National Park", "uk": "Національний парк Морокой" },
+          "lat": 10.856,
+          "lon": -68.306,
+          "q": "Q3896391"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The turquoise keys.** Andrés tells the crew how Jimmie Angel learned his trade: as a barnstormer and a hired pilot in the 1920s, flying anything for anyone, until a stranger's story of a river of gold brought him to Venezuela. Elena records it as a voice-over while they descend from the hills to the coast.\n\nAhead lies Morrocoy, a national park of mangrove channels and small sandy keys scattered across a shallow, impossibly blue bay. Tomás leans out of the camera port and asks for one more turn, and then another.\n\n*Navigation:* descend east from the Sierra de San Luis towards the coast at Tucacas, then fly along the shore over the keys and mangroves of Morrocoy National Park at 2,000 ft. Follow the coast south-east past Boca de Aroa towards Puerto Cabello, with the mountains of the Cordillera de la Costa rising ahead. Contact Puerto Cabello tower early; the airport lies on the coast just west of the port, with high ground to the south.",
+        "uk": "**Сцена 2 — Бірюзові острівці.** Андрес розповідає групі, як Джиммі Ейнджел опанував ремесло: у 1920-х він був повітряним акробатом і найманим пілотом, літав на чому завгодно й для кого завгодно, аж поки чужа розповідь про золоту річку не привела його до Венесуели. Олена записує це як закадровий текст, поки вони спускаються з пагорбів до моря.\n\nПопереду — Морокой, національний парк мангрових проток і маленьких піщаних острівців, розсипаних по мілкій, неймовірно синій затоці. Томас висовується з віконця для камери й просить іще одне коло, а потім іще одне.\n\n*Навігація:* знижуйтеся на схід від Сьєрра-де-Сан-Луїс до узбережжя біля Тукакаса, потім над острівцями й манграми національного парку Морокой на висоті 2000 футів. Далі вздовж берега на південний схід повз Бока-де-Ароа до Пуерто-Кабельйо; попереду здіймаються гори Прибережної Кордильєри. Завчасно виходьте на зв'язок із вежею Пуерто-Кабельйо; аеропорт лежить на березі одразу на захід від порту, на півдні — високі гори."
+      }
+    },
+    {
+      "from": "SVPC",
+      "to": "SVHG",
+      "via": [
+        {
+          "name": { "en": "Henri Pittier National Park", "uk": "Національний парк Анрі Пітьє" },
+          "lat": 10.38,
+          "lon": -67.619,
+          "q": "Q1035333"
+        },
+        {
+          "name": { "en": "El Ávila National Park", "uk": "Національний парк Ель-Авіла" },
+          "lat": 10.5333,
+          "lon": -66.8667,
+          "q": "Q19966843"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The green wall.** East of Puerto Cabello the Cordillera de la Costa drops straight into the Caribbean. Henri Pittier, created in 1937 as Venezuela's first national park and named after the Swiss botanist who studied these forests, covers the mountains with cloud forest from the beaches to the ridges; on clear days the bays of Choroní and Ocumare look like green fjords.\n\nFurther east the Ávila stands between Caracas and the sea, a single long mountain wall rising to more than 2,700 m. Elena wants it filmed from the sea side, the city hidden behind it, as Angel would have seen it arriving by ship.\n\n*Navigation:* fly east along the coast at 3,500 ft, staying offshore of the mountain slopes of Henri Pittier, then continue along the shore past La Guaira and the north face of the Ávila. Remain clear of the Caracas (Maiquetía) control zone or follow ATC instructions exactly. Beyond Cabo Codera turn south-east over the coast of Barlovento. Higuerote is a paved coastal strip in flat cacao country close to the sea.",
+        "uk": "**Сцена 3 — Зелена стіна.** На схід від Пуерто-Кабельйо Прибережна Кордильєра обривається просто в Карибське море. Національний парк Анрі Пітьє, створений 1937 року як перший у Венесуелі й названий на честь швейцарського ботаніка, що досліджував ці ліси, вкриває гори хмарним лісом від пляжів до хребтів; ясного дня затоки Чороні й Окумаре схожі на зелені фіорди.\n\nДалі на схід між Каракасом і морем стоїть Авіла — одна довга гірська стіна, що здіймається понад 2700 м. Олена хоче зняти її з боку моря, з містом, захованим за горою, — так, як бачив би її Ейнджел, припливаючи кораблем.\n\n*Навігація:* на схід уздовж узбережжя на висоті 3500 футів, тримаючись над морем, подалі від гірських схилів Анрі Пітьє, далі вздовж берега повз Ла-Гуайру й північну стіну Авіли. Не заходьте в контрольовану зону Каракаса (Майкетія) або точно виконуйте вказівки диспетчера. За мисом Кодера поверніть на південний схід над узбережжям Барловенто. Іґероте — бетонна приморська смуга серед рівнинних какаових плантацій."
+      }
+    },
+    {
+      "from": "SVHG",
+      "to": "SVBC",
+      "via": [
+        {
+          "name": { "en": "La Tortuga Island", "uk": "Острів Ла-Тортуга" },
+          "lat": 10.9317,
+          "lon": -65.3081,
+          "q": "Q130348"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The empty island.** Barlovento smells of cacao, and Andrés buys a bar of local chocolate for the long leg over the water. Elena wants a shot of the sea with nothing in it but light, and La Tortuga gives her exactly that: a low, flat, almost uninhabited island of white sand, salt flats and reefs, about 50 NM from the mainland. Only fishermen camp here for a few weeks of the year.\n\nTomás films the island's long white edge from 1,500 ft, then the coast returns ahead: the mountains behind Barcelona and Puerto La Cruz.\n\n*Navigation:* leave Higuerote to the north-east, cross the open sea to La Tortuga and fly along its south shore at 1,500–2,500 ft. Wear life jackets and check fuel and weather before leaving the coast: this leg has about 90 NM over water. From the island turn south-east to Barcelona; contact the tower early. General José Antonio Anzoátegui International lies on the plain between Barcelona and the coast.",
+        "uk": "**Сцена 4 — Порожній острів.** Барловенто пахне какао, і Андрес купує плитку місцевого шоколаду на довгий перегін над водою. Олені потрібен кадр моря, де немає нічого, крім світла, і Ла-Тортуга дає саме це: низький, плаский, майже безлюдний острів білого піску, соляних озер і рифів, приблизно за 50 миль від материка. Лише рибалки ставлять тут табори на кілька тижнів на рік.\n\nТомас знімає довгий білий берег острова з висоти 1500 футів, а попереду знову з'являється узбережжя — гори за Барселоною й Пуерто-ла-Крусом.\n\n*Навігація:* вилітайте з Іґероте на північний схід, перетніть відкрите море до Ла-Тортуги й пройдіть уздовж її південного берега на висоті 1500–2500 футів. Одягніть рятувальні жилети й перевірте пальне та погоду, перш ніж залишати берег: на цьому етапі близько 90 миль над водою. Від острова поверніть на південний схід до Барселони й завчасно виходьте на зв'язок із вежею. Міжнародний аеропорт імені генерала Хосе Антоніо Ансоатегі лежить на рівнині між Барселоною та морем."
+      }
+    },
+    {
+      "from": "SVBC",
+      "to": "SVIE",
+      "via": [
+        {
+          "name": { "en": "Mochima National Park", "uk": "Національний парк Мочіма" },
+          "lat": 10.3464,
+          "lon": -64.3407,
+          "q": "Q3364421"
+        },
+        { "airport": "SVCU", "action": "low-pass", "lat": 10.4492, "lon": -64.1322 }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — Islands like scattered stones.** East of Barcelona the coastal mountains break into the sea as dozens of red and green islands: Mochima National Park, where narrow bays cut deep into the hills and dolphins follow the fishing boats. Tomás calls it the most beautiful coast he has ever filmed; Elena reminds him he says that every day.\n\nThen Cumaná, one of the oldest Spanish towns in South America and the birthplace of Antonio José de Sucre, after whom its airport is named. A low pass, and out across the Gulf of Cariaco to the little island of Coche, between the mainland and Margarita.\n\n*Navigation:* fly east along the coast at 2,500 ft over the islands and bays of Mochima, then make a low pass over Cumaná's airport at the mouth of the Manzanares river (ask the tower). Turn north-east across the water to Isla de Coche, about 20 NM. Coche's paved runway lies on a flat, dry island; the trade wind is usually strong and steady from the east.",
+        "uk": "**Сцена 5 — Острови, наче розкидані камінці.** На схід від Барселони прибережні гори обриваються в море десятками червоних і зелених островів: це національний парк Мочіма, де вузькі затоки глибоко врізаються в пагорби, а дельфіни супроводжують рибальські човни. Томас каже, що це найгарніше узбережжя, яке він будь-коли знімав; Олена нагадує, що він каже так щодня.\n\nДалі Кумана — одне з найстаріших іспанських міст Південної Америки й батьківщина Антоніо Хосе де Сукре, на честь якого названо аеропорт. Низький прохід — і через затоку Каріако до маленького острова Коче між материком і Маргаритою.\n\n*Навігація:* на схід уздовж узбережжя на висоті 2500 футів над островами й затоками Мочіми, потім низький прохід над аеропортом Кумани в гирлі річки Мансанарес (запитайте дозволу у вежі). Далі на північний схід через воду до острова Коче, близько 20 миль. Бетонна смуга Коче лежить на пласкому сухому острові; пасат зазвичай сильний і рівний зі сходу."
+      }
+    },
+    {
+      "from": "SVIE",
+      "to": "SVGI",
+      "via": [
+        {
+          "name": { "en": "Margarita Island", "uk": "Острів Маргарита" },
+          "lat": 10.9869,
+          "lon": -63.9356,
+          "q": "Q334738"
+        },
+        { "airport": "SVCP", "action": "low-pass", "lat": 10.66, "lon": -63.2614 }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The first mainland.** Margarita, the Pearl of the Caribbean, was named for the pearl beds that made it famous in the sixteenth century. Andrés circles its southern shore and then heads east along the mountainous Paria peninsula, a long finger of cloud forest pointing at Trinidad.\n\nElena reads from her notes: in August 1498, on his third voyage, Christopher Columbus sailed into the Gulf of Paria and landed on this peninsula, the first time Europeans set foot on the mainland of the Americas. Columbus believed it was just another island until he saw the vast amount of fresh water pouring out of the Orinoco.\n\n*Navigation:* fly north from Coche to the south coast of Margarita, then turn east across the water to the mainland at Carúpano and make a low pass over its airport. Continue east along the north coast of the Paria peninsula, keeping offshore of the mountains, which rise to over 3,500 ft. Cruise 3,000 ft. Güiria lies on the south side of the peninsula on the Gulf of Paria; the runway is long and paved.",
+        "uk": "**Сцена 6 — Перший материк.** Маргариту, «перлину Карибів», назвали на честь перлових мілин, що прославили її в XVI столітті. Андрес кружляє над її південним берегом, а тоді бере курс на схід уздовж гористого півострова Парія — довгого пальця хмарного лісу, що вказує на Тринідад.\n\nОлена читає з нотаток: у серпні 1498 року під час третьої подорожі Христофор Колумб увійшов у затоку Парія й висадився на цьому півострові — так європейці вперше ступили на материк Америки. Колумб вважав його черговим островом, аж поки не побачив, скільки прісної води виносить Ориноко.\n\n*Навігація:* з Коче на північ до південного берега Маргарити, потім на схід через воду до материка біля Карупано й низький прохід над його аеропортом. Далі на схід уздовж північного берега півострова Парія, тримаючись над морем, подалі від гір вище 3500 футів. Крейсерська висота 3000 футів. Гуїрія лежить на південному боці півострова, на березі затоки Парія; смуга довга й бетонна."
+      }
+    },
+    {
+      "from": "SVGI",
+      "to": "SVTC",
+      "via": [{ "airport": "SVPE", "action": "low-pass", "lat": 9.9786, "lon": -62.2311 }],
+      "briefing": {
+        "en": "**Scene 7 — A thousand channels.** South of the Gulf of Paria the land dissolves. The Orinoco, one of the largest rivers on Earth, reaches the Atlantic through a delta of countless channels, mangroves and palm swamps the size of a small country. The Warao, the people of the delta, have lived here for thousands of years in houses on stilts above the water, travelling by canoe.\n\nElena films without speaking: brown water, green forest, silver channels to the horizon. Andrés flies a low pass over the strip at Pedernales, at the edge of the delta, and then follows the Caño Mánamo to Tucupita.\n\n*Navigation:* cross the Gulf of Paria south-west from Güiria, about 35 NM over water, staying within Venezuelan airspace, and make a low pass over Pedernales on the delta shore. Then follow the wide Caño Mánamo channel south-west to Tucupita. Cruise 2,000 ft. There are no roads and few landmarks except the river channels: keep a careful heading. Tucupita's paved runway lies beside the town on the channel bank.",
+        "uk": "**Сцена 7 — Тисяча проток.** На південь від затоки Парія суходіл розчиняється. Ориноко, одна з найбільших річок Землі, впадає в Атлантику через дельту з незліченних проток, мангрів і пальмових боліт завбільшки з невелику країну. Варао, народ дельти, живуть тут тисячі років у будинках на палях над водою й пересуваються на каное.\n\nОлена знімає мовчки: коричнева вода, зелений ліс, срібні протоки до самого обрію. Андрес проходить низько над смугою Педерналеса на краю дельти, а потім іде вздовж протоки Каньо-Манамо до Тукупіти.\n\n*Навігація:* перетніть затоку Парія на південний захід від Гуїрії — близько 35 миль над водою, не залишаючи повітряного простору Венесуели, — і пройдіть низько над Педерналесом на березі дельти. Далі вздовж широкої протоки Каньо-Манамо на південний захід до Тукупіти. Крейсерська висота 2000 футів. Доріг і орієнтирів, окрім проток, немає: ретельно тримайте курс. Бетонна смуга Тукупіти лежить біля міста на березі протоки."
+      }
+    },
+    {
+      "from": "SVTC",
+      "to": "SVCB",
+      "via": [
+        {
+          "name": { "en": "Caruachi Dam", "uk": "ГЕС Каруачі" },
+          "lat": 8.1602,
+          "lon": -62.7982,
+          "q": "Q668922"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Angel's aircraft.** Now the story turns inland, up the Orinoco, the river that Angel followed into Guayana. Where the dark water of the Caroní meets the brown Orinoco at Ciudad Guayana, the two rivers run side by side for miles without mixing. Upstream the Caroní is a staircase of dams; Caruachi is the first one above the city.\n\nAt Ciudad Bolívar, the old town of Angostura on a narrow stretch of the Orinoco, Elena finally gets the shot she came for: the little silver Flamingo *El Río Caroní*, recovered from the top of Auyán-tepui decades after the landing, restored and now displayed in front of the airport. Andrés, who has landed here a thousand times, takes off his cap.\n\n*Navigation:* fly south-west from Tucupita across the Orinoco and over the savanna to the Caroní, keeping clear of the Puerto Ordaz control zone, and pass over the Caruachi dam on the river. Then turn west along the south bank of the Orinoco to Ciudad Bolívar. Cruise 3,000 ft. Ciudad Bolívar's airport lies inside the city on its south side; contact the tower early.",
+        "uk": "**Сцена 8 — Літак Ейнджела.** Тепер історія повертає вглиб країни, угору по Ориноко — річці, якою Ейнджел дістався Гвіани. Там, де темна вода Карони зустрічається з коричневою Ориноко біля Сьюдад-Гуаяни, дві річки милями течуть поряд, не змішуючись. Вище за течією Карони — сходи гребель; Каруачі — перша над містом.\n\nУ Сьюдад-Боліварі, старій Ангостурі на вузькому плесі Ориноко, Олена нарешті знімає кадр, заради якого приїхала: маленький срібний «Фламінго» *El Río Caroní*, знятий з вершини Ауян-тепуї через десятиліття після посадки, відреставрований і виставлений нині перед аеропортом. Андрес, який сідав тут тисячу разів, знімає кашкет.\n\n*Навігація:* на південний захід від Тукупіти через Ориноко й над саваною до Карони, оминаючи контрольовану зону Пуерто-Ордаса; пройдіть над греблею Каруачі на річці. Потім на захід уздовж південного берега Ориноко до Сьюдад-Болівара. Крейсерська висота 3000 футів. Аеропорт Сьюдад-Болівара лежить у самому місті, з південного боку; завчасно виходьте на зв'язок із вежею."
+      }
+    },
+    {
+      "from": "SVCB",
+      "to": "XSV0003",
+      "via": [
+        {
+          "name": { "en": "Guri Dam", "uk": "ГЕС Гурі" },
+          "lat": 7.7656,
+          "lon": -63.0003,
+          "q": "Q143529"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The inland sea.** South of Ciudad Bolívar the road ends quickly and the bush begins. The Guri dam on the Caroní holds back one of the largest reservoirs in South America, an inland sea with drowned forests and islands that were once hilltops; its power station is among the largest hydroelectric plants in the world. Tomás films the spillway from the side, a white staircase of water.\n\nBeyond the lake lies La Paragua, a river town where the boats of gold miners and fishermen come and go. Andrés says it is the last place where you can buy a cold drink before the Gran Sabana.\n\n*Navigation:* fly south-east from Ciudad Bolívar over savanna and low hills to the Guri dam and pass beside it at 3,000 ft, keeping clear of any restricted area around the power station. Then follow the western shore of the reservoir south to the Paragua river and La Paragua. Cruise 3,000 ft. La Paragua has a short paved runway beside the town on the river; watch for birds.",
+        "uk": "**Сцена 9 — Внутрішнє море.** На південь від Сьюдад-Болівара дорога швидко закінчується й починається глушина. Гребля Гурі на Карони стримує одне з найбільших водосховищ Південної Америки — внутрішнє море з затопленими лісами й островами, що колись були вершинами пагорбів; її електростанція — одна з найбільших ГЕС у світі. Томас знімає водоскид збоку — білі сходи з води.\n\nЗа озером лежить Ла-Парагуа — річкове містечко, куди припливають і звідки відпливають човни золотошукачів і рибалок. Андрес каже, що це останнє місце, де можна купити холодний напій перед Гран-Сабаною.\n\n*Навігація:* на південний схід від Сьюдад-Болівара над саваною й низькими пагорбами до греблі Гурі; пройдіть збоку від неї на висоті 3000 футів, оминаючи заборонені зони довкола електростанції. Далі вздовж західного берега водосховища на південь до річки Парагуа й Ла-Парагуа. Крейсерська висота 3000 футів. У Ла-Парагуа коротка бетонна смуга біля містечка на річці; стережіться птахів."
+      }
+    },
+    {
+      "from": "XSV0003",
+      "to": "SVUM",
+      "via": [
+        {
+          "name": { "en": "Auyán-tepui", "uk": "Ауян-тепуї" },
+          "lat": 5.9009,
+          "lon": -62.55,
+          "q": "Q126063"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The table mountain.** South-east of La Paragua the forest rises in steps, and then Auyán-tepui appears: a sandstone mesa about 700 km² in area, its walls falling sheer for hundreds of metres, its flat top often hidden in cloud. Somewhere on that summit, in October 1937, Jimmie Angel's wheels sank into the bog. In the 1930s nobody had landed on a tepui, and nobody knew whether the top was firm ground or swamp.\n\nAndrés flies along the western wall, well clear of the cliffs, while Tomás films waterfalls pouring from the rim. Then they land at Urimán, a Pemón village south of the mountain, where they will hire a guide.\n\n*Navigation:* fly south-east over forest towards Auyán-tepui and pass along its western wall, never over the top, keeping at least 2 NM from the cliffs and staying out of cloud. Cruise 8,500 ft; the summit rises to about 8,000 ft and is often in cloud by late morning. Continue south past the mountain to Urimán, a short unpaved strip by the Caroní river. Expect turbulence near the walls.",
+        "uk": "**Сцена 10 — Столова гора.** На південний схід від Ла-Парагуа ліс здіймається уступами, і тоді з'являється Ауян-тепуї — пісковикова столова гора площею близько 700 км², її стіни на сотні метрів обриваються прямовисно вниз, а пласка вершина часто захована в хмарах. Десь на цій вершині в жовтні 1937 року колеса Джиммі Ейнджела загрузли в болоті. У 1930-х ще ніхто не сідав на тепуї, і ніхто не знав, тверда там земля чи драговина.\n\nАндрес летить уздовж західної стіни, тримаючись подалі від скель, а Томас знімає водоспади, що падають із краю. Потім вони сідають в Уримані — селі пемонів на південь від гори, де наймуть провідника.\n\n*Навігація:* на південний схід над лісом до Ауян-тепуї й уздовж його західної стіни — ніколи не над вершиною, щонайменше за 2 милі від скель і поза хмарами. Крейсерська висота 8500 футів: вершина сягає близько 8000 футів і до пізнього ранку зазвичай уже в хмарах. Далі на південь повз гору до Уримана — короткої ґрунтової смуги біля річки Карони. Поблизу стін чекайте турбулентності."
+      }
+    },
+    {
+      "from": "SVUM",
+      "to": "SVCN",
+      "via": [
+        {
+          "name": { "en": "Angel Falls", "uk": "Водоспад Анхель" },
+          "lat": 5.9701,
+          "lon": -62.5362,
+          "q": "Q80299"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 11 — Kerepakupai Merú.** This is the scene the whole film has been waiting for. Their Pemón guide calls the waterfall Kerepakupai Merú, and it drops from the edge of Auyán-tepui into the Devil's Canyon for 979 m, the highest uninterrupted waterfall in the world, so high that in the dry season the water turns to mist before it reaches the bottom.\n\nAndrés flies into the canyon early in the morning, before the clouds close over it, and Tomás films the falls exactly as Angel must have seen them in 1933. Nobody in the aircraft says a word. Then they follow the Carrao river out to Canaima and its lagoon, where pink-tinted water falls over a row of cascades in front of the beach.\n\n*Navigation:* fly north from Urimán into the Devil's Canyon (Cañón del Diablo) on the north side of Auyán-tepui and pass the falls at a safe distance from the walls. Plan for the early morning: the canyon fills with cloud quickly, and you must always have room to turn around. Exit north along the Carrao river to Canaima. Cruise 6,500 ft, descending over the lagoon. Canaima's runway is long and paved, close to the lagoon and the camp.",
+        "uk": "**Сцена 11 — Керепакупай-Меру.** Цієї сцени чекав увесь фільм. Провідник-пемон називає водоспад Керепакупай-Меру, і він падає з краю Ауян-тепуї в Чортів каньйон на 979 м — це найвищий суцільний водоспад світу, такий високий, що в сухий сезон вода перетворюється на туман, не долетівши до дна.\n\nАндрес залітає в каньйон рано-вранці, поки над ним не зімкнулися хмари, і Томас знімає водоспад точно таким, яким Ейнджел мусив побачити його 1933 року. У літаку ніхто не мовить ані слова. Потім вони йдуть уздовж річки Каррао до Канайми та її лагуни, де вода рожевого відтінку спадає рядом каскадів просто перед пляжем.\n\n*Навігація:* з Уримана на північ у Чортів каньйон (Каньйон-дель-Д'ябло) на північному боці Ауян-тепуї; минайте водоспад на безпечній відстані від стін. Плануйте політ на ранок: каньйон швидко заповнюється хмарами, і завжди треба мати місце для розвороту. Виходьте на північ уздовж річки Каррао до Канайми. Крейсерська висота 6500 футів, зниження над лагуною. Смуга Канайми довга й бетонна, поруч із лагуною й табором."
+      }
+    },
+    {
+      "from": "SVCN",
+      "to": "SVPP",
+      "via": [
+        {
+          "name": { "en": "Ptarí-tepui", "uk": "Птарі-тепуї" },
+          "lat": 5.7669,
+          "lon": -61.8107,
+          "q": "Q2319097"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 12 — The great savanna.** Canaima National Park, a World Heritage Site since 1994, is larger than many countries, and its eastern half is the Gran Sabana: a high, rolling grassland dotted with palm groves, rivers of tea-coloured water and dozens of tepuis standing alone like islands. Elena wants the transition on film — from the forests of the Caroní to the open savanna.\n\nThey fly east past Ptarí-tepui and its neighbours, a row of table mountains with clouds pouring over their edges like water, and land at Luepa on the plateau, where the only road through the Gran Sabana crosses the grassland.\n\n*Navigation:* fly east-south-east from Canaima over forested hills, passing beside Ptarí-tepui and the neighbouring tepuis, never over their summits, which rise to about 8,000 ft. Cruise 7,500 ft below the cloud base, staying well clear of the walls. The forest gives way to open savanna on the plateau, at about 4,500 ft. Luepa has a paved runway on the open plateau near the Troncal 10 road.",
+        "uk": "**Сцена 12 — Велика савана.** Національний парк Канайма, з 1994 року — об'єкт світової спадщини, більший за багато країн, а його східна половина — це Гран-Сабана: високий хвилястий степ із гаями пальм, річками кольору чаю й десятками тепуї, що стоять поодинці, наче острови. Олена хоче зняти перехід — від лісів Карони до відкритої савани.\n\nВони летять на схід повз Птарі-тепуї та його сусідів — низку столових гір, з країв яких, мов вода, переливаються хмари, — і сідають у Луепі на плато, де саваною тягнеться єдина дорога через Гран-Сабану.\n\n*Навігація:* на схід-південний схід від Канайми над лісистими пагорбами, минаючи збоку Птарі-тепуї та сусідні тепуї, ніколи не над їхніми вершинами, що сягають близько 8000 футів. Крейсерська висота 7500 футів, під нижньою межею хмар, подалі від стін. Ліс переходить у відкриту савану на плато, на висоті близько 4500 футів. У Луепі бетонна смуга на відкритому плато біля траси Troncal 10."
+      }
+    },
+    {
+      "from": "SVPP",
+      "to": "SVSE",
+      "via": [
+        {
+          "name": { "en": "Kukenán Falls", "uk": "Водоспад Кукенан" },
+          "lat": 5.1967,
+          "lon": -60.8145,
+          "q": "Q2097111"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 13 — The Lost World.** The final scene. South-east across the Gran Sabana two great tepuis stand side by side on the horizon: Kukenán, with its long waterfall pouring from the rim, and Roraima, whose summit is shared by Venezuela, Brazil and Guyana. Roraima inspired Arthur Conan Doyle's novel *The Lost World* in 1912, a story of explorers finding a plateau where dinosaurs still lived.\n\nElena asks Andrés to fly slowly along the wall of Kukenán while she records the last lines of the film: about a pilot who went looking for gold and found something better. Then they land at Santa Elena de Uairén near the Brazilian border, and Tomás finally puts the camera down.\n\n*Navigation:* fly south-east from Luepa over the open savanna, following the Troncal 10 road part of the way, towards Kukenán-tepui. Pass beside its western wall and the Kukenán Falls at a safe distance, never over the summit, which rises to over 8,000 ft. Cruise 7,500 ft. Then turn south-west to Santa Elena de Uairén, a paved runway at about 2,800 ft elevation close to the town.",
+        "uk": "**Сцена 13 — Загублений світ.** Фінальна сцена. На південний схід через Гран-Сабану на обрії поруч стоять два великі тепуї: Кукенан із довгим водоспадом, що падає з краю, і Рорайма, вершину якої ділять Венесуела, Бразилія й Гаяна. Рорайма надихнула Артура Конан Дойла на роман «Загублений світ» 1912 року — історію дослідників, які знайшли плато, де досі живуть динозаври.\n\nОлена просить Андреса повільно пройти вздовж стіни Кукенану, поки вона записує останні рядки фільму — про пілота, який шукав золото, а знайшов щось краще. Потім вони сідають у Санта-Елені-де-Уайрен біля бразильського кордону, і Томас нарешті відкладає камеру.\n\n*Навігація:* на південний схід від Луепи над відкритою саваною, частину шляху вздовж траси Troncal 10, до Кукенан-тепуї. Минайте збоку його західну стіну й водоспад Кукенан на безпечній відстані, ніколи не над вершиною, що сягає понад 8000 футів. Крейсерська висота 7500 футів. Потім поверніть на південний захід до Санта-Елени-де-Уайрен — бетонної смуги на висоті близько 2800 футів неподалік міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jimmie_Angel",
+    "https://en.wikipedia.org/wiki/Angel_Falls",
+    "https://en.wikipedia.org/wiki/Metal_Aircraft_Flamingo",
+    "https://jimmieangel.org/landing-el-rio-caroni-1937-on-auyantepui/",
+    "https://en.wikipedia.org/wiki/Henri_Pittier_National_Park",
+    "https://whc.unesco.org/en/list/658",
+    "https://whc.unesco.org/en/list/701"
+  ]
+}

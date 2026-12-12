@@ -273,6 +273,17 @@ export function registerTourRoutes(app: HttpApp, api: TourApi): void {
       (input) => api.openLegInLittleNavmap(input),
     ),
   );
+  app.get(
+    ApiPath.tourLegIvao,
+    handle(
+      LegInput,
+      (request) => {
+        const params = request.params as { id?: string; leg?: string };
+        return { id: params.id, leg: Number(params.leg) };
+      },
+      (input) => api.ivaoFlightPlan(input),
+    ),
+  );
   app.post(
     ApiPath.tourImportLnmpln,
     { bodyLimit: PlansBodyLimit },

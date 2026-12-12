@@ -1,0 +1,286 @@
+{
+  "id": "world-vfr-cm",
+  "countries": ["CM", "NG", "TD"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Cameroon: The Lake Sampler's Survey",
+    "uk": "Камерун: Експедиція збирачки озерної води"
+  },
+  "summary": {
+    "en": "A limnologist from Yaoundé flies her own high-wing along the chain of volcanoes and lakes that runs through Cameroon, filling sample bottles from the crater lakes of the mountains to the shallow waters of Lake Chad. Thirteen legs past Mount Cameroon, Lake Nyos, the Bamum kingdom and the savannas of the north.",
+    "uk": "Дослідниця озер з Яунде летить на власному високоплані вздовж ланцюга вулканів і озер, що перетинає Камерун, і наповнює пробірки водою — від кратерних озер у горах до мілкого озера Чад. Тринадцять етапів повз гору Камерун, озеро Ньйос, королівство бамум і савани півночі."
+  },
+  "story": {
+    "en": "Dr. Esther Nana studies lakes for a living, and in Cameroon that is more than an academic job. In 1984 a cloud of carbon dioxide rose from Lake Monoun and killed 37 people; on 21 August 1986 Lake Nyos released a far larger cloud that flowed down the valleys at night and killed about 1,700. Since then scientists have watched the crater lakes of the Cameroon Volcanic Line closely, measuring the gas that builds up in their deep water.\n\nEsther's survey this season is wider than the usual visit to Nyos. Her university wants a single set of samples from one end of the country to the other: the crater lakes of the south-west, the reservoirs on the rivers, and finally Lake Chad, the great shallow lake that has shrunk so dramatically since the 1960s. Roads would take her a month. Her old four-seat high-wing, with a cooler box strapped into the back seat, can do it in two weeks.\n\nThe route follows the water. It starts beneath Mount Cameroon, the highest peak in West and Central Africa, climbs through the Grassfields where King Njoya of the Bamum created his own script, crosses the border into Nigeria to bridge the gap where Cameroon has no airfields, and comes back over the Adamawa plateau to the Benue and the dry north. Every leg ends with a numbered bottle in the cooler box and a line in Esther's field book.\n\nFly the legs in order. Each briefing is one sample: where it was taken, what the water tells, and how to find the next lake from the air.",
+    "uk": "Доктор Естер Нана вивчає озера, і в Камеруні це більше, ніж академічна робота. 1984 року з озера Мунун піднялася хмара вуглекислого газу й убила 37 людей; 21 серпня 1986 року озеро Ньйос викинуло значно більшу хмару, яка вночі стекла долинами й забрала життя близько 1700 людей. Відтоді науковці пильно стежать за кратерними озерами Камерунської вулканічної лінії, вимірюючи газ, що накопичується в їхній глибокій воді.\n\nЦього сезону експедиція Естер ширша за звичну поїздку до Ньйосу. Університет хоче мати єдиний набір проб з одного краю країни до іншого: кратерні озера південного заходу, водосховища на річках і, нарешті, озеро Чад — велике мілке озеро, що так разюче зменшилося від 1960-х. Дорогами це забрало б місяць. Її старенький чотиримісний високоплан із холодильною скринькою, прив'язаною на задньому сидінні, впорається за два тижні.\n\nМаршрут іде за водою. Він починається під горою Камерун, найвищою вершиною Західної та Центральної Африки, піднімається на Трав'янисті нагір'я, де король бамум Нджоя створив власне письмо, перетинає кордон із Нігерією, щоб подолати прогалину, де в Камеруні немає аеродромів, і повертається через плато Адамава до Бенуе й посушливої півночі. Кожен етап закінчується пронумерованою пробіркою в скриньці й рядком у польовому щоденнику Естер.\n\nЛетіть етапи по черзі. Кожен брифінг — одна проба: де її взято, що розповідає вода і як знайти наступне озеро з повітря."
+  },
+  "legs": [
+    {
+      "from": "FKKC",
+      "to": "FKKU",
+      "via": [
+        {
+          "name": {
+            "en": "Mount Cameroon",
+            "uk": "Гора Камерун"
+          },
+          "lat": 4.2167,
+          "lon": 9.1725,
+          "q": "Q190562"
+        },
+        {
+          "name": {
+            "en": "Mount Kupe",
+            "uk": "Гора Купе"
+          },
+          "lat": 4.801,
+          "lon": 9.707,
+          "q": "Q3321906"
+        },
+        {
+          "name": {
+            "en": "Mount Manengouba",
+            "uk": "Гора Маненгуба"
+          },
+          "lat": 5.03,
+          "lon": 9.83,
+          "q": "Q3290107"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 1 — Under the Chariot of the Gods.** Esther loads the cooler box at Tiko, in the shadow of Mount Cameroon. The volcano rises more than 4,000 m straight out of the sea and erupted as recently as 2000; some historians think it was the burning \"Chariot of the Gods\" seen by the Carthaginian sailor Hanno in the 5th century BC. Her first bottle comes from higher up the line: the twin crater lakes of Manengouba, which local people call the male and the female lake.\n\n*Navigation:* climb out of Tiko and turn north-west to pass along the eastern flank of Mount Cameroon — beside it, never over; its summit is far above your ceiling and often in cloud. Then head north-east to the forested dome of Mount Kupe and on to Manengouba's caldera, keeping well clear of the rim. Cruise 7,500 ft once past the coast. Bafoussam lies at about 1,300 m on the plateau; expect thinner air on landing.",
+        "uk": "**Проба 1 — Під Колісницею богів.** Естер завантажує холодильну скриньку в Тіко, у тіні гори Камерун. Вулкан здіймається понад на 4000 м просто з моря і востаннє вивергався 2000 року; дехто з істориків вважає, що саме його палаючу «Колісницю богів» бачив карфагенський мореплавець Ганнон у V столітті до н. е. Перша пробірка — з вищої точки лінії: двох кратерних озер Маненгуби, які місцеві називають озером-чоловіком і озером-жінкою.\n\n*Навігація:* після зльоту з Тіко беріть на північний захід і пройдіть уздовж східного схилу гори Камерун — поруч, а не над нею: вершина значно вища за вашу стелю й часто в хмарах. Далі на північний схід до вкритого лісом купола гори Купе й до кальдери Маненгуби, тримаючись подалі від краю. Після узбережжя крейсерська висота 7500 футів. Бафусам лежить на плато на висоті близько 1300 м — зважайте на розріджене повітря під час посадки."
+      }
+    },
+    {
+      "from": "FKKU",
+      "to": "FKKD",
+      "via": [
+        {
+          "name": {
+            "en": "Ekom Falls",
+            "uk": "Водоспад Еком"
+          },
+          "lat": 5.0625,
+          "lon": 10.0296,
+          "q": "Q2967737"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 2 — Tarzan's river.** The second bottle is not from a lake at all. Esther wants to compare the crater water with a river that drains the same highlands, so she flies down to the Ekom Falls, where the Nkam drops about 80 m through the rainforest. Film fans know the place: the falls appeared in *Greystoke: The Legend of Tarzan* in 1984. A colleague on the ground takes the sample; Esther circles twice and continues down to the coast and the busy port of Douala on the Wouri estuary.\n\n*Navigation:* leave Bafoussam to the south-west and descend gently off the plateau into the Nkam valley. The falls lie in thick forest; look for the white plume and the gorge below it. Then follow the valley south to the coastal plain and the wide brown estuary of the Wouri. Cruise 4,500 ft, descending to 2,000 ft over the plain. Douala is a busy international airport: join as instructed and expect heavy, humid air and afternoon storms.",
+        "uk": "**Проба 2 — Річка Тарзана.** Друга пробірка — зовсім не з озера. Естер хоче порівняти кратерну воду з річкою, що стікає з тих самих нагір'їв, тож летить до водоспаду Еком, де річка Нкам падає приблизно на 80 м крізь тропічний ліс. Кіномани знають це місце: водоспад з'явився у фільмі «Ґрейсток: Легенда про Тарзана, повелителя мавп» 1984 року. Пробу на землі бере колега; Естер робить два кола й рушає до узбережжя, до гамірного порту Дуала в гирлі Вурі.\n\n*Навігація:* вийдіть із Бафусама на південний захід і плавно знижуйтеся з плато в долину Нкаму. Водоспад ховається в густому лісі — шукайте білий шлейф і ущелину під ним. Далі вздовж долини на південь до прибережної рівнини й широкого бурого лиману Вурі. Крейсерська висота 4500 футів, над рівниною знижуйтеся до 2000. Дуала — завантажений міжнародний аеропорт: заходьте за вказівками диспетчера й чекайте важкого вологого повітря та пообідніх гроз."
+      }
+    },
+    {
+      "from": "FKKD",
+      "to": "FKKY",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Ossa",
+            "uk": "Озеро Осса"
+          },
+          "lat": 3.7967,
+          "lon": 10.0248,
+          "q": "Q6477236"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 3 — The manatees' lake.** Lake Ossa lies just west of Edéa, a maze of islands and channels joined to the Sanaga river. It is a wildlife reserve, home to the shy African manatee, and its water is warm, brown and full of life — the opposite of the cold, layered crater lakes. Esther's bottle number three gives her a baseline: this is what a healthy lowland lake looks like. Then she turns inland to the capital, Yaoundé, the city of seven hills, where she will drop the first samples at her university.\n\n*Navigation:* depart Douala to the south-east over mangroves and the Douala-Edéa forest. Lake Ossa appears as a dark, many-armed lake just before the Sanaga; circle at 1,500 ft. Then follow the main road and railway east through rolling forest to Yaoundé. Cruise 3,500 ft. Yaoundé Ville is the old city airport among hills, about 750 m high; stay clear of the Nsimalen international airport zone to the south.",
+        "uk": "**Проба 3 — Озеро ламантинів.** Озеро Осса лежить трохи на захід від Едеа — лабіринт островів і проток, з'єднаних із річкою Санага. Це заповідник, дім сором'язливого африканського ламантина, і вода тут тепла, бура й повна життя — повна протилежність холодним шаруватим кратерним озерам. Пробірка номер три дає Естер точку відліку: так виглядає здорове низинне озеро. Далі вона повертає вглиб країни, до столиці Яунде, міста семи пагорбів, де залишить перші проби в університеті.\n\n*Навігація:* вилітайте з Дуали на південний схід над манграми й лісом Дуала-Едеа. Озеро Осса з'явиться темною багаторукавною плямою перед Санагою; зробіть коло на 1500 футах. Далі вздовж головної дороги й залізниці на схід над горбистим лісом до Яунде. Крейсерська висота 3500 футів. Яунде-Віль — старий міський аеродром серед пагорбів на висоті близько 750 м; тримайтеся осторонь зони міжнародного аеропорту Нсімален на півдні."
+      }
+    },
+    {
+      "from": "FKKY",
+      "to": "FKKM",
+      "via": [
+        {
+          "name": {
+            "en": "Bafia",
+            "uk": "Бафія"
+          },
+          "lat": 4.75,
+          "lon": 11.23
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 4 — The king's script.** No lake on this leg, only rivers: the Sanaga and its tributary the Mbam, which Esther crosses near the town of Bafia. Her destination is Foumban, the old capital of the Bamum kingdom. Around the turn of the 20th century King Ibrahim Njoya created a writing system for the Bamum language and set up schools to teach it — one of the few scripts in Africa invented by a single known person. Esther spends the evening in the royal palace museum before the hard part of the survey begins.\n\n*Navigation:* fly north-west from Yaoundé over forest that slowly opens into savanna. Cross the Sanaga, then pass over Bafia on the Mbam valley, and climb gradually towards the Bamum plateau. Cruise 5,500 ft, rising to 6,500 ft as the ground climbs to over 1,000 m. Foumban Nkounja lies on the plateau at about 1,200 m; watch for hills around the field and gusty afternoon winds.",
+        "uk": "**Проба 4 — Королівське письмо.** На цьому етапі немає озер, лише річки: Санага та її притока Мбам, яку Естер перетинає біля містечка Бафія. Мета — Фумбан, давня столиця королівства бамум. Близько межі XIX і XX століть король Ібрагім Нджоя створив писемність для мови бамум і заснував школи, де її навчали, — одне з небагатьох африканських письм, винайдених однією відомою людиною. Вечір Естер проводить у музеї королівського палацу, перш ніж почнеться найважча частина експедиції.\n\n*Навігація:* летіть на північний захід від Яунде над лісом, що поступово переходить у савану. Перетніть Санагу, пройдіть над Бафією в долині Мбаму й поступово набирайте висоту до плато бамум. Крейсерська висота 5500 футів, далі 6500, бо рельєф піднімається понад 1000 м. Аеродром Фумбан-Нкунджа лежить на плато на висоті близько 1200 м; зважайте на пагорби довкола й поривчастий вітер після обіду."
+      }
+    },
+    {
+      "from": "FKKM",
+      "to": "FKKV",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Oku",
+            "uk": "Озеро Оку"
+          },
+          "lat": 6.1928,
+          "lon": 10.4539,
+          "q": "Q1115550"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 5 — The frog that lives nowhere else.** Just after take-off Esther passes Lake Monoun, the small lake whose gas cloud killed 37 people in August 1984 — two years before Nyos, and the first warning nobody understood. Her real target today is Lake Oku, a deep crater lake at about 2,200 m on the flank of Mount Oku, the second-highest mountain in Cameroon. It is the only home of the Lake Oku clawed frog. The lake has never shown dangerous gas levels, and Esther wants to know why it differs from its deadly neighbours.\n\n*Navigation:* leave Foumban to the north-west across the Noun valley, then climb towards the Oku massif. The lake sits in forest high on the mountain's western side; stay clear of the summit (over 3,000 m) and the cloud that often caps it. Cruise 9,500 ft near the massif, then descend west to Bamenda. The airport lies on a plateau at about 1,240 m with high ground nearby; fly the circuit carefully.",
+        "uk": "**Проба 5 — Жаба, що не живе більше ніде.** Одразу після зльоту Естер минає Мунун — невелике озеро, чия газова хмара в серпні 1984 року вбила 37 людей: за два роки до Ньйосу, перше попередження, якого ніхто не зрозумів. Справжня мета сьогодні — Оку, глибоке кратерне озеро на висоті близько 2200 м на схилі гори Оку, другої за висотою в Камеруні. Тільки тут живе шпорцева жаба озера Оку. Небезпечного рівня газу в озері ніколи не фіксували, і Естер хоче зрозуміти, чим воно відрізняється від смертоносних сусідів.\n\n*Навігація:* з Фумбана беріть на північний захід через долину Нуну, потім набирайте висоту до масиву Оку. Озеро лежить у лісі високо на західному схилі гори; тримайтеся осторонь вершини (понад 3000 м) і хмари, що часто її накриває. Біля масиву крейсерська висота 9500 футів, далі знижуйтеся на захід до Баменди. Аеропорт стоїть на плато на висоті близько 1240 м, поруч високі пагорби — коло виконуйте уважно."
+      }
+    },
+    {
+      "from": "FKKV",
+      "to": "DNMK",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Nyos",
+            "uk": "Озеро Ньйос"
+          },
+          "lat": 6.4381,
+          "lon": 10.2989,
+          "q": "Q332628"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 6 — The quiet lake.** This is the bottle the whole survey is built around. On the night of 21 August 1986 Lake Nyos released a huge cloud of carbon dioxide that rolled down into the villages below; about 1,700 people and thousands of cattle died in their sleep. Since 2001 pipes have carried gas-rich water from the bottom to the surface, letting the gas escape slowly — from the air you may see the fountain they make. Esther takes her sample at the degassing raft, then heads north-west: Cameroon has no airfield between the Grassfields and the Adamawa plateau, so she crosses into Nigeria.\n\n*Navigation:* from Bamenda fly north to Lake Nyos, a small blue crater lake among green hills at about 1,100 m; circle at a safe height and do not descend into the crater. Then descend west-north-west over the escarpment into the Benue lowlands. Cruise 6,500 ft over the highlands, 3,500 ft over the plain. Makurdi lies on the Benue river; a long military-civil runway. This leg is long — check your fuel.",
+        "uk": "**Проба 6 — Тихе озеро.** Ця пробірка — серце всієї експедиції. У ніч на 21 серпня 1986 року озеро Ньйос викинуло величезну хмару вуглекислого газу, що скотилася в села внизу; близько 1700 людей і тисячі голів худоби загинули уві сні. Від 2001 року труби піднімають насичену газом воду з дна на поверхню, і газ виходить поволі — з повітря можна побачити фонтан, який вони здіймають. Естер бере пробу біля дегазаційного плоту й бере курс на північний захід: між Трав'янистими нагір'ями і плато Адамава в Камеруні немає аеродромів, тож вона перетинає кордон із Нігерією.\n\n*Навігація:* з Баменди летіть на північ до Ньйосу — невеликого блакитного кратерного озера серед зелених пагорбів на висоті близько 1100 м; кружляйте на безпечній висоті й не знижуйтеся в кратер. Далі спускайтеся на захід-північний захід через уступ у низовину Бенуе. Крейсерська висота 6500 футів над нагір'ям, 3500 над рівниною. Макурді стоїть на річці Бенуе; довга смуга спільного базування. Етап довгий — перевірте пальне."
+      }
+    },
+    {
+      "from": "DNMK",
+      "to": "DNJO",
+      "via": [
+        {
+          "name": {
+            "en": "Farin Ruwa Falls",
+            "uk": "Водоспад Фарін-Руа"
+          },
+          "lat": 9.1481,
+          "lon": 8.7575,
+          "q": "Q5435315"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 7 — Water off the plateau.** The Jos Plateau rises like a wall north of the Benue lowlands, and the streams that tumble off it are a useful comparison for Esther: old granite instead of young volcanic rock. Farin Ruwa — \"white water\" in Hausa — is one of the tallest waterfalls in Nigeria, a long white ribbon falling from the plateau's edge. Jos itself grew up as a tin-mining town in the colonial era, and the famous Nok terracotta sculptures, more than two thousand years old, were first found in the region south-west of the plateau.\n\n*Navigation:* fly north from Makurdi over the Benue plain and farmland. The plateau escarpment appears ahead; find the falls on its southern edge and circle below the rim. Then climb onto the plateau towards Jos. Cruise 3,500 ft over the plain, 6,500 ft on the plateau. Yakubu Gowon airport lies at about 1,280 m; temperatures are mild, but plan for the elevation on take-off.",
+        "uk": "**Проба 7 — Вода з плато.** Плато Джос здіймається стіною на північ від низовини Бенуе, і потоки, що зриваються з нього, — корисне порівняння для Естер: старий граніт замість молодої вулканічної породи. Фарін-Руа — «біла вода» мовою хауса — один із найвищих водоспадів Нігерії, довга біла стрічка, що падає з краю плато. Сам Джос виріс як місто оловодобувників за колоніальних часів, а знамениті теракотові скульптури культури нок, яким понад дві тисячі років, уперше знайшли в краї на південний захід від плато.\n\n*Навігація:* летіть на північ від Макурді над рівниною Бенуе й полями. Попереду постане уступ плато; знайдіть водоспад на його південному краї й покружляйте нижче бровки. Потім набирайте висоту на плато до Джоса. Крейсерська висота 3500 футів над рівниною, 6500 на плато. Аеропорт імені Якубу Ґовона лежить на висоті близько 1280 м; погода м'яка, але під час зльоту враховуйте висоту."
+      }
+    },
+    {
+      "from": "DNJO",
+      "to": "DNGO",
+      "via": [
+        {
+          "name": {
+            "en": "Bauchi",
+            "uk": "Баучі"
+          },
+          "lat": 10.31,
+          "lon": 9.84
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 8 — Warm springs.** Esther's cooler box holds one bottle reserved for something unusual, and Bauchi State has it: the Wikki Warm Springs in Yankari National Park, where clear water at around body temperature flows out of the ground into a sandy river. A park ranger fills the bottle for her and sends it by road. Esther herself crosses the eastern slope of the plateau, passes the city of Bauchi and lands at Gombe, a growing town on the savanna.\n\n*Navigation:* leave Jos to the north-east and descend off the plateau. Bauchi lies on the plain below, a large town with a ring road; overfly it at 2,500 ft above ground or more. Continue east over open savanna, with scattered rocky hills, to Gombe. Cruise 5,500 ft, then 4,500 ft. Gombe airport lies south-east of the town with a long paved runway; in the dry season harmattan dust can cut the visibility.",
+        "uk": "**Проба 8 — Теплі джерела.** Одна пробірка в скриньці Естер призначена для чогось незвичайного, і штат Баучі має таке: теплі джерела Вікі в національному парку Янкарі, де прозора вода температури людського тіла б'є з-під землі в піщану річку. Пробу для неї набирає рейнджер парку й відправляє дорогою. Сама Естер перетинає східний схил плато, минає місто Баучі й сідає в Ґомбе — місті, що росте посеред савани.\n\n*Навігація:* вийдіть із Джоса на північний схід і знижуйтеся з плато. Баучі лежить на рівнині внизу — велике місто з кільцевою дорогою; проходьте над ним щонайменше на 2500 футах над землею. Далі на схід над відкритою саваною з поодинокими скелястими пагорбами до Ґомбе. Крейсерська висота 5500, далі 4500 футів. Аеропорт Ґомбе лежить на південний схід від міста, смуга довга, з твердим покриттям; у сухий сезон пил харматану може погіршити видимість."
+      }
+    },
+    {
+      "from": "DNGO",
+      "to": "DNYO",
+      "via": [
+        {
+          "name": {
+            "en": "Numan",
+            "uk": "Нуман"
+          },
+          "lat": 9.47,
+          "lon": 12.03
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 9 — Where two rivers meet.** At Numan the Gongola river joins the Benue, and Esther wants a bottle from each side of the confluence: the Gongola brings water and silt from the north, the Benue from the Cameroon highlands she has just left. The difference in colour is sometimes visible from the air. Yola, her stop for the night, is the capital of Adamawa State and lies on the Benue only a few miles from the Cameroon border — the river will lead her home.\n\n*Navigation:* fly south-east from Gombe over savanna and the Gongola valley. Numan sits on the river where it meets the wide Benue; overfly the town and follow the Benue upstream to the east. Cruise 4,500 ft. Yola airport lies just south of the town, near the river; the Mandara and Adamawa highlands rise to the east and south. In the wet season expect towering afternoon storms.",
+        "uk": "**Проба 9 — Де зустрічаються дві річки.** Біля Нумана річка Ґонґола впадає в Бенуе, і Естер хоче мати пробірку з кожного боку злиття: Ґонґола несе воду й мул з півночі, Бенуе — з камерунських нагір'їв, які вона щойно залишила. Інколи різницю в кольорі видно з повітря. Йола, де Естер ночуватиме, — столиця штату Адамава; вона стоїть на Бенуе всього за кілька миль від камерунського кордону, тож річка поведе її додому.\n\n*Навігація:* летіть на південний схід від Ґомбе над саваною й долиною Ґонґоли. Нуман стоїть на річці там, де вона зустрічає широку Бенуе; пройдіть над містом і летіть угору за течією Бенуе на схід. Крейсерська висота 4500 футів. Аеропорт Йоли лежить трохи на південь від міста, біля річки; на сході й півдні здіймаються гори Мандара й Адамава. У сезон дощів чекайте високих пообідніх гроз."
+      }
+    },
+    {
+      "from": "DNYO",
+      "to": "FKKN",
+      "via": [
+        {
+          "name": {
+            "en": "Faro National Park",
+            "uk": "Національний парк Фаро"
+          },
+          "lat": 8.1667,
+          "lon": 12.6667,
+          "q": "Q1397016"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 10 — Back over the border.** Esther crosses back into Cameroon over Faro National Park, a wild stretch of savanna and gallery forest along the Faro river, one of the Benue's main tributaries. Hippos live in its pools; from the air she looks for them in vain and settles for a water sample from the river, collected by a ranger team. Then the ground rises sharply to the Adamawa plateau, the water tower of Cameroon, where rivers flow away north to Lake Chad and south to the Atlantic. Ngaoundéré, on the plateau, is the end of the Transcameroon railway from Yaoundé.\n\n*Navigation:* leave Yola to the south-east, across the border, over the Faro valley. Then climb steadily: the Adamawa escarpment rises to over 1,000 m. Cruise 4,500 ft over the lowlands, at least 7,500 ft over the plateau. Ngaoundéré lies at about 1,100 m among hills and old volcanic cones; long paved runway.",
+        "uk": "**Проба 10 — Знову через кордон.** Естер повертається до Камеруну над національним парком Фаро — дикою смугою савани й галерейних лісів уздовж річки Фаро, однієї з головних приток Бенуе. У її плесах живуть гіпопотами; з повітря Естер марно їх виглядає й задовольняється пробою води з річки, яку набирає група рейнджерів. Далі рельєф різко здіймається до плато Адамава — водонапірної вежі Камеруну, звідки річки течуть на північ до озера Чад і на південь до Атлантики. Нгаундере на плато — кінцева станція Транскамерунської залізниці з Яунде.\n\n*Навігація:* з Йоли беріть на південний схід, через кордон, над долиною Фаро. Потім рівномірно набирайте висоту: уступ Адамави сягає понад 1000 м. Крейсерська висота 4500 футів над низовиною і щонайменше 7500 над плато. Нгаундере лежить на висоті близько 1100 м серед пагорбів і старих вулканічних конусів; довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "FKKN",
+      "to": "FKKR",
+      "via": [
+        {
+          "name": {
+            "en": "Bénoué National Park",
+            "uk": "Національний парк Бенуе"
+          },
+          "lat": 8.3333,
+          "lon": 13.8333,
+          "q": "Q1019469"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 11 — The dammed Benue.** From the cool plateau Esther drops into the hot Benue valley. The Lagdo dam holds back the Benue to form a reservoir of several hundred square kilometres, which feeds power and irrigation to the north. A reservoir is an artificial lake, and for Esther's survey it is the youngest water on the list. She skims its western shore at a safe height, watches the fishermen's canoes, and follows the river down to Garoua, an old river port where barges once carried cotton downstream towards Nigeria.\n\n*Navigation:* descend north from Ngaoundéré off the Adamawa escarpment — the ground falls about 800 m — and cross Bénoué National Park, home to hippos, antelopes and the river's gallery forest. Then the reservoir appears on your right, unmistakable: a long body of water among dry hills. Keep along its western side and follow the river below the dam north-west to Garoua. Cruise 7,500 ft off the plateau, then 3,500 ft over the valley. Garoua has a long paved runway; temperatures above 40 °C are common, so expect long take-off rolls.",
+        "uk": "**Проба 11 — Приборкана Бенуе.** З прохолодного плато Естер спускається в гарячу долину Бенуе. Гребля Лагдо стримує річку, утворюючи водосховище на кілька сотень квадратних кілометрів, яке дає півночі електрику й воду для зрошення. Водосховище — штучне озеро, і в переліку Естер це наймолодша вода. Вона пролітає вздовж західного берега на безпечній висоті, спостерігає за човнами рибалок і йде за річкою до Гаруа — старого річкового порту, звідки баржі колись везли бавовну вниз за течією до Нігерії.\n\n*Навігація:* знижуйтеся на північ від Нгаундере з уступу Адамави — рельєф падає приблизно на 800 м — і перетніть національний парк Бенуе — край гіпопотамів, антилоп і галерейних лісів уздовж річки. Далі праворуч з'явиться водосховище, яке не сплутати ні з чим: довга водна гладь серед сухих пагорбів. Тримайтеся його західного берега, а нижче греблі йдіть за річкою на північний захід до Гаруа. Крейсерська висота 7500 футів при спуску з плато, далі 3500 над долиною. У Гаруа довга смуга з твердим покриттям; спека понад 40 °C тут звична, тож розбіг буде довгим."
+      }
+    },
+    {
+      "from": "FKKR",
+      "to": "FKKL",
+      "via": [
+        {
+          "name": {
+            "en": "Guider",
+            "uk": "Гідер"
+          },
+          "lat": 9.93,
+          "lon": 13.95
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 12 — Gorges in the dry country.** The north of Cameroon is a different world: thorn savanna, granite inselbergs and seasonal rivers that are sand for half the year. Near the town of Guider the Mayo Louti has cut the Kola gorges into the rock, and after the rains pools stay there for months. Esther's twelfth bottle, from one of those pools, is warm and green. Ahead, the Mandara mountains rise along the Nigerian border, and Maroua, the regional capital, spreads along its dry river beds.\n\n*Navigation:* fly north-east from Garoua along the main road over flat savanna dotted with rocky hills. Guider lies where the road meets the Mayo Louti valley; overfly the town and look for the gorges to its south-west. Continue north to Maroua, keeping the Mandara mountains to your left. Cruise 4,500 ft. Maroua Salak lies south-east of the city on open plain; harmattan haze can reduce visibility in the dry season.",
+        "uk": "**Проба 12 — Ущелини в сухому краї.** Північ Камеруну — інший світ: колюча савана, гранітні останці й сезонні річки, що пів року стоять сухим піском. Біля містечка Гідер річка Майо-Луті прорізала в скелі ущелини Кола, і після дощів у них місяцями тримаються плеса. Дванадцята пробірка Естер, з одного з таких плес, тепла й зелена. Попереду вздовж нігерійського кордону здіймаються гори Мандара, а Маруа, обласний центр, розкинулася вздовж своїх сухих русел.\n\n*Навігація:* летіть на північний схід від Гаруа вздовж головної дороги над пласкою саваною зі скелястими пагорбами. Гідер стоїть там, де дорога сходиться з долиною Майо-Луті; пройдіть над містом і пошукайте ущелини на південний захід від нього. Далі на північ до Маруа, тримаючи гори Мандара ліворуч. Крейсерська висота 4500 футів. Аеропорт Маруа-Салак лежить на південний схід від міста на відкритій рівнині; у сухий сезон серпанок харматану погіршує видимість."
+      }
+    },
+    {
+      "from": "FKKL",
+      "to": "FTTJ",
+      "via": [
+        {
+          "name": {
+            "en": "Waza National Park",
+            "uk": "Національний парк Ваза"
+          },
+          "lat": 11.2667,
+          "lon": 14.4167,
+          "q": "Q1751924"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 13 — The last bottle.** The final sample belongs to Lake Chad. Esther flies north over Waza National Park, a flat land of acacia and seasonal floodplain where elephants and giraffes gather around the water holes in the dry season. Beyond it the Logone river marks the border with Chad, and on its far bank, where the Logone meets the Chari, stands N'Djamena — called Fort-Lamy until 1973. The lake itself lies a short way north, much smaller than on the maps of the 1960s. A colleague from the Chadian side meets her with the thirteenth bottle, and the cooler box is full.\n\n*Navigation:* leave Maroua to the north over the plain to Waza; overfly the park at 2,000 ft above ground or higher so as not to disturb the animals. Then continue north-east to the Logone and the Chari confluence, cross into Chad and contact N'Djamena early. Cruise 3,500 ft. N'Djamena is an international airport with military traffic: follow ATC instructions closely.",
+        "uk": "**Проба 13 — Остання пробірка.** Остання проба належить озеру Чад. Естер летить на північ над національним парком Ваза — пласким краєм акацій і сезонних заплав, де в сухий сезон довкола водопоїв збираються слони й жирафи. За ним річка Логоне позначає кордон із Чадом, а на її протилежному березі, там, де Логоне зустрічається з Шарі, стоїть Нджамена — до 1973 року Форт-Ламі. Саме озеро лежить трохи північніше, набагато менше, ніж на мапах 1960-х. Колега з чадського боку зустрічає Естер з тринадцятою пробіркою, і скринька повна.\n\n*Навігація:* вилітайте з Маруа на північ над рівниною до Вази; проходьте над парком на висоті щонайменше 2000 футів над землею, щоб не турбувати тварин. Далі на північний схід до Логоне й злиття із Шарі, перетніть кордон Чаду й заздалегідь зв'яжіться з Нджаменою. Крейсерська висота 3500 футів. Нджамена — міжнародний аеропорт із військовим рухом: точно виконуйте вказівки диспетчера."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+    "https://en.wikipedia.org/wiki/Lake_Monoun",
+    "https://en.wikipedia.org/wiki/Bamum_script"
+  ]
+}

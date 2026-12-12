@@ -15,9 +15,13 @@ tours** and **Catalog**.
 - **Search** by name, ICAO code, airport, author or description.
   **Favorites only**, **For my aircraft** and **Only on the map** narrow
   the list down.
-- **All**, **Mine**, **Community** and **Examples** say whose tours to
-  show. Examples are the test tours the app adds by itself once the
-  airports are read.
+- **All**, **Mine**, **Community**, **Examples** and **World VFR** say
+  whose tours to show. Examples are the test tours the app adds by itself
+  once the airports are read. World VFR are the 193 VFR tours that come
+  with the app, at least one for every country X-Plane has an airfield
+  in: each a story told leg by leg, with sights on the way and briefings
+  in English and Ukrainian. They are added once; a deleted one does not
+  come back.
 - Filters by continent, country, route type, aircraft type, status,
   legs, days and total distance. Each filter shows how many tours it
   keeps.
@@ -49,7 +53,10 @@ list.
   adds a briefing, a cover photo and recommended scenery for others.
 - Each leg has an **IVAO flight plan** link: it opens IVAO's flight plan
   form filled in with the leg (departure, destination, route through the
-  leg's waypoints, altitude, alternates). Sign in there, add your
+  leg's waypoints, altitude, two alternates). A VFR leg's waypoints are
+  named by the nearest town or village (Wikidata), coordinates where none
+  is within 10 km. A leg without alternates of its own (an imported tour)
+  gets the nearest suitable ones for the tour's aircraft class. Sign in there, add your
   equipment, endurance and persons on board, and file it yourself. The
   app is not affiliated with IVAO or VATSIM.
 

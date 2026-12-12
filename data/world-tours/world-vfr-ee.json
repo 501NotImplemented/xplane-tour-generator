@@ -1,0 +1,195 @@
+{
+  "id": "world-vfr-ee",
+  "countries": ["EE"],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Estonia: The Spring Count",
+    "uk": "Естонія: Весняний облік"
+  },
+  "summary": {
+    "en": "Every spring millions of birds cross Estonia on their way to the Arctic, and every spring someone has to count them. An ornithologist and a bush pilot fly the annual survey: ten legs over bays, islands, lighthouses, bogs and lakes, from Matsalu to Lake Peipus and back.",
+    "uk": "Щовесни мільйони птахів перетинають Естонію дорогою до Арктики, і щовесни хтось мусить їх порахувати. Орнітологиня й пілот місцевих авіаліній вирушають на щорічний облік: десять етапів над затоками, островами, маяками, болотами й озерами — від Матсалу до Чудського озера й назад."
+  },
+  "story": {
+    "en": "Kadri Mets has counted birds for the Estonian survey for eleven years, and for eleven springs she has done it from the right-hand seat of Arvo's old high-wing four-seater. Arvo is not an ornithologist. He cannot tell a bean goose from a greylag and does not try. What he can do is hold 1,000 feet over a flooded meadow in a gusty crosswind for twenty minutes while Kadri photographs a flock of ten thousand barnacle geese and clicks her counter.\n\nEstonia lies on one of the great bird highways of Europe. Every April and May huge numbers of geese, swans, cranes and ducks pass along the Baltic coast between their winter quarters in western Europe and their breeding grounds in the Arctic, and they rest here: on the coastal meadows of Matsalu, in the shallow bays of the islands, on the lakes and bogs of the interior. Counting them from the air is the only way to see the whole picture in a few days.\n\nThis year the survey route is written on a chart pinned to the wall of the Rapla hangar in Kadri's neat red ink: west to the bays and islands, south across the sea to Ruhnu and Kihnu, inland over the drowned forests of Soomaa, through the hills and lakes of the south-east, north along Lake Peipus to the cliffs of the Baltic Klint and home along the coast of Lahemaa.\n\nIt is also, though neither of them says it out loud, a tour of Estonia itself: lighthouses and castles, island churches and old university towns, the highest hill in the Baltic states and the widest waterfall in the country. Each leg is one transect of the count. Fly them in order, keep a lookout for birds, and bring the numbers home.",
+    "uk": "Кадрі Метс уже одинадцять років рахує птахів для естонського обліку, і всі одинадцять весен робить це з правого крісла старого чотиримісного високоплана Арво. Арво не орнітолог. Він не відрізнить гуменника від сірої гуски й навіть не пробує. Зате він уміє двадцять хвилин тримати 1000 футів над затопленою луговиною за поривчастого бічного вітру, поки Кадрі фотографує зграю з десяти тисяч білощоких казарок і клацає лічильником.\n\nЕстонія лежить на одній із великих пташиних магістралей Європи. Щоквітня й щотравня величезні зграї гусей, лебедів, журавлів і качок пролітають уздовж балтійського узбережжя між зимівлями в Західній Європі та гніздовищами в Арктиці — і відпочивають тут: на приморських луках Матсалу, в мілких затоках островів, на озерах і болотах углибині країни. Рахувати їх із повітря — єдиний спосіб побачити всю картину за кілька днів.\n\nЦього року маршрут обліку виписаний охайним червоним чорнилом Кадрі на карті, пришпиленій до стіни ангара в Рапла: на захід до заток і островів, на південь через море до Рухну й Кіхну, вглиб суходолу над затопленими лісами Соомаа, через пагорби й озера південного сходу, на північ уздовж Чудського озера до урвищ Балтійського глінту й додому узбережжям Лахемаа.\n\nА ще це — хоч жоден із них не каже цього вголос — подорож самою Естонією: маяки й замки, острівні церкви й старі університетські міста, найвищий пагорб країн Балтії й найширший водоспад країни. Кожен етап — одна облікова трансекта. Пролетіть їх по черзі, виглядайте птахів і привезіть цифри додому."
+  },
+  "legs": [
+    {
+      "from": "EERA",
+      "to": "EEKA",
+      "via": [
+        { "name": { "en": "Matsalu Bay", "uk": "Затока Матсалу" }, "lat": 58.765, "lon": 23.65 },
+        {
+          "name": { "en": "Haapsalu Castle", "uk": "Замок Хаапсалу" },
+          "lat": 58.9472,
+          "lon": 23.5386,
+          "q": "Q866154"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 1 — Matsalu.** The count always begins at Matsalu, and Kadri says it always will. The shallow bay and its coastal meadows, reed beds and wooded islets form one of the most important resting places for migrating waterbirds in Europe, protected as a national park and a wetland of international importance. In a good week in April the meadows turn grey and white with geese.\n\nArvo flies the bay from east to west at 1,000 feet while Kadri works; then they climb, pass the episcopal castle of Haapsalu on its peninsula, where legend says a White Lady appears in the chapel window on August nights, and cross the strait to Hiiumaa.\n\n*Navigation:* from Rapla fly west-south-west over forest and farmland to the head of Matsalu Bay and follow it west to the sea. Turn north to Haapsalu and its castle, then cross the Väinameri strait past Vormsi island to Kärdla on the north coast of Hiiumaa. Cruise 1,500 ft; in a real nature reserve keep well above the birds. Kärdla has a paved runway close to the town.",
+        "uk": "**Трансекта 1 — Матсалу.** Облік завжди починається з Матсалу, і Кадрі каже, що так буде завжди. Мілка затока з приморськими луками, очеретами й лісистими острівцями — одне з найважливіших місць відпочинку перелітних водоплавних птахів у Європі; тут національний парк і водно-болотне угіддя міжнародного значення. Доброго квітневого тижня луки сивіють і біліють від гусей.\n\nАрво проходить затоку зі сходу на захід на висоті 1000 футів, поки Кадрі працює; тоді вони набирають висоту, минають єпископський замок Хаапсалу на півострові — легенда каже, що серпневими ночами у вікні каплиці з'являється Біла Діва, — і перетинають протоку до Гіюмаа.\n\n*Навігація:* з Рапла летіть на захід-південний захід над лісами й полями до вершини затоки Матсалу й ідіть нею на захід до моря. Поверніть на північ до Хаапсалу та його замку, потім перетніть протоку Вяйнамері повз острів Вормсі до Кярдли на північному березі Гіюмаа. Крейсерська висота 1500 футів; над справжнім заповідником тримайтеся високо над птахами. У Кярдлі бетонна смуга поблизу міста."
+      }
+    },
+    {
+      "from": "EEKA",
+      "to": "EEKE",
+      "via": [
+        {
+          "name": { "en": "Kõpu Lighthouse", "uk": "Маяк Кипу" },
+          "lat": 58.916,
+          "lon": 22.1997,
+          "q": "Q1795607"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 2 — The old light.** On the western tip of Hiiumaa, on the highest hill of the island, stands the Kõpu lighthouse, a massive square stone tower first lit in the sixteenth century and still guiding ships today, one of the oldest working lighthouses in the world. Kadri wants the seaducks that gather off the peninsula; Arvo wants to see the tower, which he has seen fifty times.\n\nFrom Kõpu they turn south across the Soela strait to Saaremaa, Estonia's largest island, a flat land of juniper, stone walls, windmills and wooden farmhouses, and land at its capital, Kuressaare.\n\n*Navigation:* fly west from Kärdla along the north coast of Hiiumaa to the Kõpu peninsula and circle the lighthouse at a respectful distance. Turn south-south-east over the Soela strait and cross the west of Saaremaa to Kuressaare on the south coast. Cruise 1,500 ft over the islands, higher over open water. Kuressaare airport lies just east of the town, with a long paved runway.",
+        "uk": "**Трансекта 2 — Старе світло.** На західному краю Гіюмаа, на найвищому пагорбі острова, стоїть маяк Кипу — масивна квадратна кам'яна вежа, вперше запалена в XVI столітті й досі чинна, один із найстаріших діючих маяків світу. Кадрі цікавлять морські качки, що збираються біля півострова; Арво хоче побачити вежу, яку бачив уже п'ятдесят разів.\n\nВід Кипу вони повертають на південь через протоку Соела до Сааремаа — найбільшого острова Естонії, пласкої землі ялівцю, кам'яних огорож, вітряків і дерев'яних хуторів — і сідають у його столиці, Курессааре.\n\n*Навігація:* з Кярдли летіть на захід уздовж північного берега Гіюмаа до півострова Кипу й обкружляйте маяк на шанобливій відстані. Поверніть на південь-південний схід над протокою Соела й перетніть захід Сааремаа до Курессааре на південному березі. Над островами 1500 футів, над відкритою водою — вище. Аеропорт Курессааре лежить одразу на схід від міста; смуга довга, бетонна."
+      }
+    },
+    {
+      "from": "EEKE",
+      "to": "EERU",
+      "via": [
+        {
+          "name": { "en": "Kuressaare Castle", "uk": "Замок Курессааре" },
+          "lat": 58.2469,
+          "lon": 22.4793,
+          "q": "Q1768091"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 3 — The island in the middle of the gulf.** Before they leave Saaremaa, Arvo circles Kuressaare Castle, the square fortress of the bishops of Ösel-Wiek, which has survived almost unchanged since the Middle Ages behind its star-shaped bastions and moat. Then there is nothing but the Gulf of Riga, grey and wide, and somewhere in the middle of it, Ruhnu.\n\nRuhnu is a small, forested island far from anywhere, with a few dozen inhabitants, a lighthouse and a little wooden church from the seventeenth century, among the oldest wooden buildings in Estonia. Kadri counts the eiders around its shores, and they stay the night with the island's warden.\n\n*Navigation:* circle Kuressaare Castle on the waterfront, then head south-east over open water of the Gulf of Riga to Ruhnu, about 35 NM. Cruise 3,000 ft over the sea to stay within reach of land as long as possible; check the weather carefully, as fog forms quickly over the cold spring sea. Ruhnu has a short grass runway; land on the first third.",
+        "uk": "**Трансекта 3 — Острів посеред затоки.** Перш ніж покинути Сааремаа, Арво кружляє над замком Курессааре — квадратною фортецею єпископів Езель-Віка, що майже без змін пережила Середньовіччя за своїми зірчастими бастіонами й ровом. А далі — лише Ризька затока, сіра й широка, і десь посеред неї — Рухну.\n\nРухну — невеликий лісистий острів далеко від усього, з кількома десятками мешканців, маяком і маленькою дерев'яною церквою XVII століття, однією з найстаріших дерев'яних будівель Естонії. Кадрі рахує гаг довкола його берегів, і ночують вони в острівного доглядача.\n\n*Навігація:* обкружляйте замок Курессааре на березі, потім беріть на південний схід над відкритою водою Ризької затоки до Рухну — близько 35 морських миль. Над морем 3000 футів, щоб якомога довше лишатися в межах досяжності суходолу; уважно перевірте погоду — над холодним весняним морем туман утворюється швидко. На Рухну коротка ґрунтова смуга: сідайте в першій третині."
+      }
+    },
+    {
+      "from": "EERU",
+      "to": "EEPU",
+      "via": [{ "airport": "EEKU", "action": "low-pass", "lat": 58.1483, "lon": 24.0025 }],
+      "briefing": {
+        "en": "**Transect 4 — Kihnu.** The second island of the gulf is very different from Ruhnu. Kihnu is small, flat and full of life, and its culture — the songs, the dances, the striped woollen skirts the women still wear every day, the island's old ways of fishing and seal hunting — was proclaimed by UNESCO a masterpiece of the intangible heritage of humanity in 2003. Arvo makes a low pass over the island's grass strip, and a dozen people wave from the road.\n\nThen it is a short hop to Pärnu, Estonia's summer capital, a resort town of sandy beaches, wooden villas and an old mud spa at the mouth of the Pärnu river.\n\n*Navigation:* from Ruhnu fly north-east over open water to Kihnu and make a low pass over its airstrip. Continue north-east across Pärnu Bay to the town and the airport on its north-western edge. Cruise 2,000 ft over water. Pärnu is a regional airport with a long paved runway; the bay's shallow waters around Kihnu are a favourite of seaducks in spring.",
+        "uk": "**Трансекта 4 — Кіхну.** Другий острів затоки зовсім не схожий на Рухну. Кіхну маленький, плаский і сповнений життя, а його культуру — пісні, танці, смугасті вовняні спідниці, які жінки й досі носять щодня, давні острівні способи рибальства й полювання на тюленів — 2003 року ЮНЕСКО проголосило шедевром нематеріальної спадщини людства. Арво проходить на малій висоті над ґрунтовою смугою острова, і з дороги їм махає з десяток людей.\n\nДалі короткий переліт до Пярну — літньої столиці Естонії, курортного міста піщаних пляжів, дерев'яних вілл і старої грязелікарні в гирлі річки Пярну.\n\n*Навігація:* з Рухну летіть на північний схід над відкритою водою до Кіхну й пройдіть на малій висоті над його злітною смугою. Далі на північний схід через Пярнуську затоку до міста й аеропорту на його північно-західній околиці. Над водою 2000 футів. Пярну — регіональний аеропорт із довгою бетонною смугою; мілководдя навколо Кіхну навесні полюбляють морські качки."
+      }
+    },
+    {
+      "from": "EEPU",
+      "to": "EEVI",
+      "via": [
+        {
+          "name": { "en": "Soomaa National Park", "uk": "Національний парк Соомаа" },
+          "lat": 58.43,
+          "lon": 25.05
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 5 — The fifth season.** Estonians say that Soomaa has five seasons. The fifth comes in spring, when the snowmelt makes the rivers burst their banks and flood the forests, meadows and roads for weeks, until the only way to visit a neighbour is by dugout canoe. From the air the land becomes a mirror, broken by islands of birch and great raised bogs that stand above the water like brown domes.\n\nKadri counts swans on the flooded meadows and cranes on the edges of the bogs. Arvo, who learned to fly in a place without hills, says Soomaa is the only landscape in Estonia that makes him feel he is flying over the sea when he is not.\n\n*Navigation:* fly east-north-east from Pärnu along the Pärnu river valley into the forests and bogs of Soomaa, then east to the town of Viljandi on its lake, with the ruins of the castle of the Livonian Order on the hill above. Cruise 1,500 ft. Viljandi has a grass runway north-west of the town; in spring check that it is dry.",
+        "uk": "**Трансекта 5 — П'ята пора року.** Естонці кажуть, що в Соомаа п'ять пір року. П'ята приходить навесні, коли талі води виганяють річки з берегів і тижнями заливають ліси, луки й дороги, аж поки єдиним способом навідати сусіда стає човен-довбанка. Згори земля обертається на дзеркало, розбите острівцями беріз і великими верховими болотами, що підносяться над водою, мов бурі бані.\n\nКадрі рахує лебедів на затоплених луках і журавлів на окрайцях боліт. Арво, який навчився літати в краї без пагорбів, каже, що Соомаа — єдиний краєвид в Естонії, над яким йому здається, ніби він летить над морем, хоча моря внизу немає.\n\n*Навігація:* летіть на схід-північний схід від Пярну долиною річки Пярну в ліси й болота Соомаа, далі на схід до Вільянді на березі озера, з руїнами замку Лівонського ордену на пагорбі. Крейсерська висота 1500 футів. У Вільянді ґрунтова смуга на північний захід від міста; навесні переконайтеся, що вона суха."
+      }
+    },
+    {
+      "from": "EEVI",
+      "to": "EEVU",
+      "via": [
+        {
+          "name": { "en": "Võrtsjärv", "uk": "Озеро Виртс'ярв" },
+          "lat": 58.2667,
+          "lon": 26.0333,
+          "q": "Q211516"
+        },
+        {
+          "name": { "en": "Pühajärv", "uk": "Озеро Пюгаярв" },
+          "lat": 58.0281,
+          "lon": 26.4583,
+          "q": "Q1515717"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 6 — The holy lake.** Võrtsjärv is the largest lake lying entirely within Estonia, wide and shallow, its reedy shores a resting place for ducks and geese. South-east of it the land changes: the flat north gives way to the rolling hills of Otepää, with small lakes in every hollow. Pühajärv, the \"holy lake\", is the best known of them, its wooded islands and quiet water the subject of old legends.\n\nKadri's counter is busy all the way. Arvo notices only that the ground is finally doing something interesting, and that the hills make the air bumpy.\n\n*Navigation:* from Viljandi fly east to the western shore of Võrtsjärv and cross the lake, then turn south-east into the Otepää uplands to Pühajärv, just south of the town of Otepää. Continue south over hills and forests to Varstu, close to the Latvian border. Cruise 2,000 ft. Varstu is a small field with a short paved runway: keep the border in mind and do not stray south.",
+        "uk": "**Трансекта 6 — Святе озеро.** Виртс'ярв — найбільше озеро, що повністю лежить в Естонії, широке й мілке; його очеретяні береги — місце відпочинку качок і гусей. На південний схід від нього земля змінюється: пласка північ поступається хвилястим пагорбам Отепяе з маленьким озерцем у кожній улоговині. Найвідоміше з них — Пюгаярв, «святе озеро», чиї лісисті острівці й тиха вода оспівані в давніх легендах.\n\nЛічильник Кадрі не замовкає всю дорогу. Арво помічає тільки те, що земля нарешті робить щось цікаве і що через пагорби повітря стає баламутним.\n\n*Навігація:* з Вільянді летіть на схід до західного берега Виртс'ярва й перетніть озеро, далі поверніть на південний схід на височину Отепяе до Пюгаярва, одразу на південь від містечка Отепяе. Далі на південь над пагорбами й лісами до Варсту, неподалік латвійського кордону. Крейсерська висота 2000 футів. Варсту — невеликий аеродром із короткою смугою з твердим покриттям: пам'ятайте про кордон і не відхиляйтеся на південь."
+      }
+    },
+    {
+      "from": "EEVU",
+      "to": "EETU",
+      "via": [
+        {
+          "name": { "en": "Suur Munamägi", "uk": "Пагорб Суур-Мунамяґі" },
+          "lat": 57.7144,
+          "lon": 27.0592
+        },
+        {
+          "name": { "en": "Lake Tamula", "uk": "Озеро Тамула" },
+          "lat": 57.8397,
+          "lon": 26.9869,
+          "q": "Q634687"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 7 — The roof of the Baltics.** Suur Munamägi, the \"Great Egg Hill\", is only 318 metres high, but it is the highest point in Estonia, Latvia and Lithuania, and a lookout tower on its summit rises above the forest to give a view over three countries. Arvo flies past it slowly and declares that he has now crossed the highest mountain range of the Baltic states.\n\nNorth of it lies Võru on the shore of Lake Tamula, and then the road to Tartu, the old university town on the Emajõgi river, where the university was founded in 1632. Kadri studied there, and the evening is spent in a café on the town hall square with her old professor, checking the first week's numbers.\n\n*Navigation:* from Varstu fly east to Suur Munamägi and pass beside its lookout tower, then north to Võru and Lake Tamula. Continue north over farmland and forest to Tartu. Cruise 2,000 ft, at least 1,500 ft above the hill. Tartu airport lies south of the city, with a long paved runway.",
+        "uk": "**Трансекта 7 — Дах Балтії.** Суур-Мунамяґі, «Великий Яєчний пагорб», заввишки лише 318 метрів, але це найвища точка Естонії, Латвії та Литви, а оглядова вежа на вершині підноситься над лісом і відкриває краєвид на три країни. Арво повільно пролітає повз неї й урочисто оголошує, що щойно перетнув найвищий гірський масив країн Балтії.\n\nНа північ від неї лежить Виру на березі озера Тамула, а далі дорога на Тарту — старе університетське місто на річці Емайиґі, де університет заснували 1632 року. Кадрі там навчалася, і вечір минає в кав'ярні на ратушній площі з її колишнім професором над цифрами першого тижня.\n\n*Навігація:* з Варсту летіть на схід до Суур-Мунамяґі й пройдіть збоку від оглядової вежі, далі на північ до Виру й озера Тамула. Потім на північ над полями й лісами до Тарту. Крейсерська висота 2000 футів, щонайменше 1500 футів над пагорбом. Аеропорт Тарту лежить на південь від міста; смуга довга, бетонна."
+      }
+    },
+    {
+      "from": "EETU",
+      "to": "EEJI",
+      "via": [
+        {
+          "name": { "en": "Lake Peipus at Kallaste", "uk": "Чудське озеро біля Калласте" },
+          "lat": 58.6575,
+          "lon": 27.16
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 8 — The great lake.** Lake Peipus is the fifth largest lake in Europe, so wide that from the western shore the far side is lost below the horizon. Along the Estonian shore runs a string of long villages — Kallaste, Kolkja, Varnja — where Old Believers settled centuries ago, their wooden houses painted in bright colours and their gardens famous for onions. In spring the ice breaks up in great slabs, and the shore is alive with gulls and ducks.\n\nKadri asks Arvo to follow the coastline rather than cut across, and he does it gladly: the shore is a perfect line to follow, and he has no wish to wander over the lake, where the border runs through the middle.\n\n*Navigation:* fly north-east from Tartu to the western shore of Lake Peipus at Kallaste and follow the coast north past Mustvee, staying over or close to the Estonian shore. Leave the lake at its northern end and head north to Jõhvi. Cruise 1,500 ft along the shore. Jõhvi has a short grass runway south of the town.",
+        "uk": "**Трансекта 8 — Велике озеро.** Чудське озеро — п'яте за величиною в Європі, таке широке, що із західного берега протилежний ховається за обрієм. Уздовж естонського берега тягнеться низка довгих сіл — Калласте, Колк'я, Варн'я, — де століття тому оселилися старовіри; їхні дерев'яні хати пофарбовані в яскраві кольори, а городи славляться цибулею. Навесні лід ламається величезними брилами, і берег оживає від чайок і качок.\n\nКадрі просить Арво йти вздовж берега, а не навпростець, і він робить це охоче: берег — ідеальна лінія для польоту, а блукати над озером, посередині якого проходить кордон, він не має жодного бажання.\n\n*Навігація:* летіть на північний схід від Тарту до західного берега Чудського озера біля Калласте й ідіть уздовж берега на північ повз Муствее, тримаючись над естонським берегом або поряд із ним. Залиште озеро на його північному краю й беріть на північ до Йихві. Уздовж берега 1500 футів. У Йихві коротка ґрунтова смуга на південь від міста."
+      }
+    },
+    {
+      "from": "EEJI",
+      "to": "EERE",
+      "via": [
+        {
+          "name": { "en": "Valaste Waterfall", "uk": "Водоспад Валасте" },
+          "lat": 59.4439,
+          "lon": 27.3353,
+          "q": "Q37426"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 9 — The klint.** Along the northern coast of Estonia runs the Baltic Klint, a limestone escarpment where the land ends in cliffs above the Gulf of Finland. At Valaste a small stream drops over the edge in the highest waterfall in Estonia, about thirty metres; in spring, with the snowmelt, it is at its best, and in hard winters it freezes into a pillar of ice.\n\nKadri watches the sea below the cliffs for long-tailed ducks and scoters on their way east. Then they follow the coast west and turn inland to Rakvere, where the ruins of an Order castle stand on a limestone ridge above the town and a large bronze aurochs looks out from the hill.\n\n*Navigation:* fly north from Jõhvi to the coast and find the cliffs and the Valaste waterfall. Follow the Baltic Klint west along the coast of the Gulf of Finland, then turn south-west inland to Rakvere. Cruise 1,500 ft along the coast. Rakvere has a short grass runway south of the town.",
+        "uk": "**Трансекта 9 — Глінт.** Уздовж північного узбережжя Естонії тягнеться Балтійський глінт — вапнякове урвище, де суходіл обривається кручами над Фінською затокою. Біля Валасте невеликий струмок падає з краю найвищим водоспадом Естонії — близько тридцяти метрів; навесні, з талими водами, він найкращий, а суворими зимами замерзає на крижаний стовп.\n\nКадрі видивляється в морі під кручами морянок і турпанів, що летять на схід. Далі вони йдуть узбережжям на захід і повертають углиб суходолу до Раквере, де на вапняковому хребті над містом стоять руїни орденського замку, а з пагорба дивиться великий бронзовий тур.\n\n*Навігація:* летіть на північ від Йихві до узбережжя й знайдіть урвища та водоспад Валасте. Ідіть Балтійським глінтом на захід уздовж берега Фінської затоки, потім поверніть на південний захід углиб суходолу до Раквере. Уздовж берега 1500 футів. У Раквере коротка ґрунтова смуга на південь від міста."
+      }
+    },
+    {
+      "from": "EERE",
+      "to": "EERA",
+      "via": [
+        {
+          "name": { "en": "Hara Island, Lahemaa", "uk": "Острів Хара, Лахемаа" },
+          "lat": 59.5844,
+          "lon": 25.625,
+          "q": "Q1584359"
+        },
+        {
+          "name": { "en": "Jägala Waterfall", "uk": "Водоспад Ягала" },
+          "lat": 59.4499,
+          "lon": 25.1786,
+          "q": "Q37401"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 10 — Land of bays.** Lahemaa, the \"land of bays\", was the first national park of Estonia: four long peninsulas reaching into the Gulf of Finland, fishing villages, manor houses and forests scattered with huge granite boulders left behind by the ice. Little Hara Island lies in the bay of the same name. Then west to Jägala, the widest natural waterfall in Estonia, where the river falls about eight metres over a limestone step more than fifty metres wide.\n\nOn the last approach to Rapla, Kadri adds up the numbers on her knee. Arvo does not ask what they are; he knows she will tell him when she is sure. On the ground she shows him the total, and for the first time in eleven years he asks which bird was the most numerous. \"Barnacle geese,\" she says. \"As always.\"\n\n*Navigation:* from Rakvere fly north-west to the coast of Lahemaa and Hara Bay, then west along the coast and inland to the Jägala waterfall. Keep well clear of Tallinn's controlled airspace to the west and turn south to Rapla. Cruise 1,500 ft. Rapla has a long grass runway.",
+        "uk": "**Трансекта 10 — Край заток.** Лахемаа, «край заток», — перший національний парк Естонії: чотири довгі півострови, що вдаються у Фінську затоку, рибальські села, садиби й ліси, всіяні величезними гранітними валунами, які залишив льодовик. Маленький острів Хара лежить в однойменній затоці. Далі на захід до Ягали — найширшого природного водоспаду Естонії, де ріка падає приблизно на вісім метрів із вапнякового уступу понад п'ятдесят метрів завширшки.\n\nНа останньому заході на Рапла Кадрі підбиває цифри на коліні. Арво не питає, які вони: він знає, що вона скаже, коли буде певна. На землі вона показує йому підсумок, і вперше за одинадцять років він запитує, якого птаха було найбільше. «Білощоких казарок, — каже вона. — Як завжди».\n\n*Навігація:* з Раквере летіть на північний захід до узбережжя Лахемаа й затоки Хара, далі на захід уздовж берега й углиб суходолу до водоспаду Ягала. Тримайтеся далеко від контрольованого простору Таллінна на заході й поверніть на південь до Рапла. Крейсерська висота 1500 футів. У Рапла довга ґрунтова смуга."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Matsalu_National_Park",
+    "https://en.wikipedia.org/wiki/K%C3%B5pu_Lighthouse",
+    "https://en.wikipedia.org/wiki/Kihnu",
+    "https://en.wikipedia.org/wiki/Suur_Munam%C3%A4gi",
+    "https://en.wikipedia.org/wiki/University_of_Tartu"
+  ]
+}

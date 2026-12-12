@@ -1,0 +1,112 @@
+{
+  "id": "world-vfr-cg",
+  "countries": ["CG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Congo: The Gorilla Count",
+    "uk": "Конго: Перепис горил"
+  },
+  "summary": {
+    "en": "A primatologist and a bush pilot set out from the Atlantic coast to reach the swamp forests of the far north, where a new count of western lowland gorillas is about to begin. Seven legs across the whole Republic of Congo: the Mayombe hills, the Niari valley, Brazzaville on the great river, the grass plateaux of the Batéké, the equator and the forests of the Sangha and the Ubangi.",
+    "uk": "Приматологиня й пілот-бушмен вирушають від атлантичного узбережжя до болотних лісів далекої півночі, де ось-ось почнеться новий перепис західних рівнинних горил. Сім етапів через усю Республіку Конго: пагорби Майомбе, долина Ніарі, Браззавіль над великою рікою, трав'янисті плато батеке, екватор і ліси над Сангою та Убангі."
+  },
+  "story": {
+    "en": "Dr. Grâce Mabiala has spent ten years counting gorillas on foot: nests, footprints, half-eaten stems of wild ginger, a dark shape glimpsed for a second between the trunks. This season her team in the north wants to try something new — aerial counts over the forest clearings the Congolese call *bais*, where gorillas and forest elephants come out into the open to feed on minerals and water plants. The survey plane is waiting in Impfondo. Grâce, her notebooks and two crates of camera equipment are still in Pointe-Noire.\n\nThe man who offers to take her there is Thomas Nkounkou, an old bush pilot who has flown the length of the country more times than he can remember. He does not believe in straight lines. \"If you want to count animals from the air,\" he tells her, \"first you must learn to read the land. I will teach you on the way.\"\n\nSo the trip north becomes a lesson. Over the Mayombe he shows her how the railway hides in the green folds of the hills; over the Niari how sugar cane looks from 2,500 feet; on the Batéké plateau how grass and gallery forest draw a map of every stream. In Brazzaville they look across the river at another capital, and somewhere north of Owando Thomas taps the GPS when it reads zero degrees of latitude. Every leg Grâce fills a page of her notebook with what she learns to see.\n\nFly the seven legs from the ocean to the Ubangi, read the land with Thomas, and deliver the scientist to her forest in time for the count.",
+    "uk": "Доктор Грас Мабіала десять років рахувала горил пішки: гнізда, сліди, наполовину з'їдені стебла дикого імбиру, темна постать, що на секунду майне між стовбурами. Цього сезону її команда на півночі хоче спробувати нове — рахувати з повітря над лісовими галявинами, які в Конго звуть *баї*: туди горили й лісові слони виходять на відкрите, щоб поласувати мінералами й водяними рослинами. Літак для обльотів чекає в Імпфондо. А Грас, її нотатники й дві скрині з камерами досі в Пуент-Нуарі.\n\nДовезти її береться Тома Нкунку — старий пілот-бушмен, який облітав країну вздовж і впоперек стільки разів, що й сам не злічить. У прямі лінії він не вірить. «Хочеш рахувати звірів з повітря, — каже він їй, — спершу навчися читати землю. Я навчу тебе дорогою».\n\nТож переліт на північ перетворюється на урок. Над Майомбе він показує, як залізниця ховається в зелених складках пагорбів; над Ніарі — який вигляд має цукрова тростина з 2500 футів; на плато батеке — як трава й галерейні ліси малюють мапу кожного струмка. У Браззавілі вони дивляться через ріку на іншу столицю, а десь на північ від Овандо Тома стукає пальцем по GPS, коли той показує нуль градусів широти. На кожному етапі Грас заповнює сторінку нотатника тим, що навчилася бачити.\n\nПролетіть сім етапів від океану до Убангі, читайте землю разом із Тома й доставте науковицю до її лісу якраз до початку перепису."
+  },
+  "legs": [
+    {
+      "from": "FCPP",
+      "to": "XFC0006",
+      "via": [{ "name": { "en": "Loango Bay", "uk": "Затока Лоанго" }, "lat": -4.65, "lon": 11.8 }],
+      "briefing": {
+        "en": "**Lesson 1 — The hills that hide a railway.** Pointe-Noire is Congo's door to the sea: an oil town and the country's only deep-water port. Thomas first takes Grâce north along the beach to Loango Bay, once the harbour of the old Kingdom of Loango, where a long, sad history of the Atlantic trade began. Then he turns inland into the Mayombe, a range of steep, forested hills. \"Look for the thin line that never climbs too fast,\" he says — the Congo-Ocean Railway, finished in 1934 to link the coast with Brazzaville, threading its tunnels and bridges through the green.\n\n*Navigation:* depart Pointe-Noire to the north and follow the coast to Loango Bay, then turn east-north-east over the Mayombe. The hills rise to around 2,500 ft, so cruise at 4,500 ft and keep an eye on cloud sitting on the ridges. Once over the crest, the Niari plain opens up and Dolisie lies ahead; its paved runway is on the north side of the town.",
+        "uk": "**Урок 1 — Пагорби, що ховають залізницю.** Пуент-Нуар — морські ворота Конго: нафтове місто і єдиний у країні глибоководний порт. Спершу Тома веде Грас на північ уздовж пляжу до затоки Лоанго — колишньої гавані давнього королівства Лоанго, звідки почалася довга й сумна історія атлантичної торгівлі. Далі він повертає вглиб суходолу, до Майомбе — пасма крутих лісистих пагорбів. «Шукай тонку лінію, що ніколи не дереться вгору надто стрімко», — каже він. Це залізниця Конго — Океан, добудована 1934 року, щоб з'єднати узбережжя з Браззавілем: вона протягує свої тунелі й мости крізь зелень.\n\n*Навігація:* злітайте з Пуент-Нуара на північ і тримайтеся узбережжя до затоки Лоанго, потім беріть на схід-північний схід над Майомбе. Пагорби сягають близько 2500 футів, тож летіть на 4500 футах і стежте за хмарами, що лягають на хребти. За гребенем відкривається рівнина Ніарі й попереду Долізі; асфальтова смуга — на північному боці міста."
+      }
+    },
+    {
+      "from": "XFC0006",
+      "to": "XFC0005",
+      "via": [{ "name": { "en": "Nkayi", "uk": "Нкаї" }, "lat": -4.1833, "lon": 13.2833 }],
+      "briefing": {
+        "en": "**Lesson 2 — Fields in straight lines.** The Niari valley is the farm belt of the south. \"Nature draws in curves,\" Thomas explains, \"people draw in rectangles.\" Around Nkayi the rectangles are sugar cane: huge plantations, mills and the railway that carries the sugar to the coast. Grâce writes down her first rule of aerial survey: learn what people have made, and the wild will stand out on its own. North of the valley the land rises again into rolling, wooded country, and the small town of Sibiti sits among the hills of the Lékoumou.\n\n*Navigation:* fly east along the Niari valley, following the railway and the main road to the sugar town of Nkayi, recognisable by its plantations and factory chimneys. From Nkayi turn north over the hills to Sibiti. Cruise 3,500 ft. Sibiti's runway lies on a ridge among wooded hills; check the wind and expect some turbulence on short final on a warm afternoon.",
+        "uk": "**Урок 2 — Поля по лінійці.** Долина Ніарі — хлібний пояс півдня. «Природа малює кривими, — пояснює Тома, — а люди — прямокутниками». Навколо Нкаї прямокутники — це цукрова тростина: величезні плантації, цукроварні й залізниця, що везе цукор до узбережжя. Грас записує перше правило повітряного обліку: вивчи те, що зробили люди, — і дике вирізниться саме. На північ від долини земля знову здіймається хвилястими лісистими пагорбами, і серед них, на землях Лекуму, стоїть невелике містечко Сібіті.\n\n*Навігація:* летіть на схід уздовж долини Ніарі, тримаючись залізниці й головної дороги, до цукрового міста Нкаї — його видно за плантаціями й заводськими трубами. Від Нкаї поверніть на північ через пагорби до Сібіті. Крейсерська висота 3500 футів. Смуга Сібіті лежить на гребені серед лісистих пагорбів; перевірте вітер і будьте готові до бовтанки на короткій прямій у спекотне пообіддя."
+      }
+    },
+    {
+      "from": "XFC0005",
+      "to": "FCBB",
+      "via": [
+        { "name": { "en": "Mindouli", "uk": "Міндулі" }, "lat": -4.2747, "lon": 14.3575 },
+        {
+          "name": { "en": "Palace of the Nation", "uk": "Палац нації" },
+          "lat": -4.3025,
+          "lon": 15.2801,
+          "q": "Q2878705"
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 3 — Two capitals, one river.** The long leg to Brazzaville crosses the country of the Pool, where the railway climbs past the old copper town of Mindouli. Then the horizon fills with water: the Congo River, the second largest in the world by flow, widening into the lake of Pool Malebo. Brazzaville grew from the post founded here in 1880 by the explorer Pierre Savorgnan de Brazza. Across the river lies Kinshasa — two capitals facing each other across a few kilometres of brown water. \"Remember this,\" Thomas says. \"Up north, every river is a road.\"\n\n*Navigation:* head south-east over the hills to rejoin the railway at Mindouli, then follow it east towards the Pool. Cruise 3,500 ft and descend over the outskirts as you approach the city, staying west of the river — the far bank is another country. Brazzaville Maya-Maya is a busy international airport: listen to the tower carefully and expect jets.",
+        "uk": "**Урок 3 — Дві столиці, одна ріка.** Довгий етап до Браззавіля перетинає край Пул, де залізниця підіймається повз старе мідне містечко Міндулі. Потім обрій заповнює вода: ріка Конго, друга у світі за водністю, розливається тут озером Пул-Малебо. Браззавіль виріс із поста, який 1880 року заснував тут дослідник П'єр Саворньян де Бразза. Через ріку — Кіншаса: дві столиці, що дивляться одна на одну через кілька кілометрів бурої води. «Запам'ятай, — каже Тома. — На півночі кожна ріка — це дорога».\n\n*Навігація:* ідіть на південний схід через пагорби до залізниці біля Міндулі й далі тримайтеся її на схід, до Пулу. Крейсерська висота 3500 футів; знижуйтеся над передмістями, наближаючись до міста, і тримайтеся на захід від ріки — протилежний берег уже інша країна. Браззавіль Мая-Мая — жвавий міжнародний аеропорт: уважно слухайте вежу й будьте готові до реактивних літаків."
+      }
+    },
+    {
+      "from": "FCBB",
+      "to": "XFC0004",
+      "via": [
+        {
+          "name": { "en": "Mbamou Island", "uk": "Острів Мбаму" },
+          "lat": -4.2153,
+          "lon": 15.4144,
+          "q": "Q1188562"
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 4 — Reading the grass.** Before heading north Thomas swings out over Pool Malebo and the island of Mbamou, a long green raft in the middle of the river, with Kinshasa's towers on the far side. Then the land changes completely. The Batéké plateaux are high, sandy grasslands cut by deep valleys full of forest. \"See how the trees follow the water?\" Grâce sketches it: every stream is a dark green finger on a pale green hand. It is the best lesson yet for a survey pilot — on open grass even a single antelope would show.\n\n*Navigation:* after departure turn east over Pool Malebo to see Mbamou Island, staying on the Congolese side, then turn north-west over the savanna. Cruise 4,500 ft; the plateau rises steadily under you. Djambala is a hilltop town on the plateau; the field elevation is well above Brazzaville's, so check your density altitude on a hot day.",
+        "uk": "**Урок 4 — Читати траву.** Перш ніж рушити на північ, Тома робить коло над Пул-Малебо й островом Мбаму — довгим зеленим плотом посеред ріки, за яким видніються вежі Кіншаси. А потім земля змінюється цілковито. Плато батеке — високі піщані степи, порізані глибокими долинами, повними лісу. «Бачиш, як дерева йдуть за водою?» Грас замальовує: кожен струмок — темно-зелений палець на блідо-зеленій долоні. Це найкращий урок для пілота обліку: на відкритій траві видно навіть одну-єдину антилопу.\n\n*Навігація:* після зльоту поверніть на схід над Пул-Малебо, щоб побачити острів Мбаму, тримаючись конголезького боку, потім беріть на північний захід над савану. Крейсерська висота 4500 футів; плато поступово здіймається під вами. Джамбала — місто на вершині плато; аеродром значно вищий за браззавільський, тож у спеку врахуйте висоту за щільністю."
+      }
+    },
+    {
+      "from": "XFC0004",
+      "to": "FCOO",
+      "via": [{ "name": { "en": "Gamboma", "uk": "Гамбома" }, "lat": -1.8711, "lon": 15.8781 }],
+      "briefing": {
+        "en": "**Lesson 5 — Where the plateau ends.** This is the longest leg of the trip, from the grass country into the forest. Thomas follows the edge of the plateau to Gamboma on the Nkéni river, and from there the land falls away northward into the basin of the Congo's great tributaries. The savanna breaks into islands, the islands shrink, and finally the forest closes like a lid. Owando, once called Fort-Rousset, stands where the forest begins in earnest. Grâce notices she has stopped looking at the map: she is reading the land.\n\n*Navigation:* fly north-east across the plateau to Gamboma, then north over the transition from savanna to forest to Owando. Cruise 4,500 ft. Carry enough fuel and keep an alternate in mind — there are few roads and almost no landing places on the way. Owando has a long paved runway on the edge of the town.",
+        "uk": "**Урок 5 — Там, де кінчається плато.** Це найдовший етап подорожі: з трав'яного краю до лісу. Тома веде вздовж краю плато до Гамбоми на річці Нкені, а звідти земля спадає на північ, у басейн великих приток Конго. Савана розпадається на острови, острови меншають, і врешті ліс зачиняється, мов кришка. Овандо, колись Форт-Руссе, стоїть там, де ліс починається насправді. Грас помічає, що вже не дивиться на мапу: вона читає землю.\n\n*Навігація:* летіть на північний схід через плато до Гамбоми, потім на північ над переходом від савани до лісу — до Овандо. Крейсерська висота 4500 футів. Візьміть достатньо пального й майте на думці запасний аеродром: доріг і посадкових майданчиків дорогою майже немає. Овандо має довгу асфальтову смугу на околиці міста."
+      }
+    },
+    {
+      "from": "FCOO",
+      "to": "FCOU",
+      "via": [
+        {
+          "name": { "en": "Makoua (Equator)", "uk": "Макуа (екватор)" },
+          "lat": -0.0067,
+          "lon": 15.6181
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 6 — Zero degrees.** Half an hour out of Owando the town of Makoua slides under the nose, and the GPS reads 0°00'. Thomas rocks the wings: they have crossed the equator. Over the horizon to the west lies Odzala-Kokoua, one of the oldest national parks in Africa, established in 1935, where the bais are full of gorillas and elephants. Ahead the forest is unbroken all the way to the Sangha river and Ouesso, a river port close to the borders of Cameroon and the Central African Republic. The Sangha Trinational, a forest shared by the three countries, is a World Heritage Site.\n\n*Navigation:* fly north-west to Makoua on the equator, then north over continuous forest to Ouesso. Cruise 3,500 ft. Afternoon storms build quickly here — fly early and give towering cumulus a wide berth. Ouesso's long runway lies beside the town on the Sangha.",
+        "uk": "**Урок 6 — Нуль градусів.** За пів години від Овандо під носом пропливає містечко Макуа, і GPS показує 0°00'. Тома погойдує крилами: вони перетнули екватор. За обрієм на заході — Одзала-Кокуа, один із найстаріших національних парків Африки, заснований 1935 року, де на баях повно горил і слонів. Попереду ліс тягнеться суцільно аж до річки Санга й Уессо — річкового порту біля кордонів Камеруну й Центральноафриканської Республіки. Тринаціональний парк Санга — ліс, який ділять три країни, — внесено до Світової спадщини.\n\n*Навігація:* летіть на північний захід до Макуа на екваторі, далі на північ над суцільним лісом до Уессо. Крейсерська висота 3500 футів. Пообідні грози тут наростають швидко — вилітайте зранку й обходьте купчасто-дощові хмари з великим запасом. Довга смуга Уессо — поруч із містом над Сангою."
+      }
+    },
+    {
+      "from": "FCOU",
+      "to": "XFC0003",
+      "via": [
+        {
+          "name": { "en": "Lake Télé", "uk": "Озеро Теле" },
+          "lat": 1.3333,
+          "lon": 17.15,
+          "q": "Q1799617"
+        }
+      ],
+      "briefing": {
+        "en": "**Lesson 7 — The round lake.** The last leg crosses the wildest country of the trip: swamp forest between the Sangha and the Ubangi, flooded for half the year. In the middle lies Lake Télé, an almost perfectly round lake that local stories fill with a mysterious creature, the mokele-mbembe. Grâce laughs — she has come to count real animals. On the far side the Ubangi river appears, a wide brown road, and on its bank Impfondo, where the survey plane is waiting. Grâce closes her notebook: seven pages, seven lessons, and the land has started to make sense.\n\n*Navigation:* fly east-south-east over the swamp forest to Lake Télé, then east-north-east to the Ubangi river and Impfondo. Cruise 3,000 ft. There are no roads at all below; keep the lake and then the river as your references. Impfondo's paved runway is just west of the river; the bank beyond it is another country, so do not overshoot east.",
+        "uk": "**Урок 7 — Кругле озеро.** Останній етап перетинає найдикіший край подорожі: болотні ліси між Сангою та Убангі, затоплені пів року. Посередині — озеро Теле, майже ідеально кругле, яке місцеві перекази населяють таємничою істотою мокеле-мбембе. Грас сміється: вона прилетіла рахувати справжніх звірів. На протилежному боці з'являється Убангі — широка бура дорога, а на її березі Імпфондо, де чекає літак для обліку. Грас закриває нотатник: сім сторінок, сім уроків, і земля нарешті почала мати сенс.\n\n*Навігація:* летіть на схід-південний схід над болотним лісом до озера Теле, потім на схід-північний схід до Убангі й Імпфондо. Крейсерська висота 3000 футів. Доріг унизу немає зовсім — орієнтуйтеся спершу на озеро, потім на ріку. Асфальтова смуга Імпфондо — трохи на захід від ріки; протилежний берег уже інша країна, тож не проскакуйте на схід."
+      }
+    }
+  ],
+  "sources": []
+}

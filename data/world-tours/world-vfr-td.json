@@ -1,0 +1,94 @@
+{
+  "id": "world-vfr-td",
+  "countries": ["TD", "NE", "NG", "CM"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Chad: The Boatman's Rivers",
+    "uk": "Чад: Ріки старого човняра"
+  },
+  "summary": {
+    "en": "A young pilot from N'Djamena flies her grandfather, a retired river boatman, over the waters of his life: Lake Chad, the Komadugu Yobe, the floodplains of the Logone and the Chari down to Sarh. Five long legs across the Sahel and the southern savanna, with short visits to Chad's neighbours where the country has no airfields.",
+    "uk": "Молода пілотка з Нджамени везе свого діда, колишнього річкового човняра, над водами його життя: озером Чад, річкою Комадугу-Йобе, заплавами Логоне й Шарі аж до Сара. П'ять довгих етапів через Сахель і південну савану з короткими візитами до сусідів Чаду там, де в країні немає аеродромів."
+  },
+  "story": {
+    "en": "For forty years Moussa carried people, millet, dried fish and goats in his long wooden boat on the Chari and the Logone, the two rivers that meet at N'Djamena and flow together into Lake Chad. He knew every sandbank and every village landing between the lake and Sarh. Now he is eighty, his knees no longer let him stand in a boat, and the lake he remembers as an inland sea has shrunk to a fraction of its size in the 1960s.\n\nHis granddaughter Halimé learned to fly at the aero club in N'Djamena. When she finally has her licence and a borrowed four-seater for a week, she asks her grandfather where he would like to go. \"Show me the water,\" he says. \"All of it.\"\n\nThat is harder than it sounds. Chad is enormous, and outside the capital it has only a few airfields, hundreds of miles apart; the great north — the Tibesti, the Ennedi, the blue lakes of Ounianga — is far beyond the reach of a small piston aircraft. So Halimé plans a loop around the lake and the southern rivers, borrowing airfields in Niger, Nigeria and Cameroon to bridge the gaps. Moussa does not mind: the rivers never cared about borders either, and the fishermen of the lake have always come from all four shores.\n\nThe legs are long and the air is hot; there is harmattan dust in the dry season and towering storms in the wet. Fly the five legs in order. Each briefing is a day of the journey, told with the old boatman's memories and his granddaughter's navigation notes.",
+    "uk": "Сорок років Мусса возив людей, просо, в'ялену рибу й кіз у своєму довгому дерев'яному човні по Шарі й Логоне — двох ріках, що зустрічаються в Нджамені й разом течуть до озера Чад. Він знав кожну мілину й кожну сільську пристань між озером і Саром. Тепер йому вісімдесят, коліна вже не дозволяють стояти в човні, а озеро, яке він пам'ятає внутрішнім морем, зменшилося до дрібки того, яким було в 1960-х.\n\nЙого онука Халіме навчилася літати в аероклубі Нджамени. Коли вона нарешті має свідоцтво пілота й позичений на тиждень чотиримісник, то питає діда, куди він хотів би полетіти. «Покажи мені воду, — каже він. — Усю».\n\nЦе складніше, ніж здається. Чад величезний, а поза столицею в ньому лише кілька аеродромів, розкиданих за сотні миль один від одного; велика північ — Тібесті, Еннеді, сині озера Унянги — далеко поза досяжністю малого поршневого літака. Тож Халіме планує петлю довкола озера й південних рік, позичаючи аеродроми в Нігері, Нігерії та Камеруні, щоб подолати прогалини. Мусса не проти: рікам кордони теж ніколи не були важливі, а рибалки на озері завжди сходилися з усіх чотирьох берегів.\n\nЕтапи довгі, повітря гаряче; у сухий сезон — пил харматану, у вологий — велетенські грози. Летіть п'ять етапів по черзі. Кожен брифінг — день подорожі, розказаний спогадами старого човняра й навігаційними нотатками його онуки."
+  },
+  "legs": [
+    {
+      "from": "FTTJ",
+      "to": "DRZF",
+      "via": [
+        {
+          "name": { "en": "Lake Chad", "uk": "Озеро Чад" },
+          "lat": 13.0979,
+          "lon": 14.5338,
+          "q": "Q125309"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1 — The inland sea.** N'Djamena was called Fort-Lamy until 1973; Moussa still says \"Fort-Lamy\" out of habit. Halimé takes off over the meeting of the Chari and the Logone, where his boat used to tie up, and heads north to the lake. Where he remembers open water to the horizon, she sees a maze of reeds, floating islands and channels, with open pools between them. Herders still swim their cattle between the islands — the Kuri breed, with huge, swollen horns that help them float. Then the two of them cross the western shore to Diffa in Niger, on the Komadugu Yobe, the river that feeds the lake from the west.\n\n*Navigation:* depart N'Djamena as instructed by ATC and fly north-west along the lower Chari to its delta. Cruise over the southern part of the lake at 2,500 ft, then cross the reed beds and the dry former lake floor west to the Komadugu Yobe and Diffa. Coordinate the border crossing in advance. This leg is about 177 NM over featureless country: plan fuel carefully and expect harmattan haze. Diffa has a paved runway.",
+        "uk": "**День 1 — Внутрішнє море.** До 1973 року Нджамена звалася Форт-Ламі; Мусса за звичкою досі каже «Форт-Ламі». Халіме злітає над злиттям Шарі й Логоне, де колись причалював його човен, і бере курс на північ, до озера. Там, де він пам'ятає відкриту воду аж до обрію, вона бачить лабіринт очерету, плавучих островів і проток із відкритими плесами між ними. Пастухи й досі переправляють худобу вплав між островами — породу курі з величезними здутими рогами, які допомагають тваринам триматися на воді. Далі вони перетинають західний берег до Діффи в Нігері, на річці Комадугу-Йобе, що живить озеро із заходу.\n\n*Навігація:* вилітайте з Нджамени за вказівками диспетчера й летіть на північний захід уздовж нижньої Шарі до її дельти. Над південною частиною озера крейсерська висота 2500 футів, далі перетніть очерети й сухе колишнє дно озера на захід до Комадугу-Йобе й Діффи. Узгодьте перетин кордону заздалегідь. Етап має близько 177 миль над одноманітною місцевістю: ретельно розрахуйте пальне й чекайте серпанку харматану. У Діффі смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "DRZF",
+      "to": "DNMA",
+      "via": [{ "name": { "en": "Monguno", "uk": "Монгуно" }, "lat": 12.67, "lon": 13.61 }],
+      "briefing": {
+        "en": "**Day 2 — The old kingdom.** Moussa's grandfather traded dried fish with the merchants of Borno, and the old man tells Halimé about Kanem-Bornu, the empire that ruled the lands around Lake Chad for about a thousand years, one of the longest-lasting states in African history. Today they fly over its heartland: dry plains, dunes fixed by grass, seasonal pools and the old road that runs from the lake shore through the market town of Monguno to Maiduguri, the great city of the region.\n\n*Navigation:* fly south-east from Diffa, crossing the Komadugu Yobe into Nigeria, over flat sandy plains to Monguno. Then follow the main road south-west to Maiduguri. Cruise 3,500 ft; keep at least 1,500 ft above ground over towns. There are few landmarks besides roads and villages, so keep a careful log of times and headings. Maiduguri has a long paved runway; contact the tower early.",
+        "uk": "**День 2 — Старе царство.** Муссин дід торгував в'яленою рибою з купцями Борну, і старий розповідає Халіме про Канем-Борну — державу, що близько тисячі років правила землями довкола озера Чад і була однією з найдовговічніших в історії Африки. Сьогодні вони летять над її серцем: сухі рівнини, закріплені травою дюни, сезонні калюжі й старий шлях, що веде від берега озера через торгове містечко Монгуно до Майдугурі, великого міста краю.\n\n*Навігація:* летіть на південний схід від Діффи, перетинаючи Комадугу-Йобе на території Нігерії, над пласкими піщаними рівнинами до Монгуно. Далі вздовж головної дороги на південний захід до Майдугурі. Крейсерська висота 3500 футів; над містами щонайменше 1500 футів над землею. Орієнтирів, крім доріг і сіл, мало, тож ретельно записуйте час і курси. У Майдугурі довга смуга з твердим покриттям; заздалегідь зв'яжіться з вежею."
+      }
+    },
+    {
+      "from": "DNMA",
+      "to": "FKKL",
+      "via": [
+        {
+          "name": { "en": "Waza National Park", "uk": "Національний парк Ваза" },
+          "lat": 11.2667,
+          "lon": 14.4167,
+          "q": "Q1751924"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 3 — The floodplain.** When the rains come, the Logone spills out of its banks and floods a vast plain between Chad and Cameroon; when the water retreats, grass grows tall and the animals come. Moussa used to see giraffes from his boat on the edge of the floodplain. Halimé finds the plain from the air at Waza National Park, a flat land of acacias and waterholes, and flies over it at a respectful height before turning south to Maroua, the city at the foot of the Mandara mountains.\n\n*Navigation:* fly east from Maiduguri across the plains into Cameroon, to the northern edge of the Waza park. Overfly the park at least 2,000 ft above ground so as not to disturb the animals, then turn south along the main road to Maroua, with the Mandara mountains rising on your right. Cruise 3,500 ft. Maroua Salak lies south-east of the city; afternoon thermals over the plain make the approach bumpy.",
+        "uk": "**День 3 — Заплава.** Коли приходять дощі, Логоне виходить із берегів і затоплює величезну рівнину між Чадом і Камеруном; коли вода відступає, виростає висока трава й приходять тварини. Мусса колись бачив зі свого човна жирафів на краю заплави. Халіме знаходить рівнину з повітря в національному парку Ваза — пласкому краї акацій і водопоїв — і пролітає над ним на шанобливій висоті, перш ніж повернути на південь до Маруа, міста біля підніжжя гір Мандара.\n\n*Навігація:* летіть на схід від Майдугурі через рівнини до Камеруну, до північного краю парку Ваза. Над парком тримайтеся щонайменше 2000 футів над землею, щоб не турбувати тварин, потім поверніть на південь уздовж головної дороги до Маруа; праворуч здіймаються гори Мандара. Крейсерська висота 3500 футів. Аеропорт Маруа-Салак лежить на південний схід від міста; пообідні термічні потоки над рівниною роблять захід неспокійним."
+      }
+    },
+    {
+      "from": "FKKL",
+      "to": "FTTD",
+      "via": [
+        {
+          "name": { "en": "Lake Fianga", "uk": "Озеро Фіанга" },
+          "lat": 9.9667,
+          "lon": 15.2,
+          "q": "Q1370490"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 4 — Back on the Logone.** Today they come home to Chad. Lake Fianga lies on the border, a shallow lake in the wetlands between the Logone and the Benue basins; in big flood years water from the Logone can spill through these wetlands towards the Benue and on to the Atlantic. Moussa remembers fishermen there with long conical traps. Beyond, Halimé picks up the Logone itself and follows it upstream to Moundou, the main town of the south-west, a centre of the cotton country where her grandfather once delivered a boat-load of bicycles.\n\n*Navigation:* fly south-east from Maroua over the plains to Lake Fianga, a dark patch of water and marsh on the border; circle at 2,000 ft. Then continue south-east, cross the Logone and follow the river upstream over savanna and fields to Moundou. Cruise 3,500 ft. The leg is about 160 NM; in the wet season expect storms building by early afternoon. Moundou has a long paved runway beside the river.",
+        "uk": "**День 4 — Знову на Логоне.** Сьогодні вони повертаються додому, до Чаду. Озеро Фіанга лежить на кордоні — мілке озеро серед боліт між басейнами Логоне й Бенуе; у роки великих повеней вода з Логоне може переливатися крізь ці болота до Бенуе, а далі аж до Атлантики. Мусса пам'ятає тамтешніх рибалок із довгими конусними пастками. Далі Халіме виходить на саму Логоне й летить угору за течією до Мунду — головного міста південного заходу, осередку бавовняного краю, куди дід колись привіз цілий човен велосипедів.\n\n*Навігація:* летіть на південний схід від Маруа над рівнинами до озера Фіанга — темної плями води й боліт на кордоні; зробіть коло на 2000 футах. Далі на південний схід, перетніть Логоне й летіть угору за течією над саваною й полями до Мунду. Крейсерська висота 3500 футів. Етап має близько 160 миль; у сезон дощів грози збираються вже на початку пообіддя. У Мунду довга смуга з твердим покриттям біля річки."
+      }
+    },
+    {
+      "from": "FTTD",
+      "to": "FTTA",
+      "via": [
+        {
+          "name": { "en": "Manda National Park", "uk": "Національний парк Манда" },
+          "lat": 9.2942,
+          "lon": 17.9403,
+          "q": "Q1109041"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 5 — The town of the boat's birth.** The last day takes them east across the green south of Chad, where the savanna is dotted with villages, mango trees and fields of cotton and sorghum. Before Sarh they cross Manda National Park on the Chari, where Moussa once saw hippos and crocodiles in the river bends. Sarh, called Fort-Archambault in colonial times, is where his boat was built, and where he began his career as a boy holding a pole. Halimé circles the river landing twice; the old man is quiet for a long time, then says the river is just as he left it. That is enough.\n\n*Navigation:* fly east from Moundou over well-watered savanna and farmland, crossing several tributaries of the Chari. Pass over Manda National Park at 2,000 ft above ground or higher, then follow the Chari the last miles into Sarh. Cruise 3,500 ft. This leg is about 145 NM. Sarh has a shorter unpaved runway (about 1,400 m) which can be soft after rain.",
+        "uk": "**День 5 — Місто, де народився човен.** Останній день веде їх на схід через зелений південь Чаду, де савану всіяли села, мангові дерева й поля бавовни та сорго. Перед Саром вони перетинають національний парк Манда на Шарі, де Мусса колись бачив у вигинах ріки гіпопотамів і крокодилів. Сар, що за колоніальних часів звався Форт-Аршамбо, — місто, де збудували його човен і де він хлопчиком із жердиною в руках почав свою працю. Халіме двічі кружляє над річковою пристанню; старий довго мовчить, а потім каже, що ріка така сама, якою він її залишив. І цього досить.\n\n*Навігація:* летіть на схід від Мунду над багатою на воду саваною й полями, перетинаючи кілька приток Шарі. Над національним парком Манда тримайтеся щонайменше 2000 футів над землею, потім останні милі летіть уздовж Шарі до Сара. Крейсерська висота 3500 футів. Етап має близько 145 миль. У Сарі коротша ґрунтова смуга (близько 1400 м), яка після дощу може розмокати."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Monguno"]
+}

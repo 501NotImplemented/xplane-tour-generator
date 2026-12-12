@@ -1,0 +1,174 @@
+{
+  "id": "world-vfr-windwards",
+  "countries": ["GP", "DM", "MQ", "LC", "VC", "GD", "BB", "TT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Windward Islands: The Carnival Band — Guadeloupe to Trinidad",
+    "uk": "Навітряні острови: Карнавальний оркестр — від Гваделупи до Тринідаду"
+  },
+  "summary": {
+    "en": "A drummer from Guadeloupe has been invited to play at the Carnival in Trinidad — on condition that she brings a band. With a borrowed four-seater and a friend in the left seat, she flies south down the island chain, picking up a musician on every island. Eleven legs past volcanoes, reefs and spice plantations, with a detour east to Barbados.",
+    "uk": "Барабанщицю з Гваделупи запросили зіграти на карнавалі в Тринідаді — за умови, що вона привезе оркестр. Позиченим чотиримісником, із подругою в лівому кріслі, вона летить на південь уздовж ланцюга островів і на кожному забирає по музиканту. Одинадцять етапів повз вулкани, рифи й плантації прянощів — і гак на схід, до Барбадосу."
+  },
+  "story": {
+    "en": "Nadège Bellon plays the *ka*, the big hand drum of Guadeloupe, and when a steelband from Port of Spain heard her at a festival, they made her an offer: come and play with us at Carnival. Then, half joking, they added: and bring a band.\n\nNadège took the joke seriously. Every island in the Windward chain has its own music, she reasoned, and every island has someone who plays it. Why not collect one musician from each and arrive in Trinidad with the whole chain on board? Her old school friend Céline, a commercial pilot on her days off, found a four-seater and agreed to fly it. Four seats meant that only two musicians could fly at a time: the others would follow by ferry and island hopper, while their instruments rode in the luggage bay. That only made it better.\n\nThe route runs south along one of the most beautiful lines of islands on Earth. They are the tops of a chain of volcanoes rising from the sea: La Soufrière in Guadeloupe, the peaks of Dominica, Mount Pelée, the Pitons of Saint Lucia, La Soufrière of Saint Vincent, the hills of Grenada. On 7 and 8 May 1902 two of them erupted a day apart, and the second destroyed the town of Saint-Pierre in Martinique. Barbados lies apart to the east, a low island of coral rather than fire, and the band insists on a detour to fetch a drummer there.\n\nThe last island is Trinidad, where the steel pan was born in the 20th century from oil drums and stubbornness. By then the luggage bay holds a drum, a cuatro, a fiddle, a pan and the songs of nine islands.\n\nEach leg is a verse of the journey. Fly them in order and bring the band to Carnival on time.",
+    "uk": "Надеж Беллон грає на *ка* — великому ручному барабані Гваделупи, — і коли стілбенд із Порт-оф-Спейна почув її на фестивалі, музиканти зробили їй пропозицію: приїзди зіграти з нами на карнавалі. І, напівжартома, додали: і привези оркестр.\n\nНадеж поставилася до жарту серйозно. Кожен острів Навітряного ланцюга має свою музику, міркувала вона, і на кожному є хтось, хто її грає. Чому б не зібрати по музиканту з кожного й не прилетіти до Тринідаду з усім ланцюгом на борту? Її шкільна подруга Селін, комерційна пілотка, у вихідні знайшла чотиримісний літак і погодилася його вести. Чотири місця означали, що летіти водночас зможуть лише двоє музикантів: решта добиратиметься поромами й місцевими рейсами, а їхні інструменти поїдуть у багажнику. Від того все ставало тільки цікавішим.\n\nМаршрут іде на південь уздовж однієї з найгарніших низок островів на Землі. Це верхівки ланцюга вулканів, що здіймаються з моря: Суфрієр на Гваделупі, вершини Домініки, гора Пеле, Пітони Сент-Люсії, Суфрієр на Сент-Вінсенті, пагорби Гренади. 7 і 8 травня 1902 року два з них вивергалися з різницею в один день, і другий знищив місто Сен-П'єр на Мартиніці. Барбадос лежить окремо, на сході, — низький острів із корала, а не з вогню, — і оркестр наполягає на гаку, щоб забрати звідти барабанщика.\n\nОстанній острів — Тринідад, де у XX столітті зі старих нафтових бочок і впертості народився стілпен. На той час у багажнику їдуть барабан, куатро, скрипка, пен і пісні дев'яти островів.\n\nКожен етап — куплет подорожі. Пролетіть їх по черзі й доставте оркестр на карнавал вчасно."
+  },
+  "legs": [
+    {
+      "from": "TFFC",
+      "to": "TFFB",
+      "via": [
+        { "name": { "en": "Pointe-à-Pitre", "uk": "Пуент-а-Пітр" }, "lat": 16.24, "lon": -61.533 },
+        {
+          "name": { "en": "La Soufrière, Guadeloupe", "uk": "Суфрієр, Гваделупа" },
+          "lat": 16.044,
+          "lon": -61.664
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 1 — Two wings of a butterfly.** Guadeloupe looks like a butterfly from above: Grande-Terre, flat and covered in sugar cane, and Basse-Terre, mountainous and green, joined at Pointe-à-Pitre by a narrow channel. Nadège loads her *ka* at Saint-François on the eastern wing and asks Céline to show her the island the way a bird sees it.\n\nThey cross the city and the channel and fly down the leeward coast past La Soufrière, at about 1,470 metres the highest summit of the Lesser Antilles, usually hidden in its own cloud. At Baillif a fiddler from the town is waiting.\n\n*Navigation:* depart Saint-François west along the south coast of Grande-Terre at 2,500 ft; the runway is short, about 600 m, so take off with care. Cross Pointe-à-Pitre under the Pole Caraïbes control zone as cleared, then follow the south coast of Basse-Terre, passing La Soufrière well to the side. Baillif's short runway (about 600 m) lies on the coast north of Basse-Terre town; mountains rise steeply behind it.",
+        "uk": "**Куплет 1 — Два крила метелика.** Згори Гваделупа схожа на метелика: Гранд-Тер, рівнинна й укрита цукровою тростиною, і Бас-Тер, гориста й зелена, з'єднані в Пуент-а-Пітрі вузькою протокою. Надеж завантажує свій *ка* в Сен-Франсуа на східному крилі й просить Селін показати їй острів так, як бачить його птах.\n\nВони перетинають місто й протоку та летять підвітряним берегом повз Суфрієр — близько 1470 метрів, найвищу вершину Малих Антильських островів, яка зазвичай ховається у власній хмарі. У Байї на них чекає скрипаль із містечка.\n\n*Навігація:* вилітайте із Сен-Франсуа на захід уздовж південного берега Гранд-Тер на 2500 футах; смуга коротка, близько 600 м, тож злітайте обережно. Пуент-а-Пітр перетинайте в зоні контролю аеропорту Поль-Карайб, як дозволять, далі південним берегом Бас-Тер, проходячи Суфрієр далеко збоку. Коротка смуга Байї (близько 600 м) лежить на березі на північ від міста Бас-Тер; позаду круто здіймаються гори."
+      }
+    },
+    {
+      "from": "TFFB",
+      "to": "TFFM",
+      "via": [{ "airport": "TFFS", "action": "low-pass", "lat": 15.8644, "lon": -61.5806 }],
+      "briefing": {
+        "en": "**Verse 2 — The little islands.** South of Guadeloupe lie its small sisters. Les Saintes are a cluster of steep islets around one of the most beautiful bays in the Caribbean, with a tiny airstrip squeezed between two hills on Terre-de-Haut. The fiddler wants to see it, and Céline, who has landed there once and promised herself never again, settles for a low pass.\n\nThen east to Marie-Galante, round and flat, famous for its windmills, its ox carts and its rum. Here a young singer of *gwoka* songs joins the band; the drum and the voice belong together.\n\n*Navigation:* depart Baillif south along the coast at 2,000 ft and cross the channel to Les Saintes. Fly a low pass along the Terre-de-Haut strip only if conditions allow — it is short and surrounded by terrain. Then head east across open water, about 18 NM, at 3,500 ft for gliding distance. Marie-Galante airport lies inland near Grand-Bourg on the south-west side of the island.",
+        "uk": "**Куплет 2 — Маленькі острови.** На південь від Гваделупи лежать її менші сестри. Ле-Сент — купка стрімких острівців довкола однієї з найгарніших заток Карибів, із крихітною смугою, затиснутою між двома пагорбами на Тер-де-О. Скрипаль хоче її побачити, а Селін, яка колись там сідала й пообіцяла собі більше ніколи, обмежується проходом на малій висоті.\n\nДалі на схід — до Марі-Галант, круглої й рівної, славетної вітряками, воловими возами й ромом. Тут до оркестру приєднується молода співачка пісень *гвока*: барабан і голос нерозлучні.\n\n*Навігація:* вилітайте з Байї на південь уздовж берега на 2000 футах і перетніть протоку до Ле-Сент. Над смугою Тер-де-О проходьте на малій висоті, лише якщо дозволяють умови, — вона коротка й оточена пагорбами. Далі на схід над відкритою водою, близько 18 морських миль, на 3500 футах для запасу планування. Аеропорт Марі-Галант — углибині острова біля Гран-Бура, на південно-західному боці."
+      }
+    },
+    {
+      "from": "TFFM",
+      "to": "TDCF",
+      "via": [{ "airport": "TDPD", "action": "low-pass", "lat": 15.5467, "lon": -61.3014 }],
+      "briefing": {
+        "en": "**Verse 3 — The nature island.** Dominica rises out of the sea like a wall of green: steep mountains, rainforest, waterfalls, hundreds of rivers. It lies between two French islands but its history is mostly British, and its people speak English and a French Creole. It is also home to the Kalinago, the descendants of the Caribs who lived on these islands before Europeans came.\n\nCéline makes a low pass at the main airport on the windward coast, then follows the coast round to Canefield near Roseau, where a player of the *jing ping* accordion music climbs aboard — with an accordion that only just fits.\n\n*Navigation:* cross the channel south from Marie-Galante at 3,500 ft, about 20 NM of open water, to Douglas–Charles airport on Dominica's north-east coast for a low pass. Then follow the coast round the north of the island and down the leeward side at 2,500 ft, staying over the water — Morne Diablotins rises to about 4,700 ft just inland. Canefield's runway is short and lies between the sea and the hills.",
+        "uk": "**Куплет 3 — Острів природи.** Домініка встає з моря зеленою стіною: стрімкі гори, тропічний ліс, водоспади, сотні річок. Вона лежить між двома французькими островами, але її історія переважно британська, і люди тут говорять англійською та французькою креольською. Тут живуть і калінаго — нащадки карибів, які населяли ці острови ще до приходу європейців.\n\nСелін проходить на малій висоті над головним аеропортом на навітряному березі, а тоді обгинає узбережжя до Кейнфілда біля Розо, де на борт сідає музикант, що грає *джин-пін* на акордеоні, — з акордеоном, який ледве вміщається.\n\n*Навігація:* перетніть протоку на південь від Марі-Галант на 3500 футах — близько 20 морських миль відкритої води — до аеропорту Дуглас-Чарльз на північно-східному березі Домініки, пройдіть над ним на малій висоті. Далі огинайте острів із півночі й ідіть підвітряним берегом на 2500 футах, тримаючись над водою: одразу за берегом гора Діаблотен здіймається приблизно до 4700 футів. Смуга Кейнфілда коротка, лежить між морем і пагорбами."
+      }
+    },
+    {
+      "from": "TDCF",
+      "to": "TFFF",
+      "via": [
+        { "name": { "en": "Mount Pelée", "uk": "Гора Пеле" }, "lat": 14.809, "lon": -61.165 },
+        { "name": { "en": "Saint-Pierre", "uk": "Сен-П'єр" }, "lat": 14.743, "lon": -61.176 }
+      ],
+      "briefing": {
+        "en": "**Verse 4 — The town under the mountain.** South of Dominica, Martinique appears with Mount Pelée on its northern end. On the morning of 8 May 1902 a glowing cloud of gas and ash rushed down its slope and destroyed Saint-Pierre, then the largest town of the island, in a few minutes; nearly thirty thousand people died. One of the very few survivors was a prisoner protected by the thick walls of his cell. The ruins of the theatre and the prison can still be seen in the rebuilt town.\n\nThe band falls quiet as they pass. In Fort-de-France a *bèlè* dancer and drummer is waiting with a costume bag bigger than she is.\n\n*Navigation:* cross the Dominica Passage, about 25 NM of open water, at 4,500 ft. Pass west of Mount Pelée, over the sea, and fly down the leeward coast past Saint-Pierre at 2,000 ft. Then cross the bay of Fort-de-France to Aimé Césaire airport at Le Lamentin, a busy international airport: follow the published VFR entry routes.",
+        "uk": "**Куплет 4 — Місто під горою.** На південь від Домініки з'являється Мартиніка з горою Пеле на північному краю. Уранці 8 травня 1902 року розпечена хмара газу й попелу ринула її схилом і за кілька хвилин знищила Сен-П'єр, тодішнє найбільше місто острова; загинуло майже тридцять тисяч людей. Одним із небагатьох уцілілих був в'язень, якого вберегли товсті стіни камери. Руїни театру й в'язниці досі видно у відбудованому місті.\n\nПролітаючи повз, оркестр замовкає. У Фор-де-Франсі на них чекає танцівниця й барабанщиця *беле* з торбою костюмів, більшою за неї саму.\n\n*Навігація:* перетніть Домініканську протоку — близько 25 морських миль відкритої води — на 4500 футах. Пройдіть західніше від гори Пеле, над морем, і летіть підвітряним берегом повз Сен-П'єр на 2000 футах. Далі через бухту Фор-де-Франса до аеропорту Еме Сезер у Ламантені — жвавого міжнародного аеропорту: дотримуйтеся опублікованих ПВП-маршрутів входу."
+      }
+    },
+    {
+      "from": "TFFF",
+      "to": "TLPC",
+      "via": [
+        {
+          "name": { "en": "Diamond Rock", "uk": "Діамантова скеля" },
+          "lat": 14.4428,
+          "lon": -61.0397
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 5 — The rock that was a ship.** Off the south-west corner of Martinique a single steep rock stands in the sea. In 1804 the Royal Navy hauled cannon to its top and listed it as a ship, HMS *Diamond Rock*, to harass French shipping; the French took it back the next year. The band thinks this is the best story of the tour so far and composes a verse about it on the spot.\n\nThen across the channel to Saint Lucia, the island of two Nobel Prize winners: the economist Sir Arthur Lewis and the poet Derek Walcott. At Castries a *cuatro* player joins them, and the cockpit finally sounds like a band.\n\n*Navigation:* depart Le Lamentin to the south-west, pass Diamond Rock at 2,000 ft, then cross the Saint Lucia Channel — about 20 NM of open water — at 3,500 ft. George F. L. Charles airport lies right beside Castries harbour, with the runway ending at the beach; approaches can be turbulent with hills on one side.",
+        "uk": "**Куплет 5 — Скеля, що була кораблем.** Біля південно-західного кута Мартиніки з моря стирчить одна стрімка скеля. 1804 року Королівський флот затягнув на її вершину гармати й записав її в списки як корабель — «Даймонд Рок», — щоб дошкуляти французькому судноплавству; наступного року французи її відбили. Оркестр вирішує, що це найкраща історія подорожі, і просто в повітрі складає про неї куплет.\n\nДалі через протоку до Сент-Люсії — острова двох нобелівських лауреатів: економіста сера Артура Льюїса й поета Дерека Волкотта. У Кастрі до них приєднується гравець на *куатро*, і в кабіні нарешті звучить справжній оркестр.\n\n*Навігація:* вилітайте з Ламантена на південний захід, пройдіть Діамантову скелю на 2000 футах, тоді перетніть протоку Сент-Люсії — близько 20 морських миль відкритої води — на 3500 футах. Аеропорт Джордж-Чарльз лежить просто біля гавані Кастрі, смуга закінчується пляжем; на заході можлива турбулентність — з одного боку пагорби."
+      }
+    },
+    {
+      "from": "TLPC",
+      "to": "TBPB",
+      "via": [
+        { "name": { "en": "The Pitons", "uk": "Пітони" }, "lat": 13.82, "lon": -61.067 },
+        {
+          "name": { "en": "Mount Hillaby", "uk": "Гора Хіллабі" },
+          "lat": 13.2111,
+          "lon": -59.5833,
+          "q": "Q1854502"
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 6 — Away from the fire.** Before leaving Saint Lucia the band asks for one more sight: the Pitons, two steep volcanic spires rising straight out of the sea beside the town of Soufrière, a World Heritage Site. Céline flies past them on the sea side, and then turns east into the open ocean.\n\nBarbados lies a hundred miles to windward, outside the volcanic chain: a low island built of coral limestone, with fields of sugar cane and a coast of white beaches. A drummer of the *tuk* band, the island's old street music of drum and pennywhistle, meets them at the airport, where a retired Concorde stands on display.\n\n*Navigation:* depart Castries south along the leeward coast at 2,500 ft and pass the Pitons on the sea side. Then head east-south-east across open sea to Barbados — about 95 NM of water: climb to 7,500 ft, carry life jackets and a life raft, and file a flight plan. Cross the island over Mount Hillaby, its highest point (about 1,100 ft), and descend to Grantley Adams on the south-east coast; busy international traffic.",
+        "uk": "**Куплет 6 — Геть від вогню.** Перш ніж покинути Сент-Люсію, оркестр просить показати ще одне: Пітони — два стрімкі вулканічні шпилі, що здіймаються просто з моря біля містечка Суфрієр і внесені до Світової спадщини. Селін проходить повз них із морського боку й повертає на схід, у відкритий океан.\n\nБарбадос лежить за сотню миль із навітряного боку, поза вулканічним ланцюгом: низький острів із коралового вапняку, з полями цукрової тростини й білими пляжами. Барабанщик гурту *тук* — старої вуличної музики острова, барабанів і бляшаної дудки, — зустрічає їх в аеропорту, де на почесному місці стоїть списаний «Конкорд».\n\n*Навігація:* вилітайте з Кастрі на південь уздовж підвітряного берега на 2500 футах і пройдіть Пітони з морського боку. Далі на схід-південний схід над відкритим морем до Барбадосу — близько 95 морських миль води: наберіть 7500 футів, візьміть рятувальні жилети й пліт і подайте план польоту. Перетніть острів над горою Хіллабі, його найвищою точкою (близько 1100 футів), і знижуйтеся до аеропорту Грантлі-Адамс на південно-східному березі; жвавий міжнародний рух."
+      }
+    },
+    {
+      "from": "TBPB",
+      "to": "TVSA",
+      "via": [
+        { "name": { "en": "Bridgetown", "uk": "Бриджтаун" }, "lat": 13.097, "lon": -59.616 },
+        {
+          "name": { "en": "La Soufrière, Saint Vincent", "uk": "Суфрієр, Сент-Вінсент" },
+          "lat": 13.3333,
+          "lon": -61.1833,
+          "q": "Q26544"
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 7 — The other 1902.** The tuk drummer wants one last look at home, so Céline flies along the coast over Bridgetown, whose historic centre and garrison are a World Heritage Site, before heading west back to the volcanoes.\n\nSaint Vincent's La Soufrière erupted on 7 May 1902, one day before Mount Pelée, killing well over a thousand people on the north of the island. It erupted again in 1979 and in April 2021, when ash fell across the island and as far as Barbados. Its crater is quiet today, ringed with fresh grey slopes. At Argyle a steel pan player from Kingstown joins the band — the first pan on board.\n\n*Navigation:* depart Grantley Adams and fly up the south-west coast past Bridgetown at 1,500 ft, as cleared. Then climb to 7,500 ft westbound over about 90 NM of open sea. Approach Saint Vincent towards its northern end and pass La Soufrière well offshore — never over the crater — then follow the windward coast south to Argyle airport on the south-east shore.",
+        "uk": "**Куплет 7 — Інший 1902-й.** Барабанщик тук хоче востаннє глянути на дім, тож Селін іде вздовж берега над Бриджтауном, чий історичний центр і гарнізон внесені до Світової спадщини, а тоді бере на захід, назад до вулканів.\n\nСуфрієр на Сент-Вінсенті вивергнувся 7 травня 1902 року, за день до гори Пеле, і забрав понад тисячу життів на півночі острова. Він вивергався знову 1979 року й у квітні 2021-го, коли попіл укрив острів і долетів аж до Барбадосу. Нині кратер спокійний, оточений свіжими сірими схилами. В Аргайлі до оркестру приєднується пенист із Кінгстауна — перший пен на борту.\n\n*Навігація:* вилітайте з Грантлі-Адамс і йдіть південно-західним берегом над Бриджтауном на 1500 футах, як дозволять. Далі набирайте 7500 футів курсом на захід — попереду близько 90 морських миль відкритого моря. Підходьте до північного краю Сент-Вінсента й минайте Суфрієр далеко від берега — ніколи над кратером, — тоді навітряним берегом на південь до аеропорту Аргайл на південно-східному узбережжі."
+      }
+    },
+    {
+      "from": "TVSA",
+      "to": "TVSC",
+      "via": [
+        { "name": { "en": "Bequia", "uk": "Бекія" }, "lat": 13.015, "lon": -61.23, "q": "Q257857" },
+        { "airport": "TVSM", "action": "low-pass", "lat": 12.8878, "lon": -61.18 }
+      ],
+      "briefing": {
+        "en": "**Verse 8 — The Grenadines.** South of Saint Vincent the chain breaks into the Grenadines, dozens of small islands and cays scattered over turquoise shallows. Bequia, the largest, has a long tradition of building wooden boats and sailing them. Mustique is a private island with a small airstrip; Céline flies along it low and slow. With the pan player and the fiddler in the back seats, the cockpit band plays a calypso over the intercom that nobody will ever be able to repeat.\n\nAt Canouan the fiddler from Guadeloupe hands his seat over for one leg to a young boat-builder who plays the quadrille fiddle tunes of the Grenadines.\n\n*Navigation:* a short, beautiful island hop at 1,500–2,000 ft. Depart Argyle south-west to Bequia and pass over Admiralty Bay, then fly a low pass along the Mustique strip if traffic allows. Continue south-west over the shallows to Canouan. The runway lies across the island with hills at both ends; watch for gusty trade winds.",
+        "uk": "**Куплет 8 — Гренадіни.** На південь від Сент-Вінсента ланцюг розсипається на Гренадіни — десятки маленьких островів і рифових острівців на бірюзових мілинах. Бекія, найбільша з них, має давню традицію будувати дерев'яні човни й ходити на них під вітрилом. Мустік — приватний острів із невеличкою смугою; Селін проходить над нею низько й повільно. Пенист і скрипаль на задніх сидіннях разом із пілотками грають в переговорному пристрої калипсо, якого ніхто й ніколи вже не повторить.\n\nУ Кануані скрипаль із Гваделупи на один етап поступається місцем молодому човнярові, який грає на скрипці кадрилі Гренадін.\n\n*Навігація:* короткий гарний переліт між островами на 1500–2000 футах. Вилітайте з Аргайла на південний захід до Бекії й пройдіть над затокою Адміралті, тоді — на малій висоті вздовж смуги Мустіку, якщо дозволяє рух. Далі на південний захід над мілинами до Кануана. Смуга перетинає острів, з обох кінців пагорби; пильнуйте поривчасті пасати."
+      }
+    },
+    {
+      "from": "TVSC",
+      "to": "TGPY",
+      "via": [
+        { "name": { "en": "Tobago Cays", "uk": "Тобаго-Кейс" }, "lat": 12.63, "lon": -61.355 },
+        { "airport": "TGPZ", "action": "low-pass", "lat": 12.4769, "lon": -61.4722 },
+        {
+          "name": { "en": "Mount Saint Catherine", "uk": "Гора Сент-Кетрін" },
+          "lat": 12.1622,
+          "lon": -61.6753,
+          "q": "Q525281"
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 9 — The spice island.** The Tobago Cays are five tiny uninhabited islands inside a horseshoe reef, with water in every shade of blue; sea turtles graze in the lagoon. Past Union Island the border is crossed into Grenada's territory at Carriacou, where wooden schooners are still built on the beach by hand and the old Big Drum dance is kept alive.\n\nGrenada itself smells of nutmeg — the spice is even on its flag. At the airport a soca singer joins the band, and the boat-builder from Canouan gives the fiddler back his seat.\n\n*Navigation:* depart Canouan south over the Tobago Cays at 1,500 ft, staying high enough not to disturb the marine park. Continue south past Union Island and fly a low pass at Carriacou. Then cross about 20 NM of open water to Grenada at 3,500 ft and follow the leeward coast south, passing Mount Saint Catherine inland. Maurice Bishop International lies on the south-western tip of the island.",
+        "uk": "**Куплет 9 — Острів прянощів.** Тобаго-Кейс — п'ять крихітних безлюдних острівців усередині підковоподібного рифу, вода — усіх відтінків синього, а в лагуні пасуться морські черепахи. За островом Юніон маршрут перетинає межу Гренади біля Каріаку, де дерев'яні шхуни досі будують руками просто на пляжі й зберігають старовинний танець Великого барабана.\n\nСама Гренада пахне мускатним горіхом — він навіть є на її прапорі. В аеропорту до оркестру приєднується співачка сока, а човняр із Кануана повертає скрипалеві його місце.\n\n*Навігація:* вилітайте з Кануана на південь над Тобаго-Кейс на 1500 футах — достатньо високо, щоб не тривожити морський парк. Далі на південь повз острів Юніон і пройдіть на малій висоті над Каріаку. Тоді близько 20 морських миль відкритої води до Гренади на 3500 футах і підвітряним берегом на південь; гору Сент-Кетрін залиште вглибині острова. Міжнародний аеропорт Моріса Бішопа — на південно-західному краю острова."
+      }
+    },
+    {
+      "from": "TGPY",
+      "to": "TTCP",
+      "via": [
+        { "name": { "en": "Tobago", "uk": "Тобаго" }, "lat": 11.25, "lon": -60.667, "q": "Q185111" }
+      ],
+      "briefing": {
+        "en": "**Verse 10 — The gentle island.** The longest sea crossing of the southern chain takes the band to Tobago, the smaller and quieter half of Trinidad and Tobago: forested hills, fishing villages and reefs. Its Main Ridge Forest Reserve, protected since 1776, is often called the oldest legally protected forest reserve in the Western Hemisphere.\n\nCéline flies along its green spine so the band can see the island from end to end, then lands at Crown Point. The musicians who came by ferry are already there. Tonight there is a rehearsal on the beach, and for the first time the drum, the fiddle, the accordion, the cuatro, the pan and the voices all play the same song.\n\n*Navigation:* depart Grenada south-east over open sea — about 70 NM of water — at 7,500 ft with life jackets and a raft, and a flight plan filed. Make landfall near the middle of Tobago, follow the Main Ridge south-west at 2,500 ft on its leeward side, and descend to A.N.R. Robinson airport at Crown Point on the island's south-western tip.",
+        "uk": "**Куплет 10 — Лагідний острів.** Найдовший морський перетин південного ланцюга приводить оркестр на Тобаго — меншу й тихішу половину Тринідаду і Тобаго: лісисті пагорби, рибальські селища, рифи. Лісовий заповідник Мейн-Рідж, охоронюваний з 1776 року, часто називають найстарішим законодавчо захищеним лісовим заповідником Західної півкулі.\n\nСелін летить уздовж його зеленого хребта, щоб оркестр побачив острів від краю до краю, і сідає в Краун-Пойнті. Музиканти, що прибули поромом, уже тут. Увечері на пляжі репетиція, і вперше барабан, скрипка, акордеон, куатро, пен і голоси грають одну пісню.\n\n*Навігація:* вилітайте з Гренади на південний схід над відкритим морем — близько 70 морських миль води — на 7500 футах, із рятувальними жилетами, плотом і поданим планом польоту. Вийдіть до берега біля середини Тобаго, ідіть уздовж хребта Мейн-Рідж на південний захід на 2500 футах із підвітряного боку й знижуйтеся до аеропорту імені Робінсона в Краун-Пойнті на південно-західному краю острова."
+      }
+    },
+    {
+      "from": "TTCP",
+      "to": "TTPP",
+      "via": [
+        {
+          "name": { "en": "El Cerro del Aripo", "uk": "Ель-Серро-дель-Аріпо" },
+          "lat": 10.7167,
+          "lon": -61.25,
+          "q": "Q1056103"
+        }
+      ],
+      "briefing": {
+        "en": "**Verse 11 — Carnival.** The last hop, across the channel to Trinidad. The Northern Range rises ahead like a green wall, with El Cerro del Aripo, the highest peak of the country, among its summits. Beyond it lies the Caroni plain and Port of Spain, where the steel pan was born in the 20th century: musicians who were not allowed their drums began beating rhythms on biscuit tins and, later, on oil drums, until they learned to tune them into instruments that can play anything.\n\nThe steelband that invited Nadège is waiting at the airport. They counted on one drummer. Nadège climbs out with a luggage bay full of instruments, the rest of the band has arrived by ferry the day before — nine musicians from nine islands — and Carnival begins.\n\n*Navigation:* depart Crown Point south-west across the channel — about 20 NM of open water — at 4,500 ft. Cross the Northern Range near El Cerro del Aripo, staying well above the ridges (peaks above 3,000 ft, often in cloud), or follow the valleys on the eastern side if the tops are covered. Descend to Piarco on the plain east of Port of Spain; busy international airport.",
+        "uk": "**Куплет 11 — Карнавал.** Останній переліт — через протоку до Тринідаду. Попереду зеленою стіною встає Північний хребет, серед вершин якого — Ель-Серро-дель-Аріпо, найвища гора країни. За ним — рівнина Кароні й Порт-оф-Спейн, де в XX столітті народився стілпен: музиканти, яким не дозволяли барабанів, почали вибивати ритми на бляшанках з-під печива, а згодом на нафтових бочках, поки не навчилися настроювати їх в інструменти, що здатні зіграти будь-що.\n\nСтілбенд, який запросив Надеж, чекає в аеропорту. Розраховували на одну барабанщицю. Надеж вилазить із літака з багажником, повним інструментів, решта оркестру напередодні прибула поромом — дев'ятеро музикантів із дев'яти островів, — і починається карнавал.\n\n*Навігація:* вилітайте з Краун-Пойнта на південний захід через протоку — близько 20 морських миль відкритої води — на 4500 футах. Перетніть Північний хребет біля Ель-Серро-дель-Аріпо, тримаючись значно вище гребенів (вершини понад 3000 футів, часто в хмарах), або, якщо верхівки закриті, ідіть долинами на східному боці. Знижуйтеся до Піарко на рівнині на схід від Порт-оф-Спейна; жвавий міжнародний аеропорт."
+      }
+    }
+  ],
+  "sources": []
+}

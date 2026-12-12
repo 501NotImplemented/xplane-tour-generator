@@ -1,0 +1,205 @@
+{
+  "id": "world-vfr-pk",
+  "countries": ["PK"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Pakistan: Down the Indus Through Five Thousand Years",
+    "uk": "Пакистан: Униз Індом крізь п'ять тисячоліть"
+  },
+  "summary": {
+    "en": "An archaeology student and her flight-instructor uncle fly the length of the Indus valley to photograph the ruins her thesis is about. Thirteen legs from the Buddhist monasteries of Swat past the Mughal monuments of Lahore, the brick cities of Harappa and Mohenjo-daro and the desert fortresses of Cholistan, down to the sea at Karachi.",
+    "uk": "Студентка-археологиня та її дядько-льотний інструктор пролітають усю долину Інду, щоб сфотографувати руїни, про які вона пише дисертацію. Тринадцять етапів — від буддійських монастирів Свату повз могольські пам'ятки Лахора, цегляні міста Хараппи й Мохенджо-Даро та пустельні фортеці Чолістану — до моря біля Карачі."
+  },
+  "story": {
+    "en": "Ayesha's thesis has a simple title and an impossible subject: *How the Indus Made Its Cities*. For three years she has read excavation reports in a Lahore library, and she knows by heart how the river and its five tributaries built the plain of the Punjab, fed the brick cities of the Bronze Age, carried Buddhist monks and Mughal armies, and still waters most of the country's fields. What she has never done is see the whole of it at once.\n\nHer uncle Javed has. He has taught flying in Lahore for thirty years and has crossed the Punjab more times than he can count. When Ayesha's supervisor tells her the thesis needs aerial photographs of her sites, Javed offers his club's high-wing four-seater and two weeks of his leave. His only conditions: she navigates, she carries the cameras, and she does not lecture him about pottery before breakfast.\n\nThey plan the trip like an excavation, layer by layer, following the water downhill. They start in the green valley of Swat among the ruined monasteries of Gandhara, pass the great dam at Tarbela and the ancient city of Taxila, cross the Salt Range to Lahore and its Mughal fort, and drop south to Harappa, the site that gave the Bronze Age civilisation of the Indus its name. Then come the saints' city of Multan, the fortresses of the Cholistan desert, the barrages of Sindh and the river dolphins below them, Mohenjo-daro, the walls of Ranikot and finally the domed tombs of Makli above the delta.\n\nEach leg is a layer of Ayesha's notebook. Fly them in order, find her sites from the air, and watch the land change from mountain valleys to the wide, flat plain where the river meets the Arabian Sea. Expect heat and haze in the south: the earlier you fly, the better the pictures.",
+    "uk": "Дисертація Аїші має просту назву й неосяжну тему: «Як Інд створив свої міста». Три роки вона читала звіти про розкопки в лахорській бібліотеці й напам'ять знає, як річка та п'ять її приток створили рівнину Пенджабу, годували цегляні міста бронзової доби, несли буддійських ченців і могольські війська і досі зрошують більшість полів країни. Чого вона ніколи не робила — так це не бачила всього цього разом.\n\nЇї дядько Джавед бачив. Він тридцять років навчає льотній справі в Лахорі й перетинав Пенджаб стільки разів, що збився з ліку. Коли керівник каже Аїші, що дисертації потрібні аерофотографії її пам'яток, Джавед пропонує клубний чотиримісний високоплан і два тижні своєї відпустки. Умови в нього лише такі: вона штурманує, вона носить камери й не читає йому лекцій про кераміку до сніданку.\n\nВони планують подорож як розкопки — шар за шаром, ідучи за водою вниз. Починають у зеленій долині Свату серед зруйнованих монастирів Гандхари, минають величезну греблю в Тарбелі й давнє місто Таксилу, перетинають Соляний кряж до Лахора з його могольською фортецею і спускаються на південь до Хараппи — пам'ятки, що дала назву цивілізації бронзової доби в долині Інду. Далі — місто святих Мултан, фортеці пустелі Чолістан, загати Сінду й річкові дельфіни під ними, Мохенджо-Даро, мури Ранікоту й нарешті купольні гробниці Макалі над дельтою.\n\nКожен етап — шар Аїшиного записника. Пролетіть їх по черзі, знайдіть її пам'ятки з повітря й дивіться, як земля змінюється від гірських долин до широкої пласкої рівнини, де річка зустрічає Аравійське море. На півдні чекайте спеки й серпанку: що раніше вилетите, то кращими будуть знімки."
+  },
+  "legs": [
+    {
+      "from": "OPSS",
+      "to": "OPTA",
+      "via": [
+        {
+          "name": { "en": "Ranigat Buddhist ruins", "uk": "Буддійські руїни Ранігат" },
+          "lat": 34.2306,
+          "lon": 72.4488,
+          "q": "Q7293050"
+        }
+      ],
+      "briefing": {
+        "en": "**Layer 1 — The monks of Gandhara.** Ayesha's notebook begins in the Swat valley, green with rice and orchards between snowy ridges. Two thousand years ago this was Gandhara, a land of Buddhist monasteries and stupas where sculptors carved the Buddha in a style that mixed Indian and Greek traditions. The ruins are everywhere if you know how to look: terraces of stone on the hillsides, round stupa bases, monks' cells around courtyards. South of the valley, on a hilltop above the plain, lies Ranigat, a large monastery complex whose ruined walls cover the summit. Javed circles it twice; Ayesha takes forty photographs and declares that the first layer is done. Ahead, the Indus appears for the first time: a wide grey-blue lake behind the Tarbela Dam, one of the largest earth-filled dams in the world, completed in the 1970s.\n\n*Navigation:* leave Saidu Sharif down the Swat valley to the south and cross the ridges through the Malakand area at 7,500 ft, staying in clear valleys. Find Ranigat on its hilltop north of the plain, then fly east to the Tarbela reservoir. The Tarbela strip lies near the dam; terrain rises to the north, and the dam area should be passed respectfully, without circling.",
+        "uk": "**Шар 1 — Ченці Гандхари.** Аїшин записник починається в долині Свату, зеленій від рису й садів між засніженими гребенями. Дві тисячі років тому це була Гандхара — край буддійських монастирів і ступ, де скульптори різьбили Будду в стилі, що поєднав індійську й грецьку традиції. Руїни скрізь, якщо знати, куди дивитися: кам'яні тераси на схилах, круглі основи ступ, келії ченців довкола дворів. На південь від долини, на вершині пагорба над рівниною, лежить Ранігат — великий монастирський комплекс, чиї зруйновані мури вкривають усю вершину. Джавед робить над ним два кола; Аїша робить сорок знімків і оголошує, що перший шар готовий. Попереду вперше з'являється Інд — широке сіро-блакитне озеро за греблею Тарбела, однією з найбільших земляних гребель світу, завершеною в 1970-х.\n\n*Навігація:* вилітайте з Саїду-Шарифа вниз долиною Свату на південь і перетинайте гребені в районі Малаканда на 7500 футах, тримаючись ясних долин. Знайдіть Ранігат на пагорбі на північ від рівнини, потім летіть на схід до водосховища Тарбела. Злітна смуга Тарбели — біля греблі; на північ рельєф підвищується, а район греблі слід минати шанобливо, не кружляючи."
+      }
+    },
+    {
+      "from": "OPTA",
+      "to": "OPMA",
+      "via": [
+        {
+          "name": { "en": "Jaulian monastery, Taxila", "uk": "Монастир Джауліан, Таксила" },
+          "lat": 33.7655,
+          "lon": 72.875,
+          "q": "Q593411"
+        },
+        { "name": { "en": "Rohtas Fort", "uk": "Фортеця Рохтас" }, "lat": 32.963, "lon": 73.589 }
+      ],
+      "briefing": {
+        "en": "**Layer 2 — The university city and the iron fort.** South of the dam lies Taxila, one of the great cities of the ancient world. Over a thousand years it was ruled by Persians, Greeks and Indian kings; Alexander the Great passed through it in 326 BC, and its monasteries were a centre of Buddhist learning. Today it is a UNESCO World Heritage site, a cluster of ruined cities in a quiet valley. Ayesha asks for the monastery of Jaulian on its hilltop, where small stupas still stand around the main one. Then Javed heads south-east across the Potohar plateau, a land of ravines and red earth, to Rohtas, a colossal fort built by Sher Shah Suri in the 16th century to control the road to the north. Its walls run for kilometres over the hills, and it too is on the UNESCO list.\n\n*Navigation:* fly south from Tarbela over the hills to the Taxila valley, staying well clear of the Islamabad airports' controlled airspace to the east; call for a transit if needed. Find Jaulian, then fly south-east across the Potohar ravines to Rohtas near the Jhelum river. Cruise 4,500 ft. Mangla lies just north-east of the fort beside the great reservoir of the Jhelum.",
+        "uk": "**Шар 2 — Місто вчених і залізна фортеця.** На південь від греблі лежить Таксила, одне з великих міст стародавнього світу. Упродовж тисячі років ним правили перси, греки й індійські царі; Олександр Македонський проходив тут 326 року до н. е., а місцеві монастирі були осередком буддійської вченості. Нині це об'єкт світової спадщини ЮНЕСКО — гроно зруйнованих міст у тихій долині. Аїша просить показати монастир Джауліан на пагорбі, де довкола головної ступи досі стоять маленькі. Потім Джавед бере на південний схід через Потохарське плато — край ярів і червоної землі — до Рохтаса, велетенської фортеці, яку в XVI столітті збудував Шер-шах Сурі, щоб тримати під контролем дорогу на північ. Її мури тягнуться кілометрами по пагорбах, і вона теж у списку ЮНЕСКО.\n\n*Навігація:* летіть на південь від Тарбели над пагорбами до долини Таксили, тримаючись подалі від контрольованого простору ісламабадських аеропортів на сході; за потреби запитайте транзит. Знайдіть Джауліан, далі на південний схід через яри Потохару до Рохтаса біля річки Джелам. Крейсерська висота 4500 футів. Мангла — одразу на північний схід від фортеці, біля великого водосховища на Джеламі."
+      }
+    },
+    {
+      "from": "OPMA",
+      "to": "OP26",
+      "via": [
+        {
+          "name": { "en": "Katas Raj temples", "uk": "Храми Катас-Радж" },
+          "lat": 32.724,
+          "lon": 72.951
+        }
+      ],
+      "briefing": {
+        "en": "**Layer 3 — The salt mountains.** West of the Jhelum rises the Salt Range, a long, rumpled line of hills whose rocks hold some of the thickest beds of rock salt in the world. People have dug salt here for centuries, and the mine at Khewra is one of the largest salt mines anywhere; the pink salt sold in shops around the world comes from these hills. In a fold of the range lies Katas Raj, a group of old Hindu temples around a sacred green pond that legend says was formed from a god's tears. Ayesha photographs the temples from the air, white towers on a brown hillside, and makes a note: water again. Every important site on her list sits beside a river, a pond or a spring.\n\n*Navigation:* fly south-west from Mangla across the Jhelum and the plain to the Salt Range. Cruise 4,500 ft; the hills rise to about 3,000 ft. Find the temples of Katas Raj near the town of Choa Saidan Shah, then fly a few miles east to Khewra. The Khewra strip is short (about 1,000 m) and lies at the foot of the hills; watch for turbulence from the ridge in a northerly wind.",
+        "uk": "**Шар 3 — Соляні гори.** На захід від Джеламу здіймається Соляний кряж — довга зім'ята лінія пагорбів, чиї породи ховають одні з найпотужніших пластів кам'яної солі у світі. Сіль тут добувають століттями, і шахта в Кхеврі — одна з найбільших соляних шахт на Землі; рожева сіль, яку продають у крамницях по всьому світу, походить саме з цих пагорбів. У складці кряжу лежить Катас-Радж — група давніх індуїстських храмів довкола священного зеленого ставка, що, за легендою, утворився зі сліз бога. Аїша фотографує храми з повітря — білі вежі на бурому схилі — і записує: знову вода. Кожна важлива пам'ятка з її списку стоїть біля річки, ставка чи джерела.\n\n*Навігація:* летіть на південний захід від Мангли через Джелам і рівнину до Соляного кряжу. Крейсерська висота 4500 футів; пагорби сягають близько 3000 футів. Знайдіть храми Катас-Радж біля містечка Чоа-Саїдан-Шах, потім пролетіть кілька миль на схід до Кхеври. Смуга в Кхеврі коротка (близько 1000 м) і лежить біля підніжжя пагорбів; при північному вітрі чекайте турбулентності від гребеня."
+      }
+    },
+    {
+      "from": "OP26",
+      "to": "OPLA",
+      "via": [
+        {
+          "name": {
+            "en": "Lahore Fort and Badshahi Mosque",
+            "uk": "Лахорська фортеця й мечеть Бадшахі"
+          },
+          "lat": 31.588,
+          "lon": 74.31
+        }
+      ],
+      "briefing": {
+        "en": "**Layer 4 — The Mughal city.** From the Salt Range the plain of the Punjab stretches south-east to the horizon, flat as a sheet of paper and crossed by rivers: the Jhelum, the Chenab, the Ravi. Between them runs a dense web of canals, most of them dug in the late 19th and early 20th centuries, which turned dry scrubland into some of the most productive farmland in Asia. Ayesha counts the rivers aloud as they cross them. Then Lahore rises out of the haze, and on the banks of the old Ravi stands its heart: the Lahore Fort, rebuilt by the Mughal emperors in the 16th and 17th centuries, and beside it the Badshahi Mosque, completed in 1673 by the emperor Aurangzeb, with its red sandstone walls and white marble domes. The fort and the Shalimar Gardens on the other side of the city are a UNESCO World Heritage site.\n\n*Navigation:* fly south-east from Khewra over the plain, crossing the Jhelum and the Chenab. Cruise 3,500 ft. Contact Lahore approach early: this is a busy international airport. You will normally be routed to pass the old city and the fort at 2,000 ft or above before joining for the airport east of the city.",
+        "uk": "**Шар 4 — Могольське місто.** Від Соляного кряжу рівнина Пенджабу тягнеться на південний схід до обрію — пласка, мов аркуш паперу, і перетята річками: Джелам, Ченаб, Раві. Між ними — густа мережа каналів, переважно викопаних наприкінці XIX — на початку XX століття, що перетворили сухі чагарники на одні з найродючіших угідь Азії. Аїша вголос лічить річки, які вони перетинають. Потім із серпанку виростає Лахор, а на березі старого русла Раві стоїть його серце: Лахорська фортеця, перебудована могольськими імператорами в XVI–XVII століттях, а поруч — мечеть Бадшахі, завершена 1673 року імператором Аурангзебом, з мурами з червоного пісковику й білими мармуровими банями. Фортеця разом із садами Шалімар на протилежному боці міста — об'єкт світової спадщини ЮНЕСКО.\n\n*Навігація:* летіть на південний схід від Кхеври над рівниною, перетинаючи Джелам і Ченаб. Крейсерська висота 3500 футів. Виходьте на зв'язок із лахорським підходом заздалегідь: це жвавий міжнародний аеропорт. Зазвичай вас поведуть повз старе місто й фортецю на висоті не нижче 2000 футів, а потім на захід до аеропорту на сході міста."
+      }
+    },
+    {
+      "from": "OPLA",
+      "to": "OPFA",
+      "via": [
+        {
+          "name": { "en": "Hiran Minar", "uk": "Хіран-Мінар" },
+          "lat": 31.743,
+          "lon": 73.9552,
+          "q": "Q3785753"
+        }
+      ],
+      "briefing": {
+        "en": "**Layer 5 — The emperor's antelope.** A day off in Lahore, spent in the old city and the food streets, and then west again. Ayesha has added a site to the list that has nothing to do with her thesis, just because she loves the story. At Sheikhupura, north-west of Lahore, the Mughal emperor Jahangir, a passionate hunter and naturalist, built a tall tower in the early 17th century in memory of his favourite pet antelope. The Hiran Minar, the \"antelope tower\", stands beside a large square water tank with a pavilion in the middle, reached by a causeway. From the air it is a perfect diagram: a square of water, a line, a dot, a tower. Beyond it the plain of fields and canals runs on to Faisalabad, a textile city founded in the 1890s, laid out around a clock tower with eight streets radiating from it like the arms of the Union Jack.\n\n*Navigation:* fly north-west from Lahore to Sheikhupura and find the tower and its water tank on the edge of the town. Then turn south-west over the canals to Faisalabad. Cruise 3,000 ft. Faisalabad has a scheduled international airport west of the city; expect haze over the plain.",
+        "uk": "**Шар 5 — Імператорова антилопа.** Вихідний день у Лахорі — у старому місті та на вулицях їжі, — і знову на захід. Аїша додала до списку пам'ятку, що не має жодного стосунку до дисертації, просто тому, що любить її історію. У Шейхупурі, на північний захід від Лахора, могольський імператор Джахангір, пристрасний мисливець і натураліст, на початку XVII століття звів високу вежу на пам'ять про свою улюблену ручну антилопу. Хіран-Мінар, «вежа антилопи», стоїть біля великого квадратного водоймища з павільйоном посередині, до якого веде гребля. З повітря це досконала схема: квадрат води, лінія, крапка, вежа. Далі рівнина полів і каналів тягнеться до Файсалабада — текстильного міста, заснованого в 1890-х і розпланованого довкола годинникової вежі, від якої розходяться вісім вулиць, мов промені британського прапора.\n\n*Навігація:* летіть на північний захід від Лахора до Шейхупури й знайдіть вежу з водоймищем на околиці міста. Потім поверніть на південний захід над каналами до Файсалабада. Крейсерська висота 3000 футів. У Файсалабаді міжнародний аеропорт із регулярними рейсами на захід від міста; над рівниною чекайте серпанку."
+      }
+    },
+    {
+      "from": "OPFA",
+      "to": "OPMT",
+      "via": [{ "name": { "en": "Harappa", "uk": "Хараппа" }, "lat": 30.631, "lon": 72.864 }],
+      "briefing": {
+        "en": "**Layer 6 — The city that named a civilisation.** This is the page Ayesha has waited for. In 1921 the archaeologist Daya Ram Sahni began excavating the mounds beside the village of Harappa, and within a few years it was clear that he had found a whole lost civilisation, older than anything known in South Asia: brick cities with straight streets and drains, flourishing in the third millennium BC along the Indus and its tributaries. It is still called the Harappan civilisation after this site. From the air Harappa is not dramatic, just low brown mounds beside the old bed of the Ravi, but Ayesha photographs every corner of it, and Javed flies the circle three times without a word of complaint. Then it is a long run south-west across the cotton fields to Multan.\n\n*Navigation:* fly south from Faisalabad across the Ravi to Harappa, on the old river bed west of the town of Sahiwal. Circle at 1,500 ft above the ground or higher. Then fly south-west over the Doab between the rivers to Multan, crossing the Ravi again. Cruise 3,000 ft. Multan is a scheduled international airport west of the city; it is very hot in summer, so plan for high density altitude.",
+        "uk": "**Шар 6 — Місто, що дало ім'я цивілізації.** На цю сторінку Аїша чекала найдовше. 1921 року археолог Дая Рам Сахні почав розкопувати пагорби біля села Хараппа, і за кілька років стало ясно, що він знайшов цілу втрачену цивілізацію, давнішу за все, що знали в Південній Азії: цегляні міста з прямими вулицями й стоками, що квітнули в третьому тисячолітті до н. е. вздовж Інду та його приток. Її досі називають хараппською — на честь цієї пам'ятки. З повітря Хараппа не вражає — лише низькі бурі пагорби біля старого русла Раві, — але Аїша фотографує кожен її куток, а Джавед тричі робить коло, не сказавши жодного слова нарікання. Далі — довгий переліт на південний захід над бавовняними полями до Мултана.\n\n*Навігація:* летіть на південь від Файсалабада через Раві до Хараппи, біля старого русла на захід від міста Сахівал. Кружляйте не нижче 1500 футів над землею. Потім на південний захід над межиріччям до Мултана, знову перетинаючи Раві. Крейсерська висота 3000 футів. Мултан — міжнародний аеропорт із регулярними рейсами на захід від міста; влітку тут дуже спекотно, тож враховуйте велику густинну висоту."
+      }
+    },
+    {
+      "from": "OPMT",
+      "to": "OPBW",
+      "via": [
+        {
+          "name": { "en": "Tomb of Shah Rukn-e-Alam", "uk": "Гробниця Шаха Рукн-е-Алама" },
+          "lat": 30.2003,
+          "lon": 71.4719
+        }
+      ],
+      "briefing": {
+        "en": "**Layer 7 — The city of saints.** Multan is one of the oldest continuously inhabited cities in South Asia, and it is known as the city of saints for its many Sufi shrines. The grandest of them stands on the old fort mound in the middle of the city: the tomb of Shah Rukn-e-Alam, built in the 14th century, a huge octagonal building of red brick decorated with blue and white glazed tiles, crowned by a dome that can be seen from far across the plain. Javed takes off early, before the heat, and passes it at sunrise, when the brick glows orange. Then they head south over the Sutlej, the last of the Punjab's five rivers, to Bahawalpur, the old capital of a princely state on the edge of the Cholistan desert, with its white palaces among gardens.\n\n*Navigation:* climb out of Multan to the east and pass the old fort mound and the tomb at 2,000 ft or above, then turn south-east across the Sutlej to Bahawalpur. Cruise 3,000 ft. The airport lies on the flat plain east of the city; expect dust and strong thermals by midday.",
+        "uk": "**Шар 7 — Місто святих.** Мултан — одне з найдавніших безперервно заселених міст Південної Азії, і його називають містом святих за численні суфійські усипальниці. Найвеличніша з них стоїть на старому фортечному пагорбі посеред міста: гробниця Шаха Рукн-е-Алама, зведена в XIV столітті, — величезна восьмикутна будівля з червоної цегли, оздоблена синьо-білою поливаною плиткою й увінчана банею, яку видно здалеку через усю рівнину. Джавед злітає рано, поки не спекотно, і минає її на світанку, коли цегла палає помаранчевим. Далі вони прямують на південь через Сатледж, останню з п'яти річок Пенджабу, до Бахавалпура — старої столиці князівства на краю пустелі Чолістан, з білими палацами серед садів.\n\n*Навігація:* після зльоту з Мултана беріть на схід і пройдіть повз старий фортечний пагорб і гробницю не нижче 2000 футів, потім поверніть на південний схід через Сатледж до Бахавалпура. Крейсерська висота 3000 футів. Аеропорт — на пласкій рівнині на схід від міста; до полудня чекайте пилу й сильних термічних потоків."
+      }
+    },
+    {
+      "from": "OPBW",
+      "to": "OPRK",
+      "via": [
+        { "name": { "en": "Derawar Fort", "uk": "Фортеця Деравар" }, "lat": 28.768, "lon": 71.334 }
+      ],
+      "briefing": {
+        "en": "**Layer 8 — The castle in the sand.** South of Bahawalpur the green ends as if cut with a knife, and the Cholistan desert begins: dunes, dry river beds and scattered villages around wells. Ayesha points out faint lines in the sand below. Archaeologists believe they mark the course of an ancient river that once flowed here, and hundreds of Harappan settlements have been found along it. In the middle of the desert stands the most impressive building of the whole trip: Derawar Fort, a vast square of high walls with forty round bastions, rising straight out of the sand. Its walls can be seen from many miles away. Javed circles it slowly, and for once Ayesha forgets to take pictures. Then they turn south-west, back towards the river and the green fields around Rahim Yar Khan.\n\n*Navigation:* fly south from Bahawalpur over the edge of the irrigated land into the desert to Derawar Fort. There are few landmarks out here, so keep a careful track. Cruise 3,000 ft; carry extra water and fuel. Then fly south-west back to the cultivated land and the Indus valley at Rahim Yar Khan, whose long runway lies close to the city.",
+        "uk": "**Шар 8 — Замок у пісках.** На південь від Бахавалпура зелень закінчується, ніби відрізана ножем, і починається пустеля Чолістан: дюни, сухі русла й розкидані довкола колодязів села. Аїша показує ледь помітні лінії в піску внизу. Археологи вважають, що вони позначають русло давньої річки, яка колись тут текла, і вздовж неї знайшли сотні хараппських поселень. Посеред пустелі стоїть найвражаюча споруда всієї подорожі: фортеця Деравар — величезний квадрат високих мурів із сорока круглими бастіонами, що виростає просто з піску. Її мури видно за багато миль. Джавед повільно кружляє над нею, і цього разу Аїша забуває фотографувати. Потім вони повертають на південний захід, назад до річки й зелених полів довкола Рахім-Яр-Хана.\n\n*Навігація:* летіть на південь від Бахавалпура через край зрошуваних земель у пустелю до фортеці Деравар. Орієнтирів тут мало, тож тримайте курс уважно. Крейсерська висота 3000 футів; майте запас води й пального. Далі на південний захід, назад до оброблених земель і долини Інду біля Рахім-Яр-Хана, чия довга смуга лежить біля міста."
+      }
+    },
+    {
+      "from": "OPRK",
+      "to": "OPSK",
+      "via": [
+        { "name": { "en": "Sukkur Barrage", "uk": "Загата Суккур" }, "lat": 27.677, "lon": 68.848 }
+      ],
+      "briefing": {
+        "en": "**Layer 9 — The river's gatekeepers.** Now the plane follows the Indus itself, a broad brown river braided with sandbanks, lined with a thin strip of green between the deserts. Downstream of Rahim Yar Khan it passes through the Guddu Barrage, and further on through the Sukkur Barrage, completed in 1932 and still one of the largest irrigation works in the world: its canals water millions of acres of Sindh. Between the two barrages live the Indus river dolphins, a rare freshwater dolphin that is almost blind and finds its way by sound in the muddy water. Ayesha does not expect to see one from 1,500 ft, but she looks anyway. At Sukkur the river narrows between limestone banks, and small islands with shrines and temples sit in the stream.\n\n*Navigation:* fly south-west from Rahim Yar Khan to the Indus and follow the river downstream past the Guddu Barrage to Sukkur. Cruise 2,500 ft. Pass the Sukkur Barrage on the north side of the city, then turn for the airport just to the north-east. The runway is long; expect heat and haze over the river.",
+        "uk": "**Шар 9 — Сторожі річки.** Тепер літак іде за самим Індом — широкою бурою рікою, заплетеною піщаними косами, з тонкою смужкою зелені обабіч між пустелями. Нижче Рахім-Яр-Хана він проходить крізь загату Гудду, а далі — крізь загату Суккур, завершену 1932 року й досі одну з найбільших іригаційних споруд світу: її канали зрошують мільйони акрів Сінду. Між двома загатами живуть індські річкові дельфіни — рідкісні прісноводні дельфіни, майже сліпі, що знаходять дорогу в каламутній воді за звуком. Аїша не сподівається побачити дельфіна з 1500 футів, але все одно вдивляється. У Суккурі річка звужується між вапняковими берегами, а посеред течії сидять острівці зі святилищами й храмами.\n\n*Навігація:* летіть на південний захід від Рахім-Яр-Хана до Інду й ідіть за течією повз загату Гудду до Суккура. Крейсерська висота 2500 футів. Минайте загату Суккур на північному боці міста, потім повертайте до аеропорту трохи на північний схід. Смуга довга; над річкою чекайте спеки й серпанку."
+      }
+    },
+    {
+      "from": "OPSK",
+      "to": "OPMJ",
+      "via": [
+        { "name": { "en": "Mohenjo-daro", "uk": "Мохенджо-Даро" }, "lat": 27.329, "lon": 68.139 }
+      ],
+      "briefing": {
+        "en": "**Layer 10 — The mound of the dead.** The second great city of Ayesha's thesis. Mohenjo-daro, whose name is usually translated as \"mound of the dead\", was excavated from 1922 onwards and turned out to be one of the largest cities of the Bronze Age world: a grid of brick streets, houses with bathrooms and covered drains, granaries, and on the citadel the famous Great Bath, a watertight brick pool built some 4,500 years ago. It is a UNESCO World Heritage site. From the air the excavated streets look like a printed circuit in the brown earth, and the stupa built on the citadel much later stands up like a thumb. Javed flies low and slow over the edge of the site. Ayesha is crying a little and pretends it is the dust.\n\n*Navigation:* fly south-west from Sukkur along the right bank of the Indus towards Larkana. The ruins lie beside the river south of Larkana, very close to the airport, so plan your circle with care and stay at 1,500 ft above the ground or higher over the site. The Mohenjo-daro runway lies just beside the ruins; join carefully.",
+        "uk": "**Шар 10 — Пагорб мертвих.** Друге велике місто Аїшиної дисертації. Мохенджо-Даро, чию назву зазвичай перекладають як «пагорб мертвих», розкопували від 1922 року, і воно виявилося одним із найбільших міст світу бронзової доби: сітка цегляних вулиць, будинки з купальнями й критими стоками, комори, а на цитаделі — славетна Велика купальня, водонепроникний цегляний басейн, збудований близько 4500 років тому. Це об'єкт світової спадщини ЮНЕСКО. З повітря розкопані вулиці схожі на друковану плату в бурій землі, а ступа, зведена на цитаделі значно пізніше, стирчить, мов великий палець. Джавед летить низько й повільно над краєм пам'ятки. Аїша трохи плаче й робить вигляд, що це від пилу.\n\n*Навігація:* летіть на південний захід від Суккура правим берегом Інду в бік Ларкани. Руїни лежать біля річки на південь від Ларкани, зовсім поруч з аеропортом, тож плануйте коло уважно й над пам'яткою тримайтеся не нижче 1500 футів над землею. Смуга Мохенджо-Даро — одразу біля руїн; заходьте обережно."
+      }
+    },
+    {
+      "from": "OPMJ",
+      "to": "OPNH",
+      "via": [
+        { "name": { "en": "Sehwan Sharif", "uk": "Сехван-Шариф" }, "lat": 26.426, "lon": 67.861 }
+      ],
+      "briefing": {
+        "en": "**Layer 11 — The lake and the shrine.** South of Mohenjo-daro the Kirthar mountains close in from the west, bare and brown, and the Indus runs along their foot. Here the plain holds Manchar Lake, the largest freshwater lake in Pakistan, where fishing families have lived on boats for generations; its size changes with every flood season. At its eastern edge, on a bend of the river, stands Sehwan, one of the oldest towns in Sindh, whose golden-domed shrine of the 13th-century Sufi saint Lal Shahbaz Qalandar draws pilgrims from all over the country. Ayesha writes in her notebook that the holy places of the Indus have changed many times over five thousand years, but they have always stood on the riverbank. Then Javed crosses the Indus eastwards to Nawabshah.\n\n*Navigation:* fly south-south-west from Mohenjo-daro along the Indus with the Kirthar hills to your right. Manchar Lake lies to the west of Sehwan; pass the town and its shrine at 2,000 ft or above, then cross the river and fly east to Nawabshah. Cruise 3,000 ft. Nawabshah's runway lies south of the city on flat ground; expect strong afternoon heat.",
+        "uk": "**Шар 11 — Озеро й святиня.** На південь від Мохенджо-Даро із заходу підступають гори Кіртхар, голі й бурі, а Інд тече біля їхнього підніжжя. Тут на рівнині лежить озеро Манчхар — найбільше прісноводне озеро Пакистану, де рибальські родини поколіннями живуть на човнах; його розміри змінюються з кожною повінню. На східному краю, на закруті річки, стоїть Сехван — одне з найдавніших міст Сінду, чия усипальниця суфійського святого XIII століття Лал Шахбаз Каландара під золотою банею збирає прочан з усієї країни. Аїша записує, що за п'ять тисяч років святі місця Інду не раз змінювалися, але завжди стояли на березі річки. Потім Джавед перетинає Інд на схід, до Навабшаха.\n\n*Навігація:* летіть на південь-південний захід від Мохенджо-Даро вздовж Інду, пагорби Кіртхар — праворуч. Озеро Манчхар лежить на захід від Сехвана; минайте місто й святиню не нижче 2000 футів, потім перетніть річку й летіть на схід до Навабшаха. Крейсерська висота 3000 футів. Смуга Навабшаха — на південь від міста, на рівній місцевості; по обіді чекайте сильної спеки."
+      }
+    },
+    {
+      "from": "OPNH",
+      "to": "OPTH",
+      "via": [
+        { "name": { "en": "Ranikot Fort", "uk": "Фортеця Ранікот" }, "lat": 25.9, "lon": 67.905 }
+      ],
+      "briefing": {
+        "en": "**Layer 12 — The great wall of Sindh.** Ayesha's last puzzle. In the dry hills west of the Indus, Ranikot Fort winds over the ridges for many kilometres, its walls and bastions following the crests and dropping into the valleys, enclosing a whole landscape of hills and streams. It is often called the Great Wall of Sindh, and it is one of the largest forts in the world, but nobody is quite sure when it was first built or by whom; most of what stands today is a few centuries old. From the air the wall looks like a brown snake lying on the hills. Ayesha photographs it from every side and writes \"date unknown\" in large letters, with a smiley face. Then Javed turns south-east, recrosses the Indus near Hyderabad, and lands at Talhar on the flat plain of the lower delta.\n\n*Navigation:* fly south-west from Nawabshah, cross the Indus and find the fort in the hills west of the river, west of the town of Sann. Cruise 3,500 ft over the hills. Then fly south-east across the river, passing well clear of Hyderabad's airspace, to Talhar. Talhar lies in flat, featureless country; navigate carefully.",
+        "uk": "**Шар 12 — Великий мур Сінду.** Остання Аїшина загадка. У сухих пагорбах на захід від Інду на багато кілометрів в'ється по гребенях фортеця Ранікот: її мури й бастіони йдуть хребтами й пірнають у долини, оточуючи цілий край пагорбів і потоків. Її часто називають Великим муром Сінду, і це одна з найбільших фортець світу, але ніхто напевно не знає, коли й ким її вперше збудували; більшості того, що стоїть сьогодні, кілька століть. З повітря мур схожий на бурого змія, що розлігся на пагорбах. Аїша фотографує його з усіх боків і великими літерами пише «дата невідома», додаючи смайлик. Тоді Джавед повертає на південний схід, знову перетинає Інд біля Хайдарабада й сідає в Талхарі на пласкій рівнині нижньої дельти.\n\n*Навігація:* летіть на південний захід від Навабшаха, перетніть Інд і знайдіть фортецю в пагорбах на захід від річки, на захід від міста Санн. Над пагорбами 3500 футів. Далі на південний схід через річку, минаючи простір Хайдарабада на безпечній відстані, до Талхара. Талхар лежить серед пласкої одноманітної місцевості; навігуйте уважно."
+      }
+    },
+    {
+      "from": "OPTH",
+      "to": "OPKC",
+      "via": [
+        {
+          "name": { "en": "Makli Necropolis, Thatta", "uk": "Некрополь Макалі, Тхатта" },
+          "lat": 24.7547,
+          "lon": 67.9006
+        }
+      ],
+      "briefing": {
+        "en": "**Layer 13 — The city of tombs and the sea.** The last layer. West of the delta, on a long low ridge above the town of Thatta, lies Makli, one of the largest burial grounds in the world: hundreds of thousands of graves and many stone and brick tombs of the rulers, saints and scholars of Sindh, built from the 14th to the 18th centuries and carved with patterns as fine as embroidery. It is a UNESCO World Heritage site. Below the ridge the Indus breaks into the creeks and mangroves of its delta and finally reaches the Arabian Sea. Karachi is the end of the river and of the trip, and also a place in aviation history: in May 1930 the English aviator Amy Johnson landed here in her little Gipsy Moth after six days of flying from England, a record for a solo flight from England to India. Ayesha closes her notebook. Thirteen layers, five thousand years, one river.\n\n*Navigation:* fly west from Talhar across the delta channels to Thatta and the Makli ridge. Cruise 2,500 ft. Then follow the main road west towards Karachi, past Keenjhar Lake on your right. Contact Karachi approach early; Jinnah International is a busy airport and light aircraft are given set entry points.",
+        "uk": "**Шар 13 — Місто гробниць і море.** Останній шар. На захід від дельти, на довгому низькому гребені над містом Тхатта, лежить Макалі — один із найбільших цвинтарів світу: сотні тисяч могил і безліч кам'яних і цегляних гробниць правителів, святих і вчених Сінду, зведених із XIV по XVIII століття й укритих різьбленням, тонким, мов вишивка. Це об'єкт світової спадщини ЮНЕСКО. Під гребенем Інд розсипається на протоки й мангрові зарості своєї дельти й нарешті досягає Аравійського моря. Карачі — кінець річки й подорожі, а ще місце авіаційної історії: у травні 1930 року англійська льотчиця Емі Джонсон приземлилася тут на своєму маленькому «Джипсі Моті» після шести днів польоту з Англії — рекорд для одиночного перельоту з Англії до Індії. Аїша закриває записник. Тринадцять шарів, п'ять тисяч років, одна річка.\n\n*Навігація:* летіть на захід від Талхара через протоки дельти до Тхатти й гребеня Макалі. Крейсерська висота 2500 футів. Далі йдіть уздовж головної траси на захід до Карачі, повз озеро Кінджхар праворуч. Виходьте на зв'язок із підходом Карачі заздалегідь: аеропорт імені Джинни жвавий, і легким літакам призначають певні точки входу."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/138",
+    "https://whc.unesco.org/en/list/139",
+    "https://whc.unesco.org/en/list/586",
+    "https://whc.unesco.org/en/list/171",
+    "https://whc.unesco.org/en/list/143",
+    "https://en.wikipedia.org/wiki/Amy_Johnson"
+  ]
+}

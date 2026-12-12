@@ -1,0 +1,249 @@
+{
+  "id": "world-vfr-gr",
+  "countries": ["GR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Greece: A Summer of Myths — A Family Flies Where the Old Stories Happened",
+    "uk": "Греція: Літо міфів — родина летить туди, де відбувалися давні легенди"
+  },
+  "summary": {
+    "en": "A pilot mother and her two children spend a summer flying to the places where the Greek myths are set, one story per leg. Fourteen legs from Mount Olympus over Delphi, Olympia and Sparta to Crete, the Cyclades and Cape Sounion, where Aegeus gave his name to the sea.",
+    "uk": "Мама-пілотеса та двоє її дітей проводять літо, літаючи до місць, де розгортаються грецькі міфи, — по одній історії на етап. Чотирнадцять етапів від Олімпу над Дельфами, Олімпією та Спартою до Криту, Кікладів і мису Суніон, де Егей дав своє ім'я морю."
+  },
+  "story": {
+    "en": "Nikos is twelve and has read his book of Greek myths so many times that the cover has fallen off. His sister Daphne is eight and believes none of it, or says she does not. Their mother Eleni Andreou flies air-taxi charters out of Thessaloniki, and this summer she has two free weeks, a rented four-seater and an idea: instead of reading the myths, they will fly to the places where the stories happened.\n\nThe rules are Nikos's. Before every leg he reads one myth aloud over the intercom. Daphne has to find the place from the air before anyone else, and if she finds it, she gets to choose dinner. Eleni's only rule is that the storyteller stops talking when she is on the radio.\n\nThe journey begins under Mount Olympus, the home of the gods, and runs south past Pelion, the mountain of the centaurs, to Skyros, where Achilles was hidden as a boy. It crosses the pass of Thermopylae to Delphi, which the ancients called the navel of the world, climbs to Corinth, where Bellerophon caught the winged horse Pegasus, and visits Mycenae, Olympia and Sparta. From Kythira, the island of Aphrodite, it hops to Crete, the island of the Minotaur and of Daedalus and Icarus, the first pilots in any story. Then come Santorini, Naxos and the sacred island of Delos, and the last leg ends at Cape Sounion, where King Aegeus watched for his son's sail.\n\nAlong the way Daphne starts reading the book herself, and Nikos discovers that history, too, is full of stories: Thermopylae, the Olympic Games, the volcano of Santorini. Fly the legs in order, read Nikos's myth in each briefing, and see whether Daphne gets to choose dinner every night.",
+    "uk": "Нікосу дванадцять, і він перечитував свою книжку грецьких міфів стільки разів, що відпала обкладинка. Його сестрі Дафні вісім, і вона не вірить жодному слову — принаймні так каже. Їхня мама Елені Андреу літає на чартерному аеротаксі з Салонік, і цього літа в неї два вільні тижні, орендований чотиримісний літак і ідея: замість читати міфи, вони полетять туди, де ці історії відбувалися.\n\nПравила встановив Нікос. Перед кожним етапом він читає вголос один міф в інтерком. Дафна має першою знайти місце з повітря, і якщо знайде — обирає вечерю. Єдине правило Елені: оповідач замовкає, коли вона говорить у радіо.\n\nПодорож починається під Олімпом, домом богів, і веде на південь повз Пеліон, гору кентаврів, до Скіросу, де ховали малого Ахілла. Вона перетинає Фермопільську ущелину до Дельф, які давні називали пупом світу, піднімається до Коринфа, де Беллерофонт упіймав крилатого коня Пегаса, і відвідує Мікени, Олімпію та Спарту. З Кіфери, острова Афродіти, вона перескакує на Крит, острів Мінотавра, Дедала й Ікара — перших пілотів у будь-якій історії. Далі Санторіні, Наксос і священний острів Делос, а останній етап закінчується на мисі Суніон, де цар Егей виглядав вітрило свого сина.\n\nДорогою Дафна сама починає читати книжку, а Нікос відкриває, що й історія повна оповідей: Фермопіли, Олімпійські ігри, вулкан Санторіні. Пролетіть етапи по черзі, читайте міф Нікоса в кожному брифінгу й перевірте, чи щовечора Дафна обиратиме вечерю."
+  },
+  "legs": [
+    {
+      "from": "XLG000D",
+      "to": "LGSV",
+      "via": [
+        {
+          "name": {
+            "en": "Platamon Castle under Mount Olympus",
+            "uk": "Замок Платамонас під Олімпом"
+          },
+          "lat": 40.0057,
+          "lon": 22.5984,
+          "q": "Q603931"
+        }
+      ],
+      "briefing": {
+        "en": "**Myth 1 — The home of the gods.** Nikos opens the book at the beginning: after the war of the Titans, Zeus and his brothers and sisters made their home on the summit of Olympus, above the clouds, where the twelve gods feasted on ambrosia. Daphne points out that there is nobody up there, only snow in June. Eleni flies down the coast with the great mountain on the right, its highest peak, Mytikas, at 2,918 metres the highest in Greece, and the medieval castle of Platamon on its hill above the sea, guarding the narrow coastal road into Thessaly. Daphne finds the castle first and chooses pizza.\n\n*Navigation:* depart Kolchiko south-west, staying clear of the Thessaloniki control zone, and cross the Thermaic Gulf to the coast near Katerini. Fly south along the shore at 2,500 ft with Olympus to the west, passing beside the mountain, not over it, and circle Platamon Castle. Continue past the Vale of Tempe and the Ossa massif along the coast to the Volos area. Stefanovikion is a paved runway on the Thessalian plain west of Volos; it is often used by the military, so check its status.",
+        "uk": "**Міф 1 — Дім богів.** Нікос відкриває книжку з початку: після війни з титанами Зевс із братами й сестрами оселилися на вершині Олімпу, над хмарами, де дванадцятеро богів бенкетували амброзією. Дафна зауважує, що там нікого немає, лише сніг у червні. Елені летить уздовж узбережжя з велетенською горою праворуч — її найвища вершина, Мітікас, 2918 метрів, найвища в Греції, — і середньовічним замком Платамонас на пагорбі над морем, що стереже вузьку прибережну дорогу до Фессалії. Дафна першою знаходить замок і обирає піцу.\n\n*Навігація:* з Колхіко на південний захід, оминаючи контрольовану зону Салонік, через Термайську затоку до узбережжя біля Катеріні. Летіть на південь уздовж берега на 2500 футів, Олімп на заході — проходьте поруч із горою, а не над нею, — і зробіть коло над замком Платамонас. Далі повз Темпейську долину й масив Осса вздовж узбережжя до району Волоса. Стефановікіон — бетонна смуга на Фессалійській рівнині на захід від Волоса; нею часто користуються військові, тож перевірте її статус."
+      }
+    },
+    {
+      "from": "LGSV",
+      "to": "LGSK",
+      "via": [
+        {
+          "name": { "en": "Mount Pelion", "uk": "Гора Пеліон" },
+          "lat": 39.4333,
+          "lon": 23.05,
+          "q": "Q1334825"
+        }
+      ],
+      "briefing": {
+        "en": "**Myth 2 — The ship and the centaur.** Above Volos rises Pelion, a green mountain of chestnut and plane trees. The myths say the wise centaur Chiron lived in a cave here and taught heroes: Achilles, Asclepius and Jason. And it was from Iolcos, by today's Volos, that Jason sailed in the Argo with the Argonauts to fetch the Golden Fleece. Nikos reads the list of Argonauts; Daphne counts the boats in the gulf and says the Argo must be the red one. Then the short hop across the strait to Skiathos, all pine forest and beaches.\n\n*Navigation:* fly east from Stefanovikion over Volos and the Pagasetic Gulf at 2,500 ft (contact Nea Anchialos for the zone). Pass along the western slopes of Pelion, then cross the peninsula's southern ridge (about 1,600 m to the north; cruise 4,500 ft) and the strait to Skiathos. Skiathos has a short runway running between the sea at both ends; the approach over the beach is famous and steep, and the wind is often gusty.",
+        "uk": "**Міф 2 — Корабель і кентавр.** Над Волосом здіймається Пеліон — зелена гора каштанів і платанів. Міфи кажуть, що тут у печері жив мудрий кентавр Хірон і навчав героїв: Ахілла, Асклепія та Ясона. І саме з Іолка, біля нинішнього Волоса, Ясон на «Арго» з аргонавтами вирушив по золоте руно. Нікос читає список аргонавтів; Дафна рахує човни в затоці й каже, що «Арго» — це, певно, отой червоний. Далі короткий переліт через протоку до Скіатоса, суцільних сосон і пляжів.\n\n*Навігація:* зі Стефановікіона на схід над Волосом і Пагасітською затокою на 2500 футів (зону погодьте з Неа-Анхіалосом). Пройдіть уздовж західних схилів Пеліону, тоді перетніть південний хребет півострова (на півночі до 1600 м; крейсерська 4500 футів) і протоку до Скіатоса. Скіатос має коротку смугу, з обох кінців якої — море; захід над пляжем знаменитий і крутий, вітер часто поривчастий."
+      }
+    },
+    {
+      "from": "LGSK",
+      "to": "LGSY",
+      "via": [{ "name": { "en": "Skopelos", "uk": "Скопелос" }, "lat": 39.122, "lon": 23.726 }],
+      "briefing": {
+        "en": "**Myth 3 — The boy in a girl's dress.** Thetis knew that her son Achilles would die if he went to Troy, so she hid him on Skyros, at the court of King Lycomedes, dressed as one of the king's daughters. Odysseus came disguised as a merchant and laid out jewels and a sword; when a trumpet sounded, only one of the girls grabbed the sword. Daphne thinks this is the best story so far. Below them pass the white houses of Skopelos piled up the hillside, and then the long open water to Skyros, an island of wild ponies and rocky hills.\n\n*Navigation:* fly east from Skiathos along the north side of Skopelos at 2,000 ft, then cross about 30 NM of open sea south-east to Skyros (carry life jackets; cruise 3,500 ft for gliding range). Skyros airport is shared with the air force on the island's north-western plain; contact the tower early and follow its instructions.",
+        "uk": "**Міф 3 — Хлопчик у дівочій сукні.** Фетіда знала, що її син Ахілл загине, якщо піде під Трою, тож сховала його на Скіросі, при дворі царя Лікомеда, перевдягнувши однією з царських доньок. Одіссей прийшов під виглядом купця й розклав коштовності та меч; коли засурмила труба, лише одна з дівчат схопилася за меч. Дафна вважає, що це найкраща історія досі. Внизу пропливають білі будиночки Скопелоса, що громадяться схилом, а далі — довга відкрита вода до Скіроса, острова диких поні й скелястих пагорбів.\n\n*Навігація:* зі Скіатоса на схід уздовж північного боку Скопелоса на 2000 футів, тоді близько 30 миль відкритого моря на південний схід до Скіроса (майте рятувальні жилети; крейсерська 3500 футів для запасу планування). Аеропорт Скірос спільний із військовими й лежить на північно-західній рівнині острова; завчасно вийдіть на зв'язок із вежею й виконуйте її вказівки."
+      }
+    },
+    {
+      "from": "LGSY",
+      "to": "LG53",
+      "via": [
+        {
+          "name": { "en": "Mount Dirfi, Euboea", "uk": "Гора Дірфіс, Евбея" },
+          "lat": 38.6268,
+          "lon": 23.8409,
+          "q": "Q5280742"
+        },
+        { "name": { "en": "Thermopylae", "uk": "Фермопіли" }, "lat": 38.7967, "lon": 22.5367 }
+      ],
+      "briefing": {
+        "en": "**Myth 4 — The hot gates.** Today Nikos reads history instead of a myth. In 480 BC King Leonidas of Sparta and a small Greek force held the narrow pass of Thermopylae for three days against the vast Persian army of Xerxes. The name means the hot gates, after the warm springs that still steam at the foot of the mountain. The sea has since retreated, and the pass is now a wide plain, but the monument to Leonidas stands beside the road. On the way the family crosses Euboea, the second-largest Greek island, under the forested peak of Dirfi. Daphne asks whether history counts as a myth if it really happened.\n\n*Navigation:* fly south-west from Skyros over open sea to Euboea (about 20 NM of water) and cross the island beside Mount Dirfi (1,743 m; cruise 6,500 ft or pass to the south). Continue west across the North Euboean Gulf to the Malian Gulf and the Thermopylae plain at 2,500 ft, with Mount Kallidromo to the south. Lamia airfield lies on the plain south of the city; mountains surround it on three sides.",
+        "uk": "**Міф 4 — Гарячі ворота.** Сьогодні Нікос читає історію замість міфу. 480 року до н. е. спартанський цар Леонід із невеликим грецьким загоном три дні тримав вузький Фермопільський прохід проти величезного перського війська Ксеркса. Назва означає «гарячі ворота» — від теплих джерел, які досі парують біля підніжжя гори. Відтоді море відступило, і прохід тепер широка рівнина, але пам'ятник Леонідові стоїть біля дороги. Дорогою родина перетинає Евбею, другий за величиною острів Греції, під лісистою вершиною Дірфіс. Дафна питає, чи вважається історія міфом, якщо вона справді сталася.\n\n*Навігація:* зі Скіроса на південний захід над відкритим морем до Евбеї (близько 20 миль води) і перетніть острів поруч із горою Дірфіс (1743 м; крейсерська 6500 футів або обходьте з півдня). Далі на захід через Північну Евбейську затоку до Малійської затоки й Фермопільської рівнини на 2500 футів, гора Каллідромо на півдні. Аеродром Ламія лежить на рівнині на південь від міста; з трьох боків його оточують гори."
+      }
+    },
+    {
+      "from": "LG53",
+      "to": "LGTP",
+      "via": [
+        {
+          "name": { "en": "Temple of Apollo, Delphi", "uk": "Храм Аполлона, Дельфи" },
+          "lat": 38.4823,
+          "lon": 22.5013,
+          "q": "Q10751359"
+        },
+        {
+          "name": { "en": "Acrocorinth", "uk": "Акрокоринф" },
+          "lat": 37.8914,
+          "lon": 22.8709,
+          "q": "Q420810"
+        },
+        { "name": { "en": "Mycenae", "uk": "Мікени" }, "lat": 37.7308, "lon": 22.7561 }
+      ],
+      "briefing": {
+        "en": "**Myth 5 — The navel of the world and the winged horse.** Zeus released two eagles from the opposite ends of the world, and they met over Delphi; there the Greeks placed the omphalos, the navel of the world, and the oracle of Apollo, whose priestess answered the questions of kings. The ruins cling to the slopes of Parnassus above an olive valley. Across the gulf, at Corinth, the hero Bellerophon caught the winged horse Pegasus as it drank from a spring, and flew him to fight the Chimera; the fortress of Acrocorinth now crowns the rock. Then Mycenae, the city of Agamemnon, with its Lion Gate. Nikos declares Pegasus the first aircraft. Daphne says it had no engine.\n\n*Navigation:* fly south from Lamia over the Gravia pass and down to Delphi at 5,500 ft, keeping Parnassus (2,457 m) to the east. Cross the Gulf of Corinth, then follow the coast east to Acrocorinth and turn south to Mycenae at 2,500 ft. Continue south-west over the Argolid hills to Tripolis. Tripolis is a long runway on a high plateau at about 2,100 ft, surrounded by mountains; mind density altitude on hot afternoons.",
+        "uk": "**Міф 5 — Пуп світу й крилатий кінь.** Зевс випустив двох орлів із протилежних кінців світу, і вони зустрілися над Дельфами; там греки поклали омфалос, пуп світу, і заснували оракул Аполлона, чия жриця відповідала на запитання царів. Руїни туляться на схилах Парнасу над оливковою долиною. За затокою, у Коринфі, герой Беллерофонт упіймав крилатого коня Пегаса, коли той пив із джерела, і полетів на ньому битися з Химерою; тепер скелю вінчає фортеця Акрокоринф. Далі Мікени, місто Агамемнона, з Левовою брамою. Нікос оголошує Пегаса першим літальним апаратом. Дафна каже, що в нього не було двигуна.\n\n*Навігація:* з Ламії на південь через перевал Гравія вниз до Дельф на 5500 футів, лишаючи Парнас (2457 м) на сході. Перетніть Коринфську затоку, далі вздовж узбережжя на схід до Акрокоринфа й поверніть на південь до Мікен на 2500 футів. Потім на південний захід над пагорбами Арголіди до Тріполі. Тріполі — довга смуга на високому плато, близько 2100 футів, серед гір; у спекотні пообіддя зважайте на висоту за густиною."
+      }
+    },
+    {
+      "from": "LGTP",
+      "to": "LGEP",
+      "via": [
+        {
+          "name": { "en": "Mount Lykaion", "uk": "Гора Лікей" },
+          "lat": 37.4569,
+          "lon": 21.975,
+          "q": "Q1878690"
+        },
+        {
+          "name": { "en": "Ancient Olympia", "uk": "Давня Олімпія" },
+          "lat": 37.6387,
+          "lon": 21.6294,
+          "q": "Q3396766"
+        }
+      ],
+      "briefing": {
+        "en": "**Myth 6 — The games of Zeus.** The people of Arcadia said that Zeus was raised not on Crete but on their own Mount Lykaion, where an ancient altar to him stood on the summit. From there the family follows the river Alpheios to Olympia, the sanctuary of Zeus in a green valley. According to tradition the first Olympic Games were held here in 776 BC, and they continued for more than a thousand years. Since 1936 the Olympic flame for every modern Games has been lit here by the rays of the sun. Nikos and Daphne race each other along the stadium in their imagination, and Daphne wins.\n\n*Navigation:* fly south-west from Tripolis over the Arcadian mountains, passing beside Mount Lykaion (1,421 m) at 6,000 ft. Descend west along the Alpheios valley to Olympia and circle the sanctuary at 1,500 ft. Continue down the valley towards the coast to Epitalion, a short paved strip near the mouth of the Alpheios; watch for agricultural aircraft.",
+        "uk": "**Міф 6 — Ігри Зевса.** Жителі Аркадії казали, що Зевса виростили не на Криті, а на їхній горі Лікей, де на вершині стояв давній вівтар на його честь. Звідти родина йде вздовж річки Алфей до Олімпії, святилища Зевса в зеленій долині. За переказом, перші Олімпійські ігри відбулися тут 776 року до н. е., і тривали вони понад тисячу років. Від 1936 року олімпійський вогонь для кожних сучасних Ігор запалюють тут сонячними променями. Нікос і Дафна подумки змагаються в бігу на стадіоні, і Дафна перемагає.\n\n*Навігація:* з Тріполі на південний захід над аркадськими горами, проходячи поруч із горою Лікей (1421 м) на 6000 футів. Знижуйтеся на захід долиною Алфею до Олімпії й зробіть коло над святилищем на 1500 футів. Далі вниз долиною до узбережжя, до Епіталіона — короткої бетонної смуги біля гирла Алфею; остерігайтеся сільськогосподарських літаків."
+      }
+    },
+    {
+      "from": "LGEP",
+      "to": "LGSP",
+      "via": [
+        {
+          "name": { "en": "Temple of Apollo at Bassae", "uk": "Храм Аполлона в Бассах" },
+          "lat": 37.4297,
+          "lon": 21.9004,
+          "q": "Q38278862"
+        }
+      ],
+      "briefing": {
+        "en": "**Myth 7 — Helen's city.** High in the mountains stands the Temple of Apollo at Bassae, built in the 5th century BC and today protected under a great white tent; it was among the first Greek monuments listed by UNESCO. Then over the ridges to the valley of the Eurotas and Sparta, the city of King Menelaus and his wife Helen, whose flight to Troy with Paris began the Trojan War. Below the long wall of Mount Taygetus lie the ruins of Byzantine Mystras on their hillside. Daphne wants to know why everyone in the myths keeps running away. Nikos has no answer.\n\n*Navigation:* fly south-east from Epitalion up into the mountains to Bassae (temple at about 3,700 ft; cruise 6,000 ft), then east across the Megalopolis basin. Cross the northern end of the Taygetus range, staying well north of its highest peak (2,404 m), and descend into the Eurotas valley to Sparti. The airfield is a paved strip in the valley; strong downdrafts form on the lee side of Taygetus in westerly winds.",
+        "uk": "**Міф 7 — Місто Олени.** Високо в горах стоїть храм Аполлона в Бассах, збудований у V столітті до н. е.; нині його вкриває великий білий намет, і він одним із перших грецьких пам'яток потрапив до списку ЮНЕСКО. Далі над хребтами до долини Еврота й Спарти — міста царя Менелая та його дружини Олени, чия втеча з Парисом до Трої поклала початок Троянській війні. Під довгою стіною Тайгету на схилі лежать руїни візантійської Містри. Дафна хоче знати, чому всі в міфах раз у раз кудись тікають. Нікос не знає, що відповісти.\n\n*Навігація:* з Епіталіона на південний схід у гори до Басс (храм на висоті близько 3700 футів; крейсерська 6000), далі на схід через Мегалопольську улоговину. Перетніть північний край хребта Тайгет, тримаючись далеко на північ від його найвищої вершини (2404 м), і знижуйтеся в долину Еврота до Спарти. Аеродром — бетонна смуга в долині; при західному вітрі на підвітряному боці Тайгету утворюються сильні низхідні потоки."
+      }
+    },
+    {
+      "from": "LGSP",
+      "to": "LGKC",
+      "via": [
+        { "name": { "en": "Monemvasia", "uk": "Монемвасія" }, "lat": 36.6875, "lon": 23.0567 }
+      ],
+      "briefing": {
+        "en": "**Myth 8 — Born from the foam.** Hesiod tells that Aphrodite was born from the foam of the sea and drifted first towards Kythira before she came ashore on Cyprus, so both islands call themselves hers. On the way the family passes Monemvasia, a huge rock joined to the mainland by a single causeway, with a walled Byzantine town hidden on its seaward side; the name means single entrance. Then the open strait to Kythira, a quiet island of stone villages between the Aegean and the Ionian seas. Daphne looks hard for foam and finds plenty.\n\n*Navigation:* fly south-east from Sparti down the Eurotas valley and over the hills of Laconia to the coast at Monemvasia at 2,500 ft; circle the rock offshore. Then fly south-west across the strait (about 20 NM of water; carry life jackets) to Kythira. The airport lies on the island's central plateau; expect strong, gusty winds funnelled between Kythira and the mainland.",
+        "uk": "**Міф 8 — Народжена з піни.** Гесіод розповідає, що Афродита народилася з морської піни й спершу пропливла біля Кіфери, а вже тоді вийшла на берег на Кіпрі, тож обидва острови вважають її своєю. Дорогою родина минає Монемвасію — величезну скелю, з'єднану з суходолом однією-єдиною дамбою, з обнесеним мурами візантійським містом, що ховається на її морському боці; назва означає «єдиний вхід». Далі відкрита протока до Кіфери, тихого острова кам'яних сіл між Егейським та Іонічним морями. Дафна пильно шукає піну й знаходить її вдосталь.\n\n*Навігація:* зі Спарти на південний схід долиною Еврота й над пагорбами Лаконії до узбережжя біля Монемвасії на 2500 футів; зробіть коло над морем біля скелі. Далі на південний захід через протоку (близько 20 миль води; майте рятувальні жилети) до Кіфери. Аеропорт лежить на центральному плато острова; чекайте сильного поривчастого вітру, що протискається між Кіферою і суходолом."
+      }
+    },
+    {
+      "from": "LGKC",
+      "to": "LG03",
+      "via": [
+        {
+          "name": {
+            "en": "Balos lagoon, Gramvousa peninsula",
+            "uk": "Лагуна Балос, півострів Грамвуса"
+          },
+          "lat": 35.5803,
+          "lon": 23.5889
+        }
+      ],
+      "briefing": {
+        "en": "**Myth 9 — The bronze giant.** The longest water crossing of the trip, and Nikos picks a fitting story: Talos, the giant of bronze made to guard Crete, who walked around the island three times a day and threw rocks at any ship that came near. When the Argonauts arrived, the sorceress Medea found the single vein at his ankle and brought him down. Daphne watches the horizon for rocks; instead the pale turquoise of Balos lagoon appears at the tip of the Gramvousa peninsula, and then the green coast of western Crete. They land at Maleme, west of Chania.\n\n*Navigation:* fly south-east from Kythira across the open sea, past the islet of Antikythira, to the western tip of Crete (about 50 NM over water: life jackets, flight plan, cruise 5,500 ft). Pass Balos lagoon at 1,500 ft, then follow the north coast east over the Gulf of Kissamos to Maleme. Maleme is a short paved strip by the shore; keep clear of the Chania (Souda) control zone to the east and contact it as required.",
+        "uk": "**Міф 9 — Бронзовий велетень.** Найдовший переліт над водою за всю подорож, і Нікос обирає відповідну історію: Талос, бронзовий велетень, створений охороняти Крит, тричі на день обходив острів і кидав каміння в кожен корабель, що наближався. Коли прибули аргонавти, чарівниця Медея знайшла єдину жилу на його щиколотці й повалила його. Дафна виглядає на обрії каміння; натомість на краю півострова Грамвуса з'являється бліда бірюза лагуни Балос, а далі — зелений берег західного Криту. Вони сідають у Малеме, на захід від Ханьї.\n\n*Навігація:* з Кіфери на південний схід над відкритим морем, повз острівець Антикіфера, до західного краю Криту (близько 50 миль над водою: рятувальні жилети, план польоту, крейсерська 5500 футів). Пройдіть лагуну Балос на 1500 футів, далі на схід уздовж північного берега над затокою Кісамос до Малеме. Малеме — коротка бетонна смуга біля берега; контрольовану зону Ханьї (Суда) на сході обходьте або виходьте з нею на зв'язок."
+      }
+    },
+    {
+      "from": "LG03",
+      "to": "LG54",
+      "via": [
+        {
+          "name": { "en": "Lake Kournas", "uk": "Озеро Курнас" },
+          "lat": 35.3308,
+          "lon": 24.2756,
+          "q": "Q864878"
+        }
+      ],
+      "briefing": {
+        "en": "**Myth 10 — The princess and the bull.** Zeus fell in love with the Phoenician princess Europa, turned himself into a white bull and carried her across the sea on his back to Crete. The story places their landing in the south of the island, near Gortyn, where Europa became the mother of King Minos, and it gave a whole continent her name. The family crosses Crete from north to south, past Lake Kournas, the island's only natural freshwater lake, and over the mountains to the Messara plain, the largest on Crete. Daphne wants to know if Europa got seasick.\n\n*Navigation:* fly east from Maleme along the coast past Chania and Souda Bay (contact Chania/Souda for the transit) at 2,000 ft to Lake Kournas. Turn south-east and cross the island's mountain spine (passes at about 2,500 ft, peaks far higher; cruise 6,000 ft), keeping the White Mountains well to the west and Mount Ida to the east. Descend over the Messara plain to Tympaki, a long paved runway near the south coast.",
+        "uk": "**Міф 10 — Царівна й бик.** Зевс закохався у фінікійську царівну Європу, обернувся білим биком і переніс її на своїй спині через море на Крит. За переказом, вони вийшли на берег на півдні острова, біля Гортини, де Європа стала матір'ю царя Міноса, — і її ім'ям назвали цілий континент. Родина перетинає Крит із півночі на південь, повз озеро Курнас, єдине природне прісне озеро острова, і над горами до рівнини Мессара, найбільшої на Криті. Дафна хоче знати, чи не заколисало Європу.\n\n*Навігація:* з Малеме на схід уздовж узбережжя повз Ханью й затоку Суда (транзит погодьте з Ханьєю/Судою) на 2000 футів до озера Курнас. Поверніть на південний схід і перетніть гірський хребет острова (перевали близько 2500 футів, вершини значно вищі; крейсерська 6000), лишаючи Білі гори далеко на заході, а Іду на сході. Знижуйтеся над рівниною Мессара до Тимбакі — довгої бетонної смуги біля південного узбережжя."
+      }
+    },
+    {
+      "from": "LG54",
+      "to": "LGSR",
+      "via": [
+        {
+          "name": { "en": "Mount Ida (Psiloritis)", "uk": "Гора Іда (Псілорітіс)" },
+          "lat": 35.2264,
+          "lon": 24.7707,
+          "q": "Q83659"
+        },
+        { "name": { "en": "Knossos", "uk": "Кносс" }, "lat": 35.298, "lon": 25.1631 }
+      ],
+      "briefing": {
+        "en": "**Myth 11 — The first pilots.** This is the myth Nikos has been saving. King Minos kept the Minotaur, half man and half bull, in the Labyrinth built by the inventor Daedalus at Knossos. To escape the king, Daedalus made wings of feathers and wax for himself and his son Icarus and warned him: not too low, or the sea spray will soak the feathers; not too high, or the sun will melt the wax. Icarus flew too high and fell into the sea. Eleni says it is still the best pre-flight briefing she knows. The family passes Mount Ida, where the infant Zeus was hidden in a cave, circles the ruins of the palace at Knossos and heads north over the open sea to Santorini.\n\n*Navigation:* fly north-east from Tympaki, passing beside Mount Ida (2,456 m), not over it, at 7,500 ft or around its eastern foothills. Descend towards Heraklion (contact Heraklion for the zone) and pass Knossos south of the city. Cross about 60 NM of sea north to Santorini (life jackets, flight plan; cruise 5,500 ft). Santorini airport lies on the flat east side of the island; the caldera cliffs on the west cause turbulence in strong northerlies.",
+        "uk": "**Міф 11 — Перші пілоти.** Цей міф Нікос приберігав. Цар Мінос тримав Мінотавра, напівлюдину-напівбика, у Лабіринті, який збудував у Кноссі винахідник Дедал. Щоб утекти від царя, Дедал зробив із пір'я й воску крила собі та синові Ікару й застеріг його: не надто низько, бо морські бризки намочать пір'я; не надто високо, бо сонце розтопить віск. Ікар піднявся надто високо й упав у море. Елені каже, що це досі найкращий передпольотний брифінг, який вона знає. Родина минає гору Іду, де в печері ховали немовля Зевса, кружляє над руїнами палацу в Кноссі й летить на північ над відкритим морем до Санторіні.\n\n*Навігація:* з Тимбакі на північний схід, проходячи поруч з Ідою (2456 м), а не над нею, на 7500 футів або в обхід її східних передгір'їв. Знижуйтеся до Іракліона (зону погодьте з Іракліоном) і пройдіть Кносс на південь від міста. Далі близько 60 миль над морем на північ до Санторіні (рятувальні жилети, план польоту; крейсерська 5500 футів). Аеропорт Санторіні — на рівному східному боці острова; скелі кальдери на заході при сильних північних вітрах дають турбулентність."
+      }
+    },
+    {
+      "from": "LGSR",
+      "to": "LGNX",
+      "via": [{ "name": { "en": "Ios", "uk": "Іос" }, "lat": 36.7239, "lon": 25.2828 }],
+      "briefing": {
+        "en": "**Myth 12 — The thread and the island.** Santorini is a ring of cliffs around a flooded caldera: about 3,600 years ago a huge eruption blew the island apart and buried the Bronze Age town of Akrotiri in ash, and some people link it with Plato's tale of Atlantis. Then Ios, where an old tradition places the tomb of Homer. And then Naxos, where the story of the Labyrinth ends: Theseus killed the Minotaur, found his way out with the thread Ariadne gave him, and then sailed away and left her asleep on Naxos, where the god Dionysus found her and made her his wife. The great marble doorway of a temple, the Portara, still stands on an islet by the harbour. Daphne decides Theseus was not a nice man.\n\n*Navigation:* depart Santorini and circle the caldera at 2,000 ft or above, then fly north-west to Ios and north to Naxos (about 15 NM of open water between the islands). Cruise 3,500 ft. Naxos airport is a short runway on the coast south of the town; strong northerly winds (the meltemi) make the approach rough in summer.",
+        "uk": "**Міф 12 — Нитка й острів.** Санторіні — кільце скель довкола затопленої кальдери: близько 3600 років тому величезне виверження розірвало острів і засипало попелом місто бронзової доби Акротірі; дехто пов'язує його з Платоновою оповіддю про Атлантиду. Далі Іос, де давній переказ розміщує могилу Гомера. А тоді Наксос, де закінчується історія Лабіринту: Тесей убив Мінотавра, вибрався назовні за ниткою, яку дала йому Аріадна, а потім відплив і залишив її сплячою на Наксосі, де її знайшов бог Діоніс і взяв за дружину. Величезний мармуровий портал храму, Портара, досі стоїть на острівці біля гавані. Дафна вирішує, що Тесей був не дуже гарною людиною.\n\n*Навігація:* із Санторіні зробіть коло над кальдерою на 2000 футів або вище, тоді на північний захід до Іоса й на північ до Наксоса (між островами близько 15 миль відкритої води). Крейсерська 3500 футів. Аеропорт Наксос — коротка смуга на узбережжі на південь від міста; влітку сильні північні вітри (мельтемі) роблять захід важким."
+      }
+    },
+    {
+      "from": "LGNX",
+      "to": "LGSO",
+      "via": [{ "name": { "en": "Delos", "uk": "Делос" }, "lat": 37.3967, "lon": 25.2683 }],
+      "briefing": {
+        "en": "**Myth 13 — The floating island.** Hera forbade every land to shelter Leto, who was carrying the twins of Zeus. Only Delos, a small floating island, took her in, and there she gave birth to Apollo and Artemis under a palm tree; afterwards, the story goes, the island was fixed to the sea floor. Delos became one of the holiest places of ancient Greece, and today the whole island is an archaeological site with no permanent inhabitants, its marble lions still facing the sacred lake. The leg ends at Syros, whose capital Ermoupoli climbs two hills, one crowned by a Catholic and one by an Orthodox church.\n\n*Navigation:* fly north from Naxos across the strait past Paros at 3,000 ft to Delos and Mykonos (contact Mykonos for its zone), and circle Delos at 1,500 ft or above without landing anywhere near it. Then west across about 15 NM of water to Syros. Syros airport has a short runway in a valley south-east of Ermoupoli; expect gusty crosswinds in the meltemi.",
+        "uk": "**Міф 13 — Плавучий острів.** Гера заборонила всім землям прихистити Лето, яка носила близнят від Зевса. Лише Делос, маленький плавучий острів, прийняв її, і там під пальмою вона народила Аполлона й Артеміду; після того, як кажуть, острів прикріпили до морського дна. Делос став одним із найсвятіших місць Давньої Греції, а нині весь острів — археологічна пам'ятка без постійних мешканців, де мармурові леви досі дивляться на священне озеро. Етап закінчується на Сіросі, чия столиця Ермуполі видирається на два пагорби: один вінчає католицький, другий — православний храм.\n\n*Навігація:* з Наксоса на північ через протоку повз Парос на 3000 футів до Делоса й Міконоса (зону погодьте з Міконосом), зробіть коло над Делосом на 1500 футів або вище. Далі на захід близько 15 миль над водою до Сіроса. Аеропорт Сірос має коротку смугу в долині на південний схід від Ермуполі; при мельтемі чекайте поривчастого бокового вітру."
+      }
+    },
+    {
+      "from": "LGSO",
+      "to": "LGMG",
+      "via": [
+        {
+          "name": { "en": "Temple of Poseidon, Cape Sounion", "uk": "Храм Посейдона, мис Суніон" },
+          "lat": 37.6503,
+          "lon": 24.0244
+        },
+        {
+          "name": { "en": "Temple of Aphaia, Aegina", "uk": "Храм Афаї, Егіна" },
+          "lat": 37.7543,
+          "lon": 23.5333
+        }
+      ],
+      "briefing": {
+        "en": "**Myth 14 — The black sail.** The last story. King Aegeus of Athens waited every day on the cliff of Sounion for the ship of his son Theseus to return from Crete. They had agreed that a white sail would mean Theseus was alive, but Theseus forgot to change the black one. Seeing it, Aegeus threw himself into the sea, which has carried his name ever since: the Aegean. The marble columns of the Temple of Poseidon still stand on the cape. Across the Saronic Gulf the Temple of Aphaia crowns a pine hill on Aegina, and on the horizon lies Athens, the city Athena won from Poseidon with the gift of an olive tree. At Megara Daphne closes the book, and announces that she has chosen dinner every night.\n\n*Navigation:* fly west from Syros past Kea (about 40 NM of water; cruise 3,500 ft, life jackets) to Cape Sounion and circle the temple at 1,500 ft offshore. Then cross the Saronic Gulf west to Aegina, staying below the Athens TMA and clear of the Athens control zones (contact Athens Information and check the VFR routes). Continue north-west to Megara, a paved runway on the coastal plain west of Athens; watch for flight-school traffic.",
+        "uk": "**Міф 14 — Чорне вітрило.** Остання історія. Афінський цар Егей щодня чекав на скелі Суніону корабель свого сина Тесея з Криту. Вони домовилися, що біле вітрило означатиме: Тесей живий, — але Тесей забув змінити чорне. Побачивши його, Егей кинувся в море, яке відтоді носить його ім'я: Егейське. Мармурові колони храму Посейдона досі стоять на мисі. За Саронічною затокою на сосновому пагорбі Егіни височіє храм Афаї, а на обрії лежать Афіни — місто, яке Афіна виграла в Посейдона, подарувавши місту оливу. У Мегарі Дафна закриває книжку й оголошує, що щовечора обирала вечерю саме вона.\n\n*Навігація:* із Сіроса на захід повз Кеос (близько 40 миль води; крейсерська 3500 футів, рятувальні жилети) до мису Суніон, зробіть коло над морем біля храму на 1500 футів. Далі на захід через Саронічну затоку до Егіни, нижче ТМА Афін і поза контрольованими зонами (вийдіть на зв'язок з інформацією Афін і перевірте ПВП-маршрути). Потім на північний захід до Мегари — бетонної смуги на прибережній рівнині на захід від Афін; зважайте на рух льотних шкіл."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Thermopylae",
+    "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+    "https://en.wikipedia.org/wiki/Olympic_flame",
+    "https://en.wikipedia.org/wiki/Minoan_eruption"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "world-vfr-sb",
+  "countries": ["SB"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Solomon Islands: The Storybook Run",
+    "uk": "Соломонові Острови: Рейс за казками"
+  },
+  "summary": {
+    "en": "A bush pilot from Honiara flies a crate of new books to island schools across the Solomons, and every school pays her back with a story the children wrote. Fifteen legs from Guadalcanal to Temotu, Rennell and the Western Province, over lagoons, volcanoes and the airfields of 1942–43, until the stories become a book of their own.",
+    "uk": "Пілотеса місцевих авіаліній із Гоніари розвозить ящики нових книжок острівним школам Соломонових Островів, і кожна школа віддячує їй історією, яку написали діти. П'ятнадцять етапів від Гуадалканалу до Темоту, Реннелла й Західної провінції — над лагунами, вулканами та аеродромами 1942–1943 років, аж доки історії не складуться у власну книжку."
+  },
+  "story": {
+    "en": "Miriam Tora grew up in a classroom. Her father taught at a village school on the Guadalcanal coast, and the school's whole library fitted on one shelf: a dictionary, an atlas with Honiara printed too small to read, and a picture book about snow that every child in the village had read to pieces.\n\nNow Miriam flies a high-wing four-seater for a small charter company in Honiara, and this year a library charity has asked her for a favour. Forty boxes of new books — stories, atlases, science, reading primers — must reach schools on a dozen islands before the new term. Boats will take months. Miriam can do it in two weeks.\n\nShe agrees on one condition of her own. At every stop, the children she brings books to must give her something back: a story of their own, written and drawn by the class, about their island. A shark that guards a reef, a grandmother who reads the weather from the birds, a canoe that sailed too far. When the run is over, the stories will be printed together as one book, and a copy will go back to every school that wrote a page.\n\nThe route is the whole country in miniature. It starts above Iron Bottom Sound and the old Henderson Field, crosses to Malaita and Makira, goes far out over open sea to Temotu, swings south to Polynesian Rennell and Bellona, and then works north-west through the Russell Islands, Santa Isabel, the great Marovo Lagoon, Munda and Gizo, ending on the island of Taro off Choiseul, within sight of Bougainville.\n\nThe strips are short and mostly grass or coral, the weather builds every afternoon, and the sea in between is wide. Each leg is one story in Miriam's growing book. Fly them in order, and bring the last page home.",
+    "uk": "Міріам Тора виросла в шкільному класі. Її батько вчителював у сільській школі на узбережжі Гуадалканалу, і вся шкільна бібліотека вміщалася на одній полиці: словник, атлас, у якому Гоніару надрукували так дрібно, що не прочитаєш, і книжка з картинками про сніг, яку всі діти села зачитали до дірок.\n\nТепер Міріам літає на чотиримісному високоплані невеликої чартерної компанії з Гоніари, і цього року бібліотечний фонд попросив її про послугу. Сорок коробок нових книжок — казки, атласи, природознавство, букварі — мають дістатися до шкіл на десятку островів до початку навчального року. Човнами це триватиме місяцями. Міріам упорається за два тижні.\n\nВона погоджується, але ставить власну умову. На кожній зупинці діти, яким вона привезе книжки, мають дати їй щось натомість: свою історію про свій острів, написану й намальовану всім класом. Про акулу, що стереже риф, про бабусю, яка вгадує погоду з пташок, про каное, що запливло задалеко. Коли рейс скінчиться, історії надрукують разом однією книжкою, і примірник повернеться до кожної школи, що написала свою сторінку.\n\nМаршрут — уся країна в мініатюрі. Він починається над протокою Залізного Дна і старим Гендерсон-Філдом, перетинає море до Малаїти й Макіри, далеко над відкритим океаном іде до Темоту, повертає на південь до полінезійських Реннелла й Беллони, а тоді пробирається на північний захід — через острови Расселл, Санта-Ісабель, велику лагуну Марово, Мунду й Гізо — і закінчується на острівці Таро біля Шуазеля, звідки видно Бугенвіль.\n\nСмуги короткі, здебільшого трав'яні чи коралові, щопообіду збираються хмари, а море між островами широке. Кожен етап — одна історія в Міріаминій книжці, що росте. Пролетіть їх по черзі й привезіть додому останню сторінку."
+  },
+  "legs": [
+    {
+      "from": "AGGH",
+      "to": "AGAF",
+      "via": [
+        {
+          "name": { "en": "Tulagi", "uk": "Тулагі" },
+          "lat": -9.1031,
+          "lon": 160.1506,
+          "q": "Q864870"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 1 — The sound of iron.** Miriam loads the first eight boxes at Honiara. The airport began life in 1942 as a half-built Japanese airstrip; US Marines captured it that August and named it Henderson Field after Major Lofton Henderson, a Marine aviator killed at Midway. The water to the north is still called Iron Bottom Sound for the dozens of warships that sank there in 1942–43.\n\nShe crosses the sound to Tulagi, the small island that was the capital of the British Solomon Islands until the war, when the government moved to Honiara. Then east to Malaita, where the first class is waiting at Afutara.\n\n*Navigation:* depart north over Iron Bottom Sound and cross 20 NM of open water to the Nggela (Florida) Islands; pass Tulagi and the tiny islands of Gavutu and Tanambogo beside it, then head east across Indispensable Strait to the south-western coast of Malaita. Cruise 3,000 ft. Afutara is a short grass strip of about 500 m: plan a careful, slow final.",
+        "uk": "**Історія 1 — Протока заліза.** У Гоніарі Міріам вантажить перші вісім коробок. Аеропорт починався 1942 року як недобудована японська злітна смуга; того серпня її захопили американські морські піхотинці й назвали Гендерсон-Філдом на честь майора Лофтона Гендерсона, льотчика морської піхоти, що загинув біля Мідвею. Воду на півночі й досі звуть протокою Залізного Дна — через десятки бойових кораблів, що пішли там на дно у 1942–1943 роках.\n\nВона перетинає протоку до Тулагі — острівця, який до війни був столицею Британських Соломонових Островів, поки уряд не переїхав до Гоніари. Далі — на схід, до Малаїти, де в Афутарі чекає перший клас.\n\n*Навігація:* виліт на північ над протокою Залізного Дна, 20 миль відкритої води до островів Нгела (Флорида); минайте Тулагі та крихітні острівці Гавуту й Танамбого поруч, тоді на схід через протоку Індиспенсабл до південно-західного берега Малаїти. Крейсерська висота 3000 футів. Афутара — коротка трав'яна смуга близько 500 м: заходьте обережно, на малій швидкості."
+      }
+    },
+    {
+      "from": "AGAF",
+      "to": "AGGK",
+      "via": [{ "airport": "AGGP", "action": "low-pass", "lat": -9.6436, "lon": 161.4282 }],
+      "briefing": {
+        "en": "**Story 2 — The shell-money maker's daughter.** The children of Afutara write about a girl who learns to grind and string red and white shells into money, the way it is still done in the Langa Langa Lagoon up the coast. Malaita's shell money is still used for bride price and gifts, and the class insists Miriam take a single short string for luck.\n\nShe flies south along the coast of Malaita, low past the Marau Sound strip on Small Malaita (Maramasike), then out across the open water to Makira and its provincial capital, Kirakira.\n\n*Navigation:* follow the west coast of Malaita south, cross the narrow Maramasike Passage that separates Small Malaita from the main island, and make a low pass over the Marau Sound strip. From there head south-south-east over about 50 NM of sea to the north coast of Makira. Cruise 3,000 ft. Kirakira is a grass strip on the coast just east of the town.",
+        "uk": "**Історія 2 — Донька майстрині мушлевих грошей.** Діти з Афутари пишуть про дівчинку, яка вчиться шліфувати й нанизувати червоні й білі мушлі, щоб вийшли гроші, — так, як це досі роблять у лагуні Ланга-Ланга вище узбережжям. Мушлевими грошима на Малаїті й досі платять викуп за наречену та обмінюються дарунками, і клас наполягає, щоб Міріам узяла на щастя одну коротеньку низку.\n\nВона летить на південь уздовж берега Малаїти, низько проходить над смугою Марау-Саунд на Малій Малаїті (Марамасіке), а тоді — над відкритим морем до Макіри та її провінційної столиці Кіракіри.\n\n*Навігація:* ідіть західним берегом Малаїти на південь, перетніть вузьку протоку Марамасіке, що відділяє Малу Малаїту від головного острова, і пройдіть низько над смугою Марау-Саунд. Звідти курс на південь-південний схід, близько 50 миль над морем до північного берега Макіри. Крейсерська висота 3000 футів. Кіракіра — трав'яна смуга на березі трохи східніше міста."
+      }
+    },
+    {
+      "from": "AGGK",
+      "to": "AGGL",
+      "via": [{ "airport": "AGGT", "action": "low-pass", "lat": -10.8417, "lon": 162.455 }],
+      "briefing": {
+        "en": "**Story 3 — The long water.** The story from Kirakira is about an old navigator who could read the swell like a road. Miriam will need it: this is the longest leg of the run, nearly 240 NM over open ocean to Temotu, the remote eastern province. She tops up the tanks to the brim and checks the life jackets twice.\n\nOn the way out she says goodbye to Makira with a low pass over Santa Ana, the small island at its eastern tip. After that there is nothing but sea until the mountains of Nendö rise ahead. Somewhere to the south lies Vanikoro, where the two ships of the French explorer La Pérouse were wrecked in 1788.\n\n*Navigation:* fly east along the Makira coast, make a low pass over the Santa Anna strip, then hold a steady easterly heading for about 200 NM of open water. Cruise 5,500 ft, use the fuel plan and check the weather at Lata before leaving the coast. Lata (Santa Cruz) is on the west side of Nendö; expect showers building over the island in the afternoon.",
+        "uk": "**Історія 3 — Довга вода.** Історія з Кіракіри — про старого мореплавця, який читав морські хвилі, мов дорогу. Міріам це знадобиться: це найдовший етап рейсу, майже 240 миль над відкритим океаном до Темоту, далекої східної провінції. Вона заливає баки під саму горловину й двічі перевіряє рятувальні жилети.\n\nНа прощання з Макірою вона низько проходить над Санта-Аною — острівцем біля її східного краю. Далі тільки море, аж поки попереду не здіймуться гори Нендьо. Десь на півдні лежить Ванікоро, де 1788 року розбилися обидва кораблі французького мореплавця Лаперуза.\n\n*Навігація:* летіть на схід уздовж берега Макіри, пройдіть низько над смугою Санта-Анни, а тоді тримайте рівний східний курс близько 200 миль над відкритою водою. Крейсерська висота 5500 футів; дотримуйтеся паливного плану й перевірте погоду в Латі, перш ніж покинути берег. Лата (Санта-Крус) — на західному боці Нендьо; надвечір над островом часто збираються зливи."
+      }
+    },
+    {
+      "from": "AGGL",
+      "to": "AGAR",
+      "via": [
+        {
+          "name": { "en": "Tinakula", "uk": "Тінакула" },
+          "lat": -10.3833,
+          "lon": 165.8,
+          "q": "Q986896"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 4 — The mountain that smokes.** At Lata the class has written about Tinakula, the volcano island just north of Nendö that breathes steam and now and then throws out ash and lava. In their story the mountain is a grumpy old man who must be greeted politely by every canoe that passes. Miriam does exactly that: she climbs out to the north and passes the cone at a respectful distance before turning west for the long crossing back.\n\nThe next school is on Ulawa, a small, high island between Makira and Malaita.\n\n*Navigation:* climb out of Lata to the north and pass Tinakula with at least 3 NM to spare — never over the crater, and stay upwind of any ash or steam. Then turn west-south-west for about 225 NM of open water. Cruise 5,500 ft and keep track of the fuel. Ulawa's strip lies on the north-west coast of the island; expect gusts and turbulence off the high ground in the trade wind.",
+        "uk": "**Історія 4 — Гора, що димить.** У Латі клас написав про Тінакулу — острів-вулкан трохи північніше Нендьо, який дихає парою й час від часу викидає попіл і лаву. У їхній історії гора — буркотливий дідусь, якого кожне каное мусить чемно привітати, пропливаючи повз. Міріам так і робить: набирає висоту на північ і минає конус на шанобливій відстані, а тоді повертає на захід для довгого переходу назад.\n\nНаступна школа — на Улаві, невеликому високому острові між Макірою й Малаїтою.\n\n*Навігація:* набирайте висоту з Лати на північ і минайте Тінакулу щонайменше за 3 милі — ніколи над кратером, і тримайтеся з навітряного боку від попелу чи пари. Тоді курс на захід-південний захід, близько 225 миль над відкритою водою. Крейсерська висота 5500 футів, стежте за паливом. Смуга Улави — на північно-західному березі острова; у пасат від високого берега чекайте поривів і турбулентності."
+      }
+    },
+    {
+      "from": "AGAR",
+      "to": "AGGU",
+      "via": [
+        {
+          "name": { "en": "South Malaita Island", "uk": "Мала Малаїта" },
+          "lat": -9.546,
+          "lon": 161.467,
+          "q": "Q1572203"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 5 — The flying fish.** The Ulawa children have drawn a flying fish that wants to reach the sky and keeps falling back into the sea, until a frigatebird teaches it to wait for the wind. Miriam pins the drawing to her sun visor.\n\nShe crosses back past the green hills of Small Malaita and heads west over Indispensable Strait to Marau, at the eastern end of Guadalcanal, where the island's mountains drop to a coast of reefs and small islands.\n\n*Navigation:* head north-west towards the southern tip of Small Malaita, pass along its south coast, then turn west across about 35 NM of open water to the eastern point of Guadalcanal. Cruise 3,000 ft. Marau is a short grass strip of about 600 m near the coast; make a careful approach and keep the speed under control.",
+        "uk": "**Історія 5 — Летюча риба.** Діти з Улави намалювали летючу рибу, яка хоче дістати неба, але щоразу падає назад у море, поки фрегат не вчить її чекати на вітер. Міріам пришпилює малюнок до сонцезахисного козирка.\n\nВона повертається повз зелені пагорби Малої Малаїти й летить на захід через протоку Індиспенсабл до Марау, на східному краю Гуадалканалу, де гори острова спускаються до узбережжя з рифами й острівцями.\n\n*Навігація:* курс на північний захід до південного краю Малої Малаїти, пройдіть уздовж її південного берега, тоді на захід — близько 35 миль над відкритою водою до східного мису Гуадалканалу. Крейсерська висота 3000 футів. Марау — коротка трав'яна смуга близько 600 м біля берега; заходьте обережно й тримайте швидкість під контролем."
+      }
+    },
+    {
+      "from": "AGGU",
+      "to": "AGGB",
+      "via": [
+        {
+          "name": { "en": "Rennell Island", "uk": "Реннелл" },
+          "lat": -11.6667,
+          "lon": 160.1667,
+          "q": "Q59580"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 6 — The lake in the coral.** Rennell and Bellona are two raised coral islands far south of Guadalcanal, settled by Polynesians, and their language and songs are different from those of the rest of the country. Rennell holds Lake Tegano, the largest lake in the islands of the Pacific; East Rennell was inscribed as a UNESCO World Heritage Site in 1998.\n\nMiriam flies over Rennell to see the lake shining among the forest, then turns back north-west to Bellona, where the school story is about the first canoes that found the two islands.\n\n*Navigation:* head south-south-west over about 110 NM of open sea. Rennell rises from the ocean as a flat island with steep coral cliffs; cross its western half, look east for the lake, then turn north-west for 30 NM to Bellona. Cruise 4,500 ft. Bellona's Anua strip is short grass on top of a coral plateau, with cliffs dropping to the sea at the island's edge: expect updrafts on final.",
+        "uk": "**Історія 6 — Озеро в коралі.** Реннелл і Беллона — два підняті коралові острови далеко на південь від Гуадалканалу, заселені полінезійцями; їхня мова й пісні відрізняються від решти країни. На Реннеллі лежить озеро Теґано — найбільше озеро на островах Тихого океану; Східний Реннелл 1998 року внесено до Світової спадщини ЮНЕСКО.\n\nМіріам пролітає над Реннеллом, щоб побачити, як озеро сяє серед лісу, а тоді повертає на північний захід до Беллони, де шкільна історія — про перші каное, що знайшли ці два острови.\n\n*Навігація:* курс на південь-південний захід, близько 110 миль над відкритим морем. Реннелл постає з океану пласким островом зі стрімкими кораловими кручами; перетніть його західну половину, подивіться на схід, де озеро, і поверніть на північний захід — 30 миль до Беллони. Крейсерська висота 4500 футів. Смуга Ануа на Беллоні — коротка трав'яна, на кораловому плато, а на краю острова кручі обриваються в море: на прямій чекайте висхідних потоків."
+      }
+    },
+    {
+      "from": "AGGB",
+      "to": "AGGD",
+      "via": [
+        {
+          "name": { "en": "Mount Popomanaseu", "uk": "Попоманасеу" },
+          "lat": -9.7037,
+          "lon": 160.0607,
+          "q": "Q760819"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 7 — The cloud on the summit.** Bellona's children send Miriam north with a song instead of a story, and she promises to write it down. Ahead lies the Weather Coast, the steep south side of Guadalcanal, where the mountains catch the trade wind and the rain. Mount Popomanaseu, the highest peak in the Solomons at about 2,300 m, usually hides in its own cloud.\n\nThe school at Mbambanakira writes about that cloud: a white hat the mountain never takes off.\n\n*Navigation:* head north over about 95 NM of open water towards the south coast of Guadalcanal, aiming at the high ground. Do not try to fly over the range: stay below the cloud and at least 5 NM off the summit, then turn west along the coast. Cruise 4,500 ft over the sea and descend along the shore. Mbambanakira is a short grass strip close to the steep slopes; expect downdrafts and sudden showers coming off the mountains.",
+        "uk": "**Історія 7 — Хмара на вершині.** Діти Беллони проводжають Міріам на північ не історією, а піснею, і вона обіцяє її записати. Попереду — Погодне узбережжя, крутий південний бік Гуадалканалу, де гори ловлять пасат і дощ. Гора Попоманасеу, найвища вершина Соломонових Островів, близько 2300 м, зазвичай ховається у власній хмарі.\n\nШкола в Мбамбанакірі пише саме про цю хмару: білий капелюх, якого гора ніколи не знімає.\n\n*Навігація:* курс на північ, близько 95 миль над відкритою водою до південного берега Гуадалканалу, на високі гори. Не пробуйте перелетіти хребет: тримайтеся під хмарами щонайменше за 5 миль від вершини, тоді поверніть на захід уздовж берега. Над морем 4500 футів, знижуйтеся вздовж узбережжя. Мбамбанакіра — коротка трав'яна смуга біля крутих схилів; чекайте низхідних потоків і раптових злив із гір."
+      }
+    },
+    {
+      "from": "AGGD",
+      "to": "AGGY",
+      "via": [
+        {
+          "name": { "en": "Savo Island", "uk": "Саво" },
+          "lat": -9.1333,
+          "lon": 159.8167,
+          "q": "Q1059040"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 8 — The bird that cooks its eggs.** Miriam crosses the western end of Guadalcanal to Savo, the round volcanic island at the entrance to Iron Bottom Sound. Savo's megapodes are famous: these birds bury their eggs in the warm volcanic sand and let the earth do the brooding. The children of the Russell Islands have heard of them and wrote a story about a megapode who visits them on holiday.\n\nFrom Savo she turns west across the open water to the Russell Islands and Yandina, with its long airstrip among the coconut plantations.\n\n*Navigation:* climb along the coast and cross the western end of Guadalcanal at 5,500 ft, or follow the coast around Cape Esperance if the hills are in cloud. Pass Savo to its south side, then head west for 35 NM of open water. Cruise 3,500 ft. Yandina is on Mbanika Island; the strip is long but unpaved, close to the shore.",
+        "uk": "**Історія 8 — Птах, що варить яйця.** Міріам перетинає західний край Гуадалканалу до Саво — круглого вулканічного острова при вході в протоку Залізного Дна. Саво славиться великоногами: ці птахи закопують яйця в теплий вулканічний пісок і дають землі висиджувати їх замість себе. Діти островів Расселл чули про них і написали історію про великонога, який приїжджає до них на канікули.\n\nВід Саво вона повертає на захід, над відкритою водою до островів Расселл і Яндіни з її довгою смугою серед кокосових плантацій.\n\n*Навігація:* набирайте висоту вздовж берега й перетніть західний край Гуадалканалу на 5500 футах, а якщо пагорби в хмарах — обійдіть узбережжям довкола мису Есперанс. Минайте Саво з південного боку, тоді на захід — 35 миль над відкритою водою. Крейсерська висота 3500 футів. Яндіна — на острові Мбаніка; смуга довга, але ґрунтова, біля самого берега."
+      }
+    },
+    {
+      "from": "AGGY",
+      "to": "AGGF",
+      "via": [
+        {
+          "name": { "en": "Pavuvu", "uk": "Павуву" },
+          "lat": -9.0667,
+          "lon": 159.1,
+          "q": "Q1084928"
+        },
+        {
+          "name": { "en": "San Jorge Island", "uk": "Сан-Хорхе" },
+          "lat": -8.45,
+          "lon": 159.5833,
+          "q": "Q777937"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 9 — The island of the soldiers' rest.** Pavuvu, the largest of the Russell Islands, was a rest camp for the US 1st Marine Division in 1944, between battles. Today it is quiet forest and plantation, and the Yandina class wrote about the land crabs that march across the old roads at night as if they owned them.\n\nMiriam circles Pavuvu, then heads north across the Slot — the channel down the middle of the Solomons — to San Jorge and Fera, the airstrip on a small island off Buala, capital of Isabel Province.\n\n*Navigation:* turn west over Pavuvu, then head north-north-east across about 40 NM of open water to the south-eastern end of Santa Isabel. Pass San Jorge Island and follow the coast north to Buala. Cruise 3,000 ft. Fera is a grass strip on its own small island across the water from Buala; the approaches are over the sea, but watch for birds.",
+        "uk": "**Історія 9 — Острів солдатського відпочинку.** Павуву, найбільший з островів Расселл, 1944 року був табором відпочинку для 1-ї дивізії морської піхоти США між боями. Тепер тут тихі ліси й плантації, а клас із Яндіни написав про сухопутних крабів, які вночі марширують через старі дороги, ніби вони тут господарі.\n\nМіріам робить коло над Павуву, а тоді летить на північ через «Щілину» — протоку посередині Соломонових Островів — до Сан-Хорхе й Фери, смуги на острівці навпроти Буали, столиці провінції Ісабель.\n\n*Навігація:* поверніть на захід над Павуву, тоді на північ-північний схід — близько 40 миль над відкритою водою до південно-східного краю Санта-Ісабель. Минайте острів Сан-Хорхе й ідіть берегом на північ до Буали. Крейсерська висота 3000 футів. Фера — трав'яна смуга на окремому острівці через воду від Буали; заходи над морем, але стережіться птахів."
+      }
+    },
+    {
+      "from": "AGGF",
+      "to": "AGGV",
+      "via": [
+        {
+          "name": { "en": "Santa Isabel Island", "uk": "Санта-Ісабель" },
+          "lat": -8.0,
+          "lon": 159.0167,
+          "q": "Q713182"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 10 — The name from Spain.** The Buala children know that their island carries a Spanish name: the expedition of Álvaro de Mendaña reached it in 1568 and called it Santa Isabel, the first island of the Solomons seen by Europeans. Their story, though, is older — a tale of the hills and the forest spirits who move the fog around at dawn.\n\nMiriam crosses the long, mountainous island to its north coast and follows it west to Suavanao.\n\n*Navigation:* climb out over the sea and cross Santa Isabel's central range at 5,000 ft or more, where the hills rise above 1,000 m, then descend to the north coast and follow it west. If the ridge is in cloud, follow the south coast instead and cross at its lower western end. Suavanao is a grass strip near the north-west coast; expect wet ground after rain.",
+        "uk": "**Історія 10 — Ім'я з Іспанії.** Діти з Буали знають, що їхній острів носить іспанське ім'я: експедиція Альваро де Менданьї дісталася до нього 1568 року й назвала Санта-Ісабель — це був перший острів Соломонових Островів, який побачили європейці. Але їхня історія старша: про пагорби й лісових духів, що на світанку пересувають туман.\n\nМіріам перетинає довгий гористий острів до північного берега й іде ним на захід до Суаванао.\n\n*Навігація:* наберіть висоту над морем і перетніть центральний хребет Санта-Ісабель на 5000 футах або вище — пагорби тут понад 1000 м, — тоді знижуйтеся до північного берега й ідіть ним на захід. Якщо хребет у хмарах, ідіть південним берегом і перетніть острів на нижчому західному краї. Суаванао — трав'яна смуга біля північно-західного берега; після дощу ґрунт мокрий."
+      }
+    },
+    {
+      "from": "AGGV",
+      "to": "AGGS",
+      "via": [
+        {
+          "name": { "en": "Vangunu and the Marovo Lagoon", "uk": "Вангуну й лагуна Марово" },
+          "lat": -8.6333,
+          "lon": 158.0,
+          "q": "Q1200270"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 11 — The carvers of Marovo.** Miriam crosses the Slot to the south-west, towards the New Georgia group. Ahead lies the Marovo Lagoon, one of the largest saltwater lagoons in the world, a maze of islands and reef enclosed by Vangunu and New Georgia. Marovo is known for its carvers, who work ebony and kerosene wood into canoes, fish and figures inlaid with shell.\n\nThe Seghe children wrote about a carver who carves a canoe so beautiful the sea will not let it sink. Miriam is given a small wooden dolphin for her instrument panel.\n\n*Navigation:* head south-west over about 70 NM of open water to the volcanic cone of Vangunu, passing beside it, then follow the lagoon west to Seghe. Cruise 3,500 ft and descend over the lagoon. Seghe was built as a fighter strip in 1943 and is grass on the shore of the lagoon; the approach is over water and mangroves.",
+        "uk": "**Історія 11 — Різьбярі Марово.** Міріам перетинає «Щілину» на південний захід, до островів Нової Джорджії. Попереду — лагуна Марово, одна з найбільших солоноводних лагун світу, лабіринт острівців і рифів між Вангуну й Новою Джорджією. Марово славиться різьбярами: з чорного дерева й місцевих порід вони вирізають каное, риб і фігурки, інкрустовані перламутром.\n\nДіти із Сеґе написали про різьбяра, який вирізав каное таке гарне, що море не дає йому потонути. Міріам дарують маленького дерев'яного дельфіна для приладової дошки.\n\n*Навігація:* курс на південний захід, близько 70 миль над відкритою водою до вулканічного конуса Вангуну; минайте його збоку й ідіть лагуною на захід до Сеґе. Крейсерська висота 3500 футів, знижуйтеся над лагуною. Сеґе збудували 1943 року як смугу для винищувачів; вона трав'яна, на березі лагуни, захід над водою й мангровими заростями."
+      }
+    },
+    {
+      "from": "AGGS",
+      "to": "AGGM",
+      "via": [
+        {
+          "name": { "en": "Tetepare Island", "uk": "Тетепаре" },
+          "lat": -8.7167,
+          "lon": 157.55,
+          "q": "Q1136145"
+        },
+        {
+          "name": { "en": "Rendova Island", "uk": "Рендова" },
+          "lat": -8.5167,
+          "lon": 157.3167,
+          "q": "Q952882"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 12 — The empty island.** Tetepare is one of the largest uninhabited islands in the South Pacific, covered in rainforest and kept as a conservation area by the people who own it; turtles nest on its beaches. The story from Munda is about a boy who paddles out to Tetepare and finds that the island has been listening to him all along.\n\nMiriam flies along Tetepare, passes the high volcanic cone of Rendova, and crosses the Roviana Lagoon to Munda, the busiest airfield of the Western Province. The strip was built by Japanese forces in 1942–43 and taken by US troops in August 1943.\n\n*Navigation:* fly south-west from Seghe to the coast and follow Tetepare's north shore west, then pass Rendova on its northern side — beside the peak, not over it. Cross the Roviana Lagoon to Munda. Cruise 3,000 ft. Munda has a long paved runway on the lagoon shore, the best surface of the whole run.",
+        "uk": "**Історія 12 — Порожній острів.** Тетепаре — один із найбільших безлюдних островів південної частини Тихого океану, вкритий дощовим лісом; люди, яким він належить, бережуть його як заповідник, і на пляжах тут гніздяться черепахи. Історія з Мунди — про хлопчика, який припливає на каное до Тетепаре й дізнається, що острів весь час його слухав.\n\nМіріам летить уздовж Тетепаре, минає високий вулканічний конус Рендови й перетинає лагуну Ровіана до Мунди, найжвавішого аеродрому Західної провінції. Смугу збудували японські війська у 1942–1943 роках, а в серпні 1943-го її взяли американці.\n\n*Навігація:* летіть із Сеґе на південний захід до берега й ідіть уздовж північного берега Тетепаре на захід, тоді минайте Рендову з північного боку — поруч із вершиною, не над нею. Перетніть лагуну Ровіана до Мунди. Крейсерська висота 3000 футів. У Мунді довга бетонна смуга на березі лагуни — найкраще покриття за весь рейс."
+      }
+    },
+    {
+      "from": "AGGM",
+      "to": "AGGN",
+      "via": [
+        { "airport": "AGRC", "action": "low-pass", "lat": -8.1183, "lon": 157.1417 },
+        {
+          "name": { "en": "Kennedy Island", "uk": "Острів Кеннеді" },
+          "lat": -8.1128,
+          "lon": 156.9056,
+          "q": "Q922848"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 13 — The message on the coconut.** In August 1943 the American patrol boat PT-109 was rammed and sunk in Blackett Strait. Its commander, the young John F. Kennedy, led his crew to a tiny island now called Kennedy Island, and they were found by two Solomon Islander scouts, Biuku Gasa and Eroni Kumana, who paddled the message for help to the Allies. The children of Gizo know the story by heart and wrote it again in their own words.\n\nMiriam flies past the round volcano of Kolombangara with a low pass over Ringi Cove, then over the little island itself, and lands at Nusatupe, the airstrip of Gizo.\n\n*Navigation:* head north-west across Kula Gulf to the south coast of Kolombangara and make a low pass at Ringi Cove, staying clear of the volcano's slopes. Then follow Blackett Strait west past Kennedy Island to Gizo. Cruise 2,500 ft. Nusatupe is a short strip on its own island; passengers cross to Gizo town by boat.",
+        "uk": "**Історія 13 — Послання на кокосі.** У серпні 1943 року американський торпедний катер PT-109 протаранили й потопили в протоці Блекетт. Його командир, молодий Джон Ф. Кеннеді, вивів екіпаж на крихітний острівець, який тепер звуть островом Кеннеді, і там їх знайшли двоє соломонських розвідників, Біуку Гаса й Ероні Кумана, що доставили на каное прохання про допомогу союзникам. Діти Гізо знають цю історію напам'ять і переповіли її своїми словами.\n\nМіріам минає круглий вулкан Коломбангару, проходить низько над Рінгі-Ков, тоді над самим острівцем і сідає в Нусатупе, на аеродромі Гізо.\n\n*Навігація:* курс на північний захід через затоку Кула до південного берега Коломбангари, низький прохід над Рінгі-Ков, не наближаючись до схилів вулкана. Далі протокою Блекетт на захід повз острів Кеннеді до Гізо. Крейсерська висота 2500 футів. Нусатупе — коротка смуга на окремому острівці; до міста Гізо пасажири перебираються човном."
+      }
+    },
+    {
+      "from": "AGGN",
+      "to": "AGGO",
+      "via": [
+        {
+          "name": { "en": "Vella Lavella", "uk": "Велья-Лавелья" },
+          "lat": -7.7333,
+          "lon": 156.6333,
+          "q": "Q1139193"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 14 — The treasure of the Treasury Islands.** The class at Mono has written the funniest story of the run: a pirate who buries a chest on their island and comes back to find the children have swapped the gold for coconuts. The name of the Treasury Islands, of which Mono is the largest, has always invited tales like that.\n\nMiriam flies up the coast of Vella Lavella, then out across the open sea to the north-west, the last box of science books strapped into the back seat.\n\n*Navigation:* head north from Gizo across the strait to Vella Lavella and follow its east coast, keeping the volcanic hills to your left. From the north-west point head west-north-west over about 65 NM of open water to Mono. Cruise 3,500 ft. The Mono strip lies near the south coast of the island; check the wind, as the high ground behind it can make the approach bumpy.",
+        "uk": "**Історія 14 — Скарб островів Скарбів.** Клас на Моно написав найвеселішу історію рейсу: про пірата, який закопав на їхньому острові скриню, а повернувшись, побачив, що діти поміняли золото на кокоси. Назва островів Трежері — «Скарбових» островів, найбільший з яких Моно, — завжди спонукала до таких казок.\n\nМіріам летить уздовж берега Велья-Лавельї, а тоді над відкритим морем на північний захід; остання коробка книжок із природознавства пристебнута на задньому сидінні.\n\n*Навігація:* курс на північ від Гізо через протоку до Велья-Лавельї, далі вздовж її східного берега, тримаючи вулканічні пагорби ліворуч. Від північно-західного мису — на захід-північний захід, близько 65 миль над відкритою водою до Моно. Крейсерська висота 3500 футів. Смуга Моно — біля південного берега острова; зважайте на вітер, бо високий берег за нею може зробити захід нерівним."
+      }
+    },
+    {
+      "from": "AGGO",
+      "to": "AGGC",
+      "via": [
+        {
+          "name": { "en": "Shortland Island", "uk": "Шортленд" },
+          "lat": -7.0333,
+          "lon": 155.7667,
+          "q": "Q447272"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 15 — The last page.** The final school is on Choiseul, and its children have written the ending of the book: a pilot who brings stories to the islands and carries their stories away. Miriam reads it on the grass at Choiseul Bay and decides it will go last, just as it is.\n\nShe flies north past the Shortland Islands, with the mountains of Bougainville standing on the horizon to the north-west, and then east to Taro, the small island in Choiseul Bay that is the capital of Choiseul Province. The book has fifteen stories now. The printing can begin.\n\n*Navigation:* head north-north-east from Mono over 25 NM of open water to the Shortland Islands and pass along their eastern side, then turn east-north-east across the strait to the north-west tip of Choiseul. Cruise 3,000 ft. Choiseul Bay is a grass strip on Taro Island in the middle of the bay; the approaches are over the water. Bougainville, across the border, is a sight only — do not land there.",
+        "uk": "**Історія 15 — Остання сторінка.** Остання школа — на Шуазелі, і її діти написали кінцівку книжки: про пілотесу, яка привозить історії на острови й забирає звідти їхні історії. Міріам читає її на траві в Шуазель-Бей і вирішує, що вона піде останньою, саме така, як є.\n\nВона летить на північ повз острови Шортленд, а на обрії на північному заході стоять гори Бугенвіля; тоді на схід до Таро — острівця в затоці Шуазель, що є столицею провінції Шуазель. Тепер у книжці п'ятнадцять історій. Можна друкувати.\n\n*Навігація:* курс на північ-північний схід від Моно, 25 миль над відкритою водою до островів Шортленд; пройдіть уздовж їхнього східного боку, тоді на схід-північний схід через протоку до північно-західного краю Шуазеля. Крейсерська висота 3000 футів. Шуазель-Бей — трав'яна смуга на острівці Таро посеред затоки; заходи над водою. Бугенвіль, за кордоном, — лише орієнтир, сідати там не треба."
+      }
+    }
+  ],
+  "sources": []
+}

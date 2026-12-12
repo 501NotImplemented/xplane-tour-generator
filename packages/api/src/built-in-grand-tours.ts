@@ -34,7 +34,7 @@ interface Marker {
   readonly added: readonly string[];
 }
 
-async function readMarker(file: string): Promise<Set<string>> {
+export async function readMarker(file: string): Promise<Set<string>> {
   try {
     const marker = JSON.parse(await readFile(file, 'utf8')) as Partial<Marker>;
     return new Set(Array.isArray(marker.added) ? marker.added : []);
@@ -43,7 +43,7 @@ async function readMarker(file: string): Promise<Set<string>> {
   }
 }
 
-async function writeMarker(file: string, added: ReadonlySet<string>): Promise<void> {
+export async function writeMarker(file: string, added: ReadonlySet<string>): Promise<void> {
   await mkdir(path.dirname(file), { recursive: true });
   const temporary = `${file}.tmp`;
   const marker: Marker = { added: [...added].sort() };

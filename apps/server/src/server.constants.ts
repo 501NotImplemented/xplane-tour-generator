@@ -38,6 +38,8 @@ export const FileName = {
   testTours: 'test-tours.json',
   /** Which built-in grand tours were added to the library already. */
   builtInGrandTours: 'built-in-grand-tours.json',
+  /** Which World VFR tours were added to the library already. */
+  builtInWorldTours: 'built-in-world-tours.json',
   /** Folder for a snapshot fetched by Update from OurAirports. */
   ourAirportsDownload: 'ourairports',
   /** Sights found along legs (Wikidata), one file per leg and language. */

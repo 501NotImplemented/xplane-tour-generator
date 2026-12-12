@@ -1,0 +1,242 @@
+{
+  "id": "world-vfr-au",
+  "countries": ["AU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Australia: The Shearwater Count — Bass Strait and Tasmania",
+    "uk": "Австралія: Перепис буревісників — Бассова протока й Тасманія"
+  },
+  "summary": {
+    "en": "A seabird ecologist has three weeks to count the burrows of the short-tailed shearwater before the birds come home from the North Pacific. With a retired crop-duster pilot at the controls, she flies a twelve-leg survey from Gippsland over the Great Ocean Road, the islands of Bass Strait and the wild heart of Tasmania.",
+    "uk": "Дослідниця морських птахів має три тижні, щоб перелічити нори тонкодзьобого буревісника, поки птахи не повернулися з північної частини Тихого океану. За штурвалом — пілот-аграрій на пенсії, і разом вони пролітають дванадцять етапів обліку: від Гіпсленду над Великою океанською дорогою, островами Бассової протоки та дикою серцевиною Тасманії."
+  },
+  "story": {
+    "en": "Every September an ocean wanderer comes home to the south-east of Australia. The short-tailed shearwater — the *muttonbird* of Tasmania, *yolla* in the island's Aboriginal tradition — spends the southern winter in the North Pacific, as far as the Bering Sea, and then flies back to the same burrow on the same island, year after year. Millions of them nest on the headlands and islands around Bass Strait.\n\nDr Hannah Reid studies them from a small office in Melbourne. This year a letter arrived with a thin metal ring inside: a fisherman in the Aleutian Islands had found it on a bird that landed on his deck. The ring was Hannah's own, fitted on Phillip Island eight years earlier. One bird had crossed the Pacific sixteen times and was still flying.\n\nThe ring decides it. Before the colonies fill again, Hannah wants to count the burrows on every island the birds use, from the Victorian coast to the Furneaux Group, and see how the colonies have changed. Boats are slow and Bass Strait is rough. So she calls Sam Doyle, who sprayed crops in Gippsland for thirty years and now flies an old high-wing four-seater for the joy of it. Sam knows the strait's weather and its moods. Hannah knows the birds.\n\nTheir survey follows the shearwaters' own world: penguin beaches and lighthouses, the shipwreck coast of King Island, the convict harbours of Tasmania, the mountains and rainforests of the island's west, and the granite islands of the east. Each leg is a transect of Hannah's survey, a line on the map with a count at the end of it. Fly them in order and finish the count before the first birds return.",
+    "uk": "Щовересня на південний схід Австралії повертається океанський мандрівник. Тонкодзьобий буревісник — тасманійський *«баранячий птах»*, *йолла* в традиції корінних тасманійців — проводить південну зиму на півночі Тихого океану, аж до Берингового моря, а тоді летить назад до тієї самої нори на тому самому острові, рік у рік. Мільйони цих птахів гніздяться на мисах і островах довкола Бассової протоки.\n\nДокторка Ганна Рід вивчає їх у маленькому кабінеті в Мельбурні. Цього року їй прийшов лист, а в ньому — тоненьке металеве кільце: рибалка з Алеутських островів зняв його з птаха, що сів йому на палубу. Кільце було Ганнине — вона сама надягла його на Філліп-Айленді вісім років тому. Один птах шістнадцять разів перетнув Тихий океан і досі літав.\n\nКільце все вирішило. Поки колонії ще порожні, Ганна хоче перелічити нори на кожному острові, яким користуються птахи, — від узбережжя Вікторії до островів Фюрно — і подивитися, як змінилися колонії. Човни повільні, а Бассова протока бурхлива. Тож вона дзвонить Сему Дойлу, який тридцять років обприскував поля в Гіпсленді, а тепер літає на старому чотиримісному високоплані просто для радості. Сем знає погоду протоки й усі її примхи. Ганна знає птахів.\n\nЇхній облік іде світом самих буревісників: пінгвінячі пляжі й маяки, берег корабельних аварій на острові Кінг, каторжні гавані Тасманії, гори й дощові ліси на заході острова і гранітні острови на сході. Кожен етап — трансекта Ганниного обліку, лінія на мапі з підрахунком наприкінці. Пролетіть їх по черзі й завершіть перепис до того, як повернуться перші птахи."
+  },
+  "legs": [
+    {
+      "from": "YLEG",
+      "to": "YTYA",
+      "via": [
+        {
+          "name": { "en": "Phillip Island", "uk": "Острів Філліп" },
+          "lat": -38.4908,
+          "lon": 145.2409,
+          "q": "Q785760"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 1 — Where the ring was fitted.** Sam's four-seater waits on the paved strip at Leongatha among the dairy farms of South Gippsland. Hannah loads a clipboard, a camera and a box of rings, and the first line of the survey runs to the island where it all began. Phillip Island is famous for its little penguins, which walk up the beach at dusk every evening, but its southern cliffs at Cape Woolamai also hold one of the largest shearwater colonies on the mainland coast. In September the burrows are still empty, and Hannah photographs them from the air to compare with her maps.\n\n*Navigation:* depart west over the hills towards Western Port. Cross the San Remo bridge and fly along the southern coast of Phillip Island at 1,500 ft, keeping clear of the circuit of the island's helicopter field. Then turn north across Western Port to Tyabb on the Mornington Peninsula. Tyabb has a busy general aviation community; join the circuit carefully.",
+        "uk": "**Трансекта 1 — Там, де надягли кільце.** Семів чотиримісник чекає на асфальтовій смузі Леонгати серед молочних ферм Південного Гіпсленду. Ганна вантажить планшет, фотоапарат і коробку кілець, і перша лінія обліку веде до острова, з якого все почалося. Філліп-Айленд славиться малими пінгвінами, що щовечора в сутінках виходять із моря на пляж, але на його південних скелях біля мису Вуламай є й одна з найбільших колоній буревісників на материковому узбережжі. У вересні нори ще порожні, і Ганна фотографує їх згори, щоб порівняти зі своїми мапами.\n\n*Навігація:* виліт на захід над пагорбами до затоки Вестерн-Порт. Перетніть міст у Сан-Ремо і пройдіть уздовж південного берега Філліп-Айленду на 1500 футах, тримаючись осторонь кола місцевого гелікоптерного майданчика. Далі на північ через Вестерн-Порт до Тіабба на півострові Морнінгтон. У Тіаббі жваве аероклубне життя — входьте в коло уважно."
+      }
+    },
+    {
+      "from": "YTYA",
+      "to": "YAPO",
+      "via": [
+        {
+          "name": { "en": "Erskine Falls", "uk": "Водоспад Ерскін" },
+          "lat": -38.507,
+          "lon": 143.9135,
+          "q": "Q107036018"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 2 — The ocean road.** The second line crosses the entrance of Port Phillip Bay, where the tide runs hard through the narrow gap called the Rip, and then follows the Great Ocean Road west. The road was built after the First World War by returned soldiers and is dedicated to those who did not come back. Sam has driven it many times; from the air it looks like a thread stitched along the cliffs.\n\nAbove Lorne the forest of the Otways closes in, and Erskine Falls drops into a fern gully. Hannah counts no birds here, only tree ferns, but Sam insists: \"A survey needs a rest stop for the eyes.\"\n\n*Navigation:* fly south-west across the Mornington Peninsula and the heads of Port Phillip at 2,000 ft, keeping clear of Melbourne's controlled airspace. Follow the coast past Torquay and Anglesea, turn inland a little to find Erskine Falls in the hills behind Lorne, then follow the coast to Apollo Bay. The runway at Apollo Bay is short (670 m) and sits close to the hills; expect gusts off the ranges.",
+        "uk": "**Трансекта 2 — Океанська дорога.** Друга лінія перетинає вхід до затоки Порт-Філліп, де приплив щосили б'є крізь вузьку протоку на ім'я Ріп, а далі йде на захід уздовж Великої океанської дороги. Її збудували після Першої світової ветерани, що повернулися з фронту, і присвятили тим, хто не повернувся. Сем їздив нею багато разів; згори вона схожа на нитку, пришиту вздовж скель.\n\nНад Лорном підступає ліс Отвейських гір, і водоспад Ерскін падає в ущелину, зарослу папороттю. Птахів Ганна тут не рахує — хіба деревні папороті, — але Сем наполягає: «Облік потребує зупинки, щоб відпочили очі».\n\n*Навігація:* курс на південний захід через півострів Морнінгтон і вхід до Порт-Філліпу на 2000 футах, оминаючи контрольований простір Мельбурна. Далі вздовж берега повз Торкі та Англсі, трохи вглиб суходолу до водоспаду Ерскін у пагорбах за Лорном, а тоді знову берегом до Аполло-Бею. Смуга в Аполло-Беї коротка (670 м) і лежить під самими пагорбами — чекайте поривів вітру з хребтів."
+      }
+    },
+    {
+      "from": "YAPO",
+      "to": "YKII",
+      "via": [
+        {
+          "name": { "en": "Cape Otway Lightstation", "uk": "Маяк мису Отвей" },
+          "lat": -38.8567,
+          "lon": 143.5117
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 3 — Across the strait.** Cape Otway Lightstation was lit in 1848 and is the oldest surviving lighthouse on mainland Australia. For the sailing ships coming from Britain it was the first light of the new continent after months at sea; they had to thread the gap between this cape and King Island, and many never made it. Sailors called the passage the eye of the needle.\n\nSam calls it simply \"the crossing\". He checks the forecast twice, puts on his life jacket and asks Hannah to do the same. Below them the colour of the sea changes from green to deep blue as the coast falls behind.\n\n*Navigation:* follow the coast south-west from Apollo Bay to the white tower of Cape Otway, then set course south over open water to King Island, about 60 NM. Climb to 4,500 ft or higher for gliding range and keep an eye on the weather: Bass Strait fronts arrive fast from the west. King Island airport lies just north-east of Currie, on the west coast; long paved runway.",
+        "uk": "**Трансекта 3 — Через протоку.** Маяк на мисі Отвей запалили 1848 року, і це найстаріший збережений маяк на материковій Австралії. Для вітрильників, що йшли з Британії, він був першим вогнем нового континенту після місяців у морі: їм доводилося протискатися між цим мисом і островом Кінг, і багато хто не протиснувся. Моряки називали цей прохід вушком голки.\n\nСем називає його просто «переправою». Він двічі перевіряє прогноз, надягає рятувальний жилет і просить Ганну зробити те саме. Унизу колір моря змінюється із зеленого на густо-синій, і берег відступає позаду.\n\n*Навігація:* від Аполло-Бею вздовж берега на південний захід до білої вежі на мисі Отвей, далі курсом на південь над відкритою водою до острова Кінг, близько 60 миль. Наберіть 4500 футів або більше — заради запасу планування — і стежте за погодою: фронти над Бассовою протокою налітають із заходу швидко. Аеропорт острова Кінг — на північний схід від Каррі, на західному березі; довга бетонна смуга."
+      }
+    },
+    {
+      "from": "YKII",
+      "to": "YSMI",
+      "via": [
+        {
+          "name": { "en": "King Island", "uk": "Острів Кінг" },
+          "lat": -39.8725,
+          "lon": 143.9856,
+          "q": "Q794502"
+        },
+        {
+          "name": { "en": "Hunter Island", "uk": "Острів Гантер" },
+          "lat": -40.5144,
+          "lon": 144.7558,
+          "q": "Q1191015"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 4 — The shipwreck coast.** King Island is green and low, known today for its cheese and its golf courses, but its reefs hold dozens of wrecks from the age of sail. Hannah's colonies lie on the dunes and the small offshore islets, and she asks Sam for a slow lap across the island before they leave.\n\nThen south-east to the Hunter Group off the north-western tip of Tasmania. These windswept islands, Hunter, Three Hummock and Robbins, are wild country of tussock grass, granite and burrows. Hannah photographs the slopes where the birds will be digging in a few weeks, and notes the first count: the colony has grown.\n\n*Navigation:* depart King Island to the east across the middle of the island, then set course south-east over about 45 NM of open water to Hunter Island. Cruise 4,500 ft over the water. Pass along the eastern side of Hunter Island, cross Robbins Passage and descend to Smithton on the Duck River. Smithton has a long paved runway; watch for strong westerly crosswinds.",
+        "uk": "**Трансекта 4 — Берег корабельних аварій.** Острів Кінг зелений і низинний; нині він відомий сирами й полями для гольфу, але на його рифах лежать десятки уламків з доби вітрильників. Ганнині колонії — на дюнах і на маленьких острівцях біля берега, і вона просить Сема пройти повільно над островом, перш ніж летіти далі.\n\nПотім на південний схід — до групи Гантер біля північно-західного краю Тасманії. Ці обдуті вітром острови — Гантер, Три-Гаммок і Роббінс — дикий край кущистої трави, граніту й нір. Ганна фотографує схили, де за кілька тижнів копатимуть птахи, і записує перший підрахунок: колонія виросла.\n\n*Навігація:* виліт з острова Кінг на схід через середину острова, далі курсом на південний схід над приблизно 45 милями відкритої води до острова Гантер. Над водою 4500 футів. Пройдіть уздовж східного боку острова Гантер, перетніть протоку Роббінс і знижуйтеся до Смітона на річці Дак. У Смітоні довга бетонна смуга; бережіться сильного бокового вітру із заходу."
+      }
+    },
+    {
+      "from": "YSMI",
+      "to": "YDPO",
+      "via": [
+        {
+          "name": { "en": "The Nut, Stanley", "uk": "Скеля Нат у Стенлі" },
+          "lat": -40.7597,
+          "lon": 145.295
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 5 — The Nut and the river.** The Nut rises straight out of the sea beside the fishing town of Stanley, a flat-topped plug of old volcanic rock with cliffs on three sides. Shearwaters nest on its slopes and little penguins come ashore on the beaches below it. Hannah counts from the window while Sam circles at a respectful height.\n\nEast of Stanley the coast becomes a row of farms and small ports, and the mountains of the interior show their first blue outlines to the south. The line ends at Devonport on the Mersey, the harbour where the ferries from Melbourne arrive. Tonight Sam and Hannah sleep in a real bed, with their first island counts typed into a laptop.\n\n*Navigation:* from Smithton fly east to Stanley and circle The Nut at 1,500 ft, staying clear of the town. Then follow the north coast east past Wynyard and Burnie, keeping offshore and at 2,000 ft over the towns. Devonport airport lies on the eastern bank of the Mersey, south-east of the town; paved runway, occasional regular traffic.",
+        "uk": "**Трансекта 5 — Скеля й річка.** Скеля Нат здіймається просто з моря біля рибальського містечка Стенлі — пласкоповерхий останець давньої вулканічної породи, з трьох боків обірваний кручами. На її схилах гніздяться буревісники, а на пляжі внизу виходять малі пінгвіни. Ганна рахує з вікна, поки Сем кружляє на шанобливій висоті.\n\nНа схід від Стенлі узбережжя перетворюється на низку ферм і малих портів, а на півдні вперше синіють обриси гір. Лінія закінчується в Девонпорті на річці Мерсі, у гавані, куди приходять пороми з Мельбурна. Цієї ночі Сем і Ганна сплять у справжньому ліжку, а перші острівні підрахунки вже набрано в ноутбуці.\n\n*Навігація:* від Смітона на схід до Стенлі; зробіть коло над скелею Нат на 1500 футах, тримаючись осторонь містечка. Далі вздовж північного узбережжя на схід повз Вінʼярд і Берні, трохи над морем і не нижче 2000 футів над містами. Аеропорт Девонпорта — на східному березі Мерсі, на південний схід від міста; бетонна смуга, буває рейсовий рух."
+      }
+    },
+    {
+      "from": "YDPO",
+      "to": "YSRN",
+      "via": [
+        {
+          "name": { "en": "Dove Lake", "uk": "Озеро Дав" },
+          "lat": -41.6581,
+          "lon": 145.9619,
+          "q": "Q638699"
+        },
+        {
+          "name": { "en": "Cradle Mountain", "uk": "Гора Крейдл" },
+          "lat": -41.6846,
+          "lon": 145.9513,
+          "q": "Q1138451"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 6 — A day off for the birds.** No seabirds nest in the mountains, but Hannah has a reason for this line: the weather. The westerlies that carry the shearwaters home also pile cloud on the Tasmanian highlands, and she wants to see the high country while the sky is clear.\n\nCradle Mountain stands above Dove Lake like a broken crown. In 1912 the Austrian-born Gustav Weindorfer built a wooden chalet called Waldheim nearby and spent years calling for the area to be protected; a scenic reserve was declared in 1922, and the Overland Track now runs from here south to Lake St Clair. Beyond the mountains lie the old mining towns of the west coast and Macquarie Harbour.\n\n*Navigation:* climb south-west from Devonport over farmland and rising forest to 6,000 ft or more. Pass beside Cradle Mountain (1,545 m), not over it, with Dove Lake below; do not attempt this leg in cloud. Then descend west past the mining country towards the coast. Strahan airport lies on the northern shore of Macquarie Harbour; paved runway, frequent scenic flights.",
+        "uk": "**Трансекта 6 — Вихідний для птахів.** У горах морські птахи не гніздяться, але Ганна має причину для цієї лінії: погоду. Ті самі західні вітри, що несуть буревісників додому, нагромаджують хмари над тасманійським нагір'ям, і вона хоче побачити високогір'я, поки небо чисте.\n\nГора Крейдл стоїть над озером Дав, мов надщерблена корона. 1912 року австрієць за походженням Густав Вайндорфер збудував неподалік дерев'яне шале «Вальдгайм» і роками домагався, щоб ці місця взяли під охорону; 1922 року тут оголосили заповідник, а нині звідси на південь, до озера Сент-Клер, веде славетна стежка Оверленд-Трек. За горами — старі гірничі містечка західного узбережжя й гавань Маккуорі.\n\n*Навігація:* набирайте висоту на південний захід від Девонпорта над полями й лісами, що піднімаються, до 6000 футів або вище. Гору Крейдл (1545 м) проходьте збоку, а не над нею, з озером Дав унизу; у хмарах цей етап не літайте. Далі знижуйтеся на захід над гірничим краєм до узбережжя. Аеропорт Страгана — на північному березі гавані Маккуорі; бетонна смуга, часто літають екскурсійні рейси."
+      }
+    },
+    {
+      "from": "YSRN",
+      "to": "YDNA",
+      "via": [
+        {
+          "name": {
+            "en": "Franklin-Gordon Wild Rivers National Park",
+            "uk": "Національний парк Франклін-Гордон"
+          },
+          "lat": -42.4094,
+          "lon": 146.032,
+          "q": "Q1445146"
+        },
+        {
+          "name": { "en": "Lake Gordon", "uk": "Озеро Гордон" },
+          "lat": -42.7333,
+          "lon": 146.1667,
+          "q": "Q366813"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 7 — The wild rivers.** Macquarie Harbour is a vast dark bay with a narrow entrance called Hells Gates. On Sarah Island inside it the colonial government kept a harsh penal station in the 1820s and 1830s, and the convicts cut Huon pine from the rainforest along the rivers. Hannah's grandmother told her about the place; it is the one stop on the trip she has wanted to see since childhood.\n\nThe line then crosses the Franklin and Gordon rivers, part of the Tasmanian Wilderness World Heritage Area, and the great reservoir of Lake Gordon, where drowned forests stand in the water. There are no roads below, only rivers, peaks and rain.\n\n*Navigation:* fly south-east across Macquarie Harbour, then over the wilderness at 5,000 ft or higher, passing beside the peaks of the Frenchmans Cap area rather than over them. Find the long arms of Lake Gordon and follow them east, then descend into the Derwent valley to Maydena. The Maydena strip is grass, in a valley with steep forested hills; check the wind and plan the approach carefully.",
+        "uk": "**Трансекта 7 — Дикі ріки.** Гавань Маккуорі — величезна темна затока з вузьким входом на ім'я Пекельна Брама. На острові Сари всередині неї колоніальна влада у 1820–1830-х роках тримала сувору каторжну станцію, а в'язні рубали в дощовому лісі вздовж рік гуонську сосну. Про це місце Ганні розповідала бабуся, і це єдина зупинка мандрівки, яку вона мріяла побачити з дитинства.\n\nДалі лінія перетинає ріки Франклін і Гордон, що входять до об'єкта Світової спадщини «Тасманійська дика природа», і величезне водосховище — озеро Гордон, де з води стирчать затоплені ліси. Унизу жодних доріг — тільки ріки, вершини й дощ.\n\n*Навігація:* курс на південний схід через гавань Маккуорі, далі над дикою місцевістю на 5000 футах або вище, проходячи вершини довкола Френчменс-Кеп збоку, а не над ними. Знайдіть довгі рукави озера Гордон і йдіть уздовж них на схід, а тоді знижуйтеся в долину Дервенту до Мейдени. У Мейдені трав'яна смуга в долині між крутими лісистими схилами — перевірте вітер і ретельно сплануйте захід."
+      }
+    },
+    {
+      "from": "YDNA",
+      "to": "YBYI",
+      "via": [
+        {
+          "name": { "en": "Russell Falls", "uk": "Водоспад Расселл" },
+          "lat": -42.677,
+          "lon": 146.7124,
+          "q": "Q2967738"
+        },
+        {
+          "name": { "en": "kunanyi / Mount Wellington", "uk": "Кунаньї / гора Веллінгтон" },
+          "lat": -42.8992,
+          "lon": 147.2325,
+          "q": "Q204552"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 8 — The Neck.** Russell Falls tumbles down two broad steps in Mount Field National Park, which was declared in 1916 together with Freycinet as one of Tasmania's first national parks. From there the Derwent valley leads to Hobart, guarded by kunanyi / Mount Wellington, which rises 1,271 m straight behind the city.\n\nBruny Island is really two islands joined by a thin sandy isthmus called the Neck. Shearwaters and little penguins nest in the dunes there, and a wooden boardwalk lets visitors watch them at dusk. Hannah has counted these burrows on foot for ten years; today she sees the whole colony at once.\n\n*Navigation:* from Maydena follow the Derwent valley east past Mount Field at 3,000 ft. Pass west of Mount Wellington, beside it and not over the summit, and stay clear of Hobart's controlled airspace. Cross the D'Entrecasteaux Channel to North Bruny, then fly south along the Neck at 1,500 ft. The Bruny Island strip is short and unpaved; land into wind.",
+        "uk": "**Трансекта 8 — Перешийок.** Водоспад Расселл спадає двома широкими сходинками в національному парку Маунт-Філд, який 1916 року разом із Фрейсіне став одним із перших національних парків Тасманії. Звідти долина Дервенту веде до Гобарта, над яким вартує кунаньї — гора Веллінгтон, що здіймається на 1271 метр одразу за містом.\n\nОстрів Бруні насправді складається з двох островів, з'єднаних тонким піщаним перешийком, який називають просто Шия. У дюнах там гніздяться буревісники й малі пінгвіни, а дерев'яна стежка дозволяє туристам спостерігати за ними в сутінках. Ганна десять років рахувала ці нори пішки; сьогодні вона бачить усю колонію одразу.\n\n*Навігація:* від Мейдени на схід долиною Дервенту повз Маунт-Філд на 3000 футах. Гору Веллінгтон обминіть із заходу — збоку, не над вершиною — і тримайтеся осторонь контрольованого простору Гобарта. Перетніть протоку Д'Антркасто до Північного Бруні, далі на південь уздовж перешийка на 1500 футах. Смуга на Бруні коротка й ґрунтова — сідайте проти вітру."
+      }
+    },
+    {
+      "from": "YBYI",
+      "to": "YFRI",
+      "via": [
+        {
+          "name": { "en": "Port Arthur Historic Site", "uk": "Історичний комплекс Порт-Артур" },
+          "lat": -43.1467,
+          "lon": 147.8508
+        },
+        {
+          "name": { "en": "Maria Island", "uk": "Острів Марія" },
+          "lat": -42.6333,
+          "lon": 148.0833,
+          "q": "Q2077754"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 9 — Stone and wombats.** The line crosses Storm Bay to the Tasman Peninsula, where the sandstone ruins of Port Arthur stand on a quiet green inlet. The convict settlement operated from 1830 to 1877; today it is one of the Australian Convict Sites on the UNESCO World Heritage List. The peninsula's sea cliffs, among the tallest in Australia, are full of seabird ledges.\n\nFurther north lies Maria Island, once a convict station at Darlington and now a national park without cars, where wombats graze on the old parade ground. Hannah counts shearwater burrows on its eastern slopes, and then the white curve of the Freycinet coast comes into view.\n\n*Navigation:* fly east across Storm Bay to the Tasman Peninsula at 2,000 ft and pass Port Arthur, then follow the coast north past the Tasman Peninsula cliffs to Maria Island. Continue north along the east coast past the Freycinet Peninsula. Friendly Beaches is a grass strip near the coast inside Freycinet National Park; check the surface and the wind before landing.",
+        "uk": "**Трансекта 9 — Камінь і вомбати.** Лінія перетинає затоку Сторм-Бей до півострова Тасман, де на тихій зеленій затоці стоять пісковикові руїни Порт-Артура. Каторжне поселення діяло з 1830 до 1877 року; нині воно входить до «Австралійських каторжних місць» зі Списку світової спадщини ЮНЕСКО. Морські кручі півострова — одні з найвищих в Австралії, і всі їхні уступи обсіли морські птахи.\n\nДалі на північ лежить острів Марія — колись каторжна станція в Дарлінгтоні, а нині національний парк без автомобілів, де на старому плацу пасуться вомбати. Ганна рахує нори буревісників на його східних схилах, а тоді на обрії з'являється біла дуга узбережжя Фрейсіне.\n\n*Навігація:* на схід через Сторм-Бей до півострова Тасман на 2000 футах, повз Порт-Артур, а далі вздовж берега на північ повз кручі півострова до острова Марія. Потім на північ уздовж східного узбережжя повз півострів Фрейсіне. Френдлі-Бічес — трав'яна смуга біля берега в національному парку Фрейсіне; перед посадкою перевірте покриття й вітер."
+      }
+    },
+    {
+      "from": "YFRI",
+      "to": "YFLI",
+      "via": [
+        {
+          "name": { "en": "Mount William National Park", "uk": "Національний парк Маунт-Вільям" },
+          "lat": -40.9375,
+          "lon": 148.2533,
+          "q": "Q491972"
+        },
+        {
+          "name": { "en": "Cape Barren Island", "uk": "Острів Кейп-Беррен" },
+          "lat": -40.4167,
+          "lon": 148.2,
+          "q": "Q1034271"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 10 — The Bay of Fires.** North of Freycinet the east coast is a string of white beaches and granite boulders stained orange by lichen. When Tobias Furneaux sailed along it in 1773 he saw the fires of the Aboriginal people on the shore and named it the Bay of Fires. At the north-eastern tip, Mount William National Park is home to the Forester kangaroo.\n\nThen comes the second crossing, to the Furneaux Group, the islands that carry Furneaux's name. Cape Barren Island and Flinders Island are the heart of the shearwater world. For generations the Aboriginal community of these islands has harvested muttonbirds each autumn, a tradition that continues today. Hannah has friends here and a hundred burrows to measure.\n\n*Navigation:* follow the east coast north from Friendly Beaches past St Helens and the Bay of Fires at 2,000 ft. From Mount William set course north over Banks Strait, about 30 NM of water, at 4,500 ft; the tidal races here are fierce, so watch the weather. Pass Cape Barren Island and continue to Flinders Island airport near Whitemark on the west coast; long paved runway.",
+        "uk": "**Трансекта 10 — Затока Вогнів.** На північ від Фрейсіне східне узбережжя — це низка білих пляжів і гранітних валунів, пофарбованих лишайником у помаранчеве. Коли 1773 року вздовж нього пропливав Тобіас Фюрно, він бачив на березі вогнища корінних мешканців і назвав це місце Затокою Вогнів. На північно-східному краю, в національному парку Маунт-Вільям, живе велетенський сірий кенгуру — тасманійський «форестер».\n\nДалі — друга переправа, до островів Фюрно, що носять ім'я того самого мореплавця. Кейп-Беррен і Фліндерс — серце світу буревісників. Корінна громада цих островів поколіннями щоосені збирає «баранячих птахів», і ця традиція жива досі. Ганна має тут друзів і сотню нір, які треба виміряти.\n\n*Навігація:* від Френдлі-Бічес на північ уздовж східного узбережжя повз Сент-Геленс і Затоку Вогнів на 2000 футах. Від Маунт-Вільяму курсом на північ через протоку Бенкс, близько 30 миль води, на 4500 футах; припливні течії тут люті, тож стежте за погодою. Пройдіть острів Кейп-Беррен і летіть до аеропорту Фліндерса біля Вайтмарка на західному березі; довга бетонна смуга."
+      }
+    },
+    {
+      "from": "YFLI",
+      "to": "YYRM",
+      "via": [
+        {
+          "name": { "en": "Deal Island, Kent Group", "uk": "Острів Діл, група Кент" },
+          "lat": -39.48,
+          "lon": 147.32
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 11 — The lonely light.** The last island line is the longest stretch of water of the survey. Halfway across Bass Strait lies the Kent Group, steep granite islands with a lighthouse high on Deal Island and caretakers who live there for months at a time. Seals haul out on the rocks below, and the slopes are honeycombed with burrows. Hannah's count here closes the island part of the survey: more burrows than ten years ago, and more than she dared hope.\n\nSam is quiet on this leg. He watches the oil pressure, the clouds and the horizon, and smiles only when the long beaches of Gippsland show up ahead.\n\n*Navigation:* depart Flinders Island to the north-west and climb to at least 5,500 ft for the crossing; the leg has about 90 NM of open water. Pass the Kent Group on its eastern side, then continue north-north-west to the Victorian coast at Corner Inlet. Yarram is a country strip with an unpaved runway inland of the coast; check the wind and the surface.",
+        "uk": "**Трансекта 11 — Самотній вогонь.** Остання острівна лінія — найдовший відрізок над водою за весь облік. Посеред Бассової протоки лежить група Кент — круті гранітні острови з маяком високо на острові Діл і доглядачами, які живуть тут місяцями. На скелях унизу вилежуються тюлені, а схили, мов стільники, поточені норами. Тут Ганна завершує острівну частину обліку: нір більше, ніж десять років тому, — і більше, ніж вона сміла сподіватися.\n\nНа цьому етапі Сем мовчить. Він стежить за тиском оливи, хмарами й обрієм і всміхається лише тоді, коли попереду проступають довгі пляжі Гіпсленду.\n\n*Навігація:* виліт із Фліндерса на північний захід, для переправи наберіть не менше 5500 футів — на етапі близько 90 миль відкритої води. Групу Кент пройдіть зі сходу, далі на північ-північний захід до берега Вікторії біля затоки Корнер-Інлет. Яррам — сільський аеродром із ґрунтовою смугою трохи вглиб від берега; перевірте вітер і покриття."
+      }
+    },
+    {
+      "from": "YYRM",
+      "to": "YLEG",
+      "via": [{ "airport": "XY000M", "action": "low-pass", "lat": -38.6046, "lon": 146.0582 }],
+      "briefing": {
+        "en": "**Transect 12 — The count is done.** The last line is a short one, over the green hills of South Gippsland where Sam learned to fly. He asks for one low pass over the little Stony Creek strip, where he once loaded his first crop-spraying aircraft, and then turns for home.\n\nBack at Leongatha, Hannah types the final number into her laptop. The islands of Bass Strait hold more shearwater burrows than her last survey found. Within days the first birds will appear over the sea, back from the Bering Sea and the Aleutians, and somewhere among them, she hopes, will be the bird whose ring came home by post. The count is ready before the counted arrive.\n\n*Navigation:* fly west from Yarram over the foothills of the Strzelecki Ranges at 2,500 ft. Fly a low pass at Stony Creek only if no one is on the strip, then continue west to Leongatha. The Leongatha runway is paved but short; mind the surrounding hills and the local traffic.",
+        "uk": "**Трансекта 12 — Перепис завершено.** Остання лінія коротка — над зеленими пагорбами Південного Гіпсленду, де Сем колись навчився літати. Він просить пройти низько над маленькою смугою Стоуні-Крік, де колись заправляв свій перший літак-обприскувач, а тоді повертає додому.\n\nУ Леонгаті Ганна вносить у ноутбук останнє число. На островах Бассової протоки нір буревісників більше, ніж знайшов її попередній облік. За кілька днів над морем з'являться перші птахи, що повертаються з Берингового моря й Алеутів, і серед них, сподівається вона, буде той, чиє кільце прийшло додому поштою. Перепис готовий ще до того, як прибули перелічені.\n\n*Навігація:* на захід від Ярраму над передгір'ями хребта Стшелецького на 2500 футах. Низький прохід над Стоуні-Крік робіть лише тоді, коли смуга вільна, далі на захід до Леонгати. Смуга в Леонгаті асфальтова, але коротка; зважайте на пагорби довкола й місцевий рух."
+      }
+    }
+  ],
+  "sources": []
+}

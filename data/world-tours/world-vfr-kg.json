@@ -1,0 +1,180 @@
+{
+  "id": "world-vfr-kg",
+  "countries": ["KG", "UZ", "KZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Kyrgyzstan: Caravanserais of the Sky",
+    "uk": "Киргизстан: Караван-сараї неба"
+  },
+  "summary": {
+    "en": "A retired history teacher from Osh and his granddaughter, a young pilot, retrace a Silk Road caravan route in a light aircraft. Ten legs from the apricot orchards of Batken through the Fergana Valley and the Chuy steppe to the high lakes of Song-Kul and Issyk-Kul, each stop a caravanserai of their own.",
+    "uk": "Учитель історії на пенсії з Оша і його онука, молода пілотеса, повторюють караванний шлях Великого шовкового шляху на легкому літаку. Десять етапів від абрикосових садів Баткена через Ферганську долину й Чуйський степ до високогірних озер Сон-Куль та Іссик-Куль — і кожна зупинка стає для них власним караван-сараєм."
+  },
+  "story": {
+    "en": "For forty years Bakyt Asanov taught history in a school in Osh, and every year he drew the same map on the blackboard: a thin chalk line from China to the Mediterranean, with a knot of roads tangled in the valleys of his own country. Caravans of camels and horses, he told his pupils, needed a place to rest every day's march — a caravanserai, a walled yard with water, fodder and a roof. The great road was not a road at all, but a chain of such resting places.\n\nHis granddaughter Aidana remembers the chalk line. Now she has a commercial licence, a borrowed high-wing four-seater and a summer free before her first airline job, and she offers her grandfather a deal: he chooses the stops, she flies. A camel made thirty kilometres a day; their aircraft will make a caravan's month in an afternoon.\n\nBakyt chooses with care. They start in Batken among apricot orchards, follow the Fergana Valley where Chinese envoys once came to buy the famous horses, cross the mountains to the oasis towns of Tashkent and Shymkent, and turn east along the old trade road through Taraz and the Chuy Valley. From there the route climbs to the summer pastures of Song-Kul, to Naryn on the road to China, and down to the warm blue bowl of Issyk-Kul.\n\nEach leg is a caravanserai on Bakyt's list. He reads the history from his notebook, Aidana reads the chart, and in the evenings they argue happily about which of them has the harder job.",
+    "uk": "Сорок років Бакит Асанов викладав історію в ошській школі й щороку малював на дошці ту саму карту: тонку крейдяну лінію від Китаю до Середземного моря з вузлом доріг, заплутаних у долинах його рідного краю. Каравани верблюдів і коней, пояснював він учням, щодня потребували місця для перепочинку — караван-сарая, обнесеного муром двору з водою, кормом і дахом. Великий шлях був зовсім не дорогою, а намистом таких зупинок.\n\nОнука Айдана пам'ятає ту крейдяну лінію. Тепер у неї комерційна ліцензія, позичений чотиримісний високоплан і вільне літо перед першою роботою в авіакомпанії, тож вона пропонує дідові угоду: він обирає зупинки, вона летить. Верблюд долав тридцять кілометрів на день; їхній літак пролетить місяць караванної дороги за одне пообіддя.\n\nБакит обирає ретельно. Вони вирушають із Баткена, з-поміж абрикосових садів, ідуть Ферганською долиною, куди колись приїздили китайські посли по славетних коней, перетинають гори до оазисів Ташкента й Шимкента і повертають на схід давнім торговим шляхом через Тараз і Чуйську долину. Звідти маршрут здіймається до літніх пасовищ Сон-Куля, до Нарина на дорозі в Китай і спускається до теплої блакитної чаші Іссик-Куля.\n\nКожен етап — караван-сарай зі списку Бакита. Він читає історію зі свого записника, Айдана — аеронавігаційну карту, а вечорами вони весело сперечаються, чия робота важча."
+  },
+  "legs": [
+    {
+      "from": "UAFB",
+      "to": "UAFO",
+      "via": [{ "airport": "UT1S", "action": "low-pass", "lat": 40.3584, "lon": 71.7447 }],
+      "briefing": {
+        "en": "**Caravanserai 1 — Apricots and silk.** Batken sits at the southern rim of the Fergana Valley, famous for its apricots, which dry in orange carpets on the roofs every summer. Bakyt insists that the caravans began their day here with fruit, just like his own childhood. Their first stop on the way is Fergana, next door to Margilan, a town that has woven silk for centuries and still makes the bright ikat cloth sold in every bazaar of the valley.\n\nThen east to Osh, Bakyt's home town and one of the oldest cities of Central Asia.\n\n*Navigation:* climb out of Batken and head north-east across the valley floor, with the Alay mountains on your right. Fly a low pass over Fergana airfield, then continue east along the foothills to Osh. Cruise 4,500 ft. Osh lies at about 2,900 ft; Sulaiman-Too, the rocky hill in the middle of the city, is your landmark on final.",
+        "uk": "**Караван-сарай 1 — Абрикоси й шовк.** Баткен лежить на південному краю Ферганської долини й славиться абрикосами — щоліта вони сохнуть на дахах помаранчевими килимами. Бакит наполягає, що каравани починали день саме тут, із фруктів, як і він сам у дитинстві. Перша точка на шляху — Фергана, сусідка Маргілана, міста, яке століттями тче шовк і досі робить яскраву тканину ікат, що її продають на кожному базарі долини.\n\nДалі на схід — до Оша, рідного міста Бакита й одного з найдавніших міст Центральної Азії.\n\n*Навігація:* після зльоту з Баткена беріть на північний схід через дно долини, гори Алай залишаються праворуч. Пройдіть на малій висоті над аеродромом Фергани, далі на схід уздовж передгір'я до Оша. Крейсерська висота 4500 футів. Ош лежить на висоті близько 2900 футів; скеляста гора Сулайман-Тоо посеред міста — ваш орієнтир на прямій."
+      }
+    },
+    {
+      "from": "UAFO",
+      "to": "UTFN",
+      "via": [
+        {
+          "name": { "en": "Sulaiman-Too", "uk": "Сулайман-Тоо" },
+          "lat": 40.5294,
+          "lon": 72.7833,
+          "q": "Q750190"
+        },
+        { "airport": "UTFA", "action": "low-pass", "lat": 40.7261, "lon": 72.2914 }
+      ],
+      "briefing": {
+        "en": "**Caravanserai 2 — The holy mountain and the heavenly horses.** Sulaiman-Too, the five-domed rock above Osh, has been a place of pilgrimage for more than a thousand years and became Kyrgyzstan's first UNESCO World Heritage Site in 2009. Bakyt asks for one slow circle around it before they leave.\n\nThe valley ahead is where the Chinese of the Han dynasty came for the \"heavenly horses\" of Fergana, so prized that the emperor sent an army for them at the end of the second century BC. Andijan, where they make a low pass, is also the birthplace of Babur, who later founded the Mughal Empire in India.\n\n*Navigation:* circle Sulaiman-Too at 1,500 ft above the city, then head north-west across the border into Uzbekistan — file the crossing in advance. Low pass at Andijan, then west over cotton fields and canals to Namangan. Cruise 4,000 ft. Namangan has a long paved runway north of the city.",
+        "uk": "**Караван-сарай 2 — Свята гора й небесні коні.** Сулайман-Тоо, п'ятиверха скеля над Ошем, понад тисячу років є місцем прощі, а 2009 року стала першою пам'яткою Світової спадщини ЮНЕСКО в Киргизстані. Бакит просить одне повільне коло довкола неї перед відльотом.\n\nДолина попереду — саме сюди китайці з династії Хань приходили по «небесних коней» Фергани, таких цінних, що наприкінці II століття до н. е. імператор послав по них військо. В Андижані, над яким вони пройдуть на малій висоті, народився Бабур — згодом засновник імперії Великих Моголів в Індії.\n\n*Навігація:* опишіть коло над Сулайман-Тоо на висоті 1500 футів над містом, далі на північний захід через кордон з Узбекистаном — переліт погодьте заздалегідь. Проліт над Андижаном, потім на захід над бавовняними полями й каналами до Намангана. Крейсерська висота 4000 футів. У Намангані довга бетонна смуга на північ від міста."
+      }
+    },
+    {
+      "from": "UTFN",
+      "to": "UA66",
+      "via": [
+        {
+          "name": { "en": "Greater Chimgan", "uk": "Великий Чимган" },
+          "lat": 41.4944,
+          "lon": 70.0578,
+          "q": "Q18755528"
+        }
+      ],
+      "briefing": {
+        "en": "**Caravanserai 3 — Over the pass.** Caravans leaving the Fergana Valley had to climb out of it, and so must Aidana. The valley is closed on three sides by mountains; the road to Tashkent goes over the Kamchik pass. Bakyt tells her that the merchants rested for a day before the climb and a day after it, and he would like the same rule for pilots.\n\nThe reward is Greater Chimgan, the bare summit above the turquoise Charvak reservoir, where Tashkent comes to ski in winter and to cool off in summer. Beyond it the mountains fall away to the oasis of the Chirchik river, the ancient land of Chach.\n\n*Navigation:* climb early. Head west from Namangan along the northern edge of the valley, then cross the Kurama and Chatkal ridges towards Greater Chimgan; at least 11,500 ft is needed over the high ground, or follow the Kamchik pass road lower in good weather. Pass beside Chimgan, descend over the Charvak lake and land at Chirchik.",
+        "uk": "**Караван-сарай 3 — Через перевал.** Каравани, що покидали Ферганську долину, мусили з неї видертися, і Айдані належить те саме. Долину з трьох боків замикають гори; дорога на Ташкент іде через перевал Камчик. Бакит розповідає, що купці відпочивали день перед підйомом і день після нього, і він хотів би такого ж правила для пілотів.\n\nНагорода — Великий Чимган, гола вершина над бірюзовим Чарвацьким водосховищем, куди ташкентці їздять узимку кататися на лижах, а влітку — по прохолоду. За ним гори опадають до оазису ріки Чирчик, давньої землі Чач.\n\n*Навігація:* набирайте висоту завчасно. Курс на захід від Намангана вздовж північного краю долини, далі через Кураминський і Чаткальський хребти до Великого Чимгана; над високогір'ям потрібно щонайменше 11 500 футів, а в добру погоду можна йти нижче вздовж дороги через Камчик. Пройдіть поруч із Чимганом, знижуйтеся над Чарваком і сідайте в Чирчику."
+      }
+    },
+    {
+      "from": "UA66",
+      "to": "UAII",
+      "via": [
+        {
+          "name": { "en": "Sayram-Ugam National Park", "uk": "Саїрам-Угамський національний парк" },
+          "lat": 41.95,
+          "lon": 70.05,
+          "q": "Q4405258"
+        }
+      ],
+      "briefing": {
+        "en": "**Caravanserai 4 — The white town.** North of Tashkent the caravans entered the lands of the Syr Darya basin and the towns of the steppe edge. Their goal for the night was Isfijab, today the small town of Sayram beside Shymkent, one of the oldest settlements of southern Kazakhstan. Bakyt reads from his notebook that the town was known for its gardens and its walls, and that travellers wrote of it as a gateway between the farmers of the oases and the herders of the steppe.\n\nAidana takes the longer, prettier way: along the green foothills of the Ugam range, now a national park of juniper slopes and wild tulips in spring.\n\n*Navigation:* from Chirchik fly north-east over the foothills to the edge of the Sayram-Ugam park, keeping the high ridges on your right, then turn north-west down into the plain to Shymkent. You cross into Kazakhstan on the way — arrange it beforehand. Cruise 6,500 ft over the hills, 1,500 ft AGL minimum over the city.",
+        "uk": "**Караван-сарай 4 — Біле місто.** На північ від Ташкента каравани входили в басейн Сирдар'ї, до міст на межі степу. Мета на ніч — Ісфіджаб, нині невелике місто Сайрам поряд із Шимкентом, одне з найдавніших поселень півдня Казахстану. Бакит читає із записника, що місто славилося садами й мурами, а мандрівники писали про нього як про браму між хліборобами оазисів і скотарями степу.\n\nАйдана обирає довший, але гарніший шлях — уздовж зелених передгір'їв Угамського хребта, тепер національного парку з ялівцевими схилами й дикими тюльпанами навесні.\n\n*Навігація:* від Чирчика на північний схід над передгір'ям до краю Саїрам-Угамського парку, тримаючи високі хребти праворуч, потім на північний захід униз, на рівнину, до Шимкента. Дорогою ви перетинаєте кордон Казахстану — погодьте це заздалегідь. Крейсерська висота 6500 футів над пагорбами, над містом не нижче 1500 футів над землею."
+      }
+    },
+    {
+      "from": "UAII",
+      "to": "UADD",
+      "via": [
+        {
+          "name": { "en": "Lake Bilikol", "uk": "Озеро Біліколь" },
+          "lat": 43.0457,
+          "lon": 70.7092,
+          "q": "Q16445833"
+        }
+      ],
+      "briefing": {
+        "en": "**Caravanserai 5 — The river of the battle.** Taraz is the old Talas, and the river beside it gave its name to one of the turning points of Asian history. In 751 an Abbasid army met a Tang Chinese army near the Talas river; the Chinese were defeated, and the Tang never again pushed so far west. Bakyt adds the story every teacher of the region loves: prisoners taken in the battle are said to have brought the art of paper-making to Samarkand. \"Said to,\" he repeats, because a good historian keeps his doubts.\n\nOn the way they pass the reedy Bilikol lake, a stop for migrating birds on the edge of the steppe.\n\n*Navigation:* fly north-east from Shymkent over the rolling steppe with the Karatau hills on your left, find Bilikol lake, then turn east along the railway and the highway to Taraz. Cruise 4,500 ft. Taraz airport lies south-west of the city with a long paved runway; the Kyrgyz Alatau rises sharply to the south.",
+        "uk": "**Караван-сарай 5 — Ріка битви.** Тараз — це давній Талас, і ріка поруч дала назву одному з поворотних моментів азійської історії. 751 року військо Аббасидів зійшлося біля ріки Талас із китайським військом династії Тан; китайці зазнали поразки й більше ніколи не просувалися так далеко на захід. Бакит додає історію, яку люблять усі вчителі краю: кажуть, що полонені з тієї битви принесли до Самарканда мистецтво виготовлення паперу. «Кажуть», — повторює він, бо добрий історик тримає свої сумніви при собі.\n\nДорогою вони минають порослий очеретом Біліколь — зупинку для перелітних птахів на краю степу.\n\n*Навігація:* на північний схід від Шимкента над хвилястим степом, пагорби Каратау ліворуч; знайдіть озеро Біліколь, потім на схід уздовж залізниці й траси до Тараза. Крейсерська висота 4500 футів. Аеропорт Тараза — на південний захід від міста, з довгою бетонною смугою; на півдні круто здіймається Киргизький Алатау."
+      }
+    },
+    {
+      "from": "UADD",
+      "to": "UA36",
+      "via": [
+        {
+          "name": { "en": "Kyrgyz Alatau", "uk": "Киргизький хребет" },
+          "lat": 42.9173,
+          "lon": 71.4992,
+          "q": "Q1116019"
+        }
+      ],
+      "briefing": {
+        "en": "**Caravanserai 6 — Along the wall.** From Taraz the road east runs at the foot of the Kyrgyz Alatau, a wall of snow peaks that stands to the south all day. For caravans this was easy country: water from every mountain stream, grass for the animals and a chain of small towns along the way. Bakyt counts them on his fingers and loses count — the road was so busy that archaeologists still find the ruins of new settlements along it.\n\nAidana enjoys the gentlest leg of the tour: flat ground below, mountains as a perfect handrail on the right.\n\n*Navigation:* climb out of Taraz and turn east, keeping the Kyrgyz Alatau about ten miles to your right. Follow the highway and the railway through the farmland to Lugovoy. Cruise 4,000 ft and stay north of the foothills, where the terrain rises fast. Lugovoy is a quiet field with a long paved runway; the border with Kyrgyzstan lies just south of it.",
+        "uk": "**Караван-сарай 6 — Уздовж стіни.** Від Тараза дорога на схід біжить біля підніжжя Киргизького Алатау — стіни снігових вершин, що цілий день стоїть на півдні. Для караванів це був легкий край: вода з кожного гірського потоку, трава для тварин і низка містечок на шляху. Бакит рахує їх на пальцях і збивається — дорога була така жвава, що археологи й досі знаходять уздовж неї руїни нових поселень.\n\nАйдані випадає найлагідніший етап туру: внизу рівнина, праворуч гори — як ідеальне поруччя.\n\n*Навігація:* після зльоту з Тараза поверніть на схід, тримаючи Киргизький Алатау миль за десять праворуч. Ідіть уздовж траси й залізниці над ланами до Луговоя. Крейсерська висота 4000 футів; тримайтеся на північ від передгір'я, де рельєф швидко підіймається. Луговой — тихий аеродром із довгою бетонною смугою; кордон із Киргизстаном проходить одразу на південь."
+      }
+    },
+    {
+      "from": "UA36",
+      "to": "UAFW",
+      "via": [{ "airport": "UCFM", "action": "low-pass", "lat": 43.0613, "lon": 74.4775 }],
+      "briefing": {
+        "en": "**Caravanserai 7 — Back home through the Chuy valley.** Back across the border, the Chuy valley opens wide and green: fields of wheat and sugar beet, poplar alleys and the city of Bishkek spread along the foot of the mountains. The Chuy river itself marks the border on the left for much of the way. Bakyt points out that the caravan road and the modern highway are almost the same line, because the land leaves no other sensible choice.\n\nAidana asks Manas for a low pass along its long runway, named after the hero of the great Kyrgyz epic, and then lands at Kant just east of the capital.\n\n*Navigation:* head east from Lugovoy along the Chuy river, crossing back into Kyrgyzstan. Contact Manas well before its zone and fly a low pass if traffic allows, then continue east, passing north of Bishkek, to Kant. Cruise 3,500 ft, at least 1,500 ft AGL over the towns. Kant is a military field — expect a long runway and follow the controller's instructions.",
+        "uk": "**Караван-сарай 7 — Додому через Чуйську долину.** Знову за кордоном Чуйська долина розгортається широко й зелено: лани пшениці й цукрових буряків, тополині алеї та Бішкек, що простягся вздовж підніжжя гір. Сама Чу більшу частину шляху позначає кордон ліворуч. Бакит зауважує, що караванна дорога й сучасна траса — майже одна лінія, бо земля не лишає іншого розумного вибору.\n\nАйдана просить у Манаса дозволу пройти на малій висоті вздовж його довгої смуги — аеропорт названо на честь героя великого киргизького епосу, — а тоді сідає в Канті, одразу на схід від столиці.\n\n*Навігація:* на схід від Луговоя вздовж Чу, назад у Киргизстан. Вийдіть на зв'язок із Манасом задовго до його зони й, якщо дозволить рух, пройдіть над смугою, далі на схід, на північ від Бішкека, до Канта. Крейсерська висота 3500 футів, над містами не нижче 1500 футів над землею. Кант — військовий аеродром: довга смуга, виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "UAFW",
+      "to": "UAFC",
+      "via": [
+        {
+          "name": { "en": "Burana Tower", "uk": "Вежа Бурана" },
+          "lat": 42.7464,
+          "lon": 75.2497
+        },
+        {
+          "name": { "en": "Song-Kul Lake", "uk": "Озеро Сон-Куль" },
+          "lat": 41.85,
+          "lon": 75.15,
+          "q": "Q2298945"
+        }
+      ],
+      "briefing": {
+        "en": "**Caravanserai 8 — The minaret and the high pasture.** Near Tokmok a lonely brick tower stands in a field: the Burana Tower, the stump of an eleventh-century minaret, all that is left above ground of the city of Balasagun, once a capital of the Karakhanids. Bakyt has brought his pupils here every spring for forty years.\n\nThen the hardest climb of the tour. Song-Kul lies above 3,000 metres, a cold blue lake in a bowl of grass where herders bring their horses and set up yurts every summer. No caravan crossed it in winter; Aidana checks the weather twice.\n\n*Navigation:* from Kant fly east to the Burana Tower at 4,000 ft, then turn south and climb steadily through the mountains towards Song-Kul — at least 13,500 ft is needed over the ridges around the lake. Cross the lake, then descend south-east to Naryn. Naryn airfield lies at about 6,900 ft: high-elevation take-off and landing performance applies.",
+        "uk": "**Караван-сарай 8 — Мінарет і високе пасовище.** Біля Токмока посеред поля самотньо стоїть цегляна вежа — Бурана, рештка мінарету XI століття, усе, що залишилося над землею від міста Баласагун, колись столиці Караханідів. Бакит сорок років щовесни привозив сюди своїх учнів.\n\nДалі — найважчий підйом туру. Сон-Куль лежить вище 3000 метрів: холодне блакитне озеро в трав'яній чаші, куди щоліта скотарі женуть коней і ставлять юрти. Узимку жоден караван його не перетинав; Айдана двічі перевіряє погоду.\n\n*Навігація:* від Канта на схід до вежі Бурана на висоті 4000 футів, потім поверніть на південь і рівно набирайте висоту в горах у напрямку Сон-Куля — над хребтами довкола озера потрібно щонайменше 13 500 футів. Перетніть озеро й знижуйтеся на південний схід до Нарина. Аеродром Нарина лежить на висоті близько 6900 футів: враховуйте характеристики злету й посадки на високогір'ї."
+      }
+    },
+    {
+      "from": "UAFC",
+      "to": "UCFL",
+      "via": [
+        {
+          "name": { "en": "Orto-Tokoy Reservoir", "uk": "Орто-Токойське водосховище" },
+          "lat": 42.3056,
+          "lon": 75.9556,
+          "q": "Q7105044"
+        }
+      ],
+      "briefing": {
+        "en": "**Caravanserai 9 — The stone inn.** South of Naryn, in a side valley towards the Chinese border, stands Tash Rabat, a stone caravanserai usually dated to the fifteenth century, with a domed hall and dozens of small rooms where travellers slept out of the wind. Bakyt calls it the best-preserved inn of the whole road, and he takes a long look south before they leave.\n\nThe road north follows the Naryn's tributaries over the Dolon pass and down to the Kochkor valley, where women still make the felt carpets called shyrdak. The Orto-Tokoy reservoir gleams at its northern end, and beyond it the blue of Issyk-Kul appears.\n\n*Navigation:* climb out of Naryn and head north over the Dolon pass along the main road — 12,500 ft is a safe altitude over the ridges. Descend into the Kochkor valley, pass the Orto-Tokoy reservoir, then turn north-east to the shore of Issyk-Kul and along it to Issyk-Kul International at Tamchy. Its long runway lies right by the lake at about 5,400 ft.",
+        "uk": "**Караван-сарай 9 — Кам'яний заїзд.** На південь від Нарина, у бічній долині в бік китайського кордону, стоїть Таш-Рабат — кам'яний караван-сарай, який зазвичай датують XV століттям, із купольною залою й десятками маленьких кімнат, де мандрівники ночували, сховавшись від вітру. Бакит називає його найкраще збереженим заїздом усього шляху й довго дивиться на південь перед відльотом.\n\nДорога на північ іде притоками Нарина через перевал Долон і спускається в Кочкорську долину, де жінки досі валяють повстяні килими ширдаки. На її північному краї блищить Орто-Токойське водосховище, а за ним з'являється блакить Іссик-Куля.\n\n*Навігація:* наберіть висоту над Нарином і йдіть на північ через перевал Долон уздовж головної дороги — безпечна висота над хребтами 12 500 футів. Знижуйтеся в Кочкорську долину, пройдіть Орто-Токойське водосховище, потім на північний схід до берега Іссик-Куля й уздовж нього до аеропорту «Іссик-Куль» у Тамчі. Його довга смуга лежить біля самого озера на висоті близько 5400 футів."
+      }
+    },
+    {
+      "from": "UCFL",
+      "to": "UAFP",
+      "via": [
+        {
+          "name": { "en": "Issyk-Kul", "uk": "Іссик-Куль" },
+          "lat": 42.4167,
+          "lon": 77.25,
+          "q": "Q42191"
+        }
+      ],
+      "briefing": {
+        "en": "**Caravanserai 10 — The warm lake.** Issyk-Kul means \"warm lake\", and despite lying at more than 1,600 metres among snow peaks it never freezes, thanks to its depth and slightly salty water. Caravans going to China passed along its shores, and the lake keeps its own stories: drowned towns, rock carvings near Cholpon-Ata, a thousand legends about its blue.\n\nThe last stop is Karakol at the eastern end, the town where the explorer Nikolai Przhevalsky died in 1888 on the way to his fifth Central Asian expedition; he is buried on the lake shore nearby. Bakyt closes his notebook there. \"The caravan is home,\" he says. \"Next summer, China.\"\n\n*Navigation:* fly out over the middle of the lake and follow it east, with the Kungey Alatau on your left and the Terskey Alatau on your right — stay over or near the water, where the air is smoothest. Cruise 7,500 ft. At the eastern shore turn towards Karakol; the airfield lies north of the town at about 5,500 ft with mountains close by.",
+        "uk": "**Караван-сарай 10 — Тепле озеро.** Іссик-Куль означає «тепле озеро»: хоч воно й лежить вище 1600 метрів серед снігових вершин, ніколи не замерзає завдяки глибині й трохи солонуватій воді. Каравани до Китаю проходили його берегами, а саме озеро береже власні історії: затоплені міста, наскельні малюнки біля Чолпон-Ати, тисячу легенд про свою блакить.\n\nОстання зупинка — Каракол на східному краю, місто, де 1888 року, вирушаючи в п'яту центральноазійську експедицію, помер дослідник Микола Пржевальський; його поховано неподалік на березі озера. Там Бакит закриває записник. «Караван удома, — каже він. — Наступного літа — Китай».\n\n*Навігація:* вийдіть на середину озера й ідіть уздовж нього на схід: Кюнгей-Алатау ліворуч, Терскей-Алатау праворуч; тримайтеся над водою або поряд, там повітря найспокійніше. Крейсерська висота 7500 футів. Біля східного берега поверніть на Каракол; аеродром лежить на північ від міста на висоті близько 5500 футів, гори зовсім поруч."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sulaiman-Too_Sacred_Mountain",
+    "https://en.wikipedia.org/wiki/War_of_the_Heavenly_Horses",
+    "https://en.wikipedia.org/wiki/Battle_of_Talas",
+    "https://en.wikipedia.org/wiki/Burana_Tower",
+    "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+  ]
+}
