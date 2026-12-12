@@ -6,6 +6,18 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.5
 
+### Added
+
+- Plan → Airline → Timetable from a picture → **Timetables of Ukrainian
+  airports**: 178 timetables of departures from 20 Ukrainian airports
+  (Boryspil, Lviv, Odesa, Dnipro, Zhuliany, Kharkiv and others), a season
+  each, 1975–2021, from the archived airline schedules on VEKTARO. Choose
+  an airport, open a season to see its flights as a departures board
+  (flight, airline, destination, days, departure and arrival in UTC,
+  aircraft) and **Plan a tour** that flies on its days and at its times.
+  MCP `list_timetables` lists them too. Only some flights of a few
+  airlines each year, not the whole schedule.
+
 ## 0.9.4
 
 ### Added

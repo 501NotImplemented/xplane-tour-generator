@@ -1736,7 +1736,15 @@
       "badTime": "Nie rozpoznano godziny.",
       "tooFast": "{{speed}} kt: szybciej niż samolot pasażerski; źle odczytana godzina lub miasto, a może godziny według różnych zegarów?",
       "tooSlow": "{{speed}} kt: zbyt wolno; źle odczytana godzina lub przystanek po drodze?"
-    }
+    },
+    "builtIn": "Rozkłady ukraińskich lotnisk",
+    "builtInIntro": "Odloty z archiwalnych rozkładów linii lotniczych 1975–2021, jeden rozkład na sezon, z VEKTARO. Każdy rok ma tylko część lotów kilku linii, nie cały rozkład. Czas UTC.",
+    "builtInAirport": "Lotnisko",
+    "builtInCount": "rozkładów: {{count}}",
+    "airline": "Linia lotnicza",
+    "daily": "Codziennie",
+    "planTour": "Zaplanuj trasę",
+    "utc": "UTC"
   },
   "poster": {
     "heading": "Okładka z trasy",

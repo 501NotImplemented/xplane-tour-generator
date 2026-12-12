@@ -22,6 +22,7 @@ import {
 } from '@xtour/core';
 import { api, type TimetableCheck, type TimetableDraft, type TimetableSummary } from './api-client';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
+import { BuiltInTimetableBoards } from './TimetableBoard';
 import { errorText } from './error-text';
 
 const SourceNoteKeys: Readonly<Record<TimetableSourceId, CommonKey>> = {
@@ -94,6 +95,8 @@ export function TimetableCard({
   const [note, setNote] = useState<string>();
 
   const reload = () => api.timetables().then(setSaved, () => setSaved([]));
+  /** The pilot's own; those that come with the app are shown as boards. */
+  const own = useMemo(() => saved.filter((item) => !item.builtIn), [saved]);
   useEffect(() => {
     void reload();
   }, []);
@@ -230,13 +233,14 @@ export function TimetableCard({
           ))}
         </ul>
       </details>
-      {saved.length > 0 && (
+      <BuiltInTimetableBoards summaries={saved} aircraftClass={aircraftClass} onSaved={onSaved} />
+      {own.length > 0 && (
         <p>
           <label>
             {t(CommonKey.timetableSavedList)}{' '}
             <select value="" onChange={(event) => void open(event.target.value)}>
               <option value="">…</option>
-              {saved.map((item) => (
+              {own.map((item) => (
                 <option key={item.id} value={item.id}>
                   {item.title} (
                   {t(CommonKey.timetableCounts, { lines: item.lines, routes: item.routes })})

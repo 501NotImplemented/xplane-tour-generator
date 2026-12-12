@@ -1736,7 +1736,15 @@
       "badTime": "Čas nerozpoznán.",
       "tooFast": "{{speed}} kt: rychleji než dopravní letadlo; špatně přečtený čas nebo město, nebo časy podle různých hodin?",
       "tooSlow": "{{speed}} kt: příliš pomalu; špatně přečtený čas, nebo zastávka po cestě?"
-    }
+    },
+    "builtIn": "Jízdní řády ukrajinských letišť",
+    "builtInIntro": "Odlety z archivních letových řádů aerolinek 1975–2021, jeden řád na sezónu, z VEKTARO. Každý rok obsahuje jen některé lety několika aerolinek, ne celý řád. Časy jsou v UTC.",
+    "builtInAirport": "Letiště",
+    "builtInCount": "řádů: {{count}}",
+    "airline": "Aerolinka",
+    "daily": "Denně",
+    "planTour": "Naplánovat túru",
+    "utc": "UTC"
   },
   "poster": {
     "heading": "Obálka z trasy",

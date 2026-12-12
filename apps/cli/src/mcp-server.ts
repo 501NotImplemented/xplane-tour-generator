@@ -878,7 +878,9 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     {
       title: 'List timetables',
       description:
-        "The pilot's timetables read from pictures, newest first, with their lines and routes counted.",
+        "The pilot's timetables read from pictures, newest first, with their lines and routes counted; " +
+        'then those that come with the app (builtIn: departures of Ukrainian airports a season each, ' +
+        "VEKTARO's archived schedules, origin the airport), which a timetable tour can fly too.",
       inputSchema: z.object({}),
       annotations: reading,
     },

@@ -1,11 +1,15 @@
 /**
  * The pilot's timetables (plan, section 22.1, "Timetables in many formats"):
  * one JSON file in the data folder, the lines as read, never the picture.
+ * The timetables that come with the app are listed after them; the pilot's
+ * changes to one are saved as a copy of their own.
  */
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import {
+  BuiltInTimetables,
+  isBuiltInTimetable,
   LineReading,
   TimeBasis,
   TimetableFormat,
@@ -85,7 +89,13 @@ export class TimetableLibrary {
     return path.join(this.folder, TimetableFile.name);
   }
 
+  /** The pilot's timetables, then those that come with the app. */
   async list(): Promise<Timetable[]> {
+    return [...(await this.own()), ...BuiltInTimetables];
+  }
+
+  /** The timetables of the pilot's file. */
+  private async own(): Promise<Timetable[]> {
     let body: string;
     try {
       body = await readFile(this.file, 'utf8');
@@ -102,7 +112,8 @@ export class TimetableLibrary {
   }
 
   async save(timetable: Timetable): Promise<void> {
-    const kept = (await this.list()).filter((existing) => existing.id !== timetable.id);
+    if (isBuiltInTimetable(timetable.id)) throw new Error('a timetable that comes with the app');
+    const kept = (await this.own()).filter((existing) => existing.id !== timetable.id);
     if (kept.length >= TimetableLimit.maxTimetables) throw new Error('too many timetables');
     await this.write([...kept, timetable]);
   }

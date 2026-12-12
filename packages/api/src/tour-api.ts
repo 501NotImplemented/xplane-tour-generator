@@ -205,6 +205,7 @@ import {
   type AircraftProfile,
   type RequiredPerformance,
   checkTimetable,
+  isBuiltInTimetable,
   timetableRoutes,
   timetableSchedule,
   flightLines,
@@ -3331,7 +3332,11 @@ export class TourApi {
       throw new ApiError(ApiErrorCode.noTourStore, 'Timetables are not available here.');
     }
     const at = this.now().toISOString();
-    const previous = input.id === undefined ? undefined : await library?.get(input.id);
+    // One that comes with the app stays as it is: the pilot's changes are saved as their own copy.
+    const previous =
+      input.id === undefined || isBuiltInTimetable(input.id)
+        ? undefined
+        : await library?.get(input.id);
     const origin = input.origin;
     const lines: TimetableLine[] = [
       ...input.lines.map((line) => ({
@@ -3413,13 +3418,14 @@ export class TourApi {
     };
   }
 
-  /** The pilot's timetables, newest first. */
+  /** The pilot's timetables, newest first, then those that come with the app. */
   async listTimetables(): Promise<{ readonly timetables: readonly TimetableSummary[] }> {
     const all = (await this.options.timetables?.list()) ?? [];
+    const own = all.filter((timetable) => !isBuiltInTimetable(timetable.id));
+    const builtIn = all.filter((timetable) => isBuiltInTimetable(timetable.id));
     return {
-      timetables: [...all]
-        .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
-        .map((timetable) => ({
+      timetables: [...own.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)), ...builtIn].map(
+        (timetable) => ({
           id: timetable.id,
           title: timetable.title,
           validFrom: timetable.validFrom,
@@ -3427,7 +3433,10 @@ export class TourApi {
           lines: timetable.lines.length,
           routes: timetableRoutes(timetable.lines).length,
           updatedAt: timetable.updatedAt,
-        })),
+          builtIn: isBuiltInTimetable(timetable.id),
+          origin: timetableOrigin(timetable.lines),
+        }),
+      ),
     };
   }
 
@@ -4916,6 +4925,17 @@ export interface TimetableSummary {
   readonly lines: number;
   readonly routes: number;
   readonly updatedAt: string;
+  /** One that comes with the app (VEKTARO's archived schedules), not the pilot's. */
+  readonly builtIn: boolean;
+  /** The airport every line leaves from (an airport board); null when they leave from several. */
+  readonly origin: string | null;
+}
+
+/** The airport every line leaves from; null when they leave from several or none is matched. */
+function timetableOrigin(lines: readonly TimetableLine[]): string | null {
+  const origins = new Set(lines.map((line) => line.fromIdent));
+  const [only] = origins;
+  return origins.size === 1 && only !== undefined ? only : null;
 }
 
 /**
