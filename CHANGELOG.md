@@ -45,6 +45,8 @@ section becomes the notes of the GitHub release.
   My schedules too, where it always applied; the 2014 and WD marks
   explain themselves on hover; an airline with no ICAO or IATA code shows
   a dash instead of an inner code (Z001).
+- Grand tour and series forms: each checkbox on a row of its own, on the
+  fields' left edge, with the same gap to its text.
 - Map: a grand tour is drawn whole: the part to fly now in a colour of its
   own, the other parts in the route colour, the parts flown in green, and
   the legend says which is which. Before, only the current part was a line

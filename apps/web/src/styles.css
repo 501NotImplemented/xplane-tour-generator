@@ -2211,6 +2211,22 @@ button.dragging {
   max-width: 100%;
 }
 
+/* The checkboxes: one a row, the box on the fields' left edge, one gap to its text. */
+.grand-form > label.check {
+  display: flex;
+  flex-basis: 100%;
+  align-items: center;
+  gap: 8px;
+}
+
+.grand-form > label.check + label.check {
+  margin-top: -0.25rem;
+}
+
+.grand-form > label.check > input[type='checkbox'] {
+  margin: 0;
+}
+
 .grand-form .wide {
   flex-basis: 100%;
   margin: 0;
