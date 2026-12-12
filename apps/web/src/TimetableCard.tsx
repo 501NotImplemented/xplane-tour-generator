@@ -471,7 +471,7 @@ export function TimetableCard({
             <AirlineTourPlanner
               routes={check.routes}
               hubs={[]}
-              historic={false}
+              mode="current"
               aircraftClass={aircraftClass}
               onSaved={onSaved}
               name={check.timetable.title}

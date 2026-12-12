@@ -56,6 +56,7 @@ import {
   type SeriesLibrary,
   type EventLibrary,
   type AirlineData,
+  type ScheduleData,
   type TourApiOptions,
   type TourLibrary,
   CatalogService,
@@ -153,6 +154,7 @@ export interface HttpServerServices {
   /** The app's texts for a saved ferry tour's briefing. */
   readonly ferryText?: TourApiOptions['ferryText'];
   readonly airlineData?: AirlineData;
+  readonly scheduleData?: ScheduleData;
   /** X-Plane's navdata for IFR routes (plan, section 22); absent: legs stay direct. */
   readonly navdata?: TourApiOptions['navdata'];
   readonly openPlan?: TourApiOptions['openPlan'];
@@ -320,6 +322,7 @@ export async function createHttpServer(services: HttpServerServices) {
     ...(services.timetables === undefined ? {} : { timetables: services.timetables }),
     ...(services.ferryText === undefined ? {} : { ferryText: services.ferryText }),
     ...(services.airlineData === undefined ? {} : { airlineData: services.airlineData }),
+    ...(services.scheduleData === undefined ? {} : { scheduleData: services.scheduleData }),
     ...(services.navdata === undefined ? {} : { navdata: services.navdata }),
     ...(services.metars === undefined ? {} : { metars: services.metars }),
     ...(services.fieldFood === undefined ? {} : { fieldFood: services.fieldFood }),

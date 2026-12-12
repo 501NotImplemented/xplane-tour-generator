@@ -13,7 +13,12 @@ import {
   GrandTourLimit,
   type AircraftClassId,
 } from '@xtour/core';
-import { api, type AirlineTourBody, type AirlineTourPreview } from './api-client';
+import {
+  api,
+  type AirlineSourceMode,
+  type AirlineTourBody,
+  type AirlineTourPreview,
+} from './api-client';
 import { startAirports } from './airline-view';
 import { AircraftClassKeys } from './generator-form';
 import { errorText } from './error-text';
@@ -24,7 +29,7 @@ export function AirlineTourPlanner({
   routes,
   hubs,
   code,
-  historic,
+  mode,
   aircraftClass,
   onSaved,
   name,
@@ -36,7 +41,7 @@ export function AirlineTourPlanner({
   readonly hubs: readonly string[];
   /** Absent: the pilot's own list. */
   readonly code?: string | undefined;
-  readonly historic: boolean;
+  readonly mode: AirlineSourceMode;
   /** Undefined: each route with the aircraft the airline would fly it with. */
   readonly aircraftClass: AircraftClassId | undefined;
   readonly onSaved: (grandTourId: string) => void;
@@ -64,7 +69,9 @@ export function AirlineTourPlanner({
 
   const starts = startAirports(routes, hubs);
   const body = (): AirlineTourBody => ({
-    ...(code === undefined ? {} : { code, historic }),
+    ...(code === undefined
+      ? {}
+      : { code, historic: mode === 'historic', schedules: mode === 'schedules' }),
     ...(aircraftClass === undefined ? {} : { aircraftClass }),
     routes,
     partLegs,

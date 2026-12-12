@@ -35,6 +35,7 @@ export * from './openaip-airspaces';
 export * from './catalog';
 export * from './catalog-client';
 export * from './airline-data';
+export * from './schedule-data';
 export * from './timetable-library';
 export * from './community-import';
 export * from './origin-schema';

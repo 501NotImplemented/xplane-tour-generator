@@ -170,6 +170,9 @@ import {
   sortedEvents,
   VrsSource,
   OpenFlightsSource,
+  ScheduleSource,
+  scheduleNetworkFlights,
+  scheduleTimetableLines,
   airlineFacts,
   airlineHubs,
   airlinePairs,
@@ -183,6 +186,7 @@ import {
   airlineRoutes,
   routeFleetClass,
   type Airline,
+  type AirlineFlight,
   type AirlineRoute,
   upcomingEvents,
   type CatalogEvent,
@@ -201,7 +205,7 @@ import {
   timetableRoutes,
   timetableSchedule,
   flightLines,
-  type TimeBasis,
+  TimeBasis,
   TimetableFormat,
   type Timetable,
   type TimetableFinding,
@@ -268,6 +272,7 @@ import {
   type AirlineNetworkInput,
   type AirlineTourInput,
   type RefreshAirlinesInput,
+  type ImportSchedulesInput,
   type EventIdInput,
   type CreateSeriesInput,
   type MoreSeriesInput,
@@ -289,6 +294,7 @@ import {
 } from './navdata-source';
 import { coverPackageName, readPackage, writePackage } from './tour-package';
 import { NoAirlineRoutesError, type AirlineData } from './airline-data';
+import { NoSchedulesError, type ScheduleData } from './schedule-data';
 import { MaxOwnEvents, type EventLibrary } from './event-library';
 import { readGrandTourPackage, writeGrandTourPackage } from './grand-tour-package';
 import { coverMediaType, coverVersion } from './tour-cover';
@@ -335,6 +341,8 @@ export const ApiErrorCode = {
   noAirlineRoutes: 'no-airline-routes',
   /** Not a Little Navmap performance file. */
   badPerformance: 'bad-performance',
+  /** The file holds no airline schedules the app can read. */
+  noSchedules: 'no-schedules',
 } as const;
 export type ApiErrorCode = (typeof ApiErrorCode)[keyof typeof ApiErrorCode];
 
@@ -416,6 +424,8 @@ export interface TourApiOptions {
   };
   /** Airline routes data, downloaded on request (section 22.1). */
   readonly airlineData?: AirlineData;
+  /** The pilot's own airline schedules, read from a file; absent: not offered. */
+  readonly scheduleData?: ScheduleData;
   /** Airports visited by the logbook and the recorder; absent: only the stages count. */
   readonly visited?: () => Promise<readonly string[]>;
   /**
@@ -494,7 +504,12 @@ export interface AirlineSourceInfo {
   readonly caveat: string;
   /** OpenFlights' historic routes (2014), not current ones. */
   readonly historic: boolean;
+  /** The pilot's own schedules file (Random Flight Database). */
+  readonly schedules?: boolean;
 }
+
+const ScheduleSourceCaveat =
+  "From the pilot's own Random Flight Database file, kept on this computer only: flights with their weekdays and departure times, taken as local time; how current they are depends on the file.";
 
 const HistoricSourceCaveat =
   'Historic: routes as of June 2014, of historical value only. Data from OpenFlights (openflights.org), ODbL 1.0.';
@@ -2597,7 +2612,17 @@ export class TourApi {
 
   // --- airline routes (plan, section 22.1) -----------------------------------
 
-  private airlineSource(historic = false): AirlineSourceInfo {
+  private airlineSource(historic = false, schedules = false): AirlineSourceInfo {
+    if (schedules) {
+      return {
+        name: ScheduleSource.name,
+        site: ScheduleSource.site,
+        license: "The pilot's own file",
+        caveat: ScheduleSourceCaveat,
+        historic: false,
+        schedules: true,
+      };
+    }
     return historic
       ? {
           name: OpenFlightsSource.name,
@@ -2613,6 +2638,42 @@ export class TourApi {
           caveat: AirlineSourceCaveat,
           historic: false,
         };
+  }
+
+  private scheduleData(): ScheduleData {
+    if (this.options.scheduleData === undefined) {
+      throw new ApiError(ApiErrorCode.noAirlineData, 'Airline schedules are not available here.');
+    }
+    return this.options.scheduleData;
+  }
+
+  /**
+   * Reads the pilot's Random Flight Database file (its archive or one of its
+   * databases) in place of the schedules read before; answers their airlines.
+   */
+  async importSchedules(input: ImportSchedulesInput): Promise<AirlineSearchResult> {
+    try {
+      await this.scheduleData().import(input.file);
+    } catch (error) {
+      if (error instanceof ApiError) throw error;
+      throw new ApiError(
+        ApiErrorCode.noSchedules,
+        error instanceof NoSchedulesError
+          ? error.message
+          : `${input.file} could not be read: ${(error as Error).message}`,
+      );
+    }
+    return this.searchSchedules('', '', '');
+  }
+
+  /** An airline tour's timetable from the schedules: undefined when the tour is not from them. */
+  private async scheduleTimetable(
+    input: Pick<AirlineTourInput, 'code' | 'schedules'>,
+  ): Promise<Pick<Timetable, 'lines' | 'timeBasis' | 'currency'> | undefined> {
+    if (!input.schedules || input.code === undefined) return undefined;
+    const flights = await this.scheduleData().flights(input.code);
+    if (flights === undefined) return undefined;
+    return { lines: scheduleTimetableLines(flights), timeBasis: TimeBasis.local, currency: null };
   }
 
   private airlines(): AirlineData {
@@ -2631,10 +2692,11 @@ export class TourApi {
    */
   async searchAirlines(
     input: Pick<SearchAirlinesInput, 'query' | 'historic'> &
-      Partial<Pick<SearchAirlinesInput, 'country' | 'base'>>,
+      Partial<Pick<SearchAirlinesInput, 'country' | 'base' | 'schedules'>>,
   ): Promise<AirlineSearchResult> {
     const country = input.country ?? '';
     const base = input.base?.toUpperCase() ?? '';
+    if (input.schedules === true) return this.searchSchedules(input.query, country, base);
     const data = this.airlines();
     const historicList = await data.historicAirlines();
     const { fetchedAt, airlines } = input.historic ? historicList : await data.airlines();
@@ -2692,7 +2754,60 @@ export class TourApi {
             }),
       };
     };
-    const all = matched.map(listed);
+    return this.airlineSearchResult(
+      fetchedAt,
+      this.airlineSource(input.historic),
+      matched.map(listed),
+      country,
+      base,
+    );
+  }
+
+  /** The pilot's own schedules searched as the airline list is. */
+  private async searchSchedules(
+    rawQuery: string,
+    country: string,
+    base: string,
+  ): Promise<AirlineSearchResult> {
+    const list = await this.scheduleData().list();
+    const airlines = list?.airlines ?? [];
+    const query = rawQuery.trim().toUpperCase();
+    const byCode = (airline: Airline): boolean =>
+      airline.code === query || airline.icao === query || airline.iata === query;
+    const matched =
+      query === ''
+        ? [...airlines].sort((a, b) => b.flights - a.flights || a.name.localeCompare(b.name))
+        : [
+            ...airlines.filter(byCode),
+            ...airlines.filter(
+              (airline) => !byCode(airline) && airline.name.toUpperCase().includes(query),
+            ),
+          ];
+    return this.airlineSearchResult(
+      list?.importedAt ?? null,
+      this.airlineSource(false, true),
+      matched.map(({ code, name, icao, iata, country: where, base: hub, routes }) => ({
+        code,
+        name,
+        icao,
+        iata,
+        routes,
+        ...(where === undefined ? {} : { country: where }),
+        ...(hub === undefined ? {} : { base: hub }),
+      })),
+      country,
+      base,
+    );
+  }
+
+  /** A search's answer: filtered by country and base, a page of it, and the countries. */
+  private airlineSearchResult(
+    fetchedAt: string | null,
+    source: AirlineSourceInfo,
+    all: readonly ListedAirline[],
+    country: string,
+    base: string,
+  ): AirlineSearchResult {
     const countryCounts = new Map<string, number>();
     for (const airline of all) {
       if (airline.country !== undefined) {
@@ -2705,7 +2820,7 @@ export class TourApi {
     );
     return {
       fetchedAt,
-      source: this.airlineSource(input.historic),
+      source,
       total: found.length,
       airlines: found.slice(0, ApiLimit.maxAirlineResults),
       countries: [...countryCounts]
@@ -2736,8 +2851,23 @@ export class TourApi {
    * (or with `refresh`), the hubs, and why the class cannot fly a route.
    */
   async airlineNetwork(input: AirlineNetworkInput): Promise<AirlineNetworkResult> {
-    const data = this.airlines();
     const code = input.code.toUpperCase();
+    if (input.schedules) {
+      const schedules = this.scheduleData();
+      const list = await schedules.list();
+      const found = list?.airlines.find((entry) => entry.code === code);
+      const flights = await schedules.flights(code);
+      if (list === undefined || found === undefined || flights === undefined) {
+        throw new ApiError(ApiErrorCode.noAirlineRoutes, `The schedules have no airline ${code}.`);
+      }
+      return this.networkResult(
+        { code: found.code, name: found.name, icao: found.icao, iata: found.iata },
+        { fetchedAt: list.importedAt, flights: scheduleNetworkFlights(flights) },
+        this.airlineSource(false, true),
+        input,
+      );
+    }
+    const data = this.airlines();
     const list = input.historic ? await data.historicAirlines() : await data.airlines();
     const found = list.airlines.find((entry) => entry.code === code);
     const airline =
@@ -2771,6 +2901,16 @@ export class TourApi {
         );
       }
     }
+    return this.networkResult(airline, kept, this.airlineSource(input.historic), input);
+  }
+
+  /** An airline's routes for the aircraft class asked, with its hubs and airports. */
+  private networkResult(
+    airline: Airline,
+    kept: { readonly fetchedAt: string; readonly flights: readonly AirlineFlight[] },
+    source: AirlineSourceInfo,
+    input: Pick<AirlineNetworkInput, 'aircraftClass' | 'hubsOnly'>,
+  ): AirlineNetworkResult {
     const pairs = airlinePairs(kept.flights);
     const hubs = airlineHubs(pairs);
     const pool = new Map(
@@ -2787,7 +2927,7 @@ export class TourApi {
     return {
       airline,
       fetchedAt: kept.fetchedAt,
-      source: this.airlineSource(input.historic),
+      source,
       hubs,
       hubsOnly: input.hubsOnly,
       allRoutes: pairs.length,
@@ -2810,7 +2950,7 @@ export class TourApi {
 
   /** What an airline tour would be: the chain, its parts, distance and time; nothing is saved. */
   async previewAirlineTour(input: AirlineTourInput): Promise<AirlineTourPreview> {
-    const airline = await this.airlineNamed(input.code, input.historic);
+    const airline = await this.airlineNamed(input.code, input.historic, input.schedules);
     const plan = this.planAirline({
       ...input,
       aircraftClass: input.aircraftClass,
@@ -2827,7 +2967,7 @@ export class TourApi {
    */
   async createAirlineTour(input: AirlineTourInput): Promise<GrandTourView> {
     const library = this.grandLibrary();
-    const airline = await this.airlineNamed(input.code, input.historic);
+    const airline = await this.airlineNamed(input.code, input.historic, input.schedules);
     const fleet = await this.fleetClassesOf(input);
     const plan = this.planAirline({
       ...input,
@@ -2856,7 +2996,7 @@ export class TourApi {
     ).slice(0, GrandTourLimit.maxNameLength);
     const timetable =
       input.timetableId === undefined
-        ? undefined
+        ? await this.scheduleTimetable(input)
         : await this.options.timetables?.get(input.timetableId);
     if (input.timetableId !== undefined && timetable === undefined) {
       throw new ApiError(ApiErrorCode.notFound, `No timetable ${input.timetableId}.`);
@@ -2919,9 +3059,14 @@ export class TourApi {
   private async airlineNamed(
     rawCode: string | undefined,
     historic: boolean,
+    schedules = false,
   ): Promise<{ code: string; name: string }> {
     if (rawCode === undefined) return { code: '', name: OwnRoutesWord };
     const code = rawCode.toUpperCase();
+    if (schedules) {
+      const list = await this.options.scheduleData?.list();
+      return { code, name: list?.airlines.find((entry) => entry.code === code)?.name ?? code };
+    }
     const data = this.options.airlineData;
     const list =
       data === undefined

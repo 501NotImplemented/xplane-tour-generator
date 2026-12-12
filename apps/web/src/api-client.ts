@@ -151,7 +151,12 @@ export interface AirlineSource {
   readonly caveat: string;
   /** OpenFlights' historic routes (2014). */
   readonly historic: boolean;
+  /** The pilot's own schedules file (Random Flight Database). */
+  readonly schedules?: boolean;
 }
+
+/** Which airlines the Airline tab shows. */
+export type AirlineSourceMode = 'current' | 'historic' | 'schedules';
 
 export interface AirlineSearch {
   readonly fetchedAt: string | null;
@@ -264,6 +269,7 @@ export interface AirlineTourBody {
   /** Absent: the pilot's own route list. */
   readonly code?: string;
   readonly historic?: boolean;
+  readonly schedules?: boolean;
   readonly style?: 'chain' | 'out-and-back';
   /** Absent: each route with the aircraft the airline would fly it with. */
   readonly aircraftClass?: AircraftClassId;
@@ -945,20 +951,24 @@ export const api = {
   // Airline routes (plan, section 22.1).
   airlines: async (
     query: string,
-    historic = false,
+    mode: AirlineSourceMode = 'current',
     filter: { readonly country?: string; readonly base?: string } = {},
   ): Promise<AirlineSearch> =>
     send(
       'GET',
       `${ApiPath.airlines}?${new URLSearchParams({
         query,
-        historic: String(historic),
+        historic: String(mode === 'historic'),
+        schedules: String(mode === 'schedules'),
         country: filter.country ?? '',
         base: filter.base ?? '',
       }).toString()}`,
     ),
   refreshAirlines: async (historic = false): Promise<AirlineSearch> =>
     send('POST', ApiPath.airlinesRefresh, { historic }),
+  /** Reads the pilot's Random Flight Database file (archive or database) as schedules. */
+  importSchedules: async (file: string): Promise<AirlineSearch> =>
+    send('POST', ApiPath.airlineSchedules, { file }),
   airlineNetwork: async (request: {
     code: string;
     /** Absent: each route with the aircraft the airline would fly it with. */
@@ -966,6 +976,7 @@ export const api = {
     hubsOnly: boolean;
     refresh?: boolean;
     historic?: boolean;
+    schedules?: boolean;
   }): Promise<AirlineNetwork> => send('POST', ApiPath.airlineNetwork, request),
   airlineTourPreview: async (request: AirlineTourBody): Promise<AirlineTourPreview> =>
     send('POST', ApiPath.airlineTourPreview, request),
