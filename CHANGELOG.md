@@ -62,6 +62,9 @@ section becomes the notes of the GitHub release.
 
 ### Fixed
 
+- After exporting plans for X-Plane or Little Navmap, or saving a booklet
+  as PDF, the note that says where the files went stays until you close it
+  (it went away after six seconds and was easy to miss).
 - Opening an airline whose routes the open data does not have says so in
   your language; a failed download is no longer reported as "no routes".
 - Wikipedia text no longer shows pronunciation (IPA, "listen") or stress
