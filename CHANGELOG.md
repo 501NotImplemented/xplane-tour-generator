@@ -6,6 +6,12 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.5
 
+### Fixed
+
+- Reading OpenSky flight lists no longer runs out of memory on many
+  months: all 48 lists of 2019–2022 are read in one go (about ten minutes,
+  up to some 3 GB of memory).
+
 ## 0.9.4
 
 ### Added
