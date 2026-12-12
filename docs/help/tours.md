@@ -15,9 +15,13 @@ tours** and **Catalog**.
 - **Search** by name, ICAO code, airport, author or description.
   **Favorites only**, **For my aircraft** and **Only on the map** narrow
   the list down.
-- **All**, **Mine**, **Community** and **Examples** say whose tours to
-  show. Examples are the test tours the app adds by itself once the
-  airports are read.
+- **All**, **Mine**, **Community**, **Examples** and **World VFR** say
+  whose tours to show. Examples are the test tours the app adds by itself
+  once the airports are read. World VFR are the 193 VFR tours that come
+  with the app, at least one for every country X-Plane has an airfield
+  in: each a story told leg by leg, with sights on the way and briefings
+  in English and Ukrainian. They are added once; a deleted one does not
+  come back.
 - Filters by continent, country, route type, aircraft type, status,
   legs, days and total distance. Each filter shows how many tours it
   keeps.

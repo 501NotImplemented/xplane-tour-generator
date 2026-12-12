@@ -201,7 +201,10 @@ const missing = shipped.sights.map(([id]) => `Q${id}`).filter((q) => !(q in labe
 const Batch = 400;
 const Pause = 2000;
 for (let i = 0; i < missing.length; i += Batch) {
-  const values = missing.slice(i, i + Batch).map((q) => `wd:${q}`).join(' ');
+  const values = missing
+    .slice(i, i + Batch)
+    .map((q) => `wd:${q}`)
+    .join(' ');
   const query = `SELECT ?item ?en ?uk WHERE { VALUES ?item { ${values} }
     OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en) = "en") }
     OPTIONAL { ?item rdfs:label ?uk FILTER(LANG(?uk) = "uk") } }`;

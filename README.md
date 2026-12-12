@@ -61,6 +61,10 @@ and planning, the ferry planner and the tour list all use it.
 
 ## Plan
 
+- **World VFR tours, ready to fly:** at least one VFR tour for every
+  country X-Plane has an airfield in, 193 in all, each a story told leg by
+  leg past castles, volcanoes and the places of aviation history, with
+  briefings in English and Ukrainian.
 - **Kinds of trips:** loops from a home base, point to point, hub and
   spoke, or your own route built from the best pieces of several
   suggestions.
