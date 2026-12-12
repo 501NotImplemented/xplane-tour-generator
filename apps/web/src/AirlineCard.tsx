@@ -456,7 +456,7 @@ export function AirlineCard({
                 onChange={(change) => setBaseFilter(change.target.value.trim())}
               />
             </label>
-            {mode !== 'schedules' && (
+            {mode === 'historic' && (
               <label>
                 <input
                   type="checkbox"

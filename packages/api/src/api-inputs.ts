@@ -1044,7 +1044,9 @@ export const SearchAirlinesInput = z.object({
   withRoutes: z
     .union([z.boolean(), z.enum(['true', 'false']).transform((value) => value === 'true')])
     .default(false)
-    .describe('Only airlines with routes in the data (most of the list has none)'),
+    .describe(
+      'Only airlines with routes in the data (most of the list has none); historic airlines and schedules only, as the current list knows routes once an airline is opened',
+    ),
   country: z
     .string()
     .trim()
