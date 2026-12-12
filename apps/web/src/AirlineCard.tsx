@@ -12,6 +12,10 @@ import {
   AircraftClassId,
   CommonKey,
   WikidataHubSource,
+  localCountryName,
+  ScheduleImportStage,
+  ServerEvent,
+  type ScheduleImportProgress,
   parseRouteList,
   type Airline,
 } from '@xtour/core';
@@ -29,6 +33,8 @@ import {
   routeKey,
   splitRoutes,
   tickedRoutes,
+  countryOptions,
+  importProgressText,
 } from './airline-view';
 import {
   AirlineSearchDelayMs,
@@ -38,6 +44,7 @@ import {
 } from './airline.constants';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
 import { BusyLabel } from './BusyLabel';
+import { HintTip } from './HintTip';
 import { MyAircraftPicker } from './MyAircraftPicker';
 import { aircraftClassGroups, aircraftClassSummary } from './aircraft-class-view';
 import { AircraftClassKeys } from './generator-form';
@@ -49,10 +56,13 @@ import type { DrawnRoute } from './map/route-layers';
 export function AirlineCard({
   onShow,
   onSaved,
+  events,
 }: {
   onShow: (route: DrawnRoute | undefined) => void;
   /** An airline tour was saved as a grand tour: open it there. */
   onSaved: (grandTourId: string) => void;
+  /** The server's events: how far reading the schedules got. */
+  events?: EventSource | undefined;
 }) {
   const { t, i18n } = useTranslation();
   const { unit } = useLengthUnit();
@@ -70,6 +80,18 @@ export function AirlineCard({
   const [network, setNetwork] = useState<AirlineNetwork>();
   const [unticked, setUnticked] = useState<ReadonlySet<string>>(new Set());
   const [busy, setBusy] = useState(false);
+  // Which of the schedule buttons is reading: only it shows it is busy.
+  const [reading, setReading] = useState<'rfdb' | 'opensky'>();
+  const [progress, setProgress] = useState<ScheduleImportProgress>();
+  useEffect(() => {
+    if (events === undefined) return undefined;
+    const listener = (event: MessageEvent<string>) => {
+      const next = JSON.parse(event.data) as ScheduleImportProgress;
+      setProgress(next.stage === ScheduleImportStage.done ? undefined : next);
+    };
+    events.addEventListener(ServerEvent.scheduleImport, listener);
+    return () => events.removeEventListener(ServerEvent.scheduleImport, listener);
+  }, [events]);
   const [error, setError] = useState<string>();
   const [mode, setMode] = useState<AirlineSourceMode>('current');
   const historic = mode === 'historic';
@@ -146,9 +168,21 @@ export function AirlineCard({
   const own = useMemo(() => parseRouteList(ownText), [ownText]);
   const refreshList = (): Promise<void> =>
     run(async () => setSearch(await api.refreshAirlines(historic)));
+  const readSchedules = async (
+    kind: 'rfdb' | 'opensky',
+    work: () => Promise<void>,
+  ): Promise<void> => {
+    setReading(kind);
+    try {
+      await run(work);
+    } finally {
+      setReading(undefined);
+      setProgress(undefined);
+    }
+  };
   // The pilot's own Random Flight Database file, picked in the Windows dialog.
   const importSchedules = (): Promise<void> =>
-    run(async () => {
+    readSchedules('rfdb', async () => {
       const { path } = await api.pickPath({
         kind: 'file',
         title: t(CommonKey.airlinesSchedulesPick),
@@ -159,7 +193,7 @@ export function AirlineCard({
     });
   // A folder of OpenSky's flight lists the pilot downloaded.
   const importOpenSky = (): Promise<void> =>
-    run(async () => {
+    readSchedules('opensky', async () => {
       const { path } = await api.pickPath({
         kind: 'folder',
         title: t(CommonKey.airlinesOpenSkyPick),
@@ -170,14 +204,24 @@ export function AirlineCard({
   const scheduleButtons = (
     <>
       <button type="button" disabled={busy} onClick={() => void importSchedules()}>
-        <BusyLabel busy={busy}>{t(CommonKey.airlinesSchedulesImport)}</BusyLabel>
+        <BusyLabel busy={reading === 'rfdb'}>{t(CommonKey.airlinesSchedulesImport)}</BusyLabel>
       </button>{' '}
       <button type="button" disabled={busy} onClick={() => void importOpenSky()}>
-        <BusyLabel busy={busy}>{t(CommonKey.airlinesOpenSkyImport)}</BusyLabel>
+        <BusyLabel busy={reading === 'opensky'}>{t(CommonKey.airlinesOpenSkyImport)}</BusyLabel>
       </button>
+      {reading !== undefined && progress !== undefined && (
+        <p className="muted small" role="status">
+          {importProgressText(progress, t)}
+        </p>
+      )}
     </>
   );
   const number = (value: number) => value.toLocaleString(i18n.language);
+  const countryName = (name: string) => localCountryName(name, i18n.language);
+  const countries = useMemo(
+    () => countryOptions(search?.countries ?? [], i18n.language),
+    [search, i18n.language],
+  );
 
   const aircraft = (
     <MyAircraftPicker onResolved={(resolved) => setAircraftClass(resolved.aircraftClass)} />
@@ -194,7 +238,9 @@ export function AirlineCard({
         <h2 className="airline-heading">
           <AirlineBadge airline={airline} /> {airline.name}
         </h2>
-        {airline.country !== undefined && <p className="muted small">{airline.country}</p>}
+        {airline.country !== undefined && (
+          <p className="muted small">{countryName(airline.country)}</p>
+        )}
         <label className="aircraft-field">
           {t(CommonKey.airlinesAircraft)}{' '}
           <select
@@ -225,7 +271,8 @@ export function AirlineCard({
             onChange={(change) => setHubsOnly(change.target.checked)}
           />{' '}
           {t(CommonKey.airlinesHubsOnly)}
-        </label>
+        </label>{' '}
+        <HintTip>{t(CommonKey.airlinesHubsOnlyHint)}</HintTip>
         {error !== undefined && <p className="error small">{error}</p>}
         {network === undefined && busy && (
           <p className="muted">
@@ -487,11 +534,11 @@ export function AirlineCard({
                 {/* The chosen country stays offered even when the words find none of it. */}
                 {countryFilter !== '' &&
                   !(search.countries ?? []).some((entry) => entry.country === countryFilter) && (
-                    <option value={countryFilter}>{countryFilter}</option>
+                    <option value={countryFilter}>{countryName(countryFilter)}</option>
                   )}
-                {(search.countries ?? []).map((entry) => (
+                {countries.map((entry) => (
                   <option key={entry.country} value={entry.country}>
-                    {entry.country} ({number(entry.count)})
+                    {entry.name} ({number(entry.count)})
                   </option>
                 ))}
               </select>
@@ -522,11 +569,23 @@ export function AirlineCard({
           <table className="airline-table">
             <thead>
               <tr>
-                <th>{t(CommonKey.airlinesColCode)}</th>
+                <th>
+                  {t(CommonKey.airlinesColCode)}{' '}
+                  <HintTip>{t(CommonKey.airlinesColCodeHint)}</HintTip>
+                </th>
                 <th>{t(CommonKey.airlinesColName)}</th>
-                <th>{t(CommonKey.airlinesColCountry)}</th>
-                <th>{t(CommonKey.airlinesColBase)}</th>
-                <th className="figure">{t(CommonKey.airlinesColRoutes)}</th>
+                <th>
+                  {t(CommonKey.airlinesColCountry)}{' '}
+                  <HintTip>{t(CommonKey.airlinesColCountryHint)}</HintTip>
+                </th>
+                <th>
+                  {t(CommonKey.airlinesColBase)}{' '}
+                  <HintTip>{t(CommonKey.airlinesColBaseHint)}</HintTip>
+                </th>
+                <th className="figure">
+                  {t(CommonKey.airlinesColRoutes)}{' '}
+                  <HintTip>{t(CommonKey.airlinesColRoutesHint)}</HintTip>
+                </th>
               </tr>
             </thead>
             <tbody>
@@ -545,7 +604,9 @@ export function AirlineCard({
                       {entry.name}
                     </button>
                   </td>
-                  <td className="muted">{entry.country ?? ''}</td>
+                  <td className="muted">
+                    {entry.country === undefined ? '' : countryName(entry.country)}
+                  </td>
                   <td>
                     {entry.base === undefined ? (
                       ''

@@ -6,19 +6,29 @@
  * circles with their idents, and the ring around the selected airport).
  */
 import type { ExpressionSpecification, Map as MapLibreMap, StyleSpecification } from 'maplibre-gl';
-import { BaseMap, BaseMapUrl, MapColor, MapLabel, MapView, TopoTiles } from './map.constants';
+import {
+  BaseMap,
+  BaseMapUrl,
+  MapColor,
+  MapLabel,
+  MapView,
+  StreetTiles,
+  TopoTiles,
+} from './map.constants';
 
 export const SourceId = {
   land: 'land',
   lakes: 'lakes',
   borders: 'borders',
   topo: 'topo',
+  street: 'street',
   airports: 'airports',
   selected: 'airport-selected',
 } as const;
 
 export const LayerId = {
   topo: 'topo',
+  street: 'street',
   clusters: 'airport-clusters',
   clusterCounts: 'airport-cluster-counts',
   airports: 'airport-points',
@@ -49,6 +59,13 @@ export function baseStyle(baseMap: BaseMap): StyleSpecification {
         maxzoom: TopoTiles.maxZoom,
         attribution: TopoTiles.attribution,
       },
+      [SourceId.street]: {
+        type: 'raster',
+        tiles: [...StreetTiles.urls],
+        tileSize: StreetTiles.tileSize,
+        maxzoom: StreetTiles.maxZoom,
+        attribution: StreetTiles.attribution,
+      },
     },
     layers: [
       { id: 'ocean', type: 'background', paint: { 'background-color': MapColor.ocean } },
@@ -69,20 +86,32 @@ export function baseStyle(baseMap: BaseMap): StyleSpecification {
         id: LayerId.topo,
         type: 'raster',
         source: SourceId.topo,
-        layout: { visibility: topoVisibility(baseMap) },
+        layout: { visibility: tilesVisibility(baseMap, BaseMap.topographic) },
+      },
+      {
+        id: LayerId.street,
+        type: 'raster',
+        source: SourceId.street,
+        layout: { visibility: tilesVisibility(baseMap, BaseMap.street) },
       },
     ],
   };
 }
 
-function topoVisibility(baseMap: BaseMap): 'visible' | 'none' {
-  return baseMap === BaseMap.topographic ? 'visible' : 'none';
+/** A layer of online tiles shows only on its own base map. */
+function tilesVisibility(baseMap: BaseMap, own: BaseMap): 'visible' | 'none' {
+  return baseMap === own ? 'visible' : 'none';
 }
 
-/** Switches between the topographic tiles and the offline Natural Earth map. */
+/** Switches between the online tiles (topographic, street) and the offline Natural Earth map. */
 export function setBaseMap(map: MapLibreMap, baseMap: BaseMap): void {
-  if (map.getLayer(LayerId.topo)) {
-    map.setLayoutProperty(LayerId.topo, 'visibility', topoVisibility(baseMap));
+  const tiles = [
+    [LayerId.topo, BaseMap.topographic],
+    [LayerId.street, BaseMap.street],
+  ] as const;
+  for (const [layer, own] of tiles) {
+    if (map.getLayer(layer))
+      map.setLayoutProperty(layer, 'visibility', tilesVisibility(baseMap, own));
   }
 }
 

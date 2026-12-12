@@ -327,6 +327,8 @@ export const ServerEvent = {
   recorder: 'recorder',
   /** Tours were added or changed outside the page (the test tours). */
   toursChanged: 'tours-changed',
+  /** How far reading the pilot's schedules got (ScheduleImportProgress). */
+  scheduleImport: 'schedule-import',
 } as const;
 export type ServerEvent = (typeof ServerEvent)[keyof typeof ServerEvent];
 
@@ -428,4 +430,26 @@ export interface FlyLegResponse {
   readonly to: string;
   readonly start: FlightStart;
   readonly aircraftPath: string;
+}
+
+/** The stages of reading the pilot's schedules. */
+export const ScheduleImportStage = {
+  /** Unpacking a Random Flight Database archive. */
+  unpacking: 'unpacking',
+  /** Reading file `index` of `total`. */
+  reading: 'reading',
+  /** Saving airline `index` of `total`. */
+  saving: 'saving',
+  /** Finished, or failed. */
+  done: 'done',
+} as const;
+export type ScheduleImportStage = (typeof ScheduleImportStage)[keyof typeof ScheduleImportStage];
+
+/** How far reading the pilot's schedules got. */
+export interface ScheduleImportProgress {
+  readonly stage: ScheduleImportStage;
+  readonly index?: number;
+  readonly total?: number;
+  /** The file being read. */
+  readonly file?: string;
 }

@@ -17,6 +17,9 @@ section becomes the notes of the GitHub release.
   aircraft) and **Plan a tour** that flies on its days and at its times.
   MCP `list_timetables` lists them too. Only some flights of a few
   airlines each year, not the whole schedule.
+- The map offers a third base map, **Street map (OpenStreetMap, online)**:
+  OpenStreetMap's standard tiles, besides the topographic and the simple
+  offline maps.
 - `xtg import-tours` keeps the briefings a download carries: the tour's
   introduction in each language and the briefing of each leg, found by its
   two airports (`briefings` and `legBriefings` in `meta.json`), so IVAO
@@ -24,6 +27,18 @@ section becomes the notes of the GitHub release.
 
 ### Fixed
 
+- Plan → Airlines: the country filter no longer offers callsigns
+  (ACOM, AIRPAC…) for countries: OpenFlights lines with a comma written
+  unquoted were read one column off. Countries are named in the UI
+  language and sorted by that name; an airline the list names no country
+  for takes OpenFlights' by its code, else its base's country.
+- Plan → Airlines → My schedules: only the button clicked shows it is
+  reading, and the reading tells its stage: which file of how many, then
+  which airline of how many is saved.
+- Plan → Airlines: hints (i) explain the Code column (ICAO and IATA
+  codes), Country, Base, Routes and "Only routes through the hubs".
+- Ukrainian: the Airlines tab reads «Авіакомпанії», the list of today's
+  airlines «Діючі авіакомпанії».
 - Reading OpenSky flight lists no longer runs out of memory on many
   months: all 48 lists of 2019–2022 are read in one go (about ten minutes,
   up to some 3 GB of memory).

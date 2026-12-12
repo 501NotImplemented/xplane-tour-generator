@@ -414,6 +414,7 @@ export default function AirportMap({
         onChange={(event) => setBaseMapChoice(event.target.value as BaseMap)}
       >
         <option value={BaseMap.topographic}>{t(CommonKey.mapBaseTopographic)}</option>
+        <option value={BaseMap.street}>{t(CommonKey.mapBaseStreet)}</option>
         <option value={BaseMap.simple}>{t(CommonKey.mapBaseSimple)}</option>
       </select>
     </div>

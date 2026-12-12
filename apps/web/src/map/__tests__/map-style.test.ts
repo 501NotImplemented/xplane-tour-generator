@@ -24,6 +24,13 @@ describe('map style', () => {
     expect(ids.indexOf(LayerId.topo)).toBeGreaterThan(ids.indexOf('land'));
   });
 
+  it('shows only the street tiles on the street map', () => {
+    const layers = baseStyle(BaseMap.street).layers;
+    const visibility = (id: string) => layers.find((layer) => layer.id === id)?.layout;
+    expect(visibility(LayerId.street)).toEqual({ visibility: 'visible' });
+    expect(visibility(LayerId.topo)).toEqual({ visibility: 'none' });
+  });
+
   it('hides the topographic tiles on the simple base map', () => {
     const topo = baseStyle(BaseMap.simple).layers.find((layer) => layer.id === LayerId.topo);
     expect(topo?.layout).toEqual({ visibility: 'none' });
