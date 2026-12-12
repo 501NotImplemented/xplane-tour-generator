@@ -45,6 +45,14 @@ section becomes the notes of the GitHub release.
   My schedules too, where it always applied; the 2014 and WD marks
   explain themselves on hover; an airline with no ICAO or IATA code shows
   a dash instead of an inner code (Z001).
+- Plan → Airlines: the Ukrainian airports' boards are shown only in the
+  airline list, no longer in a fold of their own; a board is named in the
+  UI language ("Chernivtsi (UKLN) departures, winter 2021", in Ukrainian
+  with the city's Ukrainian name), and times from the boards and OpenSky
+  say UTC. The country filter has its own list in the theme's colours, a
+  country and its count on one line, instead of Chrome's white datalist.
+- Map: the airport popup takes the night theme; its text was light on
+  white.
 - Plan → Airlines: the airport boards and your saved timetables join the
   one list as a fourth source ("Board"), by the airline code in the flight
   number; routes from schedules and boards show their days and times; the

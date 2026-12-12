@@ -1757,10 +1757,35 @@ dialog.fly-leg label:not(.choice) {
   padding: 4px 8px;
 }
 
-.maplibregl-popup-content {
+/* maplibre-gl.css comes with the map, after this file: these win by being more specific. */
+.maplibregl-map .maplibregl-popup-content {
   background: var(--surface);
   color: var(--ink);
   font-family: var(--text);
+}
+
+.maplibregl-map .maplibregl-popup-close-button {
+  color: var(--ink-soft);
+}
+
+.maplibregl-map .maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.maplibregl-map .maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.maplibregl-map .maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: var(--surface);
+}
+
+.maplibregl-map .maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.maplibregl-map .maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.maplibregl-map .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: var(--surface);
+}
+
+.maplibregl-map .maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: var(--surface);
+}
+
+.maplibregl-map .maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: var(--surface);
 }
 
 .airport-popup {
@@ -3394,6 +3419,48 @@ button.dragging {
 
 .airline-own-aircraft {
   margin-top: 12px;
+}
+
+/* The country filter's own list: Chrome's datalist takes no theme. */
+.combo {
+  position: relative;
+  display: inline-block;
+}
+
+.combo-list {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  max-height: 18em;
+  margin: 2px 0 0;
+  padding: 4px 0;
+  overflow-y: auto;
+  list-style: none;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 25%);
+}
+
+.combo-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 3px 10px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.combo-list li[aria-selected='true'] {
+  background: var(--inset);
+}
+
+.combo-count {
+  color: var(--ink-soft);
+  font-family: var(--figures);
 }
 
 .airline-country-filter {

@@ -5915,6 +5915,55 @@ export const BuiltInTimetables: readonly Timetable[] = Seasons.map((season) => (
 
 const BuiltInIds = new Set(BuiltInTimetables.map((timetable) => timetable.id));
 
+/** A board that comes with the app: its airport and season, to name it in any language. */
+export interface BuiltInBoard {
+  readonly origin: string;
+  readonly season: 'summer' | 'winter';
+  readonly year: number;
+}
+
+const BoardsById = new Map<string, BuiltInBoard>(
+  Seasons.map(({ id, origin, season, year }) => [id, { origin, season, year }]),
+);
+
+/** The airport and season of a board that comes with the app; undefined for any other. */
+export function builtInBoard(id: string): BuiltInBoard | undefined {
+  return BoardsById.get(id);
+}
+
+/** The Ukrainian names of the boards' airports, as VEKTARO's Ukrainian pages give them. */
+const UkrainianCities: Readonly<Record<string, string>> = {
+  UKBB: 'Київ (Бориспіль)',
+  UKCM: 'Маріуполь',
+  UKDD: 'Дніпро',
+  UKDE: 'Запоріжжя',
+  UKDR: 'Кривий Ріг',
+  UKFB: 'Севастополь (Бельбек)',
+  UKFF: 'Сімферополь',
+  UKHH: 'Харків',
+  UKKG: 'Кропивницький',
+  UKKK: 'Київ (Жуляни)',
+  UKLH: 'Хмельницький',
+  UKLI: 'Івано-Франківськ',
+  UKLL: 'Львів',
+  UKLN: 'Чернівці',
+  UKLR: 'Рівне',
+  UKLU: 'Ужгород',
+  UKOH: 'Херсон',
+  UKON: 'Миколаїв',
+  UKOO: 'Одеса',
+  UKWW: 'Вінниця',
+};
+
+/**
+ * A board airport's city in the language asked: Ukrainian where known,
+ * else English as OurAirports gives it, else the code.
+ */
+export function boardCity(ident: string, language: string): string {
+  const ukrainian = language.startsWith('uk') ? UkrainianCities[ident] : undefined;
+  return ukrainian ?? Cities[ident] ?? ident;
+}
+
 /** Whether a timetable is one that comes with the app. */
 export function isBuiltInTimetable(id: string): boolean {
   return BuiltInIds.has(id);

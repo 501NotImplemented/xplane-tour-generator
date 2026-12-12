@@ -205,7 +205,15 @@ export interface RouteDeparture {
   /** 1 Monday … 7 Sunday; empty: not known. */
   readonly days: readonly number[];
   readonly departs: string;
+  /** The time is UTC, not local. */
+  readonly utc?: boolean;
+  readonly board?: BoardRef;
 }
+
+/** A board that comes with the app by airport and season, or the pilot's own by its title. */
+export type BoardRef =
+  | { readonly origin: string; readonly season: 'summer' | 'winter'; readonly year: number }
+  | { readonly title: string };
 
 export interface AirlineNetwork {
   /** Routes added to the data from another source, which it names. */
@@ -226,6 +234,8 @@ export interface AirlineNetwork {
     readonly source: AirlineSourceMode;
     readonly info: AirlineSource;
     readonly fetchedAt: string;
+    /** The boards the routes come from, the latest first. */
+    readonly boards?: readonly BoardRef[];
   }[];
   /** 2014's routes are there to add (with2014). */
   readonly has2014?: boolean;

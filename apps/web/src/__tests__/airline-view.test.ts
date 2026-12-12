@@ -3,6 +3,8 @@ import { CommonKey, RouteGap, ScheduleImportStage, type AirlineRoute } from '@xt
 import type { TFunction } from 'i18next';
 import type { AirlineNetwork } from '../api-client';
 import {
+  boardTitle,
+  boardTitles,
   badgeHue,
   countryChoice,
   countryOptions,
@@ -132,5 +134,32 @@ describe('countryChoice', () => {
 
   it('chooses none while the words are only the start of a name', () => {
     expect(countryChoice(options, 'Укр')).toBeUndefined();
+  });
+});
+
+describe('boardTitle', () => {
+  const t = ((key: string, values?: Record<string, unknown>) =>
+    values === undefined ? key : `${key} ${JSON.stringify(values)}`) as unknown as TFunction;
+
+  it("names a board of the app's by its city in the language, season and year", () => {
+    expect(boardTitle({ origin: 'UKLN', season: 'winter', year: 2021 }, t, 'uk')).toBe(
+      `${CommonKey.airlinesBoardTitle} ${JSON.stringify({
+        city: 'Чернівці',
+        ident: 'UKLN',
+        season: CommonKey.airlinesSeasonWinter,
+        year: 2021,
+      })}`,
+    );
+    expect(boardTitle({ origin: 'UKLN', season: 'summer', year: 2018 }, t, 'en')).toContain(
+      '"city":"Chernivtsi"',
+    );
+  });
+
+  it("keeps the pilot's own title and counts the boards past three", () => {
+    expect(boardTitle({ title: 'My timetable' }, t, 'uk')).toBe('My timetable');
+    const own = (title: string) => ({ title });
+    expect(boardTitles([own('a'), own('b'), own('c'), own('d'), own('e')], t, 'uk')).toBe(
+      'a; b; c; +2',
+    );
   });
 });
